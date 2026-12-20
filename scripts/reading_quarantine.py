@@ -669,14 +669,19 @@ def repair_restored(clean, out, published, root, today):
     libros = [candidato['libros'][i] for i in sitios]
     for repair in REPAIRS:
         repair(libros, root, today)
-    if all(candidato['libros'][i] == clean['libros'][i] for i in sitios):
+    # Ya limpio, el restaurado puede repetir una obra publicada que no está entre los restaurados: «Cherry Baby» sin
+    # «(Spanish Edition)» es la misma obra que isbn-9788491299837 y validate lo rechazaba («obra duplicada»), así que
+    # seguía sucio noche tras noche (20/12, carga 50558766153). Reunir ediciones necesita ver todo el catálogo.
+    if repair_reunir_ediciones in REPAIRS:
+        repair_reunir_ediciones(candidato['libros'], root, today)
+    if candidato['libros'] == clean['libros']:
         return []
     try:
         build.validate(candidato, root)
     except build.ValidationError as exc:
         print(f'Cuarentena: los restaurados se quedan sin reparar ({exc})', flush=True)
         return []
-    cambiados = [clean['libros'][i]['id'] for i in sitios if candidato['libros'][i] != clean['libros'][i]]
+    cambiados = [nuevo['id'] for nuevo, antes in zip(candidato['libros'], clean['libros']) if nuevo != antes]
     clean['libros'][:] = candidato['libros']
     for book_id in cambiados:
         print(f'Cuarentena: {book_id} restaurado y reparado', flush=True)
