@@ -544,7 +544,7 @@ CONTRATOS = {
     # Sin reparación de entrada: comparan páginas, índices o relaciones DERIVADAS del catálogo (se regeneran), o
     # exigen una decisión editorial/comercial que ningún script puede tomar.
     'test_reading_affiliate_card_ux': None, 'test_reading_card_contract': None, 'test_reading_catalogue_geo': None,
-    'test_reading_catalogue_navigation_ux': None, 'test_reading_formats': None,
+    'test_reading_catalogue_navigation_ux': None, 'test_reading_formats': None, 'test_reading_format_pages': None,
     'test_reading_title_only_fiction.PublishedCatalogueTests': None, 'test_reading_full_synopsis_taxonomy': None,
     'test_reading_itemlist_detail_title_parity': None, 'test_reading_llms_index': None,
     'test_reading_multibook_ics_page_parity': None, 'test_reading_open_graph_book': None,
