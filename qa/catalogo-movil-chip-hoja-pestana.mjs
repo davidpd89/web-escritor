@@ -121,6 +121,27 @@ await check('conmutador «Incluir próximamente»: responde al primer toque sin 
   await ctx.close();
 });
 
+// 3b. Toque con ritmo humano (pulsar, 160 ms, soltar). page.tap no deja pausa y no lo veía: el pointerdown ponía
+// #estado=todos, el hashchange invertía el href del conmutador y el clic nativo lo devolvía a «Solo ya publicados» (20/12).
+await check('conmutador «Incluir próximamente»: un toque lento no lo vuelve a apagar', async () => {
+  const ctx = await ctxNew(), page = await ctx.newPage();
+  const cdp = await ctx.newCDPSession(page);
+  await page.goto(URL_CATALOGO, {waitUntil: 'load'});
+  await page.waitForFunction(() => document.querySelector('[data-catalogue-views]')?.hasAttribute('data-ready'), null, {timeout: 60000});
+  const toggle = page.locator('[data-catalogue-toggle]');
+  await toggle.scrollIntoViewIfNeeded();
+  const box = await toggle.boundingBox(), point = {x: box.x + box.width / 2, y: box.y + box.height / 2};
+  await cdp.send('Input.dispatchTouchEvent', {type: 'touchStart', touchPoints: [point]});
+  await page.waitForTimeout(160);
+  await cdp.send('Input.dispatchTouchEvent', {type: 'touchEnd', touchPoints: []});
+  await page.waitForFunction(() => document.querySelector('[data-reading-catalogue]')?.dataset.catalogueReady, null, {timeout: 90000});
+  await page.waitForTimeout(1500);
+  const state = await page.evaluate(() => ({hash: location.hash, checked: document.querySelector('[data-catalogue-toggle]').getAttribute('aria-checked')}));
+  assert.equal(state.checked, 'true', 'tras el primer toque lento: ' + JSON.stringify(state));
+  assert.match(state.hash, /estado=todos/, 'tras el primer toque lento el hash es ' + state.hash);
+  await ctx.close();
+});
+
 await check('página 1: al hidratar no recorta los libros que pinta el servidor', async () => {
   // P10-7 (18/12): el JS paginaba de 24 en 24 y el servidor de 48; al hidratar desaparecían libros mientras se bajaba.
   const ctx = await ctxNew(), page = await ctx.newPage();

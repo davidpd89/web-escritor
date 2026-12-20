@@ -1093,7 +1093,13 @@ const readingOffers = (() => {
         // El aviso de carga cambia el recuento y desplaza la fila de pestañas entre pointerdown y click:
         // el click caía en la cabecera y el primer toque en «Próximos» se perdía (19/12). La pestaña se elige ya aquí.
         const tab = event.type === 'pointerdown' && event.button === 0 && !(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) ? event.target.closest?.('a[data-catalogue-view]') : null;
-        if (tab && (isToggle(tab) || tab.getAttribute('aria-current') !== 'true')) location.hash = new URL(tab.href, location.href).hash;
+        // El clic de ese mismo toque ya no cuenta: en móvil llega tras el hashchange, con el href del conmutador ya
+        // invertido, y lo volvía a apagar («Solo ya publicados» al primer toque, 20/12).
+        if (tab && (isToggle(tab) || tab.getAttribute('aria-current') !== 'true')) {
+          location.hash = new URL(tab.href, location.href).hash;
+          const swallow = e => { if (e.target.closest?.('a[data-catalogue-view]') === tab) e.preventDefault(); };
+          root.addEventListener('click', swallow, {capture: true, once: true}); setTimeout(() => root.removeEventListener('click', swallow, true), 1500);
+        }
         events.forEach(type => root.removeEventListener(type, go, true));
         window.removeEventListener('hashchange', go);
         resolve();

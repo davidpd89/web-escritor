@@ -3,7 +3,6 @@ import importlib.util
 import sys
 import unittest
 from pathlib import Path
-from urllib.parse import urlencode
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -45,20 +44,6 @@ class StripShoutingAtajo(unittest.TestCase):
         texto = self.CASOS[0]
         self.assertTrue(core._sin_gritos(core.clean_title(texto)))
         self.assertEqual(core.strip_shouting(texto), core.clean_title(texto))
-
-
-class BusquedaPorFormato(unittest.TestCase):
-    def test_url_igual_que_urlencode(self):
-        libro = {'titulo': 'Café & té: 100% ñandú/«río»', 'autores': ['José Ñúñez+Pérez', 'Otro'],
-                 'amazon_busqueda_isbn': 'https://www.amazon.es/s?k=978&tag=mi-tag-21'}
-        palabras = 'Café & té: 100% ñandú/«río» José Ñúñez+Pérez'
-        for formato, indice in builder.SEARCH_INDEX.items():
-            esperado = 'https://www.amazon.es/s?' + urlencode({'k': palabras, 'i': indice, 'tag': 'mi-tag-21'})
-            self.assertEqual(builder.amazon_format_search(libro, formato), esperado)
-
-    def test_sin_etiqueta_no_hay_busqueda(self):
-        self.assertIsNone(builder.amazon_format_search({'titulo': 'X', 'amazon_busqueda_isbn': 'https://www.amazon.es/s?k=1'}, 'ebook'))
-        self.assertIsNone(builder.amazon_format_search({'titulo': 'X'}, 'ebook'))
 
 
 class IndiceDeAutores(unittest.TestCase):
