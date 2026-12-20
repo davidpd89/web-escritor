@@ -1,0 +1,28 @@
+// «alanna» (errata de «Alana») daba 8 libros sin nada que ver: lo exacto casaba pegando palabras («…al Anna…»)
+// y eso impedía probar las erratas. Si las erratas traen una palabra parecida de verdad, mandan ellas (20/12).
+// Se prueba el oráculo (qa/catalogue-filter-reference.mjs), que el motor del navegador sigue por paridad.
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { filtrar } from '../qa/catalogue-filter-reference.mjs';
+
+const libro = (bookId, title, author, publisher = '') => ({ bookId, title, author, publisher, isbn: '', categories: '', group: 'ficcion', formats: '', published: '2024-01-01' });
+const LIBROS = [
+  libro('pegada', 'Carta al Anna que fui', 'Pere Soler', 'Club'),
+  libro('alana', 'La mala costumbre', 'Alana S. Portero', 'Seix Barral'),
+  libro('otro', 'Cien años de soledad', 'Gabriel García Márquez', 'Debolsillo'),
+];
+const ids = q => filtrar(LIBROS, { q }, { today: '2026-12-20' }).ids;
+
+test('«alanna» trae a Alana primero, por delante de lo que solo casa pegando palabras', () => {
+  assert.equal(ids('alanna')[0], 'alana');
+});
+
+test('lo exacto sigue mandando cuando hay palabra real', () => {
+  assert.deepEqual(ids('alana'), ['alana']);
+  assert.deepEqual(ids('anna'), ['pegada']);
+});
+
+test('sin palabra parecida, lo pegado se conserva', () => {
+  const sinAlana = LIBROS.filter(b => b.bookId !== 'alana');
+  assert.deepEqual(filtrar(sinAlana, { q: 'alanna' }, { today: '2026-12-20' }).ids, ['pegada']);
+});
