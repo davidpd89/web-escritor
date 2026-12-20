@@ -94,10 +94,10 @@ class HuellaAssets(unittest.TestCase):
     def test_nombre_suelto_no_se_adivina(self):
         # El navegador resuelve 'v1-shell.css' junto al fichero que lo cita; si no está ahí, no se toca.
         self.w('css/v1-shell.css', 'a{}')
-        self.w('js/carga.js', 'f("v1-shell.css?v=22")')
+        self.w('js/carga.js', 'f("v1-shell.css?v=23")')
         self.w('css/junto.js', 'f("v1-shell.css?v=3")')
         r = ha.aplicar(self.dist)
-        self.assertIn('v1-shell.css?v=22', self.r('js/carga.js'))
+        self.assertIn('v1-shell.css?v=23', self.r('js/carga.js'))
         self.assertIn(f'v1-shell.css?v={h(b"a{}")}', self.r('css/junto.js'))
         self.assertEqual(r['sin_resolver'], 1)
 
