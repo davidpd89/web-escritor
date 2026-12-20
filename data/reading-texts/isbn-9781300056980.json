@@ -4,46 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue ensayo y política y actualidad desde la mirada de Nabartzale Bilduma y busca un texto breve, de 96 páginas, editado por Lulu.com en castellano en 2012. Su extensión de tapa blanda encaja con quien quiere una lectura rápida y situada, no con quien espera ficción narrativa o un manual universitario extenso.",
+      "texto": "La identidad nabarra constituye el asunto anunciado por Lo que todo nabarro debe saber, de Nabartzale Bilduma. La obra figura entre el ensayo y la política, con una extensión de 96 páginas y un título que plantea el conocimiento de esa identidad como cuestión central.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, edición de Lulu.com. Con 96 páginas, se maneja fácil para anotar y prestar.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparado con 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección), ambos pertenecen a no ficción sobre actualidad, pero Lo que todo nabarro debe saber se centra en la mirada nabartzale y es mucho más breve. Frente a 99 fraudes: Así nos engañan, comparte el enfoque divulgativo político y se diferencia por extensión y autoría colectiva de Nabartzale Bilduma.",
-      "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
         "categorias",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Lo que todo nabarro debe saber, de Nabartzale Bilduma, se presenta en tapa blanda con 96 páginas. Es el único formato recogido para este ensayo de temática política, publicado por Lulu.com en castellano. La edición corresponde al 27 de septiembre de 2012 y lleva el ISBN 9781300056980, que permite identificar el volumen concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que todo nabarro debe saber puede compararse con Usted debería saber: La historia secuestrada de la monarquía. 90 años con Franco: 13, de Manuel Monge González, por su planteamiento de conocimientos históricos y políticos que el lector debería manejar. Nabartzale Bilduma centra el título en la identidad nabarra, mientras que Manuel Monge González identifica la monarquía y el periodo asociado a Franco como asuntos de su obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419132697",
-        "isbn-9788409929818"
+        "isbn-9788484877615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aa06016962253c3a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

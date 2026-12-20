@@ -1,41 +1,43 @@
 {
   "id": "isbn-9781257990184",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a estudiosos y practicantes de la religión y espiritualidad, específicamente interesados en el sistema Ifá y sus patakines. No encaja con lectores que busquen ficción narrativa contemporánea o aventuras sin un trasfondo ritual, dado que el contenido es doctrinario y anotado.",
+      "texto": "Dice Ifá forma parte del título Awó de Orunmila: Dice Ifá. 2da Versión. Anotada y Ampliada con los Nombres de los Patakin. Ernesto Valdés Jane firma esa segunda versión anotada y ampliada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en formato tapa blanda. Esta opción permite manejar las 616 páginas con flexibilidad en la mano, aunque requiere más cuidado que una edición en tapa dura. Es la única alternativa para acceder al texto anotado y ampliado con los nombres de los patakines.",
+      "texto": "616 páginas suma la tapa blanda de Lulu.com para Awó de Orunmila: Dice Ifá. 2da Versión. Anotada y Ampliada con los Nombres de los Patakin, fechada el 2012-01-18. Su ISBN es 9781257990184 y la edición está en castellano. Es el único formato disponible para esa segunda versión anotada y ampliada.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con obras como «Caminos de Ifá. Eyiogbe y Omolúos» y «Caminos de Ifá. Ika y Omolúos». Mientras estos últimos se estructuran por caminos específicos, este título presenta una versión segunda anotada que integra nombres de patakines, ofreciendo un enfoque más detallado sobre las narrativas míticas.",
+      "texto": "Ceremonias de Awofakán e Ikofafún ni Orunmila comparte Orunmila en el título y la autoría de Ernesto Valdés Jane. Frente a Awó de Orunmila: Dice Ifá. 2da Versión. Anotada y Ampliada con los Nombres de los Patakin, aquel se anuncia como Ceremonias.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9781105074110",
-        "isbn-9781105074226"
+        "isbn-9781257992652"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea1d26148c22d1d0",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "fuente_hash": "b388068c85950434",
+  "origen": "meta-web"
 }

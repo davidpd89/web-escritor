@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómics de terror interesados en publicaciones de autoría colectiva. Se aleja de los intereses de quienes prefieren el terror escrito exclusivamente en prosa o las lecturas gráficas de temática amable.",
+      "texto": "Terror en cómic y 264 páginas, con el título lo identifica como 09/27, apuntan a quien ya sigue series numeradas de ese género y lee en viñetas. No encaja con quien evita el terror, busca una novela en prosa o quiere empezar por un volumen sin numeración previa. La extensión exige más tiempo que un número breve de grapa.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite recorrer las 264 páginas del cómic en papel y consultar las viñetas directamente. Kindle permite acceder a la obra desde un dispositivo electrónico, aunque el tamaño de la pantalla condiciona la lectura gráfica.",
+      "texto": "264 páginas en tapa blanda se hojean y se prestan como cómic en papel, con el peso propio de un volumen grueso. En Kindle, esas mismas páginas se llevan en el móvil y se leen sin cargar el ejemplar. La decisión es entre ver las viñetas en papel o ganar portabilidad en pantalla.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 09/29: 9 (Terror) y Creepy nº 23/29 (Terror) comparten con este volumen el género de terror y la autoría colectiva. Pertenecen a una publicación distinta, por lo que permiten explorar otras entregas del mismo género.",
+      "texto": "Creepy nº 09/29: 9 (Terror) comparte autoría de Varios autores y el planteamiento de cómic de terror con numeración visible en el título. La diferencia inmediata es la cabecera y la serie a la que remite cada numeración, 09/27 frente a 09/29. Quien coleccione una de las dos debe fijarse en ese dato antes de comprar el otro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411406116",
-        "isbn-9788411406253"
+        "isbn-9788411406116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7a2101e672aee4ee",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

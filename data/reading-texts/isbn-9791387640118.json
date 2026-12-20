@@ -4,38 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela de misterio centrada en una verdad por esclarecer. Sus 352 páginas ofrecen una extensión propia de una lectura prolongada, alejada de los relatos breves y de las propuestas centradas exclusivamente en el romance.",
+      "texto": "Antonio Manzini firma 352 páginas de misterio alrededor de Walter Andretti. Quien prefiera romance, fantasía o una lectura muy breve puede buscar otro género.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 352 páginas permite leer la novela en papel sin el peso adicional de una cubierta rígida. Su extensión admite una lectura repartida durante varios días, tanto en casa como durante desplazamientos.",
+      "texto": "352 páginas en tapa blanda de Salamandra se transportan mejor que un volumen rígido y se leen bien en trayectos. Entre los formatos disponibles solo figura el papel, por lo que no hay opción de llevarlo en el móvil.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por el misterio y la incertidumbre narrativa con 25 días hasta Navidad. La diferencia está en el planteamiento: el libro de Per Jacobsen adopta la fórmula del thriller de adviento, mientras que Antonio Manzini sitúa el misterio en torno a una verdad oculta vinculada a un personaje.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788427055063"
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de1bbb129547245f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "26cf3265e3179552",
+  "origen": "meta-web"
 }

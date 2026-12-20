@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan humor en formato de cómic y una lectura breve de 64 páginas. El título lo identifica como el n.º 9 de Avni, así que quien prefiera empezar una serie desde el principio puede encontrarlo menos adecuado como primer contacto.",
+      "texto": "Romain Pujol lleva a Avni a su entrega 9 en un cómic infantil de humor y aventuras de 64 páginas. Quien busque novela larga sin dibujos o lectura adulta quedará fuera de este planteamiento.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato ligero para llevar las 64 páginas en la mochila o leer fuera de casa. Al no figurar otra opción entre los formatos disponibles, la elección queda en esa edición de Kómikids en castellano.",
+      "texto": "64 páginas en tapa blanda hacen un cómic ligero para mochila, recreo y lectura repetida. Para conservar la colección, la cubierta flexible se dobla antes que una rígida si se guarda sin cuidado.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Avni 1. Animal verdaderamente no identificado (Txikiberri) comparte personaje y autor, Romain Pujol, desde el inicio de la serie. Avni 6. ¡Una vida rosa chicle! (Txikiberri) suma a Vincent Caut, mientras que Avni 9. Una bola de energía avanza hasta la entrega 9.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417575847",
+        "isbn-9788419670397"
       ]
     }
   ],

@@ -1,45 +1,47 @@
 {
   "id": "isbn-9780982438718",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano el texto de Dave Harvey sobre matrimonio desde religión y espiritualidad, en edición de Shepherd Press. No encaja con quien busca ficción narrativa o un manual no religioso.",
+      "texto": "When Sinners Say I Do (Spanish) Cuando Pecadores Dicen, \"\"Ac presenta en castellano una obra de Dave Harvey sobre pecadores que dicen sí. Sus 191 páginas se sitúan en religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "When Sinners Say I Do (Spanish) Cuando Pecadores Dicen, \"\"Ac, de Dave Harvey, está en tapa blanda en edición de Shepherd Press, con 191 páginas. Ese volumen intermedio permite subrayar y volver a capítulos concretos. No figura en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "Dave Harvey firma When Sinners Say I Do (Spanish) Cuando Pecadores Dicen, \"\"Ac con ISBN 9780982438718 en tapa blanda de Shepherd Press. Son 191 páginas en castellano, dentro de religión y espiritualidad, fechadas en 2010. Kindle y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "autores",
-        "edicion",
-        "numero_paginas",
+        "titulo",
+        "isbn13",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion, When Sinners Say I Do (Spanish) Cuando Pecadores Dicen, \"\"Ac comparte el ámbito de religión y espiritualidad pero aborda el matrimonio y no la evangelización. Con 40 Días de Viaje en Silencio con Dios coincide en enfoque cristiano, aunque este último es devocional con tarjetas bíblicas.",
+      "texto": "Shepherding a Child's Heart (Spanish) Como Pastorear el Cora, de Tedd Tripp, también se anuncia como versión en castellano y comparte Shepherd Press en el título editorial implícito. Alquimia espiritual, de Nicomedes Zuloaga, cambia ese marco por la alquimia espiritual.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias"
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9798988975045",
-        "isbn-9798190512571"
+        "isbn-9780966378672",
+        "isbn-9780557510078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ece0efebd13c6bdc",
+  "fuente_hash": "bc7c7cb9c503d750",
   "origen": "meta-web"
 }

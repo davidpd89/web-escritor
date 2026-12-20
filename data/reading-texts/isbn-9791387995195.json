@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del humor breve en viñetas y busca una lectura corta de Mauro Entrialgo. Quien prefiera una historia larga y continuada no encontrará aquí ese desarrollo.",
+      "texto": "El humor en formato de cómic define Lluvias de caracter débil, de Mauro Entrialgo. Sus 88 páginas se ajustan a quien busca una lectura gráfica breve, publicada en castellano. No responde a quien prefiere una novela escrita exclusivamente en prosa o un manual de aprendizaje.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, un formato ligero para sus 88 páginas y fácil de llevar en la mochila o el bolso. La edición en tapa blanda (bunko) se adapta a una lectura rápida en cualquier sitio.",
+      "texto": "Lluvias de caracter débil se publica en tapa blanda, en una edición bunko de Diabolo Ediciones. Sus 88 páginas forman un volumen físico relativamente breve, que puede guardarse y consultarse junto a otros cómics. La encuadernación flexible resulta práctica para transportar el ejemplar y leerlo fuera de casa.",
       "evidencias": [
+        "titulo",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No queda casi (Kili Kili) es la comparación más directa con Lluvias de caracter débil: ambos pertenecen al cómic de humor y están firmados por Mauro Entrialgo. La diferencia está en la edición y la extensión. Lluvias de caracter débil tiene 88 páginas en tapa blanda, mientras que No queda casi (Kili Kili) aparece como título afín del mismo autor, pero constituye una obra distinta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791387927059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cba3b2d9cf0d819b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

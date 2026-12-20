@@ -1,32 +1,29 @@
 {
   "id": "isbn-9791387749132",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de la fantasía y las aventuras, porque Entre las sombras (Umbriel narrativa) se sitúa en esos dos terrenos. Sus 288 páginas ofrecen una lectura de extensión media, sin el compromiso de una saga larga. No encaja con quien busque una novela realista o una historia para adultos.",
+      "texto": "Entre las sombras, de V. L. Bovalino, resulta adecuada para lectores juveniles interesados en fantasía y aventuras de extensión contenida; no encaja con quien busque un tomo largo ni con quienes prefieran lectura electrónica. Sus 288 páginas la sitúan en un punto intermedio frente a sagas extensas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Umbriel, en castellano, presenta Entre las sombras (Umbriel narrativa) en 288 páginas fáciles de llevar y de terminar en pocas sesiones. Al ser el único formato disponible, no hay que elegir entre tapa dura, Kindle o audiolibro. Su extensión media lo hace manejable para leer en casa o fuera de ella y para regalar sin que resulte un volumen pesado.",
+      "texto": "La disponibilidad se limita a tapa blanda, adecuada para transportar sus 288 páginas a diario o regalar sin el peso de una encuadernación rígida. Queda descartada la opción de consultar el texto en Kindle o escucharla en audiolibro.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7eb325a3fe1102b",
-  "origen": "meta-web"
+  "fuente_hash": "114c3e775cadba4d",
+  "origen": "gemini-web"
 }

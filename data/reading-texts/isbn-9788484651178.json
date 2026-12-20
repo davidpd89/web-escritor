@@ -1,41 +1,46 @@
 {
   "id": "isbn-9788484651178",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Andrés GARCÍA INDA estudia género y derechos humanos en un volumen extenso para lectores adultos de derecho y política; no encaja con quien busca divulgación breve o narrativa. Sus 464 páginas indican trabajo de consulta y lectura sostenida.",
+      "texto": "Género y derechos humanos une ambos asuntos en el título y lleva la firma de Andrés GARCÍA INDA. Mira Editores lo publicó el 2002-10-01 en una obra extensa de 464 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato disponible para sus 464 páginas, útil para anotar y transportar entre casa y biblioteca; no consta edición digital entre los formatos disponibles. Andrés GARCÍA INDA queda en una edición física única.",
+      "texto": "464 páginas en tapa blanda forman la presentación de Mira Editores para Género y derechos humanos. Su ISBN es 9788484651178 y no se asocia a Kindle ni a audiolibro, solo a esa edición en castellano de 2002-10-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Asalto final a la justicia: Crónica de un juez en las trincheras, de Jesús M. Villegas, comparte la preocupación por la justicia, aunque adopta forma de crónica judicial; Género y derechos humanos se centra en género y derechos humanos. Andrés GARCÍA INDA y Jesús M. Villegas difieren en autoría y enfoque.",
+      "texto": "Visto para sentencia: JUECES E IDEOLOGÍA EN LA JUSTICIA ESPAÑOLA: 1 (SINGULAR) comparte el terreno jurídico, con José Antonio Martín Pallín como autor. Regeneración de órganos constitucionales y separación de poderes: 35 se orienta por su título a órganos constitucionales y separación de poderes.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410944688"
+        "isbn-9788417892814",
+        "isbn-9788432321764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ef8a9dddd40d91f",
+  "fuente_hash": "c9fd5d6ca4ad0e03",
   "origen": "meta-web"
 }

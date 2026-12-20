@@ -4,29 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Engaños (OZ MAXI) se dirige a lectores juveniles interesados en historias que combinan fantasía y romance. Por su clasificación temática, encaja con quienes buscan elementos fantásticos junto a relaciones sentimentales, pero no con quienes prefieren una novela realista sin componentes de fantasía.",
+      "texto": "Engaños (OZ MAXI), de A. G. Howard, combina fantasía y romance en clave juvenil a lo largo de 360 páginas. Quien busca realismo contemporáneo sin elementos fantásticos o una lectura infantil breve no encajará con esa propuesta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Engaños (OZ MAXI) está disponible en tapa blanda, con 360 páginas en castellano. Es una edición física de Oz Editorial que permite leer y consultar el libro sin dispositivos electrónicos. Su extensión puede tenerse en cuenta al valorar el tiempo de lectura y el espacio que ocupará en la estantería.",
+      "texto": "Papel en tapa blanda es la única opción para sus 360 páginas, suficiente para leer en casa y guardar en la estantería. Su extensión pide sesiones seguidas más que lecturas sueltas de pocos minutos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: más de cuatro frases",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "68fd6f88ada9fe99",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

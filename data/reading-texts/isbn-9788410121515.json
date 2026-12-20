@@ -1,49 +1,53 @@
 {
   "id": "isbn-9788410121515",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Algoritmo: La fórmula de hipercrecimiento que transformó Tesla y SpaceX se dirige a lectores adultos interesados en la gestión empresarial, el crecimiento de compañías y los modelos de negocio. Su planteamiento corresponde al ámbito económico y empresarial, no a quienes buscan una narración de ficción o una biografía personal.",
+      "texto": "El hipercrecimiento empresarial asociado a Tesla y SpaceX es el asunto anunciado en El Algoritmo: La fórmula de hipercrecimiento que transformó Tesla y SpaceX. El título de Jon McNeill sitúa su interés en la gestión y el crecimiento de empresas tecnológicas, dentro del ámbito de economía y empresa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El libro plantea el hipercrecimiento empresarial a partir de las experiencias asociadas a Tesla y SpaceX. Su enfoque se sitúa en la transformación de empresas y en las fórmulas de crecimiento, dentro del ámbito de la economía y la gestión empresarial.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Tesla y SpaceX son las dos empresas que estructuran el planteamiento de El Algoritmo: La fórmula de hipercrecimiento que transformó Tesla y SpaceX. Jon McNeill presenta el hipercrecimiento como cuestión central y anuncia una fórmula vinculada a la transformación de ambas compañías. El enfoque se sitúa en la gestión empresarial.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura contiene 416 páginas en un volumen encuadernado para conservar y consultar en papel. Es el formato disponible de esta edición de Reverté Management (rem), destinada a la lectura física y la consulta posterior.",
+      "texto": "Reverté Management (rem) publica El Algoritmo: La fórmula de hipercrecimiento que transformó Tesla y SpaceX en tapa dura de 416 páginas. La edición está en castellano y tiene fecha de publicación del 24 de febrero de 2027. La tapa dura es el formato disponible para este título de Jon McNeill.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "(ADGD352PO) Transformación digital de la empresa comparte el interés por los cambios que afectan a las organizaciones. La diferencia está en el enfoque: El Algoritmo: La fórmula de hipercrecimiento que transformó Tesla y SpaceX pone el foco en el crecimiento empresarial, mientras que el otro título se centra expresamente en la transformación digital.",
+      "texto": "Incorruptibles: Por qué las buenas empresas desaparecen y las excelentes siguen creciendo comparte con El Algoritmo: La fórmula de hipercrecimiento que transformó Tesla y SpaceX el interés por el crecimiento empresarial. Eric Ries plantea cómo crecer sin traicionar los objetivos originales de una empresa; Jon McNeill sitúa el hipercrecimiento y la transformación de Tesla y SpaceX en el centro de su título.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388334429"
+        "isbn-9788423441204"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa214eecf949316a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "380f10f79af32ad6",
+  "origen": "copilot-web"
 }

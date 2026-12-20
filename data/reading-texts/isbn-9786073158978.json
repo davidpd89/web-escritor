@@ -4,35 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica en castellano que buscan una obra extensa de Vicente Herrasti. No encaja con quien prefiere relatos breves, porque la edición de Alfaguara consta de 640 páginas.",
+      "texto": "Vicente Herrasti firma Fue / It Was, una novela histórica extensa de 640 páginas. Alfaguara publica esta edición en castellano con título bilingüe, Fue / It Was. Esa extensión marca una lectura larga dentro de la novela histórica recogida.",
       "evidencias": [
-        "categorias",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fue / It Was solo consta en Tapa blanda entre los formatos disponibles. Son 640 páginas de Alfaguara, de Vicente Herrasti, un tomo grueso que pide lectura apoyada y anotaciones; al ser tapa blanda se abre con facilidad pero pesa en la mano.",
+      "texto": "Alfaguara edita Fue / It Was, de Vicente Herrasti, en tapa blanda con 640 páginas en castellano. Es el único formato recogido para la edición del 27 de marzo de 2018, sin Kindle ni audiolibro entre las vías recogidas. El ISBN 9786073158978 corresponde a ese volumen extenso en tapa blanda.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "autores"
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Al otro lado de la niebla (Novela), de Juan Luis Arsuaga, comparte la etiqueta de novela histórica y se diferencia en autor y en el enfoque del relato. Con Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon, de Valerio Massimo Manfredi, coincide en novela histórica y aventuras y se separa por ser otro autor y otro título de la lista de afines.",
+      "texto": "Misión en París (Las aventuras del capitán Alatriste 8), de Arturo Pérez-Reverte, pertenece a una serie numerada sobre el capitán Alatriste. Fue / It Was se presenta con título bilingüe y firma de Vicente Herrasti, sin numeración de serie.",
       "evidencias": [
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788423370849",
-        "isbn-9786287897090"
+        "isbn-9788420479446"
       ]
     }
   ],

@@ -612,6 +612,34 @@ def preflagged(books, published):
     return out
 
 
+def repair_restored(clean, out, published, root, today):
+    """Lo que isolate() devuelve a su versión publicada vuelve sin pasar por REPAIRS: «Cherry Baby (Spanish Edition)»
+    (isbn-9786073872300) seguía así noche tras noche porque la versión nueva se apartaba y la vieja no se reparaba
+    (19/12). Se reparan también los restaurados; si el resultado no valida, se quedan como estaban (nunca tumba el lote)."""
+    good = {b.get('id'): b for b in (published or {}).get('libros', []) if isinstance(b, dict)}
+    apartados = {h['libro']['id'] for h in out if isinstance(h.get('libro'), dict)}
+    sitios = [i for i, b in enumerate(clean['libros'])
+              if b.get('id') in apartados and good.get(b.get('id')) == b and b.get('estado') == 'publicado']
+    if not sitios:
+        return []
+    candidato = json.loads(json.dumps(clean))
+    libros = [candidato['libros'][i] for i in sitios]
+    for repair in REPAIRS:
+        repair(libros, root, today)
+    if all(candidato['libros'][i] == clean['libros'][i] for i in sitios):
+        return []
+    try:
+        build.validate(candidato, root)
+    except build.ValidationError as exc:
+        print(f'Cuarentena: los restaurados se quedan sin reparar ({exc})', flush=True)
+        return []
+    cambiados = [clean['libros'][i]['id'] for i in sitios if candidato['libros'][i] != clean['libros'][i]]
+    clean['libros'][:] = candidato['libros']
+    for book_id in cambiados:
+        print(f'Cuarentena: {book_id} restaurado y reparado', flush=True)
+    return cambiados
+
+
 def apply(root=ROOT, today=None, flagged=None):
     """Aplica la cuarentena a los datos del árbol de trabajo. Devuelve la lista de libros apartados."""
     today = today or date.today().isoformat()
@@ -634,6 +662,7 @@ def apply(root=ROOT, today=None, flagged=None):
     # isolate() puede devolver la versión publicada anterior de un libro vetado (vuelve sin pasar por las
     # reparaciones): el veto se aplica también a lo restaurado para que no siga en la web (Codex, #1719).
     repair_retire_vetados(clean['libros'], root, today)
+    repair_restored(clean, out, published, root, today)
     LAST['alert'] = rate_alert(out, entering, published)
     if clean != original:  # mismo formato que el último escritor del catálogo (precios), sin reordenar claves
         catalogue_store.save(path, clean)

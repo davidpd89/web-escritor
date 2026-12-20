@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca poesía en castellano de Rosanna Blanchard, con 82 páginas en edición de Lulu Press de 2013-10-10. Encaja con quien quiere poemario breve en tapa blanda y no con quien necesita novela, ensayo extenso o una lectura infantil con ilustraciones.",
+      "texto": "Maravillosa, de Rosanna Blanchard, es un libro de poesía en castellano. Sus 82 páginas sitúan la obra entre los volúmenes breves del género, con una extensión concreta para quien busca poesía de Rosanna Blanchard.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "titulo",
-        "idioma"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda de Lulu Press con 82 páginas. Ese formato ligero permite llevarlo en el bolsillo y leerlo por poemas sueltos en trayectos cortos.",
+      "texto": "Lulu Press publicó Maravillosa en tapa blanda, con 82 páginas y texto en castellano. La edición corresponde al 10 de octubre de 2013 y es el formato impreso recogido para este título.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo coincide en género, poesía, y se diferencia en extensión y autoría, al ser de Manuel Vivanco. (B)andadas también pertenece a poesía en castellano pero con otra voz, la de David Rejas Plazas, y otro planteamiento de autor.",
+      "texto": "120 poemas para Pablo de Rokha comparte con Maravillosa su pertenencia a la poesía, pero el primero reúne poemas de Varios autores, mientras que Maravillosa está firmado por Rosanna Blanchard. También puede compararse con Romancero, de Jose Carlos Botto Cayo: ambos figuran como obras poéticas, aunque corresponden a autores distintos.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9780557749508",
+        "isbn-9781312778887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2d9c2a7e5a90ced6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

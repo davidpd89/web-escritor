@@ -1,20 +1,19 @@
 {
   "id": "isbn-9791387915162",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a viajeros adultos que preparan una estancia en Oporto y necesitan organizar visitas, desplazamientos y comidas. También encaja con lectores interesados en conocer el patrimonio urbano y los lugares de interés de la ciudad antes de viajar.",
+      "texto": "Oporto (GUIARAMA COMPACT) está concebida para preparar una estancia corta en Oporto y recorrer tanto su centro histórico como zonas próximas. Àlex Tarradellas Gordo y Rita Susana de Oliveira Custódio incluyen monumentos, museos, restaurantes y alojamientos, además de propuestas para visitar Matosinhos, Guimarães y Braga.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La guía recorre los principales barrios y zonas de Oporto, junto con localidades cercanas como Matosinhos, Guimarães y Braga. Incorpora información sobre monumentos, restaurantes, alojamientos, museos, compras y actividades para realizar con niños.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El patrimonio de Oporto se presenta mediante una selección de monumentos, espacios culturales y barrios. Oporto (GUIARAMA COMPACT) dedica atención a la librería Lello, la torre dos Clérigos y la Fundação de Serralves, además de explicar el pasado de la ciudad y sus figuras conocidas. El apartado práctico reúne opciones de alojamiento, restaurantes y propuestas para visitar Matosinhos, Guimarães y Braga.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
@@ -22,20 +21,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 144 páginas en tapa blanda forman un volumen físico compacto para consultar durante las visitas. Kindle permite llevar la guía en formato digital y acceder a sus contenidos desde el móvil o la tableta.",
+      "texto": "Anaya Touring ofrece Oporto (GUIARAMA COMPACT) en tapa blanda y Kindle. La edición impresa tiene 144 páginas en castellano y pertenece a la colección GUIARAMA COMPACT. Ambos formatos corresponden a la guía de Oporto firmada por Àlex Tarradellas Gordo y Rita Susana de Oliveira Custódio.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lisboa (GUIARAMA COMPACT), de Àlex Tarradellas Gordo y Rita Susana de Oliveira Custódio, comparte el formato de guía urbana y la atención al patrimonio portugués. La diferencia está en el destino: esta edición se centra en Oporto, mientras que la otra organiza visitas por Lisboa y sus alrededores.",
+      "texto": "Lisboa (GUIARAMA COMPACT) comparte con Oporto (GUIARAMA COMPACT) el planteamiento de guía urbana para preparar visitas a una ciudad portuguesa. Ambas presentan información turística y una introducción al destino, pero cambian el ámbito geográfico: Lisboa se centra en la capital de Portugal, mientras que Oporto recorre su centro histórico, sus zonas occidental y oriental y localidades cercanas como Matosinhos, Guimarães y Braga.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387915056"
@@ -44,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f86f838f765ebdcf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bd6778789ed2cdd7",
+  "origen": "copilot-web"
 }

@@ -4,51 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Misterio y thriller que quieren acompañar a Ramón Pinarón, juez retirado, y a Eugenio Sarmiental, brigada de la Guardia Civil, tras dejar el servicio. No encaja con quien busca poemario breve o con quien evita historias con soledad, duelo y casos del pasado.",
+      "texto": "Dos veteranos retirados, el juez Ramón Pinarón y el brigada Eugenio Sarmiental, sostienen una investigación clandestina sobre tres casos sin resolver. Conviene a lectores de intriga policial que prefieren tramas de oficio y humor ácido antes que persecuciones juveniles.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela negra de 414 páginas donde dos veteranos afrontan tres asuntos pendientes: atracos, un asesinato sin nombre y un alijo. El libro de Guillermo J. Malo sitúa la acción en una provincia, con amistad como apoyo y una investigación al margen de lo oficial.",
+      "texto": "Guillermo J. Malo construye un relato policial sobre el retiro, el duelo y la complicidad frente a robos inexplicables, un homicidio sin identidad y un cargamento de droga. La trama contrapone pesquisas al margen del reglamento con réplicas cortantes en una comarca llena de secretos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda, edición de Editorial Loto Azul. Sus 414 páginas en tapa blanda dan cuerpo para lectura prolongada y se guardan bien en estantería, sin edición en tapa dura o digital listada.",
+      "texto": "Rústica de 414 páginas en castellano editada por Editorial Loto Azul bajo la referencia Al colgar la toga: 240 (Narrativa) y con fecha de publicación del 2026-11-23. El catálogo no recoge edición en cubierta rígida, e-book ni audio para este ISBN 9791388263989. Quien busque una novela negra extensa de Guillermo J. Malo solo cuenta con este ejemplar físico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "formato_edicion",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 25 días hasta Navidad, de Per Jacobsen, Al colgar la toga: 240 (Narrativa) de Guillermo J. Malo comparte el molde de thriller, pero desde el retiro de juez y guardia civil. Con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo coincide en narrativa en castellano de Loto Azul, aunque este propone tres casos pendientes con amistad como apoyo.",
+      "texto": "A diferencia de El cuerpo equivocado (Novela de intriga), de Jorge Ortega, ambientada en la España de los años sesenta, esta historia sitúa la pesquisa en el retiro de sus protagonistas. Comparte el enigma de investigación con El silencio de los elegidos, de Iván Baeza, pero desplaza el foco desde el mundo de la lírica hacia una provincia con casos abiertos.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388058615",
-        "isbn-9788427055063"
+        "isbn-9788425377105",
+        "isbn-9791387512811"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "081b7950242add60",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

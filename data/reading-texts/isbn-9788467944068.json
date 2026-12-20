@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic europeo de Misterio y thriller en lectura breve; Madriguera (COMIC EUROPEO), de Zidrou, Oriol, está incluido por la editorial en cómic y novela gráfica. No encaja con quien evita la novela gráfica o necesita novela extensa, porque son 64 páginas.",
+      "texto": "Zidrou y Oriol firman Madriguera (COMIC EUROPEO), con 64 páginas de cómic europeo. Su extensión lo sitúa entre los álbumes breves de Norma Editorial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa dura, en edición de Norma Editorial de 64 páginas. Ese acabado de tapa dura protege mejor el dibujo en estantería y préstamo y se abre plano para leer viñeta a viñeta.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
         "editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "64 páginas en tapa dura componen la edición de Norma Editorial. Es la única presentación citada para este álbum.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "American Caper nº 01: 1 (Thriller) y American Paranoia ¡Arde, Hollywood, arde! (NOVELA GRAFICA) comparten con Madriguera (COMIC EUROPEO) la forma de novela gráfica y el enfoque en intriga criminal o social. Este de Zidrou, Oriol se distingue por su brevedad de 64 páginas en tapa dura de Norma Editorial y por su autoría europea.",
+      "texto": "El perdón y la furia (Comic europeo), de Antonio Altarriba y KEKO, comparte la etiqueta de cómic europeo. Madriguera se distingue por sus autores, Zidrou y Oriol, y por un título que apunta a un refugio o escondite.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788491738107",
-        "isbn-9788410264779"
+        "isbn-9788467948868"
       ]
     }
   ],

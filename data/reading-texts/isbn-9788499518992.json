@@ -4,49 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido al público infantil que disfruta de Frozen 2 y de los libros que combinan una historia con pequeñas figuras manipulables. Sus 12 páginas y las figuritas con ventosa lo distinguen de una lectura extensa, por lo que encaja menos con quien busca una novela infantil para leer de forma autónoma.",
+      "texto": "Frozen 2. Historias animadas: Incluye un libro y figuritas con ventosa, de Disney, está pensado para público infantil que busca una propuesta breve y manipulativa. Con 12 páginas en libro de cartón, prioriza el componente lúdico vinculado a Frozen 2 frente a una narración extensa.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Frozen 2. Historias animadas: Incluye un libro y figuritas con ventosa permite combinar la lectura de sus 12 páginas con el uso de las figuras incluidas. Las ventosas aportan un elemento de juego físico que acompaña al libro, de manera que la actividad no se limita a pasar páginas.",
+      "texto": "El conjunto combina un libro de cartón de 12 páginas con figuritas provistas de ventosa para acompañar la lectura. Editorial Planeta publica esta edición en castellano pensada para alternar el seguimiento de las páginas con la colocación de las piezas.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es un libro de cartón en tapa dura, con 12 páginas y figuritas con ventosa incluidas. Su formato físico permite utilizar conjuntamente las páginas y los accesorios, por lo que resulta distinto de un cuento pensado únicamente para leer texto.",
+      "texto": "Tapa dura es el único formato registrado en esta edición de Editorial Planeta, identificada como libro de cartón. Cuenta con 12 páginas en castellano y fecha de publicación del 2022-10-05, sin alternativa en Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
         "edicion",
-        "formato_edicion",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "5 cuentos de Mickey para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney) comparte la autoría de Disney, pero se orienta a los cuentos antes de dormir y a consejos sobre el sueño. Frozen 2. Historias animadas: Incluye un libro y figuritas con ventosa se diferencia por sus accesorios manipulables y su extensión de 12 páginas.",
+      "texto": "Con El Rey León. Libroaventuras: Incluye un cuento, figuritas y un tapete, de Disney, comparte el formato de libro infantil con figuritas, aunque aquel suma un tapete. En cambio, Frozen. Voy a leer: Un cuento para leer solo, de Disney, se acerca por el universo de Frozen pero se orienta a la lectura autónoma sin el accesorio de ventosa.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419487803"
+        "isbn-9788417529451",
+        "isbn-9791387901462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "44af0688d8b0fafd",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

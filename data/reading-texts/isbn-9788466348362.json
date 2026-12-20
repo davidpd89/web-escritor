@@ -1,49 +1,48 @@
 {
   "id": "isbn-9788466348362",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "New York, New York... (Best Seller | Ficción), de Javier Reverte, encaja con quien busca viajes en formato narrativo y lectura de 384 páginas. No encaja con quien quiere una guía con mapas y horarios, porque es relato de viaje.",
+      "texto": "New York, New York... concentra en una sola ciudad el viaje de Javier Reverte, frente a recorridos por varios destinos. Sus 384 páginas, publicadas el 2019-06-06 en Penguin Bolsillo, corresponden a un libro de viajes en castellano para quien quiera seguir a Javier Reverte en ese escenario urbano concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "New York, New York... (Best Seller | Ficción), de Javier Reverte, solo está en tapa blanda como libro de bolsillo de Penguin Bolsillo. Son 384 páginas en castellano. El bolsillo cabe en maleta de mano y permite anotar al margen durante el viaje.",
+      "texto": "Penguin Bolsillo edita New York, New York... como libro de bolsillo en tapa blanda. Son 384 páginas en castellano, sin otra opción registrada entre tapa dura, Kindle o audiolibro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "formato_edicion",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "editorial",
+        "formatos_disponibles",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Confines: Navegando aguas árticas y antárticas (Best Seller | Ficción), de Javier Reverte, New York, New York... (Best Seller | Ficción), de Javier Reverte, comparte autor y línea de viajes. Uno explora latitudes polares; el otro se centra en una gran ciudad, ambos en edición de Penguin Bolsillo.",
+      "texto": "Suite Italiana: Un viaje a Venecia, Trieste y Sicilia (Best Seller | Ficción), de Javier Reverte, comparte autor y planteamiento viajero, pero recorre Venecia, Trieste y Sicilia frente a la ciudad de New York, New York.... Confines: Navegando aguas árticas y antárticas (Best Seller | Ficción) cambia la ciudad por aguas árticas y antárticas.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "editorial",
-        "edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466390422",
-        "isbn-9788401040146"
+        "isbn-9788466354868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a28b2c6f1361897",
+  "fuente_hash": "ad7a50a828f0e930",
   "origen": "meta-web"
 }

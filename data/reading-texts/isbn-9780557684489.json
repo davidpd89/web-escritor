@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de terror y fantasía que quieren una novela de 306 páginas de Sebastian Fabro. No encaja con quien busca lectura infantil o realista, porque Esmeralda se sitúa en esos géneros.",
+      "texto": "Esmeralda, de Sebastian Fabro, aparece vinculada al terror y la fantasía en su clasificación temática. La descripción editorial también la relaciona con relatos, ensayo y ciencia ficción, por lo que reúne referencias a distintas formas de escritura y géneros especulativos. Sus 306 páginas corresponden a una edición en castellano.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda mantiene manejables las 306 páginas de Sebastian Fabro para leer por sesiones, marcar el punto y llevar el libro en una bolsa sin el peso de la tapa dura. Encaja en lectura nocturna en papel, con el ejemplar siempre a mano. Para leer en pantalla en trayectos haría falta otra edición.",
+      "texto": "Esmeralda tiene 306 páginas en tapa blanda, con edición de Lulu.com publicada el 18 de septiembre de 2010. El libro está en castellano y la ficha recoge esta presentación impresa como formato de compra.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Caníbales de caramelandia porque ambos títulos afines se mueven en lo fantástico y lo inquietante. Se diferencia de After God 7 (Shônen) porque ese se anuncia como tomo de una serie y Esmeralda se presenta como novela de 306 páginas.",
+      "texto": "En compañía de monstruos. Bestiario sobrenatural comparte con Esmeralda su vinculación al territorio de lo fantástico y lo inquietante. El primero anuncia expresamente un bestiario sobrenatural, mientras que Esmeralda aparece clasificada entre terror y fantasía y su descripción editorial añade relatos y ciencia ficción. La diferencia comprobable está en esa presentación temática, sin que pueda atribuirse a Esmeralda una estructura de bestiario.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387962388",
-        "isbn-9788412837278"
+        "isbn-9791399038194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "600e8a721c5ffbdf",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

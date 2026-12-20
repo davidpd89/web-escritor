@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que empieza con álbumes breves en castellano y con lectura compartida en casa o en clase. Tiene 32 páginas y es de Deborah Marcero, así que se termina en una sentada y permite repetir la lectura. No encaja con quien busca una novela por capítulos, una historia larga o un libro de actividades.",
+      "texto": "En Un tarro de Cristal (SIN COLECCION), de Deborah Marcero, pertenece al ámbito del cómic y la novela gráfica infantil. Sus 32 páginas delimitan una obra breve, centrada en el título que da nombre al libro y presentada por Norma Editorial dentro de su oferta para niños.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 32 páginas de En Un tarro de Cristal (SIN COLECCION) se presentan en tapa dura. Norma Editorial publicó esta edición en castellano el 2020-12-10, con Deborah Marcero como autora.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "idioma",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, un formato resistente para manos pequeñas, para el suelo de la habitación y para guardar en casa sin que se doble. Sus 32 páginas se leen de una sentada y se hojean con facilidad una y otra vez. No hay opción digital indicada para leerlo en una tableta o en el móvil.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con 100 cuentos cortos, pensado también para público infantil pero con muchos relatos reunidos. Frente a 100 juegos divertidos - el fútbol, este es un álbum breve de 32 páginas y no un libro de juegos.",
+      "texto": "Menudo dia! A jugar y En Un tarro de Cristal (SIN COLECCION) pertenecen al ámbito de las lecturas infantiles, pero sus títulos señalan asuntos diferentes. El primero presenta el juego como referencia explícita, mientras que el de Deborah Marcero sitúa un tarro de cristal en el centro de su planteamiento.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791370343132",
-        "isbn-9789403239484"
+        "isbn-9788467932966"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "61021e3417711751",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

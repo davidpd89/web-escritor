@@ -1,30 +1,43 @@
 {
   "id": "isbn-9798183133776",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a pianistas de nivel intermedio que desean ampliar su repertorio de música clásica mediante la práctica instrumental. Las partituras incorporan digitaciones y cuentan con apoyo sonoro gratuito, mientras que quienes empiezan desde cero necesitarán material de iniciación.",
+      "texto": "Christina Levante dirige estas 65 obras maestras clásicas a pianistas de nivel intermedio que necesitan digitaciones marcadas. El audio gratuito acompaña las partituras de música clásica para piano. Quien ya toca en ese nivel encuentra aquí repertorio reunido en un solo cuaderno.",
       "evidencias": [
+        "autores",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "65 obras maestras clásicas forman el repertorio para piano reunido por Christina Levante. Cada partitura se anuncia con digitaciones y audio gratuito, pensada para nivel intermedio. Navigo Press lo edita en castellano dentro de arte y diseño.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 194 páginas de partituras para consultar durante la práctica al piano. El soporte físico permite añadir anotaciones sobre la ejecución y las digitaciones, mientras que el audio gratuito complementa el trabajo con las piezas musicales.",
+      "texto": "194 páginas en tapa blanda contienen las 65 obras con digitaciones de Christina Levante. Navigo Press fecha la edición el 2026-11-13 y cita audio gratuito en el título. Tapa dura, Kindle y audiolibro no figuran.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora, nivel instrumental y repertorio clásico con La edad de oro del piano: Partituras de piano de las 40 piezas clásicas más famosas de todos los tiempos, arregladas para pianistas de nivel intermedio, con audio gratuito. La diferencia cuantitativa está en la selección musical: el presente volumen reúne 65 obras frente a las 40 del otro recopilatorio.",
+      "texto": "La edad de oro del piano: Partituras de piano de las 40 piezas clásicas más famosas de todos los tiempos, arregladas para pianistas de nivel intermedio, con audio gratuito comparte autora y nivel intermedio. Aquí son 65 obras maestras con digitaciones, frente a aquellas 40 piezas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9798183108521"
@@ -33,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb788b05f98f3873",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d331054a6486512a",
+  "origen": "meta-web"
 }

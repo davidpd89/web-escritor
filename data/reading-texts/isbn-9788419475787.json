@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una Navidad con Pippi (PIPPI CALZASLARGAS), de Astrid Lindgren, encaja con niños que ya conocen a Pippi y quieren una lectura navideña. Sus 32 páginas se leen en una sola sesión, en familia o antes de dormir. No es el libro para quien busque una novela larga de Pippi.",
+      "texto": "La Navidad es el marco de Una Navidad con Pippi (PIPPI CALZASLARGAS), una historia infantil de Astrid Lindgren protagonizada por Pippi. Su temática permite identificarla como una lectura vinculada a esta celebración dentro de los clásicos infantiles. El volumen tiene 32 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,23 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege un libro de 32 páginas que se relee cada Navidad. Su formato corto lo hace fácil de regalar y de guardar con los libros de temporada. Es una edición pensada para la lectura en voz alta.",
+      "texto": "Una Navidad con Pippi (PIPPI CALZASLARGAS) se presenta en tapa dura, con 32 páginas en castellano. Editorial Kókinos publicó esta edición de Astrid Lindgren el 2024-10-30, dentro de sus títulos infantiles. El ISBN 9788419475787 permite identificar este volumen dedicado a la Navidad de Pippi.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "categorias",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pippi Calzaslargas, de Astrid Lindgren, presenta a la protagonista en una historia más larga, mientras que Una Navidad con Pippi (PIPPI CALZASLARGAS), de Astrid Lindgren, la sitúa en una Navidad concreta. Quien empiece por la Navidad puede seguir con el libro de presentación. Otra opción de la autora es Lotta alborota (Astrid Lindgren), de Astrid Lindgren, con otra protagonista infantil.",
+      "texto": "Pippi no quiere hacerse mayor (PIPPI CALZASLARGAS) comparte con Una Navidad con Pippi (PIPPI CALZASLARGAS) la protagonista y la autoría de Astrid Lindgren. El primero plantea la resistencia de Pippi a crecer, mientras que el segundo sitúa su historia en Navidad. Ambos pertenecen a los clásicos infantiles, pero sus títulos anuncian asuntos diferentes.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387686000",
+        "isbn-9788417742577",
         "isbn-9788417742096"
       ]
     }
@@ -38,5 +45,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "472dbf5a15cd7435",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

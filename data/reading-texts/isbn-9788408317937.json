@@ -4,52 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance y de narrativa contemporánea que siguen a Andrea Longarela y buscan una novela extensa de 528 páginas. No encaja con quien busca ensayo o una historia breve para una sola tarde.",
+      "texto": "Todas las historias llevan tu nombre: Edición cantos tintados (Ficción) pertenece a la narrativa romántica contemporánea de Andrea Longarela. Su título relaciona distintas historias con una misma persona, identificada mediante el tratamiento de tú. La obra cuenta con 528 páginas.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la Edición cantos tintados de Crossbooks, en tapa blanda y en castellano. Mantiene las 528 páginas de la obra y añade los cantos tintados que la distinguen de otras tiradas en rústica.",
+      "texto": "Los cantos tintados distinguen esta publicación de Todas las historias llevan tu nombre: Edición cantos tintados (Ficción). Crossbooks presenta la obra de Andrea Longarela en castellano, con 528 páginas y fecha editorial de 2026-05-13. La encuadernación corresponde a tapa blanda.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "autores",
         "editorial",
+        "edicion",
         "numero_paginas",
+        "fecha_publicacion",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, con 528 páginas, en la edición de Crossbooks en castellano. Esta tirada es la Edición cantos tintados, que mantiene las 528 páginas y añade el detalle de los cantos. El bloque es grueso y se presta a lectura por tramos en casa, con marcapáginas.",
+      "texto": "Kindle es la alternativa digital a la tapa blanda de Todas las historias llevan tu nombre: Edición cantos tintados (Ficción). El ejemplar de Crossbooks presenta el texto en papel, mientras que Kindle permite leerlo electrónicamente. Ambas opciones corresponden a la obra de Andrea Longarela.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
         "titulo",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a April, Adam y la trayectoria de los planetas (Ficción), del mismo sello de Andrea Longarela, comparte romance y autoría pero cambia de historia. Frente a El color de las cosas invisibles (Novela), también de Andrea Longarela, coincide en tono de ficción romántica y se diferencia en trama y personajes.",
+      "texto": "Tú y yo en el corazón de Brooklyn (Romántica Contemporánea) comparte con Todas las historias llevan tu nombre: Edición cantos tintados (Ficción) la autoría de Andrea Longarela y su pertenencia al romance. El primero sitúa a dos personas en Brooklyn, mientras que el segundo relaciona distintas historias con una misma persona. Cambia la referencia narrativa que anuncia cada título.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408201298",
-        "isbn-9788408305996"
+        "isbn-9788408238188"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bb80201342026f7",
-  "origen": "meta-web"
+  "fuente_hash": "abdf094720343a2e",
+  "origen": "copilot-web"
 }

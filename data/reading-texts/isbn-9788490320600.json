@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y en una expedición marcada por crímenes, en la obra de Robert Southey. No encaja con quien busca ficción actual o una lectura ligera sin contexto histórico.",
+      "texto": "La expedición de Ursúa y los crímenes de Aguirre (Clásica) se centra en una expedición y en los crímenes asociados a Aguirre, dentro de una obra histórica de Robert Southey. Su enfoque corresponde a lectores interesados en relatos sobre acontecimientos y personajes del pasado, con 176 páginas dedicadas a esta materia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Puede elegirse en tapa blanda o en Kindle, con 176 páginas en la edición en papel. El papel conviene para subrayar y volver atrás; Kindle facilita llevarlo y leerlo en el móvil.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Debolsillo ofrece La expedición de Ursúa y los crímenes de Aguirre (Clásica) en libro de bolsillo de tapa blanda y también en Kindle. La edición impresa tiene 176 páginas en castellano y fue publicada en 2013; Kindle constituye la alternativa digital del mismo título histórico de Robert Southey.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte interés histórico con 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral. Se diferencian en el objeto: este sigue una expedición y unos crímenes, mientras que aquel se centra en una revista.",
+      "texto": "Diario de Anne Frank (nueva edición escolar) (Contemporánea | Narrativa) permite comparar dos obras vinculadas a la historia y a personajes identificados por su nombre. Robert Southey aborda una expedición y los crímenes de Aguirre, mientras que el libro de Anne Frank se presenta como un diario en edición escolar; cambia, por tanto, el tipo de testimonio histórico que anuncia cada título.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788402425171"
+        "isbn-9788466378567"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "689b09679831fda2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

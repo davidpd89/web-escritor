@@ -4,44 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la presencia española en California durante casi tres siglos y en expediciones por mar y tierra. Quien busque ficción o una historia centrada en Hollywood encontrará otro enfoque, centrado en marinos, soldados, exploradores y misioneros.",
+      "texto": "La frontera septentrional de la Monarquía Hispánica, reconstruida por Ignacio del Pozo a través de expediciones, misiones y presidios, atrae a lectores interesados en historia imperial y cartografía. Quienes busquen un manual introductorio breve o una biografía centrada en un único explorador no lo hallarán aquí.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Expediciones promovidas por Hernán Cortés, el recelo ante el avance ruso y la creación de San Diego, San Francisco o Los Ángeles sostienen el recorrido. Ignacio del Pozo entrelaza navegación, diplomacia, misiones y toponimia hasta el cierre del dominio español.",
+      "evidencias": [
+        "autores",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda la exploración, el poblamiento y la defensa de una frontera disputada por otras potencias. El recorrido va de las expediciones impulsadas por Hernán Cortés a las misiones y poblaciones vinculadas a San Diego, San Francisco o Los Ángeles, con atención a la diplomacia, la ciencia y la evangelización.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que la decisión no es entre papel y pantalla, sino si encaja una edición de 288 páginas para leer seguida o por tramos. En papel es más fácil volver atrás cuando aparecen expediciones, misiones y nombres como Junípero Serra o Gaspar de Portolá, y marcar las rutas hacia San Diego, San Francisco o Los Ángeles.",
+      "texto": "Tapa blanda es la única edición disponible para La California española (Biblioteca de Historia), con 288 páginas en castellano. El sello Sekotia publica este volumen dentro de la colección Biblioteca de Historia con fecha del 24 de noviembre de 2026.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), también centrado en un periodo histórico concreto. La diferencia está en el escenario y los protagonistas: aquí pesan las expediciones y las misiones en California, no la actividad diplomática de embajadores.",
+      "texto": "España y la creación de Estados Unidos: Más de 250 años de historia compartida, de José Luis López-Linares amplía el marco a más de 250 años de relación continental, mientras que Ignacio del Pozo acota el foco a California. Una guerra de todos contra todos (Historia), de Antonio Espino examina conflictos indígenas anteriores a 1492 en vez de la administración misional y fronteriza.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387694982"
+        "isbn-9788467084306",
+        "isbn-9791388182631"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0141db8d9ac238fa",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

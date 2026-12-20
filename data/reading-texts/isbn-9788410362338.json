@@ -4,25 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil interesado en Spidey y su superequipo. Sus 24 páginas y su presentación con solapas responden a una lectura breve y manipulativa, distinta de una novela extensa o un libro de consulta.",
+      "texto": "Spidey y su superequipo protagonizan este libro con solapas de Marvel pensado para público infantil. Sus 24 páginas plantean una lectura breve centrada en el equipo, no una aventura larga por capítulos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro propone una lectura con solapas que se pueden levantar durante el recorrido por sus páginas. El formato permite alternar el texto con la exploración física de las solapas, sin necesidad de materiales adicionales para esa interacción.",
+      "texto": "Las solapas forman parte del propio título y marcan cómo se recorre ¡Equipo Spidey!. Se lee levantándolas dentro de un volumen infantil de 24 páginas de Libros Disney.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con 24 páginas y solapas integradas en el libro. Este soporte permite manipular las solapas directamente y conservar el volumen en una estantería infantil.",
+      "texto": "Libros Disney publica esta entrega en tapa dura, sin otra opción entre los formatos disponibles. El volumen suma 24 páginas y se identifica como libro con solapas.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
@@ -30,19 +34,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete comparte la autoría de Marvel y el componente manipulativo. La diferencia está en los elementos de juego: el libro de Spidey utiliza solapas, mientras que el otro incorpora figuritas y un tapete.",
+      "texto": "Spidey y su superequipo. Aventura pirata. Pequecuentos comparte equipo y autoría de Marvel con este libro con solapas. La diferencia visible está en el planteamiento: aventura pirata frente a una presentación del equipo con solapas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788415343806"
+        "isbn-9788410362406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4bbc85987c92e317",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

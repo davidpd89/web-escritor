@@ -1,45 +1,46 @@
 {
   "id": "isbn-9788433014443",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que quieren la Biblia de Jerusalén en castellano en un solo volumen de consulta. Biblia De Jerusalen Bol. Mod 0, de Escuela Bíblica De Jerusalén, consta de 1750 páginas en edición de Desclée de Brouwer, por lo que no es para quien busque lectura ligera o novela.",
+      "texto": "Escuela Bíblica De Jerusalén respalda Biblia De Jerusalen Bol. Mod 0, una Biblia en castellano. Sus 1750 páginas indican un volumen completo de consulta religiosa, no una selección breve.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda de Desclée de Brouwer. Con 1750 páginas, ese formato exige lectura en mesa y aguanta el uso de estudio, sin versión digital registrada en esta ficha.",
+      "texto": "Desclée de Brouwer editó Biblia De Jerusalen Bol. Mod 0, de Escuela Bíblica De Jerusalén, en tapa blanda el 2010-10-21. El volumen suma 1750 páginas en castellano, un grosor que lo distingue de una Biblia abreviada.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones, ambos sirven para estudio religioso, pero Biblia De Jerusalen Bol. Mod 0 es Biblia completa de Escuela Bíblica De Jerusalén mientras el otro es guía de estudio. Con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, comparte el público creyente y el uso devocional, aunque uno es texto bíblico y el otro devocionario práctico.",
+      "texto": "Biblia Católica Biblia de Jerusalén Latinoamericana símil piel rosada / Spanish Catholic Jerusalem Bible, Pink Leathersoft también es una Biblia de Jerusalén. Biblia De Jerusalen Bol. Mod 0 se distingue por su tapa blanda y sus 1750 páginas de Desclée de Brouwer.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781955761604",
-        "isbn-9798190512571"
+        "isbn-9798890989536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0e1bb464a11c83e",
+  "fuente_hash": "6afddfe9c5b785e9",
   "origen": "meta-web"
 }

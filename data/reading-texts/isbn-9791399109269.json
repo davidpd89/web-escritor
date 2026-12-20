@@ -4,24 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve, con 128 páginas y firma de Ana Paula Maia. No encaja igual con quien prefiera novelas extensas o lecturas centradas en un género como la fantasía o el romance.",
+      "texto": "Ana Paula Maia firma 128 páginas clasificadas en terror, con un título que contrapone la tierra y lo que hay debajo. Quien evite ese género o busque una novela larga y luminosa parte de una preferencia contraria.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se maneja con facilidad por sus 128 páginas y sirve para leer en papel sin un volumen pesado. En Kindle se puede llevar en el móvil y retomar la lectura en cualquier momento.",
+      "texto": "Así en la tierra como debajo de la tierra, de Ana Paula Maia, tiene 128 páginas en tapa blanda y también en Kindle. El papel permite prestarlo y ver de un vistazo cuánto queda para el final; el Kindle lo deja en el móvil para leerlo en huecos cortos sin cargar otro objeto. En una extensión tan breve, la elección depende más del préstamo que del peso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d21e5d60a4581321",
+  "fuente_hash": "1ea0ce988e3ce957",
   "origen": "meta-web"
 }

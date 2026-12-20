@@ -1,42 +1,42 @@
 {
   "id": "isbn-9791370274061",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa el certificado HOT_C_002_3B y busca HOT_A_3036_01. Limpieza y desinfección de utillaje, equipos e instalaciones. HOT_C_002_3B de Beatriz Coronado García. No encaja con quien quiere novela o ensayo, porque la editorial lo incluye en economía y ciencia y son 88 páginas de formación.",
+      "texto": "Limpieza y desinfección de utillaje, equipos e instalaciones define HOT_A_3036_01 de Beatriz Coronado García. Es material para quien sigue HOT_C_002_3B y trabaja ese bloque concreto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 88 páginas de IC Editorial se manejan en cocina o aula y permiten señalar protocolos. En Kindle cabe en el móvil para revisarlo durante el servicio; ambos aparecen.",
+      "texto": "88 páginas impresas con tapa blanda conviven con Kindle en HOT_A_3036_01. Beatriz Coronado García firma esta limpieza y desinfección de utillaje para IC Editorial, con fecha 2026-09-21. El audiolibro queda fuera de la oferta.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a HOT_A_3036_06. Envasado y conservación de géneros crudos, semielaborados y elaborados. HOT_C_002_3B, de Beatriz Coronado García, este manual trata limpieza y desinfección y no envasado. Comparte autora y editorial, pero cambia de módulo dentro de hostelería.",
+      "texto": "COM_A_3001_02. Grabación de datos y textos. COM_C_002_3B comparte estructura de módulo y autora, Beatriz Coronado García. La diferencia está en la tarea: grabación de datos y textos frente a limpieza y desinfección de utillaje.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
-        "editorial"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370275303"
+        "isbn-9791370274139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b0b55181c2bc198",
+  "fuente_hash": "69bdf11001541523",
   "origen": "meta-web"
 }

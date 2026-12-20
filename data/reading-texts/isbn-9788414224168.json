@@ -1,34 +1,35 @@
 {
   "id": "isbn-9788414224168",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que preparan el temario de Lengua Castellana y Literatura para enseñanza secundaria. Quien busque una lectura general encontrará aquí un manual de 564 páginas.",
+      "texto": "Quien busca el Volumen 2. MASTER-D de Lengua Castellana y Literatura encuentra aquí esa parte del temario de secundaria. Entre sus autores figuran Francisco Alejo Fernández, Alberto del Campo Tejedor y Josefina Prado Aragonés.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Editorial MAD del temario de Lengua Castellana y Literatura identificado en el título como Volumen 2. Con 564 páginas es un volumen para estudiar en casa, marcar temas y volver a apartados concretos durante la preparación. Llevarlo a diario ocupa mucho en la mochila, y no consta opción en Kindle para consultarlo fuera de casa.",
+      "texto": "564 páginas en tapa blanda componen la edición de Editorial MAD fechada el 8 de enero de 2019. Corresponde al Volumen 2. MASTER-D en castellano y los formatos recogidos se limitan a la tapa blanda. Su ISBN es 9788414224168.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario. Volumen 3 en compartir materia y autoría. Se diferencia porque el título lo identifica como Volumen 2 frente a Volumen 3.",
+      "texto": "Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario. Volumen 3 continúa la secuencia que este Volumen 2. MASTER-D inicia en su numeración. La autoría coincide en Francisco Alejo Fernández y Alberto del Campo Tejedor, entre otros.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788414212257"
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3fb071853287fe4c",
+  "fuente_hash": "d2300a8a8f5b25fc",
   "origen": "meta-web"
 }

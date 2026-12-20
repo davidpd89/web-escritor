@@ -1,44 +1,46 @@
 {
   "id": "isbn-9791370623180",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara oposiciones de auxiliar administrativo y busca un manual estructurado por materias. No encaja con quien busca narrativa o ensayo general, porque Temario auxiliar administrativo/a, volm 3 pertenece a Manuales y formación.",
+      "texto": "Volm 3 identifica Temario auxiliar administrativo/a, volm 3 como tercera entrega de su serie. Quien sigue el temario de auxiliar administrativo/a de Editorial MAD lo sitúa tras el vol2.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Temario auxiliar administrativo/a, volm 3 solo consta en Tapa blanda, con 810 páginas en edición de Editorial MAD publicada el 2026-10-21. Ese volumen en castellano aguanta el subrayado y las anotaciones al margen durante meses de estudio. Al ser tapa blanda, pesa menos que la tapa dura para llevarlo a academia y consultarlo en mesa.",
+      "texto": "810 páginas en tapa blanda hacen de Temario auxiliar administrativo/a, volm 3 un volumen extenso de Editorial MAD. Varios autores lo firman en castellano, con fecha 2026-10-21, sin Kindle ni audiolibro registrados. El volm 3 cierra por numeración la secuencia tras vol2.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "fecha_publicacion",
+        "autores",
         "idioma",
-        "edicion"
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), comparte autoría de Varios autores y enfoque temático de oposición, pero este volumen se centra en auxiliar administrativo y no en fiscalidad. Frente a Administrativo/a temario 1 acceso libre, coincide en cuerpo y nivel de acceso, aunque este es el volm 3 de la serie.",
+      "texto": "Temario auxiliar administrativo/a carece de numeración frente a este volm 3, mientras Temario auxiliar administrativo/a, vol2 es la entrega inmediatamente anterior. Auxiliar cuidador temario parte especifica 2 comunidad auton cambia a auxiliar cuidador y a parte especifica.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791370623234"
+        "isbn-9791370623203",
+        "isbn-9791370623173",
+        "isbn-9791370623395"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a9cadb53f53f804",
+  "fuente_hash": "b894d50c6e12cc50",
   "origen": "meta-web"
 }

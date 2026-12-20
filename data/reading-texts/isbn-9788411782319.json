@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de clásicos que buscan a Joseph Conrad en una edición breve, de 168 páginas. No encaja con quien busca una novedad juvenil o una novela larga de narrativa contemporánea.",
+      "texto": "Joseph Conrad y 168 páginas sitúan La línea de sombra entre clásicos y narrativa contemporánea. Quien busque una novedad de autor actual o una novela muy extensa encontrará un clásico breve de otro tiempo.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 168 páginas forman un volumen corto para conservar y regalar. En Kindle se lleva en el móvil o en el lector electrónico y ocupa poco espacio frente a la edición en papel.",
+      "texto": "La línea de sombra: CLXXX, de Joseph Conrad, tiene 168 páginas en tapa dura y versión en Kindle. La edición rígida da presencia a un clásico breve pensado para guardarlo o regalarlo; el Kindle elimina el volumen y lo deja disponible en el móvil. Quien solo quiera leerlo una vez en desplazamientos no necesita cargar el tomo.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El corazón de las tinieblas (Literaturas), también de Joseph Conrad, permite comparar dos títulos del mismo autor. Amy Foster: 22 (Serie menor) comparte esa autoría, mientras La línea de sombra: CLXXX se presenta con otra numeración en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410171756",
+        "isbn-9788420477312"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a543a3ad40920651",
+  "fuente_hash": "bc2c6ef7c1571aed",
   "origen": "meta-web"
 }

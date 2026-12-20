@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee relatos de viajes y de tiempo libre y quiere acompañar a Juan J. Álvarez durante 256 páginas. No encaja con quien busque un manual científico o una guía con rutas cerradas y datos de planificación.",
+      "texto": "Encaja con quien lee viajes e historia y se siente atraído por literas y estaciones como hilo del título de Juan J. Álvarez. Se sitúa en tiempo libre y viajes, con 256 páginas, más cerca del relato de desplazamiento que de la ficción. No encaja con quien busque una novela con trama inventada o una guía de destinos con datos prácticos cerrados.",
       "evidencias": [
         "categorias",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 256 páginas sirven para leer por tramos y llevar el libro en la maleta; en Kindle se lleva entero en el móvil y facilita consultar el texto durante el trayecto. La segunda opción conviene a quien viaje ligero y la primera a quien prefiera pasar páginas en papel.",
+      "texto": "Hay tapa blanda y Kindle para las 256 páginas de Entre literas y estaciones. La tapa blanda sirve para leer en papel y dejarlo en la estantería; el Kindle permite llevarlo en el móvil o en un lector durante un viaje. Si la lectura va a ser en estaciones o trayectos, el formato digital evita cargar otro volumen.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Huesca, hija de pyrene: Un territorio siempre vivo por la atención a lugares concretos. Se diferencia porque Entre literas y estaciones remite a alojamientos y estaciones, no a un único territorio nombrado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412779127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bae112c11092eece",
+  "fuente_hash": "b712c1cbdcf6ae34",
   "origen": "meta-web"
 }

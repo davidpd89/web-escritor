@@ -4,23 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en dedicar varias sesiones a una misma obra. Sus 516 páginas se ajustan menos a quienes buscan una narración breve o prefieren la historia presentada como ensayo.",
+      "texto": "Jesús González Cieza sitúa sus andanzas en Las Indias del mar Océano en 516 páginas de novela histórica y aventuras. Quien prefiera historias breves y actuales notará la distancia de época y extensión.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 516 páginas en papel y conservar el ejemplar en una biblioteca personal. La edición Kindle facilita llevar el libro completo en un dispositivo electrónico sin cargar con el volumen físico.",
+      "texto": "516 páginas en tapa blanda o en Kindle plantean una elección práctica para una novela histórica larga. El papel de Editorial Adarve sirve para leer en casa y prestar el ejemplar; Kindle reduce el peso en desplazamientos. No hay audiolibro entre los formatos recogidos.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fdec9e8e9c2508c6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "af9f447bfb9aef5f",
+  "origen": "meta-web"
 }

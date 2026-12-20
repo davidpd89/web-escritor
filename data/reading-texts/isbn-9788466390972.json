@@ -1,56 +1,67 @@
 {
   "id": "isbn-9788466390972",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en cuestiones religiosas y espirituales. Un diálogo singular (edición limitada · Verano) (Conversaciones con Dios 1) (Campaña | Ahora por menos) pertenece a una línea de obras sobre espiritualidad, por lo que se aparta de la narrativa de aventuras o de ficción histórica.",
+      "texto": "Conversaciones con Dios 1 sitúa a quien lee en el arranque de la serie de Neale Donald Walsch, orientada a consultas sobre religión y espiritualidad. Sus 208 páginas ofrecen una puerta de entrada breve a este ciclo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publica esta edición limitada de verano en tapa blanda de bolsillo, con 208 páginas en castellano. El título identifica el volumen como el n.º 1 de Conversaciones con Dios.",
+      "texto": "Penguin Bolsillo publica Un diálogo singular (edición limitada · Verano) (Conversaciones con Dios 1) (Campaña | Ahora por menos) en castellano con 208 páginas. El registro señala su publicación el 2026-05-06 como tirada limitada de verano.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas",
+        "titulo",
         "idioma",
-        "formato_edicion"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Religión y espiritualidad articulan el marco de este primer volumen firmado por Neale Donald Walsch. El enfoque se presenta como un diálogo singular en formato de bolsillo de 208 páginas.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición se ofrece en tapa blanda de bolsillo, con una extensión de 208 páginas. Su formato físico permite llevarla consigo y volver a consultar pasajes sin depender de una pantalla. Está publicada por Penguin Bolsillo en castellano.",
+      "texto": "Tapa blanda es la única opción del catálogo para Un diálogo singular (edición limitada · Verano) (Conversaciones con Dios 1) (Campaña | Ahora por menos), con 208 páginas en castellano. Esta tirada de Penguin Bolsillo figura como libro de bolsillo con fecha de publicación del 2026-05-06. No hay edición en tapa dura ni versión digital en Kindle o audiolibro vinculada a esta referencia.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
+        "idioma",
         "editorial",
-        "idioma"
+        "edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El diálogo continúa (Conversaciones con Dios 2) (Crecimiento personal) comparte autoría con este volumen y presenta una numeración posterior dentro de Conversaciones con Dios. La solución de Dios: El poder del amor puro (Crecimiento personal) también pertenece a la obra de Neale Donald Walsch, pero centra su título en el amor.",
+      "texto": "El diálogo continúa (Conversaciones con Dios 2) (Crecimiento personal), de Neale Donald Walsch, prolonga la conversación del mismo autor hacia el crecimiento personal. En cambio, Bhagavad Gita (edición bilingüe sánscrito-español): con introducción de un profesor de la Universidad de Cambridge, de Anónimo, aporta un texto clásico con aparato introductorio académico.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466389860",
         "isbn-9788425375262",
-        "isbn-9788425375064"
+        "isbn-9788491050704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a740a3d4bddf84b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b29ae93bd7220b99",
+  "origen": "gemini-web"
 }

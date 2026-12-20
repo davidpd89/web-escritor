@@ -1,45 +1,53 @@
 {
   "id": "isbn-9786316772060",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en examinar las consecuencias de determinadas emociones desde una perspectiva espiritual. Su planteamiento religioso lo diferencia de las novelas y de los manuales de psicología clínica.",
+      "texto": "La ira, el rencor y la envidia son los tres asuntos que delimitan el interés de este libro de Abu Hamid Muhammad Al-Gazzali. El título lo identifica como el libro n.º 25 del Ihya ulum ad-din y lo sitúa entre las lecturas de reflexión religiosa sobre estas disposiciones humanas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Yerrahi publicó el 22 de enero de 2026 esta traducción al castellano de Abu Hamid Muhammad Al-Gazzali, con 176 páginas en tapa blanda. El título lo identifica como el n.º 25 del Ihya ulum ad-din, dedicado a las consecuencias perjudiciales de la ira, el rencor y la envidia. Se presenta como un volumen específico para quienes desean profundizar en estas emociones desde una perspectiva religiosa y espiritual.",
+      "texto": "El 22 de enero de 2026 es la fecha de publicación de esta traducción de Editorial Yerrahi. El ISBN 9786316772060 identifica la edición castellana de El perjuicio de la ira, el rencor y la envidia (traducción): Libro 25 del Ihya ulum ad-din.",
+      "evidencias": [
+        "fecha_publicacion",
+        "editorial",
+        "isbn13",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El perjuicio asociado a la ira, el rencor y la envidia constituye el eje de este volumen. Abu Hamid Muhammad Al-Gazzali trata estas cuestiones dentro del Ihya ulum ad-din, en un marco de religión y espiritualidad que sitúa el análisis de esas actitudes en el terreno de la reflexión religiosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 176 páginas en un volumen manejable para la lectura individual. El soporte impreso permite marcar pasajes y regresar a ellos durante sesiones de reflexión.",
+      "texto": "Con 176 páginas, El perjuicio de la ira, el rencor y la envidia (traducción): Libro 25 del Ihya ulum ad-din se ofrece en tapa blanda. Editorial Yerrahi presenta este volumen en castellano, con esa encuadernación como formato de la publicación.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El amor, el anhelo, la intimidad y la complacencia (traducción): Libro 36 del Ihya ulum ad-din pertenece a la misma obra de Abu Hamid Muhammad Al-Gazzali. Ambos títulos examinan las emociones desde la espiritualidad, aunque este volumen se concentra en sus consecuencias perjudiciales.",
+      "texto": "El amor, el anhelo, la intimidad y la complacencia (traducción): Libro 36 del Ihya ulum ad-din pertenece a la misma obra de Abu Hamid Muhammad Al-Gazzali. Mientras el libro n.º 25 se ocupa del perjuicio de la ira, el rencor y la envidia, el n.º 36 desplaza la atención hacia el amor, el anhelo, la intimidad y la complacencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -49,6 +57,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1bea6655c47a3f81",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8f12cc0864e4a1b6",
+  "origen": "copilot-web"
 }

@@ -1,39 +1,47 @@
 {
   "id": "isbn-9788418053399",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere revisar cómo el optimismo afecta a las decisiones ejecutivas, en 112 páginas de Daniel Kahneman. No encaja con quien busca ficción ni un manual paso a paso de gestión.",
+      "texto": "Las decisiones ejecutivas condicionadas por el optimismo son el centro de La falsa ilusión del éxito (Imprescindibles): Cómo el optimismo socava las decisiones ejecutivas. Daniel Kahneman aborda una cuestión situada entre la psicología y la gestión empresarial en una obra de 112 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda basta para una lectura breve de 112 páginas y para subrayar en papel. El Kindle conviene si se quiere consultar en el móvil entre reuniones.",
+      "texto": "Conecta publica La falsa ilusión del éxito (Imprescindibles): Cómo el optimismo socava las decisiones ejecutivas en tapa blanda, con 112 páginas. También existe una versión Kindle de esta obra de Daniel Kahneman. La edición impresa está escrita en castellano y tiene fecha de publicación del 2020-02-13.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Atención y esfuerzo, también de Daniel Kahneman, pero este se centra en el optimismo y las decisiones ejecutivas. Aquel, según su presentación, trata de cómo la mente distribuye sus recursos.",
+      "texto": "Ruido: Un fallo en el juicio humano (Contemporánea | Ensayo) comparte con La falsa ilusión del éxito (Imprescindibles): Cómo el optimismo socava las decisiones ejecutivas el interés por los errores de juicio. El primero identifica el fallo humano como asunto general, mientras que el segundo delimita el problema al optimismo que interviene en las decisiones ejecutivas. Daniel Kahneman figura entre los autores de ambos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388387524"
+        "isbn-9788466362184"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bf350d1a2468e75",
-  "origen": "meta-web"
+  "fuente_hash": "8544388d846802f3",
+  "origen": "copilot-web"
 }

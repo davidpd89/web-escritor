@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de misterio de Agatha Christie, en una edición con recursos didácticos según el título. Quien no necesite esos recursos puede preferir otra edición del mismo misterio.",
+      "texto": "Y no quedó ninguno (edición con recursos didácticos) combina una obra de misterio de Agatha Christie con materiales destinados a trabajar su lectura. Esta versión de Austral Editorial interesa especialmente a quienes buscan estudiar el texto y utilizar los recursos didácticos anunciados en el título.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, Kindle y audiolibro, así que la elección depende del uso y no solo del precio. La tapa blanda reúne 320 páginas y permite trabajar con los recursos didácticos en papel; Kindle facilita llevarlo y buscar pasajes en pantalla. El audiolibro sirve para seguir el misterio escuchando, aunque los recursos escritos se aprovechan mejor en papel o pantalla.",
+      "texto": "Austral Editorial publica Y no quedó ninguno (edición con recursos didácticos) en tapa blanda, con 320 páginas en castellano. El título también figura en Kindle y audiolibro, aunque la edición impresa identificada con recursos didácticos corresponde a la publicación de 2024-03-27.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La ratonera, de Agatha Christie, por compartir autora y misterio, y también con Asesinato en el campo de golf (Biblioteca Agatha Christie), de Agatha Christie. Se diferencia porque esta edición anuncia recursos didácticos en el título, está orientada a público juvenil y tiene 320 páginas. Esa orientación escolar la separa de una edición corriente de lectura.",
+      "texto": "Asesinato en el campo de golf (Biblioteca Agatha Christie) comparte con Y no quedó ninguno (edición con recursos didácticos) la autoría de Agatha Christie y el interés por el misterio. El primero identifica expresamente un asesinato vinculado a un campo de golf; el segundo destaca por incorporar recursos didácticos a su edición.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467083507",
-        "isbn-9788467065244"
+        "isbn-9788467083507"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c26aac5676599fc",
-  "origen": "meta-web"
+  "fuente_hash": "6f89247738192c55",
+  "origen": "copilot-web"
 }

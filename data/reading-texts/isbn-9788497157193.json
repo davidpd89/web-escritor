@@ -1,33 +1,37 @@
 {
   "id": "isbn-9788497157193",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La gramática de la fe (Meditaciones) se dirige a lectores adultos interesados en la espiritualidad cristiana y en textos breves de meditación religiosa. No encaja con quienes buscan ficción de entretenimiento ni con lectores que prefieran ensayos históricos o científicos sin enfoque religioso.",
+      "texto": "Roberto Pasolini firma La gramática de la fe (Meditaciones), un título breve de Editorial Ciudad Nueva. Sus 158 páginas lo sitúan como lectura de meditación, distinta de un tratado extenso sobre religión.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El único formato disponible es Tapa blanda, publicado por Editorial Ciudad Nueva en castellano el 14 de diciembre de 2026. Sus 158 páginas conforman un volumen manejable para llevar en el bolso, leer en sesiones cortas o regalar en papel.",
-      "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Al igual que La vida eterna (Mundo y cristianismo), de Roberto Pasolini, comparte autor y una extensión breve comparable. También guarda relación con No hemos sido nosotros: Sobre el sentimiento de culpa (Patmos), del mismo autor, aunque este último indaga en el sufrimiento y la culpa en un volumen más largo.",
+      "modulo": "que_formato_elegir",
+      "texto": "Roberto Pasolini firma unas meditaciones de 158 páginas que Editorial Ciudad Nueva fecha el 14 de diciembre de 2026. El volumen en castellano sale en tapa blanda y es el único formato registrado. La gramática de la fe (Meditaciones) carece de versión en Kindle y de audiolibro, así que no hay alternativa digital para esas 158 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida eterna (Mundo y cristianismo) comparte autor, Roberto Pasolini, pero su título apunta a la vida eterna y no a unas meditaciones. No hemos sido nosotros: Sobre el sentimiento de culpa (Patmos) indaga en el sufrimiento y el mal, un foco más concreto que la fe del título principal.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788413685083",
@@ -37,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22ae8646f54a14e7",
-  "origen": "gemini-web"
+  "fuente_hash": "8a8db68929d7aff2",
+  "origen": "meta-web"
 }

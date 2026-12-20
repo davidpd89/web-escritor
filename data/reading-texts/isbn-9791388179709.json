@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan ensayos en castellano y una lectura de 152 páginas. Quien busque una novela o un texto extenso puede encontrarlo menos ajustado, porque se presenta como un volumen breve de ensayo.",
+      "texto": "Noelia Ordieres sitúa Las edelweiss del Pamir (Ensayos) entre el ensayo y el viaje, para quien lee textos breves ligados a un lugar. Quien espere una guía práctica o una novela con trama seguida encontrará otro tipo de lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para leer en casa o llevar de viaje. Con 152 páginas, resulta un volumen fácil de terminar en pocas sesiones.",
+      "texto": "Noelia Ordieres firma un volumen de 152 páginas en tapa blanda, tamaño cómodo para leer por ensayos sueltos y llevarlo en un bolso sin cargar demasiado. Ediciones Trea no ofrece otra presentación entre los formatos disponibles, así que quien prefiera pantalla tendrá que optar por el papel. Para subrayar o marcar páginas de un texto breve, la tapa blanda resulta más práctica que un volumen rígido.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre literas y estaciones sugiere trayectos y estaciones, mientras que Las edelweiss del Pamir (Ensayos) nombra una flor y el Pamir en su título. Apuntes sobre México (fuera de colección) comparte la mirada viajera, pero cambia el territorio anunciado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425440397",
+        "isbn-9788410928817"
       ]
     }
   ],

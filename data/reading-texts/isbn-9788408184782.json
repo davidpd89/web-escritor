@@ -4,44 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de misterio y narrativa juvenil que quieren inicio de saga. La chica invisible, de Blue Jeans, ofrece 544 páginas en tapa blanda en castellano. No encaja con quien busque romance sin investigación o libro infantil breve.",
+      "texto": "La chica invisible pertenece al misterio juvenil de Blue Jeans y combina intriga con elementos de aventuras. Su título sitúa a una chica identificada como invisible en el centro de la propuesta narrativa. La obra está clasificada dentro del thriller y la narrativa juvenil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La chica invisible, de Blue Jeans, figura en Tapa blanda, edición de Editorial Planeta con 544 páginas en castellano. El formato libro de bolsillo hace cómoda la lectura continuada, el préstamo y la toma de notas entre casos. Con 544 páginas, es una edición manejable para inicio de saga y para guardar en estantería juvenil.",
+      "texto": "La chica invisible figura en tapa blanda, Kindle y audiolibro. La edición impresa de Editorial Planeta contiene 544 páginas en castellano y se publicó en mayo de 2020. Kindle ofrece la alternativa electrónica y el audiolibro permite escuchar esta novela de Blue Jeans.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formato_edicion",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con El puzle de cristal: 2 (Planeta), comparte autor Blue Jeans y línea misterio juvenil, cambia de primera a segunda entrega. Con El campamento (Bestseller), de Blue Jeans, mantiene autor y misterio, cambia la trama y la entrega dentro del catálogo del autor.",
+      "texto": "El puzle de cristal: 2 comparte con La chica invisible la autoría de Blue Jeans y su orientación hacia el misterio juvenil. La diferencia identificable está en sus referencias narrativas: El puzle de cristal: 2 utiliza un puzle de cristal y lleva una numeración expresa, mientras que La chica invisible centra su título en una figura femenina caracterizada por su invisibilidad.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408254966",
         "isbn-9788408205692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f980de76cb48319",
-  "origen": "meta-web"
+  "fuente_hash": "84a5d5dbb0b06237",
+  "origen": "copilot-web"
 }

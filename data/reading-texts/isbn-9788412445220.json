@@ -1,42 +1,46 @@
 {
   "id": "isbn-9788412445220",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que necesitan un manual sobre cómo hablar frente a una cámara de vídeo y trabajan con libros técnicos y de consulta. No encaja con quien busca narrativa o ensayo histórico, porque su contenido es formación práctica y consta de 234 páginas.",
+      "texto": "Media training guia para hablar frente a una camara Video (Libros tecnicos y de consulta) se centra en la formación para intervenir ante una cámara de vídeo. Marcelo Moncayo Badilla aborda esta competencia en un libro de 234 páginas integrado en una colección de textos técnicos y de consulta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única presentación recogida es Tapa blanda, de 234 páginas, editada por Editorial Amarante. Ese soporte permite tenerlo abierto junto a la cámara y subrayar pautas.",
+      "texto": "El volumen de 234 páginas de Media training guia para hablar frente a una camara Video (Libros tecnicos y de consulta) está publicado en tapa blanda. Editorial Amarante firma esta edición en castellano, fechada en noviembre de 2021. Es el formato indicado para esta referencia de Marcelo Moncayo Badilla.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "edicion",
         "editorial",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Media Training. Guía para Hablar Frente A Una Cámara De Vídeo (SIN COLECCION), de Marcelo Moncayo Badilla, se trata del mismo autor y tema, con distinto registro editorial dentro del mismo título. Frente a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, comparte la orientación práctica, pero este segundo es sobre juego colaborativo y no sobre vídeo.",
+      "texto": "Media Training. Guía para Hablar Frente A Una Cámara De Vídeo (SIN COLECCION) trata la misma competencia comunicativa que Media training guia para hablar frente a una camara Video (Libros tecnicos y de consulta): hablar ante una cámara. Ambas obras llevan la firma de Marcelo Moncayo Badilla, pero pertenecen a colecciones identificadas de forma distinta: SIN COLECCION y Libros tecnicos y de consulta.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788412038163",
-        "isbn-9791399267525"
+        "isbn-9788412038163"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0220933bdfe4bf3d",
-  "origen": "meta-web"
+  "fuente_hash": "566042f5a9094095",
+  "origen": "copilot-web"
 }

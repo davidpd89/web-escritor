@@ -1,43 +1,45 @@
 {
   "id": "isbn-9788497157216",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Humanos en la revolución digital: 23 (Ekklesia:Senderos de comunión) se dirige a lectores adultos interesados en la relación entre la transformación digital y la reflexión religiosa. Sus 170 páginas pertenecen al ámbito de la religión y la espiritualidad. Por su orientación temática, no encaja con quien busca una novela de ficción tecnológica o una guía práctica de informática.",
+      "texto": "Revolución digital y condición humana reúnen a Fernando Muraca, Paolo Ruffini, Lucio Adrian Ruiz y Candela Copparoni. Ekklesia:Senderos de comunión enmarca la lectura.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Humanos en la revolución digital pone a las personas frente a ese cambio en el volumen 23. Senderos de comunión indica el enfoque de la colección Ekklesia.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Humanos en la revolución digital: 23 (Ekklesia:Senderos de comunión) puede adquirirse en tapa blanda. La edición de Editorial Ciudad Nueva contiene 170 páginas en castellano y permite leer, subrayar y consultar el contenido directamente sobre papel. Es un formato físico que puede guardarse en una biblioteca personal o utilizarse para una lectura de estudio.",
+      "texto": "Editorial Ciudad Nueva publica 170 páginas en tapa blanda en castellano. Es el único formato disponible de este título.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Humanos en la revolución digital: 23 (Ekklesia:Senderos de comunión) puede compararse con 2050: Perspectivas para la Iglesia por su vinculación con la reflexión religiosa y los cambios contemporáneos. El libro de Fernando Muraca, Paolo Ruffini, Lucio Adrian Ruiz y Candela Copparoni sitúa la revolución digital en el centro de su título, mientras que el de Cardenal Robert Sarah plantea una perspectiva sobre el futuro de la Iglesia. Ambos comparten un ámbito religioso, pero delimitan cuestiones distintas.",
+      "texto": "Ser Iglesia en el mundo de hoy: 22 (Ekklesia, senderos de comunión) precede en numeración y comparte colección. Humanos en la revolución digital, volumen 23, se diferencia por poner el foco en las personas ante la revolución digital.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788413686349"
+        "isbn-9788497157032"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5aad5fd50a28ab8",
-  "origen": "copilot-web"
+  "fuente_hash": "f1bfff71a15dccca",
+  "origen": "meta-web"
 }

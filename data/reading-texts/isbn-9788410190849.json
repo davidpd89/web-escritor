@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En defensa de la memoria (Sin límites) se dirige a lectores interesados en la memoria, la poesía y la escritura ensayística. Elvira Sastre firma una obra de 184 páginas vinculada también al ámbito biográfico; quienes busquen una novela de aventuras o un manual técnico encontrarán un tipo de lectura diferente.",
+      "texto": "Elvira Sastre escribe en 184 páginas un texto de memorias, ensayo y poesía. Quien busque una novela o solo poemas encontrará una mezcla de registros en En defensa de la memoria (Sin límites).",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En defensa de la memoria (Sin límites) se publica en tapa dura, con 184 páginas en castellano. Su extensión permite manejarlo como un volumen relativamente breve, mientras que la cubierta rígida proporciona protección para conservarlo y facilita su presentación como regalo.",
+      "texto": "184 páginas en tapa dura se prestan al regalo y a conservar el ejemplar. Es el único formato disponible, sin tapa blanda ni Kindle.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baluarte: 1303 comparte autoría, Elvira Sastre, con En defensa de la memoria (Sin límites). La diferencia está: Baluarte: 1303 se presenta como poesía, mientras que este título reúne memorias, ensayo y poesía en 184 páginas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387745332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4a0102392e85ba7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "45a3211a17651665",
+  "origen": "meta-web"
 }

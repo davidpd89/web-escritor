@@ -4,51 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zootrópolis 2. Pequecuentos está dirigido al público infantil que busca aventuras en formato de cuento breve. Sus 28 páginas y su edición de cartón responden a una lectura corta, mientras que quienes prefieran novelas extensas encontrarán aquí una propuesta diferente.",
+      "texto": "Zootrópolis 2. Pequecuentos pertenece a la línea infantil de Disney y presenta una lectura vinculada a Zootrópolis 2. Sus 28 páginas y su edición en libro de cartón delimitan una propuesta breve dentro del catálogo de aventuras infantiles de Libros Disney.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "edicion"
+        "edicion",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Zootrópolis 2. Pequecuentos se puede leer de principio a fin en sesiones breves o compartir mediante lectura en voz alta. El libro de cartón reúne 28 páginas que permiten avanzar por el cuento sin necesidad de repartirlo en numerosas sesiones.",
+      "texto": "Zootrópolis 2. Pequecuentos se utiliza como libro de lectura infantil en formato de cartón. Sus 28 páginas reúnen el contenido de este título de Disney en un único volumen. La denominación Pequecuentos identifica la propuesta editorial, mientras que la edición de Libros Disney establece su presentación material.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Zootrópolis 2. Pequecuentos se presenta en tapa dura, con páginas de cartón y una extensión de 28 páginas. Es una edición física que permite pasar las páginas durante la lectura compartida y conservar el ejemplar para volver a utilizarlo.",
+      "texto": "Zootrópolis 2. Pequecuentos se publica en tapa dura, con páginas de cartón y una extensión de 28 páginas. Libros Disney firma la edición en castellano, identificada mediante el ISBN 9791387901158. El volumen pertenece a la oferta infantil de aventuras de Disney.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agente Stitch 5. Los roedores de Roswell comparte con Zootrópolis 2. Pequecuentos la autoría de Disney y el género de aventuras. El primero plantea un misterio intergaláctico, mientras que el segundo presenta un cuento infantil de cartón con 28 páginas.",
+      "texto": "El Rey León. Pequeños tesoros Disney y Zootrópolis 2. Pequecuentos comparten la presentación de historias Disney mediante títulos de orientación infantil. La diferencia identificable es la obra de referencia: uno remite a El Rey León y el otro a Zootrópolis 2. Frente a Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney), Zootrópolis 2. Pequecuentos se identifica como libro de cartón de 28 páginas, no como cómic de aprendizaje con letra mayúscula.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "afines_catalogo",
         "edicion",
         "numero_paginas",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387901943"
+        "isbn-9788419487704",
+        "isbn-9791387901905"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a5099bd8a4dd2db5",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

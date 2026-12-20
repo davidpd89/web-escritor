@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que siguen Una casa de locos y llegan a su entrega 13, con humor y aventuras. No es el punto de entrada para quien quiera empezar la serie desde el principio ni para quien busque un libro largo, porque tiene 96 páginas.",
+      "texto": "El humor infantil marca La Biblioteca Rosa. Una casa de locos, 13. ¡Otra vez albóndigas!, de Théo Duval. Con 96 páginas, se ajusta a quien busca una historia breve de tono cómico; no responde a las expectativas de quien quiere una novela extensa o una lectura de temática adulta.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa dura, adecuada para que un libro infantil de 96 páginas resista relecturas y pase de mano en mano. Al ser breve, también funciona como regalo sin ocupar mucho espacio en la estantería.",
+      "texto": "Hachette publica La Biblioteca Rosa. Una casa de locos, 13. ¡Otra vez albóndigas! en tapa dura y castellano, con 96 páginas. Su extensión permite leerlo en sesiones relativamente cortas y la encuadernación rígida facilita guardarlo junto a otros volúmenes de la colección. Es un libro físico para lectura o regalo.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La biblioteca rosa. Stitch, 9. Con bromas y a lo loco, de Théo Duval, comparte con La Biblioteca Rosa. Una casa de locos, 13. ¡Otra vez albóndigas! el humor, la autoría y el público infantil. El primero anuncia bromas protagonizadas por Stitch, mientras que el segundo sitúa su propuesta cómica en una casa de locos y tiene 96 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410301986"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "207cb6e5d24a8bad",
-  "origen": "meta-web"
+  "fuente_hash": "ae55b979b413e654",
+  "origen": "copilot-web"
 }

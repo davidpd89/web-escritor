@@ -1,12 +1,13 @@
 {
   "id": "isbn-9791388177019",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la magia como práctica espiritual y en libros breves de consulta. Con 128 páginas, El pequeño libro de Magiak (NUU) no encaja con quien busque una novela ni un tratado extenso sobre el tema.",
+      "texto": "Magiak es el asunto que Astrid Carvel trata en 128 páginas de religión y espiritualidad y autoayuda. No encaja con quien busque narrativa, historia o una guía técnica ajena a lo espiritual.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "categorias",
         "sinopsis_editorial"
@@ -14,15 +15,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, adecuada para un volumen de 128 páginas que se abre por partes y se guarda como libro de cabecera. Esa presentación también funciona mejor como regalo que una edición blanda de bolsillo.",
+      "texto": "Magiak, tratado por Astrid Carvel en 128 páginas, se presenta en tapa dura como objeto breve de consulta y regalo dentro de religión y espiritualidad. Ese acabado rígido ayuda si el libro va a estar a mano, abrirse por apartados cortos y convivir en la estantería con otros pequeños libros de la misma autora.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pequeño libro de los cristales: Cómo los cristales pueden guiar tu vida, de Astrid Carvel, comparte autora y serie de pequeños libros. Frente a los cristales de ese título, El pequeño libro de Magiak centra su propuesta en Magiak.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788427053564"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7a3844b4e22a918",
+  "fuente_hash": "95b9c8e09e1b270f",
   "origen": "meta-web"
 }

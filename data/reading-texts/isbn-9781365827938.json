@@ -1,42 +1,47 @@
 {
   "id": "isbn-9781365827938",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una reflexión breve sobre fe en Pensando en Dios, de Rosalva S Ruelas. No encaja con quien quiera tratado teológico extenso o ficción, porque son 42 páginas dentro de religión y espiritualidad.",
+      "texto": "Pensando en Dios se sitúa en el ámbito de la religión y la espiritualidad, con Dios como referencia expresa desde el título. Rosalva S Ruelas firma este volumen de 42 páginas en castellano, dirigido a lectores interesados en esa temática religiosa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en Tapa blanda, con 42 páginas que se leen en una tarde y se guardan en cualquier sitio. El formato blando mantiene el volumen ligero para lectura devocional ocasional.",
+      "texto": "Pensando en Dios tiene una edición de 42 páginas en tapa blanda publicada por Lulu.com. El volumen está en castellano y lleva fecha editorial del 19 de septiembre de 2015. La tapa blanda es la presentación recogida para este libro de Rosalva S Ruelas.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, Pensando en Dios comparte el ámbito de religión y espiritualidad, pero uno propone un recorrido devocional con tarjetas y el otro, con 42 páginas, ofrece una reflexión breve de Rosalva S Ruelas.",
+      "texto": "Emociones Como Fuente De Energia: Caminos para sanar las heridas del alma: 410 (El Pozo de Siquén), de Anselm Grün, comparte con Pensando en Dios su ubicación en el entorno de las lecturas espirituales. El primero anuncia un recorrido centrado en las emociones y las heridas del alma; el título de Rosalva S Ruelas sitúa el foco directamente en Dios.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9798190512571"
+        "isbn-9788429328714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "740df2588b4a8290",
-  "origen": "meta-web"
+  "fuente_hash": "8642ad424347cdd1",
+  "origen": "copilot-web"
 }

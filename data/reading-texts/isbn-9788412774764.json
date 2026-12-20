@@ -1,43 +1,50 @@
 {
   "id": "isbn-9788412774764",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual básico de la elaboración de vinos: Con ejercicios prácticos resueltos, de Antonio Madrid Vicente, encaja con quien empieza a elaborar vinos y quiere practicar con ejercicios prácticos resueltos. Sus 198 páginas piden trabajo aplicado, así que quien busque solo una cata o una lectura ligera puede quedarse fuera.",
+      "texto": "Vinos en nivel básico son el punto de partida de Antonio Madrid Vicente. El manual se centra en su elaboración e incorpora ejercicios prácticos resueltos. Está en castellano y su fecha editorial es el 16 de diciembre de 2023.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Manual básico de la elaboración de vinos organiza el contenido desde ese nivel inicial. Los ejercicios prácticos resueltos permiten comprobar las actividades propuestas. Antonio Madrid Vicente presenta el conjunto en castellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Manual básico de la elaboración de vinos: Con ejercicios prácticos resueltos, de Antonio Madrid Vicente, se ofrece en tapa blanda, fácil de consultar mientras se elaboran los vinos. Sus 198 páginas hacen que el ejemplar resulte manejable en la bodega o en casa.",
+      "texto": "198 páginas en tapa blanda publica Antonio Madrid Vicente, Editor. Manual básico de la elaboración de vinos: Con ejercicios prácticos resueltos data del 16 de diciembre de 2023. No consta versión en Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Aceitunas de mesa. Curso de formación.: Con ejercicios prácticos resueltos. (SIN COLECCION), de Antonio Madrid Vicente, Manual básico de la elaboración de vinos: Con ejercicios prácticos resueltos comparte autor y estructura con ejercicios prácticos resueltos. La diferencia está en el producto: aquí la elaboración de vinos, con 198 páginas, frente a las aceitunas de mesa.",
+      "texto": "Elaboración artesanal de quesos: Con ejercicios prácticos resueltos (SIN COLECCION) coincide en ejercicios resueltos y en tratar una elaboración. Aquí son vinos en un manual básico; allí, quesos con el calificativo artesanal.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412447453"
+        "isbn-9788412643329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93fcd3c73197a0d7",
+  "fuente_hash": "8bc3cfcfc7cbf646",
   "origen": "meta-web"
 }

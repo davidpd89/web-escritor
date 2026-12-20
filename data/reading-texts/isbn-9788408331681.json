@@ -4,58 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance juvenil que disfrutan de los ambientes universitarios sombríos y las relaciones condicionadas por secretos familiares. La presencia de un acosador, una investigación sobre muertes sospechosas y el deseo de venganza lo alejan del romance ligero.",
+      "texto": "Ophelia protagoniza una historia de amor y venganza ambientada en la Universidad Sorrowsong, una institución escocesa reservada a familias poderosas. Nightshade (Universidad Sorrowsong, 1): Edición limitada a precio especial (Colección Especial) interesa a quienes buscan relaciones marcadas por la desconfianza y secretos familiares; el título lo identifica como el n.º 1 de la serie.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de dark academia donde el suspense y la atracción romántica comparten protagonismo. El conflicto sentimental nace de la relación entre una estudiante que investiga la muerte de sus padres y el hijo del hombre al que considera responsable.",
-      "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Booket publica una edición limitada en formato de bolsillo dentro de Colección Especial. Sus 432 páginas en castellano corresponden a la primera entrega de la bilogía Universidad Sorrowsong.",
+      "modulo": "encaje_documentado",
+      "texto": "La investigación de Ophelia sobre la muerte de sus padres sostiene el misterio, mientras su relación con Alex Corbeau-Green introduce el conflicto romántico. El padre de Alex figura entre sus principales sospechosos y un acosador añade otra amenaza. Autumn Woods combina así una investigación personal con una relación que pone en cuestión los motivos de la protagonista.",
       "evidencias": [
-        "editorial",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Booket publica Nightshade (Universidad Sorrowsong, 1): Edición limitada a precio especial (Colección Especial) en enero de 2027. Esta presentación en castellano pertenece a Colección Especial y se identifica como una edición limitada a precio especial. El volumen de Autumn Woods tiene 432 páginas y formato de libro de bolsillo.",
+      "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "afines_catalogo"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en formato de bolsillo facilita el transporte de una novela de 432 páginas. Su encuadernación flexible resulta práctica para leer durante desplazamientos o repartir la lectura en sesiones breves fuera de casa.",
+      "texto": "Las 432 páginas de Nightshade (Universidad Sorrowsong, 1): Edición limitada a precio especial (Colección Especial) corresponden a la edición de bolsillo en tapa blanda de Booket. También figura Kindle entre los formatos disponibles. La primera opción identifica el volumen físico de Colección Especial; la segunda permite acceder al texto en formato electrónico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Universidad Sorrowsong 2. Daybreak continúa la historia y cierra la bilogía de Autumn Woods. Universidad Sorrowsong 1. Nightshade: Edición con cantos tintados (Ficción) ofrece la misma primera entrega con un acabado decorativo, frente al formato de bolsillo de esta edición.",
+      "texto": "Universidad Sorrowsong 2. Daybreak, de Autumn Woods, continúa la historia que Nightshade (Universidad Sorrowsong, 1): Edición limitada a precio especial (Colección Especial) inicia con la investigación de Ophelia. La diferencia es su posición narrativa: Nightshade plantea el conflicto y Daybreak se presenta como su desenlace. Ambos pertenecen a Universidad Sorrowsong.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "edicion"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408313052",
         "isbn-9788408324485"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9d5bf9b5043c187",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f84116557172a87d",
+  "origen": "copilot-web"
 }

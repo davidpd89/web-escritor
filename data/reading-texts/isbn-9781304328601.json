@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano de Mario José Varela centrada en amor y distancia. No encaja con quien quiere narrativa extensa o ensayo, por formato y tema.",
+      "texto": "El amor y las lejanías dan título a la propuesta poética de Mario José Varela. Del amor y las lejanías se presenta como un libro de poesía de 58 páginas, con una extensión acotada para quienes buscan una lectura poética breve. El título relaciona expresamente el sentimiento amoroso con la distancia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Del amor y las lejanías, de Mario José Varela consta de 58 páginas y solo figura en tapa blanda en edición de Lulu Press en castellano. Ese cuaderno de 58 páginas cabe en cualquier bolsillo y se presta bien para lectura pausada. Al ser tapa blanda sin alternativa en tapa dura ni audiolibro, prima la ligereza sobre la relectura de fondo de armario.",
+      "texto": "Lulu Press publicó Del amor y las lejanías en tapa blanda, con 58 páginas en castellano. La edición de Mario José Varela está fechada el 14 de agosto de 2013. La presentación recogida es un volumen impreso de poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "edicion",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando se quiere de veras... 2da Ed, de Edmundo Llamas comparte con Del amor y las lejanías el eje amoroso en verso breve. (B)andadas, de David Rejas Plazas se diferencia por autoría y planteamiento, aunque también figure como poesía en el catálogo.",
+      "texto": "Remembranzas Añejas: Cuando el Pasado nos Acecha con su Poesía, de Carlos Estrada Monteagudo, comparte con Del amor y las lejanías, de Mario José Varela, una presentación poética vinculada a experiencias personales. El título de Carlos Estrada Monteagudo señala expresamente el pasado y los recuerdos; el de Mario José Varela pone el acento en el amor y la distancia.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791388532122"
+        "isbn-9781387726479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "152348912cfb1579",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

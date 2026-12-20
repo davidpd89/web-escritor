@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de 312 páginas de Daniel V. Villamediana. Esa extensión pide varias sesiones y una trama desarrollada, no un relato corto. No encaja con quien busque poesía, ensayo o una lectura infantil breve.",
+      "texto": "Perro rey (Narrativa), de Daniel V. Villamediana, se sitúa en el terreno de la narrativa contemporánea según su descripción editorial. Puede interesar a lectores adultos que buscan ficción narrativa, aunque su clasificación también contempla fantasía, novela histórica y aventuras. Quien busque un género muy delimitado deberá tener presente esa amplitud temática.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace más llevadero un volumen de 312 páginas para leer fuera de casa o en transporte. Resulta práctica para avanzar por capítulos sin el peso de una cubierta rígida. Para regalarlo o releerlo mucho, conviene contar con una protección menor de la cubierta.",
+      "texto": "Perro rey (Narrativa) cuenta con una edición de 312 páginas en tapa blanda publicada por Eolas Ediciones. Es una presentación física que permite leer la obra completa y conservarla en papel. El formato disponible corresponde a esa edición, sin necesidad de elegir entre distintas encuadernaciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Perro rey (Narrativa) puede ponerse junto a Lo Prohibido: Libro 1 de la Saga de los Ancestros por su presencia en un catálogo de ficción que incluye fantasía y aventuras. La diferencia comprobable está en la autoría y la presentación: Daniel V. Villamediana firma Perro rey (Narrativa), mientras que Lori Holmes firma un título identificado como Libro 1 de una saga. Esa identificación no convierte a Perro rey (Narrativa) en parte de una serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387811303"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9e00efc7addbf221",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

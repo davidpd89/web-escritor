@@ -1,42 +1,48 @@
 {
   "id": "isbn-9781105061776",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de religión y espiritualidad interesados en Yewá dentro de la obra de Ernesto Valdés Jane. No encaja con quien busca ficción, porque Ceremonias y Caminos de Yewá consta de 98 páginas y se incluye en religión y espiritualidad.",
+      "texto": "Yewá distingue Ceremonias y Caminos de Yewá, de Ernesto Valdés Jane, en Religión y espiritualidad y Ocio y tiempo libre. Lulu.com lo publicó en castellano el 22 de noviembre de 2011. Con ISBN 9781105061776, el volumen de Yewá se puede pedir sin depender solo de la fórmula ceremonias y caminos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, edición Tapa blanda · Lulu.com con 98 páginas. Ese formato facilita tenerlo a mano para consulta y anotación junto a otros volúmenes.",
+      "texto": "98 páginas suma Ceremonias y Caminos de Yewá en tapa blanda de Lulu.com. No constan Kindle ni audiolibro entre sus formatos. Es la edición en castellano del 22 de noviembre de 2011 con ISBN 9781105061776.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al lado de Caminos de Ifá. Odi y Omolúos, de Ernesto Valdés Jane, Ceremonias y Caminos de Yewá mantiene la misma autoría y el mismo ámbito, pero se centra en Yewá. Con Ceremonia, Ritos y Ofrendas a las Posiciones, de Ernesto Valdés Jane, comparte tipo de contenido ritual, aunque cada uno aborda una figura distinta.",
+      "texto": "Ceremonias y Caminos de los Ibeyis, de Ernesto Valdés Jane, pasa de Yewá a los Ibeyis, en plural en el título. Ceremonias y Caminos de Eggun mantiene ceremonias y caminos con Eggun como nombre propio. Los tres se diferencian por ese referente, no por subtítulos distintos.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781105074141",
-        "isbn-9781105021688"
+        "isbn-9781105021800",
+        "isbn-9781257990153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2e59db8b59084e6",
+  "fuente_hash": "9966c16d8b3acda1",
   "origen": "meta-web"
 }

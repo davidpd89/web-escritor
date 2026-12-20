@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños que empiezan a leer de forma autónoma y familias que desean acompañar ese aprendizaje. Sus 80 páginas permiten avanzar hacia lecturas de mayor extensión, aunque encaja menos con lectores que ya buscan novelas infantiles largas.",
+      "texto": "Primeras lecturas nombra a quien empieza a leer y conoce a Bluey, con Taxi como tema del título. Quien aún necesita libros de cartón de pocas páginas encontrará 80 páginas seguidas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite que los pequeños lectores manipulen un ejemplar físico de 80 páginas durante sus primeras lecturas. Kindle ofrece una alternativa digital para las familias que prefieren llevar los libros infantiles en un dispositivo compatible.",
+      "texto": "80 páginas en tapa blanda de Beascoa se llevan en la mochila para practicar Primeras lecturas con Taxi. En Kindle se lee en pantalla de viaje, aunque sin papel para seguir las palabras con el dedo.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bluey. Libro juguete - Hospital. Libro de cartón con figuras extraíbles para jugar (Pequeñas manitas) comparte autoría y público infantil con este volumen de primeras lecturas. El libro del hospital combina lectura y juego mediante figuras de cartón, mientras que el del taxi se orienta al aprendizaje lector.",
+      "texto": "Bluey. Libro juguete - ¿Dónde está Bluey? (edición en español): Busca y encuentra (Pequeños curiosos) es para buscar imágenes. Primeras lecturas - Taxi se diferencia por su extensión de 80 páginas orientada a leer.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788448870355",
         "isbn-9788448870812",
         "isbn-9788448872823",
-        "isbn-9788448874292"
+        "isbn-9788448867775",
+        "isbn-9788448867492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "abac47863a71a0b8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

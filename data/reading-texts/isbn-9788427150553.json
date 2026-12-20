@@ -1,39 +1,45 @@
 {
   "id": "isbn-9788427150553",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera tener cada día del año 2027 a mano en un taco dedicado al Corazón de Jesús. Sus 365 páginas corresponden a un uso diario y devocional, así que no encaja con quien busque una novela o un libro de lectura seguida.",
+      "texto": "Clásico identifica esta versión frente a la Grande con Imán dentro del Taco Calendario del Corazón de Jesús - Clásico - 2027. Ediciones Mensajero lo sitúa en Ocio y aficiones y en Religión y espiritualidad. Lo firman Varios autores y su fecha editorial es 2026-07-01.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo",
+        "editorial",
+        "categorias",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para arrancar cada día una hoja del taco de 365 páginas. Su tamaño clásico se coloca bien en un rincón fijo de la casa o del despacho y se consulta a diario.",
+      "texto": "365 páginas en tapa blanda forman Taco Calendario del Corazón de Jesús - Clásico - 2027. Ediciones Mensajero lo publica en castellano en esa presentación.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Taco Calendario del Corazón de Jesús - Grande con Imán - 2027 comparte el mismo año y la misma devoción, con un formato grande pensado para verlo a distancia. La versión clásica de Taco Calendario del Corazón de Jesús - Clásico - 2027 resulta más discreta para un espacio reducido.",
+      "texto": "Taco Calendario del Corazón de Jesús - Grande con Imán - 2027 comparte advocación y año con Taco Calendario del Corazón de Jesús - Clásico - 2027. Calendario cachorritos 2027 (Calendarios y agendas) se aparta hacia los cachorritos de su título.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788427150607"
+        "isbn-9788427150607",
+        "isbn-9788448049317"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ac8745d83fcefcc",
+  "fuente_hash": "4ad9a127ff8f92e9",
   "origen": "meta-web"
 }

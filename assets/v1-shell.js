@@ -359,9 +359,13 @@
 
     const position = (link) => {
       const r = link.getBoundingClientRect();
+      // Inside the drawer the dialog clips the panel: keep it within its box,
+      // narrowing it when the box is smaller than the panel (320px phones).
+      const box = link.closest('dialog[open]')?.getBoundingClientRect() || { left: 0, right: window.innerWidth };
+      panel.style.maxWidth = `${Math.round(box.right - box.left - 16)}px`;
       const w = panel.offsetWidth;
       const h = panel.offsetHeight;
-      const left = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), window.innerWidth - w - 8);
+      const left = Math.min(Math.max(box.left + 8, r.left + r.width / 2 - w / 2), box.right - w - 8);
       const below = r.bottom + 8;
       const top = below + h <= window.innerHeight - 8 ? below : Math.max(8, r.top - h - 8);
       panel.style.left = `${Math.round(left)}px`;
@@ -463,7 +467,9 @@
       });
       list.append(copy);
       panel.append(address, list, status);
-      document.body.append(panel);
+      // Dentro de un <dialog> modal (el cajón), el body queda inerte por
+      // debajo de la capa superior: el selector va dentro del diálogo.
+      (link.closest('dialog[open]') || document.body).append(panel);
       position(link);
       list.querySelector('.mail-chooser__item')?.focus({ preventScroll: true });
     };
@@ -816,12 +822,9 @@
   function scheduleHomeEditorialFallback() {
     setTimeout(() => {
       if (root.dataset.homeEditorialV3 === 'true') return;
-      const style = document.createElement('style');
-      style.textContent = 'html.v1[data-lrb-home="true"]:not([data-home-editorial-v3="true"]) .river-grid,'
-        + 'html.v1[data-lrb-home="true"]:not([data-home-editorial-v3="true"]) .promo-band,'
-        + 'html.v1[data-lrb-home="true"]:not([data-home-editorial-v3="true"]) #faq,'
-        + 'html.v1[data-lrb-home="true"]:not([data-home-editorial-v3="true"]) #newsletter{visibility:visible}';
-      document.head.append(style);
+      // Un atributo, no un <style> inyectado: la regla que lo usa va en el <style>
+      // inline de la página (con su hash en el CSP), así funciona sin 'unsafe-inline'.
+      root.dataset.homeFallback = 'true';
     }, 5000);
   }
 

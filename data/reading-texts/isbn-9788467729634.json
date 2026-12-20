@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susaeta - Caperucita Roja encaja con público infantil que busca fantasía en formato corto. La Adaptación de Sara Torrico ocupa 32 páginas, así que no encaja con quien busque una historia desarrollada en muchas sesiones.",
+      "texto": "Susaeta - Caperucita Roja está destinada al público infantil mediante una adaptación del cuento de Caperucita Roja. Adaptación de Sara Torrico firma esta versión, publicada por Susaeta Ediciones en un volumen breve de 32 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Susaeta - Caperucita Roja aparece en tapa dura, con edición de Susaeta Ediciones en castellano. Sus 32 páginas dan un cuento muy breve, con rigidez suficiente para manipularlo y guardarlo junto a otros títulos infantiles. Es una opción física de estantería, no de lectura en pantalla.",
+      "texto": "Susaeta - Caperucita Roja se ofrece en tapa dura, tapa blanda y audiolibro. La edición de Susaeta Ediciones descrita para este título tiene 32 páginas en tapa dura y está publicada en castellano. La tapa blanda cambia la encuadernación y el audiolibro ofrece una versión sonora de la adaptación.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "edicion",
         "editorial",
-        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La bella durmiente comparte Adaptación de Sara Torrico y el ámbito del cuento fantástico infantil. La diferencia principal es la historia nombrada, Caperucita Roja frente a La bella durmiente.",
+      "texto": "La bella durmiente comparte con Susaeta - Caperucita Roja la firma de Adaptación de Sara Torrico y su relación con los cuentos infantiles tradicionales. La bella durmiente identifica a una protagonista asociada al sueño, mientras que Susaeta - Caperucita Roja presenta el cuento de Caperucita Roja en una edición de Susaeta Ediciones.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias",
-        "titulo"
+        "editorial",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788467729658"
@@ -40,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b5316c7f35d444f",
-  "origen": "meta-web"
+  "fuente_hash": "c920eec8de270b41",
+  "origen": "copilot-web"
 }

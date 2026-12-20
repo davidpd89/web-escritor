@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788410255425",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un cómic breve en castellano, con el plástico como asunto central ya en el título. Sus 104 páginas lo dejan fuera para quien espera una novela larga o una lectura solo de texto.",
+      "texto": "Feti y el plástico indestructible: 14 (Comics) encaja con lectores infantiles que disfrutan de las aventuras narradas mediante viñetas y sienten curiosidad por el plástico. Su extensión de 104 páginas permite repartir la lectura en varias sesiones. Se aleja de quienes prefieren relatos escritos exclusivamente en prosa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato ligero para llevar y leer de una sentada por sus 104 páginas. Quien prefiera leer en el móvil o escuchar tendrá que asumir ese ejemplar en papel de Pol·len Edicions.",
+      "texto": "La edición en tapa blanda reúne 104 páginas de cómic en un volumen manejable para la lectura infantil. El soporte impreso permite recorrer las viñetas, volver a páginas anteriores y compartir la lectura sin necesidad de utilizar una pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Feti y el plástico indestructible: 14 (Comics) comparte con Toy Story (Manga) (Manga Kodomo) el uso de la narrativa gráfica. La diferencia temática que sugieren sus títulos está en el protagonismo del plástico en la obra de Neus Cáceres y de los juguetes en la segunda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387920586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8413e9b30a48626d",
-  "origen": "meta-web"
+  "fuente_hash": "f42178bd360f684a",
+  "origen": "chatgpt-web"
 }

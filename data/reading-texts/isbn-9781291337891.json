@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores interesados en el oficio de escribir desde una mirada ensayística breve. No es una novela ni un manual práctico, sino Autores al borde de un ataque de nervios, de Víctor M. Fernández Molina, con 64 páginas.",
+      "texto": "Víctor M. Fernández Molina escribe sobre autores en Autores al borde de un ataque de nervios. Es un ensayo breve, de 64 páginas, publicado por Lulu.com en 2013. El isbn registrado es 9781291337891.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Autores al borde de un ataque de nervios, de Víctor M. Fernández Molina, solo consta en Tapa blanda, con 64 páginas, edición de Lulu.com del 22 de marzo de 2013. Por su extensión breve en castellano se lee de una sentada, se subraya rápido y se presta sin peso en la mochila.",
+      "texto": "64 páginas en tapa blanda componen la edición de Lulu.com, fechada en 2013-03-22. Autores al borde de un ataque de nervios no consta en Kindle ni audiolibro. Su isbn es 9781291337891.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "fecha_publicacion",
-        "idioma"
+        "titulo",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede ponerse al lado de (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), que también es ensayo pero de tradición filosófica. La diferencia está en el objeto: aquí el foco son los autores y su nerviosismo, allí Kant.",
+      "texto": "Aprende a escribir: Métodos, disciplinas y talentos de los grandes autores contemporáneos (Lengua y Comunicación) también gira en torno a autores. Autores al borde de un ataque de nervios lo hace desde el ataque de nervios del título, no desde un método.",
       "evidencias": [
         "afines_catalogo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788431340995"
+        "isbn-9788410214484"
       ]
     }
   ],

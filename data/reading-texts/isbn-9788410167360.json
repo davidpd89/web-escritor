@@ -1,43 +1,42 @@
 {
   "id": "isbn-9788410167360",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita una versión en lectura fácil en castellano y maneja textos extensos. La obra consta de 4000 páginas y la editorial la incluye en derecho. No encaja con quien busca novela.",
+      "texto": "Version Lectura Facil es la clave de esta Constitucion Español, pensada para leer el texto constitucional en esa versión señalada en el título. Se clasifica en derecho y su fecha editorial es 2026-02-10.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "idioma",
-        "editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda (Bunko), sus 4000 páginas están pensadas para consulta intensiva y transporte en formato de bolsillo editorial. Al ser el único formato disponible, concentra todo el texto legal en un solo volumen manejable de Ediciones Cinca.",
+      "texto": "Tapa blanda (Bunko) y 4000 páginas constan en la presentación de Ediciones Cinca registrada con 9788410167360. No aparece otro soporte, así que esa combinación de encuadernación y extensión es la que hay que valorar.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte familia jurídica con Constituciones fundacionales del Perú: 49 (Leyes), de Varios autores, aunque uno es la versión española en lectura fácil y el otro recopila textos peruanos. Con Constitución cubana de 2019: 166 (Leyes) coincide en ser constitución nacional, con distinto país y edición.",
+      "texto": "Constitución Española. Edición bilingüe español-aranés (La Norma al Día) comparte el texto constitucional español y la autoría de Varios autores. Constitucion Español, La.:Version Lectura Facil se diferencia por su Version Lectura Facil, frente a la edición bilingüe español-aranés.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498161427",
-        "isbn-9788498166668"
+        "isbn-9788434031609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65898455e112334e",
+  "fuente_hash": "8811d5139e861474",
   "origen": "meta-web"
 }

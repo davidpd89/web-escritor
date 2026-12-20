@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paradise Kiss Glamour Edition 03, de Ai Yazawa, encaja con quien sigue la serie y quiere avanzar en la trama en 300 páginas. El título lo identifica como el n.º 03, por lo que no funciona como punto de entrada sin los tomos anteriores.",
+      "texto": "Paradise Kiss Glamour Edition 03 lleva en su título el número 03 de la colección Glamour Edition. La obra de Ai Yazawa pertenece al cómic vinculado al romance y está editada en castellano. Su numeración permite situarla respecto a los volúmenes 01 y 02 de esta misma presentación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Paradise Kiss Glamour Edition 03, de Ai Yazawa, solo se ofrece en Tapa blanda. La edición de Editorial Ivrea, con 300 páginas, repite el formato de los volúmenes previos y completa la serie en papel. El título lo identifica como el n.º 03, por lo que conviene guardarlo en orden junto a los dos anteriores.",
+      "texto": "Con 300 páginas en tapa blanda, Paradise Kiss Glamour Edition 03 pertenece a la edición en castellano de Editorial Ivrea. Su publicación está fechada el 16 de febrero de 2022 y el ejemplar se identifica con el ISBN 9788419185662.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nana nº 02/07: 2 (Manga Shojo), también de Ai Yazawa, comparte autora y registro romántico con Paradise Kiss Glamour Edition 03. La diferencia está en la serie y en sus personajes, por lo que conviene no mezclar continuidades.",
+      "texto": "Paradise Kiss, Glamour Edition 02 comparte colección y autora con Paradise Kiss Glamour Edition 03. Sus títulos los identifican como los volúmenes 02 y 03, respectivamente. Paradise Kiss, Glamour Edition 04 (Español) mantiene la misma denominación Glamour Edition, pero su título señala el número 04, posterior al 03.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788411619011"
+        "isbn-9788419096722",
+        "isbn-9788419306722"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7310c2bf2ddbf3e7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

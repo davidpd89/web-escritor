@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que quieren una primera aproximación a La Natividad en Navidad con texto muy breve. No encaja con quien busca relato navideño largo, porque son 8 páginas de Susaeta Ediciones para infantil.",
+      "texto": "La Natividad dentro de Mi primera Navidad es el tema infantil de este título de Susaeta Ediciones. Se cuenta en 8 páginas de libro de cartón.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro de cartón de 8 páginas de Mi primera Navidad: cada apertura de Susaeta - La Natividad (Mi primera Navidad) muestra una escena para nombrar y señalar. El adulto lee el nombre y el niño toca la figura y repite.",
+      "texto": "Nombrar quién aparece en la Natividad y avanzar una página cada vez ordena la lectura compartida. Las 8 hojas de cartón permiten volver al inicio y repetir los nombres en el mismo orden. Mi primera Navidad sitúa esa repetición en la primera celebración.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Ya viene Papá Noel (Mi primera Navidad) comparte serie, pero su centro es la llegada de Papá Noel. Susaeta - Feliz Navidad (Mi primera Navidad) se queda en el saludo navideño. Susaeta - La Natividad (Mi primera Navidad) se diferencia de ambos por contar la Natividad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410849457",
+        "isbn-9788410849471"
       ]
     },
     {
@@ -30,21 +43,12 @@
         "titulo",
         "editorial"
       ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte colección y material con A dormir (Abrazalibro) y con A rodar, ambos de Susaeta Ediciones en formato resistente. La Natividad (Mi primera Navidad) trata un tema de religión y espiritualidad navideña, mientras A rodar propone acción con interruptores.",
-      "evidencias": [
-        "afines_catalogo",
-        "categorias"
-      ],
-      "enlaces": [
-        "isbn-9791370340629",
-        "isbn-9791370344283"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "d9142a9972b39fe5",
   "origen": "meta-web"

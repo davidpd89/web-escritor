@@ -4,38 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y diseño y en el libro de artista vinculado a la IA, como indica su título. Quien busque una novela, un manual práctico o una lectura infantil encontrará aquí otro tipo de objeto editorial, de 360 páginas.",
+      "texto": "El cruce entre libro de artista e inteligencia artificial que plantea Osvaldo Cibils encaja con lectores atraídos por la experimentación visual; no sirve a quien busque un manual convencional ni ficción lineal. Sus 360 páginas en Lulu Press piden paciencia ante propuestas poco habituales.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Lulu Press. Con 360 páginas, ese formato permite hojearlo y transportarlo con menos peso que una edición rígida, aunque conviene protegerlo si se consulta con frecuencia.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La comparación más cercana es Dibujos línea fina: (libro de artista compilado de dibujos grafito 0.5B sobre papel), también de osvaldo cibils y también presentado como libro de artista. Se diferencia de 100 historias breves sobre diseño, de Cristóbal Páez, porque este título se centra en la IA según su propio subtítulo.",
+      "modulo": "que_formato_elegir",
+      "texto": "Pensó durante 6s Sí 2026: (libro de artista IA libro de texto) se ofrece únicamente en tapa blanda, con 360 páginas editadas por Lulu Press. Carece de versiones en tapa dura, Kindle o audiolibro, así que su uso queda ligado al ejemplar impreso.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9781471068218",
-        "isbn-9788419555601"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48bb1aff985e065d",
-  "origen": "meta-web"
+  "fuente_hash": "23a033f1c7be1bcb",
+  "origen": "gemini-web"
 }

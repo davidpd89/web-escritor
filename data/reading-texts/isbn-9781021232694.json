@@ -1,41 +1,43 @@
 {
   "id": "isbn-9781021232694",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere conocer la regla de San Agustín y las constituciones para las Hermanas Religiosas de la Visitación. Quien busque una biografía de San Agustín o una novela conventual no encontrará aquí ese contenido.",
+      "texto": "Normativa monástica y constituciones destinadas a las Hermanas Religiosas de la Visitación centran este volumen atribuido a Anónimo. Responde al interés de investigadores o comunidades por el derecho canónico y la vida consagrada.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe la tapa blanda de Legare Street Press, publicada el 2023-07-18, con 472 páginas en castellano. El volumen recoge la regla de San Agustín y las constituciones para las Hermanas Religiosas de la Visitación, un conjunto que pide lectura pausada y consulta repetida. En casa, el grosor se compensa con la posibilidad de volver a cada norma sin depender de una pantalla.",
+      "texto": "Volumen en tapa blanda de Legare Street Press con 472 páginas, único formato indicado para la edición del 18 de julio de 2023. No figuran alternativas en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Epístolas Católicas De Santiago, San Pedro, San Juan Y De San Judas Tadeo, de Anónimo, Regla De San Agustín Y Constituciones Para Las Hermanas Religiosas De La Visitación... recoge una regla y unas constituciones. Las epístolas son cartas, mientras este título establece normas para las Hermanas Religiosas de la Visitación.",
+      "texto": "Con Curso Superior De Religion comparte autoría anónima y temática religiosa, pero adopta forma de regla y constituciones en lugar de manual doctrinal. Respecto a Epístolas Católicas De Santiago, San Pedro, San Juan Y De San Judas Tadeo, cambia el corpus escriturístico por disposiciones de gobierno interno.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9781021250063",
         "isbn-9781021293022"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "590fc77510b95997",
-  "origen": "meta-web"
+  "fuente_hash": "5e02360911335b4e",
+  "origen": "gemini-web"
 }

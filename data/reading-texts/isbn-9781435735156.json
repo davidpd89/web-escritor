@@ -1,42 +1,46 @@
 {
   "id": "isbn-9781435735156",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Religión y espiritualidad y mensajes canalizados de El Morya. El título lo identifica como el n.º II. No encaja con quien busca ficción convencional o estudio académico de religiones. Emilios De El Morya - Libro II, de Marilya PC, requiere interés previo por el tema.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 206 páginas permiten subrayar y prestar. En Kindle se lleva completo para lectura en movilidad. Ambos están listados, con edición Tapa blanda · Lulu.com.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Emilios De El Morya - Libro I, del mismo Marilya PC, comparte autoría y materia, pero Libro II continúa la serie. Frente a El Código Bob Marley, también de Marilya PC, ambos pertenecen a Religión y espiritualidad, aunque uno gira en torno a El Morya y el otro en torno a Bob Marley.",
+      "texto": "El título Emilios De El Morya - Libro II identifica este volumen de Marilya PC como el libro II. Su temática editorial pertenece a religión y espiritualidad, con presencia también del ámbito del tiempo libre. En el catálogo figura Emilios De El Morya - Libro I como título relacionado.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Lulu.com ofrece Emilios De El Morya - Libro II en tapa blanda y Kindle. El volumen impreso reúne 206 páginas en castellano y corresponde a una edición con fecha de publicación 2008-07-01. Kindle es la otra modalidad de lectura incluida entre sus formatos.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Emilios De El Morya - Libro I comparte con Emilios De El Morya - Libro II la autoría de Marilya PC y la identificación Emilios De El Morya. El primero lleva la indicación Libro I y el segundo, Libro II; ambos se sitúan en el ámbito de religión y espiritualidad. La numeración de los títulos es la diferencia que permite distinguirlos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9781435735132",
         "isbn-9781435735163"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d12f6a7f71ed596c",
-  "origen": "meta-web"
+  "fuente_hash": "59de1444136ec35c",
+  "origen": "copilot-web"
 }

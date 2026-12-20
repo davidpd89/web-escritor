@@ -1,40 +1,40 @@
 {
   "id": "isbn-9788416232475",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara certificados de profesionalidad en ofimática y necesita bases de datos relacionales según José Luis Sánchez Fernández. No encaja con quien busque narrativa o ensayo general, porque el libro pertenece a manuales y formación y consta de 194 páginas.",
+      "texto": "José Luis Sánchez Fernández enseña Aplicaciones informáticas de bases de datos relacionales dentro de Ofimática y CERTIFICADOS DE PROFESIONALIDAD. Es formación práctica en bases de datos relacionales para quien cursa esa certificación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 194 páginas pensadas para trabajar con ejercicios y capturas de pantalla. El blando permite abrir el volumen junto al teclado y subrayar procedimientos.",
+      "texto": "194 páginas forman la edición de Ediciones Rodio en tapa blanda. No consta versión digital entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, Aplicaciones informáticas de bases de datos relacionales. Ofimática: 1 (CERTIFICADOS DE PROFESIONALIDAD) comparte familia formativa, pero uno enseña bases de datos relacionales y el otro gestión del talento y transformación digital. Cambia el contenido técnico.",
+      "texto": "Aplicaciones informáticas de tratamiento de textos: 1 (CERTIFICADOS DE PROFESIONALIDAD), de Varios autores, comparte serie y aplicaciones informáticas, pero trata textos frente a bases de datos relacionales. Análisis multivariante de datos: Aplicaciones con Python, de César Pérez López, también trabaja datos, aunque con Python en el título.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388334726"
+        "isbn-9788416745173",
+        "isbn-9791387803063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5f75844f962f01a",
+  "fuente_hash": "cc310af6cffaa334",
   "origen": "meta-web"
 }

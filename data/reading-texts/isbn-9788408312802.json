@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No sé. Y otras certezas (Ensayo), de Andoni Luis Aduriz, encaja con quien lee ensayo vinculado a la cocina y al tiempo libre. No encaja con quien busca únicamente recetas paso a paso para cocinar en casa.",
+      "texto": "Reflexiones gastronómicas de Andoni Luis Aduriz articulan No sé. Y otras certezas (Ensayo), un volumen de 384 páginas entre cocina y ensayo. Quien busque un recetario paso a paso o una lectura ligera de pocas páginas no encontrará aquí lo que busca.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 384 páginas de No sé. Y otras certezas (Ensayo) se manejan como un volumen flexible para leer y subrayar. En Kindle se puede llevar y consultar en el móvil sin cargar el ejemplar en papel.",
+      "texto": "En tapa blanda con Planeta Gastro, sus 384 páginas ofrecen un ejemplar físico amplio para subrayar y volver atrás. En Kindle, el mismo volumen cabe entero en el móvil o en el lector para leerlo en viajes.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dialoga con Bajar el soufflé: Esto no es un libro de cocina, es el libro de un cocinero (Ensayo), de Diego Guerrero, en el cruce entre oficio culinario y ensayo, con distinta voz. Respecto a De Lentejas y caviar: Apuntes sobre las tensiones en la gastronomía contemporánea, de Jorge Guitián, comparte el tema gastronómico pero difiere en autoría.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408327172",
+        "isbn-9788419483812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "219d7520fb2c86f3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

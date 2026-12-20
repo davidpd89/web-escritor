@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410859715",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a juristas, abogados y estudiantes que buscan una recopilación integral del pensamiento de Eduardo García de Enterría. No es apto para lectores que busquen entretenimiento generalista ni textos divulgativos sin rigor técnico jurídico.",
+      "texto": "Eduardo Garcia de enterria. Obra juridica completa reúne, según su título, la producción jurídica de Eduardo García de Enterría. Su alcance como obra completa la sitúa en el terreno del estudio del Derecho y de la consulta de los escritos jurídicos del autor, en lugar de centrarse en una única cuestión normativa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,19 +13,22 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona directamente con «Abogacía Internacional: Nuevos horizontes de una profesión global», de Ana Fernández Pérez, aunque aquel se centra en la práctica global. También resuena con «Acoso en el trabajo: Guía práctica para trabajadores, mandos y empresas», de José Luis Efraín Zeballos, pero este último aborda casos laborales concretos y protocolos de actuación.",
+      "texto": "Obra jurídica completa es el título más próximo a Eduardo Garcia de enterria. Obra juridica completa, ya que ambos identifican una recopilación de escritos jurídicos de Eduardo García de Enterría. La edición de Aranzadi de Eduardo Garcia de enterria. Obra juridica completa se presenta en tapa blanda y tiene fecha de publicación del 2026-11-04; el título afín permite localizar otra referencia a la producción jurídica del mismo autor.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9791388078644",
-        "isbn-9791399320732"
+        "isbn-9788425921551"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9521ddf27e24f08",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "fuente_hash": "b7e27ec57b7bc7a4",
+  "origen": "copilot-web"
 }

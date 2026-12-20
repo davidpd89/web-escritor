@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Alice Kellen que ya conocen la primera parte y quieren continuar la historia en Todo lo que somos juntos: 2, pues el título lo identifica como el n.º 2. Quien no haya leído la entrega anterior empezará la historia a medias.",
+      "texto": "Todo lo que somos juntos: 2 pertenece al romance y lleva la firma de Alice Kellen. Sus 384 páginas encajan con lectores adultos que buscan una novela sentimental de extensión media. Quien busque aventuras, misterio o una historia ajena a las relaciones románticas encontrará aquí un enfoque diferente; el título identifica la obra con el número 2.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 384 páginas resultan fáciles de llevar y de retomar en trayectos; en Kindle se lleva entero en el móvil. El audiolibro permite seguir la historia sin tener el libro delante, por ejemplo mientras se camina o se hacen tareas.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Deja que ocurra: Todo lo que nunca fuimos + Todo lo que somos juntos (Planeta), de Alice Kellen, comparte la misma historia, pero aquel volumen reúne las dos partes y este solo contiene la segunda. Frente a Donde todo brilla (Novela), de Alice Kellen, comparte autora y registro romántico, aunque aquella novela se lee de forma independiente.",
+      "modulo": "que_formato_elegir",
+      "texto": "Todo lo que somos juntos: 2 ofrece tres formas de lectura: tapa blanda, Kindle y audiolibro. La edición física de Editorial Planeta tiene 384 páginas y permite leer sin dispositivos; Kindle facilita llevar el texto en formato digital y el audiolibro permite escucharlo. La elección depende de si se prefiere manejar un libro, leer en pantalla o escuchar la narración.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Deja que ocurra: Todo lo que nunca fuimos + Todo lo que somos juntos es la comparación más directa, porque incluye en su título la misma obra de Alice Kellen. La diferencia está en el contenido anunciado: Todo lo que somos juntos: 2 tiene 384 páginas y se presenta como título individual, mientras que Deja que ocurra reúne dos obras en un mismo volumen. Ambos pertenecen al romance y comparten autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408317074",
-        "isbn-9788408283850"
+        "isbn-9788408317074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e061a6ce21b25a20",
-  "origen": "meta-web"
+  "fuente_hash": "6a318a739b427c90",
+  "origen": "copilot-web"
 }

@@ -1,43 +1,40 @@
 {
   "id": "isbn-9781291076714",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia análisis clínico y necesita Alteraciones leucocitarias y pruebas de laboratorio para repasar leucocitos. Con 95 páginas en castellano y clasificación en ciencia, no encaja con quien busca divulgación general o narrativa médica.",
+      "texto": "Leucocitarias es la precisión que distingue este manual de 2012 sobre alteraciones y pruebas de laboratorio. Responde a un estudio centrado en los leucocitos dentro de manuales y formación. Ese foco lo separa de los títulos plaquetario y renal.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Alteraciones leucocitarias y pruebas de laboratorio ofrece 95 páginas manejables para subrayar protocolos y llevar al laboratorio como apunte. Editado por Lulu.com en castellano e incluido en ciencia, es el único formato recogido y sirve de consulta rápida entre pruebas.",
+      "texto": "Lulu.com reúne 95 páginas en tapa blanda. Kindle y audiolibro no figuran como formatos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "editorial",
-        "idioma",
-        "categorias",
+        "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte enfoque de laboratorio con Alteraciones de los hematíes y técnicas de laboratorio y Alteraciones plaquetarias y pruebas de laboratorio. Los tres abordan alteraciones celulares y pruebas; cambian el tipo celular analizado y las técnicas descritas.",
+      "texto": "Alteraciones plaquetarias y pruebas de laboratorio comparte esquema y autora, pero cambia los leucocitos por las plaquetas. Grupo sanguíneo y pruebas pretransfusionales se aparta hacia el grupo sanguíneo y la transfusión.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781291081534",
-        "isbn-9781291064919"
+        "isbn-9781291064919",
+        "isbn-9781291053210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2aa3bef32e9d27b9",
+  "fuente_hash": "9bdddec3b6611c10",
   "origen": "meta-web"
 }

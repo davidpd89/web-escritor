@@ -4,11 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que empiezan a familiarizarse con los libros mediante sesiones breves de lectura compartida. Sus 12 páginas de cartón responden a un uso diferente del que buscan quienes ya disfrutan de cuentos extensos con una trama desarrollada.",
+      "texto": "Cucú, ¡tras! y el espejito del subtítulo definen este libro infantil de Susaeta Ediciones. Sus 12 páginas en libro de cartón se dirigen a la etapa de aparecer y esconderse jugando.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
         "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Eres muy especial (Espejito) comparte el espejito, pero su centro es el mensaje eres muy especial. Susaeta - Animales del bosque (Dame un abrazo) cambia ese recurso por los animales del bosque y el abrazo del subtítulo. Frente a ambos, Susaeta - Cucú, ¡tras! (Espejito) organiza el juego en torno a aparecer y esconderse.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370342029",
+        "isbn-9791370342777"
       ]
     },
     {
@@ -28,24 +41,14 @@
         "edicion",
         "idioma"
       ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y público infantil con A rodar, aunque propone una temática vinculada al juego del cucú frente a la interacción mediante interruptores del otro título. También se diferencia de Animales, que reúne seis narraciones ilustradas protagonizadas por animales.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791370344283",
-        "isbn-9791370341589"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "como_se_utiliza: repite otro bloque",
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: como_se_utiliza, que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "81edc0bc4d26e258",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

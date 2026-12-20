@@ -1,39 +1,42 @@
 {
   "id": "isbn-9788427150607",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera un calendario de taco para 2027 dedicado al Corazón de Jesús y colocarlo en un lugar visible. Sus 365 páginas se usan día a día, así que no encaja con quien busque una novela o un libro de lectura seguida.",
+      "texto": "El Corazón de Jesús centra este taco grande con imán para 2027, pensado para seguir el año día a día desde esa devoción. Varios autores firman un calendario de Ediciones Mensajero, no un libro de lectura continuada.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para arrancar cada día una de sus 365 páginas. La versión grande con imán se sujeta mejor en una superficie metálica y se consulta a distancia.",
+      "texto": "365 páginas componen el Taco Calendario del Corazón de Jesús - Grande con Imán - 2027 en tapa blanda. Ediciones Mensajero lo publica en castellano con ese único formato registrado.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Taco Calendario del Corazón de Jesús - Clásico - 2027 comparte el mismo año y la misma devoción, en un tamaño clásico para un espacio reducido. La versión grande con imán de Taco Calendario del Corazón de Jesús - Grande con Imán - 2027 se distingue por verse mejor y fijarse sin ocupar la mesa.",
+      "texto": "Taco Calendario del Corazón de Jesús - Clásico - 2027 comparte devoción y año, pero su título lo presenta como clásico frente a esta versión grande con imán. Calendario Románico 2027 - Pared (Calendarios de pared) cambia el taco por el formato de pared y el tema románico.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427150553"
+        "isbn-9788427150553",
+        "isbn-9788427150690"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c522fedfc9377903",
+  "fuente_hash": "35cf5f8b93bf9c11",
   "origen": "meta-web"
 }

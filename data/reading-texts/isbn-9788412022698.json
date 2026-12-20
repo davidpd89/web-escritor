@@ -1,42 +1,45 @@
 {
   "id": "isbn-9788412022698",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y diseño que quieren un diario urbano sobre Tokyo firmado por Ignacio De Tomás. Tiene 121 páginas y se presenta como diario, no como novela; quien busque personajes, diálogo y una trama seguida encontrará otro tipo de lectura, más cercana a hojear y mirar que a seguir una historia.",
+      "texto": "Tokyo - Diario Urbano: 1 se centra en Tokyo desde una perspectiva vinculada al arte y el diseño. Ignacio De Tomás presenta la obra como un diario urbano, una denominación que sitúa la ciudad en el centro de su planteamiento. El título identifica el volumen con el número 1.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, de Editorial Amarante. Con 121 páginas, se hojea con comodidad en papel y se guarda sin ocupar mucho espacio.",
+      "texto": "Tokyo - Diario Urbano: 1 se publica en tapa blanda, con 121 páginas en castellano. Editorial Amarante firma esta edición de mayo de 2019, escrita por Ignacio De Tomás. El volumen aparece identificado como diario urbano y conserva esa denominación en su título.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 100 historias breves sobre diseño por compartir el interés por el diseño. Frente a 100 fotografías que remueven la conciencia, este se presenta como diario urbano y lleva la firma de Ignacio De Tomás.",
+      "texto": "Diario de obra, de Lucila Bodelón, comparte con Tokyo - Diario Urbano: 1 el formato anunciado de diario y su relación temática con espacios construidos. La diferencia está en el ámbito señalado por cada título: Ignacio De Tomás toma Tokyo como referencia urbana, mientras que Lucila Bodelón sitúa el suyo en torno a la obra.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388023989",
-        "isbn-9788419555601"
+        "isbn-9791399162059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30908f329925459e",
-  "origen": "meta-web"
+  "fuente_hash": "0ef8baf31d25602f",
+  "origen": "copilot-web"
 }

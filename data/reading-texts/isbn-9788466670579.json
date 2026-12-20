@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que buscan una trama ambientada en otra época con 472 páginas de desarrollo. No encaja con quien prefiere relatos cortos o ficción contemporánea sin contexto histórico.",
+      "texto": "La última Sultana (Histórica), de Andrea D. Morales, pertenece a la novela histórica y se presenta dentro de la línea Histórica de Ediciones B. Su clasificación editorial también la relaciona con la narrativa contemporánea, aunque el género principal de la obra es histórico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa dura de Ediciones B, publicada el 28 de abril de 2022. Con 472 páginas, es una edición resistente para leer en casa, releer pasajes y conservar después de terminar La última Sultana (Histórica), de Andrea D. Morales. No hay tapa blanda, Kindle ni audiolibro, así que quien necesite un formato ligero para viajar tendrá que valorar ese peso.",
+      "texto": "La última Sultana (Histórica) puede encontrarse en tapa dura, tapa blanda y Kindle. La edición de Ediciones B corresponde a la tapa dura, con 472 páginas en castellano; las otras presentaciones ofrecen una encuadernación diferente o una versión digital de la obra de Andrea D. Morales.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "titulo",
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y época histórica con La biblioteca de Córdoba (Histórica), de Andrea D. Morales. Se diferencia en la historia concreta: La última Sultana (Histórica) sigue su propio argumento, mientras La biblioteca de Córdoba (Histórica) gira en torno a Córdoba.",
+      "texto": "La biblioteca de Córdoba (Histórica) comparte con La última Sultana (Histórica) la autoría de Andrea D. Morales y su pertenencia a la novela histórica. Ambas aparecen bajo la denominación Histórica, mientras que Divinas: Mitología, poder y energía femenina (Sin límites), también de Andrea D. Morales, se centra en mitología y poder femenino desde una propuesta juvenil.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388147630",
-        "isbn-9788466680400"
+        "isbn-9788466680400",
+        "isbn-9788419688491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4dde459cdb688022",
-  "origen": "meta-web"
+  "fuente_hash": "6a2ea963798cb25c",
+  "origen": "copilot-web"
 }

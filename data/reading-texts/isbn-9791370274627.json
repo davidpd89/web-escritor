@@ -1,41 +1,48 @@
 {
   "id": "isbn-9791370274627",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Profesionales y estudiantes que necesitan formación específica sobre el reconocimiento de la Legionella y otros organismos nocivos tienen en estas 78 páginas un manual técnico firmado por Leyre Sánchez Barrionuevo. Queda fuera del interés de quien busca narrativa de ficción, divulgación ligera o lectura de ocio.",
+      "texto": "SEA_A_1700_01 se centra en reconocer la Legionella y otros organismos nocivos dentro de SEA_C_002_4B. Leyre Sánchez Barrionuevo firma 78 páginas en castellano para IC Editorial. La fecha editorial es 2026-10-05.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 78 páginas, la tapa blanda resulta manejable para estudiar y anotar en papel sobre la mesa o llevar en una carpeta. El formato Kindle permite consultar el contenido desde el móvil o la tableta durante desplazamientos sin añadir peso.",
+      "texto": "SEA_A_1700_01 tiene tapa blanda y Kindle en IC Editorial, sin tapa dura registrada. Son 78 páginas en castellano sobre reconocimiento de la Legionella, dentro de SEA_C_002_4B y con Leyre Sánchez Barrionuevo como autora. Consta el 2026-10-05 con ISBN 9791370274627.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y referencia de programa con SEA_A_1700_02. Identificación de las instalaciones de riesgo de Legionella y otros organismos nocivos. SEA_C_002_4B, de Leyre Sánchez Barrionuevo, aunque este volumen trata el reconocimiento de los organismos y el segundo se centra en las instalaciones de riesgo. También se distancia de #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, dedicado al ámbito tributario.",
+      "texto": "SEA_A_1700_02. Identificación de las instalaciones de riesgo de Legionella y otros organismos nocivos. SEA_C_002_4B desplaza el foco del reconocimiento a las instalaciones de riesgo. Los dos comparten Leyre Sánchez Barrionuevo y SEA_C_002_4B.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370275563",
-        "isbn-9788434440869"
+        "isbn-9791370275563"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e5addc0125839ea",
-  "origen": "gemini-web"
+  "fuente_hash": "d04e87262dceef81",
+  "origen": "meta-web"
 }

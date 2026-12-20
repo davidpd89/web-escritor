@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781329571228",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien busca en Hechizos de amor, de Eva Moreno, textos breves vinculados a creencias y rituales amorosos. No encaja con quien espere ensayo académico de historia de las religiones, porque la obra pertenece a religión y espiritualidad y tiene 70 páginas.",
+      "texto": "Los hechizos vinculados al amor son el asunto que identifica Hechizos de amor, de Eva Moreno. El libro pertenece al ámbito de la religión y la espiritualidad y cuenta con 70 páginas, por lo que se presenta como una publicación breve sobre esa temática.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,23 +14,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en Tapa blanda, con 70 páginas en castellano editadas por Lulu Press como Hechizos de amor, de Eva Moreno. El formato blando lo hace manejable para consulta fragmentaria y para guardar junto a otros títulos de religión y espiritualidad sin ocupar mucho.",
+      "texto": "Hechizos de amor se publicó en tapa blanda con 70 páginas y el sello Lulu Press. Esta presentación en castellano lleva fecha del 23 de septiembre de 2015 y constituye el formato recogido para la obra de Eva Moreno.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
         "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Amarres Gay, Hechizos de amor comparte autora, Eva Moreno, y ámbito de rituales amorosos, pero uno acota el foco a amarres específicos y el otro presenta hechizos de amor en general. Cambia el recorte temático dentro del mismo campo.",
+      "texto": "Amarres Gay, de Eva Moreno, es la comparación más directa para Hechizos de amor: ambos títulos vinculan las prácticas esotéricas con el terreno afectivo. Hechizos de amor plantea el asunto de forma general desde su título, mientras que Amarres Gay delimita expresamente el tipo de amarres al que hace referencia.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9781329586291"
@@ -39,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab3ac9e084f630bc",
-  "origen": "meta-web"
+  "fuente_hash": "a37ecde51ce98002",
+  "origen": "copilot-web"
 }

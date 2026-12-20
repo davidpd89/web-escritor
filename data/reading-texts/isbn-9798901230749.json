@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y juveniles que disfrutan de las aventuras fantásticas y los mundos mágicos. Sus 288 páginas plantean una lectura más extensa que la de un cuento breve, especialmente para quienes están adquiriendo autonomía lectora.",
+      "texto": "Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone, de J.K. Rowling, reúne fantasía y aventuras para público infantil y juvenil en 288 páginas. Quien prefiera lecturas realistas o muy breves tendrá aquí una novela de extensión media.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial",
-        "numero_paginas",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 288 páginas que puede incorporarse a una biblioteca infantil o juvenil. La versión Kindle permite continuar la lectura en dispositivos compatibles, ajustar el tamaño de letra y prescindir del peso del ejemplar impreso.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "288 páginas en tapa blanda resultan más ligeras para llevar en la mochila, mientras que Kindle permite leerlas en el móvil o en un lector. La tapa blanda conserva el objeto físico; el formato digital evita cargar con el volumen.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte universo fantástico y autoría con Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter). Ambas obras son de J.K. Rowling, pero ofrecen experiencias diferentes: una lectura de aventuras frente a un compendio dedicado a las criaturas del mundo mágico.",
+      "texto": "Junto a Harry Potter y el legado maldito (Harry Potter 8): Partes uno y dos, de J.K. Rowling, comparte autoría y el nombre Harry Potter en el título. Este otro título se anuncia en dos partes, mientras que Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone se presenta como un solo volumen de 288 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788466395687",
-        "isbn-9788418796746"
+        "isbn-9788418796746",
+        "isbn-9788466393621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d01e91007800a115",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

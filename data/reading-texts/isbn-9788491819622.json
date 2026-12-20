@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer la Guerra de la Independencia a través de los Episodios Nacionales de Benito Pérez Galdós. No encaja con quien busque un solo episodio suelto, porque este estuche reúne varios títulos en un volumen amplio.",
+      "texto": "La Guerra de la Independencia articula este estuche de Episodios Nacionales de Benito Pérez Galdós, desde Trafalgar hasta La batalla de los Arapiles. Reúne varias obras de narrativa histórica en una edición de 1688 páginas, dirigida a lectores adultos interesados en ese periodo y en una lectura extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Alianza, con 1688 páginas en estuche. El estuche mantiene juntos los episodios de la Guerra de la Independencia y evita comprarlos por separado. Por su peso y grosor, se maneja mejor en casa, apoyado en una mesa, que de pie o en transporte.",
+      "texto": "Alianza Editorial publica el estuche de Episodios Nacionales: La Guerra de la Independencia en tapa blanda, con 1688 páginas. La edición está en castellano y se publicó el 11 de junio de 2020; reúne títulos como Trafalgar, Bailén y La batalla de los Arapiles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte serie con Trafalgar: Episodios nacionales (Colección Milano - Novela), que ofrece un solo episodio en lugar del conjunto reunido aquí. Frente a Doña perfecta (Clásicos de la literatura), del mismo autor, este volumen sigue la Guerra de la Independencia y no una historia independiente.",
+      "texto": "Trafalgar: Episodios nacionales (Colección Milano - Novela) comparte con este estuche la obra Trafalgar y la autoría de Benito Pérez Galdós. La diferencia está en el alcance: el estuche reúne varios títulos sobre la Guerra de la Independencia, hasta La batalla de los Arapiles, mientras que el libro de la Colección Milano se presenta bajo el título individual de Trafalgar.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388282188",
-        "isbn-9788420693712",
-        "isbn-9791370311766"
+        "isbn-9788420693712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4dc50b612b5bcc72",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

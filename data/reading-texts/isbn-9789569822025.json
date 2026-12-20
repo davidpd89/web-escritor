@@ -1,10 +1,10 @@
 {
   "id": "isbn-9789569822025",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de economía y empresa que quieren entender Bitcoin desde cero con Gerardo Cifuentes. Encaja con quien busca 130 páginas introductorias sobre Blockchain; no encaja con quien quiere novela o manual de programación avanzada.",
+      "texto": "Descifrando Bitcoin: El primer caso de uso de Blockchain se centra en Bitcoin como aplicación de la tecnología Blockchain. Gerardo Cifuentes presenta esta relación en una obra de economía de 130 páginas, orientada a comprender el vínculo entre una criptomoneda concreta y la tecnología que utiliza.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,31 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Descifrando Bitcoin: El primer caso de uso de Blockchain, de Gerardo Cifuentes, tiene 130 páginas en tapa blanda de Libros Móviles. En papel se lee en una tarde y admite subrayado de conceptos de economía y empresa. Es cómodo para iniciarse en Blockchain sin pantalla y para repasar definiciones.",
+      "texto": "Descifrando Bitcoin: El primer caso de uso de Blockchain tiene 130 páginas en tapa blanda. Libros Móviles publicó esta edición de Gerardo Cifuentes en castellano en septiembre de 2019. El volumen reúne en formato impreso el contenido dedicado a Bitcoin y Blockchain.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
+        "edicion",
         "editorial",
-        "categorias",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, ambos pertenecen a economía y empresa, pero Descifrando Bitcoin: El primer caso de uso de Blockchain firma Gerardo Cifuentes y se centra en Bitcoin y Blockchain, mientras el otro aborda talento y transformación digital. Se parecen en área, se diferencian en tema técnico.",
+      "texto": "Bitcoin: una nueva forma de propiedad privada (Ventana Abierta) comparte con Descifrando Bitcoin: El primer caso de uso de Blockchain el interés por Bitcoin y sus implicaciones económicas. Clara García Prieto plantea la cuestión desde la propiedad privada, mientras que Gerardo Cifuentes se centra en Bitcoin como caso de uso de Blockchain.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388334726"
+        "isbn-9788430994205"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfc3180c9524ea0e",
-  "origen": "meta-web"
+  "fuente_hash": "e123e344f890dd57",
+  "origen": "copilot-web"
 }

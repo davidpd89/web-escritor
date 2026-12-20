@@ -4,54 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cantos rodados encaja con lectores interesados en el pensamiento filosófico expresado mediante aforismos y composiciones gráficas. Su estructura fragmentaria se distancia de las obras que desarrollan una argumentación continua o presentan una narración convencional.",
+      "texto": "Aforismos inéditos escritos entre 2023 y 2025 definen Cantos rodados, orientado a quien busca reflexión fragmentaria sobre lo metafísico y lo invisible. Andres Rabago y su heterónimo El Roto reúnen textos y dibujos de un mismo periodo.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El volumen de Galaxia Gutenberg reúne más de cuatrocientos aforismos y 129 dibujos inéditos, creados entre 2023 y 2025. La edición consta de 248 páginas en tapa dura y distribuye textos e imágenes sin establecer correspondencias temáticas deliberadas entre ellos.",
+      "texto": "Galaxia Gutenberg edita este volumen en castellano en tapa dura con 248 páginas y fecha del 2026-11-04. Combina más de cuatrocientos aforismos y 129 dibujos dispuestos de forma aleatoria y fortuita, sin subordinar unos a otros.",
       "evidencias": [
         "editorial",
-        "sinopsis_editorial",
+        "edicion",
+        "idioma",
         "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda la condición humana desde una perspectiva centrada en las cuestiones metafísicas y aquello que escapa a la percepción inmediata. El pensamiento escrito y la expresión gráfica funcionan de manera autónoma, dejando al lector establecer sus propias relaciones e interpretaciones.",
-      "evidencias": [
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para un volumen de 248 páginas que combina escritura y dibujo. Su composición fragmentaria permite abrir el ejemplar por distintas páginas, detenerse en las imágenes y recuperar aforismos concretos durante sucesivas lecturas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Observación de la condición humana y cuestiones metafísicas articulan el libro mediante dos vías paralelas: escritura y dibujo. La disposición evita que las imágenes actúen como ilustración directa de los aforismos.",
       "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa dura es la única opción recogida para Cantos rodados. La edición de Galaxia Gutenberg en castellano consta de 248 páginas e incorpora 129 dibujos inéditos.",
+      "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De lo espiritual en el arte (Contemporánea), de Vasili Kandinsky, comparte el interés por la dimensión intangible de la creación artística. Cantos rodados aborda ese terreno mediante dibujos y aforismos independientes, en lugar de centrar su planteamiento exclusivamente en el arte.",
+      "texto": "El circo de la poíesis: Acerca del arte inútil. Breviario n.º 4 (Ensayo) coincide en la reflexión estética breve, pero adopta el formato de breviario en lugar del cruce fortuito de aforismos y dibujos. Escritos sobre Wagner (Filosofía - Los esenciales de la Filosofía) se concentra en un autor y una figura concreta, a diferencia de la fragmentación de Andres Rabago.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408267454"
+        "isbn-9791388019692",
+        "isbn-9788430994182"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4746e76511d1834e",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

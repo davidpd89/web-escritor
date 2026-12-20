@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una lectura breve de 96 páginas sobre Nutrición y bienestar publicada por Ediciones Fatcap en tapa blanda. Con enfoque divulgativo y 96 páginas, no encaja con quien espera un tratado universitario extenso.",
+      "texto": "El azúcar es el tema que identifica la obra de Antonio Rodríguez Estrada, vinculada a la nutrición y el bienestar. Su enfoque editorial corresponde al ámbito de la salud y se relaciona con el interés por los hábitos alimentarios y sus efectos sobre el bienestar.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "categorias",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Este título está disponible en tapa blanda, que facilita subrayar y consultar sus 96 páginas en casa. Al constar de 96 páginas, resulta manejable para llevar y hojear de forma rápida.",
+      "texto": "Las 96 páginas de la obra de Antonio Rodríguez Estrada se presentan en tapa blanda, bajo el sello Ediciones Fatcap. El volumen pertenece a la colección PLUMA DE CRISTAL, está escrito en castellano y tiene como fecha de publicación el 2018-10-01.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 alimentos para mantenerse joven: 100 remedios para detener la edad (VIVIR MEJOR), que organiza alimentos por efecto, este título de Antonio Rodríguez Estrada muestra contenido de productos cotidianos en 96 páginas. Ambos están en salud, pero uno propone alimentos y el otro visualiza composiciones.",
+      "texto": "Historia de nuestros alimentos., de Daniel Antonio de Luis Román, comparte con la obra de Antonio Rodríguez Estrada el interés por la alimentación. El primero plantea una perspectiva histórica sobre los alimentos, mientras que el segundo concentra su referencia temática en el azúcar y se vincula editorialmente con la salud.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425340796"
+        "isbn-9788413204246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "87e186b5c2c9ddc4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

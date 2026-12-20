@@ -4,25 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Prince y en Purple Rain, con el aniversario señalado en el título: 40 Aniversario. No encaja con quien busca una novela o una lectura breve de ficción, porque Andrea Swensson firma un volumen de 176 páginas centrado en ese referente musical.",
+      "texto": "Se dirige a lectores interesados en la música de Prince y en la conmemoración del aniversario de Purple Rain. Su atención a una referencia musical concreta lo diferencia de los libros destinados al aprendizaje de instrumentos o al estudio general de la teoría musical.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, un formato que protege mejor un libro de 176 páginas pensado para conservarse y regalarse. Al no figurar Kindle, la lectura queda ligada al ejemplar físico de Libros Cúpula.",
+      "texto": "La edición disponible en tapa dura consta de 176 páginas y cuenta con una cubierta rígida que protege el volumen durante su conservación. Es un formato físico adecuado para regalar o incorporar a una colección de libros sobre música.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5fc264aa288a54ed",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

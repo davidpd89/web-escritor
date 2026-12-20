@@ -1,45 +1,47 @@
 {
   "id": "isbn-9788412447453",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien estudia aceituna de mesa con ejercicios prácticos. No es ensayo general, sino Aceitunas de mesa. Curso de formación.: Con ejercicios prácticos resueltos. (SIN COLECCION), de Antonio Madrid Vicente, con 206 páginas.",
+      "texto": "Aceitunas de mesa centra el aprendizaje de Antonio Madrid Vicente en ese producto concreto. Su planteamiento de curso de formación lo sitúa en un uso formativo, no en una lectura general sobre alimentación.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Ejercicios prácticos resueltos acompañan el curso sobre aceitunas de mesa anunciado en el título. Esa combinación permite trabajar el tema y comprobar respuestas dentro del mismo volumen.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aceitunas de mesa. Curso de formación.: Con ejercicios prácticos resueltos. (SIN COLECCION), de Antonio Madrid Vicente, solo está en Tapa blanda, con 206 páginas, edición de Antonio Madrid Vicente, Editor del 24 de diciembre de 2021. El formato curso en castellano pide papel para resolver ejercicios, anotar soluciones y llevarlo a aula.",
+      "texto": "206 páginas en tapa blanda publica Antonio Madrid Vicente, Editor para Aceitunas de mesa. Curso de formación.: Con ejercicios prácticos resueltos. (SIN COLECCION). La fecha editorial es el 24 de diciembre de 2021 y el texto está en castellano. No figura Kindle ni audiolibro entre sus presentaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se complementa con Bioquímica de los alimentos (ALIMENTACION), de Antonio Madrid Vicente, que aporta base científica para entender fermentaciones. Este curso es aplicado con ejercicios resueltos. Con Bromatología (GENERAL) comparte área alimentaria, pero Aceitunas es monográfico práctico.",
+      "texto": "Frente a Elaboración artesanal de quesos: Con ejercicios prácticos resueltos (SIN COLECCION), también con ejercicios resueltos, cambia el alimento trabajado. Aquí el objeto son las aceitunas de mesa; allí, los quesos elaborados artesanalmente.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412374889",
-        "isbn-9788412309300"
+        "isbn-9788412643329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f94a5c3c8e5b17b",
+  "fuente_hash": "5cf3c71abfcb1cb8",
   "origen": "meta-web"
 }

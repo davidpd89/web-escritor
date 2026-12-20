@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The legend OF zelda: Twilight princess 05 (Nuevo pvp): 5, de Akira Himekawa, encaja con quien sigue Twilight Princess en orden y quiere tapa blanda de 192 páginas. No encaja con quien busque novela sin imágenes, porque la editorial lo sitúa en cómic y novela gráfica.",
+      "texto": "The legend OF zelda: Twilight princess 05 (Nuevo pvp): 5 se identifica en el título como el n.º 5 de Twilight princess. Es un cómic juvenil de fantasía y aventuras de Akira Himekawa, con la indicación Nuevo pvp incorporada a la denominación de esta versión.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Norma Editorial, con 192 páginas, mantiene el tamaño de la serie para lectura cómoda. La rústica hace que los cinco tomos de este arco ocupen poco juntos.",
+      "texto": "Norma Editorial ofrece The legend OF zelda: Twilight princess 05 (Nuevo pvp): 5 en tapa blanda, con 192 páginas en castellano. Esta edición se publicó el 20 de octubre de 2023 y está identificada mediante el ISBN 9788467964967. La denominación Nuevo pvp aparece en el título de esta versión del volumen.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a The legend OF zelda 03. Majora's mask (Nuevo pvp): Majora's mask: 3, del mismo autor, este tomo sigue Twilight Princess en lugar de Majora's Mask. The legend OF zelda 04 a link TO the past, también de Akira Himekawa, ofrece otra entrega del mismo universo.",
+      "texto": "The Legend Of Zelda Twilight Princess 7 comparte con The legend OF zelda: Twilight princess 05 (Nuevo pvp): 5 la autoría de Akira Himekawa y su pertenencia a Twilight Princess. Ambos son cómics juveniles de fantasía y aventuras, pero sus títulos identifican los números 7 y 5 respectivamente. La indicación Nuevo pvp distingue además la denominación del segundo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467965629",
-        "isbn-9788467901153"
+        "isbn-9788467942361",
+        "isbn-9788467950052",
+        "isbn-9788467958225"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b015cc025e7e7686",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

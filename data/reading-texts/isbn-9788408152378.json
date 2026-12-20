@@ -1,45 +1,45 @@
 {
   "id": "isbn-9788408152378",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien prepara viaje con Indonesia 4, 832 páginas en tapa blanda de Geoplaneta. Encaja con lectores que necesitan guía detallada de país; no encaja con quien busque novela o poesía.",
+      "texto": "Indonesia 4 reúne a Stuart Butler, Trent Holden, Hugh McNaughtan y otros autores en una guía de viajes de Geoplaneta. Sus 832 páginas indican una cobertura extensa del país nombrado en el título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formato_edicion",
+        "autores",
         "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Indonesia 4 de Stuart Butler y otros solo figura en Tapa blanda, edición de Geoplaneta en castellano con 832 páginas. Del 10 de noviembre de 2016, la rústica reduce peso para mochila frente al cartoné, útil para guía de viaje extensa.",
+      "texto": "Geoplaneta edita Indonesia 4 en tapa blanda con 832 páginas. No aparecen tapa dura, Kindle ni audiolibro entre los formatos disponibles de esta edición.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
+        "edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En afines está Australia 4 (Guías de País Lonely Planet), también de Trent Holden entre sus autores y de colección de viajes. Indonesia 4 y Australia 4 (Guías de País Lonely Planet) comparten enfoque de guías de país Lonely Planet, cambiando destino.",
+      "texto": "Indonesia 5 (Guías de País Lonely Planet) comparte país y parte del equipo, con Stuart Butler y Trent Holden entre sus autores. Estonia, Letonia y Lituania 4 (Guías de País Lonely Planet) cambia el destino a esos tres países citados en su título.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408178965"
+        "isbn-9788408213765",
+        "isbn-9788408227168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3047fb9e2ae5525",
+  "fuente_hash": "00cae5ab247b99f5",
   "origen": "meta-web"
 }

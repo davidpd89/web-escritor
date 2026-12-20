@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de filosofía interesados en la narración, en solo 112 páginas. Quien busque una novela o un manual práctico no encaja con este ensayo de Byung-Chul Han.",
+      "texto": "La crisis de la narración (Fuera de colección) trata la narración como objeto de reflexión filosófica. Byung-Chul Han dedica este ensayo a una cuestión relacionada con la forma de contar y construir relatos. El volumen tiene 112 páginas y pertenece al ámbito de la filosofía contemporánea.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda sirve para subrayar y volver a pasajes marcados; en Kindle se lleva en el móvil y en audiolibro se escucha en trayectos o paseos. Con 112 páginas, es una lectura breve en cualquier formato y se termina en pocas sesiones. El audio conviene a quien no puede leer en pantalla, y el papel a quien anota.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Aroma del tiempo,El: Un ensayo filosófico sobre el arte de demorarse: 0, del mismo autor. Se diferencia en el tema: la crisis de la narración frente al arte de demorarse.",
+      "modulo": "que_formato_elegir",
+      "texto": "Herder Editorial publica La crisis de la narración (Fuera de colección) en tapa blanda, con 112 páginas. La obra de Byung-Chul Han también figura en Kindle y audiolibro, por lo que existen opciones de lectura digital y escucha. El volumen impreso está en castellano y lleva fecha editorial de 2023-09-05.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "autores",
-        "titulo"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Expulsión de lo distinto: Percepción y comunicación en la sociedad actual (fuera de colección) comparte con La crisis de la narración (Fuera de colección) el interés de Byung-Chul Han por cuestiones relacionadas con la comunicación. El primero identifica la percepción y la diferencia como asuntos de estudio, mientras que La crisis de la narración se concentra en la narración. Ambos pertenecen al ensayo filosófico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425433924"
+        "isbn-9788425449222"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a1a1f583ed736db6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

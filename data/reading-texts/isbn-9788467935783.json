@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic que buscan un volumen breve de Milo Manara Jean-Pierre Enard. Sus 96 páginas se leen en poco tiempo; quien busque una historia larga en prosa no encontrará ese formato.",
+      "texto": "El Arte del Azote (SIN COLECCION), de Milo Manara Jean-Pierre Enard, pertenece al cómic y la novela gráfica. Su título sitúa el azote como asunto de la obra y la identifica como una publicación independiente de colección, con una extensión de 96 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, de Norma Editorial. Con 96 páginas, la cubierta rígida protege mejor las páginas al guardarlo o al regalarlo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con 1984 (novela gráfica): Basado en la obra de George Orwell por ser también una obra gráfica en volumen. Se diferencia en la autoría, porque este lleva la firma de Milo Manara Jean-Pierre Enard y aquel se basa en George Orwell.",
+      "modulo": "que_formato_elegir",
+      "texto": "El Arte del Azote (SIN COLECCION) se presenta en tapa dura, con 96 páginas en castellano. Norma Editorial publicó esta edición el 2019-03-22, con el ISBN 9788467935783. La presentación corresponde a la obra atribuida a Milo Manara Jean-Pierre Enard.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colección Manara 9. Proyección Privada (SIN COLECCION), de Milo Manara, comparte con El Arte del Azote (SIN COLECCION) su vinculación con la obra gráfica de Manara. La primera se identifica mediante una colección numerada y anuncia una proyección privada, mientras que la segunda está atribuida a Milo Manara Jean-Pierre Enard y centra su título en el azote. La comparación distingue una entrega de colección de una obra presentada sin colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411615327"
+        "isbn-9788467939224"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9320a85bc6a2a2b8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

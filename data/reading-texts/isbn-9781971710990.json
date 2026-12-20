@@ -4,24 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la ciencia ficción y en la exploración de la humanidad desde una perspectiva extraterrestre, sugerida por el título. Queda fuera de las preferencias de quienes buscan exclusivamente historias realistas sin componentes especulativos.",
+      "texto": "Un visitante sideral frente a la humanidad sitúa la historia en la ciencia ficción, en 186 páginas. Quien busque romance o un relato realista sin ese punto de partida extraterrestre puede dejarlo para otro momento.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 186 páginas en castellano. Su extensión moderada y su encuadernación flexible facilitan el transporte y permiten distribuir la lectura entre desplazamientos o sesiones domésticas.",
+      "texto": "186 páginas de El visitante sideral: Descubriendo a la humanidad en tapa blanda de Editorial Musa se transportan sin el peso de un volumen largo. Resulta práctico para leer ciencia ficción en sesiones de trayecto y guardarlo luego en una estantería pequeña; la lectura en pantalla queda fuera de las opciones de esta edición.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "131a4bfa6ce4fab6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

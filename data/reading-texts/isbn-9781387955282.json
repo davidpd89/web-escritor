@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía breve en castellano, con 48 páginas para Estar y No Estar de Leonardo Hernández. No encaja con quien busca novela o ensayo extenso, porque es un poemario en tapa blanda editado por Lulu Press y clasificado solo en poesía.",
+      "texto": "Estar y No Estar, de Leonardo Hernández, pertenece al género poético y plantea desde su título la oposición entre presencia y ausencia. Es una obra de 48 páginas publicada por Lulu Press, destinada a lectores interesados en la poesía y en esa contraposición conceptual.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y Kindle. La tapa blanda de 48 páginas cabe en cualquier bolsillo para regalo o lectura puntual; en Kindle se lleva entero en el móvil.",
+      "texto": "Las 48 páginas de Estar y No Estar se ofrecen en una edición de tapa blanda de Lulu Press, publicada el 18 de julio de 2018. El título de Leonardo Hernández también figura en Kindle, como alternativa de lectura digital a la edición impresa en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, comparte género poético en castellano. Se diferencia en que Estar y No Estar es de Leonardo Hernández con 48 páginas en tapa blanda.",
+      "texto": "Grabada sobre metal | Incizione su metallo, de César Sánchez Beras, puede relacionarse con Estar y No Estar, de Leonardo Hernández, por su vinculación con la expresión poética. Sus títulos presentan enfoques distintos: el primero alude a una inscripción sobre metal y utiliza dos lenguas en su denominación; el segundo se construye sobre la oposición entre estar y no estar.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9781387092635"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e5c1823a3639b50a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

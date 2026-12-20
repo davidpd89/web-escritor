@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El imitador de voces / Teatro (Literaturas), de Thomas Bernhard, encaja con quien busca teatro y relatos de autor europeo, con 464 páginas. No encaja si se espera una novela histórica o una guía práctica.",
+      "texto": "El imitador de voces / Teatro (Literaturas), de Thomas Bernhard, reúne en su identificación editorial relatos y teatro. La combinación de ambas formas literarias y sus 464 páginas lo sitúan como un volumen de lectura variada dentro de la obra del autor, con presencia explícita de textos teatrales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,31 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 464 páginas, una extensión que pide una edición manejable para lecturas largas. La tapa blanda de Alfaguara permite marcar escenas y llevarlo sin el peso de una edición de gran formato.",
+      "texto": "Alfaguara publicó El imitador de voces / Teatro (Literaturas) en tapa blanda el 28 de mayo de 2013. Son 464 páginas en castellano que reúnen bajo un mismo título las referencias a relatos y teatro, sin dividirlas en ediciones independientes dentro de este volumen.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Andar, de Thomas Bernhard, comparte autor, pero El imitador de voces / Teatro (Literaturas) se mueve entre teatro y relatos y no es solo narrativa. Frente a 1936: 278 (Teatro), de Andrés Lima, Albert Boronat, Juan Cavestany, Juan Mayorga, ambos son teatro, con autoría colectiva en uno y autoría individual de Thomas Bernhard en otro.",
+      "texto": "Andar, de Thomas Bernhard, permite comparar El imitador de voces / Teatro (Literaturas) con otra obra del mismo autor. Andar se clasifica como narrativa contemporánea, mientras que El imitador de voces / Teatro (Literaturas) combina relatos y teatro en 464 páginas. La diferencia está en las formas literarias identificadas: narrativa contemporánea en Andar y una combinación de relatos y textos teatrales en El imitador de voces / Teatro (Literaturas).",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788412856750",
-        "isbn-9788410060739"
+        "isbn-9788412856750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bbb58b733c2f62af",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

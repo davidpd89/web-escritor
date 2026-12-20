@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia marvel en formato pack, en 300 páginas de ensayo y arte. No encaja con quien busque leer cómics de superhéroes en vez de un recorrido histórico.",
+      "texto": "Historia marvel en 300 páginas de ensayo y arte y diseño: Pack - historia marvel, de Varios autores y Plan B Publicaciones, se lee como volumen sobre ese universo, no como aventura narrada. Quien coleccione o estudie marvel y quiera un texto de referencia en castellano tiene aquí su terreno. Quien espere viñetas, una novela o una lectura ligera de ocio puede salir decepcionado por el enfoque.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Plan B Publicaciones da consistencia a un pack de 300 páginas pensado para guardar, consultar por partes y dejar en la estantería junto a otros libros de ensayo y arte. Ese acabado encaja mejor con el regalo y la conservación que con llevarlo a diario en la mochila. Es el formato disponible, sin tapa blanda más ligera ni versión en pantalla para leer por fragmentos.",
+      "texto": "300 páginas en Tapa dura, en castellano y de Plan B Publicaciones, dan a Pack - historia marvel presencia de volumen para estantería, consulta y regalo. La cubierta rígida protege un libro de ensayo y arte y diseño que se abre por partes y se conserva junto a otros títulos de marvel. Para leerlo en el transporte o llevarlo a diario, ese mismo cuerpo lo vuelve incómodo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Revista de occidente 537: La locura del arte por el cruce entre ensayo y arte, aunque Pack - historia marvel dedica sus 300 páginas en tapa dura a recorrer marvel y no a un número de revista. También se acerca a Ilusión y persuasión (Ensayos) por el terreno ensayístico, con el Barroco como centro en ese otro título. Se diferencia de Momentum, que no anuncia historia de marvel ni arte, así que sirve peor como alternativa para quien llega buscando ese recorrido concreto.",
+      "texto": "Momentum comparte autoría de Varios autores con Pack - historia marvel. La diferencia está en el título: Momentum no anuncia tema, mientras este volumen se presenta como un pack de historia marvel.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408327608",
-        "isbn-9789878272467",
-        "isbn-9788409821914"
+        "isbn-9789878272467"
       ]
     }
   ],

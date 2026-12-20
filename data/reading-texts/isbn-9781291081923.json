@@ -1,42 +1,46 @@
 {
   "id": "isbn-9781291081923",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca la segunda parte específica sobre lactancia materna dentro de la serie de enfermería de Victor Manuel Ayala Milla. No encaja con quien quiera narrativa infantil o un tratado extenso de pediatría general, porque son 33 páginas.",
+      "texto": "Enfermeria y Lactancia materna parte II prosigue el tema que Victor Manuel Ayala Milla ya trató en la parte I. El foco une enfermería y lactancia materna, distinto del compendio nefrológico del mismo autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en tapa blanda con 33 páginas en castellano, un formato corto para repaso rápido entre turnos. Al ser tan breve, resulta cómodo para anotar y guardar en cajón de consulta.",
+      "texto": "Enfermeria y Lactancia materna parte II, de Victor Manuel Ayala Milla, se presenta en tapa blanda de Lulu.com con ISBN 9781291081923. Son 33 páginas en castellano, publicadas el 18 de septiembre de 2012. Ese ISBN lo separa de la parte I y del compendio nefrológico del autor.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
+        "isbn13",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Forma pareja con Enfermeria y Lactancia materna parte I y con Compendio de enfermeria nefrologica tomo II, del mismo autor. Comparten autor y editorial, pero este título es la parte II centrada en lactancia.",
+      "texto": "Enfermeria y Lactancia materna parte I precede a esta parte II de Victor Manuel Ayala Milla con idéntico tema. Compendio de enfermeria nefrologica tomo I comparte autor, pero se centra en nefrología en vez de lactancia materna.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781291063257"
+        "isbn-9781291081862",
+        "isbn-9781291062717"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0326662eaf87f899",
+  "fuente_hash": "a75829fd6c0d61da",
   "origen": "meta-web"
 }

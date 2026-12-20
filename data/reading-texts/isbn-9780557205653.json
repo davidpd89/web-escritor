@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Religión y espiritualidad en castellano como Paulino de Vicente Martin. No encaja con quien no quiere lectura religiosa o busca narrativa contemporánea y evita religión y espiritualidad.",
+      "texto": "Paulino, de Vicente Martin, pertenece al ámbito de religión y espiritualidad. Es una publicación en castellano de 300 páginas editada por Lulu.com. Su clasificación temática la sitúa entre las lecturas religiosas y espirituales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aparece en Tapa blanda, con 300 páginas en formato tapa blanda. Ese grosor aguanta bien la relectura y permite marcar pasajes largos sin que se abra el lomo.",
+      "texto": "Paulino cuenta con una edición de 300 páginas en tapa blanda publicada por Lulu.com. El volumen está escrito en castellano y su fecha de publicación es 2011-06-06. La ficha comercial recoge esta presentación impresa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones por tratar doctrinas y enseñanza cristiana con tono de guía. Frente a 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion, de R. Larry Moyer, que aborda obstáculos a la evangelización, Paulino de Vicente Martin se centra en una figura concreta.",
+      "texto": "El arameo en sus labios: Saborear los cuatro Evangelios en la lengua de Jesús: 17 (Fragmentos), de Vicente Haya, comparte con Paulino su ubicación en el ámbito religioso. La diferencia temática identificable es que el libro de Vicente Haya anuncia un acercamiento a los cuatro Evangelios mediante el arameo, mientras que Paulino, de Vicente Martin, presenta un título centrado en ese nombre. Ambos figuran entre las lecturas de temática espiritual del catálogo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9781955761604",
-        "isbn-9798988975045"
+        "isbn-9791387548308"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "952d8292752ae65f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

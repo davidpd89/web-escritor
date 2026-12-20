@@ -4,44 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere una narración corta en castellano de Osvaldo Torres Santiago de 102 páginas. Yo Me Le Escapé al Infierno se sitúa en narrativa contemporánea y también en familia y crianza según la editorial. No encaja con quien busca poesía o un ensayo extenso.",
+      "texto": "Yo Me Le Escapé al Infierno figura entre las obras de narrativa contemporánea de Osvaldo Torres Santiago. El título plantea una referencia explícita al infierno, mientras que la clasificación editorial también lo vincula con familia y crianza. Sus 102 páginas delimitan la extensión de esta publicación.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yo Me Le Escapé al Infierno, de Osvaldo Torres Santiago, solo está en Tapa blanda, edición de Lulu Press en castellano con 102 páginas. La tapa blanda hace que el tomo pese poco y se pueda abrir con una mano. Con 102 páginas, entra en mochila y deja margen para notas.",
+      "texto": "Yo Me Le Escapé al Infierno cuenta con una edición en tapa blanda de 102 páginas publicada por Lulu Press. El volumen está escrito en castellano y pertenece a la producción de Osvaldo Torres Santiago, autor también de Oronte y Bocan. Esta publicación de septiembre de 2012 lleva el ISBN 9781300226451 y figura dentro de la narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "idioma",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "afines_catalogo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Oronte, de Osvaldo Torres Santiago, comparte autor, idioma y formato en tapa blanda, aunque con historias distintas. Frente a Ana Cecilia, de Osvaldo Torres Santiago, coincide en autor y extensión contenida, diferenciándose por temática. Permite ver dos caras del mismo autor.",
+      "texto": "Oronte permite comparar dos publicaciones de Osvaldo Torres Santiago dentro de la narrativa contemporánea. Yo Me Le Escapé al Infierno tiene 102 páginas y un título que alude al infierno, mientras que Oronte se presenta con un título de una sola palabra. La comparación distingue las referencias de ambos títulos sin atribuirles conflictos narrativos equivalentes.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9780557640102",
-        "isbn-9780557047512"
+        "isbn-9780557640102"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2eb7d03bfa83b144",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

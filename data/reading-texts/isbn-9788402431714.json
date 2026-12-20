@@ -1,43 +1,45 @@
 {
   "id": "isbn-9788402431714",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para público infantil interesado en el trabajo de Francisco Ibáñez y en el arte vinculado a la viñeta. Quien busque una lectura breve o una historieta autoconclusiva de pocas páginas puede preferir otras entregas, dado que Ibáñez: un país en viñetas alcanza las 144 páginas.",
+      "texto": "Ibáñez: un país en viñetas, de Francisco Ibáñez, reúne 144 páginas en castellano. Bruguera lo fecha el 2026-09-10 y lo edita en tapa dura. El título plantea un recorrido por un país mediante viñetas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura aporta mayor resistencia para conservar en estantería o regalar un volumen de 144 páginas como Ibáñez: un país en viñetas. Si se prioriza la portabilidad en pantalla, Kindle permite llevarlo en dispositivos compatibles.",
+      "texto": "144 páginas en tapa dura componen Ibáñez: un país en viñetas, de Bruguera. También está en Kindle y su fecha editorial es 2026-09-10. No consta audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría de Francisco Ibáñez y enfoque de viñeta con Mi primer 13, Rue del Percebe: ¡Con más de 60 historietas para partirse de risa!. Se diferencia de Calendario Ibáñez 2027 por su extensión, con 144 páginas en Ibáñez: un país en viñetas.",
+      "texto": "Mi primer 13, Rue del Percebe: ¡Con más de 60 historietas para partirse de risa! anuncia historietas de 13, Rue del Percebe. Ibáñez: un país en viñetas amplía el foco a un país en viñetas, con 144 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788402431608",
         "isbn-9788402431776"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f68adcd7ddb4ab6b",
-  "origen": "gemini-web"
+  "fuente_hash": "feecc655ba8b270f",
+  "origen": "meta-web"
 }

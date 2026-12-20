@@ -1,41 +1,48 @@
 {
   "id": "isbn-9786076393437",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo sobre poder y política y economía de Macario Schettino en formato breve. No encaja con quien busca novela romántica o ficción, porque la obra se mueve en el análisis político y económico con 232 páginas.",
+      "texto": "Macario Schettino une narcopolíticos, destrucción institucional y deterioro económico en un mismo diagnóstico. Quien busque ese cruce entre política y economía tiene aquí 232 páginas centradas en él.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Narcopolíticos es el primer término del subtítulo y marca el punto de partida de Macario Schettino. Después vienen la destrucción institucional y el deterioro económico como consecuencias encadenadas.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 232 páginas, breves para lectura de ensayo y para llevar a clase o reunión. En Kindle se consulta rápido y en audiolibro se sigue sin pantalla, entre los formatos disponibles Tapa blanda, Kindle, Audiolibro.",
+      "texto": "232 páginas suma la tapa blanda de Editorial Planeta. Kindle y audiolibro figuran también entre los formatos de El Momento Más Oscuro.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con 99 fraudes: Así nos engañan, de Rubén Sánchez, comparte la mirada crítica sobre el engaño, pero El Momento Más Oscuro: Narcopolíticos, Destrucción Institucional Y Deterioro Económico / The Darkest Hour: Narco-Politicians, Institutional Collapse, and Economic Decline se centra en narcopolíticos y colapso institucional. Frente a Así no es / That's Not Right, de Viri Ríos, coincide en el análisis de poder y política, con autoría y recorte diferentes.",
+      "texto": "Así no es / That's Not Right, de Viri Ríos, comparte el terreno del debate público mexicano que sugiere su título bilingüe. El Momento Más Oscuro se distingue por nombrar a los narcopolíticos y el deterioro económico en su subtítulo.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788409929818",
         "isbn-9798890986726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28f8ab1d4e60d8e9",
+  "fuente_hash": "7c90adda34f36040",
   "origen": "meta-web"
 }

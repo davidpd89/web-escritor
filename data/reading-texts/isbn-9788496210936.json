@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la cocina de Sevilla en un libro de 150 páginas de Manuel Rodriguez. No encaja con quien busca cocina general sin vínculo local, porque el título Cocina de Sevilla directo, la (Sin coleccion) acota el tema.",
+      "texto": "Sevilla y la cocina se juntan en el título de Manuel Rodriguez, publicado por Signatura Ediciones en 2010. Sus 150 páginas se dirigen a quien busca cocina vinculada a Sevilla, con la indicación Sin coleccion en el propio título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 150 páginas de Manuel Rodriguez se consultan en la encimera, se apoyan abiertas con menos peso y admiten notas junto a una receta. Es un formato práctico para cocinar en casa y volver a una preparación de Sevilla sin depender del móvil. Para consultar en pantalla mientras se compra, haría falta otra edición.",
+      "texto": "150 páginas en tapa blanda forman Cocina de Sevilla directo, la (Sin coleccion), de Manuel Rodriguez. Signatura Ediciones lo publicó en castellano el 1 de mayo de 2010, y no consta otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 100 recetas especial niños: En un plis plas porque ambos se sitúan en la cocina práctica. Se diferencia porque Cocina de Sevilla directo, la (Sin coleccion) se centra en Sevilla y el otro anuncia recetas para niños.",
+      "texto": "Brownies, galletas y otras delicias: Recetas sencillas para disfrutar en compañía: 20 (Sensaciones), de Elisa Calcagno, también es un recetario, pero se limita a brownies, galletas y delicias. Cocina de Sevilla directo, la (Sin coleccion) se ordena por la referencia a Sevilla y no por un tipo de dulce.",
       "evidencias": [
         "afines_catalogo",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791387520885"
+        "isbn-9788418735868"
       ]
     }
   ],

@@ -3,30 +3,26 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato habitual para la poesía y cómodo para leer y releer poemas. Sus 272 páginas permiten llevarlo en el bolso o tenerlo junto a otros títulos de la misma colección. No hay versión Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, comparte el género de la poesía, pero con autoría distinta y con la voz propia de Charles Bukowski. Frente a (B)andadas, de David Rejas Plazas, también es poesía en español, aunque cada libro responde a un autor y a un proyecto diferentes. Ambos permiten comparar cómo dos poetas trabajan el mismo género desde voces distintas.",
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de poesía atraídos por la voz de Charles Bukowski en Si les dejas, te matarán: 1312. No es la opción indicada para quien busca narrativa de aventuras, manuales o lecturas infantiles.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias"
-      ],
-      "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 272 páginas llegan en tapa blanda, un formato ligero para leer por poemas sueltos o llevar encima. Carece de edición Kindle o audiolibro, de modo que la experiencia se limita al papel.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a299e766c6c0f757",
-  "origen": "meta-web"
+  "fuente_hash": "7e9e9bd3b34e49db",
+  "origen": "gemini-web"
 }

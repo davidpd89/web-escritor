@@ -1,53 +1,53 @@
 {
   "id": "isbn-9788428576147",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en religión y espiritualidad una lectura centrada en María como mujer, madre y discípula. No encaja con quien no quiera un libro confesional sobre su vida junto a Jesús y los dogmas marianos.",
+      "texto": "María Dolores López Guzmán recorre la vida de María junto a Jesús, del anuncio a la cruz. Nacido de mujer: Intrahistoria de María (Caminos) presenta a María como madre y discípula.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de religión y espiritualidad centrada en la intrahistoria de María. Recorre su trayectoria junto a Jesús, del anuncio a la cruz y al nacimiento de la Iglesia, y presenta los dogmas marianos desde una mirada cercana.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 174 páginas de Editorial San Pablo en castellano se leen en pocos ratos y se subrayan sin añadir peso. El formato blando facilita llevarlo en bolso y prestarlo, con buen equilibrio entre relectura y regalo.",
-      "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Respirar Salmos: Invitaciones para orar en tiempo de Cuaresma y Pascua (Materiales litúrgicos pastorales) comparte autora, María Dolores López Guzmán, y el enfoque orante, pero se centra en los salmos litúrgicos y no en la figura de María. 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas apuesta por un devocional práctico de sanación, distinto de la biografía espiritual de Nacido de mujer.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Gestación, cruz, resurrección y nacimiento de la Iglesia ordenan el recorrido de María Dolores López Guzmán. Los dogmas marianos aparecen junto a maternidad, incertidumbre y esperanza.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "María Dolores López Guzmán recorre la vida de María en 174 páginas dentro de Caminos. Editorial San Pablo lo edita en castellano y tapa blanda, con fecha de 2026-11-16. Nacido de mujer: Intrahistoria de María (Caminos) no consta en Kindle, audiolibro ni tapa dura.",
+      "evidencias": [
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Imitar a María: Meditaciones sobre la Virgen Nuestra Señora (Domine) también se centra en María, como meditaciones de Juan Moya Corredor. Respirar Salmos: Invitaciones para orar en tiempo de Cuaresma y Pascua (Materiales litúrgicos pastorales) comparte a María Dolores López Guzmán, pero orientado a orar con Salmos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788428575065",
-        "isbn-9798190512571"
+        "isbn-9791388444173"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e36af050dba7754",
+  "fuente_hash": "79dcebb892c489c8",
   "origen": "meta-web"
 }

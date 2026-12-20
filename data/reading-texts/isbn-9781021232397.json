@@ -1,43 +1,48 @@
 {
   "id": "isbn-9781021232397",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las meditaciones sobre la Virgen Maria, las gracias recibidas de Dios y los misterios del Rosario sitúan Mercedes De La Virgen Maria en el ámbito de la devoción religiosa. Sus 598 páginas encajan con lectores adultos interesados en profundizar en estas prácticas y creencias, más que con quienes buscan una novela de argumento y personajes.",
+      "texto": "La devoción mariana constituye el principal interés de este volumen para lectores de espiritualidad cristiana. Su contenido reúne reflexiones religiosas centradas en los beneficios espirituales atribuidos a la Virgen.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las gracias concedidas por Dios a la Virgen y las recibidas por los fieles articulan las meditaciones del volumen. El contenido también establece una relación con la letanía y los misterios del rosario.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 598 páginas de Mercedes De La Virgen Maria se publican en tapa blanda, un formato físico para leer las meditaciones y volver a ellas durante la consulta. Legare Street Press presenta esta edición en castellano, con una extensión que conviene tener en cuenta si se busca un libro ligero para transportar.",
+      "texto": "Las 598 páginas de este volumen de meditaciones marianas se presentan exclusivamente en tapa blanda, sin alternativa digital ni sonora entre sus formatos comerciales. La publicación de Legare Street Press, fechada el 18 de julio de 2023, reúne en castellano las reflexiones devocionales relacionadas con la letanía y los misterios del rosario.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Curso Superior De Religion comparte con Mercedes De La Virgen Maria el interés por los contenidos religiosos y la autoría atribuida a Anónimo. La diferencia está en el planteamiento anunciado por los títulos: el primero remite a un curso de religión, mientras que el segundo reúne meditaciones vinculadas a la Virgen Maria, las letanías y el Rosario.",
+      "texto": "Novena A Los Santisimos Corazones De Jesus Y De Maria comparte el interés por las prácticas devocionales vinculadas a la Virgen. Mientras aquella obra adopta la estructura de una novena dedicada a ambos corazones, este volumen desarrolla meditaciones sobre las gracias marianas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021250063"
+        "isbn-9781021299475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8deb77baad7410c",
-  "origen": "copilot-web"
+  "fuente_hash": "87b9de0b2f242326",
+  "origen": "chatgpt-web"
 }

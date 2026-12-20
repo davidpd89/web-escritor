@@ -1,41 +1,42 @@
 {
   "id": "isbn-9788467984118",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clamp color shiro encaja con lectores interesados en la ilustración, el dibujo y el universo visual de CLAMP, especialmente quienes siguen su trayectoria en el manga y el anime. No es una lectura narrativa convencional: su planteamiento pertenece al terreno de los libros de arte y se dirige a quienes buscan conocer el trabajo gráfico del grupo.",
+      "texto": "Clamp color shiro encaja en una estantería de arte de CLAMP, con origen en la muestra de Tokyo de 2024. Su arco mira atrás hasta 1989, año del debut profesional del grupo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Clamp color shiro es una publicación dedicada al trabajo de ilustración de CLAMP y a la evolución de su identidad artística desde sus primeros trabajos profesionales. El volumen se relaciona con una exposición celebrada en Tokyo en 2024 y traslada al formato de libro de arte una selección vinculada a aquel acontecimiento.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Tokyo, 2024, marca el punto de partida editorial de Clamp color shiro tras la exposición en el Centro Nacional de Arte. El otro polo es 1989 y una técnica descrita como etérea, subjetiva y ligada a la fantasía.",
       "evidencias": [
         "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 148 páginas en castellano y concentra el contenido en un volumen físico manejable. Es el formato disponible de esta edición de Norma Editorial, una opción para consultar sus imágenes en papel en lugar de depender de una pantalla.",
+      "texto": "148 páginas, tapa blanda y castellano definen Clamp color shiro en Norma Editorial, con fecha 2026-12-04. Su ISBN es 9788467984118 y no consta edición digital entre los formatos disponibles. Es uno de los dos libros de arte de CLAMP surgidos de la exposición de Tokyo de 2024.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
-        "formato_edicion",
+        "formatos_disponibles",
         "idioma",
+        "titulo",
         "editorial",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "isbn13",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Clamp color kuro es la comparación más directa: ambos libros de CLAMP nacen del mismo contexto expositivo y están dedicados a su producción artística. Frente a los volúmenes de Tokyo Babylon, que pertenecen al manga narrativo del grupo, Clamp color shiro se sitúa en el terreno de la publicación de arte.",
+      "texto": "Clamp color kuro forma pareja con Clamp color shiro como libro de arte de CLAMP nacido de la misma exposición. Tokyo Babylon 06 (Manga Shojo) es en cambio un tomo de manga, no un volumen de arte.",
       "evidencias": [
         "titulo",
         "autores",
@@ -43,12 +44,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467984125"
+        "isbn-9788467984125",
+        "isbn-9791387919665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8a44be3263f2b48",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ea02b98028351ffc",
+  "origen": "meta-web"
 }

@@ -3,31 +3,29 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege bien las 144 páginas y las ilustraciones de una novela gráfica. Esa encuadernación lo hace más cómodo para leer en casa y conservarlo que para llevarlo doblado en un bolso. Quien prefiera la lectura en pantalla no tiene aquí opción digital en los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Todas las personas que fui (Random Cómics), de Alfonso Casas, comparte el formato de cómic y la mirada sobre la vida interior, pero En busca de la felicidad perdida se presenta como una novela gráfica para aprender a ser feliz con dos autores, mientras el otro es una obra de un solo autor. Frente a Abraza a la niña que fuiste: Sana las heridas del pasado y reconecta con tu interior (Best Seller | No Ficción), de Marta Segrelles, ambos tocan el bienestar emocional, con formato narrativo ilustrado en el primero y texto de no ficción en el segundo.",
+      "modulo": "para_quien",
+      "texto": "La felicidad tratada mediante una novela gráfica es el planteamiento de En busca de la felicidad perdida: Una novela gráfica para aprender a ser feliz. Rebecca Shankland y Jean-François Marmion combinan el formato de cómic con una temática de desarrollo personal y psicología. No responde a quien busque un ensayo académico convencional o una novela escrita únicamente en prosa.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 144 páginas se presentan en tapa dura, un formato físico que permite leer y conservar la novela gráfica como volumen ilustrado. La encuadernación rígida también resulta pertinente para regalar una obra sobre felicidad y desarrollo personal. Bruguera publica esta edición en castellano.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788418040276",
-        "isbn-9788466396417"
+        "editorial",
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a26197706c728d1d",
-  "origen": "meta-web"
+  "fuente_hash": "fe4d37adb0474e73",
+  "origen": "copilot-web"
 }

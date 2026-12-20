@@ -1,36 +1,42 @@
 {
   "id": "isbn-9788412496604",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca formación técnica sobre hidrógeno verde, con ejercicios prácticos resueltos, en 202 páginas de Antonio Madrid Vicente. No encaja con quien busca divulgación general sin ejercicios.",
+      "texto": "Hidrógeno verde como materia técnica define al lector de Antonio Madrid Vicente. El título lo presenta como manual técnico y curso de formación, con ejercicios prácticos resueltos. Su publicación editorial data del 10 de enero de 2022.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Curso de formación con ejercicios prácticos resueltos es la estructura anunciada para El hidrógeno verde. Manual técnico: Curso de formación con ejercicios prácticos resueltos (SIN COLECCION). El aprendizaje combina la materia técnica con actividades ya solucionadas. Todo el contenido se ofrece en castellano.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Antonio Madrid Vicente, Editor de 2022-01-10, con 202 páginas en castellano. En papel facilita consultar el manual técnico sobre hidrógeno verde y trabajar sobre los ejercicios prácticos resueltos que anuncia el título, marcando páginas o volviendo a un ejercicio. No constan Kindle ni audiolibro, así que no sirve para estudiar en el móvil ni para escuchar.",
+      "texto": "202 páginas suma la tapa blanda de Antonio Madrid Vicente, Editor. El hidrógeno verde. Manual técnico: Curso de formación con ejercicios prácticos resueltos (SIN COLECCION) salió el 10 de enero de 2022. No consta edición en Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Carpintería de PVC: Con ejercicios prácticos resueltos (SIN COLECCION), también de Antonio Madrid Vicente, por el mismo planteamiento de curso con ejercicios. Se diferencia en la materia: hidrógeno verde frente a carpintería de PVC.",
+      "texto": "Carpintería de PVC: Con ejercicios prácticos resueltos (SIN COLECCION) comparte autor y ejercicios resueltos. La diferencia está en el oficio: carpintería de PVC frente al hidrógeno verde tratado como manual técnico.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788412643350"
@@ -39,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a252b0db8e87decd",
+  "fuente_hash": "47fadca4e812a8b3",
   "origen": "meta-web"
 }

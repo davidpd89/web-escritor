@@ -1,45 +1,44 @@
 {
   "id": "isbn-9788854062245",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca a Marco Moretti para recorrer Lisboa a pie con mapa extraíble en mano; son 192 páginas pensadas para llevar en la mochila y consultar itinerarios. No encaja con quien espera novela o un texto sobre serenidad, porque el tema es callejear y orientarse en la ciudad.",
+      "texto": "Los itinerarios a pie por Lisboa son el eje de esta guía de Marco Moretti. Su propuesta se centra en recorrer la ciudad con ayuda de un mapa extraíble, dentro de la colección NATIONAL GEOGRAPHIC WALKING GUIDES. Está concebida como una guía de viaje centrada en un destino concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en tapa blanda; con 192 páginas, Lisboa - Guía National Geographic Itinerarios a Pie: Con mapa extraible (NATIONAL GEOGRAPHIC WALKING GUIDES) se guarda en la mochila y el mapa extraíble se consulta aparte. Es la edición de National Geographic Guias.",
+      "texto": "Las 192 páginas de la guía de Lisboa se presentan en tapa blanda, en una edición en castellano de National Geographic Guias. El título anuncia un mapa extraíble como complemento de los itinerarios a pie. La edición está fechada el 14 de septiembre de 2026.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "titulo",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a China: El Reino del Dragón (Arte Milenario) [Idioma Inglés], del mismo Marco Moretti, comparte autor pero cambia destino y idioma, Lisboa en castellano frente a China en inglés. Respecto a 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA), ambos son viajes en tapa blanda, pero uno es de Marco Moretti sobre Lisboa y el otro de Arantxa Neyra sobre Madrid.",
+      "texto": "Corea del Sur: National Geographic Traveler, de Lucia Grilli, comparte con la guía de Lisboa la orientación hacia un destino turístico y el sello National Geographic. La diferencia está en el planteamiento: Marco Moretti centra su título en itinerarios a pie por Lisboa con mapa extraíble, mientras que el de Lucia Grilli se presenta como una guía Traveler dedicada a Corea del Sur.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "idioma",
-        "categorias"
+        "editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466217989",
-        "isbn-9791388015946"
+        "isbn-9788854062269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "370685c4b4b36b45",
-  "origen": "meta-web"
+  "fuente_hash": "99cdf0f1bb637dbc",
+  "origen": "copilot-web"
 }

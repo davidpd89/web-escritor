@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susaeta - Alicia en el país de las maravillas: Leer Con Susaeta - Nivel 3 encaja con público infantil que busca fantasía y aventuras. Con 72 páginas y Adaptación de Olga M Yuste, queda lejos de quien busque una edición adulta o muy extensa.",
+      "texto": "Susaeta - Alicia en el país de las maravillas: Leer Con Susaeta - Nivel 3 está orientado a la lectura infantil de clásicos fantásticos. Adaptación de Olga M Yuste presenta esta versión de Alicia en el país de las maravillas dentro de Leer Con Susaeta. El título identifica expresamente el nivel 3 de lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Susaeta - Alicia en el país de las maravillas: Leer Con Susaeta - Nivel 3 consta en tapa dura, en edición de Susaeta Ediciones y en castellano. Las 72 páginas se prestan a varias sesiones cortas en casa o en clase sin que el libro resulte voluminoso. La cubierta rígida ayuda si va a circular entre lectores infantiles.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 72 páginas de Susaeta - Alicia en el país de las maravillas: Leer Con Susaeta - Nivel 3 corresponden a una edición en tapa dura. Susaeta Ediciones publicó esta adaptación en castellano en enero de 2015. El volumen pertenece a Leer Con Susaeta y está identificado con el nivel 3.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Los buscadores de tesoros porque ambos llevan Adaptación de Olga M Yuste. Se diferencian en el mundo anunciado, Alicia en el país de las maravillas frente a una búsqueda de tesoros.",
+      "texto": "Susaeta - Blancanieves comparte con Susaeta - Alicia en el país de las maravillas: Leer Con Susaeta - Nivel 3 su carácter de adaptación infantil de fantasía y la firma de Adaptación de Olga M Yuste. La diferencia está en la presentación: Susaeta - Blancanieves identifica directamente el cuento, mientras que Susaeta - Alicia en el país de las maravillas: Leer Con Susaeta - Nivel 3 incorpora una referencia expresa al nivel de lectura.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788467739862"
+        "isbn-9788467729740"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76229e64b3ed527d",
-  "origen": "meta-web"
+  "fuente_hash": "2068a27dde735d73",
+  "origen": "copilot-web"
 }

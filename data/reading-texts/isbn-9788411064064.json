@@ -1,43 +1,40 @@
 {
   "id": "isbn-9788411064064",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita el título Tratamiento medico integral del cancer de Varios autores como manual de consulta en el ámbito de la salud. No encaja con quien busque novela, relato breve o divulgación ligera, porque la obra está en Manuales y formación y consta de 660 páginas.",
+      "texto": "El personal sanitario y los estudiantes de medicina interesados en el tratamiento integral del cáncer constituyen el público principal de este volumen. Su orientación técnica y formativa se diferencia de la de los testimonios personales sobre la enfermedad o las lecturas divulgativas de iniciación.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa dura entre los formatos disponibles, con edición Tapa dura · Panamericana. Ese soporte sostiene bien las 660 páginas de Tratamiento medico integral del cancer para consulta repetida, subrayado y uso en biblioteca o despacho.",
+      "texto": "Las 660 páginas del manual cuentan con una encuadernación en tapa dura que protege el contenido durante las consultas repetidas. Por su extensión, el formato físico favorece el estudio en un escritorio o su conservación como material de consulta profesional frente al transporte cotidiano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "edicion"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría múltiple con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, pero aquel aborda fiscalidad y este aborda tratamiento médico. Frente a Administrativo/a seguridad social 2027 temario especifico 1, de Varios autores, ambos son manuales extensos de Varios autores, uno orientado a temario administrativo y el otro a Tratamiento medico integral del cancer.",
+      "texto": "Fisiologia humana 9ª ED comparte la orientación hacia el conocimiento médico, pero estudia el funcionamiento del organismo en lugar del tratamiento oncológico. Atlas de cirugía ginecológica pertenece igualmente al ámbito sanitario especializado, con un enfoque quirúrgico y anatómico frente a la perspectiva terapéutica integral de Tratamiento medico integral del cancer.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791370623111"
+        "isbn-9788411065849",
+        "isbn-9788471012098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6d321148d09a9c3",
-  "origen": "meta-web"
+  "fuente_hash": "1643644632aef5cc",
+  "origen": "chatgpt-web"
 }

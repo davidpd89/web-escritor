@@ -1,43 +1,41 @@
 {
   "id": "isbn-9788408325970",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca un libro de arte y diseño de 160 páginas sobre Isabel Matoses: La imagen recuperada (Ilustrados), firmado por Varios autores. Quien espera novela, ensayo literario o cómic narrativo encontrará otro tipo de lectura.",
+      "texto": "El interés por Isabel Matoses y la cultura visual define el perfil de quien puede buscar este volumen ilustrado. Su temática artística lo diferencia de las publicaciones destinadas al aprendizaje de técnicas de dibujo o al desarrollo de ejercicios creativos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 160 páginas permiten abrir el libro en mesa y conservar mejor la reproducción visual. Es el formato listado para la edición de Lunwerg Editores.",
+      "texto": "Las 160 páginas de Isabel Matoses: La imagen recuperada (Ilustrados) se presentan en tapa dura, un formato que aporta rigidez a las cubiertas y protección durante las consultas repetidas. Por sus características físicas, puede conservarse como volumen de consulta artística o destinarse a regalo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con 100 fotografías que remueven la conciencia comparte autoría de Varios autores y el trabajo con imagen, pero aquel antologa fotografías de historia contemporánea y este monografía Isabel Matoses: La imagen recuperada (Ilustrados). Con Banksy: I want to be what you saw in me (MISCELANEAS) coincide en arte y diseño de Varios autores, uno sobre arte urbano y otro sobre recuperación de imagen.",
+      "texto": "Chanel XXI (Divulgación) comparte con Isabel Matoses: La imagen recuperada (Ilustrados) el interés por la cultura visual y la autoría colectiva. El primero se concentra en las colecciones de moda y su evolución estética, mientras que el segundo tiene como figura central a Isabel Matoses.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989",
-        "isbn-9789509509504"
+        "isbn-9788410989726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb16f96144ad6d63",
-  "origen": "meta-web"
+  "fuente_hash": "4f9c5d3e47d79999",
+  "origen": "chatgpt-web"
 }

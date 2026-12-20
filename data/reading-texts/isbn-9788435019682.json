@@ -4,40 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y aventuras que siguen la serie Sajones Vikingos y Normandos III de Bernard Cornwell con 448 páginas. No encaja con quien espera poesía o manual técnico, porque Los Señores del Norte es narrativa histórica.",
+      "texto": "Los Señores del Norte Sajones Vikingos y Normandos III, de Bernard Cornwell, se sitúa en la novela histórica de aventuras relacionada con sajones, vikingos y normandos. El título lo identifica como el n.º III, un dato relevante para lectores que siguen estas novelas por su orden.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los Señores del Norte Sajones Vikingos y Normandos III circula en tapa blanda con 448 páginas, formato bolsillo para saga histórica. Al figurar solo Tapa blanda, no hay versión Kindle ni audiolibro listada.",
+      "texto": "Los Señores del Norte Sajones Vikingos y Normandos III figura en tapa dura, tapa blanda y Kindle. Editora y Distribuidora Hispano Americana publicó la edición de 448 páginas en tapa blanda, fechada el 2017-05-24; las otras opciones permiten escoger una encuadernación rígida o lectura digital.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La canción de la espada (IV): 495 (Pocket Edhasa) comparte autor Bernard Cornwell y saga Sajones Vikingos y Normandos, con tono bélico similar y continuidad de protagonista. El sitio de Calais: 3 (Narrativas Históricas) es también de Bernard Cornwell, pero pertenece a otra serie con Thomas de Hookton.",
+      "texto": "La canción de la espada (IV): 495 (Pocket Edhasa) comparte con Los Señores del Norte Sajones Vikingos y Normandos III la novela histórica de aventuras de Bernard Cornwell. Los títulos identifican respectivamente los números IV y III; el primero destaca la espada, mientras que el segundo anuncia expresamente a sajones, vikingos y normandos como referentes históricos.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788435065658",
         "isbn-9788435019958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "752d8aca0862220a",
-  "origen": "meta-web"
+  "fuente_hash": "e4e708d91d24575e",
+  "origen": "copilot-web"
 }

@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo breve de 160 páginas sobre interpretación libre y quiere leer a Godi Gutierrez en castellano. No encaja con quien busca poesía o una guía clínica reglada, pues la editorial lo incluye en autoayuda dentro de ensayo y Psicología.",
+      "texto": "Libre Interpretación 2, de Godi Gutierrez, se sitúa en el ámbito de la autoayuda. Es una publicación en castellano de 160 páginas que Lulu Press editó el 11 de junio de 2009, dentro de una línea de lectura centrada en el desarrollo personal.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, edición de Lulu Press de 160 páginas del 11 de junio de 2009. El papel permite subrayado y relectura pausada; no hay edición Kindle para llevar en el móvil ni audiolibro para escucha.",
+      "texto": "Libre Interpretación 2 tiene una edición de 160 páginas en tapa blanda, publicada por Lulu Press. El volumen está en castellano y lleva el ISBN 9780557077625, que permite identificar esta edición concreta.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Crisis ecológica, cambio climático y psicología humana, de Antoni Talarn, por compartir el encuadre en Psicología y ensayo, pero Libre Interpretación 2 no trata crisis ecológica. Frente a Anatomía de la nostalgia: Una disertación médica (fuera de colección), de Johannes Hofer, ambos son ensayos con base psicológica, con objeto distinto: interpretación libre frente a disertación médica sobre nostalgia.",
+      "texto": "El Amor Que Nos Cura, de Boris Cyrulnik, y Libre Interpretación 2, de Godi Gutierrez, pertenecen al entorno de las lecturas sobre cuestiones personales. El primero presenta el amor y la curación como ejes de su título; el segundo se publica dentro de la autoayuda, sin delimitar su asunto a esas dos cuestiones.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425453281",
-        "isbn-9791387970437"
+        "isbn-9788497840859"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7f5a1550a4e3d298",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,42 +1,50 @@
 {
   "id": "isbn-9788419797575",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una obra de temática religiosa y espiritual vinculada a la idea de la acogida. Su autoría colectiva y su orientación temática la sitúan fuera de las preferencias de quienes buscan principalmente ficción de entretenimiento.",
+      "texto": "La bienvenida da título a esta obra colectiva de Varios autores publicada por Edice Ed, ubicada en religión y espiritualidad. Sus 168 páginas en castellano la sitúan como lectura breve dentro de ese ámbito, con fecha de publicación 2026-12-01.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 168 páginas en castellano. Su extensión permite distribuir la lectura en sesiones breves, y el soporte impreso facilita subrayar pasajes o incorporar anotaciones personales durante una lectura de carácter espiritual.",
+      "texto": "168 páginas en tapa blanda, en castellano, forman la edición de Edice Ed de La luz de la bienvenida, de Varios autores, fechada el 2026-12-01. Ubicada en religión y espiritualidad, esa tapa blanda es el único formato disponible para este título, sin tapa dura, Kindle ni audiolibro entre los formatos que constan.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "categorias"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el ámbito religioso y la autoría colectiva con Corintios XIII - num.199 (julio-septiembre 2026). Mientras que La luz de la bienvenida se presenta como un libro en torno a la acogida, la otra publicación es un número de revista vinculado a unas jornadas dedicadas a la teología de la caridad.",
+      "texto": "Los santos compañeros de camino en la vida cotidiana pone el acento en los santos y lo cotidiano. La luz de la bienvenida se formula en torno a la bienvenida, y Escuchar reduce su propuesta a una sola acción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788484407874"
+        "isbn-9788419797568",
+        "isbn-9788419797520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7a2481e6f92a5a6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f02dba2a7ecc4139",
+  "origen": "meta-web"
 }

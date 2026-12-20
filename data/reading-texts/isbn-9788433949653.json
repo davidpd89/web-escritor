@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788433949653",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que leen poesía y quieren un libro breve de Cristina Sánchez-Andrade, publicado en La Bella Varsovia. No encaja con quien busca una novela, un relato con trama o un poemario extenso para varias semanas.",
+      "texto": "Vida insecta encaja con lectores interesados en la poesía y en volúmenes literarios de extensión reducida. Sus 72 páginas permiten una lectura pausada y discontinua, diferente de la experiencia que busca quien prefiere una novela con una trama sostenida.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 72 páginas permiten leerlo de una sentada o en dos sesiones cortas. En Kindle se lleva entero en el móvil y facilita releer un poema concreto sin cargar con el ejemplar en papel.",
+      "texto": "La tapa blanda ofrece un volumen de 72 páginas que facilita la relectura y las anotaciones sobre el papel. La edición Kindle permite consultar la obra desde un lector electrónico o un dispositivo móvil, además de ajustar el tamaño del texto.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vida insecta comparte autoría con Las lagartijas huelen a hierba, también de Cristina Sánchez-Andrade. Ambas obras presentan referencias a animales en sus títulos, mientras que Vida insecta se distingue por su presentación como un volumen de poesía de 72 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410234055"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b9519ca5dfabafc",
-  "origen": "meta-web"
+  "fuente_hash": "c07a96da85f62b8f",
+  "origen": "chatgpt-web"
 }

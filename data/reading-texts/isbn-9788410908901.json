@@ -1,50 +1,65 @@
 {
   "id": "isbn-9788410908901",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la espiritualidad cristiana y la devoción mariana. Por su naturaleza de tratado religioso, responde a intereses distintos de quienes buscan ficción narrativa o una introducción general a las religiones.",
+      "texto": "Devoción mariana con aparato crítico es el eje de Tratado de la verdadera devoción a la Santísima Virgen María: Edición con prólogo y notas, de San Luis María Grignion de Montfort, dirigida a lectores interesados en teología espiritual comentada. Sus 184 páginas combinan el texto con introducciones y anotaciones.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición del tratado de San Luis María Grignion de Montfort incorpora un prólogo y notas. Publicada por Editorial Letra Minúscula, presenta el texto en castellano, en tapa blanda y con una extensión de 184 páginas.",
+      "texto": "Editorial Letra Minúscula edita Tratado de la verdadera devoción a la Santísima Virgen María: Edición con prólogo y notas en castellano con fecha de 2026-11-23. Se distingue por incluir prólogo y notas sobre el tratado de San Luis María Grignion de Montfort.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "formato_edicion",
+        "fecha_publicacion",
         "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Criterios sobre la práctica devocional hacia la Virgen María articulan el texto de San Luis María Grignion de Montfort. El tratamiento textual se apoya en notas aclaratorias y en la vinculación con el ensayo espiritual.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 184 páginas, con prólogo y notas. El formato impreso permite marcar pasajes del tratado, añadir anotaciones personales y volver a fragmentos concretos durante sucesivas lecturas.",
+      "texto": "Tapa blanda define la edición de Editorial Letra Minúscula para Tratado de la verdadera devoción a la Santísima Virgen María: Edición con prólogo y notas, con 184 páginas. No consta alternativa digital ni en audio en este catálogo para la obra de San Luis María Grignion de Montfort.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la temática mariana con A Cristo por María: Cofradía del Descendimiento de la Cruz y Lágrimas de Nuestra Señora (1939-2014), de Federico Pradas Ibáñez. El primero desarrolla un tratado devocional, mientras que el segundo centra su atención en una cofradía concreta.",
+      "texto": "María, la construcción de un mito: Cómo la Virgen llegó a convertirse en semidiosa: 80 (Altoparlante) trata la figura mariana desde un análisis histórico-crítico, a diferencia del enfoque devocional de Tratado de la verdadera devoción a la Santísima Virgen María: Edición con prólogo y notas. Con YOGASUTRA: Nueva traducción del sánscrito, anotada y con prólogo coincide en el trabajo anotado sobre una fuente espiritual, pero parte de otra tradición.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788484654629"
+        "isbn-9788410908024",
+        "isbn-9791387799847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74105f1fd2e29b94",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3345bf71907adb3e",
+  "origen": "gemini-web"
 }

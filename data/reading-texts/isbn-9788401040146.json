@@ -1,39 +1,44 @@
 {
   "id": "isbn-9788401040146",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Navegar aguas árticas y antárticas centra este libro de Javier Reverte, pensado para quien lee viajes a territorios extremos. No encaja igual con quien busque una novela o una guía práctica de destinos cercanos.",
+      "texto": "Navegar aguas árticas y antárticas es el asunto de Confines: Navegando aguas árticas y antárticas (Obras diversas). Javier Reverte lo desarrolla en 312 páginas dentro de Obras diversas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "312 páginas en tapa blanda se transportan bien en mochila o maleta y permiten doblar esquinas y anotar. Al no figurar Kindle entre los formatos, la lectura queda ligada al ejemplar físico.",
+      "texto": "Plaza & Janés edita Confines: Navegando aguas árticas y antárticas (Obras diversas) en tapa blanda. Son 312 páginas en castellano, sin Kindle ni audiolibro registrados.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El río de la luz: Un viaje por Alaska y Canadá (Best Seller | Ficción) también es de Javier Reverte y también se mueve por latitudes frías. Confines: Navegando aguas árticas y antárticas (Obras diversas) amplía el foco a dos polos, frente al recorrido por Alaska y Canadá del otro título.",
+      "texto": "Muñecas rotas (Éxitos), de Javier Reverte, comparte autor con Confines: Navegando aguas árticas y antárticas (Obras diversas). Muñecas rotas (Éxitos) cambia la navegación por aguas árticas y antárticas por un título sin destino geográfico, dentro de Éxitos frente a Obras diversas.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466375627"
+        "isbn-9788401035722"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84be2065764f4748",
+  "fuente_hash": "003ea2f967899ce0",
   "origen": "meta-web"
 }

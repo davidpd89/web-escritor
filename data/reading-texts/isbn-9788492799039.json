@@ -4,45 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la obra de Ana Rossetti y busca poesía en castellano. Encaja con lector de Poesía que quiere un volumen breve; no encaja con quien espera una novela juvenil larga o narrativa.",
+      "texto": "Ana Rossetti reúne Señales Y Muestras: Prólogo de Manuel Rico (POESIA) en 72 páginas de poesía. Quien quiere un poemario breve con prólogo de Manuel Rico tiene esos dos datos antes de abrirlo.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Tapa blanda · Bartleby Editores,s.l, de Bartleby Editores, con 72 páginas. Se publicó el 2016-04-25 en formato tapa blanda y en idioma es.",
+      "texto": "Bartleby Editores firma Señales Y Muestras: Prólogo de Manuel Rico (POESIA), de Ana Rossetti, con prólogo de Manuel Rico anunciado en el título. Esta edición de 2016 suma 72 páginas en castellano dentro de POESIA.",
       "evidencias": [
-        "edicion",
         "editorial",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "fecha_publicacion",
-        "formato_edicion",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda entre los formatos disponibles. Sus 72 páginas se llevan fácil en bolso y aguantan el subrayado; es el formato que tiene Bartleby Editores,s.l en catálogo.",
+      "texto": "Ana Rossetti aparece en Bartleby Editores con Señales Y Muestras: Prólogo de Manuel Rico (POESIA) únicamente en tapa blanda. Son 72 páginas de poesía, sin tapa dura, Kindle ni audiolibro para esta edición con prólogo de Manuel Rico.",
       "evidencias": [
+        "autores",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Punto umbrío (Poesía), también de Ana Rossetti, comparte autoría y foco en Poesía, pero Señales Y Muestras: Prólogo de Manuel Rico (POESIA) añade prólogo de Manuel Rico. Frente a El libro de las ciudades: 312 (Las Tres Edades), de la misma autora, cambia de registro urbano a muestras y señales más breves.",
+      "texto": "Punto umbrío (Poesía), de Ana Rossetti, comparte autora y poesía, sin el prólogo de Manuel Rico que distingue a Señales Y Muestras: Prólogo de Manuel Rico (POESIA). Una mano de santos: 55 (Las Tres Edades), de Ana Rossetti, cambia el poema por la narrativa de Las Tres Edades.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788494880018",
-        "isbn-9788418708602"
+        "isbn-9788478443727"
       ]
     }
   ],

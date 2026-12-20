@@ -1,39 +1,42 @@
 {
   "id": "isbn-9788410989696",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y diseño y en un libro de divulgación de 128 páginas. No encaja con quien busca una novela o un manual técnico extenso.",
+      "texto": "Gucci ocupa el centro de Gucci (Divulgación), firmado por Varios autores. RBA Libros lo presenta con la etiqueta Divulgación, así que el nombre de la casa marca claramente su tema.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura se conserva mejor como ejemplar de consulta y regalo, con 128 páginas. En Kindle se lleva en el móvil o lector sin cargar el volumen físico.",
+      "texto": "128 páginas en tapa dura conviven con una versión en Kindle. RBA Libros ofrece así Gucci (Divulgación) en papel y en digital, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Chanel (Divulgación) porque ambos se presentan como libros de divulgación con nombre propio en el título. Se diferencian en la firma o figura que encabeza cada título.",
+      "texto": "Chanel (Divulgación) y Dior (Divulgación) comparten la marca Divulgación con Gucci (Divulgación), cambiando la casa del título. Prada (Divulgación) sigue el mismo patrón, centrado en Prada.",
       "evidencias": [
         "titulo",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410989672"
+        "isbn-9788410989672",
+        "isbn-9788410989689",
+        "isbn-9788410989702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f11d85796fd9764",
+  "fuente_hash": "4f8fc0d33ff17ff8",
   "origen": "meta-web"
 }

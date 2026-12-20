@@ -4,45 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca el testimonio de La Niñera Anónima sobre crianza en hogares de ultrarricos y lo que ocurre tras las puertas de familias ricas. No encaja con quien espera novela romántica o manual de instrucciones, porque La niñera anónima: Confesiones de una niñera infiltrada en el mundo de los ultrarricos (Testimonios de vida) se mueve en biografías y memorias y en familia y crianza.",
+      "texto": "Quienes buscan testimonios sobre el privilegio y la crianza en hogares de ultrarricos encuentran en La niñera anónima: Confesiones de una niñera infiltrada en el mundo de los ultrarricos (Testimonios de vida) el relato de más de una década de servicio. La Niñera Anónima narra desde dentro apartamentos separados de los padres y normas de discreción absoluta, sin revelar identidades reales.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El contraste entre el poder económico y la vida cotidiana de los menores vertebra la obra de La Niñera Anónima. Examina la distancia afectiva, el papel del personal doméstico y las contradicciones de familias convencidas de resolverlo todo con dinero.",
+      "evidencias": [
         "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata cómo crecen niños rodeados de lujo, qué significa educar cuando el dinero parece resolverlo todo y qué lugar ocupan las personas que crían. El enfoque parte de más de una década de trabajo para familias ricas, con observación directa de apartamentos separados y de la obligación de desaparecer.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 352 páginas permiten lectura continua y anotaciones al margen, y al ser edición de Lunwerg Editores en tapa blanda resulta manejable para llevar y prestar. Es el único formato recogido, así que la elección es entre esa edición física y no otra.",
+      "texto": "Trescientas cincuenta y dos páginas en tapa blanda reúne la edición de Lunwerg Editores prevista para el 24 de febrero de 2027. Es el único formato recogido para este título en castellano, con ISBN 9791388220661.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi, Frédéric Lejeal, que se centra en poder político y redes de influencia, La niñera anónima: Confesiones de una niñera infiltrada en el mundo de los ultrarricos (Testimonios de vida) aborda poder y dinero desde la crianza. Ambos comparten el testimonio en primera persona, pero uno mira a la esfera pública y el otro a la intimidad doméstica.",
+      "texto": "Frente a Enemigos del Reich: Los deportados españoles del tren fantasma, de Diego Conte, este volumen cambia el testimonio histórico de posguerra por la crónica íntima de hogares acomodados. Con Diario de una tarotista: Historias, intuiciones y aprendizajes de una vida entre cartas, de Zoyla Ramos, comparte el tono confesional en primera persona, aunque aquí el foco recae en la dinámica familiar.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9782315023707"
+        "isbn-9791370633516",
+        "isbn-9788467084146"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9a2f37b9c2802fa0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

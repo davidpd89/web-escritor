@@ -1,50 +1,62 @@
 {
   "id": "isbn-9781021303790",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en los textos bíblicos, la espiritualidad y las traducciones religiosas procedentes del latín. Su contenido encaja menos con quienes buscan ficción o ejercicios contemporáneos de desarrollo personal.",
+      "texto": "Versión en español de la Vulgata latina enfocada en textos sagrados clásicos, pensada para lectores interesados en la lectura devocional o filológica en castellano. Atribuida a Anónimo, encaja en quien busca una traducción histórica de referencia.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La edición de Legare Street Press, publicada en 2023, reúne 462 páginas en castellano. Su rasgo distintivo es la selección de libros bíblicos traducidos a partir de la tradición textual latina.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "autores",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 462 páginas en un soporte físico para la lectura religiosa y la consulta de pasajes. Permite distribuir la lectura en sesiones dedicadas a los distintos textos incluidos en el volumen.",
+      "modulo": "esta_edicion",
+      "texto": "Reimpresión de Legare Street Press en tapa blanda con 462 páginas y fecha de publicación editorial del 18 de julio de 2023. Mantiene la repetición «De La Prophecia» del encabezamiento catalogado y el ISBN 9781021303790.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Selección de libros sagrados y proféticos vertidos desde la Vulgata latina constituye el eje de este volumen de Legare Street Press. El tratamiento privilegia el texto traducido en castellano como testimonio litúrgico y de tradición histórica.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda con 462 páginas es el único formato disponible registrado para esta referencia de Legare Street Press. Carece de ediciones vinculadas en tapa dura, Kindle o audiolibro.",
+      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Curso Superior De Religion la temática religiosa y la autoría anónima. Mientras este volumen reúne traducciones de escritos sagrados, el otro título presenta su materia bajo la estructura de un curso.",
+      "texto": "La Biblia Vulgata Latina, Tr. Y Anotada Por P. Scio De San Miguel, de Anónimo, comparte el mismo origen textual latino y la autoría anónima, aunque amplía el alcance respecto a este recorte. En contraste con Curso Superior De Religion, de Anónimo, de tono más escolar, este volumen se centra en la traducción de libros bíblicos concretos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9781021176011",
         "isbn-9781021250063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca6408adbc5f13e2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "00053dfa6636bfc0",
+  "origen": "gemini-web"
 }

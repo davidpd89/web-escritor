@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la ficción histórica y en la narrativa contemporánea de Mario Vargas Llosa. La extensión de 528 páginas encaja menos con quienes buscan una lectura corta o una aproximación a la historia mediante textos exclusivamente documentales.",
+      "texto": "528 páginas hacen de La Fiesta del Chivo (edición especial conmemorativa) (Contemporánea | Narrativa) una novela histórica extensa de Mario Vargas Llosa. Quien busque una lectura larga tiene aquí ese volumen.",
       "evidencias": [
-        "autores",
+        "numero_paginas",
+        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se trata de una edición especial conmemorativa publicada por Penguin Bolsillo. Su presentación en tapa dura reúne 528 páginas en castellano, con una encuadernación orientada a la conservación del ejemplar.",
+      "texto": "Penguin Bolsillo firma en 2025 La Fiesta del Chivo (edición especial conmemorativa) (Contemporánea | Narrativa). La mención conmemorativa forma parte del título y la separa de una presentación ordinaria. Son 528 páginas en tapa dura y en castellano.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "formato_edicion",
+        "fecha_publicacion",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tiempos recios (Contemporánea | Narrativa), de Mario Vargas Llosa, comparte colección con La Fiesta del Chivo (edición especial conmemorativa) (Contemporánea | Narrativa). Cinco Esquinas (Contemporánea | Narrativa) mantiene autor y colección, con un título de lugar urbano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466360470",
+        "isbn-9788466343121"
       ]
     },
     {
@@ -31,23 +45,13 @@
         "numero_paginas",
         "titulo"
       ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Dos soledades: Un diálogo sobre la novela en América Latina (Hispánica), aunque aquí Mario Vargas Llosa escribe ficción histórica en lugar de conversar sobre literatura. El país de las mil caras: Escritos sobre el Perú (Obra periodística Vargas Llosa II): Obra periodística II (Hispánica) ofrece otra aproximación a su escritura, desde el periodismo.",
-      "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias"
-      ],
-      "enlaces": [
-        "isbn-9788420454160",
-        "isbn-9788420460406"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "fa6752dd0547e10b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

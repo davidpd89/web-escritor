@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca en castellano Shinrin-yoku (SIN COLECCION), de Annette Lavrijsen, con 200 páginas y edición de Libros del Lince en tapa blanda. No encaja con quien espera novela o manual universitario, porque su encuadre editorial es autoayuda y su tema es bosque y bienestar.",
+      "texto": "Annette Lavrijsen centra Shinrin-yoku: Sumergirse en el bosque (SIN COLECCION) en el bosque como tema. Sus 200 páginas se dirigen a quien quiere leer sobre esa práctica concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, con 200 páginas. Ese formato permite llevarlo al parque y marcar ejercicios, sin depender de batería.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Respecto a 100 formas de cambiar tu vida: La ciencia detrás de potenciar la salud, la felicidad, las relaciones y el éxito / 100 Ways to Change Your Life: La ... la felic idad, las relaciones y el éxito, de Liz Moody, comparte interés por salud y hábitos, pero Shinrin-yoku se centra en bosque. Frente a A la mierda la dieta: Una guía sobre cómo sanar tu relación con la comida y tu cuerpo (Sin límites), de Julia Fernández-Renau, cambia alimentación por naturaleza.",
+      "modulo": "que_formato_elegir",
+      "texto": "SIN COLECCION identifica esta presentación de Los Libros del Lince, fechada el 2018-04-09. Consta únicamente en tapa blanda, con 200 páginas en castellano y sin opción digital citada.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bloom, de Jenifer Pérez Fernández, aparece junto a este título sin subtítulo explicativo en su nombre. A la mierda la dieta: Una guía sobre cómo sanar tu relación con la comida y tu cuerpo (Sin límites) se centra en comida y cuerpo, no en el bosque de Annette Lavrijsen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798890981776",
-        "isbn-9791387949624"
+        "isbn-9791387949624",
+        "isbn-9791388580338"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "962b5c4c4f5183ff",
+  "fuente_hash": "2b9d2c16987e2a73",
   "origen": "meta-web"
 }

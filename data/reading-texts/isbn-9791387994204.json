@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan juegos de fútbol para poner a prueba el ingenio, dentro de Libros de deportes. No encaja con quien espera una historia seguida o un manual táctico para entrenar.",
+      "texto": "Los enigmas relacionados con el fútbol marcan el contenido de este libro infantil de Varios autores. Encaja con niños que disfrutan resolviendo misterios y juegos de ingenio vinculados al deporte; no responde a quien busca una narración deportiva convencional o un manual de entrenamiento futbolístico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa resolviendo más de 50 juegos y misterios de fútbol propuestos en sus 160 páginas. Cada reto plantea poner a prueba el ingenio con formato de enigma breve, pensado para tiempo libre.",
+      "texto": "Más de 50 juegos y misterios permiten poner a prueba el ingenio mediante actividades relacionadas con el fútbol. El libro plantea una participación activa: el lector afronta los enigmas como retos en lugar de limitarse a seguir una historia. Sus 160 páginas reúnen estas propuestas en un volumen de actividades.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -21,21 +22,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 160 páginas permiten escribir, marcar y compartir en casa o en el campo. En Kindle, el mismo contenido se lleva en el móvil para resolver los enigmas sin cargar el libro.",
+      "texto": "La tapa blanda permite manejar las 160 páginas durante las sesiones de juegos y enigmas, mientras que Kindle ofrece la posibilidad de llevar el libro en un dispositivo de lectura compatible. Ambas opciones corresponden al mismo título de Varios autores, publicado por Ediciones B, y permiten elegir entre soporte físico y digital.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección de enigmas con La isla de los misterios (Sociedad secreta de superlistos): 201 acertijos para poner a prueba tu ingenio (No ficción ilustrados), de Varios autores, aunque aquel no es de fútbol y propone 201 acertijos. Frente a Atrápame si puedes (Libro interactivo), de Varios autores, ambos piden seguir pistas, pero Super enigmas de fútbol: Más de 50 juegos y misterios para poner a prueba tu ingenio se centra en deporte y no en atrapar culpables.",
+      "texto": "La isla de los misterios (Sociedad secreta de superlistos): 201 acertijos para poner a prueba tu ingenio (No ficción ilustrados) comparte el planteamiento de resolver retos de ingenio. La diferencia es temática y de cantidad: Super enigmas de fútbol: Más de 50 juegos y misterios para poner a prueba tu ingenio (Libros de deportes) concentra sus actividades en el fútbol y anuncia más de 50 juegos y misterios, frente a los 201 acertijos del otro título.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388220500",
         "isbn-9788420440095"
       ]
     }
@@ -43,5 +47,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "b4e797c5f9b8cb55",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

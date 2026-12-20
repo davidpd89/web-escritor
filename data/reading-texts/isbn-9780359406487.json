@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de narrativa contemporánea en castellano que buscan una novela de 222 páginas de Jaime Cabrera González. Editada por Lulu Press, se inscribe en narrativa contemporánea. No encaja con quien busque poesía, guía o manual técnico.",
+      "texto": "Los convidados del sábado, de Jaime Cabrera González, pertenece a la narrativa contemporánea. El título sitúa a los convidados y al sábado como referencias centrales de la obra, mientras que su extensión de 222 páginas permite identificar una narración de longitud intermedia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda, con 222 páginas en castellano. Ese formato resulta práctico para lectura seguida y para anotaciones al margen. Es la opción disponible para este título.",
+      "texto": "Los convidados del sábado se presenta en tapa blanda, con 222 páginas en castellano. Lulu Press publicó esta edición de Jaime Cabrera González el 2019-02-04, con el ISBN 9780359406487. La presentación corresponde a la obra incluida en narrativa contemporánea.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "formato_edicion"
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 25 últimos veranos (Memorias), que es un título de memorias, Los convidados del sábado es narrativa contemporánea de ficción firmada por Jaime Cabrera González. Con (A)típicas, la coincidencia está solo en el estante de narrativa, pero cada obra aborda asuntos distintos con autorías diferentes.",
+      "texto": "Adolfo: Anécdota Hallada Entre Los Papeles De Un Desconocido..., de Benjamin Constant, comparte con Los convidados del sábado su presentación como obra narrativa. El título de Benjamin Constant anuncia una anécdota encontrada entre documentos ajenos, mientras que el de Jaime Cabrera González sitúa el foco en unos convidados y un día concreto. Son puntos de partida distintos para acercarse a ambas lecturas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9781021297266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9aa40820aabca4f7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los niños de Bullerbyn 1, de Astrid Lindgren, encaja con lectores infantiles que disfrutan de historias de niños jugando y conviviendo en un pueblo. Quien busque una novela juvenil larga o con un conflicto adulto no encontrará aquí ese registro.",
+      "texto": "Los niños de Bullerbyn son los protagonistas identificados en Los niños de Bullerbyn 1, de Astrid Lindgren. El título lo presenta como el n.º 1 de la serie, un dato relevante para lectores infantiles que buscan comenzar por el volumen así numerado. La obra pertenece a la literatura infantil y tiene 136 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Los niños de Bullerbyn 1, de Astrid Lindgren, está disponible en tapa dura, que protege mejor las 136 páginas en la lectura infantil y en la relectura. Ese formato también aguanta bien el uso en casa y el préstamo entre hermanos.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Pippi Calzaslargas, de Astrid Lindgren, Los niños de Bullerbyn 1, de Astrid Lindgren, comparte autora y público infantil, pero cambia la protagonista solitaria por un grupo de niños que juegan juntos. Más aventuras en Bullerbyn: 2, de Astrid Lindgren, continúa ese mismo grupo, mientras Pippi abre otro mundo con otra protagonista.",
+      "modulo": "que_formato_elegir",
+      "texto": "Los niños de Bullerbyn 1 tiene 136 páginas en tapa dura, en una edición de Editorial Kókinos publicada el 2026-05-06. El volumen está en castellano y corresponde a la obra infantil de Astrid Lindgren. El ISBN 9791387686321 identifica esta publicación concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lotta alborota (Astrid Lindgren) comparte con Los niños de Bullerbyn 1 la autoría de Astrid Lindgren y el protagonismo infantil. El primero identifica a Lotta como personaje central y destaca su comportamiento alborotador, mientras que el segundo presenta a los niños de Bullerbyn como protagonistas colectivos. La diferencia está entre una historia centrada en un personaje y otra cuyo título reúne a varios niños.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387686420",
-        "isbn-9788417742096"
+        "isbn-9791387686000"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1dcbf8b0fa5f7472",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

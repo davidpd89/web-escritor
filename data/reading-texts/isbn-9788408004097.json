@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de romance y narrativa juvenil que siguen sagas en castellano. ¡Buenos días, princesa!, de Blue Jeans, tiene 544 páginas en tapa blanda y se incluye en juvenil. No encaja con quien busque libro breve o infantil.",
+      "texto": "¡Buenos días, princesa! pertenece al romance juvenil de Blue Jeans y está vinculado editorialmente a la narrativa contemporánea. Su título utiliza una expresión afectiva como referencia central, dentro de una novela de 544 páginas destinada al público juvenil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda, edición de Editorial Planeta con 544 páginas. El blanda aligera el peso pese a la extensión y resulta cómodo para lectura prolongada. No hay Kindle ni audiolibro.",
+      "texto": "¡Buenos días, princesa! se ofrece en tapa blanda y Kindle. La edición impresa de Editorial Planeta tiene 544 páginas en castellano y se publicó en noviembre de 2014. Kindle constituye la alternativa electrónica de esta novela juvenil de Blue Jeans.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con No sonrías que me enamoro: El Club de los Incomprendidos, 2 (Bestseller), comparte autor Blue Jeans y línea de romance juvenil, cambia la entrega dentro del Club. Frente a Algo tan sencillo como estar contigo: Algo tan sencillo, 3 (Bestseller), también de Blue Jeans, la afinidad es autor y género, la diferencia es la saga a la que pertenece cada título.",
+      "texto": "No sonrías que me enamoro: El Club de los Incomprendidos, 2 (Bestseller) comparte con ¡Buenos días, princesa! la autoría de Blue Jeans y su orientación hacia el romance juvenil. La diferencia está en la identificación editorial: No sonrías que me enamoro: El Club de los Incomprendidos, 2 (Bestseller) aparece como entrega numerada de El Club de los Incomprendidos, mientras que ¡Buenos días, princesa! utiliza una expresión afectiva como título.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408194248",
         "isbn-9788408151203"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9265e463678ec5ef",
-  "origen": "meta-web"
+  "fuente_hash": "cbeb39266627a35e",
+  "origen": "copilot-web"
 }

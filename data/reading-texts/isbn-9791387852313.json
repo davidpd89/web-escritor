@@ -1,49 +1,50 @@
 {
   "id": "isbn-9791387852313",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren entender por qué compran productos que no necesitan y cómo influyen las marcas en esa elección. Quien busque un manual de empresa centrado en ventas encontrará un enfoque situado en el lado de quien compra.",
+      "texto": "95 % de decisiones de compra subconscientes es el dato de partida de Aarron Atkinson-Toal. Marcas, tiendas y carrito de la compra son su terreno para quien quiere decidir con más conciencia.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Plantea una lectura sobre psicología del consumo apoyada en humor y ejemplos reales. Aarron Atkinson-Toal sostiene que el 95 % de lo que se compra responde a procesos subconscientes, examina cómo actúan marcas y tiendas y propone recursos para elegir de forma más consciente.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Olor a pan en supermercados, Coca-Cola, Jaguar y la mosca de los urinarios de Schiphol ilustran el comportamiento del consumidor. Aarron Atkinson-Toal lo explica con humor y casos reales, desde el lado de quien compra.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 320 páginas, un formato ligero para leer en casa o llevar en la mochila. Al no figurar Kindle entre los formatos disponibles, la lectura en el móvil no es una opción en esta edición.",
+      "texto": "320 páginas en tapa blanda de Hestia recogen los casos de Coca-Cola, Jaguar y Schiphol citados por Aarron Atkinson-Toal. Por qué compramos lo que no necesitamos no aparece en Kindle ni audiolibro entre sus formatos disponibles.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a ALQUIMIA: El sorprendente poder de las ideas que no tienen ningún sentido, de Rory Sutherland, por el interés en cómo se toman decisiones poco racionales. Se diferencia de Adicciones en el trabajo: Guía práctica. Alcohol, fármacos, drogas, juego y pantallas: prevenir, detectar y actuar en la empresa sin estigmatizar, de José Luis Efraín Zeballos, porque su centro es la compra y las marcas, no la empresa.",
+      "texto": "ALQUIMIA: El sorprendente poder de las ideas que no tienen ningún sentido comparte interés por decisiones que no siguen la lógica aparente. Por qué compramos lo que no necesitamos lo aplica a marcas, tiendas y al 95 % subconsciente.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399320756",
         "isbn-9791399087222"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2963db2761c54012",
+  "fuente_hash": "e0868b537c449f83",
   "origen": "meta-web"
 }

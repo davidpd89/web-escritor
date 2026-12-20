@@ -1,39 +1,54 @@
 {
   "id": "isbn-9791399345605",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a responsables de empresas y lectores interesados en identificar problemas organizativos que pueden pasar inadvertidos. Su enfoque empresarial se aleja de las necesidades de quienes buscan formación sobre fiscalidad o economía doméstica.",
+      "texto": "Arantzazu Bueno se dirige a empresas que no ven lo que las está debilitando, según plantea el subtítulo. La pregunta de cómo abrir los ojos antes de que sea tarde ordena esas 142 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La ceguera organizacional nombra el problema central y Bueno Advisory Editions lo publica dentro de economía y empresa. El enfoque queda en detectar el debilitamiento interno antes de que avance.",
+      "evidencias": [
+        "titulo",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 142 páginas en un volumen manejable para llevar al trabajo. El formato impreso permite subrayar conceptos y añadir anotaciones relacionadas con la propia empresa.",
+      "texto": "Bueno Advisory Editions edita a Arantzazu Bueno en tapa blanda, con 142 páginas en castellano. La ceguera organizacional lleva ISBN 9791399345605 y fecha del 18 de diciembre de 2026, sin Kindle ni audiolibro entre los formatos recogidos.",
       "evidencias": [
+        "editorial",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por el funcionamiento empresarial con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital. Mientras este último aborda la gestión de personas y los cambios tecnológicos, Arantzazu Bueno centra su atención en la dificultad de reconocer las debilidades de una organización.",
+      "texto": "(ADGD352PO) Transformación digital de la empresa trata la empresa desde la transformación digital, mientras Arantzazu Bueno parte de lo que la organización no ve. (MF0238_3) Gestión de recursos humanos se centra en recursos humanos, un ámbito más acotado que la ceguera organizacional del título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388334726"
+        "isbn-9791388334429",
+        "isbn-9791388573231"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fad933e526228843",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1d40b273843ef1e5",
+  "origen": "meta-web"
 }

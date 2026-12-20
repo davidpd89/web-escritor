@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles interesados en historias ilustradas que combinan fantasía, aventuras y relaciones románticas. Encaja menos con quienes buscan una novela exclusivamente textual o prefieren romances ambientados en escenarios realistas.",
+      "texto": "Encaja con lectores juveniles de cómic que siguen fantasía y romance con una princesa y un rey de las bestias. El título lo identifica como el n.º 09, de Yu Tomofuji, así que presupone tomos anteriores. No es el punto de entrada para quien empiece la serie ni para quien evite el romance juvenil.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 192 páginas en tapa blanda permiten leer esta entrega en papel y transportarla con facilidad. La edición en castellano resulta práctica para quienes reúnen los distintos volúmenes de la colección en una misma estantería.",
+      "texto": "Devir lo edita en tapa blanda, con 192 páginas en castellano. Ese formato facilita seguir la serie en papel, leer el tomo de una sentada larga y guardarlo junto a los demás números. La cubierta flexible es práctica para hojear viñetas sin forzar un lomo rígido.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "idioma",
-        "titulo"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación directa es La princesa y el rey de las bestias núm. 08: 8, de Yu Tomofuji, por compartir serie y autoría. La diferencia es el lugar que cada título indica dentro de esa serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387885410"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c334ae2bb500c1e7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

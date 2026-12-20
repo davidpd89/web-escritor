@@ -1,44 +1,41 @@
 {
   "id": "isbn-9781105061837",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Ceremonias del Kuanaldo de Ernesto Valdés Jane y quiere religión y espiritualidad específica. Con 58 páginas en tapa blanda, encaja menos con quien busca ficción o desarrollo personal amplio.",
+      "texto": "Kuanaldo nombra el centro de Ceremonias del Kuanaldo, de Ernesto Valdés Jane. A diferencia de otros títulos del autor citados en el catálogo, este no incorpora caminos en su denominación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, sus 58 páginas de Lulu Press se llevan y subrayan con facilidad. Al figurar únicamente ese formato en formatos disponibles, no hay versión Kindle ni audiolibro.",
+      "texto": "58 páginas reúne Ceremonias del Kuanaldo en tapa blanda. Lulu Press consta como editorial, no Lulu.com.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Caminos de Ifá. Eyiogbe y Omolúos de Ernesto Valdés Jane y coincide en religión y espiritualidad y edición en castellano en tapa blanda. Frente a ese camino de Ifá, Ceremonias del Kuanaldo, de 58 páginas, se centra en Kuanaldo y funciona como compendio específico.",
+      "texto": "Kuanaldo se contrasta con Ceremonias preliminares de Untefá, de Ernesto Valdés Jane, porque ese título añade preliminares y nombra Untefá. La coincidencia está en empezar por Ceremonias.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781105074110"
+        "isbn-9781105061820"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "270d07d26be298f1",
+  "fuente_hash": "799d12b8acf756c2",
   "origen": "meta-web"
 }

@@ -4,19 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y novela gráfica interesados también en ensayo, poder y política. La resistencia del jabalí, de Stéphane Levallois, tiene 118 páginas. Quien prefiera una biografía solo en texto o una historia infantil encontrará un formato distinto.",
+      "texto": "La resistencia del jabalí, firmada por Stéphane Levallois, conecta con lectores interesados en biografías, historia y poder político a través de la viñeta. Quien busque prosa tradicional sin componente gráfico o un tratado académico extenso quedará fuera de su enfoque.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, adecuada para hojear sus 118 páginas y apreciar la parte gráfica en papel. No figura Kindle entre los formatos disponibles, así que no es la opción para leer en el móvil. Su extensión contenida facilita llevarlo y prestarlo.",
+      "texto": "Disponible únicamente en tapa blanda por Elephant Books, reúne 118 páginas en un formato práctico para consultar en casa o en desplazamientos. La encuadernación flexible facilita hojear las láminas con comodidad.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas"
       ]
     }
@@ -24,5 +24,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "1f7bab95401f99e5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

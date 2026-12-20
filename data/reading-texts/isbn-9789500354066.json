@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alfonsina Sttorni. Poesía, de Alfonsina Storni, encaja con quien busca poesía reunida y con quien quiere un volumen de 716 páginas de Losada para tener el corpus en un solo libro. No encaja con quien busca novela narrativa de trama lineal, porque la editorial lo incluye en poesía y no en narrativa.",
+      "texto": "716 páginas de Alfonsina Storni reúne Losada bajo el título Alfonsina Sttorni. Poesía. La salida, fechada el 2018-04-25 y en castellano, apunta a quien quiere un conjunto amplio y no un cuaderno breve.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda con 716 páginas, volumen que reúne mucho material y que pesa como libro de referencia en estantería. La edición de Losada se presta a consulta prolongada más que a transporte diario.",
+      "texto": "Losada concentra las 716 páginas en un solo volumen en tapa blanda, fechado el 2018-04-25. No constan Kindle ni audiolibro para esta presentación en castellano.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Antología poética (Austral Poesía), Alfonsina Sttorni. Poesía comparte autora y género de poesía, con un corpus más extenso en un caso y una selección más acotada en el otro. Quien quiere recorrer la obra completa y quien prefiere una muestra breve encuentran opciones distintas.",
+      "texto": "Irremediablemente (SIN COLECCION), de Alfonsina Storni, nombra una obra concreta frente al volumen general de poesía. La inquietud del rosal, también de Alfonsina Storni, acota el título a esa imagen del rosal.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467058925"
+        "isbn-9788478399116",
+        "isbn-9789403916545"
       ]
     }
   ],

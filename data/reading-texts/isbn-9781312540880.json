@@ -4,44 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Romance corto en castellano. Mi historia eres tu de Kari Connor, con 130 páginas, encaja con lectores de historias sentimentales breves, no con quien quiera ensayo o misterio.",
+      "texto": "Mi historia eres tu pertenece al romance y sitúa las relaciones sentimentales como referencia temática. Kari Connor firma esta obra de 130 páginas, cuyo título establece una relación directa entre la historia personal y otra persona.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 130 páginas y edición de Lulu Press en castellano, Mi historia eres tu de Kari Connor se lee de una sentada y se guarda sin ocupar balda. El formato ligero sirve para sofá o viaje y deja el texto seguido sin interrupciones.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Si lo pones al lado de 10 citas a ciegas (Ficción), ambos son Romance, pero Mi historia eres tu de Kari Connor es de 130 páginas con autora distinta, mientras el otro propone estructura de citas. El tono es sentimental en ambos, cambia el planteamiento.",
-      "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
         "categorias",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 130 páginas de Mi historia eres tu se publicaron en tapa blanda bajo el sello Lulu Press. La edición está escrita en castellano y tiene fecha de publicación del 24 de septiembre de 2014.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "edicion",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un verso al viento, de María de los Angeles Espinosa, y Mi historia eres tu, de Kari Connor, comparten títulos que remiten a una expresión personal. La diferencia está en su enfoque declarado: Mi historia eres tu figura como romance y vincula explícitamente la historia propia con un tú, mientras que Un verso al viento introduce una referencia poética.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408234401"
+        "isbn-9781291090703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fb27fa6ac9bc95eb",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

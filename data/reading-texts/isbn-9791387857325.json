@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores de historia militar interesados en la participación de daneses en la waffen SS. Sus 64 páginas corresponden a una publicación breve sobre un asunto concreto, frente a las obras de historia general.",
+      "texto": "Daneses en la waffen SS acota su tema a ese grupo concreto dentro de la historia, con Varios autores en Galland Books Editorial. Sus 64 páginas en castellano lo presentan como volumen breve y muy delimitado por su título.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física en tapa blanda consta de 64 páginas. Su extensión facilita la lectura en sesiones cortas y la incorporación del volumen a una colección de publicaciones históricas.",
+      "texto": "64 páginas en tapa blanda forman Daneses en la waffen SS en Galland Books Editorial, en castellano y con fecha 2027-01-20. No constan tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 100 fotografías que remueven la conciencia el interés por la historia y la autoría colectiva. La obra fotográfica abarca acontecimientos de la historia contemporánea, mientras que Daneses en la waffen SS se centra en un asunto específico de carácter militar.",
+      "texto": "La sierra en llamas comparte editorial en el catálogo, pero su título apunta a una sierra. Daneses en la waffen SS nombra directamente a los daneses de la waffen SS como asunto histórico.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9791387857332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2f36ef919c775a49",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

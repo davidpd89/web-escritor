@@ -1,38 +1,44 @@
 {
   "id": "isbn-9788448049331",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un calendario para 2027 con el poder de la felicidad como tema y prefiere un objeto sencillo para colgar. No encaja con quien busca una agenda con páginas diarias para escribir, porque se trata de un calendario de 28 páginas.",
+      "texto": "Un calendario de 2027 titulado el poder de la felicidad es la propuesta de Varios autores. Pertenece a Calendarios y agendas y lo publica Ediciones la Cúpula. Su publicación editorial es 2026-09-16.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda, pensada para colgar y pasar las hojas mes a mes. Con 28 páginas resulta manejable en la pared y no exige móvil, lector electrónico ni auriculares para consultarlo.",
+      "texto": "28 páginas en tapa blanda tiene este calendario de la felicidad para 2027. La edición se atribuye a Cupula y la editorial es Ediciones la Cúpula. Su publicación editorial es 2026-09-16.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "edicion",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Bloc de Crucigramas 20, de Varios autores, este calendario se consulta para situar fechas, mientras el bloc invita a resolver pasatiempos. Frente a Atrápame si puedes (Libro interactivo), de Varios autores, comparte el formato breve y participativo, pero aquí no hay pistas ni culpable que descubrir.",
+      "texto": "Calendario cachorritos 2027 (Calendarios y agendas) comparte año y colección, pero pone cachorritos donde este pone el poder de la felicidad. Calendario gatitos 2027 (Calendarios y agendas) cambia ese tema por gatitos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388220500",
-        "isbn-9789493361928"
+        "isbn-9788448049317",
+        "isbn-9788448049300"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "297a20aa7ba2c818",
+  "fuente_hash": "06f4bad7a76fe3e2",
   "origen": "meta-web"
 }

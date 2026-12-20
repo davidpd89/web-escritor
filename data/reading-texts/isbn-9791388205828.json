@@ -1,49 +1,53 @@
 {
   "id": "isbn-9791388205828",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia del cine y en la obra de Pier Paolo Pasolini más allá de un repaso de títulos. No encaja con quien busque una biografía narrativa o una introducción general, porque Lucas Santos sigue conexiones entre esa filmografía, otras disciplinas y otras épocas.",
+      "texto": "Quienes rastrean los cruces entre el cine de los años sesenta y las prácticas contemporáneas hallan en Pier Paolo Pasolini una lectura de Lucas Santos. Encaja con un público atento a obras fragmentarias, proyectos inacabados y vínculos entre disciplinas.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de ensayo breve, de 108 páginas, construida con ejemplos de concomitancias entre la obra de Pier Paolo Pasolini y las metamorfosis de la modernidad. El recorrido atiende también a piezas fragmentarias, proyectos inacabados y esbozos, no solo a títulos cerrados.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La transmisión del legado pasoliniano hasta el cine actual ocupa el centro de este estudio de Lucas Santos. En lugar de un recorrido lineal, reúne correspondencias y esbozos que conectan la filmografía de Pier Paolo Pasolini con otras épocas y artes.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, suficiente para un texto de 108 páginas pensado para leerse y consultarse por fragmentos. Esa edición de Sílex Ediciones resulta práctica para llevarla a una sesión de cine o para releer un ejemplo concreto sin un formato voluminoso.",
+      "texto": "Rústica o tapa blanda es la única opción registrada para Pier Paolo Pasolini, editado por Sílex Ediciones con 108 páginas. La ficha recoge su publicación en castellano para el 17 de febrero de 2027.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 historias breves sobre diseño, de Cristóbal Páez, comparte el interés por la cultura visual en formato breve. Se diferencia en que Pier Paolo Pasolini, de Lucas Santos, se concentra en una sola filmografía y en su diálogo con la modernidad, mientras que el otro título anuncia cien historias sobre diseño.",
+      "texto": "Frente a 21 Westerns del siglo XXI, que sigue la evolución de un género cinematográfico desde los hermanos Lumière, este libro privilegia el diálogo transversal de un autor con la modernidad. Con Carmen Calvo.: Platos Giratorios. (Libros de autor) comparte el foco en creadores con trayectorias singulares, aunque aquí el eje parte de la filmografía y no de las artes plásticas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419555601"
+        "isbn-9791387960483",
+        "isbn-9791388205842"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "238d39cb84b9a4ae",
-  "origen": "meta-web"
+  "fuente_hash": "46fa3b8f84a8c210",
+  "origen": "gemini-web"
 }

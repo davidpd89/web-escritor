@@ -4,36 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Spider-Man. ¿Dónde está Spider-Man? (¿Dónde está?) de Marvel para localizar personajes en escenas ilustradas. Con 48 páginas y edición en tapa dura de Libros Disney, pide lectura compartida y no encaja con quien espera narrativa larga.",
+      "texto": "Spider-Man da título a ¿Dónde está Spider-Man?, un libro infantil de Marvel organizado en torno a esa pregunta. Sus 48 páginas lo hacen más extenso que un cuento breve de la misma línea.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa dura, con 48 páginas. Esa encuadernación aguanta mejor el paso de páginas y el uso repetido y sirve para regalo.",
+      "texto": "48 páginas en tapa dura forman la única opción de Libros Disney para este título. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Marvel inicios - mi primera biblioteca - 12 libros de carton - PI kids (M1l), de Marvel, que reúne varios libros de cartón y no es de buscar. Con Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete, de Marvel, comparte personajes y añade figuritas y tapete.",
+      "texto": "Spider-Man. Cuentos de 3 minutos para ir a dormir comparte protagonista y autoría de Marvel. Aquel título anuncia cuentos breves para dormir; este se ordena alrededor de localizar a Spider-Man.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788415343806",
-        "isbn-9798384602866"
+        "isbn-9788410362512"
       ]
     }
   ],

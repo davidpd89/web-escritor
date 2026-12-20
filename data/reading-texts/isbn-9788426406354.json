@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de narrativa contemporánea que busquen una novela breve de 224 páginas en castellano. No encaja con quien espera poesía o guía práctica, porque la editorial incluye La chica / Girl (Narrativa) en narrativa contemporánea y novela histórica.",
+      "texto": "La chica / Girl (Narrativa) es una novela de Edna O'Brien situada editorialmente entre la narrativa contemporánea y la novela histórica. Su título bilingüe identifica a una figura femenina como referencia central, dentro de una obra de 224 páginas publicada en la colección Narrativa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de La chica / Girl (Narrativa) es tapa blanda de Lumen con 224 páginas, manejable para lectura seguida. Es el único formato listado para este título de Edna O'Brien.",
+      "texto": "La chica / Girl (Narrativa) tiene una edición de 224 páginas en tapa blanda publicada por Lumen. El volumen de Edna O'Brien está escrito en castellano y apareció en septiembre de 2019. Su presentación conserva el título bilingüe y la identificación de la colección Narrativa.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "edicion",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "(A)típicas comparte estante de narrativa actual con La chica / Girl (Narrativa), pero con autoría doble de Laura Távora de la Riva, Paula Domínguez Domínguez frente a la firma única de Edna O'Brien. 25 últimos veranos (Memorias) se aparta hacia memorias, mientras La chica / Girl (Narrativa) se presenta como narrativa en tapa blanda.",
+      "texto": "Las palabras de la noche (Narrativa) comparte con La chica / Girl (Narrativa) su pertenencia a la colección Narrativa y una orientación hacia la ficción literaria. Natalia Ginzburg introduce la noche y las palabras como motivos de su título, mientras que Edna O'Brien centra el suyo en una chica y utiliza una denominación bilingüe.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9788426432711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f71976415aa56d4d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

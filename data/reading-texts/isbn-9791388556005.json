@@ -4,53 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la narrativa social y en la representación literaria de la discapacidad. El interés por la convivencia, la desigualdad económica y la pertenencia comunitaria lo distancia de las lecturas centradas en la aventura o la acción.",
+      "texto": "Vida comunitaria en Catfish Row y discapacidad física en el protagonista definen la novela de DuBose Heyward, publicada originalmente en 1925. El relato encaja con quienes buscan narrativa centrada en vínculos vecinales, pobreza y exclusión social en el Charleston de comienzos del siglo XX.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de carácter social en la que las circunstancias personales del protagonista condicionan sus vínculos con los demás. La discapacidad física y la precariedad económica forman parte de una reflexión narrativa sobre la pertenencia a una comunidad.",
+      "texto": "Vida cotidiana en una comunidad afroamericana de Carolina del Sur sostiene esta obra de narrativa contemporánea. La discapacidad de Porgy integra su caracterización y su vínculo con el entorno, más allá de un apunte incidental.",
       "evidencias": [
+        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta publicación de Ediciones Cinca presenta por primera vez la novela en español desde su aparición original en 1925. Sus 220 páginas incorporan una introducción y una traducción realizadas por Guillermo López Gallego.",
+      "texto": "Traducción e introducción de Guillermo López Gallego acompañan este volumen 33 de la colección Empero, editado por Ediciones Cinca. La edición en tapa blanda reúne 220 páginas en castellano y se publicó el 2026-10-30.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "edicion",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen en tapa blanda reúne la novela y su introducción en 220 páginas. El formato permite consultar el texto introductorio durante la lectura y facilita transportar el ejemplar.",
+      "texto": "Tapa blanda es la única opción disponible para Porgy: 33 (Empero), sin edición paralela en tapa dura, formato digital o audiolibro. Ediciones Cinca presenta este volumen en castellano con 220 páginas y ISBN 9791388556005, publicado el 2026-10-30.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "sinopsis_editorial"
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Porgy: 33 (Empero) y 1+1 Clásicos POP ofrecen dos posibilidades de acercamiento a la narrativa literaria. El primero recupera una novela publicada en 1925 por DuBose Heyward, mientras que el segundo reúne una autoría colectiva.",
+      "texto": "Atlas de Xochimilco, de Jazmina Barrera comparte el peso de un lugar concreto como eje narrativo, pero sitúa el conflicto en Xochimilco y no en la comunidad afroamericana de esta novela. El milagro de San Genaro, de Sándor Márai se aproxima por la atención a la vida urbana y el exilio, aunque responde a otro contexto.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387788476"
+        "isbn-9791387640705",
+        "isbn-9788433952066"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "24628eab67a81694",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

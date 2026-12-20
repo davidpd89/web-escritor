@@ -4,17 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan misterio con romance y aventuras. Los 15 de Fosbury (Planeta), de Blue Jeans, suma 528 páginas, por lo que no encaja con quien quiere una lectura de una tarde.",
+      "texto": "Romance, misterio y público juvenil se cruzan en Los 15 de Fosbury, de Blue Jeans, con aventuras también señaladas en su presentación editorial. Quien disfrute de novelas juveniles largas tiene 528 páginas para sostener ese interés durante varias sesiones. Quien busque una historia breve, o solo romance sin misterio, encontrará una extensión y una mezcla que quizá no le convengan.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 528 páginas quedan en un solo volumen de papel para leer en casa o prestar. En Kindle, esa extensión se transporta en el móvil y permite retomar la lectura en cualquier momento.",
+      "texto": "528 páginas en tapa blanda o en Kindle plantean una elección práctica. Kindle aligera el transporte; el papel mantiene el ejemplar físico para leer y prestar.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles"
@@ -22,21 +23,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La chica invisible y con El campamento (Bestseller), ambos de Blue Jeans. Comparten autoría con Los 15 de Fosbury (Planeta); este se presenta con misterio, romance, aventuras y novela juvenil, mientras los títulos afines se distinguen por sus propios títulos.",
+      "texto": "La chica invisible, de Blue Jeans, comparte autoría con Los 15 de Fosbury. La diferencia visible está en el foco del título, una chica singular frente a un grupo de 15 vinculado a Fosbury. Quien ya leyó a Blue Jeans puede decidir por ese cambio de planteamiento nominal.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408254966",
-        "isbn-9788408184782"
+        "isbn-9788408184782",
+        "isbn-9788413410869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5cedd4ab64b9d11",
+  "fuente_hash": "2c8afb407b1105d9",
   "origen": "meta-web"
 }

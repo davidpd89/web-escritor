@@ -1,30 +1,35 @@
 {
   "id": "isbn-9788410856776",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que necesitan estudiar el contrato de seguro, sus caracteres y su elemento subjetivo. Sus 1800 páginas indican una obra de consulta amplia, no una lectura breve de iniciación. No encaja con quien solo busca una visión general en pocas páginas.",
+      "texto": "Concepto, caracteres y elemento subjetivo delimitan cómo Abel B. Veiga Copo aborda el contrato de seguro. Quien necesita esa disección jurídica concreta la tiene anunciada en el propio título.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 1800 páginas quedan mejor protegidas para consulta repetida en mesa. En Kindle, ese mismo volumen se transporta sin cargar el tomo y se lee en el móvil o en un lector electrónico.",
+      "texto": "1800 páginas obligan a elegir entre tapa dura y Kindle en Contrato de seguro: concepto, caracteres y elemento subjetivo (Gran tratado), de Abel B. Veiga Copo. Civitas lo fecha el 2026-03-28, en castellano. El Gran tratado existe en papel con tapa dura y también en Kindle.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Riesgo, interés y siniestro (Gran tratado), de Abel B. Veiga Copo, por autoría y por pertenecer al mismo gran tratado. La diferencia es el foco: aquí se estudian concepto, caracteres y elemento subjetivo del contrato de seguro.",
+      "texto": "Riesgo, interés y siniestro (Gran tratado) comparte Gran tratado y materia de seguros con este contrato. Contrato de seguro: concepto, caracteres y elemento subjetivo (Gran tratado) se distingue por centrarse en concepto, caracteres y elemento subjetivo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410855557"
@@ -33,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10c45ba6beaecf73",
+  "fuente_hash": "da660e6dfd2b6453",
   "origen": "meta-web"
 }

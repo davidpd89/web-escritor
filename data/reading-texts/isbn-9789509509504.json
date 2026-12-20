@@ -1,41 +1,42 @@
 {
   "id": "isbn-9789509509504",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el arte contemporáneo y, particularmente, en Banksy. Su temática artística responde a una búsqueda diferente de la de quienes desean una novela de ficción o un manual de técnicas de dibujo.",
+      "texto": "Banksy centra Banksy: I want to be what you saw in me (MISCELANEAS), de Varios autores. La Marca Editora lo incluye en arte y diseño, con Banksy como nombre propio del título.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Marca Editora publica esta obra en tapa blanda, con 128 páginas en castellano. Es un formato que permite alternar la lectura continuada con consultas puntuales y transportar el ejemplar sin el peso adicional de una cubierta rígida.",
+      "texto": "128 páginas en tapa blanda publica La Marca Editora en castellano. Banksy: I want to be what you saw in me (MISCELANEAS) consta solo en ese formato.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 100 fotografías que remueven la conciencia el interés por las manifestaciones de la cultura visual y la autoría colectiva. Banksy: I want to be what you saw in me (MISCELANEAS) centra su atención en una figura artística concreta, mientras que el otro volumen reúne fotografías representativas de la historia contemporánea.",
+      "texto": "Complicitats - A Joan Hernandez Pijuan comparte el foco en un nombre del arte, pero ese nombre es Joan Hernandez Pijuan y no Banksy. Damaso es mi lapiz cambia el centro a Damaso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9788491567240",
+        "isbn-9788418588143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0365ec1a2efda346",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6d885c5cba3462f0",
+  "origen": "meta-web"
 }

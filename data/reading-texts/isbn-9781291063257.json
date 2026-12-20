@@ -1,35 +1,36 @@
 {
   "id": "isbn-9781291063257",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien estudia o trabaja en enfermería nefrológica y necesita el tomo II de la serie de Victor Manuel Ayala Milla. No encaja con quien busque divulgación general o narrativa, porque es un compendio técnico de 34 páginas editado por Lulu.com.",
+      "texto": "Victor Manuel Ayala Milla firma este tomo II de enfermería nefrológica, pensado para consulta profesional o de estudio en esa especialidad. Su extensión de 34 páginas lo sitúa como una entrega breve dentro de una serie de compendios.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 34 páginas, es un cuaderno breve para consulta en servicio o para llevar en la bata. No hay edición en tapa dura ni en digital para este título en el catálogo, así que la elección es la edición en papel de Lulu.com.",
+      "texto": "Victor Manuel Ayala Milla firma el tomo II de Compendio de enfermeria nefrologica tomo II en una edición de Lulu.com de 34 páginas. La presentación recogida es tapa blanda, en castellano, con fecha de 5 de septiembre de 2012. Esa brevedad lo diferencia de un manual nefrológico reunido en un solo volumen extenso.",
       "evidencias": [
-        "formato_edicion",
+        "autores",
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se entiende mejor junto a Compendio de enfermeria nefrologica tomo I: y Compendio de enfermeria nefrologica tomo III, que aparecen en el catálogo como afines. Comparten autor y planteamiento de compendio breve, con la diferencia de que este que valoras es el tomo II con 34 páginas.",
+      "texto": "Compendio de enfermeria nefrologica tomo I comparte autor y materia con este tomo II, pero corresponde a la entrega anterior de la serie. Compendio de enfermeria nefrologica tomo III continúa la numeración después de este volumen.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781291062717",
@@ -39,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0253e15b54ff70e9",
+  "fuente_hash": "9e5e9b71baf8477f",
   "origen": "meta-web"
 }

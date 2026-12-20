@@ -1,43 +1,44 @@
 {
   "id": "isbn-9791388464485",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara en castellano el certificado SSC_B_1880 de apoyos y cuidados para la promoción de la autonomía personal, con el manual de Miguel Ángel Ladrón Jiménez. No encaja con quien busca ensayo literario, porque se trata de un manual de la colección Grados C de Tutor Formación.",
+      "texto": "Grados C aparece en el título de este manual SSC_B_1880 de Miguel Ángel Ladrón Jiménez. Su materia son las intervenciones de atención personal y la promoción de los derechos de las personas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 250 páginas permiten subrayar y llevar a clase el contenido del módulo Intervenciones de atención personal y promoción de los derechos de las personas. SSC_B_1880. Venta Manuales › Grados C. Es la única presentación disponible y está pensada para uso formativo.",
+      "texto": "250 páginas en castellano componen SSC_B_1880, el manual de Miguel Ángel Ladrón Jiménez en Tutor Formación. Su ISBN es 9791388464485, la encuadernación es tapa blanda y la fecha, 2026-12-04. Kindle y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
+        "idioma",
         "titulo",
-        "formato_edicion"
+        "autores",
+        "editorial",
+        "isbn13",
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y formato manual con Experiencias enoturísticas. HOT_B_1737. (Enoturismo), de Miguel Ángel Ladrón Jiménez, pero aquel trata enoturismo y este trata atención personal y promoción de derechos. Ambos pertenecen a la serie de Tutor Formación para Grados C y certificados profesionales.",
+      "texto": "Estrategias y herramientas para el apoyo personalizado. SSC_B_1877. (Apoyos y cuidados a personas en situación de dependencia y/o con discapacidad para la promoción de su autonomía personal.) trabaja el apoyo personalizado, mientras este volumen subraya atención personal y derechos. Promoción de la autonomía personal. SSC_B_0342. (Intervención socioeducativa y de promoción de la autonomía con personas en situación de dependencia.) comparte la autonomía como meta, con un encuadre socioeducativo distinto.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388464409"
+        "isbn-9791388464492",
+        "isbn-9791388464447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f81e68f1fc3fcb07",
+  "fuente_hash": "765a9ed62f7d3a34",
   "origen": "meta-web"
 }

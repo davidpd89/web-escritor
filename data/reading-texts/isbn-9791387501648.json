@@ -4,31 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a niños que se acercan al comienzo de la educación primaria y disfrutan de las historias de superhéroes relacionadas con el colegio. Su combinación de fantasía infantil y temática escolar responde a intereses distintos de los de quienes buscan aventuras superheroicas dirigidas a adolescentes o adultos.",
+      "texto": "José Carlos Román sitúa a unos superhéroes en el cole ante el paso a primaria, en solo 40 páginas. Sirve para público infantil que empieza esa etapa; no responde a quien busque una novela larga o sin ambiente escolar.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 40 páginas en castellano y cuenta con una cubierta rígida que protege el volumen durante su manipulación habitual. Su extensión permite plantear tanto una lectura compartida con un adulto como sesiones breves de lectura autónoma.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Piel de cocodrilo (INFANTIL) comparte autoría con este título de José Carlos Román y se dirige también al público infantil. La diferencia temática es concreta: aquel libro parte de una leyenda africana sobre el aspecto de los cocodrilos, mientras que este sitúa la fantasía de los superhéroes en el contexto escolar y el paso a primaria.",
+      "modulo": "que_formato_elegir",
+      "texto": "40 páginas en tapa dura aguantan bien el manejo repetido propio de una lectura infantil compartida. Al constar solo ese formato, la elección se reduce a comprarlo como objeto físico para casa o para regalo.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Piel de cocodrilo (INFANTIL), de José Carlos Román, comparte autor y destinatario infantil. Se diferencia porque Piel de cocodrilo (INFANTIL) parte de una leyenda africana sobre cocodrilos, mientras este título se mueve en el cole y el paso a primaria.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387884307"
@@ -37,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2448bea1495fcc7d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "38a9cffd1afce24f",
+  "origen": "meta-web"
 }

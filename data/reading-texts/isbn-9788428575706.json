@@ -1,42 +1,44 @@
 {
   "id": "isbn-9788428575706",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer La Santa Biblia en letra grande, en una edición en tela de 2016 páginas. No encaja con quien busque una edición breve o de bolsillo para llevar encima.",
+      "texto": "Buscar La Santa Biblia en letra grande y tela lleva a esta edición de Editorial San Pablo. Figura en Religión y espiritualidad y la firman Varios autores. Su publicación editorial es 2026-09-02.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, la edición en tela sostiene mejor un volumen de 2016 páginas para uso continuado en casa. La letra grande favorece la lectura prolongada frente a ediciones con letra pequeña.",
+      "texto": "2016 páginas en tapa dura componen esta Biblia en letra grande. Editorial San Pablo indica tela en el título y publicación editorial 2026-09-02. No figuran otros formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El Corán por tratarse de un texto religioso central en otra tradición, frente a La Santa Biblia en letra grande y en tela, con 2016 páginas para lectura continuada. Se diferencia de El camino de la corresponsabilidad, que no se presenta como texto sagrado ni como edición de consulta diaria. La elección aquí pasa por tradición, letra grande y volumen de referencia, no por un ensayo breve sobre religión.",
+      "texto": "La biblia. Escrutad las Escrituras (Al cromo) también remite a la biblia, pero su título destaca Escrutad las Escrituras y Al cromo. El Corán es otro texto religioso, distinto de La Santa Biblia en letra grande.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419797513",
+        "isbn-9788422023951",
         "isbn-9788491050728"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c8f6eba9266c992",
+  "fuente_hash": "45766fdcaec982e0",
   "origen": "meta-web"
 }

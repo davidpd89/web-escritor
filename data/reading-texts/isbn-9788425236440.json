@@ -1,30 +1,37 @@
 {
   "id": "isbn-9788425236440",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y diseño que necesitan consultar anatomía artística en un volumen de 400 páginas. No encaja con quien busque una historia narrada o una guía breve de lectura seguida.",
+      "texto": "Michel Lauricella firma Anatomía artística: Antología, un volumen de 400 páginas. Quien busca anatomía artística reunida en antología encuentra aquí un tomo extenso, no un cuaderno por partes.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 400 páginas se consultan sobre una mesa y se pueden hojear por partes. En Kindle se lleva en el móvil o en un lector, útil para revisar contenido fuera de casa.",
+      "texto": "ISBN 9788425236440 identifica el tomo de Editorial GG en tapa blanda, con 400 páginas y fecha 2026-03-18. Anatomía artística: Antología también está en Kindle. La diferencia práctica es entre un volumen impreso extenso de Michel Lauricella y su lectura digital en castellano. No consta tapa dura para esta antología.",
       "evidencias": [
+        "isbn13",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Anatomía artística 6: Manos y pies (SIN COLECCION), también de Michel Lauricella, pero aquel título se centra en manos y pies. Anatomía artística: Antología, en cambio, se presenta como antología, con un alcance más amplio que un volumen temático concreto.",
+      "texto": "Anatomía artística 6: Manos y pies (SIN COLECCION), de Michel Lauricella, se limita a manos y pies. Anatomía artística: Antología, en cambio, se presenta como antología de 400 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -34,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0247de4f22365fdf",
+  "fuente_hash": "3ec024d50de4bb1f",
   "origen": "meta-web"
 }

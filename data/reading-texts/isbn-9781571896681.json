@@ -1,32 +1,38 @@
 {
   "id": "isbn-9781571896681",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la obra de Rav Berg y busca continuar con Días de Poder: Segunda Parte dentro de religión y espiritualidad. No encaja si se espera novela o ensayo académico laico, porque el libro se presenta desde esa tradición espiritual.",
+      "texto": "Días de Poder: Segunda Parte se identifica como la segunda entrega de la obra Días de Poder, de Rav Berg. Su denominación establece una relación directa con Días de Poder: Primera Parte, dentro de una propuesta editorial centrada en religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 318 páginas que se sostienen bien para lectura de estudio y subrayado. Al ser tapa blanda, resulta manejable para llevar y consultar sin depender de dispositivos.",
+      "texto": "El volumen Días de Poder: Segunda Parte reúne 318 páginas en tapa blanda y está editado en castellano por Kabbalah Centre International. Su publicación corresponde al 13 de marzo de 2017, con el ISBN 9781571896681.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En este catálogo aparece Días de Poder: Primera Parte, de Rav Berg, que comparte autor y enfoque sobre los días de poder y funciona como lectura previa. También está La energia de las letras hebreas, del mismo autor, que se centra en el alfabeto hebreo mientras este título aborda un periodo concreto del calendario espiritual.",
+      "texto": "Días de Poder: Primera Parte es su referencia más cercana dentro del catálogo, ya que comparte autor y denominación con Días de Poder: Segunda Parte. La distinción entre ambas reside en la parte que identifica cada título. La energia de las letras hebreas, también de Rav Berg, mantiene el enfoque espiritual, pero anuncia un asunto específico relacionado con las letras hebreas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9781571896674",
@@ -36,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3875ed463fee25e4",
-  "origen": "meta-web"
+  "fuente_hash": "36f11ec67323d2be",
+  "origen": "copilot-web"
 }

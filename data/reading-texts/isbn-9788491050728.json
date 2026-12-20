@@ -1,42 +1,47 @@
 {
   "id": "isbn-9788491050728",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en textos religiosos y en una edición en castellano de 640 páginas. No es una lectura narrativa breve ni una obra pensada para público infantil.",
+      "texto": "El Corán llega en Penguin Clásicos como libro de bolsillo en castellano, dentro de religión y espiritualidad. Sus 640 páginas indican una lectura extensa, no una selección breve. Quien busca el texto completo en una colección clásica tiene aquí esa edición fechada el 2015-11-19.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "editorial",
+        "edicion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda y libro de bolsillo, en castellano, con 640 páginas. Ese tamaño facilita llevar El Corán en una bolsa y consultarlo fuera de casa, pero el grosor sigue notándose al sostenerlo mucho rato. Para lectura continuada en casa resulta manejable; para llevarlo a diario junto a otros libros, ocupa como una novela larga.",
+      "texto": "640 páginas en libro de bolsillo definen El Corán de Penguin Clásicos. Figura en tapa blanda como único formato disponible, con fecha editorial 2015-11-19. No hay tapa dura, Kindle ni audiolibro para sustituir ese volumen grueso de bolsillo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "edicion",
-        "idioma",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Evangelio según san Mateo (Comprender la palabra) por tratarse también de un texto religioso de referencia. Se diferencia de Escuchar, cuyo título sugiere una lectura más breve y centrada en un solo tema.",
+      "texto": "Evangelio según san Mateo (Comprender la palabra) se acota a un evangelio dentro de Comprender la palabra. El Corán, en cambio, se presenta como libro completo en Penguin Clásicos y alcanza 640 páginas. Ambos pertenecen al terreno religioso, pero difieren en texto, colección y extensión.",
       "evidencias": [
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "afines_catalogo",
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788419797568",
         "isbn-9788422024361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1d4f7001b4a6306",
+  "fuente_hash": "048fbf925dcb91c5",
   "origen": "meta-web"
 }

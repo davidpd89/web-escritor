@@ -1,10 +1,10 @@
 {
   "id": "isbn-9786319003895",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el Corán y en la literatura religiosa de Abu Hamid Muhammad Al-Gazzali. Su orientación espiritual responde a intereses distintos de los de quien busca una novela de ficción o una lectura exclusivamente recreativa.",
+      "texto": "El Corán es la referencia central de Las joyas del Corán (traducido), de Abu Hamid Muhammad Al-Gazzali. Su clasificación en religión y espiritualidad permite situar la lectura entre las obras destinadas a quienes desean acercarse a cuestiones religiosas relacionadas con ese texto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,42 +13,46 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Yerrahi publicó esta traducción en castellano el 27 de junio de 2024. El volumen consta de 364 páginas y se presenta en tapa blanda, características que permiten distinguir esta publicación de otras ediciones de la obra.",
+      "texto": "Las joyas del Corán (traducido) fue publicado por Editorial Yerrahi con fecha editorial del 27 de junio de 2024. La edición en castellano de Abu Hamid Muhammad Al-Gazzali se identifica mediante el ISBN 9786319003895 y forma parte del catálogo religioso de la editorial.",
       "evidencias": [
         "titulo",
         "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible en tapa blanda contiene 364 páginas traducidas al castellano. El soporte impreso permite combinar la lectura pausada de temática religiosa con la relectura de fragmentos, el subrayado y las anotaciones personales.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "fecha_publicacion",
         "idioma",
-        "titulo",
+        "autores",
+        "isbn13",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y orientación espiritual con El perjuicio de la ira, el rencor y la envidia (traducción): Libro 25 del Ihya ulum ad-din. Mientras ese título centra su atención en determinadas emociones y sus consecuencias, este libro sitúa el Corán en el centro de la lectura.",
+      "modulo": "que_formato_elegir",
+      "texto": "Las joyas del Corán (traducido) tiene 364 páginas y se presenta en tapa blanda. Editorial Yerrahi publica esta edición en castellano de Abu Hamid Muhammad Al-Gazzali, con una extensión superior a la de varios de sus libros dedicados a materias concretas del Ihya ulum ad-din.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
         "autores",
-        "categorias",
         "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El recuerdo de la muerte y lo que viene después de ella (traducción): Libro 40 del Ihya´ `ulum ad-din comparte con Las joyas del Corán (traducido) la autoría de Abu Hamid Muhammad Al-Gazzali y el ámbito religioso. La diferencia está en su objeto declarado: el primero trata la muerte y lo posterior a ella, mientras que Las joyas del Corán toma el Corán como referencia central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9786316772060"
+        "isbn-9786319114539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f394793f5aa7ad53",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9251063460802639",
+  "origen": "copilot-web"
 }

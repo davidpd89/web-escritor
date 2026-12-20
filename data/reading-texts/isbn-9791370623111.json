@@ -1,42 +1,44 @@
 {
   "id": "isbn-9791370623111",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Administrativo/a seguridad social 2027 temario especifico 1, de Varios autores, encaja con quien prepara oposición y necesita temario específico en papel. La editorial la incluye en Manuales y formación y la edición es en tapa blanda. No encaja con quien busca narrativa o divulgación general.",
+      "texto": "Administrativo/a seguridad social 2027 temario especifico 1 se dirige por su título a quien prepara ese puesto y esa parte concreta. Editorial MAD lo firma con Varios autores para la convocatoria señalada en 2027.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "formato_edicion"
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda entre los formatos disponibles, con 344 páginas pensadas para subrayar y repasar. Ese soporte de Editorial MAD aguanta el uso intensivo de estudio. No hay edición en Kindle ni audiolibro para este título.",
+      "texto": "344 páginas en tapa blanda forman el temario especifico 1 de Administrativo/a seguridad social 2027, de Varios autores. Editorial MAD lo publica en castellano el 2026-09-24, sin Kindle ni audiolibro entre los formatos registrados. Esa extensión corresponde solo a la parte especifica 1 señalada en el título.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Administrativo/a temario 1 acceso libre, de Varios autores, comparte autoría y objetivo de acceso a administración, pero Administrativo/a seguridad social 2027 temario especifico 1 se centra en Seguridad Social. Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, ambos son manuales de Varios autores, pero el segundo se adscribe a fiscalidad y no a temario de oposiciones de Seguridad Social.",
+      "texto": "Administrativo/a temario 1 acceso libre también prepara un temario 1, pero nombra el acceso libre y no la seguridad social. Temario auxiliar administrativo/a baja el puesto a auxiliar administrativo/a, distinto del administrativo/a de este título.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791370623234"
+        "isbn-9791370623234",
+        "isbn-9791370623203"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77fb10cad9f443a6",
+  "fuente_hash": "67dc74f7c6d697a7",
   "origen": "meta-web"
 }

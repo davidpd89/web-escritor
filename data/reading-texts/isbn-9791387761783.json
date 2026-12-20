@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos interesados en una biografía ilustrada y autorizada, firmada por Sean Hepburn Ferrer y Wendy Holden. No encaja si se busca una novela o una lectura de ficción.",
+      "texto": "Sean Hepburn Ferrer y Wendy Holden firman una biografía ilustrada autorizada de 296 páginas. Encaja con quien busca una vida contada en formato visual; no encaja con quien espera una novela o una lectura breve.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 296 páginas se prestan a hojear la parte ilustrada y a regalar el volumen. En Kindle se lleva en el móvil o en el lector electrónico sin cargar el ejemplar impreso.",
+      "texto": "296 páginas en tapa dura se prestan a hojear las ilustraciones y a conservar el volumen en casa. En Kindle, el mismo contenido se lleva en el móvil o en un lector para consultar fuera.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El profesor de Auschwitz (KING) comparte autoría de Wendy Holden, pero su título remite a otro asunto histórico. Audrey íntima: La biografía autorizada (Biografía ilustrada) se centra, en cambio, en una biografía ilustrada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387788520"
       ]
     }
   ],

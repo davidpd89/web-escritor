@@ -1,44 +1,42 @@
 {
   "id": "isbn-9788410776623",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuestionarios Subalternos de la Xunta de Galicia está orientado a adultos que preparan pruebas relacionadas con puestos de subalterno en la Xunta de Galicia. Su carácter de cuestionario lo sitúa en el ámbito de los materiales de formación y preparación de exámenes. No está dirigido a quien busque una novela sobre política o un ensayo de actualidad.",
+      "texto": "Cuestionarios Subalternos de la Xunta de Galicia se orienta a quien prepara esa oposición concreta, la de Subalternos de la Xunta de Galicia, y lo hace mediante cuestionarios. Se clasifica en poder y política y en manuales y formación, con fecha editorial de 2025-11-28.",
       "evidencias": [
         "titulo",
         "categorias",
-        "editorial",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la presentación disponible para este volumen de 506 páginas publicado por Adams. El soporte en papel permite trabajar los cuestionarios, marcar respuestas y volver a los ejercicios durante el estudio. Por su extensión, conviene tenerlo a mano como material de consulta y práctica continuada.",
+      "texto": "506 páginas en tapa blanda, bajo 9788410776623, forman la presentación de Adams para estos cuestionarios. No consta otro soporte, por lo que el bloque completo de preguntas se maneja en esa encuadernación.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
         "editorial",
-        "titulo",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Temario 1 Escala Auxiliar Administrativa Universidad Carlos III comparte con Cuestionarios Subalternos de la Xunta de Galicia su orientación a la preparación de pruebas de acceso. La diferencia está en el organismo y el tipo de material: el primero es un temario universitario y el segundo reúne cuestionarios para subalternos de la Xunta de Galicia. Ambos figuran bajo la autoría de Varios autores.",
+      "texto": "Temario 3 Administrativos de la Comunidad de Madrid comparte el uso en oposiciones y la autoría de Varios autores. Cuestionarios Subalternos de la Xunta de Galicia se diferencia por ser cuestionarios para Subalternos de la Xunta de Galicia, no un temario de Administrativos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410779402"
+        "isbn-9788410779945"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9dd567bbcc020d9d",
-  "origen": "copilot-web"
+  "fuente_hash": "486077a64a90ead5",
+  "origen": "meta-web"
 }

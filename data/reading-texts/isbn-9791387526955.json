@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil interesado en Princesas y en un libro de Superstickers de 56 páginas, más de actividad que de lectura seguida. Quien busque cuentos de Disney para leer o escuchar antes de dormir no encontrará aquí ese planteamiento.",
+      "texto": "Las princesas de Disney protagonizan esta propuesta infantil de la línea Superstickers. El título identifica las pegatinas como elemento central, por lo que el interés se sitúa en las actividades relacionadas con ellas y con las princesas. El volumen tiene 56 páginas y pertenece al catálogo infantil de Libros Disney.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 56 páginas resultan ligeras para llevar Princesas. Superstickers de un sitio a otro y usarlo sobre una mesa. Es el único formato disponible, sin Kindle, algo coherente con un libro de pegatinas para manipular en papel.",
+      "texto": "Princesas. Superstickers se publica en tapa blanda, con 56 páginas en castellano. Libros Disney fija la publicación de esta edición el 17 de junio de 2026. La denominación Superstickers identifica su propuesta de pegatinas vinculadas a las princesas de Disney.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría de Disney con 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, pero este título se centra en Princesas y en Superstickers frente a una recopilación de cuentos. También se diferencia de Agente Stitch 5. Los roedores de Roswell, planteado como misterio de Stitch y no como libro de pegatinas.",
+      "texto": "Stitch. Superstickers comparte con Princesas. Superstickers la línea de pegatinas de Disney, pero sustituye a las princesas por Stitch. Disney. Princesas. Cuentos de 3 minutos para ir a dormir mantiene a las princesas como protagonistas, aunque cambia la actividad con pegatinas por cuentos breves concebidos para la lectura antes de dormir.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901516",
-        "isbn-9791387901943"
+        "isbn-9791387526948",
+        "isbn-9791387901530"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "be21c6fae86c4d67",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

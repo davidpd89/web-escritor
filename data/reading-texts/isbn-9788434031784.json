@@ -1,46 +1,41 @@
 {
   "id": "isbn-9788434031784",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita consultar el régimen de agencias estatales en formato de código; Agencias Estatales: 640 (Códigos Electrónicos), de Varios autores, consta de 494 páginas y la editorial la incluye en derecho. No encaja con quien busca una novela o divulgación general.",
+      "texto": "Agencias Estatales, dentro de Códigos Electrónicos, es el objeto de Agencias Estatales: 640 (Códigos Electrónicos). Varios autores firman un volumen jurídico de Agencia Estatal Boletín Oficial del Estado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 494 páginas, publicado por Agencia Estatal Boletín Oficial del Estado. La tapa blanda aligera un volumen extenso pensado para consulta, subrayado y marcado de artículos.",
+      "texto": "494 páginas en tapa blanda forman la edición en castellano de Agencia Estatal Boletín Oficial del Estado. Agencias Estatales: 640 (Códigos Electrónicos) no consta en otro formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "titulo",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Constitucion Español, La.:Version Lectura Facil, de Varios autores, que adapta un texto constitucional a lectura fácil, Agencias Estatales: 640 (Códigos Electrónicos), de Varios autores, recopila normativa específica de agencias. Con Constituciones fundacionales del Perú: 49 (Leyes) comparte la colección de Leyes, pero aquel se centra en constituciones peruanas y este en agencias estatales.",
+      "texto": "Embarcaciones de Recreo. Títulos Profesionales: 637 (Códigos Electrónicos) comparte Códigos Electrónicos, pero trata de embarcaciones de recreo y títulos profesionales. Constitución Española. Edición bilingüe español-aranés (La Norma al Día) se diferencia por su edición bilingüe.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410167360",
-        "isbn-9788498161427"
+        "isbn-9788434031791",
+        "isbn-9788434031609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da1151da07ecc2fe",
+  "fuente_hash": "bc0181f44e6adcd0",
   "origen": "meta-web"
 }

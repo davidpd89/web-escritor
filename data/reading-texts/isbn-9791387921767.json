@@ -1,40 +1,40 @@
 {
   "id": "isbn-9791387921767",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jurassic Park: VHS (Series y películas) encaja con lectores interesados en el cine, la fotografía de rodaje y los procesos de producción audiovisual. Su planteamiento documental y de coleccionismo se dirige a quienes buscan material sobre la realización de una película, no una novela de aventuras con dinosaurios.",
+      "texto": "Entrevistas, fotos de producción y el proceso de rodaje de 1993 centran Jurassic Park: VHS (Series y películas). Quienes buscan el detrás de cámaras de la película de Steven Spielberg a partir de la obra de Michael Crichton encuentran aquí material documental de Varios autores.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido por la Isla Nublar se aborda desde la memoria visual de las cintas VHS de los años ochenta y noventa. Planeta Cómic presenta el volumen como un estuche centrado en el rodaje y el diseño de época.",
+      "evidencias": [
+        "titulo",
+        "editorial",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Es un libro de documentación cinematográfica presentado como homenaje visual a una película. Reúne entrevistas, fotografías de producción y rodaje, además de información sobre el proceso de realización de Jurassic Park, dentro de una edición que recupera la estética de las cintas VHS.",
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa dura define la única edición registrada de Jurassic Park: VHS (Series y películas) en castellano. Consta de 170 páginas bajo el sello de Planeta Cómic, con fecha de 2026-11-25.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 170 páginas en una edición física concebida alrededor de la estética de las cintas VHS. Es el formato disponible para consultar las fotografías y entrevistas en papel y conservar el volumen como pieza de colección.",
-      "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Banksy: I want to be what you saw in me (MISCELANEAS), de Varios autores, comparte el interés por presentar visualmente una obra cultural. La diferencia está en el objeto: Jurassic Park: VHS (Series y películas) documenta la producción cinematográfica mediante entrevistas y fotografías, mientras que el otro título se centra en Banksy.",
+      "texto": "Frente a Chanel XXI (Divulgación), Jurassic Park: VHS (Series y películas) cambia las pasarelas del siglo XXI por el rodaje cinematográfico de 1993. Ambos comparten el enfoque visual y la autoría de Varios autores, aunque el volumen de Chanel sigue la evolución de colecciones de moda.",
       "evidencias": [
         "titulo",
         "autores",
@@ -42,12 +42,12 @@
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789509509504"
+        "isbn-9788410989726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d30cf5ab6ab3f731",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a727cc049f2f97ee",
+  "origen": "gemini-web"
 }

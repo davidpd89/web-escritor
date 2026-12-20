@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque biografías y memorias de Marco Rubio en una lectura extensa, de 372 páginas, y con interés por la política. Un Hijo Americano es una edición en castellano de Penguin Publishing Group publicada en 2013, así que sirve para conocer esa etapa y no una posterior. Esa fecha es clave para decidir si se busca su recorrido hasta entonces o una mirada más reciente. No encaja con quien prefiera ficción, una biografía breve o una lectura ajena a la vida pública.",
+      "texto": "Un Hijo Americano, de Marco Rubio, pertenece a biografías y memorias y está vinculado también al ámbito del poder y la política. Sus 372 páginas ofrecen una extensión considerable para abordar una trayectoria personal relacionada con ese contexto, dentro de una publicación en castellano.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
         "titulo",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda conviene a quien lea sus 372 páginas en papel y quiera prestar o guardar el ejemplar. Kindle conviene a quien lo lea en trayectos, en el móvil o en un lector, sin cargar el volumen físico. La elección depende del peso frente a la pantalla, porque no hay tapa dura entre los formatos disponibles.",
+      "texto": "Un Hijo Americano cuenta con edición en tapa blanda y versión Kindle. Penguin Publishing Group publicó el volumen impreso de 372 páginas el 28 de mayo de 2013. Ambas opciones corresponden al título de Marco Rubio en castellano.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, sirve como comparación biográfica. Un Hijo Americano se diferencia porque su autor, Marco Rubio, es también la persona cuyo recorrido se cuenta.",
+      "texto": "Entre la pluma y la política / Between the Pen and Politics, de Roberto Ampuero, permite comparar Un Hijo Americano con otra obra vinculada a la política. El título de Roberto Ampuero relaciona expresamente escritura y política, mientras que el de Marco Rubio se clasifica como biografías y memorias y tiene 372 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788430628537"
+        "isbn-9786073877015"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3eb2a07eecf6c365",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

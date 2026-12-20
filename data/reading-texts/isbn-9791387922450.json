@@ -1,39 +1,30 @@
 {
   "id": "isbn-9791387922450",
-  "familia": "no_ficcion",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en ciencia, ámbito en el que se incluye esta obra de Joseángel Murcia. No encaja con quien busque una novela, porque se presenta dentro de la divulgación científica y suma 280 páginas.",
+      "texto": "En Y me llevo una, Joseángel Murcia conecta con lectores atraídos por la divulgación científica en un volumen de 280 páginas. Quien busque un tratado académico especializado o narrativa de ficción pura encontrará otro registro. Nórdica Libros publica esta edición en castellano.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura. Ese formato protege mejor un volumen de 280 páginas pensado para conservarse, regalarse o consultarse en casa; no hay Kindle entre los formatos disponibles.",
+      "texto": "Tapa dura aporta mayor resistencia física para las 280 páginas y conserva mejor el lomo ante relecturas en casa. Nórdica Libros no dispone de versión Kindle ni audiolibro en este título. Es una edición pensada para lectura en papel.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autor con El asesinato del muñeco de nieve (Ocio, entretenimiento y viajes), de Joseángel Murcia. Se diferencia porque aquel título anuncia un asesino y un juego de pistas, mientras que este se incluye en ciencia.",
-      "evidencias": [
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788425376900"
+        "numero_paginas",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4dd2e995616b66f",
-  "origen": "meta-web"
+  "fuente_hash": "7912a58ef0d46aef",
+  "origen": "gemini-web"
 }

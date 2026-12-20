@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen el manga y las aventuras de huida y combate. El título lo identifica como el n.º 15, así que no encaja con quien quiera empezar la historia sin conocer los volúmenes anteriores.",
+      "texto": "El manga de aventuras con trasfondo histórico define el público de Héroe Fugitivo nº 15 (Manga Shonen), de Yusei Matsui. Sus 200 páginas corresponden a una entrega de una serie juvenil; el título la identifica como el n.º 15, por lo que encaja menos con quien quiera empezar una historia desde su primera entrega o prefiera novelas en prosa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,15 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 200 páginas se leen con comodidad y se guardan junto a los demás volúmenes. En Kindle, el mismo volumen se lleva en el móvil para seguir la serie fuera de casa.",
+      "texto": "Héroe Fugitivo nº 15 (Manga Shonen) tiene 200 páginas y está disponible en tapa blanda y Kindle. La edición física de Planeta Cómic permite incorporarlo a una colección de tomos, mientras que Kindle facilita llevar esta entrega en formato digital y leerla sin transportar el volumen impreso.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Héroe Fugitivo nº 17 es la comparación más directa para Héroe Fugitivo nº 15 (Manga Shonen): ambos pertenecen a la serie de Yusei Matsui y comparten su orientación hacia la aventura histórica. El título identifica las entregas como los números 17 y 15, respectivamente; la ficha del primero menciona un enfrentamiento militar que no permite atribuir los mismos acontecimientos al segundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388103599"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7d238e24d4b47e4f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan cuentos breves vinculados a la fantasía y a la religión y espiritualidad. Sus 31 páginas lo dejan fuera de quien espera una novela larga o una lectura juvenil extensa.",
+      "texto": "Cuentos en 31 páginas es lo que anuncia Agatha Hernández con Los cuentos de Agatha. Quien necesite una novela infantil larga encontrará una extensión muy breve.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato ligero para un libro de 31 páginas que se lee en poco tiempo. No hay otra opción entre los formatos disponibles para quien prefiera leer en pantalla.",
+      "texto": "31 páginas en tapa blanda hacen de Los cuentos de Agatha un ejemplar ligero para llevar en la mano o en una bolsa pequeña. El papel permite hojear los cuentos de Agatha Hernández, releer uno concreto y compartir la lectura en voz alta. Es el formato disponible en castellano para esta edición breve.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Un paraíso de escombros (Narrativa), de Gustavo Martín Garzo, este título anuncia cuentos y lleva el nombre de Agatha Hernández como autora. El otro se presenta como narrativa en su propio título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387605995"
       ]
     }
   ],

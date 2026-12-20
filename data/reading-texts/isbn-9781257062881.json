@@ -1,42 +1,45 @@
 {
   "id": "isbn-9781257062881",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Religión y espiritualidad que buscan oraciones relacionadas con la muerte que reúne Oraciones Más Allá De La Muerte de Dr. Jorge Bernáldez. Con 190 páginas, no encaja con quien busque novela o historia académica.",
+      "texto": "Las oraciones relacionadas con la muerte son el asunto anunciado por Oraciones Más Allá De La Muerte, de Dr. Jorge Bernáldez. La obra pertenece al ámbito de la religión y la espiritualidad y cuenta con 190 páginas, por lo que su orientación temática queda vinculada a las creencias y la oración.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, edición de Lulu.com de 190 páginas. El libro impreso permite tener las oraciones a mano y marcar páginas, sin edición digital listada aquí.",
+      "texto": "Oraciones Más Allá De La Muerte tiene una edición de 190 páginas en tapa blanda publicada por Lulu.com. El volumen está en castellano y corresponde a una publicación editorial de octubre de 2012.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, que es una guía de estudio doctrinal, mientras Oraciones Más Allá De La Muerte reúne oraciones. Frente a 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, uno propone un itinerario devocional de 40 días y el otro una recopilación de oraciones con 190 páginas.",
+      "texto": "Oraciones Más Allá De La Muerte guarda relación temática con Buena Muerte: Fervosas Suplicas, Y Tiernas Alabanzas A Maria Santisima Nuestra Dulce Madre, Implorando Su Patrocinio Para Alcanzar La Gracia De Una Buena Muerte, de Buenaventura (Santo). Ambos títulos vinculan la oración con la muerte, pero el de Buenaventura (Santo) identifica expresamente las súplicas y alabanzas dirigidas a Maria Santisima, mientras que el de Dr. Jorge Bernáldez plantea la oración más allá de la muerte.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781955761604",
-        "isbn-9798190512571"
+        "isbn-9781021290120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dbefc4a4bacedcff",
-  "origen": "meta-web"
+  "fuente_hash": "d18a8de3df337144",
+  "origen": "copilot-web"
 }

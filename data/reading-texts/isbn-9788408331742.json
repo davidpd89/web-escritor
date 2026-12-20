@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren comparar a Richelieu y Olivares dentro de la Europa moderna. No encaja con quien busque una biografía novelada de una sola figura, porque el planteamiento pone a ambos en paralelo.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Richelieu y Olivares aborda las semejanzas entre ambos personajes y el equilibrio de sus méritos. John H. Elliot lo hace mediante un análisis comparado, no mediante dos retratos separados.",
+      "texto": "Richelieu y Olivares examina las semejanzas entre dos figuras políticas de la Europa del siglo XVII. John H. Elliot plantea una comparación histórica de sus trayectorias y méritos, cuestionando la distancia que habitualmente se establece entre ambos. El interés del libro reside en el análisis de estos personajes y su contexto europeo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,30 +12,40 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 272 páginas en una edición en rústica sin solapas. Ese formato facilita llevarlo y consultarlo fuera de casa sin el peso de un volumen mayor.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Los méritos atribuidos a Olivares y Richelieu son el eje del estudio comparativo. John H. Elliott sostiene que sus semejanzas fueron mayores de lo que suele suponerse y que sus respectivos méritos estuvieron más equilibrados. La comparación se sitúa en la Europa moderna del siglo XVII y revisa la percepción histórica de ambos personajes.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Richelieu y Olivares tiene una edición de 272 páginas en rústica sin solapas, publicada por Austral Editorial. El formato disponible es tapa blanda y el idioma es castellano. La fecha de publicación editorial corresponde al 27 de enero de 2027.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "edicion",
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga, Óscar Villarroel González, por su atención a la actividad política de otra época. Se diferencia de 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, porque Richelieu y Olivares se centra en dos figuras del siglo XVII.",
+      "texto": "El conde-duque de Olivares (Contemporánea), de J. H. Elliott, comparte con Richelieu y Olivares el interés por Olivares como personaje histórico. La diferencia está en el alcance: Richelieu y Olivares establece una comparación explícita entre dos figuras de la Europa moderna, mientras que El conde-duque de Olivares (Contemporánea) identifica a Olivares como su único personaje central.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387694982",
-        "isbn-9788402425171"
+        "isbn-9788408130550"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "18fe880efe97c599",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

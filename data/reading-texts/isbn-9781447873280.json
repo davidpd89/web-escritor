@@ -4,35 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela corta en castellano de Guillermo Bernal Suárez con protagonista joven y trama de 171 páginas. Quien no disfrute de historias centradas en lectores adolescentes o de tono juvenil encontrará poco aquí, porque Cucuya se mueve en ese público y no en el ensayo.",
+      "texto": "Guillermo Bernal Suárez firma Cucuya, novela juvenil en castellano de 171 páginas. Lulu.com la publicó el 24 de septiembre de 2011, con una sola palabra como título para esta lectura juvenil.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda, edición de Lulu.com. Con 171 páginas es un volumen manejable para llevar a clase o dejar en casa, sin versión Kindle ni audiolibro listada para este ISBN.",
+      "texto": "171 páginas reúne el volumen en tapa blanda de Lulu.com correspondiente a Cucuya, con ISBN 9781447873280. La fecha editorial es el 24 de septiembre de 2011 y no figura Kindle, audiolibro ni tapa dura para el libro de Guillermo Bernal Suárez.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "titulo",
+        "isbn13",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta), de Andrea Menéndez Faya, coincide en público juvenil pero cambia de autoría y de planteamiento. Respecto a 31 días para enamorarte: Cada día, una carta (Destino Juvenil), de Sophie Jomain, Cucuya comparte estante juvenil aunque con firma distinta, Guillermo Bernal Suárez, y sin estructura epistolar indicada en el título.",
+      "texto": "Cada seis meses, de Clara Duarte, se sitúa junto a Cucuya dentro de la narrativa juvenil del catálogo. Clara Duarte marca un intervalo de seis meses en su título, frente a la palabra única Cucuya elegida por Guillermo Bernal Suárez.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
         "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408246176",
-        "isbn-9788408312604"
+        "isbn-9788419478597"
       ]
     }
   ],

@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela histórica de Antonio Pérez Henares en castellano de 320 páginas. Con edición en tapa blanda de Books4pocket incluida en novela histórica, no encaja con quien quiera ensayo o una historia breve.",
+      "texto": "Hijo De La Garza (B4P) pertenece a la ficción histórica de Antonio Pérez Henares, con elementos de narrativa contemporánea. Su extensión de 320 páginas y su inclusión en B4P sitúan esta edición dentro de la producción novelística del autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Hijo De La Garza (B4P) reúne 320 páginas en formato bolsillo de Books4pocket. No figura en Kindle ni audiolibro entre los formatos disponibles, así que la lectura es en papel.",
+      "texto": "Hijo De La Garza (B4P) figura en tapa blanda y Kindle. La edición impresa de Books4pocket tiene 320 páginas en castellano y se publicó en septiembre de 2011. Kindle constituye la alternativa electrónica de esta novela de Antonio Pérez Henares.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y materia con La tierra de Álvar Fáñez (Novela histórica), de Antonio Pérez Henares, ambientada en el medievo. Hijo De La Garza (B4P), de Antonio Pérez Henares, con 320 páginas en tapa blanda de Books4pocket, aborda otro periodo dentro de la novela histórica.",
+      "texto": "La tierra de Álvar Fáñez (Novela histórica) comparte con Hijo De La Garza (B4P) la autoría de Antonio Pérez Henares y su pertenencia a la ficción histórica. La primera identifica a Álvar Fáñez y su tierra como referencias centrales, mientras que la segunda utiliza la figura de la garza en su título y pertenece a B4P.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788416392056"
@@ -41,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68ec44bb39f08f43",
-  "origen": "meta-web"
+  "fuente_hash": "c2c6328c72a6e71e",
+  "origen": "copilot-web"
 }

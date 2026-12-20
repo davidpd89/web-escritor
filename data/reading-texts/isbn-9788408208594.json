@@ -1,39 +1,43 @@
 {
   "id": "isbn-9788408208594",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para viajeros que preparan ruta por Normandía y las playas del día D con Damian Harper y Catherine Le Nevez. Encaja con quien quiere una guía breve de viajes para consultar sobre el terreno; no encaja con quien busca una novela histórica de ficción.",
+      "texto": "Normandía y las playas del día D concentran En ruta por Normandía y las playas del día D 2 (Guías En ruta Lonely Planet). Damian Harper y Catherine Le Nevez firman 128 páginas de guía En ruta Lonely Planet.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 128 páginas caben en mochila y se consultan en marcha. En Kindle, la misma guía se lleva en el móvil y permite búsquedas rápidas de lugares.",
+      "texto": "Kindle acompaña a la tapa blanda de Editorial Planeta en esta guía de Damian Harper y Catherine Le Nevez. Editorial Planeta fecha la edición en 2019-06-25 y la publica en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Amsterdam de cerca 2027-2028, comparte autoría de Catherine Le Nevez y sello de guías, pero En ruta por Normandía y las playas del día D 2 se centra en Normandía y el otro en Ámsterdam. Se parecen en formato de guía de viajes, se diferencian en destino.",
+      "texto": "Oxford y los Cotswolds De cerca 1: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet), de Greg Ward, Catherine Le Nevez, comparte Catherine Le Nevez y Lonely Planet, pero es De cerca y no En ruta. Normandía y las playas del día D quedan como destino específico frente a Oxford y los Cotswolds.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408320890"
+        "isbn-9788408206590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "80cdc5e6f846166a",
+  "fuente_hash": "8358291f623a2b25",
   "origen": "meta-web"
 }

@@ -1,52 +1,72 @@
 {
   "id": "isbn-9786319114539",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la dimensión espiritual de la muerte y en las reflexiones religiosas sobre la existencia posterior. Por su enfoque temático, encaja menos con quienes buscan una explicación médica del fallecimiento o una narración de ficción sobre el duelo.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta traducción al castellano fue publicada por Editorial Yerrahi el 2 de julio de 2025, con una extensión de 348 páginas. El título identifica el texto como el libro 40 del Ihya´ `ulum ad-din, de Abu Hamid Muhammad Al-Gazzali.",
+      "texto": "Abu Hamid Muhammad Al-Gazzali ofrece un tratado clásico sobre la muerte y lo que viene después, pensado para lectores interesados en teología y espiritualidad islámica. Su carácter doctrinal y su extensión de 348 páginas exigen atención sostenida.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
+        "categorias",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 348 páginas de reflexión religiosa en un volumen físico que permite incorporar anotaciones y marcar pasajes. Su extensión admite una lectura pausada, repartida en sesiones de estudio o reflexión individual.",
+      "modulo": "esta_edicion",
+      "texto": "Libro 40 del Ihya´ `ulum ad-din llega en castellano bajo el sello de Editorial Yerrahi, con fecha de publicación 2025-07-02. Se presenta como traducción en tapa blanda con 348 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La reflexión sobre el tránsito tras la vida articula este volumen desde la tradición devocional y formativa del autor. No funciona como manual introductorio general, sino como pieza integrada dentro de un corpus mayor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda · Editorial Yerrahi es la edición registrada para El recuerdo de la muerte y lo que viene después de ella (traducción): Libro 40 del Ihya´ `ulum ad-din, con ISBN 9786319114539. Reúne 348 páginas en castellano (idioma es) y no ofrece variantes en Kindle ni en audiolibro. Quien busque un ejemplar físico de este tratado de Abu Hamid Muhammad Al-Gazzali publicado el 2025-07-02 solo dispone de esa encuadernación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El amor, el anhelo, la intimidad y la complacencia (traducción): Libro 36 del Ihya ulum ad-din comparte autor y obra de procedencia, pero aborda cuestiones afectivas en lugar de centrarse en la muerte. El perjuicio de la ira, el rencor y la envidia (traducción): Libro 25 del Ihya ulum ad-din ofrece otro acercamiento al pensamiento de Abu Hamid Muhammad Al-Gazzali, centrado en las emociones perjudiciales.",
+      "texto": "El amor, el anhelo, la intimidad y la complacencia (traducción): Libro 36 del Ihya ulum ad-din comparte el mismo marco doctrinal y autor, pero desplaza el foco hacia los estados afectivos y espirituales. La pobreza y el desapego (traducción): Libro 34 del Ihya `ulum ad-din aborda la renuncia material en lugar de la meditación sobre la muerte.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9786316772145",
-        "isbn-9786316772060"
+        "isbn-9786316772176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76fd005dcc25f0a2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ce727fa457804a9b",
+  "origen": "gemini-web"
 }

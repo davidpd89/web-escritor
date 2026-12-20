@@ -4,50 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta relatos breves donde cada ventana muestra fragmentos del mundo y deja dudas, con desasosiego como hilo común según Editorial Samarcanda. No encaja con quien espere novela con trama cerrada o respuestas, ya que Estación de Francia de Rafael Maya Muñoz propone piezas autónomas e incompletas de 78 páginas.",
+      "texto": "Piezas breves y autónomas definen la propuesta de Rafael Maya Muñoz para lectores cómodos con la incertidumbre y la falta de desenlaces cerrados. Encaja con quien tolera el desasosiego de llegar a un lugar sin referencias previas.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone lectura de relatos autónomos unidos por visión incompleta del mundo. Son ventanas abiertas a diferentes rincones del mundo, 78 páginas que no ofrecen respuestas sino convivencia con piezas en blanco.",
+      "texto": "Estación de Francia agrupa piezas breves pensadas como miradas parciales hacia distintos rincones, en un mosaico incompleto. La lectura se apoya en la convivencia con las piezas en blanco de quien llega sin referencias.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 78 páginas se leen en una sentada y caben en bolsillo. En Kindle se lleva entero en el móvil para lectura en trayectos.",
+      "texto": "Samarcanda publica la edición impresa en tapa blanda con 78 páginas en castellano, y el catálogo suma disponibilidad en Kindle. La extensión de 78 páginas se mantiene idéntica en ambas opciones de lectura.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 13 Elefantes Rosados, de Gaba Agudo Adriani, que sugiere otra colección de relatos, Estación de Francia de Rafael Maya Muñoz explicita el desasosiego como hilo. Comparte con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet la forma breve, pero aquí sin temática festiva ni romántica.",
+      "texto": "A diferencia de Afanes sin provecho (Relatos), de Lorenzo Silva, articulada en torno a los universos de un autor reconocible, Estación de Francia fragmenta la mirada en estampas sin cierre. Frente a Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) (Harry Potter), de J.K. Rowling, prescinde del marco fantástico codificado para sostener una extrañeza cotidiana.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789801883333",
-        "isbn-9788409929177"
+        "isbn-9788466395694",
+        "isbn-9788423370863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "345ec9050248fadf",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

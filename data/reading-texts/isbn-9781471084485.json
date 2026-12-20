@@ -1,46 +1,45 @@
 {
   "id": "isbn-9781471084485",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fibrilación auricular y la cirugía cardiaca, de Eladio Sánchez Domínguez, encaja con quien necesita un manual breve sobre arritmia y cirugía cardiaca. No encaja con quien busca narrativa o una introducción general a la cardiología sin tecnicismos.",
+      "texto": "La fibrilación auricular y su relación con la cirugía cardiaca constituyen el tema de este libro de Eladio Sánchez Domínguez. Se trata de una publicación de formación médica para adultos centrada en una afección cardiaca concreta y su vinculación con los procedimientos quirúrgicos del corazón.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La fibrilación auricular y la cirugía cardiaca está en Tapa blanda, edición de Lulu.com en castellano con 42 páginas. Es un folleto corto de Eladio Sánchez Domínguez dentro de Manuales y formación. Con ese tamaño se consulta entre casos y se subraya sin depender de pantalla.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "idioma",
-        "numero_paginas",
         "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Afectación cerebral en cirugía cardiaca, del mismo Eladio Sánchez Domínguez, comparte editorial y ámbito de cirugía cardiaca, pero varía el foco de complicación neurológica a arritmia. Respecto a Controversias en cirugia valvular, también de Eladio Sánchez Domínguez, coincide en formato manual y cambia de fibrilación a patología valvular.",
+      "modulo": "que_formato_elegir",
+      "texto": "Las 42 páginas de La fibrilación auricular y la cirugía cardiaca están encuadernadas en tapa blanda. Lulu.com publicó esta edición en castellano el 29 de febrero de 2012, con ISBN 9781471084485. Es un volumen de menor extensión que otros trabajos del autor sobre cirugía cardiaca incluidos en este catálogo.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Afectación cerebral en cirugía cardiaca trata otro problema médico relacionado con las intervenciones cardiacas. El título de Eladio Sánchez Domínguez se centra en la afectación cerebral, mientras La fibrilación auricular y la cirugía cardiaca delimita su asunto a una alteración de la actividad eléctrica del corazón. La comparación distingue dos problemas clínicos vinculados con la cirugía cardiaca.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781471084546",
-        "isbn-9781471647192"
+        "isbn-9781471084546"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "732e1c1b55923c9f",
-  "origen": "meta-web"
+  "fuente_hash": "2a82c9558d4e1f00",
+  "origen": "copilot-web"
 }

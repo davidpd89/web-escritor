@@ -1,40 +1,40 @@
 {
   "id": "isbn-9781471721137",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para estudiantes de laboratorio que necesitan pasos claros de procesamiento de muestras microbiológicas. No encaja con quien busca divulgación médica general o protocolos hospitalarios completos.",
+      "texto": "Muestras microbiológicas y su procesamiento son la materia de este manual de 2012. Encaja en un estudio centrado en esa fase del laboratorio, dentro de manuales y formación. No trata una alteración concreta, sino el procesamiento de las muestras.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Procesamiento de muestras microbiológicas se edita en tapa blanda y consta de 92 páginas. Esa extensión breve permite consultarlo junto a la mesa de trabajo y llevarlo en la mochila.",
+      "texto": "92 páginas en tapa blanda publica Lulu.com. Los formatos disponibles no añaden Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte serie con Alteraciones de los hematíes y técnicas de laboratorio. Los dos abordan técnicas de laboratorio, uno sobre muestras microbiológicas y otro sobre hematíes, manteniendo el mismo nivel introductorio.",
+      "texto": "Alteraciones renales y pruebas de laboratorio comparte autora y terreno analítico, pero trata alteraciones renales frente al procesamiento de muestras microbiológicas. Grupo sanguíneo y pruebas pretransfusionales se desplaza al grupo sanguíneo.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781291081534"
+        "isbn-9781471717567",
+        "isbn-9781291053210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6d8811a101d947d",
+  "fuente_hash": "34e8e7aa22374fa3",
   "origen": "meta-web"
 }

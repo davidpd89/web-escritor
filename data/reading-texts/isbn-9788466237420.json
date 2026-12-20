@@ -1,43 +1,44 @@
 {
   "id": "isbn-9788466237420",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guía del Running: 7 (Deporte Paso a Paso), de Juan Mañeru Cámara, encaja con quien busca ocio y aficiones centrado en running y dispone de 128 páginas en tapa dura de Libsa. No encaja con quien busca ficción narrativa, porque la editorial lo incluye en tiempo libre y el título pertenece a la colección Deporte Paso a Paso.",
+      "texto": "El running es la materia específica de Guía del Running: 7 (Deporte Paso a Paso), de Juan Mañeru Cámara. Su pertenencia a Deporte Paso a Paso la sitúa entre las publicaciones dedicadas a la práctica deportiva, con 128 páginas centradas en esta actividad.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura con 128 páginas, encuadernación que aguanta uso frecuente y consulta en entrenamientos. La edición de Libsa en tapa dura se guarda como manual de referencia breve.",
+      "texto": "Guía del Running: 7 (Deporte Paso a Paso) se publica en tapa dura, con 128 páginas en castellano. La edición de Libsa está fechada el 27 de abril de 2018 y pertenece a Deporte Paso a Paso, colección identificada en el propio título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 motivos para que te guste el rugby: 38 (Cien x 100), Guía del Running: 7 (Deporte Paso a Paso) comparte la línea de deporte y ocio, con temáticas diferentes, rugby frente a running. Quien practica carrera a pie encuentra aquí una guía específica de su disciplina.",
+      "texto": "Guía del Running: 7 (Deporte Paso a Paso) comparte el ámbito de la carrera a pie con Correr sin lesiones. Del dolor a la marca personal: 5 (Nuevo Deporte), de Paul Hobrough. Juan Mañeru Cámara presenta una guía general de running, mientras que el título de Hobrough delimita su atención a las lesiones, el dolor y la marca personal.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418735837"
+        "isbn-9788466236638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "243a7eee14290189",
-  "origen": "meta-web"
+  "fuente_hash": "7f14b5f31433faec",
+  "origen": "copilot-web"
 }

@@ -1,26 +1,27 @@
 {
   "id": "isbn-9791387575175",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la narrativa histórica relacionada con Auschwitz. Su temática se aleja de las lecturas de evasión que buscan quienes prefieren historias románticas ligeras o aventuras sin vinculación con acontecimientos históricos.",
+      "texto": "Auschwitz aparece en el título de Renee Salt y Kate Thompson, dentro de biografías y memorias e historia. Quien evite relatos ligados a ese lugar o busque ficción histórica puede no encontrar aquí su lectura.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 320 páginas con una cubierta rígida que protege el ejemplar durante su conservación y préstamo. Kindle permite leer la obra en dispositivos compatibles, ajustar la presentación del texto y prescindir del peso del volumen físico.",
+      "texto": "320 páginas en tapa dura aguantan mejor la conservación y el regalo. En Kindle, el mismo contenido se lleva en el móvil o en un lector sin cargar el volumen.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9695172cc13d58b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "40cdc10e8037b169",
+  "origen": "meta-web"
 }

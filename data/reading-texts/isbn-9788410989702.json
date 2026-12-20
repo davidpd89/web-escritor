@@ -1,42 +1,42 @@
 {
   "id": "isbn-9788410989702",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va dirigido a quien quiere conocer Prada desde el arte y el diseño en una lectura breve de 128 páginas. Prada (Divulgación), de Varios autores, no encaja con quien busque ficción ni con quien espere un tratado extenso sobre economía de la moda.",
+      "texto": "Prada protagoniza el título publicado por RBA Libros e incluido en arte y diseño, biografías y memorias y economía. Prada (Divulgación) se atribuye a Varios autores.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta únicamente en tapa dura, en la edición de RBA Libros. Con 128 páginas, ese acabado favorece conservarlo y regalarlo, mientras que para leer en el transporte resulta menos manejable que una cubierta flexible.",
+      "texto": "Kindle acompaña a la Tapa dura en Prada (Divulgación), de RBA Libros. La edición impresa tiene 128 páginas.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte planteamiento con Chanel (Divulgación), de Varios autores, y con Dior (Divulgación), de Varios autores. La diferencia principal es la firma tratada en cada caso: Prada aquí, frente a Chanel y Dior en los volúmenes afines.",
+      "texto": "Chanel (Divulgación) y Louis Vuitton (Divulgación) usan la misma fórmula de firma más Divulgación. Prada (Divulgación) se distingue porque la firma de su título es Prada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410989672",
-        "isbn-9788410989689"
+        "isbn-9788410989719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b95a5d66e27e751e",
+  "fuente_hash": "f281b97f702ace1a",
   "origen": "meta-web"
 }

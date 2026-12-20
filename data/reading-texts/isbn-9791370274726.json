@@ -1,39 +1,44 @@
 {
   "id": "isbn-9791370274726",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El manual está orientado a estudiantes y profesionales del sector de la imagen personal que necesitan formarse en seguridad laboral. No responde a las necesidades de quienes buscan aprender técnicas estéticas o tratamientos de belleza.",
+      "texto": "Profesionales y alumnos de imagen personal cuentan con este manual de IC Editorial sobre prevención de riesgos laborales, firmado por Vicente García Segura y Roberto Pérez Huguet. La obra vincula el código 1782 con el entorno de trabajo de esa rama.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La versión en tapa blanda permite utilizar sus 156 páginas como material de estudio, con anotaciones y subrayados sobre el papel. Kindle facilita el acceso al manual desde dispositivos electrónicos durante la formación o las consultas profesionales.",
+      "texto": "Tapa blanda y Kindle conviven en este título, con 156 páginas en la edición impresa en castellano de IC Editorial. La opción Kindle permite acceder al texto de 1782. Prevención de riesgos laborales. Imagen personal en lector electrónico, mientras la tapa blanda fija la paginación de referencia.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y materia preventiva con 1782. Prevención de riesgos laborales. Fabricación mecánica, pero cada manual se orienta a un sector profesional diferente: los servicios de imagen personal y la fabricación mecánica, respectivamente.",
+      "texto": "Frente a 1782. Prevención de riesgos laborales. Madera, mueble y corcho, mantiene la misma numeración y autoría de Vicente García Segura y Roberto Pérez Huguet, pero traslada el foco de los talleres de madera a los servicios de imagen personal. También se separa de 1782. Prevención de riesgos laborales. Seguridad y medio ambiente por acotar el marco a esa especialidad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370274702"
+        "isbn-9791370274337",
+        "isbn-9791370274351"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c47abe06e265614a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2af93ec8246f7a29",
+  "origen": "gemini-web"
 }

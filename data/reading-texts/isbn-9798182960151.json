@@ -1,42 +1,46 @@
 {
   "id": "isbn-9798182960151",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "John y su nuevo amigo Ash encaja con niños interesados en los animales o que empiezan a asumir responsabilidades relacionadas con una mascota. Su conflicto cotidiano, centrado en el cuidado de un pez, se aleja de las historias de aventuras y peligro.",
+      "texto": "John y su nuevo amigo Ash encaja con lectores infantiles interesados en historias que, desde el título, anuncian la llegada de una nueva amistad. Brian Edlin presenta una obra de 56 páginas en castellano, de extensión moderada para su público. No está orientada a quienes buscan una novela adulta o una lectura de gran extensión.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 56 páginas y permite compartir la lectura entre adultos y niños. El formato facilita llevar el cuento fuera de casa y retomarlo durante las rutinas familiares antes de dormir.",
+      "texto": "John y su nuevo amigo Ash tiene 56 páginas y se ofrece en tapa blanda. El ejemplar de Self Publisher está editado en castellano y permite leerlo sin dispositivos, guardarlo en una estantería infantil o llevarlo para continuar la lectura fuera de casa. Su extensión facilita repartirlo en varias sesiones.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "John y su elefante azul comparte con John y su nuevo amigo Ash protagonista, autor y presencia de un elefante azul. La extraña aventura: Ser diferente te hace ser tú, también de Brian Edlin, aborda las relaciones de amistad desde el rechazo entre compañeros, frente a la responsabilidad de cuidar una mascota.",
+      "texto": "John y su elefante azul es una lectura afín a John y su nuevo amigo Ash por su autor, Brian Edlin, su orientación infantil y la presencia de John en ambos títulos. La diferencia está en el acompañante anunciado: uno menciona un elefante azul y el otro presenta a Ash como nuevo amigo. Esa distinción permite elegir según el elemento que despierte más curiosidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798182960038",
-        "isbn-9798182959094"
+        "isbn-9798182960038"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44c68f00883322d3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b641fb52b2fb7547",
+  "origen": "copilot-web"
 }

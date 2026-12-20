@@ -1,53 +1,67 @@
 {
   "id": "isbn-9788466382625",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en el ejercicio del poder y el pensamiento estratégico aplicado a la política. Su contenido pertenece al terreno de las ideas políticas, no al de la ficción sobre conflictos entre gobernantes.",
+      "texto": "Lectura estratégica de El príncipe de Maquiavelo firmada por Pedro Baños, pensada para quienes siguen la política, la economía y el análisis del poder. Encaja con lectores que buscan combinar comentario contemporáneo con una nueva traducción del texto clásico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Debolsillo, publicada el 10 de julio de 2025, consta de 368 páginas en formato de bolsillo. Además del texto de Pedro Baños, incorpora una nueva traducción de El príncipe de Maquiavelo.",
+      "texto": "Nueva traducción de El príncipe de Maquiavelo acompaña a esta edición de bolsillo de Debolsillo, fechada el 2025-07-10. Cuenta con 368 páginas en castellano, ISBN 9788466382625 y marca de campaña.",
       "evidencias": [
+        "titulo",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "edicion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Dinámicas del poder y estrategia política se examinan a través del cruce entre la obra de Maquiavelo y la mirada de Pedro Baños. El enfoque conecta poder, economía y actualidad en un volumen de 368 páginas.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar en un mismo volumen de 368 páginas el análisis de Pedro Baños y el texto traducido de Maquiavelo. El formato de bolsillo facilita alternar ambas lecturas y marcar pasajes para consultas posteriores.",
+      "texto": "Tapa blanda es el único formato disponible para El poder. Un estratega lee a Maquiavelo: Incluye nueva traducción de El príncipe de Maquiavelo (Campaña Ahora por menos). Esta edición de Debolsillo reúne 368 páginas en formato de bolsillo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "autores",
+        "editorial",
+        "numero_paginas",
         "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con El dominio mental: La geopolítica de la mente. Edición limitada (Colección Especial), centrado en la dimensión mental de la geopolítica. En este volumen, Pedro Baños aborda el poder a partir del pensamiento de Maquiavelo e incorpora una traducción de su obra.",
+      "texto": "El dominio mental: La geopolítica de la mente. Edición limitada (Colección Especial), de Pedro Baños, comparte autor y perspectiva estratégica, pero centra el foco en la geopolítica mental y no en la relectura de Maquiavelo. A toda máquina: China y la gran carrera por el futuro, de Dan Wang, analiza la competencia tecnológica y económica de un país en vez de comentar un tratado clásico.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788408278528"
+        "isbn-9788408278528",
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d450da8c574a5a2a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aabfc71577fcdebf",
+  "origen": "gemini-web"
 }

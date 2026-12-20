@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en Pesadilla antes de Navidad y en una propuesta de cuento con proyector. El subtítulo Cine en casa indica un uso compartido, más allá de la lectura en solitario. No encaja con quien busque solo un libro de cuentos sin elemento de proyección.",
+      "texto": "Pesadilla antes de Navidad. Cine en casa: Cuento y proyector está dirigido al público infantil que busca una historia de Disney presentada como cuento con proyector. Sus 32 páginas sitúan la propuesta en un formato breve, centrado en Pesadilla antes de Navidad.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, con 32 páginas para acompañar el cuento y el proyector en casa. Ese formato protege mejor un libro que se manipula al preparar la proyección. No hay Kindle entre los formatos disponibles, algo coherente con el componente físico del título.",
+      "texto": "Las 32 páginas de Pesadilla antes de Navidad. Cine en casa: Cuento y proyector se publican en tapa dura bajo el sello Libros Disney. El título identifica la propuesta como cuento y proyector, mientras que la edición disponible corresponde al volumen físico en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se diferencia de 5 cuentos de Mickey para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney) porque añade proyector y se centra en Pesadilla antes de Navidad. Se parece en la autoría de Disney y en dirigirse a público infantil. Frente a Agente Stitch 5. Los roedores de Roswell, cambia el misterio intergaláctico por el cuento proyectado.",
+      "texto": "Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo comparte con este libro el universo de Pesadilla antes de Navidad y la autoría de Disney. La diferencia está en la presentación: aquel se identifica como cuento para leer solo, mientras que Pesadilla antes de Navidad. Cine en casa: Cuento y proyector incorpora el proyector a su propuesta.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419487803",
-        "isbn-9791387901943"
+        "isbn-9791387901806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7822b084aaa41fb",
-  "origen": "meta-web"
+  "fuente_hash": "d8548e5c4c7e5757",
+  "origen": "copilot-web"
 }

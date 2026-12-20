@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer los cómics de Mumin en una colección completa, con textos de Tove Jansson y Lars Jansson. No encaja con quien busque una novela larga, porque son 96 páginas de cómic en tapa dura.",
+      "texto": "El título lo identifica como el n.º 7 de la colección de cómics de Lars Jansson, pensada para quienes disfrutan del humor, la fantasía y la viñeta. Quien busque prosa extensa o un relato ajeno a este universo gráfico lo notará en sus 96 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege bien las 96 páginas y que se presta a conservar la colección en la estantería. También funciona como ejemplar para compartir en casa, por su tamaño manejable y su encuadernación resistente.",
+      "texto": "Tapa dura protege las 96 páginas ilustradas de Tove Jansson y Lars Jansson frente al manejo repetido o el regalo. Es el formato disponible para esta entrega sin versión de bolsillo ni de audio.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Notas desde una isla: 62 (Tour de force), de Tove Jansson, este volumen reúne tiras de cómic con firma compartida en lugar de centrarse solo en ese texto. Con Babs nº 01: 1 (Humor), de Garth Ennis, Jacen Burrows, Andy Troy, Lee Loughridge, se distingue por el tono y la autoría.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399173185",
+        "isbn-9791388101274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "030baf491ce61c35",
-  "origen": "meta-web"
+  "fuente_hash": "7196faa8fec6fd2d",
+  "origen": "gemini-web"
 }

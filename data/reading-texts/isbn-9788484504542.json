@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren leer Antígona (Clásica) de Sophocles y Luis Gil como texto dramático breve. No encaja con quien espera novela actual extensa, porque son 144 páginas de teatro clásico.",
+      "texto": "Antígona (Clásica), de Sophocles y Luis Gil, pertenece al teatro clásico. Su edición de 144 páginas en castellano permite identificar una obra dramática breve, vinculada a la tradición literaria clásica y publicada por Debolsillo.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 144 páginas en edición de Debolsillo. Ese formato ligero facilita llevarlo en la mochila y usarlo en clase o en lectura de una tarde.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "idioma",
         "editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Debolsillo publicó Antígona (Clásica) en tapa blanda, con 144 páginas. El volumen de Sophocles y Luis Gil está editado en castellano y se identifica mediante el ISBN 9788484504542.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte estante con 1936: 278 (Teatro), de Andrés Lima, Albert Boronat, Juan Cavestany, Juan Mayorga y con Abre el ojo: 312 (Teatro), de Francisco de Rojas Zorrilla. Antígona (Clásica) se distingue por ser tragedia clásica firmada por Sophocles y Luis Gil, mientras los otros son piezas de creación colectiva o de autor del teatro español.",
+      "texto": "Tres sombreros de copa (Serie roja(+14)), de Miguel Mihura, comparte con Antígona (Clásica) su pertenencia al teatro. La diferencia identificable está en el marco editorial: Antígona (Clásica) se presenta como un clásico, mientras que Tres sombreros de copa incorpora la indicación Serie roja(+14), que señala una referencia de edad en su propia denominación.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410060739",
-        "isbn-9788498162158"
+        "isbn-9788420470238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e255d0ee00735837",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

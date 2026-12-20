@@ -4,33 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos de Thomas Hardy en una edición clásica de 360 páginas. No encaja con quien prefiera una novela única y continuada, porque el título reúne varios relatos.",
+      "texto": "El brazo marchito encabeza los relatos de Thomas Hardy reunidos por Penguin Clásicos. Son 360 páginas en castellano, fechadas el 2018-04-26, para quien busca varios relatos y no una novela única.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como libro de bolsillo y se transporta sin mucho peso. En Kindle, las 360 páginas quedan en el móvil o en el lector para retomar un relato en cualquier momento.",
+      "texto": "Penguin Clásicos presenta 360 páginas como libro de bolsillo, fechado el 2018-04-26. Kindle es la alternativa al impreso en castellano, sin tapa dura ni audiolibro citados.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con 30 relatos de amor y 1 poema desesperado, también formado por piezas breves. La diferencia está en la autoría y el enfoque: aquí firma Thomas Hardy y el otro título centra su propuesta en el amor.",
+      "texto": "Relatos de mar y tierra (Contemporánea | Narrativa), de Álvaro Mutis, sitúa sus relatos entre mar y tierra. Cabo de hornos (Contemporánea | Narrativa), de Francisco Coloane, nombra un lugar concreto frente a El brazo marchito y otros relatos de Thomas Hardy.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388234095"
+        "isbn-9788483465318",
+        "isbn-9788466380676"
       ]
     }
   ],

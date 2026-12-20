@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela de Edmundo Laborde titulada Años de amor y odio, con trama enmarcada en historia. No encaja con quien quiere un manual breve o poesía, porque el libro consta de 234 páginas y se mueve en la novela histórica.",
+      "texto": "Edmundo Laborde firma Años de amor y odio como novela histórica de 234 páginas. El título contrapone amor y odio a lo largo de años, sin nombrar un protagonista en la cubierta bibliográfica. Lulu.com la publicó el 2012-04-13.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda, que es la edición de Lulu.com de Años de amor y odio, de Edmundo Laborde, con 234 páginas. Esa paginación en tapa blanda pesa poco en mochila y permite subrayar sin funda rígida. No hay opción en tapa dura, Kindle o audiolibro según lo listado.",
+      "texto": "234 páginas en tapa blanda definen la edición de Lulu.com. Años de amor y odio no consta en Kindle ni en audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
         "editorial",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo) y con 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, comparte fondo histórico de naufragios que sugieren los títulos, pero aquellos se presentan como cómic europeo y este es novela en tapa blanda de 234 páginas.",
+      "texto": "Amapolas de abril, de Javier Gartzia Lezaun, comparte el aire de novela con marco temporal sugerido por abril. Años de amor y odio, de Edmundo Laborde, anuncia en cambio un arco de años marcado por amor y odio.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788467985542",
-        "isbn-9788467981971"
+        "isbn-9791388202711"
       ]
     }
   ],

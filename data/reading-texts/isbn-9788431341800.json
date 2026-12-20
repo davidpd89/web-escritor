@@ -1,56 +1,59 @@
 {
   "id": "isbn-9788431341800",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en profundizar en el contenido de la Biblia mediante comentarios e introducciones. Encaja con quienes desean complementar su lectura bíblica habitual, pero no con quienes buscan un libro de oraciones o una narración religiosa.",
+      "texto": "Introducciones y comentarios bíblicos en un solo tomo orientan esta obra hacia lectores adultos que ya consultan Biblia, misal o leccionario. Facultad de Teología condensa aquí material complementario pensado para evitar los cinco volúmenes originales.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura religiosa de consulta y estudio mediante explicaciones e introducciones a los libros bíblicos. Su organización permite acudir a los comentarios correspondientes al pasaje que se está leyendo, sin necesidad de seguir una lectura continua del volumen.",
-      "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta publicación reúne en un único volumen de 1404 páginas el material explicativo de una colección original de cinco tomos que sumaban unas 6.500 páginas. Recopila los comentarios y las introducciones dedicados a los distintos libros bíblicos para facilitar su consulta conjunta.",
+      "texto": "Ediciones Universidad de Navarra, S.a. publica el 2026-11-20 un volumen de 1404 páginas en castellano con encuadernación en tapa blanda, pese a que el título indica Edición Tapa dura. La obra sintetiza en un tomo un proyecto que en cinco tomos rondaba las 6.500 páginas.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El comentario libro por libro funciona como apoyo exegético para acompañar lecturas litúrgicas o bíblicas previas. Su enfoque prioriza la síntesis manejable frente a la extensión enciclopédica de la edición en cinco tomos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda registrada para este ISBN reúne 1404 páginas en un volumen destinado principalmente a la consulta. Por su extensión, resulta más apropiado para utilizar sobre una mesa junto al texto bíblico que para llevar durante desplazamientos cotidianos.",
+      "texto": "Tapa blanda es el único formato disponible en el catálogo para Comentario. Sagrada Biblia: Edición Tapa dura, con 1404 páginas. Conviene revisar la ficha de compra antes de decidir, ya que el título menciona tapa dura y la edición consta en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "isbn13",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el ámbito del estudio cristiano con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley. Mientras este último título se centra en las obras de Wesley, el volumen de Facultad de Teología proporciona explicaciones para comprender los distintos libros bíblicos.",
+      "texto": "Aprende a manejar la Biblia: Para disfrutar y asombrarse con la lectura de la Sagrada Escritura (Nueva Evangelización), de Óscar García Aguado, ofrece orientación introductoria de manejo, mientras que Comentario. Sagrada Biblia: Edición Tapa dura reúne comentarios de conjunto sobre cada libro bíblico. Perdida en la Traducción Parte I: 1, de Frank Lopez, se centra en decisiones concretas de traducción más que en un recorrido integral.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781955761604"
+        "isbn-9788497156899",
+        "isbn-9798237072327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb22996a5321a707",
-  "origen": "chatgpt-web"
+  "fuente_hash": "335c61dd40b5bbf3",
+  "origen": "gemini-web"
 }

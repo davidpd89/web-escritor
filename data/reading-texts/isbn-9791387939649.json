@@ -4,38 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que buscan poesía de Miguel Mas en un libro breve de 112 páginas. No encaja con quien prefiera una novela con trama seguida o un ensayo argumentado en capítulos.",
+      "texto": "Resulta apropiado para lectores de Poesía que busquen un volumen contenido de 112 páginas firmado por Miguel Mas; no encaja con quien espere una trama extensa o un manual práctico. El sello Editorial Renacimiento sitúa La costumbre de ser alguien: 166 en una línea editorial reconocible.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, publicado por Editorial Renacimiento. Sus 112 páginas hacen que el papel resulte ligero para llevarlo y releer poemas sueltos, sin alternativa en Kindle o audiolibro.",
-      "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Puede compararse con 100 poemas para matar el tiempo, de Manuel Vivanco, porque ambos títulos remiten a la lectura de poemas, aunque cambian autor y planteamiento anunciado. También se acerca a (B)andadas, de David Rejas Plazas, con la diferencia de que La costumbre de ser alguien: 166 (Renacimiento) lleva la firma de Miguel Mas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda es el único formato recogido para La costumbre de ser alguien: 166, adecuado para hojear sus 112 páginas en sesiones breves o llevarlo encima. Al no contar con Kindle ni audiolibro en esta ficha, no resuelve la lectura en el móvil ni la escucha.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19819ac659644ef9",
-  "origen": "meta-web"
+  "fuente_hash": "3b752e2d3b13fd1b",
+  "origen": "gemini-web"
 }

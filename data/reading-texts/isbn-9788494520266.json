@@ -1,42 +1,46 @@
 {
   "id": "isbn-9788494520266",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la fotografía y el territorio local y busca un libro breve para mirar. La Frontera: En los límites de San Sebastián de los Reyes, de Feliciano López Pastor, tiene 72 páginas; no encaja con quien espera una guía extensa o una novela.",
+      "texto": "Los límites de San Sebastián de los Reyes son el asunto explícito de Feliciano López Pastor en La Frontera. Ed. Xavier Mollà i Revert lo publica en solo 72 páginas en castellano, fechadas el 2018-04-13.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 72 páginas resultan ligeras para llevar a una exposición o para consulta visual rápida. Al estar solo en tapa blanda, no hay opción en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "72 páginas en tapa blanda componen la salida de Ed. Xavier Mollà i Revert fechada el 2018-04-13. El texto consta en castellano y sin alternativa digital citada.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 fotografías que remueven la conciencia, de Varios autores, La Frontera: En los límites de San Sebastián de los Reyes comparte el peso de la imagen pero acota el foco a un límite geográfico concreto. Comparado con 100 historias breves sobre diseño, de Cristóbal Páez, mantiene el interés por arte y diseño con menos páginas y sin recorrido histórico.",
+      "texto": "Al bell mig de l'avenc, de Xavier Mollà i Revert, comparte editorial en el nombre del autor citado. Unánime: Cocina y fotografía une cocina y fotografía, frente a los límites de San Sebastián de los Reyes de Feliciano López Pastor.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388023989",
-        "isbn-9788419555601"
+        "isbn-9788412678888",
+        "isbn-9788494520242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1ee4050b743a2e8",
+  "fuente_hash": "580ff5c3fe0cc46a",
   "origen": "meta-web"
 }

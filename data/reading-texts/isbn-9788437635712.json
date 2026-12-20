@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que prefieren relatos breves de Ana María Matute en solo 104 páginas, en la edición de Ediciones Cátedra. Permite leer por piezas, en clase o en ratos cortos, sin seguir una trama larga. No encaja con quien busca una novela extensa o un álbum ilustrado infantil.",
+      "texto": "Ana María Matute reúne en Los niños tontos una obra de relatos vinculada también, en su presentación editorial, a narrativa contemporánea y novela juvenil. Ediciones Cátedra la publicó el 2016-07-07 en castellano. Sus 104 páginas permiten leerla por piezas breves y volver a Matute sin afrontar una novela extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "categorias",
-        "editorial"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace muy portable un libro de 104 páginas para clase, mochila o lectura seguida en casa. Es la única opción recogida en castellano, sin alternativa en pantalla ni en audio. Su poco grosor facilita prestarlo, subrayarlo y llevarlo junto a otros materiales.",
+      "texto": "9788437635712 corresponde a la presentación en tapa blanda de Ediciones Cátedra de Los niños tontos, fechada el 2016-07-07. El ejemplar suma 104 páginas en castellano y es la única encuadernación recogida para Ana María Matute en esta edición. Kindle y tapa dura quedan fuera de las opciones asociadas a ese ISBN.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "isbn13",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Cuentos de Ana María Matute por autora y por el formato breve que anuncian ambos títulos. Se diferencia de El polizón del Ulises (LITERATURA JUVENIL - Clásicos Modernos), presentado como literatura juvenil y no como relatos.",
+      "texto": "Cuentos de Ana María Matute comparte autora y forma breve con Los niños tontos. Luciérnagas (Contemporánea), también de Ana María Matute, se presenta en cambio dentro de Contemporánea, sin el rótulo de cuentos en el título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -32,12 +39,12 @@
       ],
       "enlaces": [
         "isbn-9788423370047",
-        "isbn-9788467860870"
+        "isbn-9788423344048"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84c5feaec606bdb0",
+  "fuente_hash": "4510efd96cbebd44",
   "origen": "meta-web"
 }

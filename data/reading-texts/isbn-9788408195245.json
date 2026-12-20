@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de los casos cerrados de Agatha Christie y de los misterios de casa de campo. Navidades trágicas (Biblioteca Agatha Christie) es una novela breve de 208 páginas, así que no encaja con quien busque relatos sueltos o investigaciones de otro género.",
+      "texto": "Navidades trágicas (Biblioteca Agatha Christie) sitúa el misterio en un contexto navideño, con una referencia explícita a acontecimientos trágicos. Agatha Christie firma esta obra de ficción, incluida en Biblioteca Agatha Christie y vinculada editorialmente con el misterio y la narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda como libro de bolsillo, cómodo para leer de una sentada sus 208 páginas. Ese formato de Editorial Planeta en castellano resulta práctico para transporte y relectura ocasional.",
+      "texto": "Navidades trágicas (Biblioteca Agatha Christie) cuenta con una edición de bolsillo de Editorial Planeta, con 208 páginas en tapa blanda. La obra de Agatha Christie también figura en Kindle y audiolibro, además de la edición impresa en castellano fechada el 2018-10-04.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "formato_edicion",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Compartiendo autora, Asesinato en el campo de golf (Biblioteca Agatha Christie) plantea otro caso de Agatha Christie en formato libro de bolsillo. Navidades trágicas (Biblioteca Agatha Christie) comparte esa misma colección y género de misterio, pero sitúa la trama en fiestas.",
+      "texto": "Asesinato en el campo de golf (Biblioteca Agatha Christie) comparte con Navidades trágicas (Biblioteca Agatha Christie) la autoría de Agatha Christie y su pertenencia a la misma colección de misterio. La diferencia está en el escenario anunciado: el primero identifica un asesinato relacionado con un campo de golf, mientras que el segundo sitúa su referencia trágica en las Navidades.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467083507"
@@ -37,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50811419a383178c",
-  "origen": "meta-web"
+  "fuente_hash": "83055c120b72b75e",
+  "origen": "copilot-web"
 }

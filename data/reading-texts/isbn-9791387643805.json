@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía y ensayo que aceptan un libro de 132 páginas sin trama novelística anunciada. La leyenda del lugar inexistente, de José Luis Gracia Mosteo, no encaja con quien busque narrativa infantil o una historia con personajes.",
+      "texto": "La leyenda del lugar inexistente, de José Luis Gracia Mosteo, se sitúa entre el humor y el ensayo según su clasificación temática. Sus 132 páginas permiten abordar una obra breve dentro de ese ámbito literario. Por su orientación hacia el humor y la reflexión, se distancia de las lecturas que buscan exclusivamente información técnica o una exposición académica extensa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, en la edición de Eride Ediciones. Sus 132 páginas forman un volumen ligero para llevar y leer por partes, más de consulta pausada que de estantería de regalo en tapa dura.",
+      "texto": "Con 132 páginas, La leyenda del lugar inexistente se presenta en tapa blanda. Es una extensión que permite transportar el ejemplar físico sin el volumen de una obra de consulta extensa. La edición de Eride Ediciones está publicada en castellano y concentra el contenido en un único libro.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Allegro ma non troppo: Leyes fundamentales de la estupidez humana (Divulgación) permite comparar dos aproximaciones al humor y la reflexión. La leyenda del lugar inexistente, de José Luis Gracia Mosteo, combina las etiquetas de humor y ensayo, mientras que el libro de Carlo M. Cipolla anuncia expresamente un tratamiento de la estupidez humana. La diferencia principal está en el asunto que identifica cada título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408007067",
+        "isbn-9788408323761"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "238ab597cecd4584",
-  "origen": "meta-web"
+  "fuente_hash": "5e135ba5f743a276",
+  "origen": "copilot-web"
 }

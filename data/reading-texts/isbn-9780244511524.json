@@ -1,10 +1,10 @@
 {
   "id": "isbn-9780244511524",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para estudiantes y docentes que necesitan Teoría y práctica de la comunicación de Miguel D’Addario. Encaja con quien busca manuales y formación de 270 páginas; no encaja con quien quiere novela romántica o cómic.",
+      "texto": "Teoría y práctica de la comunicación está orientado al estudio de la comunicación desde sus fundamentos y su aplicación. Miguel D’Addario reúne ambos enfoques en una obra clasificada como manual de formación, con 270 páginas dedicadas a esta materia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,23 +14,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Teoría y práctica de la comunicación, de Miguel D’Addario, suma 270 páginas en tapa blanda de Lulu Press. En papel permite subrayado y esquemas a mano para manuales y formación. En Kindle, ese mismo contenido se lleva en el móvil y facilita la búsqueda de términos de comunicación.",
+      "texto": "Teoría y práctica de la comunicación figura en tapa blanda y Kindle. La edición impresa de Lulu Press tiene 270 páginas en castellano y se publicó en agosto de 2019. Kindle ofrece la alternativa electrónica para el texto de Miguel D’Addario.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "categorias",
-        "formatos_disponibles"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Bitácora, comparte autor Miguel D’Addario. Teoría y práctica de la comunicación se presenta como manual de comunicación y Bitácora como otro título del mismo autor, con coincidencia en firma y diferencia en enfoque didáctico.",
+      "texto": "Bitácora comparte con Teoría y práctica de la comunicación la autoría de Miguel D’Addario y una posible relación con el registro y la transmisión de información. La diferencia está en el planteamiento anunciado: Bitácora remite a un formato de anotaciones, mientras que Teoría y práctica de la comunicación identifica expresamente una materia de estudio y su aplicación práctica.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9780244159801"
@@ -39,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "844e06ec0f39a20e",
-  "origen": "meta-web"
+  "fuente_hash": "f01d6c5faae100c3",
+  "origen": "copilot-web"
 }

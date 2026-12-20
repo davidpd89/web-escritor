@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que corren o quieren correr y buscan desarrollo personal, como anuncia el subtítulo de Ingrid Pino. Sus 176 páginas permiten una lectura breve; quien busque entrenamiento técnico detallado o ficción deportiva encontrará aquí otro enfoque.",
+      "texto": "El libro de Ingrid Pino se dirige a lectores interesados en relacionar la práctica de correr con su crecimiento personal. Su orientación hacia la superación individual se distancia de las lecturas centradas exclusivamente en resultados deportivos o clasificaciones de competiciones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 176 páginas. Es un volumen manejable para llevar en una bolsa de deporte o consultar antes de salir, sin el peso de una edición en tapa dura.",
+      "texto": "La edición en tapa blanda reúne 176 páginas en un volumen de extensión moderada. Este formato permite transportarlo durante los desplazamientos y marcar los pasajes que se quieran recuperar en posteriores lecturas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Parkour. Cree en ti (Crecimiento personal) en relacionar la actividad física con el desarrollo individual. Ingrid Pino toma como punto de partida la práctica de correr, mientras que Álex Segura aborda el crecimiento personal desde otra disciplina deportiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417752248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7a9efd5da45b6989",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

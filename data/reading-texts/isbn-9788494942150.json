@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La noche que lo cambió todo se dirige a lectores interesados en la historia, el arte y el diseño. Sus 136 páginas encajan con quienes prefieren obras de extensión contenida frente a grandes volúmenes históricos o artísticos.",
+      "texto": "Una noche como punto de inflexión ordena La noche que lo cambió todo en 136 páginas. Quien busque un panorama de siglos encontrará en cambio un foco concentrado en esa noche, de Varios autores.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Codex reúne 136 páginas en castellano. Su extensión contenida permite distribuir la lectura en sesiones breves y facilita llevar el ejemplar durante los desplazamientos.",
+      "texto": "136 páginas en tapa blanda de Codex hacen de La noche que lo cambió todo un volumen cómodo para llevar y leer fuera de casa. No consta Kindle entre los formatos, por lo que no se puede leer en pantalla.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La noche que lo cambió todo comparte con 100 fotografías que remueven la conciencia la autoría colectiva y el interés histórico y artístico. El segundo título centra su propuesta en fotografías representativas de la historia contemporánea, mientras que el primero reúne intereses vinculados también al diseño.",
+      "texto": "Al lado de Las vidas de los objetos, de Varios autores, comparte autoría colectiva. La noche que lo cambió todo se centra en una noche decisiva; el otro se centra en las vidas de los objetos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9788481819380"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6509003952edc025",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

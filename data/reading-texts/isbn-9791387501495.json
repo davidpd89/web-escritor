@@ -4,27 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil y con adultos que leen en voz alta libros breves de 40 páginas. Quien busque una historia larga por capítulos o un cuaderno de juegos encontrará aquí una lectura corta de Patricia Casasola, no una actividad para rellenar.",
+      "texto": "Los recuerdos de Búho encaja con familias interesadas en compartir lecturas infantiles relacionadas con el bienestar personal. Sus 40 páginas permiten plantear sesiones de lectura acompañada, frente a quienes buscan historias juveniles de mayor extensión.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, un formato que aguanta mejor el uso repetido de un libro infantil de 40 páginas. Para regalar o guardar en la estantería de casa esa rigidez ayuda; para llevarlo a diario ocupa más que una edición blanda.",
+      "texto": "La edición en tapa dura protege las 40 páginas del libro durante su manipulación habitual. Su cubierta rígida favorece la conservación del ejemplar cuando se comparte entre adultos y niños o se utiliza en sucesivas lecturas familiares.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a084126e73a1434d",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

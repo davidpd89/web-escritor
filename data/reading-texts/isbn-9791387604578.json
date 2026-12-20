@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía interesados en el Cántico espiritual y otras canciones de San Juan de la Cruz en la edición vinculada a Amancio Prada. No encaja con quien busque poesía narrativa extensa, porque son 152 páginas en tapa blanda.",
+      "texto": "Amancio Prada presenta canciones vinculadas a San Juan de la Cruz en 152 páginas. Quien se interese por poesía y espiritualidad tiene un recorrido concreto; quien evite referencias religiosas preferirá otro poemario.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es la tapa blanda en castellano de Vaso Roto Ediciones, con 152 páginas, un grosor cómodo para leer el Cántico espiritual y otras canciones de San Juan de la Cruz a ratos y volver sobre un poema concreto. Al ser papel ligero, se lleva en el bolso y se puede subrayar o anotar al margen, algo útil en poesía. Para regalar, es un ejemplar sencillo de 152 páginas, sin el peso ni el volumen de una edición en tapa dura.",
+      "texto": "Amancio Prada reúne en tapa blanda las 152 páginas de Cántico espiritual y otras canciones de San Juan de la Cruz: 2 edición: 17 (Poesía). El papel facilita volver a una canción concreta, comparar textos y dejar marcas para una lectura espiritual pausada. Para regalar, su extensión media lo sitúa entre el poemario breve y el libro de consulta.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "titulo",
-        "idioma"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El profeta, de Kahlil Gibran, comparte el terreno espiritual, pero no parte de San Juan de la Cruz. Cántico espiritual y otras canciones de San Juan de la Cruz: 2 edición: 17 (Poesía) se apoya en esa figura y en la autoría de Amancio Prada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411191296"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8fb25eff0208e2de",
+  "fuente_hash": "8e30f3d5d72ce265",
   "origen": "meta-web"
 }

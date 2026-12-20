@@ -4,55 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los enigmas históricos, la escritura cifrada y los documentos antiguos. Quien busque una explicación definitiva del contenido del manuscrito encontrará un problema de interpretación que sigue abierto.",
+      "texto": "Códice medieval sin descifrar, ligado a Wilfrid Voynich desde 1912 y custodiado en Yale. Encaja con quienes siguen enigmas históricos, paleografía, botánica especulativa o diagramas astronómicos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Libros del Zorro Rojo publica Manuscrito Voynich, de Toni Martínez, en castellano y con encuadernación en tapa dura. El volumen tiene 240 páginas y corresponde a noviembre de 2026.",
+      "texto": "Edición en castellano de Manuscrito Voynich con firma de Toni Martínez, publicada por Libros del Zorro Rojo el 2026-11-04. Suma 240 páginas en tapa dura con el ISBN 9791399153361 y se cataloga como Tapa dura · Libros del Zorro Rojo. Agrupa el estudio del códice del siglo XV asociado a Wilfrid Voynich dentro de historia y arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "idioma",
-        "formato_edicion",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "fecha_publicacion"
+        "idioma",
+        "isbn13",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda los problemas de interpretación de un manuscrito medieval mediante cuestiones relacionadas con la botánica, la criptografía y la astronomía. Examina un documento cuyas representaciones vegetales y posibles referencias alquímicas dificultan establecer su finalidad. También recoge su redescubrimiento en 1912.",
+      "texto": "El texto examina un manuscrito en escritura indescifrada que mezcla plantas desconocidas, diagramas astronómicos, baños colectivos y posibles recetarios. Su enfoque repasa los intentos fallidos de descifrado de lingüistas, criptógrafos, botánicos e historiadores.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para un volumen de 240 páginas destinado a la lectura y la consulta. Es un formato pensado para conservar el ejemplar físico, con la posibilidad de volver sobre distintos pasajes durante sucesivas lecturas.",
+      "texto": "Tapa dura figura como único formato disponible en el catálogo para Manuscrito Voynich, sin alternativa digital ni edición de bolsillo registrada. Sus 240 páginas en el sello de Libros del Zorro Rojo convienen a quien busca el volumen impreso completo tal como se cataloga en esta ficha. Si se prioriza lectura en pantalla o edición de menor coste, este listado no ofrece otra opción.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958 comparte con Manuscrito Voynich el interés por recuperar el patrimonio escrito del pasado. El primero se ocupa de composiciones musicales de una época delimitada, mientras que el segundo aborda un documento medieval cuyo contenido permanece sin descifrar.",
+      "texto": "Frente a Breve Historia del Siglo de Oro Vol. II: Historia, sociedad, cultura y arte, este libro se enfoca en un objeto documental concreto y no en el panorama cultural del siglo XVII español. Con El siglo de las rupturas: De las vanguardias a la globalización (Música, pensamiento y sociedad) amplía el foco hacia procesos artísticos y sociales de largo alcance.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399183030"
+        "isbn-9788413055381",
+        "isbn-9791399062267"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8b4cc5e20fd1306a",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

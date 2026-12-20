@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021219138",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novena De La Gloriosa Santa Escolastica Virgen De La Orden Del Glorioso Padre Y Patriarca San Benito de Anónimo encaja con quien busca religión y espiritualidad en 24 páginas. No encaja con quien quiere narrativa contemporánea o historia extensa.",
+      "texto": "Quienes siguen prácticas devocionales vinculadas a la orden benedictina tienen en Novena De La Gloriosa Santa Escolastica Virgen De La Orden Del Glorioso Padre Y Patriarca San Benito un texto breve de Anónimo. Con 24 páginas, se ajusta a un uso litúrgico o de oración acotado.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,29 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda de 24 páginas, casi un folleto que se guarda en libro de oraciones. No hay versión en tapa dura ni Kindle listada para esta edición de Legare Street Press.",
+      "texto": "Esta impresión de Legare Street Press reúne sus 24 páginas en tapa blanda, fechada el 2023-07-18. No ofrece alternativas digitales ni encuadernación rígida, por lo que la elección se reduce a ese cuaderno en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El libro de Enoc, Novena De La Gloriosa Santa Escolastica Virgen De La Orden Del Glorioso Padre Y Patriarca San Benito comparte autor Anónimo y ámbito de religión y espiritualidad. El primero es texto apócrifo, el segundo novena breve en tapa blanda de Legare Street Press.",
+      "texto": "Con Novena A Los Santisimos Corazones De Jesus Y De Maria, de Anónimo comparte la estructura de novena y la autoría de Anónimo, centrándose aquí en Santa Escolastica. Frente a Mercedes De La Virgen Maria: Sea Meditaciones Sobre Las Mercedes Y Gracias Q. La Virgen Ha Recibido De Dios Y Nosotros Hemos Recibido De Esta Señora ... Á La Letania Y A Los Misterios Del Rosario..., de Anónimo acota el recorrido a una figura benedictina en 24 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "editorial"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9786078688999"
+        "isbn-9781021232397",
+        "isbn-9781021299475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5780d5fd7b30f1df",
-  "origen": "meta-web"
+  "fuente_hash": "cb9f21d8331ca5e4",
+  "origen": "gemini-web"
 }

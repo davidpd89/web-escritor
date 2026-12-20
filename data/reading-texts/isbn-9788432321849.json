@@ -1,31 +1,29 @@
 {
   "id": "isbn-9788432321849",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 96 páginas funcionan como cuaderno ilustrado que se hojea, se presta y se regala. Al ser el único formato listado, no hay opción en tapa dura, Kindle o audiolibro para este título.",
+      "modulo": "para_quien",
+      "texto": "Powerpaola dibuja el amor en El amor dibujado por Powerpaola: 1 (UN ELEFANTE EN LA SALA), un cómic de 96 páginas. Quien prefiera solo texto o busque un álbum infantil no encontrará ese formato aquí.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "autores",
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Beethoven: el manga: 0 (La otra h), de Jun Matsuura, que noveliza en manga la vida de un compositor, El amor dibujado por Powerpaola: 1 parte de experiencia propia dibujada. Con Cartier-Bresson. Alemania 1945 (DIABOLO), de Jean-David Morvan, comparte el enfoque biográfico en viñetas, pero este es un relato íntimo actual y no una crónica de posguerra.",
+      "modulo": "que_formato_elegir",
+      "texto": "96 páginas ilustradas en tapa blanda se hojean con comodidad y ocupan poco en una estantería. Siglo XXI de España Editores ofrece únicamente ese formato.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788416763443",
-        "isbn-9788494859700"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b5e38b2940c2dac",
+  "fuente_hash": "47af4efef8718cc0",
   "origen": "meta-web"
 }

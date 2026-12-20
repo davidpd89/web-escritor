@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387510350",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y lectores interesados en un modelo centrado en trauma, maltrato y violencia sexual, expuesto por Estefanía Igartua. No encaja con quien busque autoayuda general o una lectura ligera, porque el tema exige una lectura atenta y puede resultar duro.",
+      "texto": "Trauma, maltrato y violencia sexual articulan Modelo integrador restaurativo. Centrado en trauma, maltrato y violencia sexual, de Estefanía Igartua. Interesa a perfiles de psicología e intervención; no a quien busca divulgación ligera o ficción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 454 páginas sirven para estudiar el modelo con notas y marcas, en casa o en el lugar de trabajo. En Kindle permite consultar el texto en el móvil y buscar términos concretos durante la lectura o la preparación de sesiones.",
+      "texto": "Modelo integrador restaurativo. Centrado en trauma, maltrato y violencia sexual, de Estefanía Igartua, suma 454 páginas. Tapa blanda conviene para anotar, señalar apartados y volver a ellos durante el trabajo en mesa. Kindle ayuda a consultarlo en desplazamientos o entre sesiones sin cargar un volumen extenso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología), de Raúl Lizana Zamudio, comparte el foco en violencia. Modelo integrador restaurativo. Centrado en trauma, maltrato y violencia sexual pone el acento en un modelo integrador.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425455070"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4cc8f1ffa5e86cc7",
+  "fuente_hash": "c87752f654985412",
   "origen": "meta-web"
 }

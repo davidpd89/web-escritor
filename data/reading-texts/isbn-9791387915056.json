@@ -1,20 +1,19 @@
 {
   "id": "isbn-9791387915056",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a viajeros adultos que quieren recorrer Lisboa y organizar excursiones por sus alrededores. También resulta pertinente para quienes buscan información sobre patrimonio, barrios, gastronomía y servicios turísticos en una misma guía.",
+      "texto": "Lisboa (GUIARAMA COMPACT) sirve para organizar una visita a la capital de Portugal y explorar localidades próximas como Sintra, Cascais, Estoril, Sesimbra y Setúbal. Àlex Tarradellas Gordo y Rita Susana de Oliveira Custódio combinan recorridos por barrios, monumentos, propuestas de excursión y direcciones de alojamiento y restauración.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La obra combina información sobre Lisboa con propuestas para visitar Sintra, Cascais, Estoril, Sesimbra y Setúbal. Incluye referencias a monumentos, jardines, museos, restaurantes y alojamientos, además de información práctica, un plano desplegable y un plano del metro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cinco secciones organizan Lisboa (GUIARAMA COMPACT): introducción histórica y cultural, diez lugares destacados, visitas urbanas y excursiones, direcciones útiles e información práctica. Entre sus destinos figuran la Torre de Belém, el Monasterio de los Jerónimos y la Quinta da Regaleira. Incluye un plano desplegable de Lisboa, índice de calles y plano de metro.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
@@ -22,21 +21,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 168 páginas y reúne la información turística junto con los planos desplegables incluidos en esta edición física. Kindle permite consultar el contenido desde un móvil o una tableta, sin cargar con el libro durante las visitas.",
+      "texto": "Lisboa (GUIARAMA COMPACT) se ofrece en tapa blanda y Kindle. La edición impresa de Anaya Touring tiene 168 páginas e incluye un plano desplegable de Lisboa, un índice de calles y un plano de metro. El formato Kindle constituye la alternativa digital, mientras que la edición física incorpora expresamente ese material desplegable.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
+        "titulo",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Oporto (GUIARAMA COMPACT), de Àlex Tarradellas Gordo y Rita Susana de Oliveira Custódio, comparte la estructura de guía urbana y el interés por el patrimonio portugués. La diferencia principal es el territorio que cubre: Oporto y sus alrededores frente a Lisboa y las excursiones desde la capital.",
+      "texto": "Oporto (GUIARAMA COMPACT) comparte con Lisboa (GUIARAMA COMPACT) autores, colección y enfoque de guía práctica para visitar una ciudad portuguesa. La primera se centra en Oporto y su casco antiguo, reconocido como Patrimonio de la Humanidad en 1996; la segunda recorre Lisboa y amplía las visitas a Sintra, Cascais, Estoril, Sesimbra y Setúbal.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387915162"
@@ -45,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e74644416031b9d9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9b5f0e242748db21",
+  "origen": "copilot-web"
 }

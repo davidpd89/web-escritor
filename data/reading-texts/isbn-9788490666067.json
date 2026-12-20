@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788490666067",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el arte y en la perspectiva como forma simbólica, según el título de Erwin Panofsky. Quien busque una guía práctica de dibujo encontrará un planteamiento más teórico.",
+      "texto": "La perspectiva entendida como forma simbólica es el asunto central del libro de Erwin Panofsky. Su enfoque se sitúa en el estudio del arte y su representación, por lo que responde al interés por comprender la perspectiva como concepto artístico y no únicamente como procedimiento de dibujo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,30 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 176 páginas sobre la perspectiva como forma simbólica. Ese formato ligero facilita llevarlo a clase, subrayar a Erwin Panofsky y consultarlo junto a otros libros de arte. Quien lo quiera como ejemplar de conservación debe contar con una cubierta flexible.",
+      "texto": "La perspectiva como forma simbólica (Contemporánea) cuenta con una edición de 176 páginas en tapa blanda. Editorial Planeta la publicó en castellano el 15 de noviembre de 2018, dentro de la presentación identificada como Contemporánea.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 historias breves sobre diseño, de Cristóbal Páez, también se acerca al diseño, pero anuncia historias breves frente al ensayo sobre la perspectiva. 100 fotografías que remueven la conciencia cambia el centro hacia la fotografía.",
+      "texto": "Cómo cambiar tu vida con Sorolla (Ensayo), de César Suárez, comparte con La perspectiva como forma simbólica (Contemporánea) el interés por el arte, aunque centra su propuesta en Sorolla y no en la perspectiva como concepto. ARTURO BALTAR: El caminante que deshoja paisajes, de Marifé Santiago Bolaños, también parte de una referencia artística concreta, frente al asunto teórico que identifica el título de Erwin Panofsky.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989",
-        "isbn-9788419555601"
+        "isbn-9788494706295",
+        "isbn-9788426418005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14ec49224913e0e3",
-  "origen": "meta-web"
+  "fuente_hash": "eb2cd648149de395",
+  "origen": "copilot-web"
 }

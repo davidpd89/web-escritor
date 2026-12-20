@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Carl Schmitt interesados en una conversación y en cuestiones de derecho y poder. No encaja con quien busque ficción, porque el volumen tiene 272 páginas de no ficción.",
+      "texto": "El formato de conversación distingue \"Mientras el Imperio siga ahí\" (Una conversación): 46 de los tratados teóricos de Carl Schmitt. El título introduce el Imperio como asunto y sitúa la obra en el ámbito del poder, la política y el derecho, por lo que interesa a quienes buscan acercarse a estas cuestiones mediante una conversación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, en la edición de El Paseo Editorial de 272 páginas. Es un formato ligero para leer una conversación, marcar pasajes y desplazarlo entre casa y biblioteca. Quien lo consulte mucho deberá cuidar el lomo, porque no consta una edición en tapa dura.",
+      "texto": "Las 272 páginas de \"Mientras el Imperio siga ahí\" (Una conversación): 46 se presentan en tapa blanda. El Paseo Editorial publicó esta edición en castellano el 2025-09-08, con el ISBN 9788419188359. El título incorpora la identificación 46 y señala expresamente su carácter de conversación.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "titulo"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Teoría de la Constitución (El libro de bolsillo - Ciencias sociales), también de Carl Schmitt, por autoría. Frente a Legalidad y legitimidad (Sin coleccion), esta edición se presenta como una conversación, según indica su título.",
+      "texto": "El valor Del Estado Y El Significado Del Individuo comparte con \"Mientras el Imperio siga ahí\" (Una conversación): 46 el interés por las relaciones entre poder político y conceptos jurídicos. El primero delimita su asunto mediante el Estado y el individuo; el segundo introduce el Imperio y adopta expresamente una presentación conversacional. Ambas obras están atribuidas a Carl Schmitt.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411486019",
-        "isbn-9788498361216"
+        "isbn-9789564075709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "adec5fc92879fe82",
-  "origen": "meta-web"
+  "fuente_hash": "5b57a5c96bf27500",
+  "origen": "copilot-web"
 }

@@ -1,45 +1,48 @@
 {
   "id": "isbn-9788419797506",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca un texto breve de religión y espiritualidad firmado por Varios autores. Al paso de leon xiv, con 160 páginas en tapa blanda, se lee en una tarde; no encaja con quien quiere una novela o un ensayo largo de un solo autor.",
+      "texto": "Seguir el paso de leon xiv es el centro que anuncia el título de Varios autores. Edice Ed. lo incluye en Religión y espiritualidad. Su publicación editorial es 2026-10-01.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción listada es tapa blanda. Con 160 páginas, Al paso de leon xiv resulta manejable para llevar en bolso y anotar a mano, sin versión en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "160 páginas en tapa blanda tiene Al paso de leon xiv, de Varios autores, en Edice Ed. Su publicación editorial es 2026-10-01, con idioma es e ISBN 9788419797506. Figura en Religión y espiritualidad. No constan tapa dura, Kindle ni audiolibro entre sus formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Corintios XIII - num.199 (julio-septiembre 2026), de Varios autores, que también firma Varios autores y nace de unas Jornadas de Teología, Al paso de leon xiv comparte autoría colectiva y tema de religión y espiritualidad. El primero se presenta como revista monográfica, el segundo como libro de 160 páginas editado por Edice Ed.",
+      "texto": "El camino de la corresponsabilidad pone el acento en la corresponsabilidad, frente a leon xiv en este título. Evangelio según san Mateo (Comprender la palabra) se refiere a san Mateo, no al paso de leon xiv.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788484407874"
+        "isbn-9788419797513",
+        "isbn-9788422024361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f5893f04b0c0f41",
+  "fuente_hash": "9728289d92af9250",
   "origen": "meta-web"
 }

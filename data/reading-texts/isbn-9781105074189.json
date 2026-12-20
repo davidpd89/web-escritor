@@ -1,41 +1,47 @@
 {
   "id": "isbn-9781105074189",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Caminos de Ifá. Obara y Omolúos de Ernesto Valdés Jane en religión y espiritualidad de Ifá. Con 228 páginas, encaja menos con quien busca una guía muy breve de ceremonias.",
+      "texto": "Obara ocupa el centro del título Caminos de Ifá. Obara y Omolúos, de Ernesto Valdés Jane. Quien compara Irete, Iroso, Iwori, Odi y Ofun con este volumen encuentra aquí la entrega nombrada por Obara. Con 228 páginas, es además una opción breve dentro de esa lista de títulos afines.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "afines_catalogo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, sus 228 páginas de Lulu.com se prestan a estudio pausado y consulta de caminos. Al estar únicamente ese formato en formatos disponibles, la lectura es en papel.",
+      "texto": "228 páginas en tapa blanda componen la edición de Lulu.com fechada el 2012-01-18. Su ISBN es 9781105074189 y el idioma registrado es el castellano. Caminos de Ifá. Obara y Omolúos no aparece en otro formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Caminos de Ifá. Eyiogbe y Omolúos de Ernesto Valdés Jane y coincide en religión y espiritualidad. Frente a ese, Caminos de Ifá. Obara y Omolúos aborda el signo Obara.",
+      "texto": "Caminos de Ifá. Ofun y Omolúos y Caminos de Ifá. Obara y Omolúos comparten autor, Ernesto Valdés Jane, y la misma construcción en tres partes. La elección entre ambos pasa por el término central: Ofun en uno y Obara en este, de 228 páginas. También puede compararse con Caminos de Ifá. Odi y Omolúos, que cambia ese mismo elemento por Odi.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9781105074110"
+        "isbn-9781105074141",
+        "isbn-9781105074288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50047f1993a62a4a",
+  "fuente_hash": "3d6ca70fcf428576",
   "origen": "meta-web"
 }

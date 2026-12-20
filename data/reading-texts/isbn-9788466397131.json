@@ -4,45 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa literaria interesados en los secretos familiares y las incertidumbres del matrimonio. Su atención a las consecuencias de conocer el pasado responde menos a quien busca una intriga centrada exclusivamente en resolver un crimen.",
+      "texto": "Juan Ranz, traductor e intérprete recién casado, narra desde el secreto y la sospecha en su matrimonio. Javier Marías cruza asesinato, instigación y persuasión en Corazón tan blanco.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La narración en primera persona convierte la sospecha y el conocimiento involuntario en motores del conflicto. La profesión de intérprete del protagonista refuerza la importancia de las palabras, mientras su inquietud matrimonial conecta con episodios de la historia familiar.",
+      "texto": "La Habana acoge el viaje de novios de Juan Ranz, traductor e intérprete recién casado. Una desconocida lo confunde en un balcón y él escucha una conversación de hotel que altera su matrimonio. El pasado de su padre, casado tres veces, alimenta ese malestar posterior.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta presentación especial en castellano incorpora cantos pintados y encuadernación en tapa dura. El acabado ornamental de los bordes de las páginas constituye su principal particularidad visual dentro de las ediciones de Penguin Bolsillo.",
+      "texto": "Cantos pintados distinguen esta edición especial de Penguin Bolsillo. Se presenta en tapa dura y el título añade Campaña | Edición con cantos tintados.",
       "evidencias": [
         "titulo",
-        "idioma",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Penguin Bolsillo registra tapa dura para la edición especial con cantos pintados. También consta en tapa blanda, Kindle y Audiolibro.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aquí me paro (Hispánica) y Miramientos (Hispánica) permiten ampliar la lectura de la obra de Javier Marías desde la misma autoría. El rasgo particular de este volumen es su construcción novelesca alrededor de la intimidad matrimonial, la sospecha y las revelaciones sobre el pasado familiar.",
+      "texto": "Aquí me paro (Hispánica) comparte autor, Javier Marías, y colección Hispánica en el título. Mano de sombra (Hispánica) también lleva Hispánica, frente a esta edición especial con cantos pintados de Penguin Bolsillo.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9791387975449",
-        "isbn-9788420476186"
+        "isbn-9788410496361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f8cfc43b52f2fcb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bb5b15091c1ebed5",
+  "origen": "meta-web"
 }

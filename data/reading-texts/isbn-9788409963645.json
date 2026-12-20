@@ -1,45 +1,52 @@
 {
   "id": "isbn-9788409963645",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuada para lectores atraídos por la espiritualidad cristiana, los diálogos formativos y los relatos breves de corte contemplativo; encaja menos con quien busca tramas de acción o divulgación técnica. Escrita por José Gardener, reúne 94 páginas en castellano. Su extensión contenida favorece una lectura reflexiva en pocas sesiones.",
+      "texto": "Un monje anciano dialoga con su discípulo a la luz de los Padres del desierto en La escalera del Reino: Diálogos de un monje anciano con su discípulo, a la luz de los Padres del desierto. José Gardener plantea esa conversación como eje del libro.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Padres del desierto es la referencia que enmarca el diálogo entre un monje anciano y su discípulo en el título de José Gardener. La forma elegida es conversada, con dos voces, frente a un exposición seguida. Norma no interviene aquí: edita Jose Alfonso Garre Contreras y el libro suma 94 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de La escalera del Reino: Diálogos de un monje anciano con su discípulo, a la luz de los Padres del desierto aporta la presencia física de sus 94 páginas editadas por Jose Alfonso Garre Contreras. La edición Kindle resulta práctica para llevar los diálogos en el móvil o lector electrónico y consultarlos en cualquier momento.",
+      "texto": "94 páginas en tapa blanda o lectura en Kindle son las dos opciones de La escalera del Reino: Diálogos de un monje anciano con su discípulo, a la luz de los Padres del desierto. Jose Alfonso Garre Contreras lo edita en castellano con fecha 4 de diciembre de 2026. Su ISBN impreso consta como 9788409963645.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "sinopsis_editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Me duele España: (y no quedan aspirinas), de José Gardener, y afinidad temática religiosa con 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah. Se diferencia de ambos por su forma de diálogo entre un monje anciano y su discípulo, más cercana a la tradición contemplativa que al comentario de actualidad.",
+      "texto": "La novela de Dios: Cómo los relatos de los hombres se convirtieron en palabra divina también trata relatos y palabra divina, desde Lupercio García de Morlanes. La escalera del Reino: Diálogos de un monje anciano con su discípulo, a la luz de los Padres del desierto se organiza como diálogo con un discípulo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409959181",
-        "isbn-9788413686349"
+        "isbn-9788409965373"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf8c01d6282d7f7a",
-  "origen": "gemini-web"
+  "fuente_hash": "9d9e2fcf25ec53db",
+  "origen": "meta-web"
 }

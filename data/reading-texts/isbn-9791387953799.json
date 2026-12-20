@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Valiant Orígenes: Shadowman se dirige a lectores adultos que buscan cómics relacionados con el terror y la fantasía. Sus 424 páginas lo sitúan entre las lecturas de cierta extensión dentro del formato gráfico. No encaja con quien prefiera una novela de terror narrada únicamente en prosa o busque una lectura breve.",
+      "texto": "Shadowman protagoniza Valiant Orígenes: Shadowman, un cómic de 424 páginas firmado por Varios autores. El rótulo Orígenes sitúa el interés en el arranque de ese personaje dentro de Valiant.",
       "evidencias": [
         "titulo",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Valiant Orígenes: Shadowman se edita en tapa blanda y contiene 424 páginas en castellano. La encuadernación flexible permite manejar un volumen extenso sin la rigidez de unas cubiertas duras. Para conservarlo, conviene tener en cuenta tanto su grosor como la mayor exposición de las cubiertas al desgaste.",
+      "texto": "Moztros Producciones SL edita en castellano estas 424 páginas en tapa blanda, con fecha 2026-10-08. Valiant Orígenes: Shadowman, de Varios autores, no registra Kindle ni audiolibro entre sus formatos. Las 424 páginas reúnen en un solo volumen el origen de Shadowman.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edicion",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Valiant Orígenes: Shadowman comparte el terreno del cómic de terror con Creepy nº 09/29: 9 (Terror) y Creepy nº 11/29. Los títulos de Creepy pertenecen a una colección numerada, y Creepy nº 11/29 se presenta como otra recopilación de terror. Valiant Orígenes: Shadowman incorpora además la fantasía a su clasificación temática y reúne 424 páginas.",
+      "texto": "Eerie 09/27 (Terror) y Creepy nº 09/29: 9 (Terror) se presentan como entregas numeradas de terror, frente al volumen centrado en Shadowman. Cthulhu 34 también lleva numeración propia y otro nombre al frente.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411406116",
-        "isbn-9788411406130"
+        "isbn-9791387995454",
+        "isbn-9788411406406",
+        "isbn-9788411406116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f6ac53cd628480ee",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

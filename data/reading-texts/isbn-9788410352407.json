@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores de cómic de Alejandro Jodorowsky que prefieran una edición integral de 240 páginas. Quien busque prosa o una entrega suelta breve encontrará un tomo más completo y extenso.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Los hijos del Topo (edición integral), de Alejandro Jodorowsky, consta en tapa dura y Kindle. La tapa dura de Reservoir Books protege sus 240 páginas de cómic y facilita ver cada página completa en papel. El Kindle ahorra espacio, aunque el tamaño de pantalla condiciona cómo se leen las viñetas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La casta de los Metabarones comparte autor, Alejandro Jodorowsky, y formato de cómic. Los hijos del Topo (edición integral) se presenta como edición integral, frente a un título centrado en una casta.",
+      "texto": "Alejandro Jodorowsky firma Los hijos del Topo (edición integral), clasificado en cómic y novela gráfica y fantasía. La edición integral suma 240 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Reservoir Books ofrece Los hijos del Topo (edición integral) en tapa dura y en Kindle. La tapa dura consta de 240 páginas y tiene fecha del 26 de febrero de 2026. El ISBN 9788410352407 identifica la edición en castellano de Alejandro Jodorowsky.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Incal (Integral) comparte a Alejandro Jodorowsky y suma a MOEBIUS, también en edición integral. La casta de los Metabarones mantiene a Alejandro Jodorowsky con Juan Giménez y cambia la familia del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788416709298",
         "isbn-9788418052187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64ed0ad1af57272d",
+  "fuente_hash": "f1a4f027e27ba791",
   "origen": "meta-web"
 }

@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuadra con quien busca en castellano narrativa contemporánea de Camilo José Cela en edición de bolsillo. Madera de boj: 1 (Contemporánea) tiene 288 páginas y tapa blanda de Austral Editorial; no es un manual ni un libro de viajes al uso.",
+      "texto": "Madera de boj: 1 (Contemporánea) lleva el número 1 en el título y la firma de Camilo José Cela. Austral Editorial publicó esta obra en castellano el 2001-06-23, con 288 páginas en su presentación impresa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
         "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas de Austral Editorial se llevan con comodidad y permiten subrayar y volver atrás sin depender de batería. Pensado para quien prefiere papel y lectura continuada.",
+      "texto": "Austral Editorial lo presenta en tapa blanda con 288 páginas y el ISBN 9788423917129. Esa referencia identifica la edición de 2001-06-23 de Madera de boj: 1 (Contemporánea), sin versión en Kindle ni en audiolibro.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con La colmena (Contemporánea | Narrativa), de Camilo José Cela, Madera de boj: 1 (Contemporánea) reduce el coro de personajes y se centra en un litoral. Frente a La familia de Pascual Duarte, de Camilo José Cela, mantiene la autoría de Camilo José Cela pero con 288 páginas y otro registro narrativo.",
+      "texto": "La colmena (Contemporánea | Narrativa) comparte autor, Camilo José Cela, y la marca Contemporánea en el título. Mazurca Para Dos Muertos: Prólogo de Agustín Fernández Mallo: 37 se distingue porque su título anuncia un prólogo de Agustín Fernández Mallo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466349338",
-        "isbn-9788423307326"
+        "isbn-9788415374831",
+        "isbn-9788466349338"
       ]
     }
   ],

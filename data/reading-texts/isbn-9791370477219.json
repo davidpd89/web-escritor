@@ -1,42 +1,50 @@
 {
   "id": "isbn-9791370477219",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores de Derecho que necesiten estudiar o consultar los procedimientos tributarios y la seguridad jurídica. Resulta poco adecuado para quienes buscan una lectura divulgativa o de entretenimiento.",
+      "texto": "Procedimientos tributarios y seguridad jurídica centran las 798 páginas de Antonio Cubero Truyo, Florián García Berro y Alejandro Torrescusa Cordero. Es lectura para quien trabaja o estudia derecho tributario.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Delimitación de los procedimientos tributarios es el problema que plantea el título, con mejoras técnicas para una mayor seguridad jurídica. Editorial Dykinson lo clasifica en derecho.",
+      "evidencias": [
+        "titulo",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Hacia una más correcta delimitación de los procedimientos tributarios: mejoras técnicas para una mayor seguridad jurídica alcanza las 798 páginas en Editorial Dykinson. Por su volumen, funciona mejor como obra de consulta fija que para desplazamientos ligeros.",
+      "texto": "798 páginas reúne el volumen en tapa blanda de Editorial Dykinson sobre procedimientos tributarios. No constan Kindle ni audiolibro, así que la consulta de Antonio Cubero Truyo, Florián García Berro y Alejandro Torrescusa Cordero queda en ese tomo impreso.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte sello jurídico con Acceso a la justicia e integración digital de las personas mayores (Estudios), de Ana Isabel Blanco García. Se separan por objeto: aquí el eje son los procedimientos tributarios de Antonio Cubero Truyo, Florián García Berro y Alejandro Torrescusa Cordero.",
+      "texto": "De pacientes a ciudadanos. Cuestiones actuales sobre el derecho a la salud, de Antonio Fayos Gardó, también aborda una rama concreta del derecho. Hacia una más correcta delimitación de los procedimientos tributarios se queda en cambio en lo tributario y en la seguridad jurídica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370610128"
+        "isbn-9791370477240"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da86be5ed496aa55",
-  "origen": "gemini-web"
+  "fuente_hash": "e41d8a17c281ea02",
+  "origen": "meta-web"
 }

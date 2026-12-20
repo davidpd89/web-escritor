@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ciencia ficción en formato breve y prefiere una historia concentrada en pocas páginas. No encaja con quien busca una novela extensa de ciencia ficción, porque Andrillo: 33 (Disovery), de Francisco Guerrero, tiene 145 páginas.",
+      "texto": "Andrillo: 33 (Disovery), de Francisco Guerrero, pertenece al ámbito de la ciencia ficción y tiene 145 páginas. Su extensión encaja con lectores adultos que prefieren obras breves dentro de la ficción especulativa. Quien busque una novela extensa encontrará aquí un volumen considerablemente más corto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 145 páginas y fácil de llevar en una bolsa. Su extensión permite leerlo en una o dos sesiones sin interrumpir la historia.",
+      "texto": "Las 145 páginas de Andrillo: 33 (Disovery) se publican en tapa blanda, un formato físico manejable para transportar y leer fuera de casa. El Transbordador edita esta obra de Francisco Guerrero en castellano. Por su extensión, ocupa menos espacio que los volúmenes de ciencia ficción de varios centenares de páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Clima futuro: Antología de ficción climática (Pluma futura) comparte con Andrillo: 33 (Disovery) el terreno de la ciencia ficción y la participación de Francisco Guerrero. La primera reúne a varios autores y se presenta como una antología centrada en el clima, mientras que Andrillo: 33 (Disovery) figura como una obra de autoría individual y 145 páginas. La comparación permite distinguir una colección temática colectiva de un volumen firmado por un solo autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412382877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e84315833789e05e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

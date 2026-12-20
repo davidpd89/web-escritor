@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9788408314660",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Sophia y su unicornio protagonizan un cuento infantil de fantasía y aventuras de 32 páginas. Quien busque una novela larga o una historia sin unicornios quedará fuera de esta propuesta.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "32 páginas en tapa dura aguantan mejor el manejo repetido de un cuento infantil. En Kindle, el mismo título se lee en pantalla y se transporta sin volumen.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Academia Unicornio. Bajo la luna de las hadas: Cuento comparte serie y condición de cuento con Academia Unicornio. Sophia encuentra su unicornio: Cuento. Cambia el foco del título: hadas y luna frente al encuentro de Sophia con su unicornio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408323822"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "df835ccc0692f143",
+  "origen": "meta-web"
+}

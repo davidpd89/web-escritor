@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere en castellano un misterio clásico de Agatha Christie con investigación en 256 páginas. No encaja con quien busca terror gráfico o romance actual, porque Asesinato en el campo de golf (Biblioteca Agatha Christie) se mueve en el misterio y la narrativa de caso.",
+      "texto": "Este misterio de Agatha Christie en 256 páginas conecta con quienes leen la Biblioteca Agatha Christie en español. Sirve a quien prefiere una novela breve de intriga sin el peso de ediciones especiales.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La tapa blanda de Booket sirve para colección y relectura; en Kindle se lleva entero en el móvil y permite buscar pistas.",
+      "texto": "Booket ofrece Asesinato en el campo de golf (Biblioteca Agatha Christie) en tapa blanda y en Kindle, con el impreso en formato de bolsillo de 256 páginas. La edición de bolsillo («Libro de bolsillo · Booket») fija la fecha de publicación en 2026-09-23 y comparte el recuento de 256 páginas con la ficha impresa. Si quieres cotejar el volumen físico antes de comprar, el ISBN 9788467083507 y el sello de Booket delimitan esa tirada frente a la lectura en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "edicion",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El asesinato de Roger Ackroyd (Edición especial con cantos tintados), de Agatha Christie, comparte autora y tipo de enigma, pero este título es de la serie Biblioteca Agatha Christie en bolsillo. Respecto a El enigmático míster Quin, de Agatha Christie, ambos son de la misma autora en misterio, aunque aquel reúne doce relatos con un personaje singular.",
+      "texto": "Dialoga con El misterio de las siete esferas (Biblioteca Agatha Christie) por pertenecer al mismo sello de Agatha Christie y a la misma línea de catálogo. A diferencia de Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie), articulado en doce relatos, aquí se lee en 256 páginas bajo Booket.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788467083934",
-        "isbn-9788408331520"
+        "isbn-9788467085082",
+        "isbn-9788408325680"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9860651b842ed357",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

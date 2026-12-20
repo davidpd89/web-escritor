@@ -4,46 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a adultos con interés en la prevención del acoso escolar y el ciberacoso mediante herramientas digitales como el metaverso, la gamificación y la inteligencia artificial. No responde a la búsqueda de ficción juvenil ni de lecturas ligeras.",
+      "texto": "Acoso escolar y ciberacoso, prevenidos con metaverso, gamificación e inteligencia artificial, definen el libro de Cristina Sánchez Romero y Javier Gil Quintana. Editorial Dykinson lo edita en 166 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Metaverso, gamificación e inteligencia artificial se presentan como nuevas fronteras para prevenir el acoso escolar y el ciberacoso. El enfoque une tecnología y prevención escolar en el propio subtítulo.",
       "evidencias": [
         "titulo"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Cristina Sánchez Romero y Javier Gil Quintana firman Metaverso, gamificación e inteligencia artificial: nuevas fronteras para prevenir el acoso escolar y el ciberacoso. En 166 páginas publicadas por Editorial Dykinson, el libro aborda la prevención del acoso en entornos escolares y digitales aplicando tecnologías emergentes.",
-      "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "Solo cuenta con edición en tapa blanda, con 166 páginas en castellano editadas por Editorial Dykinson. Ese volumen permite un manejo ágil tanto en biblioteca personal como en desplazamientos.",
+      "texto": "Metaverso, gamificación e inteligencia artificial contra el acoso escolar solo se ofrecen en papel blando de 166 páginas. Editorial Dykinson publica en castellano a Cristina Sánchez Romero y Javier Gil Quintana, ISBN 9791370066802, con fecha 2026-12-04. No consta Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "editorial"
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte coautoría con Javier Gil Quintana en El deporte en disputa. Estudios sobre actividad físico-deportiva, personas LGTBI+ y queer (Educación multidisciplinar para la igualdad de género), junto a Susanna Soler Prat, aunque allí el eje son las actividades físico-deportivas y la salud psicosocial. También dialoga por su reflexión sobre mente y cultura con Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo), de Roger Bartra, pero desde la tecnología educativa frente al acoso.",
+      "texto": "La evolución en la era de la inteligencia artificial: Humanos, máquinas y el futuro de la inteligencia (Ramons ESP) comparte la inteligencia artificial como eje. Aquel pregunta por humanos y máquinas; este aplica metaverso y gamificación a prevenir acoso escolar y ciberacoso.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788413964966",
-        "isbn-9791388054129"
+        "isbn-9788409918638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1fac9989076a26b8",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

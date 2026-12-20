@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela de misterio con tensión y personajes en un entorno cerrado. Quien prefiera un relato breve o una novela puramente romántica encontrará aquí una trama más larga y con más intriga.",
+      "texto": "Liane Moriarty reúne a nueve desconocidos, según anuncia Nueve perfectos desconocidos (Best Seller | Ficción), en una novela extensa de misterio. Penguin Bolsillo la publicó el 2021-03-04 dentro de Best Seller | Ficción.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 552 páginas piden una lectura de varios días y se agarran bien en casa. En Kindle se lleva entero en el móvil y se avanza por capítulos sin cargar con el volumen.",
+      "texto": "552 páginas tiene el libro de bolsillo en tapa blanda de Penguin Bolsillo. Kindle aparece como segunda opción para Nueve perfectos desconocidos (Best Seller | Ficción), mientras que no figura audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "25 días hasta Navidad comparte el terreno del thriller y la intriga, aunque su estructura se organiza en torno al adviento. Frente a ese planteamiento, Nueve perfectos desconocidos, de Liane Moriarty, reúne a nueve personajes en un mismo escenario de misterio.",
+      "texto": "Cómo matar a tu familia (Best Seller | Ficción), de Bella Mackie, comparte colección con la novela de Liane Moriarty, pero su título apunta al ámbito familiar. ADN (Jack Stapleton y Laurie Montgomery 5) (Best Seller | Ficción) pertenece en cambio a una serie numerada de Robin Cook.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788427055063"
+        "isbn-9788483462485",
+        "isbn-9788466374798"
       ]
     }
   ],

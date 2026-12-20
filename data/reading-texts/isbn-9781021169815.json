@@ -1,42 +1,45 @@
 {
   "id": "isbn-9781021169815",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un clásico de vida espiritual de Lorenzo Scupoli para leer poco a poco y examinar la propia conducta. Quien quiera historia, teología sistemática o un devocionario de oraciones cortas encontrará otro tipo de libro.",
+      "texto": "El interés por la literatura religiosa desde una perspectiva histórica caracteriza al público de Combate Espiritual. El texto de Lorenzo Scupoli pertenece al ámbito de la espiritualidad y se ofrece en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "idioma",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle. La tapa blanda, con 360 páginas, sirve para subrayar y volver a pasajes; el Kindle lo lleva entero en el móvil para leer en ratos cortos.",
+      "texto": "Legare Street Press publica el texto de Lorenzo Scupoli en tapa blanda, con una extensión de 360 páginas. Kindle constituye la alternativa digital para la lectura de Combate Espiritual.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "autores",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Combate espiritual: Edición Lux (Clásicos cristianos lux), de Lorenzo Scupoli, es la misma obra en una edición cuidada, pensada para leer y conservar. Combate Espiritual, de Lorenzo Scupoli, en esta edición de Legare Street Press, ofrece el texto en tapa blanda o Kindle, sin esa presentación de lujo.",
+      "texto": "Progreso Del Alma En La Vida Espiritual comparte con Combate Espiritual el interés por la dimensión espiritual de la existencia. Los propios títulos expresan perspectivas diferentes: el progreso del alma en el texto de Frederick William Faber y la noción de combate espiritual en el de Lorenzo Scupoli.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788428575966"
+        "isbn-9781021301932"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95102d976833228a",
-  "origen": "meta-web"
+  "fuente_hash": "dc48d4f8e80438e6",
+  "origen": "chatgpt-web"
 }

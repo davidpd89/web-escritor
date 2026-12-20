@@ -1,42 +1,46 @@
 {
   "id": "isbn-9781439138731",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en espiritualidad y en el camino de la iluminación que anuncia el título. His Holiness the Holiness The Dalai Lama firma un volumen de 352 páginas para leer con calma.",
+      "texto": "His Holiness the Holiness The Dalai Lama firma un texto sobre el camino de la iluminación, en su edición en español de Becoming Enlightened. Encaja en religión y espiritualidad para quien sigue esa vía de enseñanza.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El camino de la iluminación (Becoming Enlightened; Spanish ed.), de His Holiness the Holiness The Dalai Lama, está en tapa blanda con 352 páginas. Permite subrayar, poner notas adhesivas y consultar apartados concretos durante una lectura pausada en casa. Por su grosor, para llevarlo a sesiones de estudio conviene una bolsa amplia y leerlo apoyado para no forzar la encuadernación.",
+      "texto": "352 páginas en tapa blanda forman El camino de la iluminación (Becoming Enlightened; Spanish ed.), de His Holiness the Holiness The Dalai Lama, con ISBN 9781439138731. Atria lo publicó en castellano con fecha de 2010-02-09, dentro de Religión y espiritualidad. El propio título distingue esta Spanish ed. de Becoming Enlightened, y no consta Kindle ni audiolibro junto a esa tapa blanda.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, por el ámbito espiritual compartido. Se diferencia en autoría y enfoque, ya que El camino de la iluminación (Becoming Enlightened; Spanish ed.) es de His Holiness the Holiness The Dalai Lama.",
+      "texto": "Camino a la libertad, de Jose Luna, comparte la imagen del camino como eje espiritual. El título de His Holiness the Holiness The Dalai Lama precisa el destino como iluminación y remite a Becoming Enlightened.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788413686349"
+        "isbn-9781365989513"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20f48ee2f4643feb",
+  "fuente_hash": "661ddc83f80f38ac",
   "origen": "meta-web"
 }

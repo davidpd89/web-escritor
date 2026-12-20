@@ -1,60 +1,66 @@
 {
   "id": "isbn-9791370092856",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el pensamiento político, las estrategias de gobierno y los dilemas morales del ejercicio del poder. Se aleja de quienes buscan una novela histórica o un análisis de acontecimientos políticos contemporáneos, pues su contenido se centra en la conducta de los gobernantes.",
+      "texto": "El príncipe permite estudiar cómo Nicolás Maquiavelo interpreta la conquista y conservación del poder político. El tratado examina la conducta de los gobernantes desde las relaciones de fuerza, las ambiciones y las circunstancias de la Italia de comienzos del siglo XVI.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de filosofía política centrada en los mecanismos que permiten adquirir y mantener el poder. Su planteamiento examina las decisiones de los gobernantes desde las circunstancias reales en las que actúan, frente a los modelos ideales de conducta.",
-      "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Alianza Editorial incorpora una nueva traducción y una introducción de Jorge del Palacio. Incluye también la carta a Francesco Vettori que contextualiza la escritura del tratado. El volumen tiene 272 páginas y está encuadernado en tapa dura.",
+      "texto": "Jorge del Palacio firma la introducción y una traducción nueva de El príncipe para Alianza Editorial. El volumen incorpora además una carta de Nicolás Maquiavelo a Francesco Vettori, donde el autor explica el contexto en el que concibió el tratado. Esta edición se presenta en tapa dura y consta de 272 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "sinopsis_editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un volumen de 272 páginas para conservar y consultar durante sucesivas lecturas. Kindle facilita la búsqueda de pasajes concretos sobre estrategia política y permite ajustar el tamaño de letra. El audiolibro permite seguir la argumentación durante desplazamientos o actividades cotidianas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Conservar el poder, recurrir al engaño y decidir entre ser amado o temido son algunas de las cuestiones que examina El príncipe. Nicolás Maquiavelo parte de los conflictos políticos de la Italia del siglo XVI para analizar las decisiones de gobierno según sus consecuencias y las relaciones de fuerza.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "El príncipe se ofrece en tapa dura, Kindle y audiolibro. La edición impresa de Alianza Editorial tiene 272 páginas y pertenece a El libro de bolsillo - Ciencias sociales; Kindle proporciona lectura digital y el audiolibro, una versión sonora del tratado.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El Príncipe: Introducción de Manuel Arias Maldonado (Penguin Clásicos) contiene el mismo tratado de Nicolás Maquiavelo con un acompañamiento introductorio diferente. La edición de Alianza Editorial se distingue por la nueva traducción, la introducción de Jorge del Palacio y la incorporación de la carta a Francesco Vettori.",
+      "texto": "El arte de la guerra (El libro de bolsillo - Filosofía) comparte autor con El príncipe y también trata cuestiones relacionadas con el ejercicio del poder. La diferencia está en su objeto: El arte de la guerra se ocupa de la estrategia militar, mientras que El príncipe examina el gobierno, las ambiciones políticas y la conservación del poder.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "editorial",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388115486",
         "isbn-9788491055891",
-        "isbn-9788410121577"
+        "isbn-9791370093730",
+        "isbn-9788491058755"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec6818418576bca6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "112466dc59d1fe3f",
+  "origen": "copilot-web"
 }

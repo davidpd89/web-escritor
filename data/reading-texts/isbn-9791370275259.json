@@ -1,47 +1,52 @@
 {
   "id": "isbn-9791370275259",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes y profesionales de la electricidad y la electrónica que necesitan adquirir conocimientos básicos de prevención laboral. No responde a las necesidades de quien busca aprender técnicas de montaje o reparación de equipos eléctricos.",
+      "texto": "Electricidad y electrónica centra el enfoque de 1782. Prevención de riesgos laborales. Electricidad y electrónica, dirigido a quienes requieren criterios básicos de seguridad laboral en esos puestos. Vicente García Segura y Roberto Pérez Huguet articulan la obra en torno a normativa, evaluación de riesgos y actuación ante emergencias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Estructura de cinco apartados con resúmenes recorre salud laboral, factores ambientales, carga de trabajo, medidas colectivas e individuales y atención inicial. Incluye pautas para documentar prevención y responder ante heridas, hemorragias o quemaduras.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Es un manual formativo que combina fundamentos de seguridad laboral con su aplicación al sector eléctrico y electrónico. Incluye procedimientos de emergencia, responsabilidades preventivas y nociones de asistencia a accidentados.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 154 páginas en tapa blanda permiten utilizar el manual durante las sesiones de formación y el estudio individual. El soporte impreso facilita subrayar conceptos normativos y localizar los procedimientos de emergencia durante el repaso.",
+      "texto": "IC Editorial publica 1782. Prevención de riesgos laborales. Electricidad y electrónica en tapa blanda de 154 páginas y en castellano, única opción listada frente a formatos digitales o de audio. Su extensión contenida facilita llevarlo a sesiones formativas o revisiones puntuales.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autores y fundamentos preventivos con 1782. Prevención de riesgos laborales. Energía y agua. La diferencia reside en el ámbito profesional: este manual desarrolla los riesgos propios de la electricidad y la electrónica, mientras que el otro se dirige al sector energético y del agua.",
+      "texto": "Comparado con 1782. Prevención de riesgos laborales. Energía y agua, de Vicente García Segura, Roberto Pérez Huguet, comparte el bloque común de normativa y primeros auxilios pero desplaza los peligros por puesto hacia instalaciones eléctricas y electrónicas. Frente a 1782. Prevención de riesgos laborales. Marítimo pesquera, conserva el mismo esquema de contenidos sin trasladar el caso práctico al mar.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370275235"
+        "isbn-9791370275235",
+        "isbn-9791370275174"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e8221ef70fa06ee",
-  "origen": "chatgpt-web"
+  "fuente_hash": "600c74f801ef9540",
+  "origen": "gemini-web"
 }

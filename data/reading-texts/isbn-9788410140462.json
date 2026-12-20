@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un edén de huesos en flor (NdeNovela), de Libertad Delgado, encaja con quien busca fantasía con romance y aventuras en una novela larga de 712 páginas. No encaja con quien prefiere lecturas breves o historias sin componente romántico.",
+      "texto": "712 páginas de Libertad Delgado exigen tiempo, y el título Un edén de huesos en flor anticipa imágenes de huesos y flores. Quien busque una lectura breve no encaja con esa extensión.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 712 páginas de Un edén de huesos en flor (NdeNovela) quedan en un volumen resistente para conservar o regalar. En Kindle, esa misma extensión se lleva en el móvil o el lector electrónico sin el peso del papel.",
+      "texto": "712 páginas de Un edén de huesos en flor se ofrecen en tapa dura de NdeNovela o en Kindle. La tapa dura convierte la novela de Libertad Delgado en objeto de estantería y regalo. Kindle evita cargar con un volumen tan largo durante la lectura diaria.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Academia selentia, de Judith Camacho, este título de Libertad Delgado no nombra una academia. Un edén de huesos en flor pone el acento en huesos y flores desde la portada verbal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399059663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64cc3e3ba235bed7",
+  "fuente_hash": "ec097f6cd8602c90",
   "origen": "meta-web"
 }

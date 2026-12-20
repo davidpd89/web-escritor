@@ -1,46 +1,42 @@
 {
   "id": "isbn-9791399156171",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de psicología que buscan una recopilación anual en castellano. Libro anual de psicoanalisis 2026, de Varios autores, con 152 páginas en tapa blanda editado por Editorial Psimatica, no encaja con quien quiere novela o guía de autoayuda breve.",
+      "texto": "Libro anual de psicoanalisis 2026, de Varios autores, responde a quien sigue el psicoanalisis en una entrega anual fechada en 2026. Editorial Psimatica lo ubica entre psicología y ensayo, una combinación distinta de un manual de diagnóstico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 152 páginas que Editorial Psimatica publica en castellano. Ese formato permite tener a mano Libro anual de psicoanalisis 2026 para lectura por capítulos y consulta.",
+      "texto": "152 páginas en tapa blanda publica Editorial Psimatica en castellano. Libro anual de psicoanalisis 2026 consta solo en tapa blanda.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprender dsm-5-tr a través de estudios de casos, de Varios autores, comparte autoría coral y enfoque psicológico con Libro anual de psicoanalisis 2026, pero trabaja casos del DSM mientras este es un anuario. Diagnostico psicologico basado en la cie-11, de Varios autores, también es de Varios autores y de psicología, y se diferencia por centrarse en diagnóstico CIE-11.",
+      "texto": "La melancolía. comparte el terreno psicológico, pero su título acota un tema concreto frente al libro anual de psicoanalisis. Diagnostico psicologico basado en la cie-11 se diferencia por centrarse en diagnostico psicologico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411063159",
+        "isbn-9791387970444",
         "isbn-9788411065801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e52e7aaab23a921",
+  "fuente_hash": "808d34840ad0ed26",
   "origen": "meta-web"
 }

@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de aventuras en cómic y novela gráfica que quieran 208 páginas de Alberto Breccia. El título lo identifica como el n.º 1, dato a tener en cuenta si se busca un volumen suelto sin continuidad anunciada.",
+      "texto": "Buck Jones: 1 (GRAN OESTE) pertenece al cómic de aventuras y lleva la firma de Alberto Breccia. El título lo identifica como el n.º 1 de GRAN OESTE, una referencia útil para localizarlo dentro de esa colección. Sus 208 páginas permiten conocer la extensión de esta entrega.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Laramie Ediciones es en tapa blanda, con 208 páginas que se transportan mejor que en un volumen rígido. Resulta práctica para llevarla en una bolsa y leer fuera de casa. A cambio, las esquinas y el lomo piden más cuidado si se quiere guardar junto a otros tomos de Alberto Breccia.",
+      "texto": "Las 208 páginas de Buck Jones: 1 (GRAN OESTE) se publican en tapa blanda bajo el sello de Laramie Ediciones. La edición en castellano apareció el 1 de junio de 2025 y se identifica mediante el ISBN 9788412858471.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría de Alberto Breccia con El eternauta 1969 y con El corazón delator y otros relatos extraordinarios de E. A. Poe (CMYK). Frente a esos títulos, este se presenta como aventuras y como el n.º 1 en su título.",
+      "texto": "Buck Jones: 1 (GRAN OESTE) comparte con El Dorado: El delirio de Lope de Aguirre (Sillón Orejero) la firma de Alberto Breccia y una orientación hacia la aventura. La diferencia temática está en sus referentes: Buck Jones se identifica con GRAN OESTE, mientras que El Dorado sitúa su asunto en Lope de Aguirre y la búsqueda de El Dorado.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
         "categorias",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417575953",
-        "isbn-9788418897047"
+        "isbn-9791387927127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7355c173d70a6880",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

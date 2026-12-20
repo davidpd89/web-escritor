@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan romance con misterio en una novela de Blue Jeans. Tiene 528 páginas, así que pide más tiempo que una lectura corta; quien evite las historias sentimentales o los enigmas encontrará aquí justo esa combinación.",
+      "texto": "Pensar en otra persona por última vez nombra el conflicto visible de La última vez que pienso en ti (Novela). Blue Jeans lo firma en Booket con 528 páginas, entre el amor adolescente y un enigma por resolver.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, como libro de bolsillo de Booket, con 528 páginas. Es la opción para transportar un volumen extenso con menos peso y guardarlo después junto a otros títulos del autor.",
+      "texto": "528 páginas tiene el libro de bolsillo de Booket de La última vez que pienso en ti (Novela), fechado el 8 de abril de 2026. Junto a esa tapa blanda en castellano constan Kindle y audiolibro, sin tapa dura entre los formatos citados.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La chica invisible y con El campamento (Bestseller), ambos de Blue Jeans. Comparte autoría con los dos; frente a El campamento (Bestseller), su título pone el acento en un recuerdo dirigido a otra persona.",
+      "texto": "El campamento (Bestseller) anuncia un campamento en el título, mientras La última vez que pienso en ti (Novela) anuncia un pensamiento dirigido a otra persona. Los dos llevan a Blue Jeans como autor y se cruzan en el catálogo afín.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408254966",
-        "isbn-9788408184782"
+        "isbn-9788408254966"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a2092c8d8d8b6e1",
+  "fuente_hash": "b1777b6b5bbb242e",
   "origen": "meta-web"
 }

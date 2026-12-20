@@ -1,41 +1,41 @@
 {
   "id": "isbn-9788425375262",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la espiritualidad y en continuar las lecturas religiosas de Neale Donald Walsch. El título lo identifica como el n.º 2 de Conversaciones con Dios, por lo que responde especialmente al interés por seguir esa serie, antes que por explorar una obra de ficción.",
+      "texto": "El título lo identifica como el n.º 2 de Conversaciones con Dios, pensado para lectores de Neale Donald Walsch que ya conocen el primer diálogo. Sus 352 páginas amplían el recorrido respecto a entregas más breves del catálogo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 352 páginas y permite realizar anotaciones directamente sobre el papel. Kindle ofrece una alternativa para leer durante los desplazamientos, ajustar la letra y conservar marcadores digitales en los pasajes de interés.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Su antecedente dentro de la misma serie es Un diálogo singular (edición limitada · Verano) (Conversaciones con Dios 1) (Campaña | Ahora por menos). Ambos pertenecen a la producción espiritual de Neale Donald Walsch, pero sus títulos distinguen el inicio de la conversación de su continuación.",
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda y Kindle son los dos formatos disponibles para esta edición de 352 páginas publicada por Grijalbo. El impreso fija la paginación declarada en castellano, mientras que el digital prescinde de encuadernación física.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La solución de Dios: El poder del amor puro (Crecimiento personal), de Neale Donald Walsch, concentra el foco en una tesis concreta frente a la amplitud de este segundo diálogo. En paralelo, El profeta (edición ilustrada) (Crecimiento personal), de Khalil Gibran, adopta una forma poética e ilustrada distinta del intercambio dialogado.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466389860",
-        "isbn-9788466390972"
+        "isbn-9788425375064",
+        "isbn-9788425370021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ebd2f25204413c5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1bdf9aac17b02b30",
+  "origen": "gemini-web"
 }

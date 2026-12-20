@@ -1,39 +1,43 @@
 {
   "id": "isbn-9791388366307",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para profesionales adultos que consultan normas de medio ambiente en el periodo 2027-2028. Con 1150 páginas de Lefebvre-El Derecho, no encaja con quien busque una lectura divulgativa breve o una novela.",
+      "texto": "Medio Ambiente 2027-2028 delimita el uso de este Memento de Lefebvre-El Derecho. Sirve a quien necesita consultar esa materia en el periodo indicado en el título, dentro de una obra de derecho.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, pese a sus 1150 páginas, por lo que funciona mejor como volumen de consulta sobre la mesa. No hay tapa dura, Kindle ni audiolibro entre los formatos disponibles para llevarlo en el móvil.",
+      "texto": "1150 páginas en tapa blanda forman el único ejemplar consignado de Memento Medio Ambiente 2027-2028, de Lefebvre-El Derecho. La edición en castellano tiene fecha de 2026-12-30, dato útil para comprobar que corresponde al bienio 2027-2028 del título.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría de Lefebvre-El Derecho con Código Civil Comentado 13ª EDICIÓN: Colección Tribunal Supremo, dedicado al Código Civil. Memento Medio Ambiente 2027-2028 se diferencia por centrarse en medio ambiente y por el periodo que indica su título.",
+      "texto": "Memento Contrato de Trabajo 2027-2028 comparte serie, autoría de Lefebvre-El Derecho y el mismo bienio, pero cambia la materia a contrato de trabajo. Aquí el centro es medio ambiente, no las relaciones laborales.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388366000"
+        "isbn-9791387925987"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "673268739bb46ab9",
+  "fuente_hash": "a7406fd9f3c99c38",
   "origen": "meta-web"
 }

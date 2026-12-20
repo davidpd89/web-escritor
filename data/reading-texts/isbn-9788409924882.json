@@ -1,46 +1,42 @@
 {
   "id": "isbn-9788409924882",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja con tecnología sanitaria y busca un manual de 334 páginas sobre seguridad, gestión e inteligencia. No encaja con quien busca narrativa o divulgación general, porque es un texto técnico de Àlex Blanch en castellano y tapa blanda.",
+      "texto": "Seguridad, gestión e inteligencia de la tecnología sanitaria delimitan esta entrega de ELECTROMEDICINA 5.0 de Àlex Blanch. Quien trabaja en tecnología sanitaria encuentra ese foco, distinto del mantenimiento básico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma",
-        "formato_edicion"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, ELECTROMEDICINA 5.0: Del mantenimiento al conocimiento. Seguridad, gestión e inteligencia de la tecnología sanitaria ofrece 334 páginas para consulta con esquemas y notas al margen. los formatos disponibles solo lista Tapa blanda, así que no hay versión Kindle ni audiolibro para este uso.",
+      "texto": "334 páginas en tapa blanda forman el volumen de ELECTROMEDICINA 5.0 dedicado a seguridad, gestión e inteligencia de la tecnología sanitaria. Alejandro Blanch Gilabert lo publica en castellano como obra de Àlex Blanch, sin otro formato disponible.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Diseño. Teoría, enseñanza, práctica y con ELECTROMEDICINA 5.0: Del mantenimiento al conocimiento. Fundamentos, mantenimiento e ingeniería de campo, ambos de Àlex Blanch. Frente al de Diseño, este volumen se centra en tecnología sanitaria; frente al de Fundamentos, este subtitula Seguridad, gestión e inteligencia y suma 334 páginas.",
+      "texto": "ELECTROMEDICINA 5.0: Del mantenimiento al conocimiento. Fundamentos, mantenimiento e ingeniería de campo, de Àlex Blanch, comparte serie y autor, pero se centra en fundamentos, mantenimiento e ingeniería de campo. Este otro volumen desplaza el tema a seguridad, gestión e inteligencia de la tecnología sanitaria.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9789561409484",
         "isbn-9788409924875"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66b60773dfdbf9bd",
+  "fuente_hash": "9a43f89312454870",
   "origen": "meta-web"
 }

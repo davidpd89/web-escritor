@@ -1,40 +1,50 @@
 {
   "id": "isbn-9781291081534",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia alteraciones de los hematíes y técnicas de laboratorio y necesita un texto breve de 64 páginas. Puede servir como repaso acotado dentro de una formación sanitaria o de laboratorio. No encaja con lectores generales que buscan divulgación sin base técnica ni con quien necesita un manual completo de hematología.",
+      "texto": "Hematíes y técnicas de laboratorio delimitan este manual de 2012. Quien estudia las alteraciones de los hematíes encuentra ese tema en el título, dentro de manuales y formación. Su foco en hematíes lo distingue de leucocitos y plaquetas.",
+      "evidencias": [
+        "titulo",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Alteraciones de los hematíes es el contenido anunciado, unido a técnicas de laboratorio. En 64 páginas se concentra ese doble eje, en una edición de 2012. La clasificación es manuales y formación.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 64 páginas, en edición de Lulu.com. Su brevedad lo hace útil como consulta rápida junto a prácticas de laboratorio, apuntes o otros textos de alteraciones y pruebas. Al ser papel, permite marcar apartados y tenerlo abierto mientras se estudia.",
+      "texto": "Tapa blanda de Lulu.com es la presentación disponible. Su extensión impresa es de 64 páginas.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Alteraciones leucocitarias y pruebas de laboratorio, por compartir ámbito de laboratorio y planteamiento de alteraciones. Alteraciones de los hematíes y técnicas de laboratorio se centra en los hematíes, mientras que ese otro título se centra en lo leucocitario.",
+      "texto": "Alteraciones leucocitarias y pruebas de laboratorio comparte el patrón de alteraciones analíticas, pero pasa de los hematíes a los leucocitos. Métodos de determinación de proteínas plasmáticas se orienta a métodos sobre proteínas plasmáticas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781291076714"
+        "isbn-9781291076714",
+        "isbn-9781291094961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9abf7bb1b3785cbf",
+  "fuente_hash": "46f776c3038f80a3",
   "origen": "meta-web"
 }

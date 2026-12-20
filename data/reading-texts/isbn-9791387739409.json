@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía con romance y el comienzo de una serie, pues el título lo identifica como el n.º 1 de Etérlume. No encaja con quien quiere una historia cerrada en un solo volumen, porque aquí empieza una serie.",
+      "texto": "Mei Segura abre Etérlume con el libro 1, según el título, en 432 páginas de fantasía y romance juvenil. Quien busque una historia cerrada en un solo volumen o sin romance quedará fuera.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, que protege mejor las 432 páginas si se relee o se guarda junto a los siguientes volúmenes de Etérlume. Esa encuadernación pesa más que una de bolsillo, así que conviene tenerlo en cuenta para llevarlo a diario.",
+      "texto": "El fin del amanecer: Etérlume libro 1 (Romantasy) tiene 432 páginas en tapa dura de Tubolsillo, adecuado como inicio de serie para regalar y guardar. Es el único formato disponible, con peso suficiente para leer mejor en casa que en transporte. Quien coleccione la serie tendrá un primer volumen rígido y uniforme en la estantería.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La luz de la eternidad: Etérlume libro 2, de Mei Segura, sigue directamente a El fin del amanecer: Etérlume libro 1 (Romantasy). Ambos comparten autora y serie, con orden de lectura marcado en los títulos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419988850"
       ]
     }
   ],

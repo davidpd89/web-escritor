@@ -1,41 +1,44 @@
 {
   "id": "isbn-9781409269205",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quien necesita Respuesta de la educación primaria al retraso mental de Raquel Touriñán Lemus como material profesional de consulta. No es para lectores que buscan novela o ensayo general, es un texto de 52 páginas encuadrado en Manuales y formación.",
+      "texto": "La respuesta de Educación Primaria ante el retraso mental es el asunto que delimita este libro de Raquel Touriñán Lemus. Su temática corresponde al estudio de la atención educativa a necesidades específicas dentro de la enseñanza primaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se comercializa únicamente en Tapa blanda, en edición de Lulu Press, Inc. Con 52 páginas, se maneja como cuaderno de trabajo y cabe en una carpeta junto al resto de programaciones.",
+      "texto": "Respuesta de la educación primaria al retraso mental consta de 52 páginas en tapa blanda. Lulu Press, Inc. publicó el volumen en castellano en marzo de 2009, con una extensión breve dedicada al problema educativo identificado en el título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo aparece junto a títulos como (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, que también son manuales de formación pero orientados a empresa. Este libro se diferencia por abordar la educación primaria y por su autoría de Raquel Touriñán Lemus, con foco escolar y no corporativo.",
+      "texto": "Desarrollo socio-afectivo del alumno de Educación Primaria con dificultades de aprendizaje comparte con Respuesta de la educación primaria al retraso mental el interés por las dificultades del alumnado en esta etapa escolar. El libro de Bibiana Tenreiro Ramírez delimita su asunto al desarrollo socioafectivo, mientras que el de Raquel Touriñán Lemus se centra en la respuesta educativa ante el retraso mental.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388334726"
+        "isbn-9781409274216",
+        "isbn-9781409270683"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf8b97ba84722171",
-  "origen": "meta-web"
+  "fuente_hash": "c89b2ad6b2acd46a",
+  "origen": "copilot-web"
 }

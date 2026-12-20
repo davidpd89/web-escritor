@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de aventuras que buscan un libro de Marlo Morgan de extensión media, 224 páginas, para leer de forma continuada. El título, Las voces del desierto, orienta hacia un relato ligado a un entorno desértico. No encaja con quien prefiere relatos cortos independientes ni con quien busca una guía práctica o una obra de consulta.",
+      "texto": "Las voces del desierto, de Marlo Morgan, tiene 224 páginas y la editorial lo incluye en aventuras, familia y crianza e historia. Esa triple adscripción amplía su encaje más allá de la aventura que sugiere el desierto del título.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, práctica para transportar 224 páginas y leer fuera de casa sin el peso de una edición rígida. Es un formato adecuado para viajes o para llevarlo a diario durante varios días. A cambio, la cubierta flexible se deteriora antes si se guarda suelto en una mochila.",
+      "texto": "Penguin Bolsillo lo publica como libro de bolsillo de 224 páginas, registrado como tapa blanda. No hay otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), también vinculado a la aventura y al viaje. Se diferencia por la autoría, Marlo Morgan frente a Jules Verne.",
+      "texto": "Aventuras de tres rusos y tres ingleses en el África Austral (Clásicos de la literatura), de Julio Verne, comparte el terreno de la aventura y un espacio abierto, el África Austral. Las voces del desierto sitúa su referencia en el desierto y es de Marlo Morgan.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9789871129492"
+        "isbn-9788410989238"
       ]
     }
   ],

@@ -1,26 +1,41 @@
 {
   "id": "isbn-9791387639747",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en cuestionar el castigo desde el ámbito jurídico. Su temática y su pertenencia a una colección de orientación ciudadana responden a intereses diferentes de quienes buscan ficción judicial o entretenimiento narrativo.",
+      "texto": "Contra el castigo (Biblioteca Ciudadana), de Gemma Ubasart, es un ensayo de 220 páginas sobre el castigo, situado entre derecho y política y actualidad. Quien busque una novela judicial, casos narrados como ficción o un manual práctico de leyes encontrará aquí una reflexión breve y argumentada.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 220 páginas en un volumen flexible para la lectura personal. El soporte impreso permite subrayar argumentos, incorporar anotaciones y recuperar pasajes durante consultas posteriores.",
+      "texto": "Doscientas veinte páginas en tapa blanda de Bellaterra Edicions forman un volumen fino para llevar a una clase, subrayar argumentos de Gemma Ubasart y prestarlo sin miedo a que se deteriore la cubierta rígida. Se lee en papel y se guarda ocupando poco sitio en la estantería.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El golpe de los jueces (RELECTURAS), de José Antonio Martín Pallín, pone el foco en los jueces. Contra el castigo (Biblioteca Ciudadana) se diferencia porque su título apunta al castigo, no a quienes juzgan.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410677685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf54e581ea716f5f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "300f1d4ac3877647",
+  "origen": "meta-web"
 }

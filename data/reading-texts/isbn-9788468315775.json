@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en narrativa contemporánea con romance, en 252 páginas de Care Santos. Quien busque fantasía, terror o lectura adulta sin foco juvenil encontrará otro tipo de propuesta.",
+      "texto": "Mentira: 71 pone un engaño en el centro del título y Care Santos lo escribe para adolescentes, con el amor como uno de sus hilos. Edebé lo publicó el 10 de marzo de 2015 con 252 páginas en castellano. Esa extensión contenida lo separa de las novelas adolescentes de más de quinientas páginas que abundan en este mismo catálogo.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se transporta bien para leer a diario, con 252 páginas que no abultan demasiado. La cubierta flexible pide cuidado en la mochila si se quiere conservar sin dobleces.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Edebé registra Mentira: 71 únicamente en tapa blanda, sin Kindle, audiolibro ni tapa dura entre los formatos disponibles. Son 252 páginas en castellano con ISBN 9788468315775 para esta salida de Care Santos del 10 de marzo de 2015.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se sitúa junto a Amaranta (Jóvenes lectores), también de Care Santos, por compartir autora y público juvenil. Mentira: 71 se diferencia por el peso del romance dentro de su planteamiento contemporáneo.",
+      "texto": "Verdad: 75 (PERISCOPIO) opone en el título verdad a Mentira: 71, ambos de Care Santos. Estuche TRILOGÍA MENTIRA (BIBLIOTECA CARE SANTOS) reúne la trilogía en un estuche, frente al volumen suelto Mentira: 71.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788490433690"
+        "isbn-9788468369679",
+        "isbn-9788468333151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17b5ada3bc2509ab",
+  "fuente_hash": "7420a9f6ee4736d6",
   "origen": "meta-web"
 }

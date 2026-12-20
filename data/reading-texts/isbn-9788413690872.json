@@ -1,38 +1,44 @@
 {
   "id": "isbn-9788413690872",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la transparencia aplicada a las confesiones religiosas en España. No encaja con quien busque una novela o una introducción general a la religión, porque el enfoque es jurídico y especializado.",
+      "texto": "Juan González Ayesta centra el análisis en la transparencia aplicada a las confesiones religiosas en España, con 166 páginas. Quien trabaja derecho y religión encuentra aquí ese cruce concreto, fechado el 2021-01-12 y publicado por Editorial Comares.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
         "categorias",
-        "autores"
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 166 páginas, un formato manejable para consulta y lectura seguida. Su extensión breve facilita llevarlo y releer apartados concretos sin cargar con un volumen pesado.",
+      "texto": "Editorial Comares lo publica en tapa blanda con 166 páginas. No constan Kindle ni audiolibro entre las opciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La formación histórica del proceso en la Iglesia: proceso, procedimientos y garantías jurídicas. Desde los inicios hasta la primera codificación canónica comparte el interés por el derecho en la Iglesia, pero mira a su formación histórica en vez de a la transparencia actual. Abogacía Internacional: Nuevos horizontes de una profesión global también aborda el derecho, aunque desde la profesión global y no desde las confesiones religiosas en España.",
+      "texto": "Eficacia en el Derecho estatal de normas o actos de las confesiones religiosas comparte autor, Juan González Ayesta, y el objeto de las confesiones religiosas. Aquí el eje es la transparencia; allí, la eficacia de normas o actos en el Derecho estatal.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788431341794",
-        "isbn-9791388078644"
+        "isbn-9788490453049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "762fdc984161f6e5",
+  "fuente_hash": "e79fc339a5a4f454",
   "origen": "meta-web"
 }

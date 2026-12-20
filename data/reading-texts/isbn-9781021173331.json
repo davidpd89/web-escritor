@@ -1,53 +1,64 @@
 {
   "id": "isbn-9781021173331",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el estudio de los textos bíblicos en castellano desde la tradición interpretativa católica. Su carácter anotado responde a una búsqueda diferente de la de quienes prefieren relatos bíblicos infantiles o lecturas religiosas de iniciación.",
+      "texto": "Felipe Scio De San Miguel reúne en 452 páginas una entrega que el título identifica como el n.º 3 de la Vulgata anotada. Encaja con quienes consultan comentarios patrísticos en español sin requerir un segundo firmante en la portada.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "titulo",
-        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Legare Street Press publicó esta edición en tapa blanda el 18 de julio de 2023, con 452 páginas en castellano. El título lo identifica como el n.º 3 de una obra bíblica que incorpora anotaciones basadas en la tradición interpretativa católica.",
+      "texto": "Tapa blanda y 452 páginas distinguen este Volume 3 publicado por Legare Street Press el 2023-07-18. Su registro corresponde al ISBN 9781021173331 en castellano.",
       "evidencias": [
+        "formato_edicion",
+        "numero_paginas",
         "titulo",
         "editorial",
         "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Expositores católicos y Santos Padres respaldan las notas de este volumen vinculado a la historia y la espiritualidad. El enfoque conserva la traducción anotada de la Vulgata latina.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 452 páginas en un ejemplar físico para el estudio bíblico. El carácter anotado del texto favorece una lectura pausada, alternando los pasajes religiosos con sus correspondientes comentarios interpretativos.",
+      "texto": "Volumen único en tapa blanda constituye la oferta de La Biblia Vulgata Latina Traducia En Espanõl: Y Anotada Conforme Al Sentido De Los Santos Padres, Y Expositores Cathòlicos; Volume 3. Ofrece 452 páginas editadas por Legare Street Press.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su enfoque religioso coincide con el de Los Seis Libros De S. Juan Crysóstomo Sobre El Sacerdocio, también vinculado a Felipe Scio De San Miguel. Ambos permiten acercarse a la tradición católica, aunque uno se ocupa específicamente del sacerdocio y el otro presenta un volumen de textos bíblicos con anotaciones interpretativas.",
+      "texto": "La Biblia Vulgata Latina Traducia En Espanõl: Y Anotada Conforme Al Sentido De Los Santos Padres, Y Expositores Cathòlicos; Volume 2, de Felipe Scio De San Miguel, Phelipe Scio De San Miguel comparte el corpus anotado, aunque cambia la extensión respecto a este tomo. Frente a Los Seis Libros De S. Juan Crysóstomo Sobre El Sacerdocio, de Felipe Scio De San Miguel, este volumen se centra en el texto anotado.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021228291"
+        "isbn-9781021235541",
+        "isbn-9781021228291",
+        "isbn-9781021174758"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ace98b3cf4e8c346",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d37de1ca90666c5a",
+  "origen": "gemini-web"
 }

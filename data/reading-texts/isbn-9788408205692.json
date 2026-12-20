@@ -4,27 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de misterio de Blue Jeans que aceptan una novela de 640 páginas. El título lo identifica como el n.º 2, así que no es el punto de entrada si se busca el inicio.",
+      "texto": "El puzle de cristal: 2 es una novela de misterio juvenil de Blue Jeans que también incorpora elementos de aventuras. El título lo identifica como el n.º 2 y utiliza un puzle de cristal como referencia central. Su clasificación combina thriller y narrativa juvenil.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace más llevaderas las 640 páginas de esta novela juvenil de misterio de Blue Jeans que una cubierta rígida. Aun así es un volumen grueso, pensado para leer por tandas en casa o llevarlo con espacio en la mochila. Quien busque lectura ligera de trayecto corto debe valorar esa extensión antes de elegirlo.",
+      "texto": "El puzle de cristal: 2 se ofrece en tapa blanda, Kindle y audiolibro. La edición impresa de Editorial Planeta tiene 640 páginas en castellano y se publicó en mayo de 2020. Kindle constituye la alternativa electrónica y el audiolibro ofrece una modalidad de escucha de esta obra de Blue Jeans.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias",
+        "idioma",
+        "fecha_publicacion",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La promesa de Julia: 3, también de Blue Jeans, este lleva el 2 en el título y se sitúa antes en la numeración. Ambos comparten autor, misterio y público juvenil, con extensiones largas propias de la serie. La diferencia práctica para decidir es el orden: este va primero y el otro continúa después.",
+      "texto": "La promesa de Julia: 3 comparte con El puzle de cristal: 2 la autoría de Blue Jeans y su pertenencia al misterio juvenil. La diferencia está en los elementos identificados por sus títulos: La promesa de Julia: 3 remite a una promesa de Julia, mientras que El puzle de cristal: 2 utiliza un puzle como referencia. Los títulos los identifican con los números 3 y 2, respectivamente.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "672932e1df4afa09",
-  "origen": "meta-web"
+  "fuente_hash": "3eec83a101c53502",
+  "origen": "copilot-web"
 }

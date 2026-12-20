@@ -1,45 +1,43 @@
 {
   "id": "isbn-9788425220463",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quien quiere escuchar directamente a Eduardo Souto de Moura en conversación con estudiantes, con interés por la arquitectura contada en primera persona. No encaja con quien busque manual técnico o monografía de obra completa.",
+      "texto": "Eduardo Souto de Moura: Conversaciones con estudiantes (SIN COLECCION) se lee como diálogo con estudiantes, no como monografía cerrada. Anna Nufrio firma el volumen y Editorial GG lo sitúa en arte y diseño. SIN COLECCION forma parte literal del título.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Eduardo Souto de Moura: Conversaciones con estudiantes (SIN COLECCION) se presenta en tapa blanda, con 96 páginas en castellano y edición de Editorial GG. El formato ligero facilita llevarlo al estudio y hojear las conversaciones con estudiantes sin necesidad de atril.",
+      "texto": "96 páginas en tapa blanda forman Eduardo Souto de Moura: Conversaciones con estudiantes (SIN COLECCION). Editorial GG lo editó en castellano en 2008-07-08.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 historias breves sobre diseño, de Cristóbal Páez, Eduardo Souto de Moura: Conversaciones con estudiantes (SIN COLECCION) comparte el ámbito de arte y diseño, pero se centra en la voz de un arquitecto concreto en diálogo con estudiantes. Con 100 fotografías que remueven la conciencia, de Varios autores, coincide en el enfoque visual, mientras este libro de Anna Nufrio prioriza la conversación.",
+      "texto": "El Arte de Gaudí: 11, de Juan Eduardo Cirlot, centra su título en Gaudí frente a Eduardo Souto de Moura. Escribir en imágenes: Conversaciones sobre el cine sensorial de Pablo Berger: 23 (Cuadernos Tecmerin), de Vicente Rodríguez Ortega, comparte el formato de conversaciones y lo lleva al cine sensorial.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989",
-        "isbn-9788419555601"
+        "isbn-9791387604486",
+        "isbn-9788410132498"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9d63abfe7c4c6bc",
+  "fuente_hash": "82a7975a2836097a",
   "origen": "meta-web"
 }

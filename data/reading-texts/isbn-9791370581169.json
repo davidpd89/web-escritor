@@ -4,48 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómics de superhéroes interesados en las alianzas entre personajes enfrentados. La relación previa entre Sinestro y Hal Jordan y la numeración del volumen lo hacen menos apropiado para quienes buscan una historia completamente independiente.",
+      "texto": "Sinestro lleva ahora uniforme y anillo verde y debe colaborar con Hal Jordan, antes su enemigo. El título lo identifica como el n.º 17 de Biblioteca green lantern de geoff johns, titulado La venganza de mano negra.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de ciencia ficción superheroica cuyo conflicto nace de una alianza forzosa entre antiguos adversarios. El título lo identifica como el n.º 17 y el contenido reúne los números 7-12 de Green Lantern vol. 5 y Annual 1.",
+      "texto": "Green Lantern vol. 5 aporta los números 7-12, junto al Annual 1, en un solo tomo. Sinestro y Hal Jordan quedan obligados a trabajar en equipo pese a su enemistad anterior, con el anillo verde en manos de Sinestro.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 184 páginas de cómic. La encuadernación rígida favorece la conservación del volumen en una colección física y permite volver a consultar las secuencias ilustradas durante las relecturas.",
+      "texto": "Panini DC lo edita en tapa dura con 184 páginas y sin otros formatos. No hay tapa blanda ni Kindle para La venganza de mano negra.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Biblioteca green lantern de geoff johns 18 fin comparte colección y la participación de Geoff Johns y Ethan van Sciver, aunque su título identifica un volumen posterior. Rook: Exodus nº 01: 1 (Ciencia ficción) comparte la autoría de Geoff Johns y el componente de ciencia ficción, pero pertenece a otra serie.",
+      "texto": "Biblioteca green lantern de geoff johns 18 fin continúa la numeración tras este volumen 17, con Geoff Johns también presente. Geiger 02 (Ciencia ficción) comparte a Geoff Johns, pero deja a Sinestro y Hal Jordan fuera de su título.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370582012",
-        "isbn-9791388101533"
+        "isbn-9791387919597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3f40a853f7fa21c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "45c448c78711d75e",
+  "origen": "meta-web"
 }

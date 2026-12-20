@@ -4,36 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Llucia Ramis y en textos entre biografías y memorias, ensayo y política y actualidad. No encaja igual con quien busque una novela de género o una lectura infantil, por tema y por planteamiento.",
+      "texto": "Llucia Ramis firma Un metro cuadrado: 363, de 256 páginas, entre biografía y ensayo. Quien busque escritura personal con reflexión tiene ese cruce; quien espere una novela de trama cerrada encontrará otro formato.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, un formato cómodo para leer en casa o llevar en el bolso sin el peso de una edición rígida. Sus 256 páginas permiten avanzar por sesiones sin que el libro resulte voluminoso.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Puede ponerse junto a Examen de mi padre (Mapa de las lenguas) (Hispánica), de Jorge Volpi, por el peso de la memoria personal. También se acerca a Kollontai: Deshacer la familia, rehacer el amor (Ensayo), aunque allí firman Olga Bronnikova y Matthieu Renault y el foco anunciado es otro.",
+      "modulo": "que_formato_elegir",
+      "texto": "Un metro cuadrado: 363, de Llucia Ramis, se publica en tapa blanda con 256 páginas de Libros del Asteroide. La extensión media permite leerlo en pocos días y, a la vez, marcar pasajes propios de un texto entre biografía y ensayo. Para regalar, el ejemplar físico tiene presencia sin convertirse en un tomo pesado.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Examen de mi padre (Mapa de las lenguas) (Hispánica), de Jorge Volpi, también mira hacia lo personal desde el título. Un metro cuadrado: 363 cambia la autoría a Llucia Ramis y el centro a ese metro cuadrado.",
+      "evidencias": [
+        "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420431420",
-        "isbn-9788410316362"
+        "isbn-9788420431420"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e15be4941e98865",
+  "fuente_hash": "54fc2e20a381e356",
   "origen": "meta-web"
 }

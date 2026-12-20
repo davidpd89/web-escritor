@@ -4,58 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de teatro que busquen una tragedia de Federico García Lorca sobre deseo, familia, tierra y honor. Quien prefiera una historia con desenlace abierto encontrará una acción que avanza hacia lo inevitable.",
+      "texto": "Quien busca drama trágico en verso y prosa con personajes arquetípicos encaja con Bodas de sangre: Edición especial con cantos tintados: 2 (Especial (Únicos)) de Federico García Lorca. Resulta menos afín para lectores que prefieren prosa narrativa convencional o tramas sin desenlace fatal.",
       "evidencias": [
+        "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una tragedia poética llevada a escena en Madrid en 1933 a partir de un suceso ocurrido en Almería en 1928. Sus figuras principales se nombran como arquetipos: la Madre, el Novio y la Novia.",
+      "texto": "Esta tragedia de Federico García Lorca parte de un suceso real ocurrido en Almería en 1928 y llegó a las tablas madrileñas en 1933. A lo largo de 152 páginas enfrenta el deseo con las normas familiares, la tierra y el honor.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Alianza Editorial la presenta en tapa dura, con cantos tintados y 152 páginas. Esta publicación especial se vincula al centenario de la Generación del 27.",
+      "texto": "Alianza Editorial publica este volumen en tapa dura con cantos tintados como el n.º 2 de la serie Especial (Únicos). Reúne 152 páginas en castellano con fecha de publicación prevista para el 2027-01-14.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, así que la elección no es entre formatos sino entre esta presentación especial y otra edición de Bodas de sangre. Sus 152 páginas quedan en un volumen rígido con cantos tintados, pensado para conservarse, releerse y regalarse. No consta opción en Kindle ni en tapa blanda para llevarla en el móvil o en un bolsillo.",
+      "texto": "En este catálogo solo figura disponible en tapa dura, una presentación acorde con el acabado de cantos tintados y el uso como ejemplar de estantería o regalo. Con 152 páginas, no contempla edición electrónica ni audio en los datos registrados.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Bodas de sangre (Contemporánea | Narrativa) porque comparten título y autoría de Federico García Lorca; esta ficha corresponde a la edición especial con cantos tintados. También se acerca a La casa de Bernarda Alba (Contemporánea | Narrativa) por la autoría, aunque aquí una boda frustrada desencadena la tragedia.",
+      "texto": "Frente a La casa de Bernarda Alba (Contemporánea | Narrativa), de Federico García Lorca, comparte el conflicto familiar y el peso de las normas sociales, aunque aquí el arranque procede de una fuga nupcial en el bosque. Con Teatro completo (Obras Completas), de Federico García Lorca coincide en autoría, pero este título aísla una sola pieza de 152 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466337878",
         "isbn-9788466337854",
-        "isbn-9791370094300"
+        "isbn-9791387605872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b9710958202ba111",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

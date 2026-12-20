@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca narrativa contemporánea en castellano de Oscar Cásares con trasfondo de familia y crianza. Encaja con lectores de novelas de 289 páginas que quieren una historia situada; no encaja con quien espera un manual o un ensayo.",
+      "texto": "Oscar Cásares firma De donde venimos / Where We Come From: A novel como novela en castellano. Sus 289 páginas se mueven entre familia y crianza, narrativa contemporánea y novela histórica según la clasificación editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda según los formatos disponibles, sus 289 páginas ofrecen una lectura manejable para llevar y para anotar. Es un formato cómodo para leer seguido sin depender de dispositivos.",
+      "texto": "PRH Grupo Editorial edita De donde venimos / Where We Come From: A novel en tapa blanda. Son 289 páginas en castellano, sin otra opción registrada.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, De donde venimos / Where We Come From: A novel propone una sola firma, Oscar Cásares, y una historia en narrativa contemporánea. Se parecen en dirigirse a lectores de ficción actual y se diferencian en autoría y enfoque.",
+      "texto": "Cometas en el cielo / The Kite Runner, de Khaled Hosseini, comparte el título doble en castellano e inglés con De donde venimos / Where We Come From: A novel. Destierros / Exiles, de Gabriela Riveros, también usa título doble, aunque cambia el autor y el término central de origen por destierros.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749"
+        "isbn-9786073865692",
+        "isbn-9798890986542"
       ]
     }
   ],

@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todos los demonios del Cielo: La caída del cielo: Libro 2 (Romantasy), de Miriam Mosquera, encaja con lectoras y lectores jóvenes que buscan fantasía con romance en castellano. El título lo identifica como el Libro 2, así que quien no haya leído el primero empezará la historia a medias.",
+      "texto": "El título lo identifica como el n.º 2 y suma fantasía, romance y novela juvenil en 448 páginas. Quien empiece una serie desde cero o evite lo fantástico debería mirar antes el orden de lectura.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa dura, con 448 páginas. Ese formato protege mejor un volumen de saga que se relee y se guarda junto al primero.",
+      "texto": "Todos los demonios del Cielo: La caída del cielo: Libro 2 (Romantasy) se vende en tapa dura de Tubolsillo con 448 páginas, formato pensado para aguantar relecturas de una serie juvenil de fantasía y romance. La cubierta rígida también lo hace más presentable como regalo y más estable en la estantería junto a otros tomos. No hay Kindle ni audiolibro, así que quien lea solo en pantalla tendrá que pasar al papel para seguir el libro 2.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los cinco besos de la luna, de Miriam Mosquera, comparte autoría y el cruce entre amor y fantasía. Todos los demonios del Cielo: La caída del cielo: Libro 2 (Romantasy) se diferencia porque su título marca continuación, mientras el otro no anuncia número.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388108068"
       ]
     }
   ],

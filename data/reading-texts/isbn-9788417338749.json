@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una historia de la exploración espacial desde el mundo antiguo hasta el futuro extraterrestre. No encaja con quien quiere un cómic breve en tapa blanda, porque consta de 400 páginas y es tapa dura.",
+      "texto": "La evolución histórica de la exploración espacial, desde el mundo antiguo hasta las perspectivas de futuro extraterrestre, constituye el asunto de Historia de la exploración espacial: Del mundo antiguo al futuro extraterrestre (Ocio, entretenimiento y viajes). Roger D. Launius combina el estudio histórico con la divulgación científica, en una obra de 400 páginas dedicada a ese desarrollo temporal.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Grijalbo de Historia de la exploración espacial: Del mundo antiguo al futuro extraterrestre (Ocio, entretenimiento y viajes) sostiene 400 páginas pensadas para consulta y exposición en mesa. Al ser el único formato disponible en castellano, protege mejor el volumen de Roger D. Launius y funciona como regalo de historia y ciencia.",
+      "texto": "Historia de la exploración espacial: Del mundo antiguo al futuro extraterrestre (Ocio, entretenimiento y viajes) cuenta con 400 páginas en tapa dura. Grijalbo publicó esta edición en castellano el 2019-03-21, con el ISBN 9788417338749. La encuadernación corresponde al volumen de Roger D. Launius incluido en Ocio, entretenimiento y viajes.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "formato_edicion",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cazadores de estrellas: Una historia global de nuestra relación con el cosmos (Ciencia), este volumen de Roger D. Launius es Historia de la exploración espacial centrada en la exploración. Con Armas, gérmenes y acero: Breve historia de la humanidad en los últimos trece mil años comparte enfoque histórico amplio, pero uno trata del espacio y el otro de la humanidad.",
+      "texto": "Diario espacial, de Dallas Campbell, comparte con Historia de la exploración espacial: Del mundo antiguo al futuro extraterrestre (Ocio, entretenimiento y viajes) el espacio como asunto central. El primero anuncia una estructura de diario, mientras que Roger D. Launius plantea un recorrido histórico que parte del mundo antiguo y alcanza el futuro extraterrestre. La diferencia principal está entre la organización sugerida por un diario y una exposición histórica de amplio alcance temporal.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388387692",
-        "isbn-9788430628452"
+        "isbn-9791388023583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f3538cc2d817c4cd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

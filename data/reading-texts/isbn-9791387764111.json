@@ -1,39 +1,45 @@
 {
   "id": "isbn-9791387764111",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a adultos que estudian fundamentos, tecnologías y aplicaciones reales de datos e inteligencia artificial. No encaja con quien busque una introducción narrativa o una lectura alejada de la formación técnica.",
+      "texto": "Big data e inteligencia artificial se presentan desde fundamentos, tecnologías y aplicaciones reales. Beatriz Coronado García firma 235 páginas en castellano con Ra-ma S.a. Editorial y Publicaciones. La fecha editorial es 2025-05-06.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 235 páginas sobre fundamentos, tecnologías y aplicaciones reales. Esa extensión en papel se presta a alternar lectura y notas cuando un concepto técnico exige volver atrás y relacionarlo con una aplicación. No hay formato para llevarlo en el móvil ni para buscar términos en pantalla.",
+      "texto": "235 páginas en tapa blanda publica Ra-ma S.a. Editorial y Publicaciones para este título. No hay Kindle ni tapa dura entre los formatos disponibles. La edición está en castellano y fechada el 2025-05-06.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con ChatGPT e inteligencia artificial. IFCT0049 (FORMACION), de Beatriz Coronado García. Ambos abordan inteligencia artificial, pero este añade el tratamiento de datos y sus aplicaciones reales.",
+      "texto": "Inteligencia Artificial aplicada al comercio acota la inteligencia artificial al comercio, frente al planteamiento de fundamentos y aplicaciones reales de este libro. Los dos son de Beatriz Coronado García, con alcance distinto.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788411846080"
+        "isbn-9788410360808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6442c6c4b82a6297",
+  "fuente_hash": "551e7f76c0859148",
   "origen": "meta-web"
 }

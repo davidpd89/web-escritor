@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mosquito se dirige al público infantil interesado en la poesía y en las lecturas de extensión reducida. Sus 48 páginas permiten incorporarlo a momentos de lectura compartida, frente a quienes buscan novelas infantiles largas.",
+      "texto": "El mosquito, de Margarita del Mazo y Mariona Tolosa Sisteré, pertenece al ámbito infantil y está clasificado también como poesía. Sus 48 páginas lo sitúan entre los libros breves, frente a las novelas infantiles de mayor extensión. Encaja menos con quien busca una aventura larga dividida en numerosos capítulos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 48 páginas de la edición impresa durante el uso frecuente y permite compartir la lectura en papel. El formato Kindle facilita llevar el libro en un dispositivo compatible y acceder a él sin transportar el ejemplar físico.",
+      "texto": "El mosquito ofrece 48 páginas en tapa dura y también está disponible para Kindle. La tapa dura permite tener un ejemplar físico para compartir, prestar o regalar; Kindle facilita la lectura digital sin transportar el volumen. La edición en papel está publicada en castellano por Triqueta Verde, SLU.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tíos y Tías (AMOR DE FAMILIA) comparte con El mosquito la autoría de Margarita del Mazo y la orientación infantil. Mientras que el primero aborda la relación entre tíos y sobrinos mediante un álbum ilustrado, El mosquito pertenece al ámbito de la poesía infantil.",
+      "texto": "El mosquito comparte autoría con Las aventuras de Pérez 2 - Misión México: un esqueleto anda suelto (Peques), de Margarita del Mazo. La diferencia está en su orientación: El mosquito figura entre poesía y literatura infantil, mientras que el título afín anuncia una misión y un esqueleto suelto, elementos propios de una aventura. El primero tiene 48 páginas y cuenta también con Mariona Tolosa Sisteré como autora.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410438491"
+        "isbn-9788427255869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c19f533af90afcd3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5bde4564d3cf851c",
+  "origen": "copilot-web"
 }

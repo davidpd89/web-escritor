@@ -1,40 +1,41 @@
 {
   "id": "isbn-9791387925000",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes adultos que necesitan consultar la Ley General Tributaria comentada en su 10ª edición. No encaja con quien busca narrativa ni con quien solo necesita una introducción breve, porque suma 852 páginas.",
+      "texto": "Ley General Tributaria Comentada 10ª edición, de Lefebvre-El Derecho, pertenece a Colección Tribunal Supremo y se centra en esa ley tributaria comentada. Es una obra jurídica extensa, de 852 páginas, clasificada en derecho. La edición citada es la décima, dato que distingue esta versión de anteriores.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, formato de consulta en papel para un volumen de 852 páginas. No figura en Kindle ni en audiolibro, así que no sirve para buscar en pantalla ni para escuchar mientras se hace otra cosa.",
+      "texto": "852 páginas reúne Ley General Tributaria Comentada 10ª edición: Colección Tribunal Supremo en tapa blanda. Consta en castellano, con publicación editorial el 11 de marzo de 2026. No figura Kindle ni audiolibro entre los formatos de esta edición.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Código Civil Comentado 13ª EDICIÓN: Colección Tribunal Supremo en autoría, Lefebvre-El Derecho, y en ser un texto legal comentado de la misma colección. Se diferencia de Cuadernos de Litigación Tributaria 3ª Edición porque este se centra en la Ley General Tributaria.",
+      "texto": "Código Civil Comentado 13ª EDICIÓN: Colección Tribunal Supremo comparte colección y formato de código comentado, pero trata el Código Civil. Este volumen se limita a la Ley General Tributaria en su 10ª edición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388366291",
         "isbn-9791388366000"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d6c8e35a0ee6a2f",
+  "fuente_hash": "16db087b3729c2ac",
   "origen": "meta-web"
 }

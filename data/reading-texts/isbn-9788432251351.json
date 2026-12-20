@@ -1,43 +1,44 @@
 {
   "id": "isbn-9788432251351",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue asuntos de Política y actualidad y de Religión y espiritualidad desde la ficción de Santiago Roncagliolo, con tiempo para 336 páginas. No encaja con quien busca un manual práctico o una historia ajena a esos dos ámbitos.",
+      "texto": "Santiago Roncagliolo firma El pastor y los lobos (Biblioteca Breve), incluido en misterio y narrativa contemporánea. El contraste entre pastor y lobos del título marca su conflicto visible.",
       "evidencias": [
-        "categorias",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 336 páginas de Seix Barral aguantan bien la lectura con marcas y el préstamo. En Kindle, el mismo texto de El pastor y los lobos (Biblioteca Breve) se lleva completo en el móvil para leer entre trayectos.",
+      "texto": "Seix Barral recoge El pastor y los lobos (Biblioteca Breve), de Santiago Roncagliolo, en tapa blanda de 336 páginas y también en Kindle. La edición en castellano corresponde a 2026 y se incluye en misterio y narrativa contemporánea. La elección real está entre el volumen de Biblioteca Breve y la versión en Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Óscar y las mujeres (Hispánica), ambos firmados por Santiago Roncagliolo, pero El pastor y los lobos (Biblioteca Breve) se mueve en Política y actualidad y Religión y espiritualidad. Frente a Asalto evangélico. Una religión al servicio del poder: 6 (A fondo), coincide en el fondo sobre religión y poder, pero uno es novela y el otro es ensayo de fondo.",
+      "texto": "Óscar y las mujeres (Hispánica) comparte autor, Santiago Roncagliolo, pero pertenece a Hispánica. El pastor y los lobos (Biblioteca Breve) se distingue por esa colección y por la oposición entre pastor y lobos.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "titulo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788420413594",
-        "isbn-9788446059202"
+        "isbn-9788420413594"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c6808c0d2545ea6",
+  "fuente_hash": "d743931c18c91c5c",
   "origen": "meta-web"
 }

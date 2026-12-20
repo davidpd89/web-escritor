@@ -3,29 +3,40 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y anotar las 480 páginas de la edición impresa. Kindle facilita llevar la obra en el móvil y ajustar el tamaño de letra. El audiolibro permite distribuir la escucha entre desplazamientos o actividades cotidianas.",
+      "modulo": "para_quien",
+      "texto": "La casa de la alegría se dirige a lectores adultos que disfrutan de los clásicos y desean profundizar en la narrativa de Edith Wharton. Su extensión de 480 páginas encaja menos con quienes buscan una lectura breve o una introducción a la literatura mediante textos infantiles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Estío (13/20) y Las costumbres nacionales: 123 (Minus) permiten ampliar la lectura de la narrativa de Edith Wharton mediante obras diferentes. El segundo título aborda específicamente las dificultades de una familia enriquecida para acceder a las jerarquías sociales de Nueva York.",
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda permite disponer de las 480 páginas en castellano para leer y consultar en papel. Kindle evita transportar un volumen de esa extensión y facilita ajustar la tipografía. El audiolibro permite avanzar en la obra durante actividades que impiden mantener la atención sobre una página.",
       "evidencias": [
-        "afines_catalogo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La edad de la inocencia comparte con La casa de la alegría la autoría de Edith Wharton y permite ampliar el conocimiento de su producción narrativa. Las costumbres nacionales: 123 (Minus), también de la autora, ofrece una lectura centrada específicamente en las dificultades de una familia para acceder a las élites sociales.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370092597",
+        "isbn-9788411075824",
         "isbn-9788411782982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c27d2ec84a1972c",
+  "fuente_hash": "7ad876c6bcd6799f",
   "origen": "chatgpt-web"
 }

@@ -4,36 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las biografías y la historia contadas mediante el lenguaje del cómic. Se ajusta menos a quienes buscan una biografía convencional en prosa o prefieren los estudios históricos de carácter académico.",
+      "texto": "Ken Krimstein firma una obra en viñetas de 224 páginas vinculada a la biografía y la historia. Quien busque una novela solo en texto, sin dibujo, encontrará aquí otro tipo de lectura.",
       "evidencias": [
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 224 páginas y permite disfrutar de la composición gráfica sobre papel. Es un formato adecuado para alternar sesiones de lectura en casa con desplazamientos y conservar el ejemplar en una colección de cómics.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Che / Evita (Reservoir Gráfica) comparte con la obra de Ken Krimstein el interés por figuras históricas. La diferencia temática está en las personalidades que centran cada título, mientras que la autoría de Héctor Germán Oesterheld y Alberto Breccia ofrece otra aproximación al relato biográfico.",
+      "modulo": "que_formato_elegir",
+      "texto": "224 páginas en tapa blanda resultan manejables para leer y guardar sin el peso de un tomo rígido. Es el único formato disponible, así que la elección pasa por asumir el papel o esperar otra edición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788419940568"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "090fa723838716d5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9f372834ad55f6a0",
+  "origen": "meta-web"
 }

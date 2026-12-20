@@ -4,27 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores que buscan una historia de terror con atmósfera sombría y elementos de fantasía. El libro La planta de la atropina, de Sarah Read, está catalogado en Terror, por lo que se ajusta a quienes disfrutan de temáticas de horror y suspense. No resulta adecuado para lectores que prefieren lecturas ligeras o que evitan contenidos inquietantes.",
+      "texto": "Sarah Read pone una planta en el centro de La planta de la atropina, publicado por Dilatando Mentes Editorial. La atropina del título da la pista concreta del elemento que sostiene la amenaza en esta obra de terror.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con A ciegas: 51 (Noches Negras), de Josh Malerman, que comparte el tono oscuro y el enfoque en el horror psicológico. También guarda semejanzas con After God 7 (Shônen), de Sumi Eno, por su ambientación distópica y la presencia de elementos sobrenaturales, aunque este último se apoya más en la estética shônen y una trama de supervivencia. La principal diferencia radica en que Malerman se centra en el miedo interno, mientras que Eno combina ciencia ficción con terror.",
+      "texto": "Las partes defectuosas de mi cuerpo sitúa lo inquietante en el cuerpo, a juzgar por su título. Aquí el elemento señalado es vegetal, la planta de la atropina, y esa procedencia marca la diferencia de partida.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387690458",
-        "isbn-9791387962388"
+        "isbn-9791399223507"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e021f4f178addb82",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "origen": "meta-web"
 }

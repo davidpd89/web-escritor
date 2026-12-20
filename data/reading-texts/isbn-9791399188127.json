@@ -1,22 +1,22 @@
 {
   "id": "isbn-9791399188127",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a entrenadores y jugadores que buscan soluciones ofensivas concretas para superar defensas individuales. No se trata de una obra de divulgación científica ni de narrativa, sino de una guía práctica de estrategia deportiva.",
+      "texto": "Atacar defensas hombre a hombre es el problema táctico que ordena estas soluciones ofensivas. MC Sports lo publica como manual práctico, pensado para trabajar ese tipo de defensa en concreto.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la autoría colectiva de «Mindfulness en la actividad física y el deporte.», de Varios autores, pero mientras este aborda la psicología del rendimiento, el presente se centra exclusivamente en la ejecución táctica de ataque. La conexión temática con el ámbito deportivo es clara, aunque el enfoque aquí es netamente operativo.",
+      "texto": "Mindfulness en la actividad física y el deporte. también se mueve en el deporte, pero desde la atención plena aplicada a deportistas. Como atacar defensas hombre a hombre soluciones ofensivas, en cambio, se concentra en respuestas ofensivas ante una defensa determinada.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788491446309"
@@ -25,6 +25,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6fab2a88d5b00e7",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "fuente_hash": "fc9a82a3efd0c0c6",
+  "origen": "meta-web"
 }

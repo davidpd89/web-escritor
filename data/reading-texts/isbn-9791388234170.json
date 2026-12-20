@@ -4,18 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados tanto en la narrativa juvenil como en la expresión poética. Esa confluencia de intereses lo sitúa fuera de las preferencias de quienes buscan exclusivamente lecturas informativas o materiales de formación.",
+      "texto": "Donde aún respira tu nombre se dirige al público juvenil interesado tanto en la narrativa como en la poesía. Su doble orientación literaria lo diferencia de las lecturas destinadas exclusivamente a quienes buscan textos informativos, divulgación científica o formación académica.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite recorrer sus 256 páginas en papel, marcar fragmentos y conservar anotaciones junto al texto. La edición Kindle facilita llevar la obra en un dispositivo móvil y ajustar el tamaño de letra según las preferencias de lectura.",
+      "texto": "La tapa blanda ofrece una edición de 256 páginas en castellano que permite conservar el ejemplar y señalar fragmentos literarios sobre el papel. El formato Kindle facilita la lectura durante los desplazamientos, permite ajustar el tamaño de letra y evita transportar el volumen físico.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Por autoría, la comparación más directa es con Lágrimas Errantes, también de Javier Imaz Fandos. En cuanto a la combinación de intereses literarios, Donde aún respira tu nombre se aproxima a Palabras en Sinfonía: Casi Poesía y Relatos, de Bernardo Pérez de Buerres Ramírez, aunque el primero presenta una orientación juvenil y el segundo identifica expresamente los relatos en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387715984",
+        "isbn-9798397217422"
       ]
     }
   ],

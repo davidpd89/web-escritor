@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eynhallow, de Tim Mcgregor, está diseñado para adultos que prefieren historias de terror con un tono oscuro. La obra no ofrece indicios de contenido infantil o juvenil al frente, por lo que lectores en edad escolar o amantes de la fantasía ligera encontrarán una atmósfera demasiado pesada.",
+      "texto": "Eynhallow, de Tim Mcgregor, pertenece al ámbito del terror y aparece descrito editorialmente dentro del misterio. Su edición en castellano corre a cargo de Dilatando Mentes Editorial, por lo que se sitúa entre las lecturas de terror publicadas por este sello.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con «After God 7 (Shônen)», de Sumi Eno, ambos comparten una visión distópica o perturbadora, aunque Eynhallow se manifiesta como novela de terror en tapa blanda frente al cómic apocalíptico. Frente a «25 días hasta Navidad», de Per Jacobsen, la diferencia de tono es radical: aquí no hay un thriller de adviento festivo, sino una atmósfera inquietante propia del género terrorífico.",
+      "texto": "El dia de la puerta, de Laurel Hightower, comparte con Eynhallow la clasificación de terror y el sello Dilatando Mentes Editorial. Son obras de autores diferentes, aunque pertenecen a la misma selección editorial. 4 dormitorios con piscina, de Inés Galiano, constituye otra referencia asociada a Eynhallow dentro del catálogo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427055063",
-        "isbn-9791387962388"
+        "isbn-9791399118391",
+        "isbn-9788412958409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "337a62f5be8089a1",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "origen": "copilot-web"
 }

@@ -1,45 +1,46 @@
 {
   "id": "isbn-9781291066289",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la colección de Victor Manuel Ayala Milla y busca concretamente el tomo VIII. Son 32 páginas en castellano, un manual breve incluido en ciencia, por lo que no encaja con lectores que buscan relato, ensayo general o autoayuda.",
+      "texto": "Victor Manuel Ayala Milla alcanza el tomo VIII de enfermería nefrológica en esta entrega del compendio. El tomo IX viene después, mientras que el tomo V queda varias entregas atrás.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Compendio de enfermeria nefrologica tomo VIII con 32 páginas se maneja como apunte y permite anotaciones al margen. Es el único formato, editado por Lulu.com.",
+      "texto": "Compendio de enfermeria nefrologica tomo VIII, de Victor Manuel Ayala Milla, lleva el ISBN 9781291066289 en tapa blanda de Lulu.com. Son 32 páginas en castellano, publicadas el 7 de septiembre de 2012. Tiene una página menos que los tomos V y IX de la serie.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
+        "autores",
+        "isbn13",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte serie y autor con Compendio de enfermeria nefrologica tomo II y Compendio de enfermeria nefrologica tomo III, de Victor Manuel Ayala Milla. Si buscas otro volumen correlativo lo encontrarás ahí; Antropologia y cuidados enfermeros en hemodialisis, también de Ayala Milla, ofrece otro enfoque dentro de hemodiálisis.",
+      "texto": "Compendio de enfermeria nefrologica tomo IX sigue a este tomo VIII en la serie de Victor Manuel Ayala Milla. Compendio de enfermeria nefrologica tomo V queda tres entregas antes, con la misma materia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781291083309",
-        "isbn-9781291063257",
-        "isbn-9781291064124"
+        "isbn-9781291062717",
+        "isbn-9781291066296"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c99cfad63634a06c",
+  "fuente_hash": "2270f2fb29241f13",
   "origen": "meta-web"
 }

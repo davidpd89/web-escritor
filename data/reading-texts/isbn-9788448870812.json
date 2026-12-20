@@ -4,47 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños pequeños que disfrutan de Bluey y de explorar libros mediante elementos desplegables. Sus 10 páginas ofrecen una experiencia de juego visual más que una lectura extensa para quienes ya buscan historias con mayor desarrollo narrativo.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "El juego consiste en abrir las páginas y observar cómo los elementos desplegables adquieren volumen. El formato pop-up permite alternar la exploración visual con la manipulación del libro, preferiblemente con ayuda adulta cuando el niño todavía no controla sus movimientos.",
+      "texto": "Pequeñas manitas nombra en el título a quien va dirigido este libro juguete de Bluey, en libro de cartón de Beascoa. Con 10 páginas y desplegables pop-up, no sirve para quien ya lee cuentos largos por su cuenta.",
       "evidencias": [
         "titulo",
         "edicion",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición física de cartón y tapa dura conserva el funcionamiento tridimensional de los desplegables. Sus 10 páginas ofrecen una superficie rígida para la exploración infantil, aunque los mecanismos de papel requieren más cuidado que las páginas convencionales de cartón.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Bluey ¡Wackadoo! Palabras y sonidos de Bluey - libro sonoro con 30 botones para oír palabras y sonidos - PI kids (Apple sound book) comparte la propuesta de juego interactivo con los mismos personajes. Mientras el libro sonoro permite explorar palabras y sonidos mediante botones, este volumen centra el juego en la aparición de figuras tridimensionales al abrir las páginas.",
+      "modulo": "como_se_utiliza",
+      "texto": "Abrir cada una de las 10 páginas despliega el pop-up y convierte la mirada en sorpresa visual. Conviene acompañar la apertura y el cierre para cuidar los desplegables de cartón y enseñar a pasar página sin tirar.",
       "evidencias": [
         "titulo",
-        "afines_catalogo"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "10 páginas en libro de cartón, catalogado en tapa dura, aguantan manos pequeñas mejor que un álbum fino. Es el único formato disponible de Beascoa, para manipular y mirar en casa, no para llevar como cuento de mochila.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bluey. Libro juguete - ¿Dónde está Bluey? (edición en español): Busca y encuentra (Pequeños curiosos) pide buscar en las ilustraciones. El gran libro Pop-up apuesta en cambio por desplegar escenas al abrir.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9798384602934"
+        "isbn-9788448872823",
+        "isbn-9788448867775",
+        "isbn-9788448870355",
+        "isbn-9788448867492",
+        "isbn-9788448870973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c22c8846513bb27c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

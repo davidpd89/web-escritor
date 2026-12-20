@@ -1,43 +1,49 @@
 {
   "id": "isbn-9788410677395",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores que buscan debatir los conflictos ligados a la sostenibilidad desde una perspectiva económica y política. Quienes prefieran relatos narrativos o introducciones muy breves sin desarrollo argumental encontrarán una propuesta menos alineada. Lo firman Anja Baumeister y Klaus-W. West dentro de la colección INVESTIGACION Y DEBATE.",
+      "texto": "Anja Baumeister y Klaus-W. West firman ¿De quién es el futuro?: Cómo afrontar los conflictos en torno a la sostenibilidad (INVESTIGACION Y DEBATE). Interesa a quien sigue el debate sobre sostenibilidad y sus conflictos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Sostenibilidad y conflicto son los dos ejes que anuncia el subtítulo de ¿De quién es el futuro? La colección INVESTIGACION Y DEBATE lo sitúa en discusión argumentada, no en manual técnico.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 224 páginas ofrecen una extensión manejable para subrayar y transportar en mochila o bolso. Al no figurar edición digital ni audiolibro en el catálogo, no cubre la lectura en lector electrónico ni la escucha.",
+      "texto": "224 páginas en tapa blanda tiene ¿De quién es el futuro?: Cómo afrontar los conflictos en torno a la sostenibilidad (INVESTIGACION Y DEBATE), de Anja Baumeister y Klaus-W. West, en Los Libros de la Catarata. La fecha registrada es 2026-11-30 y no consta Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con A toda máquina: China y la gran carrera por el futuro, de Dan Wang, comparte el peso de los debates contemporáneos sobre desarrollo y futuro, aunque se centra en los conflictos en torno a la sostenibilidad. Frente a Adios capitalismo: 9 (Papeles de Trabajo), de Agustin V Startari, mantiene la dimensión económica y política, pero con un planteamiento distinto.",
+      "texto": "El futuro de Europa: Cómo decrecer para una reindustrialización urgente (Imago Mundi) también pregunta por el futuro, desde el decrecimiento europeo. Baumeister y West lo plantean como conflicto en torno a la sostenibilidad.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410424470",
-        "isbn-9798215871898"
+        "isbn-9788423366415"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb95432223687a7a",
-  "origen": "gemini-web"
+  "fuente_hash": "4f178d72d7869d7f",
+  "origen": "meta-web"
 }

@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de aventuras históricas que disfrutan siguiendo historias desarrolladas a lo largo de varias entregas. El título lo identifica como el n.º III de Tiempo de Espadas, un aspecto que conviene considerar si se buscan novelas independientes.",
+      "texto": "480 páginas de novela histórica y aventuras firma Matthew Harffy, y el título lo identifica como el n.º III de Tiempo de Espadas. Quien quiera empezar una serie desde el principio debería tener en cuenta ese lugar en la secuencia.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 480 páginas en tapa dura conforman un volumen pensado para sesiones de lectura prolongadas. La cubierta rígida favorece la conservación del ejemplar y su colocación junto a otras entregas de la serie.",
+      "texto": "480 páginas y tapa dura hacen de El día del juicio final: Tiempo de Espadas III un volumen pensado para quedarse en casa más que para cargar a diario. La cubierta rígida protege un tomo largo si se relee o se presta. Es el único formato disponible, así que el peso en papel forma parte de la decisión.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
@@ -23,5 +25,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "416cff7de6929d48",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

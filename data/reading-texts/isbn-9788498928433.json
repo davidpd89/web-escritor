@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a quien quiera leer historia sobre Stalingrado en 472 páginas firmadas por Antony Beevor. Quien busque una panorámica de toda la guerra o una novela bélica encontrará un enfoque más concreto.",
+      "texto": "Antony Beevor centra Stalingrado en el episodio histórico que nombra el título, dentro de la clasificación de historia. Editorial Crítica lo presenta como obra histórica, no como novela ambientada en Stalingrado. Sus 472 páginas delimitan un estudio extenso de ese único foco.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la opción en papel para sus 472 páginas y facilita subrayar o consultar pasajes. El Kindle reduce el bulto y permite llevarlo junto a otros títulos en el mismo aparato.",
-      "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Crítica publica Stalingrado, de Antony Beevor, en tapa blanda con 472 páginas en castellano. Kindle es la otra opción disponible, sin audiolibro, con fecha de publicación registrada de 2015-05-19. Impreso y digital recogen el mismo estudio clasificado como historia y centrado en Stalingrado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El Día D (Biblioteca Antony Beevor) comparte autor y materia histórica con Stalingrado. Se diferencian por el episodio que anuncia cada título y por centrarse en lugares distintos.",
+      "texto": "Ardenas 1944: La última apuesta de Hitler, de Antony Beevor, fija otro escenario, un año y a Hitler en su título. Stalingrado concentra en cambio su foco en el lugar que da nombre al libro. La guerra civil española desplaza además a Beevor hacia el conflicto español que anuncia ese otro título.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408105947"
+        "isbn-9788416771202",
+        "isbn-9788491998853",
+        "isbn-9788484327059"
       ]
     }
   ],

@@ -1,47 +1,52 @@
 {
   "id": "isbn-9788473992510",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que sigan la situación social, política y económica de España en 2026. Quien busque una lectura breve o narrativa encontrará un informe de 432 páginas de Agustín Blanco y Sebastián Mora sobre incertidumbre, desigualdad y malestar.",
+      "texto": "Incertidumbre, polarización social, vivienda e inmigración aparecen entre los asuntos de Informe España 2026: 33, de Agustín Blanco y Sebastián Mora. También trata trabajo, cuidados, digitalización y España vaciada.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de análisis sobre polarización social, digitalización, vivienda, inmigración, cuidados y deterioro de la experiencia laboral. También aborda descarbonización, declive demográfico, discapacidad y el paso hacia una sociedad postsalarial.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cambio de época y erosión de consensos posteriores a la Segunda Guerra Mundial enmarcan Informe España 2026: 33. Descarbonización, Ayuda Oficial al Desarrollo y discapacidad forman parte de ese recorrido por España en 2026.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, manejable para subrayar y consultar un informe de 432 páginas por apartados. Es la opción indicada para estudiarlo en papel y volver a datos o argumentos concretos sin cargar una encuadernación rígida.",
+      "texto": "432 páginas suma Informe España 2026: 33, de Agustín Blanco y Sebastián Mora, en tapa blanda. Universidad Pontificia Comillas lo publica en castellano con fecha editorial de 2026-11-27. Los formatos disponibles se reducen a esa edición, sin Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a A toda máquina: China y la gran carrera por el futuro, de Dan Wang, por mirar procesos económicos y políticos de alcance amplio. Se diferencia porque Informe España 2026: 33 concentra el análisis en la sociedad española, su organización territorial y sus consensos políticos, económicos y sociales.",
+      "texto": "Desajustes en el mercado de la vivienda en España: Causas económicas y consecuencias sociales (Monografías) se concentra en la vivienda como problema económico y social. Informe España 2026: 33 incluye la vivienda dentro de un panorama más amplio de incertidumbre y malestar.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410424470"
+        "isbn-9788419751140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "738f599bebbc261d",
+  "fuente_hash": "0fc543973b3c63d9",
   "origen": "meta-web"
 }

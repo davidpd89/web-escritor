@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo, economía y política interesados en cómo el tamaño condiciona el futuro de una nación, en 240 páginas de Miguel Anxo Bastos. No encaja con quien busque ficción o consejos prácticos de gestión empresarial.",
+      "texto": "El tamaño de las naciones y su relación con el futuro político y económico centran Lo pequeño es posible: Cómo el tamaño define el futuro de una nación. Miguel Anxo Bastos plantea un ensayo para adultos interesados en economía, organización territorial y política. Su enfoque resulta menos adecuado para quienes buscan una narración histórica o una guía práctica de gestión empresarial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura conviene para conservar y subrayar un ensayo de 240 páginas en casa. El Kindle facilita buscar y llevar el texto en desplazamientos, y el audiolibro permite seguir el argumento escuchando.",
+      "texto": "Con 240 páginas, Lo pequeño es posible: Cómo el tamaño define el futuro de una nación está disponible en tapa dura, Kindle y audiolibro. La tapa dura permite conservar y consultar el ensayo en papel; Kindle facilita llevarlo en un dispositivo de lectura, mientras que el audiolibro permite seguir sus argumentos mediante la escucha.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A toda máquina: China y la gran carrera por el futuro comparte con Lo pequeño es posible: Cómo el tamaño define el futuro de una nación el interés por las relaciones entre economía, países y perspectivas de futuro. Dan Wang sitúa su obra en China y su carrera por el futuro; Miguel Anxo Bastos centra la suya en la influencia del tamaño de una nación. Ambos permiten aproximarse a cuestiones económicas desde escalas distintas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b905b5e743f3d3b",
-  "origen": "meta-web"
+  "fuente_hash": "c24d34a331029911",
+  "origen": "copilot-web"
 }

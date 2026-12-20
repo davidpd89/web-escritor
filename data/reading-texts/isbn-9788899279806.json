@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan una aventura breve situada en Madrid y pensada para la escuela, también para quien practica castellano con apoyo de audio descargable. Tiene 96 páginas y firma de Blanca Cortázar; quien quiera una novela extensa, con muchos capítulos y una trama larga, encontrará una lectura corta y escolar.",
+      "texto": "Madrid, ¡qué aventura! Ediz. per la scuola. Con File audio per il download combina narrativa juvenil de aventuras con una edición destinada al ámbito escolar. Blanca Cortázar sitúa Madrid en el centro del título y presenta una lectura en castellano acompañada de un archivo de audio descargable.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Liberty en castellano, y el título anuncia archivo de audio para descargar. Sus 96 páginas lo hacen ligero para la mochila y para trabajar en clase en papel, mientras el audio permite escuchar la aventura de Madrid sin depender solo de la lectura.",
+      "texto": "Las 96 páginas de Madrid, ¡qué aventura! Ediz. per la scuola. Con File audio per il download corresponden a una edición en tapa blanda de Liberty. El título incluye una referencia expresa a un archivo de audio descargable, que complementa el libro impreso. Esta edición en castellano se publicó en abril de 2019.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Ahora llega el silencio por dirigirse también a lectores juveniles. Frente a Acero y magia 1 - El aprendiz de Argéntea, cuyo título anuncia magia, este sitúa la aventura en Madrid y se presenta para la escuela.",
+      "texto": "Capitanes intrépidos (Zenda-Edhasa) comparte con Madrid, ¡qué aventura! Ediz. per la scuola. Con File audio per il download su orientación hacia las aventuras. La diferencia está en el planteamiento editorial: la obra de Blanca Cortázar identifica Madrid como escenario y anuncia una edición escolar con audio descargable, mientras que la de Rudyard Kipling pertenece a Zenda-Edhasa.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791387517175",
-        "isbn-9788417922283"
+        "isbn-9788435055840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e82ac5b629d2d187",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

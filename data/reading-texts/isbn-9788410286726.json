@@ -1,44 +1,47 @@
 {
   "id": "isbn-9788410286726",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el sentido religioso de la Navidad y en sus signos, a partir de lo que propone La navidad - signos y significados de Varios autores. No encaja con quien busque una novela navideña o un relato de ficción, porque el libro se sitúa en religión y espiritualidad.",
+      "texto": "Los signos y significados de La navidad centran este libro colectivo de Varios autores en Ediciones Alfar, ubicado en religión y espiritualidad. Sus 230 páginas en castellano lo plantean como lectura temática sobre esa celebración, no como relato ni como manual práctico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única edición disponible de La navidad - signos y significados de Varios autores es en tapa blanda, en castellano y con 230 páginas. Ese formato y esa extensión permiten leer el libro por partes, volviendo a cada signo y a su significado sin cargar con un volumen pesado. Al tratar religión y espiritualidad, funciona como libro de consulta en casa durante el tiempo de Navidad.",
+      "texto": "230 páginas en tapa blanda forman la edición de Alfar Editorial de La navidad - signos y significados, en castellano y con fecha 2026-11-25. No consta tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "idioma",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "edicion",
+        "titulo",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Al paso de leon xiv, de Varios autores, La navidad - signos y significados de Varios autores se centra en los signos y significados de la Navidad. Frente a El camino de la corresponsabilidad, de Varios autores, comparte autoría colectiva y tema religioso, pero aborda una festividad concreta en lugar de un camino de corresponsabilidad.",
+      "texto": "Evangelio según san Mateo (Comprender la palabra) se concentra en un texto evangélico concreto. La navidad - signos y significados toma como objeto una celebración y su carga simbólica, mientras Escuchar plantea un tema más amplio desde el título.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419797506",
-        "isbn-9788419797513"
+        "isbn-9788419797568",
+        "isbn-9788422024361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc681eccb4e87701",
+  "fuente_hash": "df1d57e6bca8cd14",
   "origen": "meta-web"
 }

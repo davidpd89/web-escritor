@@ -4,7 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que conocen el romance de Romeo y Julieta y quieren verlo traído al presente con humor generacional. Quien busque el texto teatral sin dibujo ni referencias a la cultura pop encontrará aquí otra forma de acercarse a la historia.",
+      "texto": "Quienes buscan una relectura ilustrada y satírica del drama amoroso encuentran en Romeo y Julieta: Amantes con mala estrella un cruce entre clásicos y códigos actuales. Eliana Albertini mezcla diálogos vinculados a Shakespeare con referencias a la cultura pop y la astrología. Sus 160 páginas privilegian el chiste generacional sobre la solemnidad trágica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una variación gráfica sobre familias enfrentadas y amores imposibles resume lo que propone este título entre Romance y Cómic y novela gráfica. El dibujo irreverente actúa como contrapunto cómico frente a la exageración sentimental de los personajes. Funciona como parodia contemporánea más que como restitución filológica.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,39 +22,33 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Romeo y Julieta: Amantes con mala estrella revisita el amor imposible y las familias enfrentadas en formato de cómic. Eliana Albertini mezcla diálogos de Shakespeare con astrología y códigos actuales.",
+      "modulo": "que_formato_elegir",
+      "texto": "Salamandra edita Romeo y Julieta: Amantes con mala estrella en Tapa dura de 160 páginas y en formato Kindle. La encuadernación rígida de la edición en castellano de 2027-02-04 acompaña el trabajo gráfico de página completa, mientras Kindle ofrece la alternativa digital. No se contemplan tapa blanda ni audiolibro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 160 páginas se conservan mejor si el cómic se relee o se regala. En Kindle se lee en pantalla, útil para llevarlo en el móvil, aunque el dibujo se aprecia en un soporte distinto al papel.",
-      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a A Business Proposal nº 08: 8 (Manhwa), de Narak, Perilla, Haehwa, este título parte de Romeo y Julieta y no de una serie numerada de manhwa. Frente a Abandonados (Sillón Orejero), de Dani Rovira, Tirso Cons, David Muñoz, comparte el terreno gráfico, pero aquí el eje es un romance trágico revisitado.",
+      "texto": "Frente a Shino y Ren nº 02: 2 (Manga Yuri), que desarrolla una relación ya establecida en formato seriado, Romeo y Julieta: Amantes con mala estrella se apoya en el choque de bandos y la sátira del canon dramático. Con Bluer than love 04 comparte el protagonismo juvenil y el peso de los afectos, pero sustituye la progresión pausada por el gag cultural. Su formato autoconclusivo de 160 páginas la distingue de las entregas numeradas.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387781552",
-        "isbn-9788410332720"
+        "isbn-9791388545245",
+        "isbn-9788467984583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "77cf69099cf0092e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

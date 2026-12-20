@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Quino interesados en Felipe dentro de Los amigos de Mafalda. Sus 192 páginas no encajan con quien busca un volumen centrado solo en Mafalda.",
+      "texto": "Felipe protagoniza Lo mejor de Felipe (Los amigos de Mafalda), de Quino, en 192 páginas. Los amigos de Mafalda indica que el foco está en un personaje del grupo, no en Mafalda como centro único.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa dura y en Kindle. La tapa dura protege las 192 páginas para guardar o regalar; Kindle permite llevarlo en el móvil o en un lector.",
+      "texto": "Lo mejor de Felipe (Los amigos de Mafalda) sale en tapa dura de Lumen con 192 páginas de Quino, fechado el 2026-02-12. Kindle ofrece en digital ese recopilatorio centrado en Felipe, frente al impreso en castellano de Los amigos de Mafalda. Tapa blanda y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "autores",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo mejor de Susanita (Los amigos de Mafalda), de Quino, cambia el personaje central a Susanita, mientras este volumen se titula por Felipe. Lo mejor de Mafalda pone a Mafalda en el título, frente a Los amigos de Mafalda como marco de Felipe.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426433602",
+        "isbn-9788426431394"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ffbbf53691a8df7a",
+  "fuente_hash": "6d1e5237ac0538e9",
   "origen": "meta-web"
 }

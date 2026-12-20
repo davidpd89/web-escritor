@@ -1,36 +1,42 @@
 {
   "id": "isbn-9788420650968",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren leer a Adam Smith en una edición amplia de 816 páginas centrada en los Libros I-II-III y una selección de los Libros IV y V. No encaja con quien busca una introducción breve a la economía.",
+      "texto": "Adam Smith presenta en La riqueza de las naciones una obra de economía cuya edición reúne los Libros I, II y III y una selección de los Libros IV y V. Sus 816 páginas permiten identificarla como una edición extensa, con una organización por libros que conviene tener en cuenta al elegir qué partes de la obra se quieren leer.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Alianza Editorial protege un volumen de 816 páginas pensado para quedarse en casa, consultarse y releerse con el lomo apoyado. Es la única opción recogida, así que no ofrece la comodidad de llevarlo en el móvil ni de buscar pasajes en pantalla. Para estudio continuado en mesa, el papel rígido aguanta mejor el uso.",
+      "texto": "Alianza Editorial publica este volumen en tapa dura, con 816 páginas en castellano. La edición pertenece a El libro de bolsillo - Ciencias sociales y se publicó el 21 de marzo de 2011. El contenido anunciado comprende íntegros los Libros I, II y III, además de una selección de los Libros IV y V.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La riqueza de las naciones (Ampliada), también de Adam Smith, pero esta edición precisa qué libros incluye y cuáles selecciona. Frente a La mano invisible (Serie Great Ideas), aquí el alcance es mucho mayor por extensión y contenido anunciado.",
+      "texto": "La riqueza de las naciones (Ampliada) comparte con esta edición la obra económica de Adam Smith, pero presenta una denominación editorial diferente. El volumen de Alianza Editorial tiene 816 páginas y especifica que reúne los Libros I, II y III y una selección de los Libros IV y V. Esa delimitación permite distinguir su contenido anunciado del título Ampliada.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788430601011",
         "isbn-9798656057806",
         "isbn-9798174107830"
       ]
@@ -38,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b4ae6a638f76a8c",
-  "origen": "meta-web"
+  "fuente_hash": "94a8fa4d6ad67057",
+  "origen": "copilot-web"
 }

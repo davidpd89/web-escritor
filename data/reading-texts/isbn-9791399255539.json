@@ -1,44 +1,44 @@
 {
   "id": "isbn-9791399255539",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "2027: Cielo y Tierra: Anuario de Ciclos se dirige a lectores adultos interesados en publicaciones sobre espiritualidad y ciclos anuales. Su planteamiento como anuario lo distingue de una novela o de un manual de ejercicios. Con 150 páginas, ofrece una extensión relativamente breve para quienes prefieren consultar una publicación temática en papel.",
+      "texto": "Consultar un Anuario de Ciclos para 2027 titulado Cielo y Tierra es la propuesta de Varios autores. Editorial Ecosofía lo incluye en Religión y espiritualidad. Su publicación editorial es 2026-10-01.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "2027: Cielo y Tierra: Anuario de Ciclos se publica en tapa blanda, con 150 páginas en castellano. Es una edición física que permite consultar el contenido y volver a sus páginas sin depender de un dispositivo electrónico. Su extensión facilita llevarlo en una bolsa o mantenerlo a mano como publicación de consulta.",
+      "texto": "150 páginas en tapa blanda forman el Anuario de Ciclos de Editorial Ecosofía. Corresponde a 2027: Cielo y Tierra y su publicación editorial es 2026-10-01. No hay otro formato disponible.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "2027: Cielo y Tierra: Anuario de Ciclos puede compararse con El camino de la corresponsabilidad y Corintios XIII - num.199 (julio-septiembre 2026), ambos de Varios autores. Comparten el ámbito de las publicaciones colectivas vinculadas a cuestiones espirituales o religiosas. La diferencia está en el enfoque: el primero se presenta como anuario de ciclos, mientras que Corintios XIII aborda la teología de la caridad.",
+      "texto": "Evangelio según san Mateo (Comprender la palabra) se centra en san Mateo, frente al Anuario de Ciclos de Cielo y Tierra. La biblia. Escrutad las Escrituras (Al cromo) remite a la biblia, no a los ciclos de 2027.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788484407874",
-        "isbn-9788419797513"
+        "isbn-9788422024361",
+        "isbn-9788422023951"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d29c71ba958f435",
-  "origen": "copilot-web"
+  "fuente_hash": "d5e683b9bc1458c7",
+  "origen": "meta-web"
 }

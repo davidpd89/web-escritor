@@ -4,30 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y thriller que aceptan una novela larga, de 600 páginas, de Anders de la Motte. El título lo identifica como el n.º 3, dato a tener en cuenta si se prefiere empezar una serie por el principio.",
+      "texto": "El misterio y thriller policial sostiene el interés de quien busca una trama extensa de 600 páginas. No encaja con lectores que prefieren piezas breves o relatos sin tensión criminal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte terreno de thriller con 25 días hasta Navidad, de Per Jacobsen, presentado como thriller de adviento. Se diferencia en autoría y en que el título de Anders de la Motte lo identifica como el n.º 3, además de sus 600 páginas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Edición en tapa blanda de Editorial Planeta pensada para afrontar sus 600 páginas en sesiones largas. Kindle aligera el transporte en pantalla y audiolibro permite escuchar el caso de Anders de la Motte en desplazamientos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788427055063"
+        "autores"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9ea196b6e9b4253",
-  "origen": "meta-web"
+  "fuente_hash": "1a8f87e2d28d9095",
+  "origen": "gemini-web"
 }

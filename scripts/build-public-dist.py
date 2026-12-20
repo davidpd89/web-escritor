@@ -54,6 +54,7 @@ PUBLIC_DIR_PREFIXES = (
     "comunidad/",
     "convocatorias-escritores/",
     "cuaderno/",
+    "david-porto-diaz/",
     "editoriales/",
     "empieza-aqui/",
     "fragmento/",

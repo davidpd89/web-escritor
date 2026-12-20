@@ -4,48 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de la fantasía y las aventuras con un protagonista joven como Diamante. Sus 400 páginas y el ambiente del Londres victoriano lo alejan de quien busca un cuento breve o una historia situada en el presente.",
+      "texto": "Diamante y el Londres victoriano sostienen una fantasía clásica centrada en el bien, la generosidad y el destino. George MacDonald plantea un recorrido donde el vínculo con el Viento del Norte marca el pulso del relato.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es una edición limitada en tapa dura con cantos pintados, publicada por Atico de los Libros. Reúne en 400 páginas en castellano la historia de Diamante y su amistad con el Viento del Norte.",
+      "texto": "Cantos pintados y tapa dura distinguen esta tirada limitada de Atico de los Libros, fechada el 30 de noviembre de 2026. Reúne 400 páginas en castellano para una obra asociada a George MacDonald.",
       "evidencias": [
         "titulo",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa dura de esta edición limitada con cantos pintados, pensada para quien quiere conservar el ejemplar o regalarlo. Con 400 páginas, la cubierta rígida protege mejor el lomo en relecturas y en préstamos a lectores jóvenes. Para llevarlo a diario resulta menos práctico que un volumen ligero, así que encaja sobre todo en lectura en casa y en estantería.",
+      "texto": "Tapa dura define la presentación disponible en el catálogo para este título de 400 páginas. La edición de Atico de los Libros se identifica con el código 9791387592370 en castellano.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Abril Abremundos 1 - El bosque susurrador, de Mar Benegas, por la combinación de magia y aventuras para lectores jóvenes. Más allá del viento del norte (edición limitada en tapa dura con cantos pintados) se sitúa en el Londres victoriano y sigue a Diamante junto al Viento del Norte, mientras que el otro abre una serie con Abril como protagonista.",
+      "texto": "A diferencia de Tercer viaje al Reino de la Fantasía, aquí el fantástico nace del Londres victoriano y del diálogo con el Viento del Norte, no de un viaje guiado por Geronimo Stilton. Respecto a Los Héroes del Tiempo 1. Un viaje peligroso (La isla del tiempo), prioriza una alegoría moral sostenida en 400 páginas frente a la aventura seriada.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791387972936"
+        "isbn-9788408081210",
+        "isbn-9788408299240"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "10ba9111b9d42485",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

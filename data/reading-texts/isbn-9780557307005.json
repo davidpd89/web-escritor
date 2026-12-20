@@ -1,40 +1,42 @@
 {
   "id": "isbn-9780557307005",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teoría del Estado, de Teresa M.G. Da Cunha Lopes y Ma. Elena Pineda Solorio, encaja con quien estudia o trabaja en derecho y quiere una base conceptual del Estado. No encaja con quien busca novela, divulgación ligera o un manual práctico de casos.",
+      "texto": "Teresa M.G. Da Cunha Lopes y Ma. Elena Pineda Solorio firman Teoría del Estado. Su asunto es el Estado como objeto de estudio jurídico, adecuado para quien cursa o consulta materias de derecho público.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 234 páginas. Ese volumen se lleva bien en mochila para clase o despacho y permite subrayar sin miedo.",
+      "texto": "234 páginas en tapa blanda publicó Lulu.com en 2011 para Teoría del Estado. Es la única presentación registrada, sin alternativa electrónica en la ficha.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Si lo comparas con Ensayos sobre Derecho Comparado y Constitución, de Oscar Cruz Barney, Lucio Pegoraro, Teresa M.G. Da Cunha Lopes, comparten autora y materia jurídica, pero este es un texto introductorio y aquel reúne ensayos comparados. Con La protección jurídica de las expresiones culturales tradicionales en México, el enfoque es más sectorial sobre propiedad intelectual.",
+      "texto": "Justicia, Libertades y Derechos aborda justicia y libertades, mientras que Teoría del Estado concentra su título en el Estado. Ambos comparten a Teresa M.G. Da Cunha Lopes en la autoría, pero este volumen suma a Ma. Elena Pineda Solorio como coautora.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781300599067"
+        "isbn-9781257071142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f7f165ee20867db",
+  "fuente_hash": "f96e63fa2d7c1e3d",
   "origen": "meta-web"
 }

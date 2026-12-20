@@ -1,45 +1,42 @@
 {
   "id": "isbn-9789879871119",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "All Black Cuaderno (LIBRETAS ARTÖSTICAS) está orientado a quienes buscan un cuaderno físico relacionado con el ámbito artístico. Sus 128 páginas y su encuadernación en tapa dura lo diferencian de las publicaciones breves en rústica. No responde a la búsqueda de una novela con argumento, personajes y desarrollo narrativo.",
+      "texto": "All Black Cuaderno (LIBRETAS ARTÖSTICAS), de Varios autores, se presenta como cuaderno dentro de LIBRETAS ARTÖSTICAS. Interzona lo incluye en arte y diseño, con el cuaderno como objeto central.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "All Black Cuaderno (LIBRETAS ARTÖSTICAS) se comercializa en tapa dura, con 128 páginas. Esta encuadernación aporta una cubierta rígida para proteger el cuaderno durante su transporte y almacenamiento. La edición de Interzona permite elegir un soporte físico para uso personal o como regalo relacionado con las aficiones artísticas.",
+      "texto": "128 páginas en tapa dura componen la edición de Interzona en castellano. All Black Cuaderno (LIBRETAS ARTÖSTICAS) consta únicamente en tapa dura.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "All Black Cuaderno (LIBRETAS ARTÖSTICAS) puede compararse con Mi diario de lecturas: Un rincón para rememorar tus historias favoritas, ambos de Varios autores. Los dos títulos remiten a objetos de uso personal, pero el primero se identifica como cuaderno artístico y el segundo está dedicado a recordar lecturas. La elección depende de si se busca un cuaderno vinculado al arte o un espacio dedicado a los libros leídos.",
+      "texto": "Mimos y meriendas. Cozy coloring (Varios) comparte el uso en papel para intervenir, pero su título apunta a colorear frente a un cuaderno All Black. Tardes deliciosas. Cozy coloring (Varios) mantiene esa diferencia de colorear.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788402431530"
+        "isbn-9788408306955",
+        "isbn-9788408306979"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01f967aab9e984bc",
-  "origen": "copilot-web"
+  "fuente_hash": "2f081911dd989c31",
+  "origen": "meta-web"
 }

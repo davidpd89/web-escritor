@@ -4,14 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Hollywood en 1977 y en un protagonista que ha sido héroe de guerra, doble de acción, barman y proyeccionista. No encaja con quien busque una historia actual o un protagonista adolescente.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Las aventuras de Cliff Booth es una novela de Quentin Tarantino protagonizada por Clifford Booth. La acción se sitúa después de los años 60 e incluye servicios clandestinos que presta de vez en cuando a sus amigos.",
+      "texto": "Cliff Booth protagoniza la nueva novela de Quentin Tarantino tras Érase una vez en Hollywood. Hollywood en 1977, con un doble de acción que ofrece servicios clandestinos, marca su lector.",
       "evidencias": [
         "titulo",
         "autores",
@@ -19,25 +12,36 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 256 páginas para leer en papel y prestar. En Kindle se lleva en el móvil, mientras que el audiolibro permite seguir la novela de Quentin Tarantino durante desplazamientos o tareas.",
+      "modulo": "encaje_documentado",
+      "texto": "Héroe de guerra, doble de acción, barman y proyeccionista de cine conviven en Clifford Booth. La década de los años 60 ya pasó en el relato y sus servicios clandestinos mueven la trama.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Reservoir Books reparte Las aventuras de Cliff Booth entre tapa blanda de 256 páginas, Kindle y audiolibro. Quentin Tarantino sitúa a Clifford Booth en Hollywood en 1977, y esa triple salida permite elegir impreso, lectura digital o escucha.",
+      "evidencias": [
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se diferencia de 257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, porque Las aventuras de Cliff Booth se apoya en Clifford Booth y en Hollywood en 1977. La comparación sirve para separar una novela con ese escenario y protagonista de otro título de aventuras del catálogo.",
+      "texto": "Las aventuras de Tom Sawyer también se construye alrededor de un protagonista muy reconocible, Tom Sawyer frente a Cliff Booth en Hollywood en 1977. Odisea: Ediciones icónicas aporta la aventura clásica, muy lejos del doble de acción de Quentin Tarantino.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798951264879"
+        "isbn-9788491058762",
+        "isbn-9788408326656"
       ]
     }
   ],

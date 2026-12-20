@@ -1,42 +1,47 @@
 {
   "id": "isbn-9789584506634",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Economía y empresa con enfoque práctico sobre prioridades y decisiones, materia de Hacer lo que importa/ Doing What they Want de James Kitts. No encaja con quien espera ficción o manual técnico muy especializado, porque es un texto de gestión general de Norma S a Editorial.",
+      "texto": "Hacer lo que importa/ Doing What they Want, de James Kitts, pertenece al ámbito de la economía y la empresa. El título contrapone la idea de hacer lo importante con su formulación inglesa, Doing What they Want. Es una obra de 424 páginas publicada por Norma S a Editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Hacer lo que importa/ Doing What they Want reúne 424 páginas, cómodas para llevar a reuniones y anotar. Al estar solo en tapa blanda, ofrece lectura seguida sin el peso de la tapa dura.",
+      "texto": "Hacer lo que importa/ Doing What they Want se presenta en tapa blanda, con 424 páginas en castellano. Norma S a Editorial publicó esta edición de James Kitts el 30 de marzo de 2008. La encuadernación indicada para el volumen es de cubierta flexible.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, coincide en economía y empresa, pero orientada a talento y metodologías. (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, comparte interés por la empresa actual, aunque centrada en transformación digital y no en hacer lo que importa que propone James Kitts.",
+      "texto": "El beneficio que importa: Cómo crear valor para todos y construir empresas duraderas (Éxito), de Charles G. Koch, comparte con Hacer lo que importa/ Doing What they Want el interés expresado en sus títulos por aquello que importa en el ámbito empresarial. Charles G. Koch concreta ese planteamiento en la creación de valor y las empresas duraderas; James Kitts lo formula como una cuestión de prioridades y actuación.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388334726",
-        "isbn-9791388334702"
+        "isbn-9788411723633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc1f34da6762438f",
-  "origen": "meta-web"
+  "fuente_hash": "6af21ede0d855ae8",
+  "origen": "copilot-web"
 }

@@ -4,51 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la literatura de terror que también disfrutan de elementos propios de la ciencia ficción. Su extensión de 160 páginas permite acercarse a la obra de H. P. Lovecraft sin abordar una lectura extensa, aunque responde a gustos distintos de quienes prefieren historias ajenas al género de terror.",
+      "texto": "H. P. Lovecraft en Penguin Clásicos y 160 páginas definen una lectura breve de terror para quien busca un título concreto del autor. En las montañas de la locura (edición especial conmemorativa) (Ediciones Conmemorativas) se presenta como edición especial, no como recopilación amplia.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial conmemorativa de Penguin Clásicos presenta la obra en un volumen de tapa dura y 160 páginas. Está publicada en castellano y su lanzamiento editorial está fechado el 18 de marzo de 2027. La encuadernación rígida distingue su presentación física y facilita su conservación en una biblioteca personal.",
+      "texto": "Ediciones Conmemorativas acoge esta edición especial conmemorativa de Penguin Clásicos en tapa dura. Sus 160 páginas la distinguen como volumen único de En las montañas de la locura, frente a colecciones de cuentos del mismo autor.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición conmemorativa de 160 páginas. Su encuadernación rígida favorece la conservación del ejemplar y su extensión permite manejarlo con mayor facilidad que un volumen de gran tamaño, tanto durante la lectura como al guardarlo en una estantería.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa dura, tapa blanda y audiolibro son las tres vías citadas para este Lovecraft de 160 páginas. Penguin Clásicos firma el impreso en tapa dura de la edición especial conmemorativa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de Terror / Horror Stories comparte autoría y género con esta obra de H. P. Lovecraft, pero reúne cuentos en lugar de presentar una narración individual. Dagón y otros relatos ofrece otra aproximación a su producción literaria mediante varias narraciones y cuenta también con la participación de Tomás Hijo.",
+      "texto": "Cuentos de Terror / Horror Stories reúne cuentos de H. P. Lovecraft, mientras En las montañas de la locura (edición especial conmemorativa) (Ediciones Conmemorativas) es un volumen de 160 páginas centrado en ese título. La llamada de Cthulhu (Ed. 2026) (Clásicos ilustrados) se anuncia como clásicos ilustrados, rasgo que no figura en esta edición de Penguin Clásicos.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias",
-        "titulo"
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9786073878524",
-        "isbn-9788445019856"
+        "isbn-9791387752828"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "003e332f03831eb0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "67bf70608cf81c5c",
+  "origen": "meta-web"
 }

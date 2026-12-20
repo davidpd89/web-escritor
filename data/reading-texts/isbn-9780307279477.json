@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un relato personal breve, de 157 páginas, firmado por Lynne Cox y titulado Grayson (Spanish Edition) (Vintage Espanol). No encaja con quien busca ficción o un manual práctico, porque se presenta como memoria.",
+      "texto": "Grayson (Vintage Espanol), de Lynne Cox, pertenece al ámbito de las biografías y memorias. Su clasificación vincula la obra con las experiencias personales y el ocio, mientras que Vintage Espanol identifica la edición de este título en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grayson (Spanish Edition) (Vintage Espanol), de Lynne Cox, se ofrece en tapa blanda de PRH Grupo Editorial. Sus 157 páginas dan un ejemplar ligero para leer fuera de casa, en transporte o de viaje sin cargar un tomo rígido. Para conservarlo como recuerdo o regalarlo, la cubierta flexible exigirá algo más de cuidado en los bordes.",
+      "texto": "Grayson (Vintage Espanol) cuenta con una edición de 157 páginas en tapa blanda, publicada por PRH Grupo Editorial. El volumen de Lynne Cox está escrito en castellano y tiene fecha editorial del 2007-01-09, dentro de la presentación identificada como Vintage Espanol.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Alpinismo de secano: La esencia de la escalada natural, de Eduard Sallent Vilanova, por el vínculo con actividades al aire libre que sugiere ese título. Se diferencia en la autoría y en la forma: Grayson (Spanish Edition) (Vintage Espanol) es de Lynne Cox y se presenta como memoria.",
+      "texto": "Mi vida es el fútbol / Soccer Is My Life comparte con Grayson (Vintage Espanol) su vinculación con las experiencias personales y las memorias. La obra de Raúl Orvañanos identifica expresamente el fútbol como eje vital, mientras que Grayson (Vintage Espanol), de Lynne Cox, se presenta dentro de las biografías y memorias sin incorporar una disciplina deportiva a su título.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498297461"
+        "isbn-9786073868129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "836d23305e0f874e",
-  "origen": "meta-web"
+  "fuente_hash": "38232721c07c226d",
+  "origen": "copilot-web"
 }

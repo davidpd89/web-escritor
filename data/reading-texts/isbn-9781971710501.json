@@ -1,28 +1,40 @@
 {
   "id": "isbn-9781971710501",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que aprenden jugando con plantas, frutas, verduras y naturaleza a través de acertijos. Sus 61 acertijos del huerto permiten resolver uno cada vez, en familia o en el aula. Quien busque una novela o un manual extenso de jardinería encontrará aquí un formato distinto, más lúdico.",
+      "texto": "Es para lectores infantiles que disfrutan de adivinanzas sobre plantas, frutas, verduras y naturaleza. Quien busque un cuento seguido encontrará 61 acertijos para resolver jugando.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para usar cerca del huerto o en la mesa. Sus 76 páginas permiten llevarlo de un sitio a otro sin que pese y abrirlo por el acertijo que toque. Para regalo, la tapa blanda resulta manejable para manos pequeñas.",
+      "texto": "Adivinanzas hasta en la sopa: 61 acertijos del huerto para aprender jugando con plantas, frutas, verduras y naturaleza, de María Haydé Zamora García, consta en tapa blanda. Con 76 páginas, el papel facilita compartir los acertijos entre dos o más personas y señalar la página que toca. No hay opción de Kindle entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ajedrez para niños y niñas: Superpoderes del pequeño ajedrecista. Entrena tu creatividad y concentración jugando al ajedrez (No ficción ilustrados), de Eva Zamarreño, Àlex López, también propone aprender jugando. Adivinanzas hasta en la sopa: 61 acertijos del huerto para aprender jugando con plantas, frutas, verduras y naturaleza se diferencia por centrarse en el huerto y por la autoría de María Haydé Zamora García.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418594113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48cc271dacab4e03",
+  "fuente_hash": "f99131f6327c28fe",
   "origen": "meta-web"
 }

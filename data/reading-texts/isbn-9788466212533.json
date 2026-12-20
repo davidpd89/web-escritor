@@ -1,13 +1,13 @@
 {
   "id": "isbn-9788466212533",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los coches que buscan un volumen de consulta o de regalo, de 192 páginas y firmado por Craig Cheetham. La edición de Libsa es de 2017, un dato relevante si se buscan modelos o novedades muy recientes. Quien busque una novela, un manual de economía o instrucciones de mecánica encontrará aquí otro tipo de libro.",
+      "texto": "Craig Cheetham es el autor de Súper Coches (SIN COLECCION), publicado por Libsa en 2017. Con 192 páginas, su tema declarado en el título son los coches, dentro de una edición en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "editorial",
         "fecha_publicacion",
         "numero_paginas"
@@ -15,29 +15,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de Libsa de Súper Coches (SIN COLECCION). Sus 192 páginas quedan mejor protegidas para consultarlo en casa, regalarlo o dejarlo en una mesa o estantería. Es menos práctico para llevarlo en trayectos o leerlo con una sola mano que un volumen en tapa blanda.",
+      "texto": "Craig Cheetham aparece en Libsa con una tapa dura de 192 páginas fechada el 14 de septiembre de 2017 e identificada por el ISBN 9788466212533. Súper Coches (SIN COLECCION) no suma en esta ficha tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
+        "autores",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Chanel (Divulgación), de Varios autores, como volumen de divulgación visual. Se diferencia porque Súper Coches (SIN COLECCION) es de Craig Cheetham y trata de coches.",
+      "texto": "Cine-máquinas de guerra, de Sonia Rangel, comparte el interés por las máquinas que sugiere su título. Súper Coches (SIN COLECCION), de Craig Cheetham, concreta ese interés en los coches y suma 192 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788410989672"
+        "isbn-9789566426349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c4dce66b4dd7ce7",
+  "fuente_hash": "45f1fecb8ed83b7b",
   "origen": "meta-web"
 }

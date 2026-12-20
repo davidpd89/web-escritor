@@ -4,50 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores adultos que prefieren entrar sin saber nada previo, tal como han querido Eloy Moreno y Ediciones B. No encaja con quien busca sinopsis detallada antes de comprar, porque tanto autor como editorial han decidido no incluir descripción.",
+      "texto": "El viaje, de Eloy Moreno, se presenta como una novela para adultos cuya historia se reserva deliberadamente al lector. El planteamiento editorial evita anticipar el argumento para no condicionar la interpretación personal. Su propuesta se apoya, por tanto, en comenzar la lectura sin una descripción previa de los acontecimientos.",
       "evidencias": [
         "titulo",
         "autores",
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela de narrativa contemporánea de 432 páginas donde el lector decide qué encuentra, sin guía editorial. La edición es en tapa blanda con solapas y pertenece al catálogo de adultos, sin resumen argumental facilitado.",
+      "texto": "La decisión de Eloy Moreno y Ediciones B de preservar el argumento de El viaje determina cómo se presenta la novela. Se clasifica como narrativa contemporánea para adultos y deja al lector la interpretación de una historia que el autor y la editorial prefieren no anticipar. Esa reserva sobre el contenido es el rasgo más concreto de su propuesta de lectura.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
+        "titulo",
+        "autores",
+        "editorial",
         "sinopsis_editorial",
+        "categorias",
         "edad_recomendada"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda con solapas, las 432 páginas resultan cómodas para leer sin prisa y dejar marcas. En Kindle se lleva entero en el móvil y permite empezar sin ver cubierta ni contraportada.",
+      "texto": "Las 432 páginas de El viaje corresponden a la edición en tapa blanda con solapas publicada por Ediciones B. La novela de Eloy Moreno también aparece en Kindle y audiolibro. La presentación impresa incorpora solapas, mientras que las otras opciones permiten acceder a la historia mediante lectura electrónica o narración sonora.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando era divertido (edición especial limitada Verano) (Best Seller | Ficción), del mismo Eloy Moreno, comparte autor y tono contemporáneo, pero sí presenta descripción, mientras El viaje la omite a propósito. Diferente (edición limitada · Verano) (Campaña | Ahora por menos), también de Eloy Moreno, parte de la misma familia de narrativa contemporánea para adultos, pero es otro título independiente y no la continuación directa de este.",
+      "texto": "El nuevo viaje de El Principito (ed. tapa blanda) (Biblioteca Saint-Exupéry), de Eloy Moreno, comparte autor y la referencia al viaje con El viaje. Sin embargo, el primero se presenta como una obra juvenil vinculada a El Principito, mientras El viaje pertenece a la narrativa contemporánea para adultos y mantiene deliberadamente reservado su argumento. La coincidencia del término viaje no implica que compartan historia.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788413148779",
-        "isbn-9791387652296"
+        "isbn-9788419868558"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8033540bac275b20",
-  "origen": "meta-web"
+  "fuente_hash": "4bfef93e4dcfee3c",
+  "origen": "copilot-web"
 }

@@ -1,40 +1,41 @@
 {
   "id": "isbn-9788401038433",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren una devoción breve cada día y un hábito de lectura espiritual durante todo el año. No encaja con quien busca una novela o un estudio bíblico largo, porque el libro se organiza en 365 devociones.",
+      "texto": "365 devociones estructuran Fortaleza para cada día: 365 devociones para hacer de cada día un día maravilloso (Obras diversas), de Joyce Meyer. Su clasificación es religión y espiritualidad.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato ligero para tenerlo a mano en la mesilla y abrirlo cada mañana. Con 376 páginas, permite avanzar una devoción al día sin cargar con un volumen pesado.",
+      "texto": "Plaza & Janés publica 376 páginas en tapa blanda. Es el único formato disponible para Fortaleza para cada día: 365 devociones para hacer de cada día un día maravilloso (Obras diversas).",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Deje que Dios pelee sus batallas: Mantenga Su Paz En La Tormenta, de Joyce Meyer, que aborda la vida espiritual desde la confianza en Dios. Frente a Vivir con confianza: Un estudio bíblico de 8 sesiones sobre conocer y amar quién eres / Living Confidently, de Joyce Meyer, este libro ofrece devociones diarias en lugar de un estudio en sesiones.",
+      "texto": "Deje que Dios pelee sus batallas: Mantenga Su Paz En La Tormenta, de Joyce Meyer, pone el acento en la paz durante la tormenta. Fortaleza para cada día: 365 devociones para hacer de cada día un día maravilloso (Obras diversas) reparte en cambio su contenido en devociones para cada día.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781455532353",
-        "isbn-9798890989994"
+        "isbn-9781455532353"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c772561ff0ed7806",
+  "fuente_hash": "972f0474b5488f69",
   "origen": "meta-web"
 }

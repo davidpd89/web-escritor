@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para quien quiere El Principito (edición original con las acuarelas del autor), de Antoine de Saint-Exupéry, en tapa blanda con las acuarelas del autor. No encaja con quien busque edición en tapa dura de álbum para primeras lecturas, porque esta es la edición original.",
+      "texto": "El Principito (edición original con las acuarelas del autor), de Antoine de Saint-Exupéry, pertenece a la literatura infantil y juvenil de fantasía. Esta presentación incorpora las acuarelas originales del autor y conserva el carácter de clásico literario, por lo que combina narración fantástica y contenido ilustrado.",
       "evidencias": [
         "titulo",
         "autores",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, Kindle y audiolibro. La tapa blanda de 96 páginas muestra las acuarelas del autor; el Kindle lleva las 96 páginas en el móvil; el audiolibro permite escucharlo sin perder el texto base.",
+      "texto": "Salamandra publicó El Principito (edición original con las acuarelas del autor) en tapa blanda, con 96 páginas y las acuarelas de Antoine de Saint-Exupéry. También figura en tapa dura, Kindle y audiolibro; la edición impresa identificada corresponde al 2008-01-18 y está escrita en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al lado de El Principito (Calcetín), de Antoine de Saint-Exupéry, esta edición original con las acuarelas del autor comparte obra y autor. Ambas son de Antoine de Saint-Exupéry y mantienen la historia del aviador y el niño; esta se distingue por incluir las acuarelas del autor en el título.",
+      "texto": "El Principito (edición de lujo con cantos pintados): Con las acuarelas del autor (Biblioteca Saint-Exupéry) comparte con El Principito (edición original con las acuarelas del autor) el texto de Antoine de Saint-Exupéry y sus acuarelas. La diferencia está en la presentación: la edición de lujo incorpora cantos pintados, mientras que la edición de Salamandra se identifica como original y se publica en tapa blanda.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "formato_edicion",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491429050",
-        "isbn-9788412901177",
-        "isbn-9788408317449",
-        "isbn-9788418797453"
+        "isbn-9788418797453",
+        "isbn-9788408317449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c07fe13b24e7a1a6",
-  "origen": "meta-web"
+  "fuente_hash": "4053fd37657fc8bf",
+  "origen": "copilot-web"
 }

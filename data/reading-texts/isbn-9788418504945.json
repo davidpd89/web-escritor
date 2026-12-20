@@ -4,28 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El museo de la bruma: 111 (Candaya Narrativa), de Galo Ghigliotto, se dirige a lectores de narrativa contemporánea y novela histórica. Sus 352 páginas ofrecen una extensión intermedia, menos ajustada a quienes buscan principalmente fantasía, terror o aventuras de género.",
+      "texto": "De Galo Ghigliotto, El museo de la bruma: 111 se dirige a quienes leen novela histórica con un recorrido de 352 páginas; no encaja con quien busque una novela corta ni con lectores que prioricen el formato digital. Su publicación en julio de 2026 la sitúa entre las novedades recientes del catálogo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El museo de la bruma: 111 (Candaya Narrativa) cuenta con una edición en tapa blanda de 352 páginas. Publicada por Candaya en castellano, permite una lectura en papel con una encuadernación flexible y una extensión manejable para transportarla.",
+      "texto": "El único formato disponible es tapa blanda, suficiente para sostener 352 páginas con un peso moderado en la lectura diaria. No ofrece alternativa en tapa dura para biblioteca ni versiones en Kindle o audiolibro.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "numero_paginas"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3913117b623fc48",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fb12d94daeca207c",
+  "origen": "gemini-web"
 }

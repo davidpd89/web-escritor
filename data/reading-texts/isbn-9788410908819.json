@@ -1,39 +1,53 @@
 {
   "id": "isbn-9788410908819",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el pensamiento religioso y en la interpretación simbólica de El Escorial. Su atención al concepto de Dios responde menos a las expectativas de quien busca una guía turística o una novela ambientada en ese lugar.",
+      "texto": "San Lorenzo el Real de El Escorial centra este libro de José Luis Pérez Aragoneses sobre el concepto de Dios. Quien busca religión y espiritualidad ligada a un lugar concreto tiene aquí ese símbolo como eje.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El Sitio de San Lorenzo el Real de El Escorial se plantea como símbolo para comprender el concepto de Dios. José Luis Pérez Aragoneses aborda esa relación entre el Sitio y Dios en 192 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Con 192 páginas, la edición en tapa blanda resulta manejable para alternar la lectura con anotaciones personales sobre el contenido religioso. Kindle permite ajustar el tamaño de letra y consultar el texto desde dispositivos compatibles.",
+      "texto": "192 páginas impresas en tapa blanda o lectura en Kindle son las dos vías de Editorial Letra Minúscula. José Luis Pérez Aragoneses desarrolla El Sitio de San Lorenzo el Real de El Escorial como símbolo para comprender el concepto de Dios. La edición en castellano se publica el 2026-11-26 y se incluye en religión y espiritualidad.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "autores",
+        "titulo",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A Cristo por María: Cofradía del Descendimiento de la Cruz y Lágrimas de Nuestra Señora (1939-2014), de Federico Pradas Ibáñez, comparte el interés por las manifestaciones religiosas. Mientras este título aborda una cofradía concreta, José Luis Pérez Aragoneses relaciona El Escorial con la comprensión de la divinidad.",
+      "texto": "Dios existe: Estas son algunas pruebas, de Gabriel Arba, también trata de Dios, pero desde las pruebas y no desde San Lorenzo el Real de El Escorial. La ciencia del espíritu: Conciencia, información y energía, de Antonio Rubio Hernández, desplaza el foco a conciencia, información y energía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788484654629"
+        "isbn-9788410908307",
+        "isbn-9788410908956"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9102497aca3c160",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8d06c89c051959e9",
+  "origen": "meta-web"
 }

@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio con ciencia ficción en 214 páginas de José Alberto Maroto. El título, La duda de Edward de Bry, pone el foco en un personaje y en una duda que sostiene la intriga. No encaja con quien quiere solo ensayo, una lectura sin componente de ciencia ficción o una novela mucho más larga.",
+      "texto": "La duda de Edward de Bry pertenece a la narrativa de misterio con elementos de ciencia ficción. José Alberto Maroto identifica en el título a Edward de Bry y una duda como núcleo de la propuesta narrativa. La obra combina ambos ámbitos de ficción en un volumen de 214 páginas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace ligera una novela de 214 páginas para llevarla encima y leerla en papel en trayectos o por tandas. Es un formato práctico para subrayar, prestar y guardar sin ocupar como un tomo rígido. Quien la quiera para conservar en estantería debe contar con esa cubierta flexible.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Aberración, de Santiago López de Hoyos, este es de José Alberto Maroto y pone una duda con nombre propio en el título. Ambos se mueven cerca del misterio, pero cambia la autoría.",
+      "modulo": "que_formato_elegir",
+      "texto": "La duda de Edward de Bry tiene una edición de 214 páginas en tapa blanda. Editorial Amarante publica esta obra de José Alberto Maroto en castellano, con fecha editorial de 2020-10-01. La encuadernación corresponde al formato impreso recogido para este título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anfitrión cero: 17 (Quasar), de Antonio Arteaga, permite comparar dos obras vinculadas a la ciencia ficción y al misterio. La duda de Edward de Bry identifica a Edward de Bry y una incertidumbre como referencias centrales, mientras que Anfitrión cero presenta la figura de un anfitrión y pertenece a Quasar. La diferencia comprobable está en los motivos anunciados por sus títulos y en la identificación editorial de la segunda obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399297508"
+        "isbn-9788412985993"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5632abde31a89af8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

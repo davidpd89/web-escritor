@@ -1,43 +1,42 @@
 {
   "id": "isbn-9791388586026",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja con redes de distribución eléctrica y necesita el contenido del curso ELEE013PO. No encaja con quien busca narrativa, porque Normas de operación de las redes de distribución eléctrica-ELEE013PO es un manual en castellano de 174 páginas.",
+      "texto": "Normas de operación de las redes de distribución eléctrica-ELEE013PO, de Beatriz Coronado García, sirve a quien estudia operación de redes eléctricas. El código ELEE013PO precisa ese encaje formativo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Normas de operación de las redes de distribución eléctrica-ELEE013PO circula en tapa blanda con 174 páginas, manejable para llevar a clase o a obra y anotar procedimientos. Al contar solo con ese formato entre los formatos disponibles, la elección queda entre el papel y esperar otra edición.",
+      "texto": "174 páginas en castellano publica Ediciones Playa Blanca en tapa blanda para ELEE013PO, de Beatriz Coronado García, con fecha del 2026-10-15. Kindle no aparece para estas normas de operación de redes de distribución eléctrica, disponibles en papel.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Detección, prevención y gestión del fraude-ADGN132PO, de Beatriz Coronado García comparte autora y estructura de manual corto profesional, pero trata fraude y no redes eléctricas. Entorno publicitario-IMSV026PO, de Beatriz Coronado García también es de Beatriz Coronado García en tapa blanda, con distinto ámbito, el publicitario, frente al eléctrico de este título.",
+      "texto": "Seguridad en instalaciones aeroportuarias-SEAD0005, de Beatriz Coronado García, comparte el terreno de instalaciones con Normas de operación de las redes de distribución eléctrica-ELEE013PO. Uno trata seguridad aeroportuaria; el otro, normas de redes eléctricas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388586521",
-        "isbn-9788411354691"
+        "isbn-9788411354639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "244ee8ff04ab6903",
+  "fuente_hash": "9d3e1aa92e585ac4",
   "origen": "meta-web"
 }

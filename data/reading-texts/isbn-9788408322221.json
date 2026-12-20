@@ -1,51 +1,55 @@
 {
   "id": "isbn-9788408322221",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Austria 7 encaja con viajeros interesados en combinar visitas culturales, patrimonio imperial y destinos de montaña. Se aleja de las necesidades de quienes buscan una publicación dedicada exclusivamente a una ciudad o un estudio especializado sobre historia.",
+      "texto": "Viena, Salzburgo y Graz forman parte de los destinos urbanos que presenta Austria 7. La guía de Anthony Haywood también atiende a los Alpes, los lagos y los pueblos de montaña, por lo que reúne referencias para preparar recorridos culturales y naturales por Austria.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura orientada a conocer Austria desde sus vertientes cultural y natural. El patrimonio monumental de Viena, Salzburgo y Graz comparte espacio temático con los paisajes alpinos, los lagos y las localidades de montaña.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El legado de los compositores y las antiguas residencias imperiales ocupa un lugar destacado en la presentación de Austria. Anthony Haywood combina ese patrimonio histórico con los paisajes alpinos y las localidades de montaña, mostrando dos vertientes diferenciadas del país en Austria 7.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda sin solapas reúne 432 páginas dedicadas al destino. Su formato físico permite utilizarla durante la preparación del viaje, señalar los lugares de interés y consultar el contenido durante la estancia.",
+      "texto": "Austria 7 tiene 432 páginas y se publica en tapa blanda, con encuadernación rústica sin solapas. Geoplaneta edita esta guía de Anthony Haywood en castellano, con fecha de publicación editorial del 27 de enero de 2027.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Austria 7 comparte destino y autoría con Austria 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), aunque sus títulos presentan numeraciones distintas. Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) también cuenta con la participación de Anthony Haywood, pero aborda otro país.",
+      "texto": "Austria 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte destino con Austria 7. La primera anuncia expresamente rutas, mapas y consejos de expertos, mientras Austria 7 presenta el patrimonio de Viena, Salzburgo y Graz junto a los Alpes y los lagos; Anthony Haywood figura entre los autores de ambas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408288367",
         "isbn-9788408263524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dedd4d38f7f7a480",
-  "origen": "chatgpt-web"
+  "fuente_hash": "26829d62e6a52f3b",
+  "origen": "copilot-web"
 }

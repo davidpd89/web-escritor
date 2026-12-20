@@ -4,63 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue el trabajo conjunto de Aitor Saraiba y Paula Bonet y la relación entre texto e ilustración. Encaja con lectores de biografías y memorias con componente visual y de arte y diseño. No encaja con quien busque novela lineal sin ilustración.",
+      "texto": "Aitor Saraiba escribe y Paula Bonet ilustra Por el olvido en 416 páginas en tapa dura. Quien busca un libro ilustrado de Lunwerg Editores dentro de Ilustración tiene aquí esa combinación de autor e ilustradora.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Volumen de Lunwerg Editores en tapa dura publicado el 2018-03-13, con 416 páginas. Figura como obra escrita por Aitor Saraiba e ilustrada por Paula Bonet. El sello lo sitúa entre cómic y novela gráfica y en el área de arte y diseño y narrativa contemporánea.",
+      "texto": "Lunwerg Editores publicó esta tapa dura el 2018-03-13 con 416 páginas. El título acredita por separado a Aitor Saraiba como escritor y a Paula Bonet como ilustradora.",
       "evidencias": [
         "editorial",
         "edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ilustración es el marco que el título asigna a Por el olvido, con texto de Aitor Saraiba e imágenes de Paula Bonet. La editorial lo sitúa también en arte y diseño y narrativa contemporánea.",
+      "evidencias": [
         "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Reúne escritura e ilustración en un proyecto firmado por Aitor Saraiba y Paula Bonet. El título Por el olvido apunta a memoria y pérdida desde una mirada artística. Se presenta dentro del catálogo de Lunwerg como obra ilustrada de 416 páginas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa dura entre los formatos disponibles. Con 416 páginas, la tapa dura sostiene mejor la ilustración y la relectura. Resulta adecuado para conservar y para regalo por su volumen.",
+      "texto": "416 páginas ilustradas por Paula Bonet constan en tapa dura y Kindle. Lunwerg Editores firma la tapa dura de 2018-03-13; Kindle es la vía digital registrada para el mismo título.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Zurcir el cielo: Técnicas de costura, filosofía y tradición japonesa en el arte textil, de Aitor Saraiba, centrado en costura y tradición japonesa, Por el olvido comparte autoría pero añade la ilustración de Paula Bonet. Frente a Pecadoras capitales (Random Cómics), de Ana Galvañ, Mabel Lozano, Malika Favre, Carme Chaparro, Lyona, Magda Bandera, Paula Bonet, Nuria Labari, Sara Morante, Desirée Bela-Lobedde, María Hesse, Tania Llasera, Agustina Guerrero, Samanta Villar, donde Paula Bonet participa en antología, aquí forma dupla estable con Saraiba.",
+      "texto": "Zurcir el cielo: Técnicas de costura, filosofía y tradición japonesa en el arte textil, de Aitor Saraiba, se centra en costura y tradición japonesa. Por el olvido: Escrito por Aitor Saraiba. Ilustrado por Paula Bonet (Ilustración) se diferencia por la ilustración de Paula Bonet en 416 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788425236365",
-        "isbn-9788417247645"
+        "isbn-9788425236365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f666f26afd035ebe",
+  "fuente_hash": "0b2e91016fbf929b",
   "origen": "meta-web"
 }

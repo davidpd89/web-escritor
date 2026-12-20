@@ -1,46 +1,49 @@
 {
   "id": "isbn-9781257990207",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Ceremonias y Caminos de Yemayá de Ernesto Valdés Jane y quiere religión y espiritualidad específica. Con 60 páginas en tapa blanda, encaja menos con quien busca ficción o manual práctico amplio.",
+      "texto": "Yemayá encabeza Ceremonias y Caminos de Yemayá, de Ernesto Valdés Jane, clasificado en Religión y espiritualidad y en Ocio y tiempo libre. Lulu.com lo publicó en castellano el 22 de noviembre de 2011. Su ISBN 9781257990207 separa el volumen de Yemayá de otros títulos casi idénticos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 60 páginas de Ceremonias y Caminos de Yemayá de Ernesto Valdés Jane se abren y cierran como folleto de consulta de la edición de Lulu.com. Con fecha de 22 de noviembre de 2011 y texto en castellano, al estar solo en ese formato entre los formatos disponibles, prima el uso en papel para anotar a mano.",
+      "texto": "60 páginas ocupa Ceremonias y Caminos de Yemayá en tapa blanda de Lulu.com. No constan Kindle ni audiolibro para esta edición de Ernesto Valdés Jane. Salió en castellano el 22 de noviembre de 2011 con ISBN 9781257990207.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
+        "titulo",
         "editorial",
+        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
         "fecha_publicacion",
-        "idioma",
-        "formatos_disponibles"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Caminos de Ifá. Odi y Omolúos, de Ernesto Valdés Jane, comparte autor y área de religión y espiritualidad, cambiando de orisha a Ifá. Frente a Ceremonia, Ritos y Ofrendas a las Posiciones mantiene el tono ceremonial pero con otro destinatario ritual.",
+      "texto": "Ceremonias y Caminos de Inle, de Ernesto Valdés Jane, cambia Yemayá por Inle conservando ceremonias y caminos. Ceremonias y Caminos de Obatalá pone a Obatalá en ese lugar del título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781105074141",
-        "isbn-9781105021688"
+        "isbn-9781105061790",
+        "isbn-9781257987870"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a1191fb74d17a08",
+  "fuente_hash": "08fc453b872d5bd1",
   "origen": "meta-web"
 }

@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de antologías poéticas de autores de América en formato breve, pues Antología Letras de América Vol. I consta de 98 páginas. No encaja con quien busque novela o ensayo, ya que la editorial la incluye en poesía y su autor es Osvalldo Torres Santiago.",
+      "texto": "Antología Letras de América Vol. I, de Osvalldo Torres Santiago, pertenece al ámbito de la poesía y se presenta como una antología. Su título sitúa América como referencia temática y utiliza la indicación Vol. I para identificar el volumen dentro de la obra.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Antología Letras de América Vol. I ofrece 98 páginas, un tamaño cómodo para llevar y para anotaciones a lápiz. Al aparecer solo Tapa blanda, no hay opción en tapa dura, Kindle o audiolibro para esta edición de Lulu Press.",
+      "texto": "Las 98 páginas de Antología Letras de América Vol. I están editadas en tapa blanda por Lulu Press. La publicación corresponde a marzo de 2009 y está en castellano; esta edición impresa reúne el contenido poético identificado como Vol. I.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco comparte el género poético y la brevedad con Antología Letras de América Vol. I, de Osvalldo Torres Santiago, aunque con autoría individual. (B)andadas, de David Rejas Plazas también es poesía, pero con propuesta de autor único frente al carácter colectivo de Vol. I.",
+      "texto": "Antología, poesias; precedida de la historia de mis libros, de Rubén Darío, comparte con Antología Letras de América Vol. I su carácter de recopilación poética. La diferencia anunciada por los títulos es que la obra de Rubén Darío incorpora la historia de sus libros, mientras que la de Osvalldo Torres Santiago se identifica por su referencia a América y por su división en volúmenes.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9781021259479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a182cab6685eaf42",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

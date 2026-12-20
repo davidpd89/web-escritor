@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos dispuestos a afrontar 728 páginas de Aristóteles en torno a la metafísica, en castellano y en tapa dura. Es una lectura de estudio prolongado, para avanzar por partes y volver atrás. No encaja con quien busca una introducción breve, divulgación ligera o un texto para terminar en pocos días.",
+      "texto": "Metafísica está orientada al estudio de la filosofía de Aristóteles y, específicamente, de la metafísica como disciplina. La obra pertenece al pensamiento filosófico clásico y se presenta en una edición de Gredos de 728 páginas. Su extensión corresponde a un tratamiento amplio de esta materia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura sostiene mejor un tomo de 728 páginas para consulta en casa. Kindle aligera el transporte y el audiolibro permite avanzar escuchando.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Acerca del alma: 027, pero el asunto anunciado cambia del alma a la metafísica. También se distingue de Poética (El libro de bolsillo - Clásicos de Grecia y Roma), centrada en la poética según su título.",
+      "modulo": "que_formato_elegir",
+      "texto": "Metafísica figura en tapa dura, tapa blanda, Kindle y audiolibro. La edición de Gredos descrita para este título tiene 728 páginas en tapa dura, está publicada en castellano y lleva fecha de septiembre de 2026. La tapa blanda ofrece otra encuadernación, Kindle la versión electrónica y el audiolibro una modalidad de escucha.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Física comparte con Metafísica la autoría de Aristóteles y su pertenencia al pensamiento filosófico clásico. La diferencia está en la materia anunciada por cada título: Física se centra en el estudio de la naturaleza, mientras que Metafísica corresponde a la investigación metafísica. La edición de Gredos de esta última contiene 728 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788424939397",
-        "isbn-9791387896652",
-        "isbn-9788420678801"
+        "isbn-9791387896652"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a12dacb6482e378c",
-  "origen": "meta-web"
+  "fuente_hash": "64569686f89f6805",
+  "origen": "copilot-web"
 }

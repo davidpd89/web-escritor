@@ -4,24 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia interesados en la carrera por construir la bomba atómica y la decisión de usarla. No encaja con quien busca un manual técnico de física o una novela sobre Hiroshima.",
+      "texto": "Está dirigido a lectores interesados en la historia militar, el desarrollo de armamento nuclear y las decisiones políticas relacionadas con su utilización. Su enfoque histórico queda fuera de las preferencias de quienes buscan una novela de ficción bélica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura con 480 páginas, una encuadernación que soporta mejor la consulta prolongada y el préstamo. Ese volumen funciona bien en estantería y para lectura en mesa, menos para llevar a diario en bolsa pequeña.",
+      "texto": "La edición en tapa dura reúne 480 páginas en un volumen físico destinado a la lectura prolongada. La rigidez de las cubiertas aporta protección durante su conservación en una biblioteca personal o su uso en sucesivas consultas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49a10ee7cb00496d",
-  "origen": "meta-web"
+  "fuente_hash": "2b5765518f49e19a",
+  "origen": "chatgpt-web"
 }

@@ -1,41 +1,48 @@
 {
   "id": "isbn-9788491585879",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara una estancia en Lisboa y quiere una guía compacta de Anaya Touring firmada por Àlex Tarradellas Gordo y Rita Susana de Oliveira Custódio. Sus 168 páginas apuntan a consulta práctica antes y durante la estancia, no a lectura narrativa. No encaja con quien busque información sobre otro destino o una guía extensa de todo un país.",
+      "texto": "Lisboa (GUIARAMA COMPACT - Internacional) está destinada a lectores que necesitan una guía de viajes centrada en Lisboa. El volumen pertenece a GUIARAMA COMPACT - Internacional y está firmado por Àlex Tarradellas Gordo y Rita Susana de Oliveira Custódio. Anaya Touring lo publica en castellano.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "categorias",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 168 páginas se consultan en papel, se doblan esquinas y caben en un bolso para llevar por Lisboa. En Kindle se revisa en el móvil sin cargar la guía, útil cuando solo se quiere comprobar un dato concreto. Para planificar en casa con calma, el papel facilita hojear; para salir ligero, la opción digital reduce peso.",
+      "texto": "Anaya Touring publica Lisboa (GUIARAMA COMPACT - Internacional) en tapa blanda, con 168 páginas, y también ofrece el formato Kindle. La edición impresa lleva el ISBN 9788491585879 y se publicó el 23 de febrero de 2023. El volumen está escrito en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "isbn13",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Oporto (GUIARAMA COMPACT - Internacional), de Àlex Tarradellas Gordo y Rita Susana de Oliveira Custódio, con el mismo formato de guía y distinto destino. Portugal secreto (Guías Singulares), de Àlex Tarradellas Gordo, amplía el foco más allá de una sola ciudad.",
+      "texto": "Oporto (GUIARAMA COMPACT - Internacional) pertenece a la misma colección que Lisboa (GUIARAMA COMPACT - Internacional), con Àlex Tarradellas Gordo y Rita Susana de Oliveira Custódio como autores. Ambas son guías de ciudades portuguesas publicadas por Anaya Touring. La diferencia está en el destino: una trata Oporto y la otra Lisboa, cuyo volumen tiene 168 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788491586111",
-        "isbn-9788491588030"
+        "isbn-9788491586111"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7664737606a688d4",
-  "origen": "meta-web"
+  "fuente_hash": "033ee215a76b9544",
+  "origen": "copilot-web"
 }

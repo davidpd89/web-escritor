@@ -1,42 +1,45 @@
 {
   "id": "isbn-9788411354639",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita el manual Seguridad en instalaciones aeroportuarias-SEAD0005 de Beatriz Coronado García para formación vinculada a Economía y empresa. No encaja con quien busca narrativa o ensayo divulgativo, porque es un texto de 96 páginas planteado como manual.",
+      "texto": "La seguridad en instalaciones aeroportuarias centra este manual SEAD0005 de Beatriz Coronado García. Sus 96 páginas lo sitúan como una unidad formativa breve sobre ese entorno concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en edición de Avanza Editorial. Con 96 páginas, se maneja como cuaderno de trabajo que se puede subrayar y llevar a clase, sin depender de dispositivo.",
+      "texto": "SEAD0005 consta solo en tapa blanda, con 96 páginas en castellano de Avanza Editorial. La edición de Seguridad en instalaciones aeroportuarias lleva fecha 2026-10-06 e ISBN 9788411354639. No hay Kindle ni tapa dura registrados para el manual de Beatriz Coronado García.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "COM_A_3001_02. Grabación de datos y textos. COM_C_002_3B, de la misma autora Beatriz Coronado García, comparte el enfoque de manual formativo y la extensión breve. Detección, prevención y gestión del fraude-ADGN132PO se separa por temática, centrado en fraude, frente a la seguridad aeroportuaria de Seguridad en instalaciones aeroportuarias-SEAD0005.",
+      "texto": "Frente a Entorno publicitario-IMSV026PO, también de Beatriz Coronado García, aquí el objeto no es la publicidad sino la seguridad aeroportuaria. Ambos comparten formato de manual codificado, pero cambian el sector y la tarea formativa.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370274139",
-        "isbn-9791388586521"
+        "isbn-9788411354691"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "161f6f913b2cb6cb",
+  "fuente_hash": "891a943636c2d983",
   "origen": "meta-web"
 }

@@ -1,41 +1,46 @@
 {
   "id": "isbn-9791387925307",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memento Transmisión de Empresas 2026-2027 encaja con profesionales que trabajan en derecho de sociedades y necesitan un manual de consulta de 1338 páginas. No encaja con quien busca una novela o una introducción breve al tema.",
+      "texto": "Transmisión de Empresas en 2026-2027 acota este Memento a quien trabaja operaciones sobre empresas en ese periodo. Lefebvre-El Derecho lo incluye en derecho y en manuales y formación, con 1338 páginas y publicación el 2026-08-07.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda. Con 1338 páginas, es un volumen para mesa de trabajo, subrayado y consulta continuada. Su extensión lo hace poco práctico para llevar entero en el móvil.",
+      "texto": "1338 páginas en tapa blanda integran Memento Transmisión de Empresas 2026-2027, en castellano. No consta tapa dura ni otro formato para esta edición de Lefebvre-El Derecho de 2026-08-07.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Formularios Prácticos Sociedades Anónimas 2027, de Lefebvre-El Derecho, porque ambos abordan documentación societaria desde la práctica profesional. Se diferencia de Claves Prácticas Herencias sin fronteras. Jurisprudencia europea sobre el Reglamento de Sucesiones, centrado en sucesiones, mientras este trata transmisión de empresas.",
+      "texto": "Memento Procesal 2026 comparte serie Memento y autoría de Lefebvre-El Derecho, pero trata materia procesal y se limita a 2026. Memento Transmisión de Empresas 2026-2027 cambia el objeto a la transmisión de empresas y amplía el periodo a 2026-2027, con 1338 páginas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388366277",
-        "isbn-9791388366079"
+        "isbn-9791387925154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5614629da633de11",
+  "fuente_hash": "d0926e67edbb54b4",
   "origen": "meta-web"
 }

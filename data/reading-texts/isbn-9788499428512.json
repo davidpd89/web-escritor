@@ -1,44 +1,47 @@
 {
   "id": "isbn-9788499428512",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue crónicas de viaje sobre el Nilo en 320 páginas en formato bolsillo. No encaja con quien busca manual técnico, porque Hijos del Nilo (Viajes) de Xavier Aldekoa se incluye en viajes.",
+      "texto": "Hijos del Nilo (Viajes) se centra en el Nilo y pertenece a la literatura de viajes de Xavier Aldekoa. Su título sitúa el río y a las personas vinculadas a él como referencias de la obra. Forma parte de la colección Viajes y tiene 320 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Hijos del Nilo (Viajes) con 320 páginas en libro de bolsillo de Editorial Planeta cabe en mochila y se lee en trayectos. Es el formato listado para esta edición en castellano.",
+      "texto": "Hijos del Nilo (Viajes) tiene una edición de bolsillo de 320 páginas en tapa blanda. Editorial Planeta publicó este volumen de Xavier Aldekoa en castellano en octubre de 2019. La obra aparece integrada en la colección Viajes.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
+        "edicion",
         "editorial",
-        "idioma"
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Indestructibles (Viajes) es del mismo autor, Xavier Aldekoa, y mantiene el enfoque viajero de Hijos del Nilo (Viajes). Las historias de Áfrika (Baobab) también es de Xavier Aldekoa, con sello infantil y formato distinto, frente al libro de bolsillo para adultos.",
+      "texto": "Quijote en el Congo (Viajes) comparte con Hijos del Nilo (Viajes) la autoría de Xavier Aldekoa y el interés por territorios africanos. La diferencia está en el ámbito geográfico anunciado: Quijote en el Congo (Viajes) identifica el Congo, mientras que Hijos del Nilo (Viajes) toma como referencia el Nilo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408275503",
-        "isbn-9788411000475"
+        "isbn-9788411002998"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b20ff26a9d0a5360",
-  "origen": "meta-web"
+  "fuente_hash": "6196e59d89c3e9bf",
+  "origen": "copilot-web"
 }

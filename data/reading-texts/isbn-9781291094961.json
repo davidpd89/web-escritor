@@ -1,32 +1,31 @@
 {
   "id": "isbn-9781291094961",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un manual breve sobre determinación de proteínas plasmáticas y trabaja con 66 páginas de consulta directa en laboratorio. No encaja con quien busca narrativa o divulgación general fuera de Manuales y formación.",
+      "texto": "Proteínas plasmáticas y métodos para determinarlas son el asunto tratado en 2012. Su alcance queda fijado por ese procedimiento de laboratorio dentro de manuales y formación. A diferencia de los volúmenes de alteraciones, aquí mandan los métodos de determinación.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 66 páginas se subrayan, se llevan a prácticas y se prestan en clase sin depender de pantalla. Al figurar solo Tapa blanda, no hay alternativa en digital para este título.",
+      "texto": "66 páginas forman la tapa blanda editada por Lulu.com. No consta otro formato para este título.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Alteraciones de los hematíes y técnicas de laboratorio, comparte enfoque de manual corto de 66 páginas pero cambia el analito, de hematíes a proteínas plasmáticas. Con Alteraciones leucocitarias y pruebas de laboratorio mantiene estructura de manual técnico y varía el objeto de estudio hacia leucocitos.",
+      "texto": "Alteraciones de los hematíes y técnicas de laboratorio también trata técnicas analíticas de la autora, pero sobre los hematíes y no sobre proteínas plasmáticas. Alteraciones leucocitarias y pruebas de laboratorio se centra en alteraciones leucocitarias.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781291081534",
@@ -36,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5d40155110d774e",
+  "fuente_hash": "62655e4401875cec",
   "origen": "meta-web"
 }

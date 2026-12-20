@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a aficionados juveniles y adultos al terror contado mediante imágenes y textos, con la participación de distintos autores. El título lo identifica como el n.º 10 de una colección, cuyo contenido se aleja de las preferencias de quienes evitan las historias de miedo.",
+      "texto": "El terror en formato cómic define Eerie nº 10/27 (Terror), una publicación de Varios autores con 272 páginas. Encaja con lectores interesados en el género y en las obras gráficas, pero no con quienes prefieren relatos sin elementos de terror o novelas escritas únicamente en prosa. El título lo identifica como el n.º 10 de 27.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para conservar la colección en papel, la edición en tapa dura reúne 272 páginas con una encuadernación rígida que protege el interior. El formato Kindle reduce el espacio necesario para almacenar los volúmenes y permite leer el cómic en dispositivos con pantallas amplias.",
+      "texto": "Eerie nº 10/27 (Terror) ofrece sus 272 páginas en tapa dura y Kindle. La edición física de Planeta Cómic permite conservar el volumen encuadernado y utilizarlo como regalo; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro. Ambas opciones corresponden al mismo título de terror.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 09/29: 9 (Terror) comparte con este volumen el género de terror y la autoría colectiva, pero pertenece a otra colección. Creepy nº 11/29 mantiene esa afinidad mediante una recopilación de terror, con una numeración propia que no continúa la del presente ejemplar.",
+      "texto": "Creepy nº 09/29: 9 (Terror) comparte con Eerie nº 10/27 (Terror) el género de terror, el formato de cómic y la autoría de Varios autores. La diferencia está en la colección y en la numeración que identifica cada título. Para quien siga publicaciones de terror gráfico, la comparación sirve para distinguir dos series y sus respectivos volúmenes.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411406116",
-        "isbn-9788411406130"
+        "isbn-9788411406116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "48f6f407b896278e",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

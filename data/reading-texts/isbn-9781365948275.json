@@ -4,40 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan romance en una novela de extensión media, 244 páginas, firmada por lirienne Barjavel. La edición de Lulu Press es de 2017, un dato a tener en cuenta si se busca una novedad reciente. Quien prefiera fantasía, misterio o una lectura infantil encontrará aquí un género distinto.",
-      "evidencias": [
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, ligera para leer en casa o llevar en el bolso. Sus 244 páginas forman un volumen impreso manejable.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con 25 citas y un café (ACTUAL), de Laura Alonso, porque ambos títulos se mueven en el terreno romántico y ponen las citas o los sentimientos en primer plano desde el título. Se diferencia en la autoría y en la extensión conocida: Sentido y Sensibilidad es de lirienne Barjavel y tiene 244 páginas. También se diferencia del tono de comedia de citas que sugiere el otro título frente a un título centrado en el sentido y la sensibilidad.",
+      "texto": "Sentido y Sensibilidad, de lirienne Barjavel, figura dentro del romance y está publicado en castellano. Sus 244 páginas corresponden a una obra de narrativa que comparte título con otras publicaciones del catálogo, por lo que conviene identificarla por su autora y su editorial, Lulu Press.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
+        "idioma",
+        "editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sentido y Sensibilidad se presenta en tapa blanda, con 244 páginas en castellano. Lulu Press firma la edición publicada en 2017, identificada con el ISBN 9781365948275, que permite distinguir este volumen de otras publicaciones con el mismo título.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sentido y Sensibilidad comparte título con Sentido y sensibilidad: 1 (Clásicos Libres), de Jane Austen, aunque se presenta como una publicación de lirienne Barjavel. También se diferencia de Estuche Jane Austen: Sentido y sensibilidad · Orgullo y prejuicio · Emma (Biblioteca Jane Austen), que reúne varias obras, mientras que el volumen de Lulu Press se presenta como un libro independiente de 244 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399120578"
+        "isbn-9791370193249",
+        "isbn-9788408305200",
+        "isbn-9788491057345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cb31bc7689772567",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

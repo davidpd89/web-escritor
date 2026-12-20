@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a quienes disfrutan de la narrativa breve y prefieren alternar textos de diferentes autores. Su extensión de 84 páginas y su carácter colectivo encajan menos con quienes buscan una novela larga centrada en una única historia.",
+      "texto": "La sombra del Tigre 2025 pertenece al ámbito de los relatos y está firmado por Varios autores. Su extensión de 84 páginas encaja con quien busca una lectura breve dentro de este género, pero no responde a la búsqueda de una novela larga ni de una obra centrada en un único autor.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -13,31 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne los relatos de distintos autores en un volumen de 84 páginas. Su extensión facilita transportarlo, distribuir la lectura en sesiones cortas y marcar los textos a los que se quiera regresar.",
+      "texto": "La sombra del Tigre 2025 se presenta en tapa blanda, con 84 páginas que permiten transportarlo sin el volumen de una obra extensa. Ediciones Trabe SL publica esta edición en castellano, destinada a la lectura en papel y con una extensión contenida.",
       "evidencias": [
-        "autores",
-        "categorias",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la narrativa breve y la autoría colectiva con Antología del cuento grotesco: 1 (Clásica) y Cuentos victorianos de fantasmas para Navidad (Clásica). Estos títulos ofrecen criterios temáticos concretos de selección, respectivamente lo grotesco y los fantasmas de tradición victoriana, mientras que La sombra del Tigre 2025 se presenta como un volumen colectivo de relatos.",
+      "texto": "La sombra del Tigre 2025 puede situarse junto a Antes de los dieciocho. Antología de cuentos (Contemporánea) por su relación con los relatos y su autoría colectiva. El segundo se presenta expresamente como una antología de cuentos, mientras que La sombra del Tigre 2025 se identifica editorialmente como una obra de relatos de 84 páginas. Ambos están firmados por Varios autores.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467026191",
-        "isbn-9788445022955"
+        "isbn-9788408309819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ba302514058f037d",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -1,41 +1,42 @@
 {
   "id": "isbn-9781365800191",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando dios te regala una manzana, de Brayan Sánchez, encaja con quien busca un texto corto de 92 páginas dentro de religión y espiritualidad. No encaja con quien quiere estudio teológico extenso o novela.",
+      "texto": "Cuando dios te regala una manzana, de Brayan Sánchez, se incluye en religión y espiritualidad. Quien lee textos breves de esa materia tiene un volumen de 92 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuando dios te regala una manzana, de Brayan Sánchez, está en Tapa blanda y Kindle, con 92 páginas. Las 92 páginas en tapa blanda facilitan prestar y subrayar, el Kindle permite tener el texto de 92 páginas siempre en el móvil para releer.",
+      "texto": "Kindle acompaña a la tapa blanda de Lulu Press en Cuando dios te regala una manzana. La edición impresa suma 92 páginas, dato que sirve para comparar ambas presentaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion, ambos tratan temática religiosa, pero el de Brayan Sánchez es relato breve de 92 páginas y el otro es guía sobre evangelización.",
+      "texto": "Claves de Mormon, de James Warr, nombra una tradición concreta frente al título Cuando dios te regala una manzana. Alianza De Amor Con El Corazón De Jesús... pone el acento en Jesús, con autor distinto, Henri Ramière.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9798988975045"
+        "isbn-9780557349838",
+        "isbn-9781021295101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "215e5464040b2aa0",
+  "fuente_hash": "714a65838e2625b7",
   "origen": "meta-web"
 }

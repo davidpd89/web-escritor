@@ -4,46 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del romance con rivalidad laboral y de historias ambientadas en librerías de Boston. No encaja con quien busca thriller o ensayo, porque La guerra de las librerías (Lo más visto) sigue a Josie Klein y Ryan Lawson en competencia por un ascenso y en un foro literario online.",
+      "texto": "Josie Klein y Ryan Lawson protagonizan un duelo de ventas entre librerías vecinas en Boston con giro de correspondencia anónima. Encaja con lectores de romance contemporáneo que disfrutan del choque entre rivales con identidad oculta.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ali Brady construye una comedia romántica laboral donde la fusión de dos tiendas decide un ascenso por facturación estival. El contraste entre la meticulosidad de Josie y el caos de Ryan sostiene el conflicto.",
+      "evidencias": [
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone romance con rivalidad entre gerentes de librerías en la misma calle de Boston y fusión de tiendas. La historia combina competencia por beneficios durante el verano y amistad en un foro literario online, con Josie Klein y Ryan Lawson chateando sin saber quién es el otro.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 464 páginas dan margen para una lectura por entregas y para marcar eventos competitivos. Es el formato recogido para la edición de Montena, cómodo para lectura en casa y para transporte.",
+      "texto": "Montena edita La guerra de las librerías (Lo más visto) en tapa blanda con 464 páginas en castellano. El catálogo recoge solo esa encuadernación para la novela fechada el 11 de febrero de 2027.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 10 citas a ciegas (Ficción), de Ashley Elston, que plantea citas concertadas, La guerra de las librerías (Lo más visto) plantea rivalidad entre librerías y contacto anónimo en foro. Ambas son romance, pero una se organiza en torno a citas y la otra en torno a trabajo y fusión de tiendas.",
+      "texto": "Frente a Blanca Navidad en Escocia: El mejor misterio con encanto escocés para iluminar estas Navidades. (En tierras de Escocia, Libro 6) (Harper +), de Julie Shackman, anclada en el ciclo festivo, esta novela sitúa el romance en una campaña de verano. Respecto a La lista de los deseos (Premio Jaén de Narrativa Juvenil 2026) (Serie Infinita), de María Peláez García, desplaza el foco hacia la rivalidad profesional entre adultos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408234401"
+        "isbn-9791387973988",
+        "isbn-9788416502844"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f2ec377882b91c46",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

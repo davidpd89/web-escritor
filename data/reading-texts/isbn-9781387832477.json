@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien busca poesía en castellano en edición breve de 174 páginas de Luis M. Polo Martínez. Quien espere novela, ensayo histórico o cómic no lo encontrará aquí, porque la editorial lo sitúa en poesía.",
+      "texto": "Antes del albor del tiempo, de Luis M. Polo Martínez, pertenece a la poesía en castellano. Su título introduce una referencia temporal anterior al amanecer y presenta una obra poética de 174 páginas, publicada por Lulu.com.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 174 páginas en castellano de Lulu.com en edición de tapa blanda; es ligera para llevar en mochila, subrayar y prestar. Publicada el 4 de junio de 2018 sin tapa dura ni Kindle, se lee y guarda en papel sin ocupar mucho.",
+      "texto": "Lulu.com publicó Antes del albor del tiempo en tapa blanda, con 174 páginas en castellano. Esta edición de Luis M. Polo Martínez tiene fecha editorial del 2018-06-04 y corresponde a un volumen impreso de poesía.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "edicion",
         "fecha_publicacion",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte estante con 100 poemas para matar el tiempo, de Manuel Vivanco, otro poemario breve en castellano, aunque con autor y voz distintos. Frente a (B)andadas, de David Rejas Plazas, mantiene la forma poética pero cambia de propuesta temática y de firma.",
+      "texto": "Arqueologías: 1765 (La Cruz del Sur) comparte con Antes del albor del tiempo una referencia conceptual al pasado desde sus respectivos títulos. La obra de Ada Salas utiliza la arqueología como imagen central, mientras que Luis M. Polo Martínez sitúa su propuesta poética en un tiempo anterior al albor. Ambas permiten comparar dos formas de presentar la temporalidad desde la poesía.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9788418935619"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "79293ef278c8e6e1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

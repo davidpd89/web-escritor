@@ -4,34 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan Romancero de Jose Carlos Botto Cayo, un título breve en castellano. No es novela ni manual, es una obra de 46 páginas que se lee en una sentada y no desarrolla trama larga.",
+      "texto": "Jose Carlos Botto Cayo titula Romancero un libro de poesía de 46 páginas, publicado el 29 de octubre de 2010. Quien busca la forma del romance en verso, y no una novela histórica, encuentra aquí un volumen breve en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Romancero ocupa poco y se lleva en el bolsillo gracias a sus 46 páginas. Es el único formato disponible en Lulu Press, Inc., pensado para lectura rápida y relectura de poemas sueltos.",
+      "texto": "Jose Carlos Botto Cayo publicó Romancero en Lulu Press, Inc. el 29 de octubre de 2010, en tapa blanda. Son solo 46 páginas de poesía en castellano en ese formato citado, sin Kindle ni audiolibro entre los disponibles.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte género con 100 poemas para matar el tiempo, de Manuel Vivanco, ambos son poesía en castellano y de extensión contenida. Se diferencia en autoría: Romancero es de Jose Carlos Botto Cayo y reúne su propio romancero, el otro es una antología de otro autor.",
+      "texto": "Maravillosa, de Rosanna Blanchard, comparte con Romancero el terreno poético y un título de una sola palabra. La diferencia está en lo que anuncia cada uno: Romancero, de Jose Carlos Botto Cayo, remite al romance como forma en 46 páginas, mientras Maravillosa se centra en un adjetivo.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9780692751534"
       ]
     }
   ],

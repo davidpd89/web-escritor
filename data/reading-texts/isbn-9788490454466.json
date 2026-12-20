@@ -1,47 +1,44 @@
 {
   "id": "isbn-9788490454466",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Acoso a la familia encaja con lectores de derecho que buscan el análisis de Tomás Prieto Álvarez y otros sobre familia. Con 256 páginas es texto de consulta jurídica; no encaja con quien quiera narrativa juvenil o poesía.",
+      "texto": "Acoso a la familia, de Tomás Prieto Álvarez y otros, se clasifica en derecho. Quien estudia esa materia aplicada a la familia tiene aquí 256 páginas sobre el acoso nombrado en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Acoso a la familia, de Tomás Prieto Álvarez y otros, está en tapa blanda con 256 páginas en castellano, edición de Editorial Comares de 2016. El blando de 256 páginas permite abrirlo en mesa de trabajo y transportarlo a clase sin añadir volumen de tapa dura. Es el formato previsto en estos datos para consulta jurídica.",
+      "texto": "Editorial Comares, el 2016-10-10, publica Acoso a la familia solo en tapa blanda, sin Kindle ni audiolibro. Son 256 páginas impresas en castellano para el volumen de Tomás Prieto Álvarez y otros.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
         "fecha_publicacion",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Acceso a la justicia e integración digital de las personas mayores (Estudios), de Ana Isabel Blanco García, comparte familia de derecho con Acoso a la familia. Acoso a la familia trata el acoso a la familia y Acceso a la justicia aborda justicia e integración digital, con distinto tema dentro del mismo ámbito jurídico.",
+      "texto": "Compendio de Derecho de Familia comparte con Acoso a la familia el terreno del derecho de familia. Se diferencian en el alcance que anuncia cada título: un compendio general frente al acoso concreto a la familia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370610128"
+        "isbn-9791370475901"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "538a96b30d961f98",
+  "fuente_hash": "08a03da5bccbd1ca",
   "origen": "meta-web"
 }

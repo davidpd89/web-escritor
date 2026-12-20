@@ -4,28 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica en castellano y sigue a Chus González en formato extenso. Quien no quiera narrativa contemporánea con trasfondo histórico encontrará menos encaje.",
+      "texto": "Encaja con lectores que buscan ficción histórica y disponen de tiempo para una novela de 286 páginas. Su planteamiento narrativo responde a intereses distintos de los de quien busca un ensayo histórico, un manual académico o una recopilación documental.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 286 páginas de la edición de Editorial Letra Minúscula se sostienen como ejemplar físico para lectura seguida. En Kindle ocupa un único archivo de Cuando se congele el infierno disponible para llevar en el móvil.",
+      "texto": "La tapa blanda contiene 286 páginas en castellano y permite avanzar por la novela en sesiones repartidas a lo largo de varios días. La edición Kindle facilita continuar la lectura durante los desplazamientos, ajustar el tamaño de letra y consultar el texto desde dispositivos compatibles sin transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion",
-        "formatos_disponibles"
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "92854ea76f267d69",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

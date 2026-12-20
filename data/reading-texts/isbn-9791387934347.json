@@ -1,47 +1,52 @@
 {
   "id": "isbn-9791387934347",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a viajeros interesados en la fotografía, la arquitectura mediterránea y las costumbres locales. Encaja menos con quienes buscan una guía centrada en itinerarios detallados, presupuestos y recomendaciones prácticas para organizar sus vacaciones.",
+      "texto": "El litoral entre Niza, Cannes, Saint-Tropez, Saint-Paul-de-Vence y Èze guía a quienes buscan un recorrido visual por el Mediterráneo más que un itinerario práctico. Maud Simon reúne más de 300 fotografías contemporáneas, material de archivo inédito y una lista de reproducción pensada para acompañar el ambiente de la Costa Azul.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone conocer la Costa Azul mediante la fotografía y sus referencias culturales, con especial atención al paisaje y la vida cotidiana. Reúne más de 300 imágenes actuales, material fotográfico histórico inédito y una selección musical relacionada con el destino.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Los contrastes de luz sobre acantilados ocres, fachadas en tonos pastel y pueblos discretos articulan este retrato de la Costa Azul. El enfoque combina memoria artística —con mención a Alexandre Najjar y L’Astronome— con escenas cotidianas en mercados artesanales, fiestas tradicionales y pausas bajo los pinos.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de 290 páginas está orientada a la consulta visual y a la conservación de un volumen fotográfico. Su encuadernación rígida favorece el uso doméstico y su presentación como regalo frente al transporte cotidiano durante una escapada.",
+      "texto": "Cinco Tintas publica esta edición en tapa dura con 290 páginas en castellano. Es el único formato registrado en el catálogo para este título, con fecha de publicación prevista para el 2027-03-15.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 101 cosas que hacer en Barcelona al menos una vez en la vida (FUERA DE ESCENA) el interés por conocer un destino concreto. Mientras aquel organiza su propuesta alrededor de actividades, Maud Simon concede mayor protagonismo a las imágenes, el paisaje mediterráneo y las tradiciones locales.",
+      "texto": "Frente a Costa amalfitana (VIAJES), de Natasha Penot, el volumen comparte el foco en costas mediterráneas de atractivo consolidado, aunque aquí el peso recae en el archivo fotográfico y musical de la Costa Azul. Con Cícladas (VIAJES), de Maud Vidal-Naquet, coincide en el paisaje insular y marítimo, pero cambia el archipiélago griego por el tramo continental francés.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388015724"
+        "isbn-9791387934156",
+        "isbn-9791387934330"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1d5d70786972f45",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4f0bb0be0e22816d",
+  "origen": "gemini-web"
 }

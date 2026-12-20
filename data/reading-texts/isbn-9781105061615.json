@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Busca a lectores de Narrativa contemporánea en castellano que quieran una novela corta de Osiris Madera. Con 178 páginas, Ahora el viento es más oscuro no es un ensayo ni literatura juvenil catalogada como tal, sino ficción contemporánea.",
+      "texto": "Ahora el viento es más oscuro, de Osiris Madera, pertenece a la narrativa contemporánea. El título utiliza una imagen relacionada con el viento y la oscuridad, pero no identifica personajes ni acontecimientos concretos. La edición de Lulu.com tiene 178 páginas y está publicada en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda mantiene las 178 páginas; en Kindle, también, se lleva entero en el móvil y permite buscar y subrayar. No figura audiolibro entre las opciones para decidir por escucha.",
+      "texto": "Ahora el viento es más oscuro puede leerse en tapa blanda o en Kindle. La edición impresa de Lulu.com tiene 178 páginas y se publicó el 13 de septiembre de 2011. Ambos formatos corresponden al título de Osiris Madera, aunque la paginación indicada identifica el volumen en papel.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, coincide en la etiqueta de narrativa pero cambia la autoría y el proyecto. Frente a 0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.), de fjromero, Ahora el viento es más oscuro se presenta como título único de Osiris Madera, no como entrega numerada de serie.",
+      "texto": "Ahora el viento es más oscuro puede contrastarse con De las sombras me encargo yo: 3007 (Territorios), de Anna Mallamo. Ambos títulos recurren a imágenes de oscuridad, aunque el de Osiris Madera las relaciona con el viento y el de Anna Mallamo menciona expresamente las sombras. Esa diferencia permite distinguir sus motivos anunciados sin atribuirles conflictos que los títulos no describen.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9788412983401"
+        "isbn-9791387967314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "22616db414a5c028",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

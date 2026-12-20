@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de literatura clásica interesados en la infancia, las desigualdades sociales y las condiciones de vida de otras épocas. Aunque sus protagonistas son menores, el tratamiento de la pobreza y el sufrimiento lo aleja de las lecturas infantiles de entretenimiento.",
+      "texto": "Diez cuentos ambientados en la Italia decimonónica acercan Pequeñas almas (CLASICOS) a lectores interesados en la crónica social de época. Matilde Serao reúne en sus 304 páginas episodios de carencia material, infancia trabajadora y calles concurridas.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una colección de diez relatos clásicos que exploran la infancia en condiciones de pobreza. Ambientados en la sociedad italiana de finales del siglo XIX, los textos combinan situaciones de exclusión social con escenas de juego y asombro infantil. El enfoque poético convive con la reflexión sobre las desigualdades.",
+      "texto": "El volumen reúne relatos ligados a la precariedad urbana, con piezas como La florista, Juegos, En el colegio y Los desplazados. Más que una trama continua, cada cuento observa un episodio distinto bajo un tono lírico y de observación social.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,28 +22,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 304 páginas distribuidas en diez relatos. Su estructura permite organizar la lectura por historias completas, alternando sesiones breves con otras más extensas sin necesidad de avanzar por una única trama.",
+      "texto": "Libros de Seda publica Pequeñas almas (CLASICOS) en tapa blanda, identificada en la ficha como Tapa blanda · Libros de Seda. Son 304 páginas en castellano, sin alternativa en Kindle ni en audiolibro dentro de esta edición.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "24 historias para enamorarte en navidad: Relatos navideños comparte la estructura de colección de relatos, aunque su temática es sentimental y navideña. Matilde Serao centra sus historias en las condiciones sociales de la infancia y las sitúa en un contexto histórico concreto.",
+      "texto": "A diferencia de Cuentos de la selva para los niños: Anotado, que mira hacia la naturaleza y el público infantil, la antología de Matilde Serao se concentra en barrios y carencias del siglo XIX. Con A la hora de la rata comparte el formato de libro de cuentos, pero cambia la fantasía y la mitología por el testimonio costumbrista.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409929177"
+        "isbn-9791388356384",
+        "isbn-9781648000508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "921d3bd35e6461dc",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y thriller que aceptan una extensión de 327 páginas. No encaja con público infantil ni con quien busque un ensayo o un libro de poesía suelto.",
+      "texto": "Sangre y poesía: El manuscrito de Frida pertenece al misterio y al thriller, con un manuscrito identificado en el título como elemento central. Jose Manuel Serrano Ramon firma esta obra de 327 páginas. La combinación de sangre, poesía y el manuscrito de Frida define los motivos anunciados para esta narración.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lleva como libro físico de 327 páginas para leer en casa o en trayectos, con la ventaja de prestarlo o guardarlo en estantería. En Kindle ocupa menos espacio y permite seguir Sangre y poesía: El manuscrito de Frida en el móvil sin cargar el volumen. Para quien lee de noche fuera de casa, el digital evita peso; para quien prefiere papel en misterio y thriller, la tapa blanda es la opción física disponible.",
+      "texto": "Sangre y poesía: El manuscrito de Frida se ofrece en tapa blanda y Kindle. La edición impresa de Independently Published tiene 327 páginas en castellano y está firmada por Jose Manuel Serrano Ramon. Su fecha de publicación es 2020-06-24, mientras que Kindle figura como alternativa digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 25 días hasta Navidad, presentado como thriller en su descripción de catálogo. Se diferencia porque Sangre y poesía: El manuscrito de Frida nombra un manuscrito y a Frida en el título.",
+      "texto": "Cuando el pasado te alcanza, de Manuel Salado Perez, comparte con Sangre y poesía: El manuscrito de Frida la presencia de un motivo relacionado con acontecimientos anteriores. El primer título señala las consecuencias del pasado, mientras que la obra de Jose Manuel Serrano Ramon introduce un manuscrito asociado a Frida y elementos de sangre y poesía. La comparación distingue el peso del pasado frente al objeto concreto anunciado como eje del misterio.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427055063"
+        "isbn-9780244728427"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4134076d2d6f72da",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

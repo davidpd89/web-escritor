@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos que leen novela histórica con romance y misterio, en Una dama en juego, de Carla Montero, con 432 páginas. Es una lectura larga para seguir una trama de época con tensión sentimental y de intriga. Quien busque algo breve, infantil o sin componente histórico quedará fuera.",
+      "texto": "Carla Montero firma Una dama en juego (Best Seller | Ficción), una novela de 432 páginas en Penguin Bolsillo. Quien sigue a Carla Montero y busca una dama como centro del título tiene aquí esta obra de 2012.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, como libro de bolsillo de Penguin Bolsillo, sus 432 páginas se llevan mejor en el bolso que en una edición grande. En Kindle se evita el peso y se lee en el móvil en trayectos largos. Para subrayar y prestar, el papel de bolsillo resulta más directo.",
+      "texto": "Penguin Bolsillo lo da como libro de bolsillo de 432 páginas y también en Kindle. La opción impresa corresponde a esa edición de bolsillo; la digital mantiene el mismo título de Carla Montero sin volumen.",
       "evidencias": [
         "editorial",
         "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a La dama de la niebla (Novela) y a El jardín de las mujeres Verelli (Novela) por compartir autora, Carla Montero. Frente a Crónicas de un impostor: Peyton (Romántica), aquí pesan también lo histórico y el misterio.",
+      "texto": "La dama de la niebla (Novela), de Carla Montero, repite dama en el título y autora, con la niebla como elemento diferenciador frente al juego. El jardín de las mujeres Verelli (Novela) desplaza el centro a las mujeres Verelli y a un jardín.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788423370696",
-        "isbn-9788423370702",
-        "isbn-9791399124590"
+        "isbn-9788423370702"
       ]
     }
   ],

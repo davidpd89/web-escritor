@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de filosofía interesados en Arthur Schopenhauer y en ensayos sobre amor, mujeres y muerte. Quien busque una novela o una introducción breve encontrará textos ensayísticos de 224 páginas.",
+      "texto": "El amor, las mujeres y la muerte son los asuntos que articulan El Amor, Las Mujeres y La Muerte: Y otros ensayos, de Arthur Schopenhauer. La obra reúne reflexiones filosóficas en forma de ensayos y permite abordar estas cuestiones desde el pensamiento del autor, en lugar de seguir una exposición narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Amor, Las Mujeres y La Muerte: Y otros ensayos, de Arthur Schopenhauer, consta en tapa blanda y Kindle. En papel, sus 224 páginas permiten anotar márgenes y volver a un ensayo concreto con marcas. En Kindle se lleva junto a otros títulos y se consulta en pantalla fuera de casa.",
+      "texto": "El Amor, Las Mujeres y La Muerte: Y otros ensayos figura en tapa dura, tapa blanda y Kindle. Editorial Edaf publicó una edición de 224 páginas en tapa blanda, fechada el 2007-04-16; las otras opciones permiten elegir una encuadernación rígida o una versión digital de la obra de Arthur Schopenhauer.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dialéctica erística: o Arte de tener razón en 38 artimañas comparte autor, Arthur Schopenhauer. Este libro reúne ensayos sobre amor, mujeres y muerte, frente a un título centrado en tener razón.",
+      "texto": "Los dos problemas fundamentales de la ética: 1012 comparte con El Amor, Las Mujeres y La Muerte: Y otros ensayos el tratamiento filosófico de cuestiones morales en la obra de Arthur Schopenhauer. El primero delimita su asunto a los problemas de la ética, mientras que el segundo reúne ensayos sobre el amor, las mujeres y la muerte. Dialéctica erística: o Arte de tener razón en 38 artimañas desplaza el interés hacia las estrategias de argumentación.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788432314223",
         "isbn-9788413641058"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d396e2627c911794",
-  "origen": "meta-web"
+  "fuente_hash": "5452e5dc9b289aec",
+  "origen": "copilot-web"
 }

@@ -1,39 +1,40 @@
 {
   "id": "isbn-9781471717567",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un apunte breve de 70 páginas sobre Alteraciones renales y pruebas de laboratorio. No encaja con quien busca novela o ensayo literario, porque el título y sus 70 páginas apuntan a consulta técnica y no a ficción.",
+      "texto": "Renales es el adjetivo que acota estas alteraciones y pruebas de laboratorio de 2012. Atiende a quien estudia ese ámbito analítico concreto dentro de manuales y formación. Su tema renal lo diferencia de los manuales hepáticos o leucocitarios.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda, con 70 páginas en edición de Lulu.com. Con esa extensión, la tapa blanda funciona como cuaderno de consulta rápida en bata o mochila de laboratorio.",
+      "texto": "70 páginas componen la tapa blanda de Lulu.com. No consta otra encuadernación ni formato digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Alteraciones de los hematíes y técnicas de laboratorio y con Alteraciones leucocitarias y pruebas de laboratorio, comparte planteamiento centrado en pruebas de laboratorio y formato breve, pero este título se centra en lo renal y no en hematíes o leucocitos.",
+      "texto": "Alteraciones leucocitarias y pruebas de laboratorio mantiene el esquema de alteraciones y pruebas, pero pasa de lo renal a lo leucocitario. Alteraciones plaquetarias y pruebas de laboratorio traslada ese mismo esquema a las plaquetas.",
       "evidencias": [
         "afines_catalogo",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9781291081534",
-        "isbn-9781291076714"
+        "isbn-9781291076714",
+        "isbn-9781291064919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af9d88915b943615",
+  "fuente_hash": "b4e9346146312cd5",
   "origen": "meta-web"
 }

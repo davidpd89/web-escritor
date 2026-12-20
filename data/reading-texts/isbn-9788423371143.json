@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela negra que disfrutan reconstruyendo crímenes antiguos y relacionando pistas con conflictos personales de los investigadores. Los asesinatos rituales y la violencia contra las víctimas lo alejan del misterio ligero.",
+      "texto": "El título lo identifica como el n.º 3 y la subinspectora Alex Serra busca qué ocurrió con su hermana Lía. Un cadáver en hielo de los Pirineos reabre asesinatos rituales.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina una investigación criminal retrospectiva con un misterio familiar todavía abierto. La reconstrucción de los asesinatos de 2006 obliga a relacionar pruebas físicas, grabaciones antiguas y acontecimientos que comprometen la trayectoria profesional de la investigadora.",
+      "texto": "Una geóloga halla en una cueva glaciar de los Pirineos un cuerpo momificado con herida de bala en la pierna. Jordi Llobregat lo conecta con mujeres quemadas vivas, muñecas de trapo recibidas antes de morir y cintas VHS de Lía.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 512 páginas y permite consultar físicamente pasajes anteriores durante la reconstrucción del caso. Kindle reduce el peso que supone transportar una novela de esta extensión y facilita la búsqueda de nombres o pistas.",
+      "texto": "Ediciones Destino publica Las muñecas no arden en el hielo en tapa blanda con 512 páginas, en castellano. También consta en Kindle, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "25 días hasta Navidad comparte el terreno del thriller y la vinculación del misterio con las fechas navideñas. La novela de Jordi Llobregat utiliza ese periodo para reconstruir una investigación policial del pasado, mientras que el otro título se presenta como un thriller de adviento.",
+      "texto": "Aguas turbulentas sitúa en Edimburgo un pasado siniestro y un presente oscuro según su descripción. Las muñecas no arden en el hielo usa Pirineos, hielo y fuego ritual como escenarios.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427055063"
+        "isbn-9791370310318"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8d719e5be04729a2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,34 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y aventuras que siguen la serie Sharpe de Bernard Cornwell y buscan Los rifles de Sharpe: Batalla de La Coruña (1809) de 448 páginas. No encaja con quien espera poesía o manual, porque es narrativa histórica bélica.",
+      "texto": "La batalla de La Coruña de 1809 marca el marco histórico de Los rifles de Sharpe: Batalla de La Coruña (1809) (Narrativas Históricas). Bernard Cornwell utiliza a Sharpe como figura identificadora de esta novela, cuyo título permite reconocer tanto el episodio militar como el año en que se sitúa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los rifles de Sharpe circula en tapa blanda de Editora y Distribuidora Hispano Americana con 448 páginas para lectura corrida. En Kindle se lleva entero en el móvil y permite búsquedas dentro de las 448 páginas de Bernard Cornwell.",
+      "texto": "Kindle y tapa blanda son los formatos recogidos para la historia de Sharpe situada en la batalla de La Coruña de 1809. La versión impresa tiene 448 páginas y corresponde a Editora y Distribuidora Hispano Americana. La alternativa Kindle permite acceder al mismo título en formato electrónico.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La presa de Sharpe: Batalla de Copenhague 1807 (Narrativas Históricas) comparte autor Bernard Cornwell y protagonista Sharpe, con tono bélico similar pero otra campaña. El sitio de Calais: 3 (Narrativas Históricas) también es de Bernard Cornwell, con otro protagonista y otra ambientación histórica.",
+      "texto": "La presa de Sharpe: Batalla de Copenhague 1807 (Narrativas Históricas) y Los rifles de Sharpe: Batalla de La Coruña (1809) (Narrativas Históricas) comparten protagonista nominal y una batalla histórica como referencia. El primero señala Copenhague en 1807; el segundo, La Coruña en 1809. Esa diferencia permite distinguir los episodios dentro de las novelas de Sharpe escritas por Bernard Cornwell.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788435065658",
         "isbn-9788435063715"
       ]
     }
@@ -39,5 +37,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "8bab580f32b562b6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

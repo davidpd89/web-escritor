@@ -1,51 +1,44 @@
 {
   "id": "isbn-9788413023755",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en polinizadores, biodiversidad y conservación en Menorca. No encaja con quien busque una guía general de insectos, porque se centra en especies de sírfidos destacadas en ese contexto insular.",
+      "texto": "Antonio Ricarte Sabater evalúa sírfidos de Menorca, Reserva de la Biosfera, con apoyo del Institut Menorquí d'Estudis (IME). Moscas cernidoras y moscas de las flores son los polinizadores estudiados.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura especializada y corta para quien sigue la conservación de polinizadores. En 60 páginas revisa la situación de varias especies de sírfidos en Menorca con los criterios de la UICN.",
+      "modulo": "contenido_y_uso",
+      "texto": "La evaluación aplica criterios de la UICN a especies destacadas de sírfidos menorquines. Sirve para conocer su estado en Menorca, Reserva de la Biosfera; el Institut Menorquí d'Estudis (IME) apoya el trabajo de Antonio Ricarte Sabater.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 60 páginas se consultan rápido y caben en una mochila para contrastar datos sobre sírfidos de Menorca fuera de casa. Sirve para anotar especies y criterios de la UICN al margen sin cargar con un volumen grueso. Es el único formato disponible para esta edición de Antonio Ricarte Sabater.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se diferencia de #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, porque este libro trata de polinizadores y no de fiscalidad. También se aparta de (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, al ocuparse de la conservación de sírfidos en Menorca.",
+      "modulo": "que_formato_elegir",
+      "texto": "Antonio Ricarte Sabater concentra la evaluación de sírfidos de Menorca en 60 páginas. Publicacions Institucionals Universitat D'alacant lo publica en castellano y tapa blanda el 2026-11-16. No consta Kindle, audiolibro ni tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
         "sinopsis_editorial",
-        "titulo"
-      ],
-      "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "lecturas_afines: «Transporte» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
+    "faltan módulos: lecturas_afines"
+  ],
   "version": 3,
-  "fuente_hash": "f72990b3e278a9cd",
+  "fuente_hash": "a3cdc20fd9754330",
   "origen": "meta-web"
 }

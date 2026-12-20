@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que buscan una novela de 376 páginas de Marta Elías. El título lo identifica como el n.º 2, así que quien prefiera empezar por el principio o leer un libro autoconclusivo debe tenerlo en cuenta.",
+      "texto": "La espada invencible: 2 se dirige a lectores interesados en las aventuras fantásticas con elementos de misterio. Sus 376 páginas encajan menos con quienes buscan una lectura breve o prefieren historias estrictamente realistas.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 376 páginas se transportan con menos peso que en una encuadernación rígida. Esta versión en castellano de Los Libros del Salvaje es la única opción entre los formatos disponibles.",
+      "texto": "La edición en tapa blanda permite leer las 376 páginas en formato físico sin el peso adicional de una cubierta rígida. Resulta práctica para repartir la lectura entre casa y los desplazamientos habituales.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tridente de Shiva: 1 comparte autoría con La espada invencible: 2, pues ambos libros están escritos por Marta Elías. La numeración distingue las dos obras, cuyos títulos las identifican como el n.º 1 y el n.º 2, respectivamente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412767599"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9183bebcef263003",
-  "origen": "meta-web"
+  "fuente_hash": "87bfce2c3b03f7a3",
+  "origen": "chatgpt-web"
 }

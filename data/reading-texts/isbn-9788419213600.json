@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que busca un libro breve sobre ciencia, con el título Ellas (Ciencia) como eje. Sus 36 páginas lo alejan de quien espera una novela o una lectura larga continuada.",
+      "texto": "Ellas (Ciencia), de Xulio Gutiérrez, condensa su propuesta infantil en 36 páginas. Quien busque ciencia para primeros lectores y una lectura corta tiene aquí esa medida. No sirve a quien necesite un libro extenso para varias sesiones largas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, un formato que protege bien un libro infantil de 36 páginas pensado para hojearse y releerse. No hay otra opción entre los formatos disponibles para llevarlo en el móvil o escucharlo.",
+      "texto": "36 páginas en tapa dura de Kalandraka Editora protegen un libro infantil breve pensado para hojear muchas veces. La cubierta rígida ayuda a conservarlo en una estantería infantil y a entregarlo como regalo. Es el formato disponible para Ellas (Ciencia).",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon), de Paul Mason, ambos títulos nombran la ciencia. Ellas (Ciencia) es de Xulio Gutiérrez y no anuncia un tema corporal en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408294825"
       ]
     }
   ],

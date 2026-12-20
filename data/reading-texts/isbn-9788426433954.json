@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Mafalda y le interesa su comentario sobre la guerra y la paz. No encaja con quien espera un relato extenso, porque Guerra y paz, de Quino, tiene 40 páginas de tiras.",
+      "texto": "Guerra y paz (La pequeña filosofía de Mafalda) presenta a Quino en 40 páginas con guerra y paz como tema del título. La pequeña filosofía de Mafalda sitúa el volumen en esa serie breve de Lumen.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 40 páginas se hojean con facilidad y se regalan bien. En Kindle se lleva entero en el móvil para leer las tiras en cualquier momento.",
+      "texto": "Tapa blanda y Kindle son los formatos citados para este Quino de 40 páginas. Lumen firma el impreso en tapa blanda de Guerra y paz (La pequeña filosofía de Mafalda).",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La injusticia (La pequeña filosofía de Mafalda), de Quino, comparte colección, pero anuncia injusticia frente a guerra y paz de este título. Un aire de familia (La pequeña filosofía de Mafalda) desplaza el foco anunciado a la familia, manteniendo La pequeña filosofía de Mafalda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426432988",
+        "isbn-9788426432995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac13da88665153ed",
+  "fuente_hash": "53f44caa0f92cd8f",
   "origen": "meta-web"
 }

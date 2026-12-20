@@ -1,33 +1,32 @@
 {
   "id": "isbn-9791370078195",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el manga, el anime y las publicaciones coleccionables dedicadas a estas disciplinas. Su atención a Neon Genesis Evangelion responde a un interés más específico que el de quienes buscan publicaciones sobre arte y diseño en general.",
+      "texto": "Neon Genesis Evangelion ocupa la entrega X de Colección Mundo Manganime. Quien sigue esa colección por series concretas encuentra aquí el volumen dedicado a Neon Genesis Evangelion.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 144 páginas en castellano. La encuadernación rígida favorece su conservación como volumen de colección y permite mantenerlo junto a otras entregas para consultarlas por separado.",
+      "texto": "Colección Mundo Manganime: Neon Genesis Evangelion: X consta en tapa dura y no en otro formato disponible. Reúne 144 páginas en castellano de RBA Coleccionables España, publicadas por RBA Coleccionables. Su fecha es 2026-05-27 para esta entrega X.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y autoría con Colección Mundo Manganime: Death Note: XII y Colección Mundo Manganime: Ghost in the shell: XI. Los volúmenes se distinguen por la obra de manganime a la que están dedicados, de modo que cada uno responde al interés por un título diferente.",
+      "texto": "Colección Mundo Manganime: Ghost in the shell: XI sigue en numeración a este X de Neon Genesis Evangelion. Ambos se organizan por serie dentro de Colección Mundo Manganime, con XI frente a X.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "267705316a591850",
-  "origen": "chatgpt-web"
+  "fuente_hash": "01e5f353ab17a1df",
+  "origen": "meta-web"
 }

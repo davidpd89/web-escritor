@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Pack trea Asturias (5 volumenes), de Varios autores, de Editoriales Saldo con 100 páginas en tapa blanda en castellano, incluido en cocina. Su propuesta es compendio asturiano en cinco volúmenes; quien busque narrativa juvenil o ensayo político no está en su público.",
+      "texto": "Pack trea Asturias (5 volumenes), de Varios autores en Editoriales Saldo, se clasifica en cocina y el título indica 5 volumenes centrados en Asturias. Interesa a quien cocina con foco asturiano o quiere un conjunto regional repartido en varios volumenes. Quien busque un único recetario general, sin territorio marcado, puede encontrarlo demasiado delimitado y menos práctico de manejar como un solo libro.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "edicion",
-        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 100 páginas. En tapa blanda de Editoriales Saldo, 100 páginas se prestan a consulta rápida de recetas asturianas.",
+      "texto": "Editoriales Saldo lo registra en tapa blanda con 100 páginas para Pack trea Asturias (5 volumenes). Al ser un pack, la decisión práctica es de espacio y uso: conviene tener sitio para guardar los volumenes juntos y sacar solo el que se consulte en cocina. Su extensión registrada es breve para un conjunto, así que no debe esperarse el grosor de un recetario único y extenso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Dulces veganos: 4 (Cocina Saludable), de Varios autores, Pack trea Asturias (5 volumenes) comparte autoría de Varios autores y tema de cocina en castellano. Uno reúne cinco volúmenes de cocina asturiana y el otro postres veganos, distinto enfoque para el mismo aficionado a la cocina.",
+      "texto": "Dulces caseros (Gastronomía y cocina) delimita por tipo de plato dulce, mientras Pack trea Asturias (5 volumenes) delimita por Asturias y por formato en pack. Los mejores arroces (Gastronomía y cocina) también acota por plato, los arroces, frente a un conjunto regional de 5 volumenes. La elección cambia según se busque cocina asturiana reunida o un tema culinario concreto.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "idioma"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466237505"
+        "isbn-9791370310547",
+        "isbn-9791370310530"
       ]
     }
   ],

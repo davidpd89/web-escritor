@@ -1,28 +1,31 @@
 {
   "id": "isbn-9788413964188",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que trabajan o estudian en construcción y necesitan un manual de referencia sobre fabricación y puesta en obra del hormigón. No encaja con quien busque una lectura de divulgación general sobre ciencia sin contenido técnico.",
+      "texto": "La fabricación y la puesta en obra del hormigón constituyen el campo de estudio de Fabricación y puesta en obra del hormigón (Manual de referencia). Por su enfoque técnico y sus 452 páginas, se orienta a lectores que necesitan estudiar estos procesos constructivos. No responde a quien busca divulgación científica general o una introducción a disciplinas ajenas a la construcción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda, con 452 páginas, sirve como obra de consulta en el estudio, en la obra o en el aula. Su extensión pide leerla por apartados y tenerla a mano para volver a un procedimiento concreto.",
+      "texto": "Fabricación y puesta en obra del hormigón (Manual de referencia) tiene 452 páginas en tapa blanda. La edición de Universitat Politècnica de València permite trabajar con un ejemplar físico, consultar apartados y volver a ellos durante el estudio. Su extensión corresponde a un manual de consulta prolongada, más que a un folleto introductorio.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb40d6c1f07f0ff4",
-  "origen": "meta-web"
+  "fuente_hash": "63288e35b4704cc4",
+  "origen": "copilot-web"
 }

@@ -1,41 +1,46 @@
 {
   "id": "isbn-9788490415672",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores atraídos por las artes escénicas, la creación visual y las publicaciones periódicas especializadas. No encaja con quienes buscan narrativa de entretenimiento, manuales paso a paso o divulgación generalista.",
+      "texto": "Septiembre 2026 fecha la entrega 11 de Dramatica, publicada por Instituto Artes Escenicas y Musica dentro de arte y diseño. Sus 162 páginas en castellano y esa numeración la sitúan como número de una publicación seriada, no como monografía cerrada.",
       "evidencias": [
         "titulo",
+        "editorial",
         "categorias",
+        "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 162 páginas en tapa blanda forman un ejemplar ligero, cómodo para anotar o consultar en sesiones de estudio. Carece de variantes en tapa dura, e-book o audio en este catálogo, de modo que no cubre lectura en el móvil ni escucha.",
+      "texto": "162 páginas en tapa blanda componen Dramatica de septiembre 2026 en Instituto Artes Escenicas y Musica, en castellano y con fecha 2026-12-02. Esa tapa blanda es el único formato disponible para la entrega 11.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en el interés por la cultura visual y la autoría compartida con Chanel XXI (Divulgación): Un recorrido visual por las pasarelas de Chanel en el siglo XXI.Las colecciones de Chanel desde el año 2000 revelan una evolución constante entre tradición y vanguardia. y AV casas 2026, de Varios autores: AV casas 2026, de Varios autores. Frente a esos recorridos monográficos sobre moda o arquitectura, esta publicación de Varios autores se orienta hacia las artes escénicas.",
+      "texto": "Revista investigacion teatral 14 la censura teatral franqui centra su entrega en la censura teatral. Dramatica se identifica por su fecha de septiembre 2026 y su entrega 11, mientras Jida 13 pertenece a otra serie numerada.",
       "evidencias": [
-        "autores",
-        "categorias",
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399265019",
-        "isbn-9788410989726"
+        "isbn-9788490415535",
+        "isbn-9788412957549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bebda2c1893ca98b",
-  "origen": "gemini-web"
+  "fuente_hash": "06cf906fc7637cbe",
+  "origen": "meta-web"
 }

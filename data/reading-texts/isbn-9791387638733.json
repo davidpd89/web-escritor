@@ -4,26 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tipcionario encaja con lectores juveniles habituados a novelas de cierta extensión. Sus 420 páginas requieren una dedicación mayor que la que buscan quienes prefieren cuentos breves o primeras lecturas infantiles.",
+      "texto": "Tipcionario, de Fernando Analfavetto, se relaciona con el humor y aparece identificado editorialmente como novela juvenil. Sus 420 páginas lo alejan del formato de lectura breve. Por esa orientación, encaja menos con quien busca un manual de consulta o una novela histórica, aunque su título remita a la idea de diccionario.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 420 páginas de la novela en un volumen físico con cubierta flexible. Este formato permite utilizar marcapáginas, realizar anotaciones y distribuir la lectura en varias sesiones.",
+      "texto": "Tipcionario cuenta con una edición en tapa blanda de 420 páginas, publicada por Esstudio Ediciones. El formato físico permite leerlo sin dispositivos electrónicos y conservarlo en papel. Su extensión es un factor práctico para quien prefiere llevar libros ligeros o alternar varias lecturas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "edicion",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c132110e9a72849",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cb37b6b2330b7f5f",
+  "origen": "copilot-web"
 }

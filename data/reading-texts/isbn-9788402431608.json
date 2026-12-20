@@ -1,43 +1,48 @@
 {
   "id": "isbn-9788402431608",
-  "familia": "infantil",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que busquen una propuesta ligera vinculada al ocio y a las historietas de Francisco Ibáñez. No es la opción indicada para quien espere una novela extensa o un relato narrativo de larga duración, ya que Calendario Ibáñez 2027 reúne 24 páginas.",
+      "texto": "Francisco Ibáñez da nombre a Calendario Ibáñez 2027, editado por Bruguera en castellano. Tiene 24 páginas y fecha editorial 2026-09-10. Es un calendario, no un álbum narrativo de Mortadelo y Filemón.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la única alternativa disponible para Calendario Ibáñez 2027. Con 24 páginas, resulta manejable para consulta cotidiana o como detalle sencillo, sin opciones digitales ni de audio.",
+      "texto": "Calendario Ibáñez 2027 consta como Tapa blanda · Bruguera, con 24 páginas y fecha 2026-09-10. Francisco Ibáñez firma este calendario en castellano, sin Kindle ni audiolibro disponibles. Solo figura ese impreso breve.",
       "evidencias": [
         "titulo",
+        "edicion",
         "numero_paginas",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Calendario 13, Rue del Percebe 2027, comparten autoría de Francisco Ibáñez y el formato de calendario vinculado a su universo gráfico. En cambio, Ibáñez: un país en viñetas amplía el recorrido frente a las 24 páginas de Calendario Ibáñez 2027.",
+      "texto": "Calendario 13, Rue del Percebe 2027 también es calendario 2027 de Francisco Ibáñez. Frente a aquel título centrado en 13, Rue del Percebe, este se presenta con el apellido Ibáñez. Ambos comparten año y autor.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788402431899",
-        "isbn-9788402431714"
+        "isbn-9788402431899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a76883537f43e3fd",
-  "origen": "gemini-web"
+  "fuente_hash": "40a9cfe265e19bbe",
+  "origen": "meta-web"
 }

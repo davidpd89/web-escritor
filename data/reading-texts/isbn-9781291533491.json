@@ -1,44 +1,47 @@
 {
   "id": "isbn-9781291533491",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere continuar la serie de Francisco Muñoz sobre Gran Hermano en edición de Lulu.com. No encaja si busca novela romántica, porque la editorial la incluye en tiempo libre y consta de 599 páginas.",
+      "texto": "Gran hermano doze más uno, de Francisco Muñoz, se integra en el ámbito del ocio y el tiempo libre. Su título lo vincula nominalmente con Gran hermano doze y Gran hermano catorze, también atribuidos a Francisco Muñoz en el catálogo. Con 599 páginas, se trata de una publicación extensa dentro de esa agrupación de títulos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 599 páginas. Ese formato voluminoso se maneja mejor en papel que en lectura rápida en móvil.",
+      "texto": "Las 599 páginas de Gran hermano doze más uno están editadas en tapa blanda por Lulu.com. Francisco Muñoz firma este volumen en castellano, publicado el 23 de agosto de 2013. Es una edición impresa de extensión considerable, sin otras modalidades de compra recogidas para el título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Gran hermano doze, Gran hermano doze más uno mantiene autor, Francisco Muñoz, y el enfoque en crónica de telerrealidad, ampliando la narración. Con Gran hermano catorze comparte público afín al ocio televisivo y tono cercano, diferenciándose por la entrega concreta de la serie.",
+      "texto": "Gran hermano doze y Gran hermano catorze son las comparaciones más directas para Gran hermano doze más uno: los tres títulos están firmados por Francisco Muñoz y comparten la denominación Gran hermano. Se distinguen por los identificadores doze, doze más uno y catorze. Esa relación entre títulos no establece por sí sola un orden de lectura ni confirma que formen una serie narrativa.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781291545722",
-        "isbn-9781291523775"
+        "isbn-9781291523775",
+        "isbn-9781291545722"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b532e940ec82022c",
-  "origen": "meta-web"
+  "fuente_hash": "d5d8da42a2fbcf89",
+  "origen": "copilot-web"
 }

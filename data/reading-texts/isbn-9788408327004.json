@@ -4,51 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que buscan una novela centrada en el componente romántico. Sus 608 páginas requieren más tiempo de lectura que una narración breve, por lo que responde menos a quienes prefieren historias cortas o argumentos alejados de las relaciones sentimentales.",
-      "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La edición limitada de Booket pertenece a la Colección Especial y presenta la novela en formato de bolsillo. Publicada en octubre de 2026, reúne 608 páginas en castellano con encuadernación en tapa blanda.",
+      "texto": "Alina Not abre con A gritos una secuencia romántica juvenil, pues el título lo identifica como el n.º 1. Sus 608 páginas piden asumir una primera entrega extensa antes de pasar al siguiente volumen.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El formato de bolsillo en tapa blanda permite transportar una novela romántica de 608 páginas sin recurrir a una encuadernación rígida. Pese al formato compacto, su extensión favorece una lectura repartida en varias sesiones y exige cierto espacio dentro del bolso o la mochila.",
-      "evidencias": [
-        "edicion",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Booket lo presenta como Edición limitada a precio especial dentro de Colección Especial. Es un libro de bolsillo en castellano, con fecha editorial de 2026-10-07.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "608 páginas en tapa blanda es la única presentación disponible de Cómo llamarte amor 1. A gritos. No consta Kindle ni audiolibro para esta edición de Booket.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Bad Ash 1. Saltan chispas (Ficción) comparte autoría con esta novela de Alina Not. Ambas obras pertenecen a proyectos narrativos diferenciados cuyos títulos las identifican como el n.º 1, de modo que ofrecen puntos de entrada distintos a la producción literaria de la autora.",
+      "texto": "Cómo llamarte amor 2. En susurros (Novela) continúa directamente la numeración de Alina Not, así que funciona como paso siguiente y no como alternativa independiente. Bad Ash 2. Sin miedo (Novela) pertenece a otra serie de la misma autora y también se presenta como segunda entrega.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408243274"
+        "isbn-9788408292296",
+        "isbn-9788408268383"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5710318d05a29317",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

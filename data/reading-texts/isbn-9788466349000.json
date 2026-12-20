@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Humor y cómic y novela gráfica se combinan en ¡Te llamaremos...!: O cómo sobrevivir a una entrevista de trabajo (Best Seller | Cómic), de Mathilde Ramadier. Humor aplicado a una entrevista de trabajo lo aleja de quien busca una novela en prosa o un manual laboral serio.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda en libro de bolsillo es el formato de ¡Te llamaremos...!: O cómo sobrevivir a una entrevista de trabajo (Best Seller | Cómic), de Mathilde Ramadier, con 112 páginas de Debolsillo. Tapa blanda y bolsillo hacen manejable un cómic de humor sobre entrevistas de trabajo para leer de una sentada, llevar en el bolso o regalar antes de una entrevista. Debolsillo lo presenta en papel, así que quien prefiere ampliar viñetas en pantalla no tiene esa opción aquí.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Mathilde Ramadier no firma A calzón quitado (La Volátil), de Agustina Guerrero, aunque ambos títulos se sitúan en el terreno del cómic de humor del catálogo. ¡Te llamaremos...!: O cómo sobrevivir a una entrevista de trabajo (Best Seller | Cómic) se centra en la entrevista, según su subtítulo.",
+      "texto": "¡Te llamaremos...!: O cómo sobrevivir a una entrevista de trabajo (Best Seller | Cómic) aborda las entrevistas laborales mediante el humor y el formato de cómic. Mathilde Ramadier firma esta obra, cuyo subtítulo plantea la experiencia de afrontar una entrevista de trabajo como situación central.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El cómic de Mathilde Ramadier tiene 112 páginas y se publica como libro de bolsillo en tapa blanda. Debolsillo editó esta obra en castellano en octubre de 2019, dentro de la línea Best Seller | Cómic. Su presentación corresponde a un volumen impreso dedicado a las entrevistas de trabajo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Volar es cuestión de actitud (Best Seller | Cómic) comparte con ¡Te llamaremos...!: O cómo sobrevivir a una entrevista de trabajo (Best Seller | Cómic) el formato de cómic y una referencia a la actitud ante distintas situaciones. Liniers plantea esa cuestión mediante la idea de volar, mientras que Mathilde Ramadier la sitúa en el contexto concreto de una entrevista laboral.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788426403377"
+        "isbn-9788466342261"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1a8fbcd51a1e15d2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

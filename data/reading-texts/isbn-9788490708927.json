@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las dos ancianas (Best Seller | No Ficción), de Velma Wallis, encaja con quien busca narrativa contemporánea en lectura corta y concentrada. No encaja con quien espera una novela larga o una trama coral, porque son 144 páginas centradas en dos protagonistas.",
+      "texto": "Las dos ancianas (Best Seller | No Ficción) se presenta como una obra de narrativa contemporánea de Velma Wallis centrada, desde su título, en dos mujeres mayores. Su extensión de 144 páginas permite identificarla como una narración breve dentro de la colección Best Seller | No Ficción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,33 +14,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las dos ancianas (Best Seller | No Ficción), de Velma Wallis, solo está en tapa blanda, en la edición de libro de bolsillo de Penguin Bolsillo. Con 144 páginas, cabe en cualquier bolso y pesa poco para llevar a diario. La tapa blanda facilita subrayar y volver a párrafos cortos sin miedo a estropear una edición cara.",
+      "texto": "Las dos ancianas (Best Seller | No Ficción) tiene una edición de bolsillo en tapa blanda, publicada por Penguin Bolsillo. El volumen de Velma Wallis contiene 144 páginas en castellano y está fechado en mayo de 2019. Su presentación editorial pertenece a la línea Best Seller | No Ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "formato_edicion",
         "edicion",
+        "editorial",
+        "formato_edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, Las dos ancianas (Best Seller | No Ficción) no es una memoria en primera persona sino narrativa contemporánea de Velma Wallis. Ambas trabajan el paso del tiempo, pero la segunda lo hace desde la ficción breve y no desde el recuerdo autobiográfico.",
+      "texto": "Ay, William (Best Seller | Ficción) comparte con Las dos ancianas (Best Seller | No Ficción) el interés por personajes identificados desde el propio título y una presentación dentro de la narrativa literaria. Elizabeth Strout centra el suyo en William, mientras que Velma Wallis anuncia una historia protagonizada por dos ancianas. Además, sus respectivas colecciones distinguen Ficción y No Ficción.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791388136023"
+        "isbn-9788466364133"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7022cc3a828db338",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

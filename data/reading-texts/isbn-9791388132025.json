@@ -4,29 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de álbumes ilustrados sobre princesas actuales y de la lectura compartida en voz alta. Quien busque una novela juvenil o un libro de texto encontrará un álbum breve, pensado para los más pequeños.",
+      "texto": "Luis Amavisca, Dolores Brown y Sonja Wimmer firman un libro infantil de 48 páginas sobre princesas de hoy en día. Quien busque cuentos largos para lectores autónomos encontrará un formato breve.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 48 páginas aguantan bien el uso repetido, la lectura en el regazo y el préstamo entre niños. Es la única presentación disponible y facilita pasar las páginas y mirar las ilustraciones con calma.",
+      "texto": "Princesas de hoy en día tiene 48 páginas en tapa dura de Nubeocho, adecuada para lectura compartida con público infantil. La cubierta rígida protege el ejemplar si se abre a menudo, se lleva en la mochila o se regala. Es el único formato disponible.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El apagón (NUBEOCHO), de Luis Amavisca, Francesc Rovira comparte autor y formato de álbum, pero gira en torno a un apagón y a otra situación cotidiana. Princesas de hoy en día (NUBEOCHO), de Luis Amavisca, Dolores Brown, Sonja Wimmer, pone el foco en cómo son las princesas en el presente.",
+      "texto": "El apagón, de Luis Amavisca y Francesc Rovira, comparte a Luis Amavisca en la autoría infantil. Princesas de hoy en día suma a Dolores Brown y Sonja Wimmer y gira en torno a princesas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791387834982"
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "952590c45fff237c",
+  "fuente_hash": "dcb42f77c3d9e75e",
   "origen": "meta-web"
 }

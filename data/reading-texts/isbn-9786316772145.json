@@ -1,45 +1,49 @@
 {
   "id": "isbn-9786316772145",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la dimensión espiritual de los afectos y la vida interior. Aunque el amor ocupa un lugar central en el título, su tratamiento pertenece al pensamiento religioso y responde a intereses distintos de los propios de la narrativa romántica.",
+      "texto": "Amor, anhelo, intimidad y complacencia son los cuatro términos del Libro 36 del Ihya ulum ad-din. Abu Hamid Muhammad Al-Gazzali firma El amor, el anhelo, la intimidad y la complacencia (traducción): Libro 36 del Ihya ulum ad-din.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Yerrahi publica esta traducción al castellano de Abu Hamid Muhammad Al-Gazzali en una edición de 256 páginas. El título lo identifica como el n.º 36 del Ihya ulum ad-din, lo que permite distinguirlo de otros volúmenes de la misma obra.",
+      "texto": "Editorial Yerrahi lo publica en castellano el 2026-09-28 como traducción separada. El número 36 lo sitúa tras La Unicidad divina y la confianza en Dios (traducción): Libro 35 del Ihya `ulum ad-din dentro del catálogo.",
+      "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Cuatro estados afectivos dan título al volumen: amor, anhelo, intimidad y complacencia. Esa enumeración marca el enfoque de El amor, el anhelo, la intimidad y la complacencia (traducción): Libro 36 del Ihya ulum ad-din frente a libros sobre ira o muerte.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 256 páginas de pensamiento religioso en castellano. Su presentación impresa permite organizar la lectura en sesiones, marcar pasajes sobre la vida interior y recuperar fragmentos durante posteriores relecturas.",
+      "texto": "256 páginas en tapa blanda componen esta edición de Editorial Yerrahi. El amor, el anhelo, la intimidad y la complacencia (traducción): Libro 36 del Ihya ulum ad-din no consta en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y obra de procedencia con El perjuicio de la ira, el rencor y la envidia (traducción): Libro 25 del Ihya ulum ad-din. Ambos permiten abordar la dimensión espiritual de las emociones desde perspectivas complementarias: el amor y la intimidad en este volumen, frente a los afectos perjudiciales en el otro.",
+      "texto": "El perjuicio de la ira, el rencor y la envidia (traducción): Libro 25 del Ihya ulum ad-din enumera tres pasiones contrarias. El amor, el anhelo, la intimidad y la complacencia (traducción): Libro 36 del Ihya ulum ad-din comparte estructura de estados, con signo afectivo distinto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9786316772060"
@@ -48,6 +52,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1af02ef8086994d7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fdcd9a10645e4016",
+  "origen": "meta-web"
 }

@@ -1,32 +1,30 @@
 {
   "id": "isbn-9791387789831",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por el arte y el diseño y prefiere un texto breve y concentrado. No encaja con quien busque una novela larga o una introducción general, porque Tantos mundos en este, de Marina Núñez, consta de 74 páginas.",
+      "texto": "Breve y concentrado en 74 páginas, Tantos mundos en este (Análisis y crítica), de Marina Núñez, encaja con lectores atraídos por el ensayo y el análisis vinculado al arte y el diseño. No responde a lo que busca quien prefiera una novela extensa o un manual práctico paso a paso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Guillermo Escolar Editor SL, en castellano. Con solo 74 páginas, pesa poco en la mochila, se consulta con rapidez y se presta bien a una lectura pausada de un texto sobre arte y diseño, sin depender de batería ni de pantalla.",
+      "texto": "Tapa blanda es el formato de Guillermo Escolar Editor para Tantos mundos en este (Análisis y crítica), una extensión contenida de 74 páginas que se lee de una sentada o se guarda sin peso. No ofrece edición Kindle para el móvil ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "edicion",
-        "idioma",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "543663b291f0c6c4",
-  "origen": "meta-web"
+  "fuente_hash": "f8957db9d10da0d8",
+  "origen": "gemini-web"
 }

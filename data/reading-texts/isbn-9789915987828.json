@@ -1,27 +1,41 @@
 {
   "id": "isbn-9789915987828",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la poesía ilustrada, las canciones y las actividades de lectura compartida. Su combinación de expresión literaria, visual y musical responde a intereses distintos de los de quien busca exclusivamente una novela de aventuras.",
+      "texto": "Un día cualquiera: Un día cualquiera. Poemas ilustrados y canciones para leer, cantar y compartir., de Graciela Genta, encaja con lectores infantiles que alternan poemas ilustrados y canciones. Sus 132 páginas permiten elegir piezas sueltas según el momento, en vez de seguir una sola historia. Quien busque una novela continuada o un cuento único encontrará otro tipo de lectura.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 132 páginas y permite compartir los poemas ilustrados y las canciones alrededor de un mismo ejemplar. La versión Kindle facilita llevar la obra en un dispositivo electrónico y acceder a los textos durante los desplazamientos.",
+      "texto": "Está disponible en tapa blanda y en Kindle, con 132 páginas en la edición impresa. En papel resulta más directo hojear los poemas ilustrados, señalar una canción y compartir la lectura en grupo. En Kindle se lleva en el móvil para tenerlo a mano fuera de casa, aunque compartirlo entre varias personas es menos cómodo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al norte de los versos, de Proyecto Versicos, comparte el interés por los versos. Un día cualquiera: Un día cualquiera. Poemas ilustrados y canciones para leer, cantar y compartir. se diferencia por sumar canciones e ilustraciones y por la autoría de Graciela Genta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781471672040"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "589a2a7253331f15",
-  "origen": "chatgpt-web"
+  "fuente_hash": "314e74c119308306",
+  "origen": "meta-web"
 }

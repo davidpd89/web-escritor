@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un infinito pequeño encaja con lectores interesados en arte y diseño que siguen el trabajo de Ramon Masats y buscan una edición de Anomalas en tapa blanda en castellano. No encaja con quien busca ficción narrativa o un manual técnico.",
+      "texto": "Un infinito pequeño, de Ramon Masats, pertenece al ámbito editorial del arte y el diseño. La edición de Anomalas está publicada en castellano y en tapa blanda, por lo que su identificación dentro del catálogo responde a su autoría, su título y su clasificación artística.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "editorial",
+        "idioma",
         "formato_edicion",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 fotografías que remueven la conciencia comparte el foco fotográfico con Un infinito pequeño, pero reúne a Varios autores en torno a imágenes históricas. 124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958 se diferencia por su objeto de estudio musical y su autor Juan Antonio Prieto.",
+      "texto": "JAIME GILI: The Thread and the Course / El hilo y el rumbo ofrece una comparación dentro del ámbito del arte por su vinculación explícita con una figura artística. Un infinito pequeño, de Ramon Masats, comparte ese contexto editorial, aunque su título no delimita una disciplina concreta; el libro dedicado a JAIME GILI identifica expresamente a su figura central.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989",
-        "isbn-9791399183030"
+        "isbn-9791399167047"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3d66fba3d0230c14",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,49 +1,43 @@
 {
   "id": "isbn-9781105021701",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Ceremonias y Caminos de Orun de Ernesto Valdés Jane y quiere religión y espiritualidad concisa. Con 60 páginas, no encaja con quien busca narrativa larga o ensayo académico.",
+      "texto": "Orun nombra el foco de Ceremonias y Caminos de Orun, escrito por Ernesto Valdés Jane. Quien rastree ese nombre dentro de religión y espiritualidad tiene aquí un título dedicado expresamente a Orun.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 60 páginas de Ceremonias y Caminos de Orun de Ernesto Valdés Jane se manejan como folleto de la edición de Lulu.com de 29 de noviembre de 2011. Al figurar solo ese formato, en castellano, resulta útil para consulta puntual de Orun con lápiz y marcas propias.",
+      "texto": "60 páginas tiene Ceremonias y Caminos de Orun en tapa blanda. Su editorial es Lulu.com y el idioma indicado es castellano.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Caminos de Ifá. Eyiogbe y Omolúos de Ernesto Valdés Jane y coincide en religión y espiritualidad y edición en castellano en tapa blanda. Frente a ese título de Ifá, Ceremonias y Caminos de Orun, de 60 páginas, se centra en Orun y sirve como consulta breve en lugar de camino extenso.",
+      "texto": "Orun comparte con Ceremonias y Caminos de Eggun la unión de ceremonias y caminos bajo un solo nombre, y Ernesto Valdés Jane firma ambos. La elección cambia si el nombre buscado es Eggun o si se prefiere Ceremonias y Caminos de Inle, centrado nominalmente en Inle. Este volumen, en cambio, se ordena alrededor de Orun.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781105074110"
+        "isbn-9781257990153",
+        "isbn-9781105061790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7321c6ab292d0c98",
+  "fuente_hash": "e52b4fd4be04b427",
   "origen": "meta-web"
 }

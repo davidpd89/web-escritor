@@ -1,43 +1,46 @@
 {
   "id": "isbn-9791370274290",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita preparar y mantener equipos de aplicación dentro del módulo SEA_A_1697_01. No encaja con quien busca narrativa o divulgación general; es un texto de Manuales y formación de Begoña Martínez Escudier con 76 páginas.",
+      "texto": "SEA_A_1697_01 abre la secuencia SEA_C_001_4B por los equipos de aplicación: preparación y mantenimiento. Begoña Martínez Escudier lo firma en 76 páginas para IC Editorial. Es la pieza previa a trabajar con productos biocidas en esa formación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 76 páginas aguantan el uso en taller y permiten anotaciones directas. En Kindle, el mismo contenido de SEA_A_1697_01. Preparación y mantenimiento de los equipos de aplicación. SEA_C_001_4B se lleva entero en el móvil para consulta rápida en campo.",
+      "texto": "Equipos de aplicación en SEA_A_1697_01: papel blando de 76 páginas o Kindle, a elegir. IC Editorial fecha el 2026-10-19 esta unidad SEA_C_001_4B de Begoña Martínez Escudier, ISBN 9791370274290, en castellano. El audiolibro no figura disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y enfoque de manual con Huella de carbono de producto y organización. SEAG01, de Begoña Martínez Escudier, al pertenecer a la misma editorial IC Editorial. Frente a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, este volumen se centra en equipos de aplicación y no en dinámicas de grupo.",
+      "texto": "SEA_A_1697_02. Preparación, traslado y aplicación de los productos biocidas. SEA_C_001_4B. Servicios de control de plagas/organismos nocivos sigue a este módulo en la serie de Begoña Martínez Escudier. La secuencia pasa de equipos de aplicación a productos biocidas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "editorial"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370273422",
-        "isbn-9791399267525"
+        "isbn-9791370274092"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8aa4de5485e27f2d",
+  "fuente_hash": "56955fd3e1848b63",
   "origen": "meta-web"
 }

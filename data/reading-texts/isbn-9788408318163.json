@@ -4,51 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores a partir de 1 año que disfrutan señalando detalles en escenas a color y levantando solapas con las manos. No encaja con quien busca una historia con capítulos, porque El gran libro de los colores de Osito Tito propone vocabulario y observación.",
+      "texto": "A partir de 1 año, los colores y las solapas marcan una primera lectura para mirar y señalar. Quien busque un cuento largo con trama seguida tendrá aquí escenas breves para comentar.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Es Libro de cartón de Timun Mas Infantil en tapa dura con 22 páginas y formato grande. Reúne escenas con detalles para mirar, solapas para levantar y vocabulario para aprender.",
+      "texto": "Timun Mas Infantil lo presenta como libro de cartón de gran formato, con 22 páginas. Benji Davies firma El gran libro de los colores de Osito Tito, fechado el 2026-11-11.",
       "evidencias": [
+        "editorial",
         "edicion",
-        "formato_edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza mirando cada escenario de Villa Tito, señalando objetos como el camión de bomberos rojo o el arbusto verde y levantando solapas. Cada apertura muestra vocabulario para leer y comentar en voz alta.",
+      "texto": "Más de 20 solapas se levantan para buscar, por ejemplo, el camión de bomberos rojo o quién se esconde tras el arbusto verde. Las 10 escenas invitan a señalar objetos y nombrar más de 300 palabras de vocabulario.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, el único de los formatos disponibles, sus 22 páginas en libro de cartón resisten el uso con manos pequeñas. El gran formato facilita ver las escenas y pasar las solapas en casa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "22 páginas de cartón en tapa dura aguantan levantar más de 20 solapas, señalar el camión de bomberos rojo y volver al arbusto verde o a la fiesta morada en el ático. No hay Kindle ni audiolibro: el uso es mirar, tocar y nombrar colores en papel.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El copo de nieve (Àlbums Locomotora), del mismo Benji Davies, este título no se centra en la nieve sino en los colores. Comparado con Osito Tito. Bomberos al rescate, que gira en torno a un oficio, aquí la interacción es mirar escenas y accionar solapas.",
+      "texto": "Osito Tito. Bomberos al rescate mantiene al mismo personaje y a Benji Davies, con un foco temático distinto al de los colores. Osito Tito. Mi primer libro de memoria. Estaciones cambia el juego hacia la memoria y las estaciones del año.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788417497828",
-        "isbn-9788408128342"
+        "isbn-9788408128342",
+        "isbn-9788408303893"
       ]
     }
   ],

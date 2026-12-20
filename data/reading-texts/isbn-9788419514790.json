@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan del romance y de la narrativa contemporánea en castellano. No encaja con quien busque una novela romántica adulta o una historia sin eje sentimental.",
+      "texto": "El romance juvenil es el principal punto de entrada a Solo amigos (Just friends), de Haley Pham. El título sitúa la amistad como referencia temática y sus 352 páginas ofrecen una extensión propia de una novela. Quien busque fantasía épica, investigación criminal o ensayo encontrará aquí un género diferente.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 352 páginas se leen con comodidad en casa o en desplazamiento. En Kindle se lleva entero en el móvil y permite retomar la lectura en cualquier momento.",
+      "texto": "Solo amigos (Just friends) está disponible en tapa blanda y Kindle, con una extensión de 352 páginas. La edición física permite regalar o prestar el ejemplar, mientras que Kindle facilita continuar la lectura desde un dispositivo compatible. La publicación en castellano corresponde a Nube de Tinta.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 citas a ciegas (Ficción) y Solo amigos (Just friends) comparten su relación con las historias sentimentales. El título de Ashley Elston introduce las citas como elemento central, mientras que el de Haley Pham remite a la amistad. Para quien busca romance juvenil, la diferencia más visible está en el punto de partida sentimental que anuncia cada obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f72e05bdd91d46c",
-  "origen": "meta-web"
+  "fuente_hash": "7d32ce17dd451a75",
+  "origen": "copilot-web"
 }

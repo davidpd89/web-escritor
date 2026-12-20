@@ -1,60 +1,60 @@
 {
   "id": "isbn-9798237072327",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en cómo las decisiones de traducción cambian la comprensión del texto. No encaja con quien busque una lectura devocional breve o una lectura sin análisis de palabras originales.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Perdida en la Traducción Parte I: 1, de Frank Lopez, propone un examen de pasajes bíblicos a partir de las palabras originales y de las circunstancias históricas en que fueron escritas. El título lo identifica como el n.º 1 de la serie. El enfoque invita a analizar con mayor detenimiento, sin acusar a cada traductor de distorsión deliberada.",
+      "texto": "Quienes desean revisar cómo las opciones de traducción alteran la lectura bíblica encuentran en este volumen el punto de partida de Frank Lopez. El libro analiza términos hebreos como Elohim, Torá, nephesh y Seol, junto a voces griegas como logos o metanoia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Frank Lopez se presenta en tapa blanda y consta de 338 páginas. Es la primera parte, por lo que aborda el inicio del recorrido por términos hebreos y griegos como Elohim, Torá, logos y metanoia.",
+      "texto": "Registrada con ISBN 9798237072327 y fecha del 28 de octubre de 2026, esta entrega de Frank Lopez reúne 338 páginas en castellano. El título lo identifica como el n.º 1 dentro de su serie de traducción bíblica.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
         "titulo",
+        "autores",
+        "fecha_publicacion",
+        "numero_paginas",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido examina el contexto histórico y las tradiciones teológicas detrás de palabras como pneuma y psych sin plantearlo como rechazo de las Escrituras. Su propósito es detenerse en los matices del texto original frente a usos heredados.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, en una edición de Frank Lopez de 338 páginas pensada para la lectura pausada. El papel permite subrayar, marcar pasajes y volver atrás cuando aparecen términos como Elohim, Torá, logos o metanoia. Por su extensión, se lee bien por capítulos y con el libro abierto junto a otras referencias.",
+      "texto": "Con 338 páginas en tapa blanda, Perdida en la Traducción Parte I: 1 carece de variantes en tapa dura o formato electrónico en el catálogo. La consulta de sus capítulos depende por tanto de este único ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Perdida en la Traducción Parte II: 2, de Frank Lopez, que continúa la historia de narración, escritura, traducción e interpretación, esta primera parte abre el análisis de los pasajes. Frente a Estas doctrinas enseño: Guía de estudio para las Obras de Wesley, de William Jones, que funciona como guía de estudio, aquí el trabajo es examinar traducciones concretas.",
+      "texto": "Perdida en la Traducción Parte II: 2, de Frank Lopez, amplía el recorrido hacia el cristianismo imperial y los relatos heredados, mientras esta primera entrega se concentra en el léxico hebreo y griego. Con Aforismos para reflexionar y meditar: 109 (Fragmentos), de Raimon Panikkar, difiere en estructura al abordar decisiones de traducción en lugar de notas breves.",
       "evidencias": [
+        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798237044645"
+        "isbn-9798237044645",
+        "isbn-9791387548278"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7da8373b9d7a9bbb",
-  "origen": "meta-web"
+  "fuente_hash": "3c055274c194e831",
+  "origen": "gemini-web"
 }

@@ -1,40 +1,47 @@
 {
   "id": "isbn-9781326255633",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca una lectura breve de religión y espiritualidad centrada en el Camino de la cruz, en 48 páginas de Josep-Joan Badia Ardanuy. No encaja con quien busque un tratado extenso ni un tema ajeno a esa devoción concreta. Su brevedad lo sitúa como lectura completa en poco tiempo.",
-      "evidencias": [
-        "categorias",
-        "titulo",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Camino de la cruz está en Tapa blanda, en la edición de Lulu.com de 48 páginas. En papel se puede leer seguido o por tramos cortos, y llevarlo sin que pese como un libro de estudio. No hay formato para pantalla entre las opciones.",
+      "texto": "Josep-Joan Badia Ardanuy firma Camino de la cruz, clasificado en religión y espiritualidad y editado por Lulu.com. Su título concentra el tema religioso en la imagen de la cruz, sin subtítulo que amplíe el enfoque. Sus 48 páginas lo sitúan como un texto breve dentro de esa materia.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Puede compararse con A Cristo por María: Cofradía del Descendimiento de la Cruz y Lágrimas de Nuestra Señora (1939-2014), de Federico Pradas Ibáñez. Ambos remiten a la cruz, pero aquel título anuncia una cofradía y un periodo entre 1939-2014.",
+      "modulo": "que_formato_elegir",
+      "texto": "48 páginas en tapa blanda componen la edición de Lulu.com de Camino de la cruz, de Josep-Joan Badia Ardanuy, en castellano. La fecha de publicación registrada es 2015-04-23 y es el único formato disponible, sin Kindle ni audiolibro en la lista. Su brevedad y su materia de religión y espiritualidad quedan fijadas en ese único impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Camino del calvario, de Manuel Angel Nicolas Cuevas, comparte la palabra Camino y un referente religioso en el título. Camino de la cruz, de Josep-Joan Badia Ardanuy, nombra en cambio directamente la cruz.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788484654629"
+        "isbn-9781471095931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b047706295e206f",
+  "fuente_hash": "0946403ee27df718",
   "origen": "meta-web"
 }

@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos de vida publicados en castellano en tapa blanda. Delamalaz, de Nuria Garcia Cuevas, se presenta con 206 páginas dentro de biografías y memorias. No encaja con quien quiere narrativa de ficción o manuales de empresa.",
+      "texto": "Delamalaz, de Nuria Garcia Cuevas, se presenta como una obra vinculada a las biografías y memorias, por lo que su orientación editorial apunta a lectores interesados en relatos de carácter personal. Sus 206 páginas ofrecen una extensión mayor que la de una publicación breve, aunque el título no delimita por sí mismo una trayectoria vital concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es tapa blanda, de Lulu.com, con 206 páginas. Ese formato facilita la lectura seguida y el préstamo entre lectores de memorias.",
+      "texto": "Delamalaz cuenta con una edición de 206 páginas en tapa blanda publicada por Lulu.com. El libro de Nuria Garcia Cuevas está en castellano y se identifica con el ISBN 9781291065961.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a \"Saben que lo sé todo\": Mi vida en \"Françafrique\", ambos son memorias, pero Delamalaz, de Nuria Garcia Cuevas, es un testimonio firmado por una sola autora. Comparado con 1 de 700. Mi historia, coincide en el enfoque autobiográfico y se diferencia en ámbito y extensión, con 206 páginas en este caso.",
+      "texto": "Carolina: Crónica de la mejor deportista española de todos los tiempos, de Tomás García Serrano, es una referencia cercana a Delamalaz por su presencia en el catálogo de lecturas relacionadas con biografías y memorias. La primera identifica expresamente a Carolina y su trayectoria deportiva, mientras que Delamalaz presenta un título sin referencia explícita a una persona o actividad concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9782315023707",
-        "isbn-9791388202933"
+        "isbn-9791399248586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8298b679abd6edc5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,39 +1,41 @@
 {
   "id": "isbn-9788490453001",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien investiga la relación entre identidad religiosa y relaciones de trabajo desde la jurisprudencia, con el enfoque de Isabel Cano Ruiz y otros. No encaja con lectores que buscan manuales prácticos de gestión laboral sin componente jurídico, porque la obra pertenece a derecho y a poder y política.",
+      "texto": "Isabel Cano Ruiz y otros estudian la identidad religiosa y las relaciones de trabajo desde la jurisprudencia. El enfoque une derecho laboral e identidad religiosa, según anuncia el propio título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 280 páginas que facilitan el transporte a la biblioteca o al juzgado. El formato blando permite abrir el libro con comodidad para consulta y anotaciones continuas.",
+      "texto": "Editorial Comares lo publica en tapa blanda con 280 páginas. Esa edición impresa es la única recogida en formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Anuario de Derecho Administrativo 2026 (Estudio y Comentario), Identidad religiosa y relaciones de trabajo.Un estudio de la jurisprudencia del comparte el área de derecho, pero uno se centra en trabajo e identidad religiosa y el otro en administrativo. La diferencia está en el objeto de estudio y el recorte temporal.",
+      "texto": "Anuario de Derecho Administrativo 2026 (Estudio y Comentario), de Miguel Ángel Recuerda, se orienta al Derecho Administrativo anual, frente a las relaciones de trabajo de Isabel Cano Ruiz y otros. El Derecho administrativo de la inteligencia artificial (Estudios), de Maria del Lidon Lara Ortiz, cambia el foco religioso por la inteligencia artificial.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410859906"
+        "isbn-9788410859906",
+        "isbn-9791370610081"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a4a3b78b9077b08",
+  "fuente_hash": "fdd0ec284d16e658",
   "origen": "meta-web"
 }

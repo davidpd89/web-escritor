@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía de María Dolores Almeyda que quieren un recorrido lento por días, recuerdos y abandono. No encaja con quien busca trama narrativa o desarrollo de personajes.",
+      "texto": "Poesía de tono íntimo y renuncia inicial define Los últimos versos que te escribo, pensada para lectores atentos a la memoria y al paso de los días. María Dolores Almeyda construye un recorrido lento hacia la aceptación.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,41 +14,45 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los últimos versos que te escribo propone una lectura poética breve, de 76 páginas, sobre renuncia y memoria. Arranca en abandono y avanza hacia la aceptación de una verdad que no cierra puertas para siempre.",
+      "texto": "Un poema extenso que transita del abandono a la aceptación marca la propuesta de Los últimos versos que te escribo. La secuencia de días y recuerdos sostiene el desarrollo sin apoyarse en una trama narrativa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Aliar 2015 Ediciones, con 76 páginas, se lee de una sentada y se subraya. Al estar solo en ese formato, concentra la lectura en papel sin alternativa digital listada.",
+      "texto": "Tapa blanda es la única opción registrada para Los últimos versos que te escribo, un poemario de 76 páginas que María Dolores Almeyda publica en castellano. Aliar 2015 Ediciones identifica esta edición con ISBN 9791388599194 y fecha del 19 de noviembre de 2026. No figuran ediciones alternativas en formato digital o audiolibro en el catálogo, por lo que la decisión se reduce a elegir ese ejemplar impreso.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "formatos_disponibles",
-        "formato_edicion"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en la adscripción a poesía. Se diferencia por su estructura: aquí un único poema largo en actitud de renuncia y recorrido minucioso por los días, allí una recopilación de cien piezas.",
+      "texto": "Frente a Pocas palabras: 640, este poemario comparte la mirada sobre lo cotidiano y la memoria, aunque evita el formato fragmentario de cartas de Cartas del desamor. Su cierre gira hacia la aceptación sin el marco de certamen que acompaña a El día en que Pippi Längstrump dejó de quererte: XXV PREMIO INTERNACIONAL DE POESÍA VICENTE NÚÑEZ (Lorca).",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9791388356346",
+        "isbn-9791388356155",
+        "isbn-9791387811686"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "669fbdcdb7fd9ced",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

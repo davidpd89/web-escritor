@@ -1,41 +1,44 @@
 {
   "id": "isbn-9788466361583",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de Viajes en tren largo y crónicas de territorio en El viejo expreso de la Patagonia (Best Seller | Ficción), de Paul Theroux, con 640 páginas. Quien busque ficción breve o relato urbano sin desplazamiento no encaja tanto aquí.",
+      "texto": "Patagonia y expreso fijan destino y medio en el título de Paul Theroux, dentro de Best Seller | Ficción. Penguin Bolsillo reúne 640 páginas en castellano, fechadas el 2022-04-28, para una lectura de viaje extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El viejo expreso de la Patagonia (Best Seller | Ficción) está en Tapa blanda, con 640 páginas que piden lectura reposada en casa. En Kindle se lleva entero en el móvil y permite avanzar durante trayectos sin cargar peso.",
+      "texto": "Penguin Bolsillo edita 640 páginas en libro de bolsillo. La otra opción citada es Kindle.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El gran bazar del ferrocarril (Literaturas), de Paul Theroux, comparte autor y motivo del viaje en ferrocarril, aunque cambia de continente y recorrido. El viejo expreso de la Patagonia (Best Seller | Ficción) se centra en el eje americano, mientras aquel explora otro corredor ferroviario.",
+      "texto": "El gran bazar del ferrocarril (Literaturas), de Paul Theroux, comparte ferrocarril sin nombrar la Patagonia. Confines: Navegando aguas árticas y antárticas (Best Seller | Ficción), de Javier Reverte, cambia el expreso por aguas árticas y antárticas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788420432533"
+        "isbn-9788420432533",
+        "isbn-9788466390422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bd4fa73e89d552e",
+  "fuente_hash": "d17840a9668a9096",
   "origen": "meta-web"
 }

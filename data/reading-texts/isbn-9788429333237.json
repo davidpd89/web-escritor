@@ -1,53 +1,60 @@
 {
   "id": "isbn-9788429333237",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la teología cristiana y en la relación entre el lenguaje y la transmisión de las creencias religiosas. Su planteamiento ensayístico se distancia de las lecturas destinadas principalmente a la oración o a la práctica devocional.",
+      "texto": "La traducción continua dentro de la tradición cristiana es el asunto central de La dinámica de la palabra, de Gianluca De Candia. Su planteamiento corresponde a una lectura teológica centrada en la relación entre palabra, traducción y tradición, dentro de la colección Presencia Teologica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El título identifica el volumen como el n.º 330 de Presencia Teologica. La edición de Editorial SAL Terrae reúne 216 páginas en castellano con encuadernación en tapa blanda.",
+      "texto": "Presencia Teologica incorpora La dinámica de la palabra como volumen 330 de su colección. Editorial SAL Terrae publica esta obra de Gianluca De Candia en castellano, con fecha editorial del 2026-09-01 e ISBN 9788429333237, lo que permite identificar esta edición concreta.",
       "evidencias": [
         "titulo",
         "editorial",
-        "numero_paginas",
+        "autores",
         "idioma",
-        "formato_edicion"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La dinámica de la palabra examina la traducción continua como principio de la tradición cristiana. Gianluca De Candia sitúa así la traducción en el centro de la cuestión teológica, vinculándola expresamente con la continuidad de esa tradición.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda reúne las 216 páginas del ensayo en un volumen de encuadernación flexible. El soporte físico permite alternar la lectura continuada con el subrayado y la anotación de conceptos teológicos.",
+      "texto": "Las 216 páginas de La dinámica de la palabra se ofrecen en tapa blanda, bajo el sello Editorial SAL Terrae. El volumen corresponde al número 330 de Presencia Teologica y está publicado en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por el pensamiento cristiano con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley y 2050: Perspectivas para la Iglesia. El primero plantea el estudio doctrinal y el segundo aborda las perspectivas eclesiales, mientras que Gianluca De Candia centra su reflexión en la traducción como principio de transmisión religiosa.",
+      "texto": "Historia de la moral cristiana: Escritura, tradición y reflexión teológica (Astrolabio Religión) comparte con La dinámica de la palabra la atención a la tradición cristiana, aunque aborda expresamente la moral y la reflexión teológica. La dinámica de la palabra concentra su enfoque en la traducción continua como principio de esa tradición.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781955761604",
-        "isbn-9788413686349"
+        "isbn-9788431341008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b71afa1433a714c0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "70ec108292c6e04b",
+  "origen": "copilot-web"
 }

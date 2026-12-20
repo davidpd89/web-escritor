@@ -1,44 +1,32 @@
 {
   "id": "isbn-9788448045746",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Minero, de Trolerotutos y Hardy, encaja con quien busca un juego en formato libro dentro del tiempo libre, no una novela para leer de principio a fin. Sus 16 páginas lo hacen manejable para una partida corta y para quien prefiere propuestas breves de ocio.",
+      "texto": "Minero, de Trolerotutos y Hardy, pertenece al ámbito del ocio y el tiempo libre. Con 16 páginas, responde a quien busca una publicación muy breve relacionada con esa temática. Por extensión y clasificación, se diferencia de una novela larga o de un manual de formación técnica, y no conviene confundirlo con una obra extensa sobre minería.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Minero, de Trolerotutos y Hardy, está disponible en tapa blanda, un formato ligero para llevar el juego a otra mesa y consultarlo durante la partida. Con 16 páginas, se guarda y se transporta sin ocupar sitio.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, Minero, de Trolerotutos y Hardy, comparte el terreno del juego como actividad de ocio. El primero reúne muchas propuestas para la convivencia, mientras el segundo se concentra en un solo juego en 16 páginas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Minero se publica en tapa blanda y tiene 16 páginas. Su extensión reducida permite transportarlo y consultarlo sin cargar con un volumen grande. La edición física figura bajo el sello Cupula, de modo que la elección se centra en una publicación breve en papel.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
+        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
-      ],
-      "enlaces": [
-        "isbn-9791399267525"
+        "edicion",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2f01500fc84caa5",
-  "origen": "meta-web"
+  "fuente_hash": "7832ff2cda7857ee",
+  "origen": "copilot-web"
 }

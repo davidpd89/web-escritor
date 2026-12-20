@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños interesados en los trenes, las estaciones y los juegos de exploración visual. Sus 12 páginas de cartón encajan con sesiones breves de lectura compartida, más que con la búsqueda de una historia extensa.",
+      "texto": "Trenes y estaciones, en formato Libro linterna, es la propuesta infantil de Susaeta Ediciones. Son 12 páginas en libro de cartón.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "edicion",
-        "categorias"
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El formato de libro linterna permite plantear la lectura como una actividad de exploración visual relacionada con el ferrocarril. Durante la lectura compartida, los adultos pueden proponer búsquedas de elementos ferroviarios y conversar sobre lo que el niño identifica.",
+      "texto": "Alumbrar una parte de la estación, localizar el tren y nombrarlo antes de avanzar ordena cada escena del Libro linterna. Después, el adulto puede pedir otro elemento de la misma estación y repetir la búsqueda. Las 12 páginas de cartón mantienen esa secuencia de alumbrar, señalar y nombrar. Al terminar, volver a la primera estación permite comprobar qué nombres se recuerdan.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Aviones y aeropuertos (Libro linterna) comparte el recurso de la linterna, pero cambia trenes por aviones. Susaeta - Trenes y estaciones (Libro linterna) se queda en estaciones y vías.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370340964"
       ]
     },
     {
@@ -30,22 +42,13 @@
         "titulo",
         "categorias"
       ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "A rodar, también de Susaeta Ediciones, comparte el interés por la participación infantil mediante actividades relacionadas con la luz. Mientras aquel propone accionar interruptores, este libro linterna centra la exploración en los trenes y las estaciones.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791370344283"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "a680a73d4a650395",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

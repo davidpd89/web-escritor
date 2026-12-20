@@ -1,42 +1,51 @@
 {
   "id": "isbn-9788418011078",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera seguir la investigación sobre los atentados yihadistas de Barcelona y Cambrils. No encaja con quien busque ficción, porque el libro de Anna Teixidor reconstruye unos hechos reales y su investigación.",
+      "texto": "Atentados yihadistas de Barcelona y Cambrils sitúan Los silencios del 17-A: La investigación sobre los atentados yihadistas de Barcelona y Cambrils: 8 (Primera Página) ante lectores de crónica política y de investigación. Quienes busquen un ensayo teórico sin caso concreto parten de otro enfoque.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Investigación periodística sobre el 17-A vertebra Los silencios del 17-A: La investigación sobre los atentados yihadistas de Barcelona y Cambrils: 8 (Primera Página) desde la reconstrucción de hechos y zonas de sombra. Anna Teixidor aborda el caso en el sello Editorial Diéresis.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Editorial Diéresis, con 416 páginas. Esa extensión exige varias sesiones y la edición flexible resulta más manejable que un volumen rígido para una lectura larga. Quien quiera consultarlo por partes también puede avanzar por tramos sin perder el hilo de la investigación.",
+      "texto": "Tapa blanda · Editorial Dieresis,s.l reúne las 416 páginas de Los silencios del 17-A: La investigación sobre los atentados yihadistas de Barcelona y Cambrils: 8 (Primera Página) en edición impresa. No hay alternativa digital ni en cartoné en los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Prostibulandia, aunque allí la investigación gira en torno a poder, dinero y mafias en un pueblo. Frente a A la sombra del Estado, de Luis de la Corte Ibáñez, este libro se concentra en los atentados de Barcelona y Cambrils y no en el espionaje en general.",
+      "texto": "Frente a Prostibulandia, Los silencios del 17-A: La investigación sobre los atentados yihadistas de Barcelona y Cambrils: 8 (Primera Página) conserva la firma de Anna Teixidor pero cambia el caso hacia Barcelona y Cambrils. Con Aduana: La historia real del policía que vendió el Estado al narcotráfico (No Ficción) comparte el interés por las grietas institucionales desde otro expediente.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788411005739",
-        "isbn-9788434441057"
+        "isbn-9788408319054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bbafb377c77443f",
-  "origen": "meta-web"
+  "fuente_hash": "0cae42822ad6060b",
+  "origen": "gemini-web"
 }

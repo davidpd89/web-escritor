@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la fantasía y el romance contados en viñetas, en una novela gráfica de 224 páginas. No encaja con quien busque una novela solo con texto o un cómic de aventuras sin componente romántico.",
+      "texto": "Fantasía y romance confluyen en Las cien noches de Hero (Rústica), de Isabel Greenberg, una obra clasificada como cómic y novela gráfica. Se orienta a lectores que buscan esos géneros mediante narración gráfica, con una extensión de 224 páginas. Quien prefiera una novela convencional escrita únicamente en prosa encontrará aquí otro formato narrativo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,21 +13,19 @@
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Marie Curie y su hijas (DIVULGACION), de Imogen Greenberg e Isabel Greenberg, comparte autora y formato ilustrado, pero cuenta vidas reales. Las cien noches de Hero se mueve en la fantasía y el romance, con un relato inventado en lugar de biográfico.",
+      "modulo": "que_formato_elegir",
+      "texto": "Las cien noches de Hero (Rústica) reúne 224 páginas en tapa blanda, con edición de El Chico Amarillo. Este formato físico permite recorrer la narración gráfica directamente sobre papel y volver a sus páginas durante la lectura. La combinación de extensión y encuadernación resulta práctica para transportar el volumen o conservarlo en una colección de cómics.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "categorias"
-      ],
-      "enlaces": [
-        "isbn-9788467943368"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41b1ee37ef8d720a",
-  "origen": "meta-web"
+  "fuente_hash": "4b2985d78be06adc",
+  "origen": "copilot-web"
 }

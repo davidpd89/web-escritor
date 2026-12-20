@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en cómo el cerebro ordena lo que les ocurre mediante relatos. Quien busque ficción o consejos prácticos de autoayuda encontrará aquí un planteamiento de ciencias cognitivas y neurociencia, con casos clínicos y referencias culturales.",
+      "texto": "Ciencias cognitivas y neurociencia aplicadas a la narración definen el terreno de Somos lo que nos contamos: Cómo los relatos construyen el mundo en que vivimos, firmado por Óscar Vilarroya. Conviene a lectores interesados en cómo el cerebro arma explicaciones causales y en los mecanismos de la desinformación.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Óscar Vilarroya examina el relato como estructura mental heredada para interpretar personas, animales y cosas según causalidad y verosimilitud. El enfoque conecta esa facultad de narrar con la desinformación digital y con quienes fabrican realidades manipulando la credibilidad de lo contado.",
+      "texto": "Los procesos de Salem, el cine de Rashomon y diversos expedientes clínicos sirven de base para analizar cómo opera la narración en la mente humana. Óscar Vilarroya examina la verosimilitud, las relaciones de causa y efecto y las estrategias de quienes fabrican engaños en redes y medios.",
       "evidencias": [
         "autores",
         "sinopsis_editorial"
@@ -20,29 +22,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 216 páginas se prestan a subrayar y volver sobre ejemplos como las brujas de Salem o Rashomon. En Kindle, el mismo texto se lleva en el móvil y resulta más cómodo para leer en trayectos cortos.",
+      "texto": "Doscientas dieciséis páginas componen la edición de Editorial Ariel en Tapa blanda, fechada el 2026-11-25. Quienes prefieran lectura digital también disponen de Kindle dentro de los formatos registrados.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El despertar de la Conciencia (No ficción), de Jacobo Grinberg-Zylberbaum, este libro de Óscar Vilarroya se centra en la narración como herramienta para construir realidad. La teoría sintérgica / The Syntergic Theory (Biblioteca Jacobo Grinberg) comparte el interés por la conciencia, pero aquí el eje es cómo evaluamos la credibilidad de los relatos.",
+      "texto": "El despertar de la Conciencia (No ficción), de Jacobo Grinberg-Zylberbaum toca la mente desde una perspectiva especulativa, mientras Somos lo que nos contamos: Cómo los relatos construyen el mundo en que vivimos ancla el análisis en la causalidad narrativa y los casos clínicos. Con Saberlo todo sobre todo, de Luis De La Rosa comparte la curiosidad enciclopédica, pero aquí el hilo conductor es la manipulación y credibilidad de los relatos.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387905538",
-        "isbn-9786073842471"
+        "isbn-9788410920620",
+        "isbn-9791387905538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8bcd5f8fb0c6290f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

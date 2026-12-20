@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en los testimonios biográficos relacionados con la religión y la espiritualidad. El planteamiento mediante notas biográficas lo distingue de las obras de ficción y de los manuales dedicados a explicar doctrinas religiosas.",
+      "texto": "Notas biográficas de Vicente Manzaneque ocupan el centro de un libro también vinculado a religión y espiritualidad. Quien busque ficción o una biografía ajena a ese ámbito puede orientarse a otro título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 178 páginas en tapa blanda permiten llevar estas notas biográficas durante los desplazamientos sin cargar con un volumen extenso. La edición física también permite marcar pasajes y añadir anotaciones personales junto al texto.",
+      "texto": "178 páginas de notas biográficas en tapa blanda se leen seguidas o por capítulos sin cargar un volumen grueso. Grupo Editorial Círculo Rojo lo presenta solo en papel entre los formatos disponibles, útil para subrayar y prestar, menos práctico para leer en pantalla.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carmen Hernández. Notas biográficas: 134 (MAIOR), de Aquilino Cayuela, comparte la fórmula de notas biográficas. Navegar contra corriente: Notas biográficas de Vicente Manzaneque está firmado por Vicente Manzaneque Olivares y cambia de persona retratada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788422022046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f366aaa4a7499f3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "42c5844bdd3da1ec",
+  "origen": "meta-web"
 }

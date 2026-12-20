@@ -1,39 +1,32 @@
 {
   "id": "isbn-9791387688875",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a los intereses del público juvenil que siente curiosidad por la historia del color rojo y disfruta de las publicaciones ilustradas. Su enfoque temático se distancia de las lecturas centradas en aventuras o conflictos entre personajes.",
+      "texto": "Pensado para lectores juveniles interesados en el color rojo desde una perspectiva visual, encaja con quienes buscan un recorrido breve de 48 páginas. No resulta adecuado para quien espere una novela de trama extensa ni un tratado técnico exhaustivo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 48 páginas se presentan en tapa dura, una encuadernación que protege el volumen durante las consultas repetidas. El formato también facilita su conservación en una colección de libros ilustrados.",
+      "texto": "Disponible únicamente en tapa dura, esta edición de 48 páginas publicada por Ediciones Siruela ofrece una encuadernación resistente para consulta repetida o regalo. Al no contar con edición digital ni audio, no cubre la lectura en pantalla ni la escucha.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Azul: Historia ilustrada de un color: 77 (Las Tres Edades / Nos Gusta Saber) comparte autora y colección con esta obra. La diferencia reside en el color estudiado, pues Cristiana Valentini dedica cada título a la historia de un color distinto.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791387688639"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddaf7e8091dfbe5b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3a76b89613f913a0",
+  "origen": "gemini-web"
 }

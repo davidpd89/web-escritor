@@ -1,46 +1,40 @@
 {
   "id": "isbn-9788498163605",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ley española de mecenazgo: 123 (Leyes), de Varios autores, encaja con quien necesita manejar el texto legal en 78 páginas en castellano. Su encuadre en Derecho lo deja fuera para quien busca teatro o narrativa.",
+      "texto": "Linkgua Ediciones incluye la ley española de mecenazgo como número 123 de Leyes. Quien busca ese texto legal concreto, y no un comentario general sobre mecenazgo, tiene aquí la pieza de la colección.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Ley española de mecenazgo: 123 (Leyes) ofrece sus 78 páginas en edición de Linkgua Ediciones, cómoda para consulta y anotación. Solo figura Tapa blanda entre los formatos disponibles, por lo que es la opción para lectura en papel.",
+      "texto": "Ley española de mecenazgo: 123 (Leyes) cabe en 78 páginas de tapa blanda de Linkgua Ediciones. Es un volumen breve dentro de Leyes, publicado el 2005-01-01 según la fecha editorial. No existe versión en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se alinea con Agencias Estatales: 640 (Códigos Electrónicos), de Varios autores, por ser recopilación normativa de Varios autores en tapa blanda y corta extensión. Difiere de Constitucion Español, La.:Version Lectura Facil, de Varios autores, en que Ley española de mecenazgo: 123 (Leyes) no es versión de lectura fácil sino texto de la serie Leyes.",
+      "texto": "Constitución de México: 25 (Leyes) pertenece a la misma colección Leyes, pero recoge una constitución. Ley española de mecenazgo: 123 (Leyes) se limita a la norma española sobre mecenazgo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434031784",
-        "isbn-9788410167360"
+        "isbn-9788498161243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a786f134249da1cc",
+  "fuente_hash": "49868798297bafad",
   "origen": "meta-web"
 }

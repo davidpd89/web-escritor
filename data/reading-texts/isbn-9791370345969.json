@@ -4,23 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susaeta - El panda aprende a tocar el xilófono (¡Música para todos!), de Susaeta Ediciones, encaja con niños que empiezan a interesarse por la música y los animales. No es para quien busque una narración extensa, ya que es un libro de cartón de 12 páginas dentro de infantil.",
+      "texto": "Un panda que aprende a tocar el xilófono protagoniza este infantil de ¡Música para todos!. Susaeta Ediciones lo edita en 12 páginas de cartón.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza como libro de cartón para pasar páginas gruesas y señalar al panda y al instrumento. Susaeta - El panda aprende a tocar el xilófono (¡Música para todos!) tiene 12 páginas y se presta a nombrar el xilófono y acompañar la lectura con gestos.",
+      "texto": "Acompañar al panda en su aprendizaje del xilófono, dentro de ¡Música para todos!, ocupa las 12 páginas. El instrumento del título marca cada paso.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - El búho enseña a tocar el xilófono (¡Música para todos!) comparte xilófono y serie, con el búho como maestro. En Susaeta - El panda aprende a tocar el xilófono (¡Música para todos!) el panda es quien aprende.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370345952"
       ]
     },
     {
@@ -31,22 +39,12 @@
         "formato_edicion",
         "numero_paginas"
       ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "A dormir (Abrazalibro) comparte editorial y público de primera infancia, pero se orienta a la hora de dormir y no a la música. Anatomía para bebés (Educabebés) también es de Susaeta Ediciones en formato para bebés, y cambia el xilófono del panda por contenidos de cuerpo humano.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791370340629",
-        "isbn-9791370340544"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "ada911af393538bc",
   "origen": "meta-web"

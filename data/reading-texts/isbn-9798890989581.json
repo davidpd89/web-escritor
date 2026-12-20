@@ -1,41 +1,52 @@
 {
   "id": "isbn-9798890989581",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores que buscan el texto bíblico en castellano en la versión Reina Valera Revisada 1960, especialmente si prefieren caracteres grandes. Su presentación blanca también responde a la búsqueda de un ejemplar para regalar en celebraciones familiares, frente a quienes necesitan un devocionario organizado mediante reflexiones diarias.",
+      "texto": "Quienes buscan el texto bíblico de Reina Valera Revisada 1960 en letra grande y tamaño manual encuentran aquí una edición pensada para celebraciones como boda o quinceañera. El acabado en símil piel blanca identifica esta presentación vinculada a ritos y uso devocional.",
       "evidencias": [
         "titulo",
         "autores",
-        "idioma",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda, con acabado blanco de símil piel, combina un tamaño manual con letra grande. Sus 1280 páginas permiten disponer del texto bíblico en un único ejemplar, cuya presentación contempla expresamente bodas y celebraciones de quince años.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El contenido corresponde a la traducción Reina Valera Revisada 1960 en castellano, dispuesta con tipografía de letra grande en formato manual. Su enfoque es litúrgico y de consulta directa del texto sagrado, sin comentarios extensos añadidos.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Origen figura con 1280 páginas en tapa blanda y el catálogo también recoge opción en tapa dura. La edición de referencia de 1280 páginas se presenta en tapa blanda con símil piel blanca, mientras que la tapa dura ofrece una encuadernación alternativa sin Kindle ni audiolibro.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la temática cristiana con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas. La diferencia reside en el uso: la obra de Clara Duarte plantea una práctica devocional de duración determinada, mientras que esta edición proporciona el texto bíblico para lectura y consulta.",
+      "texto": "Frente a Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores (con Índice) Comfort Print, de José María de Rus Martínez, prioriza el tamaño manual y la letra grande sobre el aparato de estudio. Con La Biblia Latinoamérica Español & English - Letra grande: [edición símil piel], de Bernardo Hurault, coincide en la letra grande, pero se ciñe al castellano en lugar de ser bilingüe.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798190512571"
+        "isbn-9788419779021",
+        "isbn-9788410632653"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4326415a29790488",
-  "origen": "chatgpt-web"
+  "fuente_hash": "660faf8359c9a2d4",
+  "origen": "gemini-web"
 }

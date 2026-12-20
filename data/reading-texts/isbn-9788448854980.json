@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan Mi primer cómic de fantasía y aventuras con Félix y Calcita. Nunca enfades a un gigante (Félix y Calcita 2): Mi primer cómic, de Artur Laperla, tiene 48 páginas y entra dentro de Infantil y juvenil. Quien no quiera cómic infantil o historias de la serie Félix y Calcita no lo aprovechará.",
+      "texto": "Nunca enfades a un gigante (Félix y Calcita 2): Mi primer cómic pertenece al cómic infantil de fantasía y aventuras. El título lo identifica como el n.º 2 de Félix y Calcita y anuncia un conflicto relacionado con un gigante, por lo que permite reconocer tanto la serie como el asunto de esta entrega de Artur Laperla.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 48 páginas de Beascoa quedan protegidas para manos pequeñas y lectura repetida. Es el único formato entre los formatos disponibles, pensado para cómic infantil que se abre mucho y se guarda en estantería.",
+      "texto": "Las 48 páginas de Nunca enfades a un gigante (Félix y Calcita 2): Mi primer cómic están encuadernadas en tapa dura. Beascoa publicó esta edición en castellano el 2020-06-18, con el ISBN 9788448854980. El volumen forma parte de la presentación infantil Mi primer cómic.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En busca de la piedra limosa (Félix y Calcita 3): Mi primer cómic, de Artur Laperla, continúa con los mismos protagonistas y sello Mi primer cómic, mientras este es el número 2. Superpatata 11 - El secuestro de Papá Noel, de Artur Laperla, comparte autor y tono de cómic infantil, pero cambia a superhéroes con piel de patata en vez de Félix y Calcita.",
+      "texto": "En busca de la piedra limosa (Félix y Calcita 3): Mi primer cómic comparte con Nunca enfades a un gigante (Félix y Calcita 2): Mi primer cómic los personajes, el autor y la presentación infantil en viñetas. El título identifica la primera como el n.º 3 y la segunda como el n.º 2. La diferencia temática está entre la búsqueda de una piedra y el conflicto anunciado con un gigante.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788448856809",
-        "isbn-9788448874940"
+        "isbn-9788448856809"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ffb2239e7df57f3c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

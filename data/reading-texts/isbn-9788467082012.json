@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las relaciones entre el derecho, el poder político y los conflictos sociales. Su planteamiento ensayístico queda fuera de las preferencias de quienes buscan ficción judicial o entretenimiento narrativo.",
+      "texto": "Manuel Marchena plantea los retos del derecho en una sociedad en conflicto para quien sigue ensayo, política y derecho. Quien busque una novela judicial o un manual de normas encontrará un análisis, no una trama.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda se presenta como libro de bolsillo y contiene 352 páginas. El formato facilita su transporte y permite realizar anotaciones durante una lectura de estudio.",
+      "texto": "Manuel Marchena plantea los retos del derecho en una sociedad en conflicto en 352 páginas de ensayo, política y actualidad y derecho, en libro de bolsillo y tapa blanda. Ese tamaño se transporta mejor que un volumen grande, se anota al margen y se lleva a una clase, un debate o una biblioteca sin ocupar demasiado. Sin Kindle disponible, buscar un pasaje exige hojear el papel, usar marcadores y recordar el capítulo. Quien prepare un trabajo con citas necesitará tener el ejemplar a mano y tomar notas aparte.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "categorias",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El golpe de los jueces (RELECTURAS) comparte el foco en jueces y justicia que anuncia su título. La justicia amenazada: Retos del derecho en una sociedad en conflicto (Ciencias Humanas y Sociales) amplía la mirada a los retos del derecho.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410677685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2b9792de0f71597c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

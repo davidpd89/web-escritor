@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Monte terrible-montena (Sin coleccion), de Emily Rodda, encaja con lectores que disfrutan de fantasía y aventuras en formato corto. Con 128 páginas, no encaja con quien busca novela histórica extensa o ensayo, por su brevedad y su encuadre en Fantasía.",
+      "texto": "Monte terrible-montena (Sin coleccion), de Emily Rodda, se presenta como una lectura infantil vinculada a la fantasía y las aventuras. El monte mencionado en el título sitúa la atención en un escenario concreto, aunque no permite identificar por sí solo el conflicto. Sus 128 páginas delimitan la extensión de esta edición de Montena.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 128 páginas pesan poco y se terminan en pocas sentadas, útil para mochila escolar. Al figurar como único entre los formatos disponibles, es el que permite llevar Monte terrible-montena (Sin coleccion) sin bulto.",
+      "texto": "Monte terrible-montena (Sin coleccion) tiene una edición de 128 páginas en tapa blanda, publicada por Montena. El volumen está escrito en castellano y corresponde a la publicación del 31 de octubre de 2003. La identificación editorial incluye la indicación Sin coleccion.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Academia Unicornio. Bajo la luna de las hadas: Cuento, de Academia Unicornio: Academia Unicornio, que presenta magia escolar en formato cuento, Monte terrible-montena (Sin coleccion) ofrece aventura de fantasía en 128 páginas. Comparten público infantil y elemento fantástico, con distinta estructura.",
+      "texto": "Monte terrible-montena (Sin coleccion) comparte el ámbito de la fantasía infantil con Iris y Luna: cuidadoras de cachorritos mágicos 4 - ¡Las criaturas del bosque!: ¡Un libro con purpurina en la cubierta! (Primeras lecturas), de Aurora Quirón. El segundo título identifica expresamente criaturas del bosque y una serie de primeras lecturas, mientras que el de Emily Rodda destaca un monte como referencia central.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408323822"
+        "isbn-9791387695057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d682e828e6da05a3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

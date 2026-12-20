@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia de pareja en Todo lo que nunca fuimos: 1 (Planeta), de Alice Kellen. No encaja con quien no disfrute de las historias centradas en una relación, porque el libro gira en torno a ese vínculo.",
+      "texto": "Todo lo que nunca fuimos: 1, de Alice Kellen, pertenece al romance y cuenta con 352 páginas. Se orienta a lectores adultos que buscan una novela centrada en este género y prefieren una extensión intermedia. No responde a quien busque fantasía épica, investigación histórica o un libro de divulgación.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Planeta tiene 352 páginas, un volumen que se guarda y se transporta sin ocupar mucho espacio. En Kindle, Todo lo que nunca fuimos: 1 (Planeta), de Alice Kellen, se lleva entero en el móvil y se lee sin cargar con el ejemplar en papel. Quien quiera regalar el libro o tenerlo en la estantería tiene la tapa blanda; quien viaje ligero tiene el mismo texto en Kindle.",
+      "texto": "Todo lo que nunca fuimos: 1 está disponible en tapa blanda y Kindle. La edición impresa de Editorial Planeta reúne sus 352 páginas en papel, mientras que Kindle permite llevar la lectura en un dispositivo compatible. La primera opción sirve para conservar o prestar el ejemplar físico; la segunda, para leer sin transportar el volumen.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Donde todo brilla (Novela), de Alice Kellen, comparte autora y romance, aunque es otro título y no la primera entrega que marca Todo lo que nunca fuimos: 1 (Planeta). El mapa de los anhelos (Biblioteca Alice Kellen), de Alice Kellen, también comparte autora y romance, con otra historia dentro de la misma biblioteca.",
+      "texto": "Deja que ocurra: Todo lo que nunca fuimos + Todo lo que somos juntos, de Alice Kellen, es la comparación más directa para Todo lo que nunca fuimos: 1. Ambos comparten autora y el título Todo lo que nunca fuimos, pero Deja que ocurra reúne además Todo lo que somos juntos. El título de la edición individual identifica Todo lo que nunca fuimos como el n.º 1, mientras que el volumen conjunto anuncia dos obras.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408283850",
-        "isbn-9788408268154"
+        "isbn-9788408317074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8a804e00b782684",
-  "origen": "meta-web"
+  "fuente_hash": "00170c6abf04a462",
+  "origen": "copilot-web"
 }

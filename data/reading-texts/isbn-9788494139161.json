@@ -1,31 +1,31 @@
 {
   "id": "isbn-9788494139161",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Viajes y de Política y actualidad que sigan a David Jiménez y busquen una crónica de no ficción. No encaja con quien espere una novela inventada, porque El lugar más feliz del mundo (No Ficción) parte de hechos y lugares reales.",
+      "texto": "David Jiménez firma un título de no ficción publicado por Kailas Editorial en 2013. Quien sigue su obra periodística y viajera lo sitúa junto a sus otros libros de ese perfil.",
       "evidencias": [
-        "categorias",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, edición de Kailas Editorial, son 228 páginas en castellano fáciles de llevar en mochila. En Kindle está el mismo texto de El lugar más feliz del mundo (No Ficción), de David Jiménez, con 228 páginas que se leen en el móvil sin añadir peso.",
+      "texto": "228 páginas en tapa blanda y versión Kindle forman las dos opciones de Kailas Editorial. El impreso corresponde a la edición de 2013 de El lugar más feliz del mundo (No Ficción).",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "titulo",
-        "autores"
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Los diarios del opio: Tras las huellas de Orwell, Conrad, Kipling y otros grandes escritores que encontraron la perdición en Oriente (Viajes), del mismo David Jiménez, ambos comparten viajes y mirada periodística. El lugar más feliz del mundo (No Ficción) se centra en otro destino y contexto, mientras Los diarios del opio sigue huellas literarias en Oriente.",
+      "texto": "Los diarios del opio: Tras las huellas de Orwell, Conrad, Kipling y otros grandes escritores que encontraron la perdición en Oriente (Viajes) comparte autor, David Jiménez, y orientación viajera. Su subtítulo sigue a escritores en Oriente, mientras este título se presenta solo como No Ficción.",
       "evidencias": [
         "afines_catalogo",
         "autores",
@@ -38,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "066c454239ddbed4",
+  "fuente_hash": "cc12f6d15f2f11c1",
   "origen": "meta-web"
 }

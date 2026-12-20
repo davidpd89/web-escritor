@@ -4,30 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una lectura breve de misterio con fondo de ciencia ficción. No encaja con quien prefiera una novela extensa o una historia para niños, porque Cumulus tiene 80 páginas y un planteamiento concentrado.",
+      "texto": "Quienes prefieren lecturas breves de ciencia ficción encajan con Cumulus, un volumen de 80 páginas editado por Platero CoolBooks. No resulta adecuado para quien espere sagas extensas ni tratados técnicos. La autoría corresponde a Gustavo Liñán Cembrano.",
       "evidencias": [
+        "categorias",
         "titulo",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 80 páginas de Cumulus ocupan poco en la mochila y se leen en ratos cortos, sin el peso de una edición grande. La edición de Platero CoolBooks en castellano, publicada el 2026-06-05, es la única opción disponible para este libro de Gustavo Liñán Cembrano. Quien quiera llevarlo de viaje o leerlo en una sola tarde no tiene que comparar ediciones, porque solo existe esta tapa blanda.",
+      "texto": "Tapa blanda es el único formato recogido para Cumulus, de Gustavo Liñán Cembrano. Sus 80 páginas permiten completarlo en una o dos sesiones y transportarlo sin apenas volumen. Queda descartada la opción de lectura en audiolibro o e-reader dentro de este catálogo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1162e1f96dc03633",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

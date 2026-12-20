@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo sobre familias, desigualdades sociales y políticas públicas, en 256 páginas. No encaja con quien busque consejos prácticos de crianza o una novela sobre la familia.",
+      "texto": "Las desigualdades sociales en los cuidados son el eje de este libro de Varios autores, orientado a quienes estudian las relaciones entre familias, espacios y políticas públicas. Su enfoque universitario encaja con lectores interesados en el análisis social, pero no con quienes buscan una novela familiar o una guía práctica de cuidados.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Bellaterra Edicions facilita subrayar, anotar al margen y consultar sus 256 páginas en un uso académico o profesional sobre familias y políticas públicas. Su peso contenido ayuda a llevarlo a clase, a una reunión o a la biblioteca junto a otros ensayos. Es el formato disponible, sin edición en tapa dura para archivo ni en pantalla para buscar términos al instante.",
+      "texto": "Sus 256 páginas se publican en tapa blanda, un formato que permite consultar y subrayar el análisis sobre familias, cuidados y desigualdades sociales. La edición de Bellaterra Edicions reúne el contenido en un volumen físico en castellano, apropiado para trabajar con anotaciones durante el estudio.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cartografía social de Chile 2025 por el interés social y territorial que anuncia su título. Se diferencia de Espill 77, un número suelto frente a este ensayo centrado en el cuidado.",
+      "texto": "Cartografía social de Chile 2025 comparte con El cuidado fragmentado: Familias, espacios, desigualdades sociales y políticas públicas (Serie General Universitaria) el interés por las cuestiones sociales y la autoría colectiva de Varios autores. El primero sitúa su mirada en la cartografía social de Chile, mientras que el segundo delimita su objeto a los cuidados, las familias y las políticas públicas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9789563575385",
-        "isbn-9788411187411"
+        "isbn-9789563575385"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "466a86465405f520",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

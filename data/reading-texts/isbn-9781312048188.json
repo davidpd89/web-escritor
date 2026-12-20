@@ -4,40 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca poesía en castellano de Yisheng Leon en formato breve. Mente de un ente presente consta de 76 páginas y la editorial la incluye en poesía. No encaja con quien espera novela o ensayo.",
+      "texto": "Mente de un ente presente es poesía de Yisheng Leon en solo 76 páginas. Quien busque un poemario muy breve en castellano tiene aquí esa extensión, con el ente presente como figura del título. Su brevedad lo separa de volúmenes de poesía más largos.",
       "evidencias": [
         "titulo",
+        "categorias",
         "autores",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mente de un ente presente, de Yisheng Leon, solo figura en Tapa blanda. Con 76 páginas en castellano y edición de Lulu.com en tapa blanda, es un volumen fino que cabe en cualquier bolso y deja subrayar. Publicación editorial de 25 de febrero de 2014.",
+      "texto": "Mente de un ente presente, poesía de Yisheng Leon, tiene solo 76 páginas en tapa blanda. Lulu.com lo editó en castellano el 25 de febrero de 2014, con ISBN 9781312048188. Es un poemario breve en impreso y no se acompaña de Kindle ni de audiolibro.",
       "evidencias": [
         "titulo",
+        "categorias",
         "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El grimorio, de Yisheng Leon comparte autor y colección de Lulu.com con Mente de un ente presente, por lo que mantiene la misma voz poética. (B)andadas, de David Rejas Plazas se separa por autoría y se sitúa en otro proyecto dentro de poesía.",
+      "texto": "El grimorio, también de Yisheng Leon, anuncia un grimorio en el título frente al ente presente de este libro. Ambos comparten autor, pero cada título señala un objeto o figura distinta.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "editorial"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781312410916",
-        "isbn-9791388532122"
+        "isbn-9781312410916"
       ]
     }
   ],

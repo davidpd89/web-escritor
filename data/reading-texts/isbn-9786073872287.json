@@ -4,26 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y de narrativa contemporánea que buscan una historia larga de familia, porque Secretos de sangre / Blood Secrets, de Viviana Rivero, tiene 504 páginas. También puede interesar a quien sigue el romance dentro de un marco histórico. No encaja con quien busque una lectura breve o centrada solo en el presente.",
+      "texto": "Se ajusta a lectores interesados en novelas que combinan historia, relaciones sentimentales y cuestiones familiares. Sus 504 páginas responden a la búsqueda de una lectura extensa, más que a la de un relato breve o una obra dedicada exclusivamente a explicar acontecimientos históricos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, en edición de Penguin Random House Grupo Editorial. Ese formato resulta cómodo para llevar una novela de 504 páginas y para leerla durante varias sesiones. Su encuadernación ligera facilita sostenerla en lecturas prolongadas.",
+      "texto": "La tapa blanda ofrece una novela de 504 páginas escrita en castellano. Su extensión favorece una lectura distribuida en varias jornadas, con la posibilidad de utilizar marcadores para retomar los pasajes históricos, sentimentales o familiares que interesen al lector. La cubierta flexible facilita su transporte, aunque el volumen requiere más espacio que una novela breve.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dbfb0d646ab73d99",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

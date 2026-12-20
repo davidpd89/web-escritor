@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un diario breve, de 76 páginas, vinculado a Bolivia y firmado por Ernesto Guevara. No encaja con quien espera una novela o una biografía extensa escrita por otra persona.",
+      "texto": "Ernesto Guevara firma Diario De Bolivia, un diario vinculado a Bolivia y clasificado en biografías y memorias e historia. Quien busca ese testimonio en forma de diario, en una pieza breve, encuentra aquí el texto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diario De Bolivia, de Ernesto Guevara, se ofrece en tapa blanda de Linkgua Ediciones. Con 76 páginas, es un volumen fino para leer en una tarde, llevar en una carpeta o consultar sin ocupar apenas sitio. La cubierta flexible basta para ese grosor, aunque conviene guardarlo plano si se va a releer o prestar.",
+      "texto": "9788498167511 identifica la salida de Linkgua Ediciones del 2007-01-01. Diario De Bolivia, de Ernesto Guevara, reúne 76 páginas en castellano encuadernadas en tapa blanda. Quien lo compra elige un diario breve en papel, no una edición extensa.",
       "evidencias": [
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Glossarium. Apuntes desde 1947 a 1951: Anotaciones desde 1947 hasta 1958: 21, de Carl Schmitt, por el formato de apuntes o diario que anuncian ambos títulos. Se diferencia en autoría y lugar nombrado: aquí firma Ernesto Guevara y el título menciona Bolivia.",
+      "texto": "Hija del ganges-debolsillo: 1 (Bestseller), de Asha Miro, comparte el terreno de relato personal en formato breve de bolsillo que sugiere su título. Aquí la forma es un diario de Ernesto Guevara sobre Bolivia, no el relato que anuncia Hija del ganges-debolsillo: 1 (Bestseller).",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788494811241"
+        "isbn-9788497930956"
       ]
     }
   ],

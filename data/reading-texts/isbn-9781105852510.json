@@ -1,29 +1,34 @@
 {
   "id": "isbn-9781105852510",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amor en su máxima expresión encaja con quien busca lecturas de religión y espiritualidad de Elida Pérez, en castellano y de extensión contenida. No encaja con quien espera una novela o un ensayo académico, porque la editorial lo incluye en religión y espiritualidad.",
+      "texto": "Amor en su máxima expresión, de Elida Pérez, plantea el amor como tema central en 162 páginas. Quien busca un título de religión y espiritualidad de Elida Pérez centrado en el amor lo tiene en Lulu.com.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Amor en su máxima expresión circula en Tapa blanda, con 162 páginas según la edición de Lulu.com. Ese formato facilita subrayar y llevarlo en la mochila, y por su tamaño resulta manejable para regalo.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "categorias",
         "editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Elida Pérez publica Amor en su máxima expresión en tapa blanda de Lulu.com, con 162 páginas y fecha de 2012. No figura otra presentación para este título de religión y espiritualidad, así que quien lo elija lo lee en ese ejemplar impreso.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Escalera al cielo comparte autora, Elida Pérez, y el mismo encuadre de religión y espiritualidad, mientras Amor en su máxima expresión centra su título en el amor. La auténtica belleza también es de Elida Pérez y se mueve en el mismo ámbito, pero plantea un enfoque temático distinto dentro de la producción de la autora.",
+      "texto": "Escalera al cielo, de Elida Pérez, cambia el amor por la imagen de una escalera al cielo en el título. Etapas finales del tiempo, también de Elida Pérez, se orienta a las etapas finales del tiempo en lugar de a la máxima expresión del amor.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +36,12 @@
       ],
       "enlaces": [
         "isbn-9781304086815",
-        "isbn-9781300683988"
+        "isbn-9781300324140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17180953d2679796",
+  "fuente_hash": "dc47de0b735c6d76",
   "origen": "meta-web"
 }

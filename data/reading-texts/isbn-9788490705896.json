@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Heridas emocionales (Best Seller | Ficción), de Bernardo Stamateas, encaja con quien busca un libro de 240 páginas sobre el peso de experiencias pasadas en clave de autoayuda. No encaja con quien quiere una novela de ficción al uso, porque la edición de Penguin Bolsillo en libro de bolsillo lo incluye en autoayuda.",
+      "texto": "Heridas emocionales (Best Seller | Ficción), de Bernardo Stamateas, toma las heridas emocionales como asunto central. Aunque el título incorpora la etiqueta Ficción, su clasificación editorial corresponde a la autoayuda y al desarrollo personal, con atención al sufrimiento emocional.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Heridas emocionales (Best Seller | Ficción), de Bernardo Stamateas, está en Tapa blanda, Kindle y Audiolibro. La tapa blanda de 240 páginas permite marcar capítulos; el Kindle lo lleva en el móvil y el audiolibro facilita la escucha en ratos cortos.",
+      "texto": "Heridas emocionales (Best Seller | Ficción) cuenta con una edición de bolsillo de 240 páginas, publicada por Penguin Bolsillo. También figura en Kindle y audiolibro, por lo que la obra de Bernardo Stamateas puede elegirse en lectura impresa, digital o formato sonoro.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Gente Tóxica, Heridas emocionales (Best Seller | Ficción), de Bernardo Stamateas, comparte autor y colección Best Seller pero uno se centra en los otros y el otro en las marcas que dejan las experiencias. Quien busca entender relaciones encontrará en este un foco más interno.",
+      "texto": "Emociones tóxicas (Best Seller | Ficción) comparte con Heridas emocionales (Best Seller | Ficción) la atención de Bernardo Stamateas a las dificultades emocionales. La primera identifica determinadas emociones como tóxicas, mientras que Heridas emocionales (Best Seller | Ficción) utiliza la imagen de las heridas para centrar el asunto en el daño emocional. Ambas llevan la misma etiqueta editorial de Ficción.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498727357"
+        "isbn-9788490705872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d7f81385a266e3df",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

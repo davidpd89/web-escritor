@@ -1,31 +1,20 @@
 {
   "id": "isbn-9788412325034",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Derecho Al Silencio (SIN COLECCION), de Francisco José Ojuelos Gómez, Bartomeu Rosselló i Boeres, encaja con quien estudia o trabaja con derecho en castellano. Quien busque ficción no encontrará aquí novela, sino un texto de derecho en 238 páginas.",
+      "texto": "Derecho Al Silencio (SIN COLECCION) aborda el silencio desde el derecho, con Francisco José Ojuelos Gómez y Bartomeu Rosselló i Boeres. Sus 238 páginas lo sitúan como monografía jurídica, no como manual general.",
       "evidencias": [
         "titulo",
         "autores",
-        "idioma",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Editorial Amarante, en castellano y con 238 páginas. La edición salió el 2021-03-01 y el papel permite consultar el texto con notas y volver a pasajes concretos. Quien busque leer en el móvil no tiene aquí versión Kindle.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "fecha_publicacion"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Formación Jurídica y Extrasanitaria para el Grado en Nutrición humana y Dietética (LIBROS TECNICOS Y DE CONSULTA), de Francisco José Ojuelos Gómez. Derecho Al Silencio (SIN COLECCION) aborda el silencio desde el derecho, mientras el otro título se orienta a la formación jurídica para un grado concreto.",
+      "texto": "Formación Jurídica y Extrasanitaria para el Grado en Nutrición humana y Dietética (LIBROS TECNICOS Y DE CONSULTA) comparte a Francisco José Ojuelos Gómez, pero se orienta a Nutrición humana y Dietética. Derecho Al Silencio (SIN COLECCION) se centra en el silencio.",
       "evidencias": [
         "titulo",
         "autores",
@@ -36,8 +25,11 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
-  "fuente_hash": "4b531f1d0385a0c5",
+  "fuente_hash": "149e96998a9da95c",
   "origen": "meta-web"
 }

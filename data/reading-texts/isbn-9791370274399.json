@@ -1,36 +1,37 @@
 {
   "id": "isbn-9791370274399",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa o imparte HOT_A_3036_07. Recepción de materias primas y almacenamiento según sus características y busca el manual de Beatriz Coronado García de 70 páginas. No encaja con quien espera una novela o una guía general de hostelería, porque es un texto de Manuales y formación centrado en recepción y almacén.",
+      "texto": "HOT_A_3036_07 se ocupa de recibir materias primas y almacenarlas según sus características. Beatriz Coronado García firma 70 páginas en castellano para IC Editorial. La publicación editorial consta el 2026-10-05.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 70 páginas de IC Editorial en edición de 2026-10-05. Ese soporte permite subrayar procedimientos, llevarlo al almacén y guardarlo como material de aula sin depender de pantalla.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "idioma",
         "editorial",
         "fecha_publicacion"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Boletines derivados de una instalación-IMAI0010, ambos con 70 páginas en Tapa blanda. Uno trata boletines de instalación y el otro la recepción y el almacenamiento de materias primas por características.",
+      "modulo": "que_formato_elegir",
+      "texto": "70 páginas en tapa blanda componen HOT_A_3036_07 de IC Editorial. Es el único formato disponible para la unidad de recepción de materias primas. El idioma registrado es castellano.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "titulo",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Boletines derivados de una instalación-IMAI0010 trata de boletines de instalación, mientras HOT_A_3036_07 se ocupa de materias primas y almacenamiento. Ambos son manuales codificados de Beatriz Coronado García, con objetos técnicos diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788411354790"
@@ -39,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ced0a66227e3e309",
+  "fuente_hash": "6e4d176deaa720e6",
   "origen": "meta-web"
 }

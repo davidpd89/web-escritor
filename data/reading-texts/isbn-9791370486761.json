@@ -1,41 +1,41 @@
 {
   "id": "isbn-9791370486761",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la Colección Leyendas de la Moda y quiere un volumen breve sobre Off-White. No encaja con quien busca una biografía extensa o una novela, porque el libro es un título de 128 páginas centrado en moda.",
+      "texto": "Off-White centra este volumen LVI de Colección Leyendas de la Moda, firmado por RBA Coleccionables España. Quien sigue esa colección por marcas concretas encuentra aquí la entrega dedicada a Off-White, con 128 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 128 páginas se conservan bien en colección y lucen como libro de mesa y regalo. Al ser el único formato, es la opción para guardar y para consulta visual.",
+      "texto": "RBA Coleccionables publica Off-White | Colección Leyendas de la Moda | Libro LVI en tapa dura. Son 128 páginas en castellano, sin otra opción entre los formatos disponibles para esta entrega.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y estructura con Alberta Ferretti | Colección Leyendas de la Moda | Libro LXII, aunque aquel recorre la delicadeza y elegancia de la diseñadora italiana y este se centra en Off-White. Frente a Donna Karan | Colección Leyendas de la Moda | Libro LX, que aborda la moda americana práctica de Donna Karan, este mantiene el mismo formato breve de 128 páginas aplicado a otra casa.",
+      "texto": "Missoni | Colección Leyendas de la Moda | Libro LVIII comparte colección y planteamiento por marca con este Libro LVI de Off-White. Cambia la firma protagonista y también el número dentro de Colección Leyendas de la Moda, LVIII frente a LVI.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370079321",
-        "isbn-9791370077914"
+        "isbn-9791370077891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4fd4e7a544ebeb6",
+  "fuente_hash": "5b8ebfe0c021f7f9",
   "origen": "meta-web"
 }

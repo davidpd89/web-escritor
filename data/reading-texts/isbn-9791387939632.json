@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia política y en Karl Marx como autor. Sus 240 páginas se centran en Francia entre 1848 y 1850, así que no es una lectura para quien busque ficción o un panorama general sin un periodo concreto.",
+      "texto": "Encaja con quienes siguen Poder y política, Historia, Ensayo o Política y actualidad a través de un texto de Karl Marx de 240 páginas; queda lejos de quienes prefieran entretenimiento ligero o narrativa infantil. La edición de Editorial Renacimiento refuerza un perfil de lectura documental.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Editorial Renacimiento. Con 240 páginas, es un volumen manejable para leer y subrayar en papel, sin opción de Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Únicamente Tapa blanda está disponible para La lucha de clases en Francia de 1848 a 1850: 65 (Biblioteca Histórica), un formato ligero para transportar sus 240 páginas en mochila o cartera. No dispone de edición Kindle ni audiolibro en este catálogo, por lo que no se adapta a lectura en pantalla ni a escucha.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Llamando a las puertas de la revolución: Antología, de Karl Marx, La lucha de clases en Francia de 1848 a 1850: 65 (Biblioteca Histórica) se centra en un marco temporal concreto dentro de la obra del autor. Frente a El Manifiesto comunista. Ed. Especial (Ilustrados), de Karl Marx, Friedrich Engels, prescinde de la coautoría con Friedrich Engels y del planteamiento ilustrado de ese volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491053521",
+        "isbn-9791388306594",
+        "isbn-9788466347617"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c61b63fb9eb5da9c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

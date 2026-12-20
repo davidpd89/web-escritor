@@ -1,29 +1,31 @@
 {
   "id": "isbn-9791387929862",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en estudios sobre un universo semitico y en el homenaje a Gregorio del olmo lete que recoge Clara Carbonell Ortiz. No encaja con quien busca una novela o una lectura ligera de divulgación general.",
+      "texto": "Los estudios sobre el universo semítico y el homenaje al prof. Gregorio del olmo lete sitúan Un universo semitico\". Estudios en honor del prof. Gregorio del olmo lete en el ámbito académico. La obra de Clara Carbonell Ortiz está orientada a lectores adultos interesados en esa materia y en los trabajos dedicados al profesor.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) por su carácter especializado y de consulta. Se diferencia en el tema, porque aquel trata del sistema fiscal y este reúne estudios en honor de Gregorio del olmo lete.",
+      "texto": "Antropología, historia y género: un homenaje a Beatriz Moncó (Plural) comparte con Un universo semitico\". Estudios en honor del prof. Gregorio del olmo lete su carácter de homenaje académico. La diferencia está en el campo de estudio y la persona homenajeada: Beatriz Moncó aparece vinculada a antropología, historia y género, mientras que la obra de Clara Carbonell Ortiz se centra en el universo semítico y el prof. Gregorio del olmo lete.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869"
+        "isbn-9788410819573"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca7dea63831152f9",
-  "origen": "meta-web"
+  "fuente_hash": "a0db6f75f684167a",
+  "origen": "copilot-web"
 }

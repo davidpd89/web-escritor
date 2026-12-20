@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de historia sobre piratas, firmado por Carla Nieto Martinez. Con 159 páginas, queda lejos de quien prefiere una novela de aventuras o un cuento infantil breve.",
+      "texto": "Piratas (Cuaderno de Bitacora) combina el tema pirata con la forma de cuaderno de bitácora que anuncia el paréntesis. Carla Nieto Martinez lo ubica en historia y lo desarrolla en 159 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,26 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa dura de Libsa, pensada para conservar Piratas (Cuaderno de Bitacora) y consultarlo por partes. Sus 159 páginas quedan protegidas si se regala o se guarda en una estantería de historia. Para leer en pantalla habrá que elegir otro título, porque este formato es solo en papel.",
+      "texto": "Libsa publicó en castellano el 15 de octubre de 2009 la edición en tapa dura, con 159 páginas. Piratas (Cuaderno de Bitacora), de Carla Nieto Martinez, no añade tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Protagonistas de la Historia: 3 (Personajes Extraordinarios), también de Carla Nieto Martinez, por el interés histórico. Se diferencia de Enciclopedia de las Cosas Asombrosas: 2 (Pregunta al Profesor) porque aquí el eje son los piratas, no las preguntas generales.",
+      "texto": "Protagonistas de la Historia: 3 (Personajes Extraordinarios) comparte autora, Carla Nieto Martinez, y la referencia a la Historia. Las 100 Islas más Bellas del Mundo (Los 100...más Bellos) pasa de los piratas a una selección de islas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466239097",
-        "isbn-9788466237215"
+        "isbn-9788466219129"
       ]
     }
   ],

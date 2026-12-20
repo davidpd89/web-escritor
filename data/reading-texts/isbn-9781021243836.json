@@ -1,41 +1,43 @@
 {
   "id": "isbn-9781021243836",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere aprender a amansar y domar caballos y mulos según el sistema Rarey. Quien busque una novela sobre caballos o un tratado de veterinaria general no encontrará aquí ese enfoque.",
+      "texto": "El sistema Rarey aplicado a caballos y mulos orienta este texto de Anónimo hacia quienes buscan pautas para amansar, domar y corregir vicios. Su brevedad, de 42 páginas, lo acota a una consulta directa sobre esa técnica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe la tapa blanda de Legare Street Press, publicada el 2023-07-18, con 42 páginas en castellano. Esa extensión breve permite llevar el texto al establo o al campo y consultarlo entre ejercicios con caballos y mulos. La tapa blanda, sin el peso de un manual grueso, se maneja con una mano mientras se atiende al animal.",
+      "texto": "Tapa blanda de 42 páginas es el formato de esta reimpresión de Legare Street Press publicada el 2023-07-18. No incorpora alternativas digitales ni encuadernación rígida en los datos del catálogo.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La Tauromaquia O Arte De Torear......, de Anónimo, Arte De Amansar I Domar Caballos I Mulos: De Quitarles Sus Vicios I Darles Gracias I Habilidades, Segun El Sistema Rarey trata de caballos y mulos. La tauromaquia se centra en torear, mientras este título explica cómo quitar vicios y dar gracias y habilidades a caballos y mulos.",
+      "texto": "La Tauromaquia O Arte De Torear......, de Anónimo, coincide en la autoría anónima y en el trato con animales, pero se centra en el toreo y no en el adiestramiento ecuestre. 99 Sudoku (LIBROS SINGULARES), también de Anónimo, pertenece a la misma catalogación de ocio sin compartir el objeto técnico del manejo equino.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021215369"
+        "isbn-9781021215369",
+        "isbn-9788411724425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ccbeb557e8f807c0",
-  "origen": "meta-web"
+  "fuente_hash": "390b0975d7e69e5d",
+  "origen": "gemini-web"
 }

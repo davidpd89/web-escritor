@@ -1,29 +1,35 @@
 {
   "id": "isbn-9788498163889",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de crónicas viajeras literarias sobre territorio español, como La Alpujarra: 10 (Viajes) de Pedro Antonio de Alarcón. No encaja si buscas manuales actuales de rutas o ficción contemporánea urbana, porque su foco es el viaje decimonónico.",
+      "texto": "Pedro Antonio de Alarcón recorre La Alpujarra en un volumen de la colección Viajes, identificado como el n.º 10. Sus 380 páginas lo sitúan como lectura extensa de viaje e historia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 380 páginas permiten una lectura seguida sin que el tomo pese en exceso. La edición de Linkgua Ediciones en tapa blanda facilita llevarlo de excursión y marcar pasajes.",
+      "texto": "La Alpujarra: 10 (Viajes) ocupa 380 páginas en tapa blanda, sin otra presentación citada. Linkgua Ediciones publicó en castellano esta obra de Pedro Antonio de Alarcón el 1 de enero de 2006. Su ISBN es 9788498163889 y queda clasificada en Viajes.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formato_edicion",
         "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Viajes Por España, del mismo Pedro Antonio de Alarcón, prolonga el mismo tipo de recorrido por España con voz del autor. El amigo de la muerte: 8 (Bolsilibros Clásicos) se separa porque abandona el viaje para entrar en relato breve fantástico.",
+      "texto": "Viajes Por España mantiene a Pedro Antonio de Alarcón y amplía el territorio del título frente a La Alpujarra: 10 (Viajes). Memorias de un viajero peruano: 304 (Viajes), de Pedro Paz Soldán, cambia autor y punto de partida.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +37,12 @@
       ],
       "enlaces": [
         "isbn-9788498163865",
-        "isbn-9791399016123"
+        "isbn-9788498164626"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e510f391041ff0a4",
+  "fuente_hash": "ac62d7351a34bc2f",
   "origen": "meta-web"
 }

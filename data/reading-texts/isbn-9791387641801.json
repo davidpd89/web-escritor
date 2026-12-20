@@ -1,41 +1,33 @@
 {
   "id": "isbn-9791387641801",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Toni (IMPEDIMENTA) encaja con lectores de narrativa contemporánea interesados en el componente humorístico de la ficción. Su propuesta se dirige a quienes buscan una obra literaria antes que una recopilación de chistes o un manual de entretenimiento.",
+      "texto": "Toni, de Rumena Bužarovska, combina su clasificación dentro del humor con la narrativa contemporánea indicada por la editorial. Sus 256 páginas encajan con quien busca ficción literaria asociada a un registro humorístico. Por su clasificación, se aleja de los manuales prácticos, los libros de chistes infantiles y la divulgación.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 256 páginas en castellano. La combinación de esta extensión y una cubierta flexible facilita su transporte y permite alternar la lectura doméstica con la realizada fuera de casa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Toni (IMPEDIMENTA) comparte el componente humorístico con 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados). La diferencia reside en el planteamiento y el público: narrativa contemporánea frente a una recopilación infantil de chistes sobre fútbol.",
+      "texto": "Toni se publica en tapa blanda y reúne 256 páginas, una extensión intermedia para una obra de narrativa contemporánea. La edición de Impedimenta está en castellano y permite una lectura íntegra en papel, tanto en casa como durante desplazamientos. Su cubierta flexible facilita guardarlo en una mochila o bolso.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788419085665"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b000a4655fe2ae29",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8aaaac946016e4a1",
+  "origen": "copilot-web"
 }

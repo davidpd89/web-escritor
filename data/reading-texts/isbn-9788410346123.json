@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que siguen a Nita Prose y buscan una novela con una camarera como protagonista. No encaja con quien busque un libro infantil, un manual o una lectura de no ficción.",
+      "texto": "El secreto de la camarera (NEFELIBATA), de Nita Prose, plantea un misterio de 368 páginas en torno a una camarera. Encaja con quien sigue investigaciones y secretos en un entorno laboral, no con quien busque novela histórica o romance como eje. Su extensión pide varias sesiones, no una lectura breve de una tarde corta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle. La tapa blanda, con 368 páginas, sirve para la lectura en casa y el préstamo; el Kindle permite llevar la novela entera en el móvil y leer en desplazamientos.",
+      "texto": "368 páginas de Nita Prose se llevan con menos peso en Kindle, útil para leer en el móvil y retomar el misterio en cualquier pausa. La tapa blanda de Duomo Ediciones facilita prestarlo, marcar sospechosos y dejarlo visible para retomarlo en casa. Quien lea de noche en pantalla ganará ligereza; quien comparta libros, papel.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El huésped misterioso, de Nita Prose, comparte autora y presenta a Molly Gray como camarera. El secreto de la camarera (NEFELIBATA) mantiene ese vínculo entre camarera y misterio en 368 páginas. La diferencia visible está en el foco del título: un huésped frente a un secreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388273070"
       ]
     }
   ],

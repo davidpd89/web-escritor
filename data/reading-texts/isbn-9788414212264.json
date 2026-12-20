@@ -1,49 +1,38 @@
 {
   "id": "isbn-9788414212264",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con opositores y profesionales adultos que preparan el Cuerpo de Profesores de Enseñanza Secundaria en Lengua Castellana y Literatura. No sirve para quien busca una lectura recreativa ni un recorrido panorámico breve.",
+      "texto": "Opositores al Cuerpo de Profesores de Enseñanza Secundaria en Lengua Castellana y Literatura encuentran aquí el Temario Volumen 4. El título lo identifica como el Volumen 4, así que conviene situarlo junto al resto de volúmenes del temario.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Ofrece un material de estudio y consulta, estructurado como el Volumen 4 para opositores a Secundaria. Reúne el trabajo de Francisco Alejo Fernández, José Manuel Camacho Delgado y Alberto del Campo Tejedor junto a otros cinco especialistas.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 776 páginas funcionan como material de escritorio para repasar epígrafes y marcar esquemas. Es un volumen pensado para preparación intensiva más que para lectura de sobremesa o regalo casual.",
+      "texto": "776 páginas en tapa blanda componen la edición de Editorial MAD. Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario Volumen 4 se ofrece solo en ese formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se vincula con Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario. Volumen 2. MASTER-D y con Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario Volumen 3. Comparten la preparación del temario y varios autores, aunque este tomo corresponde al cuarto bloque.",
+      "texto": "Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario. Volumen 3 es el volumen anterior del mismo temario. Este Volumen 4 continúa esa secuencia para Lengua Castellana y Literatura, por lo que no sustituye al Volumen 3.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788414224168"
+        "isbn-9788414212257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1467695b16e0673",
-  "origen": "gemini-web"
+  "fuente_hash": "4f9398e2262ab33a",
+  "origen": "meta-web"
 }

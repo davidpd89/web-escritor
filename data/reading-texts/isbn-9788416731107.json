@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cenotafios: 16 (Premio Nacional de Poesía Joven Félix Grande), de German García Martorell, encaja con lectores de poesía que siguen la colección Premio Nacional de Poesía Joven Félix Grande. No encaja con quien busque narrativa, ensayo o teatro.",
+      "texto": "Cenotafios: 16 (Premio Nacional de Poesía Joven Félix Grande) pertenece al ámbito de la poesía y está firmado por German García Martorell. El título lo identifica con el número 16 de la serie Premio Nacional de Poesía Joven Félix Grande. Su extensión es de 74 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Con 74 páginas, es un libro breve que se lee en una sentada y se guarda fácil para relectura.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, coincide en poesía y ofrece otra antología breve del mismo género, con autor distinto a German García Martorell. (B)andadas, de David Rejas Plazas, también es poesía, pero con propuesta propia dentro del catálogo y sin vinculación al Premio Nacional de Poesía Joven Félix Grande.",
+      "modulo": "que_formato_elegir",
+      "texto": "Cenotafios: 16 (Premio Nacional de Poesía Joven Félix Grande) se publica en tapa blanda, con 74 páginas. El Ayuntamiento de San Sebastíán de los Reyes figura como editorial de esta edición en castellano. La fecha de publicación es 2020-03-01 y el autor es German García Martorell.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia del tacto: 18 (Premio Nacional de Poesía Joven Félix Grande), de Sergio Navarro Navarro, comparte con Cenotafios: 16 (Premio Nacional de Poesía Joven Félix Grande) su pertenencia a la misma serie poética. Los títulos identifican posiciones distintas dentro de ella: 18 y 16, respectivamente. También cambia la autoría, pues Cenotafios está firmado por German García Martorell.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9788416731145"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0da8336caa149651",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que ya siguen una historia larga de fantasía centrada en Sally, porque Pesadilla antes de Navidad. El diario de Sally tiene 208 páginas. Quien busque un cuento breve para leer solo en una sentada encontrará aquí una extensión mayor.",
+      "texto": "Sally ocupa el centro de este libro de Pesadilla antes de Navidad, presentado como un diario. La propuesta se dirige al público infantil interesado en conocer ese universo a través de un personaje concreto y de una obra de 208 páginas, más extensa que los cuentos breves de la misma temática.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 208 páginas se prestan a guardarse y releerse como diario de Sally. En Kindle, el mismo libro de Disney se lleva en el móvil o en el lector sin cargar el volumen físico.",
+      "texto": "Pesadilla antes de Navidad. El diario de Sally tiene una edición de 208 páginas en tapa dura publicada por Libros Disney y también figura en formato Kindle. La tapa dura corresponde a la edición impresa descrita en castellano; Kindle constituye la alternativa digital de este mismo título.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Gravity Falls. Diario 3 (Disney. Gravity Falls) por la forma de diario y por ser de Disney, aunque aquel suma a Alex Hirsch como autor. Frente a Enredados. Voy a leer: Un cuento para leer solo, este título se centra en Sally y no se presenta como cuento para leer solo.",
+      "texto": "Gravity Falls. Diario 3 (Disney. Gravity Falls) comparte con El diario de Sally la presentación mediante un diario, aunque pertenece al universo de Gravity Falls y no al de Pesadilla antes de Navidad. Pesadilla antes de Navidad. Cine en casa: Cuento y proyector mantiene la misma ambientación de referencia, pero sustituye el enfoque de diario por un cuento con proyector.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901790",
-        "isbn-9788417529468"
+        "isbn-9788417529468",
+        "isbn-9791387526986"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7fedb87841f76204",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

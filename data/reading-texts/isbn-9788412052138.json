@@ -3,28 +3,29 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible es la tapa dura, que aguanta mejor el uso infantil y la lectura compartida. Sus 96 páginas permiten leerlo por partes y volver a las explicaciones que más interesen.",
+      "modulo": "para_quien",
+      "texto": "Gerda Raidt trata la basura como asunto infantil en 96 páginas, con título bilingüe en castellano e inglés. No sirve igual a quien busque un cuento de personajes o lectura para adultos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el enfoque de preguntas y curiosidades con 1.100 preguntas, respuestas y curiosidades, de F. Valiente, Equipo Susaeta, aunque este último abarca muchos temas y Basura se centra en un solo asunto. Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, que recorre episodios históricos, aquí el tema es medioambiental y cotidiano.",
+      "modulo": "que_formato_elegir",
+      "texto": "96 páginas infantiles de Gerda Raidt sobre la basura resisten en tapa dura el paso de mano en mano en casa o en clase. El formato físico facilita mirar las páginas con una persona adulta al lado, comentar el asunto y volver a una ilustración o dato sin pasar por una pantalla.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
-      ],
-      "enlaces": [
-        "isbn-9791370342135",
-        "isbn-9788427218062"
+        "numero_paginas",
+        "categorias",
+        "autores",
+        "titulo",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed89620cac8a99ac",
+  "fuente_hash": "8c7a908e7a0d7995",
   "origen": "meta-web"
 }

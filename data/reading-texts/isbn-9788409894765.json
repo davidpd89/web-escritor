@@ -4,17 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan libros centrados en trayectorias personales y figuras vinculadas al ámbito de las aficiones. Sus 416 páginas responden mejor a una lectura prolongada que a la búsqueda de una semblanza breve.",
+      "texto": "Encaja con quien quiere conocer a Jesús múgica errasti, presentado como \"El toro de la carretera\", en un libro de 416 páginas de Emilio Quílez Parra. No encaja con quien busque una biografía breve o sin ese apodo como gancho.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 416 páginas en un único volumen físico. Por su extensión, resulta práctica para distribuir la lectura en varias sesiones y señalar pasajes mediante marcadores.",
+      "texto": "Jesús múgica errasti \"El toro de la carretera\", de Emilio Quílez Parra, se ofrece solo en tapa blanda, con 416 páginas que forman un volumen grueso para leer sobre todo en casa. La cubierta flexible se abre con más facilidad que una rígida y permite llevarlo en mochila, aunque las esquinas se marcan si se transporta a diario. No hay Kindle para aligerar ese grosor ni para leerlo en el móvil en desplazamientos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas"
       ]
@@ -23,5 +26,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "53e126a5e62fb7ef",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

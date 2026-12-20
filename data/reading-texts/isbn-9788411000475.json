@@ -1,44 +1,48 @@
 {
   "id": "isbn-9788411000475",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca crónicas de viaje con trasfondo político en 224 páginas de bolsillo. No encaja con quien quiere solo guía práctica de rutas, porque Indestructibles (Viajes) de Xavier Aldekoa se incluye en poder y política y viajes.",
+      "texto": "Indestructibles (Viajes) pertenece a la literatura de viajes de Xavier Aldekoa y combina esa orientación con cuestiones de poder y política. Su título introduce la resistencia como motivo, dentro de una obra que la editorial también relaciona con el ensayo y las biografías.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Indestructibles (Viajes) con 224 páginas en libro de bolsillo de Booket se guarda fácil y se lee en tramos. Es el formato que figura, en castellano.",
+      "texto": "Indestructibles (Viajes) se presenta como libro de bolsillo de Booket, con 224 páginas en tapa blanda. Esta edición en castellano de Xavier Aldekoa se publicó en febrero de 2022. El volumen conserva la identificación de la colección Viajes.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "edicion",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "autores",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hijos del Nilo (Viajes) comparte autor, Xavier Aldekoa, y sello viajero con Indestructibles (Viajes). Quijote en el Congo (Viajes) también es de Xavier Aldekoa, en la misma línea de viajes, con otro destino.",
+      "texto": "Hijos del Nilo (Viajes) comparte con Indestructibles (Viajes) la autoría de Xavier Aldekoa y su pertenencia a la literatura de viajes. Hijos del Nilo (Viajes) delimita su referencia geográfica mediante el Nilo, mientras que Indestructibles (Viajes) utiliza la resistencia como motivo y está vinculado también a cuestiones políticas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788411002998",
         "isbn-9788499428512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae0c69e496e6178e",
-  "origen": "meta-web"
+  "fuente_hash": "eccf482bf71d4e38",
+  "origen": "copilot-web"
 }

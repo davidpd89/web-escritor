@@ -1,45 +1,45 @@
 {
   "id": "isbn-9783741940552",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arquitectura e interiores, como indica Exclusive interiors (ARQUITECTURA), de Varios autores. No encaja con quien busque una historia seguida: son 492 páginas de arte y diseño para mirar y consultar.",
+      "texto": "Exclusive interiors (ARQUITECTURA) pone los interiores en primer plano dentro de la serie ARQUITECTURA de Konemann. Varios autores firman un volumen de 492 páginas vinculado a arte y diseño, pensado para mirar espacios interiores antes que lofts o madera.",
       "evidencias": [
         "titulo",
+        "editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Exclusive interiors (ARQUITECTURA), de Varios autores, se ofrece en tapa dura en la edición en castellano de Konemann. Son 492 páginas, así que su uso natural es tenerlo en casa, abrirlo por partes y comparar interiores sin cargar con él cada día. Quien lo quiera para una mesilla, un estudio o un regalo de arquitectura lo aprovechará más que quien busque lectura de trayecto.",
+      "texto": "492 páginas en tapa dura definen Exclusive interiors (ARQUITECTURA) en Konemann, en castellano. Fechado en 2026-03-17, carece de tapa blanda y de Kindle entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a AV casas 2026, de Varios autores, por el interés por las casas y los espacios. Frente a Banksy: I want to be what you saw in me (MISCELANEAS), de Varios autores, Exclusive interiors (ARQUITECTURA) pone el foco en interiores y no en un nombre propio.",
+      "texto": "Small lofts (ARQUITECTURA) comparte la marca ARQUITECTURA, pero se centra en lofts pequeños frente a los interiores de Exclusive interiors (ARQUITECTURA). Wood architecture today (ARQUITECTURA) desplaza el foco hacia la arquitectura en madera.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399265019",
-        "isbn-9789509509504"
+        "isbn-9783741940576",
+        "isbn-9783741940675"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3f5731c3f551852",
+  "fuente_hash": "b18a9873dade5d6f",
   "origen": "meta-web"
 }

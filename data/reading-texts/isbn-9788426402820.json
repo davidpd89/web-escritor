@@ -1,39 +1,43 @@
 {
   "id": "isbn-9788426402820",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y humor de Covadonga D'Lom y Flavita Banana. No encaja con quien busca una novela solo en texto, porque se clasifica como cómic y novela gráfica y tiene 128 páginas.",
+      "texto": "Covadonga D'Lom y Flavita Banana firman Curvy entre desarrollo personal, humor y arte y diseño. Sus 128 páginas lo sitúan en una lectura breve con componente visual sugerido por arte y diseño.",
       "evidencias": [
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, manejable para leer las 128 páginas en papel. No consta edición digital entre los formatos disponibles.",
+      "texto": "Lumen edita Curvy, de Covadonga D'Lom y Flavita Banana, solo en tapa blanda, con 128 páginas en la edición impresa. No figuran Kindle ni audiolibro entre los formatos disponibles para este título.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con COLS - La cara B, de Clara Cábez y Olivia Cábez, por situarse también entre títulos gráficos del catálogo. Frente a Esa canción de mierda que crees que habla de ti, de JUARMA, cambia la autoría, que aquí es de Covadonga D'Lom y Flavita Banana.",
+      "texto": "Hasta el toto: 30 cosas por las que ya no paso enumera 30 cosas en clave de hartazgo. Curvy condensa su propuesta en una sola palabra y suma a Flavita Banana junto a Covadonga D'Lom.",
       "evidencias": [
+        "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399121605",
-        "isbn-9791399121674"
+        "isbn-9791387809102"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c015a0b562b269c1",
+  "fuente_hash": "cdf06dc6847369ff",
   "origen": "meta-web"
 }

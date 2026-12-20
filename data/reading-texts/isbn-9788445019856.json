@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que ya conocen a H. P. Lovecraft o quieren probar su terror en relatos cortos. Sus 64 páginas permiten una lectura breve y concentrada, no una novela larga ni una introducción extensa al autor.",
+      "texto": "Dagón y otros relatos se orienta a lectores adultos interesados en el terror y la ciencia ficción. La obra de Tomás Hijo y Lovecraft reúne relatos en 64 páginas, por lo que encaja con quienes prefieren lecturas breves. Su género y extensión la alejan de las novelas largas y de las historias sin elementos de terror.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 64 páginas forman un volumen ilustrado de Minotauro fácil de conservar y de regalar. En Kindle se lleva entero en el móvil y sirve para leer los relatos en sesiones cortas.",
+      "texto": "Con 64 páginas, Dagón y otros relatos tiene una extensión manejable tanto en tapa dura como en Kindle. La edición física de Minotauro permite conservar los relatos en un volumen encuadernado y utilizarlo como regalo. Kindle evita transportar el ejemplar y permite leerlo desde un dispositivo compatible, manteniendo el acceso digital a la obra.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dagón y otros relatos comparte autoría y temática de terror con Cuentos de H. P. Lovecraft y Cuentos de Terror / Horror Stories. Los tres títulos están vinculados a Lovecraft, pero Dagón y otros relatos incorpora también a Tomás Hijo y tiene 64 páginas. Frente a las recopilaciones de cuentos anunciadas por los otros títulos, este volumen identifica expresamente a Dagón como parte de su contenido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445020616",
+        "isbn-9786073878524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d2f16eb0cd2cb20",
-  "origen": "meta-web"
+  "fuente_hash": "c5e9514a88b29cd9",
+  "origen": "copilot-web"
 }

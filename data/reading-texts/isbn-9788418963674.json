@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paradise Kiss, Glamour Edition 01, de Ai Yazawa, encaja con quien disfruta del manga romántico y de las historias centradas en la moda y las relaciones en 300 páginas. Quien busca un tomo autoconclusivo o una historia sin continuidad puede preferir empezar por otro título.",
+      "texto": "Paradise Kiss, Glamour Edition 01 lleva la numeración inicial de la colección Glamour Edition de Ai Yazawa. Se trata de un cómic vinculado al romance, publicado en castellano por Editorial Ivrea. Su identificación como 01 permite distinguirlo de los demás volúmenes de la misma colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "idioma",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es Tapa blanda, de Editorial Ivrea, cómoda para leer y coleccionar. Sus 300 páginas se manejan bien en papel y permiten apreciar el dibujo sin un tomo pesado.",
+      "texto": "Paradise Kiss, Glamour Edition 01 tiene 300 páginas y se publica en tapa blanda bajo el sello Editorial Ivrea. La edición está en castellano, lleva el ISBN 9788418963674 y corresponde a la publicación fechada en 2022-02-01. Glamour Edition 01 identifica la presentación concreta de este volumen de Ai Yazawa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nana nº 01/07: 1 (Manga Shojo), también de Ai Yazawa, comparte autora y sensibilidad romántica con Paradise Kiss, Glamour Edition 01. La diferencia está en el reparto y en el mundo que rodea a cada historia, por lo que conviene elegir por los personajes que más atraigan.",
+      "texto": "Paradise Kiss, Glamour Edition 02 comparte con Paradise Kiss, Glamour Edition 01 la colección Glamour Edition y la autoría de Ai Yazawa. La diferencia entre ambos títulos es su numeración, 02 y 01 respectivamente. Nana nº 01/21: 1 (Manga Shojo) también pertenece a la narrativa gráfica vinculada al romance de Ai Yazawa, pero corresponde a otra serie.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788411618250"
+        "isbn-9788419096722",
+        "isbn-9788491460084"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "74a9cca3238a2a98",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

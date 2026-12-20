@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos de terror y ciencia ficción reunidos en un volumen de Alejandro Cerrudo Concepción. No encaja con quien quiere una novela larga con un solo arco o evita el terror.",
+      "texto": "Encaja con lectores adultos de relatos que buscan terror y ciencia ficción en piezas breves, en 254 páginas de Alejandro Cerrudo Concepción. No encaja con quien prefiera una sola novela larga o evite el terror.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura y Kindle, con 254 páginas que se prestan a lectura fragmentada por relatos. La tapa dura protege la relectura y el regalo; en Kindle permite llevar todos los cuentos en el móvil.",
+      "texto": "La tapa dura de Retales de pandora encaja si el volumen de 254 páginas de Alejandro Cerrudo Concepción se va a conservar, releer por relatos o regalar a un lector de terror y ciencia ficción. Resiste mejor el abrir y cerrar repetido que una edición flexible cuando se entra y se sale de piezas breves. El Kindle conviene para leer un relato suelto en el móvil, en esperas o de noche, sin llevar encima todo el libro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Canciones que cantan los muertos: 32, de George R. R. Martin, por el terreno oscuro que sugiere el título y el formato breve. Frente a Rojo cochinilla, de Alberte Momán Noval, Retales de pandora firma Alejandro Cerrudo Concepción y se anuncia entre terror y ciencia ficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418701177",
+        "isbn-9781326921422"
       ]
     }
   ],

@@ -1,32 +1,38 @@
 {
   "id": "isbn-9781300834984",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Juan Bautista Pérez que buscan El Libro de los Salmos y las Profecias de los Tiempos del Fin, obra de 387 páginas en religión y espiritualidad. No es para quien busque ficción breve.",
+      "texto": "Los Salmos y las profecías de los tiempos del fin articulan el título de Juan Bautista Pérez. Son 387 páginas de religión y espiritualidad publicadas por Lulu.com en 2013. La edición en castellano lleva el isbn 9781300834984.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda en los formatos disponibles. La edición en castellano en tapa blanda permite consulta de salmos y profecías con marca y subrayado.",
+      "texto": "Lulu.com lo edita en tapa blanda con 387 páginas y fecha 2013-03-14. No consta otra encuadernación ni versión en Kindle o audiolibro para El Libro de los Salmos y las Profecias de los Tiempos del Fin. El isbn registrado es 9781300834984.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion",
-        "idioma"
+        "numero_paginas",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mismo autor que Teologia predictiva. El Libro de los Salmos y las Profecias de los Tiempos del Fin se centra en salmos y profecías, mientras Teologia predictiva desarrolla la perspectiva teológica predictiva.",
+      "texto": "Teologia predictiva también es de Juan Bautista Pérez y comparte el interés por lo profético. El Libro de los Salmos y las Profecias de los Tiempos del Fin añade los Salmos ya desde el título.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "titulo",
         "autores"
       ],
       "enlaces": [
@@ -36,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad9fd4ff9f4ddb5d",
+  "fuente_hash": "d466623bf749bae4",
   "origen": "meta-web"
 }

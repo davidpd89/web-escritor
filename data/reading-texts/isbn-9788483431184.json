@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Un día de trigo (Exit), de Anna Cabeza, una edición en tapa dura de 160 páginas incluida en narrativa contemporánea y novela juvenil. Quien no quiera ese marco juvenil o evite Editorial Bambú encajará peor.",
+      "texto": "Anna Cabeza sitúa Un día de trigo (Exit) en Narrativa juvenil, con Exit entre paréntesis en el propio título. Editorial Bambú lo publicó el 29 de diciembre de 2010 en castellano. La referencia al trigo y a un solo día marca el marco temporal y temático que anuncia el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
         "categorias",
-        "sinopsis_editorial",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa dura entre los formatos disponibles, con 160 páginas en castellano de Editorial Bambú. El cartoné protege el tomo para uso escolar y para regalo sin necesidad de otro soporte.",
+      "texto": "Editorial Bambú ofrece Un día de trigo (Exit) en tapa dura, con 160 páginas. Es el único formato registrado, sin Kindle ni audiolibro. Quien lo busque en digital tendrá que contar con esa limitación de esta edición de 2010.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Hermanas Coscorrón. Agencia de investigación. El misterio de la biblioteca secreta, también de Anna Cabeza. Ambos comparten autora y sello, pero Un día de trigo (Exit) figura como novela juvenil de 160 páginas en tapa dura, mientras el otro se inscribe en la serie de misterio infantil.",
+      "texto": "El misterio de las lubinas. Hermanas Coscorrón, agencia de investigación: 41, de Anna Cabeza, se ordena como caso de agencia, mientras Un día de trigo (Exit) se presenta con Exit. Hermanas Coscorrón. Agencia de investigación. El misterio de la casa del terror: Hermanas Coscorrón Volume 69 mantiene ese marco de investigación en el título.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410860117"
+        "isbn-9788483435120",
+        "isbn-9788483439753"
       ]
     }
   ],

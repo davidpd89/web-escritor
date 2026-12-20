@@ -4,34 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de religión y espiritualidad interesados en las catequesis del papa León XIV y del papa Francisco que anuncia el título. No encaja con quien busca narrativa, porque el propio título lo presenta como catequesis.",
+      "texto": "Las catequesis reunidas bajo la firma de Papa León XIV convienen a lectores habituados a la predicación y la formación católica. Quienes busquen novela, ensayo histórico amplio o comentario exegético extenso no hallarán ese formato.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jesucristo, nuestra esperanza: Catequesis del papa León XIV y del papa Francisco: 41 (LIBROS VARIOS), de Papa León XIV, se ofrece en tapa blanda en la edición en castellano de Centre de Pastoral Litúrgica. Sus 136 páginas forman un volumen breve y flexible para llevar a una reunión, abrirlo por una catequesis concreta, subrayar pasajes y volver a consultarlo sin cargar un tomo grueso. Esa extensión lo hace manejable como regalo para un lector de religión y espiritualidad que sigue al papa León XIV y al papa Francisco, siempre que no busque una obra extensa de consulta.",
+      "texto": "En Tapa blanda y con 136 páginas, la edición de Centre de Pastoral Litúrgica ofrece un tamaño manejable para parroquias o lectura diaria. No contempla tapa dura, e-book ni audiolibro en los datos del catálogo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Es tiempo de esperanza: Catequesis para el Jubileo 2025 (Raíces de la fe), de Papa Francisco y Papa León XIV, porque ambos títulos anuncian catequesis. Difiere de Soy un hijo de San Agustín: El papa León XIV sobre su santo favorito: 28 (Testimonios), centrado según su título en San Agustín.",
+      "texto": "Frente a Es tiempo de esperanza: Catequesis para el Jubileo 2025 (Raíces de la fe), de Papa Francisco, Papa León XIV, este título reúne catequesis vinculadas a ambos pontífices en torno a Jesucristo. Comparte autoría principal con Soy un hijo de San Agustín: El papa León XIV sobre su santo favorito: 28 (Testimonios), aunque prescinde del monográfico agustiniano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788497157087",
@@ -42,5 +37,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "f3767f38ba04fa37",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

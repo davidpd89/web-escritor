@@ -4,50 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee romance, incluido sports romance, y sigue la serie Dioses del juego de Ana Huang. No encaja con quien evita el romance como eje o busca otro tipo de trama.",
+      "texto": "Quien busque una novela romántica extensa encontrará 656 páginas en The Striker (Dioses del juego, 1): Edición limitada a precio especial (Colección Especial), de Ana Huang. El título lo identifica como el n.º 1 de Dioses del juego. Su extensión y su pertenencia al romance lo alejan de las lecturas breves y de quienes prefieren historias sin una trama sentimental central.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Libro de bolsillo · Booket, en castellano, con 656 páginas y formato tapa blanda. El título lo identifica como el n.º 1 de Dioses del juego y añade Edición limitada a precio especial (Colección Especial), con fecha 2026-05-06.",
+      "texto": "Booket publica The Striker (Dioses del juego, 1): Edición limitada a precio especial (Colección Especial) en formato de bolsillo y en castellano. Esta versión de Ana Huang tiene 656 páginas y está prevista para mayo de 2026. La denominación de edición limitada a precio especial forma parte del título, mientras que su presentación física corresponde a una encuadernación de tapa blanda.",
       "evidencias": [
-        "edicion",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion",
         "titulo",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 656 páginas se sostienen bien para lecturas largas y para llevar en bolsa grande. Es el único formato listado para este volumen.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
         "formato_edicion"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Dioses del juego 3. The Keeper comparte autora, Ana Huang, y el universo de Dioses del juego, aunque cambia de protagonistas y de número dentro de la serie. Rey de la codicia (Serie Pecados, 3): Edición limitada a precio especial (Colección Especial) también es romance de Ana Huang, pero pertenece a la serie Pecados y no al ámbito deportivo.",
+      "modulo": "que_formato_elegir",
+      "texto": "El libro de bolsillo de Booket reúne las 656 páginas de The Striker (Dioses del juego, 1): Edición limitada a precio especial (Colección Especial) en tapa blanda. Es una presentación flexible para transportar una novela extensa sin la rigidez de una cubierta dura. La elección depende, por tanto, de si se prioriza esa flexibilidad frente a una encuadernación rígida.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
-      ],
-      "enlaces": [
-        "isbn-9788408330783",
-        "isbn-9788408328599"
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "079d590aed26df63",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

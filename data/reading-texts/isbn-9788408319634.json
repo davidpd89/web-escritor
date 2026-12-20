@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores juveniles que buscan combinar aventuras fantásticas y relaciones románticas en una misma novela. Sus 752 páginas encajan menos con quienes prefieren historias breves o romances ambientados exclusivamente en escenarios realistas.",
+      "texto": "Encaja con lectores juveniles que buscan historias donde conviven la fantasía, las aventuras y el romance. Sus 752 páginas requieren cierta disponibilidad de tiempo, por lo que se aleja de quienes prefieren novelas breves o historias románticas sin elementos fantásticos.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda permite disponer de las 752 páginas en un formato compacto. Aunque su extensión implica un volumen considerable, el tamaño de bolsillo facilita llevarlo fuera de casa.",
+      "texto": "La edición en tapa blanda de bolsillo permite transportar una novela de 752 páginas en un formato compacto. Resulta práctica para repartir la lectura entre varias sesiones fuera de casa, aunque su extensión supone un volumen considerable.",
       "evidencias": [
-        "edicion",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La tierra de los Dorados (Literatura fantástica) comparte autoría con El mar de los Ocultos: Edición limitada a precio especial (Colección Especial), de Hermanas Greemwood. La diferencia editorial entre ambas propuestas es que la primera se presenta en formato de bolsillo, mientras que la segunda se identifica como una edición limitada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408319641"
       ]
     }
   ],

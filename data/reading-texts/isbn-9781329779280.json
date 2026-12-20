@@ -1,43 +1,35 @@
 {
   "id": "isbn-9781329779280",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien necesita Manual de Prácticas Logística y Cadena de Suministro, de Dr.Ing.José Antonio Valles Romero, manual breve de 56 páginas. No es para quien quiere novela o poesía, porque la editorial lo incluye en ciencia y ensayo técnico.",
+      "texto": "Logística y cadena de suministro son la materia de Manual de Prácticas Logística y Cadena de Suministro, de Dr.Ing.José Antonio Valles Romero. Son 56 páginas de manuales y formación.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 56 páginas, se consulta rápido en clase o en taller. El formato ligero permite llevarlo junto a apuntes de prácticas.",
+      "texto": "56 páginas en tapa blanda forman la edición de Lulu Press, fechada en 2015-12-21. Manual de Prácticas Logística y Cadena de Suministro no consta en Kindle ni audiolibro. Tampoco figura tapa dura para el isbn 9781329779280.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Cuantificación y Determinación del Impacto Económico en los Negocios, Originado por el Sistema de Transporte Publico, del mismo Dr.Ing.José Antonio Valles Romero, Manual de Prácticas Logística y Cadena de Suministro es manual práctico de 56 páginas. El otro analiza impacto económico del transporte; este se centra en prácticas de logística y cadena de suministro.",
-      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "numero_paginas"
-      ],
-      "enlaces": [
-        "isbn-9781304009401"
+        "isbn13"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "lecturas_afines: «Transporte» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
+    "faltan módulos: lecturas_afines"
+  ],
   "version": 3,
-  "fuente_hash": "2dcd7fd80f58c45e",
+  "fuente_hash": "12db2d4916240cc3",
   "origen": "meta-web"
 }

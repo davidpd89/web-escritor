@@ -1,33 +1,28 @@
 {
   "id": "isbn-9788412975468",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan una historia en castellano de 112 páginas, publicada por Lóguez Ediciones. No encaja con quien busque una novela larga para lectores mayores, porque su extensión y su público son los de un libro infantil.",
+      "texto": "Katja Gehrmann sitúa a un oso de ciudad en el bosque en un libro infantil de 112 páginas. Quien busque una novela para adultos o un texto sin ese protagonista animal no encaja con la propuesta.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, el formato de su edición de Lóguez Ediciones en castellano. Sus 112 páginas forman un volumen corto y resistente, pensado para lectores infantiles que lo abren muchas veces y lo guardan en la estantería. Al no haber tapa blanda, Kindle ni audiolibro, la decisión no es entre formatos, sino si conviene ese volumen físico para la lectura en casa.",
+      "texto": "112 páginas en tapa dura aguantan mejor el manejo repetido en casa o en el aula. Ese formato también facilita regalarlo y conservarlo en la estantería infantil.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "fecha_publicacion"
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1dee64a33e13a2cc",
+  "fuente_hash": "2e5c8172e1af5d83",
   "origen": "meta-web"
 }

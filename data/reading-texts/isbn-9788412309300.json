@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788412309300",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para estudiantes de industrias alimentarias que necesitan base de bromatología con enfoque técnico. No es divulgación ligera, sino Bromatología (GENERAL), de Antonio Madrid Vicente, con 304 páginas, incluida en manuales y formación.",
+      "texto": "Bromatología (GENERAL) nombra directamente la disciplina que estudia Antonio Madrid Vicente en 304 páginas. Quien busque un manual general de bromatología, y no de un solo producto, tiene ahí su alcance.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,32 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bromatología (GENERAL), de Antonio Madrid Vicente, solo está en Tapa blanda, con 304 páginas, edición de Antonio Madrid Vicente, Editor del 11 de enero de 2021. El papel en castellano ayuda a consultar composición de alimentos, tablas y clasificaciones durante el estudio.",
+      "texto": "Enero de 2021 fecha Bromatología (GENERAL) en Antonio Madrid Vicente, Editor, en castellano. El libro ocupa 304 páginas en tapa blanda y su ISBN es 9788412309300. Esa referencia es la única presentación recogida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
         "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se complementa con Bioquímica de los alimentos (ALIMENTACION), de Antonio Madrid Vicente, más centrado en procesos bioquímicos. Bromatología aporta visión general de alimentos. Con Carnes, embutidos y jamones de España (ANTONIO MADRID VICENTE) comparte autor y sector, pero aquel es monográfico cárnico.",
+      "texto": "Curso de formación profesional de nutrición y dietética comparte autor y cercanía alimentaria, pero se presenta como curso profesional de nutrición. Manual técnico de industrias alimentarias (GENERAL) comparte la marca (GENERAL) y desplaza el foco a las industrias alimentarias.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412374889",
-        "isbn-9788494285035"
+        "isbn-9788494516696",
+        "isbn-9788412309362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4b6d95fdb1be990",
+  "fuente_hash": "249545e32e4767e9",
   "origen": "meta-web"
 }

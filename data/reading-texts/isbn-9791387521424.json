@@ -1,41 +1,30 @@
 {
   "id": "isbn-9791387521424",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la representación del rostro en la pintura. Charo Crego lo aborda en 176 páginas, así que no encaja con quien espera una historia general del arte o una novela.",
+      "texto": "Quien busca un acercamiento visual al retrato en la pintura de Charo Crego encuentra aquí un punto de partida breve; no encaja con lectores que pidan narrativa de ficción ni tratados técnicos exhaustivos. Sus 176 páginas editadas por Abada Editores se leen en pocas sesiones.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Abada Editores, en castellano y dentro de Historia del arte. Sus 176 páginas hacen que El rostro: Una geografía pictórica se pueda llevar en un bolso, abrir por una parte concreta y consultar sin cargar un tomo grueso. No hay Kindle entre los formatos disponibles, así que quien lea sobre todo en pantalla tendrá que pasar al papel.",
+      "texto": "El rostro: Una geografía pictórica (Historia del arte) figura en el catálogo únicamente en tapa blanda, con 176 páginas de Abada Editores. Es un formato ligero para consulta y transporte diario, aunque quien busque edición en tapa dura, Kindle o audiolibro no dispone de esas opciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Guarda relación con 100 fotografías que remueven la conciencia, de Varios autores, porque ambos trabajan con imágenes y su efecto en quien mira. Se diferencia en el foco: aquí el centro es el rostro pictórico, mientras que aquel título reúne fotografías.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo"
-      ],
-      "enlaces": [
-        "isbn-9791388023989"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7209202171b1b0d5",
-  "origen": "meta-web"
+  "fuente_hash": "e3cc0f72a570f57e",
+  "origen": "gemini-web"
 }

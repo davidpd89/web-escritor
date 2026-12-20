@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cuentos de ficción en formato breve, como anuncia Tetralogia de cuentos de ficción. No encaja con quien busca una novela larga, porque son 98 páginas de relatos.",
+      "texto": "Tetralogia de cuentos de ficción reúne narrativa breve de Servando Santos en un volumen de 98 páginas. Su planteamiento como conjunto de cuentos permite distinguirlo de una novela construida alrededor de una única trama extensa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 98 páginas de cuentos de ficción para leer uno cada vez y detenerse entre textos. En papel se marca el cuento terminado y se vuelve a Tetralogia de cuentos de ficción sin depender de una pantalla. Quien busque Kindle o audiolibro no los tiene entre los formatos disponibles.",
+      "texto": "Lulu.com publica Tetralogia de cuentos de ficción en tapa blanda, con 98 páginas en castellano. El volumen de Servando Santos reúne los cuentos en una edición impresa publicada en 2014.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, por reunir historias breves. Tetralogia de cuentos de ficción, de Servando Santos, se diferencia porque su título anuncia cuentos de ficción sin tema navideño.",
+      "texto": "Señor Kafka: y otros cuentos (Otras Latitudes) y Tetralogia de cuentos de ficción comparten la estructura de colección de cuentos. La diferencia identificable está en la autoría: Bohumil Hrabal firma el primero y Servando Santos el segundo, cuyo título anuncia una tetralogía de ficción.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409929177"
+        "isbn-9788419320797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "81274f0aff684d50",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

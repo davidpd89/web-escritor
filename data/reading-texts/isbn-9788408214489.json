@@ -1,34 +1,37 @@
 {
   "id": "isbn-9788408214489",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien viaja pocos días a Cancún y la Riviera Maya y quiere una guía De cerca con lo esencial. No encaja con quien busca una guía de país completa, porque son 160 páginas centradas en esa zona.",
+      "texto": "Cancún y la Riviera Maya De cerca 2 (Guías De cerca Lonely Planet) está dedicada a Cancún y la Riviera Maya dentro de una colección de guías de viaje centradas en destinos concretos. Ray Bartlett, Ashley Harrell y John Hecht firman esta obra, cuyo título la identifica como la edición 2.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 160 páginas, ligero para llevar en bolso y consultar sobre la marcha. Su condición de guía De cerca lo hace manejable para trayectos cortos y visitas, frente a tomos más extensos.",
+      "texto": "Cancún y la Riviera Maya De cerca 2 (Guías De cerca Lonely Planet) tiene 160 páginas en tapa blanda. Editorial Planeta publicó esta edición en castellano en enero de 2020. El volumen pertenece a Guías De cerca Lonely Planet y está dedicado a Cancún y la Riviera Maya.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "edicion",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cancún, Cozumel y Yucatán 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet), ambos cubren la misma zona con autores como Ray Bartlett y Ashley Harrell. Este De cerca 2 es más sintético con 160 páginas, mientras el de Región es extenso y detallado.",
+      "texto": "Cancún, Cozumel y Yucatán 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet) comparte con Cancún y la Riviera Maya De cerca 2 (Guías De cerca Lonely Planet) el interés por destinos mexicanos y la participación de Ray Bartlett y Ashley Harrell. La primera amplía el ámbito a Cozumel y Yucatán, con rutas y mapas, mientras que la segunda concentra su enfoque en Cancún y la Riviera Maya.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788408280163"
@@ -37,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e37e4ff38acf0b9f",
-  "origen": "meta-web"
+  "fuente_hash": "9dbf8c76e3bf4402",
+  "origen": "copilot-web"
 }

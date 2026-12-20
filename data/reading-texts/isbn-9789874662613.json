@@ -1,46 +1,47 @@
 {
   "id": "isbn-9789874662613",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la obra de Abu Hamid Muhammad Al-Gazzali dentro de religión y espiritualidad. No encaja con quien busca un libro autoconclusivo, porque el título lo identifica como tomo 2 y consta de 372 páginas.",
+      "texto": "La alquimia de la felicidad - tomo 2 se dirige a lectores interesados en la religión y la espiritualidad desde la obra de Abu Hamid Muhammad Al-Gazzali. El título lo identifica como el segundo tomo, por lo que conviene tener en cuenta su relación con los demás volúmenes de La alquimia de la felicidad.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda en Editorial Yerrahi, con 372 páginas en castellano. Como tomo 2 de La alquimia de la felicidad, mantiene el mismo formato que los demás de Abu Hamid Muhammad Al-Gazzali y permite estantería uniforme. En tapa blanda resulta manejable para lectura diaria y para subrayar sin miedo a estropear una edición de lujo.",
+      "texto": "Editorial Yerrahi publica La alquimia de la felicidad - tomo 2 en tapa blanda, con 372 páginas en castellano. Es la presentación recogida para este volumen de Abu Hamid Muhammad Al-Gazzali, publicado el 13 de septiembre de 2017.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "titulo",
-        "autores"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La alquimia de la felicidad - tomo 3, del mismo Abu Hamid Muhammad Al-Gazzali, comparte colección y materia, cambiando el tomo. Comparado con El recuerdo de la muerte y lo que viene después de ella (traducción): Libro 40 del Ihya´ `ulum ad-din, mantiene autor y ámbito espiritual, pero procede del Ihya ulum ad-din y no de la serie Alquimia.",
+      "texto": "La alquimia de la felicidad - tomo 3 comparte autor y serie con La alquimia de la felicidad - tomo 2, pero el título identifica cada obra como un tomo diferente. El amor, el anhelo, la intimidad y la complacencia (traducción): Libro 36 del Ihya ulum ad-din también pertenece a la obra de Abu Hamid Muhammad Al-Gazzali, aunque se presenta como un libro dedicado a cuestiones concretas del Ihya ulum ad-din.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786319114539",
         "isbn-9789874662620",
-        "isbn-9789874662637"
+        "isbn-9789874662637",
+        "isbn-9786316772145"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ee20eb02f75b538",
-  "origen": "meta-web"
+  "fuente_hash": "fac494d7f88c48c5",
+  "origen": "copilot-web"
 }

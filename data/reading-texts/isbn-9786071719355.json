@@ -1,44 +1,43 @@
 {
   "id": "isbn-9786071719355",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien necesita Cómo usar la Estadística como manual de consulta práctica firmado por Steve Lakin. No encaja con quien busque una novela o una lectura de ocio sin objetivo formativo.",
+      "texto": "Steve Lakin firma Cómo usar la Estadística para quien necesita aplicar la estadística y no solo leer su nombre en un programa. Sus 298 páginas lo sitúan como manual de consulta extenso, publicado por Editorial Trillas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 298 páginas de Editorial Trillas. Cómo usar la Estadística, de Steve Lakin, es un manual en castellano pensado para mesa de estudio: deja subrayar, hacer esquemas y consultarlo junto a apuntes de ciencia.",
+      "texto": "298 páginas en tapa blanda forman la única opción de Cómo usar la Estadística. Esa es la edición de Editorial Trillas, sin alternativa en Kindle ni en audiolibro dentro de los formatos recogidos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "formatos_disponibles",
         "titulo",
-        "autores",
-        "idioma",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En afines figura (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, también orientado a formación. Cómo usar la Estadística se centra en estadística aplicada con 298 páginas, mientras Gestión del talento aborda habilidades organizativas, por lo que difieren en materia aunque compartan uso didáctico.",
+      "texto": "Inferencia estadística comparte el terreno estadístico, pero su título apunta a la inferencia frente al uso general que anuncia Cómo usar la Estadística. Estadística aplicada con jamovi se diferencia porque nombra jamovi, una herramienta concreta ausente del título de Steve Lakin.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388334726"
+        "isbn-9791387803117",
+        "isbn-9788412777253"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "592e4411a522ce0a",
+  "fuente_hash": "6f01124dc928e722",
   "origen": "meta-web"
 }

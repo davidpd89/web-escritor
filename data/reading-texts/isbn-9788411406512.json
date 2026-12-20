@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles y aficionados al terror gráfico que disfrutan de obras firmadas por diferentes autores. El título lo identifica como el n.º 20 de una colección, mientras que su temática de terror lo aleja de quienes buscan cómics de contenido ligero o humorístico.",
+      "texto": "Eerie nº 20/27 (Terror) reúne 280 páginas dentro del cómic de terror y figura firmado por Varios autores. Su público natural son lectores de narrativa gráfica interesados en esa temática, no quienes buscan historias alejadas del terror. El título lo identifica como el n.º 20 de 27, un dato relevante para quien organiza sus lecturas por volúmenes.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura resulta adecuada para conservar las 280 páginas del volumen y mantener una encuadernación uniforme dentro de la colección. En Kindle, la lectura desde una tableta evita transportar el ejemplar físico y permite consultar las viñetas en una pantalla de mayor tamaño que la de un móvil.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Creepy nº 23/29 (Terror) y Creepy nº 26/29 (Terror) comparten con este volumen la temática de terror y la participación de diferentes autores. La diferencia está en la colección a la que pertenece cada ejemplar, con numeraciones independientes que conviene distinguir al reunir los volúmenes.",
+      "modulo": "que_formato_elegir",
+      "texto": "Con 280 páginas, Eerie nº 20/27 (Terror) permite escoger entre tapa dura y Kindle. La tapa dura de Planeta Cómic responde a la lectura y conservación de un ejemplar físico, mientras que Kindle evita transportar el volumen impreso. La elección depende de si se prefiere mantener una colección material o leer en pantalla.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Creepy nº 23/29 (Terror) es una referencia cercana a Eerie nº 20/27 (Terror): ambos pertenecen al terror gráfico y están atribuidos a Varios autores. Sus títulos identifican colecciones distintas y posiciones diferentes dentro de ellas. La comparación interesa a quienes buscan publicaciones del mismo género sin confundir los volúmenes de cada serie.",
+      "evidencias": [
+        "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411406253",
-        "isbn-9788411406284"
+        "isbn-9788411406253"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6c60dd343f3f4c4a",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

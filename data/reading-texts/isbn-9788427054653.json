@@ -4,23 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras y lectores jóvenes que buscan una historia de amor en serie, ya que el título lo identifica como el n.º 2 de Matchstories. Quien no quiera depender de una entrega anterior o busque una novela adulta de otro tono lo notará menos ajustado a su búsqueda.",
+      "texto": "Y en mi caos, tú: 2 (Matchstories) encaja con lectores juveniles atraídos por el romance y las historias de corte juvenil. Con 328 páginas, resulta menos adecuada para quienes buscan ensayo, no ficción o tramas ajenas al romance.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 328 páginas en un tomo ligero para llevar en la mochila y prestar. Kindle sirve para leer en el móvil sin cargar el libro, y el audiolibro permite seguir la historia escuchando mientras se hace otra cosa.",
+      "texto": "Tapa blanda conviene para conservar en estantería los 328 páginas editados por Ediciones Martínez Roca. Kindle facilita llevar la lectura en el móvil o lector digital, y audiolibro permite seguir la historia de Eva López escuchando.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "autores"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "23910053bc1a4f80",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

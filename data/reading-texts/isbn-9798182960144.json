@@ -1,40 +1,47 @@
 {
   "id": "isbn-9798182960144",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños en edad escolar que disfrutan de cuentos sobre animales, metas personales y recompensas. También permite conversar en familia o en el aula sobre la perseverancia ante las dificultades escolares, aunque su planteamiento se aleja de las aventuras fantásticas y los conflictos propios de la adolescencia.",
+      "texto": "La sorpresa de Michael, de Brian Edlin, encaja con el público infantil que busca una lectura breve en castellano. Sus 32 páginas permiten abordar el libro en sesiones cortas; por su orientación infantil, no responde a quien busca una novela para adultos o una lectura extensa.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 32 páginas, una extensión que permite plantear la lectura en una sola sesión antes de dormir o durante una actividad escolar. Su cubierta flexible facilita llevar el cuento entre casa y el colegio para compartirlo o releerlo.",
+      "texto": "La sorpresa de Michael se presenta en tapa blanda, con 32 páginas en castellano. Es una edición física de Self Publisher que puede manejarse y transportarse sin cargar con un volumen extenso. Para quien busca regalar un libro impreso o compartir una lectura infantil breve, este formato permite utilizar el mismo ejemplar en distintas sesiones.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La sorpresa de Michael y La extraña aventura: Ser diferente te hace ser tú, ambas de Brian Edlin, abordan dificultades reconocibles para los lectores infantiles. La primera relaciona la constancia escolar con la consecución de una meta personal, mientras que la segunda trata el rechazo entre iguales a través de una ardilla excluida por su aspecto.",
+      "texto": "La imaginación de Michael comparte con La sorpresa de Michael la autoría de Brian Edlin, el personaje mencionado en el título y la orientación infantil. La diferencia comprobable está en la extensión: La sorpresa de Michael tiene 32 páginas y La imaginación de Michael permite identificar otra propuesta del mismo autor centrada, por su título, en la imaginación.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
+        "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798182959094"
+        "isbn-9798182960182"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68f29a612941a20d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "96d8a0f02c932dab",
+  "origen": "copilot-web"
 }

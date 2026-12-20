@@ -1,41 +1,42 @@
 {
   "id": "isbn-9781105021817",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Ceremonias y Caminos de Oduduwa. Tomo II de Ernesto Valdés Jane y sigue la serie de religión y espiritualidad. Con 92 páginas, encaja menos con quien empieza sin conocer la tradición.",
+      "texto": "Oduduwa y la indicación Tomo II definen Ceremonias y Caminos de Oduduwa. Tomo II, de Ernesto Valdés Jane. La búsqueda pertinente es la de ceremonias y caminos de Oduduwa en ese tomo concreto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, sus 92 páginas de Lulu.com permiten llevar el tomo junto al primero y anotar. Al figurar solo ese formato en formatos disponibles, no hay alternativa digital.",
+      "texto": "92 páginas suma el Tomo II de Oduduwa en tapa blanda. Lulu.com figura como editorial de la edición en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Caminos de Ifá. Eyiogbe y Omolúos de Ernesto Valdés Jane y coincide en religión y espiritualidad. Frente a ese, Ceremonias y Caminos de Oduduwa. Tomo II se centra en Oduduwa.",
+      "texto": "Tomo II y la expresión y Caminos separan este libro de Ceremonias de Oduduwa. Tomo I, de Ernesto Valdés Jane. Frente a Ceremonias y Caminos de Oddé, la coincidencia formal es mayor, pero el nombre central pasa de Oduduwa a Oddé y desaparece la indicación de tomo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781105074110"
+        "isbn-9781105021787",
+        "isbn-9781105021763"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb87ca7b392f3f2c",
+  "fuente_hash": "84c0db5230b550ec",
   "origen": "meta-web"
 }

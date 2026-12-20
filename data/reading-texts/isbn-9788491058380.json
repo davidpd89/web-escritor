@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuada para lectores infantiles y familiares que quieran acercarse a la obra de Antoine de Saint-Exupéry en un formato manejable. No encaja con quien busque una edición de colección con acabados ornamentados ni una lectura de largo aliento. Son 104 páginas en castellano.",
+      "texto": "El Principito: Ediciones icónicas pertenece a la fantasía infantil y juvenil, dentro de los clásicos de Antoine de Saint-Exupéry. Esta versión de Penguin Clásicos se presenta como libro de bolsillo, con una extensión de 104 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda como libro de bolsillo, pensada para llevar en mochila o viaje sin castigar el presupuesto. Sus 104 páginas se leen con comodidad en trayectos cortos, aunque no ofrece tapa dura ni Kindle en este catálogo.",
+      "texto": "Penguin Clásicos publica El Principito: Ediciones icónicas en tapa blanda, dentro de su presentación como libro de bolsillo. La edición tiene 104 páginas en castellano y fecha de publicación del 2026-06-04.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y base textual con El Principito (edición de lujo con cantos pintados): Con las acuarelas del autor (Biblioteca Saint-Exupéry) y con El Principito para los más pequeños (Castellano - A PARTIR DE 0 AÑOS - PERSONAJES - El Principito). Se distingue por su formato de bolsillo de 104 páginas frente a propuestas de lujo o de iniciación para bebés.",
+      "texto": "El Principito (Pop-up Edition) / The Little Prince: Con ilustraciones desplegables y el texto íntegro de la obra (Biblioteca Saint-Exupéry) comparte con El Principito: Ediciones icónicas la obra de Antoine de Saint-Exupéry. La versión Pop-up incorpora ilustraciones desplegables y anuncia el texto íntegro, mientras que la de Penguin Clásicos pertenece a Ediciones icónicas y se presenta como libro de bolsillo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
+        "edicion",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788418797453",
-        "isbn-9788469624722",
+        "isbn-9788498386707",
         "isbn-9788408317449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "766eb80f3c8fcbec",
-  "origen": "gemini-web"
+  "fuente_hash": "59e71d8c9f2a000c",
+  "origen": "copilot-web"
 }

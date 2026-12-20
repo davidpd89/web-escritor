@@ -1,37 +1,47 @@
 {
   "id": "isbn-9788484651857",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja con servicios de redes de área local y busca un manual de instalación y mantenimiento. Con 362 páginas, no encaja con quien busca una lectura narrativa o una introducción breve.",
+      "texto": "Instalación y mantenimiento de servicios de redes de área local nombra el trabajo técnico que trata Arturo MARTÍN ROMERO. Es un manual de 362 páginas clasificado en manuales y formación.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato manejable para consultar las 362 páginas sobre una mesa de trabajo. Sirve para subrayar y volver a apartados concretos sin depender de una pantalla.",
+      "texto": "Instalación y mantenimiento de servicios de redes de área local ocupa 362 páginas en tapa blanda. Mira Editores publicó en castellano el manual de Arturo MARTÍN ROMERO el 1 de diciembre de 2005. El ISBN 9788484651857 corresponde a esta edición clasificada en manuales y formación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con (ADGD352PO) Transformación digital de la empresa, también orientado a formación aplicada. La diferencia está en el objeto: aquí el centro son los servicios de redes de área local, mientras que el otro título apunta a la empresa en su conjunto.",
+      "texto": "Instalación y mantenimiento de redes 5G-ELES03, de Beatriz Coronado García, comparte instalación y mantenimiento, pero se centra en redes 5G-ELES03. Portales de Internet: aplicaciones web desplaza el tema hacia aplicaciones web.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388334429"
+        "isbn-9788411354813",
+        "isbn-9788484653141"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79abd54cf1157777",
+  "fuente_hash": "ccb37e08c5b91451",
   "origen": "meta-web"
 }

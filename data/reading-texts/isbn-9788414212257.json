@@ -1,42 +1,41 @@
 {
   "id": "isbn-9788414212257",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que preparan el temario de Lengua Castellana y Literatura para enseñanza secundaria. Quien busque divulgación general o ficción encontrará aquí un manual de 804 páginas.",
+      "texto": "El Volumen 3 del temario de Lengua Castellana y Literatura responde a quien prepara el Cuerpo de Profesores de Enseñanza Secundaria. Entre sus autores figuran Francisco Alejo Fernández, Alberto del Campo Tejedor y Josefina Prado Aragonés.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Editorial MAD del temario de Lengua Castellana y Literatura identificado en el título como Volumen 3. Con 804 páginas es un tomo para estudiar sobre la mesa, subrayar y consultar apartados concretos durante la preparación. Su grosor lo hace poco práctico para transportarlo a diario, y no consta opción en Kindle para buscar en el móvil.",
+      "texto": "Editorial MAD publica este Volumen 3 en tapa blanda, con 804 páginas. Es el único formato recogido para esta edición en castellano de 2018.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario Volumen 4 en compartir materia y parte de la autoría. Se diferencia porque el título lo identifica como Volumen 3 frente a Volumen 4.",
+      "texto": "Frente a Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario. Volumen 2. MASTER-D, este volumen cambia el número de temario que cubre. Ambos comparten los cinco autores y la misma materia, Lengua Castellana y Literatura.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788414212264"
+        "isbn-9788414224168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "279b214f5c232e23",
+  "fuente_hash": "2a77bbd4fdb9d54e",
   "origen": "meta-web"
 }

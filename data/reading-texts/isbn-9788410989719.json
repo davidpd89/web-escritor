@@ -1,33 +1,34 @@
 {
   "id": "isbn-9788410989719",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Louis Vuitton desde el arte y el diseño, con también un componente de economía según la clasificación editorial. No encaja con quien busca una novela ni con quien espera un relato personal firmado por un único autor, porque consta Varios autores.",
+      "texto": "Louis Vuitton da nombre a este volumen de RBA Libros incluido en arte y diseño, biografías y memorias y economía. Varios autores firman Louis Vuitton (Divulgación).",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de RBA Libros. Con 128 páginas, ese formato se presta a consultarlo en casa, conservarlo en la estantería o entregarlo como regalo sin depender de una pantalla.",
+      "texto": "128 páginas tiene Louis Vuitton (Divulgación) en Tapa dura de RBA Libros. Kindle aparece también entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Chanel (Divulgación) y con Dior (Divulgación), ambos también de Varios autores y centrados en una casa de moda nombrada en el título. La diferencia está en la firma protagonista: aquí es Louis Vuitton, mientras que los otros dos ponen el foco en Chanel y en Dior.",
+      "texto": "Chanel (Divulgación) y Dior (Divulgación) comparten el paréntesis Divulgación y la autoría de Varios autores. Louis Vuitton (Divulgación) se diferencia por la firma que nombra su título.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410989672",
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a8ca472664a274e",
+  "fuente_hash": "0500c910f45226e6",
   "origen": "meta-web"
 }

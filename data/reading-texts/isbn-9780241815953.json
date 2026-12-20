@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo funciona el arte se dirige a lectores interesados en comprender el arte y su dimensión histórica. Su enfoque temático responde a una curiosidad cultural distinta de la búsqueda de una novela o de un manual dedicado exclusivamente a una técnica artística concreta.",
+      "texto": "El funcionamiento del arte es el asunto central de Cómo funciona el arte, una obra de DK de 224 páginas. Su orientación temática encaja con lectores interesados en comprender el arte desde una perspectiva general. No responde al mismo propósito que una novela sobre artistas ni que un libro dedicado exclusivamente a practicar técnicas de dibujo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un volumen de 224 páginas con una cubierta rígida, apropiada para conservarlo como libro de consulta o regalarlo. Kindle permite acceder a la obra desde un dispositivo compatible sin transportar el ejemplar físico.",
+      "texto": "Sus 224 páginas pueden leerse en tapa dura o en Kindle. La edición física de DK ofrece una cubierta rígida para conservar y consultar el volumen, mientras que Kindle permite llevar el contenido en formato digital. Para quien prefiera disponer del libro en una estantería, la tapa dura responde a ese uso; Kindle evita transportar el ejemplar físico.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Dibujos adorables paso a paso (Dibujos adorables paso a paso): Más de 600 dibujitos súper monos y el interés general por la creación artística. La diferencia reside en el propósito de lectura: este último se centra en la práctica del dibujo, mientras Cómo funciona el arte aborda el arte desde una perspectiva más amplia.",
+      "texto": "Dibujos adorables paso a paso (Dibujos adorables paso a paso): Más de 600 dibujitos súper monos comparte con Cómo funciona el arte el interés por la creación artística y la autoría de DK. El primero anuncia una propuesta práctica de dibujo secuencial, mientras que el segundo se centra en explicar el funcionamiento del arte. Son enfoques distintos: practicar dibujos frente a comprender el tema.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9780241821305"
@@ -35,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b87a64235d251add",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2f73d4ae74b69c58",
+  "origen": "copilot-web"
 }

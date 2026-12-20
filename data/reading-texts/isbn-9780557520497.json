@@ -1,42 +1,44 @@
 {
   "id": "isbn-9780557520497",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Mejor Presidente, de Jose Felix Moreno Mesias, encaja con quien sigue política y actualidad e historia en formato breve de 190 páginas. No encaja con quien busque novela de aventuras o poesía, porque su encuadre editorial es historia y política.",
+      "texto": "El Mejor Presidente, de Jose Felix Moreno Mesias, se sitúa entre los libros de temática política e histórica. Su clasificación editorial corresponde a historia, mientras que su ubicación temática lo relaciona con política y actualidad. Esa doble referencia delimita su campo de lectura sin atribuirle una postura política concreta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle, con 190 páginas. La tapa blanda de 190 páginas sirve para lectura rápida y anotaciones; el Kindle permite llevar esas 190 páginas en el móvil y ajustar tamaño de letra.",
+      "texto": "El Mejor Presidente puede adquirirse en tapa blanda o en Kindle. La edición impresa de Lulu Press, Inc. tiene 190 páginas y está publicada en castellano desde el 28 de agosto de 2010. Kindle constituye la alternativa digital recogida para este mismo título.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección), de Manuel Bellido, El Mejor Presidente coincide en el interés por la actualidad y la política. El Mejor Presidente tiene 190 páginas centrado en la figura presidencial, mientras el otro reúne voces diversas sobre el siglo XXI.",
+      "texto": "El informe de Porfirio Díaz titulado Informe Que En El Ultimo Dia De Su Periodo Constitucional Da A Sus Compatriotas El Presidente De Los Estados-unidos Mexicanos Porfirio Diaz Acerca De Los Actos De Su Administracion... permite relacionar El Mejor Presidente con la figura presidencial. El informe identifica expresamente a Porfirio Díaz y su administración; El Mejor Presidente presenta una referencia presidencial más general, sin identificar a una persona en el título.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "numero_paginas",
-        "autores"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419132697"
+        "isbn-9781021244130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac111b0357ddc322",
-  "origen": "meta-web"
+  "fuente_hash": "ee5b349f0f551245",
+  "origen": "copilot-web"
 }

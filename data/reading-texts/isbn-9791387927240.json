@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic con humor y componente de biografías y memorias, firmado por David Ramirez. El título lo identifica como Tomo 1, así que sirve como inicio de esa serie concreta. Quien prefiera ficción de aventuras o ciencia ficción encontrará aquí otro tono y otro tipo de relato.",
+      "texto": "Conviene a quienes buscan viñetas de humor y biografías o memorias en castellano, sin que encaje con lectores que prefieran prosa extensa o un tratado académico. David Ramirez firma La razón de todo. Tomo 1 con 196 páginas publicadas por ¡caramba! el 19 de marzo de 2026. Quien rechace el cómic y la novela gráfica pasará de largo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura de ¡caramba!, con 196 páginas. Ese formato aguanta mejor la relectura y el préstamo que una cubierta flexible, y funciona bien como regalo. Para leer en el móvil no consta edición en Kindle entre los formatos citados.",
+      "texto": "Tapa dura es el único formato disponible para La razón de todo. Tomo 1, pensado para conservar en estantería una obra de 196 páginas. La encuadernación rígida de ¡caramba! soporta mejor el manejo repetido y la consulta en mesa que una edición de bolsillo. No contempla alternativa en tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte terreno de viñetas con Disfuncional (Random Cómics), de Galder Varas, y con Amores, del primero al penúltimo, de Eduardo Diaz Zalamea. Mientras La razón de todo. Tomo 1 lleva la firma de David Ramirez en 196 páginas, esos dos títulos cambian el enfoque autoral y el tono de sus respectivas propuestas. Quien busque una mirada centrada en la crianza cotidiana encontrará otra orientación en Mamá necesita un minuto (Crianza), de Mary Catherine Starr.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781291861334",
+        "isbn-9788418040924",
+        "isbn-9791387849078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ce9fc0008a859ce",
-  "origen": "meta-web"
+  "fuente_hash": "82e85394e70234ed",
+  "origen": "gemini-web"
 }

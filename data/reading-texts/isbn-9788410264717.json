@@ -4,26 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan del humor narrado mediante el lenguaje del cómic y buscan una lectura gráfica de cierta extensión. Sus 224 páginas ofrecen un volumen más amplio que una lectura breve de historietas y se alejan de las preferencias de quienes buscan narrativa exclusivamente en prosa.",
+      "texto": "Encaja con lectores adultos de cómic y humor que quieren empezar por el principio. El título lo identifica como Volumen 1, de Peter Bagge, así que sirve como inicio para quien no conoce la serie. No encaja con quien busque cómic infantil o una historia sin componente humorístico.",
       "evidencias": [
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 224 páginas de cómic en castellano. Su encuadernación flexible permite manejar el volumen durante sesiones de lectura prolongadas y facilita transportarlo frente a una encuadernación rígida de extensión equivalente.",
+      "texto": "Ediciones la Cúpula lo edita en tapa blanda, con 224 páginas en castellano. Ese formato permite leer el tomo en papel, hojearlo con comodidad y guardarlo con otros cómics. Su grosor da para varias sesiones sin llegar a un recopilatorio pesado.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "70e1a835d36a9638",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

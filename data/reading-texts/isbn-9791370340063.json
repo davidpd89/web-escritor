@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para público infantil interesado en unicornios, según el título Susaeta - Unicornios (Doodles de neón). Con 32 páginas, no encaja con quien busca un cuento extenso o una lectura para adultos.",
+      "texto": "Los unicornios y los doodles de neón definen la propuesta de Susaeta - Unicornios (Doodles de neón), de Susaeta Ediciones. Sus 32 páginas se sitúan en el ámbito infantil y del ocio creativo. Quien prefiera una historia de aventuras con argumento y personajes encontrará un enfoque diferente al de este título.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y en castellano, publicada por Susaeta Ediciones. Sus 32 páginas ocupan poco espacio, un dato práctico si se va a guardar junto a otros libros infantiles breves.",
+      "texto": "Susaeta - Unicornios (Doodles de neón) tiene 32 páginas y se comercializa en tapa blanda. El formato físico permite trabajar directamente con el libro y consultar sus páginas sin pantalla. La edición de Susaeta Ediciones está en castellano y mantiene una extensión reducida dentro de los libros infantiles de ocio.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "idioma",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brillo en el bosque (Color y brillo en la oscuridad), de Susaeta Ediciones, comparte con Susaeta - Unicornios (Doodles de neón) el enfoque creativo infantil. El primero propone colorear escenas relacionadas con la vida del bosque, mientras que el segundo se identifica por sus unicornios y doodles de neón. Ambos pertenecen al ámbito de las actividades visuales, pero cambian el tema y la propuesta anunciada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410843264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9be725de5a1ec36",
-  "origen": "meta-web"
+  "fuente_hash": "1db4185a2fd84869",
+  "origen": "copilot-web"
 }

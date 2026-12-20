@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en memoria, deseo e identidad a partir de un bibliotecario en crisis tras la muerte de su padre. Quien busque una trama de acción externa encontrará un conflicto más íntimo, ligado a escribir y a un amor de juventud no correspondido.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El libro lleno, de Alejandra Queizán, pone a ese bibliotecario a crear a Thomas Davies, escritor que vive en Suiza y actúa como su alter ego. La ficción empieza a transformar su vida y a mover decisiones que antes evitaba.",
+      "texto": "Un bibliotecario que empieza a escribir después de perder a su padre protagoniza El libro lleno, de Alejandra Queizán. La novela se dirige a lectores adultos interesados en historias donde la creación literaria altera la identidad del protagonista y reabre decisiones relacionadas con un amor de juventud no correspondido.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,28 +12,42 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas forman un tomo cómodo para subrayar y releer pasajes sobre escritura e identidad. En Kindle se transporta entero en el móvil, útil si se lee a ratos fuera de casa.",
+      "modulo": "encaje_documentado",
+      "texto": "Thomas Davies es el personaje que inventa un bibliotecario en crisis y cuya vida transcurre en Suiza. El libro lleno construye su conflicto alrededor de la influencia que ese personaje ejerce sobre quien lo escribe, hasta desdibujar los límites entre ficción y realidad. La memoria, la identidad y las oportunidades perdidas sostienen esa relación entre creador y creación.",
       "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Adn Editorial Grupo Anaya publica El libro lleno en tapa blanda, con 288 páginas en castellano. La novela de Alejandra Queizán también está disponible en Kindle, con la historia del bibliotecario y su personaje Thomas Davies como contenido narrativo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con 25 últimos veranos (Memorias), de Stephan Schäfer, por el peso de la memoria y el paso del tiempo que anuncia su título. La diferencia es que El libro lleno es una novela con un personaje inventado, Thomas Davies, que contagia a su creador.",
+      "texto": "Dolor de mercado (Hispánica), de Bob Pop, comparte con El libro lleno el interés por la relación entre la experiencia personal y su transformación en relato. Bob Pop plantea un juego de espejos sobre el amor, la amistad y la narración del dolor, mientras Alejandra Queizán utiliza a Thomas Davies, personaje creado por un bibliotecario, para explorar cómo la ficción modifica la identidad de quien escribe.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388136023"
+        "isbn-9791388473074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a39500a2aafa0dea",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

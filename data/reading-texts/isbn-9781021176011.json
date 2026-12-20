@@ -1,41 +1,44 @@
 {
   "id": "isbn-9781021176011",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la Biblia Vulgata Latina en traducción anotada. No encaja con quien busca una edición infantil, ilustrada o resumida para una primera lectura.",
+      "texto": "Traducción y notas vinculadas a P. Scio De San Miguel orientan La Biblia Vulgata Latina, Tr. Y Anotada Por P. Scio De San Miguel hacia lectores que consultan la tradición de la Vulgata en español. Sus 332 páginas la sitúan en un estudio textual concreto.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible solo en tapa blanda, en la edición de Legare Street Press de 332 páginas. Es un volumen de consulta manejable en casa para leer la Biblia Vulgata Latina traducida y anotada por partes, sin el peso de una edición mayor. Si se transporta a diario, la cubierta flexible exige llevarlo protegido para que las esquinas no se deterioren.",
+      "texto": "Tapa blanda de 332 páginas es la presentación registrada por Legare Street Press el 2023-07-18 para este ejemplar en castellano. Esta edición impresa en rústica corresponde a La Biblia Vulgata Latina, Tr. Y Anotada Por P. Scio De San Miguel.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El libro de Enoc porque ambos se relacionan con textos bíblicos y figuran con autoría anónima. Se diferencia de Epístolas Católicas De Santiago, San Pedro, San Juan Y De San Judas Tadeo porque aquí el título anuncia la Biblia Vulgata Latina traducida y anotada.",
+      "texto": "La Biblia Vulgata Latina Traducia En Espanõl: Y Anotada Conforme Al Sentido De Los Santos Padres, Y Expositores Cathòlicos; Volume 1 parte de la misma tradición de la Vulgata, pero incorpora anotaciones vinculadas a los Santos Padres y expositores católicos. Curso Superior De Religion, de Anónimo, se aleja del aparato bíblico para plantear un curso de mayor extensión.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786078688999",
-        "isbn-9781021293022"
+        "isbn-9781021174758",
+        "isbn-9781021250063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3dfca71599c2ce08",
-  "origen": "meta-web"
+  "fuente_hash": "7ed9340088eacb6f",
+  "origen": "gemini-web"
 }

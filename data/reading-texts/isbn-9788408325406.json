@@ -1,18 +1,10 @@
 {
   "id": "isbn-9788408325406",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a la pintura y visitantes de museos que desean interpretar las obras más allá de sus datos históricos. Se orienta hacia la comprensión artística y la observación reflexiva, antes que hacia el aprendizaje de técnicas para pintar.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone aprender a interpretar la pintura mediante el análisis de 18 obras. Alejandro Vergara aporta su experiencia como conservador y examina creaciones de artistas como Goya, Ribera, Rubens y Velázquez. El interés principal reside en comprender cómo una pintura suscita emociones y modifica la percepción del espectador.",
+      "texto": "Las 18 obras del Museo del Prado sirven a Alejandro Vergara para enseñar a observar y comprender la pintura. El libro se dirige a quienes quieren analizar cómo funciona una obra más allá de identificar su autor, su fecha o el episodio representado. La selección incluye pinturas de Van der Weyden, Ribera, Rubens, Velázquez y Goya.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,29 +12,42 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 232 páginas y permite alternar la lectura con la observación pausada de las obras estudiadas. Kindle ofrece una alternativa para consultar el análisis artístico desde un dispositivo móvil, incluso durante una visita al museo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Alejandro Vergara estudia la pintura como una forma de reflexión y conocimiento. Su análisis de obras del Museo del Prado examina cómo los elementos pictóricos producen significado y modifican la percepción del espectador. El enfoque procede de su experiencia de más de veinticinco años como conservador del museo.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Mirar el Prado: 18 obras para entender el arte (Varios) tiene una edición de 232 páginas en tapa blanda publicada por Geoplaneta. También figura en formato Kindle. Ambos formatos corresponden al estudio de Alejandro Vergara sobre una selección de pinturas del Museo del Prado.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 fotografías que remueven la conciencia comparte el interés por las imágenes como medio de conocimiento y reflexión. Mientras ese título reúne fotografías representativas de la historia contemporánea, Alejandro Vergara centra su análisis en la pintura y en la interpretación de las obras del Museo del Prado.",
+      "texto": "Éxodo y exilio del arte: La odisea del Museo del Prado durante la Guerra Civil comparte con Mirar el Prado: 18 obras para entender el arte (Varios) su vínculo con el Museo del Prado. Arturo Colorado se centra en el traslado de sus obras durante la Guerra Civil, mientras Alejandro Vergara analiza 18 pinturas para explicar cómo observarlas e interpretarlas. Uno aborda un episodio histórico del museo; el otro, la lectura de sus cuadros.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9788437650562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfe4beeba46b221d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f85bd37b7a960c4a",
+  "origen": "copilot-web"
 }

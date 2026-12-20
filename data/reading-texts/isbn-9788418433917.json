@@ -1,43 +1,45 @@
 {
   "id": "isbn-9788418433917",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara materias jurídicas en el ámbito de la auditoría y necesita un manual de 700 páginas en castellano. Lecciones de materias jurídicas en el ámbito de la auditoría no encaja con quien busca ficción o lectura breve de ocio.",
+      "texto": "Ediciones Cinca incluye Lecciones de materias jurídicas en el ámbito de la auditoría en derecho y economía. El título delimita el campo: materias jurídicas aplicadas al ámbito de la auditoría. Son 700 páginas, con fecha editorial 1 de marzo de 2024.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Ediciones Cinca, con 700 páginas en castellano, ofrece cuerpo para subrayado, marcas y estudio por bloques de materias jurídicas en el ámbito de la auditoría. El peso y la extensión de 700 páginas piden atril o mesa, y al constar solo ese formato, es la presentación prevista para trabajo académico continuado.",
+      "texto": "Una única opción consta para Lecciones de materias jurídicas en el ámbito de la auditoría: Tapa blanda de Ediciones Cinca en castellano. El impreso suma 700 páginas, una extensión que conviene tener presente frente a volúmenes más breves de derecho y economía. Se consigna como Tapa blanda · Ediciones Cinca, con ISBN 9788418433917. No figuran Kindle ni Tapa dura, y la fecha editorial es 1 de marzo de 2024.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
-        "idioma",
         "titulo",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edicion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Construyendo un Estado estratégico: Sinergias entre el Derecho público y el Derecho privado. Anuario de la Facultad de Derecho de la Universidad ... 2026: 30 (Anuarios (Facultad de Derecho UAM)) comparte enfoque jurídico y autoría coral de Varios autores, pero se centra en derecho público y privado, no en auditoría. Estela de la vocación jurídica del maestro Rafael Calvo Ortega también es de Varios autores y ámbito jurídico, con carácter homenaje, distinto del manual docente de auditoría.",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) comparte autoría de Varios autores y el terreno fiscal indicado en su título. Lecciones de materias jurídicas en el ámbito de la auditoría se centra, según su título, en materias jurídicas y auditoría.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788434031579",
-        "isbn-9791370476069"
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e26be315d5ceb4a",
+  "fuente_hash": "033d264db06cfbe8",
   "origen": "meta-web"
 }
