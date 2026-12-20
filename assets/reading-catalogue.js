@@ -1307,7 +1307,8 @@ const readingOffers = (() => {
     let renderedDay = today();
     const refreshDay = () => { const day = today(); if (day === renderedDay) return; renderedDay = day; apply(false); };
     setInterval(refreshDay, 30000); document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshDay(); }); window.addEventListener('focus', refreshDay);
-    if (touched && !location.hash.slice(1)) { currentPage = 1; apply(); } else restore();
+    // Lo marcado mientras cargaba el índice vale igual que tras cargar: una casilla de formato entra en su vista.
+    if (touched && !location.hash.slice(1)) { const before = lastPath; fitMode(); currentPage = 1; pushNext = Boolean(formatRoutes['']) && routeFor(formatMode(values())) !== before; apply(); pushNext = false; } else restore();
   }
   setupQuiz();
 
