@@ -39,10 +39,11 @@
       ruta: /^\/(index\.html)?$/,
       pasos: [
         ['nav.masthead-nav', 'Todo empieza aquí', 'Desde este menú llegas a cada parte de la web: obras, autor, libros recomendados, herramientas, prensa y lectores beta.'],
-        ['section.yale-home-issue', 'La obra actual', 'El libro más reciente: de qué va, dónde comprarlo y cómo leer el principio.'],
-        ['section.yale-home-section--tools', 'Herramientas gratuitas', 'Utilidades para escribir y revisar un manuscrito, sin registro.'],
-        ['section.home-events', 'Agenda', 'Presentaciones, firmas y encuentros, con fecha y lugar.'],
-        ['section.yale-signup', 'Novedades por email', 'Solo lo importante: publicaciones, fragmentos y fechas. Te das de baja con un clic.'],
+        // Portada por caminos (#2552): un paso por puerta y la ayuda de «Empieza aquí».
+        ['.portal-tile:has(a[href="/herramientas/"])', 'Si escribes', 'Herramientas gratuitas para revisar tu manuscrito, concursos abiertos y tus primeros lectores.'],
+        ['.portal-tile:has(a[href="/recomendaciones/"])', 'Si buscas qué leer', 'El catálogo de libros en español por género, autor y editorial, con las novedades.'],
+        ['.portal-tile:has(a[href="/david-porto-diaz/"])', 'Las novelas de David', 'Sus libros, dónde firma y lo que hay detrás de cada historia.'],
+        ['.portal__ayuda', '¿Por dónde empiezo?', 'Si dudas, aquí tienes la web explicada en un minuto.'],
       ],
     },
     {

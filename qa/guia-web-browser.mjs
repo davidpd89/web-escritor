@@ -19,11 +19,11 @@ const grabar = process.env.GUIA_GRABAR === '1';
 const OBLIGATORIOS = {
   // «Cambia de vista» ([data-catalogue-views]) llega con la vista de novedades de 7 días: cuando esté en main, se
   // añade aquí como obligatorio.
-  // La portada vigente no tiene «caminos» (nav.home-paths, revertido en #2103); en móvil el menú va plegado.
+  // Portada por caminos (#2552): tres puertas y la ayuda; en móvil el menú va plegado.
   inicio: {
     exacto: false,
-    escritorio: ['Todo empieza aquí', 'La obra actual', 'Herramientas gratuitas', 'Novedades por email'],
-    movil: ['La obra actual', 'Herramientas gratuitas', 'Novedades por email'],
+    escritorio: ['Todo empieza aquí', 'Si escribes', 'Si buscas qué leer', 'Las novelas de David', '¿Por dónde empiezo?'],
+    movil: ['Si escribes', 'Si buscas qué leer', 'Las novelas de David', '¿Por dónde empiezo?'],
   },
   catalogo: {
     exacto: false,

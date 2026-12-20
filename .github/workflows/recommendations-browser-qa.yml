@@ -10,6 +10,9 @@ on:
       - 'assets/reading-catalogue.*'
       - 'assets/guia-web.js'
       - 'assets/guia-web.css'
+      # guia-web y reading-commerce prueban la portada: #2552 la rehízo sin que este QA corriera tras fusionar (20/12).
+      - 'index.html'
+      - 'assets/v1-portal.*'
       - 'data/reading-catalogue.json'
       - 'data/reading-catalogue/*.json'
       - 'data/reading-catalogue/libros/*.json'

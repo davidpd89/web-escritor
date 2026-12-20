@@ -95,7 +95,10 @@ try {
   const live = await browser.newPage({ viewport: { width: 390, height: 900 } });
   await live.route('**/assets/reading-market.json', route => route.fulfill({ json: { schema_version: 1, offers: [], ratings: [{ ...payload.ratings[0], libro_id: 'lib-0001', actualizado_en: new Date(Date.now() - 3600000).toISOString(), caduca_en: new Date(Date.now() + 3600000).toISOString() }] } }));
   await live.goto(`${base}/`);
-  assert.deepEqual(await live.locator('#masthead-submenu-recommendations-hub a').allTextContents(), ['Catálogo de libros', 'Novedades de la semana', 'Géneros', 'Autores', 'Editoriales', 'Atlas literario']);
+  // Desde la portada por caminos (#2552) el catálogo cuelga del camino lector: se exigen sus entradas en orden, no la lista exacta.
+  const lector = (await live.locator('#masthead-submenu-reader a').allTextContents()).map(t => t.trim());
+  const catalogo = ['Catálogo de libros', 'Géneros', 'Autores', 'Editoriales', 'Atlas literario'];
+  assert.deepEqual(lector.filter(t => catalogo.includes(t)), catalogo, `menú lector de la portada: ${JSON.stringify(lector)}`);
   await live.goto(`${base}/recomendaciones/libros/coraline/`);
   // La ficha solo enlaza a Goodreads por ISBN, aunque el mercado traiga una nota (David, 08/11). Desde #2334 es la
   // búsqueda por ISBN: /book/isbn/<isbn> da 404 cuando Goodreads no tiene la edición.
