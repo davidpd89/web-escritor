@@ -221,7 +221,9 @@ async function checkExplore(page, label, deep, viewport) {
     if (viewport.width - geo.right > 40) {
       await trigger.click();
       await page.waitForFunction(() => document.querySelector('[data-explore-dialog]').getAnimations({ subtree: true }).every((a) => a.playState !== 'running'));
-      await page.mouse.click(viewport.width - 10, viewport.height / 2);
+      // En medio del fondo oscuro: con un modal abierto el html reserva el carril de la barra de scroll
+      // (scrollbar-gutter: stable, #2339) y un clic a 10 px del borde cae en ese carril, no en el fondo.
+      await page.mouse.click(Math.round((geo.right + viewport.width) / 2) - 8, viewport.height / 2);
       await page.waitForTimeout(150);
       state = await closedAndFocused(page);
       if (state.open) fail(label, '☰: tocar fuera no lo cierra');
@@ -286,7 +288,9 @@ try {
     });
     await context.addInitScript(() => { try { sessionStorage.setItem('dp-intro-seen', '1'); } catch {} });
     // Sin terceros: la prueba es de navegación, no de analítica.
-    await context.route(/^https?:\/\/(?!127\.0\.0\.1|localhost)/, (route) => route.abort());
+    // El origen probado (QA_ORIGIN puede ser producción) siempre pasa.
+    const tested = new URL(ORIGIN).origin;
+    await context.route((url) => url.origin !== tested && !/^(127\.0\.0\.1|localhost)$/.test(url.hostname), (route) => route.abort());
     const page = await context.newPage();
     const errors = [];
     page.on('pageerror', (error) => errors.push(String(error)));
