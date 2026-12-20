@@ -1842,14 +1842,28 @@ def amazon_format_search(b, f):
     return f'https://www.amazon.es/s?k={parts[0]}&i={quote_plus(SEARCH_INDEX[f])}&tag={parts[1]}'
 
 
-# Bonus fijo del plan de Afiliados (ratePlan, 10/12/2026): 10 € por prueba gratis de Audible desde esta página.
-# URL de la tabla oficial de recompensas de Amazon Afiliados (mdp/discovery); Amazon la redirige a membership/plus y
-# conserva actionCode y tag (comprobado con GET el 15/12; ver .ci/samuel48-2026-12-15.md).
+# Bonus fijo del plan de Afiliados (ratePlan y afiliados.amazon.es/promotion/audible, 20/12/2026): 10 € por alta en
+# la prueba gratis de Audible y 15 € por suscripción de quien ya la tuvo, una sola vez, si se registra en la sesión de
+# 24 h abierta por un enlace de estas páginas. General: mdp/discovery (Amazon la redirige a membership/plus y conserva
+# actionCode y tag, 15/12). Con un audiolibro concreto, la plantilla oficial mfpdp/<ASIN>: «si un usuario elegible se
+# registra a través del audiolibro conseguirás el bonus»; muestra ese libro con su muestra y el alta (10 ASIN del
+# catálogo probados en navegador el 20/12, ver .ci/sesion-2026-12-20.md).
 AUDIBLE_TRIAL = 'https://www.amazon.es/hz/audible/mlp/mdp/discovery?actionCode=AMSTM1450129210001'
+AUDIBLE_TITLE_TRIAL = 'https://www.amazon.es/hz/audible/mlp/mfpdp/{asin}?actionCode=AMSTM1450129210001'
+_ASIN_IN_URL = re.compile(r'^https://(?:www\.)?amazon\.es/(?:[^?#]*/)?dp/([A-Z0-9]{10})(?:[/?#]|$)')
 
 
-# Prueba gratis de Kindle Unlimited (3 € por alta en la tabla de comisiones, 12/12/2026).
-KINDLE_UNLIMITED_TRIAL = 'https://www.amazon.es/kindleunlimited'
+def audible_trial_url(o, tag):
+    """Alta en Audible desde el audiolibro de la oferta (mfpdp) si su enlace lleva ASIN; si no, la página general."""
+    m = _ASIN_IN_URL.match(o.get('url') or '')
+    base = AUDIBLE_TITLE_TRIAL.format(asin=m.group(1)) if m else AUDIBLE_TRIAL
+    return base + '&tag=' + quote_plus(tag)
+
+
+# Prueba gratis de Kindle Unlimited: 3 € por alta. La página de la promoción (afiliados.amazon.es/promotion/
+# kindleunlimited) da kindle-dbs/hz/signup y avisa de que el alta por otra página no cobra; /kindleunlimited (tabla de
+# ayuda) acaba en la misma suscripción pero sin el parámetro de portal de afiliados que añade signup (20/12).
+KINDLE_UNLIMITED_TRIAL = 'https://www.amazon.es/kindle-dbs/hz/signup'
 TRIAL_NOTICE = ('Enlaces de afiliado: si te das de alta, Amazon nos paga una comisión sin coste extra para ti. '
                 'Son pruebas gratuitas que después se renuevan de pago hasta que las canceles.')
 
@@ -1868,7 +1882,7 @@ def trial_links(b, by_format):
         links.append(('kindle-unlimited-prueba-ficha', KINDLE_UNLIMITED_TRIAL + '?tag=' + quote_plus(_trial_tag(ebook)),
                       'Prueba Kindle Unlimited'))
     if audio and audio.get('precio_centimos') and _trial_tag(audio):
-        links.append(('audible-prueba-ficha', AUDIBLE_TRIAL + '&tag=' + quote_plus(_trial_tag(audio)), 'Prueba Audible'))
+        links.append(('audible-prueba-ficha', audible_trial_url(audio, _trial_tag(audio)), 'Prueba Audible'))
     if not links:
         return ''
     anchors = ' · '.join('<a href="' + esc(href) + '" target="_blank" rel="sponsored nofollow noopener noreferrer" '
