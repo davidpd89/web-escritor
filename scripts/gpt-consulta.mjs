@@ -57,11 +57,15 @@ setTimeout(() => { console.error('plazo de 28 min agotado'); void cerrar(4); }, 
 // argv[2] opcional: URL de una conversación para seguir en ella.
 // 90 s: con la máquina cargada chatgpt.com supera los 30 s por defecto (26/11, ronda 10).
 await page.goto(process.argv[2] || 'https://chatgpt.com/', {timeout: 90000});
-await page.locator('button[aria-label="Seleccionar modelo de ChatGPT"]').waitFor({timeout: 120000});
+// Selector por prefijo: el 21/12 ChatGPT pasó el selector a la caja de texto y su etiqueta de «Seleccionar modelo de
+// ChatGPT» a «Seleccionar modelo»; la igualdad exacta dejó todas las consultas esperando 120 s y saliendo con error.
+const SELECTOR_MODELO = 'button[aria-label^="Seleccionar modelo"], button[aria-label^="Select model"], ' +
+  'button[aria-label^="Model selector"]';
+const sel = page.locator(SELECTOR_MODELO).first();
+await sel.waitFor({timeout: 120000});
 await page.waitForTimeout(1500);
 // Modo por proceso (config/gpt-modos.json con GPT_PROCESO; GPT_MODO manda): instant lleva el deslizador al extremo
 // izquierdo y no gasta la cuota de tokens; high, al derecho.
-const sel = page.locator('button[aria-label="Seleccionar modelo de ChatGPT"]');
 // Se mira la posición del deslizador y no la etiqueta: sale traducida según la conversación (09/12), y con «Medium»
 // puesto la comprobación «¿pone High?» daba instant por bueno sin bajarlo (11/12).
 await sel.click(); await page.waitForTimeout(1200);
