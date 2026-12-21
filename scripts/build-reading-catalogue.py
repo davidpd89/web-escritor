@@ -4282,7 +4282,8 @@ def render_genre(c, selected, data, books, template, hubs, authors=(), ctx=None)
     feed = '<link rel="alternate" type="application/rss+xml" title="Novedades de ' + esc(label) + '" href="' + genre_url(c) + 'feed.xml">'
     if c['id'] in GENRE_CATALOGUE and not season:
         here = '/recomendaciones/#genero=' + esc(c['id'])
-        catalogue_actions = genre_actions.replace('<a href="' + here + '">', '<a href="#catalogo">')
+        # La variante catálogo no lleva la sección de novedades (la rejilla ya va por fecha): sin ancla rota a #genre-recent.
+        catalogue_actions = genre_actions.replace('<a href="' + here + '">', '<a href="#catalogo">').replace('<a href="#genre-recent">Ver novedades</a>', '')
         editorial = ('<div class="catalogue-genre-editorial catalogue-author-page" data-route-extra="genero:' + esc(c['id']) + '"><p>' + esc(summary) + '</p>' + catalogue_actions
                      + section('start', 'Por dónde empezar con ' + label, 'Una selección fija para entrar en el género, con el motivo de cada libro.', picks, pick_notes)
                      + genre_channel_cta(genre_channel([c]), 'genre')
