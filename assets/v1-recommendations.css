@@ -104,10 +104,8 @@ html.v1 .dp-telegram-fab:hover,html.v1 .dp-telegram-fab:focus-visible{background
 html.v1 .dp-telegram-fab:hover .dp-telegram-fab__label,html.v1 .dp-telegram-fab:focus-visible .dp-telegram-fab__label{display:inline}
 html.v1 .dp-telegram-fab:focus-visible{outline:3px solid var(--focus-color,#4D372C);outline-offset:3px}
 html.v1 body:has(.assistant-widget__launcher) .dp-telegram-fab{bottom:calc(max(1rem,env(safe-area-inset-bottom)) + 124px)}
-@media (min-width:1024px){
-  /* En escritorio sobra sitio: el texto se ve siempre. */
-  html.v1 .dp-telegram-fab__label{display:inline}
-}
+/* Sin texto fijo en ningún ancho: a 1366x768 la pastilla ancha tapaba el texto de la ficha (QA-02, 21/12).
+   Solo el círculo; el texto sale al pasar el ratón o con el foco. */
 @media (max-width:699px){
   /* El aviso de la guía ocupa casi todo el ancho abajo: mientras está abierto, el botón espera. */
   html.v1 body:has(.dp-guia-aviso) .dp-telegram-fab{visibility:hidden}
