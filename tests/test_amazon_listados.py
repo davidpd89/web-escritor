@@ -246,5 +246,32 @@ class SemillasAmazonListados(unittest.TestCase):
             self.assertEqual(ca.semillas_amazon_listados('2026-12-21', set()), {'sin_listado': True})
 
 
+class SemillasAmazonAutores(unittest.TestCase):
+    def test_libros_del_autor_a_la_cola_sin_los_conocidos_ni_los_ingleses(self):
+        nuevo, conocido, ya_en_cola = (isbn13_de(s) for s in ('842222222', '843333333', '845555555'))
+        ingles = isbn13_de('014303943')
+        autores = {'B000AQ01G2': {'leido': '2026-12-21', 'libros': [
+            {'asin': '842222222X', 'isbn13': nuevo}, {'asin': 'B0KINDLE01'}, {'isbn13': conocido}, {'isbn13': ingles}]},
+            'B01DLY0UWY': {'libros': [{'isbn13': nuevo}, {'isbn13': ya_en_cola}]}, 'B000000000': {}}
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            (Path(tmp) / 'amazon-autores.json').write_text(json.dumps(autores), encoding='utf-8')
+            (Path(tmp) / 'semillas.json').write_text(json.dumps({'cola': {ya_en_cola: {'fuente': 'autor', 'fecha': '2027-01-01'}}}),
+                                                     encoding='utf-8')
+            out = ca.semillas_amazon_autores('2026-12-21', {conocido})
+            cola = json.loads((Path(tmp) / 'semillas.json').read_text(encoding='utf-8'))['cola']
+            again = ca.semillas_amazon_autores('2026-12-21', {conocido})
+        self.assertEqual(sorted(cola), sorted([nuevo, ya_en_cola]))
+        self.assertEqual((cola[nuevo]['fuente'], cola[nuevo]['escalon']), ('amazon-autores', ca.ESCALON_AUTOR_CON_FICHA))
+        self.assertEqual(cola[ya_en_cola], {'fuente': 'autor', 'fecha': '2027-01-01'})
+        self.assertEqual(out, {'vistos': 4, 'en_catalogo': 1, 'nuevas': 1, 'en_ingles': 1})
+        self.assertEqual(again['nuevas'], 0)
+
+    def test_sin_autores(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            self.assertEqual(ca.semillas_amazon_autores('2026-12-21', set()), {'sin_autores': True})
+
+
 if __name__ == '__main__':
     unittest.main()
