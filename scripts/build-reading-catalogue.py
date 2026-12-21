@@ -2268,16 +2268,34 @@ def facet_counts(data, books, anchor):
         group = book_group(cats, b)
         counts[('grupo', group)] = counts.get(('grupo', group), 0) + 1
         keys = [(c['tipo'], c['id']) for c in facet_categories(cats)]
+        # Tipo de libro de cada género (filtros por tipo y subgénero, David 21/12): cuántos libros de ese género caen
+        # en cada tipo; el género se pinta bajo el tipo que más libros le da (genre_sections).
+        keys += [('seccion', cid, group) for kind, cid in keys if kind == 'genero']
         keys += [('formato', f) for f in {o['formato'] for o in purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set())]
         for key in keys:
             counts[key] = counts.get(key, 0) + 1
     return counts
 
 
+def genre_sections(counts, type_options):
+    """Género -> tipo de libro bajo el que se lista: el que más libros de ese género reúne (desempate: orden del panel).
+    Un género que reparten dos tipos («Fantasía»: novela y juvenil) sale una sola vez; al marcar un tipo, el JS ya
+    enseña solo los géneros con libros de ese tipo, así que también aparece al marcar el otro."""
+    order = {gid: i for i, (gid, _label) in enumerate(type_options)}
+    best = {}
+    for key, n in (counts or {}).items():
+        if key[0] != 'seccion' or key[2] not in order:
+            continue
+        _k, cid, gid = key
+        if cid not in best or (n, -order[gid]) > (best[cid][0], -order[best[cid][1]]):
+            best[cid] = (n, gid)
+    return {cid: gid for cid, (_n, gid) in best.items()}
+
+
 FIXED_FACET_ORDER = ('grupo', 'edad', 'formato')  # = FIXED_ORDER de assets/reading-catalogue.js
 
 
-def facet_group(key, label, options, opened=False, counts=None):
+def facet_group(key, label, options, opened=False, counts=None, sections=None):
     def badge(v):
         # mismo separador de miles que la web al filtrar (assets/reading-catalogue.js: fmt): «(19.980)», no «(19980)»
         return f'({counts.get((key, v), 0):,})'.replace(',', '.') if counts is not None else ''
@@ -2289,9 +2307,23 @@ def facet_group(key, label, options, opened=False, counts=None):
     # En otro orden, la lista de «Género» cambiaba a los pocos segundos de abrirla (David 20/12).
     if counts is not None and key not in FIXED_FACET_ORDER:
         options.sort(key=lambda o: -counts.get((key, o[0]), 0))
-    def box(v, t):
-        return f'<label class="catalogue-check"><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}"><span>{esc(t)}</span><small data-facet-count>{badge(v)}</small></label>'
-    boxes = ''.join(box(v, t) for v, t in options)
+    def box(v, t, section=''):
+        attr = f' data-section="{esc(section)}"' if section else ''
+        return f'<label class="catalogue-check"{attr}><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}"><span>{esc(t)}</span><small data-facet-count>{badge(v)}</small></label>'
+    if sections:
+        # Géneros bajo su tipo de libro (David, 21/12): subtítulo por tipo en el orden del panel y, dentro, de más a
+        # menos libros. El JS conserva este orden (renderFacets) y oculta los subtítulos sin casillas visibles.
+        names, of = sections
+        boxes = ''
+        for gid, name in names:
+            own = [(v, t) for v, t in options if of.get(v) == gid]
+            if own:
+                boxes += f'<p class="catalogue-facet__section" data-section-head="{esc(gid)}">{esc(name)}</p>' + ''.join(box(v, t, gid) for v, t in own)
+        rest = [(v, t) for v, t in options if of.get(v) not in {gid for gid, _n in names}]
+        if rest:
+            boxes += '<p class="catalogue-facet__section" data-section-head="otros">Otros</p>' + ''.join(box(v, t, 'otros') for v, t in rest)
+    else:
+        boxes = ''.join(box(v, t) for v, t in options)
     return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
 
 
@@ -2374,7 +2406,7 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
         # «Sin género indicado» / «Sin edad indicada» solo si algún libro de la vista por defecto los tiene: un valor con 0 resultados no se ofrece.
         options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if kind in NO_VALUE and (counts is None or counts.get((kind, NO_VALUE[kind]['id']), 0) > 0) else [])
         # Las ofertas de Amazon se filtran con «Ofertas» (descuento vigente), no como temporada.
-        facets += facet_group(kind, label, options, counts=counts)
+        facets += facet_group(kind, label, options, counts=counts, sections=(type_options, genre_sections(counts, type_options)) if kind == 'genero' and counts else None)
     facets += facet_group('formato', 'Formato', list(FORMATS.items()), counts=counts)
     # El precio y los descuentos usan el único grupo de casillas «Formato».
     # Se conserva el parámetro antiguo en un campo oculto para enlaces ya compartidos.

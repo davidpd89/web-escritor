@@ -77,3 +77,21 @@ class BuiltHubTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class GenreSectionTests(unittest.TestCase):
+    """Géneros bajo su tipo de libro (David, 21/12): cada género va bajo el tipo que más libros le da."""
+
+    def test_el_genero_va_bajo_el_tipo_con_mas_libros(self):
+        counts = {('seccion', 'fantasia', 'juvenil'): 3, ('seccion', 'fantasia', 'novela'): 7, ('seccion', 'cocina', 'cocina'): 2}
+        types = [('novela', 'Novela'), ('cocina', 'Cocina'), ('juvenil', 'Juvenil')]
+        self.assertEqual(m.genre_sections(counts, types), {'fantasia': 'novela', 'cocina': 'cocina'})
+
+    def test_subtitulo_por_tipo_y_casillas_con_su_seccion(self):
+        counts = {('genero', 'fantasia'): 7, ('genero', 'cocina'): 2, ('genero', 'raro'): 1}
+        html = m.facet_group('genero', 'Género', [('cocina', 'Cocina'), ('fantasia', 'Fantasía'), ('raro', 'Raro')], counts=counts,
+                             sections=([('novela', 'Novela'), ('cocina', 'Cocina')], {'fantasia': 'novela', 'cocina': 'cocina'}))
+        heads = re.findall(r'data-section-head="([^"]+)"', html)
+        self.assertEqual(heads, ['novela', 'cocina', 'otros'])
+        self.assertLess(html.index('data-section-head="novela"'), html.index('value="fantasia"'))
+        self.assertIn('data-section="cocina"><input type="checkbox" id="genero=cocina"', html)
