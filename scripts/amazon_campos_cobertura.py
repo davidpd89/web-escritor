@@ -62,7 +62,14 @@ def rotos(registros):
     for r in registros:
         if SINOPSIS_ROTA.search(r.get('sinopsis_amazon') or ''):
             malos['sinopsis_amazon: carrusel de detalles en vez de descripción'] += 1
-        nota = (r.get('valoracion') or {}).get('puntuacion')
+        valoracion = r.get('valoracion')
+        # La ficha guarda {'puntuacion': 4.7, ...}; el barredor de listados, el texto tal cual («4,7»).
+        nota = valoracion.get('puntuacion') if isinstance(valoracion, dict) else valoracion
+        if isinstance(nota, str):
+            try:
+                nota = float(nota.replace(',', '.'))
+            except ValueError:
+                nota = 0
         if nota is not None and not 1 <= nota <= 5:
             malos['valoracion: nota fuera de 1-5'] += 1
         if r.get('estado') == 'ok' and r.get('sinopsis_amazon') is not None and r.get('sinopsis_v') is None:
