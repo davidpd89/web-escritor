@@ -259,7 +259,7 @@ PRECIO_MINIMO_CENTIMOS = 100  # por debajo es un precio mal leído (99 de un ebo
 # Por encima es una oferta de un vendedor externo, no el precio del libro (15/12/2026, lector real: «Culpa la tienes tú»
 # de Quico Espino a 531,00 € y «Magritte» en tapa blanda a 1000,00 €). Medido en los 32.190 precios del catálogo: la
 # tapa blanda, el ebook y el audiolibro reales llegan a 495 € (diccionario jurídico) y la tapa dura a 700 € (fotolibro).
-PRECIO_MAXIMO_CENTIMOS = {'tapa-blanda': 50000, 'ebook': 50000, 'audiolibro': 50000, 'tapa-dura': 100000}
+PRECIO_MAXIMO_CENTIMOS = {'tapa-blanda': 50000, 'bolsillo': 50000, 'ebook': 50000, 'audiolibro': 50000, 'tapa-dura': 100000}
 
 
 def precio_fuera_de_rango(precio, formato):
