@@ -141,6 +141,31 @@ const readingOffers = (() => {
   const fmt = n => String(n).split('').map((c, i, a) => (i && (a.length - i) % 3 === 0 ? '.' : '') + c).join(''), noun = n => fmt(n) + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
 
   const staticNav = root.querySelector('[data-catalogue-static-pagination]');
+  let staticFallback = false; // la descarga del catálogo falló: el paginador vuelve a ser el estático
+  // Página 1 con filtros (QA-01, 21/12): el paginador estático llevaba a /pagina/N/, el listado completo sin filtros, y el
+  // total saltaba de la vista por defecto (sin Manuales) al catálogo entero. Con JS, el número pasa a #pagina=N: hidrata
+  // y pagina la misma vista. Sin JS y para buscadores, los enlaces siguen siendo las páginas estáticas.
+  if (staticNav && !/^(ebook|audiolibro|genero)$/.test(root.dataset.catalogueFormatPage || '') && location.pathname === BASE && root.querySelector('[data-catalogue-filters]')) {
+    const goPage = n => {
+      const hash = new URLSearchParams(location.hash.slice(1));
+      if (n > 1) hash.set('pagina', String(n)); else hash.delete('pagina');
+      location.hash = hash.toString();
+    };
+    staticNav.addEventListener('click', event => {
+      const link = event.target.closest?.('a[href]');
+      if (staticFallback || !link || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const url = new URL(link.href, location.href), m = url.pathname.slice(BASE.length).match(/^pagina\/([1-9]\d*)\/$/);
+      if (url.origin !== location.origin || !(m || url.pathname === BASE)) return;
+      event.preventDefault(); goPage(m ? Number(m[1]) : 1);
+    }, true);
+    staticNav.addEventListener('submit', event => {
+      const jump = event.target.closest?.('form[data-catalogue-jump]');
+      if (staticFallback || !jump) return;
+      event.preventDefault(); event.stopImmediatePropagation();
+      const input = jump.querySelector('input'), raw = input?.value.trim() || '';
+      goPage(/^\d+$/.test(raw) ? Math.max(1, Number(raw)) : 1);
+    }, true);
+  }
 
   // Vista Kindle o Audiolibros (/recomendaciones/kindle/, 20/12): sus tarjetas son un subconjunto del catálogo, así que
   // la hidratación lee todas las páginas, también la primera (BASE), y conserva las tarjetas ya pintadas.
@@ -292,6 +317,7 @@ const readingOffers = (() => {
       cards.slice(pageSize).forEach(card => { card.el.hidden = true; });
     } catch {
       cards.forEach(card => { card.el.hidden = false; });
+      staticFallback = true;
       const count = root.querySelector('[data-catalogue-count]');
       if (count) count.textContent = 'No se pudo preparar la búsqueda completa. Puedes recorrer las páginas del catálogo.';
       return false;
@@ -856,6 +882,8 @@ const readingOffers = (() => {
       fuzzyQuery = v.q; const near = cards.filter(card => matches(card, v));
       if (near.some(card => relevance(card, queryOf(v), [], true) > 0)) hits = near; else fuzzyQuery = null;
     }
+    // Orden por precio de un formato: solo los libros con precio real en ese formato (no «Prueba gratis» ni sin precio).
+    if (/^precio_/.test(v.orden || '')) { const priced = [v.orden.slice(7)]; hits = hits.filter(card => priceOf(card, priced) != null); }
     // Con texto buscado y el orden por defecto, primero lo más pertinente; el orden elegido a mano se respeta.
     const terms = v.q ? queryOf(v) : [], byRelevance = terms.length && (!v.orden || v.orden === sortField?.options[0]?.value);
     const rawWords = byRelevance ? v.q.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).filter(Boolean) : [];
@@ -1278,6 +1306,11 @@ const readingOffers = (() => {
     let typing = 0, lastTyped = -Infinity;
     fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => {
       if (partialDate(f)) return;
+      // Ordenar por el precio de un formato marca ese formato: la lista queda en él, con su vista y su URL.
+      if (f.dataset.filter === 'orden' && /^precio_/.test(f.value)) {
+        const want = f.value.slice(7);
+        if (boxes.some(b => b.dataset.facet === 'formato' && b.value === want)) for (const b of boxes) if (b.dataset.facet === 'formato') b.checked = b.value === want;
+      }
       const run = () => { typing = 0; linkDates(document.activeElement !== f); currentPage = 1; apply(); };
       clearTimeout(typing);
       if (f.dataset.filter === 'q' && f.value) {
@@ -1337,8 +1370,7 @@ const readingOffers = (() => {
     const refreshDay = () => { const day = today(); if (day === renderedDay) return; renderedDay = day; apply(false); };
     setInterval(refreshDay, 30000); document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshDay(); }); window.addEventListener('focus', refreshDay);
     // Lo marcado mientras cargaba el índice vale igual que tras cargar: una casilla de formato entra en su vista.
-    // Si el primer gesto despertó la hidratación no había secciones aparte guardadas (se hidrata ya con ellas): se puede guardar.
-    if (touched && !location.hash.slice(1)) { apartReady = true; const before = lastPath; fitMode(); currentPage = 1; pushNext = Boolean(formatRoutes['']) && routeOf(values()) !== before; apply(); pushNext = false; } else restore();
+    if (touched && !location.hash.slice(1)) { const before = lastPath; fitMode(); currentPage = 1; pushNext = Boolean(formatRoutes['']) && routeOf(values()) !== before; apply(); pushNext = false; } else restore();
   }
   setupQuiz();
 
