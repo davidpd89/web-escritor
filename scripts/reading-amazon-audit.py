@@ -151,7 +151,7 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None):
                 if data is None:
                     time.sleep(300)
                     continue
-        books = due(data, records, now)
+        books = due(data, records, now) if getattr(args, 'fichas', True) else []  # --sin-fichas: las lee otro Edge
         listing = not listing or not books
         today = now.date().isoformat()
         result = None
@@ -397,6 +397,9 @@ def main(argv=None):
                     help='solo fichas, sin el barredor de listados (scripts/amazon_listados.py)')
     ru.add_argument('--sin-autores', dest='autores', action='store_false',
                     help='sin el lector de páginas de autor (scripts/amazon_autores.py)')
+    ru.add_argument('--sin-fichas', dest='fichas', action='store_false',
+                    help='sin auditar fichas: un segundo Edge (AMAZON_EDGE_PUERTO y AMAZON_EDGE_PERFIL propios, '
+                         'worktree propio) barre listados mientras el primero lee fichas y autores')
     ru.add_argument('--sin-fondo', dest='fondo', action='store_false',
                     help='listados solo de novedades, sin seguir con el fondo de catálogo')
     sub.add_parser('publish')
