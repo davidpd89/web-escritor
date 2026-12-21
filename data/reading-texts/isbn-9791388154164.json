@@ -4,10 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Banquete / Symposium, de Muriel Spark, pertenece a la narrativa contemporánea para adultos. Su planteamiento corresponde a lectores interesados en ficción literaria, dentro de una obra de 208 páginas publicada por Blackie Books.",
+      "texto": "Muriel Spark reúne en El Banquete / Symposium una obra breve de narrativa contemporánea con doble título en cubierta. Sus 208 páginas apuntan a una lectura contenida dentro del sello Blackie Books.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
         "editorial"
@@ -15,21 +15,36 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Banquete / Symposium se presenta en tapa blanda, con 208 páginas en castellano. Blackie Books publica esta edición de Muriel Spark, identificada con el ISBN 9791388154164 y fechada el 22 de septiembre de 2026.",
+      "texto": "El Banquete / Symposium de Muriel Spark llega de la mano de Blackie Books bajo el ISBN 9791388154164, en una única edición en castellano identificada como Tapa blanda · Blackie Books. Reúne 208 páginas en tapa blanda sin alternativa de tapa dura, Kindle ni audiolibro en el catálogo. Su publicación figura fechada el 2026-09-22 dentro de la narrativa contemporánea.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "autores",
         "isbn13",
-        "fecha_publicacion"
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Contenta, comparte el tono de narrativa breve de autor, aunque sin el anclaje de serie que sí muestra De ningún lugar a ninguna parte: 14. Con Cara de nube coincide en la brevedad del catálogo, pero mantiene el contraste de un título bilingüe o de doble denominación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387748814",
+        "isbn-9791388154751",
+        "isbn-9788417496982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d9a96d4185c9694e",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

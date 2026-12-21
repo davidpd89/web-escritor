@@ -1,31 +1,44 @@
 {
   "id": "isbn-9798237281651",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apto para quienes leen relatos sobre el desgaste asociado a querer hacerlo todo y las bitácoras personales. No corresponde a un tratado doctrinal ni a una novela coral sin componente confesional. El título lo identifica como el n.º 5 de Bitácora de Un Alma.",
+      "texto": "El quinto volumen de Bitácora de un Alma se centra en el agotamiento provocado por las obligaciones laborales y familiares. Vicky Palacio presenta a Isabel Medina, de cuarenta y dos años, que trabaja como coordinadora administrativa mientras atiende las necesidades de su hija adolescente y de su madre. Una crisis la obliga a reconsiderar sus propios límites.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una crisis física interrumpe la rutina de Isabel Medina y desencadena una revisión de sus responsabilidades. Las conversaciones familiares, las exigencias de su trabajo administrativo y los encuentros con Elías, empleado de un vivero, acompañan ese proceso. El Aprendiz angelical observa la distancia entre reconocer la necesidad de descansar y conseguir hacerlo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible únicamente en tapa blanda, un formato ligero que facilita leerlo de una sentada o retomarlo por tramos. Sus 104 páginas lo hacen ágil para desplazamientos, sin versión en pantalla ni escucha en esta ficha.",
+      "texto": "Las 104 páginas de Libro 5 · El día que mi cuerpo dijo basta. Una historia sobre el costo de querer hacerlo todo (Bitácora de Un Alma) se presentan en tapa blanda. Vicky Palacio firma esta edición en castellano, dedicada a la experiencia de Isabel Medina y a las consecuencias de acumular responsabilidades sin atender al descanso.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y tono íntimo con Libro 6 · Perdoné demasiado tarde. Una historia sobre las heridas familiares y el perdón que llega después de la despedida (Bitácora de Un Alma), de Vicky Palacio: Libro 6 · Perdoné demasiado tarde.. Mientras ese título posterior gira en torno a las heridas familiares y el perdón, Libro 5 · El día que mi cuerpo dijo basta. Una historia sobre el costo de querer hacerlo todo (Bitácora de Un Alma) pone el foco en el límite físico y la autoexigencia.",
+      "texto": "Libro 6 · Perdoné demasiado tarde. Una historia sobre las heridas familiares y el perdón que llega después de la despedida (Bitácora de Un Alma) continúa el ciclo narrativo de Vicky Palacio. Mientras Libro 5 · El día que mi cuerpo dijo basta. Una historia sobre el costo de querer hacerlo todo (Bitácora de Un Alma) trata la sobrecarga de Isabel Medina, la sexta novela sigue a Mateo Salazar y aborda el resentimiento hacia su padre y el perdón tras una pérdida.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9798237785371"
@@ -34,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ee4f81e84138799",
-  "origen": "gemini-web"
+  "fuente_hash": "d9c9bbd04f9ab327",
+  "origen": "copilot-web"
 }

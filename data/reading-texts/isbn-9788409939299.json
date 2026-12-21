@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sin filtro es el título que Guillermo Martínez Hernández da a 110 páginas clasificadas en biografías y memorias. La brevedad y ese título directo lo separan de una biografía extensa construida por etapas.",
+      "texto": "Sin filtro, sin subtítulo, es la memoria en castellano de Guillermo Martínez Hernández, que también figura como editorial con la forma Guillermo Martínez Hernandez. Está clasificado en biografías y memorias y se queda en 110 páginas, extensión de relato personal concentrado. Quien busque una voz en primera persona breve, y no la biografía extensa de un personaje histórico, tiene ese perfil declarado.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Guillermo Martínez Hernandez lo fecha el 2026-10-31 en tapa blanda y en Kindle, en castellano. Son 110 páginas, un volumen corto en papel frente a la misma lectura en Kindle, sin audiolibro asociado.",
+      "texto": "110 páginas en tapa blanda, fechadas el 2026-10-31, forman el impreso en castellano de Guillermo Martínez Hernandez. Kindle permite leer Sin filtro en digital con la misma extensión breve. Tapa dura no consta entre las dos opciones.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
+        "fecha_publicacion",
         "sinopsis_editorial",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carmen Hernández. Notas biográficas: 134 (MAIOR), de Aquilino Cayuela, también se mueve en lo biográfico, pero centrado en Carmen Hernández. Sin filtro, de Guillermo Martínez Hernández, se distingue por su título sin nombre propio y por sus 110 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788422022046"
       ]
     }
   ],

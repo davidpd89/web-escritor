@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soyoung Park abre con el n.º 1 de MatchStories en Snowglobe. La cúpula de hielo: 1 (MatchStories). Sus 456 páginas se clasifican como ciencia ficción y novela juvenil, con una cúpula de hielo en el título.",
+      "texto": "Soyoung Park presenta Snowglobe. La cúpula de hielo: 1 (MatchStories) como ciencia ficción y novela juvenil. Quien busca una historia juvenil extensa tiene aquí 456 páginas y el número 1 en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "456 páginas en tapa blanda de Ediciones Martínez Roca o Kindle son las opciones de Snowglobe. La cúpula de hielo: 1 (MatchStories), de Soyoung Park. Este primer volumen en castellano está fechado el 29 de abril de 2026. No consta audiolibro para el n.º 1 de MatchStories.",
+      "texto": "Snowglobe. La cúpula de hielo: 1 (MatchStories) se ofrece en tapa blanda y en Kindle, dos opciones para la obra de Soyoung Park. Ediciones Martínez Roca fija la versión impresa en 456 páginas, en castellano y con fecha de 29 de abril de 2026. El ISBN registrado es 9788427055285.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "fecha_publicacion",
-        "sinopsis_editorial"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de instrucciones para el fin del mundo: 365 (Gran Angular), de César Mallorquí, también remite a un escenario extremo desde el título. Soyoung Park lo concreta en una cúpula de hielo, frente al fin del mundo de aquel manual.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491825227"
       ]
     }
   ],

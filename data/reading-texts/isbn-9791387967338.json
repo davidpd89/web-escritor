@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hélène Landemore desarrolla en Política sin políticos: Una defensa del gobierno ciudadano: 2130 (Huellas y Señales) una argumentación de 352 páginas sobre participación ciudadana. El volumen sale en Ned Ediciones dentro de la colección Huellas y Señales.",
+      "texto": "Hélène Landemore defiende el gobierno ciudadano en Política sin políticos, dentro de Huellas y Señales. Sus 352 páginas plantean una alternativa al político profesional como centro del sistema.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda reúne las 352 páginas en castellano de Política sin políticos: Una defensa del gobierno ciudadano: 2130 (Huellas y Señales). Ned Ediciones fija su publicación editorial el 2027-01-19 sin otras variantes de formato en la ficha.",
+      "texto": "Ned Ediciones publica Política sin políticos: Una defensa del gobierno ciudadano, de Hélène Landemore, en tapa blanda y castellano, con 352 páginas. El título añade 2130 y Huellas y Señales como identificación de colección, y la clasificación es política y actualidad. Su fecha editorial es 2027-01-19.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo",
         "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "categorias",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gobierno de los bienes comunes, de Elinor Ostrom, comparte la pregunta por cómo gobernar, pero su objeto son los bienes comunes. Política sin políticos defiende el gobierno ciudadano, mientras que Caciquismo, cuestión social y regeneracionismo: Escritos políticos y sociales, 1903-1926: 11 (Cuadernos Insulanos) reúne escritos de 1903-1926.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399234633",
+        "isbn-9789564077413"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f930df21f9b54413",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

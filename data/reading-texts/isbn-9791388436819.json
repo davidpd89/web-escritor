@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Asperones da nombre al escenario de una radio escolar hecha con coraje, según el título de Bartolomé Gavilán Torres. Con 36 páginas y temas de aventuras, infantil y autoayuda, se lee como cuento breve sobre un proyecto escolar.",
+      "texto": "Bartolomé Gavilán Torres sitúa en Los Asperones una radio escolar hecha con coraje, dentro de WOOOBOOKS. La ficha lo incluye en infantil, aventuras y autoayuda, en solo 36 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "9791388436819 corresponde a la tapa dura de Babidi-bú fechada el 2026-11-09. Una radio escolar en Los Asperones. ¡Hecha con coraje!: 0 (WOOOBOOKS) suma 36 páginas en castellano, sin Kindle recogido.",
+      "evidencias": [
+        "isbn13",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "36 páginas en tapa dura forman Una radio escolar en Los Asperones. ¡Hecha con coraje!: 0 (WOOOBOOKS), de Bartolomé Gavilán Torres. Babidi-bú lo publica en castellano sin tapa blanda ni Kindle, por lo que WOOOBOOKS queda solo en ese impreso corto.",
+      "modulo": "lecturas_afines",
+      "texto": "Cuéntalo: 0 (La mirada de Daniel), de Sara Vallejo Pascual, comparte editorial infantil breve, pero pertenece a La mirada de Daniel. Este título se ubica en WOOOBOOKS y en una radio escolar de Los Asperones.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388436482"
       ]
     }
   ],

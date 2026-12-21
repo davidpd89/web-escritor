@@ -1,28 +1,44 @@
 {
   "id": "isbn-9791388148613",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara el temario del Cuerpo General de Auxiliar de la Administración Civil del Estado y necesita el Tomo I · Organización Pública de Profesores del Centro de Estudios San Bernabé. No encaja con quien busca una lectura general sobre poder y política sin enfoque de estudio reglado.",
+      "texto": "Quienes preparan el acceso al Cuerpo General de Auxiliar de la Administración Civil del Estado encuentran en Tomo I · Organización Pública (Temario del Cuerpo General de Auxiliar de la Administración Civil del Estado) un temario específico de organización pública. Elaborado por Profesores del Centro de Estudios San Bernabé y editado por Uno Editorial, reúne 672 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 672 páginas, volumen pensado para subrayar, hacer esquemas y consultar en mesa de estudio. Al ser un tomo extenso, la encuadernación blanda facilita abrirlo por bloques y transportarlo entre clases.",
+      "texto": "Uno Editorial edita este primer tomo en tapa blanda con 672 páginas, sin variantes en tapa dura, Kindle o audiolibro. El volumen fechado el 14 de septiembre de 2026 mantiene así un único soporte físico para el estudio del temario.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de GRUPO PROFESIONAL M1. Personal Laboral. Ministerio de Defensa. TEMARIO COMÚN Y TEST. 2026/27, de EDICIONES Rodio, la obra de Profesores del Centro de Estudios San Bernabé se centra en el Cuerpo General de Auxiliar de la Administración Civil del Estado. Frente a Gobernanza y Gestión Pública en Panamá: Reformas y Desafíos institucionales, adopta el enfoque de temario opositor en lugar de análisis institucional comparado.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789962285021",
+        "isbn-9791387943943"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d27b6b0db6818509",
-  "origen": "meta-web"
+  "fuente_hash": "52f6f39960ef9e86",
+  "origen": "gemini-web"
 }

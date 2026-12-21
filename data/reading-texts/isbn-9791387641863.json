@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sexto mesías, de Mark Frost, combina misterio y aventuras en una narración de larga extensión. El título introduce una figura mesiánica identificada como la sexta, mientras que su clasificación sitúa la obra en el terreno del misterio y la narrativa de aventuras.",
+      "texto": "Mark Frost titula su novela El sexto mesías y la desarrolla en 520 páginas de misterio y aventuras. Quien busca una novela extensa con ese referente del mesías en el título encuentra aquí esa combinación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El sexto mesías puede elegirse en tapa blanda o Kindle. La edición impresa de Impedimenta consta de 520 páginas en castellano y tiene como fecha de publicación el 15 de junio de 2026; Kindle ofrece la alternativa digital del título.",
+      "texto": "Dos vías registra Impedimenta para El sexto mesías, de Mark Frost: tapa blanda y Kindle. El impreso en castellano del 15 de junio de 2026, ISBN 9791387641863, alcanza 520 páginas, dato que permite comparar su extensión con la lectura en Kindle.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta que tu muerte nos separe (Tapa negra), de Peter Swanson, comparte el misterio con El sexto mesías, de Mark Frost. Se diferencian en el referente del título: la muerte en un caso y el sexto mesías en el otro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370202361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2157cb1a45186e2d",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

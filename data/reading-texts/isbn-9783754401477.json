@@ -4,25 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arquitectura californiana es el asunto de Art for All, con Barbara Lamprecht, Barbara-Ann Campbell-Lange, Elizabeth A. T. Smith, Gloria Koenig y James Steele. Su clasificación en Arte y diseño lo orienta a quien busca ese tipo de arquitectura.",
+      "texto": "Art for All: Arquitectura californiana se centra en el modernismo residencial de California durante la mitad del siglo XX. La obra interesa a lectores adultos que estudian las propuestas de Richard Neutra, Albert Frey, John Lautner y el programa Case Study House, especialmente su relación con el paisaje y las nuevas formas de vivienda.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Taschen lo publica en tapa dura, con 504 páginas. Es un volumen extenso y el único formato disponible.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Art for All: Arquitectura californiana examina cómo el modernismo transformó la vivienda en California durante la posguerra. Richard Neutra explora la transparencia entre espacios domésticos y paisaje; Schindler apuesta por geometrías expresivas y Frey adapta sus proyectos al desierto de Palm Springs. John Lautner resuelve terrenos difíciles mediante construcciones a diferentes alturas, mientras Case Study House plantea modelos residenciales eficientes y reproducibles.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Art for All: Arquitectura californiana tiene 504 páginas en castellano y encuadernación de tapa dura. Taschen publica esta edición el 10 de diciembre de 2026, con Barbara Lamprecht, Barbara-Ann Campbell-Lange, Elizabeth A. T. Smith, Gloria Koenig y James Steele como autores.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madrid siglo 21: Arquitectura Urbanismo Paisaje comparte con Art for All: Arquitectura californiana el estudio de la arquitectura vinculada a un territorio, pero se centra en Madrid y su desarrollo urbano. Arquitectura de Madrid. Siglo XXI también aborda esa ciudad, mientras el volumen de Taschen examina las viviendas modernistas californianas de mediados del siglo XX y el programa Case Study House.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788449602122",
+        "isbn-9788478128778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25adeb2993ab9855",
-  "origen": "meta-web"
+  "fuente_hash": "114fd0c0a62c5bdf",
+  "origen": "copilot-web"
 }

@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jean Reno sitúa a Emma bajo el cielo de Omán, con Omán como escenario anunciado. Quien busca aventuras con ese destino en el título tiene aquí 384 páginas.",
+      "texto": "Emma bajo el cielo de Omán, de Jean Reno, combina misterio, romance y aventuras en una obra situada bajo la referencia geográfica de Omán. Su clasificación editorial también la relaciona con la narrativa contemporánea. El título identifica a Emma y el escenario de Omán como elementos propios de esta historia.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta publica Emma bajo el cielo de Omán en tapa dura, con 384 páginas, y también consta en Kindle. La alternativa es entre ese ejemplar impreso y la edición digital.",
+      "texto": "Emma bajo el cielo de Omán puede elegirse en tapa dura o Kindle. La edición impresa de Editorial Planeta tiene 384 páginas y está publicada en castellano, con fecha editorial de 2025-05-14. Kindle constituye la alternativa digital para esta obra de Jean Reno.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ilusiones que matan, de Tiffany Calligaris, permite comparar Emma bajo el cielo de Omán con otra obra cuyo título relaciona expectativas personales y peligro. La diferencia está en el foco anunciado: Jean Reno sitúa a Emma bajo el cielo de Omán, mientras que Tiffany Calligaris destaca unas ilusiones asociadas a la muerte. Emma bajo el cielo de Omán combina además romance, misterio y aventuras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387749149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d8a338c3ce7ec8a9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

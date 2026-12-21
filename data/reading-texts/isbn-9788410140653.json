@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller en La Osa de Ándara, de Carmen Macedo, con una novela de 376 páginas para seguir una intriga con calma. Es para quien acepta una extensión media y no necesita resolverlo todo en una lectura breve. Quien prefiera libros cortos, relatos sueltos o historias sin intriga encontrará aquí una propuesta distinta.",
+      "texto": "La Osa de Ándara, de Carmen Macedo, se presenta como misterio con 376 páginas en castellano. NdeNovela lo publica y Ándara queda como nombre propio central del título. La extensión lo sitúa como novela larga dentro del misterio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La Osa de Ándara se transporta con facilidad pese a sus 376 páginas y se presta o se deja en casa como ejemplar físico. En Kindle se lleva entera en el móvil, útil para leer en trayectos o de noche sin cargar con el volumen. El papel conviene si se va a compartir; la pantalla, si la lectura va a ser seguida y fuera de casa.",
+      "texto": "376 páginas en tapa blanda es la edición impresa de NdeNovela. La Osa de Ándara también consta en Kindle.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Huérfanos (Autores Españoles e Iberoamericanos), de Carmen Mola, comparte el terreno del misterio con La Osa de Ándara. Las niñas de Morningside (FICCIÓN), de Carmen Santaella, pone Morningside en el título, frente a Ándara en el de Carmen Macedo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410943704",
+        "isbn-9788408324751"
       ]
     }
   ],

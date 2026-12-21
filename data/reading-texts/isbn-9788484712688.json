@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ximo Michavila. Centenario (1926-2026) gira en torno a la efeméride del centenario (1926-2026) bajo la firma de Juan Manuel Bonet Planes. Cuenta con 284 páginas editadas por Fundación Bancaja en castellano desde el 2026-11-16.",
+      "texto": "Juan Manuel Bonet Planes dedica Ximo Michavila. Centenario (1926-2026) a Ximo Michavila en su centenario. El arco 1926-2026 y el nombre propio marcan un libro de arte centrado en esa figura.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "284 páginas en rústica reúne Fundación Bancaja para Ximo Michavila, cuyo centenario abarca 1926-2026. Juan Manuel Bonet Planes firma esta edición en castellano de 2026-11-16, sin Kindle ni audiolibro.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
         "idioma",
         "fecha_publicacion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El catálogo recoge Ximo Michavila. Centenario (1926-2026) en tapa blanda, a cargo de Fundación Bancaja, con un total de 284 páginas. No figuran otras encuadernaciones ni soportes electrónicos en formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Escenas y paisajes también es de Juan Manuel Bonet Planes, pero su título habla de escenas y paisajes, no de Ximo Michavila. Ausencia Activa, de Óscar Luis Delgado Álvarez, cambia de autoría y no lleva centenario ni fechas en el título.",
       "evidencias": [
-        "formatos_disponibles",
+        "afines_catalogo",
         "titulo",
-        "editorial",
-        "numero_paginas"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788484712602",
+        "isbn-9788417725525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "589b151d0d2d3409",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

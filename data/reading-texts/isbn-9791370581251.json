@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biblioteca wonder woman 01 se dirige a lectores de cómics interesados en el personaje que da nombre a la colección. Con 360 páginas y la participación de George Perez, Greg Potter y Len Wein, ofrece una lectura gráfica de mayor extensión que otros volúmenes próximos; no responde a la búsqueda de una novela en prosa.",
+      "texto": "Con George Perez, Greg Potter y Len Wein, este tomo reúne los números 1-14 de Wonder Woman vol. 2. Es el arranque post-Crisis, así que sirve como puerta de entrada a esa etapa concreta.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Biblioteca wonder woman 01 se ofrece en tapa blanda Bunko, con 360 páginas en castellano. La edición de Panini DC concentra una lectura extensa en un solo volumen físico, con una encuadernación flexible que permite incorporarlo a una colección de cómics.",
+      "texto": "Panini DC recopila Biblioteca wonder woman 01, de George Perez, Greg Potter y Len Wein, en tapa blanda (Bunko). El volumen llega a 360 páginas y no consta en tapa dura ni en edición digital.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Biblioteca los nuevos titanes 01 comparte con Biblioteca wonder woman 01 la participación de George Perez, aunque está dedicada a otros personajes. Otra lectura relacionada por autoría es Archivos dc: relatos del green lantern corps, que cuenta también con la participación de Len Wein.",
+      "texto": "Biblioteca los nuevos titanes 01, de Marv Wolfmann y George Perez, contiene DC Comics Presents 26 y The New Teen Titans 1-8. Biblioteca wonder woman 01 cambia de protagonista y reúne Wonder Woman vol. 2, 1-14.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370582005",
         "isbn-9791370582036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9b5d855d974f8c6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c9b0824d7b220b28",
+  "origen": "meta-web"
 }

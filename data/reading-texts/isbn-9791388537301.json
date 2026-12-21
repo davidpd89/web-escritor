@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nieves García Aguilera coloca a Rubén junto a la Estrella Guía en un título Mevés de Babidi-bú. La editorial lo incluye en aventuras, psicología, ensayo e infantil, una combinación que lo separa de un cuento solo de aventuras.",
+      "texto": "La diversidad familiar es el tema central de Rubén y la Estrella Guía: 0 (Mevés), de Nieves García Aguilera. Rubén debe elegir una familia antes de llegar a la Tierra y cuenta con la ayuda de su Estrella Guía para afrontar las dudas que le provoca esa decisión.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nieves García Aguilera firma Rubén y la Estrella Guía: 0 (Mevés) en un volumen de 36 páginas. Babidi-bú lo encuaderna en tapa dura y lo publica en castellano. El ISBN 9791388537301 corresponde a la fecha editorial de 14 de diciembre de 2026, sin otro formato citado.",
+      "texto": "Rubén y la Estrella Guía: 0 (Mevés) tiene 36 páginas en tapa dura, en una edición en castellano de Babidi-bú. El volumen, publicado en diciembre de 2026, pertenece a Mevés y desarrolla una historia infantil sobre la elección de una familia.",
       "evidencias": [
-        "autores",
         "titulo",
         "numero_paginas",
-        "editorial",
         "formatos_disponibles",
+        "editorial",
         "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El amor es infinito: 0 (Merimeri) comparte con Rubén y la Estrella Guía: 0 (Mevés) el interés por los vínculos afectivos y la pertenencia a una comunidad. El primero sitúa a Nina en una tribu de la selva, mientras que Rubén y la Estrella Guía: 0 (Mevés) presenta a un niño que, acompañado por una luz especial, debe decidir qué familia lo recibirá en la Tierra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388537165"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "315bb15442dc3920",
-  "origen": "meta-web"
+  "fuente_hash": "3759f1ec87976541",
+  "origen": "copilot-web"
 }

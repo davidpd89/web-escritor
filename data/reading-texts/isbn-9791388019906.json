@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Theodor Kallifatides titula simplemente El amor (Narrativa) esta obra de 208 páginas. Quien busque una novela centrada ya desde el título en el amor, sin una saga indicada, tiene aquí esa propuesta de Galaxia Gutenberg.",
+      "texto": "Theodor Kallifatides titula El amor (Narrativa) su volumen de Galaxia Gutenberg. Su descripción editorial lo sitúa en familia y crianza y en narrativa contemporánea, dos pistas distintas para decidir. Con 208 páginas en castellano, es una narrativa breve. El asunto anunciado es el amor, sin lugar ni protagonista en el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El amor (Narrativa), de Theodor Kallifatides, se publica en tapa blanda de Galaxia Gutenberg con 208 páginas. Es una edición en castellano con fecha editorial 2026-09-16 y sin versión Kindle ni audiolibro entre las opciones.",
+      "texto": "Galaxia Gutenberg lo ofrece en tapa blanda, sin otro formato recogido. El libro suma 208 páginas en castellano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de Villa Carlotta (Ediciones B), de Silvia Montemurro, también pone el amor en el horizonte de lectura cercano. Frente a Villa Carlotta, El amor (Narrativa) de Theodor Kallifatides nombra directamente el amor sin lugar propio en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466683722"
       ]
     }
   ],

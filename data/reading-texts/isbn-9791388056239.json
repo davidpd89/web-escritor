@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La infancia marcada por el abandono paterno y la llegada de las consolas domésticas define el centro de Jacky: 378, de Anthony Passeron. Está contado en primera persona entrelazando memoria familiar e historia de los videojuegos, desde Space Invaders y Zelda hasta Atari y Nintendo.",
+      "texto": "Jacky: 378 presenta una historia familiar contada desde el recuerdo de una infancia vinculada a los primeros videojuegos. Anthony Passeron relaciona la afición compartida por dos hermanos con la ausencia de su padre, Jacky, y las dificultades del entorno doméstico. La narración combina memoria personal e historia cultural de una generación.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,26 +13,45 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina crónica íntima y genealogía tecnológica en un segundo libro que funciona como retrato de su padre, Jacky. El conflicto doméstico convive con el pulso de las máquinas que marcaron a una generación.",
+      "texto": "Space Invaders, Zelda, Atari y Nintendo marcan el recorrido temporal de Jacky: 378. Anthony Passeron alterna las experiencias de los hermanos con referencias a los creadores de los videojuegos, utilizando esa evolución tecnológica como contrapunto a los problemas familiares. El relato adquiere así una doble perspectiva: la transformación de una industria y el recuerdo del padre.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ciento ochenta y cuatro páginas en tapa blanda reúnen la edición en castellano de Jacky: 378 bajo el sello Libros del Asteroide. No hay constancia de versiones en tapa dura, Kindle ni audiolibro dentro del catálogo. Su extensión breve y encuadernación rústica definen la única vía de lectura registrada para esta obra.",
+      "texto": "Libros del Asteroide publica Jacky: 378 en tapa blanda, con 184 páginas en castellano. La edición de Anthony Passeron lleva el ISBN 9791388056239 y tiene fecha editorial de 2026-11-02. El volumen corresponde a la narración sobre infancia, familia y videojuegos.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De las guerras sabíamos muy poco y Jacky: 378 comparten una mirada infantil sobre un entorno condicionado por conflictos que los protagonistas todavía intentan comprender. Santiago Sanchís Mullor sitúa a su personaje en un país que sale del franquismo y muestra las jerarquías del colegio; Anthony Passeron reconstruye una infancia atravesada por la ausencia paterna y la aparición de los videojuegos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410212855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "50f6644d2f8648e8",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

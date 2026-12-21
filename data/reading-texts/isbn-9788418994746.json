@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Laurus: 51 (Narrativa), de Evgene Vodolazkin, ocupa el número 51 de Narrativa en Armaenia Editorial. Clasificada como novela histórica y aventuras, su extensión de 470 páginas pide un lector dispuesto a una novela larga en castellano.",
+      "texto": "Laurus: 51 (Narrativa), de Evgene Vodolazkin, pertenece a la novela histórica con componentes de aventuras. Su clasificación editorial también la relaciona con la narrativa contemporánea. La combinación interesa a lectores que buscan ficción histórica en la que las aventuras forman parte del planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Armaenia Editorial publica Laurus: 51 (Narrativa) en tapa blanda, con 470 páginas. La novela de Evgene Vodolazkin no tiene alternativa en Kindle entre los formatos disponibles de esta edición.",
+      "texto": "Laurus: 51 (Narrativa) cuenta con 470 páginas en tapa blanda. Armaenia Editorial publica esta edición de Evgene Vodolazkin en castellano. Su fecha de publicación editorial es 2025-10-22 y el volumen conserva la identificación 51.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El trono vacante (VIII) -: Sajones, vinkingos y normandos: 514, de Bernard Cornwell, comparte con Laurus: 51 (Narrativa) su vinculación con la novela histórica y las aventuras. La diferencia está en el marco anunciado: Bernard Cornwell identifica a sajones, vinkingos y normandos, mientras que Evgene Vodolazkin presenta su obra bajo el título Laurus.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788435021685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f96a5420b831ced",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

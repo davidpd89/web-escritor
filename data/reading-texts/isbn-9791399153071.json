@@ -1,12 +1,11 @@
 {
   "id": "isbn-9791399153071",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales que necesitan Manuales y formación sobre asimetrías dentofaciales y oclusales. No encaja con quien busca narrativa o divulgación general, porque son 486 páginas técnicas firmadas por Birte Melsen, Athanasios E. Athanasiou.",
+      "texto": "Asimetrías dentofaciales y oclusales es el tema técnico que firman Birte Melsen y Athanasios E. Athanasiou. El título acota el contenido a esas asimetrías, en un manual de 486 páginas.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
         "numero_paginas"
@@ -14,17 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, y sus 486 páginas agradecen una encuadernación que aguante consultas continuas. Ese formato de Lisermed Editorial SL se sostiene abierto sobre mesa de estudio mejor que un blando.",
+      "texto": "Asimetrías dentofaciales y oclusales, de Birte Melsen y Athanasios E. Athanasiou, suma 486 páginas en Lisermed Editorial SL. La tapa dura y el castellano definen esta edición de 2026-09-14, sin una versión en tapa blanda, Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 Preguntas Clave en Psiquiatría Clínica: Genética en psiquiatría: depresión y ansiedad, de José Humberto Nicolini Sánchez, también es un texto clínico especializado. Birte Melsen y Athanasios E. Athanasiou se ocupan de asimetrías dentofaciales y oclusales, no de psiquiatría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388501135",
+        "isbn-9791388501142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0eb5dfbe0bf5c8ca",
+  "fuente_hash": "3e242590bcbb1bb2",
   "origen": "meta-web"
 }

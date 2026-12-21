@@ -4,34 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trescientas veintiocho páginas reúne Pensamientos míos, de José Manuel Beato Mateos, una propuesta de narrativa contemporánea en castellano. Letrame lo publicó el 15 de diciembre de 2026 con una extensión media-alta.",
+      "texto": "Pensamientos míos, de José Manuel Beato Mateos, consta como narrativa contemporánea y alcanza 328 páginas en Letrame. Esa extensión lo coloca lejos del relato breve y en una lectura narrativa de recorrido medio, en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
         "editorial",
-        "fecha_publicacion",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Trescientas veintiocho páginas en tapa blanda componen la edición de Letrame para Pensamientos míos, identificada con el ISBN 9791370633806 y editada en castellano. Salió a la venta el 15 de diciembre de 2026 como Tapa blanda · Letrame, sin versiones en tapa dura, Kindle ni audiolibro. Si se necesita edición electrónica o sonora, este catálogo no recoge ningún sustituto.",
+      "texto": "José Manuel Beato Mateos publica Pensamientos míos con Letrame en tapa blanda y en castellano, clasificado como narrativa contemporánea. Son 328 páginas sin tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
         "idioma",
-        "isbn13"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al fin y al cabo: 2 (Narrativa), de Lourdes Oñederra Olaizola, se numera como 2 dentro de Narrativa. Pensamientos míos, de José Manuel Beato Mateos, no lleva número de serie en el título y alcanza 328 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412994087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aabd1b1df77c8d38",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

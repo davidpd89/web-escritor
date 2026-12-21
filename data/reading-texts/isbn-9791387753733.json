@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gonzalo González Laiz reúne 99 películas de cine negro, criminal o judicial en 99, Noir Street: 99 películas de cine negro, criminal o judicial. Son 270 páginas para recorrer esos 99 títulos. Quien sigue cine negro, criminal o judicial tiene aquí un listado amplio y cerrado en 99.",
+      "texto": "El cine negro, criminal y judicial constituye el asunto de 99, Noir Street: 99 películas de cine negro, criminal o judicial. Gonzalo González Laiz reúne bajo ese título una selección de 99 películas, de modo que el interés principal está en el cine y sus distintas formas de representar el crimen y la justicia.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "270 páginas en tapa blanda tiene la edición de Eolas Ediciones de 99, Noir Street: 99 películas de cine negro, criminal o judicial. Apareció en castellano el 9 de marzo de 2026. Los formatos disponibles recogen únicamente esa tapa blanda.",
+      "texto": "Eolas Ediciones publica 99, Noir Street: 99 películas de cine negro, criminal o judicial en tapa blanda, con 270 páginas. La edición está en castellano y lleva fecha del 9 de marzo de 2026. El volumen reúne bajo un mismo título las 99 películas anunciadas por Gonzalo González Laiz.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
         "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adela Medrano. Una vida brillando en el cine industrial y la academia: 6 (Hemisferios de Igualdad) comparte con 99, Noir Street: 99 películas de cine negro, criminal o judicial el interés por el cine. María del Pilar García Herrador centra su título en una trayectoria personal, mientras Gonzalo González Laiz organiza el suyo alrededor de 99 películas de temática negra, criminal o judicial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466939782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "05c350f9cb3d3a43",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El amor inventado (Premio Lumen 2026) (Narrativa), de Paula Klein, pertenece a la narrativa contemporánea y presenta el amor como asunto central de su título. La obra tiene 320 páginas y se identifica expresamente con el Premio Lumen 2026, dentro de la colección Narrativa.",
+      "texto": "El amor inventado (Premio Lumen 2026) (Narrativa) encaja con lectores interesados en ficción contemporánea de extensión media firmada por Paula Klein. Consta de 320 páginas en castellano, publicadas por Lumen el 2026-10-01.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lumen publica El amor inventado (Premio Lumen 2026) (Narrativa) en tapa blanda, Kindle y audiolibro. La edición impresa en castellano tiene 320 páginas; Kindle ofrece el texto en formato digital y el audiolibro permite acceder a la obra mediante una versión sonora.",
+      "texto": "Tapa blanda, Kindle y Audiolibro configuran las vías de acceso a esta obra de 320 páginas. El sello Lumen respalda la edición impresa en tapa blanda, con escucha en Audiolibro y lectura electrónica en Kindle.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Ama de casa (Narrativa), de Maria Roig, se sitúa en un registro similar de prosa actual sin repetir su enfoque doméstico explícito. En contraste con Cien cuyes (Premio Alfaguara de novela 2023) (Hispánica), de Gustavo Rodríguez, lleva el sello Premio Lumen 2026 en el propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426424785",
+        "isbn-9788420465630"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8809d9ee73807714",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

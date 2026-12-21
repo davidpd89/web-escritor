@@ -4,38 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "César Giralt, policía atravesado por el crimen de su hermana, encabeza este primer volumen para quienes siguen pesquisas reabiertas contra todo pronóstico. El detonante surge cuando Celia Rivas rechaza la hipótesis del suicidio de su esposo y el propio Giralt queda comprometido tras el fallecimiento de ella.",
+      "texto": "Pedro Martí arranca la Serie César Giralt con un inspector al que Celia Rivas pide ayuda. Ella duda del suicidio de su marido; él, marcado por la muerte violenta de su hermana, primero se niega.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un tablero de secretos sobre culpa y venganza vertebra la trama de Pedro Martí en este inicio de serie. La colaboración entre César Giralt y la subinspectora Dalia Torres desplaza el foco hacia una pesquisa incómoda que desafía versiones oficiales.",
+      "texto": "Celia Rivas sostiene que su marido no se suicidó y después también aparece suicidada. Dalia Torres, antigua compañera del marido, acompaña a César Giralt en una investigación que no le corresponde.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Booket edita este título en libro de bolsillo con 448 páginas, junto a las alternativas Kindle y Audiolibro. Quien busque el volumen físico de 448 páginas tiene la referencia de Booket, mientras que los otros dos formatos ofrecen lectura electrónica o escucha.",
+      "texto": "448 páginas tiene el libro de bolsillo de Booket, fechado el 2026-11-25, dentro de Serie César Giralt, 1 y Crimen y misterio. Además de tapa blanda constan Kindle y audiolibro para la investigación de César Giralt y Dalia Torres.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde lloran los demonios (Serie César Giralt, 2) (Crimen y misterio) es la segunda entrega de la serie de Pedro Martí. La pieza invisible (Serie César Giralt, 1) (Crimen y misterio) presenta a César Giralt con el caso de Celia Rivas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423370894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "42ec533654fd9d07",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

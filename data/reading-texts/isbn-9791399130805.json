@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Llevo tu nombre grabado, de DiFer, figura en Romance y en Novela histórica. Editorial Más Al Este lo vincula además con historia y novela histórica. El nombre grabado del título y esa doble clasificación orientan su lectura.",
+      "texto": "DiFer sitúa Llevo tu nombre grabado entre el romance y la novela histórica, con el nombre grabado como motivo central del título. Quien busque una historia sentimental con marco histórico tiene aquí 208 páginas, una extensión contenida para ese cruce de géneros.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "editorial",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "208 páginas componen el ejemplar en Tapa blanda de Editorial Más Al Este. Su publicación se recoge como 2026-02-14. No figura otra presentación en la lista de formatos.",
+      "texto": "Editorial Más Al Este ofrece Llevo tu nombre grabado únicamente en tapa blanda. El volumen suma 208 páginas en castellano, sin alternativa en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A Sir Phillip con amor, de Julia Quinn, comparte el eje romántico, pero su título se dirige a un destinatario concreto, Sir Phillip. Llevo tu nombre grabado se acerca más a La sonata sin nombre (Grandes novelas), de Beatriz O'Shea, en el juego entre nombre y ausencia que plantean ambos títulos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466685108",
+        "isbn-9788410391536"
       ]
     }
   ],

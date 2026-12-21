@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Valentina y Lana impulsan una historia escolar que deriva hacia Cosmos, un espacio de fantasía sostenido por sueños y memoria. Quien busque aventuras juveniles con base en el colegio y lo onírico encuentra aquí la propuesta de Kike Gómez, con 144 páginas bajo el sello de Algar Editorial.",
+      "texto": "Valentina conoce en la escuela a Lana, alumna nueva envuelta en misterio, y ambas afrontan los peligros de Cosmos. Kike Gómez plantea ese mundo nacido de soñar e imaginar para lectores infantiles de fantasía escolar.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única edición recogida para Soñadoras. El Origen De Los Sueños (Calcetín), con 144 páginas en castellano. Algar Editorial publica este volumen con fecha 2026-11-11 bajo el sello Tapa blanda · Algar.",
+      "texto": "9788491429302 corresponde a la salida de Algar Editorial fechada el 2026-11-11, en tapa blanda y castellano. Soñadoras. El Origen De Los Sueños (Calcetín) suma 144 páginas en esa única opción recogida, sin Kindle ni audiolibro en la ficha.",
       "evidencias": [
-        "titulo",
+        "isbn13",
         "editorial",
-        "edicion",
         "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anna Kadabra. Estuche Aventuras legendarias 1 y 2 también pone a un grupo infantil ante peligros crecientes, allí con el Club de la Luna Llena. Aquí el conflicto nace de Cosmos y de la llegada de Lana a la escuela de Valentina.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408295518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0a9d98c11c627a22",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Plaza mágica: Biografía de un lugar de Buenos Aires (LITERATURA_CRONICA), de Álvaro Abós, encaja con quien quiere la historia de un sitio concreto de Buenos Aires contada como biografía de lugar. No encaja con quien busca ficción inventada, porque se centra en un espacio real y en su recorrido a lo largo del tiempo.",
+      "texto": "Buenos Aires y una plaza concreta centran Plaza mágica: Biografía de un lugar de Buenos Aires, de Álvaro Abós. La crónica se organiza como biografía de ese lugar, no como recorrido general por la ciudad.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Plaza mágica: Biografía de un lugar de Buenos Aires (LITERATURA_CRONICA), de Álvaro Abós, está en Tapa blanda y Kindle. La Tapa blanda de 224 páginas sirve para consulta y regalo; el Kindle permite llevar las 224 páginas en el móvil.",
+      "texto": "Tapa blanda y Kindle son los dos formatos disponibles para las 224 páginas de Adriana Hidalgo Editora. La elección es entre el impreso en tapa blanda y la versión Kindle de la misma obra.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cementerios de España: Vida y lugares alrededor de la muerte (Guías Singulares), de Galo Martín Aparicio, también parte de lugares concretos. Álvaro Abós se limita a una plaza de Buenos Aires, frente a los cementerios de España que abarca el otro.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491586074"
       ]
     }
   ],

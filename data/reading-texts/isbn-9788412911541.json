@@ -4,44 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vladimir Cruz escribe El país invisible para público juvenil, dentro de la narrativa juvenil, con una extensión de 392 páginas. El país del título, calificado de invisible, marca el eje que debe interesar a quien elija esta novela juvenil frente a una historia breve. Editorial Traveler lo publica en castellano.",
+      "texto": "La amenaza climática sobre Kiribati y el conflicto familiar de Julio articulan El país invisible, de Vladimir Cruz. La novela se orienta a lectores juveniles interesados en historias que relacionan la pérdida del hogar, la emigración y la identidad mediante personajes enfrentados a decisiones personales y colectivas.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Julio debe afrontar dos urgencias: impedir que su hijo salga ilegalmente de Cuba con su exmujer y encontrar en cinco días una posible solución para Kiribati. Acompañado por su hijo y por Tiku, un joven kiribatiano, recorre Cuba mientras ambas situaciones plantean formas opuestas de entender la permanencia y el abandono del país de origen.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Traveler edita El país invisible en tapa blanda, con 392 páginas en castellano. Ese impreso es el único formato disponible.",
+      "texto": "El país invisible se publica en tapa blanda, con 392 páginas en castellano. Editorial Traveler firma esta edición de la novela de Vladimir Cruz, identificada con el ISBN 9788412911541.",
       "evidencias": [
-        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La chica invisible, de Blue Jeans, comparte con El país invisible la palabra invisible, pero la aplica a una chica. Vladimir Cruz la traslada a un país y firma 392 páginas de narrativa juvenil, una escala distinta para ese mismo motivo de invisibilidad. La comparación sirve si el interés está en cómo cambia el foco, de persona a territorio.",
+      "texto": "Solo déjate llevar (Novela), de Sandra Miró, comparte con El país invisible el uso de un desplazamiento como marco de conflictos personales. Sandra Miró sitúa una relación amorosa en un recorrido por la Ruta 66 junto a una banda de rock; Vladimir Cruz desarrolla un recorrido por Cuba donde Julio intenta conservar el vínculo con su hijo mientras busca una solución para Kiribati.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408184782"
+        "isbn-9788419514318",
+        "isbn-9788408326960"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3a02c39ade6c964",
-  "origen": "meta-web"
+  "fuente_hash": "8a9d56bb2921a47a",
+  "origen": "copilot-web"
 }

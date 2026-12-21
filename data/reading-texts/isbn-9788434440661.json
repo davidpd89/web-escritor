@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maurice Maeterlinck centra La vida de las abejas en ese animal, dentro de una edición de Editorial Ariel de 248 páginas. Quien quiere leer sobre abejas desde la ciencia, sin dispersarse en otros temas, tiene aquí ese foco único. La fecha editorial es el 27 de mayo de 2026.",
+      "texto": "La vida de las abejas, de Maurice Maeterlinck, centra su contenido en estos insectos y pertenece al ámbito de la divulgación científica y el ensayo. Su enfoque temático se distingue de una guía de identificación de especies porque el título plantea la vida de las abejas como objeto de estudio.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "248 páginas en tapa blanda componen el volumen de Maurice Maeterlinck en Editorial Ariel. Kindle acompaña a esa presentación impresa de La vida de las abejas. Tapa dura y audiolibro quedan fuera de los formatos disponibles.",
+      "texto": "La vida de las abejas se ofrece en tapa blanda y Kindle. El volumen impreso de Editorial Ariel reúne 248 páginas en castellano y corresponde al ISBN 9788434440661; Kindle constituye la alternativa digital para acceder al texto de Maurice Maeterlinck.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "autores",
+        "numero_paginas",
         "editorial",
-        "titulo"
+        "idioma",
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cántico de la Tierra (Ensayo) comparte la atención por el mundo natural, aunque su título abarca la Tierra. La vida de las abejas acota la mirada a las abejas, y Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo) la lleva al cerebro.",
+      "texto": "Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo), de Roger Bartra, comparte con La vida de las abejas el interés por estudiar fenómenos naturales desde una perspectiva ensayística. Roger Bartra concentra su análisis en el cerebro humano y su relación con la conciencia y la cultura; Maurice Maeterlinck toma la vida de las abejas como asunto central.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388054129",
-        "isbn-9791388019845"
+        "isbn-9791388054129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aa8ce4803d02f99a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

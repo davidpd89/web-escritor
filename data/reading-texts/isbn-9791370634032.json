@@ -1,47 +1,48 @@
 {
   "id": "isbn-9791370634032",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ramón Cano titula Retorno un libro de desarrollo personal de 294 páginas. La palabra retorno resume el asunto para quien busca autoayuda organizada en torno a volver, según el título de esta edición de Letrame.",
+      "texto": "Ramón Cano escribe Retorno desde la idea de no volver a ser el mismo y aprender a ser uno mismo. Quien busque desarrollo personal en primera persona tiene 294 páginas con ese planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Retorno, de Ramón Cano, sale en tapa blanda con Letrame Grupo Editorial y suma 294 páginas en castellano. Su fecha de publicación es el 15 de diciembre de 2026 y los formatos disponibles no añaden tapa dura, Kindle ni audiolibro a esa edición impresa.",
+      "texto": "Ramón Cano deja Retorno en tapa blanda de Letrame Grupo Editorial, en castellano y dentro de desarrollo personal. El volumen suma 294 páginas sobre aprender a ser uno mismo, sin Kindle, audiolibro ni tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
         "edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
         "formatos_disponibles",
+        "idioma",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ahora que eres sin forma, de Helen Hamilton, se sitúa cerca de Retorno por el lenguaje de transformación personal de ambos títulos. Ramón Cano usa una sola palabra, retorno, mientras que Helen Hamilton formula el cambio como ser sin forma.",
+      "texto": "Cuando el dolor se parece a casa: El lugar que aprendí a habitar: 01 (Autoayuda), de Alba Vega Miró, nombra el dolor y la casa en su título. Retorno, de Ramón Cano, pone el acento en encontrarse a uno mismo después de cambiar.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388225321"
+        "isbn-9791370633134"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d47fb05ce66d6c64",
+  "fuente_hash": "2996aa2bec0632bb",
   "origen": "meta-web"
 }

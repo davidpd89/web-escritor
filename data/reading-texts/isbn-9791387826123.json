@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sandra Goded Millán titula Conexión un trabajo de divulgación científica publicado por Caligrama. Las 368 páginas indican un desarrollo amplio de ese concepto, no una nota breve sobre la conexión. Su fecha del 24 de junio de 2026 lo sitúa como una salida reciente dentro de la divulgación científica en castellano.",
+      "texto": "Conexión, de Sandra Goded Millán, se presenta desde Caligrama como obra de ciencia en 368 páginas. Esa extensión y su inclusión en divulgación científica lo sitúan entre lectores adultos de ciencia, no en un formato breve de consulta. La fecha editorial es el 24 de junio de 2026.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
+        "autores",
         "editorial",
+        "categorias",
         "numero_paginas",
-        "fecha_publicacion",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caligrama pone el ISBN 9791387826123 en rústica y también en Kindle, en castellano. El ejemplar impreso del 24 de junio de 2026 tiene 368 páginas. Conexión no consta en tapa dura ni en audiolibro, así que la elección real queda entre papel en rústica y lectura digital.",
+      "texto": "Tapa blanda y Kindle son las dos opciones de Caligrama para Conexión, de Sandra Goded Millán. La impresa suma 368 páginas en castellano, fechada el 24 de junio de 2026 y con ISBN 9791387826123. El audiolibro no figura entre los formatos disponibles.",
       "evidencias": [
-        "editorial",
-        "isbn13",
         "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "idioma",
         "fecha_publicacion",
-        "numero_paginas",
-        "titulo"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El instinto de amar: La ciencia del sexo, la fidelidad y la conexión (Crecimiento personal) comparte con Conexión la palabra conexión y el enfoque científico. Frente a ese acotamiento al sexo y la fidelidad, el título de Sandra Goded Millán deja la conexión sin ese marco concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425373091"
       ]
     }
   ],

@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernanda García Lao firma Estación Saturno: 104 como narrativa contemporánea de 144 páginas. Candaya lo publicó el 2025-08-25, con Saturno y el 104 como marcas de colección y título. Es una novela breve frente a volúmenes contemporáneos de mayor extensión.",
+      "texto": "Estación Saturno: 104, de Fernanda García Lao, pertenece a la narrativa contemporánea y aparece vinculada editorialmente con las aventuras y el ensayo. El título incorpora la referencia a Saturno y la identificación 104. Candaya publica esta obra en castellano para lectores interesados en ficción literaria contemporánea.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
         "editorial",
-        "fecha_publicacion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "144 páginas en tapa blanda componen Estación Saturno: 104 dentro de Candaya. Fernanda García Lao consta con ISBN 9788418504846 y fecha 2025-08-25. No aparece Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Estación Saturno: 104 se presenta en tapa blanda y tiene 144 páginas. Candaya publica esta edición de Fernanda García Lao en castellano, con fecha editorial de 2025-08-25. El volumen conserva la identificación 104 junto al título.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
         "editorial",
-        "autores",
-        "isbn13",
+        "idioma",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las tres vidas de Cate Kay (VR), de Kate Fagan, permite comparar Estación Saturno: 104 con otra obra de título centrado en una construcción narrativa singular. La diferencia está en el motivo anunciado: Kate Fagan destaca las tres vidas de Cate Kay, mientras que Fernanda García Lao sitúa el foco en Estación Saturno. Esta última aparece clasificada como narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387601850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e29f72097d1a5d1e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

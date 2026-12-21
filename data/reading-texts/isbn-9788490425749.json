@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Margarita, una ratita que quiere ser reina, centra este relato de Raquel Caballero Sosa dentro de Cuentos Solidarios. Sus 52 páginas lo sitúan entre los cuentos infantiles breves, con el número 14 visible en el título.",
+      "texto": "La ratita Margarita quiere ser reina: 14 (Cuentos Solidarios) es un cuento infantil centrado en el deseo de Margarita de convertirse en reina. Raquel Caballero Sosa firma esta historia protagonizada por una ratita. El título lo identifica como el n.º 14 de Cuentos Solidarios, publicado por Universidad de las Palmas de Gran Canaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fechado el 15 de diciembre de 2025, el número 14 de Cuentos Solidarios consta solo en tapa blanda. Son 52 páginas en castellano bajo el sello Universidad de las Palmas de Gran Canaria, sin Kindle ni audiolibro registrados.",
+      "texto": "La ratita Margarita quiere ser reina: 14 (Cuentos Solidarios) tiene 52 páginas en tapa blanda. Universidad de las Palmas de Gran Canaria publica esta edición de Raquel Caballero Sosa en castellano. La fecha editorial es 2025-12-15 y el volumen pertenece a Cuentos Solidarios.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Barquito mágico (Mágicos Cuentos), de EDITORIAL Auxe, comparte con La ratita Margarita quiere ser reina: 14 (Cuentos Solidarios) su presentación como cuento con elementos imaginativos. La diferencia está en el motivo anunciado: Barquito mágico se centra en una embarcación fantástica, mientras que Raquel Caballero Sosa presenta a Margarita y su deseo de ser reina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789929827745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dd1116034aa103ba",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

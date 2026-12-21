@@ -4,39 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ivan Batlle firma La edad de oro de los videojuegos - Rústica (Look -Rústica), un título centrado en esa etapa de los videojuegos. Su encuadre editorial es el tiempo libre, no una guía de juego.",
+      "texto": "Mario, Link y Sonic sirven de punto de entrada a La edad de oro de los videojuegos, de Ivan Batlle. El libro reconstruye los comienzos de personajes y franquicias como Final Fantasy, Street Fighter y Metal Gear Solid. Su recorrido histórico se orienta tanto a quienes conocieron los salones recreativos como a lectores interesados en los orígenes del videojuego.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Redbook lo publica en tapa blanda con 232 páginas y en castellano. No consta Kindle ni audiolibro entre los formatos disponibles de esta edición.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Super Mario World, Final Fantasy VII, Street Fighter II y Sonic the Hedgehog figuran entre los ejemplos utilizados por Ivan Batlle para explicar etapas decisivas del videojuego. La obra recorre tres décadas de evolución de juegos, consolas y sagas. El enfoque combina historia del entretenimiento electrónico con referencias concretas a títulos y personajes.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edad de oro de los videojuegos - Rústica (Look -Rústica) se publica en tapa blanda, con 232 páginas en castellano. Redbook presenta esta edición de Ivan Batlle con el ISBN 9788410459380. Su fecha de publicación es el 2026-12-03.",
+      "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche cultura manga + anime, también de Ivan Batlle, comparte autor con La edad de oro de los videojuegos - Rústica (Look -Rústica), pero cambia videojuegos por manga y anime. Héroes, pioneros y leyendas del universo granota, de Jorge Hernández Madrid, lleva ese repaso de figuras a otro universo.",
+      "texto": "Estuche cultura manga + anime comparte con La edad de oro de los videojuegos - Rústica (Look -Rústica) la autoría de Ivan Batlle y el interés por manifestaciones de la cultura popular. El estuche se centra en manga y anime, mientras que La edad de oro de los videojuegos reconstruye los comienzos de personajes como Mario, Link y Sonic y de sagas como Final Fantasy y Metal Gear Solid.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410459311",
-        "isbn-9788409943951"
+        "isbn-9788410459311"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b18b81ac092b4d0",
-  "origen": "meta-web"
+  "fuente_hash": "169350d290c5b25a",
+  "origen": "copilot-web"
 }

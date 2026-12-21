@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atentamente pone la escritura cotidiana en el centro, con Blanca Lacasa como autora y NO FICCIÓN en el título. El placer de escribir a diario es el asunto anunciado, no una novela epistolar. Sus 216 páginas dan espacio a ese tema único.",
+      "texto": "Blanca Lacasa centra Atentamente: El placer de la escritura cotidiana (NO FICCIÓN) en la práctica diaria de escribir. Publicado por Libros del Ko, SLL el 19 de octubre de 2026, consta de 216 páginas en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Blanca Lacasa suma aquí 216 páginas en un impreso en tapa blanda. Libros del Ko, S.l.l. no ofrece Kindle ni tapa dura para Atentamente: El placer de la escritura cotidiana (NO FICCIÓN).",
+      "texto": "Tapa blanda es el único formato de Libros del Ko, S.l.l. recogido para Atentamente: El placer de la escritura cotidiana (NO FICCIÓN). Cuenta con 216 páginas en castellano y se identifica con el ISBN 9791387839529.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "edicion",
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Confesiones de un opiófilo: Diario póstumo (1992-2020) (NO FICCIÓN) comparte la escritura personal y cotidiana en forma de diario. Atentamente: El placer de la escritura cotidiana (NO FICCIÓN) se centra en el placer de escribir, no en un diario póstumo.",
+      "texto": "A diferencia de Confesiones de un opiófilo: Diario póstumo (1992-2020) (NO FICCIÓN), de Antonio Escohotado, articulado como diario póstumo entre 1992 y 2020, este ensayo se enfoca en la escritura cotidiana. Con Aduana: La historia real del policía que vendió el Estado al narcotráfico (No Ficción), de Brais Cedeira, coincide en la no ficción, pero se aleja del relato de investigación policial.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9788408319054",
         "isbn-9788467071580"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5cd18fe62a98fbe3",
-  "origen": "meta-web"
+  "fuente_hash": "0e194d1be0d7f4e3",
+  "origen": "gemini-web"
 }

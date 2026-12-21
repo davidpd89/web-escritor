@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788409914043",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien dedica tiempo libre a la fantasía y quiere una guía breve sobre el tema, como plantea Enfermo Fantasy de Gerard Guillén González. No encaja con quien busca novela histórica, thriller o un manual técnico ajeno a ocio y tiempo libre.",
+      "texto": "Gerard Guillén González titula Enfermo Fantasy un libro de ocio y aficiones en castellano, con 182 páginas. Fantasy marca el territorio anunciado, frente a aficiones deportivas o manualidades.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Enfermo Fantasy suma 182 páginas fáciles de consultar entre partidas y de prestar. En Kindle ocupa poco y se lleva en el móvil para repasar reglas o ideas sin cargar el libro.",
+      "texto": "182 páginas reúne Enfermo Fantasy en tapa blanda, edición de Gerard Guillén González. Kindle aparece como formato alternativo; no consta audiolibro.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un planeta para correr: Rutas y carreras tras las huellas de los exploradores. Un viaje por la historia y los diferentes ecosistemas del mundo (Otros deportes), de Jorge González de Matauco, se centra en correr. Enfermo Fantasy nombra Fantasy en lugar de una actividad deportiva.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387955489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1756428a9ba5dfdd",
+  "fuente_hash": "31c9ebc1e344804c",
   "origen": "meta-web"
 }

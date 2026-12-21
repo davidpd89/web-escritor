@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poesía breve en castellano firmada por Daniel Jimena González, pensada para lectores que buscan un poemario unitario de 158 páginas. Publicado el 2026-10-31 bajo el sello Daniel Jimena González, mantiene el foco en el verso sin desarrollo narrativo ni aparato crítico.",
+      "texto": "Daniel Jimena González firma Ephemeris Insani, un libro de poesía de 158 páginas en castellano. La extensión lo sitúa como un poemario amplio de un solo autor, no como una antología de varias voces.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El catálogo recoge Ephemeris Insani únicamente en tapa blanda, con 158 páginas editadas por Daniel Jimena González. Al no figurar edición digital ni audiolibro, la decisión se reduce a adquirir esa impresión en papel.",
+      "texto": "Ephemeris Insani, el poemario de Daniel Jimena González, se publica solo en tapa blanda y con el propio autor como editorial. Son 158 páginas en castellano, una extensión amplia para poesía, y no existe alternativa en Kindle ni en tapa dura para comparar. La fecha editorial es 2026-10-31, dato útil para distinguir esta edición de cualquier otra posterior.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Antología poética: 120 (Colección Literaria Ojo de Pez), de Ignacio Castellanos González, Ephemeris Insani presenta una entrega de Daniel Jimena González con 158 páginas y fecha 2026-10-31. También se aparta de Canciones (1990 / 2008), de Daniel Granado, al centrarse en un único lanzamiento reciente en vez de un recorrido musical fechado.",
+      "texto": "Donde duermen los inviernos, de Soledad González Vaquero, comparte con Ephemeris Insani el terreno poético y un título de imagen cerrada. La diferencia inmediata es la autoría y la extensión conocida aquí: Daniel Jimena González y 158 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "fecha_publicacion"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788477894421",
-        "isbn-9781409227274"
+        "isbn-9788412957259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0860826dc890f0f4",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El síndrome del bienestar, de Carl Cederström y André Spicer, se orienta a lectores adultos interesados en el ensayo y en cuestiones relacionadas con la economía y la autoayuda. Con 208 páginas, ofrece una extensión contenida dentro de la no ficción; no es una novela ni una obra de narrativa de entretenimiento.",
+      "texto": "Carl Cederström y André Spicer examinan El síndrome del bienestar en Gatopardo Ediciones. La clasificación reúne ensayo, economía y empresa y política y actualidad. El volumen suma 208 páginas en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El síndrome del bienestar puede leerse en tapa blanda o en Kindle. La edición física de Gatopardo Ediciones reúne 208 páginas en castellano y permite consultar el contenido en papel; Kindle ofrece la alternativa digital para llevar la lectura en un dispositivo compatible sin transportar el volumen.",
+      "texto": "Kindle y tapa blanda son las dos vías para El síndrome del bienestar, de Carl Cederström y André Spicer. Gatopardo Ediciones publica el impreso con 208 páginas en castellano y fecha 2026-09-14. No se ofrece tapa dura ni audiolibro. La decisión es entre ese ensayo impreso y su lectura en Kindle.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A toda máquina: China y la gran carrera por el futuro, de Dan Wang, también plantea un asunto contemporáneo en su título. El síndrome del bienestar se centra en el bienestar, mientras aquel se centra en China y el futuro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f8309788b50ab38",
-  "origen": "copilot-web"
+  "fuente_hash": "79dbff31d79b083d",
+  "origen": "meta-web"
 }

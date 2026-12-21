@@ -4,23 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores jóvenes interesados en las relaciones sentimentales y el enamoramiento dentro de la ficción. Su orientación romántica lo diferencia de las novelas juveniles centradas en aventuras o investigaciones criminales.",
+      "texto": "No me desees que me enamoro (Anderson), de Kala D. V., pertenece al romance juvenil. Su título plantea una relación entre el deseo y el enamoramiento, dentro de una obra vinculada a Anderson.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 294 páginas y permite conservar la novela como ejemplar físico o entregarla como regalo. La edición Kindle facilita la lectura durante desplazamientos y permite modificar el tamaño del texto.",
+      "texto": "No me desees que me enamoro (Anderson) se ofrece en tapa blanda y Kindle. La edición impresa de Manuela Collantes tiene 294 páginas en castellano y está firmada por Kala D. V.; Kindle constituye la alternativa digital de esta novela romántica juvenil.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No me desees que me enamoro (Anderson) comparte el interés por el enamoramiento con 31 días para enamorarte: Cada día, una carta (Destino Juvenil). La obra de Sophie Jomain anuncia desde su título una estructura basada en cartas diarias, mientras que la de Kala D. V. se presenta mediante una alusión directa al enamoramiento.",
+      "texto": "10 citas a ciegas (Ficción), de Ashley Elston, y No me desees que me enamoro (Anderson), de Kala D. V., permiten comparar dos planteamientos sobre las relaciones sentimentales. El primero anuncia una sucesión de citas sin conocimiento previo de la otra persona, mientras que el segundo plantea una tensión entre deseo y enamoramiento dentro del romance juvenil. La diferencia está en la situación afectiva que destaca cada título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -28,12 +34,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408312604"
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "07ab2cf2b055c5f2",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -1,32 +1,43 @@
 {
   "id": "isbn-9781021184856",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kempis Mariano, Ó Sea, Imitacion De La Inmaculada Virgen Maria..., de Canónigo Alemán, se dirige a lectores interesados en la espiritualidad mariana y la tradición religiosa cristiana. Sus 162 páginas ofrecen una extensión contenida para este tipo de lectura. Por su asunto devocional, no responde a la búsqueda de una novela de ficción o de un manual de historia general.",
+      "texto": "Kempis Mariano, Ó Sea, Imitacion De La Inmaculada Virgen Maria..., de Canónigo Alemán, se inscribe en historia y en religión y espiritualidad. El título pone el foco en la imitación de la Inmaculada Virgen Maria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kempis Mariano, Ó Sea, Imitacion De La Inmaculada Virgen Maria... está disponible en tapa blanda, en una edición de Legare Street Press de 162 páginas. El volumen permite realizar una lectura continuada o volver a pasajes concretos en papel. Su extensión facilita transportarlo y guardarlo sin necesitar el espacio de una obra religiosa de varios tomos.",
+      "texto": "Legare Street Press fecha su Kempis Mariano, Ó Sea, Imitacion De La Inmaculada Virgen Maria... el 2023-07-18, en tapa blanda. El volumen tiene 162 páginas en castellano y lleva el ISBN 9781021184856.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Quatro Libros De La Imitación De Christo Y Menosprecio Del Mundo también gira en torno a la imitación, aunque orientada a Christo y al menosprecio del mundo. Kempis Mariano desplaza ese modelo hacia la Inmaculada Virgen Maria.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021287076"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ec9ad252f50163f",
-  "origen": "copilot-web"
+  "fuente_hash": "3ebd32b1fb6aabdb",
+  "origen": "meta-web"
 }

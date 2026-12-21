@@ -4,31 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alambique, de Borja Iglesias Rodríguez, se presenta como una obra de relatos vinculada editorialmente a la narrativa juvenil. Su clasificación apunta a lectores interesados en la ficción breve. Platero CoolBooks publica este título en castellano.",
+      "texto": "Borja Iglesias Rodríguez reúne en Alambique un volumen breve de 74 páginas clasificado en relatos. La editorial lo incluye además en novela juvenil, dato que marca su público frente a un libro de cuentos para adultos.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alambique tiene 74 páginas en tapa blanda, en una edición de Platero CoolBooks. El volumen está publicado en castellano y firmado por Borja Iglesias Rodríguez. Su extensión corresponde a esta edición impresa de la obra.",
+      "texto": "74 páginas en tapa blanda componen Alambique, de Borja Iglesias Rodríguez, publicado por Platero CoolBooks el 2026-09-03. Con ISBN 9791388290688 y en castellano, no consta Kindle ni tapa dura para este volumen breve.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma",
-        "autores"
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Relatos, historias y cuentos para después de Semana Santa, de Javier Torres, anuncia piezas breves ligadas a Semana Santa, frente al título único Alambique. La última noche de Hipatia, de Eduardo Vaquerizo Rodríguez, centra su título en Hipatia y en una noche concreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388290770",
+        "isbn-9788498890303"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bee41998f24fe31b",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

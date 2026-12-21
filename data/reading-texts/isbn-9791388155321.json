@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diálogos con mi yegua (Crecimiento personal), de Marta Prieto Asiron, encaja con quien busca desarrollo personal vinculado a la relación con animales y al tiempo libre. No encaja con quien espera una novela o un manual técnico sobre equitación, porque la obra se encuadra en autoayuda y ocio.",
+      "texto": "La relación cotidiana con una yegua sirve como eje de reflexión en Diálogos con mi yegua (Crecimiento personal), libro de Marta Prieto Asiron que cruza Desarrollo personal y tiempo libre. Sus 162 páginas publicadas por Kolima el 2026-09-14 se dirigen a lectores interesados en el vínculo ecuestre aplicado al crecimiento interior.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 162 páginas se leen cómodas en casa y quedan bien como préstamo o regalo. En Kindle, el mismo texto de Marta Prieto Asiron se lleva entero en el móvil para consultas breves.",
+      "texto": "Kolima ofrece Diálogos con mi yegua (Crecimiento personal) en tapa blanda, con 162 páginas, y en Kindle. La elección entre ambas ediciones depende de si se prefiere el ejemplar físico fechado el 2026-09-14 o la versión electrónica sin paginación impresa.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Hope: Cómo los perros sin hogar me enseñaron el significado de la vida (Crecimiento personal), de Niall Harbison, aquí el vínculo animal parte de una yegua en el entorno de Marta Prieto Asiron. También se separa de El límite te lo pones tú (Crecimiento personal), de Alex Roca Campillo, al articular el relato en torno al diálogo ecuestre en lugar de una trayectoria deportiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425356841",
+        "isbn-9791387662349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9e286d74af8945df",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

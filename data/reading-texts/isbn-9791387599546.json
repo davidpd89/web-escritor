@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La escalera de agua: 229, de Abraham García, combina una clasificación de fantasía con su presencia en la narrativa juvenil y contemporánea. Sus 256 páginas ofrecen una extensión intermedia para lectores de estas modalidades narrativas. Quien busque una obra de no ficción o un ensayo histórico encontrará aquí una propuesta de género distinta.",
+      "texto": "Abraham García reúne en La escalera de agua: 229 un conjunto de piezas breves en castellano con 256 páginas bajo el sello Reino de Cordelia. Su presencia en el catálogo encaja con lectores de cuentos que aceptan el cruce entre fantasía, narrativa contemporánea y registros cercanos a la novela juvenil.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "idioma",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 256 páginas de La escalera de agua: 229 se publican en tapa blanda bajo el sello Reino de Cordelia. Esta edición permite leer la obra en papel y llevarla sin depender de batería o pantalla. Su extensión es menor que la de muchas novelas largas, un dato útil para calcular el tiempo de lectura.",
+      "texto": "Reino de Cordelia S.l. edita este título en tapa blanda con 256 páginas. Sin alternativa digital ni cartón en el catálogo actual, la lectura queda ligada a esa edición en rústica fechada el 14 de septiembre de 2026.",
       "evidencias": [
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Biblioteca Pública (Otras Latitudes), de Ali Smith, La escalera de agua: 229 se presenta como un volumen unitario de 256 páginas sin el marco de colección que identifica a aquella. Frente a Señor Kafka: y otros cuentos (Otras Latitudes), de Bohumil Hrabal, ambos se sostienen en la forma breve, aunque el libro de Abraham García se registra en Reino de Cordelia S.l.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "edicion"
+      ],
+      "enlaces": [
+        "isbn-9788410200609",
+        "isbn-9788419320797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37de638e23bb15e0",
-  "origen": "copilot-web"
+  "fuente_hash": "b4d25c68a4c6ecc6",
+  "origen": "gemini-web"
 }

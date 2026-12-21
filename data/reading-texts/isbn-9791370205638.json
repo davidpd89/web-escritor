@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Areli Gándara, la Juancaballo de Santocristo, vive sola en una cueva bajo el monte Aznaitín y se niega a ir a una residencia. Lucía, trabajadora social, llega para gestionar ese ingreso forzoso en 128 páginas.",
+      "texto": "Quienes buscan una ficción rural donde el aislamiento y el mito tensionan lo cotidiano tienen en Juancaballo: XXVI Premio de Novela Rural Diputación de Córdoba una pieza breve de 128 páginas. Luisa González sitúa el conflicto en Santocristo, junto al monte Aznaitín, con un giro psicológico en torno a la cordura.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Duendes invisibles y visitas nocturnas de Juancaballo, mitad hombre y mitad caballo, mezclan realidad y mito en la sierra. Félix, el médico de la zona, ayuda a Lucía mientras crecen amenazas inexplicables.",
-      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Areli Gándara en su cueva de Santocristo y Lucía intentando su ingreso en una residencia ocupan solo 128 páginas en tapa blanda de Almuzara. Kindle es la alternativa a Juancaballo: XXVI Premio de Novela Rural Diputación de Córdoba, de Luisa González, sin tapa dura ni audiolibro entre los formatos.",
+      "modulo": "encaje_documentado",
+      "texto": "La premisa enfrenta el intento de trasladar a una residencia a Areli Gándara con la resistencia de su cueva y las leyendas locales. Ese choque entre trámite institucional y creencias arcaicas sostiene una narrativa de tono sombrío y raíz regional.",
       "evidencias": [
         "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Almuzara edita 128 páginas en tapa blanda y suma versión Kindle en este catálogo. La edición impresa reúne el relato de 128 páginas en un único cuaderno, mientras que Kindle ofrece alternativa digital con idéntica publicación del 10 de noviembre de 2026.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El doble, centrado en el desdoblamiento de un individuo, Juancaballo: XXVI Premio de Novela Rural Diputación de Córdoba ancla la duda sobre la percepción en un pueblo y una cueva concretos. Con El libro lleno comparte el cruce entre memoria y ficción, aunque aquí el conflicto nace del ingreso forzoso de la anciana.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491058571",
+        "isbn-9791387596835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1931e1dea343f8ca",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

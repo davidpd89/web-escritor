@@ -1,34 +1,45 @@
 {
   "id": "isbn-9788426740892",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miquel Capó Dolz convierte las mates en juego de palabras con Mate a las mates, incluido por Marcombo en tiempo libre. Sus 148 páginas lo sitúan como libro de ocio centrado en matemáticas, a juzgar por el título. No es un manual escolar presentado como tal, sino una propuesta de tiempo libre.",
+      "texto": "Un tablero de 64 casillas sostiene los 120 retos de Miquel Capó Dolz, sin necesidad de saber jugar al ajedrez. Hay rompecabezas visuales, geometría, ilusiones ópticas, estrategia ganadora y desafíos con piezas, para jóvenes y adultos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marcombo publica Mate a las mates, de Miquel Capó Dolz, solo en Tapa blanda. Son 148 páginas en castellano. Para este título de tiempo libre no consta otra encuadernación.",
+      "texto": "Marcombo presenta Mate a las mates, de Miquel Capó Dolz, en tapa blanda con 148 páginas. Dentro caben 120 retos sobre un tablero de 64 casillas, con geometría, ilusiones ópticas, piezas de ajedrez y la información necesaria en cada problema. La edición en castellano tiene fecha editorial 2027-01-21.",
       "evidencias": [
         "editorial",
         "titulo",
         "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial",
         "idioma",
-        "sinopsis_editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El enigma de tu pareja: 60 juegos y retos para poneros a prueba se juega de dos en dos con lógica, música, memoria y creatividad, frente a los 120 retos de tablero de Miquel Capó Dolz. 80 crímenes imposibles de resolver (FUERA DE ESCENA) cambia las casillas por misterios al estilo de Agatha Christie.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388015816",
+        "isbn-9788408330615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d70d4121419663d",
+  "fuente_hash": "b0b57b44cbfe1ae6",
   "origen": "meta-web"
 }

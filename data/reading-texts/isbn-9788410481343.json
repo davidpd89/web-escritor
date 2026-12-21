@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alice, encerrada en una casa señorial en la Inglaterra de 1546, protagoniza El libro de los días (Narrativa histórica). Francesca Kay cruza su matrimonio y la capilla funeraria de su marido con la prohibición de misas en latín e imágenes.",
+      "texto": "Inglaterra, 1546: Alice vive en una casa señorial mientras su marido enfermo manda construir una capilla funeraria. Francesca Kay cruza esa clausura doméstica con la prohibición de misas en latín e imágenes en las iglesias.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "1546 y la muerte del rey Enrique VIII marcan el cambio que rodea a Alice en El libro de los días (Narrativa histórica). La capilla funeraria crece mientras en el pueblo se prohíben reliquias e imágenes en las iglesias.",
+      "texto": "La capilla va tomando forma mientras en el pueblo cambian reliquias, imágenes y misas en latín. La muerte de Enrique VIII marca el punto en que el mundo exterior cambia para siempre.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "320 páginas en tapa blanda y versión en Kindle ofrece Libros de Seda, con fecha 2026-12-01. El libro de los días (Narrativa histórica), de Francesca Kay, no consta en audiolibro. Ambas opciones recogen en castellano la historia de Alice en 1546.",
+      "texto": "320 páginas suma el impreso en tapa blanda de Libros de Seda, fechado el 2026-12-01. También consta Kindle para la novela de Francesca Kay ambientada en la Inglaterra de 1546, con Alice y la capilla funeraria de su marido.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "editorial",
         "fecha_publicacion",
-        "titulo",
-        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La guerra de las tres reinas (Novela histórica) presenta una corona en disputa. El libro de los días (Narrativa histórica) se queda en la casa de Alice, su capilla funeraria y la Inglaterra de 1546.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425376887"
       ]
     }
   ],

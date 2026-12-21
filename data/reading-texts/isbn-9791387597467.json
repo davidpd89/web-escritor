@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tierra de nieve y cenizas (El Pasaje de los Panoramas) encaja con lectores adultos interesados en la novela histórica y el misterio. Sus 304 páginas permiten situarla entre las novelas de extensión media; quien busque una lectura infantil o centrada en el romance encontrará una orientación temática distinta.",
+      "texto": "Petra Rautiainen firma Tierra de nieve y cenizas dentro de El Pasaje de los Panoramas, en Errata naturae. Está clasificado en novela histórica y en misterio y thriller. Sus 304 páginas marcan una novela de extensión media-larga.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 304 páginas de Tierra de nieve y cenizas (El Pasaje de los Panoramas) se presentan en tapa blanda, publicada por Errata naturae. Es una edición física en castellano, apropiada para quien prefiera leer en papel y conservar el volumen en su biblioteca.",
+      "texto": "Errata naturae lo ofrece en tapa blanda con 304 páginas. No consta otro formato para Tierra de nieve y cenizas (El Pasaje de los Panoramas).",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cielo rojo sobre Glasgow (Serie Joseph Gunner 1) (Andanzas), de Alan Parks, también anuncia un lugar bajo un cielo marcado. Tierra de nieve y cenizas pone nieve y cenizas en el título, frente al cielo rojo sobre Glasgow.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411077958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c106990eeaec54e1",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

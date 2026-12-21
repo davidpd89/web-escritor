@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En ruta sin cobertura, de María del Rosario Martín Muñoz, pertenece a la poesía. El título combina la idea de desplazamiento con la ausencia de cobertura, una imagen que define su presentación literaria. Con M de Mujer Editorial publica esta obra dentro del ámbito poético.",
+      "texto": "María del Rosario Martín Muñoz titula su poemario En ruta sin cobertura. Quien lee poesía breve en extensión, 104 páginas, tiene aquí esa imagen de ruta y falta de cobertura como puerta de entrada.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En ruta sin cobertura reúne 104 páginas en tapa blanda. Con M de Mujer Editorial publica esta obra de María del Rosario Martín Muñoz en castellano, con fecha editorial de 2026-10-01. La edición corresponde al ISBN 9791388226267.",
+      "texto": "104 páginas en tapa blanda reúne En ruta sin cobertura, de María del Rosario Martín Muñoz. Con M de Mujer Editorial publica en castellano este libro de poesía, fechado el 2026-10-01. La tapa blanda es el formato disponible para este poemario.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
+        "titulo",
         "autores",
+        "editorial",
         "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alguna perla para un rosario, de María Goñi, comparte el terreno poético del libro de María del Rosario Martín Muñoz. La imagen central cambia: una perla para un rosario frente a una ruta sin cobertura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388508905"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a7262ec670719164",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

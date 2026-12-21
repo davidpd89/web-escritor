@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788419052704",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en arte y diseño que siguen el trabajo de Montserrat Soto y buscan un libro de 246 páginas en esa línea. Quien espere novela histórica o una guía práctica de técnicas artísticas no encontrará ese enfoque en Sin derecho a retorno no right OF Return.",
+      "texto": "Montserrat Soto firma Sin derecho a retorno no right OF Return, un título bilingüe publicado por Cendeac Editorial. Su clasificación en arte y diseño orienta la lectura hacia quien sigue publicaciones de ese ámbito.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Sin derecho a retorno no right OF Return reúne 246 páginas, un formato habitual para catálogos y libros de arte de Cendeac Editorial. Al estar solo en tapa blanda, es la opción para lectura en mesa y para conservar como material de consulta visual.",
+      "texto": "Montserrat Soto publica Sin derecho a retorno no right OF Return con Cendeac Editorial en un volumen en castellano de 246 páginas en tapa blanda. Para este título de arte y diseño, los formatos disponibles se limitan a esa edición impresa, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Quién hace todo esto?: Generación de patrimonio contemporáneo: 4 (Vegap Contextos) trata la generación de patrimonio contemporáneo desde varias firmas. Montserrat Soto presenta en cambio una obra firmada en solitario, Sin derecho a retorno no right OF Return.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399112252"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b94eb46a7d217acc",
+  "fuente_hash": "aa0df805d0b5bfa2",
   "origen": "meta-web"
 }

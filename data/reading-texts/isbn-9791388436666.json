@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Álvaro y sentirse diferente dan título a este libro infantil de Adrián Gras-Velázquez, dentro de MEVES. Tiene 40 páginas en castellano, extensión de álbum para leer de una sentada con infancia. El asunto anunciado no es una aventura externa, sino cómo se siente Álvaro.",
+      "texto": "Adrián Gras-Velázquez centra Álvaro se siente diferente (MEVES) en un protagonista que se siente diferente, según el título. Son 40 páginas infantiles fechadas el 2026-11-02 en Babidi-bú.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "40 páginas en tapa dura tiene Álvaro se siente diferente (MEVES), de Adrián Gras-Velázquez. Babidi-bú lo edita en castellano. La opción disponible es ese álbum rígido de MEVES, sin tapa blanda recogida.",
+      "texto": "Álvaro se siente diferente (MEVES), de Adrián Gras-Velázquez, sale en Babidi-bu Libros el 2026-11-02. Consta solo en tapa dura en castellano, identificado por 9791388436666. Suma 40 páginas y se incluye en infantil y juvenil, sin Kindle recogido.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
         "autores",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Azuri (Meves), de Tamara de Martín, comparte la marca Meves y un nombre propio como título. Álvaro se siente diferente (MEVES), de Adrián Gras-Velázquez, añade el conflicto en el propio título: Álvaro se siente diferente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388310287"
       ]
     }
   ],

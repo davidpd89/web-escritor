@@ -1,29 +1,48 @@
 {
   "id": "isbn-9788409908905",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia oboe y sigue un método activo por volúmenes; el título lo identifica como el Volumen 3, así que requiere base previa. Quien busque una primera toma de contacto con el instrumento o un libro de repertorio general no encontrará aquí su punto de partida.",
+      "texto": "Sirve a estudiantes y docentes de oboe que trabajan el tercer volumen de un método práctico. Andrés Parada Calero reúne 96 páginas en Ediciones Oboeprofe, publicadas el 11 de septiembre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, OBOTEANDO: Método activo para oboe. Volumen 3 tiene 96 páginas, un tamaño que funciona en atril y en clase y permite anotar. Al estar disponible solo en tapa blanda de Ediciones Oboeprofe, esa es la opción para estudio y transporte.",
+      "texto": "Solo aparece Tapa blanda en la edición Tapa blanda · Ediciones Oboeprofe, editada por Ediciones Oboeprofe. Reúne 96 páginas en castellano, con publicación el 2026-09-11 e ISBN 9788409908905.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "formato_edicion",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Cartografías de la educación artística, de Alejandra Orbeta, ofrece un método instrumental acotado al oboe en su tercer volumen. Frente a Apuntes de diseño de interiores: Principios básicos de escalas, espacios, colores y más, de Irina MONTES Montes de Oca, prioriza la práctica musical frente a la teoría espacial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789587713718",
+        "isbn-9789563573374"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4a5e7c827d2145f",
-  "origen": "meta-web"
+  "fuente_hash": "44b21c6977be49e0",
+  "origen": "gemini-web"
 }

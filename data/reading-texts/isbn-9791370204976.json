@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alfonso Fernández Zamorano centra este volumen en el origen y la historia de la Fundación Emet Arco Iris. Quien busque un relato de no ficción vinculado a la trayectoria institucional de esta entidad encontrará aquí el marco biográfico que recoge Almuzara. Su publicación data del 2026-10-20 dentro de Biografías y memorias.",
+      "texto": "Origen e historia de la Fundación Emet Arco Iris es el asunto de Donde aún nadie miraba, de Alfonso Fernández Zamorano. Memorias y biografías enmarca un relato institucional de 298 páginas, centrado en una fundación concreta y no en una vida individual. Quien sigue la trayectoria de la Fundación Emet Arco Iris tiene aquí su historia de origen.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre Tapa blanda y Kindle, la edición impresa de Almuzara reúne 298 páginas en castellano. El catálogo registra también la opción digital en Kindle sin alterar el ISBN 9791370204976.",
+      "texto": "Almuzara ofrece Donde aún nadie miraba en tapa blanda, con 298 páginas, y también en Kindle. La duda queda entre el tomo impreso de la Fundación Emet Arco Iris y su edición Kindle.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sor Patrocinio: Biografía de una monja extraordinaria e incómoda (Memorias y biografías), de Cristina María Ruiz-Alberdi Fernández, comparte colección y se centra en una persona. Donde aún nadie miraba, de Alfonso Fernández Zamorano, se centra en el origen de la Fundación Emet Arco Iris.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370202958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "779117eb194e53cb",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

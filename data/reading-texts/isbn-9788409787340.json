@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antoni Rico Garcia titula Congost, una sola palabra, una obra clasificada en autoayuda y narrativa contemporánea. Ese cruce es el dato clave para decidir, porque no se presenta solo como novela ni solo como autoayuda. Con 290 páginas en castellano, queda en una extensión media para ambas lecturas.",
+      "texto": "Congost, de Antoni Rico Garcia, pertenece a la narrativa contemporánea y aparece vinculada editorialmente a la autoayuda. Su clasificación combina ficción literaria con una orientación relacionada con el desarrollo personal. Rebel publica esta obra en castellano.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial",
-        "numero_paginas",
+        "editorial",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rebel publica Congost en tapa blanda, fechado el 2026-02-01. Son 290 páginas en castellano y es el único formato disponible, sin Kindle ni tapa dura en la lista. Para Antoni Rico Garcia, la referencia física es ese volumen blando de Rebel.",
+      "texto": "Congost cuenta con 290 páginas y encuadernación en tapa blanda. Rebel publica esta edición de Antoni Rico Garcia en castellano, con fecha editorial de 2026-02-01. El volumen corresponde a una obra clasificada como narrativa contemporánea.",
       "evidencias": [
-        "editorial",
-        "edicion",
         "titulo",
-        "fecha_publicacion",
+        "autores",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "autores"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando todo acaba, de Mario Abril, permite comparar Congost con otra obra cuyo título plantea una situación de cambio o final. La diferencia está en la referencia elegida: Mario Abril destaca el momento en que todo acaba, mientras que Antoni Rico Garcia presenta su obra bajo el título Congost. Esta última aparece clasificada como narrativa contemporánea y vinculada editorialmente a la autoayuda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387657840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "917118b49f6dd0c1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

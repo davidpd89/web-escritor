@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan aventuras en castellano dentro de infantil y juvenil y siguen la serie Natura en letras, desde la entrega que el título identifica como el n.º 2 en El secreto en el río: 2 (Natura en letras). No encaja con quien espera una novela larga para adultos, porque consta de 46 páginas y la editorial la sitúa en aventuras, infantil.",
+      "texto": "Carla Tabora firma una aventura infantil de 46 páginas titulada El secreto en el río: 2 (Natura en letras). El título lo identifica como el n.º 2, así que conviene comprobar el orden dentro de Natura en letras antes de entregarlo a un lector infantil.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El único formato disponible es Tapa dura, con 46 páginas de El secreto en el río: 2 (Natura en letras) de Carla Tabora editado por Tiliabooks. Esa encuadernación aguanta el uso repetido en casa o biblioteca y funciona como regalo, sin alternativa en Kindle o audiolibro recogida en esta ficha.",
+      "texto": "Tiliabooks edita el 2026-09-10 El secreto en el río: 2 (Natura en letras) en tapa dura, con 46 páginas en castellano. Su ISBN 9791399184747 corresponde a esa única presentación infantil de Carla Tabora, sin tapa blanda ni Kindle registrados.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
         "numero_paginas",
+        "idioma",
+        "isbn13",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La letra B desaparece: 1 (Letras con cuento), de Carla Tabora, comparte autora con El secreto en el río: 2 (Natura en letras). Cambian la colección y el foco: Letras con cuento frente a Natura en letras y un río en el título.",
+      "evidencias": [
         "titulo",
         "autores",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412635881"
       ]
     }
   ],

@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arterial: 105 pertenece a la narrativa contemporánea y está firmado por María José Galé Moyano. El título incorpora la numeración 105 y corresponde a una obra de 176 páginas, situada editorialmente dentro de la ficción contemporánea para adultos.",
+      "texto": "Arterial: 105, de María José Galé Moyano, pertenece a la narrativa contemporánea. El título introduce una referencia arterial como elemento identificador de la obra y añade la numeración 105. Candaya publica esta edición en castellano para lectores interesados en ficción literaria contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Arterial: 105 tiene 176 páginas en tapa blanda y pertenece a la narrativa contemporánea. Candaya publica esta edición en castellano de la obra de María José Galé Moyano. El título incorpora el número 105, que permite identificar el volumen concreto junto con su editorial y encuadernación.",
+      "texto": "Arterial: 105 cuenta con 176 páginas y encuadernación en tapa blanda. Candaya publica esta edición de María José Galé Moyano en castellano, con fecha editorial de 2025-10-06. El volumen conserva la identificación 105 junto al título.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A pesar de todo, yo, de María Macarena Clavería Mayoral, permite comparar Arterial: 105 con otra obra cuyo título remite a una dimensión personal. La diferencia está en la imagen utilizada: María Macarena Clavería Mayoral destaca la afirmación del yo, mientras que María José Galé Moyano recurre al término arterial. Arterial pertenece a la narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388508554"
       ]
     }
   ],

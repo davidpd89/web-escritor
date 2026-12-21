@@ -4,40 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Versátil reúne poesía de MJ Escosura en un volumen breve de 58 páginas. Quien busca un poemario contemporáneo en castellano encuentra aquí una lectura corta frente a antologías extensas.",
+      "texto": "Versátil, de MJ Escosura, es poesía en 58 páginas, una extensión muy inferior a la de una novela. Diversidad Literaria lo publicó el 2026-10-15 en castellano. Quien busque poemas reunidos en un volumen corto encuentra aquí ese formato editorial preciso.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Versátil, de MJ Escosura, sale solo en tapa blanda con Diversidad Literaria. Son 58 páginas en castellano para un poemario, de modo que la decisión no es entre encuadernaciones, sino si se busca un libro de poesía de esa extensión. No figuran tapa dura, Kindle ni audiolibro.",
+      "texto": "Diversidad Literaria SL consta en la edición en tapa blanda de Versátil, de 58 páginas. Su publicación es del 2026-10-15, con idioma es. Kindle y audiolibro no forman parte de los formatos disponibles.",
       "evidencias": [
+        "edicion",
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "fecha_publicacion",
         "idioma",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alguna perla para un rosario, de María Goñi, y Lucha y huida, de Aiora Arrese Ayerbe, son otros poemarios breves del catálogo frente a Versátil, de MJ Escosura. Antología poética: 120 (Colección Literaria Ojo de Pez) se separa por su carácter de antología y por pertenecer a Colección Literaria Ojo de Pez.",
+      "texto": "Lucha y huida comparte el terreno poético y un título construido con dos sustantivos en tensión. Versátil, de MJ Escosura, se presenta en cambio con una sola palabra como título y 58 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388508905",
-        "isbn-9791388508998",
-        "isbn-9788477894421"
+        "isbn-9791388508998"
       ]
     }
   ],

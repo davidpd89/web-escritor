@@ -4,45 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Anda, mira!, firmado por Miguel Alcantud Rubio, se inscribe en biografías y memorias con 130 páginas. Resulta adecuado para lectores que buscan recuerdos breves y directos en castellano sin el peso de una crónica enciclopédica. El sello Letrame respalda esta entrega publicada el 2026-12-01.",
+      "texto": "¡Anda, mira! cuenta en primera persona la vida de Miguel Alcantud Rubio, marcada por la ceguera, una lesión cerebral y su relación con la música. El relato combina recuerdos de infancia, dificultades de integración escolar y experiencias cotidianas con humor. Interesa especialmente a lectores de memorias personales sobre discapacidad y autonomía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La escolarización de Miguel Alcantud Rubio, el apoyo de sus padres y su aprendizaje musical articulan ¡Anda, mira!. El autor recuerda cómo empezó a tocar de oído a los tres años, su acercamiento al piano y su incorporación a una banda. También relata situaciones de aislamiento escolar y la compañía de sus perros, con una voz cercana y humorística.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son los soportes indicados para ¡Anda, mira!, de Miguel Alcantud Rubio. La edición física de Letrame consta de 130 páginas en castellano, en tanto que Kindle ofrece la versión electrónica.",
+      "texto": "¡Anda, mira! cuenta con una edición de 130 páginas en tapa blanda y una versión Kindle. La edición impresa corresponde a Letrame Grupo Editorial y está publicada en castellano. Ambas opciones corresponden al libro de Miguel Alcantud Rubio.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los lugares que dejamos, de Juanlu Ruiz guarda cercanía con ¡Anda, mira! por apoyarse en la memoria personal y los espacios vividos. En oposición a Cartas a Rufina: Otra mirada sobre el cáncer, de Silvina Fridman, el libro de Miguel Alcantud Rubio no se organiza en torno a la correspondencia epistolar.",
+      "texto": "25 años a ciegas, de Enrique Martín Marín, comparte con ¡Anda, mira! el interés por las experiencias personales relacionadas con la pérdida o ausencia de visión. Enrique Martín Marín plantea una situación de ruptura y reconstrucción vital, mientras Miguel Alcantud Rubio relata una ceguera presente desde su nacimiento prematuro, junto con su aprendizaje musical y sus recuerdos escolares.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370633233",
-        "isbn-9791370675745"
+        "isbn-9791388424601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c788a23a78b5476",
-  "origen": "gemini-web"
+  "fuente_hash": "4d9d66e005ac43c7",
+  "origen": "copilot-web"
 }

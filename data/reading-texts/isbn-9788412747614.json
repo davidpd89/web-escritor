@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en conocer la historia a través de la trayectoria de sus protagonistas y del ejercicio de responsabilidades políticas. Su atención al marqués de la Ensenada responde a una búsqueda biográfica más que al interés por una panorámica histórica general.",
+      "texto": "La figura histórica del marqués de la Ensenada centra El marqués de la Ensenada: El secretario de todo: 5 (Historia y pensamiento), de José Luis Gómez Urdáñez. La obra combina el enfoque biográfico con la historia y pertenece a la colección Historia y pensamiento; el título la identifica como el n.º 5.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 264 páginas en castellano y permite combinar la lectura continuada con consultas posteriores. El soporte físico facilita señalar pasajes y añadir anotaciones durante el estudio de la figura histórica.",
+      "texto": "El marqués de la Ensenada: El secretario de todo: 5 (Historia y pensamiento) cuenta con 264 páginas en tapa blanda. Punto de Vista Editores publica esta edición en castellano, identificada mediante el ISBN 9788412747614.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro, comparte con El marqués de la Ensenada: El secretario de todo: 5 (Historia y pensamiento) el interés por una figura histórica concreta. James Shapiro delimita su estudio a un año de William Shakespeare; José Luis Gómez Urdáñez presenta al marqués de la Ensenada desde su condición de secretario, sin limitar el título a un año específico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9db2acd119352370",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

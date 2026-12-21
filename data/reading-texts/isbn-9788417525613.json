@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Engaños (OZ MAXI), de A. G. Howard, combina fantasía y romance en clave juvenil a lo largo de 360 páginas. Quien busca realismo contemporáneo sin elementos fantásticos o una lectura infantil breve no encajará con esa propuesta.",
+      "texto": "Juvenil y con cruce de fantasía y romance, Engaños (OZ MAXI) se dirige a quienes buscan romantasy en castellano. A. G. Howard firma este volumen publicado por Oz Editorial el 2022-04-06.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Papel en tapa blanda es la única opción para sus 360 páginas, suficiente para leer en casa y guardar en la estantería. Su extensión pide sesiones seguidas más que lecturas sueltas de pocos minutos.",
+      "texto": "Oz Editorial ofrece Engaños (OZ MAXI) únicamente en tapa blanda de 360 páginas, con la referencia de formato OZ MAXI en la portada. El catálogo no recoge edición en tapa dura ni versión electrónica para la obra de A. G. Howard, fechada el 2022-04-06.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con el cruce de fantasía y romance como punto de contacto, Belle Morte 1 - Belle Morte: Fantasía, romance y vampiros (Wattpad), de Bella Higgin, se acerca en tono a Engaños (OZ MAXI). Crowntide (Lightlark 4) (Sin límites), de Alex Aster, se aparta por pertenecer a una numeración de serie explícita.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419085603",
+        "isbn-9791387741273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "68fd6f88ada9fe99",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

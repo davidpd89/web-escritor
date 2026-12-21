@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Protección de datos en formato vademecum práctico define el uso de este volumen de Departamento de Documentación Iberley. Su extensión lo sitúa como obra de consulta sobre esa materia concreta.",
+      "texto": "Protección de datos articula este vademécum práctico de Departamento de Documentación Iberley, pensado para delegados de protección de datos, cumplimiento normativo y asesoría jurídica. Su volumen de 774 páginas responde a consultas amplias sobre la materia más que a una introducción breve. No encaja con quien busque un manual de otra rama ajena al tratamiento de datos.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "774 páginas en castellano, con fecha del 1 de enero de 2026, forman el vademecum práctico de protección de datos de Departamento de Documentación Iberley. Colex lo publica solo en tapa blanda, una extensión muy superior a las guías Paso a paso de su catálogo afín.",
+      "texto": "Tapa blanda es la única presentación disponible para este vademécum de Colex, con 774 páginas en castellano. Su extensión de 774 páginas lo sitúa como obra de consulta voluminosa dentro del sello Colex. No dispone de ediciones en tapa dura, formato Kindle ni audiolibro.",
       "evidencias": [
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial",
-        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Vademecum | CONTRATACIÓN PÚBLICA: Vademecum práctico de contratación pública 2026, de Departamento de Documentación Iberley, comparte el planteamiento de consulta enciclopédica y el año 2026, pero cambia el objeto hacia licitaciones y contratos públicos. Frente a Vademecum | IVA: Vademecum práctico IVA 2026, mantiene la firma de Colex y el esquema de vademécum, aunque se aparta de la tributación indirecta.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
         "editorial",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370118235",
+        "isbn-9791370117382"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af310acee010231c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

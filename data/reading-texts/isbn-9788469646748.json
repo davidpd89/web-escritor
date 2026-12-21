@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 32 páginas y propuesta de libro y puzle, Giles Andreae plantea un título infantil pensado para quienes buscan lectura compartida con componente manipulativo. El título indica su orientación a partir de 3 años mediante etiquetas de pop-ups y juegos táctiles.",
+      "texto": "3 años es la edad que marca el título para Las jirafas no pueden bailar de Giles Andreae. Editorial Bruño lo coloca entre manipulativos para tocar, jugar y pintar, con libro y puzle en la misma propuesta. Un niño de esa edad que ya manipula piezas encuentra cuento y actividad unidos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El juego combina la lectura de las 32 páginas con el montaje del puzle y los recursos manipulativos que acompañan a la edición. Editorial Bruño presenta este volumen en castellano para alternar páginas con elementos de tocar y desplegar.",
+      "texto": "Leer y montar se alternan: las 32 páginas cuentan lo de las jirafas y el puzle prolonga la actividad con las manos. POP-UPS y manipulativos, citados en el título, indican que también hay elementos para tocar, jugar y pintar. Giles Andreae firma una propuesta de Editorial Bruño pensada desde los 3 años.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es la única encuadernación registrada para esta edición de Editorial Bruño, con 32 páginas en castellano. El formato reúne el texto y el componente de puzle en una sola entrega impresa.",
+      "texto": "Bruño presenta el conjunto en tapa dura, con 32 páginas en castellano y fecha 2026-10-08. Libro y puzle vienen unidos en esa misma edición de Giles Andreae, no como piezas separadas. La tapa dura es el dato físico que acompaña a un manipulativo para tocar, jugar y pintar.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un concurso monstruoso: ¡Con fichas de los personajes para jugar! (Castellano - A PARTIR DE 3 AÑOS - MANIPULATIVOS (LIBROS PARA TOCAR, JUGAR Y PINTAR), POP-UPS - Otros libros) también es manipulativo desde los 3 años. Allí se juega con fichas de personajes; aquí el añadido es un puzle sobre jirafas que no pueden bailar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788469646823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a023688713d49a23",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

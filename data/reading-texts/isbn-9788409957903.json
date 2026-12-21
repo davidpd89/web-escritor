@@ -4,38 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Timothy Clarton protagoniza el título junto al secreto de Sungard en la novela de Christian Rowan. Sus 305 páginas combinan aventura y fantasía alrededor de ese secreto.",
+      "texto": "Timothy Clarton tiene diez años y protagoniza una aventura fantástica construida alrededor de su capacidad para detectar patrones y anomalías. La búsqueda de su padre desaparecido lo lleva desde Madrid hasta Sungard, donde deberá superar pruebas junto a Max y Claire. El conflicto combina misterio familiar, amistad y aprendizaje mágico.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los portales y las alteraciones temporales sostienen la fantasía de Timothy Clarton y El secreto de Sungard. Christian Rowan parte de una entrada subterránea en Madrid para introducir Sungard, un mundo con reglas propias donde Timothy aspira a convertirse en guardián. La amenaza de Vharok añade un conflicto que afecta al equilibrio entre mundos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cristian Estévez Ramo edita Timothy Clarton y El secreto de Sungard en tapa blanda. Son 305 páginas, sin tapa dura ni versión digital recogidas.",
+      "texto": "Cristian Estévez Ramo publica Timothy Clarton y El secreto de Sungard en tapa blanda, con 305 páginas en castellano. Esta edición reúne la aventura de Christian Rowan sobre el acceso a Sungard, las pruebas para convertirse en guardián y el misterio relacionado con la desaparición del padre de Timothy.",
       "evidencias": [
         "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El secreto del volcán, de Nathalie Pons, sitúa su secreto en un volcán, y Academia Unicornio. El templo secreto: Narrativa 1 lo vincula a un templo y a una academia. Timothy Clarton y El secreto de Sungard se diferencia porque nombra a Timothy Clarton como protagonista y a Sungard como centro del secreto. Frente a un escenario natural o escolar, aquí manda el nombre propio Sungard.",
+      "texto": "Abril Abremundos 1 - El bosque susurrador, de Mar Benegas, comparte con Timothy Clarton y El secreto de Sungard la fantasía de aventuras dirigida al público juvenil. La propuesta de Mar Benegas incorpora el humor, mientras Christian Rowan desarrolla una búsqueda familiar que conduce a Timothy desde Madrid hasta Sungard, donde los portales, las alteraciones temporales y la amenaza de Vharok articulan el conflicto.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388238246",
-        "isbn-9788408314707"
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c359eff5a81dd420",
-  "origen": "meta-web"
+  "fuente_hash": "74db9b6ebde99f96",
+  "origen": "copilot-web"
 }

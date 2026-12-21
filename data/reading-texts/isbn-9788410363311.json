@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando Beltrán sitúa Lluvia escrita: 6 (Prúa de Poesía) dentro de la tradición poética en castellano, dirigido a lectores habituados a la colección de Editorial Difácil. Su propuesta se define por el propio libro y su adscripción a la serie indicada en el título.",
+      "texto": "Fernando Beltrán publica Lluvia escrita dentro de Prúa de Poesía, con el 6 en el título. Quien lee poesía en colección tiene aquí un volumen de 166 páginas, más extenso que un cuaderno breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diez y seis docenas menos veintiséis no aplica: son 166 páginas en tapa blanda las que publica Editorial Difácil el 2026-10-22. Tapa blanda es el único formato disponible en la ficha.",
+      "texto": "166 páginas en tapa blanda ofrece Editorial Difácil para Lluvia escrita: 6 (Prúa de Poesía), de Fernando Beltrán, en castellano. El 6 y Prúa de Poesía sitúan el volumen dentro de su colección poética. Fecha editorial 2026-10-22 e ISBN 9788410363311 corresponden a esa edición impresa.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "fecha_publicacion"
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Libro de la sed: 241 (Poesía), de Fernando Díaz San Miguel, comparte la presentación como volumen numerado de poesía. Lluvia escrita: 6 (Prúa de Poesía), de Fernando Beltrán, pone la lluvia en el título frente a la sed del otro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387604554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "21f2b7efca05238a",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

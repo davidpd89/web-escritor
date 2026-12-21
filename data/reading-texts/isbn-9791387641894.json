@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aviarium (EL CHICO AMARILLO), firmado por Dominic Couzens, se orienta al público infantil con un recorrido breve de 96 páginas. Quienes se interesan por el cruce entre lectura juvenil y observación natural encuentran aquí un punto de partida concreto.",
+      "texto": "Las aves de distintos lugares del planeta son las protagonistas de Aviarium (EL CHICO AMARILLO), de Dominic Couzens. La obra está orientada al público infantil interesado en conocer especies como el colibrí zunzuncito y el albatros errante. Su planteamiento divulgativo presenta las aves como parte de los ecosistemas y como indicadores del estado del planeta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Impedimenta edita este título en castellano en tapa dura con una extensión de 96 páginas. La ficha registra el 2027-04-19 como fecha de publicación editorial y el ISBN 9791387641894.",
+      "texto": "Impedimenta publica Aviarium (EL CHICO AMARILLO) en tapa dura, con 96 páginas en castellano. La edición está fechada en abril de 2027 y se identifica mediante el ISBN 9791387641894. El volumen presenta una colección de aves de distintas partes del mundo bajo el concepto de museo.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
         "fecha_publicacion",
-        "isbn13"
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arboretum: Visita Nuestro Museo, de Tony Kirkham, comparte con Aviarium (EL CHICO AMARILLO) el planteamiento de presentar contenidos naturales mediante la idea de un museo. La diferencia está en el objeto de estudio: Aviarium reúne aves de todo el mundo, desde el colibrí zunzuncito hasta el albatros errante, mientras que Arboretum centra su propuesta en los árboles.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418668654"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2e4b24bc4fbb24b",
-  "origen": "gemini-web"
+  "fuente_hash": "7b370a10c2bcd5e6",
+  "origen": "copilot-web"
 }

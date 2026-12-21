@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El estuche se dirige a lectores de narrativa romántica New Adult que prefieren adquirir varias obras de una misma autora juntas. Sus 752 páginas constituyen una propuesta de lectura prolongada, alejada de lo que busca quien prefiere historias románticas breves o literatura infantil.",
+      "texto": "Estuche Haven River Ranch reúne Crossroads y Sunlight, de Devney Perry, bajo la etiqueta Lit - New Adult. RBA Libros lo clasifica en romance y el conjunto alcanza 752 páginas. Son dos títulos en un mismo estuche, no una sola novela suelta.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda reúne Crossroads y Sunlight en un estuche con una extensión total de 752 páginas. Este formato permite conservar ambas obras juntas en la biblioteca personal o entregarlas como un único regalo.",
+      "texto": "Estuche Haven River Ranch: Crossroads y Sunlight (Lit - New Adult) solo está en tapa blanda, como estuche de RBA Libros con 752 páginas en castellano. Ese total corresponde a Crossroads y Sunlight reunidos, de Devney Perry, con ISBN 9791370313531 y fecha 2026-09-09. No hay Kindle ni audiolibro para comprar el conjunto en otro soporte.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cash (Lucky River Ranch), de Jessica Petterson, comparte el ranch en el título con Haven River Ranch. Estuche Amor en borrador: La magia de las historias olvidadas y El cuaderno de los amores perdidos (Lit - New Adult), de Paula Ramos, también es un estuche Lit - New Adult, pero reúne otros dos títulos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073871921",
+        "isbn-9791370311711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1e4bf875a393383a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hermano árbol es el título breve de Natalia Reyes, clasificado como narrativa contemporánea. Con 46 páginas, se lee como una obra corta, no como una novela extensa.",
+      "texto": "Hermano árbol, de Natalia Reyes, pertenece a la narrativa contemporánea. El título establece una relación de parentesco simbólico con un árbol, una imagen que identifica la obra. Tinta Viva Ediciones publica este texto en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tinta Viva Ediciones, S.l. lo publica en tapa blanda, con 46 páginas. No consta otro formato disponible.",
+      "texto": "Las 46 páginas de Hermano árbol se presentan en tapa blanda. Tinta Viva Ediciones, S.l. figura como responsable de esta edición en castellano de la obra de Natalia Reyes. El volumen lleva fecha editorial del 11 de diciembre de 2026.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "idioma",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Del árbol al papel también parte del árbol, pero su título sugiere un recorrido hasta el papel. Hermano árbol, de Natalia Reyes, plantea en cambio una relación de hermandad con el árbol, distinta de Gorriona (Otras narrativas), centrada en una gorriona.",
+      "texto": "Del árbol al papel, de Jaime Meléndez Medina, comparte con Hermano árbol la presencia del árbol como referencia central del título. El primero anuncia una transformación del árbol en papel; Natalia Reyes utiliza la expresión Hermano árbol para establecer una relación simbólica con ese elemento natural. De ciconias y orioles: 25 (Narrativa contemporánea), de Isabel Enciso Simón, añade una comparación por la presencia de referencias naturales en su denominación.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781470954857",
-        "isbn-9788410286702"
+        "isbn-9791399233445",
+        "isbn-9781470954857"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eaa67d4bfe575640",
-  "origen": "meta-web"
+  "fuente_hash": "1a3126e1b1bea20f",
+  "origen": "copilot-web"
 }

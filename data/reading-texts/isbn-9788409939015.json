@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bibi Mateo y Tristán Gómez Mateo presentan La biblioteca mágica como fantasía y aventuras para público infantil. La biblioteca del título marca el escenario mágico que busca ese lector.",
+      "texto": "Bibi Mateo y Tristán Gómez Mateo firman La biblioteca mágica, entre fantasía, aventuras e infantil. Sus 83 páginas y la fecha del 2026-11-05 lo sitúan como aventura infantil breve centrada en una biblioteca.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La biblioteca mágica, de Bibi Mateo y Tristán Gómez Mateo, tiene 83 páginas en tapa dura. María Victoria Mateo Díaz figura como editorial de la edición en castellano. No hay tapa blanda, Kindle ni audiolibro, y el ISBN es 9788409939015.",
+      "texto": "La biblioteca mágica, de Bibi Mateo y Tristán Gómez Mateo, sale en María Victoria Mateo Díaz el 2026-11-05. Consta solo en tapa dura en castellano, identificada por 9788409939015. Son 83 páginas entre fantasía, aventuras e infantil, sin Kindle recogido.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
         "sinopsis_editorial",
-        "isbn13"
+        "isbn13",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black 1 - Una herencia peligrosa abre una serie numerada de Juan Gómez-Jurado y Bárbara Montes. La biblioteca mágica no lleva número de serie en el título y centra la aventura en una biblioteca.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788417921378"
       ]
     }
   ],

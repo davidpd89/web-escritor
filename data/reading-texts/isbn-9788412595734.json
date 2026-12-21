@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anaïs Nin firma Una espía en la casa del amor (Híbrida) con un registro de narrativa contemporánea que la editorial vincula al romance. Quien busque una obra breve de 192 páginas publicada el 14 de octubre de 2026 por Bamba Editorial encontrará aquí su edición en castellano.",
+      "texto": "Una espía en la casa del amor une espionaje y amor en el título de Anaïs Nin, acompañado por la referencia Híbrida. La editorial la incluye en romance y Bamba Editorial fija la fecha en el 2026-10-14. Son 192 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "editorial",
-        "idioma",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bamba Editorial publica 192 páginas en tapa blanda para Una espía en la casa del amor (Híbrida). Es el único formato disponible en este catálogo, con ISBN 9788412595734 y fecha de publicación del 14 de octubre de 2026.",
+      "texto": "Una espía en la casa del amor (Híbrida), de Anaïs Nin, se registra en tapa blanda con Bamba Editorial. El ejemplar en castellano tiene 192 páginas, fecha editorial del 2026-10-14 e ISBN 9788412595734. No constan Kindle ni audiolibro para esta presentación.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "isbn13",
-        "fecha_publicacion"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Noches blancas: Tres historias de amor inolvidables reúne a John Green, Lauren Myracle y Maureen Johnson en tres historias, frente a la autoría única de Anaïs Nin. Amores de Tedio, de Gustavo Gómez Vélez, pone el tedio junto a los amores en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415594772",
+        "isbn-9780557460700"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b39ecd11168c5b23",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

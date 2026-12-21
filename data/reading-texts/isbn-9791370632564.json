@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jaime Paternina, marcado por un rayo tras soplar una gaita enterrada, sostiene la lectura. Quien sigue realismo mágico con deuda familiar y regreso a Tierra Perdida tiene ahí su conflicto.",
+      "texto": "Jaime encuentra una gaita enterrada, recibe un rayo y pierde a sus padres antes de crecer entre Alba y Ernesto. Quien sigue fantasía de tierra, memoria y fuerzas antiguas acompaña su regreso a Tierra Perdida.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Santa Fe y Tierra Perdida marcan dos polos en El hermano del trueno: Novela de tierra, Rayo y Memoria: 1 (Realismo Mágico). Curar cuerpos, escuchar verdades y pagar deudas con los muertos mueven a Jaime entre ambos lugares.",
       "evidencias": [
         "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Gaita enterrada, cadenas oxidadas y un rayo que deja huérfano a Jaime Paternina abren el conflicto. Alba le enseña a escuchar verdades ajenas a los libros, Ernesto lo cría lejos del monte y Santa Fe lo vincula a curar cuerpos antes del regreso a Tierra Perdida.",
+      "modulo": "que_formato_elegir",
+      "texto": "Letrame publica en castellano El hermano del trueno: Novela de tierra, Rayo y Memoria: 1 (Realismo Mágico), con 276 páginas en tapa blanda. Jaime E. Gómez Paternina firma esta presentación, cuyo título incluye el número 1 y la indicación Realismo Mágico. No figura Kindle entre los formatos disponibles.",
       "evidencias": [
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Letrame publica 276 páginas en tapa blanda y castellano, con el título identificado como 1 en Realismo Mágico. Jaime E. Gómez Paternina firma El hermano del trueno, cuya referencia registrada se limita a esa edición impresa.",
+      "modulo": "lecturas_afines",
+      "texto": "El secreto del bosque de los sueños reúne a un guerrero, una maga, un príncipe y una guía que no dice todo lo que sabe. El hermano del trueno: Novela de tierra, Rayo y Memoria: 1 (Realismo Mágico) centra su magia en la gaita, el rayo y Tierra Perdida.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
+        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388445613"
       ]
     }
   ],

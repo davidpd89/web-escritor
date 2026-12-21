@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un territorio llamado la sobarriba, pegado a león, ocupa las 418 páginas de La sobarriba demasiado cerca de león. El interés está en esa proximidad geográfica concreta, desarrollada con extensión.",
+      "texto": "León y la sobarriba dan título a un trabajo clasificado en historia y ensayo. Sus 418 páginas lo colocan entre las lecturas largas de no ficción en castellano. La referencia geográfica del título marca el punto de partida para decidir si interesa ese territorio.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones el Forastero publica las 418 páginas en tapa blanda. No se recoge edición en Kindle ni en tapa dura.",
+      "texto": "Ediciones el Forastero lo ofrece en tapa blanda, sin otro formato recogido. El volumen suma 418 páginas en castellano.",
       "evidencias": [
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bella ciao: Historia de un himno popular: 32 (Tascabili), de Marcello Flores, también une historia y ensayo. Aquel título centra su asunto en un himno popular, mientras La sobarriba demasiado cerca de león sitúa la referencia en león.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410435292"
       ]
     }
   ],

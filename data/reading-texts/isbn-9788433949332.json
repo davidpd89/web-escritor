@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alejandra Costamagna publica Dónde puedo dejarlo en Narrativas hispánicas, con 184 páginas. La pregunta del título marca una novela contemporánea breve, para quien sigue la narrativa actual en español de Editorial Anagrama.",
+      "texto": "Alejandra Costamagna publica Dónde puedo dejarlo (Narrativas hispánicas) en Editorial Anagrama. Con 184 páginas de narrativa contemporánea, es una novela breve dentro de esa colección.",
       "evidencias": [
         "autores",
         "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "184 páginas en tapa blanda de Editorial Anagrama forman la edición impresa de Dónde puedo dejarlo. También está en Kindle, sin audiolibro entre sus formatos.",
+      "texto": "Dónde puedo dejarlo (Narrativas hispánicas), de Alejandra Costamagna, está en tapa blanda de Editorial Anagrama y en Kindle. El impreso tiene 184 páginas en castellano; no hay audiolibro, así que la alternativa al papel es solo la lectura digital.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
         "titulo",
-        "formatos_disponibles"
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El nervio principal (Narrativas hispánicas), de Daniel Saldaña París, comparte colección con Dónde puedo dejarlo (Narrativas hispánicas). La diferencia visible está en el autor y en el título: Alejandra Costamagna formula una pregunta sobre dónde dejarlo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433950932"
       ]
     }
   ],

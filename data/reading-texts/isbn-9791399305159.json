@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes siguen relatos de ficción actual en castellano encuentran en Donde las grietas dejan entrar la luz una novela de 296 páginas. Penélope Balaguer Gracia firma esta obra adscrita a la narrativa contemporánea.",
+      "texto": "Penélope Balaguer Gracia firma Donde las grietas dejan entrar la luz como narrativa contemporánea vinculada también a historia. Su extensión de 296 páginas plantea una novela de recorrido amplio, no un relato breve.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Castellón Digital edita Donde las grietas dejan entrar la luz en tapa blanda con 296 páginas y publicación fechada el 2026-11-18. La ficha corresponde a una edición en castellano bajo el sello Castellón Digital SL sin alternativa en ebook ni encuadernación rígida. Quien busque lectura digital o tapa dura no encontrará otra opción en los formatos disponibles.",
+      "texto": "296 páginas en castellano componen la entrega en rústica de Penélope Balaguer Gracia, fechada el 2026-11-18. Castellón Digital figura como editorial y Castellón Digital SL en la edición, sin alternativa en Kindle ni audiolibro para Donde las grietas dejan entrar la luz.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "fecha_publicacion",
         "editorial",
         "edicion",
-        "numero_paginas",
-        "fecha_publicacion",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que dejan las madres (Autores Españoles e Iberoamericanos) pone el acento ya en su título en lo materno, frente a la imagen de las grietas y la luz de Penélope Balaguer Gracia. 0047. Lo que el río se lleva comparte una formulación metafórica, aunque su título remite a un río y no a grietas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408289043",
+        "isbn-9788410909106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "791161136193154a",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

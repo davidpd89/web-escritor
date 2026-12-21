@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 184 páginas y adscripción al misterio, El silencio de la sombra de Meda Herrera apunta a quienes buscan una intriga breve de publicación reciente, fechada el 17 de diciembre de 2026. Su extensión contenida facilita una lectura seguida sin el peso de un volumen extenso.",
+      "texto": "El silencio de la sombra, de Meda Herrera, pertenece al género de misterio y thriller. Su clasificación editorial lo sitúa entre las obras de intriga, con un título que vincula el silencio y la sombra como elementos centrales de su presentación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Autor Independiente publica El silencio de la sombra en tapa blanda, con 184 páginas en castellano y código ISBN 9788409965069. No figuran alternativas en tapa dura, Kindle ni audiolibro en el catálogo actual.",
+      "texto": "El silencio de la sombra tiene 184 páginas en tapa blanda, en una edición en castellano de Autor Independiente. El volumen de Meda Herrera está fechado en diciembre de 2026 y figura dentro del género de misterio.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinato en canfranc comparte con El silencio de la sombra su relación con el misterio y la intriga. El título afín anuncia un asesinato situado en canfranc, mientras que El silencio de la sombra, de Meda Herrera, presenta su conflicto bajo una referencia al silencio y la sombra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409933426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "45f83d6ce559ddf3",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

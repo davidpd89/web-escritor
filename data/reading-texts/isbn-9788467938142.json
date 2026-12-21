@@ -1,46 +1,42 @@
 {
   "id": "isbn-9788467938142",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vincent, un santo en la época de los mosqueteros, es el centro de Vincent. Un santo En La Época De Los mosqueteros (SIN COLECCION). Dufaux y Jamar lo cuentan en cómic de 80 páginas, entre biografía e historia.",
+      "texto": "Vincent sitúa a un santo en la época de los mosqueteros en formato de cómic y novela gráfica. Dufaux y Jamar firman esta obra clasificada también en historia y biografías y memorias.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Norma Editorial edita Vincent. Un santo En La Época De Los mosqueteros (SIN COLECCION) en tapa dura. Son 80 páginas en castellano, sin otra opción registrada.",
+      "texto": "Norma Editorial edita Vincent. Un santo En La Época De Los mosqueteros (SIN COLECCION) en tapa dura. Tiene 80 páginas.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Graphic Novel - Eric Liddell: Carrera a la Eternidad, de Cristian Blasco, Rich Dalt, comparte la novela gráfica centrada en una figura nombrada, Eric Liddell frente a Vincent. Djinn. Integral 2, de Dufaux, Miralles, comparte Dufaux y cambia el santo de los mosqueteros por Djinn.",
+      "texto": "Djinn. Integral 2 comparte a Dufaux con Vincent. Un santo En La Época De Los mosqueteros (SIN COLECCION). Vincent se presenta como integral numerado en aquel caso y como relato de un santo entre mosqueteros en este.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788467944365",
-        "isbn-9781648361494"
+        "isbn-9788467944365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3727eced35257bbe",
+  "fuente_hash": "6ee1ded18d3a4e3d",
   "origen": "meta-web"
 }

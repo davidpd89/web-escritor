@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cruza misterio y thriller con narrativa contemporánea en 128 páginas, bajo la firma de Francisco Valderas Jara. Vision Libros lo editó en castellano en diciembre de 2026 con una ambientación sugerida por En el bosque de abedules.",
+      "texto": "El bosque de abedules da título a una obra de Francisco Valderas Jara situada entre el misterio y la narrativa contemporánea. En el bosque de abedules tiene 128 páginas y está publicada por Vision Libros. Su clasificación apunta a una lectura de ficción vinculada al misterio, sin establecer por sí misma el conflicto concreto de la historia.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bajo Tapa blanda · Vision Libros, esta edición de 128 páginas en español se identifica con el ISBN 9791388065651. Tapa blanda es la única presentación registrada para En el bosque de abedules, sin audiolibro ni e-book.",
+      "texto": "En el bosque de abedules tiene 128 páginas y se publica en tapa blanda. Vision Libros firma la edición en castellano de esta obra de Francisco Valderas Jara, fechada en diciembre de 2026. El volumen reúne en formato impreso una publicación clasificada dentro del misterio y la narrativa contemporánea.",
       "evidencias": [
-        "edicion",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "isbn13",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "idioma",
+        "autores",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta que tu muerte nos separe (Tapa negra), de Peter Swanson, es una referencia cercana a En el bosque de abedules dentro de las lecturas de misterio. El título de Francisco Valderas Jara remite a un espacio natural, mientras que el de Peter Swanson introduce una amenaza de muerte ligada a una separación. Son dos puntos de partida distintos para aproximarse a la intriga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370202361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f7b551bf65beba9c",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

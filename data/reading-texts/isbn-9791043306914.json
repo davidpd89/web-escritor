@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Omori Fujino reúne Pack Wistoria: volumen 1 y 2 (Shônen - Wistoria) en un pack con el volumen 1 y el 2, dentro de Shônen - Wistoria. Pika Ediciones lo incluye en cómic y novela gráfica, fantasía y aventuras, en castellano.",
+      "texto": "Pack Wistoria: volumen 1 y 2 (Shônen - Wistoria), de Omori Fujino, reúne los volúmenes identificados como 1 y 2 de Wistoria. Su clasificación combina fantasía, aventuras y cómic juvenil, por lo que permite acceder a las entregas iniciales señaladas en el título. La obra pertenece a la línea Shônen - Wistoria.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "192 páginas constan para Pack Wistoria: volumen 1 y 2 (Shônen - Wistoria) en la tapa dura en castellano de Pika Ediciones. El ISBN 9791043306914 identifica ese pack fechado el 2026-04-30, sin otro formato recogido.",
+      "texto": "Pika Ediciones publica Pack Wistoria: volumen 1 y 2 (Shônen - Wistoria) en tapa dura. Esta edición en castellano de Omori Fujino tiene 192 páginas y fecha editorial 2026-04-30. El ISBN del pack es 9791043306914.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "sinopsis_editorial",
-        "editorial",
-        "isbn13",
-        "fecha_publicacion"
+        "idioma",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Wistoria. Wand & Sword, 9 (Shônen - Wistoria) pertenece a la misma serie de Omori Fujino que Pack Wistoria: volumen 1 y 2 (Shônen - Wistoria). El pack agrupa las entregas identificadas como 1 y 2, mientras el otro título señala el volumen 9. La diferencia para quien sigue Wistoria es la posición que cada publicación identifica dentro de la serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791043306723"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "45f11fb63978753f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

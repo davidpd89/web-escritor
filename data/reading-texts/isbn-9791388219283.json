@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desnuda reúne poesía de Concepción Corcobado Márquez en un volumen breve. Quien busca un poemario en castellano de una sola autora encuentra aquí esa propuesta, sin narrativa ni ensayo intercalados.",
+      "texto": "Desnuda pertenece a la poesía y se orienta a lectores adultos interesados en este tipo de escritura. Concepción Corcobado Márquez firma una obra cuyo título remite a la desnudez como imagen central, publicada por Editamás, Edición de Contenidos Digitales.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "140 páginas componen Desnuda en tapa blanda, publicado por Editamás, Edición de Contenidos Digitales. No hay otro formato entre los disponibles para esta edición en castellano.",
+      "texto": "Desnuda se presenta en tapa blanda y tiene 140 páginas. La edición en castellano de Editamás, Edición de Contenidos Digitales recoge la obra poética de Concepción Corcobado Márquez en un volumen identificado con el ISBN 9791388219283.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A la noche, de Ugo Foscolo, comparte con Desnuda el terreno del poema breve frente a un libro completo de Concepción Corcobado Márquez. Amanecer en Bilbao, de Joseba Sasía Muñoz, sitúa su título en Bilbao, mientras Desnuda no anuncia un lugar en el suyo.",
+      "texto": "Bella,amarga,imperfecta, de Arantxa Fernández Álvarez, comparte con Desnuda el empleo de términos relacionados con la percepción personal en sus títulos poéticos. Arantxa Fernández Álvarez reúne tres calificativos que sugieren una mirada sobre la imperfección; Concepción Corcobado Márquez concentra esa referencia en la imagen de la desnudez.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370332082",
-        "isbn-9791387806583"
+        "isbn-9791399219883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "246ac44bc00b4f3c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

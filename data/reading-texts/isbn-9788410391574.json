@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La regla Kennedy, de K.C. Carmichael, pertenece al romance contemporáneo y sitúa una regla asociada a Kennedy como referencia de su título. La obra se presenta como ficción romántica, con una extensión de 288 páginas.",
+      "texto": "K.C. Carmichael firma La regla Kennedy, romance contemporáneo de Titania para lectoras adultas del género. La regla del título marca el punto de partida sentimental en 288 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Titania publica La regla Kennedy en tapa blanda y Kindle. La edición impresa de K.C. Carmichael tiene 288 páginas en castellano y está identificada con el ISBN 9788410391574; Kindle constituye la alternativa digital de esta novela.",
+      "texto": "Titania ofrece La regla Kennedy en tapa blanda y en Kindle. El impreso suma 288 páginas; no figura audiolibro.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El chico nuevo, de Sarina Bowen, presenta a su protagonista desde el título, mientras La regla Kennedy nombra una regla y un apellido. Si no te veo en 25 horas, me muero, de José Vázquez, juega con un plazo de 25 horas que no aparece en la novela de K.C. Carmichael.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410391512",
+        "isbn-9788412146554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ce0dd83ca373677c",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

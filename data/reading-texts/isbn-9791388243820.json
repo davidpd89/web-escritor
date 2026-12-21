@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adrián Vilalta firma De la Pasión a la Esperanza, clasificada en narrativa contemporánea, novela histórica y familia y crianza. Sus 370 páginas trazan, desde el título, un paso de la Pasión a la Esperanza.",
+      "texto": "Adrián Vilalta titula De la Pasión a la Esperanza una novela histórica de 370 páginas. Quien busca ficción de época con ese arco de pasión a esperanza en el título tiene la señal principal antes de leer.",
       "evidencias": [
-        "autores",
         "titulo",
-        "sinopsis_editorial",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De la Pasión a la Esperanza se ofrece en tapa blanda y en Kindle, las dos opciones registradas por Universo de Letras. Adrián Vilalta firma la edición impresa en castellano de 370 páginas, con ISBN 9791388243820 y fecha 2026-07-30, mientras Kindle queda como alternativa digital.",
+      "texto": "370 páginas impresas separan las dos opciones de De la Pasión a la Esperanza, de Adrián Vilalta: tapa blanda de Universo de Letras o Kindle. La edición en castellano está fechada el 2026-07-30 y se clasifica como novela histórica, así que la elección es entre ese volumen de 370 páginas y su versión digital.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de La Perfección: Un puente de historia y sentimientos entre Galicia y América (HARPERBOLSILLO), de Lola Fernández Pazos, une historia y sentimientos entre Galicia y América. De la Pasión a la Esperanza, de Adrián Vilalta, anuncia pasión y esperanza sin nombrar lugares en el título.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410644083"
       ]
     }
   ],

@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en una historia personal de supervivencia a una dictadura contada por Gretel Timan. Quien busque ficción o un estudio histórico extenso encontrará 116 páginas.",
+      "texto": "Un Mundo Vuelto Loco: La Verdadera Historia de Cómo Sobrevivir a una Dictadura, de Gretel Timan, se dirige a lectores interesados en testimonios reales sobre la supervivencia bajo una dictadura. Su planteamiento pertenece a las biografías y memorias, con una dimensión histórica vinculada a los regímenes dictatoriales. El título presenta la supervivencia como cuestión central.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un Mundo Vuelto Loco: La Verdadera Historia de Cómo Sobrevivir a una Dictadura, de Gretel Timan, está en tapa blanda en Studio Of Books LLC. Con 116 páginas, es ligero para transportar y leer de forma seguida sin un volumen grueso. Para regalo o préstamo resulta manejable, aunque la cubierta flexible protege menos que una tapa dura.",
+      "texto": "Un Mundo Vuelto Loco: La Verdadera Historia de Cómo Sobrevivir a una Dictadura tiene 116 páginas en tapa blanda. Studio Of Books LLC publica esta edición de Gretel Timan en castellano, con fecha editorial de 2025-09-26. El volumen presenta una extensión breve dentro de las memorias históricas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rebels, de Keum Suk Gendry-Kim, comparte con Un Mundo Vuelto Loco: La Verdadera Historia de Cómo Sobrevivir a una Dictadura el interés por la experiencia humana bajo gobiernos autoritarios. Rebels sitúa su asunto en Corea del Sud entre 1953 y 1987, bajo tres gobiernos militares. Gretel Timan plantea una historia real de supervivencia a una dictadura desde el ámbito de las memorias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387740344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3667ed7a51c7d989",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

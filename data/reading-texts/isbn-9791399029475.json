@@ -4,43 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brevedad lírica de 56 páginas define Maresía Canta, poemario en español de Carmen Saiz Alcántara catalogado en Poesía. Encaja con lectores de versos breves que buscan un conjunto recogido de una sola autora en lugar de antologías extensas. Su extensión contenida facilita una lectura seguida de principio a fin.",
+      "texto": "Carmen Saiz Alcántara dedica Maresía Canta, su segundo libro de poemas, a Maresía Vocal, pequeña coral femenina que lo inspira. Alicantina residente en Tenerife, participa en coros de San Cristóbal de la Laguna y se dedica a la enseñanza. Música y Letra se cruzan con Poesía y Canción en un poemario de 56 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sal y humedad marina transportadas desde el Mar hacia la costa explican la maresía del título. Carmen Saiz Alcántara, alicantina residente en Tenerife, une Música y Letra en este canto a Maresía Vocal.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Conais Gestión, S.a.l. comercializa este poemario únicamente en tapa blanda, con una extensión de 56 páginas. Su edición figura como Tapa blanda · Conais Gestión, S.a.l. en castellano.",
+      "texto": "56 páginas en tapa blanda forman Maresía Canta, segundo libro de poemas de Carmen Saiz Alcántara. Conais Gestión, S.a.l. lo publica en castellano el 1 de diciembre de 2026.",
       "evidencias": [
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se aproxima al registro poético de En sí ni un solo momento: 31 (Premio Nacional de Poesía José Hierro), de Carmen Crespo, mientras Maresía Canta mantiene una extensión contenida en verso. Con 120 poemas para Pablo de Rokha, de Varios autores, el contraste está en el carácter antológico y coral frente a la voz individual de Carmen Saiz Alcántara.",
+      "texto": "Manufacturas: ¿Dígame? comparte autora, Carmen Saiz Alcántara, y residencia en Tenerife. Maresía Canta se distingue como poemario inspirado por Maresía Vocal y por la maresía marina.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416731114",
-        "isbn-9781312778887"
+        "isbn-9791399029437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df713a2b6fb8e082",
-  "origen": "gemini-web"
+  "fuente_hash": "a0daef0ec6334817",
+  "origen": "meta-web"
 }

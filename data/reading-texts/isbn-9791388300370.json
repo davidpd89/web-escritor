@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a quien estudia el asociacionismo iniciático del siglo XIX y el recorrido documental de la francmasonería. François-Timoléon Bègue Clavel firma un tratado extenso de 751 páginas que abarca desde corporaciones medievales hasta disputas entre ritos.",
+      "texto": "François-Timoléon Bègue Clavel recorre la francmasonería y las sociedades secretas antiguas y modernas en 751 páginas. Es historia del siglo XIX, publicada originalmente en París en 1843.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,43 +14,44 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Publicada originalmente en París en 1843 y vertida al español en 1847, esta entrega de Editorial Masonica.es lleva fecha del 17 de noviembre de 2026. Ofrece 751 páginas en castellano dentro de 3 (TEXTOS HISTÓRICOS Y CLÁSICOS) con ISBN 9791388300370.",
+      "texto": "Editorial Masonica.es recupera en castellano una obra traducida al español en 1847. El título la identifica como el n.º 3 de TEXTOS HISTÓRICOS Y CLÁSICOS.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El recorrido examina persecuciones, formación de logias y corrientes como los templarios, los rosacruces o los carbonarios. El texto combina el relato histórico con el tono de época de la literatura masónica decimonónica.",
+      "texto": "Templarios, rosacruces, iluminados y carbonarios aparecen junto a misterios egipcios y corporaciones medievales de constructores. El recorrido llega hasta grandes logias modernas, ritos, grados y persecuciones.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única encuadernación registrada en este catálogo para Historia pintoresca de la francmasonería: y de las sociedades secretas antiguas y modernas: 3 (TEXTOS HISTÓRICOS Y CLÁSICOS). Sus 751 páginas en castellano corresponden al sello Editorial Masonica.es, con fecha de 17 de noviembre de 2026 y el ISBN 9791388300370.",
+      "texto": "751 páginas en tapa blanda forman Historia pintoresca de la francmasonería: y de las sociedades secretas antiguas y modernas: 3 (TEXTOS HISTÓRICOS Y CLÁSICOS). No consta Kindle ni tapa dura.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tres golpes distintos: Traducción anotada de la séptima edición londinense: 3 (TEXTOS HISTÓRICOS Y CLÁSICOS), de Ignacio Méndez-Trelles Díaz, comparte colección y numeración. Historia pintoresca de la francmasonería: y de las sociedades secretas antiguas y modernas: 3 (TEXTOS HISTÓRICOS Y CLÁSICOS) se distingue por abarcar sociedades secretas de todas las épocas.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388300400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4dda1e90d247aca8",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

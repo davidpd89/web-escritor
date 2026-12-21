@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paul Alonso Pachas firma Casi rocanrol dentro de la narrativa contemporánea señalada por Esto No Es Berlín Ediciones. Sus 372 páginas marcan una novela extensa para lectura adulta en castellano.",
+      "texto": "Casi rocanrol, de Paul Alonso Pachas, pertenece a la narrativa contemporánea según su descripción editorial y aparece asociado a aventuras y humor en el catálogo. Esa combinación sitúa la obra entre las opciones de ficción para adultos que buscan esos componentes narrativos.",
       "evidencias": [
-        "autores",
         "titulo",
-        "sinopsis_editorial",
-        "editorial",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Casi rocanrol, de Paul Alonso Pachas, llega en castellano con Esto No Es Berlín Ediciones y fecha editorial de 2026-11-19. Sus 372 páginas se presentan en tapa blanda, único formato disponible. El ISBN 9791399165630 identifica esa edición impresa.",
+      "texto": "Casi rocanrol cuenta con una edición de 372 páginas en tapa blanda, publicada por Esto No Es Berlín Ediciones. El volumen está en castellano y tiene como fecha editorial el 19 de noviembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Don Quijote de la Mancha, de Andrés Trapiello, ofrece un punto de comparación con Casi rocanrol por su vinculación catalográfica con las aventuras. La diferencia está en la identificación editorial: Casi rocanrol, de Paul Alonso Pachas, figura como narrativa contemporánea y está clasificada también bajo humor, mientras que Don Quijote de la Mancha remite a una obra concreta de la tradición literaria.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "isbn13"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423353385",
+        "isbn-9788468025384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5250d43f76199263",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

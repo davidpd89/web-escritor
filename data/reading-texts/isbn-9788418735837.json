@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando Castán reúne 100 motivos para que te guste el rugby, con el título identificado como el n.º 38 de Cien x 100. El planteamiento por motivos numerados define una lectura sobre rugby por piezas.",
+      "texto": "100 motivos para que te guste el rugby: 38 (Cien x 100), de Fernando Castán, se centra en explicar razones para interesarse por el rugby. Su enfoque corresponde al ocio deportivo y permite abordar este deporte mediante los motivos anunciados en el título. La obra pertenece a Cien x 100 y el título la identifica como el n.º 38.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "100 motivos para que te guste el rugby: 38 (Cien x 100) suma 416 páginas en tapa blanda y en castellano. Lectio Ediciones publicó el libro de Fernando Castán el 2025-10-01 y los formatos disponibles recogen esa edición impresa dentro de Cien x 100.",
+      "texto": "100 motivos para que te guste el rugby: 38 (Cien x 100) tiene 416 páginas en tapa blanda. Lectio Ediciones publica esta edición de Fernando Castán en castellano, con fecha editorial de 2025-10-01. El volumen está identificado como 38 dentro de Cien x 100.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
         "editorial",
-        "autores",
+        "idioma",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, comparte con 100 motivos para que te guste el rugby: 38 (Cien x 100) la colección y una estructura anunciada mediante 100 elementos. La diferencia está en el contenido: Maite Martín presenta historias de un Rayo centenario, mientras que Fernando Castán organiza su obra alrededor de motivos para apreciar el rugby.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418735479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6e76b5cfbe908dd4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack la manga roja reúne en un pack de Varios autores un cómic vinculado al romance y a la novela histórica. Su extensión de 768 páginas lo sitúa como lectura juvenil de largo recorrido, no como entrega breve.",
+      "texto": "Pack la manga roja reúne en formato pack una obra de cómic y novela gráfica de Varios autores. Ediciones Maeva lo presenta como conjunto, no como número suelto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "768 páginas en tapa blanda forman la única opción de Pack la manga roja, publicado por Ediciones Maeva el 2026-06-10. Es un pack extenso de Varios autores en castellano, sin alternativa en Kindle ni en audiolibro. La elección se reduce, por tanto, a ese volumen impreso único.",
+      "texto": "768 páginas alcanza Pack la manga roja en tapa blanda. Maeva Ediciones lo publica en ese formato, con la extensión propia de un pack.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pack dragones de cuera comparte con Pack la manga roja el formato de pack de Varios autores. La sombra del odio se diferencia porque centra su relato en Alfonso Perea, médico de Cazorla, desde el estallido de la Guerra Civil en 1936.",
+      "texto": "As Old as Time nº 01: 1 (Disney Manga) comparte el terreno manga con Pack la manga roja. La diferencia está en la presentación: número 01 de Disney Manga frente a pack de 768 páginas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399238983",
-        "isbn-9791399232462"
+        "isbn-9791387920753"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a000396010f28fc",
+  "fuente_hash": "1d632e61afff3104",
   "origen": "meta-web"
 }

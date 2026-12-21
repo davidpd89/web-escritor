@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791387775520",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue al Real Madrid y busca un libro de Ocio y tiempo libre firmado por Simon Mugford. Son 128 páginas sobre el club, así que no encaja con quien busca novela, biografía extensa o un manual técnico de fútbol.",
+      "texto": "Real Madrid: ¡Hala Madrid!... y nada más, de Simon Mugford, es un título de 128 páginas sobre el Real Madrid dentro de Tendencias y Aficiones. Oberon lo clasifica en ocio y aficiones, así que su planteamiento es el de un libro breve para seguidores del club, no una historia extensa del Real Madrid.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en edición de Oberon. Con 128 páginas, se maneja fácil en mano y cabe en mochila para llevar al campo o de viaje.",
+      "texto": "Oberon publica el libro en tapa blanda, con 128 páginas. Real Madrid: ¡Hala Madrid!... y nada más consta solo en ese formato.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La forja de la gloria: Breve historia del Real Madrid contada por un filósofo aficionado al fútbol (NO FICCIÓN), de Antonio Escohotado y Jesús Bengoechea, también trata del Real Madrid desde su historia. Simon Mugford lo presenta en Tendencias y Aficiones con el lema ¡Hala Madrid!... y nada más.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467064001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1692e692bc2b733a",
+  "fuente_hash": "3d29a0743eadc298",
   "origen": "meta-web"
 }

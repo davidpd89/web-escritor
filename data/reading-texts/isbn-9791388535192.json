@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la historia local contada a partir de la prensa y quiere conocer Villastar desde sus noticias. No encaja con quien busca una novela ni un manual general de historia.",
+      "texto": "Villastar examinado a través de la prensa es el asunto de Pedro Simón Puchades en Historia de Villastar a través de la prensa. El volumen, clasificado en Historia, suma 182 páginas y se publicó el 2026-10-15. Su interés se concentra en ese municipio y en cómo aparece recogido en prensa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato cómodo para leer en casa y subrayar referencias de prensa. Con 182 páginas, se lleva bien en la mochila para consultar en el archivo o en la biblioteca.",
+      "texto": "Palmito Books, S.l. figura en la edición en tapa blanda de Historia de Villastar a través de la prensa., con 182 páginas. La fecha consignada es 2026-10-15 y el idioma es es. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "titulo",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, porque ambos libros reúnen historias alrededor de un asunto concreto con arraigo local. Se diferencia porque Historia de Villastar a través de la prensa., de Pedro Simón Puchades, se reconstruye a partir de la prensa, mientras el otro recoge cien historias de un club centenario.",
+      "texto": "Historia Natural del Reino de Granada también mira un territorio concreto desde una perspectiva histórica. Historia de Villastar a través de la prensa. se limita en cambio a Villastar y a su reflejo en la prensa, como anuncia el título de Pedro Simón Puchades.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418735479"
+        "isbn-9788478077588"
       ]
     }
   ],

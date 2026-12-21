@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "R.H. Mélian firma Rasgadura: La caída en el abismo dentro del terror, con 305 páginas editadas por Ater Mundi. Es una opción pensada para lectores que prefieren un desarrollo de media extensión en castellano.",
+      "texto": "R.H. Mélian sitúa Rasgadura: La caída en el abismo en el terror, con la caída y el abismo como imágenes centrales. Son 305 páginas, una novela de extensión media dentro de ese registro.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ater Mundi comercializa Rasgadura: La caída en el abismo únicamente en tapa blanda. La edición en castellano suma 305 páginas y se identifica con el ISBN 9788409945597.",
+      "texto": "Ater Mundi fecha Rasgadura: La caída en el abismo el 3 de diciembre de 2026 y lo presenta en tapa blanda. Son 305 páginas en castellano para el terror de R.H. Mélian. No hay versión en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "sinopsis_editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La maldición del abismo: 54 (Noches Negras) comparte la palabra abismo con Rasgadura: La caída en el abismo. Aquella se numera como 54 en Noches Negras; esta se presenta con el subtítulo de la caída y sin número de colección en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387690601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d053a0bbc50f5594",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

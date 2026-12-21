@@ -4,28 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gloria Fuentes Olmos abre Tabla Esmeralda con Plata Yvyguy, un ensayo de 158 páginas sobre tesoros ocultos y enigmas en las guerras del Paraguay. Quien busque ese episodio paraguayo tratado desde el tesoro y el enigma, y no una historia militar general, encontrará aquí el número 1 de la colección en Alcaraz Ediciones.",
+      "texto": "Plata Yvyguy, de Gloria Fuentes Olmos, trata las riquezas escondidas en Paraguay durante conflictos como la Guerra del Chaco. Su investigación conecta la protección de bienes ante los saqueos con relatos transmitidos entre generaciones, mapas enigmáticos y prácticas rituales. El planteamiento combina historia bélica y tradición popular paraguaya.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los bienes ocultados para evitar saqueos durante las guerras del Paraguay sirven de punto de partida para examinar relatos sobre tesoros desaparecidos. Plata Yvyguy incorpora mapas cifrados, rituales ancestrales y leyendas relacionadas con jesuitas y dictadores. El enfoque relaciona estos motivos con la persistencia de la memoria colectiva paraguaya.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alcaraz Ediciones lo edita en tapa blanda con 158 páginas. Es el único formato disponible de Plata Yvyguy.",
+      "texto": "Plata Yvyguy se publica en tapa blanda, con 158 páginas en castellano. Alcaraz Ediciones lo incorpora como volumen 1 de Tabla Esmeralda, identificado por el ISBN 9791388135682. La fecha de publicación de esta edición es el 2026-12-04.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Heridas: Repensar la posguerra y la reconciliación comparte con Plata Yvyguy el interés por las consecuencias duraderas de los conflictos bélicos. Heridas plantea la persistencia de sus efectos durante generaciones; Gloria Fuentes Olmos examina cómo las guerras del Paraguay sobreviven en relatos sobre riquezas enterradas, mapas y tradiciones populares.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788434441200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e23f2e2fe51d91bf",
-  "origen": "meta-web"
+  "fuente_hash": "3a3a5c192486a2ea",
+  "origen": "copilot-web"
 }

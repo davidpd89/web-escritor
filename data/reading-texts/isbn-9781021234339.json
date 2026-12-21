@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que quieran una novela histórica extensa como Rosa De Tanemburgo, de Cristobal Schmid. Sus 388 páginas piden seguir la historia con calma, capítulo a capítulo, y no una lectura de una tarde. No encaja con quien busque una historia actual, un relato corto o una novela contemporánea.",
+      "texto": "Rosa De Tanemburgo..., de Cristobal Schmid, pertenece a la novela histórica y también figura dentro de la literatura infantil y juvenil. Su extensión de 388 páginas la sitúa entre las lecturas largas de este ámbito. La clasificación histórica es la referencia principal para identificar el tipo de ficción que ofrece.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es la tapa blanda de Legare Street Press, en castellano. Con 388 páginas es un libro para leer en casa, en sesiones regulares, con el volumen a mano para retomar la trama. En papel facilita marcar el capítulo donde quedó la lectura y volver a un pasaje anterior sin buscar en menús.",
+      "texto": "Rosa De Tanemburgo... tiene una edición de Legare Street Press en tapa blanda. El volumen de Cristobal Schmid contiene 388 páginas en castellano y fue publicado el 2023-07-18. Esta es la encuadernación recogida para la obra.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "idioma",
+        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el relato histórico para lectores jóvenes con El príncipe y el mendigo (Clásicos), aunque ese título es de Marc Twain y este es de Cristobal Schmid. Aquí la protagonista y el marco son los de Rosa De Tanemburgo.",
+      "texto": "En tierra de indios. El descubrimiento del Lejano Oeste (Descubridores), de Philippe Nessmann, permite comparar Rosa De Tanemburgo... con otra lectura juvenil relacionada con el pasado. La diferencia está en su presentación: En tierra de indios identifica el descubrimiento del Lejano Oeste como asunto central, mientras que Rosa De Tanemburgo..., de Cristobal Schmid, figura como novela histórica de 388 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412804607",
-        "isbn-9788416827947"
+        "isbn-9788483431757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aa380befd9ad12c5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

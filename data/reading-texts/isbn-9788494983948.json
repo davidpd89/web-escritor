@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Del amor y otras sombras acoge La inocencia no muere: 8 (Del amor y otras sombras), de Antonio Chica, narrativa juvenil. El título lo identifica como el n.º 8, dato decisivo para situarlo en la serie.",
+      "texto": "La inocencia no muere: 8 (Del amor y otras sombras), de Antonio Chica, pertenece a la narrativa juvenil contemporánea. El título la identifica con el n.º 8 de Del amor y otras sombras, una referencia relevante para quienes siguen esa colección y buscan situar este volumen dentro de ella.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dunamis publica 215 páginas en tapa blanda. Es el único formato disponible para este n.º 8 de Del amor y otras sombras.",
+      "texto": "La inocencia no muere: 8 (Del amor y otras sombras) se presenta en una edición de 215 páginas y tapa blanda. El volumen está publicado por Dunamis en castellano, con fecha editorial del 12 de noviembre de 2026 e ISBN 9788494983948.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde aún late el verano: Cuando el amor deja de esconderse: 2 (Un amor de verano), de Tatiana C.R., comparte con La inocencia no muere: 8 (Del amor y otras sombras) una referencia explícita al amor y su vinculación con una colección numerada. La diferencia está en el marco anunciado: Tatiana C.R. sitúa el amor en el verano, mientras que Antonio Chica lo relaciona con la inocencia y las sombras; sus títulos los identifican con los números 2 y 8, respectivamente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409928682"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d48d5dc3e1f145b7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

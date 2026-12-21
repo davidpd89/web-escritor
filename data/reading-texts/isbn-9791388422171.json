@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "CEOs sin tiempo es el destinatario que nombra el título de Héctor Matías González. El subtítulo lo presenta como manual para la nueva era empresarial, con la IA como asunto central.",
+      "texto": "Directivos y empresarios sin perfil técnico son el destinatario que nombra Héctor Matías González. Trata agentes de IA, automatización de procesos y decisiones de inversión, riesgos y equipo.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "IA para CEOs sin tiempo: El manual hecho para CEOs de la nueva era empresarial, de Héctor Matías González, llega en tapa blanda de Universo de Letras con 166 páginas y fecha 2026-12-11. Quien busque Kindle o audiolibro no los encontrará entre los formatos disponibles; la opción recogida es el impreso en castellano.",
+      "texto": "Universo de Letras publica IA para CEOs sin tiempo: El manual hecho para CEOs de la nueva era empresarial en tapa blanda. Sus 166 páginas recogen ejemplos reales e inversión, riesgos y preparación del equipo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asistentes y agentes empresariales con IA pone el foco en asistentes y agentes, un asunto que aquí aparece junto a ventas, marketing y dirección. Gestión de proyectos de inteligencia artificial se orienta a proyectos, mientras este manual pregunta cuánto invertir y cuándo automatizar resulta rentable.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426742704",
+        "isbn-9788426742827"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "176009d8b1354cf4",
+  "fuente_hash": "c2771e48969ffdfe",
   "origen": "meta-web"
 }

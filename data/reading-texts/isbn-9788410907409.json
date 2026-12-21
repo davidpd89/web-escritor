@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Descenso, de Yilder Alexander Mosquera Mosquera, pertenece a la narrativa contemporánea y también aparece vinculado editorialmente con la poesía. El título introduce la idea de un movimiento descendente como referencia de la obra. Esa combinación sitúa su presentación entre la narración y una posible dimensión poética.",
+      "texto": "Descenso, de Yilder Alexander Mosquera Mosquera, se presenta como narrativa contemporánea en 138 páginas. Quien busca una novela breve con un solo sustantivo como título tiene extensión y tono nominal claros.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Descenso tiene 138 páginas en tapa blanda. Editorial Letra Minúscula publica esta edición en castellano. El volumen de Yilder Alexander Mosquera Mosquera corresponde al ISBN 9788410907409.",
+      "texto": "138 páginas en tapa blanda componen Descenso, de Yilder Alexander Mosquera Mosquera, en Editorial Letra Minúscula. La edición en castellano del 2026-08-18 es el único formato disponible para esta narrativa contemporánea breve.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "David y el hombre que no existe, de Braulio Calle, titula con dos figuras, David y el hombre que no existe. Descenso, de Yilder Alexander Mosquera Mosquera, reduce el título a un movimiento, sin nombrar personajes.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "isbn13"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410909168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "19c66e85f39d2f27",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

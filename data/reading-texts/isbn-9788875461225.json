@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Martha Cerda presenta Biforcazioni-Bifurcaciones. Ediz. bilingue (Liberamens) en edición bilingüe. Quien busca narrativa contemporánea con ese doble título en italiano y español encuentra aquí esa propuesta.",
+      "texto": "Martha Cerda firma Biforcazioni-Bifurcaciones. Ediz. bilingue (Liberamens), una edición bilingüe según el título. La editorial la incluye en narrativa contemporánea y en novela histórica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ronca Editore publica Biforcazioni-Bifurcaciones. Ediz. bilingue (Liberamens) en tapa blanda. El volumen suma 208 páginas y no aparece en Kindle ni audiolibro.",
+      "texto": "208 páginas en tapa blanda recogen Biforcazioni-Bifurcaciones. Ediz. bilingue (Liberamens), de Martha Cerda. Ronca Editore lo fecha en 2026-09-18; esa edición bilingüe no suma Kindle ni audiolibro a los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aunque viva cien años (Novela), de Silvia Ribelles de la Vega, comparte el terreno novelesco con Biforcazioni-Bifurcaciones. Ediz. bilingue (Liberamens). La edición de Martha Cerda se anuncia bilingüe; el título afín subraya cien años.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370203320"
       ]
     }
   ],

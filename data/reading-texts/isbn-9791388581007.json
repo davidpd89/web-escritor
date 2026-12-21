@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noelia Pérez titula Yo quisiera ser poeta una obra clasificada en Teatro, con el deseo de ser poeta como eje del título. Sus 136 páginas lo sitúan como texto teatral breve.",
+      "texto": "Yo quisiera ser poeta, de Noelia Pérez, se clasifica en teatro y también en arte y diseño. El deseo expresado en primera persona en el título marca el conflicto de partida de la pieza. Sus 136 páginas lo sitúan como volumen teatral breve de Uvedebe.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Uvedebe edita Yo quisiera ser poeta en tapa blanda, con 136 páginas. No figura en Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Uvedebe edita Yo quisiera ser poeta en tapa blanda, con 136 páginas en castellano. Es el único formato recogido para la obra de Noelia Pérez.",
       "evidencias": [
         "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mosso, de Luis Miguel González Cruz, comparte editorial teatral y título breve centrado en una figura. Yo quisiera ser poeta, de Noelia Pérez, formula en cambio un deseo en primera persona.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387644918"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Phenomena. Libro 3. El secreto se presenta como una entrega de una serie de ciencia ficción en formato cómic. El título la identifica como el libro 3, un dato relevante para quien sigue la colección de Brian Michael Bendis y André Lima Araujo. Su clasificación incluye narrativa juvenil, aventuras y ciencia ficción.",
+      "texto": "Brian Michael Bendis y André Lima Araujo firman el Libro 3 de Phenomena, titulado El secreto. El título lo identifica como el n.º 3, así que conviene conocer los volúmenes anteriores de esta aventura de ciencia ficción juvenil.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,20 +13,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 144 páginas de Phenomena. Libro 3. El secreto se publican en tapa blanda. Norma Editorial firma esta edición en castellano, fechada el 21 de agosto de 2026, y la sitúa dentro del cómic de ciencia ficción.",
+      "texto": "Norma Editorial publica 144 páginas en tapa blanda. Esa es la única opción entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Geiger 02 (Ciencia ficción) comparte la ciencia ficción en cómic y también es un volumen numerado, el 02. Paper Girls Integral nº 02/02: 2 (Ciencia ficción) se diferencia porque se presenta como integral nº 02/02.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387919597",
+        "isbn-9788413417936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4ca8da8e0d8cbb0b",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

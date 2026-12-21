@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Saga de Dhamon nº 02/03 Traición: 2 (D&D Dragonlance), de Jean Rabe, encaja con lectores de Fantasía y Aventuras que siguen series con continuidad. No encaja con quien evita segundas partes o prefiere relato autoconclusivo fuera del universo D&D Dragonlance.",
+      "texto": "La Saga de Dhamon nº 02/03 Traición: 2 (D&D Dragonlance), de Jean Rabe, pertenece a una saga de fantasía y aventuras. El título lo identifica como el n.º 2 y sitúa la traición como motivo central dentro del universo D&D Dragonlance, por lo que interesa a lectores que siguen las historias de Dhamon.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El título lo identifica como el n.º 02/03 y está disponible en Tapa blanda, con 352 páginas que hacen manejable el tramo central de la saga. Ese formato facilita el transporte y la lectura seguida del volumen 2 sin añadir peso de edición de colección.",
+      "texto": "Minotauro publica La Saga de Dhamon nº 02/03 Traición: 2 (D&D Dragonlance) en tapa blanda, con 352 páginas en castellano. El volumen de Jean Rabe tiene fecha editorial 2026-09-09 y está identificado con el ISBN 9788445011546.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Saga de Dhamon nº 03/03 Redención: 3 (D&D Dragonlance) es la comparación más directa con La Saga de Dhamon nº 02/03 Traición: 2 (D&D Dragonlance). Ambas pertenecen a la saga de Jean Rabe, pero el título identifica Traición como el n.º 2 y Redención como el n.º 3. Además, Redención se presenta como la conclusión épica de la serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445022788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0b1bbdbaa74e451d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

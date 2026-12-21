@@ -4,36 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esperanza (Bilogía Sociedades) se dirige a lectores juveniles interesados en la ciencia ficción y en las historias vinculadas a series literarias. Su orientación de género se ajusta menos a quienes prefieren exclusivamente novelas juveniles de carácter realista.",
+      "texto": "Esperanza (Bilogía Sociedades) pertenece a la ciencia ficción juvenil y lleva la firma de Nika Casado. La referencia a Bilogía Sociedades identifica su vinculación con una obra dividida en dos partes, aunque el título no indica cuál ocupa. Sus 338 páginas ofrecen una referencia concreta sobre la extensión de esta entrega.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 338 páginas para quienes prefieren leer en papel y conservar los ejemplares de una bilogía. Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de letra según las preferencias del lector.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Esperanza (Bilogía Sociedades) comparte con Adria y la esfera en el espejo (La trilogía de las esferas) su vinculación a una serie narrativa. Los propios títulos distinguen sus respectivas estructuras: una bilogía en el caso de Nika Casado y una trilogía en el otro.",
+      "modulo": "que_formato_elegir",
+      "texto": "Esperanza (Bilogía Sociedades) se ofrece en tapa blanda y Kindle. La edición impresa de Nika Casado consta de 338 páginas en castellano y está encuadernada en tapa blanda. Kindle añade la opción digital para este título de ciencia ficción juvenil.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "idioma",
+        "edicion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La estrategia del parásito: 364 (Gran Angular) ofrece otra referencia de narrativa juvenil para comparar con Esperanza (Bilogía Sociedades). La obra de César Mallorquí aparece vinculada a Gran Angular, mientras que la de Nika Casado se identifica mediante Bilogía Sociedades y pertenece a la ciencia ficción. La comparación permite distinguir sus respectivas denominaciones editoriales y de serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781953540522"
+        "isbn-9788491825234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "72b190b581ae1300",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

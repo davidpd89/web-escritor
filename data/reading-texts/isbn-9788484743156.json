@@ -4,32 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cunicultura es la materia de Guia de Cunicultura, de Juan Antonio Jaén Téllez. Su clasificación como manual de formación la sitúa en el ámbito del aprendizaje sobre la cría y producción de conejos, con un enfoque temático agrícola y ganadero.",
+      "texto": "Cunicultura es el tema único de la guía de Juan Antonio Jaén Téllez, clasificada en manuales y formación. Sus 192 páginas la convierten en un manual extenso, no en una introducción breve. Su descripción editorial la incluye también en ciencia. Sirve para quien busca consultar esa cría concreta en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "192 páginas componen el ejemplar en tapa blanda en castellano. No hay Kindle ni audiolibro recogidos para esta guía.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bioagroquímicos para una agricultura sostenible comparte con Guia de Cunicultura su relación con la actividad agropecuaria. Sin embargo, el libro de Simón Navarro García, Ginés Navarro García y Gabriel Pérez Lucas se centra en los bioagroquímicos y la sostenibilidad agrícola, mientras que Juan Antonio Jaén Téllez dedica su guía a la cunicultura.",
+      "texto": "Abonado y fertilización en agricultura ecológica-AGAU001PO, de Elsa Rubio Duce, también se mueve en agricultura aplicada. Guia de Cunicultura se centra en cunicultura, mientras aquel título se centra en abonado y fertilización.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419934543"
+        "isbn-9791388586422"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "c032db7f3775f579",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

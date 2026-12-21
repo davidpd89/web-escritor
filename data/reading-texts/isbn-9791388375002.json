@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la política y la historia y quiere una lectura breve de 128 páginas sobre Washington y su relación con el mundo. Quien busque ficción o una obra extensa encontrará aquí otro tipo de libro.",
+      "texto": "'quo vadis', Washington, de Pablo Javier Davoli, pone a Ee.Uu. frente a américa y el mundo según el subtítulo. Editorial Eas lo incluye en historia y poder y política, con 128 páginas en castellano. Khronos y el número 44 aparecen en el propio título.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es tapa blanda para 'quo vadis', Washington: Ee.Uu. Frente a américa y el mundo: 44 (Khronos), de Pablo Javier Davoli. Con 128 páginas, el ejemplar físico ocupa poco, se lleva en trayectos y permite subrayar los argumentos sobre Washington y el mundo. Conviene a quien quiere leerlo seguido en papel y prestarlo después sin depender de un dispositivo.",
+      "texto": "'quo vadis', Washington: Ee.Uu. Frente a américa y el mundo: 44 (Khronos) solo está en tapa blanda, en la edición de Editorial Eas con 128 páginas en castellano. El 44 y Khronos del título identifican su lugar en la colección, y su ISBN es 9791388375002, con fecha 2026-09-10. No hay Kindle ni audiolibro para el libro de Pablo Javier Davoli.",
       "evidencias": [
         "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La idea de América Latina: La herida colonial y la opción decolonial (Contrapunto), de Walter Mignolo, también mira a América desde la política. 'quo vadis', Washington, de Pablo Javier Davoli, pone el foco en Washington y en Ee.Uu. frente a américa y el mundo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425453625"
       ]
     }
   ],

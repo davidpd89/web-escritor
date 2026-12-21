@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Álvaro Gallego plantea en El hilo de los sueños: La semana de los hilos dorados una lectura infantil breve de 110 páginas que cruza fantasía, aventuras y autoayuda. El título apunta a un arco temporal acotado de una semana.",
+      "texto": "Los sueños y los hilos dorados son los elementos fantásticos que anuncia El hilo de los sueños: La semana de los hilos dorados, de Álvaro Gallego. La obra pertenece a la fantasía y las aventuras infantiles, con una referencia temporal concreta a una semana dentro de su título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Pegaltor edita este volumen en tapa blanda con 110 páginas en castellano, sin opción digital ni tapa dura en los datos del catálogo. La fecha de publicación registrada es el 29 de noviembre de 2026.",
+      "texto": "El hilo de los sueños: La semana de los hilos dorados tiene 110 páginas en tapa blanda. Editorial Pegaltor publica esta edición de Álvaro Gallego en castellano, con fecha editorial del 2026-11-29 e ISBN 9788409946877.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro del catálogo fantástico, Unicornia 11 - Un regalo nevado: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia), de Ana Punset, destaca por el acabado de cubierta que aquí no figura; frente a Cuatro lunas 4: Sombras de plata, de Laura Gallego, este título no se presenta como cuarta entrega numerada.",
+      "texto": "Las aventuras de la ratita Candelita: Navidades mágicas en Villaflor, de Mary Sánchez, comparte con El hilo de los sueños: La semana de los hilos dorados la combinación de fantasía infantil y una referencia temporal. La primera sitúa las aventuras de Candelita durante unas Navidades mágicas en Villaflor; Álvaro Gallego presenta una semana asociada a sueños e hilos dorados. La diferencia está en la protagonista y el marco temporal anunciados.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410557703",
-        "isbn-9788419975683"
+        "isbn-9791399282450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "641ab1f6e725a4cb",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

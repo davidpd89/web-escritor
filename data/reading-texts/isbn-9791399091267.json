@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pepiño da nombre a Pepiño: Rebelde por necesidad, de José Aneiros Castro, dentro de biografías y memorias. El subtítulo define a Pepiño como rebelde por necesidad, no como personaje de una novela. Son 170 páginas publicadas por Imagenta con fecha 2026-02-22.",
+      "texto": "José Aneiros Castro reconstruye a Pepiño como rebelde por necesidad, según el subtítulo de Pepiño: Rebelde por necesidad. Es biografía y memorias en 170 páginas, centrada en una sola figura nombrada en el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "170 páginas en tapa blanda componen Pepiño: Rebelde por necesidad, de José Aneiros Castro, en Imagenta. La fecha de publicación es 2026-02-22. Entre los formatos disponibles no figura Kindle ni audiolibro.",
+      "texto": "Pepiño: Rebelde por necesidad, de José Aneiros Castro, se publica en tapa blanda de Imagenta. Son 170 páginas en castellano de biografías y memorias sobre Pepiño, con fecha del 22 de febrero de 2026, sin otra versión entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antoni Gaudí, vida y obra (Biografía), de Armand Puig, también sigue una vida, pero la de Antoni Gaudí y su obra. Pepiño: Rebelde por necesidad se distingue por presentar a Pepiño desde la rebeldía, no desde una obra artística.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387833732"
       ]
     }
   ],

@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Daniel da nombre a LA MIRADA DE DANIEL, la serie en la que Adriana Martínez González sitúa este título de Babidi-bú. Sus 40 páginas y su inclusión en infantil, familia y crianza lo orientan a lectura compartida sobre lo que pesa en el día a día de un niño.",
+      "texto": "Adriana Martínez González escribe para público infantil dentro de LA MIRADA DE DANIEL. El planteamiento se vincula también a familia y crianza, autoayuda y ensayo según la clasificación editorial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Fini se come su miedo: 0 (La mirada de Daniel), de Daiana Coggiola, comparte serie y planteamiento emocional breve. Cuando tuve que decir adiós: Una historia sobre el duelo: 0 (LA MIRADA DE DANIEL), de Raúl González Sandonís, se centra en cambio en el duelo, frente a la pregunta por el peso que formula Adriana Martínez González.",
+      "modulo": "que_formato_elegir",
+      "texto": "40 páginas en tapa blanda forman la edición de Babidi-bú fechada el 2026-03-16. El ISBN 9791388050596 corresponde a esa versión en castellano de LA MIRADA DE DANIEL, sin otro formato disponible.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
         "titulo"
-      ],
-      "enlaces": [
-        "isbn-9791388310898",
-        "isbn-9791388436703"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, un libro de 40 páginas se abre y se transporta con facilidad para leerlo en casa o llevarlo al colegio. Si se va a usar a diario con niños pequeños, ese formato exige más cuidado que una cubierta rígida.",
+      "modulo": "lecturas_afines",
+      "texto": "Cuando tuve que decir adiós: Una historia sobre el duelo: 0 (LA MIRADA DE DANIEL) comparte colección con el libro de Adriana Martínez González. Aquel título aborda el duelo, mientras este se clasifica además en autoayuda, ensayo, infantil y familia y crianza.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388310898"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: «mochila» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "6b4d25ef97698d05",
   "origen": "meta-web"

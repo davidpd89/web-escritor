@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eli Macías firma El roce de tus palabras, novela situada en el romance por Ediciones Raven S.p.j. El título pone el acento en las palabras y en el roce entre dos personas. Es una obra de romance sin número de serie en portada.",
+      "texto": "Eli Macías firma El roce de tus palabras, clasificada en romance y publicada por Ediciones Raven S.p.j. El título pone el acento en las palabras como vínculo, dato central para quien busca romance centrado en lo que se dicen los personajes. Son 248 páginas, una novela breve frente a romances de mayor extensión.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "248 páginas suma El roce de tus palabras, de Eli Macías, en la edición en castellano de Ediciones Raven S.p.j. del 6 de marzo de 2026. La editorial lo incluye en romance. Solo aparece disponible en tapa blanda.",
+      "texto": "248 páginas en tapa blanda forman El roce de tus palabras, de Eli Macías, en Ediciones Raven S.p.j. y en castellano. La publicación editorial es del 6 de marzo de 2026. No aparece Kindle, audiolibro ni tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
         "autores",
-        "sinopsis_editorial",
         "editorial",
-        "categorias",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando llegue la hojarasca, de Eli Macías, comparte autoría con El roce de tus palabras, así que sirve para seguir a la misma autora. La diferencia visible está en el motivo del título, hojarasca frente a palabras. Convénceme (Phoebe), de Sara Cate, ofrece en cambio romance de otra autora y con Phoebe en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412924084",
+        "isbn-9791387787578"
       ]
     }
   ],

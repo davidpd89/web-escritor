@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stella Bella Ilumina la Oscuridad, de Miranda Heintz, es un título infantil vinculado a la fantasía. Stella Bella y la oscuridad que ilumina concentran su propuesta en el propio título.",
+      "texto": "26 páginas bastan para Stella Bella Ilumina la Oscuridad, cuento infantil de Miranda Heintz sobre Stella Bella y la oscuridad. Su brevedad encaja con una lectura infantil corta, de fantasía, antes de dormir o en una sesión breve. Milton & Hugo LLC lo publica en castellano con fecha 2026-03-27.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "26 páginas en tapa blanda de Milton & Hugo LLC componen Stella Bella Ilumina la Oscuridad, de Miranda Heintz. La edición en castellano tiene publicación editorial el 27 de marzo de 2026. Tapa blanda es el formato disponible para este título infantil de 26 páginas.",
+      "texto": "Milton & Hugo LLC edita a Miranda Heintz en tapa blanda, con 26 páginas en castellano. El ISBN 9798892858540 y la fecha 2026-03-27 corresponden a Stella Bella Ilumina la Oscuridad. No constan tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Burnilda y Bruno. El día del dinosaurio, de Valerie Thomas, pone un dinosaurio en el centro infantil. Stella Bella Ilumina la Oscuridad gira en cambio sobre Stella Bella frente a la oscuridad.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023248"
       ]
     }
   ],

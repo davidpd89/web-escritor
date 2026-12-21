@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La lista invisible (WOOOBOOKS), firmada por Florencia Bazán, encaja con el tramo infantil y juvenil que se acerca por primera vez a nociones de economía. Sus 36 páginas sitúan el título en un margen breve, pensado para una lectura directa en castellano.",
+      "texto": "La lista invisible (WOOOBOOKS), de Florencia Bazán, anuncia una lista que no se ve dentro de la colección WOOOBOOKS de Babidi-bú. La editorial lo incluye en economía y en infantil y juvenil, y sus 36 páginas lo dejan en cuento breve.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "sinopsis_editorial",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Treinta y seis páginas reúne la edición en Tapa dura publicada por Babidi-bú, bajo el sello Babidi-bu Libros. Al contar con un único formato disponible, toda la obra se concentra en esta encuadernación impresa en castellano.",
+      "texto": "Babidi-bu Libros publica La lista invisible (WOOOBOOKS) en tapa dura y en castellano, con 36 páginas. El cuento de Florencia Bazán se ofrece solo en ese álbum impreso, sin Kindle ni tapa blanda entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "edicion",
-        "idioma"
+        "titulo",
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La mano invisible (Serie Great Ideas), de Adam Smith, comparte el contraste con lo invisible en el título, pero se aleja de la tradición clásica de teoría económica. Con La Ventaja Invisible: 1 (Saga Invisible), de Antonio Plaza, coincide en la idea de ventaja oculta, aunque su planteamiento se separa del registro de 36 páginas de Florencia Bazán.",
+      "texto": "MONEY Academy 1. MONEY Academy y la fuente de la eterna riqueza (La isla del tiempo), de Natalia de Santiago, comparte el interés por el dinero que sugiere la clasificación en economía. ¡Un, dos, tres, abrir, abrir y abrir! (EL EQUILIBRIO DE MORFEO), de Paula Zurdo, se apoya en contar y abrir, frente a una lista invisible.",
       "evidencias": [
-        "afines_catalogo",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788430601011",
-        "isbn-9791399303926"
+        "isbn-9791388537097",
+        "isbn-9788408280422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "682ac240f65bf0b3",
-  "origen": "gemini-web"
+  "fuente_hash": "9ed68b15c86242ef",
+  "origen": "meta-web"
 }

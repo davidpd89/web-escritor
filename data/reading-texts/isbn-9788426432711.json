@@ -4,30 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Natalia Ginzburg firma Las palabras de la noche (Narrativa), incluido en narrativa contemporánea y novela histórica. Son 152 páginas, una extensión breve para esa doble ubicación editorial.",
+      "texto": "Las palabras de la noche (Narrativa), de Natalia Ginzburg, pertenece a la narrativa contemporánea con una vinculación editorial a la novela histórica. Su planteamiento interesa a lectores que buscan ficción literaria relacionada con ambos ámbitos. Lumen publica esta obra en castellano dentro de su línea de narrativa.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "152 páginas en tapa blanda forman la edición de Lumen fechada el 2025-04-30. Las palabras de la noche (Narrativa), de Natalia Ginzburg, se publica en castellano y la editorial la incluye en narrativa contemporánea y novela histórica.",
+      "texto": "Las palabras de la noche (Narrativa) cuenta con 152 páginas en tapa blanda. Lumen publica esta edición de Natalia Ginzburg en castellano, con fecha editorial de 2025-04-30. El volumen se presenta con encuadernación de tapa blanda.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La chica / Girl (Narrativa), de Edna O'Brien, comparte con Las palabras de la noche (Narrativa) su presentación como obra de narrativa literaria. La diferencia identificable está en el motivo anunciado por los títulos: Edna O'Brien sitúa a una chica en el centro, mientras que Natalia Ginzburg destaca las palabras y la noche. Las palabras de la noche también aparece vinculada editorialmente a la novela histórica.",
+      "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426406354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e90f025d5c6391e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

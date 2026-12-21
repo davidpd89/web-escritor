@@ -4,32 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todd McGowan firma Autosabotaje: Cómo nos empeñamos en no florecer: Cómo nos empeñamos en no florecer para lectores de ensayo, filosofía y psicología. Seísmos lo publica en castellano, con fecha editorial del 2026-12-09.",
+      "texto": "El autosabotaje como impulso inconsciente es la cuestión central del ensayo de Todd McGowan. Su planteamiento relaciona las decisiones perjudiciales para uno mismo con los vínculos amorosos, el apoyo a dirigentes autoritarios y la conducta ética. La argumentación combina psicoanálisis y filosofía, con Hegel como referencia intelectual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Seísmos publica Autosabotaje: Cómo nos empeñamos en no florecer: Cómo nos empeñamos en no florecer en castellano y tapa blanda. Esta presentación incorpora un prólogo de Todd McGowan, una introducción contextual de Juan I. Iturraspe y un epílogo de Michael Downs. Su ISBN es 9791399146936 y la fecha de publicación editorial es el 9 de diciembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La pulsión de muerte se interpreta como una fuerza capaz de producir daño y, al mismo tiempo, sostener decisiones éticas contrarias a la presión social. Todd McGowan aplica esta contradicción al populismo, las relaciones sentimentales y el sacrificio personal. Su análisis cuestiona que la adhesión a líderes autoritarios pueda explicarse únicamente mediante la ignorancia de sus votantes.",
       "evidencias": [
         "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Elogio de la renuncia: Un ensayo sobre lo que dejamos ir para vivir, de Adam Phillips, plantea en su subtítulo dejar ir para vivir, mientras el de Todd McGowan habla de empeñarse en no florecer. Ignorancia y felicidad: Sobre el deseo de no saber (Ensayo y Pensamiento), de Mark Lilla, desplaza el foco hacia el deseo de no saber.",
+      "texto": "Elogio de la renuncia: Un ensayo sobre lo que dejamos ir para vivir, de Adam Phillips, comparte con Autosabotaje: Cómo nos empeñamos en no florecer: Cómo nos empeñamos en no florecer el interés por aquello a lo que una persona renuncia. La diferencia está en el enfoque documentado: Todd McGowan estudia la renuncia perjudicial desde la pulsión inconsciente y sus consecuencias políticas y éticas, mientras que el título de Adam Phillips sitúa la renuncia en relación con la vida.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410358409",
-        "isbn-9791387600716"
+        "isbn-9788410358409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8908042663182e5",
-  "origen": "meta-web"
+  "fuente_hash": "3dcf962b7be4dbad",
+  "origen": "copilot-web"
 }

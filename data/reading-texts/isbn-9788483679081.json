@@ -4,34 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Narrativa de Eduardo Lagar con guiño metaliterario en su propio título, Toda esa mierda a fake american novel se dirige a lectores de ficción contemporánea atraídos por ese cruce. Su extensión de 432 páginas marca una novela de largo aliento dentro del catálogo de KRK Ediciones.",
+      "texto": "Eduardo Lagar firma Toda esa mierda a fake american novel, una propuesta de narrativa contemporánea con el referente americano ya en el título. Sus 432 páginas marcan una lectura extensa, no una pieza breve de paso.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 432 páginas, la edición de KRK Ediciones de Toda esa mierda a fake american novel, de Eduardo Lagar, se publica en castellano con encuadernación en tapa blanda. En el catálogo no hay alternativa en e-book ni audiolibro, de modo que todo el recorrido de narrativa contemporánea pasa por este volumen impreso. Su fecha de publicación editorial figura como 2026-11-04 bajo el ISBN 9788483679081.",
+      "texto": "432 páginas en tapa blanda es la edición de KRK Ediciones de Toda esa mierda a fake american novel, de Eduardo Lagar, en castellano. Fecha editorial 2026-11-04 e ISBN 9788483679081 identifican ese tomo impreso. Kindle y audiolibro no aparecen entre los formatos de esta ficha, así que la decisión es comprar ese volumen o esperar otra edición.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Anomal (Narrativa), de Blanca Morel, el título de Eduardo Lagar anuncia el juego con lo americano y se extiende 432 páginas. Anomal (Narrativa) se presenta solo con ese título breve, mientras Toda esa mierda a fake american novel desarrolla su guiño en el propio enunciado.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "categorias",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8bfaa5deff21edd9",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

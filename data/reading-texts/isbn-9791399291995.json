@@ -4,48 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Piscolabis de humor reúne relatos independientes de Varias Autoras que utilizan el humor para tratar situaciones cotidianas y extraordinarias. La amistad, los concursos para séniors, las cenas y las investigaciones detectivescas forman parte de una antología orientada a lectores adultos interesados en historias breves de temática variada.",
+      "texto": "La amistad, la música y las relaciones sociales son algunos de los intereses que reúne Piscolabis de humor. Sus historias recurren a situaciones cotidianas, desde las conversaciones en una peluquería hasta las celebraciones de una fiesta mayor, para explorar sus posibilidades cómicas.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Piscolabis de humor reúne relatos cómicos de autoría colectiva y constituye la quinta antología del grupo de escritoras. Cada narradora cultiva un estilo diferente, con argumentos que incluyen competiciones entre séniors, detectives necesitados de trabajo y encuentros alrededor de una mesa.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Piscolabis de humor se comercializa exclusivamente en tapa blanda, con 400 páginas en castellano. Editorial Maluma reúne en este volumen la quinta antología del colectivo de escritoras, cuya estructura de relatos independientes permite alternar la lectura de distintas autoras sin seguir una trama continua.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Piscolabis de humor tiene 400 páginas y se presenta en tapa blanda, en castellano. Editorial Maluma publica esta antología de Varias Autoras el 15 de diciembre de 2026, con relatos que abordan diferentes situaciones mediante el humor.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "autores",
-        "fecha_publicacion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Historias de mi tío Alfredo (Ilustrados) comparte con Piscolabis de humor el uso del relato breve para desarrollar situaciones humorísticas, pero reúne 50 microrrelatos de Jorge Salvador Galindo centrados en el surrealismo y el humor irreverente. El Club de la Derrota parte de una condición concreta para pertenecer a un grupo, mientras Piscolabis de humor distribuye sus historias entre personajes y situaciones independientes.",
+      "texto": "Historias de mi tío Alfredo (Ilustrados) comparte con Piscolabis de humor la combinación de narraciones independientes y comicidad. El primero reúne 50 microrrelatos marcados por el surrealismo y la irreverencia, mientras que Piscolabis de humor presenta una antología colectiva con situaciones y estilos narrativos diversos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial",
-        "autores"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387811693",
         "isbn-9791388299513"
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "ae5f2b703f2df7e6",
-  "origen": "copilot-web"
+  "origen": "chatgpt-web"
 }

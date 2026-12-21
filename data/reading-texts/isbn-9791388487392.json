@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el vol.04 de Sss class revival hunter, de Bill K y Neida Sinnoa. Conviene situarlo tras los volúmenes anteriores de esa misma serie juvenil de fantasía y aventuras.",
+      "texto": "El título lo identifica como el vol.04 de Sss class revival hunter, de Bill K y Neida Sinnoa. Conviene llegar con los volúmenes anteriores leídos, porque esta entrega continúa la serie en clave de fantasía y aventuras.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,14 +13,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "350 páginas en tapa blanda (Bunko) es la presentación de Ivrea para Sss class revival hunter vol.04, de Bill K y Neida Sinnoa. La edición en castellano tiene publicación editorial 2026-10-22. No consta Kindle ni otra encuadernación, así que el vol.04 se compra en ese formato Bunko.",
+      "texto": "350 páginas en tapa blanda (Bunko) suma Sss class revival hunter vol.04, de Bill K y Neida Sinnoa, en la edición de Ivrea en castellano. El vol.04 del título marca el lugar de la entrega dentro de la serie. Fecha editorial 2026-10-22 e ISBN 9791388487392 identifican este tomo bunko.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Isekai Samurai 05, de Keigo Saito, también llega como entrega numerada de una serie. Sss class revival hunter vol.04, de Bill K y Neida Sinnoa, se sitúa en el cuarto volumen y nombra al cazador en su título.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388450839"
       ]
     }
   ],

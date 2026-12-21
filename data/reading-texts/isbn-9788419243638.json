@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paolo Di Paolo titula Novela sin humanos: 18 (Otros Mares) con la ausencia de humanos ya declarada. El 18 y Otros Mares sitúan el volumen dentro de esa colección para quien sigue sus títulos.",
+      "texto": "Novela sin humanos: 18 (Otros Mares), de Paolo Di Paolo, pertenece a la narrativa contemporánea con una vinculación editorial a la ciencia ficción. Su título plantea la ausencia de humanos como cuestión central y la sitúa dentro de Otros Mares. Esta combinación orienta la lectura hacia quienes buscan ficción contemporánea relacionada con planteamientos especulativos.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tres Hermanas edita Novela sin humanos: 18 (Otros Mares), de Paolo Di Paolo, en tapa blanda. Son 220 páginas en castellano, con fecha 2025-09-24 y el 18 de Otros Mares en el título. No aparecen Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Novela sin humanos: 18 (Otros Mares) cuenta con 220 páginas en tapa blanda. Tres Hermanas publica esta edición de Paolo Di Paolo en castellano, con fecha editorial de 2025-09-24. El título incorpora la identificación 18 dentro de Otros Mares.",
       "evidencias": [
-        "editorial",
         "titulo",
         "autores",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde Nadie Responde, de Fran Rosmarino, permite comparar Novela sin humanos: 18 (Otros Mares) con otra obra cuyo título plantea una ausencia. La diferencia está en el objeto de esa ausencia: Fran Rosmarino alude a la falta de respuesta, mientras que Paolo Di Paolo anuncia una novela sin humanos. Novela sin humanos también aparece vinculada editorialmente a la ciencia ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370674687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "771a3a4db2b243e0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Monsieur Ferlinguetti, de Pablo de Cuba Soria, tiene 78 páginas de narrativa contemporánea en castellano. Su extensión breve lo sitúa como una lectura corta de ficción actual, sin el desarrollo propio de una novela extensa.",
+      "texto": "Monsieur Ferlinguetti, de Pablo de Cuba Soria, se presenta como narrativa contemporánea para lectores interesados en ficción literaria breve. El título sitúa a Monsieur Ferlinguetti como referencia central de la obra. Blurb publica esta edición en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
+        "editorial",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Blurb publica Monsieur Ferlinguetti en tapa blanda, con 78 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles de esta edición.",
+      "texto": "Monsieur Ferlinguetti tiene 78 páginas y encuadernación en tapa blanda. Blurb publica esta edición de Pablo de Cuba Soria en castellano, con fecha editorial de 2025-07-02. El volumen reúne su contenido en una edición impresa de extensión breve.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diarios para Stefan Zweig, de José Prats Sariol, permite comparar Monsieur Ferlinguetti con otra obra cuyo título incorpora una referencia personal. La diferencia está en el planteamiento anunciado: Diarios para Stefan Zweig remite a la escritura diarística, mientras que Monsieur Ferlinguetti se presenta como narrativa contemporánea bajo el nombre de su figura titular.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798211470088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e0a3ac1d24900c61",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

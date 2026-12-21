@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jon Sistiaga escribe Ninguna guerra se parece a otra desde un terreno entre biografías y memorias, historia y ensayo. La comparación entre guerras, negada en el título, define su punto de partida.",
+      "texto": "Ninguna guerra se parece a otra (Best Seller | Ficción), de Jon Sistiaga, se orienta a lectores interesados en la guerra desde una perspectiva histórica y ensayística. El título plantea la singularidad de cada conflicto como cuestión central. Su clasificación también la vincula con las biografías y memorias.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,21 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ninguna guerra se parece a otra (Best Seller | Ficción), de Jon Sistiaga, se edita como libro de bolsillo de 384 páginas. Penguin Bolsillo lo publicó en castellano el 2025-09-25 y los formatos disponibles lo recogen como tapa blanda.",
+      "texto": "Ninguna guerra se parece a otra (Best Seller | Ficción) tiene 384 páginas en formato de libro de bolsillo. Penguin Bolsillo publica esta edición de Jon Sistiaga en castellano, con fecha editorial de 2025-09-25. La encuadernación corresponde a tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
         "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
         "editorial",
         "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Momentos estelares de la humanidad (NO FICCIÓN), de Stefan Zweig, comparte con Ninguna guerra se parece a otra (Best Seller | Ficción) el interés por acontecimientos humanos desde una perspectiva histórica. La diferencia está en la amplitud del asunto: Stefan Zweig anuncia momentos destacados de la humanidad, mientras que Jon Sistiaga centra su obra en las diferencias entre guerras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419990211"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "17bdeb1bd84801f1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

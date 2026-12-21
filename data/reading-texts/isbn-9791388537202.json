@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes leen en compañía de niños pequeños encuentran en Ottilia Otter: 0 (WOOOBOOKS) un relato breve de Noelia Casanova. Sus 40 páginas encajan en la lectura compartida vinculada a la crianza y al catálogo WOOOBOOKS.",
+      "texto": "La autonomía infantil y el aprendizaje ante el peligro son los temas de Ottilia Otter: 0 (WOOOBOOKS), de Noelia Casanova. La protagonista es una nutria joven que intenta demostrar su independencia, pero una decisión precipitada la obliga a reconsiderar qué significa actuar con valentía.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Babidi-bú ofrece Ottilia Otter: 0 (WOOOBOOKS) exclusivamente en cartoné, con 40 páginas en castellano. Salió el 14 de diciembre de 2026 sin otras presentaciones listadas en el catálogo.",
+      "texto": "Ottilia Otter: 0 (WOOOBOOKS) cuenta con 40 páginas en tapa dura, publicadas en castellano por Babidi-bú. Esta edición de diciembre de 2026 pertenece a WOOOBOOKS y contiene la historia de una nutria que afronta las consecuencias de una decisión impulsiva.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "LUNA 3 - La luna roja comparte con Ottilia Otter: 0 (WOOOBOOKS) el tratamiento de la valentía como una cualidad que debe ponerse a prueba. LUNA 3 - La luna roja plantea el conflicto alrededor de una oscuridad interior, mientras que Ottilia Otter: 0 (WOOOBOOKS) lo desarrolla mediante el peligro provocado por una decisión impulsiva y la ayuda de un nuevo amigo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410050594"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dacf37eba2f232f4",
-  "origen": "gemini-web"
+  "fuente_hash": "53a2755e5348e57c",
+  "origen": "copilot-web"
 }

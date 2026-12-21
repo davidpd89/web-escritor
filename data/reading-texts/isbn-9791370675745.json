@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juanlu Ruiz titula su libro Los lugares que dejamos, con los lugares abandonados como materia de memoria. Quien lea biografías y memorias ligadas al desplazamiento encontrará ese punto de partida.",
+      "texto": "Los lugares que dejamos, de Juanlu Ruiz, se presenta dentro de las biografías y memorias y la literatura de viajes. Su título vincula la idea de los lugares con aquello que se abandona, mientras que su clasificación editorial lo sitúa en el ámbito de las experiencias personales y los desplazamientos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,28 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grupo Editorial Círculo Rojo lo edita en tapa blanda con 138 páginas. No hay otro formato disponible en esta edición en castellano.",
+      "texto": "Los lugares que dejamos tiene una edición de 138 páginas en tapa blanda. Grupo Editorial Círculo Rojo publica el volumen de Juanlu Ruiz en castellano, con fecha del 2026-12-04 e ISBN 9791370675745.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cartas desde Estambul: 3 (Meridianos), de Lady Mary Wortley Montagu, adopta la forma de cartas desde una ciudad concreta. Los lugares que dejamos, en cambio, nombra en plural los lugares dejados atrás.",
+      "texto": "Apuntes sobre México (fuera de colección), de Conde Harry Kessler, comparte con Los lugares que dejamos, de Juanlu Ruiz, el interés por los lugares como materia de escritura personal. El primero identifica México como espacio concreto y adopta la forma anunciada de apuntes; el segundo plantea desde su título una relación con los lugares abandonados y aparece clasificado entre las memorias y los viajes.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399142549"
+        "isbn-9788425440397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "00ef59135069bbba",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

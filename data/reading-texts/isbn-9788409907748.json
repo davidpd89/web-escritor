@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de desarrollo personal que siguen la serie LUA Y KAEL de Marian Plata y buscan un texto de 245 páginas sobre camino interior. No encaja con quien busca novela de ficción o manual técnico sin componente de autoayuda.",
+      "texto": "Un recorrido de 245 páginas en desarrollo personal define LUA Y KAEL: El camino interior, obra de Marian Plata. Responde a lectores interesados en el trabajo introspectivo bajo el sello El Barco de Luz Plata.",
       "evidencias": [
+        "numero_paginas",
+        "categorias",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La tapa blanda de 245 páginas sirve para subrayar y llevar a sesiones o talleres, mientras la versión Kindle permite leer en móvil y llevar notas sincronizadas.",
+      "texto": "El catálogo reúne Tapa blanda y Kindle para LUA Y KAEL: El camino interior, con 245 páginas en la edición impresa de El Barco de Luz Plata. Elegir Kindle evita el volumen físico de 245 páginas, mientras que la tapa blanda mantiene la edición publicada el 2026-09-13.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con LUA Y KAEL: El valor de elegir, de Marian Plata, este título abre el recorrido interior frente a una entrega centrada en la toma de decisiones. Frente a LUA Y KAEL: Sostener el cambio, de Marian Plata, cambia el énfasis desde el inicio del proceso hacia el mantenimiento de lo transformado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409907755",
+        "isbn-9788409932979",
+        "isbn-9788409959778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "04d1765fef82ce55",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

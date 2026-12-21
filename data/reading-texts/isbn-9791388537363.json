@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maia, una mustang marismeña, cuenta sus memorias en este libro infantil de Raquel Calero. Son 40 páginas en El planeta imaginario para quien busca un cuento con una yegua como protagonista nombrada.",
+      "texto": "Los pequeños lectores interesados en los caballos y las historias sobre animales encontrarán en Maia una protagonista marcada por la separación de su hogar. Su historia permite explorar la pérdida, la valentía y la búsqueda de la libertad desde una perspectiva infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Babidi-bú edita Maia, memorias de una mustang marismeña: 0 (El planeta imaginario) en tapa dura. El volumen suma 40 páginas en castellano, como único formato.",
+      "texto": "Raquel Calero presenta su historia en un volumen de 40 páginas encuadernado en tapa dura. Babidi-bú publica el cuento en castellano dentro de El planeta imaginario.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caperucita Roja, el bosque te necesita: 0 (El planeta imaginario) comparte con la historia de Maia la presencia de entornos naturales. Mientras el título de Ariel Lois sitúa el bosque en el centro de su propuesta, Raquel Calero vincula Doñana con el origen legendario de los mustang de Norteamérica.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387982621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4859687dc95af01",
-  "origen": "meta-web"
+  "fuente_hash": "0d35ba85e6b85157",
+  "origen": "chatgpt-web"
 }

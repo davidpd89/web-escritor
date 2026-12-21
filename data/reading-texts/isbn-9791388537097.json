@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paula Zurdo firma ¡Un, dos, tres, abrir, abrir y abrir! (EL EQUILIBRIO DE MORFEO), de 40 páginas para público infantil. La cuenta y la repetición de abrir marcan su juego verbal desde el título.",
+      "texto": "¡Un, dos, tres, abrir, abrir y abrir! (EL EQUILIBRIO DE MORFEO) presenta una aventura fantástica infantil protagonizada por Marco y Marina. Los hermanos se pierden en un bosque mientras buscan a sus padres y encuentran unos huevos que esconden un secreto. La historia combina criaturas extraordinarias, obstáculos y la necesidad de regresar a casa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "40 páginas en tapa dura recogen el juego de contar y abrir de Paula Zurdo en EL EQUILIBRIO DE MORFEO. Babidi-bú lo vende en castellano como álbum infantil cerrado, identificado por esa colección. Tapa blanda, Kindle y audiolibro no están disponibles.",
+      "texto": "¡Un, dos, tres, abrir, abrir y abrir! (EL EQUILIBRIO DE MORFEO) tiene 40 páginas en tapa dura. Babidi-bú publica esta edición de Paula Zurdo en castellano, fechada el 2026-12-07. El volumen pertenece a la referencia EL EQUILIBRIO DE MORFEO indicada en el título.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La leyenda del lazo infinito comparte con ¡Un, dos, tres, abrir, abrir y abrir! (EL EQUILIBRIO DE MORFEO) la ambientación en un bosque donde aparecen criaturas extraordinarias y secretos. El libro de Pedro Cortés Jiménez sigue a Daniel en una aventura que transforma su vida, mientras que Paula Zurdo presenta a Marco y Marina intentando regresar con sus padres. La diferencia está entre una aventura individual y la búsqueda compartida de dos hermanos.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388099489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "905e52e7ff2e7983",
-  "origen": "meta-web"
+  "fuente_hash": "0fee11a2599744a4",
+  "origen": "copilot-web"
 }

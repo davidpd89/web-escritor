@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para siempre se repite en el título de Salvador Marmol Navarro y marca una poesía volcada en lo que dura o deja de durar. Son 152 páginas, más extensión que un poemario breve, publicadas en castellano. La editorial lo sitúa también cerca de psicología y ensayo, además de poesía.",
+      "texto": "Salvador Marmol Navarro titula Para siempre fue para siempre un libro clasificado como poesía. La inclusión editorial añade psicología y ensayo a esa clasificación. La repetición del título pone el acento en la permanencia como tema.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
+        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Salvador Mármol Navarro edita 152 páginas en tapa blanda. No aparecen Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "152 páginas componen la tapa blanda de Salvador Mármol Navarro para Para siempre fue para siempre. Salvador Marmol Navarro lo publica en castellano solo en ese formato. La versión Kindle y el audiolibro quedan fuera de las opciones.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde Habitan Las Palabras - Poemas Y Reflexiones De Un Terapeuta (SENTILIBROS) anuncia poemas y reflexiones de un terapeuta. Balada de los esqueletos, de Allen Ginsberg, usa la balada como forma nombrada, distinta del título repetido Para siempre fue para siempre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426741547",
+        "isbn-9788433929464"
       ]
     }
   ],

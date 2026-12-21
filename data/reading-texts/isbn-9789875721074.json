@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los primeros pobladores de Córdoba hasta el Imperio Tiwanaku centran la lectura de quienes buscan arqueología y poblamiento temprano. Sebastián Apesteguía y José Luis Picciuolo Valls condensan el recorrido en 180 páginas.",
+      "texto": "Sebastián Apesteguía y José Luis Picciuolo Valls recorren las sociedades prehistóricas de Córdoba desde los primeros pobladores. El límite final es el Imperio Tiwanaku, dato que acota el periodo.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Córdoba es el territorio y las sociedades prehistóricas son el objeto, desde los primeros pobladores hasta el Imperio Tiwanaku. Historia Originaria de Córdoba sitúa ese recorrido dentro de una historia de origen territorial. Sebastián Apesteguía y José Luis Picciuolo Valls lo desarrollan en 180 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -12,32 +20,30 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Las sociedades prehistóricas de Córdoba se presentan dentro de Historia Originaria de Córdoba. Universitas - Editorial Científica Universitaria editó este volumen el 23 de marzo de 2026.",
+      "modulo": "que_formato_elegir",
+      "texto": "Universitas - Editorial Científica Universitaria lo edita en tapa blanda de 180 páginas. El ISBN 9789875721074 identifica esa edición en castellano del 23 de marzo de 2026. La lista de formatos se limita a ese impreso.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "isbn13",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda · Universitas - Editorial Científica Universitaria recoge la única opción disponible de Las Sociedades Prehistóricas de Córdoba: Desde los Primeros Pobladores al Imperio Tiwanaku (Historia Originaria de Córdoba). Dispone de 180 páginas en castellano (es), publicadas el 2026-03-23 bajo el ISBN 9789875721074. Carece de otras encuadernaciones o ediciones electrónicas en el listado.",
+      "modulo": "lecturas_afines",
+      "texto": "Córdoba después de los Incas: Los Primeros Momentos de la Intervención Europea (Historia Originaria de Córdoba) continúa la misma colección en una etapa posterior. Frente a los primeros pobladores, ese título se sitúa tras los Incas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789875721142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2ea70d0ad6c5b233",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jörg Fauser aparece en Materia prima: 66 (al margen), publicado por Sajalín Editores. Sus 296 páginas y el número 66 de al margen lo sitúan dentro de esa colección de narrativa contemporánea.",
+      "texto": "Jörg Fauser firma Materia prima: 66 (al margen) dentro de la narrativa contemporánea. Quien busca un título identificado por el 66 y el apunte al margen encuentra aquí esa propuesta de Sajalín Editores.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "al margen numera como 66 esta obra de Jörg Fauser publicada por Sajalín Editores en castellano. La presentación es tapa blanda, con 296 páginas y ISBN 9788412872262. Materia prima no aparece en formato digital ni en tapa dura entre las opciones disponibles.",
+      "texto": "296 páginas en tapa blanda forman Materia prima: 66 (al margen), de Jörg Fauser, en la edición en castellano de Sajalín Editores. La fecha editorial es el 4 de marzo de 2026. No aparece Kindle ni audiolibro entre los formatos disponibles, así que la elección se reduce a este volumen impreso.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "sinopsis_editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "isbn13"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El viejo escritorio (Andanzas), de Aki Shimazaki, Materia prima: 66 (al margen) se presenta con numeración y apunte entre paréntesis. Ambos títulos se mueven en narrativa, pero el de Jörg Fauser se distingue por ese 66 que marca su identidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411077521"
       ]
     }
   ],

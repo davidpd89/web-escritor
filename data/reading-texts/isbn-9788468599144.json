@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un recorrido de búsqueda creativa define Un camino de exploración, firmado por Eladio Díaz Arango. Editado por Bubok Publishing el 2026-10-16, el libro alcanza las 85 páginas. Se inscribe en Arte y diseño con un planteamiento breve.",
+      "texto": "Un camino de exploración, firmado por Eladio Díaz Arango, se presenta como una obra breve de 85 páginas editada por Bubok Publishing en castellano. Encaja con lectores que siguen la producción de este compositor y buscan un recorrido acotado dentro de su catálogo.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción listada para Un camino de exploración es Tapa blanda. Bubok Publishing publica esta edición en castellano de 85 páginas, asociada al ISBN 9788468599144. La ficha registra Tapa blanda · Bubok Publishing sin formatos alternativos.",
+      "texto": "Solo figura en tapa blanda bajo el sello Bubok Publishing, con 85 páginas y fecha de publicación del 2026-10-16. No hay alternativa digital ni en cartoné registrada para este ISBN.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
+        "edicion",
         "numero_paginas",
-        "isbn13",
-        "edicion"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Cancionero, de Eladio Díaz Arango, este título plantea un recorrido de exploración de 85 páginas del mismo autor. También diverge de Colección Lorca. Así que pasen cinco años, de Federico García Lorca, al no compartir ni autoría ni el planteamiento de su catálogo.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468582115",
+        "isbn-9781978019409"
       ]
     }
   ],

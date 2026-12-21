@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudiantes y estudiosos interesados en el reinado de Carlos III tienen en El Madrid de Carlos III: Para estudiantes y estudiosos una aproximación histórica centrada en la capital. Jesús Díez de Palma delimita el foco en la evolución urbana e institucional de Madrid durante ese periodo. No funciona como guía de calles ni como relato de ficción sobre la ciudad.",
+      "texto": "Para estudiantes y estudiosos, así delimita Jesús Díez de Palma El Madrid de Carlos III ya en el subtítulo. Ediciones la Libreria lo incluye en historia y lo publica en castellano con 296 páginas. Madrid y Carlos III fijan ciudad y reinado, de modo que el libro se orienta a ese periodo concreto y no a una historia general de la capital.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 296 páginas encuadernadas en tapa blanda, El Madrid de Carlos III: Para estudiantes y estudiosos se ofrece en una única presentación impresa. Ediciones la Libreria edita este ejemplar en castellano sin variantes en tapa dura, Kindle o audiolibro.",
+      "texto": "296 páginas en tapa blanda forman la edición de Ediciones la Libreria, ISBN 9788498736243. Está fechada el 2026-10-08 y en castellano. Kindle y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "edicion",
-        "idioma"
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madrid en 300 historias, de Carlos Ibares Sanz, organiza la ciudad en 300 historias según su título. Jesús Díez de Palma acota El Madrid de Carlos III a un reinado y a estudiantes y estudiosos. La diferencia está entre el recorrido amplio por historias y el foco en Carlos III.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788498736076"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9a48fd1377593b2d",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

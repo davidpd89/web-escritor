@@ -4,34 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las Hijas de María, cofradía de mujeres de la alta sociedad, ocupan el centro de la novela de Francisca Solar. Su historia se cruza con un templo jesuita incendiado en Chile durante 1863 y con víctimas que quedaron sin justicia.",
+      "texto": "Francisca Solar sitúa en 1863 el caso de las Hijas de María y el fuego en la Iglesia de la Compañía de Jesús en Santiago de Chile. Interesa a quienes buscan novela histórica sobre diplomacia de Lincoln, fuero eclesiástico y más de dos mil víctimas sin justicia civil.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El buzón donde las asociadas confesaban deseos, pecados y abusos a la Virgen da título y eje al relato. La misión diplomática del presidente Lincoln y el fuero eclesiástico enmarcan la tragedia de 1863.",
+      "texto": "El incendio del templo jesuita y el buzón salvado de las llamas sostienen una trama que cruza misión diplomática de Lincoln y denuncia institucional. No es un manual ni una crónica académica, sino una novela histórica con foco en las voces de las asociadas.",
       "evidencias": [
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Stefano Books edita 640 páginas en tapa dura como único formato, sin Kindle ni audiolibro. Buzón de las impuras, el coleccionista TD (Chi) (Narrativa general), de Francisca Solar, salió el 2026-11-05 en castellano. Es un volumen impreso extenso, sin alternativa digital citada.",
+      "texto": "Stefano Books reúne en tapa dura las 640 páginas de Buzón de las impuras, el coleccionista TD (Chi) (Narrativa general), con fecha de publicación 2026-11-05. El catálogo no recoge edición en tapa blanda, Kindle ni audiolibro para esta referencia identificada con el ISBN 9789566402770. Para quien busca el texto en castellano de Francisca Solar, la elección se reduce a ese volumen físico.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
         "autores",
-        "fecha_publicacion"
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Vidas opuestas: Francesc Macià y Alfonso XII, de José M. Carrera, centrada en dos figuras políticas del siglo XX, esta obra traslada el foco a un suceso eclesiástico y diplomático de 1863. Con Algo más de la infamia, de Carlos Manuel Suárez Tiney, comparte la revisión de episodios históricos coloniales, aunque aquí el eje es el incendio de Santiago de Chile.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399172256",
+        "isbn-9791388241390"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "36941151bcdd9cec",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

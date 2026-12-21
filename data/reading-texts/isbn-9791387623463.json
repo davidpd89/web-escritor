@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Antonio Perea reúne relatos bajo tres figuras del título, caminantes, viejos y soñadores, con la marca (Narrativa) tras el nombre. Ediciones Carena lo fecha el 10 de enero de 2026 y lo deja en 108 páginas, formato breve para leer cuento a cuento.",
+      "texto": "Los caminantes, los viejos y los soñadores aparecen como destinatarios expresos de Cuentos para caminantes, viejos y soñadores (Narrativa), de Juan Antonio Perea. El título presenta una propuesta de cuentos dentro de la narrativa contemporánea, organizada alrededor de esas tres figuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Fechado el 10 de enero de 2026, se registra solo en tapa dura y en castellano. Sus 108 páginas van en esa única encuadernación de Ediciones Carena, sin tapa blanda, Kindle ni audiolibro entre los formatos.",
-      "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Cuentos para caminantes, viejos y soñadores (Narrativa) reúne 108 páginas en una edición de tapa dura. Ediciones Carena publica este volumen en castellano, con fecha del 10 de enero de 2026 e ISBN 9791387623463.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La metamorfosis y otros cuentos: Ediciones icónicas, de Franz Kafka, también agrupa cuentos bajo un título principal. Juan Antonio Perea, en cambio, ordena los suyos en torno a caminantes, viejos y soñadores, sin una pieza que dé nombre al conjunto.",
+      "texto": "Antología de cuentos taiwaneses contemporáneos (Ediciones Especiales), de Luisa Shu-Ying Chang y Luisa Cheng-Fan Chen, comparte con Cuentos para caminantes, viejos y soñadores (Narrativa) el formato narrativo de cuentos. La antología delimita su ámbito mediante la procedencia taiwanesa y la contemporaneidad; Juan Antonio Perea identifica su propuesta mediante tres figuras humanas: caminantes, viejos y soñadores.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491058168"
+        "isbn-9791387745622",
+        "isbn-9791399267402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9dc4d895bb98186c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

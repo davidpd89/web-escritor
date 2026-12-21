@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en El canon Formentor: Una historia de la literatura (Fuera de colección) una historia de la literatura contada en 736 páginas desde la Historia y el Ensayo. No encaja con quien quiere novela breve o lectura de ficción ligera.",
+      "texto": "La historia de la literatura constituye el eje de El canon Formentor: Una historia de la literatura (Fuera de colección), de Fundación Formentor. Su planteamiento reúne historia y ensayo, con el canon literario como concepto central para estudiar la tradición y la selección de obras literarias.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El canon Formentor: Una historia de la literatura (Fuera de colección) está disponible en Tapa blanda, con 736 páginas que se sostienen bien para consulta y subrayado. Al ser el único formato listado, concentra la lectura extensa y el uso de mesa.",
+      "texto": "Editorial Anagrama publica El canon Formentor: Una historia de la literatura (Fuera de colección) en tapa blanda, con 736 páginas en castellano. El volumen de Fundación Formentor tiene fecha editorial 2026-09-09 y está identificado con el ISBN 9788433950512.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las armas y las letras: Literatura y guerra civil (1936-1939) (Contemporánea), de Andrés Trapiello, comparte con El canon Formentor: Una historia de la literatura (Fuera de colección) el interés por la historia literaria. El primero delimita su estudio a la relación entre literatura y guerra civil durante 1936-1939, mientras que Fundación Formentor plantea una historia de la literatura desde la noción de canon.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423370603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "38c1feacb9dd9c6f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

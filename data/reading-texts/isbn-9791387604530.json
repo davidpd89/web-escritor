@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La hija: 240 (Poesía), de María García Zambrano, pertenece a la poesía y sitúa la figura de la hija en el centro de su título. Esa referencia familiar delimita el motivo anunciado de la obra. Su presentación corresponde a un volumen poético identificado con el número 240.",
+      "texto": "María García Zambrano publica La hija como número 240 de Poesía, en 84 páginas. Quien busca un poemario breve identificado por ese título familiar puede situarlo por colección y extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vaso Roto Ediciones publica La hija: 240 (Poesía) en tapa blanda, con 84 páginas. La edición en castellano de María García Zambrano lleva el ISBN 9791387604530. El volumen incorpora el número 240 en su identificación editorial.",
+      "texto": "84 páginas tiene La hija: 240 (Poesía), de María García Zambrano, en la edición en castellano de Vaso Roto Ediciones del 15 de junio de 2026. Su ISBN 9791387604530 se registra en tapa blanda, sin Kindle ni audiolibro en los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La belleza del haiku: 36, de José María García López, anuncia el haiku en su título, frente a La hija: 240 (Poesía), de María García Zambrano. Ambos títulos se sitúan en poesía, pero uno nombra una forma, el haiku, y el otro nombra a la hija.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c47eeb49d5c39031",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

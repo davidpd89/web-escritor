@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ocho cuentos protagonizados por Ellen y su león de peluche componen El león y Ellen: Ocho nuevas historias contadas por el león de Ellen (Libros para rumiar), de Crockett Johnson. Combina comedia, imaginación y situaciones cotidianas como un viaje espacial por el salón o un paso por el circo.",
+      "texto": "Ellen pone las ideas y el león, el sentido común, en ocho historias contadas por el león de Ellen. Crockett Johnson reúne cuentos con cápsula espacial en el salón, circo y muñeco de nieve.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Wonder Ponder publica El león y Ellen: Ocho nuevas historias contadas por el león de Ellen (Libros para rumiar) únicamente en tapa dura en castellano. Consta de 80 páginas y figura en el catálogo de Wonder Ponder.",
+      "texto": "Wonder Ponder edita en tapa dura El león y Ellen: Ocho nuevas historias contadas por el león de Ellen (Libros para rumiar). Son 80 páginas en castellano, fechadas el 2026-11-02, sin otro formato recogido.",
       "evidencias": [
-        "titulo",
         "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cosquillas para el corazón: 10 cuentos para aprender a ser feliz también agrupa cuentos infantiles, allí diez. El león y Ellen reúne ocho historias con Ellen y su amigo de peluche como pareja fija.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788434262706"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "062e17d01676facb",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mamá Noela trabaja en el Polo Norte en La casa de Mamá Noela (Serres), de Leire Martín. Muérdago, Bastoncillo y Polvorón la acompañan en el reparto navideño a niños de todo el mundo.",
+      "texto": "La casa de Mamá Noela (Serres), de Leire Martín, es un cuento infantil navideño que presenta a Mamá Noela como responsable de preparar el reparto de regalos. La historia transcurre en el Polo Norte y cuenta con Muérdago, Bastoncillo y Polvorón como compañeros, además de invertir el papel tradicional de Papá Noel.",
       "evidencias": [
-        "sinopsis_editorial",
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Molino publica La casa de Mamá Noela (Serres) en tapa dura con 48 páginas. También consta Kindle para el cuento de Leire Martín con Muérdago, Bastoncillo y Polvorón en el Polo Norte.",
+      "texto": "Las 48 páginas de La casa de Mamá Noela (Serres) se publican en tapa dura bajo el sello Molino. También existe una versión Kindle de este cuento de Leire Martín, de modo que puede elegirse entre la edición impresa encuadernada y el formato digital.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Papá Noel de los animales (Hector Dexet), de Hector Dexet, comparte con La casa de Mamá Noela (Serres) la combinación de Navidad y personajes animales. La diferencia está en el protagonismo: Leire Martín sitúa a Mamá Noela al frente de los preparativos en el Polo Norte, acompañada de Muérdago, Bastoncillo y Polvorón, mientras que el título de Hector Dexet identifica a Papá Noel con los animales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387686482"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c791d11b5b06a837",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

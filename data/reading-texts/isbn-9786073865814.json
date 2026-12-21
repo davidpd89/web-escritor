@@ -1,44 +1,44 @@
 {
   "id": "isbn-9786073865814",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Delirium tremens reúne relatos de Ignacio Solares en un volumen adulto de 152 páginas. La forma breve permite entrar y salir por piezas, sin depender de una única trama larga. El título, en latín, marca un tono muy distinto al de un cuento infantil o juvenil.",
+      "texto": "Ensayo y relatos conviven en Delirium tremens, de Ignacio Solares, según su clasificación editorial. Quien siga la obra de Ignacio Solares encuentra aquí un título fechado en 2026-04-07, distinto de una novela extensa por su planteamiento en piezas de ensayo y relatos.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Penguin Random House Grupo Editorial lo publica en tapa blanda como único formato disponible. El volumen de Delirium tremens tiene 152 páginas.",
+      "texto": "152 páginas en tapa blanda componen la edición de Penguin Random House Grupo Editorial identificada con el ISBN 9786073865814. Está en castellano y no consta en tapa dura, Kindle ni audiolibro dentro de los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Madero, el otro / Madero, the Other comparte a Ignacio Solares y cambia los relatos por un personaje histórico en el título. Canasta de cuentos mexicanos / Basket of Mexican Short Stories, de B. Traven, mantiene la forma breve y anuncia cuentos mexicanos.",
+      "texto": "Madero, el otro / Madero, the Other comparte autor, Ignacio Solares, con Delirium tremens. Frente a ese título centrado en Madero, Delirium tremens se presenta en ensayo y relatos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073879446",
-        "isbn-9786073869072"
+        "isbn-9786073879446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5072fb3f62db941",
+  "fuente_hash": "352dc28db9e3f5bc",
   "origen": "meta-web"
 }

@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias y autoayuda que buscan un testimonio breve, pues consta de 208 páginas y la editorial lo sitúa también en ensayo. No encaja con quien busca ficción, ya que se presenta como Haz lo que puedas con lo que tengas estés donde estés (GROU) de Suyapa Argueta.",
+      "texto": "Suyapa Argueta titula Haz lo que puedas con lo que tengas estés donde estés (GROU) un libro de biografías y memorias en castellano. Sus 208 páginas y la frase imperativa del título marcan un relato personal formulado como consigna.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda en Montena, con 208 páginas en castellano, un volumen ligero para llevar y anotar. Al estar en tapa blanda, se maneja bien para lectura fragmentada y para subrayar.",
+      "texto": "Montena publica Haz lo que puedas con lo que tengas estés donde estés (GROU), de Suyapa Argueta, con 208 páginas en tapa blanda. La edición en castellano está fechada el 2026-09-10. No consta Kindle, tapa dura ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa de mi madre: La lucha de una hija por la libertad (GROU), de Shari Franke, comparte la mención GROU. Suyapa Argueta formula su título como una consigna personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387724214"
       ]
     }
   ],

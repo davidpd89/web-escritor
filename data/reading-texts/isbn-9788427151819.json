@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juego de cartas TIC tac taco se presenta como juego de cartas para público infantil y juvenil. Ediciones Mensajero lo incluye en tiempo libre y ocio, con Varios autores.",
+      "texto": "Juego de cartas TIC tac taco se presenta como juego de cartas, no como cuento para leer seguido. Ediciones Mensajero lo incluye en tiempo libre.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Cartas y el nombre TIC tac taco definen el uso anunciado por Juego de cartas TIC tac taco. Ediciones Mensajero lo registra con 1 página en tapa blanda, como pieza de juego y no como libro de lectura continuada.",
+      "texto": "TIC tac taco se usa como juego de cartas, según anuncia Juego de cartas TIC tac taco. La partida se apoya en las cartas, con Varios autores como firma editorial.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "1 página consta para Juego de cartas TIC tac taco en tapa blanda. Ediciones Mensajero lo publica en ese formato.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Construye Tu Leon Gigante En 3D (Aprender, jugar y descubrir) propone construir un león, actividad distinta del juego de cartas. 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) plantea casos para descifrar, mientras TIC tac taco se anuncia como juego de cartas.",
+      "texto": "Construye Tu Leon Gigante En 3D (Aprender, jugar y descubrir) también propone jugar, como Juego de cartas TIC tac taco. La actividad cambia: construir un león en 3D frente a jugar con cartas.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419982919",
         "isbn-9788428558488"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "2afa4b2fc732c0e1",
   "origen": "meta-web"

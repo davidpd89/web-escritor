@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eddie Nicola Depestre Triana firma Ecos de vida, clasificado en poesía y publicado el 12 de diciembre de 2026. El volumen alcanza 126 páginas, una extensión amplia para un poemario con la vida como palabra central del título. No se anuncia un personaje, una trama ni una serie que ordene la lectura.",
+      "texto": "Ecos de vida, de Eddie Nicola Depestre Triana, pertenece a la poesía y presenta la vida como referencia central de su título. La palabra ecos introduce una imagen de resonancia vinculada a esa experiencia vital. El propio Eddie Nicola Depestre Triana figura como responsable de la publicación en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "fecha_publicacion",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ecos de vida se edita en tapa blanda bajo el nombre de Eddie Nicola Depestre Triana como editorial. Son 126 páginas en castellano, con fecha de publicación del 12 de diciembre de 2026. La ficha de formatos solo recoge esa tapa blanda, sin Kindle ni audiolibro.",
+      "texto": "Las 126 páginas de Ecos de vida se publican en tapa blanda. Eddie Nicola Depestre Triana figura como autor y responsable de esta edición en castellano. El volumen lleva fecha editorial del 12 de diciembre de 2026.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "autores",
+        "editorial",
         "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A la noche, de Ugo Foscolo, acota su motivo a la noche frente al alcance más amplio de Ecos de vida. Amanecer en Bilbao, de Joseba Sasía Muñoz, añade un lugar concreto, Bilbao, que aquí no aparece en el título.",
+      "texto": "Bella,amarga,imperfecta, de Arantxa Fernández Álvarez, permite comparar Ecos de vida con otra obra poética cuyo título remite a distintas facetas de la experiencia personal. El primero utiliza una sucesión de calificativos; Eddie Nicola Depestre Triana emplea la imagen de los ecos asociados a la vida. Amanecer en Bilbao, de Joseba Sasía Muñoz, añade una referencia poética centrada en una ciudad y un momento del día.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370332082",
-        "isbn-9791387806583"
+        "isbn-9791387806583",
+        "isbn-9791399219883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5158c0946111d9e1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,37 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles interesados en aventuras que combinan fantasía y ciencia ficción. Sus 100 páginas permiten abordar una lectura de extensión reducida, frente a quienes buscan novelas fantásticas de varios centenares de páginas.",
+      "texto": "La segunda entrega de La trilogía de las esferas continúa los acontecimientos relacionados con Ulises y sitúa a Adria en el centro de la historia. La joven afronta pensamientos sobre la muerte mientras intenta transformarse, recuperar algo perdido y resolver un misterio. El conflicto combina aventuras fantásticas con una lucha personal de contenido emocional.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Adria protagoniza una aventura fantástica marcada por un conflicto interior y una búsqueda vinculada a su pasado. La historia combina enfrentamientos con enemigos, personajes hostiles y un misterio que debe resolver. La presencia de pensamientos sobre la muerte añade una dimensión psicológica al recorrido de la protagonista.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 100 páginas y permite conservar la obra como parte de una colección física de la trilogía. En Kindle puede leerse desde un dispositivo compatible, con ajustes de tamaño de letra según las preferencias del lector.",
+      "texto": "Adria y la esfera en el espejo (La trilogía de las esferas) se ofrece en tapa blanda y Kindle. La edición impresa de Editorial Portable contiene 100 páginas en castellano. Ambos formatos corresponden a la segunda entrega de la saga de Mar M. G., centrada en Adria y los acontecimientos posteriores a la historia de Ulises.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mytikas y el abismo de la esfera (La trilogía de las esferas) y La última esfera (La trilogía de las esferas) pertenecen a la misma trilogía y comparten autoría con Adria y la esfera en el espejo (La trilogía de las esferas). Sus títulos distinguen las respectivas historias mediante referencias al abismo, la última esfera y el espejo.",
+      "texto": "La última esfera (La trilogía de las esferas) es la comparación directa para Adria y la esfera en el espejo (La trilogía de las esferas). Ambas pertenecen a la saga de Mar M. G., pero La última esfera inicia la serie y la historia de Adria ocupa su segunda entrega. Esta continuación desplaza el protagonismo hacia una joven que debe afrontar enemigos, resolver un misterio y recuperar algo que perdió.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781958053690",
         "isbn-9781953540249"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "503ec1c6435dd5cb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9c1e7ebf8c3216f9",
+  "origen": "copilot-web"
 }

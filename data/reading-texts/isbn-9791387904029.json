@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias centradas en familia y crianza e historia, como indica la edición de Debate. No encaja con quien espera ficción, pues se presenta como La genealogía del abandono (Biografías y Memorias) de Iván Gastañaga González.",
+      "texto": "Iván Gastañaga González titula La genealogía del abandono (Biografías y Memorias) un libro en castellano de 288 páginas. Genealogía y abandono orientan la memoria hacia un origen familiar o personal marcado por esa ausencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas se sostienen como libro de sobremesa y de consulta pausada. En Kindle se lleva entero en el móvil para leer en trayectos, con los dos formatos listados.",
+      "texto": "Debate publica La genealogía del abandono (Biografías y Memorias) en tapa blanda, con 288 páginas. Kindle figura también; no constan tapa dura ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calles que he vivido, de Nikolai Torgersen, remite a lugares recorridos, mientras Camino a la felicidad, de Maria de los Angeles De Leon Mesa, anuncia un destino. La genealogía del abandono (Biografías y Memorias) pone el abandono, no el trayecto, en el centro del título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399211337",
+        "isbn-9788409923106"
       ]
     }
   ],

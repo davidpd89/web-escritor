@@ -1,44 +1,44 @@
 {
   "id": "isbn-9786310134901",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Andres Luciano Nicolas Martinuzzi presenta De Médicos y Locos, todos tenemos un poco. Volumen 1.: Memorias Clínicamente Sospechosas. como unas memorias vinculadas a médicos y locos. El título lo identifica como Volumen 1.",
+      "texto": "Andres Luciano Nicolas Martinuzzi abre De Médicos y Locos, todos tenemos un poco. Volumen 1.: Memorias Clínicamente Sospechosas. con humor y memorias. El Volumen 1 indica inicio de una serie de recuerdos clínicos.",
       "evidencias": [
+        "autores",
         "titulo",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "276 páginas en tapa blanda recogen De Médicos y Locos, todos tenemos un poco. Volumen 1.: Memorias Clínicamente Sospechosas., de Andres Luciano Nicolas Martinuzzi. Editorial AM publica en castellano este Volumen 1 con fecha editorial de 2026-02-17. Entre los formatos disponibles aparece solo la tapa blanda.",
+      "texto": "De Médicos y Locos, todos tenemos un poco. Volumen 1.: Memorias Clínicamente Sospechosas., de Andres Luciano Nicolas Martinuzzi, sale con Editorial AM el 2026-02-17 en tapa blanda. Son 276 páginas en castellano para este Volumen 1 de memorias. El único formato recogido es Tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "fecha_publicacion",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crowntide (Lightlark 4) (Sin límites) es el cuarto volumen de Lightlark, mientras Andres Luciano Nicolas Martinuzzi abre un Volumen 1 de memorias clínicas. Desértica (SIN COLECCION), de Alba Quintas Garciandia, no anuncia médicos ni memorias en su título, a diferencia de De Médicos y Locos, todos tenemos un poco. Volumen 1.: Memorias Clínicamente Sospechosas.",
+      "texto": "Comparado con El humor de Borges: 103 (Los Cuatro Vientos), de Roberto Alifano, este volumen une humor y memorias clínicas propias. Difiere de Mamá necesita un minuto (Crianza), de Mary Catherine Starr, porque su ámbito anunciado es el de médicos y locos, no la crianza.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387741273",
-        "isbn-9788419472298"
+        "isbn-9791388381294",
+        "isbn-9791387849078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91d25a30aaef4fb9",
+  "fuente_hash": "d27fa1b7c6c4c76b",
   "origen": "meta-web"
 }

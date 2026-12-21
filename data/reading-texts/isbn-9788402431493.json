@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este libro es tu plan B: Manual de supervivencia para situaciones extremas, firmado por Paula Pozanco, responde a quienes buscan pautas prácticas y consultas rápidas sobre emergencias. No resulta adecuado para quien espere una novela con arco dramático o un tratado académico especializado.",
+      "texto": "Situaciones extremas centran Este libro es tu plan B: Manual de supervivencia para situaciones extremas, escrito por Paula Pozanco. Publicado por Bruguera el 2026-09-10, responde a consultas prácticas sobre supervivencia y tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible es la tapa blanda de 256 páginas, un formato manejable para guardar en una mochila o estantería de consulta. Quien prefiera lectura en pantalla o audio no encontrará aquí esas alternativas.",
+      "texto": "Tapa blanda es el único formato disponible para Este libro es tu plan B: Manual de supervivencia para situaciones extremas. Esta edición de Bruguera en castellano cuenta con 256 páginas y corresponde al ISBN 9788402431493.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de supervivencia urbana comparte el enfoque de supervivencia, aunque acota el escenario al ámbito urbano frente a las situaciones extremas de Paula Pozanco. En contraste con Cómo hablar con tu gato: Entiende cómo piensa y se comporta para mejorar vuestra relación (Autoconocimiento), el volumen de Bruguera no gira en torno a la convivencia con mascotas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408319290",
+        "isbn-9788411191807"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd06dd756499b7fe",
+  "fuente_hash": "5f5c98365a22a6aa",
   "origen": "gemini-web"
 }

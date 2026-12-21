@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La creación de los campus Universitarios, firmada por Helena Pérez Gallardo, responde a quienes buscan una aproximación al arte y al diseño centrada en los espacios académicos. Abada Editores fija su publicación el 30 de diciembre de 2026 para un público que sigue esta línea de estudio.",
+      "texto": "Helena Pérez Gallardo centra el estudio en la creación de los campus Universitarios. Con 327 páginas, queda en el terreno de arte y diseño para quien siga arquitectura e historia universitaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Este volumen de Abada Editores reúne 327 páginas en tapa blanda y en castellano, sin alternativas digitales o en audiolibro en esta ficha. Su identificación editorial corresponde al ISBN 9791387521356.",
+      "texto": "327 páginas en tapa blanda es la forma de La creación de los campus Universitarios, de Helena Pérez Gallardo, en Abada Editores. Está en castellano y no consta edición en Kindle, audiolibro ni tapa dura.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arquitectura: \"Cuadernos de apuntes\": 5 (Monografías), de José Seguí Pérez, comparte el campo arquitectónico desde unos cuadernos de apuntes. La creación de los campus Universitarios acota el asunto a los campus y lo desarrolla en 327 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388247361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "400927d9129d289b",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

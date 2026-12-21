@@ -1,27 +1,40 @@
 {
   "id": "isbn-9788411723893",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a personas interesadas en el tarot que también disfrutan de la temática romantasy. Aunque incorpora referencias a este género literario, su propuesta consiste en una baraja acompañada de un libro guía, por lo que no responde a la búsqueda de una novela romántica de fantasía.",
+      "texto": "Baraja de tarot romantasy y libro guía vienen juntos en Alas y coronas + cartas, de Regina De Spada. Quien busca cartas con ese imaginario y una guía que las acompañe tiene ambos componentes en un mismo producto.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura combina una baraja de tarot con un libro guía de 128 páginas. La encuadernación rígida favorece la conservación del volumen durante las consultas repetidas, y la presencia de las cartas permite utilizar ambos elementos conjuntamente.",
+      "texto": "128 páginas en tapa dura forman la edición de Ediciones Obelisco en castellano. Los formatos disponibles se limitan a esa presentación, que incluye las cartas anunciadas en el título.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "TAROT ROMANTASY. Manual y cartas, de Ana Pérez, coincide en unir manual y cartas con temática romantasy. Regina De Spada lo presenta como Alas y coronas + cartas, con baraja y libro guía diferenciados en el título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388074332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "490f1c9510139afb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "276bed6ce30285e8",
+  "origen": "meta-web"
 }

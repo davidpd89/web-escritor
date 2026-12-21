@@ -1,49 +1,52 @@
 {
   "id": "isbn-9791370332082",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A la noche es una obra poética de Ugo Foscolo cuyo título sitúa la noche como referencia central. Se presenta en castellano dentro del catálogo de Editorial Comares y responde al interés por la poesía de este autor.",
+      "texto": "Lectura de versos románticos de Ugo Foscolo, marcados por exilios sucesivos y lealtad a la conciencia individual. A la noche vincula esa búsqueda de arraigo con belleza, ideal e Ítaca.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Temperamento tumultuoso y conciencia individual definen al autor de estos versos según la presentación editorial. Ítaca aparece como reino de la más alta poesía y hogar simbólico de apátridas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "A la noche, de Ugo Foscolo, se ofrece en tapa blanda, en un volumen de 76 páginas publicado por Editorial Comares. La edición está en castellano y pertenece al catálogo de poesía de la editorial. Su publicación está fechada el 2026-12-01 y se identifica mediante el ISBN 9791370332082.",
+      "texto": "76 páginas en tapa blanda reúne A la noche, de Ugo Foscolo. Editorial Comares lo publica en castellano el 1 de diciembre de 2026.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma",
-        "categorias",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al silencio de la noche: Y otros poemas comparte con A la noche la presencia de la noche como motivo poético. Emiliano Martín anuncia en su título varios poemas y destaca el silencio nocturno, mientras Ugo Foscolo presenta una obra titulada directamente A la noche, sin otros temas añadidos en el título.",
+      "texto": "Cinco islas: 113 (Los Versos de Cordelia), de Maru Bernal, se integra en Los Versos de Cordelia con el número 113. A la noche, en cambio, presenta versos de Ugo Foscolo ligados a exilios, belleza e Ítaca.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781300719113"
+        "isbn-9791387599591"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f663cde30042920",
-  "origen": "copilot-web"
+  "fuente_hash": "202833384b5f6915",
+  "origen": "meta-web"
 }

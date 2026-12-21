@@ -4,33 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Benedictus de Spinoza firma Ética en Penguin Clásicos, una edición de bolsillo de 392 páginas en castellano. El catálogo la sitúa en Filosofía y ensayo, con publicación fechada el 2026-09-17. Encaja con quienes buscan un clásico filosófico extenso frente a lecturas breves o divulgativas.",
+      "texto": "Ética, de Benedictus de Spinoza, se presenta en castellano dentro de filosofía y ensayo según la editorial. Penguin Clásicos la publica con 392 páginas y fecha editorial 2026-09-17.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
         "idioma",
-        "categorias",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Penguin Clásicos presenta Ética en tapa blanda, identificado como Libro de bolsillo · Penguin Clásicos, con 392 páginas. El catálogo no registra edición en Kindle ni audiolibro para esta referencia del 2026-09-17.",
+      "texto": "392 páginas como libro de bolsillo en tapa blanda componen Ética en Penguin Clásicos. Esa presentación de Benedictus de Spinoza, fechada en 2026-09-17, no suma Kindle ni audiolibro a los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "numero_paginas",
         "edicion",
         "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "editorial",
+        "autores",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ética a Nicómaco, de Aristóteles, comparte el título Ética con la obra de Benedictus de Spinoza. La diferencia inmediata es la autoría y el añadido a Nicómaco frente al título seco Ética.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491058113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "72419cd31ecac325",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

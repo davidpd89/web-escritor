@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El perdón hacia las madres es el tema de Perdonar a nuestras madres, de Claire Richard. Se trata de un ensayo orientado a lectores adultos interesados en reflexionar sobre la relación materna y el significado del perdón dentro de ese vínculo familiar.",
+      "texto": "Centrado en el vínculo materno desde la escritura de ensayo, Perdonar a nuestras madres resulta adecuado para quienes buscan una lectura reflexiva sobre relaciones familiares. Claire Richard desarrolla el texto en 258 páginas editadas por Plataforma Editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Perdonar a nuestras madres se publica en tapa blanda y también figura en Kindle. La edición impresa de Plataforma Editorial tiene 258 páginas en castellano y corresponde al ISBN 9791388080821; Kindle ofrece la alternativa digital del ensayo de Claire Richard.",
+      "texto": "Quienes prefieran edición física en tapa blanda encuentran 258 páginas en Plataforma Editorial, mientras que Kindle ofrece la alternativa digital de Perdonar a nuestras madres. Ambos formatos corresponden a la edición en castellano fechada el 2026-09-23.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Escrituras e imaginarios lésbicos en el mundo hispano: De la herencia a la disidencia: 9 (Mujeres y cultura), de Gabriela Cordone, Thérèse Courau, Claire Laguian: Escrituras e imaginarios lésbicos en el mundo hispano: De la herencia a la disidencia: 9 (Mujeres y cultura), de Gabriela Cordone, Thérèse Courau, Claire Laguian, Perdonar a nuestras madres acota el foco a la figura materna. Se separa de Fake news: La verdad de las noticias falsas, de Marc Amorós: Fake news: La verdad de las noticias falsas, de Marc Amorós al tratar un asunto íntimo en lugar de fenómenos mediáticos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387991487",
+        "isbn-9791388080708"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a864caae183bd924",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

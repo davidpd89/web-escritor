@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lulu Lima firma El niño ballena (ALBUMES ILUSTRADOS), clasificado como infantil. El rótulo ALBUMES ILUSTRADOS y sus 76 páginas precisan el tipo de lectura.",
+      "texto": "El niño ballena (ALBUMES ILUSTRADOS), de Lulu Lima, pertenece a la literatura infantil y se presenta expresamente como álbum ilustrado. Su título relaciona la figura de un niño con una ballena, dentro de una propuesta de 76 páginas publicada por Editorial Juventud.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Juventud, S.a. publica en tapa dura El niño ballena (ALBUMES ILUSTRADOS), fechado el 2026-02-01. Tiene 76 páginas en castellano y es el único formato disponible, sin tapa blanda ni Kindle. El rótulo ALBUMES ILUSTRADOS y esa tapa dura identifican la edición de Lulu Lima.",
+      "texto": "Las 76 páginas de El niño ballena (ALBUMES ILUSTRADOS) están reunidas en una edición de tapa dura. Editorial Juventud publica este álbum en castellano, identificado con el ISBN 9788426149534.",
       "evidencias": [
-        "edicion",
-        "titulo",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
+        "titulo",
         "formatos_disponibles",
-        "autores"
+        "editorial",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Valentina no necesita a nadie (Álbumes ilustrados), de Jean-François Sénéchal, comparte el rótulo de álbumes ilustrados con El niño ballena (ALBUMES ILUSTRADOS). Barba Azul (Álbumes ilustrados), de Charles Perrault, se aparta por nombrar a Barba Azul frente al niño ballena.",
+      "texto": "Earhart. El increíble vuelo alrededor del mundo de una topillo: 5 (ALBUMES ILUSTRADOS), de Torben Kuhlmann, comparte con El niño ballena (ALBUMES ILUSTRADOS) la presencia de animales en una propuesta infantil ilustrada. El primero anuncia una aventura aérea protagonizada por una topillo; Lulu Lima vincula en su título a un niño con una ballena, sin presentar una expedición como eje explícito.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788414065792",
-        "isbn-9788414023372"
+        "isbn-9788426149152"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dfb39dcacf0414e5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Biografías y memorias que buscan un relato breve de 100 páginas de Victoria Ruiz Díaz. No encaja con quien espera una novela larga de narrativa contemporánea, porque su foco es testimonial y su extensión es contenida.",
+      "texto": "Samarandis (Una habitación propia), de Victoria Ruiz Díaz, se incluye editorialmente en narrativa contemporánea. Sus 100 páginas y la colección Una habitación propia enmarcan una obra breve.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, y sus 100 páginas lo hacen ligero para leer en trayectos. Esa edición de Talón de Aquiles en tapa blanda se guarda sin peso y se presta bien.",
+      "texto": "Samarandis (Una habitación propia), de Victoria Ruiz Díaz, ocupa 100 páginas en Talón de Aquiles. Edición en tapa blanda y castellano, fechada el 2026-09-14, es la única opción frente a una tapa dura o un Kindle que no figuran entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Postdromía, de Sara Llorente Valbuena, comparte el título de una sola palabra como Samarandis. Victoria Ruiz Díaz añade entre paréntesis Una habitación propia, referencia que no aparece en Postdromía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388536533"
       ]
     }
   ],

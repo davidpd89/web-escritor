@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "OTR of The Flame 03 se identifica por su título como el n.º 03 de una serie de Yuki Kawaguchi. Su clasificación editorial reúne fantasía, aventuras y cómic y novela gráfica, dentro del ámbito juvenil. La numeración es el dato principal para situar esta entrega entre los títulos de la serie.",
+      "texto": "Yuki Kawaguchi sitúa OTR of The Flame 03 en el cruce de fantasía, aventuras y cómic y novela gráfica con orientación juvenil. El título lo identifica como el n.º 03 de la serie, por lo que conviene situarlo tras las entregas previas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "OTR of The Flame 03 tiene 200 páginas en tapa blanda, publicadas en castellano por Editorial Ivrea. La edición identificada con el ISBN 9791388450808 corresponde al título numerado 03 y tiene fecha de publicación del 22 de septiembre de 2026.",
+      "texto": "OTR of The Flame 03 de Yuki Kawaguchi se edita en castellano con Editorial Ivrea bajo el ISBN 9791388450808, catalogada como Tapa blanda · Editorial Ivrea. Cuenta con 200 páginas en tapa blanda y no dispone de edición digital ni de audiolibro entre los formatos listados. El alta editorial corresponde al 2026-09-22 dentro de fantasía, juvenil, aventuras y cómic y novela gráfica.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
         "idioma",
         "isbn13",
-        "fecha_publicacion"
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Isekai Samurai 05 comparte el formato seriado de cómic con numeración de entrega, aunque avanza un par de números por delante. Frente a Albus cambia el mundo vol.1, mantiene la lógica de continuidad de saga sin coincidir en el punto de partida.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388450839",
+        "isbn-9791388055478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1fe03a4f4a983616",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

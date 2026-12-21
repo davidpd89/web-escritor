@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta preparando en casa sopas de fideos al estilo asiático y quiere variar con 65 propuestas reconfortantes. LAKSA: 65 reconfortantes sopas de fideos al estilo asiático. (COCINA), de COLECTIVO, con 144 páginas, no encaja con quien evita los recetarios centrados en un solo plato.",
+      "texto": "65 sopas de fideos al estilo asiático componen LAKSA: 65 reconfortantes sopas de fideos al estilo asiático. (COCINA). La autoría consta como COLECTIVO y la editorial lo incluye en cocina.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, las 144 páginas aguantan el uso en cocina y se mantiene abierto mejor sobre la encimera. Es el formato listado para la edición de Librero IBP.",
+      "texto": "Librero IBP publica LAKSA: 65 reconfortantes sopas de fideos al estilo asiático. (COCINA) en tapa dura. El recetario suma 144 páginas, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los hilos de la vida: Tratado de los fideos y la pasta (Cocina Temática), de Antonio Campins Chaler, comparte los fideos con LAKSA: 65 reconfortantes sopas de fideos al estilo asiático. (COCINA). Uno se anuncia como tratado de fideos y pasta; el otro reúne 65 sopas asiáticas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408315599"
       ]
     }
   ],

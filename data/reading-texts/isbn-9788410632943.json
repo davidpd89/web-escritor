@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Proyecto YOUCAT orienta este ejemplar hacia lectores interesados en el matrimonio y la vida en pareja desde la teología sacramental. Sus 248 páginas en castellano se dirigen a quienes buscan formación doctrinal ligada al Proyecto YOUCAT.",
+      "texto": "YOUCAT y el sacramento del amor orientan el libro a quien prepara o reflexiona sobre el paso del yo al nosotros. Editorial Verbo Divino lo publica dentro de Proyecto YOUCAT, en Edición Latinoamérica.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El sacramento del amor y el tránsito del yo al nosotros articulan el recorrido de YOUCAT Amor para siempre: Del yo al nosotros por el sacramento del amor [Edición Latinoamérica] (Proyecto YOUCAT). La propuesta se inscribe en la perspectiva de Editorial Verbo Divino para el ámbito hispanohablante.",
+      "texto": "Del yo al nosotros plantea el paso de lo individual a lo compartido mediante el sacramento del amor. Amor para siempre y Proyecto YOUCAT enmarcan ese recorrido en 248 páginas de Editorial Verbo Divino. La Edición Latinoamérica precisa además el ámbito de esta versión en castellano.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda reúne las 248 páginas de esta edición en castellano publicada el 2026-10-07 por Editorial Verbo Divino. Responde a la mención Tapa blanda · Editorial Verbo Divino de la ficha y no incorpora alternativas en tapa dura, edición digital ni audiolibro. Quien busque YOUCAT Amor para siempre: Del yo al nosotros por el sacramento del amor [Edición Latinoamérica] (Proyecto YOUCAT) bajo el ISBN 9788410632943 cuenta con este único soporte impreso.",
+      "texto": "Verbo Divino lo publica en tapa blanda, con 248 páginas y fecha 2026-10-07. Edición Latinoamérica y Proyecto YOUCAT identifican esta presentación concreta de YOUCAT Amor para siempre. Quien lo busca debe fijarse en esa mención latinoamericana antes que en otra salida del mismo título.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "fecha_publicacion",
-        "editorial",
-        "edicion",
-        "titulo",
-        "isbn13"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Divino amor hecho carne 3ª edición: La sagrada eucaristía como sacramento de caridad (Espiritualidad) también habla de un sacramento, la eucaristía. YOUCAT Amor para siempre se desplaza al sacramento del amor y a la Edición Latinoamérica del Proyecto YOUCAT.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388176005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6eff60afc4b4c33b",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A Força Aerea Portuguesa en Africa, 1961-74, de Charles Barrett, encaja con lectores interesados en la historia de la aviación militar portuguesa durante el periodo indicado en el título. Sus 114 páginas delimitan una obra breve y de temática histórica específica. Quien busque una novela de ficción o una panorámica general de la historia encontrará un enfoque distinto.",
+      "texto": "Conviene a quien busca una aproximación histórica breve a A Força Aerea Portuguesa en Africa, 1961-74, encuadrada en Historia y asociada por la editorial a ensayo y ciencia. Charles Barrett firma esta edición en castellano de 114 páginas, publicada el 2026-09-12.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "A Força Aerea Portuguesa en Africa, 1961-74 tiene 114 páginas y se presenta en tapa blanda. Es una edición física relativamente breve por número de páginas, que permite consultar el contenido histórico sin utilizar dispositivos electrónicos. Charles Barrett figura tanto como autor como responsable editorial.",
+      "texto": "La ficha registra únicamente el formato Tapa blanda bajo la edición Tapa blanda · Charles Barrett y el sello Charles Barrett. Reúne 114 páginas en castellano con fecha de publicación 2026-09-12 e ISBN 9798237728583.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "autores",
-        "editorial"
+        "formato_edicion",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Armas, gérmenes y acero: Breve historia de la humanidad en los últimos trece mil años, de Jared Diamond, este título acota el foco a un conflicto y un periodo concretos. También difiere de Concisa historia de la Iglesia (CIENCIA Y FE), de Pedro Xavier Solís Cuadra, al centrarse en la aviación militar portuguesa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388387692",
+        "isbn-9788470577130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "690352e4788214aa",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bernhard Schlink publica La vida al final dentro de Panorama de narrativas. Quien siga esa colección tiene aquí un volumen de 224 páginas con ese título centrado en el final de la vida.",
+      "texto": "Bernhard Schlink titula La vida al final (Panorama de narrativas) su libro de 224 páginas en Editorial Anagrama. El título sitúa el foco al final de una vida, dentro de esa colección de narrativas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Anagrama lo edita en tapa blanda con 224 páginas. También consta en Kindle.",
+      "texto": "Bernhard Schlink publica La vida al final (Panorama de narrativas) en tapa blanda de Editorial Anagrama y en Kindle. El papel suma 224 páginas en castellano dentro de Panorama de narrativas; no consta audiolibro.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las gratitudes: 1041 (Panorama de narrativas), de Delphine de Vigan, comparte colección con La vida al final (Panorama de narrativas). Bernhard Schlink pone el acento en el final de la vida; Delphine de Vigan, en las gratitudes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433980830"
       ]
     }
   ],

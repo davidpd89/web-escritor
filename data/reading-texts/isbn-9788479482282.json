@@ -4,46 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 60 páginas, La ciudadanía adoptiva está pensado para quienes buscan un texto breve de Josep Conangla Fontanilles centrado en cuestiones jurídicas e históricas. Ediciones de la Tempestad lo publica en castellano con fecha 2026-12-04.",
+      "texto": "La ciudadanía adoptiva, de Josep Conangla Fontanilles, se centra en una controversia política y periodística vinculada al catalanismo de 1916. Su contenido interesa a lectores que investigan las relaciones entre Cataluña, Madrid y La Habana, especialmente el debate sobre la autonomía catalana y su repercusión en la prensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La reclamación de autonomía catalana formulada por Francesc Cambó en Madrid sirve de punto de partida para La ciudadanía adoptiva. Josep Conangla Fontanilles sitúa el episodio en 1916, cuando el catalanismo político adquiría protagonismo. La controversia se trasladó a dos periódicos de La Habana, Diario de la Marina y Diario Español, que participaron en el debate público.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rústica de 60 páginas es la única presentación registrada para La ciudadanía adoptiva, de Josep Conangla Fontanilles, dentro del catálogo. Ediciones de la Tempestad publica esta tirada en castellano con ISBN 9788479482282 y fecha 2026-12-04, sin edición digital ni tapa dura asociadas.",
+      "texto": "La ciudadanía adoptiva cuenta con una edición de 60 páginas en tapa blanda, publicada por Ediciones de la Tempestad. El volumen está escrito en castellano y corresponde a la publicación editorial del 4 de diciembre de 2026.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
-        "isbn13",
         "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Constitución de La Gran Colombia de 1821: 36 (Leyes) y Bizkaia (1526-2026). Foru-Testuak Euskaraz se sitúan en el mismo ámbito documental y jurídico, pero responden a compilaciones legales o forales concretas. La obra de Josep Conangla Fontanilles se presenta como un título unitario de extensión reducida frente a esos corpus normativos.",
+      "texto": "Rafael Altamira en el Comité de los Diez (Colegio Notarial de Cataluña), de Santiago Ripol Carulla, permite comparar La ciudadanía adoptiva con otro título centrado en una figura vinculada a una institución y a un contexto jurídico o político. La diferencia está en el foco: el primero identifica a Rafael Altamira y el Comité de los Diez, mientras que Josep Conangla Fontanilles sitúa su obra en la controversia sobre la autonomía catalana de 1916 y su repercusión en la prensa de La Habana.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370476625",
-        "isbn-9788498161342"
+        "isbn-9788413819884"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a33e030d5593af6e",
-  "origen": "gemini-web"
+  "fuente_hash": "6f3aaa8f1e311edd",
+  "origen": "copilot-web"
 }

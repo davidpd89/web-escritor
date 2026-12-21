@@ -4,20 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque un volumen técnico sobre paseos aleatorios en grupos finitos y discretización encuentra en el título lo identifica como el n.º 4 de Teoría de Proyecciones. Helbert Justo Luque Zevallos firma esta entrega de 562 páginas centrada en teoremas de Bourgain, crecimiento combinatorio y mezcla.",
+      "texto": "Los teoremas de Bourgain y los paseos aleatorios sobre grupos finitos sitúan este volumen en el estudio matemático especializado. Helbert Justo Luque Zevallos desarrolla cuestiones de combinatoria aditiva, proyecciones y expansión espectral para lectores adultos con formación matemática.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Cuatro capítulos estructuran el estudio de las proyecciones y los procesos de mezcla. El primero examina cómo trasladar resultados de modelos finitos a los números reales mediante conjuntos discretizados y restricciones de concentración; el segundo desarrolla razonamientos a distintas escalas relacionados con el teorema de Bourgain. El objetivo matemático es establecer cotas cuantitativas sobre proyecciones.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única opción registrada para Teoría de Proyecciones Volumen 4 Teoremas de Bourgain, Paseos Aleatorios en Grupos Finitos, Discretización, Crecimiento Combinatorio y Mezcla, con 562 páginas. Editado por Helbert Justo Luque Zevallos en castellano, figura bajo el ISBN 9798237724462.",
+      "texto": "Las 562 páginas de Teoría de Proyecciones Volumen 4 Teoremas de Bourgain, Paseos Aleatorios en Grupos Finitos, Discretización, Crecimiento Combinatorio y Mezcla están encuadernadas en tapa blanda. Helbert Justo Luque Zevallos publica esta edición en castellano con el ISBN 9798237724462.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "idioma",
         "isbn13"
@@ -25,18 +33,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Algoritmos de la inteligencia artificial. Ejemplo de modelos, de Yolanda López Benítez, este volumen se centra en el desarrollo teórico de teoremas de Bourgain y paseos aleatorios. Ambos comparten el enfoque formativo del catálogo, aunque el título de Yolanda López Benítez se orienta a ejemplos de modelos algorítmicos.",
+      "texto": "1784 Procesos para impartir acciones formativas (Servicios Socioculturales y a la Comunidad), de Mónica Suárez Martínez, y el volumen de Helbert Justo Luque Zevallos desarrollan materias especializadas mediante textos formativos. El primero sigue el Certificado de Competencia SSC_B_1784 y trata la impartición de acciones formativas; el segundo estudia los teoremas de Bourgain y los métodos para calcular estimaciones sobre proyecciones.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370275617"
+        "isbn-9788428378697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc07420ecd01f3a1",
-  "origen": "gemini-web"
+  "fuente_hash": "d056158c7e2a4253",
+  "origen": "copilot-web"
 }

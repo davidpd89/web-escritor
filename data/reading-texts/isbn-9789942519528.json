@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Colipoli y la pregunta a la madre dan forma a esta vida contada por Mónica María Esther Cano Almeida. Son 119 páginas de biografías y memorias, con el vínculo materno en el título.",
+      "texto": "Mónica María Esther Cano Almeida cuenta una vida en ¿Está bien, mamá?: Colipoli Una vida contada desde el corazòn. Se clasifica en biografías y memorias, con la madre interpelada en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial el Conejo edita ¿Está bien, mamá?: Colipoli Una vida contada desde el corazòn, de Mónica María Esther Cano Almeida, únicamente en tapa blanda. Son 119 páginas en castellano, con publicación editorial el 21 de noviembre de 2026.",
+      "texto": "119 páginas tiene la tapa blanda de Editorial el Conejo para ¿Está bien, mamá?: Colipoli Una vida contada desde el corazòn. Mónica María Esther Cano Almeida lo ofrece en castellano solo en ese formato breve. Kindle y audiolibro quedan fuera.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corazón sin raíces, de Alexandra G. F., también se presenta como relato de vida sin nombrar a un personaje histórico en el título. Alfonso IX (El rey ciudadano) (SIN COLECCION) se centra en cambio en un rey concreto.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409951482",
+        "isbn-9788419453419"
       ]
     }
   ],

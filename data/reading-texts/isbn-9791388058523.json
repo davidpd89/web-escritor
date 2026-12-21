@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dalmau Costa Villegas titula su libro Pequeña historia universal del mundo, con 128 páginas de relatos. Quien busca una historia universal contada en formato breve y narrativo tiene ese contraste entre lo universal y lo pequeño.",
+      "texto": "Pequeña historia universal del mundo, de Dalmau Costa Villegas, se sitúa en el ámbito de los relatos, con una clasificación que también incorpora la fantasía. Su título anuncia una perspectiva universal sobre el mundo, mientras que la edición de Aliar 2015 Ediciones reúne el contenido en 128 páginas.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa blanda componen Pequeña historia universal del mundo, de Dalmau Costa Villegas, publicado por Aliar 2015 Ediciones el 29 de enero de 2026. La edición en castellano se limita a esa encuadernación, sin tapa dura, Kindle ni audiolibro entre los formatos disponibles para estos relatos.",
+      "texto": "Pequeña historia universal del mundo tiene 128 páginas y utiliza encuadernación de tapa blanda. Aliar 2015 Ediciones publica esta versión en castellano, con fecha del 29 de enero de 2026 e ISBN 9791388058523.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "autores",
         "editorial",
-        "fecha_publicacion",
         "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El diablo que murmura en mi oído: Relatos mordaces para lectores malvados también se anuncia como relatos, con un diablo en el título. Pequeña historia universal del mundo se orienta en cambio al mundo entero como materia.",
+      "texto": "Cuentos extraños para niños peculiares / Tales of the Peculiar (Miss Peregrine's Peculiar Children / El hogar de Miss Peregrine para niños peculiares), de Ransom Riggs, comparte con Pequeña historia universal del mundo la vinculación con los relatos y lo fantástico. La obra de Ransom Riggs se identifica con el universo de Miss Peregrine y sus niños peculiares; Dalmau Costa Villegas presenta una propuesta cuyo título adopta una perspectiva universal.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412923728"
+        "isbn-9786073856386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "85674e1be70c2269",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

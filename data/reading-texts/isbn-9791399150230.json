@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gabby Dawnay plantea Si yo tuviera un unicornio (Imagina) como una hipótesis: qué pasaría si se tuviera un unicornio. Sus 32 páginas y la colección Imagina lo sitúan como lectura breve para peques, centrada en imaginar esa compañía. Librooks Barcelona S.l.l. lo publica el 23 de marzo de 2026.",
+      "texto": "Si yo tuviera un unicornio (Imagina) es una obra infantil de fantasía de Gabby Dawnay. Su título plantea la posibilidad de tener un unicornio y la editorial también la sitúa entre los relatos y la poesía, dos formas literarias que definen su orientación para el público infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Librooks Barcelona S.l.l. ofrece Si yo tuviera un unicornio (Imagina) solo en tapa dura y en castellano. El libro tiene 32 páginas dentro de Imagina y no aparece en tapa blanda, Kindle ni audiolibro. Su fecha editorial es el 23 de marzo de 2026.",
+      "texto": "Librooks Barcelona S.l.l. publica Si yo tuviera un unicornio (Imagina) en tapa dura, con 32 páginas en castellano. Esta edición de Gabby Dawnay lleva fecha 2026-03-23 y corresponde al ISBN 9791399150230.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rosa, sueños risueños y el gato Rosalino: 4 cuentos para dormir: el dinosaurio Hilario · el troll Pol · la dragona Ramona · el unicornio Arconio: 3 (Recopilatorios de Rosa y el gato Rosalino), de David Valcárcel Crespo, comparte con Si yo tuviera un unicornio (Imagina) la presencia de un unicornio y el ámbito de la fantasía infantil. La diferencia está en la estructura anunciada: David Valcárcel Crespo reúne 4 cuentos para dormir con distintos personajes, mientras que Gabby Dawnay plantea la posibilidad de tener un unicornio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399320046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3abc10e353070e75",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,32 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "80 páginas de fantasía infantil componen Mermelada de agujero (Heena Baek), de Heena Baek, en Editorial Kókinos. Quien busque una aventura larga por entregas encuentra aquí un libro corto y cerrado en extensión.",
+      "texto": "Un osito de peluche agotado tras cuidar el sueño de su dueño llega al restaurante de los Conejos de la Luna. Heena Baek convierte ese descanso en el centro de un cuento infantil de 80 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "titulo",
         "autores",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Kókinos fija Mermelada de agujero (Heena Baek), de Heena Baek, en tapa dura de 80 páginas. La edición en castellano del 2027-03-17 se limita a ese formato, dentro de Fantasía e Infantil y juvenil.",
+      "texto": "Heena Baek aparece en Editorial Kókinos con un álbum en tapa dura de 80 páginas, fechado el 17 de marzo de 2027. Mermelada de agujero no tiene edición en tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "editorial",
-        "titulo",
         "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "fecha_publicacion",
-        "categorias",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mermelada de forat (Heena Baek) comparte autora y el tema de cuidar y ser cuidado. Aquí los Conejos de la Luna cocinan un agujero natural durante ocho días y ocho noches para atender al osito de peluche agotado.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387686659"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88573011eff0168d",
+  "fuente_hash": "bf2e59ba1fbb374b",
   "origen": "meta-web"
 }

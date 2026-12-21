@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El duelo narrado en primera persona es el centro de ¿Por quién lloro?: El duelo contado en primera persona (Mascarón no ficción), de Juan Luis de la Bandera Sánchez. Su planteamiento autobiográfico sitúa la experiencia de la pérdida y la pregunta por la persona a la que se llora como ejes del relato. La obra pertenece a Mascarón no ficción.",
+      "texto": "El duelo contado en primera persona marca el enfoque de Juan Luis de la Bandera Sánchez. Su lectura se orienta a quien busca un testimonio personal sobre el duelo, dentro de Mascarón no ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Por quién lloro?: El duelo contado en primera persona (Mascarón no ficción) se presenta en tapa blanda, con 252 páginas. Mascarón de Proa publica esta edición en castellano de Juan Luis de la Bandera Sánchez. El libro lleva el ISBN 9791370202507.",
+      "texto": "252 páginas en tapa blanda forman ¿Por quién lloro?: El duelo contado en primera persona (Mascarón no ficción), de Juan Luis de la Bandera Sánchez, publicado por Mascarón de Proa el 10 de marzo de 2026. Está en castellano y clasificado en biografías y memorias, con el duelo en primera persona como eje del título. Los formatos disponibles recogen solo esa tapa blanda, de modo que la decisión se reduce a ese volumen impreso concreto.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "idioma",
-        "isbn13"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el deporte te abandona (No Ficción), de Julio García Mera, también se mueve en la no ficción personal. Aquí el centro es el duelo narrado en primera persona, mientras que aquel título pone el acento en el abandono del deporte.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410075238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "11197f1164957bd1",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

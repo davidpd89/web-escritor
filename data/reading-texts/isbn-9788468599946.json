@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes leen poesía en castellano vinculada a la tradición española hallan en España, Pueblo y poesía un libro breve de Esmeregildo Martínez Gámez con 147 páginas. Bubok Publishing lo sitúa en un cruce entre clásicos y narrativa contemporánea dentro de su ficha.",
+      "texto": "España y Pueblo dan título al libro de Esmeregildo Martínez Gámez en Bubok Publishing. Está clasificado en clásicos y poesía, aunque su descripción editorial también menciona narrativa contemporánea. Sus 147 páginas lo dejan como volumen poético breve en castellano. La referencia a España marca el territorio anunciado desde la portada.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
+        "autores",
         "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bubok Publishing ofrece España, Pueblo y poesía en tapa blanda con 147 páginas y publicación fechada el 2026-11-01. No constan ediciones alternativas en formatos digitales o de audio.",
+      "texto": "147 páginas en tapa blanda forman la edición de Bubok Publishing. No se recoge Kindle ni audiolibro para España, Pueblo y poesía.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las Flores del Mal, de Charles Baudelaire, ofrece otro título poético frente al de Esmeregildo Martínez Gámez. España, Pueblo y poesía nombra España y Pueblo, mientras Las Flores del Mal pone el acento en las flores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781387887804"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e236be44bd470cfe",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

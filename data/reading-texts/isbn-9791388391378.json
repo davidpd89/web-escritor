@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ilión y su legado dan título a la novela de Michi Villalba Grao, incluida en ciencia ficción y novela juvenil. Quien busque ese cruce entre legado y ciencia ficción juvenil tiene la pista en la clasificación editorial. Editorial Cuadranta la publica en castellano.",
+      "texto": "Ilión da nombre a El legado de Ilión, de Michi Villalba Grao, incluida en ciencia ficción y novela juvenil. Su extensión de 624 páginas lo sitúa entre las lecturas juveniles largas de ciencia ficción.",
       "evidencias": [
         "titulo",
         "autores",
         "sinopsis_editorial",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "624 páginas en tapa blanda de Editorial Cuadranta, en castellano, componen El legado de Ilión de Michi Villalba Grao. Es un tomo muy extenso y el único formato disponible. La fecha es 2026-10-05.",
+      "texto": "624 páginas en tapa blanda alcanza El legado de Ilión, de Michi Villalba Grao. Editorial Cuadranta publica en castellano esta obra incluida en ciencia ficción y novela juvenil, con fecha 2026-10-05. Su extensión de 624 páginas queda recogida en ese único volumen en tapa blanda.",
       "evidencias": [
         "numero_paginas",
-        "editorial",
-        "sinopsis_editorial",
+        "formatos_disponibles",
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "sinopsis_editorial",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de instrucciones para el fin del mundo: 365 (Gran Angular), de César Mallorquí, plantea el fin del mundo desde su título. El legado de Ilión, en cambio, organiza su identidad alrededor de Ilión y de un legado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491825227"
       ]
     }
   ],

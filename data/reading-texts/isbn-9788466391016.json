@@ -4,35 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 208 páginas en libro de bolsillo, esta novela de Laetitia Colombani encaja con lectores adultos de narrativa contemporánea y novela histórica. Su extensión moderada permite una lectura ágil dentro del catálogo de Penguin Bolsillo.",
+      "texto": "Laetitia Colombani firma esta narrativa contemporánea de 208 páginas en castellano, pensada para quien busca una extensión contenida dentro de una campaña promocional. Penguin Bolsillo la edita como libro de bolsillo bajo el sello Verano. Se ajusta a lectores que prefieren un volumen breve frente a novelas extensas.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "editorial"
+        "categorias",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial limitada Verano de La trenza (edición especial limitada Verano) (Campaña | Ahora por menos) forma parte de la campaña Ahora por menos de Penguin Bolsillo. Cuenta con 208 páginas en castellano y fecha de publicación 2026-06-04.",
+      "texto": "Penguin Bolsillo lanzó en 2026 esta tirada limitada vinculada a la campaña Verano con ISBN 9788466391016. Reúne 208 páginas en castellano en formato de bolsillo. Su diferencia frente a otras ediciones reside en esa fecha de publicación y en el etiquetado promocional.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda, Kindle y audiolibro, la obra de Laetitia Colombani presenta una extensión de 208 páginas en castellano. El lector puede elegir entre la edición física de Penguin Bolsillo, la lectura digital en Kindle o la escucha en audiolibro.",
+      "texto": "Tapa blanda, Kindle y Audiolibro conviven en la ficha de La trenza (edición especial limitada Verano) (Campaña | Ahora por menos). La edición impresa de Penguin Bolsillo concentra 208 páginas en castellano, mientras que Kindle y Audiolibro cubren la lectura digital y la escucha sin páginas físicas.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "autores",
         "numero_paginas",
-        "idioma",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Un día sin mujeres, de Laetitia Colombani: Un día sin mujeres, de Laetitia Colombani., ambos títulos responden a la misma autora en narrativa contemporánea, pero esta edición se presenta como tirada limitada de bolsillo de 208 páginas. Frente a El extranjero (edición especial limitada Verano) (Campaña | Ahora por menos), de Albert Camus: El extranjero (edición especial limitada Verano) (Campaña | Ahora por menos), de Albert Camus., comparte el marco de campaña de verano aunque cambia la firma y el catálogo de procedencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418107801",
+        "isbn-9788466380331"
       ]
     }
   ],

@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el misterio y el thriller de Sebastian Fitzek y quiere una novela de 416 páginas para lectura continuada. No encaja con quien busca ensayo, desarrollo personal o historias sin tensión criminal.",
+      "texto": "Sebastian Fitzek firma La chica del calendario (Best Seller | Ficción), obra de misterio. El calendario del título aporta su elemento distintivo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en formato libro de bolsillo de Penguin Bolsillo, con 416 páginas. Ese bolsillo pesa poco para llevar en mochila y aguanta el trote diario mejor que una edición grande.",
+      "texto": "Penguin Bolsillo edita La chica del calendario (Best Seller | Ficción) como libro de bolsillo de 416 páginas. La tapa blanda es el único formato disponible, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agatha Raisin y la quiche letal (Agatha Raisin 1) (Best Seller | Ficción), de M.C. Beaton, nombra a Agatha Raisin en el título. La chica del calendario (Best Seller | Ficción) no anuncia una protagonista seriada de ese modo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466376211"
       ]
     }
   ],

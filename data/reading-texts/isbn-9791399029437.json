@@ -4,45 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carmen Saiz Alcántara reúne en Manufacturas: ¿Dígame? un libro de poesía de 56 páginas. Manufacturas y la pregunta ¿Dígame? marcan el tono del título desde la primera línea.",
+      "texto": "Alicantina residente en Tenerife, Carmen Saiz Alcántara convierte en versos su crianza junto a Manufacturas Metálicas Mediterráneas. Manufacturas: ¿Dígame? es su primer libro y funciona como homenaje a los años vividos con sus padres y sus nueve hijos en aquel recinto.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tenerife es la residencia actual de Carmen Saiz Alcántara, alicantina criada en los terrenos de Manufacturas Metálicas Mediterráneas. De aquel tiempo surgieron estos versos de homenaje y recuerdo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Carmen Saiz Alcántara publica Manufacturas: ¿Dígame? en tapa blanda de Conais Gestión, S.a.l., con fecha de 1 de diciembre de 2026. Son 56 páginas de poesía en castellano. El formato a elegir es esa tapa blanda, sin tapa dura, Kindle ni audiolibro recogidos.",
+      "texto": "Conais Gestión, S.a.l. publica Manufacturas: ¿Dígame? en flexible de 56 páginas, fechado el 1 de diciembre de 2026. El ISBN 9791399029437 identifica esa salida en castellano de Carmen Saiz Alcántara.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Maresía Canta, de Carmen Saiz Alcántara, comparte autora con Manufacturas: ¿Dígame?, pero cambia las manufacturas y la pregunta ¿Dígame? por la maresía que canta. 120 poemas para Pablo de Rokha, de Varios autores, reúne 120 poemas dirigidos a Pablo de Rokha y suma varias autorías frente a la firma única de Carmen Saiz Alcántara.",
+      "texto": "Maresía Canta, de Carmen Saiz Alcántara, es su segundo libro de poemas. Manufacturas: ¿Dígame? se diferencia por ser el primero y nacer del recuerdo de Manufacturas Metálicas Mediterráneas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399029475",
-        "isbn-9781312778887"
+        "isbn-9791399029475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37ea91b0b019f546",
+  "fuente_hash": "86a6d67175fd44e0",
   "origen": "meta-web"
 }

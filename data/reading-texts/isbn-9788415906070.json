@@ -1,0 +1,53 @@
+{
+  "id": "isbn-9788415906070",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Alberto Conejero firma La piedra oscura como número 30 de Teatro, en Ediciones Antígona. Sus 114 páginas corresponden a la Edición especial 10º Aniversario, dato a tener en cuenta si ya se tiene otra edición.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edición especial 10º Aniversario es la marca que distingue este La piedra oscura de Alberto Conejero. Ediciones Antígona lo fecha el 10 de diciembre de 2023 y lo numera como 30 de Teatro, con 114 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La piedra oscura en su Edición especial 10º Aniversario tiene 114 páginas en tapa blanda de Ediciones Antígona. No consta tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1936: 278 (Teatro), de Andrés Lima, Albert Boronat, Juan Cavestany y Juan Mayorga, comparte colección Teatro. La piedra oscura: Edición especial 10º Aniversario: 30 (Teatro) es obra de Alberto Conejero en solitario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410060739"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "a50c79b82dafb3a2",
+  "origen": "meta-web"
+}

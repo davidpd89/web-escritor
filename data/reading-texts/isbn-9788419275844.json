@@ -4,33 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y la Orden del Fénix (Harry Potter [edición con ilustraciones de Xavier Bonet] 5): La edición perfecta para los lectores más jóvenes pertenece a la fantasía infantil y juvenil de J.K. Rowling. El título lo identifica como el n.º 5 de Harry Potter, por lo que su posición en la serie es relevante para seguir las novelas en el orden indicado.",
+      "texto": "Harry Potter y la Orden del Fénix (Harry Potter [edición con ilustraciones de Xavier Bonet] 5): La edición perfecta para los lectores más jóvenes figura como el n.º 5 de la serie de J.K. Rowling, según su título. Está pensada para público infantil y juvenil que afronta un volumen extenso de fantasía y aventuras. Su extensión de 880 páginas exige constancia lectora.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Xavier Bonet firma las ilustraciones de este tomo editado por Salamandra el 2025-11-06. A diferencia de otras tiradas de la saga, el subtítulo la presenta como una edición pensada para lectores más jóvenes. Sus 880 páginas mantienen el formato de obra larga en castellano.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Salamandra dispone de este ejemplar en Tapa dura, con 880 páginas y encuadernación rígida. No figura edición paralela en tapa blanda ni en soporte electrónico dentro de los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la Orden del Fénix (Harry Potter [edición de lujo totalmente ilustrada a color] 5) (edición con marcapáginas de regalo): Edición de lujo totalmente ilustrada a color permite comparar dos presentaciones de la misma novela de J.K. Rowling. La versión de Xavier Bonet identifica a su ilustrador, mientras que la edición de lujo destaca las imágenes a color y añade un marcapáginas de regalo.",
+      "texto": "Harry Potter y la piedra filosofal (Harry Potter [edición con ilustraciones de Xavier Bonet] 1): La edición perfecta para los lectores más jóvenes mantiene el mismo ilustrador y enfoque, pero abre la serie en lugar de situarse en el quinto tomo. Frente a Harry Potter y la Orden del Fénix (Harry Potter [edición de lujo totalmente ilustrada a color] 5) (edición con marcapáginas de regalo): Edición de lujo totalmente ilustrada a color, corresponde a la misma entrega numerada pero con otra línea editorial.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788419275806",
         "isbn-9788418797415",
         "isbn-9788418174605"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: repite otro bloque",
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: esta_edicion, que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "87ad1e12e364d99f",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

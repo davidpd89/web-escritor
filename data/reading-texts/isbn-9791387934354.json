@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Devocionario (MISTICA), de Joanna Gray, se sitúa en religión y espiritualidad según Cinco Tintas. Sus 384 páginas piden una lectura adulta centrada en la mística que anuncia el título.",
+      "texto": "Joanna Gray firma un devocionario encuadrado en MISTICA, dentro de religión y espiritualidad. Su extensión de 384 páginas lo sitúa como lectura adulta de devoción, distinta de un cuento o una novela.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Devocionario (MISTICA), de Joanna Gray, llega de Cinco Tintas en tapa dura y castellano. Son 384 páginas para un título clasificado en religión y espiritualidad, con publicación editorial el 2027-02-08.",
+      "texto": "Cinco Tintas edita Devocionario (MISTICA), de Joanna Gray, en tapa dura y castellano, con 384 páginas. La presentación lo sitúa en religión y espiritualidad, sin otro formato en la lista de formatos disponibles. Su fecha editorial es 2027-02-08.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
         "categorias",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vía mística: Una autobiografía espiritual, de Xabier Pikaza Ibarrondo, se acerca por lo místico, pero se anuncia como autobiografía espiritual. Mística Ciudad De Dios, Milagro De Su Omnipotencia Y Abismos De Gracia..., de Maria de Jesús Agreda, comparte el vocabulario místico y religioso, frente al carácter devocionario de Joanna Gray.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399255300",
+        "isbn-9781021172488"
       ]
     }
   ],

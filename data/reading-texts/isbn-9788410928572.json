@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La búsqueda interior en momentos de crisis centra Búscate en la oscuridad: Encuéntrate deprisa, escrito por Andrés Vicente Almiña Negrete. Llegó a las librerías el 10 de octubre de 2026 dentro de la línea de desarrollo personal.",
+      "texto": "Búscate en la oscuridad: Encuéntrate deprisa formula la búsqueda y el encuentro en el título de Andrés Vicente Almiña Negrete. La editorial lo incluye en autoayuda y en desarrollo personal, con fecha del 2026-10-10. Son 356 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "categorias",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Trescientas cincuenta y seis páginas en tapa blanda integran la publicación de Bod - Books On Demand para Búscate en la oscuridad: Encuéntrate deprisa. Es la única modalidad listada, vinculada al ISBN 9788410928572.",
+      "texto": "Búscate en la oscuridad: Encuéntrate deprisa, de Andrés Vicente Almiña Negrete, consta en tapa blanda con Bod - Books On Demand. Son 356 páginas en castellano, con fecha editorial del 2026-10-10. El ISBN 9788410928572 no registra Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
         "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autoayuda medieval: Cómo reconciliarte con los siete pecados capitales, de Peter Jones, lleva la autoayuda a los siete pecados capitales. Conócete a ti mismo: una vida sin examen no es vida, de Felipe Andrés Salvador Cortés Santiago, pone el examen de la vida en el subtítulo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387740726",
+        "isbn-9788409937950",
+        "isbn-9791388241178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8941f6db6aa206c3",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

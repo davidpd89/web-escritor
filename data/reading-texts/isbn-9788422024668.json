@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Documentos de la Conferencia Episcopal española 2016 2025 1 reúne material de ese periodo, con Juan Carlos Garcia Domene como autor. Quien consulta documentos de la Conferencia Episcopal española tiene aquí el volumen identificado con el 1.",
+      "texto": "La documentación de la Conferencia Episcopal Española correspondiente al periodo 2016-2025 constituye el contenido de Documentos de la Conferencia Episcopal española 2016 2025 1, de Juan Carlos Garcia Domene. El volumen permite consultar materiales vinculados a la actividad pastoral de los obispos españoles y al funcionamiento de su institución de encuentro y diálogo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La actividad institucional de la Conferencia Episcopal Española se presenta desde su función de coordinación pastoral y comunicación entre obispos. Documentos de la Conferencia Episcopal española 2016 2025 1 reúne documentación identificada con los años 2016 a 2025. El enfoque corresponde a una recopilación de textos eclesiales relacionados con el trabajo colectivo del episcopado español.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "1286 páginas forman el volumen en tapa blanda de Biblioteca Autores Cristianos. Documentos de la Conferencia Episcopal española 2016 2025 1 consta solo en ese formato.",
+      "texto": "Biblioteca Autores Cristianos presenta Documentos de la Conferencia Episcopal española 2016 2025 1 en tapa blanda, con 1286 páginas en castellano. El título identifica esta recopilación documental como el volumen 1 del periodo 2016-2025. La edición lleva el ISBN 9788422024668 y su fecha de publicación editorial es 2026-12-09.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "editorial",
+        "edicion",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Documentos de la Conferencia Episcopal española 2016 2025 2 comparte autor, periodo y planteamiento documental, pero se identifica con el 2. Este volumen se diferencia por llevar el 1 en el título.",
+      "texto": "Documentos de la Conferencia Episcopal española 2016 2025 2, de Juan Carlos Garcia Domene, comparte con Documentos de la Conferencia Episcopal española 2016 2025 1 el periodo 2016-2025 y la atención a la actividad pastoral de la Conferencia Episcopal Española. Los títulos distinguen ambos volúmenes mediante los números 1 y 2. El primero se presenta en una edición de Biblioteca Autores Cristianos de 1286 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788422024675"
@@ -36,6 +51,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee7ab61e1a5ce3aa",
-  "origen": "meta-web"
+  "fuente_hash": "131f1f68e2c61a8b",
+  "origen": "copilot-web"
 }

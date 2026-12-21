@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gusanete protagoniza tres cuentos anunciados en el título: Gusanete y sus amigos, Gusanete y las luciérnagas y Gusanete y la cueva de las galletas. Silvia R.D. los reúne en un volumen infantil de 98 páginas.",
+      "texto": "Los Cuentos de Gusanete reúne tres historias infantiles protagonizadas por Gusanete, escritas por Silvia R.D. Los títulos anuncian encuentros con sus amigos, una historia relacionada con las luciérnagas y otra ambientada en una cueva de galletas, dentro de una obra clasificada también como relatos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los tres cuentos de Gusanete ocupan 98 páginas en la edición en tapa blanda de Silvia Ruiz de Pascual Dominguez. El título completo enumera Gusanete y sus amigos, Gusanete y las luciérnagas y Gusanete y la cueva de las galletas, firmados por Silvia R.D. Su fecha es el 12 de diciembre de 2026 y no consta otro formato.",
+      "texto": "Los Cuentos de Gusanete se publica en tapa blanda, con 98 páginas en castellano. La edición de Silvia Ruiz de Pascual Dominguez, fechada en diciembre de 2026, reúne Gusanete y sus amigos, Gusanete y las luciérnagas y Gusanete y la cueva de las galletas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos para dormir de Hormitrópolis: Cuatro cuentos para las buenas noches sobre el miedo a la oscuridad, la curiosidad y decir la verdad. Libro infantil ilustrado en español con palabras en inglés comparte con Los Cuentos de Gusanete la estructura de recopilación de relatos infantiles. Hormitrópolis reúne cuatro historias sobre emociones y comportamientos, mientras que Los Cuentos de Gusanete presenta tres aventuras vinculadas a los amigos, las luciérnagas y una cueva de galletas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409954940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "40f19c35ec703202",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

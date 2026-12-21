@@ -4,39 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que siguen la serie De las 5 Eras, de Miguel Ángel Soriano Argudo; el título lo identifica como el n.º 3 Portadores de Esperanza. No encaja con quien busque relato independiente cerrado sin continuidad de mundo.",
+      "texto": "El título identifica De las 5 Eras. 3 Portadores de Esperanza: 3 Portadores de Esperanza como el n.º 3 de la serie de Miguel Ángel Soriano Argudo. Illior, descendiente de Bredamor y Maira, protagoniza una búsqueda relacionada con los planes inconclusos de su padre y los secretos de su madre. La aventura incorpora artefactos mágicos, goblins y vínculos familiares.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La búsqueda de los componentes del Corazón del Fénix organiza la aventura de Illior y los Portadores de Esperanza. Una reunión clandestina desencadena la expedición, en la que intervienen dos goblins y los amigos del protagonista. La trama combina la recuperación de objetos extraordinarios con el conocimiento progresivo del pasado de Bredamor y Maira.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 234 páginas de De las 5 Eras. 3 Portadores de Esperanza: 3 Portadores de Esperanza resultan cómodas para lectura prolongada y transporte. Al estar solo en Tapa blanda, es la opción para quien quiere avanzar saga sin alternar formatos.",
+      "texto": "De las 5 Eras. 3 Portadores de Esperanza: 3 Portadores de Esperanza se presenta en tapa blanda, con 234 páginas en castellano. Bod - Books On Demand publica esta edición de Miguel Ángel Soriano Argudo con el ISBN 9788410928602. El volumen contiene la aventura de Illior alrededor de los artefactos del Corazón del Fénix.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "formato_edicion"
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se entiende mejor junto a De las 5 Eras. 1 Continenthar: Continenthar, que inicia la saga épica donde las estrellas marcan el destino, mientras este volumen continúa con portadores. Frente a De las 5 Eras. 2 El oscurecer de Kaothee: 2 El oscurecer de Kaothee, centrado en el Aliento de Kaothee, el n.º 3 desplaza el foco a esperanza y aventura colectiva.",
+      "texto": "De las 5 Eras. 1 Continenthar: Continenthar identifica el comienzo de la saga de Miguel Ángel Soriano Argudo y presenta un mundo donde las estrellas condicionan el destino. De las 5 Eras. 3 Portadores de Esperanza: 3 Portadores de Esperanza mantiene el marco fantástico, pero centra su conflicto en Illior, la herencia de Bredamor y Maira y la recuperación de los componentes del Corazón del Fénix.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410920187",
-        "isbn-9788410929524"
+        "isbn-9788410920187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "578c8590d8d017ed",
-  "origen": "meta-web"
+  "fuente_hash": "9843ca6ba1ce62a3",
+  "origen": "copilot-web"
 }

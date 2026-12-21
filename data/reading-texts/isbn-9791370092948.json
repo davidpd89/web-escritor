@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por la historia y por los espacios del imaginario ibérico tratados en 568 páginas. Quien busque una lectura breve o una novela encontrará aquí un ensayo extenso de otro tipo.",
+      "texto": "Espacios del imaginario ibérico guían este recorrido para lectores adultos interesados en la España mítica. La geografía, más que las figuras, marca el orden de Breve geografía mítica de España.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se maneja como libro de consulta para leer por partes y volver a pasajes concretos. En Kindle, sus 568 páginas se llevan en el móvil o en un lector sin cargar con el volumen físico.",
+      "texto": "Alianza Editorial edita 568 páginas en tapa blanda. Kindle acompaña a Breve geografía mítica de España.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pequeña historia mítica de España (segunda edición): Mitos, figuras y arquetipos (El libro de bolsillo - Humanidades) se centra en mitos, figuras y arquetipos. Breve geografía mítica de España: Espacios del imaginario ibérico se centra en espacios del imaginario ibérico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370092832"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f4bad04ab9dd815",
+  "fuente_hash": "4b755adc0435937a",
   "origen": "meta-web"
 }

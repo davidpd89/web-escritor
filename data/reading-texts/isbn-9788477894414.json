@@ -4,26 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La noche del satélite da título a la narrativa contemporánea de Gerardo Vázquez Cepeda. Quien siga Colección Literaria Ojo de Pez encontrará aquí su número 119.",
+      "texto": "Ricardo trabaja como camarero en El Satélite mientras prepara oposiciones y trata de decidir su futuro profesional. La noche del satélite: 119 (Colección Literaria Ojo de Pez), de Gerardo Vázquez Cepeda, se orienta a lectores adultos interesados en la precariedad juvenil, las decisiones laborales y los vínculos que surgen en un bar nocturno.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El Satélite funciona como lugar de encuentro de personajes cuyas conversaciones reflejan las dudas de Ricardo. Durante el año narrado, el deterioro del bar obliga al protagonista a reconsiderar la seguridad de un empleo fijo frente a su vocación. Gerardo Vázquez Cepeda desarrolla el conflicto mediante una mirada irónica sobre el desconcierto de una generación.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diputación Provincial de Ciudad Real edita 131 páginas en tapa blanda. Es el único formato disponible de La noche del satélite.",
+      "texto": "La noche del satélite: 119 (Colección Literaria Ojo de Pez) reúne 131 páginas en tapa blanda. Diputación Provincial de Ciudad Real publica esta edición en castellano de Gerardo Vázquez Cepeda, identificada con el ISBN 9788477894414.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Reiraku (Nuevo pvp): 1 (Inio asano), de Inio Asano, comparte con La noche del satélite: 119 (Colección Literaria Ojo de Pez) el conflicto de un protagonista que atraviesa una crisis relacionada con su trayectoria profesional. Inio Asano presenta la decadencia de Kaoru Fukasawa tras terminar una obra de éxito; Gerardo Vázquez Cepeda sigue a Ricardo, camarero de El Satélite, mientras sopesa la estabilidad laboral y su vocación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467983098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea84602b488b4175",
-  "origen": "meta-web"
+  "fuente_hash": "f2c16f6fd7a90bcc",
+  "origen": "copilot-web"
 }

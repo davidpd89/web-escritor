@@ -4,40 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para quien lee cómic y novela gráfica de fantasía y aventuras con cruce de franquicias. No es para quien busque novela sin ilustración, porque Street Fighter VS Darkstalkers es un cómic de 256 páginas con cinco autores acreditados.",
+      "texto": "Street Fighter VS Darkstalkers reúne a los Guerreros Mundiales y los Guerreros de la Noche en una historia de enfrentamientos fantásticos. La combinación de ambos grupos sitúa la obra entre las aventuras juveniles de combate, con personajes procedentes de los universos identificados en su título.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El encuentro entre los Guerreros Mundiales y los Guerreros de la Noche constituye el conflicto central de Street Fighter VS Darkstalkers. Ken Siu-Chong, Edwin Huang, Hanzo Steibach, Corey Lewis y Brendon Tapper desarrollan una propuesta de aventuras fantásticas basada en la confrontación entre ambos grupos de luchadores.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Street Fighter VS Darkstalkers solo está en tapa dura. Con 256 páginas en castellano, firmado por cinco autores con Ken Siu-Chong a la cabeza, el cartoné da cuerpo al cruce y resiste el uso continuado.",
+      "texto": "Las 256 páginas de Street Fighter VS Darkstalkers se publican en castellano y con encuadernación de tapa dura. Moztros Producciones SL edita este volumen de Ken Siu-Chong, Edwin Huang, Hanzo Steibach, Corey Lewis y Brendon Tapper, fechado el 10 de diciembre de 2026.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "autores"
+        "formatos_disponibles",
+        "edicion",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ace of Spades, de David Rubín, Benja Amorín, coincide en ser cómic y novela gráfica pero con autoría española y sin cruce de videojuegos. Albus cambia el mundo vol. 3, de Akihisa Maki, Miki Yatsubo, también es serie en viñetas, aunque su etiqueta de fantasía tira más hacia manga.",
+      "texto": "A returner's Magic should BE special 06: 6 permite comparar Street Fighter VS Darkstalkers con otra obra de fantasía, aunque su título la identifica como una entrega numerada de una serie. Albus cambia el mundo vol.1 también plantea una referencia fantástica con numeración propia, mientras Street Fighter VS Darkstalkers centra su conflicto en el encuentro entre los Guerreros Mundiales y los Guerreros de la Noche.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791370520021",
-        "isbn-9791388055898"
+        "isbn-9788467981827",
+        "isbn-9791388055478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e4b24a1e7eade31",
-  "origen": "meta-web"
+  "fuente_hash": "e6a6a2a552a9eb5d",
+  "origen": "copilot-web"
 }

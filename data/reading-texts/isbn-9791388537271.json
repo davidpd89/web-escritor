@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuel y sus amigas, las letras mágicas: 0 (La casita esdrújula) presenta a Manuel junto a unas letras con ese calificativo en el título. Manuel Urdiales García lo firma como cuento infantil de 36 páginas.",
+      "texto": "Los niños interesados en las letras y la comunicación encontrarán una historia que relaciona el lenguaje con la imaginación. Los hermanos Manuel y Sandra descubren, junto a sus amigos, las posibilidades de las palabras a partir de un hallazgo mágico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Babidi-bú firma la edición en tapa dura de Manuel y sus amigas, las letras mágicas: 0 (La casita esdrújula), de Manuel Urdiales García. Son 36 páginas en castellano, con fecha de publicación del 14 de diciembre de 2026. Entre los formatos disponibles solo figura esa tapa dura, sin tapa blanda, Kindle ni audiolibro.",
+      "texto": "Manuel Urdiales García firma este cuento de 36 páginas perteneciente a La casita esdrújula. Su presentación editorial es un volumen en castellano, publicado por Babidi-bú con encuadernación en tapa dura.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
+        "titulo",
         "idioma",
-        "fecha_publicacion",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cornelia Circus 1 - Escuela de Acrobacias: Aventuras y volteretas a la luz de las estrellas (Circo Mágico) comparte la combinación de aprendizaje y elementos mágicos. El título de Alena Pons sitúa las acrobacias en el centro de la aventura, mientras que Manuel Urdiales García convierte las letras encontradas en un antiguo baúl en el origen de la acción.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419688392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89d996b98e6d6ac4",
-  "origen": "meta-web"
+  "fuente_hash": "5b1379c0cd520c2c",
+  "origen": "chatgpt-web"
 }

@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los caminos del azar: 46 (Piteas), de James Hilton, llega como número 46 de Piteas en Trotalibros. Sus 384 páginas, publicadas en castellano el 2026-03-18, lo colocan entre las novelas extensas del catálogo de clásicos y narrativa contemporánea.",
+      "texto": "Los caminos del azar: 46 (Piteas), de James Hilton, encaja en la línea de clásicos y narrativa contemporánea que indica su clasificación. Quien sigue Piteas en Trotalibros lo identifica por el número 46 y por la firma de James Hilton. Está editado en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Trotalibros edita las 384 páginas de Los caminos del azar: 46 (Piteas) en tapa dura. James Hilton firma esta única presentación recogida entre los formatos disponibles.",
+      "texto": "384 páginas en tapa dura forman Los caminos del azar: 46 (Piteas), de James Hilton, publicado por Trotalibros el 18 de marzo de 2026. Está en castellano, con el número 46 de Piteas en el título y clasificación en narrativa contemporánea. Los formatos disponibles recogen únicamente esa tapa dura, sin otra encuadernación citada.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "titulo",
         "formatos_disponibles",
-        "autores"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El señor Skeffington: 48 (Piteas), de Elizabeth von Arnim, comparte la colección Piteas y su numeración cercana. Los caminos del azar: 46 (Piteas) lleva la firma de James Hilton, frente a Elizabeth von Arnim en el otro título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789992083185"
       ]
     }
   ],

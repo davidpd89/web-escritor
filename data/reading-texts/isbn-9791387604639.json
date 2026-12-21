@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Despedidas reúne en 80 páginas la poesía de Ulyses Villanueva para Vaso Roto Ediciones. El 244 de Poesía en el título lo coloca en una colección numerada de poesía. Su brevedad y el motivo de las despedidas definen la propuesta frente a poemarios más extensos.",
+      "texto": "Ulyses Villanueva reúne Despedidas como libro de poesía de 80 páginas en Vaso Roto Ediciones. El título concentra el tema en las despedidas y el volumen lleva el número 244.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "autores",
-        "editorial",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vaso Roto Ediciones presenta Despedidas en tapa blanda, con 80 páginas en castellano. Ulyses Villanueva firma esta edición fechada el 1 de junio de 2026. Kindle no figura entre los formatos disponibles, solo esa tapa blanda.",
+      "texto": "Vaso Roto Ediciones publica Despedidas: 244 (Poesía) en tapa blanda, con 80 páginas. No constan Kindle ni audiolibro.",
       "evidencias": [
         "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En silencio, un cuerpo en guerra, de Sheila Calonge, se sitúa junto a Despedidas entre las lecturas afines. El libro de Ulyses Villanueva se identifica por las despedidas del título y por su número 244 en poesía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399177541"
       ]
     }
   ],

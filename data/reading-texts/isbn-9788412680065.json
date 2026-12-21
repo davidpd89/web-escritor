@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El orador horadado presenta a Alberto Pérez Domínguez en In-verso Ediciones de Poesía, con fecha 2025-03-20. Quien sigue a esa editorial y busca un título breve en castellano, sin colección numerada anunciada, tiene aquí esa referencia.",
+      "texto": "El orador horadado, de Alberto Pérez Domínguez, se sitúa entre la poesía y la narrativa contemporánea. Su clasificación permite orientar la lectura hacia quienes buscan una obra poética vinculada a la expresión literaria actual. In-verso Ediciones de Poesía publica este título en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "editorial",
-        "fecha_publicacion",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "58 páginas alcanza la tapa blanda identificada por 9788412680065. In-verso Ediciones de Poesía no añade Kindle a El orador horadado, de modo que la elección queda en esa edición impresa.",
+      "texto": "El orador horadado cuenta con 58 páginas en tapa blanda, una extensión concreta dentro de la producción de Alberto Pérez Domínguez. In-verso Ediciones de Poesía publica esta edición en castellano, con fecha editorial de 2025-03-20. El volumen se presenta con encuadernación flexible.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "isbn13",
         "editorial",
-        "titulo"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guerra interior: 38 (Libros robados), de Angélica Liddell, ofrece una comparación con El orador horadado por la relación que sugieren sus títulos entre expresión y conflicto. El primero anuncia una guerra interior, mientras que Alberto Pérez Domínguez presenta la figura de un orador horadado. El orador horadado aparece además clasificado como poesía y narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788495291905"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0a26b75988b050be",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

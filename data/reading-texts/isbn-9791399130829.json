@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con una trama fragmentada que parte de la desaparición de un padre veinte años atrás, Ming-Yi Wu construye un relato de búsqueda y memoria. Resulta afín a lectores que toleran digresiones históricas y un collage de episodios ambientados en Taiwán. La historia enlaza el ejército japonés durante la Segunda Guerra Mundial con artesanos de mariposas y coleccionistas.",
+      "texto": "Ming-Yi Wu propone una lectura fragmentada a quien sigue búsquedas familiares con historias superpuestas. Un escritor rastrea una bicicleta robada y la desaparición de su padre veinte años atrás.",
       "evidencias": [
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una pesquisa obsesiva tras una bicicleta robada vertebra este título de 448 páginas. Entre la novela histórica y la narrativa contemporánea, el texto superpone el caso de Lin Wang con escenas de la vida cotidiana taiwanesa.",
+      "texto": "Taiwán se retrata mediante relatos entrelazados sobre el ejército japonés, el elefante Lin Wang y coleccionistas de bicicletas antiguas. También aparecen artesanos secretos de mariposas, en un collage de personajes.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle figuran entre los formatos disponibles de La bicicleta robada. La edición impresa de Editorial Más Al Este alcanza las 448 páginas en castellano, publicada el 2026-09-01.",
+      "texto": "448 páginas en tapa blanda o versión Kindle son las dos vías para leer La bicicleta robada, de Ming-Yi Wu. Editorial Más Al Este mantiene así el mismo relato fragmentado de Taiwán en impreso extenso y en digital.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "titulo",
+        "autores",
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amargo, amargo (Literaturas), de Joanna Bator, se presenta desde una voz europea contemporánea. La bicicleta robada, de Ming-Yi Wu, se diferencia por su collage taiwanés con Lin Wang, bicicletas antiguas y mariposas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387846558"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a5c99570c34450ed",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

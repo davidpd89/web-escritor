@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La música es el asunto central de Sephardica: Mar de músicas, de Emilio Villalba, una publicación situada en el ámbito del arte y el diseño. El título vincula Sephardica con una pluralidad de músicas, por lo que su orientación temática se relaciona con las manifestaciones musicales y culturales.",
+      "texto": "Emilio Villalba subtitula Sephardica como Mar de músicas. Tierra de Nadie Editores lo incluye en arte y diseño, con 120 páginas en castellano. La música queda señalada en el subtítulo como materia del libro.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sephardica: Mar de músicas reúne 120 páginas en tapa dura, bajo el sello Tierra de Nadie Editores. El volumen de Emilio Villalba está publicado en castellano y lleva el ISBN 9791399237153, que identifica esta edición impresa dedicada al ámbito artístico.",
+      "texto": "Tierra de Nadie Editores lo edita en tapa dura con 120 páginas e ISBN 9791399237153. La fecha editorial es 2026-10-01 y el idioma, castellano. Kindle y audiolibro no se citan entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "autores",
-        "idioma",
+        "formatos_disponibles",
+        "numero_paginas",
         "isbn13",
-        "categorias"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antoni Gaudí, vida y obra (Biografía) se centra en Antoni Gaudí y se marca como Biografía. Emilio Villalba titula Sephardica con el subtítulo Mar de músicas, sin marca de biografía.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387833732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f60ebca4b90aab63",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

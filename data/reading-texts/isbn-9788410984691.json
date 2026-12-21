@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seis crímenes y un pódcast articulan el reclamo de Los seis asesinatos de Daphne St. Clair: Seis crímenes. Un pódcast. Una asesina imposible de olvidar. (Novelas ficción), de Mackenzie Common. Daphne St. Clair da nombre propio al centro del misterio.",
+      "texto": "Seis crímenes, un pódcast y Daphne St. Clair articulan la propuesta de Mackenzie Common. Quien busca misterio con una asesina en el centro tiene esos tres elementos como eje declarado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "RBA Libros reúne 400 páginas en tapa blanda para Mackenzie Common. No se recoge versión en Kindle ni en audiolibro de Los seis asesinatos de Daphne St. Clair: Seis crímenes. Un pódcast. Una asesina imposible de olvidar. (Novelas ficción).",
+      "texto": "400 páginas en tapa blanda suma RBA Libros en Los seis asesinatos de Daphne St. Clair: Seis crímenes. Un pódcast. Una asesina imposible de olvidar. (Novelas ficción), de Mackenzie Common. La edición en castellano es del 11 de marzo de 2026 y está clasificada en misterio y thriller. Los formatos disponibles recogen solo esa tapa blanda de 400 páginas.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "titulo",
         "autores",
-        "titulo"
+        "idioma",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los asesinatos del tarot: Un thriller intenso que combina investigación rigurosa y simbolismo, con el tarot como hilo conductor. (Ficción), de Barbara Baraldi, también gira en torno a asesinatos e investigación. Aquí el hilo anunciado es un pódcast y Daphne St. Clair, frente al simbolismo del tarot.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399138603"
       ]
     }
   ],
