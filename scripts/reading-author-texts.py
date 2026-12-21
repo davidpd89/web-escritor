@@ -86,6 +86,37 @@ def context(root=ROOT):
     return data, books, authors
 
 
+AMAZON_BIOS_TTL = 3600  # el lector de autores publica amazon-autores.json cada hora (scripts/amazon_autores.py)
+_amazon_bios = {'leido': None, 'bios': {}}
+
+
+def amazon_bios(now=None, leer=None):
+    """{amazon_autor_id: biografía} de la página de autor de Amazon (rama catalogo-estado). Se relee como mucho una vez
+    por hora; si no se puede leer, sigue con lo último leído: sin bio de Amazon el modelo investiga como antes."""
+    now = time.time() if now is None else now
+    if _amazon_bios['leido'] is None or now - _amazon_bios['leido'] >= AMAZON_BIOS_TTL:
+        _amazon_bios['leido'] = now
+        try:
+            import amazon_autores
+            if leer is None:
+                import catalogo_estado
+                leer = catalogo_estado.leer
+            bios = amazon_autores.biografias(leer(amazon_autores.NOMBRE))
+            if bios:
+                _amazon_bios['bios'] = bios
+        except Exception as exc:  # noqa: BLE001 - la bio de Amazon es una ayuda, nunca para el bucle
+            print(f'Bios de Amazon no disponibles: {exc}', file=sys.stderr)
+    return _amazon_bios['bios']
+
+
+def with_amazon_bios(authors, bios):
+    """Pone `biografia_amazon` en los autores con `amazon_autor_id` leído; known_facts la pasa al modelo."""
+    for a in authors or ():
+        if bio := bios.get(a.get('amazon_autor_id') or ''):
+            a['biografia_amazon'] = bio
+    return authors
+
+
 def author_books(a, books):
     return catalogue._newest_first([b for b in books if a['nombre'] in b['autores']])
 
@@ -454,6 +485,7 @@ def _loop(args, state, result):
     deadline, done = time.time() + args.hours * 3600, 0
     while time.time() < deadline and done < args.max:
         data, books, authors = context()
+        with_amazon_bios(authors, amazon_bios())
         todo = [a for a in pending(data, books, authors, state) if not args.slug or a['slug'] in args.slug][:1]
         if not todo:
             print('Sin pendientes', flush=True)
