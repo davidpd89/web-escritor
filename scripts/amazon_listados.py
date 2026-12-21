@@ -51,6 +51,7 @@ RELEASE = 'amazon-fondo'  # release de GitHub con el fondo comprimido (sin histo
 EXTRACTOR = Path(__file__).with_name('amazon_listados_extraer.js')
 CASTELLANO = '15428535031'  # p_n_feature_browse-bin «Español» en Libros de amazon.es
 FRESH_BACK = 7  # días hacia atrás que aún cuentan como novedad: como semillas_fechas
+FILTROS = frozenset({CASTELLANO})  # ids de filtros del rh que no son departamentos: nunca entran en el árbol
 TOPE_PAGINAS = 400  # Amazon no sirve más allá: el trozo que no termina antes se parte
 GUARDAR_DIAS = 45  # lo visto hace más y ya publicado hace más se olvida (el catálogo ya lo tiene o no lo quiso)
 PUBLICAR_CADA = 3600  # segundos entre subidas a la rama mientras hay barrido
@@ -181,6 +182,29 @@ def preparar_fondo(estado, hoy):
     return fondo
 
 
+def sanear(estado):
+    """Quita del estado los nodos que son filtros y no departamentos (un extractor viejo tomaba el id del filtro de
+    idioma como departamento): fuera del árbol, de los partidos y de los trozos, en novedades y en el fondo. Un
+    departamento que se queda sin hijos vuelve a leerse desde la página 1."""
+    arbol = estado.get('arbol') or {}
+    for nodo in FILTROS & set(arbol):
+        del arbol[nodo]
+    for rama in (estado, estado.get('fondo') or {}):
+        partidos = rama.get('partidos') or {}
+        trozos = rama.get('trozos') or {}
+        for padre in list(partidos):
+            hijos = [h for h in partidos[padre] if h not in FILTROS]
+            if hijos and padre not in FILTROS:
+                partidos[padre] = hijos
+                continue
+            del partidos[padre]
+            if padre not in FILTROS and padre in trozos:
+                trozos[padre] = {'pagina': 1}
+        for nodo in FILTROS & set(trozos):
+            del trozos[nodo]
+    return estado
+
+
 def registrar(estado, nodo, datos):
     """Apunta en el árbol de categorías los departamentos del panel. Se baja desde la raíz, así que los antepasados
     ya están: un departamento nuevo en el panel de `nodo` es hijo suyo."""
@@ -188,7 +212,7 @@ def registrar(estado, nodo, datos):
     arbol.setdefault(BOOKS_NODE, {'nombre': 'Libros', 'padre': None})
     for d in datos.get('departamentos') or []:
         hijo, nombre = d.get('nodo'), str(d.get('nombre') or '').lstrip('‹ ').strip()
-        if not hijo or not nombre:
+        if not hijo or not nombre or hijo in FILTROS:
             continue
         if hijo == nodo or hijo in arbol:
             arbol.setdefault(hijo, {'nombre': nombre, 'padre': None})
@@ -223,7 +247,11 @@ def avanzar(estado, nodo, datos, hoy, fondo=False):
     if not fondo and fechas and min(fechas) < corte:
         trozo['hecho'] = 'corte'
         return 'fin'
-    pagina = int(datos.get('pagina') or trozo['pagina'])
+    pedida = int(trozo.get('pagina') or 1)
+    pagina = int(datos.get('pagina') or pedida)
+    if pagina < pedida:
+        trozo['hecho'] = 'fin'  # Amazon sirvió otra página que la pedida (no hay tantas): sin esto se relee en bucle
+        return 'fin'
     tope = pagina >= TOPE_PAGINAS or int(datos.get('ultima_pagina') or 1) >= TOPE_PAGINAS
     if datos.get('siguiente') and pagina < TOPE_PAGINAS:
         trozo['pagina'] = pagina + 1
@@ -338,7 +366,7 @@ class Barredor:
         self.forzar = False
         self.extractor = extractor or EXTRACTOR.read_text(encoding='utf-8')
         self.pausa = pausa
-        self.estado = _leer(ESTADO, {})
+        self.estado = sanear(_leer(ESTADO, {}))
         self.listado = _leer(SALIDA, {})
         self.publicado = time.time()
         self.cambios = 0

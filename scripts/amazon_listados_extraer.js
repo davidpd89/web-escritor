@@ -51,7 +51,8 @@
   });
   const departamentos = [...document.querySelectorAll('#departments a[href], #filter-n a[href]')].map(a => {
     const rh = decodeURIComponent((new URL(a.href, location.href)).searchParams.get('rh') || '');
-    const nodos = [...rh.matchAll(/n:(\d+)/g)].map(m => m[1]);
+    // solo los segmentos «n:» del rh: «p_n_feature_browse-bin:<id>» es el filtro de idioma, no un departamento
+    const nodos = [...rh.matchAll(/(?:^|,)n:(\d+)/g)].map(m => m[1]);
     return { nombre: T(a.innerText), nodo: nodos[nodos.length - 1] || null };
   }).filter((d, i, all) => d.nodo && d.nombre && all.findIndex(x => x.nodo === d.nodo) === i);
   const numeros = [...document.querySelectorAll('.s-pagination-strip .s-pagination-item')].map(e => Number(T(e.innerText))).filter(n => n > 0);
