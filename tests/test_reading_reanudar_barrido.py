@@ -19,9 +19,10 @@ spec = importlib.util.spec_from_file_location('refresh_reanudar_barrido', ROOT /
 refresh = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(refresh)
 
-PR = 'automation/reading-catalogue-2026-12-16-49673334539'
-PUNTO = 'automation/reading-datos-2026-12-16-1'
-HOY = '2026-12-17T00:20:00+00:00'
+PR = 'automation/reading-catalogue-2026-12-17-49673334539'
+PUNTO = 'automation/reading-datos-2026-12-17-1'
+PUNTO_DE_AYER = 'automation/reading-datos-2026-12-16-1'
+HOY = '2026-12-17T00:20:00+00:00'  # 01:20 en Madrid: el día de la carga es el 17
 
 
 def libro(id_, revision, estado='publicado'):
@@ -63,7 +64,7 @@ class RefreshConBarridoVencido(unittest.TestCase):
 
     CONFIG = {'autopublish': True, 'amazon_catalogo': {'enabled': True}}
 
-    def correr(self, *, barrido, pendiente=None, puntos=()):
+    def correr(self, *, barrido, pendiente=None, puntos=(), trasladados=('isbn-1', 'isbn-2')):
         """Devuelve (llamadas, assemble) de un refresh() con todo lo lento simulado."""
         llamadas = []
 
@@ -78,7 +79,7 @@ class RefreshConBarridoVencido(unittest.TestCase):
             reconcile_pending=lambda p: p[-1],
             checkpoints=lambda root=refresh.ROOT: list(puntos),
             sin_tiempo_para_trasladar=lambda origen: False,
-            carry=lambda origen, skipped=None: ['isbn-1', 'isbn-2'],
+            carry=lambda origen, skipped=None: list(trasladados),
             report_skipped=lambda *a, **k: None,
             chain_report=lambda *a, **k: llamadas.append(('chain_report', k)),
             ultimo_barrido=lambda root=refresh.ROOT: barrido,
@@ -140,6 +141,41 @@ class RefreshConBarridoVencido(unittest.TestCase):
         llamadas = self.correr(barrido=HOY, puntos=[PUNTO])
         self.assertNotIn('amazon_intake', llamadas)
         self.assertTrue([c for c in llamadas if c[0] == 'chain_report'])
+
+    def test_punto_de_guardado_de_ayer_consulta_las_fuentes(self):
+        # 14-19/12: la carga de respaldo publicaba el guardado del día anterior «sin nueva consulta» y no había altas.
+        llamadas = self.correr(barrido=HOY, puntos=[PUNTO_DE_AYER])
+        self.assertIn('amazon_intake', llamadas)
+        self.assertIn(('drop', PUNTO_DE_AYER), llamadas)
+        (_, informe, _), = [c for c in llamadas if c[0] == 'assemble']
+        self.assertEqual(informe['new_books'], ['isbn-1', 'isbn-2', 'nuevo'])
+
+    def test_punto_de_guardado_sin_altas_consulta_las_fuentes(self):
+        llamadas = self.correr(barrido=HOY, puntos=[PUNTO], trasladados=())
+        self.assertIn('amazon_intake', llamadas)
+        (_, informe, _), = [c for c in llamadas if c[0] == 'assemble']
+        self.assertEqual(informe['new_books'], ['nuevo'])
+
+    def test_traslado_de_ayer_consulta_las_fuentes(self):
+        llamadas = self.correr(barrido=HOY, pendiente=PR.replace('2026-12-17', '2026-12-16'))
+        self.assertIn('amazon_intake', llamadas)
+
+
+class MotivoParaConsultar(unittest.TestCase):
+    def setUp(self):
+        self.parche = patch.object(refresh, 'ultimo_barrido', return_value=HOY)
+        self.parche.start()
+        self.addCleanup(self.parche.stop)
+
+    def test_mismo_dia_madrid_con_altas_no_consulta(self):
+        self.assertIsNone(refresh.motivo_para_consultar(PUNTO, ['a'], HOY))
+        # 23:30 UTC del 16 ya es 17 en Madrid.
+        self.assertIsNone(refresh.motivo_para_consultar(PUNTO, ['a'], '2026-12-16T23:30:00Z'))
+
+    def test_otro_dia_sin_altas_o_sin_fecha_consulta(self):
+        self.assertIn('otro día', refresh.motivo_para_consultar(PUNTO_DE_AYER, ['a'], HOY))
+        self.assertEqual(refresh.motivo_para_consultar(PUNTO, [], HOY), 'sin altas')
+        self.assertIn('sin fecha', refresh.motivo_para_consultar('automation/reading-datos-x', ['a'], HOY))
 
 
 if __name__ == '__main__':
