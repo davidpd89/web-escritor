@@ -129,8 +129,21 @@ ficha por libro. Además, se parece a alguien que abre una página y la mira, no
 - **Fase 2**: la auditoría aplica al catálogo lo que la ficha ya trae y hoy se tira: edad, serie, migas, puestos
   y PVP. El extractor (`scripts/amazon_edge_extraer.js`) añade el PVP, la portada en alta y el `/e/ID` de los
   autores.
-- **Fase 3**: barredor de listados (`scripts/amazon_listados.py`) por categoría × idioma × fecha, con el estado de
-  cada trozo en `.local/`. Lo nuevo va a las semillas de altas y lo conocido actualiza formatos y precio.
+- **Fase 3**: barredor de listados (`scripts/amazon_listados.py`, selectores en `amazon_listados_extraer.js`).
+  - Recorre Libros en castellano ordenado por fecha (`s=date-desc-rank`) hasta 7 días atrás. Un departamento que
+    llega al tope de 400 páginas se parte al día siguiente en sus hijos del panel «Departamento». El estado de cada
+    trozo vive en `.local/amazon-listados/`.
+  - El lector del Edge alterna una página de listado y una ficha. El listado se publica como
+    `amazon-listados.json` en `catalogo-estado` (fichero ajeno: `guardar()` lo conserva).
+  - Por libro, sin abrir la ficha: ISBN (del ASIN impreso), título, autores con su ID `/e/`, fecha, todos los
+    formatos con ASIN, precio y PVP, valoración, número de opiniones, distintivo («Más vendido», su tipo
+    `BEST_SELLER` y la categoría en la que lo es), edición especial y portada. También los departamentos en los que
+    apareció (`nodos`, se suman entre pasadas).
+  - `catalogo_amazon.semillas_amazon_listados` mete en la cola de altas los ISBN que no están en el catálogo y cuya
+    fecha cae en la ventana de frescura.
+  - Pendiente: aplicar a los libros conocidos lo que cambió (precio, formatos, distintivo), cruzar los departamentos
+    de Amazon con nuestras categorías y mostrar el distintivo en la web. El distintivo solo sale en la búsqueda por
+    relevancia, no en el orden por fecha. Las tarjetas impresas con ASIN `B0…` no dan ISBN.
 - **Fase 4**: lector de páginas de autor. La biografía va a la cola de textos para traducirla y mejorarla, y la
   foto a la ficha de autor.
 - **Qué vigilar**:

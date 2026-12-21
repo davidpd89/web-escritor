@@ -88,8 +88,26 @@ def apply_synopsis(book, record):
     return 1
 
 
-def loop(args, fetch=fetch_amazon_page):
+def listing_turn(barredor, today):
+    """Un turno del barredor de listados (scripts/amazon_listados.py): 'captcha', None si no tocaba, u otro estado."""
+    if barredor is None or not barredor.pendiente(today):
+        return None
+    try:
+        result = barredor.turno(today)
+    except OSError as exc:  # pestaña perdida o red: el siguiente turno abre otra
+        print(f'Listado sin leer: {exc}', flush=True)
+        return 'error'
+    try:
+        barredor.publicar(forzar=not barredor.pendiente(today))
+    except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:  # la rama se reintenta en la próxima hora
+        print(f'Listados sin publicar: {exc}', flush=True)
+    return result
+
+
+def loop(args, fetch=fetch_amazon_page, barredor=None):
+    """Fichas por auditar y, mientras quede barrido de listados de hoy, una página de listado entre ficha y ficha."""
     records = read_json(RECORD, {})
+    listing = False
     deadline = time.time() + args.hours * 3600
     backoff, publishing, last, data, loaded = 0, None, '', None, 0
     while time.time() < deadline:
@@ -110,11 +128,17 @@ def loop(args, fetch=fetch_amazon_page):
                     time.sleep(300)
                     continue
         books = due(data, records, now)
-        if not books:
+        listing = not listing or not books
+        result = listing_turn(barredor, now.date().isoformat()) if listing else None
+        if result is not None and result != 'captcha':
+            backoff = 0
+            time.sleep(PAUSE)
+            continue
+        if not books and result is None:
             time.sleep(600)
             continue
-        book = books[0]
-        record = audit_book(book, fetch, now.date().isoformat())
+        book = books[0] if books else None
+        record = None if result == 'captcha' or book is None else audit_book(book, fetch, now.date().isoformat())
         if record is None:
             backoff = min(max(backoff * 2, 300), 3600)
             print(f'Amazon pide captcha: espera {backoff // 60} min', flush=True)
@@ -125,6 +149,11 @@ def loop(args, fetch=fetch_amazon_page):
         write_json(RECORD, records)
         print(f"{book['id']}: {record['estado']} amazon={','.join(record['amazon']) or '-'} faltan={','.join(record['faltan']) or '-'}", flush=True)
         time.sleep(PAUSE)
+    if barredor is not None:
+        try:
+            barredor.publicar(forzar=True)
+        except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:
+            print(f'Listados sin publicar: {exc}', flush=True)
     if publishing is not None:
         publishing.wait()
 
@@ -313,14 +342,17 @@ def main(argv=None):
     ru = sub.add_parser('run')
     ru.add_argument('--hours', type=float, default=23.5)
     ru.add_argument('--publish-at', type=int, nargs='*', default=[18], help='horas de Madrid a las que publicar')
+    ru.add_argument('--sin-listados', dest='listados', action='store_false',
+                    help='solo fichas, sin el barredor de listados (scripts/amazon_listados.py)')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
     if args.cmd == 'run':
         # Las fichas se leen con un Edge de verdad (scripts/amazon_edge.py): el selector de formatos, Audible y
         # los detalles ya no llegan en el HTML que devuelve urllib.
         import amazon_edge
+        import amazon_listados
         try:
-            loop(args, amazon_edge.fetch)
+            loop(args, amazon_edge.fetch, amazon_listados.Barredor(amazon_edge.lector()) if args.listados else None)
         finally:
             amazon_edge.cerrar()
     else:
