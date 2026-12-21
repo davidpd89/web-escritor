@@ -350,13 +350,9 @@ def publish():
     stats = apply_records(tree, records, config['amazon_partner_tag'], filas=filas,
                           arbol=amazon_listados_aplicar.arbol_local())
     print('Auditoría aplicada: ' + json.dumps(stats), flush=True)
-    run = lambda *cmd: subprocess.run([sys.executable, *cmd], cwd=tree, check=True)
-    scripts = ('build-reading-catalogue.py', 'build-site-shell.py', 'build-sitemap.py', 'build-pagefind-index.py')
-    for script in scripts:
-        run('scripts/' + script)
-    for script in scripts:
-        run('scripts/' + script, '--check')
-    run('scripts/check-reading-data.py')  # el código lo prueba el Required merge gate; aquí, solo los datos
+    # Solo datos, como la publicación de textos: las páginas las regenera regenerar-pr.yml en Actions tras abrir la
+    # PR. Aquí se construían y comprobaban las cuatro páginas en este PC: 21/12 la publicación de las 18:12 seguía
+    # sin PR a las 00:30. Los contratos de datos corren en la CI de la PR, tras regenerar.
     paths = git_estado.rutas(tree)
     if not paths:
         print('La auditoría ya está en main')
@@ -381,8 +377,10 @@ def publish():
     for old in gh_listas.lista(publisher.publication.gh, 'pr', 'list', '--state', 'open', '--json', 'number,headRefName'):
         if old['headRefName'].startswith('automation/reading-catalogue-amazon-'):
             publisher.publication.gh('pr', 'close', str(old['number']), '--comment', 'Sustituida por una auditoría más reciente.')
-    publisher.publication.gh('pr', 'create', '--base', 'main', '--head', branch, '--title', title, '--body-file', str(body))
+    url = publisher.publication.gh('pr', 'create', '--base', 'main', '--head', branch, '--title', title, '--body-file', str(body))
     git('switch', '-q', '--detach', cwd=tree)
+    textos = load_module('reading_texts', 'scripts/reading-texts.py')
+    textos.regenerar_en_actions(publisher.publication.gh, textos.numero_pr(url))
     publisher.run(branch)
     return True
 
