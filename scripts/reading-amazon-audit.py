@@ -105,10 +105,27 @@ def listing_turn(barredor, today):
     return result
 
 
-def loop(args, fetch=fetch_amazon_page, barredor=None):
-    """Fichas por auditar y, mientras quede barrido de listados de hoy, una página de listado entre ficha y ficha."""
+def author_turn(autores, today):
+    """Un turno del lector de páginas de autor (scripts/amazon_autores.py): como `listing_turn`."""
+    if autores is None or not autores.pendiente(today):
+        return None
+    try:
+        result = autores.turno(today)
+    except OSError as exc:
+        print(f'Autor sin leer: {exc}', flush=True)
+        return 'error'
+    try:
+        autores.publicar()
+    except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:
+        print(f'Autores sin publicar: {exc}', flush=True)
+    return result
+
+
+def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None):
+    """Fichas por auditar, intercaladas con una página de listado y una página de autor mientras quede trabajo de
+    cada uno: listado, ficha, autor, ficha, listado... Lo que no tiene trabajo cede su turno al otro (o a la ficha)."""
     records = read_json(RECORD, {})
-    listing = False
+    listing, author_first = False, False
     deadline = time.time() + args.hours * 3600
     backoff, publishing, last, data, loaded = 0, None, '', None, 0
     while time.time() < deadline:
@@ -125,6 +142,10 @@ def loop(args, fetch=fetch_amazon_page, barredor=None):
                 data, loaded = catalogue_store.from_git(ROOT, 'origin/main'), time.time()
                 if barredor is not None:  # las filas del fondo de libros del catálogo se publican (precios, opiniones)
                     barredor.conocidos = {b.get('isbn13') for b in data.get('libros') or [] if b.get('isbn13')}
+                if autores is not None:  # autores con página de Amazon conocida
+                    import amazon_autores
+                    autores.ids = amazon_autores.ids_de_autores(
+                        git('show', f'origin/main:{amazon_autores.AUTORES}', capture=True))
             except (subprocess.CalledProcessError, ValueError) as exc:
                 print(f'Catálogo sin refrescar: {exc}', flush=True)
                 if data is None:
@@ -132,7 +153,17 @@ def loop(args, fetch=fetch_amazon_page, barredor=None):
                     continue
         books = due(data, records, now)
         listing = not listing or not books
-        result = listing_turn(barredor, now.date().isoformat()) if listing else None
+        today = now.date().isoformat()
+        result = None
+        if listing:  # el hueco entre fichas se turna entre listado y autor; el que no tiene trabajo lo cede
+            turnos = [(listing_turn, barredor), (author_turn, autores)]
+            if author_first:
+                turnos.reverse()
+            author_first = not author_first
+            for turno, lector in turnos:
+                result = turno(lector, today)
+                if result is not None:
+                    break
         if result is not None and result != 'captcha':
             backoff = 0
             time.sleep(PAUSE)
@@ -157,6 +188,11 @@ def loop(args, fetch=fetch_amazon_page, barredor=None):
             barredor.publicar(forzar=True)
         except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:
             print(f'Listados sin publicar: {exc}', flush=True)
+    if autores is not None:
+        try:
+            autores.publicar(forzar=True)
+        except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:
+            print(f'Autores sin publicar: {exc}', flush=True)
     if publishing is not None:
         publishing.wait()
 
@@ -359,6 +395,8 @@ def main(argv=None):
     ru.add_argument('--publish-at', type=int, nargs='*', default=[18], help='horas de Madrid a las que publicar')
     ru.add_argument('--sin-listados', dest='listados', action='store_false',
                     help='solo fichas, sin el barredor de listados (scripts/amazon_listados.py)')
+    ru.add_argument('--sin-autores', dest='autores', action='store_false',
+                    help='sin el lector de páginas de autor (scripts/amazon_autores.py)')
     ru.add_argument('--sin-fondo', dest='fondo', action='store_false',
                     help='listados solo de novedades, sin seguir con el fondo de catálogo')
     sub.add_parser('publish')
@@ -367,9 +405,11 @@ def main(argv=None):
         # Las fichas se leen con un Edge de verdad (scripts/amazon_edge.py): el selector de formatos, Audible y
         # los detalles ya no llegan en el HTML que devuelve urllib.
         import amazon_edge
+        import amazon_autores
         import amazon_listados
         try:
-            loop(args, amazon_edge.fetch, amazon_listados.Barredor(amazon_edge.lector(), fondo=args.fondo) if args.listados else None)
+            loop(args, amazon_edge.fetch, amazon_listados.Barredor(amazon_edge.lector(), fondo=args.fondo) if args.listados else None,
+                 amazon_autores.Lector(amazon_edge.lector()) if args.autores else None)
         finally:
             amazon_edge.cerrar()
     else:

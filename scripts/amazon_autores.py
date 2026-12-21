@@ -1,0 +1,266 @@
+"""Lector de páginas de autor de amazon.es (fase 4 de docs/decisiones/0011-amazon-fuentes-edge.md).
+
+La página de autor (`/stores/author/ID`) trae en su HTML, sin scroll ni clics:
+- la biografía (tile `aboutAuthor`, a menudo en inglés): va a la ficha de autor como `biografia_amazon`, que la cola
+  de textos (scripts/reading-author-texts.py, `datos_conocidos`) reescribe y traduce; nunca se copia tal cual;
+- la foto del autor (`og:image` de amzn-author-media);
+- sus libros más vendidos con todo lo que la tarjeta sabe (tile `mostPopularBook`): ASIN por formato, saga con su
+  número, valoración y opiniones, precio, insignia de más vendido con su categoría y portada. El ASIN de un impreso es
+  su ISBN-10, así que cada libro queda atado a su ISBN-13.
+
+El bucle del Edge lector (scripts/reading-amazon-audit.py) intercala un turno de autor entre fichas y listados. Cada
+autor con `amazon_autor_id` se lee primero una vez (los nunca leídos van antes) y luego cada REVISAR_DIAS como
+mantenimiento de precios y opiniones. Lo leído vive en `.local/amazon-autores/autores.json` y se sube cada hora a la
+rama catalogo-estado como `amazon-autores.json`.
+
+Uso suelto: python scripts/amazon_autores.py B001H6V7I0  (imprime lo extraído)
+"""
+from __future__ import annotations
+
+import json
+import random
+import re
+import subprocess
+import sys
+import time
+from datetime import date, datetime, timedelta
+from html import unescape
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+
+from amazon_listados import _escribir, _leer, isbn_de_asin  # noqa: E402
+
+LOCAL = ROOT / '.local/amazon-autores'
+SALIDA = LOCAL / 'autores.json'
+NOMBRE = 'amazon-autores.json'  # en la rama catalogo-estado (scripts/catalogo_estado.py, AJENOS)
+AUTORES = 'data/reading-authors.json'
+REVISAR_DIAS = 30  # mantenimiento: cada autor se vuelve a leer al mes (precios, opiniones, libros nuevos)
+PUBLICAR_CADA = 3600
+MADRID = ZoneInfo('Europe/Madrid')
+CAPTCHA = re.compile(r'validateCaptcha|id="captchacharacters"')
+OG_IMAGE = re.compile(r'<meta\s+property="og:image"\s+content="([^"]+)"')
+_DEC = json.JSONDecoder()
+
+
+def url_autor(autor_id):
+    return f'https://www.amazon.es/stores/author/{autor_id}'
+
+
+def _bloques(html, clave):
+    """Todos los valores JSON que siguen a `clave` (p. ej. '"products":', con o sin espacios) en el HTML."""
+    patron = re.compile(re.escape(clave.rstrip(':')) + r'\s*:\s*')
+    pos = 0
+    while m := patron.search(html, pos):
+        try:
+            valor, fin = _DEC.raw_decode(html, m.end())
+        except ValueError:
+            pos = m.end()
+            continue
+        yield valor
+        pos = fin
+
+
+def _texto(v):
+    return (v or {}).get('displayString') if isinstance(v, dict) else None
+
+
+def libro(p):
+    """Una tarjeta de producto de la página de autor, en el formato del almacén."""
+    asin = str(p.get('asin') or '').upper()
+    out = {'asin': asin}
+    if isbn := isbn_de_asin(asin):
+        out['isbn13'] = isbn
+    if titulo := _texto(p.get('title')):
+        out['titulo'] = unescape(titulo)
+    binding = ((p.get('bindingInformation') or {}).get('binding') or {})
+    if binding.get('symbol'):
+        out['formato'] = binding['symbol']
+    serie = p.get('bookSeriesInfo') or {}
+    if serie.get('seriesTitle'):
+        out['serie'] = {k2: serie[k1] for k1, k2 in (('seriesTitle', 'titulo'), ('position', 'numero'), ('total', 'total'))
+                        if serie.get(k1) not in (None, '')}
+    resenas = p.get('customerReviewsSummary') or {}
+    if isinstance((resenas.get('rating') or {}).get('value'), (int, float)):
+        out['valoracion'] = resenas['rating']['value']
+    if isinstance((resenas.get('count') or {}).get('value'), int):
+        out['opiniones'] = resenas['count']['value']
+    oferta = (p.get('marketplaceOfferSummary') or {})
+    precio = ((oferta.get('newOfferSummary') or oferta.get('anyOfferSummary') or {}).get('minPrice') or {})
+    if isinstance(precio.get('amount'), (int, float)) and precio.get('currencyCode') == 'EUR':
+        out['precio'] = round(precio['amount'] * 100)
+    insignias = ((p.get('bestSellers') or {}).get('badges') or [])
+    for b in insignias:
+        if b.get('type') == 'TOP_SELLER' and isinstance(b.get('rank'), int):
+            ver = b.get('viewOnAmazon') or {}
+            nodo = re.search(r'/(\d{6,})(?:/|$)', ver.get('url') or '')
+            out['mas_vendido'] = {'puesto': b['rank'], 'categoria': unescape(_texto(ver.get('data')) or ''),
+                                  **({'nodo': nodo.group(1)} if nodo else {})}
+            break
+    formatos = {}
+    for item in ((p.get('mediaMatrix') or {}).get('items') or []):
+        simbolo = (item.get('binding') or {}).get('symbol')
+        otro = re.search(r'/products/([A-Z0-9]{10})$', item.get('product') or '')
+        if simbolo and otro:
+            formatos.setdefault(simbolo, otro.group(1))
+    if formatos:
+        out['formatos'] = formatos
+    imagenes = ((p.get('productImages') or {}).get('images') or [])
+    if imagenes and ((imagenes[0].get('hiRes') or {}).get('url') or '').startswith('https://'):
+        out['portada'] = imagenes[0]['hiRes']['url']
+    return out
+
+
+def extraer(html):
+    """Lo que la página de autor trae en su HTML. {'captcha': True} si Amazon pide captcha; {} si no es página de autor."""
+    if CAPTCHA.search(html or ''):
+        return {'captcha': True}
+    out = {}
+    for bio in _bloques(html, '"biography":'):
+        if isinstance(bio, list) and any(isinstance(x, str) and x.strip() for x in bio):
+            out['biografia'] = '\n\n'.join(unescape(x).strip() for x in bio if isinstance(x, str) and x.strip())
+            break
+    if (m := OG_IMAGE.search(html)) and 'amzn-author-media' in m.group(1):
+        out['foto'] = m.group(1)
+    for nombre in _bloques(html, '"authorName":'):
+        if isinstance(nombre, str) and nombre.strip():
+            out['nombre'] = unescape(nombre.strip())
+            break
+    mejor = []
+    for productos in _bloques(html, '"products":'):
+        if isinstance(productos, list) and len(productos) > len(mejor) and all(isinstance(p, dict) and p.get('asin') for p in productos):
+            mejor = productos
+    libros = {}
+    for p in mejor:
+        fila = libro(p)
+        libros.setdefault(fila['asin'], fila)
+    if libros:
+        out['libros'] = list(libros.values())
+    for total in _bloques(html, '"totalResultCount":'):
+        if isinstance(total, int):
+            out['total_libros'] = total
+            break
+    return out
+
+
+def pendientes(ids, almacen, hoy, revisar_dias=REVISAR_DIAS):
+    """IDs por leer hoy: primero los nunca leídos (en el orden dado), luego los más antiguos ya vencidos."""
+    corte = (date.fromisoformat(hoy) - timedelta(days=revisar_dias)).isoformat()
+    nuevos = [i for i in ids if i not in almacen]
+    vencidos = sorted((i for i in ids if i in almacen and (almacen[i].get('leido') or '') <= corte),
+                      key=lambda i: almacen[i].get('leido') or '')
+    return nuevos + vencidos
+
+
+def ids_de_autores(texto):
+    """IDs de Amazon de data/reading-authors.json (texto JSON), sin repetir y en el orden del fichero."""
+    try:
+        autores = (json.loads(texto) or {}).get('autores') or []
+    except ValueError:
+        return []
+    vistos = []
+    for a in autores:
+        i = str(a.get('amazon_autor_id') or '')
+        if re.fullmatch(r'[A-Z0-9]{10}', i) and i not in vistos:
+            vistos.append(i)
+    return vistos
+
+
+def fusionar(viejo, nuevo):
+    """Une dos almacenes {ID: registro}: de cada autor gana la lectura más reciente."""
+    out = dict(viejo or {})
+    for i, reg in (nuevo or {}).items():
+        if (reg.get('leido') or '') >= ((out.get(i) or {}).get('leido') or ''):
+            out[i] = reg
+    return out
+
+
+class Lector:
+    """Lee una página de autor por turno; el bucle de la auditoría la intercala con fichas y listados."""
+
+    def __init__(self, lector, pausa=(1.5, 4.0)):
+        self.lector = lector  # amazon_edge.Lector (o un doble en los tests): cargar(url), mirar() y evaluar(js)
+        self.pausa = pausa
+        self.ids = []  # los pone el bucle desde data/reading-authors.json de origin/main
+        self.almacen = _leer(SALIDA, {})
+        self.publicado = time.time()
+        self.cambios = 0
+
+    def pendiente(self, hoy):
+        return bool(pendientes(self.ids, self.almacen, hoy))
+
+    def leer(self, url):
+        if getattr(self.lector, 'ws', True) is None:
+            self.lector.abrir()
+        try:
+            self.lector.cargar(url)
+            if hasattr(self.lector, 'mirar'):
+                self.lector.mirar()
+            else:
+                time.sleep(random.uniform(*self.pausa))
+            return self.lector.evaluar('document.documentElement.outerHTML') or ''
+        except (OSError, ValueError):
+            self.lector.cerrar()
+            raise
+        except Exception as exc:  # websocket cerrado a mitad: fallo de red de este turno
+            self.lector.cerrar()
+            raise OSError(f'Edge lector: {exc!r}') from exc
+
+    def turno(self, hoy):
+        """Lee el autor que toca: 'captcha', 'vacia' (no es página de autor), 'leido' o None si no quedaba nadie."""
+        cola = pendientes(self.ids, self.almacen, hoy)
+        if not cola:
+            return None
+        autor_id = cola[0]
+        datos = extraer(self.leer(url_autor(autor_id)))
+        if datos.get('captcha'):
+            print(f'Autor {autor_id}: captcha', flush=True)
+            return 'captcha'
+        resultado = 'leido' if datos else 'vacia'
+        self.almacen[autor_id] = {'leido': hoy, **datos}  # vacía también se apunta: no se relee hasta el mes
+        self.cambios += 1
+        _escribir(SALIDA, self.almacen)
+        print(f"Autor {autor_id}: {resultado}, {len(datos.get('libros') or [])} libros, "
+              f"bio={'sí' if datos.get('biografia') else 'no'}, foto={'sí' if datos.get('foto') else 'no'}", flush=True)
+        return resultado
+
+    def publicar(self, forzar=False):
+        """Sube el almacén a la rama catalogo-estado si hay cambios y toca (cada hora)."""
+        if not self.cambios or (not forzar and time.time() - self.publicado < PUBLICAR_CADA):
+            return False
+        import catalogo_estado
+        hoy = datetime.now(MADRID).date().isoformat()
+        propio = self.almacen
+
+        def rehacer(remoto):
+            try:
+                viejo = json.loads(remoto.decode('utf-8')) if remoto else {}
+            except ValueError:
+                viejo = {}
+            return (json.dumps(fusionar(viejo, propio), ensure_ascii=False, indent=1, sort_keys=True) + '\n').encode('utf-8')
+
+        catalogo_estado.escribir(NOMBRE, rehacer(None), f'Autores de Amazon {hoy}: {len(propio)} autores', rehacer=rehacer)
+        self.publicado, self.cambios = time.time(), 0
+        return True
+
+
+def biografias(texto):
+    """{ID: biografía} del `amazon-autores.json` publicado (texto JSON o bytes); vacío si no se puede leer."""
+    try:
+        almacen = json.loads(texto) if texto else {}
+    except ValueError:
+        return {}
+    return {i: r['biografia'] for i, r in (almacen or {}).items()
+            if isinstance(r, dict) and isinstance(r.get('biografia'), str) and r['biografia'].strip()}
+
+
+if __name__ == '__main__':
+    sys.stdout.reconfigure(encoding='utf-8')
+    import amazon_edge
+    try:
+        for autor in sys.argv[1:]:
+            print(json.dumps(extraer(Lector(amazon_edge.lector()).leer(url_autor(autor))), ensure_ascii=False, indent=1))
+    finally:
+        amazon_edge.cerrar()
