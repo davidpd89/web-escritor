@@ -2250,17 +2250,15 @@ def in_default_view(b, anchor, group):
     """¿Sale el libro en la vista por defecto del catálogo? Mismo criterio que el JS al hidratar: el recuento y las
     casillas del HTML estático deben coincidir con los de la vista cargada (salía 27.758 al entrar y 25.863 tras
     marcar y desmarcar una casilla, David 20/12). Fuera quedan los próximos, los libros sin portada real (siguen con
-    su ficha y vuelven solos cuando llega la portada) y los grupos aparte (APART_GROUPS), que se suman a mano."""
-    return out_by_anchor(b, anchor) and not portada_provisional.es_provisional(b) and group not in APART_GROUPS
+    su ficha y vuelven solos cuando llega la portada). Todos los tipos de libro salen mezclados (David, 21/12): las
+    casillas «Solo mostrar» (SHOW_ONLY_GROUPS) acotan, no ocultan nada por defecto."""
+    return out_by_anchor(b, anchor) and not portada_provisional.es_provisional(b)
 
 
 def facet_counts(data, books, anchor):
     """Recuentos de la vista por defecto (sin filtros) para cada casilla, con la misma lógica que las fichas (grupo,
     categorías públicas y formatos). El catálogo completo solo se descarga al primer toque (rendimiento), y hasta
-    entonces las casillas salían sin número: «Novela» sin «(411)» (David, 13/11). El JS los recalcula después.
-
-    «Tipo de libro» cuenta también los grupos aparte: es lo que da marcarlos (como renderFacets en el JS, que cuenta
-    para una faceta las tarjetas que solo fallan esa faceta)."""
+    entonces las casillas salían sin número: «Novela» sin «(411)» (David, 13/11). El JS los recalcula después."""
     counts = {}
     index = category_index(data)
     for b in books:
@@ -2269,8 +2267,6 @@ def facet_counts(data, books, anchor):
         cats = categories(data, b, index)
         group = book_group(cats, b)
         counts[('grupo', group)] = counts.get(('grupo', group), 0) + 1
-        if group in APART_GROUPS:
-            continue
         keys = [(c['tipo'], c['id']) for c in facet_categories(cats)]
         keys += [('formato', f) for f in {o['formato'] for o in purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set())]
         for key in keys:
@@ -2281,7 +2277,7 @@ def facet_counts(data, books, anchor):
 FIXED_FACET_ORDER = ('grupo', 'edad', 'formato')  # = FIXED_ORDER de assets/reading-catalogue.js
 
 
-def facet_group(key, label, options, opened=False, counts=None, apart=()):
+def facet_group(key, label, options, opened=False, counts=None):
     def badge(v):
         # mismo separador de miles que la web al filtrar (assets/reading-catalogue.js: fmt): «(19.980)», no «(19980)»
         return f'({counts.get((key, v), 0):,})'.replace(',', '.') if counts is not None else ''
@@ -2295,13 +2291,21 @@ def facet_group(key, label, options, opened=False, counts=None, apart=()):
         options.sort(key=lambda o: -counts.get((key, o[0]), 0))
     def box(v, t):
         return f'<label class="catalogue-check"><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}"><span>{esc(t)}</span><small data-facet-count>{badge(v)}</small></label>'
-    boxes = ''.join(box(v, t) for v, t in options if v not in apart)
-    # Grupos aparte (20/12): no salen por defecto; su casilla los muestra (solo ellos, como cualquier tipo) y el
-    # navegador recuerda la elección.
-    extra = ''.join(box(v, t) for v, t in options if v in apart)
-    if extra:
-        extra = f'<div class="catalogue-facet__options catalogue-facet__apart" data-catalogue-apart-options><p class="catalogue-facet__note">Secciones aparte</p>{extra}</div>'
-    return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div>{extra}</details>'
+    boxes = ''.join(box(v, t) for v, t in options)
+    return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
+
+
+def show_only_bar(type_options, show_only):
+    """Casillas «Solo mostrar» arriba, junto a «Filtrar por género» (David, 21/12): espejo de las de «Tipo de libro»
+    para los tipos que no son novela de librería. Se suman (Infantil + Cómic enseña los dos) y filtran en la misma
+    página; sin ninguna marcada sale todo mezclado. No llevan name: el estado vive en las casillas del panel, que
+    reading-catalogue.js marca al tocar estas (data-show-only = valor del grupo)."""
+    present = dict(type_options)
+    items = ''.join(f'<label class="catalogue-show-only__item"><input type="checkbox" value="{esc(g)}" data-show-only disabled><span>{esc(SHOW_ONLY_NAMES.get(g, present[g]))}</span></label>'
+                    for g in show_only if g in present)
+    if not items:
+        return ''
+    return f'<fieldset class="catalogue-show-only" data-catalogue-show-only><legend>Solo mostrar:</legend>{items}</fieldset>'
 
 
 def genre_sort_key(name):
@@ -2354,12 +2358,12 @@ def filter_section(key, label, content, opened=False):
     return f'<details class="catalogue-facet" data-panel-section="{key}"' + (' open' if opened else '') + f'><summary>{label}</summary><div class="catalogue-panel-fields">{content}</div></details>'
 
 
-def render_filters(data, type_options, counts=None, quick=(), apart=()):
+def render_filters(data, type_options, counts=None, quick=(), show_only=()):
     def select(key, label, options, extra=''):
         return f'<label><span class="sr-only">{label}</span><select name="{key}" data-filter="{key}" {extra}>' + ''.join(f'<option value="{esc(v)}">{esc(t)}</option>' for v, t in options) + '</select></label>'
     search = '<label class="catalogue-search"><span class="sr-only">Buscar por título, autor o ISBN</span><input type="search" name="q" data-filter="q" maxlength="200" autocomplete="off" placeholder="Buscar por título, autor o ISBN"></label>'
     used = {r['categoria_id'] for r in data['libro_categorias']}
-    facets = facet_group('grupo', 'Tipo de libro', type_options, True, counts, apart)
+    facets = facet_group('grupo', 'Tipo de libro', type_options, True, counts)
     for kind, label in TYPES.items():
         if kind not in PUBLIC_TYPES or kind == 'edad':
             continue
@@ -2387,7 +2391,7 @@ def render_filters(data, type_options, counts=None, quick=(), apart=()):
     controls += filter_section('fechas', 'Fecha de publicación', dates)
     # Desplegable de géneros: enlaces HTML a las páginas de género; funcionan aunque el buscador aún no haya
     # arrancado y no crean URLs combinatorias nuevas.
-    quick_links = genre_menu(quick)
+    quick_links = genre_menu(quick) + show_only_bar(type_options, show_only)
     return filter_panel(search, facets, controls, quick_links)
 
 
@@ -2401,7 +2405,7 @@ BOOK_GROUPS = (
     ('crecimiento', 'Crecimiento personal', {'desarrollo-personal', 'familia-y-crianza', 'tema-ocio-y-tiempo-libre', 'psicologia', 'mindfulness', 'motivacion'}),
     # Teatro (09/12): sin grupo caía en «Ensayo» por omisión (151 obras, de Molière a Valle-Inclán).
     ('poesia', 'Poesía y teatro', {'poesia', 'teatro'}),
-    # Infantil y juvenil separados (20/12): son públicos distintos y los dos van aparte (APART_GROUPS).
+    # Infantil y juvenil separados (20/12): son públicos distintos y los dos tienen casilla «Solo mostrar».
     ('infantil', 'Infantil', {'infantil'}),
     ('juvenil', 'Juvenil', {'narrativa-juvenil', 'juvenil', 'fantasia-juvenil'}),
     ('viajes', 'Viajes', {'tema-viajes'}),
@@ -2428,10 +2432,11 @@ WEAK_COOKING = 'nutricion-y-bienestar'
 OVER_WEAK_COOKING = ('novela', 'infantil', 'juvenil', 'poesia')
 # Grupos de no ficción a los que la ficción gana (ver FICTION_GENRES): antes solo «ensayo», que los englobaba a todos.
 NONFICTION_GROUPS = ('religion', 'manuales', 'historia', 'ensayo')
-# Grupos que no salen en la vista por defecto del catálogo (David, 20/12): quien entra busca novela y géneros de
-# librería; estos se ven marcando su casilla en «Secciones aparte» (assets/reading-catalogue.js las lee del HTML: fuente
-# única) o eligiéndolos en «Tipo de libro». Sus fichas y páginas siguen enlazadas e indexables.
-APART_GROUPS = ('manuales', 'religion', 'infantil', 'juvenil', 'comic')
+# Casillas «Solo mostrar» de arriba (David, 21/12), en este orden. Antes (20/12) estos grupos se ocultaban por
+# defecto («Secciones aparte»); ahora todo sale mezclado y las casillas solo acotan.
+SHOW_ONLY_GROUPS = ('comic', 'infantil', 'juvenil', 'religion', 'manuales')
+# Nombres cortos para la fila de arriba (en móvil, «Manuales, economía y derecho» ocupaba una línea entera).
+SHOW_ONLY_NAMES = {'comic': 'Cómic', 'infantil': 'Infantil', 'juvenil': 'Juvenil', 'religion': 'Religión', 'manuales': 'Manuales'}
 
 
 # Mangas y cómics a los que la fuente no dio la categoría (p. ej. «Star Wars Thrawn 01 (manga)» solo trae
@@ -2722,7 +2727,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None, genre=N
         if subset:
             own = 'formato' if fmt else 'genero'
             counts = {k: n for k, n in counts.items() if k[0] == own} | {k: n for k, n in facet_counts(data, pool, anchor).items() if k[0] != own}
-    filters = render_filters(data, group_options(groups), counts, [(c, len(bs)) for c, bs in genre_hubs(data, books)], APART_GROUPS).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
+    filters = render_filters(data, group_options(groups), counts, [(c, len(bs)) for c, bs in genre_hubs(data, books)], SHOW_ONLY_GROUPS).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
     if fmt:
         checkbox = f'id="formato={fmt}" name="formato" value="{fmt}" data-facet="formato">'
         require(filters.count(checkbox) == 1, 'Falta la casilla del formato de la vista')
@@ -2751,7 +2756,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None, genre=N
     mode = (f' data-format-mode="{fmt}" data-catalogue-format-page="{fmt}" data-catalogue-page-count="{page_count}"' if fmt
             else f' data-catalogue-format-page="genero" data-catalogue-page-count="{page_count}"' if genre else '')
     routes_attr = esc(format_routes(ctx.get('genre_routes')))
-    page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-apart="{" ".join(APART_GROUPS)}" data-catalogue-total="{len(books)}" data-catalogue-page-size="{CATALOGUE_PAGE_SIZE}" data-catalogue-version="{version}" data-catalogue-index="/{CATALOGUE_INDEX_PATH}?v={version}" data-catalogue-format-routes="{routes_attr}"{mode} data-family=')
+    page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-page-size="{CATALOGUE_PAGE_SIZE}" data-catalogue-version="{version}" data-catalogue-index="/{CATALOGUE_INDEX_PATH}?v={version}" data-catalogue-format-routes="{routes_attr}"{mode} data-family=')
     modified = ctx['modified']
     page=re.sub(r'("dateModified":\s*")[^"]*',lambda match:match[1]+modified,page,count=1)
     if books and not genre:

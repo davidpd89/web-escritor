@@ -583,11 +583,10 @@ const readingOffers = (() => {
   const memoFor = card => { let m = memo.get(card); if (!m) memo.set(card, m = {}); return m; };
   const cardCategories = card => { const m = memoFor(card); return m.cats || (m.cats = (card.dataset.categories || '').split(' ')); };
   const cardGroups = card => { const m = memoFor(card); return m.groups || (m.groups = (card.dataset.group || '').split(' ')); };
-  // Grupos aparte (20/12, David): manuales, religión, infantil, juvenil y cómic no salen por defecto; se ven
-  // marcando su casilla y la elección se recuerda en este navegador. Solo el catálogo general los declara.
-  const APART = new Set((root.dataset.catalogueApart || '').split(' ').filter(Boolean));
-  let apartReady = false;
-  const apartStored = () => { try { return (localStorage.getItem('catalogue-aparte') || '').split(' ').filter(x => APART.has(x)); } catch { return []; } };
+  // «Solo mostrar» (David, 21/12): casillas arriba que reflejan las de «Tipo de libro»; se suman y sin ninguna sale todo.
+  const showOnly = [...root.querySelectorAll('input[data-show-only]')];
+  const groupBox = value => [...boxes].find(b => b.dataset.facet === 'grupo' && b.value === value);
+  const syncShowOnly = () => { for (const s of showOnly) { const b = groupBox(s.value); s.checked = Boolean(b?.checked); } };
 
   const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = (card.dataset.dates || '').split(/\s+/).filter(d => Number.isFinite(exactDay(d))).sort()); };
   const releasedBy = (card, day) => card.dataset.dates === undefined ? released(lowerOf(card)) : !cardDates(card).length || cardDates(card).some(d => d <= day);
@@ -695,9 +694,6 @@ const readingOffers = (() => {
   const baseMatch = (card, v) => (card.dataset.noCover === undefined || Boolean(v.q)) && textMatch(card, v) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
   const facetMatch = (card, v, k) => {
     const chosen = pick(v[k]);
-    // Sin tipo elegido no salen los grupos aparte (salvo al buscar por texto: quien busca un título lo quiere ver).
-    // Marcar uno muestra solo ese, como cualquier tipo: quien busca manuales ve manuales (David, 20/12).
-    if (k === 'grupo' && !chosen.length && APART.size) return Boolean(v.q) || !cardGroups(card).some(g => APART.has(g));
     if (!chosen.length) return true;
     if (k === 'grupo') return chosen.some(x => cardGroups(card).includes(x));
     if (k === 'formato') { const formats = cardFormats(card); return chosen.some(x => formats.has(x)); }
@@ -777,7 +773,6 @@ const readingOffers = (() => {
       }
       const chosen = own.filter(b => b.checked).length;
 
-      // Las casillas de «Secciones aparte» (grupos aparte) van en su propio bloque: no se reordenan ni se pliegan con las demás.
       const list = group.querySelector('.catalogue-facet__options'), labels = own.map(b => b.closest('label')).filter(label => label.parentElement === list);
       // Orden estable: el de la primera pintura. Reordenar por el recuento vivo o subir la marcada hacía saltar las casillas bajo el cursor.
       labels.forEach((label, i) => { if (label.dataset.order == null) label.dataset.order = i; if (label.dataset.base == null) label.dataset.base = label.dataset.count || 0; });
@@ -814,8 +809,7 @@ const readingOffers = (() => {
   let facetJob = 0, restoredHash = null, lastPath = location.pathname;
   function apply(save = true) {
     const v = values();
-    // Lo marcado en «Secciones aparte» se recuerda (también al quitarlo con su etiqueta de filtro activo).
-    if (APART.size && apartReady) try { localStorage.setItem('catalogue-aparte', pick(v.grupo).filter(x => APART.has(x)).join(' ')); } catch {   }
+    syncShowOnly();
     const nullable = (x, y, desc = false) => x == null ? (y == null ? 0 : 1) : y == null ? -1 : desc ? y - x : x - y;
     const authorDate = card => { const m = memoFor(card), now = today(), key = (v.estado === 'proximos' ? 'p' : 'r') + now; if (m.adKey !== key) { const d = cardDates(card), pick = v.estado === 'proximos' ? d.find(x => x > now) : d.filter(x => x <= now).pop(); m.adKey = key; m.ad = pick ? Date.parse(pick) : null; } return m.ad; };
     const dateOf = card => { if (card.dataset.dates !== undefined) return authorDate(card); const m = memoFor(card); if (m.date === undefined) m.date = card.dataset.published || card.dataset.publishedMonth || card.dataset.year ? Date.parse(card.dataset.published || (card.dataset.publishedMonth ? card.dataset.publishedMonth + '-01' : card.dataset.year + '-01-01')) : null; return m.date; };
@@ -1020,7 +1014,6 @@ const readingOffers = (() => {
   // Eliminar todos quita también el formato: desde Kindle o Audiolibros se vuelve al catálogo entero (casilla = botón).
   function clearAll() {
     for (const f of fields) setField(f, f.dataset.filter === 'orden' ? f.value : '');
-    // También olvida las secciones aparte: marcar una enseña solo esa, y «Eliminar todos» vuelve al catálogo entero.
     for (const box of boxes) box.checked = false;
     currentPage = 1; pushNext = Boolean(formatRoutes['']) && location.pathname !== routeFor(''); apply(); pushNext = false;
     const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
@@ -1033,9 +1026,6 @@ const readingOffers = (() => {
     currentPage = pageFromHash(params.get('pagina'));
     for (const f of fields) { if (f.type === 'date' && f === document.activeElement) continue; const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); setField(f, f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v); }
     for (const box of boxes) box.checked = params.getAll(box.dataset.facet).includes(box.value);
-    // Sin tipo en la URL se aplican los grupos aparte que este navegador tiene activados.
-    apartReady = true;
-    if (!params.has('grupo')) { const keep = apartStored(); for (const box of boxes) if (box.dataset.facet === 'grupo' && keep.includes(box.value)) box.checked = true; }
     // La ruta de la vista (/recomendaciones/kindle/) es su formato: la URL no lo repite en el hash.
     const pathKey = formatRoutes[''] ? modeOfPath(location.pathname) : '', [pathFacet, pathValue] = pathKey.includes(':') ? pathKey.split(':') : ['formato', pathKey];
     if (pathKey && !params.getAll(pathFacet).length) for (const box of boxes) if (box.dataset.facet === pathFacet && box.value === pathValue) box.checked = true;
@@ -1179,6 +1169,7 @@ const readingOffers = (() => {
     for (const select of root.querySelectorAll('[data-filter="orden"], [data-filter="estado"]')) select.disabled = !on;
     // El buscador está fuera del fieldset (form="…"): se habilita y deshabilita aparte.
     for (const search of fields) if (search.dataset.filter === 'q') search.disabled = !on;
+    for (const s of showOnly) s.disabled = !on;
     const viewsNav = root.querySelector('[data-catalogue-views]'); if (viewsNav) viewsNav.toggleAttribute('data-ready', on);
   };
   let hydrated = !continuation.length, ready = false, payload = null, touched = false;
@@ -1222,8 +1213,7 @@ const readingOffers = (() => {
     root.addEventListener('change', () => { touched = true; }, true);
     let resume = false;
     try { resume = sessionStorage.getItem('catalogue-hydrate') === '1'; sessionStorage.removeItem('catalogue-hydrate'); } catch {   }
-    // Con grupos aparte activados la vista estática no es la del usuario: se hidrata ya.
-    if (!location.hash.slice(1) && !resume && !apartStored().length) await new Promise(resolve => {
+    if (!location.hash.slice(1) && !resume) await new Promise(resolve => {
       const events = ['pointerdown', 'focusin', 'keydown'], controls = 'input, select, textarea, button, summary, label, [data-catalogue-view]';
       const go = event => {
         if (event.type !== 'hashchange' && !event.target.closest?.(controls)) return;
@@ -1286,6 +1276,8 @@ const readingOffers = (() => {
       run();
     }));
     [from, to].forEach(f => f?.addEventListener('blur', () => { if (partialDate(f)) return; const before = to?.value; linkDates(); if (to && to.value !== before) { currentPage = 1; apply(); } }));
+    // Tocar «Solo mostrar» marca su casilla de «Tipo de libro» y sigue el mismo camino (URL, recuento, etiquetas).
+    showOnly.forEach(s => s.addEventListener('change', () => { const b = groupBox(s.value); if (!b) return; b.checked = s.checked; b.dispatchEvent(new Event('change', {bubbles: true})); }));
     boxes.forEach(b => b.addEventListener('change', () => {
       if (b.dataset.facet === 'formato') { const legacy = fields.find(f=>f.dataset.filter === 'precio_formato'); if (legacy) legacy.value = ''; fitMode(); }
       // Marcar solo Kindle en el panel es lo mismo que pulsar «Kindle» arriba: entra en la vista (con su URL y su historial).
