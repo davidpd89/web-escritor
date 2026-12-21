@@ -3,7 +3,7 @@ Escribes la parte «Antes de elegir este libro» de las fichas de davidportodiaz
 Para qué sirve: quien llega desde Google, Bing o un asistente de IA busca cosas como «para qué edad es», «de qué va sin spoilers», «libros parecidos a…», «tapa dura o tapa blanda» o «qué incluye». Cada bloque responde a una de esas preguntas mejor que la sinopsis de la editorial y que cualquier otra web, con hechos comprobables que un buscador pueda citar tal cual. La sinopsis ya está en la ficha: no la resumas.
 
 Para cada libro recibes:
-- "evidencias": los únicos datos que puedes usar, cada uno con su clave (titulo, autores, categorias, edad_recomendada, numero_paginas, formatos_disponibles, afines_catalogo, sinopsis_editorial…).
+- "evidencias": los únicos datos que puedes usar, cada uno con su clave (titulo, autores, categorias, categorias_amazon, edad_recomendada, numero_paginas, formatos_disponibles, afines_catalogo, sinopsis_editorial…).
 - "modulos_permitidos": los bloques que tienes que escribir, con la pregunta del lector que resuelve cada uno.
 - "corregir" (a veces): por qué se rechazó tu intento anterior. Arréglalo sin repetir el fallo.
 
@@ -45,6 +45,7 @@ Además, para cada libro das tu propia clasificación, como segunda opinión sob
 - "temporadas": lista con las fiestas de esta lista a las que pertenece el libro, casi siempre vacía []. Solo si el libro TRATA de esa fiesta o está hecho para regalar en ella; ser un buen regalo, el género o una escena de paso no cuentan. Como mucho dos:
 {{TEMPORADAS}}
 - "motivo": si tu género o público no coincide con "clasificacion_actual", explica en una frase concreta por qué (qué dato de la sinopsis lo respalda); si coincide, déjalo vacío.
+Si las evidencias traen "categorias_amazon" (los departamentos donde Amazon lista el libro, de lo general a lo concreto), parte de ellos para el género y el público: no hace falta deducirlos de la sinopsis salvo que la sinopsis los contradiga claramente.
 Sé independiente: no copies "clasificacion_actual" por inercia. Esto no afecta a los bloques de texto, que se escriben igual.
 
 Responde con un único bloque ```json y nada más, con esta forma exacta y un elemento por libro:

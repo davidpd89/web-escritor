@@ -31,6 +31,15 @@ Decisión de arquitectura: [ADR 0011](decisiones/0011-amazon-fuentes-edge.md).
    vez al día, comprimido, a la release `amazon-fondo`. Las filas de libros del catálogo y las novedades van además
    a `amazon-listados.json` (rama `catalogo-estado`), y el árbol de categorías con nombres y padres a
    `amazon-categorias.json`, para cruzarlo con las nuestras. `--sin-fondo` lo apaga.
+6. **Del listado a la web:** cada publicación de la auditoría (`reading-amazon-audit.py publish`) convierte las filas
+   de novedades y fondo de los libros del catálogo en registros como los de la ficha
+   (`scripts/amazon_listados_aplicar.py`) y los aplica por el mismo camino: formatos con su ASIN, precio donde falta,
+   PVP, valoración con su número de opiniones y portada real donde la nuestra es generada. La ficha manda; el
+   listado rellena y renueva la valoración si la vio después. El bolsillo nunca ocupa la tapa blanda.
+   Los departamentos donde se vio cada libro, con el árbol de nombres del barredor, quedan en el libro como
+   `categorias_amazon` («Infantil > Fantasía», solo las rutas más finas). Si dominan las ramas infantiles, el libro
+   recibe `publico_amazon`. Los textos (`reading-texts.py`) los reciben como evidencia para clasificar sin deducir, sin
+   rehacer los textos ya escritos (no entran en la huella).
 
 ## 2. Listado de búsqueda (`/s`, una página = ~16 libros)
 
