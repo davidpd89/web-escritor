@@ -65,8 +65,10 @@ class CatalogueNavigationUX(unittest.TestCase):
     def test_price_sort_and_filter_are_per_format(self):
         sort = re.search(r'<select name="orden".*?</select>', self.hub, re.S).group(0)
         self.assertNotIn('precio_asc', sort)
-        for key, label in builder.FORMATS.items():
-            self.assertIn(f'value="precio_{key}">{label} · del más barato al más caro', sort)
+        # El bolsillo es formato propio en la casilla pero no tiene orden ni filtro de precio aparte (PRICE_FILTER_FORMATS).
+        self.assertLessEqual(set(builder.PRICE_FILTER_FORMATS), set(builder.FORMATS))
+        for key in builder.PRICE_FILTER_FORMATS:
+            self.assertIn(f'value="precio_{key}">{builder.FORMATS[key]} · del más barato al más caro', sort)
         self.assertIn('data-filter="precio_formato"', self.hub)
         # Un solo recorrido del HTML. Buscar cada libro con una regex sobre el hub entero era cuadrático
         # (libros × tamaño del hub) y tardaba 18,5 min en CI el 02/12.
