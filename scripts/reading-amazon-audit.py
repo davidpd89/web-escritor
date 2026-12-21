@@ -9,7 +9,6 @@
 Sin cupo de libros: el ritmo lo marca la pausa entre fichas y, si Amazon pide captcha, una espera creciente.
 """
 import argparse
-import os
 import importlib.util
 import json
 import subprocess
@@ -33,8 +32,7 @@ RECORD = LOCAL / 'audit.json'
 PUBLISHED = 'data/reading-amazon-audit.json'
 AUDIT_AFTER = timedelta(days=7)  # un libro auditado bien se repasa cada semana
 RETRY_AFTER = timedelta(days=1)  # sin ASIN todavía (la API lo busca cada noche), sin ficha o error: al día siguiente
-PERMISO_SCRAPING = 'PERMITIR_SCRAPING_AMAZON_ES'
-PAUSE = 15  # segundos entre fichas, además de los 2 de fetch_amazon_page
+PAUSE = 15  # segundos entre fichas, además de la navegación humana del lector Edge
 MADRID = ZoneInfo('Europe/Madrid')
 # Portadas reales por publicación (~65 kB cada una con su miniatura): unas 50 MB por PR; el resto, en la siguiente.
 COVERS_PER_PUBLISH = 800
@@ -90,7 +88,7 @@ def apply_synopsis(book, record):
     return 1
 
 
-def loop(args):
+def loop(args, fetch=fetch_amazon_page):
     records = read_json(RECORD, {})
     deadline = time.time() + args.hours * 3600
     backoff, publishing, last, data, loaded = 0, None, '', None, 0
@@ -116,7 +114,7 @@ def loop(args):
             time.sleep(600)
             continue
         book = books[0]
-        record = audit_book(book, fetch_amazon_page, now.date().isoformat())
+        record = audit_book(book, fetch, now.date().isoformat())
         if record is None:
             backoff = min(max(backoff * 2, 300), 3600)
             print(f'Amazon pide captcha: espera {backoff // 60} min', flush=True)
@@ -287,12 +285,13 @@ def main(argv=None):
     sub.add_parser('publish')
     args = parser.parse_args(argv)
     if args.cmd == 'run':
-        # `run` lee las fichas HTML de amazon.es desde la IP de casa (UA de navegador, captcha incluido): riesgo de
-        # bloqueo de IP. La Creators API ya da precios y formatos; por eso queda apagado salvo orden expresa.
-        if os.environ.get(PERMISO_SCRAPING) != '1':
-            sys.exit(f'run desactivado: lee fichas de amazon.es desde esta IP (riesgo de bloqueo). '
-                     f'Solo con {PERMISO_SCRAPING}=1 y orden expresa de David.')
-        loop(args)
+        # Las fichas se leen con un Edge de verdad (scripts/amazon_edge.py): el selector de formatos, Audible y
+        # los detalles ya no llegan en el HTML que devuelve urllib.
+        import amazon_edge
+        try:
+            loop(args, amazon_edge.fetch)
+        finally:
+            amazon_edge.cerrar()
     else:
         # La autorreparación vigila esta publicación como un workflow más (scripts/estado_local.py).
         import estado_local
