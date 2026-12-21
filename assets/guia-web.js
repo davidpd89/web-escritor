@@ -379,9 +379,24 @@
       disableActiveInteraction: true,
       // Solo cuenta como vista si se llegó al último paso; cerrarla antes (Escape, ×) solo la aplaza en la sesión.
       onHighlighted: (_el, _paso, { driver: d }) => { completa = completa || d.isLastStep(); },
+      // «No volver a mostrar» dentro de la propia guía (David, 21/12): cuando se abre sola en la primera visita no
+      // había aviso con «No volver a ofrecer», y la única salida era pasarla o cerrarla. Apaga la guía en toda la web.
+      onPopoverRender: (popover, { driver: d }) => {
+        const nunca = document.createElement('button');
+        nunca.type = 'button';
+        nunca.className = 'dp-guia-nunca';
+        nunca.textContent = 'No volver a mostrar';
+        nunca.addEventListener('click', () => {
+          guardar({ todo: 'no' });
+          if (boton) boton.hidden = true;
+          d.destroy();
+        });
+        popover.wrapper.append(nunca);
+      },
       onDestroyed: () => {
         activa = null;
-        if (completa && !cierrePorCorte) guardar({ [zona.id]: 'visto' });
+        if (leer().todo === 'no') boton?.remove();
+        else if (completa && !cierrePorCorte) guardar({ [zona.id]: 'visto' });
         else aplazarEnSesion();
         // main no siempre es enfocable: si el foco anterior ya no está, vuelve al botón de la guía.
         const destino = previo && previo.isConnected && visible(previo) ? previo : boton;

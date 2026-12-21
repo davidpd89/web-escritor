@@ -367,6 +367,17 @@ async function probarPrimeraVisita() {
     await page.evaluate(() => document.querySelectorAll('[data-analytics-consent-banner]').forEach(e => e.remove()));
     await page.waitForTimeout(6500);
     assert.equal(await page.locator('.driver-popover').count(), 0, `${etiqueta}: se vuelve a abrir sola al recargar`);
+    // «No volver a mostrar» dentro de la guía: la cierra, la apaga en toda la web y quita el botón «?».
+    await page.evaluate(() => { localStorage.clear(); sessionStorage.clear(); });
+    await page.reload({waitUntil: 'domcontentloaded'});
+    await page.evaluate(() => document.querySelectorAll('[data-analytics-consent-banner]').forEach(e => e.remove()));
+    await page.locator('.driver-popover .dp-guia-nunca').click({timeout: 25000});
+    await page.locator('.driver-popover').waitFor({state: 'detached', timeout: 5000});
+    assert.equal(await estadoZona(page, 'todo'), 'no', `${etiqueta}: «No volver a mostrar» no apaga la guía`);
+    assert.equal(await page.locator('.dp-guia-boton:visible').count(), 0, `${etiqueta}: sigue el botón «?» tras «No volver a mostrar»`);
+    await page.reload({waitUntil: 'domcontentloaded'});
+    await page.waitForTimeout(6500);
+    assert.equal(await page.locator('.driver-popover, .dp-guia-aviso').count(), 0, `${etiqueta}: vuelve tras «No volver a mostrar»`);
     assert.deepEqual(errores, [], `${etiqueta}: errores de página`);
     console.log(`ok ${etiqueta}`);
   } catch (e) {
