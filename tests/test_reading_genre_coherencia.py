@@ -83,12 +83,12 @@ class GenreCoherenceTest(unittest.TestCase):
         self.skipTest('ningún género con libros solo de mes/año futuro en los datos')
 
     def test_catalogue_genres_are_the_catalogue_with_the_genre_checked(self):
-        """GENRE_CATALOGUE (A+, 20/12): la página del género es el catálogo con ese género marcado y su URL; el JS
+        """Todos los géneros (A+, 20-21/12): la página del género es el catálogo con ese género marcado y su URL; el JS
         conoce la ruta para que marcar solo ese género en /recomendaciones/ lleve a ella."""
         ctx = builder.hub_context(self.data, self.books)
         seen = 0
         for c, selected in self.hubs:
-            if c['id'] not in builder.GENRE_CATALOGUE or c['tipo'] != 'genero':
+            if not builder.is_catalogue_genre(c):
                 continue
             seen += 1
             html = builder.render_genre(c, selected, self.data, self.books, self.template, self.hubs, (), ctx)

@@ -30,7 +30,7 @@ OPCIONALES = {
     ('ficha', '#related-books'): 'solo los libros con parecidos',
     ('ficha', '.catalogue-buy-link'): 'solo los libros con enlace de compra',
     ('genero', 'section[aria-labelledby="genre-upcoming"]'): 'solo los géneros con lanzamientos próximos',
-    ('genero', 'section[aria-labelledby="genre-recent"]'): 'solo los géneros con novedades',
+    ('genero', 'section[aria-labelledby="genre-start"]'): 'solo los géneros con selección para empezar',
     ('genero', 'section[aria-labelledby="genre-faq"]'): 'solo los géneros con preguntas',
     ('convocatorias', 'section[data-radar-section="expired"]'): 'solo si hay convocatorias cerradas',
     ('novedades-semana', 'section[aria-labelledby^="week-20"]'): 'un día por cada salida de la semana',
