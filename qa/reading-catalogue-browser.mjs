@@ -137,10 +137,8 @@ try {
     // Discount filter over the whole catalogue: 5/10/25/50 % must match the red badges Amazon confirmed (static data only).
     const madrid = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid' }).format(marketClock);
     // Las fichas hidratadas se rellenan al mostrarse: el descuento confirmado se lee de data-format-discounts («formato:%:fecha»).
-    // Sin tipo elegido la vista por defecto no muestra los grupos aparte (manuales, infantil...)
-    // ni los libros sin portada: se esperan solo los demás.
-    const apart = new Set(((await page.locator('[data-reading-catalogue]').getAttribute('data-catalogue-apart')) || '').split(' ').filter(Boolean));
-    const best = await allBooks(page).then(books => books.filter(b => !b['no-cover'] && !String(b.group || '').split(' ').some(g => apart.has(g)))).then(books => page.evaluate(([books, today, sweep]) => books.map(card => Math.max(0, ...(card['format-discounts'] || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , d]) => (Date.parse(today) - Date.parse(d || sweep)) / 864e5 <= 3).map(([, pct]) => Number(pct)))), [books, madrid, sweep]));
+    // La vista por defecto no muestra los libros sin portada: se esperan solo los demás.
+    const best = await allBooks(page).then(books => books.filter(b => !b['no-cover'])).then(books => page.evaluate(([books, today, sweep]) => books.map(card => Math.max(0, ...(card['format-discounts'] || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , d]) => (Date.parse(today) - Date.parse(d || sweep)) / 864e5 <= 3).map(([, pct]) => Number(pct)))), [books, madrid, sweep]));
     // Descuentos vigentes: solo se espera la insignia si alguna ficha tiene uno (> 0). Con el barrido de precios
     // de hace más de 3 días no hay ninguno y entonces no debe verse ninguna (17/12/2026: 30 s de espera en vano).
     const anyCurrent = best.some(pct => pct > 0);

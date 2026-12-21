@@ -149,9 +149,12 @@ with tempfile.TemporaryDirectory() as tmp:
     assert m.book_group([{'id': 'derecho'}]) == 'manuales' and m.book_group([{'id': 'economia-y-empresa'}]) == 'manuales'
     assert m.book_group([{'id': 'religion-y-espiritualidad'}]) == 'religion' and m.book_group([{'id': 'desarrollo-personal'}]) == 'crecimiento'
     assert m.book_group([{'id': 'infantil'}]) == 'infantil' and m.book_group([{'id': 'narrativa-juvenil'}]) == 'juvenil'
-    # Vista por defecto: fuera los grupos aparte, los próximos y los de portada provisional (mismo criterio que el JS).
-    assert set(m.APART_GROUPS) == {'manuales', 'religion', 'infantil', 'juvenil', 'comic'}
-    assert set(m.APART_GROUPS) <= {g for g, _, _ in m.BOOK_GROUPS}
+    # «Solo mostrar» (David, 21/12): casillas arriba en este orden, que se suman; por defecto sale todo mezclado.
+    assert m.SHOW_ONLY_GROUPS == ('comic', 'infantil', 'juvenil', 'religion', 'manuales')
+    assert set(m.SHOW_ONLY_GROUPS) <= {g for g, _, _ in m.BOOK_GROUPS}
+    bar = m.show_only_bar(m.group_options({g for g, _, _ in m.BOOK_GROUPS}), m.SHOW_ONLY_GROUPS)
+    assert bar.count('data-show-only disabled') == 5 and bar.index('value="comic"') < bar.index('value="manuales"') and 'name=' not in bar
+    assert m.show_only_bar([('novela', 'Novela')], m.SHOW_ONLY_GROUPS) == ''
     # Cómic: grupo propio y con prioridad (antes caía en «Ensayo»); también por título si la fuente no lo etiquetó.
     # Ficción con un tema de no ficción es novela; relatos es novela y teatro va con la poesía (09/12).
     assert m.book_group([{'id': 'narrativa'}, {'id': 'tema-poder-y-politica'}]) == 'novela'
@@ -203,8 +206,6 @@ with tempfile.TemporaryDirectory() as tmp:
         old_data = copy.deepcopy(data)
         old_data['libros'].append(second)
         old_data['libro_categorias'].append({'libro_id': 'contrato-dos', 'categoria_id': 'clasicos'})
-        # Juvenil va en sección aparte (fuera de la vista por defecto): el humo necesita los dos libros visibles.
-        old_data['libro_categorias'] = [r for r in old_data['libro_categorias'] if r['categoria_id'] != 'juvenil']
         payload = {'hub': m.render_hub(old_data, [b, second], template), 'book': m.render_book(data, b, template), 'cover': base64.b64encode((root / b['portada_local'].lstrip('/')).read_bytes()).decode()}
         Path(sys.argv[sys.argv.index('--browser-fixture') + 1]).write_text(json.dumps(payload), encoding='utf-8')
     # Comparación de afines (own_block_html): un título que es subcadena de otro (p. ej. «Japón 2027-2028» dentro
