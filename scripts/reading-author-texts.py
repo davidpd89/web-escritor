@@ -110,7 +110,26 @@ def payload(a, data, books, authors):
             p[k] = a[k]
     if a.get('identificadores', {}).get('wikipedia'):
         p['wikipedia'] = a['identificadores']['wikipedia']
+    known = known_facts(a)
+    if known:
+        p['datos_conocidos'] = known
     return p
+
+
+def known_facts(a):
+    """Lo ya verificado del autor (bio de Wikipedia o editorial, descripción de Wikidata, bio de Amazon): el modelo lo
+    reescribe con texto propio y solo busca lo que falte, en vez de investigar desde cero. No entra en source_hash: una
+    bio nueva no obliga a reescribir una ficha vigente, solo abarata la siguiente."""
+    known = {}
+    if a.get('biografia_breve') and not a.get('biografia_descartada'):
+        known['biografia'] = a['biografia_breve']
+        if a.get('biografia_fuente_url'):
+            known['biografia_fuente'] = a['biografia_fuente_url']
+    if a.get('biografia_amazon'):
+        known['biografia_amazon'] = a['biografia_amazon']
+    if a.get('wikidata_descripcion'):
+        known['descripcion_wikidata'] = a['wikidata_descripcion']
+    return known
 
 
 def source_hash(p):
