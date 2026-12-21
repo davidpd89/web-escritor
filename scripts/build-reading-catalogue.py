@@ -2402,7 +2402,11 @@ BOOK_GROUPS = (
     # «Ensayo» (o en «Novela» si solo tenía el género) y no había forma de filtrarlo.
     ('comic', 'Cómic y novela gráfica', {'comic-y-novela-grafica'}),
     ('cocina', 'Cocina y alimentación', {'cocina', 'nutricion-y-bienestar'}),
-    ('crecimiento', 'Crecimiento personal', {'desarrollo-personal', 'familia-y-crianza', 'tema-ocio-y-tiempo-libre', 'psicologia', 'mindfulness', 'motivacion'}),
+    # Crecimiento personal = autoayuda y crianza (David, 21/12: «está mezclado»). Antes entraban 1.234 libros solo por
+    # «ocio y tiempo libre» (colorear, deporte, ajedrez) y 469 solo por «psicología» (manuales de terapia): van a
+    # «Ocio, deporte y aficiones» y a «Psicología». Un libro de autoayuda con psicología sigue aquí (va antes).
+    ('crecimiento', 'Crecimiento personal', {'desarrollo-personal', 'familia-y-crianza', 'mindfulness', 'motivacion'}),
+    ('psicologia', 'Psicología', {'psicologia'}),
     # Teatro (09/12): sin grupo caía en «Ensayo» por omisión (151 obras, de Molière a Valle-Inclán).
     ('poesia', 'Poesía y teatro', {'poesia', 'teatro'}),
     # Infantil y juvenil separados (20/12): son públicos distintos y los dos tienen casilla «Solo mostrar».
@@ -2411,6 +2415,10 @@ BOOK_GROUPS = (
     ('viajes', 'Viajes', {'tema-viajes'}),
     # «Ensayo, historia y memorias» (9.700 libros) desglosado (David, 20/12): religión y manuales van aparte.
     ('religion', 'Religión y espiritualidad', {'religion-y-espiritualidad', 'tema-religion-y-espiritualidad'}),
+    # Antes que manuales: la editorial añade «economía y empresa» a libros de deporte y aficiones («A pie de pista»).
+    ('ocio', 'Ocio, deporte y aficiones', {'tema-ocio-y-tiempo-libre', 'ocio-y-aficiones'}),
+    # Sin categoría de la fuente: lo asigna es_videojuego() por título o colección.
+    ('videojuegos', 'Videojuegos', set()),
     ('manuales', 'Manuales, economía y derecho', {'manuales-y-formacion', 'guias-y-referencia', 'derecho', 'economia-y-empresa', 'tema-economia-y-empresa'}),
     ('historia', 'Historia y memorias', {'biografias-y-memorias', 'historia', 'tema-cronica', 'tema-memoria'}),
     ('ensayo', 'Ensayo y divulgación', {'ensayo', 'divulgacion-cientifica', 'psicologia', 'filosofia', 'tema-poder-y-politica',
@@ -2431,7 +2439,7 @@ NONFICTION_GENRES = {'ensayo', 'biografias-y-memorias', 'divulgacion-cientifica'
 WEAK_COOKING = 'nutricion-y-bienestar'
 OVER_WEAK_COOKING = ('novela', 'infantil', 'juvenil', 'poesia')
 # Grupos de no ficción a los que la ficción gana (ver FICTION_GENRES): antes solo «ensayo», que los englobaba a todos.
-NONFICTION_GROUPS = ('religion', 'manuales', 'historia', 'ensayo')
+NONFICTION_GROUPS = ('crecimiento', 'psicologia', 'religion', 'ocio', 'manuales', 'historia', 'ensayo')
 # Casillas «Solo mostrar» de arriba (David, 21/12), en este orden. Antes (20/12) estos grupos se ocultaban por
 # defecto («Secciones aparte»); ahora todo sale mezclado y las casillas solo acotan.
 SHOW_ONLY_GROUPS = ('comic', 'infantil', 'juvenil', 'religion', 'manuales')
@@ -2455,10 +2463,35 @@ def comic_por_formato(book):
     return bool(COMIC_TITLE.search(texto)) and not NO_COMIC.search(texto)
 
 
+# Libros sobre videojuegos (David, 21/12): la fuente no tiene categoría propia y los de la colección «Videojuegos
+# legendarios» (World of Warcraft, League of Legends, Skyrim) llegan como «economía, arte y diseño»: caían en Manuales.
+# Lo dice el título o la colección. La palabra «videojuego» basta; el nombre de una saga, solo si el libro no es
+# infantil (una guía Pokémon para niños sigue en Infantil). Nunca la ficción ni el cómic: una novela de League of
+# Legends es novela y «Los Gamers Piratas» es infantil.
+VIDEOJUEGO_PALABRA = re.compile(r'\bvideo-?juegos?\b|\bvideogames?\b|\bgamers?\b|\be-?sports?\b', re.I)
+VIDEOJUEGO_SAGA = re.compile(r"\b(?:warcraft|league of legends|skyrim|elder scrolls|minecraft|fortnite|zelda|pok[eé]mon|"
+                             r"playstation|nintendo|final fantasy|assassin'?s creed|elden ring|dark souls|resident evil|"
+                             r"metal gear|god of war|call of duty|grand theft auto|tomb raider|super mario|baldur'?s gate|"
+                             r"half-life|castlevania|silent hill|monkey island|gran turismo|donkey kong|the last of us)\b", re.I)
+NO_VIDEOJUEGO = FICTION_GENRES | {'aventuras', 'narrativa-juvenil', 'fantasia-juvenil', 'humor', 'clasicos', 'comic-y-novela-grafica',
+                                  'familia-y-crianza', 'psicologia'}
+
+
+def es_videojuego(book, ids):
+    if ids & NO_VIDEOJUEGO:
+        return False
+    texto = f"{book.get('titulo') or ''} ({book.get('coleccion') or ''})"
+    if VIDEOJUEGO_PALABRA.search(texto):
+        return True
+    return 'infantil' not in ids and bool(VIDEOJUEGO_SAGA.search(texto))
+
+
 def book_group(cats, book=None):
     ids = {c['id'] for c in cats}
     if book and comic_por_formato(book):
         return 'comic'
+    if book and es_videojuego(book, ids):
+        return 'videojuegos'
     if WEAK_COOKING in ids and 'cocina' not in ids:
         other = next((gid for gid, _label, members in BOOK_GROUPS if gid != 'cocina' and ids & members), None)
         if other in OVER_WEAK_COOKING:
@@ -2471,7 +2504,8 @@ def book_group(cats, book=None):
 
 
 def group_options(groups):
-    display_order = ('novela', 'poesia', 'ensayo', 'historia', 'crecimiento', 'cocina', 'viajes', 'comic', 'infantil', 'juvenil', 'religion', 'manuales')
+    display_order = ('novela', 'poesia', 'ensayo', 'historia', 'crecimiento', 'psicologia', 'cocina', 'viajes', 'ocio', 'videojuegos',
+                     'comic', 'infantil', 'juvenil', 'religion', 'manuales')
     return sorted(((gid, label) for gid, label, _m in BOOK_GROUPS if gid in groups), key=lambda g: display_order.index(g[0]))
 
 
