@@ -203,6 +203,8 @@ with tempfile.TemporaryDirectory() as tmp:
         old_data = copy.deepcopy(data)
         old_data['libros'].append(second)
         old_data['libro_categorias'].append({'libro_id': 'contrato-dos', 'categoria_id': 'clasicos'})
+        # Juvenil va en sección aparte (fuera de la vista por defecto): el humo necesita los dos libros visibles.
+        old_data['libro_categorias'] = [r for r in old_data['libro_categorias'] if r['categoria_id'] != 'juvenil']
         payload = {'hub': m.render_hub(old_data, [b, second], template), 'book': m.render_book(data, b, template), 'cover': base64.b64encode((root / b['portada_local'].lstrip('/')).read_bytes()).decode()}
         Path(sys.argv[sys.argv.index('--browser-fixture') + 1]).write_text(json.dumps(payload), encoding='utf-8')
     # Comparación de afines (own_block_html): un título que es subcadena de otro (p. ej. «Japón 2027-2028» dentro
