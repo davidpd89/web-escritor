@@ -26,11 +26,14 @@
     .map(m => ({ puesto: Number(m[1].replace(/\./g, '')), categoria: T(m[2]) }));
   const migas = [...document.querySelectorAll('#wayfinding-breadcrumbs_feature_div li a')].map(a => T(a.innerText)).filter(Boolean);
   const pagina = T(document.title);
+  // PVP: «Precio recomendado: 20,95 €» del bloque de precio (la ley del libro lo fija; Amazon lo enseña al rebajar).
+  const pvp = (T(q('#corePriceDisplay_desktop_feature_div, #corePrice_feature_div, #apex_desktop')?.innerText)
+    .match(/Precio recomendado:?\s*([\d.]+,\d{2})\s*€/) || [])[1] || null;
   return JSON.stringify({
     url: location.href, titulo_pagina: pagina, titulo: T(q('#productTitle')?.innerText),
     no_encontrada: /no encontrada|Page Not Found|perro/i.test(pagina) && !q('#productTitle'),
     captcha: !!q('form[action*="validateCaptcha"], #captchacharacters'),
-    formatos, detalles, mas_vendidos, migas,
+    formatos, detalles, mas_vendidos, migas, pvp,
     precio: T(q('#corePriceDisplay_desktop_feature_div .apex-pricetopay-value [aria-hidden="true"]')?.textContent) ||
       T(q('#corePriceDisplay_desktop_feature_div .a-price .a-offscreen')?.textContent) || null,
     // Audible pinta el de socio y el de compra; el de socio es siempre el menor (lo elige reading_amazon_market).

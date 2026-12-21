@@ -94,6 +94,44 @@ class EdgeFichaTests(unittest.TestCase):
         fake.cerrar.assert_called_once()
 
 
+AUDIT_SPEC = importlib.util.spec_from_file_location('reading_amazon_audit_ficha', Path(__file__).resolve().parents[1] / 'scripts/reading-amazon-audit.py')
+audit = importlib.util.module_from_spec(AUDIT_SPEC)
+AUDIT_SPEC.loader.exec_module(audit)
+
+
+class FichaAlCatalogo(unittest.TestCase):
+    """ADR 0011, fase 2: la edad y el PVP que trae la ficha llegan al libro, sin pisar lo que ya hay."""
+
+    def record(self, **ficha):
+        return {'estado': 'ok', 'asin': '8498382378', 'fecha': '2026-12-21', 'ficha': ficha}
+
+    def test_pvp_from_page(self):
+        self.assertEqual(page_ficha(page({**FICHA, 'pvp': '20,95'}))['pvp_centimos'], 2095)
+        self.assertNotIn('pvp_centimos', page_ficha(page({**FICHA, 'pvp': '0,50'})))
+        self.assertNotIn('pvp_centimos', page_ficha(page(FICHA)))
+
+    def test_age_text(self):
+        self.assertEqual(audit.age_text({'min': 16, 'max': None}), 'A partir de 16 años')
+        self.assertEqual(audit.age_text({'min': 3, 'max': 5}), 'De 3 a 5 años')
+        self.assertEqual(audit.age_text({'min': 1, 'max': None}), 'A partir de 1 año')
+        self.assertIsNone(audit.age_text(None))
+
+    def test_fills_only_empty_fields(self):
+        book = {}
+        puestos = audit.apply_ficha(book, self.record(edad={'min': 12, 'max': None}, pvp_centimos=2095))
+        self.assertEqual(puestos, ['edad', 'pvp'])
+        self.assertEqual(book, {'edad_recomendada': 'A partir de 12 años', 'fuente_edad_url': 'https://www.amazon.es/dp/8498382378',
+                                'pvp_centimos': 2095, 'pvp_fecha_verificacion': '2026-12-21'})
+        kept = {'edad_recomendada': 'Desde 10 años', 'pvp_centimos': 1990}
+        self.assertEqual(audit.apply_ficha(kept, self.record(edad={'min': 12, 'max': None}, pvp_centimos=2095)), [])
+        self.assertEqual(kept, {'edad_recomendada': 'Desde 10 años', 'pvp_centimos': 1990})
+
+    def test_ignores_failed_records(self):
+        book = {}
+        self.assertEqual(audit.apply_ficha(book, {'estado': 'otra_obra', 'asin': 'X', 'fecha': 'd', 'ficha': {'pvp_centimos': 2095}}), [])
+        self.assertEqual(book, {})
+
+
 if __name__ == '__main__':
     unittest.main()
 
