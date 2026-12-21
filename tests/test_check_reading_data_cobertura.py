@@ -19,6 +19,8 @@ spec.loader.exec_module(puerta)
 
 # Recorren libros de fixtures o de un repo temporal, no el catálogo publicado: un fallo es de código, no de un libro.
 CODIGO = {
+    # Libros sintéticos a, b, c… con opiniones de prueba: comprueba cómo se leen las temporadas de la ficha.
+    'test_reading_taxonomy_children.ChildrenGenreTests.test_seasons_marked_by_the_ficha',
     # Muestra verificada de Amazon guardada en tests/fixtures: prueban la carga con datos fijos, no un libro del catálogo.
     'test_amazon_formatos_verificados.MuestraVerificada.test_la_muestra_es_real_y_suficiente',
     'test_amazon_formatos_verificados.MuestraVerificada.test_el_caso_de_control_queda_con_kindle',

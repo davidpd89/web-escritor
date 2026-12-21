@@ -556,38 +556,97 @@ def repair_children_brands(catalogue: dict, by_book: dict) -> list:
     return repaired
 
 
-# Géneros de temporada (David 17/12, P10-11). En noviembre se quitaron porque salían por palabras clave de Amazon:
-# «Día de la Madre» en cualquier libro de crianza y San Valentín en cualquier romance (08/11 y 23/11). Ahora solo
-# cuentan el título y la colección, que nombran la fiesta a propósito («Cuento de Navidad», «Especial Halloween»).
-# Verano, vacaciones, Pascua y Día de la Madre/Padre se quedan fuera: «El último verano de Pompeya», la isla de Pascua
-# o un pack de Bluey no son libros de temporada. Nunca son filtro ni etiqueta (PUBLIC_TYPES): solo página propia.
-# (id, nombre, descripción, patrón sobre título + colección normalizados).
-SEASONS: tuple[tuple[str, str, str, str], ...] = (
+# Géneros de temporada (David 17/12, P10-11; ampliadas 21/12 con criterios de GPT). En noviembre se quitaron porque
+# salían por palabras clave de Amazon: «Día de la Madre» en cualquier libro de crianza y San Valentín en cualquier
+# romance (08/11 y 23/11). Ahora hay dos fuentes y ninguna son palabras clave de Amazon:
+# - el título y la colección, que nombran la fiesta a propósito («Cuento de Navidad», «Especial Halloween»);
+# - la ficha: los portales que escriben los textos (GPT, Meta, Copilot, Gemini) dicen en «clasificacion.temporadas»
+#   si el libro TRATA de la fiesta o está hecho para regalar en ella, con los criterios de SEASON_CRITERIA.
+# Verano o Día de la Madre/Padre no tienen patrón: «El último verano de Pompeya» o un pack de Bluey no son de
+# temporada, así que solo los marca la ficha. Nunca son filtro ni etiqueta (PUBLIC_TYPES): solo página propia.
+# (id, nombre, descripción, patrón sobre título + colección normalizados o None si solo la ficha la marca).
+SEASONS: tuple[tuple[str, str, str, str | None], ...] = (
     ('navidad', 'Navidad', 'Libros de Navidad: cuentos, novelas y clásicos navideños para regalar y leer en diciembre.',
-     r'\bnavidad(?:es)?\b|\bnavidenos?\b|\bnavidenas?\b|\bpapa noel\b|\bsanta claus\b|\breyes magos\b|\bnochebuena\b'),
+     r'\bnavidad(?:es)?\b|\bnavidenos?\b|\bnavidenas?\b|\bpapa noel\b|\bsanta claus\b|\breyes magos\b|\bnochebuena\b'),  # Reyes también es campaña de Navidad
+    ('reyes', 'Reyes Magos', 'Libros de Reyes Magos: cuentos y actividades de la noche del 5 de enero.',
+     r'\breyes magos\b|\bcarta a los reyes\b'),
     ('halloween', 'Halloween', 'Libros de Halloween y de la noche de difuntos: miedo, brujas y fantasmas para octubre.',
      r'\bhalloween\b|\bnoche de difuntos\b|\bdia de (?:los )?muertos\b'),
-    ('san-valentin', 'San Valentín', 'Libros de San Valentín: historias de amor para regalar en febrero.',
+    ('san-valentin', 'San Valentín', 'Libros de San Valentín: historias de amor y libros para regalar en pareja.',
      r'\bsan valentin\b'),
+    ('dia-padre', 'Día del Padre', 'Libros para el Día del Padre: homenajes, recuerdos y cuentos para papá.',
+     r'\bdia del padre\b'),
+    ('dia-madre', 'Día de la Madre', 'Libros para el Día de la Madre: homenajes, recuerdos y cuentos para mamá.',
+     r'\bdia de la madre\b'),
+    ('dia-libro', 'Día del Libro y Sant Jordi', 'Libros sobre Sant Jordi, el Día del Libro y el amor por la lectura.',
+     r'\bsant jordi\b|\bdia del libro\b'),
+    ('comuniones', 'Primera Comunión', 'Libros para la Primera Comunión: recuerdos, firmas y cuentos para el día.',
+     r'\bprimera comunion\b'),
+    ('verano', 'Verano y vacaciones', 'Libros de verano: historias de vacaciones y cuadernos para el verano.', None),
+    ('vuelta-cole', 'Vuelta al cole', 'Libros para la vuelta al cole: el primer día y el comienzo del curso.',
+     r'\bvuelta al cole(?:gio)?\b'),
     ('semana-santa', 'Semana Santa', 'Libros de Semana Santa y Cuaresma: historia, arte, devoción y relatos.',
      r'\bsemana santa\b|\bcuaresma\b'),
 )
 SEASON_IDS = {s[0] for s in SEASONS}
+# Lo que la ficha puede marcar y con qué criterio (GPT 21/12): sobre la fiesta o hecho para regalar en ella; nunca
+# «buen regalo», género (romance ≠ San Valentín, fantasía con brujas ≠ Halloween) ni ambientación de paso.
+SEASON_CRITERIA = {
+    'navidad': 'la trama o la finalidad gira en torno a la Navidad (Nochebuena, Papá Noel, Adviento, belenes, recetas o '
+               'actividades navideñas); no un libro de invierno ni un regalo sin nada navideño',
+    'reyes': 'trata de los Reyes Magos, la cabalgata, la carta o la noche del 5 de enero; no basta un cuento navideño',
+    'san-valentin': 'trata de San Valentín o está hecho para regalar o completar en pareja (cartas, poemas o retos de '
+                    'amor); una novela romántica cualquiera, romantasy o erótica no',
+    'dia-padre': 'homenaje o regalo explícito para papá (diario o álbum para completar, cuento del vínculo); no un '
+                 'manual de crianza ni una novela con un padre',
+    'dia-madre': 'homenaje o regalo explícito para mamá (diario o álbum para completar, cuento del vínculo); no un '
+                 'manual de embarazo o crianza ni una novela con una madre',
+    'dia-libro': 'trata de Sant Jordi, del Día del Libro o de la lectura, los libros, librerías o bibliotecas como tema '
+                 'principal; no un clásico o un superventas por serlo',
+    'comuniones': 'hecho para preparar, celebrar o recordar la Primera Comunión; no una Biblia ni catequesis general',
+    'verano': 'el verano o las vacaciones de verano son decisivos en la historia, o es un cuaderno de vacaciones; no una '
+              'lectura ligera «de playa» por su género',
+    'vuelta-cole': 'trata del primer día de colegio, la vuelta a clase o el cambio de colegio; no cualquier historia de '
+                   'colegio ni material escolar general',
+    'halloween': 'trata de Halloween o es terror (sobrenatural, gótico, de monstruos) cuyo fin principal es dar miedo; '
+                 'no novela negra, thriller, fantasía ni romantasy con vampiros o brujas',
+}
+SEASON_MAX = 2  # más es una ficha que no ha aplicado el criterio: no se toma ninguna
 
 
-def season_ids(book: dict) -> set[str]:
-    """Temporadas que nombran el título o la colección del libro."""
+def season_prompt() -> str:
+    """Lista para el prompt de las fichas: «id: criterio», una por línea."""
+    return '\n'.join(f'  - "{ident}": {SEASON_CRITERIA[ident]}' for ident, *_ in SEASONS if ident in SEASON_CRITERIA)
+
+
+def opinion_seasons(value) -> list[str] | None:
+    """Temporadas válidas de una ficha, en el orden de SEASONS; [] si marca más de SEASON_MAX; None si no las trae."""
+    if not isinstance(value, list):
+        return None
+    # La ficha puede devolver el id («dia-madre») o el nombre («Día de la Madre»): valen los dos.
+    asked = {normalize_text(str(v)).strip() for v in value if isinstance(v, str)}
+    asked |= {a.replace(' ', '-') for a in asked}
+    valid = [ident for ident, name, *_ in SEASONS
+             if ident in SEASON_CRITERIA and (ident in asked or normalize_text(name) in asked)]
+    return valid if len(valid) <= SEASON_MAX else []
+
+
+def season_ids(book: dict, opinions: dict | None = None) -> set[str]:
+    """Temporadas del libro: las que nombra su título o colección y las que marcó su ficha."""
     own = normalize_text(' , '.join([book.get('coleccion') or '', book.get('titulo') or '']))
-    return {ident for ident, _name, _desc, pattern in SEASONS if re.search(pattern, own)}
+    hits = {ident for ident, _name, _desc, pattern in SEASONS if pattern and re.search(pattern, own)}
+    opinions = cached_opinions() if opinions is None else opinions
+    marked = opinion_seasons((opinions.get(book.get('id')) or {}).get('temporadas_gpt')) or []
+    return hits | set(marked)
 
 
-def sync_seasons(catalogue: dict, by_book: dict) -> list:
-    """Temporadas solo por título o colección: añade las que falten, quita las demás (también las de reglas viejas).
+def sync_seasons(catalogue: dict, by_book: dict, opinions: dict | None = None) -> list:
+    """Temporadas por título, colección o ficha: añade las que falten, quita las demás (también las de reglas viejas).
 
     Idempotente; respeta categorias_excluidas. Las categorías de temporada que ya no están en SEASONS desaparecen."""
     want = {}
     for book in catalogue['libros']:
-        hit = season_ids(book) - set(book.get('categorias_excluidas', []))
+        hit = season_ids(book, opinions) - set(book.get('categorias_excluidas', []))
         if hit:
             want[book['id']] = hit
     used = set().union(*want.values()) if want else set()
@@ -666,6 +725,11 @@ def gpt_genre_id(name: str) -> str | None:
     key = normalize_text(name or '')
     current = {normalize_text(n): i for i, n in asked_genres()}
     return current.get(key) or GPT_GENRE_IDS.get(key)
+
+
+@lru_cache(maxsize=1)
+def cached_opinions() -> dict:
+    return load_opinions()
 
 
 def load_opinions(path: Path = OPINIONS_FILE) -> dict:
