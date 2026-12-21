@@ -42,7 +42,7 @@ def read_live(spreadsheet, token):
     return {tab: item.get('values', []) for tab, item in zip(TABS, payload['valueRanges'])}
 
 
-AMAZON_FIELDS = ('formatos_compra', 'precios_amazon_revision', 'formatos_amazon_buscados', 'formatos_pagina_buscados', 'portadas_amazon_buscadas', 'portada_sustituida')
+AMAZON_FIELDS = ('formatos_compra', 'precios_amazon_revision', 'formatos_amazon_buscados', 'formatos_pagina_buscados', 'portadas_amazon_buscadas', 'portada_sustituida', 'asin_ajenos')
 # Lo que el barrido de Amazon anota y la hoja no produce: se conserva si la fila no lo fija. Sin esto cada libro de
 # la hoja con `publico_amazon` (26/11, lib-0001) rompía el contrato de importación y caía en cuarentena cada noche.
 # tests/test_reading_sheet_import_smoke.py obliga a clasificar aquí toda clave nueva que escriba reading_amazon_market.

@@ -140,7 +140,7 @@ MODULES = {  # módulo: (familias, necesidad del lector, condición sobre las ev
     'lecturas_afines': (ALL, 'saber con qué otros libros de este catálogo se compara y en qué se diferencia',
                         lambda e: e.get('afines_catalogo')),
 }
-FORMAT_LABELS = {'tapa-dura': 'Tapa dura', 'tapa-blanda': 'Tapa blanda', 'ebook': 'Kindle', 'audiolibro': 'Audiolibro'}
+FORMAT_LABELS = {'tapa-dura': 'Tapa dura', 'tapa-blanda': 'Tapa blanda', 'bolsillo': 'Bolsillo', 'ebook': 'Kindle', 'audiolibro': 'Audiolibro'}
 BASIC = {'titulo', 'autores', 'editorial', 'edicion', 'fecha_publicacion', 'numero_paginas', 'formato_edicion', 'idioma', 'isbn13'}
 
 
