@@ -94,7 +94,7 @@ for (const mobile of [false, true]) {
     const { browser, page } = await open(mobile, '/recomendaciones/');
     const base = (await snap(page)).count;
     console.log(`\n${tagv} Tipo de libro: marcar y desmarcar (base ${base})`);
-    for (const g of ['novela', 'poesia', 'ensayo', 'historia', 'crecimiento', 'cocina', 'viajes', 'comic', 'infantil', 'juvenil', 'religion', 'manuales']) {
+    for (const g of ['novela', 'poesia', 'ensayo', 'historia', 'crecimiento', 'psicologia', 'cocina', 'viajes', 'ocio', 'videojuegos', 'comic', 'infantil', 'juvenil', 'religion', 'manuales']) {
       const badge = await box(page, mobile, 'grupo', g); const a = await snap(page);
       ok(badge === num(a.count), `${g}: la casilla anuncia ${badge} y salen ${a.count}`);
       await box(page, mobile, 'grupo', g); const b = await snap(page);

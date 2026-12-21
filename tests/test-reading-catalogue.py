@@ -155,6 +155,19 @@ with tempfile.TemporaryDirectory() as tmp:
     bar = m.show_only_bar(m.group_options({g for g, _, _ in m.BOOK_GROUPS}), m.SHOW_ONLY_GROUPS)
     assert bar.count('data-show-only disabled') == 5 and bar.index('value="comic"') < bar.index('value="manuales"') and 'name=' not in bar
     assert m.show_only_bar([('novela', 'Novela')], m.SHOW_ONLY_GROUPS) == ''
+    # Crecimiento personal solo autoayuda y crianza (21/12): psicología, ocio y videojuegos tienen tipo propio.
+    assert m.book_group([{'id': 'psicologia'}]) == 'psicologia' and m.book_group([{'id': 'desarrollo-personal'}, {'id': 'psicologia'}]) == 'crecimiento'
+    assert m.book_group([{'id': 'tema-ocio-y-tiempo-libre'}]) == 'ocio' and m.book_group([{'id': 'infantil'}, {'id': 'tema-ocio-y-tiempo-libre'}]) == 'infantil'
+    assert m.book_group([{'id': 'ocio-y-aficiones'}, {'id': 'tema-economia-y-empresa'}]) == 'ocio'
+    vj = [{'id': 'tema-economia-y-empresa'}, {'id': 'tema-arte-y-diseno'}, {'id': 'ocio-y-aficiones'}]
+    assert m.book_group(vj, {'titulo': 'World of Warcraft. El gran rol online | Colección Videojuegos Legendarios | Libro XXI'}) == 'videojuegos'
+    assert m.book_group([{'id': 'tema-arte-y-diseno'}], {'titulo': 'The Witcher. La cumbre del rol inmersivo: XIX (Videojuegos legendarios)'}) == 'videojuegos'
+    assert m.book_group([{'id': 'guias-y-referencia'}], {'titulo': 'The Elder Scrolls: Guía oficial de supervivencia en Tamriel'}) == 'videojuegos'
+    assert m.book_group([{'id': 'infantil'}, {'id': 'guias-y-referencia'}], {'titulo': 'Enciclopedia Pokémon'}) == 'infantil'
+    assert m.book_group([{'id': 'fantasia'}, {'id': 'aventuras'}], {'titulo': 'Ruination. Una novela de League of Legends'}) == 'novela'
+    assert m.book_group([{'id': 'aventuras'}, {'id': 'infantil'}], {'titulo': 'Los Gamers Piratas 1'}) == 'infantil'
+    assert m.book_group([{'id': 'comic-y-novela-grafica'}], {'titulo': 'Minecraft 10'}) == 'comic'
+    assert dict(m.group_options({'videojuegos': 1, 'ocio': 1}))['videojuegos'] == 'Videojuegos'
     # Cómic: grupo propio y con prioridad (antes caía en «Ensayo»); también por título si la fuente no lo etiquetó.
     # Ficción con un tema de no ficción es novela; relatos es novela y teatro va con la poesía (09/12).
     assert m.book_group([{'id': 'narrativa'}, {'id': 'tema-poder-y-politica'}]) == 'novela'
