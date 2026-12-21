@@ -2,6 +2,7 @@
 hojas, sin corte de fecha, en ciclos; con páginas sintéticas y sin red."""
 import gzip
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -28,6 +29,42 @@ class Arbol(unittest.TestCase):
         self.assertEqual(estado['arbol']['121'], {'nombre': 'Épica', 'padre': '12'})
         self.assertEqual(estado['arbol'][al.BOOKS_NODE], {'nombre': 'Libros', 'padre': None})
         self.assertEqual(estado['arbol']['12']['padre'], al.BOOKS_NODE)
+
+
+class FiltroNoEsDepartamento(unittest.TestCase):
+    """El rh de cada enlace del panel lleva «p_n_feature_browse-bin:<idioma>» al final: no es un departamento."""
+    RH = f'n:{al.BOOKS_NODE},n:902486031,p_n_feature_browse-bin:{al.CASTELLANO}'
+
+    def test_el_extractor_toma_solo_segmentos_n(self):
+        js = al.EXTRACTOR.read_text(encoding='utf-8')
+        literal = re.search(r'rh\.matchAll\(/(.+?)/g\)', js).group(1)
+        self.assertEqual(re.findall(literal, self.RH), [al.BOOKS_NODE, '902486031'])
+
+    def test_registrar_ignora_el_filtro(self):
+        estado = {}
+        panel = RAIZ + [{'nombre': 'Tienda Kindle', 'nodo': al.CASTELLANO}]
+        self.assertEqual(al.registrar(estado, al.BOOKS_NODE, pagina([], departamentos=panel)), ['11', '12'])
+        self.assertNotIn(al.CASTELLANO, estado['arbol'])
+
+    def test_sanear_quita_el_filtro_y_relee_el_padre(self):
+        estado = {'arbol': {al.BOOKS_NODE: {'nombre': 'Libros', 'padre': None},
+                            al.CASTELLANO: {'nombre': 'Tienda Kindle', 'padre': al.BOOKS_NODE}},
+                  'partidos': {}, 'trozos': {al.BOOKS_NODE: {'pagina': 3}},
+                  'fondo': {'ciclo': 1, 'partidos': {al.BOOKS_NODE: [al.CASTELLANO]},
+                            'trozos': {al.BOOKS_NODE: {'pagina': 1, 'hecho': 'partido'},
+                                       al.CASTELLANO: {'pagina': 2}}}}
+        al.sanear(estado)
+        self.assertEqual(list(estado['arbol']), [al.BOOKS_NODE])
+        self.assertEqual(estado['trozos'], {al.BOOKS_NODE: {'pagina': 3}})
+        self.assertEqual(estado['fondo']['partidos'], {})
+        self.assertEqual(estado['fondo']['trozos'], {al.BOOKS_NODE: {'pagina': 1}})
+        self.assertEqual(al.siguiente(al.preparar_fondo(estado, HOY)), (al.BOOKS_NODE, 1))
+
+    def test_pagina_que_no_avanza_cierra_el_trozo(self):
+        estado = {'fondo': {'trozos': {'11': {'pagina': 2}}}}
+        repetida = pagina([tarjeta('846666666')], 1, 3, True)
+        self.assertEqual(al.avanzar(estado, '11', repetida, HOY, fondo=True), 'fin')
+        self.assertEqual(estado['fondo']['trozos']['11'], {'pagina': 2, 'hecho': 'fin'})
 
 
 class Ciclo(unittest.TestCase):
