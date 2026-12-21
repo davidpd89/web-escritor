@@ -1809,6 +1809,80 @@ def byline(b):
     return '<p class="catalogue-byline" title="' + esc(full) + '">' + '<span aria-hidden="true"> · </span>'.join(x for x in parts if x) + '</p>' if any(parts) else ''
 
 
+@functools.lru_cache(maxsize=4)
+def market_payload(root=None):
+    """assets/reading-market.json (valoraciones y puestos de venta); {} si falta o no se lee."""
+    try:
+        payload = json.loads(((root or ROOT) / 'assets/reading-market.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+    return payload if isinstance(payload, dict) else {}
+
+
+@functools.lru_cache(maxsize=4)
+def amazon_ratings(root=None):
+    """{libro_id: (nota, número de valoraciones)} de Amazon, la más reciente de cada libro. Solo Amazon: la tarjeta
+    enseña la nota de la tienda a la que lleva (David, 21/12)."""
+    best = {}
+    for r in market_payload(root).get('ratings') or []:
+        if not (isinstance(r, dict) and r.get('fuente') == 'amazon' and isinstance(r.get('libro_id'), str)):
+            continue
+        score, count = r.get('puntuacion'), r.get('numero_valoraciones')
+        if not (isinstance(score, (int, float)) and 1 <= score <= 5 and type(count) is int and count > 0):
+            continue
+        when = str(r.get('actualizado_en') or '')
+        if r['libro_id'] not in best or when > best[r['libro_id']][0]:
+            best[r['libro_id']] = (when, (float(score), count))
+    return {k: v for k, (_, v) in best.items()}
+
+
+BESTSELLER_TOP = 100  # «Más vendido»: entre los 100 primeros de Libros en Amazon.es
+BESTSELLER_DAYS = 9   # como el JS (216 h): un puesto más viejo ya no dice que se venda ahora
+
+
+@functools.lru_cache(maxsize=4)
+def bestseller_ids(today, root=None):
+    """Libros entre los BESTSELLER_TOP más vendidos de Amazon.es con el puesto leído hace ≤ BESTSELLER_DAYS días."""
+    since = (date.fromisoformat(today) - timedelta(days=BESTSELLER_DAYS)).isoformat()
+    return frozenset(r['libro_id'] for r in market_payload(root).get('sales_ranks') or []
+                     if isinstance(r, dict) and r.get('fuente') == 'amazon_es_books' and isinstance(r.get('libro_id'), str)
+                     and type(r.get('posicion')) is int and 0 < r['posicion'] <= BESTSELLER_TOP
+                     and str(r.get('actualizado_en') or '')[:10] >= since)
+
+
+def bestseller_badge(b):
+    """Insignia «Más vendido» arriba a la izquierda de la portada, sin número ni categoría (David, 21/12)."""
+    if b['id'] not in bestseller_ids(HOY or site_clock.site_today().isoformat()):
+        return ''
+    return '<span class="catalogue-badge catalogue-badge--bestseller">Más vendido</span>'
+
+
+EDITION_BADGE = re.compile(r'\bedici[oó]n\b[^.:()\[\]]{0,30}?\b(especial|ilustrada|coleccionista|limitada|aniversario|conmemorativa|deluxe|de lujo)\b', re.I)
+EDITION_LABELS = {'ilustrada': 'Edición ilustrada', 'coleccionista': 'Edición coleccionista', 'limitada': 'Edición limitada'}
+
+
+def edition_badge(b):
+    """«Edición especial / ilustrada…» abajo a la izquierda de la portada (la cinta Novedad va abajo a la derecha).
+    Solo si el título lo dice como edición («Orgullo y prejuicio. Edición ilustrada»); «Atlas … ilustrado» no."""
+    m = EDITION_BADGE.search(b.get('titulo') or '')
+    if not m:
+        return ''
+    label = EDITION_LABELS.get(m.group(1).lower(), 'Edición especial')
+    return f'<span class="catalogue-badge catalogue-badge--edition">{label}</span>'
+
+
+def stars_line(b):
+    """«★★★★½ 4,6 (497)» de Amazon bajo editorial y páginas, en todas las tarjetas; sin valoraciones, 0 (0)."""
+    score, count = amazon_ratings().get(b['id'], (0.0, 0))
+    shown = f'{score:.1f}'.replace('.', ',') if count else '0'
+    said = f'{shown} de 5 estrellas, {miles(count)} valoraciones' if count else 'Sin valoraciones'
+    # Medias estrellas por atributo y CSS: un style en línea chocaría con el CSP sin 'unsafe-inline'.
+    half = round(score * 2) if count else 0
+    return (f'<p class="catalogue-rating-line" role="img" aria-label="{said}"><span class="catalogue-rating-line__icons" data-half="{half}" aria-hidden="true">'
+            f'<span class="catalogue-rating-line__fill"></span></span> '
+            f'<span aria-hidden="true">{shown} ({miles(count)})</span></p>')
+
+
 BOX_ORDER = ('tapa-dura', 'tapa-blanda', 'ebook', 'audiolibro')
 
 
@@ -2766,7 +2840,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None, genre=N
         # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
         # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
         ribbon = novelty(b, '')
-        cards.append(f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,i>1)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b)}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
+        cards.append(f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,i>1)}{bestseller_badge(b)}{edition_badge(b)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b)}{stars_line(b)}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
     sort = '<label class="catalogue-sort"><span class="sr-only">Ordenar por</span><select name="orden" data-filter="orden" form="catalogue-search-form" disabled><option value="editorial">Más recientes</option><option value="fecha_asc">Más antiguos</option><option value="paginas_asc">Páginas · menor a mayor</option><option value="paginas_desc">Páginas · mayor a menor</option>' + ''.join(f'<option value="precio_{k}">{esc(FORMATS[k])} · del más barato al más caro</option>' for k in BOX_ORDER) + '<option value="ventas" data-sort-market="sales_ranks" disabled hidden>Amazon.es · más vendidos</option></select></label>'
     # Lo primero que se ve son los libros ya publicados (los más recientes arriba); los próximos lanzamientos van aparte.
     show = '<select hidden aria-label="Vista del catálogo" name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados (todos al buscar)</option><option value="publicados">Solo ya publicados (también al buscar)</option><option value="novedades" id="estado=novedades">Novedades · 7 días</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos" id="estado=todos">Todos</option></select>'
