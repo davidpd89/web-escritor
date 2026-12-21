@@ -41,11 +41,11 @@ class SimulacionF1Test(unittest.TestCase):
         ahora = inicio
         for run in range(1, 61):
             ahora += timedelta(minutes=7)
-            dia = ahora.astimezone(noche.MADRID).date()
-            fallidas = sum(r == 'fallido' and h.astimezone(noche.MADRID).date() == dia for h, r in historia)
-            # Las tres decisiones ven la misma noche: la de Madrid.
+            dia = noche.dia(ahora)
+            fallidas = sum(r == 'fallido' and noche.dia(h) == dia for h, r in historia)
+            # Las tres decisiones ven la misma noche: la de Madrid, que empieza a las 22:00 (21/12).
             self.assertEqual(noche.resumen(libro, ahora)['fallidos'], fallidas, ahora)
-            ultima = next((r for h, r in reversed(historia) if h.astimezone(noche.MADRID).date() == dia), None)
+            ultima = next((r for h, r in reversed(historia) if noche.dia(h) == dia), None)
             esperado = fallidas < noche.MAX_FALLIDOS and ultima not in ('publicado',)
             self.assertEqual(noche.decidir(libro, ahora)[0], esperado, (ahora, fallidas, ultima))
             cargar, _, libro = noche.abrir(libro, ahora, run, 1, 'sha', 'cron' if run % 3 else 'manual')
@@ -57,9 +57,9 @@ class SimulacionF1Test(unittest.TestCase):
             libro = ida_y_vuelta(noche.cerrar(libro, fin, run, 1, resultado))
             final = noche.RESULTADOS[resultado]
             historia.append((ahora, final))
-            dia_fin = fin.astimezone(noche.MADRID).date()
-            fallidas_fin = sum(r == 'fallido' and h.astimezone(noche.MADRID).date() == dia_fin for h, r in historia)
-            de_noche = fin.astimezone(noche.MADRID).hour < noche.HORA_FIN
+            dia_fin = noche.dia(fin)
+            fallidas_fin = sum(r == 'fallido' and noche.dia(h) == dia_fin for h, r in historia)
+            de_noche = not noche.de_dia(fin)
             if final == 'fallido':
                 self.assertEqual(noche.toca_reintento(libro, fin)[0], de_noche and fallidas_fin < noche.MAX_FALLIDOS,
                                  (fin, fallidas_fin))
@@ -92,10 +92,24 @@ class SimulacionF1Test(unittest.TestCase):
         self.assertFalse(noche.toca_reintento(libro, despues)[0])
 
     def test_la_noche_de_ayer_no_cuenta(self):
-        ayer = datetime(2026, 11, 15, 22, 50, tzinfo=UTC)  # 23:50 Madrid del 15
+        ayer = datetime(2026, 11, 15, 4, 0, tzinfo=UTC)  # 05:00 Madrid del 15: cola de la noche anterior
         libro = noche.cerrar(noche.abrir(None, ayer, 1, 1, 's', 'cron')[2], ayer + timedelta(minutes=5), 1, 1, 'success')
-        hoy = datetime(2026, 11, 15, 23, 17, tzinfo=UTC)  # 00:17 Madrid del 16
+        hoy = datetime(2026, 11, 15, 22, 17, tzinfo=UTC)  # 23:17 Madrid del 15: empieza la noche del 16
         self.assertTrue(noche.decidir(libro, hoy)[0], 'la carga publicada ayer no cede la noche de hoy')
+
+    def test_la_noche_empieza_antes_de_medianoche(self):
+        # David, 21/12: la carga empieza a las 23:17 de Madrid; las 23:17 y las 01:47 son la misma noche.
+        once = datetime(2026, 12, 21, 22, 17, tzinfo=UTC)
+        self.assertEqual(noche.dia(once), noche.dia(datetime(2026, 12, 22, 0, 47, tzinfo=UTC)))
+        self.assertNotEqual(noche.dia(once), noche.dia(datetime(2026, 12, 21, 11, 17, tzinfo=UTC)), 'la de mediodía es otra')
+        libro = noche.cerrar(noche.abrir(None, once, 1, 1, 's', 'cron')[2], once + timedelta(minutes=50), 1, 1, 'success')
+        self.assertFalse(noche.decidir(libro, datetime(2026, 12, 22, 0, 47, tzinfo=UTC))[0], 'publicada: el respaldo no repite')
+        self.assertTrue(noche.toca_cadena(libro, once + timedelta(minutes=51), 5)[0], 'a las 00:08 aún encadena')
+        fallo = noche.cerrar(noche.abrir(None, once, 2, 1, 's', 'cron')[2], once + timedelta(minutes=20), 2, 1, 'failure')
+        self.assertTrue(noche.toca_reintento(fallo, once + timedelta(minutes=21))[0], 'a las 23:38 se reintenta')
+        mediodia = datetime(2026, 12, 21, 11, 17, tzinfo=UTC)
+        publicada = noche.cerrar(noche.abrir(None, mediodia, 3, 1, 's', 'mediodia')[2], mediodia + timedelta(hours=1), 3, 1, 'success')
+        self.assertTrue(noche.decidir(publicada, once)[0], 'la de mediodía publicada no cede la noche')
 
 
 class ReglasTest(unittest.TestCase):
@@ -159,7 +173,7 @@ class HilosRevisionTest(unittest.TestCase):
         abre = datetime(2026, 11, 15, 22, 50, tzinfo=UTC)  # 23:50 Madrid
         libro = ida_y_vuelta(noche.abrir(None, abre, 1, 1, 's', 'manual')[2])
         cerrado = noche.cerrar(libro, abre + timedelta(minutes=20), 1, 1, 'success')  # 00:10 Madrid
-        self.assertEqual(cerrado['dia'], '2026-11-15')
+        self.assertEqual(cerrado['dia'], '2026-11-16')  # la noche que empieza a las 22:00 del 15 (21/12)
         self.assertEqual([i['resultado'] for i in cerrado['intentos']], ['publicado'])
 
     def test_reintento_solo_si_esta_carga_consta_fallida(self):

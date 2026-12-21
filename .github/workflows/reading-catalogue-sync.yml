@@ -4,16 +4,17 @@ run-name: ${{ inputs.dry_run && 'Ensayo sin publicar' || 'Reading catalogue inta
 
 on:
   schedule:
-    # Una sola carga nocturna, fuera de la hora en punto (01:17 Madrid en invierno, 02:17 en verano).
+    # Una sola carga nocturna, fuera de la hora en punto (23:17 Madrid en invierno, 00:17 en verano; David, 21/12:
+    # antes empezaba a las 01:17 y, con un fallo, la noche se acababa sin terminar).
     # Si hay más novedades que cupo, la propia carga encadena la siguiente hasta las 06:00 Madrid, y de día
     # Actions queda libre para el código. Hasta el 06/11 había 8 cron diarios que competían con las PR de código.
-    - cron: '17 0 * * *'
+    - cron: '17 22 * * *'
     # Respaldo: GitHub descarta crons con carga (07/11: el de las 00:17 no saltó y no entró ningún libro) y retrasa
     # otros horas (06/11: uno a las 03:52). Los tres cargan solo si esta noche no hay otra carga en verde según el
     # libro de la noche (scripts/ci_intake_backup.py -> scripts/noche.py); lo que sigue en curso lo resuelve el job
     # intake con el turno del grupo, así un cron retrasado no repite la de un respaldo.
-    - cron: '47 1 * * *'
-    - cron: '17 3 * * *'
+    - cron: '47 23 * * *'
+    - cron: '17 1 * * *'
     # Carga de mediodía (12:17 Madrid en invierno; David, 21/12: es un portal de novedades y lo de hoy no puede
     # esperar a la noche). Carga siempre, como una manual: no la frena la carga de la noche publicada.
     - cron: '17 11 * * *'
@@ -81,7 +82,7 @@ jobs:
           case "$EVENT:$RESPALDO:$SCHEDULE" in
             workflow_dispatch:true:*) python3 scripts/ci_intake_backup.py >> "$GITHUB_OUTPUT" ;;
             workflow_dispatch:*) echo run=true >> "$GITHUB_OUTPUT" ;;
-            schedule:*:'17 0 * * *'|schedule:*:'47 1 * * *'|schedule:*:'17 3 * * *') python3 scripts/ci_intake_backup.py >> "$GITHUB_OUTPUT" ;;
+            schedule:*:'17 22 * * *'|schedule:*:'47 23 * * *'|schedule:*:'17 1 * * *') python3 scripts/ci_intake_backup.py >> "$GITHUB_OUTPUT" ;;
             schedule:*:'17 11 * * *') echo run=true >> "$GITHUB_OUTPUT" ;;
             *) echo run=false >> "$GITHUB_OUTPUT" ;;
           esac

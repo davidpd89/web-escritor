@@ -45,7 +45,7 @@ CADA_S = 60
 # Relojes (cron de reading-catalogue-sync.yml) tras los que esta noche queda otro -> hora UTC (h, m) de ese otro.
 # El último no difiere nunca. tests/test_main_verde.py comprueba que son todos los crons del workflow menos el último
 # y que cada valor es el cron siguiente.
-RELOJ_CON_SIGUIENTE = {'17 0 * * *': (1, 47), '47 1 * * *': (3, 17)}
+RELOJ_CON_SIGUIENTE = {'17 22 * * *': (23, 47), '47 23 * * *': (1, 17)}
 ESPERA_CON_SIGUIENTE_MIN = 15
 DIFERIDA = 'carga-diferida.json'     # en $RUNNER_TEMP; noche.py cerrar la apunta `aplazado`
 
@@ -63,7 +63,13 @@ def queda_otro_reloj(entorno, ahora=None):
     if siguiente is None:
         return False
     ahora = ahora or datetime.now(timezone.utc)
-    return (ahora.hour, ahora.minute) < siguiente
+    return minuto_de_noche(ahora.hour, ahora.minute) < minuto_de_noche(*siguiente)
+
+
+def minuto_de_noche(hora, minuto):
+    """Minutos UTC en el orden de la noche: la carga empieza a las 22:17 UTC (21/12) y cruza la medianoche, así que
+    las 01:17 van después de las 23:47 y no antes."""
+    return ((hora + 24) if hora < 12 else hora) * 60 + minuto
 
 
 def diferir(motivo, entorno, imprimir):
