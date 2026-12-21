@@ -71,6 +71,8 @@ MAX_FALLIDOS = 3             # cargas fallidas por noche: con 3, ni relojes ni r
 # sino un cupo propio, para que una caída de GitHub de madrugada no agote la noche (r31, 02/12; patrón de Airflow:
 # reintentos de infraestructura aparte). El cupo y HORA_FIN acotan un corte que se repitiera siempre.
 MAX_CORTES = 6
+# La de mediodía (cron 11:17 UTC, David 21/12) carga como una manual: las novedades del día no esperan a la noche.
+CARGAN_SIEMPRE = ('manual', 'mediodia')
 DESPACHADOS = ('cadena', 'reintento')  # cargan si su pendiente sigue en el libro; manual carga siempre
 DETERMINISTA = 'determinista'  # clase de un fallo que se repite igual con el mismo código (un test concreto)
 # Lo que decide si una carga falla es todo lo que la carga lee de main: código, pero también datos, esquemas y
@@ -248,8 +250,8 @@ def abrir(libro, now, run, intento, sha, motivo, codigo=None):
         if ajeno.get('resultado') == 'en_curso' and (ajeno.get('run'), ajeno.get('intento')) != (run, intento):
             ajeno.update(fin=iso(now), resultado='fallido', clase='corte')
     pendientes = [i for i in noche['intentos'] if i.get('resultado') == 'pendiente']
-    if motivo == 'manual':
-        cargar, porque = True, 'carga manual'
+    if motivo in CARGAN_SIEMPRE:
+        cargar, porque = True, f'carga {motivo}'
     elif (firma := repetiria(resumen(noche, now)['ultimo_juzgable'], codigo)):
         # Antes que la cadena o un despacho desalojado: con el mismo código, cualquiera de ellos repetiría el fallo.
         cargar, porque = False, (f'la última carga cayó en {firma} con este mismo código: repetirla daría el mismo '
