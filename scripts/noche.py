@@ -52,7 +52,7 @@ import json
 import os
 import subprocess
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -90,7 +90,10 @@ MAX_DEGRADADAS = 2           # cargas degradadas en lo esencial por noche: despu
 
 
 def dia(now: datetime) -> str:
-    return now.astimezone(MADRID).date().isoformat()
+    """La noche a la que pertenece `now`, con la fecha de Madrid en que acaba: la carga empieza a las 23:17 (21/12) y
+    una de las 23 y otra de las 01 son la misma noche; la de mediodía cuenta con la noche que acaba ese día."""
+    madrid = now.astimezone(MADRID)
+    return (madrid + timedelta(days=1) if madrid.hour >= HORA_INICIO else madrid).date().isoformat()
 
 
 def iso(now: datetime) -> str:
@@ -189,7 +192,7 @@ def toca_reintento(libro: dict | None, now: datetime, run: int | None = None, in
     """Tras una carga fallida (ya cerrada en el libro): un reintento si es de noche, no se llegó al tope, esta carga
     consta como fallida (no un paso posterior que falló tras publicar ni un cierre que no llegó a escribirse) y no
     hay otro despacho pendiente. Corre con el turno: un en_curso ajeno está muerto y no cuenta."""
-    if now.astimezone(MADRID).hour >= HORA_FIN:
+    if de_dia(now):  # desde las 23:17 (21/12) la noche empieza antes de medianoche: las 23:30 también son de noche
         return False, 'ya no es de noche'
     r = resumen(libro, now)
     if run is not None:
@@ -233,7 +236,7 @@ def toca_cadena(libro: dict | None, now: datetime, aceptados: int, guardadas: in
 
     `consulta_pendiente`: el lote salió de datos guardados, no de las fuentes; la noche aún debe su consulta aunque
     no trajera altas (21/11: un punto de guardado ya publicado gastó el turno y entraron 0 libros)."""
-    if now.astimezone(MADRID).hour >= HORA_FIN:
+    if de_dia(now):  # desde las 23:17 (21/12) la noche empieza antes de medianoche: las 23:30 también son de noche
         return False, 'ya no es de noche'
     if aceptados <= 0 and guardadas <= 0 and not consulta_pendiente:
         return False, 'el lote no trajo libros nuevos ni quedan ramas guardadas'

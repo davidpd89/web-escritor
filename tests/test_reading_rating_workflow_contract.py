@@ -40,8 +40,8 @@ class RatingWorkflowContract(unittest.TestCase):
     def test_daily_sync_has_optional_credentials_and_no_extra_workflow(self):
         yaml = (ROOT / ".github/workflows/reading-catalogue-sync.yml").read_text(encoding="utf-8")
         # Una sola carga nocturna (06/11: los 8 cron diarios ocupaban Actions de día); se encadena hasta las 06.
-        self.assertIn("cron: '17 0 * * *'", yaml)
-        self.assertIn("schedule:*:'17 0 * * *'|schedule:*:'47 1 * * *'|schedule:*:'17 3 * * *') python3 scripts/ci_intake_backup.py", yaml)
+        self.assertIn("cron: '17 22 * * *'", yaml)
+        self.assertIn("schedule:*:'17 22 * * *'|schedule:*:'47 23 * * *'|schedule:*:'17 1 * * *') python3 scripts/ci_intake_backup.py", yaml)
         # Más dos respaldos que solo cargan si esa noche no hubo carga (07/11: el de las 00:17 no saltó).
         # Y la de mediodía (David, 21/12), que carga siempre: las novedades del día no esperan a la noche.
         self.assertEqual(yaml.count("- cron:"), 4)
