@@ -1361,8 +1361,7 @@ const readingOffers = (() => {
     const refreshDay = () => { const day = today(); if (day === renderedDay) return; renderedDay = day; apply(false); };
     setInterval(refreshDay, 30000); document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshDay(); }); window.addEventListener('focus', refreshDay);
     // Lo marcado mientras cargaba el índice vale igual que tras cargar: una casilla de formato entra en su vista.
-    // Si el primer gesto despertó la hidratación no había secciones aparte guardadas (se hidrata ya con ellas): se puede guardar.
-    if (touched && !location.hash.slice(1)) { apartReady = true; const before = lastPath; fitMode(); currentPage = 1; pushNext = Boolean(formatRoutes['']) && routeOf(values()) !== before; apply(); pushNext = false; } else restore();
+    if (touched && !location.hash.slice(1)) { const before = lastPath; fitMode(); currentPage = 1; pushNext = Boolean(formatRoutes['']) && routeOf(values()) !== before; apply(); pushNext = false; } else restore();
   }
   setupQuiz();
 
