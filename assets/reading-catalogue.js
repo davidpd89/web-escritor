@@ -141,6 +141,30 @@ const readingOffers = (() => {
   const fmt = n => String(n).split('').map((c, i, a) => (i && (a.length - i) % 3 === 0 ? '.' : '') + c).join(''), noun = n => fmt(n) + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
 
   const staticNav = root.querySelector('[data-catalogue-static-pagination]');
+  // Página 1 con filtros (QA-01, 21/12): el paginador estático llevaba a /pagina/N/, el listado completo sin filtros, y el
+  // total saltaba de la vista por defecto (sin Manuales) al catálogo entero. Con JS, el número pasa a #pagina=N: hidrata
+  // y pagina la misma vista. Sin JS y para buscadores, los enlaces siguen siendo las páginas estáticas.
+  if (staticNav && !/^(ebook|audiolibro|genero)$/.test(root.dataset.catalogueFormatPage || '') && location.pathname === BASE && root.querySelector('[data-catalogue-filters]')) {
+    const goPage = n => {
+      const hash = new URLSearchParams(location.hash.slice(1));
+      if (n > 1) hash.set('pagina', String(n)); else hash.delete('pagina');
+      location.hash = hash.toString();
+    };
+    staticNav.addEventListener('click', event => {
+      const link = event.target.closest?.('a[href]');
+      if (!link || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const url = new URL(link.href, location.href), m = url.pathname.slice(BASE.length).match(/^pagina\/([1-9]\d*)\/$/);
+      if (url.origin !== location.origin || !(m || url.pathname === BASE)) return;
+      event.preventDefault(); goPage(m ? Number(m[1]) : 1);
+    }, true);
+    staticNav.addEventListener('submit', event => {
+      const jump = event.target.closest?.('form[data-catalogue-jump]');
+      if (!jump) return;
+      event.preventDefault(); event.stopImmediatePropagation();
+      const input = jump.querySelector('input'), raw = input?.value.trim() || '';
+      goPage(/^\d+$/.test(raw) ? Math.max(1, Number(raw)) : 1);
+    }, true);
+  }
 
   // Vista Kindle o Audiolibros (/recomendaciones/kindle/, 20/12): sus tarjetas son un subconjunto del catálogo, así que
   // la hidratación lee todas las páginas, también la primera (BASE), y conserva las tarjetas ya pintadas.
