@@ -48,6 +48,15 @@ class AmazonAuditTests(unittest.TestCase):
         self.assertEqual(page_synopsis(PAGE), '')
         self.assertEqual(audit_book({**BOOK}, lambda url: PAGE, '2026-11-03')['sinopsis_amazon'], '')
 
+    def test_empty_description_block_never_swallows_what_follows(self):
+        # Ficha sin descripción (21/12): el bloque está vacío y detrás viene el carrusel de detalles.
+        empty = '<div id="bookDescription_feature_div" class="celwidget"><div class="a-row"></div></div>'
+        carousel = ('<div id="rich_product_information"><span>Informar de un problema con este producto</span>'
+                    '<span>Diapositiva anterior de detalles del producto</span></div><div id="detailBullets_feature_div">')
+        self.assertEqual(page_synopsis(PAGE + empty + carousel), '')
+        self.assertEqual(page_synopsis(PAGE + DESCRIPTION + carousel).count('Informar'), 0)
+        self.assertEqual(page_synopsis(PAGE + '<div id="bookDescription_feature_div"><p>cortada'), '')
+
     def test_amazon_synopsis_reaches_only_books_without_one_and_stays_out_of_the_register(self):
         with tempfile.TemporaryDirectory() as tmp:
             tree = Path(tmp)
@@ -93,8 +102,12 @@ class AmazonAuditTests(unittest.TestCase):
                  {'id': 'leido', 'estado': 'publicado', 'fecha_publicacion': '2026-11-03'},
                  {'id': 'con', 'estado': 'publicado', 'sinopsis_breve': 'x'}]
         records = {b: {'fecha': '2026-11-02', 'estado': 'ok'} for b in ('viejo', 'cerca', 'con')}
-        records['leido'] = {'fecha': '2026-11-02', 'estado': 'ok', 'sinopsis_amazon': ''}
-        self.assertEqual([b['id'] for b in audit.due({'libros': books}, records, now)], ['cerca', 'viejo'])
+        records['leido'] = {'fecha': '2026-11-02', 'estado': 'ok', 'sinopsis_amazon': '', 'sinopsis_v': 2}
+        # Leído con el extractor viejo (v1 guardaba el carrusel de detalles): se vuelve a leer.
+        books.append({'id': 'v1', 'estado': 'publicado', 'fecha_publicacion': '2026-11-03'})
+        records['v1'] = {'fecha': '2026-11-02', 'estado': 'ok', 'sinopsis_amazon': 'Informar de un problema'}
+        self.assertEqual([b['id'] for b in audit.due({'libros': books}, records, now)], ['v1', 'cerca', 'viejo'])
+        self.assertEqual(audit.apply_synopsis(dict(books[-1]), {**records['v1'], 'asin': 'X'}), 0)
 
     def test_book_without_formats_is_found_by_its_isbn10_and_completed(self):
         book = {**BOOK}

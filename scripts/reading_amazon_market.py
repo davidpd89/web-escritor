@@ -1214,14 +1214,39 @@ def page_rating(document):
     return {'puntuacion':value,'numero_valoraciones':total} if 1<=value<=5 and total>0 else None
 
 
+# Versión del extractor de sinopsis: lo leído con otra versión se vuelve a leer y nunca se aplica (la v1 guardaba el
+# carrusel de detalles cuando la ficha no tenía descripción).
+SINOPSIS_V=2
+DIV_TAG=re.compile(r'<(/?)div\b[^>]*?(/?)>',re.I)
+
+
+def element_inner(document,element_id):
+    """HTML de dentro del <div id=element_id>, cortado en SU cierre (cuenta el anidamiento); '' si no está.
+    Cortar en «el siguiente cierre que aparezca» se tragaba lo que venía después cuando el bloque estaba vacío: con
+    una ficha sin descripción, la sinopsis guardada era el carrusel de detalles («Informar de un problema…», 15 de
+    28 registros del 21/12)."""
+    start=re.search(r'<div\b[^>]*\bid="'+re.escape(element_id)+r'"[^>]*>',document)
+    if not start:
+        return ''
+    depth=1
+    for tag in DIV_TAG.finditer(document,start.end()):
+        if tag.group(2):
+            continue
+        depth+=-1 if tag.group(1) else 1
+        if not depth:
+            return document[start.end():tag.start()]
+    return ''  # sin cierre: página cortada, mejor nada que lo que siga
+
+
 def page_synopsis(document):
     """Descripción del libro en la ficha (`bookDescription_feature_div`), en párrafos de texto plano; '' si no hay.
     Las altas que llegan por la API de Amazon no traen sinopsis (Creators no la devuelve) y la ficha sí."""
-    block=re.search(r'id="bookDescription_feature_div"(.*?)(?:<div class="a-expander-header|</noscript>|id="detailBullets)',document,re.S)
+    block=element_inner(document,'bookDescription_feature_div')
     if not block:
         return ''
-    body=re.sub(r'(?is)<(script|style)\b.*?</\1>','',block.group(1))
-    body=re.sub(r'(?i)<br\s*/?>|</p>|</div>','\n\n',body.split('>',1)[-1])
+    block=block.split('<div class="a-expander-header',1)[0]
+    body=re.sub(r'(?is)<(script|style|noscript)\b.*?</\1>','',block)
+    body=re.sub(r'(?i)<br\s*/?>|</p>|</div>','\n\n',body)
     paragraphs=[' '.join(html.unescape(re.sub(r'<[^>]+>',' ',part)).split()) for part in body.split('\n\n')]
     return '\n\n'.join(p for p in paragraphs if p)
 
@@ -1271,7 +1296,7 @@ def audit_book(book,fetch,day):
         if audible:
             ficha['precios']['audiolibro']=audible
     return {**record,'estado':'ok','portada_amazon':page_cover_url(document),**({'valoracion':rating} if rating else {}),
-            'sinopsis_amazon':synopsis,**({'ficha':ficha} if ficha else {})}
+            'sinopsis_amazon':synopsis,'sinopsis_v':SINOPSIS_V,**({'ficha':ficha} if ficha else {})}
 
 
 def page_is_captcha(document):
