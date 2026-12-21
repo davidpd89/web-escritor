@@ -1,13 +1,8 @@
 name: JS lint
 
 on:
-  # ADR 0003: en la PR solo si cambia el propio linter; el JS del sitio lo comprueba la puerta previa local
-  # (scripts/check-js-lint.py) antes del push y este workflow tras fusionar.
-  pull_request:
-    paths:
-      - 'eslint.config.mjs'
-      - 'scripts/check-js-lint.py'
-      - '.github/workflows/js-lint.yml'
+  # ADR 0009: en la PR solo escuchan los 4 workflows de pr.workflows. El JS del sitio lo comprueba la puerta previa
+  # local (scripts/check-js-lint.py) antes del push y este workflow tras fusionar.
   push:
     branches: [main]
     paths:
@@ -23,8 +18,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
+  group: ${{ github.workflow }}-${{ (github.event_name == 'push' && github.ref) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 
 jobs:
   eslint:
