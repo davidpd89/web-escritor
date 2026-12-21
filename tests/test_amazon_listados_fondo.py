@@ -1,0 +1,112 @@
+"""Fondo de catálogo del barredor de listados (scripts/amazon_listados.py): todo Amazon por departamentos hasta las
+hojas, sin corte de fecha, en ciclos; con páginas sintéticas y sin red."""
+import gzip
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import amazon_listados as al  # noqa: E402
+from test_amazon_listados import LectorFalso, isbn13_de, pagina, tarjeta  # noqa: E402
+
+HOY = '2026-12-21'
+RAIZ = [{'nombre': 'Libros', 'nodo': al.BOOKS_NODE}, {'nombre': 'Arte', 'nodo': '11'},
+        {'nombre': 'Fantasía', 'nodo': '12'}]
+
+
+class Arbol(unittest.TestCase):
+    def test_registra_nombres_y_padres(self):
+        estado = {}
+        self.assertEqual(al.registrar(estado, al.BOOKS_NODE, pagina([], departamentos=RAIZ)), ['11', '12'])
+        hijo = [{'nombre': '‹ Libros', 'nodo': al.BOOKS_NODE}, {'nombre': 'Fantasía', 'nodo': '12'},
+                {'nombre': 'Épica', 'nodo': '121'}]
+        self.assertEqual(al.registrar(estado, '12', pagina([], departamentos=hijo)), ['121'])
+        self.assertEqual(estado['arbol']['121'], {'nombre': 'Épica', 'padre': '12'})
+        self.assertEqual(estado['arbol'][al.BOOKS_NODE], {'nombre': 'Libros', 'padre': None})
+        self.assertEqual(estado['arbol']['12']['padre'], al.BOOKS_NODE)
+
+
+class Ciclo(unittest.TestCase):
+    def test_baja_hasta_las_hojas_sin_corte_y_vuelve_a_empezar(self):
+        estado = {}
+        fondo = al.preparar_fondo(estado, HOY)
+        self.assertEqual(fondo['ciclo'], 1)
+        self.assertEqual(al.siguiente(fondo), (al.BOOKS_NODE, 1))
+        self.assertEqual(al.avanzar(estado, al.BOOKS_NODE, pagina([tarjeta('842222222')], departamentos=RAIZ), HOY,
+                                    fondo=True), 'partido')
+        self.assertEqual(al.siguiente(fondo), ('11', 1))
+        # Una hoja con libros viejos no corta: el fondo no tiene fecha límite.
+        viejo = pagina([tarjeta('843333333', '1 de enero de 1999')], departamentos=RAIZ)
+        self.assertEqual(al.avanzar(estado, '11', viejo, HOY, fondo=True), 'sigue')
+        ultima = pagina([tarjeta('844444444', '1 de enero de 1990')], 2, 2, False, departamentos=RAIZ)
+        self.assertEqual(al.avanzar(estado, '11', ultima, HOY, fondo=True), 'fin')
+        self.assertEqual(al.avanzar(estado, '12', pagina([tarjeta('845555555')], 1, 1, False), HOY, fondo=True), 'fin')
+        self.assertIsNone(al.siguiente(fondo))
+        otra = al.preparar_fondo(estado, '2027-01-10')
+        self.assertEqual((otra['ciclo'], sorted(otra['trozos'])), (2, ['11', '12']))
+        # El barrido de novedades sigue con su propio árbol: no hereda las hojas del fondo.
+        self.assertEqual(al.hojas(al.preparar(estado, HOY)), [al.BOOKS_NODE])
+
+
+class Barredor(unittest.TestCase):
+    def test_tras_las_novedades_sigue_el_fondo(self):
+        conocido = isbn13_de('846666666')
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            with patch.object(al, 'ESTADO', d / 'estado.json'), patch.object(al, 'SALIDA', d / 'l.json'), \
+                    patch.object(al, 'FONDO', d / 'fondo.jsonl'):
+                lector = LectorFalso([
+                    pagina([tarjeta('842222222')], 1, 1, False),  # novedades: un trozo de una página
+                    pagina([], departamentos=RAIZ[:2]),  # fondo: la raíz se parte en «Arte»
+                    pagina([tarjeta('846666666', '1 de enero de 2001'), tarjeta('847777777', '2 de enero de 2001')],
+                           1, 1, False),
+                ])
+                barredor = al.Barredor(lector, extractor='js', pausa=(0, 0), fondo=True)
+                barredor.conocidos = {conocido}
+                self.assertEqual([barredor.turno(HOY) for _ in range(3)], ['fin', 'partido', 'fin'])
+                self.assertTrue(barredor.pendiente(HOY))
+                listado = json.loads((d / 'l.json').read_text(encoding='utf-8'))
+                # Al listado publicado van las novedades y lo del catálogo; el resto del fondo, solo a fondo.jsonl.
+                self.assertEqual(sorted(listado), sorted([isbn13_de('842222222'), conocido]))
+                fondo = al.leer_fondo(d / 'fondo.jsonl')
+                self.assertEqual(len(fondo), 2)
+                self.assertEqual(fondo[conocido]['nodos'], ['11'])
+
+    def test_leer_fondo_une_departamentos_y_se_salta_lineas_rotas(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'fondo.jsonl'
+            path.write_text('\n'.join([json.dumps(['9781', {'visto': '2026-12-01', 'nodos': ['11'], 'precio_centimos': 900}]),
+                                       '["9781", {"visto": "2026-12-2',
+                                       json.dumps(['9781', {'visto': '2026-12-20', 'nodos': ['12'], 'precio_centimos': 950}])])
+                            + '\n', encoding='utf-8')
+            filas = al.compactar_fondo(path)
+            self.assertEqual(filas['9781'], {'visto': '2026-12-20', 'nodos': ['11', '12'], 'precio_centimos': 950})
+            self.assertEqual(len(path.read_text(encoding='utf-8').splitlines()), 1)
+
+    def test_subir_fondo_crea_la_release_y_sustituye_el_fichero(self):
+        llamadas = []
+
+        class Hecho:
+            def __init__(self, code):
+                self.returncode = code
+
+        def run(cmd, **kw):
+            llamadas.append(cmd[:3])
+            return Hecho(1 if cmd[:3] == ['gh', 'release', 'view'] else 0)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'fondo.jsonl'
+            path.write_text(json.dumps(['9781', {'visto': HOY}]) + '\n', encoding='utf-8')
+            with patch.object(al.subprocess, 'run', side_effect=run):
+                self.assertEqual(al.subir_fondo(path), 1)
+            with gzip.open(Path(tmp) / 'fondo.jsonl.gz', 'rt', encoding='utf-8') as f:
+                self.assertIn('9781', f.read())
+        self.assertEqual(llamadas, [['gh', 'release', 'view'], ['gh', 'release', 'create'], ['gh', 'release', 'upload']])
+
+
+if __name__ == '__main__':
+    unittest.main()

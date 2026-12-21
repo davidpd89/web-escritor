@@ -122,6 +122,8 @@ def loop(args, fetch=fetch_amazon_page, barredor=None):
             try:
                 git('fetch', '-q', 'origin', 'main')
                 data, loaded = catalogue_store.from_git(ROOT, 'origin/main'), time.time()
+                if barredor is not None:  # las filas del fondo de libros del catálogo se publican (precios, opiniones)
+                    barredor.conocidos = {b.get('isbn13') for b in data.get('libros') or [] if b.get('isbn13')}
             except (subprocess.CalledProcessError, ValueError) as exc:
                 print(f'Catálogo sin refrescar: {exc}', flush=True)
                 if data is None:
@@ -344,6 +346,8 @@ def main(argv=None):
     ru.add_argument('--publish-at', type=int, nargs='*', default=[18], help='horas de Madrid a las que publicar')
     ru.add_argument('--sin-listados', dest='listados', action='store_false',
                     help='solo fichas, sin el barredor de listados (scripts/amazon_listados.py)')
+    ru.add_argument('--sin-fondo', dest='fondo', action='store_false',
+                    help='listados solo de novedades, sin seguir con el fondo de catálogo')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
     if args.cmd == 'run':
@@ -352,7 +356,7 @@ def main(argv=None):
         import amazon_edge
         import amazon_listados
         try:
-            loop(args, amazon_edge.fetch, amazon_listados.Barredor(amazon_edge.lector()) if args.listados else None)
+            loop(args, amazon_edge.fetch, amazon_listados.Barredor(amazon_edge.lector(), fondo=args.fondo) if args.listados else None)
         finally:
             amazon_edge.cerrar()
     else:
