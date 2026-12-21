@@ -116,6 +116,8 @@ try {
     page.on('pageerror',error=>errors.push(error.message));
     await page.clock.install({time:new Date('2026-10-21T10:00:00Z')});
     await context.route('**/recomendaciones/',r=>r.fulfill({contentType:'text/html',body:fixture.catalogues[100].html}));
+    // Al marcar terror la URL pasa a /recomendaciones/generos/terror/ y la recarga debe recibir el mismo catálogo del fixture.
+    await context.route(/\/recomendaciones\/generos\/[a-z0-9-]+\/$/,r=>r.fulfill({contentType:'text/html',body:fixture.catalogues[100].html}));
     for (const [path, body] of Object.entries(fixture.catalogues[100].pages)) await context.route('**'+path,r=>r.fulfill({contentType:'text/html',body}));
     await context.route('**/assets/reading-market.json',r=>r.fulfill({json:{schema_version:1,offers:[],ratings:[]}}));
     await page.goto(base+'/recomendaciones/',{waitUntil:'networkidle'});
