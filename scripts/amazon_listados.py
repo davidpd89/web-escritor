@@ -11,12 +11,22 @@ hasta que las fechas caen por debajo de hoy − FRESH_BACK (lo futuro, aunque se
 trozo llega al tope de páginas de Amazon sin alcanzar ese corte, se parte en los departamentos hijos que muestra su
 propio panel de filtros y al día siguiente se recorren ellos. El estado vive en `.local/amazon-listados/`.
 
+Fondo de catálogo (`fondo=True`): cuando el barrido de novedades del día termina, el barredor sigue con todo
+Amazon, sin corte de fecha. Baja por el árbol de departamentos hasta las hojas (en la página 1 de un departamento
+con hijos se pasa a los hijos: así cada libro queda en su categoría más fina) y recorre cada hoja del más nuevo al
+más viejo. Al terminar el árbol empieza otro ciclo: es el barrido de mantenimiento (precios, opiniones, formatos).
+Cada fila va a `fondo.jsonl` (todas, sin olvidar ninguna; se sube una vez al día como `fondo.jsonl.gz` a la release
+`amazon-fondo`); las de libros del catálogo y las novedades van además al listado que se publica en la rama. El
+árbol de categorías con sus nombres se publica aparte (`amazon-categorias.json`) para cruzarlo con las nuestras.
+
 Sin cupo propio: si Amazon pide captcha, el bucle que lo llama (scripts/reading-amazon-audit.py) espera.
 """
 from __future__ import annotations
 
+import gzip
 import json
 import random
+import subprocess
 import re
 import sys
 import time
@@ -35,6 +45,9 @@ LOCAL = ROOT / '.local/amazon-listados'
 ESTADO = LOCAL / 'estado.json'
 SALIDA = LOCAL / 'amazon-listados.json'
 NOMBRE = 'amazon-listados.json'  # en la rama catalogo-estado (scripts/catalogo_estado.py, AJENOS)
+FONDO = LOCAL / 'fondo.jsonl'  # todas las filas del fondo de catálogo, una por línea; se compacta al subir
+CATEGORIAS = 'amazon-categorias.json'  # árbol de departamentos de Libros: nodo -> nombre y padre
+RELEASE = 'amazon-fondo'  # release de GitHub con el fondo comprimido (sin historial: se sustituye cada día)
 EXTRACTOR = Path(__file__).with_name('amazon_listados_extraer.js')
 CASTELLANO = '15428535031'  # p_n_feature_browse-bin «Español» en Libros de amazon.es
 FRESH_BACK = 7  # días hacia atrás que aún cuentan como novedad: como semillas_fechas
@@ -128,7 +141,8 @@ def libros(datos, nodo, hoy):
 
 
 def hojas(estado):
-    """Trozos que se recorren: la raíz, o los hijos en los que se partió, hasta abajo."""
+    """Trozos que se recorren: la raíz, o los hijos en los que se partió, hasta abajo. `estado` es el estado entero
+    (novedades) o su rama `fondo`: cada uno tiene su propio árbol de partidos."""
     partidos = estado.get('partidos', {})
     pila, salida = [BOOKS_NODE], []
     while pila:
@@ -156,18 +170,57 @@ def siguiente(estado):
     return None
 
 
-def avanzar(estado, nodo, datos, hoy):
-    """Mueve el trozo tras leer su página. Devuelve lo que pasó: 'captcha', 'vacia', 'fin', 'partido' o 'sigue'."""
+def preparar_fondo(estado, hoy):
+    """Rama `fondo` del estado: sigue donde se quedó (no se reinicia cada día). Con el árbol entero leído, empieza
+    otro ciclo desde las hojas ya conocidas: el de mantenimiento."""
+    fondo = estado.setdefault('fondo', {})
+    if not fondo.get('trozos') or siguiente(fondo) is None:
+        fondo['ciclo'] = int(fondo.get('ciclo') or 0) + 1
+        fondo['inicio'] = hoy
+        fondo['trozos'] = {nodo: {'pagina': 1} for nodo in hojas(fondo)}
+    return fondo
+
+
+def registrar(estado, nodo, datos):
+    """Apunta en el árbol de categorías los departamentos del panel. Se baja desde la raíz, así que los antepasados
+    ya están: un departamento nuevo en el panel de `nodo` es hijo suyo."""
+    arbol = estado.setdefault('arbol', {})
+    arbol.setdefault(BOOKS_NODE, {'nombre': 'Libros', 'padre': None})
+    for d in datos.get('departamentos') or []:
+        hijo, nombre = d.get('nodo'), str(d.get('nombre') or '').lstrip('‹ ').strip()
+        if not hijo or not nombre:
+            continue
+        if hijo == nodo or hijo in arbol:
+            arbol.setdefault(hijo, {'nombre': nombre, 'padre': None})
+            if hijo == nodo and hijo != BOOKS_NODE:
+                arbol[hijo]['nombre'] = nombre
+            continue
+        arbol[hijo] = {'nombre': nombre, 'padre': nodo}
+    return [h for h, d in arbol.items() if d.get('padre') == nodo]
+
+
+def avanzar(estado, nodo, datos, hoy, fondo=False):
+    """Mueve el trozo tras leer su página. Devuelve lo que pasó: 'captcha', 'vacia', 'fin', 'partido' o 'sigue'.
+    Con `fondo`, el trozo es de la rama `fondo` (sin corte de fecha, y un departamento con hijos se parte ya en la
+    página 1 para que cada libro quede en su categoría más fina)."""
+    raiz, estado = estado, (estado['fondo'] if fondo else estado)
     trozo = estado['trozos'][nodo]
     if datos.get('captcha'):
         return 'captcha'  # el trozo se queda en la misma página: el bucle espera y vuelve
+    hijos = registrar(raiz, nodo, datos)
+    if fondo and int(trozo.get('pagina') or 1) == 1 and hijos:
+        estado.setdefault('partidos', {})[nodo] = hijos
+        trozo['hecho'] = 'partido'
+        for hijo in hijos:
+            estado['trozos'].setdefault(hijo, {'pagina': 1})
+        return 'partido'
     tarjetas = [t for t in datos.get('tarjetas') or [] if not t.get('patrocinado')]
     if not tarjetas:
         trozo['hecho'] = 'sin_resultados' if datos.get('sin_resultados') else 'vacia'
         return 'vacia'  # una página sin tarjetas ni aviso de Amazon es maqueta nueva: se cuenta, no se insiste hoy
     corte = (date.fromisoformat(hoy) - timedelta(days=FRESH_BACK)).isoformat()
     fechas = [f for f in (fecha_iso(t.get('fecha')) for t in tarjetas) if f]
-    if fechas and min(fechas) < corte:
+    if not fondo and fechas and min(fechas) < corte:
         trozo['hecho'] = 'corte'
         return 'fin'
     pagina = int(datos.get('pagina') or trozo['pagina'])
@@ -192,9 +245,10 @@ def avanzar(estado, nodo, datos, hoy):
     return 'partido'
 
 
-def fusionar(viejo, nuevo, hoy):
+def fusionar(viejo, nuevo, hoy, olvidar=True):
     """Une dos listados (el remoto y el local): de cada libro, la fila vista más tarde. Se olvida lo visto hace más de
-    GUARDAR_DIAS días cuya fecha también queda atrás: ya pasó por la cola de altas."""
+    GUARDAR_DIAS días cuya fecha también queda atrás: ya pasó por la cola de altas (el fondo, `olvidar=False`, no
+    olvida nada)."""
     limite = (date.fromisoformat(hoy) - timedelta(days=GUARDAR_DIAS)).isoformat()
     junto = dict(viejo)
     for isbn, fila in nuevo.items():
@@ -207,7 +261,57 @@ def fusionar(viejo, nuevo, hoy):
             if nodos:
                 junto[isbn] = dict(junto[isbn], nodos=nodos)
     return {isbn: fila for isbn, fila in sorted(junto.items())
-            if fila.get('visto', '') >= limite or (fila.get('fecha') or '') >= limite}
+            if not olvidar or fila.get('visto', '') >= limite or (fila.get('fecha') or '') >= limite}
+
+
+def leer_fondo(path=None):
+    """fondo.jsonl -> {isbn13: fila}, con la fila más reciente de cada libro y sus departamentos sumados."""
+    filas = {}
+    try:
+        with open(path or FONDO, encoding='utf-8') as f:
+            for linea in f:
+                try:
+                    isbn, fila = json.loads(linea)
+                except (ValueError, TypeError):
+                    continue  # una línea a medias (corte de luz a mitad de escritura) no tumba el resto
+                antes = filas.get(isbn)
+                if antes is not None:
+                    nodos = sorted(set(antes.get('nodos') or []) | set(fila.get('nodos') or []))
+                    fila = fila if fila.get('visto', '') >= antes.get('visto', '') else antes
+                    fila = dict(fila, nodos=nodos) if nodos else fila
+                filas[isbn] = fila
+    except OSError:
+        pass
+    return filas
+
+
+def compactar_fondo(path=None):
+    """Reescribe fondo.jsonl con una línea por libro; devuelve las filas."""
+    path = path or FONDO
+    filas = leer_fondo(path)
+    tmp = path.with_suffix('.tmp')
+    with open(tmp, 'w', encoding='utf-8') as f:
+        for isbn, fila in sorted(filas.items()):
+            f.write(json.dumps([isbn, fila], ensure_ascii=False, sort_keys=True) + '\n')
+    tmp.replace(path)
+    return filas
+
+
+def subir_fondo(path=None):
+    """Sube el fondo compactado y comprimido a la release `amazon-fondo` (sin historial: se sustituye). Si la release
+    no existe se crea, como prerelease y sin marcarla como la última."""
+    path = path or FONDO
+    filas = compactar_fondo(path)
+    gz = path.with_name('fondo.jsonl.gz')
+    with open(path, 'rb') as origen, gzip.open(gz, 'wb') as destino:
+        destino.write(origen.read())
+    if subprocess.run(['gh', 'release', 'view', RELEASE], cwd=ROOT, capture_output=True).returncode != 0:
+        subprocess.run(['gh', 'release', 'create', RELEASE, '--prerelease', '--latest=false', '--title',
+                        'Fondo de catálogo de Amazon', '--notes',
+                        'Todas las filas del barredor de listados (scripts/amazon_listados.py). Se sustituye cada día.'],
+                       cwd=ROOT, check=True, capture_output=True)
+    subprocess.run(['gh', 'release', 'upload', RELEASE, str(gz), '--clobber'], cwd=ROOT, check=True, capture_output=True)
+    return len(filas)
 
 
 def _leer(path, default):
@@ -227,8 +331,11 @@ def _escribir(path, data):
 class Barredor:
     """Lee una página de listado por turno; el bucle de la auditoría intercala estos turnos con las fichas."""
 
-    def __init__(self, lector, extractor=None, pausa=(1.5, 4.0)):
+    def __init__(self, lector, extractor=None, pausa=(1.5, 4.0), fondo=False):
         self.lector = lector  # amazon_edge.Lector (o un doble en los tests): cargar(url) y evaluar(js)
+        self.fondo = fondo  # seguir con el fondo de catálogo cuando las novedades del día terminan
+        self.conocidos = set()  # ISBN del catálogo (los pone el bucle): sus filas del fondo van al listado publicado
+        self.forzar = False
         self.extractor = extractor or EXTRACTOR.read_text(encoding='utf-8')
         self.pausa = pausa
         self.estado = _leer(ESTADO, {})
@@ -237,7 +344,7 @@ class Barredor:
         self.cambios = 0
 
     def pendiente(self, hoy):
-        return siguiente(preparar(self.estado, hoy)) is not None
+        return self.fondo or siguiente(preparar(self.estado, hoy)) is not None
 
     def leer(self, url):
         if getattr(self.lector, 'ws', True) is None:
@@ -256,16 +363,28 @@ class Barredor:
     def turno(self, hoy):
         """Lee la página que toca. Devuelve lo que pasó (ver `avanzar`) o None si no quedaba nada hoy."""
         preparar(self.estado, hoy)
-        paso = siguiente(self.estado)
+        paso, fondo = siguiente(self.estado), False
+        if paso is None and self.fondo:
+            paso, fondo = siguiente(preparar_fondo(self.estado, hoy)), True
         if paso is None:
             return None
         nodo, pagina = paso
         datos = self.leer(url_trozo(nodo, pagina))
-        resultado = avanzar(self.estado, nodo, datos, hoy)
+        resultado = avanzar(self.estado, nodo, datos, hoy, fondo=fondo)
         if resultado != 'captcha':
             filas, cuenta = libros(datos, nodo, hoy)
+            if fondo:
+                FONDO.parent.mkdir(parents=True, exist_ok=True)
+                with open(FONDO, 'a', encoding='utf-8') as f:
+                    f.writelines(json.dumps([isbn, fila], ensure_ascii=False, sort_keys=True) + '\n'
+                                 for isbn, fila in filas.items())
+                corte = (date.fromisoformat(hoy) - timedelta(days=FRESH_BACK)).isoformat()
+                filas = {isbn: fila for isbn, fila in filas.items()
+                         if isbn in self.conocidos or (fila.get('fecha') or '') >= corte}
+            elif siguiente(self.estado) is None:
+                self.forzar = True  # novedades del día leídas: se publican sin esperar la hora
             self.listado = fusionar(self.listado, filas, hoy)
-            self.cambios += len(filas)
+            self.cambios += len(filas) or (resultado == 'partido')
             dia = self.estado.setdefault('recuento', {})
             if dia.get('dia') != hoy:
                 dia.clear()
@@ -274,16 +393,30 @@ class Barredor:
                 dia[clave] = dia.get(clave, 0) + n
             _escribir(SALIDA, self.listado)
         _escribir(ESTADO, self.estado)
-        print(f'Listado {nodo} p{pagina}: {resultado}, {len(datos.get("tarjetas") or [])} tarjetas', flush=True)
+        print(f'Listado{" fondo" if fondo else ""} {nodo} p{pagina}: {resultado}, '
+              f'{len(datos.get("tarjetas") or [])} tarjetas', flush=True)
         return resultado
 
     def publicar(self, forzar=False):
         """Sube el listado a la rama catalogo-estado si hay cambios y toca (cada hora, o al acabar el barrido)."""
+        forzar, self.forzar = forzar or self.forzar, False
         if not self.cambios or (not forzar and time.time() - self.publicado < PUBLICAR_CADA):
             return False
         import catalogo_estado
         hoy = datetime.now(MADRID).date().isoformat()
         propio = self.listado
+        if self.estado.get('arbol'):
+            catalogo_estado.escribir(CATEGORIAS, (json.dumps(self.estado['arbol'], ensure_ascii=False, indent=1,
+                                                             sort_keys=True) + '\n').encode('utf-8'),
+                                     f'Categorías de Amazon {hoy}: {len(self.estado["arbol"])} departamentos')
+        if self.fondo and self.estado.get('fondo_subido') != hoy and FONDO.exists():
+            try:
+                n = subir_fondo()
+                self.estado['fondo_subido'] = hoy
+                _escribir(ESTADO, self.estado)
+                print(f'Fondo subido a la release {RELEASE}: {n} libros', flush=True)
+            except (OSError, subprocess.CalledProcessError) as exc:  # se reintenta en la próxima publicación
+                print(f'Fondo sin subir: {exc}', flush=True)
 
         def rehacer(remoto):
             try:

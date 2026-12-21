@@ -23,8 +23,14 @@ Decisión de arquitectura: [ADR 0011](decisiones/0011-amazon-fuentes-edge.md).
    en su categoría, relacionados. Primero los libros sin sinopsis y más cercanos a hoy.
 4. **Cambios:** cada pasada compara con lo guardado (`fusionar`): un libro nuevo entra en la cola de altas con su
    fecha; un precio o formato que cambia se actualiza; lo que no cambia no se toca.
-5. **Barrido completo 24 h (pendiente):** hoy el barredor solo baja hasta 7 días atrás. Para tener *todo* Amazon
-   guardado hace falta una segunda pasada por el fondo de catálogo, lenta y continua, en los huecos del día (§8).
+5. **Fondo de catálogo (todo Amazon, 24 h):** cuando las novedades del día terminan, el mismo barredor sigue con
+   todo Libros en castellano, sin corte de fecha: baja por el árbol de departamentos hasta las hojas (cada libro
+   queda en su categoría más fina) y recorre cada hoja del más nuevo al más viejo. Al acabar el árbol empieza otro
+   ciclo, que es el de mantenimiento (precios, opiniones, formatos, libros nuevos). Todo se guarda en
+   `.local/amazon-listados/fondo.jsonl` (una fila homogénea por libro, la misma que la de novedades) y se sube una
+   vez al día, comprimido, a la release `amazon-fondo`. Las filas de libros del catálogo y las novedades van además
+   a `amazon-listados.json` (rama `catalogo-estado`), y el árbol de categorías con nombres y padres a
+   `amazon-categorias.json`, para cruzarlo con las nuestras. `--sin-fondo` lo apaga.
 
 ## 2. Listado de búsqueda (`/s`, una página = ~16 libros)
 
@@ -130,7 +136,7 @@ Cada punto está también en `.ci/pendientes/formatos-precios/` con su prioridad
 5. Migas y departamentos → mapa a nuestras categorías y géneros.
 6. Sagas en orden (serie + A+).
 7. Relacionados: «comprados juntos» y «también vieron».
-8. Pasada por relevancia por departamento (para la insignia) y pasada lenta por el fondo de catálogo (todo Amazon).
+8. Pasada por relevancia por departamento (para la insignia). La pasada por el fondo de catálogo ya corre (§1.5).
 9. Botón «Añadir a la cesta de Amazon» (formulario de cesta de Afiliados: `gp/aws/cart/add.html` con ASIN y tag).
 10. Idioma, peso, dimensiones, ISBN-10, histograma, segunda mano.
 
