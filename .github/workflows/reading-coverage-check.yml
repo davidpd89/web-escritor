@@ -63,7 +63,8 @@ jobs:
           r = json.load(open('.ci/reading-intake/cobertura-cercana.json', encoding='utf-8'))
           sin = [d for d in r['fuera'] if d['situacion'] == 'sin_explicar']
           if sin:
-              print(f"Día {r['dia']}, ventana {r['ventana'][0]} a {r['ventana'][1]}: {r['libros']} libros, cobertura {r['cobertura']}.\n")
+              print(f"Día {r['dia']}, ventana {r['ventana'][0]} a {r['ventana'][1]}: {r['libros']} libros, cobertura {r['cobertura']} "
+                    f"(de lo que Amazon ya tiene: {r.get('cobertura_amazon')}).\n")
               print(f"Situación: {r['situacion']}\n")
               if not r.get('completo', True):
                   print(f"Informe parcial: parado por {r['parado_por']} tras {r['rondas']} rondas; "

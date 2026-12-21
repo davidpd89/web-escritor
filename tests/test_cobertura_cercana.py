@@ -159,8 +159,11 @@ class Clasificar(unittest.TestCase):
                          ('descartado', 'Amazon no lo tiene'))
         pend = {asin: {'motivo': 'aplazado por cupo de altas'}}
         self.assertEqual(cc.clasificar(isbn, set(), {}, pend, {}, '2026-11-14')[0], 'aplazado_por_cupo')
-        cola = {isbn: {'intentos': 1, 'siguiente': '2026-11-15'}}
+        cola = {isbn: {'intentos': 0, 'siguiente': '2026-11-14'}}
         self.assertEqual(cc.clasificar(isbn, set(), cola, {}, {}, '2026-11-14')[0], 'en_cola')
+        # Ya pedida sin respuesta de Amazon: aparte, no cuenta como hueco nuestro.
+        cola = {isbn: {'intentos': 1, 'siguiente': '2026-11-15'}}
+        self.assertEqual(cc.clasificar(isbn, set(), cola, {}, {}, '2026-11-14')[0], 'no_en_amazon_aun')
         self.assertEqual(cc.clasificar(isbn, set(), *vacio, '2026-11-14')[0], 'sin_explicar')
 
     def test_979_se_sigue_por_isbn13_y_cuarentena(self):

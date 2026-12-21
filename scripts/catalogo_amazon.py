@@ -709,6 +709,40 @@ def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=AUT
     return {'peticiones': used, 'autores': done, 'pendientes': len(turn) - done, 'nuevas': added, 'descartados': foreign, 'errores': errors}
 
 
+CERCA = 7   # días a cada lado de la fecha de salida en que una semilla se pide a diario
+
+
+def seed_release(row):
+    try:
+        return date.fromisoformat(row.get('fecha') or '')
+    except (TypeError, ValueError):
+        return None
+
+
+def seed_near(row, day):
+    """La semilla sale (o salió) a menos de CERCA días de `day`: es cuando Amazon suele dar de alta la ficha."""
+    release = seed_release(row)
+    return release is not None and abs((release - date.fromisoformat(day)).days) <= CERCA
+
+
+def seed_next(row, day):
+    """Día del siguiente intento de una semilla que Amazon no ha devuelto (ya con `intentos` sumado), o None si
+    toca descartarla. El calendario sigue a la fecha de salida (21/12: 128 libros del 21/12 esperaban al 05/01
+    porque el reintento ignoraba la fecha): antes de la ventana, el escalón normal sin pasar de su comienzo;
+    dentro (fecha ± CERCA), a diario y sin descartar; después, el escalón normal hasta agotarlo. Dentro o antes
+    de la ventana los intentos se quedan dos escalones por debajo del último: tras la salida aún quedan dos esperas."""
+    today, release = date.fromisoformat(day), seed_release(row)
+    if release is not None and today <= release + timedelta(days=CERCA):
+        row['intentos'] = min(row['intentos'], len(RETRY_DAYS) - 2)
+        start = release - timedelta(days=CERCA)
+        if today >= start:
+            return (today + timedelta(days=1)).isoformat()
+        return min(today + timedelta(days=RETRY_DAYS[row['intentos'] - 1]), start).isoformat()
+    if row['intentos'] > len(RETRY_DAYS):
+        return None
+    return (today + timedelta(days=RETRY_DAYS[row['intentos'] - 1])).isoformat()
+
+
 def por_isbn(prov, tag, day, out, budget, only_dated=False):
     """Semillas que tocan hoy, de 10 en 10 (getItems por ISBN-10 o búsqueda «isbn|isbn|…», ver `seed_batches`).
     Solo cuentan (y pasan al raw) los resultados cuyo ISBN se pidió: otra edición no da por encontrada la
@@ -717,7 +751,9 @@ def por_isbn(prov, tag, day, out, budget, only_dated=False):
     Amazon cambia cómo responde."""
     state = read_json(seeds_path(), {})
     queue = state.get('cola', {})
-    due = seed_order(queue, [isbn for isbn, row in queue.items() if row.get('siguiente', '') <= day
+    # Junto a su salida toca a diario aunque un calendario anterior la dejara para más tarde (ver `seed_next`).
+    due = seed_order(queue, [isbn for isbn, row in queue.items()
+                             if (row.get('siguiente', '') <= day or seed_near(row, day))
                              and (row.get('fecha') or not only_dated)], day)
     tomorrow = (date.fromisoformat(day) + timedelta(days=1)).isoformat()
     used, found, foreign, failed = 0, set(), 0, 0
@@ -772,12 +808,19 @@ def por_isbn(prov, tag, day, out, budget, only_dated=False):
                 crowded.append(isbn)
                 by_kind[kind]['desplazadas'] += 1
                 continue
+            if kind == 'getitems' and first and seed_near(row, day):
+                # Junto a su salida, el ISBN-10 puede no responder aún como ASIN y la búsqueda sí encontrarlo
+                # (21/12: 9788409902125 → B0HTJSFYK4): se repite hoy por búsqueda antes de gastar un intento.
+                crowded.append(isbn)
+                by_kind[kind]['repescadas'] += 1
+                continue
             row['intentos'] += 1
-            if row['intentos'] > len(RETRY_DAYS):
+            following = seed_next(row, day)
+            if following is None:
                 row['intentos'] -= 1
                 discard_seed(queue, isbn, day, 'Amazon no lo tiene')
             else:
-                row['siguiente'] = (date.fromisoformat(day) + timedelta(days=RETRY_DAYS[row['intentos'] - 1])).isoformat()
+                row['siguiente'] = following
     write_json(seeds_path(), state)
     return {'peticiones': used, 'debidas': len(due), 'encontradas': len(found), 'ajenos': foreign,
             'lotes_fallidos': failed, 'en_cola': len(queue),
