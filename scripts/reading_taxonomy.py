@@ -345,6 +345,51 @@ def collection_genre(title: str) -> str | None:
     return next((g for pattern, g in TITLE_GENRES if re.search(pattern, lowered)), None)
 
 
+# Departamentos de Libros de amazon.es (nombre normalizado) -> género propio, para lo que las reglas no cogen por
+# palabras («Romántica», «Cómics, manga y novelas gráficas»). Los paraguas que mezclan géneros (Fantasía y ciencia
+# ficción, Libros universitarios, LGBTQ+) no dan género ni por tabla ni por reglas: decide la rama más fina o el
+# resto del respaldo.
+DEPARTMENT_GENRES = {normalize_text(name): genre for name, genre in {
+    'Arte y fotografía': 'arte-y-diseno', 'Biografías, diarios y hechos reales': 'biografias-y-memorias',
+    'Calendarios y agendas': 'ocio-y-aficiones', 'Ciencias, tecnología y medicina': 'divulgacion-cientifica',
+    'Cómics, manga y novelas gráficas': 'comic-y-novela-grafica', 'Consulta': 'guias-y-referencia',
+    'Deportes y aire libre': 'ocio-y-aficiones', 'Derecho': 'derecho', 'Economía y empresa': 'economia-y-empresa',
+    'Guías de estudio y repaso': 'guias-y-referencia', 'Historia': 'historia',
+    'Hogar, manualidades y estilos de vida': 'ocio-y-aficiones', 'Cocina, bebida y hospitalidad': 'cocina',
+    'Humor': 'humor', 'Informática, internet y medios digitales': 'guias-y-referencia',
+    'Lengua, lingüística y redacción': 'guias-y-referencia', 'Libros de texto': 'guias-y-referencia',
+    'Literatura y ficción': 'narrativa', 'Erótica': 'romance', 'Policíaca, negra y suspense': 'misterio-y-thriller',
+    'Romántica': 'romance', 'Política': 'politica-y-actualidad', 'Religión': 'religion-y-espiritualidad',
+    'Salud, familia y desarrollo personal': 'desarrollo-personal', 'Sociedad y ciencias sociales': 'ensayo',
+    'Libros y guías de viaje': 'viajes',
+}.items()}
+DEPARTMENT_UMBRELLAS = {normalize_text(name) for name in (
+    'Fantasía y ciencia ficción', 'Libros universitarios y de estudios superiores', 'Libros LGBTQ+')}
+GENRE_RULES = tuple((pattern, ident) for pattern, ident, _name, kind in RULES if kind == 'genero')
+
+
+def department_genre(paths, genres=None) -> str | None:
+    """Género según las rutas de departamentos de Amazon del libro (`categorias_amazon`, «Infantil > Fantasía»).
+    Bajo Infantil o Juvenil cuenta la edad; si no, la rama más fina que diga un género, por tabla o por las reglas.
+    Con varias rutas gana el género más repetido, y a igualdad el de la ruta más fina (vienen ordenadas así).
+    `genres` limita a los géneros activos del catálogo."""
+    votes: dict[str, int] = {}
+    for path in paths or ():
+        parts = [normalize_text(p) for p in str(path).split(' > ') if p.strip()]
+        if not parts:
+            continue
+        found = ('infantil' if parts[0] in CHILD_ROOTS else 'narrativa-juvenil' if parts[0] in YOUTH_ROOTS else None)
+        for part in reversed(parts):
+            if found:
+                break
+            if part in DEPARTMENT_UMBRELLAS:
+                continue
+            found = DEPARTMENT_GENRES.get(part) or next((g for p, g in GENRE_RULES if re.search(p, part)), None)
+        if found and (genres is None or found in genres):
+            votes[found] = votes.get(found, 0) + 1
+    return max(votes, key=votes.get) if votes else None  # max se queda con el primero entre iguales
+
+
 READER_TYPES = ('genero', 'tematica', 'epoca', 'edad')
 AUTHOR_MIN = 2  # género del autor: al menos dos títulos suyos con género propio
 PUBLISHER_SHARE, PUBLISHER_MIN = 0.6, 3  # género del sello: mayoría clara y no un solo título
@@ -407,6 +452,9 @@ class GenreFallback:
             return None if topic in excluded else topic
         if (series := collection_genre(book.get('titulo') or '')) and series in self.genres:
             return None if series in excluded else series
+        # El departamento de Amazon donde los listados vieron el libro: lo dice la tienda, antes que el sello.
+        if (shop := department_genre(book.get('categorias_amazon'), self.genres)) and shop not in excluded:
+            return shop
         if own & self.ages and 'infantil' not in excluded:
             return 'infantil'
         # Lo que el mismo autor publica con género propio, y si no, lo que publica su sello.
