@@ -146,6 +146,18 @@ ficha por libro. Además, se parece a alguien que abre una página y la mira, no
     relevancia, no en el orden por fecha. Las tarjetas impresas con ASIN `B0…` no dan ISBN.
 - **Fase 4**: lector de páginas de autor. La biografía va a la cola de textos para traducirla y mejorarla, y la
   foto a la ficha de autor.
+  - Hecho el 21/12 (`scripts/amazon_autores.py`). La página `/stores/author/ID` trae en el HTML lo siguiente, sin
+    scroll:
+    - la biografía, en el tile `aboutAuthor`;
+    - la foto, en `og:image` de `amzn-author-media`;
+    - el total de libros;
+    - unos 70 libros con lo que cada tarjeta sabe: formato, ASIN de cada formato (bolsillo incluido), saga y
+      número, valoración, opiniones, precio, insignia de más vendido con su nodo, y portada.
+  - El bucle del Edge lector reparte el hueco entre fichas por turnos: una vez listado, otra vez autor.
+  - Los autores que nunca se han leído van primero. Después cada autor se relee al mes.
+  - Se publica en la rama catalogo-estado como `amazon-autores.json`.
+  - Pendiente: que `reading-author-texts.py` lea las biografías de ahí (`biografias()`) como `datos_conocidos`, y
+    que la foto y los libros entren en la ficha de autor y en el catálogo.
 - **Qué vigilar**:
   - Un cambio de maqueta rompe los selectores. Están en un único extractor por fuente, y un test de humo con un
     HTML guardado falla si un campo clave queda vacío.
