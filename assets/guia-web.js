@@ -86,10 +86,13 @@
       id: 'genero',
       ruta: /^\/recomendaciones\/generos\/[^/]+\/?$/,
       pasos: [
-        ['header.catalogue-author-hero', 'Este género', 'Qué tiene este género y cuántos libros suyos hay.'],
+        // Desde el 21/12 la página de cada género es el catálogo con el género ya marcado y lo editorial debajo.
+        ['[data-filter="q"]', 'Busca en este género', 'Escribe un título o un autor: la lista ya está filtrada por este género.'],
+        ['#catalogue-refine', 'Afina la búsqueda', 'El género ya está marcado. Añade formato, precio u otro género y se suman.'],
+        ['[data-catalogue-refine-toggle]', 'Filtros', 'Toca aquí para añadir formato, precio u otro género al que ya está marcado.'],
+        ['[data-catalogue-count]', 'Resultados', 'Cuántos libros del género quedan con tus filtros, de lo más nuevo a lo más antiguo.'],
+        ['section[aria-labelledby="genre-start"]', 'Por dónde empezar', 'Si el género es nuevo para ti, empieza por uno de estos.'],
         ['section[aria-labelledby="genre-upcoming"]', 'Próximos lanzamientos', 'Lo que sale pronto, empezando por lo más cercano. Útil para reservar.'],
-        ['section[aria-labelledby="genre-recent"]', 'Novedades', 'Lo que acaba de llegar a las librerías.'],
-        ['section[aria-labelledby="genre-latest"]', 'Más libros', 'Más libros del género, de los más nuevos a los más antiguos.'],
         ['section[aria-labelledby="genre-faq"]', 'Preguntas frecuentes', 'Dudas típicas sobre el género, resueltas en una línea.'],
       ],
     },
