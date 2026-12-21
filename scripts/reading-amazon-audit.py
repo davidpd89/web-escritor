@@ -23,7 +23,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import git_estado  # noqa: E402
 import gh_listas  # noqa: E402
 import push_rama  # noqa: E402
-from reading_amazon_market import audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, replace_cover  # noqa: E402
+from reading_amazon_market import SINOPSIS_V, audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
@@ -65,7 +65,7 @@ def due(data, records, now):
     primero): la API de Amazon no da la descripción y la ficha sí."""
     def last(b):
         r = records.get(b['id'])
-        if not r or (sin_sinopsis(b) and r.get('estado') == 'ok' and 'sinopsis_amazon' not in r):
+        if not r or (sin_sinopsis(b) and r.get('estado') == 'ok' and r.get('sinopsis_v') != SINOPSIS_V):
             return ''
         wait = AUDIT_AFTER if r.get('estado') in ('ok', 'otra_obra') else RETRY_AFTER
         return None if r['fecha'] > (now - wait).date().isoformat() else r['fecha']  # auditado hace poco: aún no
@@ -77,7 +77,7 @@ def due(data, records, now):
 
 def apply_synopsis(book, record):
     """Sinopsis de la ficha de Amazon para el libro que sigue sin ninguna; 1 si la pone."""
-    if record.get('estado') != 'ok' or not sin_sinopsis(book) or not record.get('asin'):
+    if record.get('estado') != 'ok' or not sin_sinopsis(book) or not record.get('asin') or record.get('sinopsis_v') != SINOPSIS_V:
         return 0
     textos = sinopsis_de(record.get('sinopsis_amazon') or '')
     if not textos:
@@ -184,7 +184,7 @@ def public_record(book, record):
     """Lo que se publica de la auditoría de un libro: la ficha de Amazon frente a lo que muestra la web (sin el
     texto de la sinopsis, que ya va en la ficha del libro)."""
     shown = [o['formato'] for o in book.get('formatos_compra', [])]
-    return {**{k: v for k, v in record.items() if k != 'sinopsis_amazon'}, 'mostrados': shown,
+    return {**{k: v for k, v in record.items() if k not in ('sinopsis_amazon', 'sinopsis_v')}, 'mostrados': shown,
             'faltan': [f for f in record['amazon'] if f not in shown], 'portada': cover_kind(book)}
 
 

@@ -1752,13 +1752,25 @@ def publisher_link(b):
 
 
 def amazon_destination(b):
-    """Verified product page (the edition's own format first), otherwise tagged ISBN search."""
-    printed = {o['formato']: o['url'] for o in purchase_formats(b)}
-    edition = next((printed[f] for f in (b.get('formato_edicion'), 'tapa-blanda', 'tapa-dura') if f in printed), None)
+    """Verified product page (the edition's own format first), otherwise tagged ISBN search.
+
+    Solo formatos que Amazon vende hoy (con precio) cuando hay alguno: el formato de la edición sin precio (agotado o
+    solo de otros vendedores, «1 opción a partir de…») mandaba el botón a una tapa dura que no se puede comprar
+    mientras la tarjeta enseñaba la tapa blanda con su precio (21/12, David). Sin ningún precio, o en preventa (su
+    formato aún puede no tener precio y ya se reserva), como antes."""
+    offers = purchase_formats(b)
+    out = (b.get('fecha_publicacion') or '9999') <= (HOY or b.get('fecha_actualizacion') or '')
+    priced = [o for o in offers if o.get('precio_centimos')] if out else []
+    usable = priced or offers
     own = b.get('url_amazon_afiliada')
+    if priced and amazon_asin(own) in {amazon_asin(o['url']) for o in offers if not o.get('precio_centimos')}:
+        own = None  # el enlace propio es el formato sin precio: va al que se vende
+    printed = {o['formato']: o['url'] for o in usable}
+    order = (b.get('formato_edicion'), 'tapa-blanda', 'tapa-dura') + (tuple(FORMATS) if priced else ())
+    edition = next((printed[f] for f in order if f in printed), None)
     # El sync renueva la URL de cada formato (detailPageURL de Amazon); si el enlace propio es el
     # mismo ASIN, se usa esa URL para que portada y botón del formato lleven al mismo sitio.
-    same = next((o['url'] for o in purchase_formats(b) if own and amazon_asin(o['url']) and amazon_asin(o['url']) == amazon_asin(own)), None)
+    same = next((o['url'] for o in usable if own and amazon_asin(o['url']) and amazon_asin(o['url']) == amazon_asin(own)), None)
     return amazon_es(same or own or edition or b.get('amazon_busqueda_isbn'))
 
 
