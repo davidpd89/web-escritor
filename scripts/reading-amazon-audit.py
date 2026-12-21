@@ -23,6 +23,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import git_estado  # noqa: E402
 import gh_listas  # noqa: E402
 import push_rama  # noqa: E402
+import amazon_listados_aplicar  # noqa: E402
 from reading_amazon_market import SINOPSIS_V, audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
@@ -195,7 +196,7 @@ def apply_ratings(tree, published, tag):
         rating, asin = record.get('valoracion'), record.get('asin')
         if record.get('estado') != 'ok' or not isinstance(rating, dict) or not asin:
             continue
-        start = datetime.fromisoformat(record['fecha']).replace(tzinfo=timezone.utc)
+        start = datetime.fromisoformat(record.get('valoracion_fecha') or record['fecha']).replace(tzinfo=timezone.utc)
         found[book['id']] = {'libro_id': book['id'], 'puntuacion': rating['puntuacion'],
                              'numero_valoraciones': rating['numero_valoraciones'], 'fuente': 'amazon',
                              'url': f'https://www.amazon.es/dp/{asin}?tag={tag}#customerReviews',
@@ -246,15 +247,20 @@ def apply_ficha(book, record):
     return puestos
 
 
-def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=None, today=None, covers=COVERS_PER_PUBLISH):
+def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=None, today=None, covers=COVERS_PER_PUBLISH,
+                  filas=None):
     """Lleva el registro al catálogo del árbol: formatos que faltan y portada real donde la nuestra es generada.
     La portada se decide por el libro tal como está en main, no por lo que decía el registro al auditarlo: antes
     de reconocer las tipográficas de la ingesta de Amazon, 1449 quedaron registradas como «editorial».
-    Con más portadas que el tope, primero las de los libros que salen o salieron más cerca de hoy."""
+    Con más portadas que el tope, primero las de los libros que salen o salieron más cerca de hoy.
+    `filas`: lo que los listados de Amazon vieron de cada ISBN (amazon_listados_aplicar); rellena lo que la ficha no
+    trae y cubre los libros que el lector aún no abrió."""
     if convert is None:
         from reading_intake_pipeline import amazon_cover_bytes as convert
     today = today or datetime.now(MADRID).date()
     data = catalogue_store.load(tree / 'data/reading-catalogue.json')
+    if filas:
+        records = amazon_listados_aplicar.combinar(records, filas, data['libros'])
     stats = {'formats_added': 0, 'covers_replaced': 0, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0}
     published = [(book, records[book['id']]) for book in data['libros']
                  if book.get('estado') == 'publicado' and records.get(book['id'])]
@@ -278,7 +284,8 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     stats['ratings'] = apply_ratings(tree, published, tag)
     public = {}
     for book, record in published:
-        public[book['id']] = public_record(book, record)
+        if record.get('fuente') != 'listado':  # el registro publicado es el de las fichas abiertas
+            public[book['id']] = public_record(book, record)
     catalogue_store.save(tree / 'data/reading-catalogue.json', data)
     write_json(tree / PUBLISHED, {'nota': 'Registro por libro de la ficha de Amazon frente a lo que muestra la web; '
                                           'lo escribe scripts/reading-amazon-audit.py.',
@@ -294,14 +301,14 @@ def load_module(name, rel):
 
 
 def publish():
-    records = read_json(RECORD, {})
-    if not records:
+    records, filas = read_json(RECORD, {}), amazon_listados_aplicar.filas_locales()
+    if not records and not filas:
         print('Sin registro que publicar')
         return False
     publisher = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
     tree = publisher.clean_main_tree(ROOT, LOCAL / 'main')
     config = read_json(tree / 'data/reading-intake-config.json')
-    stats = apply_records(tree, records, config['amazon_partner_tag'])
+    stats = apply_records(tree, records, config['amazon_partner_tag'], filas=filas)
     print('Auditoría aplicada: ' + json.dumps(stats), flush=True)
     run = lambda *cmd: subprocess.run([sys.executable, *cmd], cwd=tree, check=True)
     scripts = ('build-reading-catalogue.py', 'build-site-shell.py', 'build-sitemap.py', 'build-pagefind-index.py')
@@ -320,7 +327,7 @@ def publish():
     branch = 'automation/reading-catalogue-amazon-' + datetime.now(MADRID).strftime('%Y-%m-%d-%H%M%S')
     title = (f"Amazon: {stats['formats_added']} formatos, {stats['covers_replaced']} portadas y "
              f"{stats['synopses_added']} sinopsis, {stats['ages_added']} edades y {stats['pvps_added']} PVP; "
-             f"registro de {len(records)} fichas")
+             f"registro de {len(records)} fichas y {len(filas)} libros de listados")
     git('switch', '-q', '-c', branch, cwd=tree)
     git_estado.preparar(tree, paths)  # sin fallar por un borrado ya en el índice (#1318)
     git('commit', '-q', '-m', title, cwd=tree)
@@ -328,7 +335,9 @@ def publish():
     body = LOCAL / 'pr-body.md'
     body.write_text('Auditoría continua de la ficha de Amazon de cada libro publicado (scripts/reading-amazon-audit.py): '
                     'añade los formatos que Amazon vende y la web no mostraba, cambia las portadas generadas por la real '
-                    f'y actualiza {PUBLISHED}. Los precios los pone el barrido nocturno de la API.\n', encoding='utf-8')
+                    f'y actualiza {PUBLISHED}. Los listados de Amazon (novedades y fondo, scripts/amazon_listados_aplicar.py) '
+                    'rellenan formatos, precios que faltan, PVP, valoraciones y portadas de los libros del catálogo. '
+                    'Los precios los pone el barrido nocturno de la API.\n', encoding='utf-8')
     for old in gh_listas.lista(publisher.publication.gh, 'pr', 'list', '--state', 'open', '--json', 'number,headRefName'):
         if old['headRefName'].startswith('automation/reading-catalogue-amazon-'):
             publisher.publication.gh('pr', 'close', str(old['number']), '--comment', 'Sustituida por una auditoría más reciente.')
