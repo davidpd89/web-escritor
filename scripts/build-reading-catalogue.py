@@ -2763,7 +2763,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None, genre=N
         page=page.replace('</head>','<script type="application/ld+json">'+json.dumps(breadcrumb,ensure_ascii=False)+'</script>\n</head>',1)
     if page_number > 1 or subset:
         if genre:
-            title, description = genre['title'], genre['description']
+            title, description = genre['title'], visible_meta(genre['description'])
             page = page.replace('<h1>Catálogo</h1>', '<h1>' + esc(genre['heading']) + '</h1>')
             page = page.replace('<li aria-current="page">Libros recomendados</li>', '<li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="' + GENRES_BASE + '">Géneros</a></li><li aria-current="page">' + esc(genre['name']) + '</li>')
         elif fmt:
@@ -4063,6 +4063,10 @@ def load_genre_picks(root):
 
 def genre_picks(c, selected):
     """Libros de la selección que siguen en el género, en el orden editorial, y sus motivos."""
+    # Quien llama a render_hub sin pasar por render_outputs (tests, scripts) debe ver la misma selección que el build:
+    # si nadie la cargó, se carga aquí del repo. Si no, el título de las rutas de género cambia según el llamador.
+    if not GENRE_PICKS:
+        GENRE_PICKS.update(load_genre_picks(ROOT))
     by_id = {b['id']: b for b in selected}
     chosen = [(by_id[i], why) for i, why in GENRE_PICKS.get(c['slug'], ()) if i in by_id]
     return ([b for b, _ in chosen], {b['id']: why for b, why in chosen}) if len(chosen) >= GENRE_PICKS_MIN else ([], {})
