@@ -160,7 +160,7 @@ with tempfile.TemporaryDirectory() as tmp:
     js = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
     mirror = js.index("showOnly.forEach(s => s.addEventListener('change'")
     assert js.count("showOnly.forEach(s => s.addEventListener('change'") == 1
-    assert mirror < js.index('if (!hydrated) {') and mirror < js.index('function enableControls')
+    assert mirror < js.index('if (!hydrated) {') and mirror < js.index('const enableControls')
     # Crecimiento personal solo autoayuda y crianza (21/12): psicología, ocio y videojuegos tienen tipo propio.
     assert m.book_group([{'id': 'psicologia'}]) == 'psicologia' and m.book_group([{'id': 'desarrollo-personal'}, {'id': 'psicologia'}]) == 'crecimiento'
     assert m.book_group([{'id': 'tema-ocio-y-tiempo-libre'}]) == 'ocio' and m.book_group([{'id': 'infantil'}, {'id': 'tema-ocio-y-tiempo-libre'}]) == 'infantil'
