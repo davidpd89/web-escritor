@@ -188,6 +188,33 @@ def public_record(book, record):
             'faltan': [f for f in record['amazon'] if f not in shown], 'portada': cover_kind(book)}
 
 
+def age_text(age):
+    """{'min': 16, 'max': None} -> 'A partir de 16 años'; {'min': 3, 'max': 5} -> 'De 3 a 5 años'; None si no hay edad."""
+    low, high = (age or {}).get('min'), (age or {}).get('max')
+    if not isinstance(low, int):
+        return None
+    if isinstance(high, int) and high > low:
+        return f'De {low} a {high} años'
+    return 'A partir de 1 año' if low == 1 else f'A partir de {low} años'
+
+
+def apply_ficha(book, record):
+    """Edad y PVP que la ficha de Amazon del libro dice y el catálogo no tiene (ADR 0011). Nunca pisa un dato que ya
+    está: la edad de la editorial o el PVP del barrido mandan. Devuelve los campos puestos."""
+    if record.get('estado') != 'ok' or not record.get('asin'):
+        return []
+    ficha, puestos = record.get('ficha') or {}, []
+    if not book.get('edad_recomendada') and (texto := age_text(ficha.get('edad'))):
+        book['edad_recomendada'] = texto
+        book['fuente_edad_url'] = f"https://www.amazon.es/dp/{record['asin']}"
+        puestos.append('edad')
+    pvp = ficha.get('pvp_centimos')
+    if not book.get('pvp_centimos') and type(pvp) is int and 100 <= pvp <= 20000:
+        book.update(pvp_centimos=pvp, pvp_fecha_verificacion=record['fecha'])
+        puestos.append('pvp')
+    return puestos
+
+
 def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=None, today=None, covers=COVERS_PER_PUBLISH):
     """Lleva el registro al catálogo del árbol: formatos que faltan y portada real donde la nuestra es generada.
     La portada se decide por el libro tal como está en main, no por lo que decía el registro al auditarlo: antes
@@ -197,12 +224,15 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         from reading_intake_pipeline import amazon_cover_bytes as convert
     today = today or datetime.now(MADRID).date()
     data = catalogue_store.load(tree / 'data/reading-catalogue.json')
-    stats = {'formats_added': 0, 'covers_replaced': 0, 'synopses_added': 0}
+    stats = {'formats_added': 0, 'covers_replaced': 0, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0}
     published = [(book, records[book['id']]) for book in data['libros']
                  if book.get('estado') == 'publicado' and records.get(book['id'])]
     for book, record in published:
         stats['formats_added'] += apply_audit(book, record, tag)
         stats['synopses_added'] += apply_synopsis(book, record)
+        puestos = apply_ficha(book, record)
+        stats['ages_added'] += 'edad' in puestos
+        stats['pvps_added'] += 'pvp' in puestos
     pending = [(book, record) for book, record in published
                if cover_kind(book) == 'generada' and record.get('portada_amazon') and book.get('portada_local')]
     for book, record in sorted(pending, key=lambda pair: days_from(pair[0], today)):
@@ -258,7 +288,8 @@ def publish():
         raise ValueError('Cambios fuera de los artefactos permitidos: ' + str(outside))
     branch = 'automation/reading-catalogue-amazon-' + datetime.now(MADRID).strftime('%Y-%m-%d-%H%M%S')
     title = (f"Amazon: {stats['formats_added']} formatos, {stats['covers_replaced']} portadas y "
-             f"{stats['synopses_added']} sinopsis; registro de {len(records)} fichas")
+             f"{stats['synopses_added']} sinopsis, {stats['ages_added']} edades y {stats['pvps_added']} PVP; "
+             f"registro de {len(records)} fichas")
     git('switch', '-q', '-c', branch, cwd=tree)
     git_estado.preparar(tree, paths)  # sin fallar por un borrado ya en el índice (#1318)
     git('commit', '-q', '-m', title, cwd=tree)
