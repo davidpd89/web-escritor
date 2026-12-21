@@ -902,7 +902,9 @@ const readingOffers = (() => {
       else if (!held && location.hash === restoredHash) {
 
 
-        const hash = new URLSearchParams(location.hash.slice(1)), page = currentPage > 1 ? String(currentPage) : null, path = formatRoutes[''] ? routeOf(v) : location.pathname;
+        const page = currentPage > 1 ? String(currentPage) : null, path = formatRoutes[''] ? routeOf(v) : location.pathname;
+        // Al cambiar de ruta el hash se rehace con el estado: el filtro que pasa a la ruta (#genero=terror → /generos/terror/) no se repite y el que daba la ruta anterior (/kindle/) no se pierde.
+        const hash = path !== location.pathname ? hashOf(v) : new URLSearchParams(location.hash.slice(1));
         if ((hash.get('pagina') !== page && (hash.has('pagina') || page)) || path !== location.pathname) { if (page) hash.set('pagina', page); else hash.delete('pagina'); history.replaceState(history.state, '', path + location.search + (hash.size ? '#' + hash : '')); restoredHash = location.hash; lastPath = location.pathname; }
       }
     }
