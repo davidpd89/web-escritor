@@ -222,6 +222,8 @@ def payload(data, b):
     if b.get('categorias_amazon'):
         # Los departamentos de la tienda: el modelo clasifica con ellos en vez de deducir el género de la sinopsis.
         evidence['categorias_amazon'] = b['categorias_amazon']
+    if b.get('saga_amazon'):
+        evidence['saga_amazon'] = b['saga_amazon']  # la ficha de Amazon ya dice saga y número: no hay que investigarlo
     evidence['sinopsis_editorial'] = source_text(b)
     formats = sorted({o['formato'] for o in catalogue.purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set()),
                      key=list(FORMAT_LABELS).index)
@@ -464,7 +466,7 @@ def source_hash(p):
     """Cambia si cambian los datos que sostienen el texto o el contrato; no por precios ni por los libros afines,
     que crecen con el catálogo (el constructor oculta la comparación si un afín deja de estar publicado), ni por los
     departamentos de Amazon, que sostienen la clasificación y llegan poco a poco con los listados."""
-    stable = {**p, 'evidencias': {k: v for k, v in p['evidencias'].items() if k not in ('afines_catalogo', 'categorias_amazon')},
+    stable = {**p, 'evidencias': {k: v for k, v in p['evidencias'].items() if k not in ('afines_catalogo', 'categorias_amazon', 'saga_amazon')},
               'afines_ids': None,
               'clasificacion_actual': None,  # la segunda opinión no invalida un texto ya escrito
               'modulos_permitidos': [m['modulo'] for m in p['modulos_permitidos'] if m['modulo'] != 'lecturas_afines'], 'version': VERSION}
