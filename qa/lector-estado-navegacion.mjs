@@ -28,7 +28,10 @@ async function estado(p){
     const r=document.querySelector('[data-reading-catalogue]'); if(!r)return null;
     const h=new URLSearchParams(location.hash.slice(1));
     const boxes=[...r.querySelectorAll('input[data-facet]')].filter(b=>b.checked).map(b=>`${b.dataset.facet}=${b.value}`).sort((a,b)=>a.localeCompare(b));
-    const fromHash=[...h.entries()].filter(([k])=>['grupo','genero','edad','formato'].includes(k)).map(([k,v])=>`${k}=${v}`).sort((a,b)=>a.localeCompare(b));
+    const fromHash=[...h.entries()].filter(([k])=>['grupo','genero','edad','formato'].includes(k)).map(([k,v])=>`${k}=${v}`);
+    // Formato o género con ruta propia (/recomendaciones/kindle/, /recomendaciones/generos/terror/): el filtro va en la ruta.
+    try{const rutas=JSON.parse(r.dataset.catalogueFormatRoutes||'{}');const k=Object.keys(rutas).find(k=>k&&rutas[k].url===location.pathname);if(k)fromHash.push(k.includes(':')?k.replace(':','='):'formato='+k);}catch{}
+    fromHash.sort((a,b)=>a.localeCompare(b));
     const cards=[...r.querySelectorAll('.catalogue-card')].filter(c=>!c.hidden&&c.offsetParent!==null);
     const text=r.querySelector('[data-catalogue-count]')?.textContent||'';
     const pg=(r.querySelector('[data-catalogue-pagination] .catalogue-pagination__position')?.textContent||'').match(/Página (\d+) de (\d+)/);

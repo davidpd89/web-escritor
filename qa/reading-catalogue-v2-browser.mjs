@@ -177,7 +177,10 @@ try {
     assert(conBusqueda>=1,'La búsqueda debe encontrar el libro buscado');
     const hash=new URLSearchParams(new URL(page.url()).hash.slice(1));
     assert.deepEqual(hash.getAll('grupo'),['novela']);
-    assert.deepEqual(hash.getAll('genero'),['terror']);
+    // Un género con página propia va en la ruta (/recomendaciones/generos/terror/), no en el hash.
+    const rutaTerror=await page.evaluate(()=>{try{return JSON.parse(document.querySelector('[data-reading-catalogue]').dataset.catalogueFormatRoutes||'{}')['genero:terror']?.url||'';}catch{return '';}});
+    if(rutaTerror){assert.equal(new URL(page.url()).pathname,rutaTerror);assert.deepEqual(hash.getAll('genero'),[]);}
+    else assert.deepEqual(hash.getAll('genero'),['terror']);
     assert.equal(hash.get('q'),'Prueba técnica 000');
     await page.reload({waitUntil:'networkidle'});
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
