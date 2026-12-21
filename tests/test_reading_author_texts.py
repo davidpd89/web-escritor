@@ -39,6 +39,35 @@ def answer(**over):
     return t
 
 
+class AmazonBiosTest(unittest.TestCase):
+    """La bio del lector de autores de Amazon (catalogo-estado) llega al autor por su amazon_autor_id."""
+
+    def setUp(self):
+        rat._amazon_bios.update(leido=None, bios={})
+
+    def test_pone_la_bio_por_id(self):
+        texto = json.dumps({'B000AQ01G2': {'biografia': 'Neil Gaiman escribe.'}, 'B0X': {'biografia': ' '}})
+        bios = rat.amazon_bios(now=0, leer=lambda _nombre: texto)
+        autores = rat.with_amazon_bios([{'amazon_autor_id': 'B000AQ01G2'}, {'amazon_autor_id': 'B0X'}, {}], bios)
+        self.assertEqual(autores[0]['biografia_amazon'], 'Neil Gaiman escribe.')
+        self.assertNotIn('biografia_amazon', autores[1])
+        self.assertIn('biografia_amazon', rat.known_facts(autores[0]))
+
+    def test_relee_una_vez_por_hora_y_conserva_lo_leido_si_falla(self):
+        llamadas = []
+
+        def leer(_nombre):
+            llamadas.append(1)
+            if len(llamadas) > 1:
+                raise OSError('sin red')
+            return json.dumps({'A': {'biografia': 'Bio.'}})
+        self.assertEqual(rat.amazon_bios(now=0, leer=leer), {'A': 'Bio.'})
+        self.assertEqual(rat.amazon_bios(now=10, leer=leer), {'A': 'Bio.'})
+        self.assertEqual(len(llamadas), 1)
+        self.assertEqual(rat.amazon_bios(now=rat.AMAZON_BIOS_TTL, leer=leer), {'A': 'Bio.'})
+        self.assertEqual(len(llamadas), 2)
+
+
 class KnownFactsTest(unittest.TestCase):
     """La bio ya verificada viaja al prompt para que GPT reescriba en vez de investigar, sin invalidar fichas vigentes."""
 
@@ -268,7 +297,7 @@ class LoopTest(unittest.TestCase):
             return [a for a in authors if a['slug'] not in state]
         proc = SimpleNamespace(wait=lambda: published.append('final') or 0, poll=lambda: 0)
         args = SimpleNamespace(hours=1, max=99, slug=None, port=0, wait_min=0, publish_every=publish_every)
-        with mock.patch.multiple(rat, context=lambda: (None, None, None), pending=pending,
+        with mock.patch.multiple(rat, context=lambda: (None, None, None), pending=pending, amazon_bios=lambda: {},
                                  payload=lambda a, *_x: {'slug': a['slug'], 'libros_en_la_web': []}, converse=converse,
                                  save=lambda p, _t, _e, state: state.setdefault(p['slug'], 1) or True,
                                  write_json=lambda *_a: None, read_json=lambda *_a: {}),                 mock.patch.object(rat.rt, 'start_publish', lambda: proc), mock.patch.object(rat.rt, 'idle_seconds', lambda _e: 0):
