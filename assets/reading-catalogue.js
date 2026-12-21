@@ -141,6 +141,7 @@ const readingOffers = (() => {
   const fmt = n => String(n).split('').map((c, i, a) => (i && (a.length - i) % 3 === 0 ? '.' : '') + c).join(''), noun = n => fmt(n) + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
 
   const staticNav = root.querySelector('[data-catalogue-static-pagination]');
+  let staticFallback = false; // la descarga del catálogo falló: el paginador vuelve a ser el estático
   // Página 1 con filtros (QA-01, 21/12): el paginador estático llevaba a /pagina/N/, el listado completo sin filtros, y el
   // total saltaba de la vista por defecto (sin Manuales) al catálogo entero. Con JS, el número pasa a #pagina=N: hidrata
   // y pagina la misma vista. Sin JS y para buscadores, los enlaces siguen siendo las páginas estáticas.
@@ -152,14 +153,14 @@ const readingOffers = (() => {
     };
     staticNav.addEventListener('click', event => {
       const link = event.target.closest?.('a[href]');
-      if (!link || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      if (staticFallback || !link || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       const url = new URL(link.href, location.href), m = url.pathname.slice(BASE.length).match(/^pagina\/([1-9]\d*)\/$/);
       if (url.origin !== location.origin || !(m || url.pathname === BASE)) return;
       event.preventDefault(); goPage(m ? Number(m[1]) : 1);
     }, true);
     staticNav.addEventListener('submit', event => {
       const jump = event.target.closest?.('form[data-catalogue-jump]');
-      if (!jump) return;
+      if (staticFallback || !jump) return;
       event.preventDefault(); event.stopImmediatePropagation();
       const input = jump.querySelector('input'), raw = input?.value.trim() || '';
       goPage(/^\d+$/.test(raw) ? Math.max(1, Number(raw)) : 1);
@@ -316,6 +317,7 @@ const readingOffers = (() => {
       cards.slice(pageSize).forEach(card => { card.el.hidden = true; });
     } catch {
       cards.forEach(card => { card.el.hidden = false; });
+      staticFallback = true;
       const count = root.querySelector('[data-catalogue-count]');
       if (count) count.textContent = 'No se pudo preparar la búsqueda completa. Puedes recorrer las páginas del catálogo.';
       return false;
