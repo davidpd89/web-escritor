@@ -36,6 +36,48 @@ FILA = {'asin': ASIN, 'titulo': 'Título de prueba', 'fecha': '2026-12-20', 'vis
                      {'asin': 'B0TESTCD01', 'nombre': 'CD de audio', 'precio_centimos': 2500}]}
 
 
+# Árbol de departamentos sintético, con la forma del que apunta el barredor (nodo -> nombre y padre).
+ARBOL = {'599364031': {'nombre': 'Libros', 'padre': None},
+         '902486031': {'nombre': 'Infantil', 'padre': '599364031'},
+         '902500031': {'nombre': 'Fantasía', 'padre': '902486031'},
+         '902600031': {'nombre': 'Literatura y ficción', 'padre': '599364031'},
+         '902700031': {'nombre': 'Misterio', 'padre': '902600031'}}
+FILA = {**FILA, 'nodos': ['902486031', '902500031']}
+
+
+class CategoriasTest(unittest.TestCase):
+    def test_rutas_desde_el_primer_nivel_y_solo_las_mas_finas(self):
+        self.assertEqual(aplicar.rutas(['902486031', '902500031', '902700031'], ARBOL),
+                         ['Infantil > Fantasía', 'Literatura y ficción > Misterio'])
+        self.assertEqual(aplicar.rutas(['desconocido'], ARBOL), [])
+        self.assertEqual(aplicar.rutas(['599364031'], ARBOL), [])  # «Libros» a secas no es una categoría
+
+    def test_publico_infantil_por_mayoria_de_ramas(self):
+        self.assertTrue(aplicar.infantil(['Infantil > Fantasía']))
+        self.assertTrue(aplicar.infantil(['Infantil > Fantasía', 'Infantil > Animales', 'Literatura y ficción > Misterio']))
+        self.assertFalse(aplicar.infantil(['Infantil > Fantasía', 'Literatura y ficción > Misterio']))
+        self.assertFalse(aplicar.infantil([]))
+
+    def test_el_libro_recibe_las_rutas_y_el_publico(self):
+        libro = {'id': 'x'}
+        self.assertEqual(aplicar.aplicar_categorias(libro, {'categorias_amazon': ['Infantil > Fantasía']}), {'categorias', 'publico'})
+        self.assertEqual(libro, {'id': 'x', 'categorias_amazon': ['Infantil > Fantasía'], 'publico_amazon': 'infantil'})
+        self.assertEqual(aplicar.aplicar_categorias(libro, {'categorias_amazon': ['Infantil > Fantasía']}), set())
+        self.assertEqual(aplicar.aplicar_categorias(libro, {}), set())
+
+    def test_el_registro_del_listado_lleva_las_categorias(self):
+        self.assertEqual(aplicar.registro(FILA, ARBOL)['categorias_amazon'], ['Infantil > Fantasía'])
+        self.assertNotIn('categorias_amazon', aplicar.registro(FILA))
+
+    def test_las_categorias_no_invalidan_el_texto_ya_escrito(self):
+        spec_t = importlib.util.spec_from_file_location('reading_texts_listados', ROOT / 'scripts/reading-texts.py')
+        textos = importlib.util.module_from_spec(spec_t)
+        spec_t.loader.exec_module(textos)
+        p = {'id': 'x', 'evidencias': {'titulo': 'T'}, 'modulos_permitidos': [], 'afines_ids': {}, 'clasificacion_actual': {}}
+        con = {**p, 'evidencias': {'titulo': 'T', 'categorias_amazon': ['Infantil > Fantasía']}}
+        self.assertEqual(textos.source_hash(p), textos.source_hash(con))
+
+
 class RegistroTest(unittest.TestCase):
     def test_la_fila_tiene_la_forma_del_registro_de_la_ficha(self):
         r = aplicar.registro(FILA)
@@ -84,8 +126,11 @@ class PublicacionTest(unittest.TestCase):
             (tree / 'data').mkdir()
             (tree / 'assets/reading-covers').mkdir(parents=True)
             (tree / 'data/reading-catalogue.json').write_text(json.dumps({'libros': [dict(LIBRO)]}), encoding='utf-8')
-            stats = audit.apply_records(tree, {}, 'davidporto-21', covers=0, filas={ISBN: FILA})
+            stats = audit.apply_records(tree, {}, 'davidporto-21', covers=0, filas={ISBN: FILA}, arbol=ARBOL)
             libro = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'][0]
+            self.assertEqual(libro['categorias_amazon'], ['Infantil > Fantasía'])
+            self.assertEqual(stats['categories_added'], 1)
+            self.assertEqual(libro['publico_amazon'], 'infantil')  # todas sus ramas son infantiles
             formatos = {o['formato']: o for o in libro['formatos_compra']}
             self.assertEqual(set(formatos), {'tapa-blanda', 'ebook', 'audiolibro'})  # el CD de audio no es el audiolibro
             self.assertEqual(formatos['tapa-blanda']['precio_centimos'], 1757)

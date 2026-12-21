@@ -248,20 +248,22 @@ def apply_ficha(book, record):
 
 
 def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=None, today=None, covers=COVERS_PER_PUBLISH,
-                  filas=None):
+                  filas=None, arbol=None):
     """Lleva el registro al catálogo del árbol: formatos que faltan y portada real donde la nuestra es generada.
     La portada se decide por el libro tal como está en main, no por lo que decía el registro al auditarlo: antes
     de reconocer las tipográficas de la ingesta de Amazon, 1449 quedaron registradas como «editorial».
     Con más portadas que el tope, primero las de los libros que salen o salieron más cerca de hoy.
     `filas`: lo que los listados de Amazon vieron de cada ISBN (amazon_listados_aplicar); rellena lo que la ficha no
-    trae y cubre los libros que el lector aún no abrió."""
+    trae y cubre los libros que el lector aún no abrió; con `arbol` (departamentos del barredor) también sus
+    `categorias_amazon`."""
     if convert is None:
         from reading_intake_pipeline import amazon_cover_bytes as convert
     today = today or datetime.now(MADRID).date()
     data = catalogue_store.load(tree / 'data/reading-catalogue.json')
     if filas:
-        records = amazon_listados_aplicar.combinar(records, filas, data['libros'])
-    stats = {'formats_added': 0, 'covers_replaced': 0, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0}
+        records = amazon_listados_aplicar.combinar(records, filas, data['libros'], arbol)
+    stats = {'formats_added': 0, 'covers_replaced': 0, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0,
+             'categories_added': 0}
     published = [(book, records[book['id']]) for book in data['libros']
                  if book.get('estado') == 'publicado' and records.get(book['id'])]
     for book, record in published:
@@ -270,6 +272,7 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         puestos = apply_ficha(book, record)
         stats['ages_added'] += 'edad' in puestos
         stats['pvps_added'] += 'pvp' in puestos
+        stats['categories_added'] += 'categorias' in amazon_listados_aplicar.aplicar_categorias(book, record)
     pending = [(book, record) for book, record in published
                if cover_kind(book) == 'generada' and record.get('portada_amazon') and book.get('portada_local')]
     for book, record in sorted(pending, key=lambda pair: days_from(pair[0], today)):
@@ -308,7 +311,8 @@ def publish():
     publisher = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
     tree = publisher.clean_main_tree(ROOT, LOCAL / 'main')
     config = read_json(tree / 'data/reading-intake-config.json')
-    stats = apply_records(tree, records, config['amazon_partner_tag'], filas=filas)
+    stats = apply_records(tree, records, config['amazon_partner_tag'], filas=filas,
+                          arbol=amazon_listados_aplicar.arbol_local())
     print('Auditoría aplicada: ' + json.dumps(stats), flush=True)
     run = lambda *cmd: subprocess.run([sys.executable, *cmd], cwd=tree, check=True)
     scripts = ('build-reading-catalogue.py', 'build-site-shell.py', 'build-sitemap.py', 'build-pagefind-index.py')
