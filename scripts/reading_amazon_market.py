@@ -1351,6 +1351,8 @@ def page_ficha(document):
         ficha['mas_vendidos']=ranks
     if (crumbs:=[c for c in data.get('migas') or [] if isinstance(c,str)]):
         ficha['migas']=crumbs
+    if (pvp:=euros_cents(data.get('pvp') if isinstance(data.get('pvp'),str) else None)) and 100<=pvp<=20000:
+        ficha['pvp_centimos']=pvp
     prices={}
     for fmt,item in edge_formats(document):
         cents=euros_cents(item.get('precio'))
