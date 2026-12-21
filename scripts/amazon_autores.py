@@ -31,7 +31,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
-from amazon_listados import isbn_de_asin  # noqa: E402
+from amazon_listados import _escribir, _leer, isbn_de_asin  # noqa: E402
 
 LOCAL = ROOT / '.local/amazon-autores'
 SALIDA = LOCAL / 'autores.json'
@@ -175,20 +175,6 @@ def fusionar(viejo, nuevo):
         if (reg.get('leido') or '') >= ((out.get(i) or {}).get('leido') or ''):
             out[i] = reg
     return out
-
-
-def _leer(path, default):
-    try:
-        return json.loads(path.read_text(encoding='utf-8'))
-    except (OSError, ValueError):
-        return default
-
-
-def _escribir(path, data):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix('.tmp')
-    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8')
-    tmp.replace(path)
 
 
 class Lector:
