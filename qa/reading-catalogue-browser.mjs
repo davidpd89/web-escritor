@@ -200,8 +200,12 @@ try {
     await page.locator('input[data-facet="grupo"][value="novela"]').check();
     // Los recuentos de facetas se pintan un frame después de los resultados (INP): esperar a que terminen.
     await page.waitForFunction(() => !document.querySelector('[data-facets-pending]'));
-    const genreState = await page.locator('details[data-facet-group="genero"] input[data-facet]').evaluateAll(xs => xs.map(x => x.disabled));
-    assert(genreState.includes(true) && genreState.indexOf(true) > 0 && genreState.slice(genreState.indexOf(true)).every(Boolean), 'Las opciones vacías van al final');
+    // Los géneros van agrupados bajo su tipo de libro (#2607): las vacías bajan al final de su sección.
+    const genreState = await page.locator('details[data-facet-group="genero"] input[data-facet]').evaluateAll(xs => xs.map(x => ({off: x.disabled, s: x.closest('[data-section]')?.dataset.section || ''})));
+    const bySection = new Map();
+    for (const g of genreState) bySection.set(g.s, [...(bySection.get(g.s) || []), g]);
+    assert(genreState.some(g => g.off) && genreState.some(g => !g.off), 'Con un tipo elegido hay géneros con y sin resultados');
+    for (const [s, gs] of bySection) { const i = gs.findIndex(g => g.off); assert(i < 0 || gs.slice(i).every(g => g.off), `Las opciones vacías van al final de su sección (${s || 'sin sección'})`); }
     await page.locator('input[data-facet="grupo"][value="novela"]').uncheck();
     await page.locator('input[data-facet="grupo"][value="cocina"]').check();
     await page.getByRole('button', { name: 'Restablecer' }).click();

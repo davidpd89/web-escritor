@@ -10,6 +10,7 @@ por «Desde -5 €» y dejaba fuera los libros sin precio; un número fuera de r
 El comportamiento real (foco tras Espacio, URL con precio negativo) lo cubre qa/catalogo-filtros-orden-recorrido.mjs; aquí el
 contrato sobre el código fuente para que la CI sin navegador lo vigile.
 """
+import re
 from pathlib import Path
 
 JS = Path(__file__).resolve().parents[1] / 'assets' / 'reading-catalogue.js'
@@ -17,10 +18,11 @@ JS = Path(__file__).resolve().parents[1] / 'assets' / 'reading-catalogue.js'
 
 def problemas(js: str) -> list[str]:
     out = []
-    marca = 'list.prepend(...ordered)'
-    i = js.find(marca)
-    if i < 0:
-        return ['renderFacets ya no reordena con list.prepend(...ordered): revisar este contrato']
+    # El reordenado puede llevar las cabeceras de sección intercaladas (#2607: list.prepend(...sequence)).
+    m = re.search(r'list\.prepend\(\.\.\.\w+\)', js)
+    if not m:
+        return ['renderFacets ya no reordena con list.prepend(...lista): revisar este contrato']
+    i, marca = m.start(), m.group(0)
     antes, despues = js[max(0, i - 400):i], js[i + len(marca):i + len(marca) + 300]
     if 'document.activeElement' not in antes:
         out.append('renderFacets reordena las casillas sin recordar el elemento con foco')
