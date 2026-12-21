@@ -2593,7 +2593,7 @@ def hub_context(data, books):
         groups[group] = groups.get(group, 0) + 1
     genre_routes = {}
     for c, selected in genre_hubs(data, books):
-        if c['id'] in GENRE_CATALOGUE:
+        if is_catalogue_genre(c):
             heading, title = genre_heading(c, genre_picks(c, selected)[0])
             genre_routes['genero:' + c['id']] = {'url': genre_url(c), 'title': title, 'h1': heading}
     return {'books': books, 'anchor': anchor, 'index': index, 'groups': groups, 'group_of': group_of, 'genre_routes': genre_routes,
@@ -2629,7 +2629,7 @@ def catalogue_index(data, ctx):
 def format_routes(genre_routes=None):
     """Rutas de las vistas: el JS cambia URL, título y h1 al filtrar solo Kindle o solo audiolibros (misma vista).
 
-    Con un solo género marcado que tiene página-catálogo (GENRE_CATALOGUE), la ruta es la de ese género
+    Con un solo género marcado que tiene página-catálogo (todos los géneros), la ruta es la de ese género
     («genero:<id>»), que manda sobre la del formato: /generos/fantasia/#formato=ebook."""
     routes = {'': {'url': '/recomendaciones/', 'title': 'Libros recomendados | David Porto Díaz', 'h1': 'Catálogo'}}
     routes.update({f: {'url': m['url'], 'title': m['title'] + ' | David Porto Díaz', 'h1': m['heading']} for f, m in FORMAT_PAGES.items()})
@@ -2663,7 +2663,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None, genre=N
     """Una página del catálogo. Con `fmt` (ebook o audiolibro), la vista Kindle o Audiolibros: el mismo catálogo con el
     filtro de formato marcado y su URL propia; filtrar ese formato en el panel da exactamente esta misma vista.
 
-    Con `genre` (lo prepara render_genre), la página de un género de GENRE_CATALOGUE: el catálogo con ese género marcado,
+    Con `genre` (lo prepara render_genre), la página de un género: el catálogo con ese género marcado,
     su URL, título y h1, y debajo lo editorial del género (por dónde empezar, próximos, contexto y preguntas)."""
     template = template.replace('{{reading_channels}}', esc(json.dumps(catalogue_channels(), ensure_ascii=False)))
     ctx = ctx or hub_context(data, books)
@@ -4076,9 +4076,11 @@ def genre_url(c):
     return GENRES_BASE + c['slug'] + '/'
 
 
-# Géneros cuya página es el catálogo con el género marcado (A+, GPT High 20/12): filtrar solo ese género en el panel
-# lleva a su URL y su página es la misma vista con lo editorial debajo. Piloto: los cinco con más búsqueda.
-GENRE_CATALOGUE = frozenset({'fantasia', 'romantasy', 'terror', 'misterio-y-thriller', 'ciencia-ficcion'})
+# La página de cada género es el catálogo con el género marcado (A+, GPT High 20/12): filtrar solo ese género en el
+# panel cambia la URL a la suya sin salir de la vista, y su página es la misma vista con lo editorial debajo. Piloto
+# con cinco géneros el 20/12; desde el 21/12 todos (una sola interfaz). Las temporadas no son filtro: página propia.
+def is_catalogue_genre(c):
+    return c['tipo'] == 'genero'
 
 
 def genre_heading(c, picks):
@@ -4177,7 +4179,7 @@ def genre_modified(selected, anchor):
 def render_genre(c, selected, data, books, template, hubs, authors=(), ctx=None):
     """Página de un género: próximos lanzamientos, novedades, lo más reciente, autores, editoriales y géneros cercanos.
 
-    Los de GENRE_CATALOGUE son el catálogo con el género marcado (render_hub) y esto mismo debajo, sin las listas de
+    Los géneros son el catálogo con el género marcado (render_hub) y esto mismo debajo, sin las listas de
     novedades y recientes, que ya son la rejilla."""
     anchor = data_anchor(books)
     canonical = SITE + genre_url(c)
@@ -4280,7 +4282,7 @@ def render_genre(c, selected, data, books, template, hubs, authors=(), ctx=None)
         item_list,
         _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Géneros', GENRES_BASE), (c['nombre'], genre_url(c))])]}
     feed = '<link rel="alternate" type="application/rss+xml" title="Novedades de ' + esc(label) + '" href="' + genre_url(c) + 'feed.xml">'
-    if c['id'] in GENRE_CATALOGUE and not season:
+    if is_catalogue_genre(c):
         here = '/recomendaciones/#genero=' + esc(c['id'])
         # La variante catálogo no lleva la sección de novedades (la rejilla ya va por fecha): sin ancla rota a #genre-recent.
         catalogue_actions = genre_actions.replace('<a href="' + here + '">', '<a href="#catalogo">').replace('<a href="#genre-recent">Ver novedades</a>', '')
