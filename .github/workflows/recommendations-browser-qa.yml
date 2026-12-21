@@ -36,6 +36,7 @@ on:
       - 'qa/catalogue-filter-parity.mjs'
       - 'qa/catalogue-filter-reference.mjs'
       - 'qa/catalogue-random-walk.mjs'
+      - 'qa/catalogue-user-profiles.mjs'
       - 'qa/reading-upcoming-browser.mjs'
       - 'qa/guia-web-browser.mjs'
       - 'qa/reading-novedades-browser.mjs'
@@ -193,6 +194,7 @@ jobs:
               "$q node qa/catalogue-device-matrix.mjs"
               "$q node qa/catalogue-random-walk.mjs"
               "$q node qa/catalogue-filter-interaction-matrix.mjs"
+              "$q node qa/catalogue-user-profiles.mjs"
             )
           fi
           python scripts/ci/pasos_paralelo.py --jobs 3 "${pasos[@]}"

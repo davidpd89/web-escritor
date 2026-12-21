@@ -592,7 +592,7 @@
   // content changes.
   const HOME_EDITORIAL_SRC = '/assets/v1-home-editorial-v3.js?v=15';
   const EDITORIAL_INTERIOR_SRC = '/assets/v1-editorial-interior-v4.js?v=18';
-  const GUIA_WEB_SRC = '/assets/guia-web.js?v=11';
+  const GUIA_WEB_SRC = '/assets/guia-web.js?v=12';
   const root = document.documentElement;
   const houseSvg = `
     <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">

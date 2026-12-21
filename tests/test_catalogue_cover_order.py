@@ -17,13 +17,13 @@ def libro(id_, fecha, provisional):
 
 
 class CoverOrderTest(unittest.TestCase):
-    def test_within_a_day_books_with_cover_come_first(self):
+    def test_books_without_cover_go_after_the_default_view(self):
+        # Los de portada provisional salen de la vista por defecto: van detrás de todos los que tienen portada.
         books = [libro('a-sin', '2026-12-12', True), libro('b-con', '2026-12-12', False),
                  libro('c-sin', '2026-12-12', True), libro('d-con', '2026-12-11', False)]
         ids = [b['id'] for b in builder.hub_context({'categorias': []}, books)['books']]
-        self.assertEqual(ids[0], 'b-con')
-        self.assertEqual(set(ids[1:3]), {'a-sin', 'c-sin'})
-        self.assertEqual(ids[3], 'd-con')
+        self.assertEqual(ids[:2], ['b-con', 'd-con'])
+        self.assertEqual(set(ids[2:]), {'a-sin', 'c-sin'})
 
 
 if __name__ == '__main__':
