@@ -1,0 +1,102 @@
+"""Tarjeta del catálogo (David, 21/12): estrellas de Amazon en todas, «Más vendido» e insignia de edición.
+
+Datos sintéticos en un directorio temporal; no lee la carga ni hace peticiones.
+"""
+import importlib.util
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location('reading_card_badges_rating', ROOT / 'scripts/build-reading-catalogue.py')
+m = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(m)
+
+
+def _market(tmp, ratings=(), ranks=()):
+    (tmp / 'assets').mkdir(parents=True, exist_ok=True)
+    (tmp / 'assets/reading-market.json').write_text(
+        json.dumps({'schema_version': 1, 'offers': [], 'ratings': list(ratings), 'sales_ranks': list(ranks)}), encoding='utf-8')
+
+
+class RatingLine(unittest.TestCase):
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self._tmp.name)
+        _market(self.root, ratings=[
+            {'libro_id': 'a', 'puntuacion': 4.2, 'numero_valoraciones': 10, 'fuente': 'amazon', 'actualizado_en': '2026-12-01T00:00:00Z'},
+            {'libro_id': 'a', 'puntuacion': 4.6, 'numero_valoraciones': 1497, 'fuente': 'amazon', 'actualizado_en': '2026-12-20T00:00:00Z'},
+            {'libro_id': 'g', 'puntuacion': 4.9, 'numero_valoraciones': 50, 'fuente': 'goodreads', 'actualizado_en': '2026-12-20T00:00:00Z'},
+            {'libro_id': 'z', 'puntuacion': 0, 'numero_valoraciones': 0, 'fuente': 'amazon', 'actualizado_en': '2026-12-20T00:00:00Z'},
+        ])
+        self._orig = m.amazon_ratings
+        m.amazon_ratings = lambda root=None: self._orig(self.root)
+
+    def tearDown(self):
+        m.amazon_ratings = self._orig
+        m.amazon_ratings.cache_clear()
+        m.market_payload.cache_clear()
+        self._tmp.cleanup()
+
+    def test_latest_amazon_rating_without_store_text(self):
+        html = m.stars_line({'id': 'a'})
+        self.assertIn('4,6 (1.497)', html)
+        self.assertIn('data-half="9"', html)
+        self.assertNotIn('Amazon', html)
+        self.assertNotIn('style=', html)  # CSP sin 'unsafe-inline'
+
+    def test_every_card_has_line_and_zero_when_missing(self):
+        for book_id in ('g', 'z', 'sin-datos'):  # Goodreads no cuenta; 0 valoraciones no es nota
+            html = m.stars_line({'id': book_id})
+            self.assertIn('0 (0)', html)
+            self.assertIn('data-half="0"', html)
+            self.assertIn('Sin valoraciones', html)
+
+
+class Bestseller(unittest.TestCase):
+    def test_top_recent_amazon_ranks_only(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            _market(root, ranks=[
+                {'libro_id': 'top', 'posicion': 3, 'fuente': 'amazon_es_books', 'actualizado_en': '2026-12-20T08:00:00Z'},
+                {'libro_id': 'lejos', 'posicion': 101, 'fuente': 'amazon_es_books', 'actualizado_en': '2026-12-20T08:00:00Z'},
+                {'libro_id': 'viejo', 'posicion': 1, 'fuente': 'amazon_es_books', 'actualizado_en': '2026-12-01T08:00:00Z'},
+                {'libro_id': 'otra', 'posicion': 1, 'fuente': 'otra_tienda', 'actualizado_en': '2026-12-20T08:00:00Z'},
+            ])
+            try:
+                self.assertEqual(m.bestseller_ids('2026-12-21', root), frozenset({'top'}))
+            finally:
+                m.bestseller_ids.cache_clear()
+                m.market_payload.cache_clear()
+
+    def test_badge_text_has_no_number(self):
+        orig = m.bestseller_ids
+        m.bestseller_ids = lambda today, root=None: frozenset({'top'})
+        try:
+            self.assertEqual(m.bestseller_badge({'id': 'top'}),
+                             '<span class="catalogue-badge catalogue-badge--bestseller">Más vendido</span>')
+            self.assertEqual(m.bestseller_badge({'id': 'otro'}), '')
+        finally:
+            m.bestseller_ids = orig
+
+
+class EditionBadge(unittest.TestCase):
+    def test_labels(self):
+        cases = {
+            'Orgullo y prejuicio. Edición ilustrada': 'Edición ilustrada',
+            'Dune (Edición coleccionista)': 'Edición coleccionista',
+            'El Hobbit: edición limitada': 'Edición limitada',
+            'Cien años de soledad. Edición conmemorativa de la RAE': 'Edición especial',
+            'Harry Potter. Edición especial 25 aniversario': 'Edición especial',
+        }
+        for title, label in cases.items():
+            self.assertIn(f'>{label}<', m.edition_badge({'titulo': title}), title)
+
+    def test_descriptive_titles_have_no_badge(self):
+        for title in ('Atlas de la mitología ilustrado', 'La edición de textos', 'Ilustrada', ''):
+            self.assertEqual(m.edition_badge({'titulo': title}), '', title)
+
+
+if __name__ == '__main__':
+    unittest.main()
