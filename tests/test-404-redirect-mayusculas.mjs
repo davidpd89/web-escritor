@@ -23,4 +23,14 @@ assert.equal(destino('/www.davidportodiaz.com'), ORIGEN + '/');
 assert.equal(destino('//EVIL.com/x'), ORIGEN + '/evil.com/x');
 assert.equal(destino('/davidportodiaz.com//evil.com/x'), ORIGEN + '/evil.com/x');
 assert.ok(destino('/\\Evil.com').startsWith(ORIGEN + '/'));
+// Atajos escritos a mano (hallazgo H-1 de Copilot QA): a su sección bajo /recomendaciones/, con el resto de la ruta.
+assert.equal(destino('/novedades/'), ORIGEN + '/recomendaciones/novedades-de-la-semana/');
+assert.equal(destino('/novedades', '?a=1'), ORIGEN + '/recomendaciones/novedades-de-la-semana/?a=1');
+assert.equal(destino('/generos/fantasia/'), ORIGEN + '/recomendaciones/generos/fantasia/');
+assert.equal(destino('/catalogo/'), ORIGEN + '/recomendaciones/');
+// Mayúsculas primero: un solo paso cada vez (el siguiente 404 aplica el atajo).
+assert.equal(destino('/Novedades/'), ORIGEN + '/novedades/');
+// Lo que no es atajo sigue siendo 404 (sin bucle).
+assert.equal(destino('/recomendaciones/no-existe/'), null);
+assert.equal(destino('/constructor/'), null);
 console.log('PASS 404-redirect-mayusculas');
