@@ -683,7 +683,7 @@ html.v1 .catalogue-card[data-card="libro"] .catalogue-cover-box:not(:has(.pcover
 html.v1 .catalogue-card[data-card="libro"] .catalogue-cover-box:not(:has(.pcover-box)) img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(23,20,18,.22));}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-cover-box:not(:has(.pcover-box)) img[data-cover-wide]{filter:none;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{display:flex;flex-direction:column;align-items:flex-start;min-width:0;max-width:100%;}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>*{flex:0 1 auto;min-width:0;overflow-wrap:anywhere;}html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>[aria-hidden]{display:none;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>*{flex:0 1 auto;min-width:0;overflow-wrap:anywhere;}html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>a{min-height:24px;}html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>[aria-hidden]{display:none;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card{margin-top:auto;padding-top:.35rem;}
 
 /* Filtro pulsado antes de tener el catálogo completo: la lista anterior se atenúa hasta que llega. */
