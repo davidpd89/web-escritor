@@ -61,10 +61,12 @@ jobs:
           python3 - <<'EOF' > /tmp/cuerpo.md
           import json
           r = json.load(open('.ci/reading-intake/cobertura-cercana.json', encoding='utf-8'))
-          sin = [d for d in r['fuera'] if d['situacion'] == 'sin_explicar']
+          # Las autoediciones 978-84-09 que faltan suelen no estar en Amazon: se cuentan, no abren aviso.
+          sin = [d for d in r['fuera'] if d['situacion'] == 'sin_explicar' and not d.get('autoedicion')]
           if sin:
               print(f"Día {r['dia']}, ventana {r['ventana'][0]} a {r['ventana'][1]}: {r['libros']} libros, cobertura {r['cobertura']} "
-                    f"(de lo que Amazon ya tiene: {r.get('cobertura_amazon')}).\n")
+                    f"(de editorial: {r.get('cobertura_editorial')}; de lo que Amazon ya tiene: {r.get('cobertura_amazon')}; "
+                    f"autoediciones 978-84-09: {r.get('autoediciones')}).\n")
               print(f"Situación: {r['situacion']}\n")
               if not r.get('completo', True):
                   print(f"Informe parcial: parado por {r['parado_por']} tras {r['rondas']} rondas; "

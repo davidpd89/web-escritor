@@ -176,5 +176,22 @@ class Clasificar(unittest.TestCase):
                          ('en_cuarentena', 'sinopsis'))
 
 
+class Coberturas(unittest.TestCase):
+    def test_editorial_sin_autoediciones_y_979_cuenta_como_editorial(self):
+        detalle = [{'isbn13': '9788409000001', 'situacion': 'en_cola'},
+                   {'isbn13': '9788409000002', 'situacion': 'no_en_amazon_aun'},
+                   {'isbn13': '9791399000001', 'situacion': 'sin_explicar'},
+                   {'isbn13': '9788467000001', 'situacion': 'en_la_web'}]
+        r = cc.coberturas(detalle)
+        self.assertEqual(r['autoediciones'], 2)
+        self.assertEqual(r['cobertura'], 0.25)
+        self.assertEqual(r['cobertura_amazon'], 0.333)
+        self.assertEqual(r['cobertura_editorial'], 0.5)
+
+    def test_vacio(self):
+        self.assertEqual(cc.coberturas([]), {'cobertura': None, 'cobertura_amazon': None,
+                                              'cobertura_editorial': None, 'autoediciones': 0})
+
+
 if __name__ == '__main__':
     unittest.main()
