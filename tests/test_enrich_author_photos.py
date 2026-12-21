@@ -113,5 +113,55 @@ class AuthorPhotoRunTest(unittest.TestCase):
         self.assertEqual(stats['probados'], 0)
 
 
+class AmazonPhotoRunTest(unittest.TestCase):
+    """Último recurso: la foto que el lector de autores encontró en la página de Amazon del autor."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        (self.root / 'data').mkdir()
+        autores = [{'slug': 'ana', 'nombre': 'Ana', 'amazon_autor_id': 'B000AQ01G2'},
+                   {'slug': 'con', 'nombre': 'Con foto', 'amazon_autor_id': 'B000000001', 'foto': {'url': 'x'}},
+                   {'slug': 'sin', 'nombre': 'Sin id'},
+                   {'slug': 'cae', 'nombre': 'Cae', 'amazon_autor_id': 'B000000002'}]
+        (self.root / 'data/reading-authors.json').write_text(json.dumps({'autores': autores}), encoding='utf-8')
+        self.publicado = json.dumps({
+            'B000AQ01G2': {'foto': 'https://m.media-amazon.com/images/S/amzn-author-media-prod/a.jpg'},
+            'B000000001': {'foto': 'https://m.media-amazon.com/images/S/amzn-author-media-prod/b.jpg'},
+            'B000000002': {'foto': 'https://m.media-amazon.com/images/S/amzn-author-media-prod/c.jpg'}})
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def run_pass(self, stop=lambda: False):
+        def bajar(url):
+            if url.endswith('c.jpg'):
+                raise OSError('caída')
+            return b'img'
+        with mock.patch.object(photos.base.cover_store, 'store_dir', return_value=self.root), \
+                mock.patch.object(photos.base, 'store_photo', return_value={'url': 'autor-ana.webp', 'ancho': 320, 'alto': 400}):
+            return photos.amazon_run(self.root, stop=stop, log=lambda m: None, leer=lambda nombre: self.publicado,
+                                     get_bytes=bajar)
+
+    def autores(self):
+        return {a['slug']: a for a in json.loads((self.root / 'data/reading-authors.json').read_text(encoding='utf-8'))['autores']}
+
+    def test_solo_sin_foto_con_id_y_con_credito_a_la_pagina(self):
+        self.assertEqual(self.run_pass(), {'candidatos': 2, 'fotos': 1, 'errores': 1})
+        autores = self.autores()
+        self.assertEqual(autores['ana']['foto'], {'url': 'autor-ana.webp', 'ancho': 320, 'alto': 400, 'autor': 'Amazon',
+                                                  'licencia': 'Página de autor en Amazon',
+                                                  'fuente_url': 'https://www.amazon.es/stores/author/B000AQ01G2'})
+        self.assertEqual(autores['con']['foto'], {'url': 'x'})
+        self.assertNotIn('foto', autores['cae'])
+
+    def test_sin_publicacion_o_con_plazo_agotado_no_toca_nada(self):
+        self.publicado = None
+        self.assertEqual(self.run_pass()['candidatos'], 0)
+        self.publicado = json.dumps({'B000AQ01G2': {'foto': 'https://m.media-amazon.com/a.jpg'}})
+        self.assertEqual(self.run_pass(stop=lambda: True)['fotos'], 0)
+        self.assertNotIn('foto', self.autores()['ana'])
+
+
 if __name__ == '__main__':
     unittest.main()

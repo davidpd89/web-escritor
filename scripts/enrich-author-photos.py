@@ -118,6 +118,51 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     return stats
 
 
+AMAZON_CREDITO = {'autor': 'Amazon', 'licencia': 'Página de autor en Amazon'}
+
+
+def amazon_photos(leer=None) -> dict:
+    """{amazon_autor_id: URL de la foto} que publicó el lector de páginas de autor (scripts/amazon_autores.py)."""
+    import amazon_autores
+    if leer is None:
+        import catalogo_estado
+        leer = catalogo_estado.leer
+    return amazon_autores.fotos(leer(amazon_autores.NOMBRE))
+
+
+def amazon_run(root: Path = ROOT, *, stop=lambda: False, log=print, leer=None, get_bytes=None) -> dict:
+    """Último recurso para los autores que siguen sin foto tras Wikidata y Wikipedia: la de su página de autor en
+    Amazon, con el mismo guardado (320 px WebP en el almacén) y el crédito a esa página. Sin red propia hacia Amazon:
+    solo baja la imagen ya localizada por el lector."""
+    stats = {'candidatos': 0, 'fotos': 0, 'errores': 0}
+    if base.cover_store.store_dir() is None:
+        return stats
+    urls = amazon_photos(leer)
+    if not urls:
+        return stats
+    get_bytes = get_bytes or base.get_bytes
+    authors_path, report_path = root / base.AUTHORS.relative_to(ROOT), root / base.REPORT.relative_to(ROOT)
+    data = json.loads(authors_path.read_text(encoding='utf-8'))
+    report = json.loads(report_path.read_text(encoding='utf-8')) if report_path.is_file() else {}
+    todo = [a for a in data['autores'] if not a.get('foto') and urls.get(a.get('amazon_autor_id') or '')]
+    stats['candidatos'] = len(todo)
+    for a in todo:
+        if stop():
+            log(f"Fotos de Amazon: plazo agotado tras {stats['fotos']}/{len(todo)}; el resto, en la próxima pasada")
+            break
+        try:
+            a['foto'] = {**base.store_photo(get_bytes(urls[a['amazon_autor_id']]), a['slug'], root), **AMAZON_CREDITO,
+                         'fuente_url': f"https://www.amazon.es/stores/author/{a['amazon_autor_id']}"}
+            stats['fotos'] += 1
+        except Exception as exc:  # una imagen caída no frena las demás; se reintenta en la próxima pasada
+            stats['errores'] += 1
+            log(f"Fotos de Amazon: error {a['nombre']}: {type(exc).__name__}: {exc}")
+    if stats['fotos']:
+        base.save(data, report, root)
+    log(f"Fotos de Amazon: {stats['fotos']}/{stats['candidatos']} autores con foto nueva")
+    return stats
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument('--contar', action='store_true')
