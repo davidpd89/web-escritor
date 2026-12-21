@@ -135,7 +135,12 @@ _HANDLE = re.compile(r"\s*\(?@[\w.]+\)?")
 # Rol editorial pegado al nombre: «(Ed.) José Rico Pavés», «Ana Gil (coord.)», «trad. Luis Paz». No es parte del nombre.
 _ROLE = re.compile(r"\s*[\(\[]\s*(?:eds?|ed\.?\s*lit|coords?|dirs?|comps?|trads?|ilustr?|il|pr[oó]l|sel|ed\.\s*a\s*cargo\s*de)\.?\s*[\)\]]\s*"
                    r"|^\s*(?:eds?|coords?|dirs?|comps?|trads?|ilustr?)\.\s+"
-                   r"|,?\s+\(?(?:editor|editora|coordinador|coordinadora|traductor|traductora|ilustrador|ilustradora)\)?\s*$", re.I)
+                   r"|,?\s+\(?(?:editor|editora|coordinador|coordinadora|traductor|traductora|ilustrador|ilustradora)\)?\s*$"
+                   # 22/12: «Adaptación de Sara Torrico», «Ilustraciones de…», «Prólogo de…»: el crédito escrito con palabras
+                   # creaba una ficha de autor «adaptacion-de-sara-torrico» (QA Copilot H-2, 3 fichas).
+                   r"|^\s*(?:adaptaci[oó]n|adaptad[oa]|versi[oó]n|traducci[oó]n|traducid[oa]|ilustraci[oó]n(?:es)?|ilustrad[oa]"
+                   r"|pr[oó]logo|ep[ií]logo|selecci[oó]n|edici[oó]n|introducci[oó]n|notas|coordinaci[oó]n|direcci[oó]n"
+                   r"|compilaci[oó]n|textos?|gui[oó]n|dibujos?)\s+(?:de|por|a\s+cargo\s+de)\s+", re.I)
 _PAREN = re.compile(r"^(?P<name>[^()]+?)\s*\((?P<alias>[^()]+)\)$")
 
 
@@ -249,7 +254,7 @@ def split_authors(names) -> list[str]:
     out: list[str] = []
     for raw in names or []:
         for piece in _AUTHOR_SEPARATOR.split(_drop_role(_LIFE_YEARS.sub(" ", _HANDLE.sub("", str(raw))))):
-            for pair in _split_pair(clean_title(piece), r"\s+(?:y|&|and)\s+"):
+            for pair in _split_pair(clean_title(_drop_role(piece)), r"\s+(?:y|&|and)\s+"):
                 for part in _split_pair(pair, r"\s*,\s+"):
                     name = _collective(_drop_repeated(_surname_first(_drop_concatenated(clean_author(part.strip(" ,;/"))))))
                     if name and _fold(name) not in {_fold(n) for n in out}:
