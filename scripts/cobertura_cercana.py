@@ -210,7 +210,10 @@ def clasificar(isbn, publicados, semillas, pendientes, descartados, dia, cuarent
     if isbn in semillas:
         row = semillas[isbn]
         cuando = row.get('siguiente', dia)
-        return 'en_cola', f"intentos {row.get('intentos', 0)}, siguiente {cuando}"
+        # Ya pedida a Amazon sin respuesta: no es un hueco nuestro (21/12: 35 de 40 eran autoediciones 978-84-09 que
+        # Amazon no tiene por ninguna vía). Va aparte para que `cobertura_amazon` mida lo que Amazon sí tiene.
+        estado = 'no_en_amazon_aun' if row.get('intentos', 0) >= 1 else 'en_cola'
+        return estado, f"intentos {row.get('intentos', 0)}, siguiente {cuando}"
     return 'sin_explicar', ''
 
 
@@ -246,6 +249,8 @@ def main(argv=None):
     cuenta = Counter(d['situacion'] for d in detalle)
     informe = {'dia': args.dia, 'ventana': [desde, hasta], 'libros': len(detalle), 'situacion': dict(cuenta),
                'cobertura': round(cuenta['en_la_web'] / len(detalle), 3) if detalle else None,
+               'cobertura_amazon': (round(cuenta['en_la_web'] / (len(detalle) - cuenta['no_en_amazon_aun']), 3)
+                                    if len(detalle) > cuenta['no_en_amazon_aun'] else None),
                'motivos_fuera': dict(Counter(d['motivo'] for d in detalle if d['situacion'] != 'en_la_web').most_common(10)),
                'completo': not a_medias, 'parado_por': motivo, 'rondas': rondas, 'listados_a_medias': a_medias,
                'peticiones': presupuesto.peticiones, 'errores': presupuesto.errores[-5:],
