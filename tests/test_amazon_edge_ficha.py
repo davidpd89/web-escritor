@@ -96,3 +96,19 @@ class EdgeFichaTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class LectorSinScroll(unittest.TestCase):
+    """La ficha recién cargada ya trae todo en el HTML (docs/decisiones/0011-amazon-fuentes-edge.md): el lector la mira
+    y mueve el ratón, pero no hace scroll."""
+
+    def test_mirar_no_scroll(self):
+        import amazon_edge
+        lector = amazon_edge.Lector.__new__(amazon_edge.Lector)
+        enviados = []
+        lector.send = lambda method, params=None: enviados.append((params or {}).get('type'))
+        with mock.patch.object(amazon_edge.time, 'sleep'):
+            lector.mirar()
+        self.assertTrue(enviados)
+        self.assertNotIn('mouseWheel', enviados)
+        self.assertFalse(hasattr(amazon_edge.Lector, 'humano'))

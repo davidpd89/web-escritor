@@ -113,25 +113,19 @@ class Lector:
     def _raton(self, x, y):
         self.send('Input.dispatchMouseEvent', {'type': 'mouseMoved', 'x': x, 'y': y})
 
-    def humano(self):
-        """Lo que hace alguien al abrir una ficha: mira arriba, mueve el ratón y baja hasta los detalles a trozos."""
-        time.sleep(random.uniform(1.2, 3.0))
+    def mirar(self):
+        """Lo que hace alguien al abrir una ficha: la mira un momento y mueve el ratón. Sin scroll: la ficha
+        recién cargada ya trae en el HTML los formatos, la edad, la serie, las categorías, la sinopsis, la biografía
+        y las reseñas (sondeo del 21/12/2026, docs/decisiones/0011-amazon-fuentes-edge.md)."""
+        time.sleep(random.uniform(1.5, 4.0))
         x, y = random.randint(300, 900), random.randint(200, 600)
-        for _ in range(random.randint(2, 4)):
+        for _ in range(random.randint(1, 3)):
             nx, ny = random.randint(150, 1200), random.randint(120, 780)
             for paso in range(1, 6):
                 self._raton(x + (nx - x) * paso // 5, y + (ny - y) * paso // 5)
                 time.sleep(random.uniform(0.02, 0.08))
             x, y = nx, ny
             time.sleep(random.uniform(0.3, 1.1))
-        for _ in range(random.randint(5, 9)):
-            self.send('Input.dispatchMouseEvent', {'type': 'mouseWheel', 'x': x, 'y': y, 'deltaX': 0,
-                                                   'deltaY': random.randint(250, 650)})
-            time.sleep(random.uniform(0.4, 1.4))
-        if random.random() < 0.4:  # a veces vuelve un poco hacia arriba
-            self.send('Input.dispatchMouseEvent', {'type': 'mouseWheel', 'x': x, 'y': y, 'deltaX': 0,
-                                                   'deltaY': -random.randint(200, 500)})
-            time.sleep(random.uniform(0.5, 1.5))
 
     def cargar(self, url):
         self.send('Page.navigate', {'url': url})
@@ -148,7 +142,7 @@ class Lector:
             self.abrir()
         try:
             self.cargar(url)
-            self.humano()
+            self.mirar()
             extraido = self.evaluar(self.extractor)
             documento = self.evaluar('document.documentElement.outerHTML') or ''
         except (OSError, ValueError):
