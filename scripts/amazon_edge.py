@@ -161,12 +161,17 @@ class Lector:
 _LECTOR = None
 
 
-def fetch(url):
-    """Igual que `reading_amazon_market.fetch_amazon_page`, con el Edge lector; la pestaña se reutiliza."""
+def lector():
+    """La pestaña compartida del lector: fichas (fetch) y listados (amazon_listados) se turnan en ella."""
     global _LECTOR
     if _LECTOR is None:
         _LECTOR = Lector()
-    return _LECTOR.fetch(url)
+    return _LECTOR
+
+
+def fetch(url):
+    """Igual que `reading_amazon_market.fetch_amazon_page`, con el Edge lector; la pestaña se reutiliza."""
+    return lector().fetch(url)
 
 
 def cerrar():
