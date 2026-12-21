@@ -432,8 +432,9 @@ def validate(data, root, actual):
             work = (b['titulo'].strip().casefold(), tuple(sorted(a.strip().casefold() for a in b['autores'])))
             unico(work_owner, work, name, 'obra duplicada; reunir las ediciones en una ficha')
         require(b.get('publico_amazon') in (None, 'infantil'), f"{name}: publico_amazon inválido")
-        cats = b.get('categorias_amazon')
-        require(cats is None or (isinstance(cats, list) and all(isinstance(c, str) and c.strip() for c in cats)),
+        rutas_amazon = b.get('categorias_amazon')  # no «cats»: ese nombre es la lista de categorías de validate
+        require(rutas_amazon is None or (isinstance(rutas_amazon, list)
+                                         and all(isinstance(r, str) and r.strip() for r in rutas_amazon)),
                 f"{name}: categorias_amazon debe ser lista de rutas")
         if b.get("isbn13"):
             require(valid_isbn(b["isbn13"]), f"{name}: ISBN inválido")
