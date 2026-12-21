@@ -587,6 +587,9 @@ const readingOffers = (() => {
   const showOnly = [...root.querySelectorAll('input[data-show-only]')];
   const groupBox = value => [...boxes].find(b => b.dataset.facet === 'grupo' && b.value === value);
   const syncShowOnly = () => { for (const s of showOnly) { const b = groupBox(s.value); s.checked = Boolean(b?.checked); } };
+  // Tocar «Solo mostrar» marca su casilla de «Tipo de libro» y sigue el mismo camino (URL, recuento, etiquetas).
+  // Desde el primer momento: antes de hidratar estas casillas ya están activas y un clic sin reflejo en el panel se perdía al cargar el índice (Cómic tras recargar no filtraba).
+  showOnly.forEach(s => s.addEventListener('change', () => { const b = groupBox(s.value); if (!b) return; b.checked = s.checked; b.dispatchEvent(new Event('change', {bubbles: true})); }));
 
   const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = (card.dataset.dates || '').split(/\s+/).filter(d => Number.isFinite(exactDay(d))).sort()); };
   const releasedBy = (card, day) => card.dataset.dates === undefined ? released(lowerOf(card)) : !cardDates(card).length || cardDates(card).some(d => d <= day);
@@ -1276,8 +1279,6 @@ const readingOffers = (() => {
       run();
     }));
     [from, to].forEach(f => f?.addEventListener('blur', () => { if (partialDate(f)) return; const before = to?.value; linkDates(); if (to && to.value !== before) { currentPage = 1; apply(); } }));
-    // Tocar «Solo mostrar» marca su casilla de «Tipo de libro» y sigue el mismo camino (URL, recuento, etiquetas).
-    showOnly.forEach(s => s.addEventListener('change', () => { const b = groupBox(s.value); if (!b) return; b.checked = s.checked; b.dispatchEvent(new Event('change', {bubbles: true})); }));
     boxes.forEach(b => b.addEventListener('change', () => {
       if (b.dataset.facet === 'formato') { const legacy = fields.find(f=>f.dataset.filter === 'precio_formato'); if (legacy) legacy.value = ''; fitMode(); }
       // Marcar solo Kindle en el panel es lo mismo que pulsar «Kindle» arriba: entra en la vista (con su URL y su historial).
