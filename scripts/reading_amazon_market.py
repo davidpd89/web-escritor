@@ -812,9 +812,53 @@ SWATCHES={'KINDLE':'ebook','AUDIO_DOWNLOAD':'audiolibro','AUDIOBOOK':'audiolibro
 PAGE_REDISCOVER_AFTER=timedelta(days=30)
 
 
+# Bloque que deja scripts/amazon_edge.py al final del HTML: lo que el navegador pintó (selector de formatos con ASIN y
+# precio, detalles, más vendidos, migas, precios de Audible). Sin él (HTML de urllib) los lectores siguen como antes.
+EDGE_EXTRACT=re.compile(r'<script type="application/json" id="edge-extract">(.*?)</script>',re.S)
+
+
+def edge_extract(document):
+    m=EDGE_EXTRACT.search(document or '')
+    if not m:
+        return {}
+    try:
+        data=json.loads(m.group(1))
+    except ValueError:
+        return {}
+    return data if isinstance(data,dict) else {}
+
+
+def euros_cents(text):
+    """'19,90€', '1.234,56 €' -> céntimos; None si no es un precio."""
+    m=re.search(r'(\d{1,3}(?:\.\d{3})+|\d+),(\d{2})',text or '')
+    return int(m.group(1).replace('.',''))*100+int(m.group(2)) if m else None
+
+
+def edge_format(nombre):
+    return BINDINGS.get(key(nombre or ''))
+
+
+# El CD de audio no es el audiolibro que enlazamos (Audible); «Libro de bolsillo» es otra edición en tapa blanda: solo
+# ocupa la tapa blanda si es la propia ficha o si no hay otra.
+EDGE_SKIP={'cd de audio','audio cd'}
+POCKET='libro de bolsillo'
+
+
+def edge_formats(document):
+    """Opciones del selector pintado, la seleccionada primero y el bolsillo al final: [(formato, item)]."""
+    items=[i for i in edge_extract(document).get('formatos') or [] if isinstance(i,dict) and isinstance(i.get('asin'),str)]
+    items.sort(key=lambda i:(not i.get('seleccionado'),key(i.get('nombre') or '')==POCKET))
+    return [(fmt,i) for i in items if key(i.get('nombre') or '') not in EDGE_SKIP and (fmt:=edge_format(i.get('nombre')))]
+
+
 def swatch_formats(document,asin):
     """{formato: ASIN} from a product page; the selected swatch is the page's own ASIN."""
     found={}
+    for fmt,item in edge_formats(document):
+        if fmt not in found:
+            found[fmt]=asin if item.get('seleccionado') else item['asin']
+    if found:
+        return found
     for m in re.finditer(r'id="tmm-grid-swatch-([A-Z_]+)"(.*?)(?=id="tmm-grid-swatch-|</ul>)',document,re.S):
         fmt=SWATCHES.get(m.group(1))
         if not fmt or fmt in found:
@@ -1208,7 +1252,7 @@ def audit_book(book,fetch,day):
         return {**record,'estado':'sin_ficha' if exc.code==404 else f'http_{exc.code}'}
     except (OSError,ValueError):
         return {**record,'estado':'error'}
-    if ('captcha' in document.lower() or 'bm-verify' in document) and 'tmm-grid-swatch' not in document and 'landingImage' not in document:
+    if page_is_captcha(document):
         return None
     if not verified_formats(book) and not title_matches(re.sub(r'\s*[\(\[].*?[\)\]]','',page_title(document)),book.get('titulo','')):
         # El ISBN-10 no siempre lleva a la misma obra: sin título coincidente no se añade nada.
@@ -1221,8 +1265,106 @@ def audit_book(book,fetch,day):
     record['sin_confirmar']=[f for f in shown if f not in record['amazon']]
     rating=page_rating(document)
     synopsis=page_synopsis(document)  # '' también se guarda: la ficha ya se miró y no tiene descripción
+    ficha=page_ficha(document)
+    if ficha and record['amazon'].get('audiolibro'):
+        audible=audible_public_price(fetch,record['amazon']['audiolibro'],ficha.get('precios',{}).get('audiolibro_socio'))
+        if audible:
+            ficha['precios']['audiolibro']=audible
     return {**record,'estado':'ok','portada_amazon':page_cover_url(document),**({'valoracion':rating} if rating else {}),
-            'sinopsis_amazon':synopsis}
+            'sinopsis_amazon':synopsis,**({'ficha':ficha} if ficha else {})}
+
+
+def page_is_captcha(document):
+    edge=edge_extract(document)
+    if edge:
+        return bool(edge.get('captcha'))
+    return ('captcha' in document.lower() or 'bm-verify' in document) and 'tmm-grid-swatch' not in document and 'landingImage' not in document
+
+
+def audible_public_price(fetch,asin,member=None):
+    """Precio de compra sin suscripción de un audiolibro de Audible, de su propia ficha (pinta socio y compra; el de
+    compra es el mayor). None si la ficha no se lee o solo muestra el de socio: nunca se publica el de socio."""
+    try:
+        document=fetch(f'https://www.amazon.es/dp/{asin}')
+    except (OSError,ValueError):
+        return None
+    prices=[c for c in (euros_cents(p) for p in edge_extract(document).get('precios_audible') or []) if c]
+    if not prices or (len(prices)==1 and prices[0]==member):
+        return None
+    return max(prices)
+
+
+SPANISH_MONTHS=('enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre')
+AGE_RANGE=re.compile(r'(\d{1,2})\s*(años|meses)?\s*(?:-|–|a)\s*(\d{1,2})\s*(años|meses)',re.I)
+AGE_FROM=re.compile(r'(?:a partir de|desde(?: los)?|m[aá]s de)\s*(\d{1,2})\s*(años|meses)|(\d{1,2})\s*(años|meses)\s*(?:y m[aá]s|o m[aá]s|\+)',re.I)
+
+
+def spanish_date(text):
+    m=re.search(r'(\d{1,2})\s+(?:de\s+)?([a-záéíóú]+)\s+(?:de\s+)?(\d{4})',(text or '').lower())
+    if not m or m.group(2) not in SPANISH_MONTHS:
+        return None
+    try:
+        return date(int(m.group(3)),SPANISH_MONTHS.index(m.group(2))+1,int(m.group(1))).isoformat()
+    except ValueError:
+        return None
+
+
+def reading_age(text):
+    """'Edad sugerida por los clientes: A partir de 16 años' -> {'texto','min','max','fuente'} en años (meses / 12)."""
+    raw=' '.join((text or '').split())
+    if not raw:
+        return None
+    age={'texto':raw,'min':None,'max':None,'fuente':'clientes' if 'clientes' in raw.lower() else 'editorial'}
+    years=lambda n,unit:int(n)//12 if unit.lower()=='meses' else int(n)
+    if (m:=AGE_RANGE.search(raw)):
+        age['min'],age['max']=years(m.group(1),m.group(2) or m.group(4)),years(m.group(3),m.group(4))  # «18 meses a 3 años»
+    elif (m:=AGE_FROM.search(raw)):
+        n,unit=(m.group(1),m.group(2)) if m.group(1) else (m.group(3),m.group(4))
+        age['min']=years(n,unit)
+    return age
+
+
+def page_ficha(document):
+    """Lo que la ficha pintada dice del libro y la API no da: edad, páginas, fecha, editorial, saga, puestos en los más
+    vendidos por categoría, migas y precio de cada formato (el de socio de Audible aparte). {} sin bloque del Edge."""
+    data=edge_extract(document)
+    if not data:
+        return {}
+    details={k:v for k,v in (data.get('detalles') or {}).items() if isinstance(k,str) and isinstance(v,str)}
+    ficha={}
+    if (age:=next((v for k,v in details.items() if 'edad' in k.lower()),None)) and (parsed:=reading_age(age)):
+        ficha['edad']=parsed
+    pages=details.get('Longitud de impresión') or details.get('Número de páginas') or ''
+    if (m:=re.search(r'(\d[\d.]*)\s*p[aá]ginas',pages)):
+        ficha['paginas']=int(m.group(1).replace('.',''))
+    if (published:=spanish_date(details.get('Fecha de publicación'))):
+        ficha['fecha_publicacion']=published
+    if details.get('Editorial'):
+        ficha['editorial']=re.sub(r'\s*[;(].*$','',details['Editorial']).strip()
+    for label,value in details.items():
+        if (m:=re.fullmatch(r'Libro (\d+) de (\d+)',label.strip())):
+            ficha['saga']={'nombre':value,'numero':int(m.group(1)),'total':int(m.group(2))}
+            break
+    ranks=[{'puesto':r['puesto'],'categoria':r['categoria']} for r in data.get('mas_vendidos') or []
+           if isinstance(r,dict) and isinstance(r.get('puesto'),int) and isinstance(r.get('categoria'),str)]
+    if ranks:
+        ficha['mas_vendidos']=ranks
+    if (crumbs:=[c for c in data.get('migas') or [] if isinstance(c,str)]):
+        ficha['migas']=crumbs
+    prices={}
+    for fmt,item in edge_formats(document):
+        cents=euros_cents(item.get('precio'))
+        if not cents:
+            continue
+        if fmt=='audiolibro' and item.get('socio'):
+            prices.setdefault('audiolibro_socio',cents)
+        elif key(item.get('nombre') or '')==POCKET and not item.get('seleccionado'):
+            ficha.setdefault('bolsillo',{'asin':item['asin'],'precio_centimos':cents})
+        else:
+            prices.setdefault(fmt,cents)
+    if prices:
+        ficha['precios']=prices
+    return ficha
 
 
 def apply_audit(book,record,tag):
@@ -1239,6 +1381,13 @@ def apply_audit(book,record,tag):
         options.append({'formato':fmt,'url':f'https://www.amazon.es/dp/{found}?tag={tag}',
                         'fuente_url':f'https://www.amazon.es/dp/{found}','fecha_verificacion':record['fecha']})
         added+=1
+    # Precio leído en la ficha (el público de Audible, no el de socio) solo donde la web no tiene ninguno: el barrido
+    # de la API sigue mandando, pero a Audible la API casi nunca le da precio público.
+    prices=(record.get('ficha') or {}).get('precios') or {}
+    for option in options:
+        cents=prices.get(option['formato'])
+        if isinstance(cents,int) and cents>0 and not option.get('precio_centimos'):
+            option.update(precio_centimos=cents,fecha_verificacion=record['fecha'])
     options.sort(key=lambda o:FORMAT_ORDER.index(o['formato']))
     book['formatos_pagina_buscados']=record['fecha']
     return added
