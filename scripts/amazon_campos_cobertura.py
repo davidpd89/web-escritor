@@ -84,6 +84,17 @@ def tabla(nombre, registros):
     return '\n'.join(lineas) + '\n'
 
 
+# Los checkouts (este, sus worktrees y el del Edge lector) cuelgan de la carpeta GIT; fuera de ella no se lee nada.
+CHECKOUTS = next((p for p in ROOT.resolve().parents if p.name.lower() == 'git'), ROOT.resolve().parent)
+
+
+def acotar(raiz):
+    raiz = Path(raiz).resolve()
+    if not raiz.is_relative_to(CHECKOUTS):
+        raise SystemExit(f'--raiz debe estar dentro de {CHECKOUTS}')
+    return raiz
+
+
 def informe(raiz):
     raiz = Path(raiz)
     fichas = filas(leer(raiz / '.local/reading-amazon-audit/audit.json'))
@@ -107,7 +118,7 @@ def main(argv=None):
     p.add_argument('--raiz', default=str(ROOT), help='checkout con .local/ (el del Edge lector)')
     p.add_argument('--doc', action='store_true', help='escribir el bloque en docs/amazon-campos.md')
     a = p.parse_args(argv)
-    texto = informe(a.raiz)
+    texto = informe(acotar(a.raiz))
     if a.doc:
         escribir_doc(texto)
     print(texto)
