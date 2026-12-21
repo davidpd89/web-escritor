@@ -447,6 +447,44 @@ def semillas_mas_vendidos(get, day, known):
             'en_catalogo': sum(1 for _, i, _ in rows if i in known), 'nuevas': added, 'subidas': raised}
 
 
+def amazon_listings_path():
+    return WORK / 'amazon-listados.json'
+
+
+def semillas_amazon_listados(day, known, ahead=None, back=None):
+    """Libros que el barredor del Edge lector vio en los listados de Amazon por fecha (scripts/amazon_listados.py;
+    llega de la rama catalogo-estado con el resto del estado) y el catálogo aún no tiene: a la cola con su fecha,
+    para que seed_order los ponga por cercanía a hoy. Sin petición ninguna: el listado ya está leído."""
+    listados = read_json(amazon_listings_path(), {})
+    if not listados:
+        return {'sin_listado': True}
+    today = date.fromisoformat(day)
+    ahead = FRESH_AHEAD if ahead is None else ahead  # la ventana de novedades de siempre (definida más abajo)
+    back = FRESH_BACK if back is None else back
+    first, last = (today - timedelta(days=back)).isoformat(), (today + timedelta(days=ahead)).isoformat()
+    state = read_json(seeds_path(), {})
+    queue = state.setdefault('cola', {})
+    discarded = discarded_isbns()
+    added = dated = out_of_window = 0
+    for isbn, row in listados.items():
+        if isbn in known or isbn in discarded:
+            continue
+        release = dia_valido(row.get('fecha'))
+        if release and not first <= release <= last:
+            out_of_window += 1  # lo lejano entra cuando se acerque: el barredor lo vuelve a ver cada día
+            continue
+        seed = queue.get(isbn)
+        if seed is None:
+            seed = queue[isbn] = {'primera': day, 'intentos': 0, 'siguiente': day, 'fuente': 'amazon-listados'}
+            added += 1
+        if release and not seed.get('fecha'):
+            seed['fecha'] = release
+            dated += 1
+    write_json(seeds_path(), state)
+    return {'vistos': len(listados), 'en_catalogo': sum(1 for i in listados if i in known), 'nuevas': added,
+            'con_fecha': dated, 'fuera_de_ventana': out_of_window}
+
+
 def dia_valido(value):
     """El día AAAA-MM-DD de `value` si existe en el calendario; si no, None. Una fecha con la forma buena y el día
     imposible (2026-11-31, 2027-02-29) pasaba la expresión regular y tumbaba después con ValueError todo el lote que
@@ -2260,6 +2298,8 @@ def main(argv=None):
                 report['semillas_mas_vendidos'] = semillas_mas_vendidos(http_get, args.dia, known)
             except (OSError, ValueError) as exc:  # sin la lista hoy: la foto de la semana sigue valiendo
                 report['semillas_mas_vendidos'] = {'error': str(exc)[:120]}
+        if cfg.get('semillas_amazon_listados', True):  # ADR 0011 fase 3: lo que el Edge lector vio por fecha
+            report['semillas_amazon_listados'] = semillas_amazon_listados(args.dia, known)
         added = 0
         if backlog < 3 * limit and cfg.get('semillas_sitemaps', 2):
             try:
