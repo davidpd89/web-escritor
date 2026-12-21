@@ -869,7 +869,7 @@
       "descripcion": "Libros de Halloween y de la noche de difuntos: miedo, brujas y fantasmas para octubre.",
       "id": "halloween",
       "nombre": "Halloween",
-      "orden": 161,
+      "orden": 162,
       "slug": "halloween",
       "tipo": "temporada"
     },
@@ -878,8 +878,53 @@
       "descripcion": "Libros de Semana Santa y Cuaresma: historia, arte, devoción y relatos.",
       "id": "semana-santa",
       "nombre": "Semana Santa",
-      "orden": 163,
+      "orden": 170,
       "slug": "semana-santa",
+      "tipo": "temporada"
+    },
+    {
+      "activa": true,
+      "descripcion": "Libros de Reyes Magos: cuentos y actividades de la noche del 5 de enero.",
+      "id": "reyes",
+      "nombre": "Reyes Magos",
+      "orden": 161,
+      "slug": "reyes",
+      "tipo": "temporada"
+    },
+    {
+      "activa": true,
+      "descripcion": "Libros para el Día del Padre: homenajes, recuerdos y cuentos para papá.",
+      "id": "dia-padre",
+      "nombre": "Día del Padre",
+      "orden": 164,
+      "slug": "dia-padre",
+      "tipo": "temporada"
+    },
+    {
+      "activa": true,
+      "descripcion": "Libros para el Día de la Madre: homenajes, recuerdos y cuentos para mamá.",
+      "id": "dia-madre",
+      "nombre": "Día de la Madre",
+      "orden": 165,
+      "slug": "dia-madre",
+      "tipo": "temporada"
+    },
+    {
+      "activa": true,
+      "descripcion": "Libros sobre Sant Jordi, el Día del Libro y el amor por la lectura.",
+      "id": "dia-libro",
+      "nombre": "Día del Libro y Sant Jordi",
+      "orden": 166,
+      "slug": "dia-libro",
+      "tipo": "temporada"
+    },
+    {
+      "activa": true,
+      "descripcion": "Libros para la Primera Comunión: recuerdos, firmas y cuentos para el día.",
+      "id": "comuniones",
+      "nombre": "Primera Comunión",
+      "orden": 167,
+      "slug": "comuniones",
       "tipo": "temporada"
     }
   ],

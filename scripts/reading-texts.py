@@ -449,8 +449,12 @@ def compare_classification(p, c):
     agree = same_genre and same_public
     if not agree and len(reason) < 20:
         return None, 'no coincide y falta el motivo'
-    return {'genero_gpt': genre, 'publico_gpt': public, 'genero_nuestro': mine.get('generos', []),
-            'publico_nuestro': mine.get('publico'), 'coincide': agree, 'motivo': reason}, None
+    record = {'genero_gpt': genre, 'publico_gpt': public, 'genero_nuestro': mine.get('generos', []),
+              'publico_nuestro': mine.get('publico'), 'coincide': agree, 'motivo': reason}
+    seasons = reading_taxonomy.opinion_seasons(c.get('temporadas'))  # fuera de lista se ignora: no tumba la ficha
+    if seasons is not None:
+        record['temporadas_gpt'] = seasons
+    return record, None
 
 
 def source_hash(p):
@@ -731,6 +735,7 @@ def build_prompt(payloads, state=None):
         'No traslades módulos ni títulos afines entre libros del lote.\n\n'
         if len(payloads) > 5 else '')
     return control_lote + worn_section() + (PROMPT.read_text(encoding='utf-8').replace('{{GENEROS}}', ', '.join(f'«{g}»' for g in GENEROS))
+            .replace('{{TEMPORADAS}}', reading_taxonomy.season_prompt())
             .replace('{{APERTURAS_GASTADAS}}', ', '.join(f'«{a}»' for a in APERTURAS_GASTADAS))
             .replace('{{LIBROS}}', json.dumps(books, ensure_ascii=False)))
 

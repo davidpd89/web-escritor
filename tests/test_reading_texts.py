@@ -568,6 +568,13 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertFalse(record['coincide'])
         self.assertEqual(texts.compare_classification(self.payload, {'genero': 'Inventado', 'publico': 'adultos'})[1], 'género fuera de la lista')
         self.assertEqual(texts.compare_classification(self.payload, {'genero': 'Fantasía', 'publico': 'veteranos'})[1], 'público fuera de la lista')
+        # Temporadas (21/12): opcionales; las de fuera de lista se ignoran sin tumbar la opinión; sin campo, sin clave.
+        self.assertIn('"halloween":', prompt)
+        self.assertNotIn('{{TEMPORADAS}}', prompt)
+        self.assertNotIn('temporadas_gpt', texts.compare_classification(self.payload, agree)[0])
+        record, why = texts.compare_classification(self.payload, {**agree, 'temporadas': ['Navidad', 'Carnaval']})
+        self.assertIsNone(why)
+        self.assertEqual(record['temporadas_gpt'], ['navidad'])
         with tempfile.TemporaryDirectory() as tmp:
             out, state = Path(tmp), {}
             row = {**self.good, 'clasificacion': {**agree, 'publico': other_public, 'motivo': 'La sinopsis habla de escenas explícitas y de adultos.'}}

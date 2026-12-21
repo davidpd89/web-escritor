@@ -69,6 +69,26 @@ class ChildrenGenreTests(unittest.TestCase):
         tax.repair_classification(data)
         self.assertEqual(json.dumps(data, sort_keys=True), before, 'sync_seasons no es idempotente')
 
+    def test_seasons_marked_by_the_ficha(self):
+        """La ficha (21/12) marca temporadas sin patrón (verano, Día de la Madre) y las que el título no nombra; las
+        que no están en la lista, sobran del máximo o no tienen criterio (Semana Santa) se ignoran."""
+        data = catalogue(('a', 'El verano en que me enamoré', ['romance']), ('b', 'Mamá, ¿me cuentas tu historia?', ['narrativa']),
+                         ('c', 'Drácula', ['terror']), ('d', 'Alas de sangre', ['fantasia']), ('e', 'Noche de Reyes', ['teatro']))
+        opinions = {'a': {'temporadas_gpt': ['verano']}, 'b': {'temporadas_gpt': ['Dia de la madre', 'inventada']},
+                    'c': {'temporadas_gpt': ['halloween', 'navidad', 'reyes']}, 'd': {'temporadas_gpt': []},
+                    'e': {'temporadas_gpt': ['semana-santa']}}
+        by_book = {b['id']: cats_of(data, b['id']) for b in data['libros']}
+        tax.sync_seasons(data, by_book, opinions)
+        self.assertIn('verano', cats_of(data, 'a'))
+        self.assertIn('dia-madre', cats_of(data, 'b'))
+        self.assertFalse(cats_of(data, 'c') & tax.SEASON_IDS, 'tres temporadas: la ficha no aplicó el criterio')
+        self.assertFalse(cats_of(data, 'd') & tax.SEASON_IDS)
+        self.assertFalse(cats_of(data, 'e') & tax.SEASON_IDS, 'Noche de Reyes (Shakespeare) no es de Reyes Magos')
+        self.assertEqual(tax.opinion_seasons(None), None)
+        self.assertEqual(tax.opinion_seasons(['Reyes', 'reyes']), ['reyes'])
+        self.assertNotIn('semana-santa', tax.SEASON_CRITERIA)
+        self.assertTrue(set(tax.SEASON_CRITERIA) <= tax.SEASON_IDS)
+
     def test_infantil_is_the_primary_tag(self):
         order = sorted([{'id': 'terror', 'tipo': 'genero', 'orden': 1}, {'id': 'infantil', 'tipo': 'genero', 'orden': 99}],
                        key=tax.category_priority)
