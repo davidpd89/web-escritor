@@ -942,6 +942,10 @@ def autores_refresh():
         stats['fotos_wikipedia'] = author_photos.run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
     except Exception as exc:  # Wikipedia caída no deshace lo casado en Wikidata
         print(f'::warning::Fotos por Wikipedia fallidas: {type(exc).__name__}: {exc}', flush=True)
+    try:  # los que siguen sin foto: la de su página de autor en Amazon (la localizó el lector de autores)
+        stats['fotos_amazon'] = author_photos.amazon_run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
+    except Exception as exc:  # catalogo-estado ilegible no deshace lo anterior
+        print(f'::warning::Fotos de Amazon fallidas: {type(exc).__name__}: {exc}', flush=True)
     print('Autores: ' + json.dumps(stats, ensure_ascii=True), flush=True)
     write_if_changed(ROOT / '.ci/reading-intake/autores-report.json', stats)
     try:

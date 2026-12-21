@@ -4860,7 +4860,7 @@ def render_photo_credits(authors, template):
     trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Autores', AUTHORS_BASE), ('Créditos de las fotos', PHOTO_CREDITS_URL)]
     crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">Créditos de las fotos</li>'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
-            '<h1>Créditos de las fotos de autores</h1><p>Las fotos de las fichas de autor tienen licencia libre. Aquí figuran su autor, su licencia y la página de origen.</p>'
+            '<h1>Créditos de las fotos de autores</h1><p>Las fotos de las fichas de autor proceden de Wikimedia Commons, con licencia libre, o de la página del autor en Amazon. Aquí figuran su autor, su licencia o procedencia y la página de origen.</p>'
             '<ul class="catalogue-photo-credits">' + ''.join(photo_credit(a) for a in shown) + '</ul>'
             '<div class="catalogue-end"><a class="text-action" href="' + AUTHORS_BASE + '">Ver todos los autores</a></div></main>')
     canonical = SITE + PHOTO_CREDITS_URL

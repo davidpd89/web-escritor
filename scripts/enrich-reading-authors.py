@@ -402,6 +402,21 @@ def names_author(filename: str, entity: dict) -> bool:
     return any(len(s) >= 3 and s in plain for s in surnames)
 
 
+def store_photo(raw: bytes, slug: str, root: Path) -> dict:
+    """La imagen reducida a PHOTO_WIDTH en WebP, guardada en el almacén de portadas: {url, ancho, alto}."""
+    from PIL import Image
+    image = Image.open(io.BytesIO(raw))
+    image = image.convert('RGB')
+    if image.width > PHOTO_WIDTH:
+        image = image.resize((PHOTO_WIDTH, round(image.height * PHOTO_WIDTH / image.width)), Image.LANCZOS)
+    buffer = io.BytesIO()
+    image.save(buffer, 'WEBP', quality=80, method=6)
+    content = buffer.getvalue()
+    path = cover_store.fresh_name(f'{cover_store.LOGICAL_PREFIX}autor-{slug}.webp', content)
+    cover_store.put(root, path, content)
+    return {'url': path, 'ancho': image.width, 'alto': image.height}
+
+
 def photo_file(title: str, slug: str, root: Path) -> dict | None:
     data = get_json(COMMONS, {'action': 'query', 'titles': title, 'prop': 'imageinfo',
                               'iiprop': 'url|extmetadata', 'iiurlwidth': PHOTO_WIDTH})
@@ -415,17 +430,7 @@ def photo_file(title: str, slug: str, root: Path) -> dict | None:
     artist = strip_html(meta.get('Artist', {}).get('value', '')) or 'Autor desconocido'
     if not FREE.match(licence):
         return None
-    from PIL import Image
-    image = Image.open(io.BytesIO(get_bytes(info['thumburl'])))
-    image = image.convert('RGB')
-    if image.width > PHOTO_WIDTH:
-        image = image.resize((PHOTO_WIDTH, round(image.height * PHOTO_WIDTH / image.width)), Image.LANCZOS)
-    buffer = io.BytesIO()
-    image.save(buffer, 'WEBP', quality=80, method=6)
-    content = buffer.getvalue()
-    path = cover_store.fresh_name(f'{cover_store.LOGICAL_PREFIX}autor-{slug}.webp', content)
-    cover_store.put(root, path, content)
-    result = {'url': path, 'ancho': image.width, 'alto': image.height, 'autor': artist[:120], 'licencia': licence[:60],
+    result = {**store_photo(get_bytes(info['thumburl']), slug, root), 'autor': artist[:120], 'licencia': licence[:60],
               'fuente_url': info.get('descriptionurl') or f'https://commons.wikimedia.org/wiki/{urllib.parse.quote(title)}'}
     licence_url = meta.get('LicenseUrl', {}).get('value', '')
     if licence_url.startswith('http'):

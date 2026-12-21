@@ -20,7 +20,6 @@ from __future__ import annotations
 import json
 import random
 import re
-import subprocess
 import sys
 import time
 from datetime import date, datetime, timedelta
@@ -254,6 +253,16 @@ def biografias(texto):
         return {}
     return {i: r['biografia'] for i, r in (almacen or {}).items()
             if isinstance(r, dict) and isinstance(r.get('biografia'), str) and r['biografia'].strip()}
+
+
+def fotos(texto):
+    """{ID: URL de la foto} del `amazon-autores.json` publicado; vacío si no se puede leer."""
+    try:
+        almacen = json.loads(texto) if texto else {}
+    except ValueError:
+        return {}
+    return {i: r['foto'] for i, r in (almacen or {}).items()
+            if isinstance(r, dict) and isinstance(r.get('foto'), str) and r['foto'].startswith('https://')}
 
 
 if __name__ == '__main__':
