@@ -33,6 +33,9 @@ try {
     page.on('pageerror',e=>errors.push(e.message));
     await page.clock.install({time:new Date('2026-10-21T10:00:00Z')});
     await context.route('**/recomendaciones/',r=>r.fulfill({contentType:'text/html',body:fixture.catalogues[count].html}));
+    // Un género con página propia cambia la ruta (/recomendaciones/generos/terror/): al recargar ahí se sirve el mismo
+    // catálogo del fixture, que marca el género por la ruta; si no, llegaría la página real del servidor.
+    await context.route(/\/recomendaciones\/generos\/[a-z0-9-]+\/$/,r=>r.fulfill({contentType:'text/html',body:fixture.catalogues[count].html}));
     for (const [path, body] of Object.entries(fixture.catalogues[count].pages)) await context.route('**'+path,r=>r.fulfill({contentType:'text/html',body}));
     await context.route('**/assets/reading-covers/qa-*',r=>r.fulfill({contentType:'image/png',body:Buffer.from(fixture.cover,'base64')}));
     await context.route('**/assets/reading-market.json',r=>r.fulfill({json:{schema_version:1,offers:[],ratings:[]}}));
