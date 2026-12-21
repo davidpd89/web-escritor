@@ -22,6 +22,16 @@ def ida_y_vuelta(libro):
     return json.loads(json.dumps(libro))  # el libro viaja como JSON por la rama catalogo-estado
 
 
+class MediodiaTest(unittest.TestCase):
+    def test_mediodia_carga_siempre_aunque_la_noche_publicara(self):
+        # David, 21/12: las novedades del día no esperan a la noche; la de mediodía carga como una manual.
+        de_noche = datetime(2026, 12, 21, 1, 0, tzinfo=timezone.utc)
+        libro = noche.cerrar(noche.abrir(None, de_noche, 1, 1, 's', 'cron')[2], de_noche, 1, 1, 'success')
+        cargar, porque, _ = noche.abrir(libro, datetime(2026, 12, 21, 11, 20, tzinfo=timezone.utc), 2, 1, 's',
+                                        'mediodia')
+        self.assertTrue(cargar, porque)
+
+
 class SimulacionF1Test(unittest.TestCase):
     """60 cargas seguidas de 22:30 UTC a 05:30 UTC (cruza las dos medianoches), en invierno y en verano."""
 

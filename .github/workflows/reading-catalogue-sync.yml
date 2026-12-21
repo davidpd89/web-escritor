@@ -14,6 +14,9 @@ on:
     # intake con el turno del grupo, así un cron retrasado no repite la de un respaldo.
     - cron: '47 1 * * *'
     - cron: '17 3 * * *'
+    # Carga de mediodía (12:17 Madrid en invierno; David, 21/12: es un portal de novedades y lo de hoy no puede
+    # esperar a la noche). Carga siempre, como una manual: no la frena la carga de la noche publicada.
+    - cron: '17 11 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -79,6 +82,7 @@ jobs:
             workflow_dispatch:true:*) python3 scripts/ci_intake_backup.py >> "$GITHUB_OUTPUT" ;;
             workflow_dispatch:*) echo run=true >> "$GITHUB_OUTPUT" ;;
             schedule:*:'17 0 * * *'|schedule:*:'47 1 * * *'|schedule:*:'17 3 * * *') python3 scripts/ci_intake_backup.py >> "$GITHUB_OUTPUT" ;;
+            schedule:*:'17 11 * * *') echo run=true >> "$GITHUB_OUTPUT" ;;
             *) echo run=false >> "$GITHUB_OUTPUT" ;;
           esac
   contratos:
@@ -154,11 +158,13 @@ jobs:
           EVENT: ${{ github.event_name }}
           RESPALDO: ${{ inputs.respaldo }}
           PEDIDO: ${{ inputs.motivo }}
+          RELOJ: ${{ github.event.schedule }}
         shell: bash
         run: |
           MOTIVO="${PEDIDO:-manual}"
           if [ "$RESPALDO" = 'true' ]; then MOTIVO=respaldo; fi
           if [ "$EVENT" = 'schedule' ]; then MOTIVO=cron; fi
+          if [ "$RELOJ" = '17 11 * * *' ]; then MOTIVO=mediodia; fi
           python scripts/noche.py abrir --motivo "$MOTIVO" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v7
         if: inputs.dry_run || steps.libro.outputs.cargar == 'true'

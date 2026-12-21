@@ -257,7 +257,8 @@ class CargaDiferidaTest(unittest.TestCase):
     def test_reloj_con_siguiente_son_todos_los_crons_menos_el_ultimo(self):
         import yaml
         wf = yaml.safe_load((ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8'))
-        crons = [c['cron'] for c in wf[True]['schedule']]
+        # La de mediodía no es un reloj de la noche: carga siempre y nunca difiere.
+        crons = [c['cron'] for c in wf[True]['schedule'] if c['cron'] != '17 11 * * *']
         por_hora = sorted(crons, key=lambda c: (int(c.split()[1]), int(c.split()[0])))
         self.assertEqual(sorted(mv.RELOJ_CON_SIGUIENTE), sorted(por_hora[:-1]))
         for actual, siguiente in zip(por_hora, por_hora[1:]):

@@ -43,7 +43,10 @@ class RatingWorkflowContract(unittest.TestCase):
         self.assertIn("cron: '17 0 * * *'", yaml)
         self.assertIn("schedule:*:'17 0 * * *'|schedule:*:'47 1 * * *'|schedule:*:'17 3 * * *') python3 scripts/ci_intake_backup.py", yaml)
         # Más dos respaldos que solo cargan si esa noche no hubo carga (07/11: el de las 00:17 no saltó).
-        self.assertEqual(yaml.count("- cron:"), 3)
+        # Y la de mediodía (David, 21/12), que carga siempre: las novedades del día no esperan a la noche.
+        self.assertEqual(yaml.count("- cron:"), 4)
+        self.assertIn("schedule:*:'17 11 * * *') echo run=true", yaml)
+        self.assertIn("if [ \"$RELOJ\" = '17 11 * * *' ]; then MOTIVO=mediodia; fi", yaml)
         # GitHub drops crons: a night batch that published books dispatches the next one.
         self.assertIn("name: Chain the next night batch", yaml)
         self.assertIn("bash scripts/despachar_carga.sh", yaml)
