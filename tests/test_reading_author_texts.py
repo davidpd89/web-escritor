@@ -39,6 +39,28 @@ def answer(**over):
     return t
 
 
+class KnownFactsTest(unittest.TestCase):
+    """La bio ya verificada viaja al prompt para que GPT reescriba en vez de investigar, sin invalidar fichas vigentes."""
+
+    def test_bio_verificada_y_descripcion_van_en_datos_conocidos(self):
+        a = {'biografia_breve': 'Ana Pérez es novelista.', 'biografia_fuente_url': 'https://editorial.es/ana',
+             'wikidata_descripcion': 'escritora española', 'biografia_amazon': 'Ana Pérez nació en Valladolid.'}
+        self.assertEqual(rat.known_facts(a), {'biografia': 'Ana Pérez es novelista.', 'biografia_fuente': 'https://editorial.es/ana',
+                                              'biografia_amazon': 'Ana Pérez nació en Valladolid.', 'descripcion_wikidata': 'escritora española'})
+
+    def test_bio_descartada_no_se_pasa(self):
+        self.assertEqual(rat.known_facts({'biografia_breve': 'Otra persona.', 'biografia_descartada': True}), {})
+
+    def test_datos_conocidos_no_cambian_el_hash(self):
+        p = dict(PAYLOAD)
+        self.assertEqual(rat.source_hash(p), rat.source_hash({**p, 'datos_conocidos': {'biografia': 'x'}}))
+
+    def test_el_prompt_pide_reescribir_y_buscar_solo_lo_que_falta(self):
+        text = rat.build_prompt({**PAYLOAD, 'datos_conocidos': {'biografia': 'Ana Pérez es novelista.'}})
+        self.assertIn('datos_conocidos', text)
+        self.assertIn('Busca en internet solo lo que no traen', text)
+
+
 class ValidateTest(unittest.TestCase):
     def test_valid_answer_is_cleaned(self):
         text, errors = rat.validate(PAYLOAD, answer(), year=2026)
