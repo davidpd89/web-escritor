@@ -1759,7 +1759,8 @@ def amazon_destination(b):
     mientras la tarjeta enseñaba la tapa blanda con su precio (21/12, David). Sin ningún precio, o en preventa (su
     formato aún puede no tener precio y ya se reserva), como antes."""
     offers = purchase_formats(b)
-    out = (b.get('fecha_publicacion') or '9999') <= (HOY or b.get('fecha_actualizacion') or '')
+    # Sin --hoy, el día de Madrid: el bucle de textos llama aquí con el catálogo aligerado (sin fechas de revisión).
+    out = (b.get('fecha_publicacion') or '9999') <= (HOY or site_clock.site_today().isoformat())
     priced = [o for o in offers if o.get('precio_centimos')] if out else []
     usable = priced or offers
     own = b.get('url_amazon_afiliada')
