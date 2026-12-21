@@ -880,6 +880,8 @@ const readingOffers = (() => {
       fuzzyQuery = v.q; const near = cards.filter(card => matches(card, v));
       if (near.some(card => relevance(card, queryOf(v), [], true) > 0)) hits = near; else fuzzyQuery = null;
     }
+    // Orden por precio de un formato: solo los libros con precio real en ese formato (no «Prueba gratis» ni sin precio).
+    if (/^precio_/.test(v.orden || '')) { const priced = [v.orden.slice(7)]; hits = hits.filter(card => priceOf(card, priced) != null); }
     // Con texto buscado y el orden por defecto, primero lo más pertinente; el orden elegido a mano se respeta.
     const terms = v.q ? queryOf(v) : [], byRelevance = terms.length && (!v.orden || v.orden === sortField?.options[0]?.value);
     const rawWords = byRelevance ? v.q.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).filter(Boolean) : [];
@@ -1302,6 +1304,11 @@ const readingOffers = (() => {
     let typing = 0, lastTyped = -Infinity;
     fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => {
       if (partialDate(f)) return;
+      // Ordenar por el precio de un formato marca ese formato: la lista queda en él, con su vista y su URL.
+      if (f.dataset.filter === 'orden' && /^precio_/.test(f.value)) {
+        const want = f.value.slice(7);
+        if (boxes.some(b => b.dataset.facet === 'formato' && b.value === want)) for (const b of boxes) if (b.dataset.facet === 'formato') b.checked = b.value === want;
+      }
       const run = () => { typing = 0; linkDates(document.activeElement !== f); currentPage = 1; apply(); };
       clearTimeout(typing);
       if (f.dataset.filter === 'q' && f.value) {
