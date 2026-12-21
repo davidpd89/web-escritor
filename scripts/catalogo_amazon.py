@@ -485,6 +485,37 @@ def semillas_amazon_listados(day, known, ahead=None, back=None):
             'con_fecha': dated, 'fuera_de_ventana': out_of_window}
 
 
+ESCALON_AUTOR_CON_FICHA = 1   # seed_order: detrás de los autores de novedades (0), delante de las sin escalón
+
+
+def semillas_amazon_autores(day, known):
+    """Libros de papel que el lector de páginas de autor vio (scripts/amazon_autores.py: `amazon-autores.json`, de la
+    rama catalogo-estado como los listados) y el catálogo aún no tiene: a la cola como autor con ficha, porque el
+    autor ya la tiene. Fuera las ediciones de los grupos de ISBN en inglés (978-0, 978-1): la página de autor de
+    amazon.es las mezcla con las castellanas y solo gastarían intentos de la ingesta. Sin petición ninguna."""
+    autores = read_json(WORK / 'amazon-autores.json', {})
+    if not autores:
+        return {'sin_autores': True}
+    vistos = {libro['isbn13'] for fila in autores.values() if isinstance(fila, dict)
+              for libro in fila.get('libros') or [] if isinstance(libro, dict) and libro.get('isbn13')}
+    state = read_json(seeds_path(), {})
+    queue = state.setdefault('cola', {})
+    discarded = discarded_isbns()
+    added = english = 0
+    for isbn in sorted(vistos):
+        if isbn in known or isbn in discarded:
+            continue
+        if isbn.startswith(('9780', '9781')):
+            english += 1
+            continue
+        if isbn not in queue:
+            queue[isbn] = {'primera': day, 'intentos': 0, 'siguiente': day, 'fuente': 'amazon-autores',
+                           'escalon': ESCALON_AUTOR_CON_FICHA}
+            added += 1
+    write_json(seeds_path(), state)
+    return {'vistos': len(vistos), 'en_catalogo': len(vistos & set(known)), 'nuevas': added, 'en_ingles': english}
+
+
 def dia_valido(value):
     """El día AAAA-MM-DD de `value` si existe en el calendario; si no, None. Una fecha con la forma buena y el día
     imposible (2026-11-31, 2027-02-29) pasaba la expresión regular y tumbaba después con ValueError todo el lote que
@@ -2300,6 +2331,8 @@ def main(argv=None):
                 report['semillas_mas_vendidos'] = {'error': str(exc)[:120]}
         if cfg.get('semillas_amazon_listados', True):  # ADR 0011 fase 3: lo que el Edge lector vio por fecha
             report['semillas_amazon_listados'] = semillas_amazon_listados(args.dia, known)
+        if cfg.get('semillas_amazon_autores', True):  # todos los libros de los autores con ficha (página de autor)
+            report['semillas_amazon_autores'] = semillas_amazon_autores(args.dia, known)
         added = 0
         if backlog < 3 * limit and cfg.get('semillas_sitemaps', 2):
             try:
