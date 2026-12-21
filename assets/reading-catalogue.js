@@ -778,14 +778,21 @@ const readingOffers = (() => {
       labels.forEach((label, i) => { if (label.dataset.order == null) label.dataset.order = i; if (label.dataset.base == null) label.dataset.base = label.dataset.count || 0; });
       // Las vacías sí bajan al final (y quedan desactivadas): la marcada ya no sube, así que no se mueve bajo el cursor.
       const empty = label => label.classList.contains('is-empty') && !label.querySelector('input').checked ? 1 : 0;
-      const ordered = [...labels].sort((a, b) => empty(a) - empty(b) || (FIXED_ORDER.includes(k) ? 0 : b.dataset.base - a.dataset.base) || a.dataset.order - b.dataset.order);
-      if (ordered.some((label, i) => list.children[i] !== label)) {
+      // Géneros por tipo de libro (David, 21/12): subtítulo por tipo y sus géneros debajo. Las vacías bajan al final de su tipo.
+      const heads = [...list.querySelectorAll(':scope > [data-section-head]')], sectionOf = new Map(heads.map((h, i) => [h.dataset.sectionHead, i]));
+      const section = label => sectionOf.has(label.dataset.section) ? sectionOf.get(label.dataset.section) : heads.length;
+      const ordered = [...labels].sort((a, b) => section(a) - section(b) || empty(a) - empty(b) || (FIXED_ORDER.includes(k) ? 0 : b.dataset.base - a.dataset.base) || a.dataset.order - b.dataset.order);
+      // Con un tipo marcado la lista ya es solo de sus géneros: los subtítulos sobran salvo que haya más de un tipo a la vista.
+      const live = new Set(ordered.filter(label => !label.hidden).map(label => label.dataset.section));
+      const sequence = heads.length ? ordered.flatMap((label, i) => label.dataset.section !== ordered[i - 1]?.dataset.section && heads[section(label)] ? [heads[section(label)], label] : [label]) : ordered;
+      for (const h of heads) { const off = !live.has(h.dataset.sectionHead) || live.size < 2; if (h.hidden !== off) h.hidden = off; }
+      if (sequence.some((node, i) => list.children[i] !== node)) {
         // Mover un nodo en el DOM le quita el foco: con el teclado, marcar una casilla (que sube a «elegidas») dejaba el foco en <body>.
         const focused = list.contains(document.activeElement) ? document.activeElement : null;
-        list.prepend(...ordered);
+        list.prepend(...sequence);
         if (focused && document.activeElement !== focused) focused.focus({preventScroll: true});
       }
-      const shown = ordered.filter(label => !label.hidden), limit = k === 'genero' ? 6 : 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
+      const shown = ordered.filter(label => !label.hidden), limit = heads.length ? (live.size < 2 ? 6 : 3 * live.size) : k === 'genero' ? 6 : 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
       let more = group.querySelector('[data-facet-more]');
       if (shown.length > limit && !more) {
         more = document.createElement('button'); more.type = 'button'; more.className = 'catalogue-facet__more'; more.dataset.facetMore = '';
@@ -797,7 +804,9 @@ const readingOffers = (() => {
         const keep = limit;
         const collapsible = shown.length > keep;
         more.hidden = !collapsible;
-        shown.forEach((label, i) => label.classList.toggle('is-collapsed', collapsible && !expanded && i >= keep && !label.querySelector('input').checked));
+        // Con subtítulos se pliega por tipo: los 3 primeros géneros de cada uno, no los 6 primeros del primer tipo.
+        const rank = new Map();
+        shown.forEach(label => { const s = heads.length ? label.dataset.section : ''; const i = rank.get(s) || 0; rank.set(s, i + 1); label.classList.toggle('is-collapsed', collapsible && !expanded && i >= (heads.length && live.size > 1 ? 3 : keep) && !label.querySelector('input').checked); });
         more.textContent = expanded ? 'Ver menos' : 'Ver todas (' + shown.length + ')';
         more.setAttribute('aria-expanded', String(expanded));
       }
