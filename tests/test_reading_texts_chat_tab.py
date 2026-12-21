@@ -146,8 +146,10 @@ class CatalogueRefreshTest(unittest.TestCase):
     def test_catalogue_is_parsed_again_only_when_main_changes_it(self):
         calls, blob = [], {'id': 'a1'}
 
-        def git(*args, capture=False):
+        def git(*args, capture=False, timeout=None):
             calls.append(args[0])
+            if args[0] == 'fetch':
+                self.assertEqual(timeout, texts.FETCH_TIMEOUT)  # 21/12: un fetch sin tope dejó el bucle colgado dos días
             if args[0] == 'rev-parse':
                 return blob['id'] + chr(10)
             return None
@@ -165,6 +167,11 @@ class CatalogueRefreshTest(unittest.TestCase):
             data, seen = texts.refreshed_catalogue(data, seen)
             self.assertEqual(seen, 'b2')
         self.assertEqual(calls.count('show'), 2)
+
+    def test_git_passes_timeout_to_subprocess(self):
+        with mock.patch.object(texts.subprocess, 'run') as run:
+            texts.git('fetch', 'origin', timeout=7)
+        self.assertEqual(run.call_args.kwargs['timeout'], 7)
 
 
 if __name__ == '__main__':

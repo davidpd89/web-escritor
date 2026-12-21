@@ -1535,10 +1535,16 @@ def note_failure(ids, streak, parked):
     return {key: n}
 
 
-def git(*args, cwd=ROOT, capture=False):
+def git(*args, cwd=ROOT, capture=False, timeout=None):
     if capture:
-        return subprocess.check_output(['git', *args], cwd=cwd, text=True, encoding='utf-8')
-    subprocess.run(['git', *args], cwd=cwd, check=True)
+        return subprocess.check_output(['git', *args], cwd=cwd, text=True, encoding='utf-8', timeout=timeout)
+    subprocess.run(['git', *args], cwd=cwd, check=True, timeout=timeout)
+
+
+# 21/12: un `git fetch` del bucle de ChatGPT se quedó colgado del 19/12 22:28 al 21/12 (sin red a medias y sin tope):
+# el proceso siguió vivo dos días sin pedir textos. El fetch del refresco tiene tope; al vencer, git se mata y el bucle
+# sigue con el catálogo que ya tenía, como con cualquier otro fallo de refresco.
+FETCH_TIMEOUT = 300
 
 
 def refreshed_catalogue(data, seen):
@@ -1547,7 +1553,7 @@ def refreshed_catalogue(data, seen):
     03/12: el bucle releía tras cada lote los 49 MB del catálogo; con la RAM llena el proceso paginaba y pasaba
     más de 20 min en json.loads sin pedir textos. La carga cambia el catálogo pocas veces al día. El id es el del
     árbol de trozos (o el del JSON único): se lee con el store desde la misma revisión que dio el id."""
-    git('fetch', '-q', 'origin', 'main')
+    git('fetch', '-q', 'origin', 'main', timeout=FETCH_TIMEOUT)
     commit = git('rev-parse', 'origin/main', capture=True).strip()
     try:
         key = git('rev-parse', f'{commit}:{catalogue_store.SHARDS}', capture=True).strip()
@@ -2007,7 +2013,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
         if args.refresh_data:
             try:
                 data, seen = refreshed_catalogue(data, seen)
-            except (subprocess.CalledProcessError, ValueError) as exc:  # p. ej. la publicación tiene la referencia bloqueada
+            except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError) as exc:  # p. ej. la publicación tiene la referencia bloqueada
                 print(f'Catálogo sin refrescar: {exc}', flush=True)
     if publishing is not None:
         publishing.wait()
