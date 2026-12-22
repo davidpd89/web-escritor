@@ -169,7 +169,8 @@ class CatalogueRefreshTest(unittest.TestCase):
         self.assertEqual(calls.count('show'), 2)
 
     def test_git_passes_timeout_to_subprocess(self):
-        with mock.patch.object(texts.subprocess, 'run') as run:
+        # Con tope pasa por proceso.run: al vencer cae el árbol entero, no queda el git.exe real huérfano.
+        with mock.patch.object(texts.proceso, 'run') as run:
             texts.git('fetch', 'origin', timeout=7)
         self.assertEqual(run.call_args.kwargs['timeout'], 7)
 
