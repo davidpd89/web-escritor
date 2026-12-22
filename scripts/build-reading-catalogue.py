@@ -3944,7 +3944,8 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     if own:
         bio=own['intro']
         has_bio=True
-    biography_source='' if own else ('<p class="catalogue-source"><a href="'+esc(a['biografia_fuente_url'])+'" target="_blank" rel="noopener noreferrer">Nota biográfica: '+esc(a.get('biografia_fuente_nombre') or 'editorial')+' ↗'+NEW_TAB+'</a>'+(' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '')+'</p>') if a.get('biografia_breve') else ''
+    bio_label='Nota biográfica: '+esc(a.get('biografia_fuente_nombre') or 'editorial')
+    biography_source='' if own else ('<p class="catalogue-source">'+(bio_label if third_party_links.dead(a['biografia_fuente_url']) else '<a href="'+esc(a['biografia_fuente_url'])+'" target="_blank" rel="noopener noreferrer">'+bio_label+' ↗'+NEW_TAB+'</a>')+(' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '')+'</p>') if a.get('biografia_breve') else ''
     context='<section aria-labelledby="author-context"><h2 id="author-context">Su obra en este catálogo</h2><p>'+esc(summary)+'</p>'
     if topics:
         context+='<p>Géneros y temas presentes en sus libros:</p>'+tags(list(topics.values()), hubs=genre_hub_ids(data, books))
