@@ -603,6 +603,27 @@ class Barredor:
         return True
 
 
+def raices_locales():
+    """Carpetas .local donde puede estar un barrido: la de este checkout y la del checkout principal (los worktrees
+    comparten el barrido de C:/GIT/web-escritor/.local/amazon-barrido)."""
+    raices = [(ROOT / '.local').resolve()]
+    try:
+        comun = subprocess.run(['git', 'rev-parse', '--path-format=absolute', '--git-common-dir'], cwd=ROOT,
+                               capture_output=True, text=True, timeout=30, check=True).stdout.strip()
+        raices.append((Path(comun).parent / '.local').resolve())
+    except (OSError, subprocess.SubprocessError):
+        pass
+    return raices
+
+
+def ruta_local(ruta):
+    """La ruta de la CLI, resuelta y solo si cae dentro de un .local (no lee ni escribe marcas fuera)."""
+    ruta = Path(ruta).resolve()
+    if not any(ruta.is_relative_to(raiz) for raiz in raices_locales()):
+        raise SystemExit(f'{ruta}: fuera de .local (solo se importan barridos de .local/)')
+    return ruta
+
+
 def main(argv=None):
     import argparse
     parser = argparse.ArgumentParser(description='Barredor de listados de Amazon: importar un barrido rápido.')
@@ -611,7 +632,7 @@ def main(argv=None):
     imp.add_argument('tarjetas', type=Path)
     imp.add_argument('--estado', type=Path, help='estado.json del barrido (su árbol de departamentos)')
     args = parser.parse_args(argv)
-    cuenta = importar(args.tarjetas, arbol=args.estado)
+    cuenta = importar(ruta_local(args.tarjetas), arbol=ruta_local(args.estado) if args.estado else None)
     print(json.dumps(cuenta, ensure_ascii=False))
     return 0
 
