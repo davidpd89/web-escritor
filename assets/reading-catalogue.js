@@ -59,6 +59,20 @@
       }
     };
     resize(); fold(folded); mobile.addEventListener('change', resize);
+    // Bloques arriba (David, 22/12): en escritorio cada filtro es un botón con su desplegable. Uno abierto a la vez;
+    // se cierra al pulsar fuera o con Esc. En móvil sigue el panel de siempre (diálogo con los grupos apilados).
+    if (layout.classList.contains('catalogue-layout--bar')) {
+      const groups = () => [...layout.querySelectorAll('details.catalogue-facet')];
+      const shut = except => { for (const g of groups()) if (g !== except && g.open) g.open = false; };
+      layout.addEventListener('toggle', e => { if (!mobile.matches && e.target.open && e.target.matches?.('details.catalogue-facet')) shut(e.target); }, true);
+      document.addEventListener('click', e => { if (!mobile.matches && !e.target.closest?.('details.catalogue-facet')) shut(); });
+      document.addEventListener('keydown', e => {
+        if (e.key !== 'Escape' || mobile.matches) return;
+        const g = groups().find(d => d.open); if (g) { g.open = false; g.querySelector('summary').focus(); }
+      });
+      if (!mobile.matches) shut();
+      mobile.addEventListener('change', () => { if (!mobile.matches) shut(); });
+    }
     toggle.addEventListener('click', () => { if (panel.open) close(); else { panel.showModal(); toggle.setAttribute('aria-expanded', 'true'); } });
     layout.addEventListener('close', () => toggle.setAttribute('aria-expanded', 'false'), true);
     layout.addEventListener('click', e => { if (mobile.matches && e.target === panel) { const r = panel.getBoundingClientRect(); if (e.clientY < r.top) close(); } });
@@ -343,6 +357,8 @@ const readingOffers = (() => {
     return (words.length ? words : terms).map(w => /^97[89](?:-?\d)+-?$/.test(w) ? w.replace(/-/g, '') : w).join(' ');
   };
   const form = root.querySelector('[data-catalogue-filters]');
+  // En la barra de bloques (escritorio) los desplegables solo los abre quien pulsa: abrir solos taparía los resultados.
+  const barMode = () => Boolean(form.closest('.catalogue-layout--bar')) && !matchMedia('(max-width:900px)').matches;
   let cards, hasDiscounts;
   const searchOf = card => card.search ?? (card.search = normalize(card.dataset.search || `${card.dataset.title} ${card.dataset.author} ${card.dataset.publisher || ''} ${card.dataset.isbn || card.isbn || ''}`));
   // Relevancia (19/12, David): «alana» debe traer primero a la autora Alana, no títulos con «catalana».
@@ -609,13 +625,6 @@ const readingOffers = (() => {
   const memoFor = card => { let m = memo.get(card); if (!m) memo.set(card, m = {}); return m; };
   const cardCategories = card => { const m = memoFor(card); return m.cats || (m.cats = (card.dataset.categories || '').split(' ')); };
   const cardGroups = card => { const m = memoFor(card); return m.groups || (m.groups = (card.dataset.group || '').split(' ')); };
-  // «Solo mostrar» (David, 21/12): casillas arriba que reflejan las de «Tipo de libro»; se suman y sin ninguna sale todo.
-  const showOnly = [...root.querySelectorAll('input[data-show-only]')];
-  const groupBox = value => [...boxes].find(b => b.dataset.facet === 'grupo' && b.value === value);
-  const syncShowOnly = () => { for (const s of showOnly) { const b = groupBox(s.value); s.checked = Boolean(b?.checked); } };
-  // Tocar «Solo mostrar» marca su casilla de «Tipo de libro» y sigue el mismo camino (URL, recuento, etiquetas).
-  // Desde el primer momento: antes de hidratar estas casillas ya están activas y un clic sin reflejo en el panel se perdía al cargar el índice (Cómic tras recargar no filtraba).
-  showOnly.forEach(s => s.addEventListener('change', () => { const b = groupBox(s.value); if (!b) return; b.checked = s.checked; b.dispatchEvent(new Event('change', {bubbles: true})); }));
 
   const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = (card.dataset.dates || '').split(/\s+/).filter(d => Number.isFinite(exactDay(d))).sort()); };
   const releasedBy = (card, day) => card.dataset.dates === undefined ? released(lowerOf(card)) : !cardDates(card).length || cardDates(card).some(d => d <= day);
@@ -841,13 +850,12 @@ const readingOffers = (() => {
       }
       group.hidden = !query && own.every(b => b.closest('label').hidden);
       group.querySelector('[data-facet-selected]').textContent = chosen ? '(' + chosen + ' elegidas)' : '';
-      if (chosen) group.open = true;
+      if (chosen && !barMode()) group.open = true;
     }
   }
   let facetJob = 0, restoredHash = null, lastPath = location.pathname;
   function apply(save = true) {
     const v = values();
-    syncShowOnly();
     const nullable = (x, y, desc = false) => x == null ? (y == null ? 0 : 1) : y == null ? -1 : desc ? y - x : x - y;
     const authorDate = card => { const m = memoFor(card), now = today(), key = (v.estado === 'proximos' ? 'p' : 'r') + now; if (m.adKey !== key) { const d = cardDates(card), pick = v.estado === 'proximos' ? d.find(x => x > now) : d.filter(x => x <= now).pop(); m.adKey = key; m.ad = pick ? Date.parse(pick) : null; } return m.ad; };
     const dateOf = card => { if (card.dataset.dates !== undefined) return authorDate(card); const m = memoFor(card); if (m.date === undefined) m.date = card.dataset.published || card.dataset.publishedMonth || card.dataset.year ? Date.parse(card.dataset.published || (card.dataset.publishedMonth ? card.dataset.publishedMonth + '-01' : card.dataset.year + '-01-01')) : null; return m.date; };
@@ -1209,7 +1217,6 @@ const readingOffers = (() => {
     for (const select of root.querySelectorAll('[data-filter="orden"], [data-filter="estado"]')) select.disabled = !on;
     // El buscador está fuera del fieldset (form="…"): se habilita y deshabilita aparte.
     for (const search of fields) if (search.dataset.filter === 'q') search.disabled = !on;
-    for (const s of showOnly) s.disabled = !on;
     const viewsNav = root.querySelector('[data-catalogue-views]'); if (viewsNav) viewsNav.toggleAttribute('data-ready', on);
   };
   let hydrated = !continuation.length, ready = false, payload = null, touched = false;
@@ -1327,9 +1334,9 @@ const readingOffers = (() => {
       const before = lastPath;
       currentPage = 1; pushNext = ['formato', 'genero'].includes(b.dataset.facet) && formatRoutes[''] && routeOf(values()) !== before; apply(); pushNext = false;
 
-      if (b.dataset.facet === 'grupo' && b.checked) for (const group of form.querySelectorAll('[data-facet-group]')) if (group.dataset.facetGroup !== 'grupo') group.open = group.dataset.facetGroup === 'genero' || group.querySelector('input:checked') !== null;
+      if (b.dataset.facet === 'grupo' && b.checked && !barMode()) for (const group of form.querySelectorAll('[data-facet-group]')) if (group.dataset.facetGroup !== 'grupo') group.open = group.dataset.facetGroup === 'genero' || group.querySelector('input:checked') !== null;
       // Al marcar una opción se despliega el siguiente bloque de filtros.
-      if (b.checked) {
+      if (b.checked && !barMode()) {
         const sections = [...form.querySelectorAll('details.catalogue-facet')], here = sections.indexOf(b.closest('details.catalogue-facet'));
         const next = here >= 0 ? sections[here + 1] : null;
         if (next && !next.open) { next.open = true; if (matchMedia('(max-width:900px)').matches) setTimeout(() => next.scrollIntoView({block: 'nearest', behavior: 'smooth'}), 50); }
@@ -1401,46 +1408,5 @@ const readingOffers = (() => {
       if (error?.name === 'AbortError') return;
       say('No se pudo compartir');
     }
-  });
-})();
-
-// Hoja «Todos los géneros»: abre/cierra el diálogo y filtra al escribir.
-(() => {
-  const norm = t => (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-  document.addEventListener('click', e => {
-    const open = e.target.closest('[data-genres-open]');
-    if (open) {
-      const sheet = open.closest('.quick-genres')?.querySelector('.genres-sheet');
-      if (sheet?.showModal) { sheet.showModal(); open.setAttribute('aria-expanded', 'true'); sheet.querySelector('[data-genres-search]')?.focus(); }
-      return;
-    }
-    const sheet = e.target.closest('.genres-sheet') || (e.target.matches?.('.genres-sheet') ? e.target : null);
-    if (e.target.closest('[data-genres-close]')) e.target.closest('.genres-sheet')?.close();
-    else if (e.target.matches?.('.genres-sheet')) e.target.close();
-    else if (sheet && e.target.closest('a')) sheet.close();
-  });
-  // Con el teclado virtual abierto solo se encoge el viewport visual: la hoja (anclada abajo) quedaba tapada.
-  // Se mide en cada resize/scroll del visualViewport y la hoja sube sobre el teclado y limita su altura al hueco visible.
-  const fit = () => {
-    const sheet = document.querySelector('.genres-sheet[open]'), vv = window.visualViewport;
-    if (!sheet) return;
-    const covered = vv ? Math.max(0, Math.round(innerHeight - vv.height - vv.offsetTop)) : 0;
-    if (covered > 0) { sheet.style.setProperty('--sheet-lift', covered + 'px'); sheet.style.setProperty('--sheet-room', Math.round(vv.height) + 'px'); }
-    else { sheet.style.removeProperty('--sheet-lift'); sheet.style.removeProperty('--sheet-room'); }
-    if (covered > 0) { const input = sheet.querySelector('[data-genres-search]'); if (input && document.activeElement === input) input.scrollIntoView({block: 'nearest'}); }
-  };
-  window.visualViewport?.addEventListener('resize', fit); window.visualViewport?.addEventListener('scroll', fit);
-  document.addEventListener('focusin', e => { if (e.target.matches?.('[data-genres-search]')) { fit(); setTimeout(fit, 300); } });
-  document.addEventListener('close', e => e.target.matches?.('.genres-sheet') && e.target.parentElement.querySelector('[data-genres-open]')?.setAttribute('aria-expanded', 'false'), true);
-  document.addEventListener('input', e => {
-    const box = e.target.closest?.('[data-genres-search]');
-    if (!box) return;
-    const sheet = box.closest('.genres-sheet'), q = norm(box.value);
-    let shown = 0;
-    sheet.querySelectorAll('.genres-sheet__grid li').forEach(li => {
-      const ok = !q || norm(li.querySelector('a')?.dataset.genreName).includes(q);
-      li.hidden = !ok; if (ok) shown++;
-    });
-    sheet.querySelector('.genres-sheet__empty').hidden = shown > 0;
   });
 })();

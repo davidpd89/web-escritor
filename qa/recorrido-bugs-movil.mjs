@@ -36,7 +36,7 @@ const ESTADO = () => {
   const tarjetas = [...root.querySelectorAll('[data-catalogue-book]')].filter((c) => !c.hidden && c.getClientRects().length);
   // Vista efectiva: la del select oculto «Mostrar» (20/12: la barra es un conmutador, no pestañas).
   const vista = (r => (r.querySelector('[data-filter=estado]')?.value || (r.querySelector('input[data-filter=q]')?.value.trim() ? 'todos' : 'publicados')))(root);
-  const generoBtn = root.querySelector('[data-genres-open] strong')?.textContent?.trim() || null;
+  const generoBtn = [...root.querySelectorAll('input[data-facet=genero]:checked')].map((i) => i.value).join(',') || null;
   const q = root.querySelector('input[data-filter=q]')?.value || '';
   const generosTarjeta = tarjetas.map((c) => (c.dataset.genero || '').toLowerCase());
   return {
@@ -144,63 +144,8 @@ async function recorrer(nombreDisp) {
       await ctx2.close();
     }
 
-    // ---- hoja de genero + teclado (viewport reducido) ----
-    await page.goto(BASE + LISTADO, { waitUntil: 'load' });
-    await esperar();
-    const apertura = page.locator('[data-genres-open]').first();
-    await apertura.scrollIntoViewIfNeeded();
-    await apertura.tap();
-    paso('abrir hoja de genero');
-    const hoja = page.locator('dialog[open], [role=dialog]:visible').filter({ has: page.locator('[data-genres-search]') }).first();
-    const buscaGenero = page.locator('[data-genres-search]').first();
-    if (await buscaGenero.isVisible().catch(() => false)) {
-      const vp = page.viewportSize();
-      await buscaGenero.tap();
-      await page.setViewportSize({ width: vp.width, height: Math.round(vp.height * 0.55) }); // teclado
-      await pausa(400);
-      const geo = await page.evaluate(() => {
-        const i = document.querySelector('[data-genres-search]');
-        const r = i.getBoundingClientRect();
-        const lista = [...document.querySelectorAll('a[data-genre-name]')].find((a) => a.getClientRects().length);
-        const l = lista?.getBoundingClientRect();
-        return { inputBottom: r.bottom, inputTop: r.top, vh: innerHeight, vv: window.visualViewport?.height || innerHeight, listaTop: l?.top ?? null, listaBottom: l?.bottom ?? null };
-      });
-      paso('teclado simulado en hoja de genero');
-      if (geo.inputBottom > geo.vh + 1 || geo.inputTop < 0) bug('hoja-genero-bajo-teclado', 'alta', `con teclado (alto ${geo.vh}) el buscador de genero queda en y=${Math.round(geo.inputTop)}..${Math.round(geo.inputBottom)}`, `${LISTADO}, abrir «Género», tocar el buscador, reducir viewport`);
-      else if (geo.listaTop !== null && geo.listaTop >= geo.vh) bug('hoja-genero-lista-fuera', 'alta', `con teclado ninguna opcion de genero cabe en pantalla (primera en y=${Math.round(geo.listaTop)} de ${geo.vh})`, `${LISTADO}, hoja de genero con teclado`);
-      await page.setViewportSize(vp);
-      await buscaGenero.fill('');
-    } else bug('hoja-genero-no-abre', 'alta', 'la hoja de genero no muestra su buscador tras tocar «Género»', `${LISTADO} tocar «Género»`);
-    void hoja;
-
-    // elegir un chip de genero y comprobar filtrado, luego ir a ficha y volver (bfcache)
-    const chip = page.locator('a[data-genre-name]').filter({ hasText: /Fantas|Misterio|Romance|Historia/i }).first();
-    const chipSel = (await chip.count()) ? chip : page.locator('a[data-genre-name]').first();
-    const nombreGenero = await chipSel.getAttribute('data-genre-name');
-    const urlAntes = page.url();
-    await chipSel.tap().catch(() => bug('chip-genero-no-tocable', 'media', 'no se pudo tocar un genero de la hoja', LISTADO));
-    await page.waitForLoadState('load').catch(() => null);
-    await esperar();
-    await pausa(800);
-    paso(`genero ${nombreGenero}`);
+    // La hoja de género salió del listado (22/12): el género se elige en el panel de filtros, como el resto.
     let s;
-    if (new URL(page.url()).pathname !== LISTADO) {
-      paso('el genero navega a su pagina: ' + new URL(page.url()).pathname);
-      const h1 = await page.evaluate(() => document.querySelector('h1')?.textContent?.trim() || '');
-      if (!h1) bug('pagina-genero-sin-h1', 'media', 'la pagina de genero no tiene h1', page.url());
-      const nTarj = await page.evaluate(() => document.querySelectorAll('[data-catalogue-book], .book-card, article, li a[href*="/libros/"]').length);
-      if (!nTarj) bug('pagina-genero-vacia', 'alta', `la pagina de genero ${page.url()} no lista libros`, `${LISTADO}, hoja de genero, ${nombreGenero}`);
-      await page.goBack({ waitUntil: 'load' }).catch(() => null);
-      await esperar();
-      s = await coherencia('atras tras genero');
-      if (s.generoBtn && s.generoBtn !== 'Todos' && !/genero=/.test(s.url)) bug('chip-pegado-tras-atras', 'alta', `tras Atras el boton de genero dice «${s.generoBtn}» pero no hay filtro activo (${s.n} tarjetas, ${s.total} libros)`, `${LISTADO}, elegir genero, Atras`);
-    } else {
-      s = await coherencia(`genero ${nombreGenero}`);
-      if (s.generoBtn && s.generoBtn !== 'Todos') {
-      const incoherentes = new Set(s.generosTarjeta.filter((g) => g && !g.includes(String(nombreGenero).slice(0, 4)) && !String(nombreGenero).includes(g.slice(0, 4))));
-      if (s.n && incoherentes.size === s.n) bug('chip-activo-listado-sin-filtrar', 'alta', `genero «${s.generoBtn}» activo pero ninguna tarjeta es de ese genero (${[...incoherentes].slice(0, 3)})`, `${LISTADO}, elegir ${nombreGenero}`);
-      }
-    }
 
     // ---- buscador ----
     await page.goto(BASE + LISTADO, { waitUntil: 'load' });

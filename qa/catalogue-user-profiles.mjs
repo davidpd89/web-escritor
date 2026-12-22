@@ -103,28 +103,6 @@ for (const mobile of [false, true]) {
     await browser.close();
   }
 
-  if (!ONLY || ONLY === 'solo') {
-    // 2b) «Solo mostrar» (21/12): todo sale por defecto; cada casilla de arriba marca la de «Tipo de libro», se suman
-    // (cómic + infantil = los dos) y desmarcar vuelve a la vista entera. Nada se recuerda al volver sin hash.
-    const { browser, page } = await open(mobile, '/recomendaciones/');
-    const base = (await snap(page)).count;
-    console.log(`\n${tagv} Solo mostrar: sumar y quitar (base ${base})`);
-    const only = value => tap(page, page.locator(`label.catalogue-show-only__item:has(input[value="${value}"])`).first()).then(() => ready(page)).then(() => snap(page));
-    const badgeOf = (st, g) => num((st.grupo.find(x => x.startsWith(g + ':') || x.startsWith(g + '*:')) || '').split(':')[1]);
-    const a = await only('comic');
-    ok(a.checked === 'grupo=comic', 'cómic marca su tipo de libro', a.checked);
-    const b = await only('infantil');
-    ok(b.checked === 'grupo=comic grupo=infantil', 'infantil se suma a cómic', b.checked);
-    ok(num(b.count) === num(a.count) + badgeOf(a, 'infantil'), 'cómic + infantil enseña los dos', `${a.count} + ${badgeOf(a, 'infantil')} → ${b.count}`);
-    await only('comic'); const d = await only('infantil');
-    ok(d.count === base && !d.checked, 'desmarcar las dos vuelve a todo', `${d.count} [${d.checked}]`);
-    await only('juvenil');
-    await page.goto(ORIGIN + '/recomendaciones/'); await page.waitForTimeout(800); const e = await snap(page);
-    ok(e.count === base && !e.checked, 'volver sin hash no recuerda nada', `${e.count} [${e.checked}]`);
-    ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
-    await browser.close();
-  }
-
   if (!ONLY || ONLY === 'perfiles') {
     const perfiles = [
       ['Lectora de romantasy en Kindle', [['grupo', 'novela'], ['genero', 'romantasy'], ['formato', 'ebook']]],

@@ -54,7 +54,6 @@
         ['#catalogue-refine', 'Afina la búsqueda', '¿Buscas novela negra en bolsillo por menos de 10 €? Marca tipo, género, formato y precio a la vez: se suman.'],
         // En móvil los filtros van plegados en un cajón: el paso señala el botón que lo abre (en escritorio no se ve y se salta).
         ['[data-catalogue-refine-toggle]', 'Filtros', 'Toca aquí para elegir tipo, género, formato y precio. Puedes marcar varios a la vez.'],
-        ['[data-catalogue-show-only]', 'Solo mostrar', 'Marca cómic, infantil, juvenil, religión o manuales para ver solo eso. Puedes marcar varias: se suman.'],
         ['[data-panel-section="precio"]', 'Precio', 'Pon cuánto quieres gastar como máximo (o como mínimo) y la lista se ajusta sola.'],
         ['[data-catalogue-views]', 'Próximamente, Kindle y audiolibros', 'Activa «Incluir próximamente» para ver también los libros que aún no han salido. Kindle y Audiolibros abren las páginas de cada formato.'],
         ['[data-catalogue-count]', 'Resultados', 'Cuántos libros quedan con tus filtros. Copia la dirección de la página y quien la abra verá la misma búsqueda.'],
