@@ -41,6 +41,28 @@ Decisión de arquitectura: [ADR 0011](decisiones/0011-amazon-fuentes-edge.md).
    recibe `publico_amazon`. Los textos (`reading-texts.py`) los reciben como evidencia para clasificar sin deducir, sin
    rehacer los textos ya escritos (no entran en la huella).
 
+## 1 bis. Del barrido a la carga nocturna (desde el 22/12/2026)
+
+1. **Barrido rápido → fondo.** `python scripts/amazon_listados.py importar .local/amazon-barrido/tarjetas.jsonl
+   --estado .local/amazon-barrido/estado.json` pasa cada tarjeta por la misma `libros()` del barredor y la añade a
+   `fondo.jsonl`. Sigue desde el byte donde se quedó (`importado.json`), así que se puede lanzar cuantas veces se
+   quiera mientras el barrido escribe. El árbol de departamentos va a `arbol-barrido.json` y se publica junto al del
+   barredor (`amazon-categorias.json`).
+2. **Carriles diarios fondo → listado** (`carriles_fondo`, al publicar, una vez al día):
+   - *presente y futuro*: todo lo que el catálogo no tiene con fecha desde hoy − 60 días (la ventana de la carga);
+   - *pasado*: 1.000 libros al día, del más reciente al más viejo (los sin fecha al final), marcados `pasado`; un
+     cursor baja cada día y al acabar el fondo empieza otra vuelta. Duran 7 días en el listado.
+3. **Rama `catalogo-estado`:** la copia de `amazon-listados.json` solo lleva `fecha`, `visto` y `pasado` (lo único
+   que lee la carga), una fila por línea. La copia local sigue entera para `amazon_listados_aplicar`.
+4. **Carga nocturna** (`catalogo_amazon.semillas_amazon_listados`): la ventana entra como siempre; lo marcado
+   `pasado` entra aunque quede fuera de ella, y `seed_order` lo pone detrás de lo cercano a hoy.
+5. **Tope de Amazon:** 75 páginas por listado (no 400); el trozo que llega a la 75 se parte en sus hijos.
+6. **Contrato de campos:** `CAMPOS_TARJETA` (lo que devuelve el extractor) y `CAMPOS_FILA` (quién usa cada campo
+   de la fila, qué fase lo tiene pendiente o por qué se descarta) en `scripts/amazon_listados.py`.
+   `tests/test_amazon_barrido_carga.py` falla si el extractor o `libros()` traen un campo sin clasificar, o si el
+   consumidor que se cita no lo lee. Pendientes hoy: `titulo` y `otras_ediciones` (fichas), `autores` (páginas de
+   autor), `insignia*` («Más vendido» en la tarjeta). Descartados: `opciones` y `edicion`.
+
 ## 2. Listado de búsqueda (`/s`, una página = ~16 libros)
 
 | Campo | Dónde | Estado | Para qué / qué ahorra | Prio | David |

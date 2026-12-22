@@ -465,12 +465,14 @@ def semillas_amazon_listados(day, known, ahead=None, back=None):
     state = read_json(seeds_path(), {})
     queue = state.setdefault('cola', {})
     discarded = discarded_isbns()
-    added = dated = out_of_window = 0
+    added = dated = out_of_window = past = 0
     for isbn, row in listados.items():
         if isbn in known or isbn in discarded:
             continue
         release = dia_valido(row.get('fecha'))
-        if release and not first <= release <= last:
+        if row.get('pasado'):
+            past += 1  # carril del pasado (amazon_listados.carriles_fondo): entra aunque quede fuera de la ventana
+        elif release and not first <= release <= last:
             out_of_window += 1  # lo lejano entra cuando se acerque: el barredor lo vuelve a ver cada día
             continue
         seed = queue.get(isbn)
@@ -482,7 +484,7 @@ def semillas_amazon_listados(day, known, ahead=None, back=None):
             dated += 1
     write_json(seeds_path(), state)
     return {'vistos': len(listados), 'en_catalogo': sum(1 for i in listados if i in known), 'nuevas': added,
-            'con_fecha': dated, 'fuera_de_ventana': out_of_window}
+            'con_fecha': dated, 'fuera_de_ventana': out_of_window, 'pasado': past}
 
 
 ESCALON_AUTOR_CON_FICHA = 1   # seed_order: detrás de los autores de novedades (0), delante de las sin escalón
