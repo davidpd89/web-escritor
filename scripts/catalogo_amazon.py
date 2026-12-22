@@ -465,9 +465,14 @@ def semillas_amazon_listados(day, known, ahead=None, back=None):
     state = read_json(seeds_path(), {})
     queue = state.setdefault('cola', {})
     discarded = discarded_isbns()
-    added = dated = out_of_window = past = 0
+    added = dated = out_of_window = past = other_edition = 0
     for isbn, row in listados.items():
         if isbn in known or isbn in discarded:
+            continue
+        if known.intersection(row.get('otras_ediciones') or ()):
+            # La tarjeta de Amazon junta las ediciones de una obra: si otra ya está en el catálogo, la ingesta la
+            # rechazaría como «otra edición de una obra del catálogo» después de gastar la consulta.
+            other_edition += 1
             continue
         release = dia_valido(row.get('fecha'))
         if row.get('pasado'):
@@ -484,7 +489,7 @@ def semillas_amazon_listados(day, known, ahead=None, back=None):
             dated += 1
     write_json(seeds_path(), state)
     return {'vistos': len(listados), 'en_catalogo': sum(1 for i in listados if i in known), 'nuevas': added,
-            'con_fecha': dated, 'fuera_de_ventana': out_of_window, 'pasado': past}
+            'con_fecha': dated, 'fuera_de_ventana': out_of_window, 'pasado': past, 'otra_edicion': other_edition}
 
 
 ESCALON_AUTOR_CON_FICHA = 1   # seed_order: detrás de los autores de novedades (0), delante de las sin escalón

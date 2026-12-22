@@ -67,7 +67,7 @@ TOPE_PAGINAS = 75  # Amazon no sirve más de 75 páginas de un listado: el trozo
 VENTANA_CARGA = 60  # días atrás que la carga nocturna aún acepta (catalogo_amazon.FRESH_BACK): pasan al listado
 PASADO_DIA = 1000  # libros del pasado que pasan cada día al listado, del más reciente al más viejo
 PASADO_GUARDAR = 7  # días que una fila del pasado sigue en el listado (la carga ya la tiene en su cola)
-CAMPOS_RAMA = ('fecha', 'visto', 'pasado')  # lo que lee catalogo_amazon.semillas_amazon_listados de la copia de la rama
+CAMPOS_RAMA = ('fecha', 'visto', 'pasado', 'otras_ediciones')  # lo que lee catalogo_amazon.semillas_amazon_listados de la copia de la rama
 ARBOL_BARRIDO = LOCAL / 'arbol-barrido.json'  # árbol de departamentos del barrido rápido (importar)
 IMPORTADO = LOCAL / 'importado.json'  # hasta qué byte de cada tarjetas.jsonl se importó
 # Claves de cada tarjeta que devuelve amazon_listados_extraer.js.
@@ -93,7 +93,7 @@ CAMPOS_FILA = {
     'insignia': ('pendiente', 'tarjetas: «Más vendido» en la tarjeta'),
     'insignia_tipo': ('pendiente', 'tarjetas: «Más vendido» en la tarjeta'),
     'insignia_en': ('pendiente', 'tarjetas: «Más vendido» en la tarjeta'),
-    'otras_ediciones': ('pendiente', 'fichas: relacionar ediciones'),
+    'otras_ediciones': ('usa', 'catalogo_amazon'),  # otra edición de un libro del catálogo: no gasta altas
     'opciones': ('descartado', 'el extractor casi nunca lo encuentra y formatos ya trae cada edición'),
     'edicion': ('descartado', 'sale del título, que la ficha ya tiene entero'),
 }
