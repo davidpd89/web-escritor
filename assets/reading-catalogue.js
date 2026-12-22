@@ -1342,6 +1342,26 @@ const readingOffers = (() => {
         if (next && !next.open) { next.open = true; if (matchMedia('(max-width:900px)').matches) setTimeout(() => next.scrollIntoView({block: 'nearest', behavior: 'smooth'}), 50); }
       }
     }));
+    // Marcar y desmarcar todo por bloque (David, 21/12); en «Tipo de libro», además, todo salvo manuales.
+    // Marcar solo toca las casillas a la vista y activas: con un tipo elegido, los géneros de otros tipos no entran.
+    for (const group of form.querySelectorAll('[data-facet-group="grupo"], [data-facet-group="genero"]')) {
+      const k = group.dataset.facetGroup, own = boxes.filter(b => b.dataset.facet === k), body = group.querySelector('.catalogue-facet__body');
+      if (own.length < 3 || !body) continue;
+      const bar = document.createElement('div'); bar.className = 'catalogue-facet__bulk';
+      const action = (label, want) => {
+        const button = document.createElement('button'); button.type = 'button'; button.textContent = label;
+        button.addEventListener('click', () => {
+          let changed = false;
+          for (const b of own) { const on = want(b); if (b.checked !== on && (!on || (!b.disabled && !b.closest('label').hidden))) { b.checked = on; changed = true; } }
+          if (changed) { currentPage = 1; apply(); }
+        });
+        bar.append(button);
+      };
+      action('Marcar todo', () => true);
+      if (k === 'grupo' && own.some(b => b.value === 'manuales')) action('Todo salvo manuales', b => b.value !== 'manuales');
+      action('Desmarcar todo', () => false);
+      body.prepend(bar);
+    }
     root.querySelector('[data-catalogue-clear]')?.addEventListener('click', clearAll);
     form.addEventListener('submit', event => { event.preventDefault(); currentPage = 1; apply(); });
     // «Restablecer» dentro de una vista la conserva (como «Borrar todo»): el reset nativo vuelve a la casilla de la página estática.

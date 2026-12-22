@@ -95,3 +95,15 @@ class GenreSectionTests(unittest.TestCase):
         self.assertEqual(heads, ['novela', 'cocina', 'otros'])
         self.assertLess(html.index('data-section-head="novela"'), html.index('value="fantasia"'))
         self.assertIn('data-section="cocina"><input type="checkbox" id="genero=cocina"', html)
+
+
+class BulkSelectTests(unittest.TestCase):
+    """Marcar y desmarcar todo (David, 21/12): solo en tipo y género, y marcar no toca casillas ocultas ni vacías."""
+
+    def test_botones_en_tipo_y_genero_sin_tocar_las_ocultas(self):
+        js = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
+        block = js[js.index('[data-facet-group="grupo"], [data-facet-group="genero"]'):js.index('body.prepend(bar);')]
+        for label in ('Marcar todo', 'Todo salvo manuales', 'Desmarcar todo'):
+            self.assertIn(label, block)
+        self.assertIn("!b.disabled && !b.closest('label').hidden", block)
+        self.assertIn('apply()', block)

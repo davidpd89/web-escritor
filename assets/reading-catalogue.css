@@ -275,6 +275,8 @@ html.v1 .catalogue-facet>summary::-webkit-details-marker{display:none;}
 html.v1 .catalogue-facet>summary::after{content:"";margin-left:auto;width:.5rem;height:.5rem;border-right:2px solid var(--catalogue-blue);border-bottom:2px solid var(--catalogue-blue);transform:translateY(-25%) rotate(45deg);transition:transform .15s;}
 html.v1 .catalogue-facet[open]>summary::after{transform:translateY(25%) rotate(-135deg);}
 html.v1 .reading-catalogue .catalogue-facet__search{min-height:40px;margin:.2rem 0 .5rem;padding:.45rem .6rem;font-size:.9rem;}
+html.v1 .reading-catalogue .catalogue-facet__bulk{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin:.15rem 0 .4rem;}
+html.v1 .reading-catalogue .catalogue-facet__bulk button{min-height:32px;padding:0;border:0;background:none;color:var(--accent,#1d4f96);font-size:.85rem;font-weight:500;letter-spacing:0;text-transform:none;text-decoration:underline;text-underline-offset:2px;cursor:pointer;}
 .catalogue-static-note{margin:0 0 1rem;padding:.7rem .9rem;border:1px solid #d9dee8;border-radius:8px;background:#f6f8fb;font-size:.95rem;}
 /* Índice de autores: mismo motor y rejilla que el catálogo; retrato en lugar de portada. */
 html.v1 .catalogue-authors-hub .catalogue-card__cover{aspect-ratio:1;max-height:200px;max-width:100%;min-width:0;align-items:center;}
