@@ -32,6 +32,7 @@ RECHECK_DAYS = 30
 # Nuestras propias páginas no se sondean por red (renombrar una ficha dejaba la URL propia sin comprobar, #2641,
 # olga-m-yuste): se enlazan solo si esta compilación las publica (own_pages).
 OWN_SITE = 'https://davidportodiaz.com/'
+GENERATED_PREFIXES = ('recomendaciones/libros/', 'recomendaciones/autores/', 'recomendaciones/editoriales/')
 _cache: dict[Path, dict] = {}
 
 
@@ -82,7 +83,11 @@ def own_pages(root: Path = ROOT) -> set[str]:
 def alive(url: str, root: Path = ROOT) -> bool:
     if url.startswith(OWN_SITE):
         path = url[len(OWN_SITE):].split('#', 1)[0].split('?', 1)[0]
-        if path in own_pages(root) or (root / path / 'index.html').is_file() or (root / path).is_file():
+        if path.startswith(GENERATED_PREFIXES):
+            # Fichas que genera el builder: solo cuenta esta compilación. El HTML de la anterior sigue en disco
+            # hasta la limpieza y enlazaba autores cuyos libros salieron de la web (46 rotos en #2703, 23/12).
+            return path in own_pages(root)
+        if (root / path / 'index.html').is_file() or (root / path).is_file():
             return True
     entry = load(root).get(url)
     return bool(entry) and ok(entry.get('estado'))

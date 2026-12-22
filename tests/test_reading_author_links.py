@@ -85,6 +85,11 @@ class AuthorLinksTest(unittest.TestCase):
         self.assertTrue(links.alive(links.OWN_SITE + 'recomendaciones/autores/nueva/', self.root))
         self.assertFalse(links.alive(links.OWN_SITE + 'recomendaciones/autores/sin-portada/', self.root))
         self.assertFalse(links.alive(links.OWN_SITE + 'recomendaciones/libros/b-9780000000002/', self.root))
+        # El HTML de la compilación anterior sigue en disco hasta la limpieza: no cuenta (CI de #2703, 23/12).
+        viejo = self.root / 'recomendaciones/autores/sin-portada'
+        viejo.mkdir(parents=True)
+        (viejo / 'index.html').write_text('<html></html>', encoding='utf-8')
+        self.assertFalse(links.alive(links.OWN_SITE + 'recomendaciones/autores/sin-portada/', self.root))
 
     def test_own_book_url_not_published_is_not_linked(self):
         # 22/12 (fornax, #2641): una fuente GPT con una URL de ficha propia inventada daba 404 en content-indexes.
@@ -127,7 +132,8 @@ class OwnBookSourcesTest(unittest.TestCase):
         self.assertTrue(builder.source_linkable(new))
         self.assertFalse(builder.source_linkable(builder.SITE + '/recomendaciones/autores/x/'))  # sin comprobar
         builder.PUBLISHED_URLS = None
-        self.assertTrue(builder.source_linkable(old))
+        # Fuera de una construcción decide reading_author_links.alive: las fichas propias, por own_pages (no por red).
+        self.assertEqual(builder.source_linkable(old), links.alive(old))
 
 
 if __name__ == '__main__':
