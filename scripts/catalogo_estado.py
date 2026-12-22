@@ -18,6 +18,9 @@ import tempfile
 import time
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
+import proceso  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / '.local/catalogo'
 BRANCH = 'catalogo-estado'
@@ -35,9 +38,15 @@ class EstadoDesfasado(RuntimeError):
     """Otro proceso cambió ficheros de estado en la rama desde que se restauró: guardar los pisaría."""
 
 
+GIT_PLAZO = 600  # 22/12: un fetch sin tope dejó parado el bucle de fichas; al vencer cae el árbol y red() reintenta
+
+
 def git(*args, env=None, data=None, check=True):
-    return subprocess.run(['git', *args], cwd=ROOT, check=check, capture_output=True, input=data,
-                          env={**os.environ, **(env or {})})
+    try:
+        return proceso.run(['git', *args], cwd=ROOT, check=check, capture_output=True, input=data,
+                           env={**os.environ, **(env or {})}, timeout=GIT_PLAZO)
+    except subprocess.TimeoutExpired as exc:
+        raise subprocess.CalledProcessError(124, exc.cmd, b'', f'sin terminar en {GIT_PLAZO} s'.encode()) from exc
 
 
 RED_INTENTOS = 4
