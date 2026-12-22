@@ -41,10 +41,38 @@ def edge_vivo():
         return False
 
 
+def procesos_del_perfil():
+    """PowerShell que lista los msedge de PERFIL exacto (seguido de espacio o comilla, no de otro sufijo)."""
+    import re
+    # los hijos lo llevan entre comillas (--user-data-dir="C:\...\perfil"), el principal sin ellas
+    patron = ('--user-data-dir="?' + re.escape(str(PERFIL)) + r'("|\s|$)').replace("'", "''")
+    return ("Get-CimInstance Win32_Process -Filter \"Name='msedge.exe'\" | "
+            f"Where-Object {{ $_.CommandLine -match '{patron}' }}")
+
+
+def cerrar_perfil_colgado():
+    """Cierra los Edge de PERFIL cuando el puerto no responde.
+
+    22/12: el Edge de listados se colgó con el puerto abierto y sin contestar. Cada lanzar_edge abría otro msedge con
+    el mismo perfil, que se entregaba a la instancia colgada y se quedaba esperando: 21 procesos y el lector parado.
+    El perfil es exclusivo del lector, así que lo que quede con él y sin responder sobra.
+    """
+    if os.name != 'nt':
+        return
+    orden = procesos_del_perfil() + " | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }"
+    try:
+        subprocess.run(['powershell', '-NoProfile', '-NonInteractive', '-Command', orden], timeout=60,
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                       creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+    except (OSError, subprocess.SubprocessError):
+        pass
+
+
 def lanzar_edge():
     """Levanta el Edge lector con su perfil si no está ya escuchando en el puerto."""
     if edge_vivo():
         return
+    cerrar_perfil_colgado()
     PERFIL.mkdir(parents=True, exist_ok=True)
     flags = getattr(subprocess, 'DETACHED_PROCESS', 0) | getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0)
     subprocess.Popen([EDGE, f'--remote-debugging-port={PUERTO}', f'--user-data-dir={PERFIL}', '--no-first-run',
@@ -76,10 +104,20 @@ class Lector:
 
     def abrir(self):
         import websocket  # websocket-client
-        lanzar_edge()
-        self.tab = _json('/json/new?about:blank', method='PUT')
-        self.ws = websocket.create_connection(self.tab['webSocketDebuggerUrl'], timeout=CARGA_S, suppress_origin=True)
-        self.send('Page.enable')
+        # 22/12: un Edge lento dejó caer create_connection con WebSocketTimeoutException, que no es OSError; los turnos
+        # llaman a abrir() fuera de su try y el bucle entero murió (lector de listados parado hasta el arranque diario).
+        # Cualquier fallo al abrir sale como OSError y sin pestaña a medias: el turno lo cuenta como error y sigue.
+        try:
+            lanzar_edge()
+            self.tab = _json('/json/new?about:blank', method='PUT')
+            self.ws = websocket.create_connection(self.tab['webSocketDebuggerUrl'], timeout=CARGA_S, suppress_origin=True)
+            self.send('Page.enable')
+        except OSError:
+            self.cerrar()
+            raise
+        except Exception as exc:  # noqa: BLE001 - websocket-client y respuestas raras de /json/new
+            self.cerrar()
+            raise OSError(f'Edge lector sin abrir: {exc!r}') from exc
 
     def cerrar(self):
         try:
