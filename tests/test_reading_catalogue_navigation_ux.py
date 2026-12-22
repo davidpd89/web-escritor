@@ -172,7 +172,9 @@ class CatalogueDealsAndFilters(unittest.TestCase):
         self.assertNotIn(builder.DEALS_SEASON, hub)
         shown = {c for found in re.findall(r'data-categories="([^"]*)"', hub) for c in found.split()}
         self.assertTrue(shown)
-        self.assertEqual({kinds.get(c) for c in shown if c not in ('sin-edad', 'sin-genero')} - {'genero', 'edad'}, set(), 'data-categories solo con género y edad')
+        # «Ediciones especiales» (David, 22/12) sale de la misma regla que la cinta de la tarjeta, no de palabras clave.
+        propias = ('sin-edad', 'sin-genero', builder.SPECIAL_EDITION)
+        self.assertEqual({kinds.get(c) for c in shown if c not in propias} - {'genero', 'edad'}, set(), 'data-categories solo con género y edad')
         script = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
         # Libros y autores comparten motor: las facetas conocidas son fijas y el resto sale del HTML de cada página.
         self.assertIn("const KNOWN_FACETS = ['grupo', 'genero', 'edad', 'formato']", script)

@@ -60,7 +60,8 @@ RESULTADOS_BIEN = {0, 267009, 267011}
 # entrada de ReDoS para Sonar (S2631, 03/12) y aquí no hace falta que lo sea.
 PATRONES = {
     'clasificador': r'r\d+: [1-9]\d*/\d+ válidos',
-    'textos': r'[1-9]\d* guardados',
+    # «N guardados» por lote de libros; los carriles web con --agrupar-autor escriben «autor guardado» por ficha.
+    'textos': r'[1-9]\d* guardados|^\s+autor guardado',
     'fichas': r'^\s+guardado',
     'expertos': r'fin \(0\)',
     'amazon': r'^\S+: ok amazon=',  # bucle de reading-amazon-audit.py con el lector Edge

@@ -71,8 +71,21 @@ class AuthorVariantsTest(unittest.TestCase):
         # Una ficha escrita a mano manda; un cambio de orden que no es rotación, nombres repetidos y entidades no se tocan.
         self.assertEqual(unify_spellings(others + [["Banfi Cristina"], ["Cristina Banfi"]], pinned=["Banfi Cristina"]),
                          {"Cristina Banfi": "Banfi Cristina"})
-        self.assertEqual(unify_spellings([["Juan García Martín"], ["Juan Martín García"], ["Asato Asato"],
-                                          ["Susaeta Ediciones"]] * 2 + [["Ediciones Susaeta"]]), {})
+        self.assertEqual(unify_spellings([["Juan García Martín"], ["Juan Martín García"], ["Asato Asato"]] * 2), {})
+
+    def test_one_publisher_signed_with_several_company_names_is_one_author(self):
+        """22/12: «Susaeta Ediciones», «Ediciones Susaeta», «Equipo Susaeta» y «Susaeta Editorial» eran tres fichas."""
+        sigs = ([["Susaeta Ediciones"]] * 5 + [["Ediciones Susaeta"]] * 2 + [["Equipo Susaeta"], ["Susaeta Editorial"],
+                ["Equipo Todolibro"]] + [["Todolibro"]] * 2 + [["S.L. Editorial Colex"]] * 3 + [["Editorial Colex S.L."]] + [["Ediciones B"], ["B"], ["Ana Pérez"], ["Lucía Gil"]])
+        mapping = unify_spellings(sigs, records=["Equipo Susaeta"])
+        self.assertEqual(mapping, {"Ediciones Susaeta": "Susaeta Ediciones", "Equipo Susaeta": "Susaeta Ediciones",
+                                   "Susaeta Editorial": "Susaeta Ediciones", "Equipo Todolibro": "Todolibro",
+                                   "S.L. Editorial Colex": "Editorial Colex S.L."})
+        again = [[mapping.get(n, n) for n in s] for s in sigs]
+        self.assertEqual(unify_spellings(again, records=["Equipo Susaeta"]), {})
+        # Con ficha escrita a mano manda esa grafía.
+        self.assertEqual(unify_spellings([["Susaeta Ediciones"]] * 3 + [["Equipo Susaeta"]], pinned=["Equipo Susaeta"]),
+                         {"Susaeta Ediciones": "Equipo Susaeta"})
 
     def test_published_catalogue_has_one_spelling_per_person(self):
         """Contrato de datos: salvo dos ediciones que quedarían con título y autores idénticos (las reúne la carga)."""

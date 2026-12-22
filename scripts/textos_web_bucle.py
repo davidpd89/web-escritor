@@ -36,7 +36,7 @@ def orden(args):
               str(ROOT / 'scripts/reading-texts.py'), 'run', f'--proveedor={PROVEEDORES[args.proveedor]}',
               f'--port={puerto}', f'--meta-port={puerto}',
               f'--estado={args.estado}', f'--out={args.out}', f'--hours={float(args.horas)}',
-              f'--worker-id={puerto}', '--refresh-data']
+              f'--worker-id={puerto}', '--refresh-data', '--autores-si-vacio']
     if args.parte:
         result.append(f'--parte={parte_valida(args.parte)}')
     if args.desde_final:

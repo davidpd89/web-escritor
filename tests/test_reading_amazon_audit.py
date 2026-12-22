@@ -100,9 +100,9 @@ class AmazonAuditTests(unittest.TestCase):
         books = [{'id': 'viejo', 'estado': 'publicado', 'fecha_publicacion': '2020-01-01'},
                  {'id': 'cerca', 'estado': 'publicado', 'fecha_publicacion': '2026-11-04'},
                  {'id': 'leido', 'estado': 'publicado', 'fecha_publicacion': '2026-11-03'},
-                 {'id': 'con', 'estado': 'publicado', 'sinopsis_breve': 'x'}]
+                 {'id': 'con', 'estado': 'publicado', 'sinopsis_breve': 'x', 'formatos_compra': [{'precio_centimos': 1}]}]
         records = {b: {'fecha': '2026-11-02', 'estado': 'ok'} for b in ('viejo', 'cerca', 'con')}
-        records['leido'] = {'fecha': '2026-11-02', 'estado': 'ok', 'sinopsis_amazon': '', 'sinopsis_v': 2}
+        records['leido'] = {'fecha': '2026-11-02', 'estado': 'ok', 'sinopsis_amazon': '', 'sinopsis_v': 2, 'precios_v': 2}
         # Leído con el extractor viejo (v1 guardaba el carrusel de detalles): se vuelve a leer.
         books.append({'id': 'v1', 'estado': 'publicado', 'fecha_publicacion': '2026-11-03'})
         records['v1'] = {'fecha': '2026-11-02', 'estado': 'ok', 'sinopsis_amazon': 'Informar de un problema'}
@@ -143,13 +143,28 @@ class AmazonAuditTests(unittest.TestCase):
         self.assertEqual(audit_book({**BOOK, 'isbn13': '9791388306181'}, missing, '2026-11-03')['estado'], 'sin_asin')
 
     def test_every_published_book_is_due_oldest_first_without_a_cap(self):
-        books = [{'id': f'b{i}', 'estado': 'publicado', 'sinopsis_breve': 'x'} for i in range(500)] + [{'id': 'x', 'estado': 'borrador'}]
+        books = [{'id': f'b{i}', 'estado': 'publicado', 'sinopsis_breve': 'x', 'formatos_compra': [{'precio_centimos': 1}]} for i in range(500)] + [{'id': 'x', 'estado': 'borrador'}]
         records = {'b0': {'fecha': '2026-11-02', 'estado': 'ok'}, 'b1': {'fecha': '2026-10-01', 'estado': 'ok'},
                    'b2': {'fecha': '2026-11-02', 'estado': 'sin_ficha'}}
         now = datetime(2026, 11, 3, 12, tzinfo=ZoneInfo('Europe/Madrid'))
         ids = [b['id'] for b in audit.due({'libros': books}, records, now)]
         self.assertEqual(len(ids), 499)  # b0 se auditó ayer; el resto, sin límite
         self.assertEqual(ids[-2:], ['b1', 'b2'])
+
+    def test_published_book_without_price_read_with_an_old_extractor_goes_back_first(self):
+        # 21/12: 20 de 40 fichas de publicados se leyeron antes de que la caja de compra diera precio (#2653) y se
+        # habrían quedado sin precio hasta la revisión mensual.
+        now = datetime(2026, 12, 22, 12, tzinfo=ZoneInfo('Europe/Madrid'))
+        precio = [{'formato': 'tapa-blanda', 'precio_centimos': 1990}]
+        books = [{'id': 'viejo-sin', 'estado': 'publicado', 'sinopsis_breve': 'x'},
+                 {'id': 'viejo-con', 'estado': 'publicado', 'sinopsis_breve': 'x', 'formatos_compra': precio},
+                 {'id': 'nuevo-sin', 'estado': 'publicado', 'sinopsis_breve': 'x'}]
+        records = {'viejo-sin': {'fecha': '2026-12-21', 'estado': 'ok', 'sinopsis_v': 2},
+                   'viejo-con': {'fecha': '2026-12-21', 'estado': 'ok', 'sinopsis_v': 2},
+                   'nuevo-sin': {'fecha': '2026-12-21', 'estado': 'ok', 'sinopsis_v': 2, 'precios_v': audit.PRECIOS_V}}
+        self.assertEqual([b['id'] for b in audit.due({'libros': books}, records, now)], ['viejo-sin'])
+        record = audit_book({**BOOK}, lambda url: PAGE, '2026-12-22')
+        self.assertEqual(record['precios_v'], audit.PRECIOS_V)  # lo leído ahora no vuelve a la cola
 
     def test_sin_registro_van_antes_los_libros_sin_sinopsis_aunque_sean_mas_lejanos(self):
         now = datetime(2026, 11, 16, 12, tzinfo=ZoneInfo('Europe/Madrid'))
@@ -174,6 +189,17 @@ class AmazonAuditTests(unittest.TestCase):
             public = json.loads((tree / 'data/reading-amazon-audit.json').read_text(encoding='utf-8'))['libros']['lib-1']
             self.assertEqual((public['faltan'], public['portada']), ([], 'amazon'))
             self.assertEqual(public['mostrados'], ['tapa-blanda', 'ebook', 'audiolibro'])
+
+    def test_listing_timestamps_reach_the_book_as_plain_days(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tree = Path(tmp)
+            (tree / 'data').mkdir()
+            (tree / 'data/reading-catalogue.json').write_text(json.dumps({'libros': [dict(BOOK)]}), encoding='utf-8')
+            record = {**audit_book(BOOK, lambda url: PAGE, '2026-11-03'), 'fecha': '2026-12-21T00:00:00'}
+            audit.apply_records(tree, {'lib-1': record}, 'davidporto-21', covers=0)
+            saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'][0]
+            self.assertEqual(saved['formatos_pagina_buscados'], '2026-12-21')
+            self.assertNotIn('T00:00:00', json.dumps(saved))
 
     def test_amazon_stars_are_read_from_the_page_already_downloaded(self):
         self.assertEqual(page_rating(STARS), {'puntuacion': 4.6, 'numero_valoraciones': 12345})

@@ -127,6 +127,20 @@ class PriceOutlierTests(unittest.TestCase):
             {'formato': 'tapa-dura', 'url': 'https://www.amazon.es/dp/8400000001?tag=t', 'precio_centimos': 3500}]}
         self.assertEqual(drop_price_outliers(book), [])
 
+    def test_sweep_cleans_saved_outliers_of_books_not_due_tonight(self):
+        """22/12: 10 publicados de antes de la regla seguían con su tapa dura de revendedor hasta su turno semanal."""
+        import reading_amazon_market as market
+        now = datetime(2026, 12, 22, 2, 0, tzinfo=timezone.utc)
+        book = {**copy.deepcopy(BOOK), 'estado': 'publicado', 'precios_amazon_revision': '2026-12-22',
+                'pvp_centimos': None, 'formatos_compra': [
+                    {'formato': 'tapa-blanda', 'url': 'https://www.amazon.es/dp/8400000000?tag=t', 'precio_centimos': 1299},
+                    {'formato': 'tapa-dura', 'url': 'https://www.amazon.es/dp/B00G9BVVCU?tag=t', 'precio_centimos': 31200}]}
+        catalogue = {'libros': [book]}
+        _, stats = market.refresh_offers(catalogue, {'offers': []}, object(), 't', now, sweep_days=7)
+        self.assertEqual(stats['requests'], 0)
+        self.assertNotIn('precio_centimos', catalogue['libros'][0]['formatos_compra'][1])
+        self.assertEqual([r['formato'] for r in stats['precio_raro']], ['tapa-dura'])
+
 
 class TranslatedSynopsisTests(unittest.TestCase):
     def test_amazon_plain_synopsis_stops_at_the_english_version(self):
@@ -136,6 +150,13 @@ class TranslatedSynopsisTests(unittest.TestCase):
         text = spanish + '\n\nENGLISH DESCRIPTION\n\n' + english
         self.assertNotIn('ENGLISH', editorial_synopsis(text))
         self.assertNotIn('village', editorial_synopsis(text))
+        self.assertNotIn('village', editorial_excerpt(text))
+
+    def test_amazon_inline_english_header_also_ends_the_synopsis(self):
+        spanish = ('Una mujer vuelve al pueblo donde nació para cuidar de su madre enferma y descubre los secretos '
+                   'que la familia guardó durante décadas.')
+        text = spanish + ' ENGLISH DESCRIPTION A woman returns to the village where she was born and finds old secrets.'
+        self.assertEqual(editorial_synopsis(text), spanish)
         self.assertNotIn('village', editorial_excerpt(text))
 
 

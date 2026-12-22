@@ -28,6 +28,10 @@ SALIDA_PUBLICADA = Path(r'C:\GIT\wt-textos-bucle\.local\reading-texts\out')
 # 18/12 tarde: con el lector que no pierde respuestas fuera de las 3 visibles, Copilot (cuenta 2, 9266) guardó 5 de 6 por
 # lote; el tope 2 venía de la medición anterior. Copilot 2 recorre la cola desde el final para no chocar con Copilot 1.
 LOTE_MAX = {'copilot': 6, 'copilot2': 6, 'gemini': 5}
+# 22/12: los cuatro carriles arrancaban a la vez y, como cada uno se reinicia solo al cumplir su hora, seguían
+# sincronizados: cuatro cargas del catálogo y cuatro cálculos de la cola a la misma hora dejaron el equipo sin RAM
+# (626 MB libres, lectores Amazon paginando). Escalonados al arrancar, el desfase se mantiene en los reinicios.
+ESCALON_S = 180
 
 
 def lote(args, name):
@@ -69,7 +73,9 @@ def servir(args):
             raise RuntimeError('Worktree con cambios de código sin commit')
         commit, started = git('rev-parse', 'HEAD'), time.time()
         try:
-            for name, provider, port, reverse in CARRILES:
+            for i, (name, provider, port, reverse) in enumerate(CARRILES):
+                if i:
+                    time.sleep(ESCALON_S)
                 stream = (args.base / (name + '-servicio.log')).open('a', encoding='utf-8', buffering=1)
                 streams.append(stream)
                 stream.write(f'=== codigo {commit} inicio_epoch {started} '

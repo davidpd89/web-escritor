@@ -1,0 +1,44 @@
+name: JS lint
+
+on:
+  # ADR 0009: en la PR solo escuchan los 4 workflows de pr.workflows. El JS del sitio lo comprueba la puerta previa
+  # local (scripts/check-js-lint.py) antes del push y este workflow tras fusionar.
+  push:
+    branches: [main]
+    paths:
+      - 'assets/*.js'
+      - 'eslint.config.mjs'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'scripts/check-js-lint.py'
+      - '.github/workflows/js-lint.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ (github.event_name == 'push' && github.ref) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'push' }}
+
+jobs:
+  eslint:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Install CI/QA dependencies (Node)
+        run: npm ci --ignore-scripts
+      - name: ESLint (variables sin declarar o sin usar)
+        run: python3 scripts/check-js-lint.py --estricto
