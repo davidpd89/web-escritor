@@ -188,20 +188,32 @@ try {
     assert.equal(await page.locator('[data-reading-catalogue]').getAttribute('data-catalogue-total'), String(realCount));
     assert(await page.locator('[data-catalogue-empty]').isHidden());
     assert.deepEqual(await page.locator('.section-context__links a').allInnerTexts(), ['Catálogo', 'Autores', 'Editoriales', 'Atlas literario', 'Concursos']);
-    // Con categorías de Amazon (#2686) el panel enseña Tipo → Género → Subgénero y los filtros de antes quedan fuera de la vista.
+    // Con categorías de Amazon (#2686) se elige en cascada, como en Pasajes (22/12): grupo arriba, el camino en chips
+    // con × y debajo solo los hijos con libros, de más a menos. Un grupo no marca en bloque sus tipos.
     if (await page.locator('details[data-facet-group="tipo"][data-route-facet]').count()) {
-      await page.locator('details[data-facet-group="tipo"]').evaluate(d => { d.open = true; });
-      const firstType = page.locator('input[data-facet="tipo"]:not(:disabled)').first();
-      await firstType.check();
-      await page.waitForFunction(() => !document.querySelector('[data-facets-pending]'));
-      // Con un tipo elegido, los géneros sin libros bajan al final y quedan desactivados.
-      const genState = await page.locator('details[data-facet-group="gen"] label:not([hidden]) input[data-facet="gen"]').evaluateAll(xs => xs.map(x => x.disabled));
-      assert(genState.some(off => !off), 'Con un tipo elegido hay géneros con resultados');
-      const firstOff = genState.indexOf(true);
-      assert(firstOff < 0 || genState.slice(firstOff).every(Boolean), 'Los géneros vacíos van al final');
-      await page.getByRole('button', { name: 'Restablecer' }).click();
-      assert.equal(await page.locator('input[data-facet]:checked').count(), 0);
+      assert(await page.locator('details[data-facet-group="tipo"]').isHidden(), 'Tipo/Género/Subgénero se eligen en la cascada, no en el panel');
+      // En pantallas estrechas el panel de filtros es un diálogo modal que tapa la fila de grupos: se cierra para elegir.
+      const refine = page.locator('[data-catalogue-refine-toggle]');
+      if (await refine.isVisible() && await refine.getAttribute('aria-expanded') === 'true') await page.keyboard.press('Escape');
+      await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine][open]') || !matchMedia('(max-width:900px)').matches);
+      const grande = page.locator('.catalogue-show-only--grandes label:not(.is-empty)').first();
+      await grande.click();
+      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
+      assert(await page.locator('.catalogue-show-only--grandes').isHidden(), 'Con un grupo elegido la fila de grupos deja sitio al camino');
+      assert.equal(await page.locator('input[data-facet="tipo"]:checked').count(), 0, 'Elegir un grupo no marca sus tipos');
+      const kidCounts = async () => page.locator('.catalogue-cascade__kid small').evaluateAll(xs => xs.map(x => Number(x.textContent.replace(/\D/g, ''))));
+      const first = await kidCounts();
+      assert(first.length > 0 && first.every(n => n > 0), 'Debajo del grupo hay hijos con libros');
+      assert.deepEqual(first, [...first].sort((x, y) => y - x), 'Los hijos van de más a menos libros');
+      await page.locator('.catalogue-cascade__kid').first().click();
+      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 2);
+      assert.equal(await page.locator('[data-catalogue-active] .catalogue-chip').count(), 0, 'El camino no se repite en la barra de filtros activos');
+      await page.locator('.catalogue-cascade__chip').first().click();
+      await page.waitForFunction(() => !document.querySelector('.catalogue-cascade__chip'));
+      assert.equal(await page.locator('input[data-facet]:checked').count(), 0, 'Quitar el grupo quita lo que cuelga de él');
+      assert(await page.locator('.catalogue-show-only--grandes').isVisible());
       await page.waitForFunction(([n, size]) => document.querySelectorAll('[data-catalogue-book]:not([hidden])').length === Math.min(n,size), [realCount, PAGE_SIZE]);
+      await openFilters(page);
     } else {
     await page.locator('details[data-facet-group="genero"]').evaluate(d => { d.open = true; });
     // Solo se ofrecen categorías con libros publicados: ninguna casilla muerta.

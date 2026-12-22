@@ -637,19 +637,84 @@ const readingOffers = (() => {
   const groupBox = (value, facet = 'grupo') => boxes.find(b => b.dataset.facet === facet && b.value === value);
   const chipBox = s => groupBox(s.value, s.dataset.facetFor || 'grupo');
   const syncShowOnly = () => { for (const s of showOnly) { const b = chipBox(s); s.checked = Boolean(b?.checked); } };
-  // Tocar «Solo mostrar» marca su casilla de «Tipo de libro» y sigue el mismo camino (URL, recuento, etiquetas).
-  // Desde el primer momento: antes de hidratar estas casillas ya están activas y un clic sin reflejo en el panel se perdía al cargar el índice (Cómic tras recargar no filtraba).
-  // Un grupo grande (Cómic y manga…) marca también sus tipos en el panel: se ve pulsado a la izquierda, los demás tipos
-  // se quedan sin libros (y se ocultan) y «Género» se abre con los suyos (David, 22/12). Al quitarlo solo se van los
-  // tipos que no sigan cubiertos por otro grupo grande marcado.
+  // Categorías en cascada, como en Pasajes (David, 22/12): un solo camino Grupo > Tipo > Género > Subgénero. Arriba,
+  // lo elegido en chips con ×; debajo, solo los hijos con libros del último nivel. Marcar un grupo ya no marca en
+  // bloque sus tipos (Novela marcaba 7 y al quitarla salía todo). Novela y los grupos de un solo tipo (Cómic y manga,
+  // Cocina…) bajan directos a los géneros: sus «tipos» eran departamentos de Amazon mezclados o el mismo nombre.
   const tiposDe = new Map();
   for (const r of routeTable) for (const g of r.grande) { if (!tiposDe.has(g)) tiposDe.set(g, new Set()); r.tipo.forEach(t => tiposDe.get(g).add(t)); }
-  const syncTipos = s => {
-    if ((s.dataset.facetFor || 'grupo') !== 'grande' || !tiposDe.has(s.value)) return;
-    const keep = new Set(showOnly.filter(o => o !== s && o.checked && (o.dataset.facetFor || 'grupo') === 'grande').flatMap(o => [...(tiposDe.get(o.value) || [])]));
-    for (const t of tiposDe.get(s.value)) { const tb = groupBox(t, 'tipo'); if (tb && (s.checked || !keep.has(t))) tb.checked = s.checked; }
+  const DIRECT = new Set(Array.isArray(routeData?.directo) ? routeData.directo : []);
+  const skipTipo = g => DIRECT.has(g) || (tiposDe.get(g)?.size || 0) <= 1;
+  const ROUTE_ORDER = ['grande', 'tipo', 'gen', 'sub'];
+  const routeBoxes = k => boxes.filter(b => b.dataset.facet === k);
+  const checkedIn = k => routeBoxes(k).filter(b => b.checked);
+  const tipoNames = new Set((routeData?.names?.tipo || []).map(x => x[1]));
+  // «Sociología (Sociedad)»: el tipo entre paréntesis sobra dentro de la cascada, que ya lo lleva en el camino.
+  const routeName = b => { const t = b.nextElementSibling?.textContent || b.value; return t.replace(/\s\(([^)]+)\)$/, (m, x) => tipoNames.has(x) ? '' : m); };
+  const clearFrom = k => { const from = ROUTE_ORDER.indexOf(k); for (const b of boxes) if (ROUTE_ORDER.indexOf(b.dataset.facet) >= from) b.checked = false; };
+  const grandRow = root.querySelector('.catalogue-show-only--grandes');
+  let cascade = null, cascadeFocus = '', cascadeOpen = false;
+  const chooseRoute = (k, value) => {
+    const box = routeBoxes(k).find(b => b.value === value); if (!box) return;
+    clearFrom(k); box.checked = true; cascadeOpen = false; cascadeFocus = 'children';
+    box.dispatchEvent(new Event('change', {bubbles: true}));
   };
-  showOnly.forEach(s => s.addEventListener('change', () => { const b = chipBox(s); if (!b) return; b.checked = s.checked; syncTipos(s); b.dispatchEvent(new Event('change', {bubbles: true})); }));
+  const dropRoute = k => { clearFrom(k); cascadeOpen = false; cascadeFocus = 'chips'; currentPage = 1; apply(); };
+  function renderCascade() {
+    if (!grandRow || !routeData) return;
+    if (!cascade) {
+      cascade = document.createElement('div'); cascade.className = 'catalogue-cascade'; cascade.dataset.catalogueCascade = '';
+      grandRow.after(cascade);
+    }
+    const chosen = ROUTE_ORDER.flatMap(k => checkedIn(k).map(b => ({k, b})));
+    const grandes = checkedIn('grande');
+    const seq = grandes.length ? ['grande', ...(grandes.every(b => skipTipo(b.value)) ? [] : ['tipo']), 'gen', 'sub'] : ['tipo', 'gen', 'sub'];
+    const deepest = seq.reduce((at, k, i) => checkedIn(k).length ? i : at, -1);
+    const next = chosen.length ? seq[deepest + 1] : null;
+    grandRow.hidden = chosen.length > 0;
+    const hadFocus = cascade.contains(document.activeElement);
+    cascade.replaceChildren(); cascade.hidden = !chosen.length;
+    if (!chosen.length) { if (hadFocus || cascadeFocus) grandRow.querySelector('input:not(:disabled)')?.focus({preventScroll: true}); cascadeFocus = ''; return; }
+    const path = document.createElement('ul'); path.className = 'catalogue-cascade__path'; path.setAttribute('aria-label', 'Categoría elegida');
+    for (const {k, b} of chosen) {
+      const li = document.createElement('li'), chip = document.createElement('button'), label = document.createElement('span'), x = document.createElement('span');
+      chip.type = 'button'; chip.className = 'catalogue-chip catalogue-cascade__chip'; chip.setAttribute('aria-label', 'Quitar ' + routeName(b) + (k === 'sub' ? '' : ' y lo que cuelga de ahí'));
+      label.textContent = routeName(b); x.className = 'catalogue-chip__x'; x.setAttribute('aria-hidden', 'true'); x.textContent = '×';
+      chip.append(label, x); chip.addEventListener('click', () => dropRoute(k));
+      li.append(chip); path.append(li);
+    }
+    cascade.append(path);
+    const kids = next ? routeBoxes(next).map(b => ({b, n: Number(b.closest('label')?.dataset.count) || 0})).filter(o => o.n > 0 && !o.b.checked).sort((a, b) => b.n - a.n || routeName(a.b).localeCompare(routeName(b.b), 'es')) : [];
+    if (kids.length) {
+      const row = document.createElement('ul'), LIMIT = 12; row.className = 'catalogue-cascade__kids';
+      row.setAttribute('aria-label', 'Dentro de ' + routeName(chosen[chosen.length - 1].b));
+      kids.forEach((o, i) => {
+        if (i >= LIMIT && !cascadeOpen) return;
+        const li = document.createElement('li'), btn = document.createElement('button'), small = document.createElement('small');
+        btn.type = 'button'; btn.className = 'catalogue-cascade__kid'; btn.textContent = routeName(o.b);
+        small.textContent = fmt(o.n); btn.append(' ', small);
+        btn.addEventListener('click', () => chooseRoute(next, o.b.value));
+        li.append(btn); row.append(li);
+      });
+      if (kids.length > LIMIT) {
+        const li = document.createElement('li'), more = document.createElement('button');
+        more.type = 'button'; more.className = 'catalogue-cascade__more'; more.setAttribute('aria-expanded', String(cascadeOpen));
+        more.textContent = cascadeOpen ? 'Ver menos' : 'Ver todos (' + kids.length + ')';
+        more.addEventListener('click', () => { cascadeOpen = !cascadeOpen; cascadeFocus = 'more'; renderCascade(); });
+        li.append(more); row.append(li);
+      }
+      cascade.append(row);
+    }
+    const chips = [...cascade.querySelectorAll('.catalogue-cascade__chip')];
+    const target = cascadeFocus === 'more' ? cascade.querySelector('.catalogue-cascade__more') : cascadeFocus === 'children' ? cascade.querySelector('.catalogue-cascade__kid') || chips.pop() : (cascadeFocus === 'chips' || hadFocus) ? chips.pop() : null;
+    if (target) target.focus({preventScroll: true});
+    cascadeFocus = '';
+  }
+  // La fila de grupos es la raíz de la cascada: elegir uno deja solo ese (ya no se suman).
+  showOnly.forEach(s => s.addEventListener('change', () => {
+    if ((s.dataset.facetFor || 'grupo') === 'grande') { if (s.checked) chooseRoute('grande', s.value); else dropRoute('grande'); return; }
+    const b = chipBox(s); if (!b) return; b.checked = s.checked; b.dispatchEvent(new Event('change', {bubbles: true}));
+  }));
 
   const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = (card.dataset.dates || '').split(/\s+/).filter(d => Number.isFinite(exactDay(d))).sort()); };
   const releasedBy = (card, day) => card.dataset.dates === undefined ? released(lowerOf(card)) : !cardDates(card).length || cardDates(card).some(d => d <= day);
@@ -897,6 +962,7 @@ const readingOffers = (() => {
     }
     // La fila de arriba no deja marcar un grupo sin libros con lo demás elegido.
     for (const s of showOnly) { const b = chipBox(s); if (!b) continue; const off = b.disabled && !b.checked; if (ready && s.disabled !== off) s.disabled = off; s.closest('label')?.classList.toggle('is-empty', off); }
+    renderCascade();
   }
   let facetJob = 0, restoredHash = null, lastPath = location.pathname;
   function apply(save = true) {
@@ -1024,7 +1090,7 @@ const readingOffers = (() => {
 
     // En la vista Kindle o Audiolibros su formato no es un filtro que quitar: se sale con el botón de arriba.
     const mode = formatRoutes[''] ? formatMode(v) : '';
-    for (const box of boxes) if (box.checked && !(mode && box.dataset.facet === 'formato' && box.value === mode)) { const k = box.dataset.facet; out.push({text: textOf(box.nextElementSibling), clear: () => { box.checked = false; }, without: s => ({...s, [k]: (s[k] || []).filter(x => x !== box.value)})}); }
+    for (const box of boxes) if (box.checked && !(mode && box.dataset.facet === 'formato' && box.value === mode)) { const k = box.dataset.facet; out.push({facet: k, text: textOf(box.nextElementSibling), clear: () => { box.checked = false; }, without: s => ({...s, [k]: (s[k] || []).filter(x => x !== box.value)})}); }
     return out;
   }
 
@@ -1085,7 +1151,8 @@ const readingOffers = (() => {
   function renderActive(v) {
     const holder = root.querySelector('[data-catalogue-active]'), link = root.querySelector('[data-catalogue-clear]');
     if (!holder) return;
-    const active = activeFilters(v);
+    // Las categorías de Amazon ya salen como camino en la cascada de arriba: aquí repetían chip (Cómic y manga dos veces).
+    const active = activeFilters(v).filter(item => !ROUTE_KEYS.includes(item.facet));
     // Quitar el último chip con el teclado destruía el botón enfocado y el foco caía al <body>: se devuelve al primer chip que quede o al recuento.
     const hadFocus = holder.contains(document.activeElement);
     const restoreFocus = () => { if (!hadFocus) return; const next = holder.querySelector('.catalogue-chip') || root.querySelector('.catalogue-results-head h2, [data-catalogue-count]'); if (next) { next.tabIndex = next.matches('button') ? next.tabIndex : -1; next.focus({preventScroll: true}); } };
@@ -1383,7 +1450,7 @@ const readingOffers = (() => {
 
       if (b.dataset.facet === 'grupo' && b.checked) for (const group of form.querySelectorAll('[data-facet-group]')) if (group.dataset.facetGroup !== 'grupo') group.open = group.dataset.facetGroup === 'genero' || group.querySelector('input:checked') !== null;
       // Al marcar una opción se despliega el siguiente bloque de filtros.
-      if (b.checked) {
+      if (b.checked && !ROUTE_KEYS.includes(b.dataset.facet)) {
         const sections = [...form.querySelectorAll('details.catalogue-facet')], here = sections.indexOf(b.closest('details.catalogue-facet'));
         const next = here >= 0 ? sections[here + 1] : null;
         if (next && !next.open) { next.open = true; if (matchMedia('(max-width:900px)').matches) setTimeout(() => next.scrollIntoView({block: 'nearest', behavior: 'smooth'}), 50); }

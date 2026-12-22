@@ -6,6 +6,7 @@ import re
 import sys
 import tempfile
 import unittest
+from datetime import date, timedelta
 from pathlib import Path
 from unittest.mock import patch
 
@@ -105,7 +106,10 @@ class Barredor(unittest.TestCase):
                 barredor = al.Barredor(lector, extractor='js', pausa=(0, 0), fondo=True)
                 barredor.conocidos = {conocido}
                 self.assertEqual([barredor.turno(HOY) for _ in range(3)], ['fin', 'partido', 'fin'])
-                self.assertTrue(barredor.pendiente(HOY))
+                # Árbol de una hoja: la vuelta del fondo acaba aquí y el motor se cierra hasta mañana (David, 22/12).
+                self.assertFalse(barredor.pendiente(HOY))
+                manana = (date.fromisoformat(HOY) + timedelta(days=1)).isoformat()
+                self.assertTrue(barredor.pendiente(manana))
                 listado = json.loads((d / 'l.json').read_text(encoding='utf-8'))
                 # Al listado publicado van las novedades y lo del catálogo; el resto del fondo, solo a fondo.jsonl.
                 self.assertEqual(sorted(listado), sorted([isbn13_de('842222222'), conocido]))
