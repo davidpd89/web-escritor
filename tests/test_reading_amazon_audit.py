@@ -109,6 +109,13 @@ class AmazonAuditTests(unittest.TestCase):
         self.assertEqual([b['id'] for b in audit.due({'libros': books}, records, now)], ['v1', 'cerca', 'viejo'])
         self.assertEqual(audit.apply_synopsis(dict(books[-1]), {**records['v1'], 'asin': 'X'}), 0)
 
+    def test_amazon_synopsis_in_another_language_is_not_applied(self):
+        # 22/12 (#2689): 8 fichas de Amazon traían la descripción en inglés, francés o catalán y tumbaban el contrato.
+        english = ('This is the story of a young woman who travels across the country to find her missing brother, '
+                   'and discovers along the way that the family she thought she knew was hiding a terrible secret.')
+        record = {'estado': 'ok', 'asin': 'X', 'sinopsis_v': audit.SINOPSIS_V, 'sinopsis_amazon': english}
+        self.assertEqual(audit.apply_synopsis({'id': 'x'}, record), 0)
+
     def test_book_without_formats_is_found_by_its_isbn10_and_completed(self):
         book = {**BOOK}
         urls = []
