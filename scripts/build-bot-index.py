@@ -24,6 +24,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from portada_provisional import en_la_web  # noqa: E402
 import reading_cover_store as cover_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -84,7 +85,7 @@ def construir(cat: dict, site: str = WEB) -> dict[str, str]:
     bases: list[str] = []
     filas = []
     for b in cat["libros"]:
-        if b.get("estado") != "publicado":
+        if not en_la_web(b):  # solo libros con ficha en la web
             continue
         fila = {"i": b["id"], "t": b["titulo"], "a": b.get("autores") or [],
                 "s": b.get("sinopsis_breve") or b.get("descripcion_breve") or "",
@@ -129,7 +130,7 @@ def construir(cat: dict, site: str = WEB) -> dict[str, str]:
 
 def cobertura(cat: dict, salida: dict[str, str]) -> list[str]:
     """Problemas de cobertura: libros publicados que el índice no trae, o que trae sin estar publicados."""
-    publicados = {b["id"] for b in cat["libros"] if b.get("estado") == "publicado"}
+    publicados = {b["id"] for b in cat["libros"] if en_la_web(b)}
     manifiesto = json.loads(salida[MANIFEST])
     en_indice: list[str] = []
     for t in manifiesto["trozos"]:

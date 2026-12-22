@@ -72,6 +72,14 @@ def es_provisional(book: dict) -> bool:
     return urlsplit(book.get('portada_fuente_url') or '').hostname in COVER_HOSTS or (book.get('autorizacion_o_base_uso') or '').startswith(GENERATED_BASIS)
 
 
+def en_la_web(book: dict) -> bool:
+    """¿Tiene el libro página en la web? Publicado y con portada real (David, 22/12: «quitar de la web los libros sin
+    portada»). Los de portada provisional siguen en el catálogo con sus datos y vuelven solos cuando llega la portada.
+    Única regla para todo lo que enlaza a /recomendaciones/libros/<slug>/ (fichas, listados, sitemap, calendario,
+    índice del bot, Telegram): así ningún enlace apunta a una ficha que no se generó."""
+    return book.get('estado') == 'publicado' and not es_provisional(book)
+
+
 def html(book: dict, alt: str | None = None) -> str:
     """Portada provisional como marcado. `alt` vacío = decorativa (la rodea un enlace que ya dice el título)."""
     titulo, sub = titulo_y_subtitulo(book['titulo'])

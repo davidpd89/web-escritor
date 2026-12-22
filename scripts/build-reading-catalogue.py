@@ -599,7 +599,8 @@ def validate(data, root, actual):
     for b in books:
         if b["estado"] != "borrador":
             require(b["id"] in with_active, f"{b['id']}: sin categoría activa", libro=b['id'])
-    published = [b for b in books if b["estado"] == "publicado"]
+    # En la web solo lo publicado con portada real (portada_provisional.en_la_web): el resto sigue validado arriba.
+    published = [b for b in books if portada_provisional.en_la_web(b)]
     # Toda forma de pintar pasa por aquí (render_outputs, tests que llaman a render_hub/render_book): fijar el
     # barrido solo en render_outputs dejaba al resto pintando sin él y el hub no casaba con el generado (#1873).
     global OFFERS_SWEEP, PUBLISHED_URLS  # skipcq: PYL-W0603 - derivado de los libros validados, antes de pintar
@@ -663,7 +664,7 @@ def cached(data, key, compute):
 
 
 def published_books(data):
-    return cached(data, 'published', lambda: [x for x in data['libros'] if x['estado'] == 'publicado'])
+    return cached(data, 'published', lambda: [x for x in data['libros'] if portada_provisional.en_la_web(x)])
 
 
 HEADING_FORMATS = {'tapa-dura': 'tapa dura', 'tapa-blanda': 'tapa blanda', 'ebook': 'ebook', 'audiolibro': 'audiolibro'}
@@ -1228,7 +1229,7 @@ def _shared_own_metas(data):
     (tests, comprobaciones sueltas), donde cached() recalcularía en cada ficha y el coste crecería con el cuadrado."""
     if catalogue_cache(data) is not None:
         return cached(data, 'own_meta_shared', lambda: _compute_shared_own_metas(data))
-    key = tuple(x['id'] for x in data['libros'] if x['estado'] == 'publicado' and x['id'] in OWN_TEXTS)
+    key = tuple(x['id'] for x in data['libros'] if portada_provisional.en_la_web(x) and x['id'] in OWN_TEXTS)
     if _OWN_META_SHARED.get('key') != key:
         _OWN_META_SHARED.update(key=key, shared=_compute_shared_own_metas(data))
     return _OWN_META_SHARED['shared']
@@ -1389,7 +1390,7 @@ def book_title(b, books=()):
     """Título SEO de hasta 75 caracteres que conserva el autor; el ISBN solo entra si el título corto choca con otra ficha."""
     if isinstance(books, dict):
         # Firma de main: el catálogo entero; solo cuentan las fichas publicadas.
-        books = [x for x in books.get('libros', []) if x.get('estado') == 'publicado']
+        books = [x for x in books.get('libros', []) if portada_provisional.en_la_web(x)]
     authors = ', '.join(b['autores'])
     clash = {x['titulo'].casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores']}
     clash |= {t.casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores'] for t in short_titles(x['titulo'])}
@@ -3379,7 +3380,7 @@ def related_pool(data):
     indexed = CATEGORY_INDEX is not None and CATEGORY_INDEX[0] is data
     if indexed and _RELATED_POOL.get('index') is CATEGORY_INDEX:
         return _RELATED_POOL
-    books = [x for x in data['libros'] if x['estado'] == 'publicado']
+    books = [x for x in data['libros'] if portada_provisional.en_la_web(x)]
     index = category_index(data)
     cats = {x['id']: {c['id'] for c in categories(data, x, index)} for x in books}
     counts = {}
