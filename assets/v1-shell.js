@@ -797,6 +797,19 @@
     update();
     addEventListener('resize', () => { measure(); update(); }, { passive: true });
     addEventListener('scroll', update, { passive: true });
+    // Hasta compactAt la cabecera completa (~200 px en móvil) sigue pegada y
+    // scroll-padding-top (88 px) no la cubre: el foco por teclado podía quedar
+    // debajo. Si el elemento enfocado queda tapado, se sube lo justo.
+    addEventListener('focusin', (event) => {
+      const target = event.target;
+      if (!sticky || !(target instanceof Element) || sticky.contains(target)) return;
+      if (root.classList.contains('lrb-compact')) return;
+      const cover = sticky.getBoundingClientRect();
+      const rect = target.getBoundingClientRect();
+      if (rect.top < cover.bottom && rect.bottom > cover.top) {
+        window.scrollBy({ top: rect.top - cover.bottom - 12, behavior: 'instant' });
+      }
+    });
     addEventListener('dp:explore-close', () => {
       requestAnimationFrame(() => {
         measure();
