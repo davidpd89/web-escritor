@@ -2461,6 +2461,34 @@ def book_routes(b):
     return data['books'].get(b['id'], []) if data else []
 
 
+def amazon_tags(b, limit=None):
+    """Etiquetas de la ficha con las categorías de Amazon (David, 22/12): tipo, géneros y subgéneros del libro, cada
+    una enlazada al catálogo con ese camino ya marcado (#tipo=…&gen=…&sub=…, sin URL nueva para buscadores).
+    Vacío si el libro no tiene rutas: la ficha sigue con las etiquetas de antes."""
+    data = amazon_routes()
+    if not data:
+        return ''
+    names = {k: dict(data['names'][k]) for k in ('tipo', 'gen', 'sub')}
+    chips, seen = [], set()
+    for i in book_routes(b):
+        val = data['values'][i]
+        trail = []
+        for k in ('tipo', 'gen', 'sub'):
+            slugs = [s for s in val[k] if s in names[k]]
+            if not slugs:
+                break
+            for s in slugs:
+                if (k, s) not in seen:
+                    seen.add((k, s))
+                    href = '/recomendaciones/#' + '&'.join(f'{kk}={ss}' for kk, ss in trail + [(k, s)])
+                    chips.append((('tipo', 'gen', 'sub').index(k), f'<li><a href="{esc(href)}">{esc(names[k][s])}</a></li>'))
+            trail.append((k, slugs[0]))
+    if not chips:
+        return ''
+    chips.sort(key=lambda item: item[0])
+    return '<ul class="catalogue-tags" data-amazon-tags>' + ''.join(html for _lvl, html in chips[:limit]) + '</ul>'
+
+
 def route_facet_keys(b):
     """Valores de las facetas de Amazon de un libro (la unión de todas sus rutas), para los recuentos iniciales."""
     data = amazon_routes()
@@ -3291,7 +3319,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     # Título visible sin el paréntesis de colección/sello/campaña de Amazon (siempre un prefijo del original, que
     # sigue en los datos y en alternateName del JSON-LD): el mismo que ya usan los relacionados.
     shown=display_title(b['titulo'])
-    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+isbn_facts_block(data,b)+tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data)))
+    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+isbn_facts_block(data,b)+(amazon_tags(b, limit=DETAIL_TAGS) or tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data))))
     if b.get('autoria_propia'):
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
