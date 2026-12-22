@@ -267,7 +267,7 @@ def age_text(age):
 
 
 def apply_ficha(book, record):
-    """Edad y PVP que la ficha de Amazon del libro dice y el catálogo no tiene (ADR 0011). Nunca pisa un dato que ya
+    """Edad, PVP, páginas y saga que la ficha de Amazon del libro dice y el catálogo no tiene (ADR 0011). Nunca pisa un dato que ya
     está: la edad de la editorial o el PVP del barrido mandan. Devuelve los campos puestos."""
     if record.get('estado') != 'ok' or not record.get('asin'):
         return []
@@ -280,7 +280,37 @@ def apply_ficha(book, record):
     if not book.get('pvp_centimos') and type(pvp) is int and 100 <= pvp <= 20000:
         book.update(pvp_centimos=pvp, pvp_fecha_verificacion=record['fecha'])
         puestos.append('pvp')
+    paginas = ficha.get('paginas')
+    if not book.get('numero_paginas') and type(paginas) is int and 8 <= paginas <= 5000:
+        book['numero_paginas'] = paginas
+        puestos.append('paginas')
+    saga = saga_ficha(ficha.get('saga'))
+    if saga and book.get('saga_amazon') != saga:
+        book['saga_amazon'] = saga
+        puestos.append('saga')
+    if not book.get('categorias_amazon') and not record.get('categorias_amazon') and (ruta := ruta_migas(ficha.get('migas'))):
+        record['categorias_amazon'] = [ruta]  # aplicar_categorias la lleva al libro (y al público infantil)
     return puestos
+
+
+def saga_ficha(saga):
+    '''Saga que la ficha de Amazon declara («Libro 1 de 7: Harry Potter»), limpia, o None.'''
+    if not isinstance(saga, dict) or not isinstance(saga.get('nombre'), str) or not saga['nombre'].strip():
+        return None
+    numero, total = saga.get('numero'), saga.get('total')
+    if type(numero) is not int or numero < 1 or (total is not None and (type(total) is not int or total < numero)):
+        return None
+    return {'nombre': saga['nombre'].strip(), 'numero': numero, **({'total': total} if total else {})}
+
+
+def ruta_migas(migas):
+    '''Las migas de la ficha («Libros > Infantil > Fantasía») como ruta de departamento, sin la raíz «Libros».'''
+    if not isinstance(migas, list):
+        return None
+    partes = [m.strip() for m in migas if isinstance(m, str) and m.strip()]
+    if partes and partes[0].casefold() == 'libros':
+        partes = partes[1:]
+    return ' > '.join(partes) or None
 
 
 def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=None, today=None, covers=COVERS_PER_PUBLISH,
@@ -299,7 +329,7 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     if filas:
         records = amazon_listados_aplicar.combinar(records, filas, data['libros'], arbol)
     stats = {'formats_added': 0, 'covers_replaced': 0, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0,
-             'categories_added': 0}
+             'categories_added': 0, 'pages_added': 0, 'sagas_added': 0}
     published = [(book, records[book['id']]) for book in data['libros']
                  if book.get('estado') == 'publicado' and records.get(book['id'])]
     for book, record in published:
@@ -308,6 +338,8 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         puestos = apply_ficha(book, record)
         stats['ages_added'] += 'edad' in puestos
         stats['pvps_added'] += 'pvp' in puestos
+        stats['pages_added'] += 'paginas' in puestos
+        stats['sagas_added'] += 'saga' in puestos
         stats['categories_added'] += 'categorias' in amazon_listados_aplicar.aplicar_categorias(book, record)
     pending = [(book, record) for book, record in published
                if cover_kind(book) == 'generada' and record.get('portada_amazon') and book.get('portada_local')]

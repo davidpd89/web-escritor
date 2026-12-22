@@ -126,6 +126,24 @@ class FichaAlCatalogo(unittest.TestCase):
         self.assertEqual(audit.apply_ficha(kept, self.record(edad={'min': 12, 'max': None}, pvp_centimos=2095)), [])
         self.assertEqual(kept, {'edad_recomendada': 'Desde 10 años', 'pvp_centimos': 1990})
 
+    def test_pages_saga_and_breadcrumb(self):
+        book = {}
+        record = self.record(paginas=256, saga={'nombre': ' Harry Potter ', 'numero': 1, 'total': 7},
+                             migas=['Libros', 'Infantil', 'Fantasía'])
+        self.assertEqual(audit.apply_ficha(book, record), ['paginas', 'saga'])
+        self.assertEqual(book, {'numero_paginas': 256, 'saga_amazon': {'nombre': 'Harry Potter', 'numero': 1, 'total': 7}})
+        self.assertEqual(record['categorias_amazon'], ['Infantil > Fantasía'])
+        kept = {'numero_paginas': 300, 'categorias_amazon': ['Juvenil']}
+        record = self.record(paginas=256, migas=['Libros', 'Infantil'])
+        self.assertEqual(audit.apply_ficha(kept, record), [])
+        self.assertNotIn('categorias_amazon', record)
+
+    def test_rejects_bad_saga(self):
+        self.assertIsNone(audit.saga_ficha({'nombre': 'X', 'numero': 3, 'total': 2}))
+        self.assertIsNone(audit.saga_ficha({'nombre': '', 'numero': 1}))
+        self.assertEqual(audit.saga_ficha({'nombre': 'X', 'numero': 2}), {'nombre': 'X', 'numero': 2})
+        self.assertIsNone(audit.ruta_migas(['Libros']))
+
     def test_ignores_failed_records(self):
         book = {}
         self.assertEqual(audit.apply_ficha(book, {'estado': 'otra_obra', 'asin': 'X', 'fecha': 'd', 'ficha': {'pvp_centimos': 2095}}), [])
