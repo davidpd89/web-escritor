@@ -412,6 +412,7 @@ html.v1 .catalogue-refine .catalogue-facet>summary{min-height:40px;padding:.3rem
 html.v1 .catalogue-refine .catalogue-facet>summary::after{content:'⌄';position:static;width:auto;height:auto;margin-left:auto;border:0;background:none;transform:none;}
 html.v1 .catalogue-refine .catalogue-facet:not([open])>summary::after{transform:rotate(-90deg);}
 html.v1 .catalogue-refine .catalogue-facet__options{max-height:none;overflow:visible;}
+html.v1 .catalogue-refine [data-facet-group="grupo"] .catalogue-facet__options{max-height:18rem;overflow-y:auto;overscroll-behavior:contain;}
 html.v1 .catalogue-refine .catalogue-check{padding:.35rem .45rem;min-height:32px;border-radius:9px;}
 @media(hover:hover){html.v1 .catalogue-refine .catalogue-check:hover{background:#f8f6f2;}}
 html.v1 .catalogue-refine .catalogue-check input{min-height:0;width:16px;height:16px;padding:0;border-radius:5px;accent-color:var(--color-accent);}
