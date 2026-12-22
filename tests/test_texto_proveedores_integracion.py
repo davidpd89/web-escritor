@@ -231,7 +231,7 @@ def test_loop_conserva_reservas_desde_meta_hasta_guardado(monkeypatch, tmp_path,
     primary = mock.Mock(side_effect=RuntimeError('Meta no disponible'))
     primary.origen = 'meta-web'
     monkeypatch.setattr(meta_web, 'make_send', lambda *_: primary)
-    monkeypatch.setattr(texts.catalogue_store, 'load', lambda *_: {})
+    monkeypatch.setattr(texts.catalogue_store, 'load', lambda *_a, **_kw: {})
     monkeypatch.setattr(texts.catalogue, 'index_categories', lambda *_: None)
     def pending(*_a, **kw):
         if ya_guardado:
@@ -273,7 +273,7 @@ def test_loop_conserva_reservas_desde_meta_hasta_guardado(monkeypatch, tmp_path,
 
 
 def test_opciones_no_activan_router_por_defecto(monkeypatch):
-    monkeypatch.setattr(texts.catalogue_store, 'load', lambda *_: {})
+    monkeypatch.setattr(texts.catalogue_store, 'load', lambda *_a, **_kw: {})
     monkeypatch.setattr(texts.catalogue, 'index_categories', lambda *_: None)
     monkeypatch.setattr(texts.sys.stdout, 'reconfigure', lambda **_: None)
     loop = mock.Mock()
