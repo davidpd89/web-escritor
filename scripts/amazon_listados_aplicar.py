@@ -136,7 +136,7 @@ def filas_locales():
 
 def arbol_local():
     """Árbol de departamentos (nodo -> nombre y padre) que el barredor de este equipo fue apuntando."""
-    return amazon_listados._leer(amazon_listados.ESTADO, {}).get('arbol') or {}
+    return amazon_listados.arbol_completo()
 
 
 def aplicar_categorias(book, record):
