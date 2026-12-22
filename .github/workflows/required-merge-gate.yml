@@ -38,6 +38,7 @@ jobs:
       pull-requests: read
     outputs:
       catalogue_mode: ${{ steps.catalogo.outputs.catalogue_mode }}
+      hoy: ${{ steps.dia.outputs.hoy }}
     steps:
       # Estado VIVO de la PR, no el payload del evento: el push (draft=true) y `gh pr ready` van en el mismo grupo de
       # concurrency, la ejecución del push cancela la de ready_for_review y su payload ya estaba viejo (#2412, 17/12).
@@ -126,10 +127,19 @@ jobs:
         with:
           node-version: '22'
 
+      # Día de Madrid fijado una vez (23/12): la huella de la caché lleva el día y, si la puerta cruza medianoche,
+      # cada trozo calculaba otra clave, fallaba la caché de `construir` y reconstruía el sitio entero (4 × 12 min,
+      # run 51192023806). Los jobs de abajo materializan con este mismo día.
+      - name: Día del catálogo
+        id: dia
+        run: echo "hoy=${CATALOGO_HOY:-$(TZ=Europe/Madrid date +%F)}" >> "$GITHUB_OUTPUT"
+
       - name: Materializar generados
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ steps.dia.outputs.hoy }}
 
   # Los contratos Python en jobs propios y en paralelo (04/12): en serie dentro de la puerta sumaban 38 + 51 min y,
   # con los ~25 del resto, la puerta tardaba ~115 min (run 47311448638). Así tarda lo que el más lento.
@@ -178,6 +188,8 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       - name: Orden de los contratos (el mismo en los tres trozos)
         uses: actions/download-artifact@v8
@@ -228,6 +240,8 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       - name: Orden de los contratos (el mismo en los tres trozos)
         uses: actions/download-artifact@v8
@@ -278,6 +292,8 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       - name: Orden de los contratos (el mismo en los tres trozos)
         uses: actions/download-artifact@v8
@@ -353,6 +369,8 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       # 04/12: #1766 cambió reading-catalogue.css sin subir ?v=; solo lo vigilaba content-indexes, que no es
       # obligatorio, y entró con la puerta verde dejando en rojo cada PR posterior. Arreglo: gh workflow run
@@ -465,6 +483,8 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       - name: Generate consolidated static release evidence
         env:
@@ -521,6 +541,8 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       - name: Generate consolidated static release evidence
         env:
@@ -582,6 +604,8 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       - name: Run public-artifact boundary regression tests
         run: python tests/test-public-artifact-contract.py
@@ -656,6 +680,8 @@ jobs:
 
       - name: Materializar generados
         uses: ./.github/actions/materializar
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
 
