@@ -4,42 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Iñaki Urdangarin recoge en Todo lo vivido: Triunfos, derrotas y aprendizajes. Memorias de Iñaki Urdangarin (Biografías y memorias) un balance vital en primera persona. Grijalbo lo publica el 12 de febrero de 2026, por lo que encaja con lectores interesados en memorias personales con vertiente económica. Quien busque un análisis externo o un ensayo técnico sobre gestión no lo encontrará aquí.",
+      "texto": "Iñaki Urdangarin cuenta Todo lo vivido en primera persona como memorias. Triunfos, derrotas y aprendizajes anuncian un balance que incluye resultados opuestos. Grijalbo lo publica en 296 páginas.",
       "evidencias": [
         "autores",
         "titulo",
         "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Triunfos, derrotas y aprendizajes articulan el recorrido de Todo lo vivido: Triunfos, derrotas y aprendizajes. Memorias de Iñaki Urdangarin (Biografías y memorias) a lo largo de 296 páginas en castellano. El volumen cruza biografías y memorias, economía y empresa y autoayuda desde la perspectiva de Iñaki Urdangarin. Grijalbo lo publica el 12 de febrero de 2026.",
+      "texto": "Triunfos y derrotas se presentan junto a aprendizajes, no como una lista solo de éxitos. Memorias de Iñaki Urdangarin identifica al protagonista y el tipo de relato. Biografías y memorias es la colección indicada en el título.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "autores",
-        "editorial",
-        "fecha_publicacion"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura · Grijalbo y Kindle figuran entre los formatos disponibles para Todo lo vivido: Triunfos, derrotas y aprendizajes. Memorias de Iñaki Urdangarin (Biografías y memorias). La edición impresa cuenta con 296 páginas y fecha de publicación del 12 de febrero de 2026. No aparecen opciones en tapa blanda ni audiolibro.",
+      "texto": "Grijalbo lista tapa dura de 296 páginas y Kindle para Todo lo vivido. El ISBN 9788425374579 identifica la edición impresa en castellano del 2026-02-12. Ambas opciones contienen las memorias de Iñaki Urdangarin.",
       "evidencias": [
-        "edicion",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
         "titulo",
-        "numero_paginas",
-        "fecha_publicacion"
+        "isbn13",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A pie de pista: pasión y negocio: Reflexiones y recuerdos de MotoGP y el FC Barcelona también usa recuerdos, pero ligados a MotoGP y el FC Barcelona. Hasta los cojones de fracasar pone el fracaso en el título frente a triunfos, derrotas y aprendizajes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412846782",
+        "isbn-9788498756159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "807a59e8b373ad94",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

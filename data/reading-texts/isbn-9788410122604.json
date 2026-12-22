@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Judit y su esclava dan título a esta novela de René Vázquez Díaz, incluida en La Cervantina. Quien busca novela histórica en 226 páginas tiene aquí el volumen identificado en el título con el n.º 12.",
+      "texto": "René Vázquez Díaz sitúa La esclava de Judit: 12 (La Cervantina) entre la novela histórica y la narrativa contemporánea. El título lo identifica como el n.º 12 de La Cervantina, dato clave para quien siga esa colección.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "René Vázquez Díaz aparece en El Toro Celeste con La esclava de Judit: 12 (La Cervantina) solo en tapa blanda. La novela histórica suma 226 páginas en castellano, con fecha de 27 de noviembre de 2026, sin edición digital.",
+      "texto": "226 páginas forman el tomo en tapa blanda de El Toro Celeste para La esclava de Judit: 12 (La Cervantina). René Vázquez Díaz lo publica en castellano en ese único formato. Kindle y audiolibro quedan fuera de las opciones.",
       "evidencias": [
-        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comadrona de ultramar pone en el título a una protagonista definida por su oficio, como La esclava de Judit: 12 (La Cervantina) hace con la esclava. El loco de la catedral (Novela) desplaza el foco hacia un personaje y un edificio religioso.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370203214",
+        "isbn-9791388226601"
       ]
     }
   ],

@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lorca vive en mi pone a Lorca en el título de un libro de poesía de 68 páginas. Javier Javier Dávia de Haro firma un volumen breve donde esa referencia marca la lectura desde la portada.",
+      "texto": "Lorca vive en mi declara la presencia de Lorca en primera persona desde el título de Javier Javier Dávia de Haro. Quien busca poesía escrita desde esa identificación con Lorca tiene el vínculo antes del primer poema.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lorca vive en mi, de Javier Javier Dávia de Haro, tiene 68 páginas de poesía en tapa blanda de Barroco Ediciones. La edición es en castellano y su publicación editorial es 2026-08-10. Solo consta ese formato impreso, sin Kindle para un libro tan breve.",
+      "texto": "68 páginas en tapa blanda forman Lorca vive en mi, de Javier Javier Dávia de Haro, en Barroco Ediciones. La edición del 2026-08-10 es el único formato disponible para este poemario breve en castellano.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poeta en Nueva York: 260 (Centenario Generación del 27), de Federico García Lorca, es obra del propio Lorca situada en Nueva York. Lorca vive en mi, de Javier Javier Dávia de Haro, escribe desde Lorca como presencia interior, no como autor del libro.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437607252"
       ]
     }
   ],

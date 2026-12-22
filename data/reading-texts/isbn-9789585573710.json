@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escrito por Jerónima del Espíritu Santo, Yo con mi rudeza / Me and My Rudeness ofrece un testimonio de 200 páginas con fecha del 2026-11-17. El título bilingüe reúne memoria y espiritualidad clásica en español. Quienes leen literatura devocional antigua encuentran aquí una obra breve y cerrada.",
+      "texto": "Jerónima del Espíritu Santo firma Yo con mi rudeza / Me and My Rudeness, vinculado a religión y espiritualidad. El título bilingüe y en primera persona marca una voz propia, no un tratado doctrinal impersonal.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas",
-        "fecha_publicacion",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con ISBN 9789585573710, esta obra de Jerónima del Espíritu Santo figura únicamente en encuadernación rústica en el catálogo. No constan ediciones en audiolibro ni en lector digital para este título.",
+      "texto": "Son 200 las páginas de esta entrega en castellano, encuadernada en rústica. Kindle y audiolibro quedan fuera de las opciones recogidas para Jerónima del Espíritu Santo.",
       "evidencias": [
-        "isbn13",
-        "autores",
-        "formatos_disponibles"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Libro de la vida, de Santa Teresa de Jesús, comparte el terreno espiritual con nombre propio en la autoría, mientras aquí la voz es Jerónima del Espíritu Santo. En manos del espíritu remite al espíritu en su título; Yo con mi rudeza / Me and My Rudeness lo hace desde la rudeza y en dos idiomas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781409294184",
+        "isbn-9788491050858"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "27823c70183f0923",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

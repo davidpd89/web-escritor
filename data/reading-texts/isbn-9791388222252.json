@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las rutinas de Markham Heid en La trampa de los hábitos: Cómo nuestras rutinas nos impiden avanzar (GROU) orientan la lectura hacia quienes revisan el peso de sus costumbres cotidianas. Su enfoque de autoayuda en 256 páginas se dirige a lectores que buscan examinar patrones diarios sin apoyo narrativo ni casos clínicos extensos.",
+      "texto": "Markham Heid cuestiona que los hábitos sean el secreto del éxito y la felicidad. Quien sigue rutinas de eficiencia encuentra aquí el argumento contrario, apoyado en psicología y neurociencia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Montena publica La trampa de los hábitos: Cómo nuestras rutinas nos impiden avanzar (GROU) únicamente en tapa blanda con 256 páginas. La edición en castellano figura con fecha editorial 2027-03-04 y no ofrece alternativas digitales ni sonoras en el catálogo.",
+      "texto": "256 páginas en tapa blanda forman la edición de Montena de La trampa de los hábitos: Cómo nuestras rutinas nos impiden avanzar (GROU). No figuran Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cerebro optimista: Descubre que el mundo es mejor de lo que pensabas gracias a la neurociencia (Crecimiento personal) también usa la neurociencia para mirar el bienestar. Markham Heid la emplea para señalar cómo un exceso de rutinas reduce adaptación y creatividad.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387662639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b61da49814101cba",
-  "origen": "gemini-web"
+  "fuente_hash": "e011661a4c755af3",
+  "origen": "meta-web"
 }

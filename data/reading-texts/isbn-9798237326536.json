@@ -4,41 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Frontera de lo imposible es el marco con el que Marcelo Ungarit presenta ¿P = NP? en 148 páginas. Es divulgación científica concentrada en una pregunta formulada como igualdad. La brevedad lo separa de tratados extensos sobre el mismo interrogante.",
+      "texto": "La diferencia entre resolver un problema y comprobar una solución es la cuestión central de ¿P = NP? En la frontera de lo imposible. Marcelo Ungarit explica este problema matemático sin utilizar fórmulas y recurre al sudoku como ejemplo. El recorrido incluye los antecedentes históricos de la computación y sus implicaciones para la seguridad de los datos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El problema P frente a NP se presenta mediante la comparación entre encontrar soluciones y verificar resultados. Marcelo Ungarit organiza la explicación en cuatro etapas y aborda las máquinas de Alan Turing, la carta de Kurt Gödel de 1956 y los trabajos de Stephen Cook y Leonid Levin. También relaciona el problema con la seguridad bancaria, las comunicaciones privadas y la medicina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "148 páginas en tapa blanda publica Ediciones Doble a para Marcelo Ungarit. ¿P = NP? En la frontera de lo imposible queda en papel y en castellano. No hay Kindle ni audiolibro listados para esta divulgación científica.",
+      "texto": "¿P = NP? En la frontera de lo imposible tiene 148 páginas en tapa blanda, publicadas en castellano por Ediciones Doble a. La edición contiene una exposición sin fórmulas matemáticas, organizada alrededor de cuatro etapas del problema P frente a NP.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "autores",
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astrofísica para gente con prisas (Portátiles) comparte divulgación científica accesible, sobre astrofísica. ¿P = NP? En la frontera de lo imposible se concentra en esa igualdad y su frontera.",
+      "texto": "La guía WTF del universo: Cómo poner tu cerebro del revés para entender la realidad (Drakontos) y ¿P = NP? En la frontera de lo imposible comparten el propósito de explicar cuestiones científicas que desafían la intuición. Antonio Martínez Ron recorre distintas ideas sobre el universo; Marcelo Ungarit concentra sus 148 páginas en un problema de complejidad computacional, sus antecedentes históricos y sus consecuencias prácticas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788449345715"
+        "isbn-9788491999621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfa9dbcdf245dcc7",
-  "origen": "meta-web"
+  "fuente_hash": "66982a58450b0f8f",
+  "origen": "copilot-web"
 }

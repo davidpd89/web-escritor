@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que siguen a Carola Madrid y buscan una novela de 238 páginas en castellano. No encaja con quien busca poesía, ensayo histórico o manual, porque Doce etapas se presenta como narrativa contemporánea en tapa blanda.",
+      "texto": "Atrae a lectores de narrativa actual que prefieren tramas contenidas de 238 páginas. Carola Madrid publica Doce etapas con Editorial Cuadranta en castellano el 11 de septiembre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Existe solo en tapa blanda de Editorial Cuadranta, con 238 páginas en castellano y fecha de publicación 2026-09-11. Doce etapas, de Carola Madrid, tiene extensión media que se lee en pocas sentadas y se presta y anota sin cortes de pantalla. Al no haber otras opciones, no hay edición en Kindle ni audiolibro para este título.",
+      "texto": "El único formato recogido es Tapa blanda, bajo la edición Tapa blanda · Editorial Cuadranta del sello Editorial Cuadranta. Consta de 238 páginas en castellano, fechadas el 2026-09-11, con ISBN 9791388391026.",
       "evidencias": [
         "formatos_disponibles",
+        "formato_edicion",
+        "edicion",
         "editorial",
         "numero_paginas",
         "idioma",
         "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El sendero del deber: De Buenos Aires a Madrid, de Francisco Javier Jiménez Martínez, no plantea un desplazamiento geográfico explícito en su título sino una división en doce tramos. Con Los cuadernos de Gala, de Celia Fernández, comparte el registro narrativo actual sin replicar su formato de cuadernos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "formato_edicion"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781326196530",
+        "isbn-9791388391125"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c49eaee5922d2ff5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,40 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuel Díaz Gómez firma La chica del rostro apagado, una novela de romance de 138 páginas. La chica del título y su rostro apagado concentran la presentación de la protagonista.",
+      "texto": "La transformación personal previa al encuentro con una posible alma gemela es el conflicto romántico de La chica del rostro apagado. Manuel Díaz Gómez construye una historia para lectores adultos interesados en relaciones sentimentales donde el cambio interior del personaje influye en su búsqueda amorosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Letrame lo vende en tapa blanda con 138 páginas, en castellano y sin edición en tapa dura. La chica del rostro apagado, de Manuel Díaz Gómez, tampoco aparece en Kindle ni audiolibro. La compra se limita a ese tomo impreso breve.",
+      "modulo": "encaje_documentado",
+      "texto": "El romance de La chica del rostro apagado incorpora intriga y giros narrativos alrededor de un encuentro sentimental. La preparación de uno de los personajes para reconocer a su posible pareja y las señales que interpreta durante ese proceso sostienen una trama centrada en el amor y el destino.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La chica del rostro apagado tiene 138 páginas en tapa blanda, la modalidad de compra recogida para esta obra. Letrame Grupo Editorial publica la edición en castellano de Manuel Díaz Gómez con el ISBN 9791370633943.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "edicion",
+        "idioma",
+        "autores",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Branding para un corazón mezcla marca y corazón en su título, mientras La chica del rostro apagado se centra en el rostro de su protagonista. Ambos son romance, pero uno anuncia un entorno de branding y el otro una imagen íntima.",
+      "texto": "Todas las veces que se te acelera el corazón (Romántica), de Carmen Arteaga, comparte con La chica del rostro apagado el interés por encontrar una relación amorosa. Carmen Arteaga plantea desde su presentación la posibilidad de comenzar de nuevo y encontrar a alguien especial; Manuel Díaz Gómez desarrolla la transformación interior de un personaje que se prepara para reconocer a su alma gemela.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789560967381"
+        "isbn-9788419831958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f3adff408137a43",
-  "origen": "meta-web"
+  "fuente_hash": "0e19ddcb7607dd0a",
+  "origen": "copilot-web"
 }

@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien investiga lengua y literatura y quiere el cruce del gallego en el español de Emilia Pardo Bazán. Desdichadiñas nosotras: El gallego en el español de Emilia Pardo Bazán, de David Araújo, es un ensayo de 104 páginas; no es ficción ni manual de aprendizaje de gallego.",
+      "texto": "David Araújo analiza el gallego presente en el español de Emilia Pardo Bazán. Tinta Roja lo publica como ensayo de 104 páginas en castellano. La brevedad lo diferencia de estudios más extensos sobre Emilia Pardo Bazán.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, edición de Tinta Roja en castellano, con 104 páginas y publicación de 2026-09-14. Al ser el único entre los formatos disponibles, es el que hay para subrayar, prestar y llevar en la mochila en un volumen breve.",
+      "texto": "Tinta Roja comercializa Desdichadiñas nosotras: El gallego en el español de Emilia Pardo Bazán en tapa blanda. El ensayo de David Araújo tiene 104 páginas en castellano y fecha 2026-09-14. No se ofrece en tapa dura, Kindle ni audiolibro. La compra queda limitada a ese ejemplar impreso breve.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "idioma",
+        "titulo",
+        "formatos_disponibles",
+        "categorias",
+        "autores",
         "numero_paginas",
+        "idioma",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo de feminismo (Serie Great Ideas), de Emilia Pardo Bazán, permite leer directamente a la autora estudiada por David Araújo. Desdichadiñas nosotras analiza su español, mientras Algo de feminismo presenta un texto suyo sobre feminismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788430629152"
       ]
     }
   ],

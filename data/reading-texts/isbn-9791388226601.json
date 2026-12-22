@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "M Teresa Díaz de la Cruz sitúa a una comadrona de ultramar en el centro de La comadrona de ultramar. La novela histórica alcanza 482 páginas con esa protagonista y ese desplazamiento a ultramar.",
+      "texto": "M Teresa Díaz de la Cruz pone a una comadrona en el centro de La comadrona de ultramar, novela histórica de 482 páginas. Ultramar marca el desplazamiento que define a la protagonista del título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La comadrona de ultramar, de M Teresa Díaz de la Cruz, se publica el 1 de diciembre de 2026 con Con M de Mujer Editorial. La novela suma 482 páginas en castellano en tapa blanda. Esa tapa blanda es el formato recogido para sus 482 páginas, sin tapa dura, Kindle ni audiolibro.",
+      "texto": "Con M de Mujer Editorial reúne La comadrona de ultramar en 482 páginas con tapa blanda. M Teresa Díaz de la Cruz firma esta novela histórica publicada el 1 de diciembre de 2026 en castellano. La extensión queda así en un solo volumen impreso, sin Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "fecha_publicacion",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
+        "autores",
+        "categorias",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La doncella guerrera también pone a una mujer definida por su papel en el título, como La comadrona de ultramar. Aquella es una doncella guerrera; esta es una comadrona vinculada a ultramar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409947737"
       ]
     }
   ],

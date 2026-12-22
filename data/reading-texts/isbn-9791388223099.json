@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oficios de otros tiempos: 13 (Akipoeta) acerca el verso breve a lectores jóvenes mediante el trabajo tradicional que escribe María Márquez. Sus 64 páginas en Akiara Books funcionan en aula o lectura compartida con base poética e histórica.",
+      "texto": "Oficios de otros tiempos: 13 (Akipoeta), de María Márquez, acerca al público infantil el tema de los oficios del pasado mediante una propuesta poética. El título lo identifica como el n.º 13 de Akipoeta, una referencia para quienes buscan poesía infantil vinculada con la historia y las formas de trabajo de otras épocas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda define la única edición disponible de Oficios de otros tiempos: 13 (Akipoeta). Publicado el 2026-11-11 por Akiara Books, el ejemplar reúne 64 páginas en castellano.",
+      "texto": "Oficios de otros tiempos: 13 (Akipoeta) reúne 64 páginas en tapa blanda. Akiara Books publica esta edición en castellano de María Márquez, fechada el 11 de noviembre de 2026 e identificada con el ISBN 9791388223099.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "editorial",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jardín de los errores (Ilustrados), de María Márquez, comparte autoría con Oficios de otros tiempos: 13 (Akipoeta) y permite comparar dos propuestas de la misma escritora. La diferencia para el lector está en el asunto y la colección: Oficios de otros tiempos se centra en trabajos del pasado y pertenece a Akipoeta, mientras que El jardín de los errores presenta los errores como tema de su título y se identifica con Ilustrados.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387702199"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d88b74d014e17198",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

@@ -4,32 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Willian Andres Orozco Henao aborda el libro bíblico en ¿Tiene sentido la vida?: Conversaciones sobre Eclesiastés a lo largo de 206 páginas. Responde a quienes buscan un diálogo filosófico y espiritual sobre el sentido vital.",
+      "texto": "Willian Andres Orozco Henao plantea ¿Tiene sentido la vida? como Conversaciones sobre Eclesiastés. Logos Ediciones lo incluye en filosofía, religión y espiritualidad y ensayo. Son 206 páginas en castellano articuladas desde Eclesiastés.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Logos Ediciones reúne ¿Tiene sentido la vida?: Conversaciones sobre Eclesiastés en un tomo de 206 páginas en castellano, con ISBN 9791399277951 y fecha editorial 2026-10-01. La referencia Tapa blanda · Logos Ediciones es la única opción del catálogo, sin edición en tapa dura ni formato electrónico asociado. Sirve a quienes prefieran subrayar y anotar directamente sobre papel el diálogo de Willian Andres Orozco Henao.",
+      "texto": "206 páginas en tapa blanda componen la edición de Logos Ediciones, ISBN 9791399277951. Está fechada el 2026-10-01 y en castellano. Kindle y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "editorial",
         "isbn13",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amo ergo sum: Mi visión del mundo: el sentido de la vida, los estados expandidos de la consciencia y el contacto con lo trascendente (Ensayo) también pregunta por el sentido de la vida, desde Josep Maria Fericgla. Willian Andres Orozco Henao lo plantea como conversaciones sobre Eclesiastés.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388182365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0c21fcb9000af854",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

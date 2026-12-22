@@ -4,34 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Damián María Montes Nieto estudia la oscuridad mística en el teatro de Federico García Lorca. Quien trabaja historia literaria y filología encuentra un ensayo de 508 páginas sobre ese teatro.",
+      "texto": "Quien estudia el teatro de Federico García Lorca desde la historia literaria y la filología tiene en Damián María Montes Nieto un análisis extenso. Son 508 páginas centradas en la oscuridad mística, no una edición de las obras.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Damián María Montes Nieto lee el teatro de Federico García Lorca desde la oscuridad mística. Historia literaria y filología enmarca un análisis de 508 páginas publicado por Editorial Universidad de Granada. El enfoque es académico y se ciñe a la obra teatral lorquiana.",
+      "texto": "La oscuridad mística es el eje que ordena la lectura del teatro lorquiano. El paréntesis Historia literaria y filología sitúa el método en el análisis de textos y tradiciones, no en la biografía del autor.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "508 páginas en tapa blanda forman el estudio de Damián María Montes Nieto sobre Federico García Lorca. Editorial Universidad de Granada lo publicó en castellano el 2025-09-08. Es un volumen extenso en esa única encuadernación.",
+      "texto": "Editorial Universidad de Granada lo edita en tapa blanda y 508 páginas. Es el único formato disponible, sin versión en Kindle ni audiolibro.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores",
-        "titulo",
         "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pack El primer teatro de Lorca. Contiene 4 libros: Doña Rosita la soltera, La zapatera prodigiosa, El público, Mariana Pineda (Colección Federico García Lorca) reúne piezas teatrales para leerlas directamente. Damián María Montes Nieto, en cambio, interpreta ese teatro desde la oscuridad mística.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410573765"
       ]
     }
   ],

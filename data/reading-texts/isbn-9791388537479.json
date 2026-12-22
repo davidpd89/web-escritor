@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niñas curiosas contra la Reina Ignorancia: 0 (Suricatos 08.0) plantea un enfrentamiento fantástico entre unas niñas curiosas y la Reina Ignorancia. María Núñez Gualda firma esta obra infantil de aventuras; el título la identifica con el número 0 y la colección Suricatos 08.0.",
+      "texto": "La curiosidad científica y las aventuras fantásticas confluyen en una historia infantil sobre el rescate de futuras referentes STEM. El aprendizaje se integra en las misiones de los protagonistas, que deben recurrir al ingenio y formular preguntas para superar los obstáculos de cada destino.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 130 páginas de Niñas curiosas contra la Reina Ignorancia: 0 (Suricatos 08.0) se publican en tapa blanda. La edición pertenece a Babidi-bú, está escrita en castellano y lleva el ISBN 9791388537479, con fecha de publicación del 14 de diciembre de 2026.",
+      "texto": "Las 130 páginas de la aventura escrita por María Núñez Gualda se presentan en tapa blanda. Babidi-bú publica el volumen en castellano, con una narración que distribuye las misiones de rescate entre escenarios oceánicos, laberintos y la Luna.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "autores",
         "formatos_disponibles",
         "editorial",
         "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La amenaza contra el conocimiento aproxima esta aventura a El medallón maldito: La biblioteca mágica de los Buks: 2, cuyo conflicto gira alrededor de una biblioteca en peligro. En la historia de María Núñez Gualda, Belén y Carlitos deben impedir que la Reina Ignorancia borre las historias y los avances de grandes científicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387752446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbec26b73be1055b",
-  "origen": "copilot-web"
+  "fuente_hash": "4b755d1d17ffa0d4",
+  "origen": "chatgpt-web"
 }

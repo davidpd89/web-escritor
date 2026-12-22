@@ -4,34 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuel León pone a los reyes en el título de El silencio de los reyes, novela histórica también clasificada en misterio y thriller. Platero Editorial la publica en castellano con 298 páginas. Esa combinación de reyes, historia y misterio es la referencia para decidir sin conocer más trama.",
+      "texto": "El silencio de los reyes, de Manuel León, combina novela histórica y misterio. Su título relaciona el silencio con figuras de la realeza, mientras que la clasificación editorial sitúa la obra en la ficción histórica. Esta combinación interesa a lectores que buscan intriga dentro de una novela histórica.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "editorial",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "298 páginas en tapa blanda componen la presentación de Platero Editorial en castellano. No consta Kindle ni audiolibro para El silencio de los reyes, de Manuel León. Su ISBN 9791387720421 corresponde a la publicación del 1 de diciembre de 2025.",
+      "texto": "El silencio de los reyes, de Manuel León, se presenta en tapa blanda, con 298 páginas y encuadernación flexible. Platero Editorial publica esta edición en castellano, con fecha editorial de 2025-12-01. El volumen reúne una novela histórica con elementos de misterio y thriller en una extensión de 298 páginas, dentro de la edición impresa de Platero Editorial.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "titulo",
         "autores",
-        "isbn13",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion",
+        "editorial",
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La librería del callejón: Un pintor en busca de su amada, un viejo librero republicano y una trama de espionaje en el Madrid de los años cuarenta (NOVELA HISTÓRICA), de Manuel Hurtado Marjalizo, comparte con El silencio de los reyes la combinación de ficción histórica e intriga. La diferencia está en la ambientación anunciada: Manuel Hurtado Marjalizo sitúa el espionaje en el Madrid de los años cuarenta, mientras que Manuel León relaciona el misterio con los reyes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410943551"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "96279470d5d8ae1b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

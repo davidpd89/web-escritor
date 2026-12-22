@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Acción 2.0 acoge Ladrones de ojos, cuyo título lo identifica como el n.º 5, de Guillermo Conde García. Aventuras y fantasía son los terrenos que anuncia su clasificación editorial.",
+      "texto": "Ladrones de ojos: 5 (Acción 2.0), de Guillermo Conde García, pertenece al ámbito juvenil y se relaciona editorialmente con las aventuras, la fantasía y los relatos. El título lo identifica con el número 5 de Acción 2.0. Sus 450 páginas indican una extensión considerable dentro de la narrativa juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Acción 2.0 suma 450 páginas en tapa blanda de Con Pluma y Píxel para Ladrones de ojos, cuyo título lo identifica como el n.º 5. Guillermo Conde García firma la edición en castellano. No hay Kindle entre los formatos disponibles.",
+      "texto": "Ladrones de ojos: 5 (Acción 2.0), de Guillermo Conde García, se publica en tapa blanda, con 450 páginas en castellano. Con Pluma y Píxel edita este volumen de narrativa juvenil vinculado a las aventuras, la fantasía y los relatos. La extensión permite distinguir esta edición de lecturas más breves, y el ISBN 9791399122961 identifica el volumen concreto.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
         "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Blacky aventuras 2, de Nieves Álvarez Martín y Miguel Ángel García, comparte aventuras y numeración de serie. El crimen de las tijeras, de Simón Blasco Perales, pone un crimen en el título frente a ladrones de ojos.",
+      "texto": "Alea 3 Horror Tales: 2, de Francisco Tapia-Fuentes, ofrece una comparación con Ladrones de ojos: 5 (Acción 2.0) por sus referencias a historias de horror y a la acción. El título de Guillermo Conde García se vincula editorialmente con aventuras, fantasía y relatos, mientras que Alea 3 Horror Tales: 2 anuncia expresamente el horror. Ambos títulos incorporan numeración, aunque pertenecen a denominaciones diferentes.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412681390",
-        "isbn-9791399220018"
+        "isbn-9791399122930"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "40f1bc97ce974cf5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

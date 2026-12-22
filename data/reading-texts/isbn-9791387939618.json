@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Drake aparece presentado a la vez como corsario y como almirante en Drake. Corsario y almirante: 24 (Isla de la Tortuga), de Christopher Lloyd. Editorial Renacimiento lo incluye en biografías y memorias e historia, no como novela, y lo coloca como número 24 de Isla de la Tortuga. Con 204 páginas, quien busca una vida histórica centrada en esa doble condición de Drake tiene aquí un volumen acotado a ese personaje. La edición en castellano es del 9 de marzo de 2026.",
+      "texto": "Drake y sus facetas de corsario y almirante constituyen el centro de Drake. Corsario y almirante: 24 (Isla de la Tortuga). Christopher Lloyd aborda una figura histórica desde esas dos condiciones, dentro de una obra clasificada como biografía e historia. El título la identifica con el número 24 de Isla de la Tortuga.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Renacimiento ofrece Drake. Corsario y almirante: 24 (Isla de la Tortuga) solo en tapa blanda, según los formatos disponibles. Son 204 páginas en castellano para el texto de Christopher Lloyd, publicado el 9 de marzo de 2026. El número 24 de Isla de la Tortuga identifica esta entrega dentro de la colección. Sin versión Kindle entre los formatos disponibles, la compra se limita a ese impreso en tapa blanda de 204 páginas.",
+      "texto": "Editorial Renacimiento publica Drake. Corsario y almirante: 24 (Isla de la Tortuga) en tapa blanda, con 204 páginas en castellano. Esta edición de Christopher Lloyd tiene fecha editorial 2026-03-09 y corresponde al ISBN 9791387939618.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro, comparte con Drake. Corsario y almirante: 24 (Isla de la Tortuga) el enfoque biográfico sobre una figura histórica. James Shapiro delimita su obra a un año de William Shakespeare, mientras que Christopher Lloyd presenta a Drake mediante sus dos facetas, corsario y almirante.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7fbaf51546e325ff",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

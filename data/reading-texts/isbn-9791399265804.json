@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sigismund Krzyzanowski construye una ficción breve de 204 páginas articulada en torno a la escritura y sus riesgos. Conviene a lectores atraídos por relatos de corte literario y metaliterario más que por tramas de acción. Ediciones del Subsuelo publica esta edición en castellano.",
+      "texto": "Sigismund Krzyzanowski imagina un club en El club de los asesinos de letras (Narrativa), clasificado como fantasía. Las letras son el objeto nombrado en el título y el centro de la propuesta. Quien busque narrativa contemporánea, según la inclusión editorial, encuentra aquí ese cruce.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Doscientas cuatro páginas en tapa blanda conforman la edición de Ediciones del Subsuelo fechada el 25 de noviembre de 2026. Solo figura esta encuadernación impresa en castellano en el catálogo. No hay constancia de edición en audiolibro ni en lector digital.",
+      "texto": "204 páginas tiene el volumen en tapa blanda de Ediciones del Subsuelo para El club de los asesinos de letras (Narrativa). Sigismund Krzyzanowski lo publica en castellano solo en ese formato. La versión Kindle y el audiolibro no están entre las opciones.",
       "evidencias": [
         "numero_paginas",
-        "formato_edicion",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "formatos_disponibles"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corona de mentiras y ceniza sugiere un conflicto de poder desde el título, distinto del club centrado en las letras. El derrotero del silencio, de Adrià Nierga, pone el acento en el silencio frente a la palabra escrita de El club de los asesinos de letras (Narrativa).",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388282522",
+        "isbn-9791388282256"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f7da7feb6c454c29",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

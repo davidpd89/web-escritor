@@ -1,41 +1,50 @@
 {
   "id": "isbn-9798235792470",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elara Swanmere continúa Swanmere Lore con Señales y Presagios, identificado expresamente como Volumen 4. Quien ya siga la serie tiene aquí la cuarta pieza; quien empiece por este tomo de 232 páginas entrará con tres volúmenes anteriores en la numeración.",
+      "texto": "Señales del destino, magia cotidiana y buena suerte articulan los treinta relatos de Elara Swanmere. El título lo identifica como el n.º 4 de Swanmere Lore - Señales y Presagios - Volumen 4.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Uobey fechó el 1 de diciembre de 2026 este Volumen 4 en castellano, encuadernado en tapa blanda y con 232 páginas. Swanmere Lore - Señales y Presagios - Volumen 4 se ofrece únicamente como tomo impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Herradura colgada, sal derramada, perro que aúlla de noche y espejo protector abren las señales interpretadas. Treinta relatos conectan esos gestos cotidianos con suerte, amor, protección y destino.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Manifiesto de Felizsofía y Ciclo Vital: volumen 3 también pertenece a una serie numerada por volúmenes. Swanmere Lore - Señales y Presagios - Volumen 4 se distingue por centrarse en señales y presagios dentro de Swanmere Lore.",
+      "modulo": "que_formato_elegir",
+      "texto": "232 páginas en tapa blanda contienen los treinta relatos de Swanmere Lore - Señales y Presagios - Volumen 4. Uobey lo publica en castellano el 1 de diciembre de 2026.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
         "titulo",
-        "afines_catalogo"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ecos de Medianoche: Cuentos clásicos del siniestro fantástico: 1 (Ultravioleta) reúne cuentos clásicos del siniestro fantástico. Swanmere Lore - Señales y Presagios - Volumen 4 reúne treinta relatos sobre señales, presagios y buena suerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388385407"
+        "isbn-9791399293517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72e6fed9264b38ca",
+  "fuente_hash": "54ea28b5ecd54a96",
   "origen": "meta-web"
 }

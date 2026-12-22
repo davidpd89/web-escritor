@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "David Patón Pérez reúne en En distancias a aquel globo un poemario vinculado en el título a los Premis Universitat de València d'Escriptura de Creació. Poesía es su clasificación y solo tiene 20 páginas, una extensión de plaquette.",
+      "texto": "En distancias a aquel globo (Premis Universitat de València d'Escriptura de Creació), de David Patón Pérez, pertenece a la poesía. El título introduce una referencia a la distancia y a un globo, elementos que identifican la obra. Su denominación la vincula a Premis Universitat de València d'Escriptura de Creació.",
       "evidencias": [
-        "autores",
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grapado es la presentación que describe la edición de Edicions 96 S.l. para En distancias a aquel globo, con 20 páginas en castellano. El formato disponible figura como tapa blanda, con fecha del 11 de diciembre de 2026 y sin Kindle ni audiolibro.",
+      "texto": "Las 20 páginas de En distancias a aquel globo (Premis Universitat de València d'Escriptura de Creació) se presentan en encuadernación grapada. Edicions 96 S.l. publica esta edición en castellano, fechada el 11 de diciembre de 2026. El volumen corresponde a la obra de David Patón Pérez.",
       "evidencias": [
-        "sinopsis_editorial",
-        "editorial",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En tus pies llevas la sal, de Nino Pérez Calero, comparte estantería poética con En distancias a aquel globo. Su imagen es la sal en los pies; la de David Patón Pérez, las distancias a un globo.",
+      "texto": "Unos instantes antes del futuro: 61 (Colección Perversa), de Juan David Vargas Pérez, comparte con En distancias a aquel globo (Premis Universitat de València d'Escriptura de Creació) el uso de referencias temporales o espaciales en sus títulos. El primero sitúa la atención en un instante anterior al futuro; David Patón Pérez utiliza la distancia respecto a un globo. En tus pies llevas la sal, de Nino Pérez Calero, añade una comparación por el uso de una imagen física concreta.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399305340"
+        "isbn-9791399305340",
+        "isbn-9791388327414"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f0a726288449442",
-  "origen": "meta-web"
+  "fuente_hash": "0464ebc431af6cd8",
+  "origen": "copilot-web"
 }

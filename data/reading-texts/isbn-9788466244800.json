@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gallarini Stefano se pregunta cómo el robot llegó a nuestras vidas en el 6 de Hobbies. Libsa lo incluye en ciencia, así que el foco es el robot y su llegada a la vida cotidiana que anuncia el título. Son 192 páginas en castellano, con fecha 2025-04-03.",
+      "texto": "Robot: Cómo Llegó a Nuestras Vidas: 6 (Hobbies), de Gallarini Stefano, se centra en la incorporación de los robots a la vida cotidiana. Su clasificación como divulgación científica orienta la obra hacia lectores interesados en comprender esa relación entre tecnología y sociedad. El título lo identifica como el n.º 6 de Hobbies.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
-        "sinopsis_editorial",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Robot: Cómo Llegó a Nuestras Vidas: 6 (Hobbies) tiene 192 páginas y se presenta en tapa dura. Libsa publica esta edición en castellano, con fecha editorial de 2025-04-03. El volumen está firmado por Gallarini Stefano y pertenece a Hobbies.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
         "fecha_publicacion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libsa edita Robot: Cómo Llegó a Nuestras Vidas: 6 (Hobbies) solo en tapa dura. Esa edición en castellano tiene 192 páginas y no figura en Kindle.",
+      "modulo": "lecturas_afines",
+      "texto": "Cerebro Anatomía y Conexiones: 3 (Neurociencia), de Daniel Gómez Domínguez, comparte con Robot: Cómo Llegó a Nuestras Vidas: 6 (Hobbies) una orientación hacia la explicación de asuntos científicos. La diferencia está en el objeto de estudio: Gallarini Stefano se centra en la llegada de los robots a nuestras vidas, mientras que Daniel Gómez Domínguez trata la anatomía y las conexiones del cerebro.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466245722"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f7171f82ba035aa3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

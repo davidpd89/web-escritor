@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Shaylin Gandhi publica Palabras que nunca te escribí: 335 (HQN) dentro de HQN, con el número 335 en el título. Harlequin Ibérica lo incluye en familia y crianza y en romance, una doble ubicación que lo distingue dentro de la colección.",
+      "texto": "Palabras que nunca te escribí: 335 (HQN), de Shaylin Gandhi, pertenece a la narrativa romántica. El título sitúa el foco en unas palabras que quedaron sin escribir, un planteamiento vinculado a la comunicación sentimental. Harlequin Ibérica lo publica dentro de HQN, colección identificada en el título con el número 335.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
-        "sinopsis_editorial"
+        "autores",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Harlequin Ibérica publica a Shaylin Gandhi en castellano el 29 de abril de 2026, en tapa blanda de 368 páginas, ISBN 9791370173753. Palabras que nunca te escribí: 335 (HQN) registra únicamente tapa blanda. El número 335 de HQN corresponde, en papel, a ese volumen de 368 páginas.",
+      "texto": "Las 368 páginas de Palabras que nunca te escribí: 335 (HQN) se publican en tapa blanda. Harlequin Ibérica edita el volumen de Shaylin Gandhi en castellano, con fecha de publicación 2026-04-29. Esta edición corresponde al ISBN 9791370173753.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
         "autores",
-        "sinopsis_editorial",
+        "idioma",
         "fecha_publicacion",
-        "numero_paginas",
-        "isbn13",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las huellas del pasado: La novela perfecta para el verano: ¡ingeniosa, aguda y muy divertida!: 339 (HQN), de Sarah Morgan, comparte con Palabras que nunca te escribí: 335 (HQN) su pertenencia a HQN. El título de Sarah Morgan apunta al peso del pasado, mientras Shaylin Gandhi introduce unas palabras que nunca llegaron a escribirse. Ambos títulos sitúan asuntos personales en el centro de su planteamiento.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "formatos_disponibles"
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370173784"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "550ddb8226c38554",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

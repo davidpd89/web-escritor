@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Judith Kerr firma El tigre que vino a tomar el té / The tiger who came to tea (PEQUES), cuento infantil de 32 páginas. El tigre que llega a tomar el té marca la escena que anuncia el título en español e inglés.",
+      "texto": "La visita de un tigre a la hora del té es el punto de partida anunciado por El tigre que vino a tomar el té / The tiger who came to tea (PEQUES), de Judith Kerr. Se trata de una lectura infantil perteneciente a PEQUES, con una situación cotidiana alterada por la presencia inesperada de un animal salvaje.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "32 páginas en tapa dura forman El tigre que vino a tomar el té / The tiger who came to tea (PEQUES), de Judith Kerr, publicado por Tutifruti Editorial el 29 de enero de 2026. Es un álbum infantil breve en castellano y solo figura en tapa dura, sin tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Alberto, el pirata tuerto, de Noelia Serón García, también pone un personaje en el título para público infantil. Cuando me dices que no (Salud y bienestar para peques) se aparta al anunciar salud y bienestar para peques.",
+      "modulo": "que_formato_elegir",
+      "texto": "El tigre que vino a tomar el té / The tiger who came to tea (PEQUES) se publica en tapa dura, con una extensión de 32 páginas. Tutifruti Editorial firma esta edición en castellano, fechada el 29 de enero de 2026 e identificada con el ISBN 9788412991949.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La extraña librería (Peques), de Yuko Higuchi, comparte con El tigre que vino a tomar el té / The tiger who came to tea (PEQUES) la presencia de una situación extraordinaria asociada a un espacio cotidiano. Judith Kerr introduce un tigre en una visita para tomar el té, mientras que el título de Yuko Higuchi sitúa la extrañeza en una librería. Ambos aparecen vinculados a PEQUES.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408313687",
-        "isbn-9791387951559"
+        "isbn-9788412906356"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3f5eae2b4acccbd6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viruca Yebra plantea en Te fuiste y empezó mi vida una ficción extensa de 432 páginas. Resulta adecuado para lectores interesados en narrativa contemporánea con desarrollo prolongado.",
+      "texto": "Quien busque una novela extensa de Viruca Yebra dentro de la narrativa actual tiene en Te fuiste y empezó mi vida un volumen de 432 páginas. Publicado por Pigmalion el 2026-10-01 en castellano, mantiene un desarrollo amplio.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pigmalion publica Te fuiste y empezó mi vida en castellano bajo el sello de edición Tapa blanda · Pigmalion, con 432 páginas y fecha editorial 2026-10-01. El ISBN 9791388333460 corresponde a la única presentación listada en el catálogo, sin alternativa digital ni tapa dura. Si buscas una novela larga de Viruca Yebra en soporte físico, este volumen reúne todo el recorrido en un solo tomo.",
+      "texto": "Pigmalion distribuye Te fuiste y empezó mi vida únicamente en Tapa blanda, con 432 páginas en castellano. Esta edición impresa reúne todo el texto registrado bajo el ISBN 9791388333460.",
       "evidencias": [
+        "formatos_disponibles",
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 4 Pecados capitales, de Manuel Amores Torrijos, este título se presenta como una pieza unitaria de 432 páginas en lugar de un conjunto numerado. Con 1+1 Clásicos POP, de Varios autores, se aparta de la antología coral al sostenerse en una sola firma.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387788476",
+        "isbn-9791388477720"
       ]
     }
   ],

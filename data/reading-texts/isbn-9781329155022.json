@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dr.Ing.José Antonio Valles R. expone la Dinámica Industrial de la Producción a la Distribución como manual. El recorrido va de la producción a la distribución en el ámbito industrial.",
+      "texto": "Dinámica Industrial de la Producción a la Distribución, de Dr.Ing.José Antonio Valles R., se centra en la relación entre las etapas productivas y la distribución industrial. Su clasificación como manual de formación sitúa el contenido en el estudio técnico de los procesos industriales.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "200 páginas tiene la edición de Lulu.com en tapa blanda. Es el único formato disponible recogido.",
+      "texto": "Las 200 páginas de Dinámica Industrial de la Producción a la Distribución se presentan en tapa blanda. Lulu.com publica esta edición en castellano, con fecha del 2015-08-13 y el ISBN 9781329155022.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elaboración de quesos: Con ejercicios prácticos resueltos y con la ayuda de la Inteligencia Artificial comparte con Dinámica Industrial de la Producción a la Distribución el interés por los procesos de producción. Antonio Madrid Vicente delimita su obra a la fabricación de quesos e incorpora ejercicios resueltos y ayuda de la Inteligencia Artificial; Dr.Ing.José Antonio Valles R. plantea un recorrido industrial que comienza en la producción y termina en la distribución.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399213195"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: «Transporte» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "206410d50d64bf92",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

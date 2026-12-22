@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La lluvia del seis de enero, de Antonio Colombi, aparece vinculada a la novela histórica y al cómic y la novela gráfica en su clasificación editorial. Sus 205 páginas ofrecen una extensión contenida para quien busca una obra de estas modalidades. No es la elección más ajustada para quien busca un manual técnico o un ensayo de divulgación.",
+      "texto": "La lluvia del seis de enero, de Antonio Colombi, aparece clasificada en novela histórica, aunque Lulu.com la incluye también en cómic y novela gráfica. Esa doble ubicación y sus 205 páginas en castellano ayudan a situarla antes de elegirla: no es una novela histórica extensa en prosa al uso, sino un título breve vinculado a la novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 205 páginas de La lluvia del seis de enero están disponibles en tapa blanda, en una edición de Lulu.com. El soporte físico permite consultar sus páginas directamente y conservar el ejemplar en papel. Por extensión, resulta más corto que un volumen de varios centenares de páginas adicionales.",
+      "texto": "205 páginas en tapa blanda componen la edición en castellano de Lulu.com de La lluvia del seis de enero. Antonio Colombi firma un título incluido en cómic y novela gráfica que se ofrece solo en ese formato impreso, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La bibliotecaria de Auschwitz (novela gráfica), de Antonio Iturbe, Salva Rubio y Loreto Aroca, nombra expresamente Auschwitz en su título. La lluvia del seis de enero, de Antonio Colombi, se presenta con una fecha del calendario como referencia central del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408298717"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "148d8ce67f7ac883",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

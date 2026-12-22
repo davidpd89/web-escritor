@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juego de espejos con el otro. plantea un ensayo sobre el otro, firmado por Francisco Majuelos Martinez. Poder y política y ensayo son sus etiquetas en el catálogo.",
+      "texto": "Francisco Majuelos Martinez estudia a Ryszard Kapuscinski como reportero con rasgos antropológicos en temas, método y escritura. Su corpus son los libros de Ryszard Kapuscinski editados en España.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Perspectiva etnográfica interpretativa guía la lectura de temas, metodología y tipo de escritura de Ryszard Kapuscinski. También se rastrean influencias intelectuales y antropólogos en los que se inspiró.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Comares publica Juego de espejos con el otro., de Francisco Majuelos Martinez, en tapa blanda con 156 páginas. Comares figura en la edición en castellano, fechada el 1 de diciembre de 2026. No consta Kindle ni tapa dura entre los formatos disponibles.",
+      "texto": "156 páginas en tapa blanda componen Juego de espejos con el otro. sobre Ryszard Kapuscinski. Editorial Comares lo publica en castellano el 1 de diciembre de 2026.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
+        "formatos_disponibles",
+        "titulo",
         "sinopsis_editorial",
+        "editorial",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Biopoder: 8 (Breves) comparte el terreno del poder con Juego de espejos con el otro. Fernando Oliván López lo nombra biopoder; Francisco Majuelos Martinez lo formula como juego de espejos con el otro.",
+      "texto": "Esenciales, de Simone Weil, propone una lectura panorámica de su obra. Juego de espejos con el otro. estudia en cambio la obra de Ryszard Kapuscinski desde una perspectiva etnográfica interpretativa.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399279214"
+        "isbn-9788430629138"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c6e3fb9b19a534a",
+  "fuente_hash": "db1521992a89e1ee",
   "origen": "meta-web"
 }

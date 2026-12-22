@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que alternan la poesía y los relatos breves y prefieren una lectura que pueda repartirse en distintas sesiones. Sus 116 páginas reúnen una propuesta literaria firmada por Isabel Toledo Gómez y Juan Martín García, alejada del formato de novela extensa.",
+      "texto": "Isabel Toledo Gómez y Juan Martín García firman a dos voces un volumen breve de 116 páginas que cruza poesía y relatos. Editado por Liber Factory el 19 de octubre de 2026, encaja con quien busca piezas cortas en castellano.",
       "evidencias": [
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 116 páginas y permite volver a los poemas o relatos mediante anotaciones y marcas físicas. La edición Kindle facilita la lectura en dispositivos electrónicos y el ajuste del tamaño de letra según las preferencias del lector.",
+      "texto": "Entre Tapa blanda y Kindle, la edición impresa de Liber Factory fija las 116 páginas de Donde el alma se asoma en castellano. El formato digital prescinde de la encuadernación física registrada en el ISBN 9791388066573.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Lorca, puño y letra: Antología poética con dibujos y páginas manuscritas del autor, de Federico García Lorca, que reúne dibujos y manuscritos de un único autor, este título presenta la firma conjunta de dos autores. Con ELIPSIS: Escribimos desde un rincón que no nombramos: 4 (off), de José Ignacio Ruiz y otros autores, comparte la pluralidad de voces, pero mantiene un perímetro de dos firmas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399022209",
+        "isbn-9798147437902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "04fbe14a496cc5a4",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

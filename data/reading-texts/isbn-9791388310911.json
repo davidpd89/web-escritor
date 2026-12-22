@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El oso Peposo: 0 (La casita esdrújula) pertenece a la literatura infantil y tiene como personaje titular a un oso. La obra de Alvaro GonBu forma parte de La casita esdrújula, una colección de Babidi-bú, y el título incorpora el número 0 como identificador.",
+      "texto": "Peposo protagoniza este título de La casita esdrújula firmado por Alvaro GonBu. Su extensión de 48 páginas y su inclusión en infantil lo sitúan entre los cuentos breves de Babidi-bú.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 48 páginas de El oso Peposo: 0 (La casita esdrújula) se presentan en tapa dura. Babidi-bú publica esta edición infantil en castellano, con el ISBN 9791388310911 y fecha editorial del 28 de septiembre de 2026.",
+      "texto": "Babidi-bú lo publica en tapa dura con 48 páginas. Ese es el único formato recogido para El oso Peposo: 0 (La casita esdrújula).",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "categorias"
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cigoñino: 0 (LA CASITA ESDRÚJULA), de Susana Espinola Fernández, comparte colección con el oso de Alvaro GonBu. Cambia el protagonista anunciado en el título, Cigoñino frente a Peposo, y también la autoría.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388310058"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6ae30a4df7a6d28b",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

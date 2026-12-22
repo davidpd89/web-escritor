@@ -4,33 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La biblioteca mágica de los Buks sitúa este volumen en el puesto 2 de la serie, con Nina George y Jens J. Krammer en la autoría. Combina fantasía, aventuras y un punto de terror pensado para lectores infantiles.",
+      "texto": "Finn, Nola, Mira y Thommy tienen que abandonar su biblioteca para buscar el origen de una enfermedad que amenaza los libros. Los buks y los niños actúan como guardianes en el volumen que el título identifica como el n.º 2, con peligros y secretos en el exterior.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Alma publica El medallón maldito: La biblioteca mágica de los Buks: 2 en tapa dura, el único formato disponible en el catálogo para esta entrega. El volumen alcanza las 368 páginas en castellano, una extensión media-alta dentro de la fantasía infantil con aventuras y terror. Su registro figura bajo el ISBN 9791387752446 y fecha de publicación editorial 2027-02-03, sin alternativa en rústica ni edición digital en la ficha.",
+      "texto": "Editorial Alma encuaderna en tapa dura las 368 páginas de El medallón maldito, firmado por Nina George y Jens J. Krammer. El título lo identifica como el n.º 2 de La biblioteca mágica de los Buks, con Finn, Nola, Mira y Thommy saliendo de la biblioteca. Está en castellano y su fecha editorial es 2027-02-03.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "idioma",
-        "isbn13",
-        "categorias",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El oráculo loco: 1, de Nina George y Jens J. Krammer, es el antecedente numerado de esta misma serie de los Buks. Telmo Lobo 4 - El desafío de los caballeros, de Emilio Aragón, también plantea un desafío seriado, pero aquí el peligro es una enfermedad que destruye libros.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387752439",
+        "isbn-9791388277146"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d368f81f72d6687",
-  "origen": "gemini-web"
+  "fuente_hash": "798cd34d222a6a39",
+  "origen": "meta-web"
 }

@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tokyo ghoul, 13 (Nuevo precio ) continúa la serie de Sui Ishida en cómic y novela gráfica. Quien sigue Tokyo ghoul tiene aquí el volumen que el título identifica como el 13.",
+      "texto": "El título lo identifica como el n.º 13 de la serie, dirigido a seguidores del manga que siguen el enfrentamiento entre el Anteiku y la CCG. Conviene a quien conoce el giro de Kaneki hacia el distrito 6 y el conflicto en torno a Búho.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Norma Editorial publica Tokyo ghoul, 13 (Nuevo precio ) dentro de un cruce de acción urbana, horror y elementos fantásticos. El relato de Sui Ishida contrapone el deseo de volver junto al señor Yoshimura con la ofensiva de rango SSS.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "192 páginas componen la edición en tapa blanda de Norma Editorial. Tokyo ghoul, 13 (Nuevo precio ) consta solo en ese formato.",
+      "texto": "Tapa blanda es la única presentación de Tokyo ghoul, 13 (Nuevo precio ), con 192 páginas en castellano. Carece de opciones en tapa dura, formato digital Kindle o audiolibro.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "editorial",
         "formatos_disponibles",
-        "titulo"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Choujin X 11, de Sui Ishida, comparte autoría y numeración de serie, aunque pertenece a Choujin X. Tokyo ghoul, 13 (Nuevo precio ) se diferencia por continuar Tokyo ghoul en su volumen 13.",
+      "texto": "Choujin X 11, de Sui Ishida conserva el trazo y la sensibilidad de combate sobrenatural del autor, aunque abre un universo y un reparto distintos. Tokyo ghoul, 13 (Nuevo precio ) se apoya en la deuda acumulada con el Anteiku y la cacería de Búho.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467981582"
@@ -36,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b15c9c9d30b713f7",
-  "origen": "meta-web"
+  "fuente_hash": "522314a8a361774f",
+  "origen": "gemini-web"
 }

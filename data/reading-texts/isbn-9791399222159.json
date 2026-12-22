@@ -4,45 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desastre ilustrado, de Fran Ferriz, encaja con lectores que buscan humor con forma de ensayo y textos breves. No encaja con quien busque una novela ni con lectores infantiles, porque la editorial lo incluye en ensayo.",
+      "texto": "Desastre ilustrado, de Fran Ferriz, se sitúa entre el humor y el ensayo. Su título incorpora una referencia expresa a lo ilustrado y la obra tiene 143 páginas. Editorial Luz de Fondo la publica dentro de su catálogo de ensayo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La versión en tapa blanda de Editorial Luz de Fondo tiene 143 páginas en castellano y se maneja bien para leer en papel en casa o fuera. En Kindle, el texto de Fran Ferriz se lleva en el móvil sin cargar con el ejemplar. Para subrayar o prestar el libro, la tapa blanda lo deja a mano; para leer en desplazamientos, Kindle evita llevar las 143 páginas encima.",
+      "texto": "Desastre ilustrado se ofrece en tapa blanda y Kindle. La edición impresa de Editorial Luz de Fondo tiene 143 páginas en castellano y está fechada el 2026-10-28. Kindle constituye la alternativa digital al volumen de Fran Ferriz.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles",
-        "formato_edicion"
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Allegro ma non troppo (Divulgación), de Carlo M. Cipolla, comparte con Desastre ilustrado el humor aplicado a un tema expuesto en forma breve. Se diferencia en la autoría y en el enfoque: Cipolla escribe desde la divulgación, mientras Fran Ferriz firma un ensayo de humor.",
+      "texto": "Perdóname por ser joven: La biblia de la comedia adolescente americana (1978-1990), de Pablo Vázquez, comparte con Desastre ilustrado la relación entre humor y escritura ensayística, pero se concentra en la comedia adolescente americana de un periodo concreto. La obra de Fran Ferriz se presenta como humor y ensayo bajo el título Desastre ilustrado. La tos del culo, de Julio Benito Sánchez, ofrece otra referencia del catálogo vinculada al humor.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408007067",
-        "isbn-9788484329077",
-        "isbn-9788408323761"
+        "isbn-9788410906754",
+        "isbn-9791399256826"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "41cbe0851eb32a89",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

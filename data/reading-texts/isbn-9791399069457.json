@@ -4,29 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ángel Nuño López titula su ensayo El imperio de lo sucedáneo, clasificado en religión y espiritualidad y filosofía. Quien lee ensayo breve sobre lo sucedáneo encuentra aquí ese eje.",
+      "texto": "El imperio de lo sucedáneo, obra de Ángel Nuño López, se dirige a quienes leen textos breves de 142 páginas vinculados a la filosofía y la reflexión espiritual. Publicado por Themata Editorial el 17 de septiembre de 2026 en castellano, mantiene un formato conciso.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Themata Editorial lo publica en tapa blanda con 142 páginas, en castellano y con fecha editorial 2026-09-17. El imperio de lo sucedáneo es el único formato recogido en esta ficha. Su ISBN es 9791399069457.",
+      "texto": "Themata Editorial edita El imperio de lo sucedáneo únicamente en Tapa blanda, con 142 páginas en castellano. No figuran variantes digitales ni de audio en el catálogo para esta publicación del 17 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El perdón: Una sabiduría silenciosa (ENSAYO), de Rafael Domingo Osle, comparte el enfoque ensayístico sobre nociones morales o espirituales, aunque Ángel Nuño López firma aquí una entrega de 142 páginas. Respecto a Budismo y feminismo: La ilusión de la identidad (de género): 18 (seriecero), de Erika Adánez, el cruce se limita a la cercanía temática en el catálogo sin pertenecer a la misma serie.",
+      "evidencias": [
         "titulo",
-        "isbn13"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399083798",
+        "isbn-9788410943896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e8c60653cd3be1b0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

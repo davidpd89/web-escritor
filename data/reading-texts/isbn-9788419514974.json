@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una niña y su interés por los caballos constituyen el punto de partida de La niña que soñaba con caballos, de Holly Surplice. La obra pertenece a la narrativa infantil y combina esa referencia temática con una clasificación editorial vinculada a la narrativa contemporánea.",
+      "texto": "Holly Surplice pone a una niña que soñaba con caballos en el centro de La niña que soñaba con caballos. La editorial lo incluye en narrativa contemporánea e infantil, con 192 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La niña que soñaba con caballos cuenta con tapa dura y Kindle entre sus formatos de compra. La edición impresa de Nube de Tinta reúne 192 páginas en castellano y corresponde al ISBN 9788419514974; Kindle ofrece la alternativa de lectura digital.",
+      "texto": "Tapa dura de 192 páginas o Kindle son las dos vías de Nube de Tinta para La niña que soñaba con caballos, de Holly Surplice. La fecha editorial es 2026-09-17 y el audiolibro no figura entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma",
-        "isbn13"
+        "titulo",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de Greg 10 - Vieja escuela (Universo Diario de Greg), de Jeff Kinney, comparte público infantil con La niña que soñaba con caballos. Uno se presenta como diario y entrega numerada; el otro nombra a una niña y los caballos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427209442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c761dd9e730d4441",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

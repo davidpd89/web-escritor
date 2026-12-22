@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca un bloc de juego para reconocer animales de la granja como caballos, cerdos y gallinas y elementos del huerto. No es un cuento seguido, sino un material con 7 escenarios para buscar, señalar y luego intentar encontrar diferencias.",
+      "texto": "Busca que te busca. En la granja, de Emma Martínez, propone buscar entre caballos, cerdos, gallinas y el huerto. Tiene 7 escenarios con elementos para encontrar y páginas adicionales de diferencias. El rotulador borrable permite señalar y volver a empezar.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda son 48 páginas en bloc con anillas y rotulador, según Susaeta Ediciones. Ese formato permite señalar lo que se encuentra, borrar y volver a empezar, y llevarlo a cualquier parte sin piezas sueltas.",
+      "texto": "48 páginas en tapa blanda forman este bloc con anillas y rotulador borrable. Susaeta Ediciones lo ofrece como único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial",
-        "editorial",
-        "formato_edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arta Game - Busca y encuentra, de Arta Game, comparte la mecánica de buscar y encontrar. Busca que te busca. En la granja se concentra en animales de la granja y añade rotulador borrable y diferencias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387972165"
       ]
     }
   ],

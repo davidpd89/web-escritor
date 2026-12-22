@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi vida en verso anuncia desde el título una escritura poética vinculada a la vida de José María García Martínez. Son 130 páginas de poesía en castellano, una extensión media para un poemario. La editorial lo incluye en poesía, sin presentarlo como novela ni como memorias en prosa.",
+      "texto": "José María García Martínez titula Mi vida en verso su libro incluido en poesía. El título anuncia una vida contada en verso en 130 páginas. Editorial Numancia lo fecha el 2026-11-03, sin colección indicada en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Numancia publica Mi vida en verso solo en tapa blanda, con ISBN 9791388477546. Esa única edición, fechada el 2026-11-03, reúne 130 páginas en castellano. Tapa dura, Kindle y audiolibro quedan fuera de los formatos disponibles.",
+      "texto": "9791388477546 identifica Mi vida en verso, de José María García Martínez, en Editorial Numancia. Consta solo en tapa blanda en castellano, fechado el 2026-11-03. Son 130 páginas de poesía, sin Kindle ni tapa dura recogidos.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
         "isbn13",
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del pasado recuerdos, de José María García Páez, también mira al pasado desde el título. Mi vida en verso se diferencia al formular ese recorrido como una vida entera en verso, firmada por José María García Martínez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788417659011"
       ]
     }
   ],

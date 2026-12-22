@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9791370204013",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Antonio Penades titula Acropolis su libro de Sotavento, con 458 páginas. Quien busca un volumen extenso de viajes identificado por Acropolis y Sotavento puede partir de esos dos nombres.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "458 páginas en tapa blanda forman Acropolis (Sotavento), de Antonio Penades, en la edición en castellano de Almuzara del 16 de junio de 2026. Su ISBN 9791370204013 no registra Kindle ni audiolibro, así que la elección queda en ese impreso extenso.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "España inédita (Nómadas), de Antonio Puente Mayor, comparte el ámbito de viajes con una referencia a España en el título. Acropolis (Sotavento), de Antonio Penades, se identifica en cambio por Acropolis y por Sotavento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408249771"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "10d7b80de104d076",
+  "origen": "meta-web"
+}

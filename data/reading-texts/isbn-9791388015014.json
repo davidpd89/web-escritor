@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan misterio en torno a libros y clubes de lectura. Muerte en el club de lectura (THRILLER), de Ana González Duque, consta de 320 páginas y no encaja con quien evite tramas criminales.",
+      "texto": "Un club de lectura es el escenario que nombra Muerte en el club de lectura (THRILLER), de Ana González Duque. La muerte en ese entorno marca el conflicto de misterio desde el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, único formato. Con 320 páginas, la edición de Newton Compton Editores en tapa blanda facilita la lectura seguida y el préstamo.",
+      "texto": "Muerte en el club de lectura (THRILLER), de Ana González Duque, se publica en Newton Compton Editores con 320 páginas. Tapa blanda y castellano, con fecha de 2026-09-14, resumen la edición; no compite con una tapa dura ni con Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crimen en la pensión de las flores (THRILLER), de R. L. Killmore, también sitúa un crimen en un espacio cerrado y nombrado. Ana González Duque lo sitúa en un club de lectura, frente a la pensión de las flores del otro título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788698"
       ]
     }
   ],

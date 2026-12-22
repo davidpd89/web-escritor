@@ -4,41 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mentiras y un tejedor de mentiras dan el motivo central de El tejedor de mentiras, de Carmen Montalvo Jiménez. Sus 426 páginas de narrativa contemporánea piden asumir una novela extensa construida alrededor de ese engaño anunciado en el título. Esstudio Ediciones la publica en castellano.",
+      "texto": "Carlos de la Torre es el centro de una novela sobre manipulación familiar, decadencia personal y vínculos dañados. El tejedor de mentiras, de Carmen Montalvo Jiménez, se orienta a lectores adultos interesados en conflictos psicológicos y familiares inspirados en hechos reales, donde las traiciones alteran las relaciones entre los personajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La caída personal de Carlos de la Torre obliga a su familia a intervenir pese a haber sufrido sus engaños. Carmen Montalvo Jiménez combina esa dependencia familiar con un amor platónico y las deslealtades de varios personajes. El tejedor de mentiras desarrolla así una trama contemporánea donde las contradicciones emocionales condicionan las decisiones de sus protagonistas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esstudio Ediciones edita El tejedor de mentiras en tapa blanda, con 426 páginas en castellano. No aparece Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Las 426 páginas de El tejedor de mentiras se presentan en tapa blanda. Esstudio Ediciones publica esta edición en castellano de Carmen Montalvo Jiménez, identificada con el ISBN 9791387638931.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mariposas blancas (Edición Rúbrica), de Carmen Tarodo de Echenique, pone mariposas blancas en el título. El tejedor de mentiras se diferencia por centrar su imagen en tejer mentiras.",
+      "texto": "La casa del callejón, de Maria Messina, comparte con El tejedor de mentiras el interés por las relaciones de poder dentro de una familia. Maria Messina presenta un hogar dominado por la autoridad del cabeza de familia; Carmen Montalvo Jiménez sitúa el conflicto en los engaños de Carlos de la Torre y en la obligación de sus familiares de ayudarlo durante su decadencia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387638481"
+        "isbn-9788410171893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e60bfe0dda23b0a",
-  "origen": "meta-web"
+  "fuente_hash": "3f702179214a2c61",
+  "origen": "copilot-web"
 }

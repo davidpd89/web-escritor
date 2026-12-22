@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Infantil y juvenil enmarca El día que Jana brilló sin purpurina: 0 (La casita esdrújula), donde el título lo identifica como el n.º 0 de La casita esdrújula. Alma de Oz firma este relato breve centrado en Jana.",
+      "texto": "Jana y la purpurina sitúan El día que Jana brilló sin purpurina: 0 (La casita esdrújula) en lectura infantil breve, con Alma de Oz como autora. Sus 38 páginas y la colección La casita esdrújula marcan un relato corto centrado en ese personaje.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Babidi-bú edita El día que Jana brilló sin purpurina: 0 (La casita esdrújula) en tapa dura con 38 páginas. Solo consta Tapa dura entre los formatos disponibles en castellano.",
+      "texto": "38 páginas en tapa dura forman El día que Jana brilló sin purpurina: 0 (La casita esdrújula), de Alma de Oz, publicado por Babidi-bú el 2 de noviembre de 2026. El castellano es el idioma de esta edición infantil, y los formatos disponibles se reducen a esa encuadernación rígida, sin Kindle ni audiolibro que comparar.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tres huellas: 0 (La casita esdrújula), de Cristina Mena, comparte colección y numeración con el libro de Alma de Oz. La diferencia está en el foco: Jana y la purpurina frente a las tres huellas que anuncia el otro título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388436697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "69b0780a59227462",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

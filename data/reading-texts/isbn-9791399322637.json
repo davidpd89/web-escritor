@@ -4,37 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las relaciones románticas desarrolladas mediante viñetas y distribuidas en varios volúmenes. Resulta menos adecuado para quienes buscan una novela sentimental en prosa o prefieren comenzar una colección por su entrega inicial.",
+      "texto": "El título Cuando florece el deseo Vol. 3: - identifica este libro como el n.º 3 de la serie de Kou Toriya. Su historia romántica entre Haruka Wakamatsu y Shuuto Hachiya, dos estudiantes de secundaria, se orienta a lectores juveniles interesados en relaciones que evolucionan desde los cuidados cotidianos hacia sentimientos amorosos.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 150 páginas, una extensión manejable para repartir la lectura en sesiones cortas. El soporte físico permite seguir la distribución de las viñetas y conservar el volumen junto a las entregas anteriores.",
+      "modulo": "encaje_documentado",
+      "texto": "Haruka Wakamatsu conoce a Shuuto Hachiya cuando este se queda dormido en una estación el día de inicio del curso. La preocupación inicial de Haruka por Shuuto da paso a sentimientos distintos, mientras el afecto de Shuuto también aumenta. Cuando florece el deseo Vol. 3: - desarrolla así un romance escolar basado en la evolución emocional de ambos personajes.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Cuando florece el deseo Vol. 3: - tiene 150 páginas en tapa blanda. Sekai Editorial publica esta edición en castellano de la obra de Kou Toriya, con el ISBN 9791399322637.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando florece el deseo 1 comparte colección y autoría con Cuando florece el deseo Vol. 3: -. Ambos pertenecen a la obra de Kou Toriya, pero su numeración distingue el punto de entrada a la colección de una entrega posterior.",
+      "texto": "Cuando florece el deseo 1 y Cuando florece el deseo vol. 2 pertenecen a la misma serie de Kou Toriya que Cuando florece el deseo Vol. 3: -. Los títulos permiten distinguir sus números dentro de la colección; el tercero mantiene como eje narrativo la relación entre Haruka Wakamatsu y Shuuto Hachiya, marcada por los cuidados y el crecimiento de sus sentimientos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399140583"
+        "isbn-9791399140583",
+        "isbn-9791399226911"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec5fc4aca37a4887",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8086adc8301db5b5",
+  "origen": "copilot-web"
 }

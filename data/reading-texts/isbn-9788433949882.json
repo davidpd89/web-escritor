@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un mundo para Julius (Narrativas hispánicas) es una novela de narrativa contemporánea cuyo título sitúa a Julius como referencia central. Alfredo Bryce Echenique firma esta obra integrada en Narrativas hispánicas, con un planteamiento narrativo que gira nominalmente alrededor de ese personaje.",
+      "texto": "Alfredo Bryce Echenique protagoniza la colección Narrativas hispánicas con Un mundo para Julius (Narrativas hispánicas). Sus 480 páginas piden un lector adulto de narrativa contemporánea dispuesto a una novela extensa.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un mundo para Julius (Narrativas hispánicas) cuenta con 480 páginas en tapa blanda. Editorial Anagrama publica esta edición de Alfredo Bryce Echenique en castellano, dentro de Narrativas hispánicas y con fecha de junio de 2026.",
+      "texto": "480 páginas en castellano forman el volumen en tapa blanda de Alfredo Bryce Echenique publicado por Editorial Anagrama el 17 de junio de 2026. Pertenece a Narrativas hispánicas y lleva el ISBN 9788433949882. Un mundo para Julius (Narrativas hispánicas) carece de alternativa en Kindle o audiolibro.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "fecha_publicacion",
-        "idioma"
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dónde puedo dejarlo (Narrativas hispánicas), de Alejandra Costamagna, comparte colección con Un mundo para Julius (Narrativas hispánicas). La diferencia inmediata está en la autoría y en el mundo centrado en Julius que anuncia el título de Alfredo Bryce Echenique.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433949332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "542b781e4845eff8",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

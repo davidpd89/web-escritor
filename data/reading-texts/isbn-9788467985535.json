@@ -4,33 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cédric Apikian y Denis Rodier firman La 3a kamera, una novela gráfica vinculada editorialmente al misterio. Quien lee cómic europeo de misterio tiene autoría doble y un título centrado en una cámara numerada.",
+      "texto": "Cédric Apikian y Denis Rodier firman La 3a kamera en Norma Editorial. Sus 152 páginas corresponden a cómic y novela gráfica con misterio y thriller.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Norma Editorial publica La 3a kamera en tapa dura con 152 páginas. No consta tapa blanda ni versión en Kindle o audiolibro.",
+      "texto": "Norma Editorial presenta 152 páginas en tapa dura para La 3a kamera. No consta Kindle entre los formatos disponibles.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "From Hell (nueva edición) (Biblioteca Alan Moore), de Alan Moore, Eddie Campbell, comparte la autoría doble propia de una novela gráfica. La 3a kamera se diferencia por Cédric Apikian y Denis Rodier y por no presentarse como nueva edición.",
+      "texto": "Encuentros cercanos, de Anabel Colazo, ofrece un título breve frente a La 3a kamera, de Cédric Apikian y Denis Rodier. Esta obra suma 152 páginas y se clasifica con misterio y thriller.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411611398"
+        "isbn-9788416400799"
       ]
     }
   ],

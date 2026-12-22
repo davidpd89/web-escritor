@@ -4,26 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un siglo agitado y las aventuras y desventuras de los caballeros de toro articulan la novela de Ángel-Daniel de Toro González. Quien lea novela histórica de largo recorrido temporal tiene aquí ese siglo como marco.",
+      "texto": "La repoblación de Aragón y las llanuras de La Mancha entre 1119 y 1218 constituye el marco histórico de Los caballeros de toro: Aventuras y desventuras de un siglo agitado: 258 (General). Ángel-Daniel de Toro González se dirige a lectores adultos interesados en novelas medievales sobre conflictos de poder, lealtad y sacrificio, con personajes como don Lesme, don Fabián y Cosme, el de Toro.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Diputación Provincial de Ciudad Real lo publica en tapa dura con 200 páginas, como número 258 de General. No hay tapa blanda ni Kindle entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Don Lesme, don Fabián y Cosme, el de Toro, representan la fidelidad y el servicio frente a los abusos de quienes ejercen el poder. La familia de Cosme acaba estableciéndose en tierras manchegas para contribuir a su repoblación. Ángel-Daniel de Toro González incorpora también las experiencias de Ángela, Griselda y la reina Berenguela en un escenario medieval marcado por la guerra y la religiosidad.",
       "evidencias": [
-        "editorial",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Los caballeros de toro: Aventuras y desventuras de un siglo agitado: 258 (General) se publica en tapa dura, con 200 páginas en castellano. Diputación Provincial de Ciudad Real firma esta edición de la novela de Ángel-Daniel de Toro González, identificada con el ISBN 9788477894391.",
+      "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1356 (Histórica 20 años), de Bernard Cornwell, comparte con Los caballeros de toro: Aventuras y desventuras de un siglo agitado: 258 (General) una ambientación medieval donde los conflictos armados condicionan la vida de los personajes. Bernard Cornwell sigue a Thomas de Hookton, un arquero inglés que dirige mercenarios en el sur de Francia; Ángel-Daniel de Toro González sitúa a don Lesme, don Fabián y Cosme en la repoblación de Aragón y La Mancha.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388504358"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67c6e027201de159",
-  "origen": "meta-web"
+  "fuente_hash": "fff82e24705e61b8",
+  "origen": "copilot-web"
 }

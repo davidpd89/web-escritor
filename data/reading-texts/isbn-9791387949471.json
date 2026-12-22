@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en las novelas románticas y atraídos por la ambientación que anuncia el título. Sus 496 páginas encajan menos con quienes buscan una historia breve o prefieren géneros alejados del romance.",
+      "texto": "Hollywood marca el escenario de Escándalo en Hollywood (Sin límites), de Felicia Kingsley, una propuesta juvenil centrada en el romance. Sus 496 páginas piden constancia lectora, más que una lectura breve de una tarde.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 496 páginas en un volumen físico. Su extensión permite plantear la lectura en varias sesiones, mientras que la cubierta flexible facilita su manejo frente a una encuadernación rígida.",
+      "texto": "Alfaguara lo publica en tapa blanda, con 496 páginas en castellano. No consta otra alternativa como Kindle o audiolibro para esta edición.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro de la narrativa romántica juvenil, puede compararse con 31 días para enamorarte: Cada día, una carta (Destino Juvenil), de Sophie Jomain. El título de Felicia Kingsley sitúa el foco en Hollywood, mientras que el de Sophie Jomain anuncia un planteamiento romántico articulado mediante cartas.",
+      "texto": "Frente a Todo contigo (Médicos 2) (Sin límites), de Esmeralda Romero, este título sitúa el romance en Hollywood en lugar de vincularlo a médicos en el título. También se distingue de 10 citas a ciegas (Ficción), de Ashley Elston, porque aquí el escándalo anunciado sustituye a la sucesión de citas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408312604"
+        "isbn-9791387741976",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "216e054edf31b714",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

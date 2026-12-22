@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "David J. Skal firma Halloween: La muerte sale de fiesta, numerado como 21 y con 320 páginas. Su sitio está entre historia y ensayo, así que el interés no es una novela de terror sino el examen de Halloween unido a la muerte. Es Pop Ediciones lo publica en castellano el 2026-09-30.",
+      "texto": "David J. Skal firma Halloween: La muerte sale de fiesta: 21 como un ensayo histórico de 320 páginas. Su publicación el 2026-09-30 bajo Es Pop Ediciones encaja con lectores de no ficción interesados en la historia y el ensayo.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
+        "numero_paginas",
         "editorial",
-        "sinopsis_editorial",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "320 páginas publica Es Pop Ediciones en tapa blanda para Halloween: La muerte sale de fiesta: 21, de David J. Skal. La edición en castellano lleva fecha 2026-09-30 y no consta en Kindle ni en audiolibro. Quien lo quiera tendrá que hacerlo en ese volumen impreso de 320 páginas.",
+      "texto": "Con 320 páginas en castellano, Es Pop Ediciones distribuye Halloween: La muerte sale de fiesta: 21 en Tapa blanda. La ficha identifica la edición como Tapa blanda · Es Pop Ediciones con fecha del 2026-09-30 y ISBN 9788417645304, sin alternativa digital ni en tapa dura.",
       "evidencias": [
         "numero_paginas",
+        "idioma",
         "editorial",
-        "formatos_disponibles",
         "titulo",
-        "autores",
-        "sinopsis_editorial",
+        "formatos_disponibles",
+        "edicion",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin, este título comparte el registro de ensayo con fecha de 2026-09-30. En cambio, Safaris humanos: La investigación sobre el negocio de la muerte en Sarajevo (ACTUALIDAD), de Ezio Gavazzeni, se acerca por su vínculo con la muerte desde una investigación periodística.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
         "fecha_publicacion"
+      ],
+      "enlaces": [
+        "isbn-9788411005289",
+        "isbn-9791388032585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6d1ddcbf8ca1ab75",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

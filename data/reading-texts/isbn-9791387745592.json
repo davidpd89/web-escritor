@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cebollito protagoniza Las aventuras de Cebollito: 2, de Ana Blandina, en un libro vinculado a poesía e infantil. La extensión es de 88 páginas y el título lo identifica como el n.º 2.",
+      "texto": "Cebollito protagoniza unas aventuras que el título identifica como el n.º 2, en un libro de Ana Blandina clasificado en Poesía e Infantil y juvenil. Su extensión es de 88 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "88 páginas en tapa dura componen la edición en castellano de Visor Libros fechada el 2026-05-06. El ISBN 9791387745592 identifica Las aventuras de Cebollito: 2 en ese formato único. No aparece en tapa blanda, Kindle ni audiolibro.",
+      "texto": "Visor Libros publica Las aventuras de Cebollito: 2 en tapa dura. Son 88 páginas en castellano y ese es el único formato disponible.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
         "editorial",
-        "fecha_publicacion",
-        "isbn13",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos y poemas para un año cualquiera: 32 (Maquinista), de Jordi Sierra i Fabra, Antonio García Teijeiro y Marta Antelo Alemany, reúne cuentos y poemas según su título. Las aventuras de Cebollito: 2 se articula alrededor de Cebollito.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387883447"
       ]
     }
   ],

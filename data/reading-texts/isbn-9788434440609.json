@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Epicuro en castellano sin acudir a una edición académica densa, a partir de las obras y fragmentos reunidos en este volumen. No encaja con quien busque una novela ni un manual de hábitos, porque el libro se sitúa en filosofía y ensayo.",
+      "texto": "Epicuro es el autor clásico de El jardín de la felicidad: Obras y fragmentos (Quintaesencia), un volumen de filosofía centrado en la felicidad. Quien quiere leer sus obras y fragmentos reunidos, y no un ensayo sobre él, tiene aquí esa recopilación.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,10 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 256 páginas se prestan a la lectura pausada y a subrayar pasajes para volver a ellos. En Kindle, el mismo texto se lleva entero en el móvil y permite consultar fragmentos sueltos sin cargar con el libro.",
+      "texto": "Editorial Ariel ofrece 256 páginas en tapa blanda y también versión en Kindle. La elección es entre el volumen impreso de Quintaesencia y el texto digital, sin audiolibro.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Arte de la Felicidad / The Art of Happiness, de Epicuro, comparte autor y el tema de la felicidad. El jardín de la felicidad: Obras y fragmentos (Quintaesencia) se presenta en cambio como reunión de obras y fragmentos dentro de Quintaesencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073874397"
       ]
     }
   ],

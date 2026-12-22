@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tú también eres extraña (Narrativas hispánicas), de María José Viera-Gallo, pertenece a la narrativa contemporánea en castellano. Su título introduce una referencia directa a la extrañeza personal y la obra forma parte de Narrativas hispánicas, la colección identificada en esta publicación de Editorial Anagrama.",
+      "texto": "María José Viera-Gallo sitúa Tú también eres extraña dentro de Narrativas hispánicas, la colección de Editorial Anagrama. Es narrativa contemporánea en castellano. Sus 256 páginas marcan una novela de extensión media.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "editorial",
-        "idioma"
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tú también eres extraña (Narrativas hispánicas) se presenta en tapa blanda, con 256 páginas. Editorial Anagrama publica esta edición de María José Viera-Gallo en castellano el 16 de septiembre de 2026, identificada con el ISBN 9788433951090.",
+      "texto": "256 páginas en tapa blanda componen la edición de Editorial Anagrama. No consta otro formato para Tú también eres extraña (Narrativas hispánicas).",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dónde puedo dejarlo (Narrativas hispánicas), de Alejandra Costamagna, comparte colección con el libro de María José Viera-Gallo. Cambia la autora y el título pasa de la extrañeza a la pregunta por dónde dejarlo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433949332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "47d5f1cf6eb2edfb",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

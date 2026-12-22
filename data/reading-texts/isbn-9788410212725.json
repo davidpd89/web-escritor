@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Poesía que buscan una lectura breve de 72 páginas de Aina Forteza Gómez. No encaja con quien espera una novela o un ensayo extenso, porque su extensión y su forma pertenecen a El Semillero en verso.",
+      "texto": "Poesía en 72 páginas: Una lengua siempre extranjera (El Semillero), de Aina Forteza Gómez, pone la lengua y su extrañeza en el centro ya desde el título. La colección El Semillero y esa extensión breve orientan a quien busca un poemario corto en castellano, no una antología extensa.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y solo en ese soporte, con 72 páginas que se leen en una sentada. Ese formato de La Consentida Editorial cabe en el bolsillo y funciona bien como regalo corto.",
+      "texto": "72 páginas en tapa blanda componen Una lengua siempre extranjera (El Semillero) en La Consentida Editorial. Aina Forteza Gómez publica este poemario en castellano el 2026-09-14, y los formatos disponibles se limitan a esa edición, sin tapa dura ni Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Batir las alas, de Carolina Calleja Martínez, usa las alas como imagen de título. Aina Forteza Gómez usa la lengua siempre extranjera, una imagen ligada al lenguaje frente al vuelo que sugiere el otro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410212039"
       ]
     }
   ],

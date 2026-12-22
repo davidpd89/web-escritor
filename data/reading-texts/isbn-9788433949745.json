@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La dádiva (Compactos), de Vladimir Nabokov, encaja con lectores de narrativa contemporánea que quieren una novela de 424 páginas en castellano. No encaja con quien busca ensayo, relato breve o una introducción a otro género.",
+      "texto": "La dádiva (Compactos), de Vladimir Nabokov, pertenece a la narrativa literaria publicada en la colección Compactos. La obra se presenta como ficción narrativa y forma parte del catálogo de Editorial Anagrama, dentro de una línea editorial identificada por su colección.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La dádiva (Compactos) circula en Tapa blanda, un formato que facilita llevar sus 424 páginas y alternar lectura en casa y fuera. Al ser la única opción disponible, reúne la lectura completa sin dividir la edición.",
+      "texto": "Las 424 páginas de La dádiva (Compactos) se presentan en tapa blanda, dentro de la colección Compactos de Editorial Anagrama. Esta edición en castellano de Vladimir Nabokov tiene fecha editorial 2026-09-09 y lleva el ISBN 9788433949745.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Primera sangre (Compactos), de Amélie Nothomb, comparte colección editorial con La dádiva (Compactos), de Vladimir Nabokov. Ambas se presentan como obras narrativas en Compactos, pero sus títulos anuncian motivos distintos: Primera sangre utiliza una referencia corporal y violenta, mientras que La dádiva remite a la idea de un don o regalo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433950970"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a26337c9a97b5177",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

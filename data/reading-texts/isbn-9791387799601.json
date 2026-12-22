@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Folke Bernadotte aporta un testimonio directo sobre las negociaciones con los jerarcas nazis en El final: El testimonio excepcional del diplomático sueco que protagonizó las negociaciones con los jerarcas nazis ante el derrumbe del III Reich: 18 (Malentendido). El título lo identifica como el n.º 18 dentro de la serie Malentendido. Encaja con quienes leen relatos de primera mano sobre el final del III Reich.",
+      "texto": "Folke Bernadotte, diplomático sueco, ofrece su testimonio sobre las negociaciones con los jerarcas nazis. El derrumbe del III Reich fija el momento histórico que interesa a quien lea El final.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Negociaciones con jerarcas nazis y derrumbe del III Reich delimitan el testimonio de Folke Bernadotte, diplomático sueco. Malentendido es la colección y el título incluye el número 18. El Desvelo lo clasifica entre biografías y memorias e historia.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Desvelo edita este título en tapa blanda, en castellano, con 144 páginas. La edición de referencia en el catálogo corresponde a ese soporte impreso, sin variantes alternativas listadas. Quien busque el texto completo cuenta con esa encuadernación.",
+      "texto": "El Desvelo publica El final de Folke Bernadotte en tapa blanda con 144 páginas, como único formato disponible. Esa edición en castellano recoge el testimonio del diplomático sueco sobre sus negociaciones con los jerarcas nazis.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Las negociaciones diplomáticas con los jerarcas nazis ante el derrumbe del III Reich centran el relato de Folke Bernadotte. La obra se sitúa en el cruce entre biografías y memorias e historia, a partir de un testimonio directo del diplomático sueco. Su extensión alcanza las 144 páginas en castellano.",
+      "modulo": "lecturas_afines",
+      "texto": "Recuerdos de un soldado: Las memorias del militar alemán que cambió la forma de hacer la guerra: 23 (Malentendido) ofrece memorias militares alemanas frente al testimonio diplomático sueco de Folke Bernadotte. Ambos comparten Malentendido.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387799618"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2cf65c41efc6d5b4",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

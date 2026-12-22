@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias del extrarradio: 83, de Zechen Xu, se presenta como narrativa contemporánea vinculada al extrarradio. El título sitúa el interés en ese espacio y lo identifica con el número 83, mientras su edición de 232 páginas corresponde al sello Narrativa.",
+      "texto": "Historias del extrarradio: 83, de Zechen Xu, anuncia historias situadas en el extrarradio dentro de la narrativa contemporánea. Quien busca ficción actual con ese espacio como referencia tiene el dato en el propio título y en el número 83. Narrativa lo publica en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Historias del extrarradio: 83 ofrece dos formatos: tapa blanda y Kindle. La edición impresa de Narrativa tiene 232 páginas y está publicada en castellano; Kindle figura como alternativa digital del título de Zechen Xu.",
+      "texto": "232 páginas suma la tapa blanda de Narrativa de Historias del extrarradio: 83, de Zechen Xu, y los formatos disponibles incluyen también Kindle. La edición en castellano es del 18 de marzo de 2026 y está clasificada en narrativa contemporánea. Quien elija entre ambos parte de un impreso concreto de 232 páginas frente a la versión Kindle.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atentado (Narrativa (Circe)), de Amélie Nothomb, comparte la narrativa contemporánea como marco. Historias del extrarradio: 83 anuncia historias ligadas al extrarradio, mientras Atentado se presenta con un título único y cerrado.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788477653288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "77338bda3c5e1eb5",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

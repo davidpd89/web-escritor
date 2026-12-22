@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788433950789",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Jacobo García y quiere leer dos décadas de crónica latinoamericana contadas en 232 páginas. No encaja con quien busca novela inventada o lectura infantil, porque Años luz: Dos décadas de una crónica latinoamericana es un relato de hechos reales con tono de testimonio periodístico.",
+      "texto": "Años luz recoge dos décadas de una crónica latinoamericana firmada por Jacobo García. Editorial Anagrama lo sitúa entre biografías y memorias y ensayo, con 232 páginas en castellano. El arco temporal y el ámbito latinoamericano son los dos datos que definen su alcance.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. Con 232 páginas, la tapa blanda sirve para lectura lineal y subrayado, mientras el Kindle permite llevar el texto en el móvil y buscar nombres o lugares.",
+      "texto": "Editorial Anagrama publica Años luz en tapa blanda, con 232 páginas. La otra opción disponible es Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ucrania: Los años bajo el fuego (Crónica y Periodismo), de Andréi Kurkov, comparte la crónica como forma, pero se centra en Ucrania. Años luz, de Jacobo García, abarca dos décadas de crónica latinoamericana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388387470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc1fa7b0b3af7f31",
+  "fuente_hash": "706caa6ca1e3a7b3",
   "origen": "meta-web"
 }

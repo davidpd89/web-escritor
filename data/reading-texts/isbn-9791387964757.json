@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Helen Oyeyemi firma Treguas: 403, título que Editorial Acantilado incluye en fantasía, historia y misterio. La edición en castellano del 2026-10-22 suma 256 páginas.",
+      "texto": "Helen Oyeyemi titula Treguas: 403 una obra de 256 páginas entre fantasía y misterio y thriller. Editorial Acantilado la publicó el 2026-10-22 en castellano. El número del título forma parte de su identificación editorial.",
       "evidencias": [
         "autores",
         "titulo",
+        "numero_paginas",
+        "categorias",
         "editorial",
-        "sinopsis_editorial",
         "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "256 páginas en tapa blanda componen Treguas: 403 en Editorial Acantilado. Es el único formato disponible para el título de Helen Oyeyemi.",
+      "texto": "Editorial Acantilado ofrece Treguas: 403 en tapa blanda y Kindle, con 256 páginas impresas. Helen Oyeyemi consta como autora de la edición del 2026-10-22. Audiolibro queda fuera de los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
         "editorial",
-        "autores"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras), de Anaís Serrada, anuncia saga y romance. Treguas: 403, de Helen Oyeyemi, lleva el número 403 sin anunciar saga.",
+      "texto": "La herencia de selene, de Natalie Lof, centra su título en una herencia vinculada a selene. Treguas: 403, de Helen Oyeyemi, usa un sustantivo en plural seguido de número y suma 256 páginas entre fantasía y misterio. Una anuncia vínculo y transmisión; la otra, pausa y cifra.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788409912780"
+        "isbn-9791387681593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9622911fbba5531",
+  "fuente_hash": "e65050d5f203ae19",
   "origen": "meta-web"
 }

@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primeros lectores de 4 a 7 años son el destinatario explícito de Yo aprendo a leer con Marte, ¡reducir la basura es un arte!: Una aventura RIMADA en MAYÚSCULAS para primeros lectores de 4 a 7 años, con humor, ... (Rimas espaciales para peques geniales), escrito por Nuria Chicote. Combina el componente de aprendizaje lectoescritor con una ambientación espacial y rima en mayúsculas.",
+      "texto": "Primeros lectores de 4 a 7 años es el público que nombra el título de Nuria Chicote, con una aventura rimada en mayúsculas. Marte y reducir la basura marcan el tema que se trabaja en esas rimas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuarenta y seis páginas conforman la edición en Tapa blanda de Bibliokids, registrada como Tapa blanda · Bibliokids. Sin alternativa digital o de tapa dura en el catálogo, la lectura se resuelve en este volumen impreso en castellano.",
+      "texto": "46 páginas en tapa blanda tiene Yo aprendo a leer con Marte, ¡reducir la basura es un arte!, de Nuria Chicote, publicado por Bibliokids en castellano. Rimas espaciales para peques geniales y la indicación para primeros lectores de 4 a 7 años figuran en el título completo. Fecha editorial 2026-10-25 e ISBN 9788409929054 corresponden a ese álbum impreso.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "edicion",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney) trabaja también la mayúscula, pero en formato cómic. Yo aprendo a leer con Marte, ¡reducir la basura es un arte! lo hace con rimas sobre Marte y la basura.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419487704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "23494618e385653d",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

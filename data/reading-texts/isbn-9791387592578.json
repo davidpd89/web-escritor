@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlos II protagoniza Yo, el rey: La historia de Carlos II: 112, de Alberto Bravo. Con 768 páginas, es una historia extensa sobre Carlos II para quien lee biografías e historia en castellano.",
+      "texto": "Alberto Bravo dedica 768 páginas a la historia de Carlos II en Yo, el rey: La historia de Carlos II: 112. Quien busca biografías e historia sobre Carlos II encuentra aquí ese volumen extenso.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Atico de los Libros lo publica solo en tapa dura, con 768 páginas. Ese volumen único, numerado 112 en el título, es la presentación disponible de la historia de Carlos II de Alberto Bravo.",
+      "texto": "Yo, el rey: La historia de Carlos II: 112 ocupa 768 páginas en tapa dura. Atico de los Libros firma esta edición en castellano de Alberto Bravo, fechada el 27 de abril de 2026. El ISBN 9791387592578 identifica esa versión, sin tapa blanda registrada.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Cardenal Antonio Despuig y Dameto (1745-1813): Patronazgo y Clientela: 30, de Alberto Juan Felani Pintos, también se centra en una figura histórica con fechas en el título. Aquí el protagonista es Carlos II y firma Alberto Bravo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399124927"
       ]
     }
   ],

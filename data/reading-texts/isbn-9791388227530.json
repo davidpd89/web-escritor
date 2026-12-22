@@ -4,46 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un mundo sin prodigios, firmado por Salvador Fernández, encaja con lectores de Ensayo interesados en una propuesta breve publicada el 2026-10-15. En la ficha editorial consta con fecha de publicación en castellano.",
+      "texto": "Salvador Fernández firma Un mundo sin prodigios, un título que ya anuncia un mundo desprovisto de prodigios en solo 122 páginas. Libros Indie lo publicó en castellano el 2026-10-15 y consta clasificado como Ensayo, aunque también aparece vinculado a novela juvenil. Esa doble ubicación y su brevedad son la clave para decidir si se busca ensayo corto o ficción juvenil.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "fecha_publicacion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Un mundo sin prodigios, de Salvador Fernández, solo se ofrece en Tapa blanda dentro de este catálogo, con 122 páginas en idioma es. La ficha de Libros Indie lo registra como Tapa blanda · Libros Indie, con fecha de publicación 2026-10-15 e ISBN 9791388227530. Al no existir alternativa digital ni de tapa dura listada, la decisión pasa por aceptar ese formato breve de ensayo.",
-      "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "edicion",
+        "sinopsis_editorial",
         "fecha_publicacion",
-        "isbn13",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "A diferencia de Breve diario, comentado, de un imbécil, de Carlos Marchena González, planteado como diario comentado, Un mundo sin prodigios se sitúa junto a El símbolo y la herida, de Miguel Morate. Ambos figuran entre los títulos afines enlazados desde esta ficha.",
+      "modulo": "que_formato_elegir",
+      "texto": "Libros Indie edita Un mundo sin prodigios en tapa blanda, con 122 páginas e idioma es. La fecha de publicación consignada es 2026-10-15. Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "editorial",
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El símbolo y la herida comparte un título abstracto centrado en una imagen y una marca. Un mundo sin prodigios amplía esa abstracción a un mundo entero y a la ausencia de prodigios.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388227608",
-        "isbn-9791388391279"
+        "isbn-9791388227608"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "da87a0ec4c659473",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

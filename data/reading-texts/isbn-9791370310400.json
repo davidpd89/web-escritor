@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La clave de Mozart (Novelas ficción), de Fernando Méndez, plantea un misterio en torno a Mozart, como anuncia la palabra clave del título. RBA Libros lo publica en castellano el 2026-03-18, con 352 páginas dentro de Novelas ficción y en el terreno del misterio y las aventuras.",
+      "texto": "Fernando Méndez une Mozart a una clave en una novela de misterio y aventuras. Ese nombre propio marca el gancho temático para quien busca intriga con referencia musical en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "RBA Libros ofrece La clave de Mozart (Novelas ficción) en tapa blanda, con 352 páginas, y también en Kindle. Fernando Méndez firma ambas presentaciones recogidas entre los formatos disponibles.",
+      "texto": "352 páginas tiene la tapa blanda de RBA Libros de La clave de Mozart (Novelas ficción), de Fernando Méndez, con Kindle también entre los formatos disponibles. La edición en castellano es del 18 de marzo de 2026 y está clasificada en misterio y thriller y aventuras. La elección se plantea entre ese impreso de 352 páginas y la versión Kindle.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "idioma",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dan Diésel: El misterio del Artefacto C: 1, de César Mallorquí, también anuncia un misterio en su título. La clave de Mozart (Novelas ficción) se diferencia por poner a Mozart en el centro de la clave.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413189536"
       ]
     }
   ],

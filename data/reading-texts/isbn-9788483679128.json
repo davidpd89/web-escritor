@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Grandas de salime es el único lugar nombrado en las 56 páginas de Maria del Carmen Baldonedo Lopez. Historia y arte y diseño son las clasificaciones de este volumen breve en castellano. Su alcance queda delimitado por ese topónimo, sin panorama regional amplio.",
+      "texto": "Grandas de salime, de Maria del Carmen Baldonedo Lopez, se centra en ese lugar concreto desde la historia y el arte y diseño. Sus 56 páginas lo dejan en un estudio breve, no en una historia general.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "KRK Ediciones publica en tapa blanda las 56 páginas de Grandas de salime, de Maria del Carmen Baldonedo Lopez. Es una edición breve en castellano, fechada el 2 de diciembre de 2026. No consta tapa dura ni Kindle.",
+      "texto": "KRK Ediciones limita Grandas de salime a 56 páginas en tapa blanda. Maria del Carmen Baldonedo Lopez firma este título de historia y arte y diseño, publicado el 2 de diciembre de 2026 en castellano. La brevedad del volumen y la ausencia de formato digital definen la elección.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
         "autores",
-        "idioma",
+        "categorias",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Edificios de Sevilla y el siglo XX comparte el interés por edificios y patrimonio con Grandas de salime. Aquel se ocupa de Sevilla en el siglo XX; este se limita al topónimo que da título al libro de Maria del Carmen Baldonedo Lopez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412673890"
       ]
     }
   ],

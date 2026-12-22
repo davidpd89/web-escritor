@@ -4,34 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual de pedigrí, de Natalia Caballero Mejía, se sitúa entre la narrativa contemporánea y los asuntos relacionados con la familia y la crianza. La clasificación editorial también lo vincula con el ensayo, lo que amplía su orientación temática. Mapa publica esta obra en castellano.",
+      "texto": "Natalia Caballero Mejía firma Manual de pedigrí, narrativa contemporánea publicada por Mapa. El pedigrí del título marca el motivo de partida para quien busca una novela actual de 216 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial",
         "editorial",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 216 páginas de Manual de pedigrí corresponden a una edición en tapa blanda de Mapa. El volumen de Natalia Caballero Mejía está publicado en castellano, lleva el ISBN 9791399058772 y tiene fecha de publicación 2026-02-20. La encuadernación disponible es tapa blanda.",
+      "texto": "Manual de pedigrí, de Natalia Caballero Mejía, sale en tapa blanda de Mapa, en castellano. Tiene 216 páginas de narrativa contemporánea, con publicación del 20 de febrero de 2026, y no consta edición en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
-        "edicion",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madonna no nació en Wisconsin (Narrativa), de Natalia Moreno, comparte narrativa contemporánea y un título que desmonta una procedencia supuesta. Manual de pedigrí juega en cambio con la idea de linaje que sugiere pedigrí, lejos del escenario de Aquí cazaron indios, de James Galvin.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388019524",
+        "isbn-9791399108842"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "098a9e9ab659a4ea",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

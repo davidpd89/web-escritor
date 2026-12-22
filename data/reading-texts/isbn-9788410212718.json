@@ -4,26 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Genealogía de los cobardes, de Iván Capilla Bertos, encaja con quien lee narrativa contemporánea breve, de 162 páginas, con interés por el ensayo. No encaja con quien busca una saga extensa o una guía práctica.",
+      "texto": "Iván Capilla Bertos reúne 162 páginas en Genealogía de los cobardes, editado por La Consentida Editorial el 2026-09-14. La presentación editorial sitúa el volumen en castellano entre el ensayo y la narrativa contemporánea.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Genealogía de los cobardes y sus 162 páginas entran en cualquier bolsillo y permiten lectura de una sentada. No figura en tapa dura ni digital, así que esta edición cubre la lectura y el préstamo.",
+      "texto": "Genealogía de los cobardes dispone solo de Tapa blanda en el catálogo, con 162 páginas bajo La Consentida Editorial. La edición en castellano figura con fecha 2026-09-14 e ISBN 9788410212718.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amado amo (Hispánica), de Rosa Montero, y Corderito (Primera persona), de Yunez Chaib, aparecen como afines en el catálogo de Genealogía de los cobardes. Frente a esos títulos de otras editoriales, la obra de Iván Capilla Bertos se circunscribe a 162 páginas en La Consentida Editorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387975548",
+        "isbn-9788403526372"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "661ca33c1c0cc1c8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

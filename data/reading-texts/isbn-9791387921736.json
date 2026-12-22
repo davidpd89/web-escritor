@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Star Wars. The mandalorian n? 04 (Manga) (Star Wars: Manga) y quiere ciencia ficción y aventuras en cómic y novela gráfica, en la línea juvenil de Yusuke Osawa. No encaja con quien busca novela sin viñetas o historias fuera del universo Star Wars.",
+      "texto": "Yusuke Osawa firma este manga de Star Wars, identificado en el título como n? 04. Tiene 232 páginas y está clasificado como juvenil, aventuras y ciencia ficción.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está listado en tapa blanda, donde sus 232 páginas de Yusuke Osawa se llevan fácil y se guardan junto al resto de la colección. El título lo identifica como el n.º 04, así que esta edición mantiene la continuidad sin opciones en tapa dura, Kindle o audiolibro.",
+      "texto": "Planeta Cómic lo publica en tapa blanda con 232 páginas. Es el único formato disponible para Star Wars. The mandalorian n? 04 (Manga) (Star Wars: Manga).",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars. The Mandalorian nº 03 (manga): 3 (Star Wars: Manga), de Yusuke Osawa, es el volumen anterior por numeración en el título. Kaiju 8 Side B nº 01: 1 (Manga Shonen), de Naoya Matsumoto, cambia el universo de Star Wars por el de Kaiju 8.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387921712",
+        "isbn-9791387919016"
       ]
     }
   ],

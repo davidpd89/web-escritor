@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ficción histórica que buscan historias de espionaje con componentes de misterio y aventuras. Su planteamiento se aleja de los estudios históricos documentales y de las lecturas centradas exclusivamente en acontecimientos reales.",
+      "texto": "Sergio Mayo cruza novela histórica, misterio y aventuras alrededor de un espía en Gibraltar. Grijalbo lo publica con 272 páginas para lectores adultos de ese cruce, dentro de Novela histórica. El escenario gibraltareño y la figura del espía marcan su punto de partida.",
       "evidencias": [
-        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una novela de 272 páginas en soporte físico, adecuada para alternar sesiones de lectura en casa y fuera de ella. La versión Kindle permite ajustar el tamaño de letra y continuar la historia desde un lector electrónico o un dispositivo móvil compatible.",
+      "texto": "Kindle acompaña a la tapa blanda en la edición de Grijalbo de El espía de Gibraltar (Novela histórica). El impreso de Sergio Mayo tiene 272 páginas en castellano, fecha de 25 de junio de 2026 e ISBN 9788425374425. Audiolibro y tapa dura quedan fuera de las opciones.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sangre de herejes, de Elena Ojer Armendariz, comparte el terreno histórico con El espía de Gibraltar (Novela histórica). Sergio Mayo concentra su título en un espía y en Gibraltar, mientras que Elena Ojer Armendariz lo pone en los herejes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409958795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ef1a4108cfd8de63",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Agua, orden y relato. Turista por Egipto a contrapelo: 1 (Viajes), escrito por León Arsenal, sitúa su recorrido en Egipto con mirada crítica y de ensayo. El título lo identifica como el n.º 1 dentro de su serie de viajes.",
+      "texto": "Egipto visto a contrapelo centra Agua, orden y relato. Turista por Egipto a contrapelo: 1 (Viajes), firmado por León Arsenal. Combina ensayo y crónica de viaje en 214 páginas para lectores interesados en miradas críticas sobre el turismo y el territorio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kokapeli edita Agua, orden y relato. Turista por Egipto a contrapelo: 1 (Viajes) en tapa blanda, con 214 páginas en castellano. Tapa blanda es la única opción listada, publicada el 2026-10-23.",
+      "texto": "Kokapeli publica Agua, orden y relato. Turista por Egipto a contrapelo: 1 (Viajes) únicamente en tapa blanda, sin alternativas digitales ni de audio. Su edición en castellano, fechada el 2026-10-23, alcanza las 214 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Geografía escrita: 18, de Álex Chico se acerca por el cruce entre escritura literaria y espacio, pero trabaja el desplazamiento desde una escala más fragmentaria y menos centrada en un destino concreto. Con El arte de viajar sin moverse del sitio: Atlas de viajes reales e imaginarios (Paisaje mini), de Hilario J. Rodríguez, la diferencia está en que el libro de León Arsenal ancla la reflexión en el itinerario egipcio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387687229",
+        "isbn-9788418504839"
       ]
     }
   ],

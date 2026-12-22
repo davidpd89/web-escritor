@@ -4,20 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía y busca un libro breve de 72 páginas de Miriam Reyes. Quien prefiera novela o ensayo extenso encontrará aquí otro tipo de lectura.",
+      "texto": "Nunca muere es el título de poesía de Miriam Reyes, con 72 páginas en castellano. La Bella Varsovia lo publica y lo clasifica en poesía. Su brevedad lo deja como un volumen poético corto, centrado en ese enunciado del título.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Nunca muere resulta un ejemplar ligero de 72 páginas para llevar, abrir por cualquier poema y releer sin peso. En Kindle se consulta en el móvil en esperas o trayectos y se lleva junto a otros libros en el mismo dispositivo. El papel encaja mejor para regalar poesía o dejarlo en la mesilla; la pantalla, para tenerlo siempre encima.",
+      "texto": "Nunca muere, de Miriam Reyes, tiene edición impresa en tapa blanda y versión Kindle. La impresa de La Bella Varsovia suma 72 páginas en castellano, con ISBN 9788433948854 y fecha 2026-09-09. Es un volumen breve de poesía en ambos casos; no hay audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amarilis, de Natalia Litvinova, y Amarilla, de Marta Sanz, son títulos poéticos breves en su enunciado, como Nunca muere. El libro de Miriam Reyes se distingue por poner la negación de la muerte en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433946782",
+        "isbn-9788433947727"
       ]
     }
   ],

@@ -4,41 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguidores de ciencia ficción extensa encuentran en Séptimo Muro (HELION) una novela de 495 páginas firmada por Jm Ruiz. El volumen encaja con quien busca un desarrollo largo dentro del género sin recurrir a subseries numeradas en el título.",
+      "texto": "Séptimo Muro (HELION) inicia la saga HELION con las consecuencias políticas de una victoria humana sobre las máquinas. Jm Ruiz sitúa la acción veinte años después de la Ira: los siete mundos del Imperio mantienen una frontera contra los Noone, mientras las Casas disputan el poder alrededor del Trono Vacío.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto de Séptimo Muro combina guerra espacial y disputas por el poder tras la desaparición de Helion. Las siete Casas compiten alrededor del Trono Vacío, la Hermandad Solar persigue a antiguos colaboradores de las máquinas y Scott conoce una verdad que cuestiona la versión imperial de la guerra. Duat añade otra línea argumental relacionada con una joven criada por las máquinas.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rústica de 495 páginas y versión Kindle integran las opciones disponibles de Séptimo Muro (HELION), editada en castellano por José Manuel Martín Riz. La extensión impresa marca el peso del volumen frente a la lectura en pantalla.",
+      "texto": "Séptimo Muro (HELION) ofrece tapa blanda y Kindle. La edición física de José Manuel Martín Riz tiene 495 páginas en castellano y se publicó el 9 de diciembre de 2026; Kindle es la alternativa digital para esta primera entrega de HELION.",
       "evidencias": [
         "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De Ather a la Tierra - La Prueba, de Jesús del Barranco comparte el marco especulativo de ciencia ficción, pero Séptimo Muro (HELION) se presenta como obra independiente en su enunciado frente a las sagas sugeridas por El cuarto triángulo: El despertar de la humanidad está en juego, de Uri Juliag. Tampoco replica el planteamiento de Crónicas de Gaia, de Robert García, al centrarse en el universo de HELION.",
+      "texto": "El mesias de Dune. La novela grafica libro 01 también presenta un imperio marcado por las consecuencias de una conquista y la figura de un gobernante cuestionado. Séptimo Muro (HELION) desarrolla ese tipo de conflicto mediante siete mundos defensivos, un Trono Vacío y la amenaza persistente de los Noone, mientras que la obra vinculada a Dune se centra en Paul Atreides como emperador.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388292170",
-        "isbn-9788409963577",
-        "isbn-9791399314342"
+        "isbn-9788467986174"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd64307db2262603",
-  "origen": "gemini-web"
+  "fuente_hash": "85331611d6ae166a",
+  "origen": "copilot-web"
 }

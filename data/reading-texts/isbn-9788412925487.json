@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recetas de memoria canaria reúne preparaciones de cocina en 176 páginas bajo el sello de Ediciones Remotas. Quien busque un recetario vinculado al tiempo libre y publicado el 2026-10-01 encuentra aquí su referencia en castellano.",
+      "texto": "Recetas de memoria canaria se dirige a lectores adultos interesados en cocina canaria. La memoria, unida a las recetas, marca el planteamiento del título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "categorias",
-        "fecha_publicacion",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Recetas de memoria canaria reúne preparaciones vinculadas a la cocina y al ocio en una edición en castellano de 176 páginas. Sirve como referencia impresa de Ediciones Remotas identificada con el ISBN 9788412925487.",
+      "texto": "Recetas canarias ocupan 176 páginas fechadas el 2026-10-01 en Ediciones Remotas. Memoria canaria da título y criterio de selección a Recetas de memoria canaria.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma",
         "numero_paginas",
-        "editorial",
-        "isbn13"
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el único formato registrado para Recetas de memoria canaria, con 176 páginas y sello de Ediciones Remotas. La ficha indica la edición Tapa dura · Ediciones Remotas sin alternativas en Kindle o audiolibro.",
+      "texto": "Tapa dura de 176 páginas ofrece Ediciones Remotas para Recetas de memoria canaria. Solo consta ese impreso en castellano, sin Kindle registrado.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
         "numero_paginas",
         "editorial",
-        "edicion"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las Cazuelas hispalenses: Las Cazuelas hispalenses Recetas, ritos y geografías (Gastronomía y Salud), de Juan Antonio Molina, se centra en cazuelas hispalenses con ritos y geografías. Recetas de memoria canaria se centra en recetas vinculadas a la memoria canaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410286634"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bf9cb16a31d9938d",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

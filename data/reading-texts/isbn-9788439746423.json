@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wishbone, de Laia Jufresa, se clasifica como narrativa contemporánea. Random House lo publica en castellano con ese título breve en inglés.",
+      "texto": "Laia Jufresa firma Wishbone, una obra de narrativa contemporánea de 424 páginas. Esa extensión la sitúa entre las novelas largas actuales en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Random House ofrece tapa blanda de 424 páginas, Kindle y audiolibro. Las tres opciones corresponden a Wishbone, de Laia Jufresa.",
+      "texto": "424 páginas en tapa blanda conviven con versiones en Kindle y en audiolibro. Wishbone es así el título con más formatos disponibles de esta selección de Laia Jufresa.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
         "titulo",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cometas en el cielo / The Kite Runner, de Khaled Hosseini, es otra novela contemporánea muy difundida con título bilingüe. Wishbone, de Laia Jufresa, mantiene en cambio un título breve en inglés y 424 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073865692"
       ]
     }
   ],

@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Beth Revis sitúa a la princesa y al sinvergüenza del título dentro de Star Wars: Novelas. Quien siga esa línea de novelas encontrará aquí una entrega de 472 páginas.",
+      "texto": "Star Wars. La princesa y el sinvergüenza (novela) (Star Wars: Novelas), de Beth Revis, se orienta a lectores de ciencia ficción que buscan una historia con componentes románticos y de aventuras. El título sitúa la obra dentro de Star Wars: Novelas y presenta a la princesa y el sinvergüenza como figuras centrales. Su clasificación reúne romance, aventuras y ciencia ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic lo edita en tapa blanda con 472 páginas. No consta otra opción entre los formatos disponibles.",
+      "texto": "Star Wars. La princesa y el sinvergüenza (novela) (Star Wars: Novelas) tiene 472 páginas en tapa blanda. Planeta Cómic publica esta edición en castellano, con fecha editorial de 2024-04-10. La encuadernación corresponde al volumen firmado por Beth Revis.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars. Estrellas Perdidas nº 03/03 (manga): 3 (Star Wars: Manga) comparte con Star Wars. La princesa y el sinvergüenza (novela) (Star Wars: Novelas) el universo de Star Wars. La diferencia principal está en la presentación narrativa: la obra de Beth Revis pertenece a Star Wars: Novelas, mientras que Estrellas Perdidas aparece identificada como manga y lleva una numeración propia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411121330"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "db24eeb3495ed955",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

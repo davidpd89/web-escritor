@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pablo Moreno Arangüena sitúa Operación Eisenwolf en el terreno de la novela histórica con una extensión de 400 páginas. Conviene a quien busque un desarrollo narrativo largo en castellano bajo el sello de Editorial Anders.",
+      "texto": "Pablo Moreno Arangüena firma Operación Eisenwolf como novela histórica de 400 páginas. El título pone una operación en el centro, sin serie indicada en la presentación de Editorial Anders.",
       "evidencias": [
         "autores",
         "titulo",
         "categorias",
         "numero_paginas",
-        "idioma",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Anders comercializa esta novela únicamente en tapa blanda, sin edición Kindle ni audiolibro listados. Consta de 400 páginas en castellano y figura con fecha del 30 de enero de 2027.",
+      "texto": "Editorial Anders ofrece Operación Eisenwolf, de Pablo Moreno Arangüena, en tapa blanda y castellano, con 400 páginas. La clasificación editorial es novela histórica y la fecha indicada es 2027-01-30. Entre los formatos disponibles figura esa única tapa blanda.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "idioma",
+        "numero_paginas",
+        "categorias",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El rumor de la caracola (Trilogía del Fuego 2) (Grandes novelas), de Sarah Lark, se identifica como segunda parte de una trilogía, frente a Operación Eisenwolf sin numeración en el título. La mujer con el tatuaje (NC Historias inolvidables), de Anna Stuart, pone el foco en una mujer, mientras que Pablo Moreno Arangüena nombra una operación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466681216",
+        "isbn-9788410359239"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cea83c97ee0c9151",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

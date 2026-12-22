@@ -4,33 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ojo de Neptuno (Equipo Bravante) plantea aventuras de narrativa juvenil en 204 páginas firmadas por P. Sanmartín. El paréntesis del título sitúa la entrega dentro de un equipo de personajes, sin precisar orden numérico.",
+      "texto": "Equipo Bravante aparece en el título de El ojo de Neptuno (Equipo Bravante), de P. Sanmartín, como referencia del grupo protagonista. Es narrativa juvenil de aventuras, pensada para lectores jóvenes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kindle y tapa blanda distinguen las dos opciones registradas para El ojo de Neptuno (Equipo Bravante), obra de P. Sanmartín que suma 204 páginas en la edición de Vegapi Books. El ISBN 9788409960101 identifica la edición en castellano fechada el 2026-11-27, sin tapa dura ni audiolibro en el catálogo. Quien busque el volumen físico tiene la ficha etiquetada como Tapa blanda · Vegapi Books.",
+      "texto": "204 páginas suma el ejemplar en tapa blanda de Vegapi Books para El ojo de Neptuno (Equipo Bravante). P. Sanmartín tiene además versión Kindle en castellano. La tapa dura y el audiolibro no figuran entre los formatos.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Club de los Supervivientes: Y el asalto al Castillo de Hindenburg también nombra a un grupo en su título, como ocurre con Equipo Bravante. El Círculo Escarlata: 3 (PERISCOPIO) se presenta numerado, un dato que El ojo de Neptuno (Equipo Bravante) no muestra.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781519144935",
+        "isbn-9788468348964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "688e1617221c8d38",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

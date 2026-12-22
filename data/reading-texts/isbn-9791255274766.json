@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Laura Guglielmi firma Mary Shelley: La maravillosa criatura (FEMENINO SINGULAR) dentro de la colección FEMENINO SINGULAR, con un cruce de biografías y memorias, ensayo y ciencia ficción. La ficha de Morellini Edciones no especifica si el enfoque es cronológico o temático, más allá de su publicación el 2026-10-22.",
+      "texto": "Mary Shelley es la figura central de Mary Shelley: La maravillosa criatura (FEMENINO SINGULAR), de Laura Guglielmi. El subtítulo y la colección sitúan el libro como retrato biográfico de una mujer concreta.",
       "evidencias": [
-        "autores",
         "titulo",
-        "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda · Morellini Edciones concentra 352 páginas en castellano en el único formato disponible de Mary Shelley: La maravillosa criatura (FEMENINO SINGULAR). No figuran ediciones en tapa dura, electrónica ni audio.",
+      "texto": "352 páginas en tapa blanda tiene Mary Shelley: La maravillosa criatura (FEMENINO SINGULAR), de Laura Guglielmi, publicado por Morellini Edciones en castellano. FEMENINO SINGULAR aparece en el título como colección del volumen. Fecha editorial 2026-10-22 e ISBN 9791255274766 identifican esa biografía impresa.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lucia Bosè: La última toma (Femenino Singular), de Laura Avalle, comparte colección y estructura de nombre propio con subtítulo. Mary Shelley: La maravillosa criatura (FEMENINO SINGULAR), de Laura Guglielmi, cambia la protagonista y el motivo de la última toma por el de la criatura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791255274759"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "745dbd1003d2c272",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual introductorio de 144 páginas sobre inteligencia artificial, firmado por Yolanda López Benítez. Sirve como puerta de entrada compacta para quienes se acercan por primera vez a la materia en formato de curso.",
+      "texto": "Introducción a la inteligencia artificial está concebido para aprender los fundamentos y la evolución de esta tecnología. Yolanda López Benítez explica sus orígenes, principales ramas y campos de aplicación, e incorpora conceptos como Machine Learning, Deep Learning y Big Data.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y 144 páginas definen la edición de Introducción a la inteligencia artificial bajo el sello IC Editorial. No figuran variantes en tapa dura ni en Kindle en su ficha en castellano.",
+      "texto": "Introducción a la inteligencia artificial tiene 144 páginas y se publica en tapa blanda. IC Editorial presenta esta edición en castellano de Yolanda López Benítez, centrada en la formación sobre los conceptos básicos y el desarrollo histórico de la inteligencia artificial.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Algoritmos de la inteligencia artificial. Ejemplo de modelos, de Yolanda López Benítez amplía el recorrido con modelos detallados frente al carácter inicial de Introducción a la inteligencia artificial. Con Usos de la inteligencia artificial en la empresa, de Yolanda López Benítez comparte autoría y desplaza el foco hacia el entorno corporativo.",
+      "texto": "Algoritmos de la inteligencia artificial. Ejemplo de modelos comparte con Introducción a la inteligencia artificial el estudio del aprendizaje automático y la autoría de Yolanda López Benítez. El primero profundiza en modelos predictivos y algoritmos; el segundo parte de la historia de la IA y presenta sus ramas, aplicaciones y conceptos fundamentales.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370275617",
-        "isbn-9791370275624"
+        "isbn-9791370275617"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3da300a89a3fa60d",
-  "origen": "gemini-web"
+  "fuente_hash": "4b7206960385fefb",
+  "origen": "copilot-web"
 }

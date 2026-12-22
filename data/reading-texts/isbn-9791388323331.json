@@ -1,29 +1,51 @@
 {
   "id": "isbn-9791388323331",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores adultos interesados en economía, psicología y ensayo que busquen un volumen de 386 páginas firmado por Belén Basteiro Izquierdo. No encaja con quien prefiera ficción, relatos breves o una guía centrada en la divulgación histórica.",
+      "texto": "Belén Basteiro Izquierdo reúne 386 páginas en Método impacta y conecta: 1, publicado el 2026-09-14 por Edición Punto Didot. Su enfoque se cruza con economía, psicología y ensayo dentro de un volumen extenso en castellano.",
       "evidencias": [
         "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "fecha_publicacion",
+        "editorial",
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda de Edición Punto Didot con 386 páginas en castellano. Esta encuadernación resulta práctica para subrayar y transportar en el día a día, aunque no ofrece alternativa digital ni audiolibro en este catálogo.",
+      "texto": "Método impacta y conecta: 1 cuenta con Tapa blanda como único formato en el catálogo, con 386 páginas bajo Edición Punto Didot. La edición en castellano quedó registrada el 2026-09-14 con ISBN 9791388323331.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Más agudo, más rápido y mejor: Los secretos para ser más productivo en la vida y en el trabajo, de Charles Duhigg, y Qué harías si no tuvieras miedo: El valor de reinventarse para transformar el trabajo, la empresa y la economía, de Borja Vilaseca, acompañan a Método impacta y conecta: 1 en el catálogo. A diferencia de esos dos títulos, la obra de Belén Basteiro Izquierdo se presenta en una edición de 386 páginas de Edición Punto Didot.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788416029402",
+        "isbn-9788415431282"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59ba5455f348ae99",
+  "fuente_hash": "5759fc1867184614",
   "origen": "gemini-web"
 }

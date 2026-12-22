@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Naya Everhart protagoniza un relato de fantasía centrado en criaturas prohibidas, condenas antiguas y un descenso por los círculos del Inframundo. Quien busque una trama urbana con un hospital como punto de partida y secretos entre Luz y Oscuridad encontrará el foco de la obra.",
+      "texto": "Naya Everhart trabaja en un hospital cuando un desconocido resquebraja su realidad. Quien busca profecías, criaturas prohibidas y atracción hacia ese chico misterioso encuentra esos elementos reunidos.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Criaturas perseguidas hasta la extinción y una atracción ligada al desequilibrio entre Luz y Oscuridad articulan esta novela de C. A. Palroy. El relato parte de un hospital y avanza hacia los círculos del Inframundo, con condenas antiguas y profecías que condicionan a Naya Everhart.",
+      "texto": "Naya Everhart trabaja en un hospital hasta que un desconocido que esconde secretos resquebraja su realidad. Criaturas prohibidas, antiguas condenas y profecías la empujan a descender por los círculos del Inframundo, mientras crece su atracción por ese chico y se desequilibran la Luz y la Oscuridad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aliar 2015 Ediciones publica Cuando nos creíamos eternos en tapa blanda con 380 páginas en castellano. Es el único formato que figura en el catálogo para esta edición fechada el 2026-10-27.",
+      "texto": "C. A. Palroy firma Cuando nos creíamos eternos en tapa blanda, con 380 páginas de Aliar 2015 Ediciones, S.l. La fecha editorial es el 27 de octubre de 2026 y no consta Kindle, tapa dura ni audiolibro.",
       "evidencias": [
+        "autores",
         "titulo",
-        "editorial",
         "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De las 5 Eras. 1 Continenthar: Continenthar presenta una saga épica donde las estrellas marcan el destino. Cuando nos creíamos eternos, en cambio, parte del hospital de Naya Everhart y baja a los círculos del Inframundo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410920187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "61c47e2dbb34c388",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

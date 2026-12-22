@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La relación entre museo y memoria constituye el asunto de Museo de memorias inconstantes (Arte), de MUN. Su planteamiento dentro del ámbito artístico interesa a lectores adultos que buscan publicaciones sobre memoria y arte, con una dimensión histórica asociada al tema.",
+      "texto": "Museo de memorias inconstantes (Arte), de MUN, se sitúa entre historia y arte y diseño según la editorial. Sus 88 páginas y la fecha 2026-09-24 delimitan un volumen breve sobre ese museo nombrado en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Museo de memorias inconstantes (Arte) se publica en tapa blanda, con una extensión de 88 páginas. Ediciones Universidad de Navarra, S.a. presenta esta edición en castellano de MUN, identificada con el ISBN 9788431341619.",
+      "texto": "88 páginas en tapa blanda forman Museo de memorias inconstantes (Arte) en Ediciones Universidad de Navarra, S.a. La edición en castellano, fechada en 2026-09-24, no suma Kindle ni audiolibro a los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
         "idioma",
-        "autores",
-        "isbn13"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartografías de la educación artística, de Alejandra Orbeta, comparte el campo artístico con Museo de memorias inconstantes (Arte). Uno pone el acento en la educación artística y el otro en un museo y sus memorias inconstantes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789563573374"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0498a32c90504a50",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

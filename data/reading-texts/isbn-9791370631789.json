@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El juego de los suspiros, de Esther Lara Morata, figura dentro de la narrativa contemporánea y está identificado editorialmente como una obra de relatos. Sus 236 páginas en castellano presentan una propuesta narrativa para público adulto, publicada por Letrame Grupo Editorial.",
+      "texto": "El juego de los suspiros se orienta a lectores adultos por su tratamiento directo de las experiencias sexuales de Rebeca, incluidas las relaciones lésbicas, los tríos y el autoplacer. Esther Lara Morata sitúa esa exploración en una trayectoria personal marcada desde la infancia por la ludopatía de sus padres y la inestabilidad familiar.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Rebeca atraviesa una infancia condicionada por las apuestas de sus progenitores durante los primeros años de la movida madrileña. Su desarrollo personal incorpora encuentros sexuales con mujeres y hombres, además de experiencias compartidas y solitarias. La relación con Roberto introduce una necesidad de reconocimiento afectivo que influye en su recorrido.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El juego de los suspiros tiene 236 páginas y se presenta en tapa blanda, en una edición en castellano de Letrame Grupo Editorial. Esther Lara Morata firma este volumen, cuya publicación está fechada en diciembre de 2026.",
+      "texto": "El juego de los suspiros se presenta en tapa blanda, con 236 páginas en castellano. Letrame publica esta edición de Esther Lara Morata bajo el ISBN 9791370631789. La fecha editorial corresponde al 2026-12-03.",
       "evidencias": [
         "titulo",
-        "autores",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un juego peligroso y El juego de los suspiros comparten la autoría de Esther Lara Morata, pero presentan planteamientos distintos. El primero desarrolla un conflicto romántico ligado al regreso de una mujer a su antiguo barrio y al reencuentro con un hombre de su pasado, mientras El juego de los suspiros aparece identificado editorialmente como una obra de relatos.",
+      "texto": "Un juego peligroso comparte con El juego de los suspiros a Rebeca y Roberto, además de la autoría de Esther Lara Morata. En El juego de los suspiros se desarrolla el descubrimiento sexual de Rebeca y su relación con Roberto; Un juego peligroso plantea el regreso de la protagonista al barrio donde vivió y su inesperado reencuentro con él.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370631727"
@@ -44,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b10155b11c0328f4",
+  "fuente_hash": "a83286308d62ac9f",
   "origen": "copilot-web"
 }

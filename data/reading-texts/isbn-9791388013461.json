@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Dordo-Dordo, de Anna Targarona y Ángel Saenz-Badillos, es fantasía infantil en solo 32 páginas. Esa extensión y el nombre repetido del título lo sitúan en lecturas muy breves para niños.",
+      "texto": "Quienes buscan fantasía infantil de lectura inmediata encontrarán en El Dordo-Dordo una pieza breve firmada por Anna Targarona y Ángel Saenz-Badillos. La edición en castellano de Tu Voz en Mi Pluma se sitúa en fantasía e infantil y se publicó el 30 de noviembre de 2026. Con 32 páginas, prioriza una trama concisa frente a desarrollos extensos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tu Voz en Mi Pluma lo presenta grapado, aunque consta como tapa blanda entre los formatos disponibles. Son 32 páginas en castellano de El Dordo-Dordo, sin Kindle ni audiolibro recogidos.",
+      "texto": "Grapado · Tu Voz en Mi Pluma define la encuadernación física de El Dordo-Dordo, catalogado como Tapa blanda. Suma 32 páginas en castellano con ISBN 9791388013461, sin alternativa digital ni audiolibro en el catálogo.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "edicion",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Clarice y el espejo encantado, de Josefa Igualada Sánchez: Clarice y el espejo encantado, de Josefa Igualada Sánchez., El Dordo-Dordo apuesta por un formato de 32 páginas más compacto. Con Animales fantásticos - ilustrado (Harry Potter), de J.K. Rowling: Animales fantásticos - ilustrado (Harry Potter), de J.K. coincide en el terreno fantástico, aunque aquel se apoya en el bestiario ampliado de su serie.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498388237",
+        "isbn-9788409921829"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f24febf43cd1543",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores juveniles que disfrutan de las historias de ambientación histórica contadas mediante narrativa gráfica. Encaja menos con quienes prefieren novelas desarrolladas exclusivamente en prosa o buscan un estudio documental de carácter académico.",
+      "texto": "Regreso a un mundo en llamas, de Fidel Martínez, se incluye editorialmente en novela juvenil. Su extensión de 128 páginas y ese mundo en llamas del título delimitan una lectura juvenil breve.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 128 páginas de narrativa gráfica. Su extensión y encuadernación facilitan el transporte y permiten disfrutar de la lectura en papel, donde texto e imagen pueden consultarse conjuntamente.",
+      "texto": "Regreso a un mundo en llamas, de Fidel Martínez, se edita en Desfiladero Ediciones como novela gráfica juvenil de 128 páginas. La presentación es en tapa blanda y en castellano, con fecha editorial de 2026-09-14, y los formatos disponibles no añaden tapa dura, Kindle ni audiolibro para comparar.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La bibliotecaria de Auschwitz (novela gráfica), de Antonio Iturbe, Salva Rubio y Loreto Aroca, sitúa su historia en Auschwitz. Fidel Martínez anuncia en cambio un regreso a un mundo en llamas, sin ese lugar histórico en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408298717"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ec999f9b4a866cbc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

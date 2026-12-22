@@ -4,47 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Silvia Pasternac firma Manci, narrativa contemporánea publicada por Lumen el 2025-06-17. El título de una sola palabra deja todo el peso en ese nombre. El volumen alcanza 312 páginas en castellano.",
+      "texto": "Manci, de Silvia Pasternac, se incluye en narrativa contemporánea según la presentación editorial. Lumen lo publica el 2025-06-17 con 312 páginas, extensión media para una novela de título breve. Quien busque narrativa contemporánea de Silvia Pasternac encuentra aquí esa medida y esa fecha de edición.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "editorial",
         "fecha_publicacion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Lumen edita Manci, de Silvia Pasternac, el 2025-06-17 en tapa blanda. Son 312 páginas en castellano en un solo volumen. Tapa blanda es el único formato recogido para esta edición.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Manci, de Silvia Pasternac, salió en Lumen el 2025-06-17 como narrativa contemporánea en castellano. La presentación registrada es tapa blanda, con 312 páginas. No consta Kindle ni tapa dura, por lo que la compra se limita a ese volumen.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias",
-        "idioma",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Annie John (Narrativa), de Jamaica Kincaid, titula con nombre y apellido. Manci, de Silvia Pasternac, se queda en una sola palabra y se publica en Lumen. En ambos casos un nombre propio encabeza la novela, con distinta extensión en el título.",
+      "texto": "Frente a Beloved (Narrativa), de Toni Morrison, Manci es obra de Silvia Pasternac y no lleva la indicación Narrativa en el título. Se distingue de El secreto de Villa Carlotta (Ediciones B), de Silvia Montemurro, porque aquel anuncia un secreto y una villa en su título.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788426422149"
+        "isbn-9788426409379",
+        "isbn-9788466683722"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e00e240b81fe040",
+  "fuente_hash": "6af27eb091497f66",
   "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kate Fagan centra Las tres vidas de Cate Kay (VR) en Cate Kay y en esas tres vidas anunciadas por el título. Son 416 páginas de narrativa contemporánea, una extensión larga para seguir un mismo personaje a lo largo del volumen.",
+      "texto": "Las tres vidas de Cate Kay (VR), de Kate Fagan, pertenece a la narrativa contemporánea y presenta desde su título una protagonista asociada a tres vidas. Sus 416 páginas permiten identificarla como una obra de extensión considerable dentro de la narrativa general, aunque el título no determina cómo se organizan esas vidas en el relato.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,20 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las tres vidas de Cate Kay (VR), de Kate Fagan, tiene fecha de publicación 2026-06-08 y una única presentación en tapa blanda. VR reúne las 416 páginas en castellano en ese impreso. Sin Kindle ni audiolibro en los formatos disponibles, Cate Kay solo se lee en papel en esta edición.",
+      "texto": "VR publica Las tres vidas de Cate Kay (VR) en tapa blanda, con 416 páginas en castellano. Esta edición tiene el ISBN 9791387601850 y su fecha de publicación editorial es el 2026-06-08. La encuadernación indicada para el volumen es la de cubierta flexible.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciudades de papel, de John Green, ofrece una referencia para comparar Las tres vidas de Cate Kay (VR) desde la forma en que ambos títulos sugieren una realidad que admite distintas interpretaciones. La diferencia es el centro de atención anunciado: Ciudades de papel remite a espacios urbanos, mientras que Kate Fagan sitúa tres vidas alrededor de Cate Kay. El segundo título pone el foco en una figura concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415594284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "79ccbb3270f8b378",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

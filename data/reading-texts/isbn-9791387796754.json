@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tareas, responsabilidades y prácticas delimitan Management - La Gerencia, de Peter F. Drucker, dentro de Economía y empresa. Con 560 páginas, es una obra extensa sobre dirigir, pensada para quien busca ese desarrollo amplio y no un resumen breve de gerencia.",
+      "texto": "Management - La Gerencia: Tareas, responsabilidades y prácticas, de Peter F. Drucker, está pensado para lectores interesados en la dirección y organización empresarial. Alcanza las 560 páginas en la edición de Profit Editorial.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "560 páginas en tapa blanda forman la edición de Profit Editorial de Management - La Gerencia. No aparece Kindle ni audiolibro entre los formatos, así que las tareas, responsabilidades y prácticas de Peter F. Drucker se consultan en ese volumen impreso.",
+      "texto": "Profit Editorial publica Management - La Gerencia: Tareas, responsabilidades y prácticas en tapa blanda, con una extensión de 560 páginas. El catálogo no ofrece edición en tapa dura, Kindle ni audiolibro para este ISBN 9791387796754.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hacia la Gerencia: Construyendo las Bases del Liderazgo, de José Alberto Pérez Rivas, trata la función directiva como Management - La Gerencia: Tareas, responsabilidades y prácticas, que ofrece un desarrollo extenso de 560 páginas. Estuche Management en 20 Minutos HBR: Claves para el éxito: Cómo ser más productivo - Cómo mantener una conversación difícil - Los 9 secretos de la gente exitosa, de Harvard Business Review, opta por píldoras breves frente al tratado de Peter F. Drucker.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410121089",
+        "isbn-9788409911714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "20952c1c7d3c8bca",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

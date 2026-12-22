@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere entender qué es el vino natural y cómo disfrutarlo desde la cocina y el tiempo libre. No encaja con quien busca recetario general o novela, porque es un libro de 224 páginas centrado en vino.",
+      "texto": "Qué es el vino natural y cómo disfrutarlo es la pregunta que ordena el libro de Rachel Signer. Quien busca una explicación gastronómica sobre ese tipo de vino encuentra aquí el tema acotado desde el subtítulo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 224 páginas que aguantan mejor el uso en mesa y el regalo. La edición de Cinco Tintas en tapa dura mantiene las páginas planas para consulta mientras se cata.",
+      "texto": "Cinco Tintas reúne 224 páginas en tapa dura para El vino natural: Qué es y cómo disfrutarlo (GASTRONOMIA). Es el único formato disponible, sin alternativa en tapa blanda, Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angelita: Huerta, vinos, cocina y cócteles (GASTRONOMIA), de David Villalón y Mario Villalón, también pone los vinos junto a la cocina. Rachel Signer se concentra solo en el vino natural, mientras Angelita amplía el campo a huerta y cócteles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387934293"
       ]
     }
   ],

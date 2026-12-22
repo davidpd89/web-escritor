@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuanto supe de Lucas pone a Lucas en el centro ya desde el título, dentro de una obra de fantasía. Son 230 páginas organizadas en torno a lo que se llega a saber de él. Esa formulación en pasado marca una mirada retrospectiva sobre Lucas.",
+      "texto": "La convivencia entre el mundo cotidiano y los sueños define la lectura de Cuanto supe de Lucas. La historia sigue a Lucas, un niño que explora escenarios imaginarios junto a Berta y el hada Petrouchka. Sus experiencias fantásticas introducen cuestiones relacionadas con la libertad, la creatividad y la interpretación de las apariencias.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Lucas pasa de su entorno doméstico a un espacio onírico donde las coordenadas habituales de tiempo y lugar dejan de funcionar. Cuanto supe de Lucas utiliza los introsueños y los encuentros con Berta y Petrouchka para desarrollar sus aventuras. La historia incorpora referencias a la tradición clásica y literaria y relaciona la imaginación con la manera de interpretar la realidad.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "230 páginas en tapa blanda edita Universo de Letras para Cuanto supe de Lucas. La fantasía centrada en Lucas se ofrece en castellano y solo en papel. No figura Kindle ni audiolibro entre los formatos.",
+      "texto": "Cuanto supe de Lucas cuenta con una edición de 230 páginas en tapa blanda, publicada en castellano por Universo de Letras. El volumen desarrolla las experiencias de Lucas entre su hogar y un entorno de sueños, con Berta y Petrouchka como personajes de su recorrido fantástico.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "titulo",
-        "categorias",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Adria y la esfera en el espejo (La trilogía de las esferas) comparte fantasía con protagonista nombrada, Adria, y marco de trilogía. Cuanto supe de Lucas pone el peso en lo sabido de Lucas.",
+      "texto": "Fragmentos de un instante y Cuanto supe de Lucas utilizan escenarios fantásticos donde dejan de aplicarse las reglas habituales de la realidad. Fragmentos de un instante presenta un tren que atraviesa el Cosmos y reúne a personajes mitológicos con seres humanos; Cuanto supe de Lucas sigue a un niño que alterna su hogar con un universo onírico guiado por el hada Petrouchka.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781953540522"
+        "isbn-9791399292329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d115a4101af9761f",
-  "origen": "meta-web"
+  "fuente_hash": "bcff2741b005f47c",
+  "origen": "copilot-web"
 }

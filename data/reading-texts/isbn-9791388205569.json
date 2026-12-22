@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José María Romero Martínez: De rimar la vida a tomarle el pulso. Vol. I (1893-1914) recorre una etapa vital acotada entre 1893 y 1914 en 302 páginas. El título lo identifica como el primer volumen de la obra de Enrique Sánchez Romero, orientada a quien busca biografías y memorias y poesía.",
+      "texto": "José María Romero Martínez entre 1893 y 1914 es el tramo que cubre Enrique Sánchez Romero en este Vol. I. El subtítulo De rimar la vida a tomarle el pulso une poesía y biografía en ese periodo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y 302 páginas definen la edición de Sílex Ediciones para José María Romero Martínez: De rimar la vida a tomarle el pulso. Vol. I (1893-1914). Publicada en castellano el 2026-12-09, es la única presentación registrada.",
+      "texto": "302 páginas en tapa blanda, en castellano, trae Sílex Ediciones para el Vol. I (1893-1914). Enrique Sánchez Romero firma esta entrega sobre José María Romero Martínez, incluida por la editorial en biografías y memorias y también en poesía. De rimar la vida a tomarle el pulso es el subtítulo que acompaña a ese tramo de años.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ernestina González, un pulso antifranquista: 58 (España en Armas) también recupera una vida con marco histórico en el título. Aquí el arco se cierra en 1914 y el nombre central es José María Romero Martínez, no Ernestina González.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419877741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "901080069566765c",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

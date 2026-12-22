@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escenas y paisajes, firmado por Juan Manuel Bonet Planes, se apoya en una prosa vinculada a la creación visual y la observación del entorno. Publicado por Fundación Bancaja el 2026-11-16, reúne 175 páginas en castellano.",
+      "texto": "Escenas y paisajes, de Juan Manuel Bonet Planes, se inscribe en arte y diseño con 175 páginas. Su título apunta a escenas y paisajes como asunto, sin centrarse en un único artista nombrado, y su fecha es 2026-11-16.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
+        "categorias",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fundación Bancaja edita Escenas y paisajes únicamente en tapa blanda, con 175 páginas. El registro de formatos disponibles no recoge alternativas digitales ni de audio para este título.",
+      "texto": "Fundación Bancaja edita Escenas y paisajes en rústica de 175 páginas, en castellano. Juan Manuel Bonet Planes firma esta única opción impresa, fechada el 2026-11-16 y sin Kindle ni audiolibro.",
       "evidencias": [
         "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ximo Michavila. Centenario (1926-2026) también es de Juan Manuel Bonet Planes, pero se centra en Ximo Michavila y su centenario. Escenas y paisajes, en cambio, nombra escenas y paisajes sin centenario ni fechas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788484712688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bc06f4d47a28b436",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

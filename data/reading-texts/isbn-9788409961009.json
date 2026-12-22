@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para el tramo infantil y juvenil, Mientras todo cambia responde a búsquedas ligadas a esa franja y a la dinámica familiar. Diana Galena firma una obra publicada por Diana Pérez Pérez que suma 348 páginas en castellano.",
+      "texto": "Mientras todo cambia pertenece al ámbito de la literatura infantil y juvenil, con una clasificación editorial vinculada también a la familia y la crianza. Diana Galena firma esta obra publicada por Diana Pérez Pérez. Su extensión de 348 páginas la sitúa entre los volúmenes infantiles de lectura prolongada.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Publicado en tapa blanda por Diana Pérez Pérez, este ejemplar reúne 348 páginas y carece de variantes en otros soportes según el catálogo. Quien busque edición en e-book o audiolibro no encontrará esas opciones listadas aquí.",
+      "texto": "Mientras todo cambia cuenta con una edición de 348 páginas encuadernadas en tapa blanda. Diana Pérez Pérez figura como responsable de la publicación, fechada el 2026-12-06. El volumen de Diana Galena está escrito en castellano y corresponde a esa presentación impresa.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viaje que nadie esperaba: Una aventura en el Camino de Santiago comparte con Mientras todo cambia su pertenencia al ámbito de las lecturas infantiles y juveniles del catálogo. El libro de Javier Rico anuncia una aventura situada en el Camino de Santiago, mientras que el título de Diana Galena pone el acento en el cambio. La diferencia visible está entre una aventura con escenario identificado y una obra cuyo título destaca la transformación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409953912"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "da88506ce2bc7a2a",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vivían Solís plantea La buena mirada como ensayo vinculado a la psicología, según la inclusión editorial. Sus 336 páginas piden tiempo para una reflexión sobre mirar, publicada el 26 de abril de 2025 por Editorial Traveler.",
+      "texto": "La buena mirada, de Vivían Solís, se orienta a lectores interesados en el desarrollo personal desde una perspectiva relacionada con la psicología y el ensayo. El título sitúa la mirada como concepto central, mientras que su clasificación editorial la vincula con la reflexión psicológica. Editorial Traveler publica esta obra en castellano.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Traveler publica las 336 páginas en tapa blanda. Ese es el único formato disponible para La buena mirada.",
+      "texto": "La buena mirada tiene 336 páginas en tapa blanda. Editorial Traveler publica esta edición de Vivían Solís en castellano, con fecha editorial de 2025-04-26. El volumen reúne su contenido en una encuadernación de tapa blanda.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vidas que importan; cómo habitar con intención un mundo adicto a los atajos (Sociedad actual), de Amalio A. Rey, comparte con La buena mirada el interés por la manera de afrontar la experiencia personal. La diferencia está en el enfoque anunciado: Amalio A. Rey plantea la vida con intención frente a los atajos, mientras que Vivían Solís sitúa la mirada en el centro de una obra vinculada al desarrollo personal y la psicología.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788499615004",
+        "isbn-9791370202835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7dbb6d8ae6de329f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

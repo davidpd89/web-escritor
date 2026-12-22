@@ -4,33 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [edición con ilustraciones de Xavier Bonet] 4): La edición perfecta para los lectores más jóvenes pertenece a la fantasía infantil y juvenil de J.K. Rowling. El título lo identifica como el n.º 4 de Harry Potter, una referencia útil para situar esta novela dentro de la serie.",
+      "texto": "El título lo identifica como el n.º 4 de Harry Potter, con ilustraciones de Xavier Bonet, pensado para quienes siguen la serie de J.K. Rowling en castellano. Su extensión de 656 páginas en Salamandra supone un tramo largo dentro de la colección. Funciona para lectores que ya conocen el recorrido previo de la obra y buscan esa entrega concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Salamandra publicó esta entrega el 10 de julio de 2025 bajo el ISBN 9788419275837 con ilustraciones de Xavier Bonet. Reúne 656 páginas en tapa dura dentro de la línea de Harry Potter orientada a lectores jóvenes. Se distingue de otras tiradas por esa fecha de salida y el trabajo gráfico indicado en el título.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa dura es el único formato disponible para este ISBN de Salamandra, con un volumen de 656 páginas. Quien busque esta edición con ilustraciones de Xavier Bonet no dispone de alternativa en tapa blanda, Kindle o audiolibro en esta ficha.",
+      "evidencias": [
+        "formato_edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [ediciones ilustradas interactivas] 4): Un precioso libro regalo profusamente ilustrado a color y repleto de mágicas sorpresas interactivas ofrece otra presentación de la misma novela de J.K. Rowling. Frente a la versión identificada con Xavier Bonet, esta alternativa destaca expresamente sus elementos interactivos y las ilustraciones a color.",
+      "texto": "Frente a Harry Potter y la piedra filosofal (Harry Potter [edición con ilustraciones de Xavier Bonet] 1): La edición perfecta para los lectores más jóvenes, este volumen comparte ilustrador y editorial, pero el título lo identifica como el n.º 4 frente al n.º 1. Con Harry Potter y el cáliz de fuego (Harry Potter [ediciones ilustradas interactivas] 4): Un precioso libro regalo profusamente ilustrado a color y repleto de mágicas sorpresas interactivas coincide en entrega, aunque cambia el planteamiento de edición interactiva con sorpresas.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788419275806",
         "isbn-9788419868497",
         "isbn-9788498389944"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: repite otro bloque",
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: esta_edicion, que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "dab035c80f05885e",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

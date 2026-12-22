@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Antonio Fajardo Fernández firma Las palabras que embellecen, narrativa contemporánea de 84 páginas. La extensión corta marca una lectura narrativa breve centrada, según el título, en las palabras.",
+      "texto": "Las palabras que embellecen, de Juan Antonio Fajardo Fernández, pertenece a la narrativa contemporánea. El título sitúa las palabras y su capacidad de embellecer como referencia de una obra breve, de 84 páginas, publicada dentro de este género narrativo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,30 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Numancia publica Las palabras que embellecen en tapa blanda. El volumen suma 84 páginas.",
+      "texto": "Editorial Numancia publica Las palabras que embellecen en tapa blanda, con 84 páginas. Esta edición de Juan Antonio Fajardo Fernández está escrita en castellano, lleva fecha editorial del 2026-11-28 y se identifica mediante el ISBN 9791388477829.",
       "evidencias": [
         "titulo",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La pregunta olvidada: Diálogos sin voz pone el acento en diálogos sin voz, como anuncia su subtítulo. Las palabras que embellecen desplaza ese interés hacia palabras que embellecen, en 84 páginas de Juan Antonio Fajardo Fernández.",
+      "texto": "El año en que perdí mi nombre, de J.A. Iáñez Fernández, permite comparar dos títulos de narrativa centrados en el valor de las palabras y la identidad. El primero introduce la pérdida del nombre como motivo explícito, mientras que Las palabras que embellecen, de Juan Antonio Fajardo Fernández, pone el acento en el lenguaje y su capacidad de embellecer. La diferencia está en la cuestión anunciada por cada título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409950416"
+        "isbn-9788409923441"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "43d1b478f2471a40",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Por qué te tengo que olvidar?: 1 (Montague House), de Diana Scott, combina romance y novela histórica. Su título plantea una pregunta sobre el olvido sentimental y lo identifica como el n.º 1 de Montague House, un dato relevante para quienes siguen esta serie.",
+      "texto": "Montague House abre con Diana Scott una historia de romance y novela histórica que el título identifica como el n.º 1. Sus 380 páginas se dirigen a lectoras y lectores adultos de ese cruce de géneros.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diana Scott publica ¿Por qué te tengo que olvidar?: 1 (Montague House) en tapa blanda, con 380 páginas en castellano. La edición tiene fecha de publicación del 22 de junio de 2026 y corresponde al formato impreso recogido para esta obra.",
+      "texto": "Montague House arranca en tapa blanda con 380 páginas en castellano de Diana Scott. Diana Scott figura también como editorial, con fecha de 22 de junio de 2026 e ISBN 9798235024861. ¿Por qué te tengo que olvidar?: 1 (Montague House) no tiene versión en Kindle ni en audiolibro.",
       "evidencias": [
         "titulo",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
+        "autores",
+        "editorial",
         "fecha_publicacion",
-        "sinopsis_editorial"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A Sir Phillip con amor, de Julia Quinn, comparte el romance de ambientación histórica con ¿Por qué te tengo que olvidar?: 1 (Montague House). Diana Scott arranca aquí la serie Montague House, mientras que Julia Quinn centra su título en Sir Phillip.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410391536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "76e00317b1621bbd",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

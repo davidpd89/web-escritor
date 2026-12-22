@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Belda Joaquín firma La Coquito, Novela, clasificada por la editorial en novela histórica y escrita en castellano. Son 332 páginas de narración novelesca, una extensión de novela completa y no de relato breve. El título pone a La Coquito en el centro de esa propuesta.",
+      "texto": "La Coquito, Novela, de Joaquín Belda, se sitúa entre la narrativa humorística y la novela histórica. Esta combinación permite identificarla como una lectura para adultos interesados en la ficción con componentes cómicos y una clasificación editorial histórica. Su extensión es de 332 páginas.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El ISBN 9781021290762 corresponde a la salida en tapa blanda de Legare Street Press fechada el 2023-07-18. Reúne las 332 páginas en castellano en un solo volumen. No figura otra encuadernación entre los formatos disponibles.",
+      "texto": "La Coquito, Novela cuenta con una edición de Legare Street Press en tapa blanda. El volumen de Joaquín Belda contiene 332 páginas en castellano y lleva fecha de publicación del 2023-07-18. Esta es la presentación recogida para la obra.",
       "evidencias": [
-        "isbn13",
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "fecha_publicacion",
+        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La contaduria: Pasillo cómico en un acto y en verso se presenta como pieza breve en verso, mientras La Coquito, Novela es una novela. Comparten el tono cómico que anuncia el pasillo, pero difieren en forma: acto único frente a narración novelesca.",
+      "texto": "Memorias de un somier: Novela satírica sobre la bohemia y la vida literaria del Madrid de entreguerras (El otro 27) permite comparar La Coquito, Novela con otra obra de Joaquín Belda vinculada al humor narrativo. La diferencia está en el marco anunciado: Memorias de un somier identifica expresamente la bohemia y el Madrid de entreguerras, mientras que La Coquito, Novela figura como novela humorística con clasificación editorial histórica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021201720"
+        "isbn-9791388115950"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd9a1fbea1428b53",
-  "origen": "meta-web"
+  "fuente_hash": "f9d8322494495329",
+  "origen": "copilot-web"
 }

@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El enigma del retrato encaja con lectores que buscan combinar misterio, ficción histórica y aventuras en una misma obra. Se ajusta menos a quienes prefieren estudiar acontecimientos históricos mediante libros de carácter documental.",
+      "texto": "Un retrato es el objeto del enigma en El enigma del retrato, firmado por Club de Lectura Berta de la Dehesa. Combina novela histórica, misterio y aventuras en una misma propuesta. El interés está en resolver qué oculta ese retrato dentro de un marco histórico.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 174 páginas en castellano. Su extensión permite distribuir la lectura entre trayectos o sesiones breves, con una encuadernación flexible para llevar el ejemplar fuera de casa.",
+      "texto": "174 páginas componen la tapa blanda de Sonia Fernández Vázquez para El enigma del retrato. Club de Lectura Berta de la Dehesa lo ofrece en castellano solo en ese impreso breve. No hay Kindle, tapa dura ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sangre de herejes comparte el cruce de historia y misterio, aunque su título apunta a un conflicto religioso. El enigma del Salón Victoria también parte de un enigma, pero ligado a un salón y no a un retrato.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409958795",
+        "isbn-9788491890256"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "600fea8c72e49361",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

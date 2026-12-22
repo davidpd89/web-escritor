@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los umbrales, de Liliana Muñoz, pertenece a la narrativa contemporánea para adultos y presenta los umbrales como referencia central de su título. Su clasificación editorial también lo vincula con la historia, dentro de una obra publicada por Editorial Tránsito.",
+      "texto": "Liliana Muñoz firma Los umbrales en Editorial Tránsito, dentro de la narrativa contemporánea. Sus 176 páginas plantean una lectura breve de ficción actual en castellano, sin serie ni orden previo que seguir.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
-        "sinopsis_editorial",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los umbrales se ofrece en tapa blanda y Kindle. La edición impresa de Editorial Tránsito reúne 176 páginas en castellano, mientras Kindle figura como alternativa digital del libro de Liliana Muñoz.",
+      "texto": "Los umbrales, de Liliana Muñoz, se vende en tapa blanda de Editorial Tránsito y en Kindle. El impreso tiene 176 páginas en castellano; la opción digital reproduce ese mismo título sin encuadernación, y no hay audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas del gato viajero (Narrativa), de Hiro Arikawa, anuncia en su título crónicas y un gato viajero como centro. Los umbrales, de Liliana Muñoz, se presenta solo con ese título breve y 176 páginas en Editorial Tránsito.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426430601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "45ca4bd924123a3c",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

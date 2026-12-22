@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Girindola, guardiana de los vientos, protagoniza este cuento infantil de Isidro Martín Flores. Sus 36 páginas de fantasía y aventuras lo sitúan para lectura infantil breve con una guardiana como centro.",
+      "texto": "La necesidad de sentirse útil y aceptado constituye el conflicto central de este cuento infantil de fantasía. Girindola emprende una búsqueda para encontrar su propia manera de contribuir al bienestar del pueblo, donde sus hermanos reciben reconocimiento por su capacidad de lanzar fuego.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Babidi-bú publica Girindola, la guardiana de los vientos: 0 (La mirada de Daniel) en tapa dura. El cuento tiene 36 páginas en castellano y no suma otro formato.",
+      "texto": "Babidi-bú presenta el cuento de Isidro Martín Flores en tapa dura, con una extensión de 36 páginas y texto en castellano. El volumen pertenece a La mirada de Daniel y concentra su argumento en una única búsqueda protagonizada por Girindola, dentro de una narración fantástica de extensión breve.",
       "evidencias": [
         "editorial",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "LUNA 3 - La luna roja comparte con la historia de Girindola el conflicto interior y la búsqueda de recursos propios para afrontar una dificultad. La primera plantea la superación de una oscuridad interior, mientras que el cuento de Isidro Martín Flores sitúa el conflicto en la desigual valoración de tres hermanos dragones.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410050594"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc1980833426bf27",
-  "origen": "meta-web"
+  "fuente_hash": "d33000478902045c",
+  "origen": "chatgpt-web"
 }

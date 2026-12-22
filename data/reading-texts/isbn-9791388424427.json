@@ -4,41 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pizza Parlor, de Issa Luna Pla, se presenta como narrativa contemporánea y también aparece vinculada a familia y crianza en los datos editoriales. Sus 252 páginas y su título en inglés, referido a una pizzería, lo diferencian de una novela breve o de un ensayo familiar.",
+      "texto": "Pedro, repartidor en bicicleta por Manhattan, articula el conflicto de Pizza Parlor para lectores interesados en relatos urbanos de migración y precariedad. Issa Luna Pla sigue su rutina laboral entre el silencio masculino y las deudas afectivas con Atlixco.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Retrato social en clave realista, Pizza Parlor combina el pulso de calle neoyorquino con la culpa y la solidaridad entre mensajeros. La trama se apoya en el contraste entre el desgaste diario y el vínculo con la tierra de origen.",
+      "evidencias": [
+        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Universo de Letras lo ofrece en tapa blanda como único formato, sin tapa dura, Kindle ni audiolibro. La edición en castellano de Issa Luna Pla tiene 252 páginas y publicación en 2026.",
+      "texto": "Doscientas cincuenta y dos páginas en tapa blanda reúne la publicación de Universo de Letras para Pizza Parlor. Consta únicamente en este formato impreso en castellano.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "formatos_disponibles",
-        "idioma",
-        "autores",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El sol de diciembre, de Teresa Álvarez Olías, se identifica por una estación y un mes, mientras Pizza Parlor lo hace por un local de pizzas. Ambos títulos son breves y concretos, pero apuntan a referentes muy distintos.",
+      "texto": "Con Pobre gente comparte la atención a personajes humildes golpeados por la necesidad, si bien el clásico de Fiódor M. Dostoievski se articula en otro marco histórico y Pizza Parlor ancla el conflicto en el reparto en bicicleta en Nueva York. Respecto a Jacky: 378, el libro de Issa Luna Pla desplaza el eje de la memoria familiar hacia la presión laboral transfronteriza.",
       "evidencias": [
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399267518"
+        "isbn-9791388056239",
+        "isbn-9788491058205"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73c760c8dca4c119",
-  "origen": "meta-web"
+  "fuente_hash": "36e409334b8675bb",
+  "origen": "gemini-web"
 }

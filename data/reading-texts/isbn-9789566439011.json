@@ -4,33 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kathya Araujo firma El circuito del desapego, un ensayo de 194 páginas publicado por Pólvora Editorial. Su extensión y el título apuntan a una lectura de ideas sobre el desapego, no a una novela con personajes.",
+      "texto": "El circuito del desapego, de Kathya Araujo, se sitúa en el ensayo con una vinculación a la política y la actualidad. El título plantea el desapego como concepto central y lo presenta mediante la imagen de un circuito. Su orientación interesa a lectores que buscan reflexión ensayística sobre ese asunto.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "editorial",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El circuito del desapego, de Kathya Araujo, consta en tapa blanda con Pólvora Editorial y 194 páginas en castellano. No figura Kindle ni audiolibro, así que la lectura es en ese volumen impreso. La referencia lleva ISBN 9789566439011 y publicación del 1 de diciembre de 2025.",
+      "texto": "El circuito del desapego tiene 194 páginas y encuadernación en tapa blanda. Pólvora Editorial publica esta edición de Kathya Araujo en castellano. Su fecha de publicación editorial es 2025-12-01.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conflicto, de Luis Bodoque Gómez, permite comparar El circuito del desapego con otra obra cuyo título plantea una cuestión relacionada con las tensiones sociales. La diferencia está en el concepto destacado: Luis Bodoque Gómez se centra en el conflicto, mientras que Kathya Araujo sitúa el desapego en el eje de un ensayo vinculado a la política y la actualidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468592442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2b5e9911b07dab88",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

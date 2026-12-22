@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diálogos naturales IV, de Ricardo Martinez Conde, pertenece al ámbito literario de la poesía y el ensayo. El título identifica la obra mediante la referencia IV y sitúa el diálogo y lo natural como sus elementos nominales centrales. Su clasificación combina escritura poética y ensayística.",
+      "texto": "Diálogos naturales IV, de Ricardo Martinez Conde, se clasifica en poesía y ensayo, una combinación que marca su lectura. El título lo identifica como el n.º IV. Con 98 páginas, es una entrega breve dentro de esa serie de diálogos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diálogos naturales IV reúne 98 páginas en tapa blanda. Editorial Zadar publica esta obra de Ricardo Martinez Conde en castellano, con fecha editorial de 2026-10-01. El ejemplar está identificado con el ISBN 9791399134124.",
+      "texto": "Diálogos naturales IV, de Ricardo Martinez Conde, sale en tapa blanda con 98 páginas en Editorial Zadar. Es una edición en castellano, clasificada en poesía y ensayo, con fecha editorial 2026-10-01. Los formatos disponibles se limitan a ese impreso, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
+        "categorias",
         "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde Habitan Las Palabras - Poemas Y Reflexiones De Un Terapeuta (SENTILIBROS) une poemas y reflexiones desde la mirada de un terapeuta. Diálogos naturales IV, en cambio, se ordena como diálogo y llega a una cuarta entrega.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426741547"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a01fdf7144944d98",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cristina Armunia Berges centra La puta Margarita y otras flores de mi pueblo en Margarita y en su pueblo, en 200 páginas de narrativa contemporánea. El habla directa del título marca el registro.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cristina Armunia Berges publica con Editorial Dos Bigotes en tapa blanda, con 200 páginas, y también en Kindle. La edición en castellano ofrece así impreso y digital para La puta Margarita y otras flores de mi pueblo. No consta tapa dura ni audiolibro.",
+      "texto": "La puta Margarita y otras flores de mi pueblo, de Cristina Armunia Berges, sitúa su propuesta narrativa alrededor de Margarita y otras figuras vinculadas a un pueblo. El título introduce una referencia colectiva y local, mientras Editorial Dos Bigotes clasifica la obra entre la narrativa contemporánea y la novela juvenil.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 200 páginas de La puta Margarita y otras flores de mi pueblo se ofrecen en tapa blanda y Kindle. Editorial Dos Bigotes publica la edición impresa en castellano, con fecha editorial 2026-04-13. Cristina Armunia Berges firma el título en ambos formatos.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajos fondos: 15 (centellas), de Can Xue, ofrece una comparación con La puta Margarita y otras flores de mi pueblo por la atención que ambos títulos prestan a espacios o entornos sociales. El primero alude a los bajos fondos, mientras Cristina Armunia Berges sitúa a Margarita y otras figuras en el ámbito de un pueblo. La diferencia explícita está en el entorno anunciado por cada obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419550231"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8351f16a670d6ff7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

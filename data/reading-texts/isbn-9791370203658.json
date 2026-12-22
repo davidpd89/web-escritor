@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9791370203658",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Francisco Gordón Suárez reúne lo que no estaba en mi libro de historia de la tauromaquia. Quien conoce la tauromaquia y busca episodios de su historia tiene ese planteamiento en el título.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "224 páginas en tapa blanda publica Almuzara para este libro de tauromaquia. No aparece otra opción entre los formatos disponibles.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La preparación física en la tauromaquia: Del instinto a la ciencia (Taurología), de Luis Miguel Sargento, comparte la tauromaquia como tema. Ese título va a la preparación física; Eso no estaba en mi libro de historia de la tauromaquia va a su historia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370204044"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "946c3f8a696b6e0d",
+  "origen": "meta-web"
+}

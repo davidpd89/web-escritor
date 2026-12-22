@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diego Ameixeiras firma El último gimlet con un enfoque de misterio y thriller, en una edición en castellano de 192 páginas. Queda fuera de lo que buscan quienes prefieran no ficción divulgativa, manuales prácticos o sagas ilustradas infantiles.",
+      "texto": "Diego Ameixeiras firma El último gimlet, misterio en castellano publicado el 2026-09-10. Sus 192 páginas lo sitúan como una novela corta dentro del misterio, sin anuncio de serie en el título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 192 páginas en tapa blanda resultan ligeras para leer de una sentada o llevar en el bolso, mientras que Kindle facilita la lectura en el móvil o en tablet. La edición impresa conserva el tacto tradicional; la digital simplifica el transporte.",
+      "texto": "192 páginas componen El último gimlet en la edición en tapa blanda de Adn Editorial Grupo Anaya. Kindle es la otra opción disponible; no consta audiolibro ni tapa dura.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alguien más, de Guillaume Musso, sirve como comparación dentro del misterio. El último gimlet se distingue por la autoría de Diego Ameixeiras y por sus 192 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387596477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4c36d40f4b393b71",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

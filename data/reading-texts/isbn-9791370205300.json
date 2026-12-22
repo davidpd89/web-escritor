@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Piconera (Novela), de Juanele Zafra, combina la novela histórica con elementos de narrativa contemporánea. Se orienta a lectores adultos interesados en ficción histórica, dentro de una obra de 320 páginas publicada por Almuzara.",
+      "texto": "Juanele Zafra firma Piconera (Novela) con una propuesta anclada en la novela histórica de 320 páginas. Publicada por Almuzara el 22 de septiembre de 2026, encaja en el catálogo de narrativa contemporánea y novela histórica en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda y Kindle son las dos opciones disponibles para Piconera (Novela) en este catálogo. La edición impresa de Almuzara reúne 320 páginas en tapa blanda, mientras que Kindle ofrece la alternativa digital sin mención de paginación física.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
         "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Piconera (Novela) se ofrece en tapa blanda y Kindle. La edición impresa de Almuzara contiene 320 páginas en castellano; Kindle constituye la alternativa digital para leer la novela de Juanele Zafra.",
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Aunque viva cien años (Novela) y El anillo de Eloísa; Premio novela Ateneo de Sevilla 2026, Piconera (Novela) comparte el peso del relato en el catálogo. A diferencia de El anillo de Eloísa; Premio novela Ateneo de Sevilla 2026, el título de Juanele Zafra no incorpora mención de certamen en su cabecera.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370203320",
+        "isbn-9791370205119"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cd648e641da103d0",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

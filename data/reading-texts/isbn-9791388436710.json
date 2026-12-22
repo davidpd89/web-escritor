@@ -4,33 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa de las ventanas distintas: 0 (MEVÉS) corresponde a lectura infantil de extensión corta; el título lo identifica como el n.º 0. Manuel Losada firma esta entrega de 36 páginas asociada a MEVÉS.",
+      "texto": "La casa de las ventanas distintas: 0 (MEVÉS) trata la convivencia entre familias diferentes mediante un cuento infantil. Vera se enfrenta a un viento que pretende borrar la diversidad de quienes habitan una casa situada en una colina. La respuesta de la protagonista consiste en compartir las diferencias y escuchar a los demás, con la identidad y el respeto como ejes del conflicto.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De 36 páginas en castellano y encuadernado en Tapa dura, La casa de las ventanas distintas: 0 (MEVÉS) no cuenta con edición en tapa blanda ni alternativa electrónica en el catálogo. Consta como Tapa dura · Babidi-bú, bajo el ISBN 9791388436710, con fecha de publicación del 2026-12-07. Quien lo busque en Infantil y juvenil tiene únicamente esta tirada física.",
+      "texto": "La casa de las ventanas distintas: 0 (MEVÉS) tiene 36 páginas y se presenta en tapa dura. Babidi-bú publica esta edición en castellano, fechada el 2026-12-07. El volumen de Manuel Losada corresponde a esa encuadernación y lleva la identificación 0 (MEVÉS) en el título.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "idioma",
-        "isbn13",
-        "categorias",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nuestro hogar nos abraza (Infantil Ilustrado) comparte con La casa de las ventanas distintas: 0 (MEVÉS) el interés por el significado afectivo de una casa. La obra de Cindy Wume plantea qué convierte una vivienda en hogar, mientras que Manuel Losada sitúa en una casa de ventanas diferentes a varias familias cuya diversidad se ve amenazada. La comparación distingue la idea de hogar del conflicto sobre convivencia e identidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411783064"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b305b3b0a591c1d",
-  "origen": "gemini-web"
+  "fuente_hash": "45a069b6d50adc6a",
+  "origen": "copilot-web"
 }

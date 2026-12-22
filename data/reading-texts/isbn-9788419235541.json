@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Armstrong y Oscar protagonizan Asesinato en la Toscana: Un cozy crime con Armstrong y Oscar de protagonistas, de T. A. Williams. La Toscana y el cozy crime definen el caso, incluido en misterio y narrativa contemporánea con 240 páginas.",
+      "texto": "Un asesinato ambientado en la Toscana y protagonizado por Armstrong y Oscar constituye el punto de partida de Asesinato en la Toscana: Un cozy crime con Armstrong y Oscar de protagonistas. T. A. Williams identifica expresamente la historia como cozy crime, una modalidad de misterio centrada en la investigación del delito.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lira Ediciones ofrece Asesinato en la Toscana en tapa blanda con 240 páginas y también en Kindle. T. A. Williams firma la edición en castellano del 13 de abril de 2026, con esas dos opciones.",
+      "texto": "Asesinato en la Toscana: Un cozy crime con Armstrong y Oscar de protagonistas se ofrece en tapa blanda y Kindle. El volumen impreso de Lira Ediciones tiene 240 páginas en castellano y corresponde a la obra de T. A. Williams.",
       "evidencias": [
-        "editorial",
         "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "autores",
         "idioma",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bilbao. Fiebre y veneno (Novela), de Santiago Valcárcel Alonso, permite comparar una ficción situada en Bilbao con Asesinato en la Toscana: Un cozy crime con Armstrong y Oscar de protagonistas. Ambos títulos destacan una localización geográfica, pero T. A. Williams identifica además un asesinato, dos protagonistas y la modalidad cozy crime como elementos de su historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387673406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bd3488c362262e7b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cabello de ángel: si la vida te da calabazas... une un dulce, cabello de ángel, con calabazas en el subtítulo. Esperanza Redondo Morales firma un libro incluido en biografías y memorias.",
+      "texto": "Esperanza Redondo Morales escribe Cabello de ángel: si la vida te da calabazas... como biografía y memorias. Son 94 páginas, un recorrido personal corto articulado por ese refrán del subtítulo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cabello de ángel: si la vida te da calabazas..., de Esperanza Redondo Morales, tiene 94 páginas en tapa blanda. Tapa dura y Kindle completan los tres formatos disponibles para este título en castellano. La tapa blanda lleva ISBN 9788409939275 y publicación editorial 2026-10-31.",
+      "texto": "Tres vías constan para Cabello de ángel: si la vida te da calabazas...: tapa dura, tapa blanda y Kindle. El impreso de referencia suma 94 páginas en la edición de Esperanza Redondo Morales.",
       "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Detrás del ruido: Todo lo que aprendí para rehacerme por completo y mantener la cordura (Colección Especial), de Ángel Martín, comparte el relato personal de rehacerse. Cabello de ángel: si la vida te da calabazas..., de Esperanza Redondo Morales, lo plantea desde las calabazas del subtítulo y en 94 páginas.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408302926"
       ]
     }
   ],

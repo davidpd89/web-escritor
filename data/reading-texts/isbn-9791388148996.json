@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ray Martín Llanes firma Apoptosis, catalogada como narrativa contemporánea por Uno Editorial. Sus 472 páginas la colocan en el tramo largo para quien busca una novela extensa en castellano, con publicación fechada el 2026-11-16.",
+      "texto": "Ray Martín Llanes firma Apoptosis como narrativa contemporánea de 472 páginas. Esa extensión y un título de una sola palabra definen una novela larga, no un volumen de relatos breves.",
       "evidencias": [
         "autores",
         "titulo",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Uno Editorial publica Apoptosis en rústica de 472 páginas, la extensión más larga entre estas opciones impresas. Ray Martín Llanes firma esta edición en castellano de 2026-11-16, sin Kindle ni audiolibro.",
+      "evidencias": [
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
+        "autores",
         "idioma",
         "fecha_publicacion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Uno Editorial publica Apoptosis en tapa blanda, con 472 páginas en castellano. No figura otra encuadernación ni versión en Kindle o audiolibro entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "El cuarto de atrás: 42 (Colección Escolar de / Literatura), de Carmen Martín Gaite, se sitúa en un cuarto de atrás y en una colección escolar. Apoptosis se presenta con un solo término como título y sin colección en su nombre.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418245886"
       ]
     }
   ],

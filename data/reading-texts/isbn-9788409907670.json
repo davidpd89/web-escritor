@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de misterio interesados en historias relacionadas con la venganza y el olvido, los asuntos que anuncia el subtítulo. Encaja menos con quienes buscan una lectura centrada exclusivamente en las relaciones románticas o el humor.",
+      "texto": "Venganza y olvido se enfrentan en Rojo sobre negro, la novela de misterio de Fernando Lana Moliner. El conflicto se desarrolla en 364 páginas, con el subtítulo Entre la venganza y el olvido como clave de lectura.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura resulta adecuada para conservar el ejemplar y proteger sus 364 páginas durante el uso habitual. Su encuadernación favorece la lectura en casa y la incorporación a una biblioteca personal frente a la comodidad de transporte.",
+      "texto": "364 páginas en tapa dura componen la edición fechada el 2026-09-13 a nombre de Fernando Lana Moliner. Rojo sobre negro: Entre la venganza y el olvido consta solo en ese formato y en castellano.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "editorial",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crimen, Venganza Y Expiación: Novela Original... comparte la venganza como eje nombrado en el título. Rojo sobre negro: Entre la venganza y el olvido añade el olvido como polo contrario y se presenta en clave de misterio.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021292964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2af28aa548ebc558",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

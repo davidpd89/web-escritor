@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788426433381",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el yoga, el bienestar personal y la expresión de experiencias personales mediante el lenguaje del cómic. Su combinación de narrativa gráfica y autoayuda responde a un interés diferente del de quien busca exclusivamente un manual técnico de posturas.",
+      "texto": "Belén Segarra titula su obra Mi libro de yoga y Lumen la publica con 216 páginas. La clasificación en cómic y novela gráfica y en biografías y memorias marca su forma de acercarse al yoga.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lumen presenta Mi libro de yoga en tapa dura, con 216 páginas en castellano. La cubierta rígida aporta protección al conjunto de páginas gráficas durante la manipulación frecuente y permite conservar el ejemplar para sucesivas lecturas o entregarlo como regalo.",
+      "texto": "216 páginas en tapa dura publica Lumen para Mi libro de yoga, de Belén Segarra. La edición en castellano, clasificada en cómic y novela gráfica, biografías y memorias y nutrición y bienestar, se ofrece solo en tapa dura, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "categorias"
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almudena. Una biografía: Una biografía / A Biography, de Ana Jarén y Aroa Moreno Durán, se presenta expresamente como biografía. Belén Segarra pone en cambio el yoga en el centro del título de Mi libro de yoga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426426536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3acff1b88fb70130",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a5240116e21c6966",
+  "origen": "meta-web"
 }

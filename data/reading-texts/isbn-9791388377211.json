@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando Moliní y Alejandro Vallina detallan un método de cinco versiones para emplear inteligencias artificiales con criterio crítico en el ámbito universitario. Con 106 páginas, resulta útil para profesorado y alumnado que busquen una pauta probada en 39 asignaturas y 1199 estudiantes de la Universidad Autónoma de Madrid. Su formato de manual prioriza la aplicación docente frente al ensayo teórico extensivo.",
+      "texto": "Estudiantes que usan inteligencia artificial de manera crítica e innovadora son el destinatario del método de Fernando Moliní. Se aplicó en 39 asignaturas con 1199 estudiantes de la Universidad Autónoma de Madrid.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Aula Magna Proyecto Clave Mcgraw Hill ofrece tapa blanda y Kindle para Método para el uso innovador y crítico de las inteligencias artificiales. El impreso suma 106 páginas y recoge un método probado en versiones 1 a 5.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son los dos formatos disponibles para esta edición de 106 páginas de Aula Magna Proyecto Clave Mcgraw Hill. La obra figura en castellano bajo el ISBN 9791388377211. Quien trabaje en aula puede alternar el ejemplar en rústica con la versión Kindle.",
+      "modulo": "lecturas_afines",
+      "texto": "Asistentes de inteligencia artificial generativa en la universidad: diseño de experiencias educativas para activar el razonamiento también lleva la inteligencia artificial al ámbito universitario. Este método se diferencia por sus versiones 1 a 5 y su aplicación en 39 asignaturas.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788479916992"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a842b61587c0c987",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tamara Barinaga convierte la falta de hambre de Diego Calambre en el asunto del título, dentro de El equilibrio de Morfeo. Babidi-bú lo incluye en infantil y lo deja en 36 páginas. Su lector es un niño ante un cuento breve sobre Diego Calambre y la comida que no pide.",
+      "texto": "Diego nunca tiene hambre, está muy delgadito y de camino al cole se mete en un aprieto. Tamara Barinaga cuenta el suceso con rima, en una historia infantil sobre apetito y ayuda inesperada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Babidi-bú edita Diego Calambre nunca tiene hambre: 0 (El equilibrio de Morfeo) en tapa dura, con 36 páginas en castellano. Entre los formatos disponibles no hay tapa blanda ni Kindle. Queda, por tanto, ese álbum en tapa dura identificado por El equilibrio de Morfeo.",
+      "texto": "36 páginas en tapa dura forman Diego Calambre nunca tiene hambre, de Tamara Barinaga, publicado por Babidi-bú en El equilibrio de Morfeo. El título lo identifica con el n.º 0 y la historia, contada con rima, sigue a Diego de camino al cole. La edición en castellano tiene fecha editorial 2027-01-18.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo mirar un eclipse solar (LA CASITA ESDRUJULA), de Mariano Bettosini Déniz, es un título infantil de observación, sin un protagonista como Diego ni rima anunciada. Diego Calambre nunca tiene hambre se centra en un niño sin apetito camino del cole, mientras que Construye tu Dragón gigante en 3D (Aprender, jugar y descubrir) propone construir un dragón.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788428569293",
+        "isbn-9791388436888"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d30f2830f0407880",
+  "fuente_hash": "4635031f1465ff07",
   "origen": "meta-web"
 }

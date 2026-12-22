@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oriol Pàmies escribe Josefina (TEATRO CONTEMPORANEO) como texto teatral de 108 páginas. Josefina da nombre a la pieza y la colección TEATRO CONTEMPORANEO la sitúa en la dramaturgia actual.",
+      "texto": "Oriol Pàmies presenta Josefina dentro de TEATRO CONTEMPORANEO, en un volumen de 108 páginas. Quien lee teatro contemporáneo en ediciones breves encuentra aquí una pieza identificada por ese nombre propio.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Josefina (TEATRO CONTEMPORANEO), de Oriol Pàmies, consta con ISBN 9791387644741 en una sola presentación: tapa blanda de Uvedebe, fechada el 2026-06-10. Esa edición en castellano reúne el texto teatral en 108 páginas, sin una versión en tapa dura que la acompañe. Tampoco figuran Kindle ni audiolibro entre los formatos disponibles, así que Josefina se lee únicamente en ese impreso de TEATRO CONTEMPORANEO.",
+      "texto": "Josefina (TEATRO CONTEMPORANEO), de Oriol Pàmies, tiene en Uvedebe una edición fechada el 10 de junio de 2026, en castellano y con ISBN 9791387644741. El volumen suma 108 páginas y consta en tapa blanda. No se registran Kindle ni audiolibro entre los formatos disponibles, así que la opción de esta ficha es el impreso teatral breve. Editorial, fecha e ISBN permiten identificar esa edición concreta al comparar ofertas.",
       "evidencias": [
         "titulo",
         "autores",
-        "isbn13",
-        "formatos_disponibles",
         "editorial",
         "fecha_publicacion",
         "idioma",
+        "isbn13",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sainetes medievales. VOL.4 (TEATRO CONTEMPORANEO), de José Cedena, comparte colección con Josefina. La diferencia está en el título y el volumen: sainetes medievales frente a una pieza titulada Josefina, de Oriol Pàmies.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387644673"
       ]
     }
   ],

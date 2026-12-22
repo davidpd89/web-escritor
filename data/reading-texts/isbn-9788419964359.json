@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio Garber firma U.N.I.: 46, un libro juvenil que combina misterio y ciencia ficción en 264 páginas. Menoscuarto Ediciones lo publica con el 46 integrado en el título, un dato que lo distingue dentro del catálogo. La mezcla de misterio y ciencia ficción marca la elección frente a una novela juvenil solo de misterio.",
+      "texto": "U.N.I.: 46, de Antonio Garber, pertenece a la ciencia ficción juvenil con elementos de misterio. Su clasificación editorial también la relaciona con la narrativa contemporánea, por lo que reúne varias líneas de ficción. El título incorpora la identificación 46 y la obra está publicada por Menoscuarto Ediciones.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "264 páginas en tapa blanda es la edición de Menoscuarto Ediciones para U.N.I.: 46. El libro de Antonio Garber en castellano no añade Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "U.N.I.: 46 tiene 264 páginas en tapa blanda. Menoscuarto Ediciones publica esta edición de Antonio Garber en castellano, con fecha editorial de 2025-05-26. El volumen mantiene la identificación 46 en su título.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gijón 2085: 47, de Rubén González Tuero, comparte con U.N.I.: 46 la combinación de ciencia ficción y misterio. La diferencia está en la referencia que presenta cada título: Gijón 2085 sitúa su propuesta en una ciudad y un año concretos, mientras que U.N.I. utiliza una denominación abreviada. Ambas obras pertenecen al ámbito de la ficción especulativa.",
+      "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419964373"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "60f11ef5d0565527",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

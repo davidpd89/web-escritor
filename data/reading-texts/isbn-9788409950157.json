@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía épica que buscan magia élfica, conflictos entre reinos y una relación amorosa prohibida. La combinación de fantasía y romance sitúa ambos elementos en el centro de la propuesta. Por su planteamiento, encaja menos con quienes prefieren historias románticas sin elementos fantásticos.",
+      "texto": "Garima, sanadora unida al bosque, encuentra agonizando a un guerrero de los elfos oscuros. Saraida McSenroig cruza ese encuentro con Díanel, príncipe del Reino de Niebra, y un amor prohibido entre reinos enfrentados.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El Corazón de Shedar, artefacto mágico de destrucción, pone en marcha la misión de Díanel en territorio de los elfos de la luz. Intrigas, traiciones y criaturas fantásticas acompañan la guerra entre ambos mundos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta novela de 423 páginas. Permite leer una historia extensa en papel sin el peso añadido de una encuadernación rígida. La edición de Regaliza está publicada en castellano y reúne la obra en un único volumen físico.",
+      "texto": "Regaliza publica la novela de Saraida McSenroig en tapa blanda, con 423 páginas. Ese volumen contiene la historia de Garima y Díanel entre el Reino de Niebra y los elfos de la luz.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
+        "autores",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde duermen las sombras cruza dimensiones en un entorno contemporáneo, según su presentación. Garima y Díanel, en cambio, se mueven entre elfos luminosos, el Reino de Niebra y la búsqueda del Corazón de Shedar.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0726c990fa33e163",
-  "origen": "copilot-web"
+  "fuente_hash": "a3d9b926ee2cde26",
+  "origen": "meta-web"
 }

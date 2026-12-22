@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos breves de Ascensión Badiola para leer entre trayectos, tal como sugiere Historias para escuchar en el metro. No encaja con quien espera una novela larga o un ensayo, porque la obra está incluida en relatos y consta de 341 páginas repartidas en historias.",
+      "texto": "Ascensión Badiola reúne relatos bajo el título Historias para escuchar en el metro. La referencia al metro y la estructura de relatos orientan la lectura hacia piezas separadas, no hacia una sola trama continuada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 341 páginas de Historias para escuchar en el metro se llevan como libro físico para el trayecto. En Kindle, el mismo texto de Autor-editor se lleva entero en el móvil sin añadir volumen.",
+      "texto": "Historias para escuchar en el metro suma 341 páginas en tapa blanda de Autor-editor y también figura en Kindle. La elección queda entre ese volumen impreso y la edición Kindle del mismo título.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de navidad: Relatos de España e Hispanoamérica desde el S.XIX hasta hoy (NARRATIVA) reúne a Pilar Adón, Gustavo Martín Garzo y Luis Mateo Díez en torno a la Navidad. Historias para escuchar en el metro es obra de Ascensión Badiola y ordena sus relatos con la referencia al metro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387618308"
       ]
     }
   ],

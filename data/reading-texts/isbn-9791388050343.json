@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gallo Valentín y la bufanda de Delia presenta a Valentín y a Delia en la colección Chanquetes. Es un libro infantil breve, de Enzo Cartisano Cantó, con un animal y una bufanda como ejes.",
+      "texto": "El gallo Valentín y la bufanda de Delia: 0 (Chanquetes), de Enzo Cartisano Cantó, pertenece a la literatura infantil y presenta en su título al gallo Valentín y a Delia. La referencia 0 (Chanquetes) identifica su vinculación con esa colección. Sus 36 páginas sitúan la obra entre las lecturas infantiles breves.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "36 páginas en tapa dura tiene El gallo Valentín y la bufanda de Delia: 0 (Chanquetes), de Enzo Cartisano Cantó. Babidi-bú lo publicó en castellano el 9 de marzo de 2026 dentro de Chanquetes. Los formatos disponibles recogen solo esa tapa dura de 36 páginas.",
+      "texto": "Babidi-bú publica El gallo Valentín y la bufanda de Delia: 0 (Chanquetes) en tapa dura, con 36 páginas en castellano. La edición está fechada el 2026-03-09. El volumen conserva la identificación Chanquetes y el número 0 en su título.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "autores",
         "editorial",
-        "sinopsis_editorial"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Dónde está mi lápiz amarillo? (ALBUMES ILUSTRADOS) comparte el formato breve infantil, aunque gira en torno a un lápiz amarillo. El abuelo jovencito: 0 (Suricatos 10.0) se diferencia porque su protagonista anunciado es un abuelo.",
+      "texto": "¿Dónde está mi lápiz amarillo? (ALBUMES ILUSTRADOS), de Lucía Rovira, comparte con El gallo Valentín y la bufanda de Delia: 0 (Chanquetes) el interés por un objeto cotidiano presente en el título. La primera plantea una pregunta sobre un lápiz, mientras que la obra de Enzo Cartisano Cantó relaciona una bufanda con el gallo Valentín y Delia. Ambas se sitúan en el ámbito de las lecturas infantiles.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388310355",
         "isbn-9788426149725"
       ]
     }
@@ -39,5 +42,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "eaa92d784796de19",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

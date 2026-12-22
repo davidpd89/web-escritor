@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Virginia Llera firma Las aeronautas, incluido en aventuras, narrativa contemporánea y novela histórica por Suma de Letras. Las 376 páginas en castellano marcan una novela de extensión media dentro de ese cruce.",
+      "texto": "Virginia Llera firma Las aeronautas, novela histórica de 376 páginas publicada por Suma de Letras. El título pone a las aeronautas en primer plano dentro de una narración de aventuras e historia.",
       "evidencias": [
         "autores",
         "titulo",
-        "sinopsis_editorial",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Suma de Letras lo publica en tapa blanda y en Kindle. El impreso citado suma 376 páginas.",
+      "texto": "376 páginas tiene el ejemplar en tapa blanda de Las aeronautas, publicado por Suma de Letras el 28 de mayo de 2026 en castellano. Kindle es la alternativa digital de la novela de Virginia Llera; audiolibro no figura y el ISBN impreso es 9788410257009.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El botín, de Tania James, figura junto a Las aeronautas en el catálogo afín. La diferencia visible está en el asunto que anuncia cada título: las aeronautas de Virginia Llera frente al botín de Tania James.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410340268"
       ]
     }
   ],

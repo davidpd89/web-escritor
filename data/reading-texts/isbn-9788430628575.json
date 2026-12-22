@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere distinguir qué es la mala filosofía y cómo prevenirla desde un enfoque de ensayo y filosofía. No encaja con quien busca novela o relato histórico, porque Pensamiento mediocre: Qué es la mala filosofía y cómo prevenirla es un ensayo de Óscar Teixidó de 256 páginas.",
+      "texto": "Óscar Teixidó pregunta en Pensamiento mediocre: Qué es la mala filosofía y cómo prevenirla qué define la mala filosofía. El subtítulo añade cómo prevenirla, eje práctico del ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 256 páginas de la edición de Taurus aguantan bien la anotación al margen. En Kindle, el mismo contenido de Óscar Teixidó ocupa menos sitio y permite consultar definiciones y referencias mientras se lee.",
+      "texto": "Taurus publica Pensamiento mediocre: Qué es la mala filosofía y cómo prevenirla en tapa blanda, con 256 páginas en castellano. Kindle consta como alternativa digital; no aparece audiolibro.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Infocracia: La digitalización y la crisis de la democracia (Pensamiento), de Byung-Chul Han, pone el acento en la digitalización. Óscar Teixidó, en cambio, nombra la mala filosofía como problema central.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430624898"
       ]
     }
   ],

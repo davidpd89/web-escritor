@@ -1,47 +1,45 @@
 {
   "id": "isbn-9789875721005",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bailey Nomi centra Milo y Sticho: El muñeco que aprendía a sentir en un muñeco que aprende a sentir. Está clasificado en fantasía y relatos, con 148 páginas.",
+      "texto": "Bailey Nomi presenta a Milo y Sticho: El muñeco que aprendía a sentir en un relato infantil de fantasía. Sus 148 páginas superan el álbum ilustrado breve y piden lectura continuada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "148 páginas en rústica componen la edición en castellano de Universitas - Editorial Científica Universitaria, fechada el 12 de marzo de 2026. Milo y Sticho: El muñeco que aprendía a sentir, de Bailey Nomi, aparece únicamente en ese formato impreso. Su ISBN es 9789875721005.",
+      "texto": "Milo y Sticho: El muñeco que aprendía a sentir, de Bailey Nomi, sale con Universitas - Editorial Científica Universitaria el 2026-03-12 en tapa blanda. Son 148 páginas en castellano, más que un álbum infantil breve. El único formato recogido es Tapa blanda para esta historia del muñeco.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "isbn13"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Inanna: Del mito sumerio a la conciencia de silicio, de Bailey Nomi, comparte autora, pero su título apunta al mito sumerio frente al muñeco de Milo y Sticho: El muñeco que aprendía a sentir. Cuentos de Khrandilhah I, de Jose Bau, también se presenta como cuentos.",
+      "texto": "En comparación con Inanna: Del mito sumerio a la conciencia de silicio, de Bailey Nomi, Milo y Sticho: El muñeco que aprendía a sentir se centra en un muñeco que aprende a sentir. El otro título anuncia en cambio un recorrido del mito sumerio a la conciencia de silicio.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789875721807",
-        "isbn-9781409232148"
+        "isbn-9789875721807"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8616fcf8b5202820",
+  "fuente_hash": "bc570185976bc112",
   "origen": "meta-web"
 }

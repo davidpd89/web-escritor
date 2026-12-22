@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410870734",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien estudia bioquímica y necesita un manual de referencia en castellano; con 672 páginas, es material de estudio sostenido y no lectura ligera. Quien busque divulgación breve o un texto sin enfoque de ciencia quedará fuera de lo que propone LIR. Bioquímica (Lippincott Illustrated Reviews Series).",
+      "texto": "Bioquímica es la materia de LIR. Bioquímica (Lippincott Illustrated Reviews Series), con Emine Ercikan Abali y Susan D. Cline entre sus autoras. Sus 672 páginas corresponden a manuales y formación.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, LIR. Bioquímica (Lippincott Illustrated Reviews Series) ofrece 672 páginas para subrayar y llevar a clase, editado por Lippincott Williams & Wilkins. En Kindle, ese mismo contenido se lleva entero en el móvil para consulta rápida sin cargar el volumen físico.",
+      "texto": "Lippincott Williams & Wilkins publica 672 páginas en tapa blanda y también Kindle. Ambas opciones corresponden a LIR. Bioquímica (Lippincott Illustrated Reviews Series).",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "LIR. Microbiología (Lippincott Illustrated Reviews Series) comparte serie con LIR. Bioquímica (Lippincott Illustrated Reviews Series). La diferencia visible está en la materia: microbiología frente a bioquímica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410871090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3682cfa884aa5cfe",
+  "fuente_hash": "5ba81d771feb8928",
   "origen": "meta-web"
 }

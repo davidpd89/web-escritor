@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que quieran los tres primeros volúmenes reunidos de Hachikawa Kyuu. No encaja con quien busca novela en prosa o un volumen único suelto.",
+      "texto": "PACK PROMOCIONAL 'Los Últimos Doctores' Vol.1-3, de Hachikawa Kyuu, reúne tres volúmenes de cómic y novela gráfica en un solo pack. Kibook Ediciones suma 560 páginas en esa agrupación Vol.1-3.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda y reúne 560 páginas de Kibook Ediciones en castellano. Al ser PACK PROMOCIONAL 'Los Últimos Doctores' Vol.1-3, permite tener los Vol.1-3 seguidos sin comprar tomo a tomo y compartir el mismo tamaño y encuadernación en la estantería.",
+      "texto": "560 páginas en tapa blanda contienen Vol.1-3 de PACK PROMOCIONAL 'Los Últimos Doctores' Vol.1-3 en Kibook Ediciones. La fecha editorial es 2026-09-17 y no figuran Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "editorial",
-        "idioma",
         "formatos_disponibles",
-        "formato_edicion"
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bastard vol.1, de Carnby Kim y Youngchan Hwang, comparte formato de volumen de cómic con PACK PROMOCIONAL 'Los Últimos Doctores' Vol.1-3. Uno es un vol.1 suelto; el otro agrupa Vol.1-3 de Hachikawa Kyuu.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399071337"
       ]
     }
   ],

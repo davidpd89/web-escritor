@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La octava planta, de Ricardo Romero Piqueras, se clasifica como narrativa contemporánea, con una referencia adicional a la historia en su presentación editorial. El título identifica una planta concreta como elemento de la obra, aunque no determina por sí mismo el escenario ni el conflicto. Su extensión es de 320 páginas.",
+      "texto": "La octava planta, de Ricardo Romero Piqueras, pertenece a la narrativa contemporánea y figura también vinculada a la historia en su clasificación editorial. El título sitúa una planta concreta como referencia de la obra, publicada por Edin — Editores Independientes.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La octava planta, de Ricardo Romero Piqueras, cuenta con 320 páginas y una encuadernación de tapa blanda. Edin — Editores Independientes publica esta versión en castellano, clasificada como narrativa contemporánea. El volumen corresponde a la edición impresa identificada por ese sello editorial.",
+      "texto": "La octava planta tiene 320 páginas en tapa blanda, en una edición en castellano de Edin — Editores Independientes. El volumen de Ricardo Romero Piqueras está fechado en diciembre de 2026 y pertenece a la narrativa contemporánea.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
         "idioma",
+        "editorial",
+        "autores",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El amor es una mierda comparte con La octava planta su vinculación con la ficción narrativa, aunque los títulos presentan referencias diferentes. El primero anuncia un asunto sentimental desde una expresión directa, mientras que La octava planta, de Ricardo Romero Piqueras, utiliza una localización dentro de un edificio como elemento de identificación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399237191"
       ]
     }
   ],

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diego Agrimbau recibe al lector en pandemonia, el lugar que da nombre a Bienvenidos a pandemonia. Grafito Editorial firma una propuesta breve, de 80 páginas, centrada en esa llegada.",
+      "texto": "La fantasía y el humor se combinan en Bienvenidos a pandemonia, un cómic de Diego Agrimbau. Sus 80 páginas sitúan la obra entre las narraciones gráficas breves del catálogo, con una propuesta identificada por esos dos componentes temáticos.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "80 páginas en tapa blanda componen la edición de Grafito Editorial. No hay otro formato disponible para Bienvenidos a pandemonia.",
+      "texto": "Grafito Editorial presenta Bienvenidos a pandemonia en un volumen de 80 páginas con encuadernación en tapa blanda. La edición está en castellano y corresponde al cómic firmado por Diego Agrimbau, clasificado dentro de la fantasía, el humor y la novela gráfica.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán, ofrece otro título relacionado con elementos fantásticos y un componente humorístico sugerido por su nombre. Bienvenidos a pandemonia comparte esa combinación de fantasía y humor, pero se presenta como una obra de Diego Agrimbau de 80 páginas, sin la numeración de entrega que aparece en el título de Sergio Sánchez Morán.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f7d87086b646faaa",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

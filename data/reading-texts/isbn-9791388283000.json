@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vital alsar: Una vida de aventuras de Andrea Ballesteros encaja con lectores de biografías y memorias en formato corto, con 44 páginas en tapa dura. Quien busque novela extensa para adultos no lo encuentra aquí, porque la propuesta es de perfil infantil y juvenil y de recorrido vital.",
+      "texto": "Vital alsar centra esta vida de aventuras escrita por Andrea Ballesteros. Sus 44 páginas y su presencia en infantil y juvenil lo acercan a lectores jóvenes interesados en biografías.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Vital alsar: Una vida de aventuras suma 44 páginas con cubierta rígida que resiste el uso infantil y el regalo. El formato permite lectura compartida y manejo repetido sin doblar puntas.",
+      "texto": "Editorial Gusanillo publica Vital alsar: Una vida de aventuras, de Andrea Ballesteros, en tapa dura. Son 44 páginas en castellano, con fecha 2026-09-16, para un título clasificado en biografías y memorias e infantil y juvenil. No hay tapa blanda ni versión digital. La elección se limita a ese álbum impreso breve.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viaje de Ousman (Baobab), de Ousman Umar, Cristina Bueno, también pone un nombre propio al frente. Vital alsar: Una vida de aventuras anuncia una vida completa, mientras El viaje de Ousman (Baobab) anuncia un viaje.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408316701"
       ]
     }
   ],

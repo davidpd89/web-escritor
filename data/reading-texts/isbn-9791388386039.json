@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El archivo de Antonio Fernández Molina constituye el centro de Llegan cartas: Archivo Antonio Fernández Molina, de Chus Tudelilla. Su carácter documental interesa a lectores adultos que buscan aproximarse a una figura concreta mediante materiales de archivo, dentro del ámbito de la memoria biográfica y la historia.",
+      "texto": "Archivo Antonio Fernández Molina es el subtítulo de Llegan cartas, de Chus Tudelilla. Quien consulta biografías y memorias a partir de cartas y de un archivo personal tiene aquí un volumen de 718 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 718 páginas de Llegan cartas: Archivo Antonio Fernández Molina se presentan en tapa blanda. Pregunta Ediciones publica este volumen en castellano, con el ISBN 9791388386039, en una edición dedicada al archivo de Antonio Fernández Molina.",
+      "texto": "718 páginas en tapa blanda suma Llegan cartas: Archivo Antonio Fernández Molina, de Chus Tudelilla. Pregunta Ediciones publica en castellano este libro de biografías y memorias e historia, fechado el 2026-09-25. El archivo de Antonio Fernández Molina queda reunido en ese volumen en tapa blanda.",
       "evidencias": [
         "numero_paginas",
-        "titulo",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "idioma",
-        "isbn13"
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas De Abelardo Y Eloisa..., de Pere Abelard, también pone las cartas en el título. Llegan cartas: Archivo Antonio Fernández Molina se diferencia porque se vincula al archivo de Antonio Fernández Molina.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021171139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e96f8de8b8f57eaa",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

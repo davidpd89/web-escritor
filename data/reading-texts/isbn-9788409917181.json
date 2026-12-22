@@ -4,27 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aldo Urbano firma La Revuelta de los Pillos como cómic y novela gráfica vinculada también a arte y diseño. Sus 224 páginas lo sitúan como obra gráfica extensa, sin numeración de serie en el título.",
+      "texto": "La Revuelta de los Pillos, de Aldo Urbano, se orienta a quienes siguen obras ilustradas que combinan historieta y atención visual. Como Ediciones lo edita con 224 páginas y fecha 2026-10-15.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Como Ediciones publica 224 páginas en tapa blanda. No consta tapa dura, Kindle ni audiolibro para La Revuelta de los Pillos.",
+      "texto": "La Revuelta de los Pillos, de Aldo Urbano, reúne 224 páginas en una edición impresa de tapa blanda registrada bajo el ISBN 9788409917181. Como Ediciones publica este título en castellano, identificado en la ficha como Tapa blanda · Como Ediciones, con fecha del 2026-10-15. No constan ediciones alternativas en tapa dura, formato digital ni audiolibro dentro del catálogo para esta obra.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "editorial",
+        "idioma",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Insurrección (MEMORIA GRAFICA), de Jordi Peidro, comparte el formato gráfico con La Revuelta de los Pillos, aunque este último reúne 224 páginas bajo Como Ediciones. Conviértete en mi estrella: Un retelling del Fantasma de la Ópera (MAEVARed), de Victoria Grace Elliott, se aparta del planteamiento de Aldo Urbano al apoyarse en una relectura literaria.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387664985",
+        "isbn-9788412835694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "256c61ab1bf2e4c5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

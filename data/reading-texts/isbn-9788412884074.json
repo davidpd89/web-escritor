@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "David Sims \"The Hamster Becomes the Problem\" pertenece al ámbito del arte y el diseño y está firmado por David Sims. El título combina el nombre del autor con la expresión inglesa The Hamster Becomes the Problem, que identifica esta publicación. Su planteamiento editorial corresponde a una obra artística individual.",
+      "texto": "David Sims \"The Hamster Becomes the Problem\" pertenece al ámbito del arte y el diseño. David Sims firma esta publicación de 208 páginas, cuyo título incorpora la expresión The Hamster Becomes the Problem. The MOP Books presenta el volumen dentro de su catálogo editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 208 páginas de David Sims \"The Hamster Becomes the Problem\" se presentan en tapa blanda. The MOP Books publica esta edición de David Sims en castellano, con fecha del 17 de noviembre de 2026. El volumen conserva el título inglés de la obra dentro de su denominación editorial.",
+      "texto": "The MOP Books publica David Sims \"The Hamster Becomes the Problem\" en tapa blanda, con 208 páginas. La edición está identificada como publicación en castellano y tiene el ISBN 9788412884074. Su fecha editorial es el 17 de noviembre de 2026.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "autores",
         "idioma",
+        "isbn13",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gaudí en la Catedral de Palma permite comparar otra publicación de arte con David Sims \"The Hamster Becomes the Problem\". La obra de David Barro López y Fernando Gómez de la Cuesta identifica a Gaudí y la Catedral de Palma como asunto concreto; David Sims presenta una publicación bajo su propio nombre y un título en inglés. La diferencia comprobable está entre un tema arquitectónico localizado y una obra identificada mediante el nombre de su autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418192296"
       ]
     }
   ],

@@ -4,28 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antioquía da título y escenario anunciado a Un extraño en Antioquía, de José López Martínez. La editorial lo incluye en novela histórica y narrativa contemporánea, con una extensión propia de novela larga.",
+      "texto": "Un extraño en Antioquía sigue la transformación de una familia y su patrimonio a través de distintas etapas de la historia española. José López Martínez utiliza La Jarocha y Jaraíz de las Minas para mostrar cómo la Guerra Civil, el franquismo y la Transición modifican las relaciones familiares, las jerarquías sociales y las posibilidades económicas.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La estructura circular de Un extraño en Antioquía articula una saga familiar alrededor de una finca y un pueblo. Hilaria interviene en la formación de una dinastía, mientras Carmen, Micaela y Alicia muestran distintas respuestas a las obligaciones familiares. Pepín representa el conflicto entre la herencia recibida y la modernidad, asociado al significado simbólico de Antioquía.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "580 páginas en tapa blanda publica Universo de Letras para Un extraño en Antioquía. Es el único formato disponible, en castellano.",
+      "texto": "Las 580 páginas de Un extraño en Antioquía se presentan en tapa blanda, en una edición en castellano de Universo de Letras. El volumen de José López Martínez reúne una saga familiar que atraviesa la Guerra Civil, la mecanización del campo y la Transición, con La Jarocha como uno de sus espacios centrales.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "titulo",
-        "idioma"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sombra del odio y Un extraño en Antioquía relacionan la Guerra Civil con las consecuencias que los acontecimientos históricos tienen sobre las familias. La primera sigue a Alfonso Perea, médico de Cazorla, desde 1936; José López Martínez amplía el recorrido histórico hasta la Transición y sitúa los conflictos de herencia, poder y modernización alrededor de La Jarocha.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399232462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03716571a76b886f",
-  "origen": "meta-web"
+  "fuente_hash": "6ce546e364ff74c2",
+  "origen": "copilot-web"
 }

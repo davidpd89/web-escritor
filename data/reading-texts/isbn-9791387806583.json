@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bilbao al amanecer da título a los poemas de Joseba Sasía Muñoz en un libro de 94 páginas. Quien busca poesía ligada a Bilbao y a la primera luz del día encuentra esa referencia concreta en el título. Editorial Poesía Eres Tú lo publica en castellano, en una extensión breve frente a un poemario extenso.",
+      "texto": "Amanecer en Bilbao, de Joseba Sasía Muñoz, se dirige a lectores de poesía interesados en una obra cuyo título sitúa Bilbao como referencia geográfica. La imagen del amanecer introduce un momento concreto del día asociado a esa ciudad. Editorial Poesía Eres Tú publica el libro en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
         "editorial",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Poesía Eres Tú publica Amanecer en Bilbao en tapa blanda, con 94 páginas en castellano. Es el único formato presente en esta ficha.",
+      "texto": "Amanecer en Bilbao se presenta en tapa blanda, con 94 páginas en castellano. La edición figura bajo el sello Poesia Eres TU y tiene fecha de publicación del 14 de diciembre de 2026. El volumen corresponde a la obra poética de Joseba Sasía Muñoz.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El naranjal, de Jerónimo Muñoz Palma, pone una imagen vegetal en el título frente al amanecer urbano de Bilbao. Magma, de Demetrio Fernández Muñoz, se diferencia por una sola palabra breve y sin lugar nombrado.",
+      "texto": "El naranjal, de Jerónimo Muñoz Palma, permite comparar Amanecer en Bilbao con otra obra poética cuyo título parte de una imagen concreta. El primero remite a un espacio vegetal; el segundo combina una ciudad, Bilbao, con un momento del día. Adivinanza, de Juan Carlos Suñén García-Vaquero, añade una referencia cuyo título apunta hacia el enigma, frente a la localización explícita de Amanecer en Bilbao.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781300575740",
-        "isbn-9791387504403"
+        "isbn-9788409964246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6a045f16358449fc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

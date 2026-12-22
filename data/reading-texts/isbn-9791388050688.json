@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuel, el veraz abre DIEZ SURICATOS con el 0 en el título, dentro del catálogo infantil de Babidi-bú. Alfredo García Gregorio firma una historia de 164 páginas clasificada también en autoayuda y tiempo libre. Esa combinación sitúa el libro entre lo infantil y lo formativo que anuncia el adjetivo veraz.",
+      "texto": "Manuel, el veraz abre la referencia DIEZ SURICATOS con el número 0 en el título, de Alfredo García Gregorio. Babidi-bú lo incluye en infantil, con 164 páginas protagonizadas por Manuel.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "sinopsis_editorial",
         "autores",
+        "editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Babidi-bú imprime las 164 páginas de Manuel, el veraz en tapa blanda y en castellano. La edición de Alfredo García Gregorio lleva fecha de 1 de junio de 2026. Esa es la única presentación entre los formatos disponibles.",
+      "texto": "Babidi-bú edita Manuel, el veraz: 0 (DIEZ SURICATOS) en tapa blanda de 164 páginas. Es el único formato disponible para este título.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "sinopsis_editorial",
-        "autores"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Martín y la gota mágica (OCHO SURICATOS), de Ariadna Rodríguez Collmalivern, comparte la referencia a los suricatos en el título. Manuel, el veraz se distingue por DIEZ SURICATOS y por el rasgo de veraz aplicado a Manuel.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388436376"
       ]
     }
   ],

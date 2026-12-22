@@ -4,32 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vástago (FICCIÓN), de James Islington, pertenece a la ciencia ficción y también aparece vinculado al misterio y al thriller. Esta combinación sitúa la obra en la ficción especulativa con componentes de intriga, dentro de una publicación de 288 páginas de Editorial Hidra.",
+      "texto": "James Islington aparece como autor de Vástago (FICCIÓN), clasificado por la editorial en ciencia ficción. Con 288 páginas, su extensión lo sitúa como novela de un solo volumen en esta ficha.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 288 páginas de Vástago (FICCIÓN) están encuadernadas en tapa dura. Editorial Hidra publica esta edición de James Islington en castellano, con el ISBN 9791388204203 como referencia bibliográfica del volumen.",
+      "texto": "288 páginas en tapa dura dan cuerpo a Vástago (FICCIÓN), de James Islington, en Editorial Hidra. La fecha editorial es 2026-09-28 y los formatos disponibles no añaden Kindle ni audiolibro a esa edición en castellano.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
+        "titulo",
         "autores",
-        "idioma",
-        "isbn13"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animales difíciles: La Humanidad está en juego: 4 (Novela), de Rosa Montero, comparte el terreno de la ficción especulativa que sugiere su subtítulo. Vástago (FICCIÓN), de James Islington, no se presenta como entrega numerada, a diferencia del 4 de ese título afín.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788432249280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4d0931447a27b546",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

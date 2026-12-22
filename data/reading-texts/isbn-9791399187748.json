@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Infertilidad, pérdida y superación del ideal femenino articulan el testimonio de Livia Mirón en Perfecta: Infertilidad, pérdida y superación del ideal femenino (Decir). El volumen se inscribe en la vertiente biográfica y memorialística publicada por Rosita y Amparo Editores.",
+      "texto": "Infertilidad, pérdida y superación del ideal femenino son los tres ejes de Perfecta, de Livia Mirón. Quien lee biografías y memorias sobre esos asuntos encuentra aquí un relato de 256 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rosita y Amparo Editores publica esta obra en castellano con 256 páginas y encuadernación de tapa blanda. La ficha registra exclusivamente ese soporte físico, fechado el 2026-10-05 bajo el ISBN 9791399187748.",
+      "texto": "256 páginas en tapa blanda forman Perfecta: Infertilidad, pérdida y superación del ideal femenino (Decir), de Livia Mirón. Rosita y Amparo Editores publica en castellano este libro de biografías y memorias, fechado el 2026-10-05. Decir figura entre paréntesis en el título de esta edición.",
       "evidencias": [
-        "editorial",
-        "idioma",
         "numero_paginas",
         "formatos_disponibles",
-        "fecha_publicacion",
-        "isbn13"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El convento: Cómo fui y volví del infierno (Testimonios de vida), de Kamila González, también se presenta desde una experiencia personal. Perfecta se diferencia porque su subtítulo nombra la infertilidad, la pérdida y el ideal femenino.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388220036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "76eccc302c9da4f5",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

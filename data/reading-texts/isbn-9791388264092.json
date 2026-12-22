@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y narrativa contemporánea que buscan una historia articulada en torno a una desaparición, como indica el título La desaparición de Andrea. No encaja con quien necesita un manual corto o un ensayo de actualidad, por su extensión y su registro narrativo.",
+      "texto": "La desaparición de Andrea, de Jim Ballarin, figura entre la novela histórica y la narrativa contemporánea. Imperium Ediciones presenta una obra de 370 páginas cuya clasificación combina ambos ámbitos narrativos, sin establecer una pertenencia a una serie en el título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está listado en tapa blanda, con 370 páginas de Imperium Ediciones. Ese formato aligera el volumen para lectura continua y permite llevarlo sin abultar la bolsa.",
+      "texto": "Imperium Ediciones publica La desaparición de Andrea en tapa blanda, con 370 páginas en castellano. Esta presentación corresponde al ISBN 9791388264092 y tiene fecha editorial del 20 de noviembre de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La esclava de Judit: 12 (La Cervantina) y La desaparición de Andrea figuran como lecturas relacionadas dentro del catálogo. El título de René Vázquez Díaz identifica una entrega numerada de La Cervantina, mientras que el de Jim Ballarin se presenta como novela histórica y narrativa contemporánea sin numeración de serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410122604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "759e35f96e45d94e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

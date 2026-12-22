@@ -4,31 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Como vuela el cuervo ofrece un ensayo breve de 155 páginas escrito por Enrique Armenteros Caballero. Encaja con quienes prefieren textos concisos en castellano dentro de la no ficción.",
+      "texto": "Como vuela el cuervo, de Enrique Armenteros Caballero, está clasificado como ensayo. Ediciones Teoclímeno publica este título de 155 páginas dentro de su oferta de no ficción, con una extensión delimitada y una presentación editorial en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
         "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son las opciones de Como vuela el cuervo, con 155 páginas en la edición impresa de Ediciones Teoclímeno. El registro corresponde a la publicación del 2026-11-27 en castellano.",
+      "texto": "Como vuela el cuervo puede adquirirse en tapa blanda o Kindle. La edición impresa de Ediciones Teoclímeno contiene 155 páginas en castellano y se identifica mediante el ISBN 9788409949199. Su fecha de publicación es el 27 de noviembre de 2026.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "533 días: 103 (El Ojo del Tiempo), de Cees Nooteboom, aparece entre las lecturas relacionadas con Como vuela el cuervo, de Enrique Armenteros Caballero. El primero identifica una colección y un número de entrega en su título; el segundo se presenta como un ensayo independiente de 155 páginas publicado por Ediciones Teoclímeno.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417308216"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "789ad433be00ff16",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

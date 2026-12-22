@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sangre de herejes se dirige a lectores que buscan combinar la ambientación histórica con el misterio y las aventuras. Su planteamiento se ajusta menos a quienes prefieren una lectura exclusivamente documental sobre el pasado o buscan ficción histórica sin elementos de intriga.",
+      "texto": "Sangre de herejes, de Elena Ojer Armendariz, reúne novela histórica, misterio y aventuras en una misma trama. Quien busca un enigma situado en el pasado encuentra aquí esa combinación, con el título señalando el conflicto religioso como eje.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite leer sus 258 páginas en papel sin recurrir a una encuadernación rígida. Resulta práctica para repartir la lectura en varias sesiones, utilizar un marcapáginas y conservar anotaciones durante el avance de la historia.",
+      "texto": "258 páginas componen el volumen en tapa blanda publicado por Elena Ojer Armendariz. No hay Kindle ni audiolibro entre los formatos disponibles, así que la elección se reduce a ese impreso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a El enigma del retrato, comparte el planteamiento de un enigma por resolver; frente a El espía de Gibraltar (Novela histórica), el acento del título recae en los herejes y no en un espía. Esa diferencia marca si el interés está en la persecución religiosa o en el espionaje.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409953790",
+        "isbn-9788425374425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a60ba33673fd3f6c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

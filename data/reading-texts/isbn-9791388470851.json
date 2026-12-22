@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vinculado a la vía de circunvalación madrileña desde su propio título, Escrito en la M-20 de Alberto Sánchez se inscribe en biografías y memorias. Editorial Autografía lo publicó en castellano en diciembre de 2026 con 156 páginas.",
+      "texto": "M-20 es la referencia que Alberto Sánchez coloca en el título de Escrito en la M-20, dentro de biografías y memorias. Editorial Autografía lo publicó el 2 de diciembre de 2026 en castellano, con 156 páginas. Esa extensión y ese anclaje concreto lo separan de una autobiografía extensa de toda una vida.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "editorial",
-        "idioma",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editado en Tapa blanda · Editorial Autografía con 156 páginas e ISBN 9791388470851, es el único formato de Escrito en la M-20 en español. No se contemplan ediciones alternativas en tapa dura, lectura digital ni audiolibro.",
+      "texto": "Editorial Autografía presenta Escrito en la M-20 en tapa blanda, con fecha del 2 de diciembre de 2026. El volumen de Alberto Sánchez suma 156 páginas en castellano. No se ofrece en tapa dura, Kindle ni audiolibro según los formatos disponibles.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "isbn13",
+        "editorial",
         "titulo",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La memoria que nos tocaba comparte con Escrito en la M-20 el interés por la memoria personal. La diferencia está en el anclaje: aquel título habla de una memoria que tocaba, en plural implícito, y este nombra la M-20. Alberto Sánchez firma además un volumen de 156 páginas en biografías y memorias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388470714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c9e94f5b70c294be",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

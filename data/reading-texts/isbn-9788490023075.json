@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La poesía breve en castellano de Raúl Kosztandi encaja con lectores que buscan un volumen contenido, de 76 páginas. Fumar mata: 899 reúne piezas en un formato reducido publicado por Hiperión.",
+      "texto": "Fumar mata: 899, de Raúl Kosztandi, pertenece a la poesía y utiliza una advertencia sobre el tabaco como título. La obra se presenta dentro de una publicación poética de extensión breve, identificada con el número 899.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 76 páginas en castellano bajo el sello Ediciones Hiperión SL. La edición de Fumar mata: 899 mantiene una encuadernación flexible y sin alternativas digitales en el catálogo.",
+      "texto": "Fumar mata: 899, de Raúl Kosztandi, se presenta en tapa blanda, con 76 páginas dedicadas a una obra clasificada como poesía. Hiperión publica esta edición en castellano, con fecha editorial del 2026-12-01. El volumen lleva el ISBN 9788490023075 y el número 899 forma parte de su identificación editorial, dos datos que permiten distinguir esta publicación de otros títulos poéticos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "categorias",
+        "editorial",
         "idioma",
-        "edicion",
-        "titulo"
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fumar mata: 899 comparte el terreno poético con Cantos de experiencia, de William Blake: Cantos de experiencia, de William Blake, aunque allí el contraste se articula como ciclo clásico de poemas. Frente a Amorfosis, de Lucía Ramírez Reina: Amorfosis, de Lucía Ramírez Reina, este título se presenta como una entrega breve de 76 páginas firmada por Raúl Kosztandi.",
+      "texto": "Bajo la condición de forajido, de Francisco Castaño, comparte con Fumar mata: 899 el uso de una expresión contundente como punto de partida poético. El primero introduce la figura del forajido y una condición asociada a ella, mientras que Raúl Kosztandi emplea una advertencia directa sobre el tabaco. La diferencia está en la imagen central anunciada por cada título.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388599415",
-        "isbn-9788412085464"
+        "isbn-9788490022818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a523c2c1a7195be9",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

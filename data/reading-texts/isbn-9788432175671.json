@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Treinta trayectorias de investigadoras africanas articulan el libro de Raquel Rodríguez de Bujalance, en 212 páginas. Resulta pertinente para quien busca perfiles biográficos ligados a las Becas Guadalupe de Harambee ONGD y a la ciencia aplicada.",
+      "texto": "Treinta científicas africanas protagonizan las historias reunidas por Raquel Rodríguez de Bujalance. Quien busque trayectorias vinculadas a Becas Guadalupe de Harambee ONGD encontrará ese recorrido entre Europa y sus países de origen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El texto examina el retorno de científicas tras formarse en Europa y su vínculo con el legado de Guadalupe Ortiz de Landázuri. Trata enfermedades endémicas, seguridad alimentaria, biocombustibles y áreas STEM con un enfoque testimonial y de servicio.",
+      "texto": "Enfermedades endémicas, seguridad alimentaria, economía circular y biocombustibles aparecen entre los campos de las investigadoras. El enfoque conecta esos proyectos con Guadalupe Ortiz de Landázuri y con el regreso para transformar realidades locales.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Rialp dispone de Tapa blanda, con 212 páginas en castellano, y de Kindle. Quien busque el cotejo directo de las treinta historias en papel cuenta con la edición impresa, y Kindle ofrece la opción electrónica.",
+      "texto": "212 páginas tiene África tiene nombre de mujer: Una defensa del talento y la audacia de treinta científicas africanas (Biografías y Testimonios) en Ediciones Rialp. Consta en tapa blanda y en Kindle.",
       "evidencias": [
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
+        "titulo",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciencia con nombre de mujer: el legado de Aurora Sampedro se centra en una científica nombrada en el título. África tiene nombre de mujer: Una defensa del talento y la audacia de treinta científicas africanas (Biografías y Testimonios) amplía el foco a treinta historias y a las Becas Guadalupe de Harambee ONGD.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399221060"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "347a990425fb264f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de queso sin pan: 01 (Cocina y gastronomía), de Juan Roselló Juli, está relacionado con la gastronomía y sitúa el queso en el centro de su título. La denominación Cuentos de queso sin pan y su clasificación culinaria lo presentan como una lectura para adultos interesados en el queso desde una perspectiva gastronómica.",
+      "texto": "El queso constituye la referencia gastronómica de Cuentos de queso sin pan: 01 (Cocina y gastronomía), de Juan Roselló Juli. El título combina la alusión a los cuentos con la cocina y se identifica con el número 01 de Cocina y gastronomía, dentro de una obra clasificada como cocina y ocio.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos de queso sin pan: 01 (Cocina y gastronomía) cuenta con 216 páginas en tapa blanda. La edición de Letrame está publicada en castellano y lleva fecha del 20 de marzo de 2026, con Juan Roselló Juli como autor.",
+      "texto": "Letrame publica Cuentos de queso sin pan: 01 (Cocina y gastronomía) en tapa blanda, con 216 páginas en castellano. La edición de Juan Roselló Juli tiene fecha 2026-03-20 y corresponde al ISBN 9791370295004.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cocina hebrea, La: Alimentación del pueblo judío en la Biblia (Gastronomía), de Almudena Villegas Becerril, comparte con Cuentos de queso sin pan: 01 (Cocina y gastronomía) su vinculación con la gastronomía. La diferencia está en el asunto anunciado: Almudena Villegas Becerril relaciona alimentación, pueblo judío y Biblia, mientras que Juan Roselló Juli sitúa el queso en el título de su obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411310352"
       ]
     }
   ],

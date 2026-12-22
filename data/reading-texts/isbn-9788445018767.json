@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una novela extensa de 544 páginas de Simon Jimenez incluida por Minotauro en aventuras, fantasía. No es un álbum infantil ni un libro de actividades, porque La lanza atraviesa el agua (Ciencia Ficción) se presenta como lectura de género en tapa blanda.",
+      "texto": "La lanza atraviesa el agua (Ciencia Ficción), de Simon Jimenez, se sitúa en la fantasía de aventuras. Aunque el título incorpora la indicación Ciencia Ficción, la clasificación editorial reúne fantasía y aventuras, con una lanza y el agua como elementos centrales de su denominación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda y Kindle. Con 544 páginas, la tapa blanda aguanta mejor la lectura larga en casa, y el Kindle aligera el peso y permite llevarla entera en el móvil.",
+      "texto": "La lanza atraviesa el agua (Ciencia Ficción) puede adquirirse en tapa blanda o Kindle. La edición impresa de Minotauro tiene 544 páginas en castellano, mientras que Kindle figura como formato digital del mismo título de Simon Jimenez.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas de un viaje por la Atlántida, de Héctor Belmar Garrido, comparte con La lanza atraviesa el agua (Ciencia Ficción) una orientación hacia la aventura fantástica y las referencias acuáticas. El primero identifica la Atlántida como destino de un viaje, mientras que el título de Simon Jimenez sitúa una lanza atravesando el agua como imagen central.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388449482"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3937bf571ea94515",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

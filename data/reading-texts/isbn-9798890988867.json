@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Virginia Evans firma La Corresponsal en una edición de lujo con cantos pintados. Quien busca narrativa contemporánea en castellano y valora ese acabado físico tiene aquí esa combinación concreta.",
+      "texto": "Virginia Evans firma La Corresponsal para lectores de narrativa contemporánea que valoran una edición de lujo. El subtítulo en inglés, The Correspondent. Deluxe Edition, acompaña al título en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Vintage Espanol distingue esta salida como Edición de Lujo Con Cantos Pintados y, en inglés, Deluxe Edition. Virginia Evans aparece con título bilingüe, La Corresponsal / The Correspondent, y fecha del 2026-09-01.",
+      "texto": "Cantos pintados, tapa dura y 352 páginas definen la edición de lujo de La Corresponsal en Vintage Espanol. El título añade The Correspondent. Deluxe Edition, señal de que esta presentación en castellano se distingue por el acabado.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "autores",
-        "fecha_publicacion"
+        "edicion",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura de 352 páginas en castellano es la presentación recogida para Virginia Evans en Vintage Espanol. Los cantos pintados forman parte de esa única opción, sin Kindle ni audiolibro asociados.",
+      "texto": "352 páginas en tapa dura con cantos pintados forman la única presentación disponible de Virginia Evans en Vintage Espanol. No hay otra opción entre los formatos disponibles para La Corresponsal en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "titulo",
         "autores",
         "editorial",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La amiga estupenda (Dos amigas 1) (edición especial con cantos pintados): Edición Con Cantos Pintados/ Sprayed Edges Edition (Campaña | Edición con cantos tintados), de Elena Ferrante, comparte cantos pintados. La Corresponsal, de Virginia Evans, no se presenta como primera entrega de una serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466360593"
       ]
     }
   ],

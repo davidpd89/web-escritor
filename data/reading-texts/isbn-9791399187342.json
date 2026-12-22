@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yi Yi Yi Yi firma una novela de fantasía con romance de 504 páginas, Quien aguarda en el puente del olvido. La extensión larga y el puente del olvido como escenario nominal la dirigen a quien lee romantasy extenso en castellano.",
+      "texto": "Quien aguarda en el puente del olvido, de Yi Yi Yi Yi, combina fantasía y romance dentro de la orientación romantasy. El puente del olvido aparece como elemento central de su título, mientras que la clasificación editorial también vincula la obra con las aventuras.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "titulo",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Zona Abisal publica Quien aguarda en el puente del olvido en tapa blanda y Kindle. La edición en papel consignada tiene 504 páginas.",
+      "texto": "Quien aguarda en el puente del olvido se ofrece en tapa blanda y Kindle. La edición impresa de Zona Abisal tiene 504 páginas en castellano y está firmada por Yi Yi Yi Yi; Kindle constituye la alternativa digital de esta obra de fantasía y romance.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Quien aguarda en el puente del olvido 1 comparte título y autoría, Yi Yi Yi Yi, con numeración expresa. De promesas y mentiras: Runas de los antiguos, de Mila L. Alzérreca, cambia a promesas, mentiras y runas antiguas.",
+      "texto": "Quien aguarda en el puente del olvido 1, de Yi Yi Yi Yi, comparte título y autoría con Quien aguarda en el puente del olvido. La diferencia identificable es que la primera denominación incorpora expresamente el número 1, mientras que la segunda aparece sin numeración en su título. Esta distinción permite reconocer ambas referencias del catálogo sin atribuirles un orden narrativo que sus denominaciones no acreditan.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399187359",
-        "isbn-9791388243189"
+        "isbn-9791399187359"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "54a87e733f509047",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

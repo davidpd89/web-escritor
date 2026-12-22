@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Casey titula su novela Hecha de libros (VR), en narrativa contemporánea de 344 páginas. Quien busca una novela actual con los libros en el título tiene esa señal temática desde la cubierta.",
+      "texto": "Casey firma Hecha de libros (VR), una novela contemporánea de 344 páginas cuyo título pone los libros en el centro. La editorial la incluye también en familia y crianza, según consta en su ficha.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "344 páginas tiene la tapa blanda de Hecha de libros (VR), de Casey, publicada por VR en castellano el 2026-09-07. Junto al impreso aparece Kindle, así que la elección queda entre el volumen de 344 páginas y la versión digital.",
+      "texto": "Hecha de libros (VR), de Casey, se reparte entre tapa blanda y Kindle en la salida de VR fechada el 2026-09-07. El papel suma 344 páginas en castellano, lleva el ISBN 9791387601782 y se clasifica en narrativa contemporánea. La alternativa digital evita el volumen impreso, sin que conste audiolibro para esta novela.",
       "evidencias": [
         "titulo",
         "autores",
+        "formatos_disponibles",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ama de casa (Narrativa), de Maria Roig, nombra un rol doméstico frente a la identidad hecha de libros de Casey. Aquí cazaron indios, de James Galvin, sitúa su título en un lugar de caza pasado, lejos del mundo libresco anunciado aquí.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426424785",
+        "isbn-9791399108842"
       ]
     }
   ],

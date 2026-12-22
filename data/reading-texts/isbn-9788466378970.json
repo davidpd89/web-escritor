@@ -3,21 +3,34 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "El mundo de ayer lleva a Stefan Zweig hasta las 488 páginas en Penguin Bolsillo. Esa extensión lo separa de sus títulos breves y lo sitúa como una lectura larga dentro de Contemporánea | Narrativa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo firma esta versión en libro de bolsillo y tapa blanda. Queda en 488 páginas, sin Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Penguin Bolsillo edita El mundo de ayer como libro de bolsillo en tapa blanda, único formato disponible. Stefan Zweig suma aquí 488 páginas en castellano dentro de Contemporánea | Narrativa. La fecha de publicación indicada es el 4 de septiembre de 2025.",
       "evidencias": [
         "editorial",
+        "titulo",
         "edicion",
+        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Novela de ajedrez (Contemporánea | Narrativa) comparte colección y autor, pero reduce el foco a una novela sobre ajedrez. Momentos estelares de la humanidad (Contemporánea | Narrativa) desplaza el centro hacia la humanidad, no hacia el mundo de ayer del título.",
+      "texto": "Momentos estelares de la humanidad (Contemporánea | Narrativa) comparte autor y colección con El mundo de ayer. Novela de ajedrez (Contemporánea | Narrativa) desplaza el foco hacia el ajedrez anunciado en su título.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466378963",
@@ -26,10 +39,7 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: «Quien prefiera» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "2b3398b2290675a2",
   "origen": "meta-web"

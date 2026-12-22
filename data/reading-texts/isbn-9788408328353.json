@@ -4,50 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "California en 1849 y 560 páginas orientan la lectura a seguidores de aventuras de época con amor y venganza; resulta ajena a quienes buscan crónica documental sin peripecia sentimental.",
+      "texto": "California durante la fiebre del oro de 1849 es el escenario histórico de Corazón de oro. Luz Gabás sigue a Lorién, un joven español que llega a un territorio marcado por la búsqueda del metal y encuentra relaciones de amor y amistad. La novela combina desplazamiento, dificultades de supervivencia y vínculos personales en el siglo XIX.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Aventuras e historia convergen en el recorrido de Lorién tras cruzar un territorio marcado por la fiebre del oro. La trama combina travesía, amistad y ajustes de cuentas a mediados del siglo XIX.",
+      "texto": "Lorién alcanza California después de una travesía difícil, atraído por las oportunidades de la fiebre del oro. La narración de Luz Gabás sitúa sus experiencias entre ríos, montañas y poblaciones transformadas por la llegada de buscadores. El conflicto incorpora relaciones afectivas, amistad y una empresa poco convencional en ese contexto histórico.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket lanza el 2026-11-11 una edición en tapa dura de 560 páginas adscrita a Colección Especial. La mención Edición limitada a precio especial la distingue de reimpresiones corrientes.",
+      "texto": "Corazón de oro aparece en una edición limitada a precio especial de Colección Especial. Booket publica esta presentación de la novela de Luz Gabás en tapa dura y castellano, con 560 páginas. El ISBN 9788408328353 identifica el volumen cuya fecha editorial es el 11 de noviembre de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura concentra las 560 páginas en Booket, con alternativas en Kindle y Audiolibro dentro del catálogo. La diferencia práctica reside en contar con el libro impreso o recurrir al formato digital.",
+      "texto": "Corazón de oro cuenta con tapa dura, Kindle y audiolibro. La edición física de Booket reúne 560 páginas y se identifica mediante el ISBN 9788408328353. Kindle permite acceder al texto digital y el audiolibro ofrece la narración sonora de la historia de Lorién en California.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "formatos_disponibles"
+        "edicion",
+        "numero_paginas",
+        "isbn13",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desterrados de castilla: Aventura, traición y venganza en las Indias, de Antonio Ortega Castro comparte venganza y travesía, pero Corazón de oro: Edición limitada a precio especial (Colección Especial) sitúa a Lorién en California, 1849. Respecto a El sueño de Troya (Novela histórica), de Alfonso Goizueta, cambia el horizonte de una ciudad perdida por la fiebre del oro.",
+      "texto": "Desterrados de castilla: Aventura, traición y venganza en las Indias comparte con Corazón de oro el desplazamiento hacia territorios americanos y los conflictos vinculados a la aventura. La novela de Antonio Ortega Castro anuncia traición y venganza en las Indias, mientras que Luz Gabás sitúa a Lorién en California durante la fiebre del oro de 1849. Cambian el escenario concreto y el peso de las relaciones afectivas dentro de la trama.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408326663",
         "isbn-9788410907478"
       ]
     }
@@ -55,5 +65,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "d185bcf8b4876439",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mariana Enriquez firma Conversación con la oscuridad: 394 (Voces / Ensayo). Páginas de Espuma lo presenta como ensayo, con la oscuridad como interlocutora nombrada en el título.",
+      "texto": "Conversación con la oscuridad: 394 (Voces / Ensayo), de Mariana Enriquez, pertenece al ámbito del ensayo. Páginas de Espuma publica esta obra dentro de Voces / Ensayo, colección identificada en el título. Sus 288 páginas se presentan como una publicación ensayística para lectores adultos.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "editorial",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "288 páginas tiene Conversación con la oscuridad: 394 (Voces / Ensayo) en tapa blanda. Páginas de Espuma publica esa única presentación recogida.",
+      "texto": "Páginas de Espuma edita Conversación con la oscuridad: 394 (Voces / Ensayo) en tapa blanda. El volumen de Mariana Enriquez tiene 288 páginas, está escrito en castellano y lleva fecha editorial de 2026-10-07. El título identifica esta publicación con el número 394 de Voces / Ensayo.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "editorial"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cinco miradas sobre Estados Unidos comparte con Conversación con la oscuridad: 394 (Voces / Ensayo) la autoría de Mariana Enriquez y una perspectiva expresada desde el propio título. El primero anuncia cinco miradas sobre Estados Unidos, mientras el segundo plantea una conversación con la oscuridad y pertenece a Voces / Ensayo. La diferencia más concreta está en el asunto que anuncia cada título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789709667134"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cbec83cff8c44563",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

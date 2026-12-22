@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María Carmín titula Enigma de amor a su libro de poesía. El amor aparece formulado como enigma, no como historia narrada. Quien busca poemas sobre ese tema, firmados por una sola autora, tiene aquí esa propuesta.",
+      "texto": "Enigma de amor se presenta como una obra poética de María Carmín. Su título vincula el amor con la idea de enigma, una combinación que orienta la lectura hacia ese asunto desde el propio nombre del libro. WAS Editorial publica el volumen, que tiene 138 páginas.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "WAS Editorial edita Enigma de amor en tapa blanda de 138 páginas. Kindle figura también para este poemario de María Carmín.",
+      "texto": "Enigma de amor puede elegirse en tapa blanda o Kindle. La edición impresa de WAS Editorial tiene 138 páginas, está escrita en castellano y lleva la firma de María Carmín. Kindle constituye la alternativa digital de esta publicación poética.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A solas, de María Jesús Martínez Ramos, pone la soledad en el título con dos palabras. Enigma de amor, de María Carmín, pone el amor como enigma. Ambos se presentan desde un estado íntimo, pero uno mira hacia estar a solas y el otro hacia el amor.",
+      "texto": "Tú me quieres alba: POESÍA DE MUJERES HISPANOHABLANTES (SXVI – SXX) comparte con Enigma de amor el vínculo entre poesía y relaciones afectivas sugerido por sus títulos. La primera reúne voces de mujeres hispanohablantes de distintos periodos, mientras que Enigma de amor está firmado por María Carmín. La distinción principal está entre una recopilación de autoras y una obra de autoría individual.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410907539"
+        "isbn-9798275148275"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2eccfdb2d9dc12d6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

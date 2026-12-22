@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perros y personas, de Julieta García González, apunta a quien quiere leer sobre el vínculo entre ambos desde Una historia de amor. El título en inglés, Dogs and People: A Love Story, refuerza que no es un manual de cuidados ni una guía de razas. Su interés está en la relación afectiva que anuncia ese subtítulo.",
+      "texto": "Perros y personas se plantean como una historia de amor en el libro de Julieta García González. Dogs and People: A Love Story repite el planteamiento en inglés dentro del mismo título. El desarrollo ocupa 288 páginas.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La pareja perros-personas estructura el libro de Julieta García González de principio a fin. Una historia de amor y Dogs and People: A Love Story nombran el mismo enfoque en español y en inglés. El tema no se desplaza hacia adiestramiento o veterinaria: permanece en ese vínculo entre perros y personas.",
+      "texto": "Relación entre perros y personas es el asunto delimitado por el título. Una historia de amor califica ese vínculo y orienta el tono del examen. Penguin Random House Grupo Editorial lo publica en 288 páginas.",
       "evidencias": [
         "titulo",
-        "autores"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "288 páginas en tapa blanda forman la edición en castellano de Penguin Random House Grupo Editorial, fechada el 2026-02-17. La lista de formatos se limita a esa tapa blanda para Perros y personas. No figuran Kindle ni audiolibro como alternativas de Julieta García González en esta salida.",
+      "texto": "Penguin Random House Grupo Editorial ofrece tapa blanda de 288 páginas, ISBN 9786073860956. La edición en castellano se fecha el 17 de febrero de 2026. Kindle no figura para esta historia de perros y personas.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
+        "numero_paginas",
+        "isbn13",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajar el soufflé: Esto no es un libro de cocina, es el libro de un cocinero (Ensayo) comparte forma ensayística, pero trata de un cocinero. La Magia De Japón desplaza el foco a Japón frente a perros y personas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467941401",
+        "isbn-9788408327172"
       ]
     }
   ],

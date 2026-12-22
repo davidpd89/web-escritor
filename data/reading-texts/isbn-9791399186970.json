@@ -4,9 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luciano Castañón firma una obra de narrativa contemporánea que se mueve entre el relato actual y los registros de ocio y tiempo libre. Editada por Impronta el 2026-10-19, ofrece un desarrollo sostenido de 324 páginas en castellano.",
+      "texto": "Luciano Castañón sitúa Los días como pájaros en un cruce entre narrativa contemporánea y ocio y tiempo libre. La obra, editada por Impronta el 19 de octubre de 2026, alcanza las 324 páginas en castellano.",
       "evidencias": [
         "autores",
+        "titulo",
         "categorias",
         "editorial",
         "fecha_publicacion",
@@ -16,16 +17,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única edición registrada para Los días como pájaros, con 324 páginas en castellano y fecha de publicación del 2026-10-19. Luciano Castañón firma este título en el sello Impronta, dentro de narrativa contemporánea y ocio y tiempo libre. Quien busque lectura en pantalla o en audio no encontrará alternativa en esta ficha.",
+      "texto": "Tapa blanda define la edición de Impronta para Los días como pájaros, sin alternativa digital ni de cubierta rígida en el catálogo. Su paginación se sitúa en 324 páginas bajo el ISBN 9791399186970.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "titulo",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "autores",
-        "editorial",
-        "categorias"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Crónicas del gato viajero (Narrativa), de Hiro Arikawa, donde la presencia animal articula el relato, aquí el vínculo con el tiempo libre se plantea sin ese eje explícito. Respecto a Hombres elegantes y otros artículos: Y Otros Artículos: 624 (Narrativas hispánicas), de Milena Busquets, comparte el marco en castellano, aunque aquella reúne artículos.",
+      "evidencias": [
+        "afines_catalogo",
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9788426430601",
+        "isbn-9788433998736"
       ]
     }
   ],

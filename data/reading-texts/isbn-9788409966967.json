@@ -4,46 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Andreu protagoniza una novela corta donde una muerte inesperada se cruza con desplazamientos temporales. Paul Fleming plantea esa intriga para lectores jóvenes atraídos por misterios con componente fantástico e histórico.",
+      "texto": "El sueño de Andreu encaja con lectores de narrativa juvenil interesados en misterios que incorporan elementos de ciencia ficción. Paul Fleming plantea una muerte inesperada y viajes en el tiempo como componentes de una misma historia.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Andreu da título a una novela corta de Paul Fleming con intriga, una muerte inesperada y viajes en el tiempo. Esos tres elementos, anunciados en la cubierta, sitúan la lectura entre misterio, fantasía y desplazamiento temporal.",
+      "texto": "El sueño de Andreu combina el misterio con la alteración del tiempo, de modo que su planteamiento introduce una dimensión especulativa en la intriga. La obra de Paul Fleming también figura editorialmente como fantasía y novela histórica, lo que amplía su enfoque más allá del misterio convencional.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El sueño de Andreu se publica en tapa blanda de Híbridos Books, con 166 páginas y tamaño de 15,24 × 22,86 cm indicado en el título. Paul Fleming presenta así su novela corta de intriga, muerte inesperada y viajes en el tiempo. La fecha editorial es 15 de diciembre de 2026.",
+      "texto": "El sueño de Andreu se publica en tapa blanda, con 166 páginas y unas dimensiones de 15,24 × 22,86 cm. Híbridos Books edita esta novela corta de Paul Fleming en castellano, con fecha del 15 de diciembre de 2026 e ISBN 9788409966967.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "editorial",
         "autores",
-        "fecha_publicacion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El manuscrito de las almas (Novela) se presenta como novela, sin anunciar viajes en el tiempo. El sueño de Andreu sí los anuncia junto a una muerte inesperada.",
+      "texto": "Nada que ocultar (Novela de intriga), de Fabián Plaza, comparte con El sueño de Andreu el planteamiento de una narración basada en la intriga. La diferencia está en que la novela de Paul Fleming incorpora expresamente una muerte inesperada y viajes en el tiempo, mientras que Nada que ocultar se identifica por su enfoque de intriga.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387629779"
+        "isbn-9788425371493"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a31cccab3d85ded9",
-  "origen": "meta-web"
+  "fuente_hash": "c58b70f35001e6bd",
+  "origen": "copilot-web"
 }

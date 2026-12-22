@@ -4,43 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inteligencia artificial generativa (QUE SABEMOS DE?) lleva la firma de Lara Lloret Iglesias en 144 páginas. Su encuadre en ciencia y en la colección indicada en el título marca una lectura divulgativa breve.",
+      "texto": "El funcionamiento de la inteligencia artificial generativa es la cuestión que explica Lara Lloret Iglesias. La obra recorre la evolución de estas tecnologías y muestra cómo los modelos aprenden de grandes cantidades de datos para producir imágenes, música y textos. ChatGPT aparece entre los ejemplos que permiten entender su desarrollo reciente.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "144 páginas forman Inteligencia artificial generativa (QUE SABEMOS DE?), de Lara Lloret Iglesias, en Los Libros de la Catarata. Hay tapa blanda y Kindle para esta edición en castellano, sin audiolibro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La creación automática de contenidos y sus consecuencias sobre la creatividad humana son los principales asuntos de Inteligencia artificial generativa. Lara Lloret Iglesias combina una explicación histórica de la tecnología con el funcionamiento de los modelos entrenados mediante datos. También examina sus efectos sobre el trabajo, el aprendizaje y las relaciones personales.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
         "autores",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Inteligencia artificial generativa se ofrece en tapa blanda y Kindle. La edición impresa de Los Libros de la Catarata tiene 144 páginas en castellano y corresponde al ISBN 9788410677593. Kindle constituye la alternativa digital para esta obra de Lara Lloret Iglesias.",
+      "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "idioma"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Inteligencia artificial generativa: 184 (¿Que sabemos de?), también de Lara Lloret Iglesias, comparte autora y asunto, con otra editorial en su ficha. Inteligencia artificial y física: Un viaje compartido de descubrimientos: 16 (Física y ciencia para todos), de Jorge Bravo Abad, desplaza el cruce hacia la física.",
+      "texto": "Inteligencia artificial generativa: 184 (¿Que sabemos de?) comparte con Inteligencia artificial generativa (QUE SABEMOS DE?) el tema, la autoría de Lara Lloret Iglesias y su enfoque sobre las capacidades de creación de contenidos mediante máquinas. Vita: Cómo la inteligencia artificial y la ciencia están redefiniendo lo que entendemos por vida (Ciencia y Tecnología) desplaza la cuestión hacia el concepto de vida, mientras que la obra de Lara Lloret Iglesias se centra en la generación de textos, imágenes y música y sus consecuencias sociales.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788400116699",
-        "isbn-9788410675353",
-        "isbn-9788490525821"
+        "isbn-9791388092084"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cb6ceaf61769bce",
-  "origen": "meta-web"
+  "fuente_hash": "85573a1511d4bc83",
+  "origen": "copilot-web"
 }

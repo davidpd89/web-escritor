@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "EEG, de Daša Drndić, se sitúa en narrativa contemporánea y lo publica Narrativa en castellano. Sus 512 páginas lo convierten en una lectura extensa, muy por encima de una novela breve, dentro de ese género. La fecha editorial es el 2026-09-09 y el título se presenta solo como EEG, sin subtítulo que acote el asunto.",
+      "texto": "EEG reduce el título a tres letras y se extiende hasta 512 páginas de narrativa contemporánea de Daša Drndić. Narrativa lo fecha el 2026-09-09, como novela larga en castellano y sin indicación de serie. Esa brevedad del título contrasta con su extensión.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "sinopsis_editorial",
         "numero_paginas",
-        "fecha_publicacion"
+        "categorias",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "512 páginas en tapa blanda o edición en Kindle son las dos versiones de EEG, de Daša Drndić. Narrativa publica en castellano esta obra de narrativa contemporánea, fechada el 2026-09-09. El impreso corresponde al ISBN 9788410141278, mientras Kindle queda como alternativa digital al volumen de 512 páginas.",
+      "texto": "EEG, de Daša Drndić, consta en tapa blanda y en Kindle en la salida de Narrativa fechada el 2026-09-09. El impreso alcanza 512 páginas en castellano, lleva el ISBN 9788410141278 y se clasifica en narrativa contemporánea. Frente a ese volumen extenso, la vía Kindle es la otra presentación registrada, sin audiolibro.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
         "autores",
+        "formatos_disponibles",
         "editorial",
-        "sinopsis_editorial",
-        "categorias",
         "fecha_publicacion",
-        "isbn13"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "0047. Lo que el río se lleva, de Juan Carlos Martín, también abre con un número, pero añade un río como imagen central frente a las siglas EEG. 4 Pecados capitales, de Manuel Amores Torrijos, anuncia una enumeración moral en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410909106",
+        "isbn-9791388477720"
       ]
     }
   ],

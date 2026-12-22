@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La poesía y la relación entre lo animal y el poema definen el interés de Lo animal si poema: Poemas: 1298, de Verónica Jaffé. Sus 86 páginas encajan con lectores adultos que buscan una obra poética breve y no con quienes prefieren una novela de trama continuada, personajes y desarrollo narrativo.",
+      "texto": "Verónica Jaffé reúne en Lo animal si poema: Poemas: 1298 un poemario de Visor Libros donde lo animal da título y motivo a los poemas. Son 86 páginas de poesía, numeradas como 1298 en el propio título, para quien busca un libro breve centrado en ese cruce entre animal y poema, publicado el 25 de febrero de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 86 páginas, Lo animal si poema: Poemas: 1298 tiene una extensión breve para leer y releer en papel. Visor Libros lo publica en castellano y tapa blanda, un formato físico que permite volver a poemas concretos y consultar el volumen sin pantalla.",
+      "texto": "Lo animal si poema: Poemas: 1298, de Verónica Jaffé, se edita en tapa blanda de Visor Libros. El poemario suma 86 páginas en castellano, con el 1298 incorporado al título y publicación del 25 de febrero de 2026, sin otra versión entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canción del agua a solas: Poesía reunida: 1296, de Vicente Gallego, comparte numeración cercana, 1296 frente a 1298, pero reúne poesía. Lo animal si poema: Poemas: 1298 se centra en lo animal, distinto de El amarillo inaudito: Los poemas a Ucrania, de Gladys Ilarregui.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387745967",
+        "isbn-9781944508524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5477c5af9c0d7f47",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

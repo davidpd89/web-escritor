@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esperanza, de Txema Sanz, encaja con quien busca una lectura breve de 190 páginas vinculada a la narrativa contemporánea. El título no señala orden de serie y su fecha de publicación es 2026-11-17.",
+      "texto": "Esperanza, de Txema Sanz, se presenta como narrativa contemporánea con referencias editoriales a la aventura, la fantasía y los relatos. Esa combinación sitúa la obra entre distintas formas de ficción narrativa. El volumen tiene 190 páginas y está publicado por Servicios de Escritura Jphc.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "fecha_publicacion"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son las dos opciones disponibles para Esperanza, con 190 páginas en la edición impresa de Servicios de Escritura Jphc. La publicación figura en castellano bajo el ISBN 9791399258639.",
+      "texto": "Esperanza cuenta con opciones de tapa blanda y Kindle. La edición impresa de Servicios de Escritura Jphc tiene 190 páginas en castellano y está firmada por Txema Sanz. Kindle añade una versión digital a esta publicación narrativa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
+        "numero_paginas",
         "idioma",
-        "isbn13"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El Peregrino Camanita: Novela Legendaria..., de Carlos Gjellerup, Karl Gjellerup, Esperanza comparte el marco de catálogo en castellano, aunque aquella se presenta como novela legendaria. Con La gata Christie y el misterio de la Estrella de Navidad, de Candela Nuño Gómez, Ángel Nuño López, la diferencia visible en el título apunta a un planteamiento de misterio navideño.",
+      "texto": "El Peregrino Camanita: Novela Legendaria... permite comparar otra obra narrativa con Esperanza, de Txema Sanz. El título firmado por Carlos Gjellerup y Karl Gjellerup se presenta expresamente como novela legendaria, mientras que Esperanza aparece relacionada editorialmente con aventuras, fantasía y relatos. La diferencia está entre una denominación centrada en lo legendario y una clasificación que reúne varias vertientes de ficción.",
       "evidencias": [
         "titulo",
-        "idioma",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021246585",
-        "isbn-9788409883790"
+        "isbn-9781021246585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "573f26fc9f299fc2",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

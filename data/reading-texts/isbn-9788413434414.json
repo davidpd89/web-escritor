@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rondas de Rodari (Poesía), de Juan Carlos Martín Ramos, reúne poesía clasificada también en Infantil y juvenil. Kalandraka Editora publica 48 páginas en castellano el 2026-04-09. Es un volumen breve de poesía infantil con Rodari nombrado en el título.",
+      "texto": "Rondas de Rodari (Poesía), de Juan Carlos Martín Ramos, es poesía infantil en 48 páginas de Kalandraka Editora. Esa extensión breve lo separa de una narración larga y lo acerca a una lectura poética por rondas, como anuncia el título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kalandraka edita Rondas de Rodari (Poesía), de Juan Carlos Martín Ramos, en Tapa dura según la edición Tapa dura · Kalandraka. Son 48 páginas en castellano, con ISBN 9788413434414 y fecha 2026-04-09. Tapa dura es el único formato recogido para este volumen de Poesía.",
+      "texto": "Kalandraka Editora publica Rondas de Rodari (Poesía), de Juan Carlos Martín Ramos, solo en tapa dura. El libro infantil tiene 48 páginas en castellano y no cuenta con Kindle ni audiolibro.",
       "evidencias": [
-        "edicion",
+        "editorial",
         "titulo",
         "autores",
         "formatos_disponibles",
+        "categorias",
         "numero_paginas",
-        "sinopsis_editorial",
-        "isbn13",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antonio Machado. Poemas, de Antonio Machado, reúne poemas bajo el nombre de su autor. Rondas de Rodari (Poesía) es de Juan Carlos Martín Ramos y se dirige al público infantil en 48 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788467760149"
       ]
     }
   ],

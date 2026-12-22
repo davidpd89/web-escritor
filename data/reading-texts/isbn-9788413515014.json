@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Manuel Caballero Bonald centra el interés de quien estudia su poesía a través de lecturas firmadas por Antonio Lafarque García. El planteamiento es de análisis de poemas, con un volumen extenso de 347 páginas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Soy mi libertad y mis palabras reúne lecturas de poemas de José Manuel Caballero Bonald. Antonio Lafarque García aborda esa obra desde la interpretación poética, tal como anuncia el subtítulo Lecturas de poemas.",
+      "texto": "José Manuel Caballero Bonald es el poeta leído por Antonio Lafarque García en Soy mi libertad y mis palabras: Lecturas de poemas de José Manuel Caballero Bonald (FUERA DE COLECCIÓN). Quien estudie su poesía encontrará aquí lecturas dedicadas a sus poemas.",
       "evidencias": [
         "titulo",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Universidad de Almería publica Soy mi libertad y mis palabras en tapa blanda, dentro de FUERA DE COLECCIÓN. Son 347 páginas en castellano en esa única presentación impresa.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Antonio Lafarque García lee poemas de José Manuel Caballero Bonald, no poemas propios. Libertad y palabras dan título a Soy mi libertad y mis palabras: Lecturas de poemas de José Manuel Caballero Bonald (FUERA DE COLECCIÓN). Esa indicación FUERA DE COLECCIÓN forma parte de la identificación editorial del volumen.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Universidad de Almería suma 347 páginas en castellano a las lecturas de Antonio Lafarque García, fechadas el 2026-10-29. Consta únicamente en tapa blanda. Kindle y audiolibro no aparecen entre los formatos.",
+      "evidencias": [
         "editorial",
-        "edicion",
         "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La bola negra y Sonetos del amor oscuro (Con notas): Con la Oda a Walt Whitman, Grito hacia Roma y poemas del Diván del Tamarit. Edición anotada, con los facsímiles de los manuscritos reúne textos de Federico García Lorca. Soy mi libertad y mis palabras: Lecturas de poemas de José Manuel Caballero Bonald (FUERA DE COLECCIÓN) ofrece lecturas sobre poemas de José Manuel Caballero Bonald.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798147279410"
       ]
     }
   ],

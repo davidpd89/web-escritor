@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de narrativa literaria interesados en conocer la obra de Fiódor Dostoyevski mediante un volumen de extensión reducida. Sus 192 páginas encajan menos con quienes buscan una novela de gran extensión o una recopilación de relatos independientes.",
+      "texto": "El jugador, de Fiódor Dostoyevski, pertenece a la narrativa clásica publicada en la colección NUEVA FONTANA. Su clasificación como narrativa contemporánea y la extensión de 192 páginas permiten situar esta edición entre las novelas del autor destinadas a lectores adultos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,28 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta la obra en 192 páginas. Su extensión permite organizar la lectura en pocas jornadas y transportar el ejemplar sin recurrir a un volumen de mayor tamaño.",
+      "texto": "El jugador: 86 (NUEVA FONTANA) se presenta en tapa blanda, con 192 páginas en castellano. Olmak Trade publica esta edición impresa de Fiódor Dostoyevski, identificada con el ISBN 9788416827855.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con El doble, novela centrada en la inseguridad y la desconfianza de un funcionario, frente al ámbito del juego sugerido por el título de esta obra. El pequeño héroe ofrece otra aproximación a Fiódor Dostoyevski mediante un relato protagonizado por un niño en un ambiente aristocrático.",
+      "texto": "El jugador (El libro de bolsillo - Bibliotecas de autor - Biblioteca Dostoyevski), de Fiódor Dostoyevski, permite comparar dos ediciones de la misma novela sobre la adicción a la ruleta. El jugador: 86 (NUEVA FONTANA) pertenece a otra colección y presenta el texto en 192 páginas de tapa blanda, mientras que la edición de Biblioteca Dostoyevski se distingue por su pertenencia a esa línea editorial.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9791388472152",
-        "isbn-9791388472176"
+        "isbn-9791370093723"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b7bcf937c773496b",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

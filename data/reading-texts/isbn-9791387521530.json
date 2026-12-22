@@ -1,23 +1,41 @@
 {
   "id": "isbn-9791387521530",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Walter Benjamin en conjunto, en una Obra completa de filosofía y ensayo. No encaja con quien busca un solo texto breve y cerrado de un tema concreto.",
+      "texto": "Walter Benjamin en español, de forma íntegra y compleja, es la propuesta de Obra completa. Quien ya lo haya leído en traducciones parciales y fragmentarias encuentra aquí un proyecto de edición más global.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Abada Editores proyecta 11 volúmenes a partir de la edición alemana de Suhrkamp Verlag. El conjunto busca uniformidad traductora y criterios comunes para términos y conceptos clave de Walter Benjamin.",
+      "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Theodor W. Adorno y Gershom Scholem colaboraron en Gesammelte Schriften, base alemana del proyecto. Rolf Tie- demann y Hermann Schweppenhäuser figuran al frente de esa referencia para reunir en español a Walter Benjamin con mayor amplitud.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La obra de arte en la época de su reproducibilidad técnica (LECTURAS DE FILOSOFÍA), también de Walter Benjamin, este volumen reúne la Obra completa. El otro se centra en la obra de arte y su reproducibilidad técnica.",
+      "texto": "La obra de arte en la época de su reproducibilidad técnica (LECTURAS DE FILOSOFÍA), de Walter Benjamin, aísla una obra concreta sobre reproducibilidad técnica. Obra completa forma parte en cambio de un proyecto de 11 volúmenes con la edición más completa de Walter Benjamin.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791387521448"
@@ -26,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10345f6a014ef9ce",
+  "fuente_hash": "93ed55a2cff5cfbd",
   "origen": "meta-web"
 }

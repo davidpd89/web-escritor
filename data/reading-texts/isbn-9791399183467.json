@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No contaban con las ondas, de Laurandrea Torres Martínez, pertenece a la narrativa contemporánea y tiene 152 páginas. Por género y extensión, se orienta a lectores adultos que buscan una obra breve de ficción contemporánea; no encaja con quien prefiera una lectura extensa o específicamente histórica.",
+      "texto": "Laurandrea Torres Martínez firma No contaban con las ondas, una novela breve de 152 páginas editada en castellano por Las afueras el 2026-09-14. Quienes buscan narrativa contemporánea de extensión contenida encuentran aquí un título de la editorial Las afueras sin rodeos comerciales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No contaban con las ondas ofrece dos posibilidades de lectura: tapa blanda y Kindle. La edición física de Las afueras tiene 152 páginas en castellano y permite conservar el libro en papel; la versión Kindle facilita llevar el texto en formato digital y leerlo sin cargar con el ejemplar.",
+      "texto": "No contaban con las ondas figura en el catálogo con Tapa blanda y Kindle, además de una edición impresa de 152 páginas en Las afueras. Elegir Kindle da acceso digital al texto de Laurandrea Torres Martínez, mientras que la Tapa blanda corresponde a la publicación fechada el 2026-09-14.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Algo que nadie hizo, de Matías Aldaz, No contaban con las ondas comparte el espacio de catálogo de Las afueras con una extensión de 152 páginas. Con Disuria, de Daniel Toca, el contraste parte de autorías distintas y de un recorrido editorial fechado el 2026-09-14.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "editorial",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion"
+      ],
+      "enlaces": [
+        "isbn-9791399131116",
+        "isbn-9791399183474"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f203e3f059197bb",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

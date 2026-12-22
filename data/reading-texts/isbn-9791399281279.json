@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nino Nizharadze recorre en En la otra orilla: Historia de la Casa de los Ingenieros una cronología vinculada a ese inmueble y su memoria. Disparate Ediciones lo publicó el 2026-10-21 con 232 páginas en castellano.",
+      "texto": "La Casa de los Ingenieros es el objeto de En la otra orilla: Historia de la Casa de los Ingenieros, de Nino Nizharadze. Quien busca la historia de una institución concreta tiene aquí ese recorrido en 232 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Disparate Ediciones ofrece En la otra orilla en tapa blanda, con 232 páginas en castellano. Ese es el formato recogido para la historia de la Casa de los Ingenieros.",
+      "evidencias": [
         "editorial",
-        "fecha_publicacion",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Disparate Ediciones ofrece En la otra orilla: Historia de la Casa de los Ingenieros en Tapa blanda con 232 páginas e ISBN 9791399281279. No constan versiones en tapa dura, Kindle ni audiolibro dentro de este catálogo.",
+      "modulo": "lecturas_afines",
+      "texto": "Corazón y maestro, de José Díaz Fiñana, anuncia un maestro en su título breve. En la otra orilla: Historia de la Casa de los Ingenieros, de Nino Nizharadze, desplaza el centro hacia una casa y su historia.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399281286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ec6897d9b9ab84de",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

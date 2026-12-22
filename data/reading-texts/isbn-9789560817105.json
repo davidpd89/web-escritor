@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "480 páginas de Sebastian Rodrigo en La nueva violencia moderna piden una lectura larga de ciencia ficción. Editorial Siriza Agaria Spa lo incluye también en narrativa contemporánea.",
+      "texto": "La nueva violencia moderna, de Sebastian Rodrigo, se sitúa entre la ciencia ficción, la fantasía y la narrativa contemporánea. Su título coloca la violencia moderna como referencia temática, mientras que su clasificación editorial incorpora elementos especulativos. La extensión de 480 páginas corresponde a una obra larga para lectores adultos interesados en esa combinación.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
         "titulo",
-        "editorial",
-        "sinopsis_editorial"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda con 480 páginas es la presentación de Editorial Siriza Agaria Spa. Los formatos disponibles no añaden otra opción para La nueva violencia moderna.",
+      "texto": "La nueva violencia moderna tiene una edición en tapa blanda de Editorial Siriza Agaria Spa. El volumen de Sebastian Rodrigo contiene 480 páginas en castellano y lleva fecha de publicación del 2025-05-01. Es la encuadernación recogida para este título.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bienvenidos a C.A.S.A. (Spanish Bombs), de Tomeu Riera, comparte vecindad de catálogo con La nueva violencia moderna, pero su título nombra C.A.S.A. Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., se identifica como parte de una trilogía, dato que no lleva el libro de Sebastian Rodrigo.",
+      "texto": "Bienvenidos a C.A.S.A. (Spanish Bombs), de Tomeu Riera, permite comparar La nueva violencia moderna con otra obra del catálogo de ficción especulativa. La diferencia identificable está en el planteamiento anunciado por sus títulos: Sebastian Rodrigo sitúa la violencia moderna en primer plano, mientras que Tomeu Riera presenta una referencia a C.A.S.A. y Spanish Bombs. La nueva violencia moderna combina ciencia ficción y fantasía en 480 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388003226",
-        "isbn-9781953540522"
+        "isbn-9791388003226"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "34b2f683a8db7b29",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

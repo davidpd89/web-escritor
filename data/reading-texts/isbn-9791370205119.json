@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes siguen la narrativa histórica en castellano tienen aquí El anillo de Eloísa; Premio novela Ateneo de Sevilla 2026, firmada por Marta Robles con 320 páginas en Almuzara. La fecha de publicación 2026-10-06 sitúa el volumen dentro de una extensión contenida.",
+      "texto": "Marta Robles firma El anillo de Eloísa; Premio novela Ateneo de Sevilla 2026, clasificada como novela histórica. Quien busca ficción histórica con un anillo y Eloísa en el título tiene aquí una novela de 320 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Almuzara publica El anillo de Eloísa; Premio novela Ateneo de Sevilla 2026 únicamente en tapa blanda, con un total de 320 páginas. Esta edición en tapa blanda es la única opción registrada para la obra de Marta Robles.",
+      "texto": "320 páginas en tapa blanda componen El anillo de Eloísa; Premio novela Ateneo de Sevilla 2026, de Marta Robles. Almuzara publica en castellano esta novela histórica, también incluida en narrativa contemporánea, con fecha 2026-10-06. El formato disponible es esa tapa blanda de Almuzara.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "categorias",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aunque viva cien años (Novela), de Silvia Ribelles de la Vega, comparte la condición de novela señalada en su título. El anillo de Eloísa; Premio novela Ateneo de Sevilla 2026 se distingue porque su título incorpora ese premio y el nombre de Eloísa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370203320"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4f9f7fed71846479",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

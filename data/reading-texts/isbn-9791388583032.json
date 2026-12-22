@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mercedes Halfon plantea en Seré tu espejo una aproximación vinculada a la memoria y la experiencia vital, pensada para quienes leen no ficción de corte biográfico. No encaja con quienes buscan un manual técnico ni una crónica periodística coral.",
+      "texto": "160 páginas de biografías y memorias firma Mercedes Halfon en Seré tu espejo, publicado por Las afueras el 8 de marzo de 2027. Su brevedad lo sitúa como una memoria concentrada, frente a autobiografías de varios cientos de páginas.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las afueras edita este volumen de 160 páginas en castellano bajo encuadernación de tapa blanda, única opción disponible. Su salida prevista para el 2027-03-08 se concentra en ese formato impreso.",
+      "texto": "160 páginas en tapa blanda componen la edición de Las afueras en castellano. No hay Kindle ni audiolibro disponibles.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "formato_edicion",
+        "editorial",
         "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo este cielo abierto: Viajes, amor y revolución (Tezontle) también se presenta desde la experiencia personal, con viajes y revolución en el subtítulo. Seré tu espejo, de Mercedes Halfon, se anuncia solo con ese título breve y 160 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437508573"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5ef1ed73aeb31584",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

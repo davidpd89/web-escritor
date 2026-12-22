@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mary Beckett titula Una mujer de Belfast y Errata naturae lo coloca en El Pasaje de los Panoramas. El catálogo lo clasifica en Relatos y suma 168 páginas, una extensión contenida para piezas breves. Belfast y esa mujer del título son las referencias que ordenan la lectura.",
+      "texto": "Mary Beckett sitúa Una mujer de Belfast (El Pasaje de los Panoramas) en narrativa contemporánea. Quien busca una mujer y Belfast como ejes, en un volumen breve, tiene esos dos datos en el título.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "168 páginas tiene el ejemplar de Errata naturae en El Pasaje de los Panoramas. Una mujer de Belfast va en tapa blanda y no constan Kindle ni audiolibro. El volumen impreso es, por tanto, la única opción registrada.",
+      "texto": "Errata naturae lo publica en tapa blanda con 168 páginas. No aparece Kindle entre los formatos disponibles de Una mujer de Belfast (El Pasaje de los Panoramas).",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
         "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Veinticuatro horas en la vida de una mujer: 6, de Stefan Zweig, también pone a una mujer en el título. La diferencia es el marco: veinticuatro horas en Zweig frente a Belfast en Mary Beckett.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788495359391",
+        "isbn-9788410903838"
       ]
     }
   ],

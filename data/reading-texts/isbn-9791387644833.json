@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "TEATRO DE MERIDA enmarca Timón de Atenas, de Joaquín Hinojosa, como texto para la escena. Ocupa 258 páginas, una extensión que va más allá de una pieza breve de lectura rápida.",
+      "texto": "Timón de Atenas (TEATRO DE MERIDA), de Joaquín Hinojosa, pertenece al teatro y está vinculado por su título a TEATRO DE MERIDA. Su presentación interesa a lectores de textos dramáticos relacionados con ese ámbito teatral. La obra también aparece clasificada en arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Uvedebe sacó Timón de Atenas (TEATRO DE MERIDA), de Joaquín Hinojosa, en tapa blanda el 10 de julio de 2025. Son 258 páginas en castellano y ese formato impreso es el único disponible.",
+      "texto": "Timón de Atenas (TEATRO DE MERIDA) tiene 258 páginas en tapa blanda. Uvedebe publica esta edición de Joaquín Hinojosa en castellano, con fecha editorial de 2025-07-10. La encuadernación corresponde al volumen identificado como TEATRO DE MERIDA.",
       "evidencias": [
-        "editorial",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Medea: 062, de Manuel Canseco, comparte con Timón de Atenas (TEATRO DE MERIDA) su vinculación con el teatro de Mérida. La referencia de Medea recoge su estreno en el Teatro Romano de Mérida, mientras que la obra de Joaquín Hinojosa incorpora TEATRO DE MERIDA en el título. La comparación permite relacionar dos textos dramáticos asociados a ese espacio teatral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387644963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7efc0e2961494b41",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

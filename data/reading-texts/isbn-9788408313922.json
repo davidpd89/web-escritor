@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noriko Morishita escribe Cada día es un buen día (Novela) como narrativa contemporánea de 208 páginas. No encaja con quien busque novela histórica extensa ni ensayo de autoayuda directo.",
+      "texto": "Cada día es un buen día (Novela), de Noriko Morishita, combina narrativa contemporánea con una orientación editorial hacia la autoayuda y el tiempo libre. El título plantea una valoración positiva de la experiencia cotidiana. Su clasificación interesa a lectores que buscan ficción relacionada con la reflexión sobre la vida diaria.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "208 páginas de Noriko Morishita en libro de bolsillo de Booket caben en trayectos cortos y se sostienen con una mano. Al constar solo tapa blanda, no hay lectura en móvil ni en lector electrónico para Cada día es un buen día (Novela). Es formato de llevar encima y terminar sin que pese en el bolso.",
+      "texto": "Cada día es un buen día (Novela) tiene 208 páginas en formato de libro de bolsillo y encuadernación de tapa blanda. Booket publica esta edición de Noriko Morishita en castellano. La fecha de publicación editorial es 2026-01-14.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "autores",
-        "edicion",
         "editorial",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas del gato viajero (Narrativa), de Hiro Arikawa, comparte con Cada día es un buen día (Novela) su presentación como narrativa centrada en experiencias reconocibles de la vida. La diferencia está en el motivo anunciado: Hiro Arikawa presenta las crónicas de un gato viajero, mientras que Noriko Morishita relaciona su obra con una valoración positiva de cada día. Cada día es un buen día también aparece vinculada editorialmente a la autoayuda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426430601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eb8442a115080d6d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

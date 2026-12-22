@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlos García Rodríguez escribe El embrujo esmeralda para Editorial Autografía. Solo suma 44 páginas, una extensión muy breve para narrativa adulta. El embrujo y lo esmeralda del título son sus señas concretas.",
+      "texto": "Carlos García Rodríguez firma El embrujo esmeralda, ubicado entre clásicos y narrativa contemporánea. Sus 44 páginas lo dejan como lectura muy corta frente a una novela al uso, con fecha editorial del 2026-11-11.",
       "evidencias": [
         "autores",
         "titulo",
-        "editorial",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Autografía edita El embrujo esmeralda, de Carlos García Rodríguez, en encuadernación blanda con 44 páginas. La edición en castellano lleva ISBN 9791388470950 y fecha 2026-11-11. No consta Kindle ni encuadernación dura para este título breve.",
+      "texto": "El embrujo esmeralda, de Carlos García Rodríguez, sale en Editorial Autografía con fecha del 2026-11-11. La única opción recogida es tapa blanda en castellano, identificada por 9791388470950. Son 44 páginas entre clásicos y narrativa contemporánea, sin Kindle ni tapa dura.",
       "evidencias": [
-        "editorial",
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
         "isbn13",
-        "fecha_publicacion"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hijos de Nareth, de Eva Wells, comparte ficha escueta sin subtítulo explicativo, igual que El embrujo esmeralda. La diferencia visible está en la autoría y en que este título remite a un embrujo, mientras aquel nombra a Nareth.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388532825"
       ]
     }
   ],

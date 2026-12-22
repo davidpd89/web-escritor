@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuel Yebra Fernández sitúa El camino del cuco en misterio y thriller, y también en ocio y tiempo libre. Sus 162 páginas plantean una novela de misterio contenida, con el camino y el cuco como imágenes del título. Ediciones el Forastero lo publica en castellano.",
+      "texto": "Manuel Yebra Fernández firma El camino del cuco, un título de 162 páginas que cruza misterio y tiempo libre. Conviene a quien busca una lectura breve de intriga sin el peso de una novela extensísima.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones el Forastero publica El camino del cuco en tapa blanda. La edición en castellano tiene 162 páginas y es el único formato disponible.",
+      "texto": "Ediciones el Forastero S.l. edita El camino del cuco solo en tapa blanda, con 162 páginas en castellano. La ficha registra su publicación el 2026-10-23, sin variantes en Kindle o audiolibro.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
         "idioma",
-        "numero_paginas"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Murdoku: 80 acertijos de lógica y asesinatos: 80 acertijos de lógica y asesinatos (Voces de hoy), de Manuel Garand comparte el terreno lúdico del enigma, aunque se estructura como batería de problemas. En cambio, La asesina no es Elisa. Elimina uno a uno los sospechosos y descubre al culpable: Un libro puzle criminal con más de 4 (FICCIÓN), de Martin D. Lambert, plantea un descarte explícito de sospechosos que no define el planteamiento de El camino del cuco.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387869380",
+        "isbn-9791259578990"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d96d33b5cf8a82f8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

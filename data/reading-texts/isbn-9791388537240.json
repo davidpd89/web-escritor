@@ -4,44 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "TITANES sitúa a Yosy Blanco García en un álbum infantil de 36 páginas publicado por Babidi-bú. Su extensión breve y la inclusión editorial en autoayuda lo acercan a una lectura acompañada sobre la voz que nombra el título.",
+      "texto": "Lía se comunica con un aparato guardado junto a su merienda y un dinosaurio. Quien busca un cuento infantil sobre dar más tiempo para escuchar encuentra también la búsqueda de la gata desaparecida en el parque.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "TITANES, de Yosy Blanco García, se publica en tapa dura en Babidi-bu Libros, en castellano, con fecha editorial 2026-12-07. Son 36 páginas para un título que la editorial incluye en autoayuda y el catálogo en Infantil y juvenil. Kindle y audiolibro no están entre los formatos disponibles, así que la elección se reduce a esa edición impresa breve.",
+      "texto": "36 páginas en tapa dura componen el ejemplar de Babidi-bu Libros dentro de TITANES, firmado por Yosy Blanco García. No figura en tapa blanda ni en Kindle entre los formatos citados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "sinopsis_editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manuel, el veraz: 0 (DIEZ SURICATOS), de Alfredo García Gregorio, comparte el formato breve infantil y un personaje central nombrado en el título. Frente a Manuel, el veraz, el libro de Yosy Blanco García se organiza alrededor de una voz dentro de TITANES.",
+      "texto": "La Tribu del Respeto: Un cuento para luchar contra el bullying (Cuentos infantiles de Lucía, mi pediatra) comparte el cuento infantil con un tema de convivencia. Se diferencia porque aquel nombra el bullying y este se centra en Lía, su comunicador y la gata del parque.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388050688"
+        "isbn-9788408312512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "739de667e78141fa",
+  "fuente_hash": "5a5cb1ceb3797ad5",
   "origen": "meta-web"
 }

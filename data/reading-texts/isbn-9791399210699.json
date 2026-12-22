@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Correspondencia 1952 - 1967 presenta materiales epistolares vinculados a Martin Heidegger Ludwig von Ficker dentro del ámbito de la filosofía. Su delimitación temporal y su formato de correspondencia lo sitúan entre las lecturas de interés para quienes estudian documentos personales relacionados con el pensamiento filosófico.",
+      "texto": "Martin Heidegger Ludwig von Ficker da nombre a una Correspondencia 1952 - 1967 para lectores de filosofía interesados en cartas entre esos años. Ápeiron Ediciones la publica en castellano con 166 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 166 páginas de Correspondencia 1952 - 1967 se publican en tapa blanda bajo el sello Ápeiron Ediciones. Esta edición en castellano lleva el ISBN 9791399210699 y tiene fecha de publicación editorial 2026-07-13.",
+      "texto": "Correspondencia 1952 - 1967, de Martin Heidegger Ludwig von Ficker, se publica en tapa blanda con Ápeiron Ediciones. Son 166 páginas en castellano, con fecha 2026-07-13 e ISBN 9791399210699. No figuran tapa dura, Kindle ni audiolibro entre los formatos de esta correspondencia.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
+        "numero_paginas",
         "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diarios: 1 (Eidos), de Ralph Waldo Emerson, recoge diarios, mientras Martin Heidegger Ludwig von Ficker aparece ligado a una correspondencia de 1952 - 1967. Cuestiones liberales: Historia de una metamorfosis, de Luis Martínez de Velasco, sigue una metamorfosis histórica y no un intercambio de cartas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399308365",
+        "isbn-9788494425202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "659807cfeba18f0b",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

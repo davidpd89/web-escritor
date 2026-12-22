@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El lugar donde todo encaja, de Sr. Carlos Serra Monguió, ocupa 200 páginas de narrativa juvenil. Carlos Serra Monguió figura también como editorial, con publicación el 2026-11-28. Es una novela juvenil completa en un solo volumen, no una entrega numerada en el título.",
+      "texto": "Con 200 páginas de extensión media, El lugar donde todo encaja apunta a lectores juveniles que buscan narrativa contemporánea sin el volumen de una trilogía. Sr. Carlos Serra Monguió publica esta edición en castellano el 28 de noviembre de 2026. Encaja con quien prefiere una novela autoconclusiva frente a antologías corales.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial",
+        "numero_paginas",
+        "idioma",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Carlos Serra Monguió figura como editorial de esta edición en tapa blanda y 200 páginas. No aparece Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Tapa blanda · Carlos Serra Monguió figura como sello y edición única de El lugar donde todo encaja. Reúne 200 páginas en castellano bajo el ISBN 9788409930142, sin variantes digitales.",
       "evidencias": [
+        "titulo",
+        "edicion",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 citas a ciegas (Ficción), de Ashley Elston comparte el foco juvenil con El lugar donde todo encaja, aunque aquella arranca con citas encadenadas. El círculo escarlata (Nueva edición): 2 (Biblioteca César Mallorquí), de César Mallorquí, en cambio, se inserta en una serie numerada.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9788468372198"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b6fd34a7c9cae43e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

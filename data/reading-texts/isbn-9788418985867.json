@@ -4,46 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Piedras y barro: Los desheradados de la tierra, de Amable Pillado, se presenta como una novela histórica de 672 páginas. Su título introduce la referencia a los desheredados y a la tierra, mientras que su clasificación sitúa la obra dentro de la ficción vinculada al pasado.",
+      "texto": "Los desheradados de la tierra protagonizan, desde el subtítulo, la novela histórica de Amable Pillado. Piedras y barro: Los desheradados de la tierra suma 672 páginas, una extensión para lectura continuada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 672 páginas de Piedras y barro: Los desheradados de la tierra corresponden a una edición en tapa blanda de El Club de la Niebla. Esta presentación en castellano de la novela histórica de Amable Pillado lleva el ISBN 9788418985867, que identifica el volumen impreso.",
+      "texto": "672 páginas en tapa blanda tiene Piedras y barro: Los desheradados de la tierra, de Amable Pillado. El Club de la Niebla lo publica en castellano con fecha editorial 2026-10-05. Kindle y audiolibro no figuran como formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
-        "autores",
-        "categorias",
-        "isbn13"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La tierra de Álvar Fáñez (Novela histórica), de Antonio Pérez Henares, comparte con Piedras y barro: Los desheradados de la tierra su adscripción a la novela histórica y la presencia de la tierra en el título. La primera identifica expresamente a Álvar Fáñez, mientras que la obra de Amable Pillado destaca a los desheredados y desarrolla su narración en 672 páginas.",
+      "texto": "El barro dorado: Balada de manises comparte la materia del barro en el título, con forma de balada. En tierra de indios. El descubrimiento del Lejano Oeste (Descubridores) sitúa su tierra en el Lejano Oeste, lejos de los desheradados de aquí.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788416392056"
+        "isbn-9791388202391",
+        "isbn-9788483431757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9107b02c32e38291",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

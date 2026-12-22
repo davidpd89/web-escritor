@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un intelectual en su memoria plantea la memoria de un intelectual como eje. César De la Lama Chamorro lo firma en un volumen de 226 páginas.",
+      "texto": "Un intelectual en su memoria, de César De la Lama Chamorro, se sitúa entre el ensayo, la historia y las biografías y memorias. Su título centra la atención en la figura de un intelectual y en la memoria, mientras que la clasificación editorial destaca el ensayo histórico. Es una obra de 226 páginas orientada a lectores adultos interesados en estas materias.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Amarante publica Un intelectual en su memoria en tapa blanda con 226 páginas, el 2021-09-01. César De la Lama Chamorro firma esta edición en castellano, recogida solo en ese formato.",
+      "texto": "Un intelectual en su memoria se publica en tapa blanda bajo el sello Editorial Amarante. Esta edición en castellano contiene 226 páginas y lleva fecha editorial del 2021-09-01. Es la encuadernación recogida para el libro de César De la Lama Chamorro.",
       "evidencias": [
-        "editorial",
         "titulo",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
         "fecha_publicacion",
-        "autores",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Benito Arias Montano: En la escondida senda (Ensayo) nombra a Benito Arias Montano como figura central. Los maestros que no tuvimos desplaza el foco a los maestros, frente al intelectual de este título.",
+      "texto": "El mundo de ayer: Memorias de un europeo (Clásicos), de Stefan Zweig, permite comparar Un intelectual en su memoria con otra obra vinculada a la memoria y la historia. La diferencia está en el enfoque anunciado por sus títulos: Stefan Zweig identifica expresamente unas memorias europeas, mientras que César De la Lama Chamorro centra el suyo en un intelectual y lo sitúa editorialmente entre el ensayo y la historia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388127298",
-        "isbn-9791387510558"
+        "isbn-9788410313835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "171467ea1cb5d8e1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

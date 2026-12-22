@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Carlos Suñén García-Vaquero reúne 156 páginas en Adivinanza, un título adscrito a poesía en castellano. Publicado el 12 de diciembre de 2026 por Juan Carlos Suñén, se ajusta a lectores habituales del género lírico.",
+      "texto": "Adivinanza, de Juan Carlos Suñén García-Vaquero, pertenece al ámbito de la poesía. Su publicación bajo el sello Juan Carlos Suñén y su clasificación poética lo sitúan entre las obras literarias de este género.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Juan Carlos Suñén edita Adivinanza en tapa blanda con 156 páginas en castellano. La ficha registra solo esa encuadernación, etiquetada como Tapa blanda · Juan Carlos Suñén. Carece de menciones a Kindle, tapa dura o audiolibro en el catálogo.",
+      "texto": "Adivinanza cuenta con 156 páginas en tapa blanda y está publicado en castellano. La edición figura bajo el sello Juan Carlos Suñén, con fecha del 12 de diciembre de 2026, dentro del ámbito de la poesía.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cuaderno de Emma comparte con Adivinanza su relación con la escritura literaria, aunque sus títulos plantean enfoques distintos. El primero remite a un cuaderno asociado a Emma, mientras que Adivinanza, de Juan Carlos Suñén García-Vaquero, pertenece al ámbito de la poesía y sitúa el enigma como referencia de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410051133"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cf1b44591bb58a79",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

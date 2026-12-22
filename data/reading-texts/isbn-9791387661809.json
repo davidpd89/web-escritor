@@ -4,45 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El volumen 21 de Ciudad Real Ensayo reúne a Varios autores en torno a Ciudad Real entre líneas. Quien sigue esa colección encuentra aquí el tramo amplio anterior al volumen siguiente, con Serendipia Editorial como sello.",
+      "texto": "La historia de Ciudad Real, desde el siglo IX anterior a nuestra era hasta el XX, es el tema de este volumen de Varios autores. La denominación Aquí nunca pasó nada II lo identifica como una segunda entrega, dentro de la colección Ciudad Real Ensayo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Ciudad Real funciona como eje y las líneas del subtítulo marcan el enfoque de este volumen 21. El recorrido temporal indicado en el título abarca desde el siglo IX hasta el siglo XX, dentro de Ciudad Real Ensayo.",
+      "texto": "La historia de Ciudad Real constituye el objeto de estudio de este volumen de la colección Ciudad Real Ensayo. Su recorrido comienza en el siglo noveno anterior a nuestra era y alcanza el siglo veinte, según el periodo indicado en el título.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Serendipia Editorial reúne 404 páginas en tapa blanda. No consta otro formato para este volumen 21 de Ciudad Real Ensayo.",
+      "texto": "Serendipia Editorial publica Aquí nunca pasó nada II: Cíudad Real entre líneas (IX a. C. Al XX d. C.): 21 (Ciudad Real Ensayo) en tapa blanda, con 404 páginas en castellano. La fecha de publicación es junio de 2026 y el volumen pertenece a la colección Ciudad Real Ensayo.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Espárrago Rock, a contrapelo (Extensión Universitaria), de Varios autores, también parte de una autoría colectiva y de una cultura situada. Este volumen 21 de Ciudad Real Ensayo se diferencia por su arco histórico sobre Ciudad Real, frente al Espárrago Rock del otro título.",
+      "texto": "Aquí nunca pasó nada III: Ciudad Real entre líneas (XIX al XXI): 22 (Ciudad Real Ensayo) pertenece a la misma colección y mantiene Ciudad Real como ámbito de estudio. La tercera entrega abarca los siglos diecinueve a veintiuno, mientras que Aquí nunca pasó nada II extiende su recorrido desde el siglo noveno anterior a nuestra era hasta el veinte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788433875761"
+        "isbn-9791387661908"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1aa19ce859d25e12",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

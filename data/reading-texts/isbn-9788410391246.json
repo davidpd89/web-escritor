@@ -1,39 +1,47 @@
 {
   "id": "isbn-9788410391246",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance con fantasía que buscan una novela de Ashley Poston de 352 páginas. No encaja igual con quien prefiera ensayo, poesía o una narración pensada para público infantil.",
+      "texto": "El sonido del amor, de Ashley Poston, se sitúa en el romance con elementos de fantasía y romantasy. El título relaciona el amor con el sonido, mientras que su clasificación combina la temática romántica con la fantástica. Titania publica esta obra en castellano para lectores interesados en esa combinación de géneros.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 352 páginas se llevan con facilidad para leer fuera de casa. En Kindle, se lee en el móvil o en un lector y ocupa menos espacio que reunir varios volúmenes en papel.",
+      "texto": "El sonido del amor puede elegirse en tapa blanda o Kindle. La edición impresa de Titania tiene 352 páginas y está publicada en castellano, con fecha editorial de 2025-10-14. Kindle constituye la alternativa digital de esta obra de Ashley Poston.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Un amor de novela (Titania fresh), de Ashley Poston, porque comparte autoría y colección, aunque cambia la historia. Frente a El amor ha muerto (Best Seller | Ficción), también de Ashley Poston, la diferencia visible está en la presentación editorial del título.",
+      "texto": "A siete años de ti, de Ashley Poston, permite comparar El sonido del amor con otra obra de la misma autora cuyo título incorpora una referencia afectiva. La diferencia está en el motivo anunciado: A siete años de ti introduce una distancia temporal, mientras que El sonido del amor vincula el sentimiento amoroso con el sonido. Esta última aparece clasificada como romance, fantasía y romantasy.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410391208",
-        "isbn-9788466375610"
+        "isbn-9788410391154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "204c544353ab5c22",
-  "origen": "meta-web"
+  "fuente_hash": "ede9941bb3049d34",
+  "origen": "copilot-web"
 }
