@@ -28,6 +28,9 @@ from datetime import datetime
 from pathlib import Path
 from meta_control import Control
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
+import proceso as proceso_ci  # noqa: E402  (git con plazo que mata el árbol entero)
+
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = ROOT / 'scripts'
 SALIDA = Path(os.environ.get('META_OUT', r'C:\GIT\wt-textos-bucle\.local\reading-texts\out'))
@@ -60,7 +63,7 @@ def espera_tras_fallo(fallos):
     return ESPERAS[min(max(fallos, 1), len(ESPERAS)) - 1]
 
 
-def refrescar_arbol(root=ROOT, ejecutar=subprocess.run, ahora_s=time.time):
+def refrescar_arbol(root=ROOT, ejecutar=proceso_ci.run, ahora_s=time.time):
     """Deja el árbol en `origin/main` (los cambios fusionados entran sin reiniciar a mano). True si quedó actualizado.
     Un `index.lock` de más de 1 h es de un git muerto y se aparta (mismo criterio que bucle.py). Un fallo de git no
     para el bucle: sigue con el árbol que tenga. Los cambios versionados se conservan en una rama local de

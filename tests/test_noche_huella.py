@@ -55,7 +55,7 @@ class Huella(unittest.TestCase):
         self.assertFalse(self.cambia('.ci/informe.md'))
 
     def test_sin_git_no_bloquea(self):
-        with unittest.mock.patch.object(noche.subprocess, 'run', side_effect=OSError):
+        with unittest.mock.patch.object(noche.proceso_ci, 'run', side_effect=OSError):
             self.assertIsNone(noche._codigo())
 
 

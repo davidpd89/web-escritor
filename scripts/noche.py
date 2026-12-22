@@ -56,6 +56,9 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
+import proceso as proceso_ci  # noqa: E402  (git con plazo: al vencer cae el árbol entero)
+
 MADRID = ZoneInfo('Europe/Madrid')
 FICHERO = 'noche.json'
 HORA_FIN = 6                 # la noche de carga acaba a las 06:00 de Madrid (después Actions es del código)
@@ -373,7 +376,7 @@ def escribir(noche, mensaje, rehacer=None):
 def _head():
     """El commit del código que corre (no GITHUB_SHA: la carga puede hacer reset --hard origin/main)."""
     try:
-        return subprocess.run(['git', 'rev-parse', 'HEAD'], capture_output=True, text=True, check=True,
+        return proceso_ci.run(['git', 'rev-parse', 'HEAD'], capture_output=True, text=True, check=True,
                               timeout=30).stdout.strip()
     except (OSError, subprocess.SubprocessError):
         return os.environ.get('GITHUB_SHA', '')
@@ -384,7 +387,7 @@ def _codigo():
     un informe no cambian el resultado de un test; un arreglo de datos sí). None si git no responde: sin huella no se
     bloquea nada."""
     try:
-        arbol = subprocess.run(['git', 'ls-tree', 'HEAD'], capture_output=True, text=True, check=True,
+        arbol = proceso_ci.run(['git', 'ls-tree', 'HEAD'], capture_output=True, text=True, check=True,
                                timeout=30).stdout
     except (OSError, subprocess.SubprocessError):
         return None

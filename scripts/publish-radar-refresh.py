@@ -18,6 +18,9 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
+import proceso as proceso_ci  # noqa: E402  (git con plazo: al vencer cae el árbol entero)
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import materializar_generados as materializar  # noqa: E402
 import gh_listas  # noqa: E402
@@ -633,7 +636,7 @@ TOPE_FICHEROS_PR = 3000
 
 
 def _git_salida(*args, cwd=None):
-    return subprocess.run(['git', *args], cwd=cwd, check=True, capture_output=True, text=True, encoding='utf-8',
+    return proceso_ci.run(['git', *args], cwd=cwd, check=True, capture_output=True, text=True, encoding='utf-8',
                           errors='replace', timeout=600).stdout
 
 

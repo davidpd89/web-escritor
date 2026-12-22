@@ -131,7 +131,7 @@ class ClaveTest(unittest.TestCase):
             self.assertEqual(llm.clave('GROQ_API_KEY'), 'abc')
 
     def test_sin_git_no_rompe(self):
-        with mock.patch.object(llm.subprocess, 'run', side_effect=OSError):
+        with mock.patch.object(llm.proceso_ci, 'run', side_effect=OSError):
             self.assertIsNone(llm.checkout_principal())
 
 

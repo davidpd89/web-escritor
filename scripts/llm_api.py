@@ -18,6 +18,9 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
+import proceso as proceso_ci  # noqa: E402  (git con plazo: al vencer cae el árbol entero)
+
 ROOT = Path(__file__).resolve().parents[1]
 PROVEEDORES = {
     'gemini': ('https://generativelanguage.googleapis.com/v1beta/openai/chat/completions', 'GEMINI_API_KEY', 'gemini-flash-latest'),
@@ -45,7 +48,7 @@ def checkout_principal(raiz=ROOT):
     El 08/12 el bucle Gemini de wt-textos-bucle no encontraba la clave: ROOT.parents[1] era C:/ y no el repo.
     """
     try:
-        comun = subprocess.run(['git', 'rev-parse', '--path-format=absolute', '--git-common-dir'], cwd=raiz,
+        comun = proceso_ci.run(['git', 'rev-parse', '--path-format=absolute', '--git-common-dir'], cwd=raiz,
                                capture_output=True, text=True, timeout=10, check=True).stdout.strip()
     except (OSError, subprocess.SubprocessError):
         return None

@@ -32,6 +32,31 @@ def matar_arbol(pid: int) -> None:
             pass   # el grupo ya terminó
 
 
+def run(cmd, *, timeout: float, check: bool = False, capture_output: bool = False, **kw):
+    """`subprocess.run` con plazo que, al vencer, mata el árbol entero y relanza TimeoutExpired.
+
+    22/12: en Windows `git` es un envoltorio (Git\\cmd\\git.exe) que lanza el git.exe real; `subprocess.run(timeout=)`
+    mataba solo el envoltorio y el `git fetch` nieto seguía vivo. Los bucles de textos acumularon 16 fetch huérfanos
+    en dos horas, que se pisaban entre sí y hacían vencer los siguientes. Mismo contrato que subprocess.run."""
+    if capture_output:
+        kw['stdout'] = kw['stderr'] = subprocess.PIPE
+    kw.setdefault('stdin', subprocess.DEVNULL)
+    with subprocess.Popen(cmd, start_new_session=os.name != 'nt', **kw) as p:  # noqa: S603  # nosec B603
+        try:
+            out, err = p.communicate(timeout=timeout)
+        except subprocess.TimeoutExpired:
+            matar_arbol(p.pid)
+            try:
+                p.communicate(timeout=30)
+            except subprocess.TimeoutExpired:
+                pass   # un nieto fuera del árbol con la tubería abierta: se abandona
+            raise
+    r = subprocess.CompletedProcess(cmd, p.returncode, out, err)
+    if check:
+        r.check_returncode()
+    return r
+
+
 def ejecutar(cmd, plazo: float, salida=None, **kw) -> tuple[int, str]:
     """Ejecuta `cmd` con plazo. Devuelve (rc, texto).
 

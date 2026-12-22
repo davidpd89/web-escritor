@@ -6,6 +6,7 @@ existen y tumba la publicación. Aquí: `-z` (sin comillas) y `--no-renames` (ca
 """
 import os
 import subprocess
+import sys
 
 
 LOTE_ARGV = 500   # rutas por llamada cuando git no las acepta por stdin
@@ -44,8 +45,13 @@ def nombres(cwd, sub, *args, check=True, timeout=None, env=None):
     las parte o las deja con comillas; sin `--no-renames`, un renombrado solo enseña el destino. Con check=False
     devuelve None si git falla (en vez de CalledProcessError). Para el árbol publicado: arbol_publicado.listar()."""
     extra = ['-z', *(['--no-renames'] if sub in CON_RENOMBRADOS else [])]
-    r = subprocess.run(['git', sub, *extra, *args], cwd=cwd, capture_output=True, check=check, timeout=timeout,
-                       env=env)
+    if timeout is not None:   # al vencer cae el árbol entero (scripts/ci/proceso.py)
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ci'))
+        import proceso
+        correr = proceso.run
+    else:
+        correr = subprocess.run
+    r = correr(['git', sub, *extra, *args], cwd=cwd, capture_output=True, check=check, timeout=timeout, env=env)
     return partir(r.stdout) if r.returncode == 0 else None
 
 

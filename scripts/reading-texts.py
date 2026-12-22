@@ -28,6 +28,9 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from contextlib import contextmanager
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
+import proceso as proceso_ci  # noqa: E402  (git con plazo: al vencer cae el árbol entero)
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
 import git_estado
 import gh_listas
@@ -1581,9 +1584,14 @@ def note_failure(ids, streak, parked):
 
 
 def git(*args, cwd=ROOT, capture=False, timeout=None):
+    if timeout is not None:
+        # Al vencer cae el árbol entero: en Windows el git.exe real es nieto y quedaba vivo (scripts/ci/proceso.py).
+        r = proceso_ci.run(['git', *args], cwd=cwd, check=True, timeout=timeout, capture_output=capture,
+                        text=True, encoding='utf-8')
+        return r.stdout if capture else None
     if capture:
-        return subprocess.check_output(['git', *args], cwd=cwd, text=True, encoding='utf-8', timeout=timeout)
-    subprocess.run(['git', *args], cwd=cwd, check=True, timeout=timeout)
+        return subprocess.check_output(['git', *args], cwd=cwd, text=True, encoding='utf-8')
+    subprocess.run(['git', *args], cwd=cwd, check=True)
 
 
 # 21/12: un `git fetch` del bucle de ChatGPT se quedó colgado del 19/12 22:28 al 21/12 (sin red a medias y sin tope):

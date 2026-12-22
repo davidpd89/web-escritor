@@ -11,6 +11,9 @@ import subprocess
 import sys
 import time
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
+import proceso as proceso_ci  # noqa: E402  (git con plazo: al vencer cae el árbol entero)
+
 from meta_control import file_lock
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -63,8 +66,8 @@ def servir(args):
     with file_lock(args.base / 'servicio.lock', blocking=False):
         # Se pueden actualizar informes mientras corre; el código debe corresponder al commit fijado.
         def git(*flags):
-            return subprocess.check_output(['git', *flags], cwd=ROOT, text=True, encoding='utf-8',
-                creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0), timeout=60).strip()
+            return proceso_ci.run(['git', *flags], cwd=ROOT, text=True, encoding='utf-8', check=True, capture_output=True,
+                creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0), timeout=60).stdout.strip()
         if git('status', '--porcelain', '--untracked-files=no', '--', 'scripts/'):
             raise RuntimeError('Worktree con cambios de código sin commit')
         commit, started = git('rev-parse', 'HEAD'), time.time()
