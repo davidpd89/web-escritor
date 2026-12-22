@@ -44,6 +44,16 @@ class AuthorLinksTest(unittest.TestCase):
         links.check(self.root, today=date(2026, 11, 23), fetch=lambda u: 200)
         self.assertTrue(links.alive('https://sello.example/', self.root))
 
+    def test_biography_source_is_checked_and_unlinked_only_when_known_dead(self):
+        # 22/12: la nota biográfica de la editorial se pintaba aunque su comprobación diera Timeout (PR #2635).
+        authors = json.loads((self.root / 'data/reading-authors.json').read_text(encoding='utf-8'))
+        authors['autores'].append({'nombre': 'C', 'biografia_fuente_url': 'https://editorial.example/c'})
+        (self.root / 'data/reading-authors.json').write_text(json.dumps(authors), encoding='utf-8')
+        self.assertIn('https://editorial.example/c', links.urls(self.root))
+        self.assertFalse(links.dead('https://editorial.example/c', self.root))  # sin comprobar: se sigue enlazando
+        links.check(self.root, today=date(2026, 11, 23), fetch=lambda u: 'error: TimeoutError')
+        self.assertTrue(links.dead('https://editorial.example/c', self.root))
+
     def test_recent_results_are_reused_and_old_ones_rechecked(self):
         links.check(self.root, today=date(2026, 11, 23), fetch=self.fetch)
         calls = []

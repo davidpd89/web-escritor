@@ -88,6 +88,21 @@ class FullSynopsisTests(unittest.TestCase):
         self.assertTrue(builder.card_synopsis(book).endswith('…'))
         self.assertNotIn('\n', builder.meta_synopsis(book))
 
+    def test_card_never_shows_the_base_description_when_the_own_ficha_has_a_summary(self):
+        # David 21/12: la tarjeta nunca repite «X, de Y. Edición de Z…»; sin sinopsis, el resumen de la ficha propia.
+        base = 'Libro, de Autora. Edición de Sello en castellano, en tapa blanda. Consta de 200 páginas.'
+        book = {'id': 'isbn-1', 'descripcion_breve': base}
+        own = {'bloques': [{'modulo': 'que_formato_elegir', 'texto': 'En tapa blanda se lee bien.'},
+                           {'modulo': 'para_quien', 'texto': 'Para quien busca  una novela coral.'}]}
+        with patch.dict(builder.OWN_TEXTS, {'isbn-1': own}, clear=True):
+            self.assertEqual(builder.card_synopsis(book), 'Para quien busca una novela coral.')
+            own['bloques'].append({'modulo': 'temas_y_enfoque', 'texto': 'Aborda la memoria familiar.'})
+            self.assertEqual(builder.card_synopsis(book), 'Aborda la memoria familiar.')
+            # La sinopsis editorial manda sobre la ficha propia.
+            self.assertEqual(builder.card_synopsis(dict(book, sinopsis_breve='Una sinopsis real.')), 'Una sinopsis real.')
+        with patch.dict(builder.OWN_TEXTS, {}, clear=True):
+            self.assertEqual(builder.card_synopsis(book, limit=500), base)
+
     def test_backfill_reads_official_page_once_and_checks_isbn(self):
         data = {'libros': [{'isbn13': '9791387740382', 'fuente_bibliografica_url': 'https://editorial.example/ficha'},
                            {'isbn13': '9780000000002', 'sinopsis_tipo': 'resumen_propio', 'fuente_bibliografica_url': 'https://editorial.example/otra'}]}

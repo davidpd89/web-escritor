@@ -222,6 +222,8 @@ def payload(data, b):
     if b.get('categorias_amazon'):
         # Los departamentos de la tienda: el modelo clasifica con ellos en vez de deducir el género de la sinopsis.
         evidence['categorias_amazon'] = b['categorias_amazon']
+    if b.get('saga_amazon'):
+        evidence['saga_amazon'] = b['saga_amazon']  # la ficha de Amazon ya dice saga y número: no hay que investigarlo
     evidence['sinopsis_editorial'] = source_text(b)
     formats = sorted({o['formato'] for o in catalogue.purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set()),
                      key=list(FORMAT_LABELS).index)
@@ -464,7 +466,7 @@ def source_hash(p):
     """Cambia si cambian los datos que sostienen el texto o el contrato; no por precios ni por los libros afines,
     que crecen con el catálogo (el constructor oculta la comparación si un afín deja de estar publicado), ni por los
     departamentos de Amazon, que sostienen la clasificación y llegan poco a poco con los listados."""
-    stable = {**p, 'evidencias': {k: v for k, v in p['evidencias'].items() if k not in ('afines_catalogo', 'categorias_amazon')},
+    stable = {**p, 'evidencias': {k: v for k, v in p['evidencias'].items() if k not in ('afines_catalogo', 'categorias_amazon', 'saga_amazon')},
               'afines_ids': None,
               'clasificacion_actual': None,  # la segunda opinión no invalida un texto ya escrito
               'modulos_permitidos': [m['modulo'] for m in p['modulos_permitidos'] if m['modulo'] != 'lecturas_afines'], 'version': VERSION}
@@ -1007,7 +1009,7 @@ def needs_login(pg, cc):
     if 'auth' in pg.url or 'login' in pg.url or cc._login_button_visible(pg):
         return True
     try:
-        pg.locator('[contenteditable="true"]').first.wait_for(state='visible', timeout=20000)
+        pg.locator('[contenteditable="true"]').first.wait_for(state='visible', timeout=45000)
         return False
     except Exception:  # noqa: BLE001 - sin editor no se puede escribir
         return True
@@ -1069,9 +1071,11 @@ def chat(question, port, wait_min, follow_up):
                     instant_power(pg)
                 chatgpt_pausa.comprobar_pagina(pg)
                 before = pg.locator(cc.ASSISTANT).count() if n else 0
-                pg.locator('[contenteditable="true"]').first.fill(message)
+                # 22/12: el proyecto tarda en cargar y, al enviar, navega de /project a /c/<id>. El clic se hacía, pero
+                # Playwright esperaba esa navegación 30 s y daba el turno por fallido: una hora con el mismo autor.
+                pg.locator('[contenteditable="true"]').first.fill(message, timeout=60000)
                 pg.wait_for_timeout(2000)
-                pg.locator(cc.SEND_BUTTON).first.click()
+                pg.locator(cc.SEND_BUTTON).first.click(no_wait_after=True, timeout=60000)
                 pg.wait_for_timeout(6000)
             # En un turno posterior, sin esperar al mensaje nuevo se releería la respuesta anterior (ya es JSON válido).
             for _ in range(20 if n else 0):
@@ -1330,10 +1334,41 @@ def consult_with_fallback(payloads, state, args):
 REPOSO_S = 5 * 60
 
 
+# 22/12: con la cola vacía el hijo dormía en silencio y el supervisor (textos_web_bucle.SIN_AVANCE_POR_PROVEEDOR,
+# 15 min en Copilot) lo daba por colgado: cada 15 min mataba su Edge y Copilot perdía la sesión del chat. La espera
+# escribe un latido cada LATIDO_S de espera acumulada, por debajo del menor plazo del supervisor.
+LATIDO_S = 10 * 60
+
+_AUTORES = {}
+
+
+def autor_si_vacio(args, out):
+    """Sin libros pendientes, el carril escribe una ficha de autor con su mismo chat (Copilot, Gemini, Meta) en vez de
+    esperar 10 min sin hacer nada: los libros se agotan y quedan miles de autores sin texto. Las fichas van a
+    .local/reading-author-texts/out junto a --out, donde las publica reading-texts.py publish. None = nada que hacer."""
+    if not getattr(args, 'autores_si_vacio', False) or getattr(args, 'send', None) is None:
+        return None
+    if 'mod' not in _AUTORES:
+        _AUTORES['mod'] = load_module('reading_author_texts_carril', 'scripts/reading-author-texts.py')
+    base = Path(out).resolve().parent.parent / 'reading-author-texts'
+    try:
+        done = _AUTORES['mod'].una_ficha(args.send, getattr(args, 'port', None), getattr(args, 'wait_min', 25),
+                                         base / 'out', base / 'state.json')
+    except Exception as exc:  # noqa: BLE001 - un fallo del chat con un autor no tumba el carril de libros
+        print(f'Autor sin hacer: {type(exc).__name__}: {exc}', flush=True)
+        return None
+    if done is not None:
+        args.ocioso = 0
+    return done
+
+
 def esperar(args, segundos, dormir=None):
     # time.sleep se busca al llamar (no al definir): los tests que lo sustituyen siguen sin dormir de verdad.
     dormir = dormir or time.sleep
-    args.ocioso = getattr(args, 'ocioso', 0) + segundos
+    antes = getattr(args, 'ocioso', 0)
+    args.ocioso = antes + segundos
+    if antes == 0 or antes // LATIDO_S != args.ocioso // LATIDO_S:
+        print(f'En espera: sin libros libres para este carril ({args.ocioso // 60} min)', flush=True)
     reposo = getattr(getattr(args, 'send', None), 'reposo', None)
     if reposo and args.ocioso >= REPOSO_S:
         if reposo():
@@ -1675,7 +1710,10 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     # La segunda opinión de ChatGPT viaja con los textos: el clasificador la aplica en cada carga y corrige el género y
     # el público (antes se quedaba en .local y no corregía nada). Solo de libros publicados; lo ya publicado se conserva.
     published_opinions = tree / 'data/reading-classification-gpt.json'
-    merged = {**read_json(published_opinions, {}), **{i: o for i, o in read_json(CLASIFICACION, {}).items() if i in books}}
+    # Los carriles (Copilot, Gemini, Meta) pasan --out como texto y guardan su opinión en out/clasificacion.opiniones,
+    # no en CLASIFICACION: hasta el 22/12 nadie la publicaba (unas 10 000 opiniones en local). Se juntan las dos.
+    local = {**read_json(out / 'clasificacion.opiniones', {}), **read_json(CLASIFICACION, {})}
+    merged = {**read_json(published_opinions, {}), **{i: o for i, o in local.items() if i in books}}
     if merged != read_json(published_opinions, {}):
         write_json(published_opinions, dict(sorted(merged.items())))
     # Fichas de autor (scripts/reading-author-texts.py): se revalidan con los datos de main antes de copiarlas.
@@ -2018,7 +2056,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
                 continue
             print('Sin pendientes', flush=True)
             break
-        else:  # sin pendientes se esperan los libros nuevos que traiga la ingesta
+        elif autor_si_vacio(args, out) is None:  # sin pendientes se esperan los libros nuevos que traiga la ingesta
             esperar(args, 600)
         if args.refresh_data:
             try:
@@ -2053,6 +2091,8 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     ru.add_argument('--publish-at', type=int, nargs='*', default=[],
                     help='horas de Madrid a las que publicar en segundo plano (p. ej. 21); sustituye a --publish-every')
     ru.add_argument('--refresh-data', action='store_true', help='releer el catálogo de origin/main tras cada lote')
+    ru.add_argument('--autores-si-vacio', action='store_true',
+                    help='sin libros pendientes, escribir fichas de autor con el mismo proveedor en vez de esperar')
     ru.add_argument('--proveedor', choices=['chatgpt', 'gemini', 'gemini-web', 'copilot-web', 'groq', 'meta', 'enrutador'], default='chatgpt',
                     help='chatgpt = chat web por Edge (--port); gemini/groq = API (scripts/llm_api.py); '
                     'meta = chat web por Edge (--meta-port, scripts/meta_web.py); '

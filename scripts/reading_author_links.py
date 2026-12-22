@@ -53,12 +53,21 @@ def alive(url: str, root: Path = ROOT) -> bool:
     return bool(entry) and ok(entry.get('estado'))
 
 
+def dead(url: str, root: Path = ROOT) -> bool:
+    """Comprobada y caída. La nota biográfica de la editorial se enlaza mientras no se sepa caída (22/12: una
+    fuente de Penguin con Timeout se pintaba igual y tumbaba test_every_rendered_author_link_was_checked)."""
+    entry = load(root).get(url)
+    return bool(entry) and not ok(entry.get('estado'))
+
+
 def urls(root: Path = ROOT) -> list[str]:
-    """Las URL de terceros que pinta una ficha de autor o de sello (las fuentes de sus textos propios)."""
+    """Las URL de terceros que pinta una ficha de autor o de sello (web, nota biográfica y fuentes de sus textos)."""
     found = []
     for author in json.loads((root / 'data/reading-authors.json').read_text(encoding='utf-8')).get('autores', []):
         if web := author.get('identificadores', {}).get('web'):
             found.append(web)
+        if bio := author.get('biografia_fuente_url'):
+            found.append(bio)
     textos = glob.glob(str(root / 'data/reading-author-texts/*.json')) + glob.glob(str(root / 'data/reading-publisher-texts/*.json'))
     for path in sorted(textos):
         found += [s['url'] for s in json.loads(Path(path).read_text(encoding='utf-8')).get('fuentes', []) if s.get('url')]

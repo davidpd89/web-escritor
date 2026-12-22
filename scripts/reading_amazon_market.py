@@ -24,7 +24,7 @@ RESOURCES=['itemInfo.title','itemInfo.byLineInfo','itemInfo.externalIds',
            'browseNodeInfo.browseNodes','browseNodeInfo.browseNodes.ancestor',
            # La cubierta viene en la misma respuesta: sin ella, 1398 libros seguían con la tipográfica (08/11).
            'images.primary.large']
-PRINT_FORMATS={'tapa-blanda','tapa-dura'}
+PRINT_FORMATS={'tapa-blanda','tapa-dura','bolsillo'}
 SALES_RANK_SOURCE='amazon_es_books'
 # Contrato con assets/reading-catalogue.js (validRank, 216 h): un puesto nunca vive más de 8 días.
 SALES_RANK_MAX_DAYS=8
@@ -37,7 +37,7 @@ PRICE_MIN_CENTS,PRICE_MAX_CENTS=100,100000
 # Un Kindle a 0,99 € es un precio de promoción real y se descartaba por «raro»: «El tao para ti» (11/12). Solo el digital.
 DIGITAL_PRICE_MIN_CENTS=99
 BINDINGS={'paperback':'tapa-blanda','tapa blanda':'tapa-blanda','mass market paperback':'tapa-blanda',
-          'libro de bolsillo':'tapa-blanda','hardcover':'tapa-dura','tapa dura':'tapa-dura',
+          'libro de bolsillo':'bolsillo','hardcover':'tapa-dura','tapa dura':'tapa-dura',
           'kindle':'ebook','formato kindle':'ebook','kindle edition':'ebook','version kindle':'ebook',
           'edicion kindle':'ebook','ebook kindle':'ebook','audio cd':'audiolibro','cd de audio':'audiolibro',
           'audible audiobook':'audiolibro','audiolibro de audible':'audiolibro','audiolibro':'audiolibro',
@@ -343,6 +343,20 @@ def amazon_list(value):
     return value if isinstance(value,list) else []
 
 
+def relabel_pocket(book,asin):
+    """La tapa blanda guardada con el ASIN que Amazon vende como «Libro de bolsillo» pasa a bolsillo, salvo que el libro
+    ya tenga otro bolsillo: entonces se queda como estaba y el barrido la marca como formato discrepante."""
+    options=book.get('formatos_compra') or []
+    if any(o.get('formato')=='bolsillo' and asin_from_url(o.get('url'))!=asin for o in options):
+        return 'tapa-blanda'
+    for o in options:
+        if o.get('formato')=='tapa-blanda' and asin_from_url(o.get('url'))==asin:
+            o['formato']='bolsillo'
+    if book.get('formato_edicion')=='tapa-blanda' and asin_from_url(book.get('url_amazon_afiliada'))==asin:
+        book['formato_edicion']='bolsillo'
+    return 'bolsillo'
+
+
 def select_offers(book,payload,tag,now,mismatches=None,family=None,strays=None):
     """Ofertas de la respuesta que son de este libro. `strays` recibe los ASIN guardados como formato del libro cuyo
     título en la API es otro libro (other_title): el barrido los quita de la ficha y los deja para revisar."""
@@ -404,6 +418,10 @@ def select_offers(book,payload,tag,now,mismatches=None,family=None,strays=None):
         fmt=known.get(asin) or BINDINGS.get(binding) or (isbn_match and book.get('formato_edicion')) or None
         if fmt and foreign_edition(book,fmt,asin) and not isbn_match:
             continue  # Otra edición en la misma encuadernación: su precio no es el de esta.
+        if asin in known and fmt=='tapa-blanda' and BINDINGS.get(binding)=='bolsillo':
+            # El bolsillo no es tapa blanda (David, 21/12): la edición guardada como tapa blanda que Amazon encuaderna
+            # como bolsillo pasa a bolsillo en la ficha, y su precio entra como bolsillo.
+            fmt=known[asin]=relabel_pocket(book,asin)
         if asin in known and BINDINGS.get(binding,fmt)!=fmt and not (fmt=='bolsillo' and BINDINGS.get(binding)=='tapa-blanda'):
             # Amazon manda sobre el formato de su ASIN: un precio de tapa dura no se publica como tapa blanda.
             if mismatches is not None:
@@ -893,8 +911,8 @@ def edge_format(nombre):
     return BINDINGS.get(key(nombre or ''))
 
 
-# El CD de audio no es el audiolibro que enlazamos (Audible); «Libro de bolsillo» es otra edición en tapa blanda: solo
-# ocupa la tapa blanda si es la propia ficha o si no hay otra.
+# El CD de audio no es el audiolibro que enlazamos (Audible); «Libro de bolsillo» es su propio formato (bolsillo), nunca
+# la tapa blanda.
 EDGE_SKIP={'cd de audio','audio cd'}
 POCKET='libro de bolsillo'
 
@@ -1346,10 +1364,17 @@ def audit_book(book,fetch,day):
     rating=page_rating(document)
     synopsis=page_synopsis(document)  # '' también se guarda: la ficha ya se miró y no tiene descripción
     ficha=page_ficha(document)
+    # 22/12: las fichas de un solo formato no pintan selector y su precio solo está en la caja de compra; 61 de 70
+    # fichas leídas ese día quedaban sin ningún precio. La caja es el precio de la propia ficha (la del ASIN abierto).
+    own=next((f for f,a in record['amazon'].items() if a==asin and f!='audiolibro'),None)
+    caja=edge_extract(document).get('precio')
+    buybox=euros_cents(caja) if isinstance(caja,str) else None
+    if own and buybox and 50<=buybox<=50000 and own not in ficha.get('precios',{}):
+        ficha.setdefault('precios',{})[own]=buybox
     if ficha and record['amazon'].get('audiolibro'):
         audible=audible_public_price(fetch,record['amazon']['audiolibro'],ficha.get('precios',{}).get('audiolibro_socio'))
         if audible:
-            ficha['precios']['audiolibro']=audible
+            ficha.setdefault('precios',{})['audiolibro']=audible
     return {**record,'estado':'ok','portada_amazon':page_cover_url(document),**({'valoracion':rating} if rating else {}),
             'sinopsis_amazon':synopsis,'sinopsis_v':SINOPSIS_V,**({'ficha':ficha} if ficha else {})}
 
@@ -1669,6 +1694,10 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
         backfill={b['id'] for b in queue if discovery_reason(b,now)=='metodo' and b['id'] not in taken}
         due+=[b for b in queue if b['id'] not in taken]
     stats={'attempted':0,'updated':0,'prices':0,'requests':0,'formats_added':0,'failures':[],'sin_oferta':[],'errores_amazon':{},'formato_discrepante':[],'formato_ajeno':[],'precio_raro':[],'portadas_api':0}
+    # La regla del precio desorbitado vale para lo ya guardado, no solo para el libro que toca revisar esta noche: el
+    # 22/12 quedaban 10 publicados de antes de la regla (tapa dura a 750 € frente a 9,45 €) esperando su turno semanal.
+    for book in books:
+        stats['precio_raro']+=drop_price_outliers(book)
     answers={}
     covers={}
     ranks={}

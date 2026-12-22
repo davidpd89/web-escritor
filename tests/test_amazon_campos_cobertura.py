@@ -18,6 +18,12 @@ def test_counts_fields_from_saved_records_and_flags_broken_ones():
     assert malos['valoracion: nota fuera de 1-5'] == 1
 
 
+def test_listing_rating_is_text():
+    # El barredor de listados guarda la nota como la pinta Amazon («4,7»), no como dict.
+    malos = cob.rotos(cob.filas({'a': {'valoracion': '4,7'}, 'b': {'valoracion': '9,0'}, 'c': {'valoracion': None}}))
+    assert malos['valoracion: nota fuera de 1-5'] == 1
+
+
 def test_doc_block_is_replaced_between_markers():
     with tempfile.TemporaryDirectory() as carpeta:
         _bloque_en(Path(carpeta))

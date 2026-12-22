@@ -77,13 +77,13 @@ por fecha. Para tenerla hay que añadir una pasada por relevancia por departamen
 | Valoración media y nº | `averageCustomerReviews` | ✅ (fichero de valoraciones) | estrellas | — | [ ] |
 | Histograma 5★…1★ | `customer-reviews_feature_div` | ❌ | barras de reparto de notas | baja | [ ] |
 | Autores **con su papel** | `bylineInfo_feature_div` | ❌ | «traducción de…», «ilustraciones de…» | alta | [ ] |
-| Saga y número | `seriesBulletWidget` («Libro 5 de 5») | 🟡 | sagas en orden | alta | [ ] |
+| Saga y número | `seriesBulletWidget` («Libro 5 de 5») | ✅ | `saga_amazon` → «Orden de lectura» de la ficha, JSON-LD y evidencia de textos | alta | [x] |
 | Saga completa en orden | `aplus_feature_div` (A+) | ❌ | todos los tomos con su ASIN | media | [ ] |
 | Más vendidos (puesto y categoría) | detalles «Clasificación» | 🟡 | «n.º 3 en Fantasía juvenil» | media | [ ] |
 | Insignia n.º 1 | `zeitgeistBadge_feature_div` | ❌ | «El n.º 1 más vendido en…» | media | [ ] |
-| Migas (ruta de categorías) | `wayfinding-breadcrumbs_feature_div` | 🟡 | mapa a nuestros géneros | alta | [ ] |
+| Migas (ruta de categorías) | `wayfinding-breadcrumbs_feature_div` | ✅ | sin listados, la ruta entra en `categorias_amazon` (taxonomía y prompt) | alta | [x] |
 | Edad recomendada | detalles | ✅ (si falta) | filtro por edades | — | [ ] |
-| Páginas | detalles | 🟡 | tiempo de lectura / filtro | media | [ ] |
+| Páginas | detalles | ✅ | rellena `numero_paginas` si falta | media | [x] |
 | Editorial | detalles | 🟡 | contraste con la nuestra | baja | [ ] |
 | Fecha de publicación | detalles | 🟡 | corrige fechas de preventa | media | [ ] |
 | Idioma | detalles | ❌ | descarta ediciones no castellanas | media | [ ] |

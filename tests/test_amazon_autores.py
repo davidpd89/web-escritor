@@ -133,6 +133,15 @@ class Turno(unittest.TestCase):
 
 class Bucle(unittest.TestCase):
     def test_listado_ficha_autor_ficha(self):
+        self.assertEqual(self.vueltas(SimpleNamespace(hours=1, publish_at=[])),
+                         ['listado', 'ficha', 'autor', 'ficha', 'listado', 'ficha'])
+
+    def test_sin_fichas_solo_listados_y_autores(self):
+        # Segundo Edge (--sin-fichas): con libros pendientes no audita ninguna ficha; el otro Edge las lee.
+        self.assertEqual(self.vueltas(SimpleNamespace(hours=1, publish_at=[], fichas=False)),
+                         ['listado', 'autor', 'listado', 'autor', 'listado', 'autor'])
+
+    def vueltas(self, args):
         spec = importlib.util.spec_from_file_location('reading_amazon_audit_autores', ROOT / 'scripts/reading-amazon-audit.py')
         audit = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(audit)
@@ -167,8 +176,8 @@ class Bucle(unittest.TestCase):
                 patch.object(audit, 'due', return_value=books), patch.object(audit, 'audit_book', side_effect=audit_book), \
                 patch.object(audit.time, 'sleep', side_effect=sleep):
             with self.assertRaises(StopIteration):
-                audit.loop(SimpleNamespace(hours=1, publish_at=[]), lambda url: '', Falso('listado'), Falso('autor'))
-        self.assertEqual(hechos[:6], ['listado', 'ficha', 'autor', 'ficha', 'listado', 'ficha'])
+                audit.loop(args, lambda url: '', Falso('listado'), Falso('autor'))
+        return hechos[:6]
 
 
 if __name__ == '__main__':

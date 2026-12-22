@@ -121,9 +121,28 @@
    "max_horas": 6
   },
   {
+   "nombre": "tarea web-escritor-amazon-listados",
+   "tarea": "web-escritor-amazon-listados",
+   "max_horas": 26
+  },
+  {
+   "nombre": "progreso listados de Amazon",
+   "_motivo": "22/12: segundo Edge (9276) solo para listados (#2637); comparte .local/amazon-listados con el primero, que publica.",
+   "ruta": "C:/GIT/wt-amazon-edge-listados/.local/amazon-edge/bucle.log",
+   "patron": "listados",
+   "max_horas": 6
+  },
+  {
    "nombre": "publicación textos",
    "local": "publicacion-textos",
    "max_horas": 30
+  },
+  {
+   "nombre": "publicación auditoría Amazon",
+   "_motivo": "21/12: la auditoría de Amazon pasó del 15/11 al 21/12 sin publicar y nadie lo vio. Publica a las 18 h; en marcha incluye esperar la fusión de su PR.",
+   "local": "publicacion-amazon",
+   "max_horas": 30,
+   "max_en_marcha": 12
   },
   {
    "nombre": "carga nocturna",

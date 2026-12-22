@@ -299,7 +299,8 @@ class LoopTest(unittest.TestCase):
         args = SimpleNamespace(hours=1, max=99, slug=None, port=0, wait_min=0, publish_every=publish_every)
         with mock.patch.multiple(rat, context=lambda: (None, None, None), pending=pending, amazon_bios=lambda: {},
                                  payload=lambda a, *_x: {'slug': a['slug'], 'libros_en_la_web': []}, converse=converse,
-                                 save=lambda p, _t, _e, state: state.setdefault(p['slug'], 1) or True,
+                                 save=lambda p, _t, _e, state, *_x: state.setdefault(p['slug'], 1) or True,
+                                 reservar=lambda *_a: True, liberar=lambda *_a: None,
                                  write_json=lambda *_a: None, read_json=lambda *_a: {}),                 mock.patch.object(rat.rt, 'start_publish', lambda: proc), mock.patch.object(rat.rt, 'idle_seconds', lambda _e: 0):
             code = rat.loop(args)
         return code, published
@@ -309,6 +310,58 @@ class LoopTest(unittest.TestCase):
         self.assertEqual(self.run_loop(3, 25), (0, ['final']))
         self.assertEqual(self.run_loop(3, 0), (0, []))                 # el bucle sin publicación sigue sin publicar
         self.assertEqual(self.run_loop(3, 25, fail_after=2), (2, ['final']))   # sesión caída: lo guardado sale igual
+
+
+
+class AutoresDesdeCarriles(unittest.TestCase):
+    """Los carriles de libros ociosos escriben fichas de autor: índice de libros, reservas y estado compartido."""
+
+    def test_author_books_index_matches_linear_scan(self):
+        books = [{'id': '1', 'titulo': 'A', 'autores': ['Ana', 'Luis']}, {'id': '2', 'titulo': 'B', 'autores': ['Ana']},
+                 {'id': '3', 'titulo': 'C', 'autores': ['Ana', 'Ana']}]
+        self.assertEqual([b['id'] for b in rat.author_books({'nombre': 'Ana'}, books)],
+                         [b['id'] for b in builder._newest_first([b for b in books if 'Ana' in b['autores']])])
+        self.assertEqual(rat.author_books({'nombre': 'Nadie'}, books), [])
+
+    def test_reservation_is_exclusive_until_released_or_stale(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            self.assertTrue(rat.reservar('ana', out))
+            self.assertFalse(rat.reservar('ana', out))
+            self.assertTrue(rat.reservar('ana', out, now=os.path.getmtime(out / '.reservas/ana') + rat.RESERVA_S + 1))
+            rat.liberar('ana', out)
+            self.assertTrue(rat.reservar('ana', out))
+
+    def test_una_ficha_skips_reserved_and_written_authors_and_tags_origin(self):
+        authors = [{'slug': s, 'nombre': s} for s in ('hecho', 'ocupado', 'libre')]
+        sent = []
+
+        def send(*_a):
+            return None
+        send.origen = 'copilot-web'
+
+        def fake_converse(p, *_a):
+            sent.append(p['slug'])
+            return answer(slug=p['slug']), []
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out, state = Path(tmp) / 'out', Path(tmp) / 'state.json'
+            out.mkdir()
+            (out / 'hecho.json').write_text('{}', encoding='utf-8')
+            rat.reservar('ocupado', out)
+            rat._PENDING.update(at=0.0, rows=[])
+            with mock.patch.object(rat, 'context', return_value=({}, [], authors)), \
+                    mock.patch.object(rat, 'amazon_bios', return_value={}), \
+                    mock.patch.object(rat, 'pending', return_value=authors), \
+                    mock.patch.object(rat, 'payload', side_effect=lambda a, *_: {'slug': a['slug'], 'nombre': a['nombre'], 'libros_en_la_web': []}), \
+                    mock.patch.object(rat, 'converse', side_effect=fake_converse), \
+                    mock.patch.object(rat, 'validate', side_effect=lambda p, t: (t, [])):
+                self.assertTrue(rat.una_ficha(send, 9264, 5, out, state))
+                self.assertIsNone(rat.una_ficha(send, 9264, 5, out, state))
+            self.assertEqual(sent, ['libre'])
+            self.assertEqual(json.loads((out / 'libre.json').read_text(encoding='utf-8'))['origen'], 'copilot-web')
+            self.assertIn('libre', json.loads(state.read_text(encoding='utf-8')))
+            self.assertFalse((out / '.reservas/libre').exists())
 
 
 if __name__ == '__main__':

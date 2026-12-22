@@ -298,7 +298,55 @@ def unify_spellings(signatures, records=(), pinned=()) -> dict:
             best = min(names, key=lambda n: _spelling_rank(n, counts.get(n, 0), n in recorded, n in pinned))
             mapping.update({n: best for n in names if n != best and n in counts})
     _unify_rotations(mapping, counts, recorded, set(pinned))
+    _unify_entities(mapping, counts, recorded, set(pinned))
     return mapping
+
+
+# Palabras de razón social que rodean el nombre de un sello firmado como autor: «Susaeta Ediciones», «Ediciones
+# Susaeta», «Equipo Susaeta», «Susaeta Editorial» son la misma entidad (22/12: tres fichas de autor de Susaeta).
+_ENTITY_WORDS = {"ediciones", "edicions", "edicion", "edizioni", "editions", "edition", "editorial", "editora",
+                 "editores", "ed", "equipo", "equip", "grupo", "sl", "sa", "slu", "de", "del"}
+
+
+def entity_key(name) -> str:
+    """Clave del sello sin su razón social, si la firma lleva alguna en un extremo («Equipo Susaeta» → «susaeta»).
+    Vacía si no lleva ninguna o lo que queda es demasiado corto para identificar («Ediciones B»)."""
+    words = _name_words(name)
+    marked = False
+    while words and words[0] in _ENTITY_WORDS:
+        words, marked = words[1:], True
+    while words and words[-1] in _ENTITY_WORDS:
+        words, marked = words[:-1], True
+    core = " ".join(words)
+    return core if marked and len(core.replace(" ", "")) >= 4 else ""
+
+
+def _unify_entities(mapping: dict, counts: dict, recorded: set, pinned: set) -> None:
+    """Completa `mapping` con las firmas de un mismo sello escrito con distinta razón social (`entity_key`). Se unen
+    las marcadas entre sí y con el nombre pelado del sello («Todolibro» con «Equipo Todolibro»); gana `_spelling_rank`
+    (la de más libros). Un autor autoeditado («Ana Pérez», sello «Ediciones Ana Pérez») queda con su nombre."""
+    books: dict[str, int] = {}
+    for name, count in counts.items():
+        target = mapping.get(name, name)
+        books[target] = books.get(target, 0) + count
+    chosen = {mapping.get(n, n) for n in counts}
+    folds = {_fold(n) for n in chosen}
+    chosen |= {n for n in recorded if _fold(n) not in folds}
+    marked: dict[str, set] = {}
+    for name in chosen:
+        if entity_key(name):
+            marked.setdefault(entity_key(name), set()).add(name)
+    plain = {" ".join(_name_words(n)): n for n in chosen if not entity_key(n)}
+    for key, group in marked.items():
+        if key in plain:
+            group = group | {plain[key]}
+        if len({_fold(n) for n in group}) < 2:
+            continue
+        # «S.L. Editorial Colex» (la sigla delante) pierde frente a «Editorial Colex S.L.» aunque tenga más libros.
+        best = min(group, key=lambda n: (n not in pinned, _name_words(n)[0] in {"sl", "sa", "slu"},
+                                         *_spelling_rank(n, books.get(n, 0), n in recorded, n in pinned)))
+        losers = {n for n in group if _fold(n) != _fold(best)}
+        mapping.update({n: best for n in counts if n != best and (n in losers or mapping.get(n) in losers)})
 
 
 def _name_words(name: str) -> list[str]:

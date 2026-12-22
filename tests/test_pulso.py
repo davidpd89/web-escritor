@@ -9,6 +9,7 @@ import importlib.util
 import io
 import json
 import os
+import re
 import tempfile
 import unittest
 import unittest.mock
@@ -590,6 +591,14 @@ class Main(unittest.TestCase):
         with unittest.mock.patch.object(pulso, 'ESTADO_DIR', d), unittest.mock.patch.object(pulso, 'CONFIG', cfg),                 unittest.mock.patch.object(pulso.urllib.request, 'urlopen', lambda u, **_: abiertas.append(u)),                 unittest.mock.patch.dict(pulso.os.environ, {'HEALTHCHECKS_PULSO_URL': 'file:///etc/passwd'}):
             self.assertEqual(pulso.main([]), 0)
         self.assertEqual(abiertas, [])
+
+
+class PatronTextos(unittest.TestCase):
+    def test_los_carriles_por_autor_cuentan_como_progreso(self):
+        # 22/12: los 4 carriles web escribían «  autor guardado» y el patrón solo veía «N guardados».
+        log = 'Autor peyo (3 obras) con copilot-web\n  autor guardado\nlote: 6 guardados\n  turno 2\n'
+        self.assertEqual(len(re.findall(pulso.PATRONES['textos'], log, re.M)), 2)
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -48,6 +48,7 @@ class EdgeFichaTests(unittest.TestCase):
         self.assertEqual(found['ebook'], 'B0KINDLE01')
         self.assertEqual(found['audiolibro'], 'B0AUDIO001')
         self.assertNotIn('B0CD000001', found.values())
+        self.assertEqual(found['bolsillo'], 'B0BOLSI001')
 
     def test_ficha_details(self):
         ficha = page_ficha(page(FICHA))
@@ -78,6 +79,15 @@ class EdgeFichaTests(unittest.TestCase):
         self.assertEqual(prices['audiolibro'], 1899)
         self.assertEqual(prices['tapa-blanda'], 1990)  # el precio que ya tenía no se toca
         self.assertEqual(prices['ebook'], 949)  # formato añadido con el precio leído
+
+    def test_single_format_page_takes_the_buy_box_price(self):
+        # Sin selector de formatos el precio solo está en la caja de compra: es el de la propia ficha.
+        sola = {**FICHA, 'formatos': [], 'precio': '17,95 €'}
+        record = audit_book({**BOOK}, lambda url: page(sola), '2026-12-22')
+        self.assertEqual(record['ficha']['precios'], {'tapa-blanda': 1795})
+        # Con selector manda el precio de la opción; la caja no lo pisa.
+        con = audit_book({**BOOK}, lambda url: page({**FICHA, 'precio': '1,00 €'}), '2026-12-22')
+        self.assertEqual(con['ficha']['precios']['tapa-blanda'], 1990)
 
     def test_only_member_price_is_never_published(self):
         def fetch(url):
@@ -125,6 +135,24 @@ class FichaAlCatalogo(unittest.TestCase):
         kept = {'edad_recomendada': 'Desde 10 años', 'pvp_centimos': 1990}
         self.assertEqual(audit.apply_ficha(kept, self.record(edad={'min': 12, 'max': None}, pvp_centimos=2095)), [])
         self.assertEqual(kept, {'edad_recomendada': 'Desde 10 años', 'pvp_centimos': 1990})
+
+    def test_pages_saga_and_breadcrumb(self):
+        book = {}
+        record = self.record(paginas=256, saga={'nombre': ' Harry Potter ', 'numero': 1, 'total': 7},
+                             migas=['Libros', 'Infantil', 'Fantasía'])
+        self.assertEqual(audit.apply_ficha(book, record), ['paginas', 'saga'])
+        self.assertEqual(book, {'numero_paginas': 256, 'saga_amazon': {'nombre': 'Harry Potter', 'numero': 1, 'total': 7}})
+        self.assertEqual(record['categorias_amazon'], ['Infantil > Fantasía'])
+        kept = {'numero_paginas': 300, 'categorias_amazon': ['Juvenil']}
+        record = self.record(paginas=256, migas=['Libros', 'Infantil'])
+        self.assertEqual(audit.apply_ficha(kept, record), [])
+        self.assertNotIn('categorias_amazon', record)
+
+    def test_rejects_bad_saga(self):
+        self.assertIsNone(audit.saga_ficha({'nombre': 'X', 'numero': 3, 'total': 2}))
+        self.assertIsNone(audit.saga_ficha({'nombre': '', 'numero': 1}))
+        self.assertEqual(audit.saga_ficha({'nombre': 'X', 'numero': 2}), {'nombre': 'X', 'numero': 2})
+        self.assertIsNone(audit.ruta_migas(['Libros']))
 
     def test_ignores_failed_records(self):
         book = {}
