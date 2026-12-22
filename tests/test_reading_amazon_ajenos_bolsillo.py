@@ -138,6 +138,13 @@ class TranslatedSynopsisTests(unittest.TestCase):
         self.assertNotIn('village', editorial_synopsis(text))
         self.assertNotIn('village', editorial_excerpt(text))
 
+    def test_amazon_inline_english_header_also_ends_the_synopsis(self):
+        spanish = ('Una mujer vuelve al pueblo donde nació para cuidar de su madre enferma y descubre los secretos '
+                   'que la familia guardó durante décadas.')
+        text = spanish + ' ENGLISH DESCRIPTION A woman returns to the village where she was born and finds old secrets.'
+        self.assertEqual(editorial_synopsis(text), spanish)
+        self.assertNotIn('village', editorial_excerpt(text))
+
 
 if __name__ == '__main__':
     unittest.main()

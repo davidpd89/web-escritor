@@ -72,11 +72,30 @@ class Reparador(unittest.TestCase):
         self.assertEqual(idioma.repara_sinopsis_idioma(libro), 4)
         self.assertEqual(libro, {'descripcion_breve': 'Descripción propia.'})
 
+    def test_recorta_la_traduccion_inglesa_que_sigue_a_la_castellana(self):
+        # Casos reales de la ficha de Amazon (22/12): la cabecera va en línea tras el punto final, o en su párrafo.
+        castellana = CASTELLANAS[1][:300].rsplit('.', 1)[0] + '.'
+        for cola in (' ENGLISH DESCRIPTION Why do extraordinary companies end up competing over price?',
+                     ' ENGLISH DESCRIPTION. Some secrets force you to run, and some force you to stay.',
+                     ' English description a story where no one is who they claim to be.',
+                     '\n\nENGLISH DESCRIPTION\n\nA woman returns to the village where she was born.'):
+            libro = {'sinopsis_completa': castellana + cola, 'sinopsis_fuente_url': 'https://www.amazon.es/dp/X'}
+            self.assertIsNotNone(idioma.detecta_sinopsis_idioma(libro))
+            self.assertEqual(idioma.repara_sinopsis_idioma(libro), 1)
+            self.assertEqual(libro, {'sinopsis_completa': castellana, 'sinopsis_fuente_url': 'https://www.amazon.es/dp/X'})
+            self.assertIsNone(idioma.detecta_sinopsis_idioma(libro))
+        # Mencionar el inglés dentro de una frase no es la cabecera.
+        frase = {'sinopsis_completa': castellana + ' Incluye la versión en inglés del poema y un epílogo de la autora.'}
+        self.assertIsNone(idioma.detecta_sinopsis_idioma(frase))
+
     def test_idempotente_y_no_toca_lo_castellano(self):
         for texto in CASTELLANAS:
             libro = {'sinopsis_completa': texto}
+            # El bilingüe («… para siempre. English version below. Visual memory…») se queda en su parte castellana.
+            esperado = texto.split(' English version below')[0]
+            self.assertEqual(idioma.repara_sinopsis_idioma(libro), int(esperado != texto))
+            self.assertEqual(libro, {'sinopsis_completa': esperado})
             self.assertEqual(idioma.repara_sinopsis_idioma(libro), 0)
-            self.assertEqual(libro, {'sinopsis_completa': texto})
         libro = {'sinopsis_completa': AJENAS['it']}
         idioma.repara_sinopsis_idioma(libro)
         self.assertEqual(idioma.repara_sinopsis_idioma(libro), 0)
