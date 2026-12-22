@@ -224,6 +224,9 @@ def main(argv=None):
     ap.add_argument('--barrido', type=Path, default=ROOT / '.local' / 'amazon-barrido')
     ap.add_argument('--salida', type=Path, default=SALIDA)
     a = ap.parse_args(argv)
+    a.salida = a.salida.resolve()
+    if not a.salida.is_relative_to(ROOT.resolve()):  # solo escribe dentro del repo; el barrido se lee de donde esté
+        sys.exit(f'--salida fuera del repo: {a.salida}')
     if not (a.barrido / 'estado.json').exists():
         sys.exit(f'Sin barrido en {a.barrido}')
     datos = generar(a.barrido)
