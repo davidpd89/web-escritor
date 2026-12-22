@@ -69,9 +69,16 @@ class AuthorLinksTest(unittest.TestCase):
 
     def test_every_rendered_author_link_was_checked(self):
         # Las fichas versionadas solo enlazan webs y fuentes de autor que respondieron.
+        # Con las mismas reglas que el constructor: la nota biográfica y la Wikipedia del autor se enlazan salvo que
+        # se sepan caídas; webs y fuentes de textos, solo si respondieron. Exigir «respondió» a la nota biográfica
+        # tumbaba cada PR de textos con un autor nuevo (22/12, #2635: Wikipedia de Abdulrazak Gurnah sin comprobar).
         state = json.loads((ROOT / links.STATE).read_text(encoding='utf-8'))
+        autores = json.loads((ROOT / 'data/reading-authors.json').read_text(encoding='utf-8')).get('autores', [])
+        sin_comprobar_vale = {a.get('biografia_fuente_url') for a in autores} | {
+            a.get('identificadores', {}).get('wikipedia') for a in autores}
         for url in links.urls(ROOT):
-            if not links.ok(state.get(url, {}).get('estado')):
+            caida = links.dead(url) if url in sin_comprobar_vale else not links.ok(state.get(url, {}).get('estado'))
+            if caida:
                 for page in (ROOT / 'recomendaciones/autores').glob('*/index.html'):
                     self.assertNotIn('href="' + url.replace('&', '&amp;') + '"', page.read_text(encoding='utf-8'), (url, page))
 
