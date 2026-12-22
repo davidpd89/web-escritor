@@ -24,7 +24,7 @@ RESOURCES=['itemInfo.title','itemInfo.byLineInfo','itemInfo.externalIds',
            'browseNodeInfo.browseNodes','browseNodeInfo.browseNodes.ancestor',
            # La cubierta viene en la misma respuesta: sin ella, 1398 libros seguían con la tipográfica (08/11).
            'images.primary.large']
-PRINT_FORMATS={'tapa-blanda','tapa-dura'}
+PRINT_FORMATS={'tapa-blanda','tapa-dura','bolsillo'}
 SALES_RANK_SOURCE='amazon_es_books'
 # Contrato con assets/reading-catalogue.js (validRank, 216 h): un puesto nunca vive más de 8 días.
 SALES_RANK_MAX_DAYS=8
@@ -37,7 +37,7 @@ PRICE_MIN_CENTS,PRICE_MAX_CENTS=100,100000
 # Un Kindle a 0,99 € es un precio de promoción real y se descartaba por «raro»: «El tao para ti» (11/12). Solo el digital.
 DIGITAL_PRICE_MIN_CENTS=99
 BINDINGS={'paperback':'tapa-blanda','tapa blanda':'tapa-blanda','mass market paperback':'tapa-blanda',
-          'libro de bolsillo':'tapa-blanda','hardcover':'tapa-dura','tapa dura':'tapa-dura',
+          'libro de bolsillo':'bolsillo','hardcover':'tapa-dura','tapa dura':'tapa-dura',
           'kindle':'ebook','formato kindle':'ebook','kindle edition':'ebook','version kindle':'ebook',
           'edicion kindle':'ebook','ebook kindle':'ebook','audio cd':'audiolibro','cd de audio':'audiolibro',
           'audible audiobook':'audiolibro','audiolibro de audible':'audiolibro','audiolibro':'audiolibro',
@@ -343,6 +343,20 @@ def amazon_list(value):
     return value if isinstance(value,list) else []
 
 
+def relabel_pocket(book,asin):
+    """La tapa blanda guardada con el ASIN que Amazon vende como «Libro de bolsillo» pasa a bolsillo, salvo que el libro
+    ya tenga otro bolsillo: entonces se queda como estaba y el barrido la marca como formato discrepante."""
+    options=book.get('formatos_compra') or []
+    if any(o.get('formato')=='bolsillo' and asin_from_url(o.get('url'))!=asin for o in options):
+        return 'tapa-blanda'
+    for o in options:
+        if o.get('formato')=='tapa-blanda' and asin_from_url(o.get('url'))==asin:
+            o['formato']='bolsillo'
+    if book.get('formato_edicion')=='tapa-blanda' and asin_from_url(book.get('url_amazon_afiliada'))==asin:
+        book['formato_edicion']='bolsillo'
+    return 'bolsillo'
+
+
 def select_offers(book,payload,tag,now,mismatches=None,family=None,strays=None):
     """Ofertas de la respuesta que son de este libro. `strays` recibe los ASIN guardados como formato del libro cuyo
     título en la API es otro libro (other_title): el barrido los quita de la ficha y los deja para revisar."""
@@ -404,6 +418,10 @@ def select_offers(book,payload,tag,now,mismatches=None,family=None,strays=None):
         fmt=known.get(asin) or BINDINGS.get(binding) or (isbn_match and book.get('formato_edicion')) or None
         if fmt and foreign_edition(book,fmt,asin) and not isbn_match:
             continue  # Otra edición en la misma encuadernación: su precio no es el de esta.
+        if asin in known and fmt=='tapa-blanda' and BINDINGS.get(binding)=='bolsillo':
+            # El bolsillo no es tapa blanda (David, 21/12): la edición guardada como tapa blanda que Amazon encuaderna
+            # como bolsillo pasa a bolsillo en la ficha, y su precio entra como bolsillo.
+            fmt=known[asin]=relabel_pocket(book,asin)
         if asin in known and BINDINGS.get(binding,fmt)!=fmt and not (fmt=='bolsillo' and BINDINGS.get(binding)=='tapa-blanda'):
             # Amazon manda sobre el formato de su ASIN: un precio de tapa dura no se publica como tapa blanda.
             if mismatches is not None:
@@ -893,8 +911,8 @@ def edge_format(nombre):
     return BINDINGS.get(key(nombre or ''))
 
 
-# El CD de audio no es el audiolibro que enlazamos (Audible); «Libro de bolsillo» es otra edición en tapa blanda: solo
-# ocupa la tapa blanda si es la propia ficha o si no hay otra.
+# El CD de audio no es el audiolibro que enlazamos (Audible); «Libro de bolsillo» es su propio formato (bolsillo), nunca
+# la tapa blanda.
 EDGE_SKIP={'cd de audio','audio cd'}
 POCKET='libro de bolsillo'
 
