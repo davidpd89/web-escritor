@@ -50,6 +50,26 @@ class CarrilesTests(unittest.TestCase):
         command = carriles.orden(args, *carriles.CARRILES[0])
         self.assertEqual(command[command.index('--out') + 1], str(carriles.SALIDA_PUBLICADA))
 
+    def test_los_carriles_arrancan_escalonados(self):
+        # 22/12: los cuatro a la vez cargaban el catálogo y la cola a la misma hora y dejaban el equipo sin RAM.
+        import contextlib
+        import tempfile
+        eventos = []
+        vivo = SimpleNamespace(pid=1, poll=lambda: 0)
+        with tempfile.TemporaryDirectory() as tmp, \
+                patch.object(carriles, 'file_lock', lambda *a, **k: contextlib.nullcontext()), \
+                patch.object(carriles.subprocess, 'check_output', return_value=''), \
+                patch.object(carriles.subprocess, 'run'), \
+                patch.object(carriles.subprocess, 'Popen', side_effect=lambda cmd, **k: eventos.append('lanza') or vivo), \
+                patch.object(carriles.time, 'sleep', side_effect=lambda s: eventos.append(s)):
+            args = SimpleNamespace(base=Path(tmp), agrupar_autor=False, batch=None, out=Path(tmp) / 'out')
+            carriles.servir(args)
+        esperado = ['lanza']
+        for _ in carriles.CARRILES[1:]:
+            esperado += [carriles.ESCALON_S, 'lanza']
+        self.assertEqual(eventos, esperado)
+        self.assertGreaterEqual(carriles.ESCALON_S, 60)
+
 
 if __name__ == '__main__':
     unittest.main()
