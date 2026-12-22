@@ -1907,6 +1907,14 @@ EDITION_BADGE = re.compile(r'\bedici[oó]n\b[^.:()\[\]]{0,30}?\b(especial|ilustr
 EDITION_LABELS = {'ilustrada': 'Edición ilustrada', 'coleccionista': 'Edición coleccionista', 'limitada': 'Edición limitada'}
 
 
+SPECIAL_EDITION = 'edicion-especial'
+
+
+def special_edition(b):
+    """Misma regla que la cinta: el filtro «Ediciones especiales» enseña justo los libros que la llevan."""
+    return bool(EDITION_BADGE.search(b.get('titulo') or ''))
+
+
 def edition_badge(b):
     """«Edición especial / ilustrada…» abajo a la izquierda de la portada (la cinta Novedad va abajo a la derecha).
     Solo si el título lo dice como edición («Orgullo y prejuicio. Edición ilustrada»); «Atlas … ilustrado» no."""
@@ -2396,6 +2404,7 @@ def facet_counts(data, books, anchor):
         # en cada tipo; el género se pinta bajo el tipo que más libros le da (genre_sections).
         keys += [('seccion', cid, group) for kind, cid in keys if kind == 'genero']
         keys += [('formato', f) for f in {o['formato'] for o in purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set())]
+        keys += [('edicion', SPECIAL_EDITION)] if special_edition(b) else []
         for key in keys:
             counts[key] = counts.get(key, 0) + 1
     return counts
@@ -2532,6 +2541,10 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
         # Las ofertas de Amazon se filtran con «Ofertas» (descuento vigente), no como temporada.
         facets += facet_group(kind, label, options, counts=counts, sections=(type_options, genre_sections(counts, type_options)) if kind == 'genero' and counts else None)
     facets += facet_group('formato', 'Formato', list(FORMATS.items()), counts=counts)
+    # Ediciones especiales (David, 22/12): la casilla filtra por la categoría que lleva la tarjeta con la cinta;
+    # reading-catalogue.js trata cualquier faceta nueva como categoría, sin código propio.
+    if counts is None or counts.get(('edicion', SPECIAL_EDITION), 0):
+        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Ediciones especiales')], counts=counts)
     # El precio y los descuentos usan el único grupo de casillas «Formato».
     # Se conserva el parámetro antiguo en un campo oculto para enlaces ya compartidos.
     price = '<select hidden aria-label="Formato del precio" name="precio_formato" data-filter="precio_formato"><option value=""></option>' + ''.join(f'<option value="{k}">{esc(FORMATS[k])}</option>' for k in PRICE_FILTER_FORMATS) + '</select>'
@@ -2750,7 +2763,7 @@ def card_attr_pairs(b, cats, anchor):
     published = b.get('fecha_publicacion', '')
     year = '' if published or b.get('fecha_publicacion_parcial') else b.get('anio_publicacion', '')
     pairs = [('data-group', book_group(cats, b)), ('data-book-id', b['id']),
-             ('data-categories', ' '.join(c['id'] for c in facet_categories(cats))), ('data-title', b['titulo']),
+             ('data-categories', ' '.join([c['id'] for c in facet_categories(cats)] + ([SPECIAL_EDITION] if special_edition(b) else []))), ('data-title', b['titulo']),
              ('data-author', ', '.join(b['autores'])), ('data-publisher', b.get('editorial') or ''), ('data-isbn', b.get('isbn13', '')), ('data-formats', formats),
              ('data-published', published)]
     if portada_provisional.es_provisional(b):
