@@ -30,5 +30,15 @@
   var a = location.pathname.match(/^\/([a-z]+)(?:\/(.*))?$/);
   if (a && Object.prototype.hasOwnProperty.call(ATAJOS, a[1])) {
     location.replace(aqui(ATAJOS[a[1]] + (a[2] || "")) + location.search + location.hash);
+    return;
+  }
+  // "/recomendaciones/infantil/" (hallazgo FUN-05 de Copilot QA): el género vive en /recomendaciones/generos/infantil/.
+  // Solo si esa página existe; si no, se queda el 404 (sin saltar a otro 404).
+  var g = location.pathname.match(/^\/recomendaciones\/([a-z0-9-]+)\/?$/);
+  if (g && typeof fetch === "function") {
+    var genero = aqui("recomendaciones/generos/" + g[1] + "/");
+    fetch(genero, { method: "HEAD" }).then(function (r) {
+      if (r.ok) location.replace(genero + location.search + location.hash);
+    }, function () {});
   }
 })();
