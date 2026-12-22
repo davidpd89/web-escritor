@@ -213,7 +213,8 @@ class BucleIntercalado(unittest.TestCase):
 
         barredor = BarredorFalso(['sigue', 'fin'])
         with tempfile.TemporaryDirectory() as tmp, patch.object(audit, 'RECORD', Path(tmp) / 'r.json'), \
-                patch.object(audit, 'git'), patch.object(audit.catalogue_store, 'from_git', return_value={'libros': books}), \
+                patch.object(audit, 'git'), patch.object(audit, 'publicados_en_main', return_value={}), \
+                patch.object(audit.catalogue_store, 'from_git', return_value={'libros': books}), \
                 patch.object(audit, 'due', return_value=books), patch.object(audit, 'audit_book', side_effect=audit_book), \
                 patch.object(audit.time, 'sleep', side_effect=sleep), \
                 patch.object(barredor, 'turno', side_effect=lambda hoy: hechos.append('listado') or barredor.turnos.pop(0)):
