@@ -1,0 +1,86 @@
+"""Clase de fallo: worktrees que la limpieza nunca quitaba (22/12: 77 worktrees, 31 GB libres con la tarea cada 3 h).
+
+Los SIN-PR de trabajadores (fusionados por squash con otra rama), los que tenían cualquier cambio sin commit y los de
+candado «initializing» (un `worktree add` cortado) se quedaban para siempre. Tras ABANDONO_HORAS salen, con respaldo
+en refs/respaldo/wt/; un worktree sin rama (operativo) o usado por un proceso o tarea sigue sin tocarse.
+"""
+import importlib.util
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+spec = importlib.util.spec_from_file_location('worktrees_abandonados', ROOT / 'scripts' / 'worktrees.py')
+wt = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(wt)
+
+
+def git(*a, cwd):
+    return subprocess.run(['git', '-c', 'user.name=t', '-c', 'user.email=t@t', *a], cwd=cwd, check=True,
+                          capture_output=True, text=True).stdout.strip()
+
+
+class Abandonados(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.repo = self.tmp / 'repo'
+        self.repo.mkdir()
+        git('init', '-q', '-b', 'main', cwd=self.repo)
+        (self.repo / 'a.txt').write_text('a\n')
+        git('add', '.', cwd=self.repo)
+        git('commit', '-qm', 'base', cwd=self.repo)
+        git('update-ref', 'refs/remotes/origin/main', 'HEAD', cwd=self.repo)
+
+    def nuevo(self, nombre, rama=None):
+        path = self.tmp / nombre
+        git('worktree', 'add', '-q', *(['-b', rama] if rama else ['--detach']), str(path), cwd=self.repo)
+        return path
+
+    def limpiar(self, estado='SIN-PR', procesos=''):
+        with mock.patch.object(wt, 'REPO', self.repo), mock.patch.object(wt, 'RESTOS', self.tmp / 'restos.txt'), \
+                mock.patch.object(wt, 'ABANDONO_HORAS', 0), mock.patch.object(wt, 'lineas_de_procesos', lambda: procesos), \
+                mock.patch.object(wt, 'pr_de_rama', lambda rama, repo: (estado, '')):
+            wt.limpiar(True)
+
+    def test_sin_pr_con_commit_y_cambios_sale_con_respaldo(self):
+        path = self.nuevo('trabajador', 'w/tarea')
+        (path / 'b.txt').write_text('b\n')
+        git('add', '.', cwd=path)
+        git('commit', '-qm', 'trabajo', cwd=path)
+        (path / 'a.txt').write_text('cambiado\n')
+        self.limpiar()
+        self.assertFalse(path.exists())
+        refs = git('for-each-ref', '--format=%(refname)', 'refs/respaldo/wt/', cwd=self.repo).splitlines()
+        self.assertEqual(sorted(refs), ['refs/respaldo/wt/trabajador-cambios', 'refs/respaldo/wt/trabajador-head'])
+        self.assertIn('cambiado', git('show', 'refs/respaldo/wt/trabajador-cambios:a.txt', cwd=self.repo))
+        self.assertTrue(git('branch', '--list', 'w/tarea', cwd=self.repo))   # la rama local se conserva
+
+    def test_candado_initializing_no_lo_retiene(self):
+        path = self.nuevo('a-medias', 'w/medias')
+        git('worktree', 'lock', '--reason', 'initializing', str(path), cwd=self.repo)
+        self.limpiar()
+        self.assertFalse(path.exists())
+
+    def test_otro_candado_sin_rama_o_en_uso_se_quedan(self):
+        bloqueado = self.nuevo('evidencia', 'w/evidencia')
+        git('worktree', 'lock', '--reason', 'conservar evidencias', str(bloqueado), cwd=self.repo)
+        suelto = self.nuevo('wt-operativo')
+        usado = self.nuevo('usado', 'w/usado')
+        self.limpiar(estado='SIN-PR', procesos=f'python {str(usado).lower().replace(chr(92), "/")}/x.py')
+        self.assertTrue(bloqueado.exists())
+        self.assertTrue(suelto.exists())
+        self.assertTrue(usado.exists())
+
+    def test_pr_abierta_no_se_toca(self):
+        path = self.nuevo('abierta', 'w/abierta')
+        (path / 'a.txt').write_text('cambiado\n')
+        self.limpiar(estado='OPEN')
+        self.assertTrue(path.exists())
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -12,7 +12,9 @@ y lo que ya está en commit sigue en la rama aunque no esté descargado.
 
 `limpiar` recorre todos los worktrees de cada repo (este y los `--repo`, estén en .worktrees/ o fuera, p. ej.
 C:/GIT/wt-*, C:/GIT/ash-*) y nunca toca: el worktree principal, uno bloqueado o sin rama, uno con cambios o
-ficheros nuevos sin commit, ni uno que un proceso vivo menciona en su línea de órdenes.
+ficheros nuevos sin commit, ni uno que un proceso vivo o una tarea programada menciona en su línea de órdenes.
+Excepción (22/12/2026): uno con rama sin PR o con PR cerrada, o uno a medias (candado «initializing»), que lleva
+ABANDONO_HORAS (96) sin mover HEAD sale con sus cambios y su punta respaldados en refs/respaldo/wt/.
 En Windows `git worktree remove` deja a veces `node_modules` (rutas largas, ficheros abiertos): el resto se borra
 en la misma pasada y, si no se puede, se apunta en `restos.txt` y se reintenta en la siguiente (así se acumularon
 ~60 carpetas huérfanas en C:/GIT antes del 03/12/2026).
@@ -180,6 +182,13 @@ def limpiar_almacenes(repo: Path, borrar: bool, procesos: str | None) -> int:
 # esta misma limpieza borra, su carpeta scripts/ desaparece antes de anotar los restos (08/12).
 RESTOS = BASE / 'restos.txt'
 INACTIVO_HORAS = float(os.environ.get('WORKTREE_INACTIVO_HORAS', 12))
+# 22/12: 77 worktrees y 31 GB libres aunque la limpieza corría cada 3 h. Nunca salían: los SIN-PR de trabajadores (su
+# trabajo se fusiona por squash con otra rama, así que la punta nunca está en origin/main), los que tenían cualquier
+# cambio sin commit (47 fusionados) y los de candado «initializing» (un `worktree add` cortado no lo suelta nunca).
+# Tras ABANDONO_HORAS sin mover HEAD salen igual, con respaldo en refs/respaldo/wt/ (cambios y punta suelta).
+ABANDONO_HORAS = float(os.environ.get('WORKTREE_ABANDONO_HORAS', 96))
+# Más cambios que esto son salidas generadas (fichas, páginas) o un checkout a medias: no se respaldan en .git.
+RESPALDO_MAX_CAMBIOS = 2000
 
 
 def horas_sin_tocar(path: Path) -> float:
@@ -188,7 +197,8 @@ def horas_sin_tocar(path: Path) -> float:
     El reflog y no el índice: `git status` y el paso a parcial reescriben el índice y reiniciarían el reloj."""
     import time
     gitdir = git('rev-parse', '--absolute-git-dir', cwd=path, check=False).stdout.strip()
-    marcas = [Path(gitdir) / 'logs' / 'HEAD', Path(gitdir) / 'HEAD'] if gitdir else []
+    # La carpeta de administración al final: un `worktree add` cortado no llega a escribir HEAD ni el reflog.
+    marcas = [Path(gitdir) / 'logs' / 'HEAD', Path(gitdir) / 'HEAD', Path(gitdir)] if gitdir else []
     for marca in marcas:
         if marca.exists():
             return (time.time() - marca.stat().st_mtime) / 3600
@@ -255,13 +265,30 @@ def en_main(path: Path) -> bool:
     return git('merge-base', '--is-ancestor', 'HEAD', 'origin/main', cwd=path, check=False).returncode == 0
 
 
+def respaldar(path: Path, repo: Path, cambios: list[str]) -> bool:
+    """Guarda en refs/respaldo/wt/ lo que se perdería al quitar el worktree: los cambios con seguimiento (si no son
+    salidas en masa) y una punta que no está en origin/main. La rama local, si la hay, se conserva aparte."""
+    nombre = re.sub(r'[^A-Za-z0-9._-]', '_', path.name)
+    refs = []
+    if 0 < len(cambios) <= RESPALDO_MAX_CAMBIOS:
+        sha = git('stash', 'create', cwd=path, check=False).stdout.strip()
+        if sha:
+            refs.append((f'refs/respaldo/wt/{nombre}-cambios', sha))
+    if not en_main(path):
+        refs.append((f'refs/respaldo/wt/{nombre}-head', git('rev-parse', 'HEAD', cwd=path, check=False).stdout.strip()))
+    return all(sha and git('update-ref', ref, sha, cwd=repo, check=False).returncode == 0 for ref, sha in refs)
+
+
 def lineas_de_procesos() -> str | None:
     """Órdenes de los procesos vivos en minúsculas; None si no se pueden leer (entonces no se borra nada)."""
     if os.name != 'nt':
         r = subprocess.run(['ps', '-eo', 'args'], capture_output=True, text=True, errors='replace')
     else:
+        # También las acciones de las tareas programadas: un worktree operativo se usa aunque ahora no corra nada.
         r = subprocess.run(['powershell', '-NoProfile', '-Command',
-                            'Get-CimInstance Win32_Process | ForEach-Object { $_.CommandLine }'],
+                            'Get-CimInstance Win32_Process | ForEach-Object { $_.CommandLine }; '
+                            'Get-ScheduledTask -ErrorAction SilentlyContinue | ForEach-Object { $_.Actions } | '
+                            'ForEach-Object { "$($_.Execute) $($_.Arguments) $($_.WorkingDirectory)" }'],
                            capture_output=True, text=True, encoding='utf-8', errors='replace', **SIN_VENTANA)
     return r.stdout.lower().replace('\\', '/') if r.returncode == 0 else None
 
@@ -320,13 +347,32 @@ def limpiar(borrar: bool, repos: list[Path] | None = None, presion: bool = False
         lista = worktrees(repo)
         for wt in lista[1:]:  # el primero es el worktree principal
             path = Path(wt['worktree'])
-            if 'locked' in wt or 'prunable' in wt or not path.is_dir():
+            a_medias = wt.get('locked') == 'initializing'   # `worktree add` cortado: el candado nunca se suelta
+            if ('locked' in wt and not a_medias) or 'prunable' in wt or not path.is_dir():
                 continue
             rama = wt.get('branch', '').removeprefix('refs/heads/')
             estado, cabeza = pr_de_rama(rama, repo) if rama else ('SIN-RAMA', '')
             # --porcelain incluye los ficheros sin seguimiento: un fichero nuevo sin commit también conserva.
             sucio = bool(git('--no-optional-locks', 'status', '--porcelain', cwd=path, check=False).stdout.strip())
             usado = en_uso(path, procesos)
+            # Sin rama (HEAD suelto) solo si quedó a medias: los operativos (wt-textos-*, wt-amazon-edge-*) van sueltos
+            # y una tarea programada puede usarlos sin mover HEAD en días.
+            if ((estado in ('SIN-PR', 'MERGED', 'CLOSED') or a_medias) and not usado
+                    and horas_sin_tocar(path) >= ABANDONO_HORAS):
+                cambios = git('--no-optional-locks', 'status', '--porcelain', '--untracked-files=no', cwd=path,
+                              check=False).stdout.splitlines()
+                print(f"{'fuera ' if borrar else 'fuera?'} {path.name:24} {rama:42} {estado} (abandonado"
+                      f"{', a medias' if a_medias else ''}, {len(cambios)} cambio(s); respaldo en refs/respaldo/wt/)")
+                if borrar and respaldar(path, repo, cambios):
+                    if a_medias:
+                        git('worktree', 'unlock', str(path), cwd=repo, check=False)
+                    git('worktree', 'remove', '--force', '--force', str(path), cwd=repo, check=False)
+                    if path.exists():
+                        restos.append(path)
+                    quitados += 1
+                continue
+            if a_medias:
+                continue
             cerrada = estado in ('MERGED', 'CLOSED')
             nuevo_commit = cerrada and not punta_a_salvo(path, cabeza)
             # Disco justo: una PR abierta cuya punta ya está en origin se recrea con `nuevo` cuando haga falta.
