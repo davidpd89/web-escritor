@@ -2405,6 +2405,72 @@ def in_default_view(b, anchor, group):
     return out_by_anchor(b, anchor) and not portada_provisional.es_provisional(b)
 
 
+# Filtros por las categorías de Amazon (David, 22/12): «Tipo de libro» > «Género» > «Subgénero», dependientes entre
+# sí, y la fila de grupos grandes arriba. Los datos los prepara scripts/amazon_rutas_catalogo.py a partir del barrido
+# de las categorías de Amazon; sin el fichero, el catálogo sigue con los filtros de antes.
+AMAZON_ROUTES_PATH = ROOT / 'data' / 'reading-amazon-rutas.json'
+ROUTE_FACETS = ('tipo', 'gen', 'sub', 'grande')
+ROUTE_LABELS = {'tipo': 'Tipo de libro', 'gen': 'Género', 'sub': 'Subgénero'}
+
+
+@functools.cache
+def amazon_routes():
+    """Rutas de Amazon compactadas para la página: nombres por faceta (alfabéticos; los grandes, en su orden fijo)
+    y cada ruta como índices «tipo|género|sub,sub|grande,grande». Las tarjetas llevan los números de sus rutas."""
+    if not AMAZON_ROUTES_PATH.exists():
+        return None
+    raw = json.loads(AMAZON_ROUTES_PATH.read_text(encoding='utf-8'))
+    names = {k: sorted(raw['nombres'][k].items(), key=lambda item: genre_sort_key(item[1])) for k in ('tipo', 'gen', 'sub')}
+    names['grande'] = [tuple(g) for g in raw['grandes']]
+    pos = {k: {slug: i for i, (slug, _n) in enumerate(names[k])} for k in ROUTE_FACETS}
+    routes, values = [], []
+    for text in raw['rutas']:
+        parts = dict(zip(ROUTE_FACETS, text.split('|')))
+        own = {k: [s for s in (parts.get(k) or '').split(',') if s in pos[k]] for k in ROUTE_FACETS}
+        values.append(own)
+        routes.append('|'.join(','.join(str(pos[k][s]) for s in own[k]) for k in ROUTE_FACETS))
+    books = {bid: [i for i in idx if 0 <= i < len(routes)] for bid, idx in raw['libros'].items()}
+    return {'names': names, 'routes': routes, 'values': values, 'books': books}
+
+
+def book_routes(b):
+    data = amazon_routes()
+    return data['books'].get(b['id'], []) if data else []
+
+
+def route_facet_keys(b):
+    """Valores de las facetas de Amazon de un libro (la unión de todas sus rutas), para los recuentos iniciales."""
+    data = amazon_routes()
+    if not data:
+        return set()
+    return {(k, s) for i in book_routes(b) for k in ROUTE_FACETS for s in data['values'][i][k]}
+
+
+def route_filters(counts):
+    """Los cuatro grupos de casillas de Amazon y sus datos. Las casillas las crea reading-catalogue.js a partir del
+    JSON (1.500 subgéneros en HTML doblaban el peso de la página); el filtro sin JavaScript ya no funcionaba."""
+    data = amazon_routes()
+    if not data:
+        return ''
+    n = (lambda k, s: counts.get((k, s), 0)) if counts is not None else (lambda k, s: 0)
+    payload = {'names': {k: [[s, t, n(k, s)] for s, t in data['names'][k]] for k in ROUTE_FACETS}, 'routes': data['routes']}
+    script = '<script type="application/json" data-catalogue-routes>' + json.dumps(payload, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + '</script>'
+    group = lambda k, label, extra='': (f'<details class="catalogue-facet" data-facet-group="{k}" data-route-facet{extra}><summary>{esc(label)} <small data-facet-selected></small></summary>'
+                                       '<div class="catalogue-facet__options"></div></details>')
+    return script + group('tipo', ROUTE_LABELS['tipo'], ' open') + group('gen', ROUTE_LABELS['gen']) + group('sub', ROUTE_LABELS['sub']) + group('grande', 'Grupo', ' data-facet-offstage hidden')
+
+
+def route_chips(counts):
+    """Fila de grupos grandes arriba (David, 22/12: «para vagos»), en su orden fijo. Reflejan las casillas ocultas
+    del grupo «grande» del panel; se suman y sin ninguna sale todo."""
+    data = amazon_routes()
+    if not data:
+        return ''
+    items = ''.join(f'<label class="catalogue-show-only__item"><input type="checkbox" value="{esc(s)}" data-show-only data-facet-for="grande" disabled><span>{esc(t)}</span></label>'
+                    for s, t in data['names']['grande'] if counts is None or counts.get(('grande', s), 0))
+    return f'<fieldset class="catalogue-show-only catalogue-show-only--grandes" data-catalogue-show-only><legend class="sr-only">Grupos</legend>{items}</fieldset>' if items else ''
+
+
 def facet_counts(data, books, anchor):
     """Recuentos de la vista por defecto (sin filtros) para cada casilla, con la misma lógica que las fichas (grupo,
     categorías públicas y formatos). El catálogo completo solo se descarga al primer toque (rendimiento), y hasta
@@ -2423,6 +2489,7 @@ def facet_counts(data, books, anchor):
         keys += [('seccion', cid, group) for kind, cid in keys if kind == 'genero']
         keys += [('formato', f) for f in {o['formato'] for o in purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set())]
         keys += [('edicion', SPECIAL_EDITION)] if special_edition(b) else []
+        keys += list(route_facet_keys(b))
         for key in keys:
             counts[key] = counts.get(key, 0) + 1
     return counts
@@ -2521,8 +2588,8 @@ def filter_panel(search, facets, controls, quick=''):
     # (reading-catalogue.js lo habilita con el resto en enableControls) o aparenta buscar y solo recarga la página.
     search = search.replace('<input ', f'<input form="{form_id}" disabled ')
     rail = ''.join(f'<button type="button" data-catalogue-unfold="{key}" aria-label="Abrir {label}" title="{label}">{icon}</button>'
-                   for key, label, icon in [('grupo', 'Tipo de libro', '☷'), ('genero', 'Género', '▤'), ('formato', 'Formato', '▣'), ('precio', 'Precio', '€'), ('paginas', 'Páginas', '≡')]
-                   if f'data-facet-group="{key}"' in facets or f'data-panel-section="{key}"' in facets + controls)
+                   for key, label, icon in [('tipo', 'Tipo de libro', '☷'), ('gen', 'Género', '▤'), ('sub', 'Subgénero', '▥'), ('grupo', 'Tipo de libro', '☷'), ('genero', 'Género', '▤'), ('formato', 'Formato', '▣'), ('precio', 'Precio', '€'), ('paginas', 'Páginas', '≡')]
+                   if (f'data-facet-group="{key}"' in facets and f'data-facet-group="{key}" data-facet-offstage' not in facets) or f'data-panel-section="{key}"' in facets + controls)
     return ('<div class="catalogue-search-area">' + search + quick + '</div>'
             '<aside class="catalogue-sidebar">'
             '<nav class="catalogue-filter-rail" aria-label="Filtros plegados"><button type="button" data-catalogue-unfold="" aria-label="Desplegar filtros" title="Desplegar filtros">»</button>' + rail + '</nav>'
@@ -2558,7 +2625,15 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
         options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if kind in NO_VALUE and (counts is None or counts.get((kind, NO_VALUE[kind]['id']), 0) > 0) else [])
         # Las ofertas de Amazon se filtran con «Ofertas» (descuento vigente), no como temporada.
         facets += facet_group(kind, label, options, counts=counts, sections=(type_options, genre_sections(counts, type_options)) if kind == 'genero' and counts else None)
-    facets += facet_group('formato', 'Formato', list(FORMATS.items()), counts=counts)
+    if amazon_routes():
+        # Con las categorías de Amazon, «Tipo de libro» y «Género» de antes quedan fuera de la vista: las páginas de
+        # género y los enlaces ya compartidos (#genero=…) siguen marcando sus casillas y filtrando igual.
+        for key in ('grupo', 'genero'):
+            facets = facets.replace(f'<details class="catalogue-facet" data-facet-group="{key}" open>', f'<details class="catalogue-facet" data-facet-group="{key}">')
+            facets = facets.replace(f'<details class="catalogue-facet" data-facet-group="{key}"', f'<details class="catalogue-facet" data-facet-group="{key}" data-facet-offstage hidden')
+        facets = route_filters(counts) + facets
+    # En el filtro, «Edición de bolsillo» (David, 22/12); los botones de las tarjetas siguen diciendo «Bolsillo».
+    facets += facet_group('formato', 'Formato', [(k, 'Edición de bolsillo' if k == 'bolsillo' else t) for k, t in FORMATS.items()], counts=counts)
     # Ediciones especiales (David, 22/12): la casilla filtra por la categoría que lleva la tarjeta con la cinta;
     # reading-catalogue.js trata cualquier faceta nueva como categoría, sin código propio.
     if counts is None or counts.get(('edicion', SPECIAL_EDITION), 0):
@@ -2578,7 +2653,7 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
     controls += filter_section('fechas', 'Fecha de publicación', dates)
     # Desplegable de géneros: enlaces HTML a las páginas de género; funcionan aunque el buscador aún no haya
     # arrancado y no crean URLs combinatorias nuevas.
-    quick_links = genre_menu(quick) + show_only_bar(type_options, show_only)
+    quick_links = genre_menu(quick) + (route_chips(counts) if amazon_routes() else show_only_bar(type_options, show_only))
     return filter_panel(search, facets, controls, quick_links)
 
 
@@ -2792,6 +2867,9 @@ def card_attr_pairs(b, cats, anchor):
     fam = genre_family(public(cats))
     if fam:
         pairs.append(('data-genero', fam))
+    routes = book_routes(b)
+    if routes:
+        pairs.append(('data-rutas', ' '.join(map(str, routes))))
     return pairs
 
 
@@ -2835,7 +2913,7 @@ def render_hub_pages(data, books, template, ctx=None):
 
 CATALOGUE_INDEX_PATH = 'recomendaciones/indice-catalogo.json'
 CATALOGUE_INDEX_COLS = ('book-id', 'group', 'categories', 'title', 'author', 'publisher', 'isbn', 'formats', 'published', 'no-cover',
-                        'published-month', 'year', 'pages', 'format-prices', 'format-discounts', 'genero')
+                        'published-month', 'year', 'pages', 'format-prices', 'format-discounts', 'genero', 'rutas')
 
 
 def catalogue_index(data, ctx):
