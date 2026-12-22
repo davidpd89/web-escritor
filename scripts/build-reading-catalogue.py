@@ -532,7 +532,12 @@ def validate(data, root, actual):
             _, size, fmt, corrupta = _huella_portada(file)
             if corrupta:
                 raise ValidationError(f"{name}: portada corrupta", libro=name, regla='portada corrupta') from corrupta
-            require(size == (b['portada_ancho'], b['portada_alto']), f"{name}: dimensiones no coinciden con la portada")
+            if size != (b['portada_ancho'], b['portada_alto']):
+                # Ancho y alto son derivados de la imagen: la imagen manda. Un dato desfasado (portada sustituida en
+                # el almacén sin reescribir la ficha) tumbaba la regeneración entera de la PR de datos (#2669, 22/12);
+                # se corrige en memoria y lo publicado lleva las medidas reales.
+                print(f"aviso: {name}: medidas de portada {b['portada_ancho']}x{b['portada_alto']} -> {size[0]}x{size[1]} (las de la imagen)", file=sys.stderr)
+                b['portada_ancho'], b['portada_alto'] = size
             require(fmt in {'JPEG', 'PNG', 'WEBP'}, f"{name}: formato de portada inválido")
         if b.get("url_amazon_afiliada"):
             url = b["url_amazon_afiliada"]
