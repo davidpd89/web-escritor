@@ -88,7 +88,7 @@ CAMPOS_FILA = {
     'valoracion': ('usa', 'amazon_listados_aplicar'),
     'opiniones': ('usa', 'amazon_listados_aplicar'),
     'imagen': ('usa', 'amazon_listados_aplicar'),
-    'titulo': ('pendiente', 'fichas: rehacer los procesos de fichas con lo nuevo de Amazon'),
+    'titulo': ('descartado', 'la ficha trae el título entero de la página del producto; en la fila solo sirve para leerla a mano'),
     'autores': ('usa', 'amazon_listados_aplicar'),  # /e/ID -> amazon_autor_id (autores_amazon)
     'insignia': ('usa', 'amazon_listados_aplicar'),
     'insignia_tipo': ('usa', 'amazon_listados_aplicar'),
