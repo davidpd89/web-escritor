@@ -132,7 +132,9 @@ jobs:
       # run 51192023806). Los jobs de abajo materializan con este mismo día.
       - name: Día del catálogo
         id: dia
-        run: echo "hoy=${CATALOGO_HOY:-$(TZ=Europe/Madrid date +%F)}" >> "$GITHUB_OUTPUT"
+        env:
+          EVENTO_EN: ${{ github.event.pull_request.updated_at }}
+        run: echo "hoy=$(python3 scripts/dia_catalogo_ci.py)" >> "$GITHUB_OUTPUT"
 
       - name: Materializar generados
         uses: ./.github/actions/materializar
