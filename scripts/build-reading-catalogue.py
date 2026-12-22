@@ -2691,9 +2691,8 @@ def book_group(cats, book=None):
 
 
 def group_options(groups):
-    display_order = ('novela', 'poesia', 'ensayo', 'historia', 'crecimiento', 'psicologia', 'cocina', 'viajes', 'ocio', 'videojuegos',
-                     'comic', 'infantil', 'juvenil', 'religion', 'manuales')
-    return sorted(((gid, label) for gid, label, _m in BOOK_GROUPS if gid in groups), key=lambda g: display_order.index(g[0]))
+    """Tipos de libro en orden alfabético (David, 22/12): todos a la vista y fáciles de encontrar, sin «Ver todas»."""
+    return sorted(((gid, label) for gid, label, _m in BOOK_GROUPS if gid in groups), key=lambda g: genre_sort_key(g[1]))
 
 
 # 48 (18/12): Lighthouse móvil con 96/48/24 tarjetas = LCP 6,0/4,65/4,1 s, TBT 97-191/0/0 ms, 4.814/2.600/1.438 nodos.
