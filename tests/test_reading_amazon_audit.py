@@ -185,7 +185,7 @@ class AmazonAuditTests(unittest.TestCase):
             self.assertEqual(stats, {'formats_added': 3, 'covers_replaced': 1, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0, 'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ratings': 0})
             saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'][0]
             self.assertTrue(saved['portada_sustituida'])
-            self.assertEqual((tree / 'assets/reading-covers/isbn-9788498382372-320.webp').read_bytes(), b'small')
+            self.assertEqual((tree / saved['portada_local'].lstrip('/').replace('.webp', '-320.webp')).read_bytes(), b'small')
             public = json.loads((tree / 'data/reading-amazon-audit.json').read_text(encoding='utf-8'))['libros']['lib-1']
             self.assertEqual((public['faltan'], public['portada']), ([], 'amazon'))
             self.assertEqual(public['mostrados'], ['tapa-blanda', 'ebook', 'audiolibro'])

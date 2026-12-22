@@ -596,7 +596,7 @@ class AmazonRealCoverTests(unittest.TestCase):
                                        root,lambda url:pages.append(url) or COVER_PAGE,lambda url:b'raw',
                                        lambda raw:(b'big',b'small',(650,988)),NOW)
             self.assertEqual((stats['covers_replaced'],pages),(1,['https://www.amazon.es/dp/8498382378']))
-            self.assertEqual((root/'assets/isbn-9788498382372-320.webp').read_bytes(),b'small')
+            self.assertEqual((root/book['portada_local'].lstrip('/').replace('.webp','-320.webp')).read_bytes(),b'small')
             self.assertEqual((book['portada_ancho'],book['portada_sustituida']),(650,True))
             self.assertEqual(discover_real_covers({'libros':[book]},root,lambda url:COVER_PAGE,lambda url:b'',
                                                   lambda raw:(b'',b'',(1,1)),NOW)['checked'],0)
@@ -661,7 +661,7 @@ class AmazonRealCoverTests(unittest.TestCase):
             self.assertEqual(con_asin['autorizacion_o_base_uso'],AMAZON_COVER_BASIS)
             self.assertTrue(sin_imagen['autorizacion_o_base_uso'].startswith('Cubierta de la edición localizada por su ISBN en Open Library'))
             self.assertEqual(sin_asin['portada_fuente_url'],'https://m.media-amazon.com/images/I/41otra.jpg')
-            self.assertEqual((root/'assets/b-320.webp').read_bytes(),b'small')
+            self.assertEqual((root/sin_imagen['portada_local'].lstrip('/').replace('.webp','-320.webp')).read_bytes(),b'small')
             self.assertNotIn('portada_sustituida',editorial)
             self.assertNotIn('portada_sustituida',hoy)
             # Sin imagen en ninguna fuente: se apunta la fecha y se vuelve a mirar mañana, no se pierde el libro.
@@ -850,7 +850,7 @@ class AmazonApiCoverTests(unittest.TestCase):
             self.assertNotIn('portada_sustituida',book)
             self.assertTrue(reading_amazon_market.swap_cover(book,root,'https://m.media-amazon.com/images/I/x.jpg',lambda u:b'raw',
                                                              lambda raw:(b'big',b'small',(650,988)),'2026-11-08'))
-            self.assertEqual((root/'assets/isbn-9788498382372.webp').read_bytes(),b'big')
+            self.assertEqual((root/book['portada_local'].lstrip('/')).read_bytes(),b'big')
             self.assertEqual((cover_kind(book),book['portada_fuente_url']),('amazon','https://m.media-amazon.com/images/I/x.jpg'))
             # La misma imagen ya es la portada de otro libro (imagen de serie de Amazon): no se publica dos veces.
             other={**copy.deepcopy(BOOK),**self.GENERATED,'id':'isbn-9788498382389','portada_local':'/assets/isbn-9788498382389.webp'}
