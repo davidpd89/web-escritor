@@ -1,0 +1,190 @@
+# Amazon: todo lo que se puede sacar, lo que sacamos y lo que falta
+
+Documento de control para David. Cada fila es un dato que Amazon enseña (o lleva escondido en la página). La columna
+**David** es tuya: marca `[x]` cuando lo hayas comprobado en la web o en los datos, o escribe al lado lo que falte.
+Lo de «Cobertura medida» (al final) no lo escribo yo: lo saca un script de los datos guardados, así que si digo que
+algo se captura y no está ahí, se ve.
+
+Leyenda de estado: ✅ se captura, se guarda y se usa · 🟡 se captura o guarda pero no llega a la web · ❌ no se captura.
+
+Origen de cada dato: `scripts/amazon_listados_extraer.js` (listados /s), `scripts/amazon_edge_extraer.js` y
+`scripts/reading_amazon_market.py` (ficha /dp/), `scripts/reading-amazon-audit.py` (qué pasa al catálogo).
+Decisión de arquitectura: [ADR 0011](decisiones/0011-amazon-fuentes-edge.md).
+
+## 1. Cómo se recorre Amazon (orden y ritmo)
+
+1. **Listados primero, todo el día.** El Edge lector (puerto 9275, tarea `web-escritor-amazon` a las 00:10, 23,5 h)
+   recorre los listados de Libros en castellano ordenados por fecha, departamento a departamento. Cada página trae
+   ~16 libros completos sin abrir ninguna ficha (portada, precios de cada formato, valoración, insignia, autores).
+   Sin scroll: la página se toma entera de una vez, como Vine.
+2. **Orden de fechas:** hoy → esta semana → lo que sale después → lo pasado reciente (7 días). Lo que ya está y no
+   cambia no se vuelve a pedir.
+3. **Fichas /dp/ solo para lo que el listado no da:** sinopsis, edad, páginas, saga, migas (categorías), más vendidos
+   en su categoría, relacionados. Primero los libros sin sinopsis y más cercanos a hoy.
+4. **Cambios:** cada pasada compara con lo guardado (`fusionar`): un libro nuevo entra en la cola de altas con su
+   fecha; un precio o formato que cambia se actualiza; lo que no cambia no se toca.
+5. **Fondo de catálogo (todo Amazon, 24 h):** cuando las novedades del día terminan, el mismo barredor sigue con
+   todo Libros en castellano, sin corte de fecha: baja por el árbol de departamentos hasta las hojas (cada libro
+   queda en su categoría más fina) y recorre cada hoja del más nuevo al más viejo. Al acabar el árbol empieza otro
+   ciclo, que es el de mantenimiento (precios, opiniones, formatos, libros nuevos). Todo se guarda en
+   `.local/amazon-listados/fondo.jsonl` (una fila homogénea por libro, la misma que la de novedades) y se sube una
+   vez al día, comprimido, a la release `amazon-fondo`. Las filas de libros del catálogo y las novedades van además
+   a `amazon-listados.json` (rama `catalogo-estado`), y el árbol de categorías con nombres y padres a
+   `amazon-categorias.json`, para cruzarlo con las nuestras. `--sin-fondo` lo apaga.
+6. **Del listado a la web:** cada publicación de la auditoría (`reading-amazon-audit.py publish`) convierte las filas
+   de novedades y fondo de los libros del catálogo en registros como los de la ficha
+   (`scripts/amazon_listados_aplicar.py`) y los aplica por el mismo camino: formatos con su ASIN, precio donde falta,
+   PVP, valoración con su número de opiniones y portada real donde la nuestra es generada. La ficha manda; el
+   listado rellena y renueva la valoración si la vio después. El bolsillo nunca ocupa la tapa blanda.
+   Los departamentos donde se vio cada libro, con el árbol de nombres del barredor, quedan en el libro como
+   `categorias_amazon` («Infantil > Fantasía», solo las rutas más finas). Si dominan las ramas infantiles, el libro
+   recibe `publico_amazon`. Los textos (`reading-texts.py`) los reciben como evidencia para clasificar sin deducir, sin
+   rehacer los textos ya escritos (no entran en la huella).
+
+## 2. Listado de búsqueda (`/s`, una página = ~16 libros)
+
+| Campo | Dónde | Estado | Para qué / qué ahorra | Prio | David |
+|---|---|---|---|---|---|
+| ASIN de la tarjeta | `data-asin` | ✅ | identifica la edición sin abrir la ficha | — | [ ] |
+| ISBN | ASIN de 10 dígitos → ISBN-13 | ✅ | cruce con el catálogo y altas nuevas | — | [ ] |
+| Título | `h2` | ✅ | alta del libro; detecta «edición especial» | — | [ ] |
+| Autores con su `/e/ID` | `a[href*="/e/"]` | ✅ guardado | página de autor (foto, bio) sin buscarla | alta | [ ] |
+| Fecha de publicación | texto «21 de diciembre de 2026» | ✅ | orden por cercanía a hoy | — | [ ] |
+| Formatos con ASIN, precio y PVP | enlaces `/dp/` de la tarjeta | ✅ guardado | precios de los 4 formatos sin abrir fichas | — | [ ] |
+| Valoración (estrellas) | `aria-label "4,7 de 5"` | ✅ guardado | línea de estrellas en la tarjeta | media | [ ] |
+| Nº de opiniones | «(3.899)», «(1,2 mil)» | ✅ guardado | junto a las estrellas | media | [ ] |
+| Insignia «Más vendido» | `.rio-badge-label` + clase `rio-badge-style-BEST_SELLER` | 🟡 guardado, sin mostrar | distintivo con nuestros colores | alta | [ ] |
+| Categoría de la insignia | `.rio-badge-supplementary-text` (oculto) | 🟡 | «Más vendido en Misterio» | alta | [ ] |
+| «Opciones: N formatos» | texto | 🟡 | saber que hay más formatos de los que se ven | baja | [ ] |
+| Edición especial / ilustrada / bolsillo | título | 🟡 | etiqueta en la tarjeta | media | [ ] |
+| Imagen de portada | `img.s-image` (id de imagen) | 🟡 | portada real cuando la nuestra es provisional | alta | [ ] |
+| Departamentos del panel | `#departments` | ✅ | partir trozos de >400 páginas; mapa a nuestras categorías | alta | [ ] |
+| Patrocinado | etiqueta | ✅ (se descarta) | no rompe el orden por fecha | — | [ ] |
+
+Nota: la insignia «Más vendido» solo aparece en el orden por relevancia (`/s?k=libros&i=stripbooks`), no en el orden
+por fecha. Para tenerla hay que añadir una pasada por relevancia por departamento (§8).
+
+## 3. Ficha de producto (`/dp/ASIN`), lo que se ve
+
+| Campo | Bloque de la página | Estado | Para qué / qué ahorra | Prio | David |
+|---|---|---|---|---|---|
+| Sinopsis | `bookDescription_feature_div` | ✅ (arreglada el 21/12, ver §7) | ficha del libro; las altas de Amazon llegan sin ella | — | [ ] |
+| Formatos y precios (twister) | `#tmmSwatches`, `#inline-twister-row-media_format` | ✅ | botón de compra al formato que se vende | — | [ ] |
+| «1 opción a partir de…» | twister | ❌ | saber que un formato solo lo venden terceros | alta | [ ] |
+| Disponibilidad | `availabilityInsideBuyBox` («En stock») | ❌ | no mandar a un formato agotado | alta | [ ] |
+| Fecha de entrega | `deliveryBlock` | ❌ | «llega mañana» en la ficha | baja | [ ] |
+| PVP («Precio recomendado») | precio tachado | ✅ (si el catálogo no lo tiene) | ahorro en % | — | [ ] |
+| Valoración media y nº | `averageCustomerReviews` | ✅ (fichero de valoraciones) | estrellas | — | [ ] |
+| Histograma 5★…1★ | `customer-reviews_feature_div` | ❌ | barras de reparto de notas | baja | [ ] |
+| Autores **con su papel** | `bylineInfo_feature_div` | ❌ | «traducción de…», «ilustraciones de…» | alta | [ ] |
+| Saga y número | `seriesBulletWidget` («Libro 5 de 5») | ✅ | `saga_amazon` → «Orden de lectura» de la ficha, JSON-LD y evidencia de textos | alta | [x] |
+| Saga completa en orden | `aplus_feature_div` (A+) | ❌ | todos los tomos con su ASIN | media | [ ] |
+| Más vendidos (puesto y categoría) | detalles «Clasificación» | 🟡 | «n.º 3 en Fantasía juvenil» | media | [ ] |
+| Insignia n.º 1 | `zeitgeistBadge_feature_div` | ❌ | «El n.º 1 más vendido en…» | media | [ ] |
+| Migas (ruta de categorías) | `wayfinding-breadcrumbs_feature_div` | ✅ | sin listados, la ruta entra en `categorias_amazon` (taxonomía y prompt) | alta | [x] |
+| Edad recomendada | detalles | ✅ (si falta) | filtro por edades | — | [ ] |
+| Páginas | detalles | ✅ | rellena `numero_paginas` si falta | media | [x] |
+| Editorial | detalles | 🟡 | contraste con la nuestra | baja | [ ] |
+| Fecha de publicación | detalles | 🟡 | corrige fechas de preventa | media | [ ] |
+| Idioma | detalles | ❌ | descarta ediciones no castellanas | media | [ ] |
+| ISBN-10 / ISBN-13 | detalles | ❌ | verificación cruzada | baja | [ ] |
+| Peso y dimensiones | detalles | ❌ | datos SEO del libro | baja | [ ] |
+| Edición (número) | detalles | ❌ | distinguir reediciones | baja | [ ] |
+| Biografía del autor (castellano) | `editorialReviews_feature_div` | ❌ | página de autor con texto propio | alta | [ ] |
+| Tarjeta del autor (foto, bio) | `moreAboutTheAuthorCard_feature_div` | ❌ | foto del autor | alta | [ ] |
+| Segunda mano «desde» | `olpLinkWidget_feature_div` | ❌ | «desde 14,09 € usado» | baja | [ ] |
+| Comprados juntos habitualmente | carrusel (6 ASIN en el HTML) | ❌ | relacionados reales | media | [ ] |
+| También vieron / compraron | carrusel diferido (`encryptedLazyLoadRenderRequest`) | ❌ | relacionados; pide cargar el bloque | media | [ ] |
+| Portada grande | `data-old-hires` (SL1500) | ✅ | sustituye la provisional | — | [ ] |
+| Galería (contraportada, interior) | `colorImages` / `hiRes`, `data-a-dynamic-image` | ❌ | carrusel de portadas | alta | [ ] |
+
+## 4. Ficha de producto, lo escondido (F12)
+
+| Dato | Dónde | Estado | Para qué | David |
+|---|---|---|---|---|
+| Todas las imágenes en alta | JSON `colorImages` / `hiRes` en un `<script>` | ❌ | carrusel de portadas por formato | [ ] |
+| Formatos ordenados con su caption | estado `twister-bo-swatch-captions-data` | ❌ | texto exacto de cada formato | [ ] |
+| Orden y filtros del twister | estado `desktop-twister-sort-filter-data` | ❌ | ASIN de todas las variantes | [ ] |
+| Estado de compra rápida | `turbo-checkout-page-state` | ❌ | no aporta a la web | [ ] |
+| Categoría de la insignia | texto oculto junto a la insignia | ✅ en listados | «Más vendido en…» | [ ] |
+
+## 5. Página de autor (`/e/ID`) y más vendidos
+
+| Dato | Dónde | Estado | Para qué | Prio | David |
+|---|---|---|---|---|---|
+| ID de autor | enlace de la tarjeta | ✅ | llegar a su página | — | [ ] |
+| Foto | `/e/ID` | ❌ | página de autor | alta | [ ] |
+| Biografía | `/e/ID` (a veces en inglés) | ❌ | reescrita con nuestra voz, verdadera y sin copiar | alta | [ ] |
+| Todos sus libros | `/e/ID` | ❌ | completar la bibliografía | media | [ ] |
+| Más vendidos por categoría | `/gp/bestsellers/books/NODO` | ❌ | insignia y orden por ventas | media | [ ] |
+
+## 6. API de Creators (cuando haya acceso)
+
+Precios, formatos, imágenes y clasificación por ASIN en lote. No da sinopsis. Mientras tanto, todo sale del Edge
+lector. Lo que dé la API se cruzará con lo de esta tabla; no sustituye a las fichas.
+
+## 7. Lo que estaba mal y se ha arreglado (autocrítica)
+
+- **Sinopsis basura (21/12):** 15 de los 28 registros de fichas tenían como «sinopsis» el carrusel de detalles
+  («Informar de un problema con este producto · Diapositiva anterior…»). Pasaba cuando la ficha no tiene
+  descripción: el lector seguía leyendo hasta el siguiente cierre y se tragaba lo de después. No llegó a la web.
+  Arreglo: el bloque se corta en el cierre de su propio elemento; lo leído con el lector viejo se vuelve a leer y
+  nunca se aplica (`SINOPSIS_V`). El script de cobertura avisa si vuelve a aparecer.
+- **«Comprar en Amazon» a tapa dura no disponible (21/12):** el botón iba al formato de la edición aunque Amazon no
+  lo venda (solo terceros, sin precio). Ahora, en libros ya publicados, va a un formato con precio.
+
+## 8. Lo que falta, en orden
+
+Cada punto está también en `.ci/pendientes/formatos-precios/` con su prioridad.
+
+1. Mostrar la insignia «Más vendido en…» con nuestros colores (ya guardada en listados) y la línea de estrellas.
+2. Disponibilidad por formato («solo terceros», agotado) para que el botón nunca mande a lo que no se vende.
+3. Galería de imágenes por formato → **mini carrusel con flechas** en cada portada; con el filtro Kindle o
+   audiolibro, la portada de ese formato. (Visual: te lo enseño antes de publicarlo.)
+4. Autores con su papel (traductor, ilustrador) y página de autor con foto y biografía propia.
+5. Migas y departamentos → mapa a nuestras categorías y géneros.
+6. Sagas en orden (serie + A+).
+7. Relacionados: «comprados juntos» y «también vieron».
+8. Pasada por relevancia por departamento (para la insignia). La pasada por el fondo de catálogo ya corre (§1.5).
+9. Botón «Añadir a la cesta de Amazon» (formulario de cesta de Afiliados: `gp/aws/cart/add.html` con ASIN y tag).
+10. Idioma, peso, dimensiones, ISBN-10, histograma, segunda mano.
+
+## 9. Cobertura medida
+
+<!-- cobertura:inicio -->
+Medido el 2026-12-21 con `python scripts/amazon_campos_cobertura.py --doc` sobre `wt-amazon-edge-lector`.
+
+**Fichas /dp/ (auditoría)**: 28 registros.
+
+| campo | registros | % |
+|---|---:|---:|
+| `amazon` | 28 | 100 |
+| `asin` | 28 | 100 |
+| `estado` | 28 | 100 |
+| `fecha` | 28 | 100 |
+| `ficha` | 28 | 100 |
+| `ficha.editorial` | 28 | 100 |
+| `ficha.fecha_publicacion` | 28 | 100 |
+| `ficha.migas` | 28 | 100 |
+| `ficha.paginas` | 28 | 100 |
+| `mostrados` | 28 | 100 |
+| `portada` | 28 | 100 |
+| `sinopsis_amazon` | 28 | 100 |
+| `portada_amazon` | 13 | 46 |
+| `ficha.precios` | 8 | 29 |
+| `ficha.mas_vendidos` | 6 | 21 |
+| `ficha.edad` | 5 | 18 |
+| `faltan` | 4 | 14 |
+| `valoracion` | 4 | 14 |
+| `valoracion.numero_valoraciones` | 4 | 14 |
+| `valoracion.puntuacion` | 4 | 14 |
+| `ficha.saga` | 2 | 7 |
+| `ficha.bolsillo` | 1 | 4 |
+
+Guardado pero roto:
+
+- sinopsis_amazon: carrusel de detalles en vez de descripción: 15
+- sinopsis_amazon: leída con el extractor v1 (se relee): 28
+
+**Listados /s (barredor)**: sin datos guardados todavía.
+<!-- cobertura:fin -->

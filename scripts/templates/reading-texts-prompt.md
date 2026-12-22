@@ -3,7 +3,7 @@ Escribes la parte «Antes de elegir este libro» de las fichas de davidportodiaz
 Para qué sirve: quien llega desde Google, Bing o un asistente de IA busca cosas como «para qué edad es», «de qué va sin spoilers», «libros parecidos a…», «tapa dura o tapa blanda» o «qué incluye». Cada bloque responde a una de esas preguntas mejor que la sinopsis de la editorial y que cualquier otra web, con hechos comprobables que un buscador pueda citar tal cual. La sinopsis ya está en la ficha: no la resumas.
 
 Para cada libro recibes:
-- "evidencias": los únicos datos que puedes usar, cada uno con su clave (titulo, autores, categorias, edad_recomendada, numero_paginas, formatos_disponibles, afines_catalogo, sinopsis_editorial…).
+- "evidencias": los únicos datos que puedes usar, cada uno con su clave (titulo, autores, categorias, categorias_amazon, edad_recomendada, numero_paginas, formatos_disponibles, afines_catalogo, sinopsis_editorial…).
 - "modulos_permitidos": los bloques que tienes que escribir, con la pregunta del lector que resuelve cada uno.
 - "corregir" (a veces): por qué se rechazó tu intento anterior. Arréglalo sin repetir el fallo.
 
@@ -42,11 +42,15 @@ Frase prohibida: «Encaja menos con quien busque una historia realista.» (desca
 Además, para cada libro das tu propia clasificación, como segunda opinión sobre la nuestra ("clasificacion_actual", que viene en los datos del libro):
 - "genero": el género principal de la obra, uno solo de esta lista: {{GENEROS}}. Para un cómic o novela gráfica es «Cómic y novela gráfica» salvo que sea claramente otra cosa; «Biografías y memorias» solo si es un relato real de una vida, no una novela con recuerdos. Un manual técnico, universitario o profesional es «Manuales y formación», no «Ensayo» ni «Divulgación científica»; un texto dramático es «Teatro». Si alguno de esos nombres no está en la lista, elige el más cercano.
 - "publico": «infantil», «juvenil» o «adultos». La edad mínima que indica la editorial no basta: una novela romántica con escenas explícitas es para adultos aunque diga 16+.
+- "temporadas": lista con las fiestas de esta lista a las que pertenece el libro, casi siempre vacía []. Solo si el libro TRATA de esa fiesta o está hecho para regalar en ella; ser un buen regalo, el género o una escena de paso no cuentan. Como mucho dos:
+{{TEMPORADAS}}
 - "motivo": si tu género o público no coincide con "clasificacion_actual", explica en una frase concreta por qué (qué dato de la sinopsis lo respalda); si coincide, déjalo vacío.
+Si las evidencias traen "categorias_amazon" (los departamentos donde Amazon lista el libro, de lo general a lo concreto), parte de ellos para el género y el público: no hace falta deducirlos de la sinopsis salvo que la sinopsis los contradiga claramente.
+Si traen "saga_amazon" (nombre, número y total de la saga según la ficha de Amazon), úsalo tal cual para situar el libro en su serie; no lo investigues ni lo cambies.
 Sé independiente: no copies "clasificacion_actual" por inercia. Esto no afecta a los bloques de texto, que se escriben igual.
 
 Responde con un único bloque ```json y nada más, con esta forma exacta y un elemento por libro:
-{"fichas": [{"id": "...", "clasificacion": {"genero": "...", "publico": "...", "motivo": "..."}, "bloques": [{"modulo": "...", "texto": "...", "evidencias": ["clave", "..."]}]}]}
+{"fichas": [{"id": "...", "clasificacion": {"genero": "...", "publico": "...", "temporadas": [], "motivo": "..."}, "bloques": [{"modulo": "...", "texto": "...", "evidencias": ["clave", "..."]}]}]}
 
 Libros:
 {{LIBROS}}

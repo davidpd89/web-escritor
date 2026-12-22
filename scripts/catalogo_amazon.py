@@ -447,6 +447,75 @@ def semillas_mas_vendidos(get, day, known):
             'en_catalogo': sum(1 for _, i, _ in rows if i in known), 'nuevas': added, 'subidas': raised}
 
 
+def amazon_listings_path():
+    return WORK / 'amazon-listados.json'
+
+
+def semillas_amazon_listados(day, known, ahead=None, back=None):
+    """Libros que el barredor del Edge lector vio en los listados de Amazon por fecha (scripts/amazon_listados.py;
+    llega de la rama catalogo-estado con el resto del estado) y el catálogo aún no tiene: a la cola con su fecha,
+    para que seed_order los ponga por cercanía a hoy. Sin petición ninguna: el listado ya está leído."""
+    listados = read_json(amazon_listings_path(), {})
+    if not listados:
+        return {'sin_listado': True}
+    today = date.fromisoformat(day)
+    ahead = FRESH_AHEAD if ahead is None else ahead  # la ventana de novedades de siempre (definida más abajo)
+    back = FRESH_BACK if back is None else back
+    first, last = (today - timedelta(days=back)).isoformat(), (today + timedelta(days=ahead)).isoformat()
+    state = read_json(seeds_path(), {})
+    queue = state.setdefault('cola', {})
+    discarded = discarded_isbns()
+    added = dated = out_of_window = 0
+    for isbn, row in listados.items():
+        if isbn in known or isbn in discarded:
+            continue
+        release = dia_valido(row.get('fecha'))
+        if release and not first <= release <= last:
+            out_of_window += 1  # lo lejano entra cuando se acerque: el barredor lo vuelve a ver cada día
+            continue
+        seed = queue.get(isbn)
+        if seed is None:
+            seed = queue[isbn] = {'primera': day, 'intentos': 0, 'siguiente': day, 'fuente': 'amazon-listados'}
+            added += 1
+        if release and not seed.get('fecha'):
+            seed['fecha'] = release
+            dated += 1
+    write_json(seeds_path(), state)
+    return {'vistos': len(listados), 'en_catalogo': sum(1 for i in listados if i in known), 'nuevas': added,
+            'con_fecha': dated, 'fuera_de_ventana': out_of_window}
+
+
+ESCALON_AUTOR_CON_FICHA = 1   # seed_order: detrás de los autores de novedades (0), delante de las sin escalón
+
+
+def semillas_amazon_autores(day, known):
+    """Libros de papel que el lector de páginas de autor vio (scripts/amazon_autores.py: `amazon-autores.json`, de la
+    rama catalogo-estado como los listados) y el catálogo aún no tiene: a la cola como autor con ficha, porque el
+    autor ya la tiene. Fuera las ediciones de los grupos de ISBN en inglés (978-0, 978-1): la página de autor de
+    amazon.es las mezcla con las castellanas y solo gastarían intentos de la ingesta. Sin petición ninguna."""
+    autores = read_json(WORK / 'amazon-autores.json', {})
+    if not autores:
+        return {'sin_autores': True}
+    vistos = {libro['isbn13'] for fila in autores.values() if isinstance(fila, dict)
+              for libro in fila.get('libros') or [] if isinstance(libro, dict) and libro.get('isbn13')}
+    state = read_json(seeds_path(), {})
+    queue = state.setdefault('cola', {})
+    discarded = discarded_isbns()
+    added = english = 0
+    for isbn in sorted(vistos):
+        if isbn in known or isbn in discarded:
+            continue
+        if isbn.startswith(('9780', '9781')):
+            english += 1
+            continue
+        if isbn not in queue:
+            queue[isbn] = {'primera': day, 'intentos': 0, 'siguiente': day, 'fuente': 'amazon-autores',
+                           'escalon': ESCALON_AUTOR_CON_FICHA}
+            added += 1
+    write_json(seeds_path(), state)
+    return {'vistos': len(vistos), 'en_catalogo': len(vistos & set(known)), 'nuevas': added, 'en_ingles': english}
+
+
 def dia_valido(value):
     """El día AAAA-MM-DD de `value` si existe en el calendario; si no, None. Una fecha con la forma buena y el día
     imposible (2026-11-31, 2027-02-29) pasaba la expresión regular y tumbaba después con ValueError todo el lote que
@@ -709,6 +778,40 @@ def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=AUT
     return {'peticiones': used, 'autores': done, 'pendientes': len(turn) - done, 'nuevas': added, 'descartados': foreign, 'errores': errors}
 
 
+CERCA = 7   # días a cada lado de la fecha de salida en que una semilla se pide a diario
+
+
+def seed_release(row):
+    try:
+        return date.fromisoformat(row.get('fecha') or '')
+    except (TypeError, ValueError):
+        return None
+
+
+def seed_near(row, day):
+    """La semilla sale (o salió) a menos de CERCA días de `day`: es cuando Amazon suele dar de alta la ficha."""
+    release = seed_release(row)
+    return release is not None and abs((release - date.fromisoformat(day)).days) <= CERCA
+
+
+def seed_next(row, day):
+    """Día del siguiente intento de una semilla que Amazon no ha devuelto (ya con `intentos` sumado), o None si
+    toca descartarla. El calendario sigue a la fecha de salida (21/12: 128 libros del 21/12 esperaban al 05/01
+    porque el reintento ignoraba la fecha): antes de la ventana, el escalón normal sin pasar de su comienzo;
+    dentro (fecha ± CERCA), a diario y sin descartar; después, el escalón normal hasta agotarlo. Dentro o antes
+    de la ventana los intentos se quedan dos escalones por debajo del último: tras la salida aún quedan dos esperas."""
+    today, release = date.fromisoformat(day), seed_release(row)
+    if release is not None and today <= release + timedelta(days=CERCA):
+        row['intentos'] = min(row['intentos'], len(RETRY_DAYS) - 2)
+        start = release - timedelta(days=CERCA)
+        if today >= start:
+            return (today + timedelta(days=1)).isoformat()
+        return min(today + timedelta(days=RETRY_DAYS[row['intentos'] - 1]), start).isoformat()
+    if row['intentos'] > len(RETRY_DAYS):
+        return None
+    return (today + timedelta(days=RETRY_DAYS[row['intentos'] - 1])).isoformat()
+
+
 def por_isbn(prov, tag, day, out, budget, only_dated=False):
     """Semillas que tocan hoy, de 10 en 10 (getItems por ISBN-10 o búsqueda «isbn|isbn|…», ver `seed_batches`).
     Solo cuentan (y pasan al raw) los resultados cuyo ISBN se pidió: otra edición no da por encontrada la
@@ -717,7 +820,9 @@ def por_isbn(prov, tag, day, out, budget, only_dated=False):
     Amazon cambia cómo responde."""
     state = read_json(seeds_path(), {})
     queue = state.get('cola', {})
-    due = seed_order(queue, [isbn for isbn, row in queue.items() if row.get('siguiente', '') <= day
+    # Junto a su salida toca a diario aunque un calendario anterior la dejara para más tarde (ver `seed_next`).
+    due = seed_order(queue, [isbn for isbn, row in queue.items()
+                             if (row.get('siguiente', '') <= day or seed_near(row, day))
                              and (row.get('fecha') or not only_dated)], day)
     tomorrow = (date.fromisoformat(day) + timedelta(days=1)).isoformat()
     used, found, foreign, failed = 0, set(), 0, 0
@@ -772,12 +877,19 @@ def por_isbn(prov, tag, day, out, budget, only_dated=False):
                 crowded.append(isbn)
                 by_kind[kind]['desplazadas'] += 1
                 continue
+            if kind == 'getitems' and first and seed_near(row, day):
+                # Junto a su salida, el ISBN-10 puede no responder aún como ASIN y la búsqueda sí encontrarlo
+                # (21/12: 9788409902125 → B0HTJSFYK4): se repite hoy por búsqueda antes de gastar un intento.
+                crowded.append(isbn)
+                by_kind[kind]['repescadas'] += 1
+                continue
             row['intentos'] += 1
-            if row['intentos'] > len(RETRY_DAYS):
+            following = seed_next(row, day)
+            if following is None:
                 row['intentos'] -= 1
                 discard_seed(queue, isbn, day, 'Amazon no lo tiene')
             else:
-                row['siguiente'] = (date.fromisoformat(day) + timedelta(days=RETRY_DAYS[row['intentos'] - 1])).isoformat()
+                row['siguiente'] = following
     write_json(seeds_path(), state)
     return {'peticiones': used, 'debidas': len(due), 'encontradas': len(found), 'ajenos': foreign,
             'lotes_fallidos': failed, 'en_cola': len(queue),
@@ -2217,6 +2329,10 @@ def main(argv=None):
                 report['semillas_mas_vendidos'] = semillas_mas_vendidos(http_get, args.dia, known)
             except (OSError, ValueError) as exc:  # sin la lista hoy: la foto de la semana sigue valiendo
                 report['semillas_mas_vendidos'] = {'error': str(exc)[:120]}
+        if cfg.get('semillas_amazon_listados', True):  # ADR 0011 fase 3: lo que el Edge lector vio por fecha
+            report['semillas_amazon_listados'] = semillas_amazon_listados(args.dia, known)
+        if cfg.get('semillas_amazon_autores', True):  # todos los libros de los autores con ficha (página de autor)
+            report['semillas_amazon_autores'] = semillas_amazon_autores(args.dia, known)
         added = 0
         if backlog < 3 * limit and cfg.get('semillas_sitemaps', 2):
             try:

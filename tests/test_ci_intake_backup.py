@@ -53,7 +53,7 @@ class ContratoWorkflowTest(unittest.TestCase):
         self.yaml = (ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8').replace('\r\n', '\n')
 
     def test_workflow_tiene_respaldos_y_concurrencia_en_el_job(self):
-        for cron in ("'17 0 * * *'", "'47 1 * * *'", "'17 3 * * *'"):
+        for cron in ("'17 22 * * *'", "'47 23 * * *'", "'17 1 * * *'"):
             self.assertIn(f'cron: {cron}', self.yaml)
         # P0-4: el dispatch del reloj externo (workers/intake-dispatch.mjs) decide como un cron, antes que el
         # dispatch manual (que carga siempre), y descarga el script para hacerlo: sin carga doble.

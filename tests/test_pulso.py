@@ -429,7 +429,8 @@ class Comprobar(unittest.TestCase):
         self.assertEqual(len(nombres), len(set(nombres)))
         for c in config['comprobaciones']:
             self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'racha_main',
-                                                'pr_atascada', 'pr_dirty', 'cupo_workers', 'bugs_web', 'slo_ci', 'disco')), 1, c)
+                                                'pr_atascada', 'pr_dirty', 'cupo_workers', 'bugs_web', 'slo_ci', 'disco',
+                                                'frescura')), 1, c)
             if 'patron' in c:
                 self.assertIn(c['patron'], pulso.PATRONES, c)
                 self.assertIn(c.get('pausa', 'run-desactivado'), pulso.PAUSAS, c)
@@ -499,6 +500,40 @@ class CupoWorkers(unittest.TestCase):
                 self.assertEqual(pulso.token_cloudflare(toml, refrescar), 'nuevo')
                 self.assertEqual(pulso.token_cloudflare(toml, refrescar), 'nuevo')
             self.assertEqual(len(llamadas), 1)
+
+
+class Frescura(unittest.TestCase):
+    """El job de precios acabó «con éxito» sin barrer (20/12): se vigila el dato, no el run."""
+
+    def medir(self, libros, **extra):
+        with tempfile.TemporaryDirectory() as d:
+            carpeta = Path(d) / 'data/reading-catalogue/libros'
+            carpeta.mkdir(parents=True)
+            (carpeta / '00.json').write_text(json.dumps(libros), encoding='utf-8')
+            return pulso.chequear_frescura({'frescura': 'precios_amazon_revision', 'max_dias': 9, **extra}, T, d)
+
+    def test_precio_viejo_o_nunca_revisado_avisa(self):
+        bien, texto = self.medir([{'estado': 'publicado', 'precios_amazon_revision': '2026-11-20'},
+                                  {'estado': 'publicado'},
+                                  {'estado': 'publicado', 'precios_amazon_revision': '2026-12-02'}])
+        self.assertFalse(bien)
+        self.assertIn('2 de 3', texto)
+
+    def test_borradores_no_cuentan_y_todo_al_dia_es_bien(self):
+        bien, _ = self.medir([{'estado': 'borrador'}, {'estado': 'publicado', 'precios_amazon_revision': '2026-11-30'}])
+        self.assertTrue(bien)
+
+    def test_tolerancia_y_sin_catalogo(self):
+        self.assertTrue(self.medir([{'estado': 'publicado'}], max_libros=1)[0])
+        with tempfile.TemporaryDirectory() as d:
+            self.assertIsNone(pulso.chequear_frescura({'frescura': 'x'}, T, d)[0])
+
+    def test_va_en_el_pulso_de_actions_con_el_catalogo(self):
+        config = json.loads((ROOT / 'config/pulso.json').read_text(encoding='utf-8'))
+        self.assertIn('frescura precios amazon',
+                      [c['nombre'] for c in config['comprobaciones'] if any(k in c for k in pulso.CLAVES_ACTIONS)])
+        flujo = (ROOT / '.github/workflows/empleados-latido.yml').read_text(encoding='utf-8')
+        self.assertIn('data/reading-catalogue/libros/', flujo)
 
 
 class Main(unittest.TestCase):

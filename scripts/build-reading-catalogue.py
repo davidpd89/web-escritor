@@ -225,11 +225,18 @@ OFFER_MAX_DAYS = 3
 OFFERS_SWEEP = ''
 OFFERS_STATE_PATH = 'recomendaciones/ofertas-estado.json'
 BOOK_FIELDS = set("id slug titulo autores descripcion_breve estado portada_local portada_fuente_url portada_edicion_verificada autorizacion_o_base_uso portada_fecha_revision portada_ancho portada_alto fuente_bibliografica_url fecha_verificacion descripcion_original_confirmada url_amazon_afiliada isbn13 edicion editorial fecha_publicacion anio_publicacion numero_paginas fuente_publicacion_url idioma edad_recomendada fuente_edad_url avisos_contenido lectura_personal_confirmada evidencia_lectura autoria_propia resenas fragmento_url fecha_actualizacion editorial_catalogo_slug pvp_centimos pvp_fecha_verificacion audio_descripcion audio_voz formatos_compra fragmento_texto fragmento_uso_autorizado fragmento_base_uso audio_fragmento".split())
-FORMATS = {"tapa-blanda": "Tapa blanda", "tapa-dura": "Tapa dura", "ebook": "Kindle", "audiolibro": "Audiolibro"}
+# «Bolsillo»: otra edición en tapa blanda que Amazon vende en la misma ficha; una fila más con su precio (David, 21/12).
+FORMATS = {"tapa-blanda": "Tapa blanda", "tapa-dura": "Tapa dura", "bolsillo": "Bolsillo", "ebook": "Kindle", "audiolibro": "Audiolibro"}
 BOOK_FIELDS.update({'editorial_slug', 'formato_edicion', 'amazon_busqueda_isbn', 'fecha_publicacion_parcial', 'precios_amazon_revision', 'formatos_amazon_buscados', 'formatos_pagina_buscados', 'portadas_amazon_buscadas', 'portada_sustituida'})
 BOOK_FIELDS.update({'sinopsis_breve', 'sinopsis_fuente_url', 'sinopsis_tipo', 'categorias_excluidas', 'sinopsis_completa'})
 # Público según la mayoría de ramas de Amazon de la edición impresa (barrido de precios; reading_taxonomy.node_audience).
 BOOK_FIELDS.add('publico_amazon')
+# Departamentos de Amazon donde los listados vieron el libro («Infantil > Fantasía»): evidencia para clasificar.
+BOOK_FIELDS.add('categorias_amazon')
+# ASIN que el barrido de la API vio como otro libro: no se vuelven a meter como formato (reading_amazon_market.drop_foreign_asins).
+BOOK_FIELDS.add('asin_ajenos')
+# Saga que declara la ficha de Amazon ({nombre, numero, total}): orden de lectura cuando el texto del autor no la trae.
+BOOK_FIELDS.add('saga_amazon')
 
 
 class ValidationError(ValueError):
@@ -430,6 +437,15 @@ def validate(data, root, actual):
             work = (b['titulo'].strip().casefold(), tuple(sorted(a.strip().casefold() for a in b['autores'])))
             unico(work_owner, work, name, 'obra duplicada; reunir las ediciones en una ficha')
         require(b.get('publico_amazon') in (None, 'infantil'), f"{name}: publico_amazon inválido")
+        rutas_amazon = b.get('categorias_amazon')  # no «cats»: ese nombre es la lista de categorías de validate
+        require(rutas_amazon is None or (isinstance(rutas_amazon, list)
+                                         and all(isinstance(r, str) and r.strip() for r in rutas_amazon)),
+                f"{name}: categorias_amazon debe ser lista de rutas")
+        saga_amz = b.get('saga_amazon')
+        require(saga_amz is None or (isinstance(saga_amz, dict) and isinstance(saga_amz.get('nombre'), str) and saga_amz['nombre'].strip()
+                                     and type(saga_amz.get('numero')) is int and saga_amz['numero'] > 0
+                                     and (saga_amz.get('total') is None or type(saga_amz['total']) is int and saga_amz['total'] >= saga_amz['numero'])),
+                f"{name}: saga_amazon inválida")
         if b.get("isbn13"):
             require(valid_isbn(b["isbn13"]), f"{name}: ISBN inválido")
             unico(isbn_owner, b['isbn13'], name, 'ISBN duplicado')
@@ -1752,13 +1768,26 @@ def publisher_link(b):
 
 
 def amazon_destination(b):
-    """Verified product page (the edition's own format first), otherwise tagged ISBN search."""
-    printed = {o['formato']: o['url'] for o in purchase_formats(b)}
-    edition = next((printed[f] for f in (b.get('formato_edicion'), 'tapa-blanda', 'tapa-dura') if f in printed), None)
+    """Verified product page (the edition's own format first), otherwise tagged ISBN search.
+
+    Solo formatos que Amazon vende hoy (con precio) cuando hay alguno: el formato de la edición sin precio (agotado o
+    solo de otros vendedores, «1 opción a partir de…») mandaba el botón a una tapa dura que no se puede comprar
+    mientras la tarjeta enseñaba la tapa blanda con su precio (21/12, David). Sin ningún precio, o en preventa (su
+    formato aún puede no tener precio y ya se reserva), como antes."""
+    offers = purchase_formats(b)
+    # Sin --hoy, el día de Madrid: el bucle de textos llama aquí con el catálogo aligerado (sin fechas de revisión).
+    out = (b.get('fecha_publicacion') or '9999') <= (HOY or site_clock.site_today().isoformat())
+    priced = [o for o in offers if o.get('precio_centimos')] if out else []
+    usable = priced or offers
     own = b.get('url_amazon_afiliada')
+    if priced and amazon_asin(own) in {amazon_asin(o['url']) for o in offers if not o.get('precio_centimos')}:
+        own = None  # el enlace propio es el formato sin precio: va al que se vende
+    printed = {o['formato']: o['url'] for o in usable}
+    order = (b.get('formato_edicion'), 'tapa-blanda', 'tapa-dura') + (tuple(FORMATS) if priced else ())
+    edition = next((printed[f] for f in order if f in printed), None)
     # El sync renueva la URL de cada formato (detailPageURL de Amazon); si el enlace propio es el
     # mismo ASIN, se usa esa URL para que portada y botón del formato lleven al mismo sitio.
-    same = next((o['url'] for o in purchase_formats(b) if own and amazon_asin(o['url']) and amazon_asin(o['url']) == amazon_asin(own)), None)
+    same = next((o['url'] for o in usable if own and amazon_asin(o['url']) and amazon_asin(o['url']) == amazon_asin(own)), None)
     return amazon_es(same or own or edition or b.get('amazon_busqueda_isbn'))
 
 
@@ -1809,7 +1838,83 @@ def byline(b):
     return '<p class="catalogue-byline" title="' + esc(full) + '">' + '<span aria-hidden="true"> · </span>'.join(x for x in parts if x) + '</p>' if any(parts) else ''
 
 
-BOX_ORDER = ('tapa-dura', 'tapa-blanda', 'ebook', 'audiolibro')
+@functools.lru_cache(maxsize=4)
+def market_payload(root=None):
+    """assets/reading-market.json (valoraciones y puestos de venta); {} si falta o no se lee."""
+    try:
+        payload = json.loads(((root or ROOT) / 'assets/reading-market.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+    return payload if isinstance(payload, dict) else {}
+
+
+@functools.lru_cache(maxsize=4)
+def amazon_ratings(root=None):
+    """{libro_id: (nota, número de valoraciones)} de Amazon, la más reciente de cada libro. Solo Amazon: la tarjeta
+    enseña la nota de la tienda a la que lleva (David, 21/12)."""
+    best = {}
+    for r in market_payload(root).get('ratings') or []:
+        if not (isinstance(r, dict) and r.get('fuente') == 'amazon' and isinstance(r.get('libro_id'), str)):
+            continue
+        score, count = r.get('puntuacion'), r.get('numero_valoraciones')
+        if not (isinstance(score, (int, float)) and 1 <= score <= 5 and type(count) is int and count > 0):
+            continue
+        when = str(r.get('actualizado_en') or '')
+        if r['libro_id'] not in best or when > best[r['libro_id']][0]:
+            best[r['libro_id']] = (when, (float(score), count))
+    return {k: v for k, (_, v) in best.items()}
+
+
+BESTSELLER_TOP = 100  # «Más vendido»: entre los 100 primeros de Libros en Amazon.es
+BESTSELLER_DAYS = 9   # como el JS (216 h): un puesto más viejo ya no dice que se venda ahora
+
+
+@functools.lru_cache(maxsize=4)
+def bestseller_ids(today, root=None):
+    """Libros entre los BESTSELLER_TOP más vendidos de Amazon.es con el puesto leído hace ≤ BESTSELLER_DAYS días."""
+    since = (date.fromisoformat(today) - timedelta(days=BESTSELLER_DAYS)).isoformat()
+    return frozenset(r['libro_id'] for r in market_payload(root).get('sales_ranks') or []
+                     if isinstance(r, dict) and r.get('fuente') == 'amazon_es_books' and isinstance(r.get('libro_id'), str)
+                     and type(r.get('posicion')) is int and 0 < r['posicion'] <= BESTSELLER_TOP
+                     and str(r.get('actualizado_en') or '')[:10] >= since)
+
+
+def bestseller_badge(b):
+    """Insignia «Más vendido» arriba a la izquierda de la portada, sin número ni categoría (David, 21/12)."""
+    if b['id'] not in bestseller_ids(HOY or site_clock.site_today().isoformat()):
+        return ''
+    return '<span class="catalogue-badge catalogue-badge--bestseller">Más vendido</span>'
+
+
+EDITION_BADGE = re.compile(r'\bedici[oó]n\b[^.:()\[\]]{0,30}?\b(especial|ilustrada|coleccionista|limitada|aniversario|conmemorativa|deluxe|de lujo)\b', re.I)
+EDITION_LABELS = {'ilustrada': 'Edición ilustrada', 'coleccionista': 'Edición coleccionista', 'limitada': 'Edición limitada'}
+
+
+def edition_badge(b):
+    """«Edición especial / ilustrada…» abajo a la izquierda de la portada (la cinta Novedad va abajo a la derecha).
+    Solo si el título lo dice como edición («Orgullo y prejuicio. Edición ilustrada»); «Atlas … ilustrado» no."""
+    m = EDITION_BADGE.search(b.get('titulo') or '')
+    if not m:
+        return ''
+    label = EDITION_LABELS.get(m.group(1).lower(), 'Edición especial')
+    return f'<span class="catalogue-badge catalogue-badge--edition">{label}</span>'
+
+
+def stars_line(b):
+    """«★★★★½ 4,6 (497)» de Amazon bajo editorial y páginas, en todas las tarjetas; sin valoraciones, 0 (0)."""
+    score, count = amazon_ratings().get(b['id'], (0.0, 0))
+    shown = f'{score:.1f}'.replace('.', ',') if count else '0'
+    said = f'{shown} de 5 estrellas, {miles(count)} valoraciones' if count else 'Sin valoraciones'
+    # Medias estrellas por atributo y CSS: un style en línea chocaría con el CSP sin 'unsafe-inline'.
+    half = round(score * 2) if count else 0
+    return (f'<p class="catalogue-rating-line" role="img" aria-label="{said}"><span class="catalogue-rating-line__icons" data-half="{half}" aria-hidden="true">'
+            f'<span class="catalogue-rating-line__fill"></span></span> '
+            f'<span aria-hidden="true">{shown} ({miles(count)})</span></p>')
+
+
+BOX_ORDER = ('tapa-dura', 'tapa-blanda', 'bolsillo', 'ebook', 'audiolibro')
+# Formatos del filtro y de la ordenación por precio: el bolsillo se compra desde la casilla, no se filtra aparte.
+PRICE_FILTER_FORMATS = ('tapa-dura', 'tapa-blanda', 'ebook', 'audiolibro')
 
 
 def amazon_es(link):
@@ -1871,7 +1976,7 @@ def trial_links(b, by_format):
     return '<p class="catalogue-formats__audible"><small>' + anchors + ' · ' + TRIAL_NOTICE + '</small></p>'
 
 
-PAPER_PAIR = ('tapa-dura', 'tapa-blanda')
+PAPER_PAIR = ('tapa-dura', 'tapa-blanda', 'bolsillo')
 
 
 def paper_pair_cell(b, by_format, own, anchor):
@@ -1882,7 +1987,7 @@ def paper_pair_cell(b, by_format, own, anchor):
         o = by_format.get(f)
         if not o and f == own and b.get('amazon_busqueda_isbn'):
             o = {'formato': f, 'url': b['amazon_busqueda_isbn']}
-        if not o:
+        if not o or (f == 'bolsillo' and not o.get('precio_centimos')):
             continue
         price = money(o['precio_centimos']) if o.get('precio_centimos') else 'Ver'
         found = price_discount(b, o, anchor) if anchor and o.get('fecha_verificacion') else None
@@ -1935,6 +2040,8 @@ def format_box(b, compact=False, anchor=None, trial=True):
         o = by_format.get(f)
         if not o and f == own and b.get('amazon_busqueda_isbn'):
             o = {'formato': f, 'url': b['amazon_busqueda_isbn']}
+        if o and f == 'bolsillo' and not o.get('precio_centimos'):
+            o = None  # El bolsillo solo se enseña con precio: sin él no hay fila.
         if o and f == 'audiolibro' and o.get('precio_centimos') and (atag := _trial_tag(o)):
             # Audiolibro comprobado: la casilla abre la prueba de Audible de este título (mfpdp, bonus de 10-15 € frente
             # al 5 % de la compra). El precio sigue a la vista para el lector de pantalla y, en la ficha, en la línea
@@ -2250,17 +2357,15 @@ def in_default_view(b, anchor, group):
     """¿Sale el libro en la vista por defecto del catálogo? Mismo criterio que el JS al hidratar: el recuento y las
     casillas del HTML estático deben coincidir con los de la vista cargada (salía 27.758 al entrar y 25.863 tras
     marcar y desmarcar una casilla, David 20/12). Fuera quedan los próximos, los libros sin portada real (siguen con
-    su ficha y vuelven solos cuando llega la portada) y los grupos aparte (APART_GROUPS), que se suman a mano."""
-    return out_by_anchor(b, anchor) and not portada_provisional.es_provisional(b) and group not in APART_GROUPS
+    su ficha y vuelven solos cuando llega la portada). Todos los tipos de libro salen mezclados (David, 21/12): las
+    casillas «Solo mostrar» (SHOW_ONLY_GROUPS) acotan, no ocultan nada por defecto."""
+    return out_by_anchor(b, anchor) and not portada_provisional.es_provisional(b)
 
 
 def facet_counts(data, books, anchor):
     """Recuentos de la vista por defecto (sin filtros) para cada casilla, con la misma lógica que las fichas (grupo,
     categorías públicas y formatos). El catálogo completo solo se descarga al primer toque (rendimiento), y hasta
-    entonces las casillas salían sin número: «Novela» sin «(411)» (David, 13/11). El JS los recalcula después.
-
-    «Tipo de libro» cuenta también los grupos aparte: es lo que da marcarlos (como renderFacets en el JS, que cuenta
-    para una faceta las tarjetas que solo fallan esa faceta)."""
+    entonces las casillas salían sin número: «Novela» sin «(411)» (David, 13/11). El JS los recalcula después."""
     counts = {}
     index = category_index(data)
     for b in books:
@@ -2269,19 +2374,35 @@ def facet_counts(data, books, anchor):
         cats = categories(data, b, index)
         group = book_group(cats, b)
         counts[('grupo', group)] = counts.get(('grupo', group), 0) + 1
-        if group in APART_GROUPS:
-            continue
         keys = [(c['tipo'], c['id']) for c in facet_categories(cats)]
+        # Tipo de libro de cada género (filtros por tipo y subgénero, David 21/12): cuántos libros de ese género caen
+        # en cada tipo; el género se pinta bajo el tipo que más libros le da (genre_sections).
+        keys += [('seccion', cid, group) for kind, cid in keys if kind == 'genero']
         keys += [('formato', f) for f in {o['formato'] for o in purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set())]
         for key in keys:
             counts[key] = counts.get(key, 0) + 1
     return counts
 
 
+def genre_sections(counts, type_options):
+    """Género -> tipo de libro bajo el que se lista: el que más libros de ese género reúne (desempate: orden del panel).
+    Un género que reparten dos tipos («Fantasía»: novela y juvenil) sale una sola vez; al marcar un tipo, el JS ya
+    enseña solo los géneros con libros de ese tipo, así que también aparece al marcar el otro."""
+    order = {gid: i for i, (gid, _label) in enumerate(type_options)}
+    best = {}
+    for key, n in (counts or {}).items():
+        if key[0] != 'seccion' or key[2] not in order:
+            continue
+        _k, cid, gid = key
+        if cid not in best or (n, -order[gid]) > (best[cid][0], -order[best[cid][1]]):
+            best[cid] = (n, gid)
+    return {cid: gid for cid, (_n, gid) in best.items()}
+
+
 FIXED_FACET_ORDER = ('grupo', 'edad', 'formato')  # = FIXED_ORDER de assets/reading-catalogue.js
 
 
-def facet_group(key, label, options, opened=False, counts=None, apart=()):
+def facet_group(key, label, options, opened=False, counts=None, sections=None):
     def badge(v):
         # mismo separador de miles que la web al filtrar (assets/reading-catalogue.js: fmt): «(19.980)», no «(19980)»
         return f'({counts.get((key, v), 0):,})'.replace(',', '.') if counts is not None else ''
@@ -2293,15 +2414,37 @@ def facet_group(key, label, options, opened=False, counts=None, apart=()):
     # En otro orden, la lista de «Género» cambiaba a los pocos segundos de abrirla (David 20/12).
     if counts is not None and key not in FIXED_FACET_ORDER:
         options.sort(key=lambda o: -counts.get((key, o[0]), 0))
-    def box(v, t):
-        return f'<label class="catalogue-check"><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}"><span>{esc(t)}</span><small data-facet-count>{badge(v)}</small></label>'
-    boxes = ''.join(box(v, t) for v, t in options if v not in apart)
-    # Grupos aparte (20/12): no salen por defecto; su casilla los muestra (solo ellos, como cualquier tipo) y el
-    # navegador recuerda la elección.
-    extra = ''.join(box(v, t) for v, t in options if v in apart)
-    if extra:
-        extra = f'<div class="catalogue-facet__options catalogue-facet__apart" data-catalogue-apart-options><p class="catalogue-facet__note">Secciones aparte</p>{extra}</div>'
-    return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div>{extra}</details>'
+    def box(v, t, section=''):
+        attr = f' data-section="{esc(section)}"' if section else ''
+        return f'<label class="catalogue-check"{attr}><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}"><span>{esc(t)}</span><small data-facet-count>{badge(v)}</small></label>'
+    if sections:
+        # Géneros bajo su tipo de libro (David, 21/12): subtítulo por tipo en el orden del panel y, dentro, de más a
+        # menos libros. El JS conserva este orden (renderFacets) y oculta los subtítulos sin casillas visibles.
+        names, of = sections
+        boxes = ''
+        for gid, name in names:
+            own = [(v, t) for v, t in options if of.get(v) == gid]
+            if own:
+                boxes += f'<p class="catalogue-facet__section" data-section-head="{esc(gid)}">{esc(name)}</p>' + ''.join(box(v, t, gid) for v, t in own)
+        rest = [(v, t) for v, t in options if of.get(v) not in {gid for gid, _n in names}]
+        if rest:
+            boxes += '<p class="catalogue-facet__section" data-section-head="otros">Otros</p>' + ''.join(box(v, t, 'otros') for v, t in rest)
+    else:
+        boxes = ''.join(box(v, t) for v, t in options)
+    return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
+
+
+def show_only_bar(type_options, show_only):
+    """Casillas «Solo mostrar» arriba, junto a «Filtrar por género» (David, 21/12): espejo de las de «Tipo de libro»
+    para los tipos que no son novela de librería. Se suman (Infantil + Cómic enseña los dos) y filtran en la misma
+    página; sin ninguna marcada sale todo mezclado. No llevan name: el estado vive en las casillas del panel, que
+    reading-catalogue.js marca al tocar estas (data-show-only = valor del grupo)."""
+    present = dict(type_options)
+    items = ''.join(f'<label class="catalogue-show-only__item"><input type="checkbox" value="{esc(g)}" data-show-only disabled><span>{esc(SHOW_ONLY_NAMES.get(g, present[g]))}</span></label>'
+                    for g in show_only if g in present)
+    if not items:
+        return ''
+    return f'<fieldset class="catalogue-show-only" data-catalogue-show-only><legend>Solo mostrar:</legend>{items}</fieldset>'
 
 
 def genre_sort_key(name):
@@ -2354,12 +2497,12 @@ def filter_section(key, label, content, opened=False):
     return f'<details class="catalogue-facet" data-panel-section="{key}"' + (' open' if opened else '') + f'><summary>{label}</summary><div class="catalogue-panel-fields">{content}</div></details>'
 
 
-def render_filters(data, type_options, counts=None, quick=(), apart=()):
+def render_filters(data, type_options, counts=None, quick=(), show_only=()):
     def select(key, label, options, extra=''):
         return f'<label><span class="sr-only">{label}</span><select name="{key}" data-filter="{key}" {extra}>' + ''.join(f'<option value="{esc(v)}">{esc(t)}</option>' for v, t in options) + '</select></label>'
     search = '<label class="catalogue-search"><span class="sr-only">Buscar por título, autor o ISBN</span><input type="search" name="q" data-filter="q" maxlength="200" autocomplete="off" placeholder="Buscar por título, autor o ISBN"></label>'
     used = {r['categoria_id'] for r in data['libro_categorias']}
-    facets = facet_group('grupo', 'Tipo de libro', type_options, True, counts, apart)
+    facets = facet_group('grupo', 'Tipo de libro', type_options, True, counts)
     for kind, label in TYPES.items():
         if kind not in PUBLIC_TYPES or kind == 'edad':
             continue
@@ -2370,11 +2513,11 @@ def render_filters(data, type_options, counts=None, quick=(), apart=()):
         # «Sin género indicado» / «Sin edad indicada» solo si algún libro de la vista por defecto los tiene: un valor con 0 resultados no se ofrece.
         options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if kind in NO_VALUE and (counts is None or counts.get((kind, NO_VALUE[kind]['id']), 0) > 0) else [])
         # Las ofertas de Amazon se filtran con «Ofertas» (descuento vigente), no como temporada.
-        facets += facet_group(kind, label, options, counts=counts)
+        facets += facet_group(kind, label, options, counts=counts, sections=(type_options, genre_sections(counts, type_options)) if kind == 'genero' and counts else None)
     facets += facet_group('formato', 'Formato', list(FORMATS.items()), counts=counts)
     # El precio y los descuentos usan el único grupo de casillas «Formato».
     # Se conserva el parámetro antiguo en un campo oculto para enlaces ya compartidos.
-    price = '<select hidden aria-label="Formato del precio" name="precio_formato" data-filter="precio_formato"><option value=""></option>' + ''.join(f'<option value="{k}">{esc(FORMATS[k])}</option>' for k in BOX_ORDER) + '</select>'
+    price = '<select hidden aria-label="Formato del precio" name="precio_formato" data-filter="precio_formato"><option value=""></option>' + ''.join(f'<option value="{k}">{esc(FORMATS[k])}</option>' for k in PRICE_FILTER_FORMATS) + '</select>'
     price += '<div class="catalogue-price-range__fields">' + ''.join(f'<label>{t}<input type="number" min="0" max="100000" step="0.01" inputmode="decimal" name="{k}" data-filter="{k}" placeholder="{ph}"></label>' for k, t, ph in (('precio_min', 'Desde', '0'), ('precio_max', 'Hasta', '100'))) + '</div>'
     price += '<label class="catalogue-check"><input type="checkbox" name="descuento" value="1" data-filter="descuento" data-market-control="offers"><span>Solo con descuento</span></label>'
     facets += filter_section('precio', 'Precio (€)', price)
@@ -2387,7 +2530,7 @@ def render_filters(data, type_options, counts=None, quick=(), apart=()):
     controls += filter_section('fechas', 'Fecha de publicación', dates)
     # Desplegable de géneros: enlaces HTML a las páginas de género; funcionan aunque el buscador aún no haya
     # arrancado y no crean URLs combinatorias nuevas.
-    quick_links = genre_menu(quick)
+    quick_links = genre_menu(quick) + show_only_bar(type_options, show_only)
     return filter_panel(search, facets, controls, quick_links)
 
 
@@ -2398,15 +2541,23 @@ BOOK_GROUPS = (
     # «Ensayo» (o en «Novela» si solo tenía el género) y no había forma de filtrarlo.
     ('comic', 'Cómic y novela gráfica', {'comic-y-novela-grafica'}),
     ('cocina', 'Cocina y alimentación', {'cocina', 'nutricion-y-bienestar'}),
-    ('crecimiento', 'Crecimiento personal', {'desarrollo-personal', 'familia-y-crianza', 'tema-ocio-y-tiempo-libre', 'psicologia', 'mindfulness', 'motivacion'}),
+    # Crecimiento personal = autoayuda y crianza (David, 21/12: «está mezclado»). Antes entraban 1.234 libros solo por
+    # «ocio y tiempo libre» (colorear, deporte, ajedrez) y 469 solo por «psicología» (manuales de terapia): van a
+    # «Ocio, deporte y aficiones» y a «Psicología». Un libro de autoayuda con psicología sigue aquí (va antes).
+    ('crecimiento', 'Crecimiento personal', {'desarrollo-personal', 'familia-y-crianza', 'mindfulness', 'motivacion'}),
+    ('psicologia', 'Psicología', {'psicologia'}),
     # Teatro (09/12): sin grupo caía en «Ensayo» por omisión (151 obras, de Molière a Valle-Inclán).
     ('poesia', 'Poesía y teatro', {'poesia', 'teatro'}),
-    # Infantil y juvenil separados (20/12): son públicos distintos y los dos van aparte (APART_GROUPS).
+    # Infantil y juvenil separados (20/12): son públicos distintos y los dos tienen casilla «Solo mostrar».
     ('infantil', 'Infantil', {'infantil'}),
     ('juvenil', 'Juvenil', {'narrativa-juvenil', 'juvenil', 'fantasia-juvenil'}),
     ('viajes', 'Viajes', {'tema-viajes'}),
     # «Ensayo, historia y memorias» (9.700 libros) desglosado (David, 20/12): religión y manuales van aparte.
     ('religion', 'Religión y espiritualidad', {'religion-y-espiritualidad', 'tema-religion-y-espiritualidad'}),
+    # Antes que manuales: la editorial añade «economía y empresa» a libros de deporte y aficiones («A pie de pista»).
+    ('ocio', 'Ocio, deporte y aficiones', {'tema-ocio-y-tiempo-libre', 'ocio-y-aficiones'}),
+    # Sin categoría de la fuente: lo asigna es_videojuego() por título o colección.
+    ('videojuegos', 'Videojuegos', set()),
     ('manuales', 'Manuales, economía y derecho', {'manuales-y-formacion', 'guias-y-referencia', 'derecho', 'economia-y-empresa', 'tema-economia-y-empresa'}),
     ('historia', 'Historia y memorias', {'biografias-y-memorias', 'historia', 'tema-cronica', 'tema-memoria'}),
     ('ensayo', 'Ensayo y divulgación', {'ensayo', 'divulgacion-cientifica', 'psicologia', 'filosofia', 'tema-poder-y-politica',
@@ -2427,11 +2578,12 @@ NONFICTION_GENRES = {'ensayo', 'biografias-y-memorias', 'divulgacion-cientifica'
 WEAK_COOKING = 'nutricion-y-bienestar'
 OVER_WEAK_COOKING = ('novela', 'infantil', 'juvenil', 'poesia')
 # Grupos de no ficción a los que la ficción gana (ver FICTION_GENRES): antes solo «ensayo», que los englobaba a todos.
-NONFICTION_GROUPS = ('religion', 'manuales', 'historia', 'ensayo')
-# Grupos que no salen en la vista por defecto del catálogo (David, 20/12): quien entra busca novela y géneros de
-# librería; estos se ven marcando su casilla en «Secciones aparte» (assets/reading-catalogue.js las lee del HTML: fuente
-# única) o eligiéndolos en «Tipo de libro». Sus fichas y páginas siguen enlazadas e indexables.
-APART_GROUPS = ('manuales', 'religion', 'infantil', 'juvenil', 'comic')
+NONFICTION_GROUPS = ('crecimiento', 'psicologia', 'religion', 'ocio', 'manuales', 'historia', 'ensayo')
+# Casillas «Solo mostrar» de arriba (David, 21/12), en este orden. Antes (20/12) estos grupos se ocultaban por
+# defecto («Secciones aparte»); ahora todo sale mezclado y las casillas solo acotan.
+SHOW_ONLY_GROUPS = ('comic', 'infantil', 'juvenil', 'religion', 'manuales')
+# Nombres cortos para la fila de arriba (en móvil, «Manuales, economía y derecho» ocupaba una línea entera).
+SHOW_ONLY_NAMES = {'comic': 'Cómic', 'infantil': 'Infantil', 'juvenil': 'Juvenil', 'religion': 'Religión', 'manuales': 'Manuales'}
 
 
 # Mangas y cómics a los que la fuente no dio la categoría (p. ej. «Star Wars Thrawn 01 (manga)» solo trae
@@ -2450,10 +2602,35 @@ def comic_por_formato(book):
     return bool(COMIC_TITLE.search(texto)) and not NO_COMIC.search(texto)
 
 
+# Libros sobre videojuegos (David, 21/12): la fuente no tiene categoría propia y los de la colección «Videojuegos
+# legendarios» (World of Warcraft, League of Legends, Skyrim) llegan como «economía, arte y diseño»: caían en Manuales.
+# Lo dice el título o la colección. La palabra «videojuego» basta; el nombre de una saga, solo si el libro no es
+# infantil (una guía Pokémon para niños sigue en Infantil). Nunca la ficción ni el cómic: una novela de League of
+# Legends es novela y «Los Gamers Piratas» es infantil.
+VIDEOJUEGO_PALABRA = re.compile(r'\bvideo-?juegos?\b|\bvideogames?\b|\bgamers?\b|\be-?sports?\b', re.I)
+VIDEOJUEGO_SAGA = re.compile(r"\b(?:warcraft|league of legends|skyrim|elder scrolls|minecraft|fortnite|zelda|pok[eé]mon|"
+                             r"playstation|nintendo|final fantasy|assassin'?s creed|elden ring|dark souls|resident evil|"
+                             r"metal gear|god of war|call of duty|grand theft auto|tomb raider|super mario|baldur'?s gate|"
+                             r"half-life|castlevania|silent hill|monkey island|gran turismo|donkey kong|the last of us)\b", re.I)
+NO_VIDEOJUEGO = FICTION_GENRES | {'aventuras', 'narrativa-juvenil', 'fantasia-juvenil', 'humor', 'clasicos', 'comic-y-novela-grafica',
+                                  'familia-y-crianza', 'psicologia'}
+
+
+def es_videojuego(book, ids):
+    if ids & NO_VIDEOJUEGO:
+        return False
+    texto = f"{book.get('titulo') or ''} ({book.get('coleccion') or ''})"
+    if VIDEOJUEGO_PALABRA.search(texto):
+        return True
+    return 'infantil' not in ids and bool(VIDEOJUEGO_SAGA.search(texto))
+
+
 def book_group(cats, book=None):
     ids = {c['id'] for c in cats}
     if book and comic_por_formato(book):
         return 'comic'
+    if book and es_videojuego(book, ids):
+        return 'videojuegos'
     if WEAK_COOKING in ids and 'cocina' not in ids:
         other = next((gid for gid, _label, members in BOOK_GROUPS if gid != 'cocina' and ids & members), None)
         if other in OVER_WEAK_COOKING:
@@ -2466,7 +2643,8 @@ def book_group(cats, book=None):
 
 
 def group_options(groups):
-    display_order = ('novela', 'poesia', 'ensayo', 'historia', 'crecimiento', 'cocina', 'viajes', 'comic', 'infantil', 'juvenil', 'religion', 'manuales')
+    display_order = ('novela', 'poesia', 'ensayo', 'historia', 'crecimiento', 'psicologia', 'cocina', 'viajes', 'ocio', 'videojuegos',
+                     'comic', 'infantil', 'juvenil', 'religion', 'manuales')
     return sorted(((gid, label) for gid, label, _m in BOOK_GROUPS if gid in groups), key=lambda g: display_order.index(g[0]))
 
 
@@ -2591,7 +2769,12 @@ def hub_context(data, books):
     groups = {}
     for group in group_of.values():
         groups[group] = groups.get(group, 0) + 1
-    return {'books': books, 'anchor': anchor, 'index': index, 'groups': groups, 'group_of': group_of,
+    genre_routes = {}
+    for c, selected in genre_hubs(data, books):
+        if is_catalogue_genre(c):
+            heading, title = genre_heading(c, genre_picks(c, selected)[0])
+            genre_routes['genero:' + c['id']] = {'url': genre_url(c), 'title': title, 'h1': heading}
+    return {'books': books, 'anchor': anchor, 'index': index, 'groups': groups, 'group_of': group_of, 'genre_routes': genre_routes,
             'page_count': max(1, math.ceil(len(books) / CATALOGUE_PAGE_SIZE)),
             'version': hashlib.sha256(json.dumps(books, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16],
             'modified': max((b['fecha_actualizacion'] for b in books), default='2026-10-20')}
@@ -2621,10 +2804,14 @@ def catalogue_index(data, ctx):
                        'cols': CATALOGUE_INDEX_COLS, 'rows': rows}, ensure_ascii=False, separators=(',', ':')) + '\n'
 
 
-def format_routes():
-    """Rutas de las vistas: el JS cambia URL, título y h1 al filtrar solo Kindle o solo audiolibros (misma vista)."""
+def format_routes(genre_routes=None):
+    """Rutas de las vistas: el JS cambia URL, título y h1 al filtrar solo Kindle o solo audiolibros (misma vista).
+
+    Con un solo género marcado que tiene página-catálogo (todos los géneros), la ruta es la de ese género
+    («genero:<id>»), que manda sobre la del formato: /generos/fantasia/#formato=ebook."""
     routes = {'': {'url': '/recomendaciones/', 'title': 'Libros recomendados | David Porto Díaz', 'h1': 'Catálogo'}}
     routes.update({f: {'url': m['url'], 'title': m['title'] + ' | David Porto Díaz', 'h1': m['heading']} for f, m in FORMAT_PAGES.items()})
+    routes.update(genre_routes or {})
     return json.dumps(routes, ensure_ascii=False, separators=(',', ':'))
 
 
@@ -2650,9 +2837,12 @@ def format_intro(f, current):
             'Después, renovación automática de pago salvo cancelación.</small></p></div>')
 
 
-def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
+def render_hub(data, books, template, page_number=1, ctx=None, fmt=None, genre=None):
     """Una página del catálogo. Con `fmt` (ebook o audiolibro), la vista Kindle o Audiolibros: el mismo catálogo con el
-    filtro de formato marcado y su URL propia; filtrar ese formato en el panel da exactamente esta misma vista."""
+    filtro de formato marcado y su URL propia; filtrar ese formato en el panel da exactamente esta misma vista.
+
+    Con `genre` (lo prepara render_genre), la página de un género: el catálogo con ese género marcado,
+    su URL, título y h1, y debajo lo editorial del género (por dónde empezar, próximos, contexto y preguntas)."""
     template = template.replace('{{reading_channels}}', esc(json.dumps(catalogue_channels(), ensure_ascii=False)))
     ctx = ctx or hub_context(data, books)
     cards = []
@@ -2660,10 +2850,12 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
     page_count, version = ctx['page_count'], ctx['version']
     require(type(page_number) is int and 1 <= page_number <= page_count, 'Página de catálogo fuera de rango')
     require(fmt is None or (fmt in FORMAT_PAGES and page_number == 1), 'Vista de formato desconocida')
+    require(genre is None or (fmt is None and page_number == 1), 'Vista de género con formato o página')
     offset = (page_number - 1) * CATALOGUE_PAGE_SIZE
-    pool = [b for b in books if fmt in book_formats(b)] if fmt else books
+    pool = [b for b in books if fmt in book_formats(b)] if fmt else [b for b in books if b['id'] in genre['ids']] if genre else books
     visible_books = pool[offset:offset + CATALOGUE_PAGE_SIZE]
-    canonical = SITE + (FORMAT_PAGES[fmt]['url'] if fmt else catalogue_page_url(page_number))
+    canonical = SITE + (FORMAT_PAGES[fmt]['url'] if fmt else genre['url'] if genre else catalogue_page_url(page_number))
+    subset = fmt or genre
     for i,b in enumerate(visible_books):
         cats = categories(data,b,index)
         attrs = card_attrs(card_attr_pairs(b, cats, anchor))
@@ -2681,8 +2873,8 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
         # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
         # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
         ribbon = novelty(b, '')
-        cards.append(f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,i>1)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b)}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
-    sort = '<label class="catalogue-sort"><span class="sr-only">Ordenar por</span><select name="orden" data-filter="orden" form="catalogue-search-form" disabled><option value="editorial">Más recientes</option><option value="fecha_asc">Más antiguos</option><option value="paginas_asc">Páginas · menor a mayor</option><option value="paginas_desc">Páginas · mayor a menor</option>' + ''.join(f'<option value="precio_{k}">{esc(FORMATS[k])} · del más barato al más caro</option>' for k in BOX_ORDER) + '<option value="ventas" data-sort-market="sales_ranks" disabled hidden>Amazon.es · más vendidos</option></select></label>'
+        cards.append(f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,i>1)}{bestseller_badge(b)}{edition_badge(b)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b)}{stars_line(b)}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
+    sort = '<label class="catalogue-sort"><span class="sr-only">Ordenar por</span><select name="orden" data-filter="orden" form="catalogue-search-form" disabled><option value="editorial">Más recientes</option><option value="fecha_asc">Más antiguos</option><option value="paginas_asc">Páginas · menor a mayor</option><option value="paginas_desc">Páginas · mayor a menor</option>' + ''.join(f'<option value="precio_{k}">{esc(FORMATS[k])} · del más barato al más caro</option>' for k in PRICE_FILTER_FORMATS) + '<option value="ventas" data-sort-market="sales_ranks" disabled hidden>Amazon.es · más vendidos</option></select></label>'
     # Lo primero que se ve son los libros ya publicados (los más recientes arriba); los próximos lanzamientos van aparte.
     show = '<select hidden aria-label="Vista del catálogo" name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados (todos al buscar)</option><option value="publicados">Solo ya publicados (también al buscar)</option><option value="novedades" id="estado=novedades">Novedades · 7 días</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos" id="estado=todos">Todos</option></select>'
     # Barra de vistas (20/12, David): un conmutador «Incluir próximamente» (role=switch sobre un enlace con hash: el JS
@@ -2705,41 +2897,54 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
     counts = None
     if page_number == 1:
         counts = facet_counts(data, books, anchor)
-        if fmt:
-            counts = {k: n for k, n in counts.items() if k[0] == 'formato'} | {k: n for k, n in facet_counts(data, pool, anchor).items() if k[0] != 'formato'}
-    filters = render_filters(data, group_options(groups), counts, [(c, len(bs)) for c, bs in genre_hubs(data, books)], APART_GROUPS).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
+        if subset:
+            own = 'formato' if fmt else 'genero'
+            counts = {k: n for k, n in counts.items() if k[0] == own} | {k: n for k, n in facet_counts(data, pool, anchor).items() if k[0] != own}
+    filters = render_filters(data, group_options(groups), counts, [(c, len(bs)) for c, bs in genre_hubs(data, books)], SHOW_ONLY_GROUPS).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
     if fmt:
         checkbox = f'id="formato={fmt}" name="formato" value="{fmt}" data-facet="formato">'
         require(filters.count(checkbox) == 1, 'Falta la casilla del formato de la vista')
+        filters = filters.replace(checkbox, checkbox[:-1] + ' checked>')
+    if genre:
+        gid = esc(genre['id'])
+        checkbox = f'id="genero={gid}" name="genero" value="{gid}" data-facet="genero">'
+        require(filters.count(checkbox) == 1, 'Falta la casilla del género de la vista')
         filters = filters.replace(checkbox, checkbox[:-1] + ' checked>')
     if page_number > 1:
         show = sort = upcoming = views = ''
     # Página 1: el recuento de la vista por defecto, el mismo que da el JS al cargar; las demás son el listado completo.
     static_count = f'{(sum(in_default_view(b, anchor, ctx["group_of"][b["id"]]) for b in pool) if page_number == 1 else len(pool)):,} libros'.replace(',', '.')
-    catalogue ='<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><div class="catalogue-results-controls">' + show + sort + '</div>' + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><h2 class="sr-only">Libros recomendados</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + ('' if fmt else catalogue_pager(page_number, page_count)) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if pool else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div>' + NOSCRIPT_CATALOGO + '</div></div></section>'
+    catalogue ='<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><div class="catalogue-results-controls">' + show + sort + '</div>' + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><h2 class="sr-only">Libros recomendados</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + ('' if subset else catalogue_pager(page_number, page_count)) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if pool else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div>' + NOSCRIPT_CATALOGO + '</div></div></section>'
     if page_number > 1:
         catalogue = '<p class="catalogue-static-note">Estás en el listado completo, sin filtros. <a class="text-action" href="/recomendaciones/#catalogo" target="_self">Filtrar, buscar y ordenar todo el catálogo →</a></p>' + catalogue
     # Las vistas pertenecen a la barra de resultados, junto al contador y al orden.
     catalogue = catalogue.replace('<div class="catalogue-results-head">', '<div class="catalogue-results-head">' + views, 1)
     toolbar = ''
     notice = '<p class="catalogue-daily" data-catalogue-daily hidden>Cada mañana, las novedades en tu móvil: ' + catalogue_channel_links() + '</p>'
-    page = template.replace('{{catalogue_shortcuts}}', upcoming).replace('{{catalogue}}', toolbar + notice + catalogue)
+    page = template.replace('{{catalogue_shortcuts}}', upcoming).replace('{{catalogue}}', toolbar + notice + catalogue + (genre['editorial'] if genre else ''))
     if page_number == 1:
         # Sin fijar la ?v= de reading-catalogue.css: al subirla, un replace literal dejaba de inyectar en silencio.
         page = re.sub(r'(<link rel="stylesheet" href="/assets/reading-catalogue\.css\?v=\d+">)',
                       r'\1<link rel="stylesheet" href="/assets/v1-catalogue-community.css?v=3">', page, count=1)
-    mode = f' data-format-mode="{fmt}" data-catalogue-format-page="{fmt}" data-catalogue-page-count="{page_count}"' if fmt else ''
-    page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-apart="{" ".join(APART_GROUPS)}" data-catalogue-total="{len(books)}" data-catalogue-page-size="{CATALOGUE_PAGE_SIZE}" data-catalogue-version="{version}" data-catalogue-index="/{CATALOGUE_INDEX_PATH}?v={version}" data-catalogue-format-routes="{esc(format_routes())}"{mode} data-family=')
+    mode = (f' data-format-mode="{fmt}" data-catalogue-format-page="{fmt}" data-catalogue-page-count="{page_count}"' if fmt
+            else f' data-catalogue-format-page="genero" data-catalogue-page-count="{page_count}"' if genre else '')
+    routes_attr = esc(format_routes(ctx.get('genre_routes')))
+    page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-page-size="{CATALOGUE_PAGE_SIZE}" data-catalogue-version="{version}" data-catalogue-index="/{CATALOGUE_INDEX_PATH}?v={version}" data-catalogue-format-routes="{routes_attr}"{mode} data-family=')
     modified = ctx['modified']
     page=re.sub(r'("dateModified":\s*")[^"]*',lambda match:match[1]+modified,page,count=1)
-    if books:
+    if books and not genre:
         schema={'@context':'https://schema.org','@type':'ItemList','@id':canonical+'#catalogo','name':'Libros recomendados','numberOfItems':len(visible_books),'itemListElement':[{'@type':'ListItem','position':i+1,'item':{'@type':'Book','@id':SITE+url(b)+'#book','name':display_title(b['titulo']),'url':SITE+url(b),'image':SITE+b['portada_local']}} for i,b in enumerate(visible_books)]}
         page=page.replace('</head>','<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')+'</script>\n</head>')
     crumbs = [('Inicio','/'),('Libros recomendados','/recomendaciones/')] + ([(f'Página {page_number}', catalogue_page_url(page_number))] if page_number > 1 else []) + ([(FORMAT_PAGES[fmt]['name'], FORMAT_PAGES[fmt]['url'])] if fmt else [])
     breadcrumb={'@context':'https://schema.org',**_breadcrumb_schema(crumbs)}
-    page=page.replace('</head>','<script type="application/ld+json">'+json.dumps(breadcrumb,ensure_ascii=False)+'</script>\n</head>',1)
-    if page_number > 1 or fmt:
-        if fmt:
+    if not genre:
+        page=page.replace('</head>','<script type="application/ld+json">'+json.dumps(breadcrumb,ensure_ascii=False)+'</script>\n</head>',1)
+    if page_number > 1 or subset:
+        if genre:
+            title, description = genre['title'], visible_meta(genre['description'])
+            page = page.replace('<h1>Catálogo</h1>', '<h1>' + esc(genre['heading']) + '</h1>')
+            page = page.replace('<li aria-current="page">Libros recomendados</li>', '<li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="' + GENRES_BASE + '">Géneros</a></li><li aria-current="page">' + esc(genre['name']) + '</li>')
+        elif fmt:
             meta = FORMAT_PAGES[fmt]
             title = meta['title'] + ' | David Porto Díaz'
             description = (f'{len(pool):,}'.replace(',', '.') + ' libros en ' + meta['thing'] + ' con precio en Amazon: novedades y próximos lanzamientos. '
@@ -2757,11 +2962,13 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
             page = re.sub(r'(<meta (?:name|property)="'+re.escape(key)+r'" content=")[^"]*', lambda m:m[1]+esc(value), page)
         page = page.replace('href="'+SITE+'/recomendaciones/"', 'href="'+canonical+'"')
         def collection(match):
+            if genre:  # el primer ld+json pasa a ser el @graph del género: CollectionPage, ItemList y migas
+                return '<script type="application/ld+json">' + json.dumps(genre['schema'](visible_books), ensure_ascii=False).replace('<', '\\u003c') + '</script>'
             node = json.loads(match[1])
             node.update({'@id':canonical,'url':canonical,'name':title,'description':description})
             return '<script type="application/ld+json">'+json.dumps(node, ensure_ascii=False)+'</script>'
         page = re.sub(r'<script type="application/ld\+json">(.*?)</script>', collection, page, count=1, flags=re.S)
-    page = page.replace('</head>', '<link rel="alternate" type="application/rss+xml" title="Novedades de libros" href="/' + NEWS_FEED_PATH + '">\n</head>', 1)
+    page = page.replace('</head>', (genre['feed'] if genre else '') + '<link rel="alternate" type="application/rss+xml" title="Novedades de libros" href="/' + NEWS_FEED_PATH + '">\n</head>', 1)
     return inject_shell_auto(page)
 
 
@@ -2891,6 +3098,9 @@ def isbn_facts_block(data, b, _pilot=False):
         place = saga_position(saga, b['titulo'])
         if place is not None:
             facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {place + 1} de {len(saga['libros'])} de la saga «{esc(saga['nombre'])}».</p>")
+    elif (amz := b.get('saga_amazon')):
+        de = f" de {amz['total']}" if amz.get('total') else ''
+        facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {amz['numero']}{de} de la saga «{esc(amz['nombre'])}».</p>")
     pool = related_pool(data)
     if CATEGORY_INDEX is not None and CATEGORY_INDEX[0] is data and b['id'] in pool['cats']:
         near = related_reciprocal(data, pool)[b['id']][0][:2]
@@ -2938,7 +3148,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     authors=author_records()
     work_props=work_schema(b)
     saga=book_saga(b,authors)
-    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':a['pais']}} if a.get('pais') else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':saga['nombre']}} if saga else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,**({'item':{'@id':canonical+'#book'}} if i-1==saga_position(saga,b['titulo']) else {})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
+    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':a['pais']}} if a.get('pais') else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':saga['nombre']}} if saga else {'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':b['saga_amazon']['nombre']},'position':b['saga_amazon']['numero']} if b.get('saga_amazon') else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,**({'item':{'@id':canonical+'#book'}} if i-1==saga_position(saga,b['titulo']) else {})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
     if reviews:
         schema['@graph'][0]['review']=[{'@type':'Review','author':{'@type':'Person','name':r['nombre_publico']},'datePublished':r['fecha_envio'],'name':r['titulo_resena'],'reviewBody':r['texto_resena'],'reviewRating':{'@type':'Rating','ratingValue':r['puntuacion'],'bestRating':5,'worstRating':1}} for r in reviews]
         schema['@graph'][0]['aggregateRating']={'@type':'AggregateRating','ratingValue':round(sum(r['puntuacion'] for r in reviews)/len(reviews),2),'ratingCount':len(reviews),'bestRating':5,'worstRating':1}
@@ -3734,7 +3944,8 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     if own:
         bio=own['intro']
         has_bio=True
-    biography_source='' if own else ('<p class="catalogue-source"><a href="'+esc(a['biografia_fuente_url'])+'" target="_blank" rel="noopener noreferrer">Nota biográfica: '+esc(a.get('biografia_fuente_nombre') or 'editorial')+' ↗'+NEW_TAB+'</a>'+(' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '')+'</p>') if a.get('biografia_breve') else ''
+    bio_label='Nota biográfica: '+esc(a.get('biografia_fuente_nombre') or 'editorial')
+    biography_source='' if own else ('<p class="catalogue-source">'+(bio_label if third_party_links.dead(a['biografia_fuente_url']) else '<a href="'+esc(a['biografia_fuente_url'])+'" target="_blank" rel="noopener noreferrer">'+bio_label+' ↗'+NEW_TAB+'</a>')+(' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '')+'</p>') if a.get('biografia_breve') else ''
     context='<section aria-labelledby="author-context"><h2 id="author-context">Su obra en este catálogo</h2><p>'+esc(summary)+'</p>'
     if topics:
         context+='<p>Géneros y temas presentes en sus libros:</p>'+tags(list(topics.values()), hubs=genre_hub_ids(data, books))
@@ -4034,6 +4245,10 @@ def load_genre_picks(root):
 
 def genre_picks(c, selected):
     """Libros de la selección que siguen en el género, en el orden editorial, y sus motivos."""
+    # Quien llama a render_hub sin pasar por render_outputs (tests, scripts) debe ver la misma selección que el build:
+    # si nadie la cargó, se carga aquí del repo. Si no, el título de las rutas de género cambia según el llamador.
+    if not GENRE_PICKS:
+        GENRE_PICKS.update(load_genre_picks(ROOT))
     by_id = {b['id']: b for b in selected}
     chosen = [(by_id[i], why) for i, why in GENRE_PICKS.get(c['slug'], ()) if i in by_id]
     return ([b for b, _ in chosen], {b['id']: why for b, why in chosen}) if len(chosen) >= GENRE_PICKS_MIN else ([], {})
@@ -4041,6 +4256,24 @@ def genre_picks(c, selected):
 
 def genre_url(c):
     return GENRES_BASE + c['slug'] + '/'
+
+
+# La página de cada género es el catálogo con el género marcado (A+, GPT High 20/12): filtrar solo ese género en el
+# panel cambia la URL a la suya sin salir de la vista, y su página es la misma vista con lo editorial debajo. Piloto
+# con cinco géneros el 20/12; desde el 21/12 todos (una sola interfaz). Las temporadas no son filtro: página propia.
+def is_catalogue_genre(c):
+    return c['tipo'] == 'genero'
+
+
+def genre_heading(c, picks):
+    """H1 y title de la página de un género (también la ruta del JS al marcarlo en el catálogo)."""
+    label = _genre_label(c)
+    heading = ('Libros de ' + label + ' recomendados: por dónde empezar, novedades y próximos lanzamientos' if picks
+               else 'Libros de ' + label + ': novedades y próximos lanzamientos')
+    title = 'Libros de ' + label + (' recomendados y novedades' if picks else ': novedades y próximos') + ' | David Porto Díaz'
+    if len(title) > 75:
+        title = 'Libros de ' + label + (' recomendados y novedades' if picks else ': novedades y próximos')
+    return heading, title
 
 
 def genre_hubs(data, books):
@@ -4125,8 +4358,11 @@ def genre_modified(selected, anchor):
     return max(stamps)
 
 
-def render_genre(c, selected, data, books, template, hubs, authors=()):
-    """Página de un género: próximos lanzamientos, novedades, lo más reciente, autores, editoriales y géneros cercanos."""
+def render_genre(c, selected, data, books, template, hubs, authors=(), ctx=None):
+    """Página de un género: próximos lanzamientos, novedades, lo más reciente, autores, editoriales y géneros cercanos.
+
+    Los géneros son el catálogo con el género marcado (render_hub) y esto mismo debajo, sin las listas de
+    novedades y recientes, que ya son la rejilla."""
     anchor = data_anchor(books)
     canonical = SITE + genre_url(c)
     label = _genre_label(c)
@@ -4205,8 +4441,7 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
         actions.append(('/recomendaciones/#genero=' + esc(c['id']), 'Todos los libros'))
     genre_actions = '<nav class="genre-actions" aria-label="Explorar ' + esc(label) + '">' + ''.join('<a href="' + h + '">' + esc(t) + '</a>' for h, t in actions) + '</nav>'
     # Intención de búsqueda (GPT UX r4 P1): con selección editorial la página responde también a «libros de X recomendados».
-    heading = ('Libros de ' + label + ' recomendados: por dónde empezar, novedades y próximos lanzamientos' if picks
-               else 'Libros de ' + label + ': novedades y próximos lanzamientos')
+    heading, title = genre_heading(c, picks)
     faq_html = '<section aria-labelledby="genre-faq"><h2 id="genre-faq">Preguntas frecuentes sobre ' + esc(label) + '</h2>' + ''.join('<h3>' + esc(q) + '</h3><p>' + esc(a) + '</p>' for q, a in faq) + '</section>'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="' + GENRES_BASE + '">Géneros</a></li><li aria-current="page">' + esc(c['nombre']) + '</li></ol></nav>'
             '<header class="catalogue-author-hero"' + genre_attr([c]) + '><p class="eyebrow">Géneros · Libros recomendados</p><h1>' + esc(heading) + '</h1><p>' + esc(summary) + '</p>'
@@ -4228,11 +4463,33 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
          'mainEntity': {'@id': canonical + '#lista'}, 'isPartOf': {'@id': SITE + GENRES_BASE}},
         item_list,
         _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Géneros', GENRES_BASE), (c['nombre'], genre_url(c))])]}
-    title = 'Libros de ' + label + (' recomendados y novedades' if picks else ': novedades y próximos') + ' | David Porto Díaz'
-    if len(title) > 75:
-        title = 'Libros de ' + label + (' recomendados y novedades' if picks else ': novedades y próximos')
-    page = render_detail_page(template, main, canonical, title, summary, schema, (listed or selected)[0])
     feed = '<link rel="alternate" type="application/rss+xml" title="Novedades de ' + esc(label) + '" href="' + genre_url(c) + 'feed.xml">'
+    if is_catalogue_genre(c):
+        here = '/recomendaciones/#genero=' + esc(c['id'])
+        # La variante catálogo no lleva la sección de novedades (la rejilla ya va por fecha): sin ancla rota a #genre-recent.
+        catalogue_actions = genre_actions.replace('<a href="' + here + '">', '<a href="#catalogo">').replace('<a href="#genre-recent">Ver novedades</a>', '')
+        editorial = ('<div class="catalogue-genre-editorial catalogue-author-page" data-route-extra="genero:' + esc(c['id']) + '"><p>' + esc(summary) + '</p>' + catalogue_actions
+                     + section('start', 'Por dónde empezar con ' + label, 'Una selección fija para entrar en el género, con el motivo de cada libro.', picks, pick_notes)
+                     + genre_channel_cta(genre_channel([c]), 'genre')
+                     + section('upcoming', 'Próximos lanzamientos de ' + label, 'Por fecha de salida prevista, de la más cercana a la más lejana.', shown_upcoming)
+                     + context.replace('<a href="' + here + '">', '<a href="#catalogo">') + faq_html
+                     + '<div class="catalogue-end"><a class="text-action" href="' + GENRES_BASE + '">Todos los géneros</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></div>')
+
+        def graph(grid):
+            seen_ids, items = set(), []
+            for b in picks + shown_upcoming + grid:
+                if b['id'] not in seen_ids:
+                    seen_ids.add(b['id'])
+                    items.append(b)
+            return {'@context': 'https://schema.org', '@graph': [
+                schema['@graph'][0],
+                {**item_list, 'numberOfItems': len(items),
+                 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(items)]},
+                schema['@graph'][2]]}
+        return render_hub(data, books, template, 1, ctx, genre={'id': c['id'], 'name': c['nombre'], 'url': genre_url(c), 'ids': {b['id'] for b in selected},
+                                                                 'heading': heading, 'title': title, 'description': summary, 'editorial': editorial,
+                                                                 'schema': graph, 'feed': feed})
+    page = render_detail_page(template, main, canonical, title, summary, schema, (listed or selected)[0])
     return with_community_css(page.replace('</head>', feed + '\n</head>', 1))
 
 
@@ -4614,7 +4871,7 @@ def render_photo_credits(authors, template):
     trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Autores', AUTHORS_BASE), ('Créditos de las fotos', PHOTO_CREDITS_URL)]
     crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">Créditos de las fotos</li>'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
-            '<h1>Créditos de las fotos de autores</h1><p>Las fotos de las fichas de autor tienen licencia libre. Aquí figuran su autor, su licencia y la página de origen.</p>'
+            '<h1>Créditos de las fotos de autores</h1><p>Las fotos de las fichas de autor proceden de Wikimedia Commons, con licencia libre, o de la página del autor en Amazon. Aquí figuran su autor, su licencia o procedencia y la página de origen.</p>'
             '<ul class="catalogue-photo-credits">' + ''.join(photo_credit(a) for a in shown) + '</ul>'
             '<div class="catalogue-end"><a class="text-action" href="' + AUTHORS_BASE + '">Ver todos los autores</a></div></main>')
     canonical = SITE + PHOTO_CREDITS_URL
@@ -5110,7 +5367,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     fases.marca(f'índice de sellos ({publisher_index_pages} páginas)')
     hubs = genre_hubs(data, books)
     for c, selected in hubs:
-        outputs[genre_url(c).lstrip('/') + 'index.html'] = render_genre(c, selected, data, books, template, hubs, active_authors)
+        outputs[genre_url(c).lstrip('/') + 'index.html'] = render_genre(c, selected, data, books, template, hubs, active_authors, hub_ctx)
     seasons = [(c, selected) for c, selected in season_hubs(data, books) if c['slug'] not in {h['slug'] for h, _ in hubs}]
     for c, selected in seasons:
         outputs[genre_url(c).lstrip('/') + 'index.html'] = render_genre(c, selected, data, books, template, hubs, active_authors)

@@ -18,6 +18,8 @@ no el código de salida:
 - `pr_dirty`: PR abierta (no borrador) en DIRTY en dos vueltas seguidas del pulso: se avisa con número y rama.
 - `pr_atascada`: PR abierta con auto-merge activado desde hace más de `max_min` (60) minutos y en DIRTY o BLOCKED.
 - `bugs_web`: la cola de issues `bug-web` abiertas crece `dias` (3) días seguidos (scripts/bugs_web.py, jefe16).
+- `frescura`: libros publicados con un campo de fecha (`precios_amazon_revision`) más viejo que `max_dias`: el job de
+  precios terminaba con éxito sin barrer si la carga tenía datos en vuelo, y nadie lo veía (21/12).
 - `disco`: GB libres de la unidad por debajo de `minimo_gb` (10): el disco C: lleno paró tareas el 15/12.
 - `cupo_workers`: invocaciones de Workers de hoy (UTC, GraphQL) por encima de `umbral` × `cupo_workers`. Al pasar el
   cupo (100.000 en el plan Free) Cloudflare responde 1027 en todo el host hasta las 00:00 UTC: el 06/12 producción
@@ -48,7 +50,7 @@ ESTADO_DIR = Path(os.environ.get('AUTOREPAIR_ESTADO_DIR') or
                   Path(os.environ.get('LOCALAPPDATA') or Path.home()) / 'web-escritor-autorepair')
 RECORDATORIO_H = 24
 # Comprobaciones que solo necesitan gh: las que corre `--actions` en empleados-latido.yml (sin PC, sin cuota de Claude).
-CLAVES_ACTIONS = ('workflow', 'main_rojo', 'racha_main', 'pr_atascada', 'pr_dirty')
+CLAVES_ACTIONS = ('workflow', 'main_rojo', 'racha_main', 'pr_atascada', 'pr_dirty', 'frescura')
 DEDUP_H = 3  # conserva la causa aunque se recupere entre dos pasadas
 _JUNTO = Path(__file__).resolve().with_name('pulso.json')
 CONFIG = _JUNTO if _JUNTO.is_file() else ROOT / 'config/pulso.json'
@@ -61,6 +63,8 @@ PATRONES = {
     'textos': r'[1-9]\d* guardados',
     'fichas': r'^\s+guardado',
     'expertos': r'fin \(0\)',
+    'amazon': r'^\S+: ok amazon=',  # bucle de reading-amazon-audit.py con el lector Edge
+    'listados': r'^Listado.* p\d+: (partido|sigue|fin)',  # segundo Edge, solo listados (--sin-fichas)
 }
 PAUSAS = {
     # Guardia de scraping del bucle de Amazon: sale con 1 cada hora a propósito; no es una caída.
@@ -492,6 +496,33 @@ def chequear_disco(c, t, libre=None):
     return gb >= c.get('minimo_gb', 10), f'{gb:.1f} GB libres en {ruta} (aviso por debajo de {c.get("minimo_gb", 10)} GB)'
 
 
+def chequear_frescura(c, t, raiz=None):
+    """Frescura de un campo de fecha en los libros publicados del catálogo (data/reading-catalogue/libros/).
+
+    El workflow de precios acababa «con éxito» sin barrer cuando la carga tenía datos en vuelo (20/12), y la auditoría
+    de Amazon llevaba desde el 15/11 sin publicar: `workflow` mira que algo corra, esto mira el dato que debía dejar.
+    Avisa si más de `max_libros` (0) publicados tienen `frescura` vacío o más viejo que `max_dias`."""
+    carpeta = Path(raiz or ROOT) / 'data/reading-catalogue/libros'
+    trozos = sorted(carpeta.glob('*.json')) if carpeta.is_dir() else []
+    if not trozos:
+        return None, 'sin catálogo en este checkout'
+    campo, max_dias = c['frescura'], c.get('max_dias', 9)
+    limite = (t - dt.timedelta(days=max_dias)).date().isoformat()
+    viejos, mas_viejo, publicados = 0, None, 0
+    for trozo in trozos:
+        for libro in json.loads(trozo.read_text(encoding='utf-8')):
+            if libro.get('estado') != 'publicado':
+                continue
+            publicados += 1
+            fecha = str(libro.get(campo) or '')[:10]
+            if fecha < limite:  # vacío también cuenta: nunca revisado
+                viejos += 1
+            if mas_viejo is None or fecha < mas_viejo:
+                mas_viejo = fecha
+    texto = f'{viejos} de {publicados} publicados con {campo} de hace más de {max_dias} días (más viejo: {mas_viejo or "nunca"})'
+    return viejos <= c.get('max_libros', 0), texto
+
+
 # --- Avisos -------------------------------------------------------------------------------------------------------
 
 def tema_ntfy():
@@ -586,6 +617,8 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
                 resultados[n] = (bien, texto)
             elif 'disco' in c:
                 resultados[n] = chequear_disco(c, t)
+            elif 'frescura' in c:
+                resultados[n] = chequear_frescura(c, t)
             elif 'cupo_workers' in c:
                 resultados[n] = chequear_cupo_workers(c, t, cupo)
         except Exception as e:  # una comprobación rota se avisa como tal, no tumba las demás

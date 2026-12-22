@@ -219,6 +219,9 @@ html.v1 .catalogue-card .catalogue-tags--compact a{min-height:24px;}
 /* Filtros: las opciones vacías van al final y las largas se pliegan. */
 html.v1 .catalogue-facet__options .catalogue-check.is-collapsed{display:none!important;}
 html.v1 .catalogue-facet__more{margin:.3rem 0 0;text-underline-offset:3px;}
+html.v1 .catalogue-facet__section{margin:.55rem 0 .1rem;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--catalogue-deep);}
+html.v1 .catalogue-facet__section:first-child{margin-top:.1rem;}
+html.v1 .catalogue-facet__section[hidden]{display:none;}
 html.v1 .catalogue-facet__more:hover{background:none;color:var(--catalogue-deep);}
 
 /* Ficha: sinopsis completa en párrafos y lecturas relacionadas con cubierta. */
@@ -685,8 +688,8 @@ html.v1 .catalogue-card[data-card="libro"] .catalogue-card__cover{align-items:ce
 html.v1 .catalogue-card[data-card="libro"] .catalogue-cover-box:not(:has(.pcover-box)){display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:0;box-shadow:none;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-cover-box:not(:has(.pcover-box)) img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(23,20,18,.22));}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-cover-box:not(:has(.pcover-box)) img[data-cover-wide]{filter:none;}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{display:flex;flex-direction:column;align-items:flex-start;min-width:0;max-width:100%;}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>*{flex:0 1 auto;min-width:0;overflow-wrap:anywhere;}html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>a{min-height:24px;}html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>[aria-hidden]{display:none;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{display:flex;flex-direction:row;flex-wrap:nowrap;align-items:baseline;min-width:0;max-width:100%;white-space:nowrap;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>*{flex:none;min-width:0;white-space:nowrap;}html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>a,html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>.catalogue-publisher{flex:0 1 auto;overflow:hidden;text-overflow:ellipsis;}html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>a{min-height:24px;display:inline-flex;align-items:center;}html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>[aria-hidden]{white-space:pre;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card{margin-top:auto;padding-top:.35rem;}
 
 /* Filtro pulsado antes de tener el catálogo completo: la lista anterior se atenúa hasta que llega. */
@@ -697,5 +700,33 @@ html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card{margin-top:a
 /* Móvil: el selector de orden a 16 px como el resto de campos (sin zoom de iOS al tocarlo). */
 @media(max-width:900px){html.v1 .reading-catalogue .catalogue-results-controls .catalogue-sort select{font-size:var(--input-font-size,max(16px,1rem));}}
 /* «Secciones aparte» (20/12): grupos aparte bajo «Tipo de libro», separados de los tipos normales. */
-html.v1 .catalogue-facet__apart{border-top:1px solid rgba(0,0,0,.12);padding-top:.4rem;max-height:none;overflow:visible;}
-html.v1 .catalogue-facet__note{margin:0 0 .2rem;font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.04em;opacity:.75;}
+html.v1 .catalogue-show-only{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .5rem;margin:.6rem 0 0;padding:0;border:0;min-width:0;}
+html.v1 .catalogue-show-only legend{float:left;margin:0 .25rem 0 0;padding:0;font:600 .9rem/44px var(--font-ui);color:var(--catalogue-deep);}
+html.v1 .reading-catalogue .catalogue-show-only__item{display:inline-flex;align-items:center;gap:.4rem;box-sizing:border-box;min-height:44px;padding:.3rem .85rem;border:1px solid var(--catalogue-blue);border-radius:999px;background:#fff;color:var(--catalogue-deep);font:500 .9rem/1.2 var(--font-ui);cursor:pointer;}
+html.v1 .reading-catalogue .catalogue-show-only__item input{width:18px;height:18px;margin:0;accent-color:var(--catalogue-deep);}
+html.v1 .reading-catalogue .catalogue-show-only__item:has(input:checked){background:#eef3fa;font-weight:700;}
+html.v1 .reading-catalogue .catalogue-show-only__item:has(input:disabled){cursor:default;}
+html.v1 .reading-catalogue .catalogue-show-only__item:has(input:focus-visible){outline:3px solid var(--catalogue-deep);outline-offset:2px;}
+
+/* Diseño aceptado por David (21/12): insignias sobre la portada, estrellas de Amazon y formatos como enlaces. */
+html.v1 .catalogue-card[data-card="libro"] .catalogue-badge{position:absolute;z-index:2;max-width:calc(100% - 12px);padding:.2rem .45rem;border-radius:3px;font:700 .62rem/1.25 var(--font-ui);letter-spacing:.04em;pointer-events:none;box-shadow:0 1px 3px rgba(23,20,18,.18);}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-badge--bestseller{top:6px;left:6px;border:1px solid #c7861a;background:#fff1cc;color:#5c3d00;text-transform:uppercase;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-badge--edition{bottom:6px;left:6px;border:1px solid rgba(23,20,18,.25);background:rgba(255,255,255,.94);color:var(--color-text);}
+html.v1 .catalogue-rating-line{display:flex;align-items:center;gap:.35rem;margin:.15rem 0 .35rem;color:var(--color-muted);font:600 var(--text-xs)/1.2 var(--font-ui);font-variant-numeric:tabular-nums;}
+html.v1 .catalogue-rating-line__icons{position:relative;display:inline-block;font-size:.95rem;line-height:1;letter-spacing:.05em;}
+html.v1 .catalogue-rating-line__icons::before{content:'★★★★★';color:#cfcac2;}
+html.v1 .catalogue-rating-line__fill{position:absolute;inset:0 auto 0 0;width:0;overflow:hidden;white-space:nowrap;}
+html.v1 .catalogue-rating-line__fill::before{content:'★★★★★';color:#c7861a;}
+html.v1 .catalogue-rating-line__icons[data-half="1"] .catalogue-rating-line__fill{width:10%;}
+html.v1 .catalogue-rating-line__icons[data-half="2"] .catalogue-rating-line__fill{width:20%;}
+html.v1 .catalogue-rating-line__icons[data-half="3"] .catalogue-rating-line__fill{width:30%;}
+html.v1 .catalogue-rating-line__icons[data-half="4"] .catalogue-rating-line__fill{width:40%;}
+html.v1 .catalogue-rating-line__icons[data-half="5"] .catalogue-rating-line__fill{width:50%;}
+html.v1 .catalogue-rating-line__icons[data-half="6"] .catalogue-rating-line__fill{width:60%;}
+html.v1 .catalogue-rating-line__icons[data-half="7"] .catalogue-rating-line__fill{width:70%;}
+html.v1 .catalogue-rating-line__icons[data-half="8"] .catalogue-rating-line__fill{width:80%;}
+html.v1 .catalogue-rating-line__icons[data-half="9"] .catalogue-rating-line__fill{width:90%;}
+html.v1 .catalogue-rating-line__icons[data-half="10"] .catalogue-rating-line__fill{width:100%;}
+/* Formatos (tapa dura, Kindle, Kindle Unlimited, Audible…) con aspecto de enlace: azul y subrayado. */
+html.v1 .catalogue-format>span:first-child,html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format>span:first-child{color:var(--color-accent);text-decoration:underline;text-underline-offset:2px;}
+html.v1 a.catalogue-format:hover>span:first-child,html.v1 a.catalogue-format:focus-visible>span:first-child{color:var(--color-accent-hover);text-decoration-thickness:2px;}

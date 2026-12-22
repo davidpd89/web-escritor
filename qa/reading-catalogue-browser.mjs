@@ -137,10 +137,8 @@ try {
     // Discount filter over the whole catalogue: 5/10/25/50 % must match the red badges Amazon confirmed (static data only).
     const madrid = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid' }).format(marketClock);
     // Las fichas hidratadas se rellenan al mostrarse: el descuento confirmado se lee de data-format-discounts («formato:%:fecha»).
-    // Sin tipo elegido la vista por defecto no muestra los grupos aparte (manuales, infantil...)
-    // ni los libros sin portada: se esperan solo los demás.
-    const apart = new Set(((await page.locator('[data-reading-catalogue]').getAttribute('data-catalogue-apart')) || '').split(' ').filter(Boolean));
-    const best = await allBooks(page).then(books => books.filter(b => !b['no-cover'] && !String(b.group || '').split(' ').some(g => apart.has(g)))).then(books => page.evaluate(([books, today, sweep]) => books.map(card => Math.max(0, ...(card['format-discounts'] || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , d]) => (Date.parse(today) - Date.parse(d || sweep)) / 864e5 <= 3).map(([, pct]) => Number(pct)))), [books, madrid, sweep]));
+    // La vista por defecto no muestra los libros sin portada: se esperan solo los demás.
+    const best = await allBooks(page).then(books => books.filter(b => !b['no-cover'])).then(books => page.evaluate(([books, today, sweep]) => books.map(card => Math.max(0, ...(card['format-discounts'] || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , d]) => (Date.parse(today) - Date.parse(d || sweep)) / 864e5 <= 3).map(([, pct]) => Number(pct)))), [books, madrid, sweep]));
     // Descuentos vigentes: solo se espera la insignia si alguna ficha tiene uno (> 0). Con el barrido de precios
     // de hace más de 3 días no hay ninguno y entonces no debe verse ninguna (17/12/2026: 30 s de espera en vano).
     const anyCurrent = best.some(pct => pct > 0);
@@ -202,8 +200,12 @@ try {
     await page.locator('input[data-facet="grupo"][value="novela"]').check();
     // Los recuentos de facetas se pintan un frame después de los resultados (INP): esperar a que terminen.
     await page.waitForFunction(() => !document.querySelector('[data-facets-pending]'));
-    const genreState = await page.locator('details[data-facet-group="genero"] input[data-facet]').evaluateAll(xs => xs.map(x => x.disabled));
-    assert(genreState.includes(true) && genreState.indexOf(true) > 0 && genreState.slice(genreState.indexOf(true)).every(Boolean), 'Las opciones vacías van al final');
+    // Los géneros van agrupados bajo su tipo de libro (#2607): las vacías bajan al final de su sección.
+    const genreState = await page.locator('details[data-facet-group="genero"] input[data-facet]').evaluateAll(xs => xs.map(x => ({off: x.disabled, s: x.closest('[data-section]')?.dataset.section || ''})));
+    const bySection = new Map();
+    for (const g of genreState) bySection.set(g.s, [...(bySection.get(g.s) || []), g]);
+    assert(genreState.some(g => g.off) && genreState.some(g => !g.off), 'Con un tipo elegido hay géneros con y sin resultados');
+    for (const [s, gs] of bySection) { const i = gs.findIndex(g => g.off); assert(i < 0 || gs.slice(i).every(g => g.off), `Las opciones vacías van al final de su sección (${s || 'sin sección'})`); }
     await page.locator('input[data-facet="grupo"][value="novela"]').uncheck();
     await page.locator('input[data-facet="grupo"][value="cocina"]').check();
     await page.getByRole('button', { name: 'Restablecer' }).click();

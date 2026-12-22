@@ -1,13 +1,13 @@
 // Perfiles de usuario sobre el catálogo (20/12): recorridos humanos con ratón y dedo, en escritorio y móvil.
-// Comprueba que lo que anuncia cada casilla es lo que sale, que desmarcar vuelve al principio, que las secciones aparte
-// (manuales, religión, infantil, juvenil, cómic) se recuerdan y se olvidan con «Eliminar filtros», que el botón
-// Kindle/Audiolibros da lo mismo que la casilla de formato y que recargar conserva la vista.
-// Uso: QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-user-profiles.mjs [--only=estable|tipo|aparte|perfiles|botones|otros]
+// Comprueba que lo que anuncia cada casilla es lo que sale, que desmarcar vuelve al principio, que las casillas
+// «Solo mostrar» de arriba se suman y van a la par con «Tipo de libro», que el botón Kindle/Audiolibros da lo mismo
+// que la casilla de formato y que recargar conserva la vista.
+// Uso: QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-user-profiles.mjs [--only=estable|tipo|solo|perfiles|botones|otros]
 import { chromium } from 'playwright';
 const ORIGIN = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
 const CHANNEL = process.env.QA_BROWSER_CHANNEL || undefined;
 const ONLY = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
-const PAGES = ['/recomendaciones/', '/recomendaciones/kindle/', '/recomendaciones/audiolibros/'];
+const PAGES = ['/recomendaciones/', '/recomendaciones/kindle/', '/recomendaciones/audiolibros/', '/recomendaciones/generos/fantasia/'];
 let fails = 0;
 const ok = (cond, msg, extra = '') => { if (!cond) fails++; console.log((cond ? '  OK  ' : '  MAL ') + msg + (extra ? '  ' + extra : '')); };
 const num = t => Number(String(t || '').replace(/[^\d]/g, '')) || 0;
@@ -94,7 +94,7 @@ for (const mobile of [false, true]) {
     const { browser, page } = await open(mobile, '/recomendaciones/');
     const base = (await snap(page)).count;
     console.log(`\n${tagv} Tipo de libro: marcar y desmarcar (base ${base})`);
-    for (const g of ['novela', 'poesia', 'ensayo', 'historia', 'crecimiento', 'cocina', 'viajes', 'comic', 'infantil', 'juvenil', 'religion', 'manuales']) {
+    for (const g of ['novela', 'poesia', 'ensayo', 'historia', 'crecimiento', 'psicologia', 'cocina', 'viajes', 'ocio', 'videojuegos', 'comic', 'infantil', 'juvenil', 'religion', 'manuales']) {
       const badge = await box(page, mobile, 'grupo', g); const a = await snap(page);
       ok(badge === num(a.count), `${g}: la casilla anuncia ${badge} y salen ${a.count}`);
       await box(page, mobile, 'grupo', g); const b = await snap(page);
@@ -103,23 +103,24 @@ for (const mobile of [false, true]) {
     await browser.close();
   }
 
-  if (!ONLY || ONLY === 'aparte') {
-    // 2b) Secciones aparte: marcar una enseña solo esa, se recuerda al volver sin hash y «Eliminar todos» la olvida.
+  if (!ONLY || ONLY === 'solo') {
+    // 2b) «Solo mostrar» (21/12): todo sale por defecto; cada casilla de arriba marca la de «Tipo de libro», se suman
+    // (cómic + infantil = los dos) y desmarcar vuelve a la vista entera. Nada se recuerda al volver sin hash.
     const { browser, page } = await open(mobile, '/recomendaciones/');
     const base = (await snap(page)).count;
-    console.log(`\n${tagv} Secciones aparte: recordar y olvidar (base ${base})`);
-    const badge = await box(page, mobile, 'grupo', 'comic'); const a = await snap(page);
-    ok(badge === num(a.count), `comic: anuncia ${badge}, salen ${a.count}`);
-    await page.goto(ORIGIN + '/recomendaciones/'); await ready(page); const b = await snap(page);
-    ok(b.count === a.count && /grupo=comic/.test(b.checked), 'volver sin hash recuerda cómic', `${b.count} [${b.checked}]`);
-    const clear = page.locator('[data-catalogue-clear]').first();
-    if (await clear.isVisible()) { await tap(page, clear); const c = await snap(page); ok(c.count === base && !c.checked, 'Eliminar todos vuelve a la vista general', `${c.count} [${c.checked}]`); }
-    else ok(false, 'botón «Eliminar filtros» no visible');
-    await page.goto(ORIGIN + '/recomendaciones/'); await ready(page); const d = await snap(page);
-    ok(d.count === base && !d.checked, 'tras eliminar, volver ya no recuerda cómic', `${d.count} [${d.checked}]`);
-    await box(page, mobile, 'grupo', 'infantil'); await box(page, mobile, 'grupo', 'infantil');
-    await page.goto(ORIGIN + '/recomendaciones/'); await ready(page); const e = await snap(page);
-    ok(e.count === base && !e.checked, 'desmarcar infantil tampoco se recuerda', `${e.count} [${e.checked}]`);
+    console.log(`\n${tagv} Solo mostrar: sumar y quitar (base ${base})`);
+    const only = value => tap(page, page.locator(`label.catalogue-show-only__item:has(input[value="${value}"])`).first()).then(() => ready(page)).then(() => snap(page));
+    const badgeOf = (st, g) => num((st.grupo.find(x => x.startsWith(g + ':') || x.startsWith(g + '*:')) || '').split(':')[1]);
+    const a = await only('comic');
+    ok(a.checked === 'grupo=comic', 'cómic marca su tipo de libro', a.checked);
+    const b = await only('infantil');
+    ok(b.checked === 'grupo=comic grupo=infantil', 'infantil se suma a cómic', b.checked);
+    ok(num(b.count) === num(a.count) + badgeOf(a, 'infantil'), 'cómic + infantil enseña los dos', `${a.count} + ${badgeOf(a, 'infantil')} → ${b.count}`);
+    await only('comic'); const d = await only('infantil');
+    ok(d.count === base && !d.checked, 'desmarcar las dos vuelve a todo', `${d.count} [${d.checked}]`);
+    await only('juvenil');
+    await page.goto(ORIGIN + '/recomendaciones/'); await page.waitForTimeout(800); const e = await snap(page);
+    ok(e.count === base && !e.checked, 'volver sin hash no recuerda nada', `${e.count} [${e.checked}]`);
     ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
     await browser.close();
   }
@@ -148,7 +149,7 @@ for (const mobile of [false, true]) {
       }
       await reloadSame(page, name);
       const clear = page.locator('[data-catalogue-clear]').first();
-      if (await clear.isVisible()) { await tap(page, clear); await ready(page); const c = await snap(page); ok(c.count === base0 && !c.checked && !/kindle|audiolibros/.test(new URL(page.url()).pathname), 'Eliminar filtros vuelve al catálogo entero', `${c.count} [${c.checked}] ${new URL(page.url()).pathname}`); }
+      if (await clear.isVisible()) { await tap(page, clear); await ready(page); const c = await snap(page); ok(c.count === base0 && !c.checked && !/kindle|audiolibros|generos/.test(new URL(page.url()).pathname), 'Eliminar filtros vuelve al catálogo entero', `${c.count} [${c.checked}] ${new URL(page.url()).pathname}`); }
       else ok(false, 'botón «Eliminar filtros» no visible');
       ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
       await browser.close();
@@ -170,6 +171,32 @@ for (const mobile of [false, true]) {
       const c = await snap(page); ok(!c.checked.includes('formato='), `${f}: volver a pulsar el botón quita el formato`, `${c.path} [${c.checked}]`);
       await box(page, mobile, 'genero', 'misterio-y-thriller'); const d = await snap(page);
       ok(!d.checked, 'quitar el género deja el catálogo sin filtros', `${d.count} [${d.checked}]`);
+      await browser.close();
+    }
+  }
+
+  if (!ONLY || ONLY === 'generos') {
+    // 3b) Página de género = catálogo con ese género marcado: marcar solo ese género en el catálogo lleva a su URL con
+    // el mismo recuento; lo editorial solo se ve en su ruta; desmarcarlo vuelve al catálogo entero.
+    for (const g of ['fantasia', 'romantasy', 'terror', 'misterio-y-thriller', 'ciencia-ficcion']) {
+      let { browser, page } = await open(mobile, `/recomendaciones/generos/${g}/`);
+      await ready(page); const a = await snap(page);
+      const extra = () => page.evaluate(() => { const e = document.querySelector('[data-route-extra]'); return e ? !e.hidden : null; });
+      console.log(`\n${tagv} Género ${g}: página ${a.count} (${a.path})`);
+      ok(a.checked === 'genero=' + g, `${g}: la página llega con el género marcado`, a.checked);
+      ok(await extra() === true, `${g}: lo editorial se ve en su página`);
+      await box(page, mobile, 'formato', 'ebook'); const k = await snap(page);
+      ok(k.path === `/recomendaciones/generos/${g}/` && /formato=ebook/.test(k.hash), `${g}+Kindle: sigue en la página del género`, k.path + k.hash);
+      await reloadSame(page, `${g}+Kindle`);
+      await box(page, mobile, 'formato', 'ebook'); await box(page, mobile, 'genero', g); const c = await snap(page);
+      ok(c.path === '/recomendaciones/' && !c.checked, `${g}: desmarcar el género vuelve al catálogo`, `${c.path} [${c.checked}]`);
+      ok(await extra() !== true, `${g}: lo editorial no se ve fuera de su ruta`);
+      ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
+      await browser.close();
+      ({ browser, page } = await open(mobile, '/recomendaciones/'));
+      const badge = await box(page, mobile, 'genero', g); const b = await snap(page);
+      ok(b.path === `/recomendaciones/generos/${g}/` && b.count === a.count && num(b.count) === badge, `${g}: marcarlo en el catálogo da su página con el mismo recuento`, `${b.path} ${b.count} / ${a.count} / ${badge}`);
+      ok(b.ids === a.ids, `${g}: mismas primeras tarjetas por los dos caminos`);
       await browser.close();
     }
   }

@@ -1,0 +1,192 @@
+"""Lector de fichas de amazon.es con un Edge de verdad (perfil propio, puerto CDP 9275).
+
+La lectura por urllib dejó de servir: Amazon pinta el selector de formatos, los precios y Audible en el navegador y
+la maqueta antigua (`tmm-grid-swatch-*`) ya no sale en el HTML. Aquí un Edge carga la ficha como una persona (espera a
+que pinte, mueve el ratón, baja con la rueda a trozos irregulares), `amazon_edge_extraer.js` lee lo pintado y el JSON se
+incrusta en el HTML devuelto como `<script type="application/json" id="edge-extract">`: los lectores de siempre
+(`page_title`, `page_rating`, `page_synopsis`...) siguen leyendo el HTML y `reading_amazon_market.edge_extract` lee el
+bloque nuevo. `fetch(url)` tiene la firma de `fetch_amazon_page`, así que los barridos lo usan sin cambiar.
+
+Uso suelto: python scripts/amazon_edge.py https://www.amazon.es/dp/8427248423
+"""
+import json
+import os
+import random
+import subprocess
+import sys
+import time
+from pathlib import Path
+from urllib.error import HTTPError
+from urllib.request import urlopen
+
+PUERTO = int(os.environ.get('AMAZON_EDGE_PUERTO', '9275'))
+PERFIL = Path(os.environ.get('AMAZON_EDGE_PERFIL', Path(os.environ.get('LOCALAPPDATA', '.')) / 'edge-amazon-lector'))
+EDGE = os.environ.get('AMAZON_EDGE_EXE', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe')
+EXTRACTOR = Path(__file__).with_name('amazon_edge_extraer.js')
+CARGA_S = 45          # tope de espera a que la ficha termine de cargar
+ARRANQUE_S = 30       # tope de espera a que un Edge recién lanzado abra su puerto
+
+
+def _json(path, method='GET'):
+    from urllib.request import Request
+    with urlopen(Request(f'http://127.0.0.1:{PUERTO}{path}', method=method), timeout=10) as r:
+        return json.loads(r.read().decode('utf-8'))
+
+
+def edge_vivo():
+    try:
+        _json('/json/version')
+        return True
+    except OSError:
+        return False
+
+
+def lanzar_edge():
+    """Levanta el Edge lector con su perfil si no está ya escuchando en el puerto."""
+    if edge_vivo():
+        return
+    PERFIL.mkdir(parents=True, exist_ok=True)
+    flags = getattr(subprocess, 'DETACHED_PROCESS', 0) | getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0)
+    subprocess.Popen([EDGE, f'--remote-debugging-port={PUERTO}', f'--user-data-dir={PERFIL}', '--no-first-run',
+                      '--disable-extensions', '--window-size=1366,900', 'about:blank'],
+                     creationflags=flags, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    limite = time.time() + ARRANQUE_S
+    while time.time() < limite:
+        if edge_vivo():
+            return
+        time.sleep(1)
+    raise OSError(f'El Edge lector no abrió el puerto {PUERTO}')
+
+
+class Lector:
+    """Una pestaña propia del Edge lector; se cierra al salir del `with`."""
+
+    def __init__(self):
+        self.ws = None
+        self.tab = None
+        self.n = 0
+        self.extractor = EXTRACTOR.read_text(encoding='utf-8')
+
+    def __enter__(self):
+        self.abrir()
+        return self
+
+    def __exit__(self, *exc):
+        self.cerrar()
+
+    def abrir(self):
+        import websocket  # websocket-client
+        lanzar_edge()
+        self.tab = _json('/json/new?about:blank', method='PUT')
+        self.ws = websocket.create_connection(self.tab['webSocketDebuggerUrl'], timeout=CARGA_S, suppress_origin=True)
+        self.send('Page.enable')
+
+    def cerrar(self):
+        try:
+            if self.ws:
+                self.ws.close()
+            if self.tab:
+                _json(f"/json/close/{self.tab['id']}")
+        except (OSError, ValueError):  # /json/close responde texto plano, no JSON
+            pass
+        self.ws = self.tab = None
+
+    def send(self, method, params=None):
+        self.n += 1
+        mid = self.n
+        self.ws.send(json.dumps({'id': mid, 'method': method, 'params': params or {}}))
+        limite = time.time() + CARGA_S
+        while time.time() < limite:
+            msg = json.loads(self.ws.recv())
+            if msg.get('id') == mid:
+                if 'error' in msg:
+                    raise OSError(f"CDP {method}: {msg['error']}")
+                return msg.get('result', {})
+        raise OSError(f'CDP {method}: sin respuesta')
+
+    def evaluar(self, expresion):
+        r = self.send('Runtime.evaluate', {'expression': expresion, 'returnByValue': True, 'awaitPromise': True})
+        if r.get('exceptionDetails'):
+            raise ValueError(f"Extractor: {json.dumps(r['exceptionDetails'])[:300]}")
+        return r.get('result', {}).get('value')
+
+    def _raton(self, x, y):
+        self.send('Input.dispatchMouseEvent', {'type': 'mouseMoved', 'x': x, 'y': y})
+
+    def mirar(self):
+        """Lo que hace alguien al abrir una ficha: la mira un momento y mueve el ratón. Sin scroll: la ficha
+        recién cargada ya trae en el HTML los formatos, la edad, la serie, las categorías, la sinopsis, la biografía
+        y las reseñas (sondeo del 21/12/2026, docs/decisiones/0011-amazon-fuentes-edge.md)."""
+        time.sleep(random.uniform(1.5, 4.0))
+        x, y = random.randint(300, 900), random.randint(200, 600)
+        for _ in range(random.randint(1, 3)):
+            nx, ny = random.randint(150, 1200), random.randint(120, 780)
+            for paso in range(1, 6):
+                self._raton(x + (nx - x) * paso // 5, y + (ny - y) * paso // 5)
+                time.sleep(random.uniform(0.02, 0.08))
+            x, y = nx, ny
+            time.sleep(random.uniform(0.3, 1.1))
+
+    def cargar(self, url):
+        self.send('Page.navigate', {'url': url})
+        limite = time.time() + CARGA_S
+        time.sleep(1.5)
+        while time.time() < limite:
+            if self.evaluar('document.readyState') == 'complete':
+                return
+            time.sleep(0.5)
+
+    def fetch(self, url):
+        """HTML de la ficha con el bloque `edge-extract` incrustado. HTTPError 404 si Amazon dice que no existe."""
+        if self.ws is None:
+            self.abrir()
+        try:
+            self.cargar(url)
+            self.mirar()
+            extraido = self.evaluar(self.extractor)
+            documento = self.evaluar('document.documentElement.outerHTML') or ''
+        except (OSError, ValueError):
+            self.cerrar()  # pestaña perdida o Edge cerrado: la próxima ficha abre otra
+            raise
+        except Exception as exc:  # websocket cerrado a mitad: es fallo de red de esta ficha
+            self.cerrar()
+            raise OSError(f'Edge lector: {exc!r}') from exc
+        datos = json.loads(extraido or '{}')
+        if datos.get('no_encontrada'):
+            raise HTTPError(url, 404, 'Ficha no encontrada', None, None)
+        bloque = json.dumps(datos, ensure_ascii=False).replace('</', '<\\/')
+        return f'{documento}\n<script type="application/json" id="edge-extract">{bloque}</script>'
+
+
+_LECTOR = None
+
+
+def lector():
+    """La pestaña compartida del lector: fichas (fetch) y listados (amazon_listados) se turnan en ella."""
+    global _LECTOR
+    if _LECTOR is None:
+        _LECTOR = Lector()
+    return _LECTOR
+
+
+def fetch(url):
+    """Igual que `reading_amazon_market.fetch_amazon_page`, con el Edge lector; la pestaña se reutiliza."""
+    return lector().fetch(url)
+
+
+def cerrar():
+    global _LECTOR
+    if _LECTOR is not None:
+        _LECTOR.cerrar()
+        _LECTOR = None
+
+
+if __name__ == '__main__':
+    sys.stdout.reconfigure(encoding='utf-8')
+    sys.path.insert(0, str(Path(__file__).parent))
+    from reading_amazon_market import edge_extract
+    try:
+        for u in sys.argv[1:]:
+            print(json.dumps(edge_extract(fetch(u)), ensure_ascii=False, indent=1))
+    finally:
+        cerrar()

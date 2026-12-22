@@ -144,12 +144,15 @@ def sigue_apartado(h, version, today):
     return bool(version and reciente and h.get('huella') == huella(h['libro'], h['categorias'], version))
 
 
-def isolate(data, root, previous=None, held=(), today=None, flagged=None):
+def isolate(data, root, previous=None, held=(), today=None, flagged=None, por_libro=None):
     """Valida `data` apartando libros hasta que pasa. Devuelve (data, apartados) o lanza ValidationError.
 
     `flagged` ({id: motivo}) son libros que un contrato de datos (check-reading-data) señaló tras construir: cuentan
     como un error de validación de ese libro, con la misma regla (nuevo sale, publicado vuelve a su versión buena,
-    publicado sin cambios o demasiados = regla rota)."""
+    publicado sin cambios o demasiados = regla rota).
+
+    `por_libro` ({id: motivo}) son libros que una regla de reparar_en_origen señala uno a uno antes de construir
+    (preflagged): no son un contrato de recuento, así que cuentan aunque estén publicados e intactos."""
     today = today or date.today().isoformat()
     before = {h['libro']['id']: h for h in held}
     data = json.loads(json.dumps(data))
@@ -175,6 +178,8 @@ def isolate(data, root, previous=None, held=(), today=None, flagged=None):
     # contrato sigue fallando sin ellos, la carga lo ve al repetirlo). Solo intactos: es la regla y se para.
     by_id = {b['id']: b for b in data['libros']}
     blame = {i: why for i, why in (flagged or {}).items() if i in by_id and good.get(i) != by_id[i]} or dict(flagged or {})
+    blame.update({i: why for i, why in (por_libro or {}).items() if i in by_id})
+    flagged = {**(por_libro or {}), **(flagged or {})}
     out, reverted = [], set()
     while True:
         try:
@@ -641,13 +646,15 @@ def preflagged(books, published):
 
     19/12 (run 50427799769): isbn-9781329655430 (título vacío, sin ficha previa ni fuente que lo recupere) tumbaba
     cada noche una vuelta entera de contratos (~30 min) antes de apartarse, y con dos vueltas de más la carga ya no
-    llegaba a montar. Se señalan aquí, antes de construir. Solo publicados y cambiados frente a lo publicado: un
-    publicado intacto que incumple no es culpa del lote (lo sigue viendo el contrato)."""
+    llegaba a montar. Se señalan aquí, antes de construir.
+
+    También los publicados intactos (21/12, run 50700247959): el mismo libro, ya publicado tal cual, seguía llegando
+    al contrato, que lo retira igual (isolate: intacto señalado sale a borrador); esperarlo costó otra vuelta de
+    render y contratos (~47 min) y la carga agotó las 4 h. Solo cuentan los publicados: un borrador no llega a la web."""
     import reparar_en_origen
-    good = {b.get('id'): b for b in (published or {}).get('libros', []) if isinstance(b, dict)}
     out = {}
     for book in books:
-        if not isinstance(book, dict) or book.get('estado') != 'publicado' or good.get(book.get('id')) == book:
+        if not isinstance(book, dict) or book.get('estado') != 'publicado':
             continue
         if pendientes := reparar_en_origen.sin_reparar(book):
             regla, detalle = pendientes[0]
@@ -703,10 +710,10 @@ def apply(root=ROOT, today=None, flagged=None):
     # Después de las reparaciones: el género de respaldo por sello cuenta solo lo que sigue publicado.
     from reading_taxonomy import repair_classification
     repair_classification(data, today=today)
-    flagged = {**preflagged(data['libros'], published), **(flagged or {})}
+    por_libro = preflagged(data['libros'], published)
     # Ids que entran a la cuarentena (catálogo + apartados de noches anteriores), antes de que isolate saque altas.
     entering = {'libros': [{'id': i} for i in {b['id'] for b in data['libros']} | {h['libro']['id'] for h in held}]}
-    clean, out = isolate(data, root, published, held, today=today, flagged=flagged)
+    clean, out = isolate(data, root, published, held, today=today, flagged=flagged, por_libro=por_libro)
     # isolate() puede devolver la versión publicada anterior de un libro vetado (vuelve sin pasar por las
     # reparaciones): el veto se aplica también a lo restaurado para que no siga en la web (Codex, #1719).
     repair_retire_vetados(clean['libros'], root, today)

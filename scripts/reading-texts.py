@@ -140,7 +140,7 @@ MODULES = {  # módulo: (familias, necesidad del lector, condición sobre las ev
     'lecturas_afines': (ALL, 'saber con qué otros libros de este catálogo se compara y en qué se diferencia',
                         lambda e: e.get('afines_catalogo')),
 }
-FORMAT_LABELS = {'tapa-dura': 'Tapa dura', 'tapa-blanda': 'Tapa blanda', 'ebook': 'Kindle', 'audiolibro': 'Audiolibro'}
+FORMAT_LABELS = {'tapa-dura': 'Tapa dura', 'tapa-blanda': 'Tapa blanda', 'bolsillo': 'Bolsillo', 'ebook': 'Kindle', 'audiolibro': 'Audiolibro'}
 BASIC = {'titulo', 'autores', 'editorial', 'edicion', 'fecha_publicacion', 'numero_paginas', 'formato_edicion', 'idioma', 'isbn13'}
 
 
@@ -219,6 +219,11 @@ def payload(data, b):
               'idioma', 'isbn13', 'avisos_contenido')
     evidence = {k: b[k] for k in fields if b.get(k)}
     evidence['categorias'] = [c['nombre'] for c in cats if c['tipo'] in ('genero', 'tematica', 'epoca', 'edad')]
+    if b.get('categorias_amazon'):
+        # Los departamentos de la tienda: el modelo clasifica con ellos en vez de deducir el género de la sinopsis.
+        evidence['categorias_amazon'] = b['categorias_amazon']
+    if b.get('saga_amazon'):
+        evidence['saga_amazon'] = b['saga_amazon']  # la ficha de Amazon ya dice saga y número: no hay que investigarlo
     evidence['sinopsis_editorial'] = source_text(b)
     formats = sorted({o['formato'] for o in catalogue.purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set()),
                      key=list(FORMAT_LABELS).index)
@@ -449,14 +454,20 @@ def compare_classification(p, c):
     agree = same_genre and same_public
     if not agree and len(reason) < 20:
         return None, 'no coincide y falta el motivo'
-    return {'genero_gpt': genre, 'publico_gpt': public, 'genero_nuestro': mine.get('generos', []),
-            'publico_nuestro': mine.get('publico'), 'coincide': agree, 'motivo': reason}, None
+    record = {'genero_gpt': genre, 'publico_gpt': public, 'genero_nuestro': mine.get('generos', []),
+              'publico_nuestro': mine.get('publico'), 'coincide': agree, 'motivo': reason}
+    seasons = reading_taxonomy.opinion_seasons(c.get('temporadas'))  # fuera de lista se ignora: no tumba la ficha
+    if seasons is not None:
+        record['temporadas_gpt'] = seasons
+    return record, None
 
 
 def source_hash(p):
     """Cambia si cambian los datos que sostienen el texto o el contrato; no por precios ni por los libros afines,
-    que crecen con el catálogo (el constructor oculta la comparación si un afín deja de estar publicado)."""
-    stable = {**p, 'evidencias': {k: v for k, v in p['evidencias'].items() if k != 'afines_catalogo'}, 'afines_ids': None,
+    que crecen con el catálogo (el constructor oculta la comparación si un afín deja de estar publicado), ni por los
+    departamentos de Amazon, que sostienen la clasificación y llegan poco a poco con los listados."""
+    stable = {**p, 'evidencias': {k: v for k, v in p['evidencias'].items() if k not in ('afines_catalogo', 'categorias_amazon', 'saga_amazon')},
+              'afines_ids': None,
               'clasificacion_actual': None,  # la segunda opinión no invalida un texto ya escrito
               'modulos_permitidos': [m['modulo'] for m in p['modulos_permitidos'] if m['modulo'] != 'lecturas_afines'], 'version': VERSION}
     return hashlib.sha256(json.dumps(stable, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
@@ -731,6 +742,7 @@ def build_prompt(payloads, state=None):
         'No traslades módulos ni títulos afines entre libros del lote.\n\n'
         if len(payloads) > 5 else '')
     return control_lote + worn_section() + (PROMPT.read_text(encoding='utf-8').replace('{{GENEROS}}', ', '.join(f'«{g}»' for g in GENEROS))
+            .replace('{{TEMPORADAS}}', reading_taxonomy.season_prompt())
             .replace('{{APERTURAS_GASTADAS}}', ', '.join(f'«{a}»' for a in APERTURAS_GASTADAS))
             .replace('{{LIBROS}}', json.dumps(books, ensure_ascii=False)))
 
@@ -1320,10 +1332,41 @@ def consult_with_fallback(payloads, state, args):
 REPOSO_S = 5 * 60
 
 
+# 22/12: con la cola vacía el hijo dormía en silencio y el supervisor (textos_web_bucle.SIN_AVANCE_POR_PROVEEDOR,
+# 15 min en Copilot) lo daba por colgado: cada 15 min mataba su Edge y Copilot perdía la sesión del chat. La espera
+# escribe un latido cada LATIDO_S de espera acumulada, por debajo del menor plazo del supervisor.
+LATIDO_S = 10 * 60
+
+_AUTORES = {}
+
+
+def autor_si_vacio(args, out):
+    """Sin libros pendientes, el carril escribe una ficha de autor con su mismo chat (Copilot, Gemini, Meta) en vez de
+    esperar 10 min sin hacer nada: los libros se agotan y quedan miles de autores sin texto. Las fichas van a
+    .local/reading-author-texts/out junto a --out, donde las publica reading-texts.py publish. None = nada que hacer."""
+    if not getattr(args, 'autores_si_vacio', False) or getattr(args, 'send', None) is None:
+        return None
+    if 'mod' not in _AUTORES:
+        _AUTORES['mod'] = load_module('reading_author_texts_carril', 'scripts/reading-author-texts.py')
+    base = Path(out).resolve().parent.parent / 'reading-author-texts'
+    try:
+        done = _AUTORES['mod'].una_ficha(args.send, getattr(args, 'port', None), getattr(args, 'wait_min', 25),
+                                         base / 'out', base / 'state.json')
+    except Exception as exc:  # noqa: BLE001 - un fallo del chat con un autor no tumba el carril de libros
+        print(f'Autor sin hacer: {type(exc).__name__}: {exc}', flush=True)
+        return None
+    if done is not None:
+        args.ocioso = 0
+    return done
+
+
 def esperar(args, segundos, dormir=None):
     # time.sleep se busca al llamar (no al definir): los tests que lo sustituyen siguen sin dormir de verdad.
     dormir = dormir or time.sleep
-    args.ocioso = getattr(args, 'ocioso', 0) + segundos
+    antes = getattr(args, 'ocioso', 0)
+    args.ocioso = antes + segundos
+    if antes == 0 or antes // LATIDO_S != args.ocioso // LATIDO_S:
+        print(f'En espera: sin libros libres para este carril ({args.ocioso // 60} min)', flush=True)
     reposo = getattr(getattr(args, 'send', None), 'reposo', None)
     if reposo and args.ocioso >= REPOSO_S:
         if reposo():
@@ -1535,10 +1578,16 @@ def note_failure(ids, streak, parked):
     return {key: n}
 
 
-def git(*args, cwd=ROOT, capture=False):
+def git(*args, cwd=ROOT, capture=False, timeout=None):
     if capture:
-        return subprocess.check_output(['git', *args], cwd=cwd, text=True, encoding='utf-8')
-    subprocess.run(['git', *args], cwd=cwd, check=True)
+        return subprocess.check_output(['git', *args], cwd=cwd, text=True, encoding='utf-8', timeout=timeout)
+    subprocess.run(['git', *args], cwd=cwd, check=True, timeout=timeout)
+
+
+# 21/12: un `git fetch` del bucle de ChatGPT se quedó colgado del 19/12 22:28 al 21/12 (sin red a medias y sin tope):
+# el proceso siguió vivo dos días sin pedir textos. El fetch del refresco tiene tope; al vencer, git se mata y el bucle
+# sigue con el catálogo que ya tenía, como con cualquier otro fallo de refresco.
+FETCH_TIMEOUT = 300
 
 
 def refreshed_catalogue(data, seen):
@@ -1547,7 +1596,7 @@ def refreshed_catalogue(data, seen):
     03/12: el bucle releía tras cada lote los 49 MB del catálogo; con la RAM llena el proceso paginaba y pasaba
     más de 20 min en json.loads sin pedir textos. La carga cambia el catálogo pocas veces al día. El id es el del
     árbol de trozos (o el del JSON único): se lee con el store desde la misma revisión que dio el id."""
-    git('fetch', '-q', 'origin', 'main')
+    git('fetch', '-q', 'origin', 'main', timeout=FETCH_TIMEOUT)
     commit = git('rev-parse', 'origin/main', capture=True).strip()
     try:
         key = git('rev-parse', f'{commit}:{catalogue_store.SHARDS}', capture=True).strip()
@@ -2002,12 +2051,12 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
                 continue
             print('Sin pendientes', flush=True)
             break
-        else:  # sin pendientes se esperan los libros nuevos que traiga la ingesta
+        elif autor_si_vacio(args, out) is None:  # sin pendientes se esperan los libros nuevos que traiga la ingesta
             esperar(args, 600)
         if args.refresh_data:
             try:
                 data, seen = refreshed_catalogue(data, seen)
-            except (subprocess.CalledProcessError, ValueError) as exc:  # p. ej. la publicación tiene la referencia bloqueada
+            except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError) as exc:  # p. ej. la publicación tiene la referencia bloqueada
                 print(f'Catálogo sin refrescar: {exc}', flush=True)
     if publishing is not None:
         publishing.wait()
@@ -2037,6 +2086,8 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     ru.add_argument('--publish-at', type=int, nargs='*', default=[],
                     help='horas de Madrid a las que publicar en segundo plano (p. ej. 21); sustituye a --publish-every')
     ru.add_argument('--refresh-data', action='store_true', help='releer el catálogo de origin/main tras cada lote')
+    ru.add_argument('--autores-si-vacio', action='store_true',
+                    help='sin libros pendientes, escribir fichas de autor con el mismo proveedor en vez de esperar')
     ru.add_argument('--proveedor', choices=['chatgpt', 'gemini', 'gemini-web', 'copilot-web', 'groq', 'meta', 'enrutador'], default='chatgpt',
                     help='chatgpt = chat web por Edge (--port); gemini/groq = API (scripts/llm_api.py); '
                     'meta = chat web por Edge (--meta-port, scripts/meta_web.py); '

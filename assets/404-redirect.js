@@ -14,5 +14,21 @@
     return;
   }
   var minusculas = location.pathname.toLowerCase();
-  if (minusculas !== location.pathname) location.replace(aqui(minusculas) + location.search + location.hash);
+  if (minusculas !== location.pathname) {
+    location.replace(aqui(minusculas) + location.search + location.hash);
+    return;
+  }
+  // Atajos que un lector escribe a mano ("/novedades/", "/generos/fantasia/") y que viven bajo /recomendaciones/.
+  // Solo primer segmento sin página propia; el resto de la ruta se conserva.
+  var ATAJOS = {
+    novedades: "recomendaciones/novedades-de-la-semana/",
+    catalogo: "recomendaciones/",
+    generos: "recomendaciones/generos/",
+    autores: "recomendaciones/autores/",
+    audiolibros: "recomendaciones/audiolibros/"
+  };
+  var a = location.pathname.match(/^\/([a-z]+)(?:\/(.*))?$/);
+  if (a && Object.prototype.hasOwnProperty.call(ATAJOS, a[1])) {
+    location.replace(aqui(ATAJOS[a[1]] + (a[2] || "")) + location.search + location.hash);
+  }
 })();

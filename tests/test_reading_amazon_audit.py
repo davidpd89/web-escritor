@@ -48,6 +48,15 @@ class AmazonAuditTests(unittest.TestCase):
         self.assertEqual(page_synopsis(PAGE), '')
         self.assertEqual(audit_book({**BOOK}, lambda url: PAGE, '2026-11-03')['sinopsis_amazon'], '')
 
+    def test_empty_description_block_never_swallows_what_follows(self):
+        # Ficha sin descripción (21/12): el bloque está vacío y detrás viene el carrusel de detalles.
+        empty = '<div id="bookDescription_feature_div" class="celwidget"><div class="a-row"></div></div>'
+        carousel = ('<div id="rich_product_information"><span>Informar de un problema con este producto</span>'
+                    '<span>Diapositiva anterior de detalles del producto</span></div><div id="detailBullets_feature_div">')
+        self.assertEqual(page_synopsis(PAGE + empty + carousel), '')
+        self.assertEqual(page_synopsis(PAGE + DESCRIPTION + carousel).count('Informar'), 0)
+        self.assertEqual(page_synopsis(PAGE + '<div id="bookDescription_feature_div"><p>cortada'), '')
+
     def test_amazon_synopsis_reaches_only_books_without_one_and_stays_out_of_the_register(self):
         with tempfile.TemporaryDirectory() as tmp:
             tree = Path(tmp)
@@ -93,8 +102,12 @@ class AmazonAuditTests(unittest.TestCase):
                  {'id': 'leido', 'estado': 'publicado', 'fecha_publicacion': '2026-11-03'},
                  {'id': 'con', 'estado': 'publicado', 'sinopsis_breve': 'x'}]
         records = {b: {'fecha': '2026-11-02', 'estado': 'ok'} for b in ('viejo', 'cerca', 'con')}
-        records['leido'] = {'fecha': '2026-11-02', 'estado': 'ok', 'sinopsis_amazon': ''}
-        self.assertEqual([b['id'] for b in audit.due({'libros': books}, records, now)], ['cerca', 'viejo'])
+        records['leido'] = {'fecha': '2026-11-02', 'estado': 'ok', 'sinopsis_amazon': '', 'sinopsis_v': 2}
+        # Leído con el extractor viejo (v1 guardaba el carrusel de detalles): se vuelve a leer.
+        books.append({'id': 'v1', 'estado': 'publicado', 'fecha_publicacion': '2026-11-03'})
+        records['v1'] = {'fecha': '2026-11-02', 'estado': 'ok', 'sinopsis_amazon': 'Informar de un problema'}
+        self.assertEqual([b['id'] for b in audit.due({'libros': books}, records, now)], ['v1', 'cerca', 'viejo'])
+        self.assertEqual(audit.apply_synopsis(dict(books[-1]), {**records['v1'], 'asin': 'X'}), 0)
 
     def test_book_without_formats_is_found_by_its_isbn10_and_completed(self):
         book = {**BOOK}
@@ -154,13 +167,24 @@ class AmazonAuditTests(unittest.TestCase):
             record = audit_book(book, lambda url: PAGE, '2026-11-03')
             stats = audit.apply_records(tree, {'lib-1': record}, 'davidporto-21', fetch_bytes=lambda url: b'img',
                                         convert=lambda raw: (b'big', b'small', (800, 1200)))
-            self.assertEqual(stats, {'formats_added': 3, 'covers_replaced': 1, 'synopses_added': 0, 'ratings': 0})
+            self.assertEqual(stats, {'formats_added': 3, 'covers_replaced': 1, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0, 'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ratings': 0})
             saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'][0]
             self.assertTrue(saved['portada_sustituida'])
             self.assertEqual((tree / 'assets/reading-covers/isbn-9788498382372-320.webp').read_bytes(), b'small')
             public = json.loads((tree / 'data/reading-amazon-audit.json').read_text(encoding='utf-8'))['libros']['lib-1']
             self.assertEqual((public['faltan'], public['portada']), ([], 'amazon'))
             self.assertEqual(public['mostrados'], ['tapa-blanda', 'ebook', 'audiolibro'])
+
+    def test_listing_timestamps_reach_the_book_as_plain_days(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tree = Path(tmp)
+            (tree / 'data').mkdir()
+            (tree / 'data/reading-catalogue.json').write_text(json.dumps({'libros': [dict(BOOK)]}), encoding='utf-8')
+            record = {**audit_book(BOOK, lambda url: PAGE, '2026-11-03'), 'fecha': '2026-12-21T00:00:00'}
+            audit.apply_records(tree, {'lib-1': record}, 'davidporto-21', covers=0)
+            saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'][0]
+            self.assertEqual(saved['formatos_pagina_buscados'], '2026-12-21')
+            self.assertNotIn('T00:00:00', json.dumps(saved))
 
     def test_amazon_stars_are_read_from_the_page_already_downloaded(self):
         self.assertEqual(page_rating(STARS), {'puntuacion': 4.6, 'numero_valoraciones': 12345})
@@ -239,6 +263,39 @@ class AmazonAuditTests(unittest.TestCase):
             self.assertEqual(stats['covers_replaced'], 2)
             saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros']
             self.assertEqual(sorted(b['id'] for b in saved if b.get('portada_sustituida')), ['lib-month', 'lib-today'])
+
+
+class PublishOnlyData(unittest.TestCase):
+    def test_publish_commits_data_and_regenerates_pages_in_actions_without_local_builds(self):
+        # 21/12: la publicación construía y comprobaba las cuatro páginas en este PC y a las 6 h seguía sin PR.
+        from unittest import mock
+        calls, regenerated = [], []
+        gh = mock.Mock(side_effect=lambda *a: 'https://github.com/o/r/pull/77' if a[:2] == ('pr', 'create') else '[]')
+        publisher = mock.Mock()
+        publisher.publication.gh = gh
+        publisher.allowed_path.return_value = True
+        publisher.clean_main_tree.return_value = Path('arbol')
+        textos = mock.Mock(numero_pr=lambda url: int(url.rsplit('/', 1)[1]),
+                           regenerar_en_actions=lambda g, pr, **k: regenerated.append(pr))
+        modules = {'publish_reading_refresh': publisher, 'reading_texts': textos}
+        stats = dict.fromkeys(['formats_added', 'covers_replaced', 'synopses_added', 'ages_added', 'pvps_added'], 1)
+        with tempfile.TemporaryDirectory() as tmp, \
+                mock.patch.object(audit, 'LOCAL', Path(tmp)), \
+                mock.patch.object(audit, 'read_json', side_effect=lambda p, d=None: {'x': {}} if p == audit.RECORD else {'amazon_partner_tag': 't'}), \
+                mock.patch.object(audit.amazon_listados_aplicar, 'filas_locales', return_value={}), \
+                mock.patch.object(audit.amazon_listados_aplicar, 'arbol_local', return_value={}), \
+                mock.patch.object(audit, 'load_module', side_effect=lambda name, rel: modules[name]), \
+                mock.patch.object(audit, 'apply_records', return_value=stats), \
+                mock.patch.object(audit.git_estado, 'rutas', return_value=['data/reading-catalogue.json']), \
+                mock.patch.object(audit.git_estado, 'preparar'), \
+                mock.patch.object(audit.push_rama, 'empujar'), \
+                mock.patch.object(audit.gh_listas, 'lista', return_value=[]), \
+                mock.patch.object(audit, 'git'), \
+                mock.patch.object(audit.subprocess, 'run', side_effect=lambda cmd, **k: calls.append(cmd)):
+            self.assertTrue(audit.publish())
+        self.assertEqual(calls, [])
+        self.assertEqual(regenerated, [77])
+        publisher.run.assert_called_once()
 
 
 if __name__ == '__main__':

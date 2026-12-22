@@ -124,6 +124,26 @@ class FormatBoxTest(unittest.TestCase):
         self.assertEqual(m.amazon_destination(book), m.amazon_es(swept))
         self.assertEqual(m.primary_format(book), 'tapa-blanda')
 
+    def test_published_book_buys_a_format_amazon_sells_not_the_unpriced_edition(self):
+        # 21/12, David: la tapa dura de la edición solo la vendían terceros («1 opción a partir de…», sin precio de
+        # Amazon) y «Comprar en Amazon» llevaba a ella mientras la tarjeta enseñaba la tapa blanda con precio.
+        hard = URL.replace('B0TEST1234', '8427248423')
+        soft = URL.replace('B0TEST1234', '8427248431')
+        book = dict(BOOK, fecha_publicacion='2026-03-20', formato_edicion='tapa-dura', url_amazon_afiliada=hard,
+                    formatos_compra=[{'formato': 'tapa-dura', 'url': hard},
+                                     {'formato': 'tapa-blanda', 'url': soft, 'precio_centimos': 1990},
+                                     {'formato': 'ebook', 'url': URL, 'precio_centimos': 949}])
+        self.assertEqual(m.amazon_destination(book), m.amazon_es(soft))
+        self.assertEqual(m.primary_format(book), 'tapa-blanda')
+        # Solo el Kindle con precio: va al Kindle, no a la búsqueda del ISBN de la tapa dura.
+        only_kindle = dict(book, formatos_compra=[book['formatos_compra'][0], book['formatos_compra'][2]])
+        self.assertEqual(m.primary_format(only_kindle), 'ebook')
+        # En preventa el formato de la edición sin precio sigue siendo el destino (se reserva antes de tener precio).
+        self.assertEqual(m.primary_format(dict(book, fecha_publicacion='2999-01-01')), 'tapa-dura')
+        # Sin ningún precio, como antes: la edición.
+        unpriced = dict(book, formatos_compra=[{k: v for k, v in o.items() if k != 'precio_centimos'} for o in book['formatos_compra']])
+        self.assertEqual(m.primary_format(unpriced), 'tapa-dura')
+
     def test_book_without_amazon_formats_never_claims_they_do_not_exist(self):
         self.assertNotIn('is-missing', m.format_box({**BOOK, 'formatos_compra': []}))
         # «¡Ya es Navidad!»: tapa dura sin precio barrido. Su formato existe (es el ISBN); Kindle y audiolibro ofrecen

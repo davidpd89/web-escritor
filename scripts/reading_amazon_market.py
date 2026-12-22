@@ -24,7 +24,7 @@ RESOURCES=['itemInfo.title','itemInfo.byLineInfo','itemInfo.externalIds',
            'browseNodeInfo.browseNodes','browseNodeInfo.browseNodes.ancestor',
            # La cubierta viene en la misma respuesta: sin ella, 1398 libros seguían con la tipográfica (08/11).
            'images.primary.large']
-PRINT_FORMATS={'tapa-blanda','tapa-dura'}
+PRINT_FORMATS={'tapa-blanda','tapa-dura','bolsillo'}
 SALES_RANK_SOURCE='amazon_es_books'
 # Contrato con assets/reading-catalogue.js (validRank, 216 h): un puesto nunca vive más de 8 días.
 SALES_RANK_MAX_DAYS=8
@@ -37,7 +37,7 @@ PRICE_MIN_CENTS,PRICE_MAX_CENTS=100,100000
 # Un Kindle a 0,99 € es un precio de promoción real y se descartaba por «raro»: «El tao para ti» (11/12). Solo el digital.
 DIGITAL_PRICE_MIN_CENTS=99
 BINDINGS={'paperback':'tapa-blanda','tapa blanda':'tapa-blanda','mass market paperback':'tapa-blanda',
-          'libro de bolsillo':'tapa-blanda','hardcover':'tapa-dura','tapa dura':'tapa-dura',
+          'libro de bolsillo':'bolsillo','hardcover':'tapa-dura','tapa dura':'tapa-dura',
           'kindle':'ebook','formato kindle':'ebook','kindle edition':'ebook','version kindle':'ebook',
           'edicion kindle':'ebook','ebook kindle':'ebook','audio cd':'audiolibro','cd de audio':'audiolibro',
           'audible audiobook':'audiolibro','audiolibro de audible':'audiolibro','audiolibro':'audiolibro',
@@ -215,6 +215,28 @@ def same_work(title,canonical):
     return len(short)>=2 and short<=long_
 
 
+def other_title(title,canonical):
+    """Otro libro, no el mismo escrito de otra manera: las palabras del título (sin subtítulo, serie entre paréntesis ni
+    marcas de edición) no caben en las del libro ni al revés. La ficha de Amazon de «La madre» (Zavala) enlazaba como su
+    Kindle «MANO A MANO. MADRE ESPERANZA», del mismo autor; la web lo enseñaba con el precio leído en la página (21/12)."""
+    bare=lambda t:_title_words(re.sub(r'[\(\[][^\)\]]*[\)\]]',' ',t).split(':')[0])-EDITION_MARKS
+    short,long_=sorted((bare(title),bare(canonical)),key=len)
+    return bool(short) and not short<=long_
+
+
+def drop_foreign_asins(book,strays):
+    """Quita de formatos_compra los ASIN que la API dice que son otro libro y los apunta en asin_ajenos para que la
+    lectura de la ficha (apply_audit) no los vuelva a poner. Devuelve los formatos quitados."""
+    asins={s['asin'] for s in strays if s.get('libro_id')==book['id']}
+    if not asins:
+        return []
+    options=book.get('formatos_compra') or []
+    dropped=[o['formato'] for o in options if asin_from_url(o.get('url')) in asins]
+    book['formatos_compra']=[o for o in options if asin_from_url(o.get('url')) not in asins]
+    book['asin_ajenos']=sorted(set(book.get('asin_ajenos') or [])|asins)
+    return dropped
+
+
 def digital_title_matches(title,canonical):
     """Título de un Kindle o audiolibro (sin ISBN) frente al del libro: el mismo título con otra serie entre paréntesis,
     otro subtítulo o la puntuación cambiada («Mientras tanto... aquí estoy contigo.: Poemas…», «Generación inquilina: …
@@ -321,7 +343,23 @@ def amazon_list(value):
     return value if isinstance(value,list) else []
 
 
-def select_offers(book,payload,tag,now,mismatches=None,family=None):
+def relabel_pocket(book,asin):
+    """La tapa blanda guardada con el ASIN que Amazon vende como «Libro de bolsillo» pasa a bolsillo, salvo que el libro
+    ya tenga otro bolsillo: entonces se queda como estaba y el barrido la marca como formato discrepante."""
+    options=book.get('formatos_compra') or []
+    if any(o.get('formato')=='bolsillo' and asin_from_url(o.get('url'))!=asin for o in options):
+        return 'tapa-blanda'
+    for o in options:
+        if o.get('formato')=='tapa-blanda' and asin_from_url(o.get('url'))==asin:
+            o['formato']='bolsillo'
+    if book.get('formato_edicion')=='tapa-blanda' and asin_from_url(book.get('url_amazon_afiliada'))==asin:
+        book['formato_edicion']='bolsillo'
+    return 'bolsillo'
+
+
+def select_offers(book,payload,tag,now,mismatches=None,family=None,strays=None):
+    """Ofertas de la respuesta que son de este libro. `strays` recibe los ASIN guardados como formato del libro cuyo
+    título en la API es otro libro (other_title): el barrido los quita de la ficha y los deja para revisar."""
     if not re.fullmatch(r'[A-Za-z0-9-]+',tag):
         raise ValueError('Invalid partner tag')
     now=now.astimezone(timezone.utc)
@@ -336,6 +374,8 @@ def select_offers(book,payload,tag,now,mismatches=None,family=None):
     known=verified_formats(book)
     # Los hermanos que Amazon agrupa con la edición del libro (getVariations) son sus formatos: no se vuelve a juzgar su título.
     known={**(family or {}),**known}
+    # La edición propia (su ISBN-10 y el ASIN del enlace del libro) nunca es «otro libro».
+    own={isbn10(wanted),asin_from_url(book.get('url_amazon_afiliada'))}-{None,''}
     for item in amazon_list(container.get('items')):
         if not isinstance(item,dict):
             continue
@@ -368,6 +408,9 @@ def select_offers(book,payload,tag,now,mismatches=None,family=None):
             title_ok=relaxed=digital_title_matches(title,book['titulo'])
         if family and asin in family:
             title_ok=author_ok=True
+        if (strays is not None and not title_ok and asin in known and not isbn_match and asin not in own
+                and isinstance(title,str) and other_title(title,book['titulo'])):
+            strays.append({'libro_id':book['id'],'asin':asin,'formato':known[asin],'titulo_amazon':title[:120]})
         if not (title_ok and author_ok):
             continue
         # Con el EAN exacto el ASIN es esta edición: si Amazon la encuaderna con un nombre que no traducimos («Libro
@@ -375,7 +418,11 @@ def select_offers(book,payload,tag,now,mismatches=None,family=None):
         fmt=known.get(asin) or BINDINGS.get(binding) or (isbn_match and book.get('formato_edicion')) or None
         if fmt and foreign_edition(book,fmt,asin) and not isbn_match:
             continue  # Otra edición en la misma encuadernación: su precio no es el de esta.
-        if asin in known and BINDINGS.get(binding,fmt)!=fmt:
+        if asin in known and fmt=='tapa-blanda' and BINDINGS.get(binding)=='bolsillo':
+            # El bolsillo no es tapa blanda (David, 21/12): la edición guardada como tapa blanda que Amazon encuaderna
+            # como bolsillo pasa a bolsillo en la ficha, y su precio entra como bolsillo.
+            fmt=known[asin]=relabel_pocket(book,asin)
+        if asin in known and BINDINGS.get(binding,fmt)!=fmt and not (fmt=='bolsillo' and BINDINGS.get(binding)=='tapa-blanda'):
             # Amazon manda sobre el formato de su ASIN: un precio de tapa dura no se publica como tapa blanda.
             if mismatches is not None:
                 mismatches.append({'libro_id':book['id'],'asin':asin,'guardado':fmt,'amazon':BINDINGS[binding]})
@@ -681,6 +728,29 @@ def store_prices(book,offers,day):
     return added
 
 
+# Un precio en papel más de cuatro veces el PVP o el de otra edición en papel del mismo libro es de un vendedor externo
+# o de otra cosa: «Veinticuatro horas en la vida de una mujer», tapa dura a 312 € (21/12). No se publica y va a revisión.
+PRICE_OUTLIER_FACTOR=4
+PAPER_FORMATS=('tapa-blanda','tapa-dura','bolsillo')
+
+
+def drop_price_outliers(book):
+    """Quita el precio de los formatos en papel desorbitados frente al PVP o al formato en papel más barato del libro.
+    Devuelve [{formato, asin, precio_centimos, referencia_centimos}] para el informe de revisión."""
+    paper=[o for o in book.get('formatos_compra') or [] if o.get('formato') in PAPER_FORMATS and isinstance(o.get('precio_centimos'),int)]
+    out=[]
+    for option in paper:
+        others=[o['precio_centimos'] for o in paper if o is not option]+([book['pvp_centimos']] if isinstance(book.get('pvp_centimos'),int) else [])
+        reference=min((c for c in others if c>0),default=None)
+        if reference and option['precio_centimos']>PRICE_OUTLIER_FACTOR*reference:
+            out.append({'libro_id':book.get('id'),'formato':option['formato'],'asin':asin_from_url(option.get('url')),
+                        'precio_centimos':option['precio_centimos'],'referencia_centimos':reference})
+    for row in out:
+        option=next(o for o in paper if o['formato']==row['formato'])
+        option.pop('precio_centimos',None); option.pop('precio_referencia_centimos',None)
+    return out
+
+
 def print_prices(book):
     """PVP y precios en papel: Amazon da el de la versión impresa como savingBasis de los ebooks."""
     out={book.get('pvp_centimos')}
@@ -701,7 +771,10 @@ def price_drop(current,offer,day):
     current.pop('precio_anterior_centimos',None); current.pop('bajada_fecha',None)  # legacy fields
 
 
-FORMAT_ORDER=('tapa-blanda','tapa-dura','ebook','audiolibro')
+# «Bolsillo» es otra edición en tapa blanda que Amazon ofrece en el selector de la ficha: se enseña como un formato más
+# con su precio (David, 21/12). No cuenta para dar por buscados los formatos (DISCOVERY_FORMATS): muchos libros no lo tienen.
+FORMAT_ORDER=('tapa-blanda','tapa-dura','bolsillo','ebook','audiolibro')
+DISCOVERY_FORMATS=('tapa-blanda','tapa-dura','ebook','audiolibro')
 # Kindle/audiobook editions often appear months after the print one: look again
 # after this long, so books without a digital edition do not spend quota nightly.
 REDISCOVER_AFTER=timedelta(days=90)
@@ -743,7 +816,7 @@ def discovery_reason(book,now):
     formats={o['formato'] for o in book.get('formatos_compra',[])}
     # Los cuatro formatos, no solo los digitales: con Kindle y audiolibro, la otra edición en papel (tapa dura o blanda,
     # otro ASIN) no se buscaba nunca; 681 libros publicados estaban así (16/12). getVariations la trae con la misma petición.
-    if set(FORMAT_ORDER)<=formats:
+    if set(DISCOVERY_FORMATS)<=formats:
         return None
     searched=book.get('formatos_amazon_buscados')
     if not searched:
@@ -812,9 +885,53 @@ SWATCHES={'KINDLE':'ebook','AUDIO_DOWNLOAD':'audiolibro','AUDIOBOOK':'audiolibro
 PAGE_REDISCOVER_AFTER=timedelta(days=30)
 
 
+# Bloque que deja scripts/amazon_edge.py al final del HTML: lo que el navegador pintó (selector de formatos con ASIN y
+# precio, detalles, más vendidos, migas, precios de Audible). Sin él (HTML de urllib) los lectores siguen como antes.
+EDGE_EXTRACT=re.compile(r'<script type="application/json" id="edge-extract">(.*?)</script>',re.S)
+
+
+def edge_extract(document):
+    m=EDGE_EXTRACT.search(document or '')
+    if not m:
+        return {}
+    try:
+        data=json.loads(m.group(1))
+    except ValueError:
+        return {}
+    return data if isinstance(data,dict) else {}
+
+
+def euros_cents(text):
+    """'19,90€', '1.234,56 €' -> céntimos; None si no es un precio."""
+    m=re.search(r'(\d{1,3}(?:\.\d{3})+|\d+),(\d{2})',text or '')
+    return int(m.group(1).replace('.',''))*100+int(m.group(2)) if m else None
+
+
+def edge_format(nombre):
+    return BINDINGS.get(key(nombre or ''))
+
+
+# El CD de audio no es el audiolibro que enlazamos (Audible); «Libro de bolsillo» es su propio formato (bolsillo), nunca
+# la tapa blanda.
+EDGE_SKIP={'cd de audio','audio cd'}
+POCKET='libro de bolsillo'
+
+
+def edge_formats(document):
+    """Opciones del selector pintado, la seleccionada primero y el bolsillo al final: [(formato, item)]."""
+    items=[i for i in edge_extract(document).get('formatos') or [] if isinstance(i,dict) and isinstance(i.get('asin'),str)]
+    items.sort(key=lambda i:(not i.get('seleccionado'),key(i.get('nombre') or '')==POCKET))
+    return [(fmt,i) for i in items if key(i.get('nombre') or '') not in EDGE_SKIP and (fmt:=edge_format(i.get('nombre')))]
+
+
 def swatch_formats(document,asin):
     """{formato: ASIN} from a product page; the selected swatch is the page's own ASIN."""
     found={}
+    for fmt,item in edge_formats(document):
+        if fmt not in found:
+            found[fmt]=asin if item.get('seleccionado') else item['asin']
+    if found:
+        return found
     for m in re.finditer(r'id="tmm-grid-swatch-([A-Z_]+)"(.*?)(?=id="tmm-grid-swatch-|</ul>)',document,re.S):
         fmt=SWATCHES.get(m.group(1))
         if not fmt or fmt in found:
@@ -1170,14 +1287,39 @@ def page_rating(document):
     return {'puntuacion':value,'numero_valoraciones':total} if 1<=value<=5 and total>0 else None
 
 
+# Versión del extractor de sinopsis: lo leído con otra versión se vuelve a leer y nunca se aplica (la v1 guardaba el
+# carrusel de detalles cuando la ficha no tenía descripción).
+SINOPSIS_V=2
+DIV_TAG=re.compile(r'<(/?)div\b[^>]*?(/?)>',re.I)
+
+
+def element_inner(document,element_id):
+    """HTML de dentro del <div id=element_id>, cortado en SU cierre (cuenta el anidamiento); '' si no está.
+    Cortar en «el siguiente cierre que aparezca» se tragaba lo que venía después cuando el bloque estaba vacío: con
+    una ficha sin descripción, la sinopsis guardada era el carrusel de detalles («Informar de un problema…», 15 de
+    28 registros del 21/12)."""
+    start=re.search(r'<div\b[^>]*\bid="'+re.escape(element_id)+r'"[^>]*>',document)
+    if not start:
+        return ''
+    depth=1
+    for tag in DIV_TAG.finditer(document,start.end()):
+        if tag.group(2):
+            continue
+        depth+=-1 if tag.group(1) else 1
+        if not depth:
+            return document[start.end():tag.start()]
+    return ''  # sin cierre: página cortada, mejor nada que lo que siga
+
+
 def page_synopsis(document):
     """Descripción del libro en la ficha (`bookDescription_feature_div`), en párrafos de texto plano; '' si no hay.
     Las altas que llegan por la API de Amazon no traen sinopsis (Creators no la devuelve) y la ficha sí."""
-    block=re.search(r'id="bookDescription_feature_div"(.*?)(?:<div class="a-expander-header|</noscript>|id="detailBullets)',document,re.S)
+    block=element_inner(document,'bookDescription_feature_div')
     if not block:
         return ''
-    body=re.sub(r'(?is)<(script|style)\b.*?</\1>','',block.group(1))
-    body=re.sub(r'(?i)<br\s*/?>|</p>|</div>','\n\n',body.split('>',1)[-1])
+    block=block.split('<div class="a-expander-header',1)[0]
+    body=re.sub(r'(?is)<(script|style|noscript)\b.*?</\1>','',block)
+    body=re.sub(r'(?i)<br\s*/?>|</p>|</div>','\n\n',body)
     paragraphs=[' '.join(html.unescape(re.sub(r'<[^>]+>',' ',part)).split()) for part in body.split('\n\n')]
     return '\n\n'.join(p for p in paragraphs if p)
 
@@ -1208,7 +1350,7 @@ def audit_book(book,fetch,day):
         return {**record,'estado':'sin_ficha' if exc.code==404 else f'http_{exc.code}'}
     except (OSError,ValueError):
         return {**record,'estado':'error'}
-    if ('captcha' in document.lower() or 'bm-verify' in document) and 'tmm-grid-swatch' not in document and 'landingImage' not in document:
+    if page_is_captcha(document):
         return None
     if not verified_formats(book) and not title_matches(re.sub(r'\s*[\(\[].*?[\)\]]','',page_title(document)),book.get('titulo','')):
         # El ISBN-10 no siempre lleva a la misma obra: sin título coincidente no se añade nada.
@@ -1216,13 +1358,120 @@ def audit_book(book,fetch,day):
     amazon=swatch_formats(document,asin)
     if not amazon and book.get('formato_edicion') in FORMAT_ORDER:
         amazon={book['formato_edicion']:asin}  # ficha de un solo formato, sin selector
-    record['amazon']={f:amazon[f] for f in FORMAT_ORDER if f in amazon}
+    record['amazon']={f:amazon[f] for f in DISCOVERY_FORMATS if f in amazon}
     record['faltan']=[f for f in record['amazon'] if f not in shown]
     record['sin_confirmar']=[f for f in shown if f not in record['amazon']]
     rating=page_rating(document)
     synopsis=page_synopsis(document)  # '' también se guarda: la ficha ya se miró y no tiene descripción
+    ficha=page_ficha(document)
+    # 22/12: las fichas de un solo formato no pintan selector y su precio solo está en la caja de compra; 61 de 70
+    # fichas leídas ese día quedaban sin ningún precio. La caja es el precio de la propia ficha (la del ASIN abierto).
+    own=next((f for f,a in record['amazon'].items() if a==asin and f!='audiolibro'),None)
+    caja=edge_extract(document).get('precio')
+    buybox=euros_cents(caja) if isinstance(caja,str) else None
+    if own and buybox and 50<=buybox<=50000 and own not in ficha.get('precios',{}):
+        ficha.setdefault('precios',{})[own]=buybox
+    if ficha and record['amazon'].get('audiolibro'):
+        audible=audible_public_price(fetch,record['amazon']['audiolibro'],ficha.get('precios',{}).get('audiolibro_socio'))
+        if audible:
+            ficha.setdefault('precios',{})['audiolibro']=audible
     return {**record,'estado':'ok','portada_amazon':page_cover_url(document),**({'valoracion':rating} if rating else {}),
-            'sinopsis_amazon':synopsis}
+            'sinopsis_amazon':synopsis,'sinopsis_v':SINOPSIS_V,**({'ficha':ficha} if ficha else {})}
+
+
+def page_is_captcha(document):
+    edge=edge_extract(document)
+    if edge:
+        return bool(edge.get('captcha'))
+    return ('captcha' in document.lower() or 'bm-verify' in document) and 'tmm-grid-swatch' not in document and 'landingImage' not in document
+
+
+def audible_public_price(fetch,asin,member=None):
+    """Precio de compra sin suscripción de un audiolibro de Audible, de su propia ficha (pinta socio y compra; el de
+    compra es el mayor). None si la ficha no se lee o solo muestra el de socio: nunca se publica el de socio."""
+    try:
+        document=fetch(f'https://www.amazon.es/dp/{asin}')
+    except (OSError,ValueError):
+        return None
+    prices=[c for c in (euros_cents(p) for p in edge_extract(document).get('precios_audible') or []) if c]
+    if not prices or (len(prices)==1 and prices[0]==member):
+        return None
+    return max(prices)
+
+
+SPANISH_MONTHS=('enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre')
+AGE_RANGE=re.compile(r'(\d{1,2})\s*(años|meses)?\s*(?:-|–|a)\s*(\d{1,2})\s*(años|meses)',re.I)
+AGE_FROM=re.compile(r'(?:a partir de|desde(?: los)?|m[aá]s de)\s*(\d{1,2})\s*(años|meses)|(\d{1,2})\s*(años|meses)\s*(?:y m[aá]s|o m[aá]s|\+)',re.I)
+
+
+def spanish_date(text):
+    m=re.search(r'(\d{1,2})\s+(?:de\s+)?([a-záéíóú]+)\s+(?:de\s+)?(\d{4})',(text or '').lower())
+    if not m or m.group(2) not in SPANISH_MONTHS:
+        return None
+    try:
+        return date(int(m.group(3)),SPANISH_MONTHS.index(m.group(2))+1,int(m.group(1))).isoformat()
+    except ValueError:
+        return None
+
+
+def reading_age(text):
+    """'Edad sugerida por los clientes: A partir de 16 años' -> {'texto','min','max','fuente'} en años (meses / 12)."""
+    raw=' '.join((text or '').split())
+    if not raw:
+        return None
+    age={'texto':raw,'min':None,'max':None,'fuente':'clientes' if 'clientes' in raw.lower() else 'editorial'}
+    years=lambda n,unit:int(n)//12 if unit.lower()=='meses' else int(n)
+    if (m:=AGE_RANGE.search(raw)):
+        age['min'],age['max']=years(m.group(1),m.group(2) or m.group(4)),years(m.group(3),m.group(4))  # «18 meses a 3 años»
+    elif (m:=AGE_FROM.search(raw)):
+        n,unit=(m.group(1),m.group(2)) if m.group(1) else (m.group(3),m.group(4))
+        age['min']=years(n,unit)
+    return age
+
+
+def page_ficha(document):
+    """Lo que la ficha pintada dice del libro y la API no da: edad, páginas, fecha, editorial, saga, puestos en los más
+    vendidos por categoría, migas y precio de cada formato (el de socio de Audible aparte). {} sin bloque del Edge."""
+    data=edge_extract(document)
+    if not data:
+        return {}
+    details={k:v for k,v in (data.get('detalles') or {}).items() if isinstance(k,str) and isinstance(v,str)}
+    ficha={}
+    if (age:=next((v for k,v in details.items() if 'edad' in k.lower()),None)) and (parsed:=reading_age(age)):
+        ficha['edad']=parsed
+    pages=details.get('Longitud de impresión') or details.get('Número de páginas') or ''
+    if (m:=re.search(r'(\d[\d.]*)\s*p[aá]ginas',pages)):
+        ficha['paginas']=int(m.group(1).replace('.',''))
+    if (published:=spanish_date(details.get('Fecha de publicación'))):
+        ficha['fecha_publicacion']=published
+    if details.get('Editorial'):
+        ficha['editorial']=re.sub(r'\s*[;(].*$','',details['Editorial']).strip()
+    for label,value in details.items():
+        if (m:=re.fullmatch(r'Libro (\d+) de (\d+)',label.strip())):
+            ficha['saga']={'nombre':value,'numero':int(m.group(1)),'total':int(m.group(2))}
+            break
+    ranks=[{'puesto':r['puesto'],'categoria':r['categoria']} for r in data.get('mas_vendidos') or []
+           if isinstance(r,dict) and isinstance(r.get('puesto'),int) and isinstance(r.get('categoria'),str)]
+    if ranks:
+        ficha['mas_vendidos']=ranks
+    if (crumbs:=[c for c in data.get('migas') or [] if isinstance(c,str)]):
+        ficha['migas']=crumbs
+    if (pvp:=euros_cents(data.get('pvp') if isinstance(data.get('pvp'),str) else None)) and 100<=pvp<=20000:
+        ficha['pvp_centimos']=pvp
+    prices={}
+    for fmt,item in edge_formats(document):
+        cents=euros_cents(item.get('precio'))
+        if not cents:
+            continue
+        if fmt=='audiolibro' and item.get('socio'):
+            prices.setdefault('audiolibro_socio',cents)
+        elif key(item.get('nombre') or '')==POCKET and not item.get('seleccionado'):
+            ficha.setdefault('bolsillo',{'asin':item['asin'],'precio_centimos':cents})
+        else:
+            prices.setdefault(fmt,cents)
+    if prices:
+        ficha['precios']=prices
+    return ficha
 
 
 def apply_audit(book,record,tag):
@@ -1232,13 +1481,28 @@ def apply_audit(book,record,tag):
     options=book.setdefault('formatos_compra',[])
     have={o['formato'] for o in options}
     known=set(verified_formats(book))
+    # ASIN que el barrido de la API vio como otro libro (drop_foreign_asins): la ficha no vuelve a meterlos.
+    foreign=set(book.get('asin_ajenos') or ())
+    pocket=(record.get('ficha') or {}).get('bolsillo') or {}
+    found_formats=dict(record['amazon'])
+    if isinstance(pocket.get('asin'),str) and re.fullmatch(r'[A-Z0-9]{10}',pocket['asin']):
+        found_formats.setdefault('bolsillo',pocket['asin'])
     added=0
-    for fmt,found in record['amazon'].items():
-        if fmt in have or found in known or foreign_edition(book,fmt,found):
+    for fmt,found in found_formats.items():
+        if fmt in have or found in known or found in foreign or foreign_edition(book,fmt,found):
             continue
         options.append({'formato':fmt,'url':f'https://www.amazon.es/dp/{found}?tag={tag}',
                         'fuente_url':f'https://www.amazon.es/dp/{found}','fecha_verificacion':record['fecha']})
         added+=1
+    # Precio leído en la ficha (el público de Audible, no el de socio) solo donde la web no tiene ninguno: el barrido
+    # de la API sigue mandando, pero a Audible la API casi nunca le da precio público.
+    prices=dict((record.get('ficha') or {}).get('precios') or {})
+    if isinstance(pocket.get('precio_centimos'),int):
+        prices.setdefault('bolsillo',pocket['precio_centimos'])
+    for option in options:
+        cents=prices.get(option['formato'])
+        if isinstance(cents,int) and cents>0 and not option.get('precio_centimos'):
+            option.update(precio_centimos=cents,fecha_verificacion=record['fecha'])
     options.sort(key=lambda o:FORMAT_ORDER.index(o['formato']))
     book['formatos_pagina_buscados']=record['fecha']
     return added
@@ -1429,7 +1693,7 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
         # Relleno por cambio de método: solo mientras quede tiempo de la ventana (BACKFILL_MINUTES); lo demás vuelve mañana.
         backfill={b['id'] for b in queue if discovery_reason(b,now)=='metodo' and b['id'] not in taken}
         due+=[b for b in queue if b['id'] not in taken]
-    stats={'attempted':0,'updated':0,'prices':0,'requests':0,'formats_added':0,'failures':[],'sin_oferta':[],'errores_amazon':{},'formato_discrepante':[],'portadas_api':0}
+    stats={'attempted':0,'updated':0,'prices':0,'requests':0,'formats_added':0,'failures':[],'sin_oferta':[],'errores_amazon':{},'formato_discrepante':[],'formato_ajeno':[],'precio_raro':[],'portadas_api':0}
     answers={}
     covers={}
     ranks={}
@@ -1455,6 +1719,8 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
 
     kids=set()
     broken=set()
+    # ASIN guardados que la API da como otro libro: se quitan al guardar el libro y quedan en el informe para revisar.
+    strays=[]
     # Un dato raro en la respuesta de un libro (tipo cambiado, campo que falta) aparta ese libro, no el barrido: solo
     # una llamada que falla (ask) es el proveedor caído. Sin fecha de revisión, el libro vuelve mañana (R2-02 GPT, 26/11).
     DATA_ERRORS=(AttributeError,IndexError,KeyError,TypeError,ValueError,InvalidOperation)
@@ -1471,7 +1737,7 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
         answers.setdefault(book['id'],[]).append(payload)
         if family:
             # Los formatos hermanos solo aportan sus ofertas: su cubierta, público y puesto no son los de la edición.
-            for offer in select_offers(book,payload,tag,now,stats['formato_discrepante'],family):
+            for offer in select_offers(book,payload,tag,now,stats['formato_discrepante'],family,strays):
                 best=found.get(offer['formato'])
                 if not best or best['precio_centimos']>offer['precio_centimos']:
                     found[offer['formato']]=offer
@@ -1490,7 +1756,7 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
         rank=item_sales_rank(book,payload)
         if rank and (book['id'] not in ranks or rank<ranks[book['id']]):
             ranks[book['id']]=rank
-        for offer in select_offers(book,payload,tag,now,stats['formato_discrepante']):
+        for offer in select_offers(book,payload,tag,now,stats['formato_discrepante'],strays=strays):
             best=found.get(offer['formato'])
             if not best or best['precio_centimos']>offer['precio_centimos']:
                 found[offer['formato']]=offer
@@ -1572,14 +1838,18 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
             # Cada libro se guarda entero o no se guarda: un fallo a medias no deja precios sin fecha ni tumba el grupo.
             candidate=copy.deepcopy(book)
             try:
+                dropped=drop_foreign_asins(candidate,strays)
                 added=store_prices(candidate,found[book['id']].values(),day)
                 added+=add_unpriced_digital(candidate,unpriced.get(book['id']),tag,day)
+                outliers=drop_price_outliers(candidate)
                 candidate['precios_amazon_revision']=day
             except DATA_ERRORS as exc:
                 stats['failures'].append({'book_id':book['id'],'error':f'guardar: {type(exc).__name__}: {exc}'[:140]})
                 continue
             book.clear()
             book.update(candidate)
+            stats['formato_ajeno']+=[s for s in strays if s['libro_id']==book['id'] and s['formato'] in dropped]
+            stats['precio_raro']+=outliers
             stats['formats_added']+=added
             stats['updated']+=1
             stats['prices']+=len(found[book['id']])

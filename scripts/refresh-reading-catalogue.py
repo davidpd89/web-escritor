@@ -509,6 +509,30 @@ def anunciar_barrido_vencido(origen):
           'de respaldo de precios y portadas).', flush=True)
 
 
+def motivo_para_consultar(origen, altas, ahora):
+    """¿Por qué una carga que reanuda datos guardados debe consultar igualmente las fuentes? None = no hace falta.
+
+    Reanudar sin consultar solo ahorra repetir el trabajo de la misma noche. Del 14 al 19/12/2026 cada carga de
+    respaldo recuperó un punto de guardado del día anterior con 0 libros nuevos, lo publicó «sin nueva consulta» y
+    la noche terminó sin altas: seis días sin novedades en un portal de novedades. Se consulta si el barrido de
+    precios está vencido, si lo reanudado no trae altas o si es de otro día (Madrid) que el de la carga."""
+    if barrido_vencido(ultimo_barrido(), ahora):
+        return 'barrido de precios vencido'
+    if not altas:
+        return 'sin altas'
+    dia = re.search(r'\d{4}-\d{2}-\d{2}', origen or '')
+    hoy = _instante(ahora).astimezone(ZoneInfo('Europe/Madrid')).date().isoformat()
+    if not dia or dia.group(0) != hoy:
+        return f'de otro día ({dia.group(0) if dia else "sin fecha"}, hoy {hoy})'
+    return None
+
+
+def anunciar_consulta(origen, motivo):
+    if motivo == 'barrido de precios vencido':
+        return anunciar_barrido_vencido(origen)
+    print(f'::notice::Los datos de {origen} se reanudan y además se consultan las fuentes: {motivo}.', flush=True)
+
+
 def unir_heredado(report, heredado):
     """Informe de una carga que consulta sobre datos reanudados: sus altas se suman a las de la consulta."""
     heredadas = list(heredado['new_books'])
@@ -558,13 +582,14 @@ def refresh(*, publish=False):
             report_skipped(current, skipped)
             if carried is not None:
                 print(f'Datos de #{replaced} trasladados a main sin nueva consulta: {len(carried)} libros nuevos', flush=True)
-                if not barrido_vencido(ultimo_barrido(), ahora_utc()):
+                motivo = motivo_para_consultar(current, carried, ahora_utc())
+                if not motivo:
                     chain_report(len(carried), trasladada_de=current, new_books=carried)
                     return publicar_recuperado({'new_books': carried, 'updated_books': [], 'stats': {}},
                                                replaced=replaced, source=current)
                 # Reanudar evita repetir trabajo del mismo día, no dejar los precios en el de ayer (13→17/12).
                 heredado = {'new_books': carried, 'replaced': replaced, 'source': current}
-                anunciar_barrido_vencido(current)
+                anunciar_consulta(current, motivo)
             elif replaced is not None:
                 publisher.close_proposal(replaced, 'Sus datos fuente ya están en main (o main ganó en los mismos libros). Se conserva '
                                          'esta propuesta y su rama como referencia; el escritor vuelve a consultar las fuentes.')
@@ -589,9 +614,10 @@ def refresh(*, publish=False):
                 drop_checkpoint(saved)
                 continue
             print(f'Datos de {saved} recuperados sin nueva consulta: {len(carried)} libros nuevos', flush=True)
-            if barrido_vencido(ultimo_barrido(), ahora_utc()):
+            motivo = motivo_para_consultar(saved, carried, ahora_utc())
+            if motivo:
                 heredado = {'new_books': carried, 'consumed': saved}
-                anunciar_barrido_vencido(saved)
+                anunciar_consulta(saved, motivo)
                 break
             # La cadena nocturna lee el informe: un lote recuperado también encadena el siguiente.
             chain_report(len(carried), consumed=saved, recuperado_de=saved, new_books=carried)
@@ -916,6 +942,10 @@ def autores_refresh():
         stats['fotos_wikipedia'] = author_photos.run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
     except Exception as exc:  # Wikipedia caída no deshace lo casado en Wikidata
         print(f'::warning::Fotos por Wikipedia fallidas: {type(exc).__name__}: {exc}', flush=True)
+    try:  # los que siguen sin foto: la de su página de autor en Amazon (la localizó el lector de autores)
+        stats['fotos_amazon'] = author_photos.amazon_run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
+    except Exception as exc:  # catalogo-estado ilegible no deshace lo anterior
+        print(f'::warning::Fotos de Amazon fallidas: {type(exc).__name__}: {exc}', flush=True)
     print('Autores: ' + json.dumps(stats, ensure_ascii=True), flush=True)
     write_if_changed(ROOT / '.ci/reading-intake/autores-report.json', stats)
     try:

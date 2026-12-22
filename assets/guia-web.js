@@ -54,8 +54,7 @@
         ['#catalogue-refine', 'Afina la búsqueda', '¿Buscas novela negra en bolsillo por menos de 10 €? Marca tipo, género, formato y precio a la vez: se suman.'],
         // En móvil los filtros van plegados en un cajón: el paso señala el botón que lo abre (en escritorio no se ve y se salta).
         ['[data-catalogue-refine-toggle]', 'Filtros', 'Toca aquí para elegir tipo, género, formato y precio. Puedes marcar varios a la vez.'],
-        // Secciones aparte (20/12): solo si el bloque está a la vista (en móvil va dentro del cajón y se salta).
-        ['[data-catalogue-apart-options]', 'Secciones aparte', 'Manuales, economía y derecho, religión, infantil, juvenil y cómic no salen en la lista general. Marca una para ver solo esa sección: la web lo recuerda la próxima vez.'],
+        ['[data-catalogue-show-only]', 'Solo mostrar', 'Marca cómic, infantil, juvenil, religión o manuales para ver solo eso. Puedes marcar varias: se suman.'],
         ['[data-panel-section="precio"]', 'Precio', 'Pon cuánto quieres gastar como máximo (o como mínimo) y la lista se ajusta sola.'],
         ['[data-catalogue-views]', 'Próximamente, Kindle y audiolibros', 'Activa «Incluir próximamente» para ver también los libros que aún no han salido. Kindle y Audiolibros abren las páginas de cada formato.'],
         ['[data-catalogue-count]', 'Resultados', 'Cuántos libros quedan con tus filtros. Copia la dirección de la página y quien la abra verá la misma búsqueda.'],
@@ -86,10 +85,13 @@
       id: 'genero',
       ruta: /^\/recomendaciones\/generos\/[^/]+\/?$/,
       pasos: [
-        ['header.catalogue-author-hero', 'Este género', 'Qué tiene este género y cuántos libros suyos hay.'],
+        // Desde el 21/12 la página de cada género es el catálogo con el género ya marcado y lo editorial debajo.
+        ['[data-filter="q"]', 'Busca en este género', 'Escribe un título o un autor: la lista ya está filtrada por este género.'],
+        ['#catalogue-refine', 'Afina la búsqueda', 'El género ya está marcado. Añade formato, precio u otro género y se suman.'],
+        ['[data-catalogue-refine-toggle]', 'Filtros', 'Toca aquí para añadir formato, precio u otro género al que ya está marcado.'],
+        ['[data-catalogue-count]', 'Resultados', 'Cuántos libros del género quedan con tus filtros, de lo más nuevo a lo más antiguo.'],
+        ['section[aria-labelledby="genre-start"]', 'Por dónde empezar', 'Si el género es nuevo para ti, empieza por uno de estos.'],
         ['section[aria-labelledby="genre-upcoming"]', 'Próximos lanzamientos', 'Lo que sale pronto, empezando por lo más cercano. Útil para reservar.'],
-        ['section[aria-labelledby="genre-recent"]', 'Novedades', 'Lo que acaba de llegar a las librerías.'],
-        ['section[aria-labelledby="genre-latest"]', 'Más libros', 'Más libros del género, de los más nuevos a los más antiguos.'],
         ['section[aria-labelledby="genre-faq"]', 'Preguntas frecuentes', 'Dudas típicas sobre el género, resueltas en una línea.'],
       ],
     },
@@ -380,9 +382,24 @@
       disableActiveInteraction: true,
       // Solo cuenta como vista si se llegó al último paso; cerrarla antes (Escape, ×) solo la aplaza en la sesión.
       onHighlighted: (_el, _paso, { driver: d }) => { completa = completa || d.isLastStep(); },
+      // «No volver a mostrar» dentro de la propia guía (David, 21/12): cuando se abre sola en la primera visita no
+      // había aviso con «No volver a ofrecer», y la única salida era pasarla o cerrarla. Apaga la guía en toda la web.
+      onPopoverRender: (popover, { driver: d }) => {
+        const nunca = document.createElement('button');
+        nunca.type = 'button';
+        nunca.className = 'dp-guia-nunca';
+        nunca.textContent = 'No volver a mostrar';
+        nunca.addEventListener('click', () => {
+          guardar({ todo: 'no' });
+          if (boton) boton.hidden = true;
+          d.destroy();
+        });
+        popover.wrapper.append(nunca);
+      },
       onDestroyed: () => {
         activa = null;
-        if (completa && !cierrePorCorte) guardar({ [zona.id]: 'visto' });
+        if (leer().todo === 'no') boton?.remove();
+        else if (completa && !cierrePorCorte) guardar({ [zona.id]: 'visto' });
         else aplazarEnSesion();
         // main no siempre es enfocable: si el foco anterior ya no está, vuelve al botón de la guía.
         const destino = previo && previo.isConnected && visible(previo) ? previo : boton;

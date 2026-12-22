@@ -498,8 +498,21 @@ class QuarantineTest(unittest.TestCase):
         borrador = dict(vacio, id='isbn-3', estado='borrador')
         limpio = dict(vacio, id='isbn-4', titulo='Un título legible')
         flagged = q.preflagged([vacio, intacto, borrador, limpio], {'libros': [intacto]})
-        self.assertEqual(list(flagged), ['isbn-1'])
+        # 21/12 (run 50700247959): el intacto también; el contrato lo retiraba igual una vuelta después.
+        self.assertEqual(list(flagged), ['isbn-1', 'isbn-2'])
         self.assertIn('titulo_vacio', flagged['isbn-1'])
+
+    def test_per_book_rule_retires_an_intact_published_book_even_beside_a_changed_one(self):
+        # Un contrato de recuento perdona a los intactos si hay un cambiado; una regla por libro (preflagged) no.
+        data = clone(DATA)
+        intacto = data['libros'][0]['id']
+        alta = clone(data['libros'][0])
+        alta['id'] = 'alta-de-prueba-por-libro'
+        data['libros'].append(alta)
+        clean, out = q.isolate(data, ROOT, DATA, flagged={alta['id']: 'recuento'},
+                               por_libro={intacto: 'reparar_en_origen titulo_vacio: x'})
+        self.assertEqual(sorted(h['libro']['id'] for h in out), sorted([intacto, alta['id']]))
+        self.assertEqual(next(b for b in clean['libros'] if b['id'] == intacto)['estado'], 'borrador')
 
     def test_shouted_title_is_repaired_as_the_page_shows_it(self):
         """isbn-9791399183504 (21/11): «(NOVELA HISTORICA Y AVENTURAS)» en mayúsculas se tomaba por un apellido seguido

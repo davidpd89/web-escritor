@@ -1,0 +1,42 @@
+// Extractor de la ficha /dp/ de amazon.es en el navegador (scripts/amazon_edge.py lo evalúa tras cargar la página).
+// Devuelve un JSON con lo que se lee del DOM ya pintado: formatos del selector con su ASIN y precio, detalles
+// (edad, páginas, editorial, fecha, saga), clasificación en los más vendidos por categoría, migas y el precio de
+// compra de Audible. Un solo sitio para los selectores: si Amazon cambia la maqueta, se cambia aquí.
+(() => {
+  const T = s => (s || '').replace(/[\u200e\u200f\u00a0]/g, ' ').replace(/\s+/g, ' ').trim();
+  const q = s => document.querySelector(s);
+  const formatos = [...document.querySelectorAll('#inline-twister-row-media_format li[data-asin], #tmmSwatches li')].map(li => {
+    const asin = li.getAttribute('data-asin') || (li.querySelector('a[href*="/dp/"]')?.getAttribute('href') || '').match(/\/dp\/([A-Z0-9]{10})/)?.[1] || null;
+    const nombre = T(li.querySelector('.swatch-title-text, .slot-title, a span')?.innerText) || T(li.innerText).split(' ')[0];
+    const texto = T(li.innerText);
+    const precio = T(li.querySelector('.apex-pricetopay-value [aria-hidden="true"], .a-color-price, .slot-price')?.innerText) || null;
+    return { nombre, asin, precio, socio: /suscripci/i.test(texto), seleccionado: li.getAttribute('data-initiallyselected') === 'true' || /\bselected\b/.test(li.className), texto: texto.slice(0, 160) };
+  }).filter(f => f.asin);
+  const detalles = {};
+  document.querySelectorAll('#detailBullets_feature_div li').forEach(li => {
+    const t = T(li.innerText); const m = t.match(/^([^:]{2,60}?)\s*:\s*(.+)$/); if (m && !(m[1] in detalles)) detalles[m[1]] = m[2];
+  });
+  document.querySelectorAll('[id^="rpi-attribute-"]').forEach(d => {
+    const l = T(d.querySelector('.rpi-attribute-label')?.innerText), v = T(d.querySelector('.rpi-attribute-value')?.innerText);
+    if (l && v && !(l in detalles)) detalles[l] = v;
+  });
+  const bloque = [...document.querySelectorAll('#detailBulletsWrapper_feature_div li, #productDetails_detailBullets_sections1 tr')]
+    .map(e => T(e.innerText)).find(t => /más vendidos/i.test(t)) || '';
+  const mas_vendidos = [...bloque.matchAll(/n\.?º\s*([\d.]+)\s+en\s+(.+?)(?=\s*\(|\s+n\.?º|$)/g)]
+    .map(m => ({ puesto: Number(m[1].replace(/\./g, '')), categoria: T(m[2]) }));
+  const migas = [...document.querySelectorAll('#wayfinding-breadcrumbs_feature_div li a')].map(a => T(a.innerText)).filter(Boolean);
+  const pagina = T(document.title);
+  // PVP: «Precio recomendado: 20,95 €» del bloque de precio (la ley del libro lo fija; Amazon lo enseña al rebajar).
+  const pvp = (T(q('#corePriceDisplay_desktop_feature_div, #corePrice_feature_div, #apex_desktop')?.innerText)
+    .match(/Precio recomendado:?\s*([\d.]+,\d{2})\s*€/) || [])[1] || null;
+  return JSON.stringify({
+    url: location.href, titulo_pagina: pagina, titulo: T(q('#productTitle')?.innerText),
+    no_encontrada: /no encontrada|Page Not Found|perro/i.test(pagina) && !q('#productTitle'),
+    captcha: !!q('form[action*="validateCaptcha"], #captchacharacters'),
+    formatos, detalles, mas_vendidos, migas, pvp,
+    precio: T(q('#corePriceDisplay_desktop_feature_div .apex-pricetopay-value [aria-hidden="true"]')?.textContent) ||
+      T(q('#corePriceDisplay_desktop_feature_div .a-price .a-offscreen')?.textContent) || null,
+    // Audible pinta el de socio y el de compra; el de socio es siempre el menor (lo elige reading_amazon_market).
+    precios_audible: [...document.querySelectorAll('.adbl_bb_pay_price .a-offscreen')].map(e => T(e.textContent)).filter(Boolean),
+  });
+})()

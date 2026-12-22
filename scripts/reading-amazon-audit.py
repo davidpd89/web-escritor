@@ -9,7 +9,6 @@
 Sin cupo de libros: el ritmo lo marca la pausa entre fichas y, si Amazon pide captcha, una espera creciente.
 """
 import argparse
-import os
 import importlib.util
 import json
 import subprocess
@@ -24,7 +23,8 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import git_estado  # noqa: E402
 import gh_listas  # noqa: E402
 import push_rama  # noqa: E402
-from reading_amazon_market import audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, replace_cover  # noqa: E402
+import amazon_listados_aplicar  # noqa: E402
+from reading_amazon_market import SINOPSIS_V, audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
@@ -33,8 +33,7 @@ RECORD = LOCAL / 'audit.json'
 PUBLISHED = 'data/reading-amazon-audit.json'
 AUDIT_AFTER = timedelta(days=7)  # un libro auditado bien se repasa cada semana
 RETRY_AFTER = timedelta(days=1)  # sin ASIN todavía (la API lo busca cada noche), sin ficha o error: al día siguiente
-PERMISO_SCRAPING = 'PERMITIR_SCRAPING_AMAZON_ES'
-PAUSE = 15  # segundos entre fichas, además de los 2 de fetch_amazon_page
+PAUSE = 15  # segundos entre fichas, además de la navegación humana del lector Edge
 MADRID = ZoneInfo('Europe/Madrid')
 # Portadas reales por publicación (~65 kB cada una con su miniatura): unas 50 MB por PR; el resto, en la siguiente.
 COVERS_PER_PUBLISH = 800
@@ -67,7 +66,7 @@ def due(data, records, now):
     primero): la API de Amazon no da la descripción y la ficha sí."""
     def last(b):
         r = records.get(b['id'])
-        if not r or (sin_sinopsis(b) and r.get('estado') == 'ok' and 'sinopsis_amazon' not in r):
+        if not r or (sin_sinopsis(b) and r.get('estado') == 'ok' and r.get('sinopsis_v') != SINOPSIS_V):
             return ''
         wait = AUDIT_AFTER if r.get('estado') in ('ok', 'otra_obra') else RETRY_AFTER
         return None if r['fecha'] > (now - wait).date().isoformat() else r['fecha']  # auditado hace poco: aún no
@@ -79,7 +78,7 @@ def due(data, records, now):
 
 def apply_synopsis(book, record):
     """Sinopsis de la ficha de Amazon para el libro que sigue sin ninguna; 1 si la pone."""
-    if record.get('estado') != 'ok' or not sin_sinopsis(book) or not record.get('asin'):
+    if record.get('estado') != 'ok' or not sin_sinopsis(book) or not record.get('asin') or record.get('sinopsis_v') != SINOPSIS_V:
         return 0
     textos = sinopsis_de(record.get('sinopsis_amazon') or '')
     if not textos:
@@ -90,8 +89,43 @@ def apply_synopsis(book, record):
     return 1
 
 
-def loop(args):
+def listing_turn(barredor, today):
+    """Un turno del barredor de listados (scripts/amazon_listados.py): 'captcha', None si no tocaba, u otro estado."""
+    if barredor is None or not barredor.pendiente(today):
+        return None
+    try:
+        result = barredor.turno(today)
+    except OSError as exc:  # pestaña perdida o red: el siguiente turno abre otra
+        print(f'Listado sin leer: {exc}', flush=True)
+        return 'error'
+    try:
+        barredor.publicar(forzar=not barredor.pendiente(today))
+    except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:  # la rama se reintenta en la próxima hora
+        print(f'Listados sin publicar: {exc}', flush=True)
+    return result
+
+
+def author_turn(autores, today):
+    """Un turno del lector de páginas de autor (scripts/amazon_autores.py): como `listing_turn`."""
+    if autores is None or not autores.pendiente(today):
+        return None
+    try:
+        result = autores.turno(today)
+    except OSError as exc:
+        print(f'Autor sin leer: {exc}', flush=True)
+        return 'error'
+    try:
+        autores.publicar()
+    except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:
+        print(f'Autores sin publicar: {exc}', flush=True)
+    return result
+
+
+def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None):
+    """Fichas por auditar, intercaladas con una página de listado y una página de autor mientras quede trabajo de
+    cada uno: listado, ficha, autor, ficha, listado... Lo que no tiene trabajo cede su turno al otro (o a la ficha)."""
     records = read_json(RECORD, {})
+    listing, author_first = False, False
     deadline = time.time() + args.hours * 3600
     backoff, publishing, last, data, loaded = 0, None, '', None, 0
     while time.time() < deadline:
@@ -106,17 +140,39 @@ def loop(args):
             try:
                 git('fetch', '-q', 'origin', 'main')
                 data, loaded = catalogue_store.from_git(ROOT, 'origin/main'), time.time()
+                if barredor is not None:  # las filas del fondo de libros del catálogo se publican (precios, opiniones)
+                    barredor.conocidos = {b.get('isbn13') for b in data.get('libros') or [] if b.get('isbn13')}
+                if autores is not None:  # autores con página de Amazon conocida
+                    import amazon_autores
+                    autores.ids = amazon_autores.ids_de_autores(
+                        git('show', f'origin/main:{amazon_autores.AUTORES}', capture=True))
             except (subprocess.CalledProcessError, ValueError) as exc:
                 print(f'Catálogo sin refrescar: {exc}', flush=True)
                 if data is None:
                     time.sleep(300)
                     continue
-        books = due(data, records, now)
-        if not books:
+        books = due(data, records, now) if getattr(args, 'fichas', True) else []  # --sin-fichas: las lee otro Edge
+        listing = not listing or not books
+        today = now.date().isoformat()
+        result = None
+        if listing:  # el hueco entre fichas se turna entre listado y autor; el que no tiene trabajo lo cede
+            turnos = [(listing_turn, barredor), (author_turn, autores)]
+            if author_first:
+                turnos.reverse()
+            author_first = not author_first
+            for turno, lector in turnos:
+                result = turno(lector, today)
+                if result is not None:
+                    break
+        if result is not None and result != 'captcha':
+            backoff = 0
+            time.sleep(PAUSE)
+            continue
+        if not books and result is None:
             time.sleep(600)
             continue
-        book = books[0]
-        record = audit_book(book, fetch_amazon_page, now.date().isoformat())
+        book = books[0] if books else None
+        record = None if result == 'captcha' or book is None else audit_book(book, fetch, now.date().isoformat())
         if record is None:
             backoff = min(max(backoff * 2, 300), 3600)
             print(f'Amazon pide captcha: espera {backoff // 60} min', flush=True)
@@ -127,6 +183,16 @@ def loop(args):
         write_json(RECORD, records)
         print(f"{book['id']}: {record['estado']} amazon={','.join(record['amazon']) or '-'} faltan={','.join(record['faltan']) or '-'}", flush=True)
         time.sleep(PAUSE)
+    if barredor is not None:
+        try:
+            barredor.publicar(forzar=True)
+        except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:
+            print(f'Listados sin publicar: {exc}', flush=True)
+    if autores is not None:
+        try:
+            autores.publicar(forzar=True)
+        except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:
+            print(f'Autores sin publicar: {exc}', flush=True)
     if publishing is not None:
         publishing.wait()
 
@@ -166,7 +232,7 @@ def apply_ratings(tree, published, tag):
         rating, asin = record.get('valoracion'), record.get('asin')
         if record.get('estado') != 'ok' or not isinstance(rating, dict) or not asin:
             continue
-        start = datetime.fromisoformat(record['fecha']).replace(tzinfo=timezone.utc)
+        start = datetime.fromisoformat(record.get('valoracion_fecha') or record['fecha']).replace(tzinfo=timezone.utc)
         found[book['id']] = {'libro_id': book['id'], 'puntuacion': rating['puntuacion'],
                              'numero_valoraciones': rating['numero_valoraciones'], 'fuente': 'amazon',
                              'url': f'https://www.amazon.es/dp/{asin}?tag={tag}#customerReviews',
@@ -186,25 +252,97 @@ def public_record(book, record):
     """Lo que se publica de la auditoría de un libro: la ficha de Amazon frente a lo que muestra la web (sin el
     texto de la sinopsis, que ya va en la ficha del libro)."""
     shown = [o['formato'] for o in book.get('formatos_compra', [])]
-    return {**{k: v for k, v in record.items() if k != 'sinopsis_amazon'}, 'mostrados': shown,
+    return {**{k: v for k, v in record.items() if k not in ('sinopsis_amazon', 'sinopsis_v')}, 'mostrados': shown,
             'faltan': [f for f in record['amazon'] if f not in shown], 'portada': cover_kind(book)}
 
 
-def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=None, today=None, covers=COVERS_PER_PUBLISH):
+def age_text(age):
+    """{'min': 16, 'max': None} -> 'A partir de 16 años'; {'min': 3, 'max': 5} -> 'De 3 a 5 años'; None si no hay edad."""
+    low, high = (age or {}).get('min'), (age or {}).get('max')
+    if not isinstance(low, int):
+        return None
+    if isinstance(high, int) and high > low:
+        return f'De {low} a {high} años'
+    return 'A partir de 1 año' if low == 1 else f'A partir de {low} años'
+
+
+def apply_ficha(book, record):
+    """Edad, PVP, páginas y saga que la ficha de Amazon del libro dice y el catálogo no tiene (ADR 0011). Nunca pisa un dato que ya
+    está: la edad de la editorial o el PVP del barrido mandan. Devuelve los campos puestos."""
+    if record.get('estado') != 'ok' or not record.get('asin'):
+        return []
+    ficha, puestos = record.get('ficha') or {}, []
+    if not book.get('edad_recomendada') and (texto := age_text(ficha.get('edad'))):
+        book['edad_recomendada'] = texto
+        book['fuente_edad_url'] = f"https://www.amazon.es/dp/{record['asin']}"
+        puestos.append('edad')
+    pvp = ficha.get('pvp_centimos')
+    if not book.get('pvp_centimos') and type(pvp) is int and 100 <= pvp <= 20000:
+        book.update(pvp_centimos=pvp, pvp_fecha_verificacion=record['fecha'])
+        puestos.append('pvp')
+    paginas = ficha.get('paginas')
+    if not book.get('numero_paginas') and type(paginas) is int and 8 <= paginas <= 5000:
+        book['numero_paginas'] = paginas
+        puestos.append('paginas')
+    saga = saga_ficha(ficha.get('saga'))
+    if saga and book.get('saga_amazon') != saga:
+        book['saga_amazon'] = saga
+        puestos.append('saga')
+    if not book.get('categorias_amazon') and not record.get('categorias_amazon') and (ruta := ruta_migas(ficha.get('migas'))):
+        record['categorias_amazon'] = [ruta]  # aplicar_categorias la lleva al libro (y al público infantil)
+    return puestos
+
+
+def saga_ficha(saga):
+    '''Saga que la ficha de Amazon declara («Libro 1 de 7: Harry Potter»), limpia, o None.'''
+    if not isinstance(saga, dict) or not isinstance(saga.get('nombre'), str) or not saga['nombre'].strip():
+        return None
+    numero, total = saga.get('numero'), saga.get('total')
+    if type(numero) is not int or numero < 1 or (total is not None and (type(total) is not int or total < numero)):
+        return None
+    return {'nombre': saga['nombre'].strip(), 'numero': numero, **({'total': total} if total else {})}
+
+
+def ruta_migas(migas):
+    '''Las migas de la ficha («Libros > Infantil > Fantasía») como ruta de departamento, sin la raíz «Libros».'''
+    if not isinstance(migas, list):
+        return None
+    partes = [m.strip() for m in migas if isinstance(m, str) and m.strip()]
+    if partes and partes[0].casefold() == 'libros':
+        partes = partes[1:]
+    return ' > '.join(partes) or None
+
+
+def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=None, today=None, covers=COVERS_PER_PUBLISH,
+                  filas=None, arbol=None):
     """Lleva el registro al catálogo del árbol: formatos que faltan y portada real donde la nuestra es generada.
     La portada se decide por el libro tal como está en main, no por lo que decía el registro al auditarlo: antes
     de reconocer las tipográficas de la ingesta de Amazon, 1449 quedaron registradas como «editorial».
-    Con más portadas que el tope, primero las de los libros que salen o salieron más cerca de hoy."""
+    Con más portadas que el tope, primero las de los libros que salen o salieron más cerca de hoy.
+    `filas`: lo que los listados de Amazon vieron de cada ISBN (amazon_listados_aplicar); rellena lo que la ficha no
+    trae y cubre los libros que el lector aún no abrió; con `arbol` (departamentos del barredor) también sus
+    `categorias_amazon`."""
     if convert is None:
         from reading_intake_pipeline import amazon_cover_bytes as convert
     today = today or datetime.now(MADRID).date()
     data = catalogue_store.load(tree / 'data/reading-catalogue.json')
-    stats = {'formats_added': 0, 'covers_replaced': 0, 'synopses_added': 0}
-    published = [(book, records[book['id']]) for book in data['libros']
-                 if book.get('estado') == 'publicado' and records.get(book['id'])]
+    if filas:
+        records = amazon_listados_aplicar.combinar(records, filas, data['libros'], arbol)
+    stats = {'formats_added': 0, 'covers_replaced': 0, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0,
+             'categories_added': 0, 'pages_added': 0, 'sagas_added': 0}
+    # Las filas de los listados fechan con hora (para comparar valoraciones); los campos del libro solo guardan el
+    # día (check-reading-data: «fecha ISO obligatoria»). Se normaliza aquí, en la única entrada al catálogo (#2651).
+    published = [(book, {**records[book['id']], 'fecha': str(records[book['id']].get('fecha') or '')[:10] or today.isoformat()})
+                 for book in data['libros'] if book.get('estado') == 'publicado' and records.get(book['id'])]
     for book, record in published:
         stats['formats_added'] += apply_audit(book, record, tag)
         stats['synopses_added'] += apply_synopsis(book, record)
+        puestos = apply_ficha(book, record)
+        stats['ages_added'] += 'edad' in puestos
+        stats['pvps_added'] += 'pvp' in puestos
+        stats['pages_added'] += 'paginas' in puestos
+        stats['sagas_added'] += 'saga' in puestos
+        stats['categories_added'] += 'categorias' in amazon_listados_aplicar.aplicar_categorias(book, record)
     pending = [(book, record) for book, record in published
                if cover_kind(book) == 'generada' and record.get('portada_amazon') and book.get('portada_local')]
     for book, record in sorted(pending, key=lambda pair: days_from(pair[0], today)):
@@ -219,7 +357,8 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     stats['ratings'] = apply_ratings(tree, published, tag)
     public = {}
     for book, record in published:
-        public[book['id']] = public_record(book, record)
+        if record.get('fuente') != 'listado':  # el registro publicado es el de las fichas abiertas
+            public[book['id']] = public_record(book, record)
     catalogue_store.save(tree / 'data/reading-catalogue.json', data)
     write_json(tree / PUBLISHED, {'nota': 'Registro por libro de la ficha de Amazon frente a lo que muestra la web; '
                                           'lo escribe scripts/reading-amazon-audit.py.',
@@ -235,22 +374,19 @@ def load_module(name, rel):
 
 
 def publish():
-    records = read_json(RECORD, {})
-    if not records:
+    records, filas = read_json(RECORD, {}), amazon_listados_aplicar.filas_locales()
+    if not records and not filas:
         print('Sin registro que publicar')
         return False
     publisher = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
     tree = publisher.clean_main_tree(ROOT, LOCAL / 'main')
     config = read_json(tree / 'data/reading-intake-config.json')
-    stats = apply_records(tree, records, config['amazon_partner_tag'])
+    stats = apply_records(tree, records, config['amazon_partner_tag'], filas=filas,
+                          arbol=amazon_listados_aplicar.arbol_local())
     print('Auditoría aplicada: ' + json.dumps(stats), flush=True)
-    run = lambda *cmd: subprocess.run([sys.executable, *cmd], cwd=tree, check=True)
-    scripts = ('build-reading-catalogue.py', 'build-site-shell.py', 'build-sitemap.py', 'build-pagefind-index.py')
-    for script in scripts:
-        run('scripts/' + script)
-    for script in scripts:
-        run('scripts/' + script, '--check')
-    run('scripts/check-reading-data.py')  # el código lo prueba el Required merge gate; aquí, solo los datos
+    # Solo datos, como la publicación de textos: las páginas las regenera regenerar-pr.yml en Actions tras abrir la
+    # PR. Aquí se construían y comprobaban las cuatro páginas en este PC: 21/12 la publicación de las 18:12 seguía
+    # sin PR a las 00:30. Los contratos de datos corren en la CI de la PR, tras regenerar.
     paths = git_estado.rutas(tree)
     if not paths:
         print('La auditoría ya está en main')
@@ -260,7 +396,8 @@ def publish():
         raise ValueError('Cambios fuera de los artefactos permitidos: ' + str(outside))
     branch = 'automation/reading-catalogue-amazon-' + datetime.now(MADRID).strftime('%Y-%m-%d-%H%M%S')
     title = (f"Amazon: {stats['formats_added']} formatos, {stats['covers_replaced']} portadas y "
-             f"{stats['synopses_added']} sinopsis; registro de {len(records)} fichas")
+             f"{stats['synopses_added']} sinopsis, {stats['ages_added']} edades y {stats['pvps_added']} PVP; "
+             f"registro de {len(records)} fichas y {len(filas)} libros de listados")
     git('switch', '-q', '-c', branch, cwd=tree)
     git_estado.preparar(tree, paths)  # sin fallar por un borrado ya en el índice (#1318)
     git('commit', '-q', '-m', title, cwd=tree)
@@ -268,12 +405,16 @@ def publish():
     body = LOCAL / 'pr-body.md'
     body.write_text('Auditoría continua de la ficha de Amazon de cada libro publicado (scripts/reading-amazon-audit.py): '
                     'añade los formatos que Amazon vende y la web no mostraba, cambia las portadas generadas por la real '
-                    f'y actualiza {PUBLISHED}. Los precios los pone el barrido nocturno de la API.\n', encoding='utf-8')
+                    f'y actualiza {PUBLISHED}. Los listados de Amazon (novedades y fondo, scripts/amazon_listados_aplicar.py) '
+                    'rellenan formatos, precios que faltan, PVP, valoraciones y portadas de los libros del catálogo. '
+                    'Los precios los pone el barrido nocturno de la API.\n', encoding='utf-8')
     for old in gh_listas.lista(publisher.publication.gh, 'pr', 'list', '--state', 'open', '--json', 'number,headRefName'):
         if old['headRefName'].startswith('automation/reading-catalogue-amazon-'):
             publisher.publication.gh('pr', 'close', str(old['number']), '--comment', 'Sustituida por una auditoría más reciente.')
-    publisher.publication.gh('pr', 'create', '--base', 'main', '--head', branch, '--title', title, '--body-file', str(body))
+    url = publisher.publication.gh('pr', 'create', '--base', 'main', '--head', branch, '--title', title, '--body-file', str(body))
     git('switch', '-q', '--detach', cwd=tree)
+    textos = load_module('reading_texts', 'scripts/reading-texts.py')
+    textos.regenerar_en_actions(publisher.publication.gh, textos.numero_pr(url))
     publisher.run(branch)
     return True
 
@@ -284,15 +425,28 @@ def main(argv=None):
     ru = sub.add_parser('run')
     ru.add_argument('--hours', type=float, default=23.5)
     ru.add_argument('--publish-at', type=int, nargs='*', default=[18], help='horas de Madrid a las que publicar')
+    ru.add_argument('--sin-listados', dest='listados', action='store_false',
+                    help='solo fichas, sin el barredor de listados (scripts/amazon_listados.py)')
+    ru.add_argument('--sin-autores', dest='autores', action='store_false',
+                    help='sin el lector de páginas de autor (scripts/amazon_autores.py)')
+    ru.add_argument('--sin-fichas', dest='fichas', action='store_false',
+                    help='sin auditar fichas: un segundo Edge (AMAZON_EDGE_PUERTO y AMAZON_EDGE_PERFIL propios, '
+                         'worktree propio) barre listados mientras el primero lee fichas y autores')
+    ru.add_argument('--sin-fondo', dest='fondo', action='store_false',
+                    help='listados solo de novedades, sin seguir con el fondo de catálogo')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
     if args.cmd == 'run':
-        # `run` lee las fichas HTML de amazon.es desde la IP de casa (UA de navegador, captcha incluido): riesgo de
-        # bloqueo de IP. La Creators API ya da precios y formatos; por eso queda apagado salvo orden expresa.
-        if os.environ.get(PERMISO_SCRAPING) != '1':
-            sys.exit(f'run desactivado: lee fichas de amazon.es desde esta IP (riesgo de bloqueo). '
-                     f'Solo con {PERMISO_SCRAPING}=1 y orden expresa de David.')
-        loop(args)
+        # Las fichas se leen con un Edge de verdad (scripts/amazon_edge.py): el selector de formatos, Audible y
+        # los detalles ya no llegan en el HTML que devuelve urllib.
+        import amazon_edge
+        import amazon_autores
+        import amazon_listados
+        try:
+            loop(args, amazon_edge.fetch, amazon_listados.Barredor(amazon_edge.lector(), fondo=args.fondo) if args.listados else None,
+                 amazon_autores.Lector(amazon_edge.lector()) if args.autores else None)
+        finally:
+            amazon_edge.cerrar()
     else:
         # La autorreparación vigila esta publicación como un workflow más (scripts/estado_local.py).
         import estado_local

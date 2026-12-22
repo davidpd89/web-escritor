@@ -84,6 +84,7 @@ jobs:
             scripts/pulso.py
             scripts/ci_valor_checks.py
             scripts/gh_listas.py
+            data/reading-catalogue/libros/
       - name: Estado del pulso (para no repetir avisos)
         uses: actions/cache@v6
         with:

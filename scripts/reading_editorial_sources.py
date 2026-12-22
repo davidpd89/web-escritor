@@ -57,10 +57,17 @@ class PlainParagraphs(HTMLParser):
 
     def handle_data(self, text):
         if not self.ignored:
-            self.parts.append(decode_text_entities(text))
+            # La sinopsis de la ficha de Amazon llega en texto plano: la línea en blanco separa párrafos como un <p>.
+            for i, piece in enumerate(re.split(r'\n[ \t\r]*\n', text)):
+                if i:
+                    self.flush()
+                self.parts.append(decode_text_entities(piece))
 
 
 SYNOPSIS_STOP = ('resenas', 'la critica', 'criticas', 'sobre el autor', 'sobre la autora')
+# Cabecera de la traducción que Amazon pone tras la sinopsis española («ENGLISH DESCRIPTION», «La Madre», 21/12): lo
+# que sigue es el mismo texto en inglés y la sinopsis termina ahí aunque la cabecera tenga menos de tres palabras.
+TRANSLATION_STOP = re.compile(r'(english (description|version|synopsis|summary)|in english|(descripcion|sinopsis|version) en ingles)\W*')
 SYNOPSIS_MAX = 4000
 PARAGRAPH_BREAK = '\n\n'
 
@@ -69,7 +76,10 @@ def _synopsis_paragraphs(value):
     parser = PlainParagraphs()
     parser.feed(str(value or ''))
     parser.flush()
-    return parser.paragraphs
+    paragraphs = parser.paragraphs
+    # Tras la cabecera de la traducción va el mismo texto en inglés: ni la sinopsis ni el extracto lo usan.
+    cut = next((i for i, p in enumerate(paragraphs) if i and TRANSLATION_STOP.fullmatch(normalize_text(p))), None)
+    return paragraphs[:cut]
 
 
 def editorial_excerpt(value, limit=24):
@@ -375,7 +385,7 @@ def penguin_edition(document, source):
         raise SourceError('Fecha editorial ausente o inválida')
     binding = features.get('tipo de encuadernacion', '')
     physical = normalize_text(binding)
-    format_id = 'tapa-dura' if physical.startswith('tapa dura') else 'tapa-blanda' if any(x in physical for x in ('rustica', 'tapa blanda', 'bolsillo')) else 'ebook' if features.get('cod tipo material') == 'ZEDIG' else 'audiolibro' if features.get('cod tipo material') == 'ZAUDIO' else None
+    format_id = 'tapa-dura' if physical.startswith('tapa dura') else 'bolsillo' if 'bolsillo' in physical else 'tapa-blanda' if any(x in physical for x in ('rustica', 'tapa blanda')) else 'ebook' if features.get('cod tipo material') == 'ZEDIG' else 'audiolibro' if features.get('cod tipo material') == 'ZAUDIO' else None
     if not format_id:
         raise SourceError('Encuadernación desconocida')
     cover = (p.get('cover') or {}).get('large') or {}

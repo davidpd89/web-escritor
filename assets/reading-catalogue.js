@@ -141,10 +141,35 @@ const readingOffers = (() => {
   const fmt = n => String(n).split('').map((c, i, a) => (i && (a.length - i) % 3 === 0 ? '.' : '') + c).join(''), noun = n => fmt(n) + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
 
   const staticNav = root.querySelector('[data-catalogue-static-pagination]');
+  let staticFallback = false; // la descarga del catálogo falló: el paginador vuelve a ser el estático
+  // Página 1 con filtros (QA-01, 21/12): el paginador estático llevaba a /pagina/N/, el listado completo sin filtros, y el
+  // total saltaba de la vista por defecto (sin Manuales) al catálogo entero. Con JS, el número pasa a #pagina=N: hidrata
+  // y pagina la misma vista. Sin JS y para buscadores, los enlaces siguen siendo las páginas estáticas.
+  if (staticNav && !/^(ebook|audiolibro|genero)$/.test(root.dataset.catalogueFormatPage || '') && location.pathname === BASE && root.querySelector('[data-catalogue-filters]')) {
+    const goPage = n => {
+      const hash = new URLSearchParams(location.hash.slice(1));
+      if (n > 1) hash.set('pagina', String(n)); else hash.delete('pagina');
+      location.hash = hash.toString();
+    };
+    staticNav.addEventListener('click', event => {
+      const link = event.target.closest?.('a[href]');
+      if (staticFallback || !link || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const url = new URL(link.href, location.href), m = url.pathname.slice(BASE.length).match(/^pagina\/([1-9]\d*)\/$/);
+      if (url.origin !== location.origin || !(m || url.pathname === BASE)) return;
+      event.preventDefault(); goPage(m ? Number(m[1]) : 1);
+    }, true);
+    staticNav.addEventListener('submit', event => {
+      const jump = event.target.closest?.('form[data-catalogue-jump]');
+      if (staticFallback || !jump) return;
+      event.preventDefault(); event.stopImmediatePropagation();
+      const input = jump.querySelector('input'), raw = input?.value.trim() || '';
+      goPage(/^\d+$/.test(raw) ? Math.max(1, Number(raw)) : 1);
+    }, true);
+  }
 
   // Vista Kindle o Audiolibros (/recomendaciones/kindle/, 20/12): sus tarjetas son un subconjunto del catálogo, así que
   // la hidratación lee todas las páginas, también la primera (BASE), y conserva las tarjetas ya pintadas.
-  const formatPage = /^(ebook|audiolibro)$/.test(root.dataset.catalogueFormatPage || '') ? root.dataset.catalogueFormatPage : '';
+  const formatPage = /^(ebook|audiolibro|genero)$/.test(root.dataset.catalogueFormatPage || '') ? root.dataset.catalogueFormatPage : '';
   const pageCount = Number.parseInt(staticNav?.dataset.cataloguePageCount || (formatPage && root.dataset.cataloguePageCount) || '', 10);
   const continuation = pageCount > 1 || (formatPage && pageCount > 0)
     ? Array.from({length: formatPage ? pageCount : pageCount - 1}, (_, i) => ({href: formatPage && !i ? BASE : `${BASE.slice(0, -1)}/pagina/${i + (formatPage ? 1 : 2)}/`}))
@@ -292,6 +317,7 @@ const readingOffers = (() => {
       cards.slice(pageSize).forEach(card => { card.el.hidden = true; });
     } catch {
       cards.forEach(card => { card.el.hidden = false; });
+      staticFallback = true;
       const count = root.querySelector('[data-catalogue-count]');
       if (count) count.textContent = 'No se pudo preparar la búsqueda completa. Puedes recorrer las páginas del catálogo.';
       return false;
@@ -491,14 +517,19 @@ const readingOffers = (() => {
   const formatRoutes = (() => {
     try {
       const raw = JSON.parse(root.dataset.catalogueFormatRoutes || '{}'), out = {};
-      for (const k of ['', 'ebook', 'audiolibro']) { const r = raw[k]; if (r && /^\/[a-z0-9/-]*\/$/.test(r.url || '') && typeof r.title === 'string' && typeof r.h1 === 'string') out[k] = r; }
+      // Además de los formatos, los géneros con página propia (/recomendaciones/generos/fantasia/): «genero:<id>».
+      for (const k of Object.keys(raw).filter(k => ['', 'ebook', 'audiolibro'].includes(k) || /^genero:[a-z0-9-]+$/.test(k))) { const r = raw[k]; if (r && /^\/[a-z0-9/-]*\/$/.test(r.url || '') && typeof r.title === 'string' && typeof r.h1 === 'string') out[k] = r; }
       return out[''] ? out : {};
     } catch { return {}; }
   })();
   const formatMode = v => { const f = v.formato || []; return f.length === 1 && f[0] && formatRoutes[f[0]] ? f[0] : ''; };
+  // Un solo género marcado con página propia manda sobre el formato: /generos/fantasia/#formato=ebook.
+  const genreMode = v => { const g = v.genero || []; return g.length === 1 && g[0] && formatRoutes['genero:' + g[0]] ? 'genero:' + g[0] : ''; };
+  const routeKey = v => genreMode(v) || formatMode(v);
   const modeOfPath = path => Object.keys(formatRoutes).find(k => k && formatRoutes[k].url === path) || '';
   const routeFor = mode => mode ? formatRoutes[mode].url : modeOfPath(location.pathname) ? formatRoutes[''].url : location.pathname;
-  const hashOf = v => stateHash(formatMode(v) ? {...v, formato: []} : v);
+  const routeOf = v => routeFor(routeKey(v));
+  const hashOf = v => stateHash(genreMode(v) ? {...v, genero: []} : formatMode(v) ? {...v, formato: []} : v);
   const priceField = () => fields.find(f => f.dataset.filter === 'precio_formato');
   // El orden por precio de otro formato no tiene sentido dentro de una vista: vuelve al de por defecto.
   const fitMode = () => {
@@ -516,10 +547,13 @@ const readingOffers = (() => {
       if (a.getAttribute('aria-pressed') !== String(on)) a.setAttribute('aria-pressed', String(on));
       // Pulsado: sale al catálogo con los demás filtros. Sin pulsar: entra en su vista con los demás filtros.
       const orden = !on && /^precio_/.test(v.orden || '') && v.orden !== 'precio_' + f ? 'editorial' : v.orden;
-      const hash = stateHash({...v, formato: [], precio_formato: on ? v.precio_formato : '', orden}), href = (on ? formatRoutes[''].url : formatRoutes[f].url) + (hash.size ? '#' + hash : '');
+      const next = {...v, formato: on ? [] : [f], precio_formato: on ? v.precio_formato : '', orden}, key = routeKey(next), hash = hashOf(next);
+      const href = (key ? formatRoutes[key].url : formatRoutes[''].url) + (hash.size ? '#' + hash : '');
       if (a.getAttribute('href') !== href) a.setAttribute('href', href);
     }
-    const route = formatRoutes[mode];
+    const key = routeKey(v), route = formatRoutes[key] || formatRoutes[''];
+    // Lo editorial de un género (por dónde empezar, próximos, preguntas) solo se ve en su ruta.
+    for (const extra of document.querySelectorAll('[data-route-extra]')) { const hide = extra.dataset.routeExtra !== key; if (extra.hidden !== hide) extra.hidden = hide; }
     if (document.title !== route.title) document.title = route.title;
     const h1 = document.querySelector('.catalogue-heading h1'); if (h1 && h1.textContent !== route.h1) h1.textContent = route.h1;
     const canonical = document.querySelector('link[rel=canonical]'); if (canonical) { const href = new URL(route.url, canonical.href).href; if (canonical.href !== href) canonical.href = href; }
@@ -575,11 +609,13 @@ const readingOffers = (() => {
   const memoFor = card => { let m = memo.get(card); if (!m) memo.set(card, m = {}); return m; };
   const cardCategories = card => { const m = memoFor(card); return m.cats || (m.cats = (card.dataset.categories || '').split(' ')); };
   const cardGroups = card => { const m = memoFor(card); return m.groups || (m.groups = (card.dataset.group || '').split(' ')); };
-  // Grupos aparte (20/12, David): manuales, religión, infantil, juvenil y cómic no salen por defecto; se ven
-  // marcando su casilla y la elección se recuerda en este navegador. Solo el catálogo general los declara.
-  const APART = new Set((root.dataset.catalogueApart || '').split(' ').filter(Boolean));
-  let apartReady = false;
-  const apartStored = () => { try { return (localStorage.getItem('catalogue-aparte') || '').split(' ').filter(x => APART.has(x)); } catch { return []; } };
+  // «Solo mostrar» (David, 21/12): casillas arriba que reflejan las de «Tipo de libro»; se suman y sin ninguna sale todo.
+  const showOnly = [...root.querySelectorAll('input[data-show-only]')];
+  const groupBox = value => [...boxes].find(b => b.dataset.facet === 'grupo' && b.value === value);
+  const syncShowOnly = () => { for (const s of showOnly) { const b = groupBox(s.value); s.checked = Boolean(b?.checked); } };
+  // Tocar «Solo mostrar» marca su casilla de «Tipo de libro» y sigue el mismo camino (URL, recuento, etiquetas).
+  // Desde el primer momento: antes de hidratar estas casillas ya están activas y un clic sin reflejo en el panel se perdía al cargar el índice (Cómic tras recargar no filtraba).
+  showOnly.forEach(s => s.addEventListener('change', () => { const b = groupBox(s.value); if (!b) return; b.checked = s.checked; b.dispatchEvent(new Event('change', {bubbles: true})); }));
 
   const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = (card.dataset.dates || '').split(/\s+/).filter(d => Number.isFinite(exactDay(d))).sort()); };
   const releasedBy = (card, day) => card.dataset.dates === undefined ? released(lowerOf(card)) : !cardDates(card).length || cardDates(card).some(d => d <= day);
@@ -687,9 +723,6 @@ const readingOffers = (() => {
   const baseMatch = (card, v) => (card.dataset.noCover === undefined || Boolean(v.q)) && textMatch(card, v) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
   const facetMatch = (card, v, k) => {
     const chosen = pick(v[k]);
-    // Sin tipo elegido no salen los grupos aparte (salvo al buscar por texto: quien busca un título lo quiere ver).
-    // Marcar uno muestra solo ese, como cualquier tipo: quien busca manuales ve manuales (David, 20/12).
-    if (k === 'grupo' && !chosen.length && APART.size) return Boolean(v.q) || !cardGroups(card).some(g => APART.has(g));
     if (!chosen.length) return true;
     if (k === 'grupo') return chosen.some(x => cardGroups(card).includes(x));
     if (k === 'formato') { const formats = cardFormats(card); return chosen.some(x => formats.has(x)); }
@@ -769,20 +802,26 @@ const readingOffers = (() => {
       }
       const chosen = own.filter(b => b.checked).length;
 
-      // Las casillas de «Secciones aparte» (grupos aparte) van en su propio bloque: no se reordenan ni se pliegan con las demás.
       const list = group.querySelector('.catalogue-facet__options'), labels = own.map(b => b.closest('label')).filter(label => label.parentElement === list);
       // Orden estable: el de la primera pintura. Reordenar por el recuento vivo o subir la marcada hacía saltar las casillas bajo el cursor.
       labels.forEach((label, i) => { if (label.dataset.order == null) label.dataset.order = i; if (label.dataset.base == null) label.dataset.base = label.dataset.count || 0; });
       // Las vacías sí bajan al final (y quedan desactivadas): la marcada ya no sube, así que no se mueve bajo el cursor.
       const empty = label => label.classList.contains('is-empty') && !label.querySelector('input').checked ? 1 : 0;
-      const ordered = [...labels].sort((a, b) => empty(a) - empty(b) || (FIXED_ORDER.includes(k) ? 0 : b.dataset.base - a.dataset.base) || a.dataset.order - b.dataset.order);
-      if (ordered.some((label, i) => list.children[i] !== label)) {
+      // Géneros por tipo de libro (David, 21/12): subtítulo por tipo y sus géneros debajo. Las vacías bajan al final de su tipo.
+      const heads = [...list.querySelectorAll(':scope > [data-section-head]')], sectionOf = new Map(heads.map((h, i) => [h.dataset.sectionHead, i]));
+      const section = label => sectionOf.has(label.dataset.section) ? sectionOf.get(label.dataset.section) : heads.length;
+      const ordered = [...labels].sort((a, b) => section(a) - section(b) || empty(a) - empty(b) || (FIXED_ORDER.includes(k) ? 0 : b.dataset.base - a.dataset.base) || a.dataset.order - b.dataset.order);
+      // Con un tipo marcado la lista ya es solo de sus géneros: los subtítulos sobran salvo que haya más de un tipo a la vista.
+      const live = new Set(ordered.filter(label => !label.hidden).map(label => label.dataset.section));
+      const sequence = heads.length ? ordered.flatMap((label, i) => label.dataset.section !== ordered[i - 1]?.dataset.section && heads[section(label)] ? [heads[section(label)], label] : [label]) : ordered;
+      for (const h of heads) { const off = !live.has(h.dataset.sectionHead) || live.size < 2; if (h.hidden !== off) h.hidden = off; }
+      if (sequence.some((node, i) => list.children[i] !== node)) {
         // Mover un nodo en el DOM le quita el foco: con el teclado, marcar una casilla (que sube a «elegidas») dejaba el foco en <body>.
         const focused = list.contains(document.activeElement) ? document.activeElement : null;
-        list.prepend(...ordered);
+        list.prepend(...sequence);
         if (focused && document.activeElement !== focused) focused.focus({preventScroll: true});
       }
-      const shown = ordered.filter(label => !label.hidden), limit = k === 'genero' ? 6 : 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
+      const shown = ordered.filter(label => !label.hidden), limit = heads.length ? (live.size < 2 ? 6 : 3 * live.size) : k === 'genero' ? 6 : 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
       let more = group.querySelector('[data-facet-more]');
       if (shown.length > limit && !more) {
         more = document.createElement('button'); more.type = 'button'; more.className = 'catalogue-facet__more'; more.dataset.facetMore = '';
@@ -794,7 +833,9 @@ const readingOffers = (() => {
         const keep = limit;
         const collapsible = shown.length > keep;
         more.hidden = !collapsible;
-        shown.forEach((label, i) => label.classList.toggle('is-collapsed', collapsible && !expanded && i >= keep && !label.querySelector('input').checked));
+        // Con subtítulos se pliega por tipo: los 3 primeros géneros de cada uno, no los 6 primeros del primer tipo.
+        const rank = new Map();
+        shown.forEach(label => { const s = heads.length ? label.dataset.section : ''; const i = rank.get(s) || 0; rank.set(s, i + 1); label.classList.toggle('is-collapsed', collapsible && !expanded && i >= (heads.length && live.size > 1 ? 3 : keep) && !label.querySelector('input').checked); });
         more.textContent = expanded ? 'Ver menos' : 'Ver todas (' + shown.length + ')';
         more.setAttribute('aria-expanded', String(expanded));
       }
@@ -806,8 +847,7 @@ const readingOffers = (() => {
   let facetJob = 0, restoredHash = null, lastPath = location.pathname;
   function apply(save = true) {
     const v = values();
-    // Lo marcado en «Secciones aparte» se recuerda (también al quitarlo con su etiqueta de filtro activo).
-    if (APART.size && apartReady) try { localStorage.setItem('catalogue-aparte', pick(v.grupo).filter(x => APART.has(x)).join(' ')); } catch {   }
+    syncShowOnly();
     const nullable = (x, y, desc = false) => x == null ? (y == null ? 0 : 1) : y == null ? -1 : desc ? y - x : x - y;
     const authorDate = card => { const m = memoFor(card), now = today(), key = (v.estado === 'proximos' ? 'p' : 'r') + now; if (m.adKey !== key) { const d = cardDates(card), pick = v.estado === 'proximos' ? d.find(x => x > now) : d.filter(x => x <= now).pop(); m.adKey = key; m.ad = pick ? Date.parse(pick) : null; } return m.ad; };
     const dateOf = card => { if (card.dataset.dates !== undefined) return authorDate(card); const m = memoFor(card); if (m.date === undefined) m.date = card.dataset.published || card.dataset.publishedMonth || card.dataset.year ? Date.parse(card.dataset.published || (card.dataset.publishedMonth ? card.dataset.publishedMonth + '-01' : card.dataset.year + '-01-01')) : null; return m.date; };
@@ -842,6 +882,8 @@ const readingOffers = (() => {
       fuzzyQuery = v.q; const near = cards.filter(card => matches(card, v));
       if (near.some(card => relevance(card, queryOf(v), [], true) > 0)) hits = near; else fuzzyQuery = null;
     }
+    // Orden por precio de un formato: solo los libros con precio real en ese formato (no «Prueba gratis» ni sin precio).
+    if (/^precio_/.test(v.orden || '')) { const priced = [v.orden.slice(7)]; hits = hits.filter(card => priceOf(card, priced) != null); }
     // Con texto buscado y el orden por defecto, primero lo más pertinente; el orden elegido a mano se respeta.
     const terms = v.q ? queryOf(v) : [], byRelevance = terms.length && (!v.orden || v.orden === sortField?.options[0]?.value);
     const rawWords = byRelevance ? v.q.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).filter(Boolean) : [];
@@ -890,11 +932,13 @@ const readingOffers = (() => {
       root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (visible && fuzzyQuery && fuzzyQuery === v.q ? ' parecidos (sin coincidencia exacta)' : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
       const applyButton = root.querySelector('[data-catalogue-apply]'); if (applyButton) applyButton.textContent = 'Ver ' + noun(visible);
       renderActive(v); renderRelax(v, visible);
-      if (save) { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeFor(mode) + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; }
+      if (save) { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeOf(v) + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; }
       else if (!held && location.hash === restoredHash) {
 
 
-        const hash = new URLSearchParams(location.hash.slice(1)), page = currentPage > 1 ? String(currentPage) : null, path = formatRoutes[''] ? routeFor(mode) : location.pathname;
+        const page = currentPage > 1 ? String(currentPage) : null, path = formatRoutes[''] ? routeOf(v) : location.pathname;
+        // Al cambiar de ruta el hash se rehace con el estado: el filtro que pasa a la ruta (#genero=terror → /generos/terror/) no se repite y el que daba la ruta anterior (/kindle/) no se pierde.
+        const hash = path !== location.pathname ? hashOf(v) : new URLSearchParams(location.hash.slice(1));
         if ((hash.get('pagina') !== page && (hash.has('pagina') || page)) || path !== location.pathname) { if (page) hash.set('pagina', page); else hash.delete('pagina'); history.replaceState(history.state, '', path + location.search + (hash.size ? '#' + hash : '')); restoredHash = location.hash; lastPath = location.pathname; }
       }
     }
@@ -1010,7 +1054,6 @@ const readingOffers = (() => {
   // Eliminar todos quita también el formato: desde Kindle o Audiolibros se vuelve al catálogo entero (casilla = botón).
   function clearAll() {
     for (const f of fields) setField(f, f.dataset.filter === 'orden' ? f.value : '');
-    // También olvida las secciones aparte: marcar una enseña solo esa, y «Eliminar todos» vuelve al catálogo entero.
     for (const box of boxes) box.checked = false;
     currentPage = 1; pushNext = Boolean(formatRoutes['']) && location.pathname !== routeFor(''); apply(); pushNext = false;
     const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
@@ -1023,12 +1066,9 @@ const readingOffers = (() => {
     currentPage = pageFromHash(params.get('pagina'));
     for (const f of fields) { if (f.type === 'date' && f === document.activeElement) continue; const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); setField(f, f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v); }
     for (const box of boxes) box.checked = params.getAll(box.dataset.facet).includes(box.value);
-    // Sin tipo en la URL se aplican los grupos aparte que este navegador tiene activados.
-    apartReady = true;
-    if (!params.has('grupo')) { const keep = apartStored(); for (const box of boxes) if (box.dataset.facet === 'grupo' && keep.includes(box.value)) box.checked = true; }
     // La ruta de la vista (/recomendaciones/kindle/) es su formato: la URL no lo repite en el hash.
-    const pathMode = formatRoutes[''] && !params.getAll('formato').length ? modeOfPath(location.pathname) : '';
-    if (pathMode) for (const box of boxes) if (box.dataset.facet === 'formato' && box.value === pathMode) box.checked = true;
+    const pathKey = formatRoutes[''] ? modeOfPath(location.pathname) : '', [pathFacet, pathValue] = pathKey.includes(':') ? pathKey.split(':') : ['formato', pathKey];
+    if (pathKey && !params.getAll(pathFacet).length) for (const box of boxes) if (box.dataset.facet === pathFacet && box.value === pathValue) box.checked = true;
     lastPath = location.pathname;
 
     const rawLegacy = params.get('novedad') || '', legacy = /^[0-9]+$/.test(rawLegacy) ? Math.min(Number(rawLegacy), 36500) : 0, since = form?.querySelector('[data-filter="desde"]');
@@ -1052,7 +1092,7 @@ const readingOffers = (() => {
       button.textContent = label;
       if (/Anterior|Siguiente/.test(label)) button.className = 'catalogue-pagination__step';
       if (disabled) button.setAttribute('aria-disabled', 'true');
-      else { const v = values(), hash = hashOf(v); if (page > 1) hash.set('pagina', String(page)); button.href = (formatRoutes[''] ? routeFor(formatMode(v)) : BASE) + (hash.size ? '#' + hash : ''); }
+      else { const v = values(), hash = hashOf(v); if (page > 1) hash.set('pagina', String(page)); button.href = (formatRoutes[''] ? routeOf(v) : BASE) + (hash.size ? '#' + hash : ''); }
       button.addEventListener('click', event => {
         if (disabled || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
@@ -1169,6 +1209,7 @@ const readingOffers = (() => {
     for (const select of root.querySelectorAll('[data-filter="orden"], [data-filter="estado"]')) select.disabled = !on;
     // El buscador está fuera del fieldset (form="…"): se habilita y deshabilita aparte.
     for (const search of fields) if (search.dataset.filter === 'q') search.disabled = !on;
+    for (const s of showOnly) s.disabled = !on;
     const viewsNav = root.querySelector('[data-catalogue-views]'); if (viewsNav) viewsNav.toggleAttribute('data-ready', on);
   };
   let hydrated = !continuation.length, ready = false, payload = null, touched = false;
@@ -1212,8 +1253,7 @@ const readingOffers = (() => {
     root.addEventListener('change', () => { touched = true; }, true);
     let resume = false;
     try { resume = sessionStorage.getItem('catalogue-hydrate') === '1'; sessionStorage.removeItem('catalogue-hydrate'); } catch {   }
-    // Con grupos aparte activados la vista estática no es la del usuario: se hidrata ya.
-    if (!location.hash.slice(1) && !resume && !apartStored().length) await new Promise(resolve => {
+    if (!location.hash.slice(1) && !resume) await new Promise(resolve => {
       const events = ['pointerdown', 'focusin', 'keydown'], controls = 'input, select, textarea, button, summary, label, [data-catalogue-view]';
       const go = event => {
         if (event.type !== 'hashchange' && !event.target.closest?.(controls)) return;
@@ -1266,6 +1306,11 @@ const readingOffers = (() => {
     let typing = 0, lastTyped = -Infinity;
     fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => {
       if (partialDate(f)) return;
+      // Ordenar por el precio de un formato marca ese formato: la lista queda en él, con su vista y su URL.
+      if (f.dataset.filter === 'orden' && /^precio_/.test(f.value)) {
+        const want = f.value.slice(7);
+        if (boxes.some(b => b.dataset.facet === 'formato' && b.value === want)) for (const b of boxes) if (b.dataset.facet === 'formato') b.checked = b.value === want;
+      }
       const run = () => { typing = 0; linkDates(document.activeElement !== f); currentPage = 1; apply(); };
       clearTimeout(typing);
       if (f.dataset.filter === 'q' && f.value) {
@@ -1280,7 +1325,7 @@ const readingOffers = (() => {
       if (b.dataset.facet === 'formato') { const legacy = fields.find(f=>f.dataset.filter === 'precio_formato'); if (legacy) legacy.value = ''; fitMode(); }
       // Marcar solo Kindle en el panel es lo mismo que pulsar «Kindle» arriba: entra en la vista (con su URL y su historial).
       const before = lastPath;
-      currentPage = 1; pushNext = b.dataset.facet === 'formato' && formatRoutes[''] && routeFor(formatMode(values())) !== before; apply(); pushNext = false;
+      currentPage = 1; pushNext = ['formato', 'genero'].includes(b.dataset.facet) && formatRoutes[''] && routeOf(values()) !== before; apply(); pushNext = false;
 
       if (b.dataset.facet === 'grupo' && b.checked) for (const group of form.querySelectorAll('[data-facet-group]')) if (group.dataset.facetGroup !== 'grupo') group.open = group.dataset.facetGroup === 'genero' || group.querySelector('input:checked') !== null;
       // Al marcar una opción se despliega el siguiente bloque de filtros.
@@ -1325,8 +1370,7 @@ const readingOffers = (() => {
     const refreshDay = () => { const day = today(); if (day === renderedDay) return; renderedDay = day; apply(false); };
     setInterval(refreshDay, 30000); document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshDay(); }); window.addEventListener('focus', refreshDay);
     // Lo marcado mientras cargaba el índice vale igual que tras cargar: una casilla de formato entra en su vista.
-    // Si el primer gesto despertó la hidratación no había secciones aparte guardadas (se hidrata ya con ellas): se puede guardar.
-    if (touched && !location.hash.slice(1)) { apartReady = true; const before = lastPath; fitMode(); currentPage = 1; pushNext = Boolean(formatRoutes['']) && routeFor(formatMode(values())) !== before; apply(); pushNext = false; } else restore();
+    if (touched && !location.hash.slice(1)) { const before = lastPath; fitMode(); currentPage = 1; pushNext = Boolean(formatRoutes['']) && routeOf(values()) !== before; apply(); pushNext = false; } else restore();
   }
   setupQuiz();
 

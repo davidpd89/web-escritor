@@ -159,8 +159,11 @@ class Clasificar(unittest.TestCase):
                          ('descartado', 'Amazon no lo tiene'))
         pend = {asin: {'motivo': 'aplazado por cupo de altas'}}
         self.assertEqual(cc.clasificar(isbn, set(), {}, pend, {}, '2026-11-14')[0], 'aplazado_por_cupo')
-        cola = {isbn: {'intentos': 1, 'siguiente': '2026-11-15'}}
+        cola = {isbn: {'intentos': 0, 'siguiente': '2026-11-14'}}
         self.assertEqual(cc.clasificar(isbn, set(), cola, {}, {}, '2026-11-14')[0], 'en_cola')
+        # Ya pedida sin respuesta de Amazon: aparte, no cuenta como hueco nuestro.
+        cola = {isbn: {'intentos': 1, 'siguiente': '2026-11-15'}}
+        self.assertEqual(cc.clasificar(isbn, set(), cola, {}, {}, '2026-11-14')[0], 'no_en_amazon_aun')
         self.assertEqual(cc.clasificar(isbn, set(), *vacio, '2026-11-14')[0], 'sin_explicar')
 
     def test_979_se_sigue_por_isbn13_y_cuarentena(self):
@@ -171,6 +174,23 @@ class Clasificar(unittest.TestCase):
                          'aplazado_por_cupo')  # volvió a la cola: manda lo activo, no el descarte antiguo
         self.assertEqual(cc.clasificar(isbn, set(), {}, {}, {}, '2026-11-14', {isbn: 'sinopsis'}),
                          ('en_cuarentena', 'sinopsis'))
+
+
+class Coberturas(unittest.TestCase):
+    def test_editorial_sin_autoediciones_y_979_cuenta_como_editorial(self):
+        detalle = [{'isbn13': '9788409000001', 'situacion': 'en_cola'},
+                   {'isbn13': '9788409000002', 'situacion': 'no_en_amazon_aun'},
+                   {'isbn13': '9791399000001', 'situacion': 'sin_explicar'},
+                   {'isbn13': '9788467000001', 'situacion': 'en_la_web'}]
+        r = cc.coberturas(detalle)
+        self.assertEqual(r['autoediciones'], 2)
+        self.assertEqual(r['cobertura'], 0.25)
+        self.assertEqual(r['cobertura_amazon'], 0.333)
+        self.assertEqual(r['cobertura_editorial'], 0.5)
+
+    def test_vacio(self):
+        self.assertEqual(cc.coberturas([]), {'cobertura': None, 'cobertura_amazon': None,
+                                              'cobertura_editorial': None, 'autoediciones': 0})
 
 
 if __name__ == '__main__':

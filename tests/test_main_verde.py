@@ -200,8 +200,8 @@ class MainVerdeTest(unittest.TestCase):
 class CargaDiferidaTest(unittest.TestCase):
     """CI-026: con main sin comprobar y otro reloj detrás esta noche, la carga se difiere en vez de fallar abierta."""
 
-    def comprobar(self, lecturas, reloj_cron='17 0 * * *', evento='schedule', firmas=(), rc_test=1,
-                  ahora=datetime(2026, 12, 7, 0, 40, tzinfo=timezone.utc)):
+    def comprobar(self, lecturas, reloj_cron='17 22 * * *', evento='schedule', firmas=(), rc_test=1,
+                  ahora=datetime(2026, 12, 6, 22, 40, tzinfo=timezone.utc)):
         with tempfile.TemporaryDirectory() as tmp:
             salida_gh = Path(tmp, 'out')
             entorno = {'RUNNER_TEMP': tmp, 'GITHUB_OUTPUT': str(salida_gh), 'EVENTO': evento, 'RELOJ': reloj_cron,
@@ -235,7 +235,7 @@ class CargaDiferidaTest(unittest.TestCase):
 
     def test_ultimo_reloj_respaldo_y_despachos_no_difieren(self):
         en_curso = lambda: [run(3, status='in_progress', conclusion='')]  # noqa: E731
-        for reloj_cron, evento in (('17 3 * * *', 'schedule'), ('', 'workflow_dispatch'), ('17 0 * * *', 'push')):
+        for reloj_cron, evento in (('17 1 * * *', 'schedule'), ('', 'workflow_dispatch'), ('17 22 * * *', 'push')):
             with self.subTest(reloj_cron=reloj_cron, evento=evento):
                 rc, diferida, out, _ = self.comprobar(en_curso, reloj_cron, evento)
                 self.assertEqual((rc, diferida, out), (0, False, ''), 'sin otro reloj: falla abierto como antes')
@@ -243,12 +243,14 @@ class CargaDiferidaTest(unittest.TestCase):
     def test_reloj_retrasado_mas_alla_del_siguiente_no_difiere(self):
         # Codex P2 en #1900: un 00:17 que arranca tarde (pasadas las 03:17) es ya la última oportunidad.
         en_curso = lambda: [run(3, status='in_progress', conclusion='')]  # noqa: E731
-        casos = (('17 0 * * *', datetime(2026, 12, 7, 1, 46, tzinfo=timezone.utc), True),
-                 ('17 0 * * *', datetime(2026, 12, 7, 1, 47, tzinfo=timezone.utc), False),
-                 ('17 0 * * *', datetime(2026, 12, 7, 3, 30, tzinfo=timezone.utc), False),
-                 ('47 1 * * *', datetime(2026, 12, 7, 3, 16, tzinfo=timezone.utc), True),
-                 ('47 1 * * *', datetime(2026, 12, 7, 3, 17, tzinfo=timezone.utc), False),
-                 ('47 1 * * *', datetime(2026, 12, 7, 8, 28, tzinfo=timezone.utc), False))
+        # La noche cruza la medianoche UTC (21/12): un 23:47 que arranca a las 00:30 aún tiene detrás el 01:17.
+        casos = (('17 22 * * *', datetime(2026, 12, 7, 23, 46, tzinfo=timezone.utc), True),
+                 ('17 22 * * *', datetime(2026, 12, 7, 23, 47, tzinfo=timezone.utc), False),
+                 ('17 22 * * *', datetime(2026, 12, 8, 1, 30, tzinfo=timezone.utc), False),
+                 ('47 23 * * *', datetime(2026, 12, 7, 23, 50, tzinfo=timezone.utc), True),
+                 ('47 23 * * *', datetime(2026, 12, 8, 0, 30, tzinfo=timezone.utc), True),
+                 ('47 23 * * *', datetime(2026, 12, 8, 1, 17, tzinfo=timezone.utc), False),
+                 ('47 23 * * *', datetime(2026, 12, 8, 8, 28, tzinfo=timezone.utc), False))
         for reloj_cron, ahora, difiere in casos:
             with self.subTest(reloj_cron=reloj_cron, ahora=ahora.time()):
                 rc, diferida, _, _ = self.comprobar(en_curso, reloj_cron, ahora=ahora)
@@ -257,8 +259,9 @@ class CargaDiferidaTest(unittest.TestCase):
     def test_reloj_con_siguiente_son_todos_los_crons_menos_el_ultimo(self):
         import yaml
         wf = yaml.safe_load((ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8'))
-        crons = [c['cron'] for c in wf[True]['schedule']]
-        por_hora = sorted(crons, key=lambda c: (int(c.split()[1]), int(c.split()[0])))
+        # La de mediodía no es un reloj de la noche: carga siempre y nunca difiere.
+        crons = [c['cron'] for c in wf[True]['schedule'] if c['cron'] != '17 11 * * *']
+        por_hora = sorted(crons, key=lambda c: mv.minuto_de_noche(int(c.split()[1]), int(c.split()[0])))
         self.assertEqual(sorted(mv.RELOJ_CON_SIGUIENTE), sorted(por_hora[:-1]))
         for actual, siguiente in zip(por_hora, por_hora[1:]):
             minuto, hora = siguiente.split()[:2]

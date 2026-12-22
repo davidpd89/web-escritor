@@ -48,7 +48,7 @@ def test_reanudar_sin_consulta_enlaza_sello(tmp_path, origen):
         mock(refresh, 'sin_tiempo_para_trasladar', return_value=False)
         mock(refresh, 'checkpoints', return_value=['automation/reading-datos-pendiente'])
         mock(refresh, 'carry', return_value=[])
-        mock(refresh, 'barrido_vencido', return_value=False)  # barrido de hoy: reanudar sin consultar (main #2449)
+        mock(refresh, 'motivo_para_consultar', return_value=None)  # mismo día, con altas y barrido al día: sin consultar
         mock(refresh, 'report_skipped')
         mock(refresh, 'chain_report')
         mock(refresh, 'exigir_tiempo')

@@ -20,6 +20,15 @@ class TelegramFabTest(unittest.TestCase):
         css = (ROOT / "assets" / "v1-recommendations.css").read_text(encoding="utf-8")
         self.assertIn(".dp-telegram-fab{", css)
 
+    def test_label_only_on_hover_or_focus(self):
+        """La etiqueta fija ensanchaba el botón y tapaba texto de la ficha: solo con ratón o foco."""
+        css = (ROOT / "assets" / "v1-recommendations.css").read_text(encoding="utf-8")
+        shows = re.findall(r"([^{}]*\.dp-telegram-fab__label)\{display:inline\}", css)
+        self.assertTrue(shows, "la etiqueta debe poder mostrarse con ratón o foco")
+        for selector in shows:
+            for part in selector.split(","):
+                self.assertRegex(part, r":(hover|focus-visible)", f"etiqueta visible sin interacción: {part.strip()}")
+
 
 if __name__ == "__main__":
     unittest.main()

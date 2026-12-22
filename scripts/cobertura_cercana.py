@@ -34,7 +34,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
 from catalogo_amazon import MOTIVO_CUPO, TTL_CARD_LINK, TTL_CATEGORIES, isbn10, isbn13, ttl_listing_url  # noqa: E402
-from reading_ttl_source import ttl_publication_date  # noqa: E402
+from reading_ttl_source import SELF_PUBLISHED, ttl_publication_date  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
 LINK_ISBN = re.compile(r'_([\d-]{13,17})$')
@@ -210,8 +210,29 @@ def clasificar(isbn, publicados, semillas, pendientes, descartados, dia, cuarent
     if isbn in semillas:
         row = semillas[isbn]
         cuando = row.get('siguiente', dia)
-        return 'en_cola', f"intentos {row.get('intentos', 0)}, siguiente {cuando}"
+        # Ya pedida a Amazon sin respuesta: no es un hueco nuestro (21/12: 35 de 40 eran autoediciones 978-84-09 que
+        # Amazon no tiene por ninguna vía). Va aparte para que `cobertura_amazon` mida lo que Amazon sí tiene.
+        estado = 'no_en_amazon_aun' if row.get('intentos', 0) >= 1 else 'en_cola'
+        return estado, f"intentos {row.get('intentos', 0)}, siguiente {cuando}"
     return 'sin_explicar', ''
+
+
+def autoedicion(isbn):
+    """978-84-09 lo da la Agencia del ISBN a autores-editores: autoedición segura. 979-13 no (21/12, GPT): también lo
+    usan sellos pequeños, así que cuenta como editorial."""
+    return isbn.startswith(SELF_PUBLISHED)
+
+
+def coberturas(detalle):
+    """Proporción en la web: de todo, de lo que Amazon ya tiene y de lo que sale de una editorial (sin autoediciones).
+    21/12: de 79 cercanos fuera de la web, 70 eran 978-84-09; la de editorial es la que mide el portal."""
+    def parte(filas):
+        return round(sum(d['situacion'] == 'en_la_web' for d in filas) / len(filas), 3) if filas else None
+    editorial = [d for d in detalle if not autoedicion(d['isbn13'])]
+    return {'cobertura': parte(detalle),
+            'cobertura_amazon': parte([d for d in detalle if d['situacion'] != 'no_en_amazon_aun']),
+            'cobertura_editorial': parte(editorial),
+            'autoediciones': len(detalle) - len(editorial)}
 
 
 def main(argv=None):
@@ -242,10 +263,11 @@ def main(argv=None):
     detalle = []
     for isbn, info in sorted(libros.items()):
         situacion, causa = clasificar(isbn, publicados, semillas, pendientes, descartados, args.dia, cuarentena)
-        detalle.append({'isbn13': isbn, **info, 'situacion': situacion, 'motivo': causa})
+        detalle.append({'isbn13': isbn, **info, 'situacion': situacion, 'motivo': causa,
+                        'autoedicion': autoedicion(isbn)})
     cuenta = Counter(d['situacion'] for d in detalle)
     informe = {'dia': args.dia, 'ventana': [desde, hasta], 'libros': len(detalle), 'situacion': dict(cuenta),
-               'cobertura': round(cuenta['en_la_web'] / len(detalle), 3) if detalle else None,
+               **coberturas(detalle),
                'motivos_fuera': dict(Counter(d['motivo'] for d in detalle if d['situacion'] != 'en_la_web').most_common(10)),
                'completo': not a_medias, 'parado_por': motivo, 'rondas': rondas, 'listados_a_medias': a_medias,
                'peticiones': presupuesto.peticiones, 'errores': presupuesto.errores[-5:],

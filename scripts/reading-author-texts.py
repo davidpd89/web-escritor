@@ -21,6 +21,7 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import os
 import re
 import sys
 import time
@@ -86,8 +87,56 @@ def context(root=ROOT):
     return data, books, authors
 
 
+AMAZON_BIOS_TTL = 3600  # el lector de autores publica amazon-autores.json cada hora (scripts/amazon_autores.py)
+_amazon_bios = {'leido': None, 'bios': {}}
+
+
+def amazon_bios(now=None, leer=None):
+    """{amazon_autor_id: biografía} de la página de autor de Amazon (rama catalogo-estado). Se relee como mucho una vez
+    por hora; si no se puede leer, sigue con lo último leído: sin bio de Amazon el modelo investiga como antes."""
+    now = time.time() if now is None else now
+    if _amazon_bios['leido'] is None or now - _amazon_bios['leido'] >= AMAZON_BIOS_TTL:
+        _amazon_bios['leido'] = now
+        try:
+            import amazon_autores
+            if leer is None:
+                import catalogo_estado
+                leer = catalogo_estado.leer
+            bios = amazon_autores.biografias(leer(amazon_autores.NOMBRE))
+            if bios:
+                _amazon_bios['bios'] = bios
+        except Exception as exc:  # noqa: BLE001 - la bio de Amazon es una ayuda, nunca para el bucle
+            print(f'Bios de Amazon no disponibles: {exc}', file=sys.stderr)
+    return _amazon_bios['bios']
+
+
+def with_amazon_bios(authors, bios):
+    """Pone `biografia_amazon` en los autores con `amazon_autor_id` leído; known_facts la pasa al modelo."""
+    for a in authors or ():
+        if bio := bios.get(a.get('amazon_autor_id') or ''):
+            a['biografia_amazon'] = bio
+    return authors
+
+
+_BOOKS_BY_AUTHOR = {}
+
+
+def books_by_author(books):
+    """Índice nombre → libros, uno por lista de libros: recorrer los ~28 000 libros por cada uno de los ~4 000 autores
+    hacía que pending() tardara más de 3 minutos (y el bucle lo calcula antes de cada autor)."""
+    key = (id(books), len(books))
+    if key not in _BOOKS_BY_AUTHOR:
+        index = {}
+        for b in books:
+            for name in dict.fromkeys(b.get('autores') or ()):
+                index.setdefault(name, []).append(b)
+        _BOOKS_BY_AUTHOR.clear()
+        _BOOKS_BY_AUTHOR[key] = (books, index)  # guarda la lista: su id no se reutiliza mientras siga en el índice
+    return _BOOKS_BY_AUTHOR[key][1]
+
+
 def author_books(a, books):
-    return catalogue._newest_first([b for b in books if a['nombre'] in b['autores']])
+    return catalogue._newest_first(list(books_by_author(books).get(a['nombre'], ())))
 
 
 def payload(a, data, books, authors):
@@ -110,7 +159,26 @@ def payload(a, data, books, authors):
             p[k] = a[k]
     if a.get('identificadores', {}).get('wikipedia'):
         p['wikipedia'] = a['identificadores']['wikipedia']
+    known = known_facts(a)
+    if known:
+        p['datos_conocidos'] = known
     return p
+
+
+def known_facts(a):
+    """Lo ya verificado del autor (bio de Wikipedia o editorial, descripción de Wikidata, bio de Amazon): el modelo lo
+    reescribe con texto propio y solo busca lo que falte, en vez de investigar desde cero. No entra en source_hash: una
+    bio nueva no obliga a reescribir una ficha vigente, solo abarata la siguiente."""
+    known = {}
+    if a.get('biografia_breve') and not a.get('biografia_descartada'):
+        known['biografia'] = a['biografia_breve']
+        if a.get('biografia_fuente_url'):
+            known['biografia_fuente'] = a['biografia_fuente_url']
+    if a.get('biografia_amazon'):
+        known['biografia_amazon'] = a['biografia_amazon']
+    if a.get('wikidata_descripcion'):
+        known['descripcion_wikidata'] = a['wikidata_descripcion']
+    return known
 
 
 def source_hash(p):
@@ -403,17 +471,85 @@ def converse(p, port, wait_min, send=None):
     return converse_with(p, port, wait_min, send, validate, build_prompt(p), 'textos-autor', weak_parts)
 
 
-def save(p, text, errors, state, out=OUT):
+def save(p, text, errors, state, out=OUT, origen=None):
     entry = state.get(p['slug'], {})
     h = source_hash(p)
     base = entry if entry.get('hash') == h else {'hash': h, 'intentos': 0}
     if text is not None and not errors:
-        write_json(out / (p['slug'] + '.json'), {**text, 'fuente_hash': h, 'version': VERSION, 'origen': 'chatgpt-web-' + gpt_modo('textos-autor'),
+        write_json(out / (p['slug'] + '.json'), {**text, 'fuente_hash': h, 'version': VERSION, 'origen': origen or 'chatgpt-web-' + gpt_modo('textos-autor'),
                                                   'fecha_revision': datetime.now(ZoneInfo('Europe/Madrid')).strftime('%Y-%m-%d')})
         state[p['slug']] = {'hash': h, 'intentos': 0}
         return True
     state[p['slug']] = {**base, 'intentos': base.get('intentos', 0) + 1, 'errores': errors[:8]}
     return False
+
+
+RESERVA_S = 3 * 3600  # una ficha con correcciones no pasa de una hora; más es un trabajador muerto
+
+
+def reservar(slug, out=OUT, now=None):
+    """Reserva el autor para este proceso: los carriles de libros ociosos y el bucle de ChatGPT eligen del mismo orden de
+    pendientes y, sin reserva, escribirían la misma ficha a la vez. Una reserva más vieja que RESERVA_S se reutiliza."""
+    path = out / '.reservas' / slug
+    path.parent.mkdir(parents=True, exist_ok=True)
+    now = time.time() if now is None else now
+    try:
+        if now - path.stat().st_mtime < RESERVA_S:
+            return False
+        path.unlink()
+    except FileNotFoundError:
+        pass
+    try:
+        with open(path, 'x', encoding='utf-8') as fh:
+            fh.write(str(os.getpid()))
+    except FileExistsError:
+        return False
+    return True
+
+
+def liberar(slug, out=OUT):
+    try:
+        (out / '.reservas' / slug).unlink()
+    except FileNotFoundError:
+        pass
+
+
+def save_shared(p, text, errors, state_path, out, origen=None):
+    """save() sobre el estado leído en el momento: varios procesos escriben el mismo state.json."""
+    state = read_json(state_path, {})
+    ok = save(p, text, errors, state, out, origen)
+    write_json(state_path, state)
+    return ok
+
+
+_PENDING = {'at': 0.0, 'rows': []}
+PENDING_TTL_S = 1800
+
+
+def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time):
+    """Una ficha de autor con el `send` de otro proveedor (Copilot, Gemini, Meta): la usan los carriles de libros cuando
+    no les queda ningún libro. La lista de pendientes se recalcula cada PENDING_TTL_S; lo ya escrito por otro proceso
+    se salta por su fichero o su reserva. Devuelve None si no hay autor libre, o True/False según se guardó."""
+    data, books, authors = context()
+    with_amazon_bios(authors, amazon_bios())
+    if now() - _PENDING['at'] > PENDING_TTL_S or not _PENDING['rows']:
+        _PENDING.update(at=now(), rows=[a['slug'] for a in pending(data, books, authors, read_json(state_path, {}), out)])
+    by_slug = {a['slug']: a for a in authors}
+    while _PENDING['rows']:
+        slug = _PENDING['rows'].pop(0)
+        if slug not in by_slug or (out / (slug + '.json')).exists() or not reservar(slug, out):
+            continue
+        try:
+            p = payload(by_slug[slug], data, books, authors)
+            origen = getattr(send, 'origen', None)
+            print(f'Autor {slug} ({len(p["libros_en_la_web"])} obras) con {origen}', flush=True)
+            text, errors = converse(p, port, wait_min, send)
+            ok = save_shared(p, text, errors, state_path, out, origen)
+            print('  autor guardado' if ok else '  autor rechazado: ' + '; '.join(errors), flush=True)
+            return ok
+        finally:
+            liberar(slug, out)
+    return None
 
 
 def loop(args):
@@ -435,23 +571,28 @@ def _loop(args, state, result):
     deadline, done = time.time() + args.hours * 3600, 0
     while time.time() < deadline and done < args.max:
         data, books, authors = context()
-        todo = [a for a in pending(data, books, authors, state) if not args.slug or a['slug'] in args.slug][:1]
+        with_amazon_bios(authors, amazon_bios())
+        todo = [a for a in pending(data, books, authors, read_json(STATE, {}))
+                if (not args.slug or a['slug'] in args.slug) and not (OUT / '.reservas' / a['slug']).exists()][:1]
         if not todo:
             print('Sin pendientes', flush=True)
             break
+        if not reservar(todo[0]['slug']):
+            continue
         p = payload(todo[0], data, books, authors)
         print(f'{p["slug"]} ({len(p["libros_en_la_web"])} obras en la web)', flush=True)
         try:
             text, errors = converse(p, args.port, args.wait_min)
         except Exception as exc:  # noqa: BLE001 - un fallo del navegador no gasta intentos del autor
+            liberar(p['slug'])
             wait = rt.idle_seconds(exc)
             print(f'  {type(exc).__name__}: {exc}; espera {wait // 60:.0f} min', flush=True)
             if type(exc).__name__ == 'ChatGPTLoginRequired':
                 return 2
             time.sleep(wait)
             continue
-        ok = save(p, text, errors, state)
-        write_json(STATE, state)
+        ok = save_shared(p, text, errors, STATE, OUT)
+        liberar(p['slug'])
         done += 1
         result['since'] += ok
         print('  guardado' + (' (no identificado: no se publica)' if ok and not text.get('identificado') else '') if ok else '  rechazado: ' + '; '.join(errors), flush=True)

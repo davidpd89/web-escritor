@@ -1091,6 +1091,58 @@ class SemillasFechas(unittest.TestCase):
             self.assertEqual(prov.calls, [('getitems', [ca.isbn10(dated)])])
 
 
+    def test_seed_retries_follow_its_release_date(self):
+        # 21/12: una semilla del 21/12 con 5 intentos esperaba al 05/01; junto a su salida se pide a diario.
+        def row(fecha, intentos):
+            return {'fecha': fecha, 'intentos': intentos}
+        self.assertEqual(ca.seed_next(row('2026-12-21', 5), '2026-12-20'), '2026-12-21')
+        self.assertEqual(ca.seed_next(row('2026-12-21', 6), '2026-12-28'), '2026-12-29')  # no se descarta aún
+        # Lejos de la salida: el escalón normal, sin pasar del comienzo de la ventana.
+        self.assertEqual(ca.seed_next(row('2027-01-20', 7), '2026-12-21'), '2026-12-29')
+        self.assertEqual(ca.seed_next(row('2027-01-20', 6), '2027-01-10'), '2027-01-13')
+        self.assertEqual(ca.seed_next(row('2027-01-20', 1), '2026-12-21'), '2026-12-22')
+        # Pasada la ventana quedan las dos últimas esperas y después se descarta.
+        self.assertEqual(ca.seed_next(row('2026-12-01', 5), '2026-12-09'), '2026-12-25')
+        self.assertEqual(ca.seed_next(row('2026-12-01', 6), '2026-12-25'), '2027-01-24')
+        self.assertIsNone(ca.seed_next(row('2026-12-01', 7), '2027-01-08'))
+        # Sin fecha, como siempre.
+        self.assertEqual(ca.seed_next({'intentos': 2}, '2026-12-21'), '2026-12-23')
+        self.assertIsNone(ca.seed_next({'intentos': 7}, '2026-12-21'))
+
+    def test_getitems_miss_near_release_is_searched_again_today(self):
+        near, far = isbn('978840990212'), isbn('978841114003')
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            ca.write_json(ca.seeds_path(), {'cola': {
+                near: {'primera': '2026-12-19', 'intentos': 0, 'siguiente': '2026-12-21', 'fecha': '2026-12-23'},
+                far: {'primera': '2026-12-19', 'intentos': 0, 'siguiente': '2026-12-21', 'fecha': '2027-03-01'}}})
+
+            class Prov(FakeProvider):
+                def post(self, url, body, headers):  # getItems no la da; la búsqueda por ISBN-13 sí
+                    if url == ca.ITEMS:
+                        self.calls.append(('getitems', body['itemIds']))
+                        return {'itemsResult': {'items': []}}
+                    self.calls.append(('busqueda', body['keywords']))
+                    return {'searchResult': {'items': [item('B0HTJSFYK4', near)]}}
+
+            prov = Prov()
+            with (Path(tmp) / 'raw.jsonl').open('w', encoding='utf-8') as out:
+                res = ca.por_isbn(prov, 'tag', '2026-12-21', out, 5)
+            self.assertEqual(prov.calls[-1], ('busqueda', near))
+            self.assertEqual((res['encontradas'], res['por_via']['getitems']['repescadas']), (1, 1))
+            queue = json.loads(ca.seeds_path().read_text(encoding='utf-8'))['cola']
+            self.assertEqual(list(queue), [far])  # la lejana no se repesca: sigue su calendario
+            self.assertEqual(queue[far]['intentos'], 1)
+            # Una semilla cercana dejada para enero por el calendario viejo vuelve a pedirse hoy.
+            queue[far] |= {'fecha': '2026-12-22', 'siguiente': '2027-01-05', 'intentos': 5}
+            ca.write_json(ca.seeds_path(), {'cola': queue})
+            with (Path(tmp) / 'raw.jsonl').open('w', encoding='utf-8') as out:
+                res = ca.por_isbn(Prov(), 'tag', '2026-12-21', out, 5)
+            self.assertEqual(res['debidas'], 1)
+            row = json.loads(ca.seeds_path().read_text(encoding='utf-8'))['cola'][far]
+            self.assertEqual((row['siguiente'], row['intentos']), ('2026-12-22', 4))
+
+
 class MasVendidos(unittest.TestCase):
     """P10-5 (19/12): Top semanal de todostuslibros → foto en el estado y ausentes del catálogo a la cola."""
 

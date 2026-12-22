@@ -6,6 +6,8 @@ Datos del autor en nuestra web (los libros son ediciones a la venta en España; 
 
 {{AUTOR}}
 
+Si llega "datos_conocidos", son datos ya verificados de este autor: úsalos como base de "intro" y "biografia" y reescríbelos con palabras propias (como mucho siete palabras seguidas iguales a las suyas). Busca en internet solo lo que no traen: obras con su año, sagas, premios o adaptaciones, y las fuentes. Su "biografia_fuente" cuenta como fuente consultada.
+
 Responde con un único bloque ```json con este objeto, sin texto fuera del bloque:
 
 ```json
