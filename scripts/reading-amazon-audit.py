@@ -330,8 +330,10 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         records = amazon_listados_aplicar.combinar(records, filas, data['libros'], arbol)
     stats = {'formats_added': 0, 'covers_replaced': 0, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0,
              'categories_added': 0, 'pages_added': 0, 'sagas_added': 0}
-    published = [(book, records[book['id']]) for book in data['libros']
-                 if book.get('estado') == 'publicado' and records.get(book['id'])]
+    # Las filas de los listados fechan con hora (para comparar valoraciones); los campos del libro solo guardan el
+    # día (check-reading-data: «fecha ISO obligatoria»). Se normaliza aquí, en la única entrada al catálogo (#2651).
+    published = [(book, {**records[book['id']], 'fecha': str(records[book['id']].get('fecha') or '')[:10] or today.isoformat()})
+                 for book in data['libros'] if book.get('estado') == 'publicado' and records.get(book['id'])]
     for book, record in published:
         stats['formats_added'] += apply_audit(book, record, tag)
         stats['synopses_added'] += apply_synopsis(book, record)
