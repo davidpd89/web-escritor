@@ -22,6 +22,7 @@ from decimal import Decimal, InvalidOperation
 
 from reading_intake_core import clean_title, edition_date, isbn13, normalize_text, strip_shouting, decode_text_entities, tidy_prose
 from reading_taxonomy import keyword_list
+from reading_sinopsis_idioma import TRANSLATION_INLINE
 
 AGENT = 'DavidPortoReadingCatalogue/1.0 (+https://davidportodiaz.com)'
 PRODUCT_PATH = re.compile(r'^/es/[^/?]+/\d+-libro-[^/?]+-(97[89]\d{10})/?$')
@@ -79,7 +80,15 @@ def _synopsis_paragraphs(value):
     paragraphs = parser.paragraphs
     # Tras la cabecera de la traducción va el mismo texto en inglés: ni la sinopsis ni el extracto lo usan.
     cut = next((i for i, p in enumerate(paragraphs) if i and TRANSLATION_STOP.fullmatch(normalize_text(p))), None)
-    return paragraphs[:cut]
+    paragraphs = paragraphs[:cut]
+    # La misma cabecera en línea, tras el punto final del texto español («…aporta. ENGLISH DESCRIPTION Why do…»,
+    # 10 libros 22/12): el párrafo termina en ella y no sigue nada.
+    for i, p in enumerate(paragraphs):
+        inline = TRANSLATION_INLINE.search(p)
+        if inline:
+            head = p[:inline.start()].rstrip()
+            return paragraphs[:i] + ([head] if head else [])
+    return paragraphs
 
 
 def editorial_excerpt(value, limit=24):
