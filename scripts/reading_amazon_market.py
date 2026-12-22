@@ -1346,10 +1346,17 @@ def audit_book(book,fetch,day):
     rating=page_rating(document)
     synopsis=page_synopsis(document)  # '' también se guarda: la ficha ya se miró y no tiene descripción
     ficha=page_ficha(document)
+    # 22/12: las fichas de un solo formato no pintan selector y su precio solo está en la caja de compra; 61 de 70
+    # fichas leídas ese día quedaban sin ningún precio. La caja es el precio de la propia ficha (la del ASIN abierto).
+    own=next((f for f,a in record['amazon'].items() if a==asin and f!='audiolibro'),None)
+    caja=edge_extract(document).get('precio')
+    buybox=euros_cents(caja) if isinstance(caja,str) else None
+    if own and buybox and 50<=buybox<=50000 and own not in ficha.get('precios',{}):
+        ficha.setdefault('precios',{})[own]=buybox
     if ficha and record['amazon'].get('audiolibro'):
         audible=audible_public_price(fetch,record['amazon']['audiolibro'],ficha.get('precios',{}).get('audiolibro_socio'))
         if audible:
-            ficha['precios']['audiolibro']=audible
+            ficha.setdefault('precios',{})['audiolibro']=audible
     return {**record,'estado':'ok','portada_amazon':page_cover_url(document),**({'valoracion':rating} if rating else {}),
             'sinopsis_amazon':synopsis,'sinopsis_v':SINOPSIS_V,**({'ficha':ficha} if ficha else {})}
 
