@@ -169,3 +169,25 @@ class LectorSinScroll(unittest.TestCase):
         self.assertTrue(enviados)
         self.assertNotIn('mouseWheel', enviados)
         self.assertFalse(hasattr(amazon_edge.Lector, 'humano'))
+
+
+class LectorAbrirTest(unittest.TestCase):
+    """22/12: un timeout de websocket al abrir mató el bucle del lector de listados; ahora sale como OSError."""
+
+    def test_fallo_no_oserror_al_abrir_sale_como_oserror_y_cierra_la_pestana(self):
+        import amazon_edge
+        import websocket
+        llamadas = []
+
+        def falso_json(path, method='GET'):
+            llamadas.append(path)
+            return {'id': 'T1', 'webSocketDebuggerUrl': 'ws://127.0.0.1:1/x'}
+
+        lector = amazon_edge.Lector()
+        with mock.patch.object(amazon_edge, 'lanzar_edge'), mock.patch.object(amazon_edge, '_json', falso_json), \
+                mock.patch.object(websocket, 'create_connection', side_effect=websocket.WebSocketTimeoutException('lento')):
+            with self.assertRaises(OSError):
+                lector.abrir()
+        self.assertIsNone(lector.ws)
+        self.assertIsNone(lector.tab)
+        self.assertIn('/json/close/T1', llamadas)

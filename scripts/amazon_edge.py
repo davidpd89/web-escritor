@@ -76,10 +76,20 @@ class Lector:
 
     def abrir(self):
         import websocket  # websocket-client
-        lanzar_edge()
-        self.tab = _json('/json/new?about:blank', method='PUT')
-        self.ws = websocket.create_connection(self.tab['webSocketDebuggerUrl'], timeout=CARGA_S, suppress_origin=True)
-        self.send('Page.enable')
+        # 22/12: un Edge lento dejó caer create_connection con WebSocketTimeoutException, que no es OSError; los turnos
+        # llaman a abrir() fuera de su try y el bucle entero murió (lector de listados parado hasta el arranque diario).
+        # Cualquier fallo al abrir sale como OSError y sin pestaña a medias: el turno lo cuenta como error y sigue.
+        try:
+            lanzar_edge()
+            self.tab = _json('/json/new?about:blank', method='PUT')
+            self.ws = websocket.create_connection(self.tab['webSocketDebuggerUrl'], timeout=CARGA_S, suppress_origin=True)
+            self.send('Page.enable')
+        except OSError:
+            self.cerrar()
+            raise
+        except Exception as exc:  # noqa: BLE001 - websocket-client y respuestas raras de /json/new
+            self.cerrar()
+            raise OSError(f'Edge lector sin abrir: {exc!r}') from exc
 
     def cerrar(self):
         try:
