@@ -81,6 +81,22 @@ class Abandonados(unittest.TestCase):
         self.limpiar(estado='OPEN')
         self.assertTrue(path.exists())
 
+    def test_operativo_suelto_con_estado_local_se_queda(self):
+        # 22/12: wt-amazon-edge-lector (suelto, en origin/main) salió como «sin PR, ya en main» con su registro en .local.
+        with open(self.repo / '.git' / 'info' / 'exclude', 'a') as f:
+            f.write('.local/\n')   # como en el repo: git status no lo ve
+        operativo, vacio = self.nuevo('wt-amazon-edge-lector'), self.nuevo('wt-suelto')
+        (operativo / '.local' / 'reading-amazon-audit').mkdir(parents=True)
+        (operativo / '.local' / 'reading-amazon-audit' / 'audit.json').write_text('{}')
+        (vacio / '.local' / '__pycache__').mkdir(parents=True)
+        with mock.patch.object(wt, 'INACTIVO_HORAS', 0), mock.patch.object(wt, 'ABANDONO_HORAS', 10 ** 6):
+            with mock.patch.object(wt, 'REPO', self.repo), mock.patch.object(wt, 'RESTOS', self.tmp / 'restos.txt'), \
+                    mock.patch.object(wt, 'lineas_de_procesos', lambda: ''), \
+                    mock.patch.object(wt, 'pr_de_rama', lambda rama, repo: ('SIN-PR', '')):
+                wt.limpiar(True)
+        self.assertTrue(operativo.exists())
+        self.assertFalse(vacio.exists())   # solo cachés en .local: sigue saliendo
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -75,6 +75,31 @@ class AmazonAuditTests(unittest.TestCase):
             public = json.loads((tree / 'data/reading-amazon-audit.json').read_text(encoding='utf-8'))['libros']
             self.assertNotIn('sinopsis_amazon', public['lib-1'])
 
+    def test_publishing_adds_to_the_published_register_instead_of_replacing_it(self):
+        # 22/12: el registro local solo tenía lo leído ese día y la PR dejaba 422 libros donde main tenía 4.945.
+        with tempfile.TemporaryDirectory() as tmp:
+            tree = Path(tmp)
+            (tree / 'data').mkdir()
+            gone = {**BOOK, 'id': 'lib-3', 'estado': 'retirado'}
+            (tree / 'data/reading-catalogue.json').write_text(
+                json.dumps({'libros': [{**BOOK}, {**BOOK, 'id': 'lib-2'}, gone]}), encoding='utf-8')
+            old = {'fecha': '2026-12-15', 'estado': 'ok', 'amazon': {}}
+            (tree / 'data/reading-amazon-audit.json').write_text(
+                json.dumps({'libros': {'lib-2': old, 'lib-3': old, 'lib-1': {**old, 'estado': 'sin_ficha'}}}), encoding='utf-8')
+            record = audit_book({**BOOK}, lambda url: PAGE + DESCRIPTION, '2026-12-22')
+            audit.apply_records(tree, {'lib-1': record}, 'davidporto-21', covers=0)
+            public = json.loads((tree / 'data/reading-amazon-audit.json').read_text(encoding='utf-8'))['libros']
+            self.assertEqual(sorted(public), ['lib-1', 'lib-2'])  # el retirado sale; el ya publicado se queda
+            self.assertEqual(public['lib-2'], old)
+            self.assertEqual(public['lib-1']['fecha'], '2026-12-22')  # lo leído ahora manda
+
+    def test_reader_skips_books_already_audited_in_main_without_a_local_register(self):
+        now = datetime(2026, 12, 22, 12, tzinfo=audit.MADRID)
+        completo = {**BOOK, 'sinopsis_breve': 'Algo.', 'formatos_compra': [{'formato': 'tapa-blanda', 'precio_centimos': 1990}]}
+        data = {'libros': [completo, {**completo, 'id': 'lib-2'}]}
+        vistos = {'lib-1': {'fecha': '2026-12-20', 'estado': 'ok', 'amazon': {}}}  # el publicado no lleva sinopsis_v
+        self.assertEqual([b['id'] for b in audit.due(data, {**vistos, **{}}, now)], ['lib-2'])
+
     def test_amazon_synopsis_never_publishes_a_space_before_punctuation(self):
         # Las descripciones de Amazon pegan la etiqueta en línea al signo («<i>mágicas</i> .»): al quitar la
         # etiqueta queda «mágicas .». La ingesta lo limpiaba al escribir, pero la auditoría publica por otra vía;

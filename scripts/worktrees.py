@@ -293,6 +293,17 @@ def lineas_de_procesos() -> str | None:
     return r.stdout.lower().replace('\\', '/') if r.returncode == 0 else None
 
 
+LOCAL_DESECHABLE = {'__pycache__', 'materializado.huella'}
+
+
+def estado_local(path: Path) -> bool:
+    """El worktree guarda estado propio en .local/ (registros, logs de bucles), más allá de cachés."""
+    try:
+        return any(p.name not in LOCAL_DESECHABLE for p in (path / '.local').iterdir())
+    except OSError:
+        return False
+
+
 def en_uso(path: Path, procesos: str | None) -> bool:
     return procesos is None or str(path).lower().replace('\\', '/') in procesos
 
@@ -382,7 +393,11 @@ def limpiar(borrar: bool, repos: list[Path] | None = None, presion: bool = False
             # Sin PR (ci0xx, s19-*, autorepair-*, cabezas sueltas): el 16/12 eran ~60 y nunca salían. Solo si su
             # punta ya está en origin/main (rama fusionada sin PR) e inactiva; una rama solo empujada puede ser
             # trabajo en curso de otro y queda.
-            huerfana = (estado in ('SIN-PR', 'SIN-RAMA') and en_main(path) and horas_sin_tocar(path) >= INACTIVO_HORAS)
+            # Un operativo suelto (wt-amazon-edge-*, wt-textos-*) apunta a origin/main y guarda su estado en .local/,
+            # que git status no ve: el 22/12 salió así el lector de Amazon con su registro de un mes. Sin rama y con
+            # estado local, queda.
+            huerfana = (estado in ('SIN-PR', 'SIN-RAMA') and en_main(path) and horas_sin_tocar(path) >= INACTIVO_HORAS
+                        and not (estado == 'SIN-RAMA' and estado_local(path)))
             apto = (cerrada and not nuevo_commit or en_origin or huerfana) and not sucio and not usado
             nota = (' (cambios sin commit)' if sucio else ' (en uso)' if usado
                     else ' (commits tras la PR)' if nuevo_commit else ' (abierta, ya en origin)' if apto and en_origin
