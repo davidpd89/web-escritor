@@ -67,6 +67,15 @@ def puntuacion(texto):
     return valor if 0 < valor <= 5 else None
 
 
+def mas_vendido(fila):
+    """La insignia «Más vendido» de la tarjeta es el nº 1 de Amazon en `insignia_en` (su departamento): misma forma que
+    los puestos de la ficha (`mas_vendidos`), para que lleguen al libro por el mismo camino (apply_ficha_completa).
+    «Oferta flash» y «Finaliza en» son ofertas del día, no del libro: no se guardan."""
+    es = fila.get('insignia_tipo') == 'BEST_SELLER' or str(fila.get('insignia') or '').strip().casefold() == 'más vendido'
+    categoria = str(fila.get('insignia_en') or '').strip()
+    return {'puesto': 1, 'categoria': categoria} if es and categoria else None
+
+
 def registro(fila, arbol=None):
     """Fila del listado -> registro con la forma del de la ficha (estado, asin, fecha, amazon, ficha, valoracion...).
     Con el árbol de departamentos, también sus `categorias_amazon`."""
@@ -98,6 +107,8 @@ def registro(fila, arbol=None):
         nuevo['valoracion'] = {'puntuacion': nota, 'numero_valoraciones': int(fila.get('opiniones') or 0)}
     if fila.get('imagen'):
         nuevo['portada_amazon'] = PORTADA.format(fila['imagen'])
+    if (puesto := mas_vendido(fila)):
+        nuevo['ficha']['mas_vendidos'] = [puesto]
     if arbol and (categorias := rutas(fila.get('nodos'), arbol)):
         nuevo['categorias_amazon'] = categorias
     return nuevo
@@ -114,6 +125,12 @@ def unir(ficha, listado):
     datos['precios'] = {**listado['ficha']['precios'], **(datos.get('precios') or {})}
     if not datos.get('pvp_centimos') and listado['ficha'].get('pvp_centimos'):
         datos['pvp_centimos'] = listado['ficha']['pvp_centimos']
+    # La insignia del listado entra si la ficha no trae puestos o si el listado la vio después, con su propia fecha
+    # (la del registro es la de la ficha y la insignia caduca a los BESTSELLER_DAYS).
+    if listado['ficha'].get('mas_vendidos') and (not datos.get('mas_vendidos')
+                                                 or listado['fecha'][:10] > str(ficha.get('fecha'))[:10]):
+        datos['mas_vendidos'] = listado['ficha']['mas_vendidos']
+        datos['mas_vendidos_fecha'] = listado['fecha'][:10]
     junto['ficha'] = datos
     if listado.get('categorias_amazon'):
         junto['categorias_amazon'] = listado['categorias_amazon']

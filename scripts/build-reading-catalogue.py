@@ -1955,9 +1955,18 @@ def bestseller_ids(today, root=None):
                      and str(r.get('actualizado_en') or '')[:10] >= since)
 
 
+def numero_uno_reciente(b, today):
+    """Nº 1 de Amazon en algún departamento (la insignia «Más vendido» de su tarjeta en los listados, o el puesto de su
+    ficha) leído hace ≤ BESTSELLER_DAYS días: es lo mismo que Amazon marca como «Más vendido»."""
+    mv = b.get('mas_vendidos_amazon') or {}
+    since = (date.fromisoformat(today) - timedelta(days=BESTSELLER_DAYS)).isoformat()
+    return str(mv.get('fecha') or '')[:10] >= since and any(p.get('puesto') == 1 for p in mv.get('puestos') or [])
+
+
 def bestseller_badge(b):
     """Insignia «Más vendido» arriba a la izquierda de la portada, sin número ni categoría (David, 21/12)."""
-    if b['id'] not in bestseller_ids(HOY or site_clock.site_today().isoformat()):
+    today = HOY or site_clock.site_today().isoformat()
+    if b['id'] not in bestseller_ids(today) and not numero_uno_reciente(b, today):
         return ''
     return '<span class="catalogue-badge catalogue-badge--bestseller">Más vendido</span>'
 
