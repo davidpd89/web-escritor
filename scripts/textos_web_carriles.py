@@ -1,4 +1,4 @@
-"""Tarea Gemini 9229 + Meta 9239 + Copilot 9264 con código fijado en un worktree operativo propio.
+"""Tarea Gemini 9229 + Meta 9239 + Copilot 9264 (un carril) con código fijado en un worktree operativo propio.
 
 No cambia checkout ni actualiza código mientras los hijos están vivos. --base conserva los
 perfiles, estados, salida y bloqueo del servicio anterior. Agrupación optativa por CLI.
@@ -15,10 +15,13 @@ from meta_control import file_lock
 
 ROOT = Path(__file__).resolve().parents[1]
 CARRILES = [('gemini', 'gemini-web', 9229, False), ('meta', 'meta', 9239, True),
-            ('copilot', 'copilot-web', 9264, False), ('copilot2', 'copilot-web', 9266, True)]
+            ('copilot', 'copilot-web', 9264, False)]
+# 22/12 (David): un solo carril de Copilot (9264, una pestaña) enviando al doble de ritmo (copilot_web.ESPACIO_ENVIOS_S
+# 60 -> 30 s). Los dos carriles compartían ese espaciado: el 20/12 enviaron 1.381 mensajes de un tope de 1.440, así que
+# el segundo Edge (9266, ~1 GB de RAM) no sumaba velocidad; ahora el ritmo lo marca el espaciado de un único carril.
 # Copilot usa el perfil con la sesión Business que abre el lanzador de Edge (9264): una sola sesión que renovar.
 # Las reservas de la carpeta out compartida reparten los libros (y con --agrupar-autor, los autores) entre carriles.
-PERFILES = {'copilot': Path.home() / '.edge-copilot-9264', 'copilot2': Path.home() / '.edge-copilot-9266'}
+PERFILES = {'copilot': Path.home() / '.edge-copilot-9264'}
 # 18/12: los carriles escribían en <base>/out, que nadie publica, con reservas propias: 4.144 fichas sin subir y
 # 13.837 repetidas con GPT/Meta 9265. Por defecto usan la salida que publica la tarea web-escritor-textos a las 21 h.
 SALIDA_PUBLICADA = Path(r'C:\GIT\wt-textos-bucle\.local\reading-texts\out')
@@ -26,8 +29,8 @@ SALIDA_PUBLICADA = Path(r'C:\GIT\wt-textos-bucle\.local\reading-texts\out')
 # 9 h) y Gemini agota el plazo del turno (17 de 151 guardadas). Meta 9239 guarda 20/20. Con lote 5, GPT y Meta 9265
 # guardan más del 95 %.
 # 18/12 tarde: con el lector que no pierde respuestas fuera de las 3 visibles, Copilot (cuenta 2, 9266) guardó 5 de 6 por
-# lote; el tope 2 venía de la medición anterior. Copilot 2 recorre la cola desde el final para no chocar con Copilot 1.
-LOTE_MAX = {'copilot': 6, 'copilot2': 6, 'gemini': 5}
+# lote; el tope 2 venía de la medición anterior.
+LOTE_MAX = {'copilot': 6, 'gemini': 5}
 # 22/12: los cuatro carriles arrancaban a la vez y, como cada uno se reinicia solo al cumplir su hora, seguían
 # sincronizados: cuatro cargas del catálogo y cuatro cálculos de la cola a la misma hora dejaron el equipo sin RAM
 # (626 MB libres, lectores Amazon paginando). Escalonados al arrancar, el desfase se mantiene en los reinicios.
