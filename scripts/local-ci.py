@@ -31,6 +31,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import git_estado  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
+import proceso  # noqa: E402  (git de red con plazo: al vencer cae el árbol entero)
 PORTS = (4173, 4175)
 TIMEOUT = 900
 # Pruebas y comprobaciones de solo lectura: node qa|tests, node --check|--test, python tests, check-*/audit-* y
@@ -585,7 +587,7 @@ def main(argv=None):
         return unittest_shard(args.unittest_shard)
     sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 
-    subprocess.run(['git', 'fetch', '-q', 'origin', 'main'], cwd=ROOT)
+    proceso.git_red(['git', 'fetch', '-q', 'origin', 'main'], cwd=ROOT)
     base = git('merge-base', 'HEAD', 'origin/main')
     CONTEXTO.update(contexto_pr(base))
     changed = set(git_estado.nombres(ROOT, 'diff', '--name-only', base))

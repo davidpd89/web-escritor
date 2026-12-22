@@ -40,10 +40,11 @@ def run(cmd, *, timeout: float, check: bool = False, capture_output: bool = Fals
     en dos horas, que se pisaban entre sí y hacían vencer los siguientes. Mismo contrato que subprocess.run."""
     if capture_output:
         kw['stdout'] = kw['stderr'] = subprocess.PIPE
-    kw.setdefault('stdin', subprocess.DEVNULL)
+    entrada = kw.pop('input', None)
+    kw.setdefault('stdin', subprocess.DEVNULL if entrada is None else subprocess.PIPE)
     with subprocess.Popen(cmd, start_new_session=os.name != 'nt', **kw) as p:  # noqa: S603  # nosec B603
         try:
-            out, err = p.communicate(timeout=timeout)
+            out, err = p.communicate(entrada, timeout=timeout)
         except subprocess.TimeoutExpired:
             matar_arbol(p.pid)
             try:
@@ -52,6 +53,26 @@ def run(cmd, *, timeout: float, check: bool = False, capture_output: bool = Fals
                 pass   # un nieto fuera del árbol con la tubería abierta: se abandona
             raise
     r = subprocess.CompletedProcess(cmd, p.returncode, out, err)
+    if check:
+        r.check_returncode()
+    return r
+
+
+PLAZO_RED = 300   # s para un fetch/ls-remote/push/clone: GitHub contesta en segundos; el colgado no vuelve nunca
+
+
+def git_red(cmd, *, timeout: float = PLAZO_RED, check: bool = False, **kw):
+    """git que habla con GitHub (fetch, ls-remote, push, clone), siempre con plazo.
+
+    22/12: un `git fetch` de catalogo_estado.leer() sin plazo se quedó parado en su rev-list y dejó las fichas de
+    autor sin escribir una hora. Al vencer el plazo cae el árbol entero y se devuelve VENCIDO como un fallo de red
+    más (con check=True, CalledProcessError), para que el reintento o el aviso que ya tenga quien llama sigan igual."""
+    try:
+        r = run(cmd, timeout=timeout, **kw)
+    except subprocess.TimeoutExpired as exc:
+        vacio = '' if kw.get('text') or kw.get('encoding') else b''
+        aviso = f'git sin respuesta en {timeout:g} s'
+        r = subprocess.CompletedProcess(cmd, VENCIDO, exc.output or vacio, aviso if vacio == '' else aviso.encode())
     if check:
         r.check_returncode()
     return r

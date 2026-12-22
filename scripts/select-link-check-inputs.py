@@ -16,6 +16,8 @@ from pathlib import Path
 import sys as _sys
 _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
+_sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ci'))
+import proceso  # noqa: E402  (git de red con plazo: al vencer cae el árbol entero)
 
 
 # Lo que ninguna página enlaza: borrarlo no rompe enlaces (Pagefind carga sus trozos por JS, no por <a>/<img>).
@@ -259,10 +261,10 @@ def _prefetch(root,rev,paths):
         if path in wanted and len(parts)==3 and parts[1]=='blob':
             oids.append(parts[2])
     if oids:
-        subprocess.run(['git','-c','fetch.negotiationAlgorithm=noop','fetch',remote,'--no-tags',  # skipcq: BAN-B607
+        proceso.git_red(['git','-c','fetch.negotiationAlgorithm=noop','fetch',remote,'--no-tags',  # skipcq: BAN-B607
                         '--no-write-fetch-head','--recurse-submodules=no','--filter=blob:none','--stdin'],
-                       cwd=root,input=''.join(o+chr(10) for o in oids).encode('ascii'),check=False,
-                       stdout=subprocess.DEVNULL)
+                        cwd=root,input=''.join(o+chr(10) for o in oids).encode('ascii'),
+                        stdout=subprocess.DEVNULL)
     return len(oids)
 
 

@@ -37,6 +37,8 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 # no tiene, p. ej., git_estado.en_indice.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import git_estado  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
+import proceso  # noqa: E402  (git de red con plazo: al vencer cae el árbol entero)
 import materializar_generados as materializar  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
@@ -301,10 +303,9 @@ def precargar(onto: str) -> int:
         return 0
     oids = blobs_del_rebase(onto)
     if oids:
-        r = subprocess.run(['git', '-c', 'fetch.negotiationAlgorithm=noop', 'fetch', remoto, '--no-tags',
+        r = proceso.git_red(['git', '-c', 'fetch.negotiationAlgorithm=noop', 'fetch', remoto, '--no-tags',
                             '--no-write-fetch-head', '--recurse-submodules=no', '--filter=blob:none', '--stdin'],
-                           cwd=ROOT, input=''.join(o + '\n' for o in oids).encode('ascii'), capture_output=True,
-                           check=False)
+                            cwd=ROOT, input=''.join(o + '\n' for o in oids).encode('ascii'), capture_output=True)
         if r.returncode != 0:
             print('Aviso: la precarga de blobs falló; el rebase los pedirá uno a uno:\n'
                   + r.stderr.decode('utf-8', 'replace')[-800:])

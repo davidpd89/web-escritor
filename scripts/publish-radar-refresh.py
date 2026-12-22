@@ -38,8 +38,8 @@ def remote_heads(pattern, cwd=None, intentos=RED_INTENTOS):
     todo lo consultado sin guardarlo (S01, ronda 5 de la revisión GPT, 25/11)."""
     for intento in range(1, intentos + 1):
         try:
-            return subprocess.check_output(['git', 'ls-remote', '--heads', 'origin', pattern], cwd=cwd, text=True,
-                                           stderr=subprocess.PIPE)
+            return proceso_ci.git_red(['git', 'ls-remote', '--heads', 'origin', pattern], cwd=cwd, text=True,
+                                      stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True).stdout
         except subprocess.CalledProcessError as exc:
             if intento == intentos:
                 raise

@@ -18,6 +18,9 @@ import tempfile
 import time
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
+import proceso  # noqa: E402  (git de red con plazo: al vencer cae el árbol entero)
+
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / '.local/catalogo'
 BRANCH = 'catalogo-estado'
@@ -35,9 +38,15 @@ class EstadoDesfasado(RuntimeError):
     """Otro proceso cambió ficheros de estado en la rama desde que se restauró: guardar los pisaría."""
 
 
+ORDENES_RED = {'fetch', 'ls-remote', 'push'}
+
+
 def git(*args, env=None, data=None, check=True):
-    return subprocess.run(['git', *args], cwd=ROOT, check=check, capture_output=True, input=data,
-                          env={**os.environ, **(env or {})})
+    """22/12: las órdenes de red van con plazo (un fetch colgado paró las fichas de autor una hora); al vencer
+    devuelven VENCIDO como cualquier error de red, y red() o el bucle del push reintentan."""
+    correr = proceso.git_red if args and args[0] in ORDENES_RED else subprocess.run
+    return correr(['git', *args], cwd=ROOT, check=check, capture_output=True, input=data,
+                  env={**os.environ, **(env or {})})
 
 
 RED_INTENTOS = 4

@@ -18,6 +18,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import git_estado
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
+import proceso  # noqa: E402  (git de red con plazo: al vencer cae el árbol entero)
 
 RAIZ = Path(__file__).resolve().parents[1]
 ES_TEST_PY = re.compile(r'^tests/(?:.*/)?test_[^/]*\.py$')
@@ -117,7 +119,7 @@ def _resolver_pr(repo, numero, main):
     git(repo, 'fetch', '-q', '--', main.split('/')[0], main.split('/', 1)[1])
     git(repo, 'fetch', '-q', '--', 'origin', f'refs/pull/{numero}/head:refs/diag/pr-{numero}-head')
     cabeza = f'refs/diag/pr-{numero}-head'
-    r = subprocess.run(['git', '-C', str(repo), 'fetch', '-q', '--', 'origin', f'refs/pull/{numero}/merge:refs/diag/pr-{numero}-merge'],
+    r = proceso.git_red(['git', '-C', str(repo), 'fetch', '-q', '--', 'origin', f'refs/pull/{numero}/merge:refs/diag/pr-{numero}-merge'],
                        capture_output=True, text=True)
     if r.returncode == 0:
         return cabeza, git(repo, 'rev-parse', f'refs/diag/pr-{numero}-merge^1')

@@ -11,6 +11,8 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
+import proceso  # noqa: E402  (git de red con plazo: al vencer cae el árbol entero)
 
 
 def git(root, *args, data=None):
@@ -318,7 +320,7 @@ def recover(root, source, base, latest, skipped=None):
     if entries:
         hashes = sorted({sha for _, sha in entries})
         request = ('\n'.join(hashes) + '\n').encode()
-        subprocess.run(['git', 'fetch', '--quiet', '--no-write-fetch-head', 'origin', '--stdin'], cwd=root, input=request, check=True, capture_output=True)
+        proceso.git_red(['git', 'fetch', '--quiet', '--no-write-fetch-head', 'origin', '--stdin'], cwd=root, input=request, check=True, capture_output=True)
         data = io.BytesIO(git(root, 'cat-file', '--batch', data=request))
         for expected in hashes:
             sha, kind, size = data.readline().split()

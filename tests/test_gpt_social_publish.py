@@ -147,13 +147,13 @@ class PublisherTests(unittest.TestCase):
             seen.update(kw)
             raise subprocess.TimeoutExpired(argv, kw["timeout"])
 
-        original = pub.subprocess.run
-        pub.subprocess.run = hang
+        original = pub.proceso.run   # 22/12: con plazo que, al vencer, mata el árbol entero
+        pub.proceso.run = hang
         try:
             with self.assertRaises(pub.PublishError):
                 pub.git(self.tmp, "fetch", "origin")
         finally:
-            pub.subprocess.run = original
+            pub.proceso.run = original
         self.assertEqual(seen["env"]["GIT_TERMINAL_PROMPT"], "0")
         self.assertGreater(seen["timeout"], 0)
 

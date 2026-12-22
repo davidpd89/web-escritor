@@ -37,6 +37,8 @@ from pathlib import Path
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
+import proceso  # noqa: E402  (git de red con plazo: al vencer cae el árbol entero)
 
 ROOT = Path(__file__).resolve().parents[1]
 VERDICTS = 'data/reading-classification-verdicts.json'
@@ -347,7 +349,7 @@ def preguntar(texto_prompt: str, puerto: int, proceso: str = 'veredictos-clasifi
 
 def catalogo_main() -> dict:
     """El catálogo de origin/main (el del árbol puede ir atrasado respecto a la carga de esta noche)."""
-    subprocess.run(['git', 'fetch', '-q', 'origin', 'main'], cwd=ROOT, check=False)
+    proceso.git_red(['git', 'fetch', '-q', 'origin', 'main'], cwd=ROOT)
     found = catalogue_store.from_git(ROOT, 'origin/main')
     return found if found is not None else catalogue_store.load(ROOT / 'data/reading-catalogue.json')
 

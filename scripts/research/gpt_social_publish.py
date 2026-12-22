@@ -23,6 +23,8 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gpt_metricool_mcp as mcp  # noqa: E402
 import gpt_social_compose as compose  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'ci'))
+import proceso  # noqa: E402  (git con plazo: al vencer cae el árbol entero)
 
 REL = "redes-sociales/social-metrics.json"
 BRANCH = "social-estado"
@@ -93,7 +95,7 @@ GIT_ENV = {**os.environ, "GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "never"}
 
 def run_git(argv: list[str]) -> subprocess.CompletedProcess:
     try:
-        return subprocess.run(argv, capture_output=True, text=True, env=GIT_ENV, timeout=GIT_TIMEOUT)
+        return proceso.run(argv, capture_output=True, text=True, env=GIT_ENV, timeout=GIT_TIMEOUT)
     except subprocess.TimeoutExpired as exc:
         raise PublishError(f"git {argv[1:4]} timed out after {GIT_TIMEOUT}s") from exc
 
