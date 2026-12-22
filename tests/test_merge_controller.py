@@ -243,6 +243,29 @@ def test_ci08_ruleset_cambiado_detiene_sin_fusionar():
     assert acciones([pr(1)], ruleset={'checks': set(REQ), 'strict': True}) == [('detenido', None)]
 
 
+def test_no_fusiona_si_main_avanzo_desde_la_lectura(monkeypatch):
+    from types import SimpleNamespace
+    llamadas = []
+
+    def gh_con(atras):
+        def gh(*args, check=True):
+            llamadas.append(args)
+            return SimpleNamespace(stdout=atras if args[0] == 'api' else '', stderr='', returncode=0)
+        return gh
+
+    accion = {'accion': 'fusionar', 'pr': 7, 'sha': 'sha7'}
+    for atras in ('2', ''):  # main avanzó, o la API no lo dice: no se fusiona
+        llamadas.clear()
+        monkeypatch.setattr(mc.cola, 'gh', gh_con(atras))
+        assert mc.ejecutar(dict(accion)).startswith('aplazada')
+        assert [a[0] for a in llamadas] == ['api']
+    llamadas.clear()
+    monkeypatch.setattr(mc.cola, 'gh', gh_con('0'))
+    assert mc.ejecutar(dict(accion)) == 'ok'
+    assert llamadas[0] == ('api', f'repos/{mc.REPO}/compare/main...sha7', '-q', '.behind_by')
+    assert llamadas[1][:2] == ('pr', 'merge')
+
+
 def test_fusiona_sin_admin_con_cabeza_fija_y_update_branch_con_sha_esperado():
     texto = (ROOT / 'scripts/merge_controller.py').read_text(encoding='utf-8')
     assert "'--match-head-commit'" in texto and "expected_head_sha=" in texto
