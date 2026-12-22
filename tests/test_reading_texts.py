@@ -848,6 +848,12 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertIn('<h3>Para quién es</h3>', without)
         self.assertNotIn('Preguntas frecuentes', page)
 
+    def test_send_click_does_not_wait_for_project_navigation(self):
+        # 22/12: enviar navega de /project a /c/<id>; esperar esa navegación agotaba el clic y repetía el turno.
+        source = (ROOT / 'scripts' / 'reading-texts.py').read_text(encoding='utf-8')
+        self.assertIn('SEND_BUTTON).first.click(no_wait_after=True', source)
+        self.assertNotIn('SEND_BUTTON).first.click()', source)
+
     def test_instant_power_moves_selector_to_minimum_and_closes_menu(self):
         class Locator:
             def __init__(self, page, found=True):
