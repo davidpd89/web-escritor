@@ -1694,6 +1694,10 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
         backfill={b['id'] for b in queue if discovery_reason(b,now)=='metodo' and b['id'] not in taken}
         due+=[b for b in queue if b['id'] not in taken]
     stats={'attempted':0,'updated':0,'prices':0,'requests':0,'formats_added':0,'failures':[],'sin_oferta':[],'errores_amazon':{},'formato_discrepante':[],'formato_ajeno':[],'precio_raro':[],'portadas_api':0}
+    # La regla del precio desorbitado vale para lo ya guardado, no solo para el libro que toca revisar esta noche: el
+    # 22/12 quedaban 10 publicados de antes de la regla (tapa dura a 750 € frente a 9,45 €) esperando su turno semanal.
+    for book in books:
+        stats['precio_raro']+=drop_price_outliers(book)
     answers={}
     covers={}
     ranks={}
