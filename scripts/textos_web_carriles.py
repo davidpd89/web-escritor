@@ -1,4 +1,4 @@
-"""Tarea Gemini 9229 + Meta 9239 + Copilot 9264 (un carril) con código fijado en un worktree operativo propio.
+"""Tarea Gemini 9267 + Meta 9239 + Copilot 9264 (un carril) con código fijado en un worktree operativo propio.
 
 No cambia checkout ni actualiza código mientras los hijos están vivos. --base conserva los
 perfiles, estados, salida y bloqueo del servicio anterior. Agrupación optativa por CLI.
@@ -14,7 +14,8 @@ import time
 from meta_control import file_lock
 
 ROOT = Path(__file__).resolve().parents[1]
-CARRILES = [('gemini', 'gemini-web', 9229, False), ('meta', 'meta', 9239, True),
+# 22/12 (David): el 9229 es del Edge de Vinted/RRSS (segunda mano); el Gemini de las fichas pasa al 9267.
+CARRILES = [('gemini', 'gemini-web', 9267, False), ('meta', 'meta', 9239, True),
             ('copilot', 'copilot-web', 9264, False)]
 # 22/12 (David): un solo carril de Copilot (9264, una pestaña) enviando al doble de ritmo (copilot_web.ESPACIO_ENVIOS_S
 # 60 -> 30 s). Los dos carriles compartían ese espaciado: el 20/12 enviaron 1.381 mensajes de un tope de 1.440, así que
