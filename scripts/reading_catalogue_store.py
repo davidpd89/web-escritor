@@ -48,7 +48,7 @@ def candado(espera=CANDADO_ESPERA_S):
         yield
         return
     fd = os.open(str(CANDADO), os.O_RDWR | os.O_CREAT)
-    tomado, limite = False, time.time() + espera
+    tomado, limite = False, time.monotonic() + espera
     try:
         while True:
             try:
@@ -56,7 +56,7 @@ def candado(espera=CANDADO_ESPERA_S):
                 tomado = True
                 break
             except OSError:
-                if time.time() >= limite:
+                if time.monotonic() >= limite:
                     break
                 time.sleep(1)
         yield

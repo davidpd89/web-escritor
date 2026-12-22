@@ -154,7 +154,7 @@ class CatalogueRefreshTest(unittest.TestCase):
                 return blob['id'] + chr(10)
             return None
 
-        def from_git(root, ref):
+        def from_git(root, ref, quitar=()):
             calls.append('show')
             return {'libros': [{'id': blob['id']}]}
         with mock.patch.object(texts, 'git', side_effect=git), \
