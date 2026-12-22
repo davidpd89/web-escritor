@@ -99,6 +99,32 @@ class Importar(unittest.TestCase):
         self.assertEqual(filas[isbn13_de('842222222')]['nodos'], ['902486031'])
 
 
+class ImportarSolo(unittest.TestCase):
+    """La carga usa el barrido sin que nadie lance `importar`: publicar lo importa antes de los carriles."""
+
+    def test_publicar_importa_el_barrido_y_lo_pasa_a_los_carriles(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            barrido = tmp / 'amazon-barrido' / 'tarjetas.jsonl'
+            barrido.parent.mkdir()
+            barrido.write_text(json.dumps(dict(tarjeta('842222222'), nodo='902486031')) + '\n', encoding='utf-8')
+            parches = {'FONDO': tmp / 'fondo.jsonl', 'IMPORTADO': tmp / 'imp.json', 'SALIDA': tmp / 'listado.json',
+                       'ESTADO': tmp / 'estado.json', 'ARBOL_BARRIDO': tmp / 'arbol.json'}
+            with patch.multiple(al, **parches), patch.object(al, 'barrido_compartido', return_value=barrido), \
+                    patch.object(al.Barredor, '__init__', return_value=None):
+                b = al.Barredor()
+                b.fondo, b.conocidos, b.estado, b.listado = True, {'x'}, {}, {}
+                b.cambios, b.publicado, b.forzar = 0, 0, False
+                with patch('catalogo_estado.escribir'):
+                    b.publicar()
+                self.assertIn(isbn13_de('842222222'), b.listado)
+                self.assertEqual(b.estado['carriles'], al.datetime.now(al.MADRID).date().isoformat())
+
+    def test_sin_barrido_sigue(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertIsNone(al.importar_barrido(HOY, Path(tmp) / 'no.jsonl'))
+
+
 class TopePaginas(unittest.TestCase):
     def test_amazon_no_pasa_de_75_paginas(self):
         self.assertEqual(al.TOPE_PAGINAS, 75)

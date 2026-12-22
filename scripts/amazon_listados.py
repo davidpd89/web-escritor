@@ -563,6 +563,8 @@ class Barredor:
         """Sube el listado a la rama catalogo-estado si hay cambios y toca (cada hora, o al acabar el barrido)."""
         forzar, self.forzar = forzar or self.forzar, False
         hoy = datetime.now(MADRID).date().isoformat()
+        if self.fondo and self.conocidos and self.estado.get('carriles') != hoy:
+            importar_barrido(hoy)
         if self.fondo and self.conocidos and self.estado.get('carriles') != hoy and FONDO.exists():
             filas = carriles_fondo(self.conocidos, self.estado, hoy)
             self.listado = fusionar(self.listado, filas, hoy)
@@ -622,6 +624,27 @@ def ruta_local(ruta):
     if not any(ruta.is_relative_to(raiz) for raiz in raices_locales()):
         raise SystemExit(f'{ruta}: fuera de .local (solo se importan barridos de .local/)')
     return ruta
+
+
+def barrido_compartido():
+    """tarjetas.jsonl del barrido rápido continuo: en el .local del checkout principal (lo comparten los worktrees)."""
+    return raices_locales()[-1] / 'amazon-barrido' / 'tarjetas.jsonl'
+
+
+def importar_barrido(hoy=None, origen=None):
+    """Lo nuevo del barrido rápido -> fondo, antes de los carriles del día (así la carga nocturna siempre usa el
+    barrido sin lanzar nada a mano). Sin barrido o con error de disco, sigue con el fondo que haya."""
+    origen = Path(origen) if origen else barrido_compartido()
+    if not origen.exists():
+        return None
+    estado = origen.with_name('estado.json')
+    try:
+        cuenta = importar(origen, hoy=hoy, arbol=estado if estado.exists() else None)
+    except OSError as exc:
+        print(f'Barrido rápido sin importar ({origen}): {exc}', flush=True)
+        return None
+    print(f'Barrido rápido importado: {json.dumps(cuenta, ensure_ascii=False)}', flush=True)
+    return cuenta
 
 
 def main(argv=None):
