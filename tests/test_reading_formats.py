@@ -306,7 +306,11 @@ class FormatBoxTest(unittest.TestCase):
         groups = {m.book_group(m.categories(data, b)) for b in data['libros'] if b['estado'] == 'publicado'}
         self.assertNotIn('otros', groups)
         self.assertIn('poesia', groups)
-        self.assertNotIn('Otros', m.render_filters(data, m.group_options(dict.fromkeys(groups, 1))))
+        html = m.render_filters(data, m.group_options(dict.fromkeys(groups, 1)))
+        # El cajón: subtítulo «otros» u opción que se llama solo «Otros». Una categoría real de Amazon puede empezar
+        # por «Otros» («Otros soportes y técnicas (Arte y fotografía)») y no es un comodín.
+        self.assertNotIn('data-section-head="otros"', html)
+        self.assertNotRegex(html, r'>Otros<|"Otros"|value="otros"')
 
 
 if __name__ == '__main__':
