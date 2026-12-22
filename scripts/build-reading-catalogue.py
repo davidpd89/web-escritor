@@ -2413,6 +2413,15 @@ ROUTE_FACETS = ('tipo', 'gen', 'sub', 'grande')
 ROUTE_LABELS = {'tipo': 'Tipo de libro', 'gen': 'Género', 'sub': 'Subgénero'}
 
 
+def route_is_season(slug, name):
+    """Las temporadas no son filtro (David, 08/11 y 17/12): página propia. Amazon sí las tiene como categoría
+    («Halloween», «Navidad»…), así que se quitan de las facetas con los mismos patrones que reading_taxonomy.SEASONS."""
+    import reading_taxonomy
+    plain = unicodedata.normalize('NFKD', f'{slug.replace("-", " ")} {name}'.lower())
+    plain = ''.join(c for c in plain if not unicodedata.combining(c))
+    return any(slug == sid or (rx and re.search(rx, plain)) for sid, _n, _d, rx in reading_taxonomy.SEASONS)
+
+
 @functools.cache
 def amazon_routes():
     """Rutas de Amazon compactadas para la página: nombres por faceta (alfabéticos; los grandes, en su orden fijo)
@@ -2420,7 +2429,8 @@ def amazon_routes():
     if not AMAZON_ROUTES_PATH.exists():
         return None
     raw = json.loads(AMAZON_ROUTES_PATH.read_text(encoding='utf-8'))
-    names = {k: sorted(raw['nombres'][k].items(), key=lambda item: genre_sort_key(item[1])) for k in ('tipo', 'gen', 'sub')}
+    names = {k: sorted(((s, t) for s, t in raw['nombres'][k].items() if not route_is_season(s, t)), key=lambda item: genre_sort_key(item[1]))
+             for k in ('tipo', 'gen', 'sub')}
     names['grande'] = [tuple(g) for g in raw['grandes']]
     pos = {k: {slug: i for i, (slug, _n) in enumerate(names[k])} for k in ROUTE_FACETS}
     routes, values = [], []
@@ -2625,7 +2635,10 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
         options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if kind in NO_VALUE and (counts is None or counts.get((kind, NO_VALUE[kind]['id']), 0) > 0) else [])
         # Las ofertas de Amazon se filtran con «Ofertas» (descuento vigente), no como temporada.
         facets += facet_group(kind, label, options, counts=counts, sections=(type_options, genre_sections(counts, type_options)) if kind == 'genero' and counts else None)
-    if amazon_routes():
+    # Las facetas de Amazon solo si algún libro de la vista tiene rutas: sin ninguna (libros aún sin barrer, fixtures)
+    # el panel sigue con los filtros de antes en vez de enseñar casillas vacías.
+    routes_on = bool(amazon_routes()) and (counts is None or any(k[0] in ('tipo', 'gen', 'sub') and v for k, v in counts.items()))
+    if routes_on:
         # Con las categorías de Amazon, «Tipo de libro» y «Género» de antes quedan fuera de la vista: las páginas de
         # género y los enlaces ya compartidos (#genero=…) siguen marcando sus casillas y filtrando igual.
         for key in ('grupo', 'genero'):
@@ -2653,7 +2666,7 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
     controls += filter_section('fechas', 'Fecha de publicación', dates)
     # Desplegable de géneros: enlaces HTML a las páginas de género; funcionan aunque el buscador aún no haya
     # arrancado y no crean URLs combinatorias nuevas.
-    quick_links = genre_menu(quick) + (route_chips(counts) if amazon_routes() else show_only_bar(type_options, show_only))
+    quick_links = genre_menu(quick) + (route_chips(counts) if routes_on else show_only_bar(type_options, show_only))
     return filter_panel(search, facets, controls, quick_links)
 
 
