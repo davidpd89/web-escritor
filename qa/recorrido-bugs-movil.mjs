@@ -148,6 +148,9 @@ async function recorrer(nombreDisp) {
     await page.goto(BASE + LISTADO, { waitUntil: 'load' });
     await esperar();
     const apertura = page.locator('[data-genres-open]').first();
+    // Hoja de género retirada con las rutas de Amazon (#2695): sin botón no hay prueba de teclado.
+    if (!(await apertura.count())) paso('hoja de genero retirada (#2695)');
+    else {
     await apertura.scrollIntoViewIfNeeded();
     await apertura.tap();
     paso('abrir hoja de genero');
@@ -172,8 +175,11 @@ async function recorrer(nombreDisp) {
       await buscaGenero.fill('');
     } else bug('hoja-genero-no-abre', 'alta', 'la hoja de genero no muestra su buscador tras tocar «Género»', `${LISTADO} tocar «Género»`);
     void hoja;
+    }
 
     // elegir un chip de genero y comprobar filtrado, luego ir a ficha y volver (bfcache)
+    if (!(await page.locator('a[data-genre-name]').count())) paso('chips de la hoja de genero retirados (#2695)');
+    else {
     const chip = page.locator('a[data-genre-name]').filter({ hasText: /Fantas|Misterio|Romance|Historia/i }).first();
     const chipSel = (await chip.count()) ? chip : page.locator('a[data-genre-name]').first();
     const nombreGenero = await chipSel.getAttribute('data-genre-name');
@@ -200,6 +206,7 @@ async function recorrer(nombreDisp) {
       const incoherentes = new Set(s.generosTarjeta.filter((g) => g && !g.includes(String(nombreGenero).slice(0, 4)) && !String(nombreGenero).includes(g.slice(0, 4))));
       if (s.n && incoherentes.size === s.n) bug('chip-activo-listado-sin-filtrar', 'alta', `genero «${s.generoBtn}» activo pero ninguna tarjeta es de ese genero (${[...incoherentes].slice(0, 3)})`, `${LISTADO}, elegir ${nombreGenero}`);
       }
+    }
     }
 
     // ---- buscador ----
