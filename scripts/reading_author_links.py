@@ -29,6 +29,9 @@ STATE = 'data/reading-author-links.json'
 # Igual que `--user-agent` y `--accept` de Lychee en .github/workflows/broken-links.yml.
 USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
 RECHECK_DAYS = 30
+# Nuestras propias páginas no son de terceros: las vigilan los enlaces internos, y renombrar una ficha
+# no debe dejar una URL propia sin comprobar (#2641, olga-m-yuste).
+OWN_SITE = 'https://davidportodiaz.com/'
 _cache: dict[Path, dict] = {}
 
 
@@ -44,6 +47,8 @@ def ok(status) -> bool:
 
 
 def alive(url: str, root: Path = ROOT) -> bool:
+    if url.startswith(OWN_SITE):
+        return True
     entry = load(root).get(url)
     return bool(entry) and ok(entry.get('estado'))
 
@@ -57,7 +62,7 @@ def urls(root: Path = ROOT) -> list[str]:
     textos = glob.glob(str(root / 'data/reading-author-texts/*.json')) + glob.glob(str(root / 'data/reading-publisher-texts/*.json'))
     for path in sorted(textos):
         found += [s['url'] for s in json.loads(Path(path).read_text(encoding='utf-8')).get('fuentes', []) if s.get('url')]
-    return sorted(set(found))
+    return sorted({url for url in found if not url.startswith(OWN_SITE)})
 
 
 def probe(url: str, timeout: int = 20):

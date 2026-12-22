@@ -57,6 +57,13 @@ class AuthorLinksTest(unittest.TestCase):
         self.assertIn(links.USER_AGENT, workflow)
         self.assertIn("--accept '200..=299,429'", workflow)
 
+    def test_our_own_pages_are_not_third_party_links(self):
+        (self.root / 'data/reading-publisher-texts').mkdir(parents=True, exist_ok=True)
+        (self.root / 'data/reading-publisher-texts/propio.json').write_text(json.dumps({'fuentes': [
+            {'titulo': 'Ficha', 'url': links.OWN_SITE + 'recomendaciones/autores/nueva/'}]}), encoding='utf-8')
+        self.assertNotIn(links.OWN_SITE + 'recomendaciones/autores/nueva/', links.urls(self.root))
+        self.assertTrue(links.alive(links.OWN_SITE + 'recomendaciones/autores/nueva/', self.root))
+
     def test_every_rendered_author_link_was_checked(self):
         # Las fichas versionadas solo enlazan webs y fuentes de autor que respondieron.
         state = json.loads((ROOT / links.STATE).read_text(encoding='utf-8'))
