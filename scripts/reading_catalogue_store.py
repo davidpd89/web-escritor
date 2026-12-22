@@ -14,11 +14,13 @@ Nadie lee el formato a mano: `load`, `save`, `from_git` y `exists` aceptan la ru
 ese (fixtures de tests, puntos de control anteriores al troceo); si no, la carpeta. Si conviven, el fichero único
 es la escritura más reciente (lo dejó código o una rama anteriores al troceo): se lee él y `save` lo convierte.
 """
+import contextlib
 import hashlib
 import json
 import os
 import subprocess
 import tempfile
+import time
 from pathlib import Path
 
 LEGACY = 'data/reading-catalogue.json'
@@ -30,6 +32,39 @@ RELATIONS = 'libro-categorias.json'
 BOOKS = 'libros'
 SHARD_COUNT = 64
 FORMAT = 'troceado-v1'
+# 22/12: cuatro carriles de textos rearrancaron a la vez y cargaron el catálogo a la vez (~1 GB de pico cada uno): la
+# RAM se agotó, el equipo paginó y los dos lectores de Amazon pararon más de media hora. Las cargas de todos los
+# procesos del equipo pasan de una en una por este candado; el pico de una carga es breve y no se suma a otro.
+CANDADO = Path(tempfile.gettempdir()) / 'web-escritor-carga-catalogo.lock'
+CANDADO_ESPERA_S = 900  # quien espere más carga igual: un candado huérfano nunca bloquea un bucle
+
+
+@contextlib.contextmanager
+def candado(espera=CANDADO_ESPERA_S):
+    """Una sola carga de catálogo a la vez en el equipo (Windows, donde conviven los bucles locales)."""
+    try:
+        import msvcrt
+    except ImportError:  # Linux (CI): un proceso por runner, nada que repartir
+        yield
+        return
+    fd = os.open(str(CANDADO), os.O_RDWR | os.O_CREAT)
+    tomado, limite = False, time.time() + espera
+    try:
+        while True:
+            try:
+                msvcrt.locking(fd, msvcrt.LK_NBLCK, 1)
+                tomado = True
+                break
+            except OSError:
+                if time.time() >= limite:
+                    break
+                time.sleep(1)
+        yield
+    finally:
+        if tomado:
+            os.lseek(fd, 0, os.SEEK_SET)
+            msvcrt.locking(fd, msvcrt.LK_UNLCK, 1)
+        os.close(fd)
 
 
 def shard_dir(path):
@@ -86,8 +121,9 @@ def split(data):
     return files
 
 
-def join(read, names):
-    """Rearma el catálogo. `read(rel)` devuelve el texto de un fichero; `names`, los trozos de `libros/`."""
+def join(read, names, quitar=()):
+    """Rearma el catálogo. `read(rel)` devuelve el texto de un fichero; `names`, los trozos de `libros/`.
+    `quitar`: campos de libro que el llamador no usa; se sueltan trozo a trozo y no llegan a sumar al pico."""
     meta = json.loads(read(META))
     info = meta.pop('troceado', None)
     if not isinstance(info, dict) or info.get('formato') != FORMAT:
@@ -95,6 +131,8 @@ def join(read, names):
     books = {}
     for name in sorted(names):
         for book in json.loads(read(f'{BOOKS}/{name}')):
+            for k in quitar:
+                book.pop(k, None)
             if book['id'] in books:
                 raise ValueError(f'Libro {book["id"]} repetido entre trozos del catálogo')
             if shard_name(book['id']) != name:
@@ -125,7 +163,19 @@ def allowed_roots():
     return [os.path.realpath(r) for r in roots if r]
 
 
-def load(path):
+def load(path, quitar=()):
+    with candado():
+        return _load(path, quitar)
+
+
+def _soltar(data, quitar):
+    for book in data.get('libros') or () if quitar else ():
+        for k in quitar:
+            book.pop(k, None)
+    return data
+
+
+def _load(path, quitar):
     real = os.path.realpath(path)  # Sonar S8707: la ruta llega desde la línea de órdenes
     if not any(real == root or real.startswith(root.rstrip(os.sep) + os.sep) for root in allowed_roots()):
         raise ValueError(f'Catálogo fuera del repo y de las carpetas temporales: {path}')
@@ -133,12 +183,12 @@ def load(path):
         # Con las dos formas gana el fichero único a propósito: solo lo escribe código anterior al troceado (un bucle
         # local en un commit viejo), así que es lo más reciente; el siguiente save() lo pasa a trozos y lo borra.
         with open(real, encoding='utf-8') as fh:
-            return json.load(fh)
+            return _soltar(json.load(fh), quitar)
     folder = shard_dir(Path(real))
     if not (folder / META).is_file():
         raise FileNotFoundError(str(path))
     names = [p.name for p in (folder / BOOKS).glob('*.json')] if (folder / BOOKS).is_dir() else []
-    return join(lambda rel: (folder / rel).read_text(encoding='utf-8'), names)
+    return join(lambda rel: (folder / rel).read_text(encoding='utf-8'), names, quitar)
 
 
 def _write(target, text):
@@ -215,12 +265,16 @@ def convert(path):
     return data
 
 
-def from_git(root, ref):
+def from_git(root, ref, quitar=()):
     """Catálogo de una revisión en cualquiera de las dos formas, o None si esa revisión no lo tiene."""
-    root = Path(root)
+    with candado():
+        return _from_git(Path(root), ref, quitar)
+
+
+def _from_git(root, ref, quitar):
     shown = subprocess.run(['git', 'show', f'{ref}:{LEGACY}'], cwd=root, capture_output=True)
     if shown.returncode == 0:
-        return json.loads(shown.stdout)
+        return _soltar(json.loads(shown.stdout), quitar)
     listed = subprocess.run(['git', 'ls-tree', '-r', '-z', '--name-only', ref, '--', SHARDS + '/'],
                             cwd=root, capture_output=True)
     rels = [n.decode('utf-8')[len(SHARDS) + 1:] for n in listed.stdout.split(b'\0') if n] if listed.returncode == 0 else []
@@ -235,10 +289,14 @@ def from_git(root, ref):
         if len(header) != 3 or header[1] != b'blob':
             raise ValueError(f'Trozo del catálogo ilegible en {ref}: {rel}')
         size = int(header[2])
-        blobs[rel] = out[end + 1:end + 1 + size].decode('utf-8')
+        blobs[rel] = (end + 1, size)  # se decodifica al leerlo: nunca están todos los trozos en texto a la vez
         pos = end + 1 + size + 1
     names = [rel[len(BOOKS) + 1:] for rel in rels if rel.startswith(BOOKS + '/')]
-    return join(blobs.__getitem__, names)
+
+    def read(rel):
+        start, size = blobs[rel]
+        return out[start:start + size].decode('utf-8')
+    return join(read, names, quitar)
 
 
 def tracked_files(root):

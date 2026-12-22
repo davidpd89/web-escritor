@@ -194,7 +194,7 @@ def aligerar(data):
 
 
 def cargar_catalogo(path):
-    return aligerar(catalogue_store.load(path))
+    return aligerar(catalogue_store.load(path, quitar=CAMPOS_SOBRANTES))
 
 
 def published(data):
@@ -1582,7 +1582,7 @@ def refreshed_catalogue(data, seen):
         key = git('rev-parse', f'{commit}:{catalogue_store.LEGACY}', capture=True).strip()
     if key == seen:
         return data, seen
-    fresh = catalogue_store.from_git(ROOT, commit)
+    fresh = catalogue_store.from_git(ROOT, commit, quitar=CAMPOS_SOBRANTES)
     if fresh is None:
         raise ValueError(f'origin/main ({commit[:12]}) no tiene catálogo')
     return aligerar(fresh), key
