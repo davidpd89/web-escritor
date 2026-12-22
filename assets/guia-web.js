@@ -51,7 +51,7 @@
       ruta: /^\/recomendaciones\/(index\.html)?$/,
       pasos: [
         ['[data-filter="q"]', 'Busca lo que quieras', 'Escribe un título, un autor o un ISBN. No hace falta acertar el orden: «allende isabel» encuentra a Isabel Allende.'],
-        ['#catalogue-refine', 'Afina la búsqueda', '¿Buscas novela negra en bolsillo por menos de 10 €? Marca tipo, género, formato y precio a la vez: se suman.'],
+        ['#catalogue-refine', 'Afina la búsqueda', 'Pulsa Tipo de libro, Género, Formato o Precio para abrir sus opciones y marca las que quieras: se suman. Pulsa fuera para cerrar. En Tipo y Género puedes marcar o desmarcar todo de una vez.'],
         // En móvil los filtros van plegados en un cajón: el paso señala el botón que lo abre (en escritorio no se ve y se salta).
         ['[data-catalogue-refine-toggle]', 'Filtros', 'Toca aquí para elegir tipo, género, formato y precio. Puedes marcar varios a la vez.'],
         ['[data-panel-section="precio"]', 'Precio', 'Pon cuánto quieres gastar como máximo (o como mínimo) y la lista se ajusta sola.'],
