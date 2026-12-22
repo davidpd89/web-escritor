@@ -7,7 +7,7 @@ cada libro en `amazon-listados.json`; la ingesta nocturna (`catalogo_amazon.semi
 cola de altas los que el catálogo aún no tiene, con su fecha, para que entren por orden de cercanía a hoy.
 
 Trozos: departamento × castellano, del más nuevo al más viejo. Cada día se recorre cada trozo desde la página 1
-hasta que las fechas caen por debajo de hoy − FRESH_BACK (lo futuro, aunque sea lejano, también se apunta). Si un
+hasta que la mitad de la página cae por debajo de hoy − FRESH_BACK (lo futuro, aunque sea lejano, también se apunta). Si un
 trozo llega al tope de páginas de Amazon sin alcanzar ese corte, se parte en los departamentos hijos que muestra su
 propio panel de filtros y al día siguiente se recorren ellos. El estado vive en `.local/amazon-listados/`.
 
@@ -199,9 +199,26 @@ def hojas(estado):
     return salida
 
 
+def sembrar(rama, path=None):
+    """Sin partidos (estado nuevo o perdido), la rama toma el árbol del barrido rápido (ARBOL_BARRIDO): se recorren
+    sus hojas desde el primer día en vez de la raíz, que se corta en la página 2 y deja la tienda sin leer.
+    Devuelve True si sembró."""
+    if rama.get('partidos'):
+        return False
+    hijos = {}
+    for nodo, info in (_leer(Path(path or ARBOL_BARRIDO), {}) or {}).items():
+        padre = (info or {}).get('padre')
+        if padre and nodo != BOOKS_NODE:
+            hijos.setdefault(str(padre), []).append(str(nodo))
+    if not hijos.get(BOOKS_NODE):
+        return False
+    rama['partidos'] = hijos
+    return True
+
+
 def preparar(estado, hoy):
     """Barrido nuevo cada día: todos los trozos desde la página 1. Lo que se partió se queda partido."""
-    if estado.get('dia') != hoy:
+    if sembrar(estado) or estado.get('dia') != hoy:
         estado['dia'] = hoy
         estado['trozos'] = {nodo: {'pagina': 1} for nodo in hojas(estado)}
     return estado
@@ -220,6 +237,7 @@ def preparar_fondo(estado, hoy):
     otro ciclo desde las hojas ya conocidas: el de mantenimiento."""
     fondo = estado.setdefault('fondo', {})
     if not fondo.get('trozos') or siguiente(fondo) is None:
+        sembrar(fondo)
         fondo['ciclo'] = int(fondo.get('ciclo') or 0) + 1
         fondo['inicio'] = hoy
         fondo['trozos'] = {nodo: {'pagina': 1} for nodo in hojas(fondo)}
@@ -288,7 +306,10 @@ def avanzar(estado, nodo, datos, hoy, fondo=False):
         return 'vacia'  # una página sin tarjetas ni aviso de Amazon es maqueta nueva: se cuenta, no se insiste hoy
     corte = (date.fromisoformat(hoy) - timedelta(days=FRESH_BACK)).isoformat()
     fechas = [f for f in (fecha_iso(t.get('fecha')) for t in tarjetas) if f]
-    if not fondo and fechas and min(fechas) < corte:
+    # Corta cuando la mitad de la página ya es vieja: «date-desc» de Amazon mezcla reediciones y una sola tarjeta
+    # vieja cortaba hojas con libros frescos detrás (barrido 22/12: 16 % de las novedades perdidas; con la mediana,
+    # 0,9 %, que recoge el fondo).
+    if not fondo and fechas and sorted(fechas)[len(fechas) // 2] < corte:
         trozo['hecho'] = 'corte'
         return 'fin'
     pedida = int(trozo.get('pagina') or 1)
