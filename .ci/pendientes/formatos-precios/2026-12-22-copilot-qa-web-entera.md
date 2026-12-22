@@ -1,6 +1,6 @@
 ---
 estado: "[ ]"
-prioridad: "media"
+prioridad: "normal"
 tarea: "Copilot prueba la web entera como un humano y Claude corrige lo que informe"
 pr: ""
 ---

@@ -1,6 +1,6 @@
 ---
 estado: "[ ]"
-prioridad: "media"
+prioridad: "normal"
 tarea: "Tarjetas iguales en todo el catálogo: hacerlo y enseñar capturas a David"
 pr: ""
 ---
