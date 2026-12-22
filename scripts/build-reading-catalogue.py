@@ -2424,6 +2424,9 @@ def in_default_view(b, anchor, group):
 AMAZON_ROUTES_PATH = ROOT / 'data' / 'reading-amazon-rutas.json'
 ROUTE_FACETS = ('tipo', 'gen', 'sub', 'grande')
 ROUTE_LABELS = {'tipo': 'Tipo de libro', 'gen': 'Género', 'sub': 'Subgénero'}
+# Grupos que en la cascada bajan directos a los géneros (David, 22/12): los «tipos» de Novela son departamentos de
+# Amazon mezclados (Literatura y ficción, Humor, LGBTQ+…), no géneros de novela. Los de un solo tipo ya bajan solos.
+ROUTE_DIRECT = ('novela',)
 
 
 def route_is_season(slug, name):
@@ -2513,11 +2516,13 @@ def route_filters(counts):
     if not data:
         return ''
     n = (lambda k, s: counts.get((k, s), 0)) if counts is not None else (lambda k, s: 0)
-    payload = {'names': {k: [[s, t, n(k, s)] for s, t in data['names'][k]] for k in ROUTE_FACETS}, 'routes': data['routes']}
+    payload = {'names': {k: [[s, t, n(k, s)] for s, t in data['names'][k]] for k in ROUTE_FACETS}, 'routes': data['routes'], 'directo': list(ROUTE_DIRECT)}
     script = '<script type="application/json" data-catalogue-routes>' + json.dumps(payload, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + '</script>'
     group = lambda k, label, extra='': (f'<details class="catalogue-facet" data-facet-group="{k}" data-route-facet{extra}><summary>{esc(label)} <small data-facet-selected></small></summary>'
                                        '<div class="catalogue-facet__options"></div></details>')
-    return script + group('tipo', ROUTE_LABELS['tipo'], ' open') + group('gen', ROUTE_LABELS['gen']) + group('sub', ROUTE_LABELS['sub']) + group('grande', 'Grupo', ' data-facet-offstage hidden')
+    # Fuera de escena (22/12): se eligen en la cascada de arriba; dos mandos para lo mismo se contradecían.
+    off = ' data-facet-offstage hidden'
+    return script + group('tipo', ROUTE_LABELS['tipo'], off) + group('gen', ROUTE_LABELS['gen'], off) + group('sub', ROUTE_LABELS['sub'], off) + group('grande', 'Grupo', off)
 
 
 def route_chips(counts):
