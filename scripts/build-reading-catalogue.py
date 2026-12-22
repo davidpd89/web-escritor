@@ -1357,6 +1357,9 @@ def book_title(b, books=()):
     clash = {x['titulo'].casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores']}
     clash |= {t.casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores'] for t in short_titles(x['titulo'])}
     clash |= {display_title(x['titulo']).casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores']}
+    # Y los cortes del título mostrado: al quitar el tomo repetido («nº 08: 8») el corte por subtítulo de dos tomos es el
+    # mismo («Dragon Quest») aunque los del título de origen difieran (22/12, #2670).
+    clash |= {t.casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores'] for t in short_titles(display_title(x['titulo']))}
     # Las colas «primer autor y otros» / «primer autor» son iguales para fichas con otra lista de autores pero el mismo
     # primer firmante: un corte que otra de ellas también tendría repite el <title> (14/12, cargas 49194337627 y
     # anteriores: Cuerpo de Profesores…, Neurocomunicación y neuromarketing…, Libros de Cámara del Concejo).
