@@ -639,7 +639,17 @@ const readingOffers = (() => {
   const syncShowOnly = () => { for (const s of showOnly) { const b = chipBox(s); s.checked = Boolean(b?.checked); } };
   // Tocar «Solo mostrar» marca su casilla de «Tipo de libro» y sigue el mismo camino (URL, recuento, etiquetas).
   // Desde el primer momento: antes de hidratar estas casillas ya están activas y un clic sin reflejo en el panel se perdía al cargar el índice (Cómic tras recargar no filtraba).
-  showOnly.forEach(s => s.addEventListener('change', () => { const b = chipBox(s); if (!b) return; b.checked = s.checked; b.dispatchEvent(new Event('change', {bubbles: true})); }));
+  // Un grupo grande (Cómic y manga…) marca también sus tipos en el panel: se ve pulsado a la izquierda, los demás tipos
+  // se quedan sin libros (y se ocultan) y «Género» se abre con los suyos (David, 22/12). Al quitarlo solo se van los
+  // tipos que no sigan cubiertos por otro grupo grande marcado.
+  const tiposDe = new Map();
+  for (const r of routeTable) for (const g of r.grande) { if (!tiposDe.has(g)) tiposDe.set(g, new Set()); r.tipo.forEach(t => tiposDe.get(g).add(t)); }
+  const syncTipos = s => {
+    if ((s.dataset.facetFor || 'grupo') !== 'grande' || !tiposDe.has(s.value)) return;
+    const keep = new Set(showOnly.filter(o => o !== s && o.checked && (o.dataset.facetFor || 'grupo') === 'grande').flatMap(o => [...(tiposDe.get(o.value) || [])]));
+    for (const t of tiposDe.get(s.value)) { const tb = groupBox(t, 'tipo'); if (tb && (s.checked || !keep.has(t))) tb.checked = s.checked; }
+  };
+  showOnly.forEach(s => s.addEventListener('change', () => { const b = chipBox(s); if (!b) return; b.checked = s.checked; syncTipos(s); b.dispatchEvent(new Event('change', {bubbles: true})); }));
 
   const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = (card.dataset.dates || '').split(/\s+/).filter(d => Number.isFinite(exactDay(d))).sort()); };
   const releasedBy = (card, day) => card.dataset.dates === undefined ? released(lowerOf(card)) : !cardDates(card).length || cardDates(card).some(d => d <= day);
@@ -827,7 +837,8 @@ const readingOffers = (() => {
         const total = totals.has(box.value);
         const count = counts.get(box.value) || 0, label = box.closest('label');
 
-        const hide = (!total || (viewMode && k === 'formato' && box.value !== viewMode) || (!count && box.value.startsWith('sin-')) || (typed && k !== 'grupo' && !count) || (query && !normalize(label.textContent).includes(query) && !(queryFlat && compact(label.textContent).includes(queryFlat)))) && !box.checked;
+        // Las opciones sin libros desaparecen en vez de quedarse en gris (David, 22/12): menos scroll.
+        const hide = (!total || (!count && k !== 'grupo') || (viewMode && k === 'formato' && box.value !== viewMode) || (!count && box.value.startsWith('sin-')) || (typed && k !== 'grupo' && !count) || (query && !normalize(label.textContent).includes(query) && !(queryFlat && compact(label.textContent).includes(queryFlat)))) && !box.checked;
         if (label.hidden !== hide) label.hidden = hide;
         const badge = label.querySelector('[data-facet-count]'), text = '(' + fmt(count) + ')';
         if (badge.textContent !== text) badge.textContent = text;
@@ -880,7 +891,9 @@ const readingOffers = (() => {
       group.hidden = group.hasAttribute('data-facet-offstage') || (!query && own.every(b => b.closest('label').hidden));
       group.querySelector('[data-facet-selected]').textContent = chosen ? '(' + chosen + ' elegidas)' : '';
       // Marcar un tipo abre «Género» con solo los suyos; marcar un género abre «Subgénero» (David, 22/12).
-      if (chosen || (k === 'gen' && pick(v.tipo).length) || (k === 'sub' && pick(v.gen).length)) group.open = true;
+      // Un grupo grande de arriba abre también «Género» y «Subgénero» (como en el maquetado).
+      const parent = pick(v.tipo).length || pick(v.grande).length;
+      if (chosen || (k === 'gen' && parent) || (k === 'sub' && (pick(v.gen).length || parent))) group.open = true;
     }
     // La fila de arriba no deja marcar un grupo sin libros con lo demás elegido.
     for (const s of showOnly) { const b = chipBox(s); if (!b) continue; const off = b.disabled && !b.checked; if (ready && s.disabled !== off) s.disabled = off; s.closest('label')?.classList.toggle('is-empty', off); }

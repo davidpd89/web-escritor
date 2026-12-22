@@ -2679,7 +2679,9 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
     controls += filter_section('fechas', 'Fecha de publicación', dates)
     # Desplegable de géneros: enlaces HTML a las páginas de género; funcionan aunque el buscador aún no haya
     # arrancado y no crean URLs combinatorias nuevas.
-    quick_links = genre_menu(quick) + (route_chips(counts) if routes_on else show_only_bar(type_options, show_only))
+    # Con las rutas de Amazon el género se elige en el panel (tipo → género → subgénero): el botón «Filtrar por
+    # género» sobraba entre el buscador y la fila de grupos (David, 22/12).
+    quick_links = route_chips(counts) if routes_on else genre_menu(quick) + show_only_bar(type_options, show_only)
     return filter_panel(search, facets, controls, quick_links)
 
 
