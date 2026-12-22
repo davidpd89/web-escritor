@@ -58,7 +58,9 @@ PAUSA_CORTA_S = 90
 # una línea, así el supervisor, que da por colgado al hijo tras 15 min sin salida, no lo reinicia).
 LIMITE = re.compile(r'volumen de solicitudes|volume of requests|too many requests', re.I)
 LIMITE_ESPERAS_S = (5 * 60, 15 * 60, 30 * 60, 60 * 60)
-ESPACIO_ENVIOS_S = 60
+# 22/12 (David): un solo carril de Copilot al doble de ritmo; antes 60 s repartidos entre dos carriles (9264 y 9266).
+# Si Copilot avisa de volumen, LIMITE_ESPERAS_S ya pausa 5/15/30/60 min.
+ESPACIO_ENVIOS_S = 30
 TRAMO_PAUSA_S = 10 * 60
 
 
