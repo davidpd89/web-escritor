@@ -161,6 +161,16 @@ class AuthorSplitTest(unittest.TestCase):
         # Un seudónimo distinto entre paréntesis es información del autor y se conserva.
         self.assertEqual(split_authors(["Laura Álvarez (La pediatra Laura)"]), ["Laura Álvarez (La pediatra Laura)"])
         self.assertEqual(split_authors(["Eduardo Mendoza"]), ["Eduardo Mendoza"])  # «Ed» al inicio de un nombre
+        # 22/12: el crédito escrito con palabras («Adaptación de…») creaba fichas «adaptacion-de-sara-torrico».
+        for raw, esperado in (("Adaptación de Sara Torrico", ["Sara Torrico"]),
+                              ("Miguel de Cervantes / Adaptación de Olga M Yuste", ["Miguel de Cervantes", "Olga M Yuste"]),
+                              ("Ilustraciones de Ana Gil", ["Ana Gil"]),
+                              ("Prólogo de Luis Paz", ["Luis Paz"]),
+                              ("Traducción a cargo de Eva Mar", ["Eva Mar"])):
+            self.assertEqual(split_authors([raw]), esperado, raw)
+        # Nombres que empiezan como un rol pero no lo son.
+        for raw in ("Edith Wharton", "Notario Pérez", "Dibujante Anónimo", "Versión Original"):
+            self.assertEqual(split_authors([raw]), [raw], raw)
 
     def test_collective_names_have_one_form(self):
         for raw in ("V. Autores", "AA. VV.", "VV.AA.", "Varios", "varios autores"):

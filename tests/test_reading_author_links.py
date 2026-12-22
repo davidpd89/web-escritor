@@ -67,6 +67,26 @@ class AuthorLinksTest(unittest.TestCase):
         self.assertIn(links.USER_AGENT, workflow)
         self.assertIn("--accept '200..=299,429'", workflow)
 
+    def test_our_own_pages_are_not_third_party_links(self):
+        (self.root / 'data/reading-publisher-texts').mkdir(parents=True, exist_ok=True)
+        (self.root / 'data/reading-publisher-texts/propio.json').write_text(json.dumps({'fuentes': [
+            {'titulo': 'Ficha', 'url': links.OWN_SITE + 'recomendaciones/autores/nueva/'}]}), encoding='utf-8')
+        self.assertNotIn(links.OWN_SITE + 'recomendaciones/autores/nueva/', links.urls(self.root))
+        self.assertFalse(links.alive(links.OWN_SITE + 'recomendaciones/autores/nueva/', self.root))
+        links._cache.clear()
+        (self.root / 'data/reading-authors.json').write_text(json.dumps({'autores': [
+            {'nombre': 'Nueva', 'slug': 'nueva'}]}), encoding='utf-8')
+        self.assertTrue(links.alive(links.OWN_SITE + 'recomendaciones/autores/nueva/', self.root))
+
+    def test_own_book_url_not_published_is_not_linked(self):
+        # 22/12 (fornax, #2641): una fuente GPT con una URL de ficha propia inventada daba 404 en content-indexes.
+        (self.root / 'data/reading-catalogue.json').write_text(json.dumps({'libros': [
+            {'id': 'x', 'slug': 'libro-real-9780000000000', 'estado': 'publicado'},
+            {'id': 'y', 'slug': 'libro-apartado', 'estado': 'apartado'}]}), encoding='utf-8')
+        self.assertTrue(links.alive(links.OWN_SITE + 'recomendaciones/libros/libro-real-9780000000000/', self.root))
+        self.assertFalse(links.alive(links.OWN_SITE + 'recomendaciones/libros/libro-real-inventado/', self.root))
+        self.assertFalse(links.alive(links.OWN_SITE + 'recomendaciones/libros/libro-apartado/', self.root))
+
     def test_every_rendered_author_link_was_checked(self):
         # Las fichas versionadas solo enlazan webs y fuentes de autor que respondieron.
         # Con las mismas reglas que el constructor: la nota biográfica y la Wikipedia del autor se enlazan salvo que

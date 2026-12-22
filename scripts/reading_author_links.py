@@ -29,6 +29,9 @@ STATE = 'data/reading-author-links.json'
 # Igual que `--user-agent` y `--accept` de Lychee en .github/workflows/broken-links.yml.
 USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
 RECHECK_DAYS = 30
+# Nuestras propias páginas no se sondean por red (renombrar una ficha dejaba la URL propia sin comprobar, #2641,
+# olga-m-yuste): se enlazan solo si esta compilación las publica (own_pages).
+OWN_SITE = 'https://davidportodiaz.com/'
 _cache: dict[Path, dict] = {}
 
 
@@ -43,7 +46,39 @@ def ok(status) -> bool:
     return isinstance(status, int) and (200 <= status < 300 or status == 429)
 
 
+def own_pages(root: Path = ROOT) -> set[str]:
+    """Rutas propias que esta compilación publica: fichas de libro publicadas, de autor y de editorial (la paginación /pagina/N/ cambia y no cuenta). Una fuente GPT con una
+    URL propia inventada o de una ficha renombrada daba 404 y tumbaba content-indexes (22/12, fornax en #2641)."""
+    key = root / '__own_pages__'
+    if key not in _cache:
+        import reading_catalogue_store
+        paths = set()
+        try:
+            data = reading_catalogue_store.load(root / 'data/reading-catalogue.json')
+        except (FileNotFoundError, ValueError):
+            data = {}
+        paths |= {f"recomendaciones/libros/{b['slug']}/" for b in data.get('libros', [])
+                  if b.get('estado') == 'publicado' and b.get('slug')}
+        authors = root / 'data/reading-authors.json'
+        if authors.is_file():
+            paths |= {f"recomendaciones/autores/{a['slug']}/"
+                      for a in json.loads(authors.read_text(encoding='utf-8')).get('autores', []) if a.get('slug')}
+        # Editoriales: las del catálogo (reading-publishers.json) y las del directorio publicado (editoriales.json).
+        for name, field, keep in (('reading-publishers.json', 'editoriales', lambda e: True),
+                                  ('editoriales.json', 'publishers', lambda e: e.get('publish') is True)):
+            source = root / 'data' / name
+            if source.is_file():
+                paths |= {f"recomendaciones/editoriales/{e['slug']}/"
+                          for e in json.loads(source.read_text(encoding='utf-8')).get(field, []) if e.get('slug') and keep(e)}
+        _cache[key] = paths
+    return _cache[key]
+
+
 def alive(url: str, root: Path = ROOT) -> bool:
+    if url.startswith(OWN_SITE):
+        path = url[len(OWN_SITE):].split('#', 1)[0].split('?', 1)[0]
+        if path in own_pages(root) or (root / path / 'index.html').is_file() or (root / path).is_file():
+            return True
     entry = load(root).get(url)
     return bool(entry) and ok(entry.get('estado'))
 
@@ -66,7 +101,7 @@ def urls(root: Path = ROOT) -> list[str]:
     textos = glob.glob(str(root / 'data/reading-author-texts/*.json')) + glob.glob(str(root / 'data/reading-publisher-texts/*.json'))
     for path in sorted(textos):
         found += [s['url'] for s in json.loads(Path(path).read_text(encoding='utf-8')).get('fuentes', []) if s.get('url')]
-    return sorted(set(found))
+    return sorted({url for url in found if not url.startswith(OWN_SITE)})
 
 
 def probe(url: str, timeout: int = 20):
