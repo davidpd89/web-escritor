@@ -298,7 +298,16 @@ def sin_editorial_en_titulo(titulo, editorial):
 # ilustrada», «cantos tintados») se respetan. Un detector, dos usos: tidy_title al entrar y el reparador de entrada.
 ETIQUETA_EDICION = re.compile(
     r'\s*\((?:edici[oó]n en (?:español|castellano)|(?:spanish|español) edition|versi[oó]n (?:en )?(?:español|castellano)'
-    r'|(?:edici[oó]n )?(?:en )?tapa (?:blanda|dura)|bolsillo|r[uú]stica)\s?\)'
+    r'|(?:ed(?:ici[oó]n|\.)\s*)?(?:en )?tapa (?:blanda|dura)|(?:edici[oó]n )?(?:de )?bolsillo|r[uú]stica)\s?\)'
+    # Formato suelto, sin paréntesis, como segmento propio que cierra el título o va antes de «(», «:» o «/» (22/12,
+    # 30 fichas): «Gilead- rústica (Narrativa)», «Manifestar - Tapa Blanda: 7 pasos…», «Bikinis creativos. Edición tapa
+    # blanda: …», «…del Dr. Carabba: Edición en tapa blanda», «La bomba ED. Rustica: 1». Solo el formato pelado: «edición
+    # especial en tapa dura», «edición de bolsillo con cantos decorados» o «Mi libro de tapa blanda» siguen.
+    r'|\s*[-–]\s*(?:r[uú]stica|tapa (?:blanda|dura))(?=\s*(?:$|[(:/]))'
+    r'|\s*[-–.,:]?\s*\bed(?:ici[oó]n\b|\.)\s*(?:en\s+)?(?:tapa (?:blanda|dura)|r[uú]stica)(?=\s*(?:$|[(:/]))'
+    r'|\s*:\s*(?:libro|edici[oó]n) de bolsillo\s*$'
+    # «, Tapa dura,» como un dato más de una lista de características (Biblias de estudio).
+    r'|,\s*tapa (?:blanda|dura)(?=\s*,)'
     # «Spanish Edition» suelta, fuera de su paréntesis propio (19/12, 7 fichas): «Labyrinths Borne: Spanish Edition»,
     # «Atlas de mitos (Myth Atlas - Spanish Edition)», «The Pairing (Menú para dos) Spanish Edition: Algunas cosas…».
     # En inglés nunca es parte de un título en español.
