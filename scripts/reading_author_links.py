@@ -51,18 +51,23 @@ def own_pages(root: Path = ROOT) -> set[str]:
     URL propia inventada o de una ficha renombrada daba 404 y tumbaba content-indexes (22/12, fornax en #2641)."""
     key = root / '__own_pages__'
     if key not in _cache:
+        import portada_provisional
         import reading_catalogue_store
         paths = set()
         try:
             data = reading_catalogue_store.load(root / 'data/reading-catalogue.json')
         except (FileNotFoundError, ValueError):
             data = {}
-        paths |= {f"recomendaciones/libros/{b['slug']}/" for b in data.get('libros', [])
-                  if b.get('estado') == 'publicado' and b.get('slug')}
+        # Como el builder (portada_provisional.en_la_web, active_authors): ficha de libro si está en la web, y de
+        # autor si firma alguno de esos libros; la ficha de un autor solo con libros sin portada no se genera.
+        web = [b for b in data.get('libros', []) if portada_provisional.en_la_web(b)]
+        paths |= {f"recomendaciones/libros/{b['slug']}/" for b in web if b.get('slug')}
+        firmantes = {n for b in web for n in b.get('autores') or []}
         authors = root / 'data/reading-authors.json'
         if authors.is_file():
             paths |= {f"recomendaciones/autores/{a['slug']}/"
-                      for a in json.loads(authors.read_text(encoding='utf-8')).get('autores', []) if a.get('slug')}
+                      for a in json.loads(authors.read_text(encoding='utf-8')).get('autores', [])
+                      if a.get('slug') and a.get('nombre') in firmantes}
         # Editoriales: las del catálogo (reading-publishers.json) y las del directorio publicado (editoriales.json).
         for name, field, keep in (('reading-publishers.json', 'editoriales', lambda e: True),
                                   ('editoriales.json', 'publishers', lambda e: e.get('publish') is True)):

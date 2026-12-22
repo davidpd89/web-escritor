@@ -75,8 +75,16 @@ class AuthorLinksTest(unittest.TestCase):
         self.assertFalse(links.alive(links.OWN_SITE + 'recomendaciones/autores/nueva/', self.root))
         links._cache.clear()
         (self.root / 'data/reading-authors.json').write_text(json.dumps({'autores': [
-            {'nombre': 'Nueva', 'slug': 'nueva'}]}), encoding='utf-8')
+            {'nombre': 'Nueva', 'slug': 'nueva'}, {'nombre': 'Sin Portada', 'slug': 'sin-portada'}]}), encoding='utf-8')
+        # Ficha de autor solo si firma un libro en la web (portada_provisional.en_la_web): la de quien solo tiene
+        # libros con portada provisional no se genera (#2703: 46 enlaces rotos entre coautores).
+        (self.root / 'data/reading-catalogue.json').write_text(json.dumps({'libros': [
+            {'id': 'a', 'slug': 'a-9780000000001', 'estado': 'publicado', 'autores': ['Nueva']},
+            {'id': 'b', 'slug': 'b-9780000000002', 'estado': 'publicado', 'autores': ['Sin Portada'],
+             'portada_fuente_url': 'https://www.todostuslibros.com/x.jpg'}]}), encoding='utf-8')
         self.assertTrue(links.alive(links.OWN_SITE + 'recomendaciones/autores/nueva/', self.root))
+        self.assertFalse(links.alive(links.OWN_SITE + 'recomendaciones/autores/sin-portada/', self.root))
+        self.assertFalse(links.alive(links.OWN_SITE + 'recomendaciones/libros/b-9780000000002/', self.root))
 
     def test_own_book_url_not_published_is_not_linked(self):
         # 22/12 (fornax, #2641): una fuente GPT con una URL de ficha propia inventada daba 404 en content-indexes.
