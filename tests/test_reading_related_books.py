@@ -122,6 +122,14 @@ class RelatedBooksTest(unittest.TestCase):
                     malos.setdefault(b['id'], f"recomienda otra edición de sí misma: {x['id']}")
         incumplen('relacionados sin otra edición del propio libro', malos)
 
+    def test_marca_de_edicion_entre_corchetes_no_borra_el_numero_de_la_serie(self):
+        """#2635 (22/12): «(Saga [edición ilustrada] 3)» perdía el 3 y pasaba por otra obra que «(Saga 3)»."""
+        def obra(t):
+            return builder.related_work({'autores': ['Autora Uno'], 'titulo': t})
+        self.assertEqual(obra('El tomo tercero (Saga [edición con portada nueva] 3)'), obra('El tomo tercero (Saga 3)'))
+        self.assertNotEqual(obra('El tomo tercero (Saga [edición con portada nueva] 3)'), obra('El tomo tercero (Saga 4)'))
+        self.assertEqual(builder.edition_subject('Obra (Bolsillo)'), '')
+
     def test_la_posicion_en_la_saga_distingue_entradas_con_la_misma_clave(self):
         saga = {'nombre': 'JSA', 'libros': ['JSA de Geoff Johns', 'Justice Society of America (2007)', 'Justice Society of America (2022)']}
         self.assertEqual(builder.saga_position(saga, 'Justice Society of America (2022)'), 2)

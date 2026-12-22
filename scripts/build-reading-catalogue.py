@@ -3614,6 +3614,7 @@ def author_faq(a, selected, genres, anchor):
 EDITION_WORDS = re.compile(r'edicion|ed\.|bolsillo|ilustrad[ao]|coleccionista|limitad[ao]|especial|exclusiva|aniversario|rustica|tapa (?:dura|blanda)|cartone|estuche|best ?seller|booket|debolsillo|movie tie|serie de netflix')
 EDITION_NOISE = EDITION_NOISE_SHARED
 BRACKETS = re.compile(r'\(([^)]*)\)|\[([^\]]*)\]')
+EDITION_INNER_BRACKET = re.compile(r'\[[^\]()]*\](?=[^()]*\))')  # corchete dentro de un paréntesis
 
 
 def _plain(title):
@@ -3649,7 +3650,11 @@ def work_group_key(title):
 @functools.lru_cache(maxsize=None)
 def edition_subject(title):
     """Lo que dicen los paréntesis que no son marca de edición: «(Química)» → «quimica»; «(Bolsillo)» → ''."""
-    parts = [a or b for a, b in BRACKETS.findall(ADAPTATION_BRACKET.sub(' ', _plain(title)))]  # la adaptación ya va en la clave
+    # Una marca de edición entre corchetes dentro del paréntesis de serie («(Harry Potter [edición ilustrada] 3)») se
+    # quita antes: si no, el paréntesis entero contaba como marca de edición y se perdía la serie con su número, y la
+    # ficha recomendaba dos ediciones del mismo tomo (#2635, 22/12/2026).
+    plain = EDITION_INNER_BRACKET.sub(' ', ADAPTATION_BRACKET.sub(' ', _plain(title)))
+    parts = [a or b for a, b in BRACKETS.findall(plain)]  # la adaptación ya va en la clave
     return ' '.join(re.sub(r'[^a-z0-9]+', ' ', p).strip() for p in parts if not EDITION_WORDS.search(p)).strip()
 
 
