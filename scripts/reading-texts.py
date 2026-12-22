@@ -227,11 +227,12 @@ def payload(data, b):
     if b.get('saga_amazon'):
         evidence['saga_amazon'] = b['saga_amazon']  # la ficha de Amazon ya dice saga y número: no hay que investigarlo
     evidence['sinopsis_editorial'] = source_text(b)
+    evidence.update(amazon_evidence(data, b))
     formats = sorted({o['formato'] for o in catalogue.purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set()),
                      key=list(FORMAT_LABELS).index)
     if formats:
         evidence['formatos_disponibles'] = [FORMAT_LABELS[f] for f in formats]
-    affines = affine_books(data, b, {c['id'] for c in cats})
+    affines = bought_together(data, b, affine_books(data, b, {c['id'] for c in cats}))
     if affines:
         # De qué va cada afín, no sus etiquetas: el modelo compara contenido y no el menú de la web.
         evidence['afines_catalogo'] = [f"«{x['titulo']}», de {', '.join(x['autores'])}: {gist(x)}" for x, _ in affines]
@@ -242,6 +243,69 @@ def payload(data, b):
             'clasificacion_actual': {'generos': [c['nombre'] for c in cats if c['tipo'] == 'genero'],
                                      'publico': audience({c['id'] for c in cats}) or 'sin indicar'},
             'afines_ids': {x['titulo']: x['id'] for x, _ in affines}}
+
+
+# Lo que la ficha de Amazon añadió el 22/12 (docs/amazon-campos.md §8.0). No entra en el hash de fuentes: llega poco a
+# poco con las lecturas y los puestos cambian cada día; un texto ya aceptado no se reescribe por ello, pero el siguiente
+# que se escriba ya lo tiene delante.
+AMAZON_EVIDENCE = ('traduccion', 'otros_papeles', 'medidas_y_peso', 'mas_vendidos_amazon')
+BOUGHT_TOGETHER = 2  # «también compraron» que entran delante de los afines por categorías
+
+
+_BY_ID = {}
+
+
+def books_by_id(data):
+    """Índice por id, uno por catálogo cargado: payload se llama 26.000 veces por pasada."""
+    key = (id(data), len(data['libros']))
+    if key not in _BY_ID:
+        _BY_ID.clear()
+        _BY_ID[key] = {x['id']: x for x in data['libros']}
+    return _BY_ID[key]
+
+
+def amazon_evidence(data, b):
+    """Evidencias de la ficha de Amazon en texto llano, con cifras y nombres tal como el validador los busca."""
+    out = {}
+    if b.get('traductores'):
+        out['traduccion'] = 'Traducción de ' + ', '.join(b['traductores'])
+    papeles = [f"{x['papel']}: {x['nombre']}" for x in b.get('otros_papeles') or [] if x.get('papel') and x.get('nombre')]
+    if papeles:
+        out['otros_papeles'] = papeles
+    medidas = []
+    if b.get('dimensiones_cm'):
+        medidas.append(' × '.join(f'{x:g}' for x in b['dimensiones_cm']) + ' cm')
+    if b.get('peso_g'):
+        medidas.append(f"{b['peso_g']} g")
+    if medidas:
+        out['medidas_y_peso'] = ', '.join(medidas)
+    mv = b.get('mas_vendidos_amazon') or {}
+    puestos = sorted((x for x in mv.get('puestos') or [] if x['categoria'].casefold() != 'libros'), key=lambda x: x['puesto'])[:3]
+    if puestos:
+        out['mas_vendidos_amazon'] = [f"nº {x['puesto']} en {x['categoria']} ({mv.get('fecha', '')[:10]})" for x in puestos]
+    return out
+
+
+def bought_together(data, b, affines):
+    """Los afines con los «también compraron» de Amazon delante: que los mismos lectores compren los dos es mejor
+    prueba de parecido que compartir etiquetas. Van en afines_catalogo y afines_ids para que el validador reconozca
+    sus títulos y autores; sin repetir obra con el propio libro ni entre ellos, y el total se queda en AFFINES."""
+    by_id = books_by_id(data)
+    seen = [(_affine_work(b.get('titulo')), frozenset(b.get('autores') or ()))]
+    extra = []
+    for i in b.get('tambien_compraron') or []:
+        o = by_id.get(i)
+        if not o or o.get('estado') != 'publicado' or not source_text(o) or len(extra) >= BOUGHT_TOGETHER:
+            continue
+        key = (_affine_work(o.get('titulo')), frozenset(o.get('autores') or ()))
+        if any(_same_work(key, k) for k in seen):
+            continue
+        seen.append(key)
+        extra.append((o, ['comprado junto en Amazon']))
+    if not extra:
+        return affines
+    rest = [(x, labels) for x, labels in affines if x['id'] not in {o['id'] for o, _ in extra}]
+    return (extra + rest)[:AFFINES]
 
 
 def gist(b, limit=200):
@@ -469,7 +533,7 @@ def source_hash(p):
     """Cambia si cambian los datos que sostienen el texto o el contrato; no por precios ni por los libros afines,
     que crecen con el catálogo (el constructor oculta la comparación si un afín deja de estar publicado), ni por los
     departamentos de Amazon, que sostienen la clasificación y llegan poco a poco con los listados."""
-    stable = {**p, 'evidencias': {k: v for k, v in p['evidencias'].items() if k not in ('afines_catalogo', 'categorias_amazon', 'saga_amazon')},
+    stable = {**p, 'evidencias': {k: v for k, v in p['evidencias'].items() if k not in ('afines_catalogo', 'categorias_amazon', 'saga_amazon', *AMAZON_EVIDENCE)},
               'afines_ids': None,
               'clasificacion_actual': None,  # la segunda opinión no invalida un texto ya escrito
               'modulos_permitidos': [m['modulo'] for m in p['modulos_permitidos'] if m['modulo'] != 'lecturas_afines'], 'version': VERSION}
