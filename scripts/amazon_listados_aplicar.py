@@ -162,3 +162,32 @@ def combinar(fichas, filas, libros, arbol=None):
         if (bid := por_isbn.get(isbn)) and (nuevo := registro(fila, arbol)):
             junto[bid] = unir(junto.get(bid), nuevo)
     return junto
+
+
+def autores_amazon(filas, libros, autores):
+    """Da `amazon_autor_id` a los autores del catálogo que aún no lo tienen, con el enlace /e/ID que la tarjeta del
+    listado pone en cada autor de un libro del catálogo. Como enrich-amazon-author-ids.py con la ficha: solo si el
+    nombre del enlace coincide (sin tildes ni mayúsculas) con un autor de ese libro y con una sola ficha de autor; si
+    dos tarjetas dan IDs distintos al mismo autor (homónimos), no se pone ninguno. Devuelve cuántos lo ganaron.
+    De ese ID cuelgan la foto y la biografía del lector de páginas de autor (amazon_autores.py)."""
+    por_isbn = {b['isbn13']: b for b in libros if b.get('isbn13') and b.get('estado') == 'publicado'}
+    sin_id = {}
+    for autor in autores:
+        if autor.get('nombre') and not autor.get('amazon_autor_id'):
+            sin_id.setdefault(normalize_text(autor['nombre']), []).append(autor)
+    vistos = {}
+    for isbn, fila in filas.items():
+        libro = por_isbn.get(isbn)
+        if not libro:
+            continue
+        del_libro = {normalize_text(n) for n in libro.get('autores') or [] if n}
+        for a in fila.get('autores') or []:
+            nombre, ident = normalize_text(a.get('nombre') or ''), a.get('id')
+            if ident and nombre in del_libro and len(sin_id.get(nombre, ())) == 1:
+                vistos.setdefault(nombre, set()).add(ident)
+    puestos = 0
+    for nombre, ids in vistos.items():
+        if len(ids) == 1:
+            sin_id[nombre][0]['amazon_autor_id'] = next(iter(ids))
+            puestos += 1
+    return puestos
