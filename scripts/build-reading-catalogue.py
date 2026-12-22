@@ -833,7 +833,24 @@ def card_synopsis(b, limit=None, anchor=None):
     """Primer tramo de la sinopsis completa; más corto si la tarjeta lleva distintivo, para que todas cuadren."""
     if limit is None:
         limit = CARD_SYNOPSIS_BADGE if badge(b, anchor) else CARD_SYNOPSIS
-    return cut(' '.join(synopsis_paragraphs(b)), limit)
+    return cut(card_text(b), limit)
+
+
+# Bloques de la ficha propia que resumen el libro, del más descriptivo al más general.
+CARD_OWN_MODULES = ('temas_y_enfoque', 'contenido_y_uso', 'encaje_documentado', 'como_se_utiliza', 'para_quien',
+                    'edad_y_sensibilidad', 'edad_y_formato', 'esta_edicion')
+
+
+def card_text(b):
+    """Texto de la tarjeta: la sinopsis editorial y, sin ella, el resumen validado de la ficha propia. Nunca la
+    descripción base de la carga («X, de Y. Edición de Z en castellano, en tapa blanda. Consta de N páginas…»), que
+    repite lo que la tarjeta ya enseña: era el texto del 80 % de las tarjetas (David, 21/12/2026)."""
+    if not has_real_synopsis(b) and (t := OWN_TEXTS.get(b.get('id'))):
+        blocks = {x.get('modulo'): x.get('texto') for x in t.get('bloques') or ()}
+        text = next((blocks[m] for m in CARD_OWN_MODULES if isinstance(blocks.get(m), str) and blocks[m].strip()), '')
+        if text:
+            return ' '.join(text.split())
+    return ' '.join(synopsis_paragraphs(b))
 
 
 def card_title(b):
@@ -5307,11 +5324,9 @@ class _Fases:
                 fh.write('\n')
 
 
-def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
-    """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
-    fases = _Fases('render_outputs')
-    books = validate(data, root)  # fija OFFERS_SWEEP
-    fases.marca('validar')
+def load_texts(root):
+    """Carga los textos propios (fichas, autores, sellos, géneros) en sus tablas globales. render_outputs la llama;
+    quien pinte una página suelta (tests de humo) también, para ver lo mismo que el build real (#2648)."""
     OWN_TEXTS.clear()
     OWN_TEXTS.update(load_own_texts(root))
     AUTHOR_TEXTS.clear()
@@ -5322,6 +5337,14 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     GENRE_INTROS.update(load_genre_intros(root))
     GENRE_PICKS.clear()
     GENRE_PICKS.update(load_genre_picks(root))
+
+
+def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
+    """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
+    fases = _Fases('render_outputs')
+    books = validate(data, root)  # fija OFFERS_SWEEP
+    fases.marca('validar')
+    load_texts(root)
     WORK_EDITIONS.clear()
     WORK_OF.clear()
     editions, work_of = load_works(root, books)
