@@ -5313,11 +5313,9 @@ class _Fases:
                 fh.write('\n')
 
 
-def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
-    """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
-    fases = _Fases('render_outputs')
-    books = validate(data, root)  # fija OFFERS_SWEEP
-    fases.marca('validar')
+def load_texts(root):
+    """Carga los textos propios (fichas, autores, sellos, géneros) en sus tablas globales. render_outputs la llama;
+    quien pinte una página suelta (tests de humo) también, para ver lo mismo que el build real (#2648)."""
     OWN_TEXTS.clear()
     OWN_TEXTS.update(load_own_texts(root))
     AUTHOR_TEXTS.clear()
@@ -5328,6 +5326,14 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     GENRE_INTROS.update(load_genre_intros(root))
     GENRE_PICKS.clear()
     GENRE_PICKS.update(load_genre_picks(root))
+
+
+def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
+    """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
+    fases = _Fases('render_outputs')
+    books = validate(data, root)  # fija OFFERS_SWEEP
+    fases.marca('validar')
+    load_texts(root)
     WORK_EDITIONS.clear()
     WORK_OF.clear()
     editions, work_of = load_works(root, books)
