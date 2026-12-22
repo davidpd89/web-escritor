@@ -44,6 +44,17 @@ class FacetCountTests(unittest.TestCase):
                  {'id': 'y', 'anio_publicacion': 2027, '_cat': 'novela'}]
         self.assertEqual(m.facet_counts(self.data, books, '2026-11-13')[('genero', 'novela')], 1)
 
+    def test_special_editions_are_counted_with_the_badge_rule(self):
+        books = [dict(book('a', 'novela', '2026-11-01'), titulo='Dune (Edición coleccionista)'),
+                 dict(book('b', 'novela', '2026-11-01'), titulo='La edición de textos'),
+                 dict(book('c', 'novela', '2026-12-01'), titulo='El Hobbit. Edición ilustrada')]
+        counts = m.facet_counts(self.data, books, '2026-11-13')
+        self.assertEqual(counts[('edicion', m.SPECIAL_EDITION)], 1)
+        for b in books:
+            cats = m.card_attr_pairs(dict(b, autores=[]), m.categories(self.data, b), '2026-11-13')
+            has = m.SPECIAL_EDITION in dict(cats)['data-categories'].split()
+            self.assertEqual(has, bool(m.edition_badge(b)), b['titulo'])
+
     def test_facet_box_prints_the_count(self):
         html = m.facet_group('genero', 'Género', [('novela', 'Novela'), ('poesia', 'Poesía')],
                              counts={('genero', 'novela'): 411})

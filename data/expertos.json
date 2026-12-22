@@ -31,7 +31,7 @@
       "id": "limpieza",
       "nombre": "Limpieza",
       "mision": "Código muerto, duplicados y formato.",
-      "workflows": ["duplicados-codigo", "analisis-estatico"],
+      "workflows": ["duplicados-codigo", "analisis-estatico", "js-lint"],
       "cubiertos": [
         {"herramienta": "Ruff, Pyright y Knip", "motivo": "analisis-estatico, semanal e informativo: errores de Python, tipos y código o dependencias npm sin uso."}
       ],

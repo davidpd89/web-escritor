@@ -1290,6 +1290,9 @@ def page_rating(document):
 # Versión del extractor de sinopsis: lo leído con otra versión se vuelve a leer y nunca se aplica (la v1 guardaba el
 # carrusel de detalles cuando la ficha no tenía descripción).
 SINOPSIS_V=2
+# Versión de la lectura de precios: la v2 (#2653) toma la caja de compra cuando la opción del selector no trae precio.
+# Un libro publicado sin precio cuya ficha se leyó con otra versión vuelve el primero a la cola del lector.
+PRECIOS_V=2
 DIV_TAG=re.compile(r'<(/?)div\b[^>]*?(/?)>',re.I)
 
 
@@ -1376,7 +1379,7 @@ def audit_book(book,fetch,day):
         if audible:
             ficha.setdefault('precios',{})['audiolibro']=audible
     return {**record,'estado':'ok','portada_amazon':page_cover_url(document),**({'valoracion':rating} if rating else {}),
-            'sinopsis_amazon':synopsis,'sinopsis_v':SINOPSIS_V,**({'ficha':ficha} if ficha else {})}
+            'sinopsis_amazon':synopsis,'sinopsis_v':SINOPSIS_V,'precios_v':PRECIOS_V,**({'ficha':ficha} if ficha else {})}
 
 
 def page_is_captcha(document):
@@ -1694,6 +1697,10 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
         backfill={b['id'] for b in queue if discovery_reason(b,now)=='metodo' and b['id'] not in taken}
         due+=[b for b in queue if b['id'] not in taken]
     stats={'attempted':0,'updated':0,'prices':0,'requests':0,'formats_added':0,'failures':[],'sin_oferta':[],'errores_amazon':{},'formato_discrepante':[],'formato_ajeno':[],'precio_raro':[],'portadas_api':0}
+    # La regla del precio desorbitado vale para lo ya guardado, no solo para el libro que toca revisar esta noche: el
+    # 22/12 quedaban 10 publicados de antes de la regla (tapa dura a 750 € frente a 9,45 €) esperando su turno semanal.
+    for book in books:
+        stats['precio_raro']+=drop_price_outliers(book)
     answers={}
     covers={}
     ranks={}

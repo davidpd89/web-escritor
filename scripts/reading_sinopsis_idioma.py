@@ -68,8 +68,28 @@ def idioma_de(texto):
     return None
 
 
+# Cola traducida: Amazon pone tras la sinopsis española la cabecera «ENGLISH DESCRIPTION» y el mismo texto en inglés,
+# en su párrafo o en línea tras el punto final («…aporta. ENGLISH DESCRIPTION Why do…», 10 libros 22/12). El
+# extractor (reading_editorial_sources._synopsis_paragraphs) corta ahí con este mismo patrón; el reparador recorta lo ya
+# guardado.
+TRANSLATION_INLINE = re.compile(
+    r'(?<=[.!?…»"”)])\s+(english (description|version|synopsis|summary)|(descripci[oó]n|sinopsis|versi[oó]n) en ingl[eé]s)'
+    r'\b', re.I)
+
+
+def cola_traducida(texto):
+    """Posición donde empieza la cabecera de la traducción en el texto; None si no la tiene."""
+    if not isinstance(texto, str):
+        return None
+    cabecera = TRANSLATION_INLINE.search(texto)
+    return cabecera.start() if cabecera else None
+
+
 def detecta_sinopsis_idioma(book):
-    """Motivo si alguna sinopsis del libro está en otro idioma; None si cumple."""
+    """Motivo si alguna sinopsis del libro está en otro idioma o lleva detrás su traducción; None si cumple."""
+    for campo in CAMPOS:
+        if cola_traducida(book.get(campo)) is not None:
+            return f'{campo} con la traducción inglesa detrás'
     for campo in CAMPOS:
         idioma = idioma_de(book.get(campo))
         if idioma:
@@ -130,6 +150,13 @@ def repara_sinopsis_idioma(book, ctx=None):
     """Retira las sinopsis en otro idioma (y su procedencia si no queda ninguna). Antes, si el título confirma que la
     edición entera está en esa lengua, lo anota (marca_lengua). Devuelve los campos retirados."""
     retirados = int(marca_lengua(book))
+    for campo in CAMPOS:
+        corte = cola_traducida(book.get(campo))
+        if corte is not None:
+            book[campo] = book[campo][:corte].rstrip()
+            if not book[campo]:
+                del book[campo]
+            retirados += 1
     for campo in CAMPOS:
         if idioma_de(book.get(campo)):
             del book[campo]

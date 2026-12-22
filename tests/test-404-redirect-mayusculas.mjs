@@ -33,4 +33,20 @@ assert.equal(destino('/Novedades/'), ORIGEN + '/novedades/');
 // Lo que no es atajo sigue siendo 404 (sin bucle).
 assert.equal(destino('/recomendaciones/no-existe/'), null);
 assert.equal(destino('/constructor/'), null);
+// Género sin "/generos/" (FUN-05 de Copilot QA): solo si la página del género existe.
+async function destinoGenero(pathname, existe) {
+  let ir = null;
+  const pedidas = [];
+  const fetch = (u) => { pedidas.push(u); return Promise.resolve({ ok: existe }); };
+  vm.runInNewContext(codigo, { fetch, location: { origin: ORIGEN, pathname, search: '', hash: '#f=1', replace: (u) => { ir = u; } } });
+  await new Promise((r) => setTimeout(r, 0));
+  return { ir, pedidas };
+}
+let r = await destinoGenero('/recomendaciones/infantil/', true);
+assert.deepEqual(r.pedidas, [ORIGEN + '/recomendaciones/generos/infantil/']);
+assert.equal(r.ir, ORIGEN + '/recomendaciones/generos/infantil/#f=1');
+r = await destinoGenero('/recomendaciones/no-existe/', false);
+assert.equal(r.ir, null);
+r = await destinoGenero('/recomendaciones/autores/x/', true);
+assert.deepEqual(r.pedidas, []);
 console.log('PASS 404-redirect-mayusculas');

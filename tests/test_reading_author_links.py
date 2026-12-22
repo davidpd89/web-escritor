@@ -69,11 +69,37 @@ class AuthorLinksTest(unittest.TestCase):
 
     def test_every_rendered_author_link_was_checked(self):
         # Las fichas versionadas solo enlazan webs y fuentes de autor que respondieron.
+        # Con las mismas reglas que el constructor: la nota biográfica y la Wikipedia del autor se enlazan salvo que
+        # se sepan caídas; webs y fuentes de textos, solo si respondieron. Exigir «respondió» a la nota biográfica
+        # tumbaba cada PR de textos con un autor nuevo (22/12, #2635: Wikipedia de Abdulrazak Gurnah sin comprobar).
         state = json.loads((ROOT / links.STATE).read_text(encoding='utf-8'))
+        autores = json.loads((ROOT / 'data/reading-authors.json').read_text(encoding='utf-8')).get('autores', [])
+        sin_comprobar_vale = {a.get('biografia_fuente_url') for a in autores} | {
+            a.get('identificadores', {}).get('wikipedia') for a in autores}
         for url in links.urls(ROOT):
-            if not links.ok(state.get(url, {}).get('estado')):
+            caida = links.dead(url) if url in sin_comprobar_vale else not links.ok(state.get(url, {}).get('estado'))
+            if caida:
                 for page in (ROOT / 'recomendaciones/autores').glob('*/index.html'):
                     self.assertNotIn('href="' + url.replace('&', '&amp;') + '"', page.read_text(encoding='utf-8'), (url, page))
+
+
+class OwnBookSourcesTest(unittest.TestCase):
+    def test_own_book_source_is_linked_only_if_its_page_is_built(self):
+        # fornax (#2641, 22/12): la fuente citaba la URL de antes de reparar el título; viva en producción, rota en la construcción.
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('build_fuente_interna', ROOT / 'scripts/build-reading-catalogue.py')
+        builder = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(builder)
+        old, new = builder.SITE + '/recomendaciones/libros/viejo/', builder.SITE + '/recomendaciones/libros/nuevo/'
+        links._cache.clear()
+        self.addCleanup(links._cache.clear)
+        links._cache[links.ROOT / links.STATE] = {old: {'estado': 200}, new: {'estado': 200}}
+        builder.PUBLISHED_URLS = {'/recomendaciones/libros/nuevo/'}
+        self.assertFalse(builder.source_linkable(old))
+        self.assertTrue(builder.source_linkable(new))
+        self.assertFalse(builder.source_linkable(builder.SITE + '/recomendaciones/autores/x/'))  # sin comprobar
+        builder.PUBLISHED_URLS = None
+        self.assertTrue(builder.source_linkable(old))
 
 
 if __name__ == '__main__':
