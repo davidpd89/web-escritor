@@ -11,6 +11,7 @@ Sin cupo de libros: el ritmo lo marca la pausa entre fichas y, si Amazon pide ca
 import argparse
 import importlib.util
 import json
+import random
 import subprocess
 import sys
 import time
@@ -33,7 +34,14 @@ RECORD = LOCAL / 'audit.json'
 PUBLISHED = 'data/reading-amazon-audit.json'
 AUDIT_AFTER = timedelta(days=7)  # un libro auditado bien se repasa cada semana
 RETRY_AFTER = timedelta(days=1)  # sin ASIN todavía (la API lo busca cada noche), sin ficha o error: al día siguiente
-PAUSE = 15  # segundos entre fichas, además de la navegación humana del lector Edge
+# Segundos entre páginas, además de la navegación humana del lector Edge (carga, mirar, ratón). Eran 15 fijos: con unas
+# 800 páginas sin un solo captcha (21-22/12) la pausa era el 40 % del tiempo por ficha. Si Amazon pide captcha, la
+# espera creciente del bucle sigue frenando.
+PAUSE = (4, 9)
+
+
+def pausa():
+    return random.uniform(*PAUSE)
 MADRID = ZoneInfo('Europe/Madrid')
 # Portadas reales por publicación (~65 kB cada una con su miniatura): unas 50 MB por PR; el resto, en la siguiente.
 COVERS_PER_PUBLISH = 800
@@ -166,7 +174,7 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None):
                     break
         if result is not None and result != 'captcha':
             backoff = 0
-            time.sleep(PAUSE)
+            time.sleep(pausa())
             continue
         if not books and result is None:
             time.sleep(600)
@@ -182,7 +190,7 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None):
         records[book['id']] = record
         write_json(RECORD, records)
         print(f"{book['id']}: {record['estado']} amazon={','.join(record['amazon']) or '-'} faltan={','.join(record['faltan']) or '-'}", flush=True)
-        time.sleep(PAUSE)
+        time.sleep(pausa())
     if barredor is not None:
         try:
             barredor.publicar(forzar=True)
