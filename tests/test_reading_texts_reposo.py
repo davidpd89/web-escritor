@@ -41,6 +41,28 @@ class ReposoTest(unittest.TestCase):
         rt.esperar(args, 600, dormir=dormido.append)
         self.assertEqual(dormido, [600])
 
+    def test_la_espera_escribe_latido_antes_del_plazo_del_supervisor(self):
+        """22/12: sin latido el supervisor daba por colgado al hijo ocioso y mataba el Edge de Copilot cada 15 min."""
+        import contextlib
+        import io
+        bucle = importlib.util.spec_from_file_location('textos_web_bucle', ROOT / 'scripts/textos_web_bucle.py')
+        sup = importlib.util.module_from_spec(bucle)
+        bucle.loader.exec_module(sup)
+        plazo = min([sup.SIN_AVANCE_S, *sup.SIN_AVANCE_POR_PROVEEDOR.values()])
+        self.assertLess(rt.LATIDO_S, plazo)
+        for paso in (60, 600):
+            args, salida = argparse.Namespace(send=None), io.StringIO()
+            momentos, t = [], 0
+            with contextlib.redirect_stdout(salida):
+                for _ in range(plazo * 3 // paso):
+                    antes = salida.tell()
+                    rt.esperar(args, paso, dormir=lambda s: None)
+                    if salida.tell() != antes:
+                        momentos.append(t)
+                    t += paso
+            huecos = [b - a for a, b in zip([0, *momentos], [*momentos, t])]
+            self.assertLess(max(huecos), plazo, paso)
+
     def test_las_esperas_del_bucle_pasan_por_esperar(self):
         texto = (ROOT / 'scripts/reading-texts.py').read_text(encoding='utf-8')
         cuerpo = texto[texto.index('def consult_batch'):]

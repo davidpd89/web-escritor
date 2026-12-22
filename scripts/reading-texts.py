@@ -1330,10 +1330,19 @@ def consult_with_fallback(payloads, state, args):
 REPOSO_S = 5 * 60
 
 
+# 22/12: con la cola vacía el hijo dormía en silencio y el supervisor (textos_web_bucle.SIN_AVANCE_POR_PROVEEDOR,
+# 15 min en Copilot) lo daba por colgado: cada 15 min mataba su Edge y Copilot perdía la sesión del chat. La espera
+# escribe un latido cada LATIDO_S de espera acumulada, por debajo del menor plazo del supervisor.
+LATIDO_S = 10 * 60
+
+
 def esperar(args, segundos, dormir=None):
     # time.sleep se busca al llamar (no al definir): los tests que lo sustituyen siguen sin dormir de verdad.
     dormir = dormir or time.sleep
-    args.ocioso = getattr(args, 'ocioso', 0) + segundos
+    antes = getattr(args, 'ocioso', 0)
+    args.ocioso = antes + segundos
+    if antes == 0 or antes // LATIDO_S != args.ocioso // LATIDO_S:
+        print(f'En espera: sin libros libres para este carril ({args.ocioso // 60} min)', flush=True)
     reposo = getattr(getattr(args, 'send', None), 'reposo', None)
     if reposo and args.ocioso >= REPOSO_S:
         if reposo():
