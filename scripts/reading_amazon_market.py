@@ -1042,22 +1042,26 @@ def replace_cover(book,root,image,small,dimensions,source,day,basis=AMAZON_COVER
     if cover_taken(root,path,image):
         book['portadas_amazon_buscadas']=day
         return False
-    logical=book['portada_local']
-    if cover_store.goes_to_store(root,logical):
-        # El almacén es de solo añadir: la sustituta va con nombre nuevo y la vieja sigue intacta, así que revertir
-        # el JSON (mercado fallido, cuarentena) basta para volver a la imagen anterior (Codex #1495).
-        logical=cover_store.fresh_name(logical,image)
-    # Una portada local se sobrescribe en su sitio: si la miniatura falla a medias, se devuelven los bytes viejos para
-    # que el fichero siga casando con la ficha que el llamante conserva (Codex #1595).
+    # La sustituta va siempre con nombre nuevo (huella de sus bytes) y la vieja sigue intacta, en el almacén y en local:
+    # revertir el JSON (mercado fallido, cuarentena) basta para volver a la imagen anterior (Codex #1495), y dos
+    # versiones del catálogo nunca apuntan a la misma ruta con bytes distintos. Sobrescribir la local en su sitio
+    # rompía la regeneración de una PR al tomar el fragmento de main: medidas viejas, imagen nueva (#2669, 22/12).
+    logical=cover_store.fresh_name(book['portada_local'],image)
     targets=[(logical,image),(logical.replace('.webp','-320.webp'),small)]
-    before={rel:(root/rel.lstrip('/')).read_bytes() for rel,_ in targets
-            if not cover_store.goes_to_store(root,rel) and (root/rel.lstrip('/')).is_file()}
+    local=[rel for rel,_ in targets if not cover_store.goes_to_store(root,rel)]
+    # Si la huella coincide con el nombre actual, se reescribe en su sitio: si la miniatura falla a medias, se devuelven
+    # los bytes viejos (Codex #1595); lo recién creado en local se borra para no dejar ficheros sin ficha.
+    before={rel:(root/rel.lstrip('/')).read_bytes() for rel in local if (root/rel.lstrip('/')).is_file()}
     try:
         for rel,content in targets:
             cover_store.put(root,rel,content)
     except BaseException:
-        for rel,content in before.items():
-            (root/rel.lstrip('/')).write_bytes(content)
+        for rel in local:
+            target=root/rel.lstrip('/')
+            if rel in before:
+                target.write_bytes(before[rel])
+            else:
+                target.unlink(missing_ok=True)
         raise
     book['portada_local']=logical
     book.update(portada_fuente_url=source,portada_ancho=dimensions[0],portada_alto=dimensions[1],portada_fecha_revision=day,
