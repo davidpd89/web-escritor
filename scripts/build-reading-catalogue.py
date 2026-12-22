@@ -241,6 +241,9 @@ BOOK_FIELDS.add('categorias_amazon')
 BOOK_FIELDS.add('asin_ajenos')
 # Saga que declara la ficha de Amazon ({nombre, numero, total}): orden de lectura cuando el texto del autor no la trae.
 BOOK_FIELDS.add('saga_amazon')
+# Lo demás que trae la ficha de Amazon (también compraron, medidas, traductores, más vendidos…): docs/amazon-campos.md §8.
+from campos_ficha_amazon import CAMPOS_LIBRO_FICHA, campos_invalidos as campos_ficha_amazon_invalidos  # noqa: E402
+BOOK_FIELDS.update(CAMPOS_LIBRO_FICHA)
 
 
 class ValidationError(ValueError):
@@ -446,10 +449,13 @@ def validate(data, root, actual):
                                          and all(isinstance(r, str) and r.strip() for r in rutas_amazon)),
                 f"{name}: categorias_amazon debe ser lista de rutas")
         saga_amz = b.get('saga_amazon')
+        # «Parte de la serie» sin número (detalles de Amazon) es una saga sin posición: el total exige número.
         require(saga_amz is None or (isinstance(saga_amz, dict) and isinstance(saga_amz.get('nombre'), str) and saga_amz['nombre'].strip()
-                                     and type(saga_amz.get('numero')) is int and saga_amz['numero'] > 0
-                                     and (saga_amz.get('total') is None or type(saga_amz['total']) is int and saga_amz['total'] >= saga_amz['numero'])),
+                                     and (saga_amz.get('numero') is None or type(saga_amz['numero']) is int and saga_amz['numero'] > 0)
+                                     and (saga_amz.get('total') is None or type(saga_amz.get('numero')) is int and type(saga_amz['total']) is int and saga_amz['total'] >= saga_amz['numero'])),
                 f"{name}: saga_amazon inválida")
+        for problema in campos_ficha_amazon_invalidos(b):
+            require(False, f"{name}: {problema}", regla='campo de la ficha de Amazon inválido')
         if b.get("isbn13"):
             require(valid_isbn(b["isbn13"]), f"{name}: ISBN inválido")
             unico(isbn_owner, b['isbn13'], name, 'ISBN duplicado')
@@ -3293,15 +3299,43 @@ def isbn_facts_block(data, b, _pilot=False):
         place = saga_position(saga, b['titulo'])
         if place is not None:
             facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {place + 1} de {len(saga['libros'])} de la saga «{esc(saga['nombre'])}».</p>")
-    elif (amz := b.get('saga_amazon')):
+    elif (amz := b.get('saga_amazon')) and amz.get('numero'):
         de = f" de {amz['total']}" if amz.get('total') else ''
         facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {amz['numero']}{de} de la saga «{esc(amz['nombre'])}».</p>")
+    elif amz:
+        facts.append(f"<p>{esc(display_title(b['titulo']))} forma parte de la serie «{esc(amz['nombre'])}».</p>")
     pool = related_pool(data)
     if CATEGORY_INDEX is not None and CATEGORY_INDEX[0] is data and b['id'] in pool['cats']:
         near = related_reciprocal(data, pool)[b['id']][0][:2]
         if len(near) == 2:
             facts.append('<p>Si te gusta ' + esc(display_title(b['titulo'])) + ', compara con ' + ' y '.join('<a href="' + url(x) + '">' + esc(display_title(x['titulo'])) + '</a>' for x in near) + '.</p>')
     return ('<section class="catalogue-own-text catalogue-isbn-facts"><h2>Esta edición en datos</h2>' + ''.join(facts) + '</section>') if len(facts) >= 2 else ''
+
+
+def _cm(x):
+    return f'{x:g}'.replace('.', ',')
+
+
+def amazon_edition_rows(b):
+    """Lo que la ficha de Amazon dice de esta edición (docs/amazon-campos.md §8): traducción, otros papeles, medidas,
+    peso y los puestos en los más vendidos (los tres mejores por categoría, sin el general de «Libros», con su fecha)."""
+    rows = []
+    if b.get('traductores'):
+        rows.append(('Traducción', ', '.join(b['traductores'])))
+    for x in b.get('otros_papeles') or []:
+        rows.append((x['papel'][:1].upper() + x['papel'][1:], x['nombre']))
+    if b.get('dimensiones_cm'):
+        rows.append(('Medidas', ' × '.join(_cm(x) for x in b['dimensiones_cm']) + ' cm'))
+    if b.get('peso_g'):
+        rows.append(('Peso', f"{b['peso_g']} g"))
+    mv = b.get('mas_vendidos_amazon')
+    if mv:
+        puestos = sorted((p for p in mv['puestos'] if p['categoria'].casefold() != 'libros'), key=lambda p: p['puesto'])[:3]
+        if puestos:
+            fecha = mv['fecha'][:10]
+            cuando = f" ({int(fecha[8:10])} de {MONTHS_ES[int(fecha[5:7])]} de {fecha[:4]})" if re.fullmatch(r'\d{4}-\d{2}-\d{2}', fecha) else ''
+            rows.append(('Más vendidos en Amazon', '; '.join(f"nº {p['puesto']} en {p['categoria']}" for p in puestos) + cuando))
+    return rows
 
 
 def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
@@ -3312,7 +3346,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     cats=categories(data,b)
     upcoming=b in cached(data,'upcoming',lambda:upcoming_books(published_books(data)))
     countries=author_countries(b)
-    rows=[('Edición',b['edicion'].split(' · ')[0]),('ISBN-13',b.get('isbn13')),('Idioma',LANGUAGES.get(b.get('idioma'),b.get('idioma'))),(('País del autor' if len(b['autores'])==1 else 'País de la autoría'),', '.join(countries))]
+    rows=[('Edición',b['edicion'].split(' · ')[0]),('ISBN-13',b.get('isbn13')),('Idioma',LANGUAGES.get(b.get('idioma'),b.get('idioma'))),(('País del autor' if len(b['autores'])==1 else 'País de la autoría'),', '.join(countries)),*amazon_edition_rows(b)]
     details='<details class="catalogue-details"><summary>Más datos de la edición</summary><dl>'+''.join(f'<dt>{esc(k)}</dt><dd>{esc(v)}</dd>' for k,v in rows if v)+'</dl></details>'
     fragment=''  # Audio and samples are not rendered until all editions can support them.
     reviews=approved_reviews_for(b)
@@ -3343,7 +3377,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     authors=author_records()
     work_props=work_schema(b)
     saga=book_saga(b,authors)
-    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':a['pais']}} if a.get('pais') else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':saga['nombre']}} if saga else {'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':b['saga_amazon']['nombre']},'position':b['saga_amazon']['numero']} if b.get('saga_amazon') else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,**({'item':{'@id':canonical+'#book'}} if i-1==saga_position(saga,b['titulo']) else {})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
+    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':a['pais']}} if a.get('pais') else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':saga['nombre']}} if saga else {'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':b['saga_amazon']['nombre']},**({'position':b['saga_amazon']['numero']} if b['saga_amazon'].get('numero') else {})} if b.get('saga_amazon') else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,**({'item':{'@id':canonical+'#book'}} if i-1==saga_position(saga,b['titulo']) else {})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
     if reviews:
         schema['@graph'][0]['review']=[{'@type':'Review','author':{'@type':'Person','name':r['nombre_publico']},'datePublished':r['fecha_envio'],'name':r['titulo_resena'],'reviewBody':r['texto_resena'],'reviewRating':{'@type':'Rating','ratingValue':r['puntuacion'],'bestRating':5,'worstRating':1}} for r in reviews]
         schema['@graph'][0]['aggregateRating']={'@type':'AggregateRating','ratingValue':round(sum(r['puntuacion'] for r in reviews)/len(reviews),2),'ratingCount':len(reviews),'bestRating':5,'worstRating':1}
@@ -3644,13 +3678,42 @@ def related_reciprocal(data, pool):
     return pool['final']
 
 
+AMAZON_RELATED_MAX = 3  # de los RELATED_LIMIT huecos, como mucho estos salen de «también compraron/vieron»
+
+
+def amazon_related(data, book):
+    """Libros publicados que los clientes de Amazon compraron o vieron junto a este (tambien_compraron primero), sin
+    otras ediciones de la misma obra: [(None, motivo, libro)] para delante del carrusel. Es la señal de lectores
+    reales que el reparto por categorías no tiene; el resto de huecos sigue saliendo de related_reciprocal."""
+    ids = [*(book.get('tambien_compraron') or []), *(book.get('tambien_vieron') or [])]
+    if not ids:
+        return []
+    by_id = cached(data, 'published_by_id', lambda: {x['id']: x for x in published_books(data)})
+    own = related_work(book)
+    out, seen = [], set()
+    for campo, motivo in (('tambien_compraron', 'También lo compraron en Amazon'), ('tambien_vieron', 'También lo vieron en Amazon')):
+        for i in book.get(campo) or []:
+            x = by_id.get(i)
+            if x is None or i in seen or i == book['id'] or same_work_as(own, related_work(x)):
+                continue
+            seen.add(i)
+            out.append((None, motivo, x))
+            if len(out) == AMAZON_RELATED_MAX:
+                return out
+    return out
+
+
 def related_books(data, book):
     pool=related_pool(data)
     indexed=CATEGORY_INDEX is not None and CATEGORY_INDEX[0] is data and book['id'] in pool['cats']
     ranked,(authors,weight,mine)=(related_reciprocal(data,pool)[book['id']] if indexed else _related_base(data,book))
-    if not ranked:
+    amazon=amazon_related(data,book)
+    if not ranked and not amazon:
         return ''
     ranked=[(None,related_reason(data,candidate,authors,weight,mine),candidate) for candidate in ranked]
+    if amazon:
+        taken={c['id'] for _,_,c in amazon}
+        ranked=amazon+[r for r in ranked if r[2]['id'] not in taken]
     items =''.join('<li><a class="catalogue-related__cover" href="'+url(candidate)+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+url(candidate)+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'+(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+'</li>' for _,why,candidate in ranked[:6])
     controls = ('<div class="catalogue-related__controls" data-related-controls hidden>'
                 '<button type="button" data-related-prev aria-controls="related-books-list" aria-label="Ver libros relacionados anteriores">←</button>'
