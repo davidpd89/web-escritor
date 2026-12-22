@@ -64,7 +64,7 @@ with tempfile.TemporaryDirectory() as tmp:
         ('portada_edicion_verificada', False), ('descripcion_original_confirmada', False),
         ('portada_local', '/assets/reading-covers/../../secret.png'),
         ('portada_local', '/assets/reading-covers/ausente.png'),
-        ('portada_ancho', 100), ('fecha_verificacion', '2026-02-30'),
+        ('fecha_verificacion', '2026-02-30'),
         ('fecha_actualizacion', 'ayer'), ('isbn13', '9780140328722'),
         ('lectura_personal_confirmada', True), ('fuente_bibliografica_url', 'javascript:alert(1)'),
         ('fuente_publicacion_url', ''), ('fuente_edad_url', ''),
@@ -74,6 +74,10 @@ with tempfile.TemporaryDirectory() as tmp:
         ('estado', 'public'), ('slug', '../escape'), ('nota_privada', 'no publicar'),
     ]:
         rejected(data, root, lambda d, f=field, v=value: d['libros'][0].__setitem__(f, v), field)
+    # Medidas declaradas distintas de la imagen: manda la imagen, no se rechaza el libro (#2687).
+    off = copy.deepcopy(data)
+    off['libros'][0]['portada_ancho'] = 100
+    assert len(m.validate(off, root)) == 1 and off['libros'][0]['portada_ancho'] == 120
     rejected(data, root, lambda d: d['libros'].append(copy.deepcopy(b)), 'duplicado id/slug')
     rejected(data, root, lambda d: d['libro_categorias'].append({'libro_id': 'contrato-uno', 'categoria_id': 'no-existe'}), 'categoría inexistente')
     rejected(data, root, lambda d: d['libro_categorias'].append(copy.deepcopy(d['libro_categorias'][0])), 'relación duplicada')

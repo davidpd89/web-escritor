@@ -73,7 +73,6 @@
       matches: (path) => path.startsWith('/recomendaciones/') || path.startsWith('/atlas-literario/'),
       links: [
         ['/recomendaciones/', 'Catálogo'],
-        ['/recomendaciones/generos/', 'Géneros'],
         ['/recomendaciones/autores/', 'Autores'],
         ['/recomendaciones/editoriales/', 'Editoriales'],
         ['/atlas-literario/', 'Atlas literario'],
@@ -85,7 +84,6 @@
       matches: (path) => path.startsWith('/editoriales/') || path.startsWith('/convocatorias-escritores/'),
       links: [
         ['/recomendaciones/', 'Catálogo'],
-        ['/recomendaciones/generos/', 'Géneros'],
         ['/recomendaciones/autores/', 'Autores'],
         ['/recomendaciones/editoriales/', 'Editoriales'],
         ['/atlas-literario/', 'Atlas literario'],
