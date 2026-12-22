@@ -85,15 +85,40 @@ class Analisis(unittest.TestCase):
 class Barrido(unittest.TestCase):
     HOY = '2026-12-21'
 
+    def setUp(self):
+        sin_arbol = patch.object(al, 'ARBOL_BARRIDO', Path(tempfile.gettempdir()) / 'no-hay-arbol-barrido.json')
+        sin_arbol.start()
+        self.addCleanup(sin_arbol.stop)
+
     def estado(self):
         return al.preparar({}, self.HOY)
+
+    def test_una_tarjeta_vieja_no_corta_la_hoja(self):
+        estado = self.estado()
+        datos = pagina([tarjeta('842222222'), tarjeta('843333333'), tarjeta('844444444', '1 de enero de 2001')])
+        self.assertEqual(al.avanzar(estado, al.BOOKS_NODE, datos, self.HOY), 'sigue')
+
+    def test_sin_partidos_siembra_el_arbol_del_barrido(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            arbol = Path(tmp) / 'arbol.json'
+            arbol.write_text(json.dumps({al.BOOKS_NODE: {'padre': None}, '11': {'padre': al.BOOKS_NODE},
+                                         '111': {'padre': '11'}, '112': {'padre': '11'}, '12': {'padre': al.BOOKS_NODE}}),
+                             encoding='utf-8')
+            with patch.object(al, 'ARBOL_BARRIDO', arbol):
+                # Mismo día, estado perdido con la raíz ya cortada: se siembra y se vuelve a empezar por las hojas.
+                estado = {'dia': self.HOY, 'trozos': {al.BOOKS_NODE: {'pagina': 2, 'hecho': 'corte'}}}
+                self.assertEqual(list(al.preparar(estado, self.HOY)['trozos']), ['12', '111', '112'])
+                self.assertEqual(list(al.preparar_fondo(estado, self.HOY)['trozos']), ['12', '111', '112'])
+                # Con partidos propios no se toca nada.
+                self.assertFalse(al.sembrar(estado))
 
     def test_avanza_hasta_el_corte(self):
         estado = self.estado()
         self.assertEqual(al.siguiente(estado), (al.BOOKS_NODE, 1))
         self.assertEqual(al.avanzar(estado, al.BOOKS_NODE, pagina([tarjeta('842222222')]), self.HOY), 'sigue')
         self.assertEqual(al.siguiente(estado), (al.BOOKS_NODE, 2))
-        viejo = pagina([tarjeta('842222222', '20 de diciembre de 2026'), tarjeta('843333333', '1 de diciembre de 2026')], 2)
+        viejo = pagina([tarjeta('842222222', '20 de diciembre de 2026'), tarjeta('843333333', '1 de diciembre de 2026'),
+                        tarjeta('844444444', '2 de diciembre de 2026')], 2)
         self.assertEqual(al.avanzar(estado, al.BOOKS_NODE, viejo, self.HOY), 'fin')
         self.assertIsNone(al.siguiente(estado))
 
