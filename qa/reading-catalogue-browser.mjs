@@ -188,6 +188,21 @@ try {
     assert.equal(await page.locator('[data-reading-catalogue]').getAttribute('data-catalogue-total'), String(realCount));
     assert(await page.locator('[data-catalogue-empty]').isHidden());
     assert.deepEqual(await page.locator('.section-context__links a').allInnerTexts(), ['Catálogo', 'Autores', 'Editoriales', 'Atlas literario', 'Concursos']);
+    // Con categorías de Amazon (#2686) el panel enseña Tipo → Género → Subgénero y los filtros de antes quedan fuera de la vista.
+    if (await page.locator('details[data-facet-group="tipo"][data-route-facet]').count()) {
+      await page.locator('details[data-facet-group="tipo"]').evaluate(d => { d.open = true; });
+      const firstType = page.locator('input[data-facet="tipo"]:not(:disabled)').first();
+      await firstType.check();
+      await page.waitForFunction(() => !document.querySelector('[data-facets-pending]'));
+      // Con un tipo elegido, los géneros sin libros bajan al final y quedan desactivados.
+      const genState = await page.locator('details[data-facet-group="gen"] label:not([hidden]) input[data-facet="gen"]').evaluateAll(xs => xs.map(x => x.disabled));
+      assert(genState.some(off => !off), 'Con un tipo elegido hay géneros con resultados');
+      const firstOff = genState.indexOf(true);
+      assert(firstOff < 0 || genState.slice(firstOff).every(Boolean), 'Los géneros vacíos van al final');
+      await page.getByRole('button', { name: 'Restablecer' }).click();
+      assert.equal(await page.locator('input[data-facet]:checked').count(), 0);
+      await page.waitForFunction(([n, size]) => document.querySelectorAll('[data-catalogue-book]:not([hidden])').length === Math.min(n,size), [realCount, PAGE_SIZE]);
+    } else {
     await page.locator('details[data-facet-group="genero"]').evaluate(d => { d.open = true; });
     // Solo se ofrecen categorías con libros publicados: ninguna casilla muerta.
     const offered = await page.locator('input[data-facet="genero"]').evaluateAll(xs => xs.map(x => x.value));
@@ -211,6 +226,7 @@ try {
     await page.getByRole('button', { name: 'Restablecer' }).click();
     assert.equal(await page.locator('input[data-facet]:checked').count(), 0);
     await page.waitForFunction(([n, size]) => document.querySelectorAll('[data-catalogue-book]:not([hidden])').length === Math.min(n,size), [realCount, PAGE_SIZE]);
+    }
     assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,PAGE_SIZE));
     await page.locator('[data-catalogue-filters] button[type="submit"]').focus();
     await page.keyboard.press('Enter');
