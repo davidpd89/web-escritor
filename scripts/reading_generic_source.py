@@ -35,7 +35,8 @@ REVIEWED: dict[str, tuple[tuple[str, ...], tuple[str, ...]]] = {
 
 FORMATS = (
     (('hardcover', 'tapa dura', 'cartone', 'tapa-dura'), 'tapa-dura'),
-    (('paperback', 'rustica', 'tapa blanda', 'bolsillo', 'tapa-blanda'), 'tapa-blanda'),
+    (('bolsillo',), 'bolsillo'),
+    (('paperback', 'rustica', 'tapa blanda', 'tapa-blanda'), 'tapa-blanda'),
 )
 SYNOPSIS_HEADINGS = {'sinopsis', 'resumen', 'descripcion', 'argumento', 'de que trata', 'sobre el libro'}
 LABELS = {

@@ -48,6 +48,7 @@ class EdgeFichaTests(unittest.TestCase):
         self.assertEqual(found['ebook'], 'B0KINDLE01')
         self.assertEqual(found['audiolibro'], 'B0AUDIO001')
         self.assertNotIn('B0CD000001', found.values())
+        self.assertEqual(found['bolsillo'], 'B0BOLSI001')
 
     def test_ficha_details(self):
         ficha = page_ficha(page(FICHA))

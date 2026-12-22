@@ -151,7 +151,7 @@ def planeta_edition(document: str, source: str) -> dict:
     binding = fields.get('presentacion', '')
     physical = normalize_text(binding)
     format_id = ('tapa-dura' if any(x in physical for x in ('tapa dura', 'cartone')) else
-                 'tapa-blanda' if any(x in physical for x in ('rustica', 'tapa blanda', 'bolsillo')) else None)
+                 'bolsillo' if 'bolsillo' in physical else 'tapa-blanda' if any(x in physical for x in ('rustica', 'tapa blanda')) else None)
     if not format_id:
         raise SourceError('Encuadernación desconocida o no física')
     cover = re.search(r'<link[^>]*rel="preload"[^>]*href="(https://[^"]+/usuaris/libros/thumbs/[^"]+\.(?:webp|jpg|png))"', document)
