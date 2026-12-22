@@ -48,6 +48,17 @@ class ProcesoRun(unittest.TestCase):
             time.sleep(0.5)
         self.assertFalse(vivo(nieto), 'el nieto sigue vivo tras vencer el tope')
 
+    def test_esperar_con_plazo_no_llama_a_time_sleep(self):
+        # Los tests que parchean time.sleep (pausas de ChatGPT, fallos de noche) cuentan sus llamadas: la espera
+        # con plazo no puede sondear con sleep (en POSIX Popen.wait(timeout=) lo hace).
+        from unittest import mock
+        with mock.patch('time.sleep', side_effect=AssertionError('time.sleep en la espera')):
+            done = proceso.run([sys.executable, '-c', 'import os; os.write(1, b"x")'], capture_output=True,
+                               timeout=30)
+            rc, texto = proceso.ejecutar([sys.executable, '-c', 'print("y")'], plazo=30)
+        self.assertEqual((done.returncode, done.stdout), (0, b'x'))
+        self.assertEqual((rc, texto.strip()), (0, 'y'))
+
 
 if __name__ == '__main__':
     unittest.main()
