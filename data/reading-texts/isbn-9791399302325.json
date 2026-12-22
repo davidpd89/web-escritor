@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MÁS (la continuación del bestseller del Sunday Times QUIERO) (Literatura Juvenil) llega firmado por Gillian Anderson como continuación de QUIERO. Su ficha editorial lo vincula a biografías y memorias, pese a que el propio título incorpora la mención a literatura juvenil.",
+      "texto": "MÁS (la continuación del bestseller del Sunday Times QUIERO) (Literatura Juvenil) se presenta como una continuación de QUIERO, por lo que su relación con ese título es el principal dato para situar la lectura. Gillian Anderson firma esta obra, clasificada como ensayo y vinculada también al ámbito de las biografías y memorias.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Camelot0 distribuye el volumen bajo la ficha Tapa blanda · Ediciones Camelot0, con 312 páginas y sin edición Kindle ni audiolibro listados. Registra el ISBN 9791399302325, fecha 2026-11-19 e idioma castellano. Si se necesita lectura en pantalla o audio, no consta otra presentación en el catálogo.",
+      "texto": "MÁS (la continuación del bestseller del Sunday Times QUIERO) (Literatura Juvenil) tiene 312 páginas en su edición de tapa blanda. Ediciones Camelot0 publica esta versión en castellano, identificada con el ISBN 9791399302325.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprendiendo a vivir: 13 (Biblioteca Clarice Lispector), de Clarice Lispector, permite establecer una comparación dentro de las lecturas de no ficción del catálogo. MÁS (la continuación del bestseller del Sunday Times QUIERO) (Literatura Juvenil), de Gillian Anderson, se distingue por su relación explícita con QUIERO, mientras que Aprendiendo a vivir aparece identificado con la Biblioteca Clarice Lispector.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410415836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "96e284e7796a3358",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

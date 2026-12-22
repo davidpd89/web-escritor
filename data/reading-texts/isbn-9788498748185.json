@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Veinticinco animales de ganchillo en formato mini centran la propuesta de Mariska Vos-Bolman. Quien busca proyectos concretos de amigurumi, anunciados como fáciles y rápidos en el título, encuentra aquí ese repertorio cerrado.",
+      "texto": "Mariska Vos-Bolman propone 25 animales de ganchillo en formato mini, según anuncia el propio título. Mini amigurumi fáciles y rápidos: 25 animales de ganchillo se orienta a quien busca proyectos concretos de amigurumi, no patrones de prendas.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial el Drac publica estos 25 animales en tapa blanda, con 104 páginas. No figura otra encuadernación ni edición digital entre los formatos disponibles.",
+      "texto": "104 páginas reparten los 25 animales de Mariska Vos-Bolman en la salida de Editorial el Drac del 2026-09-02. Consta únicamente en tapa blanda y en castellano, bajo el ISBN 9788498748185, sin versión digital de los patrones.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "366 motivos de ganchillo: Guía práctica para realizar 9 proyectos de prendas y accesorios trabaja motivos y prendas, frente a los 25 animales mini de Mariska Vos-Bolman. La biblia del ganchillo: Para mantas y plaids.: PATRONES VARIADOS PARA CREAR DISEÑOS CONTEMPORANEOS (COSTURA/PUNTO/GANCHILLO), de Anna Nikipirowicz, se centra en mantas y plaids, no en amigurumi.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789464992182",
+        "isbn-9788498748116"
       ]
     }
   ],

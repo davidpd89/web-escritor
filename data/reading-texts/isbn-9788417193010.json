@@ -4,25 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Judit Franch sitúa a mamá y papá soñando con un bichito de luz en un cuento infantil de 36 páginas. El título lo identifica como el n.º 2 de Los libros del viaje del Bichito de Luz.",
+      "texto": "Judit Franch firma Mamá y papá sueñan con un bichito de luz, dentro de Los libros del viaje del Bichito de Luz. El título lo identifica como el n.º 2 y pone a mamá y papá soñando con un bichito de luz.",
       "evidencias": [
         "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Liberum Vox Books edita en tapa dura Mamá y papá sueñan con un bichito de luz: 2 (Los libros del viaje del Bichito de Luz), de Judit Franch. Son 36 páginas en castellano, fechadas el 2026-11-16.",
+      "texto": "36 páginas tiene Mamá y papá sueñan con un bichito de luz: 2 (Los libros del viaje del Bichito de Luz) en tapa dura. Liberum Vox Books es la editorial de esa única edición consignada.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "titulo",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caperucita Roja, el bosque te necesita: 0 (El planeta imaginario) parte de Caperucita Roja y el bosque, frente a mamá, papá y el bichito de luz. Creo en ti: 6 cuentos cortos para ayudarnos a tomar buenas decisiones (Emociones, valores y hábitos) reúne 6 cuentos cortos, no un único viaje del Bichito de Luz.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387982621",
+        "isbn-9788448852788"
       ]
     }
   ],

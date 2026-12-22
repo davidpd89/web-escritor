@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo lo pagarás: 178 (Narrativa), de Magali Baudru, encaja con quien busca misterio en castellano dentro de la novela juvenil. Su extensión de 414 páginas pide una lectura con calma, no una lectura breve de una tarde. Quien no busca misterio ni novela juvenil encontrará aquí otro tipo de relato.",
+      "texto": "Magali Baudru sitúa Todo lo pagarás: 178 (Narrativa) entre el misterio y la novela juvenil, según la clasificación editorial. Sus 414 páginas y su encaje en Misterio y thriller lo destinan a un lector juvenil dispuesto a sostener una intriga larga, no una novela corta de esa edad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, la edición de Editorial Loto Azul. Sus 414 páginas se llevan con facilidad en la mochila y se prestan bien a la lectura continuada. No hay otra edición para comparar en este libro.",
+      "texto": "414 páginas en tapa blanda forman la edición en castellano de Editorial Loto Azul fechada el 2026-09-10. Magali Baudru no consta en Kindle ni audiolibro con Todo lo pagarás: 178 (Narrativa), cuyo ISBN es 9791388263521.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "editorial",
-        "edicion"
+        "fecha_publicacion",
+        "autores",
+        "formatos_disponibles",
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "American rancio (El asesino de las Holy Cards), de Julio Muñoz Gijón, comparte el eje de misterio con un asesino en el subtítulo. Todo lo pagarás: 178 (Narrativa), de Magali Baudru, se presenta además como novela juvenil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419188816"
       ]
     }
   ],

@@ -4,40 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las golondrinas no regresarán está planteada como una novela contemporánea de conflicto moral y social en el Tokio actual. Natsuo Kirino sigue a Riki, una mujer que deja el campo y acepta ser madre subrogada ante la estrechez económica. Resulta adecuada para lectores interesados en dramas urbanos de desigualdad sin concesiones.",
+      "texto": "Las golondrinas no regresarán presenta un conflicto adulto sobre maternidad subrogada y desigualdad económica en el Japón contemporáneo. Riki, que se ha trasladado a Tokio desde el campo, recibe una propuesta económica a cambio de gestar un hijo para otras personas. La novela de Natsuo Kirino relaciona esa decisión con las diferencias de clase, género y poder.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La maternidad subrogada constituye el dilema central de Las golondrinas no regresarán. Natsuo Kirino sitúa a Riki en Tokio, donde sus dificultades económicas condicionan la respuesta a una oferta que podría transformar su situación. El conflicto permite examinar las relaciones entre dinero, autonomía personal y desigualdad social en el Japón actual.",
+      "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Retrato de 440 páginas sobre clase, género y poder en Japón, editado por Ediciones Destino. Natsuo Kirino articula la historia alrededor de una oferta económica que cambia el horizonte de Riki en Tokio. El enfoque prioriza el peso de las condiciones materiales sobre el giro policial.",
+      "modulo": "que_formato_elegir",
+      "texto": "Las golondrinas no regresarán tiene una edición de 440 páginas en rústica con solapas, publicada por Ediciones Destino. La novela de Natsuo Kirino también figura en Kindle, además de la versión impresa. La edición en castellano está fechada el 21 de octubre de 2026.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial",
+        "edicion",
         "editorial",
-        "autores"
+        "autores",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Rústica con solapas es la edición impresa de Ediciones Destino para Las golondrinas no regresarán, con 440 páginas y fecha del 2026-10-21. El catálogo también recoge la opción Kindle para quienes leen en dispositivo electrónico. Ambos formatos reúnen la misma novela de Natsuo Kirino en castellano.",
+      "modulo": "lecturas_afines",
+      "texto": "El imposible retorno (Panorama de narrativas) comparte con Las golondrinas no regresarán la ambientación japonesa, pero Amélie Nothomb plantea una relación con el Japón de su infancia marcada por la nostalgia y el humor. Las golondrinas no regresarán sitúa su conflicto en el Tokio contemporáneo y examina las consecuencias económicas y personales de una propuesta de maternidad subrogada.",
       "evidencias": [
-        "edicion",
-        "editorial",
+        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433952271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "47902f3fd9c38356",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

@@ -4,44 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La máquina frente al sueño estructura el título Elysia. La máquina y el sueño, de Héctor Díez Gutiérrez. Sus 376 páginas de ciencia ficción se dirigen a quien busca ese contraste entre máquina y sueño alrededor de Elysia, en una novela extensa. Terra Ignota Ediciones la publica en castellano.",
+      "texto": "La ciencia ficción de Elysia. La máquina y el sueño gira alrededor de una pregunta sobre lo que permanece de una persona. Héctor Díez Gutiérrez presenta un entorno donde la información ocupa un lugar central, dirigido a lectores adultos interesados en la relación entre tecnología e identidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Elysia. La máquina y el sueño parte de una hipótesis: la existencia de alguien podría quedar reducida a una idea. Héctor Díez Gutiérrez sitúa esa posibilidad en una realidad construida alrededor de la información, que sirve como punto de partida para su relato de ciencia ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Terra Ignota Ediciones publica las 376 páginas en tapa blanda y en castellano. Elysia. La máquina y el sueño no aparece en Kindle ni en audiolibro entre los formatos disponibles.",
+      "texto": "Elysia. La máquina y el sueño cuenta con 376 páginas en tapa blanda, la modalidad de compra recogida para esta obra. Terra Ignota Ediciones S.l. publica la edición en castellano de Héctor Díez Gutiérrez, identificada con el ISBN 9791388529177.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "edicion",
         "idioma",
-        "titulo"
+        "autores",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crónicas de Gaia, de Robert García, anuncia crónicas vinculadas a Gaia ya desde el título. Elysia. La máquina y el sueño, de Héctor Díez Gutiérrez, cambia ese marco por Elysia y por la oposición entre máquina y sueño en 376 páginas de ciencia ficción. La diferencia útil está en el eje elegido: Gaia frente a máquina y sueño.",
+      "texto": "Cuando el mundo se partió en dos, de Anne Aguirre, comparte con Elysia. La máquina y el sueño el planteamiento de una realidad alterada como punto de partida. El título de Anne Aguirre anuncia una ruptura del mundo conocido; Héctor Díez Gutiérrez sitúa su ficción en un entorno donde la información define la existencia y plantea la permanencia de la identidad como idea.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388292170"
+        "isbn-9788412924091"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b80d0ac96327b6f",
-  "origen": "meta-web"
+  "fuente_hash": "015dbd1bbd1da522",
+  "origen": "copilot-web"
 }

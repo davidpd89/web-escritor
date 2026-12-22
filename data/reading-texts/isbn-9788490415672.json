@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Septiembre 2026 y la entrega 11 identifican este número de Dramatica, firmado por Varios autores. Instituto Artes Escenicas y Musica lo edita y la editorial lo incluye en guías y referencia y arte y diseño. Su fecha de publicación es el 2 de diciembre de 2026, dato útil para situarlo dentro de la serie.",
+      "texto": "Septiembre de 2026 marca este número de Dramatica, revista semestral de Artes Escénicas editada por Instituto Artes Escenicas y Musica. Su lector busca pensamiento sobre la escena conectado con otros campos de conocimiento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Filosofía, Arquitectura, Ciencia y Arte entran en diálogo con el discurso teatral en estas páginas. El enfoque parte de la escena actual y abre un foro de pensamiento hacia fuera del teatro.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "162 páginas en tapa blanda forman la entrega 11 de septiembre 2026, en castellano. Instituto Artes Escenicas y Musica publica Dramatica con fecha del 2 de diciembre de 2026 y firma de Varios autores. No ofrece tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "162 páginas en tapa blanda componen el ejemplar de septiembre de 2026 de Instituto Artes Escenicas y Musica. los formatos disponibles recoge únicamente esa encuadernación para Dramatica.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Revista investigacion teatral 14 la censura teatral franqui comparte el terreno teatral y el formato de revista numerada. Dramatica se distingue por su entrega 11 de septiembre 2026 y por Instituto Artes Escenicas y Musica.",
+      "texto": "Revista investigacion teatral 14 la censura teatral franqui comparte formato de revista y materia teatral, aunque su título acota el tema a la censura. Revista de occidente 537: La locura del arte también es revista cultural, pero su eje anunciado es el arte y no las Artes Escénicas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788490415535"
+        "isbn-9788490415535",
+        "isbn-9788409821914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06cf906fc7637cbe",
+  "fuente_hash": "fdd3ae757fd700ad",
   "origen": "meta-web"
 }

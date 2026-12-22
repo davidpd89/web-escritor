@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9791370092191",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Joseph Roth es el autor de Hotel Savoy, incluido en Biblioteca Roth dentro de El libro de bolsillo - Bibliotecas de autor. Quien reúne títulos de Roth puede situarlo por esa colección y por sus 192 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "192 páginas en tapa dura componen la edición de Alianza Editorial de Hotel Savoy (El libro de bolsillo - Bibliotecas de autor - Biblioteca Roth). Se publica en castellano en ese formato.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La leyenda del santo bebedor (Clásicos ilustrados), también de Joseph Roth, comparte autoría con Hotel Savoy. Cambia la colección citada en el título, Clásicos ilustrados frente a Biblioteca Roth, y cambia el escenario nominal del hotel.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387752330"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "a62531876b1d43b1",
+  "origen": "meta-web"
+}

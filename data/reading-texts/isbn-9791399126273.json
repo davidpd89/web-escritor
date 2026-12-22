@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Duérmete: 5 (Salem), de David Jasso García, se presenta como terror y el título lo identifica como el n.º 5 de Salem. Conviene tener presente ese lugar en Salem antes de empezar por este volumen.",
+      "texto": "Duérmete: 5 (Salem), de David Jasso García, pertenece al terror y combina esa clasificación con referencias editoriales a la fantasía y el misterio. El título lo identifica como el n.º 5 de Salem, una indicación relevante para quienes siguen esa colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Duérmete: 5 (Salem), de David Jasso García, llega en tapa blanda con Apache Libros. El título lo identifica como el n.º 5 de Salem y el volumen suma 314 páginas en castellano. No hay Kindle ni audiolibro para esta edición de 2026.",
+      "texto": "Apache Libros edita Duérmete: 5 (Salem) en tapa blanda, con 314 páginas en castellano. El volumen de David Jasso García lleva fecha editorial 2026-03-09 y está identificado mediante el ISBN 9791399126273.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ATLAS NEGRO: Compendio de un infierno arrasado: 1 (Saga Radiata) comparte con Duérmete: 5 (Salem) su vinculación con la narrativa oscura y la presencia de David Jasso entre los autores relacionados. La diferencia está en la presentación: ATLAS NEGRO se anuncia como un compendio de autoría colectiva, mientras que Duérmete: 5 (Salem) está firmado por David Jasso García y pertenece a Salem.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412604238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cacf55a1801cda36",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

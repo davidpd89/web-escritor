@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucía Melz reúne Nunca en 58 páginas de poesía, publicado el 2024-09-30 por La Consentida Editorial. El título de una sola palabra y esa extensión breve lo diferencian de un poemario extenso: aquí la decisión pasa por querer una lectura poética corta y concentrada en Nunca.",
+      "texto": "Nunca, de Lucía Melz, pertenece a la poesía y se presenta como un volumen de 58 páginas. Su título utiliza una negación absoluta como referencia expresiva, un punto de partida para lectores adultos interesados en la escritura poética. La obra está publicada por La Consentida Editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "58 páginas en tapa blanda componen Nunca, de Lucía Melz, en La Consentida Editorial. Entre los formatos disponibles figura solo esa tapa blanda, sin Kindle ni audiolibro para este poemario.",
+      "texto": "Nunca cuenta con una edición en tapa blanda de La Consentida Editorial. El poemario de Lucía Melz contiene 58 páginas en castellano y lleva fecha de publicación del 2024-09-30. Esta es la encuadernación recogida para el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aquello de lo que nunca pudimos hablar, de José Luis Alcaraz Díaz, comparte la palabra nunca con el título de Lucía Melz. Amorfosis, de Lucía Ramírez Reina, se aleja con un título inventado de una sola palabra distinta.",
+      "texto": "Aquello de lo que nunca pudimos hablar, de José Luis Alcaraz Díaz, permite comparar Nunca con otra obra cuyo título gira alrededor de una negación. La diferencia expresiva está en que Lucía Melz utiliza una sola palabra absoluta, mientras que el título de José Luis Alcaraz Díaz introduce una imposibilidad de comunicación. Nunca está clasificada como poesía.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388599415",
         "isbn-9781329858305"
       ]
     }
@@ -43,5 +44,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "21cf0d7812f0e375",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

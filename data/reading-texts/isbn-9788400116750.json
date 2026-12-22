@@ -4,31 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La radiactividad en medicina: 185 (¿Que sabemos de?), escrito por Juan Pellico y Fernando Herranz, explica el uso médico de la radiactividad en un formato breve de 128 páginas. Publicado por Consejo Superior de Investigaciones Científicas el 15 de diciembre de 2026, encaja con quien busca divulgación científica concisa.",
+      "texto": "Juan Pellico y Fernando Herranz explican la radiactividad en medicina, del diagnóstico a tratamientos con radiofármacos tumorales. Quien asocia radiactividad solo a Chernóbil encontrará fundamentos de física y química.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Qué es una sustancia radiactiva, si todas son iguales y qué efectos tienen en seres vivos ordenan el recorrido. También recoge aplicaciones médicas diarias y propuestas en investigación.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ciento veintiocho páginas integran la edición en tapa blanda de La radiactividad en medicina: 185 (¿Que sabemos de?), bajo el sello Consejo Superior de Investigaciones Científicas. No se listan versiones en tapa dura, Kindle ni audiolibro.",
+      "texto": "Juan Pellico y Fernando Herranz explican radiofármacos y aplicaciones médicas en 128 páginas en tapa blanda. Consejo Superior de Investigaciones Científicas lo numera 185 dentro de ¿Que sabemos de?. No se lista Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La radiactividad en medicina (QUE SABEMOS DE?) trata el mismo tema con Fernando Herranz y Juan Pellico. La radiactividad en medicina: 185 (¿Que sabemos de?) es la edición del Consejo Superior de Investigaciones Científicas, con 128 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410677692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be36c554b0d32078",
-  "origen": "gemini-web"
+  "fuente_hash": "67f878629825f120",
+  "origen": "meta-web"
 }

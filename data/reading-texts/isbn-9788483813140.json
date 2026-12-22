@@ -4,38 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bruno Galindo construye una historia oral pensada para quienes siguen el cruce entre flamenco, rock y poesía en Omega. El volumen conecta a Enrique Morente, Lagartija Nick, Leonard Cohen y Federico García Lorca dentro de la colección Cara B. Sus 192 páginas resultan manejables para una lectura centrada en testimonios.",
+      "texto": "Bruno Galindo reconstruye Omega como historia oral del álbum que unió a Enrique Morente, Lagartija Nick, Leonard Cohen y Federico García Lorca. Interesa a quien sigue ese cruce concreto de nombres.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El álbum Omega y las relaciones entre Enrique Morente, Lagartija Nick, Leonard Cohen y Federico García Lorca centran esta crónica coral. El enfoque de historia oral prioriza las voces en torno a la obra frente al análisis puramente técnico o discográfico.",
+      "texto": "Omega se reconstruye mediante historia oral, de modo que el álbum se conoce por voces y recuerdos reunidos por Bruno Galindo. Enrique Morente, Lagartija Nick, Leonard Cohen y Federico García Lorca son los cuatro nombres que el título pone en relación alrededor de ese disco. Cara B acoge el relato en 192 páginas publicadas por Lengua de Trapo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda · Lengua de Trapo es la única edición registrada en el catálogo para Omega: Historia oral del álbum que unió a Enrique Morente, Lagartija Nick, Leonard Cohen y Federico García Lorca (Cara B). Consta de 192 páginas en castellano, con fecha de publicación 2026-03-25 y sin alternativa en tapa dura, ebook o audiolibro. Queda identificada con el ISBN 9788483813140 y la firma de Bruno Galindo.",
+      "texto": "Lengua de Trapo edita esta historia oral de Omega en tapa blanda de 192 páginas, con ISBN 9788483813140. La edición en castellano se fecha el 2026-03-25 y es el único formato listado. Quien busque Kindle o audiolibro de Bruno Galindo no los encontrará entre los formatos disponibles.",
       "evidencias": [
-        "edicion",
-        "formatos_disponibles",
+        "editorial",
         "titulo",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
         "isbn13",
+        "sinopsis_editorial",
+        "formatos_disponibles",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa de Bernarda Alba: 43 (Letras Hispánicas) es teatro de Federico García Lorca, mientras Omega lo trata como referencia de un álbum. Colección Lorca. Así que pasen cinco años también remite a obra lorquiana y no a Enrique Morente ni Lagartija Nick.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781978019409",
+        "isbn-9788421825488",
+        "isbn-9788437622453",
+        "isbn-9788419237774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "db9d7dda5ab4ea0e",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

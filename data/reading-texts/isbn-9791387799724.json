@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Henrik Pontoppidan firma Una historia de amor (El Legado del Barón), una novela breve de 112 páginas. El paréntesis El Legado del Barón sitúa esa historia de amor dentro de un marco familiar o sucesorio nombrado en el título.",
+      "texto": "Henrik Pontoppidan firma Una historia de amor (El Legado del Barón), una narración breve de 112 páginas centrada en una historia de amor. Quien busca romance en formato corto, sin una novela extensa, tiene aquí esa extensión concreta.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una historia de amor (El Legado del Barón), de Henrik Pontoppidan, salió el 2026-06-09 en El Desvelo solo en tapa blanda. Son 112 páginas en castellano, una extensión breve para la historia anunciada en el título. No hay Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "El Desvelo edita Una historia de amor (El Legado del Barón) en tapa blanda, en castellano. Sus 112 páginas corresponden a ese único formato disponible.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de Villa Carlotta (Ediciones B), de Silvia Montemurro, comparte el terreno del romance con un lugar propio, Villa Carlotta, en el título. En Una historia de amor (El Legado del Barón) el referente del título es El Legado del Barón y la autoría es de Henrik Pontoppidan.",
       "evidencias": [
         "titulo",
         "autores",
-        "fecha_publicacion",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466683722"
       ]
     }
   ],

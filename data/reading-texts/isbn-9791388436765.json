@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paula Carretero plantea un relato breve de 36 páginas dentro de la colección WOOOBOOKS, donde el título lo identifica como el n.º 0. Combina elementos de fantasía y aventuras pensados para primeras lecturas compartidas o autónomas en el tramo infantil.",
+      "texto": "Y fueron felices y comieron regalices: 0 (WOOOBOOKS), de Paula Carretero, pertenece a la fantasía infantil. Su título utiliza una fórmula de final feliz y la relaciona con los regalices, dentro de una publicación de la colección WOOOBOOKS.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Babidi-bú edita Y fueron felices y comieron regalices: 0 (WOOOBOOKS) únicamente en tapa dura con 36 páginas en castellano. El catálogo no ofrece variante en rústica ni e-book para esta referencia.",
+      "texto": "Y fueron felices y comieron regalices: 0 (WOOOBOOKS) tiene 36 páginas en tapa dura. Babidi-bú publica esta edición de Paula Carretero en castellano, con fecha editorial del 2026-11-30 e ISBN 9791388436765.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Colección El trastero encantado: 0 (Cuentos para alargar la vida), ambos funcionan como entregas iniciales numeradas en 0 con tono de cuento. Difieren en el universo de partida, ya que la obra de María Pereiro Díaz De La Espina gira en torno a un trastero y aquí la propuesta lleva el sello WOOOBOOKS.",
+      "texto": "Ellah y la lluvia infinita: 0 (Suricatos 08.0), de Leni Wolfe, comparte con Y fueron felices y comieron regalices: 0 (WOOOBOOKS) su orientación hacia la fantasía infantil. El primero identifica a Ellah y una lluvia descrita como infinita, mientras que Paula Carretero emplea una fórmula de desenlace feliz vinculada a los regalices. La diferencia está en el motivo fantástico anunciado y en sus respectivas colecciones.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388310928"
+        "isbn-9791388436147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7303fd3994a03518",
-  "origen": "gemini-web"
+  "fuente_hash": "4fe99a6826c41b2c",
+  "origen": "copilot-web"
 }

@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dénia y su fiesta de Moros y Cristianos son el objeto de Moros y Cristianos en Dénia: La forja de una fiesta, de Pangel Albi Cantó. El subtítulo La forja de una fiesta anuncia el origen y formación de esa celebración local.",
+      "texto": "La fiesta de Moros y Cristianos en Dénia es el asunto central de este libro de Pangel Albi Cantó, dirigido a lectores interesados en la historia y las celebraciones locales. Su título, Moros y Cristianos en Dénia: La forja de una fiesta, sitúa el foco en la formación de una tradición concreta de la localidad.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Edicions del Sud publica 184 páginas en tapa blanda. No consta otro formato entre los disponibles para este estudio sobre Dénia.",
+      "texto": "Moros y Cristianos en Dénia: La forja de una fiesta tiene 184 páginas en tapa blanda. Edicions del Sud publica esta edición en castellano, identificada con el ISBN 9791399184358 y fechada el 12 de noviembre de 2026.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Halloween: La muerte sale de fiesta: 21, de David J. Skal, comparte con Moros y Cristianos en Dénia: La forja de una fiesta el interés por las celebraciones como objeto de lectura histórica. La diferencia principal es la festividad estudiada: Pangel Albi Cantó se centra en los Moros y Cristianos de Dénia, mientras que David J. Skal toma Halloween como asunto de su libro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417645304"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9fcebed080ba647c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

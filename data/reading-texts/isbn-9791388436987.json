@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Treinta y seis páginas sitúan a Sigue la luz del sol: 0 (El planeta imaginario) en la lectura infantil de divulgación científica y ocio. Elizabeth Mosca presenta un volumen breve que encaja con primeros acercamientos guiados a la ciencia y el tiempo libre.",
+      "texto": "La infancia interesada en los animales y sus migraciones encontrará una introducción narrativa a la geografía, el clima y los puntos cardinales. El recorrido de Holly desde Canadá hasta México relaciona estos aprendizajes con el respeto por las especies y sus entornos naturales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Babidi-bú edita Sigue la luz del sol: 0 (El planeta imaginario) exclusivamente en tapa dura, con 36 páginas. Publicado en castellano el 14 de diciembre de 2026, no cuenta con edición en tapa blanda ni en otros formatos dentro del catálogo.",
+      "texto": "Elizabeth Mosca reúne el cuento de Holly y un componente de aprendizaje bilingüe en un volumen de 36 páginas con encuadernación en tapa dura. Aunque el texto está escrito en castellano, incorpora un abecedario que relaciona vocabulario equivalente en español e inglés.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El conocimiento de las especies establece un vínculo con Dinosaurios (Coedición Capitán Swing) y Diseñar exhibiciones de mariposas (Smithsonian®: Informational Text). El primero presenta los animales prehistóricos mediante una guía ilustrada y el segundo centra su propuesta en las exhibiciones de mariposas. El cuento de Elizabeth Mosca utiliza la migración de una mariposa monarca como hilo narrativo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388306198",
+        "isbn-9781087625263"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfdf5881936656de",
-  "origen": "gemini-web"
+  "fuente_hash": "ba2d577079a05ce1",
+  "origen": "chatgpt-web"
 }

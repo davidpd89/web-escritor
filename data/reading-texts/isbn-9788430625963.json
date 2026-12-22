@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Veronica Buckley escribe Siete hermanas: María Antonieta y el legado de los Habsburgo (Historia) entre biografías e historia. María Antonieta y los Habsburgo centran sus 608 páginas.",
+      "texto": "María Antonieta y el legado de los Habsburgo articulan las 608 páginas de Veronica Buckley. Siete hermanas se mueve entre biografías y memorias e historia, con ese linaje como eje y no una sola vida aislada en el título.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Siete hermanas: María Antonieta y el legado de los Habsburgo (Historia), de Veronica Buckley, se edita en Taurus en tapa blanda. Son 608 páginas en castellano sobre María Antonieta y los Habsburgo, entre biografías y memorias e historia. La fecha editorial recogida es 2027-02-04.",
+      "texto": "Taurus publica Siete hermanas: María Antonieta y el legado de los Habsburgo (Historia), de Veronica Buckley, en tapa blanda y castellano. Son 608 páginas para un volumen clasificado entre biografías y memorias e historia, con fecha editorial 2027-02-04. La lista de formatos disponibles recoge únicamente esa tapa blanda.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
         "categorias",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brianda de Villavicencio: Retrato de una viuda y su tiempo: 8 (Biografías AH) retrata a una viuda y su tiempo, un foco más individual que las siete hermanas de Veronica Buckley. Adolfo Suárez: La opción más difícil (Biografías) también parte de una figura concreta, mientras que aquí manda el legado de los Habsburgo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788430628537",
+        "isbn-9788410064287"
       ]
     }
   ],

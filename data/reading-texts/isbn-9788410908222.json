@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca romance y narrativa contemporánea de lectura breve tiene aquí una novela de 168 páginas firmada por Francesco Mollura y enmarcada en La Trilogía de Mondello. Por su enfoque sentimental y actual, queda lejos de lectores que prefieran ensayos, manuales técnicos o tramas de no ficción.",
+      "texto": "La pieza que faltaba (La Trilogía de Mondello) resulta adecuada para lectores que siguen vínculos afectivos en relatos breves de Francesco Mollura. Suma 168 páginas editadas el 2026-10-05 por Editorial Letra Minúscula en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las tres opciones cubren usos distintos para sus 168 páginas: la tapa dura protege el volumen en estantería y funciona mejor como regalo, mientras que la tapa blanda aligera el peso para llevarla a cualquier parte. Quien priorice la comodidad de lectura en pantalla o en el móvil dispone de la versión Kindle.",
+      "texto": "El catálogo reúne Tapa dura, Tapa blanda y Kindle para esta entrega de 168 páginas. La ficha de referencia corresponde a la edición en tapa blanda de Editorial Letra Minúscula, mientras que Tapa dura y Kindle cubren el resto de opciones listadas.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Ciudades de papel, de John Green, este volumen se vincula a una trilogía concreta desde su propio título. Con Donde aún late el verano: Cuando el amor deja de esconderse: 2 (Un amor de verano), de Tatiana C.R., comparte el foco sentimental en un formato de extensión contenida.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788415594284",
+        "isbn-9788409928682"
       ]
     }
   ],

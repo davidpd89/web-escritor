@@ -30,6 +30,8 @@ from contextlib import contextmanager
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
 import git_estado
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
+import proceso  # noqa: E402
 import gh_listas
 import push_rama
 import reading_taxonomy
@@ -194,7 +196,7 @@ def aligerar(data):
 
 
 def cargar_catalogo(path):
-    return aligerar(catalogue_store.load(path))
+    return aligerar(catalogue_store.load(path, quitar=CAMPOS_SOBRANTES))
 
 
 def published(data):
@@ -1581,9 +1583,10 @@ def note_failure(ids, streak, parked):
 
 
 def git(*args, cwd=ROOT, capture=False, timeout=None):
-    if capture:
-        return subprocess.check_output(['git', *args], cwd=cwd, text=True, encoding='utf-8', timeout=timeout)
-    subprocess.run(['git', *args], cwd=cwd, check=True, timeout=timeout)
+    # Con tope, el árbol entero: si no, al vencer quedaba vivo el git.exe real bajo el lanzador (proceso.run).
+    kw = {'stdout': subprocess.PIPE, 'text': True, 'encoding': 'utf-8'} if capture else {}
+    done = proceso.run(['git', *args], cwd=cwd, check=True, timeout=timeout, **kw)
+    return done.stdout if capture else None
 
 
 # 21/12: un `git fetch` del bucle de ChatGPT se quedó colgado del 19/12 22:28 al 21/12 (sin red a medias y sin tope):
@@ -1606,7 +1609,7 @@ def refreshed_catalogue(data, seen):
         key = git('rev-parse', f'{commit}:{catalogue_store.LEGACY}', capture=True).strip()
     if key == seen:
         return data, seen
-    fresh = catalogue_store.from_git(ROOT, commit)
+    fresh = catalogue_store.from_git(ROOT, commit, quitar=CAMPOS_SOBRANTES)
     if fresh is None:
         raise ValueError(f'origin/main ({commit[:12]}) no tiene catálogo')
     return aligerar(fresh), key

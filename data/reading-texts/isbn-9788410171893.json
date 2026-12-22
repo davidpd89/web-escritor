@@ -4,35 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonietta y Nicolina viven bajo don Lùcio en la casa del callejón que narra Maria Messina. Celos, resentimiento y ansias de libertad tensan esa clausura al servicio del amo de la casa. La siciliana Maria Messina concentra la historia en 136 páginas.",
+      "texto": "La casa del callejón, de Maria Messina, presenta una historia familiar narrada con un estilo verista y atención a los silencios y conflictos íntimos. Su lectura se dirige a adultos interesados en personajes sometidos a relaciones de poder, especialmente a través de Antonietta y Nicolina, cuya convivencia está condicionada por don Lùcio.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Don Lùcio, usurero y déspota, organiza los días de Antonietta y Nicolina con monotonía planificada. La siciliana Maria Messina concentra la novela en esa atmósfera sofocante y en silencios.",
+      "texto": "El conflicto de La casa del callejón se desarrolla dentro de un hogar dominado por don Lùcio, donde Antonietta y Nicolina viven entre la obediencia y el deseo de autonomía. Maria Messina utiliza una narración verista, rica en imágenes y silencios significativos. La tensión procede de las relaciones familiares, los celos y el resentimiento, más que de acontecimientos externos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Periférica publica 136 páginas en tapa blanda para La casa del callejón, de Maria Messina. También consta Kindle entre los formatos disponibles para Antonietta, Nicolina y don Lùcio. Esa extensión breve corresponde a una sola casa y a su atmósfera sofocante.",
+      "texto": "La casa del callejón puede elegirse en tapa blanda o Kindle. La edición impresa de Editorial Periférica tiene 136 páginas en castellano y corresponde al ISBN 9788410171893. Ambas opciones permiten acceder a la novela de Maria Messina, mientras que la extensión documentada corresponde a la edición en papel.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los años en blanco y negro (NEFELIBATA), de Francesca Giannone, comparte con La casa del callejón el interés por mujeres que buscan decidir sobre su propia vida dentro de un entorno familiar restrictivo. La diferencia está en el conflicto: Maria Messina concentra la tensión en el dominio doméstico de don Lùcio sobre Antonietta y Nicolina, mientras que Francesca Giannone sitúa la búsqueda de autonomía en el taller de costura de la familia Elia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388042935"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "424d2ae3774b1d6c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9791370092696",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "María Zambrano aborda los sueños y el tiempo en la Biblioteca Zambrano de Alianza Editorial. Son 200 páginas situadas entre filosofía, psicología y ensayo.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Alianza Editorial edita Los sueños y el tiempo en tapa dura, con 200 páginas, dentro de El libro de bolsillo - Bibliotecas de autor - Biblioteca Zambrano. Es el único formato disponible.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ortega (El libro de bolsillo - Bibliotecas de autor - Biblioteca Zambrano), de María Zambrano, comparte colección y autora con Los sueños y el tiempo. Este último se distingue por su tema nombrado, los sueños y el tiempo, frente al Ortega del otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370092184"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "d77a620eaad2eb09",
+  "origen": "meta-web"
+}

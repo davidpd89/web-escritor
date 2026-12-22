@@ -4,34 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kestrel compite como Campeona de la Luna en las Pruebas del Tarot. Katee Robert lo dirige a adultos, con torneo, alianzas y venganza por su madre.",
+      "texto": "Las Pruebas del Tarot combina una competición mágica con intrigas políticas y una relación romántica marcada por la rivalidad. Kestrel participa como Campeona de la Luna y busca esclarecer la muerte de su madre mientras afronta las alianzas del torneo. La edad recomendada es adultos.",
       "evidencias": [
-        "autores",
+        "titulo",
+        "sinopsis_editorial",
         "edad_recomendada",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cinque, Corte Menor y cinco gobernantes marcan el tablero político de la novela. El romance del odio al amor convive con un sistema mágico y la familia que se elige.",
+      "texto": "El torneo de Las Pruebas del Tarot articula una historia de fantasía donde Kestrel debe controlar poderes nuevos y descubrir quién provocó la muerte de su madre. La competición está relacionada con el gobierno de la Cinque y las tensiones de la Corte Menor. El componente romántico incorpora una evolución del odio al amor y vínculos de familia elegida.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sobrecubierta sobre tapa dura, Kindle y audiolibro son las tres vías de Plaza & Janés. El impreso, con salida el 22 de octubre de 2026, alcanza 496 páginas. Escuchar, leer en pantalla o quedarse con el tomo rígido son las alternativas reales.",
+      "texto": "Las Pruebas del Tarot cuenta con una edición de 496 páginas en tapa dura con sobrecubierta, publicada por Plaza & Janés. La obra de Katee Robert también figura en Kindle y audiolibro, dos alternativas al volumen impreso. La edición en castellano está fechada el 22 de octubre de 2026.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial",
+        "autores",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La corte de la reina vampira (Matchstories Romántica Fantasy) comparte con Las Pruebas del Tarot la combinación de fantasía y romance en la obra de Katee Robert, pero esta última desarrolla una competición mágica relacionada con la Cinque. Dioses eléctricos (Electric Idol): Serie Dark Olympus, 2 (Bestseller) ofrece otra referencia de romance fantástico de la autora, mientras Las Pruebas del Tarot vincula la relación sentimental con una investigación sobre la muerte de la madre de Kestrel.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427052789",
+        "isbn-9788427055049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dc132ed46a51393e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

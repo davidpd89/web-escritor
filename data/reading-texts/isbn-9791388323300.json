@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La neumonía que me salvó la vida (2ª Ed.): 1, de Francisco Rodríguez Monge, combina su clasificación como narrativa contemporánea con una orientación editorial hacia la autoayuda. Sus 182 páginas la sitúan entre las lecturas breves para adultos; quien busque fantasía o una novela histórica encontrará un enfoque diferente.",
+      "texto": "Una neumonía presentada como salvadora da título a la obra de Francisco Rodríguez Monge. El título lo identifica como el n.º 1 y marca una segunda edición, dato a tener en cuenta si se busca esa versión concreta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La neumonía que me salvó la vida (2ª Ed.): 1 cuenta con una edición en tapa blanda de 182 páginas. Publicada por Edición Punto Didot en castellano, permite leer y conservar el texto en papel; su extensión facilita manejarla como un volumen físico relativamente breve.",
+      "texto": "182 páginas en tapa blanda componen la edición de Edición Punto Didot en castellano. No hay tapa dura, Kindle ni audiolibro entre los formatos disponibles para esta segunda edición.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Beatus Iberus, de Francisco Hermoso de Mendoza, sigue a Rafael, viudo de setenta años que recorre el Ebro en bicicleta. Frente a ese viaje, La neumonía que me salvó la vida (2ª Ed.): 1 parte de una enfermedad como eje del relato.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399308334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d78ed88cff579503",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Frontera reúne en Ropanegra: 34 (Frontera) una propuesta de Brian Moore centrada en la novela histórica y las aventuras. Sus 272 páginas ofrecen un desarrollo contenido frente a sagas extensas del mismo sello. Quien busque una obra centrada en el presente inmediato encontrará aquí un marco de época.",
+      "texto": "Brian Moore firma Ropanegra: 34 (Frontera), novela histórica y de aventuras. El título lo identifica como el n.º 34 de Frontera, dato clave para situarlo en la colección.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Valdemar edita Ropanegra: 34 (Frontera) en tapa dura con 272 páginas, sin otras modalidades listadas. Esta edición de Brian Moore mantiene la encuadernación rígida propia de la colección Frontera. Si el lector busca formato digital o audiolibro, no figuran opciones en esta ficha.",
+      "texto": "Valdemar publica Ropanegra: 34 (Frontera) en tapa dura, con 272 páginas. No consta tapa blanda ni formato digital entre las opciones disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Misión en Jonia (VIII): 8 (Narrativas Históricas) también se numera dentro de una serie histórica, como Ropanegra: 34 (Frontera). Aquella nombra Jonia y una misión; esta se identifica por Ropanegra y por Frontera.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788435065634"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c97bfe31ecb6370a",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

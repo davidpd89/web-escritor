@@ -1,10 +1,10 @@
 {
   "id": "isbn-9789503427927",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y docentes que siguen a Jorge Sanchez, Pablo Lilli, Carlos Costa y trabajan la enseñanza de la arquitectura. No encaja con quien busca una novela o un libro de historia general, porque Materia disponible (Referencias y referentes en la enseñanza de la arquitectura) se centra en arte y diseño como material de formación.",
+      "texto": "Jorge Sanchez, Pablo Lilli y Carlos Costa firman Materia disponible (Referencias y referentes en la enseñanza de la arquitectura). La enseñanza de la arquitectura delimita su uso formativo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Materia disponible (Referencias y referentes en la enseñanza de la arquitectura) circula en Tapa blanda. Con 124 páginas, la edición de Cp67 se maneja bien en taller y permite anotar referencias al margen.",
+      "texto": "Cp67 edita Materia disponible (Referencias y referentes en la enseñanza de la arquitectura), de Jorge Sanchez, Pablo Lilli y Carlos Costa, en tapa blanda y en castellano. Son 124 páginas, con fecha editorial 2026-09-10. No consta Kindle ni otro formato disponible.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arquitectura: \"Cuadernos de apuntes\": 5 (Monografías), de José Seguí Pérez, se presenta como cuadernos de apuntes. Materia disponible (Referencias y referentes en la enseñanza de la arquitectura) se centra en referencias y referentes.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388247361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5b3c8a899835680",
+  "fuente_hash": "094370f2e5d58b02",
   "origen": "meta-web"
 }

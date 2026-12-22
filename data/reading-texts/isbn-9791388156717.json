@@ -4,32 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El método Cállate la Boca se presenta como método en el título y se clasifica en desarrollo personal. Jorge Pérez Jr. lo firma en 212 páginas, con Vibremos Positivo como editorial. Su fecha de publicación es el 12 de diciembre de 2026.",
+      "texto": "El método Cállate la Boca, de Jorge Pérez Jr., se centra en modificar los hábitos de comunicación que mantienen las quejas y los pensamientos repetitivos. Sus diez principios relacionan la elección consciente de las palabras con la gratitud, la escucha y la mejora de las relaciones personales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vibremos Positivo edita El método Cállate la Boca, de Jorge Pérez Jr., en tapa blanda. La edición tiene 212 páginas en castellano y fecha del 12 de diciembre de 2026. No aparecen Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "El método Cállate la Boca tiene 212 páginas en tapa blanda, en una edición en castellano de Vibremos Positivo. Publicado en diciembre de 2026, el volumen desarrolla diez principios de crecimiento personal mediante explicaciones y anécdotas de Jorge Pérez Jr.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
+        "editorial",
         "fecha_publicacion",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eres lo que piensas: (no lo que piensas que eres) (Crecimiento personal) comparte con El método Cállate la Boca el interés por reconocer hábitos mentales que condicionan la conducta. El título de Miguel de Lucas plantea la relación entre pensamiento e identidad, mientras que Jorge Pérez Jr. centra su método en las palabras, la escucha y la interrupción de las quejas habituales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418011641"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4dd2abdcec2c1ba",
-  "origen": "meta-web"
+  "fuente_hash": "21e1c76a6d5c6e1a",
+  "origen": "copilot-web"
 }

@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "David Silva Rojas escribe Donde el agua trabaja como narrativa contemporánea en Editorial Almadía. El agua que trabaja del título marca el centro temático para lectores de ficción actual en castellano.",
+      "texto": "Donde el agua trabaja pone el agua en acción desde el título de David Silva Rojas. Editorial Almadía clasifica la obra en narrativa contemporánea y fija su fecha editorial en el 2026-10-14. El texto registrado está en castellano.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "editorial"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Almadía ofrece Donde el agua trabaja en tapa blanda y Kindle. La elección es entre el impreso en tapa blanda de David Silva Rojas y su versión Kindle.",
+      "texto": "Donde el agua trabaja, de David Silva Rojas, consta con Editorial Almadía en tapa blanda y en Kindle. La fecha editorial registrada es el 2026-10-14 y el idioma es castellano, con ISBN 9791399183146. Audiolibro no figura, de modo que la elección queda entre el ejemplar impreso y Kindle.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "autores"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Di su nombre, de Francisco Goldman, concentra su título en decir un nombre, frente al agua de Donde el agua trabaja. El animal sobre la piedra, de Daniela Tarazona y Guillermo Quijas-Corzo López, sitúa un animal sobre una piedra como imagen titular.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399109771",
+        "isbn-9791399183115"
       ]
     }
   ],

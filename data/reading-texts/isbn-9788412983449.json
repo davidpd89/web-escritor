@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vida y milagros, identificado en el título como el n.º 2 de La enciclopedia inabarcable, continúa la serie de Carlos Javier Van de Velde Quilón. Adel Editores lo cataloga como narrativa contemporánea en 226 páginas.",
+      "texto": "Carlos Javier Van de Velde Quilón firma Vida y milagros: 2 (La enciclopedia inabarcable) como narrativa contemporánea. El título lo identifica como el n.º 2 de La enciclopedia inabarcable.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Adel Editores edita Vida y milagros: 2 (La enciclopedia inabarcable) en tapa blanda. El ejemplar en castellano suma 226 páginas y es el único formato disponible.",
+      "texto": "Adel Editores publica Vida y milagros en rústica de 226 páginas, dentro de La enciclopedia inabarcable. Carlos Javier Van de Velde Quilón firma esta edición en castellano de 2026-11-15, sin Kindle ni audiolibro.",
       "evidencias": [
         "editorial",
         "titulo",
-        "formato_edicion",
-        "idioma",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.) comparte La enciclopedia inabarcable y lleva el n.º 1, frente al n.º 2 de Vida y milagros. Amada de los dioses: 124 (La Sonrisa Vertical) cambia de colección y pone a los dioses en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412983401",
+        "isbn-9788483109656"
       ]
     }
   ],

@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cruce de ciencia ficción y misterio en 240 páginas, El hotel del Alpinista Muerto encaja con lectores atraídos por relatos breves de intriga especulativa. La autoría conjunta de Arkadiï Natanovich Strugatskiï y Boris Natanovich Strugatskiï puede resultar menos afín a quien busca una trama lineal sin elementos de misterio.",
+      "texto": "Arkadiï Natanovich Strugatskiï y Boris Natanovich Strugatskiï firman El hotel del Alpinista Muerto, incluido en ciencia ficción, clásicos y misterio. El hotel y el alpinista muerto concentran el enigma que anuncia el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 240 páginas, la tapa blanda de Narrativa facilita una lectura ágil de principio a fin y ocupa poco espacio en el equipaje. Tapa blanda es la única opción disponible, por lo que no permite alternar con lectura digital ni formato de audio.",
+      "texto": "El hotel del Alpinista Muerto, de Arkadiï Natanovich Strugatskiï y Boris Natanovich Strugatskiï, tiene 240 páginas en la edición de Narrativa. Va en tapa blanda y en castellano, con fecha de 2026-09-14, sin otra encuadernación ni versión en Kindle o audiolibro para elegir.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hotel de los sueños, de Laila Lalami, comparte el hotel como escenario nombrado. En El hotel del Alpinista Muerto ese hotel se define por un alpinista muerto, frente a los sueños del título de Laila Lalami.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388051098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fe1c4d5d0aa0a1a3",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

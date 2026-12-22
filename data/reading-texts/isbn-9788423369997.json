@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La niebla y la doncella: Serie Bevilacqua y Chamorro. Edición limitada a precio especial (Colección Especial) pertenece a la narrativa de misterio de Lorenzo Silva. La referencia a Bevilacqua y Chamorro permite situarla dentro de una serie identificada por sus protagonistas. Su clasificación corresponde a la ficción de intriga para público adulto.",
+      "texto": "Bevilacqua y Chamorro dan nombre a la serie de La niebla y la doncella, novela de Lorenzo Silva clasificada en misterio y thriller. Su interés principal está en seguir a esa pareja dentro de la Serie Bevilacqua y Chamorro.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,30 +13,42 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Colección Especial identifica esta versión de La niebla y la doncella como una edición limitada a precio especial. Booket la publica en su presentación de libro de bolsillo, con 368 páginas en castellano. El ISBN 9788423369997 distingue este volumen, cuya fecha editorial es 2026-05-06.",
+      "texto": "Booket distingue La niebla y la doncella como edición limitada a precio especial dentro de Colección Especial. Es un libro de bolsillo en castellano con 368 páginas, dentro de la Serie Bevilacqua y Chamorro de Lorenzo Silva. La fecha de publicación indicada es el 6 de mayo de 2026.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
         "edicion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La niebla y la doncella cuenta con tapa dura, tapa blanda, Kindle y audiolibro. La versión de Booket corresponde a la tapa blanda de bolsillo, mientras que la tapa dura ofrece otra encuadernación impresa. Kindle permite acceder al texto digital y el audiolibro a su narración en audio.",
+      "texto": "Tapa dura, tapa blanda, Kindle y audiolibro figuran para La niebla y la doncella de Lorenzo Silva. La edición de Booket de esta ficha es el libro de bolsillo en tapa blanda, con 368 páginas. Quien compare formatos debe distinguir esa edición limitada a precio especial de las demás opciones.",
       "evidencias": [
+        "formatos_disponibles",
         "titulo",
+        "autores",
         "editorial",
         "edicion",
-        "formatos_disponibles"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las fuerzas contrarias: (Bevilacqua y Chamorro, 14) (Crimen y misterio) mantiene a Bevilacqua y Chamorro y el título lo identifica como el n.º 14. La niebla y la doncella también pertenece a su serie, sin número indicado en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423369959"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a5dfc6fcbf976732",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

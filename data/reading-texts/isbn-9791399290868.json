@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los demonios, de Fiodor Dostoyevsky, encaja con quien busca una narración larga y de fondo serio para leer con calma. Sus 1100 páginas requieren tiempo, así que no conviene a quien prefiera lecturas breves.",
+      "texto": "Los demonios, de Fiodor Dostoyevsky, llega en un volumen de 1100 páginas. Quien afronta una novela muy extensa de este autor tiene aquí esa medida concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 1100 páginas aguantan mejor la relectura y el uso prolongado. Es la única opción disponible para este título, pensada para leerlo por capítulos y tenerlo en la estantería.",
+      "texto": "Tapa dura · Ediciones Mi-lla SL presenta Los demonios con 1100 páginas en castellano. Comprar esta edición es hacerse con un único tomo grueso de Fiodor Dostoyevsky. Fecha editorial 2026-10-20 e ISBN 9791399290868 identifican ese volumen.",
       "evidencias": [
+        "edicion",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los hermanos Karamazov, de Fiodor Dostoyevsky, comparte autor y título centrado en un grupo. Los demonios desplaza ese centro hacia la figura colectiva que nombra su propio título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399290875"
       ]
     }
   ],

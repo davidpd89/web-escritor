@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en La hora de los monstruos (La Trama) una novela de Misterio y thriller en castellano, de 336 páginas. No encaja con quien evita el misterio o espera romance, ciencia ficción o ensayo.",
+      "texto": "Miguel Ángel Santamarina sitúa La hora de los monstruos en La Trama, la colección de Ediciones B para el misterio. Con 336 páginas, es una novela de misterio de extensión completa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 336 páginas en la edición de Ediciones B. Ese formato sostiene mejor la lectura prolongada y el préstamo entre lectores de misterio.",
+      "texto": "336 páginas en tapa blanda componen La hora de los monstruos (La Trama), de Miguel Ángel Santamarina, en Ediciones B. La novela de misterio en castellano se publica solo en ese formato impreso dentro de La Trama, sin versión Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Histeria (La Trama), de José Manuel del Río, comparte colección con La hora de los monstruos (La Trama). Miguel Ángel Santamarina pone en el título a los monstruos y una hora concreta como eje de la novela.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466684781"
       ]
     }
   ],

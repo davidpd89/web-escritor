@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en escritos de musicología de Benito Jerónimo Feijoo reunidos en un volumen de 104 páginas. No encaja con quien busca una biografía del autor o un manual práctico para tocar un instrumento.",
+      "texto": "Los escritos de musicología de Benito Jerónimo Feijoo son el contenido central de Sobre la música: Escritos de musicología (MUSICA). La obra pertenece al ámbito del ensayo y se centra específicamente en la música. Sus 104 páginas delimitan un volumen dedicado a esta materia, publicado por Casimiro Libros.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 104 páginas que facilitan la lectura en una tarde y la anotación al margen. El formato breve lo hace manejable para consulta directa sin necesidad de edición electrónica.",
+      "texto": "Sobre la música: Escritos de musicología (MUSICA) se presenta en tapa blanda y tiene 104 páginas. La edición en castellano de Casimiro reúne los escritos musicales de Benito Jerónimo Feijoo bajo ese título. Es el formato impreso identificado para esta publicación.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Colección Feijoo. Teatro crítico universal.: Tomo II es del mismo autor, Benito Jerónimo Feijoo, y pertenece al mismo corpus de teatro crítico, aunque centrado en otro tomo y no en música. Colección Feijoo. Teatro crítico universal: Tomo III también es de Benito Jerónimo Feijoo y comparte planteamiento ensayístico, con contenido distinto al de los escritos de musicología.",
+      "texto": "Colección Feijoo. Teatro crítico universal.: Tomo II permite comparar otra publicación de Benito Jerónimo Feijoo con Sobre la música: Escritos de musicología (MUSICA). La primera se identifica como un tomo de Teatro crítico universal; la segunda reúne escritos de musicología y concentra su asunto en la música. La diferencia está en el alcance temático y en la presentación como tomo de una colección o volumen especializado.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781978071186",
@@ -37,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6eaad98f38ad96ae",
-  "origen": "meta-web"
+  "fuente_hash": "5ba5bdbc7b27bb1b",
+  "origen": "copilot-web"
 }

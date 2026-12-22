@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ciego que describía el mundo, de David Martínez Álvarez (Rayden), pertenece a la ficción contemporánea y plantea desde su título una relación entre la ceguera y la descripción del entorno. Ese contraste constituye el rasgo narrativo reconocible de la obra. La propuesta se presenta como narrativa literaria, con una referencia directa a la percepción del mundo.",
+      "texto": "El ciego que describía el mundo, de David Martínez Álvarez (Rayden), se presenta como narrativa contemporánea en castellano. Su título relaciona la ceguera con la capacidad de describir el mundo, un contraste que define el planteamiento anunciado de esta obra de 256 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Suma de Letras edita El ciego que describía el mundo en tapa blanda, con 256 páginas. La edición en castellano de David Martínez Álvarez (Rayden) lleva el ISBN 9788410257443. El volumen corresponde a la publicación de Suma de Letras del 2026-06-04.",
+      "texto": "Suma de Letras publica El ciego que describía el mundo en tapa blanda, con 256 páginas. La edición en castellano tiene el ISBN 9788410257443 y figura con fecha de publicación del 2026-06-04. Es el formato de compra recogido para este título.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
         "isbn13",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "69 tornillos y ciego, ¿ahora qué? (SIN COLECCION), de José María García Páez, comparte con El ciego que describía el mundo una referencia explícita a la ceguera. La diferencia está en el enfoque que anuncian sus títulos: el primero plantea una pregunta sobre qué ocurre después, mientras que el de David Martínez Álvarez (Rayden) destaca la descripción del mundo desde esa condición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419485458"
       ]
     }
   ],

@@ -4,17 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los dinosaurios son el tema de Busca que te busca. La era de los dinosaurios, un libro infantil de Benjamin BECUE. El título anuncia una actividad de búsqueda relacionada con estos animales prehistóricos, dentro de una publicación de 20 páginas orientada a lectores infantiles.",
+      "texto": "Busca que te busca. La era de los dinosaurios, de Benjamin BECUE, pertenece al ámbito infantil y centra su propuesta en los dinosaurios. La expresión Busca que te busca anuncia una actividad de búsqueda relacionada con ese tema. Auzou publica esta obra para lectores infantiles interesados en los animales de la era de los dinosaurios.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Busca que te busca. La era de los dinosaurios se presenta en tapa blanda y tiene 20 páginas. Auzou publica esta edición en castellano de Benjamin BECUE, fechada en enero de 2026. Su extensión corresponde a un libro infantil breve centrado en la búsqueda de dinosaurios.",
+      "texto": "Busca que te busca. La era de los dinosaurios tiene 20 páginas y encuadernación en tapa blanda. Auzou publica esta edición de Benjamin BECUE en castellano, con fecha editorial de 2026-01-14. Su extensión corresponde a un volumen infantil breve centrado en los dinosaurios.",
       "evidencias": [
         "titulo",
         "autores",
@@ -24,6 +24,18 @@
         "idioma",
         "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aventura enigma reino delcaos. ¡Espúmese quien pueda! (Reino delbarullo), de Benjamin BECUE, comparte con Busca que te busca. La era de los dinosaurios el planteamiento de una actividad sugerida por el título. La diferencia está en el asunto anunciado: Busca que te busca se centra en los dinosaurios y la búsqueda, mientras que Aventura enigma reino delcaos presenta una aventura de enigmas vinculada a Reino delbarullo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791039583558"
       ]
     }
   ],

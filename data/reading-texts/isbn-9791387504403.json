@@ -1,46 +1,55 @@
 {
   "id": "isbn-9791387504403",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Magma reúne poesía de Demetrio Fernández Muñoz en un volumen breve. Quien busca un poemario concreto de este autor, sin una antología de varios nombres, encuentra aquí esa unidad de firma.",
+      "texto": "El aforismo es la forma literaria que Demetrio Fernández Muñoz continúa explorando en Magma. La obra se orienta a lectores adultos interesados en escritura breve y pensamiento condensado, dentro de la trayectoria del autor de Plancton y Éter y director del portal Aforística española actual.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Magma continúa la investigación literaria de Demetrio Fernández Muñoz sobre las posibilidades del aforismo. El autor combina asuntos que ya forman parte de su trayectoria con nuevas líneas de exploración, después de obras como Plancton y Éter. Su planteamiento pertenece al ámbito de la escritura concisa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "92 páginas en tapa blanda definen el Magma de Demetrio Fernández Muñoz publicado por Cypress en diciembre de 2026. Su ISBN 9791387504403 corresponde a esa única presentación en castellano.",
+      "texto": "Magma reúne 92 páginas en tapa blanda, la presentación recogida para la obra aforística de Demetrio Fernández Muñoz. Cypress publica esta edición en castellano, identificada con el ISBN 9791387504403. Su contenido continúa la exploración de la escritura breve que el autor desarrolla también en Plancton y Éter.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
         "autores",
         "editorial",
-        "fecha_publicacion",
+        "idioma",
         "isbn13",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amanecer en Bilbao sitúa su título en Bilbao, mientras Magma nombra una materia sin lugar en la portada. El naranjal, de Jerónimo Muñoz Palma, también parte de un sustantivo concreto, aunque vegetal frente al término geológico de Demetrio Fernández Muñoz.",
+      "texto": "Nuevos dichos: Textos inéditos (2026): 1324, de Rafael Cadenas, comparte con Magma el interés por la expresión literaria breve. Rafael Cadenas presenta una recopilación de textos inéditos, mientras Demetrio Fernández Muñoz continúa su trabajo específico con el aforismo, alternando asuntos recurrentes con nuevas exploraciones de esta forma.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387806583",
-        "isbn-9781300575740"
+        "isbn-9791387745639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36a620222f03a82e",
-  "origen": "meta-web"
+  "fuente_hash": "636d55aecb849af1",
+  "origen": "copilot-web"
 }

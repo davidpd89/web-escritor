@@ -4,32 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quienes leen ensayo filosófico y político en torno a Formas del poder. Cesar Lopez Rodriguez y Eduardo Zazo firman este volumen publicado el 2026-11-18 por Editorial Círculo de Bellas Artes. Sus 304 páginas se centran en el análisis conceptual del poder sin recurrir a ficción ni ejemplos narrativos.",
+      "texto": "Cesar Lopez Rodriguez y Eduardo Zazo firman Formas del poder desde la filosofía y el ensayo. El plural del título anuncia varias formas de poder como objeto, no una biografía ni una crónica política concreta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única edición registrada para Formas del poder en castellano. El ejemplar de Editorial Círculo de Bellas Artes reúne 304 páginas en rústica con ISBN 9788412964561.",
+      "texto": "304 páginas tiene Formas del poder en la edición en tapa blanda de Editorial Círculo de Bellas Artes. Ese formato impreso es el único recogido para Cesar Lopez Rodriguez y Eduardo Zazo.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La actualidad de Marx concentra la comparación en Marx, mientras Formas del poder plantea el poder en plural sin un nombre propio en el título. Aperturas al pensamiento político posfundacional (fuera de colección) se define por lo posfundacional; aquí el punto de partida son las formas del poder.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788446058366",
+        "isbn-9788425454059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "563397019e9c953b",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

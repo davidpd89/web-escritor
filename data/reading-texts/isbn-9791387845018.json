@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una librera que odiaba la Navidad protagoniza el título de Lauren Izquierdo, dentro del romance. Sus 320 páginas desarrollan esa oposición entre librería y Navidad como punto de partida.",
+      "texto": "La librera que odiaba la Navidad combina librería y Navidad en el título de Lauren Izquierdo. Suma de Letras lo incluye en narrativa contemporánea y romance, con fecha editorial del 2026-10-08. La novela suma 320 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Suma de Letras publica La librera que odiaba la Navidad en tapa blanda de 320 páginas y también en Kindle. El impreso y el Kindle son las dos vías indicadas para la novela de Lauren Izquierdo.",
+      "texto": "La librera que odiaba la Navidad, de Lauren Izquierdo, consta con Suma de Letras en tapa blanda y en Kindle. Son 320 páginas en castellano, con fecha editorial del 2026-10-08. El ISBN 9791387845018 no registra audiolibro, así que las opciones son impresa o Kindle.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Noches blancas: Tres historias de amor inolvidables, de John Green, Lauren Myracle y Maureen Johnson, reparte el amor en tres historias frente a la librera de Lauren Izquierdo. Cherry Baby, de Rainbow Rowell, presenta su título en inglés.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415594772",
+        "isbn-9788491299837"
       ]
     }
   ],

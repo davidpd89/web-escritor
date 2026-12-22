@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trenes, máquinas de obra y vehículos de emergencias protagonizan A rodar en 8 páginas de cartón. Cuatro interruptores diferentes iluminan bombillas roja, azul, verde y amarilla en cada página.",
+      "texto": "Primeros lectores de etapa infantil atraídos por botones y luces encuentran en A rodar un volumen de cartón de 8 páginas. Susaeta Ediciones centra la propuesta en vehículos de emergencias, máquinas de obra y trenes sin exigir lectura extensa.",
       "evidencias": [
-        "sinopsis_editorial",
         "titulo",
+        "autores",
         "numero_paginas",
-        "edicion"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Cada página pide pulsar, presionar o deslizar botones para accionar sus interruptores. Al hacerlo se iluminan vehículos de emergencias, máquinas de obra o trenes con bombillas roja, azul, verde y amarilla.",
+      "texto": "El uso consiste en pulsar, presionar y deslizar cuatro interruptores integrados que encienden bombillas rojas, azules, verdes y amarillas en cada página. Al accionarlos se ilumina la escena asociada a cada medio o maquinaria.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "A rodar llega como libro de cartón en tapa dura, con 8 páginas e interruptores que iluminan la acción. Susaeta Ediciones no lo ofrece en otros formatos.",
+      "texto": "La ficha registra tapa dura en formato de libro de cartón con 8 páginas editado por Susaeta Ediciones. No consta edición Kindle ni audiolibro, ya que el mecanismo de interruptores y bombillas forma parte del soporte físico.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Barcos, aviones y trenes (Huellas), centrado en huellas sobre transportes, A rodar incorpora interruptores que iluminan bombillas de colores. Con Tikal - Cozie, cutie, comfy & relax. Colorea la ciudad comparte el motivo urbano, pero cambia la manipulación luminosa por el coloreado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788499285535",
+        "isbn-9791370343842"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e2b4a90727121519",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

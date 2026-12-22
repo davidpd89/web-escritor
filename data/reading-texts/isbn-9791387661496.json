@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sam Valuem presenta Filum dentro de narrativa contemporánea, sin serie ni subtítulo que delimite su asunto. Las 204 páginas fijan una novela de extensión contenida en castellano.",
+      "texto": "Filum es el título de una sola palabra con el que Sam Valuem publica en Serendipia Editorial una obra de narrativa contemporánea. Sus 204 páginas en castellano la sitúan como novela autónoma, sin número de serie en el título.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Serendipia Editorial registró Filum el 2026-04-09 únicamente en tapa blanda. No hay Kindle, tapa dura ni audiolibro entre los formatos disponibles para esta referencia de Sam Valuem. El ejemplar en castellano reúne 204 páginas.",
+      "texto": "Filum, de Sam Valuem, solo está en tapa blanda de Serendipia Editorial, con ISBN 9791387661496. Son 204 páginas impresas en castellano de narrativa contemporánea, sin Kindle para leerlo en digital ni audiolibro para escucharlo.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "fecha_publicacion",
-        "formatos_disponibles",
         "autores",
-        "idioma",
-        "numero_paginas"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Afterwork, de Laia Castel, nombra directamente el tiempo posterior al trabajo. Filum, de Sam Valuem, no desvela su asunto en el título y se presenta como narrativa contemporánea de 204 páginas en Serendipia Editorial, solo en tapa blanda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788467081282"
       ]
     }
   ],

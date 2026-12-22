@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lunatic Lovers, de Suehiro Maruo, encaja con quien busca cómic y novela gráfica de terror en 206 páginas. No encaja con quien evita los relatos de tono inquietante en formato de cómic.",
+      "texto": "Lunatic Lovers reúne historias de terror gráfico de Suehiro Maruo dirigidas a un público adulto. Su tratamiento del horror incluye representaciones morbosas y una búsqueda estética de lo perturbador. La estructura de antología permite abordar distintas manifestaciones de esos temas dentro de una misma obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La relación entre belleza y horror organiza el planteamiento de Lunatic Lovers. Suehiro Maruo utiliza una antología de manga para explorar imágenes perturbadoras y desarrollar conceptos que reaparecerán en su trayectoria artística. El contenido incorpora representaciones explícitas de lo macabro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 206 páginas que permiten pasar las ilustraciones con rapidez y llevar el volumen con facilidad. Ese acabado de Moztros Producciones resulta manejable para lectura en mesa y para guardar.",
+      "texto": "Lunatic Lovers tiene 206 páginas en tapa blanda y está publicado en castellano por Moztros Producciones. Esta edición de la antología de Suehiro Maruo corresponde al ISBN 9791388484261 y lleva fecha de publicación del 2026-12-03.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con New National Kid (Suehiro Maruo), de Suehiro Maruo, comparte autoría y adscripción al cómic de terror, aunque con distinto título y planteamiento. Frente a Carne desgarrada, de Taro Bonten, coincide en el género de terror en viñetas, con diferente autor y enfoque de relatos.",
+      "texto": "Creepshow: ¡¡¡Narraciones escalofriantes y perturbadoras!!! comparte con Lunatic Lovers el interés por el horror desarrollado mediante relatos gráficos. La diferencia identificable está en la autoría y el enfoque: Creepshow reúne nombres como Jeremy Adams, Rachel Pinnelas y Alex Paknadel, mientras que Suehiro Maruo construye una antología centrada en la relación entre lo bello y lo macabro.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388484254",
-        "isbn-9791387995416"
+        "isbn-9791387953362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d160d0702d03f577",
-  "origen": "meta-web"
+  "fuente_hash": "558b84eadb10a4b5",
+  "origen": "copilot-web"
 }

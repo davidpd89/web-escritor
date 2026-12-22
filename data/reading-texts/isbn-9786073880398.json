@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando Bonilla articula Tzompantli nuestro de cada día / Our Daily Tzompantli entre Humor y Relatos a lo largo de 152 páginas. Conviene a quienes busquen piezas breves en castellano con tono satírico o irónico.",
+      "texto": "Fernando Bonilla reúne en Tzompantli nuestro de cada día / Our Daily Tzompantli un libro de relatos con humor en el título bilingüe. Son 152 páginas, extensión breve para leer por piezas.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Audiolibro, Kindle y tapa blanda conviven en Tzompantli nuestro de cada día / Our Daily Tzompantli. La edición impresa de Penguin Random House Grupo Editorial alcanza 152 páginas en castellano.",
+      "texto": "Tapa blanda, Kindle y audiolibro son los tres formatos disponibles de Penguin Random House Grupo Editorial. La edición impresa suma 152 páginas.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
         "editorial",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estamos hechos de partes que nos falt_n: Viñetas y relatos (Cuentahílos) también anuncia relatos, combinados con viñetas. Fernando Bonilla presenta los suyos bajo la imagen del tzompantli cotidiano y con título en español e inglés.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388205798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7560d8c064498609",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

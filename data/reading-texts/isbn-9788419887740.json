@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan una tesis provocadora sobre el periodo entre los siglos V y XVI tienen en El eslabón perdido del arte: El gran arte desapareció entre los siglos V y XVI una propuesta de Paco ROJAS. El título plantea la desaparición del gran arte en ese tramo cronológico, un giro que choca con las cronologías habituales. Encaja con lectores dispuestos a debatir hipótesis heterodoxas sobre la historia artística.",
+      "texto": "Paco ROJAS plantea en El eslabón perdido del arte: El gran arte desapareció entre los siglos V y XVI una tesis sobre ese largo periodo. Quien se interese por la historia del arte tiene ahí el marco temporal exacto.",
       "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "158 páginas componen la tapa blanda de Editorial Ledoria para El eslabón perdido del arte: El gran arte desapareció entre los siglos V y XVI. Paco ROJAS lo publica en castellano solo en ese impreso. No hay Kindle, tapa dura ni audiolibro.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuenta con 158 páginas en tapa blanda bajo el sello de Editorial Ledoria, publicado el 23 de noviembre de 2026 en castellano. El catálogo no ofrece otras modalidades de lectura ni formatos alternativos para esta obra. Esas 158 páginas sostienen el argumento en un volumen breve.",
+      "modulo": "lecturas_afines",
+      "texto": "Nido para aves de paso: 53 (Colección Pulpas) se identifica como n.º 53 de su colección y no anuncia un tema artístico. El alma de mi tierra, de Francisco José Ruiz Molina, pone el foco en la tierra, frente a los siglos V y XVI de El eslabón perdido del arte: El gran arte desapareció entre los siglos V y XVI.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419550262",
+        "isbn-9788460670360"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bce39869829a6c10",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

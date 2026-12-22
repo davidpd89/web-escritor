@@ -15,6 +15,7 @@ from __future__ import annotations
 import os
 import signal
 import subprocess
+import threading
 from pathlib import Path
 
 VENCIDO = 124  # mismo código que GNU timeout
@@ -32,6 +33,57 @@ def matar_arbol(pid: int) -> None:
             pass   # el grupo ya terminó
 
 
+def _comunicar(p: subprocess.Popen, data, plazo: float | None) -> tuple[bool, tuple]:
+    """`p.communicate(data)` con plazo y sin `time.sleep`. Devuelve (a_tiempo, (out, err)).
+
+    `communicate(timeout=)` acaba en `Popen.wait(timeout=)`, que en POSIX sondea con `time.sleep` (0,0005 s a 0,05 s):
+    un test que parchea `time.sleep` contaba cientos de llamadas de más y el que esperaba una sola fallaba (#2671,
+    #2679). Aquí se espera en un hilo con `join(plazo)`, que usa un cerrojo. Al vencer: mata el árbol y espera 30 s a
+    que se cierre la tubería; si un nieto fuera del árbol la sigue teniendo, se abandona."""
+    if plazo is None:
+        return True, p.communicate(data)
+    caja: dict = {}
+
+    def _leer() -> None:
+        try:
+            caja['v'] = p.communicate(data)
+        except BaseException as exc:  # noqa: BLE001  # se relanza en el hilo principal
+            caja['e'] = exc
+
+    hilo = threading.Thread(target=_leer, name='proceso-comunicar', daemon=True)
+    hilo.start()
+    hilo.join(plazo)
+    a_tiempo = not hilo.is_alive()
+    if not a_tiempo:
+        matar_arbol(p.pid)
+        hilo.join(30)
+    if a_tiempo and 'e' in caja:
+        raise caja['e']
+    return a_tiempo, caja.get('v') or (None, None)
+
+
+def run(cmd, timeout: float | None = None, check: bool = False, capture_output: bool = False,
+        **kw) -> subprocess.CompletedProcess:
+    """`subprocess.run` que, al vencer `timeout`, mata el árbol entero y no solo el hijo directo.
+
+    En Windows `git` es un lanzador (Git\\cmd\\git.exe) que arranca mingw64\\bin\\git.exe: `subprocess.run(timeout=)`
+    mataba el lanzador y el `git fetch` real seguía vivo, huérfano, con la red y los cierres del repo compartido. El
+    22/12/2026 había diez de los carriles de textos, colgados desde las 05:46, y el disco del equipo al 1400 %."""
+    data = kw.pop('input', None)
+    if data is not None:
+        kw['stdin'] = subprocess.PIPE
+    if capture_output:
+        kw['stdout'] = kw['stderr'] = subprocess.PIPE
+    with subprocess.Popen(cmd, start_new_session=os.name != 'nt', **kw) as p:  # noqa: S603  # nosec B603
+        a_tiempo, (out, err) = _comunicar(p, data, timeout)
+        if not a_tiempo:
+            raise subprocess.TimeoutExpired(cmd, timeout, output=out, stderr=err)
+    done = subprocess.CompletedProcess(cmd, p.returncode, out, err)
+    if check:
+        done.check_returncode()
+    return done
+
+
 def ejecutar(cmd, plazo: float, salida=None, **kw) -> tuple[int, str]:
     """Ejecuta `cmd` con plazo. Devuelve (rc, texto).
 
@@ -41,13 +93,7 @@ def ejecutar(cmd, plazo: float, salida=None, **kw) -> tuple[int, str]:
     p = subprocess.Popen(cmd, stdout=subprocess.PIPE if salida is None else salida, stderr=subprocess.STDOUT,  # noqa: S603  # nosec B603
                          stdin=subprocess.DEVNULL, text=True, encoding='utf-8', errors='replace',
                          start_new_session=os.name != 'nt', **kw)
-    try:
-        texto, _ = p.communicate(timeout=plazo)
+    a_tiempo, (texto, _) = _comunicar(p, None, plazo)
+    if a_tiempo:
         return p.returncode, texto or ''
-    except subprocess.TimeoutExpired as exc:
-        matar_arbol(p.pid)
-        try:
-            resto, _ = p.communicate(timeout=30)
-        except subprocess.TimeoutExpired:
-            resto = ''   # un nieto fuera del grupo sigue con la tubería: se abandona, no se espera
-        return VENCIDO, f'sin terminar en {plazo:g} s\n{resto or exc.output or ""}'
+    return VENCIDO, f'sin terminar en {plazo:g} s\n{texto or ""}'

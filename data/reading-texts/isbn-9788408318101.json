@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flavia Company condensa La isla de la última verdad en 144 páginas de misterio y aventuras. Su brevedad lo hace adecuado para una novela de intriga leída de una sentada, con la isla como escenario anunciado en el título.",
+      "texto": "Una isla y una última verdad dan título a la novela de Flavia Company, clasificada entre misterio y aventuras. Con 144 páginas en Booket, es una ficción breve para quien busca ese cruce sin enfrentarse a una novela larga ni a una serie.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Booket lo edita como libro de bolsillo de 144 páginas, además de Kindle y audiolibro. La isla de la última verdad no consta en tapa dura entre los formatos disponibles.",
+      "texto": "Booket ofrece libro de bolsillo de 144 páginas, además de Kindle y audiolibro. La diferencia aquí es triple: impreso breve, lectura digital o escucha de La isla de la última verdad (Novela).",
       "evidencias": [
         "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los hijos del mar (Best Seller | Ficción), de Pedro Feijoo, pone el mar y unos hijos en el título. Flavia Company concentra el suyo en una isla y en una última verdad, en 144 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788490703915"
       ]
     }
   ],

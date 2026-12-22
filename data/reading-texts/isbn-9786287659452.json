@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María Del Sol Peralta presenta a La familia Zarigüeya / The Opossum Family con título en castellano y en inglés. Las 64 páginas y su ubicación infantil marcan una lectura breve centrada en esa familia animal. También aparece vinculada a arte y diseño, un dato útil si se busca un álbum infantil con componente visual.",
+      "texto": "La familia Zarigüeya / The Opossum Family, de María Del Sol Peralta, presenta una propuesta infantil cuyo título combina español e inglés. La familia de zarigüeyas constituye el referente de la obra, vinculada también al arte y diseño. Su extensión de 64 páginas permite situarla entre las lecturas infantiles breves.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para el ISBN 9786287659452 consta una sola presentación: rústica. Las opciones Kindle y audiolibro quedan fuera de las alternativas asociadas a este identificador.",
+      "texto": "Las 64 páginas del libro de María Del Sol Peralta están encuadernadas en tapa blanda. Esta presentación de La familia Zarigüeya / The Opossum Family lleva el ISBN 9786287659452. Su fecha de lanzamiento editorial es 2026-06-23.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
+        "formatos_disponibles",
+        "titulo",
         "isbn13",
-        "formatos_disponibles"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El patio / The Playground sitúa su escena en el patio, mientras La familia Zarigüeya / The Opossum Family sigue a una familia animal. Manuel y sus amigas, las letras mágicas: 0 (La casita esdrújula) pone el acento en las letras mágicas.",
+      "texto": "El patio / The Playground, de Isaac Hernández, comparte con La familia Zarigüeya / The Opossum Family la presentación bilingüe del título, pero sitúa su referente en un patio en lugar de una familia de zarigüeyas. De viajes, pastores y prodigios. Aventuras del pequeño Mozart / Of Travels, Shepherds, and Prodigies: Adventures of Little Mozart: La Infancia De Mozart/ Adventures of Little Mozart también combina español e inglés, aunque se centra en la infancia de Mozart.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073881975",
-        "isbn-9791388537271"
+        "isbn-9786073862134",
+        "isbn-9786073881975"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9b9f315d1704fbed",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

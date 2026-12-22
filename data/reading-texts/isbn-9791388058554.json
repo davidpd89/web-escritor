@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuéntame un blues, subtítulo de Relatos en azul oscuro, marca el tono para quien busca piezas breves de Juan Campello Canals. Son 92 páginas en castellano, una lectura corta frente a una novela al uso.",
+      "texto": "Juan Campello Canals reúne Relatos en azul oscuro: Cuéntame un blues, con el blues como hilo que anuncia el subtítulo. Sus 92 páginas lo hacen un libro de relatos breve, para leer por piezas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aliar 2015 Ediciones, S.l. publica Relatos en azul oscuro: Cuéntame un blues en tapa blanda con 92 páginas. Esa es la única presentación recogida, sin Kindle ni audiolibro asociados.",
+      "texto": "Aliar 2015 Ediciones edita los relatos de Juan Campello Canals en tapa blanda. El volumen suma 92 páginas en castellano y no tiene Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "edicion",
+        "editorial",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Allende lo breve, de Alberto Benito Fernández, comparte la apuesta por lo breve que también marca Relatos en azul oscuro: Cuéntame un blues. El guardián de Chamberí: Relatos de terror y misterio se diferencia porque anuncia terror y misterio y sitúa Chamberí en el título.",
+      "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643645",
+        "isbn-9791387720186"
       ]
     }
   ],

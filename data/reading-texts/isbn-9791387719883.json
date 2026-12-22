@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "12 canastas: 1 (Autor), de Carlos Álvarez, se sitúa entre las biografías, las memorias y las lecturas relacionadas con las aficiones. Sus 206 páginas encajan con un público adulto interesado en este ámbito de la no ficción; no responde a la búsqueda de una novela de aventuras o de fantasía.",
+      "texto": "Carlos Álvarez reúne 12 canastas en un volumen que el título identifica como el n.º 1 de Autor. Bohodón Ediciones lo clasifica en biografías y memorias y en ocio y aficiones. Suma 206 páginas en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 206 páginas de 12 canastas: 1 (Autor) están disponibles en tapa blanda. La edición de Bohodón Ediciones S.l. se publica en castellano y reúne el contenido en un volumen físico de extensión moderada, tanto para leerlo como para conservarlo o regalarlo.",
+      "texto": "Bohodón Ediciones lo ofrece en tapa blanda, sin otro formato recogido. 12 canastas: 1 (Autor) tiene 206 páginas en castellano.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una vida con el Betis (SIN COLECCION), de Carlos Bellver Barrios, también une vida y deporte en el título. 12 canastas: 1 (Autor) anuncia canastas, mientras Una vida con el Betis (SIN COLECCION) nombra al Betis.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418720512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f8cb184c14c217bb",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

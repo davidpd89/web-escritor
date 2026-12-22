@@ -1,45 +1,40 @@
 {
   "id": "isbn-9788429321258",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escuela De Las Emociones, La: 325 (El Pozo de Siquén), de Anselm Grün, trata las emociones dentro de una colección vinculada a la espiritualidad. Su planteamiento se sitúa entre el desarrollo personal y la reflexión religiosa, con las emociones como asunto central.",
+      "texto": "Anselm Grün titula Escuela De Las Emociones, La: 325 (El Pozo de Siquén) un volumen sobre las emociones dentro de esa colección. Quien siga El Pozo de Siquén puede ubicarlo por su número 325.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Escuela De Las Emociones, La: 325 (El Pozo de Siquén) tiene una edición de 200 páginas en tapa blanda, publicada por Editorial SAL Terrae. También figura en Kindle, de modo que la elección se establece entre esta edición impresa en castellano y la alternativa digital.",
+      "texto": "200 páginas suma la presentación en tapa blanda de Editorial SAL Terrae, y también existe Kindle. La elección queda entre esas dos presentaciones de Escuela De Las Emociones, La: 325 (El Pozo de Siquén).",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "edicion",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emociones Como Fuente De Energia: Caminos para sanar las heridas del alma: 410 (El Pozo de Siquén) comparte con Escuela De Las Emociones, La: 325 (El Pozo de Siquén) el interés por las emociones y la colección de Anselm Grün. El primero señala expresamente la sanación de heridas emocionales, mientras que el segundo plantea el asunto como una escuela de las emociones. Fluir. Como superar el Burnout y Los Bloqueos: 319 (El Pozo de Siquén) delimita su tema al agotamiento y los bloqueos.",
+      "texto": "Emociones Como Fuente De Energia: Caminos para sanar las heridas del alma: 410 (El Pozo de Siquén), de Anselm Grün, comparte emociones y colección, con el número 410. Escuela De Las Emociones, La: 325 (El Pozo de Siquén) ocupa el 325 y formula el tema como una escuela.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788429328714",
-        "isbn-9788429320763"
+        "isbn-9788429328714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c94980cb35c9c57d",
-  "origen": "copilot-web"
+  "fuente_hash": "eccc6dd9958c35cd",
+  "origen": "meta-web"
 }

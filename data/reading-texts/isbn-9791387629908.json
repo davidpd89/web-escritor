@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miriam Garlo presenta Volar con un ala rota (Novela) como una narración contemporánea de 344 páginas. El título pone el acento en seguir adelante con una limitación, sin presentarse como parte de una serie.",
+      "texto": "Volar con un ala rota (Novela) anuncia desde el título una tensión entre impulso y daño, desarrollada por Miriam Garlo en 344 páginas. Roca Editorial lo sitúa en narrativa contemporánea y lo fecha el 2026-09-03, sin presentarlo como parte de una serie. Es una novela unitaria en castellano, no un volumen de relatos.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Roca Editorial registra Volar con un ala rota (Novela) en tapa blanda y en Kindle, con fecha de publicación 2026-09-03 e ISBN 9791387629908 para la referencia impresa. Ese ejemplar de Miriam Garlo suma 344 páginas en castellano y se clasifica en narrativa contemporánea. La decisión práctica es entre conservar ese volumen blando de 344 páginas o leer la misma novela en Kindle. No figura tapa dura ni audiolibro entre los formatos disponibles.",
+      "texto": "Entre tapa blanda y Kindle se reparte la salida de Roca Editorial del 2026-09-03. El papel suma 344 páginas bajo el ISBN 9791387629908; la vía digital es la alternativa registrada para Miriam Garlo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Consumida, de Alison Bechdel, presenta un título de una sola palabra frente a la imagen del ala rota de Miriam Garlo. Los cerezos de Central Park: 342 (HQN), de Mayte Esteban, sitúa su referencia en Central Park y lleva número de colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "isbn13",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419940865",
+        "isbn-9791370174699"
       ]
     }
   ],

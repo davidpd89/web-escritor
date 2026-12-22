@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guillermo Llorente coloca a un joven zombi en Madrid y la editorial lo incluye en narrativa contemporánea, ciencia ficción y terror. Quien busca esa mezcla, con protagonista zombi y ciudad reconocible desde el título, tiene 336 páginas para seguirla. Editorial Letra Minúscula lo publica en castellano con fecha 2026-11-06.",
+      "texto": "Madrid acoge a un joven zombi en la novela de Guillermo Llorente, entre terror y ciencia ficción. Quien busca muertos vivientes en una ciudad española reconocible tiene ese planteamiento en 336 páginas.",
       "evidencias": [
-        "autores",
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un joven zombi en Madrid consta en tapa blanda y en Kindle. Editorial Letra Minúscula fija el impreso en 336 páginas en castellano, obra de Guillermo Llorente. Sin tapa dura ni audiolibro citados, elegir es decidir entre ese papel y la pantalla para la historia madrileña.",
+      "texto": "Editorial Letra Minúscula fechó el 2026-11-06 un impreso en castellano de 336 páginas en tapa blanda. Kindle es la otra vía para la novela de Guillermo Llorente sobre un joven zombi en Madrid. No hay tapa dura que compita con esa edición flexible de 336 páginas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
+        "fecha_publicacion",
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las indignas (Hispánica), de Agustina Bazterrica, sirve de contraste dentro del terror contemporáneo en español. Un joven zombi en Madrid se separa por su protagonista zombi y por situar la amenaza en Madrid, según su propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788420477169"
       ]
     }
   ],

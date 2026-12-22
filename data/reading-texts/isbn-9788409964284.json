@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Saga Morthwick es la serie que enmarca Ninguna bruja elige dos veces (Saga Morthwick). A.m Nicola combina romance y fantasía en 424 páginas, con una bruja y una elección en el título.",
+      "texto": "La combinación de brujería y romance caracteriza Ninguna bruja elige dos veces (Saga Morthwick), de A.m Nicola. Su pertenencia a la Saga Morthwick y su clasificación en fantasía y romantasy sitúan la obra dentro de una ficción que relaciona elementos mágicos y sentimentales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Andreea Modrea publica 424 páginas en tapa blanda y también versión Kindle. Ninguna bruja elige dos veces (Saga Morthwick) queda así entre impreso extenso y digital.",
+      "texto": "Ninguna bruja elige dos veces (Saga Morthwick) se ofrece en tapa blanda y Kindle. La edición impresa de Andreea Modrea tiene 424 páginas en castellano y está fechada en diciembre de 2026; Kindle corresponde a la alternativa digital de esta obra de fantasía y romance.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Anillo de los Dioses: Fantasía épica con romance (Libro 1) comparte con Ninguna bruja elige dos veces (Saga Morthwick) la combinación de elementos fantásticos y relaciones románticas. El título de Julia Del Olmo anuncia una fantasía épica vinculada a los dioses, mientras que el de A.m Nicola introduce la brujería y la elección como referencias de su planteamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409958771"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3820e7c781ae3b46",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

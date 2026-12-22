@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "J. Excelino Salcedo Salazar reúne en La poesía siempre tiene la palabra: 01 un conjunto amplio de 336 páginas; el título lo identifica como el n.º 01. Encaja con lectores de poesía extensa editada por Letrame el 2026-11-20.",
+      "texto": "J. Excelino Salcedo Salazar firma La poesía siempre tiene la palabra: 01, clasificado como poesía. El título lo identifica como el n.º 01 y pone la palabra en el centro. Quien busque un poemario en castellano tiene aquí esa propuesta numerada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Letrame S.l. publica La poesía siempre tiene la palabra: 01 únicamente en tapa blanda, con 336 páginas en castellano. No se registran ediciones en tapa dura ni en Kindle dentro de los formatos disponibles.",
+      "texto": "336 páginas suma el volumen en tapa blanda publicado por Letrame para La poesía siempre tiene la palabra: 01. Kindle y audiolibro quedan fuera de los formatos disponibles, así que la lectura se hace en ese impreso.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La palabra cuando, de Juan Piqueras, también pone la palabra en el título, como La poesía siempre tiene la palabra: 01. Mi Gigante: Poemario de un amar platónico declara un amor platónico como tema, un foco más concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788487451096",
+        "isbn-9786076804810"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5dbe17012dcbad76",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

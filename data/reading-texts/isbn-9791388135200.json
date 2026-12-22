@@ -4,42 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teosofía: 1 (Tabla Esmeralda), de Annie Besant, se identifica en el título como el n.º 1 de Tabla Esmeralda. Sus 152 páginas lo sitúan como volumen inicial de esa colección, dentro de religión y espiritualidad.",
+      "texto": "Annie Besant expone en Teosofía: 1 (Tabla Esmeralda) los principios de la teosofía para quien busca una introducción doctrinal a esta corriente. El texto conecta planos de existencia y karma con cuestiones de conducta y fraternidad.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alcaraz Ediciones imprime Teosofía: 1 (Tabla Esmeralda) en tapa blanda, con 152 páginas y ISBN 9791388135200. La edición en castellano figura fechada en diciembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Karma, reencarnación y relación entre espíritu y materia estructuran el recorrido de Teosofía: 1 (Tabla Esmeralda). Annie Besant traslada esos conceptos a la ética cotidiana, la belleza y la vida en sociedad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Teosofía: 1 (Tabla Esmeralda), de Annie Besant, aparece con Alcaraz Ediciones en tapa blanda como único formato, sin tapa dura, Kindle ni audiolibro. Son 152 páginas en castellano, con fecha del 2 de diciembre de 2026 e ISBN 9791388135200.",
+      "texto": "Tapa blanda · Alcaraz Ediciones es la única presentación registrada para Teosofía: 1 (Tabla Esmeralda), con 152 páginas. No aparecen alternativas digitales ni de audio en este catálogo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial",
-        "isbn13"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los grandes iniciados. La historia secreta de las religiones: 1 (Tabla esmeralda) comparte colección y número 1 en el título. Teosofía: 1 (Tabla Esmeralda) se nombra por la teosofía, mientras el otro se nombra por los grandes iniciados y las religiones.",
+      "texto": "¿Tienen alma los animales?: El vínculo eterno entre humanos y animales.: sobre la evolución espiritual de nuestras mascotas: 46 (TEOSOFÍA, LA SABIDURÍA ANTIGUA), de Helena Petovna Blavatsky comparte el marco teosófico, aunque Teosofía: 1 (Tabla Esmeralda) funciona como puerta de entrada general de Annie Besant. Apuntes Sobre el Dharma: Fundamentos y práctica de un camino de liberación, de Tsondru Yeshe se centra en una vía de liberación concreta en lugar de en la síntesis comparada de religiones.",
       "evidencias": [
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387586867"
+        "isbn-9788499502755",
+        "isbn-9791399210088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7133074f9854c4a2",
-  "origen": "meta-web"
+  "fuente_hash": "214a0c09b7010af6",
+  "origen": "gemini-web"
 }

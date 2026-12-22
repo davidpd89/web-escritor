@@ -4,42 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores interesados en la historia institucional y las anécdotas vinculadas al idioma español tienen en María José Solano una guía de 200 páginas. La RAE para lectores curiosos: Historias, secretos y curiosidades de la Real Academia y de quienes cuidan y ordenan nuestra lengua (Ensayo) combina divulgación y memoria.",
+      "texto": "La historia de la Real Academia y de las personas vinculadas al cuidado de la lengua constituye el tema de La RAE para lectores curiosos: Historias, secretos y curiosidades de la Real Academia y de quienes cuidan y ordenan nuestra lengua (Ensayo). María José Solano plantea una lectura para adultos interesados en la trayectoria institucional y cultural del español.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "María José Solano reúne historias, secretos y curiosidades sobre la Real Academia y sobre quienes cuidan y ordenan la lengua. Almuzara inscribe sus 200 páginas en la órbita de guías y referencia, historia y ensayo, publicadas en castellano el 26 de mayo de 2026.",
+      "texto": "La RAE para lectores curiosos: Historias, secretos y curiosidades de la Real Academia y de quienes cuidan y ordenan nuestra lengua (Ensayo) aborda la historia de la Real Academia y de sus integrantes. María José Solano utiliza un enfoque histórico y ensayístico para tratar los aspectos menos conocidos de la institución y su relación con la organización y el cuidado del idioma.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "idioma",
-        "fecha_publicacion"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Almuzara pone en circulación La RAE para lectores curiosos solo en Tapa blanda, con una extensión de 200 páginas en castellano. Esta tirada del 2026-05-26 se identifica con el ISBN 9791370202682 y no ofrece alternativas en tapa dura ni en Kindle.",
+      "texto": "Las 200 páginas de La RAE para lectores curiosos: Historias, secretos y curiosidades de la Real Academia y de quienes cuidan y ordenan nuestra lengua (Ensayo) se publican en tapa blanda y en castellano. Almuzara edita esta obra de María José Solano con fecha del 26 de mayo de 2026.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando los monos sabían escribir: Mérito, poder y conocimiento entre los antiguos mayas (Du Côté Des Amérindiens) comparte con La RAE para lectores curiosos el interés por la escritura y su relación con las instituciones y el conocimiento, pero se sitúa en la civilización maya. BURDELES, PICADEROS Y LUPANARES: La historia secreta del deseo, el negocio y la doble moral también adopta una perspectiva histórica sobre aspectos poco conocidos, aunque estudia las prácticas sociales relacionadas con el deseo y el negocio en lugar de la Real Academia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370202859",
+        "isbn-9782806635730"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e6607bc92b1e356b",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

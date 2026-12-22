@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crisis, de Tomás Jiménez Velasco, se clasifica en economía y empresa. Su título de una sola palabra y sus 200 páginas lo presentan como un libro económico general, sin subtítulo que acote un caso.",
+      "texto": "Tomás Jiménez Velasco titula Crisis un libro incluido en economía, con 200 páginas. Interesa a quien busca ese tema tratado en un volumen breve, no en un tratado extenso.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Círculo Lector edita Crisis en tapa blanda con 200 páginas. Tomás Jiménez Velasco no figura en Kindle ni en audiolibro entre los formatos disponibles.",
+      "texto": "Círculo Lector saca Crisis, de Tomás Jiménez Velasco, el 2026-04-06 en tapa blanda. El libro suma 200 páginas en castellano. Tapa blanda es el único formato recogido para esta edición.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1929: La historia de la mayor crisis del capitalismo en el siglo XX, de Andrew Ross Sorkin, acota su crisis a 1929 y al capitalismo. Crisis, de Tomás Jiménez Velasco, deja el término sin fecha ni subtítulo en el título.",
+      "texto": "Frente a 1929: La historia de la mayor crisis del capitalismo en el siglo XX, de Andrew Ross Sorkin, Crisis no delimita en el título un año ni el capitalismo del siglo XX. Se distingue de Peligro de derrumbe (Novela), de Pedro Simón, porque aquel se anuncia expresamente como novela.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788467081183",
         "isbn-9791387904548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e660c1cba195a71d",
+  "fuente_hash": "d2f9b731965b98ff",
   "origen": "meta-web"
 }

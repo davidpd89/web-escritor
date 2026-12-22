@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kafka frente al buen samaritano es el cruce que propone Francesc Torralba en Un herido en el camino. La lectura gira sobre ese contraste entre Kafka y la figura del buen samaritano.",
+      "texto": "Kafka frente al buen samaritano marca el cruce que propone Francesc Torralba en Un herido en el camino. Quien lee filosofía y religión y espiritualidad encuentra aquí ese contraste entre ambos referentes en 176 páginas.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Herder Editorial publica 176 páginas en tapa blanda, fuera de colección. Esa es la única presentación recogida para Un herido en el camino: Kafka frente al buen samaritano (fuera de colección).",
+      "texto": "Herder Editorial publica Un herido en el camino en tapa blanda, con 176 páginas. No consta otra opción entre los formatos de esta ficha, así que la elección se reduce a esa edición en castellano.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Filosofía Del Budismo Zen (fuera de colección), de Byung-Chul Han, comparte el terreno filosófico con el libro de Francesc Torralba. La diferencia está en el eje: Byung-Chul Han nombra el budismo zen, mientras Un herido en el camino contrapone Kafka y el buen samaritano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425433801"
       ]
     }
   ],

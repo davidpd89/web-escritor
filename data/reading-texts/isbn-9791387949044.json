@@ -4,34 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Starside abre serie nueva para Alex Aster: el título lo identifica como el n.º 1 de Starside dentro de Sin límites. Alfaguara lo clasifica en fantasía, romance y novela juvenil, en un tomo de 592 páginas en tapa dura.",
+      "texto": "Alex Aster abre con Starside una historia de fantasía y romance juvenil, y el título lo identifica como el n.º 1 de Starside. Quien empiece por este volumen entra al principio de esa serie, dentro de Sin límites.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "592 páginas alcanza Starside (Starside 1) (Sin límites), publicado por Alfaguara el 2026-04-09. Figura en tapa dura en castellano, sin tapa blanda, Kindle ni audiolibro entre los formatos citados.",
+      "texto": "592 páginas en tapa dura forman la edición en castellano de Alfaguara de Starside (Starside 1) (Sin límites), de Alex Aster, publicada en 2026. No hay tapa blanda, Kindle ni audiolibro entre los formatos recogidos, así que quien quiera empezar Starside en esta edición tiene que asumir ese volumen único en tapa dura. El título lo identifica como el n.º 1, dentro de Sin límites.",
       "evidencias": [
         "numero_paginas",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
         "formatos_disponibles",
-        "idioma"
+        "idioma",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lightlark (Lightlark 1) (Sin límites) también abre serie con el n.º 1, pero con Lightlark en vez de Starside. Crowntide (Lightlark 4) (Sin límites) pertenece a esa otra secuencia y lleva el n.º 4.",
+      "texto": "Lightlark (Lightlark 1) (Sin límites), de Alex Aster, comparte autora, colección Sin límites y condición de primer volumen señalado en el título. Crowntide (Lightlark 4) (Sin límites) pertenece en cambio a Lightlark y su título lo identifica como el n.º 4, mientras que Starside (Starside 1) (Sin límites) inicia Starside.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "titulo"
       ],
       "enlaces": [
@@ -42,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1145885f1c544621",
+  "fuente_hash": "7e84610bc42d0552",
   "origen": "meta-web"
 }

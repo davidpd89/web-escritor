@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quienes se interesen por la fantasía, los relatos o el ensayo en 194 páginas de José Antonio Bonilla; el título lo identifica como el n.º 8. No encaja con quien busque no ficción técnica, manuales profesionales o sagas extensas de un solo arco.",
+      "texto": "Mechanika: 8 (Fantasy), de José Antonio Bonilla, lleva el número en el título, que lo identifica como el n.º 8. La editorial lo incluye en fantasía y relatos, dato que orienta sobre su forma.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Apache Libros publica este volumen en castellano con 194 páginas manejables para leer de una sentada o guardar en cualquier mochila. Su formato compacto favorece el transporte cotidiano y la consulta ágil.",
+      "texto": "Mechanika: 8 (Fantasy), de José Antonio Bonilla, llega en Apache Libros con 194 páginas en tapa blanda. Es una edición en castellano de 2026-09-14 y, para ese número 8 que marca el título, no se ofrece tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ogros (Freder), de Adrian Tchaikovsky, pone a los ogros en primer plano ya desde el título. José Antonio Bonilla titula Mechanika: 8 (Fantasy), con numeración de serie y marca Fantasy entre paréntesis.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387689988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "89b4ef14fdc0e943",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

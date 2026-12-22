@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una cubanita perdida en Galicia: 0 (El equilibrio de Morfeo), de Nibiru, encaja con lectores de Infantil y juvenil que buscan un cuento de 36 páginas en Tapa dura. No encaja con quien quiere una novela larga o un libro de pasatiempos.",
+      "texto": "Nibiru sitúa en Galicia a una protagonista en Una cubanita perdida en Galicia: 0 (El equilibrio de Morfeo), un título infantil que la editorial vincula también con autoayuda. El volumen reúne 36 páginas en castellano bajo el sello Babidi-bú.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 36 páginas de álbum breve, resistente al uso de manos pequeñas y pensado para el regalo y la lectura compartida. Al no existir edición en Tapa blanda ni digital listada, la dura es la vía directa.",
+      "texto": "Babidi-bú publica Una cubanita perdida en Galicia: 0 (El equilibrio de Morfeo) en tapa dura con 36 páginas. La edición corresponde al registro de fecha 2026-09-14 y mantiene el texto en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caperucita Roja, el bosque te necesita: 0 (El planeta imaginario), de Ariel Lois comparte el marco de cuento infantil breve de este catálogo, frente a la ambientación en Galicia de Nibiru. Corazón de melón: 0 (La mirada de Daniel), de Laura Madrigal Cánovas también pertenece al grupo de títulos cortos para lectores jóvenes, aunque con otro foco temático.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387982621",
+        "isbn-9791388436246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9b73b4aeb40d393c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

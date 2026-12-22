@@ -4,31 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jack Finney construye en La invasión de los ladrones de cuerpos: 132 una lectura de 256 páginas para quienes buscan terror con base de ciencia ficción. El título lo identifica como el n.º 132, cifra que remite a su numeración editorial dentro del catálogo.",
+      "texto": "Jack Finney pone la amenaza en ladrones de cuerpos que invaden, un conflicto entre terror y ciencia ficción según Alamut. El número 132 acompaña al título en esta edición en castellano de 256 páginas. Quien busque invasión y suplantación, no monstruos visibles, tiene ahí el núcleo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alamut publica La invasión de los ladrones de cuerpos: 132 en tapa dura, con 256 páginas en castellano y fecha de 2026-10-29. Esta ficha no registra edición en tapa blanda ni formato electrónico.",
+      "texto": "Alamut fechó el 2026-10-29 una edición en castellano en tapa dura de 256 páginas. Kindle no aparece para La invasión de los ladrones de cuerpos: 132 de Jack Finney. Tampoco consta tapa blanda, así que el impreso rígido es la única presentación.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
         "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frankenstein o el moderno Prometeo, de Mary Shelley, comparte la amenaza ligada a cuerpos creados o alterados. La invasión de los ladrones de cuerpos: 132, de Jack Finney, se diferencia porque el peligro es una invasión que roba cuerpos, no un único moderno Prometeo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445019795",
+        "isbn-9788491056355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2509fee6a18ea94e",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

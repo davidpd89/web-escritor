@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bloom y sus amigas Winx protagonizan un relato de hadas en Alfea donde el título lo identifica como el n.º 1 de Narrativa. Elisabetta Dami plantea el conflicto a partir de un examen de Pociones que sale mal y deja una criatura en el patio. Encaja con el público infantil atraído por el universo de Winx Club y las brujas Trix.",
+      "texto": "Bloom y sus amigas Winx protagonizan un examen de Pociones en Alfea que termina con una criatura sembrando el caos en el patio. Detrás del incidente están las brujas Trix, en una aventura de magia y amistad firmada por Elisabetta Dami.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Planeta Junior publica esta entrega en castellano con 48 páginas y encuadernación en tapa dura. Su fecha de publicación editorial figura como 2027-02-10 bajo el ISBN 9788408330219.",
+      "texto": "Planeta Junior reúne en tapa dura y 48 páginas el examen de Pociones en Alfea, la criatura del patio y la intervención de Bloom con sus amigas Winx. Elisabetta Dami firma esta Narrativa 1, identificada así en el título, frente a los cuentos de la misma serie. La fecha editorial indicada es 2027-02-10 y el idioma es castellano.",
       "evidencias": [
         "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores",
+        "titulo",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Winx Club: Vuelve la magia. Una magia especial: Cuento mantiene a las Winx como centro, pero se presenta como cuento frente a esta Narrativa 1. Winx Club: Vuelve la magia. ¡A todo volumen!: Cuento también plantea una aventura mágica, mientras que aquí el conflicto nace del examen de Pociones y de las Trix.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408330202",
+        "isbn-9788408330196"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8aa46b99545c072f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

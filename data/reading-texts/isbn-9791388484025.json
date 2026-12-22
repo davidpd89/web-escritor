@@ -4,42 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cofre Especial El Último Ronin, de Kevin Eastman, Peter Laird, Tom Waltz y otros, encaja con quien busca cómic y novela gráfica de aventuras y ciencia ficción. No encaja con quien evita los volúmenes de 736 páginas centrados en un universo ya establecido.",
+      "texto": "Cofre Especial El Último Ronin reúne la saga de las Tortugas Ninja publicada por Moztros en tres miniseries y un especial. Su estructura permite leer conjuntamente las entregas de El Último Ronin que forman esta recopilación. El conjunto está concebido como una edición de colección en cartoné.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, con 736 páginas que exigen un cofre resistente y una lectura por entregas. Ese formato de Moztros Producciones sostiene bien el peso y protege la colección en la estantería.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
+        "sinopsis_editorial",
         "editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Teenage Mutant Ninja Turtles: El último ronin - Día de entrenamiento, de Kevin Eastman, Tom Waltz, Isaac Escorza, Ben Bishop, comparte universo y autoría con Kevin Eastman y Tom Waltz, pero este cofre reúne 736 páginas en tapa dura. Difiere por formato y extensión respecto a esa entrega más breve centrada en el mismo universo.",
+      "modulo": "encaje_documentado",
+      "texto": "El Último Ronin se presenta como una saga de las Tortugas Ninja distribuida originalmente en tres miniseries y un especial. Cofre Especial El Último Ronin reúne esos materiales en una sola propuesta editorial, con trabajos de Kevin Eastman, Peter Laird, Tom Waltz y otros autores. Su estructura responde a una recopilación de cómics previamente publicados.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 736 páginas de Cofre Especial El Último Ronin se presentan en tapa dura, dentro de un cofre de colección. Moztros Producciones reúne en cartoné las tres miniseries y el especial de la saga, en castellano. El conjunto se identifica mediante el ISBN 9791388484025.",
+      "evidencias": [
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Teenage Mutant Ninja Turtles: El Último Ronin (Cartoné) comparte con Cofre Especial El Último Ronin el universo de las Tortugas Ninja y parte de sus responsables, como Kevin Eastman, Peter Laird y Tom Waltz. La diferencia editorial es el alcance de la recopilación: el cofre agrupa tres miniseries y un especial de El Último Ronin, en lugar de presentar únicamente el título individual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388484001"
+        "isbn-9791388484186",
+        "isbn-9791388484001",
+        "isbn-9788410330214",
+        "isbn-9791388484384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93ce57692f54ba1c",
-  "origen": "meta-web"
+  "fuente_hash": "5bd42fa391cf7a70",
+  "origen": "copilot-web"
 }

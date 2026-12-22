@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual de formación centrado en algoritmos y ejemplos de modelos, escrito por Yolanda López Benítez. Sus 254 páginas encajan con quien necesita un volumen técnico extenso para estudio o consulta pautada.",
+      "texto": "Algoritmos de la inteligencia artificial. Ejemplo de modelos ofrece formación para quienes necesitan desarrollar sistemas de predicción y comprobar su rendimiento. Yolanda López Benítez explica distintas formas de entrenamiento de modelos y trabaja con Orange y Weka para mostrar cómo se procesan los datos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda de 254 páginas es la única edición registrada para Algoritmos de la inteligencia artificial. Ejemplo de modelos. IC Editorial publica este volumen en castellano sin alternativa digital ni cubierta rígida.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Introducción a la inteligencia artificial, de Yolanda López Benítez comparte firma y editorial con Algoritmos de la inteligencia artificial. Ejemplo de modelos, pero el enfoque en ejemplos de modelos marca un recorrido más específico. Con Proyecto de inteligencia artificial y big data, de Yolanda López Benítez coincide el tono formativo y difiere el alcance de proyecto y datos.",
+      "texto": "El manual Algoritmos de la inteligencia artificial. Ejemplo de modelos ocupa 254 páginas en tapa blanda. IC Editorial publica en castellano esta obra de Yolanda López Benítez, dedicada a algoritmos, modelos de aprendizaje automático y herramientas para trabajar con datos.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Introducción a la inteligencia artificial comparte con Algoritmos de la inteligencia artificial. Ejemplo de modelos el tratamiento del aprendizaje automático. Yolanda López Benítez dedica el primero a la historia, los fundamentos y las ramas de la IA; el segundo profundiza en algoritmos supervisados y no supervisados, métricas de rendimiento y prácticas con Orange y Weka.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370275600",
-        "isbn-9791370275679"
+        "isbn-9791370275600"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f51b14f050961d3",
-  "origen": "gemini-web"
+  "fuente_hash": "1d3334680862e47d",
+  "origen": "copilot-web"
 }

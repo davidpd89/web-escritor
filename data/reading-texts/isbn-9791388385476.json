@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "NOUS sanación mística, de Rosenda Fernández Fernández, corresponde al ámbito de religión y espiritualidad en una edición breve de 90 páginas. La publicación de Mandala Ediciones encaja con lectores interesados en ese enfoque sin sumar más detalles biográficos o doctrinales.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Mandala Ediciones edita NOUS sanación mística en castellano con encuadernación de tapa blanda y 90 páginas. No figuran alternativas digitales ni de audio para este título de Rosenda Fernández Fernández.",
+      "texto": "Sanación mística es el asunto que anuncia Rosenda Fernández Fernández en NOUS sanación mística. Mandala Ediciones lo incluye en religión y espiritualidad, en solo 90 páginas. Esa brevedad lo separa de tratados espirituales extensos.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "idioma",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "90 páginas en tapa blanda forman la edición de Mandala Ediciones, en castellano. Recoge NOUS sanación mística, de Rosenda Fernández Fernández, dentro de religión y espiritualidad. La fecha editorial consta el 8 de diciembre de 2026.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Budismo para no budistas: 52 (Espiritualidad) nombra una tradición concreta, el budismo, para no budistas. NOUS sanación mística se presenta desde la sanación mística y la firma de Rosenda Fernández Fernández.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388385292"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1e57733068358c8f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -1,30 +1,41 @@
 {
   "id": "isbn-9791388390326",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lean office (nueva edición), de Drew Locher, sirve a quienes buscan un manual aplicado a economía y empresa y manuales y formación. Sus 208 páginas presentan una nueva edición en castellano.",
+      "texto": "Drew Locher traslada los métodos lean desde las plantas de fabricación a oficinas donde el producto es información, documentación o atención al cliente. Sirve a quien trabaje con flujos administrativos y tiempos de respuesta que reducir.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En el catálogo de Profit Editorial conviven la tapa blanda de 208 páginas y la versión Kindle. Elegir Kindle aporta el formato electrónico del mismo título, mientras la tapa blanda mantiene la paginación de 208 páginas.",
+      "texto": "208 páginas en tapa blanda o la versión en Kindle son las dos vías de esta nueva edición de Lean office (nueva edición), de Drew Locher, en Profit Editorial. Quien busque tapa dura o audiolibro no los encontrará entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mejora Continua: Organizacion De Los Puestos De Trabajo Y Su Impacto En La Competitividad, de Taiichi Ohno, se vincula con el sistema de producción Toyota. Lean office (nueva edición) desplaza ese enfoque de mejora continua hacia entornos administrativos y de servicios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387796853"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4673ea46590bd27",
-  "origen": "gemini-web"
+  "fuente_hash": "19b81c91c9023193",
+  "origen": "meta-web"
 }

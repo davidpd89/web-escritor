@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eva tiene doce años, es swiftie y choca con sus padres por un concierto de Taylor Swift. Su refugio es la casa de Miguela, su abuela, donde aparece un recorte fechado en 1965.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Miguela fue beatlemaníaca de adolescente, y ese dato une a abuela y nieta mediante la música. Lucía Sánchez Muñoz añade memoria, injusticia y complicidad familiar a esa conexión entre generaciones.",
+      "texto": "Eva, swiftie de doce años, quiere ver a Taylor Swift en concierto y sus padres se niegan. Lucía Sánchez Muñoz cruza ese conflicto con la abuela Miguela y un recorte de periódico de 1965.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "94 páginas en tapa blanda publica Cuatro Hojas. Es el único formato disponible para Mamá, ya no quiero ver a Taylor Swift.",
+      "modulo": "encaje_documentado",
+      "texto": "Beatlemaníaca adolescente fue Miguela según el recorte que Eva encuentra en su casa. Música, memoria, injusticia y complicidad entre abuela y nieta unen dos generaciones.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Cuatro Hojas asigna el ISBN 9791388036989 a esta edición en castellano, fechada el 2026-10-29. Lucía Sánchez Muñoz cuenta la historia de Eva y Miguela en 94 páginas en tapa blanda. No consta Kindle ni audiolibro entre los formatos citados.",
+      "evidencias": [
         "editorial",
-        "titulo"
+        "isbn13",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cambio de planes (Ficción) figura entre los títulos afines de Sarah Dessen. Mamá, ya no quiero ver a Taylor Swift se concreta en Eva, Miguela, Taylor Swift y el recorte de 1965.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399115529"
       ]
     }
   ],

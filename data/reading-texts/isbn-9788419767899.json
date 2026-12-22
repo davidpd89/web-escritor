@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fiebre de oro, de Beth Lewis, se presenta en Vidis Histórica como novela histórica y de aventuras. Sus 440 páginas indican una narración larga, dato decisivo frente a novelas históricas más breves. El oro del título y el sello Vidis Histórica orientan el tipo de conflicto esperado.",
+      "texto": "440 páginas de novela histórica y aventuras firma Beth Lewis en Fiebre de oro. La fiebre del oro del título y esa extensión apuntan a una lectura larga de época, no a una novela breve. Vidis Histórica lo publica en castellano con fecha 2026-04-07.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Beth Lewis publica Fiebre de oro en Vidis Histórica en tapa blanda, Kindle y audiolibro, tres presentaciones para la misma novela histórica y de aventuras. El impreso suma 440 páginas en castellano, fechado el 7 de abril de 2026, con ISBN 9788419767899. Frente a ese volumen de 440 páginas, Kindle y audiolibro permiten elegir Fiebre de oro sin el impreso de Vidis Histórica.",
+      "texto": "Tapa blanda, Kindle y audiolibro conviven para Fiebre de oro en Vidis Histórica. El impreso de Beth Lewis suma 440 páginas en castellano, con ISBN 9788419767899 y fecha 2026-04-07. Así, el mismo título se puede leer en papel, leer en Kindle o escuchar en audiolibro.",
       "evidencias": [
-        "autores",
+        "formatos_disponibles",
         "titulo",
         "editorial",
-        "formatos_disponibles",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bernardo de Gálvez. En el nombre de América (Novela Histórica), de Leonardo Cervera, centra la novela histórica en Bernardo de Gálvez y América. Fiebre de oro, de Beth Lewis, anuncia en cambio la búsqueda de oro como eje.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370203511"
       ]
     }
   ],

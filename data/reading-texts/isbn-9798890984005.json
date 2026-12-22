@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La única manera de bailar / The Only Way to Dance, de Cristina Quintero, se orienta al público infantil interesado en el baile como forma de expresión artística. El título sitúa la danza en el centro de la propuesta y plantea una manera de bailar como asunto principal. La obra se vincula también con el arte y el diseño.",
+      "texto": "Cristina Quintero pone el baile en el centro de La única manera de bailar / The Only Way to Dance. Su inclusión infantil y en arte y diseño lo sitúa entre los álbumes sobre expresión artística.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única manera de bailar / The Only Way to Dance reúne 40 páginas en tapa dura. Vintage Espanol publica esta edición en castellano. El volumen está firmado por Cristina Quintero y corresponde al ISBN 9798890984005.",
+      "texto": "Cristina Quintero firma una edición de Vintage Espanol en tapa dura, con 40 páginas y fecha del 2026-08-18. La única manera de bailar / The Only Way to Dance consta solo en ese formato y en castellano.",
+      "evidencias": [
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Federico y la luna es otro título infantil del catálogo con un protagonista nombrado en portada. La única manera de bailar / The Only Way to Dance se diferencia por girar en torno al baile y presentar el título en castellano e inglés.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "autores",
-        "isbn13"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399337525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4d097a32eaaa5248",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

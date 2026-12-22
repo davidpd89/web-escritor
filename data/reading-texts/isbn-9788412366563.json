@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marina Vazquez centra Aromas indianos en la cocina de aromas indianos, el repertorio que anuncia el título. La editorial lo sitúa también en ocio y tiempo libre, con 336 páginas para desarrollar esa propuesta culinaria. Es una obra extensa de cocina, no un recetario breve de pocas páginas.",
+      "texto": "Aromas indianos encaja con quienes buscan recetas y referencias gastronómicas centradas en la cocina y el ocio culinario. Marina Vazquez firma una obra de 336 páginas publicada por TU Libreria el 2026-10-15.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aromas indianos, de Marina Vazquez, sale con TU Libreria en tapa blanda. La edición de cocina en castellano suma 336 páginas, está fechada el 2026-10-15 y lleva el ISBN 9788412366563. No hay versión Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "TU Libreria edita Aromas indianos en tapa blanda como único formato disponible, con 336 páginas en castellano. Su ficha figura como Tapa blanda · TU Libreria bajo el ISBN 9788412366563.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "categorias",
-        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "fecha_publicacion",
         "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 5 ingredientes, 15 minutos: Recetas con un máximo de 5 ingredientes y en 15 minutos, de Mónica Cortés, Marc Balló Colell, Aromas indianos no fija un límite de cinco ingredientes ni un tope de quince minutos en su título. En cambio, comparte con Bajar el soufflé: Esto no es un libro de cocina, es el libro de un cocinero (Ensayo), de Diego Guerrero el enfoque sobre el ámbito culinario, aunque este último se presenta expresamente como ensayo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388145087",
+        "isbn-9788408327172"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ef99ad718a51836a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sierra del cuervo encaja con lectores de narrativa contemporánea que prefieran una novela extensa de Juan Gil Palao. Suma 350 páginas en castellano y se presenta como una obra unitaria sin indicación de saga.",
+      "texto": "La sierra del cuervo, de Juan Gil Palao, se inscribe en la narrativa contemporánea con un desarrollo de 350 páginas. El enfoque privilegia el pulso de prosa actual sobre el esquema de género cerrado. Resulta coherente para lectores atentos a historias extensas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,19 +15,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Juan Gil Palao figura en esta edición de La sierra del cuervo publicada por La Rosa de Papel bajo la ficha Tapa blanda · La Rosa de Papel, con ISBN 9788418611315 y fecha 2026-10-01. Reúne 350 páginas en castellano adscritas a Narrativa contemporánea, sin constar tapa dura, Kindle ni audiolibro en el catálogo. Resulta la opción directa si se busca comprobar el registro impreso completo con un único ISBN.",
+      "texto": "Trescientas cincuenta páginas componen la edición de La Rosa de Papel en tapa blanda, fechada el 2026-10-01. En este catálogo figura únicamente ese formato disponible para el ISBN 9788418611315. La ficha identifica el ejemplar como Tapa blanda · La Rosa de Papel.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Ciudades de papel, de John Green, La sierra del cuervo comparte el peso simbólico del paisaje y el título en la lectura. En cambio, frente a Circo de Papel: Un Circo llamado Mythologic, de Ares Turner, se separa del imaginario fantástico para sostenerse en el marco contemporáneo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "categorias",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781447733904",
+        "isbn-9788415594284"
       ]
     }
   ],

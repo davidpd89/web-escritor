@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Redes literarias antifranquistas 1939 1975 estudia redes literarias antifranquistas entre 1939 y 1975. Maria Teresa Navarrete Navarrete lo resuelve en 188 páginas.",
+      "texto": "Redes literarias antifranquistas 1939 1975 delimita periodo y objeto en el propio título de Maria Teresa Navarrete Navarrete. Siglo XX, historia y ensayo sitúan el estudio. El análisis ocupa 188 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Comares presenta Redes literarias antifranquistas 1939 1975 en tapa blanda. Son 188 páginas en castellano.",
+      "texto": "188 páginas en tapa blanda forman la edición de Comares, en castellano. La publicación editorial es 2026-09-01. Redes literarias antifranquistas 1939 1975 consta solo en tapa blanda.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lesbianas de quiosco: Literatura erótica en la Edad de Plata comparte el interés por literatura y época, pero se centra en literatura erótica de la Edad de Plata. Deseo de ser libres se acerca por la idea de libertad, frente al marco antifranquista 1939-1975.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370330651",
+        "isbn-9791370330743"
       ]
     }
   ],

@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en obras de temática histórica y de extensión moderada. Sus 204 páginas permiten distinguirlo de los grandes volúmenes históricos, mientras que su orientación temática responde a intereses distintos de los de quien busca exclusivamente ficción romántica.",
+      "texto": "Miguel Ángel Cabodevilla Iribarrren firma Intérpretes de la palabra: 1, clasificado como narrativa contemporánea. El título lo identifica como el n.º 1, dato a tener en cuenta antes de buscar continuaciones.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición manejable para alternar la lectura en casa con los desplazamientos. Con 204 páginas, resulta más fácil de transportar que un volumen histórico de gran extensión.",
+      "texto": "Ulzama Ediciones pone Intérpretes de la palabra: 1, de Miguel Ángel Cabodevilla Iribarrren, en tapa blanda y en castellano. Son 204 páginas sin alternativa en Kindle, audiolibro o tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de un náufrago de sí mismo, de Miguel A. del Hierro, ofrece otro título narrativo en primera persona desde su propio enunciado. Intérpretes de la palabra: 1 se distingue por llevar el n.º 1 en el título y la firma de Miguel Ángel Cabodevilla Iribarrren.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409892242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cfe2e82a141722bf",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

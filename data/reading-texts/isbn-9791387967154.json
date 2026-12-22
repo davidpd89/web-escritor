@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Héctor García de Frutos y diez coautores firman este volumen para lectores interesados en el psicoanálisis aplicado a la vida urbana. La propuesta reúne once firmas vinculadas a la Serie Lacaniana sin exigir un recorrido previo por toda la obra clínica de la escuela. Con 244 páginas, funciona como referencia dentro del sello de Ned Ediciones.",
+      "texto": "Héctor García de Frutos y Catalina Aguayo encabezan unas lecturas psicoanalíticas de la vida urbana sobre migración y vértigo. La Serie Lacaniana marca el marco para quien siga ese enfoque psicoanalítico.",
       "evidencias": [
         "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Migración y vértigo articulan las lecturas psicoanalíticas reunidas en La migración, el vértigo; lecturas psicoanalíticas de la vida urbana: 2124 (Psicoanálisis / Serie Lacaniana). El enfoque examina la experiencia urbana desde el ensayo y la reflexión clínica, con aportaciones de Catalina Aguayo, Magdalena Bonvallet Commentz y Carlos Rojas Alarcón.",
+      "texto": "Migración, vértigo y vida urbana se leen desde el psicoanálisis en este volumen colectivo. Psicoanálisis / Serie Lacaniana precisa el marco y Ned Ediciones lo clasifica entre ensayo y psicología.",
       "evidencias": [
         "titulo",
-        "autores"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato registrado para esta edición en castellano publicada por Ned Ediciones en 2026-04-07. Reúne 244 páginas bajo el ISBN 9791387967154, con la rotulación Tapa blanda · Ned Ediciones.",
+      "texto": "Ned Ediciones publica La migración, el vértigo en tapa blanda como único formato. El volumen colectivo de lecturas psicoanalíticas de la vida urbana suma 244 páginas en castellano. Psicoanálisis / Serie Lacaniana es el marco indicado, con 2124 en el título.",
       "evidencias": [
-        "formatos_disponibles",
-        "idioma",
         "editorial",
-        "fecha_publicacion",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "isbn13",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El psicoanalisis en tiempos de vertigo comparte psicoanálisis y vértigo, pero no menciona migración ni vida urbana. La migración, el vértigo; lecturas psicoanalíticas de la vida urbana une esos dos asuntos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789508929488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aaa1ee9a0435d4a8",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

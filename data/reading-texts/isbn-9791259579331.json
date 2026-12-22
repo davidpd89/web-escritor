@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Martin D. Lambert plantea un reto de deducción de nivel experto para localizar al culpable entre miles de sospechosos. Resulta adecuado para quienes buscan un pasatiempo de observación más exigente que un crucigrama convencional.",
+      "texto": "Martin D. Lambert plantea El asesino no es Mateo como libro juego criminal de nivel experto. Encontrar al culpable entre miles de sospechosos es la tarea que anuncia el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Magazzini Salani publica El asesino no es Mateo (NIVEL EXPERTO). El libro juego criminal del momento. Encuentra el culpable entre miles de sospechosos (FICCIÓN) en tapa blanda con 224 páginas. Solo consta esta encuadernación en el catálogo.",
+      "texto": "224 páginas en tapa blanda tiene El asesino no es Mateo, de Martin D. Lambert, en Magazzini Salani y en castellano. NIVEL EXPERTO y FICCIÓN figuran en el título completo del libro juego criminal. Fecha editorial 2026-10-19 e ISBN 9791259579331 corresponden a esa edición impresa.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La asesina no es Elisa. Elimina uno a uno los sospechosos y descubre al culpable: Un libro puzle criminal con más de 4 (FICCIÓN), de Martin D. Lambert, comparte mecanismo de descarte de sospechosos. El asesino no es Mateo se presenta además como NIVEL EXPERTO y con miles de sospechosos.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791259578990"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "968316c2f5a44484",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

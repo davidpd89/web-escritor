@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tomás García Yebra firma Un padre transgresor, una pieza teatral breve centrada en la figura del padre que anuncia el título. Sus 80 páginas lo sitúan entre las obras de lectura rápida dentro del catálogo de Ediciones JC.",
+      "texto": "Tomás García Yebra firma Un padre transgresor, un texto teatral breve centrado en la figura del padre que anuncia el título. Sus 80 páginas lo sitúan entre las piezas que se leen de una sentada y también sirven para estudiar cómo se construye un personaje en escena.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones JC lo publica en tapa blanda con 80 páginas, sin otra alternativa en los formatos disponibles. Esa extensión corresponde a una pieza teatral corta, no a un volumen de varias obras.",
+      "texto": "Ediciones JC publica Un padre transgresor en tapa blanda, con 80 páginas en castellano. No consta otra encuadernación ni versión digital en los formatos disponibles, así que la elección se reduce a ese volumen impreso.",
       "evidencias": [
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Blanco Temblor, de Carola García López, también teatro contemporáneo en un solo título, Un padre transgresor pone el foco en un padre concreto. Comedias áureas de varios ingenios. Tomo III: 35 (EDICIONES CRÍTICAS) reúne en cambio comedias de varios ingenios en edición crítica, con una distancia histórica y editorial clara.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490447765",
+        "isbn-9798350718300"
       ]
     }
   ],

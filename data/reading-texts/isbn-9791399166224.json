@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Olivia Rain firma Dioses tras la tormenta, fantasía juvenil de aventuras con 374 páginas en Libellum Editorial. Dioses y tormenta componen la imagen central del título, sin numeración de saga. Su extensión lo sitúa entre las novelas juveniles largas.",
+      "texto": "Olivia Rain firma Dioses tras la tormenta, fantasía juvenil de aventuras con 374 páginas. Libellum Editorial lo publica con los dioses y la tormenta como imagen central del título.",
       "evidencias": [
         "autores",
         "titulo",
@@ -15,15 +15,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Libellum Editorial publica Dioses tras la tormenta, de Olivia Rain, en tapa blanda con 374 páginas y también en Kindle. La edición juvenil es del 2026-06-04 y no incluye audiolibro. La elección es entre ese volumen impreso extenso y la versión digital.",
+      "texto": "Libellum Editorial ofrece Dioses tras la tormenta en tapa blanda de 374 páginas y en Kindle. No figura audiolibro entre los formatos disponibles.",
       "evidencias": [
         "editorial",
         "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Bosque de Orfeo, de Ester León, aparece como afín de Dioses tras la tormenta. El título de Olivia Rain sitúa a los dioses tras una tormenta, mientras que El Bosque de Orfeo nombra un bosque y a Orfeo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399166200"
       ]
     }
   ],

@@ -4,42 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "maomao resolviendo los misterios imperiales define Los diarios de la boticaria. Vol.02 maomao resolviendo los misterios imperiales. Hyuganatsu Minoji y Kurata Shino Touko firman este Vol.02, así que sigue a un primer volumen.",
+      "texto": "El título Los diarios de la boticaria. Vol.02 maomao resolviendo los misterios imperiales identifica esta entrega como el volumen 02. Maomao es una joven boticaria que termina recluida en el harén imperial después de ser secuestrada y vendida. La lectura se centra en una protagonista vinculada a los misterios de ese entorno.",
       "evidencias": [
         "titulo",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El secuestro de Maomao y su posterior venta al harén imperial establecen el conflicto inicial de Los diarios de la boticaria. La protagonista pasa de ejercer como joven boticaria a encontrarse encerrada en un recinto habitado por numerosas mujeres. El título del volumen vincula esa situación con la resolución de misterios imperiales.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "400 páginas en tapa blanda (Bunko) forman el Vol.02 publicado por Editorial Ivrea. Está en castellano, es de diciembre de 2026 y su ISBN 9791388553585 corresponde a la única presentación.",
+      "texto": "Los diarios de la boticaria. Vol.02 maomao resolviendo los misterios imperiales se publica en tapa blanda con formato bunko. Editorial Ivrea presenta este volumen de 400 páginas en castellano, identificado mediante el ISBN 9791388553585. Su fecha de publicación es el 2026-12-03.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
         "titulo",
-        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "fecha_publicacion",
         "isbn13",
-        "formatos_disponibles"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los diarios de la boticaria: Maomao resolviendo los misterios imperiales 01 es el volumen anterior al Vol.02 de Los diarios de la boticaria. Vol.02 maomao resolviendo los misterios imperiales, con el mismo maomao y los mismos misterios imperiales. Los diarios de la boticaria núm. 14 avanza hasta el núm. 14, lejos de este segundo volumen.",
+      "texto": "Asesinatos en el Harem Imperial 04 comparte con Los diarios de la boticaria. Vol.02 maomao resolviendo los misterios imperiales el entorno imperial como escenario de conflictos. La obra de Tabasa Iori anuncia asesinatos como eje de su trama; el volumen de Hyuganatsu Minoji y Kurata Shino Touko se centra en Maomao, una boticaria cuya llegada al harén se produce mediante un secuestro y una venta.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388450778",
-        "isbn-9791387885625",
-        "isbn-9791387885632"
+        "isbn-9791388487347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64fcf28b844f2e14",
-  "origen": "meta-web"
+  "fuente_hash": "037683bf7a4dc2ae",
+  "origen": "copilot-web"
 }

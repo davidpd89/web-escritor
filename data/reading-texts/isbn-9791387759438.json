@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El drama de los insectos. Crónicas de los bichos de seis patas trata sobre divulgación científica a lo largo de 396 páginas. Jose Carlos Otero firma esta obra editada por Tundra en castellano desde el 2026-10-22. El formato de crónicas organiza el acercamiento a los insectos dentro del catálogo.",
+      "texto": "Insectos y crónicas naturalistas articulan El drama de los insectos. Crónicas de los bichos de seis patas, de Jose Carlos Otero. Su extensión de 396 páginas resulta adecuada para quien quiere profundizar en entomología con tono de crónica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda · Tundra identifica la edición de 396 páginas en castellano de El drama de los insectos. Crónicas de los bichos de seis patas. El catálogo no recoge alternativas digitales ni de audio, solo Tapa blanda bajo el ISBN 9791387759438.",
+      "texto": "Tundra publica El drama de los insectos. Crónicas de los bichos de seis patas exclusivamente en tapa blanda, sin edición digital ni sonora en el catálogo. Consta de 396 páginas en castellano, fechadas el 2026-10-22.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas de los mamíferos de la cuenca del Segura, de Varios autores coincide en el interés faunístico local, pero adopta la lógica cartográfica y de inventario frente a la crónica de Jose Carlos Otero. Con Estudio y seguimiento de Aves En Un Espacio Natural. Marismas De Txigundi (AVES ESTUDIO), de Juan Arizaga, la diferencia radica en el seguimiento técnico de un enclave concreto.",
+      "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "isbn13"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387759407",
+        "isbn-9788416702794"
       ]
     }
   ],

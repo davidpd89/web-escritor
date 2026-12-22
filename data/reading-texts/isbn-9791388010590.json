@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Francisco Rodríguez López sitúa Cinistetranomicon: De las estoas entre Ensayo y Filosofía, con autoayuda añadida en la clasificación editorial. Sus 338 páginas sobre las estoas piden una lectura larga, no una consulta de pocas páginas.",
+      "texto": "Francisco Rodríguez López titula su ensayo Cinistetranomicon: De las estoas, con las estoas como referencia explícita. Quien lea filosofía y ensayo tiene aquí 338 páginas de Universo de Letras, una extensión de tratado más que de opúsculo.",
       "evidencias": [
         "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Universo de Letras publica Cinistetranomicon: De las estoas en tapa blanda. El impreso alcanza 338 páginas.",
+      "texto": "Cinistetranomicon: De las estoas, de Francisco Rodríguez López, se ofrece en tapa blanda de Universo de Letras. Son 338 páginas en castellano de ensayo y filosofía, publicadas el 18 de febrero de 2026, sin alternativa en Kindle ni en audiolibro para leer De las estoas.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Formas del poder, de Cesar Lopez Rodriguez y Eduardo Zazo, comparte el terreno del ensayo filosófico, pero pone el poder en el centro. Cinistetranomicon: De las estoas se distingue por remitir a las estoas desde el subtítulo, frente al Walter Benjamin de Sagitario infinito: Walter Benjamin, una astrología racional (Filosofía).",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412964561",
+        "isbn-9788419874986"
       ]
     }
   ],

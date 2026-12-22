@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788409916320",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que necesitan preparar un discurso o presentación en poco tiempo y buscan un manual práctico. Speech Express: Cómo preparar un gran discurso o presentación en menos de 45 minutos, de Sergio García Codina, tiene 186 páginas; no encaja con quien busque una obra de ficción o ensayo generalista.",
+      "texto": "Preparar discursos o presentaciones en menos de 45 minutos define el objetivo de Speech Express: Cómo preparar un gran discurso o presentación en menos de 45 minutos, escrito por Sergio García Codina. Resulta útil para quien necesita un método directo de oratoria, más que para quien busca un tratado teórico extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 186 páginas permiten tenerlo abierto sobre la mesa mientras se ensaya el guion. En Kindle, el mismo contenido se lleva en el móvil para repasar la estructura antes de hablar.",
+      "texto": "Sergio García Codina distribuye Speech Express: Cómo preparar un gran discurso o presentación en menos de 45 minutos en Tapa blanda y en Kindle. La edición impresa consta de 186 páginas en castellano y figura con fecha 2026-09-10, frente a la versión electrónica.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al lado de Al ecosistema digital desde las fórmulas educativas innovadoras (Innovación y Formación), de Senén del Canto García, Óscar Gómez Jiménez, Alejandro Fernández Pacheco García, Graciela Padilla Castillo, Inmaculada Orozco Almario, se distancia por su enfoque breve en comunicación oral frente a la investigación educativa. Tampoco guarda relación argumental con AFASIA: Fundamentos históricos, neurobiológicos y evolución clínica del lenguaje, de Ernesto Luis García y García, centrado en patología clínica del lenguaje.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409921201",
+        "isbn-9788471339744"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ba8bc0a2dd5a98a",
-  "origen": "meta-web"
+  "fuente_hash": "22213c5fe0ea5c70",
+  "origen": "gemini-web"
 }

@@ -4,33 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aberración, de Santiago López de Hoyos, combina su clasificación como misterio con una vinculación a la ciencia ficción. La obra pertenece a una narrativa de género que reúne ambos ámbitos, con una extensión de 162 páginas y publicación a cargo de Ápeiron Ediciones.",
+      "texto": "Aberración, de Santiago López de Hoyos, encaja con lectores que buscan un cruce entre misterio y ciencia ficción en 162 páginas. La ficha de Ápeiron Ediciones sitúa el título dentro de esas dos líneas temáticas sin detallar un rango de edad concreto.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aberración se presenta en tapa blanda, con 162 páginas en castellano. Ápeiron Ediciones publica esta obra de Santiago López de Hoyos el 15 de octubre de 2026, identificada con el ISBN 9791399297508.",
+      "texto": "El catálogo recoge Aberración únicamente en tapa blanda, con 162 páginas publicadas por Ápeiron Ediciones. Es la edición de referencia del ISBN 9791399297508, con fecha de 2026-10-15.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Gijón 2085: 47, de Rubén González Tuero, Aberración comparte el cruce de ciencia ficción y misterio, aunque la obra de Santiago López de Hoyos tiene 162 páginas. También se aproxima a Blackout Europa, de José María Palazón Molina, por el terreno especulativo que reúne el catálogo.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "fecha_publicacion",
-        "isbn13"
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419964373",
+        "isbn-9788409741489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f579808f12a0c771",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

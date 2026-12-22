@@ -41,6 +41,33 @@ class DisplayTitleTest(unittest.TestCase):
             with self.subTest(titulo=titulo):
                 self.assertEqual(display_title(titulo), titulo)
 
+    def test_quita_numero_de_coleccion_e_isbn_final(self):
+        # 22/12: ~4 000 títulos mostrados acababan en «: N» (número dentro de la colección recortada) y 12 en el ISBN.
+        casos = {
+            'La luz que se escapa: 77 (Cadí)': 'La luz que se escapa',
+            'Cartas de desamor: 18 (Tascabili)': 'Cartas de desamor',
+            'Rase otra vez: 346 (Las Tres Edades)': 'Rase otra vez',
+            'Gödel, Escher, Bach: Un eterno y grácil bucle (Divulgación) - 9788490660690':
+                'Gödel, Escher, Bach: Un eterno y grácil bucle',
+            'La Casa De Bernarda Alba (Clásicos Hispánicos) - 9788431685034': 'La Casa De Bernarda Alba',
+            # La colección que se nombra en el título es la saga: el número se queda.
+            'Rosa y el gato Rosalino: 12 (Rosa y el gato Rosalino)': 'Rosa y el gato Rosalino: 12',
+            'Trono de cristal: 1 (Trono de cristal)': 'Trono de cristal: 1',
+            # Sin grupo detrás no hay nada que recortar.
+            'Cimbra: 1318': 'Cimbra: 1318',
+            'Madrid, línea 6: 549': 'Madrid, línea 6: 549',
+            # Tomo repetido por la fuente.
+            "Assassin's creed. Forgotten temple 05: 5": "Assassin's creed. Forgotten temple 05",
+            'Planeta Manga: Alfa nº 01: 1 (Universo Planeta Manga)': 'Planeta Manga: Alfa nº 01',
+            # Solo el ISBN: no se deja el título vacío.
+            '9788490660690': '9788490660690',
+        }
+        for original, esperado in casos.items():
+            with self.subTest(original=original):
+                resultado = display_title(original)
+                self.assertEqual(resultado, esperado)
+                self.assertTrue(original.startswith(resultado))
+
     def test_conserva_lo_que_es_titulo(self):
         for titulo in ('Pecados placenteros (Pecados placenteros 2)', 'El Aleph (y otros relatos)',
                        '(Mis) cuentos', 'IT (Eso)'[:0] + 'Ella (B)', 'Coraline', '1984'):

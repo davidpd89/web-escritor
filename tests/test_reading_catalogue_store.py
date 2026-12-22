@@ -135,6 +135,37 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(store.from_git(self.root, 'HEAD'), sharded)
         self.assertEqual(store.from_git(self.root, 'HEAD~1'), legacy)
 
+    def test_quitar_suelta_campos_en_las_dos_formas_y_por_las_dos_vias(self):
+        git(self.root, 'init', '-q')
+        data = catalogo(12)
+        data['libros'][3]['resenas'] = ['larga']
+        self.path.parent.mkdir(parents=True)
+        self.path.write_text(json.dumps(data), encoding='utf-8')
+        git(self.root, 'add', '-A')
+        git(self.root, 'commit', '-qm', 'uno')
+        ligero = json.dumps(store.from_git(self.root, 'HEAD', quitar=('resenas',)))
+        self.assertNotIn('resenas', ligero)
+        self.assertNotIn('resenas', json.dumps(store.load(self.path, quitar=('resenas',))))
+        store.convert(self.path)
+        git(self.root, 'add', '-A', *store.add_pathspecs(self.root))
+        git(self.root, 'commit', '-qm', 'dos')
+        self.assertNotIn('resenas', json.dumps(store.from_git(self.root, 'HEAD', quitar=('resenas',))))
+        self.assertNotIn('resenas', json.dumps(store.load(self.path, quitar=('resenas',))))
+        self.assertIn('resenas', json.dumps(store.load(self.path)))  # sin quitar, el catálogo entero
+
+    @unittest.skipUnless(sys.platform == 'win32', 'el candado reparte cargas entre bucles locales de Windows')
+    def test_candado_una_carga_a_la_vez_y_sin_bloqueo_eterno(self):
+        import time
+        with store.candado():
+            inicio = time.time()
+            with store.candado(espera=1):  # otro tomador espera su plazo y sigue: nunca se queda colgado
+                pass
+            self.assertGreaterEqual(time.time() - inicio, 0.9)
+        inicio = time.time()
+        with store.candado(espera=1):  # libre: entra al momento
+            pass
+        self.assertLess(time.time() - inicio, 0.9)
+
     def test_tracked_files_and_largest_file(self):
         self.convertido(catalogo())
         files = store.tracked_files(self.root)

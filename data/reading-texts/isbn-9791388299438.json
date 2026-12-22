@@ -4,37 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diez relatos conectados por la huella de las obras en quienes las crean y las interpretan centran la propuesta de Óscar Gonzalo Prieto. El inventario de las sombras: 71 (Caldera del Dagda) responde a lectores interesados en tramas corales que enlazan ciudades, épocas y oficios distintos.",
+      "texto": "Óscar Gonzalo Prieto reúne diez piezas situadas en urbes, periodos y trabajos dispares. Quien siga objetos con pasado encontrará pinturas, manuscritos, fotos, un violín y construcciones marcados por vidas previas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Relatos breves que convergen hacia una anomalía compartida marcan el tono de El inventario de las sombras: 71 (Caldera del Dagda). Cada pieza aporta un indicio sobre lo que permanece cuando desaparecen los creadores originales.",
+      "texto": "Ningún relato queda aislado: cada pieza modifica la lectura de las demás hasta revelar una trama compartida. Las creaciones guardan rastros tanto de sus autores como de quienes las miraron o transformaron.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda de 192 páginas editada por Eolas Ediciones en castellano define la única opción recogida para El inventario de las sombras: 71 (Caldera del Dagda). Su fecha de publicación editorial figura como 2026-11-01.",
+      "texto": "Eolas Ediciones identifica con el ISBN 9791388299438 esta edición en castellano, fechada el 2026-11-01. Óscar Gonzalo Prieto reúne diez relatos en 192 páginas en tapa blanda. El 71 y Caldera del Dagda forman parte del título completo. No consta Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "numero_paginas",
-        "formato_edicion",
+        "isbn13",
+        "sinopsis_editorial",
         "fecha_publicacion",
-        "formatos_disponibles"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la hora de la rata reúne quince relatos unidos por la pérdida del amor, la identidad y el hogar. El inventario de las sombras: 71 (Caldera del Dagda) suma diez relatos conectados por obras que conservan huellas humanas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388356384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1f26ff34928b01e6",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

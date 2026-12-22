@@ -4,37 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio Miguel López Molina recibe el homenaje de estos ensayos reunidos por Ana Isabel Rábade Obradó, Mariana Urquijo Reguera y Laura Herrero Olivera. Crítica, docencia y universidad delimitan su ámbito académico.",
+      "texto": "En torno a la docencia y la universidad, este homenaje a Antonio Miguel López Molina interesa a lectores habituados a los estudios académicos y filosóficos extensos. Ana Isabel Rábade Obradó, Mariana Urquijo Reguera y Laura Herrero Olivera firman el volumen de 1012 páginas editado por Guillermo Escolar Editor.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Crítica, docencia y universidad ordenan los ensayos en homenaje a Antonio Miguel López Molina, reunidos por Ana Isabel Rábade Obradó, Mariana Urquijo Reguera y Laura Herrero Olivera. Análisis y crítica acoge un volumen académico de 1012 páginas, no un ensayo único de un solo autor. Guillermo Escolar Editor lo fechó el 2026-05-18.",
+      "texto": "La obra reúne ensayos de análisis y crítica dedicados a la trayectoria universitaria y docente de Antonio Miguel López Molina. Se sitúa entre el ensayo y la filosofía, con fecha de publicación del 18 de mayo de 2026 bajo el sello Guillermo Escolar Editor.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "categorias",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Guillermo Escolar Editor publica Crítica, docencia y universidad en tapa blanda, único formato disponible, sin Kindle ni audiolibro. Son 1012 páginas en castellano de ensayos en homenaje a Antonio Miguel López Molina, dentro de Análisis y crítica. La fecha editorial es 2026-05-18.",
+      "texto": "Guillermo Escolar Editor ofrece este título únicamente en tapa blanda, en castellano y con 1012 páginas bajo el ISBN 9791387789756. No figura alternativa digital ni de audio para la edición de Ana Isabel Rábade Obradó, Mariana Urquijo Reguera y Laura Herrero Olivera.",
       "evidencias": [
         "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "formato_edicion",
+        "idioma",
         "numero_paginas",
-        "fecha_publicacion"
+        "isbn13",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Entre la metafísica clásica y la fenomenología realista: Escritos en homenaje a Rogelio Rovira (Análisis y crítica), de Miguel Palomo García, Pedro Jesús Teruel Ruiz, aquí el tributo gira en torno a la docencia universitaria de Antonio Miguel López Molina. Tampoco coincide en eje con El corazón de la ciencia: Una filosofía de la investigación científica (Ciencia y realidad), de Jacob Stegenga, centrado en la epistemología de la investigación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387789794",
+        "isbn-9791387789725"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1cb77a9e0f3e28b1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

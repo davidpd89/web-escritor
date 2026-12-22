@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que buscan misterio en formato corto y con seguidores de Sebastià Cabot. No encaja con quien espera novela en prosa o una historia larga de muchas páginas.",
+      "texto": "La noche de los gatos, de Sebastià Cabot, se incluye en cómic y novela gráfica y también en misterio. Cartem Cómics lo publica con 124 páginas, con los gatos y la noche como elementos nombrados del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 124 páginas de Cartem Cómics en castellano. El cartoné protege las páginas ilustradas de La noche de los gatos y aguanta mejor el regalo y la consulta repetida, con apertura que deja ver la ilustración completa sin forzar el lomo.",
+      "texto": "124 páginas en tapa dura y castellano forman La noche de los gatos en Cartem Cómics. Sebastià Cabot firma esa edición fechada en 2026-09-17, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "editorial",
-        "idioma",
         "formatos_disponibles",
-        "formato_edicion"
+        "idioma",
+        "titulo",
+        "editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kraken, de Antonio Segura, comparte el cómic como terreno con La noche de los gatos, de Sebastià Cabot, incluida además en misterio. Frente al nombre único Kraken, el título de Sebastià Cabot concreta gatos y noche en 124 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388003042"
       ]
     }
   ],

@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trabuco: 3, de Cristóbal Olmedo, combina novela histórica y romance, según la clasificación editorial. El título lo identifica como el n.º 3 y sus 434 páginas indican un volumen extenso dentro de esa combinación de historia y romance.",
+      "texto": "Trabuco: 3, de Cristóbal Olmedo, combina novela histórica y romance. Su clasificación editorial sitúa la obra entre la ficción de ambientación histórica y las relaciones sentimentales. El título incorpora la identificación 3, relevante para distinguir este volumen dentro del catálogo de Glam Spunk Press.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "434 páginas en tapa blanda tiene Trabuco: 3, de Cristóbal Olmedo, en Glam Spunk Press, con publicación del 28 de enero de 2026. Este volumen de novela histórica y romance en castellano figura solo en ese formato impreso.",
+      "texto": "Trabuco: 3 cuenta con 434 páginas en tapa blanda. Glam Spunk Press publica esta edición de Cristóbal Olmedo en castellano, con fecha editorial de 2026-01-28. El volumen mantiene la identificación 3 junto al título.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al servicio del rey - Dolor de amor: 92 (Ómnibus Harlequin Internacional), de Margaret Moore y Juliet Landon, comparte con Trabuco: 3 la relación entre romance y referencias históricas. La diferencia está en el asunto anunciado: Al servicio del rey - Dolor de amor vincula el amor con el servicio al rey, mientras que Cristóbal Olmedo presenta una novela histórica y romántica bajo el título Trabuco.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370170455"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0d7d92fc4bbd1e98",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

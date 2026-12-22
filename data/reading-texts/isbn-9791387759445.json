@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un planeta en común plantea la ciencia desde el planeta compartido que anuncia su título, con Jeronimo Torres Porras como autor. Quien busque divulgación científica en castellano en un volumen largo tiene 466 páginas. No es un libro breve de curiosidades sueltas por extensión.",
+      "texto": "Un planeta en común es el título científico de Jeronimo Torres Porras, clasificado en divulgación científica. Tundra fija la fecha editorial en el 2026-10-08. La extensión de 466 páginas marca una lectura larga dentro de esa clasificación.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "466 páginas en castellano forman Un planeta en común, de Jeronimo Torres Porras, en tapa blanda de Tundra, con ISBN 9791387759445. La fecha editorial recogida es 2026-10-08 y los formatos disponibles se limitan a esa tapa blanda, sin Kindle ni audiolibro. Para un libro de divulgación científica de esta extensión, leerlo implica asumir el volumen impreso completo.",
+      "texto": "Un planeta en común, de Jeronimo Torres Porras, se registra en tapa blanda con Tundra. La extensión es de 466 páginas en castellano, con fecha editorial del 2026-10-08. El ISBN 9791387759445 no incluye Kindle ni audiolibro.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
         "titulo",
         "autores",
         "formatos_disponibles",
         "editorial",
-        "isbn13",
+        "numero_paginas",
+        "idioma",
         "fecha_publicacion",
-        "categorias"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas de los mamíferos de la cuenca del Segura, de Varios autores, acota su asunto a mamíferos y a la cuenca del Segura. Curiosonautas. El planeta Tierra y sus fenómenos, de Mar Gómez, nombra el planeta Tierra y sus fenómenos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387759407",
+        "isbn-9788491225539"
       ]
     }
   ],

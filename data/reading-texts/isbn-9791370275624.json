@@ -4,42 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual de formación y economía centrado en cómo se aplica la inteligencia artificial en la empresa, obra de Yolanda López Benítez. Con 126 páginas, responde a quien busca un repaso breve orientado al entorno corporativo.",
+      "texto": "Usos de la inteligencia artificial en la empresa se centra en enseñar aplicaciones de esta tecnología para la gestión de negocios. Yolanda López Benítez aborda la previsión de existencias y demanda, el análisis del comportamiento de clientes y la utilización de datos para mejorar las decisiones empresariales.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "People Analytics, la segmentación comercial y el análisis de tendencias forman parte del contenido de Usos de la inteligencia artificial en la empresa. El programa también incorpora técnicas de aprendizaje por refuerzo para fidelizar clientes, estrategias nacionales de inteligencia artificial y métodos de mejora de procesos empresariales.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda con 126 páginas resume la entrega de Usos de la inteligencia artificial en la empresa editada por IC Editorial. Aparece en castellano sin otras encuadernaciones listadas.",
+      "texto": "Usos de la inteligencia artificial en la empresa se presenta en una edición de 126 páginas en tapa blanda. IC Editorial publica este manual de Yolanda López Benítez en castellano, con contenidos centrados en la aplicación empresarial de inteligencia artificial y Big Data.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Inteligencia artificial aplicada a la empresa. IFCT163PO, de Yolanda López Benítez comparte el terreno empresarial con Usos de la inteligencia artificial en la empresa, aunque incorpora la referencia de programa IFCT163PO. Frente a Recursos basados en la inteligencia artificial aplicables a la empresa, de Yolanda López Benítez, el contraste se nota en la extensión de 126 páginas frente a un enfoque más acotado en recursos.",
+      "texto": "Recursos basados en la inteligencia artificial aplicables a la empresa comparte con Usos de la inteligencia artificial en la empresa el estudio de aplicaciones tecnológicas en organizaciones. Yolanda López Benítez dedica el primero a oportunidades comerciales y recursos disponibles; el segundo profundiza en predicción de demanda, segmentación de clientes y análisis de tendencias.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370275648",
         "isbn-9791370275686"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "201d3ebd89975782",
-  "origen": "gemini-web"
+  "fuente_hash": "ce74c881d7f33eae",
+  "origen": "copilot-web"
 }

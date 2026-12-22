@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las plantas del entorno protagonizan Tan cerca y tan desconocidas, de Nuri Torrelles, un álbum ilustrado de conocimientos. Pregunta si las plantas se mueven, si se comunican entre ellas y si son sensibles a la luz, con ilustraciones llenas de color.",
+      "texto": "Las plantas del entorno son las protagonistas de Tan cerca y tan desconocidas, de Nuri Torrelles. Es un álbum ilustrado de conocimientos que pregunta si se mueven, si se comunican y si son sensibles a la luz.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,13 +13,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Devoracomics edita Tan cerca y tan desconocidas en tapa dura como único formato registrado. Son 52 páginas de álbum ilustrado, con texto accesible e ilustraciones en color sobre el mundo vegetal.",
+      "texto": "52 páginas en tapa dura publica Devoracomics para Tan cerca y tan desconocidas, de Nuri Torrelles. Es un álbum ilustrado de conocimientos sobre la flora del entorno, con ilustraciones llenas de color y texto accesible pero riguroso. Ese álbum en castellano es el único formato disponible.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El magnífico libro de las hormigas también acerca un ser vivo concreto con ilustraciones, pero animal y no vegetal. Atlas de la noche (¡incluye un póster que brilla en la oscuridad!): Explora las constelaciones y las historias de las estrellas (Cuentos que cuentan) mira al cielo, mientras que Tan cerca y tan desconocidas mira la flora cercana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410318823",
+        "isbn-9788410849297"
       ]
     }
   ],

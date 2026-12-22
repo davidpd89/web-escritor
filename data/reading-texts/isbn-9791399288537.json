@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Calipso recibe las odas de Erik Lorenzo-Expósito en un poemario de 60 páginas. S Cuadernos de Safo lo publica como poesía, con esa figura del título como destinataria declarada. Su brevedad lo acerca a un cuaderno poético concentrado en un solo nombre.",
+      "texto": "Odas a Calipso, de Erik Lorenzo-Expósito, pertenece a la poesía y utiliza la oda como forma anunciada en su título. Calipso aparece como destinataria o figura central de esas composiciones. S Cuadernos de Safo publica la obra en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "60 páginas en tapa blanda forman Odas a Calipso, de Erik Lorenzo-Expósito. S Cuadernos de Safo lo publica en castellano el 20 de diciembre de 2026. No hay tapa dura ni formato digital disponibles, por lo que el poemario breve se adquiere en esa encuadernación.",
+      "texto": "Odas a Calipso tiene 60 páginas y se presenta en tapa blanda. S Cuadernos de Safo publica esta edición en castellano de la obra de Erik Lorenzo-Expósito. Su fecha editorial es el 20 de diciembre de 2026.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "autores",
+        "edicion",
         "editorial",
+        "idioma",
+        "autores",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A la noche, de Ugo Foscolo, comparte con Odas a Calipso la dirección poética a un destinatario nombrado en el título. Amanecer en Bilbao, de Joseba Sasía Muñoz, cambia ese destinatario por Bilbao y por el amanecer. Frente a ambos, Erik Lorenzo-Expósito concentra sus 60 páginas en Calipso.",
+      "texto": "120 poemas para Pablo de Rokha, de Varios autores, comparte con Odas a Calipso la referencia a una figura nombrada como destinataria o centro de las composiciones. El primero anuncia 120 poemas dedicados a Pablo de Rokha; Erik Lorenzo-Expósito identifica sus textos como odas a Calipso. Arte de podar el silencio: 167 (Anaquel de Poesía), de Daniel Bolado, ofrece otra comparación por el uso de una imagen poética, aunque centrada en el silencio.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370332082",
-        "isbn-9791387806583"
+        "isbn-9781312778887",
+        "isbn-9791387751500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4cb8bee033ce2115",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

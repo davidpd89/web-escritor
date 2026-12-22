@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "J.M. Rook combina ciencia ficción cósmica, misterio y filosofía al borde del fin del mundo en El Error Original: Ciencia ficción cósmica, misterio y filosofía al borde del fin del mundo (Aeternitas). Esa mezcla define el tipo de novela que anuncia el título.",
+      "texto": "Ciencia ficción cósmica con misterio y filosofía al borde del fin del mundo marca El Error Original, de J.M. Rook. Sus 520 páginas y la referencia a Aeternitas en el título lo sitúan como una lectura extensa dentro de ese cruce de temas.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "520 páginas ocupa el volumen de J.m. Rook en tapa dura. También consta en Kindle, de modo que se elige entre ese impreso y la versión Kindle.",
+      "texto": "520 páginas en tapa dura es la opción impresa de J.m. Rook para El Error Original. También consta en Kindle, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blackout Europa, de José María Palazón Molina, comparte el terreno del misterio a gran escala que anuncia El Error Original. Dan Diésel 4: El enigma de otro mundo, de César Mallorquí, se acerca por el enigma de otro mundo, mientras que el libro de J.M. Rook añade filosofía y fin del mundo en su propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409741489",
+        "isbn-9788413927558",
+        "isbn-9788413189536"
       ]
     }
   ],

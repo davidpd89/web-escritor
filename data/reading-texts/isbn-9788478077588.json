@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Reino de Granada delimita Historia Natural del Reino de Granada, de Simón de Rojas Clemente. Quien busca historia natural ligada a ese territorio se encuentra con un volumen extenso, de 684 páginas, en castellano.",
+      "texto": "Simón de Rojas Clemente firma Historia Natural del Reino de Granada, centrado en el territorio y la naturaleza que nombra el título. Se clasifica en historia, ocio y tiempo libre y divulgación científica. La inclusión editorial añade ensayo, tiempo libre y ciencia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Publicaciones de Diputación Provincial de Granada edita Historia Natural del Reino de Granada en tapa blanda como único formato registrado. Sus 684 páginas lo sitúan entre los volúmenes más extensos de esta selección de Simón de Rojas Clemente.",
+      "texto": "684 páginas alcanza el tomo en tapa blanda de Publicaciones de Diputación Provincial de Granada para Historia Natural del Reino de Granada. Simón de Rojas Clemente se lee en castellano solo en ese volumen extenso. Kindle y audiolibro quedan fuera.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "autores"
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia y ciencia del perfume (Divulgacion cientifica) también une historia y ciencia, pero aplicada al perfume. Historia Natural del Reino de Granada se centra, en cambio, en un reino concreto y en su naturaleza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419414984"
       ]
     }
   ],

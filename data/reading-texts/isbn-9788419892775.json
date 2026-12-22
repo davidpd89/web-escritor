@@ -4,36 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alberto Venegas Ramos dirige PASADO SINTÉTICO: El desafío de la inteligencia artificial a la historia y la memoria (Obras singulares) a lectores interesados en cómo la inteligencia artificial tensiona el oficio histórico y la memoria. El cruce entre historia y ciencia resulta legible para quien sigue debates contemporáneos sobre automatización y archivo.",
+      "texto": "Alberto Venegas Ramos escribe para quien se pregunta por inteligencia artificial, historia y memoria. PASADO SINTÉTICO aparece en Obras singulares de Marcial Pons Ediciones de Historia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El choque entre inteligencia artificial, memoria colectiva y reconstrucción del pasado vertebra la colección Obras singulares. Marcial Pons Ediciones de Historia sitúa el debate en la intersección de la historiografía y la divulgación científica en castellano.",
+      "texto": "Inteligencia artificial, historia y memoria se cruzan en PASADO SINTÉTICO, de Alberto Venegas Ramos. El desafío anunciado no es técnico en abstracto: afecta a cómo se construye el pasado, y el libro se incluye en Obras singulares.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "categorias",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marcial Pons Ediciones de Historia edita este ejemplar en tapa blanda, con 262 páginas y publicación fechada el 2026-06-17. No figura edición digital ni audiolibro, por lo que la encuadernación en rústica concentra la oferta.",
+      "texto": "262 páginas en tapa blanda componen PASADO SINTÉTICO en castellano. Es el único formato disponible para el ensayo de Alberto Venegas Ramos sobre inteligencia artificial, historia y memoria.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La otra historia de la doble hélice: Ciencia, rivalidades y memoria en el descubrimiento del ADN comparte interés por ciencia y memoria. PASADO SINTÉTICO desplaza el foco al desafío de la inteligencia artificial a la historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786076800775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "408308b055d9a131",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

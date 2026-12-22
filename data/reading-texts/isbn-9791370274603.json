@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Profesorado del área COM_C_002_3B cuenta con una guía para el docente y solucionarios centrada en venta y atención al cliente. La obra de Miguel Ángel Sánchez Maza responde a necesidades didácticas y de corrección, no a un manual introductorio para principiantes sin aula.",
+      "texto": "Docentes de venta y atención al cliente encuentran aquí la guía y los solucionarios del código COM_C_002_3B. Miguel Ángel Sánchez Maza firma un material de formación, no un manual para el alumnado.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,33 +12,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 316 páginas en castellano, la edición Tapa blanda · IC Editorial (ISBN 9791370274603) es la única vía registrada para Actividades auxiliares de venta y atención al cliente. COM_C_002_3B - Guía para el docente y solucionarios. Su fecha de publicación editorial, 2026-10-05, corresponde a un ejemplar impreso sin variantes paralelas en tapa dura, e-book o audiolibro. Quien necesite repartir copias digitales o alternar soportes dentro del aula no encontrará aquí una edición alternativa.",
+      "texto": "316 páginas en tapa blanda reúne Actividades auxiliares de venta y atención al cliente. COM_C_002_3B - Guía para el docente y solucionarios. IC Editorial lo publica en castellano con fecha editorial 2026-10-05. Solo consta el impreso, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "fecha_publicacion",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Actividades auxiliares de almacenaje. COM_C_001_3B - Guía para el docente y solucionarios, de Miguel Ángel Sánchez Maza: Actividades auxiliares de almacenaje, conserva el mismo autor y formato de solucionario pero cambia la operativa comercial por la de almacén. Frente a Servicios de restaurante. HOTR0608 - Guía para el docente y solucionarios, de Miguel Ángel Sánchez Maza: Servicios de restaurante, mantiene la función docente aunque traslada el temario fuera de la hostelería de sala.",
+      "texto": "Actividades auxiliares de almacenaje. COM_C_001_3B - Guía para el docente y solucionarios sigue el mismo esquema docente, pero para almacenaje. Operaciones básicas en viveros y centros de jardinería. AGA_C_001_3B - Guía para el docente y solucionarios cambia el sector a viveros y jardinería.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370274597",
-        "isbn-9791370275709"
+        "isbn-9791370274610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "87be31700efc1787",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

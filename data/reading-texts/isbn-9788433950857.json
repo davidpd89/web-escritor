@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee narrativa contemporánea de Ian McEwan en una extensión de 384 páginas. Quien busque solo ciencia ficción encontrará también ensayo y relatos entre las etiquetas editoriales.",
+      "texto": "Ian McEwan publica Lo que podemos saber (Panorama de narrativas) dentro de Panorama de narrativas. Quien siga esa colección de Editorial Anagrama encuentra aquí 384 páginas de narrativa contemporánea y relatos.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es tapa blanda para Lo que podemos saber (Panorama de narrativas), de Ian McEwan. Con 384 páginas, el ejemplar físico resulta más ligero que una edición rígida equivalente y se lleva mejor para leer fuera de casa. Encaja con quien subraya en papel, presta el libro después o quiere conservarlo en la estantería sin un volumen pesado.",
+      "texto": "384 páginas componen la edición de Editorial Anagrama en tapa blanda. No consta Kindle ni audiolibro para Lo que podemos saber (Panorama de narrativas), por lo que el formato es ese impreso.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El volumen del tiempo III (Panorama de narrativas), de Solvej Balle, comparte colección con Lo que podemos saber (Panorama de narrativas). La diferencia inmediata es de autoría y de numeración: Ian McEwan no lleva un III en el título, mientras que Solvej Balle sí.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433949424"
       ]
     }
   ],

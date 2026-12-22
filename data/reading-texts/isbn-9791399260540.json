@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el oficio de editor y en la vida de Joaquim Vital, retratado por Colette Lambrichs, Philippe Ollé-Laprune y Natalia Zarco. No encaja con quien busque una novela ni un manual de empresa, porque el libro se presenta como retrato biográfico.",
+      "texto": "Joaquim Vital es retratado como editor por Colette Lambrichs, Philippe Ollé-Laprune y Natalia Zarco en 176 páginas. El título lo identifica como el n.º 46 de Tipos móviles, una pista de colección para situarlo junto a otros retratos editoriales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para leer sus 176 páginas en casa o fuera. Esa extensión lo hace cómodo para una lectura seguida sin el peso de un volumen mayor.",
+      "texto": "Trama Editorial publica Joaquim Vital: Retrato de un editor: 46 (Tipos móviles) únicamente en tapa blanda. Son 176 páginas en castellano y no hay Kindle ni tapa dura entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memorias cruzadas / Crossed Memories reúne a Daniel Samper Pizano y Enrique Santos Calderón en un cruce de memorias. Joaquim Vital: Retrato de un editor: 46 (Tipos móviles) retrata a una sola figura, un editor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786287874138"
       ]
     }
   ],

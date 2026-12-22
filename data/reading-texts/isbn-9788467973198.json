@@ -4,34 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la serie de Norma Editorial y busca la entrega 07 en castellano en tapa dura. Con 468 páginas, pide lector habituado a lecturas largas y continuadas; no encaja si se busca un relato breve autoconclusivo.",
+      "texto": "El título identifica La bendicion del oficial del cielo 07. ED. Especial: 7 como entrega 07, dentro de una fantasía con romance. Conviene llegar con los volúmenes anteriores leídos, porque no se presenta como inicio.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es Tapa dura de Norma Editorial con 468 páginas. El cartoné aporta resistencia para relectura y coleccionismo y mantiene mejor el bloque de páginas.",
+      "texto": "Norma Editorial publica esta edición especial en tapa dura. Tiene 468 páginas en castellano y no consta otro formato disponible.",
       "evidencias": [
-        "edicion",
+        "editorial",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo aparece Pack la manga roja (Maeva red), también de Varios autores, con planteamiento de recopilación editorial. Ambos comparten autoría múltiple y pertenencia a manga, pero este volumen es entrega numerada de una serie fantástica y aquel es un pack, con diferente objetivo de compra y continuidad.",
+      "texto": "Ante Solo leveling 01 novela: 1, de Varios autores, este volumen es el 07 y se anuncia como edición especial, no como novela 01. Frente a As Old as Time nº 01: 1 (Disney Manga), de Varios autores, cambia el oficial del cielo del título por el universo Disney Manga.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388136337"
+        "isbn-9788467958881",
+        "isbn-9791387920753"
       ]
     }
   ],

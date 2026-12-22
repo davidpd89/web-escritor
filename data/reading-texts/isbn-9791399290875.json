@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los hermanos Karamazov, de Fiodor Dostoyevsky, encaja con quien busca una narración larga y densa para leer sin prisa. Sus 1100 páginas exigen constancia, así que no conviene a quien prefiera lecturas cortas.",
+      "texto": "1100 páginas ocupa Los hermanos Karamazov, de Fiodor Dostoyevsky, en la edición de Ediciones Mi-lla. Los hermanos del título son el centro nominal de una novela de esa extensión. Quien se plantea leer a Fiodor Dostoyevsky en un solo tomo muy grueso tiene aquí la medida exacta.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 1100 páginas aguantan mejor la relectura y el uso prolongado. Es la única opción disponible para este título, pensada para tenerlo en la estantería y leerlo por capítulos.",
+      "texto": "Tapa dura · Ediciones Mi-lla SL es la edición de Los hermanos Karamazov, con 1100 páginas en castellano. Ese grosor en un solo tomo define la compra frente a ediciones partidas. Fecha editorial 2026-10-20 e ISBN 9791399290875 corresponden a este volumen.",
       "evidencias": [
+        "edicion",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los demonios, de Fiodor Dostoyevsky, comparte autor y presentación con título breve. Los hermanos Karamazov pone el acento en un grupo de hermanos, frente a los demonios que nombra el otro título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399290868"
       ]
     }
   ],

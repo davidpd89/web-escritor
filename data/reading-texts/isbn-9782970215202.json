@@ -4,30 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los niños que buscan el camino, de Seño Delania Fania, se presenta dentro de las biografías y memorias. El título identifica a los niños y la búsqueda de un camino como referencias centrales, dentro de una publicación de 84 páginas.",
+      "texto": "Biografías y memorias define el marco de Los niños que buscan el camino, obra de Seño Delania Fania con 84 páginas en castellano. Editada por Delania Fania el 2026-09-29, encaja con quien busca un relato vital breve en no ficción.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los niños que buscan el camino tiene 84 páginas encuadernadas en tapa blanda. Delania Fania publica esta edición en castellano, identificada con el ISBN 9782970215202, como presentación impresa de la obra de Seño Delania Fania.",
+      "texto": "Con 84 páginas en castellano, Delania Fania ofrece Los niños que buscan el camino en Tapa blanda. La ficha recoge Tapa blanda · Delania Fania como único formato disponible, con ISBN 9782970215202 y fecha del 2026-09-29.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "idioma",
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "edicion",
         "isbn13",
-        "autores"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El camino del cambio; el relato humano detrás de un giro histórico (Memorias y biografías), de Héctor Barbotta, comparte el terreno de memorias y biografías. Frente a Quentin Tarantino: Mantener fuera del alcance de los niños, de Rubén de la Prida, este libro se presenta en una extensión breve de 84 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370203474",
+        "isbn-9791370093198"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3b57b9e5d5b0b265",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El enigma de Anne Wallace (Best Seller | Ficción), de Alfonso del Río, encaja con quien busca una novela de Misterio y thriller en castellano para leer seguido. Sus 496 páginas piden constancia, no encaja con quien quiere relato breve o géneros fuera del misterio.",
+      "texto": "Misterio de ficción define El enigma de Anne Wallace (Best Seller | Ficción), novela de Alfonso del Río. Publicada por Penguin Bolsillo, encaja con quien busca intriga narrativa en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, El enigma de Anne Wallace (Best Seller | Ficción) suma 496 páginas en edición de libro de bolsillo, cómoda para llevar y para regalo ligero. En Kindle se lleva entero en el móvil y permite buscar nombres y subrayados sin aumentar bulto.",
+      "texto": "Penguin Bolsillo distribuye El enigma de Anne Wallace (Best Seller | Ficción) en tapa blanda y en Kindle. La edición de bolsillo de 496 páginas salió el 2026-09-10 bajo el ISBN 9788466363013.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ADN (Jack Stapleton y Laurie Montgomery 5) (Best Seller | Ficción) pertenece a una entrega numerada de serie, a diferencia de la edición de Alfonso del Río sin numeración de saga indicada. Frente a Agatha Raisin y el veterinario cruel (Agatha Raisin 2) (Best Seller | Ficción), el título de Penguin Bolsillo no figura como continuación de un personaje recurrente de catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788483462485",
+        "isbn-9788466375474"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1d18299b25fbe21b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

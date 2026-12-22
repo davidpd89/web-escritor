@@ -4,35 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Veinte textos bastan para quien quiere una muestra breve y variada de Federico García Lorca. Quien busque una obra completa y extensa encontrará una antología mínima, con poemas conocidos y otros menos frecuentados.",
+      "texto": "Veinte textos de Federico García Lorca forman Los árboles se han ido (ed. especial con ilustración) (ILUSTRADOS). La antología alterna poemas conocidos con composiciones menos habituales, entre ellas canciones infantiles, textos dedicados a amigos y piezas procedentes de sus epistolarios.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La poesía de Los árboles se han ido (ed. especial con ilustración) (ILUSTRADOS) combina registros surrealistas, amorosos y de expresión más contenida. MO Gutiérrez Serna interpreta los poemas mediante imágenes pictóricas surgidas de su lectura personal, de modo que la palabra y la ilustración forman parte de la experiencia de lectura.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Los árboles se han ido (ed. especial con ilustración) (ILUSTRADOS) figura en tapa dura y Kindle. La edición impresa de Nórdica Libros tiene 88 páginas e incorpora ilustraciones de MO Gutiérrez Serna; Kindle constituye la alternativa digital de esta antología de Federico García Lorca.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Canciones infantiles, poemas a amigos y textos de epistolarios conviven con registros surrealista, amoroso, lacónico y torrencial. La ilustración acompaña cada poema con imágenes pictóricas depuradas.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Ilustración y poema comparten página en 88 páginas de tapa dura de Nórdica Libros, pensado para mirar con calma los veinte textos seleccionados. Ese uso visual se pierde si se busca solo texto en móvil, porque el formato disponible es el libro físico ilustrado.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Manos de primavera: Antología poética (No ficción ilustrados), de Federico García Lorca y Aitor Saraiba, comparte el planteamiento antológico ilustrado. Aquí la selección se limita a veinte textos y suma ilustración de MO Gutiérrez Serna.",
+      "texto": "Manos de primavera: Antología poética (No ficción ilustrados) comparte con Los árboles se han ido (ed. especial con ilustración) (ILUSTRADOS) la combinación de poesía de Federico García Lorca e ilustración. La segunda selecciona veinte textos y cuenta con imágenes de MO Gutiérrez Serna, mientras que la primera identifica a Aitor Saraiba junto al poeta.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788417671419"
@@ -41,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "316476d61bc3325c",
-  "origen": "meta-web"
+  "fuente_hash": "7e93474a7705db91",
+  "origen": "copilot-web"
 }

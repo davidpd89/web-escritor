@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo e historia que quieran Una cena en Roma: La historia del mundo en un menú: 146 (Biblioteca de Ensayo / Serie mayor), de Andreas Viestad, en 208 páginas. No encaja con quien busca ficción o un manual de cocina práctico, porque su encuadre es Historia y Ensayo.",
+      "texto": "Una cena en Roma: La historia del mundo en un menú: 146 (Biblioteca de Ensayo / Serie mayor), de Andreas Viestad, plantea una aproximación a la historia mundial a través de la alimentación. El menú y la ciudad de Roma constituyen el punto de partida de una obra que relaciona la comida con el estudio del pasado desde el ensayo histórico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 208 páginas de Una cena en Roma: La historia del mundo en un menú: 146 (Biblioteca de Ensayo / Serie mayor) se abren con comodidad para consulta y notas al margen. Es el formato listado y sirve para lectura en mesa y para subrayar.",
+      "texto": "Las 208 páginas de Una cena en Roma: La historia del mundo en un menú: 146 (Biblioteca de Ensayo / Serie mayor) se publican en tapa blanda. Ediciones Siruela presenta esta edición en castellano, con fecha del 2026-09-14 e ISBN 9788410183391.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El infinito en un junco: La invención de los libros en el mundo antiguo: 105 (Biblioteca de Ensayo / Serie mayor) comparte con Una cena en Roma: La historia del mundo en un menú: 146 (Biblioteca de Ensayo / Serie mayor) el estudio de la historia a partir de objetos y prácticas culturales. Irene Vallejo examina el origen de los libros en el mundo antiguo, mientras que Andreas Viestad toma un menú de Roma como punto de partida para tratar la historia mundial. Ambos títulos pertenecen a Biblioteca de Ensayo / Serie mayor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417860790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "290eaed5823fe6f2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

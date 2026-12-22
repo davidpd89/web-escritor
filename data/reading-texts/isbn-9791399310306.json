@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guillermo M. Schrem titula Gracias por el baile una obra de narrativa juvenil. Editorial la Rueca la publica en castellano. La extensión, 146 páginas, marca una novela juvenil breve frente a volúmenes más largos.",
+      "texto": "Guillermo M. Schrem escribe Gracias por el baile como narrativa juvenil. El baile del título sitúa la escena que da nombre a la novela para lectores jóvenes. La inclusión editorial añade narrativa contemporánea y novela juvenil.",
       "evidencias": [
         "autores",
         "titulo",
         "categorias",
-        "editorial",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "146 páginas en tapa blanda forman la referencia de Editorial la Rueca. No figura Kindle para Gracias por el baile. El ISBN es 9791399310306 y la fecha editorial, 2026-11-23.",
+      "texto": "146 páginas tiene el tomo en tapa blanda de Editorial la Rueca para Gracias por el baile. Guillermo M. Schrem lo publica en castellano solo en ese impreso. La versión Kindle y el audiolibro quedan fuera.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "titulo",
-        "isbn13",
-        "fecha_publicacion"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 citas a ciegas (Ficción) organiza su propuesta en torno a citas, según el título. 31 días para enamorarte: Cada día, una carta usa cartas diarias, una estructura distinta de la escena del baile que anuncia Gracias por el baile.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9788408312604"
       ]
     }
   ],

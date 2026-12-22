@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Breve y de 108 páginas, Augusto Ferrán, Gustao Adolfo Bécquer y los dioses desterraados en el Moncayo: 422 se dirige a quienes leen poesía y ensayo literario en castellano. El trabajo de Jesús Rubio encaja peor con lectores que buscan narrativa extensa o tramas de ficción.",
+      "texto": "Augusto Ferrán, Gustao Adolfo Bécquer y el Moncayo son los nombres que Jesús Rubio reúne en el título. La editorial lo incluye en ensayo y poesía, con esos dos autores como centro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Su extensión de 108 páginas en tapa blanda de Olifante Ediciones de Poesía favorece la consulta pausada y el transporte diario. Como tapa blanda es el único formato disponible, no ofrece edición electrónica ni audio.",
+      "texto": "108 páginas en tapa blanda reúnen Augusto Ferrán, Gustao Adolfo Bécquer y los dioses desterraados en el Moncayo: 422, de Jesús Rubio, en Olifante Ediciones de Poesía. Sale en castellano el 2026-09-14 y no ofrece tapa dura, Kindle ni audiolibro como alternativa.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hacia un oscuro dominio: Lo extraño en la poesía española contemporánea (Estudios Literarios), de Zoraida Carandell, Lina Iglesias, Daniel Lecler y Arturo Sánchez Mercadé, también estudia poesía. Jesús Rubio se centra en Augusto Ferrán, Gustao Adolfo Bécquer y el Moncayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419874979"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "38fe78ed737d87c6",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

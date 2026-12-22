@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Relatos del mundo para todos los tiempos reúne piezas breves de M. de la Estrella Hurtado en castellano. La estructura en relatos permite avanzar por historias independientes a lo largo de 278 páginas. Resulta adecuada para lectores que prefieren tramas cerradas frente a una novela extensa.",
+      "texto": "M. de la Estrella Hurtado firma Relatos del mundo para todos los tiempos, incluido por la editorial en narrativa contemporánea. El título anuncia relatos y un alcance del mundo, en 278 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "idioma",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Exlibric publica Relatos del mundo para todos los tiempos en tapa blanda con 278 páginas y fecha del 2026-09-21. Es la única modalidad listada entre los formatos disponibles de esta ficha. No constan versiones digitales ni en tapa dura.",
+      "texto": "278 páginas en tapa blanda y castellano componen Relatos del mundo para todos los tiempos, de M. de la Estrella Hurtado. Exlibric lo fecha en 2026-09-21, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Relatos de una Utrera invisible, de Ildefonso Ramírez García, comparte la forma de relatos con Relatos del mundo para todos los tiempos. El alcance nombrado difiere: una Utrera invisible frente al mundo de M. de la Estrella Hurtado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388445439"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c493b03cb1ae076",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

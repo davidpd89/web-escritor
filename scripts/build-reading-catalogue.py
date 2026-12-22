@@ -532,7 +532,12 @@ def validate(data, root, actual):
             _, size, fmt, corrupta = _huella_portada(file)
             if corrupta:
                 raise ValidationError(f"{name}: portada corrupta", libro=name, regla='portada corrupta') from corrupta
-            require(size == (b['portada_ancho'], b['portada_alto']), f"{name}: dimensiones no coinciden con la portada")
+            if size != (b['portada_ancho'], b['portada_alto']):
+                # Ancho y alto son derivados de la imagen: la imagen manda. Un dato desfasado (portada sustituida en
+                # el almacén sin reescribir la ficha) tumbaba la regeneración entera de la PR de datos (#2669, 22/12);
+                # se corrige en memoria y lo publicado lleva las medidas reales.
+                print(f"aviso: {name}: medidas de portada {b['portada_ancho']}x{b['portada_alto']} -> {size[0]}x{size[1]} (las de la imagen)", file=sys.stderr)
+                b['portada_ancho'], b['portada_alto'] = size
             require(fmt in {'JPEG', 'PNG', 'WEBP'}, f"{name}: formato de portada inválido")
         if b.get("url_amazon_afiliada"):
             url = b["url_amazon_afiliada"]
@@ -1389,6 +1394,9 @@ def book_title(b, books=()):
     clash = {x['titulo'].casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores']}
     clash |= {t.casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores'] for t in short_titles(x['titulo'])}
     clash |= {display_title(x['titulo']).casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores']}
+    # Y los cortes del título mostrado: al quitar el tomo repetido («nº 08: 8») el corte por subtítulo de dos tomos es el
+    # mismo («Dragon Quest») aunque los del título de origen difieran (22/12, #2670).
+    clash |= {t.casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores'] for t in short_titles(display_title(x['titulo']))}
     # Las colas «primer autor y otros» / «primer autor» son iguales para fichas con otra lista de autores pero el mismo
     # primer firmante: un corte que otra de ellas también tendría repite el <title> (14/12, cargas 49194337627 y
     # anteriores: Cuerpo de Profesores…, Neurocomunicación y neuromarketing…, Libros de Cámara del Concejo).
@@ -2688,9 +2696,8 @@ def book_group(cats, book=None):
 
 
 def group_options(groups):
-    display_order = ('novela', 'poesia', 'ensayo', 'historia', 'crecimiento', 'psicologia', 'cocina', 'viajes', 'ocio', 'videojuegos',
-                     'comic', 'infantil', 'juvenil', 'religion', 'manuales')
-    return sorted(((gid, label) for gid, label, _m in BOOK_GROUPS if gid in groups), key=lambda g: display_order.index(g[0]))
+    """Tipos de libro en orden alfabético (David, 22/12): todos a la vista y fáciles de encontrar, sin «Ver todas»."""
+    return sorted(((gid, label) for gid, label, _m in BOOK_GROUPS if gid in groups), key=lambda g: genre_sort_key(g[1]))
 
 
 # 48 (18/12): Lighthouse móvil con 96/48/24 tarjetas = LCP 6,0/4,65/4,1 s, TBT 97-191/0/0 ms, 4.814/2.600/1.438 nodos.
@@ -3629,6 +3636,7 @@ def author_faq(a, selected, genres, anchor):
 EDITION_WORDS = re.compile(r'edicion|ed\.|bolsillo|ilustrad[ao]|coleccionista|limitad[ao]|especial|exclusiva|aniversario|rustica|tapa (?:dura|blanda)|cartone|estuche|best ?seller|booket|debolsillo|movie tie|serie de netflix')
 EDITION_NOISE = EDITION_NOISE_SHARED
 BRACKETS = re.compile(r'\(([^)]*)\)|\[([^\]]*)\]')
+EDITION_INNER_BRACKET = re.compile(r'\[[^\]()]*\](?=[^()]*\))')  # corchete dentro de un paréntesis
 
 
 def _plain(title):
@@ -3664,7 +3672,11 @@ def work_group_key(title):
 @functools.lru_cache(maxsize=None)
 def edition_subject(title):
     """Lo que dicen los paréntesis que no son marca de edición: «(Química)» → «quimica»; «(Bolsillo)» → ''."""
-    parts = [a or b for a, b in BRACKETS.findall(ADAPTATION_BRACKET.sub(' ', _plain(title)))]  # la adaptación ya va en la clave
+    # Una marca de edición entre corchetes dentro del paréntesis de serie («(Harry Potter [edición ilustrada] 3)») se
+    # quita antes: si no, el paréntesis entero contaba como marca de edición y se perdía la serie con su número, y la
+    # ficha recomendaba dos ediciones del mismo tomo (#2635, 22/12/2026).
+    plain = EDITION_INNER_BRACKET.sub(' ', ADAPTATION_BRACKET.sub(' ', _plain(title)))
+    parts = [a or b for a, b in BRACKETS.findall(plain)]  # la adaptación ya va en la clave
     return ' '.join(re.sub(r'[^a-z0-9]+', ' ', p).strip() for p in parts if not EDITION_WORDS.search(p)).strip()
 
 

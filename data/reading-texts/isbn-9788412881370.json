@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La polilla en la casa de humo, de Guillem Lopez, se mueve entre fantasía y ciencia ficción. Su extensión es de 164 páginas.",
+      "texto": "Guillem Lopez firma una obra breve de 164 páginas situada entre la fantasía y la ciencia ficción. Su extensión contenida la diferencia de las sagas largas del mismo terreno y centra la lectura en La polilla en la casa de humo como pieza única.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Transbordador publica La polilla en la casa de humo en tapa blanda. Son 164 páginas en castellano.",
+      "texto": "9788412881370 identifica el ejemplar de El Transbordador fechado el 2026-09-01: tapa blanda, castellano y 164 páginas de Guillem Lopez. No consta Kindle ni tapa dura, así que la compra se limita a ese volumen flexible de La polilla en la casa de humo.",
       "evidencias": [
+        "isbn13",
         "editorial",
-        "titulo",
+        "fecha_publicacion",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mascota, de Akwaeke Emezi, comparte el cruce de lo fantástico con una mirada contemporánea, aunque su título apunta a una criatura central distinta de la polilla de Guillem Lopez. La Gran Guerra, de L.E. Coleman, se desplaza hacia un conflicto bélico nombrado en el título, frente a la casa de humo como espacio sugerido aquí.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781949545555",
+        "isbn-9788412571745"
       ]
     }
   ],

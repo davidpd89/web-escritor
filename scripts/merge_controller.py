@@ -307,6 +307,12 @@ def ejecutar(a: dict) -> str:
                     f'expected_head_sha={a["sha"]}', check=False)
         return 'ok' if r.returncode == 0 else f'falló: {r.stderr.strip()[:200]}'
     if a['accion'] == 'fusionar':
+        # Codex P1 (#2613): con strict=false, si otra PR entró en main después de leer_prs() se fusionaría sobre
+        # una base que la PR nunca validó. Se vuelve a medir contra el main de ahora; la pasada siguiente la actualiza.
+        atras = cola.gh('api', f'repos/{REPO}/compare/main...{a["sha"]}', '-q', '.behind_by',
+                        check=False).stdout.strip()
+        if atras != '0':
+            return f'aplazada: main avanzó desde la lectura (atrás {atras or "?"})'
         r = cola.gh('pr', 'merge', n, '--repo', REPO, '--squash', '--match-head-commit', a['sha'], check=False)
         return 'ok' if r.returncode == 0 else f'falló: {r.stderr.strip()[:200]}'
     if a['accion'] == 'adoptar':

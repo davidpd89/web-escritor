@@ -1,23 +1,28 @@
 {
   "slug": "osamu-tezuka",
   "identificado": true,
-  "intro": "Osamu Tezuka (1928-1989) fue un dibujante, guionista de manga y director de animación japonés, conocido como el dios del manga por su influencia en el desarrollo del cómic moderno de Japón. Incorporó recursos narrativos cinematográficos a sus historietas y cultivó géneros como la ciencia ficción, la aventura, el drama histórico y el suspense psicológico. Entre sus obras más conocidas figuran Astro Boy, Black Jack, Buda, Fénix y Adolf, dirigidas a lectores de distintas edades.",
-  "biografia": "Osamu Tezuka nació el 3 de noviembre de 1928 en Toyonaka, en la prefectura japonesa de Osaka. Durante su infancia desarrolló una afición por el dibujo, la animación y los insectos. Estudió Medicina en la Universidad de Osaka, obtuvo la licencia para ejercer y se doctoró en 1961. Sin embargo, orientó su carrera profesional hacia el manga. Debutó en 1946 con una historieta publicada en un periódico infantil y al año siguiente apareció La nueva isla del tesoro.\n\nDurante la década de 1950 creó personajes y series como Astro Boy, Kimba y La princesa caballero. Su actividad se extendió también a la producción audiovisual: fundó Mushi Production, constituida formalmente en 1962, y participó en el desarrollo de la adaptación televisiva de Astro Boy, estrenada en 1963. En 1968 estableció Tezuka Productions.\n\nSu producción posterior abordó cuestiones médicas, religiosas, históricas y sociales mediante obras como Oda a Kirihito, Buda, Black Jack y Adolf. En 1977 recibió el Premio de Manga Kodansha por Black Jack y The Three-Eyed One. Falleció el 9 de febrero de 1989 a causa de un cáncer de estómago. A lo largo de su trayectoria produjo alrededor de 700 títulos de manga. En 1994 se inauguró un museo dedicado a su obra en Takarazuka.",
+  "intro": "Osamu Tezuka (1928-1989) fue un dibujante de manga, guionista, director y productor de animación japonés, considerado uno de los fundadores del manga moderno. Autor de Astro Boy, Black Jack, Fénix y Buda, cultivó la ciencia ficción, la aventura, el drama histórico y la narrativa psicológica. Introdujo recursos cinematográficos en la historieta japonesa y desarrolló obras destinadas tanto al público infantil y juvenil como al adulto.",
+  "biografia": "Osamu Tezuka nació el 3 de noviembre de 1928 en Toyonaka, prefectura de Osaka, y creció en un entorno familiar interesado por el cine, la animación y la historieta. Su experiencia durante la Segunda Guerra Mundial influyó en su tratamiento de la violencia y el valor de la vida. Estudió Medicina en la Universidad de Osaka y obtuvo la licencia para ejercer, aunque orientó su carrera profesional hacia el manga.\n\nDebutó en 1946 con El diario de Ma-chan y alcanzó notoriedad con La nueva isla del tesoro. Durante las décadas siguientes creó Astro Boy, Kimba y La princesa caballero, obras en las que incorporó técnicas de composición y montaje procedentes del cine. Fundó Mushi Production y participó en el desarrollo de la animación televisiva japonesa con la adaptación de Astro Boy, estrenada en 1963.\n\nSu producción posterior exploró cuestiones médicas, religiosas, políticas y filosóficas mediante títulos como Black Jack, Oda a Kirihito, Buda y Adolf. Entre los reconocimientos de su trayectoria figura el Premio de Manga Shogakukan. Fénix, proyecto que alterna relatos ambientados en diferentes épocas, quedó inconcluso. Falleció el 9 de febrero de 1989 en Tokio, a los 60 años. Sus mangas han continuado publicándose internacionalmente y han dado lugar a adaptaciones cinematográficas y televisivas.",
   "por_donde_empezar": [
     {
-      "titulo": "Bomba! Tezuka",
-      "motivo": "Manga autoconclusivo que permite descubrir la vertiente psicológica y adulta del autor sin iniciar una colección de varios tomos."
+      "titulo": "Astro Boy nº 01/07",
+      "motivo": "El primer volumen de la edición española permite conocer a su personaje más representativo y su manera de abordar la convivencia entre seres humanos y robots mediante la aventura y la ciencia ficción."
     },
     {
       "titulo": "Oda a Kirihito nº 01: 1",
-      "motivo": "Primer volumen de una historia que combina medicina, discriminación y transformación física. Es una entrada a su narrativa para lectores adultos."
+      "motivo": "Primera entrega de un drama médico que aborda la discriminación, la corrupción institucional y los límites de la ética profesional. Representa su producción destinada al público adulto."
     },
     {
-      "titulo": "Astro Boy nº 01/07",
-      "motivo": "Inicio de la colección española de uno de sus personajes más conocidos, un niño robot que protagoniza aventuras de ciencia ficción y plantea cuestiones sobre la convivencia entre humanos y máquinas."
+      "titulo": "Bomba! Tezuka",
+      "motivo": "Una obra independiente de suspense psicológico y elementos sobrenaturales que permite acercarse a su faceta más oscura sin comenzar una colección extensa."
     }
   ],
   "obras": [
+    {
+      "titulo": "El diario de Ma-chan",
+      "anio": 1946,
+      "titulo_original": "Ma-chan no Nikkichō"
+    },
     {
       "titulo": "La nueva isla del tesoro",
       "anio": 1947,
@@ -25,16 +30,18 @@
     },
     {
       "titulo": "Lost World",
-      "anio": 1948
+      "anio": 1948,
+      "titulo_original": "Rosuto Wārudo"
     },
     {
       "titulo": "Metrópolis",
-      "anio": 1949
+      "anio": 1949,
+      "titulo_original": "Metoroporisu"
     },
     {
       "titulo": "Kimba",
       "anio": 1950,
-      "titulo_original": "Jungle Taitei"
+      "titulo_original": "Janguru Taitei"
     },
     {
       "titulo": "Next World",
@@ -44,13 +51,13 @@
     {
       "titulo": "Astro Boy",
       "anio": 1952,
-      "titulo_original": "Tetsuwan Atom",
+      "titulo_original": "Tetsuwan Atomu",
       "saga": "Astro Boy"
     },
     {
       "titulo": "La princesa caballero",
       "anio": 1953,
-      "titulo_original": "Ribbon no Kishi"
+      "titulo_original": "Ribon no Kishi"
     },
     {
       "titulo": "Fénix",
@@ -59,28 +66,43 @@
       "saga": "Fénix"
     },
     {
-      "titulo": "Ambassador Magma",
-      "anio": 1965,
-      "titulo_original": "Magma Taishi"
+      "titulo": "Big X",
+      "anio": 1963,
+      "titulo_original": "Biggu Ekkusu"
     },
     {
-      "titulo": "Vampires",
+      "titulo": "Wonder 3",
+      "anio": 1965,
+      "titulo_original": "W3"
+    },
+    {
+      "titulo": "Vampiros",
       "anio": 1966,
-      "titulo_original": "Vampire"
+      "titulo_original": "Banpaiya"
     },
     {
       "titulo": "Dororo",
       "anio": 1967
     },
     {
-      "titulo": "Devorar la tierra",
-      "anio": 1968,
-      "titulo_original": "Chikyuu wo Nomu"
+      "titulo": "Alabaster",
+      "anio": 1970,
+      "titulo_original": "Arabasuta"
     },
     {
       "titulo": "Bomba! Tezuka",
       "anio": 1970,
       "titulo_original": "Bomba!"
+    },
+    {
+      "titulo": "El libro de los insectos humanos",
+      "anio": 1970,
+      "titulo_original": "Ningen Konchūki"
+    },
+    {
+      "titulo": "La canción de Apolo",
+      "anio": 1970,
+      "titulo_original": "Aporo no Uta"
     },
     {
       "titulo": "Oda a Kirihito",
@@ -91,45 +113,44 @@
     {
       "titulo": "Buda",
       "anio": 1972,
-      "titulo_original": "Buddha",
+      "titulo_original": "Budda",
       "saga": "Buda"
     },
     {
       "titulo": "Black Jack",
       "anio": 1973,
+      "titulo_original": "Burakku Jakku",
       "saga": "Black Jack"
     },
     {
-      "titulo": "The Three-Eyed One",
-      "anio": 1974,
-      "titulo_original": "Mitsume ga Tooru"
+      "titulo": "MW",
+      "anio": 1976,
+      "titulo_original": "Mū"
     },
     {
       "titulo": "Unico",
-      "anio": 1976
+      "anio": 1976,
+      "titulo_original": "Yuniko"
     },
     {
-      "titulo": "Rainbow Parakeet",
+      "titulo": "El árbol que da sombra",
       "anio": 1981,
-      "titulo_original": "Nanairo Inko"
-    },
-    {
-      "titulo": "Prime Rose",
-      "anio": 1982
+      "titulo_original": "Hidamari no Ki"
     },
     {
       "titulo": "Adolf",
       "anio": 1983,
-      "titulo_original": "Adolf ni Tsugu",
-      "saga": "Adolf"
+      "titulo_original": "Adorufu ni Tsugu"
     },
     {
-      "titulo": "Midnight",
-      "anio": 1986
+      "titulo": "Gringo",
+      "anio": 1987,
+      "titulo_original": "Guringo"
     },
     {
       "titulo": "Neo Faust",
-      "anio": 1988
+      "anio": 1988,
+      "titulo_original": "Neo Fausuto"
     }
   ],
   "sagas": [
@@ -153,110 +174,110 @@
       ]
     },
     {
+      "nombre": "Fénix",
+      "libros": [
+        "Fénix: Amanecer",
+        "Fénix: Futuro",
+        "Fénix: Yamato",
+        "Fénix: Universo",
+        "Fénix: Resurrección",
+        "Fénix: Túnica de plumas",
+        "Fénix: Nostalgia",
+        "Fénix: Caos",
+        "Fénix: Vida",
+        "Fénix: Seres extraños",
+        "Fénix: Sol"
+      ]
+    },
+    {
       "nombre": "Buda",
       "libros": [
-        "Buda nº 01/05",
-        "Buda nº 02/05",
-        "Buda nº 03/05",
-        "Buda nº 04/05",
-        "Buda nº 05/05"
+        "Buda 1",
+        "Buda 2",
+        "Buda 3",
+        "Buda 4",
+        "Buda 5",
+        "Buda 6",
+        "Buda 7",
+        "Buda 8"
       ]
     },
     {
       "nombre": "Black Jack",
       "libros": [
-        "Black Jack nº 01/08",
-        "Black Jack nº 02/08",
-        "Black Jack nº 03/08",
-        "Black Jack nº 04/08",
-        "Black Jack nº 05/08",
-        "Black Jack nº 06/08",
-        "Black Jack nº 07/08",
-        "Black Jack nº 08/08"
-      ]
-    },
-    {
-      "nombre": "Fénix",
-      "libros": [
-        "Fénix nº 01/12",
-        "Fénix nº 02/12",
-        "Fénix nº 03/12",
-        "Fénix nº 04/12",
-        "Fénix nº 05/12",
-        "Fénix nº 06/12",
-        "Fénix nº 07/12",
-        "Fénix nº 08/12",
-        "Fénix nº 09/12",
-        "Fénix nº 10/12",
-        "Fénix nº 11/12",
-        "Fénix nº 12/12"
-      ]
-    },
-    {
-      "nombre": "Adolf",
-      "libros": [
-        "Adolf nº 01/05",
-        "Adolf nº 02/05",
-        "Adolf nº 03/05",
-        "Adolf nº 04/05",
-        "Adolf nº 05/05"
+        "Black Jack 1",
+        "Black Jack 2",
+        "Black Jack 3",
+        "Black Jack 4",
+        "Black Jack 5",
+        "Black Jack 6",
+        "Black Jack 7",
+        "Black Jack 8"
       ]
     }
   ],
   "parecidos": [
     {
       "nombre": "Sui Ishida",
-      "motivo": "Su manga Tokyo Ghoul comparte con Oda a Kirihito el interés por las transformaciones corporales, la pérdida de identidad y el rechazo social hacia quienes presentan características no humanas."
+      "motivo": "En Tokyo Ghoul aborda las transformaciones corporales, la exclusión social y los límites de la identidad humana, temas presentes en Oda a Kirihito."
     },
     {
       "nombre": "Guillaume Singelin",
-      "motivo": "Comparte con la vertiente de ciencia ficción de Tezuka el uso de la narrativa gráfica para abordar las relaciones humanas en entornos tecnológicos."
+      "motivo": "Comparte con Tezuka el uso del cómic de ciencia ficción para explorar las consecuencias del progreso tecnológico, la explotación de recursos y los conflictos sociales."
+    },
+    {
+      "nombre": "Ire Yonemoto",
+      "motivo": "En Wild Strawberry combina ciencia ficción, terror biológico y transformaciones humanas, elementos que también aparecen en los mangas de Tezuka sobre enfermedades y monstruosidad."
     }
   ],
   "faq": [
     {
+      "pregunta": "¿Por qué se conoce a Osamu Tezuka como el dios del manga?",
+      "respuesta": "Por su influencia en la consolidación del manga narrativo japonés, la incorporación de recursos cinematográficos a la historieta y su contribución al desarrollo de diferentes géneros y públicos."
+    },
+    {
       "pregunta": "¿Cuál es el manga más conocido de Osamu Tezuka?",
-      "respuesta": "Astro Boy es una de sus creaciones más reconocidas internacionalmente. Comenzó a publicarse en 1952 y su adaptación televisiva de 1963 contribuyó a la expansión de la animación japonesa."
+      "respuesta": "Astro Boy es su creación más reconocida internacionalmente. El manga comenzó a publicarse en 1952 y su adaptación televisiva se estrenó en 1963."
     },
     {
-      "pregunta": "¿En qué orden hay que leer los mangas de Osamu Tezuka?",
-      "respuesta": "No existe un orden general obligatorio porque sus principales historias son independientes. Las colecciones de Astro Boy, Buda, Adolf y Oda a Kirihito pueden seguirse según la numeración de sus respectivos volúmenes."
+      "pregunta": "¿En qué orden hay que leer Oda a Kirihito?",
+      "respuesta": "La edición de Planeta Cómic de 2026 se divide en dos volúmenes. Debe comenzarse por Oda a Kirihito nº 01 y continuar con Oda a Kirihito nº 02."
     },
     {
-      "pregunta": "¿Cuántos tomos tiene Oda a Kirihito de Osamu Tezuka?",
-      "respuesta": "La edición española de Planeta Cómic de 2026 consta de dos tomos. El manga original apareció por entregas en la revista japonesa Big Comic entre 1970 y 1971."
+      "pregunta": "¿Qué mangas de Osamu Tezuka están dirigidos a adultos?",
+      "respuesta": "Oda a Kirihito, MW, Adolf y El libro de los insectos humanos pertenecen a su producción de temática adulta. Abordan cuestiones como la corrupción, la discriminación, la violencia y la identidad."
     },
     {
-      "pregunta": "¿Osamu Tezuka estudió Medicina?",
-      "respuesta": "Sí. Estudió Medicina en la Universidad de Osaka, consiguió la licencia médica y obtuvo el doctorado en 1961. Su formación se refleja especialmente en obras como Black Jack y Oda a Kirihito."
-    },
-    {
-      "pregunta": "¿Por qué siguen publicándose libros de Osamu Tezuka si murió en 1989?",
-      "respuesta": "Las publicaciones actuales corresponden a traducciones, reediciones y recuperaciones de su producción anterior. Bomba!, por ejemplo, apareció originalmente en Japón en 1970 y cuenta con una edición española de Planeta Cómic de 2026."
+      "pregunta": "¿Terminó Osamu Tezuka el manga Fénix?",
+      "respuesta": "No. Fénix quedó inconcluso tras su fallecimiento en 1989. Sus diferentes arcos narrativos exploran la mortalidad, la reencarnación y la búsqueda de la vida eterna."
     }
   ],
   "fuentes": [
     {
-      "titulo": "Tezuka Productions - Company Profile",
-      "url": "https://tezuka.co.jp/en/company/index.html"
+      "titulo": "Tezuka Osamu Official - Profile",
+      "url": "https://tezukaosamu.net/en/about/"
     },
     {
-      "titulo": "Tezuka Productions - Manga and Representative Works",
-      "url": "https://tezuka.co.jp/en/business/manga/index.html"
+      "titulo": "Tezuka Osamu Official - Manga Chronology",
+      "url": "https://tezukaosamu.net/en/manga/chronology.html"
     },
     {
-      "titulo": "Osamu Tezuka - PlanetadeLibros",
+      "titulo": "PlanetadeLibros - Osamu Tezuka",
       "url": "https://www.planetadelibros.com/autor/osamu-tezuka/000027301"
     },
     {
-      "titulo": "Ode to Kirihito - Tezuka Osamu Official",
-      "url": "https://tezukaosamu.net/en/manga/108.html"
+      "titulo": "Norma Editorial - Tokyo Ghoul 01, Sui Ishida",
+      "url": "https://www.normaeditorial.com/ficha/manga/tokyo-ghoul/tokyo-ghoul/tokyo-ghoul-01"
     },
     {
-      "titulo": "Bomba! - Tezuka Osamu Official",
-      "url": "https://tezukaosamu.net/en/manga/458.html"
+      "titulo": "Grafito Editorial - Frontier, Guillaume Singelin",
+      "url": "https://www.grafitoeditorial.com/comic/frontier/"
+    },
+    {
+      "titulo": "Norma Editorial - Wild Strawberry 1, Ire Yonemoto",
+      "url": "https://www.normaeditorial.com/ficha/manga/wild-strawberry/wild-strawberry-1"
     }
   ],
-  "fecha_revision": "2026-12-16",
+  "fecha_revision": "2026-12-21",
   "origen": "chatgpt-web-instant"
 }

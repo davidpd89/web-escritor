@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al misterio que prefieren participar en la resolución de casos criminales en lugar de limitarse a seguir una investigación. Su planteamiento interactivo se aleja de la experiencia de quienes buscan una novela policiaca de lectura convencional.",
+      "texto": "10 casos para descifrar propone The Sherlock Holmes Museum en un Libro interactivo. Quien quiere resolver casos de Sherlock Holmes participando, y no solo seguir una narración, tiene ese planteamiento.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 224 páginas y permite consultar físicamente los casos durante su resolución. Kindle facilita llevar el libro en un dispositivo electrónico y alternar las sesiones de lectura sin transportar el volumen impreso.",
+      "texto": "224 páginas en tapa dura y edición en Kindle ofrece Lunwerg Editores el 20 de mayo de 2026, en castellano. Los asesinatos de Sherlock Holmes: 10 casos para descifrar (Libro interactivo), de The Sherlock Holmes Museum, permite elegir entre el impreso rígido y el digital.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Murdoku: 80 acertijos de lógica y asesinatos: 80 acertijos de lógica y asesinatos (Voces de hoy) multiplica los acertijos hasta 80, frente a los 10 casos de Sherlock Holmes. Misterio en la pastelería del arce rojo (THRILLER) sitúa su misterio en una pastelería, sin el marco interactivo de The Sherlock Holmes Museum.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388259425",
+        "isbn-9791387869380"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0c43c6d237653c69",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

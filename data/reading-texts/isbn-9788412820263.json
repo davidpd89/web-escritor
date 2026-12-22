@@ -4,34 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Félix Alonso Gallardo recoge memoria de prisioneros en los campos de concentración comunistas en AZULES Y ROJOS EN EL GULAG. Se clasifica en historia y alcanza 474 páginas, una extensión larga para seguir esa memoria. Editorial la Biblioteca del Guripa lo publica en castellano.",
+      "texto": "Memoria de los prisioneros en los campos de concentración comunistas resume a quién sigue Félix Alonso Gallardo. AZULES Y ROJOS EN EL GULAG pone esos dos colores frente al escenario del Gulag. Editorial la Biblioteca del Guripa lo publica como historia en 474 páginas.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El Gulag y los campos de concentración comunistas centran el subtítulo, con los prisioneros como sujetos de la memoria. Azules y rojos nombra a los dos bandos reunidos bajo ese mismo encierro. Félix Alonso Gallardo firma un volumen clasificado en historia.",
+      "texto": "Azules, rojos y Gulag son las tres claves del título de Félix Alonso Gallardo. El subtítulo baja a lo concreto: prisioneros, campos de concentración comunistas y memoria de esa experiencia. Las 474 páginas dan espacio a ese relato histórico, no a una síntesis breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial la Biblioteca del Guripa ofrece AZULES Y ROJOS EN EL GULAG en tapa blanda, en castellano y con 474 páginas. La fecha editorial es el 5 de octubre de 2026. No figuran Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Biblioteca del Guripa presenta las 474 páginas en tapa blanda y en castellano, con fecha 2026-10-05. AZULES Y ROJOS EN EL GULAG queda así identificado por editorial, extensión y encuadernación. Es un volumen grueso de Félix Alonso Gallardo sobre prisioneros en campos comunistas.",
       "evidencias": [
         "editorial",
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los campos de concentración de Franco: Sometimiento, torturas y muerte tras las alambradas (No ficción), de Carlos Hernández de Miguel, también trata campos de concentración. Alonso Gallardo se desplaza al Gulag y a prisioneros azules y rojos; Hernández de Miguel nombra a Franco.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466684545"
       ]
     }
   ],

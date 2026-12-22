@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abejas centra este título infantil de Piotr Socha dentro de Libros para los que aman los libros. Sus 76 páginas lo plantean como una lectura breve sobre ese insecto, en castellano y publicada por Ediciones Maeva.",
+      "texto": "Abejas (Libros para los que aman los libros) acerca las abejas a lectores infantiles con un álbum de Piotr Socha. Su extensión de 76 páginas lo sitúa como lectura de consulta breve sobre ese animal concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Maeva Ediciones lo edita en tapa dura con 76 páginas. No constan Kindle ni audiolibro entre los formatos disponibles, así que esta ficha corresponde a esa única encuadernación impresa.",
+      "texto": "Maeva Ediciones lo publica en tapa dura con 76 páginas, fechado el 2016-10-24. Abejas (Libros para los que aman los libros) no figura en tapa blanda ni en Kindle entre los formatos citados.",
       "evidencias": [
         "edicion",
         "numero_paginas",
+        "fecha_publicacion",
+        "titulo",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Árboles (Libros para los que aman los libros), de Piotr Socha, comparte autor y colección con Abejas (Libros para los que aman los libros). La diferencia está en el objeto anunciado en el título: árboles frente a abejas.",
+      "texto": "Árboles (Libros para los que aman los libros) comparte autor, Piotr Socha, y colección con Abejas (Libros para los que aman los libros). La diferencia está en el objeto: árboles en aquel y abejas en este, ambos dentro de Libros para los que aman los libros.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788417108595"
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bed3177a314043d",
+  "fuente_hash": "826171162a34d5ac",
   "origen": "meta-web"
 }

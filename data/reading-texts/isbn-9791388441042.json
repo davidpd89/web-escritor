@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Príncipe valiente 1985-1986 de Cullen Murphy, John Cullen Murphy y busca aventuras en cómic y novela gráfica con entrega anual concreta. No encaja con quien quiere novela en prosa o una serie que empiece desde el origen.",
+      "texto": "Príncipe valiente 1985-1986, de Cullen Murphy y John Cullen Murphy, acota su contenido a 1985-1986 en castellano. Es un cómic de aventuras de 112 páginas ordenado por ese periodo concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo consta solo en Tapa dura, edición de Sin Fronteras con 112 páginas. Esa tapa dura protege mejor las páginas de Príncipe valiente 1985-1986 para conservación y regalo.",
+      "texto": "Sin Fronteras edita Príncipe valiente 1985-1986, de Cullen Murphy y John Cullen Murphy, en tapa dura con 112 páginas. La edición en castellano lleva fecha editorial 2026-09-10. No consta Kindle ni tapa blanda para este volumen.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Príncipe valiente 1983-1984, de Cullen Murphy y John Cullen Murphy, cubre el periodo inmediatamente anterior. Príncipe valiente 1985-1986 continúa esa ordenación cronológica con los mismos autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388074271"
       ]
     }
   ],

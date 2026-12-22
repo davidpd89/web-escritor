@@ -4,34 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 36 páginas en castellano, El motín de las verduras (CHANQUETES) de Olivia López llega desde Babidi-bu Libros con un planteamiento breve. La ficha lo vincula al ámbito infantil y juvenil y, según la editorial, toca referencias de cocina y ensayo.",
+      "texto": "Olivia López pone un motín de verduras en el centro de un título infantil de la serie CHANQUETES. Babidi-bú lo publicó el 2026-10-26 en castellano con 36 páginas. Esa brevedad y el conflicto con las verduras lo orientan a lectura infantil corta sobre comida.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Treinta y seis páginas encuadernadas en tapa dura componen la edición de El motín de las verduras (CHANQUETES) de Olivia López con Babidi-bú. Consta bajo el ISBN 9791388436406 y fecha 2026-10-26 en castellano, sin variante en rústica ni en e-book. Quien busque el título en el catálogo solo encontrará esa opción física.",
+      "texto": "Babidi-bu Libros editó en castellano 36 páginas en tapa dura, con fecha 2026-10-26. No constan tapa blanda ni Kindle de El motín de las verduras (CHANQUETES) de Olivia López. El álbum infantil queda así en esa única presentación rígida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "isbn13",
+        "formatos_disponibles",
         "fecha_publicacion",
-        "idioma",
-        "formatos_disponibles"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corazón de melón: 0 (La mirada de Daniel), de Laura Madrigal Cánovas, comparte el alimento en el título infantil. El motín de las verduras (CHANQUETES), de Olivia López, se diferencia porque las verduras se amotinan, frente al corazón de melón de aquel título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388436246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aca37f046414aec8",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

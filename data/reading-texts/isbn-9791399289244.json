@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jorge Rosito centra Faustino Oro. Descubriendo a un prodigio en el perfil biográfico de un ajedrecista asociado a la ocio y aficiones. Publicado por Editorial la Casa del Ajedrez el 2026-11-16, reúne 192 páginas en castellano.",
+      "texto": "Jorge Rosito presenta Faustino Oro. Descubriendo a un prodigio para lectores de ajedrez interesados en Faustino Oro. Editorial la Casa del Ajedrez respalda ese enfoque en un prodigio concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 192 páginas, Faustino Oro. Descubriendo a un prodigio figura en el catálogo bajo Tapa blanda · Editorial la Casa del Ajedrez. Es la única opción recogida para el ISBN 9791399289244.",
+      "texto": "Faustino Oro. Descubriendo a un prodigio, de Jorge Rosito, sale en Editorial la Casa del Ajedrez en tapa blanda. Tiene 192 páginas en castellano, la misma extensión que Campeones sin corona en la misma casa, y no se ofrece en Kindle ni en tapa dura.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "isbn13",
-        "formatos_disponibles"
+        "idioma",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Campeones sin corona, de Akiba Rubinstein, este título comparte el enfoque sobre figuras del ajedrez, aunque aquí el eje recae en Faustino Oro. A diferencia de C'est Le Dakar: Historias de un periodista en la carrera más dura del mundo, de Mario Galán, el foco no está en el automovilismo.",
+      "texto": "Campeones sin corona, de Akiba Rubinstein, comparte editorial y mirada a figuras del ajedrez, aunque habla de campeones en plural. Best: El rebelde encantador: 02 (Cromos), de Ivano La Montagna, traslada el retrato deportivo a Best.",
       "evidencias": [
         "titulo",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399289237",
-        "isbn-9791370633912"
+        "isbn-9788410435964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5ca84ba979749c90",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

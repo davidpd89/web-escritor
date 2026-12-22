@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de manga josei que siguen misterios con diálogo y deducción, público habitual de Don't Call it Mystery 10 (Josei) de Yumi Tamura. No encaja con quien busca thriller en novela o cómic autoconclusivo, porque es entrega seriada de 192 páginas.",
+      "texto": "Don't Call it Mystery 10 (Josei), de Yumi Tamura, une cómic y novela gráfica con misterio y la etiqueta Josei. El título lo identifica como el n.º 10 y Distrito Manga lo publica con 192 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda en la edición de Distrito Manga, con 192 páginas propias del tomo manga. Al no estar en tapa dura ni en digital dentro de los formatos disponibles, esa edición es la que hay que valorar para colección y transporte.",
+      "texto": "192 páginas en tapa blanda componen Don't Call it Mystery 10 (Josei) en Distrito Manga. Yumi Tamura firma esa entrega en castellano, fechada en 2026-09-17, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "As the Gods will 1 (Shônen): Universo Manga, de Muneyuki Kaneshiro y Akeji Fujimura, comparte manga numerado con Don't Call it Mystery 10 (Josei). Difieren la etiqueta, Shônen frente a Josei, y el número, 1 frente a 10.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410305717"
       ]
     }
   ],

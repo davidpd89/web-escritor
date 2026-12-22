@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela corta de fantasía con trasfondo histórico y protagonistas ligados a brujería y caza, por lo que indica su título La Cierva Blanca y el Cazador de Brujas. No encaja con quien quiere manuales o ensayo histórico sin elementos fantásticos.",
+      "texto": "La Cierva Blanca y el Cazador de Brujas enfrenta en su título a una cierva blanca con un cazador de brujas, en una obra de Arnulfo Ariel Ríos clasificada en fantasía y novela histórica. Con 129 páginas en castellano, es una lectura fantástica breve frente a novelas del género de mayor extensión.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, edición de Ríos Aparicio, Arnulfo Ariel. Con 129 páginas es una lectura breve que cabe en bolso y no exige atril.",
+      "texto": "129 páginas en tapa blanda forman la edición en castellano publicada por Ríos Aparicio, Arnulfo Ariel. La Cierva Blanca y el Cazador de Brujas, de Arnulfo Ariel Ríos, se ofrece solo en ese formato impreso, sin alternativa en Kindle o audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El poder de Lilith, de Antonio Bautista, comparte la presencia de una figura femenina nombrada en el título. En La Cierva Blanca y el Cazador de Brujas el título empareja a esa cierva con un cazador de brujas, marcando el conflicto entre ambos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410908505"
       ]
     }
   ],

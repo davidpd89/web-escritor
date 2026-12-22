@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde al perfil de lectores juveniles atraídos por la ciencia ficción y las tramas con trasfondo filosófico. Quienes prefieran no ficción especializada o relatos breves encontrarán una propuesta distinta en esta obra de 316 páginas.",
+      "texto": "El velo, de Sadira Oren, pertenece a la ciencia ficción juvenil. Su clasificación combina narrativa juvenil y ciencia ficción, por lo que la lectura se sitúa en ese ámbito narrativo y no en el ensayo filosófico, aunque la editorial también lo relaciona con la filosofía.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre tapa blanda y Kindle, la elección depende del uso cotidiano: la edición impresa reúne 316 páginas en castellano para estantería o regalo. El formato Kindle facilita leer en el móvil o en tablet durante desplazamientos.",
+      "texto": "El velo se ofrece en tapa blanda y Kindle. La edición impresa de Aida Sos Ramos tiene 316 páginas en castellano y está firmada por Sadira Oren; Kindle constituye la alternativa digital del mismo título.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte espacio en el catálogo con Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., dentro de la lectura imaginativa. Se diferencia en que El velo es un título unitario según su ficha, mientras que el otro pertenece a una trilogía.",
+      "texto": "Esperanza (Bilogía Sociedades), de Nika Casado, permite comparar El velo con otra obra vinculada a la narrativa de sociedades. La primera se identifica mediante una bilogía, mientras que El velo, de Sadira Oren, se presenta como ciencia ficción juvenil sin una denominación de serie en su título. La diferencia verificable está en esa identificación editorial.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781953540522"
+        "isbn-9788409934836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5e729bd7688fba27",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

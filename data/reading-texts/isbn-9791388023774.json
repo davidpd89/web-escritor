@@ -1,45 +1,55 @@
 {
   "id": "isbn-9791388023774",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bill Milkowski firma Leyendas del Jazz, un recorrido por figuras del jazz que anuncia su título en 272 páginas. Quien busca nombres propios del jazz reunidos en un solo volumen, y no una historia de otro género musical, encuentra aquí ese planteamiento. La edición en castellano es de Blume.",
+      "texto": "Jelly Roll Morton y otras figuras que ampliaron las posibilidades del jazz constituyen el centro de Leyendas del Jazz, de Bill Milkowski. El libro aborda las trayectorias personales y musicales de quienes contribuyeron al desarrollo de este estilo. Se orienta a lectores interesados en la historia del jazz a través de sus intérpretes y creadores.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La improvisación, la libertad creativa y la expresión emocional articulan el enfoque de Leyendas del Jazz. Bill Milkowski relaciona las experiencias de los músicos con su manera de transformar vivencias personales en sonido. La obra contempla también la presencia del humor, la espiritualidad y la memoria en esta tradición musical.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "272 páginas en tapa dura de Blume componen la edición en castellano de Leyendas del Jazz. No consta tapa blanda, Kindle ni audiolibro.",
+      "texto": "Leyendas del Jazz se presenta en tapa dura, con 272 páginas en castellano. Blume publica esta edición de Bill Milkowski bajo el ISBN 9791388023774. La fecha de publicación corresponde al 2026-12-03.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "editorial",
+        "numero_paginas",
         "idioma",
-        "titulo"
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Arte Sonoro: Ser y sonido en el proceso creativo, de Jorge Gómez Aponte, trata el sonido como proceso creativo, frente a las leyendas del jazz de Bill Milkowski. Apocalipsis cine, de Peter Szendy, cambia la música por el cine.",
+      "texto": "Baladas criminales: 50 canciones sobre el mal que nos habita. (NeoPerson Sounds) comparte con Leyendas del Jazz el interés por la música como expresión de experiencias humanas. La obra de Bosco Gil de Gárate, Fernando Ruibal Piai y Susana R. Barcia se centra en canciones relacionadas con el mal y la redención; Bill Milkowski examina las vidas y la creación musical de figuras del jazz, desde Jelly Roll Morton.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789566439059",
-        "isbn-9781304798510"
+        "isbn-9788419509598"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8fcc207bd05afb2c",
-  "origen": "meta-web"
+  "fuente_hash": "2dc3f4683116afd5",
+  "origen": "copilot-web"
 }

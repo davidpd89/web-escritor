@@ -1,46 +1,42 @@
 {
   "id": "isbn-9788409963843",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "This is me: La historia del cromosoma XXY, de Enrique R. Casas, pone ese cromosoma en el centro de una historia personal. Se sitúa entre biografías y memorias y público juvenil, en 210 páginas.",
+      "texto": "This is me: La historia del cromosoma XXY, de Enrique R. Casas, une identidad y cromosoma en el propio título. No es un tratado abstracto sobre XXY: se anuncia como una historia, la suya. Quien busque ese testimonio personal lo reconoce desde la portada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "This is me: La historia del cromosoma XXY, de Enrique R. Casas, se publica en tapa blanda con Enrique Ricardo Casas de Santiago. La edición en castellano tiene 210 páginas y fecha del 12 de diciembre de 2026. Entre los formatos disponibles no aparecen Kindle ni audiolibro.",
+      "texto": "210 páginas en tapa blanda suma Enrique Ricardo Casas de Santiago en castellano. La publicación editorial es del 12 de diciembre de 2026. This is me: La historia del cromosoma XXY queda solo en esa presentación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
         "fecha_publicacion",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Misterio en Abantos: La séptima puerta del infierno (Los Misterios de Maen) comparte autor, Enrique R. Casas, pero anuncia un misterio frente a la historia del cromosoma XXY. Cuando el deporte te abandona (No Ficción) gira en cambio sobre el deporte.",
+      "texto": "Cartas de Amor a mí Misma: Mensajes Compasivos y Conscientes a mis Versiones del Pasado también mira hacia la propia historia. Enrique R. Casas la concreta en el cromosoma XXY, frente a las versiones del pasado de aquel título.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788409949557",
-        "isbn-9788410075238"
+        "isbn-9781300892045"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdc3d60726bb2cdf",
+  "fuente_hash": "1be3599c091a9c19",
   "origen": "meta-web"
 }

@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ayatolá Seyyed Ali Jamenei reúne en TD María Y jesús en las palabras del Líder Supremo un texto de religión y espiritualidad de 180 páginas. Publicado por Mandala Ediciones, se centra en las figuras de María y Jesús.",
+      "texto": "María Y jesús aparecen recogidos en las palabras del Líder Supremo, según el título firmado por Ayatolá Seyyed Ali Jamenei. El enfoque es religioso y se concentra en esas dos figuras.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura define la presentación de TD María Y jesús en las palabras del Líder Supremo en Mandala Ediciones. Consta de 180 páginas en castellano conforme a la edición impresa.",
+      "texto": "Mandala Ediciones publica en tapa dura TD María Y jesús en las palabras del Líder Supremo, fechado el 2026-11-09. Son 180 páginas en castellano y no consta Kindle entre los formatos recogidos.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "titulo",
-        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mujer en el espajo de la gloria y la belleza, de Ayatolá Yavadi Amoli, comparte autoría con título religioso de Ayatolá. Aquí el eje son María Y jesús en las palabras del Líder Supremo, mientras aquel se centra en la mujer, la gloria y la belleza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388385063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e236970efd45135f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -144,7 +144,6 @@ CONTEXTS: tuple[Context, ...] = (
         prefixes=("/recomendaciones/", "/atlas-literario/"), exacts=(),
         links=(
             ("/recomendaciones/", "Catálogo"),
-            ("/recomendaciones/generos/", "Géneros"),
             ("/recomendaciones/autores/", "Autores"),
             ("/recomendaciones/editoriales/", "Editoriales"),
             ("/atlas-literario/", "Atlas literario"),
@@ -160,7 +159,6 @@ CONTEXTS: tuple[Context, ...] = (
         exacts=(),
         links=(
             ("/recomendaciones/", "Catálogo"),
-            ("/recomendaciones/generos/", "Géneros"),
             ("/recomendaciones/autores/", "Autores"),
             ("/recomendaciones/editoriales/", "Editoriales"),
             ("/atlas-literario/", "Atlas literario"),

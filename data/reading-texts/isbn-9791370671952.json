@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan M. Pradas firma este volumen breve de 174 páginas centrado en el vínculo con un perro fallecido. Publicado por Grupo Editorial Círculo Rojo en noviembre de 2026, encaja con lectores que buscan un relato personal y directo sobre esa pérdida.",
+      "texto": "Carta de amor a mi perro muerto, de Juan M. Pradas, adopta forma de carta de amor dirigida a un perro muerto. Grupo Editorial Círculo Rojo lo incluye en biografías y memorias y en tiempo libre, con 174 páginas de relato personal.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Grupo Editorial Círculo Rojo edita Carta de amor a mi perro muerto en castellano con encuadernación de tapa blanda y 174 páginas. Es la única opción recogida en el catálogo para esta obra.",
-      "evidencias": [
-        "editorial",
         "titulo",
-        "idioma",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Las aventuras de lois por el mundo: Un caniche toy negro azabache, de Cati Ferragut comparte el protagonismo canino en el catálogo, pero se apoya en la peripecia de viaje de un caniche toy. Grayson (Vintage Espanol), de Lynne Cox aporta otro testimonio cercano a los animales, aunque centrado en un encuentro marino distinto del homenaje de Juan M. Pradas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Grupo Editorial Círculo Rojo edita Carta de amor a mi perro muerto en tapa blanda y en castellano, con 174 páginas. La carta de Juan M. Pradas solo se ofrece en ese impreso, sin Kindle entre los formatos disponibles.",
       "evidencias": [
-        "afines_catalogo",
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de un hombre que no pudo ser torero: 3 (El hilo invisible), de Juan Diego Madueño Criado, comparte el relato personal en primera persona sugerido por la carta de Juan M. Pradas. Mi vida es el fútbol / Soccer Is My Life, de Raúl Orvañanos, cambia el perro muerto por una vida ligada al fútbol.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9780307279477",
-        "isbn-9791388646089"
+        "isbn-9791399241327",
+        "isbn-9786073868129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "69c92f8b2be268a0",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

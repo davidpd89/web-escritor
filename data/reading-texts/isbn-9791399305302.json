@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La poesía vinculada a Granada entre 1964 y 2026 constituye el contenido de Pasan vencejos: Antología poética de granada (1964-2026). Jenaro Talens Carmona presenta una antología delimitada por ese territorio y un recorrido temporal de varias décadas. La estructura anunciada es la de una selección poética, no la de un poemario identificado con una única fecha.",
+      "texto": "Jenaro Talens Carmona reúne en Pasan vencejos: Antología poética de granada (1964-2026) un arco que va de 1964 a 2026. Quien busque una antología poética ligada a granada encuentra ese marco temporal ya en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pasan vencejos: Antología poética de granada (1964-2026) reúne 176 páginas en tapa blanda. Puerta Granada publica esta edición de Jenaro Talens Carmona en castellano, con fecha del 17 de noviembre de 2026. El volumen conserva en su título el periodo que delimita la antología.",
+      "texto": "Puerta Granada edita Pasan vencejos: Antología poética de granada (1964-2026) en tapa blanda, con 176 páginas. No aparece otro formato junto a esa edición de Jenaro Talens Carmona.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología poética (Contemporánea), de Federico García Lorca, comparte el formato de antología poética, pero se organiza en torno a Federico García Lorca. Pasan vencejos: Antología poética de granada (1964-2026) se delimita por granada y por el periodo 1964-2026.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408216605",
+        "isbn-9788477894421"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "28643dd65339de1f",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

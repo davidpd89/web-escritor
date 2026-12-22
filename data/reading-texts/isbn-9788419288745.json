@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Crews titula su novela Festín de serpientes y coloca esos animales en primer plano. Dirty Works la fecha el 2026-11-11 en castellano. Son 200 páginas, una novela contenida frente a títulos más extensos.",
+      "texto": "Harry Crews aparece como autor único de Festín de serpientes, clasificado en narrativa contemporánea y fechado el 2026-11-11. Quien busque una novela contemporánea breve tiene aquí 200 páginas, sin indicación de serie en el título.",
       "evidencias": [
         "autores",
         "titulo",
-        "editorial",
+        "categorias",
         "fecha_publicacion",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dirty Works lo publica en tapa blanda y también en Kindle. Son 200 páginas en la edición impresa.",
+      "texto": "9788419288745 corresponde a Festín de serpientes, de Harry Crews, en la salida de Dirty Works fechada el 2026-11-11. Consta en tapa blanda y también en Kindle. El impreso en castellano suma 200 páginas dentro de narrativa contemporánea.",
       "evidencias": [
+        "isbn13",
+        "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 4 Pecados capitales, de Manuel Amores Torrijos, esta obra se presenta solo con el título Festín de serpientes y la firma de Harry Crews. Ambas fichas quedan en narrativa contemporánea, sin serie indicada en ninguno de los dos títulos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388477720"
       ]
     }
   ],

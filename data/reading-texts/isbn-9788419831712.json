@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue romance juvenil y quiere continuar la historia de FAR 2. El precio de un sueño: Bilogía F.A.R. 2 (Romántica), de Raquel Tirado. No encaja con quien busca una novela autoconclusiva sin relación con una bilogía, porque el título lo identifica como el n.º 2.",
+      "texto": "La segunda entrega de la bilogía, el título lo identifica como el n.º 2, es FAR 2. El precio de un sueño: Bilogía F.A.R. 2 (Romántica), de Raquel Tirado. Encaja con lectores de romance juvenil que continúan la trama tras el primer volumen, no con quienes buscan una obra autoconclusiva.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 472 páginas se leen cómodas en casa y se prestan; en Kindle se lleva entero en el móvil y permite subrayar. Fandom Books lo publica en ambos soportes, así que la elección depende de si prefieres papel o lectura digital.",
+      "texto": "Fandom Books ofrece FAR 2. El precio de un sueño: Bilogía F.A.R. 2 (Romántica) en Tapa blanda y en Kindle. La edición física suma 472 páginas en castellano con fecha 2026-09-10, mientras que Kindle aporta la alternativa digital.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En contraste con Romeos y Julietos (Romántica), de Michelle Durán: Romeos y Julietos (Romántica), de Michelle Durán., mantiene el registro romántico juvenil pero avanza como continuación de bilogía. Con Traidores y mazmorras (Romántica), de Kristy Boyce: Traidores y mazmorras (Romántica), de Kristy Boyce. comparte etiqueta romántica, aunque se separa del tono de fantasía con mazmorras.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419831538",
+        "isbn-9788419831750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "69576ea09a63b30a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,31 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Give me butterflies mantiene su título en inglés en la edición en castellano de Jillian Meadows. Inlov lo clasifica en romance y la descripción editorial añade ciencia y narrativa contemporánea entre sus ámbitos. Con 432 páginas y sin numeración de serie, plantea una lectura romántica larga y autónoma en apariencia.",
+      "texto": "Give me butterflies, de Jillian Meadows, pertenece al romance contemporáneo. La obra combina la identificación editorial con el romance y la referencia a la ciencia, una particularidad temática que la distingue dentro de las novelas románticas de su entorno.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
         "autores",
-        "editorial",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Inlov es la editorial de la versión en castellano fechada el 4 de marzo de 2026 e identificada como 9788410399235. Se presenta en tapa blanda con 432 páginas de Jillian Meadows. No consta formato digital ni audiolibro entre las opciones disponibles.",
+      "texto": "Inlov presenta Give me butterflies en tapa blanda, con 432 páginas en castellano. La edición de Jillian Meadows está fechada el 2026-03-04 y corresponde al ISBN 9788410399235, que identifica esta publicación.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "sinopsis_editorial",
-        "isbn13",
         "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juego de dos, de Ali Hazelwood, es una lectura afín a Give me butterflies por su vinculación con la narrativa romántica. La diferencia identificable está en el planteamiento anunciado por los títulos: Juego de dos remite a una relación entre dos partes, mientras que Give me butterflies utiliza una expresión asociada a la atracción romántica. Jillian Meadows figura además en una obra que la editorial relaciona con la ciencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387810450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f1365b5f486b4d54",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

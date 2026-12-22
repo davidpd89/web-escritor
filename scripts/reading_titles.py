@@ -73,6 +73,20 @@ TITLE_PART = re.compile(r'^(?:(?:y|o|e|u|ni)\s|(?:contiene|incluye)\b)', re.I)
 DISPLAY_GROUP = re.compile(r'\s*\((?:[^()]|\([^()]*\))*\)\s*$')
 # Edad lectora: su cifra no es un número de serie («a partir de 3 años», «de 6 a 8 años», «0 meses»).
 READER_AGE = re.compile(r'\b(?:a partir de|desde|de)?\s*\d+\s*(?:[-–a]\s*\d+\s*)?(?:años|meses)\b', re.I)
+# ISBN que la fuente pegó al final del título (22/12, 12 fichas): «Gödel, Escher, Bach (Divulgación) - 9788490660690».
+ISBN_FINAL = re.compile(r'\s*[-–:]?\s*97[89]\d{10}\s*$')
+# Número dentro de la colección que Amazon pone delante de ella (22/12, ~4 000 títulos mostrados acababan en «: N»):
+# «La luz que se escapa: 77 (Cadí)», «Rase otra vez: 346 (Las Tres Edades)». Al quitar la colección el número quedaba
+# suelto. Si la colección se nombra en el título es la saga y el número se queda: «Trono de cristal (…): 2 (Trono de
+# cristal)», «Tallaferro: 1 (Tallaferro (Blasco))».
+NUMERO_FINAL = re.compile(r'\s*:\s*\d{1,4}$')
+# Número de tomo repetido por la fuente: «Forgotten temple 05: 5», «Alfa nº 01: 1».
+NUMERO_REPETIDO = re.compile(r'(\d{1,4})\s*:\s*(\d{1,4})$')
+
+
+def _nombra(grupo, titulo):
+    propias = {w for w in key(grupo).split() if len(w) >= 4 and not w.isdigit()}
+    return bool(propias & set(key(titulo).split()))
 
 
 def display_title(title):
@@ -82,6 +96,9 @@ def display_title(title):
     como señal. Se conserva el grupo con número de serie («(Pecados placenteros 2)»), salvo que lleve « | » (campaña),
     y el que continúa el título («(y otros relatos)»). Nunca deja el título vacío y siempre es un prefijo del original."""
     out = title.strip()
+    sin_isbn = ISBN_FINAL.sub('', out)
+    if sum(c.isalpha() for c in sin_isbn) >= 2:
+        out = sin_isbn
     while (m := DISPLAY_GROUP.search(out)):
         inner = out[m.start():].strip()[1:-1].strip()
         rest = out[:m.start()].rstrip(' -–—:.,;')
@@ -89,7 +106,14 @@ def display_title(title):
             break
         if SERIES_NUMBER.search(READER_AGE.sub('', inner)) and '|' not in inner:
             break
+        numero = NUMERO_FINAL.search(out[:m.start()].rstrip())
+        if numero and not _nombra(inner, out[:numero.start()]):
+            sin_numero = out[:numero.start()].rstrip(' -–—:.,;')
+            if sum(c.isalpha() for c in sin_numero) >= 2:
+                rest = sin_numero
         out = rest
+    if (rep := NUMERO_REPETIDO.search(out)) and int(rep.group(1)) == int(rep.group(2)):
+        out = out[:rep.end(1)]
     return out
 
 class ProperWords(dict):

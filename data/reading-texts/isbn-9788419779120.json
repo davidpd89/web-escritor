@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores que buscan una edición de estudio con tapa dura y apoyo tipográfico Comfort Print identifican en Biblia de estudio Matthew Henry Legado cristiano, Tapa dura, Interior a dos colores, con Índice, Comfort Print su referencia. José María de Rus Martínez encabeza el volumen editado por Clie.",
+      "texto": "2240 páginas de Biblia de estudio Matthew Henry Legado cristiano apuntan a quien consulta el texto bíblico con índice y material de estudio. José María de Rus Martínez figura como autor de esta edición de Clie.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
         "editorial"
@@ -13,27 +14,40 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La exégesis bíblica con índice y composición a dos colores define Biblia de estudio Matthew Henry Legado cristiano, Tapa dura, Interior a dos colores, con Índice, Comfort Print. Su extensión de 2240 páginas responde a un uso de consulta prolongada en religión y espiritualidad.",
+      "texto": "Biblia de estudio es la función que anuncia el título, con Matthew Henry y Legado cristiano como referencia de estudio. Interior a dos colores, índice y Comfort Print son las herramientas concretas para localizar pasajes en sus 2240 páginas. José María de Rus Martínez y Clie firman una edición en castellano orientada a consulta continuada del texto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Veintidós mil cuatrocientos no, sino 2240 páginas aparecen registradas en esta ficha de Clie, cuya etiqueta de formato figura como tapa blanda pese a que el título anuncia Tapa dura. No constan ediciones en Kindle ni audiolibro.",
+      "texto": "Clie recoge esta presentación en tapa blanda, aunque el título menciona Tapa dura. Son 2240 páginas en castellano, dato clave antes de elegirla frente a otras encuadernaciones del mismo título.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores (con Índice) Comfort Print comparte autor, índice y dos colores. La diferencia visible está en Leathersoft frente a la tapa blanda recogida aquí, mientras el contenido de estudio mantiene el mismo nombre Matthew Henry.",
+      "evidencias": [
+        "afines_catalogo",
+        "formatos_disponibles",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419779021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c1b46f3d4f80136",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

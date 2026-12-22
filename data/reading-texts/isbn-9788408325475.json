@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 1 dentro de la serie vinculada a Romper el círculo, con Colleen Hoover al frente y 416 páginas en Editorial Planeta. Hopeless. Tocando el cielo: Por la autora de Romper el círculo: 1 se asocia a Romance y Narrativa juvenil. Su edición figura en castellano dentro de este catálogo.",
+      "texto": "Colleen Hoover abre con Hopeless. Tocando el cielo una secuencia identificada en el título con el número 1. Son 416 páginas de romance juvenil vinculadas a Romper el círculo por la mención de autoría.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "editorial",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato consignado para este volumen de 416 páginas en castellano. Editorial Planeta publica esta edición con el ISBN 9788408325475. No se listan ediciones en tapa dura ni digitales en el catálogo.",
+      "texto": "Editorial Planeta publica Hopeless. Tocando el cielo: Por la autora de Romper el círculo: 1 en tapa blanda. La edición suma 416 páginas y no registra Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "titulo",
         "editorial",
-        "isbn13"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Layla: Por la autora de Romper el círculo, de Colleen Hoover, comparte la referencia a Romper el círculo, pero no lleva el número 1 de Hopeless. Tocando el cielo. Primer amor (Heart Bones) (Bestseller), también de Colleen Hoover, nombra un primer amor frente al cielo del título principal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408319375",
+        "isbn-9788408319733"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6644215ed64ba3c4",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

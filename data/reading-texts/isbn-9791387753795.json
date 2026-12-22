@@ -4,33 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Páramos negros (Narrativa), de Ignacio Martín Verona, se presenta como narrativa contemporánea con componente de misterio. Sus 214 páginas lo sitúan como una novela breve dentro de ese registro.",
+      "texto": "Páramos negros (Narrativa), de Ignacio Martín Verona, se sitúa entre la narrativa contemporánea y el misterio según su clasificación editorial. El título introduce una referencia a páramos oscuros, mientras que la identificación como Narrativa sitúa la obra dentro de la ficción literaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Eolas Ediciones fechó el 2026-03-23 Páramos negros (Narrativa), de Ignacio Martín Verona, únicamente en tapa blanda y en castellano. Son 214 páginas con ISBN 9791387753795, una extensión breve para narrativa contemporánea con misterio. Kindle y audiolibro no aparecen entre las opciones, así que la elección se reduce a ese impreso concreto.",
+      "texto": "Eolas Ediciones presenta Páramos negros (Narrativa) en tapa blanda, con 214 páginas en castellano. La edición de Ignacio Martín Verona está fechada el 2026-03-23 y se identifica mediante el ISBN 9791387753795.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
         "titulo",
         "autores",
+        "editorial",
         "formatos_disponibles",
-        "idioma",
         "numero_paginas",
-        "isbn13",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anomal (Narrativa), de Blanca Morel, comparte con Páramos negros (Narrativa) la identificación editorial como Narrativa. La diferencia visible está en sus títulos: Anomal introduce una referencia a lo anómalo, mientras que Páramos negros remite a un paisaje oscuro. Ignacio Martín Verona aparece además vinculado editorialmente con el misterio.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "926d93f20f346872",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,41 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Españoles, en plural, y excesivos definen el enfoque de Españoles excesivos, de Julián Moreiro Prieto. Sus 336 páginas se mueven entre biografías y memorias e historia, para quien prefiere varias figuras españolas reunidas antes que la vida de una sola persona. Dragón Colección lo publica en castellano.",
+      "texto": "Siete figuras históricas españolas protagonizan Españoles excesivos, de Julián Moreiro Prieto. El libro se orienta a lectores adultos interesados en biografías de personajes que destacaron por sus decisiones extremas, desde Álvar Núñez Cabeza de Vaca hasta José Millán Astray, pasando por Francisco Javier de Balmis y Aurora Rodríguez Carballeira.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las ambiciones personales y sus consecuencias históricas conectan las siete biografías reunidas por Julián Moreiro Prieto. El I Duque de Lerma representa el poder cortesano; Francisco Javier de Balmis, la expansión de la vacunación contra la viruela; y el XII Duque de Osuna, el despilfarro aristocrático. El enfoque combina episodios documentados de sus vidas con una narración de carácter histórico.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dragón Colección publica Españoles excesivos en tapa blanda, con 336 páginas en castellano. Ese impreso es el único formato disponible.",
+      "texto": "Españoles excesivos reúne sus siete perfiles biográficos en 336 páginas encuadernadas en tapa blanda. Dragón Colección publica esta edición en castellano de Julián Moreiro Prieto, identificada con el ISBN 9791399137743.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Concepción Arenal: La caminante y su sombra (Españoles Eminentes) se centra en Concepción Arenal. Españoles excesivos amplía el foco a varios españoles, según indica su título en plural.",
+      "texto": "Cada loco con su Historia: Reyes a dieta, monjas con espada, panaderos salvadores y otros extraordinarios personajes de la historia universal (No ficción), de María Dabán, comparte con Españoles excesivos el interés por personajes históricos de conductas poco habituales. María Dabán reúne figuras de la historia universal; Julián Moreiro Prieto selecciona siete personajes españoles, entre ellos Sor Patrocinio, Aurora Rodríguez Carballeira y José Millán Astray.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788430619283"
+        "isbn-9788466673686"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94c14f45be1d6f2f",
-  "origen": "meta-web"
+  "fuente_hash": "8813725a5e381c22",
+  "origen": "copilot-web"
 }

@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Magimagen, de Lucie Albon, pertenece al ámbito infantil y se presenta como libro de cartón. Su extensión breve lo sitúa entre las primeras lecturas manipulables, con Editorial Kókinos como sello.",
+      "texto": "Magimagen, de Lucie Albon, está clasificado en infantil y juvenil y se presenta como libro de cartón de Editorial Kókinos. Esa combinación de cartón y 24 páginas lo sitúa en los primeros libros infantiles. Está editado en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "categorias",
         "edicion",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Magimagen llega en castellano como libro de cartón de Editorial Kókinos, con 24 páginas y tapa dura. Lucie Albon firma esta edición fechada el 18 de marzo de 2026. Esos 24 folios de cartón definen el objeto completo, sin una versión en tapa blanda entre los formatos disponibles.",
+      "texto": "Editorial Kókinos lo edita como libro de cartón, con 24 páginas, recogido en tapa dura entre los formatos disponibles. Esa combinación marca una edición breve y resistente en su soporte.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Libro sonoro (Hervé Tullet), de Hervé Tullet, comparte el juego visual y material para niños pequeños. Magimagen se presenta como libro de cartón de Lucie Albon, mientras aquel título destaca los sonidos creados con la voz de Hervé Tullet.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "autores",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387686529"
       ]
     }
   ],

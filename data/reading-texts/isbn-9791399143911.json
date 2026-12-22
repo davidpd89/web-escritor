@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un chico islandés da título y protagonista a la novela juvenil de Jordi Pujolà, de 316 páginas. Ediciones Camelot la incluye en narrativa contemporánea y novela juvenil, con ilustración artística. El origen islandés del chico es el rasgo distintivo frente a otras novelas juveniles del catálogo.",
+      "texto": "Jordi Pujolà firma El chico islandés como novela de Literatura Juvenil, con 316 páginas. Quien busca narrativa juvenil con un chico islandés como referente del título puede partir de esa identificación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Camelot lo publica como libro de bolsillo en tapa blanda, con 316 páginas y fecha de 12 de junio de 2026. Jordi Pujolà no tiene Kindle ni audiolibro para El chico islandés. La presentación en castellano es únicamente ese ejemplar impreso.",
+      "texto": "Ediciones Camelot lo cataloga como libro de bolsillo y tapa blanda: El chico islandés, de Jordi Pujolà, suma 316 páginas en castellano. La edición del 12 de junio de 2026 lleva ISBN 9791399143911 y no añade Kindle ni audiolibro a los formatos disponibles.",
       "evidencias": [
         "editorial",
         "edicion",
         "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "21 Relatos contra el acoso escolar: 276 (Gran Angular) reúne relatos contra el acoso escolar, según su título, frente a la novela juvenil de Jordi Pujolà. Ambos se dirigen al ámbito juvenil, pero uno se anuncia como 21 relatos y el otro como El chico islandés.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491074564"
       ]
     }
   ],

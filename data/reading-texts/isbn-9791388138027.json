@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388138027",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Textos para la historia del español XVIII: Archivo Municipal de El Escorial (Fuentes Documentales: Documentos de Lingüística), de Pedro Sánchez-Prieto Borja, Delfina Vázquez Balonga, encaja con quien investiga cómo se escribía el español en el siglo XVIII desde documentos de archivo. No encaja con quien busca ensayo de opinión actual, porque ofrece textos del Archivo Municipal de El Escorial para trabajo filológico.",
+      "texto": "Pedro Sánchez-Prieto Borja y Delfina Vázquez Balonga reúnen Textos para la historia del español XVIII procedentes del Archivo Municipal de El Escorial. La serie Fuentes Documentales: Documentos de Lingüística sitúa la obra en el trabajo con fuentes para estudiar la historia del español.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,18 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Textos para la historia del español XVIII: Archivo Municipal de El Escorial (Fuentes Documentales: Documentos de Lingüística), de Pedro Sánchez-Prieto Borja, Delfina Vázquez Balonga, está disponible en Tapa blanda. Con 284 páginas, la edición en tapa blanda de Editorial Universidad de Alcalá resulta práctica para tener a mano en mesa y para marcar pasajes.",
+      "texto": "284 páginas en tapa blanda reúnen los Textos para la historia del español XVIII del Archivo Municipal de El Escorial, editados por Editorial Universidad de Alcalá. Pedro Sánchez-Prieto Borja y Delfina Vázquez Balonga firman un volumen en castellano de la serie Fuentes Documentales: Documentos de Lingüística, disponible solo en ese formato impreso.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Discurso y medioambiente (Lingüística), de Antonio Miguel Bañón Hernández, también se mueve en la lingüística, pero pone el foco en discurso y medioambiente. Textos para la historia del español XVIII trabaja en cambio con documentos del Archivo Municipal de El Escorial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341503"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4f6369ddfd4b575",
+  "fuente_hash": "c990faed5a3d4208",
   "origen": "meta-web"
 }

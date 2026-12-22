@@ -4,33 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen a Brian K. Vaughan y Niko Henrichon y buscan un thriller en viñetas. No encaja con quien espera una novela solo de texto, porque la obra está editada en tapa blanda como cómic de 344 páginas.",
+      "texto": "Brian K. Vaughan y Niko Henrichon firman Espectadores (Thriller), una novela gráfica de 344 páginas. Planeta Cómic la clasifica en cómic y novela gráfica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "formato_edicion",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda, con 344 páginas en edición de Planeta Cómic. Ese volumen permite llevar la historia completa en un solo tomo y pasar las páginas con comodidad durante la lectura continuada.",
+      "texto": "344 páginas en tapa blanda es la edición impresa de Planeta Cómic. Espectadores (Thriller) también consta en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Los leones de Bagdad (DC Pocket), de Brian K. Vaughan, comparte autor y formato de cómic, aunque uno parte de Misterio y thriller y el otro no. Con Saga Integral nº 01: 1 (Ciencia ficción), de Brian K. Vaughan, Fiona Staples, coincide en la autoría de Vaughan, pero se diferencia en el equipo artístico y en el enfoque de thriller de Espectadores.",
+      "texto": "Los leones de Bagdad (DC Pocket), de Brian K. Vaughan, comparte autor con Espectadores (Thriller). Saga Integral nº 01: 1 (Ciencia ficción), de Brian K. Vaughan y Fiona Staples, se anuncia como ciencia ficción, frente al thriller que indica el título de Espectadores (Thriller).",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788410134317",
@@ -40,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0b09c6858a80696",
+  "fuente_hash": "d62b6569ce7ac917",
   "origen": "meta-web"
 }

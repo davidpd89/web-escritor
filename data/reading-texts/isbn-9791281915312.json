@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inmaculada Gómez titula Eleva tu vida: Un salto cuántico hacia tu mayor potencial, donde salto cuántico y mayor potencial son el reclamo literal. The Boss Books lo incluye en autoayuda y lo fecha el 2026-05-27. Son 170 páginas en castellano, una extensión breve frente a ese objetivo anunciado en el subtítulo.",
+      "texto": "Eleva tu vida: Un salto cuántico hacia tu mayor potencial, de Inmaculada Gómez, se centra en el desarrollo personal y la búsqueda del propio potencial. Su planteamiento pertenece al ámbito de la autoayuda y sitúa la mejora personal como asunto principal, tal como indica el subtítulo.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "170 páginas tiene la edición de The Boss Books en tapa blanda. Kindle figura además entre los formatos disponibles.",
+      "texto": "The Boss Books ofrece Eleva tu vida: Un salto cuántico hacia tu mayor potencial en tapa blanda y Kindle. La edición impresa tiene 170 páginas y está publicada en castellano; Kindle constituye la alternativa digital del mismo título.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "75 amaneceres y un despertar: Un viaje íntimo hacia ti para volver a encontrate comparte con Eleva tu vida: Un salto cuántico hacia tu mayor potencial el interés por la transformación personal. El título de Cristina Gómez Fernández plantea ese proceso como un reencuentro con uno mismo, mientras que Inmaculada Gómez lo presenta como un avance hacia el propio potencial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410484863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1d86397c35fc6833",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

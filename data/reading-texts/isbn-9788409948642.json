@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Planteado como pregunta incómoda, ¿Y si los peores ganan? de Irene Ostrander encaja con lectores de ensayo dispuestos a examinar tesis provocadoras. Sus 241 páginas proponen un desarrollo argumentativo de extensión media, alejado de la crónica o el relato. El título marca un problema moral y social que exige atención sostenida.",
+      "texto": "¿Y si los peores ganan?, de Irene Ostrander, se presenta como un ensayo para lectores adultos interesados en textos de reflexión. El título plantea una pregunta sobre la posibilidad de que prevalezcan los peores, mientras que su clasificación editorial lo sitúa en la no ficción ensayística.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda de 241 páginas y en Kindle, la edición vinculada a José Luis García Mont cubre tanto el soporte físico como el electrónico. El ejemplar impreso responde a la edición en castellano fechada el 2026-11-13. No se registra versión en tapa dura ni en audiolibro.",
+      "texto": "¿Y si los peores ganan? se ofrece en tapa blanda y Kindle. La versión impresa, publicada por José Luis García Mont, tiene 241 páginas en castellano y lleva el ISBN 9788409948642; Kindle constituye la alternativa digital del mismo título de Irene Ostrander.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
         "idioma",
-        "fecha_publicacion"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra la conciencia social (Serie ENDEBATE), de Anónimo García, comparte con ¿Y si los peores ganan?, de Irene Ostrander, un planteamiento que invita a cuestionar ideas sobre la sociedad. La diferencia visible está en el enfoque anunciado: Contra la conciencia social señala expresamente la conciencia social, mientras que ¿Y si los peores ganan? formula una pregunta sobre quién termina imponiéndose.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387904128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f951413c43c9a634",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

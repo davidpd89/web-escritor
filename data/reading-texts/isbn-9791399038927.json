@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un silencio visible: 57 lleva el 57 en el propio título y la firma de Mariano Antolín Rato en narrativa contemporánea. Con 208 páginas publicadas por Pez de Plata en 2025, se sitúa en una extensión media, lejos del relato mínimo y de la novela extensa.",
+      "texto": "Un silencio visible: 57, de Mariano Antolín Rato, pertenece a la narrativa contemporánea. El título plantea una relación entre silencio y visibilidad como motivo literario. Pez de Plata publica esta obra en castellano, dentro de una orientación dirigida a lectores de ficción contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "9791399038927 corresponde a la tapa blanda de Pez de Plata para Un silencio visible: 57. El ejemplar en castellano suma 208 páginas y la oferta se cierra ahí, sin Kindle ni audiolibro registrados.",
+      "texto": "Un silencio visible: 57 tiene 208 páginas y encuadernación en tapa blanda. Pez de Plata publica esta edición de Mariano Antolín Rato en castellano. Su fecha editorial es 2025-10-27 y el título incorpora la identificación 57.",
       "evidencias": [
-        "isbn13",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "titulo",
         "idioma",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El derrotero del silencio, de Adrià Nierga, comparte con Un silencio visible: 57 el uso del silencio como motivo central del título. La diferencia está en la imagen elegida: Adrià Nierga lo relaciona con un derrotero, mientras que Mariano Antolín Rato plantea la paradoja de hacerlo visible. Un silencio visible pertenece a la narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388282256"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4f48b0350a0d1eb1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cornucopia de aforismos: Breviario de Diego Moldes (Análisis y crítica) reúne una propuesta de pensamiento expresado mediante aforismos. La combinación de breviario y escritura aforística interesa a lectores adultos que buscan reflexiones breves, dentro de una obra clasificada como filosofía y ensayo.",
+      "texto": "Aforismos reunidos como breviario componen Cornucopia de aforismos: Breviario de Diego Moldes (Análisis y crítica). Diego Moldes plantea así una lectura fragmentaria dentro de Análisis y crítica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cornucopia de aforismos: Breviario de Diego Moldes (Análisis y crítica) tiene 104 páginas en tapa blanda. Guillermo Escolar Editor publica esta edición de Diego Moldes en castellano, con fecha de publicación de marzo de 2026.",
+      "texto": "104 páginas en tapa blanda reúne Guillermo Escolar Editor para Diego Moldes, en castellano y con fecha 2026-03-25. El ISBN 9791387789558 corresponde a Cornucopia de aforismos: Breviario de Diego Moldes (Análisis y crítica). No aparecen Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "autores",
         "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antropología de las formas políticas de Occidente (Análisis y crítica), de Fernando Oliván López, comparte colección con Cornucopia de aforismos: Breviario de Diego Moldes (Análisis y crítica). Uno anuncia formas políticas de Occidente y el otro reúne aforismos en forma de breviario.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417134266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d50d517a67969c64",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

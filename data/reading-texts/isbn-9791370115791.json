@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "554 páginas sitúan la Ley General Tributaria y Reglamentos entre los volúmenes extensos de S.L. Editorial Colex. Quien busca la ley con sus reglamentos de desarrollo los tiene reunidos aquí.",
+      "texto": "La Ley General Tributaria y Reglamentos de S.L. Editorial Colex se dirige a adultos que trabajan o estudian normativa tributaria. El contenido reúne la ley y sus reglamentos de desarrollo, por lo que permite consultar conjuntamente disposiciones legales y reglamentarias de esta materia.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Ley General Tributaria y Reglamentos reúne la ley con reglamentos de desarrollo en un texto legal basico de 554 páginas. S.L. Editorial Colex añade concordancias, modificaciones resaltadas e índice analítico para recorrer ese conjunto tributario. La edición en castellano lleva fecha 2025-01-01 e ISBN 9791370115791.",
+      "texto": "La recopilación integra la Ley General Tributaria y reglamentos de desarrollo, acompañados de concordancias y modificaciones resaltadas. El índice analítico permite buscar materias concretas, mientras que las concordancias ayudan a relacionar disposiciones. Su organización combina normativa tributaria e instrumentos de localización.",
+      "evidencias": [
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 554 páginas de Ley General Tributaria y Reglamentos forman un volumen de tapa blanda publicado por Colex. La edición está escrita en castellano, tiene fecha de enero de 2025 y corresponde al ISBN 9791370115791. Esta referencia reúne la ley tributaria y sus reglamentos en un único libro.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "autores",
-        "sinopsis_editorial",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
         "fecha_publicacion",
         "isbn13"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "554 páginas hacen de esta tapa blanda de Colex un volumen extenso, con ISBN 9791370115791. S.L. Editorial Colex lo publica en castellano el 2025-01-01 bajo el título Ley General Tributaria y Reglamentos. No constan tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Legislación administrativa: Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico) comparte con Ley General Tributaria y Reglamentos las concordancias, los cambios destacados y el índice analítico. La primera recopila legislación administrativa, mientras que la segunda concentra su contenido en la Ley General Tributaria y sus reglamentos de desarrollo.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "isbn13",
-        "autores",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370116019",
+        "isbn-9791370115500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e99c789724968a2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

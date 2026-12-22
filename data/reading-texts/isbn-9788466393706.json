@@ -4,60 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emilia del Valle protagoniza una novela para lectores adultos interesados en mujeres que desafían las convenciones sociales de su época. Su trayectoria comienza con la escritura bajo identidad masculina y continúa con el periodismo, mientras intenta aclarar sus vínculos familiares con Chile.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La guerra civil chilena de 1891 convierte el trabajo periodístico de Emilia del Valle en una actividad peligrosa. Isabel Allende entrelaza los reportajes sobre el conflicto político, la relación con Eric Whelan y la investigación sobre el padre de Emilia, con una trama que combina acontecimientos históricos y conflictos personales.",
+      "texto": "Emilia del Valle crece en San Francisco desde 1866, hija de una monja irlandesa abandonada por un aristócrata chileno. A los diecisiete años firma novelas de aventuras con pseudónimo masculino antes de pasar al periodismo, según cuenta Isabel Allende.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Amor, guerra, periodismo y aventura se cruzan cuando Emilia viaja a Chile con Eric Whelan como corresponsal. El conflicto en torno al presidente Balmaceda convive con la búsqueda de su padre y de sus vínculos con la familia Del Valle.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados identifican esta edición limitada de Mi nombre es Emilia del Valle dentro de la campaña especial de Penguin Bolsillo. Publicada el 19 de noviembre de 2026, corresponde al ISBN 9788466393706 y presenta el texto en castellano.",
+      "texto": "Penguin Bolsillo publica Mi nombre es Emilia del Valle (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) en tapa dura. Los cantos tintados distinguen esta presentación de las demás versiones citadas en los formatos.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "idioma"
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mi nombre es Emilia del Valle puede elegirse en tapa dura, tapa blanda, Kindle o audiolibro. La versión de tapa dura de Penguin Bolsillo tiene 368 páginas; Kindle ofrece lectura digital y el audiolibro permite escuchar la narración. La tapa blanda constituye otra opción impresa de la novela de Isabel Allende.",
+      "texto": "368 páginas tiene el volumen en tapa dura con cantos tintados. Constan además tapa blanda, Kindle y audiolibro, tres alternativas sin esa presentación limitada de Penguin Bolsillo.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "autores",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hija de la fortuna (Best Seller | Ficción) pertenece a la misma saga familiar que Mi nombre es Emilia del Valle, una narración que abarca distintas generaciones y más de cien años. La novela de Emilia concreta su conflicto en el periodismo durante la guerra civil chilena de 1891 y en la búsqueda de su padre. Estuche La casa de los espíritus | Mi nombre es Emilia del Valle (Best Seller | Ficción) reúne dos títulos de esa saga, mientras que esta edición contiene únicamente la historia de Emilia.",
+      "texto": "Hija de la fortuna (Best Seller | Ficción) forma parte, junto a Mi nombre es Emilia del Valle, de una saga familiar de más de cien años citada por Isabel Allende. Aquí el eje concreto es Emilia, corresponsal en Chile durante la guerra civil de 1891, y su encuentro con la familia Del Valle.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466381161",
-        "isbn-9788466360685",
-        "isbn-9788466367912"
+        "isbn-9788466360685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fc91a2635e0ba640",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

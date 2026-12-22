@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pilar Sanabria Cañete reúne cuatro décadas de poemas en Columpios para el volcán: Antología (1985-2025) (Lorca), una selección cronológica que abarca de 1985 a 2025. Encaja con quienes siguen la trayectoria poética de esta autora en Editorial Berenice y buscan un recorrido amplio por su obra. El volumen reúne 272 páginas centradas en su producción lírica.",
+      "texto": "Pilar Sanabria Cañete reúne en Columpios para el volcán: Antología (1985-2025) (Lorca) poemas de ese arco de años. La referencia a Lorca forma parte del propio título de la antología.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Berenice publica esta antología en Tapa blanda con 272 páginas y también cuenta con edición en Kindle. Quienes prefieran el soporte impreso tienen la edición fechada el 22 de septiembre de 2026 con ISBN 9791387811617. La versión digital ofrece alternativa en el ecosistema Kindle sin modificar el recuento de páginas impreso.",
+      "texto": "Editorial Berenice ofrece tapa blanda y Kindle para Columpios para el volcán: Antología (1985-2025) (Lorca). El impreso suma 272 páginas; el audiolibro no figura entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología poética (Contemporánea), de Federico García Lorca, comparte forma antológica y la referencia a Lorca con Columpios para el volcán: Antología (1985-2025) (Lorca). La autoría cambia: Federico García Lorca frente a Pilar Sanabria Cañete, cuyo volumen abarca 1985-2025.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408216605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "70a87de7fb380679",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

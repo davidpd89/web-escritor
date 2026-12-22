@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791387905972",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cuaderno de Marina B. Journal encaja con quien quiere un soporte en castellano con consignas para escribir a mano y crear textos propios. Quien busque una novela ya terminada o un manual universitario de teoría narrativa no lo encontrará aquí.",
+      "texto": "Cuaderno de escritura creativa, de Marina B. Journal, propone crear e imaginar a partir de las palabras propias en un volumen de No ficción de Roca Editorial. Sus 240 páginas y su clasificación en ocio y aficiones lo orientan a quien quiere practicar escritura creativa.",
       "evidencias": [
+        "titulo",
         "autores",
-        "idioma",
-        "categorias",
-        "formato_edicion"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda y tiene 240 páginas, por lo que se rellena escribiendo directamente sobre el papel. La edición de Roca Editorial en tapa blanda resulta más práctica que la pantalla para completar ejercicios y tenerlo a mano.",
+      "texto": "Roca Editorial lo edita en tapa blanda, con 240 páginas. Cuaderno de escritura creativa consta solo en ese formato impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agenda de Diario para estoicos (Ed. limitada 2027): 366 días de escritura y reflexión sobre el arte de vivir, de Ryan Holiday y Stephen Hanselman, ordena la escritura por días. Marina B. Journal orienta su cuaderno a la escritura creativa, a crear e imaginar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410121591"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c2a3cb6b90c3a2e",
+  "fuente_hash": "4cc9846064513fff",
   "origen": "meta-web"
 }

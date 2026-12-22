@@ -821,7 +821,8 @@ const readingOffers = (() => {
         list.prepend(...sequence);
         if (focused && document.activeElement !== focused) focused.focus({preventScroll: true});
       }
-      const shown = ordered.filter(label => !label.hidden), limit = heads.length ? (live.size < 2 ? 6 : 3 * live.size) : k === 'genero' ? 6 : 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
+      // «Tipo de libro» nunca se pliega (David, 22/12): «Ver todas» escondía tipos; la lista entera va con scroll.
+      const shown = ordered.filter(label => !label.hidden), limit = k === 'grupo' ? Infinity : heads.length ? (live.size < 2 ? 6 : 3 * live.size) : k === 'genero' ? 6 : 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
       let more = group.querySelector('[data-facet-more]');
       if (shown.length > limit && !more) {
         more = document.createElement('button'); more.type = 'button'; more.className = 'catalogue-facet__more'; more.dataset.facetMore = '';

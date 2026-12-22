@@ -4,37 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una jovenzuela que desea contraer matrimonio protagoniza Magdalena, de Emilia Batista. Tras lograrlo aparecen los desafíos de su nueva realidad, contados en una novela corta de 78 páginas.",
+      "texto": "Quien busque una ficción breve centrada en el matrimonio y sus consecuencias domésticas encontrará en Magdalena una historia contenida de 78 páginas. Firmada por Emilia Batista, sigue el tránsito de una protagonista que cumple su deseo de casarse y afronta una nueva etapa.",
       "evidencias": [
-        "sinopsis_editorial",
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Magdalena, de Emilia Batista, se anuncia como novela corta centrada en una joven cuyo deseo principal es contraer matrimonio. El interés no está en una saga ni en múltiples tramas: una vez alcanzado ese sueño, la historia se desplaza a los desafíos que impone su nueva realidad. Por tanto, el contraste entre lo imaginado antes de casarse y lo vivido después sostiene la lectura completa.",
+      "texto": "Una novela corta de giro íntimo marca la propuesta de este libro, lejos de desarrollos corales extensos. El conflicto gira en torno al contraste entre el anhelo previo a la boda y los retos que surgen una vez consumada.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bod - Books On Demand ofrece Magdalena en tapa blanda y en Kindle. El impreso tiene 78 páginas en castellano.",
+      "texto": "Bod - Books On Demand ofrece Magdalena en tapa blanda y en Kindle, con 78 páginas en la edición impresa en castellano. Elegir el formato electrónico evita esperar envío físico, mientras que el papel mantiene la edición de 2026-11-09.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Al servicio del rey - Dolor de amor: 92 (Ómnibus Harlequin Internacional), de Margaret Moore, Juliet Landon, que responde a un ómnibus de romance histórico, Magdalena concentra su trama en una novela corta de 78 páginas sobre la vida tras la boda. Con Moheeb en el aparcamiento, de Clara Lodewick, coincide en la brevedad del catálogo, pero sin compartir el foco matrimonial.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419393760",
+        "isbn-9791370170455"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "843cf5f959854c46",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

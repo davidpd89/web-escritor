@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El idiota (13/20) encaja con lectores de literatura clásica que desean dedicar varias sesiones de lectura a una misma obra. Sus 1000 páginas se alejan de las preferencias de quienes buscan una narración breve que puedan terminar en poco tiempo.",
+      "texto": "El idiota (13/20), de Fiódor Dostoyevski, ofrece una lectura extensa de narrativa clásica para adultos. Sus 1000 páginas sitúan esta publicación de Alianza Editorial entre los volúmenes de mayor extensión del lote, con una dedicación lectora distinta de la que requieren las obras breves del mismo autor.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación rígida para conservar y releer un volumen de 1000 páginas. Kindle permite llevar la obra en un dispositivo electrónico sin cargar con el ejemplar físico. El audiolibro ofrece la posibilidad de escucharla durante desplazamientos o repartir la lectura en sesiones de escucha.",
+      "texto": "El idiota (13/20) puede elegirse en tapa dura, Kindle o audiolibro. La edición de Alianza Editorial tiene 1000 páginas en tapa dura, mientras las otras opciones ofrecen respectivamente lectura electrónica y una versión sonora de la obra de Fiódor Dostoyevski.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El idiota (13/20) comparte autoría con El doble y El pequeño héroe, dos obras de Fiódor Dostoyevski. El doble centra su argumento en un funcionario solitario e inseguro. El pequeño héroe adopta la perspectiva narrativa de las experiencias infantiles en una finca aristocrática y, por su condición de relato, ofrece una alternativa a la lectura de un volumen de 1000 páginas.",
+      "texto": "El jugador (El libro de bolsillo - Bibliotecas de autor - Biblioteca Dostoyevski), de Fiódor Dostoyevski, comparte con El idiota (13/20) su pertenencia a la narrativa clásica del autor. El jugador concentra su conflicto en la adicción a la ruleta, mientras El idiota se presenta en una edición de 1000 páginas que plantea una lectura considerablemente más extensa.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
+        "categorias",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388472152",
-        "isbn-9791388472176"
+        "isbn-9788416827855",
+        "isbn-9791370093723"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "70a86cb5af488725",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

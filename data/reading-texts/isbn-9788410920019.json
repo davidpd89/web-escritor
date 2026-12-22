@@ -4,44 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "KAI-07: Veinte minutos: 1, de Kaazu, se clasifica como ciencia ficción y el título lo identifica como el n.º 1. Bod - Books On Demand lo publica en castellano con fecha 2026-12-08. El código KAI-07 y los veinte minutos del enunciado marcan su punto de partida.",
+      "texto": "Haruto Mori debe conciliar su aspiración de pilotar ORIGIN con el cuidado de su hija Mei. KAI-07: Veinte minutos: 1 está planteada como una novela ilustrada de ciencia ficción para lectores interesados en robots gigantes, amenazas tecnológicas y conflictos familiares. El título la identifica con el número 1.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "ORIGIN es una máquina de setenta metros destinada a proteger una ciudad. Haruto Mori participa en su mantenimiento y recibe la posibilidad de prepararse como piloto, pero una señal desconocida anticipa un peligro para el equipo. La historia combina acción tecnológica con la promesa de Haruto de recoger a Mei y con la importancia de los veinte minutos anunciados en el título.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "158 páginas componen KAI-07: Veinte minutos: 1, de Kaazu, en tapa dura de Bod - Books On Demand. Es el único formato registrado, sin tapa blanda, Kindle ni audiolibro. La edición en castellano lleva fecha 2026-12-08.",
+      "texto": "Las 158 páginas de KAI-07: Veinte minutos: 1 se presentan en tapa dura. Bod - Books On Demand publica esta edición en castellano, identificada con el ISBN 9788410920019. El volumen contiene una novela ilustrada de ciencia ficción escrita por Kaazu.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "autores",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
+        "editorial",
         "idioma",
-        "fecha_publicacion"
+        "isbn13",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "2.350, ¡El año del contacto!, de Carlos García Barbé, pone una fecha futura y un contacto en el título. KAI-07: Veinte minutos: 1, de Kaazu, pone en cambio un código y veinte minutos.",
+      "texto": "DIECISIETE. Corazón de robot comparte con KAI-07: Veinte minutos: 1 el protagonismo de máquinas y su relación con cuestiones humanas. La obra de Elisabeth Kamakawiwoole presenta a Diecisiete buscando una humanidad desaparecida, mientras que Kaazu sigue a Haruto Mori, encargado del mantenimiento de ORIGIN y dividido entre su aspiración de pilotarlo y sus responsabilidades con Mei.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789560809582"
+        "isbn-9788419514875"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8482c9ad5f4fcd20",
-  "origen": "meta-web"
+  "fuente_hash": "b1708452a9710df0",
+  "origen": "copilot-web"
 }

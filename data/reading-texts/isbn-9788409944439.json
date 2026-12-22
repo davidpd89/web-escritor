@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kant y la existencia como contorno volcado al azar centran La X de Kant o de la existencia como contorno volcado al azar, de S. Talker. Son 532 páginas de filosofía y religión y espiritualidad.",
+      "texto": "S. Talker parte de Kant en La X de Kant o de la existencia como contorno volcado al azar. Se clasifica en filosofía y religión y espiritualidad, con la existencia como asunto declarado.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Francisco Pestaña Lopez publica las 532 páginas en tapa blanda. No hay Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "532 páginas alcanza la tapa blanda de Francisco Pestaña Lopez para La X de Kant o de la existencia como contorno volcado al azar. S. Talker se lee en castellano solo en ese volumen extenso. Kindle y audiolibro no están entre los formatos.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El nuevo Dios: La inteligencia artificial y la búsqueda humana del sentido también cruza pensamiento y búsqueda de sentido, pero desde la inteligencia artificial. Hermetismo y ciencia: 11 (Colección Aleteo de Mercurio) se orienta al hermetismo, frente al Kant del título La X de Kant o de la existencia como contorno volcado al azar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425453816",
+        "isbn-9788417231651"
       ]
     }
   ],

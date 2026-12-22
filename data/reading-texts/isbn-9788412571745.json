@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan fantasía y aventuras en una novela de Akwaeke Emezi de 236 páginas. No encaja con quien busque una novela realista para adultos, porque la obra se sitúa en la fantasía juvenil.",
+      "texto": "Mascota, de Akwaeke Emezi, pertenece a la narrativa juvenil y combina fantasía con ciencia ficción. La clasificación editorial también la relaciona con las aventuras y la narrativa contemporánea, por lo que reúne distintas vertientes narrativas. Es una obra de 236 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Mascota, de Akwaeke Emezi, ofrece 236 páginas en la edición de Crononauta, un tamaño manejable para lectores jóvenes que leen en ratos cortos. En Kindle se lleva entera en el móvil y permite retomar la lectura donde se dejó, útil para leer en el transporte o fuera de casa.",
+      "texto": "Mascota puede adquirirse en tapa blanda o Kindle. La edición impresa de Crononauta contiene 236 páginas en castellano y fue publicada el 2022-09-15. Kindle es la alternativa digital recogida para la obra de Akwaeke Emezi.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., comparte fantasía y aventuras para lectores jóvenes. Se diferencia en que Mascota, de Akwaeke Emezi, es una novela independiente de 236 páginas, mientras el otro título forma parte de una trilogía.",
+      "texto": "Mytikas y el abismo de la esfera (La trilogía de las esferas) permite comparar Mascota con otra propuesta de fantasía. La diferencia identificable está en su presentación: el título de Mar M. G. señala su pertenencia a una trilogía, mientras que Mascota, de Akwaeke Emezi, combina fantasía y ciencia ficción dentro de la narrativa juvenil.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9781953540522"
+        "isbn-9781958053690"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5ba9c597d56c4a1b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

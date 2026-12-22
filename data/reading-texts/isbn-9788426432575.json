@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores adultos interesados en la memoria familiar, las relaciones entre padres e hijos y la historia europea del siglo XX. Anne Berest reconstruye su ascendencia paterna mediante documentos personales y acontecimientos históricos. No se centra en una intriga criminal ni en una historia de aventuras, sino en comprender el pasado de una familia.",
+      "texto": "Adultos que siguen a Anne Berest tras La postal encuentran aquí la enfermedad de su padre Pierre como punto de partida. La búsqueda se dirige al linaje bretón y a Saint-Pol-de-Léon, en Finistère.",
       "evidencias": [
         "edad_recomendada",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El linaje de Pierre combina investigación familiar y reconstrucción histórica a partir de cuatro cuadernos de memorias. La enfermedad del padre de Anne Berest desencadena una búsqueda sobre varias generaciones de su familia bretona. El relato enlaza experiencias personales con acontecimientos del siglo XX, desde las luchas campesinas hasta mayo del 68.",
+      "texto": "Cuatro cuadernos escolares de Eugène sostienen la investigación de Anne Berest sobre tres generaciones. El recorrido pasa por La Bretonne, la ocupación alemana, Brest y mayo del 68.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda con solapas reúne 448 páginas publicadas por Lumen en castellano. Permite conservar en papel una narración que recorre varias generaciones y distintos periodos históricos. Kindle ofrece una alternativa digital para seguir la investigación familiar desde un lector electrónico o un dispositivo móvil.",
+      "texto": "Lumen publica 448 páginas en tapa blanda con solapas. Kindle acompaña a ese impreso de Anne Berest.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
         "editorial",
-        "idioma",
+        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una familia moderna, de Julia Navarro, presenta a Martha y Thomas como familia moderna. El linaje de Pierre reconstruye a Pierre y Eugène en Saint-Pol-de-Léon, en Finistère, a lo largo del siglo XX con cuadernos escolares.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788401033797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "106bd6712aa07ce2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

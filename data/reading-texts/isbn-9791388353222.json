@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio Vallejo, sociólogo que no ha podido ejercer por la decadencia de su profesión ante la IA, se gana la vida con trabajos manuales. Quien busca ficción sobre mundo virtual y rechazo de lo no analógico encontrará ese personaje.",
+      "texto": "Antonio Vallejo, sociólogo que no ha podido ejercer, centra la investigación de Edgar Borges sobre el mundo virtual. Su recelo ante lo no analógico y sus trabajos manuales definen al personaje.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Edgar Borges adopta la voz de Antonio Vallejo para mirar la vida humana frente a lo virtual. Sus amigos lo ven receloso ante lo no analógico, y ese recelo ordena el arranque de La trampa.",
+      "texto": "Vallejo desconfía de lo digital mientras la IA erosiona su oficio de sociólogo y lo empuja a empleos manuales. Edgar Borges adopta su voz para examinar cómo cambia lo humano ante el entorno virtual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "292 páginas en tapa blanda suma La trampa, de Edgar Borges, en RIL Editores. La novela de Antonio Vallejo y el mundo virtual consta solo en papel en castellano, sin otra versión consignada.",
+      "texto": "RIL Editores edita en castellano las 292 páginas de Edgar Borges, fechadas el 2026-10-28. La trampa consta únicamente en tapa blanda. Kindle y audiolibro no aparecen como alternativas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
+        "autores",
+        "fecha_publicacion",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los asesinatos del tarot: Un thriller intenso que combina investigación rigurosa y simbolismo, con el tarot como hilo conductor. (Ficción) organiza su investigación alrededor del tarot. La trampa investiga el mundo virtual a través de Antonio Vallejo y la IA.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399138603"
       ]
     }
   ],

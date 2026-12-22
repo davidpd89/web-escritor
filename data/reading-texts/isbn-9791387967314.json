@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De las sombras me encargo yo: 3007 (Territorios), de Anna Mallamo, pertenece a la narrativa contemporánea en castellano. La obra aparece vinculada a Territorios y cuenta con 304 páginas, por lo que su identificación editorial permite situarla dentro de esa línea narrativa.",
+      "texto": "Anna Mallamo encabeza De las sombras me encargo yo: 3007 (Territorios) con una afirmación en primera persona. Quien lee narrativa contemporánea tiene aquí una novela de 304 páginas dentro de Territorios.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De las sombras me encargo yo: 3007 (Territorios) puede elegirse en tapa blanda o Kindle. La edición impresa de Ned Ediciones tiene 304 páginas y corresponde al ISBN 9791387967314; Kindle ofrece la alternativa de lectura digital de esta obra de Anna Mallamo.",
+      "texto": "Kindle acompaña a la tapa blanda en De las sombras me encargo yo: 3007 (Territorios), de Anna Mallamo. Ned Ediciones publica el impreso en castellano con 304 páginas y fecha 2026-09-29. Territorios y el número 3007 forman parte del título completo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Evangelio esquizofrénico (Escalones), de Bohumil Hrabal, comparte el espacio de la narrativa con el libro de Anna Mallamo. Difieren en la colección indicada, Escalones frente a Territorios, y en la imagen de las sombras del título de Mallamo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "isbn13",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494888113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "34ab7fbde32b99f0",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

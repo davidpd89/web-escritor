@@ -1,37 +1,47 @@
 {
   "id": "isbn-9788410545007",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personal de laboratorio y clínicos que quieren entender mecanismos, fisiopatología y autoanticuerpos de la autoinmunidad en la práctica diaria. No encaja con quien busca memorias personales o ensayo divulgativo sin base biomédica, porque el título apunta a procesos inmunológicos y su aplicación clínica.",
+      "texto": "El equipo encabezado por Alicia Hita Ruiz y Cristina Guirao Blázquez dirige este manual de 54 páginas a especialistas que estudian respuestas inmunes alteradas y anticuerpos propios en consulta. Monsalvez2007 publica el volumen en castellano bajo el ISBN 9788410545007.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura únicamente en Tapa blanda, con 54 páginas. Ese formato permite subrayar esquemas de fisiopatología y llevarlo entre consultas, sin necesidad de versión digital o sonora.",
+      "texto": "Monsalvez2007 S.l. edita Autoinmunidad: Mecanismos, Fisiopatología y Autoanticuerpos en la práctica clínica en tapa blanda con 54 páginas. El catálogo no registra otras encuadernaciones para este ISBN.",
       "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Disruptores endocrinos comparte autores como Moisés Ruiz Mendieta y Alicia Hita Ruiz y la mirada de laboratorio, pero aquel trata disruptores y este autoinmunidad. Frente a Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico coincide en diagnóstico desde el laboratorio clínico, pero aquel se centra en neoplasias mieloproliferativas y este en autoanticuerpos.",
+      "texto": "Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico, de Isabel Nieto Chacón y el mismo equipo, mantiene el foco en el laboratorio clínico, mientras este volumen prioriza mecanismos y autoanticuerpos. Genética clínica del cáncer hereditario, de Mireia García López y coautores, desplaza la consulta técnica hacia la genética oncológica.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410544970",
-        "isbn-9788410544925"
+        "isbn-9788410544925",
+        "isbn-9788410544956"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31616907dae62798",
-  "origen": "meta-web"
+  "fuente_hash": "bd02a3201aaa7d6f",
+  "origen": "gemini-web"
 }

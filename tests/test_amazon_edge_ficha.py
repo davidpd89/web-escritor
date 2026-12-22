@@ -178,3 +178,59 @@ class LectorSinScroll(unittest.TestCase):
         self.assertTrue(enviados)
         self.assertNotIn('mouseWheel', enviados)
         self.assertFalse(hasattr(amazon_edge.Lector, 'humano'))
+
+
+class LectorAbrirTest(unittest.TestCase):
+    """22/12: un timeout de websocket al abrir mató el bucle del lector de listados; ahora sale como OSError."""
+
+    def test_fallo_no_oserror_al_abrir_sale_como_oserror_y_cierra_la_pestana(self):
+        import types
+        import amazon_edge
+        # CI no instala websocket-client (solo lo usa el lector local): módulo falso con lo que toca abrir().
+        websocket = types.ModuleType('websocket')
+        websocket.WebSocketTimeoutException = type('WebSocketTimeoutException', (Exception,), {})
+        websocket.create_connection = lambda *a, **k: None
+        llamadas = []
+
+        def falso_json(path, method='GET'):
+            llamadas.append(path)
+            return {'id': 'T1', 'webSocketDebuggerUrl': 'ws://127.0.0.1:1/x'}
+
+        lector = amazon_edge.Lector()
+        with mock.patch.dict(sys.modules, {'websocket': websocket}), \
+                mock.patch.object(amazon_edge, 'lanzar_edge'), mock.patch.object(amazon_edge, '_json', falso_json), \
+                mock.patch.object(websocket, 'create_connection', side_effect=websocket.WebSocketTimeoutException('lento')):
+            with self.assertRaises(OSError):
+                lector.abrir()
+        self.assertIsNone(lector.ws)
+        self.assertIsNone(lector.tab)
+        self.assertIn('/json/close/T1', llamadas)
+
+
+class EdgeColgadoTest(unittest.TestCase):
+    """22/12: Edge con el puerto abierto y sin responder; cada arranque se entregaba a la instancia colgada."""
+
+    def test_sin_respuesta_cierra_el_perfil_antes_de_lanzar_y_con_respuesta_no(self):
+        import amazon_edge
+        with mock.patch.object(amazon_edge, 'edge_vivo', side_effect=[False, True]), \
+                mock.patch.object(amazon_edge, 'cerrar_perfil_colgado') as cerrar, \
+                mock.patch.object(amazon_edge.subprocess, 'Popen'), mock.patch.object(amazon_edge.time, 'sleep'):
+            amazon_edge.lanzar_edge()
+        cerrar.assert_called_once()
+        with mock.patch.object(amazon_edge, 'edge_vivo', return_value=True), \
+                mock.patch.object(amazon_edge, 'cerrar_perfil_colgado') as cerrar:
+            amazon_edge.lanzar_edge()
+        cerrar.assert_not_called()
+
+    def test_el_filtro_toma_el_perfil_exacto_con_o_sin_comillas(self):
+        import re
+        import amazon_edge
+        with mock.patch.object(amazon_edge, 'PERFIL', Path(r'C:\Users\x\AppData\Local\edge-amazon')):
+            patron = re.search(r"-match '(.+)' \}", amazon_edge.procesos_del_perfil()).group(1)
+        si = [r'msedge.exe --user-data-dir=C:\Users\x\AppData\Local\edge-amazon --no-first-run',
+              r'msedge.exe --type=renderer --user-data-dir="C:\Users\x\AppData\Local\edge-amazon" --js-flags',
+              r'msedge.exe --user-data-dir=C:\Users\x\AppData\Local\edge-amazon']
+        no = [r'msedge.exe --user-data-dir=C:\Users\x\AppData\Local\edge-amazon-listados --no-first-run',
+              r'msedge.exe --user-data-dir="C:\Users\x\AppData\Local\edge-amazon-lector" --gpu']
+        self.assertTrue(all(re.search(patron, c) for c in si))
+        self.assertFalse(any(re.search(patron, c) for c in no))

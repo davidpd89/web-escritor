@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo e historia interesados en el nacimiento de un estándar llamado Msx. Con 312 páginas, no es una lectura para quien busque ficción o un texto breve de divulgación general.",
+      "texto": "Msx: El nacimiento del primer estándar, de Jordi Orte, se centra en el origen de Msx y su presentación como primer estándar. Su clasificación combina historia y ensayo, por lo que interesa a lectores que buscan una aproximación histórica a ese desarrollo. Dolmen Games publica la obra en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, un formato pensado para conservar y consultar sus 312 páginas en casa. Para llevarlo a diario resulta menos práctico que una edición ligera, porque el volumen es extenso.",
+      "texto": "Msx: El nacimiento del primer estándar cuenta con 312 páginas y encuadernación en tapa dura. Dolmen Games publica esta edición de Jordi Orte en castellano. Su fecha editorial es 2025-10-30.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Globalistas: El fin de los imperios y el nacimiento del neoliberalismo (Ensayo), de Quinn Slobodian, comparte con Msx: El nacimiento del primer estándar el interés por explicar el origen de un fenómeno desde una perspectiva histórica. La diferencia está en el objeto estudiado: Quinn Slobodian aborda el neoliberalismo y los imperios, mientras que Jordi Orte se centra en el nacimiento de Msx como estándar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412135497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e4111c7db1b10273",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

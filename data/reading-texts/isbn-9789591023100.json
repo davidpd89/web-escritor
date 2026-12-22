@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A la entrada de la noche - At night´s door, de Lázaro Castillo, presenta el título en castellano y en inglés. Son 108 páginas de poesía en Letras Cubanas, con la noche como imagen central del título.",
+      "texto": "A la entrada de la noche - At night´s door, de Lázaro Castillo, pertenece a la poesía y presenta la noche como referencia central de su título. La combinación de español e inglés en el nombre de la obra añade una dimensión lingüística a su presentación. El volumen contiene 108 páginas y se sitúa entre las lecturas poéticas para adultos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "108 páginas en tapa blanda es el impreso de Letras Cubanas para Lázaro Castillo. También hay Kindle, de modo que A la entrada de la noche - At night´s door puede leerse en papel o en digital.",
+      "texto": "A la entrada de la noche - At night´s door ofrece tapa blanda y Kindle. La edición impresa de Letras Cubanas contiene 108 páginas en castellano y lleva fecha de publicación del 2025-05-23. Kindle figura como alternativa digital para el mismo poemario de Lázaro Castillo.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
         "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "autores",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A la noche, de Ugo Foscolo, comparte la noche del título, pero no la doble titulación de Lázaro Castillo. Al silencio de la noche: Y otros poemas, de Emiliano Martín, anuncia otros poemas junto al poema principal.",
+      "texto": "Al silencio de la noche: Y otros poemas, de Emiliano Martín, comparte con A la entrada de la noche - At night´s door la presencia de la noche como motivo poético. La diferencia está en el enfoque anunciado: Emiliano Martín relaciona la noche con el silencio y presenta otros poemas, mientras que Lázaro Castillo utiliza la imagen de la entrada de la noche y un título en español e inglés.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791370332082",
         "isbn-9781300719113"
       ]
     }
@@ -41,5 +43,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "34df474c3f03fda4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

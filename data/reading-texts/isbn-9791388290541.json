@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El pecado I: Mea culpa, de Abel Verdugo Segura, se presenta como ficción contemporánea bajo un título que relaciona el pecado con la admisión de culpa. El título lo identifica como el n.º I, aunque esa numeración no determina por sí misma una continuidad argumental. La referencia a Mea culpa sitúa la responsabilidad personal como motivo reconocible de la obra.",
+      "texto": "Abel Verdugo Segura titula El pecado I: Mea culpa una narrativa contemporánea de 222 páginas. El I del título y el Mea culpa marcan el punto de partida de la obra.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Platero Editorial publica El pecado I: Mea culpa en tapa blanda, con 222 páginas. La edición en castellano de Abel Verdugo Segura lleva el ISBN 9791388290541. El volumen conserva la numeración I como parte de su título.",
+      "texto": "Platero Ediciones registra El pecado I: Mea culpa como Tapa blanda · Platero Ediciones, con 222 páginas en castellano e ISBN 9791388290541. No hay Kindle ni audiolibro para esta primera parte de Abel Verdugo Segura.",
       "evidencias": [
+        "edicion",
         "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
         "idioma",
-        "isbn13"
+        "isbn13",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa de los diamantes, de Esther de los Reyes, figura como afín de El pecado I: Mea culpa. Frente a la casa y los diamantes de ese título, Abel Verdugo Segura pone el pecado y el Mea culpa en el centro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388290534"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "13d02b0b24abb1df",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

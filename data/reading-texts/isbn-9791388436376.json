@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Martín y la gota mágica (OCHO SURICATOS) pone a Martín en el centro de una aventura infantil firmada por Ariadna Rodríguez Collmalivern. Sus 100 páginas marcan una lectura breve dentro de OCHO SURICATOS, con la gota mágica como elemento que da título al relato.",
+      "texto": "Martín protagoniza Martín y la gota mágica (OCHO SURICATOS), de Ariadna Rodríguez Collmalivern, para público infantil. La colección OCHO SURICATOS y sus 100 páginas marcan una historia más extensa que un álbum breve.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Martín y la gota mágica (OCHO SURICATOS), de Ariadna Rodríguez Collmalivern, sale en Babidi-bu Libros en tapa blanda y en castellano. Sus 100 páginas lo sitúan como lectura infantil y juvenil de capítulo largo dentro de OCHO SURICATOS, no como álbum breve. Entre los formatos disponibles solo figura esa tapa blanda, sin Kindle ni tapa dura para elegir.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Babidi-bu Libros publica Martín y la gota mágica (OCHO SURICATOS) en tapa blanda, sin otra opción entre los formatos recogidos. Son 100 páginas en castellano, con fecha de publicación del 2026-11-30.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Detective Flory en el misterio de los juegos perdidos (WOOOBOOKS) comparte el planteamiento de misterio infantil, mientras que Martín y la gota mágica (OCHO SURICATOS) se anuncia desde un objeto mágico y no desde unos juegos perdidos. También puede ponerse junto a Los Once 10. El brazalete dorado (Superhéroes Roberto Santiago), aunque ese título remite a un equipo y a un brazalete dorado.",
+      "texto": "Manuel, el veraz: 0 (DIEZ SURICATOS), de Alfredo García Gregorio, se acerca por la colección de suricatos y por centrarse en un personaje con nombre propio. Los once melones: Y el rey de los mandones, de Maria Jimenez Rodriguez, sustituye la gota mágica de Martín por melones y un rey.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388436581",
-        "isbn-9788408311072"
+        "isbn-9791388050688",
+        "isbn-9788409958153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12a535bacafb5aff",
+  "fuente_hash": "167145184d452ae8",
   "origen": "meta-web"
 }

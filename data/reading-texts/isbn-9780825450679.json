@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elizabeth George firma Biblia de Una Chica Conforme Al Corazón de Dios (a Girl After God's Own Heart Bible), dirigida a una chica en el propio título. Es una Biblia para público juvenil, no un ensayo sobre religión.",
+      "texto": "Elizabeth George firma Biblia de Una Chica Conforme Al Corazón de Dios (a Girl After God's Own Heart Bible), pensada para lectoras jóvenes. Sus 1632 páginas indican una Biblia completa, no una selección breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Portavoz la edita en tapa dura con 1632 páginas. No figuran otros formatos para esta edición en castellano.",
+      "texto": "1632 páginas en tapa dura y en castellano forman la Biblia de Elizabeth George publicada por Portavoz el 16 de marzo de 2027. Su extensión corresponde a una Biblia completa y no existe opción en Kindle ni audiolibro.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblia Católica Biblia de Jerusalén Latinoamericana símil piel rosada / Spanish Catholic Jerusalem Bible, Pink Leathersoft es otra Biblia en castellano, identificada como católica y de Jerusalén. La de Elizabeth George se presenta para una chica conforme al corazón de Dios.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798890989536"
       ]
     }
   ],

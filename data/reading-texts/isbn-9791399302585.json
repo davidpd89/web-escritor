@@ -4,33 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María Antonia García de León firma Las negritas de Antonieta dentro del catálogo de Ondina Ediciones, una propuesta centrada en la narrativa contemporánea. Sus 232 páginas mantienen el foco en una lectura breve y directa sin añadir más datos de trama o personajes.",
+      "texto": "Antonieta da nombre a Las negritas de Antonieta, de María Antonia García de León. Ondina Ediciones lo sitúa en narrativa contemporánea, con una extensión de 232 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ondina Ediciones edita Las negritas de Antonieta en castellano con 232 páginas y encuadernación en tapa blanda, con fecha del 2026-12-09. El catálogo identifica el ejemplar bajo el ISBN 9791399302585 y dentro de Narrativa contemporánea, sin constar versiones electrónicas ni de audio.",
+      "texto": "232 páginas en tapa blanda forman la edición de Ondina Ediciones. Es el formato recogido para Las negritas de Antonieta en castellano.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "titulo",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion",
-        "fecha_publicacion",
-        "isbn13",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alto perfil, de Esperanza García Aguilar, comparte estante de narrativa contemporánea en el catálogo. La diferencia inmediata está en la firma y el título: María Antonia García de León centra el suyo en Antonieta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388226533"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f5fdf373af979370",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

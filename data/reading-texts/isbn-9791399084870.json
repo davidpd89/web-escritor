@@ -4,34 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Prohibido pintar, de Luisa L. Lidenbrock, se clasifica en arte y diseño y también en derecho, una doble ubicación que marca su planteamiento sobre pintar. Ediciones Fatcap lo publica en castellano con 270 páginas. La fecha editorial registrada es 2026-04-30.",
+      "texto": "Prohibido pintar, de Luisa L. Lidenbrock, se sitúa en el ámbito del arte y el diseño, con una clasificación adicional relacionada con el derecho. El título introduce una prohibición vinculada a la pintura, lo que delimita su asunto alrededor de la actividad artística y sus posibles restricciones. Ediciones Fatcap publica la obra dentro de arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "editorial",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Fatcap ofrece Prohibido pintar, ISBN 9791399084870, solo en tapa blanda, sin Kindle ni audiolibro entre los formatos disponibles. Luisa L. Lidenbrock firma las 270 páginas de esta edición en castellano. Su registro editorial data de 2026-04-30.",
+      "texto": "Las 270 páginas de Prohibido pintar se publican en tapa blanda. Ediciones Fatcap edita esta obra de Luisa L. Lidenbrock en castellano, con fecha editorial 2026-04-30. El volumen corresponde al ISBN 9791399084870.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "isbn13",
-        "formatos_disponibles",
-        "autores",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
         "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La adquisición de bienes culturales en España: Tipologías, exportación, normativa y mercado, de Patricia Labrador Ballestero, comparte con Prohibido pintar el cruce entre actividad artística y cuestiones jurídicas. El primer título delimita su estudio a la adquisición, exportación y regulación de bienes culturales en España, mientras Luisa L. Lidenbrock plantea desde el título una prohibición relacionada con pintar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388205576"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "527ae5e4b0ddb1cd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

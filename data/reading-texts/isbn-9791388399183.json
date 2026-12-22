@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chanel Miller firma Tengo un nombre (edición Bolsillo), un volumen de 400 páginas de Blackie Books. El título en primera persona marca el tono de memoria personal.",
+      "texto": "Chanel Miller firma Tengo un nombre en una edición Bolsillo clasificada en biografías y memorias. Sus 400 páginas corresponden a un relato personal adulto, presentado por Blackie Books.",
       "evidencias": [
         "autores",
         "titulo",
+        "categorias",
         "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Blackie Books registra el 2027-01-20, en castellano, 400 páginas en tapa dura de Chanel Miller. Tengo un nombre (edición Bolsillo) incluye edición Bolsillo en el título, aunque el formato disponible que consta es tapa dura. No figuran tapa blanda, Kindle ni audiolibro para este volumen.",
+      "texto": "Blackie Books lo anuncia como edición Bolsillo, en castellano y tapa dura, con 400 páginas. Esa combinación es la presentación indicada para Tengo un nombre.",
       "evidencias": [
         "editorial",
-        "fecha_publicacion",
+        "titulo",
         "idioma",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuanta más gente se muere, más ganas de vivir tengo (Biografías y Memorias), de Maruja Torres, comparte el terreno de las memorias, con la muerte en primer plano del título. Quiero estar despierto cuando muera: Diario de un genocidio, de Atef Abu Saif, se presenta como diario, mientras que Chanel Miller titula su libro Tengo un nombre.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388279140",
+        "isbn-9791387748302"
       ]
     }
   ],

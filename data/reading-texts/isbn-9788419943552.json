@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La poesía de Edgardo Dobry en De tilos que sueñan con Catalina de Médici: 69 (ποίησις [poíesis]) se dirige a lectores de verso breve con referencias históricas. Publicado el 15 de octubre de 2026 por Libros de la Resistencia, el volumen reúne 76 páginas en castellano. Su alcance es más específico que el de una antología general por el peso de su título y cifra.",
+      "texto": "Catalina de Médici y los tilos del título sitúan la lectura de Edgardo Dobry en un terreno poético de referencias históricas y naturales. El volumen suma 76 páginas y lleva el número 69 junto a ποίησις [poíesis].",
       "evidencias": [
         "titulo",
         "autores",
-        "fecha_publicacion",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda, con 76 páginas bajo el sello Libros de la Resistencia. La ficha recoge la mención Tapa blanda · Libros de la Resistencia y el ISBN 9788419943552. No se listan ediciones en tapa dura, formato electrónico ni audiolibro.",
+      "texto": "Libros de la Resistencia publica De tilos que sueñan con Catalina de Médici: 69 (ποίησις [poíesis]) en tapa blanda. Son 76 páginas en castellano, sin otra versión entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "edicion",
-        "isbn13"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agonía Desmedida, de Masako Satake Torena, comparte el espacio breve del título poético, pero su imagen central es la agonía frente a los tilos y Catalina de Médici de Edgardo Dobry. Antología poética (Contemporánea), de Federico García Lorca, se presenta como antología, mientras este libro reúne una obra firmada por un solo autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789945964004",
+        "isbn-9788408216605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d14faf582a7fcdb5",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

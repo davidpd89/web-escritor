@@ -4,44 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mario Guerra plantea en Esto no es amor / This Is Not Love un texto bilingüe en el título que cruza Desarrollo personal y Psicología. Penguin Random House Grupo Editorial lo publicó en castellano el 2026-10-20 para lectores interesados en esos marcos temáticos.",
+      "texto": "Esto no es amor / This Is Not Love, de Mario Guerra, niega desde el título que una relación sea amor. Penguin Random House Grupo Editorial lo sitúa en desarrollo personal y psicología, con 328 páginas. El problema anunciado es distinguir amor de lo que no lo es.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Penguin Random House Grupo Editorial publica Esto no es amor / This Is Not Love en una única edición de Tapa blanda con 328 páginas. El registro en castellano aparece fechado el 2026-10-20 y no figura en Kindle ni en audiolibro. El ejemplar queda identificado con el ISBN 9786073874441.",
+      "texto": "Mario Guerra se publica con Penguin Random House Grupo Editorial en tapa blanda, Kindle y audiolibro. Esto no es amor / This Is Not Love tiene 328 páginas en papel y fecha del 2026-10-20. La elección es entre leer esas páginas o escuchar la versión en audiolibro.",
       "evidencias": [
-        "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion",
+        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Amar sin perdernos / Loving Without Losing Ourselves, de Nilda Chiaraviglio, este libro se acerca a los vínculos afectivos desde un enfoque psicológico, aunque conserva el título dual con inglés. Frente a Educación emocional en 20 lecciones / Emotional Education in 20 Lessons, de Efraín Bartolomé, no se apoya en una estructura declarada de lecciones.",
+      "texto": "Amar sin perdernos / Loving Without Losing Ourselves comparte el amor y el título bilingüe como punto de partida. Esto no es amor / This Is Not Love formula ese punto en negativo, frente al infinitivo afirmativo de Amar sin perdernos / Loving Without Losing Ourselves.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073870375",
         "isbn-9786073872584"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99de8a5905e083a5",
-  "origen": "gemini-web"
+  "fuente_hash": "ba0facfd9689ea7a",
+  "origen": "meta-web"
 }

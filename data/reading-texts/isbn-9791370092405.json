@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer libro del Imperio del Otoño es como se presenta El libro de las hojas caídas, de A. S. Tamaki. Son 592 páginas de fantasía en Runas.",
+      "texto": "El título lo identifica como el n.º 1 del Imperio del Otoño: El libro de las hojas caídas: Primer libro del Imperio del Otoño: 1 (Runas), de A. S. Tamaki. Sus 592 páginas abren esa secuencia de fantasía.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,14 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alianza Editorial ofrece El libro de las hojas caídas en tapa dura y en Kindle. A. S. Tamaki suma 592 páginas en el impreso en castellano, así que la elección queda entre tapa dura y Kindle.",
+      "texto": "A. S. Tamaki abre el Imperio del Otoño en tapa dura de Alianza Editorial, dentro de Runas, y también en Kindle. El impreso suma 592 páginas en castellano, así que la opción digital evita ese volumen físico de fantasía.",
       "evidencias": [
-        "editorial",
+        "autores",
         "titulo",
         "formatos_disponibles",
-        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL), de Pedro Urvi, también se anuncia como libro 1, pero de El Sendero del Guardabosques. A. S. Tamaki abre en cambio el Imperio del Otoño con 592 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410646889"
       ]
     }
   ],

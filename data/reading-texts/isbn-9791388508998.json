@@ -4,44 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aiora Arrese Ayerbe concentra en 158 páginas una propuesta poética de extensión contenida, sin mezcla con relato ni ensayo. Encaja con quien prefiere un poemario unitario frente a compilaciones de varios autores.",
+      "texto": "Aiora Arrese Ayerbe titula Lucha y huida su libro de poesía de 158 páginas. Ese doble movimiento del título y la extensión del poemario son las referencias concretas para quien busca poesía de una sola autora.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diversidad Literaria publica este ejemplar en Tapa blanda, en castellano, con 158 páginas y fecha 2026-11-03. El catálogo recoge únicamente esta edición física asociada al ISBN 9791388508998.",
+      "texto": "Diversidad Literaria edita Lucha y huida, de Aiora Arrese Ayerbe, únicamente en tapa blanda. El poemario suma 158 páginas en castellano, sin Kindle ni tapa dura entre los formatos disponibles, así que no hay elección de encuadernación. Su fecha editorial, 2026-11-03, identifica esta edición concreta frente a posibles reediciones.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "idioma",
+        "categorias",
         "numero_paginas",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Antología poética: 120 (Colección Literaria Ojo de Pez), la obra de Aiora Arrese Ayerbe se presenta como un volumen unitario de 158 páginas sin el marco de colección numerada. Comparte el formato en tapa blanda y la extensión contenida con Versátil, aunque aquí la edición de Diversidad Literaria SL queda fechada el 2026-11-03 bajo un único ISBN.",
+      "texto": "Versátil, de MJ Escosura, comparte con Lucha y huida el estante poético y un título breve de una sola palabra frente a dos sustantivos opuestos. Aquí firma Aiora Arrese Ayerbe y el poemario alcanza 158 páginas.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "edicion",
-        "fecha_publicacion",
-        "isbn13"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388508868",
-        "isbn-9788477894421"
+        "isbn-9791388508868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "13d485075e0583ce",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

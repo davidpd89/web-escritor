@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fantasía épica con romance define El Anillo de los Dioses: Fantasía épica con romance (Libro 1), de Julia Del Olmo. El título lo identifica como el n.º 1, así que corresponde empezar por este volumen de 455 páginas.",
+      "texto": "La fantasía épica combinada con romance define El Anillo de los Dioses: Fantasía épica con romance (Libro 1), de Julia Del Olmo. El título lo identifica como el n.º 1 y sitúa la obra dentro de una propuesta de romantasy en la que conviven elementos fantásticos y sentimentales.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Julia del Olmo edita este primer libro en tapa blanda y en castellano, con 455 páginas. Los formatos disponibles se limitan a esa encuadernación para El Anillo de los Dioses: Fantasía épica con romance (Libro 1).",
+      "texto": "El Anillo de los Dioses: Fantasía épica con romance (Libro 1) cuenta con 455 páginas en tapa blanda y está publicado en castellano. La edición figura bajo el sello Julia del Olmo, con fecha de diciembre de 2026, y corresponde al volumen identificado como Libro 1.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Batalla y corazón (Fulgor Oscuro nº3) Novela de romance gay, homoerótica y fantasía épica comparte con El Anillo de los Dioses: Fantasía épica con romance (Libro 1) la combinación de fantasía épica y relaciones románticas. El título afín identifica una historia de romance gay dentro de Fulgor Oscuro, mientras que la obra de Julia Del Olmo presenta una fantasía épica con romance identificada como Libro 1.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409896806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "df5469c988f2b6b5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los hombres que amaban a las mujeres: catálogo de la exposicion: 24 (Biblioteca Añil Feminista) se presenta como catálogo de exposición. Oliva Blanco Corujo firma las 72 páginas de ese número de Biblioteca Añil Feminista.",
+      "texto": "Oliva Blanco Corujo firma el catálogo de la exposicion Los hombres que amaban a las mujeres, dentro de Biblioteca Añil Feminista. Son 72 páginas de ensayo e historia ligadas a esa exposición.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los hombres que amaban a las mujeres: catálogo de la exposicion: 24 (Biblioteca Añil Feminista) ocupa 72 páginas en castellano. Almud Ediciones de Castilla-la Mancha lo fecha el 2026-10-30 y lo deja en tapa blanda, sin tapa dura para el catálogo de Oliva Blanco Corujo.",
+      "texto": "Almud Ediciones de Castilla-la Mancha lo publica en tapa blanda con 72 páginas. No consta versión Kindle de Los hombres que amaban a las mujeres: catálogo de la exposicion: 24 (Biblioteca Añil Feminista).",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
         "editorial",
-        "fecha_publicacion",
         "formatos_disponibles",
-        "autores"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El infinito en un junco: La invención de los libros en el mundo antiguo: 105 (Biblioteca de Ensayo / Serie mayor), de Irene Vallejo, comparte el ensayo histórico. Los hombres que amaban a las mujeres: catálogo de la exposicion: 24 (Biblioteca Añil Feminista) se distingue por ser catálogo de exposición y por su colección Biblioteca Añil Feminista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788417860790"
       ]
     }
   ],

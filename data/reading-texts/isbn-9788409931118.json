@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El subtítulo de Entre tú y nadie más: Romance contemporáneo | Slow burn, convivencia forzada, humor y secretos del pasado. define su público: lectores de romance actual que buscan evolución pausada. Sira Mars articula el conflicto en torno al roce cotidiano, la comedia y lo no dicho entre personajes. Con 340 páginas, ofrece margen suficiente para sostener la tensión sentimental.",
+      "texto": "Sira Mars plantea Entre tú y nadie más como romance contemporáneo slow burn, con convivencia forzada, humor y secretos del pasado. Esos cuatro ingredientes del subtítulo definen el tipo de relación y conflicto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre tapa blanda de 340 páginas y Kindle, la edición de Sira Mars permite elegir entre papel o lectura en pantalla. El formato impreso corresponde a la publicación en castellano del 2026-11-13, mientras que el digital ofrece la vía electrónica del mismo título. No consta edición en audiolibro en esta ficha.",
+      "texto": "Sira Mars ofrece Entre tú y nadie más en rústica de 340 páginas y también en Kindle. Su edición impresa consta en castellano con fecha de 2026-11-13, y no hay audiolibro entre los formatos.",
       "evidencias": [
-        "numero_paginas",
+        "autores",
+        "titulo",
         "formatos_disponibles",
-        "editorial",
+        "numero_paginas",
         "idioma",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Altitud: No dejes que el pasado te corte las alas (Romántica) comparte el pasado como lastre, formulado con alas y altitud. Entre tú y nadie más lo concreta en slow burn, convivencia forzada, humor y secretos del pasado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419831798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d570e204d859c8f5",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

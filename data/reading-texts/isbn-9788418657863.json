@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emilio Belmonte titula Cómo se filma un unicornio (Las Hespérides) una narrativa contemporánea ligada en el título a filmar. Las 254 páginas y Las Hespérides marcan su marco editorial.",
+      "texto": "Cómo se filma un unicornio (Las Hespérides), de Emilio Belmonte, pertenece a la narrativa contemporánea vinculada también al arte y el diseño. El título relaciona una criatura fantástica con el acto de filmar, lo que introduce una referencia cinematográfica en su planteamiento. La Huerta Grande publica la obra dentro de Las Hespérides.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Huerta Grande lo publica en tapa blanda de 254 páginas. No hay otro formato registrado para Cómo se filma un unicornio (Las Hespérides).",
+      "texto": "Cómo se filma un unicornio (Las Hespérides) se publica en tapa blanda, con 254 páginas. La Huerta Grande edita esta obra de Emilio Belmonte en castellano, con fecha editorial 2026-05-06. El volumen lleva el ISBN 9788418657863.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "BECK (edición kanzenban) 17 (Shônen), de Harold Sakuishi, ofrece una comparación con Cómo se filma un unicornio (Las Hespérides) por su relación con expresiones artísticas. El primero pertenece a una edición de cómic identificada como Shônen, mientras Emilio Belmonte presenta una obra de narrativa contemporánea cuyo título introduce la filmación. La diferencia principal está en el formato narrativo y la referencia artística anunciada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410305922"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b8823ef497bbbee1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

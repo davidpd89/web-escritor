@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De Monir Shahroudy Farmanfarmaian se ocupa un volumen de 224 páginas firmado por Asrin Haidari, Reza Daftarian y Sussan Babaie. Editado por Hannibal Books en castellano el 2026-10-21, reúne referencias a historia y a arte y diseño para quien consulta obra monográfica.",
+      "texto": "Monir Shahroudy Farmanfarmaian da nombre al volumen firmado por Asrin Haidari, Reza Daftarian y Sussan Babaie. Tres autores y 224 páginas apuntan a un libro de arte centrado en una sola figura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hannibal Books publica Monir Shahroudy Farmanfarmaian únicamente en tapa blanda, con 224 páginas y código ISBN 9789493531253. No constan versiones en tapa dura, Kindle ni audiolibro en los formatos disponibles.",
+      "texto": "Hannibal Books publica Monir Shahroudy Farmanfarmaian en tapa blanda, con 224 páginas en castellano. No figura edición en tapa dura ni digital para este título.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Haciendo espacio: Por una arquitectura feminista (GENERAL), de Grupo Matrix, plantea un tema colectivo de arquitectura. Monir Shahroudy Farmanfarmaian se organiza alrededor de un nombre propio y lo firman Asrin Haidari, Reza Daftarian y Sussan Babaie.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "isbn13",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387872960"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dc8327e66495bc13",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

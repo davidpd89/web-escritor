@@ -4,33 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mikel Begoña y GASTON construyen Atón la gran sombra del roble en 115 páginas ilustradas. Editado por Harriet Ediciones, responde a quienes buscan biografías y memorias en formato de cómic y novela gráfica.",
+      "texto": "Atón y la gran sombra del roble dan título al cómic y novela gráfica de Mikel Begoña y GASTON, publicado por Harriet Ediciones. Son 115 páginas en castellano, una extensión media para novela gráfica. También figura en biografías y memorias, dato que orienta a quien busque relato gráfico con base biográfica.",
       "evidencias": [
         "titulo",
+        "categorias",
         "autores",
         "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 115 páginas en tapa dura y castellano (ISBN 9791399283938), Atón la gran sombra del roble llega firmado por Mikel Begoña y GASTON a través de Harriet Ediciones. La ficha marca su publicación el 2026-10-29 sin variantes en tapa blanda ni e-book. Es una extensión intermedia dentro del catálogo de cómic y novela gráfica, pensada para quienes prefieren un único tomo impreso.",
+      "texto": "Harriet Ediciones lo publicó el 2026-10-29 en castellano en tapa dura, con 115 páginas. No constan tapa blanda ni Kindle de Atón la gran sombra del roble. Para un cómic de Mikel Begoña y GASTON, esa es la única encuadernación registrada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
         "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chaplin contra John Edgar Hoover (Claqueta), de Laurent Seksik, David François, comparte la novela gráfica con nombres propios en portada. Atón la gran sombra del roble, de Mikel Begoña, GASTON, se separa por Atón y por la sombra del roble como eje del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412663174"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "69875d5bf058af83",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

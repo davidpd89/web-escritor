@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mompracem y sus tigres sitúan Sandokán. Los tigres de Mompracem: 1 (Clásicos Libres), de Emilio Salgari, en el terreno registrado de Aventuras. La editorial también lo incluye en aventuras. Con 154 páginas en castellano, es una entrega breve dentro de Clásicos Libres. El título lo identifica como el n.º 1 de esa colección.",
+      "texto": "Sandokán protagoniza, junto a los tigres de Mompracem, esta entrega de Emilio Salgari clasificada en aventuras. El título lo identifica como el n.º 1 de Clásicos Libres, así que marca el arranque de esa colección para quien siga a Sandokán desde el principio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "154 páginas forman la tapa blanda de Ed. Perelló de Sandokán. Los tigres de Mompracem: 1 (Clásicos Libres). También consta Kindle, sin audiolibro entre los formatos disponibles.",
+      "texto": "154 páginas suma la edición en tapa blanda de Ed. Perelló, y Sandokán. Los tigres de Mompracem: 1 (Clásicos Libres) también consta en Kindle. La elección queda entre ese impreso breve y la versión Kindle.",
       "evidencias": [
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aventuras de Huckeleberry Finn: 1 (Clásica) comparte el número 1 y el marco clásico, con Huckeleberry Finn en lugar de Sandokán y Mompracem. Korsario Beltza - Fresado también es de Emilio Salgari, aunque su título no remite a los tigres de Mompracem.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "formatos_disponibles"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433017031",
+        "isbn-9788467023350"
       ]
     }
   ],

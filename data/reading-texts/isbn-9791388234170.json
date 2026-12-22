@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde aún respira tu nombre, de Javier Imaz Fandos, se incluye en novela juvenil y poesía. Esa doble adscripción marca su lectura frente a una novela juvenil sin componente poético declarado.",
+      "texto": "Donde aún respira tu nombre, de Javier Imaz Fandos, pertenece al ámbito de la poesía y la narrativa juvenil. Su título sitúa el recuerdo de una persona en el centro de la propuesta y la clasificación editorial combina ambas formas literarias, con un público juvenil como destinatario.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Npq Editores permite escoger tapa blanda o Kindle para Donde aún respira tu nombre, de Javier Imaz Fandos, con fecha editorial 2026-06-30. La versión impresa en castellano suma 256 páginas, entre novela juvenil y poesía. No figura audiolibro, así que la elección queda entre el impreso de 256 páginas y Kindle.",
+      "texto": "Donde aún respira tu nombre puede elegirse en tapa blanda o Kindle. La edición impresa de Npq Editores tiene 256 páginas en castellano y está identificada con el ISBN 9791388234170; Kindle figura como alternativa digital del mismo título de Javier Imaz Fandos.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "titulo",
         "autores",
-        "fecha_publicacion",
-        "idioma",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lágrimas Errantes comparte autor con Donde aún respira tu nombre: ambos son títulos de Javier Imaz Fandos y utilizan imágenes vinculadas a la experiencia emocional. El primero coloca las lágrimas en el centro de su título, mientras que el segundo recurre a la permanencia de un nombre para expresar la huella de alguien.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387715984"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "08bbe2c35cc73ecc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

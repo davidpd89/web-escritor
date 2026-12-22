@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ellos no, de Raúl López Sanz, se registra en Novela histórica y Aventuras. La editorial repite ese cruce entre aventuras y novela histórica. Con 340 páginas en castellano, se sitúa como novela de extensión media dentro de ambas líneas.",
+      "texto": "Ellos no, de Raúl López Sanz, se clasifica a la vez como novela histórica y aventuras. Sus 340 páginas y su fecha de 2026-11-17 lo sitúan como ficción extensa de ese cruce, no como un relato breve ni un ensayo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Raúl López Sanz figura como editorial de Ellos no en tapa blanda de 340 páginas, con fecha 2026-11-17. Kindle acompaña al impreso en castellano. Audiolibro no aparece entre los formatos disponibles.",
+      "texto": "Kindle acompaña a la rústica de 340 páginas en Ellos no, de modo que hay opción digital e impresa. Raúl López Sanz consta como autor y también como editorial, con fecha de 2026-11-17 para esta edición en castellano.",
       "evidencias": [
-        "editorial",
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "fecha_publicacion",
-        "sinopsis_editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El León de Berbería nombra en su título Berbería y un león, mientras Ellos no deja a sus referentes en un pronombre. Bernardo de Gálvez. En el nombre de América (Novela Histórica) se centra en Bernardo de Gálvez y América, un anclaje nominal ausente en Ellos no.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388008351",
+        "isbn-9791370203511"
       ]
     }
   ],

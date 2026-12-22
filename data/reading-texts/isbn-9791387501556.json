@@ -4,41 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeños lectores atraídos por la búsqueda visual y la temática musical encontrarán en MR. Bongo busca a su banda: Un divertido libro de busca y encuentra lleno de música y color una propuesta de Jim Stoten. Sus 48 páginas catalogadas en infantil y juvenil priorizan la observación frente a una trama extensa.",
+      "texto": "MR. Bongo busca a su banda se dirige al juego visual infantil de buscar y encontrar, con música y color como reclamo central. Jim Stoten lo resuelve en 48 páginas, extensión breve para mirar y señalar en cada doble página. Triqueta Verde lo publica en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La dinámica consiste en localizar elementos vinculados a la música y al color en cada lámina siguiendo el rastro de la banda de MR. Bongo. Jim Stoten estructura el juego en 48 páginas en castellano editadas por Triqueta Verde.",
+      "texto": "Buscar a los integrantes de la banda de MR. Bongo da la tarea que se repite al pasar las 48 páginas. Música y color funcionan como tema de las escenas donde hay que localizar elementos. El subtítulo lo define expresamente como libro de busca y encuentra.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el único formato disponible para MR. Bongo busca a su banda: Un divertido libro de busca y encuentra lleno de música y color, con 48 páginas. Triqueta Verde, SLU lo edita en castellano el 16 de abril de 2026 bajo el ISBN 9791387501556.",
+      "texto": "Triqueta Verde, SLU lo encuaderna en tapa dura con 48 páginas e ISBN 9791387501556. Ese formato único corresponde a la edición en castellano del 16 de abril de 2026. No figura una versión en tapa blanda ni digital entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "editorial",
-        "idioma",
+        "isbn13",
         "sinopsis_editorial",
-        "isbn13"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bluey. Libro juguete - ¿Dónde está Bluey?: Busca y encuentra (Pequeños curiosos) comparte el juego de localizar personajes, pero gira en torno a Bluey. Busca dinosaurios (Mezcla y encuentra) cambia la banda musical por dinosaurios como objeto de búsqueda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448867492",
+        "isbn-9788448870973",
+        "isbn-9791370342364"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a77ebc6fe24bae5e",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Unicaja banca privada, de Unicaja Banca Privada, orienta su contenido hacia el ámbito de economía y empresa con una extensión breve de 66 páginas. Publicado el 2026-12-01 por Editorial MIC, responde al interés por la banca privada vinculada a Unicaja Banca Privada. Encaja con lectores que buscan una referencia concisa de esta entidad.",
+      "texto": "Unicaja Banca Privada firma Unicaja banca privada, un título de economía y empresa centrado en esa entidad. Sus 66 páginas lo dejan en una presentación breve de banca privada.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "fecha_publicacion",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial MIC ofrece Unicaja banca privada en Tapa dura con 66 páginas en castellano. No constan alternativas digitales ni en rústica en la ficha, por lo que la Tapa dura es la única opción registrada.",
+      "texto": "Editorial MIC edita Unicaja banca privada en tapa dura, con 66 páginas. No consta tapa blanda ni formato digital entre las opciones disponibles.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bitcoin: una nueva forma de propiedad privada (Ventana Abierta) comparte el ámbito económico con Unicaja banca privada. Aquel se ocupa de Bitcoin como propiedad privada; este se nombra por Unicaja y su banca privada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788430994205"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fa249bfc1582463d",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

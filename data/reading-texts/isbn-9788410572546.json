@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zelda: Ocarina of Time da título a esta entrega XX de Videojuegos legendarios. Interesa a quien busca un volumen monográfico sobre ese juego concreto, distinto de un repaso amplio de Zelda.",
+      "texto": "Zelda: Ocarina of Time. El Zelda más legendario: XX (Videojuegos legendarios) interesa a lectores que buscan una obra dedicada específicamente a Zelda: Ocarina of Time. El título destaca este videojuego dentro de Zelda y lo identifica como el n.º XX de Videojuegos legendarios. RBA Coleccionables España firma el volumen.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Zelda: Ocarina of Time. El Zelda más legendario: XX (Videojuegos legendarios) tiene una sola opción entre los formatos disponibles: tapa dura. RBA Coleccionables España firma la edición de RBA Coleccionables en castellano, con 152 páginas. La fecha de publicación es 2026-06-25, así que la decisión se reduce a aceptar esa tapa dura de la entrega XX.",
+      "texto": "Zelda: Ocarina of Time. El Zelda más legendario: XX (Videojuegos legendarios) consta de 152 páginas en tapa dura. RBA Coleccionables publica esta edición en castellano, con fecha editorial de 2026-06-25. El volumen conserva la identificación XX dentro de Videojuegos legendarios.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "autores",
         "editorial",
         "idioma",
-        "numero_paginas",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dark Souls. La fantasía oscura más exigente: XVIII (Videojuegos legendarios) permite comparar Zelda: Ocarina of Time. El Zelda más legendario: XX (Videojuegos legendarios) con otra obra dedicada a un videojuego de ambientación fantástica. La diferencia está en el enfoque de sus títulos: Dark Souls destaca la fantasía oscura y la exigencia, mientras que Zelda se concentra en Ocarina of Time como entrega concreta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410571310"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af2ac50adf1849ec",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

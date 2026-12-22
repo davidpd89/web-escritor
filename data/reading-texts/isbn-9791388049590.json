@@ -4,33 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El alma de la alfalfa: Historias y poemas, de Rafael Raya Rasero, reúne 208 páginas donde conviven relatos breves y verso. Editorial Samarcanda lo publica en castellano y en tapa blanda.",
+      "texto": "Historias y poemas conviven en El alma de la alfalfa, de Rafael Raya Rasero. Quien busca poesía acompañada de historias, y no solo poemas, encuentra esa combinación en 208 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "edicion",
-        "formato_edicion",
-        "idioma",
-        "numero_paginas",
-        "titulo"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Samarcanda edita El alma de la alfalfa: Historias y poemas en tapa blanda con 208 páginas, ISBN 9791388049590 y mención Tapa blanda · Editorial Samarcanda. Quien busque lectura en tapa dura, e-book o audiolibro no dispone de alternativa distinta en el catálogo.",
+      "texto": "208 páginas en tapa blanda ocupa El alma de la alfalfa: Historias y poemas, de Rafael Raya Rasero. Samarcanda publica en castellano este libro clasificado en poesía, con fecha 2026-10-01. Historias y poemas quedan reunidos en ese volumen en tapa blanda.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "formato_edicion",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poemas cotidianos, de Rafael Gomez Perez, anuncia poemas ligados a lo cotidiano. El alma de la alfalfa: Historias y poemas se aparta de ese planteamiento porque suma historias a los poemas y sitúa la alfalfa en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417892852"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eaaa97f144092436",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

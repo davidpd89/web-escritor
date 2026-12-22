@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciencia ficción y narrativa juvenil definen Hijos de las bestias, obra de Aisling Gilmore publicada el 2026-11-19. Su planteamiento encaja con lectores jóvenes atraídos por la especulación dentro de este sello de Valhalla Ediciones. Quien busque una novela extensa de corte adulto tiene aquí un encuadre distinto.",
+      "texto": "Hijos de las bestias, de Aisling Gilmore, pertenece al ámbito juvenil y está asociado a la ciencia ficción. Sus 518 páginas plantean una lectura extensa dentro de esa clasificación, publicada por Valhalla Ediciones.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "fecha_publicacion",
+        "categorias",
+        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Quinientas dieciocho páginas reúnen la edición de Hijos de las bestias en tapa blanda. Valhalla Ediciones publica este volumen en castellano bajo el ISBN 9791399215038.",
+      "texto": "Las 518 páginas de Hijos de las bestias se publican en tapa blanda por Valhalla Ediciones. La edición está en castellano, tiene fecha del 19 de noviembre de 2026 y lleva el ISBN 9791399215038.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "idioma",
+        "fecha_publicacion",
         "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los hijos de Titán: TETRALOGÍA DE TITÁN II y Hijos de las bestias aparecen vinculados como lecturas afines. El primero identifica expresamente una segunda entrega de la TETRALOGÍA DE TITÁN, mientras que el título de Aisling Gilmore no establece una posición dentro de una serie y figura clasificado como narrativa juvenil y ciencia ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412639063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "50b9cfc2de78547f",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

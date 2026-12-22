@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788410676770",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La descarbonización de las economías y la sociedad: Mercados de carbono: 565 (Investigación y Debate), de Antonio García Tabuenca, encaja con quien quiere entender el papel de los mercados de carbono en la economía. No encaja con quien busca ficción o autoayuda, porque es un texto de economía publicado en la colección Investigación y Debate.",
+      "texto": "El análisis de los mercados de carbono y la transición climática vertebra La descarbonización de las economías y la sociedad: Mercados de carbono: 565 (Investigación y Debate), firmado por Antonio García Tabuenca. Editado por Los Libros de la Catarata con 304 páginas el 2026-09-14, responde a quienes buscan estudio económico sobre descarbonización.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 304 páginas que piden lectura con anotaciones y subrayado. Ese volumen se sostiene mejor en papel que en pantalla pequeña para consulta continuada.",
+      "texto": "Los Libros de la Catarata distribuye este número 565 únicamente en tapa blanda, con 304 páginas fechadas el 2026-09-14. Al no contar con edición digital ni audiolibro listado, la lectura de La descarbonización de las economías y la sociedad: Mercados de carbono: 565 (Investigación y Debate) se resuelve en ese formato impreso.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Carbono en la agricultura tecnologia economia y mercados, de Luis Lopez Bellido, la obra de Antonio García Tabuenca enfoca el debate en los mercados de carbono y la descarbonización de economías y sociedades. Respecto a Desafíos de la economía: una perspectiva sectorial (Sociedad y Ciencias Sociales), de Pablo Juan Cárdenas García y coautores, concentra el desarrollo en un único eje temático en lugar de un mosaico sectorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491597223",
+        "isbn-9788420013527"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67e6d82bed2ad995",
-  "origen": "meta-web"
+  "fuente_hash": "aa217f0b3eb08817",
+  "origen": "gemini-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Diafragma: El músculo de la felicidad: Aprende a cuidarlo y mejora tu ánimo, postura, digestión y descanso (GROU), de Piti Pinsach y Fran Tarantino, para trabajar ánimo, postura, digestión y descanso desde el diafragma. No encaja con quien busca un libro de recetas o de entrenamiento de fuerza sin enfoque corporal.",
+      "texto": "El cuidado del diafragma y su vínculo con postura, digestión, descanso y ánimo centra Diafragma: El músculo de la felicidad: Aprende a cuidarlo y mejora tu ánimo, postura, digestión y descanso (GROU), firmado por Piti Pinsach y Fran Tarantino. Está pensado para quien busca pautas prácticas de salud y autocuidado corporal, no para lectores de ficción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 224 páginas en edición de Montena. Ese formato permite llevarlo a clase, subrayar ejercicios y consultar ilustraciones durante la práctica sin el peso de la tapa dura.",
+      "texto": "Montena edita Diafragma: El músculo de la felicidad: Aprende a cuidarlo y mejora tu ánimo, postura, digestión y descanso (GROU) únicamente en Tapa blanda. El ejemplar cuenta con 224 páginas en castellano y se publicó el 2026-09-10.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Qué puedo hacer si me duele la barriga: Cómo sobreviví a mis problemas digestivos y cómo tú también puedes hacerlo (GROU), de Andrea Valls Olaria, coincide en el foco digestivo y en la colección GROU, aunque aquí el eje es el trabajo muscular del diafragma. Con Ayuno intermitente saludable: Gana energía y salud, mejora tu descanso y potencia tu longevidad (Colección aniversario), de Carla Zaplana comparte el descanso sin centrarse en la mecánica respiratoria.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411193627",
+        "isbn-9791387924904"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0f21f5c455aff9d2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

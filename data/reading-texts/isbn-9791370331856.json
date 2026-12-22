@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miguel Angel Del Arco Blanco titula Bajo la tierra, tras la historia un volumen incluido en historia por Comares. La imagen de bajo la tierra orienta el enfoque histórico nombrado.",
+      "texto": "628 páginas de historia firma Miguel Angel Del Arco Blanco en Bajo la tierra, tras la historia, publicado por Editorial Comares. Quien busca un estudio histórico extenso, y no una síntesis de pocas páginas, encuentra aquí esa medida concreta. La imagen de bajo la tierra del título orienta el enfoque hacia lo que queda oculto tras el relato histórico.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "categorias",
         "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "628 páginas en tapa blanda publica Comares para Bajo la tierra, tras la historia. Miguel Angel Del Arco Blanco firma un volumen fechado el 2026-10-21 en castellano. No consta Kindle ni tapa dura pese a esa extensión.",
+      "texto": "Comares, en la edición Tapa blanda · Comares, publica Bajo la tierra, tras la historia con 628 páginas en castellano. Es un tomo grueso de Miguel Angel Del Arco Blanco en un solo volumen impreso. Fecha editorial 2026-10-21 e ISBN 9791370331856 identifican esa edición.",
+      "evidencias": [
+        "edicion",
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cronología de la historia de españa. Volumen II – 1814 Fernando VII a Alfonso XII 1885, de Miguel Angel López Serrano, ordena su materia por fechas y reinados. Bajo la tierra, tras la historia, de Miguel Angel Del Arco Blanco, se presenta con una imagen subterránea y sin ese arco cronológico en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370609054"
       ]
     }
   ],

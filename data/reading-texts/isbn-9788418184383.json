@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yellowstone abre la pregunta del título y 8 parques nacionales marcan el recorrido infantil de Aleksandra Mizielinska y Daniel Mizielinski. Quien quiere dar la vuelta al mundo parque a parque tiene esa ruta anunciada.",
+      "texto": "Yellowstone sirve de puerta a una vuelta al mundo a través de 8 parques nacionales para público infantil. Aleksandra Mizielinska y Daniel Mizielinski lo firman dentro de Libros para los que aman los libros.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "¿Cómo se va a Yellowstone?: Una vuelta al mundo a través de 8 parques nacionales (Libros para los que aman los libros) salió el 2021-04-21. Maeva Ediciones lo edita en tapa dura con 129 páginas, firmado por Aleksandra Mizielinska y Daniel Mizielinski. No consta tapa blanda ni edición digital para recorrer esos 8 parques.",
-      "evidencias": [
-        "titulo",
-        "fecha_publicacion",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
+        "categorias",
         "autores"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "129 páginas en tapa dura forman ¿Cómo se va a Yellowstone? en la edición de Ediciones Maeva del 2021-04-21. El ISBN 9788418184383 está en castellano, dentro de Libros para los que aman los libros, sin otro formato disponible.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Debajo de la tierra, debajo del agua (Libros para los que aman los libros) comparte autores y colección con el libro de Yellowstone. Uno mira bajo la superficie; ¿Cómo se va a Yellowstone?: Una vuelta al mundo a través de 8 parques nacionales (Libros para los que aman los libros) se desplaza entre parques nacionales.",
+      "texto": "Atlas del Mundo. Verde: Edición ampliada (Libros para los que aman los libros) comparte autores y colección con ¿Cómo se va a Yellowstone?. Este se organiza alrededor de 8 parques nacionales, mientras aquel se presenta como atlas del mundo.",
       "evidencias": [
         "afines_catalogo",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788416690312"
+        "isbn-9791388136115",
+        "isbn-9788416363469"
       ]
     }
   ],

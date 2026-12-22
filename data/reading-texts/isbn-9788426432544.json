@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fiesta: El sol también se levanta (Narrativa), de Ernest Hemingway, encaja con quien quiere leer un clásico de narrativa contemporánea en castellano. No encaja con quien busque una novedad recién escrita ni una historia ambientada en el presente.",
+      "texto": "Fiesta: El sol también se levanta (Narrativa) corresponde a la narrativa literaria de Ernest Hemingway y está dirigida a lectores adultos. La obra forma parte de los clásicos de narrativa contemporánea publicados en castellano. Esta versión pertenece al catálogo de Lumen.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Fiesta: El sol también se levanta (Narrativa), de Ernest Hemingway, solo está disponible en tapa blanda en esta edición de Lumen. Sus 296 páginas en castellano forman un volumen que se lleva en una mochila y se puede releer marcando pasajes. Quien prefiera leerlo en el móvil o escucharlo no encontrará aquí Kindle ni audiolibro.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
+        "categorias",
         "editorial",
-        "edicion",
         "idioma"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a El viejo y el mar (edición escolar) (Contemporánea | Narrativa), de Ernest Hemingway, Miguel Temprano Garcia, Fiesta: El sol también se levanta (Narrativa) comparte autor y fondo de narrativa contemporánea. Se diferencia en que el segundo se presenta como edición escolar, con acompañamiento para el aula, mientras Fiesta se presenta como novela en edición general.",
+      "modulo": "que_formato_elegir",
+      "texto": "El ejemplar de Fiesta: El sol también se levanta (Narrativa) identificado con el ISBN 9788426432544 tiene 296 páginas en tapa blanda. Lumen lo publicó el 18 de junio de 2026. La encuadernación corresponde a la versión impresa en castellano de Ernest Hemingway.",
       "evidencias": [
         "titulo",
-        "autores",
+        "isbn13",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fiesta (Clásicos ilustrados) permite comparar otra presentación editorial de la misma obra de Ernest Hemingway. Esa versión sitúa a los expatriados entre el París de los años veinte y las fiestas de San Fermín, mientras Fiesta: El sol también se levanta (Narrativa) corresponde a la edición de Lumen en tapa blanda. La diferencia documentada está en la colección y el formato editorial.",
+      "evidencias": [
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788499089980",
-        "isbn-9788466346849"
+        "isbn-9791387752705"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "788ea355244a58d0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mosso, de Luis Miguel González Cruz, está clasificado en teatro y también en arte y diseño. Quien busca una pieza dramática identificada por ese personaje del título, y no una novela, tiene aquí el texto teatral como forma declarada.",
+      "texto": "El mosso, de Luis Miguel González Cruz, es teatro en 134 páginas publicado por Uvedebe. La figura nombrada en el título concentra la pieza, sin subtítulo que amplíe el asunto. Quien lee obras teatrales breves en volumen tiene aquí esa extensión y ese único foco nominal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "134 páginas componen El mosso en la edición en tapa blanda de Uvedebe, publicada el 2026-10-20 en castellano. Luis Miguel González Cruz no aparece en Kindle ni audiolibro entre los formatos disponibles, solo en ese impreso.",
+      "texto": "Uvedebe publica El mosso en tapa blanda, con 134 páginas en castellano. No consta otra encuadernación para la obra de Luis Miguel González Cruz.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
+        "numero_paginas",
         "idioma",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tábano, de Juan Manuel Brun, también se presenta con un título breve de una sola figura. El mosso, de Luis Miguel González Cruz, nombra a su personaje con el término mosso frente al tábano del otro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388581014"
       ]
     }
   ],

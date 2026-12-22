@@ -1,46 +1,44 @@
 {
   "id": "isbn-9791399220018",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blacky aventuras 2 presenta a Blacky como referencia central de una obra vinculada a las aventuras y el tiempo libre. El título identifica esta entrega con el número 2, mientras que Nieves Álvarez Martín y Miguel Ángel García figuran como sus autores.",
+      "texto": "Nieves Álvarez Martín y Miguel Ángel García firman Blacky aventuras 2 en 64 páginas. El título lo identifica como el n.º 2 y Lastura lo sitúa en infantil y juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Blacky aventuras 2 tiene una edición de 64 páginas en tapa blanda publicada por Lastura. El volumen de Nieves Álvarez Martín y Miguel Ángel García está escrito en castellano y lleva el ISBN 9791399220018.",
+      "texto": "Lastura publica 64 páginas en tapa blanda para Blacky aventuras 2. Ninguna otra opción figura entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "autores",
-        "idioma",
-        "isbn13"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Adivinanzas hasta en la sopa: 61 acertijos del huerto para aprender jugando con plantas, frutas, verduras y naturaleza comparte con Blacky aventuras 2 su vinculación con las actividades de tiempo libre. La diferencia está en la propuesta anunciada: María Haydé Zamora García reúne acertijos sobre el huerto y la naturaleza, mientras que Nieves Álvarez Martín y Miguel Ángel García presentan una obra de aventuras centrada en Blacky.",
+      "texto": "El jardín de los balones perdidos: 122 (Ala Delta - Serie azul), de Lola Llatas, nombra balones perdidos y Ala Delta - Serie azul. Blacky aventuras 2, de Nieves Álvarez Martín y Miguel Ángel García, se presenta como aventuras en 64 páginas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781971710501"
+        "isbn-9788414072738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50cbe564c3153f0d",
-  "origen": "copilot-web"
+  "fuente_hash": "c4f5d62dbea7fa77",
+  "origen": "meta-web"
 }

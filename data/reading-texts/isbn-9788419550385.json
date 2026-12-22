@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emilia da Silva firma Quizás tenga forma de banana: 56 (Colección Pulpas) dentro de Colección Pulpas. El título lo identifica como el n.º 56, dato útil para situarlo en esa colección.",
+      "texto": "Emilia da Silva aparece en la Colección Pulpas con el número 56 y una novela contemporánea de 320 páginas. El título Quizás tenga forma de banana plantea una imagen cotidiana como punto de partida, sin marco de saga.",
       "evidencias": [
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Colección Pulpas acoge Quizás tenga forma de banana: 56 (Colección Pulpas) en tapa blanda de Aristas Martínez, con 320 páginas. Emilia da Silva queda en castellano y sin Kindle ni audiolibro entre los formatos disponibles. El título lo identifica como el n.º 56.",
+      "texto": "Con ISBN 9788419550385 y fecha 2026-09-01, Aristas Martínez lo saca solo en tapa blanda. El volumen de Emilia da Silva reúne 320 páginas en castellano dentro de Colección Pulpas, sin alternativa Kindle registrada para el número 56.",
+      "evidencias": [
+        "isbn13",
+        "fecha_publicacion",
+        "editorial",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajos fondos: 15 (centellas), de Can Xue, también se presenta con número de colección, 15 frente al 56 de Emilia da Silva. El atentado, de Francisco Cassinello Martínez, nombra un hecho violento concreto, mientras Quizás tenga forma de banana: 56 (Colección Pulpas) parte de una comparación doméstica.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "autores",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419550231",
+        "isbn-9791399299915"
       ]
     }
   ],

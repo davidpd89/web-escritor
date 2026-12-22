@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eva Lucía Armas firma Desangelando a angélica, un libro de poesía de 120 páginas. Su extensión breve lo sitúa como lectura poética concentrada, sin el desarrollo propio de una novela.",
+      "texto": "Desangelando a angélica, de Eva Lucía Armas, pertenece a la poesía y utiliza en su título una transformación verbal relacionada con lo angélico. Es una obra para lectores adultos interesados en la expresión poética. El volumen tiene 120 páginas y está publicado por Lulu.com.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "9781300403968 corresponde al ejemplar en tapa blanda de Desangelando a angélica que Lulu.com fechó en 2025. Son 120 páginas en castellano de Eva Lucía Armas, y la lista de formatos no añade Kindle ni audiolibro a esa poesía impresa.",
+      "texto": "Desangelando a angélica cuenta con una edición de Lulu.com en tapa blanda. El poemario de Eva Lucía Armas contiene 120 páginas en castellano y lleva fecha editorial del 2025-10-23. Es la presentación recogida para este título.",
       "evidencias": [
-        "isbn13",
         "titulo",
         "editorial",
-        "fecha_publicacion",
+        "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "idioma",
-        "autores",
-        "categorias",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amorfosis, de Lucía Ramírez Reina, permite comparar otra propuesta breve frente a Desangelando a angélica. Aquí la autoría es solo de Eva Lucía Armas y el título se centra en angélica, mientras que Amorfosis pone el acento en su propio término.",
+      "texto": "Guerra interior: 38 (Libros robados), de Angélica Liddell, permite comparar Desangelando a angélica con otra obra cuyo título anuncia un conflicto de carácter personal. La diferencia está en la imagen utilizada: Angélica Liddell presenta una guerra interior, mientras que Eva Lucía Armas emplea la transformación de lo angélico como referencia expresiva. Desangelando a angélica pertenece a la poesía.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388599415"
+        "isbn-9788495291905"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5a57668ffa00f06e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Silvia Sánchez Muñoz reúne relatos en Cabalga la larga noche, clasificado en Relatos y vinculado también a narrativa contemporánea. Son 180 páginas en castellano, una extensión que permite leer piezas separadas sin comprometerse con una única novela larga. Quien busca narrativa breve contemporánea con autoría única de Silvia Sánchez Muñoz encuentra aquí ese encaje.",
+      "texto": "Cabalga la larga noche, de Silvia Sánchez Muñoz, se clasifica dentro de los relatos y la narrativa contemporánea. El título introduce una referencia al movimiento durante la noche, mientras su clasificación sitúa la lectura en la ficción breve para adultos. Rasmia Ediciones S.l. publica esta obra en castellano.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial",
-        "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rasmia Ediciones S.l. publica Cabalga la larga noche en tapa blanda. La edición en castellano suma 180 páginas.",
+      "texto": "Las 180 páginas de Cabalga la larga noche se publican en tapa blanda. Rasmia Ediciones S.l. edita esta obra de Silvia Sánchez Muñoz en castellano, con fecha de publicación 2026-05-06. La edición corresponde al ISBN 9788412883060.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
+        "editorial",
+        "autores",
         "idioma",
-        "numero_paginas"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los zorros vienen de noche: 202 (Nuevos Tiempos), de Cees Nooteboom, comparte con Cabalga la larga noche una referencia nocturna en el título. El primero introduce a los zorros como elemento concreto, mientras Silvia Sánchez Muñoz utiliza una expresión de movimiento asociada a una noche prolongada. Ambos títulos sitúan la noche en el centro de su formulación, aunque anuncian imágenes distintas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498415308"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a43cc0571bd2b4e1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

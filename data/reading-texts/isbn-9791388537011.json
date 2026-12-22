@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lunetta Bloom y una palabra que escapó bailando dan título al cuento de Andria Phesia en WOOOBOOKS. Babidi-bú lo clasifica en fantasía e infantil, con ese escape bailando como motivo central.",
+      "texto": "La convivencia de tres lenguas y distintas culturas convierte la historia de Lunetta Bloom en una lectura infantil sobre la construcción de la identidad. Su protagonista, humana y hada a la vez, encuentra en el aprendizaje de palabras una forma de expresar sus sentimientos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "WOOOBOOKS presenta a Lunetta Bloom en 40 páginas con encuadernación en tapa dura. Babidi-bú lo edita en castellano con ISBN 9791388537011 y fecha editorial de 14 de diciembre de 2026.",
+      "texto": "Andria Phesia desarrolla este cuento en 40 páginas, publicadas en castellano por Babidi-bú. El volumen pertenece a WOOOBOOKS y presenta una encuadernación en tapa dura.",
       "evidencias": [
-        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abril Abremundos 1 - El bosque susurrador comparte el tratamiento de la magia y el humor dentro de la narrativa infantil. La diferencia está en que Mar Benegas desarrolla una serie de aventuras para lectores de edad intermedia, mientras que Lunetta Bloom relaciona sus poderes mágicos con el descubrimiento del lenguaje.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab8de1f34e2c39d0",
-  "origen": "meta-web"
+  "fuente_hash": "722c8f3102c9c4c3",
+  "origen": "chatgpt-web"
 }

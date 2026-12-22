@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "William Blake y los monstruos marinos del amor: 121, de Philip Hoare, se orienta a lectores interesados en las biografías, la historia y el ensayo. Sus 528 páginas plantean una lectura extensa de no ficción. Quien busque una novela de argumento ficticio encontrará aquí un planteamiento editorial diferente.",
+      "texto": "Philip Hoare firma en William Blake y los monstruos marinos del amor: 121 una obra extensa de 528 páginas que cruza biografía, ensayo y artes visuales. Publicada por Atico de los Libros el 14 de septiembre de 2026, responde a quienes buscan un retrato detenido de la figura de William Blake sin limitarse a la cronología escolar.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 528 páginas, William Blake y los monstruos marinos del amor: 121 cuenta con una edición en tapa blanda de Atico de los Libros. Permite consultar y releer pasajes directamente sobre papel, una característica práctica para una obra situada entre la biografía, la historia y el ensayo. Su extensión resulta relevante para quien prioriza la portabilidad.",
+      "texto": "El volumen de Atico de los Libros llega en tapa blanda con 528 páginas en castellano. Al figurar únicamente en ese formato dentro del catálogo, la decisión no pasa por alternar soportes sino por asumir un libro largo en rústica.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Los lugares de Petrarca: 522, de Eduardo Antonio Prieto González, William Blake y los monstruos marinos del amor: 121 comparte el anclaje en un creador concreto pero desplaza el foco desde la geografía literaria hacia la figura de William Blake. Con Rafael Moneo, construir las ideas: 530, de Carmen Díez Medina, la diferencia reside en el cruce entre memoria, ensayo y un recorrido de 528 páginas.",
       "evidencias": [
         "titulo",
+        "afines_catalogo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387964160",
+        "isbn-9791387964177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f05fefee3fe38063",
-  "origen": "copilot-web"
+  "fuente_hash": "afb2e69149c09c4b",
+  "origen": "gemini-web"
 }

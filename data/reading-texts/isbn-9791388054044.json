@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Antonio Muñoz Rojas reúne su obra completa en prosa en el Volumen I de Biblioteca de Clásicos Contemporáneos. Son 592 páginas para quien quiere leer su prosa reunida, no un título suelto.",
+      "texto": "José Antonio Muñoz Rojas reúne su prosa en el Volumen I de Biblioteca de Clásicos Contemporáneos. Editorial Pre-Textos lo clasifica en narrativa contemporánea y relatos, para lectores adultos de su obra completa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "592 páginas en tapa dura forman Obra completa en prosa (Volumen I) (Biblioteca de Clásicos Contemporáneos), de José Antonio Muñoz Rojas, en Editorial Pre-Textos. No consta en tapa blanda, Kindle ni audiolibro para este Volumen I.",
+      "texto": "Editorial Pre-Textos encuaderna en tapa dura las 592 páginas del Volumen I. Obra completa en prosa (Volumen I) (Biblioteca de Clásicos Contemporáneos) no consta en tapa blanda ni en Kindle.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poesía completa - Federico García Lorca, de Federico García Lorca, comparte la idea de obra reunida en un volumen. José Antonio Muñoz Rojas ofrece aquí su prosa completa en el Volumen I, frente a la poesía completa de Federico García Lorca.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789500354059"
       ]
     }
   ],

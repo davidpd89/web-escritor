@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pieza breve de 236 páginas escrita por Sr. Jorge Antonio Escobar que mezcla prosa juvenil y Poesía alrededor de experiencias vitales y desengaños. Editorial Puerta Abierta la publicó en octubre de 2026 para lectores que buscan un tono lírico contenido.",
+      "texto": "Sr. Jorge Antonio Escobar enumera Vivencias, sueños y desilusiones en el título. Editorial Puerta Abierta lo incluye en novela juvenil y poesía, con 236 páginas en castellano. Esa doble adscripción lo sitúa entre lo juvenil y lo poético.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Puerta Abierta edita Vivencias, sueños y desilusiones en Tapa blanda con 236 páginas en castellano. La ficha no contempla variantes en tapa dura, lector electrónico ni audiolibro.",
+      "texto": "Editorial Puerta Abierta lo publica en tapa blanda con 236 páginas e ISBN 9786280194790. La fecha editorial es 2026-10-04 y el idioma citado, castellano. No se citan Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde aún respira tu nombre, de Javier Imaz Fandos, concentra su título en un nombre que respira. Sr. Jorge Antonio Escobar, en cambio, enumera vivencias, sueños y desilusiones. Uno apunta a una presencia concreta; el otro, a tres experiencias nombradas en serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388234170"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "06be1b595776a49f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

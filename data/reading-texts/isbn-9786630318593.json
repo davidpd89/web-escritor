@@ -1,29 +1,44 @@
 {
   "id": "isbn-9786630318593",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja la agricultura urbana y quiere ver el comportamiento concreto en la ciudad de Matanzas entre 2020 y 2025. No es una guía general de huerto doméstico ni una narración, es un trabajo de 56 páginas centrado en ese caso local.",
+      "texto": "Matanzas, Cuba, y el periodo 2020-2025 delimitan Agricultura Urbana En La Ciudad de Matanzas, Cuba. Milagros de la Conce Alfonso Cabrera y Yoel Sanabria Yanes firman un estudio breve de 56 páginas sobre ese caso concreto.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 56 páginas según la edición de Editorial Academica Espanola. Ese soporte ligero facilita subrayar, llevarlo a campo o a clase y consultarlo como documento de trabajo.",
+      "texto": "Milagros de la Conce Alfonso Cabrera y Yoel Sanabria Yanes firman 56 páginas en tapa blanda para Editorial Academica Espanola, con fecha 2026-09-10. El ISBN 9786630318593 corresponde a ese estudio en castellano sobre Matanzas, Cuba, en 2020-2025, sin edición en Kindle registrada.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biofertilizantes y bioestimulantes: la nueva era de la agricultura, de Gisela Marisol Seimandi y Marcos Gabriel Derita, trata agricultura desde los insumos. Agricultura Urbana En La Ciudad de Matanzas, Cuba se centra en cambio en una ciudad y en los años 2020-2025.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786630106770"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ccded3afca3206b7",
+  "fuente_hash": "a656e515b2515e7c",
   "origen": "meta-web"
 }

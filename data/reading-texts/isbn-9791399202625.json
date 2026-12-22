@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perrine Tripier firma Caparazón, una obra de narrativa contemporánea publicada por Sigilo Editorial el 14 de octubre de 2026. Sus 208 páginas se dirigen a quienes buscan relatos breves dentro de este sello sin que consten franjas de edad específicas.",
+      "texto": "Caparazón, una sola palabra, titula la obra de Perrine Tripier clasificada en narrativa contemporánea. Sigilo Editorial fija la fecha editorial en el 2026-10-14. Sus 208 páginas sitúan la lectura en una extensión media.",
       "evidencias": [
         "titulo",
         "autores",
@@ -16,18 +16,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sigilo Editorial ofrece Caparazón en tapa blanda y Kindle. La edición impresa reúne 208 páginas, mientras que el formato digital replica el texto en lector electrónico con publicación fechada el 14 de octubre de 2026.",
+      "texto": "Caparazón, de Perrine Tripier, se ofrece con Sigilo Editorial en tapa blanda y también en Kindle. La presentación impresa suma 208 páginas en castellano y la fecha editorial es el 2026-10-14. El ISBN 9791399202625 no incluye audiolibro entre sus formatos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amores de Tedio, de Gustavo Gómez Vélez, nombra amores y tedio, mientras Caparazón se reduce a una sola palabra. Basta con vivir (Áncora & Delfín), de Carmen Amoraga, lleva además la referencia Áncora & Delfín en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780557460700",
+        "isbn-9788423352876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8fa18dd2d587bb2a",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

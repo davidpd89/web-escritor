@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sara Andaluz firma Eres el brillo en una noche de estrellas, romance y narrativa contemporánea de 358 páginas. El título en segunda persona y la imagen de la noche de estrellas orientan la lectura hacia una relación contada desde el destinatario.",
+      "texto": "Sara Andaluz firma una historia clasificada como romance, narrativa contemporánea y aventuras. Eres el brillo en una noche de estrellas apunta desde el título a un vínculo amoroso como centro de la lectura.",
       "evidencias": [
         "autores",
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sara Andaluz Rodríguez consta como editora de la versión en tapa blanda, con ISBN 9788409934027 y publicación el 2026-11-30. Junto a ese impreso en castellano figura también Kindle entre los formatos disponibles.",
+      "texto": "358 páginas tiene el impreso en tapa blanda de Sara Andaluz Rodríguez para Eres el brillo en una noche de estrellas. Sara Andaluz también lo ofrece en Kindle, en castellano. No hay tapa dura ni audiolibro entre las dos vías de lectura.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion",
-        "isbn13",
-        "fecha_publicacion",
-        "idioma",
-        "formatos_disponibles"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciudades de papel, de John Green, sirve como contraste de narrativa contemporánea con componente amoroso. Donde aún late el verano: Cuando el amor deja de esconderse: 2 (Un amor de verano) se identifica en su título como segunda entrega, mientras que Eres el brillo en una noche de estrellas no lleva numeración.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415594284",
+        "isbn-9788409928682"
       ]
     }
   ],

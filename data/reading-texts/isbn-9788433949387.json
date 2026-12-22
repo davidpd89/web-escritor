@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Nuevo Periodismo (Crónicas), de Tom Wolfe, se clasifica en ensayo y se incluye en Crónicas. Editorial Anagrama lo publica en 224 páginas, con el periodismo nombrado directamente en el título.",
+      "texto": "224 páginas de ensayo dedica Tom Wolfe a El Nuevo Periodismo (Crónicas). Quien estudie periodismo o siga las crónicas como forma encuentra el tema nombrado en el título y en la colección Crónicas. Editorial Anagrama lo publica en castellano con fecha 2026-04-08.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "autores",
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Anagrama edita El Nuevo Periodismo (Crónicas) en castellano y en tapa blanda, con 224 páginas. Es el único formato disponible, sin Kindle ni audiolibro para este volumen de Crónicas.",
+      "texto": "Editorial Anagrama deja a Tom Wolfe en tapa blanda, con 224 páginas en castellano. El ISBN 9788433949387 corresponde a El Nuevo Periodismo (Crónicas), fechado el 2026-04-08. Kindle y audiolibro no aparecen entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las crónicas de IAG: La carrera por la inteligencia artificial general (Crónica y Periodismo), de Kevin Roose, aplica la crónica a la inteligencia artificial general. El Nuevo Periodismo (Crónicas), de Tom Wolfe, se ocupa del nuevo periodismo como forma.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388092787"
       ]
     }
   ],

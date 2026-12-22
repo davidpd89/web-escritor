@@ -4,44 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela de ajedrez se presenta aquí en 106 páginas de Stefan Zweig, con edición anotada y prólogo. Independently Published la fecha el 5 de mayo de 2026 bajo UNIVERSO STEFAN ZWEIG. Apunta a quien quiere la narración del ajedrez con anotaciones, no solo el texto suelto en una edición corriente.",
+      "texto": "Stefan Zweig firma una novela breve centrada en el ajedrez, según anuncia el título. Con 106 páginas, pide una lectura concentrada en una sola pieza narrativa y no una saga extensa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "UNIVERSO STEFAN ZWEIG agrupa esta Novela de ajedrez anotada y con prólogo, rasgos que la separan de una reproducción sin aparato. Independently Published la fecha el 5 de mayo de 2026 y la registra con ISBN 9798195713263. El texto está en castellano y ocupa 106 páginas.",
+      "evidencias": [
+        "titulo",
         "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "isbn13",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Independently Published ofrece esta Novela de ajedrez anotada solo en tapa blanda, con 106 páginas. La fecha editorial es el 5 de mayo de 2026, el idioma es castellano y no hay Kindle ni audiolibro entre los formatos disponibles. El impreso anotado es, por tanto, la única forma de esta versión.",
+      "texto": "ISBN 9798195713263 identifica la tapa blanda de 106 páginas de Independently Published, fechada el 5 de mayo de 2026. Ese único impreso reúne la Novela de ajedrez de Stefan Zweig con prólogo y anotaciones de UNIVERSO STEFAN ZWEIG. La lista de formatos disponibles no incluye Kindle ni audiolibro, así que la lectura anotada se hace sobre papel en castellano.",
       "evidencias": [
-        "editorial",
-        "titulo",
+        "isbn13",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "sinopsis_editorial",
-        "idioma"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carta de una desconocida: Edición con prólogo y notas comparte el acompañamiento editorial, pero cambia el ajedrez por una carta. Una historia crepuscular: 69 anuncia un tono crepuscular, frente al tablero que nombra este título.",
+      "texto": "Novela de ajedrez: 10 repite título y autor, Stefan Zweig, pero no anuncia prólogo ni anotaciones. Carta de una desconocida: Edición con prólogo y notas comparte el aparato de prólogo, aunque cambia la pieza narrativa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410392540",
-        "isbn-9788416011681"
+        "isbn-9788495359452",
+        "isbn-9788410392540"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: repite otro bloque",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "d4113db2bad68c1b",
   "origen": "meta-web"

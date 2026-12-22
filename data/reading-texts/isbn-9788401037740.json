@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Al calor de tu nombre, de Selena Millares, se clasifica en novela histórica y aparece en Éxitos. El título centra la historia en un nombre propio evocado por su calor. Sus 536 páginas exigen una lectura larga dentro de ese género.",
+      "texto": "Al calor de tu nombre (Éxitos), de Selena Millares, pertenece a la novela histórica y también aparece vinculada a la narrativa contemporánea. El título introduce una referencia personal y afectiva, mientras Plaza & Janés la publica dentro de la línea Éxitos. Su clasificación corresponde a ficción histórica para adultos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Plaza & Janés fecha su edición en castellano el 2026-05-07, con ISBN 9788401037740. Hay tapa blanda, Kindle y audiolibro, tres formatos para la misma novela. La elección queda entre impreso, digital y escucha.",
+      "texto": "Al calor de tu nombre (Éxitos) se ofrece en tapa blanda, Kindle y audiolibro. La edición impresa de Plaza & Janés tiene 536 páginas en castellano y fecha de publicación 2026-05-07. Selena Millares firma esta obra, que cuenta con alternativas de lectura digital y escucha.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "editorial",
+        "numero_paginas",
         "idioma",
         "fecha_publicacion",
-        "isbn13",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La noche cae sobre Shanghái (Éxitos), de Luis Melgar, comparte con Al calor de tu nombre (Éxitos) su pertenencia a la línea Éxitos y su relación con la ficción histórica. El título de Luis Melgar sitúa expresamente la acción en Shanghái, mientras Selena Millares utiliza una referencia afectiva sin señalar un lugar concreto. La diferencia visible está en la ambientación anunciada frente al vínculo personal sugerido.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788401036361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "967252692a6f53d9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

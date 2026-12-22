@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía, aventuras y ciencia ficción de Laura Laura Gallego. No encaja con quien busque narrativa realista, porque Las Hijas de Tara (Ciencia Ficción) suma 320 páginas de ese registro.",
+      "texto": "Las Hijas de Tara (Ciencia Ficción), de Laura Laura Gallego, se sitúa en la narrativa juvenil de ciencia ficción, con elementos de fantasía y aventuras según su clasificación editorial. El propio título señala la ciencia ficción como referencia principal. La extensión de 320 páginas permite identificarla como una novela juvenil de cierta longitud.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Las Hijas de Tara (Ciencia Ficción) se ofrece como libro de bolsillo de Booket con 320 páginas para llevar en mochila. El ejemplar físico facilita prestarlo a otro lector juvenil o guardarlo tras la lectura. Quien lo quiera en móvil no tiene esa opción entre los formatos ofrecidos.",
+      "texto": "Las Hijas de Tara (Ciencia Ficción) cuenta con una edición de bolsillo de Booket, encuadernada en tapa blanda. Tiene 320 páginas en castellano y fecha de publicación del 2021-05-12. Es la presentación recogida para esta obra de Laura Laura Gallego.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
         "edicion",
         "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "fecha_publicacion",
+        "autores",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., por la fantasía juvenil que sugieren ambos títulos. Se diferencia de Crónicas de un viaje por la Atlántida, de Héctor Belmar Garrido, por autoría y por la marca de ciencia ficción de Las Hijas de Tara (Ciencia Ficción).",
+      "texto": "El espíritu del mago: Saga de Tramórea, 2 (Literatura fantástica) comparte con Las Hijas de Tara (Ciencia Ficción) su relación con la fantasía. La diferencia principal está en la identificación de cada obra: el título de Javier Negrete señala su pertenencia a la Saga de Tramórea, mientras que el de Laura Laura Gallego destaca la ciencia ficción y también se clasifica como aventura juvenil.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9781953540522",
-        "isbn-9791388449482"
+        "isbn-9788445076798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "297584888d221e5e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

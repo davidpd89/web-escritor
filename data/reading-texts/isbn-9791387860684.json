@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Barraycoa Martínez examina Risa, sonrisa, carcajada. La tragedia del homo ridens: 4 (Custodia) desde el ensayo y la filosofía. Quien busca una reflexión extensa sobre la risa encuentra 338 páginas.",
+      "texto": "Javier Barraycoa Martínez firma un ensayo vinculado a la serie Custodia que gira en torno a la risa y la tragedia del homo ridens. Publicado por CEU Ediciones el 20 de octubre de 2026, su extensión de 338 páginas responde a una lectura sostenida sobre filosofía y ensayo.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "CEU Ediciones publica Risa, sonrisa, carcajada. La tragedia del homo ridens: 4 (Custodia) en tapa blanda. Javier Barraycoa Martínez suma 338 páginas en castellano, sin formatos digitales citados.",
+      "texto": "Tapa blanda es la única opción registrada para Risa, sonrisa, carcajada. La tragedia del homo ridens: 4 (Custodia) en CEU Ediciones. El ejemplar reúne 338 páginas en castellano bajo la identificación ISBN 9791387860684.",
       "evidencias": [
-        "editorial",
+        "formatos_disponibles",
         "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cuestiones liberales: Historia de una metamorfosis, de Luis Martínez de Velasco, centrado en la burocratización según Max Weber, este volumen se aproxima a la reflexión filosófica desde la risa. Con Almas sin cuerpo, cuerpos sin alma: Obra ganadora de la X Edición del Premio Diderot de Ensayo 2026, de Eduardo Abril Acero, comparte el terreno ensayístico, aunque aquella parte de la tensión entre locura y razón.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399308365",
+        "isbn-9791399308396"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7eec08fa9a1bb8e0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

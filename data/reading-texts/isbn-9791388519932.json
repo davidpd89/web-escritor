@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noé A. Maffeo reúne en Área ciclogénica (Una habitación propia) una propuesta breve de 72 páginas. El subtítulo Una habitación propia marca el espacio desde el que se plantea la lectura.",
+      "texto": "Área ciclogénica (Una habitación propia) cruza humor y relatos en solo 72 páginas de Noé A. Maffeo. Talón de Aquiles lo fecha el 2026-09-07 y lo coloca en Una habitación propia, marco que distingue esta pieza breve. El título meteorológico marca el tono frente a una novela extensa.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "numero_paginas",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Área ciclogénica (Una habitación propia), de Noé A. Maffeo, sale con Talón de Aquiles en tapa blanda y en castellano. La edición suma 72 páginas y tiene fecha de publicación 2026-09-07. No aparece Kindle ni audiolibro, así que no hay alternativa digital para este título.",
+      "texto": "Área ciclogénica (Una habitación propia) consta solo en tapa blanda, publicada por Talón de Aquiles el 2026-09-07. Son 72 páginas en castellano de Noé A. Maffeo, entre humor y relatos, identificadas por el ISBN 9791388519932. No aparece Kindle ni tapa dura, así que la elección se reduce a ese cuaderno breve impreso.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "categorias",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estamos hechos de partes que nos falt_n: Viñetas y relatos (Cuentahílos), de Roberto Villar Blanco, combina viñetas y relatos, frente al humor breve de Noé A. Maffeo. Fatal, gracias, de Oti Corona Bonet, condensa su tono en una respuesta cortés a un mal resultado.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388205798",
+        "isbn-9788494704390"
       ]
     }
   ],

@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguidores de la narrativa contemporánea en un recorrido de 272 páginas tienen en ¿Qué soy, un ciervo? (Panorama de narrativas) una obra de Polly Barton. La pertenencia a Panorama de narrativas y su publicación en Editorial Anagrama marcan un perfil de ficción breve o media en castellano.",
+      "texto": "¿Qué soy, un ciervo? (Panorama de narrativas), de Polly Barton, se sitúa en la narrativa contemporánea con 272 páginas. La pregunta del título marca una voz centrada en la identidad y la extrañeza cotidiana. Resulta afín a quienes siguen la colección Panorama de narrativas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Anagrama ofrece ¿Qué soy, un ciervo? (Panorama de narrativas) en tapa blanda, con 272 páginas, y también en Kindle. La edición en papel reúne esas 272 páginas bajo el sello Panorama de narrativas, sin audiolibro listado en los formatos disponibles.",
+      "texto": "Doscientas setenta y dos páginas reúne la edición de Editorial Anagrama en tapa blanda, fechada el 2026-09-30. El catálogo recoge también disponibilidad en Kindle para este título. La referencia impresa corresponde al ISBN 9788433951144 en castellano.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En relación con Psicopompo (Panorama de narrativas), de Amélie Nothomb, ¿Qué soy, un ciervo? (Panorama de narrativas) comparte el trabajo sobre la metamorfosis y el extrañamiento del yo. Frente a Las gratitudes: 1041 (Panorama de narrativas), de Delphine de Vigan, desplaza el foco desde el vínculo familiar hacia una indagación más ensayística de la identidad.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433980830",
+        "isbn-9788433949233"
       ]
     }
   ],

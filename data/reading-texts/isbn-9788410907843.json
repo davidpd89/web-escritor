@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un enigma ligado al ciclo troyano vertebra La última princesa de Troya, novela de 450 páginas firmada por Paco Belda y publicada por Editorial Letra Minúscula el 2026-10-06. Encaja con lectores que prefieren tramas de intriga y desplazamiento dentro de una extensión media-alta.",
+      "texto": "La última princesa de Troya, firmada por Paco Belda, se mueve entre el misterio, el thriller y las aventuras en una extensión de 450 páginas. El registro combina intriga y acción en una narración en castellano publicada por Editorial Letra Minúscula. Quien busque una trama centrada en el enigma y el desplazamiento encuentra aquí el eje de la obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Letra Minúscula publica La última princesa de Troya en tapa blanda con 450 páginas y también ofrece edición Kindle. Elegir la tapa blanda implica el volumen físico de 450 páginas de Editorial Letra Minúscula; Kindle ofrece el texto en formato electrónico.",
+      "texto": "Cuatrocientas cincuenta páginas reúne la edición de Editorial Letra Minúscula en tapa blanda, publicada el 2026-10-06. El catálogo también registra disponibilidad en Kindle para esa misma obra. La versión impresa mantiene la estructura de volumen único con ISBN 9788410907843.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El hermano de la princesa de ukok, de Luis Alberto Serrano, La última princesa de Troya comparte el motivo de la realeza en el título. A diferencia de ese contraste, el cruce con Cazadores de leyendas 1 - El Dragón de Sierra Morena: Tú decides la aventura (Jóvenes lectores), de Carlos G. Gurpegui, acerca el componente aventurero, aunque aquí no hay ramificación interactiva.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409902712",
+        "isbn-9788419688187"
       ]
     }
   ],

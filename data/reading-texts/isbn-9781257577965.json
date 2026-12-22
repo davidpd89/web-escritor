@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "125 páginas y una imagen de separación en el título definen la propuesta de Jese Otniel Torres Sandoval. Las manos que nos separan se sitúa en narrativa contemporánea y también en aventuras, en castellano y con fecha editorial 2025-11-22.",
+      "texto": "Las manos que nos separan, de Jese Otniel Torres Sandoval, pertenece a la narrativa contemporánea con una vinculación editorial a las aventuras. El título introduce la separación mediante la imagen de unas manos. Su clasificación orienta la lectura hacia quienes buscan ficción contemporánea relacionada con ambos ámbitos.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
         "autores",
-        "sinopsis_editorial",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las manos que nos separan puede elegirse en tapa blanda o Kindle. La edición impresa de Lulu.com tiene 125 páginas y está publicada en castellano. Kindle es la alternativa digital de esta obra de Jese Otniel Torres Sandoval, cuya fecha editorial es 2025-11-22.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "idioma",
         "fecha_publicacion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lulu.com ofrece Las manos que nos separan en tapa blanda y en Kindle. La versión impresa tiene 125 páginas, frente a la lectura digital del mismo título.",
+      "modulo": "lecturas_afines",
+      "texto": "Audaces del destino: Aventuras de tres almas ineludibles, de José Ángel Fuentes Canuesco, comparte con Las manos que nos separan su vinculación con las aventuras y las relaciones entre personas. La diferencia está en el motivo anunciado: José Ángel Fuentes Canuesco presenta tres almas relacionadas con el destino, mientras que Jese Otniel Torres Sandoval destaca la separación mediante unas manos.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399091243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f29d40551d52879a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

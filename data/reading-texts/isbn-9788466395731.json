@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cruza neurociencia, historia y psicoanálisis sobre la horticultura, desde el abuelo de la autora tras la Primera Guerra Mundial hasta Freud y casos clínicos. Sue Stuart-Smith reúne en 344 páginas un ensayo sobre jardinería y salud mental.",
+      "texto": "Sue Stuart-Smith examina cómo la jardinería afecta a presos, jóvenes en riesgo de exclusión y ancianos. Quien busque esa relación entre mente y jardín encontrará también a Freud, a su abuelo tras la Primera Guerra Mundial y casos de sus pacientes.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo publica La mente bien ajardinada: Las ventajas de vivir al ritmo de las plantas (Best Seller | Ficción) en tapa dura, tapa blanda de 344 páginas, Kindle y audiolibro. La edición en tapa dura y la de bolsillo ofrecen dos acabados físicos para un volumen de 344 páginas, mientras el audiolibro permite seguir los casos clínicos de forma continua.",
+      "texto": "Penguin Bolsillo ofrece 344 páginas en libro de bolsillo, dentro de una oferta que incluye tapa dura, tapa blanda, Kindle y audiolibro. La elección es entre dos encuadernaciones impresas y las versiones digital y escuchada.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ama tu sistema nervioso, de Elsa Bonafonte, comparte el interés por el bienestar mental desde otro título centrado en el sistema nervioso. La mente bien ajardinada: Las ventajas de vivir al ritmo de las plantas (Best Seller | Ficción) llega a ese terreno mediante jardines, horticultura e historias clínicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419820853"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6cf9235b75d1e38f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca romance contemporáneo con ambientación acogedora de pensión. Las dulces aventuras en la pensión Cinnamon Spice (ROMÁNTICA), de Harper Graham, tiene 352 páginas y no encaja con quien quiera misterio o ciencia ficción.",
+      "texto": "Pensión Cinnamon Spice es el lugar que da nombre a Las dulces aventuras en la pensión Cinnamon Spice (ROMÁNTICA), de Harper Graham. La marca ROMÁNTICA y esa pensión delimitan el tipo de historia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa dura entre los formatos disponibles. Con 352 páginas, la edición de Newton Compton Editores en tapa dura aguanta mejor el uso continuado y funciona como regalo.",
+      "texto": "Harper Graham y su pensión Cinnamon Spice ocupan 352 páginas en tapa dura en Newton Compton Editores. Las dulces aventuras en la pensión Cinnamon Spice (ROMÁNTICA) sale en castellano el 2026-09-14, y los formatos disponibles dejan fuera la tapa blanda y el Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor y secretos en la librería del lago (ROMÁNTICA), de Laura Bloom, también une romance y un lugar concreto, una librería del lago. Harper Graham cambia ese escenario por la pensión Cinnamon Spice y habla de dulces aventuras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788629"
       ]
     }
   ],

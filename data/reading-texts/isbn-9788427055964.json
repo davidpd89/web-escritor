@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bones sobrevive en un escenario postapocalíptico tras huir de saqueadores que explotaban su don para sanar heridas mortales. Conviene a lectores de fantasía romántica que buscan refugio en una fortaleza y tensión de rebelión.",
+      "texto": "Bones: ¿Cuál es tu razón para sobrevivir?: 1 (Matchstories Romántica Fantasy) combina supervivencia postapocalíptica y romance alrededor de una protagonista capaz de sanar heridas mortales. Bones escapa de sus captores y llega al Vault, una fortaleza donde busca protección. El título identifica la novela como el n.º 1 de Matchstories Romántica Fantasy.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El título lo identifica como el n.º 1 y combina supervivencia, conflicto armado y romance. La llegada al Vault abre el dilema entre mantenerse a salvo o implicarse en una revuelta.",
+      "texto": "Bones afronta un conflicto de supervivencia porque su capacidad para sanar heridas mortales despierta el interés de quienes explotan ese poder. Tras huir de sus captores, encuentra refugio en el Vault y entra en contacto con posibles aliados. La historia relaciona una rebelión incipiente con el desarrollo de un vínculo amoroso.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
@@ -20,28 +21,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Martínez Roca comercializa este tomo en tapa blanda de 640 páginas junto con edición Kindle. Su extensión amplia pesa más en el papel que en la lectura electrónica.",
+      "texto": "Bones figura en tapa blanda y Kindle. Ediciones Martínez Roca publica la versión impresa en castellano, con 640 páginas. El ISBN 9788427055964 identifica esa edición, fechada el 2027-01-13.",
       "evidencias": [
+        "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Marcada por los dioses (Novela), el conflicto se ancla aquí en un entorno postapocalíptico y en la huida de captores más que en cortes divinas. Comparada con Oscura (edición limitada) (El Bosque Voraz 2) (Campaña | Ahora por menos), funciona como punto de partida de serie en vez de continuación.",
+      "texto": "La explosión del Fuegoeterno y Bones presentan conflictos fantásticos donde las alianzas condicionan la supervivencia. Penn Cole sitúa a Diem al frente de una unión de mortales, Descendientes y Guardianes tras obtener las nueve Coronas. La historia de Bones transcurre en un mundo postapocalíptico donde encuentra refugio en el Vault mientras comienza una rebelión.",
       "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387905767",
-        "isbn-9788466395434"
+        "isbn-9788410116092"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "02cb6ff79388b9cf",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

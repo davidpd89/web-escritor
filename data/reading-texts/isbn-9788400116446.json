@@ -4,35 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amparo Querol, Ramón González y José Manuel Guillamón firman un volumen sobre levaduras en los alimentos. Quien quiere entender su papel desde la fermentación hasta la biotecnología tiene aquí ese recorrido en 112 páginas.",
+      "texto": "Amparo Querol, Ramón González y José Manuel Guillamón tratan en Las levaduras en los alimentos: Desde la fermentación a la revolución biotecnológica: 181 (¿Que sabemos de?) el papel de estos microorganismos en la alimentación. Con 112 páginas, encaja con lectores interesados en procesos de fermentación y aplicaciones biotecnológicas. La propuesta responde a consultas breves de divulgación científica más que a un manual de laboratorio.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Desde la fermentación a la revolución biotecnológica marca el arco temático de Las levaduras en los alimentos. El enfoque conecta el alimento cotidiano con ese cambio biotecnológico, dentro de ¿Que sabemos de? como n.º 181.",
+      "texto": "El recorrido abarca desde la fermentación tradicional hasta la revolución biotecnológica aplicada a los alimentos. La colección 181 (¿Que sabemos de?) estructura el tema como síntesis divulgativa. Su enfoque conecta la microbiología alimentaria con el desarrollo técnico reciente.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "112 páginas en tapa blanda forman Las levaduras en los alimentos, n.º 181 de ¿Que sabemos de?, de Amparo Querol, Ramón González y José Manuel Guillamón. Consejo Superior de Investigaciones Científicas lo publica el 2026-10-09 solo en esa presentación impresa. Quien siga la colección en papel mantiene el mismo formato que anuncia la serie.",
+      "texto": "Consejo Superior de Investigaciones Científicas edita Las levaduras en los alimentos: Desde la fermentación a la revolución biotecnológica: 181 (¿Que sabemos de?) en tapa blanda, con 112 páginas en castellano. La publicación figura fechada el 2026-10-09. Tapa blanda es el único formato recogido.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "autores",
         "editorial",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a La nanocelulosa: 175 (¿QUÉ SABEMOS DE?), de Jose Miguel González Domínguez: La nanocelulosa: 175 (¿QUÉ SABEMOS DE?), de Jose Miguel González Domínguez. comparte el formato sintético de la serie, pero aquí el foco recae en los alimentos y la fermentación. A diferencia de Cosmos: Ensayo de una descripción física del mundo (SIN COLECCION), de Alexander von Humboldt: Cosmos: Ensayo de una descripción física del mundo (SIN COLECCION), de Alexander von Humboldt., no pretende un panorama cosmológico general sino un estudio acotado.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788400093082",
+        "isbn-9788410675476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "150e96b34229f877",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

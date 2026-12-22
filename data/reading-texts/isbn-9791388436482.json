@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuéntalo: 0 (La mirada de Daniel), de Sara Vallejo Pascual, aparece identificado como el n.º 0 de su serie en Babidi-bú. Sus 48 páginas en castellano se vinculan a aventuras y autoayuda según la editorial. El planteamiento se apoya en la numeración inicial de la colección sin detallar tramas adicionales.",
+      "texto": "Sara Vallejo Pascual firma Cuéntalo: 0 (La mirada de Daniel), incluido en infantil y también señalado en aventuras y autoayuda. Sus 48 páginas y la colección La mirada de Daniel marcan un álbum breve para público infantil.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Babidi-bú publica Cuéntalo: 0 (La mirada de Daniel) en tapa dura con 48 páginas y fecha del 2026-11-09. Es el único soporte registrado, en castellano. Quien revise esta ficha no dispone de variante en rústica ni en edición electrónica.",
+      "texto": "Cuéntalo: 0 (La mirada de Daniel), de Sara Vallejo Pascual, sale en Babidi-bú el 2026-11-09. La opción recogida es tapa dura en castellano, identificada por 9791388436482. Tiene 48 páginas y la ficha lo incluye en infantil, aventuras y autoayuda.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas",
         "fecha_publicacion",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fini se come su miedo: 0 (La mirada de Daniel) comparte colección y numeración con Cuéntalo: 0 (La mirada de Daniel). Se diferencian en el foco del título: Fini y su miedo frente al imperativo Cuéntalo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388436703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0e3703aec42af7e4",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

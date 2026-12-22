@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788418885686",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Arantxa Cortés firma una pieza de Teatro contemporáneo cuyo título confunde a un turista con una pelota de fútbol. Quien lee teatro actual breve encuentra aquí el número 168 de esa colección.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Ediciones Invasoras lo publica en tapa blanda con 60 páginas. La noche en la que confundí a un turista con una pelota de fútbol: 168 (Teatro contemporáneo) consta solo en ese formato.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Èdip-X, Finisterra, La fe, El negro: 6 (Ínsula Dramatària Josep Lluís Sirera) incluye a Arantxa Cortés entre sus autores y reúne varias piezas. Frente a ese volumen compartido, este título presenta una sola obra identificada como 168.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788448271985"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "e61d1fc09b764736",
+  "origen": "meta-web"
+}

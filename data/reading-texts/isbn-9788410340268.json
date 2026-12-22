@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica y aventuras en una lectura de 352 páginas. Quien prefiera narrativa contemporánea sin componente histórico encontrará aquí otro tipo de propuesta.",
+      "texto": "Tania James escribe El botín como novela histórica con aventuras, en castellano y con fecha editorial 2026-09-10. Las 352 páginas marcan una extensión media para ese cruce entre época pasada y acción.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es tapa blanda, un formato manejable para llevar y leer fuera de casa. Con 352 páginas, conviene a quien quiere un ejemplar físico sin el peso añadido de una edición rígida.",
+      "texto": "Salamandra edita El botín en tapa blanda con 352 páginas. No constan Kindle, audiolibro ni tapa dura, así que la elección se reduce a esa edición impresa en castellano.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El romántico (Literaturas), de William Boyd, y El loco de la catedral (Novela), de Pedro Luis Gómez Carmona, figuran como afines. El botín, de Tania James, se distingue porque su ficha suma aventuras a la novela histórica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370203214",
+        "isbn-9788420476926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d58da1beb200d68",
+  "fuente_hash": "6c508611f7ac90fa",
   "origen": "meta-web"
 }

@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan ciencia ficción extensa en español de 570 páginas encuentran en Los centinelas del tiempo una propuesta centrada en ese género. Firmada por Iñigo Hermosilla Moya y editada por Grupo Editorial Círculo Rojo, resulta menos indicada para lectores que prefieren novelas breves o temáticas ajenas a la ciencia ficción.",
+      "texto": "570 páginas dan a Los centinelas del tiempo, de Iñigo Hermosilla Moya, una extensión larga dentro de la ciencia ficción. Los centinelas y el tiempo son los dos elementos que el título pone en el centro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los 570 páginas de esta edición en tapa blanda de Grupo Editorial Círculo Rojo SL ofrecen una lectura física manejable para llevar en mochila o estantería. Al figurar solo tapa blanda entre los formatos disponibles, no cubre la lectura en pantalla ni la escucha en audio.",
+      "texto": "570 páginas en tapa blanda dan cuerpo a Los centinelas del tiempo, de Iñigo Hermosilla Moya, en Grupo Editorial Círculo Rojo. La edición en castellano, de 2026-09-14, es la única entre los formatos disponibles, así que ese volumen extenso no tiene versión en tapa dura ni en Kindle.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Camino de Espejos, de Juan José Fernández-Santiago, anuncia un camino y espejos como imágenes centrales. Iñigo Hermosilla Moya anuncia centinelas del tiempo, con el tiempo como eje nombrado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370609481"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "313fa290bb12cbd7",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }
