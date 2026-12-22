@@ -13,7 +13,7 @@ import copilot_web
 class CarrilesTests(unittest.TestCase):
     def test_grouping_preserves_both_workers_paths_and_direction(self):
         args = SimpleNamespace(base=Path('servicio'), agrupar_autor=True, batch=20)
-        self.assertEqual([x[2] for x in carriles.CARRILES], [9229, 9239, 9264])
+        self.assertEqual([x[2] for x in carriles.CARRILES], [9267, 9239, 9264])
         for name, provider, port, reverse in carriles.CARRILES:
             command = carriles.orden(args, name, provider, port, reverse)
             for flag, expected in [('--puerto', str(port)), ('--proveedor', provider),
