@@ -76,5 +76,24 @@ class AuthorLinksTest(unittest.TestCase):
                     self.assertNotIn('href="' + url.replace('&', '&amp;') + '"', page.read_text(encoding='utf-8'), (url, page))
 
 
+class OwnBookSourcesTest(unittest.TestCase):
+    def test_own_book_source_is_linked_only_if_its_page_is_built(self):
+        # fornax (#2641, 22/12): la fuente citaba la URL de antes de reparar el título; viva en producción, rota en la construcción.
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('build_fuente_interna', ROOT / 'scripts/build-reading-catalogue.py')
+        builder = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(builder)
+        old, new = builder.SITE + '/recomendaciones/libros/viejo/', builder.SITE + '/recomendaciones/libros/nuevo/'
+        links._cache.clear()
+        self.addCleanup(links._cache.clear)
+        links._cache[links.ROOT / links.STATE] = {old: {'estado': 200}, new: {'estado': 200}}
+        builder.PUBLISHED_URLS = {'/recomendaciones/libros/nuevo/'}
+        self.assertFalse(builder.source_linkable(old))
+        self.assertTrue(builder.source_linkable(new))
+        self.assertFalse(builder.source_linkable(builder.SITE + '/recomendaciones/autores/x/'))  # sin comprobar
+        builder.PUBLISHED_URLS = None
+        self.assertTrue(builder.source_linkable(old))
+
+
 if __name__ == '__main__':
     unittest.main()

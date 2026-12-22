@@ -223,6 +223,10 @@ OFFER_MAX_DAYS = 3
 # Día del último barrido de precios (máxima fecha_verificacion con precio). Las ofertas reconfirmadas ese día
 # no llevan fecha en el HTML: el navegador la lee de ofertas-estado.json, así reconfirmar no reescribe fichas.
 OFFERS_SWEEP = ''
+# Rutas de las fichas de libro que se pintan en esta construcción. Los textos GPT de autor citan fichas propias por URL
+# y el slug cambia al reparar un título: una URL vieja «viva» en producción era enlace roto para check-internal-graph
+# (fornax, #2641, 22/12). None = sin construir (tests sueltos): se confía en reading-author-links.
+PUBLISHED_URLS = None
 OFFERS_STATE_PATH = 'recomendaciones/ofertas-estado.json'
 BOOK_FIELDS = set("id slug titulo autores descripcion_breve estado portada_local portada_fuente_url portada_edicion_verificada autorizacion_o_base_uso portada_fecha_revision portada_ancho portada_alto fuente_bibliografica_url fecha_verificacion descripcion_original_confirmada url_amazon_afiliada isbn13 edicion editorial fecha_publicacion anio_publicacion numero_paginas fuente_publicacion_url idioma edad_recomendada fuente_edad_url avisos_contenido lectura_personal_confirmada evidencia_lectura autoria_propia resenas fragmento_url fecha_actualizacion editorial_catalogo_slug pvp_centimos pvp_fecha_verificacion audio_descripcion audio_voz formatos_compra fragmento_texto fragmento_uso_autorizado fragmento_base_uso audio_fragmento".split())
 # «Bolsillo»: otra edición en tapa blanda que Amazon vende en la misma ficha; una fila más con su precio (David, 21/12).
@@ -593,13 +597,23 @@ def validate(data, root, actual):
     published = [b for b in books if b["estado"] == "publicado"]
     # Toda forma de pintar pasa por aquí (render_outputs, tests que llaman a render_hub/render_book): fijar el
     # barrido solo en render_outputs dejaba al resto pintando sin él y el hub no casaba con el generado (#1873).
-    global OFFERS_SWEEP  # skipcq: PYL-W0603 - derivado de los libros validados, antes de pintar
+    global OFFERS_SWEEP, PUBLISHED_URLS  # skipcq: PYL-W0603 - derivado de los libros validados, antes de pintar
     OFFERS_SWEEP = offers_sweep(published)
+    PUBLISHED_URLS = {url(b) for b in published}
     return published
 
 
 def url(b):
     return f"/recomendaciones/libros/{b['slug']}/"
+
+
+def source_linkable(u):
+    """Fuente de un texto propio que se puede enlazar: una ficha de libro de la web solo si se pinta en esta
+    construcción; el resto, si reading-author-links la vio viva."""
+    path = u[len(SITE):] if u.startswith(SITE + '/') else None
+    if path and path.startswith('/recomendaciones/libros/') and PUBLISHED_URLS is not None:
+        return path in PUBLISHED_URLS
+    return third_party_links.alive(u)
 
 
 # Índice libro → categorías que main() activa solo mientras pinta: sin él, cada ficha recorre todas las relaciones
@@ -3778,7 +3792,7 @@ def author_text_sections(a, t, selected, related_by_name, editions=('author-book
     paragraphs = [p.strip() for p in t['biografia'].split('\n\n') if p.strip()]
     after = ('<section class="catalogue-author-text" aria-labelledby="biografia"><h2 id="biografia">Biografía de ' + esc(name) + '</h2>' + ''.join('<p>' + esc(p) + '</p>' for p in paragraphs)
              + '<p class="catalogue-source">Fuentes: ' + ' · '.join(('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(f.get('titulo') or f['url']) + NEW_TAB + '</a>')
-                                                                  if third_party_links.alive(f['url']) else esc(f.get('titulo') or f['url']) for f in t['fuentes'])
+                                                                  if source_linkable(f['url']) else esc(f.get('titulo') or f['url']) for f in t['fuentes'])
              + ('. Revisado ' + esc(_on_date(life_date_label(t['fecha_revision']))) if t.get('fecha_revision') else '') + '.</p></section>')
     nav.append(('biografia', 'Biografía'))
     similar = [(related_by_name[x['nombre']], x['motivo']) for x in t.get('parecidos', []) if x.get('nombre') in related_by_name]
