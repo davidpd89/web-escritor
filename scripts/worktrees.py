@@ -359,8 +359,8 @@ def limpiar(borrar: bool, repos: list[Path] | None = None, presion: bool = False
             # y una tarea programada puede usarlos sin mover HEAD en días.
             if ((estado in ('SIN-PR', 'MERGED', 'CLOSED') or a_medias) and not usado
                     and horas_sin_tocar(path) >= ABANDONO_HORAS):
-                cambios = git('--no-optional-locks', 'status', '--porcelain', '--untracked-files=no', cwd=path,
-                              check=False).stdout.splitlines()
+                cambios = [c for c in git('--no-optional-locks', 'status', '--porcelain', '-z', '--untracked-files=no',
+                                          cwd=path, check=False).stdout.split('\0') if c]
                 print(f"{'fuera ' if borrar else 'fuera?'} {path.name:24} {rama:42} {estado} (abandonado"
                       f"{', a medias' if a_medias else ''}, {len(cambios)} cambio(s); respaldo en refs/respaldo/wt/)")
                 if borrar and respaldar(path, repo, cambios):
