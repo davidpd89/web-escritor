@@ -1710,7 +1710,10 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     # La segunda opinión de ChatGPT viaja con los textos: el clasificador la aplica en cada carga y corrige el género y
     # el público (antes se quedaba en .local y no corregía nada). Solo de libros publicados; lo ya publicado se conserva.
     published_opinions = tree / 'data/reading-classification-gpt.json'
-    merged = {**read_json(published_opinions, {}), **{i: o for i, o in read_json(CLASIFICACION, {}).items() if i in books}}
+    # Los carriles (Copilot, Gemini, Meta) pasan --out como texto y guardan su opinión en out/clasificacion.opiniones,
+    # no en CLASIFICACION: hasta el 22/12 nadie la publicaba (unas 10 000 opiniones en local). Se juntan las dos.
+    local = {**read_json(out / 'clasificacion.opiniones', {}), **read_json(CLASIFICACION, {})}
+    merged = {**read_json(published_opinions, {}), **{i: o for i, o in local.items() if i in books}}
     if merged != read_json(published_opinions, {}):
         write_json(published_opinions, dict(sorted(merged.items())))
     # Fichas de autor (scripts/reading-author-texts.py): se revalidan con los datos de main antes de copiarlas.
