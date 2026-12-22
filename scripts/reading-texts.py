@@ -1009,7 +1009,7 @@ def needs_login(pg, cc):
     if 'auth' in pg.url or 'login' in pg.url or cc._login_button_visible(pg):
         return True
     try:
-        pg.locator('[contenteditable="true"]').first.wait_for(state='visible', timeout=20000)
+        pg.locator('[contenteditable="true"]').first.wait_for(state='visible', timeout=45000)
         return False
     except Exception:  # noqa: BLE001 - sin editor no se puede escribir
         return True
@@ -1071,9 +1071,11 @@ def chat(question, port, wait_min, follow_up):
                     instant_power(pg)
                 chatgpt_pausa.comprobar_pagina(pg)
                 before = pg.locator(cc.ASSISTANT).count() if n else 0
-                pg.locator('[contenteditable="true"]').first.fill(message)
+                # 22/12: el proyecto tarda en cargar y, al enviar, navega de /project a /c/<id>. El clic se hacía, pero
+                # Playwright esperaba esa navegación 30 s y daba el turno por fallido: una hora con el mismo autor.
+                pg.locator('[contenteditable="true"]').first.fill(message, timeout=60000)
                 pg.wait_for_timeout(2000)
-                pg.locator(cc.SEND_BUTTON).first.click()
+                pg.locator(cc.SEND_BUTTON).first.click(no_wait_after=True, timeout=60000)
                 pg.wait_for_timeout(6000)
             # En un turno posterior, sin esperar al mensaje nuevo se releería la respuesta anterior (ya es JSON válido).
             for _ in range(20 if n else 0):
