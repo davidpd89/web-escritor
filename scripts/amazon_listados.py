@@ -19,6 +19,17 @@ Cada fila va a `fondo.jsonl` (todas, sin olvidar ninguna; se sube una vez al dí
 `amazon-fondo`); las de libros del catálogo y las novedades van además al listado que se publica en la rama. El
 árbol de categorías con sus nombres se publica aparte (`amazon-categorias.json`) para cruzarlo con las nuestras.
 
+Carriles de la carga (`carriles_fondo`, una vez al día al publicar): del fondo pasan al listado todos los libros
+que el catálogo no tiene con fecha desde hoy − VENTANA_CARGA (la misma ventana que la carga nocturna, futuro incluido)
+y, además, PASADO_DIA libros del pasado, del más reciente al más viejo, con un cursor que baja cada día: presente y
+futuro primero, el pasado poco a poco. La copia de la rama solo lleva lo que la carga usa (CAMPOS_RAMA).
+
+Barrido rápido (`importar`): las tarjetas de .local/amazon-barrido/tarjetas.jsonl (una por línea, con su nodo) entran
+en el fondo por la misma `libros()`, desde donde se quedó la vez anterior; su árbol va a ARBOL_BARRIDO.
+
+Campos: CAMPOS_TARJETA son las claves que devuelve el extractor y CAMPOS_FILA dice de cada campo de la fila quién lo
+usa, si está pendiente de una fase o si se descarta (tests/test_amazon_campos_contrato.py lo comprueba).
+
 Sin cupo propio: si Amazon pide captcha, el bucle que lo llama (scripts/reading-amazon-audit.py) espera.
 """
 from __future__ import annotations
@@ -52,7 +63,40 @@ EXTRACTOR = Path(__file__).with_name('amazon_listados_extraer.js')
 CASTELLANO = '15428535031'  # p_n_feature_browse-bin «Español» en Libros de amazon.es
 FRESH_BACK = 7  # días hacia atrás que aún cuentan como novedad: como semillas_fechas
 FILTROS = frozenset({CASTELLANO})  # ids de filtros del rh que no son departamentos: nunca entran en el árbol
-TOPE_PAGINAS = 400  # Amazon no sirve más allá: el trozo que no termina antes se parte
+TOPE_PAGINAS = 75  # Amazon no sirve más de 75 páginas de un listado: el trozo que llega a la 75 se parte
+VENTANA_CARGA = 60  # días atrás que la carga nocturna aún acepta (catalogo_amazon.FRESH_BACK): pasan al listado
+PASADO_DIA = 1000  # libros del pasado que pasan cada día al listado, del más reciente al más viejo
+PASADO_GUARDAR = 7  # días que una fila del pasado sigue en el listado (la carga ya la tiene en su cola)
+CAMPOS_RAMA = ('fecha', 'visto', 'pasado')  # lo que lee catalogo_amazon.semillas_amazon_listados de la copia de la rama
+ARBOL_BARRIDO = LOCAL / 'arbol-barrido.json'  # árbol de departamentos del barrido rápido (importar)
+IMPORTADO = LOCAL / 'importado.json'  # hasta qué byte de cada tarjetas.jsonl se importó
+# Claves de cada tarjeta que devuelve amazon_listados_extraer.js.
+CAMPOS_TARJETA = ('asin', 'patrocinado', 'titulo', 'autores', 'fecha', 'formatos', 'valoracion', 'opiniones',
+                  'insignia', 'insignia_tipo', 'insignia_en', 'opciones', 'imagen')
+# Cada campo de una fila del listado/fondo: ('usa', 'módulo') si un consumidor lo lee (el test busca 'campo' en su
+# fuente), ('pendiente', 'fase') si lo usará una fase anotada en .ci/PENDIENTES.md, ('descartado', 'motivo').
+CAMPOS_FILA = {
+    'asin': ('usa', 'amazon_listados_aplicar'),
+    'fecha': ('usa', 'catalogo_amazon'),
+    'visto': ('usa', 'amazon_listados_aplicar'),
+    'pasado': ('usa', 'catalogo_amazon'),
+    'nodos': ('usa', 'amazon_listados_aplicar'),
+    'formato': ('usa', 'amazon_listados_aplicar'),
+    'formatos': ('usa', 'amazon_listados_aplicar'),
+    'precio_centimos': ('usa', 'amazon_listados_aplicar'),
+    'pvp_centimos': ('usa', 'amazon_listados_aplicar'),
+    'valoracion': ('usa', 'amazon_listados_aplicar'),
+    'opiniones': ('usa', 'amazon_listados_aplicar'),
+    'imagen': ('usa', 'amazon_listados_aplicar'),
+    'titulo': ('pendiente', 'fichas: rehacer los procesos de fichas con lo nuevo de Amazon'),
+    'autores': ('pendiente', 'autores: entrar en cada autor desde su /e/ID'),
+    'insignia': ('pendiente', 'tarjetas: «Más vendido» en la tarjeta'),
+    'insignia_tipo': ('pendiente', 'tarjetas: «Más vendido» en la tarjeta'),
+    'insignia_en': ('pendiente', 'tarjetas: «Más vendido» en la tarjeta'),
+    'otras_ediciones': ('pendiente', 'fichas: relacionar ediciones'),
+    'opciones': ('descartado', 'el extractor casi nunca lo encuentra y formatos ya trae cada edición'),
+    'edicion': ('descartado', 'sale del título, que la ficha ya tiene entero'),
+}
 GUARDAR_DIAS = 45  # lo visto hace más y ya publicado hace más se olvida (el catálogo ya lo tiene o no lo quiso)
 PUBLICAR_CADA = 3600  # segundos entre subidas a la rama mientras hay barrido
 MADRID = ZoneInfo('Europe/Madrid')
@@ -276,20 +320,54 @@ def avanzar(estado, nodo, datos, hoy, fondo=False):
 def fusionar(viejo, nuevo, hoy, olvidar=True):
     """Une dos listados (el remoto y el local): de cada libro, la fila vista más tarde. Se olvida lo visto hace más de
     GUARDAR_DIAS días cuya fecha también queda atrás: ya pasó por la cola de altas (el fondo, `olvidar=False`, no
-    olvida nada)."""
+    olvida nada). Una fila del pasado (`pasado`: el día que la soltó `carriles_fondo`) dura PASADO_GUARDAR días."""
     limite = (date.fromisoformat(hoy) - timedelta(days=GUARDAR_DIAS)).isoformat()
+    pasado = (date.fromisoformat(hoy) - timedelta(days=PASADO_GUARDAR)).isoformat()
     junto = dict(viejo)
     for isbn, fila in nuevo.items():
         antes = junto.get(isbn)
         if antes is None or fila.get('visto', '') >= antes.get('visto', ''):
             junto[isbn] = dict(fila)
+        marca = max((antes or {}).get('pasado') or '', fila.get('pasado') or '')
+        if marca:
+            junto[isbn]['pasado'] = marca
         # Los departamentos se suman: un libro está en todos los que lo listaron (así se cruza con las categorías).
         if antes is not None:
             nodos = sorted(set(antes.get('nodos') or []) | set(fila.get('nodos') or []))
             if nodos:
                 junto[isbn] = dict(junto[isbn], nodos=nodos)
     return {isbn: fila for isbn, fila in sorted(junto.items())
-            if not olvidar or fila.get('visto', '') >= limite or (fila.get('fecha') or '') >= limite}
+            if not olvidar or fila.get('visto', '') >= limite or (fila.get('fecha') or '') >= limite
+            or (fila.get('pasado') or '') >= pasado}
+
+
+def carriles_fondo(conocidos, estado, hoy, path=None, cupo=PASADO_DIA):
+    """Filas del fondo que pasan hoy al listado (lo que la carga nocturna pone en su cola), en dos carriles:
+    - ventana: todo lo que el catálogo no tiene con fecha desde hoy − VENTANA_CARGA, futuro incluido;
+    - pasado: `cupo` libros más viejos, del más reciente al más viejo (los sin fecha al final), marcados con
+      `pasado: hoy`. El cursor estado['pasado'] baja cada día; al acabar el fondo empieza otra vuelta (lo que entró
+      en el catálogo ya es conocido y no vuelve). El mismo día devuelve lo mismo."""
+    corte = (date.fromisoformat(hoy) - timedelta(days=VENTANA_CARGA)).isoformat()
+    cursor = estado.setdefault('pasado', {})
+    if cursor.get('dia') != hoy:
+        cursor.update(dia=hoy, inicio=cursor.get('hasta'))
+    inicio = tuple(cursor['inicio']) if cursor.get('inicio') else None
+    salida, viejas, filas = {}, [], leer_fondo(path)
+    for isbn, fila in filas.items():
+        if isbn in conocidos:
+            continue
+        clave = (fila.get('fecha') or '', isbn)
+        if clave[0] >= corte:
+            salida[isbn] = fila
+        elif inicio is None or clave < inicio:
+            viejas.append(clave)
+    viejas.sort(reverse=True)
+    elegidas = viejas[:cupo]
+    cursor['hasta'] = list(elegidas[-1]) if elegidas else None  # sin nada más viejo: mañana otra vuelta
+    if elegidas:
+        for _, isbn in elegidas:
+            salida[isbn] = dict(filas[isbn], pasado=hoy)
+    return salida
 
 
 def leer_fondo(path=None):
@@ -342,6 +420,54 @@ def subir_fondo(path=None):
     return len(filas)
 
 
+def arbol_completo(estado=None):
+    """Árbol de departamentos del barredor con el del barrido rápido (ARBOL_BARRIDO) debajo: lo que el barredor
+    apuntó manda."""
+    arbol = dict(_leer(ARBOL_BARRIDO, {}))
+    arbol.update((estado if estado is not None else _leer(ESTADO, {})).get('arbol') or {})
+    return arbol
+
+
+def importar(origen, hoy=None, arbol=None, fondo=None, importado=None):
+    """Tarjetas de un barrido rápido (una por línea, con su `nodo`) -> fondo.jsonl, por la misma `libros()` que el
+    barredor. Sigue desde el byte donde se quedó (el barrido no para de añadir); si el fichero encogió, empieza de
+    nuevo. `arbol`: el estado.json del barrido, cuyo árbol se guarda en ARBOL_BARRIDO. Devuelve el recuento."""
+    origen, fondo, importado = Path(origen), Path(fondo or FONDO), Path(importado or IMPORTADO)
+    hoy = hoy or datetime.now(MADRID).date().isoformat()
+    marcas = _leer(importado, {})
+    desde = int(marcas.get(str(origen.resolve())) or 0)
+    if desde > origen.stat().st_size:
+        desde = 0
+    cuenta = {'lineas': 0, 'libros': 0, 'solo_digital': 0, 'sin_fecha': 0, 'rotas': 0}
+    fondo.parent.mkdir(parents=True, exist_ok=True)
+    with open(origen, 'rb') as f, open(fondo, 'a', encoding='utf-8') as destino:
+        f.seek(desde)
+        for linea in f:
+            if not linea.endswith(b'\n'):
+                break  # línea a medio escribir por el barrido: la próxima vez
+            desde += len(linea)
+            cuenta['lineas'] += 1
+            try:
+                tarjeta = json.loads(linea)
+            except ValueError:
+                cuenta['rotas'] += 1
+                continue
+            filas, otras = libros({'tarjetas': [tarjeta]}, str(tarjeta.get('nodo') or BOOKS_NODE), hoy)
+            for clave, n in otras.items():
+                cuenta[clave] += n
+            cuenta['libros'] += len(filas)
+            destino.writelines(json.dumps([isbn, fila], ensure_ascii=False, sort_keys=True) + '\n'
+                               for isbn, fila in filas.items())
+    marcas[str(origen.resolve())] = desde
+    _escribir(importado, marcas)
+    if arbol:
+        nodos = (_leer(Path(arbol), {}) or {}).get('arbol') or {}
+        if nodos:
+            _escribir(ARBOL_BARRIDO, nodos)
+            cuenta['departamentos'] = len(nodos)
+    return cuenta
+
+
 def _leer(path, default):
     try:
         return json.loads(path.read_text(encoding='utf-8'))
@@ -354,6 +480,14 @@ def _escribir(path, data):
     tmp = path.with_suffix('.tmp')
     tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8')
     tmp.replace(path)
+
+
+def para_rama(listado):
+    """La copia de la rama catalogo-estado: solo CAMPOS_RAMA, una fila por línea (diferencias pequeñas en git)."""
+    filas = [json.dumps(isbn) + ':' + json.dumps({k: fila[k] for k in CAMPOS_RAMA if fila.get(k)},
+                                                 ensure_ascii=False, sort_keys=True, separators=(',', ':'))
+             for isbn, fila in sorted(listado.items())]
+    return ('{\n' + ',\n'.join(filas) + '\n}\n').encode('utf-8')
 
 
 class Barredor:
@@ -406,7 +540,7 @@ class Barredor:
                 with open(FONDO, 'a', encoding='utf-8') as f:
                     f.writelines(json.dumps([isbn, fila], ensure_ascii=False, sort_keys=True) + '\n'
                                  for isbn, fila in filas.items())
-                corte = (date.fromisoformat(hoy) - timedelta(days=FRESH_BACK)).isoformat()
+                corte = (date.fromisoformat(hoy) - timedelta(days=VENTANA_CARGA)).isoformat()
                 filas = {isbn: fila for isbn, fila in filas.items()
                          if isbn in self.conocidos or (fila.get('fecha') or '') >= corte}
             elif siguiente(self.estado) is None:
@@ -428,15 +562,26 @@ class Barredor:
     def publicar(self, forzar=False):
         """Sube el listado a la rama catalogo-estado si hay cambios y toca (cada hora, o al acabar el barrido)."""
         forzar, self.forzar = forzar or self.forzar, False
+        hoy = datetime.now(MADRID).date().isoformat()
+        if self.fondo and self.conocidos and self.estado.get('carriles') != hoy and FONDO.exists():
+            filas = carriles_fondo(self.conocidos, self.estado, hoy)
+            self.listado = fusionar(self.listado, filas, hoy)
+            self.estado['carriles'] = hoy
+            self.cambios += len(filas)
+            forzar = True
+            _escribir(SALIDA, self.listado)
+            _escribir(ESTADO, self.estado)
+            print(f'Carriles del fondo: {len(filas)} libros al listado '
+                  f'({sum(1 for f in filas.values() if f.get("pasado"))} del pasado)', flush=True)
         if not self.cambios or (not forzar and time.time() - self.publicado < PUBLICAR_CADA):
             return False
         import catalogo_estado
-        hoy = datetime.now(MADRID).date().isoformat()
         propio = self.listado
-        if self.estado.get('arbol'):
-            catalogo_estado.escribir(CATEGORIAS, (json.dumps(self.estado['arbol'], ensure_ascii=False, indent=1,
+        arbol = arbol_completo(self.estado)
+        if arbol:
+            catalogo_estado.escribir(CATEGORIAS, (json.dumps(arbol, ensure_ascii=False, indent=1,
                                                              sort_keys=True) + '\n').encode('utf-8'),
-                                     f'Categorías de Amazon {hoy}: {len(self.estado["arbol"])} departamentos')
+                                     f'Categorías de Amazon {hoy}: {len(arbol)} departamentos')
         if self.fondo and self.estado.get('fondo_subido') != hoy and FONDO.exists():
             try:
                 n = subir_fondo()
@@ -451,8 +596,46 @@ class Barredor:
                 viejo = json.loads(remoto.decode('utf-8')) if remoto else {}
             except ValueError:
                 viejo = {}
-            return (json.dumps(fusionar(viejo, propio, hoy), ensure_ascii=False, indent=1, sort_keys=True) + '\n').encode('utf-8')
+            return para_rama(fusionar(viejo, propio, hoy))
 
         catalogo_estado.escribir(NOMBRE, rehacer(None), f'Listados de Amazon {hoy}: {len(propio)} libros', rehacer=rehacer)
         self.publicado, self.cambios = time.time(), 0
         return True
+
+
+def raices_locales():
+    """Carpetas .local donde puede estar un barrido: la de este checkout y la del checkout principal (los worktrees
+    comparten el barrido de C:/GIT/web-escritor/.local/amazon-barrido)."""
+    raices = [(ROOT / '.local').resolve()]
+    try:
+        comun = subprocess.run(['git', 'rev-parse', '--path-format=absolute', '--git-common-dir'], cwd=ROOT,
+                               capture_output=True, text=True, timeout=30, check=True).stdout.strip()
+        raices.append((Path(comun).parent / '.local').resolve())
+    except (OSError, subprocess.SubprocessError):
+        pass
+    return raices
+
+
+def ruta_local(ruta):
+    """La ruta de la CLI, resuelta y solo si cae dentro de un .local (no lee ni escribe marcas fuera)."""
+    ruta = Path(ruta).resolve()
+    if not any(ruta.is_relative_to(raiz) for raiz in raices_locales()):
+        raise SystemExit(f'{ruta}: fuera de .local (solo se importan barridos de .local/)')
+    return ruta
+
+
+def main(argv=None):
+    import argparse
+    parser = argparse.ArgumentParser(description='Barredor de listados de Amazon: importar un barrido rápido.')
+    sub = parser.add_subparsers(dest='orden', required=True)
+    imp = sub.add_parser('importar', help='tarjetas.jsonl del barrido rápido -> fondo.jsonl')
+    imp.add_argument('tarjetas', type=Path)
+    imp.add_argument('--estado', type=Path, help='estado.json del barrido (su árbol de departamentos)')
+    args = parser.parse_args(argv)
+    cuenta = importar(ruta_local(args.tarjetas), arbol=ruta_local(args.estado) if args.estado else None)
+    print(json.dumps(cuenta, ensure_ascii=False))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

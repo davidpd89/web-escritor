@@ -27,6 +27,7 @@ import push_rama  # noqa: E402
 import amazon_listados_aplicar  # noqa: E402
 from reading_amazon_market import PRECIOS_V, SINOPSIS_V, audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
+from reading_sinopsis_idioma import idioma_de  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
 LOCAL = ROOT / '.local/reading-amazon-audit'
@@ -101,8 +102,8 @@ def apply_synopsis(book, record):
     if record.get('estado') != 'ok' or not sin_sinopsis(book) or not record.get('asin') or record.get('sinopsis_v') != SINOPSIS_V:
         return 0
     textos = sinopsis_de(record.get('sinopsis_amazon') or '')
-    if not textos:
-        return 0
+    if not textos or any(idioma_de(t) for t in textos):
+        return 0  # Ficha de Amazon con la sinopsis en otro idioma: el mismo detector que el contrato del catálogo.
     book['sinopsis_breve'], book['sinopsis_completa'] = textos
     book['sinopsis_tipo'] = 'extracto_editorial'
     book['sinopsis_fuente_url'] = f"https://www.amazon.es/dp/{record['asin']}"
@@ -147,7 +148,7 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None):
     records = read_json(RECORD, {})
     listing, author_first = False, False
     deadline = time.time() + args.hours * 3600
-    backoff, publishing, last, data, loaded = 0, None, '', None, 0
+    backoff, publishing, last, data, loaded, vistos = 0, None, '', None, 0, {}
     while time.time() < deadline:
         now = datetime.now(MADRID)
         if publishing is not None and publishing.poll() is not None:
@@ -160,6 +161,7 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None):
             try:
                 git('fetch', '-q', 'origin', 'main')
                 data, loaded = catalogue_store.from_git(ROOT, 'origin/main'), time.time()
+                vistos = publicados_en_main()
                 if barredor is not None:  # las filas del fondo de libros del catálogo se publican (precios, opiniones)
                     barredor.conocidos = {b.get('isbn13') for b in data.get('libros') or [] if b.get('isbn13')}
                 if autores is not None:  # autores con página de Amazon conocida
@@ -171,7 +173,9 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None):
                 if data is None:
                     time.sleep(300)
                     continue
-        books = due(data, records, now) if getattr(args, 'fichas', True) else []  # --sin-fichas: las lee otro Edge
+        # Lo publicado en main cuenta como ya mirado: sin el registro local (worktree rehecho, limpieza del 22/12) el
+        # lector volvía a abrir desde cero miles de fichas leídas esa misma semana. El local, más reciente, manda.
+        books = due(data, {**vistos, **records}, now) if getattr(args, 'fichas', True) else []  # --sin-fichas: las lee otro Edge
         listing = not listing or not books
         today = now.date().isoformat()
         result = None
@@ -215,6 +219,14 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None):
             print(f'Autores sin publicar: {exc}', flush=True)
     if publishing is not None:
         publishing.wait()
+
+
+def publicados_en_main():
+    """Registro publicado en origin/main ({id: registro}); vacío si aún no existe o no se lee."""
+    try:
+        return json.loads(git('show', f'origin/main:{PUBLISHED}', capture=True)).get('libros') or {}
+    except (subprocess.CalledProcessError, ValueError, AttributeError):
+        return {}
 
 
 def start_publish():
@@ -375,7 +387,11 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         if replace_cover(book, tree, image, small, size, record['portada_amazon'], record['fecha']):
             stats['covers_replaced'] += 1
     stats['ratings'] = apply_ratings(tree, published, tag)
-    public = {}
+    # Se suma a lo ya publicado: el registro local solo guarda lo leído desde que existe (se pierde al rehacer el
+    # worktree) y reescribir con él borraba lo de días anteriores (#2689: 422 libros frente a 4.945 en main). Sale
+    # solo lo de libros que ya no están publicados.
+    vivos = {book['id'] for book in data['libros'] if book.get('estado') == 'publicado'}
+    public = {k: v for k, v in (read_json(tree / PUBLISHED, {}) or {}).get('libros', {}).items() if k in vivos}
     for book, record in published:
         if record.get('fuente') != 'listado':  # el registro publicado es el de las fichas abiertas
             public[book['id']] = public_record(book, record)

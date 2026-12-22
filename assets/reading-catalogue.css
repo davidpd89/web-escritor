@@ -708,6 +708,16 @@ html.v1 .reading-catalogue .catalogue-show-only__item input{width:18px;height:18
 html.v1 .reading-catalogue .catalogue-show-only__item:has(input:checked){background:#eef3fa;font-weight:700;}
 html.v1 .reading-catalogue .catalogue-show-only__item:has(input:disabled){cursor:default;}
 html.v1 .reading-catalogue .catalogue-show-only__item:has(input:focus-visible){outline:3px solid var(--catalogue-deep);outline-offset:2px;}
+/* Grupos grandes de Amazon (David, 22/12): botones en el azul de la web; marcado = relleno azul. En móvil, una fila
+   que se desliza en vez de cinco líneas de botones que empujan el listado. Sin libros con lo elegido: atenuado. */
+html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item{border-color:var(--catalogue-blue);color:var(--catalogue-deep);}
+html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none;}
+html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item{position:relative;}
+html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item:has(input:checked){background:var(--catalogue-blue);border-color:var(--catalogue-blue);color:#fff;font-weight:600;}
+@media(hover:hover){html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item:hover:not(:has(input:disabled)){background:var(--catalogue-pale);}}
+@media(hover:hover){html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item:has(input:checked):hover{background:var(--catalogue-deep);}}
+html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item.is-empty{opacity:.45;border-style:dashed;}
+@media (max-width:640px){html.v1 .catalogue-show-only--grandes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding-bottom:.25rem;-webkit-overflow-scrolling:touch;}html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item{flex:0 0 auto;white-space:nowrap;}}
 
 /* Diseño aceptado por David (21/12): insignias sobre la portada, estrellas de Amazon y formatos como enlaces. */
 html.v1 .catalogue-card[data-card="libro"] .catalogue-badge{position:absolute;z-index:2;max-width:calc(100% - 12px);padding:.2rem .45rem;border-radius:3px;font:700 .62rem/1.25 var(--font-ui);letter-spacing:.04em;pointer-events:none;box-shadow:0 1px 3px rgba(23,20,18,.18);}

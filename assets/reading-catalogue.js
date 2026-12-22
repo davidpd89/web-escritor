@@ -428,6 +428,26 @@ const readingOffers = (() => {
     }
   };
 
+  // Categorías de Amazon (David, 22/12): «Tipo de libro» > «Género» > «Subgénero», dependientes entre sí, y la fila de
+  // grupos grandes. Las casillas se crean aquí a partir del JSON de la página (1.500 subgéneros en HTML doblaban su
+  // peso); las rutas son índices «tipo|género|sub,sub|grande,grande» y cada tarjeta lleva los números de las suyas.
+  const ROUTE_KEYS = ['tipo', 'gen', 'sub', 'grande'];
+  const routeData = (() => { try { const el = form?.querySelector('script[data-catalogue-routes]'); const d = el ? JSON.parse(el.textContent) : null; return d && d.names && Array.isArray(d.routes) ? d : null; } catch { return null; } })();
+  if (routeData) for (const k of ROUTE_KEYS) {
+    const list = form.querySelector('[data-facet-group="' + k + '"] .catalogue-facet__options');
+    if (!list || list.children.length) continue;
+    const frag = document.createDocumentFragment();
+    for (const [value, name, count] of Array.isArray(routeData.names[k]) ? routeData.names[k] : []) {
+      if (typeof value !== 'string' || typeof name !== 'string') continue;
+      const label = document.createElement('label'), input = document.createElement('input'), span = document.createElement('span'), small = document.createElement('small');
+      label.className = 'catalogue-check';
+      input.type = 'checkbox'; input.id = k + '=' + value; input.name = k; input.value = value; input.dataset.facet = k;
+      span.textContent = name; small.dataset.facetCount = ''; small.textContent = '(' + fmt(Number(count) || 0) + ')';
+      label.append(input, span, small); frag.append(label);
+    }
+    list.append(frag);
+  }
+  const routeTable = routeData ? routeData.routes.map(r => { const parts = String(r).split('|'), out = {}; ROUTE_KEYS.forEach((k, i) => { out[k] = (parts[i] || '').split(',').filter(Boolean).map(n => routeData.names[k]?.[Number(n)]?.[0]).filter(x => typeof x === 'string'); }); return out; }) : [];
   const boxes = form ? [...form.querySelectorAll('input[data-facet]')] : [];
   const KNOWN_FACETS = ['grupo', 'genero', 'edad', 'formato'], pageFacets = new Set(boxes.map(b => b.dataset.facet));
   const FACETS = [...KNOWN_FACETS.filter(k => pageFacets.has(k) || !boxes.length), ...[...pageFacets].filter(k => !KNOWN_FACETS.includes(k))];
@@ -443,7 +463,9 @@ const readingOffers = (() => {
       history.replaceState(null, '', location.pathname + (keep.size ? '?' + keep : '') + (hash.size ? '#' + hash : location.hash));
     }
   }
-  const FIXED_ORDER = ['grupo', 'edad', 'formato'];
+  // Los de Amazon, en orden alfabético (los grandes, en su orden fijo): el del JSON.
+  const FIXED_ORDER = ['grupo', 'edad', 'formato', ...ROUTE_KEYS];
+  const ROUTE_FACETS = ROUTE_KEYS.filter(k => FACETS.includes(k));
   const pick = x => Array.isArray(x) ? x : x ? [x] : [];
   let market = { offers: [], ratings: [], sales_ranks: [] };
   let currentPage = 1;
@@ -611,11 +633,13 @@ const readingOffers = (() => {
   const cardGroups = card => { const m = memoFor(card); return m.groups || (m.groups = (card.dataset.group || '').split(' ')); };
   // «Solo mostrar» (David, 21/12): casillas arriba que reflejan las de «Tipo de libro»; se suman y sin ninguna sale todo.
   const showOnly = [...root.querySelectorAll('input[data-show-only]')];
-  const groupBox = value => [...boxes].find(b => b.dataset.facet === 'grupo' && b.value === value);
-  const syncShowOnly = () => { for (const s of showOnly) { const b = groupBox(s.value); s.checked = Boolean(b?.checked); } };
+  // La fila de grupos grandes (data-facet-for="grande") usa el mismo mecanismo con su grupo oculto del panel.
+  const groupBox = (value, facet = 'grupo') => boxes.find(b => b.dataset.facet === facet && b.value === value);
+  const chipBox = s => groupBox(s.value, s.dataset.facetFor || 'grupo');
+  const syncShowOnly = () => { for (const s of showOnly) { const b = chipBox(s); s.checked = Boolean(b?.checked); } };
   // Tocar «Solo mostrar» marca su casilla de «Tipo de libro» y sigue el mismo camino (URL, recuento, etiquetas).
   // Desde el primer momento: antes de hidratar estas casillas ya están activas y un clic sin reflejo en el panel se perdía al cargar el índice (Cómic tras recargar no filtraba).
-  showOnly.forEach(s => s.addEventListener('change', () => { const b = groupBox(s.value); if (!b) return; b.checked = s.checked; b.dispatchEvent(new Event('change', {bubbles: true})); }));
+  showOnly.forEach(s => s.addEventListener('change', () => { const b = chipBox(s); if (!b) return; b.checked = s.checked; b.dispatchEvent(new Event('change', {bubbles: true})); }));
 
   const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = (card.dataset.dates || '').split(/\s+/).filter(d => Number.isFinite(exactDay(d))).sort()); };
   const releasedBy = (card, day) => card.dataset.dates === undefined ? released(lowerOf(card)) : !cardDates(card).length || cardDates(card).some(d => d <= day);
@@ -721,9 +745,16 @@ const readingOffers = (() => {
     : queryOf(v).every(([term, flat]) => searchOf(card).includes(term) || (flat && compactOf(card).includes(flat)));
   // Sin portada real (portada provisional) no sale en el listado salvo al buscar por texto: la ficha sigue y vuelve sola al llegar la portada.
   const baseMatch = (card, v) => (card.dataset.noCover === undefined || Boolean(v.q)) && textMatch(card, v) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
+  // Rutas de Amazon: un libro casa si alguna de sus rutas cumple a la vez todo lo marcado en tipo, género, subgénero y
+  // grupo. Así las opciones dependen unas de otras en los dos sentidos (Cocina → sus géneros; Acampada → sus tipos).
+  const cardRoutes = card => { const m = memoFor(card); return m.routes || (m.routes = (card.dataset.rutas || '').split(' ').filter(Boolean).map(i => routeTable[Number(i)]).filter(Boolean)); };
+  const routeOk = (r, v, without) => ROUTE_FACETS.every(k => { if (k === without) return true; const c = pick(v[k]); return !c.length || c.some(x => r[k].includes(x)); });
+  const routesMatch = (card, v) => !ROUTE_FACETS.some(k => pick(v[k]).length) || cardRoutes(card).some(r => routeOk(r, v));
+  const routeValues = (card, v, k) => { const out = new Set(); for (const r of cardRoutes(card)) if (routeOk(r, v, k)) for (const x of r[k]) out.add(x); return out; };
   const facetMatch = (card, v, k) => {
     const chosen = pick(v[k]);
     if (!chosen.length) return true;
+    if (ROUTE_FACETS.includes(k)) return routesMatch(card, v);
     if (k === 'grupo') return chosen.some(x => cardGroups(card).includes(x));
     if (k === 'formato') { const formats = cardFormats(card); return chosen.some(x => formats.has(x)); }
     const cats = cardCategories(card); return chosen.some(x => cats.includes(x));
@@ -734,6 +765,7 @@ const readingOffers = (() => {
 
   function facetValues(card, k) {
     if (k === 'formato') return cardFormats(card);
+    if (ROUTE_FACETS.includes(k)) { const m = memoFor(card), key = 'route_' + k; return m[key] || (m[key] = new Set(cardRoutes(card).flatMap(r => r[k]))); }
     const m = memoFor(card), key = k === 'grupo' ? 'groupSet' : 'catSet';
     return m[key] || (m[key] = new Set(k === 'grupo' ? cardGroups(card) : cardCategories(card)));
   }
@@ -754,13 +786,17 @@ const readingOffers = (() => {
     for (const card of cards) {
       if (pagesField && rangeOf(card)) anyRange = true;
       for (const k of FACETS) for (const x of facetValues(card, k)) totalsBy.get(k).add(x);
-      const failing = others.filter(k => !facetMatch(card, v, k));
+      // Las de Amazon cuentan juntas: «falla» la ruta entera ('') y cada opción se cuenta con las demás de su ruta.
+      const failingPlain = others.filter(k => !ROUTE_FACETS.includes(k) && !facetMatch(card, v, k)), routeFine = routesMatch(card, v);
+      const failing = routeFine ? failingPlain : [...failingPlain, ''];
       if (pagesField && !failing.length && facetMatch(card, v, 'formato') && baseMatch(card, pageV)) { const r = rangeOf(card); if (r) pageCounts.set(r, (pageCounts.get(r) || 0) + 1); }
       if (!failing.length && FACETS.includes('formato')) for (const x of facetValues(card, 'formato')) if (baseMatch(card, perFormat ? {...v, formato: [x]} : v)) bump('formato', x);
       if (priceField && !failing.length && facetMatch(card, v, 'formato') && (priceV === v || baseMatch(card, priceV))) for (const [f, c] of formatPrices(card)) if (!priceFmts.length || priceFmts.includes(f)) { if (c < lowPrice) lowPrice = c; if (c > highPrice) highPrice = c; }
       if (dateField && !failing.length && facetMatch(card, v, 'formato') && (dateV === v || baseMatch(card, dateV))) { const b = boundsOf(card); if (b.lower && (!lowDate || b.lower < lowDate)) lowDate = b.lower; if (b.upper && b.upper > highDate) highDate = b.upper; }
-      if (failing.length > 1 || !facetMatch(card, v, 'formato') || !baseMatch(card, v)) continue;
-      for (const k of failing.length ? failing : others) for (const x of facetValues(card, k)) bump(k, x);
+      if (failingPlain.length > 1 || !facetMatch(card, v, 'formato') || !baseMatch(card, v)) continue;
+      if (!failingPlain.length) for (const k of ROUTE_FACETS) for (const x of routeValues(card, v, k)) bump(k, x);
+      if (!routeFine) continue;
+      for (const k of failingPlain.length ? failingPlain : others.filter(k => !ROUTE_FACETS.includes(k))) for (const x of facetValues(card, k)) bump(k, x);
     }
     // Extensiones sin libros con el resto de filtros: no se ofrecen (la elegida se conserva). Sin páginas declaradas no se desactiva ninguna.
     if (pagesField) for (const o of pagesField.options) if (o.value) { const off = anyRange && !pageCounts.get(o.value) && !o.selected; if (o.disabled !== off) o.disabled = off; }
@@ -822,7 +858,7 @@ const readingOffers = (() => {
         if (focused && document.activeElement !== focused) focused.focus({preventScroll: true});
       }
       // «Tipo de libro» nunca se pliega (David, 22/12): «Ver todas» escondía tipos; la lista entera va con scroll.
-      const shown = ordered.filter(label => !label.hidden), limit = k === 'grupo' ? Infinity : heads.length ? (live.size < 2 ? 6 : 3 * live.size) : k === 'genero' ? 6 : 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
+      const shown = ordered.filter(label => !label.hidden), limit = k === 'grupo' || k === 'tipo' || k === 'grande' ? Infinity : heads.length ? (live.size < 2 ? 6 : 3 * live.size) : k === 'genero' ? 6 : 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
       let more = group.querySelector('[data-facet-more]');
       if (shown.length > limit && !more) {
         more = document.createElement('button'); more.type = 'button'; more.className = 'catalogue-facet__more'; more.dataset.facetMore = '';
@@ -840,10 +876,14 @@ const readingOffers = (() => {
         more.textContent = expanded ? 'Ver menos' : 'Ver todas (' + shown.length + ')';
         more.setAttribute('aria-expanded', String(expanded));
       }
-      group.hidden = !query && own.every(b => b.closest('label').hidden);
+      // Los grupos «fuera de escena» (el antiguo tipo/género y el de los grupos grandes) siguen filtrando, pero no se ven.
+      group.hidden = group.hasAttribute('data-facet-offstage') || (!query && own.every(b => b.closest('label').hidden));
       group.querySelector('[data-facet-selected]').textContent = chosen ? '(' + chosen + ' elegidas)' : '';
-      if (chosen) group.open = true;
+      // Marcar un tipo abre «Género» con solo los suyos; marcar un género abre «Subgénero» (David, 22/12).
+      if (chosen || (k === 'gen' && pick(v.tipo).length) || (k === 'sub' && pick(v.gen).length)) group.open = true;
     }
+    // La fila de arriba no deja marcar un grupo sin libros con lo demás elegido.
+    for (const s of showOnly) { const b = chipBox(s); if (!b) continue; const off = b.disabled && !b.checked; if (ready && s.disabled !== off) s.disabled = off; s.closest('label')?.classList.toggle('is-empty', off); }
   }
   let facetJob = 0, restoredHash = null, lastPath = location.pathname;
   function apply(save = true) {
@@ -1210,7 +1250,7 @@ const readingOffers = (() => {
     for (const select of root.querySelectorAll('[data-filter="orden"], [data-filter="estado"]')) select.disabled = !on;
     // El buscador está fuera del fieldset (form="…"): se habilita y deshabilita aparte.
     for (const search of fields) if (search.dataset.filter === 'q') search.disabled = !on;
-    for (const s of showOnly) s.disabled = !on;
+    for (const s of showOnly) s.disabled = !on || Boolean(chipBox(s)?.disabled && !s.checked);
     const viewsNav = root.querySelector('[data-catalogue-views]'); if (viewsNav) viewsNav.toggleAttribute('data-ready', on);
   };
   let hydrated = !continuation.length, ready = false, payload = null, touched = false;

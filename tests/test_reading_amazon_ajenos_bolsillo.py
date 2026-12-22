@@ -109,6 +109,19 @@ class PocketFormatTests(unittest.TestCase):
         self.assertNotIn('data-purchase-format="bolsillo"', build.format_box(book, compact=True, trial=False))
         self.assertNotIn('data-purchase-format="bolsillo"', build.format_box(book, trial=False))
 
+    def test_card_never_passes_four_rows_with_three_paper_formats(self):
+        # 22/12 (#2689): tapa dura, blanda y bolsillo con precio, más Kindle y audiolibro, daban 5 filas en la tarjeta.
+        book = {**copy.deepcopy(BOOK), 'formato_edicion': 'tapa-dura', 'formatos_compra': [
+            {'formato': f, 'url': f'https://www.amazon.es/dp/{a}?tag=davidporto-21', 'precio_centimos': c}
+            for f, a, c in (('tapa-dura', '8400000001', 2495), ('tapa-blanda', '8498382378', 1895), ('bolsillo', '8466300001', 995),
+                            ('ebook', 'B00EBOOK01', 799), ('audiolibro', 'B00AUDIO01', 1599))]}
+        html = build.format_box(book, compact=True, trial=False)
+        self.assertEqual(html.count('data-purchase-format=') + html.count('data-missing-format='), 4)
+        self.assertIn('data-purchase-format="tapa-dura"', html)  # la de esta edición
+        self.assertIn('data-purchase-format="bolsillo"', html)  # y la más barata del resto
+        self.assertNotIn('data-purchase-format="tapa-blanda"', html)
+        self.assertEqual(build.format_box(book, trial=False).count('data-purchase-format='), 5)  # la ficha, todas
+
 
 class PriceOutlierTests(unittest.TestCase):
     def test_paper_price_four_times_the_cheapest_goes_to_review(self):
