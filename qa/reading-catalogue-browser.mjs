@@ -192,6 +192,10 @@ try {
     // con × y debajo solo los hijos con libros, de más a menos. Un grupo no marca en bloque sus tipos.
     if (await page.locator('details[data-facet-group="tipo"][data-route-facet]').count()) {
       assert(await page.locator('details[data-facet-group="tipo"]').isHidden(), 'Tipo/Género/Subgénero se eligen en la cascada, no en el panel');
+      // En pantallas estrechas el panel de filtros es un diálogo modal que tapa la fila de grupos: se cierra para elegir.
+      const refine = page.locator('[data-catalogue-refine-toggle]');
+      if (await refine.isVisible() && await refine.getAttribute('aria-expanded') === 'true') await page.keyboard.press('Escape');
+      await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine][open]') || !matchMedia('(max-width:900px)').matches);
       const grande = page.locator('.catalogue-show-only--grandes label:not(.is-empty)').first();
       await grande.click();
       await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
@@ -209,6 +213,7 @@ try {
       assert.equal(await page.locator('input[data-facet]:checked').count(), 0, 'Quitar el grupo quita lo que cuelga de él');
       assert(await page.locator('.catalogue-show-only--grandes').isVisible());
       await page.waitForFunction(([n, size]) => document.querySelectorAll('[data-catalogue-book]:not([hidden])').length === Math.min(n,size), [realCount, PAGE_SIZE]);
+      await openFilters(page);
     } else {
     await page.locator('details[data-facet-group="genero"]').evaluate(d => { d.open = true; });
     // Solo se ofrecen categorías con libros publicados: ninguna casilla muerta.
