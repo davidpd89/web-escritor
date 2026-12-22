@@ -175,8 +175,12 @@ class LectorAbrirTest(unittest.TestCase):
     """22/12: un timeout de websocket al abrir mató el bucle del lector de listados; ahora sale como OSError."""
 
     def test_fallo_no_oserror_al_abrir_sale_como_oserror_y_cierra_la_pestana(self):
+        import types
         import amazon_edge
-        import websocket
+        # CI no instala websocket-client (solo lo usa el lector local): módulo falso con lo que toca abrir().
+        websocket = types.ModuleType('websocket')
+        websocket.WebSocketTimeoutException = type('WebSocketTimeoutException', (Exception,), {})
+        websocket.create_connection = lambda *a, **k: None
         llamadas = []
 
         def falso_json(path, method='GET'):
@@ -184,7 +188,8 @@ class LectorAbrirTest(unittest.TestCase):
             return {'id': 'T1', 'webSocketDebuggerUrl': 'ws://127.0.0.1:1/x'}
 
         lector = amazon_edge.Lector()
-        with mock.patch.object(amazon_edge, 'lanzar_edge'), mock.patch.object(amazon_edge, '_json', falso_json), \
+        with mock.patch.dict(sys.modules, {'websocket': websocket}), \
+                mock.patch.object(amazon_edge, 'lanzar_edge'), mock.patch.object(amazon_edge, '_json', falso_json), \
                 mock.patch.object(websocket, 'create_connection', side_effect=websocket.WebSocketTimeoutException('lento')):
             with self.assertRaises(OSError):
                 lector.abrir()
