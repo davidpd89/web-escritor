@@ -46,6 +46,7 @@ Además, para cada libro das tu propia clasificación, como segunda opinión sob
 {{TEMPORADAS}}
 - "motivo": si tu género o público no coincide con "clasificacion_actual", explica en una frase concreta por qué (qué dato de la sinopsis lo respalda); si coincide, déjalo vacío.
 Si las evidencias traen "categorias_amazon" (los departamentos donde Amazon lista el libro, de lo general a lo concreto), parte de ellos para el género y el público: no hace falta deducirlos de la sinopsis salvo que la sinopsis los contradiga claramente.
+Si traen "saga_amazon" (nombre, número y total de la saga según la ficha de Amazon), úsalo tal cual para situar el libro en su serie; no lo investigues ni lo cambies.
 Sé independiente: no copies "clasificacion_actual" por inercia. Esto no afecta a los bloques de texto, que se escriben igual.
 
 Responde con un único bloque ```json y nada más, con esta forma exacta y un elemento por libro:

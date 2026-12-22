@@ -385,7 +385,7 @@ def penguin_edition(document, source):
         raise SourceError('Fecha editorial ausente o inválida')
     binding = features.get('tipo de encuadernacion', '')
     physical = normalize_text(binding)
-    format_id = 'tapa-dura' if physical.startswith('tapa dura') else 'tapa-blanda' if any(x in physical for x in ('rustica', 'tapa blanda', 'bolsillo')) else 'ebook' if features.get('cod tipo material') == 'ZEDIG' else 'audiolibro' if features.get('cod tipo material') == 'ZAUDIO' else None
+    format_id = 'tapa-dura' if physical.startswith('tapa dura') else 'bolsillo' if 'bolsillo' in physical else 'tapa-blanda' if any(x in physical for x in ('rustica', 'tapa blanda')) else 'ebook' if features.get('cod tipo material') == 'ZEDIG' else 'audiolibro' if features.get('cod tipo material') == 'ZAUDIO' else None
     if not format_id:
         raise SourceError('Encuadernación desconocida')
     cover = (p.get('cover') or {}).get('large') or {}

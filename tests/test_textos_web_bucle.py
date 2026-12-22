@@ -46,6 +46,7 @@ class WebLauncherTests(unittest.TestCase):
                                ('--estado', 'state.json'), ('--out', 'out'), ('--parte', '1/2')]:
             self.assertIn(f'{flag}={expected}', command)
         self.assertIn('--desde-final', command)
+        self.assertIn('--autores-si-vacio', command)  # sin libros, el carril escribe fichas de autor
         # La tarea usa el presupuesto predeterminado del driver; dos minutos era el valor del ensayo.
         self.assertNotIn('--wait-min', command)
 

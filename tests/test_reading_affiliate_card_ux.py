@@ -117,5 +117,21 @@ class AffiliateNavigationTest(unittest.TestCase):
                 self.assertNotIn("amazon.com/", url)
 
 
+
+
+class CardBylineOneLineTest(unittest.TestCase):
+    """David, 21/12: «Molino · 496 págs.» en una sola línea; la editorial larga se recorta con puntos suspensivos."""
+
+    def test_byline_is_one_row_and_the_publisher_takes_the_ellipsis(self):
+        css = (ROOT / 'assets/reading-catalogue.css').read_text(encoding='utf-8')
+        sel = 'html.v1 .catalogue-card[data-card="libro"] .catalogue-byline'
+        rule = ''.join(r.split('}', 1)[0] for r in css.split(sel + '{')[1:])
+        self.assertIn('flex-wrap:nowrap', rule)
+        self.assertNotIn('flex-direction:column', rule)
+        self.assertNotIn(sel + '>[aria-hidden]{display:none', css)
+        publisher = css.split(sel + '>.catalogue-publisher{', 1)[1].split('}', 1)[0]
+        self.assertIn('text-overflow:ellipsis', publisher)
+
+
 if __name__ == "__main__":
     unittest.main()

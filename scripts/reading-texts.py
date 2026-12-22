@@ -222,6 +222,8 @@ def payload(data, b):
     if b.get('categorias_amazon'):
         # Los departamentos de la tienda: el modelo clasifica con ellos en vez de deducir el género de la sinopsis.
         evidence['categorias_amazon'] = b['categorias_amazon']
+    if b.get('saga_amazon'):
+        evidence['saga_amazon'] = b['saga_amazon']  # la ficha de Amazon ya dice saga y número: no hay que investigarlo
     evidence['sinopsis_editorial'] = source_text(b)
     formats = sorted({o['formato'] for o in catalogue.purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set()),
                      key=list(FORMAT_LABELS).index)
@@ -464,7 +466,7 @@ def source_hash(p):
     """Cambia si cambian los datos que sostienen el texto o el contrato; no por precios ni por los libros afines,
     que crecen con el catálogo (el constructor oculta la comparación si un afín deja de estar publicado), ni por los
     departamentos de Amazon, que sostienen la clasificación y llegan poco a poco con los listados."""
-    stable = {**p, 'evidencias': {k: v for k, v in p['evidencias'].items() if k not in ('afines_catalogo', 'categorias_amazon')},
+    stable = {**p, 'evidencias': {k: v for k, v in p['evidencias'].items() if k not in ('afines_catalogo', 'categorias_amazon', 'saga_amazon')},
               'afines_ids': None,
               'clasificacion_actual': None,  # la segunda opinión no invalida un texto ya escrito
               'modulos_permitidos': [m['modulo'] for m in p['modulos_permitidos'] if m['modulo'] != 'lecturas_afines'], 'version': VERSION}
@@ -1330,10 +1332,41 @@ def consult_with_fallback(payloads, state, args):
 REPOSO_S = 5 * 60
 
 
+# 22/12: con la cola vacía el hijo dormía en silencio y el supervisor (textos_web_bucle.SIN_AVANCE_POR_PROVEEDOR,
+# 15 min en Copilot) lo daba por colgado: cada 15 min mataba su Edge y Copilot perdía la sesión del chat. La espera
+# escribe un latido cada LATIDO_S de espera acumulada, por debajo del menor plazo del supervisor.
+LATIDO_S = 10 * 60
+
+_AUTORES = {}
+
+
+def autor_si_vacio(args, out):
+    """Sin libros pendientes, el carril escribe una ficha de autor con su mismo chat (Copilot, Gemini, Meta) en vez de
+    esperar 10 min sin hacer nada: los libros se agotan y quedan miles de autores sin texto. Las fichas van a
+    .local/reading-author-texts/out junto a --out, donde las publica reading-texts.py publish. None = nada que hacer."""
+    if not getattr(args, 'autores_si_vacio', False) or getattr(args, 'send', None) is None:
+        return None
+    if 'mod' not in _AUTORES:
+        _AUTORES['mod'] = load_module('reading_author_texts_carril', 'scripts/reading-author-texts.py')
+    base = Path(out).resolve().parent.parent / 'reading-author-texts'
+    try:
+        done = _AUTORES['mod'].una_ficha(args.send, getattr(args, 'port', None), getattr(args, 'wait_min', 25),
+                                         base / 'out', base / 'state.json')
+    except Exception as exc:  # noqa: BLE001 - un fallo del chat con un autor no tumba el carril de libros
+        print(f'Autor sin hacer: {type(exc).__name__}: {exc}', flush=True)
+        return None
+    if done is not None:
+        args.ocioso = 0
+    return done
+
+
 def esperar(args, segundos, dormir=None):
     # time.sleep se busca al llamar (no al definir): los tests que lo sustituyen siguen sin dormir de verdad.
     dormir = dormir or time.sleep
-    args.ocioso = getattr(args, 'ocioso', 0) + segundos
+    antes = getattr(args, 'ocioso', 0)
+    args.ocioso = antes + segundos
+    if antes == 0 or antes // LATIDO_S != args.ocioso // LATIDO_S:
+        print(f'En espera: sin libros libres para este carril ({args.ocioso // 60} min)', flush=True)
     reposo = getattr(getattr(args, 'send', None), 'reposo', None)
     if reposo and args.ocioso >= REPOSO_S:
         if reposo():
@@ -2018,7 +2051,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
                 continue
             print('Sin pendientes', flush=True)
             break
-        else:  # sin pendientes se esperan los libros nuevos que traiga la ingesta
+        elif autor_si_vacio(args, out) is None:  # sin pendientes se esperan los libros nuevos que traiga la ingesta
             esperar(args, 600)
         if args.refresh_data:
             try:
@@ -2053,6 +2086,8 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     ru.add_argument('--publish-at', type=int, nargs='*', default=[],
                     help='horas de Madrid a las que publicar en segundo plano (p. ej. 21); sustituye a --publish-every')
     ru.add_argument('--refresh-data', action='store_true', help='releer el catálogo de origin/main tras cada lote')
+    ru.add_argument('--autores-si-vacio', action='store_true',
+                    help='sin libros pendientes, escribir fichas de autor con el mismo proveedor en vez de esperar')
     ru.add_argument('--proveedor', choices=['chatgpt', 'gemini', 'gemini-web', 'copilot-web', 'groq', 'meta', 'enrutador'], default='chatgpt',
                     help='chatgpt = chat web por Edge (--port); gemini/groq = API (scripts/llm_api.py); '
                     'meta = chat web por Edge (--meta-port, scripts/meta_web.py); '
