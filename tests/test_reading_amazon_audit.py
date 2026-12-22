@@ -175,6 +175,17 @@ class AmazonAuditTests(unittest.TestCase):
             self.assertEqual((public['faltan'], public['portada']), ([], 'amazon'))
             self.assertEqual(public['mostrados'], ['tapa-blanda', 'ebook', 'audiolibro'])
 
+    def test_listing_timestamps_reach_the_book_as_plain_days(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tree = Path(tmp)
+            (tree / 'data').mkdir()
+            (tree / 'data/reading-catalogue.json').write_text(json.dumps({'libros': [dict(BOOK)]}), encoding='utf-8')
+            record = {**audit_book(BOOK, lambda url: PAGE, '2026-11-03'), 'fecha': '2026-12-21T00:00:00'}
+            audit.apply_records(tree, {'lib-1': record}, 'davidporto-21', covers=0)
+            saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'][0]
+            self.assertEqual(saved['formatos_pagina_buscados'], '2026-12-21')
+            self.assertNotIn('T00:00:00', json.dumps(saved))
+
     def test_amazon_stars_are_read_from_the_page_already_downloaded(self):
         self.assertEqual(page_rating(STARS), {'puntuacion': 4.6, 'numero_valoraciones': 12345})
         # Variantes: recuento solo en el texto, una sola valoración, sin título en acrPopover.
