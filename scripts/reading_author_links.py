@@ -77,7 +77,8 @@ def own_pages(root: Path = ROOT) -> set[str]:
 def alive(url: str, root: Path = ROOT) -> bool:
     if url.startswith(OWN_SITE):
         path = url[len(OWN_SITE):].split('#', 1)[0].split('?', 1)[0]
-        return path in own_pages(root) or (root / path / 'index.html').is_file() or (root / path).is_file()
+        if path in own_pages(root) or (root / path / 'index.html').is_file() or (root / path).is_file():
+            return True
     entry = load(root).get(url)
     return bool(entry) and ok(entry.get('estado'))
 
