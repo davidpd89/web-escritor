@@ -1290,6 +1290,9 @@ def page_rating(document):
 # Versión del extractor de sinopsis: lo leído con otra versión se vuelve a leer y nunca se aplica (la v1 guardaba el
 # carrusel de detalles cuando la ficha no tenía descripción).
 SINOPSIS_V=2
+# Versión de la lectura de precios: la v2 (#2653) toma la caja de compra cuando la opción del selector no trae precio.
+# Un libro publicado sin precio cuya ficha se leyó con otra versión vuelve el primero a la cola del lector.
+PRECIOS_V=2
 DIV_TAG=re.compile(r'<(/?)div\b[^>]*?(/?)>',re.I)
 
 
@@ -1376,7 +1379,7 @@ def audit_book(book,fetch,day):
         if audible:
             ficha.setdefault('precios',{})['audiolibro']=audible
     return {**record,'estado':'ok','portada_amazon':page_cover_url(document),**({'valoracion':rating} if rating else {}),
-            'sinopsis_amazon':synopsis,'sinopsis_v':SINOPSIS_V,**({'ficha':ficha} if ficha else {})}
+            'sinopsis_amazon':synopsis,'sinopsis_v':SINOPSIS_V,'precios_v':PRECIOS_V,**({'ficha':ficha} if ficha else {})}
 
 
 def page_is_captcha(document):

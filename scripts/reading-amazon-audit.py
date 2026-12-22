@@ -25,7 +25,7 @@ import git_estado  # noqa: E402
 import gh_listas  # noqa: E402
 import push_rama  # noqa: E402
 import amazon_listados_aplicar  # noqa: E402
-from reading_amazon_market import SINOPSIS_V, audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, replace_cover  # noqa: E402
+from reading_amazon_market import PRECIOS_V, SINOPSIS_V, audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
@@ -68,13 +68,25 @@ def sin_sinopsis(book):
     return not book.get('sinopsis_breve') and not book.get('sinopsis_completa') and book.get('sinopsis_tipo') != 'resumen_propio'
 
 
+def sin_precio(book):
+    return not any(o.get('precio_centimos') for o in book.get('formatos_compra') or [])
+
+
+def releer(book, record):
+    """Ficha leída con un extractor viejo de algo que el libro sigue sin tener: sinopsis o precio."""
+    if record.get('estado') != 'ok':
+        return False
+    return ((sin_sinopsis(book) and record.get('sinopsis_v') != SINOPSIS_V)
+            or (sin_precio(book) and record.get('precios_v') != PRECIOS_V))
+
+
 def due(data, records, now):
     """Libros publicados por auditar, los que llevan más tiempo sin mirar primero.
-    Antes que nada, los que no tienen sinopsis y cuya ficha aún no se leyó buscándola (los más cercanos a hoy
-    primero): la API de Amazon no da la descripción y la ficha sí."""
+    Antes que nada, los que no tienen sinopsis o precio y cuya ficha aún no se leyó con el extractor que los saca (los
+    más cercanos a hoy primero): la API de Amazon no da la descripción y a menudo tampoco el precio; la ficha sí."""
     def last(b):
         r = records.get(b['id'])
-        if not r or (sin_sinopsis(b) and r.get('estado') == 'ok' and r.get('sinopsis_v') != SINOPSIS_V):
+        if not r or releer(b, r):
             return ''
         wait = AUDIT_AFTER if r.get('estado') in ('ok', 'otra_obra') else RETRY_AFTER
         return None if r['fecha'] > (now - wait).date().isoformat() else r['fecha']  # auditado hace poco: aún no
