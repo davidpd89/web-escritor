@@ -527,7 +527,11 @@ class Barredor:
         self.cambios = 0
 
     def pendiente(self, hoy):
-        return self.fondo or siguiente(preparar(self.estado, hoy)) is not None
+        # Una vuelta entera del fondo y a dormir (David, 22/12): el motor no se queda 24 h abierto releyendo lo que ya
+        # leyó; al día siguiente la tarea arranca otra vuelta (preparar_fondo siembra el ciclo nuevo).
+        if siguiente(preparar(self.estado, hoy)) is not None:
+            return True
+        return self.fondo and (self.estado.get('fondo') or {}).get('terminado') != hoy
 
     def leer(self, url):
         if getattr(self.lector, 'ws', True) is None:
@@ -564,6 +568,9 @@ class Barredor:
                 corte = (date.fromisoformat(hoy) - timedelta(days=VENTANA_CARGA)).isoformat()
                 filas = {isbn: fila for isbn, fila in filas.items()
                          if isbn in self.conocidos or (fila.get('fecha') or '') >= corte}
+                if siguiente(self.estado['fondo']) is None:  # última hoja del ciclo: vuelta completa
+                    self.estado['fondo']['terminado'] = hoy
+                    self.forzar = True
             elif siguiente(self.estado) is None:
                 self.forzar = True  # novedades del día leídas: se publican sin esperar la hora
             self.listado = fusionar(self.listado, filas, hoy)

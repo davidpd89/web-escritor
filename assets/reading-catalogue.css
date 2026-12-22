@@ -718,6 +718,23 @@ html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__i
 @media(hover:hover){html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item:has(input:checked):hover{background:var(--catalogue-deep);}}
 html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item.is-empty{opacity:.45;border-style:dashed;}
 @media (max-width:640px){html.v1 .catalogue-show-only--grandes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding-bottom:.25rem;-webkit-overflow-scrolling:touch;}html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item{flex:0 0 auto;white-space:nowrap;}}
+/* Cascada de categorías (David, 22/12, como Pasajes): camino elegido en chips con × y debajo los hijos del último
+   nivel con su recuento. Sustituye a la fila de grupos mientras haya algo elegido. Texto en caja normal, no el botón
+   en mayúsculas del catálogo; en móvil los hijos van en una fila que se desliza para no empujar los libros. */
+html.v1 .reading-catalogue .catalogue-cascade{margin:.6rem 0 0;}
+html.v1 .reading-catalogue .catalogue-cascade[hidden]{display:none;}
+html.v1 .reading-catalogue .catalogue-cascade__path,html.v1 .reading-catalogue .catalogue-cascade__kids{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .5rem;margin:0;padding:0;list-style:none;}
+html.v1 .reading-catalogue .catalogue-cascade__kids{margin-top:.55rem;}
+html.v1 .reading-catalogue .catalogue-cascade button{gap:.4rem;min-height:44px;padding:.3rem .9rem;border:1px solid var(--catalogue-blue);border-radius:999px;font:500 .95rem/1.2 var(--font-ui);letter-spacing:normal;text-transform:none;white-space:nowrap;}
+html.v1 .reading-catalogue .catalogue-cascade__chip{background:var(--catalogue-blue);color:#fff;font-weight:600;}
+html.v1 .reading-catalogue .catalogue-cascade__chip .catalogue-chip__x{background:#fff;color:var(--catalogue-blue);}
+html.v1 .reading-catalogue .catalogue-cascade__kid,html.v1 .reading-catalogue .catalogue-cascade__more{background:#fff;color:var(--catalogue-deep);}
+html.v1 .reading-catalogue .catalogue-cascade__kid small{color:#5f6b7a;font-size:.8rem;}
+html.v1 .reading-catalogue .catalogue-cascade .catalogue-cascade__more{border-style:dashed;font-weight:600;}
+@media(hover:hover){html.v1 .reading-catalogue .catalogue-cascade__kid:hover,html.v1 .reading-catalogue .catalogue-cascade__more:hover{background:var(--catalogue-pale);color:var(--catalogue-deep);border-color:var(--catalogue-deep);}html.v1 .reading-catalogue .catalogue-cascade__chip:hover{background:var(--catalogue-deep);color:#fff;}}
+html.v1 .reading-catalogue .catalogue-cascade button:focus-visible{outline:3px solid var(--catalogue-deep);outline-offset:2px;}
+@media (max-width:640px){html.v1 .reading-catalogue .catalogue-cascade__kids{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding-bottom:.35rem;scroll-snap-type:x proximity;}html.v1 .reading-catalogue .catalogue-cascade__kids li{flex:0 0 auto;scroll-snap-align:start;}html.v1 .reading-catalogue .catalogue-cascade__path{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;}html.v1 .reading-catalogue .catalogue-cascade__path li{flex:0 0 auto;}}
+html.v1 .reading-catalogue .catalogue-show-only--grandes[hidden]{display:none;}
 
 /* Diseño aceptado por David (21/12): insignias sobre la portada, estrellas de Amazon y formatos como enlaces. */
 html.v1 .catalogue-card[data-card="libro"] .catalogue-badge{position:absolute;z-index:2;max-width:calc(100% - 12px);padding:.2rem .45rem;border-radius:3px;font:700 .62rem/1.25 var(--font-ui);letter-spacing:.04em;pointer-events:none;box-shadow:0 1px 3px rgba(23,20,18,.18);}

@@ -193,6 +193,11 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None):
             time.sleep(pausa())
             continue
         if not books and result is None:
+            # Sin fichas en este proceso y sin listados ni autores por leer: todo barrido, se cierra (David, 22/12)
+            # en vez de dormir hasta el plazo de 23,5 h. Con fichas sigue esperando a los libros nuevos de la ingesta.
+            if not getattr(args, 'fichas', True) and not any(x is not None and x.pendiente(today) for x in (barredor, autores)):
+                print('Barrido completo: listados y autores al día, el motor se cierra', flush=True)
+                break
             time.sleep(600)
             continue
         book = books[0] if books else None
