@@ -226,6 +226,9 @@ try {
       assert(await page.locator('main').evaluate(e=>e.classList.contains('catalogue-fonts-ready')));
     }
     await openFilters(page);
+    // En escritorio solo queda abierto un bloque a la vez (#2675): abrir el de la fecha, como haría el lector.
+    await page.locator('[data-filter="desde"]').evaluate(input => { const block = input.closest('details'); if (block) block.open = true; });
+    await page.locator('[data-filter="desde"]').waitFor({ state: 'visible' });
     assert(await page.locator('[data-filter="desde"]').isVisible());
     await page.screenshot({path:`${out}/hub-${width}.png`,fullPage:true});
     await page.goto(base+'/recomendaciones/libros/coraline-edicion-ilustrada-coleccion-salamandra-middle-grade-9788418637032/',{waitUntil:'networkidle'});

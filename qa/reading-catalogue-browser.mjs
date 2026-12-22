@@ -25,6 +25,12 @@ const fixture = JSON.parse(await fs.readFile(fixturePath, 'utf8'));
 // En móvil el panel es un diálogo modal que deja el buscador inerte: el lector lo cierra con «Aplicar» antes de escribir.
 const closeFilters = async page => { const apply = page.locator('[data-catalogue-apply]:visible'); if (await apply.count()) await apply.first().click(); };
 const openFilters = async page => { const toggle = page.locator('[data-catalogue-refine-toggle]'); if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await toggle.click(); };
+// Filtros en bloques (#2675): en escritorio cada casilla vive en un desplegable cerrado; se abre su bloque, como haría el lector.
+const facetBox = async (page, selector) => {
+  const box = page.locator(selector);
+  await box.evaluate(input => { const block = input.closest('details'); if (block) block.open = true; });
+  return box;
+};
 const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });
 // El aviso flotante de la guía (fijo abajo a la izquierda) aparece con retraso y, en runners lentos, intercepta clics
 // como «Restablecer» (18/12, #2513 y #2518). Aquí se prueba el catálogo, no la guía (eso es qa/guia-web-browser.mjs):
@@ -197,7 +203,7 @@ try {
     // Romantasy (romance + fantasía) se deriva y aparece en cuanto hay libros de ambos géneros.
     assert.equal(await page.locator('input[data-facet="genero"][value="romantasy"]').count(), counts.includes('romantasy') ? 1 : 0);
     // Con un tipo de libro elegido, los géneros sin resultados bajan al final y quedan desactivados.
-    await page.locator('input[data-facet="grupo"][value="novela"]').check();
+    await (await facetBox(page, 'input[data-facet="grupo"][value="novela"]')).check();
     // Los recuentos de facetas se pintan un frame después de los resultados (INP): esperar a que terminen.
     await page.waitForFunction(() => !document.querySelector('[data-facets-pending]'));
     // Los géneros van agrupados bajo su tipo de libro (#2607): las vacías bajan al final de su sección.
@@ -206,8 +212,8 @@ try {
     for (const g of genreState) bySection.set(g.s, [...(bySection.get(g.s) || []), g]);
     assert(genreState.some(g => g.off) && genreState.some(g => !g.off), 'Con un tipo elegido hay géneros con y sin resultados');
     for (const [s, gs] of bySection) { const i = gs.findIndex(g => g.off); assert(i < 0 || gs.slice(i).every(g => g.off), `Las opciones vacías van al final de su sección (${s || 'sin sección'})`); }
-    await page.locator('input[data-facet="grupo"][value="novela"]').uncheck();
-    await page.locator('input[data-facet="grupo"][value="cocina"]').check();
+    await (await facetBox(page, 'input[data-facet="grupo"][value="novela"]')).uncheck();
+    await (await facetBox(page, 'input[data-facet="grupo"][value="cocina"]')).check();
     await page.getByRole('button', { name: 'Restablecer' }).click();
     assert.equal(await page.locator('input[data-facet]:checked').count(), 0);
     await page.waitForFunction(([n, size]) => document.querySelectorAll('[data-catalogue-book]:not([hidden])').length === Math.min(n,size), [realCount, PAGE_SIZE]);
