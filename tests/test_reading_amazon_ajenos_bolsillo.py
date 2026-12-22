@@ -84,6 +84,17 @@ class PocketFormatTests(unittest.TestCase):
         self.assertEqual(by_format['bolsillo']['precio_centimos'], 995)
         self.assertEqual(by_format['bolsillo']['url'], 'https://www.amazon.es/dp/8466300001?tag=davidporto-21')
 
+    def test_page_audit_prices_pass_the_data_contract(self):
+        # #2689 (22/12): precio de la ficha con fecha posterior a la revisión del libro, y un ebook a precio absurdo.
+        from reparar_en_origen import detecta_precios
+        book = {**copy.deepcopy(BOOK), 'precios_amazon_revision': '2026-12-18', 'formatos_compra': []}
+        record = {'estado': 'ok', 'fecha': '2026-12-21', 'amazon': {'tapa-blanda': '8498382378', 'ebook': 'B00EBOOK01'},
+                  'ficha': {'precios': {'tapa-blanda': 1895, 'ebook': 9_999_999}}}
+        apply_audit(book, record, 'davidporto-21')
+        self.assertIsNone(detecta_precios(book))
+        self.assertEqual(book['precios_amazon_revision'], '2026-12-21')
+        self.assertNotIn('precio_centimos', {o['formato']: o for o in book['formatos_compra']}['ebook'])
+
     def test_api_paperback_binding_prices_a_stored_pocket(self):
         book = {**copy.deepcopy(BOOK), 'formatos_compra': [
             {'formato': 'bolsillo', 'url': 'https://www.amazon.es/dp/8498382378?tag=davidporto-21'}]}
