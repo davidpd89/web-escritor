@@ -27,6 +27,7 @@ import push_rama  # noqa: E402
 import amazon_listados_aplicar  # noqa: E402
 from reading_amazon_market import PRECIOS_V, SINOPSIS_V, audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
+from reading_sinopsis_idioma import idioma_de  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
 LOCAL = ROOT / '.local/reading-amazon-audit'
@@ -101,8 +102,8 @@ def apply_synopsis(book, record):
     if record.get('estado') != 'ok' or not sin_sinopsis(book) or not record.get('asin') or record.get('sinopsis_v') != SINOPSIS_V:
         return 0
     textos = sinopsis_de(record.get('sinopsis_amazon') or '')
-    if not textos:
-        return 0
+    if not textos or any(idioma_de(t) for t in textos):
+        return 0  # Ficha de Amazon con la sinopsis en otro idioma: el mismo detector que el contrato del catálogo.
     book['sinopsis_breve'], book['sinopsis_completa'] = textos
     book['sinopsis_tipo'] = 'extracto_editorial'
     book['sinopsis_fuente_url'] = f"https://www.amazon.es/dp/{record['asin']}"

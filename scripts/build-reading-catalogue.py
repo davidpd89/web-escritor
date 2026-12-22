@@ -2025,18 +2025,26 @@ def trial_links(b, by_format):
 
 
 PAPER_PAIR = ('tapa-dura', 'tapa-blanda', 'bolsillo')
+CARD_PAPER_ROWS = 2
 
 
 def paper_pair_cell(b, by_format, own, anchor):
     """Tarjeta, papel: una fila por tapa (dura, blanda), etiqueta a la izquierda y precio a la derecha, como Kindle o
     Audible. Sin ninguna, no hay fila. Cada precio es un enlace con su `data-purchase-format` (David, 15/12, móvil de 390 px)."""
-    cells = []
+    rows = []
     for f in PAPER_PAIR:
         o = by_format.get(f)
         if not o and f == own and b.get('amazon_busqueda_isbn'):
             o = {'formato': f, 'url': b['amazon_busqueda_isbn']}
-        if not o or (f == 'bolsillo' and not o.get('precio_centimos')):
-            continue
+        if o and not (f == 'bolsillo' and not o.get('precio_centimos')):
+            rows.append((f, o))
+    if len(rows) > CARD_PAPER_ROWS:
+        # Tarjeta de alto fijo: como mucho dos filas de papel (con Kindle y audiolibro, 4). Se queda la de esta
+        # edición y la más barata del resto; la ficha sigue enseñando todas (22/12, tapa dura+blanda+bolsillo).
+        keep = sorted(rows, key=lambda r: (r[0] != own, r[1].get('precio_centimos') or 10**9))[:CARD_PAPER_ROWS]
+        rows = [r for r in rows if r in keep]
+    cells = []
+    for f, o in rows:
         price = money(o['precio_centimos']) if o.get('precio_centimos') else 'Ver'
         found = price_discount(b, o, anchor) if anchor and o.get('fecha_verificacion') else None
         badge = f' <em class="catalogue-format__off"{offer_checked_attr(o)}>-{found[1]} %</em>' if found else ''
