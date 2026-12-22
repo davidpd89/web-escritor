@@ -83,7 +83,6 @@ export function buildJsonLd(model) {
 
 export function buildVisibleHtml(model) {
   const start = schemaStart(model);
-  const end = schemaEnd(model);
   const dateText = model.allDay
     ? formatDateEs(model.startDate, model.endDate)
     : formatDateTimeEs(model.startDateTime, model.endDateTime, model.utcOffset);
@@ -198,7 +197,6 @@ function isOffset(v) {
 function isHttps(v) { const s = String(v||'').trim(); if (/[\u0000-\u0020\u007f]/.test(s)) return false; try { const u = new URL(s); return u.protocol === 'https:' && !u.username && !u.password; } catch { return false; } }
 function clean(v) { const s=String(v||'').trim(); return s || undefined; }
 function compact(obj) { return Object.fromEntries(Object.entries(obj).filter(([,v]) => v !== undefined && v !== '')); }
-function slugify(v) { return String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,70) || 'evento'; }
 function fnv1a(value) { let h=0x811c9dc5; for(const c of new TextEncoder().encode(value)){ h ^= c; h = Math.imul(h,0x01000193) >>> 0; } return h.toString(16).padStart(8,'0'); }
 function escapeHtml(v) { return String(v||'').replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c])); }
 function escapeAttr(v) { return escapeHtml(v); }
