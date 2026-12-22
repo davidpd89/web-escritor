@@ -25,13 +25,15 @@ const ctxNew = async (extra = {}) => {
   });
   return ctx;
 };
-const check = async (name, fn) => { try { await fn(); notes.push('OK   ' + name); } catch (error) { failures.push(name + ': ' + (error.message || error).split('\n')[0]); notes.push('FAIL ' + name); } };
+// El botón «Filtrar por género» y su hoja se retiraron con las rutas de Amazon (#2695): sin él, sus pruebas se saltan.
+const sinBoton = async (page, selector) => { await page.waitForSelector('[data-reading-catalogue]'); if (!(await page.$(selector))) throw new Error('SKIP ' + selector + ' retirado (#2695)'); };
+const check = async (name, fn) => { try { await fn(); notes.push('OK   ' + name); } catch (error) { if (String(error.message).startsWith('SKIP ')) { notes.push('SKIP ' + name + ': ' + error.message.slice(5)); return; } failures.push(name + ': ' + (error.message || error).split('\n')[0]); notes.push('FAIL ' + name); } };
 
 // 1. Botón «Filtrar por género»: con puntero táctil (hover:none) un :hover residual no debe pintarlo.
 await check('botón de género: :hover residual no lo marca en táctil', async () => {
   const ctx = await ctxNew(), page = await ctx.newPage();
   await page.goto(URL_CATALOGO, {waitUntil: 'domcontentloaded'});
-  await page.waitForSelector('.quick-genres__all');
+  await sinBoton(page, '.quick-genres__all');
   const cdp = await ctx.newCDPSession(page);
   await cdp.send('Emulation.setEmulatedMedia', {features: [{name: 'hover', value: 'none'}, {name: 'any-hover', value: 'none'}]});
   await cdp.send('DOM.enable'); await cdp.send('CSS.enable');
@@ -69,7 +71,7 @@ await check('hoja de género: sube sobre el teclado y mantiene el campo visible'
     window.__teclado = px => { window.__kb = px; vv.dispatchEvent(new Event('resize')); };
   });
   await page.goto(URL_CATALOGO, {waitUntil: 'domcontentloaded'});
-  await page.waitForSelector('[data-genres-open]');
+  await sinBoton(page, '[data-genres-open]');
   await page.tap('[data-genres-open]');
   await page.waitForFunction(() => document.querySelector('.genres-sheet')?.open);
   await page.fill('[data-genres-search]', 'fan');

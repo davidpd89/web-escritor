@@ -220,6 +220,10 @@ def generar(barrido, root=ROOT):
 
 
 def main(argv=None):
+    # La consola de Windows (cp1252) no sabe escribir «→» del docstring: --help reventaba con UnicodeEncodeError.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, 'reconfigure'):
+            stream.reconfigure(encoding='utf-8', errors='replace')
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('--barrido', type=Path, default=ROOT / '.local' / 'amazon-barrido')
     ap.add_argument('--salida', type=Path, default=SALIDA)
@@ -230,7 +234,7 @@ def main(argv=None):
     if not (a.barrido / 'estado.json').exists():
         sys.exit(f'Sin barrido en {a.barrido}')
     datos = generar(a.barrido)
-    a.salida.write_text(json.dumps(datos, ensure_ascii=False, separators=(',', ':'), sort_keys=False) + '\n', encoding='utf-8')
+    a.salida.write_text(json.dumps(datos, ensure_ascii=False, separators=(',', ':'), sort_keys=False) + '\n', encoding='utf-8', newline='\n')  # LF también en Windows
     f = datos['fuente']
     print(f"{a.salida.name}: {f['casados']} casados + {f['aprendidos']} aprendidos de {f['libros']} libros "
           f"({f['sin_ruta']} sin ruta); {len(datos['rutas'])} rutas; tarjetas {f['tarjetas']}")
