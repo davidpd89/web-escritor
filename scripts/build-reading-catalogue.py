@@ -599,7 +599,8 @@ def validate(data, root, actual):
     # barrido solo en render_outputs dejaba al resto pintando sin él y el hub no casaba con el generado (#1873).
     global OFFERS_SWEEP, PUBLISHED_URLS  # skipcq: PYL-W0603 - derivado de los libros validados, antes de pintar
     OFFERS_SWEEP = offers_sweep(published)
-    PUBLISHED_URLS = {url(b) for b in published}
+    # Aquí «url» es una variable local (enlace de Amazon): la ruta se escribe sin llamar a url().
+    PUBLISHED_URLS = {f"/recomendaciones/libros/{b['slug']}/" for b in published}
     return published
 
 
