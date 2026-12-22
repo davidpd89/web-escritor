@@ -43,7 +43,9 @@ Decisión de arquitectura: [ADR 0011](decisiones/0011-amazon-fuentes-edge.md).
 
 ## 1 bis. Del barrido a la carga nocturna (desde el 22/12/2026)
 
-1. **Barrido rápido → fondo.** `python scripts/amazon_listados.py importar .local/amazon-barrido/tarjetas.jsonl
+1. **Barrido rápido → fondo.** Automático: el barredor, al publicar por primera vez cada día, importa lo nuevo de
+   `.local/amazon-barrido/tarjetas.jsonl` del checkout principal (`importar_barrido`) antes de los carriles. A mano:
+   `python scripts/amazon_listados.py importar .local/amazon-barrido/tarjetas.jsonl
    --estado .local/amazon-barrido/estado.json` pasa cada tarjeta por la misma `libros()` del barredor y la añade a
    `fondo.jsonl`. Sigue desde el byte donde se quedó (`importado.json`), así que se puede lanzar cuantas veces se
    quiera mientras el barrido escribe. El árbol de departamentos va a `arbol-barrido.json` y se publica junto al del

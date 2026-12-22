@@ -1506,10 +1506,17 @@ def apply_audit(book,record,tag):
     prices=dict((record.get('ficha') or {}).get('precios') or {})
     if isinstance(pocket.get('precio_centimos'),int):
         prices.setdefault('bolsillo',pocket['precio_centimos'])
+    # Mismo contrato que el barrido (reparar_en_origen.precio_incumple): un precio fuera de rango no entra, y la
+    # revisión de precios del libro avanza hasta la fecha del precio puesto. Sin eso, la PR de la auditoría del 22/12
+    # (#2689) dejó 54 libros con «precio posterior a la última revisión» y uno «sospechoso», y el contrato la tumbó.
+    from reparar_en_origen import precio_fuera_de_rango  # noqa: PLC0415 - reparar_en_origen importa este módulo
     for option in options:
         cents=prices.get(option['formato'])
-        if isinstance(cents,int) and cents>0 and not option.get('precio_centimos'):
+        if (isinstance(cents,int) and cents>0 and not option.get('precio_centimos')
+                and not precio_fuera_de_rango(cents,option['formato'])):
             option.update(precio_centimos=cents,fecha_verificacion=record['fecha'])
+            if book.get('precios_amazon_revision') and book['precios_amazon_revision']<record['fecha']:
+                book['precios_amazon_revision']=record['fecha']
     options.sort(key=lambda o:FORMAT_ORDER.index(o['formato']))
     book['formatos_pagina_buscados']=record['fecha']
     return added
