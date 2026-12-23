@@ -12,11 +12,12 @@ Uso suelto: python scripts/amazon_edge.py https://www.amazon.es/dp/8427248423
 import json
 import os
 import random
+import socket
 import subprocess
 import sys
 import time
 from pathlib import Path
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from urllib.request import urlopen
 
 PUERTO = int(os.environ.get('AMAZON_EDGE_PUERTO', '9275'))
@@ -24,7 +25,10 @@ PERFIL = Path(os.environ.get('AMAZON_EDGE_PERFIL', Path(os.environ.get('LOCALAPP
 EDGE = os.environ.get('AMAZON_EDGE_EXE', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe')
 EXTRACTOR = Path(__file__).with_name('amazon_edge_extraer.js')
 CARGA_S = 45          # tope de espera a que la ficha termine de cargar
-ARRANQUE_S = 30       # tope de espera a que un Edge recién lanzado abra su puerto
+ARRANQUE_S = 40       # tope de espera a que un Edge recién lanzado abra su puerto
+OCUPADO_S = 90        # un Edge que escucha y no contesta se espera tanto antes de tratarlo como colgado
+SW_SHOWMINNOACTIVE = 7
+EXTRA_FLAGS = []      # opciones propias de quien reutiliza el lanzador (el barrido quita imágenes, GPU...)
 BLANCA_S = 30         # una pestaña about:blank ajena que lleva tanto en blanco sobra
 _PROPIAS = set()      # ids de pestañas de Lectores vivos de este proceso
 _BLANCAS_VISTAS = {}  # id de pestaña about:blank -> primera vez que se vio (time.time())
@@ -71,22 +75,73 @@ def cerrar_perfil_colgado():
         pass
 
 
+def estado_edge():
+    """'vivo', 'ocupado' (algo escucha pero no contesta a tiempo) o 'apagado' (nadie escucha en el puerto)."""
+    try:
+        _json('/json/version')
+        return 'vivo'
+    except (socket.timeout, TimeoutError):
+        return 'ocupado'
+    except URLError as exc:
+        return 'ocupado' if isinstance(exc.reason, (socket.timeout, TimeoutError)) else 'apagado'
+    except (OSError, ValueError):
+        return 'apagado'
+
+
+def argumentos_edge():
+    """Línea de órdenes del Edge de PUERTO/PERFIL: minimizado, sin aviso de «restaurar páginas» y con EXTRA_FLAGS."""
+    return [EDGE, f'--remote-debugging-port={PUERTO}', f'--user-data-dir={PERFIL}', '--no-first-run',
+            '--no-default-browser-check', '--disable-extensions', '--hide-crash-restore-bubble',
+            '--disable-session-crashed-bubble', '--start-minimized', '--window-size=1366,900',
+            *EXTRA_FLAGS, 'about:blank']
+
+
+def _arranque_sin_foco():
+    """STARTUPINFO que abre la primera ventana minimizada y SIN activarla: no roba el foco a quien esté escribiendo."""
+    if os.name != 'nt':
+        return None
+    info = subprocess.STARTUPINFO()
+    info.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+    info.wShowWindow = SW_SHOWMINNOACTIVE
+    return info
+
+
 def lanzar_edge():
-    """Levanta el Edge lector con su perfil si no está ya escuchando en el puerto."""
-    if edge_vivo():
+    """Levanta el Edge de PUERTO/PERFIL si no está, sin matar uno que solo está ocupado.
+
+    23/12: con 4 pestañas cargando, /json/version tardaba más de 10 s; edge_vivo() lo daba por muerto,
+    cerrar_perfil_colgado() lo mataba y el Edge nuevo salía en primer plano con el aviso «se cerró de forma inesperada»
+    (08:26 y 10:27). Ahora un puerto que escucha y no contesta se espera hasta OCUPADO_S; solo entonces es un cuelgue.
+    """
+    estado = estado_edge()
+    limite = time.time() + OCUPADO_S
+    while estado == 'ocupado' and time.time() < limite:
+        time.sleep(3)
+        estado = estado_edge()
+    if estado == 'vivo':
         return
     cerrar_perfil_colgado()
     PERFIL.mkdir(parents=True, exist_ok=True)
     flags = getattr(subprocess, 'DETACHED_PROCESS', 0) | getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0)
-    subprocess.Popen([EDGE, f'--remote-debugging-port={PUERTO}', f'--user-data-dir={PERFIL}', '--no-first-run',
-                      '--disable-extensions', '--start-minimized', '--window-size=1366,900', 'about:blank'],
-                     creationflags=flags, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    subprocess.Popen(argumentos_edge(), creationflags=flags, startupinfo=_arranque_sin_foco(),
+                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     limite = time.time() + ARRANQUE_S
     while time.time() < limite:
         if edge_vivo():
+            marcar_blancas_de_arranque()
             return
         time.sleep(1)
-    raise OSError(f'El Edge lector no abrió el puerto {PUERTO}')
+    raise OSError(f'Edge {PUERTO} sin puerto')
+
+
+def marcar_blancas_de_arranque():
+    """La about:blank con la que arranca Edge no la usa nadie: limpiar_blancas la cerrará sin esperar BLANCA_S."""
+    try:
+        for t in _json('/json/list'):
+            if t.get('type') == 'page' and t.get('url') == 'about:blank' and t.get('id') not in _PROPIAS:
+                _BLANCAS_VISTAS[t['id']] = 0.0
+    except (OSError, ValueError):
+        pass
 
 
 def crear_pestana_fondo():

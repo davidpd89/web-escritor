@@ -25,7 +25,6 @@ import heapq
 import json
 import os
 import random
-import subprocess
 import sys
 import time
 from datetime import datetime
@@ -44,7 +43,6 @@ VENCIDA_S = 180  # una tarea sin respuesta en este tiempo (pestaña colgada o tr
 GUARDAR_S = 20
 ROTAR_MB = float(os.environ.get('BARRIDO_ROTAR_MB', '1024'))
 ARCHIVOS = int(os.environ.get('BARRIDO_ARCHIVOS', '3'))
-EDGE = os.environ.get('AMAZON_EDGE_EXE', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe')
 # prioridades de la cola
 P1, NOVEDAD, RESTO = 0, 1, 2
 
@@ -294,28 +292,12 @@ def preparar_edge(puerto, perfil):
     import amazon_edge
     amazon_edge.PUERTO, amazon_edge.PERFIL = int(puerto), Path(perfil)
 
-    def lanzar():
-        if amazon_edge.edge_vivo():
-            return
-        amazon_edge.cerrar_perfil_colgado()
-        Path(perfil).mkdir(parents=True, exist_ok=True)
-        flags = getattr(subprocess, 'DETACHED_PROCESS', 0) | getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0)
-        subprocess.Popen([EDGE, f'--remote-debugging-port={puerto}', f'--user-data-dir={perfil}', '--no-first-run',
-                          '--disable-sync', '--no-default-browser-check', '--disable-background-networking',
-                          '--disable-component-update',
-                          '--disable-features=BackForwardCache,Translate,OptimizationHints,MediaRouter,msEdgeSidebarV2',
-                          '--disk-cache-size=33554432', '--disable-gpu', '--disable-extensions',
-                          '--blink-settings=imagesEnabled=false', '--mute-audio', '--start-minimized',
-                          '--window-size=1366,900', 'about:blank'],
-                         creationflags=flags, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        limite = time.time() + 40
-        while time.time() < limite:
-            if amazon_edge.edge_vivo():
-                return
-            time.sleep(1)
-        raise OSError(f'Edge {puerto} sin puerto')
-
-    amazon_edge.lanzar_edge = lanzar
+    # Lanzador común de amazon_edge (minimizado sin robar el foco, sin aviso de «restaurar páginas», espera a un Edge
+    # ocupado antes de matarlo); el barrido solo añade sus opciones ligeras.
+    amazon_edge.EXTRA_FLAGS = ['--disable-sync', '--disable-background-networking', '--disable-component-update',
+                               '--disable-features=BackForwardCache,Translate,OptimizationHints,MediaRouter,'
+                               'msEdgeSidebarV2', '--disk-cache-size=33554432', '--disable-gpu',
+                               '--blink-settings=imagesEnabled=false', '--mute-audio']
     return amazon_edge
 
 
