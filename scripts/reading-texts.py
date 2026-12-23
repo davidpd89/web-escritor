@@ -422,9 +422,10 @@ def _affine_positions(index, counts, by_cat, by_author, position, names, wanted,
     # Los candidatos van en orden de posición: nsmallest desempata como sorted(...)[:n], igual que antes.
     ranked = sorted(masks)
     rows = [r for i in ranked if (i in authored or score_of(masks[i]) >= MIN_AFFINITY) and (r := admitted(i, True))]
-    if not rows:
-        rows = [r for i in ranked if (r := admitted(i, False))]
     best = _one_per_work(index, rows, b)
+    if not best:
+        # Sin fuertes, o todos eran otra edición del propio libro («La merma» y «La merma / The Decline», 23/12).
+        best = _one_per_work(index, [r for i in ranked if (r := admitted(i, False))], b)
     return [(i, tuple(sorted(names[c] for bit, c in enumerate(order) if mask >> bit & 1) or ['autor']))
             for _, _, _, i, mask in best]
 
