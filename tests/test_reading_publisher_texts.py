@@ -110,5 +110,31 @@ class BuilderTest(unittest.TestCase):
         self.assertNotIn('foundingDate', page)
 
 
+class AmazonEvidenceTest(unittest.TestCase):
+    def test_best_sellers_best_rated_and_shelves_come_from_amazon(self):
+        mine = [{'id': 'a', 'titulo': 'La niebla (tapa blanda)', 'categorias_amazon': ['Novela negra']},
+                {'id': 'b', 'titulo': 'El faro', 'categorias_amazon': ['Novela negra', 'Thriller']},
+                {'id': 'c', 'titulo': 'La niebla'},
+                {'id': 'd', 'titulo': 'Poco leído'}]
+        market = {'ranks': {'a': 900, 'b': 40, 'c': 10}, 'ratings': {'a': (4.2, 300), 'b': (4.7, 80), 'd': (5.0, 3)}}
+        ev = rpt.amazon_evidence(mine, market)
+        self.assertEqual(ev['mas_vendidos_amazon'], ['La niebla', 'El faro'])
+        self.assertEqual(ev['mejor_valorados_amazon'], ['El faro', 'La niebla'])
+        self.assertEqual(ev['categorias_amazon_frecuentes'], ['Novela negra', 'Thriller'])
+
+    def test_without_amazon_data_the_payload_keeps_its_old_shape(self):
+        self.assertEqual(rpt.amazon_evidence([{'id': 'a', 'titulo': 'X'}], None), {})
+
+    def test_market_file_is_read_by_book_id(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / 'assets').mkdir()
+            (Path(tmp) / 'assets/reading-market.json').write_text(json.dumps({
+                'sales_ranks': [{'libro_id': 'a', 'posicion': 7}, {'libro_id': 'b', 'posicion': None}],
+                'ratings': [{'libro_id': 'a', 'puntuacion': 4.5, 'numero_valoraciones': 99}]}), encoding='utf-8')
+            m = rpt.amazon_market(Path(tmp))
+            self.assertEqual(m, {'ranks': {'a': 7}, 'ratings': {'a': (4.5, 99)}})
+            self.assertEqual(rpt.amazon_market(Path(tmp) / 'no'), {'ranks': {}, 'ratings': {}})
+
+
 if __name__ == '__main__':
     unittest.main()

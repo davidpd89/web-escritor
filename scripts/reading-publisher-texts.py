@@ -34,6 +34,8 @@ VERSION = 1
 MAX_ATTEMPTS = 3
 REFRESH_DAYS = 365  # la historia de un sello cambia poco; los libros salen del catálogo
 MAX_BOOKS_IN_PROMPT = 30
+MAX_AMAZON_TITLES = 8  # libros del sello que Amazon da como más vendidos o mejor valorados
+MIN_AMAZON_OPINIONS = 20  # una nota con menos opiniones no dice nada del sello
 
 
 def load_module(name, rel):
@@ -55,7 +57,52 @@ def context(root=ROOT):
     catalogue.index_categories(data)
     books = [b for b in data['libros'] if b['estado'] == 'publicado']
     publishers = read_json(root / 'data/reading-publishers.json')['editoriales']
+    data['mercado_amazon'] = amazon_market(root)
     return data, books, publishers
+
+
+def amazon_market(root=ROOT):
+    """Puesto en ventas y valoraciones de Amazon por libro_id (assets/reading-market.json), si existe."""
+    path = root / 'assets/reading-market.json'
+    if not path.exists():
+        return {'ranks': {}, 'ratings': {}}
+    market = read_json(path)
+    ranks = {r['libro_id']: r['posicion'] for r in market.get('sales_ranks') or []
+             if r.get('libro_id') and isinstance(r.get('posicion'), int)}
+    ratings = {r['libro_id']: (r['puntuacion'], r['numero_valoraciones']) for r in market.get('ratings') or []
+               if r.get('libro_id') and r.get('puntuacion') and r.get('numero_valoraciones')}
+    return {'ranks': ranks, 'ratings': ratings}
+
+
+def _bare_title(b):
+    return re.sub(r'\s*\([^)]*\)', '', b['titulo']).strip() or b['titulo']
+
+
+def amazon_evidence(mine, market):
+    """Lo que dice Amazon del sello: sus libros más vendidos, los mejor valorados y sus categorías de tienda."""
+    ranks, ratings = (market or {}).get('ranks') or {}, (market or {}).get('ratings') or {}
+
+    def unique(pairs, limit):
+        seen, out = set(), []
+        for _, b in sorted(pairs, key=lambda x: x[0]):
+            k = catalogue.edition_key(b['titulo'])
+            if k not in seen:
+                seen.add(k)
+                out.append(_bare_title(b))
+        return out[:limit]
+
+    sold = unique([(ranks[b['id']], b) for b in mine if b.get('id') in ranks], MAX_AMAZON_TITLES)
+    rated = unique([((-ratings[b['id']][0], -ratings[b['id']][1]), b) for b in mine
+                    if b.get('id') in ratings and ratings[b['id']][1] >= MIN_AMAZON_OPINIONS], MAX_AMAZON_TITLES)
+    shelves = Counter(c for b in mine for c in b.get('categorias_amazon') or [] if c)
+    out = {}
+    if sold:
+        out['mas_vendidos_amazon'] = sold
+    if rated:
+        out['mejor_valorados_amazon'] = rated
+    if shelves:
+        out['categorias_amazon_frecuentes'] = [c for c, _ in shelves.most_common(8)]
+    return out
 
 
 def publisher_books(p, books):
@@ -71,7 +118,7 @@ def payload(p, data, books):
         if k in seen:
             continue
         seen.add(k)
-        rows.append({k2: v for k2, v in (('titulo', re.sub(r'\s*\([^)]*\)', '', b['titulo']).strip() or b['titulo']),
+        rows.append({k2: v for k2, v in (('titulo', _bare_title(b)),
                                           ('autores', ', '.join(b['autores'][:2])),
                                           ('edicion', (b.get('fecha_publicacion') or '')[:4] or None)) if v})
     authors = Counter(a for b in mine for a in b['autores'] if a not in catalogue.COLLECTIVE_AUTHORS)
@@ -79,7 +126,8 @@ def payload(p, data, books):
     return {'slug': p['slug'], 'nombre': p['nombre'], 'grupo': p['grupo'],
             'libros_en_la_web': rows[:MAX_BOOKS_IN_PROMPT],
             'autores_frecuentes': [a for a, _ in authors.most_common(12)],
-            'generos_frecuentes': [g for g, _ in genres.most_common(6)]}
+            'generos_frecuentes': [g for g, _ in genres.most_common(6)],
+            **amazon_evidence(mine, data.get('mercado_amazon'))}
 
 
 def source_hash(p):

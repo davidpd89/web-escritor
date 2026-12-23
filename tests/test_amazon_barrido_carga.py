@@ -73,6 +73,18 @@ class Carriles(unittest.TestCase):
         self.assertEqual(set(cola), {self.isbn[0], self.isbn[1], self.isbn[3], self.isbn[4]})
         self.assertEqual(out['pasado'], 2)
 
+    def test_otra_edicion_de_un_libro_del_catalogo_no_entra_en_la_cola(self):
+        rama = {self.isbn[0]: {'fecha': '2027-01-01', 'visto': HOY, 'otras_ediciones': [self.isbn[2]]},
+                self.isbn[1]: {'fecha': '2027-01-01', 'visto': HOY, 'otras_ediciones': [self.isbn[5]]}}
+        listado = json.loads(al.para_rama(rama))
+        self.assertEqual(listado[self.isbn[0]]['otras_ediciones'], [self.isbn[2]])  # la rama lo lleva
+        with tempfile.TemporaryDirectory() as tmp, patch.object(ca, 'WORK', Path(tmp)):
+            (Path(tmp) / 'amazon-listados.json').write_text(json.dumps(listado), encoding='utf-8')
+            out = ca.semillas_amazon_listados(HOY, self.conocidos, ahead=30)
+            cola = json.loads((Path(tmp) / 'semillas.json').read_text(encoding='utf-8'))['cola']
+        self.assertEqual(set(cola), {self.isbn[1]})
+        self.assertEqual(out['otra_edicion'], 1)
+
 
 class Importar(unittest.TestCase):
     def test_importa_desde_donde_se_quedo_y_guarda_el_arbol(self):
