@@ -620,6 +620,9 @@ def validate(data, root, actual):
     OFFERS_SWEEP = offers_sweep(published)
     # Aquí «url» es una variable local (enlace de Amazon): la ruta se escribe sin llamar a url().
     PUBLISHED_URLS = {f"/recomendaciones/libros/{b['slug']}/" for b in published}
+    # Igual que el barrido: el tramo de edad de Infantil y juvenil sale de aquí, así render_hub y los tests que
+    # pintan una página suelta ven las mismas rutas que render_outputs (#2728 rojo por omitir set_route_ages).
+    set_route_ages(books)
     return published
 
 
@@ -2865,8 +2868,8 @@ def in_default_view(b, anchor, group):
 AMAZON_ROUTES_PATH = ROOT / 'data' / 'reading-amazon-rutas.json'
 ROUTE_FACETS = ('tipo', 'gen', 'sub', 'grande')
 ROUTE_LABELS = {'grande': 'Tipo de libro', 'tipo': 'Género', 'sub': 'Sub-subgénero', 'gen': 'Subgénero'}
-# Tramo de edad de cada libro de Infantil y juvenil (primer nivel de ese tipo): lo fija render_outputs antes de pintar
-# nada (set_route_ages), para que las rutas y las tarjetas de todas las páginas usen los mismos números.
+# Tramo de edad de cada libro de Infantil y juvenil (primer nivel de ese tipo): lo fija validate (set_route_ages),
+# por donde pasa toda forma de pintar, para que las rutas y las tarjetas de todas las páginas usen los mismos números.
 ROUTE_AGES: dict = {}
 
 
@@ -6390,8 +6393,7 @@ def load_texts(root, data=None):
 def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
     fases = _Fases('render_outputs')
-    books = validate(data, root)  # fija OFFERS_SWEEP
-    set_route_ages(data['libros'])
+    books = validate(data, root)  # fija OFFERS_SWEEP y ROUTE_AGES
     fases.marca('validar')
     load_texts(root, data)
     WORK_EDITIONS.clear()
