@@ -150,8 +150,8 @@ def anonimizar(texto, nombres=()):
     bajo = texto.lower()
     for forma in sorted({n for n in nombres if n and n.lower() in bajo}, key=len, reverse=True):
         texto = _sustituir(texto, forma, f' {MARCA.upper()} ')
-    texto = _CITA.sub(f' {MARCA.upper()} ', texto)
-    texto = _NUMERO.sub(f' {CIFRA.upper()} ', texto)
+    texto = _CITA.sub(lambda _m: f' {MARCA.upper()} ', texto)
+    texto = _NUMERO.sub(lambda _m: f' {CIFRA.upper()} ', texto)
     salida = []
     for m in _PALABRA.finditer(texto):
         palabra = m.group(0)
