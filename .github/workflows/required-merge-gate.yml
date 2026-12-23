@@ -187,6 +187,10 @@ jobs:
 
       - name: Run Python contracts
         shell: bash
+        # El dist real lo comprueba public-artifact-contract (--dist .preview-dist): test-staging-publication-gate
+        # no construye otro aquí (597 s del trozo, 23/12).
+        env:
+          DIST_REAL_EN_PUBLIC_ARTIFACT: '1'
         run: bash scripts/run-python-contracts.sh todos 1/3
 
   contratos-2:
@@ -237,6 +241,8 @@ jobs:
 
       - name: Run Python contracts
         shell: bash
+        env:
+          DIST_REAL_EN_PUBLIC_ARTIFACT: '1'
         run: bash scripts/run-python-contracts.sh todos 2/3
 
   contratos-3:
@@ -287,6 +293,8 @@ jobs:
 
       - name: Run Python contracts
         shell: bash
+        env:
+          DIST_REAL_EN_PUBLIC_ARTIFACT: '1'
         run: bash scripts/run-python-contracts.sh todos 3/3
 
   # Las comprobaciones del artefacto (~25 min) corren en paralelo con los contratos: con la puerta detrás de los
