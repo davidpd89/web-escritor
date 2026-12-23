@@ -197,7 +197,10 @@ try {
     // Con categorías de Amazon (#2686) se elige en cascada, como en Pasajes (22/12): grupo arriba, el camino en chips
     // con × y debajo solo los hijos con libros, de más a menos. Un grupo no marca en bloque sus tipos.
     if (await page.locator('details[data-facet-group="tipo"][data-route-facet]').count()) {
-      assert(await page.locator('details[data-facet-group="tipo"]').isHidden(), 'Tipo/Género/Subgénero se eligen en la cascada, no en el panel');
+      // Tipo, Género y Subgénero también en el panel (David, 23/12): las mismas casillas que la cascada, no ocultas.
+      for (const k of ['tipo', 'gen', 'sub']) {
+        assert(await page.locator(`details[data-facet-group="${k}"][data-route-facet]`).evaluate(d => !d.hidden && !d.hasAttribute('data-facet-offstage')), `El panel enseña ${k}`);
+      }
       // En pantallas estrechas el panel de filtros es un diálogo modal que tapa la fila de grupos: se cierra para elegir.
       const refine = page.locator('[data-catalogue-refine-toggle]');
       if (await refine.isVisible() && await refine.getAttribute('aria-expanded') === 'true') await page.keyboard.press('Escape');
