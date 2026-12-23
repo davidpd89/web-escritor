@@ -3019,8 +3019,10 @@ ROUTE_AGES: dict = {}
 
 
 def set_route_ages(books):
-    """Edad recomendada de cada libro (ficha de Amazon o editorial) para el primer nivel de Infantil y juvenil."""
-    ages = {b['id']: b['edad_recomendada'] for b in books if b.get('edad_recomendada')}
+    """Edad recomendada de cada libro (ficha de Amazon o editorial) para el primer nivel de Infantil y juvenil; sin
+    ella, la que dice su colección (generos_jerarquia.edad_de_coleccion). Sin ninguna, «Edad sin indicar»."""
+    jer = generos_jerarquia.Jerarquia()
+    ages = {b['id']: age for b in books if (age := b.get('edad_recomendada') or jer.edad_de_coleccion(b))}
     if ages != ROUTE_AGES:
         ROUTE_AGES.clear()
         ROUTE_AGES.update(ages)

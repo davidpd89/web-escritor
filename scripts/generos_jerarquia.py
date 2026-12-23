@@ -134,9 +134,25 @@ class Jerarquia:
     def bandas(self):
         return self.cfg['edad']['bandas']
 
+    def edad_de_coleccion(self, libro):
+        """Edad que dice la colección del libro (23/12, Jimmy Olsen de «DC Young Adults» caía en Infantil): «A partir de
+        12 años» si alguna colección lleva una palabra de `edad.colecciones` («Juvenil», «Young adults», «Libros para
+        adolescentes») sin otra de `colecciones_ambiguas` («Cómic infantil juvenil» no dice tramo); '' si no.
+        Colecciones: el campo `coleccion`, los paréntesis del título («… (LITERATURA JUVENIL)», como los pone Amazon) y el
+        prefijo «Colección. Título». Solo palabras, no números: «(Mundo 3D)» no es una edad."""
+        e = self.cfg['edad']
+        palabras, ambiguas = e.get('colecciones') or {}, e.get('colecciones_ambiguas') or ()
+        titulo = libro.get('titulo') or ''
+        textos = [libro.get('coleccion') or '', *re.findall(r'\(([^()]*)\)', titulo), titulo.split('. ', 1)[0] if '. ' in titulo else '']
+        hay = lambda p, t: re.search(r'\b' + re.escape(plano(p)) + r'\b', t)
+        edades = [v for t in map(plano, textos) if t and not any(hay(a, t) for a in ambiguas)
+                  for k, v in palabras.items() if hay(k, t)]
+        return f'A partir de {min(edades)} años' if edades else ''
+
     def banda_edad(self, texto, depto=''):
         """Tramo de edad (slug) de un libro: por su edad recomendada (la de la ficha de Amazon o la editorial: «De 3 a
-        5 años», «A partir de 7 años», «Juvenil», «18 meses») y, sin ella, por el departamento de Amazon."""
+        5 años», «A partir de 7 años», «Juvenil», «18 meses»; el builder pasa aquí la de la colección si no hay otra)
+        y, sin ella, por el departamento de Amazon: Juvenil es tramo; Infantil sin más señal queda «sin indicar»."""
         e = self.cfg['edad']
         desde = None
         t = plano(texto)
