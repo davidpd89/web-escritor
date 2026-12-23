@@ -98,11 +98,22 @@ def esperar(api, repo, clave, sha, plazo=PLAZO_S, cada=CADA_S, dormir=time.sleep
         return f'error: {type(exc).__name__}'
 
 
+def plazo_cola_de(texto: str | None) -> int:
+    """PLAZO_COLA_S del entorno (23/12): el job único «esperar» de content-index-check ocupa un runner por tres y puede
+    esperar más al constructor en cola que cada grupo por su cuenta. Vacío o ilegible: el plazo por defecto."""
+    try:
+        valor = int(str(texto or '').strip())
+    except ValueError:
+        return PLAZO_COLA_S
+    return valor if valor > 0 else PLAZO_COLA_S
+
+
 def main() -> int:
     clave, sha, repo = os.environ['CLAVE'], os.environ['SHA'], os.environ['GITHUB_REPOSITORY']
     productor, ref = os.environ.get('PRODUCTOR') or PRODUCTOR, os.environ.get('REF') or REF
+    plazo_cola = plazo_cola_de(os.environ.get('PLAZO_COLA_S'))
     t0 = time.monotonic()
-    motivo = esperar(gh_api, repo, clave, sha, productor=productor, ref=ref)
+    motivo = esperar(gh_api, repo, clave, sha, productor=productor, ref=ref, plazo_cola=plazo_cola)
     print(f'{clave} ({productor}, {ref}): {motivo} tras {time.monotonic() - t0:.0f} s'
           + ('' if motivo == 'hay' else '; construyo aquí'), flush=True)
     salida = os.environ.get('GITHUB_OUTPUT')

@@ -1,0 +1,11 @@
+{
+  "id": "render-en-proceso-sin-dia-fijado",
+  "clase": "tests",
+  "invariante": "El render en proceso (tests/humo) sin CATALOGO_HOY daba otro sitio que el generado si se cruzaba medianoche entre ambos (descuentos 6762 != 6765 en #2689). Causa: el día se leía cada vez que se pedía, no una vez. Arreglo permanente: el builder fija el día al importarse; los tests mockean el HOY en vez de depender del reloj. Caso/PR: #2710 (la PR fija además el día una vez por puerta para la caché de generados).",
+  "control": [
+    "scripts/site_clock.py",
+    "scripts/materializar_generados.py"
+  ],
+  "estado": "revision-manual",
+  "nota": "Falta un test que falle si el builder lee el día después de importarse; #2710 sigue abierta y no hay control mergeado. Mientras tanto, en tests mockea el HOY."
+}

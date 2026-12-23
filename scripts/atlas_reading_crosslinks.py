@@ -9,7 +9,13 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 from pathlib import Path
+
+# También cuando se carga por ruta (importlib) sin scripts/ en sys.path.
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+import portada_provisional  # noqa: E402
 
 SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
@@ -48,6 +54,9 @@ def canonical_links(atlas: dict, reading: dict) -> dict[str, str]:
         # Listo is editorially prepared but not necessarily in HTML: fail closed.
         if book.get("estado") != "publicado":
             raise ValueError("Libro listo todavía no publicado: " + ref)
+        # Publicado con portada provisional: sin ficha generada hasta que llegue la real (#2703).
+        if not portada_provisional.en_la_web(book):
+            raise ValueError("Libro publicado sin portada real, todavía sin ficha: " + ref)
         slug = book.get("slug")
         if not isinstance(slug, str) or not SLUG.fullmatch(slug):
             raise ValueError("Slug de libro inválido: " + str(slug))

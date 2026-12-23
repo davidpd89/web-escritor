@@ -12,7 +12,8 @@ GATED = ['pa11y-baseline.yml', 'lighthouse-ci.yml']
 ALWAYS = GATED + ['sitewide-reflow-qa.yml', 'visual-regression-qa.yml', 'required-merge-gate.yml']
 # ADR 0010: la QA pesada sale de pull_request y corre tras fusionar (push a main). Lista explicita:
 # añadir aqui un workflow exige decisión de ADR; el resto sigue obligado a tener pull_request sin paths.
-POST_FUSION = ['pa11y-baseline.yml', 'lighthouse-ci.yml', 'sitewide-reflow-qa.yml']
+POST_FUSION = ['pa11y-baseline.yml', 'lighthouse-ci.yml', 'sitewide-reflow-qa.yml',
+               'visual-regression-qa.yml']  # 23/12: visual, decisión de David (ADR 0009)
 
 errors = []
 for name in ALWAYS:
@@ -21,8 +22,9 @@ for name in ALWAYS:
     if name in POST_FUSION:
         if re.search(r'^  pull_request:', text, re.M):
             errors.append(f'{name}: ADR 0010 lo mueve a post-fusión pero sigue con trigger pull_request')
-        if not re.search(r'^  push:\s+branches: \[main\]', text, re.M):
-            errors.append(f'{name}: ADR 0010 exige trigger push a main (post-fusión)')
+        # 23/12 (David): ya no en cada push a main (58 pushes/día); de noche y a mano.
+        if not re.search(r'^  schedule:', text, re.M):
+            errors.append(f'{name}: la QA post-fusión corre de noche: falta schedule')
     elif not block:
         errors.append(f'{name}: sin trigger pull_request')
     elif re.search(r'^\s+paths(-ignore)?:', block.group(1), re.M):

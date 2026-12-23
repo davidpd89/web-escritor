@@ -36,7 +36,7 @@ def acciones(prs, **k):
 
 
 def test_el_esperado_coincide_con_lo_que_vigila_la_puerta():
-    assert len(REQ) == 7 and ESPERADO['strict'] is False
+    assert len(REQ) == 3 and ESPERADO['strict'] is False
 
 
 def test_verde_al_dia_y_clean_se_fusiona_con_la_cabeza_validada():
@@ -45,12 +45,12 @@ def test_verde_al_dia_y_clean_se_fusiona_con_la_cabeza_validada():
 
 
 def test_por_detras_de_main_se_actualiza_antes_de_esperar_checks():
-    pendiente = [c for c in VERDE if c['name'] != 'content-indexes (general)']
+    pendiente = [c for c in VERDE if c['name'] != 'public-artifact-contract']
     assert acciones([pr(1, behind=3, statusCheckRollup=pendiente)]) == [('actualizar', 1)]
 
 
 def test_checks_pendientes_esperan():
-    pendiente = [c for c in VERDE if c['name'] != 'content-indexes (general)']
+    pendiente = [c for c in VERDE if c['name'] != 'public-artifact-contract']
     assert acciones([pr(1, statusCheckRollup=pendiente)]) == [('esperar', 1)]
 
 
@@ -64,7 +64,7 @@ def test_estado_sin_calcular_o_api_sin_behind_nunca_cuenta_como_exito():
 
 
 def test_rojo_o_cancelado_se_aparta_y_se_pasa_a_la_siguiente():
-    roja = [dict(c, conclusion='CANCELLED') if c['name'] == 'content-indexes (general)' else c for c in VERDE]
+    roja = [dict(c, conclusion='CANCELLED') if c['name'] == 'public-artifact-contract' else c for c in VERDE]
     assert acciones([pr(1, statusCheckRollup=roja), pr(2)]) == [('apartar', 1), ('fusionar', 2)]
 
 
@@ -99,7 +99,7 @@ def verde_en(ini_min, dur_min):
 def pendiente_desde(minutos):
     """Un obligatorio sin terminar: la última actividad de la cabeza es el inicio del check."""
     return [dict(c, startedAt=hace(minutos), completedAt=hace(minutos)) for c in VERDE
-            if c['name'] != 'content-indexes (general)']
+            if c['name'] != 'public-artifact-contract']
 
 
 def decidir_a(prs, **k):
@@ -125,7 +125,7 @@ def test_cabeza_bloqueada_cede_el_turno_a_la_siguiente_apta():
     [ceder, fusionar] = decidir_a([cabeza, siguiente])
     assert (ceder['accion'], ceder['pr'], fusionar['accion'], fusionar['pr']) == ('ceder', 1, 'fusionar', 2)
     assert 'sin avanzar desde hace 180 min' in ceder['motivo'] and 'p90: 30 min' in ceder['motivo']
-    assert 'cede el turno a #2' in ceder['motivo'] and 'pendiente content-indexes (general)' in ceder['motivo']
+    assert 'cede el turno a #2' in ceder['motivo'] and 'pendiente public-artifact-contract' in ceder['motivo']
 
 
 def test_cabeza_estancada_en_actualizar_sin_efecto_tambien_cede():
@@ -239,7 +239,7 @@ def test_auto_merge_cuenta_solo_en_sombra():
 
 def test_ci08_ruleset_cambiado_detiene_sin_fusionar():
     assert acciones([pr(1)], ruleset={'checks': REQ | {'nuevo'}, 'strict': False}) == [('detenido', None)]
-    assert acciones([pr(1)], ruleset={'checks': REQ - {'content-indexes (general)'}, 'strict': False}) == [('detenido', None)]
+    assert acciones([pr(1)], ruleset={'checks': REQ - {'public-artifact-contract'}, 'strict': False}) == [('detenido', None)]
     assert acciones([pr(1)], ruleset={'checks': set(REQ), 'strict': True}) == [('detenido', None)]
 
 

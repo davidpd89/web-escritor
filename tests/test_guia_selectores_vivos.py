@@ -34,6 +34,9 @@ OPCIONALES = {
     ('genero', 'section[aria-labelledby="genre-faq"]'): 'solo los géneros con preguntas',
     ('convocatorias', 'section[data-radar-section="expired"]'): 'solo si hay convocatorias cerradas',
     ('novedades-semana', 'section[aria-labelledby^="week-20"]'): 'un día por cada salida de la semana',
+    # Con el día fijado por la puerta, la muestra puede no tener salidas esta semana ni anuncios próximos (#2710).
+    ('novedades-semana', 'section[aria-labelledby="week-genres"]'): 'solo si hay novedades esta semana',
+    ('novedades-semana', 'section[aria-labelledby="week-ahead"]'): 'solo si hay anuncios para las próximas semanas',
 }
 
 

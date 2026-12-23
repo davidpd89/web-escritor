@@ -227,7 +227,19 @@ class FallosInestables(unittest.TestCase):
 class PasoQueConstruyeYComprueba(unittest.TestCase):
     @unittest.skipUnless(_iu.find_spec('yaml'), 'sin PyYAML no se leen los workflows')
     def test_la_comprobacion_corre_tras_lo_que_construye_su_paso(self):
-        cmds = {c for c, _, _ in local_ci.collect(set(), True)}
+        # 23/12: el ejemplo real era de content-index-check.yml, que ya corre tras fusionar (ADR 0009): workflow
+        # de PR sintético con el mismo paso.
+        import tempfile
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            wf = Path(tmp) / '.github' / 'workflows'
+            wf.mkdir(parents=True)
+            (wf / 'x.yml').write_text(
+                'on:\n  pull_request:\njobs:\n  j:\n    steps:\n      - run: |\n'
+                '          python scripts/build-public-dist.py\n'
+                '          python scripts/build-public-dist.py --check-contents\n', encoding='utf-8')
+            with mock.patch.object(local_ci, 'ROOT', Path(tmp)):
+                cmds = {c for c, _, _ in local_ci.collect(set(), True)}
         self.assertIn('python scripts/build-public-dist.py && python scripts/build-public-dist.py --check-contents', cmds)
         self.assertNotIn('python scripts/build-public-dist.py --check-contents', cmds)
 

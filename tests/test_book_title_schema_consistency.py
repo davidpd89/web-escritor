@@ -5,6 +5,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+import portada_provisional  # noqa: E402
 from reading_titles import display_title  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,7 +37,7 @@ class BookTitleConsistency(unittest.TestCase):
         catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         count = 0
         for book in catalogue['libros']:
-            if book['estado'] != 'publicado':
+            if not portada_provisional.en_la_web(book):
                 continue
             page = ROOT / 'recomendaciones/libros' / book['slug'] / 'index.html'
             with self.subTest(page=str(page)):
