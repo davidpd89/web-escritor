@@ -60,16 +60,21 @@ class ReadingTextsTest(unittest.TestCase):
         # esta muestra con los afines reales (lección qa-no-escala: recorrer los ~26.000 costaba minutos y crecía con cada carga).
         by_id = sorted(texts.published(cls.data), key=lambda b: b['id'])
         cls.sample = by_id[::max(1, len(by_id) // 400)]
-        cls.book = next(b for b in texts.published(cls.data)
-                        if {'encaje_documentado', 'lecturas_afines'} <= {m['modulo'] for m in texts.payload(cls.data, b)['modulos_permitidos']})
+        # 23/12: «que_formato_elegir» ya no se pide; el tercer módulo propio del libro de prueba es otro de los suyos
+        # (cuatro en total, para que no falte ninguno) y la clasificación que cita es la de Amazon, no las categorías de IA.
+        base = {'para_quien', 'encaje_documentado', 'lecturas_afines'}
+        mods = lambda b: {m['modulo'] for m in texts.payload(cls.data, b)['modulos_permitidos']}
+        cls.book = next(b for b in texts.published(cls.data) if base < mods(b) and len(mods(b)) == 4)
         cls.payload = texts.payload(cls.data, cls.book)
+        cls.third = next(iter(mods(cls.book) - base))
+        cls.genre = 'genero_amazon' if 'genero_amazon' in cls.payload['evidencias'] else 'categorias_amazon'
         cls.affine = next(iter(cls.payload['afines_ids']))
-        cls.block = {'modulo': 'encaje_documentado', 'evidencias': ['categorias', 'sinopsis_editorial'],
+        cls.block = {'modulo': 'encaje_documentado', 'evidencias': [cls.genre, 'sinopsis_editorial'],
                      'texto': 'Propone una historia con un conflicto central claro y personajes obligados a elegir qué están dispuestos a arriesgar.'}
         cls.others = [
-            {'modulo': 'para_quien', 'evidencias': ['categorias'],
+            {'modulo': 'para_quien', 'evidencias': [cls.genre, 'sinopsis_editorial'],
              'texto': 'Pensado para lectores adultos que buscan un relato de género con conflicto claro; el conflicto arranca en el primer capítulo y no se resuelve hasta el final.'},
-            {'modulo': 'que_formato_elegir', 'evidencias': ['formatos_disponibles'],
+            {'modulo': cls.third, 'evidencias': ['formatos_disponibles', 'sinopsis_editorial'],
              'texto': 'La edición impresa sirve para regalar y releer con calma, mientras que la versión digital cabe en el móvil y pesa menos en un viaje largo.'},
             {'modulo': 'lecturas_afines', 'evidencias': ['afines_catalogo'],
              'texto': f'Comparte terreno con {cls.affine}, aunque cada uno plantea su conflicto central desde un punto de partida distinto y con otra atmósfera.'},
@@ -218,7 +223,7 @@ class ReadingTextsTest(unittest.TestCase):
     def test_valid_blocks_pass_and_affines_are_linked(self):
         blocks, errors = self.check()
         self.assertEqual(errors, [])
-        self.assertEqual([x['modulo'] for x in blocks], ['encaje_documentado', 'para_quien', 'que_formato_elegir', 'lecturas_afines'])
+        self.assertEqual([x['modulo'] for x in blocks], ['encaje_documentado', 'para_quien', self.third, 'lecturas_afines'])
         self.assertEqual(blocks[-1]['enlaces'], [self.payload['afines_ids'][self.affine]])
 
     def test_formulas_intercambiables_se_rechazan_en_lo_nuevo_pero_no_retiran_lo_publicado(self):
@@ -320,7 +325,7 @@ class ReadingTextsTest(unittest.TestCase):
              'evidencias': {**self.payload['evidencias'], 'afines_catalogo': ['«Diario de Greg 21 - Montando un pollo», de Jeff Kinney: Greg vuelve al instituto.']}}
         self.assertEqual(texts.linked(p, 'Quien disfrutó de Diario de Greg 21 o de Alchemised encontrará aquí otro diario.'), ['greg', 'alc'])
         self.assertEqual(texts.linked(p, 'Un libro de humor.'), [])
-        block = {'modulo': 'lecturas_afines', 'evidencias': ['categorias'],
+        block = {'modulo': 'lecturas_afines', 'evidencias': [self.genre],
                  'texto': 'Quien haya seguido Diario de Greg 21, de Jeff Kinney, encontrará aquí otro diario escolar con humor y torpezas cotidianas.'}
         self.assertEqual(texts.validate_block(p, block), [])
 
@@ -332,7 +337,7 @@ class ReadingTextsTest(unittest.TestCase):
               'sinopsis_editorial': f'Segundo volumen de la serie; continúa {afin} con ejercicios nuevos.',
               'afines_catalogo': [f'«{afin}», de Varios: manual práctico.']}
         p = {**self.payload, 'afines_ids': {afin: 'trad2'}, 'evidencias': ev}
-        block = {'modulo': 'lecturas_afines', 'evidencias': ['categorias'],
+        block = {'modulo': 'lecturas_afines', 'evidencias': [self.genre],
                  'texto': f'Quien trabajó con {afin} encontrará aquí la misma práctica guiada. Sirve para el aula. Y para estudiar solo.'}
         self.assertEqual(texts.validate_block(p, block), [])
         largo = {**block, 'texto': block['texto'] + ' Una. Dos. Tres.'}
@@ -579,7 +584,7 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual(len(sent), 4)
         blocks, errors = texts.validate_text(self.payload, fichas[0])
         self.assertEqual(errors, [])
-        self.assertEqual(next(x for x in blocks if x['modulo'] == 'que_formato_elegir')['texto'], longer['texto'])
+        self.assertEqual(next(x for x in blocks if x['modulo'] == self.third)['texto'], longer['texto'])
         self.assertNotIn('1987', ' '.join(x['texto'] for x in blocks))
 
     def test_a_failed_repair_turn_keeps_the_fichas_already_received(self):
@@ -766,7 +771,7 @@ class ReadingTextsTest(unittest.TestCase):
             self.assertEqual(texts.save_results([self.payload], [repair], state, out), (1, 0))
             saved = texts.read_json(out / (self.book['id'] + '.json'))
             self.assertEqual(sorted(x['modulo'] for x in saved['bloques']),
-                             ['encaje_documentado', 'lecturas_afines', 'para_quien', 'que_formato_elegir'])
+                             sorted(['encaje_documentado', 'lecturas_afines', 'para_quien', self.third]))
             self.assertNotIn('categorías', json.dumps(saved, ensure_ascii=False))
 
     def test_affines_keep_one_edition_per_work_and_skip_the_book_itself(self):
