@@ -1143,7 +1143,7 @@ const readingOffers = (() => {
 
     const job = ++facetJob;
     root.dataset.facetsPending = 'true';
-    requestAnimationFrame(() => setTimeout(() => { if (job === facetJob) renderFacetsLater(values(), job).then(done => { if (done && job === facetJob) delete root.dataset.facetsPending; }); }, 0));
+    requestAnimationFrame(() => setTimeout(() => { if (job === facetJob) renderFacetsLater(values(), job).then(done => { if (done && job === facetJob) delete root.dataset.facetsPending; }, () => { if (job === facetJob) delete root.dataset.facetsPending; }); }, 0));
     const pages = Math.max(1, Math.ceil(visible / pageSize));
 
     const held = !save && readingOffers.pending;
