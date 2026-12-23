@@ -246,7 +246,10 @@ class BucleIntercalado(unittest.TestCase):
             with self.assertRaises(StopIteration):
                 audit.loop(SimpleNamespace(hours=1, publish_at=[]), lambda url: '', barredor)
         self.assertEqual(hechos[:4], ['listado', 'ficha', 'listado', 'ficha'])
-        self.assertEqual(barredor.publicados, [False, True])  # al acabar el barrido se publica sin esperar la hora
+        self.assertEqual(barredor.publicados[:2], [False, True])  # al acabar el barrido se publica sin esperar la hora
+        # con las novedades leídas, los turnos de listado siguen llamando a publicar (importa el barrido rápido cada
+        # IMPORTAR_CADA y sube cada hora), sin forzar
+        self.assertNotIn(True, barredor.publicados[2:])
 
 
 class SemillasAmazonListados(unittest.TestCase):
