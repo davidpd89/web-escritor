@@ -90,8 +90,16 @@ CONDUCTOR = textwrap.dedent('''
                                          cover_root=raiz / 'covers')
     catalogo['digests'] = tg.digest_candidate_keys(catalogo, date.fromisoformat(lunes))
     envios = tg.run(catalogo, date.fromisoformat(lunes), raiz / 'render.db', False, now=Reloj.now())
+    # Libros de todo el catálogo que el reparto real lleva a cada canal temático (su canal «de casa»): un canal con
+    # cero se ha quedado sin libros aunque sus categorías existan (géneros reasignados o reclasificados).
+    por_canal = Counter(tg.home_chat(b, catalogo['channels'], 'telegram') for b in catalogo['books'])
+    vacios = sorted(c.get('group') for c in catalogo['channels']
+                    if c.get('categories') and c.get('platform', 'telegram') == 'telegram'
+                    and not por_canal.get(c['chat_id']))
     print(json.dumps({'estado': informe['status'], 'elegibles': informe.get('eligible', 0),
-                      'envios': len(envios), 'grupos': sorted(grupos),
+                      'envios': len(envios), 'grupos': sorted(grupos), 'canales_vacios': vacios,
+                      'libros_por_canal': {c.get('group'): por_canal.get(c['chat_id'], 0)
+                                           for c in catalogo['channels'] if c.get('categories')},
                       'sin_categoria': sorted({c for g in grupos.values() for c in g.get('categories', [])}
                                               - {c['id'] for c in completo.get('categorias', [])})}))
 ''')
@@ -145,6 +153,14 @@ class ContratoTelegram(unittest.TestCase):
         """Renombrar un género en el catálogo deja ese canal vacío sin ningún error en producción."""
         huerfanas = self.resultado()['sin_categoria']
         self.assertFalse(huerfanas, f'Categorías de data/communities.json que el catálogo no tiene: {huerfanas}')
+
+    def test_ningun_canal_tematico_se_queda_sin_libros(self):
+        """Un cambio de clasificación (p. ej. géneros desde las categorías de Amazon) puede dejar un canal con sus
+        categorías intactas pero sin ningún libro que el reparto le asigne: en producción no da error, solo silencio."""
+        r = self.resultado()
+        self.assertFalse(r['canales_vacios'],
+                         f"Canales temáticos sin ningún libro en el catálogo: {r['canales_vacios']} "
+                         f"(reparto: {r['libros_por_canal']}). Revisa sus categorías en data/communities.json.")
 
 
 if __name__ == '__main__':
