@@ -106,6 +106,26 @@ class EditionBadge(unittest.TestCase):
         for title in ('Atlas de la mitología ilustrado', 'La edición de textos', 'Ilustrada', ''):
             self.assertEqual(m.edition_badge({'titulo': title}), '', title)
 
+    def test_band_comes_from_the_single_detector(self):
+        # Decisión de David 23/12: cantos tintados, numeradas o la sinopsis de la editorial también llevan banda.
+        cases = {
+            'Bajo mi piel: Edición con cantos tintados (Ficción)': ('Edición especial', ''),
+            'Cartas de Ciudad Reloj - Edición Numerada': ('Edición limitada', ''),
+            'Dragonborn. El amanecer de los dragones': ('Edición especial', 'Ahora en una edición de lujo con cantos tintados.'),
+        }
+        for title, (label, synopsis) in cases.items():
+            html = m.edition_badge({'titulo': title, 'sinopsis_completa': synopsis})
+            self.assertIn(f'>{label}<', html, title)
+            self.assertIn('catalogue-badge--edition', html)
+            self.assertIn('data-edicion-especial', html)
+
+    def test_band_is_not_the_novelty_ribbon(self):
+        html = m.edition_badge({'titulo': 'Dune (Edición coleccionista)'})
+        self.assertNotIn('catalogue-novelty', html)
+        self.assertNotIn('Novedad', html)
+        css = (ROOT / 'assets/reading-catalogue.css').read_text(encoding='utf-8')
+        self.assertIn('.catalogue-badge--edition{bottom:6px;left:6px;', css)
+
 
 if __name__ == '__main__':
     unittest.main()
