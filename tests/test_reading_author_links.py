@@ -87,6 +87,19 @@ class AuthorLinksTest(unittest.TestCase):
         self.assertFalse(links.alive(links.OWN_SITE + 'recomendaciones/libros/libro-real-inventado/', self.root))
         self.assertFalse(links.alive(links.OWN_SITE + 'recomendaciones/libros/libro-apartado/', self.root))
 
+    def test_catalogue_pages_do_not_depend_on_disk(self):
+        # 22/12 (run 51129597785): una fuente con /recomendaciones/pagina/203/ cambiaba de texto a enlace entre el
+        # build y --check porque la página se escribía en medio: la decisión no puede leer el disco.
+        pagina = links.OWN_SITE + 'recomendaciones/pagina/203/'
+        self.assertFalse(links.alive(pagina, self.root))
+        (self.root / 'recomendaciones/pagina/203').mkdir(parents=True)
+        (self.root / 'recomendaciones/pagina/203/index.html').write_text('x', encoding='utf-8')
+        self.assertFalse(links.alive(pagina, self.root))
+        # Lo estático fuera del catálogo sí se mira en disco: no lo genera esta compilación.
+        (self.root / 'soy-escritor').mkdir()
+        (self.root / 'soy-escritor/index.html').write_text('x', encoding='utf-8')
+        self.assertTrue(links.alive(links.OWN_SITE + 'soy-escritor/', self.root))
+
     def test_every_rendered_author_link_was_checked(self):
         # Las fichas versionadas solo enlazan webs y fuentes de autor que respondieron.
         # Con las mismas reglas que el constructor: la nota biográfica y la Wikipedia del autor se enlazan salvo que

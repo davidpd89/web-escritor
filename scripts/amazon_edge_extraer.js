@@ -1,7 +1,9 @@
 // Extractor de la ficha /dp/ de amazon.es en el navegador (scripts/amazon_edge.py lo evalúa tras cargar la página).
-// Devuelve un JSON con lo que se lee del DOM ya pintado: formatos del selector con su ASIN y precio, detalles
-// (edad, páginas, editorial, fecha, saga), clasificación en los más vendidos por categoría, migas y el precio de
-// compra de Audible. Un solo sitio para los selectores: si Amazon cambia la maqueta, se cambia aquí.
+// Devuelve un JSON con lo que se lee del DOM ya pintado: formatos del selector con su ASIN y precio, todos los
+// detalles, clasificación en los más vendidos por categoría, migas, precio de compra de Audible, firma con papeles,
+// tarjeta de autor, biografía de la editorial, disponibilidad y carruseles con sus ASIN. Qué se hace con cada dato:
+// reading_amazon_market.CAMPOS_FICHA (lo que no tiene destino ahí lo avisa la auditoría como «campo nuevo»).
+// Un solo sitio para los selectores: si Amazon cambia la maqueta, se cambia aquí.
 (() => {
   const T = s => (s || '').replace(/[\u200e\u200f\u00a0]/g, ' ').replace(/\s+/g, ' ').trim();
   const q = s => document.querySelector(s);
@@ -29,11 +31,40 @@
   // PVP: «Precio recomendado: 20,95 €» del bloque de precio (la ley del libro lo fija; Amazon lo enseña al rebajar).
   const pvp = (T(q('#corePriceDisplay_desktop_feature_div, #corePrice_feature_div, #apex_desktop')?.innerText)
     .match(/Precio recomendado:?\s*([\d.]+,\d{2})\s*€/) || [])[1] || null;
+  // Firma: cada nombre con su papel («Autor», «Traductor», «Ilustrador»…) y, si enlaza, el ID de su página de autor.
+  const idAutor = href => ((href || '').match(/\/(?:e|stores\/author)\/([A-Z0-9]{10})/) || [])[1] || null;
+  const firma = [...document.querySelectorAll('#bylineInfo .author')].map(a => {
+    const link = a.querySelector('a');
+    return { nombre: T(link?.innerText), rol: T(a.querySelector('.contribution')?.innerText).replace(/[(),]/g, '').trim(), id: idAutor(link?.getAttribute('href')) };
+  }).filter(c => c.nombre);
+  // Tarjeta «Acerca del autor»: un elemento por autor con su ID, foto y biografía (resumen de su página de autor).
+  const tarjeta = q('#moreAboutTheAuthorCard_feature_div');
+  const autores_tarjeta = [];
+  tarjeta?.querySelectorAll('a[href*="/e/"], a[href*="/stores/author/"]').forEach(a => {
+    const id = idAutor(a.getAttribute('href'));
+    if (!id || autores_tarjeta.some(x => x.id === id) || !T(a.innerText) || /^Ver más/i.test(T(a.innerText))) return;
+    const item = a.closest('li') || a.closest('[class*="carouselElement"]') || tarjeta;
+    autores_tarjeta.push({ id, nombre: T(a.innerText), foto: item.querySelector('img[src*="author-media"]')?.getAttribute('src') || null,
+      bio: T(item.querySelector('[class*="peekableContent"], .a-cardui-content')?.innerText) || null });
+  });
+  // «Biografía del autor» del bloque de la editorial: en español y con el texto de la contracubierta.
+  const bioEditorial = [...document.querySelectorAll('#editorialReviews_feature_div h3, #editorialReviews_feature_div h4')]
+    .find(h => /biograf/i.test(h.innerText));
+  // Carruseles: el ASIN de cada libro va entero en data-a-carousel-options (id_list), no solo los seis pintados.
+  const carruseles = [...document.querySelectorAll('.a-carousel-container')].map(c => {
+    const o = c.getAttribute('data-a-carousel-options') || '';
+    const ids = [...o.matchAll(/\\?"id\\?"\s*:\s*\\?"([A-Z0-9]{10})/g)].map(m => m[1]);
+    const dom = [...c.querySelectorAll('a[href*="/dp/"]')].map(a => (a.getAttribute('href').match(/\/dp\/([A-Z0-9]{10})/) || [])[1]).filter(Boolean);
+    return { titulo: T(c.querySelector('.a-carousel-heading, h2')?.innerText), nombre: (o.match(/"name"\s*:\s*"([^"]+)"/) || [])[1] || '',
+      asins: [...new Set(ids.length ? ids : dom)] };
+  }).filter(c => c.titulo && c.asins.length);
   return JSON.stringify({
     url: location.href, titulo_pagina: pagina, titulo: T(q('#productTitle')?.innerText),
     no_encontrada: /no encontrada|Page Not Found|perro/i.test(pagina) && !q('#productTitle'),
     captcha: !!q('form[action*="validateCaptcha"], #captchacharacters'),
-    formatos, detalles, mas_vendidos, migas, pvp,
+    formatos, detalles, mas_vendidos, migas, pvp, firma, autores_tarjeta, carruseles,
+    bio_editorial: T(bioEditorial?.nextElementSibling?.innerText) || null,
+    disponibilidad: T(q('#availability')?.innerText) || null,
     precio: T(q('#corePriceDisplay_desktop_feature_div .apex-pricetopay-value [aria-hidden="true"]')?.textContent) ||
       T(q('#corePriceDisplay_desktop_feature_div .a-price .a-offscreen')?.textContent) || null,
     // Audible pinta el de socio y el de compra; el de socio es siempre el menor (lo elige reading_amazon_market).

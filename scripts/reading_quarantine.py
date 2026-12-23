@@ -532,6 +532,14 @@ def repair_retire_otra_lengua(books, root, today):
     return retired
 
 
+def repair_autopublicado(books, root, today):
+    """Campo derivado `autopublicado` (KDP, Lulu, autor-editor) en todo el catálogo, con el detector único
+    (reading_autopublicado). No retira nada: el panel lo ofrece como casilla del grupo «Edición». Corre tras
+    repair_normalizar, con la editorial y los autores ya limpios. No toca `fecha_actualizacion`: es un dato derivado."""
+    from reading_autopublicado import marca
+    return sum(marca(book) for book in books)
+
+
 def unprice(book):
     """Un borrador no lleva precio: el barrido diario solo revisa publicados y el precio quedaría congelado."""
     for option in book.get('formatos_compra', []):
@@ -593,7 +601,7 @@ def repair_reunir_ediciones(books, root, today):
 
 
 REPAIRS = (repair_catalogue_publishers, repair_retire_otra_lengua, repair_normalizar, repair_titles, repair_title_accents, repair_retire_non_reading,
-           repair_retire_vetados, repair_reunir_ediciones)
+           repair_retire_vetados, repair_autopublicado, repair_reunir_ediciones)
 
 
 def retired_pages(data, root):

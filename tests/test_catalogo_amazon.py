@@ -1406,6 +1406,49 @@ class Pendientes(unittest.TestCase):
         self.assertTrue(report['reintentos']['ya_hechos_hoy'])
         self.assertNotIn('en_espera_por_aplazados', report.get('semillas', {}))
 
+    def test_near_seeds_go_before_author_backlog(self):
+        # D7 (23/12/2026): el fondo de autores gastaba antes que las semillas que salen estos días; con poco
+        # presupuesto, las cercanas se quedaban sin pedir. Ahora van primero y el resto no las repite.
+        calls = []
+        saved = (ca.config, ca.provider, ca.reintentar, ca.por_sellos, ca.WORK, ca.por_isbn, ca.semillas_autores,
+                 ca.autores_de_novedades, ca.autores_de_altas)
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                ca.WORK = Path(tmp)
+                ca.config = lambda: ('tag-21', {'semillas_sitemaps': 0, 'semillas_fechas': {'peticiones': 0},
+                                                'semillas_mas_vendidos': False, 'semillas_amazon_listados': False,
+                                                'semillas_amazon_autores': False, 'semillas_autores': {}, 'max_altas': 2})
+                ca.provider = lambda tag: None
+                ca.reintentar = lambda *a, **k: (0, 0)
+                ca.por_sellos = lambda *a, **k: {'peticiones': 0}
+                ca.autores_de_novedades = ca.autores_de_altas = lambda *a, **k: []
+                ca.write_json(ca.seeds_path(), {'cola': {
+                    'CERCA': {'fecha': '2026-12-24', 'siguiente': '2026-12-30', 'intentos': 1},
+                    'LEJOS': {'fecha': '2027-03-01', 'siguiente': '2026-12-23', 'intentos': 1}}})
+
+                def fake_isbn(prov, tag, day, out, budget, only_dated=False, cerca=None, excluir=()):
+                    queue = ca.read_json(ca.seeds_path())['cola']
+                    due = [i for i in ca.seeds_due(queue, day, only_dated, cerca) if i not in excluir]
+                    calls.append(('isbn', due, budget))
+                    return {'peticiones': len(due), 'debidas': len(due), 'encontradas': len(due), 'ajenos': 0,
+                            'lotes_fallidos': 0, 'en_cola': 2, 'por_via': {'getitems': {'peticiones': len(due)}}}
+
+                def fake_authors(prov, tag, day, known, authors, share, *a, **k):
+                    calls.append(('autores', share))
+                    return {'peticiones': share}
+                ca.por_isbn, ca.semillas_autores = fake_isbn, fake_authors
+                ca.main(['descargar', '--dia', '2026-12-23', '--peticiones', '100'])
+                report = ca.read_json(ca.WORK / 'informe-2026-12-23.json')
+        finally:
+            (ca.config, ca.provider, ca.reintentar, ca.por_sellos, ca.WORK, ca.por_isbn, ca.semillas_autores,
+             ca.autores_de_novedades, ca.autores_de_altas) = saved
+        self.assertEqual([c[0] for c in calls], ['isbn', 'autores', 'isbn'])
+        self.assertEqual(calls[0][1], ['CERCA'])
+        self.assertEqual(calls[2][1], ['LEJOS'])  # la cercana ya se pidió en la primera pasada
+        self.assertEqual(report['semillas']['peticiones'], 2)
+        self.assertEqual(report['semillas']['por_via'], {'getitems': {'peticiones': 2}})
+        self.assertEqual(report['semillas']['cercanas']['debidas'], 1)
+
     def test_requeued_editions_keep_their_group_route_and_first_day(self):
         record = {'asin': 'D1', 'isbn13': '1', 'item': {'asin': 'D1'}, 'otras_ediciones': [{'asin': 'D1K'}],
                   'palabras_clave': ['Novela negra', 'Thriller']}

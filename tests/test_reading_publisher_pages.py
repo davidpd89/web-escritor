@@ -29,7 +29,7 @@ def libros(n, autores=1):
     return [{'id': str(i), 'slug': f'libro-{i}', 'titulo': f'Libro {i}', 'autores': [f'Autor {i % autores}'],
              'editorial_catalogo_slug': 'sello-sur', 'fecha_publicacion': f'{2000 + i // 365:04d}-01-01',
              'fecha_actualizacion': '2026-12-01', 'portada_local': f'/assets/portadas/libro-{i}.webp',
-             'portada_ancho': 320, 'portada_alto': 480}
+             'portada_ancho': 320, 'portada_alto': 480, 'descripcion_breve': 'Sinopsis de prueba.'}
             for i in range(n)]
 
 

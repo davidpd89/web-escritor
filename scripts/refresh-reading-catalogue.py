@@ -937,15 +937,20 @@ def autores_refresh():
     inicio = time.monotonic()
     plazo = lambda: (limite is not None and time.monotonic() - inicio >= AUTORES_MINIMO  # noqa: E731
                      and limite - time.monotonic() < RESERVA_PUBLICAR)
+    # Primero las fotos de Amazon (las localizó el lector de páginas de autor): son unas decenas de descargas de
+    # segundos. Al final llegaban con el plazo ya agotado por Wikidata y no entraba ninguna (22/12: 56 candidatos,
+    # 0 fotos, sin errores). Wikidata no pisa una foto puesta; con 1810 autores pendientes allí, esperar era no tenerla.
+    try:
+        fotos_amazon = author_photos.amazon_run(ROOT, stop=lambda: False, log=lambda m: print(m, flush=True))
+    except Exception as exc:  # catalogo-estado ilegible no frena el resto de la pasada
+        fotos_amazon = {'error': type(exc).__name__}
+        print(f'::warning::Fotos de Amazon fallidas: {type(exc).__name__}: {exc}', flush=True)
     stats = authors_enrich.run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
+    stats['fotos_amazon'] = fotos_amazon
     try:  # los que Wikidata no casó: foto de cabecera de su Wikipedia, con el mismo plazo
         stats['fotos_wikipedia'] = author_photos.run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
     except Exception as exc:  # Wikipedia caída no deshace lo casado en Wikidata
         print(f'::warning::Fotos por Wikipedia fallidas: {type(exc).__name__}: {exc}', flush=True)
-    try:  # los que siguen sin foto: la de su página de autor en Amazon (la localizó el lector de autores)
-        stats['fotos_amazon'] = author_photos.amazon_run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
-    except Exception as exc:  # catalogo-estado ilegible no deshace lo anterior
-        print(f'::warning::Fotos de Amazon fallidas: {type(exc).__name__}: {exc}', flush=True)
     print('Autores: ' + json.dumps(stats, ensure_ascii=True), flush=True)
     write_if_changed(ROOT / '.ci/reading-intake/autores-report.json', stats)
     try:

@@ -36,6 +36,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 # Primero los módulos que acompañan a este script (en Actions, los de main copiados junto a él): una rama antigua
 # no tiene, p. ej., git_estado.en_indice.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ci import proceso  # noqa: E402  (git de red con plazo y árbol entero)
 import git_estado  # noqa: E402
 import materializar_generados as materializar  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
@@ -301,7 +302,7 @@ def precargar(onto: str) -> int:
         return 0
     oids = blobs_del_rebase(onto)
     if oids:
-        r = subprocess.run(['git', '-c', 'fetch.negotiationAlgorithm=noop', 'fetch', remoto, '--no-tags',
+        r = proceso.red(['git', '-c', 'fetch.negotiationAlgorithm=noop', 'fetch', remoto, '--no-tags',
                             '--no-write-fetch-head', '--recurse-submodules=no', '--filter=blob:none', '--stdin'],
                            cwd=ROOT, input=''.join(o + '\n' for o in oids).encode('ascii'), capture_output=True,
                            check=False)

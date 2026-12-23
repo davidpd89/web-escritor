@@ -63,7 +63,7 @@ Decisión de arquitectura: [ADR 0011](decisiones/0011-amazon-fuentes-edge.md).
    de la fila, qué fase lo tiene pendiente o por qué se descarta) en `scripts/amazon_listados.py`.
    `tests/test_amazon_barrido_carga.py` falla si el extractor o `libros()` traen un campo sin clasificar, o si el
    consumidor que se cita no lo lee. Pendientes hoy: `titulo` y `otras_ediciones` (fichas), `autores` (páginas de
-   autor), `insignia*` («Más vendido» en la tarjeta). Descartados: `opciones` y `edicion`.
+   autor). `insignia*` ya se usa (nº 1 del departamento, ver §8.0). Descartados: `opciones` y `edicion`.
 
 ## 2. Listado de búsqueda (`/s`, una página = ~16 libros)
 
@@ -159,9 +159,31 @@ lector. Lo que dé la API se cruzará con lo de esta tabla; no sustituye a las f
 
 ## 8. Lo que falta, en orden
 
-Cada punto está también en `.ci/pendientes/formatos-precios/` con su prioridad.
+### 8.0 Ficha completa: hecho el 22/12 (cada campo con su destino)
 
-1. Mostrar la insignia «Más vendido en…» con nuestros colores (ya guardada en listados) y la línea de estrellas.
+`page_ficha` devuelve ya todo lo que el Edge lee de la ficha y `CAMPOS_FICHA` dice dónde acaba cada clave; un test
+(`tests/test_amazon_ficha_completa.py`) falla si aparece una clave sin destino. Lo que Amazon estrene (carrusel o fila
+de detalles que no conocemos) se guarda en `campos_nuevos` del registro para verlo, en vez de perderse.
+
+| Leído en la ficha | Destino |
+|---|---|
+| puestos en más vendidos | `mas_vendidos_amazon` del libro (se refresca en cada lectura) → fila «Más vendidos en Amazon» de la ficha web (3 mejores sin «Libros», con fecha) |
+| insignia «Más vendido» de la tarjeta del listado (`insignia_tipo` BEST_SELLER + `insignia_en`) | nº 1 en ese departamento dentro de `mas_vendidos_amazon` (amazon_listados_aplicar.mas_vendido, con la fecha en que se vio) → misma fila de la ficha e insignia «Más vendido» de la tarjeta si tiene ≤ 9 días; «Oferta flash»/«Finaliza en» no se guardan |
+| traductores / otros papeles (ilustrador, prólogo…) | `traductores` / `otros_papeles` (solo si faltan) → filas «Traducción» y por papel |
+| dimensiones, peso | `dimensiones_cm` / `peso_g`, solo si el ISBN de la ficha es el del libro → filas «Medidas» y «Peso» |
+| «también compraron» / «también vieron» (+ relacionados) | ASIN → id del catálogo (`indice_asin`), máx. 12 → «Libros relacionados» los pone delante (3 como mucho, sin otras ediciones de la misma obra) |
+| serie sin número | `saga_amazon {nombre}` si no hay saga → «forma parte de la serie…» (JSON-LD sin `position`) |
+| fecha (fila propia o paréntesis tras la editorial) | `fecha_publicacion` si falta |
+| autores con ID `/e/`, bio de la tarjeta y de la editorial | `amazon_autor_id` en `reading-authors.json` (solo nombre exacto del libro) y almacén de autores (`ficha`), que pone el ID en la cola del lector de páginas de autor. Las bios no se copian (ADR 0011): son material para que la IA escriba la ficha |
+| más vendidos de la categoría, preventa, idioma | registro (no se publican): la preventa marca la ficha para releerla al salir |
+
+Todos los campos nuevos pasan por `campos_invalidos` en la validación del catálogo: uno mal formado pone el libro en
+cuarentena, no tumba la carga.
+
+Cada punto está también en `.ci/pendientes/formatos-precios/` con su prioridad. Hechos en 8.0: 4 (papeles; falta la
+página de autor), 6 (serie sin número), 7 y parte del 10 (idioma, peso, dimensiones).
+
+1. ~~Mostrar la insignia «Más vendido en…»~~ (hecho: insignia de la tarjeta y fila de la ficha) y la línea de estrellas.
 2. Disponibilidad por formato («solo terceros», agotado) para que el botón nunca mande a lo que no se vende.
 3. Galería de imágenes por formato → **mini carrusel con flechas** en cada portada; con el filtro Kindle o
    audiolibro, la portada de ese formato. (Visual: te lo enseño antes de publicarlo.)

@@ -1,0 +1,178 @@
+"""Páginas de saga con orden de lectura (plan D4 de posicionamiento, tarea 6): /recomendaciones/sagas/<slug>/.
+
+Contrato:
+- salen de `saga_amazon` (serie y número que Amazon declara en la ficha o en la página de autor), con 3 o más
+  entregas en castellano publicadas; con menos no hay página, ni enlace desde la ficha, ni entrada en el sitemap;
+- las posiciones del orden de lectura van de 1 a N sin huecos ni duplicados (las varias ediciones de un número son
+  una sola entrega) y el ItemList del JSON-LD es la misma lista, en el mismo orden, que el HTML;
+- nunca se dice «saga completa» por el total que muestre Amazon (cambia cuando sale otro tomo);
+- cada edición de una entrega enlaza a la página de su saga.
+Libros sintéticos: se copia la forma de una ficha publicada y se cambian título, ISBN, autoría y saga.
+"""
+import copy
+import importlib.util
+import json
+import re
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import amazon_autores  # noqa: E402
+import reading_catalogue_store as catalogue_store  # noqa: E402
+
+spec = importlib.util.spec_from_file_location('catalogue_builder_sagas', ROOT / 'scripts/build-reading-catalogue.py')
+builder = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(builder)
+spec = importlib.util.spec_from_file_location('reading_amazon_audit_sagas', ROOT / 'scripts/reading-amazon-audit.py')
+audit = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(audit)
+spec = importlib.util.spec_from_file_location('build_sitemap_sagas', ROOT / 'scripts/build-sitemap.py')
+sitemap = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(sitemap)
+
+
+def isbn13(n):
+    base = '978999' + f'{n:06d}'
+    check = (10 - sum(int(c) * (1 if i % 2 == 0 else 3) for i, c in enumerate(base)) % 10) % 10
+    return base + str(check)
+
+
+class PaginasSagaTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        real = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+        cls.shape = next(b for b in real['libros'] if b['estado'] == 'publicado' and b.get('idioma') == 'es'
+                         and b.get('fecha_publicacion', '9999') < '2026-01-01' and not b.get('saga_amazon'))
+        cls.template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
+        cls.counter = 0
+
+    def book(self, title, saga, number, authors=('Autora Sintética',), total=None, idioma='es', fecha='2024-03-01'):
+        type(self).counter += 1
+        isbn = isbn13(self.counter)
+        b = copy.deepcopy(self.shape)
+        b.update({'id': 'isbn-' + isbn, 'isbn13': isbn, 'slug': builder.slugify(title) + '-' + isbn, 'titulo': title, 'autores': list(authors), 'idioma': idioma,
+                  'fecha_publicacion': fecha, 'anio_publicacion': int(fecha[:4]),
+                  'saga_amazon': {'nombre': saga, 'numero': number, **({'total': total} if total else {})}})
+        return b
+
+    def data(self, books):
+        return {**{k: v for k, v in catalogue_store.load(ROOT / 'data/reading-catalogue.json').items() if k != 'libros'}, 'libros': books}
+
+    def catalogue(self):
+        books = [
+            self.book('El faro 1: La llegada', 'El faro', 1),
+            self.book('El faro 2: La tormenta', 'El faro', 2),
+            self.book('El faro 2: La tormenta (bolsillo)', 'El faro', 2, fecha='2025-05-01'),
+            self.book('El faro 4: El regreso', 'El faro', 4, total=4),
+            self.book('The Lighthouse 3', 'El faro', 3, idioma='en'),  # no está en castellano: el 3 falta
+            self.book('Dúo 1', 'Dúo', 1),
+            self.book('Dúo 2', 'Dúo', 2),  # dos entregas: sin página
+            self.book('Bosque 1', 'Bosque', 1, authors=('Otra Persona',), total=3),
+            self.book('Bosque 2', 'Bosque', 2, authors=('Otra Persona',), total=3),
+            self.book('Bosque 3', 'Bosque', 3, authors=('Otra Persona',), total=3),  # 3 de 3 según Amazon
+            self.book('Bosque ajeno 1', 'Bosque', 1, authors=('Tercera Firma',)),  # homónima de otra autoría
+            self.book('Bosque ajeno 2', 'Bosque', 2, authors=('Tercera Firma',)),
+            self.book('Bosque ajeno 3', 'Bosque', 3, authors=('Tercera Firma',)),
+        ]
+        return books, self.data(books)
+
+    def test_positions_without_gaps_or_duplicates(self):
+        books, data = self.catalogue()
+        sagas = {s['slug']: s for s in builder.amazon_sagas(data)}
+        self.assertEqual(set(sagas), {'el-faro', 'bosque', 'bosque-tercera-firma'})
+        faro = sagas['el-faro']
+        numbers = [x['numero'] for x in faro['entregas']]
+        self.assertEqual(numbers, sorted(set(numbers)))
+        self.assertEqual(numbers, [1, 2, 4])
+        self.assertEqual(len(faro['entregas'][1]['ediciones']), 2)
+        self.assertEqual(builder.saga_missing_numbers(faro), [3])
+        html = builder.render_saga(faro, data, self.template)
+        items = self.item_list(html)['itemListElement']
+        self.assertEqual([i['position'] for i in items], list(range(1, len(items) + 1)))
+        self.assertEqual(len({i['url'] for i in items}), len(items))
+        self.assertIn('No están en el catálogo los libros 3 de esa numeración.', html)
+        self.assertIn('Para empezar por el principio', html)
+        late = {**faro, 'entregas': faro['entregas'][1:]}  # sin el libro 1: no se invita a «empezar por el principio»
+        self.assertNotIn('Para empezar por el principio', builder.render_saga(late, data, self.template))
+
+    def item_list(self, html):
+        graphs = [json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)]
+        return next(n for g in graphs for n in g.get('@graph', [g]) if n.get('@type') == 'ItemList')
+
+    def test_item_list_matches_html(self):
+        books, data = self.catalogue()
+        for saga in builder.amazon_sagas(data):
+            html = builder.render_saga(saga, data, self.template)
+            listed = html.split('<ol class="catalogue-author-books">', 1)[1].split('</ol>', 1)[0]
+            cards = re.findall(r'<a [^>]*href="(/recomendaciones/libros/[^"#]+/)"', listed)
+            in_html = list(dict.fromkeys(cards))
+            in_schema = [i['url'].removeprefix(builder.SITE) for i in self.item_list(html)['itemListElement']]
+            self.assertEqual(in_html, in_schema, saga['slug'])
+            self.assertEqual(self.item_list(html)['numberOfItems'], len(saga['entregas']))
+            notes = re.findall(r'Libro (\d+) de la saga', listed)
+            self.assertEqual([int(n) for n in notes], [x['numero'] for x in saga['entregas']])
+
+    def test_fewer_than_three_entries_has_no_page_link_or_sitemap(self):
+        books, data = self.catalogue()
+        sagas = builder.amazon_sagas(data)
+        self.assertNotIn('duo', {s['slug'] for s in sagas})
+        self.assertFalse([e for e in builder.saga_registry_entries(sagas) if 'duo' in e['url']])
+        duo = [b for b in books if b['saga_amazon']['nombre'] == 'Dúo']
+        self.assertTrue(all(builder.saga_link(data, b) == '' for b in duo))
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for saga in sagas:
+                page = root / builder.saga_url(saga).strip('/') / 'index.html'
+                page.parent.mkdir(parents=True)
+                page.write_text(builder.render_saga(saga, data, self.template), encoding='utf-8')
+            stale = root / builder.SAGAS_BASE.strip('/') / 'duo' / 'index.html'  # la que bajó del mínimo
+            stale.parent.mkdir(parents=True)
+            stale.write_text(builder.saga_redirect(), encoding='utf-8')
+            urls = [u for u in sitemap.collect_urls(root) if '/recomendaciones/sagas/' in u]
+        self.assertEqual(sorted(urls), sorted(builder.SITE + builder.saga_url(s) for s in sagas))
+        self.assertFalse([u for u in urls if '/duo/' in u])
+
+    def test_never_says_complete_saga(self):
+        books, data = self.catalogue()
+        for saga in builder.amazon_sagas(data):
+            html = builder.render_saga(saga, data, self.template)
+            main = html.split('<main', 1)[1].split('</main>', 1)[0]
+            self.assertNotRegex(main.casefold(), r'saga complet|completa|todos los libros de la saga|\bde 3\b|\bde 4\b', saga['slug'])
+
+    def test_every_edition_links_to_its_saga(self):
+        books, data = self.catalogue()
+        for b in books:
+            if b['saga_amazon']['nombre'] == 'El faro' and b['idioma'] == 'es':
+                self.assertIn('href="/recomendaciones/sagas/el-faro/"', builder.saga_link(data, b), b['titulo'])
+        english = next(b for b in books if b['idioma'] == 'en')
+        self.assertEqual(builder.saga_link(data, english), '')
+
+    def test_author_page_series_reach_books_without_overwriting_the_ficha(self):
+        almacen = {'A1': {'libros': [
+            {'asin': 'B0KINDLE01', 'formatos': {'paperback': '8445015257', 'kindle_edition': 'B0KINDLE01'},
+             'serie': {'titulo': 'Trilogía', 'numero': 1, 'total': 3}},
+            {'asin': '8401000000', 'serie': {'titulo': 'Sin número'}},
+        ]}, 'A2': {'libros': [{'asin': '8445015257', 'serie': {'titulo': 'Otra', 'numero': 2}}]},
+            'A3': {'libros': [{'asin': '8420000002', 'isbn13': '9788420000006', 'serie': {'titulo': 'Buena', 'numero': 2}}]}}
+        sagas = amazon_autores.sagas_por_isbn(almacen)
+        self.assertNotIn('9788445015258', sagas)  # dos tarjetas con series distintas: se descarta
+        self.assertNotIn(amazon_autores.isbn_de_asin('8401000000'), sagas)  # sin número no hay orden
+        self.assertEqual(sagas['9788420000006'], {'nombre': 'Buena', 'numero': 2})
+        con = {'id': 'a', 'estado': 'publicado', 'isbn13': '9788420000006', 'saga_amazon': {'nombre': 'De la ficha', 'numero': 5}}
+        sin = {'id': 'b', 'estado': 'publicado', 'isbn13': '9788420000006'}
+        self.assertEqual(audit.apply_author_sagas([con, sin], sagas), 1)
+        self.assertEqual(con['saga_amazon'], {'nombre': 'De la ficha', 'numero': 5})
+        self.assertEqual(sin['saga_amazon'], {'nombre': 'Buena', 'numero': 2})
+
+    def test_saga_paths_are_publishable(self):
+        refresh = importlib.util.spec_from_file_location('publish_reading_refresh_sagas', ROOT / 'scripts/publish-reading-refresh.py')
+        publisher = importlib.util.module_from_spec(refresh)
+        refresh.loader.exec_module(publisher)
+        self.assertTrue(publisher.allowed_path('recomendaciones/sagas/el-faro/index.html'))
+
+
+if __name__ == '__main__':
+    unittest.main()

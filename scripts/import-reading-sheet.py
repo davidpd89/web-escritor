@@ -15,6 +15,7 @@ from pathlib import Path
 from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from campos_ficha_amazon import CAMPOS_LIBRO_FICHA  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 TABS = ('01_LIBROS', '02_CATEGORIAS', '03_PORTADAS', '04_ENLACES', '05_FUENTES')
@@ -42,7 +43,7 @@ def read_live(spreadsheet, token):
     return {tab: item.get('values', []) for tab, item in zip(TABS, payload['valueRanges'])}
 
 
-AMAZON_FIELDS = ('formatos_compra', 'precios_amazon_revision', 'formatos_amazon_buscados', 'formatos_pagina_buscados', 'portadas_amazon_buscadas', 'portada_sustituida', 'asin_ajenos')
+AMAZON_FIELDS = ('formatos_compra', 'precios_amazon_revision', 'formatos_amazon_buscados', 'formatos_pagina_buscados', 'portadas_amazon_buscadas', 'portada_sustituida', 'asin_ajenos', *CAMPOS_LIBRO_FICHA)
 # Lo que el barrido de Amazon anota y la hoja no produce: se conserva si la fila no lo fija. Sin esto cada libro de
 # la hoja con `publico_amazon` (26/11, lib-0001) rompía el contrato de importación y caía en cuarentena cada noche.
 # tests/test_reading_sheet_import_smoke.py obliga a clasificar aquí toda clave nueva que escriba reading_amazon_market.

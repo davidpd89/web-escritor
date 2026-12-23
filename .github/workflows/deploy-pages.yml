@@ -308,10 +308,23 @@ jobs:
           mkdir -p .preview-dist
           tar -xf "$RUNNER_TEMP/pages-artifact/artifact.tar" -C .preview-dist
 
+      # 23/12 (.ci/optimizar-actions-2026-12-23.md): «antes» = el artefacto del último despliegue en verde
+      # (scripts/indexnow_anterior.py). Reconstruir la web de BEFORE_SHA costaba 13-23 min por despliegue (~300 min de
+      # runner al día) y, con los despliegues coalescidos, BEFORE_SHA solía ser un commit nunca publicado. Sin artefacto
+      # vivo, el paso siguiente reconstruye como antes.
+      - name: Web anterior desde el último despliegue
+        id: anterior
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/indexnow_anterior.py
+
       - name: Derive changed public URLs for IndexNow
         env:
           EVENT_NAME: ${{ github.event_name }}
           BEFORE_SHA: ${{ github.event.before || inputs.before_sha }}
+          ANTERIOR_HAY: ${{ steps.anterior.outputs.hay }}
+          ANTERIOR_DIR: ${{ steps.anterior.outputs.dir }}
         shell: bash
         run: |
           set -euo pipefail
@@ -319,6 +332,17 @@ jobs:
           if [ -z "${BEFORE_SHA:-}" ] || [[ "$BEFORE_SHA" =~ ^0+$ ]]; then
             python scripts/indexnow.py empty --output "$out"
             exit 0
+          fi
+          if [ "${ANTERIOR_HAY:-}" = true ]; then
+            if python scripts/indexnow.py derive \
+              --before-dist "$ANTERIOR_DIR/dist" \
+              --before-registry "$ANTERIOR_DIR/registro/content-registry.json" \
+              --after-dist .preview-dist \
+              --after-registry "$RUNNER_TEMP/registro-despues/content-registry.json" \
+              --output "$out"; then
+              exit 0
+            fi
+            echo "::warning title=IndexNow::El artefacto del despliegue anterior no sirvió; se reconstruye la web de $BEFORE_SHA."
           fi
           before_root="$RUNNER_TEMP/indexnow-before-src"
           before_dist="$RUNNER_TEMP/indexnow-before-dist"

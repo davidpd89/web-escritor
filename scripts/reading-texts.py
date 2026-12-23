@@ -102,6 +102,49 @@ INTERCAMBIABLE = re.compile(
     r'sin\s+(?:añadir|sumar)\s+peso|peso\s+(?:adicional|añadido)|durante\s+(?:los|sus)\s+desplazamientos|biblioteca\s+personal|'
     r'consultas?\s+repetidas?|(?:facilita|permite)\s+su\s+conservación|intereses?\s+distint\w+\s+de|'
     r'alejad[ao]s?\s+de\s+(?:las\s+preferencias\s+de\s+)?quien|frente\s+a\s+quienes?\s+busca', re.I)
+# 23/12 (plan D4 de posicionamiento, tarea 3, PR #2727): frases inferidas del título o del formato, consensos sin fuente
+# y experiencia de lectura que nadie de la web ha tenido. Es el patrón de «contenido escalado» que más pesa en las
+# 28.256 fichas con módulos IA. Como APERTURA_GASTADA e INTERCAMBIABLE, se rechaza en lo nuevo (validate_text) y no en
+# validate_block: valid_blocks lo aplicaría al generar la web y retiraría de golpe lo publicado, y la retirada va por
+# fases y con grupo de control (tarea 2). La auditoría del corpus está en `--auditar-inferencias`.
+_VERBO_TITULO = (r'(?:identifica|sugiere|anuncia|indica|apunta|adelanta|remite|promete|revela|resume|define|señala|'
+                 r'refleja|evoca|plantea|alude|avanza|deja\s+claro|deja\s+ver|presenta|sitúa|ubica|enmarca|aclara)')
+INFERENCIAS = (
+    ('título', re.compile(
+        r'\b(?:el|su)\s+(?:propio\s+)?título\s+(?:ya\s+|lo\s+|la\s+|le\s+|se\s+)?' + _VERBO_TITULO + r'\b|'
+        r'\b(?:como|que|según)\s+(?:ya\s+)?' + _VERBO_TITULO + r'\s+(?:el|su)\s+(?:propio\s+)?título\b|'
+        r'\b(?:según|desde|por|a\s+juzgar\s+por|a\s+partir\s+de|tal\s+como\s+(?:dice|indica|anuncia))\s+(?:el|su)\s+(?:propio\s+)?título\b',
+        re.I)),
+    ('subtítulo', re.compile(r'\bsubt[ií]tulo\b', re.I)),
+    ('formato', re.compile(
+        r'\b(?:tapa|cubierta|encuadernaci[oó]n)\s+(?:dura|blanda|r[ií]gida|flexible)\s+(?:protege|permite|facilita|resiste|'
+        r'aguanta|admite|ofrece|soporta|favorece|invita|conserva|preserva)\b|'
+        r'\b(?:formato|versi[oó]n|edici[oó]n)\s+(?:kindle|digital|electr[oó]nic[ao]|de\s+bolsillo|en\s+papel|en\s+audio)\s+'
+        r'(?:permite|facilita|ofrece|admite|favorece|invita|resulta\s+(?:c[oó]mod|práctic|útil))\w*\b|'
+        r'\b(?:kindle|el\s+audiolibro|el\s+ebook|el\s+libro\s+electr[oó]nico)\s+(?:permite|facilita|admite|ofrece)\b', re.I)),
+    ('consenso', re.compile(
+        r'\b(?:los|muchos|numerosos|bastantes|sus)\s+(?:lectores|críticos|reseñistas|seguidores|fans)\s+(?:la\s+|lo\s+|le\s+)?'
+        r'(?:destaca|coincide|valora|elogia|aplaude|celebra|considera|opina|recomienda|señala|subraya|alaba|define|describe)n\b|'
+        r'\bmuchos\s+(?:la\s+|lo\s+|le\s+)?(?:opinan|consideran|coinciden|destacan|valoran|definen|describen)\b|'
+        r'\bla\s+crítica\s+(?:la\s+|lo\s+|le\s+)?(?:coincide|destaca|elogia|aplaude|celebra|considera|valora|ha\s+\w+|define|describe|señala)\b|'
+        r'\b(?:ha\s+sido|fue)\s+(?:muy\s+|ampliamente\s+|unánimemente\s+)?(?:elogiad|aplaudid|celebrad|aclamad|alabad)[oa]s?\b|'
+        r'\bsegún\s+(?:muchos|la\s+mayoría)\b|\bpara\s+(?:muchos|la\s+mayoría\s+de\s+los|buena\s+parte\s+de\s+los)\s+'
+        r'(?:lectores|críticos)\b|\bopiniones\s+(?:de\s+los\s+lectores\s+)?(?:coinciden|destacan)\b', re.I)),
+    ('experiencia', re.compile(
+        r'\btras\s+leerl[oa]\b|\b(?:nos|me)\s+(?:ha|han)\s+(?:parecido|gustado|sorprendido|'
+        r'emocionado|encantado|convencido)\b|\b(?:nos|me)\s+(?:pareció|parecieron|gustó|gustaron|sorprendió|emocionó|encantó|'
+        r'convenció)\b|\b(?:hemos|he)\s+(?:leído|disfrutado|releído)\b|\ben\s+(?:nuestra|mi)\s+(?:lectura|opinión|experiencia)\b|'
+        r'\b(?:al|cuando)\s+(?:lo|la)\s+(?:leímos|leí)\b', re.I)),
+)
+
+
+def inferencia(text):
+    """(tipo, frase) de la primera frase inferida o genérica del texto, o None. Tipos: título, subtítulo, formato,
+    consenso y experiencia."""
+    for tipo, patron in INFERENCIAS:
+        if m := patron.search(text):
+            return tipo, m.group(0)
+    return None
 FAMILIES = (  # Precedencia: lo infantil y lo práctico se reconocen antes que la no ficción y la narrativa.
     ('infantil', {'infantil', 'edad-de-0-a-3-anos', 'edad-a-partir-de-4-anos', 'edad-a-partir-de-7-anos'}),
     ('practico', {'cocina', 'desarrollo-personal', 'familia-y-crianza', 'nutricion-y-bienestar'}),
@@ -227,11 +270,12 @@ def payload(data, b):
     if b.get('saga_amazon'):
         evidence['saga_amazon'] = b['saga_amazon']  # la ficha de Amazon ya dice saga y número: no hay que investigarlo
     evidence['sinopsis_editorial'] = source_text(b)
+    evidence.update(amazon_evidence(data, b))
     formats = sorted({o['formato'] for o in catalogue.purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set()),
                      key=list(FORMAT_LABELS).index)
     if formats:
         evidence['formatos_disponibles'] = [FORMAT_LABELS[f] for f in formats]
-    affines = affine_books(data, b, {c['id'] for c in cats})
+    affines = bought_together(data, b, affine_books(data, b, {c['id'] for c in cats}))
     if affines:
         # De qué va cada afín, no sus etiquetas: el modelo compara contenido y no el menú de la web.
         evidence['afines_catalogo'] = [f"«{x['titulo']}», de {', '.join(x['autores'])}: {gist(x)}" for x, _ in affines]
@@ -242,6 +286,69 @@ def payload(data, b):
             'clasificacion_actual': {'generos': [c['nombre'] for c in cats if c['tipo'] == 'genero'],
                                      'publico': audience({c['id'] for c in cats}) or 'sin indicar'},
             'afines_ids': {x['titulo']: x['id'] for x, _ in affines}}
+
+
+# Lo que la ficha de Amazon añadió el 22/12 (docs/amazon-campos.md §8.0). No entra en el hash de fuentes: llega poco a
+# poco con las lecturas y los puestos cambian cada día; un texto ya aceptado no se reescribe por ello, pero el siguiente
+# que se escriba ya lo tiene delante.
+AMAZON_EVIDENCE = ('traduccion', 'otros_papeles', 'medidas_y_peso', 'mas_vendidos_amazon')
+BOUGHT_TOGETHER = 2  # «también compraron» que entran delante de los afines por categorías
+
+
+_BY_ID = {}
+
+
+def books_by_id(data):
+    """Índice por id, uno por catálogo cargado: payload se llama 26.000 veces por pasada."""
+    key = (id(data), len(data['libros']))
+    if key not in _BY_ID:
+        _BY_ID.clear()
+        _BY_ID[key] = {x['id']: x for x in data['libros']}
+    return _BY_ID[key]
+
+
+def amazon_evidence(data, b):
+    """Evidencias de la ficha de Amazon en texto llano, con cifras y nombres tal como el validador los busca."""
+    out = {}
+    if b.get('traductores'):
+        out['traduccion'] = 'Traducción de ' + ', '.join(b['traductores'])
+    papeles = [f"{x['papel']}: {x['nombre']}" for x in b.get('otros_papeles') or [] if x.get('papel') and x.get('nombre')]
+    if papeles:
+        out['otros_papeles'] = papeles
+    medidas = []
+    if b.get('dimensiones_cm'):
+        medidas.append(' × '.join(f'{x:g}' for x in b['dimensiones_cm']) + ' cm')
+    if b.get('peso_g'):
+        medidas.append(f"{b['peso_g']} g")
+    if medidas:
+        out['medidas_y_peso'] = ', '.join(medidas)
+    mv = b.get('mas_vendidos_amazon') or {}
+    puestos = sorted((x for x in mv.get('puestos') or [] if x['categoria'].casefold() != 'libros'), key=lambda x: x['puesto'])[:3]
+    if puestos:
+        out['mas_vendidos_amazon'] = [f"nº {x['puesto']} en {x['categoria']} ({mv.get('fecha', '')[:10]})" for x in puestos]
+    return out
+
+
+def bought_together(data, b, affines):
+    """Los afines con los «también compraron» de Amazon delante: que los mismos lectores compren los dos es mejor
+    prueba de parecido que compartir etiquetas. Van en afines_catalogo y afines_ids para que el validador reconozca
+    sus títulos y autores; sin repetir obra con el propio libro ni entre ellos, y el total se queda en AFFINES."""
+    by_id = books_by_id(data)
+    seen = [(_affine_work(b.get('titulo')), frozenset(b.get('autores') or ()))]
+    extra = []
+    for i in b.get('tambien_compraron') or []:
+        o = by_id.get(i)
+        if not o or o.get('estado') != 'publicado' or not source_text(o) or len(extra) >= BOUGHT_TOGETHER:
+            continue
+        key = (_affine_work(o.get('titulo')), frozenset(o.get('autores') or ()))
+        if any(_same_work(key, k) for k in seen):
+            continue
+        seen.append(key)
+        extra.append((o, ['comprado junto en Amazon']))
+    if not extra:
+        return affines
+    rest = [(x, labels) for x, labels in affines if x['id'] not in {o['id'] for o, _ in extra}]
+    return (extra + rest)[:AFFINES]
 
 
 def gist(b, limit=200):
@@ -422,9 +529,10 @@ def _affine_positions(index, counts, by_cat, by_author, position, names, wanted,
     # Los candidatos van en orden de posición: nsmallest desempata como sorted(...)[:n], igual que antes.
     ranked = sorted(masks)
     rows = [r for i in ranked if (i in authored or score_of(masks[i]) >= MIN_AFFINITY) and (r := admitted(i, True))]
-    if not rows:
-        rows = [r for i in ranked if (r := admitted(i, False))]
     best = _one_per_work(index, rows, b)
+    if not best:
+        # Sin fuertes, o todos eran otra edición del propio libro («La merma» y «La merma / The Decline», 23/12).
+        best = _one_per_work(index, [r for i in ranked if (r := admitted(i, False))], b)
     return [(i, tuple(sorted(names[c] for bit, c in enumerate(order) if mask >> bit & 1) or ['autor']))
             for _, _, _, i, mask in best]
 
@@ -468,7 +576,7 @@ def source_hash(p):
     """Cambia si cambian los datos que sostienen el texto o el contrato; no por precios ni por los libros afines,
     que crecen con el catálogo (el constructor oculta la comparación si un afín deja de estar publicado), ni por los
     departamentos de Amazon, que sostienen la clasificación y llegan poco a poco con los listados."""
-    stable = {**p, 'evidencias': {k: v for k, v in p['evidencias'].items() if k not in ('afines_catalogo', 'categorias_amazon', 'saga_amazon')},
+    stable = {**p, 'evidencias': {k: v for k, v in p['evidencias'].items() if k not in ('afines_catalogo', 'categorias_amazon', 'saga_amazon', *AMAZON_EVIDENCE)},
               'afines_ids': None,
               'clasificacion_actual': None,  # la segunda opinión no invalida un texto ya escrito
               'modulos_permitidos': [m['modulo'] for m in p['modulos_permitidos'] if m['modulo'] != 'lecturas_afines'], 'version': VERSION}
@@ -889,6 +997,9 @@ def validate_text(p, t):
             problems = [f'empieza con una fórmula gastada («{gastada.group(0)}»): abre con el dato propio de este libro']
         if not problems and (comodin := INTERCAMBIABLE.search(x['texto'])):
             problems = [f'«{comodin.group(0)}» vale para cualquier libro o es un descarte obvio: usa un dato propio de este']
+        if not problems and (inferida := inferencia(sin_titulos(p, x['texto']))):
+            problems = [f'{inferida[0]}: «{inferida[1]}» deduce del título o del formato, o atribuye opiniones o lecturas '
+                        'sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío']
         if not problems and x['modulo'] in {y['modulo'] for y in accepted}:
             problems = ['módulo repetido']
         mine = set(words(x['texto'])) if not problems else set()
@@ -1640,6 +1751,31 @@ def catalogue_in_ci(opened, now=None):
     return None
 
 
+def auditar_inferencias(registros):
+    """Recuento de bloques que caen en INFERENCIAS. `registros`: iterable de (id, bloques). Devuelve por módulo
+    (bloques, caen), por tipo, fichas con algún bloque que cae, fichas en las que caen todos, y un ejemplo por tipo."""
+    modulos, tipos, ejemplos = {}, {}, {}
+    fichas = afectadas = vacias = 0
+    for ident, bloques in registros:
+        bloques = [x for x in bloques or [] if isinstance(x, dict) and isinstance(x.get('texto'), str)]
+        if not bloques:
+            continue
+        fichas += 1
+        caen = 0
+        for x in bloques:
+            fila = modulos.setdefault(x.get('modulo', '?'), [0, 0])
+            fila[0] += 1
+            if hit := inferencia(x['texto']):
+                fila[1] += 1
+                caen += 1
+                tipos[hit[0]] = tipos.get(hit[0], 0) + 1
+                ejemplos.setdefault(hit[0], (ident, x.get('modulo'), x['texto']))
+        afectadas += bool(caen)
+        vacias += caen == len(bloques)
+    return {'fichas': fichas, 'fichas_afectadas': afectadas, 'fichas_sin_bloques': vacias,
+            'modulos': modulos, 'tipos': tipos, 'ejemplos': ejemplos}
+
+
 def publishable_blocks(p, record):
     """Bloques que se publican: el umbral es el del validador, min(MIN_BLOCKS, módulos permitidos).
     Un libro que hoy solo admite «para_quien» (perdió sus afines al crecer el catálogo) conserva su texto."""
@@ -2111,6 +2247,8 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     ru.add_argument('--desde-final', action='store_true', help='recorrer la cola de pendientes desde el final')
     ru.add_argument('--parte', type=parte_arg, help='K/N: solo los libros cuyo id cae en la parte K de N, para que '
                     'varios bucles de API (groq, gemini, otro modelo) se repartan la cola sin pisarse')
+    au = sub.add_parser('auditar-inferencias', help='cuántos textos publicados caen en INFERENCIAS, por módulo (solo mide)')
+    au.add_argument('--como-web', action='store_true', help='contar solo los bloques que hoy pasan valid_blocks (lento)')
     sub.add_parser('discrepancias', help='libros donde ChatGPT no coincide con nuestro género o público')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
@@ -2152,6 +2290,21 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
                 bad += bool(errors)
                 print(row.get('id'), f'{len(blocks)} bloques', 'OK' if not errors else '; '.join(errors))
         return 1 if bad else 0
+    elif args.cmd == 'auditar-inferencias':
+        # Solo mide: no retira ni reescribe nada. Lo publicado es lo que sale de publishable_blocks en los libros publicados.
+        registros = []
+        for b in published(data):
+            record = read_json(ROOT / 'data/reading-texts' / f"{b['id']}.json")
+            if record and record.get('bloques'):
+                registros.append((b['id'], publishable_blocks(payload(data, b), record) if args.como_web else record['bloques']))
+        r = auditar_inferencias(registros)
+        print(f"{r['fichas']} fichas con texto; {r['fichas_afectadas']} con algún bloque que cae; "
+              f"{r['fichas_sin_bloques']} se quedarían sin ninguno")
+        for m, (total, caen) in sorted(r['modulos'].items(), key=lambda kv: -kv[1][1]):
+            print(f'  {m}: {caen} de {total} ({100 * caen / total:.1f} %)')
+        for t, n in sorted(r['tipos'].items(), key=lambda kv: -kv[1]):
+            ident, modulo, texto = r['ejemplos'][t]
+            print(f'  [{t}] {n} · p. ej. {ident} ({modulo}): {texto[:160]}')
     elif args.cmd == 'discrepancias':
         opinions = {**read_json(ROOT / 'data/reading-classification-gpt.json', {}), **read_json(CLASIFICACION, {})}
         different = {i: o for i, o in opinions.items() if not o['coincide']}
