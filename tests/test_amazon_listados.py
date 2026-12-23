@@ -61,10 +61,37 @@ class Analisis(unittest.TestCase):
                          ('2027-01-03', 1800, 1895, 'Tapa blanda'))
         self.assertEqual(fila['autores'], [{'nombre': 'Ana Pruebas', 'id': 'B0PRUEBA01'}])
         self.assertEqual(filas[isbn13_de('841111111')]['precio_centimos'], 101800)
-        self.assertEqual(cuenta, {'solo_digital': 1, 'sin_fecha': 1})
+        self.assertEqual(cuenta, {'solo_digital': 1, 'sin_fecha': 1, 'impreso_sin_isbn': 0})
         self.assertEqual(fila['nodos'], ['599364031'])
         self.assertNotIn('formatos', fila)
         self.assertEqual([f['nombre'] for f in filas[isbn13_de('841111111')]['formatos']], ['Versión Kindle', 'Tapa dura'])
+
+    def test_tapa_con_asin_b0_no_es_solo_digital(self):
+        # 21/12: una tapa dura de 2028 con ASIN B0H8Z34ZBR; el listado no da su ISBN. Va a `impresos` (cola del lector).
+        tapa = tarjeta('848888888', asin='B0H8Z34ZBR', fecha='3 de enero de 2028', formatos=[
+            {'asin': 'B0H8Z34ZBR', 'nombre': 'Tapa dura', 'precio': '24,90', 'pvp': '24,90'},
+            {'asin': 'B0KINDLE09', 'nombre': 'Versión Kindle', 'precio': '9,99'}])
+        kindle = tarjeta('849999999', asin='B0KINDLE08', formatos=[
+            {'asin': 'B0KINDLE08', 'nombre': 'Versión Kindle', 'precio': '4,99'},
+            {'asin': 'B0AUDIBLE8', 'nombre': 'Audiolibro', 'precio': '0,00'}])
+        impresos = {}
+        filas, cuenta = al.libros(pagina([tapa, kindle]), '599364031', '2026-12-21', impresos)
+        self.assertEqual(filas, {})
+        self.assertEqual(cuenta, {'solo_digital': 1, 'sin_fecha': 0, 'impreso_sin_isbn': 1})
+        fila = impresos['B0H8Z34ZBR']
+        self.assertEqual((fila['asin'], fila['formato'], fila['fecha'], fila['precio_centimos'], fila['nodos']),
+                         ('B0H8Z34ZBR', 'Tapa dura', '2028-01-03', 2490, ['599364031']))
+        self.assertEqual(al.libros(pagina([tapa]), '1', '2026-12-21')[1]['impreso_sin_isbn'], 1)  # sin dict: solo cuenta
+        self.assertIsNone(al.impreso_b0([{'asin': 'B0KINDLE08', 'nombre': 'Versión Kindle'}]))
+        self.assertEqual(al.impreso_b0([{'asin': 'B0BOLSILL1', 'nombre': 'Libro de bolsillo'}]), 'B0BOLSILL1')
+
+    def test_guardar_impresos_suma_nodos(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'impresos.json'
+            al.guardar_impresos({'B0H8Z34ZBR': {'asin': 'B0H8Z34ZBR', 'nodos': ['1'], 'visto': '2026-12-20'}}, path)
+            al.guardar_impresos({'B0H8Z34ZBR': {'asin': 'B0H8Z34ZBR', 'nodos': ['2'], 'visto': '2026-12-21'}}, path)
+            self.assertEqual(json.loads(path.read_text(encoding='utf-8')),
+                             {'B0H8Z34ZBR': {'asin': 'B0H8Z34ZBR', 'nodos': ['1', '2'], 'visto': '2026-12-21'}})
 
     def test_opiniones(self):
         self.assertEqual([al.opiniones(t) for t in ('497', '1,2 mil', '20.345', '3 mil', '', None, 'muchas')],

@@ -71,6 +71,9 @@ CAMPOS_RAMA = ('fecha', 'visto', 'pasado', 'otras_ediciones')  # lo que lee cata
 ARBOL_BARRIDO = LOCAL / 'arbol-barrido.json'  # árbol de departamentos del barrido rápido (importar)
 IMPORTADO = LOCAL / 'importado.json'  # hasta qué byte de cada tarjetas.jsonl se importó
 ARBOL_ISBN = LOCAL / 'arbol-isbn.json'  # migas de las fichas buscadas por ISBN (amazon_isbn_sueltos.py), debajo del resto
+IMPRESOS_B0 = LOCAL / 'impresos-b0.json'  # {asin B0…: fila} de tapas sin ISBN en el listado; amazon_isbn_sueltos lo resuelve
+# Nombre de formato de papel en la tarjeta (tapa dura, tapa blanda, bolsillo, rústica, cartoné…); Kindle y audio no.
+IMPRESO = re.compile(r'\b(tapa|r[uú]stica|bolsillo|cart[oó]n[eé]?|encuadernaci[oó]n)\b', re.I)
 # Claves de cada tarjeta que devuelve amazon_listados_extraer.js.
 CAMPOS_TARJETA = ('asin', 'patrocinado', 'titulo', 'autores', 'fecha', 'formatos', 'valoracion', 'opiniones',
                   'insignia', 'insignia_tipo', 'insignia_en', 'opciones', 'imagen')
@@ -150,10 +153,18 @@ EDICION = re.compile(r'\b(edici[oó]n (?:especial|limitada|de coleccionista|cole
                      r'conmemorativa|deluxe)|cantos tintados|cantos pintados)\b', re.I)
 
 
-def libros(datos, nodo, hoy):
+def impreso_b0(formatos):
+    """ASIN B0… de un formato impreso de la tarjeta («Tapa dura» con ASIN B0H8Z34ZBR, 21/12), o None. Ese libro sí es
+    de papel, pero el listado no da su ISBN: hay que abrir su ficha (amazon_isbn_sueltos, cola de impresos)."""
+    return next((f['asin'] for f in formatos if isinstance(f.get('asin'), str) and re.fullmatch(r'B0[A-Z0-9]{8}', f['asin'])
+                 and IMPRESO.search(f.get('nombre') or '')), None)
+
+
+def libros(datos, nodo, hoy, impresos=None):
     """Tarjetas de una página -> {isbn13: fila}; con el recuento de lo que no se pudo usar. Patrocinadas fuera: no
-    siguen el orden por fecha ni son del trozo."""
-    filas, solo_digital, sin_fecha = {}, 0, 0
+    siguen el orden por fecha ni son del trozo. Un impreso con ASIN B0… (sin ISBN en la tarjeta) no cuenta como
+    solo_digital: su fila va a `impresos` ({asin: fila}) para que el lector abra su ficha y lea el ISBN-13."""
+    filas, solo_digital, sin_fecha, impreso_sin_isbn = {}, 0, 0, 0
     for t in datos.get('tarjetas') or []:
         if t.get('patrocinado'):
             continue
@@ -161,11 +172,11 @@ def libros(datos, nodo, hoy):
         formatos = t.get('formatos') or []
         # El ASIN de la tarjeta primero (es la edición que Amazon pone delante); si es Kindle, el primer impreso.
         candidatos = [t.get('asin')] + [f.get('asin') for f in formatos]
-        asin = next((a for a in candidatos if isbn_de_asin(a)), None)
+        asin = next((a for a in candidatos if isbn_de_asin(a)), None) or impreso_b0(formatos)
         if not asin:
             solo_digital += 1
             continue
-        if not fecha:
+        if isbn_de_asin(asin) and not fecha:
             sin_fecha += 1
         formato = next((f for f in formatos if f.get('asin') == asin), {})
         fila = {'asin': asin, 'titulo': t.get('titulo'), 'fecha': fecha, 'nodos': [nodo], 'visto': hoy,
@@ -186,8 +197,25 @@ def libros(datos, nodo, hoy):
         otros = sorted({isbn_de_asin(a) for a in candidatos if a != asin and isbn_de_asin(a)} - {isbn_de_asin(asin)})
         if otros:
             fila['otras_ediciones'] = otros
-        filas[isbn_de_asin(asin)] = fila
-    return filas, {'solo_digital': solo_digital, 'sin_fecha': sin_fecha}
+        if isbn_de_asin(asin):
+            filas[isbn_de_asin(asin)] = fila
+        else:
+            impreso_sin_isbn += 1
+            if impresos is not None:
+                impresos[asin] = fila
+    return filas, {'solo_digital': solo_digital, 'sin_fecha': sin_fecha, 'impreso_sin_isbn': impreso_sin_isbn}
+
+
+def guardar_impresos(impresos, path=None):
+    """Suma las filas de impresos B0… a IMPRESOS_B0 ({asin: fila}): la fila nueva manda y los departamentos se suman."""
+    if not impresos:
+        return
+    path = Path(path or IMPRESOS_B0)
+    todos = _leer(path, {})
+    for asin, fila in impresos.items():
+        nodos = sorted(set((todos.get(asin) or {}).get('nodos') or []) | set(fila.get('nodos') or []))
+        todos[asin] = {**fila, 'nodos': nodos}
+    _escribir(path, todos)
 
 
 def hojas(estado):
@@ -469,7 +497,8 @@ def importar(origen, hoy=None, arbol=None, fondo=None, importado=None):
     desde = int(marcas.get(str(origen.resolve())) or 0)
     if desde > origen.stat().st_size:
         desde = 0
-    cuenta = {'lineas': 0, 'libros': 0, 'solo_digital': 0, 'sin_fecha': 0, 'rotas': 0}
+    cuenta = {'lineas': 0, 'libros': 0, 'solo_digital': 0, 'sin_fecha': 0, 'impreso_sin_isbn': 0, 'rotas': 0}
+    impresos = {}
     fondo.parent.mkdir(parents=True, exist_ok=True)
     with open(origen, 'rb') as f, open(fondo, 'a', encoding='utf-8') as destino:
         f.seek(desde)
@@ -483,12 +512,13 @@ def importar(origen, hoy=None, arbol=None, fondo=None, importado=None):
             except ValueError:
                 cuenta['rotas'] += 1
                 continue
-            filas, otras = libros({'tarjetas': [tarjeta]}, str(tarjeta.get('nodo') or BOOKS_NODE), hoy)
+            filas, otras = libros({'tarjetas': [tarjeta]}, str(tarjeta.get('nodo') or BOOKS_NODE), hoy, impresos)
             for clave, n in otras.items():
                 cuenta[clave] += n
             cuenta['libros'] += len(filas)
             destino.writelines(json.dumps([isbn, fila], ensure_ascii=False, sort_keys=True) + '\n'
                                for isbn, fila in filas.items())
+    guardar_impresos(impresos)
     marcas[str(origen.resolve())] = desde
     _escribir(importado, marcas)
     if arbol:
@@ -572,7 +602,9 @@ class Barredor:
         datos = self.leer(url_trozo(nodo, pagina))
         resultado = avanzar(self.estado, nodo, datos, hoy, fondo=fondo)
         if resultado != 'captcha':
-            filas, cuenta = libros(datos, nodo, hoy)
+            impresos = {}
+            filas, cuenta = libros(datos, nodo, hoy, impresos)
+            guardar_impresos(impresos)  # tapas B0… sin ISBN: amazon_isbn_sueltos abre su ficha
             if fondo:
                 FONDO.parent.mkdir(parents=True, exist_ok=True)
                 with open(FONDO, 'a', encoding='utf-8') as f:

@@ -5,3 +5,4 @@ tarea: "Valoraciones: línea de estrellas tipo Amazon en la web con valoración 
 pr: ""
 ---
 El listado da valoración y número de opiniones (497, 1,2 mil). El texto de las reseñas solo está en la ficha; resumirlo con voz propia, sin copiar. Visual: propuesta a David.
+  - diseño, con David. Estrellas en tarjetas en main (#2622); valoración solo con dato de 30 días en #2753 (abierta); resumen de reseñas descartado en D4 (#2727).
