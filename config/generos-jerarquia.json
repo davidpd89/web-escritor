@@ -124,9 +124,11 @@
       {"slug": "edad-6-8", "nombre": "De 6 a 8 años", "desde": 6},
       {"slug": "edad-9-12", "nombre": "De 9 a 12 años", "desde": 9},
       {"slug": "edad-juvenil", "nombre": "Juvenil (desde 12 años)", "desde": 12},
-      {"slug": "edad-infantil-sin-indicar", "nombre": "Infantil (edad sin indicar)", "desde": null}
+      {"slug": "edad-sin-indicar", "nombre": "Edad sin indicar", "desde": null}
     ],
     "palabras": {"juvenil": 12, "adultos": 18},
-    "por_departamento": {"Infantil": "edad-infantil-sin-indicar", "Juvenil": "edad-juvenil"}
+    "colecciones": {"juvenil": 12, "juveniles": 12, "young adult": 12, "young adults": 12, "adolescente": 12, "adolescentes": 12},
+    "colecciones_ambiguas": ["infantil", "infantiles"],
+    "por_departamento": {"Infantil": "edad-sin-indicar", "Juvenil": "edad-juvenil"}
   }
 }

@@ -44,7 +44,8 @@ SINTETICA = {
                                       {'slug': 'e3', 'nombre': 'De 3 a 5 años', 'desde': 3},
                                       {'slug': 'e12', 'nombre': 'Juvenil', 'desde': 12},
                                       {'slug': 'esin', 'nombre': 'Infantil (sin edad)', 'desde': None}],
-             'palabras': {'juvenil': 12}, 'por_departamento': {'Infantil': 'esin', 'Juvenil': 'e12'}},
+             'palabras': {'juvenil': 12}, 'colecciones': {'juvenil': 12, 'young adults': 12, 'adolescentes': 12},
+             'colecciones_ambiguas': ['infantil'], 'por_departamento': {'Infantil': 'esin', 'Juvenil': 'e12'}},
 }
 
 
@@ -82,6 +83,19 @@ class Sintetico(unittest.TestCase):
                           b('Edad sugerida por los clientes: A partir de 16 años'), b('Juvenil')],
                          ['e0', 'e0', 'e3', 'e3', 'e12', 'e12'])
         self.assertEqual([b('', 'Infantil'), b('', 'Juvenil'), b('', 'Otro')], ['esin', 'e12', ''])
+
+    def test_edad_por_la_coleccion_antes_del_departamento(self):
+        """Un libro de Infantil sin edad recomendada va al tramo que dice su colección (campo, paréntesis del título o
+        prefijo «Colección. Título»); una colección sin tramo claro o un número suelto no son señal: «sin indicar»."""
+        e = self.j.edad_de_coleccion
+        juveniles = [{'titulo': 'Colección Inventada Young Adults. El chico del faro'},
+                     {'titulo': 'El chico del faro (Narrativa juvenil)'},
+                     {'titulo': 'El chico del faro', 'coleccion': 'Libros para adolescentes'}]
+        sin_senal = [{'titulo': 'El chico del faro (Cómic infantil juvenil)'}, {'titulo': 'El chico del faro (Mundo 3D)'},
+                     {'titulo': 'El chico del faro'}, {'titulo': 'Juvenilia del faro'}]
+        self.assertEqual({self.j.banda_edad(e(b), 'Infantil') for b in juveniles}, {'e12'})
+        self.assertEqual([e(b) for b in sin_senal], [''] * len(sin_senal))
+        self.assertEqual({self.j.banda_edad(e(b), 'Infantil') for b in sin_senal}, {'esin'})
 
     def test_contrato_de_maximo(self):
         self.assertEqual(self.j.errores_arbol({'novela': {'a': 1, 'b': 1, 'c': 1}}), [])
@@ -159,6 +173,18 @@ class CargaReal(unittest.TestCase):
         raw = m.route_ages(self.raw)
         self.assertEqual({raw['rutas'][i].split('|')[0] for i in raw['libros'][bid] if raw['rutas'][i].endswith('|' + tipo_edad)},
                          {self.j.banda_edad('De 3 a 5 años')})
+
+
+class SinEdadNoEsInfantil(unittest.TestCase):
+    """Contrato de la configuración real: el tramo de los libros sin señal de edad no se llama «Infantil» (23/12: los
+    textos salían para «pequeños lectores» con libros juveniles sin edad recomendada)."""
+    def test_el_tramo_por_defecto_no_dice_infantil(self):
+        cfg = gj.cargar()
+        sin = {b['slug']: b['nombre'] for b in cfg['edad']['bandas'] if b.get('desde') is None}
+        self.assertTrue(sin)
+        for slug in (cfg['edad'].get('por_departamento') or {}).values():
+            if slug in sin:
+                self.assertNotRegex(gj.plano(sin[slug]), r'infantil', f'{slug}: un libro sin edad no es infantil a ciegas')
 
 
 if __name__ == '__main__':
