@@ -1625,6 +1625,11 @@ def to_record(entry, day, proper=None):
     publisher = publisher_name(byline.get('manufacturer')) or publisher_name(byline.get('brand'))
     if not publisher:
         raise Rejected('sin editorial')
+    # Solo libros con editorial (David, 23/12): un alta autopublicada no se monta. Mismo detector que el contrato
+    # (reading_autopublicado, el que marca `autopublicado` en cada carga); no es reintentable, se descarta.
+    from reading_autopublicado import motivo as autopublicado
+    if why := autopublicado({'isbn13': isbn, 'asin': asin, 'editorial': publisher, 'autores': authors}):
+        raise Rejected('autopublicado: ' + why)
     binding_text = text(amazon_dict(info.get('classifications')).get('binding'))
     # «Tapa blanda (Bunko)» (manga) es tapa blanda: la variante entre paréntesis no cambia el formato.
     fmt = PRINT_BINDINGS.get(key(binding_text)) or BINDINGS.get(key(binding_text)) or BINDINGS.get(key(re.sub(r'\s*\([^)]*\)\s*$', '', binding_text or '')))

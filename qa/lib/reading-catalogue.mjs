@@ -44,7 +44,8 @@ export function esProvisional(book) {
   return COVER_HOSTS.includes(host) || String(book.autorizacion_o_base_uso || '').startsWith(GENERATED_BASIS);
 }
 export function enLaWeb(book) {
-  return book.estado === 'publicado' && !esProvisional(book);
+  // Ni autopublicados (KDP, Lulu, autor-editor; David, 23/12): `autopublicado: true` lo deriva la carga.
+  return book.estado === 'publicado' && book.autopublicado !== true && !esProvisional(book);
 }
 
 // Tarjetas por página del catálogo estático: se lee del generador para que los QA no se queden con un número viejo
