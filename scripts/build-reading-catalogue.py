@@ -2009,16 +2009,102 @@ def edition_badge(b):
     return f'<span class="catalogue-badge catalogue-badge--edition">{label}</span>'
 
 
+RATING_FRESH_DAYS = 30  # D4, tarea 9 (David, 23/12): la nota de Amazon solo se enseña con un dato de 30 días o menos
+AMAZON_REVIEWS_URL = re.compile(r'https://www\.amazon\.es/\S+$')
+
+
+@functools.lru_cache(maxsize=4)
+def amazon_ratings_dated(root=None):
+    """{libro_id: (día 'AAAA-MM-DD', nota, número de valoraciones, enlace a las opiniones)} de Amazon, la lectura más
+    reciente de cada libro. Una lectura sin día, sin nota de 1 a 5 o sin número no cuenta."""
+    best = {}
+    for r in market_payload(root).get('ratings') or []:
+        if not (isinstance(r, dict) and r.get('fuente') == 'amazon' and isinstance(r.get('libro_id'), str)):
+            continue
+        score, count = r.get('puntuacion'), r.get('numero_valoraciones')
+        when = str(r.get('actualizado_en') or '')
+        if not (isinstance(score, (int, float)) and 1 <= score <= 5 and type(count) is int and count > 0
+                and re.match(r'\d{4}-\d{2}-\d{2}', when)):
+            continue
+        link = r.get('url') if isinstance(r.get('url'), str) and AMAZON_REVIEWS_URL.match(r['url']) else ''
+        if r['libro_id'] not in best or when > best[r['libro_id']][0]:
+            best[r['libro_id']] = (when, float(score), count, link)
+    return {k: (when[:10], score, count, link) for k, (when, score, count, link) in best.items()}
+
+
+def amazon_rating_fresh(b, today=None):
+    """(nota, número, día 'AAAA-MM-DD', enlace) de Amazon si la última lectura tiene RATING_FRESH_DAYS días o menos;
+    None sin dato, con un dato viejo o con uno fechado en el futuro. Solo para la web visible: nunca va al JSON-LD."""
+    hit = amazon_ratings_dated().get(b['id'])
+    if not hit:
+        return None
+    today = (today or HOY or site_clock.site_today().isoformat())[:10]
+    since = (date.fromisoformat(today) - timedelta(days=RATING_FRESH_DAYS)).isoformat()
+    when, score, count, link = hit
+    return (score, count, when, link) if since <= when <= today else None
+
+
+def rating_facts(hit):
+    """«4,6», «1.497 valoraciones» y «20/12/2026» de una nota vigente."""
+    score, count, when, _ = hit
+    noun = 'valoración' if count == 1 else 'valoraciones'
+    return f'{score:.1f}'.replace('.', ','), f'{miles(count)} {noun}', '/'.join(reversed(when.split('-')))
+
+
 def stars_line(b):
-    """«★★★★½ 4,6 (497)» de Amazon bajo editorial y páginas, en todas las tarjetas; sin valoraciones, 0 (0)."""
-    score, count = amazon_ratings().get(b['id'], (0.0, 0))
-    shown = f'{score:.1f}'.replace('.', ',') if count else '0'
-    said = f'{shown} de 5 estrellas, {miles(count)} valoraciones' if count else 'Sin valoraciones'
+    """«★★★★½ 4,6 (497 valoraciones)» de Amazon bajo el autor, solo con un dato vigente (≤ 30 días); sin él, nada:
+    la tarjeta queda como sin valoraciones, sin hueco (D4, tarea 9)."""
+    hit = amazon_rating_fresh(b)
+    if not hit:
+        return ''
+    shown, votes, day = rating_facts(hit)
+    said = f'{shown} de 5 estrellas, {votes}, dato del {day}'
     # Medias estrellas por atributo y CSS: un style en línea chocaría con el CSP sin 'unsafe-inline'.
-    half = round(score * 2) if count else 0
+    half = round(hit[0] * 2)
     return (f'<p class="catalogue-rating-line" role="img" aria-label="{said}"><span class="catalogue-rating-line__icons" data-half="{half}" aria-hidden="true">'
             f'<span class="catalogue-rating-line__fill"></span></span> '
-            f'<span aria-hidden="true">{shown} ({miles(count)})</span></p>')
+            f'<span aria-hidden="true">{shown} ({votes})</span></p>')
+
+
+def amazon_rating_link(b, hit):
+    """Enlace de afiliado a las opiniones: el que guardó la carga con la nota o, si falta, la ficha del producto."""
+    link = hit[3]
+    if not link:
+        dest = amazon_destination(b) or ''
+        link = dest + '#customerReviews' if '/dp/' in dest and '#' not in dest else ''
+    base, _, fragment = link.partition('#')
+    return amazon_es(base) + ('#' + fragment if fragment else '') if link else ''
+
+
+def amazon_rating_block(b):
+    """Junto al botón de compra: nota grande, «de 5 en Amazon», «N valoraciones · dato del <día>» y el enlace a las
+    opiniones. Solo con un dato vigente; nada en el JSON-LD (Google no admite notas de otras webs en el marcado)."""
+    hit = amazon_rating_fresh(b)
+    if not hit:
+        return ''
+    shown, votes, day = rating_facts(hit)
+    link = amazon_rating_link(b, hit)
+    more = (f'<a class="catalogue-amazon-rating__link" href="{esc(link)}" target="_blank" rel="sponsored nofollow noopener noreferrer">'
+            f'Leer las valoraciones en Amazon{NEW_TAB} <span aria-hidden="true">↗</span></a>') if link else ''
+    return (f'<div class="catalogue-amazon-rating"><p class="catalogue-amazon-rating__score"><strong>{shown}</strong> '
+            f'<span>de 5 en Amazon</span></p><p class="catalogue-amazon-rating__meta">{votes} · dato del {day}</p>{more}</div>')
+
+
+def book_faq(b):
+    """Preguntas de la ficha con respuesta en los datos (las de las tareas 7 y 8 se añaden aquí)."""
+    faq = []
+    if hit := amazon_rating_fresh(b):
+        shown, votes, day = rating_facts(hit)
+        faq.append((f'¿Qué opinan los lectores de {display_title(b["titulo"])}?',
+                    f'Tiene una nota media de {shown} sobre 5 en Amazon, con {votes} (dato del {day}).'))
+    return faq
+
+
+def book_faq_html(b):
+    faq = book_faq(b)
+    return ('<section aria-labelledby="book-faq" class="catalogue-faq"><h2 id="book-faq">Preguntas frecuentes</h2>'
+            + ''.join('<details class="catalogue-details"><summary>' + esc(q) + '</summary><p>' + esc(r) + '</p></details>' for q, r in faq)
+            + '</section>') if faq else ''
 
 
 BOX_ORDER = ('tapa-dura', 'tapa-blanda', 'bolsillo', 'ebook', 'audiolibro')
@@ -3156,7 +3242,7 @@ def book_card(b, cats, anchor, lazy=True):
     # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
     # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
     ribbon = novelty(b, '')
-    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy)}{bestseller_badge(b)}{edition_badge(b)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b)}{stars_line(b)}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
+    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy)}{bestseller_badge(b)}{edition_badge(b)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{stars_line(b)}{byline(b)}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
 
 
 
@@ -3473,13 +3559,13 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     # Título visible sin el paréntesis de colección/sello/campaña de Amazon (siempre un prefijo del original, que
     # sigue en los datos y en alternateName del JSON-LD): el mismo que ya usan los relacionados.
     shown=display_title(b['titulo'])
-    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+saga_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+isbn_facts_block(data,b)+(amazon_tags(b, limit=DETAIL_TAGS, extra=hub_tags(cats, genre_hub_ids(data, published_books(data)))) or tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data))))
+    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+saga_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+amazon_rating_block(b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+isbn_facts_block(data,b)+(amazon_tags(b, limit=DETAIL_TAGS, extra=hub_tags(cats, genre_hub_ids(data, published_books(data)))) or tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data))))
     if b.get('autoria_propia'):
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     channel=genre_channel(cats)
-    main+=details+editorial_signals(b)+extra+'</div></article>'+genre_channel_cta(channel,'book')+related_books(data,b)+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
+    main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+genre_channel_cta(channel,'book')+related_books(data,b)+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
     authors=author_records()
     work_props=work_schema(b)
     saga=book_saga(b,authors)
