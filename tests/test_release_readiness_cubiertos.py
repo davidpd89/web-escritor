@@ -1,4 +1,4 @@
-"""La puerta de PR omite en release-readiness solo lo que content-index-check ejecuta igual en todas las PR."""
+"""La puerta de PR omite en release-readiness solo lo que content-index-check ejecuta igual tras cada fusión (ADR 0009)."""
 import importlib.util
 import re
 import tempfile
@@ -37,12 +37,13 @@ class Cubiertos(unittest.TestCase):
             self.assertNotRegex(text.read_text(encoding="utf-8"), r"check_(?:dom_integrity_sitewide|seo_meta_quality)\(\)",
                                 f"{text.name} vuelve a recorrer el sitio entero")
 
-    def test_content_index_corre_en_todas_las_pr(self):
-        # Si el workflow gana un filtro de rutas, una PR podría saltarse los checks omitidos de la puerta.
+    def test_content_index_corre_tras_cada_fusion(self):
+        # 23/12 (ADR 0009): los checks omitidos en la puerta los repite content-index-check en cada push a main y de
+        # noche. Con un filtro de rutas, un commit de main podría quedarse sin ellos.
         on = WORKFLOW.split("\njobs:")[0]
-        self.assertRegex(on, r"\n  pull_request:\s*\n")
+        self.assertRegex(on, r"\n  push:\s*\n    branches: \[main\]\s*\n")
+        self.assertIn("\n  schedule:", on)
         self.assertNotIn("paths", on)
-        self.assertNotRegex(on, r"branches")
 
     def test_bloques_plegados_y_literales(self):
         text = (

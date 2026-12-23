@@ -25,7 +25,6 @@ import heapq
 import json
 import os
 import random
-import subprocess
 import sys
 import time
 from datetime import datetime
@@ -44,7 +43,8 @@ VENCIDA_S = 180  # una tarea sin respuesta en este tiempo (pestaña colgada o tr
 GUARDAR_S = 20
 ROTAR_MB = float(os.environ.get('BARRIDO_ROTAR_MB', '1024'))
 ARCHIVOS = int(os.environ.get('BARRIDO_ARCHIVOS', '3'))
-EDGE = os.environ.get('AMAZON_EDGE_EXE', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe')
+# Las pestañas del barrido no descargan imágenes (la tarjeta trae la URL de la portada en el HTML).
+IMAGENES = ['*.jpg', '*.jpeg', '*.png', '*.gif', '*.webp', '*.svg', '*.ico', '*.woff', '*.woff2']
 # prioridades de la cola
 P1, NOVEDAD, RESTO = 0, 1, 2
 
@@ -294,28 +294,12 @@ def preparar_edge(puerto, perfil):
     import amazon_edge
     amazon_edge.PUERTO, amazon_edge.PERFIL = int(puerto), Path(perfil)
 
-    def lanzar():
-        if amazon_edge.edge_vivo():
-            return
-        amazon_edge.cerrar_perfil_colgado()
-        Path(perfil).mkdir(parents=True, exist_ok=True)
-        flags = getattr(subprocess, 'DETACHED_PROCESS', 0) | getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0)
-        subprocess.Popen([EDGE, f'--remote-debugging-port={puerto}', f'--user-data-dir={perfil}', '--no-first-run',
-                          '--disable-sync', '--no-default-browser-check', '--disable-background-networking',
-                          '--disable-component-update',
-                          '--disable-features=BackForwardCache,Translate,OptimizationHints,MediaRouter,msEdgeSidebarV2',
-                          '--disk-cache-size=33554432', '--disable-gpu', '--disable-extensions',
-                          '--blink-settings=imagesEnabled=false', '--mute-audio', '--start-minimized',
-                          '--window-size=1366,900', 'about:blank'],
-                         creationflags=flags, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        limite = time.time() + 40
-        while time.time() < limite:
-            if amazon_edge.edge_vivo():
-                return
-            time.sleep(1)
-        raise OSError(f'Edge {puerto} sin puerto')
-
-    amazon_edge.lanzar_edge = lanzar
+    # Lanzador común de amazon_edge (minimizado sin robar el foco, sin aviso de «restaurar páginas», espera a un Edge
+    # ocupado antes de matarlo); el barrido solo añade sus opciones ligeras.
+    amazon_edge.EXTRA_FLAGS = ['--disable-sync', '--disable-background-networking', '--disable-component-update',
+                               '--disable-features=BackForwardCache,Translate,OptimizationHints,MediaRouter,'
+                               'msEdgeSidebarV2', '--disk-cache-size=33554432', '--disable-gpu', '--mute-audio']
+    # Sin imágenes por pestaña (IMAGENES en trabajador), no para todo el Edge: el lector de fichas comparte este Edge.
     return amazon_edge
 
 
@@ -336,6 +320,8 @@ def trabajador(i, puerto, perfil, tareas, resultados):
                 lector.abrir()
                 # la lista viene en el HTML: sin JS de la página salen las mismas tarjetas y gasta mucha menos CPU
                 lector.send('Emulation.setScriptExecutionDisabled', {'value': True})
+                lector.send('Network.enable')
+                lector.send('Network.setBlockedURLs', {'urls': IMAGENES})
             cargar_rapido(lector, url(nodo, pagina))
             datos = json.loads(lector.evaluar(extractor) or '{}')
             if not datos.get('tarjetas') and not datos.get('sin_resultados') and not datos.get('captcha'):
@@ -355,12 +341,14 @@ def trabajador(i, puerto, perfil, tareas, resultados):
 
 
 # ---------------------------------------------------------------- bucle
-def barrer(pestanas=4, puerto=9290, horas=None, out=None):
+def barrer(pestanas=4, puerto=9290, horas=None, out=None, perfil=None, cerrar_edge=True, parar=None):
+    """Bucle del barrido. Con `perfil` usa ese Edge (el del lector, que lo comparte: un solo Edge para todo Amazon) y
+    con `cerrar_edge=False` no lo cierra al parar; `parar` (threading.Event) lo corta antes del plazo."""
     import multiprocessing as mp
     import queue
     out = Path(out) if out else carpeta_defecto()
     out.mkdir(parents=True, exist_ok=True)
-    perfil = out / 'perfiles' / f'p{puerto}'
+    perfil = Path(perfil) if perfil else out / 'perfiles' / f'p{puerto}'
     est_path, tarjetas_path = out / 'estado.json', out / 'tarjetas.jsonl'
     est = leer_estado(est_path)
     f = open(tarjetas_path, 'a', encoding='utf-8')
@@ -381,7 +369,7 @@ def barrer(pestanas=4, puerto=9290, horas=None, out=None):
     guardado, ultimo_log = time.time(), -1
     log(f'arranque: {pestanas} pestañas, Edge {puerto}, OUT {out}; {coord.resumen()}')
     try:
-        while not limite or time.time() < limite:
+        while (not limite or time.time() < limite) and not (parar is not None and parar.is_set()):
             for t in coord.tomar(pestanas * 2 - len(coord.en_vuelo)):
                 tareas.put(t)
             try:
@@ -425,6 +413,7 @@ def barrer(pestanas=4, puerto=9290, horas=None, out=None):
             p.join(timeout=10)
             if p.is_alive():
                 p.terminate()
-        preparar_edge(puerto, perfil).cerrar_perfil_colgado()  # solo los msedge de este perfil
+        if cerrar_edge:
+            preparar_edge(puerto, perfil).cerrar_perfil_colgado()  # solo los msedge de este perfil
         log(f'parada {coord.resumen()}')
     return coord

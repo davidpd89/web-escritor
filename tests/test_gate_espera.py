@@ -48,16 +48,22 @@ class GateEsperaTests(unittest.TestCase):
         # El orden de los contratos (10/12) lo sube `construir`: los tres trozos reparten con la misma lista.
         for job in TRABAJOS:
             self.assertEqual(JOBS[job]['needs'], 'construir', job)
-            self.assertNotIn('if', JOBS[job])
+            if job != 'public-artifact-contract':
+                # 23/12 (David): en la PR solo construir + artefacto; lo pesado corre de noche y a mano.
+                self.assertEqual(JOBS[job]['if'], "${{ github.event_name != 'pull_request' }}", job)
+            else:
+                self.assertNotIn('if', JOBS[job])
             self.assertNotIn('strategy', JOBS[job])
         exige = [s for s in puerta['steps'] if s.get('env') == {
             'CONTRATOS_1': '${{ needs.contratos-1.result }}', 'CONTRATOS_2': '${{ needs.contratos-2.result }}',
             'CONTRATOS_3': '${{ needs.contratos-3.result }}',
             'COMPROBACIONES': '${{ needs.comprobaciones.result }}',
             'EVIDENCIA_2': '${{ needs.evidencia-2.result }}', 'EVIDENCIA_3': '${{ needs.evidencia-3.result }}',
-            'ARTEFACTO': '${{ needs.public-artifact-contract.result }}'}]
-        self.assertEqual([s['run'].strip() for s in exige],
-                         ['test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$EVIDENCIA_2" = success && test "$EVIDENCIA_3" = success && test "$ARTEFACTO" = success'])
+            'ARTEFACTO': '${{ needs.public-artifact-contract.result }}', 'EVENTO': '${{ github.event_name }}'}]
+        self.assertEqual(len(exige), 1)
+        run = exige[0]['run']
+        self.assertTrue(run.strip().startswith('test "$ARTEFACTO" = success'))
+        self.assertIn('test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$EVIDENCIA_2" = success && test "$EVIDENCIA_3" = success', run)
         self.assertTrue(all('if' not in s for s in exige))
 
     def test_los_trozos_de_contratos_cubren_todos(self):

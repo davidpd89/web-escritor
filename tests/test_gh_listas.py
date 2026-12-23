@@ -75,6 +75,8 @@ VENTANAS = {
         'solo pregunta si existe una issue con ese título: si hay alguna, la primera página la trae',
     ('.github/workflows/weekly-full-audit.yml', '--event workflow_dispatch --limit 10 '):
         'la más reciente de las últimas 4 h en ese workflow, rama y evento: una por noche, sobran 10',
+    ('.github/workflows/deploy-pages.yml', '--branch main --status success -L 1'):
+        'solo el último despliegue en verde (el SHA «antes» del disparo de cada 30 min)',
 }
 
 

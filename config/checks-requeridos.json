@@ -3,22 +3,16 @@
   "pr": {
     "_doc": "Contextos obligatorios de la PR: solo lo que caza fallos reales (scripts/ci_valor_checks.py) y cuesta poco.",
     "requeridos": [
-      "Compare against committed baselines",
       "Marcadores de salto de CI",
       "Required merge gate",
-      "content-indexes (catalogo)",
-      "content-indexes (general)",
-      "content-indexes (paginas)",
       "public-artifact-contract"
     ],
     "workflows": [
-      "content-index-check.yml",
       "pr-marcadores.yml",
-      "required-merge-gate.yml",
-      "visual-regression-qa.yml"
+      "required-merge-gate.yml"
     ],
-    "suites_ci_plan": ["visual", "indices"],
-    "presupuesto_jobs": 19,
+    "suites_ci_plan": [],
+    "presupuesto_jobs": 12,
     "puerta": {
       "_doc": "required-merge-gate.yml (17/12, .ci/puerta-jobs-cortos-2026-12-17.md): cada nivel de jobs en serie vuelve a la cola de runners (causa nº 1 de #2418). Tope de jobs y de niveles, y p50 de cada job medido con scripts/puerta_jobs.py (runs de PR en verde). Un job de menos de corto_s lleva un comentario `# corto: <motivo>` encima: si no aporta paralelismo, va dentro del job que lo precede. `estimado` = suma de los jobs fusionados hasta tener medida.",
       "tope_jobs": 11,
@@ -42,14 +36,16 @@
   "postmerge": {
     "_doc": "QA pesada: en main (push, coalescente: un run activo y como mucho uno pendiente, el último commit) y de noche. Un rojo en main lo recoge la autorreparación (scripts/main_verde.py) y el pulso.",
     "workflows": [
+      "content-index-check.yml",
       "lighthouse-ci.yml",
       "pa11y-baseline.yml",
-      "sitewide-reflow-qa.yml"
+      "sitewide-reflow-qa.yml",
+      "visual-regression-qa.yml"
     ],
     "sin_valor_dias": 30
   },
   "transicion": {
-    "_doc": "Vacía desde 17/12/2026: el ruleset ya no exige lighthouse, pa11y-baseline ni reflow-sitewide y sus workflows no escuchan pull_request (ADR 0009). Si hiciera falta otra transición, se rellena aquí.",
+    "_doc": "Vacía desde 17/12/2026: el ruleset ya no exige lighthouse, pa11y-baseline ni reflow-sitewide (17/12) ni content-indexes ni Compare against committed baselines (23/12, decisión de David) y sus workflows no escuchan pull_request (ADR 0009). Si hiciera falta otra transición, se rellena aquí.",
     "contextos_aun_en_el_ruleset": [],
     "workflows_pr_transitorios": []
   },

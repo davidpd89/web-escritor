@@ -159,9 +159,6 @@ class Plan(unittest.TestCase):
                 with self.subTest(suite=suite, fichero=fichero):
                     self.assertTrue(plan(suite, [fichero])['run'])
         self.assertFalse(plan('pa11y', ['docs/package.json'])['run'])
-        wf = (ROOT / '.github/workflows/pa11y-baseline.yml').read_text(encoding='utf-8')
-        self.assertIn("- 'package.json'", wf)
-        self.assertIn("- 'package-lock.json'", wf)
 
     def test_diff_imposible_es_suite_completa(self):
         import subprocess
@@ -191,7 +188,9 @@ class Plan(unittest.TestCase):
 
 
 def indices(files, event='pull_request'):
-    leer = lambda path: (ROOT / path).read_text(encoding='utf-8')  # noqa: E731
+    # 23/12 (ADR 0009): indices ya no corre en la PR; estas reglas de grupos valen cuando la suite corre.
+    con_indices = json.dumps({'pr': {'suites_ci_plan': ['indices']}})
+    leer = lambda path: con_indices if path == ci_plan.CHECKS_CONFIG else (ROOT / path).read_text(encoding='utf-8')  # noqa: E731
     return ci_plan.plan('indices', event, 'base', 'head', 'rama', files=files, lane='full', leer=leer)
 
 

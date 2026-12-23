@@ -122,7 +122,9 @@ class DespliegueTest(unittest.TestCase):
     def test_se_publica_al_cambiar_el_dia_de_madrid(self):
         on = self.wf.get('on', self.wf.get(True))
         crons = {c['cron'] for c in on.get('schedule', [])}
-        self.assertEqual(crons, {'5 22 * * *', '5 23 * * *'})  # 00:05 Madrid en verano y en invierno
+        # 00:05 Madrid en verano y en invierno; cada 30 min publica si main cambió (23/12, sin push).
+        self.assertEqual(crons, {'5 22 * * *', '5 23 * * *', '*/30 * * * *'})
+        self.assertNotIn('push', on)
         dia = self.wf['jobs']['dia']['steps'][0]['run']
         self.assertIn('TZ=Europe/Madrid date +%F', dia)
         # En push y a mano `dia` no corre (test_deploy_dia_solo_programado): se publica igual.
