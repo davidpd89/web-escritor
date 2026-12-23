@@ -378,6 +378,22 @@ class Lugares(unittest.TestCase):
         self.assertEqual(report['a']['lugar'], enrich.LUGAR)  # mirado: no se vuelve a pedir cada noche
         self.assertNotIn('lugar', report['b'])  # Wikidata no respondió por Q2: otra noche
 
+    def test_plazo_agotado_no_deja_sin_pais_a_los_ya_casados(self):
+        # 23/12: el relleno iba solo tras el bucle; con el plazo de la carga agotado allí, 1387 casados y 0 con país.
+        autor = {'slug': 'a', 'nombre': 'A', 'wikidata': 'Q1', 'descripcion': 'x', 'fuentes': [], 'fecha_verificacion': '2026-12-01'}
+        ents = {'Q1': {'claims': {'P27': [item('Q29')]}}}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'data').mkdir()
+            ruta = root / 'data/reading-authors.json'
+            ruta.write_text(json.dumps({'schema_version': 1, 'autores': [autor]}), encoding='utf-8')
+            (root / 'data/reading-authors-wikidata.json').write_text(json.dumps({'a': {'qid': 'Q1'}}), encoding='utf-8')
+            with patch.object(enrich, 'entities', return_value=ents), \
+                    patch.object(enrich, 'get_json', side_effect=self.labels({'Q29': {'es': {'value': 'España'}}})):
+                stats = enrich.run(root, photos=False, today=HOY, log=lambda m: None, stop=lambda: True, new_authors=False)
+            self.assertEqual(json.loads(ruta.read_text(encoding='utf-8'))['autores'][0]['pais'], 'España')
+            self.assertEqual(stats['lugares'], 1)
+
     def test_la_pasada_escribe_el_pais_y_pasa_el_contrato(self):
         bspec = importlib.util.spec_from_file_location('reading_builder_lugar', ROOT / 'scripts/build-reading-catalogue.py')
         build = importlib.util.module_from_spec(bspec)
