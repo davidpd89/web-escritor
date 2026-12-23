@@ -140,6 +140,21 @@ class EdicionesDeLaMismaObra(unittest.TestCase):
             self.assertEqual(base, k(t), t)
         self.assertEqual(k('Orgullo y prejuicio'), k('Orgullo y prejuicio con prólogo de Dolly Alderton'))
 
+    def test_titulo_bilingue_es_la_misma_obra(self):
+        k = lambda t: names.work_key(t, subtitle=False)  # noqa: E731
+        self.assertEqual(k('Las Pruebas del Tarot'),
+                         k('Las Pruebas del Tarot (Edición Limitada) / The Tarot Trials (Limited Edition)'))
+        self.assertEqual(k('La chica del lago'), k('La chica del lago / The Girl From The Lake'))
+        self.assertEqual(k("El secreto de Eva"), k("El secreto de Eva / Eve's Secret"))
+
+    def test_barra_que_no_es_traduccion_no_se_quita(self):
+        k = lambda t: names.work_key(t, subtitle=False)  # noqa: E731
+        self.assertNotEqual(k('Trafalgar: Episodios Nacionales, 1'), k('Trafalgar: Episodios Nacionales, 1 / Primera serie'))
+        self.assertNotEqual(k('La muerte de Ivan Ilich'), k('La muerte de Ivan Ilich /Historia de un caballo'))
+        self.assertNotEqual(k('Los tipos iconográficos'), k('Los tipos iconográficos / 11 Antigua Alianza'))
+        self.assertNotEqual(k('No-cosas'), k('No-cosas / Infocracia / Vida Contemplativa'))
+        self.assertEqual(k('Será por dinero'), k('Será por dinero (Nuevos Tiempos / Policiaca)'))
+
     def test_volumenes_y_obras_distintas_siguen_separados(self):
         k = lambda t: names.work_key(t, subtitle=False)  # noqa: E731
         self.assertNotEqual(k('As the Gods Will 1'), k('As the Gods Will 2'))
