@@ -9,3 +9,4 @@ P1 **El controlador aparta PR en rojo por una base vieja.** `decidir_pr()` mira 
   - Tarea: c2, en espera de #2366.
   - Parche temporal: el jefe hace update-branch a mano.
   - Falta: arreglo en main (scripts/merge_controller.py:77-79, test tests/test_merge_controller.py:70) pero sin caso real: hace falta ver en un run del Controlador de fusión una PR en rojo con behind>0 que se actualice.
+  - 23/12: sin caso real posible: el controlador está detenido («el ruleset no es el de config/ruleset-esperado.json», 22 fallos push en sus últimos 100 runs, p. ej. 51324397692); depende de #2762.
