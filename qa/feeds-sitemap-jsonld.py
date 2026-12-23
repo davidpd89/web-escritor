@@ -336,7 +336,8 @@ def main(argv: list[str]) -> int:
 
     todas = [l for lista in hijos.values() for l, _ in lista]
     fichas = [u for u in todas if re.match(r"^https://[^/]+/recomendaciones/libros/[^/]+/$", u)]
-    autores = [u for u in todas if re.match(r"^https://[^/]+/recomendaciones/autores/[^/]+/$", u)]
+    # Con sus continuaciones .../pagina/N/ (23/12, fichas de autor paginadas): si no, no caían en ninguna muestra.
+    autores = [u for u in todas if re.match(r"^https://[^/]+/recomendaciones/autores/[^/]+/(?:pagina/\d+/)?$", u)]
     listas = [u for u in todas if re.match(r"^https://[^/]+/(recomendaciones/(?!libros/|autores/)[^/]+/[^/]+|editoriales/[^/]+)/$", u)]
     otras = [u for u in todas if "/recomendaciones/libros/" not in u and "/recomendaciones/autores/" not in u]
     jl = otras + azar.sample(fichas, min(FICHAS_JSONLD, len(fichas))) + azar.sample(autores, min(20, len(autores))) \

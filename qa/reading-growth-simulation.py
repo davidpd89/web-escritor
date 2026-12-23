@@ -1,7 +1,7 @@
 """Simula el catálogo de lectura con más libros y mide lo que crece con él (tiempo de build, páginas, bytes).
 
 Cada carga nocturna añade hasta 1000 libros; antes de llegar a esos tamaños hay que saber qué se rompe: tiempos
-cuadráticos en el build, páginas sin paginar que pesan cada vez más o una hidratación que ya no cabe en el móvil.
+cuadráticos en el build, páginas sin paginar que pesan cada vez más o un índice de filtros que ya no cabe en el móvil.
 
 Clona los libros publicados con ids, slugs e ISBN nuevos (válidos y únicos), reutilizando portadas y categorías, y
 renderiza todo en memoria con scripts/build-reading-catalogue.py (no escribe nada en el repo). Uso:
@@ -52,9 +52,21 @@ PRESUPUESTOS = {
     # /recomendaciones/ sin hidratar: 96 tarjetas de ~4,8 KB (545 KB el 15/11); no crece con el catálogo, vigila
     # que no se cuele contenido por libro en la primera página.
     'primera_pagina_kb': 600,
-    'pagina_editorial_kb': 600,       # una página de sello o autor no paginada
-    'hidratacion_gzip_mb': 12.0,      # todo /recomendaciones/pagina/N/ comprimido: lo que descarga el móvil al filtrar
+    # La mayor página de autor o sello, contando sus continuaciones /pagina/N/ (desde el 23/12 las dos se paginan de
+    # CATALOGUE_PAGE_SIZE en CATALOGUE_PAGE_SIZE): debe quedar estable al crecer. Antes medía fichas sin paginar y
+    # «Varios autores» (~1100 libros, 1994 KB) la tumbaba con +0.
+    'pagina_editorial_kb': 600,
+    # recomendaciones/indice-catalogo.json comprimido: lo único que el móvil descarga entero al filtrar
+    # (assets/reading-catalogue.js, hydrate); cada /recomendaciones/pagina/N/ se pide solo al pintarla. Sustituye a
+    # hidratacion_gzip_mb (la suma de todas las páginas del catálogo), que ya no medía nada que descargue el cliente.
+    # Presupuesto: 3,0 MB = algo más del doble de lo medido a +5000 (INDICE_MEDIDO_23_12) y 1,6 veces lo que servía
+    # producción el 21/12 (1,9 MB gzip): crece ~0,03 MB por cada mil libros, así que avisa mucho antes de que el filtro
+    # deje de caber en un móvil con 3G.
+    'indice_gzip_mb': 3.0,
 }
+# Medido en local el 23/12 con los datos de main: (extra, libros, MB del índice, MB gzip). Con +0 cuadra con la vuelta
+# completa del simulador (pagina_editorial_kb = 380, la mayor ya es un sello: recomendaciones/editoriales/colex/).
+INDICE_MEDIDO_23_12 = ((0, 26039, 3.83, 1.29), (5000, 30689, 4.51, 1.42))
 
 
 def isbn13(n):
@@ -100,20 +112,30 @@ def medir(data, materializar=False):
             destino.write_bytes(texto.encode('utf-8'))
     segundos = time.perf_counter() - t
     hub = {k: v for k, v in outputs.items() if re.fullmatch(r'recomendaciones/(pagina/\d+/)?index\.html', k)}
-    sellos = {k: v for k, v in outputs.items() if re.match(r'(recomendaciones/)?(editoriales|autores)/[^/]+/index\.html', k)}
+    sellos = paginas_de_autor_y_sello(outputs)
     peso = lambda s: len(s.encode('utf-8'))  # noqa: E731
     mayor = max(sellos.items(), key=lambda kv: peso(kv[1]), default=('', ''))
+    indice = outputs.get(builder.CATALOGUE_INDEX_PATH, '')
     return {
         'libros': len(books),
         'build_s': round(segundos, 1),
         'ficheros': len(outputs),
         'paginas_hub': len(hub),
         'primera_pagina_kb': round(peso(outputs.get('recomendaciones/index.html', '')) / 1024),
-        'hidratacion_mb': round(sum(map(peso, hub.values())) / 2**20, 1),
-        'hidratacion_gzip_mb': round(sum(len(gzip.compress(v.encode('utf-8'), 6)) for v in hub.values()) / 2**20, 2),
+        'indice_mb': round(peso(indice) / 2**20, 2),
+        'indice_gzip_mb': round(len(gzip.compress(indice.encode('utf-8'), 6)) / 2**20, 2),
+        'paginas_editoriales': len(sellos),
         'pagina_editorial_kb': round(peso(mayor[1]) / 1024),
         'pagina_editorial_mayor': mayor[0],
     }
+
+
+# Fichas de autor y de sello con sus continuaciones; no los índices /autores/pagina/N/ ni /editoriales/pagina/N/.
+PAGINA_EDITORIAL = re.compile(r'(?:recomendaciones/)?(?:editoriales|autores)/(?!pagina/)[^/]+/(?:pagina/\d+/)?index\.html')
+
+
+def paginas_de_autor_y_sello(outputs):
+    return {k: v for k, v in outputs.items() if PAGINA_EDITORIAL.fullmatch(k)}
 
 
 def main():
@@ -132,7 +154,7 @@ def main():
         mil = max(fila['libros'], 1) / 1000
         if fila['build_s'] / mil > PRESUPUESTOS['build_s_por_mil']:
             fallos.append(f"+{extra}: build {fila['build_s']} s ({fila['build_s'] / mil:.1f} s por mil libros)")
-        for clave in ('primera_pagina_kb', 'pagina_editorial_kb', 'hidratacion_gzip_mb'):
+        for clave in ('primera_pagina_kb', 'pagina_editorial_kb', 'indice_gzip_mb'):
             if fila[clave] > PRESUPUESTOS[clave]:
                 fallos.append(f'+{extra}: {clave} = {fila[clave]} > {PRESUPUESTOS[clave]}')
     if args.json:

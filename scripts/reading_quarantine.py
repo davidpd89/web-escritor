@@ -630,6 +630,14 @@ def retired_pages(data, root):
         n = sum(build.book_publisher_slug(b) == p.parents[2].name for b in published)
         if p.parent.name.isdigit() and int(p.parent.name) > max(1, -(-n // build.CATALOGUE_PAGE_SIZE)):
             pages.append(p.relative_to(root).as_posix())
+    # Continuaciones de autor (igual que las de sello): sobran las que pasan del último número con los libros publicados.
+    author_pages = sorted((root / 'recomendaciones/autores').glob('*/pagina/*/index.html'))
+    by_slug = {a['slug']: a['nombre'] for a in build.author_records(root)} if author_pages else {}
+    for p in author_pages:
+        name = by_slug.get(p.parents[2].name)
+        n = sum(name in (b.get('autores') or []) for b in published) if name else 0
+        if p.parent.name.isdigit() and int(p.parent.name) > build.author_page_count(n):
+            pages.append(p.relative_to(root).as_posix())
     return [p for p in pages if (root / p).exists()]
 
 
