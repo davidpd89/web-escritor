@@ -4,6 +4,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
+import yaml
+
 RAIZ = Path(__file__).resolve().parents[1]
 _spec = importlib.util.spec_from_file_location('main_qa_seleccion', RAIZ / 'scripts' / 'main_qa_seleccion.py')
 sel = importlib.util.module_from_spec(_spec)
@@ -89,8 +91,14 @@ class Inventario(unittest.TestCase):
 
     def test_inventario_real_coincide_con_los_carriles(self):
         inv = sel.suites()
-        carriles = [p.name for p in (RAIZ / '.github' / 'workflows').glob('*.yml')
-                    if "'qa-main-carril-" in p.read_text(encoding='utf-8')]
+        # Solo las que corren en push a main: desde #2754 las QA pesadas van de noche (schedule) y conservan la marca
+        # de carril sin efecto; el orquestador no debe llamarlas tras cada fusión.
+        carriles = []
+        for p in (RAIZ / '.github' / 'workflows').glob('*.yml'):
+            texto = p.read_text(encoding='utf-8')
+            on = yaml.safe_load(texto).get(True) or {}
+            if "'qa-main-carril-" in texto and isinstance(on, dict) and 'push' in on:
+                carriles.append(p.name)
         self.assertEqual(sorted(inv), sorted(carriles))
         self.assertLessEqual(len(inv), 50, 'una llamada reutilizable por QA: límite de 50 por run')
         for wf, pats in inv.items():
