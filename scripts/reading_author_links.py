@@ -77,7 +77,13 @@ def own_pages(root: Path = ROOT) -> set[str]:
 def alive(url: str, root: Path = ROOT) -> bool:
     if url.startswith(OWN_SITE):
         path = url[len(OWN_SITE):].split('#', 1)[0].split('?', 1)[0]
-        if path in own_pages(root) or (root / path / 'index.html').is_file() or (root / path).is_file():
+        if path in own_pages(root):
+            return True
+        # Lo que pinta el catálogo (recomendaciones/) se decide solo por lo que publica esta compilación, nunca por
+        # el disco: una fuente que citaba /recomendaciones/pagina/203/ salía sin enlace en el build (la página aún no
+        # existía) y con enlace en --check (ya escrita) → «Catálogo desactualizado» y carga caída (22/12, run
+        # 51129597785). La paginación cambia de contenido con cada carga: no se enlaza nunca.
+        if not path.startswith('recomendaciones/') and ((root / path / 'index.html').is_file() or (root / path).is_file()):
             return True
     entry = load(root).get(url)
     return bool(entry) and ok(entry.get('estado'))
