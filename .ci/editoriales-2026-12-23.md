@@ -48,7 +48,15 @@ crecer). No se fusionan: no hay un sello «padre» fiable al que mandarlas.
 
 ## Verificaciones
 
-RESULTADOS_TESTS
+- Comprobado en local: 59 ficheros de test relacionados (publisher_key, render_publisher/render_hub, alta de sellos,
+  cuarentena, ingesta) uno a uno, más los 4 obligatorios antes de push: verdes, salvo tres ficheros que leen el HTML
+  generado (`test_reading_catalogue_isbn_search_smoke`, `test_reading_catalogue_navigation_ux`,
+  `test-portadas-preconnect`), porque el worktree parcial no lo tiene (se copió uno viejo como plantilla). Los cubre la CI.
+- `test_relink_reanudacion` exige `--basetemp` bajo `%TEMP%`: con el tmp por defecto da PermissionError (entorno, no código).
+- `puerta_previa.py --lista`: 134 contratos (>50), no se corre en local; la cubre Actions.
+- Pendiente: CI de la PR #2735 (lanzada, no comprobada).
+- Aviso de método: `git reset --soft origin/main` dentro de un worktree es peligroso: otro trabajador hizo fetch, el
+  `origin/main` compartido avanzó y el commit se llevó 134 ficheros ajenos. Se rehízo sobre la base fija (479d5257d20).
 
 ## Pendiente / consultas a David
 
