@@ -2,21 +2,6 @@ name: Cuaderno editorial browser QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; ADR 0005: en la PR no corre, se vigila en main.
-  push:
-    # Sin rama, cada push a una rama con PR corría dos veces (push + pull_request) (r23, 02/12)
-    branches: [main]
-    paths:
-      - 'cuaderno/**'
-      - 'assets/cuaderno-index.css'
-      - 'assets/v1-editorial.css'
-      - 'assets/v1-editorial.js'
-      - 'assets/article-print.css'
-      - 'assets/article-sources.css'
-      - 'assets/article-tools.css'
-      - 'assets/article-tools.js'
-      - 'qa/cuaderno-browser.mjs'
-      - 'qa/cuaderno-index-design-browser.mjs'
-      - '.github/workflows/cuaderno-browser-qa.yml'
   workflow_dispatch:
 
 permissions:
@@ -24,17 +9,18 @@ permissions:
   contents: read
 
 concurrency:
-  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
+  # Lo lanza main-qa tras cada despliegue en verde (ADR 0004): un run activo (no se cancela) y como mucho uno
+  # pendiente, el del último despliegue; GitHub descarta los pendientes intermedios.
+  group: ${{ github.workflow }}-${{ github.event_name == 'schedule' && 'noche' || 'main' }}
+  cancel-in-progress: false
 
 jobs:
   browser-qa:
     runs-on: ubuntu-24.04
-    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # ADR 0003 fase 1e: en main (lanzadas por main-qa), como mucho 4 QA a la vez (un job por carril, el resto en cola sin
     # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
     concurrency:
-      group: ${{ github.event_name == 'push' && 'qa-main-carril-1' || format('qa-{0}-browser-qa', github.run_id) }}
+      group: ${{ github.event_name == 'workflow_dispatch' && 'qa-main-carril-1' || format('qa-{0}-browser-qa', github.run_id) }}
       queue: max
     timeout-minutes: 50
     steps:

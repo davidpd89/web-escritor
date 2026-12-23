@@ -2,25 +2,16 @@ name: Ferias archive parity QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  push:
-    branches: [main]
-    paths:
-      - 'ferias.html'
-      - 'assets/v1-ferias.css'
-      - 'sitemap.xml'
-      - 'sitemap-*.xml'
-      - 'tests/test-ferias-parity.py'
-      - 'qa/ferias-archive-browser.mjs'
-      - '.github/workflows/ferias-archive-parity-qa.yml'
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
+  # Lo lanza main-qa tras cada despliegue en verde (ADR 0004): un run activo (no se cancela) y como mucho uno
+  # pendiente, el del último despliegue; GitHub descarta los pendientes intermedios.
+  group: ${{ github.workflow }}-${{ github.event_name == 'schedule' && 'noche' || 'main' }}
+  cancel-in-progress: false
 
 jobs:
   contract:
@@ -46,10 +37,10 @@ jobs:
     needs: contract   # r23: sin contrato verde no se gasta navegador
     if: ${{ !cancelled() && needs.contract.result == 'success' }}
     runs-on: ubuntu-24.04
-    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # ADR 0003 fase 1e: en main (lanzadas por main-qa), como mucho 4 QA a la vez (un job por carril, el resto en cola sin
     # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
     concurrency:
-      group: ${{ github.event_name == 'push' && 'qa-main-carril-3' || format('qa-{0}-browser-qa', github.run_id) }}
+      group: ${{ github.event_name == 'workflow_dispatch' && 'qa-main-carril-3' || format('qa-{0}-browser-qa', github.run_id) }}
       queue: max
     timeout-minutes: 35
     steps:

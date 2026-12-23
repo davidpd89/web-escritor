@@ -1,21 +1,6 @@
 name: Accessibility baseline (Pa11y)
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - '**/*.html'
-      - 'assets/**/*.css'
-      - 'assets/**/*.js'
-      - 'assets/**/*.mjs'
-      - 'data/content-registry.json'
-      - 'data/navigation.json'
-      - 'scripts/build-*.py'
-      - 'scripts/site_shell.py'
-      - 'scripts/pa11y_urls.py'
-      - '.github/workflows/pa11y-baseline.yml'
-      - 'package.json'
-      - 'package-lock.json'
   schedule:
     # ADR 0009: auditoría completa de main fuera del camino de cada PR.
     - cron: '32 3 * * *'
@@ -49,7 +34,7 @@ jobs:
     # ADR 0003 fase 1d: en push a main el environment hace esperar al job sin ocupar runner (wait timer), y el
     # productor «Generados en main» arranca primero. En PR y a mano, un environment sin reglas.
     environment:
-      name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
+      name: ci-sin-espera  # tras el despliegue los generados ya existen (main-qa, ADR 0004)
       deployment: false
     # El sitemap completo (~1140 URL) tardaba 33 min en un solo job y con 5.160 URL (14/11) cada uno de los 4 shards
     # agotaba los 30 min. La vía completa audita las páginas sueltas y una muestra rotatoria de cada plantilla.

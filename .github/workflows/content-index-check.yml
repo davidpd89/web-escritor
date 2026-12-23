@@ -1,9 +1,8 @@
 name: Check content indexes
 
 on:
-  # ADR 0009 (23/12): QA tras fusionar. Un rojo en main lo recoge el pulso (config/pulso.json, postmerge).
-  push:
-    branches: [main]
+  # ADR 0009 (23/12): QA tras fusionar; la lanza main-qa tras cada «Deploy Pages» en verde (config/qa-main.json).
+  # Un rojo en main lo recoge el pulso (config/pulso.json, postmerge).
   schedule:
     - cron: '7 4 * * *'
   workflow_dispatch:
@@ -56,10 +55,10 @@ jobs:
     needs: [plan, esperar]
     if: ${{ !cancelled() && needs.plan.outputs.borrador != 'true' }}
     runs-on: ubuntu-latest
-    # ADR 0009 (23/12): QA tras fusionar como lighthouse-ci.yml: en push a main espera en el environment sin ocupar
-    # runner (tests/test_esperar_cache_main.py, CON_ESPERA). De noche y a mano, un environment sin reglas.
+    # ADR 0004 (corte 23/12): la lanza main-qa tras desplegar, así que no espera al productor en el environment
+    # (tests/test_esperar_cache_main.py, PESADAS_TRAS_DESPLEGAR); si la caché falta, materializar espera o construye.
     environment:
-      name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
+      name: ci-sin-espera  # tras el despliegue los generados ya existen (main-qa, ADR 0004)
       deployment: false
     # 15/12: 50 (antes 40). Sin caché: espera <=4 min al constructor en cola + construir ~15 + chequeos ~15.
     timeout-minutes: 50

@@ -2,39 +2,36 @@ name: Manecillas fragments navigation QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  push:
-    branches: [main]
-    paths:
-      - 'las-manecillas-del-recuerdo/fragmentos/index.html'
-      - 'assets/v1-fragments.css'
-      - 'assets/v1-fragments.js'
-      - 'qa/manecillas-fragments-nav.mjs'
-      - 'qa/manecillas-fragments-hash-regression.mjs'
-      - '.github/workflows/manecillas-fragments-nav-qa.yml'
   workflow_dispatch:
+    inputs:
+      base_sha:
+        description: 'SHA ya probado (lo pasa main-qa): el diff se mide desde aquí'
+        type: string
+        default: ''
 
 permissions:
   contents: read
   actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
 
 concurrency:
-  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
+  # Lo lanza main-qa tras cada despliegue en verde (ADR 0004): un run activo (no se cancela) y como mucho uno
+  # pendiente, el del último despliegue; GitHub descarta los pendientes intermedios.
+  group: ${{ github.workflow }}-${{ github.event_name == 'schedule' && 'noche' || 'main' }}
+  cancel-in-progress: false
 
 jobs:
   fragments-nav:
     runs-on: ubuntu-24.04
-    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # ADR 0003 fase 1e: en main (lanzadas por main-qa), como mucho 4 QA a la vez (un job por carril, el resto en cola sin
     # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
     concurrency:
-      group: ${{ github.event_name == 'push' && 'qa-main-carril-3' || format('qa-{0}-fragments-nav', github.run_id) }}
+      group: ${{ github.event_name == 'workflow_dispatch' && 'qa-main-carril-3' || format('qa-{0}-fragments-nav', github.run_id) }}
       queue: max
     timeout-minutes: 20
     env:
       QA_ORIGIN: http://127.0.0.1:4173
       QA_OUT: qa-artifacts
-      PR_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+      PR_BASE_SHA: ${{ github.event.pull_request.base.sha || inputs.base_sha }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7

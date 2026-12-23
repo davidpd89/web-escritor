@@ -1,21 +1,16 @@
 name: Live security headers audit
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "qa/live-security-headers.mjs"
-      - ".github/workflows/live-security-headers-audit.yml"
-      - "docs/web-improvement-ideas/M01-LIVE-SECURITY-HEADERS-2026-08-29.md"
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
+  # Lo lanza main-qa tras cada despliegue en verde (ADR 0004): un run activo (no se cancela) y como mucho uno
+  # pendiente, el del último despliegue; GitHub descarta los pendientes intermedios.
+  group: ${{ github.workflow }}-${{ github.event_name == 'schedule' && 'noche' || 'main' }}
+  cancel-in-progress: false
 
 jobs:
   live-security-headers:

@@ -159,9 +159,10 @@ class Plan(unittest.TestCase):
                 with self.subTest(suite=suite, fichero=fichero):
                     self.assertTrue(plan(suite, [fichero])['run'])
         self.assertFalse(plan('pa11y', ['docs/package.json'])['run'])
-        wf = (ROOT / '.github/workflows/pa11y-baseline.yml').read_text(encoding='utf-8')
-        self.assertIn("- 'package.json'", wf)
-        self.assertIn("- 'package-lock.json'", wf)
+        # Los paths de main viven en config/qa-main.json desde que main-qa lanza la QA tras desplegar (23/12).
+        paths = json.loads((ROOT / 'config/qa-main.json').read_text(encoding='utf-8'))['workflows']['pa11y-baseline.yml']['paths']
+        self.assertIn('package.json', paths)
+        self.assertIn('package-lock.json', paths)
 
     def test_diff_imposible_es_suite_completa(self):
         import subprocess

@@ -2,22 +2,14 @@ name: Check external links
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  push:
-    branches: [main]
-    paths:
-      - '**/*.html'
-      - 'scripts/recheck-link-timeouts.py'
-      - 'tests/test-link-timeout-recheck.py'
-      - '.linkcheck-quarantine.json'
-      - 'tests/test-link-check-budget.py'
-      - 'scripts/select-link-check-inputs.py'
-      - 'tests/test-link-input-selection.py'
-      - '.lycheeignore'
-      - '.github/workflows/broken-links.yml'
   schedule:
     - cron: '0 2 * * 1'  # Lunes, 03:00 en Madrid (CET): de madrugada
   workflow_dispatch:
     inputs:
+      base_sha:
+        description: 'SHA ya probado (lo pasa main-qa): el diff se mide desde aquí'
+        type: string
+        default: ''
       full_scan:
         description: 'Check the full site instead of changed HTML (main/schedules already check all)'
         type: boolean
@@ -28,17 +20,18 @@ permissions:
   actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
 
 concurrency:
-  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
+  # Lo lanza main-qa tras cada despliegue en verde (ADR 0004): un run activo (no se cancela) y como mucho uno
+  # pendiente, el del último despliegue; GitHub descarta los pendientes intermedios.
+  group: ${{ github.workflow }}-${{ github.event_name == 'schedule' && 'noche' || 'main' }}
+  cancel-in-progress: false
 
 jobs:
   check-links:
     runs-on: ubuntu-latest
-    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # ADR 0003 fase 1e: en main (lanzadas por main-qa), como mucho 4 QA a la vez (un job por carril, el resto en cola sin
     # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
     concurrency:
-      group: ${{ github.event_name == 'push' && 'qa-main-carril-2' || format('qa-{0}-check-links', github.run_id) }}
+      group: ${{ github.event_name == 'workflow_dispatch' && 'qa-main-carril-2' || format('qa-{0}-check-links', github.run_id) }}
       queue: max
     # La web entera (9.482 páginas el 26/11) ya no cabe en 40 min; solo la auditoría completa (programada, dispatch
     # en main o full_scan) tiene ese margen. Una PR revisa lo que cambia y conserva el límite corto.
@@ -133,7 +126,7 @@ jobs:
           RECHECK_PAUSE: '120'  # segundo repaso de externos caídos: la red del runner falla a ratos
           # 18/11: en push a main fallaba por hosts ajenos al push (000 aleatorio). Se compara con el commit anterior:
           # solo un enlace que trae el propio push es fatal. El programado semanal sigue siendo estricto.
-          PUSH_BASE: ${{ github.event_name == 'push' && github.event.before || '' }}
+          PUSH_BASE: ${{ github.event_name == 'workflow_dispatch' && inputs.base_sha || '' }}
         run: |
           base=${BASE_REF:+origin/$BASE_REF}
           case "$PUSH_BASE" in ''|0000000000000000000000000000000000000000) ;; *) git cat-file -e "$PUSH_BASE^{commit}" 2>/dev/null && base=$PUSH_BASE ;; esac

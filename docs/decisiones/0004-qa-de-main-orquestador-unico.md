@@ -88,6 +88,17 @@ final. Comparar contra el último SHA validado evita perder cobertura: si se sus
     - **Revisión completa garantizada.** `queue: single` puede reemplazar un cron pendiente por un push: el selector
       fuerza todas las suites si no hay certificado completo en 24 h. Un dispatch parcial nunca certifica.
     - Primero un piloto con 4 suites (Playwright, Lighthouse, una con dos jobs y una con diff) antes de las 44.
+  - **P1b hecho por el camino corto (23/12/2026, decisión de David).** El despliegue se quedaba sin runner: Deploy
+    Pages de 07:54 UTC seguía «queued» a las 08:35 detrás de pa11y ×4, reflow ×4, lighthouse, recommendations… del
+    mismo push. Ninguna QA que prueba la web escucha ya `push`; `main-qa.yml` corre tras cada «Deploy Pages» en verde
+    de main (`workflow_run`, rama main) y las lanza por `workflow_dispatch`. Inventario y `paths` en
+    `config/qa-main.json` (la lista de GitHub ya no puede ser la fuente: `workflow_run` no admite `paths`). Base del
+    diff por QA = SHA de su último run no cancelado (no hace falta certificado: cada QA deja su propio veredicto en
+    main, que vigilan el autorreparador y el pulso); `cada_horas` limita las pesadas (reflow, pa11y, lighthouse 4 h;
+    recommendations 3 h) y lo aplazado lo cubre el siguiente despliegue tras la ventana o el programado. Las que
+    medían su diff con `github.event.before` reciben `inputs.base_sha`. Siguen en `push`: deploy-pages, generados,
+    main-contratos, CodeQL, bypass y los checks offline (lint, ortografía, contratos de datos). Los carriles siguen
+    en cada QA (`github.event_name == 'workflow_dispatch'`). Primero se despliega; después se prueba lo desplegado.
 - **P2: medir y congelar.** 14 días o 150 fusiones sin tocar parámetros salvo fallo funcional:
 
   | Indicador | Objetivo |

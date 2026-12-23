@@ -34,11 +34,12 @@
     }
   },
   "postmerge": {
-    "_doc": "QA pesada: en main (push, coalescente: un run activo y como mucho uno pendiente, el último commit) y de noche. Un rojo en main lo recoge la autorreparación (scripts/main_verde.py) y el pulso.",
+    "_doc": "QA pesada: no escucha push. La lanza main-qa.yml tras cada «Deploy Pages» en verde de main si cambia lo suyo y como mucho cada `cada_horas` (config/qa-main.json; ADR 0004, corte del 23/12): coalescente (un run activo y como mucho uno pendiente) y de noche. Un rojo en main lo recoge la autorreparación (scripts/main_verde.py) y el pulso.",
     "workflows": [
       "content-index-check.yml",
       "lighthouse-ci.yml",
       "pa11y-baseline.yml",
+      "recommendations-browser-qa.yml",
       "sitewide-reflow-qa.yml",
       "visual-regression-qa.yml"
     ],

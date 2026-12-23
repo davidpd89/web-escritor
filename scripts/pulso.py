@@ -12,7 +12,8 @@ no el código de salida:
   pasada esa hora: el envío diario de Telegram avisaba a las 30 h y el 05/12 nadie se enteró hasta la tarde).
 - `main_rojo`: el último veredicto de algún workflow en main es un fallo (cancelados y saltados no cuentan; `ignorar`
   excluye por nombre). Los QA que solo corren tras fusionar dejaron main en rojo horas sin aviso (09/12).
-- `racha_main`: un workflow con `minimo` (2) o más fallos seguidos en main por push o schedule (16 rojos de
+- `racha_main`: un workflow con `minimo` (2) o más fallos seguidos en main (push, schedule o lanzado por main-qa
+  tras desplegar: workflow_dispatch/workflow_run) (16 rojos de
   recommendations-browser-qa y 37 de reading-failure-resilience pasaron sin aviso: el último veredicto ya lo daba
   `main_rojo`, pero nadie contaba la racha).
 - `pr_dirty`: PR abierta (no borrador) en DIRTY en dos vueltas seguidas del pulso: se avisa con número y rama.
@@ -230,12 +231,12 @@ def chequear_main_rojo(c, t, runs=None):
 
 
 def chequear_racha_main(c, t, runs=None):
-    """Avisa si algún workflow lleva `minimo` fallos seguidos en main (por push o schedule): (bien, texto)."""
+    """Avisa si algún workflow lleva `minimo` fallos seguidos en main (push, schedule o lanzado tras desplegar)."""
     try:
         lista = (runs or runs_main)(c.get('repo', 'davidpd89/web-escritor'), c.get('ventana', 300))
     except RuntimeError as e:
         return None, f'gh no responde: {e}'
-    eventos = set(c.get('eventos', ['push', 'schedule']))
+    eventos = set(c.get('eventos', ['push', 'schedule', 'workflow_dispatch', 'workflow_run']))
     por = {}
     for run in sorted(lista, key=lambda r: r['createdAt'], reverse=True):
         if run.get('conclusion') in VEREDICTOS and run.get('event', 'push') in eventos:

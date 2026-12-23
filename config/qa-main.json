@@ -1,0 +1,1120 @@
+{
+ "_doc": "QA de main que prueba la web (ADR 0004, corte del 23/12/2026). Ninguna escucha push: main-qa.yml corre tras cada «Deploy Pages» en verde de main y lanza (workflow_dispatch) las que tienen un fichero de `paths` cambiado desde el SHA de su último run no cancelado. `cada_horas`: como mucho un run cada N horas (las pesadas); lo aplazado lo recoge el siguiente despliegue tras la ventana o el programado. Semántica de `paths` = la de GitHub (scripts/main_qa_seleccion.py).",
+ "workflows": {
+  "a11y-regressions-browser-qa.yml": {
+   "paths": [
+    "accesibilidad/index.html",
+    "al-otro-lado/index.html",
+    "assets/al-otro-lado.css",
+    "assets/newsletter-popup.js",
+    "assets/newsletter-popup.css",
+    "assets/v1-tokens.css",
+    "assets/v1-tools.css",
+    "assets/mapa-personajes.css",
+    "assets/jsonld-escritores.css",
+    "assets/objeto-heredado.css",
+    "assets/v1-accessibility-statement.css",
+    "qa/accesibilidad-computed-contrast.mjs",
+    "qa/accesibilidad-fixture.mjs",
+    "qa/errores-progresivo-browser-fixture.mjs",
+    "qa/microstory-offline-harness.mjs",
+    "qa/microstory-print-contract.mjs",
+    "qa/tool-print-contract.mjs",
+    "clubes-de-lectura/preparar-sesion/index.html",
+    "recursos/ficha-historia-objeto-heredado/index.html",
+    "assets/club-session-builder.css",
+    "qa/newsletter-popup-invalid-email-browser.mjs",
+    "qa/mobile-form-typography-browser.mjs",
+    ".github/workflows/a11y-regressions-browser-qa.yml"
+   ]
+  },
+  "analytics-hostname-allowlist-qa.yml": {
+   "paths": [
+    "script.js",
+    "asistente/index.html",
+    "data/third-party-integrations.json",
+    "scripts/check-third-party-integrations.py",
+    "tests/test-third-party-integrations.py",
+    "qa/analytics-hostname-allowlist-browser.mjs",
+    ".github/workflows/analytics-hostname-allowlist-qa.yml"
+   ]
+  },
+  "assistant-copy-qa.yml": {
+   "paths": [
+    "asistente/**",
+    "assets/assistant.js",
+    "assets/assistant-copy.js",
+    "scripts/check-assistant-copy.py",
+    "qa/assistant-copy-browser.mjs",
+    ".github/workflows/assistant-copy-qa.yml"
+   ]
+  },
+  "assistant-hardening-qa.yml": {
+   "paths": [
+    "asistente/**",
+    "assets/assistant*",
+    "data/assistant-source-registry.json",
+    "cloudflare-worker-assistant.js",
+    "migrations/assistant-quota.sql",
+    "scripts/build-assistant-source-registry.mjs",
+    "scripts/test-assistant-index-parity.mjs",
+    "scripts/check-assistant-contract.py",
+    "tests/test-assistant-*.mjs",
+    "tests/test-assistant-contract.py",
+    "qa/assistant-browser.mjs",
+    "qa/assistant-widget-navigation-browser.mjs",
+    "qa/assistant-recommendation-benchmark.mjs",
+    "scripts/build-pagefind-index.py",
+    "tests/test-build-pagefind-index.py",
+    "qa/pagefind-search-browser.mjs",
+    "pagefind/**",
+    "data/content-registry.json",
+    ".github/workflows/assistant-hardening-qa.yml"
+   ]
+  },
+  "atlas-catalogue-qa.yml": {
+   "paths": [
+    "atlas-literario/**",
+    "data/atlas/**",
+    "assets/atlas-catalogue.js",
+    "assets/v1-atlas.css",
+    "scripts/build-atlas-pages.py",
+    "qa/atlas-catalogue-browser.mjs",
+    ".github/workflows/atlas-catalogue-qa.yml"
+   ]
+  },
+  "autor-browser-qa.yml": {
+   "paths": [
+    "autor.html",
+    "assets/v1-identity.css",
+    "assets/autor-identity.css",
+    "qa/autor-design-browser.mjs",
+    ".github/workflows/autor-browser-qa.yml"
+   ]
+  },
+  "broken-links.yml": {
+   "paths": [
+    "**/*.html",
+    "scripts/recheck-link-timeouts.py",
+    "tests/test-link-timeout-recheck.py",
+    ".linkcheck-quarantine.json",
+    "tests/test-link-check-budget.py",
+    "scripts/select-link-check-inputs.py",
+    "tests/test-link-input-selection.py",
+    ".lycheeignore",
+    ".github/workflows/broken-links.yml"
+   ]
+  },
+  "carcasa-publica-qa.yml": {
+   "paths": [
+    "**",
+    "!assets/page-order.generated.js",
+    "!assets/reading-market.json",
+    "!assets/reading-covers/isbn-*.webp",
+    "!assets/reading-audio/*.mp3",
+    "!assets/pinterest/feeds/*.xml",
+    "!data/reading-catalogue.json",
+    "!data/reading-catalogue/*.json",
+    "!data/reading-catalogue/libros/*.json",
+    "!data/reading-authors.json",
+    "!data/reading-publishers.json",
+    "!data/reading-intake-state.json",
+    "!data/reading-covers-store.json",
+    "!data/reading-author-links.json",
+    "!data/reading-authors-wikidata.json",
+    "!data/reading-amazon-audit.json",
+    "!data/reading-classification-gpt.json",
+    "!data/reading-classification-verdicts.json",
+    "!data/reading-pinterest-state.json",
+    "!data/reading-quarantine.json",
+    "!data/reading-works.json",
+    "!data/reading-texts/*.json",
+    "!data/reading-author-texts/*.json",
+    "!data/reading-publisher-texts/*.json",
+    "!data/content-registry.json",
+    "!data/site-human-stats.generated.html",
+    "!data/site-human-stats.generated.json",
+    "!autor.html",
+    "!recomendaciones/index.html",
+    "!recomendaciones/autores/index.html",
+    "!recomendaciones/editoriales/index.html",
+    "!recomendaciones/libros/*/index.html",
+    "!recomendaciones/pagina/*/index.html",
+    "!recomendaciones/autores/*/index.html",
+    "!recomendaciones/autores/pagina/*/index.html",
+    "!recomendaciones/editoriales/*/index.html",
+    "!recomendaciones/editoriales/*/pagina/*/index.html",
+    "!recomendaciones/generos/index.html",
+    "!recomendaciones/generos/*/index.html",
+    "!recomendaciones/generos/*/feed.xml",
+    "!recomendaciones/novedades.xml",
+    "!recomendaciones/novedades-de-la-semana/index.html",
+    "!recomendaciones/proximos-lanzamientos.ics",
+    "!recomendaciones/llms.txt",
+    "!recomendaciones/llms/*.txt",
+    "!recomendaciones/ofertas.json",
+    "!recomendaciones/ofertas-estado.json",
+    "!editoriales/*/index.html",
+    "!editoriales-sitemap.xml",
+    "!editoriales/index.html",
+    "!editoriales/editoriales-data.json",
+    "!metodologia-editorial/index.html",
+    "!mapa-del-sitio/index.html",
+    "!sitemap.xml",
+    "!sitemap-*.xml",
+    "!pagefind/**",
+    "!.github/**",
+    "!.ci/**",
+    "!docs/**",
+    "!scripts/**",
+    "!tests/**",
+    ".github/workflows/carcasa-publica-qa.yml",
+    "scripts/arbol_publicado.py",
+    "scripts/build-site-shell.py",
+    "scripts/check-analytics-taxonomy.py",
+    "scripts/check-runtime-scoping.py",
+    "tests/test-check-runtime-scoping.py"
+   ]
+  },
+  "content-index-check.yml": {
+   "paths": [
+    "**"
+   ],
+   "cada_horas": 2
+  },
+  "content-parity-manecillas.yml": {
+   "paths": [
+    "libros/index.html",
+    "las-manecillas-del-recuerdo/**",
+    "assets/manecillas-*",
+    "assets/v1-book.css",
+    "assets/v1-fragments.css",
+    "assets/v1-fragments.js",
+    "qa/content-parity-manecillas.mjs",
+    "docs/CONTENT-PARITY-MANECILLAS-V1.md",
+    ".github/workflows/content-parity-manecillas.yml"
+   ]
+  },
+  "convocatorias-browser-qa.yml": {
+   "paths": [
+    "convocatorias-escritores/**",
+    "assets/radar-convocatorias.css",
+    "assets/radar-convocatorias.js",
+    "assets/v1-tools.css",
+    "scripts/build-radar-opportunities.py",
+    "data/radar-opportunities.json",
+    "qa/convocatorias-design-browser.mjs",
+    "qa/pro-resources-browser.mjs",
+    ".github/workflows/convocatorias-browser-qa.yml"
+   ]
+  },
+  "cross-engine-smoke.yml": {
+   "paths": [
+    "**/*.html",
+    "assets/**",
+    "script.js",
+    "qa/cross-engine-smoke.mjs",
+    "qa/books-index-cross-engine.mjs",
+    "qa/manecillas-cross-engine.mjs",
+    "qa/samuel-design-cross-engine.mjs",
+    "docs/compatibilidad-cross-browser.md",
+    ".github/workflows/cross-engine-smoke.yml",
+    "!assets/page-order.generated.js",
+    "!assets/reading-market.json",
+    "!assets/reading-covers/isbn-*.webp",
+    "!assets/reading-audio/*.mp3",
+    "!assets/pinterest/feeds/*.xml",
+    "!data/reading-catalogue.json",
+    "!data/reading-catalogue/*.json",
+    "!data/reading-catalogue/libros/*.json",
+    "!data/reading-authors.json",
+    "!data/reading-publishers.json",
+    "!data/reading-intake-state.json",
+    "!data/reading-covers-store.json",
+    "!data/reading-author-links.json",
+    "!data/reading-authors-wikidata.json",
+    "!data/reading-amazon-audit.json",
+    "!data/reading-classification-gpt.json",
+    "!data/reading-classification-verdicts.json",
+    "!data/reading-pinterest-state.json",
+    "!data/reading-quarantine.json",
+    "!data/reading-works.json",
+    "!data/reading-texts/*.json",
+    "!data/reading-author-texts/*.json",
+    "!data/reading-publisher-texts/*.json",
+    "!data/content-registry.json",
+    "!data/site-human-stats.generated.html",
+    "!data/site-human-stats.generated.json",
+    "!autor.html",
+    "!recomendaciones/index.html",
+    "!recomendaciones/autores/index.html",
+    "!recomendaciones/editoriales/index.html",
+    "!recomendaciones/libros/*/index.html",
+    "!recomendaciones/pagina/*/index.html",
+    "!recomendaciones/autores/*/index.html",
+    "!recomendaciones/autores/pagina/*/index.html",
+    "!recomendaciones/editoriales/*/index.html",
+    "!recomendaciones/editoriales/*/pagina/*/index.html",
+    "!recomendaciones/generos/index.html",
+    "!recomendaciones/generos/*/index.html",
+    "!recomendaciones/generos/*/feed.xml",
+    "!recomendaciones/novedades.xml",
+    "!recomendaciones/novedades-de-la-semana/index.html",
+    "!recomendaciones/proximos-lanzamientos.ics",
+    "!recomendaciones/llms.txt",
+    "!recomendaciones/llms/*.txt",
+    "!recomendaciones/ofertas.json",
+    "!recomendaciones/ofertas-estado.json",
+    "!editoriales/*/index.html",
+    "!editoriales-sitemap.xml",
+    "!editoriales/index.html",
+    "!editoriales/editoriales-data.json",
+    "!metodologia-editorial/index.html",
+    "!mapa-del-sitio/index.html",
+    "!sitemap.xml",
+    "!sitemap-*.xml",
+    "!pagefind/**"
+   ]
+  },
+  "cuaderno-browser-qa.yml": {
+   "paths": [
+    "cuaderno/**",
+    "assets/cuaderno-index.css",
+    "assets/v1-editorial.css",
+    "assets/v1-editorial.js",
+    "assets/article-print.css",
+    "assets/article-sources.css",
+    "assets/article-tools.css",
+    "assets/article-tools.js",
+    "qa/cuaderno-browser.mjs",
+    "qa/cuaderno-index-design-browser.mjs",
+    ".github/workflows/cuaderno-browser-qa.yml"
+   ]
+  },
+  "cuaderno-topics-browser-qa.yml": {
+   "paths": [
+    "cuaderno/temas/**",
+    "assets/v1-cuaderno-topics.css",
+    "scripts/build-topic-collections.py",
+    "data/topic-collections.json",
+    "qa/cuaderno-topics-browser.mjs",
+    ".github/workflows/cuaderno-topics-browser-qa.yml"
+   ]
+  },
+  "design-evidence-hardening.yml": {
+   "paths": [
+    "autor.html",
+    "eventos.html",
+    "prensa.html",
+    "assets/v1-identity.css",
+    "assets/v1-events.css",
+    "assets/v1-press.css",
+    "qa/autor-design-browser.mjs",
+    "qa/eventos-design-browser.mjs",
+    "qa/prensa-design-browser.mjs",
+    "qa/design-evidence-hardening.mjs",
+    ".github/workflows/design-evidence-hardening.yml"
+   ]
+  },
+  "editorial-facts-check.yml": {
+   "paths": [
+    "index.html",
+    "autor.html",
+    "libros/**",
+    "las-manecillas-del-recuerdo/**",
+    "prensa.html",
+    "premios.html",
+    "eventos.html",
+    "ferias.html",
+    "ai/**",
+    "llms*.txt",
+    "humans.txt",
+    "press-kit/**",
+    "manifest.json",
+    "editorial-facts.json",
+    "scripts/check-editorial-facts.py"
+   ]
+  },
+  "editoriales-browser-qa.yml": {
+   "paths": [
+    "editoriales/**",
+    "assets/editoriales.css",
+    "assets/editoriales.js",
+    "assets/radar-convocatorias.css",
+    "assets/radar-convocatorias.js",
+    "convocatorias-escritores/**",
+    "data/genre-families.json",
+    "scripts/genre_families.py",
+    "scripts/build-radar-opportunities.py",
+    "qa/writer-resources-genre-families.mjs",
+    "qa/data-radar-pairwise-filters.mjs",
+    "assets/v1-tools.css",
+    "scripts/build-editoriales.py",
+    "qa/editoriales-index-design-browser.mjs",
+    ".github/workflows/editoriales-browser-qa.yml"
+   ]
+  },
+  "eventos-browser-qa.yml": {
+   "paths": [
+    "eventos.html",
+    "assets/v1-families.css",
+    "assets/v1-identity.css",
+    "assets/v1-events.css",
+    "qa/identity-public-browser.mjs",
+    "qa/eventos-design-browser.mjs",
+    ".github/workflows/eventos-browser-qa.yml"
+   ]
+  },
+  "explore-territories-qa.yml": {
+   "paths": [
+    "data/navigation.json",
+    "scripts/build-site-shell.py",
+    "scripts/check-navigation-coverage.py",
+    "qa/explore-territories-browser.mjs",
+    "assets/v1-shell.js",
+    "tests/test-check-navigation-coverage-territories.py",
+    ".github/workflows/explore-territories-qa.yml"
+   ]
+  },
+  "ferias-archive-parity-qa.yml": {
+   "paths": [
+    "ferias.html",
+    "assets/v1-ferias.css",
+    "sitemap.xml",
+    "sitemap-*.xml",
+    "tests/test-ferias-parity.py",
+    "qa/ferias-archive-browser.mjs",
+    ".github/workflows/ferias-archive-parity-qa.yml"
+   ]
+  },
+  "ferias-browser-qa.yml": {
+   "paths": [
+    "ferias.html",
+    "assets/v1-families.css",
+    "assets/v1-ferias.css",
+    "qa/ferias-design-browser.mjs",
+    ".github/workflows/ferias-browser-qa.yml"
+   ]
+  },
+  "findability-browser-qa.yml": {
+   "paths": [
+    "empieza-aqui/**",
+    "mapa-del-sitio/**",
+    "404.html",
+    "assets/v1-findability.css",
+    "data/content-registry.json",
+    "data/navigation.json",
+    "qa/findability-*.mjs",
+    "qa/text-spacing-findability.css",
+    ".github/workflows/findability-browser-qa.yml"
+   ]
+  },
+  "global-discoverability-closure-qa.yml": {
+   "paths": [
+    "mapa-del-sitio/**",
+    "404.html",
+    "assets/v1-shell.css",
+    "assets/v1-shell.js",
+    "data/content-registry.json",
+    "data/navigation.json",
+    "data/ux-feature-retention.json",
+    "data/surprise-content.json",
+    "sitemap.xml",
+    "sitemap-*.xml",
+    "robots.txt",
+    "llms.txt",
+    "llms-full.txt",
+    "ai/**",
+    "humans.txt",
+    "manifest.json",
+    "service-worker.js",
+    "offline.html",
+    "scripts/build-sitemap.py",
+    "scripts/check-internal-graph.py",
+    "scripts/check-global-discoverability.py",
+    "scripts/build-public-dist.py",
+    "tests/test-pwa-api-bypass.mjs",
+    "tests/test-staging-publication-gate.py",
+    "qa/global-discoverability-browser.mjs",
+    ".github/workflows/global-discoverability-closure-qa.yml"
+   ]
+  },
+  "home-editorial-fallback-qa.yml": {
+   "paths": [
+    "index.html",
+    "assets/v1-shell.js",
+    "assets/v1-home-editorial-v3.js",
+    "assets/editorial-public-facts.mjs",
+    "qa/home-editorial-fallback-recovery.mjs",
+    ".github/workflows/home-editorial-fallback-qa.yml"
+   ]
+  },
+  "home-map-interaction-qa.yml": {
+   "paths": [
+    "index.html",
+    "assets/v1-home.css",
+    "qa/home-map-interaction.mjs",
+    ".github/workflows/home-map-interaction-qa.yml"
+   ]
+  },
+  "identity-public-browser-qa.yml": {
+   "paths": [
+    "autor.html",
+    "prensa.html",
+    "premios.html",
+    "eventos.html",
+    "assets/v1-identity.css",
+    "assets/v1-awards.css",
+    "tests/test-awards-evidence.py",
+    "qa/identity-public-browser.mjs",
+    "qa/awards-evidence-browser.mjs",
+    ".github/workflows/identity-public-browser-qa.yml"
+   ]
+  },
+  "image-format-ladder-qa.yml": {
+   "paths": [
+    "data/image-format-ladder.json",
+    "scripts/build-image-format-ladder.py",
+    "scripts/check-image-format-ladder.py",
+    "scripts/requirements.in",
+    "scripts/requirements.txt",
+    "tests/test-check-image-format-ladder.py",
+    "assets/portada-las-manecillas-del-recuerdo-*",
+    "index.html",
+    "las-manecillas-del-recuerdo/**",
+    "libros/index.html",
+    ".github/workflows/image-format-ladder-qa.yml"
+   ]
+  },
+  "lighthouse-ci.yml": {
+   "paths": [
+    "**/*.html",
+    "assets/**/*.css",
+    "assets/**/*.js",
+    "assets/**/*.mjs",
+    "data/content-registry.json",
+    "data/navigation.json",
+    "scripts/build-*.py",
+    "scripts/site_shell.py",
+    "lighthouserc.json",
+    ".lighthouserc*.json",
+    "package.json",
+    "package-lock.json",
+    ".github/workflows/lighthouse-ci.yml"
+   ],
+   "cada_horas": 4
+  },
+  "live-compression-origin-audit.yml": {
+   "paths": [
+    "qa/live-compression-origin.mjs",
+    ".github/workflows/live-compression-origin-audit.yml",
+    "docs/web-improvement-ideas/E07-PRODUCTION-REVALIDATION-2026-08-30.md"
+   ]
+  },
+  "live-security-headers-audit.yml": {
+   "paths": [
+    "qa/live-security-headers.mjs",
+    ".github/workflows/live-security-headers-audit.yml",
+    "docs/web-improvement-ideas/M01-LIVE-SECURITY-HEADERS-2026-08-29.md"
+   ]
+  },
+  "machine-authority-check.yml": {
+   "paths": [
+    "ai/**",
+    "assets/v1-ai-authority.css",
+    "llms.txt",
+    "llms-full.txt",
+    "press-kit/*.json",
+    "robots.txt",
+    "editorial-facts.json",
+    "sitemap.xml",
+    "sitemap-*.xml",
+    "data/ai-discoverability-benchmark.json",
+    "tests/test-ai-discoverability-benchmark.py",
+    "tests/test-machine-authority.py",
+    "qa/machine-authority-browser.mjs",
+    "tests/fixtures/machine-authority-drift-before.json",
+    ".github/workflows/machine-authority-check.yml"
+   ]
+  },
+  "manecillas-buy-cta-qa.yml": {
+   "paths": [
+    "las-manecillas-del-recuerdo/**",
+    "assets/v1-home-editorial-v3.js",
+    "assets/v1-shell.js",
+    "script.js",
+    "editorial-facts.json",
+    "qa/manecillas-buy-cta-contract.mjs",
+    ".github/workflows/manecillas-buy-cta-qa.yml"
+   ]
+  },
+  "manecillas-fragments-nav-qa.yml": {
+   "paths": [
+    "las-manecillas-del-recuerdo/fragmentos/index.html",
+    "assets/v1-fragments.css",
+    "assets/v1-fragments.js",
+    "qa/manecillas-fragments-nav.mjs",
+    "qa/manecillas-fragments-hash-regression.mjs",
+    ".github/workflows/manecillas-fragments-nav-qa.yml"
+   ]
+  },
+  "manecillas-funnel-qa.yml": {
+   "paths": [
+    "las-manecillas-del-recuerdo/**",
+    "assets/manecillas-funnel.js",
+    "script.js",
+    "qa/manecillas-funnel-browser.mjs",
+    ".github/workflows/manecillas-funnel-qa.yml"
+   ]
+  },
+  "metodologia-editorial-browser-qa.yml": {
+   "paths": [
+    "metodologia-editorial/**",
+    "assets/editoriales.css",
+    "assets/metodologia-editorial.css",
+    "assets/v1-tools.css",
+    "qa/metodologia-editorial-design-browser.mjs",
+    ".github/workflows/metodologia-editorial-browser-qa.yml"
+   ]
+  },
+  "navigation-menus-qa.yml": {
+   "paths": [
+    "data/navigation.json",
+    "data/content-registry.json",
+    "scripts/build-site-shell.py",
+    "scripts/build-section-context-nav.py",
+    "assets/v1-shell.js",
+    "assets/v1-shell-base.css",
+    "assets/v1-shell-lrb-v2.css",
+    "assets/v1-shell.css",
+    "assets/v1-editorial-interior-v4.js",
+    "assets/v1-editorial-interior-v4.css",
+    "qa/navigation-menus-multidevice.mjs",
+    ".github/workflows/navigation-menus-qa.yml"
+   ]
+  },
+  "navigation-roundtrip-audit.yml": {
+   "paths": [
+    "data/navigation.json",
+    "data/content-registry.json",
+    "assets/v1-shell.js",
+    "recomendaciones/**",
+    "qa/reading-navigation-roundtrips.mjs",
+    ".github/workflows/navigation-roundtrip-audit.yml"
+   ]
+  },
+  "newsletter-consent-qa.yml": {
+   "paths": [
+    "script.js",
+    "assets/v1-shell.js",
+    "assets/newsletter-popup.js",
+    "assets/newsletter-popup.css",
+    "scripts/build-site-shell.py",
+    "index.html",
+    "fragmento/**",
+    "las-manecillas-del-recuerdo/**",
+    "cuaderno/**",
+    "privacidad.html",
+    "tests/test-newsletter-client-contract.mjs",
+    "qa/newsletter-consent-browser.mjs",
+    "qa/newsletter-popup-success-browser.mjs",
+    ".github/workflows/newsletter-consent-qa.yml"
+   ]
+  },
+  "pa11y-baseline.yml": {
+   "paths": [
+    "**/*.html",
+    "assets/**/*.css",
+    "assets/**/*.js",
+    "assets/**/*.mjs",
+    "data/content-registry.json",
+    "data/navigation.json",
+    "scripts/build-*.py",
+    "scripts/site_shell.py",
+    "scripts/pa11y_urls.py",
+    ".github/workflows/pa11y-baseline.yml",
+    "package.json",
+    "package-lock.json"
+   ],
+   "cada_horas": 4
+  },
+  "performance-budget-qa.yml": {
+   "paths": [
+    "assets/**",
+    "data/performance-budgets.json",
+    "scripts/check-performance-budgets.py",
+    "tests/test-performance-budgets.py",
+    ".github/workflows/performance-budget-qa.yml"
+   ]
+  },
+  "premios-browser-qa.yml": {
+   "paths": [
+    "premios.html",
+    "assets/v1-awards.css",
+    "assets/v1-identity.css",
+    "tests/test-awards-evidence.py",
+    "qa/identity-public-browser.mjs",
+    "qa/awards-evidence-browser.mjs",
+    "qa/premios-design-browser.mjs",
+    ".github/workflows/premios-browser-qa.yml"
+   ]
+  },
+  "prensa-browser-qa.yml": {
+   "paths": [
+    "prensa.html",
+    "assets/v1-families.css",
+    "assets/v1-identity.css",
+    "assets/v1-press.css",
+    "qa/identity-public-browser.mjs",
+    "qa/prensa-design-browser.mjs",
+    ".github/workflows/prensa-browser-qa.yml"
+   ]
+  },
+  "privacy-legal-browser-qa.yml": {
+   "paths": [
+    "privacidad.html",
+    "aviso-legal.html",
+    "assets/v1-legal.css",
+    "qa/privacy-contract-browser.mjs",
+    "qa/newsletter-worker-contract.mjs",
+    ".github/workflows/privacy-legal-browser-qa.yml",
+    "script.js",
+    "cloudflare-worker-subscribe.js",
+    "assets/assistant.js",
+    "asistente/**",
+    "lectores-beta/**",
+    "qa/lectores-beta-browser.mjs",
+    "scripts/check-no-stale-contact-email.py"
+   ]
+  },
+  "pro-resources-qa.yml": {
+   "paths": [
+    "data/editoriales.json",
+    "data/radar-opportunities.json",
+    "data/radar-sources.json",
+    "editoriales/**",
+    "convocatorias-escritores/**",
+    "assets/editoriales.css",
+    "assets/editoriales.js",
+    "assets/radar-convocatorias.css",
+    "assets/radar-convocatorias.js",
+    "scripts/build-editoriales.py",
+    "scripts/build-radar-opportunities.py",
+    "scripts/check-professional-resources.py",
+    "tests/test-editoriales-builder-parity-v1.py",
+    "tests/test-editorial-date-consistency.py",
+    "scripts/check-radar-clock-current.py",
+    "tests/test-radar-clock-current.py",
+    "scripts/site_clock.py",
+    "tests/test-site-clock.py",
+    "tests/test-radar-refresh-schedule.py",
+    ".github/workflows/radar-clock-refresh.yml",
+    "tests/test-radar-dates.mjs",
+    "qa/radar-live-clock-contract.mjs",
+    "qa/pro-resources-browser.mjs",
+    "lighthouserc-pro-resources.json",
+    ".github/workflows/pro-resources-qa.yml"
+   ]
+  },
+  "production-smoke-monitor.yml": {
+   "paths": [
+    "tests/test-staging-smoke.mjs",
+    ".github/workflows/production-smoke-monitor.yml"
+   ]
+  },
+  "public-time-semantics-qa.yml": {
+   "paths": [
+    "**/*.html",
+    "data/content-registry.json",
+    "scripts/check-public-time-semantics.py",
+    ".github/workflows/public-time-semantics-qa.yml"
+   ]
+  },
+  "pwa-offline-qa.yml": {
+   "paths": [
+    "service-worker.js",
+    "offline.html",
+    "manifest.json",
+    "assets/icon-*.png",
+    "assets/fonts/is-normal-400-latin.woff2",
+    "assets/fonts/mr-normal-400-700-latin.woff2",
+    "qa/pwa-offline.mjs",
+    "qa/pwa-cache-freshness-contract.mjs",
+    "qa/pwa-shortcuts-contract.mjs",
+    ".github/workflows/pwa-offline-qa.yml"
+   ]
+  },
+  "reading-failure-resilience.yml": {
+   "paths": [
+    "assets/reading-catalogue.*",
+    "assets/reading-market.json",
+    "recomendaciones/**",
+    "data/reading-catalogue.json",
+    "data/reading-catalogue/*.json",
+    "data/reading-catalogue/libros/*.json",
+    "qa/reading-failure-resilience-browser.mjs",
+    ".github/workflows/reading-failure-resilience.yml"
+   ]
+  },
+  "recommendations-browser-qa.yml": {
+   "paths": [
+    "recomendaciones/**",
+    "assets/v1-recommendations.css",
+    "assets/reading-catalogue.*",
+    "assets/guia-web.js",
+    "assets/guia-web.css",
+    "index.html",
+    "assets/v1-portal.*",
+    "data/reading-catalogue.json",
+    "data/reading-catalogue/*.json",
+    "data/reading-catalogue/libros/*.json",
+    "scripts/build-reading-catalogue.py",
+    "scripts/templates/reading-catalogue.html.tmpl",
+    "tests/test-reading-catalogue.py",
+    "qa/reading-catalogue-browser.mjs",
+    "qa/reading-catalogue-script-failure-smoke.mjs",
+    "qa/reading-commerce-browser.mjs",
+    "qa/catalogue-ratings-trust.mjs",
+    "qa/reading-type-selector-browser.mjs",
+    "qa/reading-catalogue-v2-browser.mjs",
+    "qa/catalogue-mobile-discovery.mjs",
+    "qa/catalogue-pagination-shareable-url.mjs",
+    "qa/catalogue-device-matrix.mjs",
+    "qa/catalogue-facet-count-parity.mjs",
+    "qa/catalogue-sequence-fuzz.mjs",
+    "qa/catalogue-facet-count-dependent.mjs",
+    "qa/catalogue-filter-matrix.mjs",
+    "qa/catalogue-filter-interaction-matrix.mjs",
+    "qa/catalogue-filter-parity.mjs",
+    "qa/catalogue-filter-reference.mjs",
+    "qa/catalogue-random-walk.mjs",
+    "qa/catalogue-user-profiles.mjs",
+    "qa/reading-upcoming-browser.mjs",
+    "qa/guia-web-browser.mjs",
+    "qa/reading-novedades-browser.mjs",
+    "qa/reading-intake-browser.mjs",
+    "tests/test_reading_catalogue_isbn_search_smoke.py",
+    "qa/build-reading-scale-fixture.py",
+    "assets/reading-market.json",
+    "data/reading-authors.json",
+    "qa/recommendations-browser.mjs",
+    ".github/workflows/recommendations-browser-qa.yml"
+   ],
+   "cada_horas": 3
+  },
+  "samuel-ecosystem-browser-qa.yml": {
+   "paths": [
+    "libros/samuel-entre-mundos/**",
+    "fragmento/**",
+    "universo/noveris/**",
+    "clubes-de-lectura/samuel-entre-mundos/**",
+    "assets/v1-samuel.css",
+    "assets/fragmento.css",
+    "assets/samuel-quiz.js",
+    "assets/samuel-buy-modal.js",
+    "assets/samuel-buy-modal.css",
+    "assets/noveris.css",
+    "assets/clubes-samuel.css",
+    "tests/test-samuel-ecosystem-parity.py",
+    "qa/samuel-book-fragment-browser.mjs",
+    "qa/samuel-ecosystem-browser.mjs",
+    "qa/samuel-design-browser.mjs",
+    "qa/samuel-design-cross-engine.mjs",
+    "qa/samuel-ecosystem-text-resilience.css",
+    "qa/samuel-ecosystem-lighthouserc.json",
+    ".github/workflows/samuel-ecosystem-browser-qa.yml"
+   ]
+  },
+  "section-context-parity-qa.yml": {
+   "paths": [
+    "assets/v1-editorial-interior-v4.js",
+    "assets/v1-editorial-interior-v4.css",
+    "libros/samuel-entre-mundos/index.html",
+    "recomendaciones/magia-con-coste/index.html",
+    "recomendaciones/portal-fantasy-espanol/index.html",
+    "universo/noveris/index.html",
+    "clubes-de-lectura/samuel-entre-mundos/index.html",
+    "qa/section-context-parity.mjs",
+    "scripts/reparto_fragmentos.py",
+    ".github/workflows/section-context-parity-qa.yml"
+   ]
+  },
+  "sitewide-console-errors-qa.yml": {
+   "paths": [
+    "**/*.html",
+    "assets/**",
+    "script.js",
+    "data/content-registry.json",
+    "scripts/build-public-dist.py",
+    "qa/sitewide-console-errors-browser.mjs",
+    ".github/workflows/sitewide-console-errors-qa.yml",
+    "!assets/page-order.generated.js",
+    "!assets/reading-market.json",
+    "!assets/reading-covers/isbn-*.webp",
+    "!assets/reading-audio/*.mp3",
+    "!assets/pinterest/feeds/*.xml",
+    "!data/reading-catalogue.json",
+    "!data/reading-catalogue/*.json",
+    "!data/reading-catalogue/libros/*.json",
+    "!data/reading-authors.json",
+    "!data/reading-publishers.json",
+    "!data/reading-intake-state.json",
+    "!data/reading-covers-store.json",
+    "!data/reading-author-links.json",
+    "!data/reading-authors-wikidata.json",
+    "!data/reading-amazon-audit.json",
+    "!data/reading-classification-gpt.json",
+    "!data/reading-classification-verdicts.json",
+    "!data/reading-pinterest-state.json",
+    "!data/reading-quarantine.json",
+    "!data/reading-works.json",
+    "!data/reading-texts/*.json",
+    "!data/reading-author-texts/*.json",
+    "!data/reading-publisher-texts/*.json",
+    "!data/content-registry.json",
+    "!data/site-human-stats.generated.html",
+    "!data/site-human-stats.generated.json",
+    "!autor.html",
+    "!recomendaciones/index.html",
+    "!recomendaciones/autores/index.html",
+    "!recomendaciones/editoriales/index.html",
+    "!recomendaciones/libros/*/index.html",
+    "!recomendaciones/pagina/*/index.html",
+    "!recomendaciones/autores/*/index.html",
+    "!recomendaciones/autores/pagina/*/index.html",
+    "!recomendaciones/editoriales/*/index.html",
+    "!recomendaciones/editoriales/*/pagina/*/index.html",
+    "!recomendaciones/generos/index.html",
+    "!recomendaciones/generos/*/index.html",
+    "!recomendaciones/generos/*/feed.xml",
+    "!recomendaciones/novedades.xml",
+    "!recomendaciones/novedades-de-la-semana/index.html",
+    "!recomendaciones/proximos-lanzamientos.ics",
+    "!recomendaciones/llms.txt",
+    "!recomendaciones/llms/*.txt",
+    "!recomendaciones/ofertas.json",
+    "!recomendaciones/ofertas-estado.json",
+    "!editoriales/*/index.html",
+    "!editoriales-sitemap.xml",
+    "!editoriales/index.html",
+    "!editoriales/editoriales-data.json",
+    "!metodologia-editorial/index.html",
+    "!mapa-del-sitio/index.html",
+    "!sitemap.xml",
+    "!sitemap-*.xml",
+    "!pagefind/**"
+   ]
+  },
+  "sitewide-reflow-qa.yml": {
+   "paths": [
+    "**/*.html",
+    "assets/**/*.css",
+    "assets/**/*.js",
+    "assets/**/*.mjs",
+    "data/content-registry.json",
+    "data/navigation.json",
+    "scripts/build-*.py",
+    "scripts/site_shell.py",
+    "qa/*.mjs",
+    "package.json",
+    "package-lock.json",
+    ".github/workflows/sitewide-reflow-qa.yml"
+   ],
+   "cada_horas": 4
+  },
+  "small-ui-audit.yml": {
+   "paths": [
+    "**/*.html",
+    "assets/**/*.json",
+    "data/**/*.json",
+    "scripts/audit-small-ui-contracts.py",
+    "tests/test-small-ui-audit.py",
+    ".github/workflows/small-ui-audit.yml",
+    "!assets/page-order.generated.js",
+    "!assets/reading-market.json",
+    "!assets/reading-covers/isbn-*.webp",
+    "!assets/reading-audio/*.mp3",
+    "!assets/pinterest/feeds/*.xml",
+    "!data/reading-catalogue.json",
+    "!data/reading-catalogue/*.json",
+    "!data/reading-catalogue/libros/*.json",
+    "!data/reading-authors.json",
+    "!data/reading-publishers.json",
+    "!data/reading-intake-state.json",
+    "!data/reading-covers-store.json",
+    "!data/reading-author-links.json",
+    "!data/reading-authors-wikidata.json",
+    "!data/reading-amazon-audit.json",
+    "!data/reading-classification-gpt.json",
+    "!data/reading-classification-verdicts.json",
+    "!data/reading-pinterest-state.json",
+    "!data/reading-quarantine.json",
+    "!data/reading-works.json",
+    "!data/reading-texts/*.json",
+    "!data/reading-author-texts/*.json",
+    "!data/reading-publisher-texts/*.json",
+    "!data/content-registry.json",
+    "!data/site-human-stats.generated.html",
+    "!data/site-human-stats.generated.json",
+    "!autor.html",
+    "!recomendaciones/index.html",
+    "!recomendaciones/autores/index.html",
+    "!recomendaciones/editoriales/index.html",
+    "!recomendaciones/libros/*/index.html",
+    "!recomendaciones/pagina/*/index.html",
+    "!recomendaciones/autores/*/index.html",
+    "!recomendaciones/autores/pagina/*/index.html",
+    "!recomendaciones/editoriales/*/index.html",
+    "!recomendaciones/editoriales/*/pagina/*/index.html",
+    "!recomendaciones/generos/index.html",
+    "!recomendaciones/generos/*/index.html",
+    "!recomendaciones/generos/*/feed.xml",
+    "!recomendaciones/novedades.xml",
+    "!recomendaciones/novedades-de-la-semana/index.html",
+    "!recomendaciones/proximos-lanzamientos.ics",
+    "!recomendaciones/llms.txt",
+    "!recomendaciones/llms/*.txt",
+    "!recomendaciones/ofertas.json",
+    "!recomendaciones/ofertas-estado.json",
+    "!editoriales/*/index.html",
+    "!editoriales-sitemap.xml",
+    "!editoriales/index.html",
+    "!editoriales/editoriales-data.json",
+    "!metodologia-editorial/index.html",
+    "!mapa-del-sitio/index.html",
+    "!sitemap.xml",
+    "!sitemap-*.xml",
+    "!pagefind/**"
+   ]
+  },
+  "third-party-integrations-qa.yml": {
+   "paths": [
+    "data/third-party-integrations.json",
+    "scripts/check-third-party-integrations.py",
+    "tests/test-third-party-integrations.py",
+    "script.js",
+    "assets/assistant.js",
+    "cloudflare-worker-subscribe.js",
+    "cloudflare-worker-assistant.js",
+    "wrangler.assistant.jsonc",
+    "scripts/build-site-shell.py",
+    "privacidad.html",
+    "index.html",
+    ".github/workflows/third-party-integrations-qa.yml"
+   ]
+  },
+  "tools-browser-qa.yml": {
+   "paths": [
+    "herramientas/index.html",
+    "herramientas/manuscrito/**",
+    "herramientas/dialogo/**",
+    "herramientas/legibilidad/**",
+    "herramientas/repeticiones/**",
+    "herramientas/variedad-lexica/**",
+    "herramientas/que-tipo-de-lector-eres/**",
+    "assets/herramientas-index.css",
+    "assets/herramientas-hub.js",
+    "assets/v1-shell.js",
+    "assets/v1-tools.css",
+    "assets/analizador-capitulos*",
+    "assets/dialogo-espanol.js",
+    "assets/legibilidad-*",
+    "assets/repeticiones-*",
+    "assets/variedad-lexica*",
+    "assets/tipo-lector*",
+    "data/tools-hub.json",
+    "scripts/build-tools-hub.py",
+    "qa/herramientas-index-design-browser.mjs",
+    "qa/tools-browser.mjs",
+    "qa/tipo-lector-browser.mjs",
+    "qa/text-spacing.css",
+    ".github/workflows/tools-browser-qa.yml"
+   ]
+  },
+  "tools-events-memory-browser-qa.yml": {
+   "paths": [
+    "herramientas/eventos-ics/**",
+    "herramientas/tiempo-lectura-voz-alta/**",
+    "clubes-de-lectura/preparar-sesion/**",
+    "herramientas/entrevista-familiar/**",
+    "recursos/ficha-historia-objeto-heredado/**",
+    "assets/evento-escritor-core.js",
+    "assets/generador-evento-escritor.js",
+    "assets/generador-evento-escritor.css",
+    "assets/tiempo-lectura-voz-alta.js",
+    "assets/tiempo-lectura-voz-alta.css",
+    "assets/club-session-engine.js",
+    "assets/club-session-builder.js",
+    "assets/club-session-builder.css",
+    "assets/entrevista-familiar-core.js",
+    "assets/entrevista-familiar.js",
+    "assets/entrevista-familiar.css",
+    "assets/objeto-heredado-core.js",
+    "assets/objeto-heredado.js",
+    "assets/objeto-heredado.css",
+    "assets/v1-tools-events-memory.css",
+    "tests/test-evento-escritor-core.mjs",
+    "tests/test-evento-ics-rfc5545.mjs",
+    "tests/test-tiempo-lectura-voz-alta.mjs",
+    "tests/test-club-session-engine.mjs",
+    "tests/test-entrevista-familiar-core.mjs",
+    "tests/test-objeto-heredado-core.mjs",
+    "qa/tools-events-memory-browser.mjs",
+    "qa/tools-events-memory-text-resilience.css",
+    "qa/tools-events-memory-lighthouserc.json",
+    ".github/workflows/tools-events-memory-browser-qa.yml"
+   ]
+  },
+  "tools-publishing-browser-qa.yml": {
+   "paths": [
+    "herramientas/metadatos-libro/**",
+    "herramientas/json-ld-escritores/**",
+    "herramientas/kit-prensa-escritores/**",
+    "herramientas/auditor-pagina-libro/**",
+    "herramientas/tarjeta-estoy-leyendo/**",
+    "assets/metadatos-libro.js",
+    "assets/jsonld-escritores-core.js",
+    "assets/jsonld-escritores.js",
+    "assets/kit-prensa-core.js",
+    "assets/kit-prensa-escritor.js",
+    "assets/book-page-audit-rules.js",
+    "assets/auditor-pagina-libro.js",
+    "assets/tarjeta-estoy-leyendo-core.js",
+    "assets/tarjeta-estoy-leyendo.js",
+    "assets/v1-tools-publishing.css",
+    "tests/test-metadatos-libro.mjs",
+    "tests/test-jsonld-escritores-core.mjs",
+    "tests/test-kit-prensa-core.mjs",
+    "tests/test-book-page-audit-rules.mjs",
+    "tests/test-tarjeta-estoy-leyendo.mjs",
+    "qa/tools-publishing-browser.mjs",
+    "qa/tarjeta-estoy-leyendo-browser.mjs",
+    "qa/text-spacing-publishing.css",
+    "qa/validate-press-kit.py",
+    "qa/publishing-metadata-preservation.mjs",
+    ".github/workflows/tools-publishing-browser-qa.yml"
+   ]
+  },
+  "tools-structure-browser-qa.yml": {
+   "paths": [
+    "herramientas/personajes/**",
+    "herramientas/nombres-personajes/**",
+    "herramientas/distribucion-pov/**",
+    "assets/mapa-personajes.js",
+    "assets/mapa-personajes.css",
+    "assets/nombres-personajes.js",
+    "assets/nombres-personajes.css",
+    "assets/pov-distribucion.js",
+    "assets/pov-distribucion.css",
+    "qa/tools-structure-browser.mjs",
+    ".github/workflows/tools-structure-browser-qa.yml"
+   ]
+  },
+  "visual-regression-qa.yml": {
+   "paths": [
+    "**"
+   ],
+   "cada_horas": 4
+  }
+ }
+}

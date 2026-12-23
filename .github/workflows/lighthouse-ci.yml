@@ -36,22 +36,6 @@ name: Lighthouse CI
 # del laboratorio, no un defecto: no hay nada que arreglar en las paginas.
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - '**/*.html'
-      - 'assets/**/*.css'
-      - 'assets/**/*.js'
-      - 'assets/**/*.mjs'
-      - 'data/content-registry.json'
-      - 'data/navigation.json'
-      - 'scripts/build-*.py'
-      - 'scripts/site_shell.py'
-      - 'lighthouserc.json'
-      - '.lighthouserc*.json'
-      - 'package.json'
-      - 'package-lock.json'
-      - '.github/workflows/lighthouse-ci.yml'
   schedule:
     # ADR 0009: auditoría completa de main fuera del camino de cada PR.
     - cron: '47 3 * * *'
@@ -84,7 +68,7 @@ jobs:
     # ADR 0009 + fase 1d: check obligatorio, así que en push a main no va en carril sino que espera en el environment
     # sin ocupar runner (tests/test_esperar_cache_main.py, CON_ESPERA). En PR y de noche, un environment sin reglas.
     environment:
-      name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
+      name: ci-sin-espera  # tras el despliegue los generados ya existen (main-qa, ADR 0004)
       deployment: false
     # Espera a la caché de la puerta (hasta 25 min con el constructor en marcha, scripts/esperar_cache_main.py)
     # + construir si vence + medir (~7 min). Con 15 se cancelaba a mitad de la medición (#2039, #2040):

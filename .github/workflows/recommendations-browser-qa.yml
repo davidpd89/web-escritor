@@ -2,69 +2,33 @@ name: Recommendations browser QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  push:
-    branches: [main]
-    paths:
-      - 'recomendaciones/**'
-      - 'assets/v1-recommendations.css'
-      - 'assets/reading-catalogue.*'
-      - 'assets/guia-web.js'
-      - 'assets/guia-web.css'
-      # guia-web y reading-commerce prueban la portada: #2552 la rehízo sin que este QA corriera tras fusionar (20/12).
-      - 'index.html'
-      - 'assets/v1-portal.*'
-      - 'data/reading-catalogue.json'
-      - 'data/reading-catalogue/*.json'
-      - 'data/reading-catalogue/libros/*.json'
-      - 'scripts/build-reading-catalogue.py'
-      - 'scripts/templates/reading-catalogue.html.tmpl'
-      - 'tests/test-reading-catalogue.py'
-      - 'qa/reading-catalogue-browser.mjs'
-      - 'qa/reading-catalogue-script-failure-smoke.mjs'
-      - 'qa/reading-commerce-browser.mjs'
-      - 'qa/catalogue-ratings-trust.mjs'
-      - 'qa/reading-type-selector-browser.mjs'
-      - 'qa/reading-catalogue-v2-browser.mjs'
-      - 'qa/catalogue-mobile-discovery.mjs'
-      - 'qa/catalogue-pagination-shareable-url.mjs'
-      - 'qa/catalogue-device-matrix.mjs'
-      - 'qa/catalogue-facet-count-parity.mjs'
-      - 'qa/catalogue-sequence-fuzz.mjs'
-      - 'qa/catalogue-facet-count-dependent.mjs'
-      - 'qa/catalogue-filter-matrix.mjs'
-      - 'qa/catalogue-filter-interaction-matrix.mjs'
-      - 'qa/catalogue-filter-parity.mjs'
-      - 'qa/catalogue-filter-reference.mjs'
-      - 'qa/catalogue-random-walk.mjs'
-      - 'qa/catalogue-user-profiles.mjs'
-      - 'qa/reading-upcoming-browser.mjs'
-      - 'qa/guia-web-browser.mjs'
-      - 'qa/reading-novedades-browser.mjs'
-      - 'qa/reading-intake-browser.mjs'
-      - 'tests/test_reading_catalogue_isbn_search_smoke.py'
-      - 'qa/build-reading-scale-fixture.py'
-      - 'assets/reading-market.json'
-      - 'data/reading-authors.json'
-      - 'qa/recommendations-browser.mjs'
-      - '.github/workflows/recommendations-browser-qa.yml'
   workflow_dispatch:
+    inputs:
+      base_sha:
+        description: 'SHA ya probado (lo pasa main-qa): el diff se mide desde aquí'
+        type: string
+        default: ''
+  schedule:
+    # Pasada nocturna completa: main-qa la lanza tras desplegar como mucho cada 3 h (config/qa-main.json).
+    - cron: '41 4 * * *'
 
 permissions:
   contents: read
   actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
 
 concurrency:
-  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
+  # Lo lanza main-qa tras cada despliegue en verde (ADR 0004): un run activo (no se cancela) y como mucho uno
+  # pendiente, el del último despliegue; GitHub descarta los pendientes intermedios.
+  group: ${{ github.workflow }}-${{ github.event_name == 'schedule' && 'noche' || 'main' }}
+  cancel-in-progress: false
 
 jobs:
   recommendations:
     runs-on: ubuntu-24.04
-    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # ADR 0003 fase 1e: en main (lanzadas por main-qa), como mucho 4 QA a la vez (un job por carril, el resto en cola sin
     # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
     concurrency:
-      group: ${{ github.event_name == 'push' && 'qa-main-carril-2' || format('qa-{0}-recommendations', github.run_id) }}
+      group: ${{ github.event_name == 'workflow_dispatch' && 'qa-main-carril-2' || format('qa-{0}-recommendations', github.run_id) }}
       queue: max
     # 35 min se quedó corto con 16 390 libros (run 46703972821 cancelado subiendo artefactos, 01/12).
     timeout-minutes: 65
@@ -83,7 +47,7 @@ jobs:
         id: lane
         env:
           EVENT_NAME: ${{ github.event_name }}
-          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha || inputs.base_sha }}
           HEAD_SHA: ${{ github.sha }}
           HEAD_REF: ${{ github.head_ref || github.ref_name }}
         # r23 (02/12): un lote solo de contenido generado no cambia el código de filtros ni la plantilla; las cinco

@@ -73,6 +73,7 @@ html.v1 .catalogue-details summary{min-height:44px;padding-block:.7rem;color:var
 html.v1 .catalogue-details summary::marker{color:var(--catalogue-blue);}
 html.v1 .catalogue-details[open]{border-top-color:var(--catalogue-gold);}
 html.v1 .catalogue-details a:not(.catalogue-buy-link){color:var(--catalogue-blue);text-decoration-color:var(--catalogue-gold);}
+html.v1 .catalogue-details li>a:not(.catalogue-buy-link){display:inline-block;min-height:24px;padding-block:2px;}
 html.v1 .catalogue-details dl{display:grid;grid-template-columns:minmax(0,.5fr) minmax(0,1fr);gap:.65rem 1rem;font-size:.9rem;}
 html.v1 .catalogue-details dt{font-weight:600;}
 html.v1 .catalogue-details dd{margin:0;min-width:0;overflow-wrap:anywhere;}

@@ -597,7 +597,7 @@ def inventario(datos: dict, analisis: dict, raiz: Path = RAIZ, vigilados: set[st
                 dur_job.setdefault(j['nombre'], []).append((t(j['fin']) - t(j['inicio'])).total_seconds())
         cortos = sorted(n for n, v in dur_job.items() if statistics.median(v) < CORTO_S)
         pr_runs = [r for r in rs if r.get('evento') == 'pull_request']
-        main_runs = sorted((r for r in rs if r.get('rama') == 'main' and r.get('evento') in ('push', 'schedule')
+        main_runs = sorted((r for r in rs if r.get('rama') == 'main' and r.get('evento') in ('push', 'schedule', 'workflow_dispatch')
                             and r.get('conclusion') in ROJOS + ('success',)), key=lambda r: r['creado'])
         racha, desde, ultimo_ok = 0, None, None
         for r in main_runs:

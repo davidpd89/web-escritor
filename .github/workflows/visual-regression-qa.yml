@@ -14,9 +14,8 @@ name: Visual regression
 #   3. Replace qa/visual-baselines/ with its contents and commit.
 
 on:
-  # ADR 0009 (23/12): QA tras fusionar. Un rojo en main lo recoge el pulso (config/pulso.json, postmerge).
-  push:
-    branches: [main]
+  # ADR 0009 (23/12): QA tras fusionar; la lanza main-qa tras cada «Deploy Pages» en verde (config/qa-main.json).
+  # Un rojo en main lo recoge el pulso (config/pulso.json, postmerge).
   schedule:
     - cron: '27 4 * * *'
   workflow_dispatch:

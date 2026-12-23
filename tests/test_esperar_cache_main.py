@@ -1,6 +1,7 @@
 """ADR 0003 fase 1c: un QA en main espera la caché que construye «Generados en main» en vez de construir a la vez."""
 from pathlib import Path
 import importlib.util
+import json
 import subprocess
 import sys
 import unittest
@@ -158,12 +159,17 @@ class EsperaSinRunner(unittest.TestCase):
                                            and 'construir-como-despliegue' not in texto):
                 continue
             wf = yaml.safe_load(texto)
-            if 'push' not in (wf.get(True) or {}):
+            if not corre_en_main(ruta.name, wf):
                 continue
             for nombre, job in (wf.get('jobs') or {}).items():
                 if not any(u in yaml.safe_dump(job) for u in ('actions/materializar', 'construir-como-despliegue')):
                     continue
                 vistos += 1
+                if ruta.name in PESADAS_TRAS_DESPLEGAR:
+                    with self.subTest(f'{ruta.name}:{nombre}'):
+                        # Tras el despliegue no hay productor al que esperar: sin wait timer.
+                        self.assertNotIn('espera-generados', str(job.get('environment')))
+                    continue
                 if ruta.name not in CON_ESPERA:
                     continue   # fase 1e: va en un carril (QaEnCarriles)
                 with self.subTest(f'{ruta.name}:{nombre}'):
@@ -180,10 +186,23 @@ class EsperaSinRunner(unittest.TestCase):
         self.assertNotIn('qa-main-carril', texto)
 
 
-# Los que dan checks obligatorios (shards) o vigilan main siguen sin tope: esperan en el environment.
-CON_ESPERA = {'content-index-check.yml', 'lighthouse-ci.yml', 'main-contratos.yml', 'pa11y-baseline.yml',
-              'sitewide-reflow-qa.yml'}
+# Los que vigilan main con push siguen sin tope: esperan en el environment.
+CON_ESPERA = {'main-contratos.yml'}
+# Con shards (matriz) y como mucho cada `cada_horas` (config/qa-main.json): sin carril y sin espera, porque main-qa
+# los lanza tras «Deploy Pages», cuando los generados ya existen (ADR 0004, corte 23/12).
+PESADAS_TRAS_DESPLEGAR = {'content-index-check.yml', 'lighthouse-ci.yml', 'pa11y-baseline.yml',
+                          'sitewide-reflow-qa.yml'}
 CARRILES = 4
+
+
+def inventario_main_qa():
+    ruta = RAIZ / 'config' / 'qa-main.json'
+    return json.loads(ruta.read_text(encoding='utf-8'))['workflows'] if ruta.exists() else {}
+
+
+def corre_en_main(nombre, wf):
+    """Corre con push a main o lo lanza main-qa tras desplegar (config/qa-main.json)."""
+    return 'push' in (wf.get(True) or {}) or nombre in inventario_main_qa()
 
 
 class QaEnCarriles(unittest.TestCase):
@@ -197,11 +216,11 @@ class QaEnCarriles(unittest.TestCase):
         por_carril = {}
         for ruta in sorted((RAIZ / '.github/workflows').glob('*.yml')):
             texto = ruta.read_text(encoding='utf-8')
-            if ruta.name in CON_ESPERA | EsperaSinRunner.FUERA or ('actions/materializar' not in texto
+            if ruta.name in CON_ESPERA | PESADAS_TRAS_DESPLEGAR | EsperaSinRunner.FUERA or ('actions/materializar' not in texto
                                                                    and 'construir-como-despliegue' not in texto):
                 continue
             wf = yaml.safe_load(texto)
-            if 'push' not in (wf.get(True) or {}):
+            if not corre_en_main(ruta.name, wf):
                 continue
             for nombre, job in (wf.get('jobs') or {}).items():
                 if not any(u in yaml.safe_dump(job) for u in ('actions/materializar', 'construir-como-despliegue')):
@@ -209,7 +228,8 @@ class QaEnCarriles(unittest.TestCase):
                 with self.subTest(f'{ruta.name}:{nombre}'):
                     conc = job.get('concurrency') or {}
                     grupo = str(conc.get('group'))
-                    m = re.search(r"github\.event_name == 'push' && 'qa-main-carril-(\d+)'", grupo)
+                    # Lanzada por main-qa tras desplegar (workflow_dispatch); antes, con push a main.
+                    m = re.search(r"github\.event_name == '(?:push|workflow_dispatch)' && 'qa-main-carril-(\d+)'", grupo)
                     self.assertTrue(m, grupo)
                     self.assertIn(int(m.group(1)), range(1, CARRILES + 1))
                     # Fuera de main, un grupo único por run y job: ni tope ni cancelaciones entre PR.
@@ -230,7 +250,8 @@ class Accion(unittest.TestCase):
     def test_materializar_espera_solo_en_push_y_fuera_del_productor(self):
         texto = (RAIZ / '.github/actions/materializar/action.yml').read_text(encoding='utf-8')
         self.assertIn('scripts/esperar_cache_main.py', texto)
-        self.assertIn("github.event_name == 'push' && github.ref == 'refs/heads/main'", texto)
+        # En main: tras un push y cuando main-qa lanza la QA tras desplegar (workflow_dispatch, 23/12).
+        self.assertIn("(github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'", texto)
         self.assertIn("github.workflow != 'Generados en main'", texto)
         self.assertIn("steps.restore2.outputs.cache-hit != 'true'", texto)
         # En PR solo quien lo pide, y nunca la propia puerta (se esperaría a sí misma hasta el plazo).
@@ -273,7 +294,7 @@ class Accion(unittest.TestCase):
             if ruta.name == 'generados-main.yml' or 'actions/materializar' not in texto and 'construir-como-despliegue' not in texto:
                 continue
             wf = yaml.safe_load(texto)
-            if 'push' not in (wf.get(True) or {}):
+            if not corre_en_main(ruta.name, wf):
                 continue
             # Permiso efectivo de cada job que materializa: el suyo si declara permissions, si no el del workflow.
             # Con varios jobs va en el job (Sonar S8264: mínimo privilegio por job).

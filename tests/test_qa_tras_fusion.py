@@ -2,10 +2,12 @@
 
 08/12: una PR amplia (#1936) lanzaba 135 jobs no obligatorios frente a 14 obligatorios; 10/12: aun con el ADR 0003,
 #2074 lanzaba 19 workflows y la puerta esperaba 17 min en cola. Ahora en la PR corren solo los que dan checks
-obligatorios (tests/test_pr_solo_obligatorios.py); el resto corre con `push` a main, y la vigilancia de main
-(el autorreparador nocturno, por la marca MARCA_QA_MAIN) repara su rojo.
+obligatorios (tests/test_pr_solo_obligatorios.py); el resto corre en main (desde el 23/12 lo lanza main-qa tras cada «Deploy Pages»
+en verde, config/qa-main.json; antes, con `push`), y la vigilancia de main (el autorreparador nocturno, por la marca
+MARCA_QA_MAIN) repara su rojo.
 """
 from pathlib import Path
+import json
 import re
 
 import yaml
@@ -23,9 +25,15 @@ PENDIENTES = {
 NO_VIGILADOS = {'deploy-pages.yml', 'generados-main.yml', 'main-contratos.yml', 'postdeploy-deep-audit.yml'}
 
 
+def tras_desplegar():
+    """QA que main-qa lanza tras cada despliegue en verde (ADR 0004, corte 23/12)."""
+    return set(json.loads((RAIZ / 'config/qa-main.json').read_text(encoding='utf-8'))['workflows'])
+
+
 def vigilados():
-    """QA no obligatorio que corre en push a main: su rojo lo repara el autorreparador por la marca."""
-    return [f for f, on in candidatos() if 'push' in on and f.name not in NO_VIGILADOS]
+    """QA no obligatorio que corre en main: su rojo lo repara el autorreparador por la marca."""
+    lanzadas = tras_desplegar()
+    return [f for f, on in candidatos() if ('push' in on or f.name in lanzadas) and f.name not in NO_VIGILADOS]
 
 
 def disparadores(f):
@@ -52,11 +60,17 @@ def test_ningun_qa_no_obligatorio_en_la_pr():
 
 
 def test_lo_compartido_se_comprueba_tras_fusionar():
-    sin_main = []
+    sin_main, lanzadas = [], tras_desplegar()
     for f, on in candidatos():
-        if f.name in PENDIENTES or 'push' not in on:
+        if f.name in PENDIENTES:
             continue
-        if ((on.get('push') or {}).get('branches') or ['main']) != ['main']:
+        if f.name in lanzadas:
+            # La lanza main-qa tras desplegar: sin push (no compite con el despliegue) y con workflow_dispatch.
+            if 'push' in on or 'workflow_dispatch' not in on:
+                sin_main.append(f.name)
+        elif 'push' not in on:
+            continue  # programados o a mano por diseño
+        elif ((on.get('push') or {}).get('branches') or ['main']) != ['main']:
             sin_main.append(f.name)
     assert sin_main == []
 

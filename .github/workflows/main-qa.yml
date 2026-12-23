@@ -1,34 +1,47 @@
-name: QA de main (orquestador, sombra)
+name: QA de main (orquestador)
 
-# ADR 0004, P1 fase sombra. Aún no lanza ninguna QA: para cada push a main calcula qué QA lanzaría el orquestador
-# (diff desde el último SHA validado) y, con el mismo diff que usa GitHub (before..sha), lo compara con los workflows
-# que GitHub disparó por sus filtros `paths`. El corte (las QA pasan a `workflow_call` y pierden `push`) va en otra
-# PR cuando haya varios días sin «cobertura perdida». Cuesta un runner unos segundos por push.
+# ADR 0004, corte (23/12/2026). Las QA que prueban la web ya no escuchan `push`: competían por los runners con el
+# despliegue de ese mismo push y «Deploy Pages» se quedaba en cola (07:54 UTC → aún «queued» a las 08:35). Este
+# orquestador corre tras cada «Deploy Pages» en verde de main y lanza (workflow_dispatch) solo las QA de
+# config/qa-main.json con un fichero de sus `paths` cambiado desde lo último que probaron; las pesadas, como mucho
+# cada `cada_horas` (scripts/main_qa_seleccion.py). Primero se despliega; luego se prueba lo desplegado.
 
 on:
-  push:
+  workflow_run:
+    workflows: ['Deploy Pages']
+    types: [completed]
+    # Deploy Pages admite dispatch en otra rama: solo los despliegues de main lanzan la QA de main.
     branches: [main]
   workflow_dispatch:
+    inputs:
+      todas:
+        description: 'Lanzar todo el inventario sin mirar el diff'
+        type: boolean
+        default: false
 
 permissions:
-  actions: read
+  actions: write  # workflow_dispatch de las QA del inventario (GITHUB_TOKEN sí dispara workflow_dispatch)
   contents: read
 
 concurrency:
-  # Uno activo y uno pendiente; nunca se cancela una validación de main (ADR 0004).
+  # Uno activo y uno pendiente (el último despliegue); nunca se cancela una validación de main (ADR 0004).
   group: main-qa
   cancel-in-progress: false
 
 jobs:
   seleccionar:
-    name: Selección de QA (sombra)
-    # Un dispatch desde otra rama no debe dejar runs verdes en el historial del orquestador.
-    if: github.ref == 'refs/heads/main'
+    name: Lanzar la QA de lo desplegado
+    # Solo despliegues en verde de main; a mano, solo desde main.
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
         with:
+          # En workflow_run, github.sha es la punta de main al llegar el evento; lo desplegado es head_sha.
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
@@ -39,21 +52,19 @@ jobs:
         with:
           python-version: '3.12'
       - run: "python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt"
-      - name: Seleccionar y comparar con GitHub
-        id: sel
+      - name: Seleccionar y lanzar
         env:
           GH_TOKEN: ${{ github.token }}
-          BEFORE: ${{ github.event.before }}
-          HEAD_SHA: ${{ github.sha }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+          TODAS: ${{ inputs.todas && 'true' || 'false' }}
         run: |
-          args=(--head "$HEAD_SHA" --base auto --guardar)
-          if [ -n "$BEFORE" ]; then args+=(--comparar-con-before "$BEFORE"); fi
+          args=(--head "$HEAD_SHA" --lanzar --guardar)
+          if [ "$TODAS" = true ]; then args+=(--todas); fi
           python scripts/main_qa_seleccion.py "${args[@]}"
-      - name: Avisar si se perdería cobertura
-        if: steps.sel.outputs.paridad == 'false'
-        run: echo "::warning title=Sombra main-qa::la selección no cubre una QA que GitHub lanzó; ver el resumen"
       - uses: actions/upload-artifact@v7
+        if: always()
         with:
-          name: main-qa-sombra
+          name: main-qa-seleccion
           path: seleccion.json
           retention-days: 30
+          if-no-files-found: ignore

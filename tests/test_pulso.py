@@ -157,8 +157,13 @@ class RachaMain(unittest.TestCase):
         runs = [self.r('qa', 'failure', 1), self.r('qa', 'cancelled', 2), self.r('qa', 'failure', 3),
                 self.r('qa', 'failure', 4)]
         self.assertFalse(self.chequear(runs)[0])
-        manual = [self.r('qa', 'failure', n, event='workflow_dispatch') for n in range(1, 5)]
-        self.assertTrue(self.chequear(manual)[0])
+        ajenos = [self.r('qa', 'failure', n, event='pull_request') for n in range(1, 5)]
+        self.assertTrue(self.chequear(ajenos)[0])
+
+    def test_cuenta_la_qa_que_main_qa_lanza_tras_desplegar(self):
+        # 23/12 (ADR 0004): la QA de main ya no corre con push; main-qa la lanza con workflow_dispatch.
+        lanzadas = [self.r('qa', 'failure', n, event='workflow_dispatch') for n in range(1, 5)]
+        self.assertFalse(self.chequear(lanzadas)[0])
 
     def test_un_workflow_no_tapa_a_otro_y_gh_caido_no_cuenta(self):
         runs = [self.r('a', 'failure', 1), self.r('b', 'failure', 2), self.r('a', 'success', 3), self.r('b', 'success', 4)]

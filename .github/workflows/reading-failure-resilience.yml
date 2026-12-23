@@ -2,17 +2,6 @@ name: Catalogue failure resilience (advisory)
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; ADR 0005: en la PR no corre, se vigila en main.
-  push:
-    branches: [main]
-    paths:
-      - 'assets/reading-catalogue.*'
-      - 'assets/reading-market.json'
-      - 'recomendaciones/**'
-      - 'data/reading-catalogue.json'
-      - 'data/reading-catalogue/*.json'
-      - 'data/reading-catalogue/libros/*.json'
-      - 'qa/reading-failure-resilience-browser.mjs'
-      - '.github/workflows/reading-failure-resilience.yml'
   schedule:
     - cron: '41 4 * * 3'
   workflow_dispatch:
@@ -22,17 +11,19 @@ permissions:
   contents: read
 
 concurrency:
-  group: catalogue-failure-resilience-${{ github.ref }}
-  cancel-in-progress: true
+  # Lo lanza main-qa tras cada despliegue en verde (ADR 0004): un run activo (no se cancela) y como mucho uno
+  # pendiente, el del último despliegue; GitHub descarta los pendientes intermedios.
+  group: ${{ github.workflow }}-${{ github.event_name == 'schedule' && 'noche' || 'main' }}
+  cancel-in-progress: false
 
 jobs:
   resilience:
     name: Catalogue controlled failures (advisory)
     runs-on: ubuntu-24.04
-    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # ADR 0003 fase 1e: en main (lanzadas por main-qa), como mucho 4 QA a la vez (un job por carril, el resto en cola sin
     # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
     concurrency:
-      group: ${{ github.event_name == 'push' && 'qa-main-carril-1' || format('qa-{0}-resilience', github.run_id) }}
+      group: ${{ github.event_name == 'workflow_dispatch' && 'qa-main-carril-1' || format('qa-{0}-resilience', github.run_id) }}
       queue: max
     timeout-minutes: 20
     steps:

@@ -68,7 +68,7 @@ runs:
     - id: esperar
       if: >-
         steps.estado.outputs.versionado != 'true' && steps.restore.outputs.cache-hit != 'true' && (
-        (github.event_name == 'push' && github.ref == 'refs/heads/main' && github.workflow != 'Generados en main') ||
+        ((github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main' && github.workflow != 'Generados en main') ||
         (github.event_name == 'pull_request' && inputs.esperar-en-pr == 'true' && github.workflow != 'Required merge gate'))
       shell: bash
       env:
