@@ -68,7 +68,8 @@ class ReadingTextsTest(unittest.TestCase):
         cls.payload = texts.payload(cls.data, cls.book)
         cls.third = next(iter(mods(cls.book) - base))
         cls.genre = 'genero_amazon' if 'genero_amazon' in cls.payload['evidencias'] else 'categorias_amazon'
-        cls.affine = next(iter(cls.payload['afines_ids']))
+        ids = cls.payload['afines_ids']  # un afín cuyo título no cubre también a otro (formas cortas iguales)
+        cls.affine = next((t for t in ids if texts.linked(cls.payload, t) == [ids[t]]), next(iter(ids)))
         cls.block = {'modulo': 'encaje_documentado', 'evidencias': [cls.genre, 'sinopsis_editorial'],
                      'texto': 'Propone una historia con un conflicto central claro y personajes obligados a elegir qué están dispuestos a arriesgar.'}
         cls.others = [
@@ -411,6 +412,12 @@ class ReadingTextsTest(unittest.TestCase):
     def test_threshold_and_no_abstention(self):
         only = {**self.block, 'evidencias': ['titulo']}
         blocks, errors = texts.validate_text(self.payload, {'id': self.book['id'], 'bloques': [only]})
+        self.assertEqual(blocks, [])
+        # 23/12: el contrato de calidad lo rechaza ya bloque a bloque (solo cita la ficha).
+        self.assertTrue(errors[0].startswith('encaje_documentado: solo cita datos de ficha'), errors)
+        # El umbral del lote sigue: dos bloques propios que solo citan la sinopsis son una sola evidencia.
+        solo_sinopsis = [{**x, 'evidencias': ['sinopsis_editorial']} for x in (self.block, self.others[0])]
+        blocks, errors = texts.validate_text(self.payload, {'id': self.book['id'], 'bloques': solo_sinopsis})
         self.assertEqual(blocks, [])
         self.assertIn('por debajo del umbral: solo datos básicos', errors)
         blocks, errors = texts.validate_text(self.payload, {'id': self.book['id'], 'bloques': [self.block]})
