@@ -1219,6 +1219,91 @@ def page_cover_url(document):
     return f'https://m.media-amazon.com/images/I/{found[0][0]}.{found[0][1]}' if found else None
 
 
+# Portada propia de cada formato (David, 21/12): al filtrar por Kindle o por audiolibro, la tarjeta enseña la de ese
+# formato y, sin ella, la general. Cada formato tiene su ASIN y su ficha; se lee una vez por ASIN.
+FORMAT_COVER_FORMATS=('ebook','audiolibro')
+IMAGE_ID=re.compile(r'[A-Za-z0-9+%-]+')
+
+
+def edge_cover_url(document):
+    """Portada de la ficha abierta: el id de la imagen principal que da el extractor del navegador (también en las de
+    Audible) o, sin él, la del HTML (page_cover_url)."""
+    image=edge_extract(document).get('portada')
+    if isinstance(image,str) and IMAGE_ID.fullmatch(image):
+        return f'https://m.media-amazon.com/images/I/{image}.jpg'
+    return page_cover_url(document)
+
+
+def format_covers(book,amazon,asin,document,fetch):
+    """{formato: {'asin', 'url'}} de Kindle y audiolibro: la portada que enseña la ficha de su propio ASIN. La ficha ya
+    abierta no se vuelve a pedir; las demás, solo si el libro aún no tiene leída la de ese ASIN. `url` None: la ficha
+    se leyó y no trae portada (no se vuelve a pedir). Un captcha corta aquí sin perder lo leído."""
+    read=book.get('portadas_formato') if isinstance(book.get('portadas_formato'),dict) else {}
+    out={}
+    for fmt in FORMAT_COVER_FORMATS:
+        own=amazon.get(fmt)
+        if not own:
+            continue
+        if own==asin:
+            page=document
+        elif isinstance(read.get(fmt),dict) and read[fmt].get('asin')==own:
+            continue
+        else:
+            try:
+                page=fetch(f'https://www.amazon.es/dp/{own}')
+            except (OSError,ValueError):
+                continue
+            if page_is_captcha(page):
+                break
+        out[fmt]={'asin':own,'url':edge_cover_url(page)}
+    return out
+
+
+def format_cover_path(book,fmt):
+    """Ruta de la portada de un formato: la de la general con el formato detrás (la huella la pone fresh_name)."""
+    return VERSION_SUFFIX.sub('',book['portada_local'].rpartition('.')[0])+f'-{fmt}.webp'
+
+
+VERSION_SUFFIX=re.compile(r'-v[0-9a-f]{8}$')
+
+
+def apply_format_covers(book,record,root,fetch_bytes,convert,day):
+    """Lleva al libro la portada propia de Kindle y de audiolibro que leyó el lector (registro `portadas_formato`):
+    `libro.portadas_formato[formato]` = {asin, portada_local, ancho, alto, fuente_url}; solo {asin} si la ficha de
+    ese ASIN no trae portada o es la misma imagen que la general (la web usa entonces la general). Se descarga por el
+    mismo camino que la general (fetch_bytes/convert de la carga) y se guarda en el almacén de portadas con nombre
+    nuevo. Una descarga fallida no apunta nada: se reintenta en la siguiente carga. Devuelve cuántas portadas puso."""
+    seen=record.get('portadas_formato')
+    if not isinstance(seen,dict) or not book.get('portada_local') or generated_cover(book):
+        return 0
+    current={k:v for k,v in (book.get('portadas_formato') or {}).items() if k in FORMAT_COVER_FORMATS and isinstance(v,dict)}
+    added=0
+    for fmt in FORMAT_COVER_FORMATS:
+        read=seen.get(fmt)
+        if not isinstance(read,dict) or not isinstance(read.get('asin'),str):
+            continue
+        url=read.get('url') if isinstance(read.get('url'),str) else None
+        mine=current.get(fmt) or {}
+        if mine.get('asin')==read['asin'] and (not url or cover_image_id(mine.get('fuente_url'))==cover_image_id(url)):
+            continue  # ya leída; una lectura sin imagen no borra la que ya tiene
+        entry={'asin':read['asin']}
+        if url and cover_image_id(url)!=cover_image_id(book.get('portada_fuente_url')):
+            try:
+                image,small,dimensions=convert(fetch_bytes(url))
+            except Exception:  # noqa: BLE001 - marcador, pequeña o caída: se reintenta en la siguiente carga
+                continue
+            logical=cover_store.fresh_name(format_cover_path(book,fmt),image)
+            if not cover_taken(root,root/logical.lstrip('/'),image):
+                for rel,content in ((logical,image),(logical.replace('.webp','-320.webp'),small)):
+                    cover_store.put(root,rel,content)
+                entry.update(portada_local=logical,ancho=dimensions[0],alto=dimensions[1],fuente_url=url,fecha=day)
+                added+=1
+        current[fmt]=entry
+    if current:
+        book['portadas_formato']=current
+    return added
+
+
 def isbn10(value):
     if not str(value).startswith('978'):
         return None
@@ -1347,6 +1432,13 @@ def audit_book(book,fetch,day):
     """Registro de un libro: formatos que vende Amazon (con su ASIN) frente a los que mostramos, y su portada.
     None si Amazon pide captcha: eso no dice nada del libro y se reintenta después."""
     asin=audit_asin(book)
+    # Cada ficha se pide una vez por lectura: la del audiolibro sirve para su precio y para su portada.
+    pages={}
+    plain=fetch
+    def fetch(url):
+        if url not in pages:
+            pages[url]=plain(url)
+        return pages[url]
     shown=[f for f in FORMAT_ORDER if f in {o['formato'] for o in book.get('formatos_compra',[])}]
     record={'fecha':day,'asin':asin,'amazon':{},'mostrados':shown,'faltan':[],'sin_confirmar':[],'portada':cover_kind(book)}
     if not asin:
@@ -1382,7 +1474,9 @@ def audit_book(book,fetch,day):
         audible=audible_public_price(fetch,record['amazon']['audiolibro'],ficha.get('precios',{}).get('audiolibro_socio'))
         if audible:
             ficha.setdefault('precios',{})['audiolibro']=audible
+    covers=format_covers(book,record['amazon'],asin,document,fetch)
     return {**record,'estado':'ok','portada_amazon':page_cover_url(document),**({'valoracion':rating} if rating else {}),
+            **({'portadas_formato':covers} if covers else {}),
             'sinopsis_amazon':synopsis,'sinopsis_v':SINOPSIS_V,'precios_v':PRECIOS_V,**({'ficha':ficha} if ficha else {})}
 
 

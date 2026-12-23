@@ -672,6 +672,15 @@ const readingOffers = (() => {
       const keep = (node, html = false) => { if (!saved.nodes.has(node)) saved.nodes.set(node, {href: node.getAttribute('href'), label: node.getAttribute('aria-label'), cls: node.className, html: html ? node.innerHTML : null, gc: node.dataset.gc ?? null}); return node; };
       const ficha = el.querySelector('.catalogue-card__ficha');
       if (ficha?.getAttribute('href')) keep(ficha).setAttribute('href', ficha.getAttribute('href').split('#')[0] + '#formatos');
+      // Portada de ese formato (David, 21/12): solo cambia la imagen; sin la suya, se queda la general.
+      const own = el.querySelector('.catalogue-card__cover img[data-cover-' + mode + ']');
+      if (own) {
+        keep(own.closest('.catalogue-card__cover'), true);
+        const at = n => own.getAttribute('data-cover-' + mode + n), [w, h] = (at('-size') || '').split(' ');
+        if (at('-srcset')) own.setAttribute('srcset', at('-srcset')); else own.removeAttribute('srcset');
+        own.setAttribute('src', at(''));
+        if (w && h) { own.setAttribute('width', w); own.setAttribute('height', h); }
+      }
       const cell = el.querySelector('.catalogue-formats--card [data-purchase-format="' + mode + '"]');
       const buy = cell && (cell.dataset.buyHref || cell.getAttribute('href'));
       if (!buy) continue;

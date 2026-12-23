@@ -72,5 +72,7 @@
       T(q('#corePriceDisplay_desktop_feature_div .a-price .a-offscreen')?.textContent) || null,
     // Audible pinta el de socio y el de compra; el de socio es siempre el menor (lo elige reading_amazon_market).
     precios_audible: [...document.querySelectorAll('.adbl_bb_pay_price .a-offscreen')].map(e => T(e.textContent)).filter(Boolean),
+    // Id de la imagen principal de esta ficha (papel, Kindle o Audible): la portada propia de su formato.
+    portada: ((q('#landingImage, #ebooksImgBlkFront, #imgBlkFront, #main-image')?.getAttribute('src') || '').match(/\/images\/I\/([^._]+)/) || [])[1] || null,
   });
 })()

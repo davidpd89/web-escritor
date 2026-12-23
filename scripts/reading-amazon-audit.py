@@ -27,7 +27,7 @@ import git_estado  # noqa: E402
 import gh_listas  # noqa: E402
 import push_rama  # noqa: E402
 import amazon_listados_aplicar  # noqa: E402
-from reading_amazon_market import PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
+from reading_amazon_market import PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, apply_format_covers, cover_kind, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua, idioma_de  # noqa: E402
 from campos_ficha_amazon import PERSONAS_CON_FUENTE  # noqa: E402
@@ -597,6 +597,12 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
             continue
         if replace_cover(book, tree, image, small, size, record['portada_amazon'], record['fecha']):
             stats['covers_replaced'] += 1
+    # Portada propia de Kindle y de audiolibro (David, 21/12): después de la general, que decide si el libro tiene imagen.
+    stats['format_covers_added'] = 0
+    for book, record in published:
+        if stats['format_covers_added'] >= covers:
+            break
+        stats['format_covers_added'] += apply_format_covers(book, record, tree, fetch_bytes, convert, record['fecha'])
     stats['ratings'] = apply_ratings(tree, published, tag)
     stats['author_ids_added'] = 0
     authors_path = tree / 'data/reading-authors.json'
