@@ -12,7 +12,8 @@ GATED = ['pa11y-baseline.yml', 'lighthouse-ci.yml']
 ALWAYS = GATED + ['sitewide-reflow-qa.yml', 'visual-regression-qa.yml', 'required-merge-gate.yml']
 # ADR 0010: la QA pesada sale de pull_request y corre tras fusionar (push a main). Lista explicita:
 # añadir aqui un workflow exige decisión de ADR; el resto sigue obligado a tener pull_request sin paths.
-POST_FUSION = ['pa11y-baseline.yml', 'lighthouse-ci.yml', 'sitewide-reflow-qa.yml']
+POST_FUSION = ['pa11y-baseline.yml', 'lighthouse-ci.yml', 'sitewide-reflow-qa.yml',
+               'visual-regression-qa.yml']  # 23/12: visual, decisión de David (ADR 0009)
 
 errors = []
 for name in ALWAYS:

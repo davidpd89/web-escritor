@@ -40,7 +40,8 @@ RETRY_AFTER = timedelta(days=1)  # sin ASIN todavía (la API lo busca cada noche
 # Segundos entre páginas, además de la navegación humana del lector Edge (carga, mirar, ratón). Eran 15 fijos: con unas
 # 800 páginas sin un solo captcha (21-22/12) la pausa era el 40 % del tiempo por ficha. Si Amazon pide captcha, la
 # espera creciente del bucle sigue frenando.
-PAUSE = (4, 9)
+# 23/12 (David): solo se abren enlaces y se copia, sin clics; Amazon no pone pegas. Pausa corta; el captcha sigue frenando.
+PAUSE = (1, 3)
 
 
 def pausa():
@@ -630,6 +631,24 @@ def publish():
     return True
 
 
+def arrancar_barrido(args, amazon_edge):
+    """23/12 (David): un solo Edge y un solo puerto para todo Amazon. El barrido rápido de categorías corre en un hilo
+    de este proceso con sus pestañas en el Edge del lector (fichas, autores y novedades se turnan en otra pestaña).
+    El Edge se abre aquí primero, para que las pestañas del barrido no lancen otro a la vez. Devuelve (parar, hilo)."""
+    import threading
+    import amazon_barrido
+    try:
+        amazon_edge.lector().abrir()
+    except OSError as exc:  # el barrido lo vuelve a intentar al abrir sus pestañas
+        print(f'Edge sin abrir antes del barrido: {exc}', flush=True)
+    parar = threading.Event()
+    hilo = threading.Thread(target=amazon_barrido.barrer, name='barrido', daemon=True, kwargs={
+        'pestanas': args.barrido, 'puerto': amazon_edge.PUERTO, 'horas': args.hours, 'perfil': amazon_edge.PERFIL,
+        'cerrar_edge': False, 'parar': parar})
+    hilo.start()
+    return parar, hilo
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest='cmd', required=True)
@@ -645,6 +664,10 @@ def main(argv=None):
                          'worktree propio) barre listados mientras el primero lee fichas y autores')
     ru.add_argument('--sin-fondo', dest='fondo', action='store_false',
                     help='listados solo de novedades, sin seguir con el fondo de catálogo')
+    ru.add_argument('--barrido', type=int, default=0, metavar='PESTANAS',
+                    help='barrido rápido de categorías (scripts/amazon_barrido.py) con estas pestañas en el MISMO Edge: '
+                         'un solo Edge y un solo puerto para todo Amazon; el fondo lo lee el barrido y los listados '
+                         'solo leen novedades. 0 = sin barrido')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
     if args.cmd == 'run':
@@ -653,10 +676,17 @@ def main(argv=None):
         import amazon_edge
         import amazon_autores
         import amazon_listados
+        barrido = arrancar_barrido(args, amazon_edge) if args.barrido else None
         try:
-            loop(args, amazon_edge.fetch, amazon_listados.Barredor(amazon_edge.lector(), fondo=args.fondo) if args.listados else None,
+            loop(args, amazon_edge.fetch,
+                 amazon_listados.Barredor(amazon_edge.lector(), fondo=args.fondo, rapido=barrido is not None)
+                 if args.listados else None,
                  amazon_autores.Lector(amazon_edge.lector()) if args.autores else None)
         finally:
+            if barrido is not None:
+                parar, hilo = barrido
+                parar.set()
+                hilo.join(120)
             amazon_edge.cerrar()
     else:
         # La autorreparación vigila esta publicación como un workflow más (scripts/estado_local.py).

@@ -30,13 +30,21 @@ class GenreCoherenceTest(unittest.TestCase):
         cls.books = builder.published_books(cls.data)
         cls.template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
         cls.hubs = builder.genre_hubs(cls.data, cls.books)
+        # Como el constructor: un solo hub_context para todos los géneros, y cada página se renderiza una vez para
+        # todos los tests (639 s en CI al recalcular el contexto del catálogo entero en cada render, tres veces por género).
+        cls.ctx = builder.hub_context(cls.data, cls.books)
+        cls._html = {}
 
     def tearDown(self):
         builder.GENRE_PICKS.clear()
         builder.GENRE_PICKS.update(builder.load_genre_picks(ROOT))
 
-    def render(self, c, selected):
-        return builder.render_genre(c, selected, self.data, self.books, self.template, self.hubs)
+    def render(self, c, selected, cached=True):
+        if not cached:
+            return builder.render_genre(c, selected, self.data, self.books, self.template, self.hubs, (), self.ctx)
+        if c['id'] not in self._html:
+            self._html[c['id']] = self.render(c, selected, cached=False)
+        return self._html[c['id']]
 
     def test_pick_that_is_also_a_novelty_is_listed_once(self):
         anchor = builder.data_anchor(self.books)
@@ -48,7 +56,7 @@ class GenreCoherenceTest(unittest.TestCase):
             self.skipTest('ningún género con novedades en los datos')
         builder.GENRE_PICKS.clear()
         builder.GENRE_PICKS[c['slug']] = [(b['id'], 'Motivo de prueba número ' + str(i) + ' para entrar en el género.') for i, b in enumerate(recent[:builder.GENRE_PICKS_MIN])]
-        hrefs = list_hrefs(self.render(c, selected))
+        hrefs = list_hrefs(self.render(c, selected, cached=False))
         self.assertEqual(len(hrefs), len(set(hrefs)), 'un libro sale dos veces en la misma página de género')
 
     def test_no_genre_page_repeats_a_book(self):
@@ -85,13 +93,13 @@ class GenreCoherenceTest(unittest.TestCase):
     def test_catalogue_genres_are_the_catalogue_with_the_genre_checked(self):
         """Todos los géneros (A+, 20-21/12): la página del género es el catálogo con ese género marcado y su URL; el JS
         conoce la ruta para que marcar solo ese género en /recomendaciones/ lleve a ella."""
-        ctx = builder.hub_context(self.data, self.books)
+        ctx = self.ctx
         seen = 0
         for c, selected in self.hubs:
             if not builder.is_catalogue_genre(c):
                 continue
             seen += 1
-            html = builder.render_genre(c, selected, self.data, self.books, self.template, self.hubs, (), ctx)
+            html = self.render(c, selected)
             box = f'id="genero={c["id"]}" name="genero" value="{c["id"]}" data-facet="genero" checked>'
             self.assertIn(box, html, c['id'] + ': sin la casilla del género marcada')
             self.assertIn('data-catalogue-format-page="genero"', html)

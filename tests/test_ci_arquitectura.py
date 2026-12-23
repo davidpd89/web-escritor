@@ -22,7 +22,7 @@ import yaml
 
 ROOT = Path(os.environ.get('CI_ARQ_ROOT') or Path(__file__).resolve().parents[1])
 WORKFLOWS = ROOT / '.github' / 'workflows'
-SUITES_PESADAS = {'pa11y', 'lighthouse', 'reflow'}
+SUITES_PESADAS = {'pa11y', 'lighthouse', 'reflow', 'visual', 'indices'}  # visual e indices: 23/12
 DOS_PR = ('Regla: cambio de política de CI en dos PR: 1) el test acepta antiguo y nuevo, '
           '2) el cambio de workflow; ver ADR 0009.')
 
@@ -51,6 +51,17 @@ def contextos(nombre: str) -> list[re.Pattern]:
         texto = str(job.get('name') or job_id)
         out.append(re.compile('^' + '.+'.join(re.escape(p) for p in re.split(r'\$\{\{.*?\}\}', texto)) + '$'))
     return out
+
+
+def qa_tras_desplegar() -> dict:
+    """Inventario de config/qa-main.json (ADR 0004, corte 23/12): la QA de main que lanza main-qa tras desplegar."""
+    ruta = ROOT / 'config' / 'qa-main.json'
+    return json.loads(ruta.read_text(encoding='utf-8'))['workflows'] if ruta.exists() else {}
+
+
+def lanzada_tras_desplegar(nombre: str) -> bool:
+    orq = disparadores(workflow('main-qa.yml'))
+    return nombre in qa_tras_desplegar() and 'Deploy Pages' in str((orq.get('workflow_run') or {}).get('workflows'))
 
 
 def da_contexto(nombre: str, contexto: str) -> bool:
@@ -128,11 +139,9 @@ class ArquitecturaDeCI(unittest.TestCase):
         # La copia de main juzga los ficheros de la PR: quitar workflows de la PR (llevar QA a main) siempre
         # se acepta; añadirlos no. Con la lista exacta, cada recorte bloqueaba su propia PR (#2741).
         en_pr = workflows_en_pr()
-        self.assertLessEqual({'pr-marcadores.yml', 'required-merge-gate.yml'}, en_pr,
-                             'los dos workflows de la puerta obligatoria escuchan pull_request (ADR 0009)')
-        self.assertLessEqual(en_pr, {'content-index-check.yml', 'pr-marcadores.yml', 'required-merge-gate.yml',
-                                     'visual-regression-qa.yml'},
-                             'solo estos workflows pueden escuchar pull_request (ADR 0009); la QA pesada va a main')
+        self.assertEqual(en_pr, {'pr-marcadores.yml', 'required-merge-gate.yml'},
+                         'solo los dos workflows de la puerta obligatoria escuchan pull_request (ADR 0009); '
+                         'content-indexes y visual van a main y de noche')
 
     def test_la_transicion_no_mezcla_con_lo_definitivo(self) -> None:
         cfg = config()
@@ -151,9 +160,13 @@ class ArquitecturaDeCI(unittest.TestCase):
             with self.subTest(nombre):
                 datos = workflow(nombre)
                 on = disparadores(datos)
-                # 23/12 (David): la QA pesada ya no corre en cada push a main; si lo tiene, solo main.
                 if 'push' in on:
+                    # Estado (1): corre con cada push a main (compite por los runners con el despliegue).
                     self.assertEqual((on['push'] or {}).get('branches'), ['main'])
+                elif lanzada_tras_desplegar(nombre):
+                    # Estado (2) (ADR 0004, corte 23/12): la lanza main-qa tras cada «Deploy Pages» en verde.
+                    self.assertIn('workflow_dispatch', on, 'main-qa la lanza con workflow_dispatch')
+                # Estado (3) (23/12, David): solo la pasada nocturna (el schedule se exige abajo).
                 self.assertIn('schedule', on, 'sin schedule no hay pasada nocturna')
                 grupo = datos['concurrency']['group']
                 self.assertIn("'main'", grupo, 'main comparte un grupo: un activo y un pendiente (el último commit)')
@@ -171,6 +184,27 @@ class ArquitecturaDeCI(unittest.TestCase):
                                   'sin pull_request, cancel-in-progress es false o no está: main y la noche '
                                   'coalescen. ' + DOS_PR)
 
+    def test_la_qa_tras_desplegar_no_escucha_push_y_coalesce(self) -> None:
+        """Con config/qa-main.json (ADR 0004, corte 23/12), su inventario no escucha push (el despliegue entra
+        primero), lo lanza main-qa tras «Deploy Pages» y coalesce sin cancelar el run activo."""
+        inventario = qa_tras_desplegar()
+        if not inventario:
+            self.skipTest('aún sin config/qa-main.json: la QA de main corre con push')
+        orq = disparadores(workflow('main-qa.yml'))
+        self.assertNotIn('push', orq)
+        self.assertEqual((orq.get('workflow_run') or {}).get('workflows'), ['Deploy Pages'])
+        self.assertEqual((orq.get('workflow_run') or {}).get('branches'), ['main'])
+        for nombre in inventario:
+            with self.subTest(nombre):
+                datos = workflow(nombre)
+                on = disparadores(datos)
+                self.assertNotIn('push', on, 'la QA de la web no compite con el despliegue por los runners')
+                self.assertIn('workflow_dispatch', on)
+                conc = datos.get('concurrency') or {}
+                self.assertIn("'main'", str(conc.get('group')), 'un activo y un pendiente por workflow')
+                self.assertIs(conc.get('cancel-in-progress', False), False,
+                              'en una ráfaga de despliegues, cancelar dejaría la QA sin terminar nunca')
+
     def test_ningun_obligatorio_es_qa_pesada_salvo_transicion(self) -> None:
         cfg = config()
         for nombre in cfg['postmerge']['workflows']:
@@ -179,7 +213,7 @@ class ArquitecturaDeCI(unittest.TestCase):
 
     def test_ci_plan_no_corre_la_qa_pesada_en_la_pr(self) -> None:
         suites = set(config()['pr']['suites_ci_plan'])
-        self.assertFalse(suites & SUITES_PESADAS, 'Pa11y, Lighthouse y reflow corren en main y de noche (ADR 0009)')
+        self.assertFalse(suites & SUITES_PESADAS, 'Pa11y, Lighthouse, reflow, visual e índices corren en main y de noche (ADR 0009)')
 
     def test_presupuesto_de_jobs_de_la_pr(self) -> None:
         cfg = config()['pr']

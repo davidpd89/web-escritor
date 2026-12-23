@@ -5,6 +5,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+import portada_provisional  # noqa: E402
 
 ROOT=Path(__file__).resolve().parents[1]
 def module(name,file):
@@ -22,7 +23,7 @@ assert data==existing
 assert len(data['libros'])==len(existing['libros']) and len(data['libro_categorias'])==len(existing['libro_categorias'])
 # La hoja real ya no tiene libros (se borró el piloto hecho a mano): una fila sintética sin revisar entra como borrador.
 headers=snapshot['sheets']['01_LIBROS'][0]
-real=next(b for b in existing['libros'] if b['estado']=='publicado')
+real=next(b for b in existing['libros'] if portada_provisional.en_la_web(b))
 fields={'id':'LIB-9999','slug':'libro-de-la-hoja-de-prueba','titulo':real['titulo'],'autor':' | '.join(real['autores'])}
 sheet_snapshot=copy.deepcopy(snapshot)
 sheet_snapshot['sheets']['01_LIBROS']=[headers,[fields.get(h,'') for h in headers]]
@@ -30,7 +31,7 @@ unapproved=copy.deepcopy(review)
 unapproved['reviews']={}
 drafts,report=imp.convert(sheet_snapshot,unapproved,copy.deepcopy(existing),ROOT)
 assert drafts['libros'][0]['id']=='lib-9999' and drafts['libros'][0]['estado']=='borrador' and report[0]['needs_review']
-assert imp.builder.validate(drafts,ROOT)==[b for b in existing['libros'] if b['id'].startswith('isbn-') and b['estado']=='publicado']
+assert imp.builder.validate(drafts,ROOT)==[b for b in existing['libros'] if b['id'].startswith('isbn-') and portada_provisional.en_la_web(b)]
 seen=set()
 payload={'searchResult':{'items':[{'asin':'8498382378','itemInfo':{'title':{'displayValue':'Coraline'}}},{'asin':'bad'}]}}
 assert len(discovery.candidates(payload,seen))==1

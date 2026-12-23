@@ -6,6 +6,7 @@ from urllib.parse import urlsplit, parse_qs
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+import portada_provisional  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -23,7 +24,7 @@ errors = []
 checked = 0
 
 for book in catalogue['libros']:
-    if book['estado'] != 'publicado':
+    if not portada_provisional.en_la_web(book):
         continue
     options = book.get('formatos_compra', [])
     if not options:

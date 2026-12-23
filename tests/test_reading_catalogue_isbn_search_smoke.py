@@ -19,6 +19,7 @@ import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+import portada_provisional  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CARD = re.compile(r'<[a-z]+\s[^>]*\bdata-catalogue-book\b[^>]*>')
@@ -31,7 +32,7 @@ def cards(page):
 
 
 def problemas(catalogue, page):
-    libros = [b for b in catalogue['libros'] if b.get('estado') == 'publicado']
+    libros = [b for b in catalogue['libros'] if portada_provisional.en_la_web(b)]
     tarjetas = list(cards(page))
     con_isbn = {}
     for t in tarjetas:

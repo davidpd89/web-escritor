@@ -33,6 +33,8 @@ from reading_titles import display_title, etiqueta_paginas
 from miles_es import miles
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, work_key
 import reading_cover_store as cover_store
+import reading_evidence
+import seo_grupos
 import portada_provisional
 import reading_author_links as third_party_links
 import site_clock
@@ -609,7 +611,8 @@ def validate(data, root, actual):
     for b in books:
         if b["estado"] != "borrador":
             require(b["id"] in with_active, f"{b['id']}: sin categoría activa", libro=b['id'])
-    published = [b for b in books if b["estado"] == "publicado"]
+    # En la web solo lo publicado con portada real (portada_provisional.en_la_web): el resto sigue validado arriba.
+    published = [b for b in books if portada_provisional.en_la_web(b)]
     # Toda forma de pintar pasa por aquí (render_outputs, tests que llaman a render_hub/render_book): fijar el
     # barrido solo en render_outputs dejaba al resto pintando sin él y el hub no casaba con el generado (#1873).
     global OFFERS_SWEEP, PUBLISHED_URLS  # skipcq: PYL-W0603 - derivado de los libros validados, antes de pintar
@@ -673,7 +676,7 @@ def cached(data, key, compute):
 
 
 def published_books(data):
-    return cached(data, 'published', lambda: [x for x in data['libros'] if x['estado'] == 'publicado'])
+    return cached(data, 'published', lambda: [x for x in data['libros'] if portada_provisional.en_la_web(x)])
 
 
 HEADING_FORMATS = {'tapa-dura': 'tapa dura', 'tapa-blanda': 'tapa blanda', 'ebook': 'ebook', 'audiolibro': 'audiolibro'}
@@ -1006,6 +1009,48 @@ def load_own_texts(root):
     return texts
 
 
+# D4, tarea 2 (23/12/2026, .ci/posicionamiento-d4-2026-12-23.md): en las obras del grupo de tratamiento de la fase
+# vigente (seo_grupos.FASE), los bloques que reading_evidence.clasificar da por «suppress» (solo título, formato,
+# páginas o metadatos; o «Qué formato elegir», que ya dice el selector) no se pintan. Se quitan de OWN_TEXTS, así que
+# el mismo filtro vale para la ficha (y Pagefind, que la indexa), la metadescripción (y la descripción del WebPage en
+# el JSON-LD), la tarjeta y llms.txt. data/reading-texts no se toca: con FASE = 0 las fichas vuelven a como estaban.
+# El control (seo_grupos, cubos 0-19) y el resto no cambian.
+RETIRADOS = {}  # id de ficha → [(módulo, motivo)] retirados en esta build
+
+
+def retirar_sin_evidencia(texts, data, root, fase=None):
+    """Quita de `texts` (id → textos de load_own_texts) los bloques suppress de las fichas del grupo tratamiento.
+
+    Una ficha que se queda sin bloques sale de `texts`: sin «Antes de elegir este libro» ni la cabecera «Sinopsis de la
+    editorial» que lo cierra, y con la meta de una ficha sin textos propios. Devuelve {id: [(módulo, motivo)]}."""
+    fase = seo_grupos.FASE if fase is None else fase
+    ediciones = seo_grupos.ediciones_de_obra(root)
+    fichas = {b['id']: b for b in data['libros']}
+    retirados = {}
+    for bid in list(texts):
+        ficha = fichas.get(bid)
+        if ficha is None or seo_grupos.grupo_libro(bid, ediciones, fase) != 'tratamiento':
+            continue
+        quedan, fuera = [], []
+        for x in texts[bid]['bloques']:
+            estado, motivo = reading_evidence.clasificar(x, ficha)
+            if estado == 'suppress':
+                fuera.append((x['modulo'], motivo))
+            else:
+                quedan.append(x)
+        if not fuera:
+            continue
+        retirados[bid] = fuera
+        if quedan:
+            texts[bid] = {**texts[bid], 'bloques': quedan}
+        else:
+            del texts[bid]
+    vacias = sum(1 for bid in retirados if bid not in texts)
+    print(f'[D4 fase {fase} %] {len(retirados)} fichas del grupo tratamiento sin {sum(map(len, retirados.values()))} '
+          f'bloques suppress ({vacias} sin ningún bloque)', file=sys.stderr, flush=True)
+    return retirados
+
+
 WORKS_PATH = 'data/reading-works.json'
 # Obras verificadas con más de una edición publicada: id de obra → (título, autores, [ediciones]). Lo rellena
 # render_outputs con data/reading-works.json (scripts/reading-works.py, que actualiza la carga antes del builder).
@@ -1032,7 +1077,7 @@ def load_works(root, books):
 WORK_ID_PREFIX = 'urn:davidportodiaz:obra:'
 
 
-def work_schema(b):
+def work_schema(b, anchor=None):
     """`exampleOfWork` para el Book de la edición, o {} si no pertenece a una obra publicada.
 
     La obra va anidada y no como nodo propio del @graph: la página sigue teniendo un único Book de primer nivel (la
@@ -1043,7 +1088,228 @@ def work_schema(b):
     title, authors, editions = WORK_EDITIONS[wid]
     return {'exampleOfWork': {'@type': 'Book', '@id': WORK_ID_PREFIX + wid, 'name': title,
                               'author': [{'@type': 'Person', 'name': a} for a in authors],
-                              'workExample': [{'@id': SITE + url(e) + '#book'} for e in editions if e['id'] != b['id']]}}
+                              'workExample': [edition_example(e, anchor) for e in editions if e['id'] != b['id']]}}
+
+
+# Comparador de ediciones (D4, tarea 7; diseño aprobado por David el 23/12/2026, tablero «Tarea 7»). Solo obras del
+# registro verificado con 2+ ediciones publicadas (las mismas de `exampleOfWork`). Cada celda sale de un campo de la
+# ficha; sin dato, «—»; una fila sin dato en ninguna columna no se pinta. El ISBN no se ve: va solo en el JSON-LD.
+EDITION_COMPARE_SCROLL = 5  # desde aquí, desplazamiento lateral con la primera columna fija
+EDITION_FAQ_ID = '#preguntas-ediciones'
+BOOK_FORMATS_SCHEMA = {'tapa-dura': 'Hardcover', 'tapa-blanda': 'Paperback', 'ebook': 'EBook', 'audiolibro': 'AudiobookFormat'}
+
+
+def work_editions(b):
+    """Ediciones publicables de la obra de `b` (2 o más), de la más reciente a la más antigua; [] si no hay obra."""
+    wid = WORK_OF.get(b['id'])
+    if not wid:
+        return []
+    return sorted(WORK_EDITIONS[wid][2], key=lambda e: (edition_date(e), e['id']), reverse=True)
+
+
+def edition_date(e):
+    """La fecha más precisa que consta («2024-03-01», «2024-03» o «2024»); '' si ninguna."""
+    return str(e.get('fecha_publicacion') or e.get('fecha_publicacion_parcial') or e.get('anio_publicacion') or '')
+
+
+def edition_price(e, anchor):
+    """Oferta vigente del formato de la propia edición (no la de otro formato que agrupe la ficha), o None."""
+    own = e.get('formato_edicion')
+    return next((o for o in purchase_formats(e) if o.get('formato') == own and o.get('precio_centimos')
+                 and offer_is_current(o, anchor)), None)
+
+
+def edition_format(e):
+    """«Tapa dura», «Libro de bolsillo»…: la primera parte de `edicion`, la misma fila «Edición» de la ficha."""
+    return (e.get('edicion') or '').split(' · ')[0].strip()
+
+
+def edition_subtitle(e, editions):
+    """Lo que el título de la edición añade al título común de la obra: «Cumbres borrascosas (edición especial
+    conmemorativa)» → «Edición especial conmemorativa». '' si no añade nada."""
+    titles = [x['titulo'].strip() for x in editions]
+    common = os.path.commonprefix([t.casefold() for t in titles])
+    # Prefijo cortado en una palabra: se retrocede al último separador si algún título sigue con una letra.
+    while common and any(len(t) > len(common) and t[len(common)].isalnum() and common[-1].isalnum() for t in titles):
+        common = common[:-1]
+    common = common.rstrip(' .:,;-–—([')
+    if len(common) < 3:
+        return ''
+    rest = e['titulo'].strip()[len(common):]
+    parts = [re.sub(r'\s+', ' ', p).strip(' .:,;-–—[]') for p in re.split(r'[()]', rest)]
+    text = ' · '.join(p for p in parts if p)
+    return (text[:1].upper() + text[1:])[:90]
+
+
+def edition_extras(e):
+    """Extras con fuente (otros papeles de la ficha de Amazon: ilustración, prólogo…); '' si no consta ninguno."""
+    return '; '.join(x['papel'][:1].upper() + x['papel'][1:] + ': ' + x['nombre'] for x in e.get('otros_papeles') or [])
+
+
+def edition_label(e, with_format=True):
+    """Cómo se nombra una edición en las respuestas: «la de Penguin Clásicos (tapa dura, 2021)»."""
+    detail = ', '.join(x for x in (with_format and edition_format(e).lower(), edition_date(e)[:4]) if x)
+    return 'la de ' + (e.get('editorial') or 'otra editorial') + (f' ({detail})' if detail else '')
+
+
+def unique_extreme(values, pick):
+    """Índice del único valor máximo/mínimo (`pick`) entre los que constan, con al menos dos datos; None si empata."""
+    known = [(v, i) for i, v in enumerate(values) if v is not None]
+    if len(known) < 2:
+        return None
+    best = pick(v for v, _ in known)
+    winners = [i for v, i in known if v == best]
+    return winners[0] if len(winners) == 1 else None
+
+
+def edition_badges(editions, prices):
+    """Insignia por columna: Novedad (la más reciente), La más económica (menor precio con dato) y Para regalar (tapa
+    dura especial o conmemorativa). Sin dato o con empate, sin insignia."""
+    out = [[] for _ in editions]
+    for i, e in enumerate(editions):
+        if e.get('formato_edicion') == 'tapa-dura' and (EDITION_BADGE.search(e['titulo']) or EDITION_BADGE.search(e.get('edicion') or '')):
+            out[i].append('Para regalar')
+    dates = [edition_date(e) or None for e in editions]
+    newest = unique_extreme(dates, max)
+    # «2024» frente a «2024-05»: no se sabe cuál es más reciente.
+    if newest is not None and not any(d and j != newest and dates[newest].startswith(d) for j, d in enumerate(dates)):
+        out[newest].insert(0, 'Novedad')
+    cheapest = unique_extreme([o['precio_centimos'] if o else None for o in prices], min)
+    if cheapest is not None:
+        out[cheapest].append('La más económica')
+    return out
+
+
+def edition_differences(editions):
+    """«Qué la distingue»: solo diferencias comprobadas entre las ediciones (formato único, más o menos páginas, marca
+    de edición en el título, traducción o extras que no tienen las demás). '' en la columna que no difiere en nada."""
+    formats = [edition_format(e) or None for e in editions]
+    pages = [e.get('numero_paginas') or None for e in editions]
+    most, least = unique_extreme(pages, max), unique_extreme(pages, min)
+    translators = [tuple(e.get('traductores') or ()) for e in editions]
+    out = []
+    for i, e in enumerate(editions):
+        said = []
+        mark = EDITION_BADGE.search(e['titulo'])
+        if mark and sum(1 for x in editions if EDITION_BADGE.search(x['titulo'])) < len(editions):
+            said.append('Edición ' + mark.group(1).lower())
+        if formats[i] and len({f for f in formats if f}) > 1 and formats.count(formats[i]) == 1:
+            said.append('La única en ' + formats[i].lower())
+        if i == most:
+            said.append('La de más páginas')
+        elif i == least:
+            said.append('La de menos páginas')
+        if translators[i] and sum(1 for t in translators if t) > 1 and translators.count(translators[i]) == 1:
+            said.append('Traducción distinta')
+        if e.get('otros_papeles') and sum(1 for x in editions if x.get('otros_papeles')) < len(editions):
+            said.append('Con extras que no traen las demás')
+        out.append('; '.join(said))
+    return out
+
+
+def edition_faq(editions, prices):
+    """[(pregunta, respuesta)] de «Preguntas sobre las ediciones», generadas de los datos; la que no tiene dato no sale."""
+    faq = []
+    priced = sorted(((o['precio_centimos'], e, o) for e, o in zip(editions, prices) if o), key=lambda x: x[0])
+    if unique_extreme([o['precio_centimos'] if o else None for o in prices], min) is not None:
+        cents, e, o = priced[0]
+        rest = '; '.join(f'{edition_label(x)}, {money(c)}' for c, x, _ in priced[1:])
+        faq.append(('¿Qué edición es más barata?',
+                    f'La más económica es {edition_label(e)}: {money(cents)} en Amazon (precio comprobado el {fecha_es(o["fecha_verificacion"])}). '
+                    f'Las demás con precio: {rest}.'))
+    hard = [e for e in editions if e.get('formato_edicion') == 'tapa-dura']
+    if hard:
+        names = [edition_label(e, with_format=False) for e in hard]
+        joined = names[0] if len(names) == 1 else ', '.join(names[:-1]) + ' y ' + names[-1]
+        faq.append(('¿Cuál tiene tapa dura?', ('Tiene tapa dura ' if len(hard) == 1 else 'Tienen tapa dura ') + joined + '.'))
+    translated = [e for e in editions if e.get('traductores')]
+    if translated:
+        faq.append(('¿Quién traduce cada edición?', ' '.join(
+            f"{(lbl := edition_label(e))[:1].upper() + lbl[1:]}: traducción de {', '.join(e['traductores'])}." for e in translated)))
+    return faq
+
+
+def edition_example(e, anchor=None):
+    """Nodo `workExample` de una edición para el Book de la obra: identificadores y datos de la edición con su oferta.
+    Sin `name`: el @id ya la nombra, y repetir el título haría chocar la obra con la edición que se llama igual
+    (scripts/check-canonical-entity-ids.py)."""
+    anchor = anchor or (HOY or site_clock.site_today().isoformat())
+    node = {'@type': 'Book', '@id': SITE + url(e) + '#book', 'url': SITE + url(e)}
+    if e.get('isbn13'):
+        node['isbn'] = e['isbn13']
+    if e.get('formato_edicion') in BOOK_FORMATS_SCHEMA:
+        node['bookFormat'] = 'https://schema.org/' + BOOK_FORMATS_SCHEMA[e['formato_edicion']]
+    if e.get('numero_paginas'):
+        node['numberOfPages'] = e['numero_paginas']
+    d = e.get('fecha_publicacion') or e.get('fecha_publicacion_parcial')
+    if d and d <= (e.get('fecha_actualizacion') or d):
+        node['datePublished'] = d
+    if e.get('editorial'):
+        node['publisher'] = {'@type': 'Organization', 'name': e['editorial']}
+    if e.get('idioma'):
+        node['inLanguage'] = e['idioma']
+    if e.get('traductores'):
+        node['translator'] = [{'@type': 'Person', 'name': n} for n in e['traductores']]
+    o = edition_price(e, anchor)
+    if o:
+        upcoming = (e.get('fecha_publicacion') or '') > anchor
+        node['offers'] = {'@type': 'Offer', 'price': f"{o['precio_centimos'] / 100:.2f}", 'priceCurrency': 'EUR',
+                          'availability': 'https://schema.org/' + ('PreOrder' if upcoming else 'InStock'),
+                          'url': amazon_es(o['url'])}
+    return node
+
+
+def edition_compare(b, anchor):
+    """(tabla «Compara las ediciones», «Preguntas sobre las ediciones», FAQPage o None). Vacío con menos de 2 ediciones."""
+    editions = work_editions(b)
+    if len(editions) < 2:
+        return '', '', None
+    prices = [edition_price(e, anchor) for e in editions]
+    badges = edition_badges(editions, prices)
+    heads = []
+    for e, marks in zip(editions, badges):
+        cover = image(e, True, '120px', 'catalogue-editions__cover', '')
+        cover = cover if e['id'] == b['id'] else f'<a href="{url(e)}" tabindex="-1" aria-hidden="true">{cover}</a>'
+        name = esc(e.get('editorial') or edition_format(e) or 'Edición')
+        name = f'<span aria-current="page">{name}</span>' if e['id'] == b['id'] else f'<a href="{url(e)}">{name}</a>'
+        sub = edition_subtitle(e, editions)
+        heads.append('<th scope="col">' + cover + f'<span class="catalogue-editions__name">{name}</span>'
+                     + (f'<span class="catalogue-editions__sub">{esc(sub)}</span>' if sub else '')
+                     + ''.join(f'<span class="catalogue-editions__badge">{esc(x)}</span>' for x in marks) + '</th>')
+    rows = [('Formato', [edition_format(e) for e in editions]),
+            ('Páginas', [etiqueta_paginas(e['numero_paginas']) if e.get('numero_paginas') else '' for e in editions]),
+            ('Precio', [money(o['precio_centimos']) if o else '' for o in prices]),
+            ('Traducción', [', '.join(e.get('traductores') or []) for e in editions]),
+            ('Extras', [edition_extras(e) for e in editions]),
+            ('Publicada', [publication_date_label(e) for e in editions]),
+            ('Qué la distingue', edition_differences(editions))]
+    body = ''.join(f'<tr><th scope="row">{label}</th>' + ''.join(f'<td>{esc(v) if v else "—"}</td>' for v in values) + '</tr>'
+                   for label, values in rows if any(values))
+    buttons = []
+    for e in editions:
+        href = amazon_destination(e)
+        buttons.append(f'<td><a class="catalogue-buy-link catalogue-editions__buy" href="{esc(href)}" target="_blank" rel="sponsored nofollow noopener noreferrer" '
+                       f'aria-label="Ver en Amazon: {esc(e.get("editorial") or display_title(e["titulo"]))}, {esc(edition_format(e).lower())} (otra pestaña)">Ver en Amazon</a></td>'
+                       if href else '<td>—</td>')
+    body += '<tr><th scope="row"><span class="sr-only">Comprar</span></th>' + ''.join(buttons) + '</tr>'
+    many = ' data-editions-scroll' if len(editions) >= EDITION_COMPARE_SCROLL else ''
+    table = ('<section class="catalogue-editions" aria-labelledby="compara-ediciones"><h2 id="compara-ediciones">Compara las ediciones</h2>'
+             f'<div class="catalogue-editions__scroll" role="region" aria-labelledby="compara-ediciones" tabindex="0">'
+             f'<table class="catalogue-editions__table" data-editions="{len(editions)}"{many}>'
+             '<thead><tr><td></td>' + ''.join(heads) + '</tr></thead><tbody>' + body + '</tbody></table></div></section>')
+    faq = edition_faq(editions, prices)
+    if not faq:
+        return table, '', None
+    faq_html = ('<section class="catalogue-editions-faq" aria-labelledby="preguntas-ediciones"><h2 id="preguntas-ediciones">Preguntas sobre las ediciones</h2>'
+                + ''.join(f'<details class="catalogue-details"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq) + '</section>')
+    return table, faq_html, faq
+
+
+def edition_faq_schema(canonical, faq):
+    """FAQPage con las mismas preguntas y respuestas que «Preguntas sobre las ediciones» (excepción acotada a la
+    retirada A.7: solo este nodo y solo en fichas de libro; scripts/check-recomendaciones-no-faqpage.py)."""
+    return {'@type': 'FAQPage', '@id': canonical + EDITION_FAQ_ID,
+            'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}
 
 
 AUTHOR_TEXTS_DIR = 'data/reading-author-texts'
@@ -1238,7 +1504,7 @@ def _shared_own_metas(data):
     (tests, comprobaciones sueltas), donde cached() recalcularía en cada ficha y el coste crecería con el cuadrado."""
     if catalogue_cache(data) is not None:
         return cached(data, 'own_meta_shared', lambda: _compute_shared_own_metas(data))
-    key = tuple(x['id'] for x in data['libros'] if x['estado'] == 'publicado' and x['id'] in OWN_TEXTS)
+    key = tuple(x['id'] for x in data['libros'] if portada_provisional.en_la_web(x) and x['id'] in OWN_TEXTS)
     if _OWN_META_SHARED.get('key') != key:
         _OWN_META_SHARED.update(key=key, shared=_compute_shared_own_metas(data))
     return _OWN_META_SHARED['shared']
@@ -1399,7 +1665,7 @@ def book_title(b, books=()):
     """Título SEO de hasta 75 caracteres que conserva el autor; el ISBN solo entra si el título corto choca con otra ficha."""
     if isinstance(books, dict):
         # Firma de main: el catálogo entero; solo cuentan las fichas publicadas.
-        books = [x for x in books.get('libros', []) if x.get('estado') == 'publicado']
+        books = [x for x in books.get('libros', []) if portada_provisional.en_la_web(x)]
     authors = ', '.join(b['autores'])
     clash = {x['titulo'].casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores']}
     clash |= {t.casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores'] for t in short_titles(x['titulo'])}
@@ -1991,13 +2257,10 @@ def special_edition(b):
     return bool(EDITION_BADGE.search(b.get('titulo') or ''))
 
 
-SELF_PUBLISHED = 'autopublicado'
-
-
 def edition_tokens(b):
-    """Valores del grupo «Edición» del panel que lleva el libro (data-categories y recuentos): edición especial y
-    autopublicado (campo derivado en la carga, reading_autopublicado). El JS los filtra como cualquier categoría."""
-    return ([SPECIAL_EDITION] if special_edition(b) else []) + ([SELF_PUBLISHED] if b.get('autopublicado') is True else [])
+    """Valores del grupo «Edición» del panel que lleva el libro (data-categories y recuentos): edición especial.
+    Los autopublicados no tienen casilla (David, 23/12): no salen en la web (portada_provisional.en_la_web)."""
+    return [SPECIAL_EDITION] if special_edition(b) else []
 
 
 def edition_badge(b):
@@ -2854,12 +3117,9 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
     facets += facet_group('formato', 'Formato', [(k, 'Edición de bolsillo' if k == 'bolsillo' else t) for k, t in FORMATS.items()], counts=counts)
     # Ediciones especiales (David, 22/12): la casilla filtra por la categoría que lleva la tarjeta con la cinta;
     # reading-catalogue.js trata cualquier faceta nueva como categoría, sin código propio.
-    # «Autopublicados» (KDP, Lulu, autor-editor; 23/12) es una casilla más del mismo grupo, sin diseño nuevo, y solo
-    # sale si algún libro de la vista lo es.
-    editions = [(v, t) for v, t in ((SPECIAL_EDITION, 'Ediciones especiales'), (SELF_PUBLISHED, 'Autopublicados'))
-                if counts is None and v == SPECIAL_EDITION or counts and counts.get(('edicion', v), 0)]
-    if editions:
-        facets += facet_group('edicion', 'Edición', editions, counts=counts)
+    # Sin casilla de autopublicados (David, 23/12): no se publican (portada_provisional.en_la_web).
+    if counts is None or counts.get(('edicion', SPECIAL_EDITION), 0):
+        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Ediciones especiales')], counts=counts)
     # El precio y los descuentos usan el único grupo de casillas «Formato».
     # Se conserva el parámetro antiguo en un campo oculto para enlaces ya compartidos.
     price = '<select hidden aria-label="Formato del precio" name="precio_formato" data-filter="precio_formato"><option value=""></option>' + ''.join(f'<option value="{k}">{esc(FORMATS[k])}</option>' for k in PRICE_FILTER_FORMATS) + '</select>'
@@ -3385,7 +3645,8 @@ def pilot_blocks(data):
     comparten un shingle del prefijo de rareza (`_pilot_prefix`) y a esos se les calcula el Jaccard exacto con la
     misma división: mismos elegidos, mismo orden."""
     def pick():
-        pool = [x for x in published_books(data) if x['id'] not in OWN_TEXTS]
+        # Las fichas que la D4 deja sin bloques no entran: el piloto cambiaría de fichas, también las del control.
+        pool = [x for x in published_books(data) if x['id'] not in OWN_TEXTS and x['id'] not in RETIRADOS]
         pool.sort(key=lambda x: (len(x.get('sinopsis_completa') or x.get('descripcion_breve') or ''), x['id']))
         # Los PILOT_LIMIT primeros se pintan siempre (cada vuelta elige como mucho uno): de ellos sale el orden fijo
         # de rareza de los shingles, igual para todos los bloques (lo exige el filtro por prefijo).
@@ -3529,14 +3790,17 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     if b.get('avisos_contenido'):
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     channel=genre_channel(cats)
-    main+=details+editorial_signals(b)+extra+'</div></article>'+genre_channel_cta(channel,'book')+related_books(data,b)+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
+    compare,compare_faq,faq=edition_compare(b,anchor)
+    main+=details+editorial_signals(b)+extra+'</div></article>'+compare+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
     authors=author_records()
-    work_props=work_schema(b)
+    work_props=work_schema(b,anchor)
     saga=book_saga(b,authors)
     schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':a['pais']}} if a.get('pais') else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':saga['nombre']}} if saga else {'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':b['saga_amazon']['nombre']},**({'position':b['saga_amazon']['numero']} if b['saga_amazon'].get('numero') else {})} if b.get('saga_amazon') else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,**({'item':{'@id':canonical+'#book'}} if i-1==saga_position(saga,b['titulo']) else {})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
     # La serie de Amazon con página propia (render_saga): el BookSeries de la ficha apunta a ella.
     if (series_page := saga_page_of(data, b)) and not saga and schema['@graph'][0].get('isPartOf', {}).get('name') == b['saga_amazon']['nombre']:
         schema['@graph'][0]['isPartOf']['url'] = SITE + saga_url(series_page)
+    if faq:
+        schema['@graph'].append(edition_faq_schema(canonical,faq))
     if reviews:
         schema['@graph'][0]['review']=[{'@type':'Review','author':{'@type':'Person','name':r['nombre_publico']},'datePublished':r['fecha_envio'],'name':r['titulo_resena'],'reviewBody':r['texto_resena'],'reviewRating':{'@type':'Rating','ratingValue':r['puntuacion'],'bestRating':5,'worstRating':1}} for r in reviews]
         schema['@graph'][0]['aggregateRating']={'@type':'AggregateRating','ratingValue':round(sum(r['puntuacion'] for r in reviews)/len(reviews),2),'ratingCount':len(reviews),'bestRating':5,'worstRating':1}
@@ -3572,7 +3836,7 @@ def related_pool(data):
     indexed = CATEGORY_INDEX is not None and CATEGORY_INDEX[0] is data
     if indexed and _RELATED_POOL.get('index') is CATEGORY_INDEX:
         return _RELATED_POOL
-    books = [x for x in data['libros'] if x['estado'] == 'publicado']
+    books = [x for x in data['libros'] if portada_provisional.en_la_web(x)]
     index = category_index(data)
     cats = {x['id']: {c['id'] for c in categories(data, x, index)} for x in books}
     counts = {}
@@ -5916,11 +6180,15 @@ class _Fases:
                 fh.write('\n')
 
 
-def load_texts(root):
+def load_texts(root, data=None):
     """Carga los textos propios (fichas, autores, sellos, géneros) en sus tablas globales. render_outputs la llama;
-    quien pinte una página suelta (tests de humo) también, para ver lo mismo que el build real (#2648)."""
+    quien pinte una página suelta (tests de humo) también, para ver lo mismo que el build real (#2648). Con `data`
+    (el catálogo) aplica además la retirada D4 de los bloques sin evidencia (retirar_sin_evidencia)."""
     OWN_TEXTS.clear()
     OWN_TEXTS.update(load_own_texts(root))
+    RETIRADOS.clear()
+    if data is not None:
+        RETIRADOS.update(retirar_sin_evidencia(OWN_TEXTS, data, root))
     AUTHOR_TEXTS.clear()
     AUTHOR_TEXTS.update(load_author_texts(root))
     PUBLISHER_TEXTS.clear()
@@ -5937,7 +6205,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     books = validate(data, root)  # fija OFFERS_SWEEP
     set_route_ages(data['libros'])
     fases.marca('validar')
-    load_texts(root)
+    load_texts(root, data)
     WORK_EDITIONS.clear()
     WORK_OF.clear()
     editions, work_of = load_works(root, books)
