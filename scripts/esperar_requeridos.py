@@ -6,6 +6,7 @@ montaba a mano (uno dio FIN con 0 checks). Este script lee del ruleset qué es o
   0  todos los obligatorios en verde (fusionar ya; lo no obligatorio se arregla después en main)
   1  un obligatorio en rojo (lo nombra: arreglar la clase de fallo, no esperar al resto)
   2  sin respuesta en --plazo minutos
+  3  obligatorios en verde, pero --fusionar no pudo fusionar (lo nombra)
 
 Uso: python scripts/esperar_requeridos.py 1935 [--plazo 90] [--fusionar]
 """
@@ -17,9 +18,12 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
 from checks_vigentes import vigentes  # noqa: E402
+import proceso  # noqa: E402
 
 REPO = 'davidpd89/web-escritor'
+PLAZO_GH_S = 300
 
 
 def numero_pr(pr) -> str:
@@ -31,7 +35,8 @@ def numero_pr(pr) -> str:
 
 
 def gh(*args: str) -> str:
-    return subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', check=True).stdout
+    return proceso.run(['gh', *args], timeout=PLAZO_GH_S, capture_output=True, stdin=subprocess.DEVNULL, text=True,
+                       encoding='utf-8', check=True).stdout
 
 
 def obligatorios(rama: str = 'main') -> set[str]:
@@ -60,9 +65,45 @@ def estado(pr: int, requeridos: set[str]) -> tuple[list[str], list[str]]:
 
 def _checks(pr: int) -> str:
     # gh pr checks sale con código 8 mientras hay pendientes y 1 con rojos: no es un error de la llamada.
-    r = subprocess.run(['gh', 'pr', 'checks', numero_pr(pr), '-R', REPO, '--json', 'name,bucket,link,workflow'],
-                       capture_output=True, text=True, encoding='utf-8')
+    # Sin respuesta a tiempo cuenta como «sin checks»: todo sigue pendiente y se vuelve a preguntar.
+    try:
+        r = proceso.run(['gh', 'pr', 'checks', numero_pr(pr), '-R', REPO, '--json', 'name,bucket,link,workflow'],
+                        timeout=PLAZO_GH_S, capture_output=True, stdin=subprocess.DEVNULL, text=True, encoding='utf-8')
+    except subprocess.TimeoutExpired:
+        return '[]'
     return r.stdout or '[]'
+
+
+def estado_pr(pr: int) -> str:
+    """OPEN, MERGED o CLOSED; vacío si gh no contesta a tiempo."""
+    try:
+        r = proceso.run(['gh', 'pr', 'view', numero_pr(pr), '-R', REPO, '--json', 'state', '-q', '.state'],
+                        timeout=PLAZO_GH_S, capture_output=True, stdin=subprocess.DEVNULL, text=True, encoding='utf-8')
+    except subprocess.TimeoutExpired:
+        return ''
+    return (r.stdout or '').strip()
+
+
+def fusionar(pr: int) -> int:
+    """Squash con plazo y sin entrada. 23/12: cuatro vigilantes (#2711, #2713, #2714, #2704) seguían vivos horas
+    después de que el auto-merge fusionara sus PR: `gh pr merge` sin plazo y con la entrada heredada se quedó
+    esperando. Ya fusionada (por el auto-merge) cuenta como éxito; el plazo mata el árbol de gh, no solo el hijo."""
+    if estado_pr(pr) == 'MERGED':
+        print(f'#{pr}: ya fusionada', flush=True)
+        return 0
+    try:
+        r = proceso.run(['gh', 'pr', 'merge', numero_pr(pr), '-R', REPO, '--squash'], timeout=PLAZO_GH_S,
+                        capture_output=True, stdin=subprocess.DEVNULL, text=True, encoding='utf-8')
+    except subprocess.TimeoutExpired:
+        r = None
+    if r is not None and r.returncode == 0:
+        return 0
+    if estado_pr(pr) == 'MERGED':
+        print(f'#{pr}: ya fusionada', flush=True)
+        return 0
+    motivo = 'sin respuesta de gh pr merge en %d s' % PLAZO_GH_S if r is None else (r.stderr or r.stdout or '').strip()
+    print(f'#{pr}: no se pudo fusionar: {motivo}', flush=True)
+    return 3
 
 
 def main(argv=None) -> int:
@@ -83,9 +124,7 @@ def main(argv=None) -> int:
             return 1
         if not pendientes:
             print(f'#{a.pr}: los {len(requeridos)} obligatorios en verde', flush=True)
-            if a.fusionar:
-                subprocess.run(['gh', 'pr', 'merge', numero_pr(a.pr), '-R', REPO, '--squash'], check=True)
-            return 0
+            return fusionar(a.pr) if a.fusionar else 0
         if time.monotonic() > fin:
             print(f'#{a.pr}: sin terminar en {a.plazo:.0f} min: {", ".join(pendientes)}', flush=True)
             return 2
