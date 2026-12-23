@@ -404,6 +404,36 @@ def apply_ficha(book, record, asins=None):
     return puestos
 
 
+def _asin_enlace(url):
+    m = re.search(r'amazon[.]es/(?:[^?#]*/)?(?:dp|gp/product)/([A-Z0-9]{10})', url or '') if isinstance(url, str) else None
+    return m[1] if m else None
+
+
+def marcar_solo_terceros(book, estados, record):
+    """libro.formatos_solo_terceros: los formatos del libro cuyo ASIN la ficha dice que solo venden otros vendedores
+    («1 opción a partir de…»); el builder no los enlaza (purchase_formats). Se casa por ASIN, no por nombre, para no
+    marcar el formato de otra edición que agrupe la ficha. Lo que esta lectura no vio se queda como estaba; lo que vio
+    vendido por Amazon (o agotado, o en preventa) se desmarca. Devuelve 'solo_terceros' si cambió."""
+    if not isinstance(estados, list):
+        return None  # ficha anterior al 23/12 o sin selector: no se sabe
+    leidos = {e['asin']: e.get('estado') for e in estados if isinstance(e, dict) and isinstance(e.get('asin'), str)}
+    enlaces = [(o.get('formato'), _asin_enlace(o.get('url'))) for o in book.get('formatos_compra') or [] if isinstance(o, dict)]
+    if book.get('formato_edicion'):
+        enlaces.append((book['formato_edicion'], _asin_enlace(book.get('url_amazon_afiliada'))))
+    antes = list((book.get('formatos_solo_terceros') or {}).get('formatos') or [])
+    marcados = [f for f in antes if not any(fmt == f and asin in leidos for fmt, asin in enlaces)]
+    for fmt, asin in enlaces:
+        if fmt and leidos.get(asin) == 'terceros' and fmt not in marcados:
+            marcados.append(fmt)
+    if marcados == antes:
+        return None
+    if marcados:
+        book['formatos_solo_terceros'] = {'fecha': str(record.get('fecha') or '')[:10], 'formatos': marcados}
+    else:
+        book.pop('formatos_solo_terceros', None)
+    return 'solo_terceros'
+
+
 def apply_ficha_completa(book, record, ficha, asins):
     '''El resto de la ficha (docs/amazon-campos.md §8): más vendidos, traductores y otros papeles, medidas y peso de
     esta edición, «también compraron/vieron» como libros del catálogo, serie sin número y fecha que faltaba. Lo que
@@ -466,6 +496,8 @@ def apply_ficha_completa(book, record, ficha, asins):
             else:
                 book.pop(campo, None)
             puestos.append(campo)
+    if (cambio := marcar_solo_terceros(book, ficha.get('disponibilidad_formatos'), record)):
+        puestos.append(cambio)
     serie = ficha.get('serie')
     if not book.get('saga_amazon') and not ficha.get('saga') and isinstance(serie, str) and serie.strip():
         book['saga_amazon'] = {'nombre': serie.strip()}

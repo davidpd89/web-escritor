@@ -12,7 +12,8 @@
     const nombre = T(li.querySelector('.swatch-title-text, .slot-title, a span')?.innerText) || T(li.innerText).split(' ')[0];
     const texto = T(li.innerText);
     const precio = T(li.querySelector('.apex-pricetopay-value [aria-hidden="true"], .a-color-price, .slot-price')?.innerText) || null;
-    return { nombre, asin, precio, socio: /suscripci/i.test(texto), seleccionado: li.getAttribute('data-initiallyselected') === 'true' || /\bselected\b/.test(li.className), texto: texto.slice(0, 160) };
+    // texto: «1 opción a partir de…», «No disponible»… (reading_amazon_market.ficha_disponibilidad decide quién lo vende).
+    return { nombre, asin, precio, socio: /suscripci/i.test(texto), seleccionado: li.getAttribute('data-initiallyselected') === 'true' || /\bselected\b/.test(li.className), texto: texto.slice(0, 240) };
   }).filter(f => f.asin);
   const detalles = {};
   document.querySelectorAll('#detailBullets_feature_div li').forEach(li => {
@@ -68,6 +69,13 @@
     formatos, detalles, mas_vendidos, migas, migas_nodos, pvp, firma, autores_tarjeta, carruseles,
     bio_editorial: T(bioEditorial?.nextElementSibling?.innerText) || null,
     disponibilidad: T(q('#availability')?.innerText) || null,
+    // Histograma 5★…1★: una fila por estrella con su porcentaje (aria-label o texto). Carga diferida (ADR 0011): solo
+    // está si la ficha ya lo pintó; reading_amazon_market.ficha_histograma lo interpreta.
+    histograma: [...document.querySelectorAll('#histogramTable tr, #histogramTable li, #cm_cr_dp_d_rating_histogram li')]
+      .map(f => T(f.querySelector('[aria-label]')?.getAttribute('aria-label') || f.innerText)).filter(Boolean),
+    // «Nuevo y de segunda mano desde…» / «Segunda mano desde…» (otros vendedores): lo interpreta ficha_segunda_mano.
+    segunda_mano: [...document.querySelectorAll('#olpLinkWidget_feature_div, #usedAccordionRow, #usedBuySection')]
+      .map(e => T(e.innerText)).filter(Boolean).join(' | ') || null,
     precio: T(q('#corePriceDisplay_desktop_feature_div .apex-pricetopay-value [aria-hidden="true"]')?.textContent) ||
       T(q('#corePriceDisplay_desktop_feature_div .a-price .a-offscreen')?.textContent) || null,
     // Audible pinta el de socio y el de compra; el de socio es siempre el menor (lo elige reading_amazon_market).

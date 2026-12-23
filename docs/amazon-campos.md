@@ -94,12 +94,12 @@ por fecha. Para tenerla hay que añadir una pasada por relevancia por departamen
 |---|---|---|---|---|---|
 | Sinopsis | `bookDescription_feature_div` | ✅ (arreglada el 21/12, ver §7) | ficha del libro; las altas de Amazon llegan sin ella | — | [ ] |
 | Formatos y precios (twister) | `#tmmSwatches`, `#inline-twister-row-media_format` | ✅ | botón de compra al formato que se vende | — | [ ] |
-| «1 opción a partir de…» | twister | ❌ | saber que un formato solo lo venden terceros | alta | [ ] |
-| Disponibilidad | `availabilityInsideBuyBox` («En stock») | ❌ | no mandar a un formato agotado | alta | [ ] |
+| «1 opción a partir de…» | twister | ✅ (23/12) | `disponibilidad_formatos` → `libro.formatos_solo_terceros`; esos formatos no se enlazan (`purchase_formats`); su precio (de un tercero) no entra. El aviso visible: diseño, con David | alta | [ ] |
+| Disponibilidad | `#availability` («En stock», «otros vendedores») y aviso de cada formato del twister | 🟡 (23/12) | estado por formato (`amazon`/`terceros`/`agotado`/`preventa`) en el registro; agotado aún no retira el enlace | alta | [ ] |
 | Fecha de entrega | `deliveryBlock` | ❌ | «llega mañana» en la ficha | baja | [ ] |
 | PVP («Precio recomendado») | precio tachado | ✅ (si el catálogo no lo tiene) | ahorro en % | — | [ ] |
 | Valoración media y nº | `averageCustomerReviews` | ✅ (fichero de valoraciones) | estrellas | — | [ ] |
-| Histograma 5★…1★ | `customer-reviews_feature_div` | ❌ | barras de reparto de notas | baja | [ ] |
+| Histograma 5★…1★ | `#histogramTable` (carga diferida) | 🟡 (23/12, se lee si está pintado) | `histograma` en el registro; pintarlo: diseño, con David | baja | [ ] |
 | Autores **con su papel** | `bylineInfo_feature_div` | ❌ | «traducción de…», «ilustraciones de…» | alta | [ ] |
 | Saga y número | `seriesBulletWidget` («Libro 5 de 5») | ✅ | `saga_amazon` → «Orden de lectura» de la ficha, JSON-LD y evidencia de textos | alta | [x] |
 | Saga completa en orden | `aplus_feature_div` (A+) | ❌ | todos los tomos con su ASIN | media | [ ] |
@@ -116,7 +116,7 @@ por fecha. Para tenerla hay que añadir una pasada por relevancia por departamen
 | Edición (número) | detalles | ❌ | distinguir reediciones | baja | [ ] |
 | Biografía del autor (castellano) | `editorialReviews_feature_div` | ❌ | página de autor con texto propio | alta | [ ] |
 | Tarjeta del autor (foto, bio) | `moreAboutTheAuthorCard_feature_div` | ❌ | foto del autor | alta | [ ] |
-| Segunda mano «desde» | `olpLinkWidget_feature_div` | ❌ | «desde 14,09 € usado» | baja | [ ] |
+| Segunda mano «desde» | `olpLinkWidget_feature_div` | 🟡 (23/12) | `segunda_mano_centimos` en el registro; pintarlo: diseño, con David | baja | [ ] |
 | Comprados juntos habitualmente | carrusel (6 ASIN en el HTML) | ❌ | relacionados reales | media | [ ] |
 | También vieron / compraron | carrusel diferido (`encryptedLazyLoadRenderRequest`) | ❌ | relacionados; pide cargar el bloque | media | [ ] |
 | Portada grande | `data-old-hires` (SL1500) | ✅ | sustituye la provisional | — | [ ] |

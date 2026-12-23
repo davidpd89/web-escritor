@@ -16,6 +16,7 @@ CAMPOS_LIBRO_FICHA = (
     'peso_g',               # gramos de esta edición (idem)
     'tambien_compraron',    # [id de libro del catálogo]: carrusel «Los clientes que compraron este producto también»
     'tambien_vieron',       # [id de libro del catálogo]: «… vieron este producto también» y «Libros relacionados»
+    'formatos_solo_terceros',  # {fecha, formatos: [formato]}: Amazon no los vende (solo otros vendedores): no se enlazan
 )
 
 
@@ -90,6 +91,11 @@ def campos_invalidos(libro):
     peso = libro.get('peso_g')
     if peso is not None and not (type(peso) is int and 10 <= peso <= 10000):
         out.append('peso_g inválido')
+    st = libro.get('formatos_solo_terceros')
+    if st is not None and not (isinstance(st, dict) and set(st) == {'fecha', 'formatos'} and _texto(st['fecha'])
+                               and isinstance(st['formatos'], list) and st['formatos'] and all(_texto(x) for x in st['formatos'])
+                               and len(set(st['formatos'])) == len(st['formatos'])):
+        out.append('formatos_solo_terceros inválido')
     for campo in ('tambien_compraron', 'tambien_vieron'):
         ids = libro.get(campo)
         if ids is not None and not (isinstance(ids, list) and ids and all(_texto(x) for x in ids) and libro.get('id') not in ids and len(set(ids)) == len(ids)):
