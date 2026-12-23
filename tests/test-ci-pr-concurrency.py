@@ -41,7 +41,9 @@ DAYTIME_OK = {"radar-clock-refresh.yml", "reading-catalogue-sync.yml", "reading-
              "empleados-latido.yml",
              # reading-authors-sync: la noche ya la llenan la carga y el barrido de precios (mismo grupo de concurrencia);
              # las fichas de autor/sello pendientes avanzan de día (petición de David 18/12).
-             "reading-authors-sync.yml"}
+             "reading-authors-sync.yml",
+             # main-contratos: corre antes de cada carga (21:20 y 10:20 UTC) en vez de en cada push (23/12).
+             "main-contratos.yml"}
 daytime = []
 for path in sorted((ROOT / ".github" / "workflows").glob("*.yml")):
     if path.name in DAYTIME_OK:
