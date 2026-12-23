@@ -139,6 +139,14 @@ def claves_libro(b):
     return isbns, asins
 
 
+def lineas_tarjetas(tarjetas):
+    """Líneas de tarjetas.jsonl y de sus rotados (tarjetas-SELLO.jsonl, barrido continuo), del más viejo al actual."""
+    from amazon_barrido import ficheros_tarjetas
+    for path in ficheros_tarjetas(tarjetas):
+        with open(path, encoding='utf-8') as f:
+            yield from f
+
+
 def nodos_por_libro(libros, tarjetas):
     por_isbn, por_asin = {}, {}
     for b in libros:
@@ -148,17 +156,16 @@ def nodos_por_libro(libros, tarjetas):
         for v in asins:
             por_asin.setdefault(v, b['id'])
     nodos, total = collections.defaultdict(set), 0
-    with open(tarjetas, encoding='utf-8') as f:
-        for linea in f:
-            try:
-                t = json.loads(linea)
-            except ValueError:
-                continue  # línea a medio escribir mientras el barrido sigue
-            total += 1
-            ids = {por_isbn[t['isbn']]} if t.get('isbn') in por_isbn else set()
-            ids |= {por_asin[a] for a in [t.get('asin')] + [fm.get('asin') for fm in t.get('formatos') or []] if a in por_asin}
-            for i in ids:
-                nodos[i].add(t.get('nodo'))
+    for linea in lineas_tarjetas(tarjetas):
+        try:
+            t = json.loads(linea)
+        except ValueError:
+            continue  # línea a medio escribir mientras el barrido sigue
+        total += 1
+        ids = {por_isbn[t['isbn']]} if t.get('isbn') in por_isbn else set()
+        ids |= {por_asin[a] for a in [t.get('asin')] + [fm.get('asin') for fm in t.get('formatos') or []] if a in por_asin}
+        for i in ids:
+            nodos[i].add(t.get('nodo'))
     return nodos, total
 
 

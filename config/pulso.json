@@ -133,6 +133,18 @@
    "max_horas": 6
   },
   {
+   "nombre": "tarea web-escritor-amazon-barrido",
+   "tarea": "web-escritor-amazon-barrido",
+   "max_horas": 26
+  },
+  {
+   "nombre": "progreso barrido rápido de Amazon",
+   "_motivo": "23/12: barrido continuo de Libros/castellano (Edge 9290, scripts/amazon_barrido.py); escribe .local/amazon-barrido/tarjetas.jsonl del checkout principal, que lee importar_barrido. La línea «páginas N vuelta» solo sale si avanzó.",
+   "ruta": "C:/GIT/web-escritor/.local/amazon-barrido/barrido.log",
+   "patron": "barrido",
+   "max_horas": 1
+  },
+  {
    "nombre": "publicación textos",
    "local": "publicacion-textos",
    "max_horas": 30
