@@ -55,7 +55,9 @@ with tempfile.TemporaryDirectory() as tmp:
     data = fixture(root)
     assert len(m.validate(data, root)) == 1
     original = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-    assert len(m.validate(original, ROOT)) == sum(b['estado'] == 'publicado' for b in original['libros'])
+    # En la web solo los publicados con portada real: los de portada provisional esperan fuera (portada_provisional.en_la_web).
+    from portada_provisional import en_la_web  # noqa: E402
+    assert len(m.validate(original, ROOT)) == sum(en_la_web(b) for b in original['libros'])
     template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     m.load_texts(ROOT)  # como render_outputs: las tarjetas sin sinopsis usan los textos propios (#2648)
     m.set_route_ages(original['libros'])  # como render_outputs: Infantil y juvenil agrupa por edad (D6, #2728)

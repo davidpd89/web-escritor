@@ -7,6 +7,7 @@ import { chromium } from "playwright";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { rutaInforme } from './lib/salida-qa.mjs';
+import { enLaWeb } from './lib/reading-catalogue.mjs';
 
 const BASES = { publicada: "https://davidportodiaz.com", local: "http://127.0.0.1:4173" };
 const SITEMAPS = "https://davidportodiaz.com";
@@ -61,7 +62,7 @@ async function estratos() {
     const j = JSON.parse(await fs.readFile(path.join(dir, f), "utf8"));
     todos.push(...(Array.isArray(j) ? j : Object.values(j).find(Array.isArray) || []));
   }
-  const ok = todos.filter((b) => b.slug && b.estado === "publicado");
+  const ok = todos.filter((b) => b.slug && enLaWeb(b));
   const sinPrecio = (b) => !b.pvp_centimos && !(b.formatos_compra || []).some((x) => x.precio_centimos);
   const grupos = [
     ok.filter((b) => (b.fecha_publicacion || "") >= "2026-10-01"),

@@ -609,7 +609,8 @@ def validate(data, root, actual):
     for b in books:
         if b["estado"] != "borrador":
             require(b["id"] in with_active, f"{b['id']}: sin categoría activa", libro=b['id'])
-    published = [b for b in books if b["estado"] == "publicado"]
+    # En la web solo lo publicado con portada real (portada_provisional.en_la_web): el resto sigue validado arriba.
+    published = [b for b in books if portada_provisional.en_la_web(b)]
     # Toda forma de pintar pasa por aquí (render_outputs, tests que llaman a render_hub/render_book): fijar el
     # barrido solo en render_outputs dejaba al resto pintando sin él y el hub no casaba con el generado (#1873).
     global OFFERS_SWEEP, PUBLISHED_URLS  # skipcq: PYL-W0603 - derivado de los libros validados, antes de pintar
@@ -673,7 +674,7 @@ def cached(data, key, compute):
 
 
 def published_books(data):
-    return cached(data, 'published', lambda: [x for x in data['libros'] if x['estado'] == 'publicado'])
+    return cached(data, 'published', lambda: [x for x in data['libros'] if portada_provisional.en_la_web(x)])
 
 
 HEADING_FORMATS = {'tapa-dura': 'tapa dura', 'tapa-blanda': 'tapa blanda', 'ebook': 'ebook', 'audiolibro': 'audiolibro'}
@@ -1459,7 +1460,7 @@ def _shared_own_metas(data):
     (tests, comprobaciones sueltas), donde cached() recalcularía en cada ficha y el coste crecería con el cuadrado."""
     if catalogue_cache(data) is not None:
         return cached(data, 'own_meta_shared', lambda: _compute_shared_own_metas(data))
-    key = tuple(x['id'] for x in data['libros'] if x['estado'] == 'publicado' and x['id'] in OWN_TEXTS)
+    key = tuple(x['id'] for x in data['libros'] if portada_provisional.en_la_web(x) and x['id'] in OWN_TEXTS)
     if _OWN_META_SHARED.get('key') != key:
         _OWN_META_SHARED.update(key=key, shared=_compute_shared_own_metas(data))
     return _OWN_META_SHARED['shared']
@@ -1620,7 +1621,7 @@ def book_title(b, books=()):
     """Título SEO de hasta 75 caracteres que conserva el autor; el ISBN solo entra si el título corto choca con otra ficha."""
     if isinstance(books, dict):
         # Firma de main: el catálogo entero; solo cuentan las fichas publicadas.
-        books = [x for x in books.get('libros', []) if x.get('estado') == 'publicado']
+        books = [x for x in books.get('libros', []) if portada_provisional.en_la_web(x)]
     authors = ', '.join(b['autores'])
     clash = {x['titulo'].casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores']}
     clash |= {t.casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores'] for t in short_titles(x['titulo'])}
@@ -2212,13 +2213,10 @@ def special_edition(b):
     return bool(EDITION_BADGE.search(b.get('titulo') or ''))
 
 
-SELF_PUBLISHED = 'autopublicado'
-
-
 def edition_tokens(b):
-    """Valores del grupo «Edición» del panel que lleva el libro (data-categories y recuentos): edición especial y
-    autopublicado (campo derivado en la carga, reading_autopublicado). El JS los filtra como cualquier categoría."""
-    return ([SPECIAL_EDITION] if special_edition(b) else []) + ([SELF_PUBLISHED] if b.get('autopublicado') is True else [])
+    """Valores del grupo «Edición» del panel que lleva el libro (data-categories y recuentos): edición especial.
+    Los autopublicados no tienen casilla (David, 23/12): no salen en la web (portada_provisional.en_la_web)."""
+    return [SPECIAL_EDITION] if special_edition(b) else []
 
 
 def edition_badge(b):
@@ -3075,12 +3073,9 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
     facets += facet_group('formato', 'Formato', [(k, 'Edición de bolsillo' if k == 'bolsillo' else t) for k, t in FORMATS.items()], counts=counts)
     # Ediciones especiales (David, 22/12): la casilla filtra por la categoría que lleva la tarjeta con la cinta;
     # reading-catalogue.js trata cualquier faceta nueva como categoría, sin código propio.
-    # «Autopublicados» (KDP, Lulu, autor-editor; 23/12) es una casilla más del mismo grupo, sin diseño nuevo, y solo
-    # sale si algún libro de la vista lo es.
-    editions = [(v, t) for v, t in ((SPECIAL_EDITION, 'Ediciones especiales'), (SELF_PUBLISHED, 'Autopublicados'))
-                if counts is None and v == SPECIAL_EDITION or counts and counts.get(('edicion', v), 0)]
-    if editions:
-        facets += facet_group('edicion', 'Edición', editions, counts=counts)
+    # Sin casilla de autopublicados (David, 23/12): no se publican (portada_provisional.en_la_web).
+    if counts is None or counts.get(('edicion', SPECIAL_EDITION), 0):
+        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Ediciones especiales')], counts=counts)
     # El precio y los descuentos usan el único grupo de casillas «Formato».
     # Se conserva el parámetro antiguo en un campo oculto para enlaces ya compartidos.
     price = '<select hidden aria-label="Formato del precio" name="precio_formato" data-filter="precio_formato"><option value=""></option>' + ''.join(f'<option value="{k}">{esc(FORMATS[k])}</option>' for k in PRICE_FILTER_FORMATS) + '</select>'
@@ -3796,7 +3791,7 @@ def related_pool(data):
     indexed = CATEGORY_INDEX is not None and CATEGORY_INDEX[0] is data
     if indexed and _RELATED_POOL.get('index') is CATEGORY_INDEX:
         return _RELATED_POOL
-    books = [x for x in data['libros'] if x['estado'] == 'publicado']
+    books = [x for x in data['libros'] if portada_provisional.en_la_web(x)]
     index = category_index(data)
     cats = {x['id']: {c['id'] for c in categories(data, x, index)} for x in books}
     counts = {}

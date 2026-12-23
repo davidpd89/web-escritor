@@ -32,6 +32,7 @@ RECHECK_DAYS = 30
 # Nuestras propias páginas no se sondean por red (renombrar una ficha dejaba la URL propia sin comprobar, #2641,
 # olga-m-yuste): se enlazan solo si esta compilación las publica (own_pages).
 OWN_SITE = 'https://davidportodiaz.com/'
+GENERATED_PREFIXES = ('recomendaciones/libros/', 'recomendaciones/autores/', 'recomendaciones/editoriales/')
 _cache: dict[Path, dict] = {}
 
 
@@ -51,18 +52,23 @@ def own_pages(root: Path = ROOT) -> set[str]:
     URL propia inventada o de una ficha renombrada daba 404 y tumbaba content-indexes (22/12, fornax en #2641)."""
     key = root / '__own_pages__'
     if key not in _cache:
+        import portada_provisional
         import reading_catalogue_store
         paths = set()
         try:
             data = reading_catalogue_store.load(root / 'data/reading-catalogue.json')
         except (FileNotFoundError, ValueError):
             data = {}
-        paths |= {f"recomendaciones/libros/{b['slug']}/" for b in data.get('libros', [])
-                  if b.get('estado') == 'publicado' and b.get('slug')}
+        # Como el builder (portada_provisional.en_la_web, active_authors): ficha de libro si está en la web, y de
+        # autor si firma alguno de esos libros; la ficha de un autor solo con libros sin portada no se genera.
+        web = [b for b in data.get('libros', []) if portada_provisional.en_la_web(b)]
+        paths |= {f"recomendaciones/libros/{b['slug']}/" for b in web if b.get('slug')}
+        firmantes = {n for b in web for n in b.get('autores') or []}
         authors = root / 'data/reading-authors.json'
         if authors.is_file():
             paths |= {f"recomendaciones/autores/{a['slug']}/"
-                      for a in json.loads(authors.read_text(encoding='utf-8')).get('autores', []) if a.get('slug')}
+                      for a in json.loads(authors.read_text(encoding='utf-8')).get('autores', [])
+                      if a.get('slug') and a.get('nombre') in firmantes}
         # Editoriales: las del catálogo (reading-publishers.json) y las del directorio publicado (editoriales.json).
         for name, field, keep in (('reading-publishers.json', 'editoriales', lambda e: True),
                                   ('editoriales.json', 'publishers', lambda e: e.get('publish') is True)):
@@ -79,6 +85,10 @@ def alive(url: str, root: Path = ROOT) -> bool:
         path = url[len(OWN_SITE):].split('#', 1)[0].split('?', 1)[0]
         if path in own_pages(root):
             return True
+        if path.startswith(GENERATED_PREFIXES):
+            # Fichas que genera el builder: solo cuenta esta compilación. El HTML de la anterior sigue en disco
+            # hasta la limpieza y enlazaba autores cuyos libros salieron de la web (46 rotos en #2703, 23/12).
+            return False
         # Lo que pinta el catálogo (recomendaciones/) se decide solo por lo que publica esta compilación, nunca por
         # el disco: una fuente que citaba /recomendaciones/pagina/203/ salía sin enlace en el build (la página aún no
         # existía) y con enlace en --check (ya escrita) → «Catálogo desactualizado» y carga caída (22/12, run

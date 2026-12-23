@@ -1,14 +1,14 @@
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import {readCatalogue, cataloguePageSize} from './lib/reading-catalogue.mjs';
+import {readCatalogue, cataloguePageSize, enLaWeb} from './lib/reading-catalogue.mjs';
 const PAGE_SIZE = cataloguePageSize();
 
 const base = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
 const catalogue = readCatalogue();
 // El catálogo no crea fichas: autores y editoriales sin página se muestran en texto, sin enlace.
 const authorPages = new Set(JSON.parse(await fs.readFile('data/reading-authors.json', 'utf8')).autores.map(a => a.nombre));
-const books = catalogue.libros.filter(b => b.estado === 'publicado');
+const books = catalogue.libros.filter(enLaWeb);
 const imported = books.filter(b => b.id.startsWith('isbn-'));
 const browser = await chromium.launch({ headless: true });
 await fs.mkdir('.ci/reading-intake-browser', { recursive: true });
