@@ -1,6 +1,7 @@
 name: Public time semantics QA
 
 on:
+  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
   push:
     branches: [main]
     paths:

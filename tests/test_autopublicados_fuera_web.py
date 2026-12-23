@@ -79,6 +79,10 @@ class AutopublicadoFueraDeLaWeb(unittest.TestCase):
         self.assertIn(self.url(self.control).lstrip('/') + 'index.html', self.outputs)
         marcas = (self.url(self.auto), f'data-book-id="{self.auto["id"]}"')
         for path, contenido in self.outputs.items():
+            # Un libro que ya tenía página conserva su entrada `deprecated` en el registro (retirada, no borrado):
+            # el registro lo juzga test_ni_registro_ni_sitemap. Aquí dependía de qué libro tocara en la muestra.
+            if path == 'data/content-registry.json':
+                continue
             texto = contenido if isinstance(contenido, str) else contenido.decode('utf-8', 'replace')
             for marca in marcas:
                 self.assertNotIn(marca, texto, f'{path} enseña el autopublicado ({marca})')
