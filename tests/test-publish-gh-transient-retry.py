@@ -38,6 +38,13 @@ with mock.patch.object(mod.time, 'sleep', lambda s: None):
         assert mod.gh('api', 'x') == 'ok'
     assert calls == [['api', 'x'], ['api', 'x']], calls
 
+    # 1b. 21/12: «unexpected EOF» de la API en un `run list` también se repite (tumbó la publicación de textos).
+    EOF_GH = 'Get "https://api.github.com/repos/o/r/actions/workflows/w.yml": unexpected EOF'
+    run, calls = fake(lambda a, n: (1, '', EOF_GH) if n == 1 else (0, '[]\n', ''))
+    with mock.patch.object(mod.subprocess, 'run', run):
+        assert mod.gh('run', 'list', '--workflow', 'w.yml') == '[]'
+    assert len(calls) == 2, calls
+
     # 2. `pr create` falló pero la PR existe: se devuelve su URL sin crear otra.
     url = 'https://github.com/o/r/pull/9'
     run, calls = fake(lambda a, n: (1, '', GRAPHQL) if a[:2] == ['pr', 'create'] else (0, '[{"url": "%s"}]\n' % url, ''))
