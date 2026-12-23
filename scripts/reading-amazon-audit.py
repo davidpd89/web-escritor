@@ -115,7 +115,15 @@ def apply_synopsis(book, record):
 
 def listing_turn(barredor, today):
     """Un turno del barredor de listados (scripts/amazon_listados.py): 'captcha', None si no tocaba, u otro estado."""
-    if barredor is None or not barredor.pendiente(today):
+    if barredor is None:
+        return None
+    if not barredor.pendiente(today):
+        # Novedades leídas: publicar sigue pasando el barrido rápido al listado (amazon_listados.IMPORTAR_CADA y antes
+        # de la carga nocturna) y sube lo pendiente cada hora, sin otra tarea ni esperar al final del bucle.
+        try:
+            barredor.publicar()
+        except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:
+            print(f'Listados sin publicar: {exc}', flush=True)
         return None
     try:
         result = barredor.turno(today)

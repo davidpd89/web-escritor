@@ -135,6 +135,13 @@
    "max_horas": 1
   },
   {
+   "nombre": "importación del barrido rápido de Amazon",
+   "_motivo": "23/12: importar_barrido corre dentro del mismo bucle (amazon_listados.Barredor.fondo_al_listado) cada 3 h y otra vez desde las 21:30 UTC, antes de la carga de las 22:17 UTC; sin ella la carga solo veía lo importado a medianoche.",
+   "ruta": "C:/GIT/wt-amazon-edge-lector/.local/amazon-edge/bucle.log",
+   "patron": "importar_barrido",
+   "max_horas": 7
+  },
+  {
    "nombre": "publicación textos",
    "local": "publicacion-textos",
    "max_horas": 30
