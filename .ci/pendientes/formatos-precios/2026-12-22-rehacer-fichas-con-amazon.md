@@ -1,5 +1,5 @@
 ---
-estado: "nota"
+estado: "[ ]"
 prioridad: "alta"
 tarea: "Rehacer uno a uno los procesos de fichas con lo nuevo de Amazon antes de reactivarlos"
 pr: ""
