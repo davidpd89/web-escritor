@@ -27,10 +27,15 @@
     autores: "recomendaciones/autores/",
     audiolibros: "recomendaciones/audiolibros/"
   };
-  var a = location.pathname.match(/^\/([a-z]+)(?:\/(.*))?$/);
+  // También bajo /recomendaciones/ ("/recomendaciones/novedades/", QA web entera 24/12), pero solo si el destino es
+  // otra ruta: "/recomendaciones/generos/no-existe/" ya es su propio destino y se queda en 404 (sin bucle).
+  var a = location.pathname.match(/^\/(?:recomendaciones\/)?([a-z]+)(?:\/(.*))?$/);
   if (a && Object.prototype.hasOwnProperty.call(ATAJOS, a[1])) {
-    location.replace(aqui(ATAJOS[a[1]] + (a[2] || "")) + location.search + location.hash);
-    return;
+    var atajo = "/" + ATAJOS[a[1]] + (a[2] || "");
+    if (atajo.replace(/\/+$/, "") !== location.pathname.replace(/\/+$/, "")) {
+      location.replace(aqui(atajo) + location.search + location.hash);
+      return;
+    }
   }
   // "/recomendaciones/infantil/" (hallazgo FUN-05 de Copilot QA): el género vive en /recomendaciones/generos/infantil/.
   // Solo si esa página existe; si no, se queda el 404 (sin saltar a otro 404).
