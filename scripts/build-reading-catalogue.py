@@ -5128,6 +5128,28 @@ def author_atlas_places(a):
             '<ul>'+rows+'</ul></section>')
 
 
+def amazon_author_line(a, selected):
+    """Frase para «Su obra en este catálogo» con lo que leyó el escáner en la página de autor de Amazon
+    (scripts/amazon_autores.datos_catalogo): su libro más popular de los que tenemos y cuántos títulos le cuenta Amazon.
+    Texto propio con datos, nada copiado. Vacía si el libro popular no es suyo en este catálogo y no hay recuento."""
+    by_id = {b['id']: b for b in selected}
+    popular = by_id.get(a.get('amazon_libro_popular') or '')
+    total = a.get('amazon_total_libros') if type(a.get('amazon_total_libros')) is int else 0
+    parts = []
+    if popular and len(selected) > 1:
+        parts.append('De sus libros en este catálogo, el más popular en Amazon es <a href="' + url(popular) + '">'
+                     + esc(popular['titulo']) + '</a>.')
+    if total > len(selected):
+        parts.append('Su página de autor en Amazon recoge ' + miles(total) + ' títulos en todos los idiomas y formatos.')
+    return '<p>' + ' '.join(parts) + '</p>' if parts else ''
+
+
+def amazon_author_sameas(a):
+    """Página de autor de Amazon.es para el sameAs del Person, solo si el escáner la ha leído (existe y es suya);
+    sin etiqueta de afiliado: es identidad, no enlace de compra."""
+    return ['https://www.amazon.es/stores/author/' + a['amazon_autor_id']] if a.get('amazon_autor_id') and a.get('amazon_leido') else []
+
+
 def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1):  # skipcq: PY-R1000
     """Ficha de autor. Con más de CATALOGUE_PAGE_SIZE libros sigue en .../pagina/N/ como los sellos: la página 1 no cambia
     de URL y conserva todo lo editorial; las siguientes solo listan sus libros (próximos primero y luego publicados)."""
@@ -5163,7 +5185,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     related_pool={o['nombre']:o for o in (similar_authors(a,data,books,all_authors,limit=8) if own and all_authors else [])}
     if related and not (own and any(x.get('nombre') in related_pool for x in own.get('parecidos',[]))):
         context+='<p>Autores de géneros parecidos: '+', '.join('<a href="'+esc(author_url(o))+'">'+esc(o['nombre'])+'</a>' for o in related)+'.</p>'
-    context+='</section>'
+    context+=amazon_author_line(a,selected)+'</section>'
     sponsored=' target="_blank" rel="sponsored nofollow noopener noreferrer"'
     today=(anchor or '')[:10]
     # Próximo = su primer día posible cae después de hoy: una fecha parcial del mes en curso sigue en la lista.
@@ -5238,6 +5260,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     if a.get('wikidata'):
         same.append('https://www.wikidata.org/wiki/'+a['wikidata'])
     same+=[a['identificadores'][k] for k in AUTHOR_ID_LABELS if k in a.get('identificadores',{}) and (k!='web' or third_party_links.alive(a['identificadores'][k]))]
+    same+=amazon_author_sameas(a)
     if same:
         person['sameAs']=list(dict.fromkeys(same))
     modified=max(collection_modified(a,selected),(own or {}).get('fecha_revision',''))
