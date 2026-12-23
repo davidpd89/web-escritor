@@ -29,6 +29,7 @@ import amazon_listados_aplicar  # noqa: E402
 from reading_amazon_market import PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua, idioma_de  # noqa: E402
+from campos_ficha_amazon import PERSONAS_CON_FUENTE  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
 LOCAL = ROOT / '.local/reading-amazon-audit'
@@ -39,7 +40,8 @@ RETRY_AFTER = timedelta(days=1)  # sin ASIN todavía (la API lo busca cada noche
 # Segundos entre páginas, además de la navegación humana del lector Edge (carga, mirar, ratón). Eran 15 fijos: con unas
 # 800 páginas sin un solo captcha (21-22/12) la pausa era el 40 % del tiempo por ficha. Si Amazon pide captcha, la
 # espera creciente del bucle sigue frenando.
-PAUSE = (4, 9)
+# 23/12 (David): solo se abren enlaces y se copia, sin clics; Amazon no pone pegas. Pausa corta; el captcha sigue frenando.
+PAUSE = (1, 3)
 
 
 def pausa():
@@ -386,11 +388,23 @@ def apply_ficha_completa(book, record, ficha, asins):
             puestos.append('mas_vendidos')
         if book.get('mas_vendidos_amazon') != nuevo:
             book['mas_vendidos_amazon'] = nuevo
-    for campo in ('traductores', 'otros_papeles'):
+    # Traductores e ilustradores guardan su fuente (la ficha leída, D4 tarea 8): sin ella no van al JSON-LD. Un dato que
+    # ya estaba no se pisa; si es el mismo que dice la ficha y le faltaba la fuente, se le pone.
+    fuente = {'origen': 'amazon_ficha_firma', 'url': f"https://www.amazon.es/dp/{record['asin']}",
+              'fecha': str(record['fecha'])[:10]} if record.get('asin') and record.get('fecha') else None
+    for campo in ('traductores', 'ilustradores', 'otros_papeles'):
         valor = ficha.get(campo)
-        if isinstance(valor, list) and valor and not book.get(campo):
+        if not (isinstance(valor, list) and valor):
+            continue
+        con_fuente = campo in PERSONAS_CON_FUENTE and fuente
+        if not book.get(campo):
             book[campo] = valor
+            if con_fuente:
+                book[campo + '_fuente'] = fuente
             puestos.append(campo)
+        elif con_fuente and book[campo] == valor and not book.get(campo + '_fuente'):
+            book[campo + '_fuente'] = fuente
+            puestos.append(campo + '_fuente')
     # Peso y medidas son de una edición: solo si la ficha leída es la del ISBN del libro (la del ASIN de un Kindle o de
     # otra tapa daría las de otro objeto).
     if ficha.get('isbn13') and ficha['isbn13'] == book.get('isbn13'):
@@ -642,6 +656,24 @@ def publish():
     return True
 
 
+def arrancar_barrido(args, amazon_edge):
+    """23/12 (David): un solo Edge y un solo puerto para todo Amazon. El barrido rápido de categorías corre en un hilo
+    de este proceso con sus pestañas en el Edge del lector (fichas, autores y novedades se turnan en otra pestaña).
+    El Edge se abre aquí primero, para que las pestañas del barrido no lancen otro a la vez. Devuelve (parar, hilo)."""
+    import threading
+    import amazon_barrido
+    try:
+        amazon_edge.lector().abrir()
+    except OSError as exc:  # el barrido lo vuelve a intentar al abrir sus pestañas
+        print(f'Edge sin abrir antes del barrido: {exc}', flush=True)
+    parar = threading.Event()
+    hilo = threading.Thread(target=amazon_barrido.barrer, name='barrido', daemon=True, kwargs={
+        'pestanas': args.barrido, 'puerto': amazon_edge.PUERTO, 'horas': args.hours, 'perfil': amazon_edge.PERFIL,
+        'cerrar_edge': False, 'parar': parar})
+    hilo.start()
+    return parar, hilo
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest='cmd', required=True)
@@ -660,6 +692,10 @@ def main(argv=None):
     ru.add_argument('--sin-sueltos', dest='sueltos', action='store_false',
                     help='sin la búsqueda suelta por ISBN de los libros sin ruta de Amazon (scripts/amazon_isbn_sueltos.py); '
                          'solo la hace el proceso que lee fichas (Edge 9275)')
+    ru.add_argument('--barrido', type=int, default=0, metavar='PESTANAS',
+                    help='barrido rápido de categorías (scripts/amazon_barrido.py) con estas pestañas en el MISMO Edge: '
+                         'un solo Edge y un solo puerto para todo Amazon; el fondo lo lee el barrido y los listados '
+                         'solo leen novedades. 0 = sin barrido')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
     if args.cmd == 'run':
@@ -669,11 +705,18 @@ def main(argv=None):
         import amazon_autores
         import amazon_listados
         import amazon_isbn_sueltos
+        barrido = arrancar_barrido(args, amazon_edge) if args.barrido else None
         try:
-            loop(args, amazon_edge.fetch, amazon_listados.Barredor(amazon_edge.lector(), fondo=args.fondo) if args.listados else None,
+            loop(args, amazon_edge.fetch,
+                 amazon_listados.Barredor(amazon_edge.lector(), fondo=args.fondo, rapido=barrido is not None)
+                 if args.listados else None,
                  amazon_autores.Lector(amazon_edge.lector()) if args.autores else None,
                  amazon_isbn_sueltos.Sueltos(amazon_edge.lector()) if args.fichas and args.sueltos else None)
         finally:
+            if barrido is not None:
+                parar, hilo = barrido
+                parar.set()
+                hilo.join(120)
             amazon_edge.cerrar()
     else:
         # La autorreparación vigila esta publicación como un workflow más (scripts/estado_local.py).

@@ -2,7 +2,9 @@
 sin ISBN) y limpieza de otros idiomas al publicar»). Solo libros sintéticos.
 
 - scripts/reading_autopublicado.py: detector único y campo derivado `autopublicado: true` (cada carga, todo el
-  catálogo: reading_quarantine.repair_autopublicado); casilla «Autopublicados» en el grupo «Edición» del panel.
+  catálogo: reading_quarantine.repair_autopublicado). Desde el 23/12 (David: la web es solo de libros con editorial)
+  un autopublicado no sale en la web (portada_provisional.en_la_web) ni entra en la carga; no hay casilla en el panel.
+  El contrato de que no aparece en ninguna página, sitemap ni índice está en tests/test_autopublicados_fuera_web.py.
 - scripts/reading_sinopsis_idioma.py: lengua de la edición por título + ISBN cuando no hay sinopsis castellana, y el
   «Idioma» de la ficha de Amazon (reading-amazon-audit.apply_ficha_completa). La carga retira a borrador (se conserva).
 """
@@ -13,6 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
+sys.path.insert(0, str(ROOT / 'tests'))
 import reading_autopublicado as auto  # noqa: E402
 import reading_quarantine  # noqa: E402
 import reading_sinopsis_idioma as idioma  # noqa: E402
@@ -85,7 +88,27 @@ class Detector(unittest.TestCase):
         self.assertIsNotNone(spec)
         self.assertIs(reading_ttl_source.SELF_PUBLISHED, auto.ISBN_AUTOR_EDITOR)
         texto = (ROOT / 'scripts/reading_intake_pipeline.py').read_text(encoding='utf-8')
-        self.assertIn('from reading_autopublicado import SELLOS_DE_PAGO as SELF_PUBLISHING', texto)
+        self.assertIn('reading_autopublicado.motivo(record)', texto)
+        self.assertNotIn('SELF_PUBLISHING', texto)
+
+
+class AltaRechazada(unittest.TestCase):
+    """La entrada rechaza el alta autopublicada antes de montarla, con el mismo detector que el contrato."""
+
+    def test_amazon_rechaza_y_no_reintenta(self):
+        import catalogo_amazon as ca
+        from test_catalogo_amazon import isbn, item
+        self.assertEqual(ca.to_record({'item': item()}, '2026-12-23')['editorial'], 'Ediciones del Faro')
+        for caso in (item(publisher='Independently published'), item(publisher='Lulu.com'),
+                     item(ean=isbn('978840900001')), item(publisher='Benito Pérez Galdós')):
+            with self.subTest(caso['itemInfo']['byLineInfo']['manufacturer']), self.assertRaises(ca.Rejected) as err:
+                ca.to_record({'item': caso}, '2026-12-23')
+            self.assertTrue(str(err.exception).startswith('autopublicado: '))
+            self.assertFalse(str(err.exception).startswith(ca.RETRYABLE))
+
+    def test_amazon_importa_el_detector_unico(self):
+        texto = (ROOT / 'scripts/catalogo_amazon.py').read_text(encoding='utf-8')
+        self.assertIn('from reading_autopublicado import motivo as autopublicado', texto)
 
 
 class PanelDelCatalogo(unittest.TestCase):
@@ -94,15 +117,10 @@ class PanelDelCatalogo(unittest.TestCase):
         texto = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
         self.assertIn('b.get("autopublicado", True) is True', texto)
 
-    def test_casilla_dentro_del_grupo_edicion_y_en_la_tarjeta(self):
-        self.assertEqual(builder.edition_tokens({'titulo': 'Dune', 'autopublicado': True}), [builder.SELF_PUBLISHED])
+    def test_sin_casilla_de_autopublicados(self):
+        self.assertFalse(hasattr(builder, 'SELF_PUBLISHED'))
+        self.assertEqual(builder.edition_tokens({'titulo': 'Dune', 'autopublicado': True}), [])
         self.assertEqual(builder.edition_tokens({'titulo': 'Dune (Edición coleccionista)'}), [builder.SPECIAL_EDITION])
-        self.assertEqual(builder.edition_tokens({'titulo': 'Dune', 'autopublicado': False}), [])
-        html = builder.facet_group('edicion', 'Edición', [(builder.SPECIAL_EDITION, 'Ediciones especiales'),
-                                                          (builder.SELF_PUBLISHED, 'Autopublicados')],
-                                   counts={('edicion', builder.SELF_PUBLISHED): 3})
-        self.assertEqual(html.count('data-facet-group="edicion"'), 1)
-        self.assertIn('value="autopublicado" data-facet="edicion"><span>Autopublicados</span>', html)
 
 
 class EdicionSinSinopsisCastellana(unittest.TestCase):

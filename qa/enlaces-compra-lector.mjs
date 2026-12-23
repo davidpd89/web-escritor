@@ -5,13 +5,14 @@
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
+import { enLaWeb } from './lib/reading-catalogue.mjs';
 
 const BASE = (process.argv[2] || 'https://davidportodiaz.com').replace(/\/$/, '');
 const N = Number(process.argv[3] || 10);
 const TAG = 'davidporto-21';
 const dir = 'data/reading-catalogue/libros';
 const libros = fs.readdirSync(dir).filter(f => f.endsWith('.json')).flatMap(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')))
-  .filter(b => b.estado === 'publicado');
+  .filter(enLaWeb);
 
 const isbn10 = (i13) => {
   if (!/^978\d{10}$/.test(i13 || '')) return null;

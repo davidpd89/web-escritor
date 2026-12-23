@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import { rutaInforme } from './lib/salida-qa.mjs';
+import { enLaWeb } from './lib/reading-catalogue.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const baseKey = process.argv[2] || 'publicada';
@@ -106,7 +107,7 @@ try {
     const label = fmt.format(new Date(w.day + 'T00:00:00Z'));
     const n = Number(/(\d+) libros?/.exec(w.head)?.[1] ?? NaN);
     if (!w.dates.every(d => d === label)) fail('semana ' + w.day, `hay libros con otra fecha: ${[...new Set(w.dates)].join(', ')}`);
-    const expected = books.filter(b => b.fecha_publicacion === w.day && b.estado === 'publicado').length;
+    const expected = books.filter(b => b.fecha_publicacion === w.day && enLaWeb(b)).length;
     if (n !== expected && !(Math.abs(n - expected) <= expected * 0.05)) fail('semana ' + w.day, `cabecera ${n} libros, datos ${expected}`);
     if (w.day === TODAY && !/hoy/i.test(w.note)) fail('semana', 'el día de hoy no lleva «Hoy»');
     if (w.day !== TODAY && /^hoy/i.test(w.note)) fail('semana', `${w.day} marcado como hoy`);
@@ -114,7 +115,7 @@ try {
 
   // 4. Fichas: 60 variadas
   const pick = (arr, n) => arr.filter((_, i) => i % Math.max(1, Math.floor(arr.length / n)) === 0).slice(0, n);
-  const pub = books.filter(b => b.estado === 'publicado' && b.slug);
+  const pub = books.filter(b => enLaWeb(b) && b.slug);
   const sample = [
     ...pick(pub.filter(b => b.fecha_publicacion && age(b.fecha_publicacion) >= 0 && age(b.fecha_publicacion) <= 30), 12),
     ...pick(pub.filter(b => b.fecha_publicacion && age(b.fecha_publicacion) < 0 && age(b.fecha_publicacion) >= -30), 12),

@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "descripcion": "Árbol de géneros del catálogo (David, D6, 23/12/2026): Tipo de libro > Género > Subgénero > Sub-subgénero, a partir del árbol de categorías de amazon.es. Lo aplican scripts/generos_jerarquia.py (amazon_rutas_catalogo.py y build-reading-catalogue.py). ADR 0012.",
+  "max_primer_nivel": 12,
+  "tipos": [
+    {
+      "slug": "novela", "nombre": "Novela", "primer_nivel": "grupos",
+      "nodos": ["902675031", "902676031", "902679031", "902680031", "902681031", "902678031", "14177602031", "14177711031",
+                "902682031", "902620031", "14177707031", "27198630031", "14177712031", "14177717031", "14177718031",
+                "14177618031", "30465606031", "902684031", "902691031", "14177706031", "902686031", "902692031",
+                "902687031", "902685031"],
+      "exactos": ["902674031", "1349107031"],
+      "grupos": [
+        {"nombre": "Contemporánea y literaria", "generos": ["Contemporánea", "Ficción literaria", "Literatura mundial", "Social",
+          "Sagas y vida familiar", "Para sentirse bien", "Muerte, dolor y duelo", "Ficción femenina", "Inmigración", "Vida urbana",
+          "Rural y ciudades pequeñas", "Áreas suburbanas", "Política", "Epistolar", "Metafísica y visionaria", "Médica", "Animales",
+          "Ficción sobre discapacidad", "Absurdo", "Vacaciones y festividades", "Deportes", "Adaptaciones de TV, cine y videojuegos",
+          "Relatos y antologías"]},
+        {"nombre": "Misterio y thriller", "departamentos": ["Thriller y policíaca"], "generos": ["Misterio y thriller", "Novela negra"]},
+        {"nombre": "Romántica y erótica", "departamentos": ["Romántica", "Erótica"], "departamento_como_nivel": ["Erótica"]},
+        {"nombre": "Fantasía", "generos": ["Fantasía", "Mitos, leyendas y sagas", "GameLit y LitRPG", "Novelas ligeras"]},
+        {"nombre": "Ciencia ficción", "generos": ["Ciencia ficción", "Viajes en el tiempo"]},
+        {"nombre": "Histórica", "generos": ["Histórica", "Bélica"]},
+        {"nombre": "Terror", "generos": ["Terror", "Gótica"]},
+        {"nombre": "Acción y aventura", "generos": ["Acción y aventura", "Historias náuticas", "Oeste"]},
+        {"nombre": "Clásicos", "generos": ["Clásicos", "Literatura antigua y medieval"]},
+        {"nombre": "Humor", "departamentos": ["Humor"], "generos": ["Humor"]},
+        {"nombre": "Biográfica y autoficción", "generos": ["Biográfica y autoficción"]},
+        {"nombre": "LGBTQ+", "departamentos": ["LGBTQ+"]}
+      ],
+      "por_defecto": "Contemporánea y literaria"
+    },
+    {"slug": "poesia", "nombre": "Poesía", "primer_nivel": "grupos", "desde_genero": ["Poesía"]},
+    {"slug": "teatro", "nombre": "Teatro", "primer_nivel": "grupos", "desde_genero": ["Teatro"]},
+    {
+      "slug": "comic-y-manga", "nombre": "Cómic y manga", "primer_nivel": "grupos", "nodos": ["902516031"],
+      "transparentes": ["Ficción literaria"],
+      "grupos": [
+        {"nombre": "Manga", "generos": ["Shōnen", "Seinen", "Josei", "Shōjo", "Yaoi", "Yuri"]},
+        {"nombre": "Ficción literaria", "generos": ["Ficción literaria", "Antologías", "LGBTQ+", "Recuentos de la vida"]},
+        {"nombre": "No ficción", "generos": ["No ficción", "Biografías", "Cómo crear cómics y manga"]},
+        {"nombre": "Histórica y biográfica", "generos": ["Histórica y biográfica", "Histórica"]},
+        {"nombre": "Superhéroes", "generos": ["Superhéroes", "Supervillanos"]},
+        {"nombre": "Acción y aventura", "generos": ["Acción y aventura", "Deportes"]},
+        {"nombre": "Fantasía y ciencia ficción", "generos": ["Fantasía", "Ciencia ficción", "Distópica"]},
+        {"nombre": "Adaptaciones", "generos": ["Adaptaciones", "Productos licenciados"]}
+      ]
+    },
+    {"slug": "infantil-y-juvenil", "nombre": "Infantil y juvenil", "primer_nivel": "edad", "nodos": ["902621031", "12942013031"]},
+    {
+      "slug": "historia-y-ensayo", "nombre": "Historia y ensayo", "primer_nivel": "departamento",
+      "nodos": ["902486031", "902498031", "902503031", "14177597031", "902600031", "902693031", "902702031", "902721031", "902690031"],
+      "renombrar": {"Literatura y ficción": "Ensayo y crítica literaria"}
+    },
+    {"slug": "salud-y-crecimiento", "nombre": "Salud y crecimiento", "primer_nivel": "grupos", "nodos": ["902716031"]},
+    {
+      "slug": "cocina", "nombre": "Cocina", "primer_nivel": "grupos", "nodos": ["902613031"],
+      "grupos": [{"nombre": "Vegetariana, vegana y dietas", "generos": ["Vegetariana", "Vegana", "Dieta especial"]}]
+    },
+    {"slug": "ocio-y-viajes", "nombre": "Ocio y viajes", "primer_nivel": "departamento", "nodos": ["902502031", "902520031", "902610031", "902729031"]},
+    {"slug": "estudio-y-trabajo", "nombre": "Estudio y trabajo", "primer_nivel": "departamento",
+     "nodos": ["902517031", "902590031", "902595031", "902599031", "902665031", "902652031", "902673031", "15246790031"]}
+  ],
+  "sinonimos": {
+    "Misterio": "Misterio y thriller",
+    "Thriller y suspense": "Misterio y thriller",
+    "Thrillers": "Misterio y thriller",
+    "Misterio, thriller y suspense": "Misterio y thriller",
+    "Misterio y suspense": "Misterio y thriller",
+    "Misterios y detectives": "Misterio y thriller",
+    "Misterio, suspense y crimen": "Misterio y thriller",
+    "Negra": "Novela negra",
+    "Literatura española": "Ficción literaria",
+    "Literaria": "Ficción literaria",
+    "Literatura y ficción": "Ficción literaria",
+    "Novelas y ficción literaria": "Ficción literaria",
+    "Literaria y ficticia": "Ficción literaria",
+    "Ficción": "Ficción literaria",
+    "Médico": "Médica",
+    "Ficción contemporánea": "Contemporánea",
+    "Ficción histórica": "Histórica",
+    "Novelas históricas": "Histórica",
+    "Ficción clásica": "Clásicos",
+    "Humor y sátira": "Humor",
+    "Sátira": "Humor",
+    "Humorístico": "Humor",
+    "Historias cortas y antologías": "Relatos y antologías",
+    "Recopilaciones y antologías": "Relatos y antologías",
+    "Oeste americano": "Oeste",
+    "Oeste y frontera": "Oeste",
+    "Vacaciones": "Vacaciones y festividades",
+    "Festividades": "Vacaciones y festividades",
+    "Viajes y vacaciones": "Vacaciones y festividades",
+    "Vacaciones y celebraciones": "Vacaciones y festividades",
+    "Saga familiar": "Sagas y vida familiar",
+    "Vida familiar": "Sagas y vida familiar",
+    "Ciencia ficción y fantasía": "Fantasía y ciencia ficción",
+    "Romance": "Romántica",
+    "Novelas románticas": "Romántica",
+    "Cómics y manga": "Cómic y novela gráfica",
+    "Cómics y novelas gráficas": "Cómic y novela gráfica",
+    "Novelas gráficas": "Cómic y novela gráfica",
+    "Ordenadoes": "Ordenadores y tecnología",
+    "Deporte y juegos al aire libre": "Deportes y aire libre",
+    "Religión y espiritualidad": "Religión",
+    "Gais": "Gay",
+    "Biográfico y autoficción": "Biográfica y autoficción",
+    "Tipo": "Géneros teatrales"
+  },
+  "distintos": [
+    ["Autoras", "Autores"],
+    ["Hermanas", "Hermanos"],
+    ["Historia", "Historias"],
+    ["Música", "Músicos"],
+    ["Español", "Española"],
+    ["China", "Chino"],
+    ["Iluminaciones", "Iluminación"]
+  ],
+  "edad": {
+    "tipo": "infantil-y-juvenil",
+    "bandas": [
+      {"slug": "edad-0-2", "nombre": "De 0 a 2 años", "desde": 0},
+      {"slug": "edad-3-5", "nombre": "De 3 a 5 años", "desde": 3},
+      {"slug": "edad-6-8", "nombre": "De 6 a 8 años", "desde": 6},
+      {"slug": "edad-9-12", "nombre": "De 9 a 12 años", "desde": 9},
+      {"slug": "edad-juvenil", "nombre": "Juvenil (desde 12 años)", "desde": 12},
+      {"slug": "edad-infantil-sin-indicar", "nombre": "Infantil (edad sin indicar)", "desde": null}
+    ],
+    "palabras": {"juvenil": 12, "adultos": 18},
+    "por_departamento": {"Infantil": "edad-infantil-sin-indicar", "Juvenil": "edad-juvenil"}
+  }
+}

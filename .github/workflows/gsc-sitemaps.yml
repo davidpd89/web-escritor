@@ -51,6 +51,14 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = schedule ] || [ "$ENVIAR" = true ]; then python3 scripts/gsc_sitemaps.py; else python3 scripts/gsc_sitemaps.py --sin-enviar; fi
           python3 scripts/gsc_rendimiento.py --salida gsc-rendimiento.json || echo "::warning::gsc_rendimiento.py falló (rc=$?)"
 
+      - name: Grupos de medición SEO (D4)
+        # GSC clásico y generativeAi por grupo de tratamiento/control (scripts/seo_grupos.py). Solo hace falta el
+        # registro de obras; el checkout solo trae scripts/, así que se lee de git (blob:none lo baja al pedirlo).
+        run: |
+          obras="$RUNNER_TEMP/reading-works.json"
+          timeout 120 git show HEAD:data/reading-works.json > "$obras" 2>/dev/null || { rm -f "$obras"; echo "::warning::sin data/reading-works.json: grupos por ficha"; }
+          python3 scripts/seo_grupos.py --gsc gsc-rendimiento.json --obras "$obras" --sin-catalogo --salida seo-grupos.md || echo "::warning::seo_grupos.py falló (rc=$?)"
+
       - name: Chrome UX Report (usuarios reales)
         env:
           # Clave propia si existe; si no, la de Google Books (mismo tipo de clave; si su proyecto no tiene la API
@@ -66,5 +74,6 @@ jobs:
           path: |
             gsc-rendimiento.json
             crux-campo.json
+            seo-grupos.md
           if-no-files-found: ignore
           retention-days: 90

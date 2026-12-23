@@ -16,6 +16,7 @@ from zoneinfo import ZoneInfo
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from portada_provisional import en_la_web  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://davidportodiaz.com"
@@ -62,7 +63,7 @@ def release_books(catalogue, today, *, future_days=365, past_days=30):
         raise ValueError("Los horizontes no pueden ser negativos")
     chosen, seen = [], set()
     for book in catalogue["libros"]:
-        if book.get("estado") != "publicado":
+        if not en_la_web(book):  # sin portada real no hay ficha a la que enlazar
             continue
         release = exact_day(book.get("fecha_publicacion"))
         if release is None or not today - timedelta(days=past_days) <= release <= today + timedelta(days=future_days):

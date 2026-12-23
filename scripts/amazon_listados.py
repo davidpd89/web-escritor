@@ -516,9 +516,12 @@ def para_rama(listado):
 class Barredor:
     """Lee una página de listado por turno; el bucle de la auditoría intercala estos turnos con las fichas."""
 
-    def __init__(self, lector, extractor=None, pausa=(1.5, 4.0), fondo=False):
+    def __init__(self, lector, extractor=None, pausa=(1.5, 4.0), fondo=False, rapido=False):
         self.lector = lector  # amazon_edge.Lector (o un doble en los tests): cargar(url) y evaluar(js)
         self.fondo = fondo  # seguir con el fondo de catálogo cuando las novedades del día terminan
+        # 23/12: con el barrido rápido en el mismo Edge (scripts/amazon_barrido.py, varias pestañas) el fondo lo lee él;
+        # este barredor solo lee las novedades del día y sigue publicando el fondo (importar_barrido, carriles, release).
+        self.rapido = rapido
         self.conocidos = set()  # ISBN del catálogo (los pone el bucle): sus filas del fondo van al listado publicado
         self.forzar = False
         self.extractor = extractor or EXTRACTOR.read_text(encoding='utf-8')
@@ -533,7 +536,7 @@ class Barredor:
         # leyó; al día siguiente la tarea arranca otra vuelta (preparar_fondo siembra el ciclo nuevo).
         if siguiente(preparar(self.estado, hoy)) is not None:
             return True
-        return self.fondo and (self.estado.get('fondo') or {}).get('terminado') != hoy
+        return self.fondo and not self.rapido and (self.estado.get('fondo') or {}).get('terminado') != hoy
 
     def leer(self, url):
         if getattr(self.lector, 'ws', True) is None:
@@ -553,7 +556,7 @@ class Barredor:
         """Lee la página que toca. Devuelve lo que pasó (ver `avanzar`) o None si no quedaba nada hoy."""
         preparar(self.estado, hoy)
         paso, fondo = siguiente(self.estado), False
-        if paso is None and self.fondo:
+        if paso is None and self.fondo and not self.rapido:
             paso, fondo = siguiente(preparar_fondo(self.estado, hoy)), True
         if paso is None:
             return None

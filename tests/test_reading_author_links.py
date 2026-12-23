@@ -1,5 +1,6 @@
 """Enlaces de terceros de las fichas de autor: solo se enlaza lo que respondió (check-links de la PR #1546)."""
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -75,8 +76,21 @@ class AuthorLinksTest(unittest.TestCase):
         self.assertFalse(links.alive(links.OWN_SITE + 'recomendaciones/autores/nueva/', self.root))
         links._cache.clear()
         (self.root / 'data/reading-authors.json').write_text(json.dumps({'autores': [
-            {'nombre': 'Nueva', 'slug': 'nueva'}]}), encoding='utf-8')
+            {'nombre': 'Nueva', 'slug': 'nueva'}, {'nombre': 'Sin Portada', 'slug': 'sin-portada'}]}), encoding='utf-8')
+        # Ficha de autor solo si firma un libro en la web (portada_provisional.en_la_web): la de quien solo tiene
+        # libros con portada provisional no se genera (#2703: 46 enlaces rotos entre coautores).
+        (self.root / 'data/reading-catalogue.json').write_text(json.dumps({'libros': [
+            {'id': 'a', 'slug': 'a-9780000000001', 'estado': 'publicado', 'autores': ['Nueva']},
+            {'id': 'b', 'slug': 'b-9780000000002', 'estado': 'publicado', 'autores': ['Sin Portada'],
+             'portada_fuente_url': 'https://www.todostuslibros.com/x.jpg'}]}), encoding='utf-8')
         self.assertTrue(links.alive(links.OWN_SITE + 'recomendaciones/autores/nueva/', self.root))
+        self.assertFalse(links.alive(links.OWN_SITE + 'recomendaciones/autores/sin-portada/', self.root))
+        self.assertFalse(links.alive(links.OWN_SITE + 'recomendaciones/libros/b-9780000000002/', self.root))
+        # El HTML de la compilación anterior sigue en disco hasta la limpieza: no cuenta (CI de #2703, 23/12).
+        viejo = self.root / 'recomendaciones/autores/sin-portada'
+        viejo.mkdir(parents=True)
+        (viejo / 'index.html').write_text('<html></html>', encoding='utf-8')
+        self.assertFalse(links.alive(links.OWN_SITE + 'recomendaciones/autores/sin-portada/', self.root))
 
     def test_own_book_url_not_published_is_not_linked(self):
         # 22/12 (fornax, #2641): una fuente GPT con una URL de ficha propia inventada daba 404 en content-indexes.
@@ -109,11 +123,16 @@ class AuthorLinksTest(unittest.TestCase):
         autores = json.loads((ROOT / 'data/reading-authors.json').read_text(encoding='utf-8')).get('autores', [])
         sin_comprobar_vale = {a.get('biografia_fuente_url') for a in autores} | {
             a.get('identificadores', {}).get('wikipedia') for a in autores}
+        # Cada página se lee una vez y sus href van a un índice (682 s en CI al releer todas las fichas por URL caída).
+        enlazadas: dict[str, str] = {}
+        for page in (ROOT / 'recomendaciones/autores').glob('*/index.html'):
+            for href in re.findall(r'href="([^"]*)"', page.read_text(encoding='utf-8')):
+                enlazadas.setdefault(href, str(page))
         for url in links.urls(ROOT):
             caida = links.dead(url) if url in sin_comprobar_vale else not links.ok(state.get(url, {}).get('estado'))
             if caida:
-                for page in (ROOT / 'recomendaciones/autores').glob('*/index.html'):
-                    self.assertNotIn('href="' + url.replace('&', '&amp;') + '"', page.read_text(encoding='utf-8'), (url, page))
+                href = url.replace('&', '&amp;')
+                self.assertNotIn(href, enlazadas, (url, enlazadas.get(href)))
 
 
 class OwnBookSourcesTest(unittest.TestCase):
@@ -132,7 +151,8 @@ class OwnBookSourcesTest(unittest.TestCase):
         self.assertTrue(builder.source_linkable(new))
         self.assertFalse(builder.source_linkable(builder.SITE + '/recomendaciones/autores/x/'))  # sin comprobar
         builder.PUBLISHED_URLS = None
-        self.assertTrue(builder.source_linkable(old))
+        # Fuera de una construcción decide reading_author_links.alive: las fichas propias, por own_pages (no por red).
+        self.assertEqual(builder.source_linkable(old), links.alive(old))
 
 
 if __name__ == '__main__':
