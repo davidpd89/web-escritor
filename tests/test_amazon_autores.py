@@ -183,5 +183,53 @@ class Bucle(unittest.TestCase):
         return hechos[:6]
 
 
+class AlCatalogo(unittest.TestCase):
+    """Escáner de autores → data/reading-authors.json (fila 2026-12-22-escaner-de-fichas-aprovechar-todo)."""
+
+    BIO = 'Autora de prueba nacida en Madrid que escribe novelas de misterio.'
+
+    def almacen(self):
+        return {'B000000001': {'leido': '2026-12-20', 'biografia': self.BIO, 'total_libros': 42, 'libros': [
+                    {'asin': '0000000000'},  # no está en el catálogo
+                    {'asin': 'B0TAPA0001', 'formatos': {'paperback': '8400000005'}},
+                    {'asin': '8400000013', 'isbn13': '9788400000014'}]},
+                'B000000002': {'ficha': {'biografia': 'Biografía de la solapa del libro, bastante larga.', 'origen': 'tarjeta'}},
+                'B000000003': {'leido': '2026-12-20'}}
+
+    def test_datos_y_aplicar(self):
+        por_isbn = {aa.isbn_de_asin('8400000005'): 'saga-1', '9788400000014': 'otro'}
+        datos = aa.datos_catalogo(self.almacen(), por_isbn)
+        self.assertEqual(datos['B000000001'], {'amazon_biografia': self.BIO, 'amazon_biografia_origen': 'pagina',
+                                               'amazon_libro_popular': 'saga-1', 'amazon_libros': ['saga-1', 'otro'],
+                                               'amazon_total_libros': 42, 'amazon_leido': '2026-12-20'})
+        self.assertEqual(datos['B000000002']['amazon_biografia_origen'], 'tarjeta')
+        self.assertNotIn('B000000003', datos)  # leído vacío: nada que poner
+        autores = [{'nombre': 'A', 'amazon_autor_id': 'B000000001'}, {'nombre': 'B'},
+                   {'nombre': 'C', 'amazon_autor_id': 'B000000002', 'amazon_libros': ['x'], 'amazon_libro_popular': 'x'}]
+        self.assertEqual(aa.aplicar_a_autores(autores, datos), 2)
+        self.assertEqual(autores[0]['amazon_libro_popular'], 'saga-1')
+        self.assertEqual(autores[1], {'nombre': 'B'})
+        self.assertEqual(autores[2]['amazon_libros'], ['x'])  # una lectura sin libros no borra
+        self.assertEqual(aa.aplicar_a_autores(autores, datos), 0)
+
+    def test_contrato_de_autores(self):
+        spec = importlib.util.spec_from_file_location('brc_autores', ROOT / 'scripts/build-reading-catalogue.py')
+        brc = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(brc)
+        base = {'slug': 'ana', 'nombre': 'Ana', 'descripcion': 'x' * 60, 'fuentes': [{'titulo': 'Web', 'url': 'https://ana.example/'}], 'fecha_verificacion': '2026-12-20',
+                'nacimiento': '1970'}
+        autor = dict(base, **aa.datos_catalogo(self.almacen(), {'9788400000014': 'otro'})['B000000001'])
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / 'a.json'
+            for caso, valido in ((autor, True), (dict(autor, amazon_biografia_origen='web'), False),
+                                 (dict(autor, amazon_libro_popular='otra'), False), (dict(autor, amazon_total_libros=0), False)):
+                path.write_text(json.dumps({'schema_version': 1, 'autores': [caso]}), encoding='utf-8')
+                if valido:
+                    brc.load_author_records(path)
+                else:
+                    with self.assertRaises(BaseException):
+                        brc.load_author_records(path)
+
+
 if __name__ == '__main__':
     unittest.main()

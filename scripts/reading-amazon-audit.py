@@ -549,7 +549,7 @@ def ruta_migas(migas):
 
 
 def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=None, today=None, covers=COVERS_PER_PUBLISH,
-                  filas=None, arbol=None, sagas_autor=None):
+                  filas=None, arbol=None, sagas_autor=None, almacen_autores=None):
     """Lleva el registro al catálogo del árbol: formatos que faltan y portada real donde la nuestra es generada.
     La portada se decide por el libro tal como está en main, no por lo que decía el registro al auditarlo: antes
     de reconocer las tipográficas de la ingesta de Amazon, 1449 quedaron registradas como «editorial».
@@ -557,7 +557,8 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     `filas`: lo que los listados de Amazon vieron de cada ISBN (amazon_listados_aplicar); rellena lo que la ficha no
     trae y cubre los libros que el lector aún no abrió; con `arbol` (departamentos del barredor) también sus
     `categorias_amazon`. `sagas_autor` ({ISBN-13: saga}, amazon_autores.sagas_por_isbn): serie y número que la página
-    de autor da a los libros cuya ficha no trae saga."""
+    de autor da a los libros cuya ficha no trae saga. `almacen_autores` (`.local/amazon-autores/autores.json`): biografía,
+    libro más popular y libros de cada autor con `amazon_autor_id` (amazon_autores.datos_catalogo), solo datos."""
     if convert is None:
         from reading_intake_pipeline import amazon_cover_bytes as convert
     today = today or datetime.now(MADRID).date()
@@ -621,7 +622,13 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         # Se suma al /e/ID de los listados (bloque de arriba): ese ya escribió el fichero que se relee aquí.
         desde_fichas = amazon_autor_ids(autores.get('autores') or [], published)
         stats['author_ids_added'] += desde_fichas
-        if desde_fichas:  # mismo formato que la ingesta (reading_intake_fetch.write_if_changed)
+        stats['author_pages_applied'] = 0
+        if almacen_autores:  # página de autor (ADR 0011, fase 4): después de los ID recién puestos
+            import amazon_autores
+            por_isbn = {b['isbn13']: b['id'] for b in data['libros'] if b.get('estado') == 'publicado' and b.get('isbn13')}
+            stats['author_pages_applied'] = amazon_autores.aplicar_a_autores(
+                autores.get('autores') or [], amazon_autores.datos_catalogo(almacen_autores, por_isbn))
+        if desde_fichas or stats['author_pages_applied']:  # mismo formato que la ingesta (reading_intake_fetch.write_if_changed)
             autores_path.write_text(json.dumps(autores, ensure_ascii=False, indent=2, sort_keys=True) + '\n',
                                     encoding='utf-8', newline='\n')
     write_json(tree / PUBLISHED, {'nota': 'Registro por libro de la ficha de Amazon frente a lo que muestra la web; '
@@ -648,7 +655,8 @@ def publish():
     import amazon_autores
     stats = apply_records(tree, records, config['amazon_partner_tag'], filas=filas,
                           arbol=amazon_listados_aplicar.arbol_local(),
-                          sagas_autor=amazon_autores.sagas_por_isbn(amazon_autores._leer(amazon_autores.SALIDA, {})))
+                          sagas_autor=amazon_autores.sagas_por_isbn(almacen := amazon_autores._leer(amazon_autores.SALIDA, {})),
+                          almacen_autores=almacen)
     print('Auditoría aplicada: ' + json.dumps(stats), flush=True)
     # Solo datos, como la publicación de textos: las páginas las regenera regenerar-pr.yml en Actions tras abrir la
     # PR. Aquí se construían y comprobaban las cuatro páginas en este PC: 21/12 la publicación de las 18:12 seguía
