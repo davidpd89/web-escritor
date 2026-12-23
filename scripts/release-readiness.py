@@ -148,7 +148,7 @@ def route_in_sitemap(route: str, sitemap_urls: set[str]) -> bool:
     return f"{SITE}{publica}" in sitemap_urls or f"{SITE}{route}" in sitemap_urls
 
 
-# Workflow que corre en todas las PR sin filtro de rutas y es check obligatorio (content-indexes en el ruleset).
+# Workflow que repite estos recorridos tras fusionar (push a main y de noche, ADR 0009 desde el 23/12).
 CONTENT_INDEX_WORKFLOW = ROOT / ".github/workflows/content-index-check.yml"
 
 
@@ -193,7 +193,7 @@ def workflow_commands(path: Path, after_step: str | None = None) -> set[str]:
 
 
 def checks_to_run(skip_covered: bool) -> tuple[list[tuple[str, str]], list[tuple[str, str]]]:
-    """(a ejecutar, omitidos). Con skip_covered se omiten los que content-index-check ya ejecuta igual en la PR:
+    """(a ejecutar, omitidos). Con skip_covered se omiten los que content-index-check ejecuta igual tras fusionar:
     la puerta los repetía (~13 min de «release evidence» en la run 47430813429)."""
     if not skip_covered:
         return list(CHECKS), []

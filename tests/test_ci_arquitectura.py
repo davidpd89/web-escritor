@@ -22,7 +22,7 @@ import yaml
 
 ROOT = Path(os.environ.get('CI_ARQ_ROOT') or Path(__file__).resolve().parents[1])
 WORKFLOWS = ROOT / '.github' / 'workflows'
-SUITES_PESADAS = {'pa11y', 'lighthouse', 'reflow'}
+SUITES_PESADAS = {'pa11y', 'lighthouse', 'reflow', 'visual', 'indices'}  # visual e indices: 23/12
 DOS_PR = ('Regla: cambio de política de CI en dos PR: 1) el test acepta antiguo y nuevo, '
           '2) el cambio de workflow; ver ADR 0009.')
 
@@ -128,11 +128,9 @@ class ArquitecturaDeCI(unittest.TestCase):
         # La copia de main juzga los ficheros de la PR: quitar workflows de la PR (llevar QA a main) siempre
         # se acepta; añadirlos no. Con la lista exacta, cada recorte bloqueaba su propia PR (#2741).
         en_pr = workflows_en_pr()
-        self.assertLessEqual({'pr-marcadores.yml', 'required-merge-gate.yml'}, en_pr,
-                             'los dos workflows de la puerta obligatoria escuchan pull_request (ADR 0009)')
-        self.assertLessEqual(en_pr, {'content-index-check.yml', 'pr-marcadores.yml', 'required-merge-gate.yml',
-                                     'visual-regression-qa.yml'},
-                             'solo estos workflows pueden escuchar pull_request (ADR 0009); la QA pesada va a main')
+        self.assertEqual(en_pr, {'pr-marcadores.yml', 'required-merge-gate.yml'},
+                         'solo los dos workflows de la puerta obligatoria escuchan pull_request (ADR 0009); '
+                         'content-indexes y visual van a main y de noche')
 
     def test_la_transicion_no_mezcla_con_lo_definitivo(self) -> None:
         cfg = config()
@@ -178,7 +176,7 @@ class ArquitecturaDeCI(unittest.TestCase):
 
     def test_ci_plan_no_corre_la_qa_pesada_en_la_pr(self) -> None:
         suites = set(config()['pr']['suites_ci_plan'])
-        self.assertFalse(suites & SUITES_PESADAS, 'Pa11y, Lighthouse y reflow corren en main y de noche (ADR 0009)')
+        self.assertFalse(suites & SUITES_PESADAS, 'Pa11y, Lighthouse, reflow, visual e índices corren en main y de noche (ADR 0009)')
 
     def test_presupuesto_de_jobs_de_la_pr(self) -> None:
         cfg = config()['pr']
