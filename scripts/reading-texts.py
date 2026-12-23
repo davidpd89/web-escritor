@@ -102,6 +102,49 @@ INTERCAMBIABLE = re.compile(
     r'sin\s+(?:añadir|sumar)\s+peso|peso\s+(?:adicional|añadido)|durante\s+(?:los|sus)\s+desplazamientos|biblioteca\s+personal|'
     r'consultas?\s+repetidas?|(?:facilita|permite)\s+su\s+conservación|intereses?\s+distint\w+\s+de|'
     r'alejad[ao]s?\s+de\s+(?:las\s+preferencias\s+de\s+)?quien|frente\s+a\s+quienes?\s+busca', re.I)
+# 23/12 (plan D4 de posicionamiento, tarea 3, PR #2727): frases inferidas del título o del formato, consensos sin fuente
+# y experiencia de lectura que nadie de la web ha tenido. Es el patrón de «contenido escalado» que más pesa en las
+# 28.256 fichas con módulos IA. Como APERTURA_GASTADA e INTERCAMBIABLE, se rechaza en lo nuevo (validate_text) y no en
+# validate_block: valid_blocks lo aplicaría al generar la web y retiraría de golpe lo publicado, y la retirada va por
+# fases y con grupo de control (tarea 2). La auditoría del corpus está en `--auditar-inferencias`.
+_VERBO_TITULO = (r'(?:identifica|sugiere|anuncia|indica|apunta|adelanta|remite|promete|revela|resume|define|señala|'
+                 r'refleja|evoca|plantea|alude|avanza|deja\s+claro|deja\s+ver|presenta|sitúa|ubica|enmarca|aclara)')
+INFERENCIAS = (
+    ('título', re.compile(
+        r'\b(?:el|su)\s+(?:propio\s+)?título\s+(?:ya\s+|lo\s+|la\s+|le\s+|se\s+)?' + _VERBO_TITULO + r'\b|'
+        r'\b(?:como|que|según)\s+(?:ya\s+)?' + _VERBO_TITULO + r'\s+(?:el|su)\s+(?:propio\s+)?título\b|'
+        r'\b(?:según|desde|por|a\s+juzgar\s+por|a\s+partir\s+de|tal\s+como\s+(?:dice|indica|anuncia))\s+(?:el|su)\s+(?:propio\s+)?título\b',
+        re.I)),
+    ('subtítulo', re.compile(r'\bsubt[ií]tulo\b', re.I)),
+    ('formato', re.compile(
+        r'\b(?:tapa|cubierta|encuadernaci[oó]n)\s+(?:dura|blanda|r[ií]gida|flexible)\s+(?:protege|permite|facilita|resiste|'
+        r'aguanta|admite|ofrece|soporta|favorece|invita|conserva|preserva)\b|'
+        r'\b(?:formato|versi[oó]n|edici[oó]n)\s+(?:kindle|digital|electr[oó]nic[ao]|de\s+bolsillo|en\s+papel|en\s+audio)\s+'
+        r'(?:permite|facilita|ofrece|admite|favorece|invita|resulta\s+(?:c[oó]mod|práctic|útil))\w*\b|'
+        r'\b(?:kindle|el\s+audiolibro|el\s+ebook|el\s+libro\s+electr[oó]nico)\s+(?:permite|facilita|admite|ofrece)\b', re.I)),
+    ('consenso', re.compile(
+        r'\b(?:los|muchos|numerosos|bastantes|sus)\s+(?:lectores|críticos|reseñistas|seguidores|fans)\s+(?:la\s+|lo\s+|le\s+)?'
+        r'(?:destaca|coincide|valora|elogia|aplaude|celebra|considera|opina|recomienda|señala|subraya|alaba|define|describe)n\b|'
+        r'\bmuchos\s+(?:la\s+|lo\s+|le\s+)?(?:opinan|consideran|coinciden|destacan|valoran|definen|describen)\b|'
+        r'\bla\s+crítica\s+(?:la\s+|lo\s+|le\s+)?(?:coincide|destaca|elogia|aplaude|celebra|considera|valora|ha\s+\w+|define|describe|señala)\b|'
+        r'\b(?:ha\s+sido|fue)\s+(?:muy\s+|ampliamente\s+|unánimemente\s+)?(?:elogiad|aplaudid|celebrad|aclamad|alabad)[oa]s?\b|'
+        r'\bsegún\s+(?:muchos|la\s+mayoría)\b|\bpara\s+(?:muchos|la\s+mayoría\s+de\s+los|buena\s+parte\s+de\s+los)\s+'
+        r'(?:lectores|críticos)\b|\bopiniones\s+(?:de\s+los\s+lectores\s+)?(?:coinciden|destacan)\b', re.I)),
+    ('experiencia', re.compile(
+        r'\btras\s+leerl[oa]\b|\b(?:nos|me)\s+(?:ha|han)\s+(?:parecido|gustado|sorprendido|'
+        r'emocionado|encantado|convencido)\b|\b(?:nos|me)\s+(?:pareció|parecieron|gustó|gustaron|sorprendió|emocionó|encantó|'
+        r'convenció)\b|\b(?:hemos|he)\s+(?:leído|disfrutado|releído)\b|\ben\s+(?:nuestra|mi)\s+(?:lectura|opinión|experiencia)\b|'
+        r'\b(?:al|cuando)\s+(?:lo|la)\s+(?:leímos|leí)\b', re.I)),
+)
+
+
+def inferencia(text):
+    """(tipo, frase) de la primera frase inferida o genérica del texto, o None. Tipos: título, subtítulo, formato,
+    consenso y experiencia."""
+    for tipo, patron in INFERENCIAS:
+        if m := patron.search(text):
+            return tipo, m.group(0)
+    return None
 FAMILIES = (  # Precedencia: lo infantil y lo práctico se reconocen antes que la no ficción y la narrativa.
     ('infantil', {'infantil', 'edad-de-0-a-3-anos', 'edad-a-partir-de-4-anos', 'edad-a-partir-de-7-anos'}),
     ('practico', {'cocina', 'desarrollo-personal', 'familia-y-crianza', 'nutricion-y-bienestar'}),
@@ -954,6 +997,9 @@ def validate_text(p, t):
             problems = [f'empieza con una fórmula gastada («{gastada.group(0)}»): abre con el dato propio de este libro']
         if not problems and (comodin := INTERCAMBIABLE.search(x['texto'])):
             problems = [f'«{comodin.group(0)}» vale para cualquier libro o es un descarte obvio: usa un dato propio de este']
+        if not problems and (inferida := inferencia(sin_titulos(p, x['texto']))):
+            problems = [f'{inferida[0]}: «{inferida[1]}» deduce del título o del formato, o atribuye opiniones o lecturas '
+                        'sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío']
         if not problems and x['modulo'] in {y['modulo'] for y in accepted}:
             problems = ['módulo repetido']
         mine = set(words(x['texto'])) if not problems else set()
@@ -1705,6 +1751,31 @@ def catalogue_in_ci(opened, now=None):
     return None
 
 
+def auditar_inferencias(registros):
+    """Recuento de bloques que caen en INFERENCIAS. `registros`: iterable de (id, bloques). Devuelve por módulo
+    (bloques, caen), por tipo, fichas con algún bloque que cae, fichas en las que caen todos, y un ejemplo por tipo."""
+    modulos, tipos, ejemplos = {}, {}, {}
+    fichas = afectadas = vacias = 0
+    for ident, bloques in registros:
+        bloques = [x for x in bloques or [] if isinstance(x, dict) and isinstance(x.get('texto'), str)]
+        if not bloques:
+            continue
+        fichas += 1
+        caen = 0
+        for x in bloques:
+            fila = modulos.setdefault(x.get('modulo', '?'), [0, 0])
+            fila[0] += 1
+            if hit := inferencia(x['texto']):
+                fila[1] += 1
+                caen += 1
+                tipos[hit[0]] = tipos.get(hit[0], 0) + 1
+                ejemplos.setdefault(hit[0], (ident, x.get('modulo'), x['texto']))
+        afectadas += bool(caen)
+        vacias += caen == len(bloques)
+    return {'fichas': fichas, 'fichas_afectadas': afectadas, 'fichas_sin_bloques': vacias,
+            'modulos': modulos, 'tipos': tipos, 'ejemplos': ejemplos}
+
+
 def publishable_blocks(p, record):
     """Bloques que se publican: el umbral es el del validador, min(MIN_BLOCKS, módulos permitidos).
     Un libro que hoy solo admite «para_quien» (perdió sus afines al crecer el catálogo) conserva su texto."""
@@ -2176,6 +2247,8 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     ru.add_argument('--desde-final', action='store_true', help='recorrer la cola de pendientes desde el final')
     ru.add_argument('--parte', type=parte_arg, help='K/N: solo los libros cuyo id cae en la parte K de N, para que '
                     'varios bucles de API (groq, gemini, otro modelo) se repartan la cola sin pisarse')
+    au = sub.add_parser('auditar-inferencias', help='cuántos textos publicados caen en INFERENCIAS, por módulo (solo mide)')
+    au.add_argument('--como-web', action='store_true', help='contar solo los bloques que hoy pasan valid_blocks (lento)')
     sub.add_parser('discrepancias', help='libros donde ChatGPT no coincide con nuestro género o público')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
@@ -2217,6 +2290,21 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
                 bad += bool(errors)
                 print(row.get('id'), f'{len(blocks)} bloques', 'OK' if not errors else '; '.join(errors))
         return 1 if bad else 0
+    elif args.cmd == 'auditar-inferencias':
+        # Solo mide: no retira ni reescribe nada. Lo publicado es lo que sale de publishable_blocks en los libros publicados.
+        registros = []
+        for b in published(data):
+            record = read_json(ROOT / 'data/reading-texts' / f"{b['id']}.json")
+            if record and record.get('bloques'):
+                registros.append((b['id'], publishable_blocks(payload(data, b), record) if args.como_web else record['bloques']))
+        r = auditar_inferencias(registros)
+        print(f"{r['fichas']} fichas con texto; {r['fichas_afectadas']} con algún bloque que cae; "
+              f"{r['fichas_sin_bloques']} se quedarían sin ninguno")
+        for m, (total, caen) in sorted(r['modulos'].items(), key=lambda kv: -kv[1][1]):
+            print(f'  {m}: {caen} de {total} ({100 * caen / total:.1f} %)')
+        for t, n in sorted(r['tipos'].items(), key=lambda kv: -kv[1]):
+            ident, modulo, texto = r['ejemplos'][t]
+            print(f'  [{t}] {n} · p. ej. {ident} ({modulo}): {texto[:160]}')
     elif args.cmd == 'discrepancias':
         opinions = {**read_json(ROOT / 'data/reading-classification-gpt.json', {}), **read_json(CLASIFICACION, {})}
         different = {i: o for i, o in opinions.items() if not o['coincide']}
