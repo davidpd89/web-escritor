@@ -125,10 +125,14 @@ class ArquitecturaDeCI(unittest.TestCase):
                          'workflows con pull_request distintos de pr.workflows + la transición (ADR 0005/0009)')
 
     def test_workflows_pr_exactos(self) -> None:
-        self.assertEqual(sorted(workflows_en_pr()),
-                         ['content-index-check.yml', 'pr-marcadores.yml', 'required-merge-gate.yml',
-                          'visual-regression-qa.yml'],
-                         'solo estos workflows escuchan pull_request (ADR 0009); la QA pesada va a main y de noche')
+        # La copia de main juzga los ficheros de la PR: quitar workflows de la PR (llevar QA a main) siempre
+        # se acepta; añadirlos no. Con la lista exacta, cada recorte bloqueaba su propia PR (#2741).
+        en_pr = workflows_en_pr()
+        self.assertLessEqual({'pr-marcadores.yml', 'required-merge-gate.yml'}, en_pr,
+                             'los dos workflows de la puerta obligatoria escuchan pull_request (ADR 0009)')
+        self.assertLessEqual(en_pr, {'content-index-check.yml', 'pr-marcadores.yml', 'required-merge-gate.yml',
+                                     'visual-regression-qa.yml'},
+                             'solo estos workflows pueden escuchar pull_request (ADR 0009); la QA pesada va a main')
 
     def test_la_transicion_no_mezcla_con_lo_definitivo(self) -> None:
         cfg = config()
