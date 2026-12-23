@@ -199,6 +199,17 @@ jobs:
           name: contratos-lentos
           path: tests
 
+      # ADR 0013 (23/12): en la PR solo los contratos que el diff puede romper; la suite entera corre en main tras
+      # cada fusión (main-contratos.yml). [contratos-completos] en el título, o tocar un fichero transversal, la fuerza.
+      - name: Contratos relevantes al diff
+        if: github.event_name == 'pull_request'
+        shell: bash
+        env:
+          PR_TITULO: ${{ github.event.pull_request.title }}
+        run: |
+          python scripts/contratos_relevantes.py --desde HEAD^1 --salida "$RUNNER_TEMP/contratos-lista.txt"
+          echo "CONTRATOS_LISTA=$RUNNER_TEMP/contratos-lista.txt" >> "$GITHUB_ENV"
+
       - name: Run Python contracts
         shell: bash
         # El dist real lo comprueba public-artifact-contract (--dist .preview-dist): test-staging-publication-gate
@@ -255,6 +266,17 @@ jobs:
           name: contratos-lentos
           path: tests
 
+      # ADR 0013 (23/12): en la PR solo los contratos que el diff puede romper; la suite entera corre en main tras
+      # cada fusión (main-contratos.yml). [contratos-completos] en el título, o tocar un fichero transversal, la fuerza.
+      - name: Contratos relevantes al diff
+        if: github.event_name == 'pull_request'
+        shell: bash
+        env:
+          PR_TITULO: ${{ github.event.pull_request.title }}
+        run: |
+          python scripts/contratos_relevantes.py --desde HEAD^1 --salida "$RUNNER_TEMP/contratos-lista.txt"
+          echo "CONTRATOS_LISTA=$RUNNER_TEMP/contratos-lista.txt" >> "$GITHUB_ENV"
+
       - name: Run Python contracts
         shell: bash
         env:
@@ -308,6 +330,17 @@ jobs:
         with:
           name: contratos-lentos
           path: tests
+
+      # ADR 0013 (23/12): en la PR solo los contratos que el diff puede romper; la suite entera corre en main tras
+      # cada fusión (main-contratos.yml). [contratos-completos] en el título, o tocar un fichero transversal, la fuerza.
+      - name: Contratos relevantes al diff
+        if: github.event_name == 'pull_request'
+        shell: bash
+        env:
+          PR_TITULO: ${{ github.event.pull_request.title }}
+        run: |
+          python scripts/contratos_relevantes.py --desde HEAD^1 --salida "$RUNNER_TEMP/contratos-lista.txt"
+          echo "CONTRATOS_LISTA=$RUNNER_TEMP/contratos-lista.txt" >> "$GITHUB_ENV"
 
       - name: Run Python contracts
         shell: bash

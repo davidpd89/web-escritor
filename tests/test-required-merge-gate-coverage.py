@@ -17,7 +17,8 @@ required_fragments = [
     # todos recorre ordenados() con guion y subrayado y lo reparte en trozos N/M (05/12); test_gate_espera.py
     # comprueba que los trozos de la puerta los cubren todos.
     "todos) patron='tests/test[-_]*.py' ;;",
-    'mios=$(ordenados "$patron" | awk',
+    # ADR 0013: la PR filtra por la lista de contratos_relevantes.py antes de repartir; sin lista, todos.
+    'mios=$(ordenados "$patron" | seleccion | awk',
     "if (int(i / m) % 2) p = m - 1 - p } p == n - 1",
     'for f in $1; do [[ -e "$f" ]] && echo "$f"; done',
     'python scripts/run-unittest-contract.py "$f"',

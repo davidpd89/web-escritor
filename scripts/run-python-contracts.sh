@@ -87,7 +87,17 @@ correr() {
   echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"
 }
 
-mios=$(ordenados "$patron" | awk -v n="$n_trozo" -v m="$m_trozo" '{ i = NR - 1; p = i % m; if (int(i / m) % 2) p = m - 1 - p } p == n - 1')
+# Solo lo relevante para el diff (ADR 0013, 23/12): en pull_request la puerta deja en CONTRATOS_LISTA la salida de
+# scripts/contratos_relevantes.py (una ruta por línea, o TODOS). Se filtra ANTES de repartir, así los tres trozos
+# se equilibran sobre la lista corta. Sin variable, o con TODOS, la suite entera (main-contratos.yml, dispatch).
+seleccion() {
+  if [[ -n "${CONTRATOS_LISTA:-}" && -s "$CONTRATOS_LISTA" ]] && ! grep -qx 'TODOS' "$CONTRATOS_LISTA"; then
+    grep -Fxf "$CONTRATOS_LISTA" || true
+  else
+    cat
+  fi
+}
+mios=$(ordenados "$patron" | seleccion | awk -v n="$n_trozo" -v m="$m_trozo" '{ i = NR - 1; p = i % m; if (int(i / m) % 2) p = m - 1 - p } p == n - 1')
 for f in $mios; do
   correr "$f" &
   while [[ "$(jobs -rp | wc -l)" -ge 4 ]]; do wait -n; done
