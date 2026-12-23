@@ -11,6 +11,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import { rutaInforme } from './lib/salida-qa.mjs';
+import { GENRE_FACETS, cardFacetValues, visibleFacet } from './lib/catalogue-panel.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const baseNombre = process.argv[2] || 'local';
@@ -74,15 +75,20 @@ try {
   if (!(total0 > 100)) bug('catalogo-incompleto', `solo ${total0} libros en el contador inicial`);
 
   // ---- 1. Casillas de género con clic real ----
-  const grupo = page.locator('[data-facet-group="genero"]');
+  // El grupo de género que VE el lector (#2767): con las categorías de Amazon es «gen» y el «genero» antiguo queda
+  // fuera de escena (sin caja: el clic agotaba el tiempo). Si ninguno se ve, es un hallazgo del panel, no del recorrido.
+  const FACETA = await visibleFacet(page, GENRE_FACETS);
+  if (!FACETA) throw new Error(`ningún grupo de género visible en el panel (${GENRE_FACETS.join(', ')})`);
+  const grupo = page.locator(`[data-facet-group="${FACETA}"]`);
   await grupo.evaluate(d => { d.open = true; });
-  const opciones = await page.locator('input[data-facet="genero"]').evaluateAll(bs => bs.map(b => ({
-    valor: b.value, desactivada: b.disabled, cuenta: Number(b.closest('label')?.dataset.count || 0), oculta: !!b.closest('label')?.hidden,
+  const opciones = await page.locator(`input[data-facet="${FACETA}"]`).evaluateAll(bs => bs.map(b => ({
+    valor: b.value, desactivada: b.disabled, cuenta: Number(b.closest('label')?.dataset.count || 0),
+    oculta: !!b.closest('label')?.hidden || b.closest('label')?.classList.contains('is-collapsed') || !b.closest('label')?.getClientRects().length,
   })));
   const activas = opciones.filter(o => !o.desactivada && !o.oculta && o.cuenta > 0).slice(0, 3);
-  if (activas.length < 2) bug('sin-generos-activos', `solo ${activas.length} géneros marcables`);
+  if (activas.length < 2) bug('sin-generos-activos', `solo ${activas.length} géneros marcables en «${FACETA}»`);
 
-  const casilla = v => page.locator(`input[data-facet="genero"][value="${v}"]`);
+  const casilla = v => page.locator(`input[data-facet="${FACETA}"][value="${v}"]`);
   const clicEn = async v => {
     const caja = casilla(v);
     await caja.scrollIntoViewIfNeeded();
@@ -90,15 +96,15 @@ try {
     await asentado();
   };
   const hallazgoCasillas = async donde => {
-    const marcadas = await page.locator('input[data-facet="genero"]:checked').evaluateAll(bs => bs.map(b => b.value));
-    const cards = await tarjetas();
+    const marcadas = await page.locator(`input[data-facet="${FACETA}"]:checked`).evaluateAll(bs => bs.map(b => b.value));
+    const cards = await cardFacetValues(page, FACETA);
     const n = await contador();
     if (marcadas.length) {
-      const fuera = cards.filter(c => !(c.categories || '').split(' ').some(x => marcadas.includes(x)));
+      const fuera = cards.filter(vs => !vs.some(x => marcadas.includes(x)));
       if (fuera.length) bug('casilla-sin-filtrar', `${donde}: con «${marcadas}» marcadas hay ${fuera.length} tarjetas de otro género`);
-      const hash = new URLSearchParams(location_hash(await page.url())).getAll('genero');
+      const hash = new URLSearchParams(location_hash(await page.url())).getAll(FACETA);
       // Un género con página propia (/recomendaciones/generos/<id>/) va en la ruta, no en el hash.
-      hash.push(...await page.evaluate(() => { try { const r = JSON.parse(document.querySelector('[data-reading-catalogue]')?.dataset.catalogueFormatRoutes || '{}'); return Object.keys(r).filter(k => k.startsWith('genero:') && r[k].url === location.pathname).map(k => k.slice(7)); } catch { return []; } }));
+      hash.push(...await page.evaluate(f => { try { const r = JSON.parse(document.querySelector('[data-reading-catalogue]')?.dataset.catalogueFormatRoutes || '{}'); return Object.keys(r).filter(k => k.startsWith(f + ':') && r[k].url === location.pathname).map(k => k.slice(f.length + 1)); } catch { return []; } }, FACETA));
       if (marcadas.some(m => !hash.includes(m))) bug('casilla-sin-url', `${donde}: casilla marcada que no consta en la URL (${hash})`);
     }
     return { marcadas, n, visibles: cards.length };

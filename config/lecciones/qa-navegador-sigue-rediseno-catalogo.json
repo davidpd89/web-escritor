@@ -1,12 +1,14 @@
 {
   "id": "qa-navegador-sigue-rediseno-catalogo",
   "clase": "QA de navegador desfasada del diseño",
-  "invariante": "Un rediseño del catálogo (panel plegable, paginación con enlaces, buscador sin puntuación, casilla de descuento, pestañas de vista) actualiza en la misma PR el modelo de los tests de navegador y la guía por zonas; los tests leen el estado por el helper qa/lib/catalogue-panel.mjs, no por textos ni valores de controles ocultos.",
+  "invariante": "Un rediseño del catálogo (panel plegable, paginación con enlaces, buscador sin puntuación, casilla de descuento, pestañas de vista) actualiza en la misma PR el modelo de los tests de navegador y la guía por zonas; los tests leen el estado por el helper qa/lib/catalogue-panel.mjs, no por textos ni valores de controles ocultos. Los recorridos con ratón eligen el grupo de casillas que ve el lector con visibleFacet() del mismo helper, nunca por su clave fija: con las categorías de Amazon el «Género» y el «Tipo de libro» antiguos quedan fuera de escena (data-facet-offstage hidden) y un clic sobre ellos agota el tiempo; revealFilter los rechaza con un mensaje claro (#2767, 23/12: recorrido de escritorio cortado en /recomendaciones/).",
   "control": [
     "qa/lib/catalogue-panel.mjs",
     "qa/catalogue-filter-parity.mjs",
     "qa/catalogue-sequence-fuzz.mjs",
-    "qa/guia-web-browser.mjs"
+    "qa/guia-web-browser.mjs",
+    "qa/lib/catalogue-panel.test.mjs",
+    "tests/test_catalogue_panel_js.py"
   ],
   "estado": "automatica"
 }
