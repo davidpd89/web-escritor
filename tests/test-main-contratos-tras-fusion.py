@@ -24,10 +24,12 @@ for orden in sorted(ordenes):
     assert orden in flujo, f'main-contratos.yml no corre {orden!r} como la puerta'
 assert 'for f in tests/*.mjs' not in puerta, 'los contratos Node de la puerta van por scripts/run-node-contracts.sh'
 
-assert re.search(r'push:\s*\n\s*branches:\s*\[main\]', flujo), 'main-contratos.yml debe dispararse con push a main'
+# 23/12 (David): ya no corre en cada push a main sino antes de cada carga (22:17 y 11:17 UTC);
+# main_verde.py mira la última ejecución, sea del commit que sea.
+assert re.search(r'^  push:', flujo, re.M) is None, 'main-contratos.yml ya no corre en cada push'
+for cron in ('20 21 * * *', '20 10 * * *'):
+    assert f"cron: '{cron}'" in flujo, f'main-contratos.yml debe correr antes de la carga ({cron})'
 assert 'workflow_dispatch' in flujo, 'la autorreparación relanza con workflow_dispatch'
-for ruta in ('scripts/**', 'tests/**', '.github/workflows/**'):
-    assert f"'{ruta}'" in flujo, f'main-contratos.yml no se dispara con cambios en {ruta}'
 
 arbol = ast.parse((RAIZ / 'scripts/night-autorepair.py').read_text(encoding='utf-8'))
 vigilados = next((ast.literal_eval(n.value) for n in arbol.body

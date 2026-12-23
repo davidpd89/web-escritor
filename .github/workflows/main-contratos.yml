@@ -10,15 +10,11 @@ name: Contratos en main tras fusionar
 # modo que un main roto por la tarde llega arreglado a la carga de la 01:17.
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/**'
-      - 'tests/**'
-      - 'qa/**'
-      - '.github/workflows/**'
-      - 'package.json'
-      - 'package-lock.json'
+  # 23/12 (David): ya no tras cada fusión (58 pushes/día). Antes de cada carga (22:17 y 11:17 UTC):
+  # main_verde.py mira la última ejecución, sea del commit que sea.
+  schedule:
+    - cron: '20 21 * * *'
+    - cron: '20 10 * * *'
   workflow_dispatch:
 
 permissions: {}
