@@ -1,0 +1,88 @@
+// Paridad del catálogo entre dos versiones de assets/reading-catalogue.js sobre la misma página y los mismos datos:
+// el JS publicado frente al local (o --base otro fichero). Tras el primer toque en «Incluir próximamente», marcar un
+// formato, buscar texto y buscar dentro de un filtro, el estado visible debe ser idéntico: recuento, tarjetas y su
+// orden, paginación, casillas del panel (visibles, desactivadas, recuento, plegadas y su orden), cascada y chips.
+// Sirve para cambios de rendimiento que no deben cambiar nada a la vista (23/12, primer toque a trozos).
+// Uso: node qa/primer-toque-paridad.mjs [--url URL] [--js assets/reading-catalogue.js] [--base fichero] [--device "Pixel 7"]
+import { readFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import { pathToFileURL } from 'node:url';
+
+const require = createRequire(pathToFileURL(process.cwd() + '/').href);
+const { chromium, devices } = require('playwright');
+const arg = (name, fallback) => { const i = process.argv.indexOf('--' + name); return i > 0 ? process.argv[i + 1] : fallback; };
+const URL_ = arg('url', 'https://davidportodiaz.com/recomendaciones/');
+const JS = arg('js', 'assets/reading-catalogue.js');
+const BASE = arg('base', '');
+const DEVICE = arg('device', 'Pixel 7');
+
+const settled = page => page.waitForFunction(() => {
+  const r = document.querySelector('[data-reading-catalogue]');
+  return r.dataset.catalogueReady === 'true' && !r.dataset.facetsPending && !r.dataset.cataloguePainting && !r.classList.contains('catalogue-is-loading');
+}, null, { timeout: 120000 }).then(() => page.waitForTimeout(400));
+
+const snapshot = page => page.evaluate(() => {
+  const r = document.querySelector('[data-reading-catalogue]'), text = el => (el?.textContent || '').replace(/\s+/g, ' ').trim();
+  const field = sel => { const f = r.querySelector(sel); return f ? [f.value, f.min, f.max, f.disabled] : null; };
+  return {
+    url: location.pathname + location.hash,
+    recuento: text(r.querySelector('[data-catalogue-count]')),
+    conmutador: r.querySelector('[data-catalogue-toggle]')?.getAttribute('aria-checked'),
+    tarjetas: [...r.querySelectorAll('.catalogue-grid > li')].map(li => (li.hidden ? '-' : '') + li.dataset.bookId),
+    paginacion: text(r.querySelector('.catalogue-pagination:not([hidden])')),
+    activos: text(r.querySelector('[data-catalogue-active]')),
+    cascada: text(r.querySelector('[data-catalogue-cascade]')),
+    campos: ['estado', 'orden', 'precio_min', 'precio_max', 'desde', 'hasta', 'paginas'].map(k => [k, field(`[data-filter="${k}"]`)]),
+    paginas: [...r.querySelectorAll('select[data-filter="paginas"] option')].map(o => o.value + (o.disabled ? '×' : '')),
+    descuentos: [...r.querySelectorAll('[data-filter="descuento"] option')].map(o => o.value + (o.disabled ? '×' : '')),
+    soloMostrar: [...r.querySelectorAll('input[data-show-only]')].map(s => s.value + (s.checked ? '✓' : '') + (s.disabled ? '×' : '')),
+    grupos: [...r.querySelectorAll('[data-facet-group]')].map(g => ({
+      k: g.dataset.facetGroup, hidden: g.hidden, open: g.open, elegidas: text(g.querySelector('[data-facet-selected]')),
+      mas: g.querySelector('[data-facet-more]') ? [g.querySelector('[data-facet-more]').hidden, text(g.querySelector('[data-facet-more]'))] : null,
+      opciones: [...g.querySelectorAll('.catalogue-facet__options > *')].map(el => {
+        const box = el.querySelector('input');
+        return box ? [box.value, el.hidden ? 'h' : '', box.disabled ? 'd' : '', box.checked ? 'c' : '', el.classList.contains('is-collapsed') ? 'p' : '', el.classList.contains('is-empty') ? 'e' : '', text(el.querySelector('[data-facet-count]'))].join('|') : '#' + (el.hidden ? 'h' : '') + text(el);
+      }),
+    })),
+  };
+});
+
+async function recorrer(browser, file) {
+  const context = await browser.newContext({ ...devices[DEVICE] });
+  if (file) { const body = readFileSync(file, 'utf8'); await context.route(/\/assets\/reading-catalogue\.js(\?.*)?$/, route => route.fulfill({ status: 200, contentType: 'application/javascript; charset=utf-8', body })); }
+  await context.addInitScript(() => { try { localStorage.setItem('nl-popup-ts', String(Date.now())); } catch { /* sin storage */ } });
+  const page = await context.newPage();
+  const errores = [];
+  page.on('pageerror', e => errores.push(e.message));
+  await page.goto(URL_, { waitUntil: 'load', timeout: 180000 });
+  await page.waitForTimeout(800);
+  const out = {};
+  await page.locator('[data-catalogue-toggle]').tap();
+  await settled(page); out.toque = await snapshot(page);
+  // Marcar un formato (como desde el panel): la primera casilla de formato con libros.
+  await page.evaluate(() => { const b = [...document.querySelectorAll('input[data-facet="formato"]')].find(x => !x.disabled && !x.checked && x.value !== 'ebook' && x.value !== 'audiolibro'); b.checked = true; b.dispatchEvent(new Event('change', { bubbles: true })); });
+  await settled(page); out.formato = await snapshot(page);
+  await page.evaluate(() => { const q = document.querySelector('[data-filter="q"]'); q.value = 'amor'; q.dispatchEvent(new Event('input', { bubbles: true })); });
+  await page.waitForTimeout(400); await settled(page); out.busqueda = await snapshot(page);
+  // Buscar dentro de un filtro repinta el panel sin cambiar el estado (con la caché de recuentos, sin recorrer las tarjetas).
+  await page.evaluate(() => { const f = document.querySelector('[data-facet-search]'); if (f) { f.value = 'no'; f.dispatchEvent(new Event('input', { bubbles: true })); } });
+  await page.waitForTimeout(400); out.buscarEnFiltro = await snapshot(page);
+  out.errores = errores;
+  await context.close();
+  return out;
+}
+
+const browser = await chromium.launch({ headless: true, args: ['--disable-extensions'] });
+let fallos = 0;
+try {
+  const [a, b] = [await recorrer(browser, BASE), await recorrer(browser, JS)];
+  for (const paso of ['toque', 'formato', 'busqueda', 'buscarEnFiltro']) {
+    const x = JSON.stringify(a[paso]), y = JSON.stringify(b[paso]);
+    if (x === y) { console.log(`OK ${paso}: ${a[paso].recuento} · ${a[paso].tarjetas.length} tarjetas · ${a[paso].grupos.reduce((n, g) => n + g.opciones.length, 0)} opciones`); continue; }
+    fallos++;
+    for (const k of Object.keys(a[paso])) if (JSON.stringify(a[paso][k]) !== JSON.stringify(b[paso][k])) console.log(`DIFERENTE ${paso}.${k}:\n  base  ${JSON.stringify(a[paso][k]).slice(0, 600)}\n  nuevo ${JSON.stringify(b[paso][k]).slice(0, 600)}`);
+  }
+  if (a.errores.length || b.errores.length) { fallos++; console.log('errores de página', a.errores, b.errores); }
+} finally { await browser.close(); }
+console.log(fallos ? `PARIDAD FALLA (${fallos})` : 'PARIDAD OK');
+process.exit(fallos ? 1 : 0);
