@@ -610,8 +610,8 @@ def render_camino_grupos(camino: dict, enlace_cls: str = "") -> list[tuple[str, 
 
 
 def render_explore_territories(nav: dict, by_id: dict[str, Entry]) -> str:
-    """Filas del menú lateral: los tres caminos de la portada (Soy escritor,
-    Busco libros para leer, David Porto Díaz), cada uno con sus grupos. Misma
+    """Filas del menú lateral: los tres caminos de la portada (Busco libros
+    para leer, David Porto Díaz, Soy escritor), cada uno con sus grupos. Misma
     fuente que la barra de la portada (nav["caminos"]) para que no diverjan."""
     markup: list[str] = []
     for index, camino in enumerate(caminos(nav), 1):

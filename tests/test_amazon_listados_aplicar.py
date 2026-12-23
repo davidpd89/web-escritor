@@ -113,6 +113,19 @@ class RegistroTest(unittest.TestCase):
         vieja = aplicar.unir({**ficha, 'fecha': '2026-12-22T10:00:00'}, aplicar.registro(FILA))
         self.assertEqual(vieja['valoracion']['numero_valoraciones'], 300)
 
+    def test_la_insignia_mas_vendido_es_el_numero_uno_de_su_departamento(self):
+        fila = {**FILA, 'insignia': 'Más vendido', 'insignia_tipo': 'BEST_SELLER', 'insignia_en': 'Novela negra'}
+        self.assertEqual(aplicar.registro(fila)['ficha']['mas_vendidos'], [{'puesto': 1, 'categoria': 'Novela negra'}])
+        for otra in ({**FILA, 'insignia': 'Oferta flash'}, {**FILA, 'insignia_tipo': 'BEST_SELLER'}):
+            self.assertNotIn('mas_vendidos', aplicar.registro(otra)['ficha'])
+        ficha = {'estado': 'ok', 'asin': ASIN, 'fecha': '2026-12-01T10:00:00', 'amazon': {'tapa-blanda': ASIN},
+                 'ficha': {'precios': {}, 'mas_vendidos': [{'puesto': 3, 'categoria': 'Thriller'}]}}
+        junto = aplicar.unir(ficha, aplicar.registro(fila))  # el listado la vio después: manda, con su fecha
+        self.assertEqual(junto['ficha']['mas_vendidos'], [{'puesto': 1, 'categoria': 'Novela negra'}])
+        self.assertEqual(junto['ficha']['mas_vendidos_fecha'], FILA['visto'])
+        vieja = aplicar.unir({**ficha, 'fecha': '2026-12-30T10:00:00'}, aplicar.registro(fila))
+        self.assertEqual(vieja['ficha']['mas_vendidos'], [{'puesto': 3, 'categoria': 'Thriller'}])
+
     def test_solo_libros_del_catalogo(self):
         otro = isbn_de_asin(isbn10('841234568'))
         junto = aplicar.combinar({}, {ISBN: FILA, otro: {**FILA, 'asin': isbn10('841234568')}}, [LIBRO])

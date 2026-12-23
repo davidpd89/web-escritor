@@ -439,126 +439,6 @@
   },
   "caminos": [
     {
-      "id": "writer",
-      "label": "Soy escritor",
-      "resumen": "Herramientas gratuitas para escribir, revisar y publicar.",
-      "url": "/herramientas/",
-      "todo": {
-        "label": "Todas las herramientas",
-        "url": "/herramientas/"
-      },
-      "grupos": [
-        {
-          "titulo": "Escribe tu historia",
-          "enlaces": [
-            {
-              "label": "Mapa de personajes",
-              "url": "/herramientas/personajes/"
-            },
-            {
-              "label": "Comprobador de nombres",
-              "url": "/herramientas/nombres-personajes/"
-            },
-            {
-              "label": "Distribución de POV",
-              "url": "/herramientas/distribucion-pov/"
-            },
-            {
-              "label": "Preguntas para entrevistar a un familiar",
-              "url": "/herramientas/entrevista-familiar/"
-            },
-            {
-              "label": "Ficha de un objeto heredado",
-              "url": "/recursos/ficha-historia-objeto-heredado/"
-            }
-          ]
-        },
-        {
-          "titulo": "Revisa tu texto",
-          "enlaces": [
-            {
-              "label": "Analizador de capítulos",
-              "url": "/herramientas/manuscrito/"
-            },
-            {
-              "label": "Medidor de diálogo",
-              "url": "/herramientas/dialogo/"
-            },
-            {
-              "label": "Convenciones de diálogo",
-              "url": "/herramientas/dialogo-convenciones/"
-            },
-            {
-              "label": "Detector de repeticiones",
-              "url": "/herramientas/repeticiones/"
-            },
-            {
-              "label": "Legibilidad",
-              "url": "/herramientas/legibilidad/"
-            },
-            {
-              "label": "Variedad léxica",
-              "url": "/herramientas/variedad-lexica/"
-            },
-            {
-              "label": "Tiempo de lectura en voz alta",
-              "url": "/herramientas/tiempo-lectura-voz-alta/"
-            },
-            {
-              "label": "Contador de palabras",
-              "url": "/herramientas/contador-palabras/"
-            },
-            {
-              "label": "Limpiador de manuscritos",
-              "url": "/herramientas/limpiador-manuscritos/"
-            }
-          ]
-        },
-        {
-          "titulo": "Publica tu libro",
-          "enlaces": [
-            {
-              "label": "Concursos y convocatorias",
-              "url": "/convocatorias-escritores/"
-            },
-            {
-              "label": "Editoriales que aceptan manuscritos",
-              "url": "/editoriales/"
-            },
-            {
-              "label": "Enviar mi manuscrito a lectores beta",
-              "url": "/lectores-beta/enviar-manuscrito/"
-            },
-            {
-              "label": "Preparar la ficha del libro",
-              "url": "/herramientas/metadatos-libro/"
-            },
-            {
-              "label": "Auditor de página de libro",
-              "url": "/herramientas/auditor-pagina-libro/"
-            }
-          ]
-        },
-        {
-          "titulo": "Date a conocer",
-          "enlaces": [
-            {
-              "label": "Kit de prensa",
-              "url": "/herramientas/kit-prensa-escritores/"
-            },
-            {
-              "label": "Datos para buscadores (JSON-LD)",
-              "url": "/herramientas/json-ld-escritores/"
-            },
-            {
-              "label": "Evento y calendario",
-              "url": "/herramientas/eventos-ics/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "reader",
       "label": "Busco libros para leer",
       "resumen": "Catálogo, novedades, géneros y lectura en compañía.",
@@ -711,6 +591,126 @@
             {
               "label": "Cuaderno",
               "url": "/cuaderno/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writer",
+      "label": "Soy escritor",
+      "resumen": "Herramientas gratuitas para escribir, revisar y publicar.",
+      "url": "/herramientas/",
+      "todo": {
+        "label": "Todas las herramientas",
+        "url": "/herramientas/"
+      },
+      "grupos": [
+        {
+          "titulo": "Escribe tu historia",
+          "enlaces": [
+            {
+              "label": "Mapa de personajes",
+              "url": "/herramientas/personajes/"
+            },
+            {
+              "label": "Comprobador de nombres",
+              "url": "/herramientas/nombres-personajes/"
+            },
+            {
+              "label": "Distribución de POV",
+              "url": "/herramientas/distribucion-pov/"
+            },
+            {
+              "label": "Preguntas para entrevistar a un familiar",
+              "url": "/herramientas/entrevista-familiar/"
+            },
+            {
+              "label": "Ficha de un objeto heredado",
+              "url": "/recursos/ficha-historia-objeto-heredado/"
+            }
+          ]
+        },
+        {
+          "titulo": "Revisa tu texto",
+          "enlaces": [
+            {
+              "label": "Analizador de capítulos",
+              "url": "/herramientas/manuscrito/"
+            },
+            {
+              "label": "Medidor de diálogo",
+              "url": "/herramientas/dialogo/"
+            },
+            {
+              "label": "Convenciones de diálogo",
+              "url": "/herramientas/dialogo-convenciones/"
+            },
+            {
+              "label": "Detector de repeticiones",
+              "url": "/herramientas/repeticiones/"
+            },
+            {
+              "label": "Legibilidad",
+              "url": "/herramientas/legibilidad/"
+            },
+            {
+              "label": "Variedad léxica",
+              "url": "/herramientas/variedad-lexica/"
+            },
+            {
+              "label": "Tiempo de lectura en voz alta",
+              "url": "/herramientas/tiempo-lectura-voz-alta/"
+            },
+            {
+              "label": "Contador de palabras",
+              "url": "/herramientas/contador-palabras/"
+            },
+            {
+              "label": "Limpiador de manuscritos",
+              "url": "/herramientas/limpiador-manuscritos/"
+            }
+          ]
+        },
+        {
+          "titulo": "Publica tu libro",
+          "enlaces": [
+            {
+              "label": "Concursos y convocatorias",
+              "url": "/convocatorias-escritores/"
+            },
+            {
+              "label": "Editoriales que aceptan manuscritos",
+              "url": "/editoriales/"
+            },
+            {
+              "label": "Enviar mi manuscrito a lectores beta",
+              "url": "/lectores-beta/enviar-manuscrito/"
+            },
+            {
+              "label": "Preparar la ficha del libro",
+              "url": "/herramientas/metadatos-libro/"
+            },
+            {
+              "label": "Auditor de página de libro",
+              "url": "/herramientas/auditor-pagina-libro/"
+            }
+          ]
+        },
+        {
+          "titulo": "Date a conocer",
+          "enlaces": [
+            {
+              "label": "Kit de prensa",
+              "url": "/herramientas/kit-prensa-escritores/"
+            },
+            {
+              "label": "Datos para buscadores (JSON-LD)",
+              "url": "/herramientas/json-ld-escritores/"
+            },
+            {
+              "label": "Evento y calendario",
+              "url": "/herramientas/eventos-ics/"
             }
           ]
         }

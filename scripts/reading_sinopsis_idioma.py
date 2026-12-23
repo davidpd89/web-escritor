@@ -18,6 +18,7 @@ retiran también su procedencia y tipo, para que la auditoría la vuelva a pedir
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 CAMPOS = ('sinopsis_completa', 'sinopsis_breve')
@@ -125,12 +126,66 @@ def lengua_del_titulo(titulo, candidata=None):
     return candidata if propias and not castellanas else None
 
 
+# Sin sinopsis que lo diga (23/12/2026): las altas de los listados de Amazon (#2686) traen ediciones sin texto propio
+# cuyo único dato es el título. Solo se decide con un ISBN de fuera del ámbito hispano y un título sin rastro del
+# castellano; lo bilingüe («Vivir adrede / To Live Purposely», «in English and Spanish»), lo que va entre paréntesis
+# («Puedo ser fuerte (I Can Be)», «(Seinen - The Fable)») y los sellos de nombre castellano («Pika Ediciones») se
+# conservan. Medido: 4 de 28.156 publicados (ver .ci/kdp-idiomas-2026-12-23.md).
+ISBN_HISPANOS = ('97884', '97913', '978607', '978968', '978970', '978950', '978987', '978956', '978958', '978612',
+                 '9789972', '978980', '9789942', '9789978', '978959', '97899905', '9789974', '97899953', '9789968',
+                 '9789945', '97899934', '97899939', '97899923', '97899926', '97899924', '9789962')
+BILINGUE = re.compile(r'/\s|\b(spanish|espa[ñn]ol|castellano|biling[üu]e|bilingual|dual)\b', re.I)
+SELLO_CASTELLANO = re.compile(r'\b(ediciones|editorial|libros|espa[ñn]ol)\b', re.I)
+SOLO_CASTELLANO = re.compile(r'[ñ¿¡]')
+TILDES_AGUDAS = re.compile(r'[áíóú]')   # ni el inglés, ni el alemán, ni el francés, ni el italiano las usan
+MINIMO_TITULO = 2                       # palabras propias (distintas) de la otra lengua en el título
+
+
+def texto_castellano(book):
+    """True si alguna sinopsis da para decidir (MINIMO_PALABRAS) y no es de otra lengua."""
+    return any(isinstance(book.get(c), str) and len(PALABRAS.findall(book[c].casefold())) >= MINIMO_PALABRAS
+               and not idioma_de(book[c]) for c in CAMPOS)
+
+
+def lengua_sin_sinopsis(book):
+    """Lengua de una edición sin sinopsis castellana, solo por su título y su ISBN; None si no se puede asegurar."""
+    isbn, titulo = str(book.get('isbn13') or ''), book.get('titulo')
+    if not isinstance(titulo, str) or not isbn or isbn.startswith(ISBN_HISPANOS) or texto_castellano(book):
+        return None
+    editorial = book.get('editorial') if isinstance(book.get('editorial'), str) else ''
+    if BILINGUE.search(titulo) or SOLO_CASTELLANO.search(titulo) or SELLO_CASTELLANO.search(editorial):
+        return None
+    limpio = re.sub(r'\([^)]*\)|\[[^\]]*\]', ' ', titulo)
+    palabras = PALABRAS.findall(limpio.casefold())
+    mejor, propias_mejor = None, 0
+    for idioma, vacias in VACIAS.items():
+        if idioma == 'es' or (idioma in ('en', 'de', 'fr', 'it') and TILDES_AGUDAS.search(limpio)):
+            continue
+        if any(p in VACIAS['es'] and p not in vacias for p in palabras):
+            continue
+        propias = len({p for p in palabras if p in vacias and p not in VACIAS['es']})  # «n.E.E» no son dos «e»
+        if propias > propias_mejor:
+            mejor, propias_mejor = idioma, propias
+    return mejor if propias_mejor >= MINIMO_TITULO else None
+
+
+def codigo_lengua(nombre):
+    """«Inglés», «English», «portugués»… (el «Idioma» de la ficha de Amazon) → 'en', 'pt'…; 'es' para el castellano;
+    None si no se reconoce."""
+    if not isinstance(nombre, str) or not nombre.strip():
+        return None
+    plano = ''.join(c for c in unicodedata.normalize('NFKD', nombre.strip().casefold()) if not unicodedata.combining(c))
+    if re.match(r'(espa[ñn]ol|castellano|spanish)\b', plano):
+        return 'es'
+    return next((c for c, patron in _MARCAS.items() if re.match(r'(?:' + patron + r')\b', plano, re.I)), None)
+
+
 def lengua_de_la_edicion(book):
     """Lengua de la edición si no es castellano; None si lo es o no se puede asegurar."""
     if book.get('idioma') and book['idioma'] != 'es':
         return book['idioma']
     candidata = next((idioma_de(book.get(c)) for c in CAMPOS if idioma_de(book.get(c))), None)
-    return lengua_del_titulo(book.get('titulo'), candidata)
+    return lengua_del_titulo(book.get('titulo'), candidata) or lengua_sin_sinopsis(book)
 
 
 def marca_lengua(book):

@@ -1,42 +1,37 @@
-User-agent: *
-Allow: /
-Allow: /assets/
-Allow: /assets/fonts/
+# Política de crawlers (23/12/2026): abierta a buscadores, a respuestas de IA y a entrenamiento.
+# Contrato: scripts/robots_politica.py y tests/test_robots_politica.py. Cloudflare puede anteponer su
+# bloque gestionado; estos grupos se juntan con los suyos (RFC 9309) y, a igual longitud, gana Allow.
 
-# OpenAI search discovery.
+# Buscadores clásicos (Googlebot, Bingbot, Applebot, DuckDuckBot); OpenAI, Anthropic y Perplexity: búsqueda,
+# visitas del usuario y conocimiento de modelo; Google-Extended (Gemini/Vertex, no afecta a Google Search) y
+# Applebot-Extended (Apple Intelligence); Amazon (Alexa/Rufus); Meta AI, DuckDuckGo AI y Mistral Le Chat.
+# Sin comentarios ni líneas en blanco dentro del grupo: los analizadores antiguos lo cortarían ahí.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: DuckDuckBot
 User-agent: OAI-SearchBot
-Allow: /
-
-# OpenAI user-triggered fetches.
 User-agent: ChatGPT-User
-Allow: /
-
-# OpenAI model-development crawling.
 User-agent: GPTBot
-Allow: /
-
-# Perplexity search crawler; separate from foundation-model training.
-User-agent: PerplexityBot
-Allow: /
-
-# Apple policy token controlling use of Applebot-crawled data for model training.
-# Applebot-Extended does not crawl webpages itself.
-User-agent: Applebot-Extended
-Allow: /
-
-# Anthropic model-development, search and user-triggered retrieval.
-User-agent: ClaudeBot
-Allow: /
-
 User-agent: Claude-SearchBot
-Allow: /
-
 User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Amazonbot
+User-agent: Amzn-SearchBot
+User-agent: Amzn-User
+User-agent: meta-externalagent
+User-agent: meta-externalfetcher
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
-# Google product token controlling eligible use of crawled content for Gemini.
-# It is not a standalone crawler and does not affect Google Search ranking.
-User-agent: Google-Extended
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 Sitemap: https://davidportodiaz.com/sitemap.xml

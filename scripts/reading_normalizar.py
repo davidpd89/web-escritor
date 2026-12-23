@@ -214,6 +214,12 @@ SUSTITUCION = '�'
 PALABRA = re.compile(r'[^\W\d_]+')
 TIRADA = re.compile(rf'(?:[^\W\d_]|{SUSTITUCION})+')  # una pasada lineal; solo se toca la que lleva «�»
 NO_ASCII = '[^\\W\\d_a-zA-Z]'  # la «�» de una decodificación fallida solo sustituye letras no ASCII
+# La otra forma de la letra perdida: la fuente que guarda en una codificación sin «ñ» ni tildes deja «?» en su sitio
+# («Espa?A interminable», «DISE?O GRAFICO», «Ni?A de la luna», «did?Ctica»; 15 fichas publicadas, QA del 23/12/2026).
+# Solo en los campos cortos: en una sinopsis un «?» entre letras puede ser legítimo (una URL «php?id»). La mayúscula
+# de detrás («?A») la puso tidy_title al tomar el «?» por fin de frase; la palabra rehecha sigue el patrón de la rota.
+INTERROGACION_CAMPOS = ('titulo', 'autores', 'editorial')
+INTERROGADA = re.compile(r'[^\W\d_]+(?:\?[^\W\d_]+)+')
 
 
 def _textos(valor):
@@ -237,6 +243,10 @@ def _reescribir(valor, cambiar):
     return valor
 
 
+def _interrogado(libro):
+    return any(INTERROGADA.search(t) for campo in INTERROGACION_CAMPOS for t in _textos(libro.get(campo)))
+
+
 def reparar_sustitucion(libros):
     """Rehace las palabras con «�» (U+FFFD) a partir del propio catálogo: «Fi�dor» → «Fiódor», «Bront�» → «Brontë».
 
@@ -247,7 +257,7 @@ def reparar_sustitucion(libros):
     se deja como está y el contrato «texto sin mojibake» sigue apartando el libro (red de seguridad).
     Devuelve el número de campos reescritos."""
     libros = [b for b in libros if isinstance(b, dict)]
-    rotos = [b for b in libros if any(SUSTITUCION in t for t in _textos(b))]
+    rotos = [b for b in libros if any(SUSTITUCION in t for t in _textos(b)) or _interrogado(b)]
     if not rotos:
         return 0
     vocabulario = {}
@@ -256,14 +266,40 @@ def reparar_sustitucion(libros):
             for palabra in PALABRA.findall(texto):
                 vocabulario[palabra] = vocabulario.get(palabra, 0) + 1
     elegidas = {}
+    plegado = {}
+
+    def unica(candidatas):
+        candidatas = sorted(candidatas, reverse=True)
+        if candidatas and (len(candidatas) == 1 or candidatas[0][0] >= 2 * candidatas[1][0]):
+            return candidatas[0][1]
+        return None
 
     def elegir(rota):
         if rota not in elegidas:
             patron = re.compile(re.escape(rota).replace(re.escape(SUSTITUCION), NO_ASCII) + r'\Z')
-            candidatas = sorted(((n, p) for p, n in vocabulario.items() if patron.match(p)), reverse=True)
-            ok = rota.strip(SUSTITUCION) and candidatas and (len(candidatas) == 1 or candidatas[0][0] >= 2 * candidatas[1][0])
-            elegidas[rota] = candidatas[0][1] if ok else rota
+            buena = rota.strip(SUSTITUCION) and unica((n, p) for p, n in vocabulario.items() if patron.match(p))
+            elegidas[rota] = buena or rota
         return elegidas[rota]
+
+    def elegir_interrogada(rota):
+        """«Espa?A» → «España»: el vocabulario sin mayúsculas decide la letra, la palabra rota decide la caja."""
+        if rota not in elegidas:
+            if not plegado:
+                for p, n in vocabulario.items():
+                    plegado[p.casefold()] = plegado.get(p.casefold(), 0) + n
+            patron = re.compile(re.escape(rota.casefold()).replace(re.escape('?'), NO_ASCII) + r'\Z')
+            buena = unica((n, p) for p, n in plegado.items() if patron.match(p))
+            if buena:
+                letras = rota.replace('?', '')
+                if len(letras) > 1 and letras.isupper():
+                    buena = buena.upper()
+                elif rota[:1].isupper():
+                    buena = buena[:1].upper() + buena[1:]
+            elegidas[rota] = buena or rota
+        return elegidas[rota]
+
+    def cambiar_interrogada(texto):
+        return INTERROGADA.sub(lambda m: elegir_interrogada(m.group()), texto) if '?' in texto else texto
 
     def cambiar(texto):
         if SUSTITUCION not in texto:
@@ -274,6 +310,8 @@ def reparar_sustitucion(libros):
     for libro in rotos:
         for clave, valor in list(libro.items()):
             nuevo = _reescribir(valor, cambiar)
+            if clave in INTERROGACION_CAMPOS:
+                nuevo = _reescribir(nuevo, cambiar_interrogada)
             if clave == 'autores' and isinstance(nuevo, list):  # «José» y «Jos�» eran la misma persona
                 nuevo = [a for i, a in enumerate(nuevo) if a not in nuevo[:i]]
             cambios += _set(libro, clave, nuevo)

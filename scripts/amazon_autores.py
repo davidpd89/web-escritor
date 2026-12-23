@@ -147,8 +147,8 @@ def extraer(html):
 def pendientes(ids, almacen, hoy, revisar_dias=REVISAR_DIAS):
     """IDs por leer hoy: primero los nunca leídos (en el orden dado), luego los más antiguos ya vencidos."""
     corte = (date.fromisoformat(hoy) - timedelta(days=revisar_dias)).isoformat()
-    nuevos = [i for i in ids if i not in almacen]
-    vencidos = sorted((i for i in ids if i in almacen and (almacen[i].get('leido') or '') <= corte),
+    nuevos = [i for i in ids if not (almacen.get(i) or {}).get('leido')]  # solo visto en una ficha = sin leer
+    vencidos = sorted((i for i in ids if (almacen.get(i) or {}).get('leido') and almacen[i]['leido'] <= corte),
                       key=lambda i: almacen[i].get('leido') or '')
     return nuevos + vencidos
 
@@ -171,9 +171,35 @@ def fusionar(viejo, nuevo):
     """Une dos almacenes {ID: registro}: de cada autor gana la lectura más reciente."""
     out = dict(viejo or {})
     for i, reg in (nuevo or {}).items():
-        if (reg.get('leido') or '') >= ((out.get(i) or {}).get('leido') or ''):
-            out[i] = reg
+        antes = out.get(i) or {}
+        gana = dict(reg) if (reg.get('leido') or '') >= (antes.get('leido') or '') else dict(antes)
+        # Lo que dijo la ficha de un libro (biografía de la editorial) va aparte de la página de autor: gana la más
+        # reciente de las dos, venga del almacén que venga.
+        fichas = [f for f in (antes.get('ficha'), reg.get('ficha')) if isinstance(f, dict)]
+        if fichas:
+            gana['ficha'] = max(fichas, key=lambda f: f.get('fecha') or '')
+        out[i] = gana
     return out
+
+
+def de_ficha(almacen, autores_amazon, fuente_url, hoy):
+    """Apunta en el almacén lo que la ficha de un libro dice de sus autores (ID, nombre y biografía de la editorial o
+    de la tarjeta «Sobre el autor»). No marca el autor como leído: su página entra en la cola. Devuelve los ID nuevos."""
+    nuevos = []
+    for a in autores_amazon or []:
+        i = a.get('id') if isinstance(a, dict) else None
+        if not isinstance(i, str) or not re.fullmatch(r'[A-Z0-9]{10}', i):
+            continue
+        if i not in almacen:
+            nuevos.append(i)
+        reg = almacen.setdefault(i, {})
+        bio = a.get('bio_editorial') or a.get('bio_tarjeta')
+        ficha = {'nombre': a.get('nombre') or '', 'fuente_url': fuente_url, 'fecha': hoy,
+                 **({'biografia': bio, 'origen': 'editorial' if a.get('bio_editorial') else 'tarjeta'} if bio else {})}
+        if not bio and (reg.get('ficha') or {}).get('biografia'):
+            continue  # una ficha sin biografía no borra la que dio otro libro
+        reg['ficha'] = ficha
+    return nuevos
 
 
 class Lector:
@@ -187,8 +213,23 @@ class Lector:
         self.publicado = time.time()
         self.cambios = 0
 
+    def cola(self):
+        """Los ID de los autores del catálogo y, detrás, los que las fichas de libros descubrieron."""
+        vistos = set(self.ids)
+        return list(self.ids) + [i for i in self.almacen if i not in vistos]
+
     def pendiente(self, hoy):
-        return bool(pendientes(self.ids, self.almacen, hoy))
+        return bool(pendientes(self.cola(), self.almacen, hoy))
+
+    def de_ficha(self, record, hoy):
+        """Autores de la ficha de un libro recién auditado (reading-amazon-audit): al almacén y a la cola."""
+        ficha = record.get('ficha') or {}
+        if not ficha.get('autores_amazon') or not record.get('asin'):
+            return []
+        nuevos = de_ficha(self.almacen, ficha['autores_amazon'], f"https://www.amazon.es/dp/{record['asin']}", hoy)
+        self.cambios += 1
+        _escribir(SALIDA, self.almacen)
+        return nuevos
 
     def leer(self, url):
         if getattr(self.lector, 'ws', True) is None:
@@ -209,7 +250,7 @@ class Lector:
 
     def turno(self, hoy):
         """Lee el autor que toca: 'captcha', 'vacia' (no es página de autor), 'leido' o None si no quedaba nadie."""
-        cola = pendientes(self.ids, self.almacen, hoy)
+        cola = pendientes(self.cola(), self.almacen, hoy)
         if not cola:
             return None
         autor_id = cola[0]
@@ -218,7 +259,9 @@ class Lector:
             print(f'Autor {autor_id}: captcha', flush=True)
             return 'captcha'
         resultado = 'leido' if datos else 'vacia'
-        self.almacen[autor_id] = {'leido': hoy, **datos}  # vacía también se apunta: no se relee hasta el mes
+        ficha = (self.almacen.get(autor_id) or {}).get('ficha')
+        # vacía también se apunta: no se relee hasta el mes. Lo que dijeron las fichas de sus libros se conserva.
+        self.almacen[autor_id] = {'leido': hoy, **datos, **({'ficha': ficha} if ficha else {})}
         self.cambios += 1
         _escribir(SALIDA, self.almacen)
         print(f"Autor {autor_id}: {resultado}, {len(datos.get('libros') or [])} libros, "
@@ -253,6 +296,21 @@ def biografias(texto):
         return {}
     return {i: r['biografia'] for i, r in (almacen or {}).items()
             if isinstance(r, dict) and isinstance(r.get('biografia'), str) and r['biografia'].strip()}
+
+
+def biografias_editoriales(texto):
+    """{ID: {biografia, origen, fuente_url}} de lo que las fichas de libros dijeron del autor (#editorialReviews o la
+    tarjeta «Sobre el autor»). Es materia para la cola de textos (ADR 0011): se reescribe, nunca se copia tal cual."""
+    try:
+        almacen = json.loads(texto) if texto else {}
+    except ValueError:
+        return {}
+    out = {}
+    for i, r in (almacen or {}).items():
+        f = r.get('ficha') if isinstance(r, dict) else None
+        if isinstance(f, dict) and isinstance(f.get('biografia'), str) and f['biografia'].strip():
+            out[i] = {k: f[k] for k in ('biografia', 'origen', 'fuente_url') if f.get(k)}
+    return out
 
 
 def fotos(texto):

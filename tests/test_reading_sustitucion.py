@@ -68,5 +68,41 @@ class SustitucionTest(unittest.TestCase):
         self.assertEqual(libros, self.catalogo())
 
 
+
+class InterrogacionTest(unittest.TestCase):
+    """«?» entre letras = «ñ» o tilde perdida en una fuente sin UTF-8 (QA del 23/12/2026: «Espa?A interminable»)."""
+
+    def catalogo(self):
+        return [libro(1, 'Ana Ruiz', 'Historia de España y de los niños de la montaña.'),
+                libro(2, 'Luis Gil', 'España, diseño y didáctica para niños.'),
+                libro(3, 'Eva Sanz', 'Una montaña de diseño.')]
+
+    def reparar(self, campo, valor):
+        nuevo = libro(9, 'Mar Díaz')
+        nuevo[campo] = valor
+        n.reparar_sustitucion(self.catalogo() + [nuevo])
+        return nuevo[campo]
+
+    def test_la_caja_sigue_a_la_palabra_rota(self):
+        self.assertEqual(self.reparar('titulo', 'Espa?A interminable'), 'España interminable')
+        self.assertEqual(self.reparar('titulo', 'DISE?O GRAFICO'), 'DISEÑO GRAFICO')
+        self.assertEqual(self.reparar('titulo', 'ni?Os'), 'niños')
+        self.assertEqual(self.reparar('titulo', 'Siglo XXI de espa?A'), 'Siglo XXI de españa')
+        self.assertEqual(self.reparar('editorial', 'Ediciones Monta?a'), 'Ediciones Montaña')
+        self.assertEqual(self.reparar('autores', ['Jose Monta?a']), ['Jose Montaña'])
+
+    def test_sin_candidata_no_se_adivina(self):
+        self.assertEqual(self.reparar('titulo', 'Coscorro?n'), 'Coscorro?n')
+
+    def test_solo_campos_cortos(self):
+        self.assertEqual(self.reparar('descripcion_breve', 'Ver index.php?id y Espa?a'), 'Ver index.php?id y Espa?a')
+        self.assertEqual(self.reparar('titulo', '¿Quién? Nadie'), '¿Quién? Nadie')
+
+    def test_tidy_title_no_pone_mayuscula_tras_interrogacion_pegada(self):
+        import reading_titles
+        self.assertNotIn('?A', reading_titles.tidy_title('ESPA?A INTERMINABLE'))
+        self.assertIn('? Nadie', reading_titles.tidy_title('¿QUIÉN? NADIE SABE'))
+
+
 if __name__ == '__main__':
     unittest.main()

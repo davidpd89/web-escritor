@@ -70,8 +70,8 @@ def url_isbn(url: str) -> str | None:
 SITEMAP_INDEX = f'https://{HOST}/sitemap.xml'
 SITEMAP_CHILD = re.compile(r'<loc>\s*(https://www\.todostuslibros\.com/sitemap/(\d+)\.xml)\s*</loc>')
 LOC = re.compile(r'<loc>\s*(https://www\.todostuslibros\.com/libros/[^<\s]+)\s*</loc>')
-# 978-84-09: la Agencia del ISBN lo asigna a autores-editores (autoedición), sin sello que respalde la ficha.
-SELF_PUBLISHED = ('9788409',)
+# 978-84-09: la Agencia del ISBN lo asigna a autores-editores (autoedición); lista única en reading_autopublicado.
+from reading_autopublicado import ISBN_AUTOR_EDITOR as SELF_PUBLISHED  # noqa: E402
 
 
 def sitemap_children(document: str, newest: int) -> list[str]:

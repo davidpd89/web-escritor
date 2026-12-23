@@ -12,7 +12,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class Scripts(HTMLParser):
     def __init__(self):
-        super().__init__(convert_charrefs=False)
+        # convert_charrefs=True (23/12): el contenido de <script> es texto crudo (CDATA) y el HTMLParser no convierte
+        # referencias ahí en ningún modo (7.323 páginas reales, 0 bloques distintos). Con False no aprovechaba la caché
+        # de html_eventos, que solo se calienta con True, y tokenizaba de nuevo ~34.000 páginas: 550 s por puerta.
+        super().__init__(convert_charrefs=True)
         self.active = False
         self.buffer = []
         self.blocks = []

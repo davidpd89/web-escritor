@@ -66,6 +66,7 @@ PATRONES = {
     'expertos': r'fin \(0\)',
     'amazon': r'^\S+: ok amazon=',  # bucle de reading-amazon-audit.py con el lector Edge
     'listados': r'^Listado.* p\d+: (partido|sigue|fin)',  # segundo Edge, solo listados (--sin-fichas)
+    'barrido': r'^\d\d:\d\d:\d\d páginas \d+ vuelta',  # barrido rápido continuo: solo escribe esta línea si avanza
 }
 PAUSAS = {
     # Guardia de scraping del bucle de Amazon: sale con 1 cada hora a propósito; no es una caída.

@@ -38,14 +38,6 @@ function fmtNumber(value, digits = 1) {
   return Number.isFinite(value) ? value.toLocaleString('es-ES', { minimumFractionDigits: digits, maximumFractionDigits: digits }) : '—';
 }
 
-function wordBucket(count) {
-  if (count < 100) return 'lt100';
-  if (count < 500) return '100_499';
-  if (count < 2000) return '500_1999';
-  if (count < 10000) return '2000_9999';
-  return 'gte10000';
-}
-
 function track() { /* analytics disabled for privacy */ }
 
 function updateCounter() {
