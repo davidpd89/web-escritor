@@ -58,6 +58,12 @@ RAMA = 'automation/reading-catalogue-resenas-'
 # Además de las listas del piloto: ni plataformas ni polémica en el texto publicado.
 PLATAFORMAS = [r'\bamazon\b', r'\bgoodreads\b', r'\bkindle\b', r'\bcompra verificada\b']
 POLEMICA = [r'pol[eé]mic', r'\bcr[ií]ticas? (negativ|dur)', r'\bdetractor', r'\bhaters?\b', r'\bno (es|será) para todos\b']
+# Aperturas de molde: la prueba del 23/12 repitió el mismo esqueleto en los 10 textos (ambientación, personajes,
+# escritura, a quién le gusta). Con miles de fichas eso es una plantilla: se rechaza al inicio de párrafo.
+MOLDE = [r'^la ambientaci[oó]n (es|constituye) uno de los (grandes|principales) atractivos',
+         r'^los personajes aportan', r'^la (escritura|prosa) de [^.]{1,60}? (destaca|combina)',
+         r'\bes una elecci[oó]n especialmente acertada para', r'\bresulta especialmente atractiv[oa] para',
+         r'\bconstituye una lectura especialmente atractiva para']
 
 
 def cargar_config(ruta=CONFIG):
@@ -385,6 +391,9 @@ def contrato(parrafos, libro, opiniones, cfg):
         hallado = piloto._buscar(patrones, texto)
         if hallado:
             fallos.append(f'{nombre}: ' + ', '.join(hallado))
+    molde = sorted({m.group(0) for p in parrafos for pat in MOLDE for m in [re.search(pat, p.strip(), re.I)] if m})
+    if molde:
+        fallos.append('apertura de plantilla (estructura propia de este libro): ' + ', '.join(molde))
     posible = piloto._buscar(piloto.SPOILER, texto)
     if posible:
         avisos.append('posible destripe, revisar: ' + ', '.join(posible))
