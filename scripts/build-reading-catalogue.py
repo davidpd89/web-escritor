@@ -4106,7 +4106,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     # Título visible sin el paréntesis de colección/sello/campaña de Amazon (siempre un prefijo del original, que
     # sigue en los datos y en alternateName del JSON-LD): el mismo que ya usan los relacionados.
     shown=display_title(b['titulo'])
-    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+saga_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+amazon_rating_block(b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+sample_link(b)+reader_review_section(b)+isbn_facts_block(data,b)+edition_data_section(b)+(amazon_tags(b, limit=DETAIL_TAGS, extra=hub_tags(cats, genre_hub_ids(data, published_books(data)))) or tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data))))
+    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+saga_link(data,b)+parecidos_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+amazon_rating_block(b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+sample_link(b)+reader_review_section(b)+isbn_facts_block(data,b)+edition_data_section(b)+(amazon_tags(b, limit=DETAIL_TAGS, extra=hub_tags(cats, genre_hub_ids(data, published_books(data)))) or tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data))))
     if b.get('autoria_propia'):
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
@@ -5742,6 +5742,264 @@ def saga_redirect():
             '<title>Saga sin página propia</title></head><body><p><a href="/recomendaciones/">Ver el catálogo</a></p></body></html>\n')
 
 
+# Páginas «Si te gustó X» (fila «Ideas SEO de GPT» de .ci/PENDIENTES.md; tests/test_paginas_parecidos.py). Una URL fija
+# por libro, /recomendaciones/parecidos/<slug de la ficha>/, solo para las fichas con PARECIDOS_MIN parecidos fiables:
+# otra obra publicada que comparte con ella un género de Amazon (reading-amazon-rutas.json: tipo de libro, género y
+# subgénero, no la categoría suelta) y, además, la franja de edad o la autoría o la saga. Otra edición de la misma obra
+# no es un parecido (memoria «relacionados-misma-obra»: la colección entre paréntesis no separa obras, el número sí;
+# same_work_as y el registro de obras). El texto sale de los datos (cuántos, qué género, qué franja), sin IA.
+# Piloto: PARECIDOS_FASE fichas en un orden fijo por hash, nunca del control de seo_grupos (la ficha gana un enlace y
+# el control no cambia). Indexable y en el sitemap solo si pasa el umbral de calidad (parecidos_indexable); si no,
+# «noindex,follow» y fuera del sitemap, como los sellos finos: las páginas nuevas con poco contenido no se indexan (D4).
+PARECIDOS_BASE = '/recomendaciones/parecidos/'
+PARECIDOS_FASE = 50  # fichas del piloto (0 = sin páginas); la sube la tarea que amplíe el piloto, nunca el build
+PARECIDOS_MIN = 6  # parecidos fiables para que la ficha tenga página
+PARECIDOS_MAX = 12  # libros que lista la página
+PARECIDOS_MISMA_FIRMA = 4  # como mucho, del mismo autor o saga: la página no repite «Más del autor» ni la saga
+PARECIDOS_POR_FIRMA_AJENA = 2  # como mucho, de cada otro autor u otra saga: variedad, no la serie de otro
+PARECIDOS_INDEX_OTROS = 4  # umbral de calidad: parecidos de otra autoría y otra saga
+PARECIDOS_INDEX_SINOPSIS = 4  # umbral de calidad: parecidos con sinopsis publicada
+PARECIDOS_SAL = 'parecidos-2026-12'  # orden fijo del piloto; cambiarla cambia las 50 fichas
+
+
+def parecidos_url(b):
+    return PARECIDOS_BASE + b['slug'] + '/'
+
+
+def parecidos_rutas(data):
+    """{id: (géneros de Amazon, franjas)} y los nombres de las facetas. Un género es (tipo de libro, primer nivel,
+    género) de una ruta con género; en Infantil y juvenil el primer nivel es el tramo de edad (route_ages), así que
+    ahí el género es (tipo de libro, género) y el tramo es la franja. Fuera de Infantil y juvenil la franja es «adultos»."""
+    def build():
+        if not AMAZON_ROUTES_PATH.exists():
+            return {}, {}
+        raw = route_ages(json.loads(AMAZON_ROUTES_PATH.read_text(encoding='utf-8')))
+        edad = (generos_jerarquia.Jerarquia().cfg.get('edad') or {}).get('tipo') or ''
+        parsed = []
+        for text in raw['rutas']:
+            parts = dict(zip(ROUTE_FACETS, text.split('|')))
+            tipo, gen, grande = parts.get('tipo') or '', (parts.get('gen') or '').split(',')[0], parts.get('grande') or ''
+            if not gen or not grande:
+                parsed.append(None)
+            elif grande == edad:
+                parsed.append(((grande, '', gen), tipo or ''))
+            else:
+                parsed.append(((grande, tipo, gen), 'adultos'))
+        out = {}
+        for bid, idx in raw['libros'].items():
+            genres, bands = set(), set()
+            for i in idx:
+                if 0 <= i < len(parsed) and parsed[i]:
+                    genres.add(parsed[i][0])
+                    if parsed[i][1]:
+                        bands.add(parsed[i][1])
+            if genres:
+                out[bid] = (frozenset(genres), frozenset(bands))
+        return out, raw.get('nombres') or {}
+    return cached(data, 'parecidos_rutas', build)
+
+
+def _parecidos_firma(b):
+    authors = {a for a in b['autores'] if a not in COLLECTIVE_AUTHORS}
+    s = b.get('saga_amazon')
+    return authors, (_saga_name_key(s.get('nombre') or '') if isinstance(s, dict) else '')
+
+
+def parecido_motivo(book, other, rutas):
+    """Por qué `other` es un parecido fiable de `book`, o None. ('autor' | 'saga' | 'franja', géneros compartidos).
+    Siempre hace falta un género de Amazon común; con él, basta la misma franja de edad, la misma autoría o la saga."""
+    mine, theirs = rutas.get(book['id']), rutas.get(other['id'])
+    if not mine or not theirs or other['id'] == book['id']:
+        return None
+    shared = mine[0] & theirs[0]
+    if not shared:
+        return None
+    if book.get('idioma') and other.get('idioma') and book['idioma'] != other['idioma']:
+        return None
+    (authors, saga), (other_authors, other_saga) = _parecidos_firma(book), _parecidos_firma(other)
+    if saga and saga == other_saga:
+        return 'saga', shared
+    if authors & other_authors:
+        return 'autor', shared
+    if mine[1] & theirs[1]:
+        return 'franja', shared
+    return None
+
+
+def parecidos_de(data, book):
+    """Parecidos fiables de una ficha, ordenados: [(libro, motivo, géneros compartidos)], hasta PARECIDOS_MAX.
+
+    Más géneros de Amazon compartidos primero; después, con sinopsis publicada, más categorías del catálogo en común
+    (por rareza), título e id. Una obra
+    entra una vez (sus otras ediciones no); como mucho PARECIDOS_MISMA_FIRMA son del mismo autor o saga y
+    PARECIDOS_POR_FIRMA_AJENA de cada otro autor o saga."""
+    rutas, _ = parecidos_rutas(data)
+    if book['id'] not in rutas:
+        return []
+    books = published_books(data)
+
+    def index():
+        by_genre = {}
+        for n, x in enumerate(books):
+            for g in rutas.get(x['id'], ((),))[0]:
+                by_genre.setdefault(g, []).append(n)
+        return by_genre
+    by_genre = cached(data, 'parecidos_por_genero', index)
+    near = set()
+    for g in rutas[book['id']][0]:
+        near.update(by_genre.get(g, ()))
+    pool = related_pool(data)
+    mine = {c['id'] for c in categories(data, book)}
+    total = len(pool['books']) + 1
+    anchor = related_work(book)
+    ranked = []
+    for n in near:
+        x = books[n]
+        why = parecido_motivo(book, x, rutas)
+        if why is None or same_work_as(anchor, related_work(x)) or (WORK_OF.get(x['id']) and WORK_OF.get(x['id']) == WORK_OF.get(book['id'])):
+            continue
+        # Categorías del catálogo en común, cada una por lo rara que es (como el carrusel), en orden fijo y redondeado.
+        common = sum(math.log(total / (1 + pool['counts'].get(c, 0))) for c in sorted(mine & (pool['cats'].get(x['id']) or {c['id'] for c in categories(data, x)})))
+        ranked.append((-len(why[1]), -bool(x.get('sinopsis_breve')), -round(common, 9), x['titulo'].casefold(), x['id'], x, why))
+    ranked.sort(key=lambda r: r[:5])
+    out, seen, firma, ajenas = [], set(), 0, {}
+    for *_, x, (kind, shared) in ranked:
+        work = WORK_OF.get(x['id']) or related_work(x)
+        if work in seen:
+            continue
+        if kind != 'franja':
+            if firma >= PARECIDOS_MISMA_FIRMA:
+                continue
+            firma += 1
+        else:
+            authors, saga = _parecidos_firma(x)
+            keys = {('a', a) for a in authors} | ({('s', saga)} if saga else set())
+            if any(ajenas.get(k, 0) >= PARECIDOS_POR_FIRMA_AJENA for k in keys):
+                continue
+            for k in keys:
+                ajenas[k] = ajenas.get(k, 0) + 1
+        seen.add(work)
+        out.append((x, kind, shared))
+        if len(out) == PARECIDOS_MAX:
+            break
+    return out
+
+
+def parecidos_indexable(picks):
+    """Umbral de calidad (D4: las páginas nuevas con poco contenido no se indexan): PARECIDOS_MIN parecidos, de ellos
+    PARECIDOS_INDEX_OTROS de otra autoría y otra saga (si no, la página es «Más del autor» otra vez) y
+    PARECIDOS_INDEX_SINOPSIS con sinopsis publicada (si no, solo son portadas)."""
+    return (len(picks) >= PARECIDOS_MIN
+            and sum(kind == 'franja' for _, kind, _ in picks) >= PARECIDOS_INDEX_OTROS
+            and sum(bool(x.get('sinopsis_breve')) for x, _, _ in picks) >= PARECIDOS_INDEX_SINOPSIS)
+
+
+def parecidos_piloto(data, fase=None):
+    """{id: parecidos} de las fichas del piloto: publicadas, ya a la venta, fuera del control de seo_grupos y con
+    PARECIDOS_MIN parecidos fiables, en un orden fijo (hash de la obra con PARECIDOS_SAL) hasta `fase` fichas. Todas
+    las ediciones de una obra comparten hash: entra la primera por id y las demás no (serían la misma página)."""
+    fase = PARECIDOS_FASE if fase is None else fase
+
+    def pick():
+        if fase <= 0:
+            return {}
+        books = published_books(data)
+        anchor = data_anchor(books)
+        ediciones = seo_grupos.ediciones_de_obra(ROOT)
+        rutas, _ = parecidos_rutas(data)
+        order = sorted((hashlib.sha256(f'{PARECIDOS_SAL}:{seo_grupos.obra(b["id"], ediciones)}'.encode('utf-8')).hexdigest(), b['id'], b)
+                       for b in books if b['id'] in rutas)
+        chosen, works = {}, set()
+        for _, _, b in order:
+            work = seo_grupos.obra(b['id'], ediciones)
+            if work in works or not is_released(b, anchor) or seo_grupos.grupo(work) == 'control':
+                continue
+            picks = parecidos_de(data, b)
+            if len(picks) < PARECIDOS_MIN:
+                continue
+            works.add(work)
+            chosen[b['id']] = picks
+            if len(chosen) >= fase:
+                break
+        return chosen
+    return pick() if fase != PARECIDOS_FASE else cached(data, 'parecidos_piloto', pick)
+
+
+def parecidos_link(data, b):
+    """Enlace de la ficha a su página de parecidos, con la clase del enlace «Más del autor» (sin diseño nuevo)."""
+    picks = parecidos_piloto(data).get(b['id'])
+    if not picks:
+        return ''
+    return ('<p class="catalogue-more-author"><a href="' + parecidos_url(b) + '">Si te gustó «' + esc(display_title(b['titulo']))
+            + '»: ' + str(len(picks)) + ' libros parecidos</a></p>')
+
+
+def _genre_names(shared, nombres):
+    gen = nombres.get('gen') or {}
+    return sorted({gen.get(g[2], g[2].replace('-', ' ')) for g in shared})
+
+
+def render_parecidos(b, picks, data, template):
+    """Página «Si te gustó X»: la tarjeta de las listas del catálogo por parecido, con su motivo en una línea, y un
+    texto corto hecho con los datos. El ItemList repite la lista del HTML en el mismo orden."""
+    books = published_books(data)
+    anchor = data_anchor(books)
+    canonical = SITE + parecidos_url(b)
+    _, nombres = parecidos_rutas(data)
+    shown = display_title(b['titulo'])
+    authors = [a for a in b['autores'] if a not in COLLECTIVE_AUTHORS][:3]
+    by = (' de ' + _spanish_list(authors)) if authors else ''
+    genres = _genre_names(set().union(*(s for _, _, s in picks)), nombres)
+    heading = 'Si te gustó «' + shown + '»: libros parecidos'
+    title = 'Libros parecidos a ' + shown
+    otros = sum(kind == 'franja' for _, kind, _ in picks)
+    band_names = sorted(n for x in parecidos_rutas(data)[0].get(b['id'], ((), ()))[1] if (n := nombres.get('tipo', {}).get(x)))
+    franja = (' y su franja de edad (' + _spanish_list(band_names) + ')') if band_names else ' y el público adulto'
+    summary = (str(len(picks)) + ' libros del catálogo parecidos a «' + shown + '»' + by + ': comparten con él su género en Amazon ('
+               + _spanish_list(genres[:3]) + ')' + (franja if otros else '') + '.')
+    notes = {}
+    for x, kind, shared in picks:
+        lead = {'saga': 'De la misma saga', 'autor': 'Del mismo autor', 'franja': 'Mismo género'}[kind]
+        notes[x['id']] = lead + ': ' + _spanish_list(_genre_names(shared, nombres)[:2])
+    facts = ('<p>Cada libro comparte con «' + esc(shown) + '» al menos un género de Amazon y, además, la franja de edad, el autor o la saga. '
+             'No se cuentan otras ediciones del mismo libro.</p>'
+             '<p><a href="' + url(b) + '">Ver la ficha de «' + esc(shown) + '»</a></p>')
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="' + url(b) + '">' + esc(shown) + '</a></li><li aria-current="page">Libros parecidos</li></ol></nav>'
+            '<header class="catalogue-author-hero"><p class="eyebrow">Libros parecidos · Libros recomendados</p><h1>' + esc(heading) + '</h1><p>' + esc(summary) + '</p></header>'
+            '<section aria-labelledby="parecidos-lista"><h2 id="parecidos-lista">Libros parecidos a ' + esc(shown) + '</h2>' + facts
+            + '<ol class="catalogue-author-books">' + _book_items([x for x, _, _ in picks], notes, anchor) + '</ol></section>'
+            '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
+    item_list = {'@type': 'ItemList', '@id': canonical + '#parecidos', 'name': title, 'numberOfItems': len(picks),
+                 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(x), 'name': display_title(x['titulo'])} for i, (x, _, _) in enumerate(picks)]}
+    schema = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': heading, 'description': summary, 'inLanguage': 'es',
+         'about': {'@id': SITE + url(b) + '#book'},
+         'dateModified': max(x['fecha_actualizacion'] for x in [b, *(x for x, _, _ in picks)]), 'mainEntity': {'@id': canonical + '#parecidos'}},
+        item_list,
+        _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), (shown, url(b)), ('Libros parecidos', parecidos_url(b))])]}
+    page = render_detail_page(template, main, canonical, title + ' | David Porto Díaz', summary, schema, b)
+    if not parecidos_indexable(picks):
+        page = page.replace('<meta name="robots" content="index,follow,max-image-preview:large" />', '<meta name="robots" content="noindex,follow" />', 1)
+    return page
+
+
+def parecidos_registry_entries(pilot, by_id):
+    """Entradas del registro de las páginas del piloto; las que no pasan el umbral, fuera del sitemap y del buscador."""
+    return [{'id': 'reading-parecidos-' + by_id[i]['slug'], 'url': parecidos_url(by_id[i]), 'label': 'Libros parecidos a ' + display_title(by_id[i]['titulo']),
+             'shortLabel': 'Parecidos a ' + display_title(by_id[i]['titulo']), 'type': 'article', 'territory': 'recomendaciones',
+             'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'],
+             'jobs': ['buscar-lecturas'], 'sourceFile': parecidos_url(by_id[i]).lstrip('/') + 'index.html',
+             **({} if parecidos_indexable(picks) else {'searchIndex': False, 'sitemap': False})}
+            for i, picks in sorted(pilot.items(), key=lambda kv: by_id[kv[0]]['slug'])]
+
+
+def parecidos_redirect(target):
+    """Página mínima para una ficha que sale del piloto: noindex y vuelta a su ficha (o al catálogo)."""
+    return ('<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow">'
+            '<meta http-equiv="refresh" content="0; url=' + target + '">'
+            '<title>Libros parecidos</title></head><body><p><a href="' + target + '">Ver la ficha</a></p></body></html>\n')
+
+
 # Páginas por categoría de Amazon (David, 23/12; .ci/seo-categorias-amazon-2026-12-23.md): /recomendaciones/categorias/
 # <tipo>/ y /<tipo>/<género>/, con el mismo árbol que los filtros del catálogo (ADR 0012, data/reading-amazon-rutas.json).
 # Los filtros van por fragmento (#grande=…&tipo=…), que no se indexa; estas URL sí. config/categorias-amazon-seo.json
@@ -6890,6 +7148,17 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
         if stale.relative_to(root).as_posix() not in outputs:
             outputs[stale.relative_to(root).as_posix()] = saga_redirect()
     fases.marca(f'sagas ({len(sagas)})')
+    pilot = parecidos_piloto(data)
+    by_id = {b['id']: b for b in books}
+    for bid, picks in pilot.items():
+        outputs[parecidos_url(by_id[bid]).lstrip('/') + 'index.html'] = render_parecidos(by_id[bid], picks, data, template)
+    # Una ficha que sale del piloto deja su URL: noindex y vuelta a la ficha (o al catálogo si ya no está).
+    by_slug = {b['slug']: b for b in books}
+    for stale in (root / PARECIDOS_BASE.strip('/')).glob('*/index.html'):
+        if stale.relative_to(root).as_posix() not in outputs:
+            gone = by_slug.get(stale.parent.name)
+            outputs[stale.relative_to(root).as_posix()] = parecidos_redirect(url(gone) if gone else '/recomendaciones/')
+    fases.marca(f'parecidos ({len(pilot)})')
     categories_with_page = category_pages(data, books)
     for c in categories_with_page:
         outputs[c['link'].lstrip('/') + 'index.html'] = render_category(c, data, books, template, active_authors)
@@ -6939,6 +7208,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'] += [{'id': 'reading-index-' + key, 'url': '/recomendaciones/' + key + '/', 'label': label, 'shortLabel': label, 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': 'recomendaciones/' + key + '/index.html'} for key, label in (('autores', 'Autores'), ('editoriales', 'Editoriales del catálogo'))]
     registry['entries'] += [{'id': 'reading-genre-' + c['slug'], 'url': genre_url(c), 'label': 'Libros de ' + _genre_label(c), 'shortLabel': c['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': genre_url(c).lstrip('/') + 'index.html'} for c, _ in hubs + seasons]
     registry['entries'] += saga_registry_entries(sagas)
+    registry['entries'] += parecidos_registry_entries(pilot, by_id)
     registry['entries'] += category_registry_entries(categories_with_page)
     if hubs:
         registry['entries'] += [{'id': 'reading-index-generos', 'url': GENRES_BASE, 'label': 'Libros por género', 'shortLabel': 'Géneros', 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': GENRES_BASE.lstrip('/') + 'index.html'}]
