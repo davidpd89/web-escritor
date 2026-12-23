@@ -11,11 +11,13 @@ import amazon_rutas_catalogo as m  # noqa: E402
 
 class Salida(unittest.TestCase):
     def test_salida_fuera_del_repo_se_rechaza_antes_de_leer(self):
-        fuera = Path(tempfile.gettempdir()) / 'rutas.json'
-        with self.assertRaises(SystemExit) as cm:
-            m.main(['--salida', str(fuera), '--barrido', str(ROOT / 'no-existe')])
-        self.assertIn('fuera del repo', str(cm.exception.code))
-        self.assertFalse(fuera.exists())
+        # Carpeta propia: un rutas.json que otro proceso dejara en %TEMP% daba falso rojo en local.
+        with tempfile.TemporaryDirectory() as tmp:
+            fuera = Path(tmp) / 'rutas.json'
+            with self.assertRaises(SystemExit) as cm:
+                m.main(['--salida', str(fuera), '--barrido', str(ROOT / 'no-existe')])
+            self.assertIn('fuera del repo', str(cm.exception.code))
+            self.assertFalse(fuera.exists())
 
     def test_salida_dentro_del_repo_pasa_a_leer_el_barrido(self):
         with self.assertRaises(SystemExit) as cm:

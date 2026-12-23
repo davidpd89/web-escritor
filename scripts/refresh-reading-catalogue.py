@@ -622,6 +622,9 @@ def refresh(*, publish=False):
             # La cadena nocturna lee el informe: un lote recuperado también encadena el siguiente.
             chain_report(len(carried), consumed=saved, recuperado_de=saved, new_books=carried)
             return publicar_recuperado({'new_books': carried, 'updated_books': [], 'stats': {}}, checkpoint=saved)
+    # Con datos recuperados de otra carga, sinopsis, autores y sellos reservan una vuelta de montaje más: con la reserva
+    # de una sola, la segunda vuelta no cabía y la carga se aplazaba noche tras noche (21→23/12, 7 ramas sin montar).
+    RESERVA['extra'] = CICLO_CI_PR if heredado else 0
     amazon = config.get('amazon_catalogo', {}).get('enabled')
     failure = None
     if amazon and publish:
@@ -723,6 +726,12 @@ def refresh(*, publish=False):
     saved = save_checkpoint(day, branch=temprano)
     if saved is None and temprano:
         drop_checkpoint(temprano)  # nada que guardar ya: que carry no recupere una foto vieja
+    consumido = (heredado or {}).get('consumed')
+    if saved and consumido and consumido != saved:
+        # El guardado nuevo ya lleva lo recuperado: si el montaje se aplaza, la siguiente carga parte de él y no
+        # vuelve a la rama más antigua (21→23/12 cada carga recuperaba la del 21 y guardaba otra más).
+        drop_checkpoint(consumido)
+        heredado = {k: v for k, v in heredado.items() if k != 'consumed'}
     follow_main()
     health_report(config)
     if amazon and not failure:
@@ -936,7 +945,7 @@ def autores_refresh():
     limite = publisher.publication.limite_del_job()
     inicio = time.monotonic()
     plazo = lambda: (limite is not None and time.monotonic() - inicio >= AUTORES_MINIMO  # noqa: E731
-                     and limite - time.monotonic() < RESERVA_PUBLICAR)
+                     and limite - time.monotonic() < RESERVA_PUBLICAR + RESERVA['extra'])
     # Primero las fotos de Amazon (las localizó el lector de páginas de autor): son unas decenas de descargas de
     # segundos. Al final llegaban con el plazo ya agotado por Wikidata y no entraba ninguna (22/12: 56 candidatos,
     # 0 fotos, sin errores). Wikidata no pisa una foto puesta; con 1810 autores pendientes allí, esperar era no tenerla.
@@ -965,6 +974,7 @@ def autores_refresh():
     return after != before
 
 
+RESERVA = {'extra': 0}    # tiempo de más que guardan autores y sellos (una vuelta de montaje si hay datos recuperados)
 SELLOS_SIN_PLAZO = 30      # claves de sello probadas sin plazo de job (ensayos locales)
 SELLOS_MINIMO = 3 * 60     # rato garantizado aunque el plazo común ya haya vencido
 
@@ -978,7 +988,7 @@ def sellos_refresh():
     limite = publisher.publication.limite_del_job()
     inicio = time.monotonic()
     plazo = lambda: (limite is not None and time.monotonic() - inicio >= SELLOS_MINIMO  # noqa: E731
-                     and limite - time.monotonic() < RESERVA_PUBLICAR)
+                     and limite - time.monotonic() < RESERVA_PUBLICAR + RESERVA['extra'])
     # Con plazo de job no hay cupo propio: el tope de 30 por noche dejaba 859 sellos en cola (18/12, 26 altas por
     # noche). Corta el plazo, que reserva lo de publicar, o el 429/403 de la fuente.
     tope = None if limite is not None else SELLOS_SIN_PLAZO
@@ -1008,7 +1018,7 @@ def sinopsis_refresh(config, *, publish):
                          parar=lambda: limite is not None and (
                              limite - time.monotonic() < MIN_TRASLADO
                              or (time.monotonic() - inicio >= SINOPSIS_MINIMO
-                                 and limite - time.monotonic() < RESERVA_PUBLICAR)))
+                                 and limite - time.monotonic() < RESERVA_PUBLICAR + RESERVA['extra'])))
     # Solo las recién puestas: no se toca el texto ya publicado de ningún otro libro.
     for book in sin:
         for field in ('sinopsis_breve', 'sinopsis_completa'):
@@ -1438,7 +1448,7 @@ def drop_orphan_pages(quarantined):
     # Las páginas derivadas (continuaciones del catálogo, autores, sellos) que el intento fallido generó y nunca se
     # publicaron también sobran: el builder las rechaza como huérfanas y un solo libro apartado pararía el lote.
     for folder in ('recomendaciones/pagina', 'recomendaciones/autores', 'recomendaciones/autores/pagina', 'recomendaciones/editoriales',
-                   'recomendaciones/editoriales/*/pagina'):
+                   'recomendaciones/editoriales/*/pagina', 'recomendaciones/autores/*/pagina'):
         for path in sorted(ROOT.glob(folder + '/*/index.html')):
             rel = path.relative_to(ROOT).as_posix()
             if subprocess.run(['git', 'cat-file', '-e', 'HEAD:' + rel], cwd=ROOT).returncode != 0:

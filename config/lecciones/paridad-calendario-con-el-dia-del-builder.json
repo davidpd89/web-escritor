@@ -1,0 +1,10 @@
+{
+  "id": "paridad-calendario-con-el-dia-del-builder",
+  "clase": "tests",
+  "invariante": "La paridad del calendario recalculaba por su cuenta el día de referencia y, al cruzar medianoche, dejaba fuera los libros que salen el día de la compilación (23/12). Arreglo permanente: el test toma el mismo anchor que el builder (build-reading-catalogue.data_anchor, que respeta CATALOGO_HOY) y no recalcula la fecha. PR: #2710.",
+  "control": [
+    "tests/test-release-calendar-cross-parity.py",
+    "scripts/build-reading-catalogue.py"
+  ],
+  "estado": "automatica"
+}

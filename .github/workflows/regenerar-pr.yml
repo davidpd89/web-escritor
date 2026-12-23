@@ -111,4 +111,14 @@ jobs:
           # github-actions[bot]. checkout@v7 la guarda en un fichero aparte (includeIf), así que --unset-all en
           # .git/config no la quitaba: ningún run de este workflow llegó a empujar (03-04/12). Un valor vacío en la
           # línea de órdenes vacía la lista de cabeceras, venga de donde venga.
-          git -c http.https://github.com/.extraheader= push --force-with-lease="$RAMA:$SHA" "https://x-access-token:${token}@github.com/${REPO}.git" "HEAD:refs/heads/$RAMA"
+          url="https://x-access-token:${token}@github.com/${REPO}.git"
+          if git -c http.https://github.com/.extraheader= push --force-with-lease="$RAMA:$SHA" "$url" "HEAD:refs/heads/$RAMA"; then exit 0; fi
+          # 23/12: la regeneración de #2789 tardó 56 min y la PR se fusionó (o recibió otro push) entretanto; el
+          # rechazo por «stale info» dejaba main en rojo sin nada que arreglar. Rama movida o borrada = trabajo
+          # obsoleto, no fallo. Cualquier otro rechazo (permisos, red) sigue en rojo.
+          actual="$(git -c http.https://github.com/.extraheader= ls-remote "$url" "refs/heads/$RAMA" | cut -f1)"
+          if [ "$actual" != "$SHA" ]; then
+            echo "::notice::La rama $RAMA cambió durante la regeneración (ahora: ${actual:-borrada}); nada que empujar."
+            exit 0
+          fi
+          exit 1

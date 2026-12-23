@@ -144,7 +144,12 @@ def recorrer(fetch, categoria, modo, orden, desde, hasta, dentro):
             dentro.update((asc[i][0], fechas.get(i)) for i in range(*tramo))
         else:  # alguna fecha ilegible: ficha a ficha, aprovechando las ya leídas
             dentro.update((asc[i][0], fecha_de(i)) for i in range(len(asc)) if desde <= (fecha_de(i) or '') <= hasta)
-        break
+        # Codex P2 (#2685): solo una fecha legible más allá de la ventana (en el sentido del listado) la da por
+        # rebasada; una fecha ilegible en el extremo no lo prueba, así que se sigue con la página siguiente.
+        legibles = [f for f in fechas.values() if f]
+        if any(f > hasta for f in legibles) if orden == 'asc' else any(f < desde for f in legibles):
+            break
+        yield pagina
 
 
 def leer_listado(fetch, categoria, modo, orden, desde, hasta):
@@ -231,6 +236,12 @@ def clasificar(isbn, publicados, semillas, pendientes, descartados, dia, cuarent
     return 'sin_explicar', ''
 
 
+def publicados_en_la_web(catalogo):
+    """ISBN que están en la web: solo `estado: publicado`, la misma regla que `published_books()` del build.
+    Codex P2 (#2685): un borrador del catálogo no tiene página y contaba como en_la_web."""
+    return {b.get('isbn13') for b in catalogo.get('libros', []) if b.get('estado') == 'publicado'}
+
+
 def autoedicion(isbn):
     """978-84-09 lo da la Agencia del ISBN a autores-editores: autoedición segura. 979-13 no (21/12, GPT): también lo
     usan sellos pequeños, así que cuenta como editorial."""
@@ -269,7 +280,7 @@ def main(argv=None):
     libros, a_medias, rondas, motivo = recoger(presupuesto.fetch, listados, desde, hasta,
                                                lambda texto: print(texto, file=sys.stderr, flush=True))
     catalogo = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-    publicados = {b.get('isbn13') for b in catalogo.get('libros', [])}
+    publicados = publicados_en_la_web(catalogo)
     semillas, pendientes, descartados = estado_rama(args.estado)
     pendientes = pendientes_por_isbn(pendientes)
     cuarentena = {h.get('isbn'): h.get('causa') or h.get('motivo', '') for h in json.loads(

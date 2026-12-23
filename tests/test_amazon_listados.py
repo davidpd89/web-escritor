@@ -214,16 +214,20 @@ class LectorFalso:
 class Turnos(unittest.TestCase):
     def test_turnos_y_ficheros(self):
         with tempfile.TemporaryDirectory() as tmp:
-            with patch.object(al, 'ESTADO', Path(tmp) / 'estado.json'), patch.object(al, 'SALIDA', Path(tmp) / 'l.json'):
+            with patch.object(al, 'ESTADO', Path(tmp) / 'estado.json'), patch.object(al, 'SALIDA', Path(tmp) / 'l.json'), \
+                    patch.object(al, 'MAS_VENDIDOS', Path(tmp) / 'mv.json'):
                 lector = LectorFalso([pagina([tarjeta('842222222')]),
-                                      pagina([tarjeta('843333333', '1 de diciembre de 2026')], 2)])
+                                      pagina([tarjeta('843333333', '1 de diciembre de 2026')], 2),
+                                      pagina([tarjeta('844444444')], 1, 1, False)])  # trozo de más vendidos
                 barredor = al.Barredor(lector, extractor='js', pausa=(0, 0))
                 self.assertTrue(barredor.pendiente('2026-12-21'))
                 self.assertEqual(barredor.turno('2026-12-21'), 'sigue')
                 self.assertEqual(barredor.turno('2026-12-21'), 'fin')
+                self.assertEqual(barredor.turno('2026-12-21'), 'fin')
                 self.assertIsNone(barredor.turno('2026-12-21'))
                 self.assertIn('page=2', lector.urls[1])
                 self.assertIn('date-desc-rank', lector.urls[0])
+                self.assertNotIn('&s=', lector.urls[2])
                 guardado = json.loads((Path(tmp) / 'l.json').read_text(encoding='utf-8'))
                 self.assertEqual(len(guardado), 2)
                 estado = json.loads((Path(tmp) / 'estado.json').read_text(encoding='utf-8'))

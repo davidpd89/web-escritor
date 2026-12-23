@@ -26,9 +26,14 @@ class Sitio:
 
     def __call__(self, nodo, pagina):
         self.leidas.append((nodo, pagina))
+        orden, pagina = ab.orden_de(pagina), ab.pagina_real(pagina)
         hijos = self.arbol.get(nodo) or []
         deps = [{'nodo': nodo, 'nombre': f'N{nodo}'}] + [{'nodo': h, 'nombre': f'N{h}'} for h in hijos]
         lista = self.libros.get(nodo) or []
+        if orden == 'price-asc-rank':
+            lista = lista[len(lista) // 3:] + lista[:len(lista) // 3]  # otro orden, otra porción tras el tope
+        elif orden == 'price-desc-rank':
+            lista = lista[::-1]
         ultima = max(1, -(-len(lista) // self.POR_PAGINA))
         trozo = lista[(pagina - 1) * self.POR_PAGINA:pagina * self.POR_PAGINA]
         return {'departamentos': deps, 'tarjetas': [tarjeta(s) for s in trozo], 'ultima_pagina': ultima,
@@ -63,7 +68,8 @@ class Reparto(unittest.TestCase):
         coord = ab.Coordinador({}, filas.append)
         correr(coord, sitio)
         esperadas = {(n, 1) for n in (R, 'A', 'B', 'A1', 'A2')} | {('A1', 2), ('A1', 3)} | \
-            {('B', p) for p in range(2, ab.TOPE + 1)}
+            {('B', p) for p in range(2, ab.TOPE + 1)} | \
+            {('B', i * ab.SALTO + p) for i in (1, 2) for p in range(1, ab.TOPE + 1)}  # tope: otros órdenes
         self.assertEqual(set(sitio.leidas), esperadas)
         self.assertEqual(len(sitio.leidas), len(esperadas))  # nada dos veces
         self.assertEqual(set(coord.hojas), {'A1', 'A2', 'B'})
@@ -71,7 +77,13 @@ class Reparto(unittest.TestCase):
         self.assertTrue(coord.hojas['B']['tope'])
         self.assertEqual(coord.arbol['A1']['padre'], 'A')
         # tarjetas solo de hojas, con su nodo y página, en el formato que lee importar
-        self.assertEqual(len(filas), 10 + 3 + 4 * ab.TOPE)
+        self.assertEqual(len(filas), 10 + 3 + 3 * 4 * ab.TOPE)
+        # las 80 páginas de B quedan cubiertas: el desplazamiento por precio trae lo que pasa de la 75 por fecha
+        vistos_b = {f['asin'] for f in filas if f['nodo'] == 'B'}
+        self.assertEqual(len(vistos_b), 4 * 80)
+        self.assertEqual({f['orden'] for f in filas if f['nodo'] == 'B'}, set(ab.ORDENES))
+        self.assertTrue(all(1 <= f['pagina'] <= ab.TOPE for f in filas))
+        self.assertIn('s=price-asc-rank&page=1', ab.url('B', ab.SALTO + 1))
         self.assertTrue({'nodo', 'pagina', 'orden', 'isbn', 'fecha_iso', 'asin'} <= set(filas[0]))
         self.assertEqual({f['nodo'] for f in filas}, {'A1', 'A2', 'B'})
 

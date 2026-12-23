@@ -96,16 +96,17 @@ class Barredor(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             d = Path(tmp)
             with patch.object(al, 'ESTADO', d / 'estado.json'), patch.object(al, 'SALIDA', d / 'l.json'), \
-                    patch.object(al, 'FONDO', d / 'fondo.jsonl'):
+                    patch.object(al, 'FONDO', d / 'fondo.jsonl'), patch.object(al, 'MAS_VENDIDOS', d / 'mv.json'):
                 lector = LectorFalso([
                     pagina([tarjeta('842222222')], 1, 1, False),  # novedades: un trozo de una página
+                    pagina([tarjeta('848888888')], 1, 1, False),  # más vendidos del día (orden por defecto)
                     pagina([], departamentos=RAIZ[:2]),  # fondo: la raíz se parte en «Arte»
                     pagina([tarjeta('846666666', '1 de enero de 2001'), tarjeta('847777777', '2 de enero de 2001')],
                            1, 1, False),
                 ])
                 barredor = al.Barredor(lector, extractor='js', pausa=(0, 0), fondo=True)
                 barredor.conocidos = {conocido}
-                self.assertEqual([barredor.turno(HOY) for _ in range(3)], ['fin', 'partido', 'fin'])
+                self.assertEqual([barredor.turno(HOY) for _ in range(4)], ['fin', 'fin', 'partido', 'fin'])
                 # Árbol de una hoja: la vuelta del fondo acaba aquí y el motor se cierra hasta mañana (David, 22/12).
                 self.assertFalse(barredor.pendiente(HOY))
                 manana = (date.fromisoformat(HOY) + timedelta(days=1)).isoformat()
@@ -122,13 +123,15 @@ class Barredor(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             d = Path(tmp)
             with patch.object(al, 'ESTADO', d / 'estado.json'), patch.object(al, 'SALIDA', d / 'l.json'), \
-                    patch.object(al, 'FONDO', d / 'fondo.jsonl'):
-                lector = LectorFalso([pagina([tarjeta('842222222')], 1, 1, False)])
+                    patch.object(al, 'FONDO', d / 'fondo.jsonl'), patch.object(al, 'MAS_VENDIDOS', d / 'mv.json'):
+                lector = LectorFalso([pagina([tarjeta('842222222')], 1, 1, False),
+                                      pagina([tarjeta('848888888')], 1, 1, False)])  # más vendidos: también con rápido
                 barredor = al.Barredor(lector, extractor='js', pausa=(0, 0), fondo=True, rapido=True)
+                self.assertEqual(barredor.turno(HOY), 'fin')
                 self.assertEqual(barredor.turno(HOY), 'fin')
                 self.assertIsNone(barredor.turno(HOY))
                 self.assertFalse(barredor.pendiente(HOY))
-                self.assertEqual(len(lector.urls), 1)
+                self.assertEqual(len(lector.urls), 2)
 
     def test_leer_fondo_une_departamentos_y_se_salta_lineas_rotas(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -140,6 +143,29 @@ class Barredor(unittest.TestCase):
             filas = al.compactar_fondo(path)
             self.assertEqual(filas['9781'], {'visto': '2026-12-20', 'nodos': ['11', '12'], 'precio_centimos': 950})
             self.assertEqual(len(path.read_text(encoding='utf-8').splitlines()), 1)
+
+    def test_leer_fondo_incremental_lee_solo_lo_nuevo_y_relee_si_se_reescribe(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'fondo.jsonl'
+            path.write_text(json.dumps(['9781', {'visto': '2026-12-01', 'nodos': ['11']}]) + '\n', encoding='utf-8')
+            primera = al.leer_fondo(path)
+            primera['9999'] = {'visto': 'x'}  # el dict devuelto es del que llama: no ensucia la caché
+            with open(path, 'a', encoding='utf-8') as f:
+                f.write(json.dumps(['9782', {'visto': '2026-12-02'}]) + '\n')
+                f.write('["9783", {"visto": "2026-12-0')  # a medias: aún no cuenta
+            leidas = []
+            original = al._unir_linea
+            with patch.object(al, '_unir_linea', side_effect=lambda filas, linea: (leidas.append(linea), original(filas, linea))):
+                filas = al.leer_fondo(path)
+            self.assertEqual(len(leidas), 1)  # solo la línea nueva completa
+            self.assertEqual(sorted(filas), ['9781', '9782'])
+            with open(path, 'a', encoding='utf-8') as f:
+                f.write('3"}]\n')
+            self.assertIn('9783', al.leer_fondo(path))
+            al.compactar_fondo(path)  # reescribe el fichero: se relee desde cero, mismo resultado
+            self.assertEqual(sorted(al.leer_fondo(path)), ['9781', '9782', '9783'])
+            path.write_text(json.dumps(['9790', {'visto': '2026-12-05'}]) + '\n' * 3000, encoding='utf-8')
+            self.assertEqual(sorted(al.leer_fondo(path)), ['9790'])  # reescrito y más largo: no mezcla lo viejo
 
     def test_subir_fondo_crea_la_release_y_sustituye_el_fichero(self):
         llamadas = []

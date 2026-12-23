@@ -196,7 +196,9 @@ class PrAbierta(TimeoutError):
 # Fallos de GitHub que no dicen nada del comando: repetirlo es seguro y casi siempre funciona.
 # Run 41818107338: un «GraphQL: Something went wrong» en `gh pr create` tiró una carga ya trasladada y empujada.
 TRANSIENT_GH = ('Something went wrong', 'HTTP 500', 'HTTP 502', 'HTTP 503', 'HTTP 504', 'Bad Gateway',
-                'Service Unavailable', 'Gateway Timeout', 'timed out', 'connection reset', 'TLS handshake timeout')
+                'Service Unavailable', 'Gateway Timeout', 'timed out', 'connection reset', 'TLS handshake timeout',
+                # 21/12: un «unexpected EOF» de la API tumbó la publicación de textos sin reintento.
+                'unexpected EOF', 'connection refused', 'i/o timeout', 'no such host')
 GH_ATTEMPTS = 4
 # Cuota de GitHub (25/11, caso 17 de la revisión GPT): un 429 o «secondary rate limit» se pasa esperando, no en 5 s.
 RATE_LIMIT_GH = ('rate limit', 'HTTP 429', 'abuse detection')
