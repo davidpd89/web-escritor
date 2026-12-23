@@ -49,7 +49,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
-from reading_amazon_market import (AMAZON_COVER_BASIS, AccessDenied, BINDINGS, CreatorsPrices, NotFound, Unavailable,  # noqa: E402
+from reading_amazon_market import (AMAZON_COVER_BASIS, FORMAT_ORDER, AccessDenied, BINDINGS, CreatorsPrices, NotFound, Unavailable,  # noqa: E402
                                    amazon_dict, amazon_list, api_cover_url, fetch_amazon_image,
                                    select_offers, store_prices)
 from reading_amazon_radar import BOOKS_NODE, SPANISH  # noqa: E402
@@ -155,7 +155,10 @@ PRINT_BINDINGS = {'libro de carton': 'tapa-dura', 'libro de tela': 'tapa-dura', 
                   'encuadernacion en espiral': 'tapa-blanda', 'grapado': 'tapa-blanda'}
 AUTHOR_ROLES = {'autor', 'author', 'autora'}
 COVER_BASIS = 'Portada tipográfica propia generada con los datos bibliográficos; no reproduce la cubierta editorial'
-EDITION_PREFERENCE = ['tapa-blanda', 'tapa-dura', 'ebook', 'audiolibro']
+# Preferencia de edición = el orden común de formatos (reading_amazon_market.FORMAT_ORDER). Era una lista propia sin
+# «bolsillo» y, desde que el bolsillo es su propio formato (#2647), una obra con bolsillo tumbaba todas las altas del
+# lote (carga 51287535531, 23/12: ValueError: 'bolsillo' is not in list).
+EDITION_PREFERENCE = list(FORMAT_ORDER)
 # Huecos que Amazon suele rellenar días después del alta (sobre todo en «próximamente»): el libro no se
 # descarta, se vuelve a pedir con getItems a 1, 2, 4, 8, 16 y 30 días hasta que llega el campo.
 RETRYABLE = ('sin materia', 'sin título', 'sin autoría', 'sin editorial', 'sin fecha de publicación', 'encuadernación: vacía',

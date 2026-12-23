@@ -33,6 +33,16 @@ def item(asin='B000000001', ean=None, title='La casa del faro', lang='Español',
                                                                       'ancestor': {'displayName': 'Libros'}}}]}}
 
 
+class EditionPreference(unittest.TestCase):
+    def test_todo_formato_de_encuadernacion_tiene_sitio_en_la_preferencia(self):
+        # Carga 51287535531 (23/12): «bolsillo» salía de BINDINGS pero no estaba en EDITION_PREFERENCE y
+        # el .index() del agrupado por obra tumbó todas las altas del lote.
+        formatos = set(ca.BINDINGS.values()) | set(ca.PRINT_BINDINGS.values())
+        self.assertFalse(formatos - set(ca.EDITION_PREFERENCE))
+        self.assertLess(ca.EDITION_PREFERENCE.index('tapa-dura'), ca.EDITION_PREFERENCE.index('ebook'))
+        self.assertLess(ca.EDITION_PREFERENCE.index('bolsillo'), ca.EDITION_PREFERENCE.index('ebook'))
+
+
 class ToRecord(unittest.TestCase):
     def test_latin_spanish_and_bunko_paperback_are_accepted(self):
         rec = ca.to_record({'item': item(lang='Español latino', binding='Tapa blanda (Bunko)')}, '2026-11-06')
