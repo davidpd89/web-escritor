@@ -1,6 +1,6 @@
 {
  "nota": "Reseñas de lectores para posicionamiento (decisión de David, 23/12/2026). Lo usa scripts/resenas_lectores.py; método en docs/resenas-seo-metodo.md. Cambiar el prompt sube la versión: los textos guardados con otra versión se vuelven a pedir.",
- "version": 1,
+ "version": 2,
  "escaneo": {
   "puerto": 9295,
   "perfil": "%USERPROFILE%\\.edge-resenas-9295",
@@ -50,6 +50,7 @@
   "6. Sin destripar: nada del final, de giros ni de quién es culpable; como mucho, la premisa de la sinopsis.",
   "7. Nada de fechas ni datos de una edición concreta (año, precio, formato).",
   "8. Concreto y propio de ESTE libro. Prohibidas las frases comodín: «imprescindible», «obra maestra», «desde la primera página», «no te dejará indiferente», «de principio a fin», «te atrapará», «una joya», «una montaña rusa».",
+  "9. Estructura propia de ESTE libro: no sigas el orden fijo premisa-ambiente-personajes-estilo-lector ni dediques un párrafo a cada apartado. Empieza por lo que más distingue al libro según los lectores. Prohibido abrir párrafos con fórmulas como «La ambientación es uno de los grandes atractivos», «Los personajes aportan», «La escritura de … destaca», «… es una elección especialmente acertada para» o «… resulta especialmente atractivo para».",
   "",
   "Responde SOLO con este JSON, sin texto alrededor:",
   "{{\"parrafos\": [\"párrafo 1\", \"párrafo 2\", \"...\"]}}"

@@ -83,6 +83,17 @@ class Contrato(unittest.TestCase):
             fallos, _ = rl.contrato(parrafos(extra=frase), LIBRO, [OPINION], CFG)
             self.assertTrue(any(clave in f for f in fallos), (frase, fallos))
 
+    def test_apertura_de_plantilla_falla(self):
+        for inicio in ('La ambientación es uno de los grandes atractivos de esta novela. ',
+                       'Los personajes aportan calidez. ', 'La escritura de Ana Autora destaca por su calma. '):
+            texto = parrafos()
+            texto[1] = inicio + texto[1]
+            fallos, _ = rl.contrato(texto, LIBRO, [OPINION], CFG)
+            self.assertTrue(any('plantilla' in f for f in fallos), (inicio, fallos))
+        texto = parrafos()
+        texto[2] = 'En el puerto, los personajes aportan calidez. ' + texto[2]  # en mitad del párrafo no es molde
+        self.assertFalse(any('plantilla' in f for f in rl.contrato(texto, LIBRO, [OPINION], CFG)[0]))
+
     def test_longitud_y_formato(self):
         self.assertTrue(any('palabras' in f for f in rl.contrato(['Breve.'] * 4, LIBRO, [], CFG)[0]))
         self.assertTrue(rl.contrato('no es una lista', LIBRO, [], CFG)[0])
