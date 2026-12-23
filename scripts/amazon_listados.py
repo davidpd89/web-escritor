@@ -27,6 +27,12 @@ futuro primero, el pasado poco a poco. La copia de la rama solo lleva lo que la 
 Barrido rápido (`importar`): las tarjetas de .local/amazon-barrido/tarjetas.jsonl (una por línea, con su nodo) entran
 en el fondo por la misma `libros()`, desde donde se quedó la vez anterior; su árbol va a ARBOL_BARRIDO.
 
+Más vendidos (`preparar_mas_vendidos`, una vez al día tras las novedades): el distintivo «Más vendido»
+(rio-badge-style-BEST_SELLER, con su categoría) solo sale en el orden por defecto de Amazon, no en el de fecha ni en
+el de popularidad. Cada día se leen MV_PAGINAS páginas de cada departamento (las hojas de las novedades) en ese
+orden, con la misma pestaña, y las tarjetas con el distintivo van a MAS_VENDIDOS ({isbn13: fila}, MV_GUARDAR días);
+amazon_listados_aplicar.filas_locales las pone en la fila del libro y de ahí van a `mas_vendidos_amazon`.
+
 Campos: CAMPOS_TARJETA son las claves que devuelve el extractor y CAMPOS_FILA dice de cada campo de la fila quién lo
 usa, si está pendiente de una fase o si se descarta (tests/test_amazon_campos_contrato.py lo comprueba).
 
@@ -72,6 +78,9 @@ ARBOL_BARRIDO = LOCAL / 'arbol-barrido.json'  # árbol de departamentos del barr
 IMPORTADO = LOCAL / 'importado.json'  # hasta qué byte de cada tarjetas.jsonl se importó
 ARBOL_ISBN = LOCAL / 'arbol-isbn.json'  # migas de las fichas buscadas por ISBN (amazon_isbn_sueltos.py), debajo del resto
 IMPRESOS_B0 = LOCAL / 'impresos-b0.json'  # {asin B0…: fila} de tapas sin ISBN en el listado; amazon_isbn_sueltos lo resuelve
+MAS_VENDIDOS = LOCAL / 'mas-vendidos.json'  # {isbn13: fila} de las tarjetas con el distintivo «Más vendido»
+MV_PAGINAS = 2  # páginas de cada departamento en el orden por defecto: el nº 1 de cada categoría sale arriba
+MV_GUARDAR = 9  # días que dura un distintivo sin volver a verlo (como BESTSELLER_DAYS de build-reading-catalogue.py)
 # Nombre de formato de papel en la tarjeta (tapa dura, tapa blanda, bolsillo, rústica, cartoné…); Kindle y audio no.
 IMPRESO = re.compile(r'\b(tapa|r[uú]stica|bolsillo|cart[oó]n[eé]?|encuadernaci[oó]n)\b', re.I)
 # Claves de cada tarjeta que devuelve amazon_listados_extraer.js.
@@ -97,6 +106,7 @@ CAMPOS_FILA = {
     'insignia': ('usa', 'amazon_listados_aplicar'),
     'insignia_tipo': ('usa', 'amazon_listados_aplicar'),
     'insignia_en': ('usa', 'amazon_listados_aplicar'),
+    'insignia_visto': ('usa', 'amazon_listados_aplicar'),  # día en que se vio el distintivo (filas_locales)
     'otras_ediciones': ('usa', 'catalogo_amazon'),  # otra edición de un libro del catálogo: no gasta altas
     'opciones': ('descartado', 'el extractor casi nunca lo encuentra y formatos ya trae cada edición'),
     'edicion': ('descartado', 'sale del título, que la ficha ya tiene entero'),
@@ -112,9 +122,11 @@ MESES = ('enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto
          'noviembre', 'diciembre')
 
 
-def url_trozo(nodo, pagina=1):
+def url_trozo(nodo, pagina=1, orden='date-desc-rank'):
+    """Página de un departamento en castellano; `orden=None` es el orden por defecto de Amazon (el único que pinta
+    el distintivo «Más vendido»: sondeo del 23/12, 2 en la página 1 sin `s=` y 0 con s=date-desc-rank)."""
     rh = quote(f'n:{nodo},p_n_feature_browse-bin:{CASTELLANO}', safe='')
-    return f'https://www.amazon.es/s?i=stripbooks&rh={rh}&s=date-desc-rank&page={pagina}'
+    return f'https://www.amazon.es/s?i=stripbooks&rh={rh}' + (f'&s={orden}' if orden else '') + f'&page={pagina}'
 
 
 def fecha_iso(texto):
@@ -275,6 +287,62 @@ def preparar_fondo(estado, hoy):
         fondo['inicio'] = hoy
         fondo['trozos'] = {nodo: {'pagina': 1} for nodo in hojas(fondo)}
     return fondo
+
+
+def es_mas_vendido(fila):
+    """¿La tarjeta trae el distintivo «Más vendido»? Por su clase (BEST_SELLER) o por su texto."""
+    return (fila.get('insignia_tipo') == 'BEST_SELLER'
+            or str(fila.get('insignia') or '').strip().casefold() == 'más vendido')
+
+
+def preparar_mas_vendidos(estado, hoy):
+    """Rama `mas_vendidos` del estado: cada día, cada departamento (las hojas de las novedades) desde la página 1 en
+    el orden por defecto, hasta MV_PAGINAS."""
+    rama = estado.setdefault('mas_vendidos', {})
+    if rama.get('dia') != hoy:
+        rama['dia'] = hoy
+        rama['trozos'] = {nodo: {'pagina': 1} for nodo in hojas(estado)}
+    return rama
+
+
+def avanzar_mas_vendidos(rama, nodo, datos):
+    """Mueve el trozo de más vendidos tras leer su página: 'captcha', 'vacia', 'fin' o 'sigue'."""
+    trozo = rama['trozos'][nodo]
+    if datos.get('captcha'):
+        return 'captcha'  # misma página: el bucle espera y vuelve
+    if not [t for t in datos.get('tarjetas') or [] if not t.get('patrocinado')]:
+        trozo['hecho'] = 'vacia'
+        return 'vacia'
+    pedida = int(trozo.get('pagina') or 1)
+    pagina = int(datos.get('pagina') or pedida)
+    if pagina >= pedida and datos.get('siguiente') and pagina < MV_PAGINAS:
+        trozo['pagina'] = pagina + 1
+        return 'sigue'
+    trozo['hecho'] = 'fin'
+    return 'fin'
+
+
+def guardar_mas_vendidos(filas, hoy, path=None):
+    """Suma a MAS_VENDIDOS las filas con el distintivo (la nueva manda, los departamentos se suman) y olvida las no
+    vistas en MV_GUARDAR días. Devuelve cuántas filas de `filas` lo traían."""
+    path = Path(path or MAS_VENDIDOS)
+    nuevas = {isbn: fila for isbn, fila in filas.items() if es_mas_vendido(fila)}
+    limite = (date.fromisoformat(hoy) - timedelta(days=MV_GUARDAR)).isoformat()
+    todos = {isbn: fila for isbn, fila in _leer(path, {}).items() if (fila.get('visto') or '') >= limite}
+    for isbn, fila in nuevas.items():
+        nodos = sorted(set((todos.get(isbn) or {}).get('nodos') or []) | set(fila.get('nodos') or []))
+        todos[isbn] = {**fila, 'nodos': nodos}
+    if nuevas or path.exists():
+        _escribir(path, todos)
+    return len(nuevas)
+
+
+def leer_mas_vendidos(hoy=None, path=None):
+    """MAS_VENDIDOS sin lo visto hace más de MV_GUARDAR días."""
+    hoy = hoy or datetime.now(MADRID).date().isoformat()
+    limite = (date.fromisoformat(hoy) - timedelta(days=MV_GUARDAR)).isoformat()
+    return {isbn: fila for isbn, fila in (_leer(Path(path or MAS_VENDIDOS), {}) or {}).items()
+            if (fila.get('visto') or '') >= limite}
 
 
 def sanear(estado):
@@ -574,6 +642,8 @@ class Barredor:
         # leyó; al día siguiente la tarea arranca otra vuelta (preparar_fondo siembra el ciclo nuevo).
         if siguiente(preparar(self.estado, hoy)) is not None:
             return True
+        if siguiente(preparar_mas_vendidos(self.estado, hoy)) is not None:
+            return True  # el trozo diario de más vendidos va también con el barrido rápido (una sola pestaña)
         return self.fondo and not self.rapido and (self.estado.get('fondo') or {}).get('terminado') != hoy
 
     def leer(self, url):
@@ -594,6 +664,8 @@ class Barredor:
         """Lee la página que toca. Devuelve lo que pasó (ver `avanzar`) o None si no quedaba nada hoy."""
         preparar(self.estado, hoy)
         paso, fondo = siguiente(self.estado), False
+        if paso is None and (mv := siguiente(preparar_mas_vendidos(self.estado, hoy))) is not None:
+            return self.turno_mas_vendidos(hoy, *mv)
         if paso is None and self.fondo and not self.rapido:
             paso, fondo = siguiente(preparar_fondo(self.estado, hoy)), True
         if paso is None:
@@ -630,6 +702,24 @@ class Barredor:
         _escribir(ESTADO, self.estado)
         print(f'Listado{" fondo" if fondo else ""} {nodo} p{pagina}: {resultado}, '
               f'{len(datos.get("tarjetas") or [])} tarjetas', flush=True)
+        return resultado
+
+    def turno_mas_vendidos(self, hoy, nodo, pagina):
+        """Una página de un departamento en el orden por defecto: las tarjetas con «Más vendido» -> MAS_VENDIDOS."""
+        datos = self.leer(url_trozo(nodo, pagina, orden=None))
+        resultado = avanzar_mas_vendidos(self.estado['mas_vendidos'], nodo, datos)
+        if resultado != 'captcha':
+            filas, _ = libros(datos, nodo, hoy)
+            n = guardar_mas_vendidos(filas, hoy)
+            dia = self.estado.setdefault('recuento', {})
+            if dia.get('dia') != hoy:
+                dia.clear()
+                dia['dia'] = hoy
+            for clave, cuanto in (('paginas_mas_vendidos', 1), ('mas_vendidos', n)):
+                dia[clave] = dia.get(clave, 0) + cuanto
+            print(f'Más vendidos {nodo} p{pagina}: {resultado}, {len(datos.get("tarjetas") or [])} tarjetas, '
+                  f'{n} con distintivo', flush=True)
+        _escribir(ESTADO, self.estado)
         return resultado
 
     def fondo_al_listado(self, hoy, ahora=None):

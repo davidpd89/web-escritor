@@ -96,16 +96,17 @@ class Barredor(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             d = Path(tmp)
             with patch.object(al, 'ESTADO', d / 'estado.json'), patch.object(al, 'SALIDA', d / 'l.json'), \
-                    patch.object(al, 'FONDO', d / 'fondo.jsonl'):
+                    patch.object(al, 'FONDO', d / 'fondo.jsonl'), patch.object(al, 'MAS_VENDIDOS', d / 'mv.json'):
                 lector = LectorFalso([
                     pagina([tarjeta('842222222')], 1, 1, False),  # novedades: un trozo de una página
+                    pagina([tarjeta('848888888')], 1, 1, False),  # más vendidos del día (orden por defecto)
                     pagina([], departamentos=RAIZ[:2]),  # fondo: la raíz se parte en «Arte»
                     pagina([tarjeta('846666666', '1 de enero de 2001'), tarjeta('847777777', '2 de enero de 2001')],
                            1, 1, False),
                 ])
                 barredor = al.Barredor(lector, extractor='js', pausa=(0, 0), fondo=True)
                 barredor.conocidos = {conocido}
-                self.assertEqual([barredor.turno(HOY) for _ in range(3)], ['fin', 'partido', 'fin'])
+                self.assertEqual([barredor.turno(HOY) for _ in range(4)], ['fin', 'fin', 'partido', 'fin'])
                 # Árbol de una hoja: la vuelta del fondo acaba aquí y el motor se cierra hasta mañana (David, 22/12).
                 self.assertFalse(barredor.pendiente(HOY))
                 manana = (date.fromisoformat(HOY) + timedelta(days=1)).isoformat()
@@ -122,13 +123,15 @@ class Barredor(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             d = Path(tmp)
             with patch.object(al, 'ESTADO', d / 'estado.json'), patch.object(al, 'SALIDA', d / 'l.json'), \
-                    patch.object(al, 'FONDO', d / 'fondo.jsonl'):
-                lector = LectorFalso([pagina([tarjeta('842222222')], 1, 1, False)])
+                    patch.object(al, 'FONDO', d / 'fondo.jsonl'), patch.object(al, 'MAS_VENDIDOS', d / 'mv.json'):
+                lector = LectorFalso([pagina([tarjeta('842222222')], 1, 1, False),
+                                      pagina([tarjeta('848888888')], 1, 1, False)])  # más vendidos: también con rápido
                 barredor = al.Barredor(lector, extractor='js', pausa=(0, 0), fondo=True, rapido=True)
+                self.assertEqual(barredor.turno(HOY), 'fin')
                 self.assertEqual(barredor.turno(HOY), 'fin')
                 self.assertIsNone(barredor.turno(HOY))
                 self.assertFalse(barredor.pendiente(HOY))
-                self.assertEqual(len(lector.urls), 1)
+                self.assertEqual(len(lector.urls), 2)
 
     def test_leer_fondo_une_departamentos_y_se_salta_lineas_rotas(self):
         with tempfile.TemporaryDirectory() as tmp:

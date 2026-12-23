@@ -111,6 +111,8 @@ def registro(fila, arbol=None):
         nuevo['portada_amazon'] = PORTADA.format(fila['imagen'])
     if (puesto := mas_vendido(fila)):
         nuevo['ficha']['mas_vendidos'] = [puesto]
+        # El día en que se vio el distintivo (trozo de más vendidos), no el de la fila del orden por fecha.
+        nuevo['ficha']['mas_vendidos_fecha'] = fila.get('insignia_visto') or visto
     if categorias:
         nuevo['categorias_amazon'] = categorias
     return nuevo
@@ -129,10 +131,11 @@ def unir(ficha, listado):
         datos['pvp_centimos'] = listado['ficha']['pvp_centimos']
     # La insignia del listado entra si la ficha no trae puestos o si el listado la vio después, con su propia fecha
     # (la del registro es la de la ficha y la insignia caduca a los BESTSELLER_DAYS).
+    visto_insignia = str(listado['ficha'].get('mas_vendidos_fecha') or listado['fecha'])[:10]
     if listado['ficha'].get('mas_vendidos') and (not datos.get('mas_vendidos')
-                                                 or listado['fecha'][:10] > str(ficha.get('fecha'))[:10]):
+                                                 or visto_insignia > str(ficha.get('fecha'))[:10]):
         datos['mas_vendidos'] = listado['ficha']['mas_vendidos']
-        datos['mas_vendidos_fecha'] = listado['fecha'][:10]
+        datos['mas_vendidos_fecha'] = visto_insignia
     junto['ficha'] = datos
     if listado.get('categorias_amazon'):
         junto['categorias_amazon'] = listado['categorias_amazon']
@@ -145,11 +148,30 @@ def unir(ficha, listado):
 
 
 def filas_locales():
-    """Novedades y fondo del barredor de este equipo, la fila vista más tarde de cada libro."""
+    """Novedades y fondo del barredor de este equipo, la fila vista más tarde de cada libro, con el distintivo «Más
+    vendido» del trozo diario en el orden por defecto (amazon_listados.MAS_VENDIDOS): el orden por fecha no lo pinta,
+    así que una fila más reciente sin él no lo borra; caduca a los MV_GUARDAR días sin verlo."""
     filas = amazon_listados.leer_fondo()
     for isbn, fila in amazon_listados._leer(amazon_listados.SALIDA, {}).items():
         if fila.get('visto', '') >= (filas.get(isbn) or {}).get('visto', ''):
             filas[isbn] = fila
+    return con_mas_vendidos(filas, amazon_listados.leer_mas_vendidos())
+
+
+INSIGNIA = ('insignia', 'insignia_tipo', 'insignia_en')
+
+
+def con_mas_vendidos(filas, mas_vendidos):
+    """Pone en cada fila el distintivo visto en el trozo de más vendidos, con el día en que se vio (`insignia_visto`);
+    la fila del trozo manda si es la más reciente (el libro que no tenía fila la toma entera) y los departamentos se
+    suman."""
+    filas = dict(filas)
+    for isbn, mv in mas_vendidos.items():
+        base = filas.get(isbn) or {}
+        junto = {**base, **mv} if mv.get('visto', '') >= base.get('visto', '') else {
+            **base, **{k: mv[k] for k in INSIGNIA if mv.get(k)}}
+        nodos = sorted(set(base.get('nodos') or []) | set(mv.get('nodos') or []))
+        filas[isbn] = {**junto, **({'nodos': nodos} if nodos else {}), 'insignia_visto': mv.get('visto')}
     return filas
 
 
