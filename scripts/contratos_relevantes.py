@@ -25,6 +25,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -76,6 +77,17 @@ def seleccion(rutas: list[str], nuevas: list[str], titulo: str = '', raiz: Path 
     return lista, f'{len(lista)} de {len(existentes)} contratos ({len(rutas)} ficheros cambiados)'
 
 
+def ruta_salida(texto: str) -> Path:
+    """La lista solo se escribe dentro del repo o de la carpeta temporal (la del runner en Actions)."""
+    ruta = Path(texto).resolve()
+    permitidas = [RAIZ.resolve(), Path(tempfile.gettempdir()).resolve()]
+    if os.environ.get('RUNNER_TEMP'):
+        permitidas.append(Path(os.environ['RUNNER_TEMP']).resolve())
+    if not any(ruta.is_relative_to(base) for base in permitidas):
+        raise SystemExit(f'--salida fuera del repo y de la carpeta temporal: {ruta}')
+    return ruta
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split('\n', 1)[0])
     ap.add_argument('--desde', default='HEAD^1', help='revisión base del diff (en la puerta, el primer padre del merge)')
@@ -91,7 +103,7 @@ def main(argv: list[str] | None = None) -> int:
         lista, motivo = seleccion(rutas, nuevas, titulo)
     texto = TODOS + '\n' if lista == TODOS else ''.join(f'{c}\n' for c in lista)
     if a.salida:
-        Path(a.salida).write_text(texto, encoding='utf-8')
+        ruta_salida(a.salida).write_text(texto, encoding='utf-8')
     print(f'Contratos relevantes: {motivo}')
     if a.motivos and lista != TODOS:
         elegidos = puerta_previa.elegir(rutas, RAIZ, tuple(nuevas))
