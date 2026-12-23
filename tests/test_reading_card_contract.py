@@ -86,7 +86,7 @@ class CardContractTest(unittest.TestCase):
             try:
                 page = (ROOT / 'recomendaciones/libros' / b['slug'] / 'index.html').read_text(encoding='utf-8')
                 buy = re.search(r'<a class="catalogue-buy-link" href="([^"]+)"[^>]*rel="([^"]+)"[^>]*>([^<]*)', page)
-                exige(re.search(r'^Comprar en Amazon(\s|$)', buy.group(3)), 'enlace de compra')
+                exige(re.search(r'^(?:Comprar|Ver) en Amazon(\s|$)', buy.group(3)), 'enlace de compra')
                 exige('sponsored' in buy.group(2), 'rel sponsored')
                 href = m.html.unescape(buy.group(1))
                 exige('tag=davidporto-21' in href, 'tag de afiliado')

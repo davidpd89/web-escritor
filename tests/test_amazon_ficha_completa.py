@@ -258,7 +258,8 @@ class BuilderFicha(unittest.TestCase):
             'traductores': ['Carlos Abreu Fetter'], 'otros_papeles': [{'nombre': 'Ana', 'papel': 'ilustrador'}],
             'dimensiones_cm': [12.6, 2.0, 18.9], 'peso_g': 242,
             'mas_vendidos_amazon': {'fecha': '2026-12-22', 'puestos': [{'puesto': 30151, 'categoria': 'Libros'}, {'puesto': 4, 'categoria': 'B'}, {'puesto': 2, 'categoria': 'A'}]}}))
-        self.assertEqual(rows['Traducción'], 'Carlos Abreu Fetter')
+        # La traducción va en «Datos de la edición» (D4 tarea 8, tests/test_ficha_datos_edicion.py), no aquí.
+        self.assertNotIn('Traducción', rows)
         self.assertEqual(rows['Ilustrador'], 'Ana')
         self.assertEqual(rows['Medidas'], '12,6 × 2 × 18,9 cm')
         self.assertEqual(rows['Peso'], '242 g')
