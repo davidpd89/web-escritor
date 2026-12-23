@@ -31,15 +31,19 @@ def llamar(metodo, url, token):
 
 def resumen(sitemaps):
     """Filas en Markdown y número de sitemaps con errores."""
-    filas = ['| Sitemap | Enviado | Leído | Pendiente | Errores | Avisos | URL enviadas |', '|---|---|---|---|---|---|---|']
+    filas = ['| Sitemap | Enviado | Leído | Pendiente | Errores | Avisos | URL enviadas | Indexadas |',
+             '|---|---|---|---|---|---|---|---|']
     con_errores = 0
     for s in sitemaps:
         errores = int(s.get('errors') or 0)
         con_errores += errores > 0
         enviadas = sum(int(c.get('submitted') or 0) for c in s.get('contents') or [])
-        filas.append('| {} | {} | {} | {} | {} | {} | {} |'.format(
+        # `indexed` está obsoleto en la API y suele venir vacío: «-» si no lo da (no es un 0 real).
+        indexadas = [c['indexed'] for c in s.get('contents') or [] if c.get('indexed') not in (None, '')]
+        filas.append('| {} | {} | {} | {} | {} | {} | {} | {} |'.format(
             s.get('path', '?'), (s.get('lastSubmitted') or '-')[:10], (s.get('lastDownloaded') or '-')[:10],
-            'sí' if s.get('isPending') else 'no', errores, int(s.get('warnings') or 0), enviadas))
+            'sí' if s.get('isPending') else 'no', errores, int(s.get('warnings') or 0), enviadas,
+            sum(int(x) for x in indexadas) if indexadas else '-'))
     return filas, con_errores
 
 

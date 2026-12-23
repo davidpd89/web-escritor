@@ -55,6 +55,58 @@ class GscRendimientoTest(unittest.TestCase):
         self.assertEqual(len(a), len(gsc.FIJAS) + 5)
         self.assertEqual(len(gsc.muestra(urls[:2], 9, 1)), len(gsc.FIJAS) + 2)
 
+    def test_muestra_reparte_por_tipo_de_pagina(self):
+        o = gsc.ORIGEN
+        urls = ([f'{o}/recomendaciones/libros/l{i}/' for i in range(500)] + [f'{o}/recomendaciones/autores/a{i}/' for i in range(50)]
+                + [f'{o}/recomendaciones/generos/g{i}/' for i in range(3)] + [f'{o}/prensa', f'{o}/ai/'])
+        elegidas = gsc.muestra(urls, 20, 7)[len(gsc.FIJAS):]
+        tipos = [gsc.tipo_de_pagina(u) for u in elegidas]
+        self.assertEqual(len(elegidas), 20)
+        self.assertEqual(tipos.count('genero'), 3)  # el tipo pequeño entra entero aunque sea el 0,5 %
+        self.assertEqual(tipos.count('fija'), 2)
+        self.assertGreaterEqual(tipos.count('autor'), 7)
+        self.assertEqual(gsc.tipo_de_pagina(o + '/recomendaciones/libros/'), 'fija')
+        self.assertEqual(gsc.tipo_de_pagina(o + '/editoriales/sm/'), 'editorial')
+        self.assertEqual(gsc.tipo_de_pagina(o + '/recomendaciones/pagina/3/'), 'paginacion')
+
+    def test_sin_sitemaps_locales_lee_el_publicado(self):
+        indice = ('<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                  '<sitemap><loc>https://davidportodiaz.com/sitemap-libros-a.xml</loc></sitemap></sitemapindex>')
+        pedidas = []
+
+        def get(url):
+            pedidas.append(url)
+            return indice if url.endswith('/sitemap.xml') else SITEMAP
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(gsc, 'ROOT', Path(tmp)):
+            self.assertEqual(len(gsc.urls_del_sitemap(get=get)), 3)
+        self.assertEqual(pedidas[0], gsc.SITEMAP_PUBLICADO)
+
+    def test_429_espera_lo_que_pide_retry_after_y_otros_errores_no_reintentan(self):
+        esperas, llamadas = [], []
+
+        def abrir(req, timeout):
+            llamadas.append(req.full_url)
+            if len(llamadas) < 3:
+                raise HTTPError(req.full_url, 429, 'cuota', {'Retry-After': '7'}, io.BytesIO(b''))
+            return io.BytesIO(b'{"ok": 1}')
+        with mock.patch.object(gsc, 'urlopen', abrir):
+            self.assertEqual(gsc.llamar('POST', gsc.INSPECCION, 't', {}, dormir=esperas.append), {'ok': 1})
+        self.assertEqual(esperas, [7.0, 7.0])
+
+        def prohibido(req, timeout):
+            raise HTTPError(req.full_url, 403, 'no', {}, io.BytesIO(b''))
+        with mock.patch.object(gsc, 'urlopen', prohibido), self.assertRaises(HTTPError):
+            gsc.llamar('GET', gsc.API, 't', dormir=esperas.append)
+        self.assertEqual(len(esperas), 2)
+
+    def test_por_tipo_cuenta_estados_y_canonicas_distintas(self):
+        o = gsc.ORIGEN
+        filas = [{'url': o + '/recomendaciones/libros/x/', 'cobertura': 'Rastreada: actualmente sin indexar',
+                  'canonical_google': o + '/recomendaciones/libros/y/', 'canonical_propia': o + '/recomendaciones/libros/x/'},
+                 {'url': o + '/recomendaciones/libros/z/', 'cobertura': 'Enviada e indexada'}]
+        fila = gsc.por_tipo(filas)['libro']
+        self.assertEqual((fila['total'], fila['canónica distinta'], fila['Enviada e indexada']), (2, 1, 1))
+
     def test_urls_del_sitemap_lee_hijos_y_salta_xml_roto(self):
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, 'sitemap-libros-a.xml').write_text(SITEMAP, encoding='utf-8')

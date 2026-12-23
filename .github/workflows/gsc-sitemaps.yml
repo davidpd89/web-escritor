@@ -12,6 +12,10 @@ on:
         description: Enviar el sitemap además de consultar su estado
         type: boolean
         default: true
+      muestra:
+        description: URL del sitemap a inspeccionar, repartidas por tipo de página (además de las fijas)
+        type: number
+        default: 40
   schedule:
     - cron: '17 5 * * 1'
 
@@ -37,6 +41,7 @@ jobs:
         env:
           GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
           ENVIAR: ${{ inputs.enviar }}
+          GSC_MUESTRA: ${{ inputs.muestra || 40 }}
         run: |
           set -euo pipefail
           test -n "$GSC_SA_JSON" || { echo "::error::Falta el secreto GSC_SA_JSON"; exit 1; }

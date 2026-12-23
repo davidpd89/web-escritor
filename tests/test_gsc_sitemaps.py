@@ -51,7 +51,9 @@ class GscSitemapsTest(unittest.TestCase):
     def test_resumen_suma_las_url_enviadas(self):
         filas, errores = gsc.resumen([LEIDO])
         self.assertEqual(errores, 0)
-        self.assertIn('| 1500 |', filas[-1])
+        self.assertIn('| 1500 | - |', filas[-1])
+        filas, _ = gsc.resumen([dict(LEIDO, contents=[{'type': 'web', 'submitted': '1500', 'indexed': '900'}])])
+        self.assertIn('| 1500 | 900 |', filas[-1])
 
 
 if __name__ == '__main__':

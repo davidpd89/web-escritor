@@ -21,6 +21,7 @@ import json
 import os
 import random
 import sys
+import time
 import xml.etree.ElementTree as ET  # skipcq: BAN-B405 - solo lee sitemap-*.xml generados por el propio repo
 from collections import Counter
 from pathlib import Path
@@ -28,10 +29,14 @@ from urllib.error import HTTPError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sitemap_urls  # noqa: E402
+
 SITE = 'sc-domain:davidportodiaz.com'
 ORIGEN = 'https://davidportodiaz.com'
 API = 'https://www.googleapis.com/webmasters/v3/sites/'
 INSPECCION = 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect'
+SITEMAP_PUBLICADO = ORIGEN + '/sitemap.xml'
 ROOT = Path(__file__).resolve().parents[1]
 NS = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}  # NOSONAR - nombre de espacio XML, no se descarga
 # Siempre se inspeccionan: la portada y las entradas de cada sección (si caen, cae todo lo de debajo).
@@ -39,15 +44,32 @@ FIJAS = ['/', '/recomendaciones/', '/editoriales/', '/libros/samuel-entre-mundos
          '/recomendaciones/autores/']
 
 
-def llamar(metodo, url, token, cuerpo=None):
+def _espera_429(e, intento):
+    """Segundos que pide el servicio en un 429 (Retry-After); sin cabecera, espera exponencial corta. Sin topes propios:
+    la cuota la marca Google (URL Inspection: 600/min y 2000/día por propiedad), aquí solo se obedece su respuesta."""
+    valor = (e.headers or {}).get('Retry-After') if getattr(e, 'headers', None) is not None else None
+    try:
+        return max(1.0, float(valor))
+    except (TypeError, ValueError):
+        return float(min(60, 2 ** intento))
+
+
+def llamar(metodo, url, token, cuerpo=None, dormir=time.sleep, reintentos=8):
     datos = json.dumps(cuerpo).encode('utf-8') if cuerpo is not None else None
     cabeceras = {'Authorization': 'Bearer ' + token}
     if datos is not None:
         cabeceras['Content-Type'] = 'application/json'
-    req = Request(url, data=datos, method=metodo, headers=cabeceras)
-    with urlopen(req, timeout=60) as resp:  # noqa: S310  # skipcq: BAN-B310 - URL fija https de googleapis
-        texto = resp.read()
-    return json.loads(texto) if texto.strip() else {}
+    for intento in range(reintentos + 1):
+        req = Request(url, data=datos, method=metodo, headers=cabeceras)
+        try:
+            with urlopen(req, timeout=60) as resp:  # noqa: S310  # skipcq: BAN-B310 - URL fija https de googleapis
+                texto = resp.read()
+            return json.loads(texto) if texto.strip() else {}
+        except HTTPError as e:
+            if e.code != 429 or intento == reintentos:
+                raise
+            dormir(_espera_429(e, intento))
+    raise AssertionError('inalcanzable')
 
 
 def consultar(token, inicio, fin, dimensiones, filas=250, alcance=None):
@@ -96,8 +118,16 @@ def _tabla_ia(filas):
     return out
 
 
-def urls_del_sitemap(root=None):
-    """Todas las <loc> de los sitemaps hijos versionados (sitemap-*.xml), sin el índice."""
+def _get(url):
+    req = Request(url, headers={'User-Agent': 'web-escritor-gsc/1.0'})
+    with urlopen(req, timeout=60) as resp:  # noqa: S310  # skipcq: BAN-B310 - sitemap propio por https
+        return resp.read().decode('utf-8')
+
+
+def urls_del_sitemap(root=None, get=_get):
+    """Todas las <loc> de los sitemaps hijos (sitemap-*.xml). Los hijos no se versionan (los genera el build): sin
+    ficheros locales se lee el sitemap publicado. Hasta el 23/12/2026 solo se miraba el repo y la muestra semanal se
+    quedaba en las 6 fijas sin avisar."""
     urls = []
     for f in sorted((root or ROOT).glob('sitemap-*.xml')):
         try:
@@ -105,22 +135,64 @@ def urls_del_sitemap(root=None):
         except ET.ParseError:
             continue
         urls += [loc.text.strip() for loc in arbol.getroot().iterfind('s:url/s:loc', NS) if loc.text]
-    return urls
+    if urls or root is not None:
+        return urls
+    return list(sitemap_urls.fetch(SITEMAP_PUBLICADO, get))
+
+
+# Tipo de página por ruta: la indexación se resume por tipo para ver causas propias de cada plantilla.
+TIPOS = (('libro', '/recomendaciones/libros/'), ('autor', '/recomendaciones/autores/'),
+         ('editorial', '/recomendaciones/editoriales/'), ('editorial', '/editoriales/'),
+         ('genero', '/recomendaciones/generos/'), ('paginacion', '/recomendaciones/pagina/'))
+
+
+def tipo_de_pagina(url):
+    ruta = url.replace(ORIGEN, '', 1) or '/'
+    for tipo, prefijo in TIPOS:
+        if ruta.startswith(prefijo) and len(ruta) > len(prefijo):
+            return tipo
+    return 'fija'
 
 
 def muestra(urls, n, semilla):
-    """Las fijas más n al azar, reproducible por semilla (la fecha): cada semana mira otras páginas."""
+    """Las fijas más n repartidas por tipo de página (por turnos, al azar dentro de cada tipo), reproducible por
+    semilla (la fecha): cada semana mira otras páginas y ninguna plantilla se queda sin mirar por ser minoritaria."""
     fijas = [ORIGEN + p for p in FIJAS]
-    resto = sorted(set(urls) - set(fijas))
-    return fijas + random.Random(str(semilla)).sample(resto, min(n, len(resto)))
+    azar = random.Random(str(semilla))
+    grupos = {}
+    for u in sorted(set(urls) - set(fijas)):
+        grupos.setdefault(tipo_de_pagina(u), []).append(u)
+    for lista in grupos.values():
+        azar.shuffle(lista)
+    elegidas = []
+    while len(elegidas) < n and any(grupos.values()):
+        for tipo in sorted(grupos):
+            if grupos[tipo] and len(elegidas) < n:
+                elegidas.append(grupos[tipo].pop())
+    return fijas + elegidas
 
 
 def inspeccionar(token, url):
     r = llamar('POST', INSPECCION, token, {'inspectionUrl': url, 'siteUrl': SITE, 'languageCode': 'es'})
     idx = (r.get('inspectionResult') or {}).get('indexStatusResult') or {}
-    return {'url': url, 'veredicto': idx.get('verdict', '?'), 'cobertura': idx.get('coverageState', '?'),
-            'rastreo': (idx.get('lastCrawlTime') or '')[:10], 'canonical_google': idx.get('googleCanonical', ''),
-            'canonical_propia': idx.get('userCanonical', '')}
+    return {'url': url, 'tipo': tipo_de_pagina(url), 'veredicto': idx.get('verdict', '?'),
+            'cobertura': idx.get('coverageState', '?'), 'rastreo': (idx.get('lastCrawlTime') or '')[:10],
+            'canonical_google': idx.get('googleCanonical', ''), 'canonical_propia': idx.get('userCanonical', ''),
+            'indexacion': idx.get('indexingState', ''), 'robots': idx.get('robotsTxtState', ''),
+            'descarga': idx.get('pageFetchState', ''), 'enlazada_desde': len(idx.get('referringUrls') or []),
+            'en_sitemap': len(idx.get('sitemap') or [])}
+
+
+def por_tipo(inspecciones):
+    """Recuento de estados de cobertura por tipo de página y canónicas elegidas por Google distintas de la propia."""
+    tabla = {}
+    for i in inspecciones:
+        fila = tabla.setdefault(i.get('tipo') or tipo_de_pagina(i['url']), Counter())
+        fila['total'] += 1
+        fila[i['cobertura']] += 1
+        if i.get('canonical_google') and i.get('canonical_propia') and i['canonical_google'] != i['canonical_propia']:
+            fila['canónica distinta'] += 1
+    return tabla
 
 
 def oportunidades(filas, tope=25):
@@ -159,6 +231,10 @@ def informe(totales, consultas, paginas, opps, inspecciones, ia=None):
         recuento = Counter(i['cobertura'] for i in inspecciones)
         lineas += ['', f'## Indexación de una muestra ({len(inspecciones)} URL)', '', '| Estado | URL |', '|---|---|']
         lineas += [f'| {estado} | {n} |' for estado, n in recuento.most_common()]
+        lineas += ['', '### Por tipo de página', '', '| Tipo | URL | Estados |', '|---|---|---|']
+        for tipo, fila in sorted(por_tipo(inspecciones).items()):
+            estados = ', '.join(f'{k} {v}' for k, v in fila.most_common() if k != 'total')
+            lineas.append(f"| {tipo} | {fila['total']} | {estados} |")
         no = [i for i in inspecciones if i['veredicto'] != 'PASS']
         if no:
             lineas += ['', '<details><summary>Sin indexar o con problemas</summary>', '']
