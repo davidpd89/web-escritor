@@ -68,12 +68,28 @@ async function recorrer(nombreDisp) {
     hallazgos.push({ clave, dispositivo: nombreDisp, id, gravedad, msg, repro: `${repro} [pasos: ${traza.slice(-6).join(' > ')}]` });
     console.log(`  BUG ${gravedad} ${id}: ${msg}`);
   };
-  const paso = (t) => { traza.push(t); if (VERBOSO) console.log('   ·', t); };
+  const paso = (t) => { traza.push(t); if (VERBOSO) console.log('   ·', t); page.evaluate((x) => { window.__qaPaso = x; }, t).catch(() => null); };
   await page.addInitScript(() => {
     try { localStorage.setItem('nl-popup-ts', String(Date.now())); } catch { /* sin storage */ }
-    window.__cls = 0;
-    new PerformanceObserver((l) => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; })
-      .observe({ type: 'layout-shift', buffered: true });
+    // CLS como Core Web Vitals: la peor ventana de sesión (saltos a menos de 1 s, ventana de 5 s como mucho).
+    // Hasta el 24/12 se sumaban todos los saltos de la página y un recorrido largo de filtros daba 0,8-0,96
+    // sin que ninguna ventana real lo fuera; __clsSuma queda solo para diagnosticar.
+    window.__cls = 0; window.__clsSuma = 0;
+    let ventana = 0, inicio = 0, ultimo = 0;
+    new PerformanceObserver((l) => {
+      for (const e of l.getEntries()) {
+        if (e.hadRecentInput) continue;
+        window.__clsSuma += e.value;
+        // Qué se movió: los saltos más grandes con su elemento, para que el hallazgo diga dónde mirar.
+        const nodo = (e.sources || []).map((s) => s.node).find((n) => n && n.nodeType === 1);
+        const quien = nodo ? `${nodo.tagName.toLowerCase()}${nodo.id ? '#' + nodo.id : ''}.${String(nodo.className || '').trim().split(/\s+/).slice(0, 2).join('.')}` : '?';
+        (window.__clsDetalle ||= []).push({ v: e.value, quien, paso: window.__qaPaso || '' });
+        if (ventana && e.startTime - ultimo < 1000 && e.startTime - inicio < 5000) ventana += e.value;
+        else { ventana = e.value; inicio = e.startTime; }
+        ultimo = e.startTime;
+        if (ventana > window.__cls) window.__cls = ventana;
+      }
+    }).observe({ type: 'layout-shift', buffered: true });
   });
   page.on('pageerror', (e) => errores.push(`pageerror: ${e.message.slice(0, 160)}`));
   page.on('console', (m) => {
@@ -287,7 +303,10 @@ async function recorrer(nombreDisp) {
       await pausa(500);
       paso('atras desde pagina 2');
       const vuelta = await coherencia('atras desde pagina 2');
-      if (JSON.stringify(vuelta.titulos) !== JSON.stringify(antes.titulos)) bug('atras-paginacion-estado', 'media', `tras Atras las fichas no son las de la pagina 1 (${vuelta.titulos[0]} vs ${antes.titulos[0]})`, `${LISTADO} Siguiente, Atras`);
+      // Pasada la medianoche el listado estático (generado ayer) y el índice que pinta el JS (fecha del lector)
+      // difieren en los libros que salen hoy: el recuento cambia y la página 1 es otra con razón (24/12).
+      if (vuelta.total !== antes.total) paso(`atras: recuento ${antes.total} -> ${vuelta.total} (cambio de día respecto al HTML generado)`);
+      else if (JSON.stringify(vuelta.titulos) !== JSON.stringify(antes.titulos)) bug('atras-paginacion-estado', 'media', `tras Atras las fichas no son las de la pagina 1 (${vuelta.titulos[0]} vs ${antes.titulos[0]})`, `${LISTADO} Siguiente, Atras`);
     }
 
     // ---- ficha y volver atras (bfcache) con filtro activo ----
@@ -426,8 +445,9 @@ async function recorrer(nombreDisp) {
       return document.documentElement.scrollWidth > vw + 1 ? document.documentElement.scrollWidth - vw : 0;
     });
     if (fuera) bug('scroll-horizontal', 'media', `scroll horizontal de ${fuera}px en el listado`, LISTADO);
-    const clsFinal = await page.evaluate(() => window.__cls);
-    if (clsFinal > 0.25) bug('cls-sesion', 'media', `CLS acumulado ${clsFinal.toFixed(3)} tras toda la sesion`, 'recorrido completo');
+    const [clsFinal, clsSuma, clsTop] = await page.evaluate(() => [window.__cls, window.__clsSuma,
+      (window.__clsDetalle || []).sort((a, b) => b.v - a.v).slice(0, 3).map((d) => `${d.v.toFixed(3)} ${d.quien} tras «${d.paso}»`).join('; ')]);
+    if (clsFinal > 0.25) bug('cls-sesion', 'media', `CLS ${clsFinal.toFixed(3)} (peor ventana de sesión; suma de saltos ${clsSuma.toFixed(3)}). Mayores: ${clsTop}`, 'recorrido completo');
     for (const e of [...new Set(errores)]) bug(`consola-${e.slice(0, 40)}`, 'media', e, 'consola durante el recorrido');
     for (const h of [...new Set(http)]) bug(`http-${h.slice(0, 40)}`, 'media', `respuesta ${h}`, 'red durante el recorrido');
   } catch (e) {
