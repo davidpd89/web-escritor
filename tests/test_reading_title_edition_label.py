@@ -43,6 +43,9 @@ CASOS = (  # títulos reales del catálogo publicado el 19/12/2026
     ('La buena suerte: Claves de la prosperidad (Autoayuda y superación), versión en español',
      'La buena suerte: Claves de la prosperidad (Autoayuda y superación)'),
     ('School Bus Graveyard 1: Edición en español (Random Cómics)', 'School Bus Graveyard 1 (Random Cómics)'),
+    # tras « | » y en adjetivo; traducción a la lengua española (catálogo publicado el 23/12/2026)
+    ('Los diarios de la boticaria 13 | Edición española', 'Los diarios de la boticaria 13'),
+    ('Permafrost (traducción en lengua española) (Best Seller | Ficción)', 'Permafrost (Best Seller | Ficción)'),
     # formato suelto sin paréntesis (catálogo publicado el 22/12/2026)
     ('Gilead- rústica (Narrativa)', 'Gilead (Narrativa)'),
     ('El nacimiento de un mundo nuevo- rústica: Historia de la Revolución francesa',
@@ -77,6 +80,7 @@ INTACTOS = (  # variantes de edición que son del libro, y etiquetas que no van 
     'Las Crónicas de Narnia, Edición de lujo, tapa dura con estuche: 7 libros en 1',
     'Breve historia de Japón (El libro de bolsillo - Historia)', 'La edad de oro de los videojuegos (Look -Rústica)',
     'Biblia Letra Gigante Ntv Con Filament, León (Tapa Dura, Letra Roja)',
+    'El Quijote | Edición española de lujo', 'La hija de la española (Best Seller | Ficción)',
 )
 
 

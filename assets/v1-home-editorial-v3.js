@@ -525,34 +525,6 @@ import { EDITORIAL_PUBLIC_FACTS } from './editorial-public-facts.mjs';
     return section;
   }
 
-  function createYaleReadingGrid() {
-    const section = make('section', 'yale-home-section yale-home-section--reading');
-    section.setAttribute('aria-labelledby', 'yale-reading-title');
-    const head = make('div', 'yale-home-section__head');
-    head.append(make('p', 'editorial-card__eyebrow', 'Leer y recursos'));
-    const title = make('h2', '', 'Cuaderno, prensa y herramientas.');
-    title.id = 'yale-reading-title';
-    head.append(title);
-
-    const grid = make('div', 'yale-tile-grid yale-tile-grid--reading');
-    [
-      ['Del cuaderno', 'Qué es el portal fantasy', 'Una guía para entender puertas, grietas y mundos conectados.', '/cuaderno/que-es-el-portal-fantasy/'],
-      ['Herramientas', 'Tengo un manuscrito y quiero opiniones', 'Acceso para autores que buscan lectores beta antes de mover su texto.', '/lectores-beta/enviar-manuscrito/'],
-      ['Prensa', 'Materiales para medios', 'Bio, fichas, portadas, fotos y datos verificados para entrevistas o librerías.', '/prensa'],
-      ['Agenda', 'Eventos y encuentros', 'Firmas, ferias, presentaciones y actividades con lectores.', '/eventos']
-    ].forEach(([eyebrow, cardTitle, text, href], index) => {
-      const card = make('article', `yale-tile${index === 1 ? ' yale-tile--blue' : ''}`);
-      card.append(make('p', 'editorial-card__eyebrow', eyebrow));
-      const h = make('h3');
-      addTextLink(h, href, cardTitle);
-      card.append(h, make('p', '', text));
-      addTextLink(card, href, 'Abrir', 'yale-text-link');
-      grid.append(card);
-    });
-    section.append(head, grid);
-    return section;
-  }
-
   function createYaleSignupStrip() {
     const section = make('section', 'yale-signup');
     section.setAttribute('aria-labelledby', 'yale-signup-title');
