@@ -37,7 +37,7 @@ def acciones(prs, **k):
 
 
 def test_el_esperado_coincide_con_lo_que_vigila_la_puerta():
-    assert len(REQ) == 3 and ESPERADO['strict'] is False
+    assert len(REQ) == 2 and ESPERADO['strict'] is False
 
 
 def test_verde_al_dia_y_clean_se_fusiona_con_la_cabeza_validada():
@@ -70,7 +70,7 @@ def test_rojo_o_cancelado_se_aparta_y_se_pasa_a_la_siguiente():
 
 
 def test_rojo_sobre_base_vieja_se_actualiza_y_detiene_el_avance():
-    roja = [dict(c, conclusion='FAILURE') if c['name'] == 'Required merge gate' else c for c in VERDE]
+    roja = [dict(c, conclusion='FAILURE') if c['name'] == 'public-artifact-contract' else c for c in VERDE]
     [a] = decidir([pr(1, behind=5, statusCheckRollup=roja), pr(2)])
     assert a['accion'] == 'actualizar'
     assert a['motivo'] == 'rojo sobre base vieja: revalidar'
@@ -78,7 +78,7 @@ def test_rojo_sobre_base_vieja_se_actualiza_y_detiene_el_avance():
 
 
 def test_rojo_real_se_aparta_en_la_siguiente_pasada_al_dia():
-    roja = [dict(c, conclusion='FAILURE') if c['name'] == 'Required merge gate' else c for c in VERDE]
+    roja = [dict(c, conclusion='FAILURE') if c['name'] == 'public-artifact-contract' else c for c in VERDE]
     assert acciones([pr(1, behind=0, statusCheckRollup=roja), pr(2)]) == [('apartar', 1), ('fusionar', 2)]
 
 
