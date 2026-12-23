@@ -1754,35 +1754,9 @@ def transformar(day, catalogue, write_pending=True):
 
 LEGAL_FORM = re.compile(r'[\s,]+(?:S\.?\s?A\.?\s?S\.?|S\.?\s?A\.?\s?U\.?|S\.?\s?L\.?\s?U\.?|S\.?\s?L\.?|S\.?\s?A\.?|S\.?\s?C\.?\s?P\.?)\s*$', re.I)
 PREFIX = re.compile(r'^(?:Editorial|Ediciones)\s+(?=\S{4})', re.I)
-# Clave de sello: lo que queda al quitar forma jurídica, paréntesis y palabras de oficio. En la tanda del
-# 2026-11-06 salían como «pendientes» sellos que ya tenían ficha: «Grijalbo Comercial, S.a.», «Molino,editorial»,
-# «Errata Naturae Editores S.l», «Hoaki Books», «Altamarea Edición de Libros SL». «Libros» y «Press» no son de
-# oficio: «Ediciones la Cúpula» no es «Libros Cúpula» ni «Peninsula Press» es Península.
-# Con puntos vale cualquier caja («S.a.», «S.l», «C.b.»); sin puntos solo en mayúsculas («SL», «SA», «CB»), para
-# no comerse un nombre que acabe en «As», «Sa» o «Cb».
-from reading_catalogue_publishers import LEGAL_FORM as KEY_LEGAL_FORM  # noqa: E402  (un solo patrón con la ficha)
-KEY_TRADE_WORDS = {'editorial', 'editoriales', 'ediciones', 'edicions', 'edicion', 'editores', 'editora', 'edition',
-                   'comercial', 'publicaciones', 'publishing', 'publishers', 'books', 'de', 'del', 'la', 'el', 'y',
-                   'los', 'las'}  # «Los Libros del Lince» = «Libros del Lince» (P13, 18/12)
-
-
-def publisher_key(name):
-    """«Grijalbo Comercial, S.a.» y «Grijalbo» → «grijalbo»; vacía si no queda nada propio."""
-    from reading_intake_core import normalize_text
-    text = re.sub(r'\([^)]*\)', ' ', name or '')
-    # Forma jurídica con puntos en medio, entre comas: «Aranzadi,s.a.,editorial» (18/12).
-    text = re.sub(r',\s*s\.\s?[alc]\.(?:\s?u\.?)?\s*(?=,)', ' ', text, flags=re.I)
-    for _ in range(2):
-        text = KEY_LEGAL_FORM.sub('', text).strip(' ,')
-    text = normalize_text(re.sub(r'[,\-/&]', ' ', text))
-    text = re.sub(r"(?:^| )edicion(?:es)? de libros(?= |$)", " ", text)  # «Altamarea Edición de Libros SL»
-    # «Letrame Grupo Editorial» = «Letrame»; «Grupo» suelto sí es nombre («Grupo Anaya» no es «Anaya»). P13, 18/12.
-    words = re.sub(r"(?:^| )grupo editorial(?= |$)", " ", text).split()
-    words = [w for w in words if w not in KEY_TRADE_WORDS]
-    if len(words) > 1 and words[-1] == 'libros':  # «Atelier Libros» = «Atelier»; «Libros Cúpula» delante sí es nombre
-        words.pop()
-    # Sin espacios: Amazon parte o junta el nombre («Harper Collins»/«Harpercollins», «Salterrae»/«Sal Terrae»).
-    return ''.join(words)
+# Clave de sello (publisher_key): vive en reading_catalogue_publishers para que el alta de fichas, la carga y el
+# contrato de data/reading-publishers.json usen el mismo detector de duplicados (23/12).
+from reading_catalogue_publishers import publisher_key  # noqa: E402
 
 
 def publisher_key_index(directory, catalogue):

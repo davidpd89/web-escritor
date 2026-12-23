@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
-from reading_catalogue_publishers import PublisherError, catalogue_publisher, clean_group, display_name, slugify, NOMBRE_MAX, SLUG_MAX
+from reading_catalogue_publishers import PublisherError, catalogue_publisher, directory_slug_by_key, clean_group, display_name, slugify, NOMBRE_MAX, SLUG_MAX
 
 SOURCE = 'https://www.penguinlibros.com/es/libros/1-libro-x-9780140328721'
 DIRECTORY = {'alfaguara', 'grijalbo'}
@@ -31,6 +31,42 @@ class CataloguePublisherTests(unittest.TestCase):
         self.assertEqual((first['slug'], first['nombre']), ('debate', 'Debate'))
         self.assertEqual(len(store['editoriales']), 1)
         self.assertEqual(len(again['fuentes']), 2)
+
+    def test_misma_editorial_con_otra_grafia_es_un_solo_sello(self):
+        # 23/12: «Editorial Planeta», «PLANETA» y «Planeta, S.A.» son el mismo sello (publisher_key, como la carga).
+        first, store = make('Editorial Planeta')
+        for i, other in enumerate(('PLANETA', 'Planeta, S.A.', 'Ediciones Planeta'), start=2):
+            with self.subTest(other=other):
+                again, _ = make(other, store, source=SOURCE.replace('/1-libro', f'/{i}-libro'))
+                self.assertIs(again, first)
+        self.assertEqual(len(store['editoriales']), 1)
+        self.assertEqual(len(first['fuentes']), 4)
+
+    def test_otra_grafia_de_un_sello_del_directorio_no_crea_ficha(self):
+        # «Maeva Ediciones» se creó junto a «Ediciones Maeva» del directorio (medido el 23/12): la clave lo impide.
+        with self.assertRaises(PublisherError):
+            make('Maeva Ediciones', names={'ediciones maeva'})
+        with self.assertRaises(PublisherError):
+            make('GRIJALBO COMERCIAL, S.A.')
+
+    def test_sellos_distintos_con_nombre_parecido_siguen_aparte(self):
+        _, store = make('Libros del Asteroide')
+        make('Asteroide Press', store)
+        self.assertEqual(len(store['editoriales']), 2)
+
+    def test_la_ingesta_enlaza_otra_grafia_al_sello_del_directorio(self):
+        # Lo que catalogue_publisher ya no crea, la ingesta lo enlaza al sello del directorio (23/12).
+        records = [{'slug': 'maeva', 'name': 'Ediciones Maeva'}, {'slug': 'planeta', 'name': 'Planeta', 'aliases': ['Editorial Planeta']},
+                   {'slug': 'planeta-comic', 'name': 'Planeta Cómic'}]
+        self.assertEqual(directory_slug_by_key('Maeva Ediciones', records), 'maeva')
+        self.assertEqual(directory_slug_by_key('PLANETA, S.A.', records), 'planeta')
+        self.assertEqual(directory_slug_by_key('Planeta Comic', records), 'planeta-comic')
+        self.assertIsNone(directory_slug_by_key('Libros del Asteroide', records))
+        self.assertIsNone(directory_slug_by_key('Editorial', records))  # sin nada propio no casa con nadie
+
+    def test_sin_enlace_por_clave_si_es_ambigua_o_esta_desactivada(self):
+        self.assertIsNone(directory_slug_by_key('Maeva', [{'slug': 'maeva', 'name': 'Ediciones Maeva'}, {'slug': 'maeva-2', 'name': 'Maeva Editorial'}]))
+        self.assertIsNone(directory_slug_by_key('Maeva', [{'slug': 'maeva', 'name': 'Ediciones Maeva', 'enabled': False}]))
 
     def test_directory_names_are_never_duplicated(self):
         with self.assertRaises(PublisherError):
