@@ -173,6 +173,10 @@ class GrowthSimulationMeasuresIndexTest(unittest.TestCase):
     def test_presupuestos(self):
         self.assertIn('indice_gzip_mb', self.sim.PRESUPUESTOS)
         self.assertNotIn('hidratacion_gzip_mb', self.sim.PRESUPUESTOS)
+        # El presupuesto deja margen sobre lo medido a +5000 y no es un número suelto: la medida va documentada.
+        medido = dict((extra, gz) for extra, _, _, gz in self.sim.INDICE_MEDIDO_23_12)
+        self.assertIn(5000, medido)
+        self.assertGreaterEqual(self.sim.PRESUPUESTOS['indice_gzip_mb'], 1.5 * medido[5000])
 
     def test_mide_el_indice_y_la_mayor_pagina_paginada(self):
         indice = json.dumps({'libros': [{'id': f'x{i}', 't': 'título ' * (i % 7)} for i in range(3000)]})

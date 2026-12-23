@@ -59,11 +59,14 @@ PRESUPUESTOS = {
     # recomendaciones/indice-catalogo.json comprimido: lo único que el móvil descarga entero al filtrar
     # (assets/reading-catalogue.js, hydrate); cada /recomendaciones/pagina/N/ se pide solo al pintarla. Sustituye a
     # hidratacion_gzip_mb (la suma de todas las páginas del catálogo), que ya no medía nada que descargue el cliente.
-    # Presupuesto: ver INDICE_MEDIDO_23_12 abajo; deja ~50 % de margen sobre lo medido a +5000.
-    'indice_gzip_mb': 6.0,
+    # Presupuesto: 3,0 MB = algo más del doble de lo medido a +5000 (INDICE_MEDIDO_23_12) y 1,6 veces lo que servía
+    # producción el 21/12 (1,9 MB gzip): crece ~0,03 MB por cada mil libros, así que avisa mucho antes de que el filtro
+    # deje de caber en un móvil con 3G.
+    'indice_gzip_mb': 3.0,
 }
-# Medido en local el 23/12 con los datos de main: (extra, MB gzip del índice). El presupuesto se fija sobre el de +5000.
-INDICE_MEDIDO_23_12 = ()
+# Medido en local el 23/12 con los datos de main: (extra, libros, MB del índice, MB gzip). Con +0 cuadra con la vuelta
+# completa del simulador (pagina_editorial_kb = 380, la mayor ya es un sello: recomendaciones/editoriales/colex/).
+INDICE_MEDIDO_23_12 = ((0, 26039, 3.83, 1.29), (5000, 30689, 4.51, 1.42))
 
 
 def isbn13(n):
