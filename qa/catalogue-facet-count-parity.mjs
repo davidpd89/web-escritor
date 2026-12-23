@@ -1,3 +1,4 @@
+/* global catalogueRules -- const del bloque <reglas-catalogo> de assets/reading-catalogue.js, visible en page.evaluate */
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {fillSearch} from './lib/catalogue-panel.mjs';
@@ -29,7 +30,9 @@ try {
       // Sin fecha propia vale la del último barrido, de ofertas-estado.json (#1873).
       const barrido=await fetch('/recomendaciones/ofertas-estado.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(p=>p.comprobado||'').catch(()=>'');
       const deal=card=>(card.dataset.formatDiscounts||'').split(' ').filter(Boolean).map(x=>x.split(':')).some(([,pct,own])=>{const checked=own||barrido;return Number(pct)>=10&&/^\d{4}-\d{2}-\d{2}$/.test(checked)&&(Date.now()-Date.parse(checked))/864e5<=4;});
-      const has=card=>facet==='grupo'?card.dataset.group===value:facet==='formato'?true:value==='ofertas-amazon'?deal(card):card.dataset.categories.split(' ').includes(value);
+      // Grupo, rutas de Amazon (tipo/gen/sub/grande) y categorías: las reglas de la web (catalogueRules), no una copia (23/12).
+      const R=catalogueRules, tabla=R.routeTable((()=>{try{return JSON.parse(document.querySelector('script[data-catalogue-routes]')?.textContent||'null');}catch{return null;}})());
+      const has=card=>facet==='grupo'?R.groups(card.dataset).includes(value):facet==='formato'?true:R.ROUTE_KEYS.includes(facet)?R.routesMatch(R.routesOf(card.dataset,tabla),{[facet]:[value]},[facet]):value==='ofertas-amazon'?deal(card):R.categories(card.dataset).includes(value);
       const box=document.querySelector(`input[data-facet="${facet}"][value="${CSS.escape(value)}"]`);
       return {status:document.querySelector('[data-catalogue-count]').textContent,visible:visible.length,wrong:visible.filter(c=>!has(c)).map(c=>c.dataset.title),checked:box.checked};
     },option);

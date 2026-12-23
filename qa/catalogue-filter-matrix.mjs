@@ -1,3 +1,4 @@
+/* global catalogueRules -- const del bloque <reglas-catalogo> de assets/reading-catalogue.js, visible en page.evaluate */
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {filasDelIndice} from './lib/catalogo-indice.mjs';
@@ -66,21 +67,25 @@ try {
     await new Promise((ok,ko)=>{const t0=performance.now();const t=()=>!root.dataset.cataloguePainting?ok():performance.now()-t0>30000?ko(new Error('pintado sin terminar')):setTimeout(t,20);t();});
     // Reglas independientes, solo con los data-* publicados. Sin «precio en», el precio se mira en los formatos marcados.
     const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid'}).format(new Date());  // el «hoy» de Madrid, como la página
-    const bounds=c=>{const p=c.dataset.published,m=c.dataset.publishedMonth,y=c.dataset.year;
-      if(p)return[p,p];if(m){const e=new Date(Date.UTC(+m.slice(0,4),+m.slice(5,7),0)).toISOString().slice(0,10);return[m+'-01',e];}if(y)return[y+'-01-01',y+'-12-31'];return['',''];};
+    // Vista por defecto, fechas, portada y rutas de Amazon: las reglas de la web (bloque <reglas-catalogo> de
+    // assets/reading-catalogue.js, global en la página), no una copia: la copia vieja no conocía las rutas (23/12).
+    const R=catalogueRules;
+    const tabla=R.routeTable((()=>{try{return JSON.parse(document.querySelector('script[data-catalogue-routes]')?.textContent||'null');}catch{return null;}})());
+    const facetKeys=[...new Set([...form.querySelectorAll('input[data-facet]')].map(b=>b.dataset.facet))], routeKeys=R.ROUTE_KEYS.filter(k=>facetKeys.includes(k));
+    const bounds=c=>{const b=R.bounds(c.dataset);return[b.lower,b.upper];};
     const range=c=>{const n=Number(c.dataset.pages);return !n?'':n<200?'breve':n<400?'media':n<600?'larga':'muy-larga';};
     const prices=c=>(c.dataset.formatPrices||'').split(' ').filter(Boolean).map(x=>x.split(':')).map(([f,v])=>[f,Number(v)]);
     const ok=c=>{
       const [lo,up]=bounds(c);
-      if(state.estado==='novedades'){const p=c.dataset.published,d=p?(Date.parse(today+'T00:00:00Z')-Date.parse(p+'T00:00:00Z'))/864e5:NaN;if(!(d>=0&&d<7))return false;}  // fecha exacta, hoy y los 6 días anteriores
-      else if(state.estado==='proximos'?!(lo&&lo>today):state.estado!=='todos'&&lo&&lo>today)return false;
+      if(!R.coverOk(c.dataset,state)||!R.inView(c.dataset,state,today))return false;
       if(state.desde&&!(up&&up>=state.desde))return false;
       if(state.hasta&&!(lo&&lo<=state.hasta))return false;
       if(state.paginas&&range(c)!==state.paginas)return false;
       if(state.precio_min||state.precio_max){const min=state.precio_min?Math.round(state.precio_min*100):0,max=state.precio_max?Math.round(state.precio_max*100):Infinity;
         if(!prices(c).some(([f,v])=>(state.precio_formato?f===state.precio_formato:!state.formato||state.formato.includes(f))&&v>=min&&v<=max))return false;}
-      for(const k of ['grupo','genero','edad','formato']){const want=state[k];if(!want)continue;
-        const have=k==='grupo'?[c.dataset.group]:k==='formato'?(c.dataset.formats||'').split(' '):(c.dataset.categories||'').split(' ');
+      if(!R.routesMatch(R.routesOf(c.dataset,tabla),state,routeKeys))return false;
+      for(const k of facetKeys.filter(k=>!routeKeys.includes(k))){const want=state[k];if(!want||!want.length)continue;
+        const have=k==='grupo'?R.groups(c.dataset):k==='formato'?(c.dataset.formats||'').split(' '):R.categories(c.dataset);
         if(!want.some(w=>have.includes(w)))return false;}
       return true;
     };

@@ -113,7 +113,56 @@
   }
 })();
 
-
+// <reglas-catalogo>
+// Reglas puras del listado, UNA sola copia (23/12): la QA del catálogo estuvo en rojo del 20 al 23/12 porque cinco
+// pruebas llevaban su propia versión de «qué sale por defecto» y se quedaron atrás con «Incluir próximamente» (#2577)
+// y las rutas de Amazon (#2686, #2728). Sin DOM ni estado: `d` es el dataset de una tarjeta (o una fila del índice con
+// las mismas claves camelCase) y `day` el día de Madrid (AAAA-MM-DD). El motor de abajo las usa con su memo; los QA las
+// cargan de aquí con qa/lib/reglas-catalogo.mjs (lee lo que hay entre estas dos marcas). No las copies: impórtalas.
+const catalogueRules = (() => {
+  const pick = x => Array.isArray(x) ? x : x ? [x] : [];
+  const exactDay = s => { if (!/^\d{4}-\d{2}-\d{2}$/.test(s || '')) return NaN; const t = Date.parse(s + 'T00:00:00Z'); return Number.isFinite(t) && new Date(t).toISOString().slice(0, 10) === s ? t : NaN; };
+  const ageDays = (s, day) => (Date.parse(day + 'T00:00:00Z') - exactDay(s)) / 86400000;
+  // «Novedades · 7 días»: fecha exacta entre hoy-6 y hoy; mes o año sueltos no cuentan.
+  const inWeek = (s, day) => { const n = ageDays(s, day); return n >= 0 && n < 7; };
+  // Fecha más temprana y más tardía posibles: día exacto, o el mes o el año enteros.
+  const bounds = d => {
+    const published = d.published, month = d.publishedMonth, year = d.year;
+    return {
+      lower: published || (month ? month + '-01' : year ? year + '-01-01' : ''),
+      upper: published || (month ? new Date(Date.UTC(Number(month.slice(0, 4)), Number(month.slice(5)), 0)).toISOString().slice(0, 10) : year ? year + '-12-31' : ''),
+    };
+  };
+  // Fichas con varias ediciones (autor, sello): `data-dates` con todas; sin el atributo manda la fecha de la ficha.
+  const dates = d => (d.dates || '').split(/\s+/).filter(x => Number.isFinite(exactDay(x))).sort();
+  const releasedBy = (d, day, ds = dates(d), lower = bounds(d).lower) => d.dates === undefined ? !lower || lower <= day : !ds.length || ds.some(x => x <= day);
+  const upcomingBy = (d, day, ds = dates(d), lower = bounds(d).lower) => d.dates === undefined ? Boolean(lower) && lower > day : ds.some(x => x > day);
+  const freshBy = (d, day, ds = dates(d)) => d.dates === undefined ? inWeek(d.published, day) : ds.some(x => inWeek(x, day));
+  // Vista: sin «estado», ya publicados; al buscar texto, todos. «Incluir próximamente» (#2577) pone estado=todos.
+  const view = v => v.estado || (v.q && v.q.trim() ? 'todos' : 'publicados');
+  // viewOk recibe las tres preguntas ya resueltas (el motor las memoiza por tarjeta); inView, sin memo, para los QA.
+  const viewOk = (w, released, upcoming, fresh) => w === 'todos' || (w === 'novedades' ? fresh() : w === 'proximos' ? upcoming() : released());
+  const inView = (d, v, day) => viewOk(view(v), () => releasedBy(d, day), () => upcomingBy(d, day), () => freshBy(d, day));
+  // Portada provisional (data-no-cover): fuera del listado salvo al buscar por texto (#2582).
+  const coverOk = (d, v) => d.noCover === undefined || Boolean(v.q);
+  // Orden por precio de un formato: solo los libros con precio real en ese formato (#2617).
+  const priceSortFormat = v => /^precio_/.test(v.orden || '') ? v.orden.slice(7) : '';
+  const formatPrices = d => new Map((d.formatPrices || '').split(' ').filter(Boolean).map(x => x.split(':')).map(([f, c]) => [f, Number(c)]));
+  const priceOf = (d, formats) => { const prices = [...formatPrices(d)].filter(([f]) => !formats.length || formats.includes(f)).map(([, c]) => c); return prices.length ? Math.min(...prices) : null; };
+  const pricedForSort = (d, v) => { const f = priceSortFormat(v); return !f || priceOf(d, [f]) != null; };
+  // Rutas de Amazon (tipo > gen > sub, y grande): un libro casa si UNA de sus rutas cumple a la vez todo lo marcado.
+  const ROUTE_KEYS = ['tipo', 'gen', 'sub', 'grande'];
+  const routeTable = data => data && data.names && Array.isArray(data.routes) ? data.routes.map(r => { const parts = String(r).split('|'), out = {}; ROUTE_KEYS.forEach((k, i) => { out[k] = (parts[i] || '').split(',').filter(Boolean).map(n => data.names[k]?.[Number(n)]?.[0]).filter(x => typeof x === 'string'); }); return out; }) : [];
+  const routesOf = (d, table) => (d.rutas || '').split(' ').filter(Boolean).map(i => table[Number(i)]).filter(Boolean);
+  const routeOk = (r, v, keys, without) => keys.every(k => { if (k === without) return true; const c = pick(v[k]); return !c.length || c.some(x => r[k].includes(x)); });
+  const routesMatch = (routes, v, keys) => !keys.some(k => pick(v[k]).length) || routes.some(r => routeOk(r, v, keys));
+  const routeValues = (routes, v, keys, k) => { const out = new Set(); for (const r of routes) if (routeOk(r, v, keys, k)) for (const x of r[k]) out.add(x); return out; };
+  // Grupo: puede haber varios separados por espacios; el resto de casillas, en `categories`.
+  const groups = d => (d.group || '').split(' ');
+  const categories = d => (d.categories || '').split(' ');
+  return {pick, exactDay, ageDays, inWeek, bounds, dates, releasedBy, upcomingBy, freshBy, view, viewOk, inView, coverOk, priceSortFormat, formatPrices, priceOf, pricedForSort, ROUTE_KEYS, routeTable, routesOf, routeOk, routesMatch, routeValues, groups, categories};
+})();
+// </reglas-catalogo>
 
 const readingOffers = (() => {
   const MAX_DAYS = 3, listeners = [];
@@ -448,7 +497,7 @@ const readingOffers = (() => {
   // Categorías de Amazon (David, 22/12): «Tipo de libro» > «Género» > «Subgénero», dependientes entre sí, y la fila de
   // grupos grandes. Las casillas se crean aquí a partir del JSON de la página (1.500 subgéneros en HTML doblaban su
   // peso); las rutas son índices «tipo|género|sub,sub|grande,grande» y cada tarjeta lleva los números de las suyas.
-  const ROUTE_KEYS = ['tipo', 'gen', 'sub', 'grande'];
+  const ROUTE_KEYS = catalogueRules.ROUTE_KEYS;
   const routeData = (() => { try { const el = form?.querySelector('script[data-catalogue-routes]'); const d = el ? JSON.parse(el.textContent) : null; return d && d.names && Array.isArray(d.routes) ? d : null; } catch { return null; } })();
   if (routeData) for (const k of ROUTE_KEYS) {
     const list = form.querySelector('[data-facet-group="' + k + '"] .catalogue-facet__options');
@@ -464,7 +513,7 @@ const readingOffers = (() => {
     }
     list.append(frag);
   }
-  const routeTable = routeData ? routeData.routes.map(r => { const parts = String(r).split('|'), out = {}; ROUTE_KEYS.forEach((k, i) => { out[k] = (parts[i] || '').split(',').filter(Boolean).map(n => routeData.names[k]?.[Number(n)]?.[0]).filter(x => typeof x === 'string'); }); return out; }) : [];
+  const routeTable = catalogueRules.routeTable(routeData);
   const boxes = form ? [...form.querySelectorAll('input[data-facet]')] : [];
   const KNOWN_FACETS = ['grupo', 'genero', 'edad', 'formato'], pageFacets = new Set(boxes.map(b => b.dataset.facet));
   const FACETS = [...KNOWN_FACETS.filter(k => pageFacets.has(k) || !boxes.length), ...[...pageFacets].filter(k => !KNOWN_FACETS.includes(k))];
@@ -519,8 +568,7 @@ const readingOffers = (() => {
     if (minute !== dateMinute) { dateMinute = minute; dateValue = madridDate.format(new Date()); }
     return dateValue;
   };
-  const exactDay = s => { if (!/^\d{4}-\d{2}-\d{2}$/.test(s || '')) return NaN; const t = Date.parse(s + 'T00:00:00Z'); return Number.isFinite(t) && new Date(t).toISOString().slice(0, 10) === s ? t : NaN; };
-  const ageDays = s => (Date.parse(today() + 'T00:00:00Z') - exactDay(s)) / 86400000;
+  const ageDays = s => catalogueRules.ageDays(s, today());
   const daysAgo = n => new Date(Date.parse(today() + 'T00:00:00Z') - n * 86400000).toISOString().slice(0, 10);
   const isNew = (s, window) => { const days = ageDays(s); return window === 'proximamente' ? days < 0 : days >= 0 && (window === '15' ? days < 15 : days <= Number(window)); };
   function renderNovelty(scope = root) {
@@ -644,8 +692,8 @@ const readingOffers = (() => {
 
   let memo = new Map();
   const memoFor = card => { let m = memo.get(card); if (!m) memo.set(card, m = {}); return m; };
-  const cardCategories = card => { const m = memoFor(card); return m.cats || (m.cats = (card.dataset.categories || '').split(' ')); };
-  const cardGroups = card => { const m = memoFor(card); return m.groups || (m.groups = (card.dataset.group || '').split(' ')); };
+  const cardCategories = card => { const m = memoFor(card); return m.cats || (m.cats = catalogueRules.categories(card.dataset)); };
+  const cardGroups = card => { const m = memoFor(card); return m.groups || (m.groups = catalogueRules.groups(card.dataset)); };
   // «Solo mostrar» (David, 21/12): casillas arriba que reflejan las de «Tipo de libro»; se suman y sin ninguna sale todo.
   const showOnly = [...root.querySelectorAll('input[data-show-only]')];
   // La fila de grupos grandes (data-facet-for="grande") usa el mismo mecanismo con su grupo oculto del panel.
@@ -733,21 +781,21 @@ const readingOffers = (() => {
     const b = chipBox(s); if (!b) return; b.checked = s.checked; b.dispatchEvent(new Event('change', {bubbles: true}));
   }));
 
-  const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = (card.dataset.dates || '').split(/\s+/).filter(d => Number.isFinite(exactDay(d))).sort()); };
-  const releasedBy = (card, day) => card.dataset.dates === undefined ? released(lowerOf(card)) : !cardDates(card).length || cardDates(card).some(d => d <= day);
-  const upcomingBy = (card, day) => card.dataset.dates === undefined ? !released(lowerOf(card)) : cardDates(card).some(d => d > day);
+  const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = catalogueRules.dates(card.dataset)); };
+  const releasedBy = (card, day) => catalogueRules.releasedBy(card.dataset, day, cardDates(card), lowerOf(card));
+  const upcomingBy = (card, day) => catalogueRules.upcomingBy(card.dataset, day, cardDates(card), lowerOf(card));
   const hasReleased = card => { const m = memoFor(card), day = today(); if (m.relDay !== day) { m.relDay = day; m.rel = releasedBy(card, day); m.upc = upcomingBy(card, day); } return m.rel; };
   const hasUpcoming = card => { hasReleased(card); return memoFor(card).upc; };
 
-  const inWeek = s => { const days = ageDays(s); return days >= 0 && days < 7; };
-  const isFresh = card => card.dataset.dates === undefined ? inWeek(card.dataset.published) : cardDates(card).some(inWeek);
+  const inWeek = s => catalogueRules.inWeek(s, today());
+  const isFresh = card => catalogueRules.freshBy(card.dataset, today(), cardDates(card));
 
-  const effectiveView = v => v.estado || (v.q && v.q.trim() ? 'todos' : 'publicados');
+  const effectiveView = catalogueRules.view;
   // Conmutador «Incluir próximamente» (20/12): encendido con todos o próximos; al pulsarlo alterna publicados ↔ todos.
   const isToggle = a => a.hasAttribute('data-catalogue-toggle'), toggleOn = view => view === 'todos' || view === 'proximos';
   const viewTarget = (a, view) => isToggle(a) ? (toggleOn(view) ? 'publicados' : 'todos') : a.dataset.catalogueView;
   const markView = (a, view) => { if (isToggle(a)) a.setAttribute('aria-checked', String(toggleOn(view))); else if (a.dataset.catalogueView === view) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); };
-  const estadoOk = (card, v) => { const view = effectiveView(v); return view === 'todos' || (view === 'novedades' ? isFresh(card) : view === 'proximos' ? hasUpcoming(card) : hasReleased(card)); };
+  const estadoOk = (card, v) => catalogueRules.viewOk(effectiveView(v), () => hasReleased(card), () => hasUpcoming(card), () => isFresh(card));
 
   const freshDate = card => (card.dataset.dates === undefined ? [card.dataset.published || ''] : cardDates(card)).filter(inWeek).sort().pop() || '';
   const cardFormats = card => { const m = memoFor(card); return m.formats || (m.formats = new Set([...(card.dataset.formats || '').split(' '), ...offersFor(card.dataset.bookId).map(o => o.formato)])); };
@@ -755,10 +803,9 @@ const readingOffers = (() => {
   const pruneOffers = readingOffers.prune;
   const matchingOffers = (card, v) => [...offersFor(card.dataset.bookId).map(o => ({formato: o.formato, pct: discount(o)})), ...formatDiscounts(card)].filter(o => (!priceFormats(v).length || priceFormats(v).includes(o.formato)) && (!v.descuento || o.pct >= Number(v.descuento)));
 
-  const released = (lower) => !lower || lower <= today();
   const ratingOk = (card, v) => { if (!v.valoracion) return true; const r = ratingFor(card.dataset.bookId)?.puntuacion; return r != null && (v.valoracion === 'menos-3' ? r < 3 : r >= Number(v.valoracion)); };
 
-  const formatPrices = card => new Map((card.dataset.formatPrices || '').split(' ').filter(Boolean).map(x => x.split(':')).map(([f, c]) => [f, Number(c)]));
+  const formatPrices = card => catalogueRules.formatPrices(card.dataset);
 
   const priceFormats = v => v.precio_formato ? [v.precio_formato] : pick(v.formato);
   const priceOf = (card, formats) => { const prices = [...formatPrices(card)].filter(([f]) => !formats.length || formats.includes(f)).map(([, c]) => c); return prices.length ? Math.min(...prices) : null; };
@@ -827,7 +874,7 @@ const readingOffers = (() => {
   // Texto sin signos: se calcula solo si la búsqueda lo necesita.
   const compactOf = card => card.compact ?? (card.compact = searchOf(card).replace(/[^\p{L}\p{N}]+/gu, ''));
   const queryOf = v => { const q = v.q || ''; if (q !== lastQuery) { lastQuery = q; lastNormalized = searchQuery(q).split(' ').map(term => [term, compact(term)]); } return lastNormalized; };
-  const boundsOf = card => { const m = memoFor(card); if (m.lower == null) { const published = card.dataset.published, month = card.dataset.publishedMonth, year = card.dataset.year; m.lower = published || (month ? month + '-01' : year ? year + '-01-01' : ''); m.upper = published || (month ? new Date(Date.UTC(Number(month.slice(0, 4)), Number(month.slice(5)), 0)).toISOString().slice(0, 10) : year ? year + '-12-31' : ''); } return m; };
+  const boundsOf = card => { const m = memoFor(card); if (m.lower == null) { const b = catalogueRules.bounds(card.dataset); m.lower = b.lower; m.upper = b.upper; } return m; };
   const lowerOf = card => boundsOf(card).lower;
   const rangeOf = card => { const pages = Number(card.dataset.pages); return !pages ? '' : pages < 200 ? 'breve' : pages < 400 ? 'media' : pages < 600 ? 'larga' : 'muy-larga'; };
 
@@ -835,13 +882,12 @@ const readingOffers = (() => {
     ? queryOf(v).every(([term, flat]) => fuzzyTerm(card, term) || (flat && compactOf(card).includes(flat)))
     : queryOf(v).every(([term, flat]) => searchOf(card).includes(term) || (flat && compactOf(card).includes(flat)));
   // Sin portada real (portada provisional) no sale en el listado salvo al buscar por texto: la ficha sigue y vuelve sola al llegar la portada.
-  const baseMatch = (card, v) => (card.dataset.noCover === undefined || Boolean(v.q)) && textMatch(card, v) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
+  const baseMatch = (card, v) => catalogueRules.coverOk(card.dataset, v) && textMatch(card, v) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
   // Rutas de Amazon: un libro casa si alguna de sus rutas cumple a la vez todo lo marcado en tipo, género, subgénero y
   // grupo. Así las opciones dependen unas de otras en los dos sentidos (Cocina → sus géneros; Acampada → sus tipos).
-  const cardRoutes = card => { const m = memoFor(card); return m.routes || (m.routes = (card.dataset.rutas || '').split(' ').filter(Boolean).map(i => routeTable[Number(i)]).filter(Boolean)); };
-  const routeOk = (r, v, without) => ROUTE_FACETS.every(k => { if (k === without) return true; const c = pick(v[k]); return !c.length || c.some(x => r[k].includes(x)); });
-  const routesMatch = (card, v) => !ROUTE_FACETS.some(k => pick(v[k]).length) || cardRoutes(card).some(r => routeOk(r, v));
-  const routeValues = (card, v, k) => { const out = new Set(); for (const r of cardRoutes(card)) if (routeOk(r, v, k)) for (const x of r[k]) out.add(x); return out; };
+  const cardRoutes = card => { const m = memoFor(card); return m.routes || (m.routes = catalogueRules.routesOf(card.dataset, routeTable)); };
+  const routesMatch = (card, v) => catalogueRules.routesMatch(cardRoutes(card), v, ROUTE_FACETS);
+  const routeValues = (card, v, k) => catalogueRules.routeValues(cardRoutes(card), v, ROUTE_FACETS, k);
   const facetMatch = (card, v, k) => {
     const chosen = pick(v[k]);
     if (!chosen.length) return true;
@@ -1019,7 +1065,7 @@ const readingOffers = (() => {
       if (near.some(card => relevance(card, queryOf(v), [], true) > 0)) hits = near; else fuzzyQuery = null;
     }
     // Orden por precio de un formato: solo los libros con precio real en ese formato (no «Prueba gratis» ni sin precio).
-    if (/^precio_/.test(v.orden || '')) { const priced = [v.orden.slice(7)]; hits = hits.filter(card => priceOf(card, priced) != null); }
+    if (catalogueRules.priceSortFormat(v)) hits = hits.filter(card => catalogueRules.pricedForSort(card.dataset, v));
     // Con texto buscado y el orden por defecto, primero lo más pertinente; el orden elegido a mano se respeta.
     const terms = v.q ? queryOf(v) : [], byRelevance = terms.length && (!v.orden || v.orden === sortField?.options[0]?.value);
     const rawWords = byRelevance ? v.q.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).filter(Boolean) : [];

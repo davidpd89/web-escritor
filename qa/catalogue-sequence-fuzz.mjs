@@ -19,7 +19,10 @@ async function check(page,label){
     const root=document.querySelector('[data-reading-catalogue]');
     const hash=new URLSearchParams(location.hash.slice(1));
     const boxes=[...root.querySelectorAll('input[data-facet]')].filter(b=>b.checked).map(b=>`${b.dataset.facet}=${b.value}`).sort();
-    const fromHash=[...hash.entries()].filter(([k])=>['grupo','genero','edad','formato'].includes(k)).map(([k,v])=>`${k}=${v}`).sort();
+    // Todas las facetas que hay en la página, también las de rutas de Amazon (tipo, gen, sub, grande): con una lista fija
+    // de cuatro, «tipo=…» marcada contaba como casilla sin hash (rojo del 20 al 23/12).
+    const keys=new Set([...root.querySelectorAll('input[data-facet]')].map(b=>b.dataset.facet));
+    const fromHash=[...hash.entries()].filter(([k])=>keys.has(k)).map(([k,v])=>`${k}=${v}`).sort();
     const cards=[...root.querySelectorAll('.catalogue-card')].filter(c=>!c.hidden&&c.offsetParent!==null).length;
     const text=root.querySelector('[data-catalogue-count]').textContent;
     const total=Number((text.match(/^([\d.]+)/)||[])[1]?.replace(/\./g,'')||0), pg=(root.querySelector('[data-catalogue-pagination] .catalogue-pagination__position')?.textContent||'').match(/Página (\d+) de (\d+)/);

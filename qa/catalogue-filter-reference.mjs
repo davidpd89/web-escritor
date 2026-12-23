@@ -12,6 +12,9 @@
 //   ctx: { today: 'AAAA-MM-DD', offersChecked: 'AAAA-MM-DD' (último barrido), offersFor(id) → [{formato, pct}], ratingFor(id) → nota|null, rankFor(id) → puesto|null }
 //        Sin mercado (la QA lo vacía), los tres devuelven vacío.
 
+// Vista por defecto, portada provisional, grupos y orden por precio: las reglas de la web, no una copia (23/12).
+import {reglas} from './lib/reglas-catalogo.mjs';
+
 export const FACETS = ['grupo', 'genero', 'edad', 'formato'];
 const OFFER_MAX_DAYS = 3;
 
@@ -41,7 +44,6 @@ export function filtrar(libros, consulta, ctx = {}) {
   const cats = b => b.categories.split(' ');
   const formatsOf = b => new Set([...(b.formats || '').split(' '), ...offersFor(b.bookId).map(o => o.formato)]);
   const matchingOffers = b => [...offersFor(b.bookId), ...formatDiscounts(b)].filter(o => (!priceFormats().length || priceFormats().includes(o.formato)) && (!v.descuento || o.pct >= Number(v.descuento)));
-  const released = lower => !lower || lower <= today;
   const ratingOk = b => { if (!v.valoracion) return true; const r = ratingFor(b.bookId); return r != null && (v.valoracion === 'menos-3' ? r < 3 : r >= Number(v.valoracion)); };
   const formatPrices = b => new Map((b.formatPrices || '').split(' ').filter(Boolean).map(x => x.split(':')).map(([f, c]) => [f, Number(c)]));
   const priceFormats = () => v.precio_formato ? [v.precio_formato] : pick(v.formato);
@@ -51,13 +53,7 @@ export function filtrar(libros, consulta, ctx = {}) {
     const min = v.precio_min ? Math.round(Number(v.precio_min) * 100) : 0, max = v.precio_max ? Math.round(Number(v.precio_max) * 100) : Infinity, formats = priceFormats();
     return [...formatPrices(b)].some(([f, c]) => (!formats.length || formats.includes(f)) && c >= min && c <= max);
   };
-  const bounds = b => {
-    const published = b.published, month = b.publishedMonth, year = b.year;
-    return {
-      lower: published || (month ? month + '-01' : year ? year + '-01-01' : ''),
-      upper: published || (month ? new Date(Date.UTC(Number(month.slice(0, 4)), Number(month.slice(5)), 0)).toISOString().slice(0, 10) : year ? year + '-12-31' : ''),
-    };
-  };
+  const bounds = reglas.bounds;
   const rangeOf = b => { const pages = Number(b.pages); return !pages ? '' : pages < 200 ? 'breve' : pages < 400 ? 'media' : pages < 600 ? 'larga' : 'muy-larga'; };
   // Sin puntos, espacios, guiones ni apóstrofos: «JK» encuentra «J.K. Rowling» (#2121).
   const compact = s => normalize(s).replace(/[^\p{L}\p{N}]+/gu, '');
@@ -103,14 +99,13 @@ export function filtrar(libros, consulta, ctx = {}) {
   const termOk = (b, term) => (fuzzy ? fuzzyTerm(b, term) : searchOf(b).includes(term)) || (compact(term) && compact(searchOf(b)).includes(compact(term)));
   const baseMatch = b => {
     const {lower, upper} = bounds(b);
-    // Portada provisional (data-no-cover): fuera del listado salvo al buscar por texto (#2582, David 20/12).
-    return (b.noCover === undefined || Boolean(v.q)) && terms.every(term => termOk(b, term)) && (v.estado === 'todos' || (!v.estado && v.q) || (v.estado === 'novedades' ? inWeek(b.published) : v.estado === 'proximos' ? !released(lower) : released(lower))) && (!v.paginas || v.paginas === rangeOf(b)) && (!v.novedad || isNew(b.published, v.novedad)) && (!v.desde || (upper && upper >= v.desde)) && (!v.hasta || (lower && lower <= v.hasta)) && ratingOk(b) && priceOk(b) && (!v.descuento || matchingOffers(b).length > 0);
+    return reglas.coverOk(b, v) && terms.every(term => termOk(b, term)) && reglas.inView(b, v, today) && (!v.paginas || v.paginas === rangeOf(b)) && (!v.novedad || isNew(b.published, v.novedad)) && (!v.desde || (upper && upper >= v.desde)) && (!v.hasta || (lower && lower <= v.hasta)) && ratingOk(b) && priceOk(b) && (!v.descuento || matchingOffers(b).length > 0);
   };
-  const facetValues = (b, k) => k === 'formato' ? formatsOf(b) : new Set(k === 'grupo' ? [b.group] : cats(b));
+  const facetValues = (b, k) => k === 'formato' ? formatsOf(b) : new Set(k === 'grupo' ? reglas.groups(b) : cats(b));
   const facetMatch = (b, k) => {
     const chosen = pick(v[k]);
     if (!chosen.length) return true;
-    if (k === 'grupo') return chosen.includes(b.group);
+    if (k === 'grupo') return chosen.some(x => reglas.groups(b).includes(x));
     if (k === 'formato') { const formats = formatsOf(b); return chosen.some(x => formats.has(x)); }
     const c = cats(b); return chosen.some(x => c.includes(x));
   };
@@ -158,6 +153,8 @@ export function filtrar(libros, consulta, ctx = {}) {
   if (!found.length && v.q && terms.some(term => term.length >= 4)) { fuzzy = true; run(); if (!found.length) { fuzzy = false; run(); } }
   // Lo exacto solo casa pegando palabras (ninguna palabra puntúa): mandan las erratas si traen una palabra parecida de verdad.
   else if (v.q && terms.some(term => term.length >= 4) && terms.some(term => /\p{L}/u.test(term)) && !found.some(b => relevance(b) > 0)) { fuzzy = true; run(); if (!found.some(b => relevance(b) > 0)) { fuzzy = false; run(); } }
+  // Orden por precio de un formato: solo los libros con precio en ese formato (#2617); las casillas cuentan sin este corte.
+  if (reglas.priceSortFormat(v)) found = found.filter(b => reglas.pricedForSort(b, v));
   const byRelevance = Boolean(v.q) && orden === 'editorial';
   const score = byRelevance ? new Map(found.map(b => [b, relevance(b)])) : null;
   // Mismo desempate que el motor (assets/reading-catalogue.js, #2238): ante un empate, los libros con portada real antes que los de
