@@ -847,8 +847,16 @@ def synopsis_paragraphs(b):
     """Sinopsis entera para la ficha; el extracto breve si la fuente aún no se ha releído.
     Sin titulares en mayúsculas ni citas de prensa pegados al texto (ficha, tarjeta y meta)."""
     if b.get('sinopsis_tipo') != 'resumen_propio' and b.get('sinopsis_completa'):
-        return [strip_shouting(' '.join(decode_text_entities(p).split())) for p in b['sinopsis_completa'].split('\n\n') if p.strip()]
+        return [_clean_paragraph(p) for p in b['sinopsis_completa'].split('\n\n') if p.strip()]
     return [synopsis(b)]
+
+
+@functools.lru_cache(maxsize=1 << 16)
+def _clean_paragraph(text):
+    """Un párrafo de sinopsis limpio. Función pura del texto: el mismo libro se pinta en el catálogo, su género, su
+    sello, su autor y su ficha, y la limpieza (strip_shouting) era la mitad del coste de cada tarjeta (23/12: con la
+    ficha de autor en book_card son unas 15.000 tarjetas más por build)."""
+    return strip_shouting(' '.join(decode_text_entities(text).split()))
 
 
 def cut(text, limit):
@@ -3046,14 +3054,19 @@ def card_attrs(pairs):
     return 'data-catalogue-book' + ''.join(f' {k}' if v is None else f' {k}="{esc(v)}"' for k, v in pairs)
 
 
+def catalogue_order(books):
+    """Orden del catálogo: del más reciente al más antiguo y, dentro de cada día, los libros con portada real antes que
+    los de portada provisional (sin imagen de Amazon). La ficha de autor lo usa también (23/12): mismo orden que el catálogo."""
+    return sorted(books, key=lambda b: (b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial') or str(b.get('anio_publicacion', '')), not portada_provisional.es_provisional(b), b['titulo'].casefold()), reverse=True)
+
+
 def hub_context(data, books):
     """Lo que no depende de la página: orden, ancla, versión y grupos de todo el catálogo.
 
     Se calculaba en cada página y con 181 páginas el coste era cuadrático (03/12: 27 min en la puerta).
     render_hub_pages lo calcula una vez para todas.
     """
-    # Dentro de cada día, los libros con portada real salen antes que los de portada provisional (sin imagen de Amazon).
-    books = sorted(books, key=lambda b: (b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial') or str(b.get('anio_publicacion', '')), not portada_provisional.es_provisional(b), b['titulo'].casefold()), reverse=True)
+    books = catalogue_order(books)
     # Lo que no sale en la vista por defecto (próximos, sin portada real, grupos aparte) va detrás: así el HTML ya
     # coincide con la vista cargada y el primer filtrado del JS no mueve la página (CLS); sin JS siguen todas las fichas.
     anchor = data_anchor(books)
@@ -4291,7 +4304,7 @@ def author_atlas_places(a):
 
 
 def render_author(a,data,books,template,all_authors=(),anchor=None):
-    selected=_newest_first([b for b in books if a['nombre'] in b['autores']])
+    selected=catalogue_order([b for b in books if a['nombre'] in b['autores']])
     canonical=SITE+author_url(a)
     anchor=anchor or data_anchor(books)
     topics={c['id']:c for b in selected for c in categories(data,b) if c['tipo'] in {'genero','tematica'}}
@@ -4326,17 +4339,11 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     upcoming=sorted((b for b in selected if today and release_lower_bound(b)>today),key=lambda b:(release_lower_bound(b),b['titulo']))
     upcoming_ids={b['id'] for b in upcoming}
     released=[b for b in selected if b['id'] not in upcoming_ids]
-    groups=group_editions(released)
-    items=''
-    for b,others in groups:
-        metadata=' · '.join(v for v in (edition_date_html(b),esc(b.get('editorial') or ''),etiqueta_paginas(b['numero_paginas']) if b.get('numero_paginas') else '') if v)
-        more=('<p>Otras ediciones: '+', '.join('<a href="'+url(o)+'">'+esc(' · '.join(str(v) for v in (o.get('editorial'),publication_date_label(o)) if v) or o['titulo'])+'</a>' for o in others)+'</p>') if others else ''
-        items+=list_book(b, anchor, metadata, more)
-    coming=''
-    for b in upcoming:
-        metadata=' · '.join(v for v in ('Salida prevista: '+edition_date_html(b),esc(b.get('editorial') or '')) if v)
-        coming+=list_book(b, anchor, metadata, upcoming=True)
-    upcoming_html=('<section aria-labelledby="author-upcoming"><h2 id="author-upcoming">Próximas ediciones</h2><p>Por fecha de salida prevista, de la más cercana a la más lejana.</p><ul class="catalogue-author-books">'+coming+'</ul></section>') if coming else ''
+    # 23/12 (David, «autores homogéneos con catálogo»): la misma tarjeta (book_card) y la misma rejilla que el catálogo
+    # y las fichas de sello, una por edición como en el catálogo; antes, una lista propia (list_book) con «Otras ediciones».
+    items=card_grid(released,data,anchor) if released else ''
+    coming=card_grid(upcoming,data,anchor) if upcoming else ''
+    upcoming_html=('<section aria-labelledby="author-upcoming"><h2 id="author-upcoming">Próximas ediciones</h2><p>Por fecha de salida prevista, de la más cercana a la más lejana.</p>'+coming+'</section>') if coming else ''
     works=len(group_editions(selected))
     count_text=(str(count)+(' libro' if count==1 else ' libros')+' en el catálogo') if works==count else (str(count)+' ediciones · '+str(works)+(' obra' if works==1 else ' obras'))
     count_anchor='#author-books' if items else ('#author-upcoming' if coming else '')
@@ -4363,7 +4370,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
           '<header class="catalogue-author-hero'+(' catalogue-author-hero--photo' if photo else '')+'">'+photo+'<div><p class="eyebrow">Autores · Libros recomendados</p><h1>'+esc(a['nombre'])+'</h1>'
           +('<p class="catalogue-author-life">'+esc(life)+'</p>' if life else '')+'<p class="catalogue-author-count">'+count_html+breakdown_html+'</p>'+release_milestones(selected,anchor)+('<ul class="catalogue-tags catalogue-tags--compact">'+chips+'</ul>' if chips else '')
           +'<p>'+esc(bio)+'</p>'+biography_source+links+cta+'</div></header>'+toc+before
-          +upcoming_html+('<section aria-labelledby="author-books"><h2 id="author-books">Libros de '+esc(a['nombre'])+'</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p><ul class="catalogue-author-books">'+items+'</ul></section>' if items else '')
+          +upcoming_html+('<section aria-labelledby="author-books"><h2 id="author-books">Libros de '+esc(a['nombre'])+'</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p>'+items+'</section>' if items else '')
           +after+(author_atlas_places(a) if person_like else '')+context+editorial_signals(selected=selected)+faq_html+'<div class="catalogue-end"><a class="text-action" href="'+AUTHORS_BASE+'">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'
           +(('<p class="catalogue-source"><a href="'+PHOTO_CREDITS_URL+'#'+esc(a['slug'])+'">Créditos de la foto</a></p>') if photo and a.get('foto') else '')+'</main>')
     person={'@type':'Person' if person_like else 'Organization','@id':canonical+'#person','name':a['nombre'],'url':canonical,'description':bio}
@@ -4468,7 +4475,7 @@ def _breadcrumb_schema(trail):
 
 
 def card_grid(selected, data, anchor):
-    """Rejilla de tarjetas del catálogo (book_card) para una ficha de sello: mismo marcado y CSS que el catálogo.
+    """Rejilla de tarjetas del catálogo (book_card) para una ficha de sello o de autor: mismo marcado y CSS que el catálogo.
     Sin data-reading-catalogue en la página, el JS de filtros no la toca; data-pagefind-ignore la deja fuera de los
     extractos de búsqueda como la lista anterior (ul.catalogue-author-books), para que el sello no se busque por sinopsis."""
     return ('<ul class="catalogue-grid" data-pagefind-ignore>'

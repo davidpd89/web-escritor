@@ -1,0 +1,109 @@
+"""Fichas de autor iguales que el catálogo y fotos de Wikidata con más pruebas de identidad (23/12, «autores homogéneos»).
+
+La ficha de autor pintaba su propia lista (list_book, ul.catalogue-author-books): sin precio por formato, valoración,
+géneros, sinopsis, insignias ni botón de compartir. Ahora usa la misma tarjeta (book_card) y el mismo orden que el
+catálogo. Y la búsqueda de foto prueba también el título sin el ruido de edición («nº 05», «Edición especial»).
+Datos sintéticos: ningún libro ni autor real.
+"""
+import datetime as dt
+import importlib.util
+import inspect
+import sys
+import unittest
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+spec = importlib.util.spec_from_file_location('builder_autores_homogeneos', ROOT / 'scripts/build-reading-catalogue.py')
+builder = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(builder)
+spec_e = importlib.util.spec_from_file_location('enrich_autores_homogeneos', ROOT / 'scripts/enrich-reading-authors.py')
+enrich = importlib.util.module_from_spec(spec_e)
+spec_e.loader.exec_module(enrich)
+spec_a = importlib.util.spec_from_file_location('auditar_autores_homogeneos', ROOT / 'scripts/auditar_fichas_autor.py')
+auditar = importlib.util.module_from_spec(spec_a)
+spec_a.loader.exec_module(auditar)
+
+AUTORA = {'slug': 'autora-sur', 'nombre': 'Autora Sur', 'tipo': 'bibliografico', 'descripcion': 'Autora de prueba.'}
+
+
+def libro(i, fecha, **extra):
+    return {'id': f'l{i}', 'slug': f'libro-{i}', 'titulo': f'Libro {i}', 'autores': ['Autora Sur'], 'editorial': 'Sello Sur',
+            'fecha_publicacion': fecha, 'fecha_actualizacion': '2026-12-01', 'portada_local': f'/assets/portadas/libro-{i}.webp',
+            'portada_ancho': 320, 'portada_alto': 480, 'descripcion_breve': f'Sinopsis del libro {i}.', **extra}
+
+
+class FichaAutorComoCatalogoTest(unittest.TestCase):
+    def setUp(self):
+        self.template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
+        self.data = {'categorias': [], 'libros': [], 'libro_categorias': []}
+        builder.index_categories(self.data)
+        for patch in (mock.patch.dict(builder.AUTHOR_TEXTS, {}, clear=True), mock.patch.object(builder, 'image', return_value='')):
+            patch.start()
+            self.addCleanup(patch.stop)
+        # Dos ediciones del mismo título y un próximo: antes, la segunda edición iba en «Otras ediciones» sin tarjeta.
+        self.books = [libro(1, '2024-03-01'), libro(2, '2025-06-01'), libro(3, '2025-06-01', titulo='Libro 2 (Edición especial)'),
+                      libro(4, '2099-01-01')]
+
+    def page(self):
+        return builder.render_author(AUTORA, self.data, self.books, self.template, [AUTORA], '2026-12-23')
+
+    def test_cada_edicion_publicada_es_la_tarjeta_del_catalogo_en_su_orden(self):
+        page = self.page()
+        publicados = builder.catalogue_order([b for b in self.books if b['id'] != 'l4'])
+        cards = [builder.book_card(b, builder.categories(self.data, b), '2026-12-23', i > 1) for i, b in enumerate(publicados)]
+        for card in cards:
+            self.assertIn(card, page)
+        self.assertEqual([page.index(c) for c in cards], sorted(page.index(c) for c in cards))
+        self.assertIn(builder.book_card(self.books[3], [], '2026-12-23', False), page)  # el próximo, en su sección
+        self.assertEqual(page.count('data-card="libro"'), 4)
+
+    def test_sin_la_lista_propia(self):
+        page = self.page()
+        for viejo in ('catalogue-list-book', 'catalogue-list-ficha', '<ul class="catalogue-author-books">', 'Otras ediciones'):
+            self.assertNotIn(viejo, page)
+        self.assertIn('<ul class="catalogue-grid" data-pagefind-ignore>', page)
+
+    def test_un_solo_componente_y_el_mismo_orden(self):
+        self.assertIn('card_grid(', inspect.getsource(builder.render_author))
+        self.assertNotIn('list_book(', inspect.getsource(builder.render_author))
+        self.assertIn('catalogue_order(', inspect.getsource(builder.hub_context))
+        self.assertIn('catalogue_order(', inspect.getsource(builder.render_author))
+
+    def test_el_auditor_lee_la_rejilla(self):
+        facts = auditar.page_facts(self.page())
+        # Primero «Próximas ediciones» y después los publicados, como en la página.
+        self.assertEqual(facts.book_links, [builder.url(b) for b in [self.books[3], *builder.catalogue_order(self.books[:3])]])
+        self.assertEqual(facts.dates, sorted(facts.dates, reverse=True))
+
+
+class ClavesDeTituloTest(unittest.TestCase):
+    def test_sin_ruido_de_edicion_se_anade_la_clave_limpia(self):
+        casos = {'Saga del Faro nº 05': 'saga del faro', 'El jardín de cobre. Volumen II': 'el jardin de cobre',
+                 'Mareas de sal. Edición especial': 'mareas de sal', 'Canción del páramo 3': 'cancion del paramo',
+                 'Cuentos del faro (2.ª edición)': 'cuentos del faro', 'Estrella menor nº 04/07': 'estrella menor'}
+        for titulo, limpia in casos.items():
+            with self.subTest(titulo=titulo):
+                self.assertIn(limpia, enrich.title_keys([titulo]))
+
+    def test_la_clave_original_se_conserva_y_lo_corto_no_vale(self):
+        self.assertIn('ciudad 451', enrich.title_keys(['Ciudad 451']))
+        self.assertEqual(enrich.title_keys(['Mar 2']), set())  # «mar» no prueba nada
+
+    def test_una_mencion_del_titulo_limpio_prueba_la_identidad(self):
+        entity = {'id': 'Q1', 'sitelinks': {'eswiki': {'title': 'Autora Sur'}}}
+        texto = lambda lang, article, keys: 'saga del faro' in keys  # noqa: E731 - su artículo cita «Saga del faro»
+        with mock.patch.object(enrich, 'mentions', side_effect=texto), mock.patch.object(enrich, 'works', return_value=set()):
+            self.assertTrue(enrich.same_person(entity, ['Saga del Faro nº 05']))
+            self.assertFalse(enrich.same_person(entity, ['Otra historia distinta nº 05']))
+
+    def test_los_ya_buscados_se_vuelven_a_mirar(self):
+        autor = {'slug': 'autora-sur', 'nombre': 'Autora Sur'}
+        viejo = {'qid': 'Q1', 'ids': [], 'descripcion': enrich.DESCRIPCION, 'fotos': enrich.PHOTO_SEARCH - 1}
+        self.assertTrue(enrich.unfinished(autor, viejo, True, dt.date(2026, 12, 23)))
+        self.assertFalse(enrich.unfinished(autor, {**viejo, 'fotos': enrich.PHOTO_SEARCH}, True, dt.date(2026, 12, 23)))
+
+
+if __name__ == '__main__':
+    unittest.main()

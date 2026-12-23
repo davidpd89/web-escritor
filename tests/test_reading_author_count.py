@@ -32,11 +32,11 @@ class AuthorCountTest(unittest.TestCase):
             self.assertTrue(found, a['nombre'])
             self.assertLess(html.index('</h1>'), found.start(), a['nombre'])
             self.assertLess(found.start(), html.index('id="' + found.group(1) + '"'), a['nombre'])
-            # Mismo recuento (ediciones) que el resumen de «Su obra en este catálogo»; la lista agrupa otras ediciones.
+            # Mismo recuento (ediciones) que el resumen de «Su obra en este catálogo».
             self.assertIn(': ' + found.group(2) + (' libro disponible' if found.group(2) == '1' else ' libros disponibles'), html)
 
-            # Las ediciones agrupadas en «Otras ediciones» no llevan botón: basta con que salga alguno de los precios.
-            prices = [' · ' + builder.money(o['precio_centimos']) + '</span> en Amazon <span aria-hidden="true">↗</span>' for b in books
+            # 23/12: cada edición es una tarjeta del catálogo y su precio sale en la caja de formatos.
+            prices = ['<strong>' + builder.money(o['precio_centimos']) for b in books
                       if a['nombre'] in b['autores'] and (o := builder.main_offer(b, builder.data_anchor(books)))]
             if prices:
                 self.assertTrue(any(p in html for p in prices), a['nombre'])
