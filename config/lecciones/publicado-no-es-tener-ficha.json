@@ -1,11 +1,12 @@
 {
   "id": "publicado-no-es-tener-ficha",
   "clase": "catalogo",
-  "invariante": "Los contratos contaban «publicado» como «tiene ficha»: libros publicados solo con portada provisional salían en listados, calendario, bot y Telegram sin ficha real. Arreglo permanente: una regla única, portada_provisional.en_la_web (y enLaWeb en JS); own_pages solo recibe lo que está en la web. PR: #2703.",
+  "invariante": "Los contratos contaban «publicado» como «tiene ficha»: libros publicados solo con portada provisional salían en listados, calendario, bot y Telegram sin ficha real. Arreglo permanente: una regla única, portada_provisional.en_la_web, repetida en JS como enLaWeb (qa/lib/reading-catalogue.mjs) para los QA de navegador; own_pages solo recibe lo que está en la web. Si se separan, el QA espera fichas que no se generan (26032 !== 28156 en el humo, 23/12). PR: #2703 (fusionada 23/12).",
   "control": [
     "scripts/portada_provisional.py",
-    "tests/test_portada_provisional.py"
+    "tests/test_portada_provisional.py",
+    "qa/lib/reading-catalogue.mjs",
+    "tests/test_portada_provisional_paridad_js.py"
   ],
-  "estado": "revision-manual",
-  "nota": "#2703 sigue abierta: en_la_web aún no está en main. Pasar a automatica cuando se fusione y haya un test que obligue a usar la regla única."
+  "estado": "automatica"
 }
