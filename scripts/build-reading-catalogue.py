@@ -3169,14 +3169,37 @@ def check_panel_facets(facets, routes_on):
         raise RuntimeError('El panel de filtros se queda sin ' + ', '.join(missing) + ': tienen que verse, no solo la cascada')
 
 
+def top_row_groups(grandes):
+    """Los 8 grupos fijos de arriba (maqueta 4, David 23/12): [(nombre, [tipos])] en el orden de
+    `fila_arriba` de config/generos-jerarquia.json, solo con los tipos que hay en los datos. Un tipo que la
+    configuración no ponga en ningún grupo sale como grupo propio al final: ningún libro se queda sin botón."""
+    known = [s for s, _t in grandes]
+    names = dict(grandes)
+    rows, seen = [], set()
+    for g in generos_jerarquia.cargar().get('fila_arriba') or ():
+        tipos = [t for t in g['tipos'] if t in names and t not in seen]
+        seen.update(tipos)
+        if tipos:
+            rows.append((g['nombre'], tipos))
+    return rows + [(names[s], [s]) for s in known if s not in seen]
+
+
 def route_chips(counts):
-    """Fila de grupos grandes arriba (David, 22/12: «para vagos»), en su orden fijo. Reflejan las casillas ocultas
-    del grupo «grande» del panel; se suman y sin ninguna sale todo."""
+    """Fila de grupos arriba (David, 22/12: «para vagos»; maqueta 4, 23/12: 8 grupos fijos). Cada botón marca el
+    primer tipo de su grupo (la casilla oculta del grupo «grande» del panel); los demás tipos del grupo (Poesía y
+    Teatro en Novela) van en `data-route-siblings` y la cascada los ofrece como hijos del grupo."""
     data = amazon_routes()
     if not data:
         return ''
-    items = ''.join(f'<label class="catalogue-show-only__item"><input type="checkbox" value="{esc(s)}" data-show-only data-facet-for="grande" disabled><span>{esc(t)}</span></label>'
-                    for s, t in data['names']['grande'] if counts is None or counts.get(('grande', s), 0))
+    has = lambda s: counts is None or counts.get(('grande', s), 0)
+    items = ''
+    for name, tipos in top_row_groups(data['names']['grande']):
+        live = [t for t in tipos if has(t)]
+        if not live:
+            continue
+        siblings = f' data-route-siblings="{esc(" ".join(live[1:]))}"' if len(live) > 1 else ''
+        items += (f'<label class="catalogue-show-only__item"><input type="checkbox" value="{esc(live[0])}" data-show-only data-facet-for="grande"'
+                  f'{siblings} data-route-group="{esc(name)}" disabled><span>{esc(name)}</span></label>')
     return f'<fieldset class="catalogue-show-only catalogue-show-only--grandes" data-catalogue-show-only><legend class="sr-only">Tipo de libro</legend>{items}</fieldset>' if items else ''
 
 

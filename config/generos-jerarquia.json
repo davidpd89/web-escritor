@@ -2,6 +2,17 @@
   "schema_version": 1,
   "descripcion": "Árbol de géneros del catálogo (David, D6, 23/12/2026): Tipo de libro > Género > Subgénero > Sub-subgénero, a partir del árbol de categorías de amazon.es. Lo aplican scripts/generos_jerarquia.py (amazon_rutas_catalogo.py y build-reading-catalogue.py). ADR 0012.",
   "max_primer_nivel": 12,
+  "fila_arriba_descripcion": "Maqueta 4 aprobada por David el 23/12 (p97): 8 grupos fijos arriba, en este orden. Cada grupo es uno o varios tipos de libro; el primero es el que marca el botón y los demás (Poesía, Teatro) salen como hijos suyos en la cascada, junto a sus géneros. Todo tipo va en un único grupo (0 libros sin grupo).",
+  "fila_arriba": [
+    {"nombre": "Novela", "tipos": ["novela", "poesia", "teatro"]},
+    {"nombre": "Cómic y manga", "tipos": ["comic-y-manga"]},
+    {"nombre": "Infantil y juvenil", "tipos": ["infantil-y-juvenil"]},
+    {"nombre": "Historia y ensayo", "tipos": ["historia-y-ensayo"]},
+    {"nombre": "Salud y crecimiento", "tipos": ["salud-y-crecimiento"]},
+    {"nombre": "Cocina", "tipos": ["cocina"]},
+    {"nombre": "Ocio y viajes", "tipos": ["ocio-y-viajes"]},
+    {"nombre": "Estudio y trabajo", "tipos": ["estudio-y-trabajo"]}
+  ],
   "tipos": [
     {
       "slug": "novela", "nombre": "Novela", "primer_nivel": "grupos",

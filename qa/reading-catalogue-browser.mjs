@@ -192,7 +192,7 @@ try {
     assert(esperados.length >= 3 && esperados.includes('Catálogo'), `menú de sección pre-renderizado incompleto: ${esperados}`);
     assert.deepEqual(await page.locator('.section-context__links a').allInnerTexts(), esperados);
     // Con categorías de Amazon (#2686) se elige en cascada, como en Pasajes (22/12): grupo arriba, el camino en chips
-    // con × y debajo solo los hijos con libros, de más a menos. Un grupo no marca en bloque sus tipos.
+    // con × y debajo solo los hijos con libros, en orden alfabético (maqueta 4). Un grupo no marca en bloque sus tipos.
     if (await page.locator('details[data-facet-group="tipo"][data-route-facet]').count()) {
       // Tipo, Género y Subgénero también en el panel (David, 23/12): las mismas casillas que la cascada, no ocultas.
       for (const k of ['tipo', 'gen', 'sub']) {
@@ -202,15 +202,39 @@ try {
       const refine = page.locator('[data-catalogue-refine-toggle]');
       if (await refine.isVisible() && await refine.getAttribute('aria-expanded') === 'true') await page.keyboard.press('Escape');
       await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine][open]') || !matchMedia('(max-width:900px)').matches);
+      // Maqueta 4 (David, 23/12): como mucho 8 grupos fijos arriba y en su orden (los que tienen libros en la página).
+      const ORDEN_GRUPOS = ['Novela', 'Cómic y manga', 'Infantil y juvenil', 'Historia y ensayo', 'Salud y crecimiento', 'Cocina', 'Ocio y viajes', 'Estudio y trabajo'];
+      const grupos = await page.locator('.catalogue-show-only--grandes label span').allTextContents();
+      assert(grupos.length <= 8 && grupos.every(g => ORDEN_GRUPOS.includes(g)), `Fila de arriba con los 8 grupos fijos: ${grupos.join(', ')}`);
+      assert.deepEqual(grupos, ORDEN_GRUPOS.filter(g => grupos.includes(g)), 'Los grupos de arriba van en su orden fijo');
       const grande = page.locator('.catalogue-show-only--grandes label:not(.is-empty)').first();
+      const grupoElegido = (await grande.locator('span').textContent()).trim();
       await grande.click();
       await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
       assert(await page.locator('.catalogue-show-only--grandes').isHidden(), 'Con un grupo elegido la fila de grupos deja sitio al camino');
       assert.equal(await page.locator('input[data-facet="tipo"]:checked').count(), 0, 'Elegir un grupo no marca sus tipos');
-      const kidCounts = async () => page.locator('.catalogue-cascade__kid small').evaluateAll(xs => xs.map(x => Number(x.textContent.replace(/\D/g, ''))));
+      const kidCounts = async () => page.locator('.catalogue-cascade__kid:not([data-route-sibling]) small').evaluateAll(xs => xs.map(x => Number(x.textContent.replace(/\D/g, ''))));
+      const kidNames = async () => page.locator('.catalogue-cascade__kid:not([data-route-sibling])').evaluateAll(xs => xs.map(x => x.firstChild.textContent.trim()));
       const first = await kidCounts();
       assert(first.length > 0 && first.every(n => n > 0), 'Debajo del grupo hay hijos con libros');
-      assert.deepEqual(first, [...first].sort((x, y) => y - x), 'Los hijos van de más a menos libros');
+      const names = await kidNames();
+      if (await page.locator('.catalogue-cascade__more').count() === 0) {
+        assert.deepEqual(names, [...names].sort((x, y) => x.localeCompare(y, 'es')), 'Los hijos van en orden alfabético (maqueta 4)');
+      }
+      // Novela ofrece también Poesía y Teatro (tipos de su grupo): elegir uno deja el camino Novela › Poesía.
+      const hermano = page.locator('.catalogue-cascade__kid[data-route-sibling]').first();
+      if (await hermano.count()) {
+        const nombre = (await hermano.evaluate(x => x.firstChild.textContent)).trim();
+        await hermano.click();
+        await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 2);
+        const camino = await page.locator('.catalogue-cascade__chip span:first-child').allTextContents();
+        assert.deepEqual(camino, [grupoElegido, nombre], 'El camino de Poesía/Teatro empieza por su grupo');
+        assert(await page.locator('.catalogue-cascade__kid').count() > 0, 'Debajo de Poesía/Teatro salen sus géneros');
+        await page.locator('.catalogue-cascade__chip').first().click();
+        await page.waitForFunction(() => !document.querySelector('.catalogue-cascade__chip'));
+        await grande.click();
+        await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
+      }
       await page.locator('.catalogue-cascade__kid').first().click();
       await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 2);
       assert.equal(await page.locator('[data-catalogue-active] .catalogue-chip').count(), 0, 'El camino no se repite en la barra de filtros activos');
