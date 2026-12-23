@@ -53,7 +53,7 @@ jobs:
       contents: read
       actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     name: content-indexes (${{ matrix.grupo }})
-    needs: plan
+    needs: [plan, esperar]
     if: ${{ !cancelled() && needs.plan.outputs.borrador != 'true' }}
     runs-on: ubuntu-latest
     # ADR 0009 (23/12): QA tras fusionar como lighthouse-ci.yml: en push a main espera en el environment sin ocupar
@@ -109,7 +109,9 @@ jobs:
         with:
           # --check-contents exige pagefind-ui.js y el --check del índice compara pagefind/ (ya no versionado).
           pagefind: ${{ matrix.grupo == 'general' }}
-          esperar-en-pr: 'true'  # check obligatorio: espera a «construir» de la puerta (ADR 0003 fase 2a)
+          # Check obligatorio: espera a «construir» de la puerta (ADR 0003 fase 2a), salvo que el job «esperar» ya se
+          # haya rendido (hay=false): entonces construye sin volver a esperar. Saltado o fallido: espera como antes.
+          esperar-en-pr: ${{ needs.esperar.outputs.hay == 'false' && 'false' || 'true' }}
 
       # 06/12: internal-graph, local-assets, heading-structure y social-cards recorrían cada uno las ~18.700 páginas
       # con su propio HTMLParser (~2 min por paso). Se tokeniza una vez, en paralelo, y cada check reproduce los
@@ -303,14 +305,54 @@ jobs:
         if: matrix.grupo == 'general' && github.event_name != 'pull_request'
         run: python scripts/check-asset-versions.py
 
-  # Mismo nombre de check que antes de repartir los grupos.
-  content-indexes:
-    needs: grupo
-    if: always()
+  # 23/12 (.ci/optimizar-actions-2026-12-23.md): los tres grupos arrancaban a la vez que la puerta y cada uno esperaba
+  # con su runner parado a que «Construir generados» guardase la caché: 1.012 min/día de espera ociosa (186 jobs, p90
+  # 15,7 min) y tres plazas del cupo de 20 por PR. Ahora espera este job solo y los grupos arrancan con la caché ya
+  # guardada (la restauran en segundos). Si se salta o falla, los grupos corren igual (`!cancelled()`) y esperan como
+  # antes; si se rinde (constructor en cola más de PLAZO_COLA_S), construyen sin volver a esperar. Sustituye al
+  # agregador «content-indexes», que no era obligatorio (los obligatorios son los tres grupos).
+  esperar:
+    name: Esperar a la construcción de la puerta
+    needs: plan
+    if: >-
+      ${{ !cancelled() && github.event_name == 'pull_request' && needs.plan.outputs.borrador != 'true'
+      && needs.plan.outputs.grupos != '[]' }}
+    permissions:
+      contents: read
+      actions: read
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 40
+    outputs:
+      hay: ${{ steps.esperar.outputs.hay }}
+    defaults:
+      run:
+        shell: bash
     steps:
-      - name: Todos los grupos en verde
+      - uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - id: estado
+        run: python3 scripts/materializar_generados.py --versionado
+      # Misma clave que la acción «materializar» (tests/test_content_index_grupos.py compara el prefijo).
+      - id: huella
+        if: steps.estado.outputs.versionado != 'true'
+        run: python3 scripts/materializar_generados.py --huella
+      - id: esperar
+        if: steps.estado.outputs.versionado != 'true'
         env:
-          RESULTADO: ${{ needs.grupo.result }}
-        run: test "$RESULTADO" = success
+          GH_TOKEN: ${{ github.token }}
+          CLAVE: generados-v4-${{ steps.huella.outputs.huella }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+          PRODUCTOR: required-merge-gate.yml
+          REF: refs/pull/${{ github.event.pull_request.number }}/merge
+          # Un runner parado aquí ahorra tres builds de 8-15 min: puede esperar al constructor en cola más que los 4
+          # min por defecto de cada grupo.
+          PLAZO_COLA_S: '600'
+        run: python3 scripts/esperar_cache_main.py

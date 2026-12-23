@@ -1,0 +1,10 @@
+{
+  "id": "git-de-red-sin-plazo",
+  "clase": "ci",
+  "invariante": "Un git de red (fetch, push, pull, ls-remote, clone) sin plazo deja procesos huérfanos colgados durante horas (fetch colgados en catalogo_estado, 22/12). Arreglo permanente: todo git de red pasa por proceso.red (timeout, mata el árbol y devuelve returncode 124) y una guarda AST sobre scripts/** lo exige; en tests, mock en proceso.red. PR: #2715.",
+  "control": [
+    "scripts/ci/proceso.py",
+    "tests/test_git_red_con_plazo.py"
+  ],
+  "estado": "automatica"
+}
