@@ -53,6 +53,17 @@ def contextos(nombre: str) -> list[re.Pattern]:
     return out
 
 
+def qa_tras_desplegar() -> dict:
+    """Inventario de config/qa-main.json (ADR 0004, corte 23/12): la QA de main que lanza main-qa tras desplegar."""
+    ruta = ROOT / 'config' / 'qa-main.json'
+    return json.loads(ruta.read_text(encoding='utf-8'))['workflows'] if ruta.exists() else {}
+
+
+def lanzada_tras_desplegar(nombre: str) -> bool:
+    orq = disparadores(workflow('main-qa.yml'))
+    return nombre in qa_tras_desplegar() and 'Deploy Pages' in str((orq.get('workflow_run') or {}).get('workflows'))
+
+
 def da_contexto(nombre: str, contexto: str) -> bool:
     return any(p.match(contexto) for p in contextos(nombre))
 
@@ -147,8 +158,14 @@ class ArquitecturaDeCI(unittest.TestCase):
             with self.subTest(nombre):
                 datos = workflow(nombre)
                 on = disparadores(datos)
-                self.assertIn('push', on, 'sin push a main no corre tras fusionar')
-                self.assertEqual((on['push'] or {}).get('branches'), ['main'])
+                if 'push' in on:
+                    # Estado (1): corre con cada push a main (compite por los runners con el despliegue).
+                    self.assertEqual((on['push'] or {}).get('branches'), ['main'])
+                else:
+                    # Estado (2) (ADR 0004, corte 23/12): la lanza main-qa tras cada «Deploy Pages» en verde.
+                    self.assertTrue(lanzada_tras_desplegar(nombre),
+                                    'sin push a main, la lanza main-qa tras desplegar (config/qa-main.json). ' + DOS_PR)
+                    self.assertIn('workflow_dispatch', on, 'main-qa la lanza con workflow_dispatch')
                 self.assertIn('schedule', on, 'sin schedule no hay pasada nocturna')
                 grupo = datos['concurrency']['group']
                 self.assertIn("'main'", grupo, 'main comparte un grupo: un activo y un pendiente (el último commit)')
@@ -165,6 +182,27 @@ class ArquitecturaDeCI(unittest.TestCase):
                     self.assertIs(cancelar, False,
                                   'sin pull_request, cancel-in-progress es false o no está: main y la noche '
                                   'coalescen. ' + DOS_PR)
+
+    def test_la_qa_tras_desplegar_no_escucha_push_y_coalesce(self) -> None:
+        """Con config/qa-main.json (ADR 0004, corte 23/12), su inventario no escucha push (el despliegue entra
+        primero), lo lanza main-qa tras «Deploy Pages» y coalesce sin cancelar el run activo."""
+        inventario = qa_tras_desplegar()
+        if not inventario:
+            self.skipTest('aún sin config/qa-main.json: la QA de main corre con push')
+        orq = disparadores(workflow('main-qa.yml'))
+        self.assertNotIn('push', orq)
+        self.assertEqual((orq.get('workflow_run') or {}).get('workflows'), ['Deploy Pages'])
+        self.assertEqual((orq.get('workflow_run') or {}).get('branches'), ['main'])
+        for nombre in inventario:
+            with self.subTest(nombre):
+                datos = workflow(nombre)
+                on = disparadores(datos)
+                self.assertNotIn('push', on, 'la QA de la web no compite con el despliegue por los runners')
+                self.assertIn('workflow_dispatch', on)
+                conc = datos.get('concurrency') or {}
+                self.assertIn("'main'", str(conc.get('group')), 'un activo y un pendiente por workflow')
+                self.assertIs(conc.get('cancel-in-progress', False), False,
+                              'en una ráfaga de despliegues, cancelar dejaría la QA sin terminar nunca')
 
     def test_ningun_obligatorio_es_qa_pesada_salvo_transicion(self) -> None:
         cfg = config()
