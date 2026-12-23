@@ -224,6 +224,22 @@ const readingOffers = (() => {
         if (retry) { try { sessionStorage.setItem('catalogue-hydrate', '1'); } catch {   } if (!location.hash.slice(1)) { const pending = stateHash(values()); if (pending.size) history.replaceState(null, '', location.pathname + '#' + pending); } reloadWhenPanelClosed(); return true; }
     throw new Error('Catalogue changed');
   };
+  // Formato 2 (23/12, encode_catalogue_index): por columnas, con diccionario en las repetidas y book-id 0 = «isbn-» + ISBN.
+  // Se deshace aquí a las filas de texto del formato 1, así el resto del script no cambia.
+  const decodeIndex = data => {
+    if (data?.schema_version !== 2) return data;
+    const cols = data.cols, dict = data.dict || {}, columns = data.columns || {}, total = data.total;
+    if (!Array.isArray(cols) || !Number.isSafeInteger(total) || total < 0 || !cols.every(col => Array.isArray(columns[col]) && columns[col].length === total)) return null;
+    const isbn = cols.indexOf('isbn');
+    const rows = new Array(total);
+    for (let i = 0; i < total; i++) {
+      const row = new Array(cols.length);
+      for (let c = 0; c < cols.length; c++) { const v = columns[cols[c]][i]; row[c] = Array.isArray(dict[cols[c]]) ? dict[cols[c]][v] ?? '' : v; }
+      if (row[0] === 0 && isbn >= 0) row[0] = 'isbn-' + row[isbn];
+      rows[i] = row;
+    }
+    return {schema_version: 1, version: data.version, total, page_size: data.page_size, cols, rows};
+  };
   // Índice compacto (recomendaciones/indice-catalogo.json): atributos de todas las tarjetas.
   const readIndex = async () => {
     const url = new URL(root.dataset.catalogueIndex, location.href);
@@ -232,7 +248,7 @@ const readingOffers = (() => {
     // Ruta fija más la versión ya validada: nada del atributo llega tal cual a fetch.
     const response = await fetch('/recomendaciones/indice-catalogo.json' + (indexVersion ? '?v=' + encodeURIComponent(indexVersion) : ''), { signal: AbortSignal.timeout(30000) });
     if (!response.ok) throw new Error('Catalogue index unavailable');
-    const data = await response.json();
+    const data = decodeIndex(await response.json());
     if (data?.schema_version !== 1 || !Array.isArray(data.cols) || !Array.isArray(data.rows) || !Number.isSafeInteger(data.page_size) || data.page_size < 1 || !data.cols.includes('book-id') || !data.cols.every(col => /^[a-z][a-z-]*$/.test(col))) throw new Error('Invalid catalogue index');
     return data;
   };

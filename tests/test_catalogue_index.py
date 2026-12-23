@@ -8,6 +8,8 @@ import html
 import importlib.util
 import json
 import re
+import shutil
+import subprocess
 import sys
 import unittest
 from pathlib import Path
@@ -22,6 +24,23 @@ spec.loader.exec_module(builder)
 
 CARD = re.compile(r'<li class="catalogue-card" (data-catalogue-book[^>]*)>')
 ATTR = re.compile(r'([a-z][a-z0-9-]*)(?:="([^"]*)")?')
+
+
+# Contrato de tamaño (23/12): el índice crece con el catálogo, así que el tope es por libro, no fijo. Con el catálogo
+# real (28.156 libros) el formato 2 da 155 B/libro (antes 278); la muestra del test, más pequeña, paga más diccionario.
+MAX_BYTES_PER_BOOK = 200
+MAX_HEADER_BYTES = 4000
+
+JS_SEARCH = r'''
+const src = require('fs').readFileSync(process.argv[1], 'utf8');
+const pick = name => { const m = new RegExp('\n  const ' + name + ' = [^\n]*(?:\n(?!  const )[^\n]*)*').exec(src); if (!m) throw new Error(name); return m[0]; };
+eval(['decodeIndex', 'normalize', 'searchQuery', 'searchOf'].map(pick).join('\n').replace(/const /g, 'var '));
+const input = JSON.parse(require('fs').readFileSync(0, 'utf8'));
+const data = decodeIndex(input.index);
+const cards = data.rows.map(row => { const d = {}; data.cols.forEach((c, i) => { if (row[i] !== '') d[c.replace(/-([a-z])/g, (m, x) => x.toUpperCase())] = String(row[i]); }); return {dataset: d}; });
+const find = q => { const terms = searchQuery(q).split(' '); return cards.filter(c => terms.every(t => searchOf(c).includes(t))).map(c => c.dataset.bookId); };
+process.stdout.write(JSON.stringify({rows: data.rows, hits: input.queries.map(find)}));
+'''
 
 
 def card_attrs(page):
@@ -41,11 +60,14 @@ class CatalogueIndexTest(unittest.TestCase):
         template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
         cls.ctx = builder.hub_context(data, books)
         cls.pages = builder.render_hub_pages(data, books, template, cls.ctx)
-        cls.index = json.loads(builder.catalogue_index(data, cls.ctx))
+        cls.raw = builder.catalogue_index(data, cls.ctx)
+        cls.packed = json.loads(cls.raw)
+        cls.index = dict(cls.packed, schema_version=1, rows=builder.decode_catalogue_index(cls.packed))
+        cls.data = data
 
     def test_header_matches_the_pages(self):
         index, size = self.index, builder.CATALOGUE_PAGE_SIZE
-        self.assertEqual(index['schema_version'], 1)
+        self.assertEqual(self.packed['schema_version'], 2)
         self.assertEqual(index['version'], self.ctx['version'])
         self.assertEqual(index['page_size'], size)
         self.assertEqual(index['total'], len(index['rows']))
@@ -82,6 +104,44 @@ class CatalogueIndexTest(unittest.TestCase):
         self.assertTrue(any(r['no-cover'] == '1' for r in rows) or not any(builder.portada_provisional.es_provisional(b) for b in self.ctx['books']))
         for needed in ('book-id', 'title', 'author', 'isbn', 'categories', 'group', 'formats', 'published', 'pages', 'format-prices'):
             self.assertIn(needed, self.index['cols'])
+
+    def test_size_scales_with_the_number_of_books(self):
+        raw = self.raw.encode('utf-8')
+        total = self.packed['total']
+        self.assertGreater(total, 0)
+        self.assertLessEqual(len(raw), MAX_HEADER_BYTES + MAX_BYTES_PER_BOOK * total,
+                             f'{len(raw)} B para {total} libros ({len(raw) / total:.0f} B/libro, tope {MAX_BYTES_PER_BOOK})')
+        v1 = json.dumps({k: v for k, v in self.index.items() if k not in ('dict', 'columns')}, ensure_ascii=False, separators=(',', ':'))
+        self.assertLess(len(raw), len(v1.encode('utf-8')), 'el formato 2 debe pesar menos que el de filas')
+
+    def test_format_2_roundtrips_to_the_same_rows(self):
+        rows = [[f'isbn-97800000000{i % 10}', 'novela', 'adultos', f'Título {i}', 'Ana, Luis', '', f'97800000000{i % 10}', 'ebook', '', '', '', '', str(100 + i), '', '', '', ''] for i in range(30)]
+        rows[3][0] = 'propio-libro'
+        rows[4][6] = ''
+        rows[4][0] = 'isbn-'
+        packed = json.loads(json.dumps(builder.encode_catalogue_index(rows, 'abc')))
+        self.assertEqual(builder.decode_catalogue_index(packed), rows)
+        self.assertIn('group', packed['dict'])
+        self.assertNotIn('title', packed['dict'])
+
+    @unittest.skipUnless(shutil.which('node'), 'node no está instalado')
+    def test_js_decodes_like_python_and_synthetic_search_finds_title_author_and_isbn(self):
+        rows = self.index['rows']
+        cols = self.index['cols']
+        col = {c: i for i, c in enumerate(cols)}
+        sample = [r for r in rows if r[col['isbn']] and r[col['author']]][:5]
+        self.assertTrue(sample)
+        queries, expected = [], []
+        for r in sample:
+            for q in (r[col['title']], r[col['author']].split(',')[0], 'ISBN ' + r[col['isbn']]):
+                queries.append(q)
+                expected.append(r[col['book-id']])
+        out = subprocess.run(['node', '-e', JS_SEARCH, str(ROOT / 'assets/reading-catalogue.js')], input=json.dumps({'index': self.packed, 'queries': queries}),
+                             capture_output=True, text=True, encoding='utf-8', check=True, timeout=120)
+        result = json.loads(out.stdout)
+        self.assertEqual(result['rows'], rows, 'el JS decodifica el formato 2 igual que Python')
+        for q, book, hits in zip(queries, expected, result['hits']):
+            self.assertIn(book, hits, f'la búsqueda «{q}» no encuentra {book}')
 
     def test_script_filters_on_the_index_and_only_fetches_pages_of_painted_cards(self):
         js = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
