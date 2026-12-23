@@ -1,5 +1,6 @@
 """Enlaces de terceros de las fichas de autor: solo se enlaza lo que respondió (check-links de la PR #1546)."""
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -109,11 +110,16 @@ class AuthorLinksTest(unittest.TestCase):
         autores = json.loads((ROOT / 'data/reading-authors.json').read_text(encoding='utf-8')).get('autores', [])
         sin_comprobar_vale = {a.get('biografia_fuente_url') for a in autores} | {
             a.get('identificadores', {}).get('wikipedia') for a in autores}
+        # Cada página se lee una vez y sus href van a un índice (682 s en CI al releer todas las fichas por URL caída).
+        enlazadas: dict[str, str] = {}
+        for page in (ROOT / 'recomendaciones/autores').glob('*/index.html'):
+            for href in re.findall(r'href="([^"]*)"', page.read_text(encoding='utf-8')):
+                enlazadas.setdefault(href, str(page))
         for url in links.urls(ROOT):
             caida = links.dead(url) if url in sin_comprobar_vale else not links.ok(state.get(url, {}).get('estado'))
             if caida:
-                for page in (ROOT / 'recomendaciones/autores').glob('*/index.html'):
-                    self.assertNotIn('href="' + url.replace('&', '&amp;') + '"', page.read_text(encoding='utf-8'), (url, page))
+                href = url.replace('&', '&amp;')
+                self.assertNotIn(href, enlazadas, (url, enlazadas.get(href)))
 
 
 class OwnBookSourcesTest(unittest.TestCase):
