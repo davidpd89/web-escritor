@@ -17,26 +17,27 @@ const grabar = process.env.GUIA_GRABAR === '1';
 // es el recorrido completo; en las de ficha (autor, libro, género, sello) y en la portada depende de los datos o
 // del diseño responsive, y solo se exige que los obligatorios salgan en este orden.
 const OBLIGATORIOS = {
-  // «Cambia de vista» ([data-catalogue-views]) llega con la vista de novedades de 7 días: cuando esté en main, se
-  // añade aquí como obligatorio.
-  // Portada por caminos (#2552): tres puertas y la ayuda; en móvil el menú va plegado.
+  // Portada por caminos (#2552): tres puertas y la ayuda; en móvil el menú va plegado. Desde #2719 el orden es
+  // Catálogo, David y Soy escritor.
   inicio: {
     exacto: false,
-    escritorio: ['Todo empieza aquí', 'Si escribes', 'Si buscas qué leer', 'Las novelas de David', '¿Por dónde empiezo?'],
-    movil: ['Si escribes', 'Si buscas qué leer', 'Las novelas de David', '¿Por dónde empiezo?'],
+    escritorio: ['Todo empieza aquí', 'Si buscas qué leer', 'Las novelas de David', 'Si escribes', '¿Por dónde empiezo?'],
+    movil: ['Si buscas qué leer', 'Las novelas de David', 'Si escribes', '¿Por dónde empiezo?'],
   },
   catalogo: {
     exacto: false,
     // «Precio y formato» ya no sale: su bloque (select hidden de precio_formato) dejó de verse con el panel plegable (#2134); la guía
     // debe apuntar a la sección «Precio (€)» cuando se suba la versión de v1-shell.js (95 páginas).
-    escritorio: ['Busca lo que quieras', 'Afina la búsqueda', 'Cambia de vista', 'Resultados', 'Otras formas de explorar'],
+    // La vista ([data-catalogue-views]) es «Próximamente, Kindle y audiolibros» desde «Ya publicados por defecto» (#2577).
+    escritorio: ['Busca lo que quieras', 'Afina la búsqueda', 'Próximamente, Kindle y audiolibros', 'Resultados', 'Otras formas de explorar'],
     movil: ['Busca lo que quieras', 'Filtros', 'Resultados', 'Otras formas de explorar'],
   },
   autores: {exacto: true, escritorio: ['Los autores', 'Busca un autor', 'Con libros o por salir', 'Ordena la lista', 'Resultados']},
   autor: {exacto: false, escritorio: ['El autor', 'Todos sus libros']},
   ficha: {exacto: false, escritorio: ['La ficha del libro']},
   generos: {exacto: true, escritorio: ['Libros por género', 'Elige un género', '¿Prefieres filtrar?']},
-  genero: {exacto: false, escritorio: ['Este género']},
+  // Desde el 21/12 la página de género es el catálogo con el género marcado (#2601): su guía empieza por el buscador.
+  genero: {exacto: false, escritorio: ['Busca en este género', 'Resultados']},
   // Desde #2242 (editoriales con el diseño de la tarjeta de libro) el buscador de sellos también está a la vista en móvil.
   sellos: {exacto: true, escritorio: ['Las editoriales', 'Encuentra un sello', 'Elige uno']},
   sello: {exacto: false, escritorio: ['Esta editorial', 'Sus libros']},

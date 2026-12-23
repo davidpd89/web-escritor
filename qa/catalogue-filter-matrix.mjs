@@ -64,7 +64,9 @@ try {
     }
     document.querySelector('[data-filter="q"]').dispatchEvent(new Event('input',{bubbles:true}));
     // Las fichas del índice compacto (#2241) se rellenan tras filtrar: se espera a que el motor quite `data-catalogue-painting`.
-    await new Promise((ok,ko)=>{const t0=performance.now();const t=()=>!root.dataset.cataloguePainting?ok():performance.now()-t0>30000?ko(new Error('pintado sin terminar')):setTimeout(t,20);t();});
+    // Las facetas y la cascada de las rutas de Amazon se pintan un fotograma después (`data-facets-pending`): sin esperarlas,
+    // las etiquetas del camino aún no estaban y salía «1 etiquetas para 3 filtros» (run 51402850799).
+    await new Promise((ok,ko)=>{const t0=performance.now();const t=()=>!root.dataset.cataloguePainting&&!root.dataset.facetsPending?ok():performance.now()-t0>30000?ko(new Error('pintado sin terminar')):setTimeout(t,20);t();});
     // Reglas independientes, solo con los data-* publicados. Sin «precio en», el precio se mira en los formatos marcados.
     const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid'}).format(new Date());  // el «hoy» de Madrid, como la página
     // Vista por defecto, fechas, portada y rutas de Amazon: las reglas de la web (bloque <reglas-catalogo> de
@@ -97,7 +99,8 @@ try {
     const cards=idx.rows.map(r=>{const dataset={};keys.forEach((k,i)=>{if(r[i]!=='')dataset[k]=String(r[i]);});return{dataset};});
     const expected=cards.filter(ok), visible=[...root.querySelectorAll('[data-catalogue-book]')].filter(c=>!c.hidden);
     const announced=Number((root.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '').match(/\d+/)||[0])[0]);
-    const chips=root.querySelectorAll('.catalogue-chip').length;
+    // Sin resultados, el aviso propone «Quitar «X» · N libros» con la misma clase: no son etiquetas de filtros activos.
+    const chips=root.querySelectorAll('.catalogue-chip:not([data-catalogue-empty] *)').length;
     // Como el motor: en la vista Kindle o Audiolibros (un solo formato con ruta propia) su formato no es un filtro que
     // quitar y no lleva etiqueta (activeFilters). Las rutas de Amazon sí cuentan: su camino de la cascada usa .catalogue-chip.
     const routes=(()=>{try{return JSON.parse(root.dataset.catalogueFormatRoutes||'{}');}catch{return {};}})();

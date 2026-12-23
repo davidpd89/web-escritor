@@ -42,3 +42,17 @@ PR: https://github.com/davidpd89/web-escritor/pull/2781 (rama `fix/qa-catalogo-r
     - interaction-matrix rehacía el texto de búsqueda sin la editorial; el índice v2 (#2744) ya no trae `search`.
   - Arreglo en el commit 2: vuelta a `/recomendaciones/` antes de cambiar el hash, la gemela con su ruta, el recuento de etiquetas como el motor y `catalogueRules.searchSource` compartido; el contrato lo vigila.
   - Reproducido y verificado en local con el proxy: random-walk en verde con las semillas 597338663 (la que fallaba) y 580110948.
+
+## Continuación (23/12 noche, tras el atasco de la sesión anterior)
+
+- #2781 se fusionó solo con su primer commit (auto-merge en el acto). Los commits 2 a 4 se quedaron en la rama. Run 51402850799 (b6bb0f6), ya con ellos: pasan los cinco del encargo (paridad 432 consultas, fuzz, paginación estática, random-walk, interaction-matrix) y siguen 8 rojos.
+- Rama nueva `fix/qa-catalogo-rojo-2-2026-12-23`, creada desde main con el resto de #2781 y los 8 arreglos (PR en la salida de la sesión).
+- Decisión con datos: 6 son QA viejos del rediseño y 2 son fallos de la web.
+  - type-selector, mobile-discovery y user-profiles usaban `grupo`/`genero`, que ahora están fuera de escena. Pasan a usar `visibleFacet`/`cardFacetValues` (`tipo`/`gen`). «Solo mostrar» es la raíz de la cascada (#2701: elegir uno deja solo ese). Con solo rutas no se pinta «Eliminar filtros»: se quitan en la cascada.
+  - filter-matrix: la cascada se pinta un fotograma después (`data-facets-pending`). Además, los «Quitar «X» · N libros» del aviso de cero resultados contaban como etiquetas.
+  - intake: H1 único (`book_headings`, « · editorial»), botón principal frente a los del comparador de ediciones, y el sello con tarjetas (`ul.catalogue-grid`, #2779). commerce: la ficha de autor, con tarjetas.
+  - reading-catalogue-browser: con letra al 200 %, el autor de la tarjeta se corta con puntos suspensivos (diseño #2779), lo que no es desbordamiento.
+  - guia-web: orden de la portada (#2719), «Próximamente, Kindle y audiolibros» (#2577) y «Busca en este género» (#2601).
+  - **Web**: `assets/reading-catalogue.js`. Las opciones de las rutas sin libros salían en la primera pintura y desaparecían al cargar; ahora nacen ocultas. `assets/guia-web.js`: el paso «Solo mostrar» decía «se suman», lo que es falso desde la cascada.
+- Verificado en local con el proxy (`C:/tmp/qa-proxy/proxy.py`, que sirve assets locales y el resto de la web publicada): type-selector y mobile-discovery en PASS; user-profiles sección a sección (estable, tipo, solo, perfiles y botones en OK cuando la máquina no agota `page.goto`). ESLint OK; pytest: los 4 de la norma, reglas única y panel (59 OK), y guía y salida QA (10 OK).
+- No verificado en local: commerce (necesita el catálogo construido), filter-matrix e intake completo (`page.goto` agota 30 s con la máquina cargada). `puerta_previa.py` (31 contratos) murió sin salida. Todo eso lo cubre el run de la rama.

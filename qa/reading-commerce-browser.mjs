@@ -124,8 +124,10 @@ try {
   await live.goto(`${base}/recomendaciones/autores/neil-gaiman/`);
   assert.equal(await live.locator('main h1').innerText(), 'Neil Gaiman');
   // Datos reales: el autor gana libros con cada carga; se exige al menos este Coraline, no un número fijo.
-  assert(await live.locator('.catalogue-author-books > li').count() >= 1, 'Author page lists its books');
-  assert.equal(await live.locator('.catalogue-author-books a[href="/recomendaciones/libros/coraline-edicion-ilustrada-coleccion-salamandra-middle-grade-9788418637032/"]').count(), 1, 'Author page links Coraline');
+  // Desde «Tarjetas iguales» (#2779) la ficha de autor pinta las tarjetas del catálogo; la lista vieja queda en otras fichas.
+  const authorItems = 'main .catalogue-card, main .catalogue-author-books > li';
+  assert(await live.locator(authorItems).count() >= 1, 'Author page lists its books');
+  assert.equal(await live.locator(`:is(${authorItems}):has(a[href="/recomendaciones/libros/coraline-edicion-ilustrada-coleccion-salamandra-middle-grade-9788418637032/"])`).count(), 1, 'Author page links Coraline');
   // Sin el bloque «Fuentes y ediciones», Wikipedia queda como identidad del autor en sameAs (JSON-LD).
   assert.match(await live.locator('script[type="application/ld+json"]').allInnerTexts().then(t => t.join(' ')), /"sameAs": \[[^\]]*es\.wikipedia\.org\/wiki\/Neil_Gaiman/);
   assert(!/aggregateRating/.test(await live.content()));

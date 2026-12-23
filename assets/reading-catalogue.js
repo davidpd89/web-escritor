@@ -515,6 +515,8 @@ const readingOffers = (() => {
       label.className = 'catalogue-check';
       input.type = 'checkbox'; input.id = k + '=' + value; input.name = k; input.value = value; input.dataset.facet = k;
       span.textContent = name; small.dataset.facetCount = ''; small.textContent = '(' + fmt(Number(count) || 0) + ')';
+      // Sin libros, oculta desde la primera pintura, como la deja renderFacets: si no, aparecía y desaparecía al cargar.
+      if (!(Number(count) > 0)) { label.hidden = true; input.disabled = true; }
       label.append(input, span, small); frag.append(label);
     }
     list.append(frag);
