@@ -8,11 +8,14 @@ solo para iconos. Este contrato impide que vuelva a entrar un azul suelto en el 
 """
 import colorsys
 import re
-import subprocess
+import sys
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import arbol_publicado  # noqa: E402
+
 AZUL = '#1d4f96'
 TOKENS = 'assets/v1-tokens.css'
 # Páginas autónomas que no cargan v1-tokens.css (página sin conexión del service worker, guía para imprimir):
@@ -78,10 +81,9 @@ class UnSoloAzulTest(unittest.TestCase):
         self.assertEqual(sueltos, [], 'usa var(--color-accent) o color-mix(in srgb,var(--color-accent) N%,transparent)')
 
     def test_ningun_estilo_en_linea_tiene_azules_sueltos(self):
-        nombres = subprocess.run(['git', '-c', 'core.quotepath=false', 'ls-files', '-z', '*.html'], cwd=ROOT,
-                                 capture_output=True, text=True, check=True).stdout.split('\0')
+        nombres = arbol_publicado.versionados(ROOT, '*.html')
         sueltos = []
-        for rel in filter(None, nombres):
+        for rel in nombres:
             if rel.startswith(EXCLUIDOS) or rel in MARCAS_AJENAS:
                 continue
             css = css_en_linea((ROOT / rel).read_text(encoding='utf-8', errors='replace'))

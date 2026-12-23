@@ -269,7 +269,6 @@ def paridad(html: str, libros: list[dict]) -> list[tuple[str, str]]:
     if not libros:
         return out
     texto = norm(visible(html))
-    digitos = re.sub(r'\D', '', visible(html))
     titulo = norm(h1(html))
     b = libros[0]
     nombre = norm(b.get('name'))
@@ -281,9 +280,8 @@ def paridad(html: str, libros: list[dict]) -> list[tuple[str, str]]:
             out.append(('paridad-autor', n))
     nodos = [b] + [w for w in _lista(b.get('workExample')) if isinstance(w, dict)]
     for nd in nodos:
-        isbn = re.sub(r'\D', '', str(nd.get('isbn') or ''))
-        if isbn and isbn not in digitos:
-            out.append(('paridad-isbn', isbn))
+        # El ISBN es un identificador, no una afirmación sobre el libro: puede ir en el JSON-LD sin estar en el texto
+        # (las fichas lo llevan en la URL y en la portada). Main-contratos 23/12: 21.247 fichas en rojo por exigirlo.
         for of in _lista(nd.get('offers')):
             if isinstance(of, dict) and of.get('price') not in (None, ''):
                 p = str(of['price']).replace('.', ',')
