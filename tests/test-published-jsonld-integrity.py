@@ -7,6 +7,7 @@ import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml 
 from urllib.parse import urlsplit
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from campos_ficha_amazon import PERSONAS_CON_FUENTE, personas_con_fuente  # noqa: E402
+import jsonld_reglas  # noqa: E402  (reglas compartidas con scripts/auditar_jsonld_produccion.py)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -108,17 +109,84 @@ class PersonasConFuente(unittest.TestCase):
         self.assertEqual(personas_incumplen(self.book(), None), [])
 
 
+class Reglas(unittest.TestCase):
+    """Cada clase de error de `jsonld_reglas` (auditoría de producción 23/12/2026) se detecta y lo válido pasa."""
+
+    def errores(self, *nodos):
+        return {c for c, _ in jsonld_reglas.errores_pagina([json.dumps({'@context': 'https://schema.org', '@graph': list(nodos)})])}
+
+    def test_vocabulario(self):
+        self.assertEqual(self.errores({'@type': 'Libro', 'name': 'x'}), {'tipo-desconocido'})
+        self.assertIn('propiedad-desconocida', self.errores({'@type': 'Book', 'name': 'x', 'author': 'A', 'colour': 'r'}))
+        self.assertEqual(self.errores({'@type': 'WebPage', 'isbn': '1'}), {'propiedad-fuera-de-tipo'})
+        self.assertEqual(self.errores({'@type': 'Book', 'name': 'x', 'author': 'A', 'bookFormat': 'https://schema.org/Tapa'}),
+                         {'enumeracion-desconocida'})
+        self.assertEqual(self.errores({'@type': 'WebSite', 'name': 'x', 'potentialAction': {
+            '@type': 'SearchAction', 'target': 'https://x/?q={q}', 'query-input': 'required name=q'}}), set())
+
+    def test_book_y_listas(self):
+        self.assertEqual(self.errores({'@type': 'Book', '@id': 'https://x/#b', 'name': 'x', 'url': 'https://x/', 'image': 'i'}),
+                         {'book-sin-author'})
+        # Autor por referencia, antología con contributor, mención y edición en workExample: válidos.
+        self.assertEqual(self.errores(
+            {'@type': 'Book', 'name': 'x', 'author': {'@id': 'https://x/#p'},
+             'workExample': [{'@type': 'Book', '@id': 'https://x/e/#book', 'isbn': '9788400000000'}]},
+            {'@type': 'Book', 'name': 'Antología', 'image': 'i', 'contributor': {'@id': 'https://x/#p'}},
+            {'@type': 'Book', 'name': 'Tema', 'url': 'https://x/t/'}), set())
+        self.assertEqual(self.errores({'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'z'}]}),
+                         {'itemlist-sin-url-ni-item'})
+        self.assertEqual(self.errores({'@type': 'ItemList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'z', 'item': {'@type': 'Book', 'name': 'z'}},
+            {'@type': 'ListItem', 'position': 2, 'name': 'P', 'item': {'@type': 'Place', 'name': 'P'}}]}), set())
+
+    def test_google(self):
+        self.assertEqual(self.errores({'@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 2, 'name': 'a'}, {'@type': 'ListItem', 'position': 2, 'name': 'b'}]}),
+            {'breadcrumb-posicion', 'breadcrumb-sin-item'})
+        self.assertEqual(self.errores({'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': 'q'}]}), {'faq-sin-respuesta'})
+        self.assertEqual(self.errores({'@type': 'Offer', 'price': 'gratis', 'priceCurrency': 'EUR'}), {'offer-precio-no-numerico'})
+        self.assertEqual(self.errores({'@type': 'Organization', 'url': 'https://x/'}), {'persona-u-organizacion-sin-name'})
+        self.assertEqual(self.errores({'@type': 'AggregateRating', 'ratingValue': 4}), {'valoracion-en-jsonld'})
+
+    def test_duplicados_y_json(self):
+        self.assertEqual(self.errores({'@type': 'Person', '@id': '#p', 'name': 'A'}, {'@type': 'Person', '@id': '#p', 'name': 'B'}),
+                         {'id-contradictorio'})
+        b = json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'Inicio', 'item': 'https://x/'}]})
+        self.assertEqual({c for c, _ in jsonld_reglas.errores_pagina([b, b])}, {'breadcrumb-duplicada', 'bloque-duplicado'})
+        self.assertEqual({c for c, _ in jsonld_reglas.errores_pagina(['{"@context":'])}, {'json-invalido'})
+
+    def test_paridad_con_html_visible(self):
+        book = {'@type': 'Book', 'name': 'El faro', 'url': 'https://x/l/', 'author': [{'@type': 'Person', 'name': 'Ana Ruiz'}],
+                'isbn': '9788400000001', 'datePublished': '2024-05-01',
+                'offers': {'@type': 'Offer', 'price': '18.90', 'priceCurrency': 'EUR'}}
+        html = ('<script type="application/ld+json">' + json.dumps(book) + '</script>'
+                '<h1>El faro</h1><p>Ana Ruiz · ISBN 978-84-0000000-1 · 2024 · 18,90 €</p>')
+        textos = jsonld_reglas.bloques(html)
+        self.assertEqual(jsonld_reglas.paridad(html, jsonld_reglas.libros(textos, 'https://x/l/')), [])
+        self.assertEqual(jsonld_reglas.libros(textos, 'https://x/otra/'), [])
+        mal = html.replace('<h1>El faro</h1>', '<h1>Otro libro</h1>').replace('18,90', '20,00')
+        self.assertEqual({c for c, _ in jsonld_reglas.paridad(mal, jsonld_reglas.libros(textos, 'https://x/l/'))},
+                         {'paridad-titulo', 'paridad-precio'})
+
+
 class TestJsonLd(unittest.TestCase):
     def test_jsonld_on_published_pages(self):
         urls = sitemap_urls.locs(ROOT)
         checked = 0
+        fallos: dict[str, list[str]] = {}
         for url in urls:
             path = urlsplit(url).path
             file = ROOT / (path.lstrip('/') + 'index.html' if path.endswith('/') else path.lstrip('/'))
             if not file.is_file():
                 continue
+            html = file.read_text(encoding='utf-8')
             parser = Scripts()
-            parser.feed(file.read_text(encoding='utf-8'))
+            parser.feed(html)
+            # Vocabulario schema.org, mínimos de Google, duplicados y paridad del Book con el HTML visible.
+            for codigo, detalle in (jsonld_reglas.errores_pagina(parser.blocks)
+                                    + jsonld_reglas.paridad(html, jsonld_reglas.libros(parser.blocks, url))):
+                fallos.setdefault(codigo, []).append(f'{path} {detalle}')
             for number, block in enumerate(parser.blocks, 1):
                 with self.subTest(url=url, block=number):
                     value = json.loads(block)
@@ -132,6 +200,8 @@ class TestJsonLd(unittest.TestCase):
                             self.assertEqual(personas_incumplen(node, libro_de(path)), [], f'{url}: translator/illustrator')
                     checked += 1
         self.assertGreater(checked, 0, 'Ningún JSON-LD publicado fue analizado')
+        resumen = '\n'.join(f'{c}: {len(v)} (p. ej. {"; ".join(v[:3])})' for c, v in sorted(fallos.items(), key=lambda kv: -len(kv[1])))
+        self.assertEqual(fallos, {}, 'JSON-LD publicado con errores (ver scripts/jsonld_reglas.py):\n' + resumen)
 
 if __name__ == '__main__':
     unittest.main()
