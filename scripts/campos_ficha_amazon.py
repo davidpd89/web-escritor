@@ -8,6 +8,9 @@ todos sin arrastrar el lector de Amazon.
 CAMPOS_LIBRO_FICHA = (
     'mas_vendidos_amazon',  # {fecha, puestos: [{puesto, categoria}]}: «nº 2 en Novela negra» en «Más datos de la edición»
     'traductores',          # [nombre]: firma «(Traductor)»
+    'traductores_fuente',   # {origen, url, fecha}: de dónde sale `traductores` (sin ella no va al JSON-LD)
+    'ilustradores',         # [nombre]: firma «(Ilustrador)» (también siguen en otros_papeles para la ficha visible)
+    'ilustradores_fuente',  # {origen, url, fecha}: de dónde sale `ilustradores`
     'otros_papeles',        # [{nombre, papel}]: ilustración, prólogo, edición…
     'dimensiones_cm',       # [ancho, grosor, alto] de esta edición (solo si la ficha es la del mismo ISBN)
     'peso_g',               # gramos de esta edición (idem)
@@ -16,8 +19,47 @@ CAMPOS_LIBRO_FICHA = (
 )
 
 
+# Personas de la edición que pueden ir al JSON-LD (`translator`, `illustrator`) y el campo de su fuente.
+PERSONAS_CON_FUENTE = {'traductores': 'translator', 'ilustradores': 'illustrator'}
+ORIGENES_PERSONAS = ('amazon_ficha_firma',)  # firma de la ficha de Amazon (#bylineInfo) con su papel entre paréntesis
+
+
 def _texto(v):
     return isinstance(v, str) and bool(v.strip())
+
+
+def _clave(nombre):
+    return ' '.join(str(nombre or '').casefold().split())
+
+
+def fuente_valida(f):
+    """Fuente de un dato de personas: origen conocido, URL https y fecha ISO."""
+    return (isinstance(f, dict) and f.get('origen') in ORIGENES_PERSONAS and isinstance(f.get('url'), str)
+            and f['url'].startswith('https://') and isinstance(f.get('fecha'), str) and len(f['fecha']) >= 10)
+
+
+def personas_con_fuente(libro, campo):
+    """Nombres de `campo` (traductores, ilustradores) que pueden publicarse: solo si el libro guarda su fuente;
+    sin vacíos, sin repetidos y sin el nombre de un autor del libro (la firma a veces repite al autor con otro papel)."""
+    nombres = libro.get(campo)
+    if not isinstance(nombres, list) or not fuente_valida(libro.get(campo + '_fuente')):
+        return []
+    autores = {_clave(a) for a in libro.get('autores') or []}
+    out, vistos = [], set()
+    for n in nombres:
+        if _texto(n) and (k := _clave(n)) not in autores and k not in vistos:
+            vistos.add(k)
+            out.append(' '.join(n.split()))
+    return out
+
+
+def personas_jsonld(libro):
+    """`translator` e `illustrator` del Book (Person), solo con fuente guardada; {} si no hay ninguno."""
+    out = {}
+    for campo, prop in PERSONAS_CON_FUENTE.items():
+        if nombres := personas_con_fuente(libro, campo):
+            out[prop] = [{'@type': 'Person', 'name': n} for n in nombres]
+    return out
 
 
 def campos_invalidos(libro):
@@ -32,6 +74,13 @@ def campos_invalidos(libro):
     tr = libro.get('traductores')
     if tr is not None and not (isinstance(tr, list) and tr and all(_texto(x) for x in tr)):
         out.append('traductores inválido')
+    il = libro.get('ilustradores')
+    if il is not None and not (isinstance(il, list) and il and all(_texto(x) for x in il)):
+        out.append('ilustradores inválido')
+    for campo in PERSONAS_CON_FUENTE:
+        f = libro.get(campo + '_fuente')
+        if f is not None and not (fuente_valida(f) and libro.get(campo)):
+            out.append(f'{campo}_fuente inválido')
     op = libro.get('otros_papeles')
     if op is not None and not (isinstance(op, list) and op and all(isinstance(x, dict) and _texto(x.get('nombre')) and _texto(x.get('papel')) for x in op)):
         out.append('otros_papeles inválido')

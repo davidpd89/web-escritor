@@ -6,6 +6,7 @@ _sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 from urllib.parse import urlsplit
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
+from campos_ficha_amazon import PERSONAS_CON_FUENTE, personas_con_fuente  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -34,6 +35,79 @@ def nodes(value):
         if '@graph' in value:
             yield from nodes(value['@graph'])
 
+def _clave(nombre):
+    return ' '.join(str(nombre or '').casefold().split())
+
+
+def personas_incumplen(node, libro):
+    """Fallos de `translator`/`illustrator` de un Book (D4 tarea 8): cada uno es un Person con nombre, no vacío, que
+    no es un autor del Book y que el catálogo guarda con su fuente (`<campo>_fuente`). `libro` es el del catálogo (o
+    None si no se encuentra: entonces ninguna persona tiene fuente)."""
+    out = []
+    autores = {_clave(a.get('name')) for a in node.get('author') or [] if isinstance(a, dict)}
+    for campo, prop in PERSONAS_CON_FUENTE.items():
+        if prop not in node:
+            continue
+        valor = node[prop]
+        personas = valor if isinstance(valor, list) else [valor]
+        if not personas:
+            out.append(f'{prop} vacío')
+        con_fuente = {_clave(n) for n in personas_con_fuente(libro or {}, campo)}
+        for x in personas:
+            nombre = x.get('name') if isinstance(x, dict) else None
+            if not (isinstance(x, dict) and x.get('@type') == 'Person' and isinstance(nombre, str) and nombre.strip()):
+                out.append(f'{prop} sin Person con nombre: {x!r}')
+            elif _clave(nombre) in autores:
+                out.append(f'{prop} con el nombre del autor: {nombre}')
+            elif _clave(nombre) not in con_fuente:
+                out.append(f'{prop} sin fuente guardada: {nombre}')
+    return out
+
+
+_LIBROS = None
+
+
+def libro_de(path):
+    """Libro del catálogo con esa ficha (/recomendaciones/libros/<slug>/), cargado solo si hace falta."""
+    global _LIBROS
+    if _LIBROS is None:
+        import reading_catalogue_store  # noqa: PLC0415
+        data = reading_catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+        _LIBROS = {f"/recomendaciones/libros/{b['slug']}/": b for b in data.get('libros') or [] if b.get('slug')}
+    return _LIBROS.get(path)
+
+
+class PersonasConFuente(unittest.TestCase):
+    FUENTE = {'origen': 'amazon_ficha_firma', 'url': 'https://www.amazon.es/dp/B000000000', 'fecha': '2026-12-23'}
+
+    def libro(self, **extra):
+        return {'id': 'x', 'autores': ['Autora Uno'], **extra}
+
+    def book(self, **extra):
+        return {'@type': 'Book', 'author': [{'@type': 'Person', 'name': 'Autora Uno'}], **extra}
+
+    def test_con_fuente_pasa(self):
+        libro = self.libro(traductores=['Tra Duce'], traductores_fuente=self.FUENTE,
+                           ilustradores=['Ilu Stra'], ilustradores_fuente=self.FUENTE)
+        node = self.book(translator=[{'@type': 'Person', 'name': 'Tra Duce'}], illustrator=[{'@type': 'Person', 'name': 'Ilu Stra'}])
+        self.assertEqual(personas_incumplen(node, libro), [])
+
+    def test_sin_fuente_falla(self):
+        node = self.book(translator=[{'@type': 'Person', 'name': 'Tra Duce'}])
+        self.assertEqual(personas_incumplen(node, self.libro(traductores=['Tra Duce'])), ['translator sin fuente guardada: Tra Duce'])
+        self.assertEqual(personas_incumplen(node, None), ['translator sin fuente guardada: Tra Duce'])
+
+    def test_vacio_o_autor_falla(self):
+        libro = self.libro(ilustradores=['Autora Uno'], ilustradores_fuente=self.FUENTE)
+        self.assertEqual(personas_incumplen(self.book(illustrator=[]), libro), ['illustrator vacío'])
+        self.assertEqual(personas_incumplen(self.book(illustrator=[{'@type': 'Person', 'name': ' '}]), libro)[0][:28], 'illustrator sin Person con n')
+        self.assertEqual(personas_incumplen(self.book(illustrator=[{'@type': 'Person', 'name': 'autora  uno'}]), libro),
+                         ['illustrator con el nombre del autor: autora  uno'])
+
+    def test_sin_personas_no_hay_nada_que_comprobar(self):
+        self.assertEqual(personas_incumplen(self.book(), None), [])
+
+
 class TestJsonLd(unittest.TestCase):
     def test_jsonld_on_published_pages(self):
         urls = sitemap_urls.locs(ROOT)
@@ -53,6 +127,9 @@ class TestJsonLd(unittest.TestCase):
                     self.assertTrue(objects, f'{url}: JSON-LD vacío')
                     contexts = [x.get('@context') for x in objects if '@context' in x]
                     self.assertTrue(any(isinstance(c, str) and c.rstrip('/') in ('https://schema.org', 'http://schema.org') for c in contexts), f'{url}: bloque {number} sin contexto Schema.org')
+                    for node in objects:
+                        if node.get('@type') == 'Book' and any(p in node for p in PERSONAS_CON_FUENTE.values()):
+                            self.assertEqual(personas_incumplen(node, libro_de(path)), [], f'{url}: translator/illustrator')
                     checked += 1
         self.assertGreater(checked, 0, 'Ningún JSON-LD publicado fue analizado')
 

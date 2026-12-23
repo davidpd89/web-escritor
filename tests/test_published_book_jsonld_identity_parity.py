@@ -5,6 +5,7 @@ from contratos_html import HTMLParser  # caché de eventos compartida (scripts/h
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+import portada_provisional  # noqa: E402
 from reading_titles import display_title  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -49,7 +50,7 @@ class JsonLdIdentityParity(unittest.TestCase):
         catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         bad, checked = {}, 0
         for book in catalogue['libros']:
-            if book['estado'] != 'publicado' or not book.get('isbn13'):
+            if not portada_provisional.en_la_web(book) or not book.get('isbn13'):
                 continue
             path = ROOT / 'recomendaciones/libros' / book['slug'] / 'index.html'
             if not path.is_file():

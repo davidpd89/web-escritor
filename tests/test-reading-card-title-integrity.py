@@ -6,6 +6,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+import portada_provisional  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("reading_title_builder", ROOT / "scripts/build-reading-catalogue.py")
@@ -61,7 +62,7 @@ class CardTitleIntegrityTest(unittest.TestCase):
         parser.feed(html)
         # La tarjeta se identifica por su id: el título puede enlazar a Amazon o a la ficha según haya oferta.
         cards = {book_id: (title, label) for book_id, title, label in parser.cards}
-        books = [b for b in data['libros'] if b['estado'] == 'publicado']
+        books = [b for b in data['libros'] if portada_provisional.en_la_web(b)]
         selected = [b for b in books if len(b['titulo']) >= 45 or re.search(r'[¿?():]', b['titulo'])]
         self.assertTrue(selected, 'No se encontraron títulos largos o con puntuación editorial')
         for book in selected:

@@ -83,6 +83,8 @@ class GscRendimientoTest(unittest.TestCase):
             self.assertIn('Funciones de IA de Google', texto)
             self.assertIn('| /recomendaciones/libro-ia/ | 2 | 70 |', texto)
             self.assertEqual(datos['ia']['totales'][0]['impressions'], 70)
+            # Todas las páginas de IA (paginadas), para sumarlas por grupo en scripts/seo_grupos.py.
+            self.assertEqual(datos['ia']['todas_las_paginas'][0]['impressions'], 70)
 
     def test_generative_ai_rechazado_no_tumba_el_informe(self):
         def sin_ia(metodo, url, token, cuerpo=None):

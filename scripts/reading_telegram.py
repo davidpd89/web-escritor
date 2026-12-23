@@ -25,6 +25,7 @@ import reading_cover_store as cover_store
 from reading_taxonomy import REVIEWED_CATEGORY_EXCLUSIONS
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from portada_provisional import en_la_web  # noqa: E402
 
 
 def cover_url(book: dict, cover_root: Path | None = None) -> str | None:
@@ -162,7 +163,7 @@ def from_reading_catalogue(
         except (ValueError, TypeError):
             exact = False
         if (
-            book.get("estado") != "publicado"
+            not en_la_web(book)  # sin portada real no hay ficha en la web
             or not exact
             or not asin
             or not book.get("fuente_publicacion_url")

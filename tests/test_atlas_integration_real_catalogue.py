@@ -7,6 +7,7 @@ import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+import portada_provisional  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -28,7 +29,7 @@ def snapshot_with_real_book(book_id):
 
 class RealCatalogueBridge(unittest.TestCase):
     def published(self):
-        return [b for b in REAL["libros"] if b.get("estado") == "publicado"]
+        return [b for b in REAL["libros"] if portada_provisional.en_la_web(b)]
 
     def test_every_published_book_resolves_to_an_existing_page(self):
         self.assertTrue(self.published())

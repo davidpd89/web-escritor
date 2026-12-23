@@ -28,7 +28,7 @@ ACCIONES = ROOT / '.github' / 'actions'
 EXCEPCIONES = ROOT / 'tests' / 'workflow-politica-excepciones.json'
 TOPE_MIN = 360  # límite de un job alojado en GitHub; igual que TOPE_RUNNER en test_gate_espera.py
 # Los que emiten los checks obligatorios del ruleset (ADR 0009: la QA pesada ya no es obligatoria).
-OBLIGATORIOS = ('required-merge-gate.yml', 'visual-regression-qa.yml', 'pr-marcadores.yml', 'content-index-check.yml')
+OBLIGATORIOS = ('required-merge-gate.yml', 'pr-marcadores.yml')  # 23/12: visual e índices, tras fusionar (ADR 0009)
 
 
 def eventos(wf):
