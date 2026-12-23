@@ -11,7 +11,7 @@
   documenta GitHub). El job `dia` no puede ser la causa: no había ni runs cancelados, es decir, GitHub no creó el run.
   Además, un workflow recién cambiado tarda en registrar su schedule; cambiar el fichero lo vuelve a registrar.
 
-## Cambios (rama fix/deploy-cron-perdido)
+## Cambios (PR https://github.com/davidpd89/web-escritor/pull/2783)
 - `.github/workflows/deploy-pages.yml`: cron `17,47 * * * *` (y la condición del job `dia` que lo reconoce).
 - `tests/test_reading_dia_despliegue.py`: el contrato exige `17,47` y prohíbe `*/30`.
 - `scripts/pulso.py`: comprobación `relanzar_despliegue`. Si el sha de main (gh api) ≠ headSha del último Deploy Pages
