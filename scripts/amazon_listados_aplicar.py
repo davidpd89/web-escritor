@@ -9,7 +9,8 @@ La ficha manda sobre el listado: el listado solo rellena lo que la ficha no trae
 Los departamentos donde el listado vio cada libro, con el árbol de nombres del barredor, llegan al libro como
 `categorias_amazon` («Infantil > Fantasía»): son las etiquetas de la tienda, que los textos usan como evidencia
 para clasificar sin deducir. Si la mayoría de esas ramas son infantiles, el libro queda con `publico_amazon`, como
-hace el barrido de precios con las ramas de la API.
+hace el barrido de precios con las ramas de la API. Los libros a los que el listado no llega reciben su fila (solo la
+ruta) de la búsqueda suelta por ISBN del lector (scripts/amazon_isbn_sueltos.py), por este mismo camino.
 """
 from datetime import date
 
@@ -99,7 +100,8 @@ def registro(fila, arbol=None):
             precios[fmt] = f['precio_centimos']
         if f['asin'] == asin and isinstance(f.get('pvp_centimos'), int):
             pvp = f['pvp_centimos']
-    if not amazon:
+    categorias = rutas(fila.get('nodos'), arbol) if arbol else []
+    if not amazon and not categorias:  # la fila de una ficha buscada por ISBN puede traer solo su ruta
         return None
     nuevo = {'estado': 'ok', 'asin': asin, 'fecha': visto + 'T00:00:00', 'fuente': 'listado', 'amazon': amazon,
              'ficha': {'precios': precios, **({'pvp_centimos': pvp} if pvp else {})}}
@@ -109,7 +111,7 @@ def registro(fila, arbol=None):
         nuevo['portada_amazon'] = PORTADA.format(fila['imagen'])
     if (puesto := mas_vendido(fila)):
         nuevo['ficha']['mas_vendidos'] = [puesto]
-    if arbol and (categorias := rutas(fila.get('nodos'), arbol)):
+    if categorias:
         nuevo['categorias_amazon'] = categorias
     return nuevo
 
