@@ -36,6 +36,7 @@ import reading_cover_store as cover_store
 import portada_provisional
 import reading_author_links as third_party_links
 import site_clock
+import generos_jerarquia
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from editoriales_wikidata import wikidata_url  # noqa: E402
 
@@ -2498,15 +2499,26 @@ def in_default_view(b, anchor, group):
     return out_by_anchor(b, anchor) and not portada_provisional.es_provisional(b)
 
 
-# Filtros por las categorías de Amazon (David, 22/12): «Tipo de libro» > «Género» > «Subgénero», dependientes entre
-# sí, y la fila de grupos grandes arriba. Los datos los prepara scripts/amazon_rutas_catalogo.py a partir del barrido
-# de las categorías de Amazon; sin el fichero, el catálogo sigue con los filtros de antes.
+# Filtros por las categorías de Amazon (David, 22/12; árbol D6, 23/12, ADR 0012): Tipo de libro (la fila de arriba)
+# > Género > Subgénero > Sub-subgénero, dependientes entre sí. Los datos los prepara scripts/amazon_rutas_catalogo.py
+# a partir del barrido de las categorías de Amazon y de config/generos-jerarquia.json; sin el fichero, el catálogo
+# sigue con los filtros de antes. Las claves de faceta son las de antes por compatibilidad con las casillas y los
+# enlaces (#grande=…&tipo=…): «grande» es el tipo de libro, «tipo» el género, «gen» el subgénero y «sub» el resto.
 AMAZON_ROUTES_PATH = ROOT / 'data' / 'reading-amazon-rutas.json'
 ROUTE_FACETS = ('tipo', 'gen', 'sub', 'grande')
-ROUTE_LABELS = {'tipo': 'Tipo de libro', 'gen': 'Género', 'sub': 'Subgénero'}
-# Grupos que en la cascada bajan directos a los géneros (David, 22/12): los «tipos» de Novela son departamentos de
-# Amazon mezclados (Literatura y ficción, Humor, LGBTQ+…), no géneros de novela. Los de un solo tipo ya bajan solos.
-ROUTE_DIRECT = ('novela',)
+ROUTE_LABELS = {'grande': 'Tipo de libro', 'tipo': 'Género', 'sub': 'Sub-subgénero', 'gen': 'Subgénero'}
+# Tramo de edad de cada libro de Infantil y juvenil (primer nivel de ese tipo): lo fija render_outputs antes de pintar
+# nada (set_route_ages), para que las rutas y las tarjetas de todas las páginas usen los mismos números.
+ROUTE_AGES: dict = {}
+
+
+def set_route_ages(books):
+    """Edad recomendada de cada libro (ficha de Amazon o editorial) para el primer nivel de Infantil y juvenil."""
+    ages = {b['id']: b['edad_recomendada'] for b in books if b.get('edad_recomendada')}
+    if ages != ROUTE_AGES:
+        ROUTE_AGES.clear()
+        ROUTE_AGES.update(ages)
+        amazon_routes.cache_clear()
 
 
 def route_is_season(slug, name):
@@ -2524,7 +2536,7 @@ def amazon_routes():
     y cada ruta como índices «tipo|género|sub,sub|grande,grande». Las tarjetas llevan los números de sus rutas."""
     if not AMAZON_ROUTES_PATH.exists():
         return None
-    raw = json.loads(AMAZON_ROUTES_PATH.read_text(encoding='utf-8'))
+    raw = route_ages(json.loads(AMAZON_ROUTES_PATH.read_text(encoding='utf-8')))
     names = {k: sorted(((s, t) for s, t in raw['nombres'][k].items() if not route_is_season(s, t)), key=lambda item: genre_sort_key(item[1]))
              for k in ('tipo', 'gen', 'sub')}
     names['grande'] = [tuple(g) for g in raw['grandes']]
@@ -2536,7 +2548,44 @@ def amazon_routes():
         values.append(own)
         routes.append('|'.join(','.join(str(pos[k][s]) for s in own[k]) for k in ROUTE_FACETS))
     books = {bid: [i for i in idx if 0 <= i < len(routes)] for bid, idx in raw['libros'].items()}
-    return {'names': names, 'routes': routes, 'values': values, 'books': books}
+    return {'names': names, 'routes': routes, 'values': values, 'books': books, 'order': raw.get('orden') or {}}
+
+
+def route_ages(raw):
+    """Infantil y juvenil agrupa primero por edad (David, D6): en sus rutas el primer nivel (Infantil o Juvenil, el
+    departamento de Amazon) se cambia por el tramo de edad del libro; sin edad recomendada, el del departamento.
+    Solo se crean las rutas que usa algún libro, en un orden fijo (el de los datos)."""
+    jer = generos_jerarquia.Jerarquia()
+    edad = jer.cfg.get('edad') or {}
+    tipo_edad = edad.get('tipo')
+    if not tipo_edad:
+        return raw
+    bands = jer.bandas()
+    dept_name = raw['nombres'].get('tipo', {})
+    is_age = lambda text: text.split('|')[3:4] == [tipo_edad]
+    # Las rutas sin edad conservan su orden; detrás, las de edad (departamento → tramo) según aparecen.
+    routes = [t for t in raw['rutas'] if not is_age(t)]
+    index = {t: i for i, t in enumerate(routes)}
+    libros = {}
+    for bid, idx in raw['libros'].items():
+        out = []
+        for i in idx:
+            if not 0 <= i < len(raw['rutas']):
+                continue
+            text = raw['rutas'][i]
+            if is_age(text):
+                parts = text.split('|')
+                text = '|'.join([jer.banda_edad(ROUTE_AGES.get(bid, ''), dept_name.get(parts[0], ''))] + parts[1:])
+            if text not in index:
+                index[text] = len(routes)
+                routes.append(text)
+            if index[text] not in out:
+                out.append(index[text])
+        libros[bid] = out
+    used = {t.split('|')[0] for t in routes}
+    nombres = dict(raw['nombres'])
+    nombres['tipo'] = {**{s: t for s, t in nombres.get('tipo', {}).items() if s in used}, **{b['slug']: b['nombre'] for b in bands if b['slug'] in used}}
+    return {**raw, 'rutas': routes, 'libros': libros, 'nombres': nombres, 'orden': {'tipo': [b['slug'] for b in bands]}}
 
 
 def book_routes(b):
@@ -2558,12 +2607,13 @@ def amazon_tags(b, limit=None, extra=()):
     data = amazon_routes()
     if not data:
         return ''
-    names = {k: dict(data['names'][k]) for k in ('tipo', 'gen', 'sub')}
+    levels = ('grande', 'tipo', 'gen', 'sub')
+    names = {k: dict(data['names'][k]) for k in levels}
     chips, seen = [], set()
     for i in book_routes(b):
         val = data['values'][i]
         trail = []
-        for k in ('tipo', 'gen', 'sub'):
+        for k in levels:
             slugs = [s for s in val[k] if s in names[k]]
             if not slugs:
                 break
@@ -2571,7 +2621,7 @@ def amazon_tags(b, limit=None, extra=()):
                 if (k, s) not in seen:
                     seen.add((k, s))
                     href = '/recomendaciones/#' + '&'.join(f'{kk}={ss}' for kk, ss in trail + [(k, s)])
-                    chips.append((('tipo', 'gen', 'sub').index(k), f'<li><a href="{esc(href)}">{esc(names[k][s])}</a></li>'))
+                    chips.append((levels.index(k), f'<li><a href="{esc(href)}">{esc(names[k][s])}</a></li>'))
             trail.append((k, slugs[0]))
     if not chips:
         return ''
@@ -2596,7 +2646,7 @@ def route_filters(counts):
     if not data:
         return ''
     n = (lambda k, s: counts.get((k, s), 0)) if counts is not None else (lambda k, s: 0)
-    payload = {'names': {k: [[s, t, n(k, s)] for s, t in data['names'][k]] for k in ROUTE_FACETS}, 'routes': data['routes'], 'directo': list(ROUTE_DIRECT)}
+    payload = {'names': {k: [[s, t, n(k, s)] for s, t in data['names'][k]] for k in ROUTE_FACETS}, 'routes': data['routes'], 'orden': data['order']}
     script = '<script type="application/json" data-catalogue-routes>' + json.dumps(payload, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + '</script>'
     group = lambda k, label, extra='': (f'<details class="catalogue-facet" data-facet-group="{k}" data-route-facet{extra}><summary>{esc(label)} <small data-facet-selected></small></summary>'
                                        '<div class="catalogue-facet__options"></div></details>')
@@ -2604,7 +2654,7 @@ def route_filters(counts):
     # mismas casillas que lee la cascada de arriba, así que elegir en uno marca el otro sin lógica duplicada. Solo el
     # grupo grande queda fuera de escena: su mando es la fila de botones de arriba.
     off = ' data-facet-offstage hidden'
-    return script + group('tipo', ROUTE_LABELS['tipo']) + group('gen', ROUTE_LABELS['gen']) + group('sub', ROUTE_LABELS['sub']) + group('grande', 'Grupo', off)
+    return script + group('tipo', ROUTE_LABELS['tipo']) + group('gen', ROUTE_LABELS['gen']) + group('sub', ROUTE_LABELS['sub']) + group('grande', ROUTE_LABELS['grande'], off)
 
 
 # Facetas que el panel de filtros tiene que enseñar siempre (David, 23/12): con rutas de Amazon, Tipo/Género/Subgénero;
@@ -2632,7 +2682,7 @@ def route_chips(counts):
         return ''
     items = ''.join(f'<label class="catalogue-show-only__item"><input type="checkbox" value="{esc(s)}" data-show-only data-facet-for="grande" disabled><span>{esc(t)}</span></label>'
                     for s, t in data['names']['grande'] if counts is None or counts.get(('grande', s), 0))
-    return f'<fieldset class="catalogue-show-only catalogue-show-only--grandes" data-catalogue-show-only><legend class="sr-only">Grupos</legend>{items}</fieldset>' if items else ''
+    return f'<fieldset class="catalogue-show-only catalogue-show-only--grandes" data-catalogue-show-only><legend class="sr-only">Tipo de libro</legend>{items}</fieldset>' if items else ''
 
 
 def facet_counts(data, books, anchor):
@@ -5885,6 +5935,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
     fases = _Fases('render_outputs')
     books = validate(data, root)  # fija OFFERS_SWEEP
+    set_route_ages(data['libros'])
     fases.marca('validar')
     load_texts(root)
     WORK_EDITIONS.clear()
