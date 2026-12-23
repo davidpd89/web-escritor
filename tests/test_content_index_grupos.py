@@ -35,7 +35,7 @@ class Grupos(unittest.TestCase):
     def test_el_plan_decide_y_los_omitidos_dan_el_mismo_check(self):
         self.assertEqual(self.jobs['plan'], {'uses': './.github/workflows/ci-plan.yml', 'with': {'suite': 'indices'}})
         grupo, omitido = self.jobs['grupo'], self.jobs['omitido']
-        self.assertEqual(grupo['needs'], 'plan')
+        self.assertEqual(grupo['needs'], ['plan', 'esperar'])
         self.assertEqual(grupo['if'], "${{ !cancelled() && needs.plan.outputs.borrador != 'true' }}", 'plan caído = matriz completa, no grupos saltados')
         self.assertEqual(omitido['name'], grupo['name'], 'los checks obligatorios se llaman igual en los dos jobs')
         self.assertEqual(omitido['strategy']['matrix']['grupo'], '${{ fromJSON(needs.plan.outputs.omitidos) }}')
@@ -74,12 +74,29 @@ class Grupos(unittest.TestCase):
                   for p in self.jobs['grupo']['steps'] if SI_GRUPO.match(str(p.get('if', '')))}
         self.assertEqual(sorted(usados), sorted(self.grupos))
 
-    def test_el_check_content_indexes_agrega_todos_los_grupos(self):
-        agregadora = self.jobs['content-indexes']
-        self.assertEqual(agregadora['needs'], 'grupo')
-        self.assertEqual(agregadora['if'], 'always()', 'sin always() un grupo rojo dejaría el check en «skipped»')
-        self.assertIn('needs.grupo.result', str(agregadora['steps']))
+    def test_un_solo_job_espera_al_constructor_y_no_bloquea(self):
+        """23/12: los tres grupos esperaban cada uno con su runner parado (1.012 min/día). Espera un job solo; si se
+        salta o falla, los grupos corren igual y el check obligatorio nunca queda en «skipped»."""
+        esperar = self.jobs['esperar']
+        self.assertEqual(esperar['needs'], 'plan')
+        self.assertIn('!cancelled()', esperar['if'])
+        self.assertIn("needs.plan.outputs.borrador != 'true'", esperar['if'])
+        self.assertIn("github.event_name == 'pull_request'", esperar['if'])
+        self.assertIn('!cancelled()', self.jobs['grupo']['if'], 'sin !cancelled() un «esperar» saltado saltaría los grupos')
+        self.assertEqual(esperar['permissions'].get('actions'), 'read')
+        self.assertNotIn('content-indexes', self.jobs, 'el agregador no obligatorio se sustituyó por «esperar»')
+        paso = next(p for p in esperar['steps'] if p.get('id') == 'esperar')
+        self.assertEqual(paso['env']['PRODUCTOR'], 'required-merge-gate.yml')
+        materializar = next(p for p in self.jobs['grupo']['steps'] if p.get('name') == 'Materializar generados')
+        self.assertIn("needs.esperar.outputs.hay == 'false'", str(materializar['with']['esperar-en-pr']))
 
+    def test_la_clave_que_espera_es_la_de_materializar(self):
+        accion = yaml.safe_load((ROOT / '.github' / 'actions' / 'materializar' / 'action.yml').read_text(encoding='utf-8'))
+        restore = next(p for p in accion['runs']['steps'] if p.get('id') == 'restore')
+        prefijo = restore['with']['key'].split('${{')[0]
+        paso = next(p for p in self.jobs['esperar']['steps'] if p.get('id') == 'esperar')
+        self.assertEqual(paso['env']['CLAVE'].split('${{')[0], prefijo,
+                         'si cambia la versión de la caché en materializar, cámbiala también en «esperar»')
 
 if __name__ == '__main__':
     unittest.main()
