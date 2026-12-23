@@ -94,6 +94,23 @@ EDITION_NOISE = re.compile(
     r'\([^)]*\)|\[[^\]]*\]|edicion (?:especial|limitada|de bolsillo|ilustrada|de coleccionista|exclusiva)[^.:]*'
     r'|coleccion especial|ediciones? iconicas?|con prologo de .*|incluye prologo.*|basado en la obra de .*')
 _SUBTITLE = re.compile(r'\s*(?::|\s[-–—]\s)\s*.*$')
+# Título bilingüe «Las pruebas del Tarot / The Tarot Trials»: el tramo final tras « / » (con espacios a los dos lados)
+# es el título original en inglés y no distingue la obra. Solo si ese tramo lleva palabras vacías del inglés y
+# ninguna del español: «… / Primera serie», «Ivan Ilich /Historia de un caballo» (dos obras) o «… / 11 Antigua
+# Alianza» se quedan. Las barras de colección («(Nuevos Tiempos / Policiaca)») ya caen con los paréntesis.
+# Lo que sigue a «:» se conserva («… / Becoming Brianna: 4» → «…: 4»): el número de tomo sigue separando obras.
+_BILINGUAL_TAIL = re.compile(r'\s/\s(?P<tail>[^/:]+)(?P<rest>:[^/]*)?$')
+_EN_WORDS = frozenset('the of and with from my your our his her their to an in on is are for at by how what who '
+                      'why when this that it its into not you we be me s girl boy woman life love becoming'.split())
+_ES_WORDS = frozenset('el la los las de del y en un una unos unas por para con sin su sus mi tu que al lo es serie'.split())
+
+
+def _strip_bilingual(t: str) -> str:
+    m = _BILINGUAL_TAIL.search(t)
+    if not m or not m.start():
+        return t
+    words = set(re.findall(r'[a-z]+', m.group('tail')))
+    return t[:m.start()] + (m.group('rest') or '') if words & _EN_WORDS and not words & _ES_WORDS else t
 
 
 def work_key(title, *, subtitle=True) -> str:
@@ -101,7 +118,7 @@ def work_key(title, *, subtitle=True) -> str:
 
     Con `subtitle=False` conserva lo que sigue a «:» (así lo usa la agrupación pública, que no debe fundir
     «Dune: Mesías» con «Dune»); con `subtitle=True` es la clave de MEDICIÓN de duplicados probables."""
-    t = EDITION_NOISE.sub(' ', _plain(title or ''))
+    t = _strip_bilingual(re.sub(r'\s+', ' ', EDITION_NOISE.sub(' ', _plain(title or ''))).strip())
     if subtitle:
         t = _SUBTITLE.sub('', t)
     return re.sub(r'[^a-z0-9]+', ' ', t).strip() or str(title)
