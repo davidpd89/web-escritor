@@ -1,0 +1,24 @@
+import {chromium} from 'playwright';
+import {fichasDelIndice} from './lib/catalogo-indice.mjs';
+import {enListado, facetasDeLaPagina, hoyMadrid, tablaDeRutas, reglas} from './lib/reglas-catalogo.mjs';
+const b = await chromium.launch({headless: true, timeout: 280000});
+const ctx = await b.newContext();
+await ctx.route('**/assets/reading-market.json', r => r.fulfill({json: {schema_version: 1, offers: [], ratings: [], sales_ranks: []}}));
+const page = await ctx.newPage();
+await page.goto('http://127.0.0.1:4199/recomendaciones/#sub=autoras&paginas=larga', {waitUntil: 'domcontentloaded'});
+await page.waitForFunction(() => document.querySelector('[data-reading-catalogue]')?.dataset.catalogueReady === 'true' && !document.querySelector('[data-reading-catalogue]').dataset.facetsPending, null, {timeout: 120000});
+const model = (await fichasDelIndice(page)).map(c => c.dataset);
+const c = {day: await hoyMadrid(page), tabla: await tablaDeRutas(page), facetas: await facetasDeLaPagina(page)};
+const hits = model.filter(d => enListado(d, {sub: ['autoras'], paginas: 'larga'}, c));
+console.log('modelo', hits.map(d => [d.bookId, d.pages, d.rutas, JSON.stringify(reglas.routesOf(d, c.tabla))]));
+const sinPag = model.filter(d => enListado(d, {sub: ['autoras']}, c));
+console.log('modelo sin paginas', sinPag.length, 'facetas', c.facetas.join(','));
+console.log(await page.evaluate(id => {
+  const root = document.querySelector('[data-reading-catalogue]');
+  const box = document.querySelector('input[data-facet="sub"][value="autoras"]');
+  return {count: root.querySelector('[data-catalogue-count]').textContent, checked: box?.checked, nBoxes: document.querySelectorAll('input[data-facet="sub"][value="autoras"]').length, pag: document.querySelector('[data-filter="paginas"]').value};
+}, hits[0]?.bookId));
+await page.evaluate(() => { location.hash = 'sub=autoras'; });
+await page.waitForTimeout(3000);
+console.log('solo sub', await page.evaluate(() => document.querySelector('[data-catalogue-count]').textContent));
+await b.close();

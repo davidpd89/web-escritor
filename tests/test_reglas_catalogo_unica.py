@@ -22,6 +22,8 @@ COPIAS = [
     re.compile(r'lower\s*>\s*today'),
     re.compile(r"\['grupo',\s*'genero',\s*'edad',\s*'formato'\]\.includes"),
     re.compile(r"card\.dataset\.categories\.split\(' '\)\.includes\(value\)"),
+    # Texto de búsqueda rehecho sin la editorial (el índice v2 ya no trae `search`, #2744): usar reglas.searchSource.
+    re.compile(r'search\s*\|\|\s*`\$\{d\.title\}'),
 ]
 
 
@@ -32,7 +34,8 @@ class ReglaUnica(unittest.TestCase):
         self.assertEqual(src.count('// </reglas-catalogo>'), 1)
         # El motor filtra con el bloque, no con una versión propia.
         for uso in ('catalogueRules.viewOk(', 'catalogueRules.coverOk(', 'catalogueRules.routesMatch(',
-                    'catalogueRules.pricedForSort(', 'catalogueRules.releasedBy(', 'catalogueRules.bounds('):
+                    'catalogueRules.pricedForSort(', 'catalogueRules.releasedBy(', 'catalogueRules.bounds(',
+                    'catalogueRules.searchSource('):
             self.assertIn(uso, src, uso)
 
     def test_sin_copias_en_los_qa(self):

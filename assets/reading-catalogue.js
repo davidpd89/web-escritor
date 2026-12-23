@@ -159,7 +159,9 @@ const catalogueRules = (() => {
   // Grupo: puede haber varios separados por espacios; el resto de casillas, en `categories`.
   const groups = d => (d.group || '').split(' ');
   const categories = d => (d.categories || '').split(' ');
-  return {pick, exactDay, ageDays, inWeek, bounds, dates, releasedBy, upcomingBy, freshBy, view, viewOk, inView, coverOk, priceSortFormat, formatPrices, priceOf, pricedForSort, ROUTE_KEYS, routeTable, routesOf, routeOk, routesMatch, routeValues, groups, categories};
+  // Texto donde busca el buscador: `search` del índice o, sin él (índice v2, #2744), título, autor, editorial e ISBN.
+  const searchSource = (d, isbn = '') => d.search || `${d.title} ${d.author} ${d.publisher || ''} ${d.isbn || isbn || ''}`;
+  return {searchSource, pick, exactDay, ageDays, inWeek, bounds, dates, releasedBy, upcomingBy, freshBy, view, viewOk, inView, coverOk, priceSortFormat, formatPrices, priceOf, pricedForSort, ROUTE_KEYS, routeTable, routesOf, routeOk, routesMatch, routeValues, groups, categories};
 })();
 // </reglas-catalogo>
 
@@ -409,7 +411,7 @@ const readingOffers = (() => {
   };
   const form = root.querySelector('[data-catalogue-filters]');
   let cards, hasDiscounts;
-  const searchOf = card => card.search ?? (card.search = normalize(card.dataset.search || `${card.dataset.title} ${card.dataset.author} ${card.dataset.publisher || ''} ${card.dataset.isbn || card.isbn || ''}`));
+  const searchOf = card => card.search ?? (card.search = normalize(catalogueRules.searchSource(card.dataset, card.isbn)));
   // Relevancia (19/12, David): «alana» debe traer primero a la autora Alana, no títulos con «catalana».
   // Palabra exacta > inicio de palabra; el autor pesa más que el título y este más que la editorial.
   const wordsOf = s => normalize(s || '').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
