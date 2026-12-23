@@ -322,7 +322,9 @@ def sin_editorial_en_titulo(titulo, editorial):
 # ilustrada», «cantos tintados») se respetan. Un detector, dos usos: tidy_title al entrar y el reparador de entrada.
 ETIQUETA_EDICION = re.compile(
     r'\s*\((?:edici[oó]n en (?:español|castellano)|(?:spanish|español) edition|versi[oó]n (?:en )?(?:español|castellano)'
-    r'|(?:ed(?:ici[oó]n|\.)\s*)?(?:en )?tapa (?:blanda|dura)|(?:edici[oó]n )?(?:de )?bolsillo|r[uú]stica)\s?\)'
+    r'|(?:ed(?:ici[oó]n|\.)\s*)?(?:en )?tapa (?:blanda|dura)|(?:edici[oó]n )?(?:de )?bolsillo|r[uú]stica'
+    # «Permafrost (traducción en lengua española)» (23/12, 3 fichas): en un catálogo en español no distingue obra.
+    r'|traducci[oó]n (?:en|a la) lengua (?:española|castellana))\s?\)'
     # Formato suelto, sin paréntesis, como segmento propio que cierra el título o va antes de «(», «:» o «/» (22/12,
     # 30 fichas): «Gilead- rústica (Narrativa)», «Manifestar - Tapa Blanda: 7 pasos…», «Bikinis creativos. Edición tapa
     # blanda: …», «…del Dr. Carabba: Edición en tapa blanda», «La bomba ED. Rustica: 1». Solo el formato pelado: «edición
@@ -339,7 +341,9 @@ ETIQUETA_EDICION = re.compile(
     # «Edición/versión en español» sin paréntesis, tras un separador y cerrando el título o antes de «(»/«:» (19/12,
     # 3 fichas): «Red Room (Novela gráfica) - Edición en Español», «…(Autoayuda y superación), versión en español»,
     # «School Bus Graveyard 1: Edición en español (Random Cómics)». Sin separador o seguida de texto se respeta.
-    r'|\s*[-–,:]\s*(?:edici[oó]n|versi[oó]n) en (?:español|castellano)(?=\s*(?:$|\(|:))', re.I)
+    # 23/12: también tras « | » y en adjetivo, «Los diarios de la boticaria 13 | Edición española». Solo cerrando el
+    # título o antes de «(»/«:»: «Sapiens - Edición estuche…» o «edición española de lujo» siguen.
+    r'|\s*[-–,:|]\s*(?:edici[oó]n|versi[oó]n) (?:en (?:español|castellano)|española|castellana)(?=\s*(?:$|\(|:))', re.I)
 
 
 def etiqueta_de_edicion(titulo):
