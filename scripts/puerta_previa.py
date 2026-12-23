@@ -80,7 +80,7 @@ VERIFICADORES_TRAS_FUSIONAR = {
         rf'^(?:{_JS_PUBLICO}|data/analytics-events\.json|scripts/check-analytics-taxonomy\.py)$'),
     'scripts/check-runtime-scoping.py': re.compile(rf'^(?:{_JS_PUBLICO}|scripts/check-runtime-scoping\.py)$'),
     # 21/12: variable sin declarar en reading-catalogue.js (#2599) rompió la búsqueda sin que lo viera ningún contrato.
-    'scripts/check-js-lint.py': re.compile(r'^(?:assets/[^/]+\.js|eslint\.config\.mjs|scripts/check-js-lint\.py)$'),
+    'scripts/check-js-lint.py': re.compile(r'^(?:assets/[^/]+\.js|qa/.+\.mjs|eslint\.config\.mjs|scripts/check-js-lint\.py)$'),
 }
 PIDE_RECOMENDACIONES = re.compile(r'No such file or directory: .{0,200}recomendaciones')
 # Tras el corte (ADR 0002) lo generado local (recomendaciones/, editoriales/, pagefind/) puede ir por detrás de

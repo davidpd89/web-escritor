@@ -5,3 +5,4 @@ tarea: "jefe12 16/12 (qa/recorrido-bugs-movil.mjs, publicada, Pixel 7 + iPhone 1
 pr: "#2370"
 ---
 jefe12 16/12 (qa/recorrido-bugs-movil.mjs, publicada, Pixel 7 + iPhone 13): pestañas Novedades/Todos/Próximos tardan 4-6 s en activarse tras el primer toque (muestra «Preparando la búsqueda en todo el catálogo…» y la pestaña vieja sigue marcada). Repro: abrir /recomendaciones/ en móvil emulado, tocar «Novedades» sin esperar. Gravedad baja-media (funciona, sin feedback).
+  - 23/12: SIGUE en vivo. Novedades 7-8 s, Próximos 10-14 s, Todos 4 s en el primer toque (Pixel 7 e iPhone 13). Misma causa que la fila 026 (crear el DOM del catálogo entero)
