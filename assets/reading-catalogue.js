@@ -297,21 +297,26 @@ const readingOffers = (() => {
     return {schema_version: 1, version: data.version, total, page_size: data.page_size, cols, rows};
   };
   // Índice compacto (recomendaciones/indice-catalogo.json): atributos de todas las tarjetas.
-  const readIndex = async () => {
+  const readIndex = async (beforeParse = () => Promise.resolve()) => {
     const url = new URL(root.dataset.catalogueIndex, location.href);
     if (url.origin !== location.origin || url.pathname !== '/recomendaciones/indice-catalogo.json' || url.hash || !/^(\?v=[0-9a-f]{1,32})?$/.test(url.search)) throw new Error('Invalid catalogue index');
     const indexVersion = /^\?v=([0-9a-f]{1,32})$/.exec(url.search)?.[1];
     // Ruta fija más la versión ya validada: nada del atributo llega tal cual a fetch.
     const response = await fetch('/recomendaciones/indice-catalogo.json' + (indexVersion ? '?v=' + encodeURIComponent(indexVersion) : ''), { signal: AbortSignal.timeout(30000) });
     if (!response.ok) throw new Error('Catalogue index unavailable');
-    const data = decodeIndex(await response.json());
+    // Leer el JSON (4 MB) y deshacer sus columnas son dos tareas largas: entre ellas se cede el hilo para que un toque
+    // o un frame no esperen a las dos seguidas.
+    await beforeParse();
+    const raw = await response.json();
+    await yieldTask();
+    const data = decodeIndex(raw);
     if (data?.schema_version !== 1 || !Array.isArray(data.cols) || !Array.isArray(data.rows) || !Number.isSafeInteger(data.page_size) || data.page_size < 1 || !data.cols.includes('book-id') || !data.cols.every(col => /^[a-z][a-z-]*$/.test(col))) throw new Error('Invalid catalogue index');
     return data;
   };
   // Cada libro es un registro; el <li> solo se crea para los de la página visible.
   const camel = name => name.replace(/-([a-z])/g, (m, c) => c.toUpperCase());
   class Card {
-    constructor(dataset, el = null, attrs = null) { this.dataset = dataset; this.el = el; this.attrs = attrs; this.isbn = ''; this.order = 0; }
+    constructor(dataset, el = null, attrs = null) { this.dataset = dataset; this.el = el; this.attrs = attrs; this.isbn = ''; this.order = 0; this.memo = null; }
   }
   const cardFromElement = el => { const card = new Card(el.dataset, el); card.isbn = el.querySelector('[data-isbn]')?.dataset.isbn || ''; return card; };
   const elementOf = card => {
@@ -324,15 +329,17 @@ const readingOffers = (() => {
     }
     return card.el = el;
   };
-  const cardsFromIndex = (data, start = data.page_size) => {
-    const keys = data.cols.map(camel);
-    return data.rows.slice(start).map((row, k) => {
+  // A trozos (inSlices): las 26.000 de una vez eran otra tarea larga justo después de leer el índice.
+  const cardsFromIndex = async (data, start = data.page_size) => {
+    const keys = data.cols.map(camel), rows = data.rows.slice(start), out = new Array(rows.length);
+    await inSlices(rows, (row, k) => {
       const dataset = {};
       for (let c = 0; c < keys.length; c++) if (row[c] !== '') dataset[keys[c]] = keys[c] === 'noCover' ? '' : String(row[c]);
       const card = new Card(dataset);
       lazyCards.set(card, {page: Math.floor((k + start) / data.page_size) + 1});
-      return card;
+      out[k] = card;
     });
+    return out;
   };
   // El HTML de una tarjeta se pide a su página estática solo al pintarla.
   const pageCache = new Map();
@@ -350,16 +357,17 @@ const readingOffers = (() => {
   };
   const lazyCards = new WeakMap();
   let paintJob = 0, paintDone = Promise.resolve(), fullCards = null;
-  const hydrate = async () => {
+  const hydrate = async (beforeParse = () => Promise.resolve()) => {
 
 
     try {
       let parts = null, data = null;
-      if (root.dataset.catalogueIndex) { try { data = await readIndex(); } catch { data = null; } }
+      if (root.dataset.catalogueIndex) { try { data = await readIndex(beforeParse); } catch { data = null; } }
       // Un índice de otra versión o total no se usa: se lee de las páginas.
       if (data && (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal) || (!formatPage && cards.length !== Math.min(data.page_size, data.rows.length)))) data = null;
       if (data) {
-        parts = cardsFromIndex(data, formatPage ? 0 : data.page_size);
+        await yieldTask();
+        parts = await cardsFromIndex(data, formatPage ? 0 : data.page_size);
       } else {
         const pages = await Promise.all(continuation.map(link => readPage(link)));
         const other = pages.find(page => page.version !== root.dataset.catalogueVersion);
@@ -455,9 +463,9 @@ const readingOffers = (() => {
     if (!max) return searchOf(card).includes(term);
     return searchOf(card).includes(term) || fieldWords(card).some(words => words.some(w => nearTerm(term, w, max)));
   };
-  let fuzzyQuery = null;
+  let fuzzyQuery = null, cardsEpoch = 0;
   const indexCards = list => {
-    cards = list;
+    cards = list; cardsEpoch++;
     cards.forEach((card, i) => { card.order = i; });
     hasDiscounts = cards.some(card => card.dataset.formatDiscounts);
   };
@@ -523,6 +531,11 @@ const readingOffers = (() => {
   }
   const routeTable = catalogueRules.routeTable(routeData);
   const boxes = form ? [...form.querySelectorAll('input[data-facet]')] : [];
+  // Las casillas no cambian tras crearse: por faceta y con su <label>, para no recorrer las 1.500 en cada pintura.
+  const boxesByFacet = new Map();
+  for (const b of boxes) { const k = b.dataset.facet; if (!boxesByFacet.has(k)) boxesByFacet.set(k, []); boxesByFacet.get(k).push(b); }
+  const boxesOf = k => boxesByFacet.get(k) || [];
+  const labelOfBox = new WeakMap(), labelOf = box => { let label = labelOfBox.get(box); if (label === undefined) labelOfBox.set(box, label = box.closest('label')); return label; };
   const KNOWN_FACETS = ['grupo', 'genero', 'edad', 'formato'], pageFacets = new Set(boxes.map(b => b.dataset.facet));
   const FACETS = [...KNOWN_FACETS.filter(k => pageFacets.has(k) || !boxes.length), ...[...pageFacets].filter(k => !KNOWN_FACETS.includes(k))];
 
@@ -604,7 +617,7 @@ const readingOffers = (() => {
   const outOfRange = f => f.type === 'number' && f.value !== '' && !(f.value >= NUMBER_LIMITS[0] && f.value <= NUMBER_LIMITS[1]);
   const fieldValue = f => f.type === 'checkbox' ? (f.checked ? f.value : '') : outOfRange(f) ? '' : f.value.trim();
   const setField = (f, value) => { if (f.type === 'checkbox') { f.checked = !!value; f.value = value || '1'; } else { f.value = value; if (outOfRange(f)) f.value = ''; } };
-  const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled ? '' : fieldValue(f)])), ...Object.fromEntries(FACETS.map(k => [k, boxes.filter(b => b.dataset.facet === k && b.checked).map(b => b.value)]))});
+  const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled ? '' : fieldValue(f)])), ...Object.fromEntries(FACETS.map(k => [k, boxesOf(k).filter(b => b.checked).map(b => b.value)]))});
   // Vistas Kindle y Audiolibros (20/12, David): pulsar «Kindle» arriba es exactamente marcar solo Kindle en el panel.
   // El modo es «un solo formato marcado que tiene vista propia»: URL, título, h1, cabecera y enlaces pasan a los de esa vista.
   const formatRoutes = (() => {
@@ -707,14 +720,17 @@ const readingOffers = (() => {
   };
   const formatDiscounts = card => (card.dataset.formatDiscounts || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , checked]) => readingOffers.current(checked)).map(([formato, pct]) => ({formato, pct: Number(pct)}));
 
-  let memo = new Map();
-  const memoFor = card => { let m = memo.get(card); if (!m) memo.set(card, m = {}); return m; };
+  // Lo calculado de cada tarjeta (fechas, rutas, categorías) va en la propia tarjeta: no depende del mercado, así que
+  // refrescar precios (cada minuto y al volver a la pestaña) ya no lo tira entero. Solo los formatos dependen de las
+  // ofertas: llevan la época del mercado en que se calcularon (marketEpoch).
+  let marketEpoch = 0;
+  const memoFor = card => card.memo || (card.memo = {});
   const cardCategories = card => { const m = memoFor(card); return m.cats || (m.cats = catalogueRules.categories(card.dataset)); };
   const cardGroups = card => { const m = memoFor(card); return m.groups || (m.groups = catalogueRules.groups(card.dataset)); };
   // «Solo mostrar» (David, 21/12): casillas arriba que reflejan las de «Tipo de libro»; se suman y sin ninguna sale todo.
   const showOnly = [...root.querySelectorAll('input[data-show-only]')];
   // La fila de grupos grandes (data-facet-for="grande") usa el mismo mecanismo con su grupo oculto del panel.
-  const groupBox = (value, facet = 'grupo') => boxes.find(b => b.dataset.facet === facet && b.value === value);
+  const groupBox = (value, facet = 'grupo') => boxesOf(facet).find(b => b.value === value);
   const chipBox = s => groupBox(s.value, s.dataset.facetFor || 'grupo');
   const syncShowOnly = () => { for (const s of showOnly) { const b = chipBox(s); s.checked = Boolean(b?.checked); } };
   // Categorías en cascada, como en Pasajes (David, 22/12; árbol D6 23/12, ADR 0012): un solo camino Tipo de libro >
@@ -728,7 +744,7 @@ const readingOffers = (() => {
   const fixedOrder = k => { const list = routeData?.orden?.[k]; return Array.isArray(list) ? list : []; };
   const orderRank = (k, v) => { const i = fixedOrder(k).indexOf(v); return i < 0 ? Infinity : i; };
   const ROUTE_ORDER = ['grande', 'tipo', 'gen', 'sub'];
-  const routeBoxes = k => boxes.filter(b => b.dataset.facet === k);
+  const routeBoxes = k => boxesOf(k).slice();
   const checkedIn = k => routeBoxes(k).filter(b => b.checked);
   const tipoNames = new Set((routeData?.names?.tipo || []).map(x => x[1]));
   // «Sociología (Sociedad)»: el tipo entre paréntesis sobra dentro de la cascada, que ya lo lleva en el camino.
@@ -835,7 +851,7 @@ const readingOffers = (() => {
   const estadoOk = (card, v) => catalogueRules.viewOk(effectiveView(v), () => hasReleased(card), () => hasUpcoming(card), () => isFresh(card));
 
   const freshDate = card => (card.dataset.dates === undefined ? [card.dataset.published || ''] : cardDates(card)).filter(inWeek).sort().pop() || '';
-  const cardFormats = card => { const m = memoFor(card); return m.formats || (m.formats = new Set([...(card.dataset.formats || '').split(' '), ...offersFor(card.dataset.bookId).map(o => o.formato)])); };
+  const cardFormats = card => { const m = memoFor(card); if (m.formatsEpoch !== marketEpoch) { m.formatsEpoch = marketEpoch; m.formats = new Set([...(card.dataset.formats || '').split(' '), ...offersFor(card.dataset.bookId).map(o => o.formato)]); } return m.formats; };
 
   const pruneOffers = readingOffers.prune;
   const matchingOffers = (card, v) => [...offersFor(card.dataset.bookId).map(o => ({formato: o.formato, pct: discount(o)})), ...formatDiscounts(card)].filter(o => (!priceFormats(v).length || priceFormats(v).includes(o.formato)) && (!v.descuento || o.pct >= Number(v.descuento)));
@@ -882,7 +898,7 @@ const readingOffers = (() => {
     });
   };
   function renderMarket() {
-    offersIndex = new Map(); ratingsIndex = new Map(); ranksIndex = new Map(); memo = new Map();
+    offersIndex = new Map(); ratingsIndex = new Map(); ranksIndex = new Map(); marketEpoch++;
     for (const r of market.sales_ranks.filter(validRank)) if (!ranksIndex.has(r.libro_id) || ranksIndex.get(r.libro_id).posicion > r.posicion) ranksIndex.set(r.libro_id, r);
     for (const offer of market.offers.filter(validOffer)) {
       if (!offersIndex.has(offer.libro_id)) offersIndex.set(offer.libro_id, []);
@@ -900,7 +916,9 @@ const readingOffers = (() => {
       f.closest('label').hidden = f.disabled;
     }
 
-    const best = Math.max(0, ...cards.map(card => Math.max(0, ...matchingOffers(card, {}).map(o => o.pct))));
+    // Solo miran ofertas las tarjetas que tienen alguna (antes se creaban 26.000 listas vacías en cada refresco).
+    let best = 0;
+    for (const card of cards) if (card.dataset.formatDiscounts || offersIndex.has(card.dataset.bookId)) for (const o of matchingOffers(card, {})) if (o.pct > best) best = o.pct;
     for (const o of root.querySelectorAll('[data-filter="descuento"] option')) if (o.value) o.disabled = !readingOffers.pending && Number(o.value) > best;
     const valid = {offers: validOffer, ratings: validRating, sales_ranks: validRank};
     for (const o of root.querySelectorAll('[data-sort-market]')) { const k = o.dataset.sortMarket; o.disabled = !market[k]?.some(valid[k]); o.hidden = o.disabled && k === 'sales_ranks'; }
@@ -915,7 +933,9 @@ const readingOffers = (() => {
   const lowerOf = card => boundsOf(card).lower;
   const rangeOf = card => { const pages = Number(card.dataset.pages); return !pages ? '' : pages < 200 ? 'breve' : pages < 400 ? 'media' : pages < 600 ? 'larga' : 'muy-larga'; };
 
-  const textMatch = (card, v) => v.q && v.q === fuzzyQuery
+  // Sin texto buscado casan todas: antes se normalizaba el texto de las 26.000 tarjetas para comparar con '' (~1 s en
+  // móvil con CPU 4x en el primer toque de una pestaña, 23/12).
+  const textMatch = (card, v) => !v.q ? true : v.q === fuzzyQuery
     ? queryOf(v).every(([term, flat]) => fuzzyTerm(card, term) || (flat && compactOf(card).includes(flat)))
     : queryOf(v).every(([term, flat]) => searchOf(card).includes(term) || (flat && compactOf(card).includes(flat)));
   // Sin portada real (portada provisional) no sale en el listado salvo al buscar por texto: la ficha sigue y vuelve sola al llegar la portada.
@@ -944,20 +964,21 @@ const readingOffers = (() => {
     return m[key] || (m[key] = new Set(k === 'grupo' ? cardGroups(card) : cardCategories(card)));
   }
   let dateLimits = {low: '', high: ''}, syncDates = () => {};
-  function renderFacets(v) {
-    if (!form) return;
-    const typed = pick(v.grupo).length > 0, viewMode = formatRoutes[''] ? formatMode(v) : '';
-
+  // Recuentos del panel en dos pasos (23/12, primer toque en móvil): `facetTally` recorre las tarjetas y `renderFacets`
+  // pinta. El recorrido de las 26.000 era una sola tarea de 2-4 s con CPU 4x que retrasaba también el pintado de las
+  // tarjetas de la vista pedida; ahora va a trozos (renderFacetsLater) y su resultado se guarda para el mismo estado, así
+  // que buscar dentro de un filtro o «Ver todas» solo repintan.
+  const facetSources = () => ({pagesField: form.querySelector('select[data-filter="paginas"]'), priceField: form.querySelector('[data-filter="precio_min"]'), dateField: form.querySelector('[data-filter="desde"]')});
+  function facetTally(v) {
     const totalsBy = new Map(FACETS.map(k => [k, new Set()])), countsBy = new Map(FACETS.map(k => [k, new Map()]));
 
     const perFormat = !v.precio_formato && Boolean(v.descuento || v.precio_min || v.precio_max), others = FACETS.filter(k => k !== 'formato');
     const bump = (k, x) => { const counts = countsBy.get(k); counts.set(x, (counts.get(x) || 0) + 1); };
-    const pagesField = form.querySelector('select[data-filter="paginas"]'), pageV = v.paginas ? {...v, paginas: ''} : v, pageCounts = new Map();
+    const {pagesField, priceField, dateField} = facetSources(), pageV = v.paginas ? {...v, paginas: ''} : v, pageCounts = new Map();
     let anyRange = false;
-    const priceField = form.querySelector('[data-filter="precio_min"]'), dateField = form.querySelector('[data-filter="desde"]');
     const priceV = v.precio_min || v.precio_max ? {...v, precio_min: '', precio_max: ''} : v, dateV = v.desde || v.hasta ? {...v, desde: '', hasta: ''} : v, priceFmts = priceFormats(v);
     let lowPrice = Infinity, highPrice = -Infinity, lowDate = '', highDate = '';
-    for (const card of cards) {
+    const add = card => {
       if (pagesField && rangeOf(card)) anyRange = true;
       // Sin filtro de precio o de fecha, sus límites salen de los libros de la vista (23/12, fila 024): con «||» entraban
       // también los próximos y «Publicado desde» dejaba elegir hasta 2027 con 0 libros.
@@ -970,11 +991,45 @@ const readingOffers = (() => {
       if (!failing.length && FACETS.includes('formato')) for (const x of facetValues(card, 'formato')) if (baseMatch(card, perFormat ? {...v, formato: [x]} : v)) bump('formato', x);
       if (priceField && !failing.length && facetMatch(card, v, 'formato') && (priceV === v ? inBase() : baseMatch(card, priceV))) for (const [f, c] of formatPrices(card)) if (!priceFmts.length || priceFmts.includes(f)) { if (c < lowPrice) lowPrice = c; if (c > highPrice) highPrice = c; }
       if (dateField && !failing.length && facetMatch(card, v, 'formato') && (dateV === v ? inBase() : baseMatch(card, dateV))) { const b = boundsOf(card); if (b.lower && (!lowDate || b.lower < lowDate)) lowDate = b.lower; if (b.upper && b.upper > highDate) highDate = b.upper; }
-      if (failingPlain.length > 1 || !facetMatch(card, v, 'formato') || !inBase()) continue;
+      if (failingPlain.length > 1 || !facetMatch(card, v, 'formato') || !inBase()) return;
       if (!failingPlain.length) for (const k of ROUTE_FACETS) for (const x of routeValues(card, v, k)) bump(k, x);
-      if (!routeFine) continue;
+      if (!routeFine) return;
       for (const k of failingPlain.length ? failingPlain : others.filter(k => !ROUTE_FACETS.includes(k))) for (const x of facetValues(card, k)) bump(k, x);
+    };
+    return {add, done: () => ({totalsBy, countsBy, pageCounts, anyRange, lowPrice, highPrice, lowDate, highDate})};
+  }
+  // La clave es todo lo que cambia los recuentos: el estado, las tarjetas, el mercado y el día (novedades, próximos).
+  let facetCache = null;
+  const facetKey = v => JSON.stringify(v) + '|' + cardsEpoch + '|' + marketEpoch + '|' + today();
+  const tallyAll = (v, key = facetKey(v)) => { if (facetCache?.key !== key) { const t = facetTally(v); for (const card of cards) t.add(card); facetCache = {key, counts: t.done()}; } return facetCache.counts; };
+  // Ceder el hilo entre trozos: scheduler.yield donde existe (vuelve antes que otras tareas), si no setTimeout.
+  const yieldTask = () => globalThis.scheduler?.yield ? globalThis.scheduler.yield() : new Promise(resolve => setTimeout(resolve, 0));
+  const SLICE_MS = 35;
+  // Recorre `list` a trozos de SLICE_MS; `stale()` cierto entre trozos lo abandona (devuelve false).
+  const inSlices = async (list, fn, stale = () => false) => {
+    for (let i = 0; i < list.length;) {
+      const stop = performance.now() + SLICE_MS;
+      do fn(list[i], i); while (++i < list.length && performance.now() < stop);
+      if (i < list.length) { await yieldTask(); if (stale()) return false; }
     }
+    return true;
+  };
+  async function renderFacetsLater(v, job) {
+    if (!form) return true;
+    const key = facetKey(v);
+    if (facetCache?.key !== key) {
+      const t = facetTally(v);
+      if (!await inSlices(cards, t.add, () => job !== facetJob) || job !== facetJob) return false;
+      facetCache = {key, counts: t.done()};
+    }
+    renderFacets(v, facetCache.counts);
+    return true;
+  }
+  function renderFacets(v, counts = null) {
+    if (!form) return;
+    counts = counts || tallyAll(v);
+    const typed = pick(v.grupo).length > 0, viewMode = formatRoutes[''] ? formatMode(v) : '';
+    const {totalsBy, countsBy, pageCounts, anyRange, lowPrice, highPrice, lowDate, highDate} = counts, {pagesField, priceField, dateField} = facetSources();
     // Extensiones sin libros con el resto de filtros: no se ofrecen (la elegida se conserva). Sin páginas declaradas no se desactiva ninguna.
     if (pagesField) for (const o of pagesField.options) if (o.value) { const off = anyRange && !pageCounts.get(o.value) && !o.selected; if (o.disabled !== off) o.disabled = off; }
     // Precio y fechas: solo valores con algún libro en los resultados (sin ese filtro); sin datos, sin límite.
@@ -987,7 +1042,7 @@ const readingOffers = (() => {
 
       const group = form.querySelector('[data-facet-group="' + k + '"]');
       if (!group) continue;
-      const own = boxes.filter(b => b.dataset.facet === k);
+      const own = boxesOf(k);
 
       let finder = group.querySelector('[data-facet-search]');
       if (!finder && own.length > FACET_SEARCH_FROM) {
@@ -1002,7 +1057,7 @@ const readingOffers = (() => {
       const totals = totalsBy.get(k), counts = countsBy.get(k);
       for (const box of own) {
         const total = totals.has(box.value);
-        const count = counts.get(box.value) || 0, label = box.closest('label');
+        const count = counts.get(box.value) || 0, label = labelOf(box);
 
         // Las opciones sin libros desaparecen en vez de quedarse en gris (David, 22/12): menos scroll.
         const hide = (!total || (!count && k !== 'grupo') || (viewMode && k === 'formato' && box.value !== viewMode) || (!count && box.value.startsWith('sin-')) || (typed && k !== 'grupo' && !count) || (query && !normalize(label.textContent).includes(query) && !(queryFlat && compact(label.textContent).includes(queryFlat)))) && !box.checked;
@@ -1016,7 +1071,7 @@ const readingOffers = (() => {
       }
       const chosen = own.filter(b => b.checked).length;
 
-      const list = group.querySelector('.catalogue-facet__options'), labels = own.map(b => b.closest('label')).filter(label => label.parentElement === list);
+      const list = group.querySelector('.catalogue-facet__options'), labels = own.map(labelOf).filter(label => label.parentElement === list);
       // Orden estable: el de la primera pintura. Reordenar por el recuento vivo o subir la marcada hacía saltar las casillas bajo el cursor.
       labels.forEach((label, i) => { if (label.dataset.order == null) label.dataset.order = i; if (label.dataset.base == null) label.dataset.base = label.dataset.count || 0; });
       // Las vacías sí bajan al final (y quedan desactivadas): la marcada ya no sube, así que no se mueve bajo el cursor.
@@ -1024,7 +1079,10 @@ const readingOffers = (() => {
       // Géneros por tipo de libro (David, 21/12): subtítulo por tipo y sus géneros debajo. Las vacías bajan al final de su tipo.
       const heads = [...list.querySelectorAll(':scope > [data-section-head]')], sectionOf = new Map(heads.map((h, i) => [h.dataset.sectionHead, i]));
       const section = label => sectionOf.has(label.dataset.section) ? sectionOf.get(label.dataset.section) : heads.length;
-      const ordered = [...labels].sort((a, b) => section(a) - section(b) || empty(a) - empty(b) || (FIXED_ORDER.includes(k) ? 0 : b.dataset.base - a.dataset.base) || a.dataset.order - b.dataset.order);
+      // La clave de orden de cada casilla se calcula una vez: el comparador leía dataset y buscaba su input en cada
+      // comparación (~30.000 con los 1.500 subgéneros). Mismo orden: sección, vacías al final, base, orden inicial.
+      const fixed = FIXED_ORDER.includes(k), sortKey = new Map(labels.map(label => [label, [section(label), empty(label), fixed ? 0 : Number(label.dataset.base), Number(label.dataset.order)]]));
+      const ordered = [...labels].sort((a, b) => { const x = sortKey.get(a), y = sortKey.get(b); return x[0] - y[0] || x[1] - y[1] || y[2] - x[2] || x[3] - y[3]; });
       // Con un tipo marcado la lista ya es solo de sus géneros: los subtítulos sobran salvo que haya más de un tipo a la vista.
       const live = new Set(ordered.filter(label => !label.hidden).map(label => label.dataset.section));
       const sequence = heads.length ? ordered.flatMap((label, i) => label.dataset.section !== ordered[i - 1]?.dataset.section && heads[section(label)] ? [heads[section(label)], label] : [label]) : ordered;
@@ -1055,7 +1113,7 @@ const readingOffers = (() => {
         more.setAttribute('aria-expanded', String(expanded));
       }
       // Los grupos «fuera de escena» (el antiguo tipo/género y el de los grupos grandes) siguen filtrando, pero no se ven.
-      group.hidden = group.hasAttribute('data-facet-offstage') || (!query && own.every(b => b.closest('label').hidden));
+      group.hidden = group.hasAttribute('data-facet-offstage') || (!query && own.every(b => labelOf(b).hidden));
       group.querySelector('[data-facet-selected]').textContent = chosen ? '(' + chosen + ' elegidas)' : '';
       // Marcar un tipo abre «Género» con solo los suyos; marcar un género abre «Subgénero» (David, 22/12).
       // Un grupo grande de arriba abre también «Género» y «Subgénero» (como en el maquetado).
@@ -1114,7 +1172,7 @@ const readingOffers = (() => {
 
     const job = ++facetJob;
     root.dataset.facetsPending = 'true';
-    requestAnimationFrame(() => setTimeout(() => { if (job === facetJob) { renderFacets(values()); delete root.dataset.facetsPending; } }, 0));
+    requestAnimationFrame(() => setTimeout(() => { if (job === facetJob) renderFacetsLater(values(), job).then(done => { if (done && job === facetJob) delete root.dataset.facetsPending; }, () => { if (job === facetJob) delete root.dataset.facetsPending; }); }, 0));
     const pages = Math.max(1, Math.ceil(visible / pageSize));
 
     const held = !save && readingOffers.pending;
@@ -1476,6 +1534,9 @@ const readingOffers = (() => {
     root.addEventListener('change', () => { touched = true; }, true);
     let resume = false;
     try { resume = sessionStorage.getItem('catalogue-hydrate') === '1'; sessionStorage.removeItem('catalogue-hydrate'); } catch {   }
+    // Lo pesado de hidratar (leer el índice) espera a que acabe el toque y se pinte su respuesta: con el índice ya en la
+    // caché, leerlo entre el pointerdown y el click retrasaba el click y con él el INP del primer toque (23/12).
+    let released = Promise.resolve();
     if (!location.hash.slice(1) && !resume) await new Promise(resolve => {
       const events = ['pointerdown', 'focusin', 'keydown'], controls = 'input, select, textarea, button, summary, label, [data-catalogue-view]';
       const go = event => {
@@ -1489,9 +1550,16 @@ const readingOffers = (() => {
         // invertido, y lo volvía a apagar («Solo ya publicados» al primer toque, 20/12).
         if (tab && (isToggle(tab) || tab.getAttribute('aria-current') !== 'true')) {
           location.hash = new URL(tab.href, location.href).hash;
+          // Marcada ya en este mismo frame: el hashchange llega en otra tarea, tras lo que haya en cola.
+          previewView();
           const swallow = e => { if (e.target.closest?.('a[data-catalogue-view]') === tab) e.preventDefault(); };
           root.addEventListener('click', swallow, {capture: true, once: true}); setTimeout(() => root.removeEventListener('click', swallow, true), 1500);
         }
+        if (event.type === 'pointerdown') released = new Promise(done => {
+          const end = () => { ['pointerup', 'pointercancel'].forEach(type => window.removeEventListener(type, end, true)); clearTimeout(timer); done(); };
+          const timer = setTimeout(end, 1000);
+          ['pointerup', 'pointercancel'].forEach(type => window.addEventListener(type, end, true));
+        });
         events.forEach(type => root.removeEventListener(type, go, true));
         window.removeEventListener('hashchange', go);
         resolve();
@@ -1504,7 +1572,8 @@ const readingOffers = (() => {
     // Con red móvil lenta el índice tarda ~10 s: sin aviso la lista vieja seguía y el filtro parecía no funcionar.
     // Se atenúa y se marca ocupada mientras llega (una precarga en reposo se midió y empeoraba, 18/12).
     root.classList.add('catalogue-is-loading'); root.querySelector('.catalogue-grid')?.setAttribute('aria-busy', 'true');
-    const hydratedOk = await hydrate();
+    const afterPaint = () => new Promise(done => { const timer = setTimeout(done, 100); requestAnimationFrame(() => setTimeout(() => { clearTimeout(timer); done(); }, 0)); });
+    const hydratedOk = await hydrate(() => released.then(afterPaint));
     root.classList.remove('catalogue-is-loading'); root.querySelector('.catalogue-grid')?.removeAttribute('aria-busy');
     if (!hydratedOk) {
       // «Ver resultados» vive en el fieldset: deshabilitado, el lector quedaba atrapado.
