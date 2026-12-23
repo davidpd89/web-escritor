@@ -1,16 +1,7 @@
 name: Navigation round trips (advisory)
 
 on:
-  # ADR 0003: en la PR solo si cambia su propio test; ADR 0005: en la PR no corre, se vigila en main.
-  push:
-    branches: [main]
-    paths:
-      - 'data/navigation.json'
-      - 'data/content-registry.json'
-      - 'assets/v1-shell.js'
-      - 'recomendaciones/**'
-      - 'qa/reading-navigation-roundtrips.mjs'
-      - '.github/workflows/navigation-roundtrip-audit.yml'
+  # 23/12 (David): la QA pesada ya no corre en cada push a main (58 pushes/día); de noche y a mano.
   schedule:
     - cron: '23 4 * * 5'
   workflow_dispatch:

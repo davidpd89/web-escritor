@@ -599,8 +599,8 @@ def waiting(item, today):
     return item.get('retry_after', '') > today and not stale_rejection(item)
 
 
-# Sellos de autoedición de pago: la ficha no la respalda una editorial (lista única en reading_autopublicado).
-from reading_autopublicado import SELLOS_DE_PAGO as SELF_PUBLISHING  # noqa: E402
+# Autopublicados (KDP, Lulu, autor-editor, sellos de pago): no entran (David, 23/12). Mismo detector que el contrato.
+import reading_autopublicado  # noqa: E402
 
 
 def retry_pending(state, queue, today):
@@ -837,8 +837,8 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
                     if waiting(previous, today):
                         stats['examined'] -= 1
                         continue
-                if any(name in normalize_text(record.get('editorial', '')) for name in SELF_PUBLISHING):
-                    raise SourceError('Sello de autoedición: sin respaldo editorial')
+                if why := reading_autopublicado.motivo(record):
+                    raise SourceError('Autopublicado: ' + why)
                 if not record.get('sinopsis_breve'):
                     raise SourceError('Sinopsis editorial ausente; se conserva la ficha anterior o queda pendiente')
                 if author_identity_conflicts(record,state):

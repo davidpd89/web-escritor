@@ -651,14 +651,16 @@ const readingOffers = (() => {
   const groupBox = (value, facet = 'grupo') => boxes.find(b => b.dataset.facet === facet && b.value === value);
   const chipBox = s => groupBox(s.value, s.dataset.facetFor || 'grupo');
   const syncShowOnly = () => { for (const s of showOnly) { const b = chipBox(s); s.checked = Boolean(b?.checked); } };
-  // Categorías en cascada, como en Pasajes (David, 22/12): un solo camino Grupo > Tipo > Género > Subgénero. Arriba,
-  // lo elegido en chips con ×; debajo, solo los hijos con libros del último nivel. Marcar un grupo ya no marca en
-  // bloque sus tipos (Novela marcaba 7 y al quitarla salía todo). Novela y los grupos de un solo tipo (Cómic y manga,
-  // Cocina…) bajan directos a los géneros: sus «tipos» eran departamentos de Amazon mezclados o el mismo nombre.
+  // Categorías en cascada, como en Pasajes (David, 22/12; árbol D6 23/12, ADR 0012): un solo camino Tipo de libro >
+  // Género > Subgénero > Sub-subgénero (facetas grande > tipo > gen > sub). Arriba, lo elegido en chips con ×; debajo,
+  // solo los hijos con libros del último nivel. Un tipo con un único género baja directo al subgénero. Los géneros
+  // de primer nivel son como mucho 12 por tipo (config/generos-jerarquia.json); en Infantil y juvenil son las edades.
   const tiposDe = new Map();
   for (const r of routeTable) for (const g of r.grande) { if (!tiposDe.has(g)) tiposDe.set(g, new Set()); r.tipo.forEach(t => tiposDe.get(g).add(t)); }
-  const DIRECT = new Set(Array.isArray(routeData?.directo) ? routeData.directo : []);
-  const skipTipo = g => DIRECT.has(g) || (tiposDe.get(g)?.size || 0) <= 1;
+  const skipTipo = g => (tiposDe.get(g)?.size || 0) <= 1;
+  // Orden fijo de un nivel (las edades, de menor a mayor); el resto, de más a menos libros.
+  const fixedOrder = k => { const list = routeData?.orden?.[k]; return Array.isArray(list) ? list : []; };
+  const orderRank = (k, v) => { const i = fixedOrder(k).indexOf(v); return i < 0 ? Infinity : i; };
   const ROUTE_ORDER = ['grande', 'tipo', 'gen', 'sub'];
   const routeBoxes = k => boxes.filter(b => b.dataset.facet === k);
   const checkedIn = k => routeBoxes(k).filter(b => b.checked);
@@ -698,7 +700,7 @@ const readingOffers = (() => {
       li.append(chip); path.append(li);
     }
     cascade.append(path);
-    const kids = next ? routeBoxes(next).map(b => ({b, n: Number(b.closest('label')?.dataset.count) || 0})).filter(o => o.n > 0 && !o.b.checked).sort((a, b) => b.n - a.n || routeName(a.b).localeCompare(routeName(b.b), 'es')) : [];
+    const kids = next ? routeBoxes(next).map(b => ({b, n: Number(b.closest('label')?.dataset.count) || 0})).filter(o => o.n > 0 && !o.b.checked).sort((a, b) => (orderRank(next, a.b.value) - orderRank(next, b.b.value)) || b.n - a.n || routeName(a.b).localeCompare(routeName(b.b), 'es')) : [];
     if (kids.length) {
       const row = document.createElement('ul'), LIMIT = 12; row.className = 'catalogue-cascade__kids';
       row.setAttribute('aria-label', 'Dentro de ' + routeName(chosen[chosen.length - 1].b));

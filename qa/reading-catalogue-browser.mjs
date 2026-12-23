@@ -2,7 +2,7 @@ import { chromium } from 'playwright';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
-import {readCatalogue} from './lib/reading-catalogue.mjs';
+import {readCatalogue, enLaWeb} from './lib/reading-catalogue.mjs';
 import {checkCatalogueDateInput} from './lib/catalogue-date-input.mjs';
 import {cataloguePageSize} from './lib/reading-catalogue.mjs';
 import {librosDelIndice} from './lib/catalogo-indice.mjs';
@@ -11,7 +11,7 @@ const PAGE_SIZE = cataloguePageSize();
 const BASE = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
 const OUT = process.env.RECOMMENDATIONS_ARTIFACT_DIR || '.ci/reading-catalogue';
 const publicData = readCatalogue();
-const realCount = publicData.libros.filter(b => b.estado === 'publicado').length;
+const realCount = publicData.libros.filter(enLaWeb).length;
 // En el DOM solo están las tarjetas de la página visible: el resto de libros (mismos data-*) sale del índice del catálogo.
 const allBooks = librosDelIndice;
 await fs.mkdir(OUT, { recursive: true });
@@ -308,7 +308,7 @@ try {
     assert(author.includes('isbn-9791388092268'));
     await setQuery('Martin Berasategui');
     assert.deepEqual(await visibleIds(), author);
-    const multipleAuthors = publicData.libros.find(b => b.estado === 'publicado' && b.autores.length > 1);
+    const multipleAuthors = publicData.libros.find(b => enLaWeb(b) && b.autores.length > 1);
     assert(multipleAuthors, 'Debe probarse una ficha con varios autores');
     await setQuery(multipleAuthors.autores.join(' '));
     assert((await visibleIds()).includes(multipleAuthors.id), 'La búsqueda debe conservar todos los autores sin duplicarlos en data-search');
