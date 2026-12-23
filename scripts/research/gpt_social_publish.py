@@ -17,15 +17,19 @@ from datetime import datetime, timedelta, timezone
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gpt_metricool_mcp as mcp  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "ci"))
+import proceso  # noqa: E402
 import gpt_social_compose as compose  # noqa: E402
 
 REL = "redes-sociales/social-metrics.json"
 BRANCH = "social-estado"
+REMOTE_OK = re.compile(r"https://github\.com/[\w.-]+/[\w.-]+|[\w:.~/\\][\w:.~/\\ -]*")
 MIN_INTERVAL = timedelta(hours=5, minutes=30)  # each 6-hourly run may publish changed counts
 EXPIRY_MARGIN = timedelta(hours=18)  # republish earlier if the remote data nears expiry
 FORBIDDEN = ("brandId", "access_token", "refresh_token", "client_id", "Bearer")
@@ -93,7 +97,7 @@ GIT_ENV = {**os.environ, "GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "never"}
 
 def run_git(argv: list[str]) -> subprocess.CompletedProcess:
     try:
-        return subprocess.run(argv, capture_output=True, text=True, env=GIT_ENV, timeout=GIT_TIMEOUT)
+        return proceso.run(argv, capture_output=True, text=True, env=GIT_ENV, timeout=GIT_TIMEOUT)
     except subprocess.TimeoutExpired as exc:
         raise PublishError(f"git {argv[1:4]} timed out after {GIT_TIMEOUT}s") from exc
 
@@ -108,8 +112,14 @@ def git(clone: Path, *args: str, check: bool = True) -> subprocess.CompletedProc
 def ensure_clone(clone: Path, remote: str) -> None:
     if (clone / ".git").exists():
         return
+    # Lista blanca, no lista negra: un repo de GitHub por https o una ruta local (los tests usan un bare temporal).
+    # Nada que empiece por «-» ni otros esquemas (ext::, ssh con opciones) llega a git (Sonar S8705).
+    if not REMOTE_OK.fullmatch(remote):
+        raise PublishError("remote must be a GitHub https URL or a local path, not an option: " + remote[:80])
     clone.parent.mkdir(parents=True, exist_ok=True)
-    r = run_git(["git", "clone", "--quiet", "--branch", BRANCH, "--single-branch", remote, str(clone)])
+    # «--»: el remoto llega por la línea de órdenes y nunca puede leerse como opción de git.
+    r = proceso.red(["git", "clone", "--quiet", "--branch", BRANCH, "--single-branch", "--", remote, str(clone)],
+                    capture_output=True, text=True, env=GIT_ENV, timeout=GIT_TIMEOUT)
     if r.returncode:
         raise PublishError("clone failed: " + r.stderr.strip()[:300])
     git(clone, "config", "user.name", "social-stats-bot")
