@@ -124,10 +124,10 @@ def main() -> int:
             continue
         checked += 1
 
-        for token in MOJIBAKE:
-            if token in text:
-                line = text[: text.index(token)].count("\n") + 1
-                errors.append(f"{rel}:{line}: suspicious mojibake token {token!r}")
+        # Codex P2 (#2575): el mismo detector que el contrato de datos, también «Ã©»/«Ã±» (MOJIBAKE_LEAD).
+        for token, at in mojibake_hits(text):
+            line = text[:at].count("\n") + 1
+            errors.append(f"{rel}:{line}: suspicious mojibake token {token!r}")
 
         if path.suffix.lower() in {".html", ".htm"}:
             if not has_early_utf8_meta(raw):

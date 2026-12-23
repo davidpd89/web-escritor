@@ -22,12 +22,8 @@ spec.loader.exec_module(module)  # type: ignore[union-attr]
 
 
 def find_violation(text: str) -> bool:
-    stripped = module._strip_asset_status_badges(text)
-    for pattern in module.PRELAUNCH_AVAILABLE:
-        m = pattern.search(stripped)
-        if m and not module._is_conditional_availability(stripped, m) and not module._is_cross_entity_availability(m):
-            return True
-    return False
+    # El mismo camino que main() en modo prelaunch.
+    return module.premature_availability(module._strip_asset_status_badges(text))
 
 
 # PASS: Samuel's own, real availability sits between the Manecillas mention
@@ -42,5 +38,17 @@ assert find_violation(should_flag), "a real premature Manecillas availability cl
 # Conditional/future phrasing guard must still work unaffected.
 still_conditional = "Los enlaces de compra de Las manecillas del recuerdo aparecerán en cuanto estén disponibles."
 assert not find_violation(still_conditional), "existing conditional-availability guard must be unaffected"
+
+# Codex P2 (#2575): una condicional exenta no oculta una afirmación real más adelante, ni lejos ni cerca.
+relleno = " Más información sobre la novela y su autor." * 6
+assert len(relleno) > 180
+lejos = ("Las manecillas del recuerdo: enlaces en cuanto estén disponibles." + relleno
+         + " Las manecillas del recuerdo ya disponible.")
+assert find_violation(lejos), "la segunda afirmación, a más de 180 caracteres, debe examinarse"
+cerca = "Las manecillas del recuerdo: enlaces en cuanto estén disponibles; además, ya disponible en tu librería."
+assert find_violation(cerca), "cada «disponible» se juzga por separado aunque compartan título"
+assert not find_violation("Las manecillas del recuerdo: enlaces en cuanto estén disponibles." + relleno
+                          + " Las manecillas del recuerdo llegará pronto."), "solo condicionales: no es violación"
+assert find_violation('{"status": "available"}'), "los patrones sin proximidad siguen contando"
 
 print("test-editorial-facts-cross-entity: all assertions passed")

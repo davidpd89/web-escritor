@@ -55,6 +55,23 @@ class ReadingTextEncodingTest(unittest.TestCase):
         for texto in ('El origen de los Âsanas', 'Mândûkyakârikâ', 'SÃO PAULO', 'Âtman'):
             self.assertFalse(suspicious({'titulo': texto}), texto)
 
+    def test_public_gate_uses_the_shared_detector(self):
+        """Codex P2 (#2575): «MarÃ­a» o «niÃ±o» en una página pública tumban la puerta, no solo «â€»."""
+        import tempfile
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            page = Path(tmp) / 'index.html'
+            page.write_text('<!doctype html><meta charset="utf-8"><p>MarÃ­a y el niÃ±o</p>', encoding='utf-8')
+            with mock.patch.object(encoding, 'ROOT', Path(tmp)), \
+                    mock.patch.object(encoding, 'public_files', return_value=[page]), \
+                    mock.patch('builtins.print'):
+                self.assertEqual(encoding.main(), 1)
+            page.write_text('<!doctype html><meta charset="utf-8"><p>María y el niño</p>', encoding='utf-8')
+            with mock.patch.object(encoding, 'ROOT', Path(tmp)), \
+                    mock.patch.object(encoding, 'public_files', return_value=[page]), \
+                    mock.patch('builtins.print'):
+                self.assertEqual(encoding.main(), 0)
+
 
 if __name__ == '__main__':
     unittest.main()

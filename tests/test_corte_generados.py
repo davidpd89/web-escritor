@@ -10,7 +10,8 @@ import re
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
-SIRVE = re.compile(r'qa_static_server\.py|build-public-dist\.py')
+# Codex P2 (#2547): también los auditores que recorren todas las páginas públicas del registro.
+SIRVE = re.compile(r'qa_static_server\.py|build-public-dist\.py|check-public-time-semantics\.py')
 MATERIALIZA = re.compile(r'actions/materializar|actions/construir-como-despliegue|arbol_publicado')
 
 

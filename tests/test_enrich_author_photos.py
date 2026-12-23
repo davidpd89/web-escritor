@@ -33,6 +33,12 @@ class AuthorPhotoCandidateTest(unittest.TestCase):
         self.assertIsNone(self.candidate(page('Ana.jpg', extract='Escritora de manuales de cocina.')))
         self.assertIsNone(self.candidate(page('Ana.jpg'), titles=()))
 
+    def test_cabecera_que_no_nombra_al_autor_rechazada(self):
+        """Codex P2 (#2547/#2613): una librería o una sala no se publican como retrato aunque el artículo case."""
+        for file in ('Kinokuniya_Shinjuku_2008.jpg', 'Library_interior.jpg', 'Ana.jpg'):
+            self.assertIsNone(self.candidate(page(file)), file)
+        self.assertEqual(self.candidate(page('Huang_en_Madrid.jpg')), 'Huang_en_Madrid.jpg')
+
     def test_otro_articulo_o_no_escritor_rechazados(self):
         self.assertIsNone(self.candidate(page('Ana.jpg', title='Ana Huang (futbolista)')))
         self.assertIsNone(self.candidate(page('Ana.jpg', description='futbolista china')))
