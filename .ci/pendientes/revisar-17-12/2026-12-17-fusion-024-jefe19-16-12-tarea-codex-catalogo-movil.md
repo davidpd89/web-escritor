@@ -5,3 +5,4 @@ tarea: "jefe19 16/12: tarea codex catalogo movil (~/ia/tarea-codex-catalogo-movi
 pr: "#2370"
 ---
 jefe19 16/12: tarea codex catalogo movil (~/ia/tarea-codex-catalogo-movil.txt) NO ejecutada tal cual; jefe12 (#2370) cubre movil tactil. Huecos sin cubrir: contar recargas de pagina al Aplicar en 390x844, y valores sin libros desactivados en precio/paginas/fechas (hoy solo facetas). Pendiente: sesion nueva que amplie recorrido-bugs-movil, tras fusionar #2370.
+  - 23/12: SIGUE. recorrido-bugs-movil.mjs no cuenta recargas al Aplicar (0 comprobaciones de reload). Arreglado aquí el ReferenceError «s is not defined» que lo rompía desde #2695. Tras #2695 salen hallazgos nuevos por revisar: casillas que no cambian (15), compartir sin efecto, scroll tras paginar y timeout de page.goto en iPhone

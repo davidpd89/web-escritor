@@ -33,4 +33,10 @@ export default [
     languageOptions: { globals: Object.fromEntries(['scheduleTask', 'postNewsletter', 'isValidNewsletterEmail',
       'installNewsletterHoneypot', 'honeypotValue', 'newsletterErrorMessage', 'IS_STAGING',
       'STAGING_DISABLED_MESSAGE', '_gcEvent'].map((n) => [n, 'readonly'])) } },
+  // Recorridos de QA (23/12): #2695 dejó `let s` dentro de un bloque y recorrido-bugs-movil.mjs lanzaba
+  // ReferenceError en cada dispositivo. Solo no-undef: el código de page.evaluate corre en el navegador.
+  { files: ['qa/**/*.mjs'], languageOptions: { ecmaVersion: 'latest', sourceType: 'module',
+    globals: { ...globals.node, ...globals.browser } }, rules: { 'no-undef': 'error' } },
+  // Global que define la página probada (assets/radar-convocatorias.js) y se usa dentro de page.evaluate.
+  { files: ['qa/pro-resources-browser.mjs'], languageOptions: { globals: { DPRadarDates: 'readonly' } } },
 ];

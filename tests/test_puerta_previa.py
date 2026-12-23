@@ -87,7 +87,9 @@ def test_fichero_tocado_en_qa_o_assets_elige_los_contratos_que_recorren_la_carpe
                             'tests/test_assets.py': "for f in Path('assets').rglob('*.js'): pass\n",
                             'tests/test_ajeno.py': 'import json\n'})
     qa = puerta_previa.elegir(['qa/recorrido-clics-escritorio.mjs'], raiz)
-    assert qa == {'tests/test_salida_qa_js.py': 'recorre qa/ y cambia un fichero suyo'}, qa
+    # 23/12: el .mjs de qa/ también lanza el lint (no-undef), que no vio el `s` sin declarar de recorrido-bugs-movil.
+    assert qa == {'tests/test_salida_qa_js.py': 'recorre qa/ y cambia un fichero suyo',
+                  'scripts/check-js-lint.py': 'verificador tras fusionar (ADR 0003), toca qa/recorrido-clics-escritorio.mjs'}, qa
     assets = puerta_previa.elegir(['assets/x.js'], raiz)
     assert assets.get('tests/test_assets.py') == 'recorre assets/ y cambia un fichero suyo', assets
     assert 'tests/test_ajeno.py' not in assets

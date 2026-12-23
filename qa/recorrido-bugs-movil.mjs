@@ -177,6 +177,8 @@ async function recorrer(nombreDisp) {
     void hoja;
     }
 
+    // `s` vive fuera del bloque de genero: el buscador y el orden lo reutilizan aunque la hoja no exista (#2695).
+    let s;
     // elegir un chip de genero y comprobar filtrado, luego ir a ficha y volver (bfcache)
     if (!(await page.locator('a[data-genre-name]').count())) paso('chips de la hoja de genero retirados (#2695)');
     else {
@@ -189,7 +191,6 @@ async function recorrer(nombreDisp) {
     await esperar();
     await pausa(800);
     paso(`genero ${nombreGenero}`);
-    let s;
     if (new URL(page.url()).pathname !== LISTADO) {
       paso('el genero navega a su pagina: ' + new URL(page.url()).pathname);
       const h1 = await page.evaluate(() => document.querySelector('h1')?.textContent?.trim() || '');
