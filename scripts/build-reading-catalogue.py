@@ -19,6 +19,7 @@ import re
 import unicodedata
 import sys
 import time
+from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, quote, quote_plus, urlparse
@@ -3422,8 +3423,52 @@ def catalogue_index(data, ctx):
     for b in ctx['books']:
         values = {k[5:]: ('1' if v is None else str(v)) for k, v in card_attr_pairs(b, categories(data, b, ctx['index']), ctx['anchor'])}
         rows.append([values.get(col, '') for col in CATALOGUE_INDEX_COLS])
-    return json.dumps({'schema_version': 1, 'version': ctx['version'], 'total': len(rows), 'page_size': CATALOGUE_PAGE_SIZE,
-                       'cols': CATALOGUE_INDEX_COLS, 'rows': rows}, ensure_ascii=False, separators=(',', ':')) + '\n'
+    return json.dumps(encode_catalogue_index(rows, ctx['version']), ensure_ascii=False, separators=(',', ':')) + '\n'
+
+
+def encode_catalogue_index(rows, version):
+    """Formato 2 del índice (23/12): 7,8 MB / 2,1 MB gzip con 28.156 libros en el formato 1 de filas, y crece con el catálogo.
+
+    Sin perder datos: por columnas (`columns[col][i]` es la fila i), y cada columna con valores repetidos va como
+    diccionario (`dict[col]`, más frecuente primero) más índices enteros; `book-id` vale 0 cuando es «isbn-» + ISBN.
+    `decode_catalogue_index` (y el JS, `decodeIndex`) devuelven exactamente las filas de texto del formato 1."""
+    columns, dicts = {}, {}
+    for c, col in enumerate(CATALOGUE_INDEX_COLS):
+        values = [row[c] for row in rows]
+        if col == 'book-id':
+            isbn = CATALOGUE_INDEX_COLS.index('isbn')
+            columns[col] = [0 if v == 'isbn-' + row[isbn] and row[isbn] else v for v, row in zip(values, rows)]
+            continue
+        counts = Counter(values)
+        if len(counts) < len(values):
+            order = [v for v, _ in counts.most_common()]
+            position = {v: i for i, v in enumerate(order)}
+            plain = sum(len(json.dumps(v, ensure_ascii=False)) for v in values)
+            packed = sum(len(str(position[v])) for v in values) + len(json.dumps(order, ensure_ascii=False))
+            if packed < plain:
+                dicts[col], columns[col] = order, [position[v] for v in values]
+                continue
+        columns[col] = values
+    return {'schema_version': 2, 'version': version, 'total': len(rows), 'page_size': CATALOGUE_PAGE_SIZE,
+            'cols': list(CATALOGUE_INDEX_COLS), 'dict': dicts, 'columns': columns}
+
+
+def decode_catalogue_index(index):
+    """Filas del formato 1 (texto, en el orden de `cols`) a partir del índice en formato 2. Misma lógica que el JS."""
+    cols, dicts, columns = index['cols'], index['dict'], index['columns']
+    isbn = cols.index('isbn')
+
+    def value(col, i):
+        v = columns[col][i]
+        return dicts[col][v] if col in dicts else v
+
+    rows = []
+    for i in range(index['total']):
+        row = [value(col, i) for col in cols]
+        if row[0] == 0:
+            row[0] = 'isbn-' + row[isbn]
+        rows.append(row)
+    return rows
 
 
 def format_routes(genre_routes=None):
