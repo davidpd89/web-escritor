@@ -14,7 +14,9 @@ export function fuenteReglas() {
   return block;
 }
 
-export const reglas = new Function(`${fuenteReglas()}\nreturn catalogueRules;`)();
+// Sonar javascript:S1523 revisado (23/12): el código sale de assets/reading-catalogue.js del propio repo, no de una
+// entrada externa; es la forma de ejecutar en Node el mismo bloque que usa el navegador sin copiarlo.
+export const reglas = new Function(`${fuenteReglas()}\nreturn catalogueRules;`)(); // NOSONAR
 
 // Día de Madrid de la página (el mismo que usa el motor).
 export const hoyMadrid = page => page.evaluate(() => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()));
