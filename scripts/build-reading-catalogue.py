@@ -33,6 +33,8 @@ from reading_titles import display_title, etiqueta_paginas
 from miles_es import miles
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, work_key
 import reading_cover_store as cover_store
+import reading_evidence
+import seo_grupos
 import portada_provisional
 import reading_author_links as third_party_links
 import site_clock
@@ -1005,6 +1007,48 @@ def load_own_texts(root):
         if blocks:
             texts[t['id']] = {**t, 'bloques': blocks}
     return texts
+
+
+# D4, tarea 2 (23/12/2026, .ci/posicionamiento-d4-2026-12-23.md): en las obras del grupo de tratamiento de la fase
+# vigente (seo_grupos.FASE), los bloques que reading_evidence.clasificar da por «suppress» (solo título, formato,
+# páginas o metadatos; o «Qué formato elegir», que ya dice el selector) no se pintan. Se quitan de OWN_TEXTS, así que
+# el mismo filtro vale para la ficha (y Pagefind, que la indexa), la metadescripción (y la descripción del WebPage en
+# el JSON-LD), la tarjeta y llms.txt. data/reading-texts no se toca: con FASE = 0 las fichas vuelven a como estaban.
+# El control (seo_grupos, cubos 0-19) y el resto no cambian.
+RETIRADOS = {}  # id de ficha → [(módulo, motivo)] retirados en esta build
+
+
+def retirar_sin_evidencia(texts, data, root, fase=None):
+    """Quita de `texts` (id → textos de load_own_texts) los bloques suppress de las fichas del grupo tratamiento.
+
+    Una ficha que se queda sin bloques sale de `texts`: sin «Antes de elegir este libro» ni la cabecera «Sinopsis de la
+    editorial» que lo cierra, y con la meta de una ficha sin textos propios. Devuelve {id: [(módulo, motivo)]}."""
+    fase = seo_grupos.FASE if fase is None else fase
+    ediciones = seo_grupos.ediciones_de_obra(root)
+    fichas = {b['id']: b for b in data['libros']}
+    retirados = {}
+    for bid in list(texts):
+        ficha = fichas.get(bid)
+        if ficha is None or seo_grupos.grupo_libro(bid, ediciones, fase) != 'tratamiento':
+            continue
+        quedan, fuera = [], []
+        for x in texts[bid]['bloques']:
+            estado, motivo = reading_evidence.clasificar(x, ficha)
+            if estado == 'suppress':
+                fuera.append((x['modulo'], motivo))
+            else:
+                quedan.append(x)
+        if not fuera:
+            continue
+        retirados[bid] = fuera
+        if quedan:
+            texts[bid] = {**texts[bid], 'bloques': quedan}
+        else:
+            del texts[bid]
+    vacias = sum(1 for bid in retirados if bid not in texts)
+    print(f'[D4 fase {fase} %] {len(retirados)} fichas del grupo tratamiento sin {sum(map(len, retirados.values()))} '
+          f'bloques suppress ({vacias} sin ningún bloque)', file=sys.stderr, flush=True)
+    return retirados
 
 
 WORKS_PATH = 'data/reading-works.json'
@@ -3601,7 +3645,8 @@ def pilot_blocks(data):
     comparten un shingle del prefijo de rareza (`_pilot_prefix`) y a esos se les calcula el Jaccard exacto con la
     misma división: mismos elegidos, mismo orden."""
     def pick():
-        pool = [x for x in published_books(data) if x['id'] not in OWN_TEXTS]
+        # Las fichas que la D4 deja sin bloques no entran: el piloto cambiaría de fichas, también las del control.
+        pool = [x for x in published_books(data) if x['id'] not in OWN_TEXTS and x['id'] not in RETIRADOS]
         pool.sort(key=lambda x: (len(x.get('sinopsis_completa') or x.get('descripcion_breve') or ''), x['id']))
         # Los PILOT_LIMIT primeros se pintan siempre (cada vuelta elige como mucho uno): de ellos sale el orden fijo
         # de rareza de los shingles, igual para todos los bloques (lo exige el filtro por prefijo).
@@ -6135,11 +6180,15 @@ class _Fases:
                 fh.write('\n')
 
 
-def load_texts(root):
+def load_texts(root, data=None):
     """Carga los textos propios (fichas, autores, sellos, géneros) en sus tablas globales. render_outputs la llama;
-    quien pinte una página suelta (tests de humo) también, para ver lo mismo que el build real (#2648)."""
+    quien pinte una página suelta (tests de humo) también, para ver lo mismo que el build real (#2648). Con `data`
+    (el catálogo) aplica además la retirada D4 de los bloques sin evidencia (retirar_sin_evidencia)."""
     OWN_TEXTS.clear()
     OWN_TEXTS.update(load_own_texts(root))
+    RETIRADOS.clear()
+    if data is not None:
+        RETIRADOS.update(retirar_sin_evidencia(OWN_TEXTS, data, root))
     AUTHOR_TEXTS.clear()
     AUTHOR_TEXTS.update(load_author_texts(root))
     PUBLISHER_TEXTS.clear()
@@ -6156,7 +6205,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     books = validate(data, root)  # fija OFFERS_SWEEP
     set_route_ages(data['libros'])
     fases.marca('validar')
-    load_texts(root)
+    load_texts(root, data)
     WORK_EDITIONS.clear()
     WORK_OF.clear()
     editions, work_of = load_works(root, books)

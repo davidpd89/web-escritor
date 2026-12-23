@@ -58,7 +58,7 @@ def consultar(token, inicio, fin, dimensiones, filas=250, alcance=None):
     return llamar('POST', url, token, cuerpo).get('rows') or []
 
 
-def todas_las_paginas(token, inicio, fin, lote=25000, dimensiones=('page',)):
+def todas_las_paginas(token, inicio, fin, lote=25000, dimensiones=('page',), alcance=None):
     """Todas las páginas con impresiones (la API pagina con startRow): con 250 no se podía comparar un grupo de
     fichas con otro ni ordenar la carga de sinopsis por demanda (11/12/2026). Con ('query', 'page') se ve qué URL
     compite con cuál por la misma búsqueda."""
@@ -67,6 +67,8 @@ def todas_las_paginas(token, inicio, fin, lote=25000, dimensiones=('page',)):
     while True:
         cuerpo = {'startDate': inicio, 'endDate': fin, 'dimensions': list(dimensiones), 'rowLimit': lote,
                   'startRow': len(filas), 'dataState': 'all'}
+        if alcance:
+            cuerpo.update(type='web', scope=alcance)
         tanda = llamar('POST', url, token, cuerpo).get('rows') or []
         filas += tanda
         if len(tanda) < lote:
@@ -77,7 +79,9 @@ def rendimiento_ia(token, inicio, fin):
     """Totales y páginas en las funciones de IA de Google; None si la API no lo da (no tumba el informe)."""
     try:
         return {'totales': consultar(token, inicio, fin, [], 1, 'generativeAi'),
-                'paginas': consultar(token, inicio, fin, ['page'], 50, 'generativeAi')}
+                'paginas': consultar(token, inicio, fin, ['page'], 50, 'generativeAi'),
+                # Todas, para sumar por grupo de medición (scripts/seo_grupos.py, D4 23/12/2026).
+                'todas_las_paginas': todas_las_paginas(token, inicio, fin, alcance='generativeAi')}
     except HTTPError as e:
         print(f'Search Console (generativeAi) respondió {e.code}; sigue sin esa sección', file=sys.stderr)
         return None
