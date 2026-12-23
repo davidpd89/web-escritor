@@ -757,8 +757,11 @@ def _active_by_id(data):
 CARD_TAGS = 2           # etiquetas visibles en la tarjeta
 DETAIL_TAGS = 8         # hueco fijo de etiquetas en la ficha (alimentan los filtros)
 CARD_TITLE_CHARS = 44   # dos líneas de la tarjeta (~22 caracteres por línea a 200 px)
-CARD_SYNOPSIS = 200     # descripción sin distintivo
-CARD_SYNOPSIS_BADGE = 150  # con «Novedad» o «Próximamente» la cabecera ocupa más: menos texto, misma altura
+# Tarjetas iguales (David, 23/12): la sinopsis llena el hueco hasta los precios y el CSS la corta en la última línea
+# entera (7 líneas como mucho). El texto de origen tiene que sobrar en cualquier ancho: con 200/150 caracteres se
+# quedaba una línea en blanco. La cabecera ya mide lo mismo con o sin «Novedad», así que el corte es el mismo.
+CARD_SYNOPSIS = 320
+CARD_SYNOPSIS_BADGE = CARD_SYNOPSIS
 NOVELTY_DAYS = 30       # «Novedad» desde el día de salida hasta un mes después; antes, «Próximamente»
 
 
@@ -868,14 +871,15 @@ def _clean_paragraph(text):
 
 
 def cut(text, limit):
-    """Corte en origen por palabra con «…»: la tarjeta no recorta texto con CSS (reflujo al 200 %)."""
+    """Corte en origen por palabra con «…». La sinopsis de la tarjeta sale más larga de lo que cabe y el CSS la corta
+    en la última línea entera (tarjetas iguales, 23/12); el título sigue cortándose aquí."""
     if len(text) <= limit:
         return text
     return text[:limit].rsplit(' ', 1)[0].rstrip(' ,;:-–—') + '…'
 
 
 def card_synopsis(b, limit=None, anchor=None):
-    """Primer tramo de la sinopsis completa; más corto si la tarjeta lleva distintivo, para que todas cuadren."""
+    """Primer tramo de la sinopsis completa, con margen para que llene el hueco de la tarjeta (lo corta el CSS)."""
     if limit is None:
         limit = CARD_SYNOPSIS_BADGE if badge(b, anchor) else CARD_SYNOPSIS
     return cut(card_text(b), limit)
@@ -3593,6 +3597,10 @@ def format_intro(f, current):
             'Después, renovación automática de pago salvo cancelación.</small></p></div>')
 
 
+# Sin editorial ni páginas la línea queda vacía: todas las tarjetas miden lo mismo (David, 23/12, «tarjetas iguales»).
+CARD_EMPTY_BYLINE = '<p class="catalogue-byline"></p>'
+
+
 def book_card(b, cats, anchor, lazy=True):
     """Tarjeta de libro del catálogo: la misma en el catálogo, sus géneros y vistas y en la ficha de cada sello.
 
@@ -3613,7 +3621,7 @@ def book_card(b, cats, anchor, lazy=True):
     # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
     # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
     ribbon = novelty(b, '')
-    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy)}{bestseller_badge(b)}{edition_badge(b)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{stars_line(b)}{byline(b)}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
+    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy)}{bestseller_badge(b)}{edition_badge(b)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{stars_line(b)}{byline(b) or CARD_EMPTY_BYLINE}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
 
 
 
