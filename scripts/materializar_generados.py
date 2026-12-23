@@ -57,7 +57,7 @@ FUENTES = ('data/**', 'scripts/build-*.py', 'scripts/materializar_generados.py',
            'scripts/genre_families.py', 'scripts/git_estado.py', 'scripts/portada_provisional.py', 'scripts/huella_assets.py', 'scripts/reading_author_links.py',
            'scripts/reading_catalogue_store.py', 'scripts/reading_cover_store.py',
            'scripts/reading_catalogue_publishers.py', 'scripts/author_names.py', 'scripts/cerrojo_build_pesado.py','scripts/fecha_es.py', 'scripts/miles_es.py', 'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py',
-           'scripts/editoriales_wikidata.py', 'scripts/reading_taxonomy.py', 'scripts/reading_titles.py', 'scripts/site_clock.py', 'scripts/site_shell.py', 'scripts/sitemap_urls.py',
+           'scripts/editoriales_wikidata.py', 'scripts/reading_taxonomy.py', 'scripts/reading_titles.py', 'scripts/reading_evidence.py', 'scripts/seo_grupos.py', 'scripts/site_clock.py', 'scripts/site_shell.py', 'scripts/sitemap_urls.py',
            'scripts/templates/**', 'assets/reading-market.json',  # puestos de venta: portada de cada género (P10-3)
            '**/*.html.tmpl', '**/*.html')
 TESTIGO = 'assets/page-order.generated.js'   # si está versionado, lo generado sigue en git (antes del corte)
