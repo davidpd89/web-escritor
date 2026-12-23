@@ -47,6 +47,8 @@ Además, para cada libro das tu propia clasificación, como segunda opinión sob
 - "motivo": si tu género o público no coincide con "clasificacion_actual", explica en una frase concreta por qué (qué dato de la sinopsis lo respalda); si coincide, déjalo vacío.
 Si las evidencias traen "categorias_amazon" (los departamentos donde Amazon lista el libro, de lo general a lo concreto), parte de ellos para el género y el público: no hace falta deducirlos de la sinopsis salvo que la sinopsis los contradiga claramente.
 Si traen "saga_amazon" (nombre, número y total de la saga según la ficha de Amazon), úsalo tal cual para situar el libro en su serie; no lo investigues ni lo cambies.
+Si traen "traduccion" u "otros_papeles" (ilustración, prólogo, edición), sirven para esta_edicion y edad_y_formato: quién traduce o ilustra distingue esta edición de otras. "medidas_y_peso" describe el objeto (para que_formato_elegir y edad_y_formato), sin juicios genéricos sobre lo que pesa un libro.
+Si traen "mas_vendidos_amazon" (puesto, departamento y fecha), puedes decir que estuvo entre los más vendidos de ese departamento en esa fecha, nunca que «es un éxito» sin más. Los primeros de afines_catalogo pueden ser libros que compraron los mismos lectores en Amazon: son la mejor comparación para lecturas_afines.
 Sé independiente: no copies "clasificacion_actual" por inercia. Esto no afecta a los bloques de texto, que se escriben igual.
 
 Responde con un único bloque ```json y nada más, con esta forma exacta y un elemento por libro:
