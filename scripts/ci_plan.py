@@ -90,6 +90,87 @@ def suite_routes(suite: str, text: str) -> list[str]:
         raise ValueError(f'manifiesto visual inválido: {rutas!r}')
     return rutas
 
+
+# Baselines visuales en la misma PR (23/12/2026, #2774 → #2790): una PR que cambió el CSS de todo el sitio se fusionó
+# sin recapturar qa/visual-baselines/ y Visual regression (ya solo en main, ADR 0009) quedó rojo en main. El detector
+# dice qué ficheros de la PR cambian lo que pintan las rutas medidas DESPUÉS de la última recaptura; la guardia
+# (scripts/baselines_guardia.py, en el check obligatorio «Marcadores de salto de CI») lanza la recaptura en CI y
+# bloquea hasta que los PNG estén en la rama. Ni el umbral ni el script de comparación cambian.
+BASELINES_DIR = 'qa/visual-baselines/'
+VISUAL_MANIFEST = SUITE_ROUTES['visual']
+# Plantillas comunes: escriben el <head> y el armazón (cabecera, pie) de las páginas v1, también las medidas.
+PLANTILLAS_COMUNES = ('scripts/site_shell.py',)
+# Respaldo si no se pueden leer el manifiesto o las páginas medidas: hojas y scripts globales del sitio.
+_ASSET_COMUN = re.compile(r'^(?:styles\.css|script\.js|assets/v1-[^/]+\.(?:css|js))$')
+_ENLACE_ASSET = re.compile(r'''(?:href|src)\s*=\s*["']/([^"'?#]+\.(?:css|js))(?:[?#][^"']*)?["']''', re.I)
+
+
+def ruta_a_html(route: str) -> str:
+    """'/' → index.html, '/cuaderno/' → cuaderno/index.html, '/aviso-legal' → aviso-legal.html."""
+    limpia = route.strip('/')
+    if not limpia:
+        return 'index.html'
+    return f'{limpia}/index.html' if route.endswith('/') else f'{limpia}.html'
+
+
+def assets_medidos(leer) -> set[str] | None:
+    """CSS y JS locales que enlaza alguna ruta de la regresión visual (manifiesto y páginas leídos con `leer`).
+
+    None si algo no se puede leer: la guardia usa entonces el respaldo `_ASSET_COMUN` (ante la duda, recapturar).
+    Incluye las hojas de una sola ruta medida (v1-home.css cambia la baseline de la portada igual que v1-shell.css
+    cambia todas): lo que deja rojo main es cualquier píxel de una ruta medida, no solo el CSS de todo el sitio.
+    """
+    try:
+        rutas = suite_routes('visual', leer(VISUAL_MANIFEST))
+    except (subprocess.CalledProcessError, OSError, ValueError, KeyError, TypeError):
+        return None
+    enlazados: set[str] = set()
+    for route in rutas:
+        # Una ruta sin HTML versionado (/recomendaciones/ hoy se sirve como 404) no enlaza nada: no tumba a las demás.
+        try:
+            enlazados |= set(_ENLACE_ASSET.findall(leer(ruta_a_html(route))))
+        except (subprocess.CalledProcessError, OSError, UnicodeDecodeError):
+            continue
+    return enlazados or None
+
+
+def afecta_baselines(path: str, medidos: set[str] | None) -> bool:
+    if path in PLANTILLAS_COMUNES:
+        return True
+    return path in medidos if medidos is not None else bool(_ASSET_COMUN.match(path))
+
+
+# Trailer del commit de recaptura del bot (.github/workflows/baselines-pr.yml): marca la recaptura aunque los PNG
+# salgan idénticos (CSS que no cambia ningún píxel medido) y el commit vaya vacío; sin él la guardia pediría otra.
+TRAILER_RECAPTURA = 'Baselines-visuales: recapturadas'
+
+
+def recaptura(files: list[str], mensaje: str = '') -> bool:
+    """Un commit recaptura si trae algún PNG de qa/visual-baselines/ (bot o a mano) o el trailer del bot."""
+    return TRAILER_RECAPTURA in mensaje or any(f.startswith(BASELINES_DIR) and f.endswith('.png') for f in files)
+
+
+def baselines_pendientes(commits: list[tuple[str, list[str], str]], medidos: set[str] | None) -> list[str]:
+    """Ficheros que cambian las rutas medidas y no tienen recaptura posterior; [] = baselines al día.
+
+    `commits`: [(sha, ficheros, mensaje)] de la PR, del más antiguo al más reciente. Un commit de recaptura pone el
+    contador a cero (incluido su propio CSS: se recapturó con él); el CSS de un commit posterior vuelve a pedirla.
+    """
+    pendientes: list[str] = []
+    for _sha, files, mensaje in commits:
+        if recaptura(files, mensaje):
+            pendientes = []
+            continue
+        pendientes += [f for f in files if afecta_baselines(f, medidos) and f not in pendientes]
+    return pendientes
+
+
+def commits_pr(base: str, head: str) -> list[tuple[str, list[str], str]]:
+    """[(sha, ficheros, mensaje)] de base..head sin merges, del más antiguo al más reciente (rutas con -z, CI-027)."""
+    shas = git('rev-list', '--reverse', '--no-merges', f"{base}..{head or 'HEAD'}").split()
+    return [(sha, git_estado.nombres(ROOT, 'diff-tree', '--no-commit-id', '--name-only', '-r', '--root', sha),
+             git('log', '-1', '--format=%B', sha)) for sha in shas]
+
 # Shards de la auditoría completa. Cada run de reflow recorre un presupuesto fijo de fichas desde un cursor (#1715). En
 # una PR el presupuesto es menor (DETAIL_BUDGET_PR, ~1/60 del catálogo de 17.000 como la antigua franja K=60) y se
 # reparte en 4 shards: las fichas salen de la misma plantilla y medir muchas por PR costaba horas de runner. Las

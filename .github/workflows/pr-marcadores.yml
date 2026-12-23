@@ -3,6 +3,12 @@ name: Marcadores de salto de CI
 # Título, cuerpo y commits de la PR acaban en el commit squash; un marcador de salto de CI ahí deja main sin
 # Deploy Pages. La puerta obligatoria ya no escucha `edited` (relanzaba ~115 min por retocar el título), así que
 # esta comprobación de segundos es la que vigila las ediciones.
+#
+# Baselines visuales (23/12/2026, #2774 → #2790): una PR que cambió el CSS de todo el sitio se fusionó sin recapturar
+# qa/visual-baselines/ y Visual regression (solo en main desde ADR 0009) quedó rojo en main. Este check obligatorio
+# también bloquea si la PR cambia CSS/JS/plantillas comunes de las rutas medidas sin recaptura posterior
+# (scripts/baselines_guardia.py); el job `disparar-recaptura` lanza baselines-pr.yml, que las captura en ubuntu-24.04
+# y las sube a la rama con la App, y ese push relanza el check. El umbral y la comparación (qa/visual-regression-browser.mjs) no cambian.
 on:
   pull_request:
     branches:
@@ -23,6 +29,8 @@ jobs:
     name: Marcadores de salto de CI
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    outputs:
+      baselines: ${{ steps.baselines.outputs.pendientes }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -62,3 +70,34 @@ jobs:
             export PR_BODY="$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1],encoding="utf-8"))["body"] or "")' "$RUNNER_TEMP/pr.json")"
           fi
           python3 scripts/check-no-skip-ci-markers.py
+
+      - name: Baselines visuales al día
+        id: baselines
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || steps.pr.outputs.base }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: python3 scripts/baselines_guardia.py
+
+      - name: Bloquear sin baselines recapturadas
+        if: steps.baselines.outputs.pendientes == 'true'
+        run: |
+          echo '::error title=Baselines visuales sin recapturar::La PR cambia CSS o plantillas de las rutas medidas sin recapturar qa/visual-baselines/. baselines-pr.yml (lo lanza el job «Lanzar recaptura de baselines») las sube a la rama y este check se relanza; si no puede, ver el mensaje del paso anterior.'
+          exit 1
+
+  # Sin checkout ni código de la PR, solo `gh workflow run` sobre main (como disparar-controlador de la puerta): los
+  # workflows de pull_request no llevan secretos (R5-8), así que la captura y el push con la App van en
+  # baselines-pr.yml (workflow_dispatch). `edited` no relanza la captura: el título no cambia píxeles.
+  disparar-recaptura:
+    name: Lanzar recaptura de baselines
+    needs: marcadores
+    if: ${{ always() && needs.marcadores.outputs.baselines == 'true' && github.event_name == 'pull_request' && github.event.action != 'edited' && github.event.pull_request.head.repo.full_name == github.repository }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      actions: write
+    steps:
+      - name: Disparar baselines-pr.yml en main
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.number }}
+        run: gh workflow run baselines-pr.yml --ref main --repo "$GITHUB_REPOSITORY" -f pr="$PR"
