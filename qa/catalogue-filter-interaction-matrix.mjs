@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import {fichasDelIndice} from './lib/catalogo-indice.mjs';
+import {casaFacetas, facetasDeLaPagina, reglas, tablaDeRutas} from './lib/reglas-catalogo.mjs';
 import {cataloguePageSize} from './lib/reading-catalogue.mjs';
 const PAGE_SIZE = cataloguePageSize();
 
@@ -53,6 +54,7 @@ try {
       const upper = d.published || (d.publishedMonth ? monthEnd(d.publishedMonth) : d.year ? `${d.year}-12-31` : '');
       const isbn = d.isbn || '';
       return {
+        d,
         id: d.bookId,
         group: d.group || '',
         categories: (d.categories || '').split(' ').filter(Boolean),
@@ -76,7 +78,10 @@ try {
     timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit',
   }).format(new Date()));
   const day = value => Date.parse(`${value}T00:00:00Z`);
-  const isReleased = card => !card.lower || card.lower <= today;
+  // Vista por defecto y facetas: las reglas de la web (qa/lib/reglas-catalogo.mjs), no una copia (23/12).
+  const isReleased = card => reglas.coverOk(card.d, {}) && reglas.inView(card.d, {}, today);
+  const tabla = await tablaDeRutas(page), pageFacets = await facetasDeLaPagina(page);
+  const facetOk = (card, picks) => { const v = {}; for (const [k, x] of picks) (v[k] ||= []).push(x); return casaFacetas(card.d, v, tabla, pageFacets); };
   const visibleIds = () => page.locator('[data-catalogue-book]:visible').evaluateAll(cards => cards.map(card => card.dataset.bookId));
   const resultCount = () => page.locator('[data-catalogue-count]').innerText().then(text => Number(text.replace(/\./g, '').match(/^\d+/)?.[0] || 0));
   const hashFor = entries => {
@@ -132,7 +137,7 @@ try {
     await runSingle('paginas', value, card => isReleased(card) && predicate(card));
   }
   await runSingle('estado', 'todos', () => true);
-  await runSingle('estado', 'proximos', card => Boolean(card.lower) && card.lower > today);
+  await runSingle('estado', 'proximos', card => reglas.coverOk(card.d, {}) && reglas.inView(card.d, {estado: 'proximos'}, today));
   assert.equal(await page.locator('[data-filter="novedad"]').count(), 0, 'el selector retirado de novedades no debe reaparecer');
 
   // Precios estáticos: el límite es inclusivo y queda ligado al formato elegido.
@@ -157,12 +162,11 @@ try {
   const facets = await page.locator('input[data-facet]').evaluateAll(boxes => boxes
     .filter(box => Number(box.closest('label')?.dataset.count) > 0)
     .map(box => ({ key: box.dataset.facet, value: box.value })));
-  const facetValues = (card, key) => key === 'grupo' ? [card.group] : key === 'formato' ? card.formats : card.categories;
   let union;
   for (const key of ['genero', 'edad', 'formato', 'grupo']) {
     const values = facets.filter(item => item.key === key).map(item => item.value);
     for (let i = 0; i < values.length && !union; i++) for (let j = i + 1; j < values.length; j++) {
-      const expected = model.filter(card => isReleased(card) && [values[i], values[j]].some(value => facetValues(card, key).includes(value))).length;
+      const expected = model.filter(card => isReleased(card) && facetOk(card, [[key, values[i]], [key, values[j]]])).length;
       if (expected > 0) { union = { key, values: [values[i], values[j]], expected }; break; }
     }
     if (union) break;
@@ -179,7 +183,7 @@ try {
   for (let i = 0; i < keys.length && !intersection; i++) for (let j = i + 1; j < keys.length && !intersection; j++) {
     const left = facets.filter(item => item.key === keys[i]), right = facets.filter(item => item.key === keys[j]);
     for (const a of left) for (const b of right) {
-      const expected = model.filter(card => isReleased(card) && facetValues(card, a.key).includes(a.value) && facetValues(card, b.key).includes(b.value)).length;
+      const expected = model.filter(card => isReleased(card) && facetOk(card, [[a.key, a.value], [b.key, b.value]])).length;
       if (expected > 0 && expected < model.length) { intersection = { a, b, expected }; break; }
     }
   }

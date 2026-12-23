@@ -25,7 +25,10 @@ try {
     for (const o of options) {
       // Mismo documento: el cambio de hash restaura el estado sin recargar (rápido y es lo que hace el enlace compartido).
       await page.evaluate(h=>{location.hash=h;},`${state}&${o.facet}=${encodeURIComponent(o.value)}`);
-      await page.waitForTimeout(60);
+      // Se espera a que el motor termine (hash aplicado, casilla marcada, recuentos al día) y a que el contador llegue a la
+      // promesa: con 26.000 libros, 60 ms fijos leían el contador de la opción anterior (31 en vez de 1.318, 23/12).
+      await page.waitForFunction(({facet,value,n})=>{const r=document.querySelector('[data-reading-catalogue]');const box=document.querySelector(`input[data-facet="${facet}"][value="${CSS.escape(value)}"]`);
+        return box?.checked&&!r.dataset.facetsPending&&!r.dataset.cataloguePainting&&(Number.parseInt(document.querySelector('[data-catalogue-count]').textContent.replace(/\./g,''),10)||0)===n;},{facet:o.facet,value:o.value,n:o.count},{timeout:5000}).catch(()=>{});
       const real=await count(page);
       assert.equal(real,o.count,`estado «${state}» + ${o.facet}=${o.value}: la etiqueta promete ${o.count} y el contador da ${real}`);
       checked++;

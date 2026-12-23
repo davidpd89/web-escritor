@@ -13,6 +13,7 @@ import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {fillSearch, setOrden} from './lib/catalogue-panel.mjs';
 import {fichasDelIndice} from './lib/catalogo-indice.mjs';
+import {reglas} from './lib/reglas-catalogo.mjs';
 
 const base = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
 const browser = await chromium.launch({headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? {executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH} : {})});
@@ -27,7 +28,7 @@ const madridMidnight = day => [1, 2].map(h => Date.parse(day + 'T00:00:00Z') - h
 const results = [];
 
 const extract = cards => cards.map(card => ({
-  id: card.dataset.bookId, hasDates: card.dataset.dates !== undefined,
+  d: {...card.dataset}, id: card.dataset.bookId, hasDates: card.dataset.dates !== undefined,
   dates: card.dataset.dates === undefined ? [card.dataset.published || ''] : card.dataset.dates.split(/\s+/).filter(Boolean),
   published: card.dataset.published || '', month: card.dataset.publishedMonth || '', year: card.dataset.year || ''}));
 const visible = page => page.$$eval('.catalogue-grid > [data-catalogue-book]:not([hidden])', extract);
@@ -43,9 +44,9 @@ const goView = async (page, v) => { await page.evaluate(v => { const p = new URL
 const count = async page => Number(((await page.locator('[data-catalogue-count]').innerText()).match(/^[\d.\s]+/)?.[0] || '').replace(/\D/g, ''));
 const byText = (a, b) => String(a).localeCompare(String(b));
 const weekOf = (book, today) => book.dates.filter(d => validDay(d) && d >= shift(today, -6) && d <= today).sort(byText).pop() || '';
-// Próximos: alguna edición con fecha exacta futura; sin data-dates, el primer día posible (día, mes o año) es futuro.
-const upcomingOf = (book, today) => book.hasDates ? book.dates.some(d => validDay(d) && d > today)
-  : (lower => !!lower && lower > today)(book.published || (book.month ? book.month + '-01' : book.year ? book.year + '-01-01' : ''));
+// Próximos: la regla de la web (qa/lib/reglas-catalogo.mjs), no una copia: alguna edición con fecha exacta futura o,
+// sin data-dates, el primer día posible (día, mes o año) futuro.
+const upcomingOf = (book, today) => reglas.upcomingBy(book.d, today);
 // El catálogo hidrata al primer toque de un control (pointerdown/focusin/keydown) o con hash; selectOption no lo
 // dispara: se hace como una persona (foco en «Ordenar por») y se espera a data-catalogue-ready.
 const ready = async page => {
@@ -191,7 +192,8 @@ try {
     await toggle(page).focus();
     assert.notEqual(await toggle(page).evaluate(a => getComputedStyle(a).outlineStyle), 'none', `${label}: foco visible`);
     await page.keyboard.press('Tab');
-    assert.equal(await page.evaluate(() => document.activeElement?.getAttribute('href')), '/recomendaciones/kindle/', `${label}: Tab pasa del conmutador a Kindle`);
+    // El enlace entra en Kindle con los demás filtros (#2577, syncMode): aquí lleva #estado=novedades. Se mira el destino.
+    assert.equal(await page.evaluate(() => (document.activeElement?.getAttribute('href') || '').split('#')[0]), '/recomendaciones/kindle/', `${label}: Tab pasa del conmutador a Kindle`);
     await page.keyboard.press('Shift+Tab');
     assert.equal(await page.evaluate(() => document.activeElement?.hasAttribute('data-catalogue-toggle')), true, `${label}: Mayús+Tab vuelve al conmutador`);
     assert.deepEqual(errors, [], `${label}: errores de página`);

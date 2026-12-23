@@ -1,5 +1,5 @@
 // Paseo aleatorio por filtros y paginación del catálogo: combina facetas, estado, extensión y página al azar
-// (semilla reproducible) y comprueba invariantes contra un modelo independiente sacado de las fichas:
+// (semilla reproducible) y comprueba invariantes contra el índice completo con las reglas de la web (qa/lib/reglas-catalogo.mjs):
 //   - el contador coincide con el modelo (OR dentro de una faceta, AND entre facetas);
 //   - páginas = ceil(n / PAGE_SIZE), la página pedida se acota a [1, páginas] y la URL lo refleja;
 //   - la página visible tiene min(PAGE_SIZE, resto) tarjetas, todas del conjunto esperado;
@@ -9,6 +9,7 @@
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import {fichasDelIndice} from './lib/catalogo-indice.mjs';
+import {enListado, facetasDeLaPagina, hoyMadrid, tablaDeRutas} from './lib/reglas-catalogo.mjs';
 import {cataloguePageSize} from './lib/reading-catalogue.mjs';
 const PAGE_SIZE = cataloguePageSize();
 
@@ -52,30 +53,15 @@ try {
     return page;
   };
   const page = await open('');
-  // Modelo desde el índice completo: en el DOM solo está la página visible (#2383).
-  const model = (await fichasDelIndice(page)).map(card => {
-    const d = card.dataset;
-    return {
-      id: d.bookId,
-      group: d.group || '',
-      categories: (d.categories || '').split(' ').filter(Boolean),
-      formats: [...new Set([...(d.formats || '').split(' '), ...(d.formatPrices || '').split(' ').map(item => item.split(':')[0])].filter(Boolean))],
-      pages: Number(d.pages) || null,
-      lower: d.published || (d.publishedMonth ? `${d.publishedMonth}-01` : d.year ? `${d.year}-01-01` : ''),
-    };
-  });
+  // Modelo desde el índice completo (en el DOM solo está la página visible, #2383) y las reglas de la web: vista por
+  // defecto, rutas de Amazon y facetas como el motor, sin copia propia (23/12).
+  const model = (await fichasDelIndice(page)).map(card => card.dataset);
   assert.ok(model.length > 100, `se esperaba el catálogo completo, solo hay ${model.length} libros`);
-  const today = await page.evaluate(() => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()));
-  const released = card => !card.lower || card.lower <= today;
-  const facetValues = (card, key) => key === 'grupo' ? [card.group] : key === 'formato' ? card.formats : card.categories;
+  const ctx = { day: await hoyMadrid(page), tabla: await tablaDeRutas(page), facetas: await facetasDeLaPagina(page) };
   const facets = await page.locator('input[data-facet]').evaluateAll(boxes => boxes.map(box => ({ key: box.dataset.facet, value: box.value })));
   const facetKeys = [...new Set(facets.map(item => item.key))];
   assert.ok(facetKeys.length >= 2, 'faltan facetas para el paseo aleatorio');
-  const lengths = {
-    breve: p => p !== null && p < 200, media: p => p !== null && p >= 200 && p < 400,
-    larga: p => p !== null && p >= 400 && p < 600, 'muy-larga': p => p !== null && p >= 600,
-  };
-  const estados = { '': released, todos: () => true, proximos: card => Boolean(card.lower) && card.lower > today };
+  const lengths = ['breve', 'media', 'larga', 'muy-larga'];
 
   const view = target => target.evaluate(() => ({
     hash: location.hash,
@@ -92,11 +78,11 @@ try {
     for (const key of chosen) for (const value of sample(facets.filter(f => f.key === key).map(f => f.value), 1 + Math.floor(rand() * 2))) entries.push([key, value]);
     const estado = rand() < 0.3 ? pick(['todos', 'proximos']) : '';
     if (estado) entries.push(['estado', estado]);
-    const extension = rand() < 0.25 ? pick(Object.keys(lengths)) : '';
+    const extension = rand() < 0.25 ? pick(lengths) : '';
     if (extension) entries.push(['paginas', extension]);
-    const expected = model.filter(card => estados[estado](card)
-      && (!extension || lengths[extension](card.pages))
-      && chosen.every(key => entries.filter(([k]) => k === key).some(([, v]) => facetValues(card, key).includes(v))));
+    const consulta = { estado, paginas: extension };
+    for (const key of chosen) consulta[key] = entries.filter(([k]) => k === key).map(([, v]) => v);
+    const expected = model.filter(card => enListado(card, consulta, ctx));
     const total = Math.max(1, Math.ceil(expected.length / PAGE_SIZE));
     const asked = pick([null, 2, total, total + 1, 100000, 1 + Math.floor(rand() * total)]);
     if (asked && asked !== 1) entries.push(['pagina', String(asked)]);
@@ -123,7 +109,7 @@ try {
     const got = await view(page);
     const wantSize = expected.length ? Math.min(PAGE_SIZE, expected.length - PAGE_SIZE * (shown - 1)) : 0;
     assert.equal(got.ids.length, wantSize, `${label}: ${got.ids.length} tarjetas visibles en la página ${shown} (esperadas ${wantSize})`);
-    const allowed = new Set(expected.map(card => card.id));
+    const allowed = new Set(expected.map(card => card.bookId));
     const stray = got.ids.filter(id => !allowed.has(id));
     assert.deepEqual(stray, [], `${label}: tarjetas que no cumplen el filtro`);
     assert.equal(new Set(got.ids).size, got.ids.length, `${label}: tarjeta repetida en la página`);
