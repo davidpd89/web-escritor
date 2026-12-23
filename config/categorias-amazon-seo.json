@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "descripcion": "Páginas SEO por categoría de Amazon (David, 23/12/2026): /recomendaciones/categorias/<tipo>/<género>/ del árbol de config/generos-jerarquia.json. Lo aplica scripts/build-reading-catalogue.py (build_amazon_categories). Criterio (GPT High con búsqueda, 23/12): página propia con al menos minimo_libros libros publicados y minimo_autores autores; sin URL nueva si ya hay un género propio con la misma intención (equivalentes, o mismo nombre salvo en los tipos de sin_equivalencia_por_nombre): se enlaza a /recomendaciones/generos/<slug>/. excluir: categorías sin intención de lista (Universitarios, Sociedad, cajones de Amazon).",
+  "minimo_libros": 20,
+  "minimo_autores": 5,
+  "excluir": [
+    "estudio-y-trabajo/universitarios",
+    "historia-y-ensayo/sociedad",
+    "infantil-y-juvenil/edad-infantil-sin-indicar",
+    "poesia/temas-y-estilos",
+    "poesia/periodos-de-tiempo",
+    "poesia/regional-y-cultural",
+    "teatro/generos-teatrales",
+    "teatro/regional-y-cultural"
+  ],
+  "sin_equivalencia_por_nombre": ["comic-y-manga", "infantil-y-juvenil"],
+  "equivalentes": {
+    "infantil-y-juvenil": "infantil",
+    "comic-y-manga": "comic-y-novela-grafica",
+    "novela/contemporanea-y-literaria": "narrativa",
+    "novela/romantica-y-erotica": "romance",
+    "novela/historica": "novela-historica",
+    "novela/accion-y-aventura": "aventuras",
+    "historia-y-ensayo/arte-y-fotografia": "arte-y-diseno",
+    "historia-y-ensayo/ciencia-y-tecnologia": "divulgacion-cientifica",
+    "historia-y-ensayo/ensayo-y-critica-literaria": "ensayo",
+    "historia-y-ensayo/politica": "politica-y-actualidad",
+    "historia-y-ensayo/religion": "religion-y-espiritualidad",
+    "estudio-y-trabajo/consulta": "guias-y-referencia",
+    "salud-y-crecimiento/desarrollo-personal-y-autoayuda": "desarrollo-personal",
+    "salud-y-crecimiento/bienestar-y-vida-sana": "nutricion-y-bienestar",
+    "salud-y-crecimiento/familia-y-relaciones": "familia-y-crianza"
+  },
+  "prefijos": {
+    "comic-y-manga": "Cómics de",
+    "infantil-y-juvenil": "Libros infantiles"
+  },
+  "titulos": {
+    "novela": "Novelas",
+    "salud-y-crecimiento": "Libros de salud y crecimiento personal",
+    "novela/clasicos": "Clásicos de la literatura",
+    "novela/biografica-y-autoficcion": "Novela biográfica y autoficción",
+    "novela/lgbtq": "Novela LGBTQ+",
+    "estudio-y-trabajo/libros-de-texto": "Libros de texto",
+    "comic-y-manga/manga": "Manga en español",
+    "comic-y-manga/adaptaciones": "Adaptaciones al cómic",
+    "comic-y-manga/romantica": "Cómics románticos",
+    "comic-y-manga/historica-y-biografica": "Cómics históricos y biográficos",
+    "infantil-y-juvenil/edad-juvenil": "Libros juveniles (desde 12 años)",
+    "poesia/antologias": "Antologías de poesía",
+    "poesia/autoras": "Poesía de autoras",
+    "teatro/antigua-y-clasica": "Teatro clásico",
+    "cocina/personajes-famosos-y-programas-de-television": "Libros de cocina de chefs y programas de televisión",
+    "cocina/regional-e-internacional": "Libros de cocina regional e internacional",
+    "cocina/rapida-y-facil": "Libros de cocina rápida y fácil",
+    "cocina/cocina-por-ingredientes": "Libros de cocina por ingredientes",
+    "cocina/platos-principales-y-guarniciones": "Libros de cocina de platos principales",
+    "cocina/vegetariana-vegana-y-dietas": "Libros de cocina vegetariana, vegana y dietas"
+  }
+}
