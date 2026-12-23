@@ -88,11 +88,11 @@ CAMPOS_FILA = {
     'valoracion': ('usa', 'amazon_listados_aplicar'),
     'opiniones': ('usa', 'amazon_listados_aplicar'),
     'imagen': ('usa', 'amazon_listados_aplicar'),
-    'titulo': ('pendiente', 'fichas: rehacer los procesos de fichas con lo nuevo de Amazon'),
+    'titulo': ('descartado', 'la ficha trae el título entero de la página del producto; en la fila solo sirve para leerla a mano'),
     'autores': ('usa', 'amazon_listados_aplicar'),  # /e/ID -> amazon_autor_id (autores_amazon)
-    'insignia': ('pendiente', 'tarjetas: «Más vendido» en la tarjeta'),
-    'insignia_tipo': ('pendiente', 'tarjetas: «Más vendido» en la tarjeta'),
-    'insignia_en': ('pendiente', 'tarjetas: «Más vendido» en la tarjeta'),
+    'insignia': ('usa', 'amazon_listados_aplicar'),
+    'insignia_tipo': ('usa', 'amazon_listados_aplicar'),
+    'insignia_en': ('usa', 'amazon_listados_aplicar'),
     'otras_ediciones': ('usa', 'catalogo_amazon'),  # otra edición de un libro del catálogo: no gasta altas
     'opciones': ('descartado', 'el extractor casi nunca lo encuentra y formatos ya trae cada edición'),
     'edicion': ('descartado', 'sale del título, que la ficha ya tiene entero'),

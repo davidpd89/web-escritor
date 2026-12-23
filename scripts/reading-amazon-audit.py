@@ -356,7 +356,7 @@ def apply_ficha_completa(book, record, ficha, asins):
     ranks = [r for r in ficha.get('mas_vendidos') or [] if isinstance(r, dict) and type(r.get('puesto')) is int
              and r['puesto'] > 0 and isinstance(r.get('categoria'), str) and r['categoria'].strip()]
     if ranks:
-        nuevo = {'fecha': record['fecha'], 'puestos': [{'puesto': r['puesto'], 'categoria': r['categoria'].strip()} for r in ranks]}
+        nuevo = {'fecha': str(ficha.get('mas_vendidos_fecha') or record['fecha'])[:10], 'puestos': [{'puesto': r['puesto'], 'categoria': r['categoria'].strip()} for r in ranks]}
         if (book.get('mas_vendidos_amazon') or {}).get('puestos') != nuevo['puestos']:
             puestos.append('mas_vendidos')
         if book.get('mas_vendidos_amazon') != nuevo:
