@@ -67,7 +67,8 @@ QID_RE = re.compile(r"wikidata\.org/wiki/(Q\d+)")
 # when it appears only on that author's own page and matches the report.
 AUTHOR_REPORT = ROOT / "data" / "reading-authors-wikidata.json"
 AUTHOR_VERIFIED = {"escritor", "escritor más conocido"}
-AUTHOR_PAGE_RE = re.compile(r"^recomendaciones/autores/([^/]+)/index\.html$")
+# Con sus continuaciones (.../pagina/N/): la ficha de un autor con muchos libros se pagina como la de un sello.
+AUTHOR_PAGE_RE = re.compile(r"^recomendaciones/autores/([^/]+)/(?:pagina/\d+/)?index\.html$")
 
 
 def verified_authors(path=AUTHOR_REPORT):
