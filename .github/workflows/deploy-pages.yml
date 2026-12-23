@@ -317,13 +317,14 @@ jobs:
         if: github.event_name == 'push'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python scripts/indexnow_anterior.py --dir "$RUNNER_TEMP/indexnow-anterior"
+        run: python scripts/indexnow_anterior.py
 
       - name: Derive changed public URLs for IndexNow
         env:
           EVENT_NAME: ${{ github.event_name }}
           BEFORE_SHA: ${{ github.event.before || inputs.before_sha }}
           ANTERIOR_HAY: ${{ steps.anterior.outputs.hay }}
+          ANTERIOR_DIR: ${{ steps.anterior.outputs.dir }}
         shell: bash
         run: |
           set -euo pipefail
@@ -334,8 +335,8 @@ jobs:
           fi
           if [ "${ANTERIOR_HAY:-}" = true ]; then
             if python scripts/indexnow.py derive \
-              --before-dist "$RUNNER_TEMP/indexnow-anterior/dist" \
-              --before-registry "$RUNNER_TEMP/indexnow-anterior/registro/content-registry.json" \
+              --before-dist "$ANTERIOR_DIR/dist" \
+              --before-registry "$ANTERIOR_DIR/registro/content-registry.json" \
               --after-dist .preview-dist \
               --after-registry "$RUNNER_TEMP/registro-despues/content-registry.json" \
               --output "$out"; then

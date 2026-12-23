@@ -48,7 +48,7 @@ class Elegir(unittest.TestCase):
             env = {'GITHUB_REPOSITORY': 'o/r', 'GITHUB_RUN_ID': '25', 'GITHUB_OUTPUT': str(salida)}
             with mock.patch.dict(os.environ, env), \
                     mock.patch.object(ia, 'gh_api', side_effect=ia.subprocess.CalledProcessError(1, 'gh')):
-                self.assertEqual(ia.main(['--dir', tmp]), 0)
+                ia.main()
             self.assertIn('hay=false', salida.read_text(encoding='utf-8'))
 
 
@@ -69,8 +69,9 @@ class Workflow(unittest.TestCase):
     def test_derivar_reconstruye_si_el_artefacto_no_sirve(self):
         paso = self.pasos['Derive changed public URLs for IndexNow']
         self.assertIn('steps.anterior.outputs.hay', paso['env']['ANTERIOR_HAY'])
+        self.assertIn('steps.anterior.outputs.dir', paso['env']['ANTERIOR_DIR'])
         texto = paso['run']
-        self.assertLess(texto.index('indexnow-anterior/dist'), texto.index('git worktree add'),
+        self.assertLess(texto.index('$ANTERIOR_DIR/dist'), texto.index('git worktree add'),
                         'primero el artefacto; la reconstrucción queda de respaldo')
 
 

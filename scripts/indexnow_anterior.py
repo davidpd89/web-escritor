@@ -10,17 +10,18 @@ avisaban nunca.
 Sin run anterior válido (artefactos caducados, API caída, SHA que no es ancestro), escribe hay=false y el paso
 reconstruye como antes. Nunca falla: IndexNow no puede impedir el despliegue.
 
-Uso: GH_TOKEN, GITHUB_REPOSITORY y GITHUB_RUN_ID en el entorno; --dir DESTINO. Deja DESTINO/dist y
-DESTINO/registro/content-registry.json y escribe hay, sha y run en GITHUB_OUTPUT.
+Uso: GH_TOKEN, GITHUB_REPOSITORY y GITHUB_RUN_ID en el entorno. Deja DESTINO/dist y
+DESTINO/registro/content-registry.json y escribe hay, dir, sha y run en GITHUB_OUTPUT. DESTINO es fijo (carpeta
+temporal del sistema): una ruta por argumento es path traversal para Sonar (#2734; lección qa-salida-por-argumento).
 """
 from __future__ import annotations
 
-import argparse
 import json
 import os
 import subprocess
 import sys
 import tarfile
+import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -28,6 +29,7 @@ import gh_listas  # noqa: E402
 
 WORKFLOW = 'deploy-pages.yml'
 ARTEFACTOS = ('github-pages', 'indexnow-registro-despues')
+DESTINO = Path(tempfile.gettempdir()) / 'indexnow-anterior'
 
 
 def gh_api(ruta: str) -> dict:
@@ -66,7 +68,7 @@ def _salida(**valores: str) -> None:
 
 def descargar(run_id: int, destino: Path) -> None:
     for nombre, sub in (('github-pages', 'tar'), ('indexnow-registro-despues', 'registro')):
-        subprocess.run(['gh', 'run', 'download', str(run_id), '-n', nombre, '-D', str(destino / sub)],
+        subprocess.run(['gh', 'run', 'download', str(int(run_id)), '-n', nombre, '-D', str(destino / sub)],
                        check=True, timeout=600)
     dist = destino / 'dist'
     dist.mkdir(parents=True, exist_ok=True)
@@ -76,10 +78,8 @@ def descargar(run_id: int, destino: Path) -> None:
         raise FileNotFoundError('indexnow-registro-despues sin content-registry.json')
 
 
-def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser()
-    parser.add_argument('--dir', required=True)
-    args = parser.parse_args(argv)
+def main() -> None:
+    """Nunca falla: sin artefacto anterior escribe hay=false y el paso siguiente reconstruye."""
     repo, run_actual = os.environ['GITHUB_REPOSITORY'], int(os.environ['GITHUB_RUN_ID'])
     try:
         # Una ventana a propósito: los artefactos caducan en un día y el elegido es el primero en verde.
@@ -90,16 +90,15 @@ def main(argv: list[str] | None = None) -> int:
         if run is None:
             print('IndexNow: sin despliegue anterior con artefactos vivos; se reconstruye la web anterior.')
             _salida(hay='false')
-            return 0
-        descargar(run['id'], Path(args.dir))
+            return
+        descargar(run['id'], DESTINO)
     except (subprocess.SubprocessError, OSError, ValueError, KeyError, tarfile.TarError) as exc:
         print(f'::warning title=IndexNow sin artefacto anterior::{type(exc).__name__}: {exc}; se reconstruye.')
         _salida(hay='false')
-        return 0
+        return
     print(f'IndexNow: «antes» = despliegue {run["id"]} ({run["head_sha"][:12]}).')
-    _salida(hay='true', sha=str(run['head_sha']), run=str(run['id']))
-    return 0
+    _salida(hay='true', dir=str(DESTINO), sha=str(run['head_sha']), run=str(run['id']))
 
 
 if __name__ == '__main__':
-    sys.exit(main())
+    main()
