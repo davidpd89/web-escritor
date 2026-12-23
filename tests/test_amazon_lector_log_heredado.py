@@ -94,6 +94,34 @@ class Lanzador(unittest.TestCase):
         self.assertIn('pulso.ntfy', texto)
 
     @unittest.skipUnless(os.name == 'nt' and shutil.which('powershell'), 'solo Windows con PowerShell')
+    def test_lector_anterior_vivo_se_cierra_y_lo_ajeno_no(self):
+        # 23/12: relanzar la tarea con el lector vivo dejaba dos lectores sobre el mismo Edge y el mismo estado.
+        guion = SCRIPTS / 'amazon-edge-limpiar.ps1'
+        with tempfile.TemporaryDirectory() as d:
+            falso = Path(d) / 'reading-amazon-audit.py'
+            falso.write_text('import time\ntime.sleep(300)\n', encoding='utf-8')
+            otro = Path(d) / 'otro.py'
+            otro.write_text('import time\ntime.sleep(300)\n', encoding='utf-8')
+            lector = subprocess.Popen([sys.executable, str(falso), 'run'])
+            ajeno = subprocess.Popen([sys.executable, str(otro), 'run'])
+            try:
+                pids = Path(d) / 'lector.pids'
+                pids.write_text(f'{lector.pid}\n{ajeno.pid}\n', encoding='utf-8')
+                log = Path(d) / 'bucle.log'
+                r = subprocess.run(['powershell', '-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass',
+                                    '-File', str(guion), '-Log', str(log), '-Puerto', '1', '-Pids', str(pids),
+                                    '-SinAviso'], capture_output=True, text=True, timeout=120)
+                self.assertEqual(r.stdout.strip(), str(log), r.stderr)
+                self.assertIsNotNone(lector.wait(timeout=30))
+                self.assertIsNone(ajeno.poll(), 'cerró un python que no es el lector')
+                self.assertIn('lector anterior aun vivo', log.read_text(encoding='utf-8-sig'))
+            finally:
+                for p in (lector, ajeno):
+                    if p.poll() is None:
+                        p.kill()
+                        p.wait(timeout=30)
+
+    @unittest.skipUnless(os.name == 'nt' and shutil.which('powershell'), 'solo Windows con PowerShell')
     def test_log_bloqueado_usa_otro_y_lo_dice(self):
         import _winapi
         guion = SCRIPTS / 'amazon-edge-limpiar.ps1'
