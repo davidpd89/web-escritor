@@ -53,7 +53,7 @@ Rama `fix/categorias-amazon-consumidores`, desde origin/main 77ab2d7a1eb. #2689 
 - `tests/test_contrato_telegram.py` 4/4, `tests/test_reading_pinterest_rss.py` 11 + 1 saltado; puerta mínima de la norma 54/54; `puerta_previa.py` 47 contratos en verde (`test_materializar_del_dia.py` sin terminar en 300 s: lo cubre Actions).
 
 ## Pendiente
-- Pinterest RSS, antes de encender: tablero portales-mundos-magicos vacío (decidir categorías o quitarlo; el contrato lo
-  pedirá) y `pilot_book_id` apunta a Coraline (`isbn-9788418637032`), borrada en #2579.
+- Pinterest RSS: hecho en esta PR. Quitado el tablero portales-mundos-magicos (ningún libro lleva sus categorías) y
+  `pilot_book_id` a null (apuntaba a Coraline, borrada en #2579).
 - RRSS: `tools/pinterest_book_covers.py` debería usar `catalogo_web.cargar` si se reactiva; limpiar ids sobrantes de `generos.py` (opcional).
 - Sustituir la taxonomía propia por la de Amazon, si es lo que se busca: no está planteado en ninguna PR.
