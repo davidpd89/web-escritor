@@ -175,7 +175,8 @@ class EsperaSinRunner(unittest.TestCase):
 
 
 # Los que dan checks obligatorios (shards) o vigilan main siguen sin tope: esperan en el environment.
-CON_ESPERA = {'lighthouse-ci.yml', 'main-contratos.yml', 'pa11y-baseline.yml', 'sitewide-reflow-qa.yml'}
+CON_ESPERA = {'content-index-check.yml', 'lighthouse-ci.yml', 'main-contratos.yml', 'pa11y-baseline.yml',
+              'sitewide-reflow-qa.yml'}
 CARRILES = 4
 
 

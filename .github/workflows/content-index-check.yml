@@ -1,14 +1,18 @@
 name: Check content indexes
 
 on:
-  pull_request:
-    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
+  # ADR 0009 (23/12): QA tras fusionar. Un rojo en main lo recoge el pulso (config/pulso.json, postmerge).
+  push:
+    branches: [main]
+  schedule:
+    - cron: '7 4 * * *'
   workflow_dispatch:
 
 concurrency:
-  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  # ADR 0009 (23/12, decisión de David: se prueba lo fusionado en vez de frenar cada PR): sin pull_request, coalesce en
+  # main y de noche: un run activo (no se cancela) y como mucho uno pendiente, el del último commit.
+  group: ${{ github.workflow }}-${{ github.event_name == 'schedule' && 'noche' || 'main' }}
+  cancel-in-progress: false
 
 # R5-8: el token por defecto del repo es de escritura; en pull_request basta con leer.
 permissions:
@@ -52,6 +56,11 @@ jobs:
     needs: plan
     if: ${{ !cancelled() && needs.plan.outputs.borrador != 'true' }}
     runs-on: ubuntu-latest
+    # ADR 0009 (23/12): QA tras fusionar como lighthouse-ci.yml: en push a main espera en el environment sin ocupar
+    # runner (tests/test_esperar_cache_main.py, CON_ESPERA). De noche y a mano, un environment sin reglas.
+    environment:
+      name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
+      deployment: false
     # 15/12: 50 (antes 40). Sin caché: espera <=4 min al constructor en cola + construir ~15 + chequeos ~15.
     timeout-minutes: 50
     # 10/12: los chequeos de un grupo corren a la vez (scripts/ci_fondo.py). El paso «Lanzar chequeos en paralelo»

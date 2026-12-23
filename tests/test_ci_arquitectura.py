@@ -22,7 +22,7 @@ import yaml
 
 ROOT = Path(os.environ.get('CI_ARQ_ROOT') or Path(__file__).resolve().parents[1])
 WORKFLOWS = ROOT / '.github' / 'workflows'
-SUITES_PESADAS = {'pa11y', 'lighthouse', 'reflow'}
+SUITES_PESADAS = {'pa11y', 'lighthouse', 'reflow', 'visual', 'indices'}  # visual e indices: 23/12
 DOS_PR = ('Regla: cambio de política de CI en dos PR: 1) el test acepta antiguo y nuevo, '
           '2) el cambio de workflow; ver ADR 0009.')
 
@@ -126,8 +126,7 @@ class ArquitecturaDeCI(unittest.TestCase):
 
     def test_workflows_pr_exactos(self) -> None:
         self.assertEqual(sorted(workflows_en_pr()),
-                         ['content-index-check.yml', 'pr-marcadores.yml', 'required-merge-gate.yml',
-                          'visual-regression-qa.yml'],
+                         ['pr-marcadores.yml', 'required-merge-gate.yml'],
                          'solo estos workflows escuchan pull_request (ADR 0009); la QA pesada va a main y de noche')
 
     def test_la_transicion_no_mezcla_con_lo_definitivo(self) -> None:
@@ -174,7 +173,7 @@ class ArquitecturaDeCI(unittest.TestCase):
 
     def test_ci_plan_no_corre_la_qa_pesada_en_la_pr(self) -> None:
         suites = set(config()['pr']['suites_ci_plan'])
-        self.assertFalse(suites & SUITES_PESADAS, 'Pa11y, Lighthouse y reflow corren en main y de noche (ADR 0009)')
+        self.assertFalse(suites & SUITES_PESADAS, 'Pa11y, Lighthouse, reflow, visual e índices corren en main y de noche (ADR 0009)')
 
     def test_presupuesto_de_jobs_de_la_pr(self) -> None:
         cfg = config()['pr']
