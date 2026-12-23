@@ -3422,13 +3422,59 @@ def _cm(x):
     return f'{x:g}'.replace('.', ',')
 
 
+# Papeles de la firma que van a «Datos de la edición» (D4 tarea 8): el resto sigue en «Más datos de la edición».
+PAPEL_CUBIERTA = re.compile(r'\b(cubierta|portada)\b', re.I)
+PAPEL_PROLOGO = re.compile(r'pr[oó]log|ep[ií]log|introducci[oó]n|\bnotas?\b', re.I)
+
+
+def _papeles(b, patron):
+    return [x['nombre'] for x in b.get('otros_papeles') or [] if patron.search(x.get('papel') or '') and (x.get('nombre') or '').strip()]
+
+
+def edition_data_rows(b):
+    """Filas de «Datos de la edición» (diseño aprobado por David, 23/12, D4 tarea 8), en este orden: traducción, título
+    original con año, ilustración de cubierta, prólogo o notas, colección y publicación. Una fila sin dato no sale.
+    El ISBN no va aquí: está en el JSON-LD (Book.isbn) y en <meta property="book:isbn">."""
+    original = (b.get('titulo_original') or '').strip()
+    if original and b.get('titulo_original_anio'):
+        original += f" ({b['titulo_original_anio']})"
+    publicacion = ', '.join(x for x in ((b.get('editorial') or '').strip(), publication_date_label(b)) if x)
+    rows = [('Traducción', ', '.join(n.strip() for n in b.get('traductores') or [] if n and n.strip())),
+            ('Título original', original),
+            ('Ilustración de cubierta', ', '.join(_papeles(b, PAPEL_CUBIERTA))),
+            ('Prólogo o notas', ', '.join(_papeles(b, PAPEL_PROLOGO))),
+            ('Colección', (b.get('coleccion') or '').strip()),
+            ('Publicación', publicacion)]
+    return [(k, v) for k, v in rows if v]
+
+
+def edition_data_section(b):
+    """Sección visible «Datos de la edición»; '' si no queda ninguna fila."""
+    rows = edition_data_rows(b)
+    if not rows:
+        return ''
+    return ('<section class="catalogue-edition-data" aria-labelledby="datos-edicion"><h2 id="datos-edicion">Datos de la edición</h2><dl>'
+            + ''.join(f'<dt>{esc(k)}</dt><dd>{esc(v)}</dd>' for k, v in rows) + '</dl></section>')
+
+
+def sample_link(b):
+    """«Empieza a leer»: solo con enlace al fragmento oficial de la editorial (fragmento_url, https). Se enlaza; el texto
+    nunca se copia."""
+    href = b.get('fragmento_url') or ''
+    if not href.startswith('https://'):
+        return ''
+    return ('<p class="catalogue-sample"><a class="text-action" href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">'
+            'Empieza a leer<span class="sr-only">: fragmento oficial de la editorial</span>' + NEW_TAB + '</a></p>')
+
+
 def amazon_edition_rows(b):
-    """Lo que la ficha de Amazon dice de esta edición (docs/amazon-campos.md §8): traducción, otros papeles, medidas,
-    peso y los puestos en los más vendidos (los tres mejores por categoría, sin el general de «Libros», con su fecha)."""
+    """Lo que la ficha de Amazon dice de esta edición (docs/amazon-campos.md §8): otros papeles, medidas, peso y los
+    puestos en los más vendidos (los tres mejores por categoría, sin el general de «Libros», con su fecha). Traducción,
+    cubierta y prólogo van en «Datos de la edición» (edition_data_rows), no aquí."""
     rows = []
-    if b.get('traductores'):
-        rows.append(('Traducción', ', '.join(b['traductores'])))
     for x in b.get('otros_papeles') or []:
+        if PAPEL_CUBIERTA.search(x.get('papel') or '') or PAPEL_PROLOGO.search(x.get('papel') or ''):
+            continue
         rows.append((x['papel'][:1].upper() + x['papel'][1:], x['nombre']))
     if b.get('dimensiones_cm'):
         rows.append(('Medidas', ' × '.join(_cm(x) for x in b['dimensiones_cm']) + ' cm'))
@@ -3452,7 +3498,8 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     cats=categories(data,b)
     upcoming=b in cached(data,'upcoming',lambda:upcoming_books(published_books(data)))
     countries=author_countries(b)
-    rows=[('Edición',b['edicion'].split(' · ')[0]),('ISBN-13',b.get('isbn13')),('Idioma',LANGUAGES.get(b.get('idioma'),b.get('idioma'))),(('País del autor' if len(b['autores'])==1 else 'País de la autoría'),', '.join(countries)),*amazon_edition_rows(b)]
+    # El ISBN no se ve (D4 tarea 8): va en el JSON-LD y en <meta property="book:isbn">.
+    rows=[('Edición',b['edicion'].split(' · ')[0]),('Idioma',LANGUAGES.get(b.get('idioma'),b.get('idioma'))),(('País del autor' if len(b['autores'])==1 else 'País de la autoría'),', '.join(countries)),*amazon_edition_rows(b)]
     details='<details class="catalogue-details"><summary>Más datos de la edición</summary><dl>'+''.join(f'<dt>{esc(k)}</dt><dd>{esc(v)}</dd>' for k,v in rows if v)+'</dl></details>'
     fragment=''  # Audio and samples are not rendered until all editions can support them.
     reviews=approved_reviews_for(b)
@@ -3463,8 +3510,11 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     destination=amazon_destination(b)
     anchor=cached(data,'anchor',lambda:data_anchor(published_books(data)))
     offer=main_offer(b, anchor)
-    buy_label=amazon_action_label(b)+buy_suffix(b, anchor)
-    buy=format_box(b, anchor=anchor)+(('<a class="catalogue-buy-link" href="'+esc(destination)+'" target="_blank" aria-label="'+esc(buy_label)+' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">'+esc(buy_label)+' <span aria-hidden="true">↗</span></a>') if destination else '')
+    # Botón «Ver en Amazon · precio» (diseño D4 tarea 8). El nombre accesible empieza por el texto visible (WCAG 2.5.3)
+    # y añade el formato al que lleva, que la caja de formatos ya enseña.
+    buy_text='Ver en Amazon'+(' · '+money(offer['precio_centimos']) if offer else '')
+    buy_label=buy_text+(' · '+FORMATS[fmt] if (fmt:=primary_format(b)) else '')
+    buy=format_box(b, anchor=anchor)+(('<a class="catalogue-buy-link" href="'+esc(destination)+'" target="_blank" aria-label="'+esc(buy_label)+' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">'+esc(buy_text)+' <span aria-hidden="true">↗</span></a>') if destination else '')
     cover=image(b, sizes='(max-width: 700px) 32vw, 400px')
     amazon_href = amazon_destination(b)
     if amazon_href:
@@ -3473,7 +3523,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     # Título visible sin el paréntesis de colección/sello/campaña de Amazon (siempre un prefijo del original, que
     # sigue en los datos y en alternateName del JSON-LD): el mismo que ya usan los relacionados.
     shown=display_title(b['titulo'])
-    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+saga_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+isbn_facts_block(data,b)+(amazon_tags(b, limit=DETAIL_TAGS, extra=hub_tags(cats, genre_hub_ids(data, published_books(data)))) or tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data))))
+    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+saga_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+sample_link(b)+isbn_facts_block(data,b)+edition_data_section(b)+(amazon_tags(b, limit=DETAIL_TAGS, extra=hub_tags(cats, genre_hub_ids(data, published_books(data)))) or tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data))))
     if b.get('autoria_propia'):
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):

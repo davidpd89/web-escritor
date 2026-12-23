@@ -49,7 +49,8 @@ for book in catalogue['libros']:
         continue
     parser = Links()
     parser.feed(path.read_text(encoding='utf-8'))
-    purchases = [link for link in parser.links if 'Comprar en Amazon' in link['text']]
+    # Ficha: «Ver en Amazon · precio» desde el diseño D4 tarea 8 (antes «Comprar en Amazon»).
+    purchases = [link for link in parser.links if 'Comprar en Amazon' in link['text'] or 'Ver en Amazon' in link['text']]
     checked += 1
     if not any(link['attrs'].get('href') == expected for link in purchases):
         actual = [link['attrs'].get('href') for link in purchases]

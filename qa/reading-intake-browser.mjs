@@ -43,7 +43,7 @@ try {
     await page.locator('.catalogue-book-cover, .pcover').first().evaluate(el => (el.decode ? el.decode() : null));
     // The main button names the edition it sells: «Comprar en Amazon · Tapa dura».
     const search = page.locator('a.catalogue-buy-link');
-    assert.match(await search.textContent(), /^Comprar en Amazon(\s|$)/);
+    assert.match(await search.textContent(), /^(?:Comprar|Ver) en Amazon(\s|$)/);
     // Straight to the Amazon product when its ASIN is verified; otherwise the ISBN search.
     const buy = new URL(await search.getAttribute('href'));
     if (!buy.pathname.startsWith('/dp/')) assert.equal(buy.searchParams.get('k'), b.isbn13);
