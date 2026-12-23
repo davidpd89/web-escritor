@@ -1,4 +1,4 @@
-"""Tarjeta del catálogo (David, 21/12): estrellas de Amazon en todas, «Más vendido» e insignia de edición.
+"""Tarjeta del catálogo (David, 21/12): estrellas de Amazon con dato vigente, «Más vendido» e insignia de edición.
 
 Datos sintéticos en un directorio temporal; no lee la carga ni hace peticiones.
 """
@@ -30,28 +30,29 @@ class RatingLine(unittest.TestCase):
             {'libro_id': 'g', 'puntuacion': 4.9, 'numero_valoraciones': 50, 'fuente': 'goodreads', 'actualizado_en': '2026-12-20T00:00:00Z'},
             {'libro_id': 'z', 'puntuacion': 0, 'numero_valoraciones': 0, 'fuente': 'amazon', 'actualizado_en': '2026-12-20T00:00:00Z'},
         ])
-        self._orig = m.amazon_ratings
-        m.amazon_ratings = lambda root=None: self._orig(self.root)
+        self._orig = m.amazon_ratings_dated
+        m.amazon_ratings_dated = lambda root=None: self._orig(self.root)
+        self._hoy, m.HOY = m.HOY, '2026-12-23'
 
     def tearDown(self):
-        m.amazon_ratings = self._orig
-        m.amazon_ratings.cache_clear()
+        m.amazon_ratings_dated = self._orig
+        m.HOY = self._hoy
+        m.amazon_ratings_dated.cache_clear()
         m.market_payload.cache_clear()
         self._tmp.cleanup()
 
     def test_latest_amazon_rating_without_store_text(self):
         html = m.stars_line({'id': 'a'})
-        self.assertIn('4,6 (1.497)', html)
+        self.assertIn('4,6 (1.497 valoraciones)', html)
         self.assertIn('data-half="9"', html)
+        self.assertIn('dato del 20/12/2026', html)  # el lector de pantalla oye el día del dato
         self.assertNotIn('Amazon', html)
         self.assertNotIn('style=', html)  # CSP sin 'unsafe-inline'
 
-    def test_every_card_has_line_and_zero_when_missing(self):
+    def test_no_line_without_current_rating(self):
+        # D4, tarea 9: sin nota vigente la tarjeta queda como hoy, sin hueco ni «0 (0)».
         for book_id in ('g', 'z', 'sin-datos'):  # Goodreads no cuenta; 0 valoraciones no es nota
-            html = m.stars_line({'id': book_id})
-            self.assertIn('0 (0)', html)
-            self.assertIn('data-half="0"', html)
-            self.assertIn('Sin valoraciones', html)
+            self.assertEqual(m.stars_line({'id': book_id}), '')
 
 
 class Bestseller(unittest.TestCase):
