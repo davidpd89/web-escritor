@@ -3,6 +3,7 @@
 # con el handle de bucle.log heredado; el `>> bucle.log` del lanzador fallaba («Device or resource busy») y la tarea
 # devolvía 1 sin una sola línea en el log.
 # 1) Cierra los restos de la instancia anterior, y solo esos:
+#    - el lector anterior apuntado en lector.pids si sigue vivo (reading-amazon-audit.py run), con su árbol;
 #    - python spawn_main cuyo parent_pid es un PID del lector apuntado en lector.pids y ya muerto;
 #    - msedge con --remote-debugging-port=<Puerto> cuyo padre ya no existe (con su árbol).
 #    Un padre «vivo» con un PID reutilizado (creado después que el hijo) cuenta como muerto.
@@ -42,6 +43,17 @@ if (-not $SinCerrar) {
     if (Test-Path -LiteralPath $Pids) {
         $lectores = @(Get-Content -LiteralPath $Pids -ErrorAction SilentlyContinue | Where-Object { $_ -match '^\s*\d+\s*$' } | ForEach-Object { [int]$_ })
     }
+    $tabla = Get-Procesos
+    # 23/12: relanzar la tarea con un lector aún vivo dejaba DOS lectores a la vez (mismo Edge 9275 y mismo estado del
+    # barrido). Un lector apuntado en lector.pids que sigue vivo y sigue siendo reading-amazon-audit.py run se cierra
+    # con su árbol: manda el arranque nuevo, que trae el código recién sacado de origin/main.
+    foreach ($id in $lectores) {
+        $p = $tabla[[int]$id]
+        if ($null -eq $p -or $p.Name -notmatch '^python') { continue }
+        if ("$($p.CommandLine)" -notmatch 'reading-amazon-audit\.py"?\s+run(\s|$)') { continue }
+        Stop-Arbol ([int]$id) 'lector anterior aun vivo'
+    }
+    if ($notas.Count) { Start-Sleep -Seconds 2 }
     $tabla = Get-Procesos
     foreach ($p in $tabla.Values) {
         if ($p.Name -notmatch '^python') { continue }
