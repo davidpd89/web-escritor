@@ -17,6 +17,7 @@ from datetime import datetime, timedelta, timezone
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
 
@@ -28,6 +29,7 @@ import gpt_social_compose as compose  # noqa: E402
 
 REL = "redes-sociales/social-metrics.json"
 BRANCH = "social-estado"
+REMOTE_OK = re.compile(r"https://github\.com/[\w.-]+/[\w.-]+|[\w:.~/\\][\w:.~/\\ -]*")
 MIN_INTERVAL = timedelta(hours=5, minutes=30)  # each 6-hourly run may publish changed counts
 EXPIRY_MARGIN = timedelta(hours=18)  # republish earlier if the remote data nears expiry
 FORBIDDEN = ("brandId", "access_token", "refresh_token", "client_id", "Bearer")
@@ -110,8 +112,10 @@ def git(clone: Path, *args: str, check: bool = True) -> subprocess.CompletedProc
 def ensure_clone(clone: Path, remote: str) -> None:
     if (clone / ".git").exists():
         return
-    if remote.startswith("-"):
-        raise PublishError("remote must be a URL or path, not an option: " + remote[:80])
+    # Lista blanca, no lista negra: un repo de GitHub por https o una ruta local (los tests usan un bare temporal).
+    # Nada que empiece por «-» ni otros esquemas (ext::, ssh con opciones) llega a git (Sonar S8705).
+    if not REMOTE_OK.fullmatch(remote):
+        raise PublishError("remote must be a GitHub https URL or a local path, not an option: " + remote[:80])
     clone.parent.mkdir(parents=True, exist_ok=True)
     # «--»: el remoto llega por la línea de órdenes y nunca puede leerse como opción de git.
     r = proceso.red(["git", "clone", "--quiet", "--branch", BRANCH, "--single-branch", "--", remote, str(clone)],
