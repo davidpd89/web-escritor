@@ -26,9 +26,10 @@ WRITE_ALLOWED: dict = {
     # ADR 0008 F1: con la puerta en verde, este job (sin checkout ni código de la PR, solo `gh workflow run` sobre main)
     # lanza el controlador por workflow_dispatch; la API lo exige con `actions: write`. workflow_run está vetado.
     ("required-merge-gate.yml", "disparar-controlador:actions"): "dispara merge-controller.yml en main",
-    # 23/12 (#2774 → #2790): igual que el anterior, sin checkout ni código de la PR, despacha la recaptura de baselines
-    # (baselines-pr.yml, workflow_dispatch: allí van la captura y el push con la App, fuera de pull_request).
-    ("pr-marcadores.yml", "disparar-recaptura:actions"): "dispara baselines-pr.yml en main",
+    # 23/12 (#2774 → #2790): el check obligatorio corre los scripts de main (checkout de la base, sin credenciales) y lee
+    # la PR solo con git; su último paso despacha la recaptura de baselines (baselines-pr.yml, workflow_dispatch: allí
+    # van la captura y el push con la App, fuera de pull_request). Sin job aparte por el presupuesto de jobs (ADR 0009).
+    ("pr-marcadores.yml", "marcadores:actions"): "dispara baselines-pr.yml en main",
 }
 
 
