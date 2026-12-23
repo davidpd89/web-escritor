@@ -1,12 +1,14 @@
-"""Categorías de Amazon para los filtros del catálogo (David, 22/12): Tipo de libro → Género → Subgénero.
+"""Categorías de Amazon para los filtros del catálogo: Tipo de libro → Género → Subgénero → Sub-subgénero.
 
 Lee el barrido local de las categorías de libros de amazon.es (`.local/amazon-barrido`: árbol de nodos y una tarjeta
 por libro y nodo) y escribe `data/reading-amazon-rutas.json`, que usa `build-reading-catalogue.py` para las casillas.
 
 Cada libro del catálogo se casa con las tarjetas del barrido por ISBN-13 y por ASIN (enlaces /dp/ de sus formatos).
 Cada nodo donde aparece da una «ruta» (departamento > … > hoja) que se guarda ya traducida a los valores de las
-casillas: «tipo|género|sub1,sub2|grande1,grande2». Las casillas filtran ruta a ruta (un libro de Thriller y de
-Universitarios no sale al marcar Thriller + Derecho).
+casillas: «género|subgénero|subsub1,subsub2|tipo». Las casillas filtran ruta a ruta (un libro de Thriller y de
+Universitarios no sale al marcar Thriller + Derecho). El árbol (tipos, grupos grandes, sinónimos y edades) sale de
+`config/generos-jerarquia.json` vía `generos_jerarquia.py` (David, D6, 23/12; ADR 0012): por compatibilidad con las
+casillas, el tipo de libro va en la faceta «grande», el género en «tipo», el subgénero en «gen» y el resto en «sub».
 
 Libros sin tarjeta en el barrido: se les da la ruta que tienen los libros ya casados con sus mismas categorías
 antiguas, solo si es clara (≥ 60 % de al menos 8 libros); si no, se queda sin ruta (no inventa).
@@ -25,6 +27,8 @@ import unicodedata
 from datetime import date
 from pathlib import Path
 
+import generos_jerarquia
+
 ROOT = Path(__file__).resolve().parents[1]
 RAIZ = '599364031'  # Libros (amazon.es)
 SALIDA = ROOT / 'data' / 'reading-amazon-rutas.json'
@@ -38,27 +42,6 @@ CORTO = {'902613031': 'Cocina', '902498031': 'Biografías y memorias', '90250303
          '27198630031': 'LGBTQ+', '902502031': 'Calendarios y agendas', '902486031': 'Arte y fotografía'}
 # Género = 2.º nivel; si ese nivel es solo un contenedor («Ficción por género», «Manga»…), baja uno.
 CONTENEDOR = {'14177618031', '28166967031', '28166968031'}
-# Departamentos de lectura: sus géneros se juntan por nombre (Terror de novela + cómic + infantil + juvenil). En los
-# demás el nombre lleva el tipo detrás para no mezclar («Terror (Arte y fotografía)» son libros de cine).
-LECTURA = {'902674031', '902685031', '902686031', '1349107031', '902681031', '902620031', '27198630031', '902516031',
-           '902621031', '12942013031'}
-# Fila de arriba «para vagos» (orden fijo): un libro entra si alguna ruta pasa por uno de los nodos, o si cuelga
-# justo de un nodo de «exactos» (sin hija), para que no se pierda ninguno.
-GRANDES = [
-    ('Novela', ['902675031', '902676031', '902679031', '902680031', '902681031', '902678031', '14177602031', '14177711031',
-                '902682031', '902620031', '14177707031', '27198630031', '14177712031', '14177717031', '14177718031',
-                '14177618031', '30465606031', '902684031', '902691031', '14177706031', '902686031', '902692031',
-                '902687031', '902685031'], ['902674031', '1349107031']),
-    ('Cómic y manga', ['902516031'], []),
-    ('Infantil y juvenil', ['902621031', '12942013031'], []),
-    ('Historia y ensayo', ['902486031', '902498031', '902503031', '14177597031', '902600031', '902693031', '902702031',
-                           '902721031', '902690031'], []),
-    ('Salud y crecimiento', ['902716031'], []),
-    ('Cocina', ['902613031'], []),
-    ('Ocio y viajes', ['902502031', '902520031', '902610031', '902729031'], []),
-    ('Estudio y trabajo', ['902517031', '902590031', '902595031', '902599031', '902665031', '902652031', '902673031',
-                           '15246790031'], []),
-]
 MIN_APRENDIDO, CUOTA_APRENDIDO = 8, 0.6
 
 
@@ -89,10 +72,15 @@ def cargar_arbol(barrido):
 
 
 class Rutas:
-    def __init__(self, arbol):
+    def __init__(self, arbol, config=None):
         self.arbol = arbol
         self.tipo, self.gen, self.sub = Valores(), Valores(), Valores()
-        self.grandes = [(slug(n), n) for n, _ids, _ex in GRANDES]
+        self.jer = generos_jerarquia.Jerarquia(config, [v[0] for v in arbol.values()] + list(CORTO.values()))
+        tipos = self.jer.cfg['tipos']
+        self.grandes = [(t['slug'], t['nombre']) for t in tipos]
+        # Tipo de libro base de un camino: el primero (en el orden de la configuración) con un nodo en el camino, o con
+        # el último nodo en sus «exactos» (sin hija), para que no se pierda ninguno.
+        self.por_nodo = [(t['slug'], set(t.get('nodos') or ()), set(t.get('exactos') or ())) for t in tipos if t.get('nodos') or t.get('exactos')]
 
     def nombre(self, n):
         return CORTO.get(n) or self.arbol[n][0]
@@ -105,16 +93,23 @@ class Rutas:
             nodo = self.arbol[nodo][1]
         return r if nodo == RAIZ else []
 
-    def clave(self, n, r):
-        return self.nombre(n) if r[0] in LECTURA else f'{self.nombre(n)} ({self.nombre(r[0])})'
+    def tipo_base(self, r):
+        return next((t for t, ids, exactos in self.por_nodo if r[-1] in exactos or any(x in r for x in ids)), '')
+
+    def niveles(self, r):
+        """Camino de nodos → (tipo de libro, [género, subgénero, sub-subgéneros…]) según la configuración."""
+        i = 2 if len(r) > 2 and r[1] in CONTENEDOR else 1
+        base = self.tipo_base(r)
+        if not base:
+            return '', []
+        return self.jer.niveles(base, self.nombre(r[0]), [self.nombre(x) for x in r[i:]])
 
     def texto(self, r):
-        """Camino de nodos → «tipo|género|subs|grandes» (valores de casilla)."""
-        i = 2 if len(r) > 2 and r[1] in CONTENEDOR else 1
-        gen = self.gen.valor(self.clave(r[i], r)) if len(r) > i else ''
-        subs = sorted({self.sub.valor(self.clave(x, r)) for x in r[i + 1:]})
-        grandes = [s for (s, _n), (_g, ids, exactos) in zip(self.grandes, GRANDES) if r[-1] in exactos or any(x in r for x in ids)]
-        return '|'.join([self.tipo.valor(self.nombre(r[0])), gen, ','.join(subs), ','.join(grandes)])
+        """Camino de nodos → «género|subgénero|subsubs|tipo» (valores de casilla; ver el docstring del módulo)."""
+        tipo, niv = self.niveles(r)
+        partes = [self.tipo.valor(niv[0]) if niv else '', self.gen.valor(niv[1]) if len(niv) > 1 else '',
+                  ','.join(sorted({self.sub.valor(x) for x in niv[2:]}))]
+        return '|'.join(partes + [tipo])
 
     def prefijos(self, r):
         """Rutas menos concretas de un camino para los aprendidos: hasta el género y solo el tipo."""
@@ -219,6 +214,17 @@ def generar(barrido, root=ROOT):
     }
 
 
+def primer_nivel(datos):
+    """{tipo de libro: {género de primer nivel: nº de libros}} de unas rutas generadas (contrato y resumen de la PR)."""
+    out = collections.defaultdict(lambda: collections.defaultdict(set))
+    for bid, idx in datos['libros'].items():
+        for i in idx:
+            gen, _sub, _subsub, tipo = datos['rutas'][i].split('|')
+            if tipo and gen:
+                out[tipo][gen].add(bid)
+    return {t: {g: len(b) for g, b in v.items()} for t, v in out.items()}
+
+
 def main(argv=None):
     # La consola de Windows (cp1252) no sabe escribir «→» del docstring: --help reventaba con UnicodeEncodeError.
     for stream in (sys.stdout, sys.stderr):
@@ -234,6 +240,9 @@ def main(argv=None):
     if not (a.barrido / 'estado.json').exists():
         sys.exit(f'Sin barrido en {a.barrido}')
     datos = generar(a.barrido)
+    errores = generos_jerarquia.Jerarquia().errores_arbol(primer_nivel(datos))
+    if errores:  # contrato del árbol (ADR 0012): no se escribe un catálogo con un tipo de 75 géneros
+        sys.exit('Árbol de géneros fuera de contrato:\n' + '\n'.join(errores))
     a.salida.write_text(json.dumps(datos, ensure_ascii=False, separators=(',', ':'), sort_keys=False) + '\n', encoding='utf-8', newline='\n')  # LF también en Windows
     f = datos['fuente']
     print(f"{a.salida.name}: {f['casados']} casados + {f['aprendidos']} aprendidos de {f['libros']} libros "
