@@ -819,18 +819,27 @@ def seed_next(row, day):
     return (today + timedelta(days=RETRY_DAYS[row['intentos'] - 1])).isoformat()
 
 
-def por_isbn(prov, tag, day, out, budget, only_dated=False):
+def seeds_due(queue, day, only_dated=False, cerca=None):
+    """ISBN de la cola que tocan hoy, del más cercano a hoy al más lejano. Junto a su salida toca a diario aunque un
+    calendario anterior la dejara para más tarde (ver `seed_next`). `cerca=True`: solo las de la ventana ±CERCA."""
+    return seed_order(queue, [isbn for isbn, row in queue.items()
+                              if (row.get('siguiente', '') <= day or seed_near(row, day))
+                              and (row.get('fecha') or not only_dated)
+                              and (not cerca or seed_near(row, day))], day)
+
+
+def por_isbn(prov, tag, day, out, budget, only_dated=False, cerca=None, excluir=()):
     """Semillas que tocan hoy, de 10 en 10 (getItems por ISBN-10 o búsqueda «isbn|isbn|…», ver `seed_batches`).
     Solo cuentan (y pasan al raw) los resultados cuyo ISBN se pidió: otra edición no da por encontrada la
     semilla. Las que Amazon aún no tiene vuelven con el calendario de reintentos; agotado, se descartan con su
     motivo. El informe separa peticiones y hallazgos por vía: `rendimiento` (encontradas por petición) cae si
-    Amazon cambia cómo responde."""
+    Amazon cambia cómo responde. `cerca=True` pide solo las de la ventana de salida (±CERCA días) y `excluir` deja
+    fuera las ya pedidas: `main` hace la pasada cercana antes que el fondo de autores, para que un pico de novedades
+    no la deje sin presupuesto (D7, 23/12/2026: el fondo de autores gastaba 235 de 600 peticiones antes que ellas),
+    y después el resto, con las cercanas que ese fondo haya encolado."""
     state = read_json(seeds_path(), {})
     queue = state.get('cola', {})
-    # Junto a su salida toca a diario aunque un calendario anterior la dejara para más tarde (ver `seed_next`).
-    due = seed_order(queue, [isbn for isbn, row in queue.items()
-                             if (row.get('siguiente', '') <= day or seed_near(row, day))
-                             and (row.get('fecha') or not only_dated)], day)
+    due = [isbn for isbn in seeds_due(queue, day, only_dated, cerca) if isbn not in excluir]
     tomorrow = (date.fromisoformat(day) + timedelta(days=1)).isoformat()
     used, found, foreign, failed = 0, set(), 0, 0
     by_kind = {kind: Counter() for kind in ('getitems', 'busqueda')}
@@ -902,6 +911,17 @@ def por_isbn(prov, tag, day, out, budget, only_dated=False):
             'lotes_fallidos': failed, 'en_cola': len(queue),
             'rendimiento': round(len(found) / used, 2) if used else None,
             'por_via': {kind: dict(counts) for kind, counts in by_kind.items() if counts}}
+
+
+def sumar_semillas(first, second):
+    """Informe único de las dos pasadas de `por_isbn` (cercanas y resto): suma contadores; `en_cola`, la última."""
+    total = {k: first.get(k, 0) + second.get(k, 0) for k in ('peticiones', 'debidas', 'encontradas', 'ajenos', 'lotes_fallidos')}
+    vias = {}
+    for report in (first, second):
+        for kind, counts in report.get('por_via', {}).items():
+            vias[kind] = dict(Counter(vias.get(kind, {})) + Counter(counts))
+    return total | {'en_cola': second.get('en_cola'), 'por_via': vias,
+                    'rendimiento': round(total['encontradas'] / total['peticiones'], 2) if total['peticiones'] else None}
 
 
 def enlaces_path(day):
@@ -2346,6 +2366,14 @@ def main(argv=None):
                 added = semillas_ttl(http_get, args.dia, known, cfg.get('semillas_sitemaps', 2))
             except (OSError, ValueError) as exc:  # sin sitemap hoy: la cola de días anteriores sigue valiendo
                 added = f'error: {str(exc)[:120]}'
+        # Las cercanas (salen ±CERCA días de hoy) van antes que el fondo de autores: son la prioridad de la web y con
+        # un pico de novedades el fondo se las comía (D7, 23/12/2026). La sobra sigue sirviendo al resto.
+        only_dated = backlog >= 3 * limit
+        reserve = cfg.get('reserva_sellos', budget // 4)
+        near = set(seeds_due(read_json(seeds_path(), {}).get('cola', {}), args.dia, only_dated, cerca=True))
+        with raw.open('a', encoding='utf-8') as out:
+            near_report = por_isbn(provider(tag), tag, args.dia, out, max(budget - reserve, 0), only_dated, cerca=True)
+        budget -= near_report['peticiones']
         by_author = cfg.get('semillas_autores')
         if backlog < 3 * limit and by_author is not None and budget > 0:  # catálogo de los autores con ficha
             authors = [a for a in read_json(ROOT / 'data/reading-authors.json', {}).get('autores', [])
@@ -2365,11 +2393,11 @@ def main(argv=None):
             # Las semillas rinden ~98 %: van primero y a los sellos se les guarda solo una reserva. Con la cola de
             # aplazados llena, solo las fechadas: las novedades cercanas son la prioridad de la web.
             reserve = cfg.get('reserva_sellos', budget // 4)
-            report['semillas'] = {'nuevas': added} | por_isbn(provider(tag), tag, args.dia, out, max(budget - reserve, 0),
-                                                              only_dated=backlog >= 3 * limit)
+            rest = por_isbn(provider(tag), tag, args.dia, out, max(budget - reserve, 0), only_dated, excluir=near)
+            report['semillas'] = {'nuevas': added} | sumar_semillas(near_report, rest) | {'cercanas': near_report}
         if backlog >= 3 * limit:
             report['semillas']['en_espera_por_aplazados'] = backlog
-        budget -= report['semillas']['peticiones']
+        budget -= rest['peticiones']
         if args.modo == 'sellos':
             report['descargar'] = por_sellos(provider(tag), tag, args.dia, max_requests=budget,
                                              horizon_days=cfg.get('horizonte_dias', 60), retry_budget=0)
