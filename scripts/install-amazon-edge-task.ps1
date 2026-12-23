@@ -39,7 +39,12 @@ set BARRIDO_OUT=C:\GIT\web-escritor\.local\amazon-barrido
 if not exist "%BARRIDO_OUT%" mkdir "%BARRIDO_OUT%"
 set PYTHONIOENCODING=utf-8
 set LOG=%WT%\.local\amazon-edge\bucle.log
-echo --- %DATE% %TIME% arranque >> "%LOG%"
+rem 23/12: restos del lector anterior (Edge 9275 y spawn_main huerfanos) retenian bucle.log y el arranque moria en
+rem silencio. amazon-edge-limpiar.ps1 los cierra y, si el log sigue bloqueado, devuelve bucle-<fecha>.log y avisa.
+for /f "delims=" %%L in ('powershell -NoProfile -NonInteractive -ExecutionPolicy Bypass -File "%WT%\scripts\amazon-edge-limpiar.ps1" -Log "%LOG%" -Puerto 9275 -Python "$python"') do set "LOG=%%L"
+set RESPALDO=%WT%\.local\amazon-edge\bucle-respaldo-%RANDOM%.log
+(echo --- %DATE% %TIME% arranque>> "%LOG%") 2>nul || set "LOG=%RESPALDO%"
+if "%LOG%"=="%RESPALDO%" echo --- %DATE% %TIME% arranque: el log elegido seguia bloqueado, uso este>> "%LOG%"
 cd /d "%WT%"
 "$python" -u scripts\reading-amazon-audit.py run --hours 23.5 --barrido 1 >> "%LOG%" 2>&1
 "@

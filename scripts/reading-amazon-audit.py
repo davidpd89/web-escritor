@@ -11,6 +11,7 @@ Sin cupo de libros: el ritmo lo marca la pausa entre fichas y, si Amazon pide ca
 import argparse
 import importlib.util
 import json
+import os
 import random
 import re
 import subprocess
@@ -280,8 +281,28 @@ def start_publish():
     log = open(LOCAL / 'publish.log', 'a', encoding='utf-8')
     log.write(f'--- {datetime.now(MADRID):%Y-%m-%d %H:%M} publicación\n')
     log.flush()
-    return subprocess.Popen([sys.executable, '-u', str(Path(__file__).resolve()), 'publish'], cwd=ROOT, stdout=log, stderr=log,
+    # Con su propio log y sin heredar el stdin/stdout del lector (bucle.log): ver anotar_pid_lector.
+    return subprocess.Popen([sys.executable, '-u', str(Path(__file__).resolve()), 'publish'], cwd=ROOT,
+                            stdin=subprocess.DEVNULL, stdout=log, stderr=log, close_fds=True,
                             creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+
+
+PIDS_LECTOR = ROOT / '.local/amazon-edge/lector.pids'
+
+
+def anotar_pid_lector(path=PIDS_LECTOR, pid=None, guardar=50):
+    """Apunta el PID de este lector (los últimos `guardar`).
+
+    23/12: al matar el lector quedaban hijos (spawn_main del barrido y su Edge 9275) con el handle de bucle.log y el
+    siguiente arranque moría sin escribir nada. scripts/amazon-edge-limpiar.ps1 cierra antes de arrancar los spawn_main
+    cuyo parent_pid es uno de estos PID ya muertos, sin tocar pythons ajenos.
+    """
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        previos = path.read_text(encoding='utf-8').split() if path.exists() else []
+        path.write_text('\n'.join([*previos, str(pid or os.getpid())][-guardar:]) + '\n', encoding='utf-8')
+    except OSError as exc:  # sin el apunte solo se pierde la limpieza de restos; el lector sigue
+        print(f'no se pudo anotar el PID del lector: {exc}', flush=True)
 
 
 def days_from(book, today):
@@ -713,6 +734,7 @@ def main(argv=None):
         import amazon_autores
         import amazon_listados
         import amazon_isbn_sueltos
+        anotar_pid_lector()
         barrido = arrancar_barrido(args, amazon_edge) if args.barrido else None
         try:
             loop(args, amazon_edge.fetch,
