@@ -246,6 +246,10 @@ BOOK_FIELDS.add('categorias_amazon')
 BOOK_FIELDS.add('asin_ajenos')
 # Saga que declara la ficha de Amazon ({nombre, numero, total}): orden de lectura cuando el texto del autor no la trae.
 BOOK_FIELDS.add('saga_amazon')
+# Portada propia de Kindle y de audiolibro ({formato: {asin, portada_local, ancho, alto, fuente_url, fecha}}): la tarjeta
+# la enseña al filtrar por ese formato (reading_amazon_market.apply_format_covers; David, 21/12).
+BOOK_FIELDS.add('portadas_formato')
+FORMAT_COVER_KEYS = ('ebook', 'audiolibro')
 # Derivado en cada carga (reading_autopublicado): KDP, Lulu, autor-editor. Solo `true`; si no, el campo no está.
 BOOK_FIELDS.add('autopublicado')
 # Lo demás que trae la ficha de Amazon (también compraron, medidas, traductores, más vendidos…): docs/amazon-campos.md §8.
@@ -542,6 +546,12 @@ def validate(data, root, actual):
                 regla='portada duplicada', otro=hash_owner.get(digest))
         covers.add(cover); hash_owner[digest] = b.get("id", name)
         require(all(type(b.get(k)) is int and b[k] > 0 for k in ("portada_ancho", "portada_alto")), f"{name}: dimensiones de portada obligatorias")
+        own_covers = b.get('portadas_formato', {})
+        for fmt, own in own_covers.items() if isinstance(own_covers, dict) else [(None, None)]:
+            require(fmt in FORMAT_COVER_KEYS and isinstance(own, dict) and isinstance(own.get('asin'), str), f"{name}: portadas_formato inválido", regla='portada de formato')
+            if own.get('portada_local') is not None:
+                require(bool(re.fullmatch(r"/assets/reading-covers/[a-z0-9-]+\.webp", own['portada_local'])) and cover_store.exists(own['portada_local'], root)
+                        and all(type(own.get(k)) is int and own[k] > 0 for k in ('ancho', 'alto')), f"{name}: portada de {fmt} inexistente o sin medidas", regla='portada de formato')
         if local is not None or not stored:
             _, size, fmt, corrupta = _huella_portada(file)
             if corrupta:
@@ -1709,7 +1719,20 @@ def render_approved_reviews(reviews):
     return block+'</details>'
 
 
-def image(b, lazy=False, sizes='(max-width: 600px) 35vw, 260px', cls='catalogue-book-cover', alt=None):
+def format_cover_attrs(b):
+    """Portada propia de Kindle y de audiolibro en la imagen de la tarjeta (data-cover-<formato>, su srcset y medidas):
+    reading-catalogue.js la pone al filtrar por ese formato; sin ella se queda la general (David, 21/12)."""
+    out = ''
+    for fmt in FORMAT_COVER_KEYS:
+        own = (b.get('portadas_formato') or {}).get(fmt) or {}
+        if own.get('portada_local'):
+            path = own['portada_local']
+            out += (f' data-cover-{fmt}="{esc(path)}" data-cover-{fmt}-srcset="{esc(path.replace(".webp", "-320.webp"))} 320w, {esc(path)} {own["ancho"]}w"'
+                    f' data-cover-{fmt}-size="{own["ancho"]} {own["alto"]}"')
+    return out
+
+
+def image(b, lazy=False, sizes='(max-width: 600px) 35vw, 260px', cls='catalogue-book-cover', alt=None, extra=''):
     if portada_provisional.es_provisional(b):
         # La portada tipográfica nuestra se dibuja con el componente único, no con la imagen guardada (11/12).
         return portada_provisional.html(b, alt)
@@ -1717,7 +1740,7 @@ def image(b, lazy=False, sizes='(max-width: 600px) 35vw, 260px', cls='catalogue-
     preview = b['portada_local'].replace('.webp', '-320.webp')
     responsive = f' srcset="{esc(preview)} 320w, {esc(b["portada_local"])} {b["portada_ancho"]}w" sizes="{esc(sizes)}"' if b['portada_local'].startswith('/assets/reading-covers/isbn-') else ''
     alt = f'Portada de {display_title(b["titulo"])} — {b["edicion"]}' if alt is None else alt
-    return f'<img class="{cls}" src="{esc(b["portada_local"])}"{responsive} alt="{esc(alt)}" width="{b["portada_ancho"]}" height="{b["portada_alto"]}" {loading} decoding="async">'
+    return f'<img class="{cls}" src="{esc(b["portada_local"])}"{responsive} alt="{esc(alt)}" width="{b["portada_ancho"]}" height="{b["portada_alto"]}" {loading} decoding="async"{extra}>'
 
 
 def novelty(b, fallback):
@@ -3787,7 +3810,7 @@ def book_card(b, cats, anchor, lazy=True):
     # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
     # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
     ribbon = novelty(b, '')
-    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy)}{bestseller_badge(b)}{edition_badge(b)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{stars_line(b)}{byline(b) or CARD_EMPTY_BYLINE}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
+    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{bestseller_badge(b)}{edition_badge(b)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{stars_line(b)}{byline(b) or CARD_EMPTY_BYLINE}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
 
 
 

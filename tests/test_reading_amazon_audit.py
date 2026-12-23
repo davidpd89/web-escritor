@@ -145,7 +145,9 @@ class AmazonAuditTests(unittest.TestCase):
         book = {**BOOK}
         urls = []
         record = audit_book(book, lambda url: urls.append(url) or PAGE, '2026-11-03')
-        self.assertEqual(urls, ['https://www.amazon.es/dp/8498382378'])
+        # Después de la ficha abierta, la del Kindle y la del audiolibro, una vez cada una: su portada propia (21/12).
+        self.assertEqual(urls, ['https://www.amazon.es/dp/8498382378', 'https://www.amazon.es/dp/B00EBOOK01',
+                                'https://www.amazon.es/dp/B0AUDIO001'])
         self.assertEqual(record['estado'], 'ok')
         self.assertEqual(record['faltan'], ['tapa-blanda', 'ebook', 'audiolibro'])
         self.assertEqual(record['portada_amazon'], 'https://m.media-amazon.com/images/I/51qFSR41gJL.jpg')
@@ -214,7 +216,7 @@ class AmazonAuditTests(unittest.TestCase):
             record = audit_book(book, lambda url: PAGE, '2026-11-03')
             stats = audit.apply_records(tree, {'lib-1': record}, 'davidporto-21', fetch_bytes=lambda url: b'img',
                                         convert=lambda raw: (b'big', b'small', (800, 1200)))
-            self.assertEqual(stats, {'formats_added': 3, 'covers_replaced': 1, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0, 'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ficha_fields': {}, 'ratings': 0, 'author_ids_added': 0})
+            self.assertEqual(stats, {'formats_added': 3, 'covers_replaced': 1, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0, 'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ficha_fields': {}, 'format_covers_added': 0, 'ratings': 0, 'author_ids_added': 0})
             saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'][0]
             self.assertTrue(saved['portada_sustituida'])
             self.assertEqual((tree / saved['portada_local'].lstrip('/').replace('.webp', '-320.webp')).read_bytes(), b'small')

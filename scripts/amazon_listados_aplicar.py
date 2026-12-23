@@ -15,7 +15,7 @@ ruta) de la búsqueda suelta por ISBN del lector (scripts/amazon_isbn_sueltos.py
 from datetime import date
 
 import amazon_listados
-from reading_amazon_market import EDGE_SKIP, FORMAT_ORDER, POCKET, edge_format, key
+from reading_amazon_market import EDGE_SKIP, FORMAT_COVER_FORMATS, FORMAT_ORDER, POCKET, edge_format, key
 from reading_taxonomy import CHILD_ID, CHILD_ROOTS, normalize_text
 
 PORTADA = 'https://m.media-amazon.com/images/I/{}.jpg'
@@ -109,6 +109,10 @@ def registro(fila, arbol=None):
         nuevo['valoracion'] = {'puntuacion': nota, 'numero_valoraciones': int(fila.get('opiniones') or 0)}
     if fila.get('imagen'):
         nuevo['portada_amazon'] = PORTADA.format(fila['imagen'])
+        # La imagen de la tarjeta es la de su ASIN: si es el Kindle o el audiolibro, es la portada de ese formato.
+        propias = {fmt: {'asin': asin, 'url': nuevo['portada_amazon']} for fmt in FORMAT_COVER_FORMATS if amazon.get(fmt) == asin}
+        if propias:
+            nuevo['portadas_formato'] = propias
     if (puesto := mas_vendido(fila)):
         nuevo['ficha']['mas_vendidos'] = [puesto]
         # El día en que se vio el distintivo (trozo de más vendidos), no el de la fila del orden por fecha.
@@ -141,6 +145,8 @@ def unir(ficha, listado):
         junto['categorias_amazon'] = listado['categorias_amazon']
     if not junto.get('portada_amazon') and listado.get('portada_amazon'):
         junto['portada_amazon'] = listado['portada_amazon']
+    if listado.get('portadas_formato'):  # la de la ficha manda
+        junto['portadas_formato'] = {**listado['portadas_formato'], **(ficha.get('portadas_formato') or {})}
     if listado.get('valoracion') and (not ficha.get('valoracion') or listado['fecha'][:10] > str(ficha.get('fecha'))[:10]):
         junto['valoracion'] = listado['valoracion']
         junto['valoracion_fecha'] = listado['fecha']
