@@ -457,6 +457,19 @@ def saga_ficha(saga):
     return {'nombre': saga['nombre'].strip(), 'numero': numero, **({'total': total} if total else {})}
 
 
+def apply_author_sagas(books, sagas_autor):
+    '''Pone `saga_amazon` desde la página de autor (amazon_autores.sagas_por_isbn) en los libros publicados que no
+    la tienen. La ficha del libro manda: nunca pisa una saga ya puesta. Devuelve cuántos libros la ganaron.'''
+    puestas = 0
+    for book in books:
+        if book.get('estado') != 'publicado' or book.get('saga_amazon') or not book.get('isbn13'):
+            continue
+        if saga := saga_ficha((sagas_autor or {}).get(book['isbn13'])):
+            book['saga_amazon'] = saga
+            puestas += 1
+    return puestas
+
+
 def ruta_migas(migas):
     '''Las migas de la ficha («Libros > Infantil > Fantasía») como ruta de departamento, sin la raíz «Libros».'''
     if not isinstance(migas, list):
@@ -468,14 +481,15 @@ def ruta_migas(migas):
 
 
 def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=None, today=None, covers=COVERS_PER_PUBLISH,
-                  filas=None, arbol=None):
+                  filas=None, arbol=None, sagas_autor=None):
     """Lleva el registro al catálogo del árbol: formatos que faltan y portada real donde la nuestra es generada.
     La portada se decide por el libro tal como está en main, no por lo que decía el registro al auditarlo: antes
     de reconocer las tipográficas de la ingesta de Amazon, 1449 quedaron registradas como «editorial».
     Con más portadas que el tope, primero las de los libros que salen o salieron más cerca de hoy.
     `filas`: lo que los listados de Amazon vieron de cada ISBN (amazon_listados_aplicar); rellena lo que la ficha no
     trae y cubre los libros que el lector aún no abrió; con `arbol` (departamentos del barredor) también sus
-    `categorias_amazon`."""
+    `categorias_amazon`. `sagas_autor` ({ISBN-13: saga}, amazon_autores.sagas_por_isbn): serie y número que la página
+    de autor da a los libros cuya ficha no trae saga."""
     if convert is None:
         from reading_intake_pipeline import amazon_cover_bytes as convert
     today = today or datetime.now(MADRID).date()
@@ -500,6 +514,9 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         for campo in puestos:
             stats['ficha_fields'][campo] = stats['ficha_fields'].get(campo, 0) + 1
         stats['categories_added'] += 'categorias' in amazon_listados_aplicar.aplicar_categorias(book, record)
+    if desde_autores := apply_author_sagas(data['libros'], sagas_autor):  # página de autor (ADR 0011, fase 4)
+        stats['sagas_added'] += desde_autores
+        stats['ficha_fields']['saga_autor'] = desde_autores
     pending = [(book, record) for book, record in published
                if cover_kind(book) == 'generada' and record.get('portada_amazon') and book.get('portada_local')]
     for book, record in sorted(pending, key=lambda pair: days_from(pair[0], today)):
@@ -560,8 +577,10 @@ def publish():
     publisher = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
     tree = publisher.clean_main_tree(ROOT, LOCAL / 'main')
     config = read_json(tree / 'data/reading-intake-config.json')
+    import amazon_autores
     stats = apply_records(tree, records, config['amazon_partner_tag'], filas=filas,
-                          arbol=amazon_listados_aplicar.arbol_local())
+                          arbol=amazon_listados_aplicar.arbol_local(),
+                          sagas_autor=amazon_autores.sagas_por_isbn(amazon_autores._leer(amazon_autores.SALIDA, {})))
     print('Auditoría aplicada: ' + json.dumps(stats), flush=True)
     # Solo datos, como la publicación de textos: las páginas las regenera regenerar-pr.yml en Actions tras abrir la
     # PR. Aquí se construían y comprobaban las cuatro páginas en este PC: 21/12 la publicación de las 18:12 seguía

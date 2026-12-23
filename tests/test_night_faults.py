@@ -150,18 +150,19 @@ class ErrorDeRedSuelto(unittest.TestCase):
     def test_el_nombre_del_checkpoint_sobrevive_a_un_502(self):
         """S01 (ronda 5): save_checkpoint() pide el nombre con fresh_branch(), que hace su propio ls-remote."""
         import subprocess
-        real, fallos, esperas = subprocess.check_output, [2], []
+        publication = refresh.publisher.publication
+        # El ls-remote va por proceso.red (git de red con plazo, #2715): el 502 se simula ahí.
+        real, fallos, esperas = publication.proceso.red, [2], []
 
-        def check_output(cmd, *a, **kw):
+        def red(cmd, *a, **kw):
             if cmd[:2] == ['git', 'ls-remote'] and fallos[0]:
                 fallos[0] -= 1
                 raise subprocess.CalledProcessError(128, cmd, '', 'fatal: The requested URL returned error: 502')
             return real(cmd, *a, **kw)
         from test_reading_branch_retry import Repo
-        publication = refresh.publisher.publication
         with tempfile.TemporaryDirectory() as tmp:
             repo = Repo(tmp)
-            with patch.object(publication.subprocess, 'check_output', side_effect=check_output),                     patch.object(publication.time, 'sleep', side_effect=esperas.append):
+            with patch.object(publication.proceso, 'red', side_effect=red),                     patch.object(publication.time, 'sleep', side_effect=esperas.append):
                 nombre = publication.fresh_branch(refresh.CHECKPOINT_PREFIX + '2026-11-25-', cwd=repo.work)
         self.assertTrue(nombre.startswith(refresh.CHECKPOINT_PREFIX + '2026-11-25-'), nombre)
         self.assertEqual(fallos, [0])

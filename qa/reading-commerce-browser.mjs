@@ -97,7 +97,11 @@ try {
   await live.goto(`${base}/`);
   // Desde la portada por caminos (#2552) el catálogo cuelga del camino lector: se exigen sus entradas en orden, no la lista exacta.
   const lector = (await live.locator('#masthead-submenu-reader a').allTextContents()).map(t => t.trim());
-  const catalogo = ['Catálogo de libros', 'Géneros', 'Autores', 'Editoriales', 'Atlas literario'];
+  // Las entradas esperadas salen de data/navigation.json (la fuente con la que scripts/build-site-shell.py pinta el
+  // panel), no de una lista copiada: #2676 quitó «Géneros» y la copia dejó el humo rojo (#2686, #2687).
+  const caminoLector = JSON.parse(await fs.readFile('data/navigation.json', 'utf8')).caminos.find(c => c.id === 'reader');
+  const catalogo = caminoLector.grupos[0].enlaces.map(e => e.label);
+  assert(catalogo.length >= 3, `camino lector sin entradas en data/navigation.json: ${JSON.stringify(catalogo)}`);
   assert.deepEqual(lector.filter(t => catalogo.includes(t)), catalogo, `menú lector de la portada: ${JSON.stringify(lector)}`);
   await live.goto(`${base}/recomendaciones/libros/coraline-edicion-ilustrada-coleccion-salamandra-middle-grade-9788418637032/`);
   // La ficha solo enlaza a Goodreads por ISBN, aunque el mercado traiga una nota (David, 08/11). Desde #2334 es la

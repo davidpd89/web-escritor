@@ -25,6 +25,9 @@ EDGE = os.environ.get('AMAZON_EDGE_EXE', r'C:\Program Files (x86)\Microsoft\Edge
 EXTRACTOR = Path(__file__).with_name('amazon_edge_extraer.js')
 CARGA_S = 45          # tope de espera a que la ficha termine de cargar
 ARRANQUE_S = 30       # tope de espera a que un Edge recién lanzado abra su puerto
+BLANCA_S = 30         # una pestaña about:blank ajena que lleva tanto en blanco sobra
+_PROPIAS = set()      # ids de pestañas de Lectores vivos de este proceso
+_BLANCAS_VISTAS = {}  # id de pestaña about:blank -> primera vez que se vio (time.time())
 
 
 def _json(path, method='GET'):
@@ -76,7 +79,7 @@ def lanzar_edge():
     PERFIL.mkdir(parents=True, exist_ok=True)
     flags = getattr(subprocess, 'DETACHED_PROCESS', 0) | getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0)
     subprocess.Popen([EDGE, f'--remote-debugging-port={PUERTO}', f'--user-data-dir={PERFIL}', '--no-first-run',
-                      '--disable-extensions', '--window-size=1366,900', 'about:blank'],
+                      '--disable-extensions', '--start-minimized', '--window-size=1366,900', 'about:blank'],
                      creationflags=flags, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     limite = time.time() + ARRANQUE_S
     while time.time() < limite:
@@ -84,6 +87,76 @@ def lanzar_edge():
             return
         time.sleep(1)
     raise OSError(f'El Edge lector no abrió el puerto {PUERTO}')
+
+
+def crear_pestana_fondo():
+    """Pestaña nueva sin activar la ventana (23/12: /json/new la activaba y restauraba, y Edge saltaba al primer plano).
+
+    CDP de navegador Target.createTarget con background=true; la URL ws de la pestaña sale de /json/list por targetId.
+    Si algo falla, cae a /json/new como antes.
+    """
+    import websocket
+    try:
+        ws_nav = websocket.create_connection(_json('/json/version')['webSocketDebuggerUrl'], timeout=10,
+                                             suppress_origin=True)
+        try:
+            ws_nav.send(json.dumps({'id': 1, 'method': 'Target.createTarget',
+                                    'params': {'url': 'about:blank', 'background': True}}))
+            for _ in range(50):
+                msg = json.loads(ws_nav.recv())
+                if msg.get('id') == 1:
+                    if 'error' in msg:
+                        raise OSError(str(msg['error']))
+                    tid = msg['result']['targetId']
+                    break
+            else:
+                raise OSError('createTarget sin respuesta')
+        finally:
+            ws_nav.close()
+        for t in _json('/json/list'):
+            if t.get('id') == tid and t.get('webSocketDebuggerUrl'):
+                return t
+        raise OSError('pestaña creada no listada')
+    except Exception:  # noqa: BLE001 - cualquier fallo: método antiguo
+        return _json('/json/new?about:blank', method='PUT')
+
+
+def minimizar(lector):
+    """Minimiza la ventana de la pestaña (no pinta, no molesta); si no se puede, se ignora."""
+    try:
+        w = lector.send('Browser.getWindowForTarget') or {}
+        if w.get('windowId'):
+            lector.send('Browser.setWindowBounds', {'windowId': w['windowId'], 'bounds': {'windowState': 'minimized'}})
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def limpiar_blancas(ahora=None):
+    """Cierra las pestañas about:blank ajenas a todo Lector vivo que llevan en blanco más de BLANCA_S.
+
+    Nunca toca pestañas con otra URL (amazon incluida) ni las propias. Devuelve los ids cerrados.
+    """
+    ahora = time.time() if ahora is None else ahora
+    cerradas = []
+    try:
+        pestanas = _json('/json/list')
+    except (OSError, ValueError):
+        return cerradas
+    blancas = {t['id'] for t in pestanas
+               if t.get('type') == 'page' and t.get('url') == 'about:blank' and t.get('id') not in _PROPIAS}
+    for tid in list(_BLANCAS_VISTAS):
+        if tid not in blancas:
+            del _BLANCAS_VISTAS[tid]
+    for tid in blancas:
+        desde = _BLANCAS_VISTAS.setdefault(tid, ahora)
+        if ahora - desde > BLANCA_S:
+            try:
+                _json(f'/json/close/{tid}')
+            except (OSError, ValueError):  # /json/close responde texto plano, no JSON
+                pass
+            _BLANCAS_VISTAS.pop(tid, None)
+            cerradas.append(tid)
+    return cerradas
 
 
 class Lector:
@@ -109,9 +182,12 @@ class Lector:
         # Cualquier fallo al abrir sale como OSError y sin pestaña a medias: el turno lo cuenta como error y sigue.
         try:
             lanzar_edge()
-            self.tab = _json('/json/new?about:blank', method='PUT')
+            self.tab = crear_pestana_fondo()
+            _PROPIAS.add(self.tab['id'])
             self.ws = websocket.create_connection(self.tab['webSocketDebuggerUrl'], timeout=CARGA_S, suppress_origin=True)
             self.send('Page.enable')
+            minimizar(self)
+            limpiar_blancas()
         except OSError:
             self.cerrar()
             raise
@@ -124,6 +200,7 @@ class Lector:
             if self.ws:
                 self.ws.close()
             if self.tab:
+                _PROPIAS.discard(self.tab['id'])
                 _json(f"/json/close/{self.tab['id']}")
         except (OSError, ValueError):  # /json/close responde texto plano, no JSON
             pass
