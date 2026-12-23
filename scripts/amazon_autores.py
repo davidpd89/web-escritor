@@ -323,6 +323,29 @@ def fotos(texto):
             if isinstance(r, dict) and isinstance(r.get('foto'), str) and r['foto'].startswith('https://')}
 
 
+def sagas_por_isbn(almacen):
+    """{ISBN-13: {'nombre', 'numero'[, 'total']}} con la serie que la página de autor da a cada libro (tile
+    `mostPopularBook`, `bookSeriesInfo`), para ponerla en `saga_amazon` de las fichas que no la tienen (páginas de
+    saga, tests/test_paginas_saga.py). El ISBN sale del ASIN del libro y de los de sus otros formatos impresos. Solo
+    entra con número entero; un ISBN que dos tarjetas dan con series o números distintos se descarta."""
+    vistos, dudosos = {}, set()
+    for registro in (almacen or {}).values():
+        filas = registro.get('libros') if isinstance(registro, dict) else None
+        for fila in filas if isinstance(filas, list) else []:
+            serie = (fila.get('serie') if isinstance(fila, dict) else None) or {}
+            nombre, numero, total = str(serie.get('titulo') or '').strip(), serie.get('numero'), serie.get('total')
+            if not nombre or type(numero) is not int or numero < 1:
+                continue
+            saga = {'nombre': nombre, 'numero': numero, **({'total': total} if type(total) is int and total >= numero else {})}
+            formatos = fila.get('formatos')
+            isbns = {fila.get('isbn13')} | {isbn_de_asin(a) for a in (formatos.values() if isinstance(formatos, dict) else ()) if isinstance(a, str)}
+            for isbn in isbns - {None, ''}:
+                previo = vistos.setdefault(isbn, saga)
+                if (previo['nombre'], previo['numero']) != (nombre, numero):
+                    dudosos.add(isbn)
+    return {i: s for i, s in vistos.items() if i not in dudosos}
+
+
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
     import amazon_edge
