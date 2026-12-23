@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T10:14:30Z",
+  "generated_at": "2026-12-23T16:14:40Z",
   "networks": [
     {
       "id": "bluesky",
       "profile_url": "https://bsky.app/profile/davidportoescritor.bsky.social",
-      "followers": 5950,
-      "observed_at": "2026-12-23T10:14:30Z",
-      "valid_until": "2026-12-25T10:14:30Z",
+      "followers": 5956,
+      "observed_at": "2026-12-23T16:14:40Z",
+      "valid_until": "2026-12-25T16:14:40Z",
       "source": "bluesky-public-appview",
       "status": "ok"
     },
     {
       "id": "mastodon",
       "profile_url": "https://mastodon.social/@davidportodiaz",
-      "followers": 1802,
-      "observed_at": "2026-12-23T10:14:30Z",
-      "valid_until": "2026-12-25T10:14:30Z",
+      "followers": 1801,
+      "observed_at": "2026-12-23T16:14:40Z",
+      "valid_until": "2026-12-25T16:14:40Z",
       "source": "mastodon-public-search",
       "status": "ok"
     },
@@ -32,9 +32,9 @@
     {
       "id": "instagram",
       "profile_url": "https://www.instagram.com/davidportodiaz/",
-      "followers": 3442,
-      "observed_at": "2026-12-23T10:14:30Z",
-      "valid_until": "2026-12-25T10:14:30Z",
+      "followers": 3440,
+      "observed_at": "2026-12-23T16:14:40Z",
+      "valid_until": "2026-12-25T16:14:40Z",
       "source": "instagram-public-profile",
       "status": "ok"
     },
@@ -51,19 +51,19 @@
       "id": "pinterest",
       "profile_url": "https://www.pinterest.com/davidportodiaz/",
       "followers": 8,
-      "observed_at": "2026-12-23T10:14:30Z",
-      "valid_until": "2026-12-25T10:14:30Z",
+      "observed_at": "2026-12-23T16:14:40Z",
+      "valid_until": "2026-12-25T16:14:40Z",
       "source": "pinterest-public-profile",
       "status": "ok"
     },
     {
       "id": "facebook",
       "profile_url": "https://www.facebook.com/profile.php?id=61590793667301",
-      "followers": 723,
-      "observed_at": "2026-12-23T10:14:30Z",
-      "valid_until": "2026-12-25T10:14:30Z",
-      "source": "facebook-public-profile",
-      "status": "ok"
+      "followers": null,
+      "observed_at": null,
+      "valid_until": null,
+      "source": null,
+      "status": "pending"
     },
     {
       "id": "x",
@@ -76,9 +76,9 @@
     }
   ],
   "totals": {
-    "follower_relationships": 11925,
-    "valid_until": "2026-12-25T10:14:30Z",
-    "coverage": 5,
+    "follower_relationships": 11205,
+    "valid_until": "2026-12-25T16:14:40Z",
+    "coverage": 4,
     "eligible": 8,
     "label": "Seguidores sumados en redes con datos vigentes (no personas únicas)"
   }
