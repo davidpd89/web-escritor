@@ -34,11 +34,37 @@
   }
   // "/recomendaciones/infantil/" (hallazgo FUN-05 de Copilot QA): el género vive en /recomendaciones/generos/infantil/.
   // Solo si esa página existe; si no, se queda el 404 (sin saltar a otro 404).
+  // Nombres aproximados ("/recomendaciones/thriller/", "romantica", "novela-negra", 23/12): se busca en la lista de
+  // géneros publicada un único género cuyo nombre contenga la palabra o la raíz (5+ letras); con dudas, 404.
+  var SINONIMOS = { "novela-negra": "misterio-y-thriller", policiaca: "misterio-y-thriller", policiaco: "misterio-y-thriller",
+    misterio: "misterio-y-thriller", suspense: "misterio-y-thriller", romantica: "romance", "novela-romantica": "romance",
+    comic: "comic-y-novela-grafica", comics: "comic-y-novela-grafica", manga: "comic-y-novela-grafica",
+    juvenil: "narrativa-juvenil", biografias: "biografias-y-memorias",
+    autoayuda: "desarrollo-personal", empresa: "economia-y-empresa", recetas: "cocina" };
+  function sinTilde(s) { return s.normalize ? s.normalize("NFD").replace(/[\u0300-\u036f]/g, "") : s; }
+  function candidato(term, slugs) {
+    if (SINONIMOS[term] && slugs.indexOf(SINONIMOS[term]) >= 0) return SINONIMOS[term];
+    var partes = term.split("-").filter(function (p) { return p.length >= 4; });
+    var hallados = slugs.filter(function (s) {
+      var trozos = s.split("-");
+      return partes.length && partes.every(function (p) {
+        return trozos.some(function (t) { return t === p || (p.length >= 5 && t.length >= 5 && t.slice(0, 5) === p.slice(0, 5)); });
+      });
+    });
+    return hallados.length === 1 ? hallados[0] : null;
+  }
   var g = location.pathname.match(/^\/recomendaciones\/([a-z0-9-]+)\/?$/);
   if (g && typeof fetch === "function") {
-    var genero = aqui("recomendaciones/generos/" + g[1] + "/");
+    var term = sinTilde(decodeURIComponent(g[1]));
+    var genero = aqui("recomendaciones/generos/" + term + "/");
     fetch(genero, { method: "HEAD" }).then(function (r) {
-      if (r.ok) location.replace(genero + location.search + location.hash);
-    }, function () {});
+      if (r.ok) return location.replace(genero + location.search + location.hash);
+      return fetch(aqui("recomendaciones/generos/")).then(function (l) { return l.ok ? l.text() : ""; }).then(function (html) {
+        var slugs = [], re = /href="\/recomendaciones\/generos\/([a-z0-9-]+)\/"/g, x;
+        while ((x = re.exec(html))) if (slugs.indexOf(x[1]) < 0) slugs.push(x[1]);
+        var c = candidato(term, slugs);
+        if (c) location.replace(aqui("recomendaciones/generos/" + c + "/") + location.search + location.hash);
+      });
+    }).catch(function () {});
   }
 })();

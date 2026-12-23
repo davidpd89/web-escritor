@@ -15,6 +15,7 @@ on:
 
 permissions:
   contents: read
+  actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
 
 concurrency:
   # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
@@ -24,6 +25,10 @@ concurrency:
 jobs:
   public-time-semantics:
     runs-on: ubuntu-24.04
+    # ADR 0003 fase 1e: en push a main, un job por carril; en PR y a mano, un grupo propio de este run.
+    concurrency:
+      group: ${{ github.event_name == 'push' && 'qa-main-carril-4' || format('qa-{0}-public-time-semantics', github.run_id) }}
+      queue: max
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v7

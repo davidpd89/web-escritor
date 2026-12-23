@@ -49,4 +49,18 @@ r = await destinoGenero('/recomendaciones/no-existe/', false);
 assert.equal(r.ir, null);
 r = await destinoGenero('/recomendaciones/autores/x/', true);
 assert.deepEqual(r.pedidas, []);
+// Nombre aproximado (23/12): un único género de la lista publicada que lo contiene; con dos candidatos, 404.
+async function destinoAproximado(pathname) {
+  let ir = null;
+  const lista = ['fantasia', 'historia', 'novela-historica', 'misterio-y-thriller', 'romance', 'romantasy']
+    .map((s) => `<a href="/recomendaciones/generos/${s}/">x</a>`).join('');
+  const fetch = (u, o) => Promise.resolve(o && o.method === 'HEAD' ? { ok: false } : { ok: true, text: () => Promise.resolve(lista) });
+  vm.runInNewContext(codigo, { fetch, location: { origin: ORIGEN, pathname, search: '', hash: '', replace: (u) => { ir = u; } } });
+  for (let i = 0; i < 5; i++) await new Promise((res) => setTimeout(res, 0));
+  return ir;
+}
+assert.equal(await destinoAproximado('/recomendaciones/thriller/'), ORIGEN + '/recomendaciones/generos/misterio-y-thriller/');
+assert.equal(await destinoAproximado('/recomendaciones/novela-negra/'), ORIGEN + '/recomendaciones/generos/misterio-y-thriller/');
+assert.equal(await destinoAproximado('/recomendaciones/romantica/'), ORIGEN + '/recomendaciones/generos/romance/');
+assert.equal(await destinoAproximado('/recomendaciones/historica/'), null);
 console.log('PASS 404-redirect-mayusculas');

@@ -150,7 +150,8 @@ class RatingSourcesInCodeTest(unittest.TestCase):
             self.assertNotIn(external, block)
 
     def test_no_other_generator_emits_rating_markup(self):
-        allowed = {'build-reading-catalogue.py', 'reading_goodreads.py'}  # el segundo solo LEE el de Goodreads
+        # reading_goodreads.py solo LEE el de Goodreads; jsonld_reglas.py lo DETECTA (valoracion-en-jsonld), no lo emite.
+        allowed = {'build-reading-catalogue.py', 'reading_goodreads.py', 'jsonld_reglas.py'}
         offenders = []
         for path in (ROOT / 'scripts').rglob('*'):
             if path.suffix not in {'.py', '.mjs', '.js', '.cjs'} or path.name in allowed or path.name.startswith('check-'):
