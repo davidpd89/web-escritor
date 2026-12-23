@@ -94,7 +94,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      actions: read
+      actions: write  # 24/12: relanza main-contratos si su última comprobación es vieja y de otro commit (main_verde.py)
     timeout-minutes: 55
     continue-on-error: true
     steps:

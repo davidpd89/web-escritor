@@ -175,6 +175,29 @@ class MainVerdeTest(unittest.TestCase):
         # Sin !cancelled(), un ensayo (contratos saltado) dejaría intake saltado.
         self.assertRegex(carga, r'if: \$\{\{ !cancelled\(\) && needs\.clock')
 
+    def test_comprobacion_vieja_de_otro_commit_se_relanza(self):
+        """23/12: el cron de las 21:20 no saltó y la carga dio por buena la verde de las 17:10 (#2811, #2796)."""
+        ahora = datetime(2026, 12, 23, 22, 20, tzinfo=timezone.utc)
+        vieja = [run(1, creado='2026-12-23T17:10:58Z')]
+        despachos = []
+        refrescar = lambda runs, cabeza: mv.refrescar(runs, cabeza, lambda: despachos.append(1), lambda *_: None, ahora)
+        self.assertTrue(refrescar(vieja, 'f' * 40))
+        self.assertFalse(refrescar(vieja, run(1)['headSha']))  # ya comprobado este commit
+        self.assertFalse(refrescar([run(1, creado='2026-12-23T20:30:00Z')], 'f' * 40))  # reciente: vale
+        self.assertFalse(refrescar([run(2, status='in_progress', conclusion='')] + vieja, 'f' * 40))  # ya en curso
+        self.assertTrue(refrescar([], 'f' * 40))  # ninguna terminada
+        self.assertFalse(refrescar(vieja, ''))  # sin HEAD conocido no decide
+        self.assertEqual(len(despachos), 2)
+
+        def sin_permiso():
+            raise RuntimeError('403')
+        self.assertFalse(mv.refrescar(vieja, 'f' * 40, sin_permiso, lambda *_: None, ahora))
+
+    def test_el_job_de_espera_puede_relanzar_los_contratos(self):
+        sync = (ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8')
+        espera = sync.split('\n  contratos:\n', 1)[1].split('\n  intake:\n', 1)[0]
+        self.assertIn('actions: write', espera)
+
     def test_esperar_no_decide(self):
         rojo = [dict(databaseId=1, status='completed', conclusion='failure', createdAt='a')]
         curso = [dict(databaseId=1, status='in_progress', conclusion='', createdAt='a')]

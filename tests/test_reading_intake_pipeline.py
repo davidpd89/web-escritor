@@ -30,7 +30,7 @@ URL = 'https://www.penguinlibros.com/es/fantasia/123-libro-prueba-9780140328721'
 
 def document(**changes):
     product = {'reference': '9780140328721', 'name': 'Obra de prueba', 'category_name': 'Fantasía',
-               'description': '<p>Una viajera encuentra una carta olvidada y sigue sus pistas hasta una ciudad abandonada, donde descubre los secretos de una familia separada por la guerra.</p>',
+               'description': '<p>Una viajera encuentra una carta olvidada y sigue sus pistas hasta una ciudad abandonada, donde descubre los secretos de una familia separada por la guerra. Edición ilustrada por Ilustradora de prueba.</p>',
                'features': [{'name': k, 'value': v} for k, v in {
                    'Autor': 'Autora de prueba', 'Editorial': 'Salamandra', 'Idioma': 'ES',
                    'Region': 'ES', 'cod_tipo_material': 'ZLIB', 'Fecha de publicación': '2026-10-10',
