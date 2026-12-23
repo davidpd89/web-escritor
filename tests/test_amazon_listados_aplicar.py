@@ -144,5 +144,56 @@ class PublicacionTest(unittest.TestCase):
             self.assertEqual(publicado['libros'], {})  # el registro público es el de las fichas abiertas
 
 
+class AutoresTest(unittest.TestCase):
+    """El /e/ID de cada autor en la tarjeta del listado da `amazon_autor_id` a la ficha del autor."""
+
+    def fila(self, *autores):
+        return {**FILA, 'autores': [dict(a) for a in autores]}
+
+    def test_el_enlace_del_autor_da_su_id(self):
+        autores = [{'nombre': 'Autora Prueba', 'slug': 'autora-prueba'}]
+        n = aplicar.autores_amazon({ISBN: self.fila({'nombre': 'AUTORA prueba', 'id': 'B0AUTORA01'},
+                                                    {'nombre': 'Ilustrador Ajeno', 'id': 'B0AJENO001'})},
+                                   [LIBRO], autores)
+        self.assertEqual((n, autores[0].get('amazon_autor_id')), (1, 'B0AUTORA01'))
+
+    def test_no_pisa_ni_adivina(self):
+        con_id = [{'nombre': 'Autora Prueba', 'amazon_autor_id': 'B0PREVIO01'}]
+        aplicar.autores_amazon({ISBN: self.fila({'nombre': 'Autora Prueba', 'id': 'B0AUTORA01'})}, [LIBRO], con_id)
+        self.assertEqual(con_id[0]['amazon_autor_id'], 'B0PREVIO01')
+        # Sin /e/ID (enlace de búsqueda field-author), o autor que no es del libro: nada.
+        otro = [{'nombre': 'Autora Prueba'}, {'nombre': 'Ilustrador Ajeno'}]
+        n = aplicar.autores_amazon({ISBN: self.fila({'nombre': 'Autora Prueba', 'id': None},
+                                                    {'nombre': 'Ilustrador Ajeno', 'id': 'B0AJENO001'})},
+                                   [LIBRO], otro)
+        self.assertEqual(n, 0)
+        self.assertFalse(any(a.get('amazon_autor_id') for a in otro))
+
+    def test_homonimos_se_quedan_sin_id(self):
+        otro_isbn = isbn_de_asin(isbn10('841234568'))
+        libros = [LIBRO, {**LIBRO, 'id': 'lib-y', 'isbn13': otro_isbn}]
+        autores = [{'nombre': 'Autora Prueba'}]
+        n = aplicar.autores_amazon({ISBN: self.fila({'nombre': 'Autora Prueba', 'id': 'B0AUTORA01'}),
+                                    otro_isbn: self.fila({'nombre': 'Autora Prueba', 'id': 'B0AUTORA02'})},
+                                   libros, autores)
+        self.assertEqual(n, 0)
+        self.assertNotIn('amazon_autor_id', autores[0])
+
+    def test_la_publicacion_escribe_el_id(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tree = Path(tmp)
+            (tree / 'data').mkdir()
+            (tree / 'assets/reading-covers').mkdir(parents=True)
+            (tree / 'data/reading-catalogue.json').write_text(json.dumps({'libros': [dict(LIBRO)]}), encoding='utf-8')
+            (tree / 'data/reading-authors.json').write_text(
+                json.dumps({'autores': [{'nombre': 'Autora Prueba', 'slug': 'autora-prueba'}], 'schema_version': 1}),
+                encoding='utf-8')
+            stats = audit.apply_records(tree, {}, 'davidporto-21', covers=0,
+                                        filas={ISBN: self.fila({'nombre': 'Autora Prueba', 'id': 'B0AUTORA01'})})
+            self.assertEqual(stats['author_ids_added'], 1)
+            autores = json.loads((tree / 'data/reading-authors.json').read_text(encoding='utf-8'))['autores']
+            self.assertEqual(autores[0]['amazon_autor_id'], 'B0AUTORA01')
+
+
 if __name__ == '__main__':
     unittest.main()

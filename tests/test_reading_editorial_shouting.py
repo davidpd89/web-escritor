@@ -82,12 +82,23 @@ class PublishedCatalogueTests(unittest.TestCase):
         cls.data = catalogue_store.load(ROOT / "data/reading-catalogue.json")
 
     def test_no_meta_description_or_card_opens_with_a_shouted_tagline(self):
+        # Nombra los libros (contrato_libros): la cuarentena aparta solo esos, no la carga entera (22/12: un titular
+        # pegado, «¡DOSTOYEVSKI MUEVE FICHA!ras», tumbó la carga de la tarde con un assert).
         shout = re.compile(self.SHOUT)
+        malos = {}
         for b in self.data["libros"]:
             if b["estado"] != "publicado":
                 continue
             for text in (self.builder.meta_synopsis(b), self.builder.card_synopsis(b)):
-                self.assertIsNone(shout.match(text), (b["id"], text[:80]))
+                if shout.match(text):
+                    malos[b["id"]] = text[:80]
+        incumplen("sinopsis que empieza gritando", malos)
+
+    def test_glued_shouted_tagline_is_stripped(self):
+        """El reparador ve el titular aunque vaya pegado a la frase siguiente sin espacio."""
+        out = strip_shouting("¡DOSTOYEVSKI MUEVE FICHA!ras la batalla contra Guild parece que la paz ha retornado a la ciudad y todos celebran.")
+        self.assertIsNone(re.match(self.SHOUT, out), out)
+        self.assertIn("la batalla contra Guild", out)
 
     def test_broken_caps_title_is_normalised_before_it_reaches_the_card(self):
         """Un título gritado salvo la inicial («dERMATOLOGÍA GENERAL BÁSICA») lo rechaza este contrato por su racha
