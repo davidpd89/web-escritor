@@ -1046,5 +1046,19 @@ class WornOpeningsTest(unittest.TestCase):
         self.assertEqual(texts.worn_openings(self.tmp / 'no-existe'), {})
 
 
+class AvisoIntercambiablesTest(unittest.TestCase):
+    """Plan D4, tarea 4: la puerta de textos intercambiables solo avisa; un fallo suyo no frena la publicación."""
+
+    def test_un_fallo_del_detector_no_frena(self):
+        with mock.patch.object(texts, 'load_module', side_effect=RuntimeError('roto')), \
+                mock.patch('builtins.print') as impreso:
+            self.assertEqual(texts.aviso_intercambiables(Path('.'), ['isbn-x']), [])
+        self.assertIn('sin medir textos intercambiables', impreso.call_args[0][0])
+
+    def test_sin_fichas_copiadas_no_carga_el_detector(self):
+        with mock.patch.object(texts, 'load_module', side_effect=AssertionError('no debía cargarse')):
+            self.assertEqual(texts.aviso_intercambiables(Path('.'), []), [])
+
+
 if __name__ == '__main__':
     unittest.main()
