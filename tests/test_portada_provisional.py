@@ -29,7 +29,10 @@ class PortadaProvisionalTest(unittest.TestCase):
         self.assertLessEqual(len(corto), portada.MAX_TITULO + 1)
         self.assertTrue(corto.endswith('…'))
         self.assertEqual(portada.recortar('Corto', 10), 'Corto')
-        self.assertNotIn('line-clamp', (ROOT / 'assets/reading-catalogue.css').read_text(encoding='utf-8').split('Portada provisional propia')[1])
+        css = (ROOT / 'assets/reading-catalogue.css').read_text(encoding='utf-8')
+        seccion = css.split('Portada provisional propia', 1)[1].split('/* ----------', 1)[0]
+        self.assertIn('.pcover', seccion)
+        self.assertNotIn('line-clamp', seccion)
 
     def test_authors_collapse_after_two(self):
         self.assertEqual(portada.autoria(['A', 'B']), 'A y B')

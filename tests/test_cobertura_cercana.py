@@ -39,6 +39,23 @@ class LeerListado(unittest.TestCase):
         fetch = self.fetch_de([[a, b]], {a: '15-11-2026', b: '16-11-2026'})
         self.assertEqual(set(cc.leer_listado(fetch, 'x', 'proximas_apariciones', 'asc', '2026-11-16', '2026-11-18')), {b})
 
+    def test_fecha_ilegible_en_el_extremo_no_corta_la_paginacion(self):
+        """Codex P2 (#2685): sin fecha legible fuera de la ventana, la página siguiente se sigue leyendo."""
+        a, b, c = '9788400000103', '9788400000202', '9788400000301'
+        fetch = self.fetch_de([[a, b], [c]], {b: '15-11-2026', c: '16-11-2026'})  # a sin fecha
+        dentro = cc.leer_listado(fetch, 'x', 'proximas_apariciones', 'asc', '2026-11-14', '2026-11-16')
+        self.assertEqual(set(dentro), {b, c})
+
+    def test_fecha_legible_pasada_la_ventana_si_corta(self):
+        a, b, c = '9788400000103', '9788400000202', '9788400000301'
+        base, pedidas = self.fetch_de([[a, b], [c]], {b: '20-11-2026', c: '21-11-2026'}), []
+
+        def fetch(url):
+            pedidas.append(url)
+            return base(url)
+        cc.leer_listado(fetch, 'x', 'proximas_apariciones', 'asc', '2026-11-14', '2026-11-16')
+        self.assertFalse(any('page=2' in u for u in pedidas))
+
     def test_listado_que_repite_pagina_se_corta(self):
         a = '9788400000103'
         base, pedidas = self.fetch_de([[a], [a], [a]], {a: '14-11-2026'}), []
@@ -184,6 +201,16 @@ class Clasificar(unittest.TestCase):
                          'aplazado_por_cupo')  # volvió a la cola: manda lo activo, no el descarte antiguo
         self.assertEqual(cc.clasificar(isbn, set(), {}, {}, {}, '2026-11-14', {isbn: 'sinopsis'}),
                          ('en_cuarentena', 'sinopsis'))
+
+
+class PublicadosEnLaWeb(unittest.TestCase):
+    def test_borrador_no_cuenta_como_en_la_web(self):
+        """Codex P2 (#2685): la regla de published_books(): solo estado publicado."""
+        catalogo = {'libros': [{'isbn13': '9788400000103', 'estado': 'publicado'},
+                               {'isbn13': '9791387526863', 'estado': 'borrador'}]}
+        publicados = cc.publicados_en_la_web(catalogo)
+        self.assertEqual(publicados, {'9788400000103'})
+        self.assertEqual(cc.clasificar('9791387526863', publicados, {}, {}, {}, '2026-11-14')[0], 'sin_explicar')
 
 
 class Coberturas(unittest.TestCase):

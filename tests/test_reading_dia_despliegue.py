@@ -123,7 +123,9 @@ class DespliegueTest(unittest.TestCase):
         on = self.wf.get('on', self.wf.get(True))
         crons = {c['cron'] for c in on.get('schedule', [])}
         # 00:05 Madrid en verano y en invierno; cada 30 min publica si main cambió (23/12, sin push).
-        self.assertEqual(crons, {'5 22 * * *', '5 23 * * *', '*/30 * * * *'})
+        self.assertEqual(crons, {'5 22 * * *', '5 23 * * *', '17,47 * * * *'})
+        # Ni :00 ni :30: con Actions saturado GitHub pierde esos schedules (23/12, ninguno de 11:30 a 13:40).
+        self.assertNotIn('*/30', ' '.join(crons))
         self.assertNotIn('push', on)
         dia = self.wf['jobs']['dia']['steps'][0]['run']
         self.assertIn('TZ=Europe/Madrid date +%F', dia)

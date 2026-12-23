@@ -164,6 +164,13 @@
    "max_horas": 30
   },
   {
+   "nombre": "despliegue pendiente (cron perdido)",
+   "_motivo": "23/12: sin despliegue por push, el cron de Deploy Pages no saltó de 11:30 a 13:40 y lo fusionado no llegó a producción. Si main va por delante del último éxito (más de max_min) y no hay run en vuelo, lo relanza y avisa; como mucho una vez cada cada_min.",
+   "relanzar_despliegue": "deploy-pages.yml",
+   "max_min": 45,
+   "cada_min": 60
+  },
+  {
    "nombre": "precios amazon",
    "workflow": "reading-prices-sync.yml",
    "max_horas": 30

@@ -2,14 +2,16 @@ name: Deploy Pages
 
 on:
   # 23/12 (David): sin despliegue por push (58 pushes/día). Cada 30 min, y solo si main cambió desde el
-  # último despliegue en verde (job `dia`); a mano, siempre.
+  # último despliegue en verde (job `dia`); a mano, siempre. Minutos 17 y 47, no */30 (23/12): en :00 y :30 GitHub
+  # va saturado y pierde schedules (de 11:30 a 13:40 no saltó ni uno). Red de seguridad: scripts/pulso.py
+  # (comprobación relanzar_despliegue) lo despacha si main lleva más de 45 min sin desplegar.
   # Cambio de día (D1, R4-4): a las 00:05 de Madrid se vuelve a publicar con la fecha nueva aunque no haya
   # commits (novedades, próximos, ofertas). GitHub usa UTC: 22:05 en verano y 23:05 en invierno; el job «dia»
   # descarta la que cae a las 23 de Madrid (aún el día anterior). Un retraso de GitHub no la pierde.
   schedule:
     - cron: '5 22 * * *'
     - cron: '5 23 * * *'
-    - cron: '*/30 * * * *'
+    - cron: '17,47 * * * *'
   workflow_dispatch:
     inputs:
       before_sha:
@@ -58,8 +60,8 @@ jobs:
           if [ "$EVENT_NAME" = schedule ]; then
             # +0200 verano: vale el de las 22 UTC; +0100 invierno: el de las 23 UTC.
             if [ "$(TZ=Europe/Madrid date +%z)" = +0200 ]; then propio='5 22 * * *'; else propio='5 23 * * *'; fi
-            if [ "$CRON" = '*/30 * * * *' ]; then
-              # Cada 30 min: publica solo si main cambió desde el último despliegue en verde.
+            if [ "$CRON" = '17,47 * * * *' ]; then
+              # Cada 30 min (17,47): publica solo si main cambió desde el último despliegue en verde.
               antes=$(gh run list -R "$GITHUB_REPOSITORY" --workflow deploy-pages.yml --branch main --status success -L 1 --json headSha -q '.[0].headSha' || true)
               echo "antes=$antes" >> "$GITHUB_OUTPUT"
               [ "$antes" != "$GITHUB_SHA" ] || seguir=false

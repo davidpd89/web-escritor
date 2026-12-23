@@ -269,7 +269,7 @@ class PulsoProgramado(unittest.TestCase):
     def test_actions_filtra_la_configuracion_y_no_falla_el_job(self):
         with tempfile.TemporaryDirectory() as d, \
                 unittest.mock.patch.object(pulso, 'ESTADO_DIR', pulso.Path(d)), \
-                unittest.mock.patch.object(pulso, 'comprobar', lambda cfg, *_: (
+                unittest.mock.patch.object(pulso, 'comprobar', lambda cfg, *_, **__: (
                     {c['nombre']: (False, 'x') for c in cfg['comprobaciones']}, {})), \
                 unittest.mock.patch.object(pulso, 'ntfy', return_value=True) as aviso, \
                 unittest.mock.patch('sys.stdout', new_callable=io.StringIO) as salida:
@@ -381,6 +381,114 @@ class Workflows(unittest.TestCase):
         resultado = next(p for p in pasos if p.get('id') == 'result')
         self.assertIn('sin_envio=', resultado['run'])
 
+class RelanzarDespliegue(unittest.TestCase):
+    """23/12: sin despliegue por push, el cron de Deploy Pages no saltó de 11:30 a 13:40. El pulso lo relanza si main
+    va por delante del último éxito (> 45 min) y nada está en vuelo; como mucho una vez por hora."""
+
+    C = {'nombre': 'despliegue pendiente', 'relanzar_despliegue': 'deploy-pages.yml', 'max_min': 45, 'cada_min': 60}
+
+    def gh(self, sha='b' * 40, exito_sha='a' * 40, exito_min=90, en_vuelo=(), falla_run=False, caido=False):
+        """gh falso: responde a api commits/main, run list (éxito y recientes) y workflow run; guarda las llamadas."""
+        self.llamadas = []
+
+        def gh(*args):
+            self.llamadas.append(args)
+            if caido:
+                raise RuntimeError('sin red')
+            if args[0] == 'api':
+                return sha + '\n'
+            if args[:2] == ('run', 'list') and 'success' in args:
+                if exito_sha is None:
+                    return '[]'
+                creado = (T - dt.timedelta(minutes=exito_min)).isoformat().replace('+00:00', 'Z')
+                return json.dumps([{'headSha': exito_sha, 'createdAt': creado}])
+            if args[:2] == ('run', 'list'):
+                return json.dumps([{'status': s} for s in en_vuelo] + [{'status': 'completed'}])
+            if args[:2] == ('workflow', 'run'):
+                if falla_run:
+                    raise RuntimeError('HTTP 403')
+                return ''
+            raise AssertionError(args)
+        return gh
+
+    def relanzar(self, previo=None, actuar=True, t=T, **kw):
+        self.avisos = []
+        return pulso.chequear_despliegue(self.C, t, previo or {}, actuar, self.gh(**kw),
+                                         lambda titulo, texto: self.avisos.append((titulo, texto)))
+
+    def despachos(self):
+        return [a for a in self.llamadas if a[:2] == ('workflow', 'run')]
+
+    def test_cron_perdido_relanza_en_main_y_avisa(self):
+        bien, texto, estado = self.relanzar()
+        self.assertTrue(bien)
+        self.assertEqual(self.despachos(), [('workflow', 'run', 'deploy-pages.yml', '-R', 'davidpd89/web-escritor',
+                                             '--ref', 'main')])
+        self.assertEqual(len(self.avisos), 1)
+        self.assertIn('cron de despliegue perdido, relanzado', self.avisos[0][0])
+        self.assertIn('hace 90 min', texto)
+        self.assertEqual(estado['relanzado'], T.isoformat())
+
+    def test_no_relanza_si_main_esta_desplegado_es_reciente_o_hay_run_en_vuelo(self):
+        for kw in ({'exito_sha': 'b' * 40}, {'exito_min': 30}, {'en_vuelo': ('queued',)},
+                   {'en_vuelo': ('in_progress',)}):
+            with self.subTest(**kw):
+                bien, _, estado = self.relanzar(**kw)
+                self.assertTrue(bien)
+                self.assertEqual(self.despachos(), [])
+                self.assertEqual(self.avisos, [])
+                self.assertEqual(estado, {})
+
+    def test_como_mucho_una_vez_por_hora(self):
+        _, _, estado = self.relanzar()
+        media_hora = T + dt.timedelta(minutes=30)
+        bien, texto, estado2 = self.relanzar(estado, t=media_hora, exito_min=120)
+        self.assertTrue(bien)
+        self.assertEqual(self.despachos(), [])
+        self.assertIn('ya relanzado hace 30 min', texto)
+        self.assertEqual(estado2, estado)
+        _, _, estado3 = self.relanzar(estado, t=T + dt.timedelta(minutes=61), exito_min=150)
+        self.assertEqual(len(self.despachos()), 1)
+        self.assertNotEqual(estado3['relanzado'], estado['relanzado'])
+
+    def test_sin_ningun_exito_tambien_relanza(self):
+        bien, texto, _ = self.relanzar(exito_sha=None)
+        self.assertTrue(bien)
+        self.assertEqual(len(self.despachos()), 1)
+        self.assertIn('ningún despliegue con éxito', texto)
+
+    def test_sin_avisos_solo_lo_dice(self):
+        bien, texto, estado = self.relanzar(actuar=False)
+        self.assertFalse(bien)
+        self.assertIn('se relanzaría', texto)
+        self.assertEqual((self.despachos(), self.avisos, estado), ([], [], {}))
+
+    def test_despacho_fallido_queda_en_mal_y_sin_estado(self):
+        bien, texto, estado = self.relanzar(falla_run=True)
+        self.assertFalse(bien)
+        self.assertIn('no se pudo relanzar', texto)
+        self.assertEqual((self.avisos, estado), ([], {}))
+
+    def test_gh_caido_no_cuenta_y_conserva_el_estado(self):
+        previo = {'relanzado': T.isoformat()}
+        bien, _, estado = self.relanzar(previo, caido=True)
+        self.assertIsNone(bien)
+        self.assertEqual(estado, previo)
+
+    def test_en_el_pc_y_en_actions_y_comprobar_no_actua_por_defecto(self):
+        cfg = json.loads((ROOT / 'config/pulso.json').read_text(encoding='utf-8'))
+        c = [c for c in cfg['comprobaciones'] if 'relanzar_despliegue' in c]
+        self.assertEqual(len(c), 1)
+        self.assertEqual((c[0]['relanzar_despliegue'], c[0]['max_min'], c[0]['cada_min']), ('deploy-pages.yml', 45, 60))
+        # 23/12: dos redes (PC y empleados-latido.yml); el job de Actions necesita actions: write para despachar.
+        self.assertIn('relanzar_despliegue', pulso.CLAVES_ACTIONS)
+        latido = (ROOT / '.github/workflows/empleados-latido.yml').read_text(encoding='utf-8')
+        self.assertIn('actions: write', latido.split('  pulso:', 1)[1])
+        with unittest.mock.patch.object(pulso, 'chequear_despliegue', return_value=(True, 'ok', {})) as ch:
+            pulso.comprobar({'comprobaciones': c}, {}, T)
+        self.assertFalse(ch.call_args.args[3])
+
+
 class Avisos(unittest.TestCase):
     def test_silenciar_no_oculta_el_fallo_ni_lo_marca_entregado(self):
         caidos, _, estado = pulso.decidir_avisos({'interno': (False, 'mal'), 'produccion': (False, 'caída')}, {}, T, {'interno'})
@@ -431,7 +539,7 @@ class Comprobar(unittest.TestCase):
         for c in config['comprobaciones']:
             self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'racha_main',
                                                 'pr_atascada', 'pr_dirty', 'cupo_workers', 'bugs_web', 'slo_ci', 'disco',
-                                                'frescura')), 1, c)
+                                                'frescura', 'relanzar_despliegue')), 1, c)
             if 'patron' in c:
                 self.assertIn(c['patron'], pulso.PATRONES, c)
                 self.assertIn(c.get('pausa', 'run-desactivado'), pulso.PAUSAS, c)

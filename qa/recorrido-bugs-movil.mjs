@@ -368,30 +368,42 @@ async function recorrer(nombreDisp) {
     await esperar();
     await page.locator('[data-catalogue-refine-toggle]').tap().catch(() => null);
     await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, { timeout: 6000 }).catch(() => null);
-    const casillas = await page.evaluate(() => [...document.querySelectorAll('[data-catalogue-refine] input[data-facet]')].map((i) => ({ f: i.dataset.facet, v: i.value, dis: i.disabled, oculta: Boolean(i.closest('label')?.hidden) })));
+    // Abrir el panel empieza a cargar el índice; mientras llega, «Tipo de libro» está oculto (hidden) y sus casillas no
+    // se pueden tocar. Las primeras casillas caían en esa espera y daban «no se marca» falsos (23/12).
+    await page.waitForFunction(() => document.querySelector('[data-catalogue-ready="true"]') && !document.querySelector('.catalogue-is-loading'), null, { timeout: 60000 }).catch(() => null);
+    const casillas = await page.evaluate(() => [...document.querySelectorAll('[data-catalogue-refine] input[data-facet]')].map((i) => ({ f: i.dataset.facet, v: i.value, dis: i.disabled, oculta: Boolean(i.closest('label')?.hidden || i.closest('[data-facet-offstage]')) })));
     paso(`casillas: ${casillas.length}`);
     const muertas = casillas.filter((c) => c.dis);
     if (VERBOSO) console.log('   casillas deshabilitadas:', muertas.length, 'de', casillas.length);
     // invariante: tocar una casilla habilitada la marca, y el recuento/listado refleja el filtro; desmarcar lo revierte
-    const grupos = casillas.filter((c) => c.f === 'grupo' && !c.dis);
+    // Con las categorías de Amazon, el «Tipo de libro» antiguo (grupo) queda fuera de escena a propósito
+    // (data-facet-offstage, build-reading-catalogue.py) y su sitio lo ocupa la faceta «tipo». Se prueba la que ve
+    // una persona; hasta el 23/12 se tocaban las casillas ocultas de grupo y salían «no se marca» falsos.
+    const F = casillas.some((c) => c.f === 'grupo' && !c.dis && !c.oculta) ? 'grupo' : 'tipo';
+    const grupos = casillas.filter((c) => c.f === F && !c.dis && !c.oculta);
+    paso(`faceta probada: ${F} (${grupos.length} casillas)`);
     await page.waitForFunction(() => /\d/.test(document.querySelector('[data-catalogue-count]')?.textContent || ''), null, { timeout: 15000 }).catch(() => null);
     for (const g of grupos) {
-      const caja2 = page.locator(`[data-catalogue-refine] input[data-facet=grupo][value="${g.v}"]`);
+      const caja2 = page.locator(`[data-catalogue-refine] input[data-facet=${F}][value="${g.v}"]`);
       const antes = await estado();
+      // Como una persona: si la casilla está en una sección plegada («Tipo de libro»), primero se abre tocando su
+      // título. Hasta el 23/12 el recorrido tocaba la casilla oculta y daba 15 falsos «no se marca» por dispositivo.
+      const plegada = caja2.locator('xpath=ancestor::details[not(@open)][1]/summary');
+      if (await plegada.count()) { await plegada.tap().catch(() => null); await pausa(400); }
       await caja2.evaluate((x) => x.scrollIntoView({ block: 'center' }));
       await caja2.locator('xpath=ancestor::label').tap().catch(() => null);
       await pausa(900);
       await esperar();
       const marcada = await caja2.isChecked();
       const despues = await estado();
-      paso(`casilla grupo=${g.v} -> ${marcada}`);
-      if (!marcada) { bug(`casilla-no-cambia-${g.v}`, 'media', `la casilla grupo=${g.v} no se marca al tocarla (recuento ${antes.total} -> ${despues.total})`, `${LISTADO}, Filtrar, tocar «${g.v}» en ${nombreDisp}`); continue; }
-      if (despues.total === antes.total && despues.total > 0) bug(`casilla-sin-efecto-${g.v}`, 'media', `grupo=${g.v} marcada pero el recuento sigue en ${antes.total}`, `${LISTADO}, Filtrar, marcar ${g.v}`);
+      paso(`casilla ${F}=${g.v} -> ${marcada}`);
+      if (!marcada) { bug(`casilla-no-cambia-${g.v}`, 'media', `la casilla ${F}=${g.v} no se marca al tocarla (recuento ${antes.total} -> ${despues.total})`, `${LISTADO}, Filtrar, tocar «${g.v}» en ${nombreDisp}`); continue; }
+      if (despues.total === antes.total && despues.total > 0) bug(`casilla-sin-efecto-${g.v}`, 'media', `${F}=${g.v} marcada pero el recuento sigue en ${antes.total}`, `${LISTADO}, Filtrar, marcar ${g.v}`);
       await caja2.locator('xpath=ancestor::label').tap().catch(() => null);
       await pausa(700);
       await esperar();
       const fin = await estado();
-      if (fin.total !== antes.total) bug(`casilla-no-revierte-${g.v}`, 'media', `desmarcar grupo=${g.v} deja el recuento en ${fin.total} (antes ${antes.total})`, `${LISTADO}, marcar y desmarcar ${g.v}`);
+      if (fin.total !== antes.total) bug(`casilla-no-revierte-${g.v}`, 'media', `desmarcar ${F}=${g.v} deja el recuento en ${fin.total} (antes ${antes.total})`, `${LISTADO}, marcar y desmarcar ${g.v}`);
     }
 
     // ---- elementos fuera de pantalla y errores ----

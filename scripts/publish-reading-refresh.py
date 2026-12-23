@@ -35,6 +35,7 @@ def allowed_path(path):
         r'recomendaciones/(?:libros|autores|editoriales|generos|sagas)/[a-z0-9-]+/index\.html|'
         r'recomendaciones/(?:autores/|editoriales/|(?:autores|editoriales)/[a-z0-9-]+/)?pagina/[0-9]+/index\.html|'
         r'recomendaciones/generos/[a-z0-9-]+/feed\.xml|'
+        r'recomendaciones/categorias/(?:[a-z0-9-]+/){0,2}index\.html|'
         r'recomendaciones/llms/[a-z0-9-]+\.txt|'
         r'recomendaciones/bot-books/[0-9]{2}\.json|'  # trozos del índice de bots (scripts/build-bot-index.py)
         r'editoriales/[a-z0-9-]+/index\.html|'

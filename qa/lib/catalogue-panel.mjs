@@ -26,9 +26,44 @@ export async function openFilterSections(page) {
   });
 }
 
+// Grupos de casillas «fuera de escena» (#2767): con las categorías de Amazon la construcción oculta el «Tipo de libro»
+// y el «Género» antiguos (data-facet-offstage hidden; PANEL_REQUIRED en scripts/build-reading-catalogue.py). Siguen
+// filtrando por URL, pero no tienen caja: un clic o un scrollIntoViewIfNeeded sobre ellos agota el tiempo de Playwright.
+// Los recorridos con ratón eligen el grupo que ve el lector con visibleFacet(); revealFilter rechaza los de fuera de escena.
+export const GENRE_FACETS = ['gen', 'genero'];
+export const TYPE_FACETS = ['tipo', 'grupo'];
+
+// Primera clave de `candidates` cuyo grupo se ve en el panel (ni hidden ni fuera de escena); null si ninguna.
+export async function visibleFacet(page, candidates = GENRE_FACETS) {
+  for (const k of candidates) {
+    const group = page.locator(`details[data-facet-group="${k}"]`);
+    if (!await group.count()) continue;
+    if (await group.first().evaluate(d => !d.hidden && !d.hasAttribute('data-facet-offstage'))) return k;
+  }
+  return null;
+}
+
+// Valores de una faceta en cada tarjeta visible: las de Amazon (tipo, gen, sub, grande) salen de data-rutas y del JSON
+// de rutas de la página, como en reading-catalogue.js; el resto, de data-categories.
+export function cardFacetValues(page, facet) {
+  return page.locator('[data-catalogue-book]:visible').evaluateAll((cards, k) => {
+    let table = null;
+    try {
+      const d = JSON.parse(document.querySelector('script[data-catalogue-routes]')?.textContent || 'null');
+      const i = ['tipo', 'gen', 'sub', 'grande'].indexOf(k);
+      if (d && i >= 0) table = d.routes.map(r => (String(r).split('|')[i] || '').split(',').filter(Boolean).map(n => d.names[k]?.[Number(n)]?.[0]));
+    } catch { table = null; }
+    return cards.map(c => table
+      ? (c.dataset.rutas || '').split(' ').filter(Boolean).flatMap(i => table[Number(i)] || [])
+      : (c.dataset.categories || '').split(' ').filter(Boolean));
+  }, facet);
+}
+
 // Deja visible el control que casa con el selector: abre el panel y los <details> que lo envuelven.
 export async function revealFilter(page, selector) {
   await openFilters(page);
+  const offstage = await page.locator(selector).first().evaluate(el => el.closest('[data-facet-offstage]')?.dataset.facetGroup || '');
+  if (offstage) throw new Error(`«${selector}» está en el grupo «${offstage}», fuera de escena: elige el grupo visible con visibleFacet()`);
   await page.locator(selector).first().evaluate(el => { for (let d = el.closest('details'); d; d = d.parentElement?.closest('details')) d.open = true; });
 }
 

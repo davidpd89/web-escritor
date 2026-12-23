@@ -21,6 +21,11 @@ import xml.etree.ElementTree as ET
 
 import requests
 
+# Reglas de JSON-LD: una sola implementación para todo el repo (scripts/jsonld_reglas.py). El recorrido tenía las
+# suyas y divergían (#2766: ediciones en workExample sin name, válidas según schema.org y Google, salían como fallo).
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import jsonld_reglas  # noqa: E402
+
 BASES = {"publicada": "https://davidportodiaz.com", "local": "http://127.0.0.1:4173"}
 QA_ARTIFACTS = Path(__file__).resolve().parents[1] / "qa-artifacts"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; qa-seo-tecnico/1.0)"}
@@ -102,41 +107,13 @@ def cargar_sitemap(s, base):
     return urls
 
 
-def tipos(nodo):
-    if isinstance(nodo, dict):
-        t = nodo.get("@type")
-        for x in (t if isinstance(t, list) else [t]):
-            if x: yield x, nodo
-        for v in nodo.values():
-            yield from tipos(v)
-    elif isinstance(nodo, list):
-        for v in nodo:
-            yield from tipos(v)
+JSONLD_INVALIDO = {"json-invalido", "raiz-invalida"}
 
 
 def validar_jsonld(bloques):
-    errores = []
-    for i, txt in enumerate(bloques):
-        try:
-            d = json.loads(txt)
-        except Exception as e:
-            errores.append(("jsonld_invalido", f"bloque {i}: {e}")); continue
-        for t, n in tipos(d):
-            if t == "Book" and not n.get("name"):
-                errores.append(("jsonld_tipo", "Book sin name"))
-            if t == "Person" and not n.get("name"):
-                errores.append(("jsonld_tipo", "Person sin name"))
-            if t == "BreadcrumbList":
-                items = n.get("itemListElement")
-                if not isinstance(items, list) or not items:
-                    errores.append(("jsonld_tipo", "BreadcrumbList vacio")); continue
-                pos = [it.get("position") for it in items if isinstance(it, dict)]
-                if pos != list(range(1, len(items) + 1)):
-                    errores.append(("jsonld_tipo", f"BreadcrumbList posiciones {pos}"))
-                for it in items:
-                    if not (isinstance(it, dict) and it.get("name")):
-                        errores.append(("jsonld_tipo", "ListItem sin name")); break
-    return errores
+    """Fallos de JSON-LD con las reglas comunes: JSON roto -> jsonld_invalido; el resto -> jsonld_tipo (código: ruta)."""
+    return [("jsonld_invalido" if codigo in JSONLD_INVALIDO else "jsonld_tipo", f"{codigo}: {detalle}")
+            for codigo, detalle in jsonld_reglas.errores_pagina(bloques)]
 
 
 def analizar(s, base, url, sitemap, caches):
