@@ -284,27 +284,26 @@ class Lector:
         self.send('Input.dispatchMouseEvent', {'type': 'mouseMoved', 'x': x, 'y': y})
 
     def mirar(self):
-        """Lo que hace alguien al abrir una ficha: la mira un momento y mueve el ratón. Sin scroll: la ficha
-        recién cargada ya trae en el HTML los formatos, la edad, la serie, las categorías, la sinopsis, la biografía
-        y las reseñas (sondeo del 21/12/2026, docs/decisiones/0011-amazon-fuentes-edge.md)."""
-        time.sleep(random.uniform(1.5, 4.0))
+        """Un vistazo corto y un movimiento de ratón. Sin scroll: la ficha recién cargada ya trae en el HTML los
+        formatos, la edad, la serie, las categorías, la sinopsis, la biografía y las reseñas (sondeo del 21/12/2026,
+        docs/decisiones/0011-amazon-fuentes-edge.md). 23/12 (David): solo se abre y se copia; el captcha sigue
+        frenando con su espera creciente."""
+        time.sleep(random.uniform(0.2, 0.6))
         x, y = random.randint(300, 900), random.randint(200, 600)
-        for _ in range(random.randint(1, 3)):
-            nx, ny = random.randint(150, 1200), random.randint(120, 780)
-            for paso in range(1, 6):
-                self._raton(x + (nx - x) * paso // 5, y + (ny - y) * paso // 5)
-                time.sleep(random.uniform(0.02, 0.08))
-            x, y = nx, ny
-            time.sleep(random.uniform(0.3, 1.1))
+        nx, ny = random.randint(150, 1200), random.randint(120, 780)
+        for paso in range(1, 4):
+            self._raton(x + (nx - x) * paso // 3, y + (ny - y) * paso // 3)
+            time.sleep(random.uniform(0.02, 0.05))
 
     def cargar(self, url):
         self.send('Page.navigate', {'url': url})
         limite = time.time() + CARGA_S
-        time.sleep(1.5)
+        time.sleep(0.4)
+        # 23/12: el HTML ya está entero en `interactive`; esperar a `complete` era esperar imágenes y anuncios.
         while time.time() < limite:
-            if self.evaluar('document.readyState') == 'complete':
+            if self.evaluar('document.readyState') in ('interactive', 'complete'):
                 return
-            time.sleep(0.5)
+            time.sleep(0.25)
 
     def fetch(self, url):
         """HTML de la ficha con el bloque `edge-extract` incrustado. HTTPError 404 si Amazon dice que no existe."""
