@@ -4,6 +4,7 @@ Usa datos y plantillas reales; sin peticiones HTTP.
 """
 import importlib.util
 import json
+import os
 import re
 import unittest
 import warnings
@@ -137,7 +138,10 @@ class CatalogueDealsAndFilters(unittest.TestCase):
     def test_published_cards_show_every_current_discount(self):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         books = [b for b in data['libros'] if b['estado'] == 'publicado']
-        anchor = builder.data_anchor(books)
+        # El mismo día con el que se materializaron las páginas (CATALOGO_HOY, que la acción materializar deja en el
+        # entorno del job): con solo la fecha de los datos, una puerta tras las 00:00 antes de la carga contaba con el
+        # día anterior y 3 ofertas recién caducadas daban 6762 != 6765 (#2689, 23/12).
+        anchor = builder.dia_del_despliegue(None, os.environ) or builder.data_anchor(books)
         pages = [ROOT / 'recomendaciones/index.html', *sorted((ROOT / 'recomendaciones/pagina').glob('*/index.html'))]
         html = ''.join(p.read_text(encoding='utf-8') for p in pages)
         expected = sum(1 for b in books for o in builder.amazon_prices(b) if builder.price_discount(b, o, anchor))
