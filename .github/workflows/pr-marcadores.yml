@@ -7,7 +7,7 @@ name: Marcadores de salto de CI
 # Baselines visuales (23/12/2026, #2774 → #2790): una PR que cambió el CSS de todo el sitio se fusionó sin recapturar
 # qa/visual-baselines/ y Visual regression (solo en main desde ADR 0009) quedó rojo en main. Este check obligatorio
 # también bloquea si la PR cambia CSS/JS/plantillas comunes de las rutas medidas sin recaptura posterior
-# (scripts/baselines_guardia.py); el job `disparar-recaptura` lanza baselines-pr.yml, que las captura en ubuntu-24.04
+# (scripts/baselines_guardia.py); su paso «Lanzar recaptura de baselines» lanza baselines-pr.yml, que las captura en ubuntu-24.04
 # y las sube a la rama con la App, y ese push relanza el check. El umbral y la comparación (qa/visual-regression-browser.mjs) no cambian.
 on:
   pull_request:
@@ -29,15 +29,31 @@ jobs:
     name: Marcadores de salto de CI
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    # Scripts de main, nunca los de la PR: la PR se lee solo con git (BASE_SHA..HEAD_SHA), así que no puede rebajar el
+    # check que la vigila, y el job puede llevar `actions: write` para lanzar la recaptura sin código de la PR. Hasta el
+    # 23/12 el lanzamiento era un job aparte (#2812) y pasó el presupuesto de jobs de la PR (13 > 12, ADR 0009).
+    permissions:
+      contents: read
+      pull-requests: read
+      actions: write
     outputs:
       baselines: ${{ steps.baselines.outputs.pendientes }}
     steps:
-      - name: Checkout
+      - name: Checkout (scripts de main)
         uses: actions/checkout@v7
         with:
+          ref: ${{ github.event.pull_request.base.sha || github.event.repository.default_branch }}
+          persist-credentials: false
           filter: blob:none
           fetch-depth: 0
           sparse-checkout: scripts
+
+      # Los commits de la PR (también de forks) para que git los lea; no se sacan al árbol.
+      - name: Traer los commits de la PR
+        if: github.event_name == 'pull_request'
+        env:
+          PR: ${{ github.event.pull_request.number }}
+        run: git fetch --no-tags --filter=blob:none "https://github.com/${GITHUB_REPOSITORY}.git" "+refs/pull/${PR}/head:refs/remotes/pr/head"
 
       # workflow_dispatch sobre la rama de una PR (p. ej. para dar el check a PR ya abiertas): toma base, título y
       # cuerpo de la PR abierta de esa rama.
@@ -78,26 +94,18 @@ jobs:
           HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         run: python3 scripts/baselines_guardia.py
 
+      # Solo `gh workflow run` sobre main: los workflows de pull_request no llevan secretos (R5-8), así que la captura
+      # y el push con la App van en baselines-pr.yml (workflow_dispatch). `edited` no relanza la captura: el título no
+      # cambia píxeles; en forks el token no puede despachar.
+      - name: Lanzar recaptura de baselines
+        if: ${{ steps.baselines.outputs.pendientes == 'true' && github.event_name == 'pull_request' && github.event.action != 'edited' && github.event.pull_request.head.repo.full_name == github.repository }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: gh workflow run baselines-pr.yml --ref main --repo "$GITHUB_REPOSITORY" -f pr="$PR"
+
       - name: Bloquear sin baselines recapturadas
         if: steps.baselines.outputs.pendientes == 'true'
         run: |
           echo '::error title=Baselines visuales sin recapturar::La PR cambia CSS o plantillas de las rutas medidas sin recapturar qa/visual-baselines/. baselines-pr.yml (lo lanza el job «Lanzar recaptura de baselines») las sube a la rama y este check se relanza; si no puede, ver el mensaje del paso anterior.'
           exit 1
-
-  # Sin checkout ni código de la PR, solo `gh workflow run` sobre main (como disparar-controlador de la puerta): los
-  # workflows de pull_request no llevan secretos (R5-8), así que la captura y el push con la App van en
-  # baselines-pr.yml (workflow_dispatch). `edited` no relanza la captura: el título no cambia píxeles.
-  disparar-recaptura:
-    name: Lanzar recaptura de baselines
-    needs: marcadores
-    if: ${{ always() && needs.marcadores.outputs.baselines == 'true' && github.event_name == 'pull_request' && github.event.action != 'edited' && github.event.pull_request.head.repo.full_name == github.repository }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 2
-    permissions:
-      actions: write
-    steps:
-      - name: Disparar baselines-pr.yml en main
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PR: ${{ github.event.pull_request.number }}
-        run: gh workflow run baselines-pr.yml --ref main --repo "$GITHUB_REPOSITORY" -f pr="$PR"
