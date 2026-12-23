@@ -25,7 +25,7 @@ OWN = {'slug': 'sello-sur', 'intro': 'Sello pequeño con voz propia.', 'historia
 def libros(n, fecha='2020-01-01'):
     return [{'id': str(i), 'slug': f'libro-{i}', 'titulo': f'Libro {i}', 'autores': ['Autora'], 'editorial_catalogo_slug': 'sello-sur',
              'fecha_publicacion': fecha, 'fecha_actualizacion': '2026-12-01', 'portada_local': f'/assets/portadas/libro-{i}.webp',
-             'portada_ancho': 320, 'portada_alto': 480} for i in range(n)]
+             'portada_ancho': 320, 'portada_alto': 480, 'descripcion_breve': 'Sinopsis de prueba.'} for i in range(n)]
 
 
 class PublisherThinTest(unittest.TestCase):
