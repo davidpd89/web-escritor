@@ -496,25 +496,54 @@ def carriles_fondo(conocidos, estado, hoy, path=None, cupo=PASADO_DIA, pasado=Tr
     return salida
 
 
-def leer_fondo(path=None):
-    """fondo.jsonl -> {isbn13: fila}, con la fila más reciente de cada libro y sus departamentos sumados."""
-    filas = {}
+_FONDO_LEIDO = {}  # ruta -> (inodo, bytes leídos, últimos bytes leídos, filas)
+
+
+def _unir_linea(filas, linea):
     try:
-        with open(path or FONDO, encoding='utf-8') as f:
+        isbn, fila = json.loads(linea)
+    except (ValueError, TypeError, UnicodeDecodeError):
+        return  # una línea a medias (corte de luz a mitad de escritura) no tumba el resto
+    antes = filas.get(isbn)
+    if antes is not None:
+        nodos = sorted(set(antes.get('nodos') or []) | set(fila.get('nodos') or []))
+        fila = fila if fila.get('visto', '') >= antes.get('visto', '') else antes
+        fila = dict(fila, nodos=nodos) if nodos else fila
+    filas[isbn] = fila
+
+
+def leer_fondo(path=None):
+    """fondo.jsonl -> {isbn13: fila}, con la fila más reciente de cada libro y sus departamentos sumados.
+
+    Incremental: el fichero solo crece por el final (se compacta al subir, con otro inodo), así que de una llamada a
+    otra se leen solo las líneas nuevas. 23/12: el lector de Amazon releía entero un fondo de 225 MB cada 30 min
+    (poner_cola) y, con la RAM justa, el hilo principal pasaba más de una hora dentro y no llegaba a publicar.
+    Si el fichero se reescribe (otro inodo, más corto o distinto antes de lo ya leído) se relee desde cero.
+    Devuelve un dict nuevo: quien lo modifica no toca la caché."""
+    path = Path(path or FONDO)
+    clave = str(path.resolve()) if path.exists() else str(path)
+    try:
+        st = path.stat()
+        with open(path, 'rb') as f:
+            ino, pos, cola, filas = _FONDO_LEIDO.get(clave, (None, 0, b'', None))
+            valido = filas is not None and ino == st.st_ino and st.st_size >= pos
+            if valido and cola:
+                f.seek(pos - len(cola))
+                valido = f.read(len(cola)) == cola
+            if not valido:
+                pos, filas = 0, {}
+            f.seek(pos)
             for linea in f:
-                try:
-                    isbn, fila = json.loads(linea)
-                except (ValueError, TypeError):
-                    continue  # una línea a medias (corte de luz a mitad de escritura) no tumba el resto
-                antes = filas.get(isbn)
-                if antes is not None:
-                    nodos = sorted(set(antes.get('nodos') or []) | set(fila.get('nodos') or []))
-                    fila = fila if fila.get('visto', '') >= antes.get('visto', '') else antes
-                    fila = dict(fila, nodos=nodos) if nodos else fila
-                filas[isbn] = fila
+                if not linea.endswith(b'\n'):
+                    break  # la última línea aún a medias: se relee entera la próxima vez
+                _unir_linea(filas, linea.decode('utf-8', errors='replace'))
+                pos += len(linea)
+                cola = linea[-64:]
     except OSError:
-        pass
-    return filas
+        _FONDO_LEIDO.pop(clave, None)
+        return {}
+    _FONDO_LEIDO[clave] = (st.st_ino, pos, cola if pos else b'', filas)
+    return dict(filas)
 
 
 def compactar_fondo(path=None):
