@@ -123,8 +123,10 @@ def lanzar_edge():
     cerrar_perfil_colgado()
     PERFIL.mkdir(parents=True, exist_ok=True)
     flags = getattr(subprocess, 'DETACHED_PROCESS', 0) | getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0)
+    # 23/12: Edge sobrevive al lector; si hereda su stdout (bucle.log) lo deja bloqueado y el siguiente arranque de la
+    # tarea muere en silencio. Ningún handle del lector pasa a Edge.
     subprocess.Popen(argumentos_edge(), creationflags=flags, startupinfo=_arranque_sin_foco(),
-                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                     stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, close_fds=True)
     limite = time.time() + ARRANQUE_S
     while time.time() < limite:
         if edge_vivo():

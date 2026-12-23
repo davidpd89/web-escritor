@@ -303,6 +303,33 @@ def preparar_edge(puerto, perfil):
     return amazon_edge
 
 
+def soltar_salida_heredada():
+    """Pasa stdin/stdout/stderr de este proceso a NUL.
+
+    23/12: los hijos spawn_main heredan el stdout del lector (bucle.log, redirigido por amazon-edge.cmd) y, si el
+    lector muere, siguen vivos con el log bloqueado: el siguiente arranque de la tarea moría sin una línea. El
+    trabajador informa por la cola de resultados, así que no necesita consola.
+    """
+    for flujo in (sys.stdout, sys.stderr):
+        try:
+            if flujo is not None:
+                flujo.flush()
+        except (OSError, ValueError):
+            pass
+    nulo = os.open(os.devnull, os.O_RDWR)
+    try:
+        for fd in (0, 1, 2):
+            os.dup2(nulo, fd)
+    finally:
+        os.close(nulo)
+
+
+def trabajador_proceso(*args):
+    """Destino de mp.Process: suelta el log heredado y hace de trabajador."""
+    soltar_salida_heredada()
+    trabajador(*args)
+
+
 def trabajador(i, puerto, perfil, tareas, resultados):
     if i:
         time.sleep(8)  # la pestaña 0 arranca el Edge; así no se lanzan dos con el mismo perfil
@@ -360,7 +387,7 @@ def barrer(pestanas=4, puerto=9290, horas=None, out=None, perfil=None, cerrar_ed
     tareas, resultados = mp.Queue(), mp.Queue()
 
     def arrancar(i):
-        p = mp.Process(target=trabajador, args=(i, puerto, str(perfil), tareas, resultados), daemon=True)
+        p = mp.Process(target=trabajador_proceso, args=(i, puerto, str(perfil), tareas, resultados), daemon=True)
         p.start()
         return p
 
