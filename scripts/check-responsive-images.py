@@ -37,7 +37,6 @@ _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
 import reading_cover_store as cover_store  # noqa: E402  (portadas servidas desde el almacén externo)
 import argparse
-import re
 import subprocess
 from html.parser import HTMLParser
 from pathlib import Path
@@ -51,16 +50,17 @@ SKIP_PARTS = {
     ".claude",
 }
 
-IMG_TAG_RE = re.compile(r"<img\b([^>]*)>", re.I)
-SOURCE_TAG_RE = re.compile(r"<source\b([^>]*)>", re.I)
-class AttributeParser(HTMLParser):
+class TagParser(HTMLParser):
+    """Etiquetas <img>/<source> completas con su línea. Codex P2 (#2685): una regex `<img[^>]*>` cortaba la etiqueta
+    en el primer `>` aunque estuviera dentro de un atributo entrecomillado (`alt="A > B"`)."""
+
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.attrs: dict[str, str] = {}
+        self.tags: list[tuple[str, dict[str, str], int]] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
-        if tag == 'img':
-            self.attrs = {key.lower(): value or '' for key, value in attrs}
+        if tag in ('img', 'source'):
+            self.tags.append((tag, {key.lower(): value or '' for key, value in attrs}, self.getpos()[0]))
 
 
 class RobotsParser(HTMLParser):
@@ -80,11 +80,11 @@ class RobotsParser(HTMLParser):
 ICON_CLASS_HINTS = ("icon", "avatar", "logo", "badge", "emoji")
 
 
-def parse_attrs(raw: str) -> dict[str, str]:
-    parser = AttributeParser()
-    parser.feed('<img ' + raw + '>')
+def parse_tags(html: str) -> list[tuple[str, dict[str, str], int]]:
+    parser = TagParser()
+    parser.feed(html)
     parser.close()
-    return parser.attrs
+    return parser.tags
 
 
 def is_noindex(html: str) -> bool:
@@ -147,10 +147,9 @@ def audit_file(path: Path, root: Path) -> list[str]:
     rel = path.relative_to(root).as_posix()
     errors: list[str] = []
 
-    for match in IMG_TAG_RE.finditer(html):
-        attrs = parse_attrs(match.group(1))
+    tags = parse_tags(html)
+    for _tag, attrs, line in (t for t in tags if t[0] == 'img'):
         src = attrs.get("src", "")
-        line = html.count("\n", 0, match.start()) + 1
 
         if not is_decorative_or_icon(attrs, src):
             if not attrs.get("width") or not attrs.get("height"):
@@ -172,9 +171,7 @@ def audit_file(path: Path, root: Path) -> list[str]:
                 if target is not None and not target.exists() and not cover_store.stored_file(target, root):
                     errors.append(f"{rel}:{line}: BROKEN_SRCSET_CANDIDATE {cand_url} -> no existe")
 
-    for match in SOURCE_TAG_RE.finditer(html):
-        attrs = parse_attrs(match.group(1))
-        line = html.count("\n", 0, match.start()) + 1
+    for _tag, attrs, line in (t for t in tags if t[0] == 'source'):
         srcset = attrs.get("srcset", "")
         if not srcset:
             continue

@@ -107,6 +107,15 @@ def run() -> None:
         errors = audit(img.format(n="isbn-2"), tmp)
         check(sum("BROKEN_SRCSET_CANDIDATE" in e for e in errors) == 2, "portada fuera del almacén y del disco sigue rota", str(errors))
 
+        # Codex P2 (#2685): un '>' dentro de un atributo entrecomillado no corta la etiqueta.
+        errors = audit('<img alt="A > B" src="/photo.webp" width="400" height="600">', tmp)
+        check(errors == [], "'>' entrecomillado no corta la etiqueta img", str(errors))
+        errors = audit('<p>x</p>\n<img alt="A > B" src="/assets/a.webp" srcset="/assets/a.webp 320w" width="400" height="600">', tmp)
+        check(any(e.startswith("page.html:2: SRCSET_WITHOUT_SIZES") for e in errors), "atributos tras el '>' se revisan, con su línea", str(errors))
+        errors = audit('<picture><source media="(width > 600px)" srcset="/assets/a.webp 320w"></picture>', tmp)
+        check(any("SRCSET_WITHOUT_SIZES source" in e for e in errors), "'>' entrecomillado no corta la etiqueta source", str(errors))
+
+        page = tmp / "page.html"
         page.write_text(
             '<head><meta name="robots" content="noindex,follow"></head>'
             '<body><img src="/x.png" alt=""></body>', encoding="utf-8",
