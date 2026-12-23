@@ -19,6 +19,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ci import proceso  # noqa: E402  (git de red con plazo y árbol entero)
 import materializar_generados as materializar  # noqa: E402
 import gh_listas  # noqa: E402
 
@@ -35,8 +36,8 @@ def remote_heads(pattern, cwd=None, intentos=RED_INTENTOS):
     todo lo consultado sin guardarlo (S01, ronda 5 de la revisión GPT, 25/11)."""
     for intento in range(1, intentos + 1):
         try:
-            return subprocess.check_output(['git', 'ls-remote', '--heads', 'origin', pattern], cwd=cwd, text=True,
-                                           stderr=subprocess.PIPE)
+            return proceso.red(['git', 'ls-remote', '--heads', 'origin', pattern], cwd=cwd, text=True,
+                              capture_output=True, check=True).stdout
         except subprocess.CalledProcessError as exc:
             if intento == intentos:
                 raise

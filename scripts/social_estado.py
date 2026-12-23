@@ -18,6 +18,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "research"))
+sys.path.insert(0, str(ROOT / "scripts"))
+from ci import proceso  # noqa: E402  (git de red con plazo y árbol entero)
 import gpt_social_publish as pub  # noqa: E402
 
 ORIGEN = datetime(1970, 1, 1, tzinfo=timezone.utc)  # la caducidad no descarta aquí; se compara entre copias
@@ -26,7 +28,7 @@ ORIGEN = datetime(1970, 1, 1, tzinfo=timezone.utc)  # la caducidad no descarta a
 def leer_rama(root: Path = ROOT) -> str | None:
     """La instantánea de origin/social-estado, o None si la rama o el fichero no existen."""
     ref = f"refs/remotes/origin/{pub.BRANCH}"
-    fetch = subprocess.run(["git", "-C", str(root), "fetch", "--quiet", "--depth=1", "origin",
+    fetch = proceso.red(["git", "-C", str(root), "fetch", "--quiet", "--depth=1", "origin",
                             f"+refs/heads/{pub.BRANCH}:{ref}"], capture_output=True, text=True)
     if fetch.returncode:
         print(f"AVISO social-estado: no se pudo traer la rama ({fetch.stderr.strip()[:200]})", flush=True)

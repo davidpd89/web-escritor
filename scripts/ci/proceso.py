@@ -84,6 +84,23 @@ def run(cmd, timeout: float | None = None, check: bool = False, capture_output: 
     return done
 
 
+PLAZO_RED = 600  # un fetch/ls-remote/push sano tarda segundos; 10 min ya es un cuelgue
+
+
+def red(cmd, timeout: float = PLAZO_RED, check: bool = False, **kw) -> subprocess.CompletedProcess:
+    """Orden git que habla con GitHub (fetch, ls-remote, push, clone): siempre con plazo y, al vencer, cae el árbol.
+
+    Al vencer no lanza: devuelve returncode VENCIDO, que el llamador trata como cualquier fallo de red (check=False)
+    o que se convierte en CalledProcessError (check=True). tests/test_git_red_con_plazo.py exige pasar por aquí."""
+    try:
+        done = run(cmd, timeout=timeout, **kw)
+    except subprocess.TimeoutExpired as exc:
+        done = subprocess.CompletedProcess(cmd, VENCIDO, exc.output, exc.stderr)
+    if check:
+        done.check_returncode()
+    return done
+
+
 def ejecutar(cmd, plazo: float, salida=None, **kw) -> tuple[int, str]:
     """Ejecuta `cmd` con plazo. Devuelve (rc, texto).
 
