@@ -5,6 +5,35 @@ contenido propio para posicionamiento: textos de calidad que ayuden a que la gen
 en la web. Se escriben a partir de lo que dicen los lectores en Amazon y en otros sitios, siempre en positivo. Lo que
 importa es **cómo** se escriben, no la maqueta.
 
+## 0. Proceso vigente: escaneo, transformación y subida (decisión de David, 23/12/2026)
+
+Las reseñas **no las escribe Claude**. `scripts/resenas_lectores.py` (prompt y umbrales en
+`config/resenas-lectores.json`, tests en `tests/test_resenas_lectores.py`):
+
+1. **Escaneo** (`escanear`): Edge propio por CDP (puerto 9295, perfil `%USERPROFILE%\.edge-resenas-9295`, sin
+   extensiones, una pestaña, ritmo humano) abre las opiniones de Amazon.es del ASIN y, si no hay, las de Goodreads por
+   ISBN. Desde 2024 la página `/product-reviews/` de Amazon pide sesión: sin ella se leen las opiniones destacadas de
+   la ficha `/dp/` (6-14 por libro). Para leer más, David inicia sesión en Amazon en el Edge 9295. El texto se guarda
+   en `%LOCALAPPDATA%\web-escritor\resenas\opiniones` (fuera de git; solo texto, estrellas y país, sin nombres).
+   Prioridad: más valoraciones en `data/reading-amazon-audit.json`, una edición por obra. Un captcha para la pasada.
+2. **Transformación** (`transformar`): un chat de ChatGPT por libro (`scripts/gpt-consulta.mjs`, Edge 9263 por
+   defecto; nunca 9240 ni 9261) con las opiniones de 4-5 estrellas y la ficha. Salida: 400-650 palabras en 4-6
+   párrafos, positiva, sin firma ni atribución, sin plataformas ni cifras. Puerta (`contrato`): sin tramos de 6
+   palabras iguales a las opiniones o a la sinopsis, solapamiento de shingles de 4 palabras ≤ 0,12 (sobre texto
+   anonimizado), listas del piloto (negativos, firma, comodín, edición) más plataformas y polémica. Si falla, se
+   repregunta en el mismo chat (2 veces por pasada); el estado por libro y fase está en `estado.json`.
+3. **Subida** (`publicar`): las que pasan la puerta y la similitud anonimizada (< 0,8 frente a las demás) van a
+   `data/reading-resenas/<id>.json` en un árbol limpio de origin/main, commit con identidad bot, PR
+   `automation/reading-catalogue-resenas-*`, regeneración en Actions y auto-merge. La ficha pinta «Qué destacan los
+   lectores» tras la sinopsis con la nota «Síntesis editorial de opiniones públicas de lectores, redactada con ayuda
+   de IA», sin `Review` ni `AggregateRating`.
+
+Tarea de Windows `web-escritor-resenas` (`scripts/install-resenas-lectores-task.ps1`): registrada **desactivada**;
+la activa el jefe tras leer los textos de la prueba.
+
+Esta decisión sustituye, para las reseñas, la regla de §1 «no raspar Amazon»: el escaneo es libro a libro, a ritmo
+de persona y sin publicar el texto ajeno.
+
 Este documento fija el método. El piloto de 10 libros está en `data/resenas-seo-piloto.json` (`"publicar": false`;
 ningún generador lo lee) y lo produce `scripts/resenas_piloto.py`.
 

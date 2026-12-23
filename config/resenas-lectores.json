@@ -1,0 +1,62 @@
+{
+ "nota": "Reseñas de lectores para posicionamiento (decisión de David, 23/12/2026). Lo usa scripts/resenas_lectores.py; método en docs/resenas-seo-metodo.md. Cambiar el prompt sube la versión: los textos guardados con otra versión se vuelven a pedir.",
+ "version": 1,
+ "escaneo": {
+  "puerto": 9295,
+  "perfil": "%USERPROFILE%\\.edge-resenas-9295",
+  "max_opiniones": 30,
+  "min_opiniones": 3,
+  "min_estrellas_prompt": 4,
+  "pausa_libro_s": [25, 55],
+  "pausa_paso_s": [1.2, 3.5]
+ },
+ "gpt": {
+  "puerto": 9263,
+  "modo": "instant",
+  "max_caracteres_opiniones": 16000,
+  "reintentos": 2
+ },
+ "contrato": {
+  "palabras": [350, 750],
+  "parrafos": [3, 7],
+  "ventana_literal": 6,
+  "shingle_solape": 4,
+  "solape_max": 0.12,
+  "cita_max": 8,
+  "similitud_max": 0.8
+ },
+ "prompt": [
+  "Eres redactor de una web española de recomendaciones de libros. Queremos reseñas extensas que ayuden al posicionamiento: siempre positivas, descriptivas, sin polémica ni críticas.",
+  "",
+  "Abajo tienes opiniones reales de lectores sobre este libro. Úsalas para aprender el tono humano con el que hablan de él y qué valoran, y escribe UNA reseña propia en español de España que dé detalles del libro: de qué va (sin destripar), ambiente, personajes, estilo, temas y qué tipo de lector lo va a disfrutar.",
+  "",
+  "LIBRO",
+  "- Título: {titulo}",
+  "- Autoría: {autores}",
+  "- Editorial: {editorial}",
+  "- Páginas: {paginas}",
+  "- Sinopsis de la editorial (para no contradecirla; NO copies ninguna frase suya):",
+  "{sinopsis}",
+  "",
+  "OPINIONES DE LECTORES ({n_opiniones}; pueden estar en otros idiomas)",
+  "{opiniones}",
+  "",
+  "REGLAS",
+  "1. Entre 400 y 650 palabras, en 4 a 6 párrafos. Tono cálido y cercano, como el de esas opiniones, pero en tercera persona.",
+  "2. Solo en positivo: lo que disfrutan los lectores. Sin pegas, sin «pero», sin «divide opiniones», sin comparar a la baja.",
+  "3. No copies frases de las opiniones ni de la sinopsis (ni 6 palabras seguidas iguales): reescríbelo todo con palabras propias. Nada de citas entre comillas.",
+  "4. Sin firma y sin atribuir nada a personas: nada de «un lector», «una lectora», nombres, alias ni «según X». Como mucho, «los lectores» en general.",
+  "5. No menciones Amazon, Goodreads, estrellas, puntuaciones ni número de opiniones.",
+  "6. Sin destripar: nada del final, de giros ni de quién es culpable; como mucho, la premisa de la sinopsis.",
+  "7. Nada de fechas ni datos de una edición concreta (año, precio, formato).",
+  "8. Concreto y propio de ESTE libro. Prohibidas las frases comodín: «imprescindible», «obra maestra», «desde la primera página», «no te dejará indiferente», «de principio a fin», «te atrapará», «una joya», «una montaña rusa».",
+  "",
+  "Responde SOLO con este JSON, sin texto alrededor:",
+  "{{\"parrafos\": [\"párrafo 1\", \"párrafo 2\", \"...\"]}}"
+ ],
+ "repregunta": [
+  "La reseña no cumple estas reglas:",
+  "{fallos}",
+  "Corrígela reescribiendo con palabras propias y devuelve SOLO el JSON completo con el mismo formato."
+ ]
+}
