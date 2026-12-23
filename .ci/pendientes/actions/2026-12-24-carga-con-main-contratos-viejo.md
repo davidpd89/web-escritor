@@ -1,5 +1,5 @@
 ---
-estado: "abierto"
+estado: "[ ]"
 prioridad: "alta"
 tarea: "Carga del 23/12 (51399611620) caída en la puerta tras 4 h: main-contratos ya solo corre a las 21:20/10:20 UTC, el cron de las 21:20 no saltó y main_verde dio por buena la verde de las 17:10 con dos contratos rotos después (#2811 fixture sin segundo bloque, #2796 render_categories_index)."
 pr: "#2833"
