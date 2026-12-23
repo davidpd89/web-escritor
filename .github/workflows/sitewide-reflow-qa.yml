@@ -1,21 +1,7 @@
 name: Sitewide Reflow QA
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - '**/*.html'
-      - 'assets/**/*.css'
-      - 'assets/**/*.js'
-      - 'assets/**/*.mjs'
-      - 'data/content-registry.json'
-      - 'data/navigation.json'
-      - 'scripts/build-*.py'
-      - 'scripts/site_shell.py'
-      - 'qa/*.mjs'
-      - 'package.json'
-      - 'package-lock.json'
-      - '.github/workflows/sitewide-reflow-qa.yml'
+  # 23/12 (David): la QA pesada ya no corre en cada push a main (58 pushes/día); de noche y a mano.
   workflow_dispatch:
   schedule:
     # Auditoria completa de main fuera del camino de cada PR.

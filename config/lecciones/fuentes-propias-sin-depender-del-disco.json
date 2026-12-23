@@ -1,0 +1,10 @@
+{
+  "id": "fuentes-propias-sin-depender-del-disco",
+  "clase": "catalogo",
+  "invariante": "La carga del 22/12 cayó en el --check final: alive() miraba el disco para URL propias fuera de own_pages, y la página de paginación aún no existía en el build pero sí en el --check, con salida no determinista. Arreglo permanente: lo que pinta el catálogo se decide solo por own_pages, nunca por el disco; la paginación no se enlaza. Test: test_catalogue_pages_do_not_depend_on_disk. PR: #2716.",
+  "control": [
+    "scripts/reading_author_links.py",
+    "tests/test_reading_author_links.py"
+  ],
+  "estado": "automatica"
+}

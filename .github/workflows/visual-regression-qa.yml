@@ -14,8 +14,11 @@ name: Visual regression
 #   3. Replace qa/visual-baselines/ with its contents and commit.
 
 on:
-  pull_request:
-    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
+  # ADR 0009 (23/12): QA tras fusionar. Un rojo en main lo recoge el pulso (config/pulso.json, postmerge).
+  push:
+    branches: [main]
+  schedule:
+    - cron: '27 4 * * *'
   workflow_dispatch:
     inputs:
       capture_baseline:
@@ -27,9 +30,10 @@ permissions:
   contents: read
 
 concurrency:
-  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  # ADR 0009 (23/12, decisión de David: se prueba lo fusionado en vez de frenar cada PR): sin pull_request, coalesce en
+  # main y de noche: un run activo (no se cancela) y como mucho uno pendiente, el del último commit.
+  group: ${{ github.workflow }}-${{ github.event_name == 'schedule' && 'noche' || 'main' }}
+  cancel-in-progress: false
 
 jobs:
   # Decide antes de arrancar el runner si hay algo que comparar (scripts/ci_plan.py). Un job obligatorio saltado con
@@ -63,11 +67,9 @@ jobs:
             !/assets/no usadas/
           fetch-depth: 0
 
-      # Required ruleset context -- must post a result on every PR (see the
-      # matching comment in lighthouse-ci.yml for why a path-filtered trigger
-      # is unsafe to make required). No `on.pull_request.paths` filter; this
-      # step decides per-PR whether the visual surface changed, and every
-      # later step is gated on that instead.
+      # ADR 0009 (23/12): ya no es check obligatorio ni corre en la PR; en main
+      # y de noche compara siempre. El ramal de pull_request queda por si se
+      # relanza a mano sobre una PR.
       - name: Detect relevant changes
         id: changes
         run: |

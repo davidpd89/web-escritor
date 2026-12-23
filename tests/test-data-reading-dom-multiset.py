@@ -3,10 +3,12 @@ from collections import Counter
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from portada_provisional import en_la_web  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 raw = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-expected = Counter(book['id'] for book in raw['libros'] if book['estado'] == 'publicado')
+# Sin portada real el libro sigue publicado en data/ pero no sale en la web (#2703).
+expected = Counter(book['id'] for book in raw['libros'] if en_la_web(book))
 
 class Cards(HTMLParser):
     def __init__(self):

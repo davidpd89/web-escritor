@@ -117,6 +117,19 @@ class Barredor(unittest.TestCase):
                 self.assertEqual(len(fondo), 2)
                 self.assertEqual(fondo[conocido]['nodos'], ['11'])
 
+    def test_rapido_solo_novedades_el_fondo_lo_lee_el_barrido(self):
+        # 23/12: con el barrido rápido en el mismo Edge, el barredor no entra en el fondo aunque lo tenga activado.
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            with patch.object(al, 'ESTADO', d / 'estado.json'), patch.object(al, 'SALIDA', d / 'l.json'), \
+                    patch.object(al, 'FONDO', d / 'fondo.jsonl'):
+                lector = LectorFalso([pagina([tarjeta('842222222')], 1, 1, False)])
+                barredor = al.Barredor(lector, extractor='js', pausa=(0, 0), fondo=True, rapido=True)
+                self.assertEqual(barredor.turno(HOY), 'fin')
+                self.assertIsNone(barredor.turno(HOY))
+                self.assertFalse(barredor.pendiente(HOY))
+                self.assertEqual(len(lector.urls), 1)
+
     def test_leer_fondo_une_departamentos_y_se_salta_lineas_rotas(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / 'fondo.jsonl'

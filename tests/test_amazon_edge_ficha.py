@@ -210,17 +210,65 @@ class LectorAbrirTest(unittest.TestCase):
 class EdgeColgadoTest(unittest.TestCase):
     """22/12: Edge con el puerto abierto y sin responder; cada arranque se entregaba a la instancia colgada."""
 
-    def test_sin_respuesta_cierra_el_perfil_antes_de_lanzar_y_con_respuesta_no(self):
+    def test_apagado_cierra_el_perfil_antes_de_lanzar_y_vivo_no(self):
         import amazon_edge
-        with mock.patch.object(amazon_edge, 'edge_vivo', side_effect=[False, True]), \
+        with mock.patch.object(amazon_edge, 'estado_edge', return_value='apagado'), \
+                mock.patch.object(amazon_edge, 'edge_vivo', return_value=True), \
+                mock.patch.object(amazon_edge, 'marcar_blancas_de_arranque'), \
                 mock.patch.object(amazon_edge, 'cerrar_perfil_colgado') as cerrar, \
                 mock.patch.object(amazon_edge.subprocess, 'Popen'), mock.patch.object(amazon_edge.time, 'sleep'):
             amazon_edge.lanzar_edge()
         cerrar.assert_called_once()
-        with mock.patch.object(amazon_edge, 'edge_vivo', return_value=True), \
+        with mock.patch.object(amazon_edge, 'estado_edge', return_value='vivo'), \
                 mock.patch.object(amazon_edge, 'cerrar_perfil_colgado') as cerrar:
             amazon_edge.lanzar_edge()
         cerrar.assert_not_called()
+
+    def test_ocupado_que_vuelve_a_contestar_no_se_mata(self):
+        """23/12: con 4 pestañas cargando /json/version tardaba >10 s y el Edge se mataba y salía en primer plano."""
+        import amazon_edge
+        with mock.patch.object(amazon_edge, 'estado_edge', side_effect=['ocupado', 'ocupado', 'vivo']), \
+                mock.patch.object(amazon_edge, 'cerrar_perfil_colgado') as cerrar, \
+                mock.patch.object(amazon_edge.subprocess, 'Popen') as popen, \
+                mock.patch.object(amazon_edge.time, 'sleep'):
+            amazon_edge.lanzar_edge()
+        cerrar.assert_not_called()
+        popen.assert_not_called()
+
+    def test_ocupado_mas_alla_del_plazo_es_cuelgue(self):
+        import amazon_edge
+        reloj = iter(range(0, 10000, 30))
+        with mock.patch.object(amazon_edge, 'estado_edge', return_value='ocupado'), \
+                mock.patch.object(amazon_edge, 'edge_vivo', return_value=True), \
+                mock.patch.object(amazon_edge, 'marcar_blancas_de_arranque'), \
+                mock.patch.object(amazon_edge, 'cerrar_perfil_colgado') as cerrar, \
+                mock.patch.object(amazon_edge.subprocess, 'Popen') as popen, \
+                mock.patch.object(amazon_edge.time, 'time', side_effect=lambda: next(reloj)), \
+                mock.patch.object(amazon_edge.time, 'sleep'):
+            amazon_edge.lanzar_edge()
+        cerrar.assert_called_once()
+        popen.assert_called_once()
+
+    def test_estado_distingue_ocupado_de_apagado(self):
+        import socket
+        from urllib.error import URLError
+        import amazon_edge
+        casos = [(socket.timeout('t'), 'ocupado'), (URLError(socket.timeout('t')), 'ocupado'),
+                 (URLError(ConnectionRefusedError()), 'apagado'), (ConnectionRefusedError(), 'apagado')]
+        for exc, esperado in casos:
+            with mock.patch.object(amazon_edge, '_json', side_effect=exc):
+                self.assertEqual(amazon_edge.estado_edge(), esperado, repr(exc))
+        with mock.patch.object(amazon_edge, '_json', return_value={}):
+            self.assertEqual(amazon_edge.estado_edge(), 'vivo')
+
+    def test_lanza_sin_aviso_de_restaurar_y_con_las_opciones_del_que_lo_usa(self):
+        import amazon_edge
+        with mock.patch.object(amazon_edge, 'EXTRA_FLAGS', ['--mute-audio']):
+            args = amazon_edge.argumentos_edge()
+        for opcion in ('--hide-crash-restore-bubble', '--disable-session-crashed-bubble', '--start-minimized',
+                       '--mute-audio'):
+            self.assertIn(opcion, args)
+        self.assertEqual(args[-1], 'about:blank')
 
     def test_el_filtro_toma_el_perfil_exacto_con_o_sin_comillas(self):
         import re

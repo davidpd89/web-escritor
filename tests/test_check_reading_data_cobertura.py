@@ -19,6 +19,9 @@ spec.loader.exec_module(puerta)
 
 # Recorren libros de fixtures o de un repo temporal, no el catálogo publicado: un fallo es de código, no de un libro.
 CODIGO = {
+    # Libros sintéticos con la forma de una ficha real (solo copian su estructura): contrato de las páginas de saga.
+    'test_paginas_saga.PaginasSagaTest.test_fewer_than_three_entries_has_no_page_link_or_sitemap',
+    'test_paginas_saga.PaginasSagaTest.test_every_edition_links_to_its_saga',
     # Libro sintético con una fila de listado de prueba: comprueba que el listado llega al catálogo y al mercado.
     'test_amazon_listados_aplicar.PublicacionTest.test_el_listado_llega_al_catalogo_y_al_mercado_sin_registro_de_ficha',
     # Libros sintéticos a, b, c… con opiniones de prueba: comprueba cómo se leen las temporadas de la ficha.

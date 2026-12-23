@@ -12,11 +12,12 @@ Uso suelto: python scripts/amazon_edge.py https://www.amazon.es/dp/8427248423
 import json
 import os
 import random
+import socket
 import subprocess
 import sys
 import time
 from pathlib import Path
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from urllib.request import urlopen
 
 PUERTO = int(os.environ.get('AMAZON_EDGE_PUERTO', '9275'))
@@ -24,7 +25,13 @@ PERFIL = Path(os.environ.get('AMAZON_EDGE_PERFIL', Path(os.environ.get('LOCALAPP
 EDGE = os.environ.get('AMAZON_EDGE_EXE', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe')
 EXTRACTOR = Path(__file__).with_name('amazon_edge_extraer.js')
 CARGA_S = 45          # tope de espera a que la ficha termine de cargar
-ARRANQUE_S = 30       # tope de espera a que un Edge recién lanzado abra su puerto
+ARRANQUE_S = 40       # tope de espera a que un Edge recién lanzado abra su puerto
+OCUPADO_S = 90        # un Edge que escucha y no contesta se espera tanto antes de tratarlo como colgado
+SW_SHOWMINNOACTIVE = 7
+EXTRA_FLAGS = []      # opciones propias de quien reutiliza el lanzador (el barrido quita imágenes, GPU...)
+BLANCA_S = 30         # una pestaña about:blank ajena que lleva tanto en blanco sobra
+_PROPIAS = set()      # ids de pestañas de Lectores vivos de este proceso
+_BLANCAS_VISTAS = {}  # id de pestaña about:blank -> primera vez que se vio (time.time())
 
 
 def _json(path, method='GET'):
@@ -68,22 +75,143 @@ def cerrar_perfil_colgado():
         pass
 
 
+def estado_edge():
+    """'vivo', 'ocupado' (algo escucha pero no contesta a tiempo) o 'apagado' (nadie escucha en el puerto)."""
+    try:
+        _json('/json/version')
+        return 'vivo'
+    except (socket.timeout, TimeoutError):
+        return 'ocupado'
+    except URLError as exc:
+        return 'ocupado' if isinstance(exc.reason, (socket.timeout, TimeoutError)) else 'apagado'
+    except (OSError, ValueError):
+        return 'apagado'
+
+
+def argumentos_edge():
+    """Línea de órdenes del Edge de PUERTO/PERFIL: minimizado, sin aviso de «restaurar páginas» y con EXTRA_FLAGS."""
+    return [EDGE, f'--remote-debugging-port={PUERTO}', f'--user-data-dir={PERFIL}', '--no-first-run',
+            '--no-default-browser-check', '--disable-extensions', '--hide-crash-restore-bubble',
+            '--disable-session-crashed-bubble', '--start-minimized', '--window-size=1366,900',
+            *EXTRA_FLAGS, 'about:blank']
+
+
+def _arranque_sin_foco():
+    """STARTUPINFO que abre la primera ventana minimizada y SIN activarla: no roba el foco a quien esté escribiendo."""
+    if os.name != 'nt':
+        return None
+    info = subprocess.STARTUPINFO()
+    info.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+    info.wShowWindow = SW_SHOWMINNOACTIVE
+    return info
+
+
 def lanzar_edge():
-    """Levanta el Edge lector con su perfil si no está ya escuchando en el puerto."""
-    if edge_vivo():
+    """Levanta el Edge de PUERTO/PERFIL si no está, sin matar uno que solo está ocupado.
+
+    23/12: con 4 pestañas cargando, /json/version tardaba más de 10 s; edge_vivo() lo daba por muerto,
+    cerrar_perfil_colgado() lo mataba y el Edge nuevo salía en primer plano con el aviso «se cerró de forma inesperada»
+    (08:26 y 10:27). Ahora un puerto que escucha y no contesta se espera hasta OCUPADO_S; solo entonces es un cuelgue.
+    """
+    estado = estado_edge()
+    limite = time.time() + OCUPADO_S
+    while estado == 'ocupado' and time.time() < limite:
+        time.sleep(3)
+        estado = estado_edge()
+    if estado == 'vivo':
         return
     cerrar_perfil_colgado()
     PERFIL.mkdir(parents=True, exist_ok=True)
     flags = getattr(subprocess, 'DETACHED_PROCESS', 0) | getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0)
-    subprocess.Popen([EDGE, f'--remote-debugging-port={PUERTO}', f'--user-data-dir={PERFIL}', '--no-first-run',
-                      '--disable-extensions', '--window-size=1366,900', 'about:blank'],
-                     creationflags=flags, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    subprocess.Popen(argumentos_edge(), creationflags=flags, startupinfo=_arranque_sin_foco(),
+                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     limite = time.time() + ARRANQUE_S
     while time.time() < limite:
         if edge_vivo():
+            marcar_blancas_de_arranque()
             return
         time.sleep(1)
-    raise OSError(f'El Edge lector no abrió el puerto {PUERTO}')
+    raise OSError(f'Edge {PUERTO} sin puerto')
+
+
+def marcar_blancas_de_arranque():
+    """La about:blank con la que arranca Edge no la usa nadie: limpiar_blancas la cerrará sin esperar BLANCA_S."""
+    try:
+        for t in _json('/json/list'):
+            if t.get('type') == 'page' and t.get('url') == 'about:blank' and t.get('id') not in _PROPIAS:
+                _BLANCAS_VISTAS[t['id']] = 0.0
+    except (OSError, ValueError):
+        pass
+
+
+def crear_pestana_fondo():
+    """Pestaña nueva sin activar la ventana (23/12: /json/new la activaba y restauraba, y Edge saltaba al primer plano).
+
+    CDP de navegador Target.createTarget con background=true; la URL ws de la pestaña sale de /json/list por targetId.
+    Si algo falla, cae a /json/new como antes.
+    """
+    import websocket
+    try:
+        ws_nav = websocket.create_connection(_json('/json/version')['webSocketDebuggerUrl'], timeout=10,
+                                             suppress_origin=True)
+        try:
+            ws_nav.send(json.dumps({'id': 1, 'method': 'Target.createTarget',
+                                    'params': {'url': 'about:blank', 'background': True}}))
+            for _ in range(50):
+                msg = json.loads(ws_nav.recv())
+                if msg.get('id') == 1:
+                    if 'error' in msg:
+                        raise OSError(str(msg['error']))
+                    tid = msg['result']['targetId']
+                    break
+            else:
+                raise OSError('createTarget sin respuesta')
+        finally:
+            ws_nav.close()
+        for t in _json('/json/list'):
+            if t.get('id') == tid and t.get('webSocketDebuggerUrl'):
+                return t
+        raise OSError('pestaña creada no listada')
+    except Exception:  # noqa: BLE001 - cualquier fallo: método antiguo
+        return _json('/json/new?about:blank', method='PUT')
+
+
+def minimizar(lector):
+    """Minimiza la ventana de la pestaña (no pinta, no molesta); si no se puede, se ignora."""
+    try:
+        w = lector.send('Browser.getWindowForTarget') or {}
+        if w.get('windowId'):
+            lector.send('Browser.setWindowBounds', {'windowId': w['windowId'], 'bounds': {'windowState': 'minimized'}})
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def limpiar_blancas(ahora=None):
+    """Cierra las pestañas about:blank ajenas a todo Lector vivo que llevan en blanco más de BLANCA_S.
+
+    Nunca toca pestañas con otra URL (amazon incluida) ni las propias. Devuelve los ids cerrados.
+    """
+    ahora = time.time() if ahora is None else ahora
+    cerradas = []
+    try:
+        pestanas = _json('/json/list')
+    except (OSError, ValueError):
+        return cerradas
+    blancas = {t['id'] for t in pestanas
+               if t.get('type') == 'page' and t.get('url') == 'about:blank' and t.get('id') not in _PROPIAS}
+    for tid in list(_BLANCAS_VISTAS):
+        if tid not in blancas:
+            del _BLANCAS_VISTAS[tid]
+    for tid in blancas:
+        desde = _BLANCAS_VISTAS.setdefault(tid, ahora)
+        if ahora - desde > BLANCA_S:
+            try:
+                _json(f'/json/close/{tid}')
+            except (OSError, ValueError):  # /json/close responde texto plano, no JSON
+                pass
+            _BLANCAS_VISTAS.pop(tid, None)
+            cerradas.append(tid)
+    return cerradas
 
 
 class Lector:
@@ -109,9 +237,12 @@ class Lector:
         # Cualquier fallo al abrir sale como OSError y sin pestaña a medias: el turno lo cuenta como error y sigue.
         try:
             lanzar_edge()
-            self.tab = _json('/json/new?about:blank', method='PUT')
+            self.tab = crear_pestana_fondo()
+            _PROPIAS.add(self.tab['id'])
             self.ws = websocket.create_connection(self.tab['webSocketDebuggerUrl'], timeout=CARGA_S, suppress_origin=True)
             self.send('Page.enable')
+            minimizar(self)
+            limpiar_blancas()
         except OSError:
             self.cerrar()
             raise
@@ -124,6 +255,7 @@ class Lector:
             if self.ws:
                 self.ws.close()
             if self.tab:
+                _PROPIAS.discard(self.tab['id'])
                 _json(f"/json/close/{self.tab['id']}")
         except (OSError, ValueError):  # /json/close responde texto plano, no JSON
             pass
@@ -152,27 +284,26 @@ class Lector:
         self.send('Input.dispatchMouseEvent', {'type': 'mouseMoved', 'x': x, 'y': y})
 
     def mirar(self):
-        """Lo que hace alguien al abrir una ficha: la mira un momento y mueve el ratón. Sin scroll: la ficha
-        recién cargada ya trae en el HTML los formatos, la edad, la serie, las categorías, la sinopsis, la biografía
-        y las reseñas (sondeo del 21/12/2026, docs/decisiones/0011-amazon-fuentes-edge.md)."""
-        time.sleep(random.uniform(1.5, 4.0))
+        """Un vistazo corto y un movimiento de ratón. Sin scroll: la ficha recién cargada ya trae en el HTML los
+        formatos, la edad, la serie, las categorías, la sinopsis, la biografía y las reseñas (sondeo del 21/12/2026,
+        docs/decisiones/0011-amazon-fuentes-edge.md). 23/12 (David): solo se abre y se copia; el captcha sigue
+        frenando con su espera creciente."""
+        time.sleep(random.uniform(0.2, 0.6))
         x, y = random.randint(300, 900), random.randint(200, 600)
-        for _ in range(random.randint(1, 3)):
-            nx, ny = random.randint(150, 1200), random.randint(120, 780)
-            for paso in range(1, 6):
-                self._raton(x + (nx - x) * paso // 5, y + (ny - y) * paso // 5)
-                time.sleep(random.uniform(0.02, 0.08))
-            x, y = nx, ny
-            time.sleep(random.uniform(0.3, 1.1))
+        nx, ny = random.randint(150, 1200), random.randint(120, 780)
+        for paso in range(1, 4):
+            self._raton(x + (nx - x) * paso // 3, y + (ny - y) * paso // 3)
+            time.sleep(random.uniform(0.02, 0.05))
 
     def cargar(self, url):
         self.send('Page.navigate', {'url': url})
         limite = time.time() + CARGA_S
-        time.sleep(1.5)
+        time.sleep(0.4)
+        # 23/12: el HTML ya está entero en `interactive`; esperar a `complete` era esperar imágenes y anuncios.
         while time.time() < limite:
-            if self.evaluar('document.readyState') == 'complete':
+            if self.evaluar('document.readyState') in ('interactive', 'complete'):
                 return
-            time.sleep(0.5)
+            time.sleep(0.25)
 
     def fetch(self, url):
         """HTML de la ficha con el bloque `edge-extract` incrustado. HTTPError 404 si Amazon dice que no existe."""

@@ -1,37 +1,11 @@
 name: Global discoverability closure QA
 
 on:
-  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  push:
-    branches: [main]
-    paths:
-      - 'mapa-del-sitio/**'
-      - '404.html'
-      - 'assets/v1-shell.css'
-      - 'assets/v1-shell.js'
-      - 'data/content-registry.json'
-      - 'data/navigation.json'
-      - 'data/ux-feature-retention.json'
-      - 'data/surprise-content.json'
-      - 'sitemap.xml'
-      - 'sitemap-*.xml'
-      - 'robots.txt'
-      - 'llms.txt'
-      - 'llms-full.txt'
-      - 'ai/**'
-      - 'humans.txt'
-      - 'manifest.json'
-      - 'service-worker.js'
-      - 'offline.html'
-      - 'scripts/build-sitemap.py'
-      - 'scripts/check-internal-graph.py'
-      - 'scripts/check-global-discoverability.py'
-      - 'scripts/build-public-dist.py'
-      - 'tests/test-pwa-api-bypass.mjs'
-      - 'tests/test-staging-publication-gate.py'
-      - 'qa/global-discoverability-browser.mjs'
-      - '.github/workflows/global-discoverability-closure-qa.yml'
+  # 23/12 (David): la QA pesada ya no corre en cada push a main (58 pushes/día); de noche y a mano.
   workflow_dispatch:
+
+  schedule:
+    - cron: '48 2 * * *'
 
 permissions:
   contents: read

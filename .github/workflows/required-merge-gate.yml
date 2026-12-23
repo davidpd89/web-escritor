@@ -9,6 +9,10 @@ on:
     # ready_for_review / converted_to_draft: ADR 0008 F2 (en borrador `construir` falla en su primer paso y no corre nada más).
     types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
   workflow_dispatch:
+  # 23/12 (David): la batería pesada (contratos, comprobaciones, evidencia, humo) corre de noche sobre main,
+  # no en cada PR. En la PR solo se construye y se valida el artefacto público.
+  schedule:
+    - cron: '0 1 * * *'
 
 permissions:
   contents: read
@@ -38,6 +42,7 @@ jobs:
       pull-requests: read
     outputs:
       catalogue_mode: ${{ steps.catalogo.outputs.catalogue_mode }}
+      hoy: ${{ steps.dia.outputs.hoy }}
     steps:
       # Estado VIVO de la PR, no el payload del evento: el push (draft=true) y `gh pr ready` van en el mismo grupo de
       # concurrency, la ejecución del push cancela la de ready_for_review y su payload ya estaba viejo (#2412, 17/12).
@@ -126,10 +131,21 @@ jobs:
         with:
           node-version: '22'
 
+      # Día de Madrid fijado una vez (23/12): la huella de la caché lleva el día y, si la puerta cruza medianoche,
+      # cada trozo calculaba otra clave, fallaba la caché de `construir` y reconstruía el sitio entero (4 × 12 min,
+      # run 51192023806). Los jobs de abajo materializan con este mismo día.
+      - name: Día del catálogo
+        id: dia
+        env:
+          EVENTO_EN: ${{ github.event.pull_request.updated_at }}
+        run: echo "hoy=$(python3 scripts/dia_catalogo_ci.py)" >> "$GITHUB_OUTPUT"
+
       - name: Materializar generados
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ steps.dia.outputs.hoy }}
 
   # Los contratos Python en jobs propios y en paralelo (04/12): en serie dentro de la puerta sumaban 38 + 51 min y,
   # con los ~25 del resto, la puerta tardaba ~115 min (run 47311448638). Así tarda lo que el más lento.
@@ -142,6 +158,7 @@ jobs:
   contratos-1:
     name: Contratos Python (1/3)
     needs: construir
+    if: ${{ github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     timeout-minutes: 130
     steps:
@@ -178,6 +195,8 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       - name: Orden de los contratos (el mismo en los tres trozos)
         uses: actions/download-artifact@v8
@@ -196,6 +215,7 @@ jobs:
   contratos-2:
     name: Contratos Python (2/3)
     needs: construir
+    if: ${{ github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     timeout-minutes: 130
     steps:
@@ -232,6 +252,8 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       - name: Orden de los contratos (el mismo en los tres trozos)
         uses: actions/download-artifact@v8
@@ -248,6 +270,7 @@ jobs:
   contratos-3:
     name: Contratos Python (3/3)
     needs: construir
+    if: ${{ github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     timeout-minutes: 130
     steps:
@@ -284,6 +307,8 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       - name: Orden de los contratos (el mismo en los tres trozos)
         uses: actions/download-artifact@v8
@@ -302,6 +327,7 @@ jobs:
   comprobaciones:
     name: Comprobaciones del artefacto
     needs: construir
+    if: ${{ github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     # 30 se quedaba corto con cargas de ~170 libros: dos cancelaciones seguidas el 06/11.
     timeout-minutes: 190
@@ -361,6 +387,8 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       # 04/12: #1766 cambió reading-catalogue.css sin subir ?v=; solo lo vigilaba content-indexes, que no es
       # obligatorio, y entró con la puerta verde dejando en rojo cada PR posterior. Arreglo: gh workflow run
@@ -387,22 +415,20 @@ jobs:
         run: python tests/test-release-identity.py
 
       - name: Generate consolidated static release evidence
-        # En pull_request, sin los checks que content-index-check (obligatorio, todas las PR) ya ejecuta igual. Un
-        # lanzamiento manual no dispara content-index-check: ahí corre la lista completa, como postdeploy-deep-audit.
+        # En pull_request, sin los recorridos que content-index-check ejecuta igual tras fusionar (push a main y de noche,
+        # ADR 0009 desde el 23/12). Un lanzamiento manual corre la lista completa, como postdeploy-deep-audit.
         env:
           OMITIR: ${{ github.event_name == 'pull_request' && '--omitir-cubiertos' || '' }}
         # Parte 1 de 3: las partes 2 y 3 corren a la vez en el job «evidencia» (11 min en serie, 10/12).
         run: python scripts/release-readiness.py --output .ci/release-readiness.md --parte 1/3 $OMITIR
 
       - name: Verify generated site shell is current
-        if: github.event_name != 'pull_request'  # content-index-check (obligatorio) ya lo ejecuta igual en la PR
         run: python scripts/build-site-shell.py --check
 
       - name: Reject obsolete public contact email and obfuscated fragments
         run: python scripts/check-no-stale-contact-email.py --check
 
       - name: Verify public HTML safety invariants
-        if: github.event_name != 'pull_request'  # content-index-check (obligatorio) ya lo ejecuta igual en la PR
         run: python scripts/check-public-html-safety.py
 
       - name: Verify no public email exposure
@@ -412,14 +438,12 @@ jobs:
         run: python scripts/check-public-text-encoding.py
 
       - name: Verify sitemap is current
-        if: github.event_name != 'pull_request'  # content-index-check (obligatorio) ya lo ejecuta igual en la PR
         run: python scripts/build-sitemap.py --check
 
       - name: Verify public editorial facts projection is current
         run: python scripts/build-public-editorial-facts.py --check
 
       - name: Verify public breadcrumb hierarchy parity
-        if: github.event_name != 'pull_request'  # content-index-check (obligatorio) ya lo ejecuta igual en la PR
         run: python scripts/check-breadcrumb-parity.py
 
       - name: Verify assistant source-index parity
@@ -440,6 +464,7 @@ jobs:
   evidencia-2:
     name: Evidencia de publicación (2/3)
     needs: construir
+    if: ${{ github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -473,6 +498,8 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       - name: Generate consolidated static release evidence
         env:
@@ -492,6 +519,7 @@ jobs:
   evidencia-3:
     name: Evidencia de publicación (3/3)
     needs: construir
+    if: ${{ github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:
@@ -529,6 +557,8 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       - name: Generate consolidated static release evidence
         env:
@@ -590,12 +620,13 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       - name: Run public-artifact boundary regression tests
         run: python tests/test-public-artifact-contract.py
 
       - name: Verify generated staging publication policy
-        if: github.event_name != 'pull_request'  # content-index-check (obligatorio) ya lo ejecuta igual en la PR
         run: python scripts/build-public-dist.py --check-assetsignore
 
       - name: Build final public artifact
@@ -632,7 +663,7 @@ jobs:
   catalogo-humo:
     name: Humo del catálogo
     needs: construir
-    if: ${{ needs.construir.outputs.catalogue_mode == 'full' || needs.construir.outputs.catalogue_mode == 'data' }}
+    if: ${{ github.event_name != 'pull_request' && (needs.construir.outputs.catalogue_mode == 'full' || needs.construir.outputs.catalogue_mode == 'data') }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -664,6 +695,8 @@ jobs:
 
       - name: Materializar generados
         uses: ./.github/actions/materializar
+        env:
+          CATALOGO_HOY: ${{ needs.construir.outputs.hoy }}
 
       - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
 
@@ -742,15 +775,21 @@ jobs:
           EVIDENCIA_2: ${{ needs.evidencia-2.result }}
           EVIDENCIA_3: ${{ needs.evidencia-3.result }}
           ARTEFACTO: ${{ needs.public-artifact-contract.result }}
-        run: test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$EVIDENCIA_2" = success && test "$EVIDENCIA_3" = success && test "$ARTEFACTO" = success
+          EVENTO: ${{ github.event_name }}
+        run: |
+          test "$ARTEFACTO" = success
+          # En la PR lo pesado va saltado a propósito (corre de noche); fuera de la PR tiene que pasar.
+          if [ "$EVENTO" = pull_request ]; then exit 0; fi
+          test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$EVIDENCIA_2" = success && test "$EVIDENCIA_3" = success
 
       # Saltado solo si construir dijo none; fallido, cancelado o saltado con otro modo no da la puerta por buena.
       - name: Exigir el humo del catálogo cuando toca
         env:
           MODO: ${{ needs.construir.outputs.catalogue_mode }}
           HUMO: ${{ needs.catalogo-humo.result }}
+          EVENTO: ${{ github.event_name }}
         run: |
-          test "$MODO:$HUMO" = none:skipped || test "$MODO:$HUMO" = data:success || test "$MODO:$HUMO" = full:success || { echo "::error::Humo del catálogo: modo '$MODO' con resultado '$HUMO'"; exit 1; }
+          test "$EVENTO:$HUMO" = pull_request:skipped || test "$MODO:$HUMO" = none:skipped || test "$MODO:$HUMO" = data:success || test "$MODO:$HUMO" = full:success || { echo "::error::Humo del catálogo: modo '$MODO' con resultado '$HUMO'"; exit 1; }
 
   # ADR 0008 F1: con la puerta en verde la PR puede fusionarse, así que se avisa al controlador sin esperar al cron
   # (GitHub descarta los cron con Actions cargado). `workflow_run` está vetado sin `branches: [main]`, y con él el
