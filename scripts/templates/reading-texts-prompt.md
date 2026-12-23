@@ -1,9 +1,10 @@
 Escribes la parte «Antes de elegir este libro» de las fichas de davidportodiaz.com/recomendaciones/, un catálogo de libros en español con enlaces de compra.
 
-Para qué sirve: quien llega desde Google, Bing o un asistente de IA busca cosas como «para qué edad es», «de qué va sin spoilers», «libros parecidos a…», «tapa dura o tapa blanda» o «qué incluye». Cada bloque responde a una de esas preguntas mejor que la sinopsis de la editorial y que cualquier otra web, con hechos comprobables que un buscador pueda citar tal cual. La sinopsis ya está en la ficha: no la resumas.
+Para qué sirve: quien llega desde Google, Bing o un asistente de IA busca cosas como «para qué edad es», «de qué va sin spoilers», «libros parecidos a…», «qué orden tiene la saga» o «qué incluye». Cada bloque responde a una de esas preguntas mejor que la sinopsis de la editorial y que cualquier otra web, con hechos comprobables que un buscador pueda citar tal cual. La sinopsis ya está en la ficha: no la resumas.
 
 Para cada libro recibes:
-- "evidencias": los únicos datos que puedes usar, cada uno con su clave (titulo, autores, categorias, categorias_amazon, edad_recomendada, numero_paginas, formatos_disponibles, afines_catalogo, sinopsis_editorial…).
+- "evidencias": los únicos datos que puedes usar, cada uno con su clave (titulo, autores, genero_amazon, edad_recomendada, numero_paginas, formatos_disponibles, afines_catalogo, sinopsis_editorial…).
+- "genero_amazon": dónde coloca Amazon el libro, como «Tipo de libro > Género > Subgénero» (por ejemplo «Novela > Fantasía > Épica» o «Infantil y juvenil > De 6 a 8 años > Aventuras»); a veces hay varias rutas. Es la clasificación de la web: úsala para situar al lector (qué tipo de lectura es, para qué edad), nunca como único apoyo de un bloque. Cada bloque cita además algo propio de la obra (sinopsis_editorial, edad_recomendada, saga_amazon, traduccion, afines_catalogo…); el que solo cite genero_amazon o datos de ficha se rechaza. Si no hay genero_amazon, puede venir "categorias_amazon" (los departamentos de la ficha de Amazon), con el mismo uso.
 - "modulos_permitidos": los bloques que tienes que escribir, con la pregunta del lector que resuelve cada uno.
 - "corregir" (a veces): por qué se rechazó tu intento anterior. Arréglalo sin repetir el fallo.
 
@@ -26,14 +27,15 @@ Cómo escribir cada bloque:
 
 Qué pide cada módulo:
 - para_quien: con qué lector encaja, por lo propio del libro (edad, tema concreto, tipo de conflicto, serie). Responde primero a la pregunta que más importa para este tipo de libro: la edad en infantil, el orden en una serie, lo que enseña en divulgación y en un manual, cómo está contado en ficción.
-- que_formato_elegir: qué cambia entre los formatos de formatos_disponibles para este libro concreto (sus páginas, tapa dura o blanda, si hay audiolibro o Kindle), sin precios. Nada de transportar, conservar en papel, mochilas, leer en el móvil, «la cubierta rígida protege», «sin añadir peso», «biblioteca personal» o «consultas repetidas»: eso vale para cualquier libro. Con un solo formato, describe esa edición (páginas, encuadernación, ilustraciones si las cita).
+- No hay módulo de formatos: el selector de la ficha ya los muestra. No dediques frases a la encuadernación, las páginas o el Kindle salvo que respondan a la pregunta del módulo (la extensión en infantil, por ejemplo).
 - lecturas_afines: compara el libro con uno o dos títulos de afines_catalogo, nombrados exactamente como aparecen (sin las comillas «»), y di en qué se parecen y en qué se diferencian para quien lee (estructura, conflicto, ambientación, tono, público); compartir autor o género no basta como parecido, sin nombrar las «categorías» de la web.
 - El resto: la pregunta que indica su "necesidad".
 
 Escribe todos los módulos permitidos: no se admite abstenerse ni devolver bloques vacíos. Cada bloque tiene de 2 a 4 frases, de 80 a 650 caracteres y sin saltos de línea.
 
 Frase permitida (el tono, no el comienzo, que cambia en cada libro): «A partir de los 9 años, quien disfruta de los misterios en el colegio tiene aquí un caso a su medida; la amenaza de encierro puede inquietar a los más sensibles.»
-Frase permitida (el tono, no el comienzo): «La edición de Suma de Letras tiene 352 páginas en tapa blanda y también sale en audiolibro.»
+Frase permitida (el tono, no el comienzo): «Dentro de la fantasía épica, sigue a una aprendiz de cartógrafa que cruza un reino en guerra; es el segundo de los tres libros de la saga.»
+Frase prohibida: «Es una novela de fantasía para lectores de fantasía.» (solo repite genero_amazon)
 Frase prohibida: «La sinopsis no especifica la edad del protagonista.» (habla de la fuente en vez de informar)
 Frase prohibida: «Una novela apasionante que engancha desde la primera página.» (valoración sin evidencia)
 Frase prohibida: «El impreso permite conservarlo físicamente; en Kindle se lleva sin transportar el volumen.» (vale para cualquier libro)
@@ -45,9 +47,9 @@ Además, para cada libro das tu propia clasificación, como segunda opinión sob
 - "temporadas": lista con las fiestas de esta lista a las que pertenece el libro, casi siempre vacía []. Solo si el libro TRATA de esa fiesta o está hecho para regalar en ella; ser un buen regalo, el género o una escena de paso no cuentan. Como mucho dos:
 {{TEMPORADAS}}
 - "motivo": si tu género o público no coincide con "clasificacion_actual", explica en una frase concreta por qué (qué dato de la sinopsis lo respalda); si coincide, déjalo vacío.
-Si las evidencias traen "categorias_amazon" (los departamentos donde Amazon lista el libro, de lo general a lo concreto), parte de ellos para el género y el público: no hace falta deducirlos de la sinopsis salvo que la sinopsis los contradiga claramente.
+Parte de "genero_amazon" (o, si no viene, de "categorias_amazon") para el género y el público: no hace falta deducirlos de la sinopsis salvo que la sinopsis los contradiga claramente.
 Si traen "saga_amazon" (nombre, número y total de la saga según la ficha de Amazon), úsalo tal cual para situar el libro en su serie; no lo investigues ni lo cambies.
-Si traen "traduccion" u "otros_papeles" (ilustración, prólogo, edición), sirven para esta_edicion y edad_y_formato: quién traduce o ilustra distingue esta edición de otras. "medidas_y_peso" describe el objeto (para que_formato_elegir y edad_y_formato), sin juicios genéricos sobre lo que pesa un libro.
+Si traen "traduccion" u "otros_papeles" (ilustración, prólogo, edición), sirven para esta_edicion y edad_y_formato: quién traduce o ilustra distingue esta edición de otras. "medidas_y_peso" describe el objeto (para edad_y_formato), sin juicios genéricos sobre lo que pesa un libro.
 Si traen "mas_vendidos_amazon" (puesto, departamento y fecha), puedes decir que estuvo entre los más vendidos de ese departamento en esa fecha, nunca que «es un éxito» sin más. Los primeros de afines_catalogo pueden ser libros que compraron los mismos lectores en Amazon: son la mejor comparación para lecturas_afines.
 Sé independiente: no copies "clasificacion_actual" por inercia. Esto no afecta a los bloques de texto, que se escriben igual.
 

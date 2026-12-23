@@ -164,12 +164,14 @@ INTERACTIVE = re.compile(r'solapa|rueda|cartón|pegatina|texturas|pop-up|despleg
 CONTENTS = re.compile(r'recetas|ejercicios|índice|secciones|apartados|capítulos|pasos|técnicas|menús|planes', re.I)
 ALL = {'narrativa', 'no_ficcion', 'practico', 'infantil', 'residual'}
 MODULES = {  # módulo: (familias, necesidad del lector, condición sobre las evidencias)
+    # 23/12: antes pedía e['categorias'] (las de IA), que tenía casi todo libro; con el árbol de Amazon un libro sin
+    # ruta sigue teniendo su módulo propio (el contrato de calidad exige que cite algo más que la clasificación).
     'para_quien': (ALL, 'saber en dos frases si encaja con lo que busca y con quién no encaja',
-                   lambda e: e['categorias']),
+                   lambda e: True),
     'edad_y_sensibilidad': ({'narrativa'}, 'saber si encaja por edad y contenido sensible',
                             lambda e: e.get('avisos_contenido') or e.get('edad_recomendada', 'Adultos') != 'Adultos'),
     'encaje_documentado': ({'narrativa'}, 'saber qué tipo de lectura propone según su género y premisa',
-                           lambda e: len(e['sinopsis_editorial']) >= 400 and e['categorias']),
+                           lambda e: len(e['sinopsis_editorial']) >= 400 and (e.get('genero_amazon') or e.get('categorias_amazon'))),
     'esta_edicion': ({'narrativa', 'no_ficcion', 'practico', 'infantil'}, 'distinguir esta edición de otras',
                      lambda e: EDITION.search(' '.join((e['sinopsis_editorial'], e.get('titulo', ''), e.get('edicion', ''))))),
     'temas_y_enfoque': ({'no_ficcion'}, 'saber qué cuestiones trata y desde qué enfoque',
@@ -185,6 +187,14 @@ MODULES = {  # módulo: (familias, necesidad del lector, condición sobre las ev
     'lecturas_afines': (ALL, 'saber con qué otros libros de este catálogo se compara y en qué se diferencia',
                         lambda e: e.get('afines_catalogo')),
 }
+# 23/12 (tarea del jefe, .ci/textos-fichas-rehacer-2026-12-23.md): «que_formato_elegir» ya no se pide. Rellenaba con
+# obviedades (28.045 bloques, 6 % casi idénticos entre libros: «X edita Y en tapa blanda. Son 108 páginas») y el
+# selector de formatos de la ficha ya lo dice (reading_evidence: siempre «suppress»). Lo ya guardado NO se retira aquí:
+# la retirada va por fases con grupo de control (seo_grupos.FASE, D4 tarea 2); se sigue aceptando como legado.
+RETIRED_MODULES = {'que_formato_elegir'}
+# Evidencias que solo dicen qué es el libro (ficha o clasificación de Amazon). Un bloque nuevo que solo cite esto es
+# intercambiable: el contrato de calidad (validate_text) le exige al menos una evidencia propia de la obra.
+LABEL_EVIDENCE = {'genero_amazon', 'categorias_amazon', 'formatos_disponibles'}
 FORMAT_LABELS = {'tapa-dura': 'Tapa dura', 'tapa-blanda': 'Tapa blanda', 'bolsillo': 'Bolsillo', 'ebook': 'Kindle', 'audiolibro': 'Audiolibro'}
 BASIC = {'titulo', 'autores', 'editorial', 'edicion', 'fecha_publicacion', 'numero_paginas', 'formato_edicion', 'idioma', 'isbn13'}
 
@@ -263,10 +273,16 @@ def payload(data, b):
     fields = ('titulo', 'autores', 'editorial', 'edicion', 'fecha_publicacion', 'numero_paginas', 'edad_recomendada', 'formato_edicion',
               'idioma', 'isbn13', 'avisos_contenido')
     evidence = {k: b[k] for k in fields if b.get(k)}
-    evidence['categorias'] = [c['nombre'] for c in cats if c['tipo'] in ('genero', 'tematica', 'epoca', 'edad')]
+    # 23/12 (#2686, #2728, ADR 0012): el modelo ve el tipo, el género y el subgénero de Amazon, los mismos que los
+    # filtros del catálogo, y no las categorías de IA. Sin ruta en el árbol quedan los departamentos de la ficha.
+    legacy = {'categorias': [c['nombre'] for c in cats if c['tipo'] in ('genero', 'tematica', 'epoca', 'edad')]}
+    if tree := genero_amazon(data, b):
+        evidence['genero_amazon'] = tree
     if b.get('categorias_amazon'):
-        # Los departamentos de la tienda: el modelo clasifica con ellos en vez de deducir el género de la sinopsis.
-        evidence['categorias_amazon'] = b['categorias_amazon']
+        if tree:
+            legacy['categorias_amazon'] = b['categorias_amazon']
+        else:
+            evidence['categorias_amazon'] = b['categorias_amazon']
     if b.get('saga_amazon'):
         evidence['saga_amazon'] = b['saga_amazon']  # la ficha de Amazon ya dice saga y número: no hay que investigarlo
     evidence['sinopsis_editorial'] = source_text(b)
@@ -280,12 +296,40 @@ def payload(data, b):
         # De qué va cada afín, no sus etiquetas: el modelo compara contenido y no el menú de la web.
         evidence['afines_catalogo'] = [f"«{x['titulo']}», de {', '.join(x['autores'])}: {gist(x)}" for x, _ in affines]
     fam = family({c['id'] for c in cats}, evidence['sinopsis_editorial'])
+    ok_modules = [(m, need) for m, (fams, need, ok) in MODULES.items() if fam in fams and ok({**legacy, **evidence})]
     modules = [{'modulo': m, 'titulo': catalogue.MODULE_TITLES[m], 'necesidad': need}
-               for m, (fams, need, ok) in MODULES.items() if fam in fams and ok(evidence)]
+               for m, need in ok_modules if m not in RETIRED_MODULES]
     return {'id': b['id'], 'familia': fam, 'modulos_permitidos': modules, 'evidencias': evidence,
             'clasificacion_actual': {'generos': [c['nombre'] for c in cats if c['tipo'] == 'genero'],
                                      'publico': audience({c['id'] for c in cats}) or 'sin indicar'},
-            'afines_ids': {x['titulo']: x['id'] for x, _ in affines}}
+            'afines_ids': {x['titulo']: x['id'] for x, _ in affines},
+            # Lo que aún citan los textos ya publicados: valid_blocks no los retira, el prompt y el hash no lo ven.
+            'legado': {'modulos': [m for m, _ in ok_modules if m in RETIRED_MODULES], 'evidencias': legacy}}
+
+
+_RUTAS_DE = {'data': None}
+MAX_GENERO_AMAZON = 4
+
+
+def genero_amazon(data, b):
+    """«Tipo > Género > Subgénero» de cada ruta de Amazon del libro (data/reading-amazon-rutas.json, el árbol de los
+    filtros del catálogo, con el tramo de edad en infantil y juvenil), sin repetir y como mucho MAX_GENERO_AMAZON."""
+    if _RUTAS_DE['data'] is not data:  # el tramo de edad depende de la edad recomendada de cada libro del catálogo
+        catalogue.set_route_ages(data.get('libros', ()))
+        _RUTAS_DE['data'] = data
+    rutas = catalogue.amazon_routes()
+    if not rutas:
+        return []
+    names = {k: dict(v) for k, v in rutas['names'].items()}
+    out = []
+    for i in rutas['books'].get(b['id'], []):
+        v = rutas['values'][i]
+        partes = [names['grande'].get(s) for s in v.get('grande', [])[:1]] + [names['tipo'].get(s) for s in v.get('tipo', [])[:1]]
+        partes += [names['gen'].get(s) for s in v.get('gen', [])[:1]]
+        texto = ' > '.join(p for p in partes if p)
+        if texto and texto not in out and not any(o.startswith(texto + ' > ') for o in out):
+            out = [o for o in out if not texto.startswith(o + ' > ')] + [texto]
+    return out[:MAX_GENERO_AMAZON]
 
 
 # Lo que la ficha de Amazon añadió el 22/12 (docs/amazon-campos.md §8.0). No entra en el hash de fuentes: llega poco a
@@ -576,8 +620,12 @@ def source_hash(p):
     """Cambia si cambian los datos que sostienen el texto o el contrato; no por precios ni por los libros afines,
     que crecen con el catálogo (el constructor oculta la comparación si un afín deja de estar publicado), ni por los
     departamentos de Amazon, que sostienen la clasificación y llegan poco a poco con los listados."""
-    stable = {**p, 'evidencias': {k: v for k, v in p['evidencias'].items() if k not in ('afines_catalogo', 'categorias_amazon', 'saga_amazon', *AMAZON_EVIDENCE)},
-              'afines_ids': None,
+    # El árbol de Amazon (genero_amazon) tampoco entra: las rutas aprendidas cambian con cada barrido y reescribir el
+    # catálogo por eso no aporta. El cambio del 23/12 (fuera «categorias» y «que_formato_elegir») sí cambia el hash una
+    # vez: todos los libros vuelven a la cola para rehacerse con la entrada nueva.
+    stable = {**p, 'evidencias': {k: v for k, v in p['evidencias'].items()
+                                  if k not in ('afines_catalogo', 'categorias_amazon', 'genero_amazon', 'saga_amazon', *AMAZON_EVIDENCE)},
+              'afines_ids': None, 'legado': None,
               'clasificacion_actual': None,  # la segunda opinión no invalida un texto ya escrito
               'modulos_permitidos': [m['modulo'] for m in p['modulos_permitidos'] if m['modulo'] != 'lecturas_afines'], 'version': VERSION}
     return hashlib.sha256(json.dumps(stable, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
@@ -682,7 +730,7 @@ def saved_summary(path, p, h):
     if not saved:
         return None
     stale = [f"{x.get('modulo')}: " + '; '.join(errors)
-             for x in map(cleaned, saved.get('bloques', [])) if (errors := validate_block(p, x))]
+             for x in map(cleaned, saved.get('bloques', [])) if (errors := validate_block(p, x, legado=True))]
     return {'fuente_hash': saved.get('fuente_hash'), 'version': saved.get('version'),
             'descartados': bool(saved.get('descartados')), 'stale': stale, 'h': h}
 
@@ -840,7 +888,7 @@ def build_prompt(payloads, state=None):
     state = state or {}
     books = []
     for p in payloads:
-        row = {k: v for k, v in p.items() if k != 'afines_ids'}
+        row = {k: v for k, v in p.items() if k not in ('afines_ids', 'legado')}
         entry = state.get(p['id'], {})
         if entry.get('errores') and entry.get('hash') == source_hash(p):
             row['corregir'] = entry['errores']
@@ -877,14 +925,22 @@ def as_text(value):
     return ' '.join(map(str, value)) if isinstance(value, list) else str(value)
 
 
-def validate_block(p, x):
-    """Errores de un bloque; las cifras y los nombres tienen que estar en las evidencias que el propio bloque cita."""
-    if not isinstance(x, dict) or x.get('modulo') not in {m['modulo'] for m in p['modulos_permitidos']}:
+def validate_block(p, x, legado=False):
+    """Errores de un bloque; las cifras y los nombres tienen que estar en las evidencias que el propio bloque cita.
+
+    Con `legado` (lo ya guardado: valid_blocks, saved_summary) valen también los módulos retirados y las evidencias
+    de antes del 23/12 («categorias» de IA): endurecer la entrada no retira de golpe lo publicado."""
+    allowed = {m['modulo'] for m in p['modulos_permitidos']}
+    evidence = p['evidencias']
+    if legado and p.get('legado'):
+        allowed |= set(p['legado'].get('modulos', ()))
+        evidence = {**p['legado'].get('evidencias', {}), **evidence}
+    if not isinstance(x, dict) or x.get('modulo') not in allowed:
         return ['módulo no permitido']
     text, keys = x.get('texto'), x.get('evidencias')
     if not isinstance(text, str) or not 80 <= len(text.strip()) <= 650 or '\n' in text.strip():
         return ['texto: entre 80 y 650 caracteres, sin saltos de línea']
-    if not isinstance(keys, list) or not keys or any(k not in p['evidencias'] for k in keys):
+    if not isinstance(keys, list) or not keys or any(k not in evidence for k in keys):
         return ['evidencias inexistentes']
     if tildes.clean_generated(text) != text:
         return ['marcado del chat o nombres internos de los datos: escribe para el lector, sin claves como formatos_disponibles']
@@ -902,13 +958,13 @@ def validate_block(p, x):
         errors.append('nombra las categorías del catálogo: explica el parecido para el lector (tema, tono, público, autoría)')
     if x['modulo'] == 'lecturas_afines' and not linked(p, text):
         errors.append('no nombra ningún título de afines_catalogo')
-    cited = ' '.join(as_text(p['evidencias'][k]) for k in keys)
+    cited = ' '.join(as_text(evidence[k]) for k in keys)
     if x['modulo'] == 'lecturas_afines':  # nombrar un afín trae su título y su autoría aunque no cite afines_catalogo
-        cited += ' ' + as_text(p['evidencias'].get('afines_catalogo', []))
-    own = p['evidencias'].get('titulo', '') + ' ' + as_text(p['evidencias'].get('autores', ''))
-    source = p['evidencias']['sinopsis_editorial']
+        cited += ' ' + as_text(evidence.get('afines_catalogo', []))
+    own = evidence.get('titulo', '') + ' ' + as_text(evidence.get('autores', ''))
+    source = evidence['sinopsis_editorial']
     # Los títulos de los afines también son nombres: una saga cuya sinopsis cita el otro volumen no es copia.
-    names = [p['evidencias'].get('titulo', ''), *p['evidencias'].get('autores', []),
+    names = [evidence.get('titulo', ''), *evidence.get('autores', []),
              *(f for t in (p.get('afines_ids') or {}) for f in title_forms(t))]
     if ngrams(text, names=names) & ngrams(source, names=names):
         errors.append(f'copia {COPY_WORDS} palabras seguidas de la sinopsis')
@@ -943,7 +999,7 @@ def cleaned(x):
 
 def valid_blocks(p, blocks):
     """Bloques guardados que siguen pasando el validador vigente: endurecerlo retira lo que ya no cumple."""
-    return [x for x in map(cleaned, blocks or []) if not validate_block(p, x)]
+    return [x for x in map(cleaned, blocks or []) if not validate_block(p, x, legado=True)]
 
 
 def title_forms(title):
@@ -1000,6 +1056,11 @@ def validate_text(p, t):
         if not problems and (inferida := inferencia(sin_titulos(p, x['texto']))):
             problems = [f'{inferida[0]}: «{inferida[1]}» deduce del título o del formato, o atribuye opiniones o lecturas '
                         'sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío']
+        # Contrato de calidad (23/12): un bloque que solo se apoya en la ficha (título, páginas, formato) o en la
+        # clasificación de Amazon vale para cualquier libro del mismo género; tiene que citar algo propio de la obra.
+        if not problems and not set(x['evidencias']) - BASIC - LABEL_EVIDENCE:
+            problems = ['solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra '
+                        '(sinopsis_editorial, edad, saga, traducción o afines)']
         if not problems and x['modulo'] in {y['modulo'] for y in accepted}:
             problems = ['módulo repetido']
         mine = set(words(x['texto'])) if not problems else set()
