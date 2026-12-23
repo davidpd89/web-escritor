@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import amazon_autores  # noqa: E402
 import reading_amazon_market as market  # noqa: E402
-from campos_ficha_amazon import CAMPOS_LIBRO_FICHA, campos_invalidos  # noqa: E402
+from campos_ficha_amazon import CAMPOS_LIBRO_FICHA, campos_invalidos, personas_jsonld  # noqa: E402
 
 spec = importlib.util.spec_from_file_location('reading_amazon_audit_ficha', ROOT / 'scripts/reading-amazon-audit.py')
 audit = importlib.util.module_from_spec(spec)
@@ -150,6 +150,45 @@ class ApplyFichaCompleta(unittest.TestCase):
         audit.apply_ficha_completa(b, registro({}), {'traductores': ['Nuevo'], 'fecha_publicacion': '2027-01-07'}, {})
         self.assertEqual((b['traductores'], b['fecha_publicacion']), (['Otra'], '2026-01-01'))
 
+    def test_traductor_e_ilustrador_con_fuente(self):
+        ficha = market.page_ficha(page(EXTRACTO))
+        self.assertEqual(ficha['ilustradores'], ['Ana Ilustra'])
+        b = self.libro(autores=['Freida McFadden'])
+        puestos = audit.apply_ficha(b, registro(ficha), {})
+        fuente = {'origen': 'amazon_ficha_firma', 'url': 'https://www.amazon.es/dp/8466390723', 'fecha': '2026-12-22'}
+        self.assertEqual((b['traductores_fuente'], b['ilustradores'], b['ilustradores_fuente']), (fuente, ['Ana Ilustra'], fuente))
+        self.assertEqual(b['otros_papeles'], [{'nombre': 'Ana Ilustra', 'papel': 'Ilustrador'}])  # la ficha visible no cambia
+        self.assertTrue({'traductores', 'ilustradores'} <= set(puestos))
+        self.assertEqual(campos_invalidos(b), [])
+        self.assertEqual(personas_jsonld(b), {'translator': [{'@type': 'Person', 'name': 'Carlos Abreu Fetter'}],
+                                              'illustrator': [{'@type': 'Person', 'name': 'Ana Ilustra'}]})
+
+    def test_sin_papel_no_se_deduce(self):
+        datos = dict(EXTRACTO, firma=[{'nombre': 'Uno Autor', 'rol': '(Autor)'}, {'nombre': 'Dos Sin Papel'},
+                                      {'nombre': 'Tres Prologo', 'rol': '(Prólogo)'}])
+        b = self.libro()
+        audit.apply_ficha(b, registro(market.page_ficha(page(datos))), {})
+        for campo in ('traductores', 'traductores_fuente', 'ilustradores', 'ilustradores_fuente'):
+            self.assertNotIn(campo, b)
+        self.assertEqual(personas_jsonld(b), {})
+
+    def test_mismo_traductor_sin_fuente_la_recibe_y_otro_no_pisa(self):
+        b = self.libro(traductores=['Nuevo'])
+        audit.apply_ficha_completa(b, registro({}), {'traductores': ['Nuevo']}, {})
+        self.assertEqual(b['traductores_fuente']['url'], 'https://www.amazon.es/dp/8466390723')
+        c = self.libro(traductores=['Otra'])
+        audit.apply_ficha_completa(c, registro({}), {'traductores': ['Nuevo']}, {})
+        self.assertEqual((c['traductores'], 'traductores_fuente' in c), (['Otra'], False))
+
+    def test_jsonld_solo_con_fuente_y_sin_el_autor(self):
+        fuente = {'origen': 'amazon_ficha_firma', 'url': 'https://www.amazon.es/dp/B000000000', 'fecha': '2026-12-23'}
+        self.assertEqual(personas_jsonld({'autores': ['A'], 'traductores': ['T']}), {})
+        self.assertEqual(personas_jsonld({'autores': ['A'], 'traductores': ['T'], 'traductores_fuente': dict(fuente, url='http://x')}), {})
+        self.assertEqual(personas_jsonld({'autores': ['Ana  Uno'], 'ilustradores': ['ana uno', ' ', 'Ilu', 'Ilu'], 'ilustradores_fuente': fuente}),
+                         {'illustrator': [{'@type': 'Person', 'name': 'Ilu'}]})
+        self.assertEqual(campos_invalidos({'id': 'a', 'traductores_fuente': fuente}), ['traductores_fuente inválido'])
+        self.assertEqual(campos_invalidos({'id': 'a', 'ilustradores': ['I'], 'ilustradores_fuente': {'origen': 'inventado'}}), ['ilustradores_fuente inválido'])
+
     def test_indice_asin(self):
         libros = [{'id': 'a', 'estado': 'publicado', 'isbn13': '9788466390729',
                    'formatos_compra': [{'url': 'https://www.amazon.es/dp/B0KINDLE01?tag=x'}]},
@@ -208,6 +247,11 @@ class BuilderFicha(unittest.TestCase):
         self.assertTrue(set(CAMPOS_LIBRO_FICHA) <= builder.BOOK_FIELDS)
         self.assertEqual(campos_invalidos({'id': 'a', 'peso_g': 5, 'dimensiones_cm': [1, 2], 'tambien_vieron': ['a']}),
                          ['dimensiones_cm inválido', 'peso_g inválido', 'tambien_vieron inválido'])
+
+    def test_book_jsonld_lleva_las_personas_con_fuente(self):
+        src = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
+        self.assertIn("'author':[{'@type':'Person','name':name", src)
+        self.assertIn("for name in b['autores']],**personas_jsonld(b),", src)
 
     def test_filas_de_la_edicion(self):
         rows = dict(builder.amazon_edition_rows({

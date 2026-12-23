@@ -4,8 +4,10 @@ Usa datos y plantillas reales; sin peticiones HTTP.
 """
 import importlib.util
 import json
+import os
 import re
 import unittest
+from unittest import mock
 import warnings
 from datetime import date
 from pathlib import Path
@@ -88,6 +90,9 @@ if __name__ == "__main__":
 
 
 class CatalogueDealsAndFilters(unittest.TestCase):
+    # Libros sintéticos con fechas fijas: el día del despliegue (CATALOGO_HOY, fijado al importar el builder en la
+    # puerta) caducaría sus ofertas; se decide con la fecha de sus propios datos (#2710, 23/12).
+    @mock.patch.object(builder, 'HOY', None)
     def test_deals_feed_and_card_discounts(self):
         option = {'formato': 'tapa-blanda', 'url': 'https://www.amazon.es/dp/B000000001?tag=x', 'fuente_url': 'https://www.amazon.es/dp/B000000001',
                   'fecha_verificacion': '2026-11-04', 'precio_centimos': 1329, 'precio_referencia_centimos': 1899}
@@ -138,7 +143,10 @@ class CatalogueDealsAndFilters(unittest.TestCase):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         # Los mismos libros que pinta el catálogo (validate) y las mismas ofertas que caben en su tarjeta (card_offers).
         books = builder.validate(data, ROOT)
-        anchor = builder.data_anchor(books)
+        # El mismo día con el que se materializaron las páginas (CATALOGO_HOY, que la acción materializar deja en el
+        # entorno del job): con solo la fecha de los datos, una puerta tras las 00:00 antes de la carga contaba con el
+        # día anterior y 3 ofertas recién caducadas daban 6762 != 6765 (#2689, 23/12).
+        anchor = builder.dia_del_despliegue(None, os.environ) or builder.data_anchor(books)
         pages = [ROOT / 'recomendaciones/index.html', *sorted((ROOT / 'recomendaciones/pagina').glob('*/index.html'))]
         html = ''.join(p.read_text(encoding='utf-8') for p in pages)
         expected = sum(1 for b in books for o in builder.card_offers(b)
@@ -193,6 +201,9 @@ class CatalogueDealsAndFilters(unittest.TestCase):
         self.assertNotIn('Día de la Madre', html)
         self.assertNotIn('Familia', html)
 
+    # Libros sintéticos con fechas fijas: el día del despliegue (CATALOGO_HOY, fijado al importar el builder en la
+    # puerta) caducaría sus ofertas; se decide con la fecha de sus propios datos (#2710, 23/12).
+    @mock.patch.object(builder, 'HOY', None)
     def test_discount_rounds_like_amazon_and_ignores_kindle_print_price(self):
         # 2026-11-04: «-4 %» where Amazon shows the legal 5 %, and ebooks at «-50 %» against the print price.
         paper = {'formato': 'tapa-dura', 'url': 'https://www.amazon.es/dp/8400000001?tag=x', 'fuente_url': 'https://www.amazon.es/dp/8400000001',

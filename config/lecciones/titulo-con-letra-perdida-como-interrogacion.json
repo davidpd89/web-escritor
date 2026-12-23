@@ -1,0 +1,10 @@
+{
+  "id": "titulo-con-letra-perdida-como-interrogacion",
+  "clase": "catalogo",
+  "invariante": "Fuentes sin UTF-8 dejaban «?» donde iba una «ñ» o tilde («Espa?A interminable»), y tidy_title lo tomaba por fin de frase. Arreglo permanente: reparador en la entrada (reading_normalizar.reparar_sustitucion, solo titulo, autores y editorial) que comparte detector con el contrato; sin candidata no se adivina. PR: #2722.",
+  "control": [
+    "scripts/reading_normalizar.py",
+    "tests/test_reading_sustitucion.py"
+  ],
+  "estado": "automatica"
+}

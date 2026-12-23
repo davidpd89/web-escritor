@@ -60,6 +60,7 @@ with tempfile.TemporaryDirectory() as tmp:
     assert len(m.validate(original, ROOT)) == sum(en_la_web(b) for b in original['libros'])
     template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     m.load_texts(ROOT)  # como render_outputs: las tarjetas sin sinopsis usan los textos propios (#2648)
+    m.set_route_ages(original['libros'])  # como render_outputs: Infantil y juvenil agrupa por edad (D6, #2728)
     assert m.render_hub(original, m.validate(original, ROOT), template) == (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')
     b = data['libros'][0]
     for field, value in [
