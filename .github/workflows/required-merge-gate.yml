@@ -9,6 +9,10 @@ on:
     # ready_for_review / converted_to_draft: ADR 0008 F2 (en borrador `construir` falla en su primer paso y no corre nada más).
     types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
   workflow_dispatch:
+  # 23/12 (David): la batería pesada (contratos, comprobaciones, evidencia, humo) corre de noche sobre main,
+  # no en cada PR. En la PR solo se construye y se valida el artefacto público.
+  schedule:
+    - cron: '0 1 * * *'
 
 permissions:
   contents: read
@@ -154,6 +158,7 @@ jobs:
   contratos-1:
     name: Contratos Python (1/3)
     needs: construir
+    if: ${{ github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     timeout-minutes: 130
     steps:
@@ -210,6 +215,7 @@ jobs:
   contratos-2:
     name: Contratos Python (2/3)
     needs: construir
+    if: ${{ github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     timeout-minutes: 130
     steps:
@@ -264,6 +270,7 @@ jobs:
   contratos-3:
     name: Contratos Python (3/3)
     needs: construir
+    if: ${{ github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     timeout-minutes: 130
     steps:
@@ -320,6 +327,7 @@ jobs:
   comprobaciones:
     name: Comprobaciones del artefacto
     needs: construir
+    if: ${{ github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     # 30 se quedaba corto con cargas de ~170 libros: dos cancelaciones seguidas el 06/11.
     timeout-minutes: 190
@@ -456,6 +464,7 @@ jobs:
   evidencia-2:
     name: Evidencia de publicación (2/3)
     needs: construir
+    if: ${{ github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -510,6 +519,7 @@ jobs:
   evidencia-3:
     name: Evidencia de publicación (3/3)
     needs: construir
+    if: ${{ github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:
@@ -653,7 +663,7 @@ jobs:
   catalogo-humo:
     name: Humo del catálogo
     needs: construir
-    if: ${{ needs.construir.outputs.catalogue_mode == 'full' || needs.construir.outputs.catalogue_mode == 'data' }}
+    if: ${{ github.event_name != 'pull_request' && (needs.construir.outputs.catalogue_mode == 'full' || needs.construir.outputs.catalogue_mode == 'data') }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -765,15 +775,21 @@ jobs:
           EVIDENCIA_2: ${{ needs.evidencia-2.result }}
           EVIDENCIA_3: ${{ needs.evidencia-3.result }}
           ARTEFACTO: ${{ needs.public-artifact-contract.result }}
-        run: test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$EVIDENCIA_2" = success && test "$EVIDENCIA_3" = success && test "$ARTEFACTO" = success
+          EVENTO: ${{ github.event_name }}
+        run: |
+          test "$ARTEFACTO" = success
+          # En la PR lo pesado va saltado a propósito (corre de noche); fuera de la PR tiene que pasar.
+          if [ "$EVENTO" = pull_request ]; then exit 0; fi
+          test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$EVIDENCIA_2" = success && test "$EVIDENCIA_3" = success
 
       # Saltado solo si construir dijo none; fallido, cancelado o saltado con otro modo no da la puerta por buena.
       - name: Exigir el humo del catálogo cuando toca
         env:
           MODO: ${{ needs.construir.outputs.catalogue_mode }}
           HUMO: ${{ needs.catalogo-humo.result }}
+          EVENTO: ${{ github.event_name }}
         run: |
-          test "$MODO:$HUMO" = none:skipped || test "$MODO:$HUMO" = data:success || test "$MODO:$HUMO" = full:success || { echo "::error::Humo del catálogo: modo '$MODO' con resultado '$HUMO'"; exit 1; }
+          test "$EVENTO:$HUMO" = pull_request:skipped || test "$MODO:$HUMO" = none:skipped || test "$MODO:$HUMO" = data:success || test "$MODO:$HUMO" = full:success || { echo "::error::Humo del catálogo: modo '$MODO' con resultado '$HUMO'"; exit 1; }
 
   # ADR 0008 F1: con la puerta en verde la PR puede fusionarse, así que se avisa al controlador sin esperar al cron
   # (GitHub descarta los cron con Actions cargado). `workflow_run` está vetado sin `branches: [main]`, y con él el
