@@ -2146,7 +2146,13 @@ def purchase_formats(b):
     estaban agotados en Amazon y varios eran de otra edición (la ficha de una edición especial agrupa la normal). Su
     casilla queda como búsqueda en esa sección de Amazon hasta que el barrido le encuentre precio."""
     own = b.get('formato_edicion')
-    return [o for o in b.get('formatos_compra', []) if o.get('precio_centimos') or o.get('formato') == own]
+    return [o for o in b.get('formatos_compra', []) if (o.get('precio_centimos') or o.get('formato') == own) and o.get('formato') not in solo_terceros(b)]
+
+
+def solo_terceros(b):
+    """Formatos que Amazon no vende (la ficha dice «1 opción a partir de…» u «otros vendedores»): no se enlazan, ni
+    su botón ni la portada (amazon_destination); su casilla queda como búsqueda. El aviso visible es diseño, con David."""
+    return set((b.get('formatos_solo_terceros') or {}).get('formatos') or ())
 
 
 def money(cents):
@@ -2247,6 +2253,10 @@ def amazon_destination(b):
     priced = [o for o in offers if o.get('precio_centimos')] if out else []
     usable = priced or offers
     own = b.get('url_amazon_afiliada')
+    if amazon_asin(own) and amazon_asin(own) in {amazon_asin(o['url']) for o in b.get('formatos_compra', []) if o.get('formato') in solo_terceros(b)}:
+        own = None  # el enlace propio es un formato que solo venden terceros
+    elif b.get('formato_edicion') in solo_terceros(b) and not any(amazon_asin(o['url']) == amazon_asin(own) for o in offers):
+        own = None  # la propia edición (sin opción en formatos_compra) solo la venden terceros
     if priced and amazon_asin(own) in {amazon_asin(o['url']) for o in offers if not o.get('precio_centimos')}:
         own = None  # el enlace propio es el formato sin precio: va al que se vende
     printed = {o['formato']: o['url'] for o in usable}

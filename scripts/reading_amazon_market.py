@@ -1467,10 +1467,12 @@ def page_ficha(document):
     if (pvp:=euros_cents(data.get('pvp') if isinstance(data.get('pvp'),str) else None)) and 100<=pvp<=20000:
         ficha['pvp_centimos']=pvp
     prices={}
+    estados=ficha_disponibilidad(edge_formats(document),data.get('disponibilidad'))
+    terceros={e['asin'] for e in estados if e['estado']=='terceros'}
     for fmt,item in edge_formats(document):
         cents=euros_cents(item.get('precio'))
-        if not cents:
-            continue
+        if not cents or item['asin'] in terceros:
+            continue  # el precio de un formato que Amazon no vende es el de otro vendedor (o no hay): no se usa
         if fmt=='audiolibro' and item.get('socio'):
             prices.setdefault('audiolibro_socio',cents)
         elif key(item.get('nombre') or '')==POCKET and not item.get('seleccionado'):
@@ -1479,6 +1481,12 @@ def page_ficha(document):
             prices.setdefault(fmt,cents)
     if prices:
         ficha['precios']=prices
+    if estados:
+        ficha['disponibilidad_formatos']=estados
+    if (histograma:=ficha_histograma(data.get('histograma'))):
+        ficha['histograma']=histograma
+    if (usado:=ficha_segunda_mano(data.get('segunda_mano'))):
+        ficha['segunda_mano_centimos']=usado
     ficha.update(ficha_edicion(details))
     ficha.update(ficha_personas(data))
     if (texto:=data.get('disponibilidad')) and isinstance(texto,str) and PREVENTA.search(texto):
@@ -1521,6 +1529,10 @@ CAMPOS_FICHA={
     'relacionados':'libro.tambien_vieron, tras los vistos («Libros relacionados» de Amazon)',
     'mas_vendidos_en':'registro: ASIN de la lista de más vendidos de la categoría; los que no están en el catálogo '
                       'son candidatos a alta (pendiente: semillas de la carga)',
+    'disponibilidad_formatos':'libro.formatos_solo_terceros (apply_ficha): los formatos que solo venden otros vendedores no '
+                              'se enlazan (build purchase_formats); agotado y preventa, registro; el aviso visible, diseño con David',
+    'histograma':'registro: reparto 5★…1★ en %; pintarlo es diseño, con David',
+    'segunda_mano_centimos':'registro: «segunda mano desde»; pintarlo es diseño, con David',
     'campos_nuevos':'aviso de la auditoría: detalle o carrusel que la ficha trae y aún no tiene destino aquí',
 }
 # Etiquetas de «Detalles del producto» con destino (o descarte) conocido; cualquier otra sale en campos_nuevos.
@@ -1539,6 +1551,61 @@ CARRUSELES=((re.compile(r'compraron (este producto|este artículo) también',re.
 CARRUSELES_DESCARTADOS=re.compile(r'historial|inspirad|patrocinad|relacionados con este|han visto productos que aparecen'
                                   r'|recomendados para ti|tu navegaci',re.I)
 PAPEL_AUTOR=re.compile(r'^(autor|autora|autores)$',re.I)
+
+
+# Quién vende cada formato del selector (docs/amazon-campos.md §3). «1 opción a partir de…» o «Disponible a través de
+# otros vendedores» es que Amazon no lo vende: el precio es de un tercero y la web no debe mandar ahí (21/12, David).
+TERCEROS=re.compile(r'\b\d+\s+opci[oó]n(?:es)?\s+(?:a partir de|desde)|disponible\s+(?:a través de|en|de)\s+(?:otros|estos)\s+vendedores',re.I)
+AGOTADO=re.compile(r'(?:actualmente|temporalmente)?\s*no disponible|agotado',re.I)
+
+
+def ficha_disponibilidad(formatos,buybox):
+    """[{formato, asin, estado}] de cada opción del selector: 'terceros' (solo otros vendedores), 'agotado', 'preventa'
+    o 'amazon' (con precio y sin aviso). La seleccionada suma el texto de la caja de compra («En stock», «Disponible a
+    través de otros vendedores»…). Una opción sin precio ni aviso no se clasifica: no se sabe."""
+    out,vistos=[],set()
+    for fmt,item in formatos:
+        if item['asin'] in vistos:
+            continue
+        texto=(item.get('texto') or '') if isinstance(item.get('texto'),str) else ''
+        if item.get('seleccionado') and isinstance(buybox,str):
+            texto+=' '+buybox
+        if TERCEROS.search(texto):
+            estado='terceros'
+        elif AGOTADO.search(texto):
+            estado='agotado'
+        elif PREVENTA.search(texto):
+            estado='preventa'
+        elif euros_cents(item.get('precio')) and not item.get('socio'):
+            estado='amazon'
+        else:
+            continue
+        vistos.add(item['asin'])
+        out.append({'formato':'bolsillo' if key(item.get('nombre') or '')==POCKET else fmt,'asin':item['asin'],'estado':estado})
+    return out
+
+
+def ficha_histograma(filas):
+    """{'5': %, …, '1': %} de las filas del histograma («5 estrellas 72%», «El 72 por ciento de las reseñas tienen 5
+    estrellas»). Solo si salen las cinco y suman ~100: un histograma a medias no dice nada."""
+    out={}
+    for fila in filas or []:
+        if not isinstance(fila,str):
+            continue
+        estrella=re.search(r'(?<!\d)([1-5])\s*estrellas?',fila,re.I)  # innerText puede pegar «estrellas72 %»
+        pct=re.search(r'(?<!\d)(\d{1,3})\s*(?:%|por\s*ciento)',fila,re.I)
+        if estrella and pct and int(pct.group(1))<=100:
+            out.setdefault(estrella.group(1),int(pct.group(1)))
+    return {k:out[k] for k in '54321'} if len(out)==5 and 95<=sum(out.values())<=105 else {}
+
+
+def ficha_segunda_mano(texto):
+    """Céntimos del «segunda mano desde…» (None si el bloque no habla de usados o no trae precio)."""
+    if not isinstance(texto,str) or not re.search(r'segunda mano|usado',texto,re.I):
+        return None
+    m=re.search(r'desde\s*:?\s*([\d.]+,\d{2})\s*€',texto,re.I)
+    cents=euros_cents(m.group(1)) if m else None
+    return cents if cents and 50<=cents<=100000 else None
 
 
 def ficha_edicion(details):
