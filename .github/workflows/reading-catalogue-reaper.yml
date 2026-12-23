@@ -104,3 +104,26 @@ jobs:
               echo "Carga $run/$intento terminada sin evento: reintento despachado." >> "$GITHUB_STEP_SUMMARY"
             fi
           done
+      - name: Dispatch the backup when tonight's clocks were dropped
+        # 23-24/12: GitHub descartó los crons de las 22:17 y 23:47 UTC y el reloj externo (night-autorepair.py) está
+        # parado desde que se desactivó su tarea: la noche se quedaba sin carga. El repaso horario pide el respaldo si el
+        # juez de los relojes dice que toca (noche.py juez, el mismo que ci_intake_backup.py) y no hay ninguna carga en
+        # cola ni en curso. Solo de 22 a 04 UTC: no adelanta la primera carga de la noche (cron 22:17).
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
+        shell: bash
+        run: |
+          set -uo pipefail
+          case "$(date -u +%H)" in 22|23|00|01|02|03|04) ;; *) exit 0 ;; esac
+          if ! python scripts/noche.py juez | grep -qx 'run=true'; then exit 0; fi
+          activas="$(timeout 60 gh run list --workflow reading-catalogue-sync.yml --limit 20 --json status -q '[.[] | select(.status != "completed")] | length' 2>/dev/null || echo error)"
+          if [ "$activas" != 0 ]; then
+            echo "Respaldo: cargas sin terminar (${activas}); no se pide otra." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          bash scripts/despachar_carga.sh respaldo
+          echo "Respaldo: ninguna carga esta noche ni en marcha; despachado (decide ci_intake_backup.py)." >> "$GITHUB_STEP_SUMMARY"

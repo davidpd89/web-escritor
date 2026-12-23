@@ -106,6 +106,17 @@ class ReconciliacionPorCron(unittest.TestCase):
         self.assertIn('despachar_carga.sh reintento', bloque)
         self.assertIn('group: reading-catalogue-reaper', bloque)
 
+    def test_el_cron_pide_respaldo_si_la_noche_no_arranco(self):
+        """23-24/12: GitHub descartó los dos relojes de la noche y el reloj externo estaba parado: sin carga."""
+        wf = (ROOT / '.github/workflows/reading-catalogue-reaper.yml').read_text(encoding='utf-8')
+        bloque = wf[wf.index("Dispatch the backup when tonight's clocks were dropped"):]
+        self.assertIn('python scripts/noche.py juez', bloque)
+        self.assertIn('select(.status != "completed")', bloque)
+        self.assertIn('despachar_carga.sh respaldo', bloque)
+        self.assertIn('22|23|00|01|02|03|04', bloque)
+        sh = (ROOT / 'scripts/despachar_carga.sh').read_text(encoding='utf-8')
+        self.assertIn("campo='respaldo=true'", sh)
+
 
 if __name__ == '__main__':
     unittest.main()
