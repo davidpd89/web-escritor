@@ -516,7 +516,11 @@ def render_entry(atlas: Atlas, slug: str) -> str:
         stops_places = [atlas.places[p] for p in route["place_ids"]]
         extra.append({
             "@type": "ItemList", "@id": canonical + "#stops", "itemListOrder": "https://schema.org/ItemListOrderAscending",
-            "itemListElement": [{"@type": "ListItem", "position": i, "name": p["name"]} for i, p in enumerate(stops_places, 1)],
+            # Cada parada como Place (con su ficha si la tiene): un ListItem sin item ni url no dice qué enumera.
+            "itemListElement": [{"@type": "ListItem", "position": i, "name": p["name"],
+                                 "item": {"@type": "Place", "name": p["name"],
+                                          **({"url": SITE + atlas.place_page_url(p)} if atlas.place_page_url(p) else {})}}
+                                for i, p in enumerate(stops_places, 1)],
         })
         stops = "".join(
             f'<li>{"<a href=" + chr(34) + (atlas.place_page_url(p) or "") + chr(34) + ">" + esc(p["name"]) + "</a>" if atlas.place_page_url(p) else "<strong>" + esc(p["name"]) + "</strong>"}'
