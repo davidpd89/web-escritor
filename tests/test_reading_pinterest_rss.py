@@ -198,5 +198,26 @@ class RSSPublisherTest(unittest.TestCase):
         self.assertEqual(len(ET.fromstring(txt).findall("./channel/item")), 1)
 
 
+class BoardsAgainstCatalogueTest(unittest.TestCase):
+    """Contrato con los datos reales: los tableros nombran categorías que el catálogo tiene.
+
+    Una categoría renombrada o quitada (p. ej. al pasar a las categorías de Amazon) no da error en el feed: el
+    tablero solo deja de recibir libros («tema-nutricion-belleza-y-fitness» seguía aquí tras su cambio de nombre)."""
+
+    def test_board_categories_exist_in_catalogue(self):
+        meta = json.loads((ROOT / "data/reading-catalogue/meta.json").read_text(encoding="utf-8"))
+        known = {c["id"] for c in meta["categorias"] if c.get("activa", True)}
+        dead = {b["slug"]: sorted(set(b.get("categories", [])) - known) for b in BOARDS["boards"]}
+        self.assertFalse({k: v for k, v in dead.items() if v},
+                         "Tableros de data/reading-pinterest-boards.json con categorías que el catálogo no tiene")
+
+    @unittest.skipUnless(BOARDS.get("rss_enabled"), "feeds apagados: un tablero vacío aún no publica nada")
+    def test_every_active_board_has_books(self):
+        links = json.loads((ROOT / "data/reading-catalogue/libro-categorias.json").read_text(encoding="utf-8"))
+        used = {pair["categoria_id"] for pair in links}
+        empty = [b["slug"] for b in BOARDS["boards"] if b.get("categories") and not used & set(b["categories"])]
+        self.assertFalse(empty, "Tableros sin ningún libro en el catálogo")
+
+
 if __name__ == "__main__":
     unittest.main()
