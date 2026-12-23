@@ -241,6 +241,8 @@ BOOK_FIELDS.add('categorias_amazon')
 BOOK_FIELDS.add('asin_ajenos')
 # Saga que declara la ficha de Amazon ({nombre, numero, total}): orden de lectura cuando el texto del autor no la trae.
 BOOK_FIELDS.add('saga_amazon')
+# Derivado en cada carga (reading_autopublicado): KDP, Lulu, autor-editor. Solo `true`; si no, el campo no está.
+BOOK_FIELDS.add('autopublicado')
 # Lo demás que trae la ficha de Amazon (también compraron, medidas, traductores, más vendidos…): docs/amazon-campos.md §8.
 from campos_ficha_amazon import CAMPOS_LIBRO_FICHA, campos_invalidos as campos_ficha_amazon_invalidos  # noqa: E402
 BOOK_FIELDS.update(CAMPOS_LIBRO_FICHA)
@@ -504,6 +506,7 @@ def validate(data, root, actual):
             require(isinstance(b.get("evidencia_lectura"), str) and b["evidencia_lectura"].strip(), f"{name}: lectura personal sin evidencia")
         for key in ("editorial", "idioma", "avisos_contenido"):
             require(not b.get(key) or isinstance(b[key], str), f"{name}: {key} debe ser texto")
+        require(b.get("autopublicado", True) is True, f"{name}: autopublicado solo puede ser true")
         for key in ('anio_publicacion', 'numero_paginas'):
             require(not b.get(key) or type(b[key]) is int and b[key] > 0, f'{name}: {key} debe ser entero positivo')
         for field in ('precios_amazon_revision', 'formatos_amazon_buscados', 'formatos_pagina_buscados', 'portadas_amazon_buscadas'):
@@ -1983,6 +1986,15 @@ def special_edition(b):
     return bool(EDITION_BADGE.search(b.get('titulo') or ''))
 
 
+SELF_PUBLISHED = 'autopublicado'
+
+
+def edition_tokens(b):
+    """Valores del grupo «Edición» del panel que lleva el libro (data-categories y recuentos): edición especial y
+    autopublicado (campo derivado en la carga, reading_autopublicado). El JS los filtra como cualquier categoría."""
+    return ([SPECIAL_EDITION] if special_edition(b) else []) + ([SELF_PUBLISHED] if b.get('autopublicado') is True else [])
+
+
 def edition_badge(b):
     """«Edición especial / ilustrada…» abajo a la izquierda de la portada (la cinta Novedad va abajo a la derecha).
     Solo si el título lo dice como edición («Orgullo y prejuicio. Edición ilustrada»); «Atlas … ilustrado» no."""
@@ -2631,7 +2643,7 @@ def facet_counts(data, books, anchor):
         # en cada tipo; el género se pinta bajo el tipo que más libros le da (genre_sections).
         keys += [('seccion', cid, group) for kind, cid in keys if kind == 'genero']
         keys += [('formato', f) for f in {o['formato'] for o in purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set())]
-        keys += [('edicion', SPECIAL_EDITION)] if special_edition(b) else []
+        keys += [('edicion', token) for token in edition_tokens(b)]
         keys += list(route_facet_keys(b))
         for key in keys:
             counts[key] = counts.get(key, 0) + 1
@@ -2783,8 +2795,12 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
     facets += facet_group('formato', 'Formato', [(k, 'Edición de bolsillo' if k == 'bolsillo' else t) for k, t in FORMATS.items()], counts=counts)
     # Ediciones especiales (David, 22/12): la casilla filtra por la categoría que lleva la tarjeta con la cinta;
     # reading-catalogue.js trata cualquier faceta nueva como categoría, sin código propio.
-    if counts is None or counts.get(('edicion', SPECIAL_EDITION), 0):
-        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Ediciones especiales')], counts=counts)
+    # «Autopublicados» (KDP, Lulu, autor-editor; 23/12) es una casilla más del mismo grupo, sin diseño nuevo, y solo
+    # sale si algún libro de la vista lo es.
+    editions = [(v, t) for v, t in ((SPECIAL_EDITION, 'Ediciones especiales'), (SELF_PUBLISHED, 'Autopublicados'))
+                if counts is None and v == SPECIAL_EDITION or counts and counts.get(('edicion', v), 0)]
+    if editions:
+        facets += facet_group('edicion', 'Edición', editions, counts=counts)
     # El precio y los descuentos usan el único grupo de casillas «Formato».
     # Se conserva el parámetro antiguo en un campo oculto para enlaces ya compartidos.
     price = '<select hidden aria-label="Formato del precio" name="precio_formato" data-filter="precio_formato"><option value=""></option>' + ''.join(f'<option value="{k}">{esc(FORMATS[k])}</option>' for k in PRICE_FILTER_FORMATS) + '</select>'
@@ -3004,7 +3020,7 @@ def card_attr_pairs(b, cats, anchor):
     published = b.get('fecha_publicacion', '')
     year = '' if published or b.get('fecha_publicacion_parcial') else b.get('anio_publicacion', '')
     pairs = [('data-group', book_group(cats, b)), ('data-book-id', b['id']),
-             ('data-categories', ' '.join([c['id'] for c in facet_categories(cats)] + ([SPECIAL_EDITION] if special_edition(b) else []))), ('data-title', b['titulo']),
+             ('data-categories', ' '.join([c['id'] for c in facet_categories(cats)] + edition_tokens(b))), ('data-title', b['titulo']),
              ('data-author', ', '.join(b['autores'])), ('data-publisher', b.get('editorial') or ''), ('data-isbn', b.get('isbn13', '')), ('data-formats', formats),
              ('data-published', published)]
     if portada_provisional.es_provisional(b):
