@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import {readCatalogue} from './lib/reading-catalogue.mjs';
 import {checkCatalogueDateInput} from './lib/catalogue-date-input.mjs';
 import {cataloguePageSize} from './lib/reading-catalogue.mjs';
+import {librosDelIndice} from './lib/catalogo-indice.mjs';
 const PAGE_SIZE = cataloguePageSize();
 
 const BASE = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
@@ -12,11 +13,7 @@ const OUT = process.env.RECOMMENDATIONS_ARTIFACT_DIR || '.ci/reading-catalogue';
 const publicData = readCatalogue();
 const realCount = publicData.libros.filter(b => b.estado === 'publicado').length;
 // En el DOM solo están las tarjetas de la página visible: el resto de libros (mismos data-*) sale del índice del catálogo.
-const allBooks = page => page.evaluate(async () => {
-  const root = document.querySelector('[data-reading-catalogue]');
-  const data = await (await fetch(new URL(root.dataset.catalogueIndex || '/recomendaciones/indice-catalogo.json', location.href))).json();
-  return data.rows.map(row => Object.fromEntries(data.cols.map((col, i) => [col, row[i]])));
-});
+const allBooks = librosDelIndice;
 await fs.mkdir(OUT, { recursive: true });
 const fixturePath = `${OUT}/fixture.json`;
 execFileSync(process.env.PYTHON || 'python', ['tests/test-reading-catalogue.py', '--browser-fixture', fixturePath], { stdio: 'inherit' });
