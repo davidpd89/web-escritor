@@ -24,7 +24,9 @@ try {
       .map(b=>({facet:b.dataset.facet,value:b.value,count:Number(b.closest('label').dataset.count)})));
     for (const o of options) {
       // Mismo documento: el cambio de hash restaura el estado sin recargar (rápido y es lo que hace el enlace compartido).
-      await page.evaluate(h=>{location.hash=h;},`${state}&${o.facet}=${encodeURIComponent(o.value)}`);
+      // Un paso con un solo formato con vista propia (formato=ebook|audiolibro) deja la URL en /recomendaciones/kindle/ o
+      // /audiolibros/, y ahí la ruta manda sobre el formato del hash: se vuelve a /recomendaciones/ antes de cambiar solo el hash.
+      await page.evaluate(h=>{if(location.pathname!=='/recomendaciones/')history.replaceState(history.state,'','/recomendaciones/'+location.hash);location.hash=h;},`${state}&${o.facet}=${encodeURIComponent(o.value)}`);
       // Se espera a que el motor termine (hash aplicado, casilla marcada, recuentos al día) y a que el contador llegue a la
       // promesa: con 26.000 libros, 60 ms fijos leían el contador de la opción anterior (31 en vez de 1.318, 23/12).
       await page.waitForFunction(({facet,value,n})=>{const r=document.querySelector('[data-reading-catalogue]');const box=document.querySelector(`input[data-facet="${facet}"][value="${CSS.escape(value)}"]`);

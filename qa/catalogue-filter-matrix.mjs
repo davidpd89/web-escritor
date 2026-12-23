@@ -98,7 +98,11 @@ try {
     const expected=cards.filter(ok), visible=[...root.querySelectorAll('[data-catalogue-book]')].filter(c=>!c.hidden);
     const announced=Number((root.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '').match(/\d+/)||[0])[0]);
     const chips=root.querySelectorAll('.catalogue-chip').length;
-    const active=Object.entries(state).filter(([k,v])=>!(k==='precio_formato'&&!state.precio_min&&!state.precio_max)).reduce((n,[k,v])=>n+(Array.isArray(v)?v.length:v?1:0),0);
+    // Como el motor: en la vista Kindle o Audiolibros (un solo formato con ruta propia) su formato no es un filtro que
+    // quitar y no lleva etiqueta (activeFilters). Las rutas de Amazon sí cuentan: su camino de la cascada usa .catalogue-chip.
+    const routes=(()=>{try{return JSON.parse(root.dataset.catalogueFormatRoutes||'{}');}catch{return {};}})();
+    const mode=routes['']&&state.formato?.length===1&&['ebook','audiolibro'].includes(state.formato[0])&&routes[state.formato[0]]?state.formato[0]:'';
+    const active=Object.entries(state).filter(([k,v])=>!(k==='precio_formato'&&!state.precio_min&&!state.precio_max)).reduce((n,[k,v])=>n+(Array.isArray(v)?v.filter(x=>!(k==='formato'&&x===mode)).length:v?1:0),0);
     return {announced,expected:expected.length,edges:cards.filter(edge).length,wrong:visible.filter(c=>!ok(c)&&!edge(c)).map(c=>c.dataset.title).slice(0,3),
       // Las fichas traídas por la hidratación se rellenan al mostrarse: ninguna visible puede quedar vacía ni con «Novedad» desfasada.
       hollow:visible.filter(c=>!c.querySelector('img.catalogue-book-cover, .pcover')||!c.querySelector('.catalogue-card__ficha')).map(c=>c.dataset.title).slice(0,3),
