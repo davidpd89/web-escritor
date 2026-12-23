@@ -14,6 +14,7 @@ from reading_intake_core import normalize_text
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+import edicion_especial  # noqa: E402
 
 # (patrón sobre texto normalizado, id, nombre, tipo). El orden fija la prioridad si hay tope.
 RULES = (
@@ -128,20 +129,22 @@ DERIVED: tuple[tuple[str, str, str, str, set[str], str | None], ...] = (
      set(), None),
     ('edicion-especial', 'Ediciones especiales', 'contenido',
      'Ediciones especiales, limitadas, de coleccionista, ilustradas o conmemorativas.',
-     set(), r'\bedicion (especial|limitada|coleccionista|de coleccionista|ilustrada|conmemorativa|aniversario|de lujo)\b'
-     r'|\bcantos (tintados|decorados)\b|\baniversario\b|\breedicion\b'),
+     # Sin patrón propio: la decide el detector único edicion_especial.marca_titulo (banda y filtro, David 23/12).
+     set(), None),
 )
 FANTASY = {'fantasia', 'fantasia-juvenil', 'fantasia-oscura'}
 
 
 def derived_categories(assigned: set[str], title: str) -> list[str]:
     """Ids de la clasificación propia que corresponden a un libro con esas categorías y ese título."""
-    title = normalize_text(title)
+    raw_title, title = title or '', normalize_text(title)
     out = []
     current = set(assigned)
     for ident, _name, _kind, _desc, triggers, pattern in DERIVED:
         if ident == 'romantasy':
             hit = 'romance' in current and bool(current & FANTASY)
+        elif ident == 'edicion-especial':
+            hit = bool(edicion_especial.marca_titulo(raw_title))
         else:
             hit = bool(pattern and re.search(pattern, title)) or bool(current & triggers)
         if hit and ident not in current:

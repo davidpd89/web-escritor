@@ -35,6 +35,7 @@ from miles_es import miles
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, work_key
 import reading_cover_store as cover_store
 import reading_evidence
+import edicion_especial
 import seo_grupos
 import portada_provisional
 import reading_author_links as third_party_links
@@ -2391,16 +2392,16 @@ def bestseller_badge(b):
     return '<span class="catalogue-badge catalogue-badge--bestseller">Más vendido</span>'
 
 
-EDITION_BADGE = re.compile(r'\bedici[oó]n\b[^.:()\[\]]{0,30}?\b(especial|ilustrada|coleccionista|limitada|aniversario|conmemorativa|deluxe|de lujo)\b', re.I)
-EDITION_LABELS = {'ilustrada': 'Edición ilustrada', 'coleccionista': 'Edición coleccionista', 'limitada': 'Edición limitada'}
+# Detector único (edicion_especial.py, David 23/12): banda, filtro y categoría derivada usan la misma regla.
+EDITION_BADGE = edicion_especial.TITULO_EDICION
 
 
 SPECIAL_EDITION = 'edicion-especial'
 
 
 def special_edition(b):
-    """Misma regla que la cinta: el filtro «Ediciones especiales» enseña justo los libros que la llevan."""
-    return bool(EDITION_BADGE.search(b.get('titulo') or ''))
+    """Misma regla que la banda: el filtro «Solo ediciones especiales» enseña justo los libros que la llevan."""
+    return edicion_especial.es_especial(b)
 
 
 def edition_tokens(b):
@@ -2410,13 +2411,13 @@ def edition_tokens(b):
 
 
 def edition_badge(b):
-    """«Edición especial / ilustrada…» abajo a la izquierda de la portada (la cinta Novedad va abajo a la derecha).
-    Solo si el título lo dice como edición («Orgullo y prejuicio. Edición ilustrada»); «Atlas … ilustrado» no."""
-    m = EDITION_BADGE.search(b.get('titulo') or '')
-    if not m:
+    """Banda «Edición especial / ilustrada / coleccionista / limitada» abajo a la izquierda de la portada (la cinta
+    Novedad va abajo a la derecha). La decide edicion_especial.etiqueta: el título («Orgullo y prejuicio. Edición
+    ilustrada», «cantos tintados») o la sinopsis de la editorial («en una edición de lujo»); «Atlas … ilustrado» no."""
+    label = edicion_especial.etiqueta(b)
+    if not label:
         return ''
-    label = EDITION_LABELS.get(m.group(1).lower(), 'Edición especial')
-    return f'<span class="catalogue-badge catalogue-badge--edition">{label}</span>'
+    return f'<span class="catalogue-badge catalogue-badge--edition" data-edicion-especial>{esc(label)}</span>'
 
 
 RATING_FRESH_DAYS = 30  # D4, tarea 9 (David, 23/12): la nota de Amazon solo se enseña con un dato de 30 días o menos
@@ -3351,7 +3352,7 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
     # reading-catalogue.js trata cualquier faceta nueva como categoría, sin código propio.
     # Sin casilla de autopublicados (David, 23/12): no se publican (portada_provisional.en_la_web).
     if counts is None or counts.get(('edicion', SPECIAL_EDITION), 0):
-        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Ediciones especiales')], counts=counts)
+        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Solo ediciones especiales')], counts=counts)
     # El precio y los descuentos usan el único grupo de casillas «Formato».
     # Se conserva el parámetro antiguo en un campo oculto para enlaces ya compartidos.
     price = '<select hidden aria-label="Formato del precio" name="precio_formato" data-filter="precio_formato"><option value=""></option>' + ''.join(f'<option value="{k}">{esc(FORMATS[k])}</option>' for k in PRICE_FILTER_FORMATS) + '</select>'
