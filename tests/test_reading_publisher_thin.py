@@ -1,4 +1,4 @@
-"""Fichas de sello finas (15/12): 1-2 libros, sin texto propio y sin próximos lanzamientos salen noindex,follow.
+"""Fichas de sello finas (15/12; umbral 5 desde el 23/12): hasta PUBLISHER_THIN_MAX_BOOKS libros, sin texto propio y sin próximos lanzamientos salen noindex,follow.
 
 La página sigue existiendo (los libros la enlazan); fuera del sitemap (lo decide el noindex) y del índice de búsqueda
 (searchIndex del registro). Con más libros, texto propio o un lanzamiento próximo se indexa sola.
@@ -47,8 +47,13 @@ class PublisherThinTest(unittest.TestCase):
         self.assertTrue(sitemap.extract_meta(page)[1])  # build-sitemap excluye las páginas noindex
         self.assertTrue(builder.publisher_is_thin(PUB, libros(1), '2026-12-15'))
 
-    def test_dos_libros_sin_texto_tambien(self):
+    def test_hasta_el_umbral_sin_texto_tambien(self):
         self.assertIn('noindex,follow', self.page(libros(builder.PUBLISHER_THIN_MAX_BOOKS)))
+
+    def test_umbral_medido_en_search_console(self):
+        # 23/12: con 3-5 libros Google no indexaba ninguna (muestra de URL Inspection); no bajarlo sin otra medición.
+        self.assertGreaterEqual(builder.PUBLISHER_THIN_MAX_BOOKS, 5)
+        self.assertTrue(builder.publisher_is_thin(PUB, libros(5), '2026-12-15'))
 
     def test_un_libro_con_texto_propio_es_indexable(self):
         builder.PUBLISHER_TEXTS['sello-sur'] = OWN
@@ -62,15 +67,16 @@ class PublisherThinTest(unittest.TestCase):
         with mock.patch.object(builder, 'data_anchor', return_value='2026-12-15'):
             self.assertIn('index,follow,max-image-preview:large', self.page(books))
 
-    def test_tres_libros_son_indexables(self):
-        page = self.page(libros(3))
+    def test_por_encima_del_umbral_son_indexables(self):
+        n = builder.PUBLISHER_THIN_MAX_BOOKS + 1
+        page = self.page(libros(n))
         self.assertIn('index,follow,max-image-preview:large', page)
-        self.assertFalse(builder.publisher_is_thin(PUB, libros(3), '2026-12-15'))
+        self.assertFalse(builder.publisher_is_thin(PUB, libros(n), '2026-12-15'))
 
     def test_el_mapa_del_sitio_no_enlaza_el_sello_fino(self):
         # Un sello noindex queda fuera del sitemap; si el mapa lo enlazara, el chequeo de cobertura lo marcaría «excluded article linked».
         original = '<main><!-- reading-catalogue-map:start --><!-- reading-catalogue-map:end --></main>'
-        for books, enlazado in ((libros(1), False), (libros(3), True)):
+        for books, enlazado in ((libros(1), False), (libros(builder.PUBLISHER_THIN_MAX_BOOKS + 1), True)):
             with mock.patch.object(builder, 'data_anchor', return_value='2026-12-15'):
                 bloque = builder.render_map(original, books, (), [PUB], 1, (), 1)
             self.assertEqual('/recomendaciones/editoriales/sello-sur/' in bloque, enlazado)
