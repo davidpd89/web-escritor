@@ -19,14 +19,14 @@ html.v1 .header-home,
 html.v1 .header-sitemap,
 html.v1 .explore-trigger{min-height:44px}
 html.v1 .header-search{font-size:.8rem;padding-inline:.55rem .72rem}
-/* #0a4d9f is the exact blue baked into the header wordmark image's own
+/* var(--color-accent) is the exact blue baked into the header wordmark image's own
    "ESCRITOR" text/rule (assets/david-porto-diaz-escritor-banner-cropped.png,
    sampled from its solid stroke pixels) -- author request to match Asistente,
    the search icon, and Comprar to that same tone instead of the generic
-   #0075b8 accent blue. */
-html.v1 .header-search{color:#0a4d9f}
-html.v1 .header-search span{color:#0a4d9f;font-weight:600}
-html.v1 .header-search svg{color:#0a4d9f}
+   var(--color-accent) accent blue. */
+html.v1 .header-search{color:var(--color-accent)}
+html.v1 .header-search span{color:var(--color-accent);font-weight:600}
+html.v1 .header-search svg{color:var(--color-accent)}
 /* Icon sizes were inconsistent (17px on search/home/sitemap/contact, 20px on
    the hamburger) inside identically-sized 44px buttons -- unified to 18px,
    which also makes the search icon "un poquito más grande" as requested. */
@@ -46,11 +46,11 @@ html.v1 .header-sitemap svg,
 html.v1 .header-contact svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 html.v1 .header-home:hover,html.v1 .header-home:focus-visible,
 html.v1 .header-sitemap:hover,html.v1 .header-sitemap:focus-visible,
-html.v1 .header-contact:hover,html.v1 .header-contact:focus-visible{color:#254f60;background:#d7e9ef;border-color:rgba(37,79,96,.18)}
+html.v1 .header-contact:hover,html.v1 .header-contact:focus-visible{color:var(--color-accent);background:#d7e9ef;border-color:color-mix(in srgb,var(--color-accent) 18%,transparent)}
 html.v1 .explore-trigger{border-radius:0;border-color:transparent}
-html.v1 .explore-trigger:hover,html.v1 .explore-trigger:focus-visible{background:#d7e9ef;border-color:rgba(37,79,96,.18);color:#254f60}
-html.v1 .header-buy{min-height:36px;padding:.25rem .85rem;border-radius:0;font-size:.76rem;letter-spacing:.015em;background:#0a4d9f;border-color:#0a4d9f}
-html.v1 .header-buy:hover,html.v1 .header-buy:focus-visible{background:#083c7d;border-color:#083c7d}
+html.v1 .explore-trigger:hover,html.v1 .explore-trigger:focus-visible{background:#d7e9ef;border-color:color-mix(in srgb,var(--color-accent) 18%,transparent);color:var(--color-accent)}
+html.v1 .header-buy{min-height:36px;padding:.25rem .85rem;border-radius:0;font-size:.76rem;letter-spacing:.015em;background:var(--color-accent);border-color:var(--color-accent)}
+html.v1 .header-buy:hover,html.v1 .header-buy:focus-visible{background:var(--color-accent);border-color:var(--color-accent)}
 /* RRSS y Donar: enlaces de texto discretos junto a Comprar; el azul queda solo para Comprar. */
 html.v1 .header-social,html.v1 .header-donate{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:.25rem .6rem;color:#050505;font-size:.72rem;font-weight:600;letter-spacing:.04em;text-decoration:none;white-space:nowrap;background:transparent;border:1px solid transparent}
 html.v1 .header-donate{border-color:#050505;padding-inline:.85rem;font-size:.76rem;letter-spacing:.015em}
@@ -113,20 +113,20 @@ html.v1[data-lrb-home="true"] .masthead-nav__list{max-width:var(--layout-wide);p
 html.v1[data-lrb-home="true"] .masthead-nav__item{position:relative;display:flex;align-items:stretch;border:0}
 html.v1[data-lrb-home="true"] .masthead-nav__item>a{min-height:var(--dp-lrb-nav-h);padding:.1rem .52rem;font-family:var(--font-reading);font-size:.82rem;line-height:1;text-transform:none;letter-spacing:.005em;color:#37332f;border:0;white-space:nowrap;width:auto;transition:background 120ms ease,color 120ms ease}
 html.v1[data-lrb-home="true"] .masthead-nav__item>a:hover,
-html.v1[data-lrb-home="true"] .masthead-nav__item>a:focus-visible{color:#254f60;background:#d7e9ef;text-decoration:none}
+html.v1[data-lrb-home="true"] .masthead-nav__item>a:focus-visible{color:var(--color-accent);background:#d7e9ef;text-decoration:none}
 html.v1[data-lrb-home="true"] .masthead-nav__submenu-trigger{display:inline-grid;place-items:center;width:25px;min-height:var(--dp-lrb-nav-h);padding:0;border:0;background:transparent;color:#6d6964;cursor:pointer;border-radius:0;transition:background 120ms ease,color 120ms ease}
 html.v1[data-lrb-home="true"] .masthead-nav__submenu-trigger:hover,
-html.v1[data-lrb-home="true"] .masthead-nav__submenu-trigger:focus-visible{background:#d7e9ef;color:#254f60}
+html.v1[data-lrb-home="true"] .masthead-nav__submenu-trigger:focus-visible{background:#d7e9ef;color:var(--color-accent)}
 html.v1[data-lrb-home="true"] .masthead-nav__submenu-trigger svg{width:11px;height:11px;fill:none;stroke:currentColor;stroke-width:1.5;transition:transform var(--motion-state) var(--ease-standard)}
 html.v1[data-lrb-home="true"] .masthead-nav__item.is-open .masthead-nav__submenu-trigger svg{transform:rotate(180deg)}
 html.v1[data-lrb-home="true"] .masthead-nav__submenu{position:absolute;z-index:8;top:100%;left:0;min-width:238px;width:max-content;max-width:min(320px,88vw);display:grid;padding:.25rem 0;background:var(--surface-page);border:1px solid var(--color-border);box-shadow:0 12px 30px rgba(27,25,23,.12);opacity:0;visibility:hidden;transform:translateY(-2px);pointer-events:none;transition:opacity 110ms ease,transform 110ms ease,visibility 0s linear 110ms}
 /* Seven-pixel interaction bridge: pointer can travel from label to submenu without closing it. */
 html.v1[data-lrb-home="true"] .masthead-nav__submenu::before{content:"";position:absolute;left:-1px;right:-1px;top:-8px;height:8px}
 html.v1[data-lrb-home="true"] .masthead-nav__submenu a{display:flex;align-items:center;min-height:38px;padding:.48rem .72rem;font-family:var(--font-reading);font-size:.86rem;line-height:1.18;text-transform:none;letter-spacing:0;white-space:normal;border:0;color:var(--color-text);text-decoration:none;width:auto;transition:background 110ms ease,color 110ms ease}
-html.v1[data-lrb-home="true"] .masthead-nav__submenu a:first-child{color:#1d4f96;font-weight:600}
+html.v1[data-lrb-home="true"] .masthead-nav__submenu a:first-child{color:var(--color-accent);font-weight:600}
 html.v1[data-lrb-home="true"] .masthead-nav__submenu a:not(:first-child){color:#6d7377}
 html.v1[data-lrb-home="true"] .masthead-nav__submenu a:hover,
-html.v1[data-lrb-home="true"] .masthead-nav__submenu a:focus-visible{background:#d7e9ef;color:#254f60}
+html.v1[data-lrb-home="true"] .masthead-nav__submenu a:focus-visible{background:#d7e9ef;color:var(--color-accent)}
 html.v1[data-lrb-home="true"] .masthead-nav__item:hover>.masthead-nav__submenu,
 html.v1[data-lrb-home="true"] .masthead-nav__item:focus-within>.masthead-nav__submenu,
 html.v1[data-lrb-home="true"] .masthead-nav__item.is-open>.masthead-nav__submenu{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto;transition-delay:0s}

@@ -3,14 +3,14 @@
    own bespoke styles; this sheet must never be linked from tool pages. */
 
 html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]){
-  --tools-blue:#1d4f96;
-  --tools-blue-deep:#0d2c57;
+  --tools-blue:var(--color-accent);
+  --tools-blue-deep:var(--color-accent);
   --tools-gold:#b8860b;
   --tools-pale:#eefaff;
   --tools-ink:#050505;
   --tools-muted:#67635e;
-  --tools-rule:rgba(29,79,150,.24);
-  --tools-rule-soft:rgba(29,79,150,.13);
+  --tools-rule:color-mix(in srgb,var(--color-accent) 24%,transparent);
+  --tools-rule-soft:color-mix(in srgb,var(--color-accent) 13%,transparent);
 }
 
 html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .section-context__title{color:var(--tools-blue)}
@@ -19,7 +19,7 @@ html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]
 }
 html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .section-context__links a:hover,
 html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .section-context__links a:focus-visible{
-  color:var(--tools-blue-deep);background:var(--tools-pale);border-color:rgba(29,79,150,.18)
+  color:var(--tools-blue-deep);background:var(--tools-pale);border-color:color-mix(in srgb,var(--color-accent) 18%,transparent)
 }
 
 html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) main[data-family="tools-hub"]{
@@ -123,7 +123,7 @@ html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]
   transition:background 150ms ease,box-shadow 150ms ease
 }
 html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .tools-section .id-card::before{
-  content:"";position:absolute;left:0;top:0;right:0;height:2px;background:rgba(29,79,150,.36)
+  content:"";position:absolute;left:0;top:0;right:0;height:2px;background:color-mix(in srgb,var(--color-accent) 36%,transparent)
 }
 html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .tools-section .id-card:hover,
 html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .tools-section .id-card:focus-within{

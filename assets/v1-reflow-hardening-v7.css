@@ -237,7 +237,7 @@ html.v1 [data-family="findability"] .directory-group__label span{min-width:0;ove
     bottom:0;
     left:0;
     width:2.5px;
-    background:#1d4f96;
+    background:var(--color-accent);
     pointer-events:none;
     z-index:2;
   }

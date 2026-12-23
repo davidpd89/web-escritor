@@ -48,8 +48,8 @@ html.v1 .authority-footer a{overflow-wrap:anywhere}
    legacy --color-accent-strong al azul editorial; ledgers/folios/records
    siguen neutros, sin decoracion nueva. */
 html.v1 .authority-main .eyebrow{color:#b8860b}
-html.v1 .authority-hero h1{color:#1d4f96}
-html.v1 .authority-note{border-left-color:#1d4f96}
+html.v1 .authority-hero h1{color:var(--color-accent)}
+html.v1 .authority-note{border-left-color:var(--color-accent)}
 
 @media (max-width:767px){
   html.v1 .authority-main{padding-bottom:var(--space-8)}

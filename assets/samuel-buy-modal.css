@@ -2,8 +2,8 @@
    tras validar la identidad de la página; no pertenece al CSS global.
    2026-08-29: material visual alineado con la cadena DISEÑO iniciada en #163. */
 #buy-dialog{
-  --sam-blue:#1d4f96;
-  --sam-blue-deep:#0d2c57;
+  --sam-blue:var(--color-accent);
+  --sam-blue-deep:var(--color-accent);
   --sam-gold:#b8860b;
   --sam-neutral:#6f6a64;
   --sam-pale:#eefaff;
@@ -17,7 +17,7 @@
   border-radius:0;
   background:#fff;
   color:var(--sam-ink);
-  box-shadow:0 26px 72px rgba(13,44,87,.22);
+  box-shadow:0 26px 72px color-mix(in srgb,var(--color-accent) 22%,transparent);
   overflow:auto;
 }
 #buy-dialog::backdrop{background:rgba(5,5,5,.58);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
@@ -30,7 +30,7 @@
 }
 #buy-dialog .buy-dialog-close{
   position:absolute;top:1rem;right:1rem;width:44px;height:44px;padding:0;
-  display:grid;place-items:center;border:1px solid rgba(29,79,150,.35);border-radius:50%;
+  display:grid;place-items:center;border:1px solid color-mix(in srgb,var(--color-accent) 35%,transparent);border-radius:50%;
   background:#fff;color:var(--sam-blue);font-size:1rem;line-height:1;cursor:pointer;
   transition:color .18s,background .18s,border-color .18s;
 }
@@ -52,14 +52,14 @@
 }
 #buy-dialog .buy-option{
   display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;align-items:center;
-  gap:.1rem .9rem;padding:1rem .2rem;border:0;border-bottom:1px solid rgba(29,79,150,.35);border-radius:0;
+  gap:.1rem .9rem;padding:1rem .2rem;border:0;border-bottom:1px solid color-mix(in srgb,var(--color-accent) 35%,transparent);border-radius:0;
   background:#fff;color:var(--sam-ink);text-decoration:none;transition:background .18s,color .18s;
 }
 #buy-dialog .buy-option:last-child{border-bottom:0}
 #buy-dialog .buy-option:hover,#buy-dialog .buy-option:focus-visible{
   background:var(--sam-pale);color:var(--sam-blue-deep);outline:2px solid var(--sam-gold);outline-offset:2px;transform:none
 }
-#buy-dialog .buy-option--primary{border-color:rgba(29,79,150,.35);background:var(--sam-pale);color:var(--sam-ink)}
+#buy-dialog .buy-option--primary{border-color:color-mix(in srgb,var(--color-accent) 35%,transparent);background:var(--sam-pale);color:var(--sam-ink)}
 #buy-dialog .buy-option-vendor{grid-column:1;grid-row:1;color:var(--sam-ink);font-size:.95rem;font-weight:700}
 #buy-dialog .buy-option-format{grid-column:1;grid-row:2;margin-top:.1rem;color:var(--sam-neutral);font-size:.78rem}
 #buy-dialog .buy-option-cta{

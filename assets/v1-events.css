@@ -4,8 +4,8 @@
    reflow específicos de la página marcada con data-page="events". */
 
 html.v1 [data-page="events"]{
-  --events-blue:#1d4f96;
-  --events-blue-deep:#0d2c57;
+  --events-blue:var(--color-accent);
+  --events-blue-deep:var(--color-accent);
   --events-gold:#b8860b;
   --events-gold-text:#956900;
   --events-pale:#f1f9ff;

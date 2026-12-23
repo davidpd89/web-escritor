@@ -1,16 +1,16 @@
 /* Cuaderno editorial publication identity.
-   Loaded by /cuaderno/, individual articles and the Temas family (#279):
+   Loaded by /cuaderno/, individual articles and the Temas family (var(--color-accent)):
    the prose itself stays on the shared v1-editorial.css reading system --
    only headers, rails, breadcrumbs and index chrome take azul/dorado. */
 
 html.v1[data-editorial-context="cuaderno"]{
-  --cuaderno-blue:#1d4f96;
-  --cuaderno-blue-deep:#0d2c57;
+  --cuaderno-blue:var(--color-accent);
+  --cuaderno-blue-deep:var(--color-accent);
   --cuaderno-gold:#b8860b;
   --cuaderno-pale:#eefaff;
   --cuaderno-ink:#050505;
   --cuaderno-neutral:#6f6a64;
-  --cuaderno-rule:rgba(29,79,150,.28);
+  --cuaderno-rule:color-mix(in srgb,var(--color-accent) 28%,transparent);
 }
 
 html.v1[data-editorial-context="cuaderno"] .section-context__title{color:var(--cuaderno-blue)}
@@ -131,7 +131,7 @@ html.v1[data-editorial-context="cuaderno"] .site-footer h2,
 html.v1[data-editorial-context="cuaderno"] .site-footer .brand__name{color:var(--cuaderno-blue)}
 html.v1[data-editorial-context="cuaderno"] .back-to-top{border-color:var(--cuaderno-blue);box-shadow:inset 0 -2px 0 var(--cuaderno-gold)}
 
-/* Article headers (#279): same masthead identity as the hub, article-title scale. */
+/* Article headers (var(--color-accent)): same masthead identity as the hub, article-title scale. */
 html.v1[data-editorial-context="cuaderno"] .article-header{
   border-bottom:0;
   background:linear-gradient(var(--cuaderno-blue),var(--cuaderno-blue)) left calc(100% - 4px)/100% 1.5px no-repeat,
@@ -144,7 +144,7 @@ html.v1[data-editorial-context="cuaderno"] .article-header .eyebrow{
 }
 html.v1[data-editorial-context="cuaderno"] .article-header h1{color:var(--cuaderno-blue);-webkit-text-stroke:.1px rgba(184,134,11,.34)}
 
-/* Temas family (#279): collections hub + topic detail share the same identity. */
+/* Temas family (var(--color-accent)): collections hub + topic detail share the same identity. */
 html.v1[data-editorial-context="cuaderno"] .cuaderno-topics-breadcrumb a{color:var(--cuaderno-blue)}
 html.v1[data-editorial-context="cuaderno"] .cuaderno-topics-breadcrumb a:hover{text-decoration-color:var(--cuaderno-gold)}
 html.v1[data-editorial-context="cuaderno"] .cuaderno-topics-hero{

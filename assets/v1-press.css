@@ -5,8 +5,8 @@
 
 @media screen{
   html.v1 [data-page="press"]{
-    --press-blue:#1d4f96;
-    --press-blue-deep:#0d2c57;
+    --press-blue:var(--color-accent);
+    --press-blue-deep:var(--color-accent);
     --press-gold:#b8860b;
     --press-gold-text:#956900;
     --press-pale:#f1f9ff;

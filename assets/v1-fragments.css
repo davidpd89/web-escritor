@@ -4,9 +4,9 @@
    evolve/review in its own PR. */
 
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress]{
-  --frag-blue:#1d4f96;
-  --frag-blue-deep:#0d2c57;
-  --frag-header-blue:#0a4d9f;
+  --frag-blue:var(--color-accent);
+  --frag-blue-deep:var(--color-accent);
+  --frag-header-blue:var(--color-accent);
   --frag-gold:#b8860b;
   --frag-neutral:#6f6a64;
   --frag-pale:#eefaff;
@@ -21,9 +21,9 @@ html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .readin
 
 /* Context navigation and shared shell, matching the approved Manecillas page. */
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .section-context{
-  border-color:rgba(29,79,150,.22);
+  border-color:color-mix(in srgb,var(--color-accent) 22%,transparent);
   background:#fff;
-  box-shadow:0 1px 0 rgba(29,79,150,.08),0 5px 14px rgba(23,20,18,.025);
+  box-shadow:0 1px 0 color-mix(in srgb,var(--color-accent) 8%,transparent),0 5px 14px rgba(23,20,18,.025);
 }
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .section-context__title{color:var(--frag-blue)}
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .section-context__links a[aria-current="page"]{
@@ -35,7 +35,7 @@ html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .sectio
 }
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress] :is(.header-search,.header-home,.header-sitemap,.header-contact,.explore-trigger):hover,
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress] :is(.header-search,.header-home,.header-sitemap,.header-contact,.explore-trigger):focus-visible{
-  color:var(--frag-header-blue);background:var(--frag-pale);border-color:rgba(10,77,159,.22)
+  color:var(--frag-header-blue);background:var(--frag-pale);border-color:color-mix(in srgb,var(--color-accent) 22%,transparent)
 }
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .explore-dialog{border-right-color:var(--frag-blue)}
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .explore-dialog__head{border-bottom-color:var(--frag-gold)}
@@ -45,7 +45,7 @@ html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .explor
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .explore-row:focus-visible .explore-row__body strong,
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .explore-children a:hover,
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .explore-children a:focus-visible{color:var(--frag-blue)}
-html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .explore-row__toggle{color:var(--frag-blue);border-color:rgba(29,79,150,.35)}
+html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .explore-row__toggle{color:var(--frag-blue);border-color:color-mix(in srgb,var(--color-accent) 35%,transparent)}
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .explore-row__toggle:hover,
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .explore-row__toggle:focus-visible{color:#fff;background:var(--frag-blue);border-color:var(--frag-blue)}
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .explore-children{border-left-color:var(--frag-gold)}
@@ -134,7 +134,7 @@ html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .fragme
   background-repeat:no-repeat,no-repeat;background-size:100% 1.5px,100% 1.5px;background-position:left top,left bottom
 }
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .fragment-index__list{list-style:none;margin:0;padding:0;display:grid}
-html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .fragment-index__item+.fragment-index__item{border-top:1px solid rgba(29,79,150,.42)}
+html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .fragment-index__item+.fragment-index__item{border-top:1px solid color-mix(in srgb,var(--color-accent) 42%,transparent)}
 html.v1[data-editorial-context="manecillas"] body[data-reading-progress] .fragment-index__link{
   position:relative;display:grid;grid-template-columns:minmax(6.75rem,8rem) minmax(0,1fr);align-items:center;
   gap:clamp(.75rem,2vw,1.5rem);min-height:64px;padding:.95rem .9rem;text-decoration:none;overflow-wrap:anywhere;background:#fff

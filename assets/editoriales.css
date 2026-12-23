@@ -27,15 +27,15 @@ html.v1 [data-editoriales-directory] .id-card__actions{margin-block-start:.75rem
    the closed-state ledger is nested inside a finding block there, while publisher
    detail pages keep their spec ledger directly under the section. */
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-family="tool"] .tool-findings-block > .spec-ledger){
-  --method-blue:#1d4f96;
-  --method-blue-deep:#0d2c57;
+  --method-blue:var(--color-accent);
+  --method-blue-deep:var(--color-accent);
   --method-gold:#b8860b;
   --method-gold-text:#9b6e00;
   --method-pale:#eefaff;
   --method-ink:#050505;
   --method-muted:#67635e;
-  --method-rule:rgba(29,79,150,.24);
-  --method-rule-soft:rgba(29,79,150,.13);
+  --method-rule:color-mix(in srgb,var(--color-accent) 24%,transparent);
+  --method-rule-soft:color-mix(in srgb,var(--color-accent) 13%,transparent);
 }
 
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-family="tool"] .tool-findings-block > .spec-ledger) .section-context__title{color:var(--method-blue)}
@@ -44,7 +44,7 @@ html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-family="t
 }
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-family="tool"] .tool-findings-block > .spec-ledger) .section-context__links a:hover,
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-family="tool"] .tool-findings-block > .spec-ledger) .section-context__links a:focus-visible{
-  color:var(--method-blue-deep);background:var(--method-pale);border-color:rgba(29,79,150,.18)
+  color:var(--method-blue-deep);background:var(--method-pale);border-color:color-mix(in srgb,var(--color-accent) 18%,transparent)
 }
 
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-family="tool"] .tool-findings-block > .spec-ledger) main#contenido>.book-breadcrumb{color:var(--method-muted)}
@@ -163,15 +163,15 @@ html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-family="t
    Scope is exclusive to the directory hub via data-editoriales-directory so
    publisher detail pages and the Metodología protocol retain their own grammar. */
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-editoriales-directory]){
-  --directory-blue:#1d4f96;
-  --directory-blue-deep:#0d2c57;
+  --directory-blue:var(--color-accent);
+  --directory-blue-deep:var(--color-accent);
   --directory-gold:#b8860b;
   --directory-gold-text:#9b6e00;
   --directory-pale:#eefaff;
   --directory-ink:#050505;
   --directory-muted:#67635e;
-  --directory-rule:rgba(29,79,150,.24);
-  --directory-rule-soft:rgba(29,79,150,.13);
+  --directory-rule:color-mix(in srgb,var(--color-accent) 24%,transparent);
+  --directory-rule-soft:color-mix(in srgb,var(--color-accent) 13%,transparent);
 }
 
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-editoriales-directory]) .section-context__title{color:var(--directory-blue)}
@@ -180,7 +180,7 @@ html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-editorial
 }
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-editoriales-directory]) .section-context__links a:hover,
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-editoriales-directory]) .section-context__links a:focus-visible{
-  color:var(--directory-blue-deep);background:var(--directory-pale);border-color:rgba(29,79,150,.18)
+  color:var(--directory-blue-deep);background:var(--directory-pale);border-color:color-mix(in srgb,var(--color-accent) 18%,transparent)
 }
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-editoriales-directory]) main#contenido>.book-breadcrumb{color:var(--directory-muted)}
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-editoriales-directory]) main#contenido>.book-breadcrumb a{
@@ -234,7 +234,7 @@ html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-editorial
 }
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-editoriales-directory]) .tool-input:focus,
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-editoriales-directory]) .tool-select:focus{
-  border-color:var(--directory-blue);box-shadow:0 0 0 2px rgba(29,79,150,.14)
+  border-color:var(--directory-blue);box-shadow:0 0 0 2px color-mix(in srgb,var(--color-accent) 14%,transparent)
 }
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-editoriales-directory]) .tool-check{
   grid-column:1;align-self:center;margin:0;color:var(--directory-ink)
@@ -284,7 +284,7 @@ html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-editorial
   min-height:2rem;padding:.28rem .65rem;border-color:var(--directory-rule);background:#fff;color:var(--directory-blue-deep);font-size:.72rem
 }
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-editoriales-directory]) [data-editoriales-directory] .editorial-badge--open{
-  border-color:rgba(29,79,150,.42);background:var(--directory-pale);color:var(--directory-blue-deep)
+  border-color:color-mix(in srgb,var(--color-accent) 42%,transparent);background:var(--directory-pale);color:var(--directory-blue-deep)
 }
 html.v1[data-editorial-context="herramientas"]:has(main#contenido[data-editoriales-directory]) [data-editoriales-directory] .editorial-badge--closed{
   border-style:dashed;background:#fff;color:var(--directory-muted)

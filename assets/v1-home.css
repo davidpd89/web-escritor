@@ -207,9 +207,9 @@ html.v1 .faq-master > summary.book-section__label h2::after{
   display:inline-block;
   margin-left:.75rem;
   padding:.15rem .65rem;
-  border:1px solid #1d4f96;
+  border:1px solid var(--color-accent);
   border-radius:999px;
-  color:#1d4f96;
+  color:var(--color-accent);
   font-family:var(--font-ui);
   font-size:.68rem;
   font-weight:700;
@@ -229,8 +229,6 @@ html.v1[data-lrb-home="true"]{
   --surface-quiet:#f7f8f9;
   --color-border:rgba(0,0,0,.18);
   --color-muted:#50565b;
-  --color-accent:#1d4f96;
-  --color-accent-strong:#1d4f96;
   --home-image-blue:#f1f8fc;
   --home-image-blue-deep:#e5f3fa;
   background:#fff;
@@ -266,7 +264,7 @@ html.v1[data-lrb-home="true"] .masthead__logo-image{
   object-position:center center;
   margin:0 auto;
 }
-html.v1[data-lrb-home="true"] .masthead__kicker{font-family:var(--font-ui);font-weight:800;color:#1d4f96;letter-spacing:.15em}
+html.v1[data-lrb-home="true"] .masthead__kicker{font-family:var(--font-ui);font-weight:800;color:var(--color-accent);letter-spacing:.15em}
 /* The wavy version (a repeated sine-wave SVG tile) was tried and rejected
    by the author -- "no me gustan las ondas, mejor igual que el section
    break de abajo para que encaje" -- so this is now the exact same
@@ -279,7 +277,7 @@ html.v1[data-lrb-home="true"] .masthead-nav{
   box-shadow:none;
   position:relative;
   padding-bottom:8px;
-  background-image:linear-gradient(#1d4f96,#1d4f96),linear-gradient(#b8860b,#b8860b);
+  background-image:linear-gradient(var(--color-accent),var(--color-accent)),linear-gradient(#b8860b,#b8860b);
   background-repeat:no-repeat,no-repeat;
   background-size:100% 1.5px,100% 1.5px;
   background-position:left bottom 5px,left bottom;
@@ -291,7 +289,7 @@ html.v1[data-lrb-home="true"] .masthead-nav::after{
   left:50%;
   width:8px;
   height:8px;
-  background:#1d4f96;
+  background:var(--color-accent);
   transform:translate(-50%,50%) rotate(45deg);
   pointer-events:none;
 }
@@ -305,7 +303,7 @@ html.v1[data-lrb-home="true"] .masthead-nav__list a{
   color:#050505;
 }
 html.v1[data-lrb-home="true"] .masthead-nav__list a:hover,
-html.v1[data-lrb-home="true"] .masthead-nav__list a:focus-visible{color:#1d4f96;border-color:#1d4f96}
+html.v1[data-lrb-home="true"] .masthead-nav__list a:focus-visible{color:var(--color-accent);border-color:var(--color-accent)}
 
 html.v1[data-lrb-home="true"] .yale-home-flow{
   box-sizing:border-box;
@@ -367,7 +365,7 @@ html.v1[data-lrb-home="true"] .yale-signup__copy .editorial-card__eyebrow{
      off-hue mistake fixed on the h1 below, and having the kicker on a
      different gold than everywhere else (h1 stroke, avatar ring, nav wave)
      was exactly the inconsistency the author flagged. #b8860b is now the
-     one gold used everywhere; #1d4f96 is the one blue. */
+     one gold used everywhere; var(--color-accent) is the one blue. */
   color:#b8860b;
 }
 /* Subtle underline highlight spanning the full "Obra actual" width, cropped
@@ -412,7 +410,7 @@ html.v1[data-lrb-home="true"] .yale-home-issue__heading h2{
   letter-spacing:-.018em;
   /* Solid blue + thin gold outline (option 3 of the 5-way comparison) --
      a blue-to-gold gradient was tried at several splits (50/50, 70/30) and
-     a vertical version, all rejected by the author. #1d4f96 (8.04:1
+     a vertical version, all rejected by the author. var(--color-accent) (8.04:1
      against white) for the fill, #b8860b (goldenrod, already validated for
      the kicker) for the stroke.
      Width bumped from 0.35px to 1px (author: "pulsando F5 varias veces las
@@ -426,7 +424,7 @@ html.v1[data-lrb-home="true"] .yale-home-issue__heading h2{
      Herramientas/Agenda section heads, Novedades/Install heading, FAQ
      heading) for consistency -- not to the ~20 other stroke instances on
      other pages, which weren't reported and are a separate, larger change. */
-  color:#1d4f96;
+  color:var(--color-accent);
   -webkit-text-stroke:1px rgba(184,134,11,.55);
   overflow-wrap:anywhere;
   text-wrap:balance;
@@ -538,7 +536,7 @@ html.v1[data-lrb-home="true"] .home-event h3 a{color:inherit;text-decoration:non
 html.v1[data-lrb-home="true"] .yale-lead__copy h3 a:hover,
 html.v1[data-lrb-home="true"] .yale-tile h3 a:hover,
 html.v1[data-lrb-home="true"] .yale-rail-card h3 a:hover,
-html.v1[data-lrb-home="true"] .home-event h3 a:hover{text-decoration:underline;text-decoration-color:#1d4f96;text-underline-offset:.12em}
+html.v1[data-lrb-home="true"] .home-event h3 a:hover{text-decoration:underline;text-decoration-color:var(--color-accent);text-underline-offset:.12em}
 html.v1[data-lrb-home="true"] .yale-lead__deck{
   margin:.2rem 0 .75rem;
   max-width:19ch;
@@ -568,12 +566,12 @@ html.v1[data-lrb-home="true"] .yale-text-link{
   font-weight:400;
   letter-spacing:0;
   text-transform:none;
-  color:#1d4f96;
+  color:var(--color-accent);
   text-decoration:none;
 }
 html.v1[data-lrb-home="true"] .yale-lead__copy .editorial-card__meta{display:block;margin-top:.85rem}
 html.v1[data-lrb-home="true"] .yale-text-link:hover,
-html.v1[data-lrb-home="true"] .yale-text-link:focus-visible{color:#0d2c57}
+html.v1[data-lrb-home="true"] .yale-text-link:focus-visible{color:var(--color-accent)}
 html.v1[data-lrb-home="true"] .yale-text-link::after{content:"\2192";color:currentColor}
 /* Same cursive treatment as .yale-text-link (author: "agenda archivo
    tampoco has hecho todo lo que he pedido") -- .home-event__link is a
@@ -584,17 +582,17 @@ html.v1[data-lrb-home="true"] .home-event__link{
   font-weight:400;
   letter-spacing:0;
   text-transform:none;
-  color:#1d4f96;
+  color:var(--color-accent);
   text-decoration:none;
 }
 /* Keep the events-only action class on the exact same interaction colour as
-   the base .yale-text-link. #004f73 belonged to the previous palette and was
+   the base .yale-text-link. var(--color-accent) belonged to the previous palette and was
    the last visible hover-state leak after round 7 unified the normal state. */
 html.v1[data-lrb-home="true"] .home-event__link:hover,
-html.v1[data-lrb-home="true"] .home-event__link:focus-visible{color:#0d2c57}
+html.v1[data-lrb-home="true"] .home-event__link:focus-visible{color:var(--color-accent)}
 html.v1[data-lrb-home="true"] .home-event__link::after{content:"\2192";margin-left:.35rem;color:currentColor}
 /* Rail dividers unified to the page's blue/gold palette (author request) --
-   #1d4f96 replaces the plain #0075b8. Clarified after the first pass: not
+   var(--color-accent) replaces the plain var(--color-accent). Clarified after the first pass: not
    one divider blue and the next gold, but every divider is its own 3-line
    stack (blue, then a slightly wider gold, then blue again) directly under
    each card's "Abrir" link. Each card is pulled flush to the rail's own
@@ -610,7 +608,7 @@ html.v1[data-lrb-home="true"] .home-event__link::after{content:"\2192";margin-le
    wasn't). A background gradient isn't rounded the same way, so this now
    renders at the same true thickness. */
 html.v1[data-lrb-home="true"] .yale-rail{
-  background-image:linear-gradient(90deg,#1d4f96,#1d4f96);
+  background-image:linear-gradient(90deg,var(--color-accent),var(--color-accent));
   background-repeat:no-repeat;
   background-size:2.5px 100%;
   background-position:top left;
@@ -620,7 +618,7 @@ html.v1[data-lrb-home="true"] .yale-rail-card{
   margin-left:calc(-1 * clamp(1.2rem,2.6vw,2rem));
   padding:clamp(1.2rem,2vw,1.7rem) 0 clamp(1.2rem,2vw,1.7rem) clamp(1.2rem,2.6vw,2rem);
   border-bottom:0;
-  background-image:linear-gradient(#1d4f96,#1d4f96),linear-gradient(#b8860b,#b8860b),linear-gradient(#1d4f96,#1d4f96);
+  background-image:linear-gradient(var(--color-accent),var(--color-accent)),linear-gradient(#b8860b,#b8860b),linear-gradient(var(--color-accent),var(--color-accent));
   background-repeat:no-repeat,no-repeat,no-repeat;
   background-size:100% 1.5px,100% 2.5px,100% 1.5px;
   background-position:left bottom 8px,left bottom 4px,left bottom 0;
@@ -637,9 +635,9 @@ html.v1[data-lrb-home="true"] .yale-rail-card p:not(.editorial-card__eyebrow){ma
    gradients, so they stretch cleanly to any section width with no
    distortion) plus a small diamond centered on top via ::after (a fixed
    px size, not stretched, so it stays a true diamond instead of an
-   ellipse). #1d4f96 (blue, top line) and #b8860b (gold, bottom line) --
+   ellipse). var(--color-accent) (blue, top line) and #b8860b (gold, bottom line) --
    the same two tones used everywhere else on this page now -- replace the
-   plain #0075b8 border for consistency. */
+   plain var(--color-accent) border for consistency. */
 /* margin-top:0, not clamp(): every one of these sections is always
    preceded by another one (hero/works/samuel/tools/reading/events/install-
    web), never the page's own top, so a nonzero margin-top here just
@@ -665,7 +663,7 @@ html.v1[data-lrb-home="true"] .yale-signup{
   margin-top:0;
   border-top:0;
   padding-top:28px;
-  background-image:linear-gradient(#1d4f96,#1d4f96),linear-gradient(#b8860b,#b8860b);
+  background-image:linear-gradient(var(--color-accent),var(--color-accent)),linear-gradient(#b8860b,#b8860b);
   background-repeat:no-repeat,no-repeat;
   background-size:100% 1.5px,100% 1.5px;
   background-position:top left,left 5px;
@@ -680,7 +678,7 @@ html.v1[data-lrb-home="true"] .yale-signup::after{
   left:50%;
   width:8px;
   height:8px;
-  background:#1d4f96;
+  background:var(--color-accent);
   transform:translate(-50%,-50%) rotate(45deg);
   pointer-events:none;
 }
@@ -713,7 +711,7 @@ html.v1[data-lrb-home="true"] .home-events h2{
   font-family:'Manrope Display','Manrope Fallback','Avenir Next',Avenir,'Segoe UI',sans-serif;
   font-size:clamp(1.55rem,2.6vw,2.3rem);
   line-height:1.05;
-  color:#1d4f96;
+  color:var(--color-accent);
   -webkit-text-stroke:1px rgba(184,134,11,.55);
 }
 html.v1[data-lrb-home="true"] .yale-tile-grid,
@@ -721,7 +719,7 @@ html.v1[data-lrb-home="true"] .home-events__grid{
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
   border-top:1px solid #b8860b;
-  border-left:1px solid #1d4f96;
+  border-left:1px solid var(--color-accent);
 }
 html.v1[data-lrb-home="true"] .yale-tile-grid--reading{grid-template-columns:repeat(4,minmax(0,1fr))}
 html.v1[data-lrb-home="true"] .yale-tile-grid--tools{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -748,7 +746,7 @@ html.v1[data-lrb-home="true"] .yale-tile-grid--works .yale-tile:nth-child(3)::be
   bottom:0;
   width:1px;
   height:2.25rem;
-  background:#1d4f96;
+  background:var(--color-accent);
 }
 html.v1[data-lrb-home="true"] .yale-tile-grid--works .yale-tile:nth-child(1)::after,
 html.v1[data-lrb-home="true"] .yale-tile-grid--works .yale-tile:nth-child(2)::after,
@@ -794,7 +792,7 @@ html.v1[data-lrb-home="true"] .home-event{
   min-width:0;
   padding:clamp(1.1rem,2vw,1.55rem);
   background:#fff;
-  border-right:1px solid #1d4f96;
+  border-right:1px solid var(--color-accent);
   border-bottom:1px solid #b8860b;
 }
 html.v1[data-lrb-home="true"] .yale-tile{min-height:18rem}
@@ -864,10 +862,10 @@ html.v1[data-lrb-home="true"] .home-events__grid{
    blue/gold motif across the whole home page, not just the hero) --
    background-image instead of border-left (border-width rounds to the
    nearest device pixel and wouldn't reliably match the gold line weight),
-   #1d4f96 instead of #0075b8, and the same 3-line blue/gold/blue stack
+   var(--color-accent) instead of var(--color-accent), and the same 3-line blue/gold/blue stack
    under each card instead of a single flat border-bottom. */
 html.v1[data-lrb-home="true"] .home-events__grid{
-  background-image:linear-gradient(90deg,#1d4f96,#1d4f96);
+  background-image:linear-gradient(90deg,var(--color-accent),var(--color-accent));
   background-repeat:no-repeat;
   background-size:2.5px 100%;
   background-position:top left;
@@ -880,7 +878,7 @@ html.v1[data-lrb-home="true"] .home-events__grid{
    intended stacked behaviour; desktop overrides below move the visual rail
    to the actual seam where the stack's horizontal rules end. */
 html.v1[data-lrb-home="true"] .yale-feature-book{
-  background-image:linear-gradient(90deg,#1d4f96,#1d4f96);
+  background-image:linear-gradient(90deg,var(--color-accent),var(--color-accent));
   background-repeat:no-repeat;
   background-size:2.5px 100%;
   background-position:top left;
@@ -910,7 +908,7 @@ html.v1[data-lrb-home="true"] .home-events__grid .home-event{
   min-height:0;
   margin-left:calc(-1 * clamp(1.2rem,2.6vw,2rem));
   padding:clamp(1.2rem,2vw,1.7rem) 0 clamp(1.2rem,2vw,1.7rem) clamp(1.2rem,2.6vw,2rem);
-  background-image:linear-gradient(#1d4f96,#1d4f96),linear-gradient(#b8860b,#b8860b),linear-gradient(#1d4f96,#1d4f96);
+  background-image:linear-gradient(var(--color-accent),var(--color-accent)),linear-gradient(#b8860b,#b8860b),linear-gradient(var(--color-accent),var(--color-accent));
   background-repeat:no-repeat,no-repeat,no-repeat;
   background-size:100% 1.5px,100% 2.5px,100% 1.5px;
   background-position:left bottom 8px,left bottom 4px,left bottom 0;
@@ -951,7 +949,7 @@ html.v1[data-lrb-home="true"] .yale-feature--samuel .yale-feature-book{
    feature becomes a single column. */
 @media(min-width:1101px){
   html.v1[data-lrb-home="true"] .yale-feature--samuel .yale-feature__stack{
-    background-image:linear-gradient(90deg,#1d4f96,#1d4f96);
+    background-image:linear-gradient(90deg,var(--color-accent),var(--color-accent));
     background-repeat:no-repeat;
     background-size:2.5px 100%;
     background-position:top right;
@@ -1014,7 +1012,7 @@ html.v1[data-lrb-home="true"] .yale-feature-book h3{
 html.v1[data-lrb-home="true"] .yale-feature-card h3 a,
 html.v1[data-lrb-home="true"] .yale-feature-book h3 a{color:inherit;text-decoration:none}
 html.v1[data-lrb-home="true"] .yale-feature-card h3 a:hover,
-html.v1[data-lrb-home="true"] .yale-feature-book h3 a:hover{text-decoration:underline;text-decoration-color:#1d4f96;text-underline-offset:.12em}
+html.v1[data-lrb-home="true"] .yale-feature-book h3 a:hover{text-decoration:underline;text-decoration-color:var(--color-accent);text-underline-offset:.12em}
 html.v1[data-lrb-home="true"] .yale-feature-card p:not(.editorial-card__eyebrow),
 html.v1[data-lrb-home="true"] .yale-feature-book p:not(.editorial-card__eyebrow){
   margin:0 0 1rem;
@@ -1072,7 +1070,7 @@ html.v1[data-lrb-home="true"] .home-event__media{
    the photo into a heavy card. */
 html.v1[data-lrb-home="true"] .home-event--lead .home-event__media{
   aspect-ratio:4/5;
-  border:1px solid #1d4f96;
+  border:1px solid var(--color-accent);
   box-shadow:0 0 0 2px #fff,0 0 0 3px #b8860b;
 }
 html.v1[data-lrb-home="true"] .home-event__media img{
@@ -1082,7 +1080,7 @@ html.v1[data-lrb-home="true"] .home-event__media img{
   object-position:center 40%;
   filter:saturate(.9) contrast(.98);
 }
-html.v1[data-lrb-home="true"] .home-event time{font-family:var(--font-ui);font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#1d4f96}
+html.v1[data-lrb-home="true"] .home-event time{font-family:var(--font-ui);font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--color-accent)}
 /* Lives inside .home-events__grid, as a 4th stacked item after the three
    event cards -- not a separate full-width bar below the whole feature
    grid. Its own copy is short enough not to need the events' time/link
@@ -1094,13 +1092,13 @@ html.v1[data-lrb-home="true"] .home-events__cta{
   gap:.6rem;
   padding:clamp(1.1rem,2vw,1.55rem);
   background:#eefaff;
-  border-right:1px solid #1d4f96;
+  border-right:1px solid var(--color-accent);
   /* Blue, not gold -- the callout is "closed" by the same blue rail/border
      that frames it on the left/right, not a stray gold accent line
      (author, 2026-09-02: "esa amarilla desaparecer... la raya azul ser
      cerrado"). Gold stays reserved for the triple-line dividers between
      cards above; this box's own border is a single continuous blue box. */
-  border-bottom:1px solid #1d4f96;
+  border-bottom:1px solid var(--color-accent);
 }
 html.v1[data-lrb-home="true"] .home-events__cta h3{margin:0;font-size:clamp(1rem,1.4vw,1.18rem);line-height:1.2;font-weight:400}
 html.v1[data-lrb-home="true"] .home-events__cta p{margin:0;font-family:var(--font-reading);font-size:.92rem;line-height:1.4;color:#2a2e31}
@@ -1118,7 +1116,7 @@ html.v1[data-lrb-home="true"] .install-web::before{display:none}
    section-break motif as the others instead of silently reverting to no
    divider at all. */
 html.v1[data-lrb-home="true"] .install-web{
-  background-image:linear-gradient(#1d4f96,#1d4f96),linear-gradient(#b8860b,#b8860b);
+  background-image:linear-gradient(var(--color-accent),var(--color-accent)),linear-gradient(#b8860b,#b8860b);
   background-repeat:no-repeat,no-repeat;
   background-size:100% 1.5px,100% 1.5px;
   background-position:top left,left 5px;
@@ -1127,7 +1125,7 @@ html.v1[data-lrb-home="true"] .install-web::after{display:block}
 /* Same blue-fill + gold-outline treatment as every other section title
    (author request to unify text-by-text) instead of plain black. */
 html.v1[data-lrb-home="true"] .install-web h2,
-html.v1[data-lrb-home="true"] .yale-signup h2{font-family:'Manrope Display','Manrope Fallback','Avenir Next',Avenir,'Segoe UI',sans-serif;color:#1d4f96;-webkit-text-stroke:1px rgba(184,134,11,.55)}
+html.v1[data-lrb-home="true"] .yale-signup h2{font-family:'Manrope Display','Manrope Fallback','Avenir Next',Avenir,'Segoe UI',sans-serif;color:var(--color-accent);-webkit-text-stroke:1px rgba(184,134,11,.55)}
 html.v1[data-lrb-home="true"] .install-web__status{color:#2a2e31}
 html.v1[data-lrb-home="true"] .install-web,
 html.v1[data-lrb-home="true"] .yale-signup{
@@ -1174,10 +1172,10 @@ html.v1[data-lrb-home="true"] .yale-signup .form-submit{
 html.v1[data-lrb-home="true"] .install-web__button,
 html.v1[data-lrb-home="true"] .form-submit,
 html.v1[data-lrb-home="true"] .header-buy{
-  border:1px solid #0a4d9f;
+  border:1px solid var(--color-accent);
   border-radius:4px;
   background:#fff;
-  color:#0a4d9f;
+  color:var(--color-accent);
   font-family:var(--font-ui);
   font-weight:800;
   text-transform:uppercase;
@@ -1185,13 +1183,13 @@ html.v1[data-lrb-home="true"] .header-buy{
   white-space:normal;
   overflow-wrap:anywhere;
 }
-/* #0a4d9f is deliberately the logo/header blue. Content controls return to
+/* var(--color-accent) is deliberately the logo/header blue. Content controls return to
    the canonical page blue so the body does not carry two competing blues;
    .header-buy intentionally remains untouched above. */
 html.v1[data-lrb-home="true"] .install-web__button,
 html.v1[data-lrb-home="true"] .form-submit{
-  border-color:#1d4f96;
-  color:#1d4f96;
+  border-color:var(--color-accent);
+  color:var(--color-accent);
 }
 
 @media(max-width:1100px){
@@ -1248,7 +1246,7 @@ html.v1[data-lrb-home="true"] .form-submit{
    same two tones as everywhere else on the page, home-scoped since
    .social-icon itself (v1-shell-base.css) is shared sitewide and this is
    a home-page-only treatment for now. */
-html.v1[data-lrb-home="true"] .social-icon:nth-child(odd){border-color:#1d4f96}
+html.v1[data-lrb-home="true"] .social-icon:nth-child(odd){border-color:var(--color-accent)}
 html.v1[data-lrb-home="true"] .social-icon:nth-child(even){border-color:#b8860b}
 
 /* HOME finalization — corrective geometry, not a new visual direction. */
@@ -1275,7 +1273,7 @@ html.v1[data-lrb-home="true"] .home-events__grid::before{
   bottom:0;
   left:0;
   width:2.5px;
-  background:#1d4f96;
+  background:var(--color-accent);
   pointer-events:none;
   z-index:2;
 }
@@ -1314,13 +1312,13 @@ html.v1[data-lrb-home="true"] .home-events__cta .yale-text-link{
   font-weight:400;
   letter-spacing:0;
   text-transform:none;
-  color:#1d4f96;
+  color:var(--color-accent);
   text-decoration:none;
   border-bottom:0;
   padding-bottom:0;
 }
 html.v1[data-lrb-home="true"] .home-events__cta .yale-text-link:hover,
-html.v1[data-lrb-home="true"] .home-events__cta .yale-text-link:focus-visible{color:#0d2c57}
+html.v1[data-lrb-home="true"] .home-events__cta .yale-text-link:focus-visible{color:var(--color-accent)}
 
 /* #faq format parity with the rest of the flow (author: "Preguntas
    frecuentes debería tener el mismo formato que novedades y acceso
@@ -1341,7 +1339,7 @@ html.v1[data-lrb-home="true"] .yale-home-flow #faq{
   margin-top:0;
   border-top:0;
   padding:28px 0 clamp(1.5rem,3vw,2.4rem);
-  background-image:linear-gradient(#1d4f96,#1d4f96),linear-gradient(#b8860b,#b8860b);
+  background-image:linear-gradient(var(--color-accent),var(--color-accent)),linear-gradient(#b8860b,#b8860b);
   background-repeat:no-repeat,no-repeat;
   background-size:100% 1.5px,100% 1.5px;
   background-position:top left,left 5px;
@@ -1353,7 +1351,7 @@ html.v1[data-lrb-home="true"] .yale-home-flow #faq::after{
   left:50%;
   width:8px;
   height:8px;
-  background:#1d4f96;
+  background:var(--color-accent);
   transform:translate(-50%,-50%) rotate(45deg);
   pointer-events:none;
 }
@@ -1390,7 +1388,7 @@ html.v1[data-lrb-home="true"] .yale-home-flow #faq .book-section__label h2{
   font-weight:800;
   line-height:1.05;
   letter-spacing:-.018em;
-  color:#1d4f96;
+  color:var(--color-accent);
   -webkit-text-stroke:1px rgba(184,134,11,.55);
 }
 html.v1[data-lrb-home="true"] .yale-home-flow #faq .faq-native{
@@ -1404,16 +1402,16 @@ html.v1[data-lrb-home="true"] .yale-home-flow #faq .faq-native{
    still correct on every other page; only Home was reworked into the
    blue/gold system, so only Home needs the launcher to match it. */
 html.v1[data-lrb-home="true"] .assistant-widget__launcher{
-  border-color:#1d4f96;
-  color:#1d4f96;
+  border-color:var(--color-accent);
+  color:var(--color-accent);
 }
 html.v1[data-lrb-home="true"] .assistant-widget__launcher:hover{
-  background:#1d4f96;
-  border-color:#1d4f96;
+  background:var(--color-accent);
+  border-color:var(--color-accent);
   color:#fff;
 }
 html.v1[data-lrb-home="true"] .assistant-widget__panel{
-  border-color:#1d4f96;
+  border-color:var(--color-accent);
 }
 html.v1[data-lrb-home="true"] .assistant-widget__header{
   border-bottom-color:#b8860b;
@@ -1431,8 +1429,8 @@ html.v1[data-lrb-home="true"] .install-web__button:focus-visible,
 html.v1[data-lrb-home="true"] .form-submit:hover,
 html.v1[data-lrb-home="true"] .form-submit:focus-visible{
   background:#eefaff;
-  border-color:#1d4f96;
-  color:#0d2c57;
+  border-color:var(--color-accent);
+  color:var(--color-accent);
 }
 
 /* Once the outer events feature stacks, the chronological rail stays one

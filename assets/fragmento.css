@@ -7,8 +7,8 @@
 /* Los tokens viven en el contexto raíz, no dentro de .article-page: el CTA
    persistente es hermano del main y necesita los mismos materiales de Samuel. */
 html.v1[data-editorial-context="samuel"]{
-  --frag-blue:#1d4f96;
-  --frag-blue-deep:#0d2c57;
+  --frag-blue:var(--color-accent);
+  --frag-blue-deep:var(--color-accent);
   --frag-gold:#b8860b;
   --frag-neutral:#6f6a64;
   --frag-pale:#eefaff;
@@ -178,7 +178,7 @@ html.v1[data-editorial-context="samuel"] .fragment-cta-actions{
   align-items:baseline;
   gap:.65rem 1.5rem;
   padding-top:1rem;
-  border-top:1px solid rgba(29,79,150,.38);
+  border-top:1px solid color-mix(in srgb,var(--color-accent) 38%,transparent);
 }
 html.v1[data-editorial-context="samuel"] .fragment-cta-actions :is(.primary-action,.text-action){
   min-width:0;
@@ -226,7 +226,7 @@ html.v1[data-editorial-context="samuel"] .article-related{
 }
 html.v1[data-editorial-context="samuel"] .article-related a{
   color:var(--frag-blue);
-  border-bottom-color:rgba(29,79,150,.35);
+  border-bottom-color:color-mix(in srgb,var(--color-accent) 35%,transparent);
   font-family:'Yellowtail','Samuel Yellowtail Fallback',cursive;
   font-size:1.08rem;
   text-decoration:none;
@@ -270,7 +270,7 @@ html.v1[data-editorial-context="samuel"] #sticky-cta{
     linear-gradient(var(--frag-blue),var(--frag-blue)) left top/100% 1.5px no-repeat,
     linear-gradient(var(--frag-gold),var(--frag-gold)) left 4px/100% 1.5px no-repeat,
     rgba(255,255,255,.98);
-  box-shadow:0 -8px 28px rgba(13,44,87,.12);
+  box-shadow:0 -8px 28px color-mix(in srgb,var(--color-accent) 12%,transparent);
   transform:translateY(110%);
   transition:transform var(--motion-state) var(--ease-standard);
 }

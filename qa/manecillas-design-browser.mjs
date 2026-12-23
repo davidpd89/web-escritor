@@ -8,8 +8,8 @@ const OUT = process.env.QA_OUT || 'artifacts/sitewide-reflow';
 fs.mkdirSync(OUT, { recursive: true });
 
 const BLUE = 'rgb(29, 79, 150)';
-const DEEP = 'rgb(13, 44, 87)';
-const HEADER_BLUE = 'rgb(10, 77, 159)';
+const DEEP = 'rgb(29, 79, 150)';
+const HEADER_BLUE = 'rgb(29, 79, 150)';
 const GOLD = 'rgb(184, 134, 11)';
 const NEUTRAL = 'rgb(111, 106, 100)';
 const PALE = 'rgb(238, 250, 255)';

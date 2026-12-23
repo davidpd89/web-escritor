@@ -66,64 +66,108 @@ html.v1[data-editorial-context="samuel"] body .quiz-step-label{
    noveris.css and shares data-family="lore". The #respuesta+lore-figure
    signature is unique to /universo/noveris/ and is cross-engine tested. */
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .section-context{
-  border-color:rgba(29,79,150,.22);
+  border-color:color-mix(in srgb,var(--color-accent) 22%,transparent);
   background:#fff;
-  box-shadow:0 1px 0 rgba(29,79,150,.08),0 5px 14px rgba(23,20,18,.025);
+  box-shadow:0 1px 0 color-mix(in srgb,var(--color-accent) 8%,transparent),0 5px 14px rgba(23,20,18,.025);
 }
-html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .section-context__title{color:#1d4f96}
+html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .section-context__title{color:var(--color-accent)}
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .section-context__links a[aria-current="page"]{
-  color:#1d4f96;
+  color:var(--color-accent);
   background:#eefaff;
   box-shadow:inset 0 -2px 0 #b8860b;
 }
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .section-context__links a:hover,
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .section-context__links a:focus-visible{
-  color:#0d2c57;
+  color:var(--color-accent);
   background:#eefaff;
-  border-color:rgba(29,79,150,.18);
+  border-color:color-mix(in srgb,var(--color-accent) 18%,transparent);
 }
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) :is(.header-search,.header-home,.header-sitemap,.header-contact,.explore-trigger):hover,
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) :is(.header-search,.header-home,.header-sitemap,.header-contact,.explore-trigger):focus-visible{
-  color:#0a4d9f;
+  color:var(--color-accent);
   background:#eefaff;
-  border-color:rgba(10,77,159,.22);
+  border-color:color-mix(in srgb,var(--color-accent) 22%,transparent);
 }
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .header-buy:hover,
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .header-buy:focus-visible{
-  border-color:#0a4d9f;
-  background:#0a4d9f;
+  border-color:var(--color-accent);
+  background:var(--color-accent);
   color:#fff;
 }
-html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-dialog{border-right-color:#1d4f96}
+html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-dialog{border-right-color:var(--color-accent)}
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-dialog__head{border-bottom-color:#b8860b}
-html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) :is(.explore-dialog__head h2,.explore-row__index){color:#1d4f96}
+html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) :is(.explore-dialog__head h2,.explore-row__index){color:var(--color-accent)}
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-row:hover .explore-row__body strong,
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-row:focus-visible .explore-row__body strong,
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-children a:hover,
-html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-children a:focus-visible{color:#1d4f96}
+html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-children a:focus-visible{color:var(--color-accent)}
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-row__toggle{
-  color:#1d4f96;
-  border-color:rgba(29,79,150,.35);
+  color:var(--color-accent);
+  border-color:color-mix(in srgb,var(--color-accent) 35%,transparent);
 }
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-row__toggle:hover,
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-row__toggle:focus-visible{
   color:#fff;
-  background:#1d4f96;
-  border-color:#1d4f96;
+  background:var(--color-accent);
+  border-color:var(--color-accent);
 }
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-children{border-left-color:#b8860b}
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-subscribe .form-input:focus{
-  border-color:#1d4f96;
+  border-color:var(--color-accent);
   outline-color:#b8860b;
 }
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-subscribe .form-submit{
-  border-color:#1d4f96;
-  background:#1d4f96;
+  border-color:var(--color-accent);
+  background:var(--color-accent);
   color:#fff;
 }
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-subscribe .form-submit:hover,
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .explore-subscribe .form-submit:focus-visible{
-  border-color:#0d2c57;
-  background:#0d2c57;
+  border-color:var(--color-accent);
+  background:var(--color-accent);
   color:#fff;
+}
+
+/* --- Un solo estilo de título (23/12, diseño aprobado por David) ------------------------------
+   Cada página tiene un único h1 (contrato: tests/test_titulos_un_solo_h1.py) y todos se ven igual:
+   Manrope 800, escala --titulo-h1, el azul único. Antes había una docena de h1 distintos (serif
+   Instrument a 400, versalitas de .8rem en el catálogo, tamaños de 2 a 7rem). Las hojas de cada
+   familia se cargan después de esta y algunas fijan el h1 con selectores largos: por eso !important,
+   aquí y solo aquí, para que el estilo de título tenga una sola fuente de verdad. */
+html.v1 h1{
+  max-width:min(100%,30ch)!important;
+  font-family:var(--font-ui)!important;
+  font-style:normal!important;
+  font-weight:800!important;
+  font-size:var(--titulo-h1)!important;
+  line-height:1.1!important;
+  letter-spacing:-.022em!important;
+  text-transform:none!important;
+  color:var(--color-accent)!important;
+  -webkit-text-stroke:0!important;
+  text-shadow:none!important;
+}
+html.v1 h1 a{color:inherit}
+
+/* h2 y h3 de sección: la misma familia y una escala que baja desde el h1 (--titulo-h2, --titulo-h3).
+   Antes iban de 12 a 68 px y en dos familias; un h2 de 41 px casi igualaba al h1. Quedan fuera los
+   títulos de tarjeta y tesela (las tarjetas del catálogo las lleva otra tarea), las etiquetas en
+   versalitas (índice legal, formatos, ficha del atlas) y los textos solo para lectores de pantalla. */
+html.v1 main :is(h2,h3):not(:is([class*="card"],[class*="tile"],.atlas-aside,.catalogue-formats,.legal-toc) *):not(.sr-only,.visually-hidden,.rec-book-title){
+  font-family:var(--font-ui)!important;
+  font-style:normal!important;
+  letter-spacing:-.015em!important;
+  text-transform:none!important;
+  -webkit-text-stroke:0!important;
+}
+html.v1 main h2:not(:is([class*="card"],[class*="tile"],.atlas-aside,.catalogue-formats,.legal-toc) *):not(.sr-only,.visually-hidden){
+  font-weight:800!important;font-size:var(--titulo-h2)!important;line-height:1.15!important;
+}
+html.v1 main h3:not(:is([class*="card"],[class*="tile"],.atlas-aside,.catalogue-formats,.legal-toc) *):not(.sr-only,.visually-hidden,.rec-book-title){
+  font-weight:700!important;font-size:var(--titulo-h3)!important;line-height:1.25!important;
+}
+/* Los tres titulares grandes de la portada usan 'Manrope Display' (mismo fichero, font-display:swap) para
+   que su trazo dorado no se quede en la fuente de reserva (v1-fonts.css): conservan esa familia. */
+html.v1[data-lrb-home="true"] main :is(.yale-home-issue__heading h2,.yale-home-section__head h2,.home-events h2){
+  font-family:'Manrope Display','Manrope Fallback','Avenir Next',Avenir,'Segoe UI',sans-serif!important;
 }

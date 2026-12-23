@@ -30,13 +30,13 @@ html.v1 [data-family="lore"] .tool-two-col>*{min-width:0}
    lore primitive leaks into Noveris or any other Samuel companion surface. */
 
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#guia-rapida){
-  --club-blue:#1d4f96;
-  --club-blue-deep:#0d2c57;
+  --club-blue:var(--color-accent);
+  --club-blue-deep:var(--color-accent);
   --club-gold:#b8860b;
   --club-pale:#eefaff;
   --club-ink:#050505;
   --club-neutral:#6f6a64;
-  --club-rule:rgba(29,79,150,.32);
+  --club-rule:color-mix(in srgb,var(--color-accent) 32%,transparent);
 }
 
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#guia-rapida) [data-family="lore"] .book-breadcrumb{color:var(--club-neutral)}
@@ -180,7 +180,7 @@ html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#guia-rapi
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#guia-rapida) .back-to-top:hover,
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#guia-rapida) .back-to-top:focus-visible{border-color:var(--club-blue);background:var(--club-blue);color:#fff}
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#guia-rapida) .header-search:hover,
-html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#guia-rapida) .header-search:focus-visible{color:#0a4d9f;background:var(--club-pale);border-color:rgba(29,79,150,.18)}
+html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#guia-rapida) .header-search:focus-visible{color:var(--color-accent);background:var(--club-pale);border-color:color-mix(in srgb,var(--color-accent) 18%,transparent)}
 
 @media(max-width:1300px){
   html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#guia-rapida) .assistant-widget__launcher{display:none!important}
