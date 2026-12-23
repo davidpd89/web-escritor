@@ -385,6 +385,9 @@ async function recorrer(nombreDisp) {
     await page.waitForFunction(() => /\d/.test(document.querySelector('[data-catalogue-count]')?.textContent || ''), null, { timeout: 15000 }).catch(() => null);
     for (const g of grupos) {
       const caja2 = page.locator(`[data-catalogue-refine] input[data-facet=${F}][value="${g.v}"]`);
+      // 23/12: una casilla que ya no está en el panel tras el toque anterior agotaba los 30 s de isChecked y abortaba
+      // todo el recorrido («recorrido-roto»); ahora es un hallazgo propio y se sigue con la siguiente.
+      if (!(await caja2.count())) { bug(`casilla-desaparece-${g.v}`, 'baja', `la casilla ${F}=${g.v} ya no está en el panel tras tocar la anterior`, `${LISTADO}, Filtrar, recorrer ${F} en ${nombreDisp}`); continue; }
       const antes = await estado();
       // Como una persona: si la casilla está en una sección plegada («Tipo de libro»), primero se abre tocando su
       // título. Hasta el 23/12 el recorrido tocaba la casilla oculta y daba 15 falsos «no se marca» por dispositivo.
@@ -394,7 +397,8 @@ async function recorrer(nombreDisp) {
       await caja2.locator('xpath=ancestor::label').tap().catch(() => null);
       await pausa(900);
       await esperar();
-      const marcada = await caja2.isChecked();
+      const marcada = await caja2.isChecked({ timeout: 5000 }).catch(() => null);
+      if (marcada === null) { bug(`casilla-desaparece-${g.v}`, 'baja', `la casilla ${F}=${g.v} desaparece al tocarla`, `${LISTADO}, Filtrar, tocar «${g.v}» en ${nombreDisp}`); continue; }
       const despues = await estado();
       paso(`casilla ${F}=${g.v} -> ${marcada}`);
       if (!marcada) { bug(`casilla-no-cambia-${g.v}`, 'media', `la casilla ${F}=${g.v} no se marca al tocarla (recuento ${antes.total} -> ${despues.total})`, `${LISTADO}, Filtrar, tocar «${g.v}» en ${nombreDisp}`); continue; }
