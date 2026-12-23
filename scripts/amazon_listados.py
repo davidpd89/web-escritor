@@ -89,7 +89,7 @@ CAMPOS_FILA = {
     'opiniones': ('usa', 'amazon_listados_aplicar'),
     'imagen': ('usa', 'amazon_listados_aplicar'),
     'titulo': ('pendiente', 'fichas: rehacer los procesos de fichas con lo nuevo de Amazon'),
-    'autores': ('pendiente', 'autores: entrar en cada autor desde su /e/ID'),
+    'autores': ('usa', 'amazon_listados_aplicar'),  # /e/ID -> amazon_autor_id (autores_amazon)
     'insignia': ('pendiente', 'tarjetas: «Más vendido» en la tarjeta'),
     'insignia_tipo': ('pendiente', 'tarjetas: «Más vendido» en la tarjeta'),
     'insignia_en': ('pendiente', 'tarjetas: «Más vendido» en la tarjeta'),
