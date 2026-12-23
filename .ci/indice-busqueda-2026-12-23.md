@@ -32,7 +32,8 @@ un JS viejo en caché con un índice v2 lo rechaza y cae a la ruta de páginas (
 
 ## Verificado
 - Sobre el índice real: decodificado JS == filas v1 (28.156) y 60/60 búsquedas (20 libros × título/autor/ISBN).
-- pytest de tests/test_catalogue_index.py: ver PR (lento en local, carga el catálogo entero).
+- `pytest tests/test_catalogue_index.py`: 8 passed en local (19 min, carga el catálogo entero). Tests previos al push (4 ficheros): 54 passed. `node --check` del JS: OK.
+- No ejecutado en local: `puerta_previa.py` (la cubre Actions) ni eslint (sin node_modules en el worktree).
 
 ## Pendiente
 - Medir en producción tras desplegar (`scripts/medir-buscador-indice.mjs`): bytes transferidos del índice y tiempo de la
