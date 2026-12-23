@@ -55,7 +55,9 @@ ESTADO_DIR = Path(os.environ.get('AUTOREPAIR_ESTADO_DIR') or
                   Path(os.environ.get('LOCALAPPDATA') or Path.home()) / 'web-escritor-autorepair')
 RECORDATORIO_H = 24
 # Comprobaciones que solo necesitan gh: las que corre `--actions` en empleados-latido.yml (sin PC, sin cuota de Claude).
-CLAVES_ACTIONS = ('workflow', 'main_rojo', 'racha_main', 'pr_atascada', 'pr_dirty', 'frescura')
+# relanzar_despliegue también en Actions (23/12): GitHub descarta casi todos los schedules del repo y el pulso de
+# Windows es una sola máquina; con las dos redes el cron perdido se relanza aunque una falle (en_vuelo evita el doble).
+CLAVES_ACTIONS = ('workflow', 'main_rojo', 'racha_main', 'pr_atascada', 'pr_dirty', 'frescura', 'relanzar_despliegue')
 DEDUP_H = 3  # conserva la causa aunque se recupere entre dos pasadas
 _JUNTO = Path(__file__).resolve().with_name('pulso.json')
 CONFIG = _JUNTO if _JUNTO.is_file() else ROOT / 'config/pulso.json'
@@ -688,6 +690,11 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
 
 def main(argv=None):
     """Recorre todas las comprobaciones, avisa por ntfy al cambiar de estado y hace ping a healthchecks."""
+    # 23/12: la tarea de Windows escribe en cp1252 y un «→» en un texto tumbaba el pulso antes de relanzar el
+    # despliegue. Ningún carácter de un mensaje puede parar las comprobaciones.
+    for flujo in (sys.stdout, sys.stderr):
+        if hasattr(flujo, 'reconfigure'):
+            flujo.reconfigure(encoding='utf-8', errors='replace')
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument('--sin-avisos', action='store_true', help='solo muestra el estado')
     p.add_argument('--actions', action='store_true',

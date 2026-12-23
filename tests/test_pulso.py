@@ -475,12 +475,15 @@ class RelanzarDespliegue(unittest.TestCase):
         self.assertIsNone(bien)
         self.assertEqual(estado, previo)
 
-    def test_configurado_solo_en_el_pc_y_comprobar_no_actua_por_defecto(self):
+    def test_en_el_pc_y_en_actions_y_comprobar_no_actua_por_defecto(self):
         cfg = json.loads((ROOT / 'config/pulso.json').read_text(encoding='utf-8'))
         c = [c for c in cfg['comprobaciones'] if 'relanzar_despliegue' in c]
         self.assertEqual(len(c), 1)
         self.assertEqual((c[0]['relanzar_despliegue'], c[0]['max_min'], c[0]['cada_min']), ('deploy-pages.yml', 45, 60))
-        self.assertNotIn('relanzar_despliegue', pulso.CLAVES_ACTIONS)
+        # 23/12: dos redes (PC y empleados-latido.yml); el job de Actions necesita actions: write para despachar.
+        self.assertIn('relanzar_despliegue', pulso.CLAVES_ACTIONS)
+        latido = (ROOT / '.github/workflows/empleados-latido.yml').read_text(encoding='utf-8')
+        self.assertIn('actions: write', latido.split('  pulso:', 1)[1])
         with unittest.mock.patch.object(pulso, 'chequear_despliegue', return_value=(True, 'ok', {})) as ch:
             pulso.comprobar({'comprobaciones': c}, {}, T)
         self.assertFalse(ch.call_args.args[3])
