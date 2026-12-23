@@ -4053,7 +4053,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     channel=genre_channel(cats)
     compare,compare_faq,faq=edition_compare(b,anchor)
-    main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+compare+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
+    main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+compare+start_reading(data,b)+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
     authors=author_records()
     work_props=work_schema(b,anchor)
     saga=book_saga(b,authors)
@@ -4406,6 +4406,128 @@ def related_books(data, book):
     return ('<section class="catalogue-related" data-related-carousel aria-labelledby="related-books">'
             '<div class="catalogue-related__head"><h2 id="related-books">También te puede interesar</h2>' + controls + '</div>'
             '<ul id="related-books-list" tabindex="0" aria-label="Libros relacionados">' + items + '</ul></section>')
+
+
+# «Por dónde empezar» en la ficha (David, 23/12): qué leer primero de la saga o del autor de este libro. Solo con
+# datos que lo sostienen (orden de la saga, valoraciones de Amazon de data/reading-amazon-audit.json); sin ellos no sale.
+START_MIN_VOTES = 20  # valoraciones mínimas para que una nota cuente al comparar libros del mismo autor
+
+
+@functools.lru_cache(maxsize=4)
+def audit_ratings(root=None):
+    """{libro_id: (nota, número de valoraciones)} de la auditoría de Amazon (data/reading-amazon-audit.json)."""
+    try:
+        payload = json.loads(((root or ROOT) / 'data/reading-amazon-audit.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for ident, row in ((payload.get('libros') or {}) if isinstance(payload, dict) else {}).items():
+        v = row.get('valoracion') if isinstance(row, dict) else None
+        score, count = (v.get('puntuacion'), v.get('numero_valoraciones')) if isinstance(v, dict) else (None, None)
+        if isinstance(score, (int, float)) and 1 <= score <= 5 and type(count) is int and count > 0:
+            out[ident] = (float(score), count)
+    return out
+
+
+TITLE_VOLUME = re.compile(r'(?:^|\s)(\d{1,2})(?=\)|:|$)')  # «Para Dafne 2», «Solo un beso más (CAR HOCKEY 2)»
+
+
+def saga_rank(b, authors):
+    """Posición conocida de esta obra en su saga (0 = la primera) o None si no consta en ninguna saga. Sin saga en
+    los datos, un número de tomo al final del título o del paréntesis («… 2)») cuenta como esa posición."""
+    if (own := book_saga(b, authors)) is not None and (pos := saga_position(own, b['titulo'])) is not None:
+        return pos
+    s = b.get('saga_amazon')
+    if isinstance(s, dict) and type(s.get('numero')) is int and s['numero'] > 0:
+        return s['numero'] - 1
+    volumes = [int(n) for n in TITLE_VOLUME.findall(b['titulo'])]
+    return volumes[-1] - 1 if volumes and volumes[-1] > 0 else None
+
+
+def _start_saga_item(data, b, authors):
+    """(título enlazado o no, motivo) del primer libro de la saga de esta ficha, o None si no hay orden fiable.
+
+    Primero la saga del texto propio del autor (la del JSON-LD #orden-saga) y, si no, la serie de Amazon con página
+    propia, solo cuando la entrega número 1 está en el catálogo. Si Amazon numera esta entrega con otra posición que la
+    saga propia, no se dice nada; y el primer título de la saga propia solo se nombra si está en el catálogo o si Amazon
+    confirma la posición de esta ficha."""
+    own = book_saga(b, authors)
+    numbered = b.get('saga_amazon') if isinstance(b.get('saga_amazon'), dict) and type(b['saga_amazon'].get('numero')) is int else None
+    if own and len(own['libros']) >= 2 and (pos := saga_position(own, b['titulo'])) is not None:
+        if numbered and numbered['numero'] != pos + 1:
+            return None
+        name = own['nombre']
+        if pos == 0:
+            others = {edition_key(x) for x in own['libros'][1:]} - {edition_key(b['titulo'])}
+            if not numbered and not any(edition_key(x['titulo']) in others for x in same_author_books(data, b)):
+                return None
+            return '<strong>' + esc(display_title(b['titulo'])) + '</strong>', 'Es el primer libro de la saga «' + name + '»: puedes empezar por aquí.'
+        first = own['libros'][0]
+        key = edition_key(first)
+        anchor = cached(data, 'anchor', lambda: data_anchor(published_books(data)))
+        hits = sorted((x for x in same_author_books(data, b) if edition_key(x['titulo']) == key),
+                      key=lambda x: (x.get('idioma') != 'es', not is_released(x, anchor), x['id']))
+        if not hits and not numbered:
+            return None
+        shown = ('<a href="' + url(hits[0]) + '">' + esc(display_title(hits[0]['titulo'])) + '</a>') if hits else esc(first)
+        return '<strong>' + shown + '</strong>', 'Es el primer libro de la saga «' + name + '»; este es el ' + str(pos + 1) + '.º en el orden de lectura.'
+    page = saga_page_of(data, b)
+    if page and page['entregas'][0]['numero'] == 1:
+        entry = page['entregas'][0]
+        name = page['nombre']
+        if any(e['id'] == b['id'] for e in entry['ediciones']):
+            return '<strong>' + esc(display_title(b['titulo'])) + '</strong>', 'Es el libro 1 de la saga «' + name + '»: puedes empezar por aquí.'
+        first = entry['libro']
+        return ('<strong><a href="' + url(first) + '">' + esc(display_title(first['titulo'])) + '</a></strong>',
+                'Es el libro 1 de la saga «' + name + '»; este es el libro ' + str(b['saga_amazon']['numero']) + '.')
+    return None
+
+
+def _start_author_item(data, b, authors):
+    """(título enlazado, motivo) del libro mejor valorado en Amazon del autor de esta ficha, o None.
+
+    Solo con una firma individual y dos o más obras del autor en el catálogo con START_MIN_VOTES valoraciones o más; una
+    entrega que no es la primera de su saga no cuenta (no es por donde empezar) y un empate en la nota no da ganador."""
+    if len(b['autores']) != 1 or b['autores'][0] in COLLECTIVE_AUTHORS:
+        return None
+    ratings = audit_ratings()
+    works = {}
+    for x in same_author_books(data, b):
+        works.setdefault(edition_key(x['titulo']), []).append(x)
+    if len(works) < 2:
+        return None
+    scored = []
+    for key, editions in works.items():
+        rated = [(ratings[e['id']], e) for e in editions if e['id'] in ratings and ratings[e['id']][1] >= START_MIN_VOTES]
+        if not rated or any((r := saga_rank(e, authors)) is not None and r > 0 for e in editions):
+            continue
+        (score, count), best = max(rated, key=lambda t: (t[0][1], t[1]['idioma'] == 'es', t[1]['id']))
+        scored.append((round(score, 1), count, key, best))
+    if len(scored) < 2:
+        return None
+    scored.sort(key=lambda t: (-t[0], -t[1]))
+    if scored[0][0] == scored[1][0]:
+        return None
+    _, _, key, best = scored[0]
+    name = b['autores'][0]
+    reason = (f'De los {len(scored)} libros de {name} en el catálogo con {START_MIN_VOTES} valoraciones o más en Amazon, '
+              'es el de nota más alta')
+    if key == edition_key(b['titulo']):
+        return '<strong>' + esc(display_title(b['titulo'])) + '</strong>', reason + ': buen libro para empezar.'
+    return '<strong><a href="' + url(best) + '">' + esc(display_title(best['titulo'])) + '</a></strong>', reason + '.'
+
+
+def start_reading(data, b, authors=None):
+    """Bloque «Por dónde empezar» de la ficha: hasta dos entradas (saga y autor) con el diseño del de las páginas de
+    autor (catalogue-author-start); '' si ninguna tiene datos fiables."""
+    authors = author_records() if authors is None else authors
+    items = [x for x in (_start_saga_item(data, b, authors), _start_author_item(data, b, authors)) if x]
+    if len(items) == 2 and items[0][0] == items[1][0]:
+        items = [(items[0][0], items[0][1] + ' ' + items[1][1])]
+    if not items:
+        return ''
+    return ('<section class="catalogue-book-start" aria-labelledby="por-donde-empezar"><h2 id="por-donde-empezar">Por dónde empezar</h2>'
+            '<ol class="catalogue-author-start">' + ''.join('<li>' + title + '<p>' + esc(why) + '</p></li>' for title, why in items) + '</ol></section>')
 
 
 def render_detail_page(template,main,canonical,title,description,schema,b=None):
