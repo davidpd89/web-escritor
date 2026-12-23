@@ -599,8 +599,8 @@ def waiting(item, today):
     return item.get('retry_after', '') > today and not stale_rejection(item)
 
 
-# Sellos de autoedición de pago: la ficha no la respalda una editorial.
-SELF_PUBLISHING = ('letrame', 'universo de letras', 'circulo rojo', 'caligrama', 'bubok', 'tregolam')
+# Sellos de autoedición de pago: la ficha no la respalda una editorial (lista única en reading_autopublicado).
+from reading_autopublicado import SELLOS_DE_PAGO as SELF_PUBLISHING  # noqa: E402
 
 
 def retry_pending(state, queue, today):

@@ -28,7 +28,7 @@ import push_rama  # noqa: E402
 import amazon_listados_aplicar  # noqa: E402
 from reading_amazon_market import PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
-from reading_sinopsis_idioma import idioma_de  # noqa: E402
+from reading_sinopsis_idioma import codigo_lengua, idioma_de  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
 LOCAL = ROOT / '.local/reading-amazon-audit'
@@ -369,6 +369,12 @@ def apply_ficha_completa(book, record, ficha, asins):
     # Peso y medidas son de una edición: solo si la ficha leída es la del ISBN del libro (la del ASIN de un Kindle o de
     # otra tapa daría las de otro objeto).
     if ficha.get('isbn13') and ficha['isbn13'] == book.get('isbn13'):
+        # «Idioma» de la ficha de esta edición (23/12): si no es castellano se anota y la carga siguiente la retira a
+        # borrador (reading_quarantine.repair_retire_otra_lengua, que también quita su página). Se conserva el libro.
+        lengua = codigo_lengua(ficha.get('idioma'))
+        if lengua and lengua != 'es' and book.get('idioma') != lengua:
+            book['idioma'] = lengua
+            puestos.append('idioma')
         medidas = ficha.get('dimensiones_cm')
         if not book.get('dimensiones_cm') and isinstance(medidas, list) and len(medidas) == 3:
             book['dimensiones_cm'] = medidas
