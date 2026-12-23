@@ -4991,7 +4991,10 @@ def card_grid(selected, data, anchor):
 # Fichas finas (15/12): un sello con tan pocos libros, sin texto propio y sin próximos lanzamientos no ofrece nada que
 # una búsqueda no encuentre ya en las fichas de sus libros. Sale «noindex,follow», fuera del sitemap y del índice de
 # búsqueda, pero la página existe y los libros siguen enlazándola. Al crecer (más libros, texto o lanzamiento) se indexa sola.
-PUBLISHER_THIN_MAX_BOOKS = 2
+# 23/12: de 2 a 5 libros. Muestra de URL Inspection (.ci/gsc-indexacion-2026-12-23.md): ninguna de las fichas de sello
+# con 3-5 libros estaba indexada (7 de 7 «descubierta, sin indexar» o desconocida para Google) y las 271 de ese tamaño
+# sumaban 4 clics en 28 días. Con 10 o más libros se indexa más de la mitad.
+PUBLISHER_THIN_MAX_BOOKS = 5
 
 
 def publisher_is_thin(p, books, anchor):
