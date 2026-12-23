@@ -6,11 +6,13 @@ el FAQPage repite exactamente lo visible; los botones llevan el enlace de afilia
 import importlib.util
 import json
 import re
+import sys
 import unittest
-from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+from html_eventos import HTMLParser  # noqa: E402  (parser con caché que exige test_html_eventos)
 spec = importlib.util.spec_from_file_location('catalogue_builder_compare', ROOT / 'scripts/build-reading-catalogue.py')
 builder = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(builder)

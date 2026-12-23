@@ -73,7 +73,9 @@ class Cableado(unittest.TestCase):
         paso = next(s for s in gate['steps'] if 'catálogo' in s.get('name', ''))
         for par in ('none:skipped', 'data:success', 'full:success'):
             self.assertIn(f'= {par} ', paso['run'] + ' ')
-        self.assertNotIn('skipped', paso['run'].replace('none:skipped', ''))  # saltado solo con modo none
+        # Saltado solo con modo none o en la PR, donde lo pesado corre de noche (#2754); nunca con otro modo fuera de la PR.
+        self.assertIn('test "$EVENTO:$HUMO" = pull_request:skipped', paso['run'])
+        self.assertNotIn('skipped', paso['run'].replace('none:skipped', '').replace('pull_request:skipped', ''))
         self.assertIn('exit 1', paso['run'])
 
     def test_previa_publica_el_modo_y_trae_el_padre(self):
