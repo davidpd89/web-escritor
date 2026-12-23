@@ -163,11 +163,10 @@ class ArquitecturaDeCI(unittest.TestCase):
                 if 'push' in on:
                     # Estado (1): corre con cada push a main (compite por los runners con el despliegue).
                     self.assertEqual((on['push'] or {}).get('branches'), ['main'])
-                else:
+                elif lanzada_tras_desplegar(nombre):
                     # Estado (2) (ADR 0004, corte 23/12): la lanza main-qa tras cada «Deploy Pages» en verde.
-                    self.assertTrue(lanzada_tras_desplegar(nombre),
-                                    'sin push a main, la lanza main-qa tras desplegar (config/qa-main.json). ' + DOS_PR)
                     self.assertIn('workflow_dispatch', on, 'main-qa la lanza con workflow_dispatch')
+                # Estado (3) (23/12, David): solo la pasada nocturna (el schedule se exige abajo).
                 self.assertIn('schedule', on, 'sin schedule no hay pasada nocturna')
                 grupo = datos['concurrency']['group']
                 self.assertIn("'main'", grupo, 'main comparte un grupo: un activo y un pendiente (el último commit)')

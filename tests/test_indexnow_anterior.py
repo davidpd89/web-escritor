@@ -61,7 +61,9 @@ class Workflow(unittest.TestCase):
     def test_solo_en_push_y_antes_de_derivar(self):
         nombres = [s.get('name') for s in self.job['steps']]
         anterior = self.pasos['Web anterior desde el último despliegue']
-        self.assertEqual(anterior['if'], "github.event_name == 'push'")
+        # push (histórico) o disparo de cada 30 min, donde `dia` da el SHA del último despliegue en verde.
+        self.assertEqual(anterior['if'], "github.event_name == 'push' || needs.dia.outputs.antes != ''")
+        self.assertIn('dia', self.job['needs'])
         self.assertLess(nombres.index('Web anterior desde el último despliegue'),
                         nombres.index('Derive changed public URLs for IndexNow'))
         self.assertEqual(self.job['permissions'].get('actions'), 'read', 'gh run download necesita actions: read')
