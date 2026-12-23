@@ -151,8 +151,9 @@ class ArquitecturaDeCI(unittest.TestCase):
             with self.subTest(nombre):
                 datos = workflow(nombre)
                 on = disparadores(datos)
-                self.assertIn('push', on, 'sin push a main no corre tras fusionar')
-                self.assertEqual((on['push'] or {}).get('branches'), ['main'])
+                # 23/12 (David): la QA pesada ya no corre en cada push a main; si lo tiene, solo main.
+                if 'push' in on:
+                    self.assertEqual((on['push'] or {}).get('branches'), ['main'])
                 self.assertIn('schedule', on, 'sin schedule no hay pasada nocturna')
                 grupo = datos['concurrency']['group']
                 self.assertIn("'main'", grupo, 'main comparte un grupo: un activo y un pendiente (el último commit)')
