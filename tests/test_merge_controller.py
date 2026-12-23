@@ -6,6 +6,7 @@ import datetime as dt
 import importlib.util
 import json
 import re
+import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,7 +37,7 @@ def acciones(prs, **k):
 
 
 def test_el_esperado_coincide_con_lo_que_vigila_la_puerta():
-    assert len(REQ) == 3 and ESPERADO['strict'] is False
+    assert len(REQ) == 2 and ESPERADO['strict'] is False
 
 
 def test_verde_al_dia_y_clean_se_fusiona_con_la_cabeza_validada():
@@ -69,7 +70,7 @@ def test_rojo_o_cancelado_se_aparta_y_se_pasa_a_la_siguiente():
 
 
 def test_rojo_sobre_base_vieja_se_actualiza_y_detiene_el_avance():
-    roja = [dict(c, conclusion='FAILURE') if c['name'] == 'Required merge gate' else c for c in VERDE]
+    roja = [dict(c, conclusion='FAILURE') if c['name'] == 'public-artifact-contract' else c for c in VERDE]
     [a] = decidir([pr(1, behind=5, statusCheckRollup=roja), pr(2)])
     assert a['accion'] == 'actualizar'
     assert a['motivo'] == 'rojo sobre base vieja: revalidar'
@@ -77,7 +78,7 @@ def test_rojo_sobre_base_vieja_se_actualiza_y_detiene_el_avance():
 
 
 def test_rojo_real_se_aparta_en_la_siguiente_pasada_al_dia():
-    roja = [dict(c, conclusion='FAILURE') if c['name'] == 'Required merge gate' else c for c in VERDE]
+    roja = [dict(c, conclusion='FAILURE') if c['name'] == 'public-artifact-contract' else c for c in VERDE]
     assert acciones([pr(1, behind=0, statusCheckRollup=roja), pr(2)]) == [('apartar', 1), ('fusionar', 2)]
 
 
@@ -159,6 +160,14 @@ def test_si_la_siguiente_tampoco_puede_avanzar_la_cabeza_conserva_su_decision():
     otra = pr(2, statusCheckRollup=pendiente_desde(5))
     verde = pr(9, labels=[], statusCheckRollup=verde_en(300, 30))  # solo aporta la muestra del plazo
     assert acc([cabeza, otra, verde]) == [('esperar', 1)]
+
+
+def test_tras_una_cabeza_estancada_se_sigue_buscando_mas_alla_de_las_que_solo_esperan():
+    """Codex P2 (#2547/#2613): #1 estancada, #2 con checks recién empezados y #3 verde: avanza #3."""
+    cabeza = pr(1, statusCheckRollup=pendiente_desde(180))
+    otra = pr(2, statusCheckRollup=pendiente_desde(5))
+    verde = pr(3, statusCheckRollup=verde_en(300, 30))
+    assert acc([cabeza, otra, verde]) == [('ceder', 1), ('fusionar', 3)]
 
 
 def test_apartar_sigue_su_camino_con_una_cabeza_estancada_delante():
@@ -371,3 +380,26 @@ def test_huerfana_espera_regeneracion_en_curso_o_checks_pendientes():
                                [regen('2026-12-19T11:00:00Z', status='in_progress', conclusion='')],
                                False)['accion'] == 'esperar'
     assert mc.decidir_huerfana(huerfana(statusCheckRollup=VERDE[1:]), REQ, [], False)['accion'] == 'esperar'
+
+
+def test_huerfana_no_se_regenera_otra_vez_si_su_run_sale_de_la_ventana_global():
+    """Codex P2 (#2547): sin runs visibles (40 regeneraciones de otras PR los desplazaron), la marca persistente
+    de la cabeza basta para no volver a regenerar; y una cabeza ya avisada tampoco se regenera."""
+    p = huerfana(statusCheckRollup=ROJO)
+    assert mc.decidir_huerfana(p, REQ, [], False, regenerada=True)['accion'] == 'avisar'
+    assert mc.decidir_huerfana(p, REQ, [], True, regenerada=True)['accion'] == 'esperar'
+    assert mc.decidir_huerfana(p, REQ, [], True)['accion'] == 'esperar'
+    a = mc.decidir_huerfana(p, REQ, [], False)
+    assert (a['accion'], a['sha']) == ('regenerar', 'sha1')
+
+
+def test_regenerar_deja_la_marca_de_la_cabeza_en_la_pr(monkeypatch):
+    llamadas = []
+
+    def gh(*args, check=True):
+        llamadas.append(args)
+        return subprocess.CompletedProcess(args, 0, '', '')
+    monkeypatch.setattr(mc.cola, 'gh', gh)
+    assert mc.ejecutar({'accion': 'regenerar', 'pr': 7, 'sha': 'abc'}) == 'ok'
+    assert any('workflow' in a for a in llamadas)
+    assert any(mc.MARCA_REGENERADA.format(sha='abc') in ' '.join(map(str, a)) for a in llamadas)

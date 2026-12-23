@@ -6,6 +6,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+import portada_provisional  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -37,7 +38,7 @@ errors = []
 checked = 0
 
 for book in catalogue['libros']:
-    if book['estado'] != 'publicado':
+    if not portada_provisional.en_la_web(book):
         continue
     # The verified ASIN (/dp/) wins over the ISBN search, as on the page.
     expected = builder.amazon_destination(book)
@@ -49,7 +50,8 @@ for book in catalogue['libros']:
         continue
     parser = Links()
     parser.feed(path.read_text(encoding='utf-8'))
-    purchases = [link for link in parser.links if 'Comprar en Amazon' in link['text']]
+    # Ficha: «Ver en Amazon · precio» desde el diseño D4 tarea 8 (antes «Comprar en Amazon»).
+    purchases = [link for link in parser.links if 'Comprar en Amazon' in link['text'] or 'Ver en Amazon' in link['text']]
     checked += 1
     if not any(link['attrs'].get('href') == expected for link in purchases):
         actual = [link['attrs'].get('href') for link in purchases]

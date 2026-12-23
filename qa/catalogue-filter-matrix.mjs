@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
+import {filasDelIndice} from './lib/catalogo-indice.mjs';
 
 // Matriz de filtros del catálogo real (David, 09/11: «tests de cada opción y combinación»).
 // Cada opción de cada control, y combinaciones de dos y tres, se comprueban contra una reimplementación
@@ -12,6 +13,7 @@ const errors=[];
 try {
   const page=await browser.newPage({viewport:{width:1440,height:1000}});
   await page.addInitScript(()=>localStorage.setItem('nl-popup-ts',String(Date.now())));
+  await page.addInitScript(`window.__qaFilasDelIndice=${filasDelIndice}`); // índice v1 o v2 → filas de texto
   page.on('pageerror',e=>errors.push(e.message));
   assert.equal((await page.goto(BASE+'/recomendaciones/',{waitUntil:'networkidle'}))?.status(),200);
   await page.waitForFunction(()=>{const root=document.querySelector('[data-reading-catalogue]');if(root?.dataset.catalogueReady)return true;window.dispatchEvent(new HashChangeEvent('hashchange'));return false;},null,{timeout:120000,polling:500});
@@ -85,7 +87,7 @@ try {
     // El día de hoy y los descuentos (precios del día en el navegador) quedan fuera de la comprobación estricta.
     const edge=c=>bounds(c)[0]===today;
     // Oráculo con el índice completo (en el DOM solo está la página visible, #2383); lo visible, del DOM.
-    const idx=window.__qaIndice||(window.__qaIndice=await (await fetch(new URL(root.dataset.catalogueIndex||'/recomendaciones/indice-catalogo.json',location.href))).json());
+    const idx=window.__qaIndice||(window.__qaIndice=window.__qaFilasDelIndice(await (await fetch(new URL(root.dataset.catalogueIndex||'/recomendaciones/indice-catalogo.json',location.href))).json()));
     const keys=idx.cols.map(k=>k.replace(/-([a-z])/g,(_,ch)=>ch.toUpperCase()));
     const cards=idx.rows.map(r=>{const dataset={};keys.forEach((k,i)=>{if(r[i]!=='')dataset[k]=String(r[i]);});return{dataset};});
     const expected=cards.filter(ok), visible=[...root.querySelectorAll('[data-catalogue-book]')].filter(c=>!c.hidden);

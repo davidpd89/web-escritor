@@ -23,7 +23,7 @@ concurrency:
 jobs:
   public-time-semantics:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v7
         with:
@@ -35,5 +35,9 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+      # Codex P2 (#2547): sin lo generado el checkout no trae ~32 000 de las páginas públicas y la auditoría pasaba
+      # en vacío. Ahora el script da por error cada fuente pública que falte.
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
       - name: Validate public temporal semantics
         run: python scripts/check-public-time-semantics.py

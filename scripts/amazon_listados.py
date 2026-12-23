@@ -41,7 +41,7 @@ import subprocess
 import re
 import sys
 import time
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
@@ -70,6 +70,7 @@ PASADO_GUARDAR = 7  # días que una fila del pasado sigue en el listado (la carg
 CAMPOS_RAMA = ('fecha', 'visto', 'pasado', 'otras_ediciones')  # lo que lee catalogo_amazon.semillas_amazon_listados de la copia de la rama
 ARBOL_BARRIDO = LOCAL / 'arbol-barrido.json'  # árbol de departamentos del barrido rápido (importar)
 IMPORTADO = LOCAL / 'importado.json'  # hasta qué byte de cada tarjetas.jsonl se importó
+ARBOL_ISBN = LOCAL / 'arbol-isbn.json'  # migas de las fichas buscadas por ISBN (amazon_isbn_sueltos.py), debajo del resto
 # Claves de cada tarjeta que devuelve amazon_listados_extraer.js.
 CAMPOS_TARJETA = ('asin', 'patrocinado', 'titulo', 'autores', 'fecha', 'formatos', 'valoracion', 'opiniones',
                   'insignia', 'insignia_tipo', 'insignia_en', 'opciones', 'imagen')
@@ -99,6 +100,10 @@ CAMPOS_FILA = {
 }
 GUARDAR_DIAS = 45  # lo visto hace más y ya publicado hace más se olvida (el catálogo ya lo tiene o no lo quiso)
 PUBLICAR_CADA = 3600  # segundos entre subidas a la rama mientras hay barrido
+# El barrido rápido (amazon_barrido.py, 24 h en el mismo proceso) pasa al fondo y a la ventana del listado cada
+# IMPORTAR_CADA segundos y una vez más desde ANTES_CARGA_UTC: la carga nocturna lee la rama a las 22:17 UTC.
+IMPORTAR_CADA = 3 * 3600
+ANTES_CARGA_UTC = (21, 30)
 MADRID = ZoneInfo('Europe/Madrid')
 MESES = ('enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre',
          'noviembre', 'diciembre')
@@ -362,13 +367,17 @@ def fusionar(viejo, nuevo, hoy, olvidar=True):
             or (fila.get('pasado') or '') >= pasado}
 
 
-def carriles_fondo(conocidos, estado, hoy, path=None, cupo=PASADO_DIA):
+def carriles_fondo(conocidos, estado, hoy, path=None, cupo=PASADO_DIA, pasado=True):
     """Filas del fondo que pasan hoy al listado (lo que la carga nocturna pone en su cola), en dos carriles:
     - ventana: todo lo que el catálogo no tiene con fecha desde hoy − VENTANA_CARGA, futuro incluido;
     - pasado: `cupo` libros más viejos, del más reciente al más viejo (los sin fecha al final), marcados con
       `pasado: hoy`. El cursor estado['pasado'] baja cada día; al acabar el fondo empieza otra vuelta (lo que entró
-      en el catálogo ya es conocido y no vuelve). El mismo día devuelve lo mismo."""
+      en el catálogo ya es conocido y no vuelve). El mismo día devuelve lo mismo.
+    Con `pasado=False` (las importaciones del barrido a lo largo del día) solo la ventana, sin tocar el cursor."""
     corte = (date.fromisoformat(hoy) - timedelta(days=VENTANA_CARGA)).isoformat()
+    if not pasado:
+        return {isbn: fila for isbn, fila in leer_fondo(path).items()
+                if isbn not in conocidos and (fila.get('fecha') or '') >= corte}
     cursor = estado.setdefault('pasado', {})
     if cursor.get('dia') != hoy:
         cursor.update(dia=hoy, inicio=cursor.get('hasta'))
@@ -442,9 +451,10 @@ def subir_fondo(path=None):
 
 
 def arbol_completo(estado=None):
-    """Árbol de departamentos del barredor con el del barrido rápido (ARBOL_BARRIDO) debajo: lo que el barredor
-    apuntó manda."""
-    arbol = dict(_leer(ARBOL_BARRIDO, {}))
+    """Árbol de departamentos del barredor con el del barrido rápido (ARBOL_BARRIDO) debajo y, debajo de todo, las
+    migas de las fichas buscadas por ISBN (ARBOL_ISBN): lo que el barredor apuntó manda."""
+    arbol = dict(_leer(ARBOL_ISBN, {}))
+    arbol.update(_leer(ARBOL_BARRIDO, {}))
     arbol.update((estado if estado is not None else _leer(ESTADO, {})).get('arbol') or {})
     return arbol
 
@@ -590,22 +600,37 @@ class Barredor:
               f'{len(datos.get("tarjetas") or [])} tarjetas', flush=True)
         return resultado
 
+    def fondo_al_listado(self, hoy, ahora=None):
+        """Lo nuevo del barrido rápido -> fondo -> listado, dentro del bucle (sin tarea aparte). La primera vez del día
+        van los dos carriles (ventana y pasado con su cupo); después, cada IMPORTAR_CADA y otra vez desde
+        ANTES_CARGA_UTC, solo la ventana si el barrido trajo libros: el cupo del pasado no crece en el día y la carga
+        nocturna lee en la rama lo que el barrido vio hasta poco antes. Devuelve True si hay que publicar ya."""
+        diario = self.estado.get('carriles') != hoy
+        if not diario and not toca_importar(self.estado, ahora):
+            return False
+        cuenta = importar_barrido(hoy)
+        self.estado['importado_en'] = (ahora or datetime.now(timezone.utc)).isoformat(timespec='seconds')
+        _escribir(ESTADO, self.estado)
+        if not FONDO.exists() or not (diario or (cuenta or {}).get('libros')):
+            return False
+        filas = carriles_fondo(self.conocidos, self.estado, hoy, cupo=PASADO_DIA, pasado=diario)
+        nuevas = sum(1 for isbn in filas if isbn not in self.listado)
+        self.listado = fusionar(self.listado, filas, hoy)
+        if diario:
+            self.estado['carriles'] = hoy
+        self.cambios += len(filas) if diario else nuevas
+        _escribir(SALIDA, self.listado)
+        _escribir(ESTADO, self.estado)
+        print(f'Carriles del fondo{"" if diario else " (solo ventana)"}: {len(filas)} libros al listado, {nuevas} nuevos '
+              f'({sum(1 for f in filas.values() if f.get("pasado"))} del pasado)', flush=True)
+        return diario or nuevas > 0
+
     def publicar(self, forzar=False):
         """Sube el listado a la rama catalogo-estado si hay cambios y toca (cada hora, o al acabar el barrido)."""
         forzar, self.forzar = forzar or self.forzar, False
         hoy = datetime.now(MADRID).date().isoformat()
-        if self.fondo and self.conocidos and self.estado.get('carriles') != hoy:
-            importar_barrido(hoy)
-        if self.fondo and self.conocidos and self.estado.get('carriles') != hoy and FONDO.exists():
-            filas = carriles_fondo(self.conocidos, self.estado, hoy)
-            self.listado = fusionar(self.listado, filas, hoy)
-            self.estado['carriles'] = hoy
-            self.cambios += len(filas)
+        if self.fondo and self.conocidos and self.fondo_al_listado(hoy):
             forzar = True
-            _escribir(SALIDA, self.listado)
-            _escribir(ESTADO, self.estado)
-            print(f'Carriles del fondo: {len(filas)} libros al listado '
-                  f'({sum(1 for f in filas.values() if f.get("pasado"))} del pasado)', flush=True)
         if not self.cambios or (not forzar and time.time() - self.publicado < PUBLICAR_CADA):
             return False
         import catalogo_estado
@@ -675,6 +700,23 @@ def heredar_marca(rotado, actual, importado=None):
     marcas[clave_actual] = 0
     _escribir(importado, marcas)
     return True
+
+
+def toca_importar(estado, ahora=None):
+    """¿Toca pasar el barrido rápido al fondo? Sin importación anterior, a las IMPORTAR_CADA de la última, o la
+    primera vez desde ANTES_CARGA_UTC de hoy (la que llega a la carga nocturna)."""
+    ahora = ahora or datetime.now(timezone.utc)
+    try:
+        previo = datetime.fromisoformat(estado.get('importado_en') or '')
+    except ValueError:
+        return True
+    if previo.tzinfo is None:
+        previo = previo.replace(tzinfo=timezone.utc)
+    if (ahora - previo).total_seconds() >= IMPORTAR_CADA:
+        return True
+    hora, minuto = ANTES_CARGA_UTC
+    previa = ahora.astimezone(timezone.utc).replace(hour=hora, minute=minuto, second=0, microsecond=0)
+    return previo < previa <= ahora
 
 
 def importar_barrido(hoy=None, origen=None):

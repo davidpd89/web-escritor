@@ -1,4 +1,5 @@
 import {chromium} from 'playwright';
+import {filasDelIndice} from './lib/catalogo-indice.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -85,7 +86,7 @@ j('19 recargar en página 2 con filtro',async p=>{await ir(p,'grupo=novela&pagin
 j('20 service worker: registra, offline sirve /offline.html y página visitada',async p=>{const ctx=p.context();await p.goto(BASE+'/',{waitUntil:'networkidle'});await p.evaluate(()=>navigator.serviceWorker?.ready);await p.waitForTimeout(1500);await p.reload({waitUntil:'networkidle'});const e=[];await ctx.setOffline(true);try{await p.goto(BASE+'/',{waitUntil:'load'});if(!/./.test(await p.title()))e.push('portada visitada sin título offline');await p.goto(BASE+'/pagina-no-visitada-xyz/',{waitUntil:'load'}).catch(x=>e.push('offline no visitada: '+x.message.split('\n')[0]));const t=await p.textContent('body');if(!/sin conexi|offline/i.test(t))e.push('no muestra offline.html: '+t.slice(0,80));}finally{await ctx.setOffline(false);}return e;});
 
 j('21 60 fichas variadas cruzadas con el índice del catálogo',async p=>{
-  const idx=await (await p.request.get(BASE+'/recomendaciones/indice-catalogo.json')).json();const C=Object.fromEntries(idx.cols.map((c,i)=>[c,i]));
+  const idx=filasDelIndice(await (await p.request.get(BASE+'/recomendaciones/indice-catalogo.json')).json());const C=Object.fromEntries(idx.cols.map((c,i)=>[c,i]));
   const dirs=fs.existsSync('recomendaciones/libros')?fs.readdirSync('recomendaciones/libros'):[];const porIsbn=new Map(dirs.map(d=>[d.split('-').pop(),d]));
   const rows=idx.rows.filter(r=>porIsbn.has(r[C.isbn]));const hoy='2026-12';
   const grupos={novedad:r=>r[C.published]>='2026-11',clasico:r=>r[C.year]&&+r[C.year]<1950,saga:r=>/\b(libro|tomo|vol\.?)\s*\d|saga|trilog/i.test(r[C.title]),sinportada:r=>r[C['no-cover']],sinprecio:r=>!r[C['format-prices']],descuento:r=>r[C['format-discounts']],audio:r=>/audiolibro/.test(r[C.formats]),otros:()=>true};

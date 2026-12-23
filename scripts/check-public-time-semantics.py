@@ -222,16 +222,34 @@ class Parser(HTMLParser):
             self._parts = []
 
 
-def public_html():
+def public_html(missing=None):
+    """Fuentes HTML públicas del registro. Codex P2 (#2547): una que no está en el árbol ya no se salta en silencio
+    (sin materializar, ~32 000 páginas faltaban y la auditoría pasaba); se anota en `missing` para darla por error."""
     seen = set()
     for raw in REGISTRY.get("entries", []):
         item = {**DEFAULTS, **raw}
         source = str(item.get("sourceFile") or "")
         if item.get("status") == "public" and source.endswith(".html"):
             path = ROOT / source
-            if path.is_file() and path not in seen:
-                seen.add(path)
+            if path in seen:
+                continue
+            seen.add(path)
+            if path.is_file():
                 yield path
+            elif missing is not None:
+                missing.append(source)
+
+
+def precedes(later, earlier) -> bool:
+    """True si `later` cae con seguridad antes que `earlier`. Dos fechas-hora con la misma clase de zona se comparan
+    con su hora (Codex P2 #2575: el mismo día, 18:00 < 19:00); con menos precisión, solo si un periodo entero queda
+    antes del otro (los solapes son ambiguos y no se inventan)."""
+    (later_kind, later_value), (earlier_kind, earlier_value) = later, earlier
+    if later_kind == earlier_kind == "datetime" \
+            and (later_value.utcoffset() is None) == (earlier_value.utcoffset() is None):
+        return later_value < earlier_value
+    a, b = bounds(later), bounds(earlier)
+    return bool(a and b and a[1] < b[0])
 
 
 def walk_nodes(value):
@@ -251,7 +269,8 @@ def main() -> int:
     time_count = 0
     jsonld_count = 0
 
-    for path in sorted(public_html()):
+    missing: list[str] = []
+    for path in sorted(public_html(missing)):
         files += 1
         rel = path.relative_to(ROOT).as_posix()
         parser = Parser()
@@ -306,30 +325,21 @@ def main() -> int:
                             errors.append(f"{rel}:{line}: {key} is in the future ({node[key]})")
 
                 if "datePublished" in parsed and "dateModified" in parsed:
-                    published = bounds(parsed["datePublished"])
-                    modified = bounds(parsed["dateModified"])
-                    # Fail only when the entire modification period is before the
-                    # entire publication period. Overlapping reduced-precision
-                    # ranges are ambiguous and therefore not fabricated.
-                    if published and modified and modified[1] < published[0]:
+                    if precedes(parsed["dateModified"], parsed["datePublished"]):
                         errors.append(
                             f"{rel}:{line}: dateModified {node['dateModified']} "
                             f"precedes datePublished {node['datePublished']}"
                         )
 
                 if "startDate" in parsed and "endDate" in parsed:
-                    start_kind, start_value = parsed["startDate"]
-                    end_kind, end_value = parsed["endDate"]
-                    start = bounds(parsed["startDate"])
-                    end = bounds(parsed["endDate"])
-                    reversed_dates = bool(start and end and end[1] < start[0])
-                    if start_kind == end_kind == "datetime":
-                        start_aware = start_value.utcoffset() is not None
-                        end_aware = end_value.utcoffset() is not None
-                        if start_aware == end_aware:
-                            reversed_dates = end_value < start_value
-                    if reversed_dates:
+                    if precedes(parsed["endDate"], parsed["startDate"]):
                         errors.append(f"{rel}:{line}: endDate precedes startDate")
+
+    if missing:
+        errors.append(
+            f"{len(missing)} public HTML source(s) missing from the tree (materialize generated pages first: "
+            f"python scripts/materializar_generados.py --asegurar), e.g. {', '.join(missing[:5])}"
+        )
 
     if errors:
         print(f"PUBLIC TIME SEMANTICS: FAIL ({len(errors)} issue(s))")

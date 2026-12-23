@@ -48,6 +48,13 @@ def is_portrait_file(file: str) -> bool:
     return bool(PHOTO_EXT.search(file)) and not NOT_PORTRAIT.search(file)
 
 
+def names_author(file: str, name: str) -> bool:
+    """Codex P2 (#2547/#2613): la imagen de cabecera se promueve luego a P18 sintético, y `base.photo()` confía en P18
+    sin mirar quién sale. Aquí se le pide lo mismo que a la cabecera en `enrich-reading-authors.py`: que el fichero
+    nombre el apellido del autor (una librería, «Kinokuniya_Shinjuku_2008.jpg», no pasa)."""
+    return base.names_author(file, {'labels': {'es': {'value': name}}})
+
+
 def candidate(name: str, titles=()) -> str | None:
     """Nombre del fichero de Commons de la imagen del artículo, o None."""
     wanted, keys = base.norm(name), base.title_keys(titles)
@@ -60,7 +67,7 @@ def candidate(name: str, titles=()) -> str | None:
         for page in data.get('query', {}).get('pages', []):
             if page.get('missing') or base.norm(page.get('title', '')) != wanted:
                 continue
-            if page.get('pageimage') and is_portrait_file(page['pageimage']) and WRITER.search(page.get('description', '')) and base.mentions(lang, page['title'], keys):
+            if page.get('pageimage') and is_portrait_file(page['pageimage']) and WRITER.search(page.get('description', '')) and base.mentions(lang, page['title'], keys)                     and names_author(page['pageimage'], name):
                 return page['pageimage']
     return None
 

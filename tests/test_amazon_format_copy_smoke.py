@@ -7,9 +7,10 @@ import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
-from reading_amazon_market import asin_from_url
+from reading_amazon_market import FORMAT_ORDER, asin_from_url
 
-FORMATS = {'tapa-blanda', 'tapa-dura', 'ebook', 'audiolibro'}
+# Los formatos los fija el mercado de Amazon (bolsillo incluido, #2622): la prueba no lleva su propia lista.
+FORMATS = set(FORMAT_ORDER)
 
 class AmazonFormatCopySmoke(unittest.TestCase):
     def test_published_purchase_formats_are_distinct_and_recognisable(self):

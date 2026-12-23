@@ -108,6 +108,32 @@ def _is_conditional_availability(text: str, match: "re.Match") -> bool:
     return bool(CONDITIONAL_AVAILABILITY_MARKERS.search(preceding))
 
 
+AVAILABLE_WORD = re.compile(r"(?:ya\s+)?disponibles?(?:\s+ahora)?", re.I)
+PROXIMITY_WINDOW = 180
+
+
+def premature_availability(text: str) -> bool:
+    """Codex P2 (#2575): cada «disponible» que cae a 180 caracteres o menos de una mención de Manecillas se juzga por
+    separado (antes solo se miraba la PRIMERA coincidencia de cada patrón, y una condicional exenta ocultaba una
+    afirmación real más adelante). Exenciones por pareja: la frase condicional justo antes de esa «disponible»
+    («en cuanto estén disponibles») y Samuel entre mundos entre el título y esa «disponible». Los patrones sin
+    proximidad (status available, eventos de compra) cuentan en cuanto aparecen."""
+    titles = [m.span() for m in re.finditer(re.escape(BOOK["title"]), text, re.I)]
+    samuel = SAMUEL.get("title", "").lower()
+    for word in AVAILABLE_WORD.finditer(text):
+        at = word.start() + word.group(0).lower().find("disponible")
+        if CONDITIONAL_AVAILABILITY_MARKERS.search(text[max(0, at - 40):at]):
+            continue
+        for start, end in titles:
+            if not (0 <= word.start() - end <= PROXIMITY_WINDOW or 0 <= start - word.end() <= PROXIMITY_WINDOW):
+                continue
+            lo, hi = (end, word.start()) if end <= word.start() else (word.end(), start)
+            if samuel and samuel in text[lo:hi].lower():
+                continue
+            return True
+    return any(pattern.search(text) for pattern in PRELAUNCH_AVAILABLE[2:])
+
+
 def _is_cross_entity_availability(match: "re.Match") -> bool:
     """True if Samuel's title sits between the Manecillas mention and the
     'disponible' claim inside this match -- i.e. the .{0,180} lookaround
@@ -400,10 +426,8 @@ def main() -> int:
         if BOOK.get("purchaseUrl") is None:
             for rel, text in public_surfaces:
                 availability_text = _strip_asset_status_badges(text)
-                for pattern in PRELAUNCH_AVAILABLE:
-                    m = pattern.search(availability_text)
-                    if m and not _is_conditional_availability(availability_text, m) and not _is_cross_entity_availability(m):
-                        errors.append(f"{rel}: estado de compra/disponibilidad prematuro para Manecillas")
+                if premature_availability(availability_text):
+                    errors.append(f"{rel}: estado de compra/disponibilidad prematuro para Manecillas")
                 if manecillas_offer_present(rel, text):
                     errors.append(f"{rel}: Offer de Manecillas antes de existir purchaseUrl canónica")
 

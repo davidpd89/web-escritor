@@ -115,7 +115,15 @@ def apply_synopsis(book, record):
 
 def listing_turn(barredor, today):
     """Un turno del barredor de listados (scripts/amazon_listados.py): 'captcha', None si no tocaba, u otro estado."""
-    if barredor is None or not barredor.pendiente(today):
+    if barredor is None:
+        return None
+    if not barredor.pendiente(today):
+        # Novedades leídas: publicar sigue pasando el barrido rápido al listado (amazon_listados.IMPORTAR_CADA y antes
+        # de la carga nocturna) y sube lo pendiente cada hora, sin otra tarea ni esperar al final del bucle.
+        try:
+            barredor.publicar()
+        except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:
+            print(f'Listados sin publicar: {exc}', flush=True)
         return None
     try:
         result = barredor.turno(today)
@@ -145,9 +153,22 @@ def author_turn(autores, today):
     return result
 
 
-def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None):
+def suelto_turn(sueltos, today):
+    """Un ISBN de la cola sin ruta de Amazon (scripts/amazon_isbn_sueltos.py): como `listing_turn`."""
+    if sueltos is None or not sueltos.pendiente(today):
+        return None
+    try:
+        return sueltos.turno(today)
+    except OSError as exc:
+        print(f'ISBN suelto sin leer: {exc}', flush=True)
+        return 'error'
+
+
+def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=None):
     """Fichas por auditar, intercaladas con una página de listado y una página de autor mientras quede trabajo de
-    cada uno: listado, ficha, autor, ficha, listado... Lo que no tiene trabajo cede su turno al otro (o a la ficha)."""
+    cada uno: listado, ficha, autor, ficha, listado... Lo que no tiene trabajo cede su turno al otro (o a la ficha).
+    Sin fichas, listados ni autores por leer, la cola de ISBN sin ruta de Amazon (`sueltos`), sin tope: solo la
+    frena un captcha o un 429."""
     records = read_json(RECORD, {})
     listing, author_first = False, False
     deadline = time.time() + args.hours * 3600
@@ -171,7 +192,9 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None):
                     import amazon_autores
                     autores.ids = amazon_autores.ids_de_autores(
                         git('show', f'origin/main:{amazon_autores.AUTORES}', capture=True))
-            except (subprocess.CalledProcessError, ValueError) as exc:
+                if sueltos is not None:  # libros publicados sin ruta de Amazon
+                    sueltos.poner_cola(data.get('libros') or [], now.date().isoformat(), {**vistos, **records})
+            except (subprocess.CalledProcessError, ValueError, OSError) as exc:
                 print(f'Catálogo sin refrescar: {exc}', flush=True)
                 if data is None:
                     time.sleep(300)
@@ -194,6 +217,16 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None):
         if result is not None and result != 'captcha':
             backoff = 0
             time.sleep(pausa())
+            continue
+        if not books and result is None and (result := suelto_turn(sueltos, today)) is not None:
+            # Nada más que hacer: un ISBN de la cola sin ruta. Un captcha o 429 espera como el de las fichas.
+            if result == 'captcha':
+                backoff = min(max(backoff * 2, 300), 3600)
+                print(f'Amazon pide captcha: espera {backoff // 60} min', flush=True)
+                time.sleep(backoff)
+            else:
+                backoff = 0
+                time.sleep(pausa())
             continue
         if not books and result is None:
             # Sin fichas en este proceso y sin listados ni autores por leer: todo barrido, se cierra (David, 22/12)
@@ -664,6 +697,9 @@ def main(argv=None):
                          'worktree propio) barre listados mientras el primero lee fichas y autores')
     ru.add_argument('--sin-fondo', dest='fondo', action='store_false',
                     help='listados solo de novedades, sin seguir con el fondo de catálogo')
+    ru.add_argument('--sin-sueltos', dest='sueltos', action='store_false',
+                    help='sin la búsqueda suelta por ISBN de los libros sin ruta de Amazon (scripts/amazon_isbn_sueltos.py); '
+                         'solo la hace el proceso que lee fichas (Edge 9275)')
     ru.add_argument('--barrido', type=int, default=0, metavar='PESTANAS',
                     help='barrido rápido de categorías (scripts/amazon_barrido.py) con estas pestañas en el MISMO Edge: '
                          'un solo Edge y un solo puerto para todo Amazon; el fondo lo lee el barrido y los listados '
@@ -676,12 +712,14 @@ def main(argv=None):
         import amazon_edge
         import amazon_autores
         import amazon_listados
+        import amazon_isbn_sueltos
         barrido = arrancar_barrido(args, amazon_edge) if args.barrido else None
         try:
             loop(args, amazon_edge.fetch,
                  amazon_listados.Barredor(amazon_edge.lector(), fondo=args.fondo, rapido=barrido is not None)
                  if args.listados else None,
-                 amazon_autores.Lector(amazon_edge.lector()) if args.autores else None)
+                 amazon_autores.Lector(amazon_edge.lector()) if args.autores else None,
+                 amazon_isbn_sueltos.Sueltos(amazon_edge.lector()) if args.fichas and args.sueltos else None)
         finally:
             if barrido is not None:
                 parar, hilo = barrido

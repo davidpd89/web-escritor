@@ -158,3 +158,11 @@ cambiar a la vez la política y su test (medido: #2426, run 50007986294, falló 
 `pull_request` de la QA pesada). Patrón expandir/contraer: la primera PR amplía el contrato para aceptar el estado
 actual y el nuevo; cuando está en main, la segunda cambia los workflows; opcionalmente una tercera retira el estado viejo
 del contrato.
+
+## Actualización 2026-12-23 (decisión de David: velocidad)
+
+El ruleset 21661257 exige **solo dos** checks: `Marcadores de salto de CI` y `public-artifact-contract`.
+`Required merge gate` se quitó **a propósito** para que las PR entren rápido; la QA pesada corre de noche y en main,
+y lo que salga se corrige todo junto. Fuente de verdad: `config/checks-requeridos.json` (`pr.requeridos`) y
+`config/ruleset-esperado.json`. Si el controlador de fusión dice «checks quitados», compara con estos dos ficheros
+antes de investigar: no es un fallo, es esta decisión.

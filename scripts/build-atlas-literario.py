@@ -124,7 +124,27 @@ def build(data,cats,out:Path):
                   f'<h2>Fuentes</h2><ul>{sources_html}</ul></section></article>'
                   f'</main></body></html>')
         (detail_dir / 'index.html').write_text(detail, encoding='utf-8', newline="\n")
+    retire_stale_details(out, {item['slug'] for item in published})
     return len(published)
+
+
+def retire_stale_details(out: Path, keep: set) -> list:
+    """Codex P2 (#2575): una ficha que pasa a `planned`, se borra o cambia de slug no debe seguir servida en su URL.
+    Solo se quita lo que generó este builder (su `index.html` con el canónico de esa misma ficha); cualquier otro
+    fichero o carpeta del directorio de salida se respeta."""
+    removed = []
+    for child in sorted(out.iterdir()):
+        page = child / 'index.html'
+        if not child.is_dir() or child.name in keep or not SLUG_RE.fullmatch(child.name) or not page.is_file():
+            continue
+        canonical = f'<link rel="canonical" href="https://davidportodiaz.com/atlas-literario/{child.name}/">'
+        if canonical not in page.read_text(encoding='utf-8', errors='replace'):
+            continue
+        page.unlink()
+        if not any(child.iterdir()):
+            child.rmdir()
+        removed.append(child.name)
+    return removed
 
 
 def main():
