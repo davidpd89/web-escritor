@@ -96,7 +96,8 @@ class WorksRegistryTest(unittest.TestCase):
             self.assertEqual(obra['@id'], 'urn:davidportodiaz:obra:w_000001')
             # Contrato con qa/production-jsonld-link-integrity.mjs: un @id del dominio sin página da 404 en vivo.
             self.assertFalse(obra['@id'].startswith(builder.SITE))
-            self.assertEqual(obra['workExample'], [{'@id': builder.SITE + builder.url(books[0]) + '#book'}])
+            # Un nodo por cada otra edición (D4 tarea 7: con sus datos; tests/test_comparador_ediciones.py).
+            self.assertEqual([x['@id'] for x in obra['workExample']], [builder.SITE + builder.url(books[0]) + '#book'])
             self.assertNotIn('isbn', obra)
             self.assertEqual(builder.work_schema(books[2]), {})
         finally:
