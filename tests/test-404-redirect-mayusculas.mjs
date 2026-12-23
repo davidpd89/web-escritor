@@ -28,6 +28,13 @@ assert.equal(destino('/novedades/'), ORIGEN + '/recomendaciones/novedades-de-la-
 assert.equal(destino('/novedades', '?a=1'), ORIGEN + '/recomendaciones/novedades-de-la-semana/?a=1');
 assert.equal(destino('/generos/fantasia/'), ORIGEN + '/recomendaciones/generos/fantasia/');
 assert.equal(destino('/catalogo/'), ORIGEN + '/recomendaciones/');
+// Los mismos atajos bajo /recomendaciones/ (QA web entera 24/12): "/recomendaciones/novedades/" daba 404.
+assert.equal(destino('/recomendaciones/novedades/', '', '#q=1'), ORIGEN + '/recomendaciones/novedades-de-la-semana/#q=1');
+assert.equal(destino('/recomendaciones/catalogo/'), ORIGEN + '/recomendaciones/');
+// Si el atajo ya es la ruta pedida (un género o autor que no existe), se queda el 404: sin bucle.
+assert.equal(destino('/recomendaciones/generos/no-existe/'), null);
+assert.equal(destino('/recomendaciones/autores/nadie'), null);
+assert.equal(destino('/recomendaciones/generos/'), null);
 // Mayúsculas primero: un solo paso cada vez (el siguiente 404 aplica el atajo).
 assert.equal(destino('/Novedades/'), ORIGEN + '/novedades/');
 // Lo que no es atajo sigue siendo 404 (sin bucle).
