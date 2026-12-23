@@ -84,6 +84,12 @@ def _repeated_titles(books):
 
 # ---------------------------------------------------------------- páginas
 
+# 23/12: la ficha de autor pinta la rejilla del catálogo (ul.catalogue-grid, «Ver ficha» en a.catalogue-card__ficha);
+# la lista anterior (ul.catalogue-author-books, a.catalogue-list-ficha) se sigue leyendo en páginas ya publicadas.
+BOOK_LISTS = {'catalogue-grid', 'catalogue-author-books'}
+BOOK_LINKS = {'catalogue-card__ficha', 'catalogue-list-ficha'}
+
+
 class PageFacts(HTMLParser):
     """Lo que interesa de una ficha: title, description, canonical, h1, JSON-LD, enlaces y orden de los libros."""
 
@@ -124,7 +130,7 @@ class PageFacts(HTMLParser):
         elif tag == 'ul':
             if self._ul_books:
                 self._ul_depth += 1
-            elif 'catalogue-author-books' in (a.get('class') or ''):
+            elif BOOK_LISTS & set((a.get('class') or '').split()):
                 self._ul_books, self._ul_depth = 1, 1
         elif tag == 'time' and self._ul_books and a.get('datetime'):
             (self.upcoming_dates if self._section == 'author-upcoming' else self.dates).append(a['datetime'])
@@ -133,7 +139,7 @@ class PageFacts(HTMLParser):
         if tag == 'a' and a.get('href'):
             href = a['href']
             self.links.append(href)
-            if self._ul_books and href.startswith('/recomendaciones/libros/') and 'catalogue-list-ficha' in (a.get('class') or ''):
+            if self._ul_books and href.startswith('/recomendaciones/libros/') and BOOK_LINKS & set((a.get('class') or '').split()):
                 self.book_links.append(href)
             if self._related_p and href.startswith(AUTHORS_PREFIX):
                 self.related.append(href)

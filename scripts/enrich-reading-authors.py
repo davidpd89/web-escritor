@@ -63,7 +63,15 @@ WRITING = {
 FREE = re.compile(r'^(cc0|cc[ -]by(?:[ -]sa)?(?: [0-9.]+)?|public domain|pd(?:-.*)?|dominio público)', re.I)
 PHOTO_WIDTH = 320
 # Versión de la búsqueda de foto: al añadir una fuente nueva se sube y los autores sin foto se vuelven a mirar.
-PHOTO_SEARCH = 2
+# 3 (23/12): las claves de título también sin el ruido de edición del final (EDITION_NOISE).
+PHOTO_SEARCH = 3
+# Ruido de edición al final de un título del catálogo, ya normalizado: «Nausicaä nº 05», «El mundo de Sofía. Volumen I»,
+# «Astérix y los normandos. Edición especial», «Cunetas (2.ª edición)», «Estuche Saga Compostela». Con él, el título no
+# sale tal cual en la Wikipedia del autor ni entre sus obras en Wikidata y la foto se perdía (23/12: 163 autores con P18
+# libre). Se añade la clave sin el ruido, no se quita la original («Fahrenheit 451» sigue valiendo entera).
+EDITION_NOISE = re.compile(r'(?: (?:no|num|numero|vol|volumen|tomo|parte) [0-9ivxlc]+(?: [0-9]+)?'
+                           r'| (?:[0-9]+a )?edicion(?: (?:especial|coleccionista|de lujo|ilustrada|integral|aniversario|'
+                           r'revisada|definitiva|limitada|[0-9]+a))?| estuche| [0-9]+)+$')
 RECHECK_DAYS = 60  # un autor que Wikidata no conocía se vuelve a buscar pasado este plazo
 WIKIS = ('es', 'en', 'ca', 'gl', 'eu', 'fr', 'it', 'de', 'pt')
 NOT_PORTRAIT = re.compile(r'(firma|signature|signatur|autograph|logo|escudo|coat[ _]of[ _]arms|grave|tumba|cemetery|cementerio|'
@@ -338,6 +346,7 @@ def title_keys(titles) -> set[str]:
     """Títulos del catálogo que sirven para reconocer a su autor: sin subtítulo y lo bastante largos para no salir de
     casualidad en un artículo ajeno («Momo» o «El mar» no prueban nada)."""
     keys = {norm(re.split(r'[:(]| [-–—] ', title)[0]) for title in titles}
+    keys |= {EDITION_NOISE.sub('', k) for k in keys}
     return {k for k in keys if len(k) >= 12 or (len(k) >= 8 and len(k.split()) >= 2)}
 
 
