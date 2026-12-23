@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import { rutaInforme } from './lib/salida-qa.mjs';
+import { enLaWeb } from './lib/reading-catalogue.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const clave = process.argv[2] || 'publicada';
@@ -35,7 +36,7 @@ function repartir(lista, n) {
 }
 
 function muestra(libros) {
-  const pub = libros.filter((l) => l.estado === 'publicado' && l.slug);
+  const pub = libros.filter((l) => enLaWeb(l) && l.slug);
   const sinPortada = pub.filter((l) => !l.portada_local);
   const sinPrecio = pub.filter((l) => !l.pvp_centimos && !(l.formatos_compra || []).some((f) => f.precio_centimos));
   const porFecha = [...pub].sort((a, b) => String(b.fecha_publicacion).localeCompare(String(a.fecha_publicacion)));

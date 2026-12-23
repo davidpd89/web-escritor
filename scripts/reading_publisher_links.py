@@ -4,6 +4,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+import portada_provisional  # noqa: E402
 
 # build-editoriales.py pide los libros de 150 sellos: releer y parsear el catálogo entero en cada uno costaba
 # ~0,8 s por ficha (2 min por build; 7 min de la CI de content-indexes, que construye cuatro veces). El índice por
@@ -25,7 +26,7 @@ def _por_sello(path):
     if clave not in _INDICE:
         indice = {}
         for b in catalogue_store.load(path)['libros']:
-            if b['estado'] == 'publicado' and b.get('editorial_slug'):
+            if portada_provisional.en_la_web(b) and b.get('editorial_slug'):  # solo libros con ficha generada
                 indice.setdefault(b['editorial_slug'], []).append(b)
         _INDICE.clear()
         _INDICE[clave] = indice
