@@ -346,6 +346,67 @@ def sagas_por_isbn(almacen):
     return {i: s for i, s in vistos.items() if i not in dudosos}
 
 
+BIO_MIN, BIO_MAX = 30, 8000  # mismos topes que valida build-reading-catalogue.load_author_records
+LIBROS_MAX = 60  # «todos sus libros» del catálogo que la página de autor enseña (el tile trae ~20-40)
+CAMPOS_AUTOR = ('amazon_biografia', 'amazon_biografia_origen', 'amazon_libro_popular', 'amazon_libros',
+                'amazon_total_libros', 'amazon_leido')
+
+
+def datos_catalogo(almacen, id_por_isbn):
+    """{ID de autor: campos para su ficha en data/reading-authors.json} con lo que la página de autor (y, si no hay,
+    la ficha de un libro) dijo de él. Solo datos, no se pintan (ADR 0011: la biografía es material para la IA, nunca se
+    copia tal cual):
+    - amazon_biografia + amazon_biografia_origen ('pagina', 'editorial' o 'tarjeta'): la biografía completa;
+    - amazon_libro_popular: id del catálogo del primer libro del tile `mostPopularBook` que el catálogo tiene (Amazon lo
+      ordena por popularidad);
+    - amazon_libros: ids del catálogo de todos sus libros que la página enseña, en ese orden;
+    - amazon_total_libros: cuántos libros dice Amazon que tiene; amazon_leido: día de la lectura.
+    `id_por_isbn`: {ISBN-13: id del libro publicado}."""
+    out = {}
+    for autor_id, reg in (almacen or {}).items():
+        if not isinstance(reg, dict) or not re.fullmatch(r'[A-Z0-9]{10}', str(autor_id)):
+            continue
+        campos = {}
+        ficha = reg.get('ficha') if isinstance(reg.get('ficha'), dict) else {}
+        for bio, origen in ((reg.get('biografia'), 'pagina'), (ficha.get('biografia'), ficha.get('origen') or 'editorial')):
+            bio = bio.strip() if isinstance(bio, str) else ''
+            if BIO_MIN <= len(bio) <= BIO_MAX and origen in ('pagina', 'editorial', 'tarjeta'):
+                campos.update(amazon_biografia=bio, amazon_biografia_origen=origen)
+                break
+        ids = []
+        for fila in reg.get('libros') if isinstance(reg.get('libros'), list) else []:
+            if not isinstance(fila, dict):
+                continue
+            formatos = fila.get('formatos') if isinstance(fila.get('formatos'), dict) else {}
+            isbns = [fila.get('isbn13'), *(isbn_de_asin(a) for a in formatos.values() if isinstance(a, str))]
+            libro_id = next((id_por_isbn[i] for i in isbns if i and i in id_por_isbn), None)
+            if libro_id and libro_id not in ids:
+                ids.append(libro_id)
+        if ids:
+            campos.update(amazon_libro_popular=ids[0], amazon_libros=ids[:LIBROS_MAX])
+        if type(reg.get('total_libros')) is int and reg['total_libros'] > 0:
+            campos['amazon_total_libros'] = reg['total_libros']
+        if campos and re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(reg.get('leido') or '')):
+            campos['amazon_leido'] = reg['leido']
+        if campos:
+            out[autor_id] = campos
+    return out
+
+
+def aplicar_a_autores(autores, datos):
+    """Pone los campos de `datos_catalogo` en cada autor con su `amazon_autor_id`; lo que Amazon ya no da se queda como
+    estaba (una lectura vacía no borra). Devuelve cuántos autores cambiaron."""
+    cambiados = 0
+    for a in autores or ():
+        campos = (datos or {}).get(a.get('amazon_autor_id') or '') if isinstance(a, dict) else None
+        if not campos:
+            continue
+        antes = {k: a.get(k) for k in CAMPOS_AUTOR}
+        a.update(campos)
+        cambiados += antes != {k: a.get(k) for k in CAMPOS_AUTOR}
+    return cambiados
+
+
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
     import amazon_edge

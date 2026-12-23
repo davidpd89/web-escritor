@@ -200,20 +200,30 @@ class Workflow(unittest.TestCase):
         pasos = {p.get('id'): p for p in job['steps']}
         self.assertIn('scripts/baselines_guardia.py', pasos['baselines']['run'])
         self.assertEqual(job['outputs']['baselines'], '${{ steps.baselines.outputs.pendientes }}')
-        bloqueo = [p for p in job['steps'] if 'steps.baselines.outputs.pendientes' in str(p.get('if', ''))]
+        bloqueo = [p for p in job['steps'] if 'steps.baselines.outputs.pendientes' in str(p.get('if', ''))
+                   and 'exit 1' in str(p.get('run', ''))]
         self.assertEqual(len(bloqueo), 1)
         self.assertIn('exit 1', bloqueo[0]['run'])
 
-    def test_el_check_de_la_pr_solo_despacha_sin_codigo_de_la_pr(self):
-        job = self.wf['jobs']['disparar-recaptura']
-        self.assertEqual(job['needs'], 'marcadores')
-        for trozo in ("always()", "needs.marcadores.outputs.baselines == 'true'", "github.event.action != 'edited'",
+    def test_el_check_despacha_la_recaptura_sin_codigo_de_la_pr_ni_job_aparte(self):
+        # Un job más pasaba el presupuesto de jobs de la PR (ADR 0009): el lanzamiento es un paso del job obligatorio,
+        # que por eso corre los scripts de main y lee la PR solo con git.
+        self.assertEqual(set(self.wf['jobs']), {'marcadores'})
+        job = self.wf['jobs']['marcadores']
+        self.assertEqual(job['permissions']['actions'], 'write')
+        checkout = job['steps'][0]
+        self.assertIn('actions/checkout', checkout['uses'])
+        self.assertIn('github.event.pull_request.base.sha', checkout['with']['ref'])
+        self.assertNotIn('head', checkout['with']['ref'])
+        self.assertIs(checkout['with']['persist-credentials'], False)
+        pasos = [p for p in job['steps'] if 'gh workflow run baselines-pr.yml' in str(p.get('run', ''))]
+        self.assertEqual(len(pasos), 1)
+        self.assertIn('gh workflow run baselines-pr.yml --ref main', pasos[0]['run'])
+        for trozo in ("steps.baselines.outputs.pendientes == 'true'", "github.event.action != 'edited'",
                       'github.event.pull_request.head.repo.full_name == github.repository'):
-            self.assertIn(trozo, job['if'])
-        self.assertEqual(job['permissions'], {'actions': 'write'})
-        self.assertFalse([p for p in job['steps'] if 'uses' in p])   # ni checkout ni acciones
-        self.assertIn('gh workflow run baselines-pr.yml --ref main', job['steps'][0]['run'])
-        self.assertNotIn('secrets.REPARADOR', yaml.safe_dump(self.wf))
+            self.assertIn(trozo, pasos[0]['if'])
+        self.assertEqual([p for p in job['steps'] if 'uses' in p], [checkout])
+        self.assertNotIn('secrets.', yaml.safe_dump(self.wf))
 
     def test_recaptura_en_ci_con_la_app_y_el_trailer(self):
         wf = yaml.safe_load((ROOT / '.github/workflows/baselines-pr.yml').read_text(encoding='utf-8'))

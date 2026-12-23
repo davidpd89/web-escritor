@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
+import { visibleFacet, TYPE_FACETS } from './lib/catalogue-panel.mjs';
 
 // Descubrimiento móvil del catálogo (#1004): en ≤900 px la búsqueda queda a la vista y el
 // resto de filtros se pliega tras «Filtros», para que la primera tarjeta aparezca tras un
@@ -62,13 +63,19 @@ try {
     assert.equal(await toggle.getAttribute('aria-expanded'), 'true', 'Enter no abre Filtros');
     assert.equal(await page.locator('[data-catalogue-refine]').isVisible(), true);
     assert.equal(await top(page, '[data-filter="q"]'), searchTop, 'abrir Filtros desplaza la búsqueda');
-    const box = page.locator('[data-facet-group="grupo"] input[data-facet]').first();
+    // El «Tipo de libro» que ve el lector (#2728: el grupo antiguo queda fuera de escena y no recibe el foco).
+    const TYPE = await visibleFacet(page, TYPE_FACETS);
+    assert.ok(TYPE, 'hay un grupo de tipo a la vista');
+    const firstBox = () => page.locator(`[data-facet-group="${TYPE}"] input[data-facet]:not(:disabled)`).first();
+    const openType = () => page.locator(`details[data-facet-group="${TYPE}"]`).evaluate(el => { el.open = true; });
+    await openType();
+    const box = firstBox();
     await box.focus();
     await page.keyboard.press('Space');
     assert.equal(await box.isChecked(), true);
     assert.match(await toggle.innerText(), /1 activo\b/, 'el botón no resume el filtro activo');
     assert.notEqual(await count.innerText(), total, 'el filtro no cambia el recuento');
-    assert.match(page.url(), /#grupo=/, 'el filtro no llega a la URL compartible');
+    assert.match(page.url(), new RegExp(`#${TYPE}=`), 'el filtro no llega a la URL compartible');
     await page.keyboard.press('Escape');
     assert.equal(await toggle.getAttribute('aria-expanded'), 'false', 'Escape no cierra Filtros');
     assert.equal(await page.locator('[data-catalogue-refine]').isVisible(), false);
@@ -76,13 +83,14 @@ try {
     assert.match(await toggle.innerText(), /1 activo\b/, 'el resumen se pierde al cerrar');
     await page.keyboard.press('Enter');
     await page.locator('[data-catalogue-refine] button[type="reset"]').click();
-    await page.waitForFunction(() => !location.hash.includes('grupo='));
+    await page.waitForFunction(k => !location.hash.includes(`${k}=`), TYPE);
     assert.doesNotMatch(await toggle.innerText(), /activo/, 'Restablecer no limpia el resumen');
     assert.equal(await count.innerText(), total, 'Restablecer no recupera el recuento');
     // «Aplicar filtros» (pie del panel) hace lo mismo que «Ver N libros»: cierra la hoja y deja los resultados
     // a la vista, sin recargar. Antes se quedaba abierta y parecía que no pasaba nada (QA en vivo 16/12).
     await page.evaluate(() => { window.__sinRecarga = true; });
-    await page.locator('[data-facet-group="grupo"] input[data-facet]').first().focus();
+    await openType();
+    await firstBox().focus();
     await page.keyboard.press('Space');
     await page.locator('[data-catalogue-refine] button[type="submit"]').click();
     await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine]').open, null, { timeout: 5000 });
@@ -91,7 +99,7 @@ try {
     assert.equal(await page.evaluate(() => window.__sinRecarga === true), true, '«Aplicar filtros» recarga la página');
     await toggle.focus(); await page.keyboard.press('Enter');
     await page.locator('[data-catalogue-refine] button[type="reset"]').click();
-    await page.waitForFunction(() => !location.hash.includes('grupo='));
+    await page.waitForFunction(k => !location.hash.includes(`${k}=`), TYPE);
     // El orden sigue en la cabecera de resultados y abrir ficha no depende de los filtros.
     await page.keyboard.press('Escape');
     await page.locator('[data-catalogue-mobile-sort]').click();

@@ -160,7 +160,9 @@ const catalogueRules = (() => {
   // Grupo: puede haber varios separados por espacios; el resto de casillas, en `categories`.
   const groups = d => (d.group || '').split(' ');
   const categories = d => (d.categories || '').split(' ');
-  return {pick, exactDay, ageDays, inWeek, bounds, dates, releasedBy, upcomingBy, freshBy, view, viewOk, inView, coverOk, priceSortFormat, formatPrices, priceOf, pricedForSort, ROUTE_KEYS, routeTable, routesOf, routeOk, routesMatch, routeValues, groups, categories};
+  // Texto donde busca el buscador: `search` del índice o, sin él (índice v2, #2744), título, autor, editorial e ISBN.
+  const searchSource = (d, isbn = '') => d.search || `${d.title} ${d.author} ${d.publisher || ''} ${d.isbn || isbn || ''}`;
+  return {searchSource, pick, exactDay, ageDays, inWeek, bounds, dates, releasedBy, upcomingBy, freshBy, view, viewOk, inView, coverOk, priceSortFormat, formatPrices, priceOf, pricedForSort, ROUTE_KEYS, routeTable, routesOf, routeOk, routesMatch, routeValues, groups, categories};
 })();
 // </reglas-catalogo>
 
@@ -422,7 +424,7 @@ const readingOffers = (() => {
   };
   const form = root.querySelector('[data-catalogue-filters]');
   let cards, hasDiscounts;
-  const searchOf = card => card.search ?? (card.search = normalize(card.dataset.search || `${card.dataset.title} ${card.dataset.author} ${card.dataset.publisher || ''} ${card.dataset.isbn || card.isbn || ''}`));
+  const searchOf = card => card.search ?? (card.search = normalize(catalogueRules.searchSource(card.dataset, card.isbn)));
   // Relevancia (19/12, David): «alana» debe traer primero a la autora Alana, no títulos con «catalana».
   // Palabra exacta > inicio de palabra; el autor pesa más que el título y este más que la editorial.
   const wordsOf = s => normalize(s || '').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
@@ -521,6 +523,8 @@ const readingOffers = (() => {
       label.className = 'catalogue-check';
       input.type = 'checkbox'; input.id = k + '=' + value; input.name = k; input.value = value; input.dataset.facet = k;
       span.textContent = name; small.dataset.facetCount = ''; small.textContent = '(' + fmt(Number(count) || 0) + ')';
+      // Sin libros, oculta desde la primera pintura, como la deja renderFacets: si no, aparecía y desaparecía al cargar.
+      if (!(Number(count) > 0)) { label.hidden = true; input.disabled = true; }
       label.append(input, span, small); frag.append(label);
     }
     list.append(frag);
@@ -947,15 +951,18 @@ const readingOffers = (() => {
     let lowPrice = Infinity, highPrice = -Infinity, lowDate = '', highDate = '';
     const add = card => {
       if (pagesField && rangeOf(card)) anyRange = true;
+      // Sin filtro de precio o de fecha, sus límites salen de los libros de la vista (23/12, fila 024): con «||» entraban
+      // también los próximos y «Publicado desde» dejaba elegir hasta 2027 con 0 libros.
+      let base; const inBase = () => (base === undefined ? (base = baseMatch(card, v)) : base);
       for (const k of FACETS) for (const x of facetValues(card, k)) totalsBy.get(k).add(x);
       // Las de Amazon cuentan juntas: «falla» la ruta entera ('') y cada opción se cuenta con las demás de su ruta.
       const failingPlain = others.filter(k => !ROUTE_FACETS.includes(k) && !facetMatch(card, v, k)), routeFine = routesMatch(card, v);
       const failing = routeFine ? failingPlain : [...failingPlain, ''];
       if (pagesField && !failing.length && facetMatch(card, v, 'formato') && baseMatch(card, pageV)) { const r = rangeOf(card); if (r) pageCounts.set(r, (pageCounts.get(r) || 0) + 1); }
       if (!failing.length && FACETS.includes('formato')) for (const x of facetValues(card, 'formato')) if (baseMatch(card, perFormat ? {...v, formato: [x]} : v)) bump('formato', x);
-      if (priceField && !failing.length && facetMatch(card, v, 'formato') && (priceV === v || baseMatch(card, priceV))) for (const [f, c] of formatPrices(card)) if (!priceFmts.length || priceFmts.includes(f)) { if (c < lowPrice) lowPrice = c; if (c > highPrice) highPrice = c; }
-      if (dateField && !failing.length && facetMatch(card, v, 'formato') && (dateV === v || baseMatch(card, dateV))) { const b = boundsOf(card); if (b.lower && (!lowDate || b.lower < lowDate)) lowDate = b.lower; if (b.upper && b.upper > highDate) highDate = b.upper; }
-      if (failingPlain.length > 1 || !facetMatch(card, v, 'formato') || !baseMatch(card, v)) return;
+      if (priceField && !failing.length && facetMatch(card, v, 'formato') && (priceV === v ? inBase() : baseMatch(card, priceV))) for (const [f, c] of formatPrices(card)) if (!priceFmts.length || priceFmts.includes(f)) { if (c < lowPrice) lowPrice = c; if (c > highPrice) highPrice = c; }
+      if (dateField && !failing.length && facetMatch(card, v, 'formato') && (dateV === v ? inBase() : baseMatch(card, dateV))) { const b = boundsOf(card); if (b.lower && (!lowDate || b.lower < lowDate)) lowDate = b.lower; if (b.upper && b.upper > highDate) highDate = b.upper; }
+      if (failingPlain.length > 1 || !facetMatch(card, v, 'formato') || !inBase()) return;
       if (!failingPlain.length) for (const k of ROUTE_FACETS) for (const x of routeValues(card, v, k)) bump(k, x);
       if (!routeFine) return;
       for (const k of failingPlain.length ? failingPlain : others.filter(k => !ROUTE_FACETS.includes(k))) for (const x of facetValues(card, k)) bump(k, x);

@@ -2,6 +2,9 @@
 // Comprueba que lo que anuncia cada casilla es lo que sale, que desmarcar vuelve al principio, que las casillas
 // «Solo mostrar» de arriba se suman y van a la par con «Tipo de libro», que el botón Kindle/Audiolibros da lo mismo
 // que la casilla de formato y que recargar conserva la vista.
+// Desde las categorías de Amazon (#2728) el «Tipo de libro» y el «Género» antiguos (grupo, genero) y la «grande» de «Solo
+// mostrar» quedan fuera de escena (data-facet-offstage hidden): el lector usa «Género» (tipo) y «Subgénero» (gen), y un
+// filtro fuera de escena (el de una página de género) se quita con su etiqueta de filtros activos.
 // Uso: QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-user-profiles.mjs [--only=estable|tipo|solo|perfiles|botones|otros]
 import { chromium } from 'playwright';
 const ORIGIN = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
@@ -11,6 +14,7 @@ const PAGES = ['/recomendaciones/', '/recomendaciones/kindle/', '/recomendacione
 let fails = 0;
 const ok = (cond, msg, extra = '') => { if (!cond) fails++; console.log((cond ? '  OK  ' : '  MAL ') + msg + (extra ? '  ' + extra : '')); };
 const num = t => Number(String(t || '').replace(/[^\d]/g, '')) || 0;
+const TYPE = 'tipo', GENRE = 'gen';
 
 async function open(mobile, url) {
   const browser = await chromium.launch(CHANNEL ? { channel: CHANNEL } : {});
@@ -29,17 +33,17 @@ const tap = async (page, loc) => {
   await page.waitForTimeout(700);
 };
 const ready = page => page.waitForFunction(() => document.querySelector('[data-catalogue-ready="true"]') && !document.querySelector('.catalogue-is-loading'), null, { timeout: 60000 }).catch(() => {}).then(() => page.waitForTimeout(800));
-const snap = page => page.evaluate(() => {
+const snap = page => page.evaluate(([TYPE, GENRE]) => {
   const facet = k => [...document.querySelectorAll(`[data-facet-group="${k}"] input[data-facet]`)].filter(i => !i.closest('label').hidden).map(i => i.value + (i.checked ? '*' : '') + ':' + (i.closest('label').querySelector('[data-facet-count]')?.textContent || ''));
   const cards = [...document.querySelectorAll('li.catalogue-card')].filter(c => !c.hidden && c.offsetParent !== null);
   return {
     count: document.querySelector('[data-catalogue-count]')?.textContent.trim(), hash: location.hash, path: location.pathname,
-    grupo: facet('grupo'), genero: facet('genero'), formato: facet('formato'),
+    grupo: facet(TYPE), genero: facet(GENRE), formato: facet('formato'),
     ids: cards.slice(0, 12).map(c => c.dataset.bookId).join(','),
     checked: [...document.querySelectorAll('input[data-facet]:checked')].map(i => i.dataset.facet + '=' + i.value).sort((a, b) => a.localeCompare(b)).join(' '),
-    enabledZero: [...document.querySelectorAll('input[data-facet]')].filter(i => !i.disabled && !i.checked && !i.closest('label').hidden && /\(0\)/.test(i.closest('label').textContent)).map(i => i.value),
+    enabledZero: [...document.querySelectorAll('input[data-facet]')].filter(i => !i.disabled && !i.checked && !i.closest('label').hidden && !i.closest('[data-facet-offstage]') && /\(0\)/.test(i.closest('label').textContent)).map(i => i.value),
   };
-});
+}, [TYPE, GENRE]);
 const panel = async (page, mobile, on) => {
   if (!mobile) return;
   const sheet = page.locator('[data-catalogue-refine]').first();
@@ -48,8 +52,17 @@ const panel = async (page, mobile, on) => {
   if (!on && shown) { const v = page.locator('[data-catalogue-refine] button:has-text("Ver")').first(); if (await v.count() && await v.isVisible()) await tap(page, v); }
 };
 async function box(page, mobile, k, value) {
-  await panel(page, mobile, true);
   const g = page.locator(`details[data-facet-group="${k}"]`).first();
+  if (await g.evaluate(d => d.hidden || d.hasAttribute('data-facet-offstage'))) {
+    // Fuera de escena no hay casilla: si está marcada (página de género), el lector la quita con su etiqueta activa.
+    const input = g.locator(`input[value="${value}"]`).first();
+    if (!(await input.count()) || !(await input.isChecked())) return null;
+    const name = (await g.locator(`label:has(input[value="${value}"]) span`).first().textContent()).trim();
+    await tap(page, page.locator(`button.catalogue-chip[aria-label="Quitar el filtro ${name}"]`).first());
+    await ready(page);
+    return 0;
+  }
+  await panel(page, mobile, true);
   if (!(await g.evaluate(d => d.open))) await tap(page, g.locator('summary'));
   await ready(page);
   const label = g.locator(`label:has(input[value="${value}"])`).first();
@@ -76,7 +89,7 @@ for (const mobile of [false, true]) {
     const { browser, page } = await open(mobile, p);
     const st0 = await snap(page);
     await panel(page, mobile, true);
-    await tap(page, page.locator('details[data-facet-group="genero"] > summary').first());
+    await tap(page, page.locator(`details[data-facet-group="${GENRE}"] > summary`).first());
     const st1 = await snap(page); await ready(page); const st2 = await snap(page);
     console.log(`\n${tagv} ${p}  estático ${st0.count} · cargado ${st2.count}`);
     ok(st0.count === st2.count, 'recuento igual antes y después de cargar', `${st0.count} → ${st2.count}`);
@@ -94,31 +107,41 @@ for (const mobile of [false, true]) {
     const { browser, page } = await open(mobile, '/recomendaciones/');
     const base = (await snap(page)).count;
     console.log(`\n${tagv} Tipo de libro: marcar y desmarcar (base ${base})`);
-    for (const g of ['novela', 'poesia', 'ensayo', 'historia', 'crecimiento', 'psicologia', 'cocina', 'viajes', 'ocio', 'videojuegos', 'comic', 'infantil', 'juvenil', 'religion', 'manuales']) {
-      const badge = await box(page, mobile, 'grupo', g); const a = await snap(page);
+    // Los ocho tipos con más libros (salen del propio catálogo, sin lista fija).
+    const top = (await snap(page)).grupo.map(x => x.split(':')).sort((a, b) => num(b[1]) - num(a[1])).slice(0, 8).map(([v]) => v.replace(/\*$/, ''));
+    ok(top.length >= 5, 'hay tipos de libro con recuento', top.join(' '));
+    for (const g of top) {
+      const badge = await box(page, mobile, TYPE, g); const a = await snap(page);
       ok(badge === num(a.count), `${g}: la casilla anuncia ${badge} y salen ${a.count}`);
-      await box(page, mobile, 'grupo', g); const b = await snap(page);
+      await box(page, mobile, TYPE, g); const b = await snap(page);
       ok(b.count === base && !b.checked, `${g}: al desmarcar vuelve a ${base}`, `${b.count} [${b.checked}]`);
     }
     await browser.close();
   }
 
   if (!ONLY || ONLY === 'solo') {
-    // 2b) «Solo mostrar» (21/12): todo sale por defecto; cada casilla de arriba marca la de «Tipo de libro», se suman
-    // (cómic + infantil = los dos) y desmarcar vuelve a la vista entera. Nada se recuerda al volver sin hash.
+    // 2b) «Solo mostrar»: todo sale por defecto. Desde la cascada (#2701) la fila es la raíz de las categorías de Amazon
+    // (data-facet-for="grande"): elegir un grupo deja solo ese (ya no se suman), la fila se esconde y la cascada enseña el
+    // camino y lo que cuelga; cada hijo anuncia lo que sale y quitar la raíz vuelve a la vista entera. Nada se recuerda
+    // al volver sin hash.
     const { browser, page } = await open(mobile, '/recomendaciones/');
     const base = (await snap(page)).count;
-    console.log(`\n${tagv} Solo mostrar: sumar y quitar (base ${base})`);
+    console.log(`\n${tagv} Solo mostrar: raíz de la cascada (base ${base})`);
     const only = value => tap(page, page.locator(`label.catalogue-show-only__item:has(input[value="${value}"])`).first()).then(() => ready(page)).then(() => snap(page));
-    const badgeOf = (st, g) => num((st.grupo.find(x => x.startsWith(g + ':') || x.startsWith(g + '*:')) || '').split(':')[1]);
-    const a = await only('comic');
-    ok(a.checked === 'grupo=comic', 'cómic marca su tipo de libro', a.checked);
-    const b = await only('infantil');
-    ok(b.checked === 'grupo=comic grupo=infantil', 'infantil se suma a cómic', b.checked);
-    ok(num(b.count) === num(a.count) + badgeOf(a, 'infantil'), 'cómic + infantil enseña los dos', `${a.count} + ${badgeOf(a, 'infantil')} → ${b.count}`);
-    await only('comic'); const d = await only('infantil');
-    ok(d.count === base && !d.checked, 'desmarcar las dos vuelve a todo', `${d.count} [${d.checked}]`);
-    await only('juvenil');
+    const comic = 'comic-y-manga';
+    const a = await only(comic);
+    ok(a.checked === `grande=${comic}`, 'cómic marca su grupo', a.checked);
+    ok(num(a.count) > 0 && num(a.count) < num(base), 'el grupo acota el catálogo', `${base} → ${a.count}`);
+    const kid = page.locator('.catalogue-cascade__kid').first();
+    ok(await kid.count() > 0, 'la cascada ofrece lo que cuelga de cómic');
+    if (await kid.count()) {
+      const promised = num(await kid.locator('small').textContent());
+      await tap(page, kid); await ready(page); const k = await snap(page);
+      ok(num(k.count) === promised, 'el hijo de la cascada anuncia lo que sale', `${promised} → ${k.count} [${k.checked}]`);
+    }
+    await tap(page, page.locator('.catalogue-cascade__chip').first()); await ready(page); const d = await snap(page);
+    ok(d.count === base && !d.checked, 'quitar la raíz vuelve a todo', `${d.count} [${d.checked}]`);
+    await only('novela');
     await page.goto(ORIGIN + '/recomendaciones/'); await page.waitForTimeout(800); const e = await snap(page);
     ok(e.count === base && !e.checked, 'volver sin hash no recuerda nada', `${e.count} [${e.checked}]`);
     ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
@@ -127,12 +150,12 @@ for (const mobile of [false, true]) {
 
   if (!ONLY || ONLY === 'perfiles') {
     const perfiles = [
-      ['Lectora de romantasy en Kindle', [['grupo', 'novela'], ['genero', 'romantasy'], ['formato', 'ebook']]],
-      ['Thriller en audiolibro', [['formato', 'audiolibro'], ['genero', 'misterio-y-thriller']]],
-      ['Padre buscando infantil en tapa dura', [['grupo', 'infantil'], ['formato', 'tapa-dura']]],
-      ['Novela histórica en tapa blanda', [['genero', 'novela-historica'], ['formato', 'tapa-blanda']]],
-      ['Cómic', [['grupo', 'comic']]],
-      ['Terror y fantasía (dos géneros)', [['genero', 'terror'], ['genero', 'fantasia']]],
+      ['Lectora de romántica en Kindle', [[TYPE, 'romantica-y-erotica'], ['formato', 'ebook']]],
+      ['Thriller en audiolibro', [['formato', 'audiolibro'], [TYPE, 'misterio-y-thriller']]],
+      ['Padre buscando infantil en tapa dura', [[TYPE, 'edad-infantil-sin-indicar'], ['formato', 'tapa-dura']]],
+      ['Novela histórica en tapa blanda', [[TYPE, 'historica'], ['formato', 'tapa-blanda']]],
+      ['Cómic', [[GENRE, 'comic-y-novela-grafica']]],
+      ['Terror y fantasía (dos géneros)', [[TYPE, 'terror'], [TYPE, 'fantasia']]],
     ];
     for (const [name, steps] of perfiles) {
       const { browser, page } = await open(mobile, '/recomendaciones/');
@@ -149,8 +172,18 @@ for (const mobile of [false, true]) {
       }
       await reloadSame(page, name);
       const clear = page.locator('[data-catalogue-clear]').first();
-      if (await clear.isVisible()) { await tap(page, clear); await ready(page); const c = await snap(page); ok(c.count === base0 && !c.checked && !/kindle|audiolibros|generos/.test(new URL(page.url()).pathname), 'Eliminar filtros vuelve al catálogo entero', `${c.count} [${c.checked}] ${new URL(page.url()).pathname}`); }
-      else ok(false, 'botón «Eliminar filtros» no visible');
+      if (await clear.isVisible()) { await tap(page, clear); await ready(page); }
+      else {
+        // Solo categorías de Amazon (y como mucho el formato de la vista): renderActive no repite su chip abajo ni pinta
+        // «Eliminar filtros»; el camino se quita en la cascada de arriba y la vista Kindle/Audiolibros, con su botón.
+        const rootChip = page.locator('.catalogue-cascade__chip').first();
+        ok(await rootChip.isVisible(), 'sin «Eliminar filtros», la cascada enseña el camino para quitarlo');
+        if (await rootChip.isVisible()) { await tap(page, rootChip); await ready(page); }
+        const view = page.locator('[data-format-view][aria-pressed="true"]').first();
+        if (await view.count() && await view.isVisible()) { await tap(page, view); await ready(page); }
+      }
+      const c = await snap(page);
+      ok(c.count === base0 && !c.checked && !/kindle|audiolibros|generos/.test(new URL(page.url()).pathname), 'Eliminar filtros vuelve al catálogo entero', `${c.count} [${c.checked}] ${new URL(page.url()).pathname}`);
       ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
       await browser.close();
     }
@@ -160,16 +193,16 @@ for (const mobile of [false, true]) {
     // 3) Botón Kindle/Audiolibros = casilla, y combinado con género da lo mismo por los dos caminos.
     for (const [f, btn] of [['ebook', 'ebook'], ['audiolibro', 'audiolibro']]) {
       let { browser, page } = await open(mobile, '/recomendaciones/');
-      await box(page, mobile, 'formato', f); await box(page, mobile, 'genero', 'misterio-y-thriller'); const a = await snap(page); await browser.close();
+      await box(page, mobile, 'formato', f); await box(page, mobile, TYPE, 'misterio-y-thriller'); const a = await snap(page); await browser.close();
       ({ browser, page } = await open(mobile, '/recomendaciones/'));
       await tap(page, page.locator(`[data-format-view="${btn}"]`).first()); await ready(page);
-      await box(page, mobile, 'genero', 'misterio-y-thriller'); const b = await snap(page);
+      await box(page, mobile, TYPE, 'misterio-y-thriller'); const b = await snap(page);
       console.log(`\n${tagv} ${f} + thriller: casilla ${a.count} / botón ${b.count} (${b.path})`);
       ok(a.count === b.count, `${f}+thriller: mismo recuento por casilla y por botón`);
       ok(a.ids === b.ids, `${f}+thriller: mismas tarjetas`);
       await tap(page, page.locator(`[data-format-view="${btn}"]`).first()); await ready(page);
       const c = await snap(page); ok(!c.checked.includes('formato='), `${f}: volver a pulsar el botón quita el formato`, `${c.path} [${c.checked}]`);
-      await box(page, mobile, 'genero', 'misterio-y-thriller'); const d = await snap(page);
+      await box(page, mobile, TYPE, 'misterio-y-thriller'); const d = await snap(page);
       ok(!d.checked, 'quitar el género deja el catálogo sin filtros', `${d.count} [${d.checked}]`);
       await browser.close();
     }
@@ -193,9 +226,10 @@ for (const mobile of [false, true]) {
       ok(await extra() !== true, `${g}: lo editorial no se ve fuera de su ruta`);
       ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
       await browser.close();
-      ({ browser, page } = await open(mobile, '/recomendaciones/'));
-      const badge = await box(page, mobile, 'genero', g); const b = await snap(page);
-      ok(b.path === `/recomendaciones/generos/${g}/` && b.count === a.count && num(b.count) === badge, `${g}: marcarlo en el catálogo da su página con el mismo recuento`, `${b.path} ${b.count} / ${a.count} / ${badge}`);
+      // El «Género» antiguo ya no tiene casilla en el catálogo: el mismo filtro llega por la URL compartida.
+      ({ browser, page } = await open(mobile, `/recomendaciones/#genero=${g}`));
+      await ready(page); const b = await snap(page);
+      ok(b.count === a.count && b.checked === 'genero=' + g, `${g}: el catálogo con ese género da el mismo recuento que su página`, `${b.path} ${b.count} / ${a.count} [${b.checked}]`);
       ok(b.ids === a.ids, `${g}: mismas primeras tarjetas por los dos caminos`);
       await browser.close();
     }
@@ -210,6 +244,8 @@ for (const mobile of [false, true]) {
     const surname = who.split(/\s+/).filter(w => w.length > 3).pop() || who;
     const q = page.locator('[data-filter="q"]').first();
     await q.scrollIntoViewIfNeeded(); await q.click(); await q.type(surname, { delay: 60 }); await page.keyboard.press('Enter'); await ready(page); await page.waitForTimeout(800);
+    // La búsqueda llega al hash con un poco de retraso: recargar antes la perdería y no es lo que mide esta prueba.
+    await page.waitForFunction(() => /(^#|&)q=/.test(location.hash), null, { timeout: 10000 }).catch(() => {});
     const s = await snap(page);
     const authors = await page.evaluate(() => [...document.querySelectorAll('li.catalogue-card')].filter(c => !c.hidden && c.offsetParent).slice(0, 8).map(c => c.querySelector('.catalogue-author')?.textContent.trim()));
     const fold = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();

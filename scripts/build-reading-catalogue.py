@@ -35,6 +35,7 @@ from miles_es import miles
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, work_key
 import reading_cover_store as cover_store
 import reading_evidence
+import edicion_especial
 import seo_grupos
 import portada_provisional
 import reading_author_links as third_party_links
@@ -1551,6 +1552,46 @@ def own_text_section(b, data=None):
             + '</section><h2 class="catalogue-synopsis-heading">Sinopsis de la editorial</h2>')
 
 
+# Reseñas de lectores (scripts/resenas_lectores.py, decisión de David del 23/12/2026): síntesis sin firma de opiniones
+# públicas, redactada con ChatGPT y validada por su puerta. Sin Review ni AggregateRating: Google no admite como propias
+# valoraciones de otros sitios (docs/resenas-seo-metodo.md §3).
+READER_REVIEWS_DIR = 'data/reading-resenas'
+READER_REVIEWS = {}
+READER_REVIEW_NOTE = ('Síntesis editorial de opiniones públicas de lectores, redactada con ayuda de IA. '
+                      '<a href="/recomendaciones/politica-de-recomendaciones/">Cómo elegimos y presentamos los libros</a>.')
+
+
+def load_reader_reviews(root):
+    """id → párrafos de data/reading-resenas. Un fichero roto o con prosa no publicable se salta con aviso."""
+    reviews = {}
+    for path in sorted((root / READER_REVIEWS_DIR).glob('*.json')):
+        try:
+            r = json.loads(path.read_text(encoding='utf-8'))
+        except ValueError:
+            print(f'::warning::{path.name}: reseña de lectores ilegible', flush=True)
+            continue
+        paragraphs = r.get('parrafos') if isinstance(r, dict) else None
+        if not isinstance(paragraphs, list) or not paragraphs or r.get('id') != path.stem:
+            print(f'::warning::{path.name}: reseña de lectores ignorada (id distinto del fichero o sin párrafos)', flush=True)
+            continue
+        clean = [publishable_prose(p) if isinstance(p, str) else None for p in paragraphs]
+        if any(p is None for p in clean):
+            print(f'::warning::{path.name}: reseña de lectores retirada (marcado, nombres internos o tildes sin arreglo)', flush=True)
+            continue
+        reviews[r['id']] = [p for p in clean if p.strip()]
+    return reviews
+
+
+def reader_review_section(b):
+    """«Qué destacan los lectores»: solo si el libro tiene reseña validada. Mismo estilo que los bloques propios."""
+    paragraphs = READER_REVIEWS.get(b['id'])
+    if not paragraphs:
+        return ''
+    return ('<section class="catalogue-own-text catalogue-reader-review"><h2>Qué destacan los lectores</h2>'
+            + ''.join('<p>' + esc(p) + '</p>' for p in paragraphs)
+            + '<p><small>' + READER_REVIEW_NOTE + '</small></p></section>')
+
+
 def age_phrase(age):
     return '' if not age else age[0].lower() + age[1:] if age.startswith(('A partir', 'De ', 'Desde ')) else 'para ' + age.lower()
 
@@ -1862,7 +1903,10 @@ def load_author_records(path):
         required = {'slug', 'nombre', 'descripcion', 'fuentes', 'fecha_verificacion'}
         optional = {'biografia_breve', 'biografia_fuente_url', 'biografia_fecha_revision', 'biografia_fuente_nombre', 'biografia_ultimo_intento',
                     'nacimiento', 'fallecimiento', 'foto', 'wikidata', 'wikidata_descripcion', 'amazon_autor_id', 'identificadores', 'entidad',
-                    'biografia_descartada', 'amazon_autor_id_probado', 'pais', 'pais_wikidata', 'lugar_nacimiento'}
+                    'biografia_descartada', 'amazon_autor_id_probado', 'pais', 'pais_wikidata', 'lugar_nacimiento',
+                    # Página de autor de Amazon (scripts/amazon_autores.datos_catalogo): solo datos, no se pintan.
+                    'amazon_biografia', 'amazon_biografia_origen', 'amazon_libro_popular', 'amazon_libros',
+                    'amazon_total_libros', 'amazon_leido'}
         required |= {'tipo'} if a.get('tipo') == 'bibliografico' else {'nacimiento'}
         require(required <= set(a) <= required | optional, 'Campos de autor inválidos')
         require(a['slug'] != 'pagina', 'Slug de autor reservado para la paginación del índice')
@@ -1876,6 +1920,16 @@ def load_author_records(path):
         require(not (a.get('nacimiento') and a.get('fallecimiento')) or a['nacimiento'][:4] <= a['fallecimiento'][:4], 'Fallecimiento anterior al nacimiento')
         require(not a.get('wikidata') or re.fullmatch(r'Q[1-9]\d*', a['wikidata']), 'Wikidata de autor inválido')
         require(not a.get('amazon_autor_id') or re.fullmatch(r'[A-Z0-9]{10}', a['amazon_autor_id']), 'ID de autor de Amazon inválido')
+        if 'amazon_biografia' in a or 'amazon_biografia_origen' in a:
+            require(isinstance(a.get('amazon_biografia'), str) and 30 <= len(a['amazon_biografia']) <= 8000
+                    and a.get('amazon_biografia_origen') in ('pagina', 'editorial', 'tarjeta'), 'Biografía de Amazon inválida')
+        require(('amazon_libros' in a) == ('amazon_libro_popular' in a)
+                and (not a.get('amazon_libros') or (isinstance(a['amazon_libros'], list) and 1 <= len(a['amazon_libros']) <= 60
+                     and all(isinstance(i, str) and i for i in a['amazon_libros']) and a['amazon_libro_popular'] == a['amazon_libros'][0])),
+                'Libros de Amazon del autor inválidos')
+        require('amazon_total_libros' not in a or (type(a['amazon_total_libros']) is int and a['amazon_total_libros'] > 0), 'amazon_total_libros inválido')
+        if 'amazon_leido' in a:
+            day(a['amazon_leido'], 'amazon_leido')
         for key in ('pais', 'lugar_nacimiento'):
             require(key not in a or (isinstance(a[key], str) and 2 <= len(a[key]) <= 80 and a[key].strip() == a[key]), f'{key} de autor inválido')
         require(('pais' in a) == ('pais_wikidata' in a) and (not a.get('pais_wikidata') or re.fullmatch(r'Q[1-9]\d*', a['pais_wikidata'])), 'País de autor sin QID o QID inválido')
@@ -2092,7 +2146,13 @@ def purchase_formats(b):
     estaban agotados en Amazon y varios eran de otra edición (la ficha de una edición especial agrupa la normal). Su
     casilla queda como búsqueda en esa sección de Amazon hasta que el barrido le encuentre precio."""
     own = b.get('formato_edicion')
-    return [o for o in b.get('formatos_compra', []) if o.get('precio_centimos') or o.get('formato') == own]
+    return [o for o in b.get('formatos_compra', []) if (o.get('precio_centimos') or o.get('formato') == own) and o.get('formato') not in solo_terceros(b)]
+
+
+def solo_terceros(b):
+    """Formatos que Amazon no vende (la ficha dice «1 opción a partir de…» u «otros vendedores»): no se enlazan, ni
+    su botón ni la portada (amazon_destination); su casilla queda como búsqueda. El aviso visible es diseño, con David."""
+    return set((b.get('formatos_solo_terceros') or {}).get('formatos') or ())
 
 
 def money(cents):
@@ -2193,6 +2253,10 @@ def amazon_destination(b):
     priced = [o for o in offers if o.get('precio_centimos')] if out else []
     usable = priced or offers
     own = b.get('url_amazon_afiliada')
+    if amazon_asin(own) and amazon_asin(own) in {amazon_asin(o['url']) for o in b.get('formatos_compra', []) if o.get('formato') in solo_terceros(b)}:
+        own = None  # el enlace propio es un formato que solo venden terceros
+    elif b.get('formato_edicion') in solo_terceros(b) and not any(amazon_asin(o['url']) == amazon_asin(own) for o in offers):
+        own = None  # la propia edición (sin opción en formatos_compra) solo la venden terceros
     if priced and amazon_asin(own) in {amazon_asin(o['url']) for o in offers if not o.get('precio_centimos')}:
         own = None  # el enlace propio es el formato sin precio: va al que se vende
     printed = {o['formato']: o['url'] for o in usable}
@@ -2338,16 +2402,16 @@ def bestseller_badge(b):
     return '<span class="catalogue-badge catalogue-badge--bestseller">Más vendido</span>'
 
 
-EDITION_BADGE = re.compile(r'\bedici[oó]n\b[^.:()\[\]]{0,30}?\b(especial|ilustrada|coleccionista|limitada|aniversario|conmemorativa|deluxe|de lujo)\b', re.I)
-EDITION_LABELS = {'ilustrada': 'Edición ilustrada', 'coleccionista': 'Edición coleccionista', 'limitada': 'Edición limitada'}
+# Detector único (edicion_especial.py, David 23/12): banda, filtro y categoría derivada usan la misma regla.
+EDITION_BADGE = edicion_especial.TITULO_EDICION
 
 
 SPECIAL_EDITION = 'edicion-especial'
 
 
 def special_edition(b):
-    """Misma regla que la cinta: el filtro «Ediciones especiales» enseña justo los libros que la llevan."""
-    return bool(EDITION_BADGE.search(b.get('titulo') or ''))
+    """Misma regla que la banda: el filtro «Solo ediciones especiales» enseña justo los libros que la llevan."""
+    return edicion_especial.es_especial(b)
 
 
 def edition_tokens(b):
@@ -2357,13 +2421,13 @@ def edition_tokens(b):
 
 
 def edition_badge(b):
-    """«Edición especial / ilustrada…» abajo a la izquierda de la portada (la cinta Novedad va abajo a la derecha).
-    Solo si el título lo dice como edición («Orgullo y prejuicio. Edición ilustrada»); «Atlas … ilustrado» no."""
-    m = EDITION_BADGE.search(b.get('titulo') or '')
-    if not m:
+    """Banda «Edición especial / ilustrada / coleccionista / limitada» abajo a la izquierda de la portada (la cinta
+    Novedad va abajo a la derecha). La decide edicion_especial.etiqueta: el título («Orgullo y prejuicio. Edición
+    ilustrada», «cantos tintados») o la sinopsis de la editorial («en una edición de lujo»); «Atlas … ilustrado» no."""
+    label = edicion_especial.etiqueta(b)
+    if not label:
         return ''
-    label = EDITION_LABELS.get(m.group(1).lower(), 'Edición especial')
-    return f'<span class="catalogue-badge catalogue-badge--edition">{label}</span>'
+    return f'<span class="catalogue-badge catalogue-badge--edition" data-edicion-especial>{esc(label)}</span>'
 
 
 RATING_FRESH_DAYS = 30  # D4, tarea 9 (David, 23/12): la nota de Amazon solo se enseña con un dato de 30 días o menos
@@ -3298,7 +3362,7 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
     # reading-catalogue.js trata cualquier faceta nueva como categoría, sin código propio.
     # Sin casilla de autopublicados (David, 23/12): no se publican (portada_provisional.en_la_web).
     if counts is None or counts.get(('edicion', SPECIAL_EDITION), 0):
-        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Ediciones especiales')], counts=counts)
+        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Solo ediciones especiales')], counts=counts)
     # El precio y los descuentos usan el único grupo de casillas «Formato».
     # Se conserva el parámetro antiguo en un campo oculto para enlaces ya compartidos.
     price = '<select hidden aria-label="Formato del precio" name="precio_formato" data-filter="precio_formato"><option value=""></option>' + ''.join(f'<option value="{k}">{esc(FORMATS[k])}</option>' for k in PRICE_FILTER_FORMATS) + '</select>'
@@ -4066,14 +4130,14 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     # Título visible sin el paréntesis de colección/sello/campaña de Amazon (siempre un prefijo del original, que
     # sigue en los datos y en alternateName del JSON-LD): el mismo que ya usan los relacionados.
     shown=display_title(b['titulo'])
-    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+saga_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+amazon_rating_block(b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+sample_link(b)+isbn_facts_block(data,b)+edition_data_section(b)+(amazon_tags(b, limit=DETAIL_TAGS, extra=hub_tags(cats, genre_hub_ids(data, published_books(data)))) or tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data))))
+    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+saga_link(data,b)+parecidos_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+amazon_rating_block(b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+sample_link(b)+reader_review_section(b)+isbn_facts_block(data,b)+edition_data_section(b)+(amazon_tags(b, limit=DETAIL_TAGS, extra=hub_tags(cats, genre_hub_ids(data, published_books(data)))) or tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data))))
     if b.get('autoria_propia'):
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     channel=genre_channel(cats)
     compare,compare_faq,faq=edition_compare(b,anchor)
-    main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+compare+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
+    main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+compare+start_reading(data,b)+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
     authors=author_records()
     work_props=work_schema(b,anchor)
     saga=book_saga(b,authors)
@@ -4426,6 +4490,128 @@ def related_books(data, book):
     return ('<section class="catalogue-related" data-related-carousel aria-labelledby="related-books">'
             '<div class="catalogue-related__head"><h2 id="related-books">También te puede interesar</h2>' + controls + '</div>'
             '<ul id="related-books-list" tabindex="0" aria-label="Libros relacionados">' + items + '</ul></section>')
+
+
+# «Por dónde empezar» en la ficha (David, 23/12): qué leer primero de la saga o del autor de este libro. Solo con
+# datos que lo sostienen (orden de la saga, valoraciones de Amazon de data/reading-amazon-audit.json); sin ellos no sale.
+START_MIN_VOTES = 20  # valoraciones mínimas para que una nota cuente al comparar libros del mismo autor
+
+
+@functools.lru_cache(maxsize=4)
+def audit_ratings(root=None):
+    """{libro_id: (nota, número de valoraciones)} de la auditoría de Amazon (data/reading-amazon-audit.json)."""
+    try:
+        payload = json.loads(((root or ROOT) / 'data/reading-amazon-audit.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for ident, row in ((payload.get('libros') or {}) if isinstance(payload, dict) else {}).items():
+        v = row.get('valoracion') if isinstance(row, dict) else None
+        score, count = (v.get('puntuacion'), v.get('numero_valoraciones')) if isinstance(v, dict) else (None, None)
+        if isinstance(score, (int, float)) and 1 <= score <= 5 and type(count) is int and count > 0:
+            out[ident] = (float(score), count)
+    return out
+
+
+TITLE_VOLUME = re.compile(r'(?:^|\s)(\d{1,2})(?=\)|:|$)')  # «Para Dafne 2», «Solo un beso más (CAR HOCKEY 2)»
+
+
+def saga_rank(b, authors):
+    """Posición conocida de esta obra en su saga (0 = la primera) o None si no consta en ninguna saga. Sin saga en
+    los datos, un número de tomo al final del título o del paréntesis («… 2)») cuenta como esa posición."""
+    if (own := book_saga(b, authors)) is not None and (pos := saga_position(own, b['titulo'])) is not None:
+        return pos
+    s = b.get('saga_amazon')
+    if isinstance(s, dict) and type(s.get('numero')) is int and s['numero'] > 0:
+        return s['numero'] - 1
+    volumes = [int(n) for n in TITLE_VOLUME.findall(b['titulo'])]
+    return volumes[-1] - 1 if volumes and volumes[-1] > 0 else None
+
+
+def _start_saga_item(data, b, authors):
+    """(título enlazado o no, motivo) del primer libro de la saga de esta ficha, o None si no hay orden fiable.
+
+    Primero la saga del texto propio del autor (la del JSON-LD #orden-saga) y, si no, la serie de Amazon con página
+    propia, solo cuando la entrega número 1 está en el catálogo. Si Amazon numera esta entrega con otra posición que la
+    saga propia, no se dice nada; y el primer título de la saga propia solo se nombra si está en el catálogo o si Amazon
+    confirma la posición de esta ficha."""
+    own = book_saga(b, authors)
+    numbered = b.get('saga_amazon') if isinstance(b.get('saga_amazon'), dict) and type(b['saga_amazon'].get('numero')) is int else None
+    if own and len(own['libros']) >= 2 and (pos := saga_position(own, b['titulo'])) is not None:
+        if numbered and numbered['numero'] != pos + 1:
+            return None
+        name = own['nombre']
+        if pos == 0:
+            others = {edition_key(x) for x in own['libros'][1:]} - {edition_key(b['titulo'])}
+            if not numbered and not any(edition_key(x['titulo']) in others for x in same_author_books(data, b)):
+                return None
+            return '<strong>' + esc(display_title(b['titulo'])) + '</strong>', 'Es el primer libro de la saga «' + name + '»: puedes empezar por aquí.'
+        first = own['libros'][0]
+        key = edition_key(first)
+        anchor = cached(data, 'anchor', lambda: data_anchor(published_books(data)))
+        hits = sorted((x for x in same_author_books(data, b) if edition_key(x['titulo']) == key),
+                      key=lambda x: (x.get('idioma') != 'es', not is_released(x, anchor), x['id']))
+        if not hits and not numbered:
+            return None
+        shown = ('<a href="' + url(hits[0]) + '">' + esc(display_title(hits[0]['titulo'])) + '</a>') if hits else esc(first)
+        return '<strong>' + shown + '</strong>', 'Es el primer libro de la saga «' + name + '»; este es el ' + str(pos + 1) + '.º en el orden de lectura.'
+    page = saga_page_of(data, b)
+    if page and page['entregas'][0]['numero'] == 1:
+        entry = page['entregas'][0]
+        name = page['nombre']
+        if any(e['id'] == b['id'] for e in entry['ediciones']):
+            return '<strong>' + esc(display_title(b['titulo'])) + '</strong>', 'Es el libro 1 de la saga «' + name + '»: puedes empezar por aquí.'
+        first = entry['libro']
+        return ('<strong><a href="' + url(first) + '">' + esc(display_title(first['titulo'])) + '</a></strong>',
+                'Es el libro 1 de la saga «' + name + '»; este es el libro ' + str(b['saga_amazon']['numero']) + '.')
+    return None
+
+
+def _start_author_item(data, b, authors):
+    """(título enlazado, motivo) del libro mejor valorado en Amazon del autor de esta ficha, o None.
+
+    Solo con una firma individual y dos o más obras del autor en el catálogo con START_MIN_VOTES valoraciones o más; una
+    entrega que no es la primera de su saga no cuenta (no es por donde empezar) y un empate en la nota no da ganador."""
+    if len(b['autores']) != 1 or b['autores'][0] in COLLECTIVE_AUTHORS:
+        return None
+    ratings = audit_ratings()
+    works = {}
+    for x in same_author_books(data, b):
+        works.setdefault(edition_key(x['titulo']), []).append(x)
+    if len(works) < 2:
+        return None
+    scored = []
+    for key, editions in works.items():
+        rated = [(ratings[e['id']], e) for e in editions if e['id'] in ratings and ratings[e['id']][1] >= START_MIN_VOTES]
+        if not rated or any((r := saga_rank(e, authors)) is not None and r > 0 for e in editions):
+            continue
+        (score, count), best = max(rated, key=lambda t: (t[0][1], t[1]['idioma'] == 'es', t[1]['id']))
+        scored.append((round(score, 1), count, key, best))
+    if len(scored) < 2:
+        return None
+    scored.sort(key=lambda t: (-t[0], -t[1]))
+    if scored[0][0] == scored[1][0]:
+        return None
+    _, _, key, best = scored[0]
+    name = b['autores'][0]
+    reason = (f'De los {len(scored)} libros de {name} en el catálogo con {START_MIN_VOTES} valoraciones o más en Amazon, '
+              'es el de nota más alta')
+    if key == edition_key(b['titulo']):
+        return '<strong>' + esc(display_title(b['titulo'])) + '</strong>', reason + ': buen libro para empezar.'
+    return '<strong><a href="' + url(best) + '">' + esc(display_title(best['titulo'])) + '</a></strong>', reason + '.'
+
+
+def start_reading(data, b, authors=None):
+    """Bloque «Por dónde empezar» de la ficha: hasta dos entradas (saga y autor) con el diseño del de las páginas de
+    autor (catalogue-author-start); '' si ninguna tiene datos fiables."""
+    authors = author_records() if authors is None else authors
+    items = [x for x in (_start_saga_item(data, b, authors), _start_author_item(data, b, authors)) if x]
+    if len(items) == 2 and items[0][0] == items[1][0]:
+        items = [(items[0][0], items[0][1] + ' ' + items[1][1])]
+    if not items:
+        return ''
+    return ('<section class="catalogue-book-start" aria-labelledby="por-donde-empezar"><h2 id="por-donde-empezar">Por dónde empezar</h2>'
+            '<ol class="catalogue-author-start">' + ''.join('<li>' + title + '<p>' + esc(why) + '</p></li>' for title, why in items) + '</ol></section>')
 
 
 def render_detail_page(template,main,canonical,title,description,schema,b=None):
@@ -5702,6 +5888,264 @@ def saga_redirect():
             '<title>Saga sin página propia</title></head><body><p><a href="/recomendaciones/">Ver el catálogo</a></p></body></html>\n')
 
 
+# Páginas «Si te gustó X» (fila «Ideas SEO de GPT» de .ci/PENDIENTES.md; tests/test_paginas_parecidos.py). Una URL fija
+# por libro, /recomendaciones/parecidos/<slug de la ficha>/, solo para las fichas con PARECIDOS_MIN parecidos fiables:
+# otra obra publicada que comparte con ella un género de Amazon (reading-amazon-rutas.json: tipo de libro, género y
+# subgénero, no la categoría suelta) y, además, la franja de edad o la autoría o la saga. Otra edición de la misma obra
+# no es un parecido (memoria «relacionados-misma-obra»: la colección entre paréntesis no separa obras, el número sí;
+# same_work_as y el registro de obras). El texto sale de los datos (cuántos, qué género, qué franja), sin IA.
+# Piloto: PARECIDOS_FASE fichas en un orden fijo por hash, nunca del control de seo_grupos (la ficha gana un enlace y
+# el control no cambia). Indexable y en el sitemap solo si pasa el umbral de calidad (parecidos_indexable); si no,
+# «noindex,follow» y fuera del sitemap, como los sellos finos: las páginas nuevas con poco contenido no se indexan (D4).
+PARECIDOS_BASE = '/recomendaciones/parecidos/'
+PARECIDOS_FASE = 50  # fichas del piloto (0 = sin páginas); la sube la tarea que amplíe el piloto, nunca el build
+PARECIDOS_MIN = 6  # parecidos fiables para que la ficha tenga página
+PARECIDOS_MAX = 12  # libros que lista la página
+PARECIDOS_MISMA_FIRMA = 4  # como mucho, del mismo autor o saga: la página no repite «Más del autor» ni la saga
+PARECIDOS_POR_FIRMA_AJENA = 2  # como mucho, de cada otro autor u otra saga: variedad, no la serie de otro
+PARECIDOS_INDEX_OTROS = 4  # umbral de calidad: parecidos de otra autoría y otra saga
+PARECIDOS_INDEX_SINOPSIS = 4  # umbral de calidad: parecidos con sinopsis publicada
+PARECIDOS_SAL = 'parecidos-2026-12'  # orden fijo del piloto; cambiarla cambia las 50 fichas
+
+
+def parecidos_url(b):
+    return PARECIDOS_BASE + b['slug'] + '/'
+
+
+def parecidos_rutas(data):
+    """{id: (géneros de Amazon, franjas)} y los nombres de las facetas. Un género es (tipo de libro, primer nivel,
+    género) de una ruta con género; en Infantil y juvenil el primer nivel es el tramo de edad (route_ages), así que
+    ahí el género es (tipo de libro, género) y el tramo es la franja. Fuera de Infantil y juvenil la franja es «adultos»."""
+    def build():
+        if not AMAZON_ROUTES_PATH.exists():
+            return {}, {}
+        raw = route_ages(json.loads(AMAZON_ROUTES_PATH.read_text(encoding='utf-8')))
+        edad = (generos_jerarquia.Jerarquia().cfg.get('edad') or {}).get('tipo') or ''
+        parsed = []
+        for text in raw['rutas']:
+            parts = dict(zip(ROUTE_FACETS, text.split('|')))
+            tipo, gen, grande = parts.get('tipo') or '', (parts.get('gen') or '').split(',')[0], parts.get('grande') or ''
+            if not gen or not grande:
+                parsed.append(None)
+            elif grande == edad:
+                parsed.append(((grande, '', gen), tipo or ''))
+            else:
+                parsed.append(((grande, tipo, gen), 'adultos'))
+        out = {}
+        for bid, idx in raw['libros'].items():
+            genres, bands = set(), set()
+            for i in idx:
+                if 0 <= i < len(parsed) and parsed[i]:
+                    genres.add(parsed[i][0])
+                    if parsed[i][1]:
+                        bands.add(parsed[i][1])
+            if genres:
+                out[bid] = (frozenset(genres), frozenset(bands))
+        return out, raw.get('nombres') or {}
+    return cached(data, 'parecidos_rutas', build)
+
+
+def _parecidos_firma(b):
+    authors = {a for a in b['autores'] if a not in COLLECTIVE_AUTHORS}
+    s = b.get('saga_amazon')
+    return authors, (_saga_name_key(s.get('nombre') or '') if isinstance(s, dict) else '')
+
+
+def parecido_motivo(book, other, rutas):
+    """Por qué `other` es un parecido fiable de `book`, o None. ('autor' | 'saga' | 'franja', géneros compartidos).
+    Siempre hace falta un género de Amazon común; con él, basta la misma franja de edad, la misma autoría o la saga."""
+    mine, theirs = rutas.get(book['id']), rutas.get(other['id'])
+    if not mine or not theirs or other['id'] == book['id']:
+        return None
+    shared = mine[0] & theirs[0]
+    if not shared:
+        return None
+    if book.get('idioma') and other.get('idioma') and book['idioma'] != other['idioma']:
+        return None
+    (authors, saga), (other_authors, other_saga) = _parecidos_firma(book), _parecidos_firma(other)
+    if saga and saga == other_saga:
+        return 'saga', shared
+    if authors & other_authors:
+        return 'autor', shared
+    if mine[1] & theirs[1]:
+        return 'franja', shared
+    return None
+
+
+def parecidos_de(data, book):
+    """Parecidos fiables de una ficha, ordenados: [(libro, motivo, géneros compartidos)], hasta PARECIDOS_MAX.
+
+    Más géneros de Amazon compartidos primero; después, con sinopsis publicada, más categorías del catálogo en común
+    (por rareza), título e id. Una obra
+    entra una vez (sus otras ediciones no); como mucho PARECIDOS_MISMA_FIRMA son del mismo autor o saga y
+    PARECIDOS_POR_FIRMA_AJENA de cada otro autor o saga."""
+    rutas, _ = parecidos_rutas(data)
+    if book['id'] not in rutas:
+        return []
+    books = published_books(data)
+
+    def index():
+        by_genre = {}
+        for n, x in enumerate(books):
+            for g in rutas.get(x['id'], ((),))[0]:
+                by_genre.setdefault(g, []).append(n)
+        return by_genre
+    by_genre = cached(data, 'parecidos_por_genero', index)
+    near = set()
+    for g in rutas[book['id']][0]:
+        near.update(by_genre.get(g, ()))
+    pool = related_pool(data)
+    mine = {c['id'] for c in categories(data, book)}
+    total = len(pool['books']) + 1
+    anchor = related_work(book)
+    ranked = []
+    for n in near:
+        x = books[n]
+        why = parecido_motivo(book, x, rutas)
+        if why is None or same_work_as(anchor, related_work(x)) or (WORK_OF.get(x['id']) and WORK_OF.get(x['id']) == WORK_OF.get(book['id'])):
+            continue
+        # Categorías del catálogo en común, cada una por lo rara que es (como el carrusel), en orden fijo y redondeado.
+        common = sum(math.log(total / (1 + pool['counts'].get(c, 0))) for c in sorted(mine & (pool['cats'].get(x['id']) or {c['id'] for c in categories(data, x)})))
+        ranked.append((-len(why[1]), -bool(x.get('sinopsis_breve')), -round(common, 9), x['titulo'].casefold(), x['id'], x, why))
+    ranked.sort(key=lambda r: r[:5])
+    out, seen, firma, ajenas = [], set(), 0, {}
+    for *_, x, (kind, shared) in ranked:
+        work = WORK_OF.get(x['id']) or related_work(x)
+        if work in seen:
+            continue
+        if kind != 'franja':
+            if firma >= PARECIDOS_MISMA_FIRMA:
+                continue
+            firma += 1
+        else:
+            authors, saga = _parecidos_firma(x)
+            keys = {('a', a) for a in authors} | ({('s', saga)} if saga else set())
+            if any(ajenas.get(k, 0) >= PARECIDOS_POR_FIRMA_AJENA for k in keys):
+                continue
+            for k in keys:
+                ajenas[k] = ajenas.get(k, 0) + 1
+        seen.add(work)
+        out.append((x, kind, shared))
+        if len(out) == PARECIDOS_MAX:
+            break
+    return out
+
+
+def parecidos_indexable(picks):
+    """Umbral de calidad (D4: las páginas nuevas con poco contenido no se indexan): PARECIDOS_MIN parecidos, de ellos
+    PARECIDOS_INDEX_OTROS de otra autoría y otra saga (si no, la página es «Más del autor» otra vez) y
+    PARECIDOS_INDEX_SINOPSIS con sinopsis publicada (si no, solo son portadas)."""
+    return (len(picks) >= PARECIDOS_MIN
+            and sum(kind == 'franja' for _, kind, _ in picks) >= PARECIDOS_INDEX_OTROS
+            and sum(bool(x.get('sinopsis_breve')) for x, _, _ in picks) >= PARECIDOS_INDEX_SINOPSIS)
+
+
+def parecidos_piloto(data, fase=None):
+    """{id: parecidos} de las fichas del piloto: publicadas, ya a la venta, fuera del control de seo_grupos y con
+    PARECIDOS_MIN parecidos fiables, en un orden fijo (hash de la obra con PARECIDOS_SAL) hasta `fase` fichas. Todas
+    las ediciones de una obra comparten hash: entra la primera por id y las demás no (serían la misma página)."""
+    fase = PARECIDOS_FASE if fase is None else fase
+
+    def pick():
+        if fase <= 0:
+            return {}
+        books = published_books(data)
+        anchor = data_anchor(books)
+        ediciones = seo_grupos.ediciones_de_obra(ROOT)
+        rutas, _ = parecidos_rutas(data)
+        order = sorted((hashlib.sha256(f'{PARECIDOS_SAL}:{seo_grupos.obra(b["id"], ediciones)}'.encode('utf-8')).hexdigest(), b['id'], b)
+                       for b in books if b['id'] in rutas)
+        chosen, works = {}, set()
+        for _, _, b in order:
+            work = seo_grupos.obra(b['id'], ediciones)
+            if work in works or not is_released(b, anchor) or seo_grupos.grupo(work) == 'control':
+                continue
+            picks = parecidos_de(data, b)
+            if len(picks) < PARECIDOS_MIN:
+                continue
+            works.add(work)
+            chosen[b['id']] = picks
+            if len(chosen) >= fase:
+                break
+        return chosen
+    return pick() if fase != PARECIDOS_FASE else cached(data, 'parecidos_piloto', pick)
+
+
+def parecidos_link(data, b):
+    """Enlace de la ficha a su página de parecidos, con la clase del enlace «Más del autor» (sin diseño nuevo)."""
+    picks = parecidos_piloto(data).get(b['id'])
+    if not picks:
+        return ''
+    return ('<p class="catalogue-more-author"><a href="' + parecidos_url(b) + '">Si te gustó «' + esc(display_title(b['titulo']))
+            + '»: ' + str(len(picks)) + ' libros parecidos</a></p>')
+
+
+def _genre_names(shared, nombres):
+    gen = nombres.get('gen') or {}
+    return sorted({gen.get(g[2], g[2].replace('-', ' ')) for g in shared})
+
+
+def render_parecidos(b, picks, data, template):
+    """Página «Si te gustó X»: la tarjeta de las listas del catálogo por parecido, con su motivo en una línea, y un
+    texto corto hecho con los datos. El ItemList repite la lista del HTML en el mismo orden."""
+    books = published_books(data)
+    anchor = data_anchor(books)
+    canonical = SITE + parecidos_url(b)
+    _, nombres = parecidos_rutas(data)
+    shown = display_title(b['titulo'])
+    authors = [a for a in b['autores'] if a not in COLLECTIVE_AUTHORS][:3]
+    by = (' de ' + _spanish_list(authors)) if authors else ''
+    genres = _genre_names(set().union(*(s for _, _, s in picks)), nombres)
+    heading = 'Si te gustó «' + shown + '»: libros parecidos'
+    title = 'Libros parecidos a ' + shown
+    otros = sum(kind == 'franja' for _, kind, _ in picks)
+    band_names = sorted(n for x in parecidos_rutas(data)[0].get(b['id'], ((), ()))[1] if (n := nombres.get('tipo', {}).get(x)))
+    franja = (' y su franja de edad (' + _spanish_list(band_names) + ')') if band_names else ' y el público adulto'
+    summary = (str(len(picks)) + ' libros del catálogo parecidos a «' + shown + '»' + by + ': comparten con él su género en Amazon ('
+               + _spanish_list(genres[:3]) + ')' + (franja if otros else '') + '.')
+    notes = {}
+    for x, kind, shared in picks:
+        lead = {'saga': 'De la misma saga', 'autor': 'Del mismo autor', 'franja': 'Mismo género'}[kind]
+        notes[x['id']] = lead + ': ' + _spanish_list(_genre_names(shared, nombres)[:2])
+    facts = ('<p>Cada libro comparte con «' + esc(shown) + '» al menos un género de Amazon y, además, la franja de edad, el autor o la saga. '
+             'No se cuentan otras ediciones del mismo libro.</p>'
+             '<p><a href="' + url(b) + '">Ver la ficha de «' + esc(shown) + '»</a></p>')
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="' + url(b) + '">' + esc(shown) + '</a></li><li aria-current="page">Libros parecidos</li></ol></nav>'
+            '<header class="catalogue-author-hero"><p class="eyebrow">Libros parecidos · Libros recomendados</p><h1>' + esc(heading) + '</h1><p>' + esc(summary) + '</p></header>'
+            '<section aria-labelledby="parecidos-lista"><h2 id="parecidos-lista">Libros parecidos a ' + esc(shown) + '</h2>' + facts
+            + '<ol class="catalogue-author-books">' + _book_items([x for x, _, _ in picks], notes, anchor) + '</ol></section>'
+            '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
+    item_list = {'@type': 'ItemList', '@id': canonical + '#parecidos', 'name': title, 'numberOfItems': len(picks),
+                 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(x), 'name': display_title(x['titulo'])} for i, (x, _, _) in enumerate(picks)]}
+    schema = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': heading, 'description': summary, 'inLanguage': 'es',
+         'about': {'@id': SITE + url(b) + '#book'},
+         'dateModified': max(x['fecha_actualizacion'] for x in [b, *(x for x, _, _ in picks)]), 'mainEntity': {'@id': canonical + '#parecidos'}},
+        item_list,
+        _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), (shown, url(b)), ('Libros parecidos', parecidos_url(b))])]}
+    page = render_detail_page(template, main, canonical, title + ' | David Porto Díaz', summary, schema, b)
+    if not parecidos_indexable(picks):
+        page = page.replace('<meta name="robots" content="index,follow,max-image-preview:large" />', '<meta name="robots" content="noindex,follow" />', 1)
+    return page
+
+
+def parecidos_registry_entries(pilot, by_id):
+    """Entradas del registro de las páginas del piloto; las que no pasan el umbral, fuera del sitemap y del buscador."""
+    return [{'id': 'reading-parecidos-' + by_id[i]['slug'], 'url': parecidos_url(by_id[i]), 'label': 'Libros parecidos a ' + display_title(by_id[i]['titulo']),
+             'shortLabel': 'Parecidos a ' + display_title(by_id[i]['titulo']), 'type': 'article', 'territory': 'recomendaciones',
+             'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'],
+             'jobs': ['buscar-lecturas'], 'sourceFile': parecidos_url(by_id[i]).lstrip('/') + 'index.html',
+             **({} if parecidos_indexable(picks) else {'searchIndex': False, 'sitemap': False})}
+            for i, picks in sorted(pilot.items(), key=lambda kv: by_id[kv[0]]['slug'])]
+
+
+def parecidos_redirect(target):
+    """Página mínima para una ficha que sale del piloto: noindex y vuelta a su ficha (o al catálogo)."""
+    return ('<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow">'
+            '<meta http-equiv="refresh" content="0; url=' + target + '">'
+            '<title>Libros parecidos</title></head><body><p><a href="' + target + '">Ver la ficha</a></p></body></html>\n')
+
+
 # Páginas por categoría de Amazon (David, 23/12; .ci/seo-categorias-amazon-2026-12-23.md): /recomendaciones/categorias/
 # <tipo>/ y /<tipo>/<género>/, con el mismo árbol que los filtros del catálogo (ADR 0012, data/reading-amazon-rutas.json).
 # Los filtros van por fragmento (#grande=…&tipo=…), que no se indexa; estas URL sí. config/categorias-amazon-seo.json
@@ -6766,6 +7210,8 @@ def load_texts(root, data=None):
     RETIRADOS.clear()
     if data is not None:
         RETIRADOS.update(retirar_sin_evidencia(OWN_TEXTS, data, root))
+    READER_REVIEWS.clear()
+    READER_REVIEWS.update(load_reader_reviews(root))
     AUTHOR_TEXTS.clear()
     AUTHOR_TEXTS.update(load_author_texts(root))
     PUBLISHER_TEXTS.clear()
@@ -6848,6 +7294,17 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
         if stale.relative_to(root).as_posix() not in outputs:
             outputs[stale.relative_to(root).as_posix()] = saga_redirect()
     fases.marca(f'sagas ({len(sagas)})')
+    pilot = parecidos_piloto(data)
+    by_id = {b['id']: b for b in books}
+    for bid, picks in pilot.items():
+        outputs[parecidos_url(by_id[bid]).lstrip('/') + 'index.html'] = render_parecidos(by_id[bid], picks, data, template)
+    # Una ficha que sale del piloto deja su URL: noindex y vuelta a la ficha (o al catálogo si ya no está).
+    by_slug = {b['slug']: b for b in books}
+    for stale in (root / PARECIDOS_BASE.strip('/')).glob('*/index.html'):
+        if stale.relative_to(root).as_posix() not in outputs:
+            gone = by_slug.get(stale.parent.name)
+            outputs[stale.relative_to(root).as_posix()] = parecidos_redirect(url(gone) if gone else '/recomendaciones/')
+    fases.marca(f'parecidos ({len(pilot)})')
     categories_with_page = category_pages(data, books)
     for c in categories_with_page:
         outputs[c['link'].lstrip('/') + 'index.html'] = render_category(c, data, books, template, active_authors)
@@ -6897,6 +7354,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'] += [{'id': 'reading-index-' + key, 'url': '/recomendaciones/' + key + '/', 'label': label, 'shortLabel': label, 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': 'recomendaciones/' + key + '/index.html'} for key, label in (('autores', 'Autores'), ('editoriales', 'Editoriales del catálogo'))]
     registry['entries'] += [{'id': 'reading-genre-' + c['slug'], 'url': genre_url(c), 'label': 'Libros de ' + _genre_label(c), 'shortLabel': c['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': genre_url(c).lstrip('/') + 'index.html'} for c, _ in hubs + seasons]
     registry['entries'] += saga_registry_entries(sagas)
+    registry['entries'] += parecidos_registry_entries(pilot, by_id)
     registry['entries'] += category_registry_entries(categories_with_page)
     if hubs:
         registry['entries'] += [{'id': 'reading-index-generos', 'url': GENRES_BASE, 'label': 'Libros por género', 'shortLabel': 'Géneros', 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': GENRES_BASE.lstrip('/') + 'index.html'}]

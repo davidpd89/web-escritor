@@ -2,7 +2,7 @@
 // Cada comprobacion es un invariante sobre el estado (no una captura): «la pestana activa <=> el listado esta en esa vista»,
 // «el chip activo <=> las tarjetas cumplen el filtro», «tras Atras el estado visual coincide con el filtrado real».
 // Emulacion por nombre (Pixel 7, iPhone 13). Base por nombre (publicada | local), sin URLs libres por CLI (regla Sonar).
-// Uso: node qa/recorrido-bugs-movil.mjs [publicada|local] [informe.json]   (exit 1 si hay fallos; QA_VERBOSO=1 traza)
+// Uso: node qa/recorrido-bugs-movil.mjs [publicada|local] [informe.json]   (exit 1 si hay fallos; QA_VERBOSO=1 traza; QA_SOLO=filtros)
 // Falsos positivos conocidos: <details> cerrado y dialogos modales cuentan como «no visible»: se mide con
 // ancestros abiertos y solo sobre elementos del flujo principal.
 import fs from 'node:fs';
@@ -15,6 +15,8 @@ if (!Object.hasOwn(BASES, baseNombre)) throw new Error('base: publicada | local'
 const BASE = BASES[baseNombre];
 const informe = process.argv[3] ? rutaInforme(process.argv[3]) : null;
 const VERBOSO = process.env.QA_VERBOSO === '1';
+// QA_SOLO=filtros: solo «Aplicar sin recarga» y «valores sin libros» (para depurar el panel sin el recorrido entero).
+const SOLO_FILTROS = process.env.QA_SOLO === 'filtros';
 const DISPOSITIVOS = ['Pixel 7', 'iPhone 13'];
 const AFILIADO = 'davidporto-21';
 const LISTADO = '/recomendaciones/';
@@ -105,6 +107,11 @@ async function recorrer(nombreDisp) {
   };
 
   try {
+    if (SOLO_FILTROS) {
+      await aplicarSinRecarga(page, bug, paso, esperar, estado, nombreDisp);
+      await valoresSinLibros(page, bug, paso, esperar, estado, nombreDisp);
+      return;
+    }
     // ---- carga y CLS ----
     await page.goto(BASE + LISTADO, { waitUntil: 'load' });
     await esperar();
@@ -410,6 +417,9 @@ async function recorrer(nombreDisp) {
       if (fin.total !== antes.total) bug(`casilla-no-revierte-${g.v}`, 'media', `desmarcar ${F}=${g.v} deja el recuento en ${fin.total} (antes ${antes.total})`, `${LISTADO}, marcar y desmarcar ${g.v}`);
     }
 
+    await aplicarSinRecarga(page, bug, paso, esperar, estado, nombreDisp);
+    await valoresSinLibros(page, bug, paso, esperar, estado, nombreDisp);
+
     // ---- elementos fuera de pantalla y errores ----
     const fuera = await page.evaluate(() => {
       const vw = document.documentElement.clientWidth;
@@ -425,6 +435,124 @@ async function recorrer(nombreDisp) {
   } finally {
     await ctx.close().catch(() => null);
     await navegador.close().catch(() => null);
+  }
+}
+
+// Como una persona: si el control está en una sección plegada del panel, primero se toca su título.
+async function desplegar(loc) {
+  const plegada = loc.locator('xpath=ancestor::details[not(@open)][1]/summary');
+  if (await plegada.count()) { await plegada.tap().catch(() => null); await pausa(400); }
+  await loc.evaluate((x) => x.scrollIntoView({ block: 'center' })).catch(() => null);
+}
+
+// Abre el panel «Filtrar» y espera a que el índice completo esté pintado (mismas esperas que las casillas).
+async function abrirPanel(page, esperar) {
+  await page.goto(BASE + LISTADO, { waitUntil: 'load' });
+  await esperar();
+  await page.locator('[data-catalogue-refine-toggle]').tap().catch(() => null);
+  await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, { timeout: 6000 }).catch(() => null);
+  await page.waitForFunction(() => document.querySelector('[data-catalogue-ready="true"]') && !document.querySelector('.catalogue-is-loading'), null, { timeout: 60000 }).catch(() => null);
+  await page.waitForFunction(() => /\d/.test(document.querySelector('[data-catalogue-count]')?.textContent || ''), null, { timeout: 15000 }).catch(() => null);
+}
+
+// ---- «Aplicar filtros» / «Ver resultados» no recargan la página (fila 024, 23/12) ----
+// Invariante: filtrar en móvil es en la misma página. Se cuenta cada evento «load» y se deja una marca en window:
+// si al pulsar el botón hay un load nuevo o la marca desaparece, el formulario se ha enviado y la página ha recargado.
+async function aplicarSinRecarga(page, bug, paso, esperar, estado, nombreDisp) {
+  await abrirPanel(page, esperar);
+  let cargas = 0;
+  const alCargar = () => { cargas += 1; };
+  page.on('load', alCargar);
+  try {
+    const botones = [['aplicar-filtros', 'form.catalogue-filters button[type=submit]'], ['ver-resultados', '[data-catalogue-apply]']];
+    for (const [nombre, css] of botones) {
+      if (!(await page.evaluate(() => document.querySelector('[data-catalogue-refine]')?.open))) {
+        await page.locator('[data-catalogue-refine-toggle]').tap().catch(() => null);
+        await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, { timeout: 6000 }).catch(() => null);
+      }
+      // Un filtro real puesto antes de Aplicar: la primera extensión con libros.
+      const pag = page.locator('[data-catalogue-refine] select[data-filter=paginas]').first();
+      if (await pag.count()) {
+        const v = await pag.evaluate((x) => [...x.options].find((o) => o.value && !o.disabled && o.value !== x.value)?.value || '');
+        if (v) { await desplegar(pag); await pag.selectOption(v, { timeout: 5000 }).catch(() => null); await esperar(); }
+      }
+      const boton = page.locator(css).first();
+      if (!(await boton.count())) { bug(`aplicar-falta-${nombre}`, 'media', `no hay botón ${css} en el panel`, `${LISTADO}, Filtrar`); continue; }
+      const antes = await estado();
+      cargas = 0;
+      await page.evaluate(() => { window.__sinRecarga = 'marca'; });
+      await boton.evaluate((x) => x.scrollIntoView({ block: 'center' })).catch(() => null);
+      await boton.tap().catch(() => null);
+      await pausa(1500);
+      await esperar();
+      const marca = await page.evaluate(() => window.__sinRecarga).catch(() => null);
+      const despues = await estado();
+      paso(`${nombre}: cargas=${cargas} marca=${marca}`);
+      if (cargas || marca !== 'marca') bug(`aplicar-recarga-${nombre}`, 'alta', `pulsar «${nombre}» recarga la página (${cargas} load, ${antes.url} -> ${despues.url})`, `${LISTADO}, Filtrar, elegir páginas, ${nombre} en ${nombreDisp}`);
+      else if (!despues.total && antes.total) bug(`aplicar-vacia-${nombre}`, 'alta', `tras «${nombre}» el listado queda a 0`, `${LISTADO}, Filtrar, ${nombre}`);
+      const abierto = await page.evaluate(() => document.querySelector('[data-catalogue-refine]')?.open);
+      if (abierto) bug(`aplicar-no-cierra-${nombre}`, 'media', `«${nombre}» no cierra el panel en móvil`, `${LISTADO}, Filtrar, ${nombre}`);
+    }
+  } finally {
+    page.off('load', alCargar);
+  }
+}
+
+// ---- valores de filtro sin libros: desactivados, no pulsables (fila 024, 23/12) ----
+// Invariante: lo que una persona puede tocar en el panel da al menos un libro con el resto de filtros.
+// Casillas y «Solo mostrar»: se lee su recuento pintado. Páginas: se elige cada extensión habilitada.
+// Precio y fechas: el extremo que permiten min/max (con 1 € de margen por el redondeo) tiene que dar libros.
+async function valoresSinLibros(page, bug, paso, esperar, estado, nombreDisp) {
+  await abrirPanel(page, esperar);
+  const repro = `${LISTADO}, Filtrar en ${nombreDisp}`;
+  const vivas = await page.evaluate(() => {
+    const visible = (x) => x && !x.hidden && !x.closest('[hidden], [data-facet-offstage]');
+    const casillas = [...document.querySelectorAll('[data-catalogue-refine] input[data-facet]')]
+      .filter((b) => !b.disabled && !b.checked && visible(b.closest('label')) && b.closest('label').dataset.count === '0')
+      .map((b) => `${b.dataset.facet}=${b.value}`);
+    const solo = [...document.querySelectorAll('input[data-show-only]')].filter((s) => {
+      const b = document.querySelector(`[data-catalogue-refine] input[data-facet][value="${CSS.escape(s.value)}"]`);
+      return !s.disabled && !s.checked && visible(s.closest('label')) && b?.closest('label')?.dataset.count === '0';
+    }).map((s) => `solo=${s.value}`);
+    return [...casillas, ...solo];
+  });
+  paso(`valores con 0 libros pulsables: ${vivas.length}`);
+  for (const v of vivas) bug(`valor-vacio-pulsable-${v}`, 'media', `«${v}» tiene 0 libros y se puede pulsar`, repro);
+
+  const base = (await estado()).total;
+  const probar = async (nombre, poner, quitar) => {
+    await poner();
+    await pausa(500);
+    await esperar();
+    const s = await estado();
+    paso(`${nombre} -> ${s.total}`);
+    if (base && !s.total) bug(`valor-vacio-pulsable-${nombre}`, 'media', `«${nombre}» se puede elegir y deja 0 libros (con todo el catálogo: ${base})`, repro);
+    await quitar();
+    await pausa(300);
+    await esperar();
+  };
+  const pag = page.locator('[data-catalogue-refine] select[data-filter=paginas]').first();
+  if (await pag.count()) {
+    const opciones = await pag.evaluate((x) => [...x.options].filter((o) => o.value && !o.disabled && !o.hidden).map((o) => o.value));
+    await desplegar(pag);
+    for (const v of opciones) await probar(`paginas=${v}`, () => pag.selectOption(v, { timeout: 5000 }), () => pag.selectOption('', { timeout: 5000 }));
+  }
+  const campo = (k) => page.locator(`[data-catalogue-refine] input[data-filter=${k}]`).first();
+  const fijar = (k, v) => campo(k).evaluate((x, val) => {
+    x.value = val; x.dispatchEvent(new Event('input', { bubbles: true })); x.dispatchEvent(new Event('change', { bubbles: true }));
+  }, v);
+  if (await campo('precio_min').count()) {
+    const { min, max } = await campo('precio_min').evaluate((x) => ({ min: Number(x.min), max: Number(x.max) }));
+    if (max && max < 100000) {
+      await probar(`precio_min=${max - 1}`, () => fijar('precio_min', String(max - 1)), () => fijar('precio_min', ''));
+      await probar(`precio_max=${min + 1}`, () => fijar('precio_max', String(min + 1)), () => fijar('precio_max', ''));
+    }
+  }
+  if (await campo('desde').count()) {
+    const alta = await campo('hasta').evaluate((x) => x.max).catch(() => '');
+    const baja = await campo('desde').evaluate((x) => x.min).catch(() => '');
+    if (alta && alta !== '2100-12-31') await probar(`desde=${alta}`, () => fijar('desde', alta), () => fijar('desde', ''));
+    if (baja && baja !== '1000-01-01') await probar(`hasta=${baja}`, () => fijar('hasta', baja), () => fijar('hasta', ''));
   }
 }
 

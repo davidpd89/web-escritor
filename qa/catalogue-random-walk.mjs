@@ -39,10 +39,11 @@ try {
     return route.continue();
   });
   const errors = [];
-  const open = async hash => {
+  // `path` por si la vista está en su ruta propia (/recomendaciones/kindle/): ahí el hash ya no lleva el formato.
+  const open = async (hash, path = '/recomendaciones/') => {
     const page = await context.newPage();
     page.on('pageerror', error => errors.push(error.message));
-    const response = await page.goto(`${origin}/recomendaciones/${hash}`, { waitUntil: 'domcontentloaded' });
+    const response = await page.goto(`${origin}${path}${hash}`, { waitUntil: 'domcontentloaded' });
     assert.equal(response?.status(), 200, 'el catálogo debe responder HTTP 200');
     await page.waitForFunction(() => {
       const root = document.querySelector('[data-reading-catalogue]');
@@ -65,6 +66,7 @@ try {
 
   const view = target => target.evaluate(() => ({
     hash: location.hash,
+    path: location.pathname,
     pagina: new URLSearchParams(location.hash.slice(1)).get('pagina'),
     count: Number(document.querySelector('[data-catalogue-count]')?.textContent.replace(/\./g, '').match(/^\d+/)?.[0] ?? -1),
     nav: document.querySelector('[data-catalogue-pagination]')?.textContent || '',
@@ -94,7 +96,9 @@ try {
 
     const current = await page.evaluate(() => location.hash);
     if (current === hash) continue;
-    await page.evaluate(value => { location.hash = value || '#'; }, hash);
+    // Un paso con un solo formato con vista propia (formato=ebook|audiolibro) deja la URL en /recomendaciones/kindle/ o
+    // /audiolibros/, y ahí la ruta manda sobre el formato del hash: se vuelve a /recomendaciones/ antes de cambiar solo el hash.
+    await page.evaluate(value => { if (location.pathname !== '/recomendaciones/') history.replaceState(history.state, '', '/recomendaciones/' + location.hash); location.hash = value || '#'; }, hash);
     try {
       await page.waitForFunction(({ n, shown, total }) => {
         const root = document.querySelector('[data-reading-catalogue]');
@@ -117,7 +121,7 @@ try {
 
     // Cada 8 pasos, la URL compartida reproduce exactamente la misma vista en otra pestaña.
     if (step % 8 === 0 && got.hash) {
-      const twin = await open(got.hash);
+      const twin = await open(got.hash, got.path);
       const again = await view(twin);
       assert.deepEqual([again.count, again.pagina, again.ids], [got.count, got.pagina, got.ids], `${label}: recargar ${got.hash} no reproduce la vista`);
       await twin.close();

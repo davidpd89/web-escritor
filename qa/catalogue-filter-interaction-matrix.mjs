@@ -63,7 +63,7 @@ try {
         lower,
         upper,
         published: d.published || '',
-        search: d.search || `${d.title} ${d.author} ${isbn}`,
+        search: reglas.searchSource(d),
         isbn,
         prices: Object.fromEntries((d.formatPrices || '').split(' ').filter(Boolean).map(item => {
           const [format, cents] = item.split(':');
@@ -91,7 +91,9 @@ try {
   };
   const applyHash = async (entries, expected, controls = []) => {
     const hash = hashFor(entries);
-    await page.evaluate(value => { location.hash = value; }, hash);
+    // Un paso con un solo formato con vista propia (formato=ebook|audiolibro) deja la URL en /recomendaciones/kindle/ o
+    // /audiolibros/, y ahí la ruta manda sobre el formato del hash: se vuelve a /recomendaciones/ antes de cambiar solo el hash.
+    await page.evaluate(value => { if (location.pathname !== '/recomendaciones/') history.replaceState(history.state, '', '/recomendaciones/' + location.hash); location.hash = value; }, hash);
     try {
       await page.waitForFunction(({ entries, controls }) => {
       const root = document.querySelector('[data-reading-catalogue]');
@@ -160,10 +162,11 @@ try {
 
   // OR dentro de una faceta: seleccionar dos géneros devuelve la unión, no su intersección.
   const facets = await page.locator('input[data-facet]').evaluateAll(boxes => boxes
-    .filter(box => Number(box.closest('label')?.dataset.count) > 0)
+    // Solo los grupos a la vista: grupo y genero siguen en la URL pero ocultos (data-facet-offstage, rediseño D6 #2728).
+    .filter(box => Number(box.closest('label')?.dataset.count) > 0 && !box.closest('[data-facet-offstage], [hidden]'))
     .map(box => ({ key: box.dataset.facet, value: box.value })));
   let union;
-  for (const key of ['genero', 'edad', 'formato', 'grupo']) {
+  for (const key of [...new Set(facets.map(item => item.key))]) {
     const values = facets.filter(item => item.key === key).map(item => item.value);
     for (let i = 0; i < values.length && !union; i++) for (let j = i + 1; j < values.length; j++) {
       const expected = model.filter(card => isReleased(card) && facetOk(card, [[key, values[i]], [key, values[j]]])).length;
@@ -245,7 +248,12 @@ try {
   // Descubrimiento de opciones extensas: expandir/plegar y buscar no altera los resultados.
   await page.locator('[data-catalogue-filters] [type="reset"]').click();
   await page.waitForFunction(() => !location.hash && !document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
-  const genre = page.locator('[data-facet-group="genero"]');
+  // La faceta larga a la vista con buscador propio (hoy «Género» = tipo; genero quedó oculta con el rediseño D6).
+  const longKey = await page.evaluate(() => [...document.querySelectorAll('[data-catalogue-filters] details[data-facet-group]:not([hidden]):not([data-facet-offstage])')]
+    .map(d => ({key: d.dataset.facetGroup, n: d.querySelectorAll('input[data-facet]').length, finder: Boolean(d.querySelector('[data-facet-search]'))}))
+    .sort((a, b) => (b.finder - a.finder) || (b.n - a.n))[0]?.key);
+  assert.ok(longKey, 'falta una faceta larga a la vista');
+  const genre = page.locator(`[data-facet-group="${longKey}"]`);
   await genre.evaluate(element => { element.open = true; });
   const more = genre.locator('[data-facet-more]');
   const facetState = await genre.evaluate(element => ({
