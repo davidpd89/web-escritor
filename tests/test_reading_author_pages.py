@@ -152,6 +152,14 @@ class AuthorPagesContractsTest(unittest.TestCase):
         self.assertIn("'id':f'reading-page-autor-", cuerpo)  # registro: searchIndex false (Pagefind) y sitemap por canonical
         self.assertIn("glob('*/pagina/*/index.html')", cuerpo)
 
+    def test_el_publicador_de_la_carga_admite_las_continuaciones(self):
+        pspec = importlib.util.spec_from_file_location('publish_author_pages', ROOT / 'scripts/publish-reading-refresh.py')
+        publish = importlib.util.module_from_spec(pspec)
+        pspec.loader.exec_module(publish)
+        self.assertTrue(publish.allowed_path('recomendaciones/autores/autora-sur/pagina/2/index.html'))
+        self.assertFalse(publish.allowed_path('recomendaciones/autores/autora-sur/pagina/x/index.html'))
+        self.assertTrue(publish.allowed_path('recomendaciones/editoriales/sello-sur/pagina/2/index.html'))
+
 
 class GrowthSimulationMeasuresIndexTest(unittest.TestCase):
     """El simulador mide el índice de filtros (lo que baja el móvil) y la mayor página de autor o sello ya paginada."""
