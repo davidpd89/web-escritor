@@ -1,6 +1,8 @@
 """Tarea Gemini 9267 + Meta 9239 + Copilot 9264 (un carril) con código fijado en un worktree operativo propio.
 
-No cambia checkout ni actualiza código mientras los hijos están vivos. --base conserva los
+Al arrancar deja el árbol en origin/main (meta_bucle.refrescar_arbol, 24/12: el árbol operativo seguía sin #2811 y
+los carriles habrían escrito con el prompt viejo); después no cambia checkout ni actualiza código mientras los hijos
+están vivos. --base conserva los
 perfiles, estados, salida y bloqueo del servicio anterior. Agrupación optativa por CLI.
 """
 import argparse
@@ -12,6 +14,7 @@ import sys
 import time
 
 from meta_control import file_lock
+import meta_bucle
 
 ROOT = Path(__file__).resolve().parents[1]
 # 22/12 (David): el 9229 es del Edge de Vinted/RRSS (segunda mano); el Gemini de las fichas pasa al 9267.
@@ -36,6 +39,8 @@ LOTE_MAX = {'copilot': 6, 'gemini': 5}
 # sincronizados: cuatro cargas del catálogo y cuatro cálculos de la cola a la misma hora dejaron el equipo sin RAM
 # (626 MB libres, lectores Amazon paginando). Escalonados al arrancar, el desfase se mantiene en los reinicios.
 ESCALON_S = 180
+# Misma actualización del árbol que textos-meta: los textos salen siempre del reading-texts.py de origin/main.
+ACTUALIZAR_ARBOL = meta_bucle.refrescar_arbol
 
 
 def lote(args, name):
@@ -73,6 +78,7 @@ def servir(args):
         def git(*flags):
             return subprocess.check_output(['git', *flags], cwd=ROOT, text=True, encoding='utf-8',
                 creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0), timeout=60).strip()
+        ACTUALIZAR_ARBOL(ROOT)
         if git('status', '--porcelain', '--untracked-files=no', '--', 'scripts/'):
             raise RuntimeError('Worktree con cambios de código sin commit')
         commit, started = git('rev-parse', 'HEAD'), time.time()

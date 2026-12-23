@@ -60,13 +60,14 @@ class CarrilesTests(unittest.TestCase):
         vivo = SimpleNamespace(pid=1, poll=lambda: 0)
         with tempfile.TemporaryDirectory() as tmp, \
                 patch.object(carriles, 'file_lock', lambda *a, **k: contextlib.nullcontext()), \
+                patch.object(carriles, 'ACTUALIZAR_ARBOL', lambda root: eventos.append('arbol')), \
                 patch.object(carriles.subprocess, 'check_output', return_value=''), \
                 patch.object(carriles.subprocess, 'run'), \
                 patch.object(carriles.subprocess, 'Popen', side_effect=lambda cmd, **k: eventos.append('lanza') or vivo), \
                 patch.object(carriles.time, 'sleep', side_effect=lambda s: eventos.append(s)):
             args = SimpleNamespace(base=Path(tmp), agrupar_autor=False, batch=None, out=Path(tmp) / 'out')
             carriles.servir(args)
-        esperado = ['lanza']
+        esperado = ['arbol', 'lanza']
         for _ in carriles.CARRILES[1:]:
             esperado += [carriles.ESCALON_S, 'lanza']
         self.assertEqual(eventos, esperado)
