@@ -33,9 +33,9 @@ const browser = await chromium.launch({
 // Portada por caminos (#2552): Explorar abre con los tres caminos y las
 // obras cuelgan de «David Porto Díaz».
 const TOP_LEVEL = [
-  ['/herramientas/', 'Soy escritor'],
   ['/recomendaciones/', 'Busco libros para leer'],
   ['/david-porto-diaz/', 'David Porto Díaz'],
+  ['/herramientas/', 'Soy escritor'],
 ];
 const WORKS = [
   '/las-manecillas-del-recuerdo/',
@@ -125,7 +125,7 @@ try {
       href: await rows.nth(0).getAttribute('href'),
       label: (await rows.nth(0).locator('strong').textContent())?.trim(),
     };
-    assert.deepEqual(first, { href: '/herramientas/', label: 'Soy escritor' }, `la primera fila debe ser Soy escritor: ${JSON.stringify(first)}`);
+    assert.deepEqual(first, { href: '/recomendaciones/', label: 'Busco libros para leer' }, `la primera fila debe ser el Catálogo: ${JSON.stringify(first)}`);
     const firstFive = [];
     for (let i = 0; i < TOP_LEVEL.length; i++) {
       firstFive.push({

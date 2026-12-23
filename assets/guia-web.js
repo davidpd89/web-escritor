@@ -40,9 +40,9 @@
       pasos: [
         ['nav.masthead-nav', 'Todo empieza aquí', 'Desde este menú llegas a cada parte de la web: obras, autor, libros recomendados, herramientas, prensa y lectores beta.'],
         // Portada por caminos (#2552): un paso por puerta y la ayuda de «Empieza aquí».
-        ['.portal-tile:has(a[href="/herramientas/"])', 'Si escribes', 'Herramientas gratuitas para revisar tu manuscrito, concursos abiertos y tus primeros lectores.'],
         ['.portal-tile:has(a[href="/recomendaciones/"])', 'Si buscas qué leer', 'El catálogo de libros en español por género, autor y editorial, con las novedades.'],
         ['.portal-tile:has(a[href="/david-porto-diaz/"])', 'Las novelas de David', 'Sus libros, dónde firma y lo que hay detrás de cada historia.'],
+        ['.portal-tile:has(a[href="/herramientas/"])', 'Si escribes', 'Herramientas gratuitas para revisar tu manuscrito, concursos abiertos y tus primeros lectores.'],
         ['.portal__ayuda', '¿Por dónde empiezo?', 'Si dudas, aquí tienes la web explicada en un minuto.'],
       ],
     },
