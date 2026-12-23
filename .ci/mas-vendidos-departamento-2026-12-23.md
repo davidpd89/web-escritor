@@ -1,7 +1,7 @@
 # Más vendidos por departamento en el lector de Amazon (23/12/2026)
 
 Fila: `.ci/pendientes/formatos-precios/2026-12-21-barrer-mas-vendidos-por-departamento-el.md` (alta).
-Rama `feat/mas-vendidos-departamento`, PR: ver la salida de la sesión / fila marcada con «PR #N».
+Rama `feat/mas-vendidos-departamento`, PR https://github.com/davidpd89/web-escritor/pull/2792 (auto-merge).
 
 ## Cambios
 - `scripts/amazon_listados.py`: trozo diario `mas_vendidos` en el estado del barredor. Cada día, cuando acaban las
