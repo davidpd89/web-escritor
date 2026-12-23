@@ -21,6 +21,9 @@ import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "ci"))
+import proceso  # noqa: E402  (al vencer cae el árbol entero)
+
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / 'data/reading-covers-store.json'
 PAGES = re.compile(r'https://([A-Za-z0-9-]+)\.github\.io/([A-Za-z0-9._-]+)/?')
@@ -37,7 +40,7 @@ def repos(manifest: dict) -> list[str]:
     return out
 
 
-def clonar(repo: str, destino: Path, *, run=subprocess.run) -> Path | None:
+def clonar(repo: str, destino: Path, *, run=proceso.run) -> Path | None:
     target = destino / repo.replace('/', '__')
     if (target / '.git').is_dir():
         return target

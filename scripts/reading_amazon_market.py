@@ -1510,8 +1510,9 @@ CAMPOS_FICHA={
     'isbn13':'apply_ficha: guarda; si no es el del libro, la ficha es de otra edición y no se aplican peso ni medidas',
     'dimensiones_cm':'libro.dimensiones_cm (apply_ficha) → «Más datos de la edición»',
     'peso_g':'libro.peso_g (apply_ficha) → «Más datos de la edición»',
-    'traductores':'libro.traductores (apply_ficha) → «Más datos de la edición»',
+    'traductores':'libro.traductores + traductores_fuente (apply_ficha) → «Más datos de la edición» y translator del JSON-LD',
     'otros_papeles':'libro.otros_papeles (apply_ficha): ilustración, prólogo, edición… → «Más datos de la edición»',
+    'ilustradores':'libro.ilustradores + ilustradores_fuente (apply_ficha) → illustrator del JSON-LD',
     'autores_amazon':'autor.amazon_autor_id (apply_records) y almacén de autores (biografía de la editorial para la '
                      'cola de textos, ADR 0011: nunca se copia tal cual); el ID entra en la cola de páginas de autor',
     'preventa':'registro: la fecha de salida ya la trae fecha_publicacion; marca la ficha para volver a leerla al salir',
@@ -1564,7 +1565,7 @@ def ficha_personas(data):
     añade los ID de otros perfiles y su biografía. La biografía de la editorial (#editorialReviews) va con el primer
     autor solo si la firma tiene un único autor: con dos no se sabe de quién es.'''
     firma=[c for c in data.get('firma') or [] if isinstance(c,dict) and isinstance(c.get('nombre'),str) and c['nombre'].strip()]
-    autores,traductores,otros=[],[],[]
+    autores,traductores,otros,ilustradores=[],[],[],[]
     for c in firma:
         papel=re.sub(r'[(),]','',c.get('rol') or '').strip() if isinstance(c.get('rol'),str) else ''
         nombre=c['nombre'].strip()
@@ -1574,6 +1575,8 @@ def ficha_personas(data):
             traductores.append(nombre)
         else:
             otros.append({'nombre':nombre,'papel':papel})
+            if re.match(r'ilustra',papel,re.I) and nombre not in ilustradores:
+                ilustradores.append(nombre)  # papel dicho en la firma, nunca deducido; sigue también en otros_papeles
     for t in data.get('autores_tarjeta') or []:
         if not isinstance(t,dict) or not isinstance(t.get('id'),str) or not re.fullmatch(r'[A-Z0-9]{10}',t['id']):
             continue
@@ -1597,6 +1600,8 @@ def ficha_personas(data):
         out['traductores']=traductores
     if otros:
         out['otros_papeles']=otros
+    if ilustradores:
+        out['ilustradores']=ilustradores
     return out
 
 

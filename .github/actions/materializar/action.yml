@@ -25,6 +25,13 @@ outputs:
 runs:
   using: composite
   steps:
+    # 23/12: un solo día para todos los jobs de un mismo push (el del evento de la PR), aunque arranquen a ambos lados
+    # de la medianoche; si no, la huella cambia y cada job reconstruye el sitio. Queda fijado para el resto del job.
+    - id: dia
+      shell: bash
+      env:
+        EVENTO_EN: ${{ github.event.pull_request.updated_at }}
+      run: echo "CATALOGO_HOY=$(python3 scripts/dia_catalogo_ci.py)" >> "$GITHUB_ENV"
     # Mientras lo generado siga versionado el checkout ya lo trae: restaurar la caché solo gastaba tiempo (CI-017).
     - id: estado
       shell: bash

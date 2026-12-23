@@ -336,13 +336,6 @@ def trabajador(i, puerto, perfil, tareas, resultados):
                 lector.abrir()
                 # la lista viene en el HTML: sin JS de la página salen las mismas tarjetas y gasta mucha menos CPU
                 lector.send('Emulation.setScriptExecutionDisabled', {'value': True})
-                try:  # minimizada no pinta: menos CPU; el DOM se lee igual
-                    w = lector.send('Browser.getWindowForTarget') or {}
-                    if w.get('windowId'):
-                        lector.send('Browser.setWindowBounds', {'windowId': w['windowId'],
-                                                                'bounds': {'windowState': 'minimized'}})
-                except Exception:  # noqa: BLE001
-                    pass
             cargar_rapido(lector, url(nodo, pagina))
             datos = json.loads(lector.evaluar(extractor) or '{}')
             if not datos.get('tarjetas') and not datos.get('sin_resultados') and not datos.get('captcha'):

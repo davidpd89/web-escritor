@@ -101,6 +101,12 @@ class EsperaPorEstado(unittest.TestCase):
         from datetime import datetime, timezone
         return datetime.fromtimestamp(ts, timezone.utc).isoformat().replace('+00:00', 'Z')
 
+    def test_plazo_cola_del_entorno(self):
+        """23/12: el job único «esperar» de content-index-check pide más plazo con PLAZO_COLA_S."""
+        self.assertEqual(ecm.plazo_cola_de('600'), 600)
+        for malo in (None, '', 'x', '0', '-5'):
+            self.assertEqual(ecm.plazo_cola_de(malo), ecm.PLAZO_COLA_S)
+
     def test_caso_15_12_constructor_en_cola_construye_a_los_4_min(self):
         api = Api([cache()], [runs('in_progress')], [{'jobs': [{'name': 'Comprobaciones previas', 'status': 'queued'}]}])
         motivo, espera = self.correr(api, self.ARRANQUE)
@@ -240,8 +246,10 @@ class Accion(unittest.TestCase):
         for ruta in sorted((RAIZ / '.github/workflows').glob('*.yml')):
             for job in (yaml.safe_load(ruta.read_text(encoding='utf-8')).get('jobs') or {}).values():
                 for paso in job.get('steps') or []:
+                    valor = str((paso.get('with') or {}).get('esperar-en-pr'))
+                    # 23/12: content-index-check pasa una expresión ('false' solo si su job «esperar» ya se rindió).
                     if paso.get('uses') == './.github/actions/materializar' and \
-                            str((paso.get('with') or {}).get('esperar-en-pr')) == 'true':
+                            (valor == 'true' or (valor.startswith('${{') and "'true'" in valor)):
                         piden.add(ruta.name)
         self.assertEqual(piden, obligatorios)
         puerta = (RAIZ / '.github/workflows/required-merge-gate.yml').read_text(encoding='utf-8')
