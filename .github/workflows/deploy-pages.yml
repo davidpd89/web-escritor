@@ -1,15 +1,15 @@
 name: Deploy Pages
 
 on:
-  push:
-    branches:
-      - main
+  # 23/12 (David): sin despliegue por push (58 pushes/día). Cada 30 min, y solo si main cambió desde el
+  # último despliegue en verde (job `dia`); a mano, siempre.
   # Cambio de día (D1, R4-4): a las 00:05 de Madrid se vuelve a publicar con la fecha nueva aunque no haya
   # commits (novedades, próximos, ofertas). GitHub usa UTC: 22:05 en verano y 23:05 en invierno; el job «dia»
   # descarta la que cae a las 23 de Madrid (aún el día anterior). Un retraso de GitHub no la pierde.
   schedule:
     - cron: '5 22 * * *'
     - cron: '5 23 * * *'
+    - cron: '*/30 * * * *'
   workflow_dispatch:
     inputs:
       before_sha:
@@ -42,12 +42,14 @@ jobs:
     outputs:
       hoy: ${{ steps.dia.outputs.hoy }}
       seguir: ${{ steps.dia.outputs.seguir }}
+      antes: ${{ steps.dia.outputs.antes }}
     steps:
       - name: Día del despliegue (Madrid)
         id: dia
         env:
           EVENT_NAME: ${{ github.event_name }}
           CRON: ${{ github.event.schedule }}
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
@@ -56,7 +58,14 @@ jobs:
           if [ "$EVENT_NAME" = schedule ]; then
             # +0200 verano: vale el de las 22 UTC; +0100 invierno: el de las 23 UTC.
             if [ "$(TZ=Europe/Madrid date +%z)" = +0200 ]; then propio='5 22 * * *'; else propio='5 23 * * *'; fi
-            [ "$CRON" = "$propio" ] || seguir=false
+            if [ "$CRON" = '*/30 * * * *' ]; then
+              # Cada 30 min: publica solo si main cambió desde el último despliegue en verde.
+              antes=$(gh run list -R "$GITHUB_REPOSITORY" --workflow deploy-pages.yml --branch main --status success -L 1 --json headSha -q '.[0].headSha' || true)
+              echo "antes=$antes" >> "$GITHUB_OUTPUT"
+              [ "$antes" != "$GITHUB_SHA" ] || seguir=false
+            else
+              [ "$CRON" = "$propio" ] || seguir=false
+            fi
           fi
           echo "seguir=$seguir" >> "$GITHUB_OUTPUT"
       # Un disparo descartado acababa en «success» sin desplegar nada: los workflow_run de Deploy Pages con
@@ -246,7 +255,7 @@ jobs:
   # Nunca tumba el run: sin derivar, lista vacía y aviso; indexnow-after-deploy.yml la recoge al acabar.
   # Mismo entorno que el build (Python, requisitos, Node y lockfile): el árbol «antes» se materializa igual.
   indexnow:
-    needs: build
+    needs: [dia, build]  # `dia` da «antes» (último despliegue en verde) en el disparo de cada 30 min
     # Sin esto heredaría el «skipped» de `dia` (omitido en push) a través de `build`.
     if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-latest
@@ -314,7 +323,7 @@ jobs:
       # vivo, el paso siguiente reconstruye como antes.
       - name: Web anterior desde el último despliegue
         id: anterior
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' || needs.dia.outputs.antes != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/indexnow_anterior.py
@@ -322,7 +331,7 @@ jobs:
       - name: Derive changed public URLs for IndexNow
         env:
           EVENT_NAME: ${{ github.event_name }}
-          BEFORE_SHA: ${{ github.event.before || inputs.before_sha }}
+          BEFORE_SHA: ${{ github.event.before || inputs.before_sha || needs.dia.outputs.antes }}
           ANTERIOR_HAY: ${{ steps.anterior.outputs.hay }}
           ANTERIOR_DIR: ${{ steps.anterior.outputs.dir }}
         shell: bash
