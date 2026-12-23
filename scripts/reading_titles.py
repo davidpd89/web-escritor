@@ -16,7 +16,9 @@ def key(value: str) -> str:
 ARTICLE_AT_END = re.compile(r'^(.+?),\s*(el|la|los|las|lo|un|una|unos|unas)$', re.I)
 ROMAN = re.compile(r'^(?=[ivxlc]+$)c{0,3}(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,3})$', re.I)
 SHORT_WORDS = set('de la el en un mi tu su se no lo le al es me te si ya yo ni os ha he oh ay ti da ve va'.split())
-SENTENCE_START = re.compile(r'(^|[.:!?¡¿«"(]\s*)(\w)')
+# «!» y «?» cierran frase solo con espacio detrás: pegados a letras son una «ñ» o una tilde perdida («Espa?a» no
+# es «Espa?A»; 15 fichas publicadas el 23/12/2026). reading_normalizar.reparar_sustitucion rehace la letra.
+SENTENCE_START = re.compile(r'(^|[.:¡¿«"(]\s*|[!?]\s+)(\w)')
 
 
 SHOUT_SHARE = 0.7
