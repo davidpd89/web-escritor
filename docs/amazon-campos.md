@@ -40,6 +40,9 @@ Decisión de arquitectura: [ADR 0011](decisiones/0011-amazon-fuentes-edge.md).
    `categorias_amazon` («Infantil > Fantasía», solo las rutas más finas). Si dominan las ramas infantiles, el libro
    recibe `publico_amazon`. Los textos (`reading-texts.py`) los reciben como evidencia para clasificar sin deducir, sin
    rehacer los textos ya escritos (no entran en la huella).
+   Los filtros (Tipo > Género > Subgénero) salen de esas mismas rutas: `amazon_rutas_catalogo.aplicar_migas` las
+   convierte con la tabla `migas` de `data/reading-amazon-rutas.json` en el generador y al construir (24/12, ADR 0012);
+   lo que aún sale de las categorías de antes queda marcado en `heredadas`.
 
 ## 1 bis. Del barrido a la carga nocturna (desde el 22/12/2026)
 

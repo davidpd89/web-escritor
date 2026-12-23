@@ -40,6 +40,7 @@ import seo_grupos
 import portada_provisional
 import reading_author_links as third_party_links
 import site_clock
+import amazon_rutas_catalogo
 import generos_jerarquia
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from editoriales_wikidata import wikidata_url  # noqa: E402
@@ -3039,16 +3040,23 @@ ROUTE_LABELS = {'grande': 'Tipo de libro', 'tipo': 'Género', 'sub': 'Sub-subgé
 # Tramo de edad de cada libro de Infantil y juvenil (primer nivel de ese tipo): lo fija validate (set_route_ages),
 # por donde pasa toda forma de pintar, para que las rutas y las tarjetas de todas las páginas usen los mismos números.
 ROUTE_AGES: dict = {}
+# Migas de Amazon de cada libro (`categorias_amazon`, David 22/12): la regla de entrada de amazon_rutas_catalogo
+# (aplicar_migas) las convierte en rutas al construir, sin esperar a regenerar el JSON con otro barrido.
+ROUTE_MIGAS: dict = {}
 
 
 def set_route_ages(books):
     """Edad recomendada de cada libro (ficha de Amazon o editorial) para el primer nivel de Infantil y juvenil; sin
-    ella, la que dice su colección (generos_jerarquia.edad_de_coleccion). Sin ninguna, «Edad sin indicar»."""
+    ella, la que dice su colección (generos_jerarquia.edad_de_coleccion). Sin ninguna, «Edad sin indicar».
+    Fija también las migas de Amazon de cada libro (ROUTE_MIGAS): las dos cosas dependen de los libros validados."""
     jer = generos_jerarquia.Jerarquia()
     ages = {b['id']: age for b in books if (age := b.get('edad_recomendada') or jer.edad_de_coleccion(b))}
-    if ages != ROUTE_AGES:
+    migas = {b['id']: list(b['categorias_amazon']) for b in books if b.get('categorias_amazon')}
+    if ages != ROUTE_AGES or migas != ROUTE_MIGAS:
         ROUTE_AGES.clear()
         ROUTE_AGES.update(ages)
+        ROUTE_MIGAS.clear()
+        ROUTE_MIGAS.update(migas)
         amazon_routes.cache_clear()
 
 
@@ -3067,7 +3075,7 @@ def amazon_routes():
     y cada ruta como índices «tipo|género|sub,sub|grande,grande». Las tarjetas llevan los números de sus rutas."""
     if not AMAZON_ROUTES_PATH.exists():
         return None
-    raw = route_ages(json.loads(AMAZON_ROUTES_PATH.read_text(encoding='utf-8')))
+    raw = route_ages(amazon_rutas_catalogo.aplicar_migas(json.loads(AMAZON_ROUTES_PATH.read_text(encoding='utf-8')), ROUTE_MIGAS))
     names = {k: sorted(((s, t) for s, t in raw['nombres'][k].items() if not route_is_season(s, t)), key=lambda item: genre_sort_key(item[1]))
              for k in ('tipo', 'gen', 'sub')}
     names['grande'] = [tuple(g) for g in raw['grandes']]
@@ -3079,7 +3087,9 @@ def amazon_routes():
         values.append(own)
         routes.append('|'.join(','.join(str(pos[k][s]) for s in own[k]) for k in ROUTE_FACETS))
     books = {bid: [i for i in idx if 0 <= i < len(routes)] for bid, idx in raw['libros'].items()}
-    return {'names': names, 'routes': routes, 'values': values, 'books': books, 'order': raw.get('orden') or {}}
+    # «heredadas»: libros cuya ruta sale de sus categorías de antes (sin migas ni barrido de Amazon), para quien la use.
+    return {'names': names, 'routes': routes, 'values': values, 'books': books, 'order': raw.get('orden') or {},
+            'heredadas': frozenset(raw.get('heredadas') or ())}
 
 
 def route_ages(raw):
