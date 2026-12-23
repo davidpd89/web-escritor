@@ -83,7 +83,9 @@ Comprobación manual: muestra aleatoria de 8 bloques (keep de `para_quien` y `es
 - `pytest tests/test_seo_grupos.py tests/test_reading_evidence.py tests/test_gsc_rendimiento.py` + los cuatro rápidos
   de la norma: 76 passed.
 - `puerta_previa.py --lista`: 156 contratos (más de 50): no se corre entera en local, la cubre Actions. Corridos en
-  local los 16 de workflows, scripts y git: ver el resultado en la PR.
+  local, juntos, los 16 de workflows, scripts y git: pasaron de 15 min sin terminar en este disco (sin veredicto). Aparte
+  pasan `test_workflow_policy`, `test_workflow_dependencias_python` y `test_workflow_claves_unicas` (19 passed). El
+  resto lo cubre Actions: sin comprobar en local.
 - Auditoría completa: 5 min 31 s leyendo `data/reading-texts` (28.256 ficheros).
 
 ## Pendiente
