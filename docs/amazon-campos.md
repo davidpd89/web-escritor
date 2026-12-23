@@ -137,9 +137,10 @@ por fecha. Para tenerla hay que añadir una pasada por relevancia por departamen
 | Dato | Dónde | Estado | Para qué | Prio | David |
 |---|---|---|---|---|---|
 | ID de autor | enlace de la tarjeta | ✅ | llegar a su página | — | [ ] |
-| Foto | `/e/ID` | ❌ | página de autor | alta | [ ] |
-| Biografía | `/e/ID` (a veces en inglés) | ❌ | reescrita con nuestra voz, verdadera y sin copiar | alta | [ ] |
-| Todos sus libros | `/e/ID` | ❌ | completar la bibliografía | media | [ ] |
+| Foto | `/e/ID` (`og:image`) | ✅ | `enrich-author-photos.py` → foto de la ficha de autor | alta | [ ] |
+| Biografía completa | `/e/ID` (a veces en inglés); si no hay, la de la ficha del libro | 🟡 en datos | `amazon_biografia` + `amazon_biografia_origen` del autor (no se pinta: material para la IA, ADR 0011) | alta | [ ] |
+| Libro más popular | tile `mostPopularBook` (orden de Amazon) | 🟡 en datos | `amazon_libro_popular` (id del catálogo); pintarlo: diseño, con David | media | [ ] |
+| Todos sus libros | `/e/ID` | 🟡 en datos | `amazon_libros` (ids del catálogo, máx. 60) y `amazon_total_libros`; los que faltan van a la carga (`semillas_amazon_autores`) | media | [ ] |
 | Más vendidos por categoría | `/gp/bestsellers/books/NODO` | ❌ | insignia y orden por ventas | media | [ ] |
 
 ## 6. API de Creators (cuando haya acceso)

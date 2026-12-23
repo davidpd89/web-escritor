@@ -1902,7 +1902,10 @@ def load_author_records(path):
         required = {'slug', 'nombre', 'descripcion', 'fuentes', 'fecha_verificacion'}
         optional = {'biografia_breve', 'biografia_fuente_url', 'biografia_fecha_revision', 'biografia_fuente_nombre', 'biografia_ultimo_intento',
                     'nacimiento', 'fallecimiento', 'foto', 'wikidata', 'wikidata_descripcion', 'amazon_autor_id', 'identificadores', 'entidad',
-                    'biografia_descartada', 'amazon_autor_id_probado', 'pais', 'pais_wikidata', 'lugar_nacimiento'}
+                    'biografia_descartada', 'amazon_autor_id_probado', 'pais', 'pais_wikidata', 'lugar_nacimiento',
+                    # Página de autor de Amazon (scripts/amazon_autores.datos_catalogo): solo datos, no se pintan.
+                    'amazon_biografia', 'amazon_biografia_origen', 'amazon_libro_popular', 'amazon_libros',
+                    'amazon_total_libros', 'amazon_leido'}
         required |= {'tipo'} if a.get('tipo') == 'bibliografico' else {'nacimiento'}
         require(required <= set(a) <= required | optional, 'Campos de autor inválidos')
         require(a['slug'] != 'pagina', 'Slug de autor reservado para la paginación del índice')
@@ -1916,6 +1919,16 @@ def load_author_records(path):
         require(not (a.get('nacimiento') and a.get('fallecimiento')) or a['nacimiento'][:4] <= a['fallecimiento'][:4], 'Fallecimiento anterior al nacimiento')
         require(not a.get('wikidata') or re.fullmatch(r'Q[1-9]\d*', a['wikidata']), 'Wikidata de autor inválido')
         require(not a.get('amazon_autor_id') or re.fullmatch(r'[A-Z0-9]{10}', a['amazon_autor_id']), 'ID de autor de Amazon inválido')
+        if 'amazon_biografia' in a or 'amazon_biografia_origen' in a:
+            require(isinstance(a.get('amazon_biografia'), str) and 30 <= len(a['amazon_biografia']) <= 8000
+                    and a.get('amazon_biografia_origen') in ('pagina', 'editorial', 'tarjeta'), 'Biografía de Amazon inválida')
+        require(('amazon_libros' in a) == ('amazon_libro_popular' in a)
+                and (not a.get('amazon_libros') or (isinstance(a['amazon_libros'], list) and 1 <= len(a['amazon_libros']) <= 60
+                     and all(isinstance(i, str) and i for i in a['amazon_libros']) and a['amazon_libro_popular'] == a['amazon_libros'][0])),
+                'Libros de Amazon del autor inválidos')
+        require('amazon_total_libros' not in a or (type(a['amazon_total_libros']) is int and a['amazon_total_libros'] > 0), 'amazon_total_libros inválido')
+        if 'amazon_leido' in a:
+            day(a['amazon_leido'], 'amazon_leido')
         for key in ('pais', 'lugar_nacimiento'):
             require(key not in a or (isinstance(a[key], str) and 2 <= len(a[key]) <= 80 and a[key].strip() == a[key]), f'{key} de autor inválido')
         require(('pais' in a) == ('pais_wikidata' in a) and (not a.get('pais_wikidata') or re.fullmatch(r'Q[1-9]\d*', a['pais_wikidata'])), 'País de autor sin QID o QID inválido')
