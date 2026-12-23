@@ -117,6 +117,120 @@ def clasificar(bloque, ficha):
     return 'suppress', ('cita ' + ', '.join(sorted(resto))) if resto else 'solo título, formato, páginas o metadatos'
 
 
+# --- Evidencia de los textos por escaneo (D1, scripts/escaneo_posicionamiento.py) -----------------------------------
+
+CALCO_ESCANEO = 0.3     # parte de los tríos de palabras del texto que ya están en una página (norma 5 del plan D4)
+SEGUIDAS_ESCANEO = 5    # nunca cinco palabras seguidas de una fuente
+MIN_EVIDENCIAS = 2
+MAX_EVIDENCIAS = 12
+NOMBRE_PROPIO = re.compile(r'\b[A-ZÁÉÍÓÚÑÜ][a-záéíóúñüA-ZÁÉÍÓÚÑÜ\'’-]+')
+CIFRA = re.compile(r'\d+')
+
+
+def _plano(texto):
+    import unicodedata  # noqa: PLC0415
+    t = unicodedata.normalize('NFKD', str(texto or '').casefold())
+    return ''.join(c for c in t if not unicodedata.combining(c))
+
+
+def _palabras(texto):
+    return re.findall(r'\w+', _plano(texto))
+
+
+def _secuencias(texto, n, nombres=()):
+    """Secuencias de n palabras del texto, sin cruzar un título entre «», un nombre ni una palabra con mayúscula
+    («el Premio Ciudad de Soria», «en Salamanca»): citar nombres propios no es copiar."""
+    trozos = re.split(r'«[^»]*»|"[^"]*"|' + NOMBRE_PROPIO.pattern, texto or '')
+    nombres = sorted((_palabras(x) for x in nombres if x), key=len, reverse=True)
+    out = set()
+    for trozo in trozos:
+        w = _palabras(trozo)
+        for nombre in nombres:
+            k, i = len(nombre), 0
+            while k and i <= len(w) - k:
+                if w[i:i + k] == nombre:
+                    w[i:i + k] = ['\x00']
+                i += 1
+        partes, actual = [], []
+        for x in w:
+            if x == '\x00':
+                partes.append(actual)
+                actual = []
+            else:
+                actual.append(x)
+        partes.append(actual)
+        for p in partes:
+            out |= {tuple(p[i:i + n]) for i in range(len(p) - n + 1)}
+    return out
+
+
+def _nombres_propios(texto):
+    """Palabras con mayúscula que no abren frase, más las de los títulos entre «»: deben salir de las páginas."""
+    out = set()
+    for frase in re.split(r'(?<=[.:;])\s+', texto or ''):
+        for i, m in enumerate(NOMBRE_PROPIO.finditer(frase)):
+            if m.start() == 0 or (i == 0 and not frase[:m.start()].strip(' «"(')):
+                continue
+            out.add(m.group())
+    for titulo in re.findall(r'«([^»]*)»', texto or ''):
+        out |= {w for w in re.findall(r'\w{4,}', titulo)}
+    return out
+
+
+def clasificar_escaneo(texto, evidencias, paginas, nombres=()):
+    """('keep', []) si el texto se sostiene en las páginas escaneadas; si no, ('suppress', motivos).
+
+    Mismo criterio que `clasificar` para los módulos de libro: solo vale lo que cita evidencia propia. Aquí la evidencia
+    es la lista de GPT (dato, URL y cita literal) frente al texto guardado de cada web: la URL está en el escaneo, la
+    cita está en esa página, hay al menos dos webs distintas, ninguna cifra ni nombre propio del texto falta en las
+    páginas y el texto no calca ninguna (ni cinco palabras seguidas ni más del 30 % de sus tríos)."""
+    motivos = []
+    por_url = {p['url']: p for p in paginas or ()}
+    planos = {u: ' '.join(_palabras(p.get('texto'))) for u, p in por_url.items()}
+    if not isinstance(evidencias, list) or not MIN_EVIDENCIAS <= len(evidencias) <= MAX_EVIDENCIAS:
+        motivos.append(f'evidencias: de {MIN_EVIDENCIAS} a {MAX_EVIDENCIAS}, cada una con dato, url y cita')
+        evidencias = evidencias if isinstance(evidencias, list) else []
+    hosts = set()
+    for i, e in enumerate(evidencias, 1):
+        if not isinstance(e, dict):
+            motivos.append(f'evidencia {i}: no es un objeto')
+            continue
+        url, dato, cita = e.get('url'), str(e.get('dato') or ''), str(e.get('cita') or '')
+        if url not in por_url:
+            motivos.append(f'evidencia {i}: la URL no es de las páginas dadas ({str(url)[:80]})')
+            continue
+        hosts.add(re.sub(r'^www\.', '', (url.split('/')[2] if url.count('/') >= 2 else url).lower()))
+        if len(_palabras(dato)) < 3:
+            motivos.append(f'evidencia {i}: el dato debe decir qué sostiene (3 palabras o más)')
+        if not 3 <= len(_palabras(cita)) <= 40:
+            motivos.append(f'evidencia {i}: la cita debe ser un trozo literal de 3 a 40 palabras de la página')
+        elif ' '.join(_palabras(cita)) not in planos[url]:
+            motivos.append(f'evidencia {i}: la cita no está en {url}')
+    if len(hosts) < 2:
+        motivos.append('evidencias: al menos dos webs distintas')
+    todo = ' '.join(planos.values())
+    vocabulario = set(todo.split())
+    for c in sorted(set(CIFRA.findall(texto or ''))):
+        if c not in vocabulario:
+            motivos.append(f'cifra que no está en las páginas: {c}')
+    for n in sorted(_nombres_propios(texto)):
+        if any(w not in vocabulario for w in _palabras(n)):
+            motivos.append(f'nombre que no está en las páginas: {n}')
+    mios3 = _secuencias(texto, 3, nombres)
+    mios5 = _secuencias(texto, SEGUIDAS_ESCANEO, nombres)
+    for u, plano in planos.items():
+        suyas = plano.split()
+        s5 = {tuple(suyas[i:i + SEGUIDAS_ESCANEO]) for i in range(len(suyas) - SEGUIDAS_ESCANEO + 1)}
+        if copia := mios5 & s5:
+            motivos.append(f'calco: «{" ".join(sorted(copia)[0])}» está tal cual en {u}')
+            break
+        s3 = {tuple(suyas[i:i + 3]) for i in range(len(suyas) - 2)}
+        if mios3 and len(mios3 & s3) / len(mios3) > CALCO_ESCANEO:
+            motivos.append(f'calco: más del {int(CALCO_ESCANEO * 100)} % de sus tríos de palabras están en {u}')
+            break
+    return ('suppress', motivos) if motivos else ('keep', [])
+
+
 # --- Auditoría del corpus publicado -------------------------------------------------------------------------------
 
 ISBN_URL = re.compile(r'(97[89]\d{10})/?(?:[?#].*)?$')
