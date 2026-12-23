@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import { rutaInforme } from './lib/salida-qa.mjs';
+import { enLaWeb } from './lib/reading-catalogue.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const base = BASES[process.argv[2]];
@@ -15,7 +16,7 @@ const SAMPLE = 60;
 
 const dir = 'data/reading-catalogue/libros';
 const books = fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()
-  .flatMap(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))).filter(b => b.estado === 'publicado');
+  .flatMap(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))).filter(enLaWeb);
 const plain = t => String(t || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const ADAPT = /\((?:comic|novela grafica|manga|graphic novel|adaptad[ao][^)]{0,40}|version (?:libre|juvenil|infantil)|resumen)\)/;
 const workKey = t => plain(t).replace(ADAPT, ' ').replace(/\([^)]*\)|\[[^\]]*\]/g, ' ').replace(/:.*$/, '').replace(/[^a-z0-9]+/g, ' ').trim();

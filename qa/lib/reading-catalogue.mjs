@@ -32,6 +32,21 @@ export function readCatalogue(root = process.cwd()) {
   return data;
 }
 
+// ¿Tiene el libro página en la web? Misma regla que scripts/portada_provisional.py (en_la_web / es_provisional):
+// publicado y con portada real. Contar «estado === 'publicado'» esperaba las 2.124 fichas de portada provisional
+// que ya no se generan (#2703, 23/12). tests/test_portada_provisional_paridad_js.py vigila que no se separen.
+export const COVER_HOSTS = ['www.todostuslibros.com'];
+export const GENERATED_BASIS = 'Portada tipográfica propia';
+export function esProvisional(book) {
+  if (book.portada_sustituida) return false;
+  let host = '';
+  try { host = new URL(book.portada_fuente_url || '').hostname; } catch { host = ''; }
+  return COVER_HOSTS.includes(host) || String(book.autorizacion_o_base_uso || '').startsWith(GENERATED_BASIS);
+}
+export function enLaWeb(book) {
+  return book.estado === 'publicado' && !esProvisional(book);
+}
+
 // Tarjetas por página del catálogo estático: se lee del generador para que los QA no se queden con un número viejo
 // (pasó al bajar de 96 a 48 el 18/12).
 export function cataloguePageSize(root = process.cwd()) {
