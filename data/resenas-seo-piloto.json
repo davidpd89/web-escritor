@@ -1,0 +1,1239 @@
+{
+ "nota": "PILOTO SIN PUBLICAR: ningún generador lo lee. Textos de lectores sin firma para posicionamiento; método en docs/resenas-seo-metodo.md. Lo genera scripts/resenas_piloto.py.",
+ "publicar": false,
+ "fecha": "2026-12-23",
+ "criterio_seleccion": "Libros publicados con más valoraciones en Amazon (data/reading-amazon-audit.json), con sinopsis y una edición por obra. Search Console no deja datos locales por libro.",
+ "prompt_plantilla": "Eres redactor de una web de recomendaciones de libros en español (España). Busca en la web lo que dicen los lectores de este libro en reseñas públicas (Amazon.es, Goodreads, Casa del Libro, Fnac, todostuslibros, blogs y foros de lectura) y escribe un texto propio, sin firma, que ayude a alguien a decidir si es su libro.\n\nLIBRO\n- Título: {titulo}\n- Autor: {autores}\n- Editorial y edición: {editorial}, {paginas} páginas\n- Sinopsis de la editorial (solo para no contradecirla; NO copies ninguna frase suya):\n{sinopsis}\n\nREGLAS\n1. Resume y parafrasea lo que repiten muchos lectores. Nada de citas literales de reseñas ni de la sinopsis (ni 6 palabras seguidas iguales), nada de nombres de reseñadores ni «un lector dice».\n2. Solo en positivo: qué valoran los lectores. Sin pegas, sin «pero», sin «divide opiniones», sin comparar a la baja.\n3. Sin destripar: nada del final, de giros ni de quién es culpable; como mucho, la premisa de la sinopsis.\n4. Sin primera persona, sin firma, sin «reseña de», sin estrellas ni número de valoraciones.\n5. Nada de fechas ni datos de una edición concreta (año de publicación, precio): ya están en la ficha.\n6. Concreto y propio de ESTE libro (lugar, época, personajes, tema, tipo de lector). Prohibidas las frases comodín: «imprescindible», «obra maestra», «desde la primera página», «no te dejará indiferente», «de principio a fin», «te atrapará», «una joya».\n7. Palabras clave naturales (título, autor, género, tema), sin repetirlas de más.\n8. Longitud: de_que_va + para_quien + que_destacan juntos entre 140 y 230 palabras. Cada respuesta frecuente, menos de 60 palabras.\n9. Libros afines: 2 o 3 libros reales de otros autores (o del mismo, si es su serie), con el porqué en una frase.\n\nResponde SOLO con este JSON, sin texto alrededor:\n{{\"fuentes_consultadas\": [{{\"plataforma\": \"\", \"url\": \"\"}}],\n \"temas_lectores\": [\"4 a 6 temas que repiten los lectores, parafraseados\"],\n \"de_que_va\": \"\", \"para_quien\": \"\", \"que_destacan\": \"\",\n \"con_que_casa\": [{{\"titulo\": \"\", \"autor\": \"\", \"por_que\": \"\"}}],\n \"preguntas\": [{{\"pregunta\": \"\", \"respuesta\": \"\"}}],\n \"palabras_clave\": [\"\"]}}\n",
+ "prompt_repregunta": "El texto no cumple estas reglas:\n{fallos}\nCorrígelo y devuelve SOLO el JSON completo con el mismo formato.",
+ "contrato": {
+  "umbral_similitud_anonimizada": 0.8,
+  "objetivo_similitud": 0.3,
+  "ventana_literal_palabras": 6,
+  "cuerpo_palabras": [
+   120,
+   260
+  ],
+  "respuesta_max_palabras": 70,
+  "cita_max_palabras": 8,
+  "negativos": [
+   "aburrid",
+   "\\blent[oa]s?\\b",
+   "decepci",
+   "defraud",
+   "\\bfloj[oa]",
+   "pesad[oa]",
+   "predecible",
+   "\\bmal[oa]s?\\b",
+   "\\bpeor",
+   "se hace larg",
+   "relleno",
+   "no recomiend",
+   "no convence",
+   "mediocre",
+   "repetitiv",
+   "confus",
+   "sobrevalorad",
+   "irregular",
+   "\\bflaquea",
+   "tedios",
+   "insufrible",
+   "divide opiniones",
+   "no apto para todos"
+  ],
+  "firma": [
+   "reseña de",
+   "\\bleído en\\b",
+   "\\bhe leído\\b",
+   "\\bme (ha|han|gust|encant|parec)",
+   "\\bnos (ha|han)\\b",
+   "\\b(un|una|algún|alguna) (lector|lectora|reseñador|reseñadora|usuario|usuaria)\\b",
+   "\\bsegún [A-ZÁÉÍÓÚ][a-z]",
+   "\\bDavid Porto\\b",
+   "\\bescribe (un|una)\\b",
+   "\\bcomenta (un|una)\\b"
+  ],
+  "valoracion": [
+   "estrellas?",
+   "\\b\\d[.,]\\d\\s*(de|sobre)\\s*5\\b",
+   "\\bvaloraciones\\b",
+   "\\bcalificaciones\\b",
+   "\\bopiniones en amazon\\b"
+  ],
+  "comodin": [
+   "no (te )?dejará indiferente",
+   "desde la primera página",
+   "imprescindible",
+   "obra maestra",
+   "una joya",
+   "no podrás soltar",
+   "engancha desde",
+   "de principio a fin",
+   "lectura obligada",
+   "para todos los públicos",
+   "te atrapará",
+   "una montaña rusa",
+   "no te lo puedes perder",
+   "apto para cualquier lector"
+  ],
+  "spoiler_aviso": [
+   "\\bdesenlace\\b",
+   "\\bel final\\b",
+   "\\bal final\\b",
+   "\\bmuere\\b",
+   "\\bresulta ser\\b",
+   "\\bgiro final\\b",
+   "\\bculpable es\\b",
+   "\\basesin[oa] es\\b"
+  ]
+ },
+ "pares_mas_parecidos": [
+  {
+   "similitud": 0.021,
+   "a": "isbn-9788408331650",
+   "b": "isbn-9788413148335"
+  },
+  {
+   "similitud": 0.018,
+   "a": "isbn-9788466390729",
+   "b": "isbn-9788408331650"
+  },
+  {
+   "similitud": 0.014,
+   "a": "isbn-9788466390729",
+   "b": "isbn-9788413149745"
+  },
+  {
+   "similitud": 0.014,
+   "a": "isbn-9788413148335",
+   "b": "isbn-9791387871024"
+  },
+  {
+   "similitud": 0.011,
+   "a": "isbn-9788408331650",
+   "b": "isbn-9788413149745"
+  }
+ ],
+ "libros": [
+  {
+   "id": "isbn-9788466390729",
+   "slug": "la-asistenta-9788466390729",
+   "titulo": "La asistenta",
+   "autores": [
+    "Freida McFadden"
+   ],
+   "editorial": "Penguin Bolsillo",
+   "senal_seleccion": {
+    "numero_valoraciones_amazon": 28171,
+    "puntuacion_amazon": 4.3,
+    "fecha": "2026-11-13"
+   },
+   "prompt_variables": {
+    "titulo": "La asistenta",
+    "autores": "Freida McFadden",
+    "editorial": "Penguin Bolsillo",
+    "paginas": 344
+   },
+   "fuentes_consultadas": [
+    {
+     "plataforma": "Penguin Libros — opiniones de lectores, 2023-2025; consulta: 23/12/2026",
+     "url": "https://www.penguinlibros.com/es/novela-negra-misterio-y-thriller/330291-libro-la-asistenta-9788491294283"
+    },
+    {
+     "plataforma": "Casa del Libro — opiniones de lectores; consulta: 23/12/2026",
+     "url": "https://www.casadellibro.com/audiolibro-la-asistenta-castellano-audiolibro/9788491298656/17006141"
+    },
+    {
+     "plataforma": "Casa del Libro — opiniones de lectores de la edición digital; consulta: 23/12/2026",
+     "url": "https://www.casadellibro.com/ebook-la-asistenta-ebook/9788491298359/14085087"
+    },
+    {
+     "plataforma": "Fnac — opiniones de lectores, 2025-2026; consulta: 23/12/2026",
+     "url": "https://www.fnac.es/a10313711/Carlos-Abreu-Fetter-La-Asistenta"
+    },
+    {
+     "plataforma": "ALMA — 14/06/2026",
+     "url": "https://alma.yweb.es/la-asistenta/"
+    }
+   ],
+   "temas_lectores": [
+    "Capítulos breves que favorecen una lectura rápida y continuada.",
+    "Incertidumbre sobre las verdaderas intenciones de los personajes.",
+    "Atmósfera opresiva dentro de una residencia aparentemente idílica.",
+    "Narración sencilla, fluida y accesible.",
+    "Tensión creciente a partir de situaciones domésticas cotidianas.",
+    "Interés por continuar las aventuras de Millie en las siguientes entregas."
+   ],
+   "texto": {
+    "de_que_va": "Millie necesita reconstruir su vida y acepta un empleo como asistenta interna en la lujosa residencia de los Winchester. Allí descubre una convivencia marcada por las exigencias de Nina, el comportamiento desconcertante de la familia y una inquietante falta de intimidad. Freida McFadden convierte las diferencias sociales, la dependencia económica y los secretos personales en los motores de un thriller psicológico donde las apariencias condicionan cada relación.",
+    "para_quien": "Especialmente indicado para lectores adultos que disfrutan del suspense doméstico, las relaciones de poder y los misterios desarrollados en espacios cerrados. Su estructura de capítulos breves y su lenguaje accesible también encajan con quienes desean recuperar el hábito lector, buscan una novela para un viaje o prefieren historias que puedan terminar durante un fin de semana.",
+    "que_destacan": "Entre las opiniones de los lectores sobresale la facilidad con la que McFadden transforma una tarea doméstica o una conversación aparentemente inocente en un motivo de sospecha. Se aprecia la cercanía a los pensamientos de Millie, la sensación de encierro que transmite la vivienda y la incertidumbre que rodea a sus habitantes. También se valora la dosificación de las pistas, el ritmo narrativo y la curiosidad constante por descubrir qué esconden los Winchester.",
+    "con_que_casa": [
+     {
+      "titulo": "La pareja de al lado",
+      "autor": "Shari Lapena",
+      "por_que": "Comparte el suspense doméstico y la exploración de los secretos ocultos tras una imagen familiar respetable."
+     },
+     {
+      "titulo": "La paciente silenciosa",
+      "autor": "Alex Michaelides",
+      "por_que": "Resulta afín por la manipulación psicológica, la información dosificada y las sospechas que despiertan sus personajes."
+     },
+     {
+      "titulo": "Detrás de la puerta",
+      "autor": "B. A. Paris",
+      "por_que": "Explora el control dentro del hogar y la distancia entre la felicidad matrimonial que se exhibe y la realidad privada."
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿La asistenta es una novela independiente o pertenece a una saga?",
+      "respuesta": "Es la primera entrega de la serie protagonizada por Millie. Su historia principal puede leerse de manera independiente y constituye el punto de partida recomendado para conocer al personaje."
+     },
+     {
+      "pregunta": "¿En qué orden se leen los libros de La asistenta?",
+      "respuesta": "El orden cronológico es La asistenta, El secreto de la asistenta, La boda de la asistenta —relato breve complementario— y La asistenta te vigila."
+     },
+     {
+      "pregunta": "¿La asistenta es un libro de terror?",
+      "respuesta": "Pertenece al thriller psicológico y al suspense doméstico. La inquietud nace de la manipulación, los secretos, la convivencia y las relaciones de poder entre los personajes."
+     },
+     {
+      "pregunta": "¿La asistenta es fácil de leer?",
+      "respuesta": "Sí. Los capítulos breves, el vocabulario accesible y una narración centrada en los acontecimientos favorecen una lectura fluida, incluso para quienes no frecuentan el género."
+     }
+    ],
+    "palabras_clave": [
+     "La asistenta",
+     "Freida McFadden",
+     "thriller psicológico",
+     "suspense doméstico",
+     "secretos familiares",
+     "manipulación psicológica",
+     "orden de lectura La asistenta",
+     "libros parecidos a La asistenta"
+    ]
+   },
+   "contrato": {
+    "ok": true,
+    "fallos": [],
+    "avisos": [],
+    "similitud_max_anonimizada": 0.018,
+    "palabras_cuerpo": 196
+   },
+   "gpt": {
+    "modo": "instant",
+    "chat": "https://chatgpt.com/c/6b2bb933-b758-83eb-b438-1f9ba4f6bca3",
+    "rondas": 2
+   },
+   "revision_humana": "pendiente"
+  },
+  {
+   "id": "isbn-9788408331650",
+   "slug": "el-silencio-de-la-ciudad-blanca-trilogia-de-la-ciudad-blanca-1-edicion-limi-9788408331650",
+   "titulo": "El silencio de la ciudad blanca (Trilogía de la ciudad blanca, 1): Edición limitada a precio especial (Colección Especial)",
+   "autores": [
+    "Eva García Sáenz de Urturi"
+   ],
+   "editorial": "Booket",
+   "senal_seleccion": {
+    "numero_valoraciones_amazon": 19324,
+    "puntuacion_amazon": 4.4,
+    "fecha": "2026-11-14"
+   },
+   "prompt_variables": {
+    "titulo": "El silencio de la ciudad blanca",
+    "autores": "Eva García Sáenz de Urturi",
+    "editorial": "Booket",
+    "paginas": 480
+   },
+   "fuentes_consultadas": [
+    {
+     "plataforma": "Lecturalia (consulta: 23/12/2026)",
+     "url": "https://www.lecturalia.com/libro/96721/el-silencio-de-la-ciudad-blanca"
+    },
+    {
+     "plataforma": "Casa del Libro (consulta: 23/12/2026)",
+     "url": "https://www.casadellibro.com/opiniones-libro/el-silencio-de-la-ciudad-blanca-trilogia-de-la-ciudad-blanca-1/9788408154167/2933371"
+    },
+    {
+     "plataforma": "Fnac (consulta: 23/12/2026)",
+     "url": "https://www.fnac.es/El-silencio-de-la-ciudad-blanca/a1206491/avis"
+    },
+    {
+     "plataforma": "Quelibroleo (consulta: 23/12/2026)",
+     "url": "https://quelibroleo.com/el-silencio-de-la-ciudad-blanca-trilogia-de-la-ciudad-blanca-1"
+    },
+    {
+     "plataforma": "Planeta de Libros (comentarios de lectores, consulta: 23/12/2026)",
+     "url": "https://www.planetadelibros.com/libro-el-silencio-de-la-ciudad-blanca/211749"
+    },
+    {
+     "plataforma": "Life is a Book (mayo de 2019)",
+     "url": "https://www.resibooks.com/2019/05/resena-el-silencio-de-la-ciudad-blanca.html?m=1"
+    },
+    {
+     "plataforma": "Manu's Books (noviembre de 2019)",
+     "url": "https://www.manusbooks.com/2019/11/el-silencio-de-la-ciudad-blanca/"
+    }
+   ],
+   "temas_lectores": [
+    "La recreación de Vitoria-Gasteiz y el protagonismo de su patrimonio histórico.",
+    "El ritmo ágil y la curiosidad que despiertan las sucesivas pistas.",
+    "La integración de las tradiciones alavesas y la arqueología en la investigación policial.",
+    "La dimensión emocional de Kraken y el desarrollo de los personajes.",
+    "La conexión entre acontecimientos separados por varias décadas.",
+    "La posibilidad de elaborar hipótesis propias durante la investigación."
+   ],
+   "texto": {
+    "de_que_va": "Eva García Sáenz de Urturi convierte el casco histórico de Vitoria-Gasteiz en el escenario de una investigación criminal vinculada a unos asesinatos ocurridos veinte años atrás. Unai López de Ayala, conocido como Kraken, debe interpretar las claves de unos crímenes rituales mientras afronta sus propias heridas emocionales. La investigación entrelaza antiguas creencias alavesas, vínculos familiares y episodios del pasado que adquieren un nuevo significado.",
+    "para_quien": "Encaja especialmente con aficionados a la novela negra española que disfrutan formulando teorías, examinando pistas y sospechando de distintos personajes. También resulta atractiva para quienes buscan suspense con una identidad geográfica reconocible, referencias culturales y protagonistas cuya vida privada tiene peso dentro de la investigación. Su lectura fluida favorece las sesiones largas.",
+    "que_destacan": "Entre las opiniones de los lectores sobresale la ambientación de Vitoria, cuyos monumentos y calles forman parte activa del misterio. Se aprecia la naturalidad con la que las referencias históricas y mitológicas acompañan la acción policial. Otros aspectos recurrentes son la construcción psicológica de los personajes, la tensión creciente y la habilidad narrativa para relacionar sucesos de distintas épocas. Los capítulos favorecen una lectura rápida, mientras las nuevas pistas invitan a reconsiderar las hipótesis anteriores. También se valora el interés que despierta Kraken como protagonista de futuras investigaciones.",
+    "con_que_casa": [
+     {
+      "titulo": "El guardián invisible",
+      "autor": "Dolores Redondo",
+      "por_que": "Combina una investigación criminal en el norte peninsular con tradiciones locales, mitología y conflictos familiares."
+     },
+     {
+      "titulo": "La novia gitana",
+      "autor": "Carmen Mola",
+      "por_que": "Comparte el suspense policial, los crímenes de carácter ritual y una investigación que exige revisar acontecimientos anteriores."
+     },
+     {
+      "titulo": "Los ritos del agua",
+      "autor": "Eva García Sáenz de Urturi",
+      "por_que": "Continúa las investigaciones de Kraken y profundiza en la relación entre las antiguas creencias y los delitos contemporáneos."
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Es necesario leer algún libro antes?",
+      "respuesta": "No. Es la primera entrega de la trilogía protagonizada por Kraken y constituye el punto de partida adecuado para conocer al investigador."
+     },
+     {
+      "pregunta": "¿En qué orden se leen las novelas de la trilogía?",
+      "respuesta": "La lectura comienza con esta novela. La segunda entrega es «Los ritos del agua» y la tercera, «Los señores del tiempo»."
+     },
+     {
+      "pregunta": "¿Tiene elementos sobrenaturales?",
+      "respuesta": "Pertenece al género policial. Las leyendas, las creencias populares y las referencias arqueológicas aportan contexto cultural y forman parte del misterio."
+     },
+     {
+      "pregunta": "¿Es una novela de lectura ágil?",
+      "respuesta": "La fluidez narrativa, la distribución de las pistas y la tensión progresiva figuran entre los aspectos más apreciados por los lectores consultados."
+     }
+    ],
+    "palabras_clave": [
+     "El silencio de la ciudad blanca",
+     "Eva García Sáenz de Urturi",
+     "novela negra española",
+     "thriller policial",
+     "Vitoria-Gasteiz",
+     "mitología vasca",
+     "serie Kraken",
+     "crímenes rituales"
+    ]
+   },
+   "contrato": {
+    "ok": true,
+    "fallos": [],
+    "avisos": [],
+    "similitud_max_anonimizada": 0.021,
+    "palabras_cuerpo": 205
+   },
+   "gpt": {
+    "modo": "instant",
+    "chat": "https://chatgpt.com/c/6b2bbccb-3e04-83eb-82c8-bfd03bfd6e52",
+    "rondas": 1
+   },
+   "revision_humana": "pendiente"
+  },
+  {
+   "id": "isbn-9788413148335",
+   "slug": "roma-soy-yo-serie-julio-cesar-1-la-verdadera-historia-de-julio-cesar-best-s-9788413148335",
+   "titulo": "Roma soy yo (Serie Julio César 1): La verdadera historia de Julio César (Best Seller | Ficción)",
+   "autores": [
+    "Santiago Posteguillo"
+   ],
+   "editorial": "Penguin Bolsillo",
+   "senal_seleccion": {
+    "numero_valoraciones_amazon": 13144,
+    "puntuacion_amazon": 4.5,
+    "fecha": "2026-11-14"
+   },
+   "prompt_variables": {
+    "titulo": "Roma soy yo",
+    "autores": "Santiago Posteguillo",
+    "editorial": "Penguin Bolsillo",
+    "paginas": 752
+   },
+   "fuentes_consultadas": [
+    {
+     "plataforma": "Goodreads (consultado el 23/12/2026)",
+     "url": "https://www.goodreads.com/es/book/show/60278323-roma-soy-yo"
+    },
+    {
+     "plataforma": "Casa del Libro (consultado el 23/12/2026)",
+     "url": "https://www.casadellibro.com/opiniones-libro/roma-soy-yo-serie-julio-cesar-1/9788466671781/12782477"
+    },
+    {
+     "plataforma": "El Búho entre libros (04/08/2022)",
+     "url": "https://www.elbuhoentrelibros.com/2022/08/roma-soy-yo-santiago-posteguillo.html"
+    },
+    {
+     "plataforma": "Everand (consultado el 23/12/2026)",
+     "url": "https://es.everand.com/book/832142112/Roma-soy-yo-Trilogia-del-Ascenso-1-La-verdadera-historia-de-Julio-Cesar"
+    }
+   ],
+   "temas_lectores": [
+    "Reconstrucción histórica detallada y accesible de la República romana",
+    "Descubrimiento de la faceta familiar y humana del joven César",
+    "Alternancia dinámica entre el proceso judicial y los recuerdos del protagonista",
+    "Tensión de los enfrentamientos militares y las intervenciones judiciales",
+    "Comprensión de las rivalidades políticas y sociales de Roma",
+    "Fluidez narrativa que favorece la lectura de una novela extensa"
+   ],
+   "texto": {
+    "de_que_va": "Roma soy yo reconstruye los años de formación de Julio César a partir de su intervención en el proceso judicial contra Dolabela, en el 77 a. C. Santiago Posteguillo alterna las sesiones del tribunal con episodios de la infancia y juventud del protagonista. Las rivalidades entre Mario y Sila, la influencia de su madre Aurelia y su relación con Cornelia permiten comprender el entorno familiar y político en el que se forjó su carácter.",
+    "para_quien": "Encaja especialmente con aficionados a la novela histórica, la civilización romana y las biografías noveladas de grandes figuras políticas. También resulta atractiva para quienes disfrutan de las intrigas senatoriales, los enfrentamientos militares y los dramas judiciales. Su estructura facilita el acercamiento a la historia antigua a lectores que desean descubrirla mediante personajes y conflictos concretos.",
+    "que_destacan": "Entre las opiniones de los lectores sobresale la capacidad de Posteguillo para convertir los acontecimientos históricos en escenas llenas de tensión. Se aprecia especialmente la fuerza de los discursos judiciales, la claridad con la que presenta las estrategias militares y el retrato cercano de César durante su juventud. Los saltos temporales aportan dinamismo y permiten entender sus motivaciones. También se valora la documentación histórica y la naturalidad con la que se integra en una narración de considerable extensión.",
+    "con_que_casa": [
+     {
+      "titulo": "Maldita Roma",
+      "autor": "Santiago Posteguillo",
+      "por_que": "Continúa la trayectoria de Julio César y profundiza en su ascenso político y militar dentro de la República."
+     },
+     {
+      "titulo": "El primer hombre de Roma",
+      "autor": "Colleen McCullough",
+      "por_que": "Explora las luchas por el poder entre Mario y Sila, fundamentales para comprender el contexto en el que creció César."
+     },
+     {
+      "titulo": "Imperium",
+      "autor": "Robert Harris",
+      "por_que": "Comparte el interés por la oratoria, las estrategias políticas y los mecanismos del poder republicano a través de la figura de Cicerón."
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Roma soy yo es el primer libro de una saga?",
+      "respuesta": "Sí. Inicia la serie de Santiago Posteguillo dedicada a Julio César. La siguiente entrega es Maldita Roma."
+     },
+     {
+      "pregunta": "¿Es necesario conocer la historia de Roma antes de leerlo?",
+      "respuesta": "No. La narración contextualiza las instituciones republicanas, las rivalidades políticas y los principales personajes históricos conforme avanza la acción."
+     },
+     {
+      "pregunta": "¿Roma soy yo está basado en hechos reales?",
+      "respuesta": "Sí. Parte de acontecimientos y personajes históricos documentados e incorpora recreaciones novelescas para desarrollar los aspectos menos conocidos de la juventud de César."
+     },
+     {
+      "pregunta": "¿Tiene más peso la política o las batallas?",
+      "respuesta": "Combina ambas vertientes con una importante trama judicial. Los discursos, las rivalidades senatoriales y las campañas militares contribuyen a explicar la formación política del protagonista."
+     }
+    ],
+    "palabras_clave": [
+     "Roma soy yo",
+     "Santiago Posteguillo",
+     "novela histórica romana",
+     "Julio César",
+     "República romana",
+     "intriga política",
+     "Antigua Roma"
+    ]
+   },
+   "contrato": {
+    "ok": true,
+    "fallos": [],
+    "avisos": [],
+    "similitud_max_anonimizada": 0.021,
+    "palabras_cuerpo": 207
+   },
+   "gpt": {
+    "modo": "instant",
+    "chat": "https://chatgpt.com/c/6b2bbd39-3058-83eb-97bf-cdc426ccb7f4",
+    "rondas": 1
+   },
+   "revision_humana": "pendiente"
+  },
+  {
+   "id": "isbn-9788413149745",
+   "slug": "todo-vuelve-todo-arde-2-best-seller-ficcion-9788413149745",
+   "titulo": "Todo vuelve (Todo arde 2) (Best Seller | Ficción)",
+   "autores": [
+    "Juan Gómez-Jurado"
+   ],
+   "editorial": "Penguin Bolsillo",
+   "senal_seleccion": {
+    "numero_valoraciones_amazon": 12592,
+    "puntuacion_amazon": 4.4,
+    "fecha": "2026-11-12"
+   },
+   "prompt_variables": {
+    "titulo": "Todo vuelve",
+    "autores": "Juan Gómez-Jurado",
+    "editorial": "Penguin Bolsillo",
+    "paginas": 608
+   },
+   "fuentes_consultadas": [
+    {
+     "plataforma": "Goodreads (consulta: 23/12/2026)",
+     "url": "https://www.goodreads.com/es/book/show/181111705-todo-vuelve"
+    },
+    {
+     "plataforma": "Casa del Libro (consulta: 23/12/2026)",
+     "url": "https://www.casadellibro.com/libro-todo-vuelve-todo-arde-2/9788410381117/16436537"
+    },
+    {
+     "plataforma": "Lecturalia (consulta: 23/12/2026)",
+     "url": "https://www.lecturalia.com/libro/110708/todo-vuelve"
+    },
+    {
+     "plataforma": "De lector a lector (consulta: 23/12/2026)",
+     "url": "https://www.delectoralector.com/todo-vuelve-juan-gomez-jurado/"
+    },
+    {
+     "plataforma": "Rachel Ripley (consulta: 23/12/2026)",
+     "url": "https://rachelripley.com/todo-vuelve/"
+    },
+    {
+     "plataforma": "The StoryGraph (consulta: 23/12/2026)",
+     "url": "https://app.thestorygraph.com/book_reviews/623dd040-932e-4957-8fe5-7bffe8629756?sort=highest_rated"
+    }
+   ],
+   "temas_lectores": [
+    "Agilidad narrativa favorecida por capítulos breves y diálogos dinámicos.",
+    "Carisma y evolución personal de las tres protagonistas.",
+    "Amistad, lealtad y protección de la familia.",
+    "Contraste entre situaciones peligrosas y momentos de humor.",
+    "Conexiones narrativas con otras novelas del universo Reina Roja.",
+    "Ingenio de los personajes para afrontar situaciones extremas."
+   ],
+   "texto": {
+    "de_que_va": "Aura Reyes afronta desde prisión una amenaza que pone en peligro su supervivencia y la posibilidad de reencontrarse con sus hijas. Juan Gómez-Jurado recupera a la antigua financiera, a la exlegionaria Mari Paz y a la especialista informática Sere en una historia donde la inteligencia, la resistencia y la confianza mutua resultan decisivas. Esta segunda entrega de la trilogía Todo arde combina suspense criminal, estrategias desesperadas y vínculos familiares.",
+    "para_quien": "Encaja con lectores adultos que disfrutan del thriller español de acción, las operaciones arriesgadas y los personajes capaces de improvisar bajo presión. Resulta especialmente atractivo para quienes conocen las aventuras anteriores de Aura y sus compañeras, así como para seguidores del universo Reina Roja interesados en descubrir nuevas conexiones entre sus historias.",
+    "que_destacan": "Entre las opiniones de los lectores sobresale el afecto por Mari Paz, cuya valentía y sensibilidad aportan profundidad emocional a la aventura. También se aprecia la personalidad irreverente de Sere y la determinación maternal de Aura. Los capítulos breves, las conversaciones cargadas de personalidad y la alternancia entre peligro y humor favorecen una lectura fluida. Otro aspecto celebrado es la complicidad entre las protagonistas, que convierte su amistad en uno de los principales motores de la narración.",
+    "con_que_casa": [
+     {
+      "titulo": "Todo arde",
+      "autor": "Juan Gómez-Jurado",
+      "por_que": "Presenta el origen de la alianza entre Aura, Mari Paz y Sere y establece los conflictos que continúa esta novela."
+     },
+     {
+      "titulo": "Todo muere",
+      "autor": "Juan Gómez-Jurado",
+      "por_que": "Completa la trilogía y permite continuar la trayectoria de sus protagonistas dentro del mismo entramado criminal."
+     },
+     {
+      "titulo": "Reina Roja",
+      "autor": "Juan Gómez-Jurado",
+      "por_que": "Comparte el suspense de ritmo acelerado, los personajes de inteligencia excepcional y un universo narrativo interconectado."
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿En qué orden se debe leer la trilogía Todo arde?",
+      "respuesta": "El orden es Todo arde, Todo vuelve y Todo muere. Conviene respetarlo para comprender las relaciones entre los personajes y la evolución de sus conflictos."
+     },
+     {
+      "pregunta": "¿Qué género literario es Todo vuelve?",
+      "respuesta": "Es un thriller criminal contemporáneo que combina suspense, acción, humor y relaciones personales, con especial importancia de la amistad y la protección familiar."
+     },
+     {
+      "pregunta": "¿Tiene relación Todo vuelve con Reina Roja?",
+      "respuesta": "Sí. Ambas novelas pertenecen al mismo universo narrativo de Juan Gómez-Jurado y contienen referencias y conexiones que enriquecen la experiencia de quienes conocen sus otras obras."
+     },
+     {
+      "pregunta": "¿Es Todo vuelve una novela de lectura ágil?",
+      "respuesta": "Los lectores destacan su estructura de capítulos breves, la abundancia de diálogos y la sucesión de situaciones de tensión, características que facilitan avanzar con rapidez."
+     }
+    ],
+    "palabras_clave": [
+     "Todo vuelve",
+     "Juan Gómez-Jurado",
+     "thriller español",
+     "trilogía Todo arde",
+     "Aura Reyes",
+     "universo Reina Roja",
+     "suspense criminal",
+     "amistad y supervivencia"
+    ]
+   },
+   "contrato": {
+    "ok": true,
+    "fallos": [],
+    "avisos": [
+     "posible destripe, revisar: muere"
+    ],
+    "similitud_max_anonimizada": 0.014,
+    "palabras_cuerpo": 199
+   },
+   "gpt": {
+    "modo": "instant",
+    "chat": "https://chatgpt.com/c/6b2bbdb5-9464-83eb-9376-236b7db8ca97",
+    "rondas": 1
+   },
+   "revision_humana": "pendiente"
+  },
+  {
+   "id": "isbn-9788411082778",
+   "slug": "este-dolor-no-es-mio-identifica-y-resuelve-los-traumas-familiares-heredados-9788411082778",
+   "titulo": "Este dolor no es mío: Identifica y resuelve los traumas familiares heredados, Nueva edición ampliada y actualizada. (Psicoemoción)",
+   "autores": [
+    "Mark Wolynn"
+   ],
+   "editorial": "Gaia Ediciones",
+   "senal_seleccion": {
+    "numero_valoraciones_amazon": 11930,
+    "puntuacion_amazon": 4.6,
+    "fecha": "2026-11-11"
+   },
+   "prompt_variables": {
+    "titulo": "Este dolor no es mío",
+    "autores": "Mark Wolynn",
+    "editorial": "Gaia Ediciones",
+    "paginas": 352
+   },
+   "fuentes_consultadas": [
+    {
+     "plataforma": "Goodreads — opiniones consultadas el 23/12/2026",
+     "url": "https://www.goodreads.com/es/book/show/41444491-este-dolor-no-es-m-o"
+    },
+    {
+     "plataforma": "Casa del Libro — opiniones consultadas el 23/12/2026",
+     "url": "https://www.casadellibro.com/opiniones-libro/este-dolor-no-es-mio/9788484456810/5969570"
+    },
+    {
+     "plataforma": "Casa del Libro — información editorial consultada el 23/12/2026",
+     "url": "https://www.casadellibro.com/libro-este-dolor-no-es-mio/9788411082778/18750647"
+    }
+   ],
+   "temas_lectores": [
+    "Reconocimiento de patrones emocionales que se repiten entre generaciones",
+    "Ejercicios prácticos que favorecen la introspección",
+    "Comprensión de los vínculos familiares desde otra perspectiva",
+    "Exploración de la relación entre el pasado familiar y las emociones presentes",
+    "Explicaciones accesibles acompañadas de casos ilustrativos",
+    "Reflexión sobre la culpa y las cargas emocionales"
+   ],
+   "texto": {
+    "de_que_va": "Este dolor no es mío explora la posible influencia de las experiencias traumáticas de generaciones anteriores sobre el bienestar emocional de sus descendientes. Mark Wolynn propone examinar la biografía familiar, las expresiones que acompañan al malestar y los comportamientos recurrentes para descubrir conexiones que podrían haber pasado inadvertidas. El libro combina referencias a la epigenética, experiencias de su práctica profesional y actividades de autoexploración.",
+    "para_quien": "Encaja con personas interesadas en el autoconocimiento, la psicología divulgativa y las relaciones entre generaciones. Resulta especialmente atractivo para quienes desean examinar sus vínculos familiares, reflexionar sobre determinados temores o comprender mejor sus respuestas emocionales. También puede interesar a lectores que están descubriendo el enfoque transgeneracional y prefieren una lectura participativa, con espacio para detenerse, escribir y revisar su propia historia.",
+    "que_destacan": "Entre las opiniones favorables sobresale la capacidad del libro para suscitar preguntas sobre acontecimientos familiares que habían recibido poca atención. Se aprecia la sencillez de las explicaciones, el uso de situaciones concretas y la incorporación de ejercicios que convierten la lectura en una experiencia personal. Otro aspecto valorado es la perspectiva que ofrece para reconsiderar sentimientos de culpa y observar determinados conflictos familiares con mayor comprensión.",
+    "con_que_casa": [
+     {
+      "titulo": "El cuerpo lleva la cuenta",
+      "autor": "Bessel van der Kolk",
+      "por_que": "Amplía la exploración del trauma mediante el estudio de sus repercusiones psicológicas y corporales."
+     },
+     {
+      "titulo": "El drama del niño dotado",
+      "autor": "Alice Miller",
+      "por_que": "Profundiza en la influencia de las experiencias infantiles y las expectativas familiares sobre la identidad adulta."
+     },
+     {
+      "titulo": "¡Ay, mis ancestros!",
+      "autor": "Anne Ancelin Schützenberger",
+      "por_que": "Comparte el interés por la historia genealógica y la interpretación de las recurrencias familiares desde una perspectiva transgeneracional."
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué tipo de libro es Este dolor no es mío?",
+      "respuesta": "Es una obra de divulgación psicológica y desarrollo personal centrada en el enfoque transgeneracional del trauma y la exploración de los antecedentes familiares."
+     },
+     {
+      "pregunta": "¿Incluye ejercicios prácticos?",
+      "respuesta": "Sí. Incorpora preguntas y actividades de introspección destinadas a examinar el lenguaje personal, los vínculos afectivos y los patrones de comportamiento."
+     },
+     {
+      "pregunta": "¿Es necesario tener conocimientos de psicología para leerlo?",
+      "respuesta": "No. Está dirigido al público general y desarrolla sus conceptos mediante explicaciones accesibles, ejemplos y casos procedentes de la experiencia profesional del autor."
+     },
+     {
+      "pregunta": "¿Qué papel tiene la historia familiar en el libro?",
+      "respuesta": "Wolynn propone investigar acontecimientos significativos de generaciones anteriores y reflexionar sobre su posible relación con las preocupaciones, los temores y las conductas actuales."
+     }
+    ],
+    "palabras_clave": [
+     "Este dolor no es mío",
+     "Mark Wolynn",
+     "trauma transgeneracional",
+     "patrones familiares",
+     "autoconocimiento",
+     "psicología divulgativa",
+     "memoria familiar",
+     "ejercicios de introspección"
+    ]
+   },
+   "contrato": {
+    "ok": true,
+    "fallos": [],
+    "avisos": [],
+    "similitud_max_anonimizada": 0.006,
+    "palabras_cuerpo": 191
+   },
+   "gpt": {
+    "modo": "instant",
+    "chat": "https://chatgpt.com/c/6b2bbe31-3a00-83eb-aeb8-17f9b76900fe",
+    "rondas": 2
+   },
+   "revision_humana": "pendiente"
+  },
+  {
+   "id": "isbn-9788466393041",
+   "slug": "el-infinito-en-un-junco-edicion-limitada-cantos-tintados-la-invencion-de-lo-9788466393041",
+   "titulo": "El infinito en un junco (edición limitada · cantos tintados): La invención de los libros en el mundo antiguo (Campaña | Edición con cantos tintados)",
+   "autores": [
+    "Irene Vallejo"
+   ],
+   "editorial": "Penguin Bolsillo",
+   "senal_seleccion": {
+    "numero_valoraciones_amazon": 10398,
+    "puntuacion_amazon": 4.5,
+    "fecha": "2026-11-14"
+   },
+   "prompt_variables": {
+    "titulo": "El infinito en un junco",
+    "autores": "Irene Vallejo",
+    "editorial": "Penguin Bolsillo",
+    "paginas": 600
+   },
+   "fuentes_consultadas": [
+    {
+     "plataforma": "Casa del Libro — edición de bolsillo, consultada el 23/12/2026",
+     "url": "https://www.casadellibro.com/opiniones-libro/el-infinito-en-un-junco/9788466358293/12884476"
+    },
+    {
+     "plataforma": "Casa del Libro — edición limitada, consultada el 23/12/2026",
+     "url": "https://www.casadellibro.com/opiniones-libro/el-infinito-en-un-junco-edicion-limitada-firmada/9788466380546/16642825"
+    },
+    {
+     "plataforma": "Casa del Libro — edición ilustrada, consultada el 23/12/2026",
+     "url": "https://www.casadellibro.com/opiniones-libro/el-infinito-en-un-junco-la-invencion-de-los-libros-en-el-mundo-antiguo/9788418436208/11791465"
+    },
+    {
+     "plataforma": "Goodreads — consultada el 23/12/2026",
+     "url": "https://www.goodreads.com/book/show/51554723-el-infinito-en-un-junco-la-invenci-n-de-los-libros-en-el-mundo-antiguo"
+    },
+    {
+     "plataforma": "Reddit — comunidad r/libros, debate iniciado el 29/01/2025",
+     "url": "https://www.reddit.com/r/libros/comments/1icxeeg/opiniones_sobre_el_infinito_en_un_junco/"
+    }
+   ],
+   "temas_lectores": [
+    "La capacidad de transmitir conocimientos históricos mediante una prosa cercana y cuidada",
+    "El descubrimiento de curiosidades sobre las bibliotecas y la evolución de la escritura",
+    "Las conexiones culturales entre la Antigüedad y la sociedad contemporánea",
+    "La emoción que despierta la supervivencia del patrimonio literario",
+    "La abundancia de referencias que invitan a descubrir otras obras",
+    "El disfrute de una lectura pausada que merece revisitarse"
+   ],
+   "texto": {
+    "de_que_va": "El infinito en un junco explora cómo la humanidad aprendió a conservar sus historias y transmitirlas entre generaciones. Irene Vallejo sitúa buena parte de su investigación en las civilizaciones griega y romana, con Alejandría como uno de sus grandes centros culturales. La evolución de los soportes escritos, el nacimiento de las bibliotecas y la conservación de los textos permiten comprender cuánto debe nuestra sociedad a quienes protegieron ese legado.",
+    "para_quien": "Encaja con lectores interesados en la cultura clásica, la literatura, la historia antigua y las humanidades. También resulta atractivo para quienes desean iniciarse en el ensayo mediante una escritura de carácter narrativo. Sus numerosos episodios históricos y referencias culturales favorecen una lectura reposada, especialmente gratificante para quienes disfrutan descubriendo nuevas conexiones entre disciplinas.",
+    "que_destacan": "Entre las opiniones favorables sobresale la habilidad de Vallejo para convertir una investigación erudita en una experiencia literaria. Los lectores aprecian las anécdotas históricas, la naturalidad con que enlaza épocas distantes y la sensibilidad de sus reflexiones personales. También valoran el deseo de investigar otros acontecimientos, recuperar autores clásicos y reconsiderar la importancia de las bibliotecas. Es una lectura que muchos desean retomar para descubrir nuevos matices y recuperar pasajes significativos.",
+    "con_que_casa": [
+     {
+      "titulo": "Una historia de la lectura",
+      "autor": "Alberto Manguel",
+      "por_que": "Explora las transformaciones culturales del acto de leer y su influencia en la experiencia humana."
+     },
+     {
+      "titulo": "La biblioteca de noche",
+      "autor": "Alberto Manguel",
+      "por_que": "Reflexiona sobre las bibliotecas como espacios de conocimiento, memoria e identidad colectiva."
+     },
+     {
+      "titulo": "El giro",
+      "autor": "Stephen Greenblatt",
+      "por_que": "Examina la recuperación de un texto clásico y su influencia en la transformación intelectual de Europa."
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿El infinito en un junco es una novela o un ensayo?",
+      "respuesta": "Es un ensayo de divulgación histórica y literaria que incorpora recursos narrativos, episodios biográficos y reflexiones personales."
+     },
+     {
+      "pregunta": "¿Hace falta conocer la historia de Grecia y Roma para leerlo?",
+      "respuesta": "No. Irene Vallejo contextualiza los acontecimientos y presenta las referencias clásicas mediante explicaciones accesibles para el público general."
+     },
+     {
+      "pregunta": "¿Qué importancia tiene la Biblioteca de Alejandría en el libro?",
+      "respuesta": "Constituye uno de los principales puntos de partida para explorar la recopilación del conocimiento, la circulación de manuscritos y la conservación del patrimonio cultural."
+     },
+     {
+      "pregunta": "¿Es una buena elección para regalar a alguien aficionado a la literatura?",
+      "respuesta": "Sí, especialmente si disfruta de la historia cultural, las bibliotecas, los autores clásicos y las reflexiones sobre el significado de leer."
+     }
+    ],
+    "palabras_clave": [
+     "El infinito en un junco",
+     "Irene Vallejo",
+     "ensayo histórico",
+     "historia del libro",
+     "Biblioteca de Alejandría",
+     "cultura clásica",
+     "historia de la escritura",
+     "divulgación literaria"
+    ]
+   },
+   "contrato": {
+    "ok": true,
+    "fallos": [],
+    "avisos": [],
+    "similitud_max_anonimizada": 0.011,
+    "palabras_cuerpo": 193
+   },
+   "gpt": {
+    "modo": "instant",
+    "chat": "https://chatgpt.com/c/6b2bbe96-2b64-83eb-9c90-fbc50ea982cf",
+    "rondas": 1
+   },
+   "revision_humana": "pendiente"
+  },
+  {
+   "id": "isbn-9791387906375",
+   "slug": "harry-potter-y-la-piedra-filosofal-edicion-serie-9791387906375",
+   "titulo": "Harry Potter y la piedra filosofal: (Edición serie)",
+   "autores": [
+    "J.K. Rowling"
+   ],
+   "editorial": "Salamandra",
+   "senal_seleccion": {
+    "numero_valoraciones_amazon": 10212,
+    "puntuacion_amazon": 4.7,
+    "fecha": "2026-11-12"
+   },
+   "prompt_variables": {
+    "titulo": "Harry Potter y la piedra filosofal",
+    "autores": "J.K. Rowling",
+    "editorial": "Salamandra",
+    "paginas": 288
+   },
+   "fuentes_consultadas": [
+    {
+     "plataforma": "Casa del Libro — consulta: 23/12/2026",
+     "url": "https://www.casadellibro.com/libro-harry-potter-y-la-piedra-filosofal/9788478884452/644736"
+    },
+    {
+     "plataforma": "Goodreads — consulta: 23/12/2026",
+     "url": "https://www.goodreads.com/en/book/show/252172173-harry-potter-y-la-piedra-filosofal"
+    },
+    {
+     "plataforma": "Casa del Libro, edición rústica — consulta: 23/12/2026",
+     "url": "https://www.casadellibro.com/opiniones-libro/harry-potter-y-la-piedra-filosofal-rustica/9788498386318/2428061"
+    },
+    {
+     "plataforma": "Casa del Libro, edición ilustrada — consulta: 23/12/2026",
+     "url": "https://www.casadellibro.com/libro-harry-potter-y-la-piedra-filosofal-edicion-con-ilustraciones/9788419275806/15961415"
+    },
+    {
+     "plataforma": "Casa del Libro, edición especial — consulta: 23/12/2026",
+     "url": "https://www.casadellibro.com/opiniones-libro/harry-potter-y-la-piedra-filosofal-edicion-especial-con-cantos-p-intados-harry-potter-1/9788419868282/16710131"
+    }
+   ],
+   "temas_lectores": [
+    "La fascinación por Hogwarts y las particularidades de su universo mágico.",
+    "La facilidad de lectura y el interés que despierta por la literatura fantástica.",
+    "El cariño hacia los personajes y la importancia de la amistad.",
+    "La nostalgia que acompaña a las relecturas durante la edad adulta.",
+    "El descubrimiento de detalles narrativos ausentes en la adaptación cinematográfica.",
+    "El disfrute de compartir la aventura en familia."
+   ],
+   "texto": {
+    "de_que_va": "Harry crece en un hogar donde apenas encuentra afecto. La aparición de unas cartas y la llegada de Hagrid le permiten descubrir su verdadera naturaleza y acceder a una realidad desconocida. J.K. Rowling transforma la experiencia de empezar en un colegio nuevo en una aventura fantástica donde aprender magia, hacer amigos y encontrar un lugar propio adquieren especial importancia.",
+    "para_quien": "Encaja con lectores jóvenes que disfruten de las aventuras escolares, los mundos secretos y los personajes con poderes extraordinarios. También resulta apropiado para adultos que busquen recuperar el placer de la fantasía juvenil y para quienes conozcan las películas y quieran descubrir el universo literario original.",
+    "que_destacan": "Entre los aspectos más apreciados sobresale la capacidad de Hogwarts para despertar una sensación de pertenencia. Sus profesores, las peculiaridades de la vida escolar y el descubrimiento gradual de la magia alimentan la curiosidad. La narración ágil y la cercanía emocional de los personajes favorecen una lectura entretenida. Las relecturas permiten recuperar recuerdos de infancia, mientras que las escenas ausentes en la adaptación cinematográfica aportan nuevos motivos para explorar la historia. La amistad y las posibilidades de compartir esta aventura entre generaciones completan su atractivo.",
+    "con_que_casa": [
+     {
+      "titulo": "Percy Jackson y el ladrón del rayo",
+      "autor": "Rick Riordan",
+      "por_que": "Comparte el descubrimiento de una identidad extraordinaria, las amistades juveniles y las aventuras en un universo sobrenatural."
+     },
+     {
+      "titulo": "El león, la bruja y el armario",
+      "autor": "C. S. Lewis",
+      "por_que": "Ofrece la emoción infantil de acceder a una realidad fantástica escondida tras el mundo cotidiano."
+     },
+     {
+      "titulo": "Nevermoor: Las pruebas de Morrigan Crow",
+      "autor": "Jessica Townsend",
+      "por_que": "Combina una protagonista que busca su lugar en el mundo con instituciones mágicas, humor y escenarios imaginativos."
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿A partir de qué edad se recomienda este libro?",
+      "respuesta": "Puede disfrutarse desde los nueve o diez años como orientación lectora, especialmente cuando existe soltura con las novelas juveniles. También funciona como lectura compartida en familia."
+     },
+     {
+      "pregunta": "¿Es el primer libro de la saga de Harry Potter?",
+      "respuesta": "Sí. Es el volumen inicial de la serie principal y el punto de partida para conocer a sus personajes y comprender su universo."
+     },
+     {
+      "pregunta": "¿Merece la pena leerlo después de haber visto la película?",
+      "respuesta": "La novela permite descubrir escenas adicionales, conocer mejor las personalidades de sus protagonistas y apreciar detalles del funcionamiento del mundo mágico."
+     },
+     {
+      "pregunta": "¿Es una lectura adecuada para iniciarse en la fantasía?",
+      "respuesta": "Su lenguaje accesible, el entorno escolar reconocible y la introducción progresiva de los elementos sobrenaturales facilitan el acercamiento al género."
+     }
+    ],
+    "palabras_clave": [
+     "Harry Potter",
+     "J.K. Rowling",
+     "fantasía juvenil",
+     "Hogwarts",
+     "escuela de magia",
+     "aventuras infantiles",
+     "amistad"
+    ]
+   },
+   "contrato": {
+    "ok": true,
+    "fallos": [],
+    "avisos": [],
+    "similitud_max_anonimizada": 0.007,
+    "palabras_cuerpo": 191
+   },
+   "gpt": {
+    "modo": "instant",
+    "chat": "https://chatgpt.com/c/6b2bbf13-040c-83eb-b111-ac4b0ad327cb",
+    "rondas": 2
+   },
+   "revision_humana": "pendiente"
+  },
+  {
+   "id": "isbn-9788401042751",
+   "slug": "la-casa-de-los-espiritus-9788401042751",
+   "titulo": "La casa de los espíritus",
+   "autores": [
+    "Isabel Allende"
+   ],
+   "editorial": "Plaza & Janés",
+   "senal_seleccion": {
+    "numero_valoraciones_amazon": 9732,
+    "puntuacion_amazon": 4.6,
+    "fecha": "2026-11-11"
+   },
+   "prompt_variables": {
+    "titulo": "La casa de los espíritus",
+    "autores": "Isabel Allende",
+    "editorial": "Plaza & Janés",
+    "paginas": 560
+   },
+   "fuentes_consultadas": [
+    {
+     "plataforma": "Lecturalia (consulta: 23/12/2026)",
+     "url": "https://www.lecturalia.com/libro/1265/la-casa-de-los-espiritus"
+    },
+    {
+     "plataforma": "Casa del Libro (consulta: 23/12/2026)",
+     "url": "https://www.casadellibro.com/opiniones-libro/la-casa-de-los-espiritus/9788466362085/13260681"
+    },
+    {
+     "plataforma": "Casa del Libro (consulta: 23/12/2026)",
+     "url": "https://www.casadellibro.com/opiniones-libro/la-casa-de-los-espiritus/9788401352898/1895053"
+    },
+    {
+     "plataforma": "Goodreads (consulta: 23/12/2026)",
+     "url": "https://www.goodreads.com/book/show/9288.La_casa_de_los_esp_ritus"
+    },
+    {
+     "plataforma": "Reddit - Club de Lectura Chile (20/09/2026)",
+     "url": "https://www.reddit.com/r/ClubdelecturaChile/comments/1wlw6h4"
+    },
+    {
+     "plataforma": "Reddit - r/libros (19/12/2025)",
+     "url": "https://www.reddit.com/r/libros/comments/1pqbr47"
+    }
+   ],
+   "temas_lectores": [
+    "La naturalidad con la que lo sobrenatural forma parte de la vida doméstica.",
+    "La personalidad y evolución de los integrantes de la familia Trueba.",
+    "La conexión entre los conflictos familiares y la realidad política chilena.",
+    "Una escritura expresiva que alterna humor, ternura y dramatismo.",
+    "La intensidad emocional de las relaciones entre distintas generaciones.",
+    "El interés que despierta por la historia y las desigualdades sociales de Chile."
+   ],
+   "texto": {
+    "de_que_va": "La casa de los espíritus recorre buena parte del siglo XX a través de una familia acomodada en un país latinoamericano inspirado en Chile. El matrimonio entre Clara, una mujer familiarizada con los fenómenos sobrenaturales, y Esteban Trueba, un propietario rural de carácter dominante, constituye el núcleo de una historia donde los afectos, las diferencias sociales y las convicciones políticas condicionan la convivencia. Isabel Allende construye un universo doméstico en el que los recuerdos y las apariciones tienen tanta presencia narrativa como los acontecimientos históricos.",
+    "para_quien": "Encaja con quienes disfrutan de las sagas familiares extensas, la narrativa latinoamericana y las historias que permiten conocer una sociedad mediante las experiencias de sus habitantes. Resulta especialmente atractiva para lectores interesados en personajes femeninos con identidad propia, vínculos intergeneracionales y conflictos entre tradición, autoridad y libertad individual.",
+    "que_destacan": "Entre los aspectos más apreciados figuran la capacidad de Allende para transmitir emociones mediante personajes complejos y la integración del realismo mágico en situaciones reconocibles. También se valora el contraste entre la sensibilidad de Clara y el temperamento de Esteban, así como la riqueza de las descripciones y la evolución del ambiente familiar. La dimensión histórica aporta profundidad a las relaciones personales y despierta curiosidad por las transformaciones políticas y sociales de Chile.",
+    "con_que_casa": [
+     {
+      "titulo": "Cien años de soledad",
+      "autor": "Gabriel García Márquez",
+      "por_que": "Comparte la estructura generacional, la convivencia entre realidad y fantasía y la relación entre la memoria familiar y el devenir histórico latinoamericano."
+     },
+     {
+      "titulo": "Como agua para chocolate",
+      "autor": "Laura Esquivel",
+      "por_que": "Integra acontecimientos extraordinarios en la intimidad doméstica y explora los afectos femeninos frente a las imposiciones familiares."
+     },
+     {
+      "titulo": "Los recuerdos del porvenir",
+      "autor": "Elena Garro",
+      "por_que": "Entrelaza memoria colectiva, violencia política y elementos sobrenaturales mediante una narrativa de gran riqueza simbólica."
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué género literario es La casa de los espíritus?",
+      "respuesta": "Es una saga familiar que reúne realismo mágico, ficción histórica y narrativa social, con especial atención a los vínculos afectivos y las transformaciones políticas latinoamericanas."
+     },
+     {
+      "pregunta": "¿Está ambientada en Chile?",
+      "respuesta": "La novela transcurre en un país latinoamericano cuyo contexto geográfico, cultural y político remite claramente al Chile del siglo XX."
+     },
+     {
+      "pregunta": "¿Es necesario leer otros libros de Isabel Allende antes?",
+      "respuesta": "No. La novela puede disfrutarse de manera independiente, aunque comparte vínculos familiares y narrativos con Hija de la fortuna y Retrato en sepia."
+     },
+     {
+      "pregunta": "¿Es una buena elección para un club de lectura?",
+      "respuesta": "Su tratamiento de la memoria, el poder, las relaciones familiares, la condición femenina y las desigualdades sociales ofrece numerosos temas para conversar e intercambiar interpretaciones."
+     }
+    ],
+    "palabras_clave": [
+     "La casa de los espíritus",
+     "Isabel Allende",
+     "realismo mágico",
+     "saga familiar",
+     "literatura latinoamericana",
+     "novela histórica chilena",
+     "memoria familiar",
+     "conflictos sociales"
+    ]
+   },
+   "contrato": {
+    "ok": true,
+    "fallos": [],
+    "avisos": [],
+    "similitud_max_anonimizada": 0.008,
+    "palabras_cuerpo": 206
+   },
+   "gpt": {
+    "modo": "instant",
+    "chat": "https://chatgpt.com/c/6b2bc05f-4a50-83eb-a30e-46680f18654b",
+    "rondas": 1
+   },
+   "revision_humana": "pendiente"
+  },
+  {
+   "id": "isbn-9788419467911",
+   "slug": "el-arte-de-la-guerra-el-influyente-tratado-sobre-estrategia-militar-filosof-9788419467911",
+   "titulo": "El arte de la guerra: El influyente tratado sobre estrategia militar (Filosofía)",
+   "autores": [
+    "Sun Tzu"
+   ],
+   "editorial": "Editorial del Nuevo Extremo, S.l.",
+   "senal_seleccion": {
+    "numero_valoraciones_amazon": 9538,
+    "puntuacion_amazon": 4.1,
+    "fecha": "2026-11-11"
+   },
+   "prompt_variables": {
+    "titulo": "El arte de la guerra",
+    "autores": "Sun Tzu",
+    "editorial": "Editorial del Nuevo Extremo, S.l.",
+    "paginas": 136
+   },
+   "fuentes_consultadas": [
+    {
+     "plataforma": "Goodreads (consultado el 23/12/2026; opiniones sobre la obra en distintas ediciones)",
+     "url": "https://www.goodreads.com/book/show/223492348-el-arte-de-la-guerra"
+    },
+    {
+     "plataforma": "Reddit - r/libros (22/04/2025)",
+     "url": "https://www.reddit.com/r/libros/comments/1k5bnor"
+    },
+    {
+     "plataforma": "Reddit - r/libros (11/05/2025)",
+     "url": "https://www.reddit.com/r/libros/comments/1kke75z"
+    },
+    {
+     "plataforma": "Reddit - r/libros (22/09/2025)",
+     "url": "https://www.reddit.com/r/libros/comments/1nncnne/"
+    }
+   ],
+   "temas_lectores": [
+    "Vigencia de las enseñanzas estratégicas de la antigua China",
+    "Aplicación de sus principios a situaciones profesionales y personales",
+    "Brevedad y concentración de ideas",
+    "Importancia de la prudencia frente a las decisiones impulsivas",
+    "Desarrollo del pensamiento analítico",
+    "Posibilidad de descubrir nuevas interpretaciones mediante sucesivas lecturas"
+   ],
+   "texto": {
+    "de_que_va": "Sun Tzu reúne en trece capítulos los fundamentos del pensamiento estratégico de la antigua China. Examina la preparación, el conocimiento del adversario, la administración de recursos y la capacidad de adaptación ante circunstancias cambiantes. Su planteamiento concede especial importancia a la inteligencia, la observación y la anticipación. La victoria adquiere sentido cuando se consigue evitando enfrentamientos innecesarios y preservando los recursos disponibles.",
+    "para_quien": "Encaja con lectores interesados en la filosofía oriental, la historia militar, la negociación y el liderazgo. También resulta atractivo para profesionales que desean desarrollar una perspectiva más analítica ante situaciones de competencia o desacuerdo. Esta edición de 136 páginas ofrece una extensión adecuada para quienes disfrutan de los ensayos breves que invitan a detenerse y reflexionar.",
+    "que_destacan": "Entre las apreciaciones recurrentes sobresale la sorprendente actualidad de un tratado escrito hace más de dos milenios. Los lectores valoran la posibilidad de trasladar sus reflexiones al trabajo, las relaciones personales y la gestión de conflictos cotidianos. También aprecian la concentración de enseñanzas en capítulos cortos y la riqueza interpretativa de sus máximas. La importancia de escoger cuidadosamente los enfrentamientos, reconocer las propias limitaciones y actuar con previsión convierte su relectura en una oportunidad para reconsiderar decisiones desde perspectivas diferentes.",
+    "con_que_casa": [
+     {
+      "titulo": "El príncipe",
+      "autor": "Nicolás Maquiavelo",
+      "por_que": "Complementa el pensamiento estratégico de Sun Tzu mediante una reflexión sobre el poder, la autoridad y las decisiones políticas."
+     },
+     {
+      "titulo": "Meditaciones",
+      "autor": "Marco Aurelio",
+      "por_que": "Comparte el interés por la disciplina interior, el juicio sereno y el dominio de las propias reacciones ante la adversidad."
+     },
+     {
+      "titulo": "Obtenga el sí",
+      "autor": "Roger Fisher, William Ury y Bruce Patton",
+      "por_que": "Traslada la resolución inteligente de conflictos al terreno práctico de la negociación y la búsqueda de acuerdos."
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Es un libro de filosofía o de estrategia militar?",
+      "respuesta": "Es un tratado militar clásico cuya dimensión filosófica permite interpretar sus enseñanzas desde perspectivas relacionadas con el liderazgo, la prudencia y la resolución de conflictos."
+     },
+     {
+      "pregunta": "¿Se pueden aplicar las enseñanzas de Sun Tzu a la vida cotidiana?",
+      "respuesta": "Sus reflexiones sobre la anticipación, el conocimiento propio y la elección de los enfrentamientos ofrecen ideas trasladables a las relaciones personales, la negociación y el entorno profesional."
+     },
+     {
+      "pregunta": "¿Es adecuado para iniciarse en la filosofía oriental?",
+      "respuesta": "Su estructura breve y la organización temática de sus trece capítulos facilitan una primera aproximación al pensamiento estratégico chino."
+     },
+     {
+      "pregunta": "¿Es un libro recomendable para releer?",
+      "respuesta": "La concentración de ideas y sus posibilidades de interpretación favorecen las relecturas, especialmente cuando cambian las circunstancias personales o profesionales."
+     }
+    ],
+    "palabras_clave": [
+     "El arte de la guerra",
+     "Sun Tzu",
+     "estrategia militar",
+     "filosofía china",
+     "pensamiento estratégico",
+     "liderazgo",
+     "resolución de conflictos"
+    ]
+   },
+   "contrato": {
+    "ok": true,
+    "fallos": [],
+    "avisos": [],
+    "similitud_max_anonimizada": 0.01,
+    "palabras_cuerpo": 198
+   },
+   "gpt": {
+    "modo": "instant",
+    "chat": "https://chatgpt.com/c/6b2bc322-c10c-83eb-973a-f3f80a4da715",
+    "rondas": 1
+   },
+   "revision_humana": "pendiente"
+  },
+  {
+   "id": "isbn-9791387871024",
+   "slug": "maldita-roma-serie-julio-cesar-2-la-conquista-del-poder-de-julio-cesar-best-9791387871024",
+   "titulo": "Maldita Roma (Serie Julio César 2): La conquista del poder de Julio César (Best Seller | Ficción)",
+   "autores": [
+    "Santiago Posteguillo"
+   ],
+   "editorial": "Penguin Bolsillo",
+   "senal_seleccion": {
+    "numero_valoraciones_amazon": 9447,
+    "puntuacion_amazon": 4.6,
+    "fecha": "2026-11-14"
+   },
+   "prompt_variables": {
+    "titulo": "Maldita Roma",
+    "autores": "Santiago Posteguillo",
+    "editorial": "Penguin Bolsillo",
+    "paginas": 896
+   },
+   "fuentes_consultadas": [
+    {
+     "plataforma": "Casa del Libro — opiniones de lectores, consulta del 23/12/2026",
+     "url": "https://www.casadellibro.com/opiniones-libro/maldita-roma-serie-julio-cesar-2/9788466676564/14009940"
+    },
+    {
+     "plataforma": "Lecturalia — comentarios de lectores de 2023 a 2026, consulta del 23/12/2026",
+     "url": "https://www.lecturalia.com/libro/110856/maldita-roma"
+    },
+    {
+     "plataforma": "Penguin Club de Lectura — información editorial, consulta del 23/12/2026",
+     "url": "https://penguinclubdelectura.com/libro/maldita-roma-santiago-posteguillo/"
+    }
+   ],
+   "temas_lectores": [
+    "Documentación histórica minuciosa y ambientación convincente de la República romana.",
+    "Evolución de César como estratega militar y negociador político.",
+    "Recreación de las rivalidades, alianzas y conspiraciones senatoriales.",
+    "Capacidad narrativa para transmitir emoción tanto en los discursos como en los combates.",
+    "Aprendizaje de historia antigua mediante una narración entretenida.",
+    "Continuidad de la saga que despierta interés por las siguientes entregas."
+   ],
+   "texto": {
+    "de_que_va": "En el año 75 a. C., Julio César emprende un viaje hacia Rodas junto a Labieno para perfeccionar sus habilidades retóricas. Su ambición política lo sitúa frente a las grandes figuras de una República romana marcada por las rivalidades personales y los conflictos sociales. Santiago Posteguillo reconstruye una etapa decisiva de su trayectoria, donde la inteligencia, la negociación y el talento militar adquieren tanta importancia como las relaciones personales.",
+    "para_quien": "Especialmente indicada para aficionados a la novela histórica ambientada en la Antigüedad, interesados en las instituciones romanas, las estrategias militares y las disputas entre familias poderosas. También encaja con quienes disfrutaron de Roma soy yo y desean profundizar en la personalidad de César, sus aspiraciones y los vínculos que condicionan sus decisiones.",
+    "que_destacan": "Entre los aspectos más apreciados figuran la riqueza de la reconstrucción histórica y la habilidad del autor para convertir los enfrentamientos políticos en episodios llenos de tensión. Los lectores valoran la presencia de personajes históricos como Cicerón, Sertorio y Espartaco, así como la viveza de los diálogos y las escenas militares. La combinación de entretenimiento y aprendizaje permite comprender mejor los mecanismos del poder republicano, mientras que la evolución personal del protagonista mantiene el interés por continuar la saga.",
+    "con_que_casa": [
+     {
+      "titulo": "Roma soy yo",
+      "autor": "Santiago Posteguillo",
+      "por_que": "Presenta los primeros desafíos judiciales y políticos de César y proporciona el contexto necesario para disfrutar plenamente de esta continuación."
+     },
+     {
+      "titulo": "El primer hombre de Roma",
+      "autor": "Colleen McCullough",
+      "por_que": "Comparte el interés por las instituciones republicanas, las rivalidades aristocráticas y las ambiciones políticas de sus protagonistas."
+     },
+     {
+      "titulo": "Imperium",
+      "autor": "Robert Harris",
+      "por_que": "Explora la política romana desde la perspectiva de Cicerón, con especial atención a la retórica, las alianzas y las luchas por la influencia."
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Es necesario leer Roma soy yo antes de Maldita Roma?",
+      "respuesta": "Es recomendable seguir el orden de publicación para conocer los antecedentes políticos, familiares y personales de César y comprender mejor la evolución de sus relaciones."
+     },
+     {
+      "pregunta": "¿Maldita Roma tiene más contenido político o militar?",
+      "respuesta": "La trayectoria política de César ocupa un lugar central, con especial atención a la oratoria, las negociaciones y las rivalidades senatoriales. Las campañas militares y los conflictos armados complementan esta dimensión."
+     },
+     {
+      "pregunta": "¿Está basada en acontecimientos históricos reales?",
+      "respuesta": "Sí. La novela recrea acontecimientos y personajes documentados de la República romana, combinándolos con diálogos y situaciones noveladas para construir una narración histórica."
+     },
+     {
+      "pregunta": "¿Qué libro continúa la historia de Maldita Roma?",
+      "respuesta": "Los tres mundos, también de Santiago Posteguillo, es la tercera entrega de la serie y aborda la expansión militar de César en la Galia y las disputas políticas de Roma."
+     }
+    ],
+    "palabras_clave": [
+     "Maldita Roma",
+     "Santiago Posteguillo",
+     "Julio César",
+     "novela histórica romana",
+     "República romana",
+     "intrigas políticas",
+     "Antigua Roma",
+     "saga Julio César"
+    ]
+   },
+   "contrato": {
+    "ok": true,
+    "fallos": [],
+    "avisos": [],
+    "similitud_max_anonimizada": 0.014,
+    "palabras_cuerpo": 200
+   },
+   "gpt": {
+    "modo": "instant",
+    "chat": "https://chatgpt.com/c/6b2bc3ae-ac20-83eb-954b-c39e5d683a79",
+    "rondas": 2
+   },
+   "revision_humana": "pendiente"
+  }
+ ]
+}
