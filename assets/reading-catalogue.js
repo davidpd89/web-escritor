@@ -926,15 +926,18 @@ const readingOffers = (() => {
     let lowPrice = Infinity, highPrice = -Infinity, lowDate = '', highDate = '';
     for (const card of cards) {
       if (pagesField && rangeOf(card)) anyRange = true;
+      // Sin filtro de precio o de fecha, sus límites salen de los libros de la vista (23/12, fila 024): con «||» entraban
+      // también los próximos y «Publicado desde» dejaba elegir hasta 2027 con 0 libros.
+      let base; const inBase = () => (base === undefined ? (base = baseMatch(card, v)) : base);
       for (const k of FACETS) for (const x of facetValues(card, k)) totalsBy.get(k).add(x);
       // Las de Amazon cuentan juntas: «falla» la ruta entera ('') y cada opción se cuenta con las demás de su ruta.
       const failingPlain = others.filter(k => !ROUTE_FACETS.includes(k) && !facetMatch(card, v, k)), routeFine = routesMatch(card, v);
       const failing = routeFine ? failingPlain : [...failingPlain, ''];
       if (pagesField && !failing.length && facetMatch(card, v, 'formato') && baseMatch(card, pageV)) { const r = rangeOf(card); if (r) pageCounts.set(r, (pageCounts.get(r) || 0) + 1); }
       if (!failing.length && FACETS.includes('formato')) for (const x of facetValues(card, 'formato')) if (baseMatch(card, perFormat ? {...v, formato: [x]} : v)) bump('formato', x);
-      if (priceField && !failing.length && facetMatch(card, v, 'formato') && (priceV === v || baseMatch(card, priceV))) for (const [f, c] of formatPrices(card)) if (!priceFmts.length || priceFmts.includes(f)) { if (c < lowPrice) lowPrice = c; if (c > highPrice) highPrice = c; }
-      if (dateField && !failing.length && facetMatch(card, v, 'formato') && (dateV === v || baseMatch(card, dateV))) { const b = boundsOf(card); if (b.lower && (!lowDate || b.lower < lowDate)) lowDate = b.lower; if (b.upper && b.upper > highDate) highDate = b.upper; }
-      if (failingPlain.length > 1 || !facetMatch(card, v, 'formato') || !baseMatch(card, v)) continue;
+      if (priceField && !failing.length && facetMatch(card, v, 'formato') && (priceV === v ? inBase() : baseMatch(card, priceV))) for (const [f, c] of formatPrices(card)) if (!priceFmts.length || priceFmts.includes(f)) { if (c < lowPrice) lowPrice = c; if (c > highPrice) highPrice = c; }
+      if (dateField && !failing.length && facetMatch(card, v, 'formato') && (dateV === v ? inBase() : baseMatch(card, dateV))) { const b = boundsOf(card); if (b.lower && (!lowDate || b.lower < lowDate)) lowDate = b.lower; if (b.upper && b.upper > highDate) highDate = b.upper; }
+      if (failingPlain.length > 1 || !facetMatch(card, v, 'formato') || !inBase()) continue;
       if (!failingPlain.length) for (const k of ROUTE_FACETS) for (const x of routeValues(card, v, k)) bump(k, x);
       if (!routeFine) continue;
       for (const k of failingPlain.length ? failingPlain : others.filter(k => !ROUTE_FACETS.includes(k))) for (const x of facetValues(card, k)) bump(k, x);
