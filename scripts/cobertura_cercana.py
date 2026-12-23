@@ -64,6 +64,10 @@ class SinPresupuesto(Exception):
     """Se acabó lo que este recorrido puede gastar; el mensaje dice qué."""
 
 
+class ListadoFallido(Exception):
+    """La petición de una página de listado falló: no es un listado vacío y no cuenta como terminado."""
+
+
 class Presupuesto:
     """Reparte las peticiones: tope de peticiones, de tiempo y de errores seguidos (fuente caída o que bloquea)."""
 
@@ -85,7 +89,7 @@ class Presupuesto:
         except (OSError, ValueError) as exc:
             self.seguidos += 1
             self.errores.append(f'{url[-90:]}: {str(exc)[:80]}')
-            return ''
+            return None  # Codex P2 (#2613): un fallo no es un documento vacío (quien lo llama decide)
         self.seguidos = 0
         return documento
 
@@ -112,7 +116,10 @@ def recorrer(fetch, categoria, modo, orden, desde, hasta, dentro):
     """Va llenando `dentro` ({isbn: fecha} de lo que cae en [desde, hasta]) y cede el turno tras cada página."""
     anterior = None
     for pagina in range(1, MAX_PAGINAS + 1):
-        cartas = tarjetas(fetch(ttl_listing_url(categoria, modo, orden, pagina)))
+        documento = fetch(ttl_listing_url(categoria, modo, orden, pagina))
+        if documento is None:
+            raise ListadoFallido(f'{categoria}/{modo} página {pagina}')
+        cartas = tarjetas(documento)
         if not cartas or cartas == anterior:
             break
         anterior = cartas
@@ -153,23 +160,30 @@ def recoger(fetch, listados, desde, hasta, aviso=lambda _texto: None):
     `a_medias` son los listados sin terminar y `motivo` por qué se paró («» si terminó todo)."""
     hallado = {(c, m): {} for c, m, _ in listados}
     vivos = {(c, m): recorrer(fetch, c, m, o, desde, hasta, hallado[c, m]) for c, m, o in listados}
-    rondas, motivo = 0, ''
+    rondas, motivo, fallidos = 0, '', []
     try:
         while vivos:
             for clave in list(vivos):
-                if next(vivos[clave], None) is None:
+                try:
+                    if next(vivos[clave], None) is None:
+                        del vivos[clave]
+                except ListadoFallido:
+                    # Codex P2 (#2613): petición fallida, no fin del listado; queda a medias (completo: false).
+                    fallidos.append(clave)
                     del vivos[clave]
             rondas += 1
             aviso(f'ronda {rondas}: quedan {len(vivos)} listados, {sum(map(len, hallado.values()))} libros')
     except SinPresupuesto as exc:
         motivo = str(exc)
+    if fallidos and not motivo:
+        motivo = f'falló la petición de {len(fallidos)} listados'
     libros = {}
     for (categoria, _modo), dentro in hallado.items():
         for isbn, fecha in dentro.items():
             libros.setdefault(isbn, {'fecha': fecha, 'categoria': categoria})
             if fecha and not libros[isbn]['fecha']:
                 libros[isbn]['fecha'] = fecha
-    return libros, [f'{c}/{m}' for c, m in vivos], rondas, motivo
+    return libros, [f'{c}/{m}' for c, m in [*fallidos, *vivos]], rondas, motivo
 
 
 def estado_rama(ref):

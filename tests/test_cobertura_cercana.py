@@ -144,9 +144,19 @@ class PresupuestoTests(unittest.TestCase):
         libros, a_medias, _rondas, motivo = cc.recoger(
             presupuesto.fetch, [(str(n), 'novedades', 'desc') for n in range(9)], '2026-11-14', '2026-11-16')
         self.assertEqual((libros, len(pedidas)), ({}, 3))
-        self.assertEqual(len(a_medias), 6)
+        self.assertEqual(len(a_medias), 9)  # los 3 que fallaron también quedan a medias
         self.assertIn('seguidas', motivo)
         self.assertEqual(len(presupuesto.errores), 3)
+
+    def test_un_listado_que_falla_no_cuenta_como_terminado(self):
+        """Codex P2 (#2613): un único timeout en la primera página no da el informe por completo."""
+        def get(url):
+            raise OSError('timed out')
+        presupuesto = cc.Presupuesto(get, 999, 999)
+        libros, a_medias, rondas, motivo = cc.recoger(
+            presupuesto.fetch, [('uno', 'novedades', 'desc')], '2026-11-14', '2026-11-16')
+        self.assertEqual((libros, a_medias, rondas), ({}, ['uno/novedades'], 1))
+        self.assertIn('falló la petición', motivo)
 
 
 class Clasificar(unittest.TestCase):

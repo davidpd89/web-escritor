@@ -103,6 +103,7 @@ PREFIJO_BOT = 'automation/reading-'
 REGENERAR = 'regenerar-pr.yml'
 HUERFANA_TRAS = dt.timedelta(minutes=60)
 MARCA_AVISO = '<!-- huerfana-aviso:{sha} -->'
+MARCA_REGENERADA = '<!-- huerfana-regenerada:{sha} -->'
 
 
 def es_huerfana(pr: dict, ahora: dt.datetime) -> bool:
@@ -118,10 +119,13 @@ def es_huerfana(pr: dict, ahora: dt.datetime) -> bool:
     return creada is not None and ahora - creada >= HUERFANA_TRAS
 
 
-def decidir_huerfana(pr: dict, requeridos: set[str], regeneraciones: list[dict], avisada: bool) -> dict:
+def decidir_huerfana(pr: dict, requeridos: set[str], regeneraciones: list[dict], avisada: bool,
+                     regenerada: bool = False) -> dict:
     """Acción para una PR huérfana. `regeneraciones`: ejecuciones de regenerar-pr.yml para ella, recientes primero;
     `pr['commitFecha']`: fecha del commit de la cabeza. En verde se le pone el auto-merge (lo mismo que hace quien
-    la abre al terminar bien); en rojo se regenera una vez por cabeza; si ni así, se avisa una vez por cabeza."""
+    la abre al terminar bien); en rojo se regenera una vez por cabeza; si ni así, se avisa una vez por cabeza.
+    `regenerada`: la PR guarda la marca de que ya se pidió regenerar ESTA cabeza (Codex P2 #2547: la ventana de las
+    últimas 40 ejecuciones del repo no prueba que no hubo intento; la marca persiste aunque el run salga de ella)."""
     n = pr['number']
     if any((r.get('status') or '').lower() != 'completed' for r in regeneraciones):
         return {'accion': 'esperar', 'pr': n, 'motivo': 'huérfana: regeneración en curso'}
@@ -132,8 +136,10 @@ def decidir_huerfana(pr: dict, requeridos: set[str], regeneraciones: list[dict],
         return {'accion': 'esperar', 'pr': n, 'motivo': f'huérfana: {checks}'}
     cabeza = _fecha(pr.get('commitFecha'))
     ultima = _fecha(regeneraciones[0].get('createdAt')) if regeneraciones else None
-    if ultima is None or (cabeza is not None and ultima < cabeza):
-        return {'accion': 'regenerar', 'pr': n, 'motivo': f'huérfana en rojo ({checks}): regenerar'}
+    intentada = regenerada or avisada or (ultima is not None and (cabeza is None or ultima >= cabeza))
+    if not intentada:
+        return {'accion': 'regenerar', 'pr': n, 'sha': pr.get('headRefOid'),
+                'motivo': f'huérfana en rojo ({checks}): regenerar'}
     if avisada:
         return {'accion': 'esperar', 'pr': n, 'motivo': f'huérfana en rojo tras regenerar, ya avisada ({checks})'}
     return {'accion': 'avisar', 'pr': n, 'sha': pr.get('headRefOid'),
@@ -226,11 +232,15 @@ def decidir(prs: list[dict], ruleset: dict, esperado: dict, sombra: bool, ahora:
         if parada:
             paradas.append((a, parada))
             continue
-        if paradas and a['accion'] in ('actualizar', 'fusionar'):
+        if paradas and a['accion'] == 'esperar':
+            # Codex P2 (#2547/#2613): con una cabeza estancada delante, una que solo espera no corta la búsqueda;
+            # se sigue hasta una que pueda actualizar o fusionar. Si no la hay, el `else` devuelve la de la cabeza.
+            continue
+        if paradas:
             acciones += [{'accion': 'ceder', 'pr': p['pr'], 'origen': p['origen'],
                           'motivo': f'sin avanzar desde hace {_min(t)} min (plazo de la CI, p90: {_min(plazo)} min; '
                                     f'{p["accion"]}: {p["motivo"]}): cede el turno a #{a["pr"]}'} for p, t in paradas]
-        acciones.append(paradas[0][0] if paradas and a['accion'] == 'esperar' else a)
+        acciones.append(a)
         break
     else:
         if paradas:  # nadie más puede avanzar: la cabeza sigue como estaba
@@ -281,7 +291,8 @@ def acciones_huerfanas(prs: list[dict], requeridos: set[str], ahora: dt.datetime
         regens = [r for r in runs if r.get('displayTitle') == f'Regenerar PR #{n}']
         cuerpos = cola.gh('api', f'repos/{REPO}/issues/{n}/comments', '--paginate', '-q', '.[].body',
                           check=False).stdout
-        acciones.append(decidir_huerfana(pr, requeridos, regens, MARCA_AVISO.format(sha=sha) in cuerpos))
+        acciones.append(decidir_huerfana(pr, requeridos, regens, MARCA_AVISO.format(sha=sha) in cuerpos,
+                                         MARCA_REGENERADA.format(sha=sha) in cuerpos))
     return acciones
 
 
@@ -321,7 +332,13 @@ def ejecutar(a: dict) -> str:
         return 'ok' if r.returncode == 0 else f'falló: {r.stderr.strip()[:200]}'
     if a['accion'] == 'regenerar':
         r = cola.gh('workflow', 'run', REGENERAR, '--repo', REPO, '--ref', 'main', '-f', f'pr={n}', check=False)
-        return 'ok' if r.returncode == 0 else f'falló: {r.stderr.strip()[:200]}'
+        if r.returncode != 0:
+            return f'falló: {r.stderr.strip()[:200]}'
+        # Marca persistente del intento para esta cabeza (ver decidir_huerfana).
+        cola.gh('pr', 'comment', n, '--repo', REPO, '--body',
+                f'Controlador de fusión: PR de datos huérfana en rojo; se pide regenerarla una vez para esta cabeza. '
+                f'{MARCA_REGENERADA.format(sha=a.get("sha") or "")}', check=False)
+        return 'ok'
     if a['accion'] == 'avisar':
         r = cola.gh('pr', 'comment', n, '--repo', REPO, '--body',
                     f'Controlador de fusión: PR de datos sin auto-merge y en rojo aun después de regenerarla '
