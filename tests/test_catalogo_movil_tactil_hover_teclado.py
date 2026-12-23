@@ -46,3 +46,10 @@ def test_la_lista_atenuada_mientras_carga_el_indice_sigue_recibiendo_toques():
     reglas = [r for r in CSS.split('}') if '.catalogue-is-loading' in r.split('{')[0]]
     assert reglas, 'no se encontró la regla de carga del catálogo'
     assert [r.strip()[:90] for r in reglas if re.search(r'pointer-events\s*:\s*none', r)] == []
+
+
+def test_el_paginador_estatico_sube_al_listado_al_cambiar_de_pagina():
+    """Tocar «Siguiente» al pie dejaba la vista abajo, lejos de la página nueva (recorrido móvil, 23/12)."""
+    inicio = JS.index('const goPage = n =>')
+    cuerpo = JS[inicio:JS.index('};', inicio)]
+    assert 'scrollIntoView' in cuerpo, 'goPage del paginador estático no sube al título del listado'

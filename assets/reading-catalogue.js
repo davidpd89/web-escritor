@@ -200,6 +200,10 @@ const readingOffers = (() => {
       const hash = new URLSearchParams(location.hash.slice(1));
       if (n > 1) hash.set('pagina', String(n)); else hash.delete('pagina');
       location.hash = hash.toString();
+      // Como el paginador que dibuja el JS: subir al título del listado. Sin esto, tocar «Siguiente» al pie dejaba la
+      // vista abajo del todo, lejos de la página nueva (recorrido móvil, 23/12).
+      const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
+      if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'}); }
     };
     staticNav.addEventListener('click', event => {
       const link = event.target.closest?.('a[href]');
