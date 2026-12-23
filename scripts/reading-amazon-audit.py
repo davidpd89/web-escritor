@@ -506,6 +506,15 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         if replace_cover(book, tree, image, small, size, record['portada_amazon'], record['fecha']):
             stats['covers_replaced'] += 1
     stats['ratings'] = apply_ratings(tree, published, tag)
+    stats['author_ids_added'] = 0
+    authors_path = tree / 'data/reading-authors.json'
+    if filas and authors_path.exists():  # el /e/ID de cada autor en las tarjetas del listado
+        authors = read_json(authors_path, {})
+        lista = authors if isinstance(authors, list) else authors.get('autores') or []
+        stats['author_ids_added'] = amazon_listados_aplicar.autores_amazon(filas, data['libros'], lista)
+        if stats['author_ids_added']:  # mismo formato que enrich-amazon-author-ids.py
+            authors_path.write_text(json.dumps(authors, ensure_ascii=False, indent=2, sort_keys=True) + '\n',
+                                    encoding='utf-8', newline='\n')
     # Se suma a lo ya publicado: el registro local solo guarda lo leído desde que existe (se pierde al rehacer el
     # worktree) y reescribir con él borraba lo de días anteriores (#2689: 422 libros frente a 4.945 en main). Sale
     # solo lo de libros que ya no están publicados.
