@@ -1911,6 +1911,36 @@ def amazon_ratings(root=None):
     return {k: v for k, (_, v) in best.items()}
 
 
+@functools.lru_cache(maxsize=4)
+def amazon_sales_ranks(root=None):
+    """{libro_id: último puesto leído en Libros de Amazon.es}, sin caducidad: para elegir qué portada representa a un
+    sello vale el último puesto conocido aunque ya no sirva para la insignia «Más vendido»."""
+    last = {}
+    for r in market_payload(root).get('sales_ranks') or []:
+        if not (isinstance(r, dict) and r.get('fuente') == 'amazon_es_books' and isinstance(r.get('libro_id'), str)
+                and type(r.get('posicion')) is int and r['posicion'] > 0):
+            continue
+        when = str(r.get('actualizado_en') or '')
+        if r['libro_id'] not in last or when > last[r['libro_id']][0]:
+            last[r['libro_id']] = (when, r['posicion'])
+    return {k: v for k, (_, v) in last.items()}
+
+
+def best_selling(bs):
+    """El libro que mejor se vende de una lista (la portada que representa a un sello): primero el puesto en Libros
+    de Amazon.es (de la lectura de puestos o de la ficha), luego el número de valoraciones de Amazon, que crece con
+    las ventas; a igualdad, el orden en que llega la lista (lo más reciente primero)."""
+    ranks, ratings = amazon_sales_ranks(), amazon_ratings()
+
+    def rank(b):
+        found = [x['puesto'] for x in (b.get('mas_vendidos_amazon') or {}).get('puestos') or []
+                 if isinstance(x, dict) and str(x.get('categoria', '')).casefold() == 'libros' and type(x.get('puesto')) is int]
+        if b['id'] in ranks:
+            found.append(ranks[b['id']])
+        return min(found) if found else math.inf
+    return min(enumerate(bs), key=lambda t: (rank(t[1]), -ratings.get(t[1]['id'], (0, 0))[1], t[0]))[1] if bs else None
+
+
 BESTSELLER_TOP = 100  # «Más vendido»: entre los 100 primeros de Libros en Amazon.es
 BESTSELLER_DAYS = 9   # como el JS (216 h): un puesto más viejo ya no dice que se venda ahora
 
@@ -2034,9 +2064,8 @@ PAPER_PAIR = ('tapa-dura', 'tapa-blanda', 'bolsillo')
 CARD_PAPER_ROWS = 2
 
 
-def paper_pair_cell(b, by_format, own, anchor):
-    """Tarjeta, papel: una fila por tapa (dura, blanda), etiqueta a la izquierda y precio a la derecha, como Kindle o
-    Audible. Sin ninguna, no hay fila. Cada precio es un enlace con su `data-purchase-format` (David, 15/12, móvil de 390 px)."""
+def card_paper_rows(b, by_format, own):
+    """[(formato, oferta)] de papel que enseña la tarjeta, como mucho CARD_PAPER_ROWS."""
     rows = []
     for f in PAPER_PAIR:
         o = by_format.get(f)
@@ -2049,8 +2078,23 @@ def paper_pair_cell(b, by_format, own, anchor):
         # edición y la más barata del resto; la ficha sigue enseñando todas (22/12, tapa dura+blanda+bolsillo).
         keep = sorted(rows, key=lambda r: (r[0] != own, r[1].get('precio_centimos') or 10**9))[:CARD_PAPER_ROWS]
         rows = [r for r in rows if r in keep]
+    return rows
+
+
+def card_offers(b):
+    """Ofertas con precio que enseña la tarjeta del catálogo: las de papel que caben y las digitales. Es lo que cuenta
+    la comprobación de insignias de descuento (22/12: con el tope de filas de papel desaparecían 6 insignias de tapas
+    descartadas y la comprobación, que contaba todas las ofertas, tumbaba la carga)."""
+    by_format = {o['formato']: o for o in purchase_formats(b)}
+    return ([o for _, o in card_paper_rows(b, by_format, b.get('formato_edicion'))]
+            + [by_format[f] for f in BOX_ORDER if f not in PAPER_PAIR and f in by_format])
+
+
+def paper_pair_cell(b, by_format, own, anchor):
+    """Tarjeta, papel: una fila por tapa (dura, blanda), etiqueta a la izquierda y precio a la derecha, como Kindle o
+    Audible. Sin ninguna, no hay fila. Cada precio es un enlace con su `data-purchase-format` (David, 15/12, móvil de 390 px)."""
     cells = []
-    for f, o in rows:
+    for f, o in card_paper_rows(b, by_format, own):
         price = money(o['precio_centimos']) if o.get('precio_centimos') else 'Ver'
         found = price_discount(b, o, anchor) if anchor and o.get('fecha_verificacion') else None
         badge = f' <em class="catalogue-format__off"{offer_checked_attr(o)}>-{found[1]} %</em>' if found else ''
@@ -4457,7 +4501,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
         meta = fill_meta(meta, [('Autores: ' + _join_es(authors[:3]) + '.') if authors else '', ('Géneros: ' + _join_es(topic_names) + '.') if topic_names else '', _years_phrase(every)])
     else:
         meta = 'Página ' + str(page_number) + ' de ' + str(pages) + ' de los libros de ' + p['nombre'] + ' en el catálogo, de los más recientes a los más antiguos.'
-    page = render_detail_page(template, cuerpo, canonical, name + ' | David Porto Díaz', meta, schema, selected[0] if selected else None)
+    page = render_detail_page(template, cuerpo, canonical, name + ' | David Porto Díaz', meta, schema, best_selling(every))
     if publisher_is_thin(p, books, data_anchor(books)):
         page = page.replace('<meta name="robots" content="index,follow,max-image-preview:large" />', '<meta name="robots" content="noindex,follow" />', 1)
     return page
@@ -5441,6 +5485,7 @@ PUBLISHER_HUB_SORTS = (('editorial', 'Último libro · más reciente primero'), 
 
 def publisher_card(r, lazy=True):
     p, bs = r['p'], r['books']
+    star = best_selling(bs)  # la portada del sello es la de su libro más vendido, no la del último que publicó
     # Búsqueda por título e ISBN de los PUBLISHER_SEARCH_BOOKS libros más recientes: con los 895 de Penguin Bolsillo la
     # página pesaba 935 KB (14/12); el resto se encuentra desde la ficha del sello.
     searchable = bs[:PUBLISHER_SEARCH_BOOKS]
@@ -5459,7 +5504,7 @@ def publisher_card(r, lazy=True):
     count = len(bs)
     owner = '' if r['owner'] == 'Sellos independientes' else r['owner']
     names = r['authors']
-    return (f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {amazon} aria-label="Libros de {esc(p["nombre"])} en Amazon (otra pestaña)">{image(bs[0], lazy, "(max-width: 600px) 35vw, 200px", "catalogue-book-cover", "Portada de " + display_title(bs[0]["titulo"]))}</a>'
+    return (f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {amazon} aria-label="Libros de {esc(p["nombre"])} en Amazon (otra pestaña)">{image(star, lazy, "(max-width: 600px) 35vw, 200px", "catalogue-book-cover", "Portada de " + display_title(star["titulo"]))}</a>'
             + '<div>' + (f'<p class="eyebrow catalogue-when">{esc(when)}</p>' if when else '') + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '')
             + f'<h3><a {amazon} aria-label="Libros de {esc(p["nombre"])} en Amazon (otra pestaña)">{esc(p["nombre"])}</a></h3>'
             + f'<p class="author-book-count"><strong>{count}</strong> {"libro" if count == 1 else "libros"} en el catálogo · {names} {"autor" if names == 1 else "autores"}</p>'

@@ -457,6 +457,16 @@ def _is_shout(word: str) -> bool:
     return all(ch.isupper() for ch in letters)
 
 
+# Titular pegado a la frase siguiente sin espacio («¡DOSTOYEVSKI MUEVE FICHA!ras la batalla», 22/12: la «T» se perdió en
+# origen). El contrato del catálogo (SHOUT_INICIO) ve «FICHA!ras» como grito por su racha de mayúsculas, pero palabra a
+# palabra no lo es (tiene minúsculas): se separa la racha de mayúsculas cerrada por un signo de lo que sigue.
+_PEGADO = re.compile(r"([A-ZÁÉÍÓÚÑÜ]{2,}[!?.:;,»”\"')]+)(?=[a-záéíóúñü])")
+
+
+def _despegar(text: str) -> str:
+    return _PEGADO.sub(r"\1 ", text)
+
+
 def _sin_gritos(text: str) -> bool:
     """Atajo: sin cita inicial y con menos de 3 palabras en mayúsculas no hay nada que quitar ni bajar (la mayoría
     de sinopsis). `isupper` es condición necesaria de `_is_shout` con letras, así que la salida es la misma; el
@@ -470,7 +480,7 @@ def strip_shouting(text: str) -> str:
     quedan dentro del texto («criar en EQUIPO DE VERDAD» → «criar en equipo de verdad»).
     Si quitar el titular dejara menos de 10 palabras, conserva el texto entero pero con esos tramos
     en minúscula: ninguna salida empieza gritando, sea cual sea la entrada."""
-    cleaned = clean_title(text)
+    cleaned = _despegar(clean_title(text))
     if _sin_gritos(cleaned):
         return cleaned
     words = cleaned.split(" ")
