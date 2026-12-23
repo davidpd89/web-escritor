@@ -29,6 +29,7 @@ import amazon_listados_aplicar  # noqa: E402
 from reading_amazon_market import PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua, idioma_de  # noqa: E402
+from campos_ficha_amazon import PERSONAS_CON_FUENTE  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
 LOCAL = ROOT / '.local/reading-amazon-audit'
@@ -361,11 +362,23 @@ def apply_ficha_completa(book, record, ficha, asins):
             puestos.append('mas_vendidos')
         if book.get('mas_vendidos_amazon') != nuevo:
             book['mas_vendidos_amazon'] = nuevo
-    for campo in ('traductores', 'otros_papeles'):
+    # Traductores e ilustradores guardan su fuente (la ficha leída, D4 tarea 8): sin ella no van al JSON-LD. Un dato que
+    # ya estaba no se pisa; si es el mismo que dice la ficha y le faltaba la fuente, se le pone.
+    fuente = {'origen': 'amazon_ficha_firma', 'url': f"https://www.amazon.es/dp/{record['asin']}",
+              'fecha': str(record['fecha'])[:10]} if record.get('asin') and record.get('fecha') else None
+    for campo in ('traductores', 'ilustradores', 'otros_papeles'):
         valor = ficha.get(campo)
-        if isinstance(valor, list) and valor and not book.get(campo):
+        if not (isinstance(valor, list) and valor):
+            continue
+        con_fuente = campo in PERSONAS_CON_FUENTE and fuente
+        if not book.get(campo):
             book[campo] = valor
+            if con_fuente:
+                book[campo + '_fuente'] = fuente
             puestos.append(campo)
+        elif con_fuente and book[campo] == valor and not book.get(campo + '_fuente'):
+            book[campo + '_fuente'] = fuente
+            puestos.append(campo + '_fuente')
     # Peso y medidas son de una edición: solo si la ficha leída es la del ISBN del libro (la del ASIN de un Kindle o de
     # otra tapa daría las de otro objeto).
     if ficha.get('isbn13') and ficha['isbn13'] == book.get('isbn13'):
