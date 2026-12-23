@@ -68,7 +68,9 @@ def llamar(metodo, url, token, cuerpo=None, dormir=time.sleep, reintentos=8):
         except HTTPError as e:
             if e.code != 429 or intento == reintentos:
                 raise
-            dormir(_espera_429(e, intento))
+            espera = _espera_429(e, intento)
+            _avance(f'429: espero {espera:.0f} s (Retry-After)')
+            dormir(espera)
     raise AssertionError('inalcanzable')
 
 
@@ -118,7 +120,13 @@ def _tabla_ia(filas):
     return out
 
 
+def _avance(texto):
+    """Progreso por stderr: el 23/12/2026 una ejecución se agotó a los 20 min sin decir en qué paso estaba."""
+    print(f'[{time.strftime("%H:%M:%S")}] {texto}', file=sys.stderr, flush=True)
+
+
 def _get(url):
+    _avance(f'sitemap {url}')
     req = Request(url, headers={'User-Agent': 'web-escritor-gsc/1.0'})
     with urlopen(req, timeout=60) as resp:  # noqa: S310  # skipcq: BAN-B310 - sitemap propio por https
         return resp.read().decode('utf-8')
@@ -262,8 +270,13 @@ def main(argv=None):
         paginas = todas[:250]
         cruce = todas_las_paginas(token, inicio, fin, dimensiones=('query', 'page'))
         ia = rendimiento_ia(token, inicio, fin)
+        _avance('Search Analytics hecho; sitemap publicado')
         urls = muestra(urls_del_sitemap(), args.muestra, hoy.isocalendar()[:2]) if args.muestra >= 0 else []
-        inspecciones = [inspeccionar(token, u) for u in urls]
+        inspecciones = []
+        for n, u in enumerate(urls, 1):
+            inspecciones.append(inspeccionar(token, u))
+            if n % 20 == 0 or n == len(urls):
+                _avance(f'inspeccionadas {n}/{len(urls)}')
     except HTTPError as e:
         print(f'Search Console respondió {e.code}: {e.read()[:300].decode("utf-8", "replace")}', file=sys.stderr)
         return 1
