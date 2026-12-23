@@ -1,53 +1,11 @@
 name: Recommendations browser QA
 
 on:
-  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  push:
-    branches: [main]
-    paths:
-      - 'recomendaciones/**'
-      - 'assets/v1-recommendations.css'
-      - 'assets/reading-catalogue.*'
-      - 'assets/guia-web.js'
-      - 'assets/guia-web.css'
-      # guia-web y reading-commerce prueban la portada: #2552 la rehízo sin que este QA corriera tras fusionar (20/12).
-      - 'index.html'
-      - 'assets/v1-portal.*'
-      - 'data/reading-catalogue.json'
-      - 'data/reading-catalogue/*.json'
-      - 'data/reading-catalogue/libros/*.json'
-      - 'scripts/build-reading-catalogue.py'
-      - 'scripts/templates/reading-catalogue.html.tmpl'
-      - 'tests/test-reading-catalogue.py'
-      - 'qa/reading-catalogue-browser.mjs'
-      - 'qa/reading-catalogue-script-failure-smoke.mjs'
-      - 'qa/reading-commerce-browser.mjs'
-      - 'qa/catalogue-ratings-trust.mjs'
-      - 'qa/reading-type-selector-browser.mjs'
-      - 'qa/reading-catalogue-v2-browser.mjs'
-      - 'qa/catalogue-mobile-discovery.mjs'
-      - 'qa/catalogue-pagination-shareable-url.mjs'
-      - 'qa/catalogue-device-matrix.mjs'
-      - 'qa/catalogue-facet-count-parity.mjs'
-      - 'qa/catalogue-sequence-fuzz.mjs'
-      - 'qa/catalogue-facet-count-dependent.mjs'
-      - 'qa/catalogue-filter-matrix.mjs'
-      - 'qa/catalogue-filter-interaction-matrix.mjs'
-      - 'qa/catalogue-filter-parity.mjs'
-      - 'qa/catalogue-filter-reference.mjs'
-      - 'qa/catalogue-random-walk.mjs'
-      - 'qa/catalogue-user-profiles.mjs'
-      - 'qa/reading-upcoming-browser.mjs'
-      - 'qa/guia-web-browser.mjs'
-      - 'qa/reading-novedades-browser.mjs'
-      - 'qa/reading-intake-browser.mjs'
-      - 'tests/test_reading_catalogue_isbn_search_smoke.py'
-      - 'qa/build-reading-scale-fixture.py'
-      - 'assets/reading-market.json'
-      - 'data/reading-authors.json'
-      - 'qa/recommendations-browser.mjs'
-      - '.github/workflows/recommendations-browser-qa.yml'
+  # 23/12 (David): la QA pesada ya no corre en cada push a main (58 pushes/día); de noche y a mano.
   workflow_dispatch:
+
+  schedule:
+    - cron: '5 2 * * *'
 
 permissions:
   contents: read

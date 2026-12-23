@@ -1,16 +1,11 @@
 name: Performance budget QA
 
 on:
-  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  push:
-    branches: [main]
-    paths:
-      - 'assets/**'
-      - 'data/performance-budgets.json'
-      - 'scripts/check-performance-budgets.py'
-      - 'tests/test-performance-budgets.py'
-      - '.github/workflows/performance-budget-qa.yml'
+  # 23/12 (David): la QA pesada ya no corre en cada push a main (58 pushes/día); de noche y a mano.
   workflow_dispatch:
+
+  schedule:
+    - cron: '2 4 * * *'
 
 permissions:
   contents: read

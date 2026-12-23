@@ -481,6 +481,66 @@ def repara_sinopsis_repetida(libros, ctx=None):
     return reparados
 
 
+# --- un sello, una grafía (QA 23/12/2026) ----------------------------------------------------------------------------
+# La tienda escribe el mismo sello de varias formas y la tarjeta y la ficha enseñaban la que trajo cada libro:
+# «Editorial Academica Espanola» (43 libros) junto a «Editorial Académica Española» (19), «Almuzarauniversidad» (12)
+# junto a «Almuzara Universidad», «Lulu Press, Inc.» junto a «Lulu Press». La página del sello ya los junta
+# (reading_catalogue_publishers.publisher_key, #2735); el nombre visible no. Solo se unifican grafías que difieren en
+# tildes, mayúsculas, espacios, puntuación o forma jurídica final: palabras distintas («Arco Libros» / «Editorial
+# Arco», «Independiente» / «Editorial Independiente») pueden ser sellos distintos y no se tocan.
+def clave_de_grafia(nombre):
+    """Nombre del sello sin tildes, mayúsculas, espacios, puntuación ni forma jurídica final ('' si no queda nada)."""
+    from reading_catalogue_publishers import LEGAL_FORM
+    texto = ' '.join(str(nombre or '').split())
+    for _ in range(2):
+        texto = LEGAL_FORM.sub('', texto).strip(' ,.')
+    plano = unicodedata.normalize('NFKD', texto.casefold())
+    return re.sub(r'[^a-z0-9]', '', ''.join(c for c in plano if not unicodedata.combining(c)))
+
+
+def _preferencia_de_grafia(nombre, veces):
+    """Orden de la grafía que se queda: con tildes o eñes, sin forma jurídica, con las palabras separadas, la más
+    usada; a igualdad, la primera en orden alfabético (determinista). Una letra suelta no cuenta como palabra:
+    «Teresa I Sabel Molinas» no gana a «Teresa Isabel Molinas» por partir el nombre."""
+    from reading_catalogue_publishers import LEGAL_FORM
+    acentos = sum(1 for c in nombre if c.isalpha() and not c.isascii())
+    palabras = sum(1 for w in nombre.split() if len(w.strip('.,')) > 1)
+    return (-acentos, bool(LEGAL_FORM.search(nombre)), -palabras, -veces, nombre)
+
+
+def grafias_de_editorial(libros):
+    """{grafía distinta: grafía que se queda} de los sellos escritos de varias formas en las fichas publicadas.
+    El detector del contrato tests/test_editorial_grafia_unica.py."""
+    veces = {}
+    for libro in libros:
+        nombre = libro.get('editorial')
+        if libro.get('estado') == 'publicado' and isinstance(nombre, str) and nombre.strip():
+            veces[nombre] = veces.get(nombre, 0) + 1
+    grupos = {}
+    for nombre in veces:
+        if clave := clave_de_grafia(nombre):
+            grupos.setdefault(clave, []).append(nombre)
+    cambios = {}
+    for nombres in grupos.values():
+        if len(nombres) > 1:
+            queda = min(nombres, key=lambda n: _preferencia_de_grafia(n, veces[n]))
+            cambios.update({n: queda for n in nombres if n != queda})
+    return cambios
+
+
+def repara_grafia_de_editorial(libros, ctx=None):
+    """Pone la grafía elegida en todas las fichas (también borradores, para que no vuelva al publicarse).
+    Devuelve los libros cambiados."""
+    elegida = {clave_de_grafia(queda): queda for queda in grafias_de_editorial(libros).values()}
+    reparados = 0
+    for libro in libros:
+        nombre = libro.get('editorial')
+        if isinstance(nombre, str) and (queda := elegida.get(clave_de_grafia(nombre))) and nombre != queda:
+            libro['editorial'] = queda
+            reparados += 1
+    return reparados
+
+
 REGLAS = {
     'dos_puntos': Regla('dos_puntos', detecta_dos_puntos, repara_dos_puntos),
     'precios': Regla('precios', detecta_precios, repara_precios),
@@ -516,6 +576,8 @@ REGLAS_DE_LOTE = {
                     'distintas con el mismo primer autor); detector: titulos_repetidos',
     'sinopsis_repetida': 'scripts/reparar_en_origen.py: sinopsis_repetida_entre_autores (detector, el mismo del contrato '
                          'tests/test_sinopsis_repetida_smoke.py) y repara_sinopsis_repetida (retira la sinopsis que no es suya)',
+    'editorial_grafia_unica': 'scripts/reparar_en_origen.py: grafias_de_editorial (detector, el mismo del contrato '
+                              'tests/test_editorial_grafia_unica.py) y repara_grafia_de_editorial (una grafía por sello)',
 }
 # Contratos sueltos de una familia que sí tienen reparador (el resto de la familia sigue en FAMILIAS).
 FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios', 'test_fecha_publicacion_smoke': 'fecha_imposible',
@@ -541,6 +603,7 @@ CONTRATOS = {
     'test_book_modified_date_parity.ModifiedDateParity.test_dates_match_published_pages': 'fechas_urls',
     'test_reading_display_title.DisplayTitleTest.test_siempre_prefijo_y_nunca_vacio_en_el_catalogo': 'titulo_vacio',
     'test_reading_intake_pipeline.ContractTests.test_catalogue_titles_are_bounded_distinct_and_name_the_author': 'titulo_largo',
+    'test_editorial_grafia_unica.GrafiaUnica.test_tras_reparar_ningun_sello_publicado_conserva_dos_grafias': 'editorial_grafia_unica',
     # Sin reparación de entrada: comparan páginas, índices o relaciones DERIVADAS del catálogo (se regeneran), o
     # exigen una decisión editorial/comercial que ningún script puede tomar.
     'test_reading_affiliate_card_ux': None, 'test_reading_card_contract': None, 'test_reading_catalogue_geo': None,
@@ -584,6 +647,8 @@ def reparar(libros, previos=None, recuperadores=()):
                 cuenta[regla.id] = cuenta.get(regla.id, 0) + 1
     if reparados := repara_sinopsis_repetida(libros):   # regla de lote: mira la sinopsis frente a las de todo el catálogo
         cuenta['sinopsis_repetida'] = reparados
+    if reparados := repara_grafia_de_editorial(libros):   # regla de lote: un sello, una grafía en todo el catálogo
+        cuenta['editorial_grafia_unica'] = reparados
     return cuenta
 
 

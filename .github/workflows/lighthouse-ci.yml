@@ -36,22 +36,7 @@ name: Lighthouse CI
 # del laboratorio, no un defecto: no hay nada que arreglar en las paginas.
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - '**/*.html'
-      - 'assets/**/*.css'
-      - 'assets/**/*.js'
-      - 'assets/**/*.mjs'
-      - 'data/content-registry.json'
-      - 'data/navigation.json'
-      - 'scripts/build-*.py'
-      - 'scripts/site_shell.py'
-      - 'lighthouserc.json'
-      - '.lighthouserc*.json'
-      - 'package.json'
-      - 'package-lock.json'
-      - '.github/workflows/lighthouse-ci.yml'
+  # 23/12 (David): la QA pesada ya no corre en cada push a main (58 pushes/día); de noche y a mano.
   schedule:
     # ADR 0009: auditoría completa de main fuera del camino de cada PR.
     - cron: '47 3 * * *'
