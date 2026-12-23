@@ -13,14 +13,14 @@ PR: #2748 (paso 1, contrato) → #2758 (paso 2, workflows). Ramas `ci/qa-tras-de
 Sin timeouts: los shards duran 22-37 min. El ruido era el mismo fallo real repetido en cada push.
 
 ## Cambio (por método)
-- 58 QA que prueban la web pierden `push`; inventario y `paths` en `config/qa-main.json`.
+- 60 QA que prueban la web pierden `push`; inventario y `paths` en `config/qa-main.json`.
 - `main-qa.yml`: `workflow_run` de «Deploy Pages» (main, success; checkout de `head_sha`) + dispatch. Lanza por
   `workflow_dispatch` solo las QA con `paths` cambiados desde su último run no cancelado. `cada_horas`: reflow, pa11y
-  y lighthouse 4 h; recommendations 3 h.
+  lighthouse y visual 4 h; recommendations 3 h; content-index 2 h (paths `**`: cubre cada commit por acumulación).
 - Concurrencia coalescida en todas (un activo y un pendiente). `inputs.base_sha` sustituye a `github.event.before`.
 - materializar espera también en dispatch de main. pulso/ci_tiempos cuentan workflow_dispatch/workflow_run.
 - Siguen en push: deploy-pages, generados-main, main-contratos, CodeQL, bypass y los checks offline.
-- `content-index-check` y `visual-regression` NO se tocan (alcance de #2741, aún abierta y roja por la regla de dos PR).
+- #2741 y #2748 se fusionaron durante la tarea: rebasado sobre main y `content-index-check`/`visual-regression` incluidos.
 - Dos PR por la regla del ADR 0009: la puerta ejecuta `test_ci_arquitectura` de main.
 
 ## Ahorro estimado
@@ -29,13 +29,12 @@ Sin timeouts: los shards duran 22-37 min. El ruido era el mismo fallo real repet
 ## Verificado en local
 - 388 tests verdes (test_workflow_*, test_ci_* salvo test_ci_relevante [PermissionError del tmp de Windows],
   test_main_qa_seleccion, test_esperar_cache_main, test_qa_tras_fusion, test_pulso, test_night_autorepair,
-  test_puerta_sin_duplicados, test_release_readiness_cubiertos, 4 de la norma). test_ci_arquitectura de la PR A en
-  verde contra main.
+  test_puerta_sin_duplicados, test_release_readiness_cubiertos, test-ci-required-gates-skip, test-link-check-budget,
+  4 de la norma). test_ci_arquitectura de origin/main (#2748) en verde contra el árbol de #2758.
 - CSS: 11 tests de catálogo verdes; 2 necesitan el HTML generado (no está en el worktree, ADR 0002).
 - puerta_previa: 134 contratos (>50), los cubre Actions. Sin actionlint local.
 
 ## Pendiente
-- Fusionar #2748 antes que #2758 (sin ella, «Arquitectura de CI (test de main)» falla en #2758).
 - Primer run real de main-qa tras un despliegue: resumen LANZA/no y dispatch con base_sha.
 - Filas en `.ci/pendientes/actions/`: F.2 (audiolibros/kindle/paginación/portada), F.4 (foco en portada), medir a 48 h
-  y meter content-index-check y visual-regression en qa-main.json cuando entre #2741.
+.

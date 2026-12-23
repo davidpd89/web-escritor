@@ -1,5 +1,6 @@
 """La puerta de PR omite en release-readiness solo lo que content-index-check ejecuta igual tras cada fusión (ADR 0009)."""
 import importlib.util
+import json
 import re
 import tempfile
 import unittest
@@ -38,12 +39,16 @@ class Cubiertos(unittest.TestCase):
                                 f"{text.name} vuelve a recorrer el sitio entero")
 
     def test_content_index_corre_tras_cada_fusion(self):
-        # 23/12 (ADR 0009): los checks omitidos en la puerta los repite content-index-check en cada push a main y de
-        # noche. Con un filtro de rutas, un commit de main podría quedarse sin ellos.
+        # 23/12 (ADR 0009): los checks omitidos en la puerta los repite content-index-check en main y de noche. Desde
+        # el corte del ADR 0004 (23/12) la lanza main-qa tras cada despliegue en verde con paths ['**'] y la base en
+        # su último run: ningún commit de main se queda sin ellos (un filtro de rutas sí podría dejarlo fuera).
         on = WORKFLOW.split("\njobs:")[0]
-        self.assertRegex(on, r"\n  push:\s*\n    branches: \[main\]\s*\n")
+        self.assertNotIn("\n  push:", on)
+        self.assertIn("\n  workflow_dispatch:", on)
         self.assertIn("\n  schedule:", on)
         self.assertNotIn("paths", on)
+        inventario = json.loads((ROOT / 'config' / 'qa-main.json').read_text(encoding='utf-8'))['workflows']
+        self.assertEqual(inventario['content-index-check.yml']['paths'], ['**'])
 
     def test_bloques_plegados_y_literales(self):
         text = (

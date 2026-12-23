@@ -30,6 +30,7 @@ assert 'recheck-link-timeouts.py' in wf and "steps.lychee.outcome == 'failure'" 
     'fewer lychee retries rely on the independent curl recheck step'
 print(f'PASS link check budget: {per_url}s per dead URL, recheck step present, job limit {job_limit} min')
 
-# 18/11: un push a main solo es fatal por los enlaces que trae; se compara con github.event.before.
-assert "github.event_name == 'push' && github.event.before" in wf, 'push a main sin base: hosts ajenos tumban la CI'
+# 18/11: en main solo es fatal un enlace que trae el propio cambio; se compara con lo ya probado. Desde el 23/12
+# (ADR 0004) la lanza main-qa tras desplegar y la base llega en inputs.base_sha (antes, github.event.before).
+assert "github.event_name == 'workflow_dispatch' && inputs.base_sha" in wf, 'main sin base: hosts ajenos tumban la CI'
 assert 'git cat-file -e "$PUSH_BASE^{commit}"' in wf, 'la base del push debe existir antes de usarla'
