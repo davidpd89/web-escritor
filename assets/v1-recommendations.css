@@ -1,5 +1,5 @@
 /* Recommendations V1 — local editorial layer for the three recommendation routes. */
-html.v1 [data-family="recomendaciones"]{--rec-rule:var(--color-border);--rec-blue:#1d4f96;--rec-blue-deep:#0d2c57;--rec-gold:#b8860b}
+html.v1 [data-family="recomendaciones"]{--rec-rule:var(--color-border);--rec-blue:var(--color-accent);--rec-blue-deep:var(--color-accent);--rec-gold:#b8860b}
 
 html.v1 .recommendations-hero{max-width:72rem;padding:clamp(3rem,7vw,7rem) 0 clamp(2.5rem,5vw,5rem);border-bottom:1px solid var(--rec-rule,var(--color-border))}
 html.v1 .recommendations-hero h1{max-width:12ch;margin:.2rem 0 1.15rem;font-family:var(--font-display);font-weight:400;font-size:clamp(3rem,8vw,7rem);line-height:.92;letter-spacing:-.045em;overflow-wrap:anywhere}
@@ -81,31 +81,35 @@ html.v1 [data-family="recomendaciones"] .rec-disclosures{border-left-color:var(-
   html.v1 .recommendations-page .rec-disclosures,html.v1 .recommendations-page .affiliate-disclosure{display:block!important}
 }
 
-/* --- Botón de Telegram (v1-shell.js addTelegramFab) ---------------------
-   Redondo, azul Telegram y con icono: se reconoce sin leer. Ocupa la esquina del asistente (apagado); si el
-   asistente vuelve, sube por encima de «volver arriba». El texto aparece al pasar el ratón o con el foco. */
+/* --- Botón de Telegram (v1-shell.js addTelegramFab): opción B de la maqueta (23/12) -----------
+   Un círculo de 48 px con el icono, fijo en la esquina inferior derecha, en el azul único de la web.
+   Nunca se despliega en pastilla con texto (tapaba la ficha a 1366x768, QA-02): el nombre va en el
+   aria-label. No tapa los filtros: en escritorio van en la columna izquierda; en móvil sube por encima
+   de la barra «Ordenar · Filtrar» y se oculta mientras el panel de filtros está abierto. */
 html.v1 .dp-telegram-fab{
   position:fixed;
   right:max(1rem,env(safe-area-inset-right));
   bottom:max(1rem,env(safe-area-inset-bottom));
   z-index:calc(var(--z-sticky) + 4);
-  display:flex;align-items:center;gap:.5rem;
-  min-width:3.25rem;height:3.25rem;padding:0 .9rem;
-  border-radius:999px;
-  background:#017db8;color:#fff;
-  font:600 .95rem/1 var(--font-ui);
+  display:grid;place-items:center;
+  width:3rem;height:3rem;padding:0;
+  border-radius:50%;
+  background:var(--color-accent);color:#fff;
   text-decoration:none;
-  box-shadow:0 6px 20px rgba(34,158,217,.35),0 2px 6px rgba(23,20,18,.18);
-  transition:background var(--motion-state,.2s) ease,transform var(--motion-state,.2s) ease;
+  box-shadow:0 6px 18px color-mix(in srgb,var(--color-accent) 35%,transparent),0 2px 6px rgba(23,20,18,.18);
+  transition:transform var(--motion-state,.2s) ease,box-shadow var(--motion-state,.2s) ease;
 }
-html.v1 .dp-telegram-fab svg{width:1.5rem;height:1.5rem;fill:currentColor;flex:none}
-html.v1 .dp-telegram-fab__label{display:none;white-space:nowrap}
-html.v1 .dp-telegram-fab:hover,html.v1 .dp-telegram-fab:focus-visible{background:#136b94;color:#fff;transform:translateY(-2px)}
-html.v1 .dp-telegram-fab:hover .dp-telegram-fab__label,html.v1 .dp-telegram-fab:focus-visible .dp-telegram-fab__label{display:inline}
+html.v1 .dp-telegram-fab svg{width:1.45rem;height:1.45rem;fill:currentColor;flex:none;transform:translateX(-1px)}
+html.v1 .dp-telegram-fab__label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+html.v1 .dp-telegram-fab:hover,html.v1 .dp-telegram-fab:focus-visible{color:#fff;transform:translateY(-2px);box-shadow:0 10px 24px color-mix(in srgb,var(--color-accent) 45%,transparent),0 2px 6px rgba(23,20,18,.2)}
 html.v1 .dp-telegram-fab:focus-visible{outline:3px solid var(--focus-color,#4D372C);outline-offset:3px}
 html.v1 body:has(.assistant-widget__launcher) .dp-telegram-fab{bottom:calc(max(1rem,env(safe-area-inset-bottom)) + 124px)}
-/* Sin texto fijo en ningún ancho: a 1366x768 la pastilla ancha tapaba el texto de la ficha (QA-02, 21/12).
-   Solo el círculo; el texto sale al pasar el ratón o con el foco. */
+@media (max-width:900px){
+  /* Por encima de la barra flotante «Ordenar · Filtrar» del catálogo (48 px + 1rem), en la misma esquina. */
+  html.v1 body:has(.catalogue-mobile-tools) .dp-telegram-fab{bottom:calc(max(1rem,env(safe-area-inset-bottom)) + 3.75rem)}
+  /* Con el panel de filtros abierto (hoja inferior) el círculo esperaría encima de las casillas: fuera. */
+  html.v1 body:has(.catalogue-refine[open]) .dp-telegram-fab{display:none}
+}
 @media (max-width:699px){
   /* El aviso de la guía ocupa casi todo el ancho abajo: mientras está abierto, el botón espera. */
   html.v1 body:has(.dp-guia-aviso) .dp-telegram-fab{visibility:hidden}

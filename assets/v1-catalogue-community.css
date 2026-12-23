@@ -18,8 +18,8 @@ html.v1 .catalogue-community__options{margin:.5rem 0 1rem;padding-left:1.25rem;}
 html.v1 .catalogue-community__options li{margin-block:.25rem;}
 html.v1 .catalogue-community__actions{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;}
 html.v1 .catalogue-community__join{display:inline-flex;align-items:center;box-sizing:border-box;max-width:100%;min-height:44px;padding:.5rem 1.1rem;border-radius:999px;color:#fff;text-align:center;font-weight:700;text-decoration:none;}
-html.v1 .catalogue-community__join--telegram{background:#136b94;}
-html.v1 .catalogue-community__join--discord{background:#3d47c4;}
+html.v1 .catalogue-community__join--telegram{background:var(--color-accent);}
+html.v1 .catalogue-community__join--discord{background:var(--marca-discord);}
 html.v1 .catalogue-community__join:hover,html.v1 .catalogue-community__join:focus-visible{filter:brightness(1.12);color:#fff;}
 html.v1 .catalogue-community__note{color:#4b5563;font-size:.875rem;}
 /* Bloque «Novedades de X en Telegram» de fichas y páginas de género: un solo canal, el del género del libro. */

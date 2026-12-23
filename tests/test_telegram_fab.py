@@ -20,14 +20,23 @@ class TelegramFabTest(unittest.TestCase):
         css = (ROOT / "assets" / "v1-recommendations.css").read_text(encoding="utf-8")
         self.assertIn(".dp-telegram-fab{", css)
 
-    def test_label_only_on_hover_or_focus(self):
-        """La etiqueta fija ensanchaba el botón y tapaba texto de la ficha: solo con ratón o foco."""
+    def test_circulo_sin_pastilla(self):
+        """Opción B de la maqueta (23/12): círculo con el icono; la etiqueta nunca se despliega (tapaba la ficha)."""
         css = (ROOT / "assets" / "v1-recommendations.css").read_text(encoding="utf-8")
-        shows = re.findall(r"([^{}]*\.dp-telegram-fab__label)\{display:inline\}", css)
-        self.assertTrue(shows, "la etiqueta debe poder mostrarse con ratón o foco")
-        for selector in shows:
-            for part in selector.split(","):
-                self.assertRegex(part, r":(hover|focus-visible)", f"etiqueta visible sin interacción: {part.strip()}")
+        base = re.search(r"html\.v1 \.dp-telegram-fab\{([^}]*)\}", css)
+        self.assertIsNotNone(base)
+        decl = base.group(1)
+        ancho = re.search(r"(?<![-\w])width:([^;]+);", decl)
+        alto = re.search(r"(?<![-\w])height:([^;]+);", decl)
+        self.assertTrue(ancho and alto and ancho.group(1) == alto.group(1), "el botón debe ser tan ancho como alto")
+        self.assertIn("border-radius:50%", decl)
+        self.assertIn("background:var(--color-accent)", decl, "el azul único de la web, sin azules sueltos")
+        self.assertNotRegex(css, r"\.dp-telegram-fab__label\{display:(inline|block|flex)", "la etiqueta no se muestra")
+
+    def test_no_tapa_los_filtros_en_movil(self):
+        css = (ROOT / "assets" / "v1-recommendations.css").read_text(encoding="utf-8")
+        self.assertIn("body:has(.catalogue-refine[open]) .dp-telegram-fab{display:none}", css)
+        self.assertIn("body:has(.catalogue-mobile-tools) .dp-telegram-fab{bottom:", css)
 
 
 if __name__ == "__main__":

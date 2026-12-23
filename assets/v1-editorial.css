@@ -91,7 +91,7 @@ html.v1 .article-prose>p:first-of-type::first-letter{
   font-size:3.4em;
   font-weight:400;
   line-height:.72;
-  color:#1d4f96;
+  color:var(--color-accent);
   initial-letter:3;
   -webkit-initial-letter:3;
   margin-right:.08em;

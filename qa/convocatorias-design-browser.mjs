@@ -29,7 +29,7 @@ const radarGenreCount = genre => RADAR_DEFAULT.filter(item => (item.genres || []
 const radarSoonCount = RADAR_ITEMS.filter(item => { const d = dayDiff(item.deadline); return d >= 0 && d <= 7; }).length;
 
 const BLUE = 'rgb(29, 79, 150)';
-const BLUE_DEEP = 'rgb(13, 44, 87)';
+const BLUE_DEEP = 'rgb(29, 79, 150)';
 const GOLD = 'rgb(184, 134, 11)';
 const GOLD_TEXT = 'rgb(155, 110, 0)';
 const PALE = 'rgb(238, 250, 255)';
@@ -219,7 +219,7 @@ try {
       assert.equal(columnCount(hero.gridTemplateColumns), width > 900 ? 2 : 1, `${name}: seam 901/900 del hero incorrecto`);
       assert.ok(hero.backgroundImage.includes(BLUE) && hero.backgroundImage.includes(GOLD), `${name}: hero pierde la doble regla azul/dorado`);
       assert.equal(heroTitle.color, BLUE, `${name}: H1 pierde el azul del radar`);
-      assert.ok(heroTitle.fontFamily.includes('Instrument Serif'), `${name}: H1 pierde la tipografía editorial`);
+      assert.ok(heroTitle.fontFamily.includes('Manrope'), `${name}: H1 fuera del estilo único de título (Manrope 800)`);
       assert.equal(heroEyebrow.color, GOLD_TEXT, `${name}: eyebrow pierde el dorado AA`);
       assert.ok(heroNote.boxShadow.includes(BLUE) && heroNote.boxShadow.includes(GOLD), `${name}: aviso de confianza pierde rails`);
       assert.ok(calendar.boxShadow.includes(GOLD), `${name}: acción de calendario pierde acento temporal`);

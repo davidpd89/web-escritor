@@ -9,7 +9,7 @@ fs.mkdirSync(OUT, { recursive: true });
 const editorialData = JSON.parse(fs.readFileSync('editoriales/editoriales-data.json', 'utf8')).publishers;
 
 const BLUE = 'rgb(29, 79, 150)';
-const BLUE_DEEP = 'rgb(13, 44, 87)';
+const BLUE_DEEP = 'rgb(29, 79, 150)';
 const GOLD = 'rgb(184, 134, 11)';
 const GOLD_TEXT = 'rgb(155, 110, 0)';
 const PALE = 'rgb(238, 250, 255)';

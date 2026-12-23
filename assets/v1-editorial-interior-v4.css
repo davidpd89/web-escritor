@@ -12,7 +12,7 @@
   --dp-v4-rule:rgba(0,0,0,.18);
   --dp-v4-rule-soft:rgba(0,0,0,.10);
   --dp-v4-blue:#d7e9ef;
-  --dp-v4-blue-ink:#254f60;
+  --dp-v4-blue-ink:var(--color-accent);
   --dp-v4-sage:#dfe6dc;
   --dp-v4-sage-ink:#3d5747;
   --dp-v4-blush:#eadedb;
@@ -107,12 +107,12 @@ html.v1 .section-context__links a[aria-current="page"]{
   font-weight:600;
 }
 html.v1[data-editorial-context="manecillas"]{--dp-context-hover:#eadedb;--dp-context-active:#e5d4d0;--dp-context-ink:#67473c}
-html.v1[data-editorial-context="samuel"]{--dp-context-hover:#d7e9ef;--dp-context-active:#c9e1e8;--dp-context-ink:#254f60}
+html.v1[data-editorial-context="samuel"]{--dp-context-hover:#d7e9ef;--dp-context-active:#c9e1e8;--dp-context-ink:var(--color-accent)}
 html.v1[data-editorial-context="obras"]{--dp-context-hover:#eee8dc;--dp-context-active:#e5ddcf;--dp-context-ink:#56473b}
 html.v1[data-editorial-context="cuaderno"]{--dp-context-hover:#eee8dc;--dp-context-active:#e5ddcf;--dp-context-ink:#574d41}
 html.v1[data-editorial-context="herramientas"]{--dp-context-hover:#dfe6dc;--dp-context-active:#d3ddd0;--dp-context-ink:#3d5747}
 html.v1[data-editorial-context="autor"]{--dp-context-hover:#eadedb;--dp-context-active:#e4d3cf;--dp-context-ink:#69483f}
-html.v1[data-editorial-context="prensa"]{--dp-context-hover:#d7e9ef;--dp-context-active:#c9e1e8;--dp-context-ink:#254f60}
+html.v1[data-editorial-context="prensa"]{--dp-context-hover:#d7e9ef;--dp-context-active:#c9e1e8;--dp-context-ink:var(--color-accent)}
 
 /* ---------------------------------------------------------------------
    Compact type scale: readable at publication density, never billboard UI. */

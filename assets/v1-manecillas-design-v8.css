@@ -4,9 +4,9 @@
    keeps this PR page-scoped without rewriting generated shell markup. */
 
 html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]){
-  --man-blue:#1d4f96;
-  --man-blue-deep:#0d2c57;
-  --man-header-blue:#0a4d9f;
+  --man-blue:var(--color-accent);
+  --man-blue-deep:var(--color-accent);
+  --man-header-blue:var(--color-accent);
   --man-gold:#b8860b;
   --man-neutral:#6f6a64;
   --man-pale:#eefaff;
@@ -15,9 +15,9 @@ html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]){
 
 /* Context navigation + shell. */
 html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .section-context{
-  border-color:rgba(29,79,150,.22);
+  border-color:color-mix(in srgb,var(--color-accent) 22%,transparent);
   background:#fff;
-  box-shadow:0 1px 0 rgba(29,79,150,.08),0 5px 14px rgba(23,20,18,.025);
+  box-shadow:0 1px 0 color-mix(in srgb,var(--color-accent) 8%,transparent),0 5px 14px rgba(23,20,18,.025);
 }
 html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .section-context__title{color:var(--man-blue)}
 html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .section-context__links a[aria-current="page"]{
@@ -29,7 +29,7 @@ html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .
 }
 html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) :is(.header-search,.header-home,.header-sitemap,.header-contact,.explore-trigger):hover,
 html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) :is(.header-search,.header-home,.header-sitemap,.header-contact,.explore-trigger):focus-visible{
-  color:var(--man-header-blue);background:var(--man-pale);border-color:rgba(10,77,159,.22)
+  color:var(--man-header-blue);background:var(--man-pale);border-color:color-mix(in srgb,var(--color-accent) 22%,transparent)
 }
 html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .explore-dialog{border-right-color:var(--man-blue)}
 html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .explore-dialog__head{border-bottom-color:var(--man-gold)}
@@ -173,7 +173,7 @@ html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .
   border:1px solid var(--man-blue);border-bottom:2px solid var(--man-gold);background:var(--man-pale);background-image:none
 }
 html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .book-page--manecillas .availability-list dl{border-top:1.5px solid var(--man-blue)}
-html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .book-page--manecillas .availability-list dl>div{border-bottom:1px solid rgba(29,79,150,.45)}
+html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .book-page--manecillas .availability-list dl>div{border-bottom:1px solid color-mix(in srgb,var(--color-accent) 45%,transparent)}
 html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .book-page--manecillas .availability-list dt{color:var(--man-neutral)}
 html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .book-page--manecillas .availability-list dd{color:var(--man-ink)}
 
@@ -182,7 +182,7 @@ html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .
   margin-top:clamp(1rem,2vw,1.6rem);padding:clamp(2rem,4vw,3.2rem) clamp(1rem,2.4vw,1.8rem);
   border:1px solid var(--man-blue);border-bottom:2px solid var(--man-gold);background:linear-gradient(180deg,#fff,var(--man-pale));background-image:linear-gradient(180deg,#fff,var(--man-pale))
 }
-html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .book-page--manecillas .book-newsletter .form-input{border-color:rgba(29,79,150,.55);background:#fff}
+html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .book-page--manecillas .book-newsletter .form-input{border-color:color-mix(in srgb,var(--color-accent) 55%,transparent);background:#fff}
 html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .book-page--manecillas .book-newsletter .form-input:focus{border-color:var(--man-blue);outline-color:var(--man-gold)}
 html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .book-page--manecillas .book-newsletter .form-submit{border-color:var(--man-blue);background:var(--man-blue);color:#fff}
 html.v1[data-editorial-context="manecillas"] body:not([data-reading-progress]) .book-page--manecillas .book-newsletter .form-submit:hover,

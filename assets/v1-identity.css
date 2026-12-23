@@ -360,13 +360,13 @@ html.v1 [data-family="identity"] .contact-card .text-action{
    Premios, Eventos or Prensa without adding an artificial page class. */
 @media screen{
   html.v1[data-editorial-context="autor"]:has(link[rel="canonical"][href="https://davidportodiaz.com/autor"]){
-    --author-blue:#1d4f96;
-    --author-blue-deep:#0d2c57;
+    --author-blue:var(--color-accent);
+    --author-blue-deep:var(--color-accent);
     --author-gold:#b8860b;
     --author-gold-text:#956900;
     --author-pale:#f1f9ff;
-    --author-rule:rgba(29,79,150,.24);
-    --author-rule-soft:rgba(29,79,150,.13);
+    --author-rule:color-mix(in srgb,var(--color-accent) 24%,transparent);
+    --author-rule-soft:color-mix(in srgb,var(--color-accent) 13%,transparent);
     --author-ink:#070707;
     --author-muted:#68645f;
   }

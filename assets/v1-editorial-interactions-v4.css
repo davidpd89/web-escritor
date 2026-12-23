@@ -2,7 +2,7 @@
    it does not lift cards, scale text or introduce app-like animation. */
 @media (hover:hover) and (pointer:fine){
   html.v1 .explore-row{transition:background 120ms ease,color 120ms ease}
-  html.v1 .explore-row:hover{background:#d7e9ef;color:#254f60}
+  html.v1 .explore-row:hover{background:#d7e9ef;color:var(--color-accent)}
 
   html.v1 :is(.cuaderno-entry,.book-theme,.related-primary,.spec-ledger>div,.book-meta-ledger>div){
     transition:background 120ms ease,color 120ms ease;
@@ -12,7 +12,7 @@
   }
 
   html.v1 .editorial-continuity__links a{transition:background 120ms ease,color 120ms ease}
-  html.v1 .editorial-continuity__links a:hover{background:var(--dp-context-hover,#d7e9ef);color:var(--dp-context-ink,#254f60)}
+  html.v1 .editorial-continuity__links a:hover{background:var(--dp-context-hover,#d7e9ef);color:var(--dp-context-ink,var(--color-accent))}
 }
 
 html.v1 :is(.cuaderno-entry,.book-theme,.related-primary,.spec-ledger>div,.book-meta-ledger>div):focus-within,

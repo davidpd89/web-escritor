@@ -14,7 +14,7 @@ const viewports = [
 ];
 
 const BLUE='rgb(29, 79, 150)';
-const BLUE_DEEP='rgb(13, 44, 87)';
+const BLUE_DEEP='rgb(29, 79, 150)';
 const GOLD_TEXT='rgb(149, 105, 0)';
 
 function columns(value){

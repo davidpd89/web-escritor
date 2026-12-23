@@ -27,9 +27,15 @@
   --color-text:var(--dp-ink);
   --color-muted:#50565b;
   --color-border:rgba(0,0,0,.18);
+  /* Un solo azul (23/12): el único literal azul de toda la web. Enlaces, hover, botones, títulos y
+     cada --familia-blue apuntan aquí; 8,0:1 sobre blanco (AA y AAA). Las transparencias se hacen con
+     color-mix(in srgb,var(--color-accent) N%,transparent). Contrato: tests/test_un_solo_azul.py. */
   --color-accent:#1d4f96;
-  --color-accent-strong:#1d4f96;
-  --color-accent-hover:#0d2c57;
+  --color-accent-strong:var(--color-accent);
+  --color-accent-hover:var(--color-accent);
+  /* Colores de marca: solo para el icono de cada red, nunca para texto ni enlaces. */
+  --marca-telegram:#229ed9;
+  --marca-discord:#5865f2;
   --color-on-inverse:var(--dp-paper);
   --focus-color:var(--dp-walnut);
   --home-image-blue:#f1f8fc;
@@ -47,6 +53,12 @@
   --font-ui:"Manrope","Manrope Fallback","Manrope Fallback DejaVu","Avenir Next",Avenir,"Segoe UI",sans-serif;
   --font-reading:"Newsreader","Newsreader Fallback","Newsreader Fallback Liberation","Newsreader Fallback DejaVu","Iowan Old Style",Charter,Georgia,serif;
   --font-script:"Allura","Allura Fallback","Allura Fallback DejaVu","Segoe Script","Bradley Hand",cursive;
+
+  /* Escala de títulos (23/12): un único h1 en toda la web, Manrope 800; h2 y h3 bajan en proporción.
+     La regla que la aplica vive al final de v1-shell.css (la hoja común de todas las páginas). */
+  --titulo-h1:clamp(1.85rem,1.4rem + 1.9vw,2.75rem);
+  --titulo-h2:clamp(1.35rem,1.18rem + .8vw,1.85rem);
+  --titulo-h3:clamp(1.1rem,1.03rem + .3vw,1.28rem);
 
   --text-xs:clamp(.72rem,.7rem + .1vw,.78rem);
   --text-sm:clamp(.8rem,.77rem + .14vw,.89rem);

@@ -1,14 +1,14 @@
 /* /comunidad/: canales de Telegram y servidor de Discord. Mismo vocabulario visual que /apoyar/. */
 html.v1 [data-family="community"] {
-  --cm-blue: #1d4f96;
-  --cm-blue-dark: #0d2c57;
+  --cm-blue: var(--color-accent);
+  --cm-blue-dark: var(--color-accent);
   --cm-ink: #2a2e31;
   --cm-tint: #eefaff;
   --cm-gold-text: #7a5a07;
-  --cm-telegram: #229ed9;
-  --cm-telegram-text: #136b94;
-  --cm-discord: #5865f2;
-  --cm-discord-text: #3d47c4;
+  --cm-telegram: var(--marca-telegram);
+  --cm-telegram-text: var(--color-accent);
+  --cm-discord: var(--marca-discord);
+  --cm-discord-text: var(--marca-discord);
   max-width: 60rem;
   margin: 0 auto;
   padding: 1.5rem var(--page-gutter) 3.5rem;

@@ -147,16 +147,16 @@ html.v1[data-lrb-home="true"] .site-footer::before{
   left:0;
   right:0;
   height:6.5px;
-  background-image:linear-gradient(#1d4f96,#1d4f96),linear-gradient(#b8860b,#b8860b);
+  background-image:linear-gradient(var(--color-accent),var(--color-accent)),linear-gradient(#b8860b,#b8860b);
   background-repeat:no-repeat,no-repeat;
   background-size:100% 1.5px,100% 1.5px;
   background-position:left top,left bottom;
   pointer-events:none;
 }
-html.v1[data-lrb-home="true"] .site-footer h2{color:#1d4f96}
+html.v1[data-lrb-home="true"] .site-footer h2{color:var(--color-accent)}
 html.v1[data-lrb-home="true"] .site-footer a:hover,
 html.v1[data-lrb-home="true"] .site-footer a:focus-visible{
-  color:#1d4f96;
+  color:var(--color-accent);
   text-decoration-color:#b8860b;
 }
 /* Social icons fill blue on interaction; keep their glyphs white rather than
@@ -165,7 +165,7 @@ html.v1[data-lrb-home="true"] .site-footer .social-icon:hover,
 html.v1[data-lrb-home="true"] .site-footer .social-icon:focus-visible{color:#fff}
 html.v1[data-lrb-home="true"] .site-footer .footer-legal{border-top-color:#b8860b}
 html.v1[data-lrb-home="true"] .site-footer .footer-email{
-  color:#1d4f96;
+  color:var(--color-accent);
   border-bottom-color:#b8860b;
 }
 
@@ -173,15 +173,15 @@ html.v1[data-lrb-home="true"] .site-footer .footer-email{
    blue primary ring and thin gold outer ring echo the avatar/photo framing
    without introducing another shape or colour system. */
 html.v1[data-lrb-home="true"] .back-to-top{
-  border-color:#1d4f96;
+  border-color:var(--color-accent);
   background:#fff;
-  color:#1d4f96;
+  color:var(--color-accent);
   box-shadow:0 0 0 2px #fff,0 0 0 3px #b8860b,0 5px 18px rgba(23,20,18,.09);
 }
 html.v1[data-lrb-home="true"] .back-to-top:hover,
 html.v1[data-lrb-home="true"] .back-to-top:focus-visible{
-  border-color:#1d4f96;
-  background:#1d4f96;
+  border-color:var(--color-accent);
+  background:var(--color-accent);
   color:#fff;
 }
 
@@ -198,15 +198,15 @@ html.v1[data-lrb-home="true"] body .header-contact:hover,
 html.v1[data-lrb-home="true"] body .header-contact:focus-visible,
 html.v1[data-lrb-home="true"] body .explore-trigger:hover,
 html.v1[data-lrb-home="true"] body .explore-trigger:focus-visible{
-  color:#0a4d9f;
+  color:var(--color-accent);
   background:#eefaff;
-  border-color:rgba(10,77,159,.22);
+  border-color:color-mix(in srgb,var(--color-accent) 22%,transparent);
 }
 html.v1[data-lrb-home="true"] body .header-buy:hover,
 html.v1[data-lrb-home="true"] body .header-buy:focus-visible{
   color:#fff;
-  background:#0a4d9f;
-  border-color:#0a4d9f;
+  background:var(--color-accent);
+  border-color:var(--color-accent);
 }
 html.v1[data-lrb-home="true"] .masthead-nav__item>a:hover,
 html.v1[data-lrb-home="true"] .masthead-nav__item>a:focus-visible,
@@ -214,7 +214,7 @@ html.v1[data-lrb-home="true"] .masthead-nav__submenu-trigger:hover,
 html.v1[data-lrb-home="true"] .masthead-nav__submenu-trigger:focus-visible,
 html.v1[data-lrb-home="true"] .masthead-nav__submenu a:hover,
 html.v1[data-lrb-home="true"] .masthead-nav__submenu a:focus-visible{
-  color:#1d4f96;
+  color:var(--color-accent);
   background:#eefaff;
 }
 
@@ -386,15 +386,15 @@ html.v1 [data-family="books-index"] #recursos .ledger__action{
    DESIGN / LIBROS INDEX — continuation of PR #163 (HOME visual contract).
    Scoped to data-editorial-context="obras", whose public hub is /libros/.
    This is a visual migration only: content, URLs, JSON-LD and page order stay
-   untouched. Blue #1d4f96 + gold #b8860b carry the same semantics as HOME. */
+   untouched. Blue var(--color-accent) + gold #b8860b carry the same semantics as HOME. */
 html.v1[data-editorial-context="obras"]{
-  --books-blue:#1d4f96;
-  --books-blue-deep:#0d2c57;
+  --books-blue:var(--color-accent);
+  --books-blue-deep:var(--color-accent);
   --books-gold:#b8860b;
   --books-neutral:#6f6a64;
   --dp-context-hover:#eefaff;
   --dp-context-active:#e8f4fb;
-  --dp-context-ink:#1d4f96;
+  --dp-context-ink:var(--color-accent);
 }
 html.v1[data-editorial-context="obras"] body{background:#fff}
 
@@ -450,7 +450,7 @@ html.v1[data-editorial-context="obras"] .section-context__links a[aria-current="
   pointer-events:none;
 }
 
-/* Header + drawer interaction states match HOME. #0a4d9f remains the brand
+/* Header + drawer interaction states match HOME. var(--color-accent) remains the brand
    blue only for utility-header controls; content uses --books-blue. */
 html.v1[data-editorial-context="obras"] body .header-search:hover,
 html.v1[data-editorial-context="obras"] body .header-search:focus-visible,
@@ -462,15 +462,15 @@ html.v1[data-editorial-context="obras"] body .header-contact:hover,
 html.v1[data-editorial-context="obras"] body .header-contact:focus-visible,
 html.v1[data-editorial-context="obras"] body .explore-trigger:hover,
 html.v1[data-editorial-context="obras"] body .explore-trigger:focus-visible{
-  color:#0a4d9f;
+  color:var(--color-accent);
   background:#eefaff;
-  border-color:rgba(10,77,159,.22);
+  border-color:color-mix(in srgb,var(--color-accent) 22%,transparent);
 }
 html.v1[data-editorial-context="obras"] body .header-buy:hover,
 html.v1[data-editorial-context="obras"] body .header-buy:focus-visible{
   color:#fff;
-  background:#0a4d9f;
-  border-color:#0a4d9f;
+  background:var(--color-accent);
+  border-color:var(--color-accent);
 }
 html.v1[data-editorial-context="obras"] .explore-dialog{border-right-color:var(--books-blue)}
 html.v1[data-editorial-context="obras"] .explore-dialog__head{border-bottom-color:var(--books-gold)}

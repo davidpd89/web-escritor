@@ -255,10 +255,10 @@ html.v1 .catalogue-formats__audible small{font:inherit;}
 html.v1 .catalogue-formats h2{margin:0 0 .5rem;color:var(--catalogue-blue);font:600 .72rem/1.3 var(--font-ui);letter-spacing:.08em;text-transform:uppercase;}
 html.v1 .catalogue-formats ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.4rem;margin:0;padding:0;list-style:none;}
 html.v1 .catalogue-format{display:flex;flex-direction:column;justify-content:center;gap:.1rem;min-height:56px;padding:.45rem .6rem;border:2px solid var(--catalogue-gold);border-radius:10px;background:#fffaf0;color:#5a5650;font:600 .72rem/1.25 var(--font-ui);text-decoration:none;}
-html.v1 .catalogue-format strong{color:var(--catalogue-deep,#1d3a5f);font:700 1.1rem/1.2 var(--font-ui);white-space:nowrap;}
+html.v1 .catalogue-format strong{color:var(--catalogue-deep,var(--color-accent));font:700 1.1rem/1.2 var(--font-ui);white-space:nowrap;}
 html.v1 .catalogue-format.is-trial strong{font-size:.9rem;white-space:normal;overflow-wrap:anywhere;}
-html.v1 a.catalogue-format:focus-visible{background:var(--catalogue-gold);color:var(--catalogue-deep,#1d3a5f);}
-@media(hover:hover){html.v1 a.catalogue-format:hover{background:var(--catalogue-gold);color:var(--catalogue-deep,#1d3a5f);}}
+html.v1 a.catalogue-format:focus-visible{background:var(--catalogue-gold);color:var(--catalogue-deep,var(--color-accent));}
+@media(hover:hover){html.v1 a.catalogue-format:hover{background:var(--catalogue-gold);color:var(--catalogue-deep,var(--color-accent));}}
 html.v1 .catalogue-format.is-primary{border-color:#c7861a;background:#fff1cc;box-shadow:inset 0 0 0 1px #c7861a;}
 html.v1 .catalogue-format.is-missing{border:1px dashed var(--catalogue-rule);background:#f4f4f2;color:#67635e;}
 html.v1 .catalogue-format.is-missing strong{color:#67635e;font-weight:600;}
@@ -340,27 +340,27 @@ html.v1 [data-genero="romantasy"]{--genre-accent:#db2777;--genre-bg:#fce7f3;--ge
 html.v1 [data-genero="romance"]{--genre-accent:#e11d48;--genre-bg:#ffe4e6;--genre-ink:#9f1239;}
 html.v1 [data-genero="thriller"]{--genre-accent:#475569;--genre-bg:#e2e8f0;--genre-ink:#334155;}
 html.v1 [data-genero="terror"]{--genre-accent:#dc2626;--genre-bg:#fee2e2;--genre-ink:#991b1b;}
-html.v1 [data-genero="cifi"]{--genre-accent:#2563eb;--genre-bg:#dbeafe;--genre-ink:#1e40af;}
+html.v1 [data-genero="cifi"]{--genre-accent:var(--color-accent);--genre-bg:#dbeafe;--genre-ink:var(--color-accent);}
 html.v1 [data-genero="historia"]{--genre-accent:#b45309;--genre-bg:#fef3c7;--genre-ink:#78350f;}
 html.v1 [data-genero="infantil"]{--genre-accent:#16a34a;--genre-bg:#dcfce7;--genre-ink:#166534;}
 html.v1 [data-genero="narrativa"]{--genre-accent:#0d9488;--genre-bg:#ccfbf1;--genre-ink:#115e59;}
 html.v1 [data-genero="ensayo"]{--genre-accent:#64748b;--genre-bg:#f1f5f9;--genre-ink:#334155;}
 html.v1 [data-genero="comic"]{--genre-accent:#ea580c;--genre-bg:#ffedd5;--genre-ink:#9a3412;}
-html.v1 [data-genero="poesia"]{--genre-accent:#4f46e5;--genre-bg:#e0e7ff;--genre-ink:#3730a3;}
+html.v1 [data-genero="poesia"]{--genre-accent:var(--color-accent);--genre-bg:#e0e7ff;--genre-ink:var(--color-accent);}
 html.v1 [data-genero="bienestar"]{--genre-accent:#0891b2;--genre-bg:#cffafe;--genre-ink:#155e75;}
 html.v1 .catalogue-card[data-genero]{border-top:4px solid var(--genre-accent);}
 html.v1 .catalogue-tags a[data-genero]{background:var(--genre-bg);color:var(--genre-ink);border-color:var(--genre-accent);}
 html.v1 .catalogue-card .catalogue-tags--compact a{font-size:.8125rem;}
 html.v1 .catalogue-author-hero[data-genero]{border-top:6px solid var(--genre-accent);padding-top:1rem;}
 html.v1 .genre-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 0;}
-html.v1 .genre-actions a{display:inline-flex;align-items:center;min-height:44px;padding:.55rem 1rem;border-radius:8px;background:var(--genre-ink,#1e3a8a);color:#fff;font:700 .95rem/1.2 var(--font-ui);text-decoration:none;}
+html.v1 .genre-actions a{display:inline-flex;align-items:center;min-height:44px;padding:.55rem 1rem;border-radius:8px;background:var(--genre-ink,var(--color-accent));color:#fff;font:700 .95rem/1.2 var(--font-ui);text-decoration:none;}
 html.v1 .genre-actions a:hover{text-decoration:underline;}
-html.v1 .genre-actions a:focus-visible{outline:3px solid var(--genre-accent,#1e3a8a);outline-offset:3px;}
+html.v1 .genre-actions a:focus-visible{outline:3px solid var(--genre-accent,var(--color-accent));outline-offset:3px;}
 html.v1 #genre-recent,html.v1 #genre-upcoming{scroll-margin-top:100px;}
 html.v1 [aria-labelledby="genres-list"] li[data-genero]{border-top:4px solid var(--genre-accent);border-radius:8px;}
 html.v1 [aria-labelledby="genres-list"] li[data-genero] > a > span{display:block;background:var(--genre-bg);color:var(--genre-ink);padding:.5rem;border-radius:6px;font-weight:700;}
 html.v1 .genre-stats strong{font-size:1.2rem;color:#1e293b;font-variant-numeric:tabular-nums;}
-html.v1 .genre-upcoming{display:block;width:fit-content;max-width:100%;margin-top:.35rem;padding:.15rem .45rem;background:#dbeafe;color:#1e40af;border-radius:5px;font-size:.75rem;font-weight:600;}
+html.v1 .genre-upcoming{display:block;width:fit-content;max-width:100%;margin-top:.35rem;padding:.15rem .45rem;background:#dbeafe;color:var(--color-accent);border-radius:5px;font-size:.75rem;font-weight:600;}
 html.v1 .author-book-count{margin:.3rem 0;color:#475569;font-size:.8125rem;}
 html.v1 .author-book-count strong{color:#1e293b;font-size:1.25rem;font-variant-numeric:tabular-nums;}
 html.v1 .catalogue-card[data-genero] .catalogue-author-photo--initials{background:var(--genre-bg);color:var(--genre-ink);border:2px solid var(--genre-accent);}
@@ -459,7 +459,6 @@ html.v1 .catalogue-sort-sheet::backdrop,html.v1 dialog.catalogue-refine::backdro
   /* Sin hueco final (P10-8), salvo mientras el aviso flotante de la guía está en pantalla: sin ese margen tapaba el final de la página. */
   html.v1 body:has(.dp-guia-aviso) .catalogue-layout{padding-bottom:4rem;}
   html.v1 body:has(.catalogue-layout) .dp-guia-aviso{position:fixed;bottom:calc(5rem + env(safe-area-inset-bottom));}
-  html.v1 body:has(.catalogue-layout) .dp-telegram-fab{display:none;}
 }
 /* Escritorio (20/12): el aviso de la guía, abajo a la izquierda, tapaba la columna de filtros («Género», «Formato»):
    en el catálogo va abajo a la derecha, sobre la rejilla, donde no oculta ningún control. */
@@ -510,7 +509,6 @@ html.v1 .catalogue-sort select{max-width:min(16rem,100%);box-shadow:none;font-si
 html.v1 .catalogue-daily{margin:.5rem 0 1rem;color:var(--color-muted);font-size:.85rem;}
 html.v1 .catalogue-daily[hidden]{display:none;}
 html.v1 .catalogue-intro{max-width:62ch;margin:2rem auto 1rem;text-align:center;font-size:.85rem;line-height:1.6;color:var(--color-muted);}
-html.v1 body:has(.catalogue-view-row) .dp-telegram-fab{display:none;}
 /* Orden con aspecto de selector (P10-2, 17/12): caja, icono de ordenar y flecha; antes parecía texto suelto. */
 html.v1 .reading-catalogue .catalogue-results-controls .catalogue-sort select{width:auto;min-width:min(10.5rem,100%);max-width:100%;min-height:44px;padding:.3rem 2.2rem;border:1px solid var(--catalogue-rule);border-radius:999px;background-color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2317141299' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 2.5v11M2.5 11 5 13.5 7.5 11M11 13.5v-11M8.5 5 11 2.5 13.5 5'/%3E%3C/svg%3E"),linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:.8rem 50%,calc(100% - 1.1rem) 52%,calc(100% - .75rem) 52%;background-size:1rem 1rem,.35rem .35rem,.35rem .35rem;background-repeat:no-repeat;color:var(--catalogue-deep);cursor:pointer;}
 @media(max-width:600px){
@@ -621,7 +619,7 @@ html.v1 .catalogue-card[data-card="libro"] .catalogue-author a{font-weight:600;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{margin:.2rem 0 0;color:#5a6066;font-size:.75rem;letter-spacing:.01em;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact{gap:.3rem;margin:.6rem 0 0;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact li::after{content:none!important;}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact a,html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact span{min-height:24px;padding:.1rem .55rem;border:1px solid #2f4f5c40;border-radius:999px;background:#eef3f5;color:#1f3a45;font-weight:600;font-size:.72rem;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact a,html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact span{min-height:24px;padding:.1rem .55rem;border:1px solid #2f4f5c40;border-radius:999px;background:#eef3f5;color:var(--color-accent);font-weight:600;font-size:.72rem;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-card__description{color:#4a5056;font-size:.8125rem}
 @media(max-width:700px){
   html.v1 .reading-catalogue .catalogue-heading{margin:.5rem 0 .5rem;}
@@ -650,7 +648,7 @@ html.v1 .reading-catalogue .catalogue-search-area input[type="search"]{border:2p
 html.v1 .reading-catalogue .catalogue-search-area input[type="search"]:focus-visible{outline:3px solid #2f4f5c55;outline-offset:2px;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format__off{font-size:.7rem;font-weight:700;color:#b3261e;}
 @media(max-width:700px){
-  html.v1 .catalogue-mobile-tools{background:var(--catalogue-deep);box-shadow:0 10px 30px #0b2a4a55;}
+  html.v1 .catalogue-mobile-tools{background:var(--catalogue-deep);box-shadow:0 10px 30px color-mix(in srgb,var(--color-accent) 33.3%,transparent);}
 
   html.v1 .reading-catalogue .catalogue-mobile-tools button,html.v1 .reading-catalogue .catalogue-mobile-tools .catalogue-refine-toggle{white-space:normal;text-align:center;word-break:keep-all;overflow-wrap:normal;padding-inline:clamp(.6rem,2.5vw,1.15rem);}
 }

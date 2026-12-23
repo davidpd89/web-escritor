@@ -1,5 +1,5 @@
 /* Assistant Editorial V2 — conversation as an editorial surface, not a SaaS chat skin. */
-.assistant-shell{max-width:980px;margin-inline:auto;--assistant-blue:#1d4f96;--assistant-blue-deep:#0d2c57;--assistant-gold:#b8860b;--assistant-pale:#eefaff}
+.assistant-shell{max-width:980px;margin-inline:auto;--assistant-blue:var(--color-accent);--assistant-blue-deep:var(--color-accent);--assistant-gold:#b8860b;--assistant-pale:#eefaff}
 .assistant-shell .tool-hero{max-width:780px;margin:0 auto 2.25rem;text-align:left}
 .assistant-shell .tool-hero h1{max-width:none}
 /* Bring the same cursive-eyebrow + blue-heading brand treatment used

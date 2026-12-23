@@ -209,13 +209,13 @@ html.v1 [data-page="awards"] .awards-next > a:focus-visible strong{
    premios.html, while every content rule remains anchored to data-page=awards. */
 @media screen{
   html.v1{
-    --awards-blue:#1d4f96;
-    --awards-blue-deep:#0d2c57;
+    --awards-blue:var(--color-accent);
+    --awards-blue-deep:var(--color-accent);
     --awards-gold:#b8860b;
     --awards-gold-text:#956900;
     --awards-pale:#f3f8fd;
-    --awards-rule:rgba(29,79,150,.25);
-    --awards-rule-soft:rgba(29,79,150,.13);
+    --awards-rule:color-mix(in srgb,var(--color-accent) 25%,transparent);
+    --awards-rule-soft:color-mix(in srgb,var(--color-accent) 13%,transparent);
     --awards-ink:#080808;
     --awards-muted:#6b6761;
   }
@@ -308,7 +308,7 @@ html.v1 [data-page="awards"] .awards-next > a:focus-visible strong{
     color:var(--awards-muted)
   }
   html.v1 [data-page="awards"] .awards-section--reception .v1-section__head::before{
-    background:rgba(29,79,150,.1)
+    background:color-mix(in srgb,var(--color-accent) 10%,transparent)
   }
   html.v1 [data-page="awards"] .awards-section--reception .v1-section__head>.eyebrow{color:var(--awards-muted)}
   html.v1 [data-page="awards"] .awards-section--reception .v1-section__head h2{

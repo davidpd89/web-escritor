@@ -58,13 +58,13 @@ html.v1 [data-family="lore"] .id-card h3,html.v1 [data-family="lore"] .id-card p
    marker may apply to the club or printable guide.                           */
 
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure){
-  --nov-blue:#1d4f96;
-  --nov-blue-deep:#0d2c57;
+  --nov-blue:var(--color-accent);
+  --nov-blue-deep:var(--color-accent);
   --nov-gold:#b8860b;
   --nov-pale:#eefaff;
   --nov-ink:#050505;
   --nov-neutral:#6f6a64;
-  --nov-rule:rgba(29,79,150,.34);
+  --nov-rule:color-mix(in srgb,var(--color-accent) 34%,transparent);
 }
 
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] .book-breadcrumb{color:var(--nov-neutral)}
@@ -101,7 +101,7 @@ html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta
 
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] .lore-figure{position:relative;margin:clamp(2.5rem,5vw,4.2rem) 0;border:0;padding:clamp(.65rem,1.2vw,.9rem) 0 0 clamp(.75rem,1.6vw,1.15rem);background:linear-gradient(var(--nov-blue),var(--nov-blue)) left top/2.5px 100% no-repeat}
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] .lore-figure::after{content:"";position:absolute;left:clamp(.75rem,1.6vw,1.15rem);right:0;bottom:0;height:1.5px;background:var(--nov-gold);pointer-events:none}
-html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] .lore-figure img{display:block;width:100%;height:auto;border:1px solid rgba(29,79,150,.5)}
+html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] .lore-figure img{display:block;width:100%;height:auto;border:1px solid color-mix(in srgb,var(--color-accent) 50%,transparent)}
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] .lore-figure__copy{padding:1.35rem 0 1rem;min-width:0;max-width:65rem}
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] .lore-figure__copy>.eyebrow{margin:0 0 .35rem;color:var(--nov-neutral);font:650 .69rem/1.35 var(--font-ui);letter-spacing:.08em;text-transform:uppercase}
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] .lore-figure__copy h3{margin:0 0 .55rem;color:var(--nov-blue);font:400 clamp(1.65rem,2.6vw,2.5rem)/1.08 var(--font-display)}
@@ -125,7 +125,7 @@ html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] .lore-table thead th{color:var(--nov-neutral);border-bottom:1.5px solid var(--nov-blue);font:650 .67rem/1.3 var(--font-ui);letter-spacing:.055em;text-transform:uppercase}
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] .lore-table tbody th{color:var(--nov-blue);font:400 clamp(1.2rem,1.6vw,1.5rem)/1.1 var(--font-display)}
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] .lore-table tbody tr:last-child :is(th,td){border-bottom:0}
-html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] .lore-table-img{display:block;width:clamp(4.6rem,7vw,6.4rem);max-width:100%;height:auto;border:1px solid rgba(29,79,150,.5);box-shadow:0 2px 0 var(--nov-gold)}
+html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] .lore-table-img{display:block;width:clamp(4.6rem,7vw,6.4rem);max-width:100%;height:auto;border:1px solid color-mix(in srgb,var(--color-accent) 50%,transparent);box-shadow:0 2px 0 var(--nov-gold)}
 
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] #mapa .id-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:2.2rem;border-top:1.5px solid var(--nov-blue);border-bottom:1.5px solid var(--nov-gold)}
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] #mapa .id-card{display:block;min-width:0;padding:1.5rem clamp(1rem,2.6vw,2rem);border:0;border-bottom:1px solid var(--nov-rule);background:transparent}
@@ -217,5 +217,5 @@ html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta
 /* Contract hardening: keep Noveris shell states and documentary thumbnails
    consistent at the breakpoints exercised by the visual QA. */
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .header-search:hover,
-html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .header-search:focus-visible{color:#0a4d9f;background:var(--nov-pale);border-color:rgba(29,79,150,.18)}
+html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) .header-search:focus-visible{color:var(--color-accent);background:var(--nov-pale);border-color:color-mix(in srgb,var(--color-accent) 18%,transparent)}
 html.v1[data-editorial-context="samuel"]:has(main[data-family="lore"]>#respuesta .lore-figure) [data-family="lore"] .lore-table-img{min-width:3.75rem}

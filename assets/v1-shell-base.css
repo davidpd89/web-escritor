@@ -153,22 +153,22 @@ html.v1 .footer-email:hover,html.v1 .footer-email:focus-visible{color:var(--colo
 /* Menú lateral por caminos (portada por bloques, 12/2026) */
 html.v1 .explore-item--camino .explore-row__body strong{font-size:1.12rem}
 html.v1 .explore-children--caminos{gap:.9rem;padding-block:.2rem .4rem}
-html.v1 .explore-children--caminos a.explore-children__todo{display:inline-flex;align-items:center;gap:.35rem;width:max-content;padding:.45rem .9rem;border:0;border-radius:999px;background:#1d4f96;color:#fff;font-family:var(--font-ui);font-size:.84rem;font-weight:700}
+html.v1 .explore-children--caminos a.explore-children__todo{display:inline-flex;align-items:center;gap:.35rem;width:max-content;padding:.45rem .9rem;border:0;border-radius:999px;background:var(--color-accent);color:#fff;font-family:var(--font-ui);font-size:.84rem;font-weight:700}
 html.v1 .explore-children--caminos a.explore-children__todo::after{content:"\2192"}
-html.v1 .explore-children--caminos a.explore-children__todo:hover,html.v1 .explore-children--caminos a.explore-children__todo:focus-visible{background:#10294f;color:#fff}
+html.v1 .explore-children--caminos a.explore-children__todo:hover,html.v1 .explore-children--caminos a.explore-children__todo:focus-visible{background:var(--color-accent);color:#fff}
 html.v1 .explore-grupo{display:grid;gap:0}
 html.v1 .explore-grupo__titulo{margin:0 0 .15rem;font-family:var(--font-ui);font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#8a6508}
 html.v1 .explore-utilities--iconos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
 html.v1 .explore-utilities--iconos a.explore-util{display:flex;align-items:center;gap:.6rem;min-height:48px;padding:.55rem .8rem;border:1px solid var(--color-border);border-radius:12px;background:var(--surface,#fff);color:var(--color-text);text-decoration:none;font-size:.88rem;font-weight:700}
-html.v1 .explore-util svg{flex:none;width:20px;height:20px;fill:none;stroke:#1d4f96;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-html.v1 .explore-utilities--iconos a.explore-util:hover,html.v1 .explore-utilities--iconos a.explore-util:focus-visible{border-color:#1d4f96;color:#1d4f96;background:#f1f6fc}
+html.v1 .explore-util svg{flex:none;width:20px;height:20px;fill:none;stroke:var(--color-accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+html.v1 .explore-utilities--iconos a.explore-util:hover,html.v1 .explore-utilities--iconos a.explore-util:focus-visible{border-color:var(--color-accent);color:var(--color-accent);background:#f1f6fc}
 html.v1 .explore-utilities--iconos{border-top:0;padding-top:0;margin-top:1.25rem}
 html.v1 .explore-unete~.explore-subscribe{border-top:0;padding-top:0;margin-top:1rem}
 html.v1 .explore-unete{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin-top:.6rem}
 html.v1 .explore-unete__btn{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.6rem .9rem;border-radius:12px;color:#fff;text-decoration:none;font-family:var(--font-ui);font-size:.88rem;font-weight:800}
 html.v1 .explore-unete__btn svg{width:20px;height:20px;fill:currentColor;flex:none}
-html.v1 .explore-unete__btn--telegram{background:#2481cc}
-html.v1 .explore-unete__btn--discord{background:#5865f2}
+html.v1 .explore-unete__btn--telegram{background:var(--color-accent)}
+html.v1 .explore-unete__btn--discord{background:var(--marca-discord)}
 html.v1 .explore-unete__btn:hover,html.v1 .explore-unete__btn:focus-visible{filter:brightness(.9);color:#fff}
 /* Reflow (WCAG 1.4.10, 320 px + texto 200 %): las etiquetas de utilidades parten la palabra antes que salirse del panel. */
 html.v1 .explore-utilities--iconos a.explore-util{min-width:0}
