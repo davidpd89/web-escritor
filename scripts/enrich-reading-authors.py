@@ -508,6 +508,17 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     except Exception as exc:  # Wikipedia caída no tumba la pasada: lo casado y las fotos se guardan igual
         stats['biografias'] = 0
         log(f'Biografías: error {type(exc).__name__}: {exc}')
+    # País y lugar de nacimiento también antes del bucle, como las biografías: solo después, el plazo de la carga se
+    # agotaba en el bucle y nunca llegaban (23/12: 1387 autores casados, 0 con país, 0 con «lugar» en el informe).
+    lugares_antes = [(k, r.get('lugar')) for k, r in report.items()]
+
+    def lugares(parar) -> int:
+        try:
+            return fill_places_by_qid(payload, report, only=only, stop=parar)
+        except Exception as exc:  # Wikidata caída no tumba la pasada: lo demás se guarda igual
+            log(f'Lugares: error {type(exc).__name__}: {exc}')
+            return 0
+    stats['lugares'] = lugares(lambda: False)  # unas decenas de consultas por lotes de 50: sin plazo, como las fotos de Amazon
     for n, author in enumerate(pending, 1):
         if stop():
             log(f'Autores: plazo agotado tras {n - 1}/{len(pending)}; el resto, en la próxima pasada')
@@ -570,13 +581,8 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             if n % 25 == 0:
                 save(payload, report, root)
                 log(f'{n}/{len(pending)} {stats}')
-    # País y lugar de nacimiento después del bucle: así entran también los casados esta misma noche.
-    lugares_antes = [(k, r.get('lugar')) for k, r in report.items()]
-    try:
-        stats['lugares'] = fill_places_by_qid(payload, report, only=only, stop=stop)
-    except Exception as exc:  # Wikidata caída no tumba la pasada: lo demás se guarda igual
-        stats['lugares'] = 0
-        log(f'Lugares: error {type(exc).__name__}: {exc}')
+    # Y otra vez después del bucle (si queda plazo): así entran también los casados esta misma noche.
+    stats['lugares'] += lugares(stop)
     # Los intentos de biografía sin artículo no piden nada a Wikipedia pero sí fechan el informe: también se guardan.
     intentos = (intentos_antes != [(k, r.get('biografia')) for k, r in report.items()]
                 or lugares_antes != [(k, r.get('lugar')) for k, r in report.items()])
