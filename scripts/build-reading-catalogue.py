@@ -2564,9 +2564,28 @@ def route_filters(counts):
     script = '<script type="application/json" data-catalogue-routes>' + json.dumps(payload, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + '</script>'
     group = lambda k, label, extra='': (f'<details class="catalogue-facet" data-facet-group="{k}" data-route-facet{extra}><summary>{esc(label)} <small data-facet-selected></small></summary>'
                                        '<div class="catalogue-facet__options"></div></details>')
-    # Fuera de escena (22/12): se eligen en la cascada de arriba; dos mandos para lo mismo se contradecían.
+    # Tipo, Género y Subgénero se ven en el panel (David, 23/12: #2701 los sacó y el panel se quedó sin ellos). Son las
+    # mismas casillas que lee la cascada de arriba, así que elegir en uno marca el otro sin lógica duplicada. Solo el
+    # grupo grande queda fuera de escena: su mando es la fila de botones de arriba.
     off = ' data-facet-offstage hidden'
-    return script + group('tipo', ROUTE_LABELS['tipo'], off) + group('gen', ROUTE_LABELS['gen'], off) + group('sub', ROUTE_LABELS['sub'], off) + group('grande', 'Grupo', off)
+    return script + group('tipo', ROUTE_LABELS['tipo']) + group('gen', ROUTE_LABELS['gen']) + group('sub', ROUTE_LABELS['sub']) + group('grande', 'Grupo', off)
+
+
+# Facetas que el panel de filtros tiene que enseñar siempre (David, 23/12): con rutas de Amazon, Tipo/Género/Subgénero;
+# sin ellas, el «Tipo de libro» de antes. Un cambio que las deje ocultas tumba la construcción, no llega a producción.
+PANEL_REQUIRED = {True: ('tipo', 'gen', 'sub'), False: ('grupo',)}
+
+
+def visible_facet_groups(facets):
+    """Claves de los grupos de casillas del panel que no están ocultos ni fuera de escena."""
+    return {m.group(1) for m in re.finditer(r'<details class="catalogue-facet" data-facet-group="([\w-]+)"([^>]*)>', facets)
+            if not re.search(r'\b(hidden|data-facet-offstage)\b', m.group(2))}
+
+
+def check_panel_facets(facets, routes_on):
+    missing = [k for k in PANEL_REQUIRED[routes_on] if k not in visible_facet_groups(facets)]
+    if missing:
+        raise RuntimeError('El panel de filtros se queda sin ' + ', '.join(missing) + ': tienen que verse, no solo la cascada')
 
 
 def route_chips(counts):
@@ -2744,6 +2763,7 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
             facets = facets.replace(f'<details class="catalogue-facet" data-facet-group="{key}" open>', f'<details class="catalogue-facet" data-facet-group="{key}">')
             facets = facets.replace(f'<details class="catalogue-facet" data-facet-group="{key}"', f'<details class="catalogue-facet" data-facet-group="{key}" data-facet-offstage hidden')
         facets = route_filters(counts) + facets
+    check_panel_facets(facets, routes_on)
     # En el filtro, «Edición de bolsillo» (David, 22/12); los botones de las tarjetas siguen diciendo «Bolsillo».
     facets += facet_group('formato', 'Formato', [(k, 'Edición de bolsillo' if k == 'bolsillo' else t) for k, t in FORMATS.items()], counts=counts)
     # Ediciones especiales (David, 22/12): la casilla filtra por la categoría que lleva la tarjeta con la cinta;
