@@ -57,7 +57,7 @@ class Base(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
         self.pila = ExitStack()
-        for nombre in ('FONDO', 'SALIDA', 'ESTADO', 'ARBOL_BARRIDO', 'ARBOL_ISBN'):
+        for nombre in ('FONDO', 'SALIDA', 'ESTADO', 'ARBOL_BARRIDO', 'ARBOL_ISBN', 'IMPRESOS_B0'):
             self.pila.enter_context(patch.object(al, nombre, self.tmp / f'{nombre}.json'))
         self.pila.enter_context(patch.object(su, 'HECHOS', self.tmp / 'hechos.json'))
         self.pila.enter_context(patch.object(su.time, 'sleep'))
@@ -167,6 +167,65 @@ class Turno(Base):
         self.assertIsNone(su.ruta_de_migas({'migas': ['Libros'], 'migas_nodos': []}))
         self.assertEqual(su.ruta_de_migas({'migas': ['Libros', 'Ficción'], 'migas_nodos': [LIBROS_NODE, '9']}),
                          [(LIBROS_NODE, 'Libros', None), ('9', 'Ficción', LIBROS_NODE)])
+
+
+class Impresos(Base):
+    """Tapas con ASIN B0… sin ISBN en el listado (amazon_listados.IMPRESOS_B0): se abre su ficha y se lee el ISBN-13."""
+
+    def fila(self, asin, fecha, **extra):
+        return {'asin': asin, 'fecha': fecha, 'visto': '2026-12-21', 'nodos': ['599364031'], 'formato': 'Tapa dura',
+                'precio_centimos': 2490, **extra}
+
+    def test_cola_solo_ventana_mas_cercanos_primero_y_sin_repetir(self):
+        impresos = {'B0LEJANO01': self.fila('B0LEJANO01', '2028-01-03'), 'B0CERCANO1': self.fila('B0CERCANO1', '2026-12-24'),
+                    'B0VIEJO001': self.fila('B0VIEJO001', '2020-01-01'), 'B0SINFECHA': self.fila('B0SINFECHA', None),
+                    'B0RECIENTE': self.fila('B0RECIENTE', '2026-12-20'), 'B0YAVISTO1': self.fila('B0YAVISTO1', '2026-12-25')}
+        hechos = {'B0YAVISTO1': {'visto': '2026-12-22', 'estado': 'sin_isbn'}}
+        self.assertEqual(su.cola_impresos(impresos, hechos, HOY), ['B0CERCANO1', 'B0LEJANO01', 'B0RECIENTE'])
+
+    def test_ficha_con_isbn_lleva_la_fila_al_fondo_y_al_libro(self):
+        isbn = isbn13_de('842000077')
+        al._escribir(al.IMPRESOS_B0, {'B0H8Z34ZBR': self.fila('B0H8Z34ZBR', '2027-02-01')})
+        s = self.sueltos({'https://www.amazon.es/dp/B0H8Z34ZBR': (200, {**ficha(isbn), 'url': 'https://www.amazon.es/dp/B0H8Z34ZBR'})})
+        self.assertEqual(s.poner_cola([], HOY), 1)
+        self.assertTrue(s.pendiente(HOY))
+        self.assertEqual(s.turno(HOY), 'isbn')
+        fila = al.leer_fondo()[isbn]
+        self.assertEqual((fila['asin'], fila['formato'], fila['precio_centimos'], fila['fecha']),
+                         ('B0H8Z34ZBR', 'Tapa dura', 2490, '2027-02-01'))
+        self.assertEqual(fila['nodos'], ['599364031', '900002031'])
+        self.assertEqual(json.loads(al.IMPRESOS_B0.read_text(encoding='utf-8')), {})
+        self.assertEqual(json.loads(su.HECHOS.read_text(encoding='utf-8'))['B0H8Z34ZBR']['estado'], 'isbn')
+        self.assertFalse(s.pendiente(HOY))
+        # Por el camino de siempre: la fila del fondo da el registro del listado del libro con ese ISBN.
+        b = libro(1, '842000077')
+        registros = aplicar.combinar({}, aplicar.filas_locales(), [b], aplicar.arbol_local())
+        self.assertEqual(registros[b['id']]['asin'], 'B0H8Z34ZBR')
+
+    def test_sin_isbn_o_isbn_roto_no_escribe_y_captcha_frena(self):
+        al._escribir(al.IMPRESOS_B0, {'B0SINISBN1': self.fila('B0SINISBN1', '2027-02-01'),
+                                      'B0ROTO0001': self.fila('B0ROTO0001', '2027-02-02')})
+        bueno = isbn13_de('842000077')
+        roto = {'detalles': {'ISBN-13': bueno[:-1] + str((int(bueno[-1]) + 1) % 10)}, 'migas': [], 'migas_nodos': []}
+        s = self.sueltos({'https://www.amazon.es/dp/B0SINISBN1': (200, {'detalles': {}}),
+                          'https://www.amazon.es/dp/B0ROTO0001': (200, roto)})
+        s.poner_cola([], HOY)
+        self.assertEqual([s.turno(HOY), s.turno(HOY)], ['sin_isbn', 'sin_isbn'])
+        self.assertFalse(al.FONDO.exists())
+        s = self.sueltos({'https://www.amazon.es/dp/B0CAPTCHA1': (429, {})})
+        al._escribir(al.IMPRESOS_B0, {'B0CAPTCHA1': self.fila('B0CAPTCHA1', '2027-02-01')})
+        s.poner_cola([], HOY)
+        self.assertEqual(s.turno(HOY), 'captcha')
+        self.assertEqual(s.impresos, ['B0CAPTCHA1'])
+
+    def test_impresos_van_antes_que_los_isbn_sin_ruta(self):
+        b = libro(1, '842000001')
+        al._escribir(al.IMPRESOS_B0, {'B0H8Z34ZBR': self.fila('B0H8Z34ZBR', '2027-02-01')})
+        s = self.sueltos({})
+        self.assertEqual(s.poner_cola([b], HOY), 2)
+        self.assertEqual(s.turno(HOY), 'sin_isbn')
+        self.assertEqual(s.lector.urls, ['https://www.amazon.es/dp/B0H8Z34ZBR'])
+        self.assertEqual(s.pendientes, [b['isbn13']])
 
 
 class Bucle(unittest.TestCase):

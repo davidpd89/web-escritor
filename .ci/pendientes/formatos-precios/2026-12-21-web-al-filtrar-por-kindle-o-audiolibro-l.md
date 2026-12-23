@@ -5,3 +5,4 @@ tarea: "Web: al filtrar por Kindle o audiolibro, la tarjeta muestra la portada d
 pr: ""
 ---
 Necesita portada por formato (misma lectura que el carrusel). Sin portada del formato, la general.
+  - diseño, con David.
