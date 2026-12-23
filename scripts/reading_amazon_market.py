@@ -1506,7 +1506,7 @@ CAMPOS_FICHA={
     'pvp_centimos':'libro.pvp_centimos (apply_ficha) si el barrido no lo trae',
     'precios':'registro: el barrido de la API manda; la ficha cubre los formatos sin precio (apply_audit)',
     'bolsillo':'registro: formato «Bolsillo» con su ASIN (apply_audit)',
-    'idioma':'registro: comprobación frente a libro.idioma (la ingesta ya lo trae)',
+    'idioma':'libro.idioma (apply_ficha_completa) si la ficha es de esta edición y no está en castellano: la carga la retira a borrador',
     'isbn13':'apply_ficha: guarda; si no es el del libro, la ficha es de otra edición y no se aplican peso ni medidas',
     'dimensiones_cm':'libro.dimensiones_cm (apply_ficha) → «Más datos de la edición»',
     'peso_g':'libro.peso_g (apply_ficha) → «Más datos de la edición»',

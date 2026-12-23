@@ -286,7 +286,7 @@ Cloudflare distingue:
 
 Para descubrimiento del sitio, `search=yes` y `ai-input=yes` son coherentes con el objetivo. `ai-train` **no es un requisito SEO** y además expresa una decisión de uso/derechos distinta.
 
-No añadir `Content-Signal: ai-train=yes/no` desde esta PR sin decisión humana explícita. El hecho de permitir un user-agent en `robots.txt` no debe convertirse silenciosamente en una nueva declaración jurídica de Content Signals.
+Decisión tomada (D2, 23/12/2026; David la delegó): `Content-Signal: search=yes, ai-input=yes, ai-train=yes` en todos los grupos del `robots.txt` del origen, y en Cloudflare **desactivar** el managed robots.txt (que antepone `ai-train=no` y vetos a GPTBot, ClaudeBot, Google-Extended, Amazonbot…) y «Block AI bots». Contrato: `scripts/robots_politica.py` y `tests/test_robots_politica.py`; detalle en `.ci/robots-cloudflare-d2-2026-12-23.md`.
 
 ## 8. Agent Readiness como QA final
 

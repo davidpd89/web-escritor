@@ -80,6 +80,14 @@ class Bestseller(unittest.TestCase):
         finally:
             m.bestseller_ids = orig
 
+    def test_numero_uno_de_un_departamento_reciente(self):
+        uno = {'fecha': '2026-12-20', 'puestos': [{'puesto': 1, 'categoria': 'Novela negra'}]}
+        self.assertTrue(m.numero_uno_reciente({'mas_vendidos_amazon': uno}, '2026-12-21'))
+        self.assertFalse(m.numero_uno_reciente({'mas_vendidos_amazon': {**uno, 'fecha': '2026-12-01'}}, '2026-12-21'))
+        self.assertFalse(m.numero_uno_reciente({'mas_vendidos_amazon': {**uno, 'puestos': [{'puesto': 2, 'categoria': 'X'}]}},
+                                               '2026-12-21'))
+        self.assertFalse(m.numero_uno_reciente({}, '2026-12-21'))
+
 
 class EditionBadge(unittest.TestCase):
     def test_labels(self):

@@ -32,7 +32,7 @@ import sinopsis_google_books
 from fecha_cercana import cercania  # una sola regla de «fechas cercanas primero»
 import reading_cover_store as cover_store
 from reading_taxonomy import apply_derived, extra_categories, non_reading_reason, reference_work, REFERENCE_ID
-from reading_catalogue_publishers import catalogue_publisher, PublisherError
+from reading_catalogue_publishers import catalogue_publisher, directory_slug_by_key, PublisherError
 from reading_generic_source import generic_edition, generic_links, reviewed_hosts
 from reading_planeta_source import COVER_HOSTS as PLANETA_COVER_HOSTS, planeta_edition, planeta_links
 from reading_ttl_source import consulta_ttl, ttl_sinopsis, sitemap_children, sitemap_products, ttl_edition, ttl_url, url_isbn
@@ -599,8 +599,8 @@ def waiting(item, today):
     return item.get('retry_after', '') > today and not stale_rejection(item)
 
 
-# Sellos de autoedición de pago: la ficha no la respalda una editorial.
-SELF_PUBLISHING = ('letrame', 'universo de letras', 'circulo rojo', 'caligrama', 'bubok', 'tregolam')
+# Sellos de autoedición de pago: la ficha no la respalda una editorial (lista única en reading_autopublicado).
+from reading_autopublicado import SELLOS_DE_PAGO as SELF_PUBLISHING  # noqa: E402
 
 
 def retry_pending(state, queue, today):
@@ -845,7 +845,8 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
                     raise SourceError('Autor homónimo o perfil editorial distinto; requiere desambiguación')
                 record['cover_use_basis'] = source['cover_use_basis']
                 canonical_publisher = publisher_slug(record['editorial'], linkable) or publisher_slug(
-                    re.sub(r'^(?:Editorial|Ediciones)\s+(?=\S{4})', '', record['editorial'], flags=re.I), linkable)
+                    re.sub(r'^(?:Editorial|Ediciones)\s+(?=\S{4})', '', record['editorial'], flags=re.I), linkable) \
+                    or directory_slug_by_key(record['editorial'], linkable)  # otra grafía del mismo sello (23/12)
                 catalogue_only = None
                 if not canonical_publisher:
                     # Sello fuera del directorio de manuscritos: ficha propia del catálogo, con fuente.

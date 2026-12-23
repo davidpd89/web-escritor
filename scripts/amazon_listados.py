@@ -88,11 +88,11 @@ CAMPOS_FILA = {
     'valoracion': ('usa', 'amazon_listados_aplicar'),
     'opiniones': ('usa', 'amazon_listados_aplicar'),
     'imagen': ('usa', 'amazon_listados_aplicar'),
-    'titulo': ('pendiente', 'fichas: rehacer los procesos de fichas con lo nuevo de Amazon'),
+    'titulo': ('descartado', 'la ficha trae el título entero de la página del producto; en la fila solo sirve para leerla a mano'),
     'autores': ('usa', 'amazon_listados_aplicar'),  # /e/ID -> amazon_autor_id (autores_amazon)
-    'insignia': ('pendiente', 'tarjetas: «Más vendido» en la tarjeta'),
-    'insignia_tipo': ('pendiente', 'tarjetas: «Más vendido» en la tarjeta'),
-    'insignia_en': ('pendiente', 'tarjetas: «Más vendido» en la tarjeta'),
+    'insignia': ('usa', 'amazon_listados_aplicar'),
+    'insignia_tipo': ('usa', 'amazon_listados_aplicar'),
+    'insignia_en': ('usa', 'amazon_listados_aplicar'),
     'otras_ediciones': ('usa', 'catalogo_amazon'),  # otra edición de un libro del catálogo: no gasta altas
     'opciones': ('descartado', 'el extractor casi nunca lo encuentra y formatos ya trae cada edición'),
     'edicion': ('descartado', 'sale del título, que la ficha ya tiene entero'),
@@ -659,15 +659,38 @@ def barrido_compartido():
     return raices_locales()[-1] / 'amazon-barrido' / 'tarjetas.jsonl'
 
 
+def heredar_marca(rotado, actual, importado=None):
+    """El barrido continuo rota tarjetas.jsonl a tarjetas-SELLO.jsonl (amazon_barrido.rotar). La primera vez que se ve
+    un rotado, hereda la marca de bytes que tenía el actual (era el mismo fichero) y el actual, que es nuevo, vuelve a
+    0. Los rotados se leen del más viejo al más nuevo, así que con dos rotaciones seguidas el segundo hereda el 0."""
+    importado = Path(importado or IMPORTADO)
+    marcas = _leer(importado, {})
+    clave_rotado, clave_actual = str(Path(rotado).resolve()), str(Path(actual).resolve())
+    if clave_rotado in marcas:
+        return False
+    marcas[clave_rotado] = min(int(marcas.get(clave_actual) or 0), Path(rotado).stat().st_size)
+    marcas[clave_actual] = 0
+    _escribir(importado, marcas)
+    return True
+
+
 def importar_barrido(hoy=None, origen=None):
     """Lo nuevo del barrido rápido -> fondo, antes de los carriles del día (así la carga nocturna siempre usa el
     barrido sin lanzar nada a mano). Sin barrido o con error de disco, sigue con el fondo que haya."""
+    from amazon_barrido import ficheros_tarjetas
     origen = Path(origen) if origen else barrido_compartido()
-    if not origen.exists():
+    ficheros = ficheros_tarjetas(origen)
+    if not ficheros:
         return None
     estado = origen.with_name('estado.json')
+    cuenta = {}
     try:
-        cuenta = importar(origen, hoy=hoy, arbol=estado if estado.exists() else None)
+        for fichero in ficheros:
+            if fichero != origen:
+                heredar_marca(fichero, origen)
+            parte = importar(fichero, hoy=hoy, arbol=estado if fichero == origen and estado.exists() else None)
+            for clave, n in parte.items():
+                cuenta[clave] = n if clave == 'departamentos' else cuenta.get(clave, 0) + n
     except OSError as exc:
         print(f'Barrido rápido sin importar ({origen}): {exc}', flush=True)
         return None
@@ -677,12 +700,20 @@ def importar_barrido(hoy=None, origen=None):
 
 def main(argv=None):
     import argparse
-    parser = argparse.ArgumentParser(description='Barredor de listados de Amazon: importar un barrido rápido.')
+    parser = argparse.ArgumentParser(description='Barredor de listados de Amazon: barrido rápido continuo e importación.')
     sub = parser.add_subparsers(dest='orden', required=True)
     imp = sub.add_parser('importar', help='tarjetas.jsonl del barrido rápido -> fondo.jsonl')
     imp.add_argument('tarjetas', type=Path)
     imp.add_argument('--estado', type=Path, help='estado.json del barrido (su árbol de departamentos)')
+    bar = sub.add_parser('barrer', help='barrido rápido continuo de Libros (castellano) -> tarjetas.jsonl')
+    bar.add_argument('--pestanas', type=int, default=4, help='pestañas (trabajadores) del Edge')
+    bar.add_argument('--puerto', type=int, default=9290, help='puerto CDP del Edge propio del barrido')
+    bar.add_argument('--horas', type=float, help='parar al cabo de estas horas (la tarea de Windows lo relanza)')
     args = parser.parse_args(argv)
+    if args.orden == 'barrer':
+        import amazon_barrido
+        amazon_barrido.barrer(pestanas=args.pestanas, puerto=args.puerto, horas=args.horas)
+        return 0
     cuenta = importar(ruta_local(args.tarjetas), arbol=ruta_local(args.estado) if args.estado else None)
     print(json.dumps(cuenta, ensure_ascii=False))
     return 0

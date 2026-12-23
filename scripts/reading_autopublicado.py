@@ -1,0 +1,68 @@
+"""Autopublicados (KDP, Lulu, autor-editor): detector único y campo derivado `autopublicado`.
+
+Desde que el catálogo entra por los listados de Amazon (#2686) llegan ediciones sin editorial que las respalde:
+«Independently Published» (KDP), Lulu, CreateSpace, servicios de autoedición de pago (Círculo Rojo, Letrame…), ISBN
+de autor-editor de la Agencia española (978-84-09) o el propio autor como sello. No se retiran: el campo
+`autopublicado: true` lo calcula cada carga (reading_quarantine.repair_autopublicado, sobre todo el catálogo) y el
+panel del catálogo lo ofrece como casilla dentro del grupo «Edición».
+
+Medido el 23/12/2026 sobre 28.156 publicados: 1.466 con sello de plataforma, 794 con ISBN 978-84-09, 679 con el
+autor como sello (ver .ci/kdp-idiomas-2026-12-23.md).
+
+Un solo sitio para las listas: reading_intake_pipeline (SELLOS_DE_PAGO, rechazo de fichas editoriales) y
+reading_ttl_source (ISBN_AUTOR_EDITOR, barrido de todostuslibros) las importan de aquí.
+"""
+from __future__ import annotations
+
+import re
+
+from reading_intake_core import _UNKNOWN_PUBLISHERS, normalize_text
+
+CAMPO = 'autopublicado'
+# Sellos de autoedición de pago: la ficha no la respalda una editorial (rechazo de altas por fichas editoriales).
+SELLOS_DE_PAGO = ('letrame', 'universo de letras', 'circulo rojo', 'caligrama', 'bubok', 'tregolam')
+# Plataformas de autopublicación (texto normalizado, por palabras completas): las que aparecen en el catálogo.
+PLATAFORMAS = SELLOS_DE_PAGO + (
+    'independently published', 'createspace', 'kdp', 'kindle direct publishing', 'self publisher', 'self published',
+    'autoeditado', 'autoedicion', 'autopublicado', 'autopublicacion', 'lulu', 'lulu com', 'palibrio', 'xlibris',
+    'authorhouse', 'trafford publishing', 'blurb')
+# 978-84-09: la Agencia del ISBN lo asigna a autores-editores (autoedición), sin sello que respalde la ficha.
+ISBN_AUTOR_EDITOR = ('9788409',)
+# Un sello con nombre de empresa no es el autor firmando como editor («Susaeta Ediciones», «RBA Coleccionables»).
+_EMPRESA = re.compile(r'\b(editorial|editoriales|ediciones|edicions|edicion|edition|editions|editores|editora|press|'
+                      r'publishing|publishers|publications|books|libros|libretas|coleccionables|grupo|group|sl|sa|'
+                      r'inc|llc|ltd)\b')
+_PLATAFORMA = re.compile(r'\b(' + '|'.join(re.escape(p) for p in sorted(PLATAFORMAS, key=len, reverse=True)) + r')\b')
+_ASIN_KDP = re.compile(r'B0[A-Z0-9]{8}\Z')
+
+
+def motivo(book) -> str | None:
+    """Por qué la edición es autopublicada; None si tiene editorial que la respalde (o no hay datos para decirlo)."""
+    if not isinstance(book, dict):
+        return None
+    editorial = normalize_text(book.get('editorial') or '') if isinstance(book.get('editorial'), str) else ''
+    isbn = str(book.get('isbn13') or '')
+    if not isbn and _ASIN_KDP.match(str(book.get('asin') or '')):
+        return 'ASIN de Kindle sin ISBN'
+    if editorial and (editorial in _UNKNOWN_PUBLISHERS or _PLATAFORMA.search(editorial)):
+        return f"plataforma de autopublicación: {book['editorial']}"
+    if isbn.startswith(ISBN_AUTOR_EDITOR):
+        return 'ISBN de autor-editor (978-84-09)'
+    sello = book.get('editorial_catalogo_slug') or book.get('editorial_slug')
+    if editorial and not sello and len(editorial.split()) >= 2 and not _EMPRESA.search(editorial):
+        autores = book.get('autores') if isinstance(book.get('autores'), list) else []
+        if any(isinstance(a, str) and normalize_text(a) == editorial for a in autores):
+            return 'el autor figura como editorial'
+    return None
+
+
+def marca(book) -> bool:
+    """Pone o quita `autopublicado: true` según el detector. Devuelve True si cambió el libro."""
+    if not isinstance(book, dict):
+        return False
+    if motivo(book):
+        if book.get(CAMPO) is True:
+            return False
+        book[CAMPO] = True
+        return True
+    return book.pop(CAMPO, None) is not None
