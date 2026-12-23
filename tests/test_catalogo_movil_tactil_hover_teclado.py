@@ -35,3 +35,14 @@ def test_la_hoja_de_generos_se_ajusta_al_teclado_virtual():
 def test_las_pestanas_de_vista_siguen_el_hash_antes_de_que_llegue_el_indice():
     assert 'previewView' in JS
     assert JS.count("window.removeEventListener('hashchange', previewView)") == 1
+
+
+def test_la_lista_atenuada_mientras_carga_el_indice_sigue_recibiendo_toques():
+    """El índice completo empieza a cargarse en el pointerdown de un control, también de los de la tarjeta («Compartir»).
+
+    Con pointer-events:none en la rejilla durante esa carga, el click del mismo toque caía en el contenedor y el primer
+    «Compartir» en móvil no hacía nada (recorrido móvil, 23/12). Atenuar sí; bloquear los toques, no.
+    """
+    reglas = [r for r in CSS.split('}') if '.catalogue-is-loading' in r.split('{')[0]]
+    assert reglas, 'no se encontró la regla de carga del catálogo'
+    assert [r.strip()[:90] for r in reglas if re.search(r'pointer-events\s*:\s*none', r)] == []
