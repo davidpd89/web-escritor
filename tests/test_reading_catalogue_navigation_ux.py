@@ -7,6 +7,7 @@ import json
 import os
 import re
 import unittest
+from unittest import mock
 import warnings
 from datetime import date
 from pathlib import Path
@@ -89,6 +90,9 @@ if __name__ == "__main__":
 
 
 class CatalogueDealsAndFilters(unittest.TestCase):
+    # Libros sintéticos con fechas fijas: el día del despliegue (CATALOGO_HOY, fijado al importar el builder en la
+    # puerta) caducaría sus ofertas; se decide con la fecha de sus propios datos (#2710, 23/12).
+    @mock.patch.object(builder, 'HOY', None)
     def test_deals_feed_and_card_discounts(self):
         option = {'formato': 'tapa-blanda', 'url': 'https://www.amazon.es/dp/B000000001?tag=x', 'fuente_url': 'https://www.amazon.es/dp/B000000001',
                   'fecha_verificacion': '2026-11-04', 'precio_centimos': 1329, 'precio_referencia_centimos': 1899}
@@ -197,6 +201,9 @@ class CatalogueDealsAndFilters(unittest.TestCase):
         self.assertNotIn('Día de la Madre', html)
         self.assertNotIn('Familia', html)
 
+    # Libros sintéticos con fechas fijas: el día del despliegue (CATALOGO_HOY, fijado al importar el builder en la
+    # puerta) caducaría sus ofertas; se decide con la fecha de sus propios datos (#2710, 23/12).
+    @mock.patch.object(builder, 'HOY', None)
     def test_discount_rounds_like_amazon_and_ignores_kindle_print_price(self):
         # 2026-11-04: «-4 %» where Amazon shows the legal 5 %, and ebooks at «-50 %» against the print price.
         paper = {'formato': 'tapa-dura', 'url': 'https://www.amazon.es/dp/8400000001?tag=x', 'fuente_url': 'https://www.amazon.es/dp/8400000001',

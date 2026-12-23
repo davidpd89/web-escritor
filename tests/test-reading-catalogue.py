@@ -1,6 +1,5 @@
 """Contratos del catálogo: fixtures aisladas, nunca libros públicos inventados."""
 import copy
-import os
 import base64
 import importlib.util
 import json
@@ -59,13 +58,7 @@ with tempfile.TemporaryDirectory() as tmp:
     assert len(m.validate(original, ROOT)) == sum(b['estado'] == 'publicado' for b in original['libros'])
     template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     m.load_texts(ROOT)  # como render_outputs: las tarjetas sin sinopsis usan los textos propios (#2648)
-    # Comparar con el sitio generado exige su mismo día (CATALOGO_HOY en la puerta); fijarlo solo aquí y no al
-    # importar el builder, que movía el día de los tests con libros sintéticos y caducaba sus ofertas (#2710, 23/12).
-    _hoy_previo, m.HOY = m.HOY, m.dia_del_despliegue(None, os.environ)
-    try:
-        assert m.render_hub(original, m.validate(original, ROOT), template) == (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')
-    finally:
-        m.HOY = _hoy_previo
+    assert m.render_hub(original, m.validate(original, ROOT), template) == (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')
     b = data['libros'][0]
     for field, value in [
         ('portada_edicion_verificada', False), ('descripcion_original_confirmada', False),

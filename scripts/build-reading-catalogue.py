@@ -2212,6 +2212,11 @@ def dia_del_despliegue(hoy=None, entorno=None):
     return dia.isoformat() if dia else None
 
 
+# Importado (tests, QA) manda el mismo día fijado que en la construcción: el sitio de la puerta se genera con
+# CATALOGO_HOY y un render en proceso sin él tomaba el día de los datos y discrepaba al cruzar medianoche (23/12).
+HOY = dia_del_despliegue(None, os.environ)
+
+
 def data_anchor(books):
     """Fecha de referencia: el día del despliegue (`--hoy`) o, sin él, la derivada de los datos (no del reloj).
     Así el portal cambia de día aunque una noche no haya carga, y la salida sigue siendo determinista."""
