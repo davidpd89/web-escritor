@@ -785,3 +785,39 @@ html.v1 .catalogue-editions__table[data-editions-scroll] :is(thead th,td){width:
 html.v1 .catalogue-editions__table[data-editions-scroll] :is(th[scope="row"],thead td:first-child){position:sticky;left:0;z-index:1;box-shadow:1px 0 0 var(--catalogue-rule);}
 @media (max-width:700px){html.v1 .catalogue-editions__table{width:auto;min-width:100%;}html.v1 .catalogue-editions__table :is(thead th,td){width:10rem;min-width:10rem;}html.v1 .catalogue-editions__table th[scope="row"]{width:7rem;min-width:7rem;}html.v1 .catalogue-editions__table :is(th[scope="row"],thead td:first-child){position:sticky;left:0;z-index:1;box-shadow:1px 0 0 var(--catalogue-rule);}}
 html.v1 .catalogue-editions-faq{margin-block:2rem;}
+/* Tarjetas iguales (diseño aprobado por David el 23/12/2026, maqueta «Tarjetas iguales», todo a la izquierda): todas
+   miden lo mismo. Título en un hueco fijo de 2 líneas (1 línea: centrada en vertical); autores, editorial, estrellas
+   y etiquetas en 1 línea; la sinopsis llena lo que queda hasta los precios y corta en la última línea entera. Cada
+   bloque tiene altura fija, así que la tarjeta solo varía con las filas de precio (37 px; 45 px en móvil) y con la
+   línea de estrellas (opcional desde D4 tarea 9, 23 px): la sinopsis recibe lo que falte. Mínimos elegidos para que
+   sobren menos de 8 px: escritorio 3 formatos = 6 líneas justas, 4 formatos = 4 líneas (+3 px); móvil 4 formatos =
+   4 líneas justas, 3 = 6 (+5 px). Vista Kindle o Audiolibros: una sola fila de precio. Precios, sin tocar. */
+html.v1 .catalogue-card[data-card="libro"]{--card-syn4:calc(6 * 1.55em - 37px);--card-syn3:calc(6 * 1.55em);--card-syn1:calc(9 * 1.55em);--card-star:0px;}
+html.v1 .catalogue-card[data-card="libro"]:not(:has(.catalogue-rating-line)){--card-star:1.45rem;}
+@media(max-width:640px){html.v1 .catalogue-card[data-card="libro"]{--card-syn4:calc(4 * 1.55em);--card-syn3:calc(4 * 1.55em + 45px);--card-syn1:calc(10 * 1.55em);}}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-when,html.v1 .catalogue-card[data-card="libro"] .catalogue-when:empty{display:block;height:1.4em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+html.v1 .catalogue-card[data-card="libro"] h3{display:flex;align-items:center;min-height:2.2em;text-align:left;}
+html.v1 .catalogue-card[data-card="libro"] h3 a{display:-webkit-box;min-width:0;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-author{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{height:24px;align-items:center;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a{font-weight:400;text-decoration:underline;text-decoration-color:rgba(23,20,18,.28);}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a:hover{color:var(--color-accent);text-decoration-color:currentColor;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>a{display:block;line-height:24px;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-rating-line{height:.95rem;flex-wrap:nowrap;white-space:nowrap;overflow:hidden;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-rating-line>span{flex:none;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-rating-line>span:last-child{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact{flex-wrap:wrap;height:24px;overflow:hidden;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact li{min-width:0;max-width:100%;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact :is(a,span){max-width:100%;overflow:hidden;white-space:nowrap;}
+/* La caja de la sinopsis mide sus líneas justas (sin asomar la siguiente) y lo que sobra del hueco va a su margen. */
+html.v1 .catalogue-card[data-card="libro"] .catalogue-card__description{--syn-min:calc(var(--card-syn4) + var(--card-star));--syn-lines:4;flex:none;height:calc(var(--syn-lines) * 1.55em);margin-bottom:calc(var(--syn-min) - var(--syn-lines) * 1.55em);overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--syn-lines);line-clamp:var(--syn-lines);}
+html.v1 .catalogue-card[data-card="libro"]:not(:has(.catalogue-rating-line)) .catalogue-card__description{--syn-lines:5;}
+html.v1 .catalogue-card[data-card="libro"]:not(:has(.catalogue-formats--card li:nth-child(4))) .catalogue-card__description{--syn-min:calc(var(--card-syn3) + var(--card-star));--syn-lines:6;}
+html.v1 .catalogue-card[data-card="libro"]:not(:has(.catalogue-formats--card li:nth-child(4))):not(:has(.catalogue-rating-line)) .catalogue-card__description{--syn-lines:7;}
+/* [data-card][data-card]: más específico que las reglas de 3 formatos de arriba (en esta vista se ve una sola fila). */
+html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audiolibro"]) .catalogue-card[data-card="libro"][data-card] .catalogue-card__description{--syn-min:calc(var(--card-syn1) + var(--card-star));--syn-lines:9;}
+html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audiolibro"]) .catalogue-card[data-card="libro"][data-card]:not(:has(.catalogue-rating-line)) .catalogue-card__description{--syn-lines:10;}
+@media(max-width:640px){
+html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audiolibro"]) .catalogue-card[data-card="libro"][data-card] .catalogue-card__description{--syn-lines:10;}
+html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audiolibro"]) .catalogue-card[data-card="libro"][data-card]:not(:has(.catalogue-rating-line)) .catalogue-card__description{--syn-lines:11;}
+}

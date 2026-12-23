@@ -52,11 +52,13 @@ class CardContractTest(unittest.TestCase):
         self.assertEqual(m.card_title({'titulo': 'Coraline'}), 'Coraline')
         self.assertEqual(m.card_title({'titulo': 'Alas de sangre: edición coleccionista con cantos tintados y más'}), 'Alas de sangre')
 
-    def test_synopsis_shorter_with_badge(self):
+    def test_synopsis_same_length_with_or_without_badge(self):
+        # Tarjetas iguales (23/12): la cabecera mide lo mismo con distintivo; la sinopsis sobra y la corta el CSS.
         book = {'descripcion_breve': 'palabra ' * 80, 'fecha_publicacion': '2026-11-20'}
-        self.assertLessEqual(len(m.card_synopsis(book, anchor='2026-11-03')), m.CARD_SYNOPSIS_BADGE + 1)
-        self.assertGreater(len(m.card_synopsis(dict(book, fecha_publicacion='2020-01-01'), anchor='2026-11-03')),
-                           m.CARD_SYNOPSIS_BADGE + 1)
+        with_badge = m.card_synopsis(book, anchor='2026-11-03')
+        self.assertLessEqual(len(with_badge), m.CARD_SYNOPSIS + 1)
+        self.assertEqual(with_badge, m.card_synopsis(dict(book, fecha_publicacion='2020-01-01'), anchor='2026-11-03'))
+        self.assertGreaterEqual(m.CARD_SYNOPSIS, 300)
 
     def test_js_and_python_share_the_novelty_window(self):
         js = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
