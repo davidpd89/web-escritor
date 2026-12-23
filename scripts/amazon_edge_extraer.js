@@ -26,7 +26,10 @@
     .map(e => T(e.innerText)).find(t => /más vendidos/i.test(t)) || '';
   const mas_vendidos = [...bloque.matchAll(/n\.?º\s*([\d.]+)\s+en\s+(.+?)(?=\s*\(|\s+n\.?º|$)/g)]
     .map(m => ({ puesto: Number(m[1].replace(/\./g, '')), categoria: T(m[2]) }));
-  const migas = [...document.querySelectorAll('#wayfinding-breadcrumbs_feature_div li a')].map(a => T(a.innerText)).filter(Boolean);
+  const migasA = [...document.querySelectorAll('#wayfinding-breadcrumbs_feature_div li a')].filter(a => T(a.innerText));
+  const migas = migasA.map(a => T(a.innerText));
+  // Nodo de cada miga (…/b/?node=902674031): la búsqueda suelta por ISBN (amazon_isbn_sueltos.py) la cuelga del árbol.
+  const migas_nodos = migasA.map(a => ((a.getAttribute('href') || '').match(/[?&]node=(\d+)/) || [])[1] || null);
   const pagina = T(document.title);
   // PVP: «Precio recomendado: 20,95 €» del bloque de precio (la ley del libro lo fija; Amazon lo enseña al rebajar).
   const pvp = (T(q('#corePriceDisplay_desktop_feature_div, #corePrice_feature_div, #apex_desktop')?.innerText)
@@ -62,7 +65,7 @@
     url: location.href, titulo_pagina: pagina, titulo: T(q('#productTitle')?.innerText),
     no_encontrada: /no encontrada|Page Not Found|perro/i.test(pagina) && !q('#productTitle'),
     captcha: !!q('form[action*="validateCaptcha"], #captchacharacters'),
-    formatos, detalles, mas_vendidos, migas, pvp, firma, autores_tarjeta, carruseles,
+    formatos, detalles, mas_vendidos, migas, migas_nodos, pvp, firma, autores_tarjeta, carruseles,
     bio_editorial: T(bioEditorial?.nextElementSibling?.innerText) || null,
     disponibilidad: T(q('#availability')?.innerText) || null,
     precio: T(q('#corePriceDisplay_desktop_feature_div .apex-pricetopay-value [aria-hidden="true"]')?.textContent) ||

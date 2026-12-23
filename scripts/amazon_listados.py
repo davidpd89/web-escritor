@@ -70,6 +70,7 @@ PASADO_GUARDAR = 7  # días que una fila del pasado sigue en el listado (la carg
 CAMPOS_RAMA = ('fecha', 'visto', 'pasado', 'otras_ediciones')  # lo que lee catalogo_amazon.semillas_amazon_listados de la copia de la rama
 ARBOL_BARRIDO = LOCAL / 'arbol-barrido.json'  # árbol de departamentos del barrido rápido (importar)
 IMPORTADO = LOCAL / 'importado.json'  # hasta qué byte de cada tarjetas.jsonl se importó
+ARBOL_ISBN = LOCAL / 'arbol-isbn.json'  # migas de las fichas buscadas por ISBN (amazon_isbn_sueltos.py), debajo del resto
 # Claves de cada tarjeta que devuelve amazon_listados_extraer.js.
 CAMPOS_TARJETA = ('asin', 'patrocinado', 'titulo', 'autores', 'fecha', 'formatos', 'valoracion', 'opiniones',
                   'insignia', 'insignia_tipo', 'insignia_en', 'opciones', 'imagen')
@@ -442,9 +443,10 @@ def subir_fondo(path=None):
 
 
 def arbol_completo(estado=None):
-    """Árbol de departamentos del barredor con el del barrido rápido (ARBOL_BARRIDO) debajo: lo que el barredor
-    apuntó manda."""
-    arbol = dict(_leer(ARBOL_BARRIDO, {}))
+    """Árbol de departamentos del barredor con el del barrido rápido (ARBOL_BARRIDO) debajo y, debajo de todo, las
+    migas de las fichas buscadas por ISBN (ARBOL_ISBN): lo que el barredor apuntó manda."""
+    arbol = dict(_leer(ARBOL_ISBN, {}))
+    arbol.update(_leer(ARBOL_BARRIDO, {}))
     arbol.update((estado if estado is not None else _leer(ESTADO, {})).get('arbol') or {})
     return arbol
 
