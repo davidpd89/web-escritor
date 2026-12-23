@@ -4,9 +4,7 @@
 name: CodeQL
 
 on:
-  push:
-    branches: [main]
-    paths: ['scripts/**', 'qa/**', 'assets/js/**', '.github/workflows/**']
+  # 23/12 (David): la QA pesada ya no corre en cada push a main (58 pushes/día); de noche y a mano.
   schedule:
     - cron: '20 4 * * 0'
   workflow_dispatch:
