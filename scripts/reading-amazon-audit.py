@@ -12,6 +12,7 @@ import argparse
 import importlib.util
 import json
 import random
+import re
 import subprocess
 import sys
 import time
@@ -25,7 +26,7 @@ import git_estado  # noqa: E402
 import gh_listas  # noqa: E402
 import push_rama  # noqa: E402
 import amazon_listados_aplicar  # noqa: E402
-from reading_amazon_market import PRECIOS_V, SINOPSIS_V, audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, replace_cover  # noqa: E402
+from reading_amazon_market import PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 from reading_sinopsis_idioma import idioma_de  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
@@ -210,6 +211,11 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None):
         backoff = 0
         records[book['id']] = record
         write_json(RECORD, records)
+        if autores is not None and record.get('estado') == 'ok':  # autores de la ficha → almacén y cola de páginas
+            try:
+                autores.de_ficha(record, now.date().isoformat())
+            except OSError as exc:
+                print(f'Autores de la ficha sin guardar: {exc}', flush=True)
         print(f"{book['id']}: {record['estado']} amazon={','.join(record['amazon']) or '-'} faltan={','.join(record['faltan']) or '-'}", flush=True)
         time.sleep(pausa())
     if barredor is not None:
@@ -285,10 +291,21 @@ def apply_ratings(tree, published, tag):
     return len(found)
 
 
+FICHA_NO_PUBLICADA = ('tambien_compraron', 'tambien_vieron', 'relacionados', 'mas_vendidos_en')
+
+
 def public_record(book, record):
     """Lo que se publica de la auditoría de un libro: la ficha de Amazon frente a lo que muestra la web (sin el
     texto de la sinopsis, que ya va en la ficha del libro)."""
     shown = [o['formato'] for o in book.get('formatos_compra', [])]
+    record = dict(record)
+    if isinstance(record.get('ficha'), dict):
+        # Los carruseles ya van al libro como ids del catálogo y las biografías al almacén de autores (y de ahí a la
+        # cola de textos): repetirlos aquí multiplicaba el registro publicado por cinco.
+        ficha = {k: v for k, v in record['ficha'].items() if k not in FICHA_NO_PUBLICADA}
+        if ficha.get('autores_amazon'):
+            ficha['autores_amazon'] = [{k: v for k, v in a.items() if k in ('nombre', 'id')} for a in ficha['autores_amazon']]
+        record['ficha'] = ficha
     return {**{k: v for k, v in record.items() if k not in ('sinopsis_amazon', 'sinopsis_v')}, 'mostrados': shown,
             'faltan': [f for f in record['amazon'] if f not in shown], 'portada': cover_kind(book)}
 
@@ -303,7 +320,7 @@ def age_text(age):
     return 'A partir de 1 año' if low == 1 else f'A partir de {low} años'
 
 
-def apply_ficha(book, record):
+def apply_ficha(book, record, asins=None):
     """Edad, PVP, páginas y saga que la ficha de Amazon del libro dice y el catálogo no tiene (ADR 0011). Nunca pisa un dato que ya
     está: la edad de la editorial o el PVP del barrido mandan. Devuelve los campos puestos."""
     if record.get('estado') != 'ok' or not record.get('asin'):
@@ -327,6 +344,100 @@ def apply_ficha(book, record):
         puestos.append('saga')
     if not book.get('categorias_amazon') and not record.get('categorias_amazon') and (ruta := ruta_migas(ficha.get('migas'))):
         record['categorias_amazon'] = [ruta]  # aplicar_categorias la lleva al libro (y al público infantil)
+    puestos += apply_ficha_completa(book, record, ficha, asins or {})
+    return puestos
+
+
+def apply_ficha_completa(book, record, ficha, asins):
+    '''El resto de la ficha (docs/amazon-campos.md §8): más vendidos, traductores y otros papeles, medidas y peso de
+    esta edición, «también compraron/vieron» como libros del catálogo, serie sin número y fecha que faltaba. Lo que
+    cambia con el tiempo (puestos, carruseles) se refresca en cada lectura; lo fijo de la edición solo si falta.'''
+    puestos = []
+    ranks = [r for r in ficha.get('mas_vendidos') or [] if isinstance(r, dict) and type(r.get('puesto')) is int
+             and r['puesto'] > 0 and isinstance(r.get('categoria'), str) and r['categoria'].strip()]
+    if ranks:
+        nuevo = {'fecha': record['fecha'], 'puestos': [{'puesto': r['puesto'], 'categoria': r['categoria'].strip()} for r in ranks]}
+        if (book.get('mas_vendidos_amazon') or {}).get('puestos') != nuevo['puestos']:
+            puestos.append('mas_vendidos')
+        if book.get('mas_vendidos_amazon') != nuevo:
+            book['mas_vendidos_amazon'] = nuevo
+    for campo in ('traductores', 'otros_papeles'):
+        valor = ficha.get(campo)
+        if isinstance(valor, list) and valor and not book.get(campo):
+            book[campo] = valor
+            puestos.append(campo)
+    # Peso y medidas son de una edición: solo si la ficha leída es la del ISBN del libro (la del ASIN de un Kindle o de
+    # otra tapa daría las de otro objeto).
+    if ficha.get('isbn13') and ficha['isbn13'] == book.get('isbn13'):
+        medidas = ficha.get('dimensiones_cm')
+        if not book.get('dimensiones_cm') and isinstance(medidas, list) and len(medidas) == 3:
+            book['dimensiones_cm'] = medidas
+            puestos.append('dimensiones')
+        peso = ficha.get('peso_g')
+        if not book.get('peso_g') and type(peso) is int and 10 <= peso <= 10000:
+            book['peso_g'] = peso
+            puestos.append('peso')
+    for campo, claves in (('tambien_compraron', ('tambien_compraron',)), ('tambien_vieron', ('tambien_vieron', 'relacionados'))):
+        if not any(k in ficha for k in claves):
+            continue  # la ficha no trajo el carrusel (lectura parcial): se queda lo que había
+        ids = []
+        for clave in claves:
+            for asin in ficha.get(clave) or []:
+                if (otro := asins.get(asin)) and otro != book['id'] and otro not in ids:
+                    ids.append(otro)
+        ids = ids[:RELACIONADOS_MAX]
+        if ids != book.get(campo, []):
+            if ids:
+                book[campo] = ids
+            else:
+                book.pop(campo, None)
+            puestos.append(campo)
+    serie = ficha.get('serie')
+    if not book.get('saga_amazon') and not ficha.get('saga') and isinstance(serie, str) and serie.strip():
+        book['saga_amazon'] = {'nombre': serie.strip()}
+        puestos.append('saga')
+    fecha = ficha.get('fecha_publicacion')
+    if not book.get('fecha_publicacion') and isinstance(fecha, str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}', fecha):
+        book['fecha_publicacion'] = fecha
+        book.setdefault('anio_publicacion', int(fecha[:4]))
+        book.pop('fecha_publicacion_parcial', None)
+        puestos.append('fecha')
+    return puestos
+
+
+RELACIONADOS_MAX = 12
+
+
+def indice_asin(libros, records):
+    '''ASIN → id de libro publicado: el ISBN-10 de su ISBN-13, los /dp/ de sus formatos y el ASIN que leyó la auditoría.
+    Así «también compraron» se convierte en libros nuestros; los ASIN que no están son altas posibles, no enlaces.'''
+    idx = {}
+    for b in libros:
+        if b.get('estado') != 'publicado':
+            continue
+        asins = [isbn10(b.get('isbn13') or ''), (records.get(b['id']) or {}).get('asin')]
+        asins += [asin_from_url(o.get(k)) for o in b.get('formatos_compra') or [] for k in ('fuente_url', 'url')]
+        for asin in asins:
+            if isinstance(asin, str) and asin:
+                idx.setdefault(asin, b['id'])
+    return idx
+
+
+def amazon_autor_ids(autores, published):
+    '''ID /e/ de Amazon de cada autor de la ficha con papel «Autor», para los autores del catálogo que aún no lo tienen.
+    Solo con nombre idéntico (normalizado) a uno de los autores del libro: un homónimo de otro libro no se cuela, y
+    el ID abre la página de autor (biografía, foto, libro más popular) en la cola de amazon_autores. Devuelve cuántos.'''
+    por_nombre = {key(a.get('nombre') or ''): a for a in autores if isinstance(a, dict)}
+    puestos = 0
+    for book, record in published:
+        nombres = {key(n) for n in book.get('autores') or []}
+        for firma in ((record.get('ficha') or {}).get('autores_amazon') or []):
+            nombre, ident = key(firma.get('nombre') or ''), firma.get('id')
+            autor = por_nombre.get(nombre)
+            if (nombre in nombres and autor and not autor.get('amazon_autor_id') and isinstance(ident, str)
+                    and re.fullmatch(r'[A-Z0-9]{10}', ident)):
+                autor['amazon_autor_id'] = ident
+                puestos += 1
     return puestos
 
 
@@ -366,19 +477,22 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     if filas:
         records = amazon_listados_aplicar.combinar(records, filas, data['libros'], arbol)
     stats = {'formats_added': 0, 'covers_replaced': 0, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0,
-             'categories_added': 0, 'pages_added': 0, 'sagas_added': 0}
+             'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ficha_fields': {}}
     # Las filas de los listados fechan con hora (para comparar valoraciones); los campos del libro solo guardan el
     # día (check-reading-data: «fecha ISO obligatoria»). Se normaliza aquí, en la única entrada al catálogo (#2651).
     published = [(book, {**records[book['id']], 'fecha': str(records[book['id']].get('fecha') or '')[:10] or today.isoformat()})
                  for book in data['libros'] if book.get('estado') == 'publicado' and records.get(book['id'])]
+    asins = indice_asin(data['libros'], records)
     for book, record in published:
         stats['formats_added'] += apply_audit(book, record, tag)
         stats['synopses_added'] += apply_synopsis(book, record)
-        puestos = apply_ficha(book, record)
+        puestos = apply_ficha(book, record, asins)
         stats['ages_added'] += 'edad' in puestos
         stats['pvps_added'] += 'pvp' in puestos
         stats['pages_added'] += 'paginas' in puestos
         stats['sagas_added'] += 'saga' in puestos
+        for campo in puestos:
+            stats['ficha_fields'][campo] = stats['ficha_fields'].get(campo, 0) + 1
         stats['categories_added'] += 'categorias' in amazon_listados_aplicar.aplicar_categorias(book, record)
     pending = [(book, record) for book, record in published
                if cover_kind(book) == 'generada' and record.get('portada_amazon') and book.get('portada_local')]
@@ -410,6 +524,15 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         if record.get('fuente') != 'listado':  # el registro publicado es el de las fichas abiertas
             public[book['id']] = public_record(book, record)
     catalogue_store.save(tree / 'data/reading-catalogue.json', data)
+    autores_path = tree / 'data/reading-authors.json'
+    if autores_path.exists():
+        autores = read_json(autores_path, {})
+        # Se suma al /e/ID de los listados (bloque de arriba): ese ya escribió el fichero que se relee aquí.
+        desde_fichas = amazon_autor_ids(autores.get('autores') or [], published)
+        stats['author_ids_added'] += desde_fichas
+        if desde_fichas:  # mismo formato que la ingesta (reading_intake_fetch.write_if_changed)
+            autores_path.write_text(json.dumps(autores, ensure_ascii=False, indent=2, sort_keys=True) + '\n',
+                                    encoding='utf-8', newline='\n')
     write_json(tree / PUBLISHED, {'nota': 'Registro por libro de la ficha de Amazon frente a lo que muestra la web; '
                                           'lo escribe scripts/reading-amazon-audit.py.',
                                   'libros': dict(sorted(public.items()))})

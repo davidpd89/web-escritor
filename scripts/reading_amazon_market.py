@@ -1449,8 +1449,9 @@ def page_ficha(document):
     pages=details.get('Longitud de impresión') or details.get('Número de páginas') or ''
     if (m:=re.search(r'(\d[\d.]*)\s*p[aá]ginas',pages)):
         ficha['paginas']=int(m.group(1).replace('.',''))
-    if (published:=spanish_date(details.get('Fecha de publicación'))):
-        ficha['fecha_publicacion']=published
+    editorial_fecha=re.search(r'[(]([^()]*\d{4})[)]\s*$',details.get('Editorial') or '')
+    if (published:=spanish_date(details.get('Fecha de publicación')) or (editorial_fecha and spanish_date(editorial_fecha.group(1)))):
+        ficha['fecha_publicacion']=published  # sin fila propia, Amazon la pone entre paréntesis tras la editorial
     if details.get('Editorial'):
         ficha['editorial']=re.sub(r'\s*[;(].*$','',details['Editorial']).strip()
     for label,value in details.items():
@@ -1478,7 +1479,153 @@ def page_ficha(document):
             prices.setdefault(fmt,cents)
     if prices:
         ficha['precios']=prices
+    ficha.update(ficha_edicion(details))
+    ficha.update(ficha_personas(data))
+    if (texto:=data.get('disponibilidad')) and isinstance(texto,str) and PREVENTA.search(texto):
+        ficha['preventa']=True
+    carruseles,nuevos=ficha_carruseles(data.get('carruseles'),crumbs)
+    ficha.update(carruseles)
+    nuevos+=[f'detalle:{k}' for k in details if not any(re.fullmatch(p,k.strip()) for p in DETALLES_CONOCIDOS)]
+    if nuevos:
+        ficha['campos_nuevos']=nuevos
     return ficha
+
+
+# Destino de cada campo que page_ficha puede devolver (David, 22/12: «no quiero dentro de un mes enterarme de que no
+# estamos utilizando el campo no sé qué»). tests/test_amazon_edge_ficha.py exige que toda clave tenga aquí su destino:
+# quien añada un campo al extractor tiene que decir dónde va, qué fase lo usará o por qué se descarta.
+CAMPOS_FICHA={
+    'edad':'libro.edad_recomendada (apply_ficha) si la editorial no la da',
+    'paginas':'libro.numero_paginas (apply_ficha) si falta',
+    'fecha_publicacion':'libro.fecha_publicacion (apply_ficha) si falta',
+    'editorial':'descartado: el sello lo fija la ingesta con su ficha editorial y su slug',
+    'saga':'libro.saga_amazon (apply_ficha): orden de lectura «Libro N de M»',
+    'serie':'libro.saga_amazon sin número (apply_ficha) cuando la ficha solo dice «Parte de la serie»',
+    'mas_vendidos':'libro.mas_vendidos_amazon (apply_ficha): puestos por categoría en «Más datos de la edición»',
+    'migas':'libro.categorias_amazon (apply_ficha → aplicar_categorias): clasificación y público',
+    'pvp_centimos':'libro.pvp_centimos (apply_ficha) si el barrido no lo trae',
+    'precios':'registro: el barrido de la API manda; la ficha cubre los formatos sin precio (apply_audit)',
+    'bolsillo':'registro: formato «Bolsillo» con su ASIN (apply_audit)',
+    'idioma':'registro: comprobación frente a libro.idioma (la ingesta ya lo trae)',
+    'isbn13':'apply_ficha: guarda; si no es el del libro, la ficha es de otra edición y no se aplican peso ni medidas',
+    'dimensiones_cm':'libro.dimensiones_cm (apply_ficha) → «Más datos de la edición»',
+    'peso_g':'libro.peso_g (apply_ficha) → «Más datos de la edición»',
+    'traductores':'libro.traductores (apply_ficha) → «Más datos de la edición»',
+    'otros_papeles':'libro.otros_papeles (apply_ficha): ilustración, prólogo, edición… → «Más datos de la edición»',
+    'autores_amazon':'autor.amazon_autor_id (apply_records) y almacén de autores (biografía de la editorial para la '
+                     'cola de textos, ADR 0011: nunca se copia tal cual); el ID entra en la cola de páginas de autor',
+    'preventa':'registro: la fecha de salida ya la trae fecha_publicacion; marca la ficha para volver a leerla al salir',
+    'tambien_compraron':'libro.tambien_compraron (ids del catálogo) → primeros de «También te puede interesar»',
+    'tambien_vieron':'libro.tambien_vieron (ids del catálogo) → relleno de «También te puede interesar»',
+    'relacionados':'libro.tambien_vieron, tras los vistos («Libros relacionados» de Amazon)',
+    'mas_vendidos_en':'registro: ASIN de la lista de más vendidos de la categoría; los que no están en el catálogo '
+                      'son candidatos a alta (pendiente: semillas de la carga)',
+    'campos_nuevos':'aviso de la auditoría: detalle o carrusel que la ficha trae y aún no tiene destino aquí',
+}
+# Etiquetas de «Detalles del producto» con destino (o descarte) conocido; cualquier otra sale en campos_nuevos.
+DETALLES_CONOCIDOS=(r'Editorial',r'Fecha de publicación',r'Edición',r'Idioma',r'Longitud de impresión',
+                    r'Número de páginas',r'ISBN-10',r'ISBN-13',r'ASIN',r'Peso del producto',r'Dimensiones',
+                    r'Libro \d+ de \d+',r'Parte de la serie',r'Clasificación en los más vendidos de Amazon',
+                    r'Opiniones de los clientes',r'(?i).*edad.*',r'(?i)Nivel de lectura',r'(?i)Tapa (blanda|dura)',
+                    r'(?i)Libro de bolsillo',r'(?i)Encuadernación.*')
+PREVENTA=re.compile(r'saldrá a la venta|preventa|reserva',re.I)
+# Carruseles de la ficha: título → clave. Los personales (historial del navegador) y los patrocinados no dicen nada
+# del libro y se descartan; un título que no casa con ninguno sale en campos_nuevos.
+CARRUSELES=((re.compile(r'compraron (este producto|este artículo) también',re.I),'tambien_compraron'),
+            (re.compile(r'vieron este producto también',re.I),'tambien_vieron'),
+            (re.compile(r'^Libros relacionados',re.I),'relacionados'),
+            (re.compile(r'^Más vendidos en (.+)$',re.I),'mas_vendidos_en'))
+CARRUSELES_DESCARTADOS=re.compile(r'historial|inspirad|patrocinad|relacionados con este|han visto productos que aparecen'
+                                  r'|recomendados para ti|tu navegaci',re.I)
+PAPEL_AUTOR=re.compile(r'^(autor|autora|autores)$',re.I)
+
+
+def ficha_edicion(details):
+    '''Idioma, ISBN-13, medidas, peso y serie de «Detalles del producto».'''
+    out={}
+    if (idioma:=(details.get('Idioma') or '').strip()):
+        out['idioma']=idioma
+    if (isbn:=re.sub(r'\D','',details.get('ISBN-13') or '')) and len(isbn)==13:
+        out['isbn13']=isbn
+    medidas=[float(n.replace(',','.')) for n in re.findall(r'\d+(?:[.,]\d+)?',(details.get('Dimensiones') or '').split(';')[0])]
+    if len(medidas)==3 and all(0<n<100 for n in medidas) and re.search(r'\bcm\b',details.get('Dimensiones') or ''):
+        out['dimensiones_cm']=medidas
+    if (m:=re.search(r'(\d+(?:[.,]\d+)?)\s*(kg|g)\b',details.get('Peso del producto') or '',re.I)):
+        gramos=round(float(m.group(1).replace(',','.'))*(1000 if m.group(2).lower()=='kg' else 1))
+        if 10<=gramos<=10000:
+            out['peso_g']=gramos
+    if (serie:=(details.get('Parte de la serie') or '').strip()):
+        out['serie']=serie
+    return out
+
+
+def ficha_personas(data):
+    '''Firma con papeles («(Autor)», «(Traductor)», «(Ilustrador)»…) e ID /e/ de cada autor; la tarjeta «Sobre el autor»
+    añade los ID de otros perfiles y su biografía. La biografía de la editorial (#editorialReviews) va con el primer
+    autor solo si la firma tiene un único autor: con dos no se sabe de quién es.'''
+    firma=[c for c in data.get('firma') or [] if isinstance(c,dict) and isinstance(c.get('nombre'),str) and c['nombre'].strip()]
+    autores,traductores,otros=[],[],[]
+    for c in firma:
+        papel=re.sub(r'[(),]','',c.get('rol') or '').strip() if isinstance(c.get('rol'),str) else ''
+        nombre=c['nombre'].strip()
+        if not papel or PAPEL_AUTOR.match(papel):
+            autores.append({'nombre':nombre,**({'id':c['id']} if isinstance(c.get('id'),str) and re.fullmatch(r'[A-Z0-9]{10}',c['id']) else {})})
+        elif re.match(r'tradu',papel,re.I):
+            traductores.append(nombre)
+        else:
+            otros.append({'nombre':nombre,'papel':papel})
+    for t in data.get('autores_tarjeta') or []:
+        if not isinstance(t,dict) or not isinstance(t.get('id'),str) or not re.fullmatch(r'[A-Z0-9]{10}',t['id']):
+            continue
+        bio=t.get('bio') if isinstance(t.get('bio'),str) and not re.match(r'Descubre más libros del autor',t['bio']) else None
+        same=next((a for a in autores if a.get('id')==t['id'] or (not a.get('id') and key(a['nombre'])==key(t.get('nombre') or ''))),None)
+        if same is None and any(key(a['nombre'])==key(t.get('nombre') or '') for a in autores):
+            same={'nombre':t.get('nombre') or '','id':t['id']}  # segundo perfil del mismo autor
+            autores.append(same)
+        if same is None:
+            continue
+        same.setdefault('id',t['id'])
+        if bio and len(bio)>=60:
+            same.setdefault('bio_tarjeta',bio)
+    bio=data.get('bio_editorial')
+    if isinstance(bio,str) and len(bio.strip())>=60 and len({key(a['nombre']) for a in autores})==1:
+        autores[0]['bio_editorial']=bio.strip()
+    out={}
+    if autores:
+        out['autores_amazon']=autores
+    if traductores:
+        out['traductores']=traductores
+    if otros:
+        out['otros_papeles']=otros
+    return out
+
+
+def ficha_carruseles(raw,crumbs):
+    '''ASIN de los carruseles que hablan del libro (también compraron, también vieron, relacionados, más vendidos de su
+    categoría) y los títulos que aún no tienen destino.'''
+    out,nuevos={},[]
+    for c in raw or []:
+        if not isinstance(c,dict) or not isinstance(c.get('titulo'),str):
+            continue
+        titulo=c['titulo'].strip()
+        asins=[a for a in c.get('asins') or [] if isinstance(a,str) and re.fullmatch(r'[A-Z0-9]{10}',a)]
+        hit=next(((k,m) for rx,k in CARRUSELES if (m:=rx.search(titulo))),None)
+        if hit is None:
+            if not CARRUSELES_DESCARTADOS.search(titulo):
+                nuevos.append(f'carrusel:{titulo}')
+            continue
+        clave,m=hit
+        if not asins:
+            continue
+        if clave=='mas_vendidos_en':
+            categoria=m.group(1).strip()
+            if re.fullmatch(r'esta categoría',categoria,re.I):
+                categoria=crumbs[-1] if crumbs else None
+            out.setdefault('mas_vendidos_en',[]).append({'categoria':categoria,'asins':asins})
+        else:
+            out.setdefault(clave,[])
+            out[clave]+=[a for a in asins if a not in out[clave]]
+    return out,nuevos
 
 
 def apply_audit(book,record,tag):

@@ -170,6 +170,9 @@ class Bucle(unittest.TestCase):
             def publicar(self, forzar=False):
                 return False
 
+            def de_ficha(self, record, hoy):
+                return []
+
         with tempfile.TemporaryDirectory() as tmp, patch.object(audit, 'RECORD', Path(tmp) / 'r.json'), \
                 patch.object(audit, 'git', return_value='{"autores": []}'), \
                 patch.object(audit.catalogue_store, 'from_git', return_value={'libros': books}), \
