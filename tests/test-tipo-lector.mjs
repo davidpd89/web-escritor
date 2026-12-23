@@ -74,4 +74,15 @@ api.QUESTIONS.forEach(q => {
   ok(result.errors.length > 0, 'una opción desconocida debe producir un error');
 }
 
+// Las preguntas van pintadas en el HTML (sin salto de diseño al cargar, 23/12/2026): deben ser exactamente las del
+// motor y con el mismo marcado que generaría tipo-lector.js, o el test se queda desfasado sin que nadie lo vea.
+{
+  const fs = require('fs');
+  const html = fs.readFileSync(new URL('../herramientas/que-tipo-de-lector-eres/index.html', import.meta.url), 'utf8');
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const esperado = api.QUESTIONS.map((q, qi) => `<fieldset class="quiz-question"><legend>${esc(`${qi + 1}. ${q.prompt}`)}</legend><ul class="quiz-options">${q.options.map(o => `<li><label class="quiz-option"><input type="radio" name="${esc(q.id)}" value="${esc(o.id)}" required>${esc(o.label)}</label></li>`).join('')}</ul></fieldset>`).join('');
+  ok(html.includes(`<div data-quiz-questions>${esperado}</div>`),
+    'herramientas/que-tipo-de-lector-eres/index.html: las preguntas estáticas no coinciden con QUESTIONS de tipo-lector-engine.js');
+}
+
 console.log('tests/test-tipo-lector: OK');

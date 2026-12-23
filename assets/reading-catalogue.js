@@ -27,9 +27,10 @@
       }
     });
     list.addEventListener('scroll', update, {passive: true});
+    // ResizeObserver ya llama a update() tras el primer layout y antes de pintar; llamarlo aquí además forzaba un
+    // layout síncrono de toda la ficha (~360 ms en móvil lento, Lighthouse forced-reflow, 23/12/2026).
     if (typeof ResizeObserver === 'function') new ResizeObserver(update).observe(list);
-    else window.addEventListener('resize', update);
-    update();
+    else { window.addEventListener('resize', update); update(); }
   }
 })();
 

@@ -4,7 +4,9 @@
   const form = app.querySelector('[data-quiz-form]'), questionsBox = form.querySelector('[data-quiz-questions]'), status = form.querySelector('[data-quiz-status]'), restart = form.querySelector('[data-quiz-restart]');
   const results = app.querySelector('[data-quiz-results]'), resultCard = app.querySelector('[data-quiz-result-card]'), breakdown = app.querySelector('[data-quiz-breakdown]');
 
-  window.ReaderTypeQuiz.QUESTIONS.forEach((q, qi) => {
+  // Las preguntas vienen ya en el HTML (sin salto de diseño al cargar, CLS 0,16 en móvil antes del 23/12/2026; y se
+  // leen sin JavaScript). Solo se pintan aquí si el HTML llega sin ellas.
+  if (!questionsBox.querySelector('.quiz-question')) window.ReaderTypeQuiz.QUESTIONS.forEach((q, qi) => {
     const fieldset = document.createElement('fieldset'); fieldset.className = 'quiz-question';
     const legend = document.createElement('legend'); legend.textContent = `${qi + 1}. ${q.prompt}`;
     fieldset.appendChild(legend);
