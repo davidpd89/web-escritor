@@ -56,3 +56,12 @@ PR: https://github.com/davidpd89/web-escritor/pull/2781 (rama `fix/qa-catalogo-r
   - **Web**: `assets/reading-catalogue.js`. Las opciones de las rutas sin libros salían en la primera pintura y desaparecían al cargar; ahora nacen ocultas. `assets/guia-web.js`: el paso «Solo mostrar» decía «se suman», lo que es falso desde la cascada.
 - Verificado en local con el proxy (`C:/tmp/qa-proxy/proxy.py`, que sirve assets locales y el resto de la web publicada): type-selector y mobile-discovery en PASS; user-profiles sección a sección (estable, tipo, solo, perfiles y botones en OK cuando la máquina no agota `page.goto`). ESLint OK; pytest: los 4 de la norma, reglas única y panel (59 OK), y guía y salida QA (10 OK).
 - No verificado en local: commerce (necesita el catálogo construido), filter-matrix e intake completo (`page.goto` agota 30 s con la máquina cargada). `puerta_previa.py` (31 contratos) murió sin salida. Todo eso lo cubre el run de la rama.
+- Run 1 de la rama nueva, 51443432676: «Validate» se saltó porque antes cayó «Browser QA» (`qa/recommendations-browser.mjs`: «hub: título pequeño aprobado»). Ese QA esperaba el h1 del catálogo en versalitas de 16 px, y #2774 («un solo estilo de título», aprobado por David) lo cambió. Es otro rojo oculto en main, tapado porque «Validate» caía antes. Ahora comprueba el estilo único (Manrope 800, la escala `--titulo-h1` leída de la hoja, azul único). Run 2 despachado.
+
+## Continuación 2 (23/12, 22:50, tras el segundo atasco)
+
+- La sesión anterior no estaba colgada en CI: esperaba el run en segundo plano y el vigilante la cortó. #2824 se fusionó a las 21:34 sin el commit del h1 (bd4bcab), que se empujó después.
+- Run 51444860291 (bd4bcab, rama anterior): «Browser QA and screenshots» pasa. «Validate reading catalogue…» seguía en marcha a las 22:00 UTC (en el último verde tardó unos 17 min).
+- Rama nueva `fix/qa-catalogo-rojo-3-2026-12-23`, creada desde main (14c94d4, ya con #2823 «8 grupos fijos + cascada alfabética») más el cherry-pick del h1: PR https://github.com/davidpd89/web-escritor/pull/2829, con auto-merge. QA despachado sobre la rama: https://github.com/davidpd89/web-escritor/actions/runs/51448121280.
+- Puerta local: los 4 tests de la norma (54 OK) y `puerta_previa.py` en verde (5 contratos). Último «Contratos en main tras fusionar»: success.
+- Pendiente: veredicto de 51448121280. Es el primero con #2823 (cambia la cascada de facetas), que puede volver a mover los QA de la cascada. Si sale rojo, va en una tarea nueva.

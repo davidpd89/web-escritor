@@ -124,10 +124,14 @@ const REC_GOLD = 'rgb(184, 134, 11)';
 {
   const context = await contextFor({ width: 1440, height: 1000 });
   const { page } = await openChecked(context, '/recomendaciones/');
+  // «Un solo estilo de título» (#2774, aprobado por David): el h1 del catálogo ya no va en versalitas pequeñas, es el
+  // de toda la web (Manrope 800, escala --titulo-h1, azul único). La escala se lee de la propia hoja, no se copia.
   const heading = await page.locator('.catalogue-heading h1').evaluate(el=>{
-    const style=getComputedStyle(el);return {size:parseFloat(style.fontSize),transform:style.textTransform,spacing:parseFloat(style.letterSpacing)};
+    const style=getComputedStyle(el), probe=document.createElement('span');
+    probe.style.fontSize='var(--titulo-h1)'; document.body.append(probe); const scale=parseFloat(getComputedStyle(probe).fontSize); probe.remove();
+    return {size:parseFloat(style.fontSize),scale,weight:style.fontWeight,transform:style.textTransform,color:style.color};
   });
-  check(heading.size<=16 && heading.transform==='uppercase' && heading.spacing>0, 'hub: título pequeño aprobado');
+  check(Math.abs(heading.size-heading.scale)<0.5 && heading.weight==='800' && heading.transform==='none' && heading.color===REC_BLUE, `hub: título con el estilo único de h1 (${JSON.stringify(heading)})`);
   const tabContrast=await page.locator('.catalogue-views [data-format-view]').first().evaluate(el=>{
     const rgb=c=>(c.match(/[\d.]+/g)||[]).map(Number), lum=c=>c.slice(0,3).map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4;}).reduce((n,v,i)=>n+v*[.2126,.7152,.0722][i],0);
     let bg=[255,255,255];const nodes=[];for(let p=el;p;p=p.parentElement)nodes.unshift(p);
