@@ -4,6 +4,9 @@ Un Edge (puerto propio, 9290; perfil temporal en OUT/perfiles; sin imágenes, mi
 con varias pestañas. Cada pestaña es un trabajador; el coordinador reparte (nodo, página):
 - página 1 de cada nodo: apunta sus hijos del panel; si tiene hijos, baja a ellos; si no, es hoja y se reparten
   sus páginas 2..min(última, 75) (orden por fecha, de lo nuevo a lo viejo).
+- hoja con más de 75 páginas: Amazon no sirve el resto por fecha, así que se lee además entera por cada orden de
+  ORDENES_EXTRA (precio ascendente y descendente): cada orden trae otros 75 × 16 libros de la misma hoja. La tarea
+  sigue siendo (nodo, página): la página lleva el orden en las centenas (101 = página 1 por precio ascendente).
 - cada tarjeta no patrocinada de una hoja (también Kindle/audiolibro sin ISBN) va a OUT/tarjetas.jsonl con su nodo.
 
 Continuo: al terminar una vuelta entera (no queda nada por leer) empieza otra con `hechas` vacío y su número y fecha
@@ -36,6 +39,10 @@ RAIZ = '599364031'  # Libros
 CASTELLANO = '15428535031'
 TOPE = 75  # Amazon no sirve más de 75 páginas por categoría
 ORDEN = 'date-desc-rank'
+# 23/12: las hojas en el tope perdían todo lo que pasaba de la página 75 (fila «Ramas de más de 400 páginas»).
+ORDENES_EXTRA = ('price-asc-rank', 'price-desc-rank')
+ORDENES = (ORDEN,) + ORDENES_EXTRA
+SALTO = 100  # página codificada = índice del orden × SALTO + página real (TOPE < SALTO)
 CABEZA = 3  # páginas de cada hoja cuyos ASIN se recuerdan para reconocer lo nuevo en la vuelta siguiente
 NUEVO = 0.5  # una página con menos de esta parte de ASIN conocidos es «nueva»: la siguiente pasa delante
 REINTENTOS = 5
@@ -49,9 +56,17 @@ IMAGENES = ['*.jpg', '*.jpeg', '*.png', '*.gif', '*.webp', '*.svg', '*.ico', '*.
 P1, NOVEDAD, RESTO = 0, 1, 2
 
 
+def orden_de(pagina):
+    return ORDENES[pagina // SALTO]
+
+
+def pagina_real(pagina):
+    return pagina % SALTO
+
+
 def url(nodo, pagina):
     rh = quote(f'n:{nodo},p_n_feature_browse-bin:{CASTELLANO}', safe='')
-    return f'https://www.amazon.es/s?i=stripbooks&rh={rh}&s={ORDEN}&page={pagina}'
+    return f'https://www.amazon.es/s?i=stripbooks&rh={rh}&s={orden_de(pagina)}&page={pagina_real(pagina)}'
 
 
 def log(*a):
@@ -81,7 +96,8 @@ def fila_tarjeta(t, nodo, pagina):
     from amazon_listados import fecha_iso, isbn_de_asin
     isbn = next((isbn_de_asin(x) for x in [t.get('asin')] + [f.get('asin') for f in t.get('formatos') or []]
                  if isbn_de_asin(x)), None)
-    return dict(t, nodo=nodo, pagina=pagina, orden=ORDEN, isbn=isbn, fecha_iso=fecha_iso(t.get('fecha')))
+    return dict(t, nodo=nodo, pagina=pagina_real(pagina), orden=orden_de(pagina), isbn=isbn,
+                fecha_iso=fecha_iso(t.get('fecha')))
 
 
 # ---------------------------------------------------------------- coordinador
@@ -117,6 +133,14 @@ class Coordinador:
             if (nodo, 1) in self.hechas:
                 for p in range(2, min(int(h.get('ultima') or 1), TOPE) + 1):
                     self.meter(nodo, p)
+                if h.get('tope'):
+                    self._otros_ordenes(nodo)
+
+    def _otros_ordenes(self, nodo):
+        """Hoja en el tope: sus 75 páginas por cada orden extra, detrás de las páginas por fecha."""
+        for i in range(1, len(ORDENES)):
+            for p in range(1, TOPE + 1):
+                self.meter(nodo, i * SALTO + p)
 
     def tomar(self, n):
         tareas = []
@@ -193,6 +217,8 @@ class Coordinador:
         hoja.update(ultima=ultima, tope=ultima >= TOPE, resumen=datos.get('resumen'))
         for p in range(2, min(ultima, TOPE) + 1):
             self.meter(nodo, p)
+        if hoja['tope']:
+            self._otros_ordenes(nodo)
 
     def _hoja(self, nodo, pagina, datos):
         hoja = self.hojas[nodo]
@@ -208,6 +234,8 @@ class Coordinador:
             asins.append(t.get('asin'))
             self.escribir(fila_tarjeta(t, nodo, pagina))
             self.tarjetas += 1
+        if pagina >= SALTO:
+            return  # otro orden: solo aporta tarjetas; la cabeza y lo nuevo se miden por fecha
         if pagina <= CABEZA:
             hoja['cabeza'] = sorted(set(hoja['cabeza']) | {a for a in asins if a})
         previa = set(hoja.get('cabeza_previa') or [])
