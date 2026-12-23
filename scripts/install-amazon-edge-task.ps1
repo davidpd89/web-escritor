@@ -1,7 +1,7 @@
 # Registra la tarea de Windows web-escritor-amazon: UN solo Edge (puerto 9275, perfil edge-amazon-lector) y UN solo
-# proceso para todo Amazon (23/12, David): reading-amazon-audit.py run --barrido 4. En la pestaña del lector se turnan
+# proceso para todo Amazon (23/12, David): reading-amazon-audit.py run --barrido 1. En la pestaña del lector se turnan
 # fichas, paginas de autor y novedades de listados; el barrido rapido de categorias (scripts/amazon_barrido.py) va en
-# 4 pestanas del mismo Edge. Da de baja las tareas antiguas de un Edge aparte (web-escritor-amazon-listados, 9276, y
+# 1 pestana del mismo Edge (2 en total con la del lector). Da de baja las tareas antiguas de un Edge aparte (web-escritor-amazon-listados, 9276, y
 # web-escritor-amazon-barrido, 9290).
 # El lanzador .cmd (en %LOCALAPPDATA%\ventana-oculta) pone el worktree de ejecucion en origin/main antes de cada
 # arranque (nunca una copia fija) y wscript oculto.vbs lo corre sin ventana. Cada arranque dura --hours 23.5; la tarea
@@ -19,7 +19,7 @@ $lanzador = Join-Path $oculta 'amazon-edge.cmd'
 $cmd = @"
 @echo off
 rem Generado por scripts/install-amazon-edge-task.ps1 (web-escritor). Tarea $taskName.
-rem Un solo Edge (9275) para todo Amazon: fichas, autores, novedades y barrido rapido (4 pestanas).
+rem Un solo Edge (9275) para todo Amazon: fichas, autores, novedades y barrido rapido (1 pestana).
 set WT=C:\GIT\wt-amazon-edge-lector
 set GIT_ASK_YESNO=false
 git -C C:\GIT\web-escritor fetch -q origin main
@@ -41,7 +41,7 @@ set PYTHONIOENCODING=utf-8
 set LOG=%WT%\.local\amazon-edge\bucle.log
 echo --- %DATE% %TIME% arranque >> "%LOG%"
 cd /d "%WT%"
-"$python" -u scripts\reading-amazon-audit.py run --hours 23.5 --barrido 4 >> "%LOG%" 2>&1
+"$python" -u scripts\reading-amazon-audit.py run --hours 23.5 --barrido 1 >> "%LOG%" 2>&1
 "@
 Set-Content -LiteralPath $lanzador -Value $cmd -Encoding ASCII
 $action = New-ScheduledTaskAction -Execute 'wscript.exe' -Argument "//B //NoLogo `"$vbs`" `"$lanzador`""

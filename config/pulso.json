@@ -129,7 +129,7 @@
   },
   {
    "nombre": "progreso barrido rápido de Amazon",
-   "_motivo": "23/12: el barrido de Libros/castellano va en 4 pestañas del mismo Edge 9275, en un hilo de reading-amazon-audit.py run --barrido 4 (tarea web-escritor-amazon); escribe en su bucle.log y en .local/amazon-barrido del checkout principal. La línea «páginas N vuelta» solo sale si avanzó.",
+   "_motivo": "23/12: el barrido de Libros/castellano va en 1 pestaña del mismo Edge 9275, en un hilo de reading-amazon-audit.py run --barrido 1 (tarea web-escritor-amazon); escribe en su bucle.log y en .local/amazon-barrido del checkout principal. La línea «páginas N vuelta» solo sale si avanzó.",
    "ruta": "C:/GIT/wt-amazon-edge-lector/.local/amazon-edge/bucle.log",
    "patron": "barrido",
    "max_horas": 1
