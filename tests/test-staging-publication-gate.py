@@ -42,6 +42,8 @@ import argparse
 import importlib.util
 import io
 import json
+import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -168,7 +170,24 @@ def check_real_dist(real_out: Path) -> None:
     check(bpd.check_contents(real_out, ROOT) == 0, "7b. check_contents() pasa sobre el dist REAL")
 
 
-if ARGS.dist is not None:
+# Contratos de la puerta (23/12): el job obligatorio public-artifact-contract ya pasa el caso 7 sobre el artefacto final
+# (--dist .preview-dist). Construir aquí otro dist real costaba 597 s del trozo de contratos. Se salta solo si ese job
+# lo sigue haciendo: si alguien lo quita del workflow, el caso 7 vuelve a correr aquí.
+GATE = ROOT / ".github" / "workflows" / "required-merge-gate.yml"
+EN_EL_ARTEFACTO = "python tests/test-staging-publication-gate.py --dist .preview-dist"
+
+def job_del_gate(nombre: str) -> str:
+    """Texto del job `nombre` en required-merge-gate.yml (hasta el siguiente job de primer nivel)."""
+    m = re.search(rf"^  {re.escape(nombre)}:\n(.*?)(?=^  [A-Za-z0-9_-]+:\n|\Z)", GATE.read_text(encoding="utf-8"), re.M | re.S)
+    return m.group(1) if m else ""
+
+
+saltar_real = (ARGS.dist is None and os.environ.get("DIST_REAL_EN_PUBLIC_ARTIFACT") == "1"
+               and EN_EL_ARTEFACTO in job_del_gate("public-artifact-contract"))
+
+if saltar_real:
+    print("  ok   7. dist REAL: lo comprueba public-artifact-contract sobre el artefacto final")
+elif ARGS.dist is not None:
     check_real_dist(ARGS.dist.resolve())
 else:
     with tempfile.TemporaryDirectory() as tmp:

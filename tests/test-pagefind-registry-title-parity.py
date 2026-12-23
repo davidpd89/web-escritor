@@ -34,9 +34,23 @@ class RegistryTitleParity(unittest.TestCase):
                 continue
             original = (ROOT / rel).read_text(encoding='utf-8')
             generated = builder.inject_registry_search_title(original, entry)
-            parser = Titles()
-            parser.feed(generated)
-            self.assertEqual(parser.values, [label], f'{rel}: título Pagefind distinto de {label!r}; obtenido {parser.values!r}')
+            # El original sale de la caché de eventos (misma página que el resto de
+            # contratos); solo se tokeniza el trozo insertado. Antes se parseaba el
+            # HTML generado entero, sin caché: 448 s por puerta (23/12).
+            corte = 0
+            while corte < len(original) and generated[corte] == original[corte]:
+                corte += 1
+            # Si el trozo insertado empieza igual que lo que sigue («<meta »), el
+            # prefijo común se mete dentro de la etiqueta: volver a su «<».
+            corte = max(0, generated.rfind('<', 0, corte + 1))
+            insertado = generated[corte:corte + len(generated) - len(original)]
+            self.assertEqual(generated, original[:corte] + insertado + original[corte:], f'{rel}: la inyección no es una inserción única')
+            base = Titles()
+            base.feed(original)
+            trozo = Titles()
+            trozo.feed(insertado)
+            values = trozo.values + base.values
+            self.assertEqual(values, [label], f'{rel}: título Pagefind distinto de {label!r}; obtenido {values!r}')
             checked += 1
         self.assertGreater(checked, 0, 'No se encontraron páginas reales con títulos registrados')
 
