@@ -238,6 +238,57 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertNotIn('INTERCAMBIABLE', valid)
         self.assertIn('INTERCAMBIABLE.search', src[src.index('def validate_text'):src.index('def extract_json')])
 
+    def test_frases_inferidas_del_informe_d4_se_rechazan_en_lo_nuevo(self):
+        """Plan D4 (PR #2727, tarea 3): las frases reales del informe y sus normas 2-4 (inferencias desde el título o el
+        formato, consensos sin fuente, primera persona de experiencia) se rechazan con su tipo. Lo ya guardado no se
+        retira aquí: valid_blocks no las aplica, porque la retirada de lo publicado va por fases y con control (tarea 2)."""
+        casos = {
+            'El título identifica Harry Potter y el cáliz de fuego como el n.º 4 de Harry Potter.': 'título',
+            'La tapa dura protege el lomo para subrayado y consulta repetida como volumen de referencia.': 'formato',
+            'Óscar López Aguilera presenta en el subtítulo una guía sin filtros.': 'subtítulo',
+            'El título sugiere una historia de pérdida.': 'título',
+            'Encaja con quien busca un texto breve, como anuncia el título.': 'título',
+            'Comparte el tono reflexivo que anuncia su título.': 'título',
+            'El formato Kindle permite ajustar la letra.': 'formato',
+            'Kindle permite llevar el contenido en el móvil.': 'formato',
+            'Los lectores destacan su final.': 'consenso',
+            'Muchos opinan que es su mejor novela.': 'consenso',
+            'La crítica coincide en su fuerza.': 'consenso',
+            'Tras leerlo, queda la sensación de un cierre abierto.': 'experiencia',
+            'Nos ha parecido una lectura ágil.': 'experiencia',
+        }
+        for frase, tipo in casos.items():
+            self.assertEqual((texts.inferencia(frase) or ('ninguna',))[0], tipo, frase)
+        for frase in ('Ganó el título de liga en 1998 y lo cuenta en primera persona.', 'Está en tapa dura y en Kindle, con 400 páginas.',
+                      'Narra la vida de un crítico de cine en el Madrid de 1950.', 'Los lectores jóvenes del instituto protagonizan la historia.',
+                      'Quien lo prefiera en papel puede guardarlo tras terminarlo.', 'La crítica literaria del siglo XIX es su objeto de estudio.'):
+            self.assertIsNone(texts.inferencia(frase), frase)
+        inferido = {**self.block, 'texto': self.block['texto'] + ' El título sugiere ese dilema desde la primera línea.'}
+        blocks, errors = texts.validate_text(self.payload, {**self.good, 'bloques': [inferido, *self.others]})
+        self.assertNotIn('encaje_documentado', [x['modulo'] for x in blocks])
+        self.assertTrue(any(e.startswith('encaje_documentado: título: «El título sugiere»') for e in errors), errors)
+        self.assertEqual(texts.validate_block(self.payload, inferido), [])
+        src = (ROOT / 'scripts/reading-texts.py').read_text(encoding='utf-8')
+        self.assertNotIn('inferencia(', src[src.index('def validate_block'):src.index('def title_forms')])
+        self.assertIn('inferencia(', src[src.index('def validate_text'):src.index('def extract_json')])
+
+    def test_auditoria_de_inferencias_cuenta_por_modulo_sin_tocar_textos(self):
+        limpio = 'Sigue a una familia durante tres generaciones en un pueblo de la costa.'
+        registros = [
+            ('a', [{'modulo': 'para_quien', 'texto': 'El título identifica la obra como un manual.'},
+                   {'modulo': 'lecturas_afines', 'texto': limpio}]),
+            ('b', [{'modulo': 'que_formato_elegir', 'texto': 'La tapa dura protege el volumen.'}]),
+            ('c', [{'modulo': 'para_quien', 'texto': limpio}]),
+            ('d', []),
+        ]
+        antes = copy.deepcopy(registros)
+        r = texts.auditar_inferencias(registros)
+        self.assertEqual(registros, antes)
+        self.assertEqual((r['fichas'], r['fichas_afectadas'], r['fichas_sin_bloques']), (3, 2, 1))
+        self.assertEqual(r['modulos'], {'para_quien': [2, 1], 'lecturas_afines': [1, 0], 'que_formato_elegir': [1, 1]})
+        self.assertEqual(r['tipos'], {'título': 1, 'formato': 1})
+        self.assertEqual(r['ejemplos']['formato'][:2], ('b', 'que_formato_elegir'))
+
     def test_accepted_prose_gets_accents_but_titles_stay(self):
         others = copy.deepcopy(self.others)
         others[1]['texto'] = others[1]['texto'].replace('versión digital', 'version digital')
