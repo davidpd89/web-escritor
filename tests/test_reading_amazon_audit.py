@@ -345,5 +345,32 @@ class PublishOnlyData(unittest.TestCase):
         publisher.run.assert_called_once()
 
 
+class UnSoloEdge(unittest.TestCase):
+    """23/12 (David): un Edge y un puerto para todo Amazon; el barrido corre en un hilo con el perfil del lector."""
+
+    def test_barrido_en_el_mismo_edge_sin_cerrarlo_y_se_para(self):
+        import threading
+        from unittest import mock
+        visto = {}
+
+        def barrer(**kw):
+            visto.update(kw)
+            kw['parar'].wait(5)
+
+        lector = mock.Mock()
+        edge = mock.Mock(PUERTO=9275, PERFIL=Path('perfil-lector'), lector=mock.Mock(return_value=lector))
+        args = mock.Mock(barrido=4, hours=23.5)
+        with mock.patch.dict(sys.modules, {'amazon_barrido': mock.Mock(barrer=barrer)}):
+            parar, hilo = audit.arrancar_barrido(args, edge)
+            self.assertIsInstance(parar, threading.Event)
+            parar.set()
+            hilo.join(5)
+        self.assertFalse(hilo.is_alive())
+        lector.abrir.assert_called_once()
+        self.assertEqual({k: visto[k] for k in ('pestanas', 'puerto', 'horas', 'perfil', 'cerrar_edge')},
+                         {'pestanas': 4, 'puerto': 9275, 'horas': 23.5, 'perfil': Path('perfil-lector'),
+                          'cerrar_edge': False})
+
+
 if __name__ == '__main__':
     unittest.main()

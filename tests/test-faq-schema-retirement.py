@@ -142,6 +142,14 @@ for label, contract in PAGES.items():
     missing = contract["required_types"] - seen_types
     assert not missing, f"{label}: unrelated structured-data types removed accidentally: {sorted(missing)}"
 
+# Excepción acotada (David, 23/12/2026, D4 tarea 7): la ficha de libro con 2+ ediciones lleva un FAQPage
+# «Preguntas sobre las ediciones» (@id …#preguntas-ediciones) igual a lo visible; lo vigila
+# tests/test_comparador_ediciones.py. Cualquier otro FAQPage sigue retirado.
+def allowed_edition_faq(path: Path, node: dict) -> bool:
+    rel = path.relative_to(ROOT).as_posix()
+    return rel.startswith("recomendaciones/libros/") and str(node.get("@id", "")).endswith("#preguntas-ediciones")
+
+
 sitewide_offenders: list[str] = []
 for path in sorted(ROOT.rglob("*.html")):
     if should_skip_file(path):
@@ -154,7 +162,7 @@ for path in sorted(ROOT.rglob("*.html")):
     for node in structured_nodes(html):
         node_type = node.get("@type")
         types = node_type if isinstance(node_type, list) else [node_type]
-        if "FAQPage" in types:
+        if "FAQPage" in types and not allowed_edition_faq(path, node):
             sitewide_offenders.append(str(path.relative_to(ROOT)))
             break
 

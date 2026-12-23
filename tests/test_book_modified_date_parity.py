@@ -36,7 +36,7 @@ class ModifiedDateParity(unittest.TestCase):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         checked = 0
         for book in data['libros']:
-            if not portada_provisional.en_la_web(book):
+            if not portada_provisional.en_la_web(book):  # solo lo que tiene ficha (sin provisionales ni autopublicados)
                 continue
             page = ROOT / 'recomendaciones/libros' / book['slug'] / 'index.html'
             with self.subTest(page=str(page)):

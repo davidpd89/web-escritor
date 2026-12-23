@@ -25,6 +25,9 @@ CASOS = [
     {'estado': 'publicado', 'portada_fuente_url': 'no es una url'},
     {'estado': 'publicado', 'portada_fuente_url': None, 'autorizacion_o_base_uso': None},
     {'estado': 'listo', 'autorizacion_o_base_uso': 'Cubierta oficial'},
+    {'estado': 'publicado', 'autopublicado': True},
+    {'estado': 'publicado', 'autopublicado': True, 'portada_sustituida': True},
+    {'estado': 'publicado', 'autopublicado': False},
 ]
 
 

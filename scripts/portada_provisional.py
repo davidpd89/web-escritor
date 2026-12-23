@@ -76,8 +76,10 @@ def en_la_web(book: dict) -> bool:
     """¿Tiene el libro página en la web? Publicado y con portada real (David, 22/12: «quitar de la web los libros sin
     portada»). Los de portada provisional siguen en el catálogo con sus datos y vuelven solos cuando llega la portada.
     Única regla para todo lo que enlaza a /recomendaciones/libros/<slug>/ (fichas, listados, sitemap, calendario,
-    índice del bot, Telegram): así ningún enlace apunta a una ficha que no se generó."""
-    return book.get('estado') == 'publicado' and not es_provisional(book)
+    índice del bot, Telegram): así ningún enlace apunta a una ficha que no se generó.
+    Tampoco los autopublicados (David, 23/12: la web es solo de libros con editorial): `autopublicado: true` lo
+    deriva cada carga con el detector único (reading_autopublicado); el dato se conserva, solo no se publica."""
+    return book.get('estado') == 'publicado' and book.get('autopublicado') is not True and not es_provisional(book)
 
 
 def html(book: dict, alt: str | None = None) -> str:
