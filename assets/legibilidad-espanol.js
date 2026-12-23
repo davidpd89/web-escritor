@@ -97,7 +97,7 @@ function render(data) {
   const denseFirst = data.densestParagraphs[0];
   let summaryText = data.reliableSample
     ? `En conjunto, Inflesz sitúa este fragmento en «${data.inflesz.label.toLowerCase()}» (${num(data.inflesz.score)}).`
-    : 'Necesito al menos 20 palabras con una frase real (con punto, exclamación o interrogación) para estimar la legibilidad.';
+    : 'Necesito al menos 10 palabras con una frase real (con punto, exclamación o interrogación) para estimar la legibilidad.';
   if (denseFirst) summaryText += ` El párrafo ${denseFirst.index} es el bloque formalmente más denso de la muestra.`;
   const frasesLabel = data.sentenceCount === 1 ? 'frase' : 'frases';
   const parrafosLabel = data.paragraphCount === 1 ? 'párrafo' : 'párrafos';
