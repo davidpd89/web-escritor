@@ -1551,6 +1551,46 @@ def own_text_section(b, data=None):
             + '</section><h2 class="catalogue-synopsis-heading">Sinopsis de la editorial</h2>')
 
 
+# Reseñas de lectores (scripts/resenas_lectores.py, decisión de David del 23/12/2026): síntesis sin firma de opiniones
+# públicas, redactada con ChatGPT y validada por su puerta. Sin Review ni AggregateRating: Google no admite como propias
+# valoraciones de otros sitios (docs/resenas-seo-metodo.md §3).
+READER_REVIEWS_DIR = 'data/reading-resenas'
+READER_REVIEWS = {}
+READER_REVIEW_NOTE = ('Síntesis editorial de opiniones públicas de lectores, redactada con ayuda de IA. '
+                      '<a href="/recomendaciones/politica-de-recomendaciones/">Cómo elegimos y presentamos los libros</a>.')
+
+
+def load_reader_reviews(root):
+    """id → párrafos de data/reading-resenas. Un fichero roto o con prosa no publicable se salta con aviso."""
+    reviews = {}
+    for path in sorted((root / READER_REVIEWS_DIR).glob('*.json')):
+        try:
+            r = json.loads(path.read_text(encoding='utf-8'))
+        except ValueError:
+            print(f'::warning::{path.name}: reseña de lectores ilegible', flush=True)
+            continue
+        paragraphs = r.get('parrafos') if isinstance(r, dict) else None
+        if not isinstance(paragraphs, list) or not paragraphs or r.get('id') != path.stem:
+            print(f'::warning::{path.name}: reseña de lectores ignorada (id distinto del fichero o sin párrafos)', flush=True)
+            continue
+        clean = [publishable_prose(p) if isinstance(p, str) else None for p in paragraphs]
+        if any(p is None for p in clean):
+            print(f'::warning::{path.name}: reseña de lectores retirada (marcado, nombres internos o tildes sin arreglo)', flush=True)
+            continue
+        reviews[r['id']] = [p for p in clean if p.strip()]
+    return reviews
+
+
+def reader_review_section(b):
+    """«Qué destacan los lectores»: solo si el libro tiene reseña validada. Mismo estilo que los bloques propios."""
+    paragraphs = READER_REVIEWS.get(b['id'])
+    if not paragraphs:
+        return ''
+    return ('<section class="catalogue-own-text catalogue-reader-review"><h2>Qué destacan los lectores</h2>'
+            + ''.join('<p>' + esc(p) + '</p>' for p in paragraphs)
+            + '<p><small>' + READER_REVIEW_NOTE + '</small></p></section>')
+
+
 def age_phrase(age):
     return '' if not age else age[0].lower() + age[1:] if age.startswith(('A partir', 'De ', 'Desde ')) else 'para ' + age.lower()
 
@@ -4066,7 +4106,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     # Título visible sin el paréntesis de colección/sello/campaña de Amazon (siempre un prefijo del original, que
     # sigue en los datos y en alternateName del JSON-LD): el mismo que ya usan los relacionados.
     shown=display_title(b['titulo'])
-    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+saga_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+amazon_rating_block(b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+sample_link(b)+isbn_facts_block(data,b)+edition_data_section(b)+(amazon_tags(b, limit=DETAIL_TAGS, extra=hub_tags(cats, genre_hub_ids(data, published_books(data)))) or tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data))))
+    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+saga_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+amazon_rating_block(b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+sample_link(b)+reader_review_section(b)+isbn_facts_block(data,b)+edition_data_section(b)+(amazon_tags(b, limit=DETAIL_TAGS, extra=hub_tags(cats, genre_hub_ids(data, published_books(data)))) or tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data))))
     if b.get('autoria_propia'):
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
@@ -6766,6 +6806,8 @@ def load_texts(root, data=None):
     RETIRADOS.clear()
     if data is not None:
         RETIRADOS.update(retirar_sin_evidencia(OWN_TEXTS, data, root))
+    READER_REVIEWS.clear()
+    READER_REVIEWS.update(load_reader_reviews(root))
     AUTHOR_TEXTS.clear()
     AUTHOR_TEXTS.update(load_author_texts(root))
     PUBLISHER_TEXTS.clear()
