@@ -1776,6 +1776,19 @@ def auditar_inferencias(registros):
             'modulos': modulos, 'tipos': tipos, 'ejemplos': ejemplos}
 
 
+def aviso_intercambiables(tree, ids):
+    """Puerta de textos intercambiables entre fichas (plan D4, tarea 4) en modo AVISO: imprime los bloques nuevos
+    que, anonimizados, casi repiten otra ficha del mismo módulo. Nunca bloquea ni tumba la publicación hasta calibrar
+    el umbral con la muestra clasificada a mano (.ci/textos-intercambiables-2026-12-23.md)."""
+    if not ids:
+        return []
+    try:
+        return load_module('textos_casi_duplicados', 'scripts/textos_casi_duplicados.py').aviso_publicacion(tree, ids)
+    except Exception as exc:  # noqa: BLE001 - el aviso es un extra: un fallo suyo no frena la publicación
+        print(f'Aviso: sin medir textos intercambiables ({type(exc).__name__}: {exc})', flush=True)
+        return []
+
+
 def publishable_blocks(p, record):
     """Bloques que se publican: el umbral es el del validador, min(MIN_BLOCKS, módulos permitidos).
     Un libro que hoy solo admite «para_quien» (perdió sus afines al crecer el catálogo) conserva su texto."""
@@ -1839,6 +1852,7 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     books = {b['id']: b for b in published(data)}
     target = tree / 'data/reading-texts'
     target.mkdir(exist_ok=True)
+    copiados = []
     for path in texts:
         record = read_json(path)
         if path.stem in books:
@@ -1846,6 +1860,8 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
             blocks = publishable_blocks(payload(data, books[path.stem]), record)
             if blocks:
                 write_json(target / path.name, {**record, 'bloques': blocks})
+                copiados.append(path.stem)
+    aviso_intercambiables(tree, copiados)
     # La segunda opinión de ChatGPT viaja con los textos: el clasificador la aplica en cada carga y corrige el género y
     # el público (antes se quedaba en .local y no corregía nada). Solo de libros publicados; lo ya publicado se conserva.
     published_opinions = tree / 'data/reading-classification-gpt.json'

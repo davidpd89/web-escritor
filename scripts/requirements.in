@@ -24,3 +24,5 @@ hypothesis==6.170.27
 # pytest: contratos estilo pytest (tmp_path, monkeypatch) que scripts/run-unittest-contract.py manda a
 # pytest (CI-036). CI-025 lo perdió al regenerar el .txt desde este .in.
 pytest==9.0.3
+# numpy: firmas MinHash + LSH de scripts/textos_casi_duplicados.py (textos intercambiables entre fichas, #2738).
+numpy==2.4.6
