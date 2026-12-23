@@ -49,9 +49,14 @@ ALLOWED_DIRECT: dict[str, set[str]] = {
     "v1-samuel.css": {
         "'Yellowtail',var(--font-ui),cursive",
     },
+    # Estilo único de títulos (#2774): h1/h2/h3 fijan el token de la interfaz con
+    # !important para ganar a las hojas de familia, y los tres titulares de la
+    # portada conservan 'Manrope Display' (trazo dorado sin fuente de reserva).
     "v1-shell.css": {
         "'Samuel Yellowtail Fallback'",
         "'Yellowtail','Samuel Yellowtail Fallback',cursive",
+        "var(--font-ui)!important",
+        "'Manrope Display','Manrope Fallback','Avenir Next',Avenir,'Segoe UI',sans-serif!important",
     },
     "v1-site-cohesion-v6.css": {
         "'Yellowtail',var(--font-ui),cursive",
