@@ -481,7 +481,6 @@ const readingOffers = (() => {
   const validRank = r => fresh(r, 216) && r.fuente === 'amazon_es_books' && Number.isSafeInteger(r.posicion) && r.posicion > 0 && r.posicion < 1e8;
   const rankFor = id => ranksIndex.get(id)?.posicion ?? null;
   const ratingSource = r => ['google_books', 'hardcover', 'amazon'].includes(r.fuente) ? r.fuente : !r.fuente || r.fuente === 'goodreads' ? 'goodreads' : null;
-  const ratingLabel = r => ({google_books: 'Google Books', hardcover: 'Hardcover', amazon: 'Amazon'})[ratingSource(r)] || 'Goodreads';
   const validRating = r => {
     if (!fresh(r, 720) || !Number.isFinite(r.puntuacion) || r.puntuacion < 1 || r.puntuacion > 5 || !Number.isSafeInteger(r.numero_valoraciones) || r.numero_valoraciones < 5) return false;
     const source = ratingSource(r);
@@ -492,7 +491,6 @@ const readingOffers = (() => {
     return false;
   };
 
-  const thinRating = r => Number.isSafeInteger(r.numero_valoraciones) && r.numero_valoraciones >= 1 && r.numero_valoraciones < 5 && validRating({...r, numero_valoraciones: 5});
   const discount = o => Number.isSafeInteger(o.precio_referencia_centimos) && o.precio_referencia_centimos > o.precio_centimos ? Math.round((o.precio_referencia_centimos - o.precio_centimos) / o.precio_referencia_centimos * 100) : 0;
 
   const offersFor = id => (offersIndex.get(id) || []).filter(o => fresh(o, 24));
@@ -780,7 +778,6 @@ const readingOffers = (() => {
       if (!el.firstChild) { const title = document.createElement('h3'); title.textContent = card.dataset.title || ''; el.append(title); }
     });
   };
-  const ratingKeys = new WeakMap();
   function renderMarket() {
     offersIndex = new Map(); ratingsIndex = new Map(); ranksIndex = new Map(); memo = new Map();
     for (const r of market.sales_ranks.filter(validRank)) if (!ranksIndex.has(r.libro_id) || ranksIndex.get(r.libro_id).posicion > r.posicion) ranksIndex.set(r.libro_id, r);

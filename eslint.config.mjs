@@ -33,8 +33,4 @@ export default [
     languageOptions: { globals: Object.fromEntries(['scheduleTask', 'postNewsletter', 'isValidNewsletterEmail',
       'installNewsletterHoneypot', 'honeypotValue', 'newsletterErrorMessage', 'IS_STAGING',
       'STAGING_DISABLED_MESSAGE', '_gcEvent'].map((n) => [n, 'readonly'])) } },
-  // Código muerto en assets con versión fija: tocarlos obliga a subir la versión y regenerar páginas.
-  // Aviso hasta la próxima vez que se suba su versión (PENDIENTES); no tumba la puerta.
-  { files: ['assets/reading-catalogue.js', 'assets/v1-home-editorial-v3.js', 'assets/variedad-lexica.js'],
-    rules: { 'no-unused-vars': ['warn', reglas['no-unused-vars'][1]] } },
 ];
