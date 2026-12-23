@@ -20,6 +20,11 @@ no el código de salida:
 - `bugs_web`: la cola de issues `bug-web` abiertas crece `dias` (3) días seguidos (scripts/bugs_web.py, jefe16).
 - `frescura`: libros publicados con un campo de fecha (`precios_amazon_revision`) más viejo que `max_dias`: el job de
   precios terminaba con éxito sin barrer si la carga tenía datos en vuelo, y nadie lo veía (21/12).
+- `relanzar_despliegue`: main va por delante del último despliegue con éxito, que tiene más de `max_min` (45) min, y
+  no hay ningún run del workflow en cola o en marcha: el pulso lo despacha (`gh workflow run ... --ref main`) y avisa
+  «cron de despliegue perdido, relanzado», como mucho una vez cada `cada_min` (60). El 23/12 el cron */30 de Deploy
+  Pages no saltó de 11:30 a 13:40 y lo fusionado no llegó a producción hasta un despacho a mano. Con `--sin-avisos`
+  solo dice que lo relanzaría. No va en `--actions`: el estado del último relanzamiento vive en este PC.
 - `disco`: GB libres de la unidad por debajo de `minimo_gb` (10): el disco C: lleno paró tareas el 15/12.
 - `cupo_workers`: invocaciones de Workers de hoy (UTC, GraphQL) por encima de `umbral` × `cupo_workers`. Al pasar el
   cupo (100.000 en el plan Free) Cloudflare responde 1027 en todo el host hasta las 00:00 UTC: el 06/12 producción
@@ -408,6 +413,54 @@ def chequear_workflow(c, t, exito=ultimo_exito, ciclo=ultimo_ciclo):
     return True, f'éxito hace {horas(f, t):.0f} h'
 
 
+EN_VUELO = {'queued', 'in_progress', 'waiting', 'pending', 'requested'}
+
+
+def estado_despliegue(workflow, repo, gh=None):
+    """(sha de main en GitHub, último run con éxito en main {headSha, createdAt} o None, hay un run en cola o en marcha)."""
+    gh = gh or _gh
+    sha = gh('api', f'repos/{repo}/commits/main', '--jq', '.sha').strip()
+    exitos = gh_listas.ultimas(gh, 'run', 'list', '-R', repo, '-w', workflow, '-b', 'main', '-s', 'success',
+                               '--json', 'headSha,createdAt', n=1)
+    recientes = gh_listas.ultimas(gh, 'run', 'list', '-R', repo, '-w', workflow, '--json', 'status', n=20)
+    return sha, (exitos[0] if exitos else None), any(r.get('status') in EN_VUELO for r in recientes)
+
+
+def chequear_despliegue(c, t, previo, actuar=True, gh=None, avisar=None):
+    """Relanza el despliegue si su cron se perdió (main por delante, éxito viejo, nada en vuelo): (bien, texto, estado).
+
+    Sin `actuar` (--sin-avisos) solo lo dice. El relanzamiento avisa él mismo por ntfy: cada uno es un hecho nuevo,
+    no un estado que deba deduplicar `decidir_avisos`. Solo un `gh workflow run` fallido queda en MAL."""
+    gh, avisar = gh or _gh, avisar or ntfy
+    repo, wf = c.get('repo', 'davidpd89/web-escritor'), c['relanzar_despliegue']
+    try:
+        sha, exito, en_vuelo = estado_despliegue(wf, repo, gh)
+    except (RuntimeError, ValueError, KeyError) as e:  # gh caído no es el cron perdido
+        return None, f'gh no responde: {e}', previo
+    if not sha:
+        return None, 'gh no da el sha de main', previo
+    if exito and exito.get('headSha') == sha:
+        return True, f'main {sha[:7]} desplegado', previo
+    if en_vuelo:
+        return True, f'main {sha[:7]} con despliegue en cola o en marcha', previo
+    edad = horas(_fecha(exito['createdAt']), t) * 60 if exito else None
+    if edad is not None and edad <= c.get('max_min', 45):
+        return True, f'main {sha[:7]} pendiente; último despliegue hace {edad:.0f} min', previo
+    desde = f'último despliegue con éxito hace {edad:.0f} min' if edad is not None else 'ningún despliegue con éxito'
+    ultimo = _fecha(previo.get('relanzado'))
+    if ultimo and horas(ultimo, t) * 60 < c.get('cada_min', 60):
+        return True, f'main {sha[:7]} sin desplegar ({desde}); ya relanzado hace {horas(ultimo, t) * 60:.0f} min', previo
+    if not actuar:
+        return False, f'main {sha[:7]} sin desplegar ({desde}): se relanzaría {wf}', previo
+    try:
+        gh('workflow', 'run', wf, '-R', repo, '--ref', 'main')
+    except RuntimeError as e:
+        return False, f'main {sha[:7]} sin desplegar ({desde}) y no se pudo relanzar: {e}', previo
+    texto = f'cron de despliegue perdido, relanzado: main {sha[:7]} sin desplegar ({desde})'
+    avisar('Pulso: cron de despliegue perdido, relanzado', texto)
+    return True, texto, {**previo, 'relanzado': t.isoformat(), 'sha': sha}
+
+
 GRAPHQL_CF = 'https://api.cloudflare.com/client/v4/graphql'
 Q_INVOCACIONES = ('query($a:String!,$d:Date!){viewer{accounts(filter:{accountTag:$a}){'
                   'w:workersInvocationsAdaptive(limit:1000,filter:{date:$d}){sum{requests} dimensions{scriptName}}}}}')
@@ -589,7 +642,7 @@ def decidir_avisos(resultados, estado, t, silenciosos=()):
     return caidos, recuperados, nuevo
 
 
-def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None):
+def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None, actuar=False):
     """Ejecuta una comprobación de la configuración y devuelve (bien, texto)."""
     tarea, exito = tarea or tarea_info, exito or ultimo_exito  # se resuelven al llamar: los tests los sustituyen
     resultados, logs = {}, estado.get('_logs', {})
@@ -605,6 +658,9 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
                 resultados[n] = chequear_local(c, t, locales)
             elif 'workflow' in c:
                 resultados[n] = chequear_workflow(c, t, exito)
+            elif 'relanzar_despliegue' in c:
+                bien, texto, logs[n] = chequear_despliegue(c, t, logs.get(n, {}), actuar)
+                resultados[n] = (bien, texto)
             elif 'main_rojo' in c:
                 resultados[n] = chequear_main_rojo(c, t)
             elif 'racha_main' in c:
@@ -646,7 +702,7 @@ def main(argv=None):
     except (OSError, ValueError):
         estado = {}
     t = ahora()
-    resultados, logs = comprobar(config, estado, t)
+    resultados, logs = comprobar(config, estado, t, actuar=not a.sin_avisos)
     for n, (bien, texto) in resultados.items():
         print(f"{'OK ' if bien else ('?? ' if bien is None else 'MAL')} {n}: {texto}")
     # Salida 1 si algo está parado: quien lo lance (o el Programador de tareas) lo ve sin leer el registro.
