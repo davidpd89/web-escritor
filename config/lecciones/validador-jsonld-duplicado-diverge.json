@@ -4,7 +4,7 @@
   "invariante": "Todo recorrido o contrato que valide JSON-LD usa las reglas comunes de scripts/jsonld_reglas.py (errores_pagina) en vez de una copia propia. El recorrido SEO exigia name a cualquier nodo Book, tambien a las ediciones de exampleOfWork.workExample (heredan titulo y autor de la obra, validas para schema.org y Google): 12 fichas validas salian como jsonld_tipo (#2766).",
   "control": [
     "qa/seo_tecnico_recorrido.py",
-    "tests/test_seo_tecnico_jsonld.py"
+    "tests/test_qa_seo_tecnico.py"
   ],
   "estado": "automatica"
 }
