@@ -215,8 +215,24 @@ class Pulso(unittest.TestCase):
         self.assertRegex(f'12:00:00 {coord.avance()}', re.compile(pulso.PATRONES['barrido']))
         config = json.loads((ROOT / 'config' / 'pulso.json').read_text(encoding='utf-8'))
         entradas = config['comprobaciones'] if isinstance(config, dict) else config
-        self.assertIn('web-escritor-amazon-barrido', {c.get('tarea') for c in entradas})
-        self.assertIn('barrido', {c.get('patron') for c in entradas})
+        # 23/12: un solo Edge; el barrido escribe en el registro del lector (tarea web-escritor-amazon), sin tarea propia.
+        tareas = {c.get('tarea') for c in entradas}
+        self.assertIn('web-escritor-amazon', tareas)
+        self.assertFalse(tareas & {'web-escritor-amazon-barrido', 'web-escritor-amazon-listados'})
+        rutas = {c.get('patron'): c.get('ruta') for c in entradas if c.get('patron')}
+        self.assertEqual(rutas['barrido'], rutas['amazon'])
+        self.assertEqual(rutas['listados'], rutas['amazon'])
+
+    def test_barrer_se_para_con_el_evento_y_no_cierra_el_edge_compartido(self):
+        import threading
+        parar = threading.Event()
+        parar.set()
+        with tempfile.TemporaryDirectory() as tmp, patch.object(ab, 'preparar_edge') as preparar, \
+                patch('multiprocessing.Process') as proceso:
+            ab.barrer(pestanas=1, puerto=9275, horas=1, out=Path(tmp), perfil=Path(tmp) / 'lector',
+                      cerrar_edge=False, parar=parar)
+        preparar.assert_not_called()
+        self.assertEqual(proceso.call_args.kwargs['args'][2], str(Path(tmp) / 'lector'))
 
 
 class Cli(unittest.TestCase):

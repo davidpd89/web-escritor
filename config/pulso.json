@@ -121,26 +121,16 @@
    "max_horas": 6
   },
   {
-   "nombre": "tarea web-escritor-amazon-listados",
-   "tarea": "web-escritor-amazon-listados",
-   "max_horas": 26
-  },
-  {
    "nombre": "progreso listados de Amazon",
-   "_motivo": "22/12: segundo Edge (9276) solo para listados (#2637); comparte .local/amazon-listados con el primero, que publica.",
-   "ruta": "C:/GIT/wt-amazon-edge-listados/.local/amazon-edge/bucle.log",
+   "_motivo": "23/12: un solo Edge (9275) para todo Amazon; las novedades de listados se turnan en la pestaña del lector (tarea web-escritor-amazon).",
+   "ruta": "C:/GIT/wt-amazon-edge-lector/.local/amazon-edge/bucle.log",
    "patron": "listados",
    "max_horas": 6
   },
   {
-   "nombre": "tarea web-escritor-amazon-barrido",
-   "tarea": "web-escritor-amazon-barrido",
-   "max_horas": 26
-  },
-  {
    "nombre": "progreso barrido rápido de Amazon",
-   "_motivo": "23/12: barrido continuo de Libros/castellano (Edge 9290, scripts/amazon_barrido.py); escribe .local/amazon-barrido/tarjetas.jsonl del checkout principal, que lee importar_barrido. La línea «páginas N vuelta» solo sale si avanzó.",
-   "ruta": "C:/GIT/web-escritor/.local/amazon-barrido/barrido.log",
+   "_motivo": "23/12: el barrido de Libros/castellano va en 1 pestaña del mismo Edge 9275, en un hilo de reading-amazon-audit.py run --barrido 1 (tarea web-escritor-amazon); escribe en su bucle.log y en .local/amazon-barrido del checkout principal. La línea «páginas N vuelta» solo sale si avanzó.",
+   "ruta": "C:/GIT/wt-amazon-edge-lector/.local/amazon-edge/bucle.log",
    "patron": "barrido",
    "max_horas": 1
   },
