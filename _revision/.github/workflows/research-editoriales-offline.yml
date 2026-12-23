@@ -1,0 +1,50 @@
+name: Research editoriales — offline regression
+
+# The merge gate (run-python-contracts.sh) runs test-*.py and test_*.py; this adds the offline editoriales suite.
+# Offline contracts only: no network pilot, secrets or publication.
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/research-editoriales-offline.yml'
+      - 'scripts/research/gpt_editoriales_*.py'
+      - 'tests/test_gpt_editoriales_*.py'
+      - 'docs/research/gpt/editoriales*.json'
+      - 'scripts/build-editoriales.py'
+      - 'scripts/reading*.py'
+      - 'scripts/editoriales*.py'
+      - 'scripts/site*.py'
+      - 'data/editoriales.json'
+      - 'data/reading*.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: editoriales-research-offline-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  research-unit-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Compile existing research scripts and tests
+        run: |
+          python -m compileall -q scripts/research/gpt_editoriales_*.py tests/test_gpt_editoriales_*.py
+      - name: Run every editoriales research test against this checkout
+        run: |
+          python -m unittest discover -s tests -p 'test_gpt_editoriales_*.py' -v
