@@ -187,7 +187,13 @@ try {
     assert.equal(await page.locator('[data-catalogue-book]').count(), Math.min(realCount, PAGE_SIZE));
     assert.equal(await page.locator('[data-reading-catalogue]').getAttribute('data-catalogue-total'), String(realCount));
     assert(await page.locator('[data-catalogue-empty]').isHidden());
-    assert.deepEqual(await page.locator('.section-context__links a').allInnerTexts(), ['Catálogo', 'Autores', 'Editoriales', 'Atlas literario', 'Concursos']);
+    // El menú de sección sale de scripts/build-section-context-nav.py (pre-renderizado; qa/section-context-parity.mjs
+    // lo cruza con el JS). Aquí se compara con lo servido, no con una lista copiada que se queda vieja (#2676).
+    const servido = await (await fetch(`${BASE}/recomendaciones/`)).text();
+    const bloque = servido.match(/<div class="section-context__links">([\s\S]*?)<\/div>/)?.[1] || '';
+    const esperados = [...bloque.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g)].map(m => m[1].replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').trim());
+    assert(esperados.length >= 3 && esperados.includes('Catálogo'), `menú de sección pre-renderizado incompleto: ${esperados}`);
+    assert.deepEqual(await page.locator('.section-context__links a').allInnerTexts(), esperados);
     // Con categorías de Amazon (#2686) se elige en cascada, como en Pasajes (22/12): grupo arriba, el camino en chips
     // con × y debajo solo los hijos con libros, de más a menos. Un grupo no marca en bloque sus tipos.
     if (await page.locator('details[data-facet-group="tipo"][data-route-facet]').count()) {
