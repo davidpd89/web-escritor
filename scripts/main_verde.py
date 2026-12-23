@@ -140,6 +140,46 @@ def anotar(firmas, entorno):
         pass
 
 
+# 24/12: desde el 23/12 main-contratos ya no corre tras cada fusión, solo a las 21:20 y 10:20 UTC. El 23/12 el cron de
+# las 21:20 no saltó (Actions descarta schedule con carga, como en intake-dispatch.mjs): la última comprobación era la
+# de las 17:10, verde, y la carga de las 22:17 la dio por buena con dos contratos rotos por fusiones posteriores
+# (#2811, #2796); cayó en la puerta tras 4 h (51399611620). Una comprobación verde de otro commit y más vieja que esto
+# no vale: el job `contratos` la relanza sobre main y la espera (o la carga difiere al reloj siguiente).
+REFRESCO_H = 3
+
+
+def refrescar(runs, cabeza, despachar, imprimir=print, ahora=None):
+    """Despacha main-contratos si la última comprobación terminada es de otro commit y tiene más de REFRESCO_H horas.
+
+    True si despachó. Sin ejecución en curso: si hay una, esperar() ya la espera."""
+    if not cabeza or any(r.get('status') in ACTIVOS for r in runs):
+        return False
+    terminadas = [r for r in runs if r.get('conclusion') not in ('cancelled', 'skipped', None, '')]
+    ultima = max(terminadas, key=lambda r: r.get('createdAt') or '', default=None)
+    ahora = ahora or datetime.now(timezone.utc)
+    if ultima is not None:
+        if ultima.get('headSha') == cabeza:
+            return False
+        try:
+            creada = datetime.fromisoformat(ultima['createdAt'].replace('Z', '+00:00'))
+        except (KeyError, ValueError):
+            creada = None
+        if creada is not None and (ahora - creada).total_seconds() < REFRESCO_H * 3600:
+            return False
+    try:
+        despachar()
+    except Exception as exc:  # noqa: BLE001 - sin permiso o gh caído: se decide con lo que hay, como antes
+        imprimir(f'::warning::No pude relanzar {FLUJO} ({exc}): se decide con la última comprobación.')
+        return False
+    imprimir(f'::notice title=Main sin comprobar::La última {FLUJO} terminada es de otro commit y de hace más de '
+             f'{REFRESCO_H} h: la relanzo sobre main ({cabeza[:10]}) y la espero.')
+    return True
+
+
+def gh_despachar():
+    _gh('workflow', 'run', FLUJO, '--ref', 'main')
+
+
 cancelada_sin_sustituta = [False]  # lo fija esperar(): la última ejecución acabó cancelada y nada la sustituyó
 
 
@@ -225,6 +265,11 @@ def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejec
 
 if __name__ == '__main__':
     if '--esperar' in sys.argv[1:]:  # job aparte: solo espera, no decide (reading-catalogue-sync.yml)
+        try:
+            if refrescar(gh_runs(), os.environ.get('GITHUB_SHA', ''), gh_despachar):
+                time.sleep(20)  # que la ejecución despachada aparezca en la lista antes de esperarla
+        except Exception as exc:  # noqa: BLE001 - gh caído: esperar() avisa y la carga sigue como antes
+            print(f'::warning::Sin estado de {FLUJO} para refrescarlo ({exc}).')
         # Con otro reloj detrás no se esperan 45 min: si main no se comprueba en ESPERA_CON_SIGUIENTE_MIN, intake difiere.
         esperar(espera_min=ESPERA_CON_SIGUIENTE_MIN if queda_otro_reloj(os.environ) else ESPERA_MIN)
         sys.exit(0)
