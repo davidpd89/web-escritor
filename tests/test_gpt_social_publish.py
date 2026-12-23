@@ -66,6 +66,10 @@ class PublisherTests(unittest.TestCase):
         self.assertEqual(self.remote_files(), ["redes-sociales/social-metrics.json"])
         self.assertEqual(run(self.bare, "rev-list", "--count", B), "2")
 
+    def test_remote_that_looks_like_an_option_is_refused(self):
+        with self.assertRaises(pub.PublishError):
+            pub.ensure_clone(Path(tempfile.mkdtemp()) / "c", "--upload-pack=touch /tmp/x")
+
     def test_identical_data_is_noop(self):
         self.go(snapshot(150))
         head = run(self.bare, "rev-parse", B)

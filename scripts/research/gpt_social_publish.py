@@ -110,8 +110,11 @@ def git(clone: Path, *args: str, check: bool = True) -> subprocess.CompletedProc
 def ensure_clone(clone: Path, remote: str) -> None:
     if (clone / ".git").exists():
         return
+    if remote.startswith("-"):
+        raise PublishError("remote must be a URL or path, not an option: " + remote[:80])
     clone.parent.mkdir(parents=True, exist_ok=True)
-    r = proceso.red(["git", "clone", "--quiet", "--branch", BRANCH, "--single-branch", remote, str(clone)],
+    # «--»: el remoto llega por la línea de órdenes y nunca puede leerse como opción de git.
+    r = proceso.red(["git", "clone", "--quiet", "--branch", BRANCH, "--single-branch", "--", remote, str(clone)],
                     capture_output=True, text=True, env=GIT_ENV, timeout=GIT_TIMEOUT)
     if r.returncode:
         raise PublishError("clone failed: " + r.stderr.strip()[:300])
