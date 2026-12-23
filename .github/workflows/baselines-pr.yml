@@ -1,0 +1,98 @@
+name: Recapturar baselines de una PR
+
+# 23/12/2026 (#2774 → #2790): una PR que cambió el CSS de todo el sitio se fusionó sin recapturar qa/visual-baselines/
+# y Visual regression (solo en main desde ADR 0009) quedó rojo en main. El check obligatorio «Marcadores de salto de
+# CI» (pr-marcadores.yml, scripts/baselines_guardia.py) bloquea esas PR y despacha este workflow, que captura las
+# baselines de la cabeza de la PR en el mismo runner que compara en main (ubuntu-24.04, nunca local) y las sube a la
+# rama como commit del bot con el trailer que reconoce la guardia (vacío si ningún píxel cambia). Empuja con la App:
+# un push con GITHUB_TOKEN no relanzaría la CI de la PR. El umbral y la comparación no cambian.
+run-name: "Recapturar baselines PR #${{ inputs.pr }}"
+on:
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Número de la PR
+        required: true
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  # Un commit nuevo en la PR despacha otra captura: gana la última (la anterior capturaba una cabeza ya vieja).
+  group: baselines-pr-${{ inputs.pr }}
+  cancel-in-progress: true
+
+jobs:
+  recapturar:
+    name: Recapturar baselines
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Rama de la PR
+        id: pr
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          PR: ${{ inputs.pr }}
+        run: |
+          datos="$(gh pr view "$PR" --json headRefName,headRefOid,isCrossRepository,state -q '[.headRefName, .headRefOid, .isCrossRepository, .state] | @tsv')"
+          IFS=$'\t' read -r rama sha ajena estado <<< "$datos"
+          if [ "$estado" != OPEN ] || [ "$ajena" != false ]; then echo "::error::PR $PR: $estado, ajena=$ajena"; exit 1; fi
+          { echo "rama=$rama"; echo "sha=$sha"; } >> "$GITHUB_OUTPUT"
+
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ steps.pr.outputs.sha }}
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Install CI/QA dependencies (Node)
+        run: npm ci --ignore-scripts
+
+      - name: Install Playwright Chromium (with OS deps)
+        run: bash scripts/ci/playwright-install-deps.sh full chromium
+
+      - name: Capture baselines
+        run: node qa/visual-regression-browser.mjs --update-baseline
+
+      - name: Commit del bot con el trailer
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -- qa/visual-baselines/
+          git commit --allow-empty -q -F - <<'MSG'
+          Baselines visuales recapturadas en CI (ubuntu-24.04)
+
+          La PR cambia CSS o plantillas de las rutas medidas (scripts/baselines_guardia.py).
+
+          Baselines-visuales: recapturadas
+          MSG
+          git show --stat --format='%h %s' HEAD
+
+      - name: Empujar a la rama de la PR
+        env:
+          RAMA: ${{ steps.pr.outputs.rama }}
+          SHA: ${{ steps.pr.outputs.sha }}
+          REPO: ${{ github.repository }}
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
+        run: |
+          # El generador del token sale de main (la revisión de este workflow), no de la rama de la PR.
+          git fetch -q --depth=1 --filter=blob:none origin "$GITHUB_SHA"
+          git show FETCH_HEAD:scripts/app_token.mjs > "$RUNNER_TEMP/app_token.mjs"
+          token="$(node "$RUNNER_TEMP/app_token.mjs")"
+          echo "::add-mask::$token"
+          # Misma receta que regenerar-pr.yml: cabecera de GITHUB_TOKEN vaciada (checkout@v7 la deja en un include) y
+          # lease sobre la cabeza capturada: si la rama se movió, el push falla y el commit nuevo despacha otra captura.
+          git -c http.https://github.com/.extraheader= push --force-with-lease="$RAMA:$SHA" "https://x-access-token:${token}@github.com/${REPO}.git" "HEAD:refs/heads/$RAMA"
