@@ -160,7 +160,7 @@
       "id": "visual",
       "nombre": "Regresión visual",
       "mision": "Que un cambio no descoloque lo que ya se veía bien.",
-      "workflows": ["visual-regression-qa", "small-ui-audit"],
+      "workflows": ["visual-regression-qa", "small-ui-audit", "baselines-pr"],
       "descartados": [
         {"herramienta": "Lost Pixel", "motivo": "visual-regression-qa ya compara capturas con Playwright sin depender de un servicio externo."},
         {"herramienta": "Storybook", "motivo": "No hay componentes ni framework: las páginas se comparan enteras con pixelmatch."}

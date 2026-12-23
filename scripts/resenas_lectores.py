@@ -562,7 +562,8 @@ def publicar(base, cfg, aqui=False):
     rama = RAMA + dt.datetime.now().strftime('%Y-%m-%d-%H%M%S')
     titulo = f'Reseñas de lectores en {len(cambiados)} fichas'
     git('switch', '-q', '-c', rama, cwd=tree)
-    git('add', '--', *cambiados, cwd=tree)
+    import git_estado  # las listas de rutas se preparan siempre por aquí (stdin, literales, borrados ya en índice)
+    git_estado.preparar(tree, [str(c) for c in cambiados])
     git('commit', '-q', '-m', titulo, cwd=tree, env=BOT)
     import push_rama
     push_rama.empujar(rama, cwd=tree)
