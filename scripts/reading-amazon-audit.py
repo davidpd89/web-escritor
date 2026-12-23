@@ -527,8 +527,10 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     autores_path = tree / 'data/reading-authors.json'
     if autores_path.exists():
         autores = read_json(autores_path, {})
-        stats['author_ids_added'] = amazon_autor_ids(autores.get('autores') or [], published)
-        if stats['author_ids_added']:  # mismo formato que la ingesta (reading_intake_fetch.write_if_changed)
+        # Se suma al /e/ID de los listados (bloque de arriba): ese ya escribió el fichero que se relee aquí.
+        desde_fichas = amazon_autor_ids(autores.get('autores') or [], published)
+        stats['author_ids_added'] += desde_fichas
+        if desde_fichas:  # mismo formato que la ingesta (reading_intake_fetch.write_if_changed)
             autores_path.write_text(json.dumps(autores, ensure_ascii=False, indent=2, sort_keys=True) + '\n',
                                     encoding='utf-8', newline='\n')
     write_json(tree / PUBLISHED, {'nota': 'Registro por libro de la ficha de Amazon frente a lo que muestra la web; '
