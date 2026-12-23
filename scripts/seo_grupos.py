@@ -26,6 +26,7 @@ import json
 import os
 import re
 import sys
+import tempfile
 from collections import defaultdict
 from pathlib import Path
 
@@ -135,28 +136,41 @@ def fichas_publicadas(root=ROOT):
         return None
 
 
+def ruta_cli(valor):
+    """Ruta de argv acotada al repo, a la carpeta temporal o a RUNNER_TEMP (Sonar S8707, patrón de #2455)."""
+    ruta = (ROOT / valor).resolve()  # una ruta absoluta sustituye a ROOT; se valida abajo
+    for base in (ROOT, tempfile.gettempdir(), os.environ.get('RUNNER_TEMP')):
+        if base and ruta.is_relative_to(Path(base).resolve()):
+            return ruta
+    raise SystemExit(f'ruta fuera del repo y de la carpeta temporal: {valor}')
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument('--gsc', type=Path, required=True, help='JSON de scripts/gsc_rendimiento.py --salida')
-    ap.add_argument('--obras', type=Path, help=f'registro de obras (por defecto {WORKS_PATH})')
+    ap.add_argument('--gsc', required=True, help='JSON de scripts/gsc_rendimiento.py --salida')
+    ap.add_argument('--obras', help=f'registro de obras (por defecto {WORKS_PATH})')
     ap.add_argument('--fase', type=int, default=FASE, choices=(0, *FASES))
-    ap.add_argument('--salida', type=Path, help='Markdown del informe')
+    ap.add_argument('--salida', help='Markdown del informe')
     ap.add_argument('--sin-catalogo', action='store_true', help='no leer el catálogo (sin normalizar por ficha)')
     args = ap.parse_args(argv)
-    if not args.gsc.exists():
-        print(f'No existe {args.gsc}: sin informe de grupos', file=sys.stderr)
-        return 0
-    ediciones = ediciones_de_obra(path=args.obras)
+    gsc = ruta_cli(args.gsc)
+    if gsc.exists():
+        generar(gsc, args)
+    else:
+        print(f'No existe {gsc}: sin informe de grupos', file=sys.stderr)
+    return 0
+
+
+def generar(gsc, args):
+    ediciones = ediciones_de_obra(path=ruta_cli(args.obras) if args.obras else None)
     fichas = None if args.sin_catalogo else fichas_publicadas()
-    texto = informe(json.loads(args.gsc.read_text(encoding='utf-8')), ediciones, args.fase, fichas)
+    texto = informe(json.loads(gsc.read_text(encoding='utf-8')), ediciones, args.fase, fichas)
     print(texto)
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
             f.write(texto + '\n')
     if args.salida:
-        args.salida.write_text(texto + '\n', encoding='utf-8')
-    return 0
-
+        ruta_cli(args.salida).write_text(texto + '\n', encoding='utf-8')
 
 if __name__ == '__main__':
     sys.exit(main())

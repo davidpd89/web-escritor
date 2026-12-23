@@ -22,8 +22,10 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
+import tempfile
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -212,16 +214,25 @@ def leer_fichas(root):
     return {b['id']: b for b in data['libros']}
 
 
+def ruta_cli(valor):
+    """Ruta de argv acotada al repo, a la carpeta temporal o a RUNNER_TEMP (Sonar S8707, patrón de #2455)."""
+    ruta = (ROOT / valor).resolve()  # una ruta absoluta sustituye a ROOT; se valida abajo
+    for base in (ROOT, tempfile.gettempdir(), os.environ.get('RUNNER_TEMP')):
+        if base and ruta.is_relative_to(Path(base).resolve()):
+            return ruta
+    raise SystemExit(f'ruta fuera del repo y de la carpeta temporal: {valor}')
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument('--gsc', type=Path, help='JSON de scripts/gsc_rendimiento.py --salida, para cruzar con los clics')
-    ap.add_argument('--salida', type=Path, help='JSON con el estado de cada bloque por ficha')
+    ap.add_argument('--gsc', help='JSON de scripts/gsc_rendimiento.py --salida, para cruzar con los clics')
+    ap.add_argument('--salida', help='JSON con el estado de cada bloque por ficha')
     args = ap.parse_args(argv)
-    gsc = gsc_por_isbn(json.loads(args.gsc.read_text(encoding='utf-8'))) if args.gsc else None
+    gsc = gsc_por_isbn(json.loads(ruta_cli(args.gsc).read_text(encoding='utf-8'))) if args.gsc else None
     por_modulo, motivos, por_ficha = auditar(leer_textos(ROOT), leer_fichas(ROOT), gsc)
     print(informe(por_modulo, motivos, por_ficha, gsc is not None))
     if args.salida:
-        args.salida.write_text(json.dumps(por_ficha, ensure_ascii=False, indent=0), encoding='utf-8')
+        ruta_cli(args.salida).write_text(json.dumps(por_ficha, ensure_ascii=False, indent=0), encoding='utf-8')
     return 0
 
 
