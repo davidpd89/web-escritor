@@ -37,12 +37,15 @@ try {
   const sample = imported.filter((_, i) => i % Math.ceil(imported.length / 12 || 1) === 0);
   for (const b of sample) {
     await page.goto(base + '/recomendaciones/libros/' + b.slug + '/');
-    // El H1 es el título limpio (display_title): un prefijo no vacío del original, sin el paréntesis de colección.
+    // El H1 es el título limpio (display_title): un prefijo no vacío del original, sin el paréntesis de colección. Si otra
+    // ficha comparte título, book_headings le añade « · autor/editorial/formato» para distinguirlas (H1 único).
     const h1 = await page.locator('main h1').innerText();
-    assert.ok(h1 && b.titulo.startsWith(h1), `${b.slug}: «${h1}» no es prefijo de «${b.titulo}»`);
+    const clean = h1.split(' · ')[0];
+    assert.ok(clean && b.titulo.startsWith(clean), `${b.slug}: «${clean}» (H1 «${h1}») no es prefijo de «${b.titulo}»`);
     await page.locator('.catalogue-book-cover, .pcover').first().evaluate(el => (el.decode ? el.decode() : null));
     // The main button names the edition it sells: «Comprar en Amazon · Tapa dura».
-    const search = page.locator('a.catalogue-buy-link');
+    // El comparador de ediciones lleva sus propios enlaces de compra (catalogue-editions__buy): aquí, el botón principal.
+    const search = page.locator('a.catalogue-buy-link:not(.catalogue-editions__buy)');
     assert.match(await search.textContent(), /^(?:Comprar|Ver) en Amazon(\s|$)/);
     // Straight to the Amazon product when its ASIN is verified; otherwise the ISBN search.
     const buy = new URL(await search.getAttribute('href'));
@@ -105,7 +108,8 @@ try {
       await page.goto(next);
       assert.equal(await page.locator('h1').count(), 1);
       // Solo la lista paginada del catálogo: «Próximos lanzamientos» y «Novedades» repiten libros con la misma clase.
-      listed += await page.locator('section[aria-labelledby="publisher-books"] .catalogue-author-books li').count();
+      // Desde «Tarjetas iguales» (#2779) son las tarjetas del catálogo (ul.catalogue-grid); antes, la lista vieja.
+      listed += await page.locator('section[aria-labelledby="publisher-books"] :is(.catalogue-author-books li, .catalogue-grid > li)').count();
       const rel = page.locator('.catalogue-static-pagination a[rel="next"]');
       next = await rel.count() ? new URL(await rel.first().getAttribute('href'), page.url()).href : '';
     }

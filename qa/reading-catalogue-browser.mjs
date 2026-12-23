@@ -354,7 +354,10 @@ try {
           // Un carrusel (contenedor con scroll horizontal propio que sí cabe) deja su
           // contenido alcanzable: lo que vigila esta prueba es que se salga de él.
           for (let a = node.parentElement; a && a !== document.body; a = a.parentElement) {
-            if (/auto|scroll/.test(getComputedStyle(a).overflowX)) {
+            const as = getComputedStyle(a);
+            // Lo mismo una línea recortada a propósito con puntos suspensivos (autor de la tarjeta, «Tarjetas iguales»
+            // #2779, aprobado por David): el texto se corta dentro de su caja, que sí cabe; la ficha lo da entero.
+            if (/auto|scroll/.test(as.overflowX) || (/hidden|clip/.test(as.overflowX) && as.textOverflow === 'ellipsis')) {
               const ar = a.getBoundingClientRect();
               if (ar.right <= innerWidth + 1 && ar.left >= -1) return [];
             }
