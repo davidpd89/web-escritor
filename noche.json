@@ -127,10 +127,10 @@
    "sha": "be0985881849bbd5757504984d508a728ca00673",
    "motivo": "mediodia",
    "inicio": "2026-12-24T18:12:31Z",
-   "fin": null,
-   "resultado": "en_curso",
-   "clase": null,
-   "firma": null,
+   "fin": "2026-12-24T18:14:33Z",
+   "resultado": "fallido",
+   "clase": "determinista",
+   "firma": "main rojo: tests/test-reading-import.py, tests/test_ficha_lector_exploratorio.py, tests/test_night_faults.py, tests/test_published_book_author_parity.py, tests/test_reading_card_contract.py, tests/test_reading_catalogue_geo.py, tests/test_reading_llms_index.py",
    "codigo": "b1431132ec65ac40833c35b3a5b3042327988edb"
   }
  ]
