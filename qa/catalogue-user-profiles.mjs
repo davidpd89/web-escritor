@@ -152,7 +152,8 @@ for (const mobile of [false, true]) {
     const perfiles = [
       ['Lectora de romántica en Kindle', [[TYPE, 'romantica-y-erotica'], ['formato', 'ebook']]],
       ['Thriller en audiolibro', [['formato', 'audiolibro'], [TYPE, 'misterio-y-thriller']]],
-      ['Padre buscando infantil en tapa dura', [[TYPE, 'edad-infantil-sin-indicar'], ['formato', 'tapa-dura']]],
+      // Infantil: la edad con más libros de las que ofrece la página (los valores edad-* cambian con las categorías de Amazon).
+      ['Padre buscando infantil en tapa dura', [[TYPE, st => st.grupo.map(x => x.split(':')).filter(([v]) => /^edad-(?!juvenil)/.test(v)).sort((a, b) => num(b[1]) - num(a[1]))[0]?.[0]?.replace(/[*]$/, '') || 'sin-edad-infantil'], ['formato', 'tapa-dura']]],
       ['Novela histórica en tapa blanda', [[TYPE, 'historica'], ['formato', 'tapa-blanda']]],
       ['Cómic', [[GENRE, 'comic-y-novela-grafica']]],
       ['Terror y fantasía (dos géneros)', [[TYPE, 'terror'], [TYPE, 'fantasia']]],
@@ -162,7 +163,8 @@ for (const mobile of [false, true]) {
       const base = (await snap(page)).count, base0 = base;
       console.log(`\n${tagv} Perfil: ${name}`);
       const used = new Set(); let prev = num(base);
-      for (const [k, v] of steps) {
+      for (const [k, want] of steps) {
+        const v = typeof want === 'function' ? want(await snap(page)) : want;
         const badge = await box(page, mobile, k, v); const a = await snap(page);
         if (badge === null) { ok(false, `${k}=${v}: casilla no visible`); continue; }
         if (!used.has(k)) ok(badge === num(a.count), `${k}=${v}: anuncia ${badge}, salen ${a.count}`);
