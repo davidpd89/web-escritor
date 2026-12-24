@@ -234,6 +234,14 @@ try {
       await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
       assert(await page.locator('.catalogue-show-only--grandes').isHidden(), 'Con un grupo elegido la fila de grupos deja sitio al camino');
       assert.equal(await page.locator('input[data-facet="tipo"]:checked').count(), 0, 'Elegir un grupo no marca sus tipos');
+      // Dos toques seguidos en la × quitan la categoría y nada más: el segundo caía en la fila de grupos y volvía a
+      // marcar una (David, 24/12). Y lo que el panel abrió solo se cierra con ella.
+      const equis = await page.locator('.catalogue-cascade__chip').first().boundingBox();
+      for (const espera of [150, 900]) { await page.mouse.click(equis.x + equis.width - 14, equis.y + equis.height / 2); await page.waitForTimeout(espera); }
+      assert.equal(await page.locator('.catalogue-cascade__chip').count(), 0, 'Dos toques seguidos en la × no eligen otra categoría');
+      assert.deepEqual(await page.locator('[data-facet-group="gen"], [data-facet-group="sub"]').evaluateAll(ds => ds.map(d => d.open)), [false, false], 'Sin categoría, Género y Subgénero no se quedan desplegados');
+      await grande.click();
+      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
       const kidCounts = async () => page.locator('.catalogue-cascade__kid:not([data-route-sibling]) small').evaluateAll(xs => xs.map(x => Number(x.textContent.replace(/\D/g, ''))));
       const kidNames = async () => page.locator('.catalogue-cascade__kid:not([data-route-sibling])').evaluateAll(xs => xs.map(x => x.firstChild.textContent.trim()));
       const first = await kidCounts();
