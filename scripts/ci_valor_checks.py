@@ -40,13 +40,15 @@ CANCELADOS = {'cancelled', 'timed_out'}
 PUERTA_RAPIDA = {'required-merge-gate', 'pr-marcadores'}  # lo que se queda en la PR (ADR 0009)
 
 
-def gh(*args, reintentos=3):
+def gh(ruta, reintentos=3):
     for i in range(reintentos):
-        r = subprocess.run(['gh', 'api', *args], capture_output=True, text=True, encoding='utf-8')
-        if r.returncode == 0:
-            return json.loads(r.stdout) if r.stdout.strip() else {}
-        if i == reintentos - 1:
-            raise RuntimeError(f'gh api {" ".join(args)}: {r.stderr.strip()[:300]}')
+        try:
+            return gh_listas.medir_api(ruta) or {}
+        except gh_listas.CupoBajo:
+            raise
+        except RuntimeError:
+            if i == reintentos - 1:
+                raise
     return {}
 
 
@@ -105,6 +107,8 @@ def intento_previo(r, run_id, cache: Path):
         try:
             d = gh(f'repos/{r}/actions/runs/{run_id}/attempts/1')
             return {'conclusion': d.get('conclusion')}
+        except gh_listas.CupoBajo:
+            raise  # no se ha preguntado: no se guarda como «sin intento previo»
         except RuntimeError:
             return {'conclusion': None}
     return _cache_get(cache, f'attempt1_{run_id}', True, pide)['conclusion']

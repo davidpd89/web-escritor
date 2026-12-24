@@ -17,10 +17,7 @@ import collections
 import datetime as dt
 import json
 import os
-import re
-import subprocess
 import sys
-import threading
 from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -41,25 +38,7 @@ def _acotar(ruta):
     raise SystemExit(f'consumo_actions: {ruta} fuera del repo y del temporal')
 
 
-# Llamadas por hora que esta medida deja a los demás: el cupo (5.000) es de toda la cuenta y `--jobs` hace una por run.
-# El 24/12 una medida de 3 días lo agotó y la carga del catálogo no se pudo lanzar en media hora.
-RESERVA = 2000
-_cupo_bajo = threading.Event()
-
-
-def _gh(ruta):
-    """Una página de `gh api` (JSON); las páginas las recorre gh_listas.rest_todas, que avisa si se corta.
-
-    El cupo se lee de la cabecera de cada respuesta: el 24/12 `gh api rate_limit` decía 4.900 libres con el resto de
-    llamadas ya rechazadas."""
-    r = subprocess.run(['gh', 'api', '-i', ruta], capture_output=True, text=True, encoding='utf-8')
-    cabecera, _, cuerpo = r.stdout.replace('\r\n', '\n').partition('\n\n')
-    quedan = re.search(r'^x-ratelimit-remaining: *(\d+)', cabecera, re.I | re.M)
-    if quedan and int(quedan.group(1)) < RESERVA:
-        _cupo_bajo.set()
-    if r.returncode:
-        raise subprocess.CalledProcessError(r.returncode, ['gh', 'api', ruta], r.stdout, r.stderr)
-    return json.loads(cuerpo)
+_gh = gh_listas.medir_api
 
 
 def _fecha(s):
@@ -99,11 +78,9 @@ def runs_desde(desde, api=_gh, max_paginas=2000):
 
 def jobs_de(run_id, api=_gh):
     """Jobs ejecutados de un run, con los intentos anteriores (`filter=all`): un relanzamiento también gastó runner."""
-    if _cupo_bajo.is_set():
-        return None  # lo que queda del cupo es de los demás: la medida sale parcial y lo dice
     try:
         jobs = gh_listas.rest_todas(api, f'repos/{REPO}/actions/runs/{run_id}/jobs?filter=all', 'jobs')
-    except subprocess.CalledProcessError:  # run borrado o API caída: se cuenta aparte, no tumba la medida
+    except RuntimeError:  # run borrado, API caída o cupo reservado: se cuenta aparte, no tumba la medida
         return None
     return [j for j in jobs if j.get('conclusion') != 'skipped']
 
@@ -384,7 +361,7 @@ def main(argv=None):
         texto += ('\n### Por job (top 30)\n\n| job | ejecuciones | min de runner | cola media (min) |\n'
                   '|---|---|---|---|\n')
         if sin_detalle:
-            texto = f'> {len(sin_detalle)} runs sin detalle de jobs (API caída, run borrado o cupo de la API por debajo de {RESERVA}).\n\n' + texto
+            texto = f'> {len(sin_detalle)} runs sin detalle de jobs (API caída, run borrado o cupo de la API reservado a los demás).\n\n' + texto
         for f in por_job(detalle)[:30]:
             texto += f'| {f["job"]} | {f["jobs"]} | {f["minutos"]:.0f} | {f["cola_media"]:.1f} |\n'
         if a.medidas:
