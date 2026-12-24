@@ -152,8 +152,12 @@ jobs:
               "$q node qa/catalogue-device-matrix.mjs"
               "$q node qa/catalogue-random-walk.mjs"
               "$q node qa/catalogue-filter-interaction-matrix.mjs"
-              "$q node qa/catalogue-user-profiles.mjs"
             )
+            # Entero pasaba de los 1200 s del plazo por paso con 24.000 libros (run 51469231375, todo en OK):
+            # una sección por paso, que el reparto en paralelo ya equilibra y que crece por partes con el catálogo.
+            for parte in estable tipo solo perfiles botones generos otros; do
+              pasos+=("$q node qa/catalogue-user-profiles.mjs --only=$parte")
+            done
           fi
           python scripts/ci/pasos_paralelo.py --jobs 3 "${pasos[@]}"
       - name: Use lockfile-pinned Lighthouse CI

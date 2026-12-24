@@ -100,7 +100,11 @@ try {
     const expected=cards.filter(ok), visible=[...root.querySelectorAll('[data-catalogue-book]')].filter(c=>!c.hidden);
     const announced=Number((root.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '').match(/\d+/)||[0])[0]);
     // Sin resultados, el aviso propone «Quitar «X» · N libros» con la misma clase: no son etiquetas de filtros activos.
-    const chips=root.querySelectorAll('.catalogue-chip:not([data-catalogue-empty] *)').length;
+    // Poesía o Teatro elegidos desde Novela: el camino de la cascada empieza por el grupo (Novela › Poesía, #2823), una
+    // etiqueta de contexto que no es un filtro más. Se descuenta solo esa: una de más sobre las rutas elegidas, con un único «grande».
+    const routeChosen=routeKeys.reduce((n,k)=>n+(state[k]?.length||0),0), cascadeChips=root.querySelectorAll('.catalogue-cascade__chip').length;
+    const groupLead=state.grande?.length===1&&cascadeChips===routeChosen+1?1:0;
+    const chips=root.querySelectorAll('.catalogue-chip:not([data-catalogue-empty] *)').length-groupLead;
     // Como el motor: en la vista Kindle o Audiolibros (un solo formato con ruta propia) su formato no es un filtro que
     // quitar y no lleva etiqueta (activeFilters). Las rutas de Amazon sí cuentan: su camino de la cascada usa .catalogue-chip.
     const routes=(()=>{try{return JSON.parse(root.dataset.catalogueFormatRoutes||'{}');}catch{return {};}})();
