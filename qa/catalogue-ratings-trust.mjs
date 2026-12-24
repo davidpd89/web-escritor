@@ -33,7 +33,18 @@ async function open(market, { width = 1280, javaScriptEnabled = true, path = '/r
 }
 const noScores = async (page, where) => {
   assert.equal(await page.locator('.catalogue-stars').count(), 0, `${where}: estrellas`);
-  assert.doesNotMatch(await page.locator('main').innerText(), /★|\d,\d \(\d/, `${where}: una nota a la vista`);
+  // D4 (David, 21/12): la tarjeta pinta la nota vigente de Amazon que trae el HTML de la carga
+  // (.catalogue-rating-line). Fuera de esa línea no puede haber notas, ni las del mercado (Goodreads, Hardcover…).
+  const text = await page.locator('main').evaluate(m => {
+    const c = m.cloneNode(true);
+    c.querySelectorAll('.catalogue-rating-line').forEach(n => n.remove());
+    document.body.append(c);
+    const t = c.innerText;
+    c.remove();
+    return t;
+  });
+  assert.doesNotMatch(text, /★|\d,\d \(\d/, `${where}: una nota a la vista fuera de la línea de Amazon`);
+  assert.doesNotMatch(await page.locator('main').innerText(), /4,2 \(12/, `${where}: la nota de Goodreads del mercado`);
 };
 const cards = page => page.locator('.catalogue-card:not([hidden])').evaluateAll(list => list.map(c => ({ id: c.dataset.bookId, href: c.querySelector('.catalogue-card__ficha')?.getAttribute('href') })));
 
