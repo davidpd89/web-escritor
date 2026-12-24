@@ -102,6 +102,19 @@ class CataloguePublisherTests(unittest.TestCase):
             with self.subTest(bad=bad):
                 self.assertEqual(clean_group(bad), '')
 
+    def test_group_with_mojibake_is_restored(self):
+        """24/12: «KÃ³kinos» (UTF-8 leído como Windows-1252) llegó a la ficha del sello y al listado de editoriales."""
+        self.assertEqual(clean_group('KÃ³kinos'), 'Kókinos')
+        ttl = 'https://www.todostuslibros.com/libros/obra_978-84-00-00001-1'
+        self.assertEqual(make('SELLO NUEVO', source=ttl, group='EdiciÃ³n Ãšnica')[0]['grupo'], 'Edición Única')
+
+    def test_stored_publishers_have_no_mojibake(self):
+        import json
+        from reading_titles import MOJIBAKE
+        store = json.loads((ROOT / 'data' / 'reading-publishers.json').read_text(encoding='utf-8'))
+        bad = [(p['slug'], field) for p in store['editoriales'] for field in ('nombre', 'grupo') if MOJIBAKE.search(p[field])]
+        self.assertEqual(bad, [])
+
     def test_real_names_from_the_bookshop_are_accepted(self):
         # 15/12: 18 sellos confirmados por todostuslibros se quedaban sin ficha por el paréntesis, la forma
         # jurídica, las letras catalanas o la «/» del nombre.
