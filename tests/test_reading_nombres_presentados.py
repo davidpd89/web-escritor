@@ -104,6 +104,13 @@ class ConstructorTests(unittest.TestCase):
         self.assertEqual(sorted(f["nombre"] for f in fichas if display_author(f["nombre"]) != f["nombre"]), [])
         self.assertEqual(sorted(s["nombre"] for s in sellos if display_publisher(s["nombre"]) != s["nombre"]), [])
 
+    def test_las_siglas_de_una_orden_religiosa_se_escriben_como_siglas(self):
+        for crudo, visto in (("Baltasar de Vitoria ((O F M ))", "Baltasar de Vitoria (O.F.M.)"),
+                             ("Luis de la Puente ((S I ))", "Luis de la Puente (S.I.)"),
+                             ("Héctor García (Kirai)", "Héctor García (Kirai)")):
+            self.assertEqual(display_author_page(crudo), visto)
+            self.assertEqual(display_author_page(visto), visto)
+
     def test_libro_y_ficha_siguen_unidos_por_el_nombre_tras_el_cambio(self):
         crudas = [{"nombre": "osvaldo cibils"}, {"nombre": "Gema SÁnchez JimÉnez"}, {"nombre": "Neil Gaiman"},
                   {"nombre": "Anna MILBOURNE"}]

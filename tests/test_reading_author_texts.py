@@ -247,7 +247,7 @@ class BuilderTest(unittest.TestCase):
 
     def test_wikidata_de_un_homonimo_no_es_fuente_ni_identidad(self):
         text, _ = rat.validate(PAYLOAD, answer(), year=2026)
-        buena, ajena = ({'titulo': 'Wikidata', 'url': f'https://www.wikidata.org/wiki/{q}'} for q in ('Q12', 'Q123'))
+        buena, ajena = ({'titulo': 'Wikidata', 'url': f'https://{h}.wikidata.org/wiki/{q}'} for h, q in (('www', 'Q12'), ('m', 'Q123')))  # la ajena, en móvil
         otra = {'titulo': 'Editorial', 'url': 'https://www.example.com/ana'}
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp) / builder.AUTHOR_TEXTS_DIR
