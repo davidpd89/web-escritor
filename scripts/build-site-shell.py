@@ -723,8 +723,23 @@ def render_masthead_nav(nav: dict, by_id: dict[str, Entry]) -> str:
     )
 
 
+_ENTRADA_POR_URL: tuple[dict[str, Entry], int, dict[str, Entry]] | None = None
+
+
+def entry_by_url(by_id: dict[str, Entry], path: str) -> Entry | None:
+    """Primera entrada del registro con esa URL. Un índice por registro: buscarla en 32.000 entradas costaba 0,3 ms
+    por página, otra vez en cada una."""
+    global _ENTRADA_POR_URL
+    if _ENTRADA_POR_URL is None or _ENTRADA_POR_URL[0] is not by_id or _ENTRADA_POR_URL[1] != len(by_id):
+        por_url: dict[str, Entry] = {}
+        for entry in by_id.values():
+            por_url.setdefault(entry.url, entry)
+        _ENTRADA_POR_URL = (by_id, len(by_id), por_url)
+    return _ENTRADA_POR_URL[2].get(path)
+
+
 def render_explore(nav: dict, by_id: dict[str, Entry], current_path: str, allow_newsletter: bool = True) -> str:
-    current_entry = next((entry for entry in by_id.values() if entry.url == current_path), None)
+    current_entry = entry_by_url(by_id, current_path)
     # El preview por defecto describe el territorio en el que ya está el
     # lector: primero se intenta la propia página (si es uno de los destinos
     # del Explorar), luego la familia de su cabecera (así un artículo del
@@ -831,7 +846,10 @@ def wants_support_note(original: str) -> bool:
 
 def apply_support_note(text: str, wanted: bool) -> str:
     """Quita la nota previa y, si procede, la reinserta antes del último </main>."""
-    text = SUPPORT_NOTE_BLOCK_RE.sub("", text)
+    # Sin la marca no hay nada que quitar; el patrón empieza por espacios opcionales y recorría entera cada página
+    # (1,4 ms por página y dos pasadas por construcción, 24/12).
+    if SUPPORT_NOTE_START in text:
+        text = SUPPORT_NOTE_BLOCK_RE.sub("", text)
     if not wanted:
         return text
     pos = text.rfind("</main>")
