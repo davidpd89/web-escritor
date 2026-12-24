@@ -169,5 +169,56 @@ class Medidas(unittest.TestCase):
                                                                        ca.firmas_rojas(runs, jobs)))
 
 
+class Cancelados(unittest.TestCase):
+    """Cada run cancelado se cruza con el siguiente de su workflow y rama para saber quién lo canceló (24/12)."""
+
+    @staticmethod
+    def hacer(i, rama, sha, creado, concl='success', evento='pull_request', msg='commit', committer='bot',
+            actor='davidpd89', nombre='Required merge gate'):
+        return {'id': i, 'name': nombre, 'event': evento, 'head_branch': rama, 'head_sha': sha,
+                'created_at': f'2026-12-23T{creado}:00Z', 'conclusion': concl, 'status': 'completed',
+                'run_started_at': f'2026-12-23T{creado}:00Z', 'updated_at': f'2026-12-23T{creado}:30Z',
+                'head_commit': {'message': msg, 'committer': {'name': committer}},
+                'triggering_actor': {'login': actor}}
+
+    def test_causas_por_run_siguiente(self):
+        r = self.hacer
+        runs = [
+            r(1, 'a', 's1', '10:00', 'cancelled'), r(2, 'a', 's2', '10:05'),  # push del worker
+            r(3, 'b', 's1', '10:00', 'cancelled'),
+            r(4, 'b', 's2', '10:05', msg="Merge branch 'main' into b", committer='GitHub',
+              actor=ca.CONTROLADOR),
+            r(5, 'c', 's1', '10:00', 'cancelled'),
+            r(6, 'c', 's2', '10:05', msg="Merge branch 'main' into c", committer='GitHub'),
+            r(7, 'd', 's1', '10:00', 'cancelled'), r(8, 'd', 's2', '10:05', msg='Merge origin/main en d'),
+            r(9, 'e', 's1', '10:00', 'cancelled'), r(10, 'e', 's1', '10:05'),
+            r(11, 'f', 's1', '10:00', 'cancelled'),
+            r(12, 'main', 'm1', '10:00', 'cancelled', 'push', nombre='Check content indexes'),
+            r(13, 'main', 'm2', '10:05', evento='push', nombre='Check content indexes'),
+        ]
+        sig = ca._siguientes(runs)
+        causas = {x['id']: ca.causa_cancelado(x, sig[x['id']]) for x in runs if x['conclusion'] == 'cancelled'}
+        self.assertEqual(causas, {
+            1: 'push nuevo en la rama',
+            3: 'update-branch del controlador de fusión',
+            5: 'update-branch por la API (davidpd89)',
+            7: 'merge de main en local, empujado',
+            9: 'mismo commit: otro disparo (reopened/ready/relanzado)',
+            11: 'sin run posterior (a mano, API o PR cerrada)',
+            12: 'main: push nuevo (fusión seguida)',
+        })
+
+    def test_tabla_suma_minutos_de_job_por_causa(self):
+        r = self.hacer
+        runs = [r(1, 'a', 's1', '10:00', 'cancelled'), r(2, 'a', 's2', '10:05'),
+                r(3, 'a', 's3', '10:10', 'cancelled'), r(4, 'a', 's4', '10:15')]
+        filas = ca.cancelados(runs, {1: 7.0, 3: 5.0})
+        self.assertEqual(filas, [{'workflow': 'Required merge gate', 'evento': 'pull_request',
+                                  'causa': 'push nuevo en la rama', 'runs': 2, 'minutos': 12.0}])
+        self.assertIn('| push nuevo en la rama | 2 | 12 |', ca.markdown_cancelados(filas, True))
+        # sin jobs: minutos de reloj del run (30 s cada uno)
+        self.assertEqual(ca.cancelados(runs)[0]['minutos'], 1.0)
+
+
 if __name__ == '__main__':
     unittest.main()

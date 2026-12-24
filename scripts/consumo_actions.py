@@ -10,7 +10,7 @@ Sin esto no se puede decir si un cambio de CI ahorra (P0 de las rondas GPT r18/r
 Uso:
   python scripts/consumo_actions.py --dias 7                # resumen en markdown
   python scripts/consumo_actions.py --dias 1 --jobs         # con minutos por job (1 llamada extra por run)
-  python scripts/consumo_actions.py --dias 7
+  python scripts/consumo_actions.py --dias 3 --cancelados   # por qué se cancelan: cruce con el run siguiente
 """
 import argparse
 import collections
@@ -233,6 +233,79 @@ def markdown_metodo(m):
             + '\n')
 
 
+CONTROLADOR = 'web-escritor-reparador[bot]'  # token de la App con que el controlador de fusión hace update-branch
+
+
+def _siguientes(runs):
+    """{run_id: run siguiente del mismo workflow y la misma rama (por creación)} o None si no lo hay."""
+    g = collections.defaultdict(list)
+    for r in runs:
+        g[(r.get('name'), r.get('head_branch'))].append(r)
+    sig = {}
+    for v in g.values():
+        v.sort(key=lambda r: (r.get('created_at') or '', r.get('id') or 0))
+        for a, b in zip(v, v[1:] + [None]):
+            sig[a.get('id')] = b
+    return sig
+
+
+def causa_cancelado(r, siguiente):
+    """Por qué se canceló `r`, leyendo el run siguiente de su workflow y rama (la concurrencia cancela el viejo):
+    - sin siguiente: a mano, por la API o al cerrar la PR;
+    - mismo commit: otro disparo del mismo SHA (reopened, ready_for_review, relanzado);
+    - en main: push seguido (otra fusión) o programado;
+    - en una PR, según el commit nuevo: update-branch por la API (committer «GitHub») del controlador de fusión o de
+      otro actor (cola local, worker), merge de main hecho en local y empujado, o push nuevo de la rama."""
+    if siguiente is None:
+        return 'sin run posterior (a mano, API o PR cerrada)'
+    if siguiente.get('head_sha') == r.get('head_sha'):
+        return 'mismo commit: otro disparo (reopened/ready/relanzado)'
+    if r.get('head_branch') == 'main' or r.get('event') in ('push', 'schedule'):
+        evento = siguiente.get('event')
+        return 'main: push nuevo (fusión seguida)' if evento == 'push' else f'main: {evento}'
+    hc = siguiente.get('head_commit') or {}
+    merge = (hc.get('message') or '').startswith('Merge')
+    actor = (siguiente.get('triggering_actor') or siguiente.get('actor') or {}).get('login', '?')
+    if merge and (hc.get('committer') or {}).get('name') == 'GitHub':
+        return ('update-branch del controlador de fusión' if actor == CONTROLADOR
+                else f'update-branch por la API ({actor})')
+    if merge:
+        return 'merge de main en local, empujado'
+    return 'push nuevo en la rama'
+
+
+def cancelados(runs, jobs=None, workflows=None):
+    """Filas por (workflow, evento, causa) de los runs cancelados: runs y minutos de job (si hay `jobs`, {id: min})
+    o de reloj. `workflows` limita a esos nombres."""
+    sig = _siguientes(runs)
+    g = collections.defaultdict(lambda: {'runs': 0, 'minutos': 0.0})
+    for r in runs:
+        if r.get('conclusion') != 'cancelled' or (workflows and r.get('name') not in workflows):
+            continue
+        e = g[(r.get('name'), r.get('event'), causa_cancelado(r, sig.get(r.get('id'))))]
+        e['runs'] += 1
+        e['minutos'] += jobs.get(r['id'], 0.0) if jobs is not None else minutos(r.get('run_started_at'),
+                                                                                r.get('updated_at'))
+    return [{'workflow': w, 'evento': ev, 'causa': c, **v}
+            for (w, ev, c), v in sorted(g.items(), key=lambda kv: -kv[1]['minutos'])]
+
+
+def markdown_cancelados(filas, con_jobs):
+    tipo = 'job' if con_jobs else 'reloj'
+    t = ('\n### Cancelados por causa (run siguiente de su workflow y rama)\n\n'
+         f'| workflow | evento | causa | runs | min {tipo} |\n|---|---|---|---|---|\n')
+    for f in filas:
+        t += f'| {f["workflow"]} | {f["evento"]} | {f["causa"]} | {f["runs"]} | {f["minutos"]:.0f} |\n'
+    por = collections.defaultdict(lambda: [0, 0.0])
+    for f in filas:
+        por[f['causa']][0] += f['runs']
+        por[f['causa']][1] += f['minutos']
+    t += f'\n| causa (total) | runs | min {tipo} |\n|---|---|---|\n'
+    for c, (n, m) in sorted(por.items(), key=lambda kv: -kv[1][1]):
+        t += f'| {c} | {n} | {m:.0f} |\n'
+    return t
+
+
 def markdown(filas, dias, con_jobs):
     tot = lambda k: sum(f[k] for f in filas)  # noqa: E731
     cab = f'## Consumo de Actions, últimos {dias} días\n\n'
@@ -257,6 +330,8 @@ def main(argv=None):
     p.add_argument('--jobs', action='store_true', help='suma minutos por job (una llamada por run)')
     p.add_argument('--medidas', action='store_true',
                    help='con --jobs: mediana/p90 de cola y duración por workflow y job, top 10 y rojos repetidos')
+    p.add_argument('--cancelados', action='store_true',
+                   help='tabla de cancelados por causa; sin --jobs pide los jobs solo de los runs cancelados')
     p.add_argument('--datos', help='guarda runs y jobs recogidos en este JSON (para analizar sin red)')
     p.add_argument('--desde-datos', help='analiza un JSON guardado con --datos, sin llamar a la API')
     a = p.parse_args(argv)
@@ -265,16 +340,18 @@ def main(argv=None):
     if a.desde_datos:
         with open(a.desde_datos, encoding='utf-8') as fh:
             d = json.load(fh)
-        runs, detalle, a.jobs = d['runs'], {int(k): v for k, v in d['jobs'].items()}, True
+        runs, detalle = d['runs'], {int(k): v for k, v in d['jobs'].items()}
+        a.jobs = d.get('todos_jobs', True)  # False: guardado con --cancelados sin --jobs (solo los cancelados)
     else:
         desde = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=a.dias)
         runs = [r for r in runs_desde(desde) if _fecha(r['created_at']) >= desde]
-        hechos = [r['id'] for r in runs if r.get('status') == 'completed'] if a.jobs else []
+        hechos = [r['id'] for r in runs if r.get('status') == 'completed' and
+                  (a.jobs or (a.cancelados and r.get('conclusion') == 'cancelled'))]
         with ThreadPoolExecutor(max_workers=8) as ex:
             detalle = dict(zip(hechos, ex.map(jobs_de, hechos)))
         if a.datos:
             with open(a.datos + '.tmp', 'w', encoding='utf-8') as fh:  # atómico: nadie lee un JSON a medias
-                json.dump({'runs': runs, 'jobs': detalle}, fh)
+                json.dump({'runs': runs, 'jobs': detalle, 'todos_jobs': a.jobs}, fh)
             os.replace(a.datos + '.tmp', a.datos)
     sin_detalle = [i for i, js in detalle.items() if js is None]
     detalle = {i: js for i, js in detalle.items() if js is not None}
@@ -282,6 +359,8 @@ def main(argv=None):
     fantasmas = fantasmas_de(runs, detalle)
     filas = resumir(runs, jobs if a.jobs else None, fantasmas)
     texto = markdown(filas, a.dias, a.jobs) + markdown_metodo(metodo(runs, fantasmas=fantasmas))
+    if a.cancelados:
+        texto += markdown_cancelados(cancelados(runs, jobs if detalle else None), bool(detalle))
     if a.jobs:
         texto += ('\n### Por job (top 30)\n\n| job | ejecuciones | min de runner | cola media (min) |\n'
                   '|---|---|---|---|\n')
