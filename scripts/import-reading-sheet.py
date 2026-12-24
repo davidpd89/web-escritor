@@ -166,12 +166,13 @@ def convert(snapshot, review, existing, root):
     state_path = root / 'data/reading-intake-state.json'
     state = json.loads(state_path.read_text(encoding='utf-8')) if state_path.exists() else {'items': {}}
     retained = set()
+    de_la_hoja = {b['id'] for b in data['libros']}  # conjunto: recorrer la lista por cada libro eran 400 millones de pasos
     for book in existing['libros']:
         if not book['id'].startswith('isbn-'):
             continue
         if not has_intake_record(book, state):
             raise ValueError('Libro automático sin registro de ingesta: ' + book['id'])
-        if any(b['id'] == book['id'] for b in data['libros']):
+        if book['id'] in de_la_hoja or book['id'] in retained:
             raise ValueError('La hoja intenta reemplazar un libro editorial: ' + book['id'])
         data['libros'].append(book)
         retained.add(book['id'])
@@ -194,8 +195,9 @@ def convert(snapshot, review, existing, root):
     # Los veredictos de clasificación son la capa final también para los libros de la hoja (si no, --check
     # nunca reproduce el catálogo). Se reordena después para conservar la posición de lo ya publicado.
     published = {b['id']: b for b in existing['libros']}
+    por_id = {b['id']: b for b in data['libros']}
     for book_id in taxonomy.apply_verdicts(data, by_book):
-        book = next(b for b in data['libros'] if b['id'] == book_id)
+        book = por_id[book_id]
         old = (published.get(book_id) or {}).get('fecha_actualizacion')
         if old and old > (book.get('fecha_actualizacion') or ''):
             book['fecha_actualizacion'] = old  # la fecha que puso la reclasificación, no la de la hoja
