@@ -297,13 +297,18 @@ const readingOffers = (() => {
     return {schema_version: 1, version: data.version, total, page_size: data.page_size, cols, rows};
   };
   // Índice compacto (recomendaciones/indice-catalogo.json): atributos de todas las tarjetas.
-  const readIndex = async (beforeParse = () => Promise.resolve()) => {
+  const fetchIndex = path => {
     const url = new URL(root.dataset.catalogueIndex, location.href);
     if (url.origin !== location.origin || url.pathname !== '/recomendaciones/indice-catalogo.json' || url.hash || !/^(\?v=[0-9a-f]{1,32})?$/.test(url.search)) throw new Error('Invalid catalogue index');
     const indexVersion = /^\?v=([0-9a-f]{1,32})$/.exec(url.search)?.[1];
     // Ruta fija más la versión ya validada: nada del atributo llega tal cual a fetch.
-    const response = await fetch('/recomendaciones/indice-catalogo.json' + (indexVersion ? '?v=' + encodeURIComponent(indexVersion) : ''), { signal: AbortSignal.timeout(30000) });
-    if (!response.ok) throw new Error('Catalogue index unavailable');
+    return fetch(path + (indexVersion ? '?v=' + encodeURIComponent(indexVersion) : ''), { signal: AbortSignal.timeout(30000) }).then(response => {
+      if (!response.ok) throw new Error('Catalogue index unavailable');
+      return response;
+    });
+  };
+  const readIndex = async (beforeParse = () => Promise.resolve()) => {
+    const response = await fetchIndex('/recomendaciones/indice-catalogo.json');
     // Leer el JSON (4 MB) y deshacer sus columnas son dos tareas largas: entre ellas se cede el hilo para que un toque
     // o un frame no esperen a las dos seguidas.
     await beforeParse();
@@ -313,10 +318,30 @@ const readingOffers = (() => {
     if (data?.schema_version !== 1 || !Array.isArray(data.cols) || !Array.isArray(data.rows) || !Number.isSafeInteger(data.page_size) || data.page_size < 1 || !data.cols.includes('book-id') || !data.cols.every(col => /^[a-z][a-z-]*$/.test(col))) throw new Error('Invalid catalogue index');
     return data;
   };
+  // Título, autor y editorial van en otro fichero (24/12): solo los usa el buscador y eran tres cuartos de la descarga del
+  // primer filtro. Se piden tras el primer resultado, al entrar en el buscador o si el enlace ya trae texto.
+  let textsMissing = false, textsJob = null;
+  const readTexts = () => textsJob || (textsJob = (async () => {
+    const response = await fetchIndex('/recomendaciones/indice-textos.json').catch(() => fetchIndex('/recomendaciones/indice-textos.json'));
+    const data = decodeIndex(await response.json());
+    if (!data || !Array.isArray(data.rows) || !data.cols.every(col => ['title', 'author', 'publisher'].includes(col))) throw new Error('Invalid catalogue texts');
+    if (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal)) { stale(data.version); throw new Error('Catalogue changed'); }
+    return data;
+  })().catch(error => { textsJob = null; throw error; }));
+  const addTexts = async () => {
+    if (!textsMissing) return;
+    const {cols, rows} = await readTexts();
+    await inSlices(fullCards, card => {
+      if (card.row < 0) return;
+      cols.forEach((col, i) => { const text = rows[card.row][i]; if (text === '') return; card.dataset[col] = String(text); if (card.el) card.el.setAttribute('data-' + col, text); });
+      card.search = card.compact = card.fieldWords = undefined;
+    });
+    textsMissing = false;
+  };
   // Cada libro es un registro; el <li> solo se crea para los de la página visible.
   const camel = name => name.replace(/-([a-z])/g, (m, c) => c.toUpperCase());
   class Card {
-    constructor(dataset, el = null, attrs = null) { this.dataset = dataset; this.el = el; this.attrs = attrs; this.isbn = ''; this.order = 0; this.memo = null; }
+    constructor(dataset, el = null, attrs = null) { this.dataset = dataset; this.el = el; this.attrs = attrs; this.isbn = ''; this.order = 0; this.row = -1; this.memo = null; }
   }
   const cardFromElement = el => { const card = new Card(el.dataset, el); card.isbn = el.querySelector('[data-isbn]')?.dataset.isbn || ''; return card; };
   const elementOf = card => {
@@ -335,7 +360,7 @@ const readingOffers = (() => {
     await inSlices(rows, (row, k) => {
       const dataset = {};
       for (let c = 0; c < keys.length; c++) if (row[c] !== '') dataset[keys[c]] = keys[c] === 'noCover' ? '' : String(row[c]);
-      const card = new Card(dataset);
+      const card = new Card(dataset); card.row = k + start;
       lazyCards.set(card, {page: Math.floor((k + start) / data.page_size) + 1});
       out[k] = card;
     });
@@ -368,6 +393,7 @@ const readingOffers = (() => {
       if (data) {
         await yieldTask();
         parts = await cardsFromIndex(data, formatPage ? 0 : data.page_size);
+        textsMissing = !data.cols.includes('title');
       } else {
         const pages = await Promise.all(continuation.map(link => readPage(link)));
         const other = pages.find(page => page.version !== root.dataset.catalogueVersion);
@@ -475,7 +501,13 @@ const readingOffers = (() => {
   // Texto de búsqueda de cada tarjeta preparado a trozos antes de la primera búsqueda escrita (24/12): apply() lo
   // normalizaba para las 26.000 de golpe, una tarea de 1,7-3 s en móvil con CPU 4x (qa/medir-primera-busqueda.mjs).
   // El índice solo se lee al empezar a buscar, así que no hay rato libre antes: la búsqueda espera a este paso.
+  // Devuelve false si los textos no llegan: quien llama no filtra (daría «0 libros») y el siguiente intento los pide otra vez.
   const warmSearch = () => searchWarm || (searchWarm = (async (epoch, list) => {
+    try { await addTexts(); } catch {
+      searchWarm = null;
+      const count = root.querySelector('[data-catalogue-count]'); if (count) count.textContent = 'No se pudo cargar el buscador. Vuelve a intentarlo.';
+      return false;
+    }
     if (await inSlices(list, compactOf, () => epoch !== cardsEpoch) && epoch === cardsEpoch) searchWarmed = true;
   })(cardsEpoch, cards));
   indexCards([...root.querySelectorAll('[data-catalogue-book]')].map(cardFromElement));
@@ -1012,7 +1044,7 @@ const readingOffers = (() => {
       lazyCards.delete(card); fillCard(el, html);
     }).catch(() => {
       lazy.promise = null; el.style.minHeight = '';
-      if (!el.firstChild) { const title = document.createElement('h3'); title.textContent = card.dataset.title || ''; el.append(title); }
+      if (!el.firstChild) { const title = document.createElement('h3'); title.textContent = card.dataset.title || 'ISBN ' + (card.dataset.isbn || ''); el.append(title); }
     });
   };
   function renderMarket() {
@@ -1280,9 +1312,15 @@ const readingOffers = (() => {
     renderCascade();
     fitGrandRow();
   }
-  let facetJob = 0, restoredHash = null, lastPath = location.pathname;
+  let facetJob = 0, restoredHash = null, lastPath = location.pathname, textWait = 0;
   function apply(save = true) {
-    const v = values();
+    const v = values(), wait = ++textWait;
+    if (v.q && textsMissing) {
+      const push = pushNext;
+      root.querySelector('[data-catalogue-count]').textContent = 'Preparando la búsqueda en todo el catálogo…';
+      warmSearch().then(ok => { if (ok === false || wait !== textWait) return; pushNext = push; apply(save); pushNext = false; });
+      return;
+    }
     syncShowOnly(); previewCascade(v);
     const nullable = (x, y, desc = false) => x == null ? (y == null ? 0 : 1) : y == null ? -1 : desc ? y - x : x - y;
     const authorDate = card => { const m = memoFor(card), now = today(), key = (v.estado === 'proximos' ? 'p' : 'r') + now; if (m.adKey !== key) { const d = cardDates(card), pick = v.estado === 'proximos' ? d.find(x => x > now) : d.filter(x => x <= now).pop(); m.adKey = key; m.ad = pick ? Date.parse(pick) : null; } return m.ad; };
@@ -1736,6 +1774,7 @@ const readingOffers = (() => {
       const events = ['pointerdown', 'focusin', 'keydown'], controls = 'input, select, textarea, button, summary, label, [data-catalogue-view]';
       const go = event => {
         if (event.type !== 'hashchange' && !event.target.closest?.(controls)) return;
+        if (event.type !== 'hashchange' && event.target.closest('[data-filter="q"]') && root.dataset.catalogueIndex) readTexts().catch(() => {});
 
         if (event.target.closest?.('[data-catalogue-jump]')) return;
         // El aviso de carga cambia el recuento y desplaza la fila de pestañas entre pointerdown y click:
@@ -1803,7 +1842,7 @@ const readingOffers = (() => {
       const run = () => {
         typing = 0;
         // Primera búsqueda escrita: espera al texto preparado a trozos (warmSearch) y filtra una vez con lo que haya escrito.
-        if (f.dataset.filter === 'q' && f.value && !searchWarmed) { if (!warmWait) { warmWait = true; warmSearch().then(() => { warmWait = false; run(); }); } return; }
+        if (f.dataset.filter === 'q' && f.value && !searchWarmed) { if (!warmWait) { warmWait = true; warmSearch().then(ok => { warmWait = false; if (ok !== false) run(); }); } return; }
         linkDates(document.activeElement !== f); currentPage = 1; apply();
       };
       clearTimeout(typing);
@@ -1876,6 +1915,8 @@ const readingOffers = (() => {
   const quizBox = root.querySelector('.catalogue-quiz');
   if (quizBox?.open) quizBox.dispatchEvent(new Event('toggle'));
   ready = true; markReady();
+  // Con el primer resultado ya pintado se traen los textos: al ir a buscar suelen estar. Con ahorro de datos, solo si se busca.
+  if (textsMissing && !navigator.connection?.saveData) paintDone.then(() => setTimeout(() => addTexts().catch(() => {}), 300));
 })();
 
 // Compartir ficha: hoja nativa del móvil o, sin ella, copia el enlace (delegado).

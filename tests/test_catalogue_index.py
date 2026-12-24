@@ -63,8 +63,13 @@ class CatalogueIndexTest(unittest.TestCase):
         template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
         cls.ctx = builder.hub_context(data, books)
         cls.pages = builder.render_hub_pages(data, books, template, cls.ctx)
-        cls.raw = builder.catalogue_index(data, cls.ctx)
-        cls.packed = json.loads(cls.raw)
+        cls.files = builder.catalogue_index_files(data, cls.ctx)
+        cls.raw = cls.files[builder.CATALOGUE_INDEX_PATH]
+        base, texts = json.loads(cls.raw), json.loads(cls.files[builder.CATALOGUE_TEXTS_PATH])
+        cls.base, cls.texts = base, texts
+        # El índice entero, como lo tiene el navegador después de buscar.
+        cls.packed = dict(base, cols=base['cols'] + texts['cols'], dict={**base['dict'], **texts['dict']},
+                          columns={**base['columns'], **texts['columns']})
         cls.index = dict(cls.packed, schema_version=1, rows=builder.decode_catalogue_index(cls.packed))
         cls.data = data
 
@@ -107,6 +112,15 @@ class CatalogueIndexTest(unittest.TestCase):
         self.assertTrue(any(r['no-cover'] == '1' for r in rows) or not any(builder.portada_provisional.es_provisional(b) for b in self.ctx['books']))
         for needed in ('book-id', 'title', 'author', 'isbn', 'categories', 'group', 'formats', 'published', 'pages', 'format-prices'):
             self.assertIn(needed, self.index['cols'])
+
+    def test_filtering_does_not_download_the_search_texts(self):
+        """24/12: el primer filtro bajaba 1,2 MB (10 s con móvil lento) y tres cuartos eran títulos, autores y editoriales."""
+        self.assertEqual(self.texts['cols'], ['title', 'author', 'publisher'])
+        self.assertFalse(set(self.texts['cols']) & set(self.base['cols']))
+        self.assertEqual((self.texts['version'], self.texts['total']), (self.base['version'], self.base['total']))
+        self.assertEqual(set(self.base['cols']) | set(self.texts['cols']), set(builder.CATALOGUE_INDEX_COLS))
+        js = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
+        self.assertIn("/recomendaciones/indice-textos.json", js)
 
     def test_size_scales_with_the_number_of_books(self):
         raw = self.raw.encode('utf-8')
@@ -163,6 +177,8 @@ class CatalogueIndexTest(unittest.TestCase):
         self.assertIn('/' + builder.CATALOGUE_INDEX_PATH, ignore)
         materializar = (ROOT / 'scripts/materializar_generados.py').read_text(encoding='utf-8')
         self.assertIn(builder.CATALOGUE_INDEX_PATH, materializar)
+        self.assertIn('/' + builder.CATALOGUE_TEXTS_PATH, ignore)
+        self.assertIn(builder.CATALOGUE_TEXTS_PATH, materializar)
 
 
 if __name__ == '__main__':

@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GENERADOS = (
     'pagefind/*', 'recomendaciones/*.html', 'editoriales/*.html', 'editoriales-sitemap.xml', 'sitemap*.xml',
     'assets/page-order.generated.js', 'recomendaciones/page-order/*', 'editoriales/editoriales-data.json', 'recomendaciones/llms.txt', 'recomendaciones/llms/*',
-    'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/bot-books.json', 'recomendaciones/bot-books/*', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/*.xml',
+    'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/indice-textos.json', 'recomendaciones/bot-books.json', 'recomendaciones/bot-books/*', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/*.xml',
 )
 # Hasta aquí se crean rutas nuevas; los siguientes leen `git ls-files` y necesitan verlas registradas.
 CREAN_RUTAS = (

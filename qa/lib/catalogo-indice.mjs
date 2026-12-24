@@ -27,9 +27,13 @@ export function filasDelIndice(data) {
 export async function leerIndiceEnNavegador() {
   const root = document.querySelector('[data-reading-catalogue]');
   const url = new URL(root?.dataset.catalogueIndex || '/recomendaciones/indice-catalogo.json', location.href);
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(`índice del catálogo: HTTP ${response.status}`);
-  return response.json();
+  const lee = async u => { const response = await fetch(u); if (!response.ok) throw new Error(`índice del catálogo: HTTP ${response.status}`); return response.json(); };
+  const base = await lee(url);
+  if (base.schema_version !== 2 || base.cols.includes('title')) return base;
+  // Título, autor y editorial van aparte (24/12): las pruebas leen el índice entero, con las filas en el mismo orden.
+  const textos = await lee(new URL('/recomendaciones/indice-textos.json' + url.search, location.href));
+  if (textos.version !== base.version || textos.total !== base.total) throw new Error('índice del catálogo: los textos son de otra versión');
+  return {...base, cols: [...base.cols, ...textos.cols], dict: {...base.dict, ...textos.dict}, columns: {...base.columns, ...textos.columns}};
 }
 
 // Filas como objetos {col-kebab: texto}, con todas las columnas.

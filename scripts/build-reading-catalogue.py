@@ -3970,9 +3970,13 @@ def render_hub_pages(data, books, template, ctx=None):
 CATALOGUE_INDEX_PATH = 'recomendaciones/indice-catalogo.json'
 CATALOGUE_INDEX_COLS = ('book-id', 'group', 'categories', 'title', 'author', 'publisher', 'isbn', 'formats', 'published', 'no-cover',
                         'published-month', 'year', 'pages', 'format-prices', 'format-discounts', 'genero', 'rutas')
+# Solo hacen falta para buscar: van en otro fichero. Eran tres cuartos de lo que bajaba el primer filtro (24/12: 1,2 MB,
+# 10 s con móvil lento) y para filtrar por género, formato o fecha no se usan.
+CATALOGUE_TEXTS_PATH = 'recomendaciones/indice-textos.json'
+CATALOGUE_TEXT_COLS = ('title', 'author', 'publisher')
 
 
-def catalogue_index(data, ctx):
+def catalogue_index_rows(data, ctx):
     """Índice compacto de todo el catálogo para filtrar sin descargar las páginas (13 MB en móvil, 12/12).
 
     Una fila por libro, en el orden de las páginas (la fila i está en la página i // page_size + 1), con exactamente los
@@ -3981,20 +3985,31 @@ def catalogue_index(data, ctx):
     for b in ctx['books']:
         values = {k[5:]: ('1' if v is None else str(v)) for k, v in card_attr_pairs(b, categories(data, b, ctx['index']), ctx['anchor'])}
         rows.append([values.get(col, '') for col in CATALOGUE_INDEX_COLS])
-    return json.dumps(encode_catalogue_index(rows, ctx['version']), ensure_ascii=False, separators=(',', ':')) + '\n'
+    return rows
 
 
-def encode_catalogue_index(rows, version):
+def catalogue_index_files(data, ctx):
+    """Los dos ficheros del índice: el de filtrar y el de buscar (CATALOGUE_TEXT_COLS), con las filas en el mismo orden."""
+    rows, files = catalogue_index_rows(data, ctx), {}
+    filters = tuple(c for c in CATALOGUE_INDEX_COLS if c not in CATALOGUE_TEXT_COLS)
+    for path, cols in ((CATALOGUE_INDEX_PATH, filters), (CATALOGUE_TEXTS_PATH, CATALOGUE_TEXT_COLS)):
+        at = [CATALOGUE_INDEX_COLS.index(c) for c in cols]
+        packed = encode_catalogue_index([[row[i] for i in at] for row in rows], ctx['version'], cols)
+        files[path] = json.dumps(packed, ensure_ascii=False, separators=(',', ':')) + '\n'
+    return files
+
+
+def encode_catalogue_index(rows, version, cols=CATALOGUE_INDEX_COLS):
     """Formato 2 del índice (23/12): 7,8 MB / 2,1 MB gzip con 28.156 libros en el formato 1 de filas, y crece con el catálogo.
 
     Sin perder datos: por columnas (`columns[col][i]` es la fila i), y cada columna con valores repetidos va como
     diccionario (`dict[col]`, más frecuente primero) más índices enteros; `book-id` vale 0 cuando es «isbn-» + ISBN.
     `decode_catalogue_index` (y el JS, `decodeIndex`) devuelven exactamente las filas de texto del formato 1."""
     columns, dicts = {}, {}
-    for c, col in enumerate(CATALOGUE_INDEX_COLS):
+    for c, col in enumerate(cols):
         values = [row[c] for row in rows]
         if col == 'book-id':
-            isbn = CATALOGUE_INDEX_COLS.index('isbn')
+            isbn = cols.index('isbn')
             columns[col] = [0 if v == 'isbn-' + row[isbn] and row[isbn] else v for v, row in zip(values, rows)]
             continue
         counts = Counter(values)
@@ -4008,13 +4023,13 @@ def encode_catalogue_index(rows, version):
                 continue
         columns[col] = values
     return {'schema_version': 2, 'version': version, 'total': len(rows), 'page_size': CATALOGUE_PAGE_SIZE,
-            'cols': list(CATALOGUE_INDEX_COLS), 'dict': dicts, 'columns': columns}
+            'cols': list(cols), 'dict': dicts, 'columns': columns}
 
 
 def decode_catalogue_index(index):
     """Filas del formato 1 (texto, en el orden de `cols`) a partir del índice en formato 2. Misma lógica que el JS."""
     cols, dicts, columns = index['cols'], index['dict'], index['columns']
-    isbn = cols.index('isbn')
+    isbn = cols.index('isbn') if 'isbn' in cols else None
 
     def value(col, i):
         v = columns[col][i]
@@ -7224,7 +7239,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     hub_ctx = hub_context(data, books)
     hubs = render_hub_pages(data, books, template, hub_ctx)
-    outputs = {'recomendaciones/index.html': hubs[0], CATALOGUE_INDEX_PATH: catalogue_index(data, hub_ctx)}
+    outputs = {'recomendaciones/index.html': hubs[0], **catalogue_index_files(data, hub_ctx)}
     for number, page in enumerate(hubs[1:], start=2):
         outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = page
     fases.marca('hubs y portada')
