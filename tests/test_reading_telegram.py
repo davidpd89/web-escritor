@@ -12,7 +12,7 @@ import unittest
 from unittest.mock import Mock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from reading_telegram import from_reading_catalogue, run, send, smoke, cover_url, resolve_groups, channel_jobs
+from reading_telegram import from_reading_catalogue, pick_test_edition, run, send, smoke, cover_url, resolve_groups, channel_jobs
 
 
 class ReadingTelegramTests(unittest.TestCase):
@@ -218,6 +218,19 @@ class ReadingTelegramTests(unittest.TestCase):
             )
         self.assertEqual([r["status"] for r in result], ["sent", "sent"])  # separador y libro, en orden
         self.assertEqual(sender.call_count, 3)
+
+    def test_smoke_edition_comes_from_the_catalogue(self):
+        def book(ident, day, **extra):
+            return {"id": ident, "estado": "publicado", "fecha_publicacion": day, "sinopsis_breve": "Texto.",
+                    "fuente_publicacion_url": "https://www.example.com/x", "portada_local": f"/assets/{ident}.webp",
+                    "formatos_compra": [{"formato": "tapa-blanda", "url": f"https://www.amazon.es/dp/{ident}?tag=t"}], **extra}
+        books = [book("8400000001", "2026-10-01"), book("8400000002", "2026-10-30"), book("8400000003", "2027-02-01"),
+                 book("8400000004", "2026-10-31", formatos_compra=[]), book("8400000005", "2026-10-31", sinopsis_breve="")]
+        with patch("reading_telegram.en_la_web", return_value=True):
+            self.assertEqual(pick_test_edition(books, "2026-11-01"),
+                             ("8400000002", "https://www.amazon.es/dp/8400000002?tag=t"))
+            with self.assertRaises(ValueError):
+                pick_test_edition(books[2:], "2026-11-01")
 
     def test_labelled_smoke_preview(self):
         result = smoke(self.catalog(), "8498382378", self.root / "smoke.db")

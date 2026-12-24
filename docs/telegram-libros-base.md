@@ -47,11 +47,11 @@ python scripts/reading_telegram.py --channels .local/telegram/channels.json --se
 Para probar en cualquier fecha una edición revisada sin presentarla como novedad de hoy:
 
 ```sh
-python scripts/reading_telegram.py --channels .local/telegram/channels.json --test-asin 8498382378
-python scripts/reading_telegram.py --channels .local/telegram/channels.json --test-asin 8498382378 --send
+python scripts/reading_telegram.py --channels .local/telegram/channels.json --test-asin auto
+python scripts/reading_telegram.py --channels .local/telegram/channels.json --test-asin auto --send
 ```
 
-`--test-asin` conserva la fecha editorial real y añade «PRUEBA · ficha de libro / No es una novedad de hoy». Usa `.local/telegram/smoke.db`, separada de las entregas diarias. No admite `--watch` ni `--date`. El catálogo demo continúa bloqueando envíos reales. Repetir esta prueba con la misma base omite la edición ya enviada; no borrar la base para comprobar duplicados.
+`--test-asin auto` toma el último libro ya publicado del catálogo (o un ASIN concreto). Conserva la fecha editorial real y añade «PRUEBA · ficha de libro / No es una novedad de hoy». Usa `.local/telegram/smoke.db`, separada de las entregas diarias. No admite `--watch` ni `--date`. El catálogo demo continúa bloqueando envíos reales. Repetir esta prueba con la misma base omite la edición ya enviada; no borrar la base para comprobar duplicados.
 
 `--date` solo sirve para previews. Los envíos usan la fecha actual de Madrid. Si no hay novedades reales ese día, esperar a una fecha elegible o preparar un catálogo de prueba **separado** con `--catalog`; no alterar las fechas del catálogo editorial compartido. Repetir el comando con la misma base debe omitir lo ya enviado.
 

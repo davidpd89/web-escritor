@@ -204,6 +204,34 @@ def convert(snapshot, review, existing, root):
     return data, report
 
 
+def temporadas_en_espera(data):
+    """Pone en `data` las temporadas que las fichas de IA ya marcan y la carga aún no ha llevado al catálogo; devuelve
+    esos libros. La publicación de fichas (21 h) sube las opiniones y la carga las aplica horas después: entre una y
+    otra este control se ponía rojo sin que nada estuviera mal (24/12/2026, dos libros de Halloween)."""
+    import reading_taxonomy as taxonomy
+    by_book = {}
+    for rel in data['libro_categorias']:
+        by_book.setdefault(rel['libro_id'], set()).add(rel['categoria_id'])
+    return taxonomy.sync_seasons(data, by_book)
+
+
+def diferencia(actual, data):
+    """Qué no cuadra, en una línea: sin esto el fallo solo decía «desactualizada» y había que repetirlo en local."""
+    partes = []
+    viejos, nuevos = ({b['id']: b for b in d['libros']} for d in (actual, data))
+    distintos = [i for i in {**viejos, **nuevos} if viejos.get(i) != nuevos.get(i)]
+    if distintos:
+        campos = sorted({k for i in distintos for k in {**viejos.get(i, {}), **nuevos.get(i, {})}
+                         if viejos.get(i, {}).get(k) != nuevos.get(i, {}).get(k)})
+        partes.append(f'{len(distintos)} libros ({", ".join(distintos[:3])}) en {", ".join(campos[:8])}')
+    antes, luego = ({(r['libro_id'], r['categoria_id']) for r in d['libro_categorias']} for d in (actual, data))
+    if antes != luego:
+        partes.append(f'categorías de libros: sobran {sorted(antes - luego)[:3]}, faltan {sorted(luego - antes)[:3]}')
+    if actual['categorias'] != data['categorias']:
+        partes.append('lista de categorías')
+    return '; '.join(partes) or 'solo cambia el orden'
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--snapshot', type=Path, default=ROOT / 'data/reading-sheet-snapshot.json')
@@ -225,8 +253,11 @@ def main():
     data, report = convert(snapshot, review, catalogue_store.load(target), ROOT)
     text = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
     if args.check:
-        if catalogue_store.load(target) != data:
-            raise SystemExit('Importación desactualizada')
+        actual = catalogue_store.load(target)
+        if esperan := temporadas_en_espera(actual):
+            print(f'::notice::{len(esperan)} libros con temporada nueva de su ficha; la próxima carga la lleva al catálogo')
+        if actual != data:
+            raise SystemExit('Importación desactualizada: ' + diferencia(actual, data))
     else:
         catalogue_store.save(target, data)
         if args.live:
