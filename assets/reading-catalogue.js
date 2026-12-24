@@ -1217,7 +1217,8 @@ const readingOffers = (() => {
       for (const a of root.querySelectorAll('[data-catalogue-view]')) {
         const shown = effectiveView(v), view = viewTarget(a, shown), current = !isToggle(a) && view === shown;
         markView(a, shown);
-        const hash = hashOf({...v, estado: view === 'publicados' && !v.q ? '' : view, orden: view === 'novedades' && !current ? 'editorial' : v.orden}), href = hash.size ? '#' + hash : '#';
+        // Con la ruta delante (como la paginación): un href «#q=…» apunta a un ancla inexistente (Pa11y G1 NoSuchID, 24/12).
+        const target = {...v, estado: view === 'publicados' && !v.q ? '' : view, orden: view === 'novedades' && !current ? 'editorial' : v.orden}, hash = hashOf(target), href = hash.size ? (formatRoutes[''] ? routeOf(target) : BASE) + '#' + hash : '#';
         if (a.getAttribute('href') !== href) a.setAttribute('href', href);
       }
       const daily = root.querySelector('[data-catalogue-daily]'); if (daily) daily.hidden = effectiveView(v) !== 'novedades';
