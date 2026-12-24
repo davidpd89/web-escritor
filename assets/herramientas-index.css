@@ -55,7 +55,7 @@ html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]
 html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .v1-masthead h1{
   max-width:13ch;min-width:0;margin:.45rem 0 1.35rem;
   color:var(--tools-blue);font-size:clamp(3.35rem,6.1vw,6.5rem);line-height:.91;letter-spacing:-.042em;
-  overflow-wrap:normal;text-wrap:balance;-webkit-text-stroke:.12px rgba(184,134,11,.32)
+  overflow-wrap:break-word;text-wrap:balance;-webkit-text-stroke:.12px rgba(184,134,11,.32)
 }
 html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .v1-masthead__lead{
   max-width:58ch;color:var(--tools-ink);font-size:clamp(1.08rem,1rem + .34vw,1.35rem);line-height:1.48
@@ -81,7 +81,7 @@ html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]
 }
 html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .tool-filters button{
   min-height:46px;padding:.65rem .85rem;border:0;border-radius:0;background:#fff;color:var(--tools-blue-deep);
-  font-size:.78rem;font-weight:650;line-height:1.25;text-align:left
+  font-size:.78rem;font-weight:650;line-height:1.25;text-align:left;overflow-wrap:break-word
 }
 html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .tool-filters button:hover,
 html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .tool-filters button:focus-visible{
@@ -205,7 +205,7 @@ html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]
   html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .tool-finder{
     grid-template-columns:minmax(0,1fr);padding:1.35rem 1.2rem
   }
-  html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .tool-count{grid-column:1;grid-row:auto}
+  html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .tool-count{grid-column:1;grid-row:auto;min-width:0;white-space:normal;overflow-wrap:anywhere}
   html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .tool-filters{grid-column:1;grid-template-columns:repeat(2,minmax(0,1fr))}
   html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .tools-section>.id-cards,
   html.v1[data-editorial-context="herramientas"]:has(main[data-family="tools-hub"]) .tools-section:has(.id-card:nth-child(2):last-child)>.id-cards{
