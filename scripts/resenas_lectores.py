@@ -93,7 +93,10 @@ POLEMICA = [r'pol[eé]mic', r'\bcr[ií]ticas? (negativ|dur)', r'\bdetractor', r'
 MOLDE = [r'^la ambientaci[oó]n (es|constituye) uno de los (grandes|principales) atractivos',
          r'^los personajes aportan', r'^la (escritura|prosa) de [^.]{1,60}? (destaca|combina)',
          r'\bes una elecci[oó]n especialmente acertada para', r'\bresulta especialmente atractiv[oa] para',
-         r'\bconstituye una lectura especialmente atractiva para']
+         r'\bconstituye una lectura especialmente atractiva para',
+         r'\buno de los (?:grandes|mayores) (?:atractivos|aciertos)\b']
+# 25/12 (t23): «especialmente» sale 32 veces en los 80 párrafos de 15 de las 16 reseñas guardadas.
+MAX_ESPECIALMENTE = 2
 
 
 def cargar_config(ruta=CONFIG):
@@ -750,6 +753,9 @@ def contrato(parrafos, libro, opiniones, cfg):
     molde = sorted({m.group(0) for p in parrafos for pat in MOLDE for m in [re.search(pat, p.strip(), re.I)] if m})
     if molde:
         fallos.append('apertura de plantilla (estructura propia de este libro): ' + ', '.join(molde))
+    muletilla = len(re.findall(r'\bespecialmente\b', texto, re.I))
+    if muletilla > MAX_ESPECIALMENTE:
+        fallos.append(f'«especialmente» {muletilla} veces (máximo {MAX_ESPECIALMENTE}): varía la fórmula o quítala')
     posible = piloto._buscar(piloto.SPOILER, texto)
     if posible:
         avisos.append('posible destripe, revisar: ' + ', '.join(posible))

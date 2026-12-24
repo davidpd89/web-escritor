@@ -228,6 +228,15 @@ BAD_SOURCE = re.compile(r'chatgpt\.com|openai\.com|amazon\.|bing\.com/search|goo
 SHOP_QUESTION = re.compile(r'compr|amazon|precio|descarg|pdf|gratis', re.I)
 
 
+# 25/12 (t23): unos 160 textos de autor hablan de la web o de sus fichas («en el catálogo español», «según las fichas de
+# autor», «catálogo facilitado»): describen el proceso, no al autor. «Su catálogo» (el del sello) sí es contenido.
+SOBRE_LA_WEB = re.compile(
+    r'\ben el cat[aá]logo (?:español|bibliográfico|de referencia|disponible|de la web)|'
+    r'\bcat[aá]logo (?:facilitado|verificado|consultado|disponible en la web)|\ben (?:esta|su) ficha\b|\bde esta ficha\b|'
+    r'\bseg[uú]n las? fichas?\b|\bfichas? (?:consultadas?|bibliográficas?|de autor|editoriales?)\b|\ben las fichas\b|'
+    r'\ben (?:la|esta) web (?:constan|figuran|se)|\brecogid[oa]s? en (?:la|esta) web\b|\bcatalogad[oa]s? en (?:la|esta) web\b', re.I)
+
+
 def _text_errors(label, text, minimum, maximum):
     errors = []
     n = words(text)
@@ -241,6 +250,8 @@ def _text_errors(label, text, minimum, maximum):
         errors.append(f'{label}: habla de las fuentes o de datos ausentes')
     if rt.AI_TELLS.search(text):
         errors.append(f'{label}: muletilla («{rt.AI_TELLS.search(text).group(0)}»)')
+    if web := SOBRE_LA_WEB.search(text):
+        errors.append(f'{label}: habla de la web o de sus fichas («{web.group(0)}»): describe al autor, no el catálogo de la web')
     return errors
 
 
