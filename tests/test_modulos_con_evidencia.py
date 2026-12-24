@@ -21,7 +21,7 @@ spec.loader.exec_module(builder)
 seo = builder.seo_grupos
 ev = builder.reading_evidence
 
-TABLAS = ('OWN_TEXTS', 'RETIRADOS', 'AUTHOR_TEXTS', 'PUBLISHER_TEXTS', 'GENRE_INTROS', 'GENRE_PICKS')
+TABLAS = ('OWN_TEXTS', 'RETIRADOS', 'AUTHOR_TEXTS', 'PUBLISHER_TEXTS')
 
 
 def ids_del_grupo(grupo, n, desde=0):

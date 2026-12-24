@@ -9,7 +9,7 @@ const origin = process.env.QA_ORIGIN || "https://davidportodiaz.com";
 const out = process.env.QA_OUT || "qa-artifacts/toques";
 await fs.mkdir(out, { recursive: true });
 const base = JSON.parse(await fs.readFile(process.env.QA_FICHAS_JSON, "utf8"));
-const urls = [...base.fichas, "/recomendaciones/autores/luis-martin-rebollo/", "/recomendaciones/generos/fantasia/", "/recomendaciones/novedades-de-la-semana/"];
+const urls = [...base.fichas, "/recomendaciones/autores/luis-martin-rebollo/", "/recomendaciones/categorias/novela/fantasia/", "/recomendaciones/novedades-de-la-semana/"];
 const vps = [
   { nombre: "movil", viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true },
   { nombre: "escritorio", viewport: { width: 1280, height: 800 } },

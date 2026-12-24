@@ -37,6 +37,7 @@ from rutas_publicas import CON_EXTENSION  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 PLAN = ROOT / 'config' / 'workers-reparto.json'
+RETIRADOS = ROOT / 'config' / 'generos-retirados.json'
 API = 'https://api.cloudflare.com/client/v4'
 WRANGLER = 'wrangler@4.169.0'
 MAX_BYTES_FICHERO = 25 * 1024 * 1024  # límite de Workers Static Assets por fichero
@@ -54,7 +55,7 @@ NO_SUBIR = {'_headers', '_redirects', '_worker.js', '.assetsignore'}  # wrangler
 # Probado con wrangler dev el 07/12 (matriz en docs/workers-cupo-protocolo.md). tests/test_reparto_workers.py falla si
 # un wrangler.jsonc vuelve a llevar `main`.
 MAX_REGLAS_ESTATICAS = 2000  # límite de `_redirects` de Workers Static Assets
-CABECERA_REDIRECTS = '# Generado por scripts/reparto_workers.py: canonicas /x (rutas_publicas) y /x.html -> /x 301.\n'
+CABECERA_REDIRECTS = '# Generado por scripts/reparto_workers.py: canonicas /x (rutas_publicas), /x.html -> /x 301 y generos retirados.\n'
 
 
 def reglas_redirects(rels, todos):
@@ -77,6 +78,38 @@ def reglas_redirects(rels, todos):
         else:
             reglas.append(f'/{x}.html /{x} 301')
     return reglas
+
+
+def reglas_generos(todos, retirados=None):
+    """301 de las páginas de género retiradas (config/generos-retirados.json) a la página de su categoría de Amazon.
+
+    El destino se comprueba contra lo que se publica en este despliegue: si la categoría ya no tiene página, a la de su
+    tipo de libro; si tampoco, al catálogo (nunca un 301 a un 404). Su RSS va al de novedades y cualquier otra URL
+    bajo /generos/ (una regla comodín, al final), al índice de categorías. Los destinos viven en el núcleo, así que las
+    reglas solo van en él."""
+    if retirados is None:
+        retirados = json.loads(RETIRADOS.read_text(encoding='utf-8'))['generos']
+    todos = set(todos)
+    if 'recomendaciones/index.html' not in todos:
+        return []
+
+    def destino(ruta):
+        partes = [p for p in ruta.split('/') if p]
+        while partes:
+            d = 'recomendaciones/categorias/' + '/'.join(partes) + '/'
+            if d + 'index.html' in todos:
+                return '/' + d
+            partes.pop()
+        return '/recomendaciones/'
+
+    reglas = []
+    for slug, ruta in sorted(retirados.items()):
+        base = f'/recomendaciones/generos/{slug}'
+        reglas += [f'{base}/ {destino(ruta)} 301', f'{base} {destino(ruta)} 301']
+        if 'recomendaciones/novedades.xml' in todos:
+            reglas.append(f'{base}/feed.xml /recomendaciones/novedades.xml 301')
+    indice = '/recomendaciones/categorias/' if 'recomendaciones/categorias/index.html' in todos else '/recomendaciones/'
+    return reglas + [f'/recomendaciones/generos {indice} 301', f'/recomendaciones/generos/* {indice} 301']
 
 
 def leer_plan(path=PLAN):
@@ -289,7 +322,7 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
         if cabeceras.strip():
             destino.mkdir(parents=True, exist_ok=True)
             (destino / '_headers').write_text(cabeceras.lstrip('\n'), encoding='utf-8')
-        reglas = reglas_redirects(rels, todos)
+        reglas = reglas_redirects(rels, todos) + (reglas_generos(todos) if w == plan['nucleo'] else [])
         if len(reglas) > MAX_REGLAS_ESTATICAS:
             return asignacion, [f'{w}: {len(reglas)} reglas en _redirects (máximo {MAX_REGLAS_ESTATICAS})'], avisos
         (destino / '_redirects').write_text(CABECERA_REDIRECTS + ''.join(r + '\n' for r in reglas), encoding='utf-8')

@@ -62,9 +62,9 @@ try {
     return info;
   }
 
-  await page.goto(base + '/recomendaciones/generos/', { waitUntil: 'load' });
-  const genres = await page.$$eval('a[href^="/recomendaciones/generos/"]', (as) => [...new Set(as.map((a) => a.getAttribute('href')).filter((h) => /^\/recomendaciones\/generos\/[a-z0-9-]+\/$/.test(h)))]);
-  const urls = ['/recomendaciones/generos/', ...genres, '/recomendaciones/novedades-de-la-semana/', '/recomendaciones/magia-con-coste/', '/recomendaciones/portal-fantasy-espanol/',
+  await page.goto(base + '/recomendaciones/categorias/', { waitUntil: 'load' });
+  const genres = await page.$$eval('a[href^="/recomendaciones/categorias/"]', (as) => [...new Set(as.map((a) => a.getAttribute('href')).filter((h) => /^\/recomendaciones\/categorias\/(?:[a-z0-9-]+\/){1,2}$/.test(h)))]);
+  const urls = ['/recomendaciones/categorias/', ...genres, '/recomendaciones/novedades-de-la-semana/', '/recomendaciones/magia-con-coste/', '/recomendaciones/portal-fantasy-espanol/',
     ...CATALOGUE_PAGES.map((n) => `/recomendaciones/pagina/${n}/`), '/premios', '/atlas-literario/'];
   let n = 0;
   for (const u of urls) {

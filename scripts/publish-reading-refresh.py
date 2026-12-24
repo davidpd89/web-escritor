@@ -23,7 +23,7 @@ EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/r
          # normalize-reading-authors.RETIREMENTS: fichas de autor retiradas al unificar grafías (run 50567045622, 20/12).
          'data/reading-author-retirements.json',
          'data/content-registry.json', 'recomendaciones/index.html', 'recomendaciones/autores/index.html',
-         'recomendaciones/editoriales/index.html', 'recomendaciones/generos/index.html', 'recomendaciones/novedades-de-la-semana/index.html', 'recomendaciones/kindle/index.html', 'recomendaciones/audiolibros/index.html','recomendaciones/novedades.xml', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/bot-books.json', 'recomendaciones/llms.txt', 'mapa-del-sitio/index.html',
+         'recomendaciones/editoriales/index.html', 'recomendaciones/novedades-de-la-semana/index.html', 'recomendaciones/kindle/index.html', 'recomendaciones/audiolibros/index.html','recomendaciones/novedades.xml', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/bot-books.json', 'recomendaciones/llms.txt', 'mapa-del-sitio/index.html',
          'sitemap.xml', 'editoriales-sitemap.xml', 'editoriales/index.html', 'editoriales/editoriales-data.json', 'metodologia-editorial/index.html',
          # Cifras de la web (nº de libros, autores…): build-human-site-stats.py las deriva del catálogo y las inyecta
          # en autor.html; cualquier PR que cambie el catálogo cambia estas cifras al regenerarse (#1980).
@@ -33,9 +33,8 @@ EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/r
 def allowed_path(path):
     return path in EXACT or bool(re.fullmatch(
         r'(?:data/reading-catalogue/(?:meta|libro-categorias|libros/[0-9]{2})\.json|'
-        r'recomendaciones/(?:libros|autores|editoriales|generos|sagas|parecidos)/[a-z0-9-]+/index\.html|'
+        r'recomendaciones/(?:libros|autores|editoriales|sagas|parecidos)/[a-z0-9-]+/index\.html|'
         r'recomendaciones/(?:autores/|editoriales/|(?:autores|editoriales)/[a-z0-9-]+/)?pagina/[0-9]+/index\.html|'
-        r'recomendaciones/generos/[a-z0-9-]+/feed\.xml|'
         r'recomendaciones/categorias/(?:[a-z0-9-]+/){0,2}index\.html|'
         r'recomendaciones/llms/[a-z0-9-]+\.txt|'
         r'recomendaciones/bot-books/[0-9]{2}\.json|'  # trozos del índice de bots (scripts/build-bot-index.py)

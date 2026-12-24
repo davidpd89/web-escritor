@@ -58,7 +58,7 @@
         ['[data-panel-section="precio"]', 'Precio', 'Pon cuánto quieres gastar como máximo (o como mínimo) y la lista se ajusta sola.'],
         ['[data-catalogue-views]', 'Próximamente, Kindle y audiolibros', 'Activa «Incluir próximamente» para ver también los libros que aún no han salido. Kindle y Audiolibros abren las páginas de cada formato.'],
         ['[data-catalogue-count]', 'Resultados', 'Cuántos libros quedan con tus filtros. Copia la dirección de la página y quien la abra verá la misma búsqueda.'],
-        ['nav.section-context', 'Otras formas de explorar', 'Si no sabes qué buscar, entra por géneros, autores, editoriales o por el lugar donde ocurre la historia.'],
+        ['nav.section-context', 'Otras formas de explorar', 'Si no sabes qué buscar, entra por autores, editoriales o por el lugar donde ocurre la historia.'],
       ],
     },
     {
@@ -70,29 +70,6 @@
         ['.catalogue-buy-link', 'Dónde comprarlo', 'Te lleva a la tienda. Si lo compras, esta web gana una pequeña comisión y a ti te cuesta lo mismo.'],
         ['.catalogue-synopsis', 'Sinopsis', 'De qué va, contado por la editorial. Léela para saber si es para ti.'],
         ['#related-books', 'Libros parecidos', '¿Te ha gustado? Aquí tienes otros libros parecidos, y en cada uno te decimos en qué se parecen.'],
-      ],
-    },
-    {
-      id: 'generos',
-      ruta: /^\/recomendaciones\/generos\/?$/,
-      pasos: [
-        ['header.catalogue-author-hero', 'Libros por género', 'Si te gusta un tipo de libro, empieza aquí: cada género tiene sus novedades y lo que va a salir.'],
-        ['section[aria-labelledby="genres-list"]', 'Elige un género', 'Toca un género para ver sus libros. Debajo ves cuántos hay y cuántos salen pronto.'],
-        ['.catalogue-end', '¿Prefieres filtrar?', 'En el buscador puedes mezclar género, formato y precio para afinar más.'],
-      ],
-    },
-    {
-      id: 'genero',
-      ruta: /^\/recomendaciones\/generos\/[^/]+\/?$/,
-      pasos: [
-        // Desde el 21/12 la página de cada género es el catálogo con el género ya marcado y lo editorial debajo.
-        ['[data-filter="q"]', 'Busca en este género', 'Escribe un título o un autor: la lista ya está filtrada por este género.'],
-        ['#catalogue-refine', 'Afina la búsqueda', 'El género ya está marcado. Añade formato, precio u otro género y se suman.'],
-        ['[data-catalogue-refine-toggle]', 'Filtros', 'Toca aquí para añadir formato, precio u otro género al que ya está marcado.'],
-        ['[data-catalogue-count]', 'Resultados', 'Cuántos libros del género quedan con tus filtros, de lo más nuevo a lo más antiguo.'],
-        ['section[aria-labelledby="genre-start"]', 'Por dónde empezar', 'Si el género es nuevo para ti, empieza por uno de estos.'],
-        ['section[aria-labelledby="genre-upcoming"]', 'Próximos lanzamientos', 'Lo que sale pronto, empezando por lo más cercano. Útil para reservar.'],
-        ['section[aria-labelledby="genre-faq"]', 'Preguntas frecuentes', 'Dudas típicas sobre el género, resueltas en una línea.'],
       ],
     },
     {

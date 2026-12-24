@@ -3,13 +3,11 @@
 Contrato:
 - página propia solo con `minimo_libros` libros publicados y `minimo_autores` autores (config/categorias-amazon-seo.json);
   con menos, ni página, ni entrada en el registro, ni URL en el sitemap (la que bajó del mínimo sale noindex);
-- sin URL nueva si ya hay un género propio con la misma intención (por equivalencia explícita o por el mismo nombre,
-  salvo en los tipos de `sin_equivalencia_por_nombre`): se enlaza a /recomendaciones/generos/<slug>/;
 - las categorías de `excluir` (Universitarios, Sociedad…) no tienen página aunque pasen el mínimo;
 - JSON-LD con CollectionPage, ItemList (la misma lista que el HTML, en el mismo orden) y BreadcrumbList; sin FAQPage;
 - title de 75 caracteres o menos (si no, render_detail_page lo recorta con un hash) y la intro con la cifra real.
 Libros sintéticos: se copia la forma de una ficha publicada y se cambian título, ISBN, autoría y fecha; las rutas de
-Amazon y los géneros con página se sustituyen por unos de prueba.
+Amazon se sustituyen por unas de prueba.
 """
 import copy
 import importlib.util
@@ -78,13 +76,9 @@ class PaginasCategoriaAmazonTest(unittest.TestCase):
         cls.books = books
         cls.routes = {'names': {'grande': GRANDES, 'tipo': sorted(TIPOS.items()), 'gen': sorted(('sub-' + t, 'Sub ' + n) for t, n in TIPOS.items()), 'sub': []},
                       'values': values, 'routes': [], 'books': {b['id']: [index[b.pop('_ruta')]] for b in books}, 'order': {}}
-        # Géneros propios con página: «Fantasía» (mismo nombre), «Novela histórica» (equivalencia explícita) y «Terror».
-        cls.hubs = [({'id': s, 'slug': s, 'nombre': nm, 'tipo': 'genero'}, []) for s, nm in
-                    (('fantasia', 'Fantasía'), (CFG['equivalentes']['novela/historica'], 'Novela histórica'), ('terror', 'Terror'))]
 
     def setUp(self):
-        patches = [mock.patch.object(builder, 'amazon_routes', lambda: self.routes),
-                   mock.patch.object(builder, 'genre_hubs', lambda data, books: self.hubs)]
+        patches = [mock.patch.object(builder, 'amazon_routes', lambda: self.routes)]
         for p in patches:
             p.start()
             self.addCleanup(p.stop)
@@ -98,25 +92,20 @@ class PaginasCategoriaAmazonTest(unittest.TestCase):
 
     def test_threshold_of_books_and_authors(self):
         nodes = self.tree()
-        # «comic-y-manga» tiene equivalencia explícita con un género que aquí no tiene página: entonces sí la tiene.
-        self.assertEqual({c['key'] for c in self.pages()}, {'novela', 'novela/gen-grande', 'comic-y-manga', 'comic-y-manga/terror', 'estudio-y-trabajo'})
+        self.assertEqual({c['key'] for c in self.pages()}, {'novela', 'novela/gen-grande', 'novela/fantasia', 'novela/historica', 'comic-y-manga', 'comic-y-manga/terror', 'estudio-y-trabajo'})
         self.assertTrue(nodes['novela/gen-grande']['page'])
         self.assertEqual(nodes['novela/gen-grande']['link'], '/recomendaciones/categorias/novela/gen-grande/')
         self.assertFalse(nodes['novela/gen-corto']['page'])  # MIN - 1 libros
         self.assertFalse(nodes['novela/gen-pocos-autores']['page'])  # MIN libros, pocos autores
         self.assertEqual(nodes['novela/gen-corto']['link'], '/recomendaciones/#grande=novela&tipo=gen-corto')
 
-    def test_existing_genre_page_is_linked_not_duplicated(self):
+    def test_every_category_over_the_threshold_has_its_own_page(self):
+        """Sin páginas de género propias (24/12), la categoría que antes enlazaba a la del género tiene la suya."""
         nodes = self.tree()
-        self.assertFalse(nodes['novela/fantasia']['page'])  # mismo nombre que un género con página
-        self.assertEqual(nodes['novela/fantasia']['link'], '/recomendaciones/generos/fantasia/')
-        self.assertFalse(nodes['novela/historica']['page'])  # equivalencia explícita
-        self.assertEqual(nodes['novela/historica']['link'], builder.genre_url(self.hubs[1][0]))
-        self.assertEqual(nodes['novela/historica']['title'], 'Libros de novela histórica')
-        self.assertTrue(nodes['comic-y-manga/terror']['page'])  # «cómics de terror» no es «libros de terror»
+        self.assertEqual(nodes['novela/fantasia']['link'], '/recomendaciones/categorias/novela/fantasia/')
+        self.assertEqual(nodes['novela/historica']['title'], CFG['titulos']['novela/historica'])
         self.assertFalse(nodes['estudio-y-trabajo/universitarios']['page'])  # excluida aunque pase el mínimo
-        urls = {c['link'] for c in self.pages()}
-        self.assertFalse([u for u in urls if '/fantasia/' in u or '/historica/' in u or '/universitarios/' in u])
+        self.assertFalse([n['link'] for n in nodes.values() if '/generos/' in n['link']])
 
     def json_ld(self, html):
         return [n for g in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
@@ -174,10 +163,8 @@ class PaginasCategoriaAmazonTest(unittest.TestCase):
 
     def test_config_contract(self):
         slug = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
-        for key in CFG['excluir'] + list(CFG['equivalentes']) + list(CFG['titulos']):
+        for key in CFG['excluir'] + list(CFG['titulos']):
             self.assertTrue(all(slug.fullmatch(part) for part in key.split('/')) and key.count('/') <= 1, key)
-        for target in CFG['equivalentes'].values():
-            self.assertTrue(slug.fullmatch(target), target)
         for title in CFG['titulos'].values():
             self.assertLessEqual(len(title + ': novedades y próximos'), 75, title)
 

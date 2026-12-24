@@ -11,7 +11,7 @@ import { catalogoListo, casillaAplicada } from './lib/catalogo-listo.mjs';
 const ORIGIN = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
 const CHANNEL = process.env.QA_BROWSER_CHANNEL || undefined;
 const ONLY = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
-const PAGES = ['/recomendaciones/', '/recomendaciones/kindle/', '/recomendaciones/audiolibros/', '/recomendaciones/generos/fantasia/'];
+const PAGES = ['/recomendaciones/', '/recomendaciones/kindle/', '/recomendaciones/audiolibros/'];
 let fails = 0;
 const ok = (cond, msg, extra = '') => { if (!cond) fails++; console.log((cond ? '  OK  ' : '  MAL ') + msg + (extra ? '  ' + extra : '')); };
 const num = t => Number(String(t || '').replace(/[^\d]/g, '')) || 0;
@@ -191,7 +191,7 @@ for (const mobile of [false, true]) {
         if (await view.count() && await view.isVisible()) { await tap(page, view); await ready(page); }
       }
       const c = await snap(page);
-      ok(c.count === base0 && !c.checked && !/kindle|audiolibros|generos/.test(new URL(page.url()).pathname), 'Eliminar filtros vuelve al catálogo entero', `${c.count} [${c.checked}] ${new URL(page.url()).pathname}`);
+      ok(c.count === base0 && !c.checked && !/kindle|audiolibros/.test(new URL(page.url()).pathname), 'Eliminar filtros vuelve al catálogo entero', `${c.count} [${c.checked}] ${new URL(page.url()).pathname}`);
       ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
       await browser.close();
     }
@@ -217,33 +217,25 @@ for (const mobile of [false, true]) {
   }
 
   if (!ONLY || ONLY === 'generos') {
-    // 3b) Página de género = catálogo con ese género marcado: marcar solo ese género en el catálogo lleva a su URL con
-    // el mismo recuento; lo editorial solo se ve en su ruta; desmarcarlo vuelve al catálogo entero.
-    // Recorrido acotado por perfil (24/12): los 10 recorridos (5 géneros × 2 perfiles, ~2 min cada uno con 26.000
-    // libros) pasaban de los 1200 s del paso (run 51530701606, 9 de 10 en OK). Cada perfil hace un género grande, uno
-    // mediano o pequeño y, entre los dos, salen los cinco: grande (fantasia, misterio-y-thriller), mediano
-    // (ciencia-ficcion), pequeño (terror) y subgénero (romantasy). Las comprobaciones de cada recorrido son las mismas.
-    const muestra = mobile ? ['misterio-y-thriller', 'romantasy'] : ['fantasia', 'ciencia-ficcion', 'terror'];
-    for (const g of muestra) {
-      let { browser, page } = await open(mobile, `/recomendaciones/generos/${g}/`);
+    // 3b) Las páginas de género propias se retiraron (24/12). Lo que queda de ellas tiene que servir: el enlace antiguo
+    // #genero=… sigue filtrando sin salir del catálogo, y la página de su categoría lleva al catálogo con ella marcada.
+    const muestra = mobile ? [['misterio-y-thriller', 'misterio-y-thriller'], ['romantasy', 'fantasia']]
+      : [['fantasia', 'fantasia'], ['ciencia-ficcion', 'ciencia-ficcion'], ['terror', 'terror']];
+    for (const [g, tipo] of muestra) {
+      let { browser, page } = await open(mobile, `/recomendaciones/#genero=${g}`);
       await ready(page); const a = await snap(page);
-      const extra = () => page.evaluate(() => { const e = document.querySelector('[data-route-extra]'); return e ? !e.hidden : null; });
-      console.log(`\n${tagv} Género ${g}: página ${a.count} (${a.path})`);
-      ok(a.checked === 'genero=' + g, `${g}: la página llega con el género marcado`, a.checked);
-      ok(await extra() === true, `${g}: lo editorial se ve en su página`);
-      await box(page, mobile, 'formato', 'ebook'); const k = await snap(page);
-      ok(k.path === `/recomendaciones/generos/${g}/` && /formato=ebook/.test(k.hash), `${g}+Kindle: sigue en la página del género`, k.path + k.hash);
-      await reloadSame(page, `${g}+Kindle`);
-      await box(page, mobile, 'formato', 'ebook'); await box(page, mobile, 'genero', g); const c = await snap(page);
-      ok(c.path === '/recomendaciones/' && !c.checked, `${g}: desmarcar el género vuelve al catálogo`, `${c.path} [${c.checked}]`);
-      ok(await extra() !== true, `${g}: lo editorial no se ve fuera de su ruta`);
+      console.log(`\n${tagv} Enlace antiguo #genero=${g}: ${a.count} (${a.path})`);
+      ok(a.count > 0 && a.checked === 'genero=' + g && a.path === '/recomendaciones/', `${g}: el enlace antiguo filtra en el catálogo`, `${a.path} ${a.count} [${a.checked}]`);
+      await reloadSame(page, `#genero=${g}`);
       ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
       await browser.close();
-      // El «Género» antiguo ya no tiene casilla en el catálogo: el mismo filtro llega por la URL compartida.
-      ({ browser, page } = await open(mobile, `/recomendaciones/#genero=${g}`));
+      ({ browser, page } = await open(mobile, `/recomendaciones/categorias/novela/${tipo}/`));
+      const link = page.locator('.genre-actions a[href^="/recomendaciones/#"]').first();
+      const total = Number(((await link.textContent()) || '').replace(/\D/g, ''));
+      await tap(page, link); await page.waitForURL(u => u.pathname === '/recomendaciones/');
       await ready(page); const b = await snap(page);
-      ok(b.count === a.count && b.checked === 'genero=' + g, `${g}: el catálogo con ese género da el mismo recuento que su página`, `${b.path} ${b.count} / ${a.count} [${b.checked}]`);
-      ok(b.ids === a.ids, `${g}: mismas primeras tarjetas por los dos caminos`);
+      ok(b.checked.includes('tipo=' + tipo) && b.count > 0 && b.count <= total, `${tipo}: su página lleva al catálogo con la categoría marcada`, `${b.path} ${b.count} de ${total} [${b.checked}]`);
+      ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
       await browser.close();
     }
   }

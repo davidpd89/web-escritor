@@ -1,0 +1,121 @@
+"""Las páginas de género propias (/recomendaciones/generos/) se retiraron el 24/12/2026 y no pueden volver por descuido.
+
+- Cada URL antigua (con y sin barra final, y su RSS) redirige con un 301 a una página que se publica; nunca a un 404 ni
+  a otra redirección.
+- Si una categoría se queda sin página, el destino sube a su tipo de libro y, si tampoco, al catálogo.
+- Las reglas solo van en el Worker del núcleo, que es quien atiende /recomendaciones/generos/.
+- Nada de lo que se genera o se escribe a mano enlaza ya a esas URL.
+- Los libros de una página de categoría salen una sola vez en ella (antes lo vigilaba la de género)."""
+import importlib.util
+import json
+import re
+import subprocess
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
+import reparto_workers as rw  # noqa: E402
+
+spec = importlib.util.spec_from_file_location('catalogue_builder_retirados', ROOT / 'scripts/build-reading-catalogue.py')
+builder = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(builder)
+
+RETIRADOS = json.loads((ROOT / 'config/generos-retirados.json').read_text(encoding='utf-8'))['generos']
+BASE = '/recomendaciones/generos/'
+
+
+def tabla(reglas):
+    return {origen: destino for origen, destino, codigo in (r.split() for r in reglas) if codigo == '301'}
+
+
+class RedireccionesTest(unittest.TestCase):
+    def todos(self, *categorias):
+        return ['recomendaciones/index.html', 'recomendaciones/novedades.xml', 'recomendaciones/categorias/index.html',
+                *(f'recomendaciones/categorias/{c}/index.html' for c in categorias)]
+
+    def test_each_old_url_goes_to_its_category(self):
+        reglas = rw.reglas_generos(self.todos(*{c for c in RETIRADOS.values() if c}))
+        t = tabla(reglas)
+        for slug, categoria in RETIRADOS.items():
+            destino = f'/recomendaciones/categorias/{categoria}/' if categoria else '/recomendaciones/'
+            self.assertEqual(t[BASE + slug + '/'], destino, slug)
+            self.assertEqual(t[BASE + slug], destino, slug)
+            self.assertEqual(t[BASE + slug + '/feed.xml'], '/recomendaciones/novedades.xml')
+        self.assertEqual(t['/recomendaciones/generos'], '/recomendaciones/categorias/')
+        self.assertEqual(reglas[-1], '/recomendaciones/generos/* /recomendaciones/categorias/ 301')  # el comodín, al final
+        self.assertFalse([d for d in t.values() if d.startswith(BASE)], 'cadena de redirecciones')
+
+    def test_destination_falls_back_to_a_published_page(self):
+        def destino(*categorias):
+            return tabla(rw.reglas_generos(self.todos(*categorias), {'terror': 'novela/terror'}))[BASE + 'terror/']
+        self.assertEqual(destino('novela', 'novela/terror'), '/recomendaciones/categorias/novela/terror/')
+        self.assertEqual(destino('novela'), '/recomendaciones/categorias/novela/')
+        self.assertEqual(destino(), '/recomendaciones/')
+        self.assertEqual(rw.reglas_generos(['index.html']), [])  # una web sin catálogo no lleva reglas
+
+    def test_old_urls_and_destinations_live_in_the_core_worker(self):
+        plan = rw.leer_plan()
+        indice = rw.indice_prefijos(plan)
+        for url in ['recomendaciones/generos/', 'recomendaciones/generos/fantasia/', 'recomendaciones/categorias/novela/fantasia/']:
+            self.assertEqual(rw.worker_de_url(url, indice, plan['nucleo']), plan['nucleo'], url)
+
+
+class CatalogoRealTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+        cls.books = builder.published_books(cls.data)
+        cls.template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
+        cls.pages = builder.category_pages(cls.data, cls.books)
+
+    def test_every_destination_is_a_category_of_the_tree(self):
+        """Un destino mal escrito no se nota (cae al tipo de libro): aquí se compara con el árbol real."""
+        nodes = {n['key'] for t in builder.amazon_categories(self.data, self.books) for n in [t] + t['generos']}
+        self.assertEqual({c for c in RETIRADOS.values() if c} - nodes, set())
+
+    def test_categories_with_a_page_list_each_book_once(self):
+        for c in [p for p in self.pages if p['key'] in set(RETIRADOS.values())]:
+            html = builder.render_category(c, self.data, self.books, self.template)
+            hrefs = re.findall(r'class="catalogue-list-ficha" href="([^"]+)"', html)
+            self.assertTrue(hrefs, c['key'])
+            self.assertEqual(len(hrefs), len(set(hrefs)), c['key'] + ': libro repetido en las listas')
+            self.assertNotIn(BASE, html)
+            self.assertLessEqual(len(re.search(r'<title>(.*?)</title>', html)[1]), 75)
+
+    def test_titles_of_the_pages_are_unique(self):
+        titles = [c['title'] for c in self.pages]
+        self.assertEqual(sorted({t for t in titles if titles.count(t) > 1}), [])
+
+
+class SinEnlacesTest(unittest.TestCase):
+    def test_nothing_links_to_the_retired_pages(self):
+        """HTML versionado, menús, registro y generador. Quedan fuera los informes y quien trata la URL antigua como tal."""
+        salida = subprocess.run(['git', 'grep', '-l', '-E', r'recomendaciones/generos|reading-(genre-|index-generos)', '--', '*.html', '*.json', '*.tmpl', '*.txt', 'assets/*.js',
+                                 'qa/*.mjs', ':!.ci', ':!config/generos-retirados.json', ':!config/categorias-amazon-seo.json', ':!assets/404-redirect.js',
+                                 ':!tests/*', ':!data/reading-*'], cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
+        self.assertIn(salida.returncode, (0, 1), salida.stderr)
+        self.assertEqual(salida.stdout.split(), [])
+
+
+class FechasTest(unittest.TestCase):
+    def test_month_or_year_only_release_is_not_counted_as_published(self):
+        self.assertFalse(builder.is_released({'fecha_publicacion_parcial': '2027-03'}, '2026-11-28'))
+        self.assertFalse(builder.is_released({'anio_publicacion': 2027}, '2026-11-28'))
+        self.assertTrue(builder.is_released({'fecha_publicacion_parcial': '2026-10'}, '2026-11-28'))
+        self.assertTrue(builder.is_released({'fecha_publicacion': '2026-11-28'}, '2026-11-28'))
+        self.assertFalse(builder.is_released({}, '2026-11-28'))
+
+    def test_page_date_follows_release_and_end_of_novelty(self):
+        books = [{'fecha_actualizacion': '2026-11-01', 'fecha_publicacion': '2026-11-20'},
+                 {'fecha_actualizacion': '2026-11-01', 'fecha_publicacion': '2026-10-01'},
+                 {'fecha_actualizacion': '2026-11-01', 'fecha_publicacion': '2027-01-10'}]
+        self.assertEqual(builder.genre_modified(books, '2026-11-25'), '2026-11-20')  # salida del primero
+        self.assertEqual(builder.genre_modified(books, '2026-12-25'), '2026-12-21')  # deja de ser novedad
+        self.assertEqual(builder.genre_modified(books, '2026-10-15'), '2026-11-01')  # solo la ficha
+
+
+if __name__ == '__main__':
+    unittest.main()

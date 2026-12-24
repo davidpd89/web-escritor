@@ -103,8 +103,6 @@ try {
       const fuera = cards.filter(vs => !vs.some(x => marcadas.includes(x)));
       if (fuera.length) bug('casilla-sin-filtrar', `${donde}: con «${marcadas}» marcadas hay ${fuera.length} tarjetas de otro género`);
       const hash = new URLSearchParams(location_hash(await page.url())).getAll(FACETA);
-      // Un género con página propia (/recomendaciones/generos/<id>/) va en la ruta, no en el hash.
-      hash.push(...await page.evaluate(f => { try { const r = JSON.parse(document.querySelector('[data-reading-catalogue]')?.dataset.catalogueFormatRoutes || '{}'); return Object.keys(r).filter(k => k.startsWith(f + ':') && r[k].url === location.pathname).map(k => k.slice(f.length + 1)); } catch { return []; } }, FACETA));
       if (marcadas.some(m => !hash.includes(m))) bug('casilla-sin-url', `${donde}: casilla marcada que no consta en la URL (${hash})`);
     }
     return { marcadas, n, visibles: cards.length };
