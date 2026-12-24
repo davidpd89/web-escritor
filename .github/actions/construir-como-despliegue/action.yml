@@ -1,7 +1,7 @@
 name: Construir como el despliegue
 description: >
   Reproduce exactamente la construcción de deploy-pages.yml: dependencias Python, generados materializados,
-  Node con el lockfile (Pagefind) y la cadena entera rehecha con CATALOGO_HOY. Cualquier job que compare
+  Node con el lockfile (Pagefind) y lo generado del día pedido (CATALOGO_HOY). Cualquier job que compare
   producción con el árbol fuente debe usar esta acción con el mismo día que el despliegue; si no, compara
   contra un árbol distinto del publicado (deriva falsa en /recomendaciones/ desde R4-4).
 inputs:
@@ -22,8 +22,6 @@ runs:
     - name: Dependencias Python
       shell: bash
       run: "python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt"
-    - name: Materializar generados
-      uses: ./.github/actions/materializar
     # Pagefind (último eslabón) va con `npx --no-install pagefind`: Node y el node_modules del lockfile.
     - name: Set up Node
       uses: actions/setup-node@v5
@@ -32,8 +30,19 @@ runs:
     - name: Instalar Pagefind (lockfile)
       shell: bash
       run: npm ci --ignore-scripts --no-audit --no-fund
-    - name: Rehacer lo generado con el día
+    # El día se fija ANTES de materializar: entra en la huella de la caché, así que un acierto ya es lo generado con
+    # ese día y esas fuentes. Hasta el 24/12 se fijaba después y la cadena se rehacía siempre, también con acierto:
+    # 9-10 min por despliegue para escribir lo mismo.
+    - name: Fijar el día
+      shell: bash
+      env:
+        HOY: ${{ inputs.hoy }}
+      run: echo "CATALOGO_HOY=$HOY" >> "$GITHUB_ENV"
+    - name: Materializar generados
+      uses: ./.github/actions/materializar
+    # Segundos si la marca restaurada coincide con la huella de este árbol y este día; si no, construye aquí.
+    - name: Asegurar lo generado con el día
       shell: bash
       env:
         CATALOGO_HOY: ${{ inputs.hoy }}
-      run: python scripts/materializar_generados.py --solo-construir
+      run: python scripts/materializar_generados.py --asegurar
