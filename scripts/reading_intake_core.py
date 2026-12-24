@@ -763,12 +763,19 @@ def _apellidos_gritados(name: str) -> str:
 
 
 def display_author(value: str) -> str:
-    """Firma de autor como se muestra: `clean_author` más las formas rotas de arriba. Idempotente."""
+    """Firma de autor como se muestra: `clean_author` más las tres formas rotas de arriba. Idempotente."""
     name = _sin_punto_final(clean_author(value))
     if _en_minusculas(name):
         name = _con_mayusculas(name)
-    name = _apellidos_gritados(name)
     return _TILDE_MAYUSCULA_DENTRO.sub(lambda m: m.group(0).lower(), name)
+
+
+def display_author_page(value: str) -> str:
+    """Firma tal como se pinta en fichas y tarjetas: `display_author` y, además, los apellidos gritados en nombre
+    propio. Va aparte porque `display_author` es también la grafía canónica con la que los datos se unen a su ficha
+    de autor (`author_index`, contrato «una persona por autor»): meter ahí esta regla obligaba a reescribir libros y
+    retirar fichas. El constructor pasa libros y fichas por esta misma función, así siguen unidos por el nombre."""
+    return _apellidos_gritados(display_author(value))
 
 
 def display_publisher(value: str) -> str:
