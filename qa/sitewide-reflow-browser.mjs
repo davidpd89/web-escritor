@@ -616,6 +616,9 @@ async function dismissHomeIntro(page) {
   if ((await introEnter.count()) > 0 && (await introEnter.isVisible())) {
     await introEnter.click();
     await intro.waitFor({ state: 'hidden', timeout: 2000 });
+    // El puntero se queda donde estaba «Entrar» y, al irse la intro, puede caer sobre el menú y dejar su panel abierto
+    // por :hover mientras se recorre el foco. Quien va con teclado o en un móvil no tiene puntero ahí.
+    await page.mouse.move(0, 0);
   }
 }
 const FOCUS_JOURNEYS = [
