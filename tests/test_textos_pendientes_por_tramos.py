@@ -28,7 +28,7 @@ class PendientesPorTramos(unittest.TestCase):
         self.pedidos = []
         self.muere_en = None
 
-        def payload(_data, b):
+        def payload(_data, b, **_):
             if b['id'] == self.muere_en:
                 raise KeyboardInterrupt  # el bucle mata al hijo
             self.pedidos.append(b['id'])
