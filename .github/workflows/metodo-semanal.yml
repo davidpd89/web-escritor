@@ -34,8 +34,12 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+      # 24/12 (t16): con --jobs pedía una llamada por run de la semana (miles): el GITHUB_TOKEN tiene 1.000 por hora
+      # y el job se cancelaba a los 20 min (14/12 y 21/12) gastando el cupo de las cargas. Las métricas del método
+      # (puerta roja, relanzados, main en rojo) salen del listado de runs: ~1 llamada por cada 100 runs.
+      # El detalle por job se mide a mano con --dias 1 --jobs (norma del cupo). tests/test_metodo_semanal_cupo.py
       - name: Medir los últimos 7 días
-        run: python scripts/consumo_actions.py --dias 7 --jobs > "$RUNNER_TEMP/metodo.md"
+        run: python scripts/consumo_actions.py --dias 7 > "$RUNNER_TEMP/metodo.md"
       - name: Publicar en la issue de métricas
         run: |
           num=$(gh api --paginate "repos/$GH_REPO/issues?labels=metricas-metodo&state=open" -q '.[].number' | head -1)
