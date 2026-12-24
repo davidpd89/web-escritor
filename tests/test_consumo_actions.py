@@ -134,5 +134,40 @@ class RunsSinFiltros(unittest.TestCase):
             ca.runs_desde(dt.date(2026, 12, 3), api=api, max_paginas=3)
 
 
+class Medidas(unittest.TestCase):
+    """Mediana/p90 de cola y duración por workflow y job, y rojos con la misma firma (24/12)."""
+
+    def job(self, nombre, creado, inicio, fin, conclusion='success', paso=None):
+        steps = [{'name': 'Checkout', 'conclusion': 'success'}]
+        if paso:
+            steps.append({'name': paso, 'conclusion': 'failure'})
+        return {'name': nombre, 'created_at': creado, 'started_at': inicio, 'completed_at': fin,
+                'conclusion': conclusion, 'steps': steps}
+
+    def test_percentil_interpola_y_vacio_es_cero(self):
+        self.assertEqual(ca.percentil([], 90), 0.0)
+        self.assertEqual(ca.percentil([1, 2, 3, 4], 50), 2.5)
+        self.assertAlmostEqual(ca.percentil(list(range(11)), 90), 9.0)
+
+    def test_medidas_por_workflow_y_job(self):
+        runs = [{'id': 1, 'name': 'Gate'}, {'id': 2, 'name': 'Gate'}]
+        jobs = {1: [self.job('tests', '2026-12-24T10:00:00Z', '2026-12-24T10:02:00Z', '2026-12-24T10:12:00Z')],
+                2: [self.job('tests', '2026-12-24T11:00:00Z', '2026-12-24T11:06:00Z', '2026-12-24T11:26:00Z',
+                             'failure', 'pytest')]}
+        f, = ca.medidas_job(runs, jobs)
+        self.assertEqual((f['workflow'], f['job'], f['jobs'], round(f['minutos'])), ('Gate', 'tests', 2, 30))
+        self.assertEqual((f['cola_p50'], f['dur_p50']), (4.0, 15.0))
+        self.assertEqual(f['conclusiones'], {'success': 1, 'failure': 1})
+
+    def test_firma_roja_solo_si_se_repite_mismo_paso(self):
+        runs = [{'id': i, 'name': 'Gate'} for i in (1, 2, 3)]
+        t = ('2026-12-24T10:00:00Z',) * 3
+        jobs = {1: [self.job('tests', *t, 'failure', 'pytest')], 2: [self.job('tests', *t, 'failure', 'pytest')],
+                3: [self.job('tests', *t, 'failure', 'lint')]}
+        self.assertEqual(ca.firmas_rojas(runs, jobs), {('Gate', 'tests', 'pytest'): [1, 2]})
+        self.assertIn('2× Gate / tests / «pytest»', ca.markdown_medidas(ca.medidas_job(runs, jobs),
+                                                                       ca.firmas_rojas(runs, jobs)))
+
+
 if __name__ == '__main__':
     unittest.main()

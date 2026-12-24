@@ -19,11 +19,24 @@ import json
 import os
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gh_listas  # noqa: E402
 
 REPO = os.environ.get('GITHUB_REPOSITORY', 'davidpd89/web-escritor')
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def _acotar(ruta):
+    """--datos/--desde-datos solo dentro del repo o del temporal (Sonar S8707: ruta de argv sin acotar)."""
+    import tempfile
+    from pathlib import Path
+    real = Path(ruta).resolve()
+    for base in (RAIZ, os.environ.get('RUNNER_TEMP'), tempfile.gettempdir()):
+        if base and real.is_relative_to(Path(base).resolve()):
+            return str(real)
+    raise SystemExit(f'consumo_actions: {ruta} fuera del repo y del temporal')
 
 
 def _gh(ruta):
@@ -120,6 +133,65 @@ def resumir(runs, jobs=None, fantasmas=frozenset()):
             for (w, ev), v in sorted(g.items(), key=lambda kv: -(kv[1]['jobs'] or kv[1]['reloj']))]
 
 
+def percentil(valores, q):
+    """Percentil `q` (0-100) por interpolación lineal; 0.0 si no hay valores."""
+    v = sorted(valores)
+    if not v:
+        return 0.0
+    k = (len(v) - 1) * q / 100
+    i = int(k)
+    return v[i] if i + 1 >= len(v) else v[i] + (v[i + 1] - v[i]) * (k - i)
+
+
+def medidas_job(runs, jobs_por_run):
+    """Filas por (workflow, job): ejecuciones, minutos de runner, mediana y p90 de la cola (creado -> empieza) y de la
+    duración (empieza -> acaba), y conclusiones. Es la tabla que pide «tiempos de cola y jobs lentos» (24/12)."""
+    nombre = {r['id']: r.get('name', '?') for r in runs}
+    g = collections.defaultdict(lambda: {'cola': [], 'dur': [], 'concl': collections.Counter()})
+    for rid, jobs in jobs_por_run.items():
+        for j in jobs:
+            e = g[(nombre.get(rid, '?'), j.get('name', '?'))]
+            if j.get('started_at') and j.get('completed_at'):
+                e['cola'].append(minutos(j.get('created_at'), j.get('started_at')))
+                e['dur'].append(minutos(j.get('started_at'), j.get('completed_at')))
+            e['concl'][j.get('conclusion') or j.get('status') or '?'] += 1
+    filas = [{'workflow': w, 'job': n, 'jobs': sum(v['concl'].values()), 'minutos': sum(v['dur']),
+              'cola_p50': percentil(v['cola'], 50), 'cola_p90': percentil(v['cola'], 90),
+              'dur_p50': percentil(v['dur'], 50), 'dur_p90': percentil(v['dur'], 90),
+              'conclusiones': dict(v['concl'])} for (w, n), v in g.items()]
+    return sorted(filas, key=lambda f: -f['minutos'])
+
+
+def firmas_rojas(runs, jobs_por_run, minimo=2):
+    """Rojos que se repiten con la misma firma (workflow, job, primer paso fallido): {firma: [run_id, ...]} con al
+    menos `minimo` runs distintos. El error concreto se mira luego con `gh run view --log-failed`."""
+    nombre = {r['id']: r.get('name', '?') for r in runs}
+    g = collections.defaultdict(set)
+    for rid, jobs in jobs_por_run.items():
+        for j in jobs:
+            if j.get('conclusion') != 'failure':
+                continue
+            paso = next((s.get('name') for s in j.get('steps') or [] if s.get('conclusion') == 'failure'), '(sin paso)')
+            g[(nombre.get(rid, '?'), j.get('name', '?'), paso)].add(rid)
+    return {k: sorted(v) for k, v in sorted(g.items(), key=lambda kv: -len(kv[1])) if len(v) >= minimo}
+
+
+def markdown_medidas(filas, firmas, top=10):
+    fmt = lambda c: ' '.join(f'{k}:{n}' for k, n in sorted(c.items(), key=lambda kv: -kv[1]))  # noqa: E731
+    t = ('\n### Por workflow y job (minutos)\n\n| workflow | job | jobs | min runner | cola p50 | cola p90 | '
+         'dur p50 | dur p90 | conclusiones |\n|---|---|---|---|---|---|---|---|---|\n')
+    for f in filas:
+        t += (f'| {f["workflow"]} | {f["job"]} | {f["jobs"]} | {f["minutos"]:.0f} | {f["cola_p50"]:.1f} | '
+              f'{f["cola_p90"]:.1f} | {f["dur_p50"]:.1f} | {f["dur_p90"]:.1f} | {fmt(f["conclusiones"])} |\n')
+    t += f'\n### Top {top} jobs por minutos de runner\n\n'
+    for i, f in enumerate(filas[:top], 1):
+        t += f'{i}. {f["workflow"]} / {f["job"]}: {f["minutos"]:.0f} min en {f["jobs"]} jobs\n'
+    t += '\n### Rojos repetidos (misma firma: workflow / job / paso)\n\n'
+    for (w, n, paso), ids in firmas.items():
+        t += f'- {len(ids)}× {w} / {n} / «{paso}» (runs {", ".join(map(str, ids[-5:]))})\n'
+    return t + ('- ninguno\n' if not firmas else '')
+
+
 PUERTA = 'Required merge gate'
 CONTRATOS_MAIN = 'Contratos en main tras fusionar'
 
@@ -183,10 +255,27 @@ def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument('--dias', type=int, default=7)
     p.add_argument('--jobs', action='store_true', help='suma minutos por job (una llamada por run)')
+    p.add_argument('--medidas', action='store_true',
+                   help='con --jobs: mediana/p90 de cola y duración por workflow y job, top 10 y rojos repetidos')
+    p.add_argument('--datos', help='guarda runs y jobs recogidos en este JSON (para analizar sin red)')
+    p.add_argument('--desde-datos', help='analiza un JSON guardado con --datos, sin llamar a la API')
     a = p.parse_args(argv)
-    desde = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=a.dias)
-    runs = [r for r in runs_desde(desde) if _fecha(r['created_at']) >= desde]
-    detalle = {r['id']: jobs_de(r['id']) for r in runs if r.get('status') == 'completed'} if a.jobs else {}
+    a.datos = a.datos and _acotar(a.datos)
+    a.desde_datos = a.desde_datos and _acotar(a.desde_datos)
+    if a.desde_datos:
+        with open(a.desde_datos, encoding='utf-8') as fh:
+            d = json.load(fh)
+        runs, detalle, a.jobs = d['runs'], {int(k): v for k, v in d['jobs'].items()}, True
+    else:
+        desde = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=a.dias)
+        runs = [r for r in runs_desde(desde) if _fecha(r['created_at']) >= desde]
+        hechos = [r['id'] for r in runs if r.get('status') == 'completed'] if a.jobs else []
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            detalle = dict(zip(hechos, ex.map(jobs_de, hechos)))
+        if a.datos:
+            with open(a.datos + '.tmp', 'w', encoding='utf-8') as fh:  # atómico: nadie lee un JSON a medias
+                json.dump({'runs': runs, 'jobs': detalle}, fh)
+            os.replace(a.datos + '.tmp', a.datos)
     sin_detalle = [i for i, js in detalle.items() if js is None]
     detalle = {i: js for i, js in detalle.items() if js is not None}
     jobs = {i: sum(minutos(j.get('started_at'), j.get('completed_at')) for j in js) for i, js in detalle.items()}
@@ -200,6 +289,8 @@ def main(argv=None):
             texto = f'> {len(sin_detalle)} runs sin detalle de jobs (API caída o run borrado).\n\n' + texto
         for f in por_job(detalle)[:30]:
             texto += f'| {f["job"]} | {f["jobs"]} | {f["minutos"]:.0f} | {f["cola_media"]:.1f} |\n'
+        if a.medidas:
+            texto += markdown_medidas(medidas_job(runs, detalle), firmas_rojas(runs, detalle))
     print(texto)
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as fh:

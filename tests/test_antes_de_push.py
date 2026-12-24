@@ -37,6 +37,11 @@ class RutasLibres(unittest.TestCase):
         self.assertEqual(self.comprobar('qa/x.py', "ap.add_argument('--json')\nos.path.basename(a.json)\n"), [])
         self.assertEqual(self.comprobar('qa/x.py', "ap.add_argument('--out')  # sonar-ok: temporal\n"), [])
 
+    def test_opcion_de_datos_de_entrada_sin_acotar_falla(self):
+        # 24/12: --datos/--desde-datos de consumo_actions.py pasaron la puerta y Sonar tumbó #2848.
+        self.assertEqual(self.comprobar('scripts/x.py', "ap.add_argument('--desde-datos')\nopen(a.desde_datos)\n"),
+                         ['scripts/x.py'])
+
     def test_sin_opcion_de_ruta_pasa(self):
         self.assertEqual(self.comprobar('scripts/x.py', "ap.add_argument('--puerto')\n"), [])
 

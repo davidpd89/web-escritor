@@ -32,10 +32,20 @@ class RealCatalogueBridge(unittest.TestCase):
         return [b for b in REAL["libros"] if portada_provisional.en_la_web(b)]
 
     def test_every_published_book_resolves_to_an_existing_page(self):
-        self.assertTrue(self.published())
-        for book in self.published():
-            data = snapshot_with_real_book(book["id"])
-            url = links.canonical_links(data, REAL)["wrk-example"]
+        # Una sola llamada con una obra por libro publicado: canonical_links indexa el catálogo entero en cada
+        # llamada y una por libro era O(n²) (350-456 s, ruta crítica de «Contratos Python 2/3», 24/12). Cada libro
+        # pasa las mismas validaciones y su enlace se comprueba igual que antes.
+        books = self.published()
+        self.assertTrue(books)
+        data = fixture()
+        data["schema_version"] = 1
+        base = data["works"][0]
+        data["works"] = [dict(base, id="wrk-" + b["id"], reading_book_id=b["id"]) for b in books]
+        urls = links.canonical_links(data, REAL)
+        self.assertEqual(len(urls), len(books))
+        for book in books:
+            url = urls["wrk-" + book["id"]]
+            self.assertEqual(url, "/recomendaciones/libros/" + book["slug"] + "/", book["id"])
             self.assertTrue((ROOT / url.lstrip("/") / "index.html").is_file(), f"{book['id']}: {url}")
 
     def test_unknown_book_id_fails_closed(self):
