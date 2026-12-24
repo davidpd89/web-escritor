@@ -1,33 +1,39 @@
 {
   "id": "isbn-9788409938803",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bea Escribá firma Naufragio, clasificado a la vez en romance y en misterio y thriller. El volumen suma 337 páginas y se publicó el 12 de diciembre de 2026, con el naufragio como única palabra del título y sin protagonistas nombrados en él. Esa doble clasificación lo separa de una novela solo romántica o solo de misterio.",
+      "texto": "Gabriel y Germán, pareja LGTBI, ven su vida rota una noche de abril de 2020 en una ciudad desierta durante la pandemia. Bea Escribá mezcla suspense y romance oscuro en 337 páginas, con Hugo de ojos grises.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Naufragio se publica en tapa blanda bajo el nombre de Bea Escribá como editorial. La edición en castellano suma 337 páginas y está fechada el 12 de diciembre de 2026. No consta versión en Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Thrillers psicológicos y suspense romántico son rutas junto a LGBTQ+ romántica. Germán no espera a la justicia y busca venganza, mientras la salud de Gabriel cambia tras aquella noche.",
       "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obsesión mortal, de Nora Roberts, pone a un admirador obsesivo tras una joven escritora. Naufragio parte de Gabriel y Germán y de una justicia que falla, no de un acosador de una escritora.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388163029"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eebe0c6cff2aa45b",
+  "fuente_hash": "7f82b87c14650fca",
   "origen": "meta-web"
 }

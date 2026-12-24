@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sakaomi Yuzaki firma este pack limitado del vol. 6 de Cocinando juntas, comiendo juntas. Quien ya sigue la serie y busca ese volumen concreto encuentra aquí su edición en pack, de 168 páginas.",
+      "texto": "Un stand acrílico y una postal exclusiva acompañan al manga de Nomoto y Kasuga en este pack limitado de Sakaomi Yuzaki. Quien colecciona la serie y quiere esos dos objetos junto a las 168 páginas tiene aquí esa presentación.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tomodomo ofrece el pack limitado en tapa blanda, con 168 páginas en castellano. No consta otro formato para esta referencia de Ediciones Tomodomo.",
+      "modulo": "encaje_documentado",
+      "texto": "Nomoto comparte platos con su vecina Kasuga tras cocinar de más por estrés, y ambas deciden mudarse juntas. Fuera de casa, tras salir con compañeras de trabajo, Nomoto percibe que su relación sigue invisible.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cocinando juntas, comiendo juntas, vol. 6 contiene el mismo manga sin el stand acrílico ni la postal exclusiva del pack. El hogar de la brisa y el dragón, vol. 3 incluye postal de regalo en primera edición, pero sigue otra historia distinta a Nomoto y Kasuga.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399277753",
+        "isbn-9791388495342"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f81be9b198d03546",
+  "fuente_hash": "6603c06803036678",
   "origen": "meta-web"
 }

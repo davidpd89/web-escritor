@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las conferencias de Federico García Lorca son el contenido anunciado en Conferencias-garcia Lorca (Sin coleccion). Su clasificación como ensayo sitúa la obra entre las lecturas de no ficción relacionadas con el autor, en lugar de presentarla como una colección de sus poemas o textos teatrales.",
+      "texto": "Federico García Lorca en conferencias, no en teatro ni en verso, es lo que reúne Conferencias-garcia Lorca (Sin coleccion) en 208 páginas. La editorial lo sitúa en ensayo, así que la lectura es de textos para escuchar ideas del autor expuestas en voz alta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 208 páginas de Conferencias-garcia Lorca (Sin coleccion) se presentan en tapa blanda, en una edición de Editorial Comares publicada en noviembre de 2001. El volumen está en castellano y reúne conferencias de Federico García Lorca, dentro de una obra clasificada como ensayo. Su identificación como Sin coleccion permite distinguir esta publicación de las ediciones del autor agrupadas bajo otras denominaciones editoriales.",
+      "modulo": "lecturas_afines",
+      "texto": "Juego y teoría del duende (Flamenco y cultura popular) acota el interés a un tema concreto de Federico García Lorca, mientras Conferencias-garcia Lorca (Sin coleccion) agrupa varias conferencias. Prosa literaria completa (Obras Completas) amplía mucho más el alcance, porque su título abarca la prosa completa frente a este volumen de 208 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388127267",
+        "isbn-9791388019654"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "549827f2e9c5c3d9",
-  "origen": "copilot-web"
+  "fuente_hash": "66c6438277aedf52",
+  "origen": "meta-web"
 }

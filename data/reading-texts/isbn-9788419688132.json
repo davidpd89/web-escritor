@@ -4,45 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Charlotte Brontë pone a Jane Eyre como nombre y centro de la novela que Alfaguara publicó el 2024-02-15 en 632 páginas. Quien busca seguir a esa protagonista en una edición extensa en castellano encuentra aquí esa lectura.",
+      "texto": "A partir de los 12 años, Jane Eyre figura entre las novelas románticas juveniles y la ficción literaria. Charlotte Brontë es la autora de esta obra, que Alfaguara publica en castellano con 632 páginas. Su clasificación permite situarla entre los clásicos literarios que también se presentan al público juvenil.",
       "evidencias": [
+        "titulo",
         "autores",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Jane Eyre se puede elegir en tapa dura de Alfaguara, con 632 páginas, o en Kindle. La edición impresa en castellano lleva fecha del 2024-02-15 y no incluye audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "genero_amazon",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El profesor (Clásicos románticos), de Charlotte Brontë, comparte autora y colección de clásicos románticos en su título. Cumbres borrascosas (CLASICOS), de Emily Brontë, cambia de autora dentro de las hermanas Brontë, mientras Jane Eyre lleva el nombre de su protagonista.",
+      "texto": "Jane Eyre | Charlotte Brontë | Colección Grandes Autores de la Literatura Gredos comparte con Jane Eyre, de Alfaguara, la misma novela de Charlotte Brontë, cuyo conflicto gira en torno al amor, la independencia y la superación. La versión de Alfaguara se distingue por sus 632 páginas y por aparecer clasificada también como ficción romántica juvenil desde los 12 años.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370310493",
         "isbn-9791399083491",
-        "isbn-9791399060812"
+        "isbn-9791370483005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e11ceb5323f5cbd",
-  "origen": "meta-web"
+  "fuente_hash": "c2772ed447ea913f",
+  "origen": "copilot-web"
 }

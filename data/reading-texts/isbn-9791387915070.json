@@ -4,18 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un viaje corto a Tenerife con itinerarios en coche es el uso central de esta guía de Mario Hernández Bueno. Quien busque una estancia larga o solo playa encontrará además restaurantes, alojamientos y actividades, pero el planteamiento es recorrer la isla.",
+      "texto": "Mario Hernández Bueno reúne en 128 páginas una propuesta práctica para estancias breves en Tenerife, con paradas en el Teide, Santa Cruz de Tenerife, La Laguna y Puerto de la Cruz. Quienes busquen un repertorio exhaustivo de museos o rutas de larga duración encontrarán un alcance más acotado.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Anaya Touring presenta esta versión con un nuevo diseño de cubierta y 128 páginas en tapa blanda. Su fecha de publicación es 2027-02-04 y el contenido se ordena en cuatro apartados.",
+      "texto": "Anaya Touring publica esta entrega de GUIARAMA COMPACT en tapa blanda con 128 páginas y cubierta renovada, fechada el 2027-02-04. El planteamiento prioriza la consulta rápida en desplazamientos cortos frente a guías de gran formato.",
       "evidencias": [
         "editorial",
+        "edicion",
+        "formato_edicion",
         "numero_paginas",
         "fecha_publicacion",
         "sinopsis_editorial"
@@ -23,35 +26,26 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Cuatro partes organizan el contenido, empezando por una selección de diez lugares y tradiciones. Luego se recorre la capital con plano, se proponen rutas en coche por la isla y se cierra con datos útiles sobre comer, dormir, comprar y hacer actividades.",
+      "texto": "Cuatro apartados estructuran el recorrido: Diez Indispensables, Visita a Santa Cruz de Tenerife, Excursiones por la isla de Tenerife y un directorio de alojamientos, restaurantes, comercios y planes con niños. El enfoque combina patrimonio declarado por la Unesco, como La Laguna y el Teide, con logística diaria.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 128 páginas, el ejemplar en tapa blanda cabe en el equipaje y permite consultar el plano de Santa Cruz de Tenerife sobre la marcha. Kindle reúne la misma guía en el móvil, útil si se prefiere no cargar papel durante las excursiones.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Oporto (GUIARAMA COMPACT) comparte el formato de guía práctica para un viaje corto, aunque se centra en Oporto y su casco antiguo. Frente a ese destino urbano, Isla de Tenerife (GUIARAMA COMPACT) combina capital, excursiones en coche y varios núcleos de la isla.",
+      "texto": "Oporto (GUIARAMA COMPACT), de Àlex Tarradellas Gordo, Rita Susana de Oliveira Custódio repite el esquema compacto de escapada urbana y patrimonial, pero cambia el destino insular por Portugal. Frente a León de leyenda: La ruta, de Jorge Lopera, Raúl Lavela, centrada en relatos y monumentos, esta guía incorpora itinerarios en coche y servicios para familias.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387915162"
+        "isbn-9791387915162",
+        "isbn-9791388299445"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b1125fe0dcd0539",
-  "origen": "meta-web"
+  "fuente_hash": "b9a6ffb2c636b282",
+  "origen": "gemini-web"
 }

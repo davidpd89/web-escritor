@@ -4,30 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Johnny Abraham firma ¡No te enamores! / Don't Fall in Love!, una propuesta de desarrollo personal que la editorial vincula también a familia y crianza. Penguin Random House Grupo Editorial fija su publicación el 29 de diciembre de 2026.",
+      "texto": "Johnny Abraham escribe para parejas que se preguntan por su forma de elegir y por heridas previas. Su matrimonio y años acompañando a cientos de personas sostienen las 288 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tres opciones figuran para ¡No te enamores! / Don't Fall in Love!: Tapa blanda, Kindle y Audiolibro, con una edición en castellano de 288 páginas respaldada por el ISBN 9786073880541. El sello de Penguin Random House Grupo Editorial corresponde a la publicación impresa.",
+      "modulo": "lecturas_afines",
+      "texto": "Relaciones clínex: Entiende por qué repites vínculos que te duelen comparte heridas y repetición, con foco en vínculos dolorosos frente a las dos puertas para entrar al amor. Conectados para el amor / Wired for Love plantea conectar desde la autenticidad, no el mapa previo a casarse.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388220494",
+        "isbn-9786073876056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1cc63b61dc71f813",
-  "origen": "gemini-web"
+  "fuente_hash": "a113cc08105bc424",
+  "origen": "meta-web"
 }

@@ -4,39 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Federico Garcia Antonio firma Las damas del Bolero dentro de una línea de trabajo vinculada al arte y diseño. El catálogo lo sitúa junto a otras obras del mismo autor en Ceiba World Music, por lo que encaja con lectores interesados en ese enfoque.",
+      "texto": "Las damas del Bolero pone el Bolero en el centro de las 100 páginas de Federico Garcia Antonio. Ceiba World Music lo edita en castellano y Amazon lo ubica entre los libros de música.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
+        "numero_paginas",
         "autores",
         "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cien páginas reúne la edición de Las damas del Bolero en tapa blanda publicada por Ceiba World Music. Es el único formato registrado para esta ficha, sin variante digital ni rígida.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El rastro en imágenes, de Federico Garcia Antonio comparte autoría y enfoque visual con Las damas del Bolero dentro del catálogo. Ceremonias de los santos I, de Federico Garcia Antonio, Antonio Rodríguez Valdés amplía el marco de firmas, aunque con un planteamiento más coral en la autoría.",
+      "texto": "Ceremonias de los santos I lleva a Federico Garcia Antonio, con Antonio Rodríguez Valdés, hacia los santos. Las damas del Bolero se queda en el Bolero y lo firma solo Federico Garcia Antonio.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388158902",
-        "isbn-9791388158667"
+        "isbn-9791388158902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91f74ce66c60671a",
-  "origen": "gemini-web"
+  "fuente_hash": "15aec61e20bad414",
+  "origen": "meta-web"
 }

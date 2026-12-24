@@ -4,32 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la influencia del mundo antiguo desde una perspectiva histórica, artística y cultural. Sus 256 páginas ofrecen una lectura ensayística de extensión moderada, alejada de lo que busca quien prefiere una novela histórica con personajes y conflictos de ficción.",
+      "texto": "256 páginas de Mary Beard parten de objetos antiguos, como pan milenario y vasijas vinculadas a Pompeya, para preguntar qué dice hoy ese pasado. Grecia y Roma se conectan con democracia, dictadores y cultura pop en un recorrido para lectores de historia y ensayo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Planeta consta de 256 páginas en castellano y se presenta en tapa blanda. La tapa dura ofrece una alternativa de encuadernación rígida para conservar el libro, mientras que Kindle permite consultar el texto en un dispositivo electrónico. El audiolibro facilita acceder al contenido mediante la escucha, sin necesidad de mantener abierto un ejemplar físico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Vida, arte y literatura de la antigua Grecia y Roma se tratan sin solemnidad y contra los tópicos sobre la Antigüedad. Mary Beard plantea los clásicos como legado en disputa que moldea la imaginación política y cultural.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emperador de Roma: Edición limitada a precio especial (Colección Especial) comparte autora e interés por la historia romana con este libro sobre el mundo antiguo. Mujeres y poder: Un manifiesto también pertenece a Mary Beard, pero desplaza el foco hacia la cuestión del poder y las mujeres. Son lecturas relacionadas por la autoría y el enfoque ensayístico, aunque sus asuntos centrales son diferentes.",
+      "texto": "Mujeres y poder: Un manifiesto centra a Mary Beard en mujeres, poder y misoginia, con nuevo prólogo en su edición de décimo aniversario. Emperador de Roma: Edición limitada a precio especial (Colección Especial) continúa SPQR con los emperadores, mientras este libro recorre Grecia y Roma hasta la cultura pop.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491999645",
@@ -39,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e995b3439f64f0f3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8d76d2ced9161a24",
+  "origen": "meta-web"
 }

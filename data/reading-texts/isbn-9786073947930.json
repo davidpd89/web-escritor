@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan iniciarse en Pecados y disfrutan del romance de Ana Huang encuentran una novela de 496 páginas identificada en su título como el n.º 1. Su extensión responde menos a las preferencias de quienes buscan historias amorosas breves.",
+      "texto": "Dante Russo, multimillonario acostumbrado al control, queda comprometido por chantaje con Vivian Lau en Rey de la IRA / King of Wrath: 1 (Pecados). Ella procede de una familia de la joyería enfrentada a los Russo, según Ana Huang.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dante Russo controla su trabajo y su vida hasta que un chantaje lo compromete con Vivian Lau, heredera joyera e hija de su mayor enemigo. Ella acepta por deber familiar aunque él no encaja con el marido que imaginaba. La tensión romántica erótica surge entre liberarse de la extorsión y no querer soltarla, en 496 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El formato físico combina una cubierta flexible con 496 páginas de lectura en castellano. La encuadernación en tapa blanda facilita el transporte del volumen en una mochila para alternar la lectura doméstica con los desplazamientos.",
+      "modulo": "lecturas_afines",
+      "texto": "Rey de la Soberbia / King of Pride (Pecados 2) sigue en Pecados tras Dante Russo y Vivian Lau. Dioses del juego 3. The Keeper traslada a Ana Huang al sports romance, sin chantaje matrimonial ni imperio de la joyería.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408330783",
+        "isbn-9786073948036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd422dea40e5fe73",
-  "origen": "chatgpt-web"
+  "fuente_hash": "53ef97c5bdd86de6",
+  "origen": "meta-web"
 }

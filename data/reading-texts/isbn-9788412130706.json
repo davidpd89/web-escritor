@@ -4,32 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rafael Marín Trechera firma Memento mori (Habeas Corpus) dentro de Habeas Corpus, con terror, fantasía y misterio en el mismo volumen. Quien sigue esa serie tiene aquí una entrega de 340 páginas centrada en ese cruce de géneros.",
+      "texto": "Rafael Marín Trechera firma Memento mori (Habeas Corpus), clasificada por Apache Libros en fantasía, terror, misterio. Sus 340 páginas sitúan la lectura en una novela extensa de género, no en un relato breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Memento mori (Habeas Corpus), de Rafael Marín Trechera, consta en Apache Libros con ISBN 9788412130706 y fecha 23 de diciembre de 2019. Su única opción es tapa blanda, con 340 páginas en castellano para una novela que reúne terror, fantasía y misterio.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "isbn13",
         "sinopsis_editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ora Pro nobis (Habeas corpus) comparte con Memento mori (Habeas Corpus) la referencia Habeas Corpus en el título y la autoría de Rafael Marín Trechera. Mobtel (Sin coleccion) también es de Rafael Marín Trechera, pero su título lo sitúa en Sin coleccion, fuera de ese marco común.",
+      "texto": "Ora Pro nobis (Habeas corpus), también de Rafael Marín Trechera, comparte la referencia Habeas Corpus presente en Memento mori (Habeas Corpus). Mundo de dioses, del mismo autor, no lleva esa referencia en el título, por lo que la comparación directa es con Ora Pro nobis (Habeas corpus).",
       "evidencias": [
         "titulo",
         "autores",
@@ -37,12 +23,12 @@
       ],
       "enlaces": [
         "isbn-9788494930324",
-        "isbn-9788494351600"
+        "isbn-9788498890181"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0224740e0c51e6b0",
+  "fuente_hash": "6fc2cde910552d30",
   "origen": "meta-web"
 }

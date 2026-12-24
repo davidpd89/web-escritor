@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bilogia Los Sueños, libro I sitúa La verdad bajo el olvido como primera parte de dos, de Sra Natalia Pérez. El título opone verdad y olvido dentro de un marco de sueños. Fantasía y romance se cruzan en esa promesa de memoria perdida.",
+      "texto": "Vampiros, lobos, magia y un amor que sobrevive a los siglos abren la Bilogia Los Sueños, libro I de Sra Natalia Pérez. Es el número 1 de la saga según la ficha, con razas que coexisten y secretos del pasado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "372 páginas en tapa dura edita Natalia Pérez en castellano. La publicación editorial es del 16 de diciembre de 2026. La verdad bajo el olvido (Bilogia Los Sueños, libro I) se ofrece solo con cubierta dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Una cárcel concebida para encerrar la luz y a los predestinados a desentrañarla sostiene el conflicto fantástico y romántico. Medias verdades, criaturas oscuras y un submundo conectan presente y pasado desconocido.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "titulo"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Infernal Vow (Saga Immortal Dark 3): Un amor salvaje. Una historia ancestral. Un desenlace inmortal (Sin límites) cierra una trilogía de vampiros, mientras este volumen inicia la Bilogia Los Sueños. Escuela de mitos y magia. El beso de la ondina: 1 centra a Devin y la magia en sus venas, sin lobos ni amor de siglos como eje declarado.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ],
+      "enlaces": [
+        "isbn-9791387949747",
+        "isbn-9788410399150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7aebbe4191e756b7",
+  "fuente_hash": "f2d5f118638edbf5",
   "origen": "meta-web"
 }

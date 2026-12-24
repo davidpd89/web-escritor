@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia interesados en el Sumario de la Historia Natural de las Indias y en el aniversario de 1526. No encaja con quien busca narrativa contemporánea ligera o manuales prácticos de tiempo libre.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda la publicación del SUMARIO DE LA GENERAL Y NATURAL HISTORIA DE LAS INDIAS de Gonzalo Fernández de Oviedo en su quinientos aniversario desde un despiece anunciado. Crónica de un despiece anunciado en el quinientos aniversario de la publicación del SUMARIO DE LA GENERAL Y NATURAL HISTORIA DE LAS INDIAS de Gonzalo ... De Perras, 1526): 4 (Tesoros de Cotransa) lo firma Pedro Manuel Cátedra y Gonzalo Fernández de Oviedo con enfoque de crónica histórica.",
+      "texto": "Gonzalo Fernández de Oviedo y su SUMARIO DE LA GENERAL Y NATURAL HISTORIA DE LAS INDIAS marcan la lectura de Pedro Manuel Cátedra. El quinientos aniversario de aquella publicación, señalado en el título, lo orienta a quien sigue textos de 1526 y su recepción histórica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,28 +12,23 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 264 páginas que lo hacen manejable como volumen de consulta y conservación. El formato en tapa dura sostiene mejor la relectura y el regalo dentro de una colección como Tesoros de Cotransa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Los señoríos del Reino de León: señores poderosos, concejos y vasallos conflictivos. Siglos XV-XX: 4 (Firmas invitadas), de Laureano M. Rubio Pérez, centrado en señoríos bajomedievales y modernos, este título se centra en un texto indiano de 1526. Ambos son historia, pero uno mira a León y el otro a la crónica de Indias.",
+      "texto": "Frente a El alma cristiana de Hispanoamérica: Iglesia y Estado en los siglos XVI y XIX, comparte el territorio hispanoamericano y los siglos de la conquista y la colonia. Este se ciñe a Gonzalo Fernández de Oviedo y a 1526; aquel recorre Iglesia y Estado entre los siglos XVI y XIX.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387583880"
+        "isbn-9789566214182"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "temas_y_enfoque: título: «según el título» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
+    "faltan módulos: temas_y_enfoque"
+  ],
   "version": 3,
-  "fuente_hash": "48a7076e4aca7f84",
+  "fuente_hash": "bcb30fcc313f3c9d",
   "origen": "meta-web"
 }

@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles interesados en las aventuras, las construcciones y la geometría, con especial atención al perfeccionismo. Sus 30 páginas encajan mejor con quienes buscan un cuento breve que con lectores que prefieren novelas fantásticas extensas.",
+      "texto": "Los niños de 5 a 9 años que experimentan frustración cuando sus construcciones o dibujos no salen según lo previsto constituyen el público principal del cuento. La historia del Capitán Cubo presta especial atención a la autoexigencia infantil, también presente en niños con altas capacidades.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 30 páginas, una extensión adecuada para compartir una lectura breve entre adultos y niños. Su formato permite manejar el libro con facilidad durante la lectura infantil autónoma.",
+      "modulo": "como_se_utiliza",
+      "texto": "La lectura en voz alta del cuento del Capitán Cubo se complementa con actividades de dibujo y coloreado que permiten trabajar la frustración ante los errores. El niño puede representar una piedra inclinada y diseñar su propia torre. Los adultos cuentan con tres preguntas para comentar la historia, orientaciones sobre el perfeccionismo infantil y una guía descargable mediante QR titulada «Tu rincón de la calma en casa».",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El volumen de 30 páginas, ilustrado por Gyöngyi Cseszneg, combina la narración infantil con espacios destinados a la participación mediante el dibujo. Las imágenes en blanco y negro admiten el uso de lápices de colores o ceras, de acuerdo con el planteamiento del cuento para niños de 5 a 9 años.",
+      "evidencias": [
         "numero_paginas",
-        "categorias"
+        "otros_papeles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Guardianes de la Geometría: El Universo de las Formas: La misión del Capitán Cubo comparte protagonista, universo geométrico y la autoría de Réka Baráth. Mientras aquel título plantea una misión relacionada con las formas, este cuento centra su propuesta en las construcciones y el perfeccionismo.",
+      "texto": "Los Guardianes de la Geometría: El Universo de las Formas: La misión del Capitán Cubo comparte colección y personaje con este cuento de Réka Baráth. La particularidad de la historia de la torre imperfecta es su tratamiento del perfeccionismo mediante un contratiempo durante la construcción y la intervención de Dama Ico para recuperar la calma.",
       "evidencias": [
-        "titulo",
         "autores",
+        "saga_amazon",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd8e5d1ec1b0ed8e",
+  "fuente_hash": "5f6bd4cef950e110",
   "origen": "chatgpt-web"
 }

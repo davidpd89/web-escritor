@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche La saga de los longevos (Novela), de Eva García Sáenz de Urturi, encaja con quien quiera leer la saga completa en una edición de 1248 páginas con fantasía, misterio y aventuras. Quien busque un solo volumen breve o una historia autoconclusiva tendrá aquí una lectura larga y continuada.",
+      "texto": "Quienes prefieren una lectura extensa de fantasía gaslamp con cruce histórico y aventuras tienen en Estuche La saga de los longevos (Novela) un bloque de 1248 páginas. Eva García Sáenz de Urturi reúne aquí el conjunto bajo las rutas de Amazon Novela > Acción y aventura > Misterio y thriller, Novela > Fantasía > Gaslamp y Novela > Histórica > Fantasía. Encaja con quien busca abarcar la serie de una vez más que avanzar tomo a tomo.",
       "evidencias": [
         "titulo",
         "autores",
+        "genero_amazon",
         "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en formato de libro de bolsillo, según la edición de Booket. Consta de 1248 páginas y el título lo presenta como Estuche La saga de los longevos (Novela). Esa presentación agrupa la saga en un solo conjunto de bolsillo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La saga de los longevos 1. La Vieja Familia: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, el estuche reúne la saga en un solo conjunto en lugar de ofrecer solo el primer volumen. Quien aún no conozca la historia puede empezar por el primer tomo; quien ya la siga encontrará en el estuche la lectura completa.",
+      "texto": "Respecto a La saga de los longevos 1. La Vieja Familia: Edición limitada a precio especial (Colección Especial), este estuche de Eva García Sáenz de Urturi reúne 1248 páginas en libro de bolsillo frente al tomo inicial en tapa dura. Con Pack El libro negro de las horas & El ángel de la ciudad (Crimen y misterio) comparte el formato de conjunto dentro del catálogo de la autora, aunque con un planteamiento de aventuras, fantasía y misterio.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408309796"
+        "isbn-9788408309796",
+        "isbn-9788408319153",
+        "isbn-9788408310938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54ab96dabde9a957",
-  "origen": "meta-web"
+  "fuente_hash": "4074bdce4ccfd406",
+  "origen": "gemini-web"
 }

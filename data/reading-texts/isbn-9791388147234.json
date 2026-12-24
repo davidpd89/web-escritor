@@ -4,54 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando caiga la nieve (edición limitada · Black Friday) (Campaña | Black Friday) se orienta a lectores adultos que buscan una novela romántica de Hannah Grace. Sus 432 páginas permiten una lectura prolongada; encaja menos con quienes prefieren el misterio como género principal o relatos de extensión reducida.",
+      "texto": "Hannah Grace firma una comedia romántica contemporánea clasificada también en Vacaciones y festividades. Sus 432 páginas la sitúan junto a sus novelas de Maple Hills para quien sigue a la autora en romance actual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publica Cuando caiga la nieve (edición limitada · Black Friday) (Campaña | Black Friday) en una edición de bolsillo con tapa blanda. Contiene 432 páginas en castellano y corresponde a la campaña editorial de octubre de 2026.",
+      "texto": "Penguin Bolsillo publica en libro de bolsillo esta novela de Hannah Grace con fecha editorial de 2026-10-01. Consta como edición limitada · Black Friday dentro de la campaña Black Friday.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "editorial",
-        "edicion",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Para leer Cuando caiga la nieve en papel, la tapa blanda reúne sus 432 páginas en una edición de bolsillo. Kindle permite llevar la novela en formato digital sin transportar el volumen físico; el audiolibro ofrece la posibilidad de seguirla mediante escucha, sin necesidad de mantener la vista en la página.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A mil por hora comparte autora y género romántico con esta novela de Hannah Grace, aunque su historia gira alrededor de un piloto de competición y una relación sentimental pendiente. Romper el hielo · edición limitada (Maple Hills 1) (Campaña | Ahora por menos) ofrece otra obra de la autora cuyo título la identifica como el n.º 1 de Maple Hills.",
+      "texto": "Romper el hielo · edición limitada (Maple Hills 1) (Campaña | Ahora por menos) se apoya en el hockey y el patinaje, mientras esta novela se clasifica como comedia romántica de vacaciones y festividades. A mil por hora, de Hannah Grace, cambia ese marco por un piloto de F1.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788466683449",
-        "isbn-9788413145761"
+        "isbn-9788413145761",
+        "isbn-9788466683449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96a0fbfa8fc8224c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f239ba6a79a5eb48",
+  "origen": "meta-web"
 }

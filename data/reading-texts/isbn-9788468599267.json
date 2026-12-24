@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El control remoto de nuestra vida se presenta como un ensayo de Luis Alberto Arenas Rodríguez. Su título plantea la cuestión del control sobre la propia vida, dentro de una obra de 174 páginas publicada por Bubok Publishing.",
+      "texto": "El celular al despertar y antes de dormir es el punto de partida de Luis Alberto Arenas Rodríguez en 174 páginas. Su ensayo observa atención, tiempo, relaciones interpersonales y autopercepción frente a las aplicaciones.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El control remoto de nuestra vida puede adquirirse en tapa blanda o Kindle. La versión impresa de Bubok Publishing tiene 174 páginas en castellano y corresponde al ISBN 9788468599267, con fecha de publicación del 11 de diciembre de 2026.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Trabajar, conversar, comprar, informarse, entretenerse, orientarse, estudiar y recordar con el celular ordenan la reflexión. La pregunta es cuánto se entrega a la pequeña pantalla en la cotidianidad.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ocio con dignidad trata la gestión del ocio por grandes corporaciones; El control remoto de nuestra vida se fija en el celular y sus aplicaciones. Hacia un tejido lector (Uru): Cómo crear, cuidar y sostener clubes de lectura cambia a clubes de lectura.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786316533456",
+        "isbn-9788432175619"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b04b09f752d70bba",
-  "origen": "copilot-web"
+  "fuente_hash": "7f909416c63e6aa6",
+  "origen": "meta-web"
 }

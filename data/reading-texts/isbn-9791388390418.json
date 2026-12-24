@@ -4,36 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marketing y proceso de compra transformados por la IA son el asunto de esta obra de management de Profit Editorial. Su lector trabaja en liderazgo y quiere respuestas accionables a preguntas formuladas como prompts.",
+      "texto": "Profesionales de gestión y marketing que buscan un formato breve de 168 páginas hallan aquí una conversión de 35 capítulos en preguntas y respuestas de hasta 350 palabras. Ubicado en Estudio y trabajo > Economía y empresa > Empresa, estrategia y gestión, resulta ajeno a quien espere un tratado académico extenso o un manual contable.",
       "evidencias": [
-        "sinopsis_editorial",
-        "editorial"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Cada capítulo del original se convierte aquí en un prompt con respuesta de máximo 350 palabras. El conjunto suma unas 12.250 palabras frente a las 23.500 del manuscrito completo citado.",
+      "texto": "La transformación que la inteligencia artificial ejerce sobre el proceso de compra estructura este libro de Profit Editorial, planteado como conversación directa sobre un manuscrito de 23.500 palabras. Su recorrido sintético reduce la extensión a unas 12.250 palabras para una lectura estimada de 1 hora. Mantiene las tesis y ejemplos del original sin añadir elogios ni digresiones.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "168 páginas en tapa blanda presenta Profit Editorial para El algoritmo es el mercado, con fecha del 14 de enero de 2027. los formatos disponibles no añade Kindle ni audiolibro a esa edición impresa.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "titulo",
-        "fecha_publicacion"
+        "autores",
+        "editorial",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Por que china esta ganando al resto del mundo comparte interés por transformaciones económicas, aunque su foco es China y el liderazgo mundial. Vivienda e hipoteca las claves de la compra paso a paso también habla de compra, pero desde la vivienda y la hipoteca, no desde la IA y el marketing.",
+      "texto": "Con respecto a Vivienda e hipoteca las claves de la compra paso a paso, centrado en trámites inmobiliarios concretos, esta obra aborda la estrategia de marca y compra mediada por algoritmos. En relación con Por que china esta ganando al resto del mundo, el contraste es de escala: allí pesa la política estatal y aquí la dinámica operativa de gestión.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388130236",
@@ -43,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78473a2c858008d8",
-  "origen": "meta-web"
+  "fuente_hash": "fecb7dbb20e8b920",
+  "origen": "gemini-web"
 }

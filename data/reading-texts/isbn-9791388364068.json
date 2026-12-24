@@ -4,17 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores atraídos por la etapa de madurez de Jorge Luis Borges, marcada por la pérdida de la visión, las conferencias y su paso por la Biblioteca Nacional argentina. Funciona mejor para quien busque el oficio de lector y las intervenciones públicas del autor entre 1956 y 1986.",
+      "texto": "La actividad intelectual de Jorge Luis Borges durante su madurez es el centro de Textos recobrados 1956-1986 (Hispánica). Reúne intervenciones sobre literatura y política, junto con cartas, entrevistas y discursos, para lectores interesados en sus opiniones públicas, sus lecturas y la evolución de sus juicios durante los años en que dirigió la Biblioteca Nacional argentina.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Alfaguara edita Textos recobrados 1956-1986 (Hispánica) en 368 páginas con fecha del 28 de enero de 2027. Compila artículos, prólogos, epílogos, cartas, reseñas, entrevistas, encuestas y discursos dispersos en diarios, revistas, libros y folletos.",
+      "texto": "Los materiales dispersos entre diarios, revistas, libros y folletos se reúnen en esta publicación de Alfaguara del 28 de enero de 2027. Textos recobrados 1956-1986 (Hispánica) contiene 368 páginas y ordena cronológicamente artículos, prólogos, epílogos, reseñas, correspondencia y discursos de Jorge Luis Borges.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
@@ -23,37 +26,28 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El recorrido cronológico cruza lecturas sobre Cervantes, Dante, Whitman, la literatura inglesa y la poesía gauchesca con la realidad política. El enfoque expone rectificaciones, cambios de juicio y persistencias de Jorge Luis Borges como lector.",
+      "texto": "Cervantes, Dante y Whitman figuran entre los autores que Jorge Luis Borges examina en sus escritos de 1956 a 1986. También aparecen la literatura inglesa, la poesía gauchesca y la política, con un enfoque que permite seguir sus rectificaciones y sus posiciones persistentes a través de documentos de distintas fechas.",
       "evidencias": [
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Disponible en Tapa blanda de 368 páginas por Alfaguara y en Kindle, Textos recobrados 1956-1986 (Hispánica) reúne el mismo archivo de piezas breves en ambos soportes. La opción impresa fija la paginación de 368 páginas y Kindle añade la versión electrónica.",
+      "modulo": "lecturas_afines",
+      "texto": "Textos recobrados: 1919-1929 (Hispánica) y Textos recobrados 1956-1986 (Hispánica) comparten la recuperación de escritos de Jorge Luis Borges publicados en distintos medios. El primero muestra sus comienzos vinculados al ultraísmo y a Buenos Aires; el segundo recoge su etapa de madurez, con intervenciones políticas y reflexiones literarias sobre autores como Cervantes y Dante.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Textos recobrados: 1919-1929 (Hispánica), de Jorge Luis Borges, este volumen cambia el arranque ultraísta por el balance tardío y el reconocimiento internacional. Con Conferencias reunidas: 1960-1985 (Hispánica), de Jorge Luis Borges, comparte el tramo final, pero amplía el foco hacia cartas, prólogos y reseñas.",
-      "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388364020",
-        "isbn-9791387846640"
+        "isbn-9791388364020"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a7e142c4011cfe8",
-  "origen": "gemini-web"
+  "fuente_hash": "9df9dfd3edee39a8",
+  "origen": "copilot-web"
 }

@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue a Arturo Pérez-Reverte en novela histórica y aventuras y busca una entrega reciente en castellano. Son 416 páginas publicadas el 15 de enero de 2026. No encaja con quien busque poesía breve o manual práctico.",
+      "texto": "Arturo Pérez-Reverte concentra en 416 páginas una novela histórica de vertiente militar que la ficha enlaza con las aventuras y la narrativa contemporánea. Encaja con quienes buscan episodios de combate y reconstrucción de época en formato de bolsillo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "genero_amazon",
         "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. Con 416 páginas la tapa blanda en libro de bolsillo aguanta relectura; el Kindle facilita llevarlo de viaje sin peso. Ambos mantienen el texto de la edición de Penguin Bolsillo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción) comparte autor, Arturo Pérez-Reverte, y el encuadre de novela histórica y aventuras. La isla de la mujer dormida (Best Seller | Ficción) es edición en libro de bolsillo en castellano. Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción) aparece en el mismo catálogo como título afín del mismo firmante.",
+      "texto": "Comparte el pulso naval y de época con Cabo Trafalgar (Best Seller | Ficción), también de Arturo Pérez-Reverte, dentro de la línea de bolsillo. A diferencia de El capitán Alatriste (Las aventuras del capitán Alatriste 1) (Best Seller | Ficción), esta obra figura como entrega independiente de 416 páginas bajo Novela > Histórica > Militar.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias",
-        "edicion"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466329194"
+        "isbn-9788490626603",
+        "isbn-9788466329149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62071f2c870c8c72",
-  "origen": "meta-web"
+  "fuente_hash": "ece59cb0cbe87242",
+  "origen": "gemini-web"
 }

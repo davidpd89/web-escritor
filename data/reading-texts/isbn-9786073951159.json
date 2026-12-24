@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juvenil con cruce de romance y diseño gráfico, Poster Boy: Somos Entretenimiento / Poster Boy: We Are Entertainment llega de la mano de Jay Sandoval. Su publicación está prevista para el 26 de enero de 2027 en Editorial Planeta. Quien busque una historia centrada en el vínculo amoroso con presencia de códigos visuales encontrará aquí su terreno.",
+      "texto": "A partir de los 15 años, la novela interesa a quienes buscan historias sobre la fama y la exposición pública de la intimidad. Benny Angel afronta las consecuencias personales de una carrera marcada por los rumores acerca de su relación con Akai Harper.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuatrocientas sesenta y cinco páginas reúne la edición de Editorial Planeta en castellano, encuadernada en tapa blanda. El catálogo registra únicamente esta presentación física bajo el ISBN 9786073951159.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los contenidos que conviene considerar figuran la obsesión hacia otra persona y el aislamiento social, presentes en el papel televisivo de Johny. La novela también plantea el posible sufrimiento asociado a un amor no correspondido.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La ficción juvenil de Jay Sandoval explora la relación entre el entretenimiento y la identidad de sus intérpretes. El conflicto arranca cuando Benny Angel abandona una entrevista tras recibir preguntas sobre la serie que le dio notoriedad.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Solo déjate llevar (Novela), de Sandra Miró, comparte el interés por los vínculos sentimentales dentro del mundo del entretenimiento. Mientras aquella historia presenta un romance que crece en secreto alrededor de una banda de rock, Jay Sandoval centra el conflicto en los rumores amorosos que rodean a los protagonistas de una serie televisiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408326960"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "763ff1af308c5eb7",
-  "origen": "gemini-web"
+  "fuente_hash": "044b19d6bc5a09b1",
+  "origen": "chatgpt-web"
 }

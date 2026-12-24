@@ -1,35 +1,40 @@
 {
   "id": "isbn-9791388221385",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Christophe Marx reúne en Terapia EMDR -XS un acercamiento breve a este enfoque clínico dentro de la psicología. El volumen de Amat Editorial tiene 176 páginas y figura en la sección de autoayuda del sello. Quienes busquen un desarrollo extenso de casos o manuales técnicos hallarán aquí un recorrido acotado.",
+      "texto": "Un olor o una frase que devuelve un mal recuerdo abre la explicación de Christophe Marx sobre la terapia EMDR. Las 176 páginas se dirigen a quien quiere entender traumas, ansiedad, fobias o duelo antes de elegir terapeuta.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Amat Editorial publica Terapia EMDR -XS en castellano con encuadernación de tapa blanda y 176 páginas. Su ficha en el catálogo no ofrece alternativas digitales ni de audio junto a esta edición. Conviene elegir este ejemplar si se desea el texto impreso tal como sale de imprenta el 8 de enero de 2027.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Francine Shapiro, psicóloga, y un banco de parque en 1987 abren el relato del nacimiento del EMDR en manos de Christophe Marx. Luego se explica qué ocurre en el cerebro ante un trauma, se sigue una sesión completa y se presentan casos ligados a una agresión, a ataques de ansiedad y a complejos arrastrados durante años. También se revisan fobias, miedo a volar, duelo y depresión, junto a criterios para elegir terapeuta.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abraza a la niña que fuiste: Sana las heridas del pasado y reconecta con tu interior (Best Seller | No Ficción) también mira heridas del pasado e infancia. Christophe Marx se centra, en cambio, en cómo el cerebro digiere lo vivido mediante EMDR.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466396417"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecceee8ab5db1e3c",
-  "origen": "gemini-web"
+  "fuente_hash": "9493430836f4f20f",
+  "origen": "meta-web"
 }

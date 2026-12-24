@@ -4,50 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Rey León. Libroaventuras: Incluye un cuento, figuritas y un tapete combina una historia de Disney con elementos físicos para jugar. La propuesta infantil reúne lectura y representación de escenas mediante las figuritas y el tapete incluidos en el volumen. Sus 12 páginas de cartón contienen la parte editorial del conjunto.",
+      "texto": "Pensado para público infantil dentro de Cuentos, fábulas y mitos, El Rey León. Libroaventuras: Incluye un cuento, figuritas y un tapete atrae a quienes buscan una propuesta de Disney con elementos físicos añadidos. Sus 12 páginas en libro de cartón priorizan la inmediatez sobre el desarrollo narrativo extenso.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
         "edicion",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "El Rey León. Libroaventuras: Incluye un cuento, figuritas y un tapete permite alternar la lectura del cuento con el juego mediante las figuritas sobre el tapete. El conjunto incorpora esos tres componentes, por lo que el contenido no se limita a las páginas impresas. Las figuras y el tapete sirven para representar escenas relacionadas con El Rey León.",
-      "evidencias": [
-        "titulo",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El Rey León. Libroaventuras: Incluye un cuento, figuritas y un tapete se presenta como libro de cartón de 12 páginas, con encuadernación identificada como tapa dura. Editorial Planeta publica esta edición en castellano. El conjunto incluye, además del cuento, las figuritas y el tapete indicados en el título.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frozen 2. Historias animadas: Incluye un libro y figuritas con ventosa comparte con El Rey León. Libroaventuras: Incluye un cuento, figuritas y un tapete la combinación de lectura y figuras. La diferencia está en los accesorios: Frozen 2 incorpora figuritas con ventosa, mientras que El Rey León incluye un tapete para acompañar las suyas. Ambos títulos de Disney presentan elementos manipulables junto al contenido narrativo.",
+      "texto": "A diferencia de Del revés 2. Voy a leer: Un cuento para leer solo, de Disney, El Rey León. Libroaventuras: Incluye un cuento, figuritas y un tapete suma figuritas y tapete a la lectura en cartón. Con Frozen 2. Historias animadas: Incluye un libro y figuritas con ventosa comparte el cruce entre libro y piezas de Disney, pero cambia el sistema de sujeción por un tapete.",
       "evidencias": [
         "titulo",
         "autores",
+        "edicion",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788499518992"
+        "isbn-9788499518992",
+        "isbn-9791387901479"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Las figuritas y el tapete incluidos en El Rey León. Libroaventuras: Incluye un cuento, figuritas y un tapete permiten recrear escenas del relato sobre una superficie de juego. A diferencia de Frozen 2. Historias animadas: Incluye un libro y figuritas con ventosa, incorpora un tapete desplegable junto al libro de 12 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "como_se_utiliza: empieza con una fórmula gastada («La edición de»): abre con el dato propio de este libro",
+    "faltan módulos: como_se_utiliza"
+  ],
   "version": 3,
-  "fuente_hash": "094c8953be6e7a7f",
-  "origen": "copilot-web"
+  "fuente_hash": "7be29704796de842",
+  "origen": "gemini-web"
 }

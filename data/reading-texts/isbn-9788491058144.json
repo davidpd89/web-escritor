@@ -4,39 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un pack de Homero que reúne La odisea y La Ilíada, como indica Pack Homero (contiene: La odisea | La Ilíada) (Ediciones Conmemorativas). La edición de Penguin Clásicos, con fecha de 11 de junio de 2026, se piensa como compra conjunta de ambas obras. No encaja con quien solo quiere una de las dos o busca una lectura breve.",
+      "texto": "Penguin Clásicos reúne La odisea y La Ilíada de Homero en Ediciones Conmemorativas, con fecha 2026-06-11. Amazon lo clasifica en Clásicos de Acción y aventura y en Poesía épica antigua, clásica y medieval, para leer ambos poemas en un mismo pack.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción es la tapa blanda de Penguin Clásicos, con fecha de 11 de junio de 2026. Al reunir La odisea y La Ilíada, conviene pensarla como compra conjunta para casa y estantería, no como lectura ligera de trayecto. Si solo se va a leer una obra, el pack pierde sentido frente a una edición separada.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "fecha_publicacion",
-        "titulo"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La Odisea (edición coleccionista) (Inolvidables), también de Homero, por compartir autor y una obra del título. Este pack añade también La Ilíada, según su propio título.",
+      "texto": "Odisea (13/20) contiene solo Odisea, mientras este pack suma La Ilíada en Ediciones Conmemorativas. Estuche Ilíada & Odisea. Edición limitada con cantos decorados también reúne ambos, pero con cantos decorados y estuche.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788427255982"
+        "isbn-9791370092795",
+        "isbn-9788408322610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5552ab44bda2e432",
+  "fuente_hash": "4864a147689226ae",
   "origen": "meta-web"
 }

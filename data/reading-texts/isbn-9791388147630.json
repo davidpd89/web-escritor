@@ -4,63 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Córdoba del califato es el escenario de La biblioteca de Córdoba (edición limitada) (Campaña | Ahora por menos), una novela histórica de Andrea D. Morales. Nasir llega desde Bagdad para encontrar un manuscrito y conoce a Lubna, vinculada a la conservación del conocimiento. La trama combina intrigas palaciegas y relaciones personales alrededor de la biblioteca.",
+      "texto": "Córdoba en el año 973 d. C. sitúa la lectura entre califas, manuscritos y catalogadoras. Nasir llega desde Bagdad buscando un manuscrito y conoce a Lubna, cercana al califa, en una novela de 560 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La protección del conocimiento en el califato de Córdoba vertebra esta novela histórica. Lubna participa en la conservación de los libros mientras Nasir busca un manuscrito, y la narración incorpora a mujeres dedicadas a la poesía, las matemáticas y la catalogación durante el año 973 d. C.",
+      "texto": "Intrigas palaciegas y pasión se cruzan con la custodia de libros en la mayor biblioteca descrita en la obra. Andrea D. Morales recupera a Lubna de Córdoba junto a poetas, matemáticas y conservadoras.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La biblioteca de Córdoba (edición limitada) (Campaña | Ahora por menos) pertenece a la campaña Ahora por menos de Penguin Bolsillo. Esta versión de la novela de Andrea D. Morales tiene 560 páginas en castellano y se presenta como libro de bolsillo. Su ISBN es 9791388147630.",
+      "texto": "Penguin Bolsillo publica esta versión en castellano el 2027-02-04, con 560 páginas. Andrea D. Morales firma la novela sobre Nasir y Lubna en Córdoba.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "edicion",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La biblioteca de Córdoba (edición limitada) (Campaña | Ahora por menos) ofrece tapa dura, tapa blanda y Kindle. La versión de Penguin Bolsillo corresponde a la tapa blanda de 560 páginas; las otras dos opciones permiten elegir otra encuadernación o una edición digital de la misma obra de Andrea D. Morales.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La pintora de la luz (edición limitada) (La Cartuja 2) (Campaña | Ahora por menos) comparte con La biblioteca de Córdoba (edición limitada) (Campaña | Ahora por menos) las intrigas y las relaciones personales en un contexto histórico. La novela de Inma Aguilera transcurre en Sevilla en 1911, mientras que Andrea D. Morales sitúa la suya en Córdoba en 973 d. C., alrededor de una biblioteca y la búsqueda de un manuscrito.",
+      "texto": "La última Sultana (Histórica) comparte autora, Andrea D. Morales, y terreno histórico, mientras que La biblioteca de Córdoba se centra en Nasir, Lubna y un manuscrito en el año 973 d. C. La pintora de la luz (edición limitada) (La Cartuja 2) (Campaña | Ahora por menos) traslada secretos e intrigas a la Sevilla de 1911.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466670579",
         "isbn-9791387652883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8585e6b4adb1b9e",
-  "origen": "copilot-web"
+  "fuente_hash": "f8018eaf82ca22ce",
+  "origen": "meta-web"
 }

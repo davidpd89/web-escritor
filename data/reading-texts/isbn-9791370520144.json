@@ -4,47 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano cómic y novela gráfica de ciencia ficción y aventuras firmado por Antonio Segura. No encaja con quien quiere solo texto, porque la edición de Devir es en tapa dura y consta de 248 páginas de cómic.",
+      "texto": "Burton & Cyb (Cómic Gold), de Antonio Segura, pertenece al cómic de ciencia ficción y figura en la línea Cómic Gold. Su clasificación como ficción literaria dentro de cómic y manga lo sitúa en la narrativa gráfica, con una edición de Devir de 248 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
+        "sinopsis_editorial",
+        "genero_amazon",
         "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Burton & Cyb (Cómic Gold) presenta sus 248 páginas con mayor resistencia para relectura y regalo. Es el formato disponible de Devir en castellano, pensado para conservar viñetas y lomos en estantería.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Hombre integral (José Ortiz): 1, de Antonio Segura, Burton & Cyb (Cómic Gold) coincide en autoría de Antonio Segura y en cómic de ciencia ficción, pero con título y serie distintos. Comparado con Kraken, de Antonio Segura, ambos pertenecen al mismo autor y a aventuras, con diferente colección y 248 páginas en esta edición de Devir.",
+      "texto": "Hombre integral (José Ortiz): 1 comparte con Burton & Cyb (Cómic Gold) la autoría de Antonio Segura y una vinculación con la ciencia ficción. La diferencia está en el planteamiento documentado: Hombre integral sigue a un superviviente entre ruinas, desiertos y tribus, mientras que Burton & Cyb se presenta como una obra de ciencia ficción de la línea Cómic Gold.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370520526",
-        "isbn-9791388003042"
+        "isbn-9791370520526"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79c348b427e79b5c",
-  "origen": "meta-web"
+  "fuente_hash": "d7c1d299581b44b6",
+  "origen": "copilot-web"
 }

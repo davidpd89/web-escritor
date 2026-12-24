@@ -1,44 +1,37 @@
 {
   "id": "isbn-9788437606729",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El público: 272 (Letras Hispánicas), de Federico García Lorca, corresponde a una obra teatral publicada dentro de Letras Hispánicas. Su presentación como volumen individual permite centrar la lectura en El público, dentro de la producción dramática del autor. Ediciones Cátedra firma esta edición.",
+      "texto": "El público: 272 (Letras Hispánicas), de Federico García Lorca, ocupa 184 páginas en Ediciones Cátedra. Su número 272 dentro de Letras Hispánicas sirve a quien busca esta obra concreta dentro de la colección, junto a otros títulos teatrales del autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El público: 272 (Letras Hispánicas) tiene 184 páginas y encuadernación de tapa blanda. Ediciones Cátedra publicó esta edición en castellano el 19 de junio de 2006. El número 272 identifica el volumen dentro de Letras Hispánicas y permite distinguirlo de otras publicaciones de Federico García Lorca.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "autores"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comedia sin título: seguida de \"El sueño de la vida\" de Alberto Conejero (Letras Hispánicas) comparte con El público: 272 (Letras Hispánicas) la vinculación con el teatro de Federico García Lorca y la colección Letras Hispánicas. La diferencia está en el contenido anunciado: el primero reúne Comedia sin título y El sueño de la vida de Alberto Conejero, mientras que el segundo presenta El público como obra individual.",
+      "texto": "La casa de Bernarda Alba: 43 (Letras Hispánicas) y Bodas de sangre: 231 (Letras Hispánicas) comparten colección con El público: 272 (Letras Hispánicas), pero cada uno reúne una obra distinta de Federico García Lorca. La zapatera prodigiosa: 1 (Contemporánea) cambia además de colección a Contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788437637815"
+        "isbn-9788437622453",
+        "isbn-9788437605609",
+        "isbn-9788467034042",
+        "isbn-9788419237767"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9d890576b9a460e",
-  "origen": "copilot-web"
+  "fuente_hash": "de5b211bdb86e07e",
+  "origen": "meta-web"
 }

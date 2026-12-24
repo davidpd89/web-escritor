@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El interés por los manuscritos originales de Federico García Lorca y su proceso creativo define el público de este volumen. Los facsímiles y dibujos del escritor permiten aproximarse a su producción literaria desde una perspectiva documental.",
+      "texto": "El teatro inacabado de 1936 es el eje para quien quiere acercarse a La bola negra, el drama que Federico García Lorca dejó en cuatro hojas tras plantear una admisión decidida en secreto en un casino. El mismo volumen suma once sonetos del amor oscuro, otros cinco sonetos y el Diván del Tamarit completo, en 168 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Poesía, teatro y documentación literaria conviven en un volumen anotado de 168 páginas. Sonetos del amor oscuro y el Diván del Tamarit comparten espacio con proyectos dramáticos inconclusos de 1936 y una entrevista con Bagaría.",
+      "texto": "Entre el fragmento de La bola negra y el Diván del Tamarit completo, con doce gacelas y nueve casidas, la lectura alterna teatro, sonetos y entrevista. Incluye además la entrevista con Luis Bagaría publicada en El Sol el 10 de junio de 1936, dibujos, cartas y manuscritos, con notas a cada texto y cronología.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Teatro completo (Obras Completas) se centra en el teatro, mientras que este libro combina La bola negra con Sonetos del amor oscuro, el Diván del Tamarit y la entrevista con Bagaría. Bodas de sangre | Yerma (Teatro completo 3) (Contemporánea | Narrativa) reúne Bodas de sangre y Yerma, dos obras distintas del fragmento inacabado de 1936 incluido aquí.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387605872",
+        "isbn-9788497933346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "913a4a52ace8eeed",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8c9884e1d79107d0",
+  "origen": "meta-web"
 }

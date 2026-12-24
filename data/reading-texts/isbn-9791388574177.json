@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ella es don Quijote: Una historia para quienes acompañan a alguien cuya memoria está cambiando se dirige a lectores adultos interesados en relatos sobre memoria y acompañamiento. Vera Devis plantea desde el título una situación de cuidado ante cambios en la capacidad de recordar. La referencia a don Quijote vincula esa experiencia con una figura de la tradición literaria.",
+      "texto": "Acompañar a alguien cuya memoria está cambiando es el centro de Ella es don Quijote: Una historia para quienes acompañan a alguien cuya memoria está cambiando, de Vera Devis. Con 152 páginas, se sitúa entre la narrativa contemporánea y el desarrollo personal, con don Quijote como referencia del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ella es don Quijote: Una historia para quienes acompañan a alguien cuya memoria está cambiando tiene 152 páginas en tapa blanda. Olé Libros publica esta edición de Vera Devis en castellano, fechada el 2026-12-07. El volumen conserva en su título la referencia a don Quijote y al acompañamiento de una persona con cambios de memoria.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años marca la edad recomendada para esta historia de Vera Devis. El asunto sensible es el cambio de la memoria de una persona acompañada, planteado en 152 páginas sin que la ficha lo destine a público infantil.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "autores",
-        "idioma",
-        "fecha_publicacion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ojalá algún día te encuentres: 79 (Cum Sideris Narrativa), de Carmen Cortada, comparte el terreno de la narrativa contemporánea adulta. Aquí el eje declarado es acompañar el cambio de memoria y la alusión a don Quijote, mientras que Pura locura: Anna supera la ansiedad (Cómic) trata la ansiedad en formato cómic.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "genero_amazon"
+      ],
+      "enlaces": [
+        "isbn-9791388285950",
+        "isbn-9788418266300"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b798e4c69379b90d",
-  "origen": "copilot-web"
+  "fuente_hash": "abf31f3f2bba0829",
+  "origen": "meta-web"
 }

@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ingrediente secreto es un álbum de 32 páginas escrito por Saioa López Rico y Agustina Mattar, pensado para lectura breve en voz alta con público infantil. Su tono ligero y extensión reducida encajan con primeros lectores en castellano. Lo edita Saioa López Rico el 2026-12-19.",
+      "texto": "A partir de 4 años, el colegio Mil Sabores y la cocinera Margarita ponen nombre a enfados, celos y tristeza mediante las chuches de las buenas. Saioa López Rico y Agustina Mattar lo orientan a familias, docentes y educadores que trabajan empatía y autoestima.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El catálogo registra únicamente la edición en Tapa dura para El ingrediente secreto, con 32 páginas y texto en castellano. Esta encuadernación de Saioa López Rico concentra todo el recorrido del libro en un formato físico único, sin variantes digitales ni de audio listadas.",
+      "modulo": "edad_y_formato",
+      "texto": "Tapa dura y 32 páginas delimitan un álbum breve, pensado para la franja que va de los 4 a los 8. El ingrediente secreto se lee en compañía adulta cuando surgen enfados, celos o tristeza.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La aventura de hacer amigos (LA MIRADA DE DANIEL), de Azucena Batalloso Solís, sigue a Sara, niña imaginativa que disfruta jugando sola. El ingrediente secreto desplaza el foco al grupo del colegio Mil Sabores y a resolver conflictos sin gritos ni peleas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388537189"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7876bc002f4c1089",
-  "origen": "gemini-web"
+  "fuente_hash": "40e5fc4c25bc5281",
+  "origen": "meta-web"
 }

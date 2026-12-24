@@ -4,36 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Catorce miniaturas históricas articulan Momentos estelares de la humanidad: catorce miniaturas históricas: 64, un libro de 312 páginas firmado por Stefan Zweig. Encaja con quien busca episodios breves de historia y ensayo editados por Editorial Acantilado. Salió en castellano el 18 de julio de 2012.",
+      "texto": "Catorce miniaturas históricas dan forma a las 312 páginas de Stefan Zweig en Editorial Acantilado. Ensayo e historia son los ámbitos editoriales, con publicación del 18 de julio de 2012 y solo tapa blanda. La estructura en catorce piezas lo diferencia de Américo Vespucio: Relato de un error histórico: 94, centrado en Américo Vespucio.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "autores",
-        "categorias",
         "editorial",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Encuadernada en tapa blanda, la edición de Editorial Acantilado consta de 312 páginas en español. El catálogo registra únicamente este formato desde el 18 de julio de 2012. Quienes busquen tapa dura, versión Kindle o audiolibro no disponen de otra opción.",
-      "evidencias": [
-        "formato_edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
         "fecha_publicacion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Momentos estelares de la humanidad: 14 miniaturas históricas, de Stefan Zweig: Momentos estelares de la humanidad: 14 miniaturas históricas, de Stefan Zweig., este ejemplar mantiene las 312 páginas y la numeración 64 de Editorial Acantilado. Por su parte, Américo Vespucio: Relato de un error histórico: 94, de Stefan Zweig: Américo Vespucio: Relato de un error histórico: 94, de Stefan Zweig. concentra la atención en un único episodio en vez de un conjunto de catorce.",
+      "texto": "Américo Vespucio: Relato de un error histórico: 94 se concentra en Américo Vespucio, frente a las catorce miniaturas de este volumen. Momentos estelares de la humanidad (NO FICCIÓN) comparte autor, Stefan Zweig, y parte principal del nombre.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788441442030",
@@ -45,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68df23d637769ea9",
-  "origen": "gemini-web"
+  "fuente_hash": "22052d570421b6ba",
+  "origen": "meta-web"
 }

@@ -4,31 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edwin Winkels anuncia un último vuelo y una tragedia en la mujer muerta ya en el título completo. El último vuelo: Tragedia en la mujer muerta suma 246 páginas y se fecha el 17 de diciembre de 2026 con Ediciones Derviche. Ese vuelo final marca el centro de la lectura.",
+      "texto": "Edwin Winkels publica El último vuelo: Tragedia en la mujer muerta en Ediciones Derviche, con 246 páginas. La clasificación de narrativa contemporánea lo coloca para quien sigue novela actual en castellano.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "editorial"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Derviche deja El último vuelo: Tragedia en la mujer muerta en tapa blanda de 246 páginas, con fecha del 17 de diciembre de 2026. Edwin Winkels no aparece en Kindle ni audiolibro entre los formatos disponibles; el ISBN 9791399317633 identifica el papel.",
+      "modulo": "lecturas_afines",
+      "texto": "Amor en la tormenta (Colección Titania NOVELA), de Paz Fanlo, comparte espacio de novela contemporánea en el catálogo. ANIMAL: Barcelona a sangre y pólvora: 1 (LC Ediciones - Lectura Masiva), de Carlos Polo Prieto, se distingue por situar Barcelona en su propio título.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "autores",
-        "isbn13"
+        "afines_catalogo",
+        "genero_amazon"
+      ],
+      "enlaces": [
+        "isbn-9791388058882",
+        "isbn-9788412524321"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4afe92ac70a52d06",
+  "fuente_hash": "1bda630f2bc430f6",
   "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un escritor renombrado recibe el día de su cumpleaños una carta escrita por una admiradora en sus últimos días. En 112 páginas, Stefan Zweig concentra una confesión de amor mantenido durante años y marcado por la indiferencia de él. Apunta a quien busca ese conflicto íntimo en forma de carta, no una trama de acción externa.",
+      "texto": "Una carta de cumpleaños pone en marcha las 112 páginas epistolares de Stefan Zweig. Un escritor renombrado recibe la confesión de una admiradora que escribió al final de su existencia. El amor dura toda una vida frente a la indiferencia del protagonista.",
       "evidencias": [
         "sinopsis_editorial",
         "numero_paginas",
@@ -13,42 +13,27 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Carta de una desconocida se construye como una confesión enviada por carta a un escritor renombrado. Ella le revela un amor mantenido durante años y la indiferencia con la que él la trató sin reconocerla.",
+      "texto": "Clásico epistolar y ficción literaria: la remitente escribe en los últimos días de su existencia. Confiesa un amor mantenido durante toda su vida ante la indiferencia del protagonista.",
       "evidencias": [
-        "titulo",
+        "genero_amazon",
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Carta de una desconocida tiene tres vías en Austral Editorial: tapa blanda de 112 páginas, Kindle y audiolibro. La fecha figura como 2027-01-13, el idioma es castellano y el isbn13 es 9788408331704. Esa triple opción permite leer la confesión de Stefan Zweig en papel o en pantalla, o escucharla en audiolibro.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13",
-        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amok se anuncia con una sola palabra, frente a la carta y la remitente desconocida que estructuran este título. El candelabro enterrado desplaza el centro a un objeto, no a una confesión de amor al escritor.",
+      "texto": "Amok, de Stefan Zweig, comparte autor y brevedad narrativa con Carta de una desconocida. Aquí la forma es una carta de confesión; Amok se presenta como título independiente sin esa estructura epistolar anunciada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9781021186362",
-        "isbn-9788410900400"
+        "isbn-9788495359476",
+        "isbn-9781021186362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16f1a0995ee5274f",
+  "fuente_hash": "c4140becfdd177be",
   "origen": "meta-web"
 }

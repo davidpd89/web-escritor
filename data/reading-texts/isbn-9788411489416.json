@@ -4,40 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 512 páginas firmadas por Stefan Zweig, esta edición de Alianza Editorial responde a quien busca memorias extensas en castellano. El sello la vincula a su Biblioteca Zweig dentro de El libro de bolsillo, un rasgo útil para lectores que siguen su catálogo reunido.",
+      "texto": "Alianza Editorial publica El mundo de ayer (El libro de bolsillo - Bibliotecas de autor - Biblioteca Zweig) en 512 páginas. Stefan Zweig aparece aquí dentro de Biblioteca Zweig y la editorial lo incluye en historia.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "numero_paginas",
         "autores",
-        "editorial",
-        "idioma",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el único formato registrado para esta tirada de 512 páginas en Alianza Editorial. Quien busque rústica o lectura digital no encontrará aquí otra opción declarada en la ficha.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fouché: Retrato de un hombre político: 217, de Stefan Zweig, comparte autor y enfoque biográfico con este volumen. Frente a Américo Vespucio: Relato de un error histórico: 94, de Stefan Zweig, aquí el título remite a una memoria de largo aliento en lugar de un episodio acotado.",
+      "texto": "Fouché: Retrato de un hombre político: 217 se centra en Fouché como hombre político. El mundo de ayer: Memorias de un europeo (Clásicos) comparte obra con esta versión de Alianza Editorial, pero se presenta en Clásicos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788417346508",
+        "isbn-9788410313835",
+        "isbn-9788495359490",
         "isbn-9788492649839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41630e1b99d47446",
-  "origen": "gemini-web"
+  "fuente_hash": "94ec892e254fce6b",
+  "origen": "meta-web"
 }

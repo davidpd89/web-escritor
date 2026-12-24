@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Andrea. Memorias con nombre de mujer pertenece al ámbito de las memorias y presenta una figura femenina identificada como Andrea. Maria Rosa Pérez Pérez firma esta publicación de Punto Rojo Libros, clasificada dentro de las biografías y memorias.",
+      "texto": "Quien busca una memoria familiar breve, de 94 páginas, sigue a Andrea desde su nacimiento en plena guerra civil hasta su viudez a los cincuenta años. Maria Rosa Pérez Pérez, su primera nieta, recoge ese recuerdo compartido y los secretos guardados durante décadas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 94 páginas de Andrea. Memorias con nombre de mujer se publican en tapa blanda. La edición en castellano de Punto Rojo Editorial está fechada el 11 de diciembre de 2026 y lleva el ISBN 9791388580529.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La adolescencia bajo normas estrictas de una sociedad clasista marca el paso a la mujer que protege a su estirpe tras enviudar. El relato enlaza esa trayectoria con una generación que luchó por una democracia justa y transmitió principios y valores a los siguientes.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dos meses, dos días también parte de una vida contada en primera persona, la de Lady Bermeo, que en diciembre de 2003 dejó Cañar, Ecuador, con diecisiete años rumbo a Estados Unidos. Andrea. Memorias con nombre de mujer se queda en la guerra civil, la viudez a los cincuenta y la voz de la primera nieta, sin viaje migratorio.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798982587213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f10eb0882e3cf3ff",
-  "origen": "copilot-web"
+  "fuente_hash": "f0faded02d3f200b",
+  "origen": "meta-web"
 }

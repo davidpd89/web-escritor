@@ -4,31 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recopilación histórica de 256 páginas de Stefan Zweig, pensada para quien prefiere episodios breves antes que un tratado corrido. En la ficha editorial aparece vinculada también a biografías y memorias, ensayo y juvenil, por lo que conviene revisar el enfoque antes de elegir.",
+      "texto": "Ediciones Godot reúne Momentos estelares de la humanidad (NO FICCIÓN) en 256 páginas de Stefan Zweig. Amazon lo sitúa en historia y ensayo, historia, y la editorial añade biografías y memorias, ensayo, historia y juvenil.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "numero_paginas",
         "autores",
-        "categorias",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda define esta edición de Ediciones Godot publicada el 27 de enero de 2025. Sus 256 páginas llegan en castellano sin alternativas en cartoné ni soporte electrónico en la ficha.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Momentos estelares de la humanidad: 14 miniaturas históricas, de Stefan Zweig, aproxima el mismo repertorio desde una formulación más explícita en el título. En contraste con El mundo de ayer: Memorias de un europeo (Clásicos), de Stefan Zweig, esta obra reúne escenas puntuales y no una cronología autobiográfica.",
+      "texto": "Momentos estelares de la humanidad: 14 miniaturas históricas precisa catorce miniaturas históricas en su nombre. El mundo de ayer: Memorias de un europeo (Clásicos) cambia ese conjunto histórico por las memorias de un europeo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
@@ -40,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e58b02dafd12de4b",
-  "origen": "gemini-web"
+  "fuente_hash": "a9b9f5dfa38af445",
+  "origen": "meta-web"
 }

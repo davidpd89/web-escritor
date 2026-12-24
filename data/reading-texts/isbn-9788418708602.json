@@ -4,42 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en relatos y fantasía de Ana Rossetti. No encaja con quien busca poesía de la autora, porque este libro se clasifica en relatos y tiene 196 páginas.",
-      "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El libro de las ciudades: 312 (Las Tres Edades), de Ana Rossetti, solo consta en tapa dura de Ediciones Siruela, edición de 2021 con 196 páginas. La cubierta rígida protege mejor un libro juvenil de relatos y fantasía que se presta, se regala o se guarda en la estantería. No constan Kindle ni audiolibro, así que no se puede llevar en el móvil ni escuchar desde estos formatos.",
+      "texto": "Las Tres Edades suma con El libro de las ciudades: 312 un título de Ana Rossetti clasificado como narrativa contemporánea y novela juvenil. Ediciones Siruela lo publica en 196 páginas, una extensión mayor que la de otros volúmenes de la misma colección citados como afines.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Rase otra vez: 346 (Las Tres Edades), de Ana Rossetti, por compartir autora y colección indicada en el título. También se acerca a Una mano de santos: 55 (Las Tres Edades), aunque cambia el número de colección que muestra cada título.",
+      "texto": "Una mano de santos: 55 (Las Tres Edades) y Rase otra vez: 346 (Las Tres Edades) comparten colección y autora, Ana Rossetti, con El libro de las ciudades: 312 (Las Tres Edades). Punto umbrío (Poesía) cambia a poesía, mientras estos tres se mantienen en Las Tres Edades.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788478443727",
         "isbn-9791388032554",
-        "isbn-9788478443727"
+        "isbn-9788494880018"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8e8c07d125ba264",
+  "fuente_hash": "01e0838a3cff200c",
   "origen": "meta-web"
 }

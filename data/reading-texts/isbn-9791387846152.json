@@ -4,45 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de los relatos de Jorge Luis Borges y de la lectura breve y concentrada. Quien busque una novela larga o una lectura infantil no encontrará ese formato en sus 128 páginas.",
+      "texto": "El informe Brodie (Hispánica) ofrece narrativa breve de Jorge Luis Borges en una edición de 128 páginas. Su clasificación como literatura mundial y relatos lo sitúa entre las colecciones literarias para adultos. La extensión permite abordar este libro del autor de forma independiente, sin recurrir a una recopilación de todos sus cuentos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición es Tapa blanda · Alfaguara, en castellano, con publicación editorial el 2026-06-04. El informe Brodie (Hispánica), de Jorge Luis Borges, tiene 128 páginas en este formato. Con esa extensión, se termina en una o dos sesiones y se guarda o se regala sin que ocupe mucho sitio en la estantería.",
-      "evidencias": [
-        "edicion",
-        "idioma",
-        "fecha_publicacion",
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y forma breve con El Aleph (Hispánica), de Jorge Luis Borges, aunque cada volumen reúne relatos distintos. Frente a Cuentos completos (edición especial en tapa dura), de Jorge Luis Borges, que reúne todos los cuentos del autor, El informe Brodie (Hispánica) ofrece una selección mucho más corta.",
+      "texto": "El Aleph (Hispánica) comparte con El informe Brodie (Hispánica) su pertenencia a la narrativa breve de Jorge Luis Borges. Ambos son libros individuales de relatos publicados por Alfaguara, mientras que Cuentos completos (edición especial en tapa dura) reúne el conjunto de sus cuentos. El informe Brodie ofrece una recopilación concreta de 128 páginas frente al alcance general de Cuentos completos.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466392297",
-        "isbn-9791387846114"
+        "isbn-9791387846114",
+        "isbn-9788466392297"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71b111b13c9e4020",
-  "origen": "meta-web"
+  "fuente_hash": "acc83477ee777124",
+  "origen": "copilot-web"
 }

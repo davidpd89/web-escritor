@@ -4,36 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los clásicos literarios que buscan una obra breve de Virginia Woolf. Sus 128 páginas permiten acercarse a la autora sin abordar una novela extensa, aunque responde menos a quienes prefieren lecturas de géneros especializados como el terror o la fantasía.",
+      "texto": "Flush, un cocker de pelaje cobrizo, protagoniza en 128 páginas la biografía que Virginia Woolf cruza con la vida de Elizabeth Barrett Browning. Quien busque un clásico breve narrado desde el animal tiene aquí esa mirada sobre la sociedad de la época.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de un volumen compacto de 128 páginas para leer en casa o transportar habitualmente. La edición Kindle facilita la lectura en dispositivos electrónicos y permite ajustar el tamaño de la letra.",
+      "modulo": "encaje_documentado",
+      "texto": "Flush acompaña a Elizabeth Barrett Browning y su presencia altera la vida de la poetisa, mientras él se adapta a ella. Desde el perro se observan la sociedad de su época, la aristocracia canina y los vínculos entre especies.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Flush (edición ilustrada): Biografía de un perro comparte con este libro la autoría de Virginia Woolf, pero incorpora la aportación artística de Iratxe López de Munáin. Al faro: Nueva traducción al español: 82 (Clásicos en español) ofrece otra aproximación a la misma escritora, centrada en las relaciones familiares y una excursión pendiente.",
+      "texto": "Flush (edición ilustrada): Biografía de un perro, de Virginia Woolf e Iratxe López de Munáin, es la misma historia en edición ilustrada, frente a esta edición de Ediciones Godot traducida por María Marcela Alonso. Noche y día, de Virginia Woolf, cambia al cocker por una historia de amor y comedia de costumbres.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
+        "traduccion",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781836472568",
-        "isbn-9788426406040"
+        "isbn-9788426406040",
+        "isbn-9786073878517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f809c47f3f1d50c2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "40bc511bccf7d865",
+  "origen": "meta-web"
 }

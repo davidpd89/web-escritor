@@ -4,33 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que empiezan y para quien busca cuentos de animales con texto breve. La Luciérnaga y la Lechuza (El rincón de las luciérnagas), de Rosa Gracia Campillo, tiene 24 páginas y se inscribe en infantil, así que no encaja con quien busca novela o información extensa.",
+      "texto": "El rincón de las luciérnagas arranca con la luciérnaga y la lechuza de Rosa Gracia Campillo, antes de la mariquita del segundo volumen. Son 24 páginas infantiles sobre animales y desarrollo personal y social, publicadas el 23 de noviembre de 2026.",
       "evidencias": [
+        "saga_amazon",
         "titulo",
         "autores",
+        "afines_catalogo",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 24 páginas, en la edición de Rosa Gracia Campillo. Ese formato corto de La Luciérnaga y la Lechuza (El rincón de las luciérnagas), de Rosa Gracia Campillo, se abre completo sobre mesa, se guarda en mochila infantil y deja ver la página a tamaño real; para esa extensión no existe versión Kindle que obligue a pantalla.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "autores",
-        "edicion"
+        "genero_amazon",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y autora con La Luciérnaga y la Mariquita (El rincón de las luciérnagas), de Rosa Gracia Campillo. Ambos pertenecen a El rincón de las luciérnagas y plantean encuentros entre insectos, cambia el interlocutor de la luciérnaga, de la mariquita a la lechuza.",
+      "texto": "La Luciérnaga y la Mariquita (El rincón de las luciérnagas) continúa la serie con una mariquita entre flores de manzano. Este título es el número 1 de 2 y presenta antes a la luciérnaga con la lechuza.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "saga_amazon",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788409940158"
@@ -39,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fb70e7dccaff5a1",
+  "fuente_hash": "7f74750e0d0f6b29",
   "origen": "meta-web"
 }

@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que quieren leer solos un cuento de Enredados, con fantasía y aventuras en 32 páginas. No encaja con quien busque una historia extensa de Disney para varias sesiones de lectura.",
+      "texto": "Lectura autónoma de 32 páginas plantea Enredados. Voy a leer: Un cuento para leer solo, firmado por Disney y editado por Libros Disney en tapa dura. La fecha de publicación 2026-09-09 y la ruta Infantil y juvenil > Edad sin indicar > Ficción literaria sitúan la propuesta como un cuento breve de aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege un cuento breve de 32 páginas que se manipula y se relee con frecuencia. No consta formato Kindle, así que la lectura queda ligada al ejemplar físico de Libros Disney.",
-      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Vaiana 2. Pequeños tesoros Disney en la autoría de Disney, aunque este título se presenta como Voy a leer: Un cuento para leer solo y aquel como Pequeños tesoros Disney. Frente a Pesadilla antes de Navidad. La sombra sobre la reina de Halloween, de Megan Shepherd, Disney, aquí el centro es Enredados y la autoría consignada es solo Disney.",
+      "texto": "Conecta con Vaiana 2. Pequeños tesoros Disney, de Disney por el anclaje en franquicias de animación, aunque Enredados. Voy a leer: Un cuento para leer solo prioriza la lectura individual breve frente a la extensión antológica de 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, de Disney. Tampoco comparte el tono oscuro de Pesadilla antes de Navidad. La sombra sobre la reina de Halloween, de Megan Shepherd, Disney.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387901929",
-        "isbn-9791387901868"
+        "isbn-9791387901868",
+        "isbn-9791387901516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "641799056bed0535",
-  "origen": "meta-web"
+  "fuente_hash": "cc3dd7866fcf8287",
+  "origen": "gemini-web"
 }

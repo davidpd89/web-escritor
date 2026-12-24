@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en conocer la historia del narcotráfico mexicano desde la no ficción. Por su temática, encaja menos con quienes buscan una novela policíaca o una lectura de entretenimiento desvinculada de acontecimientos reales.",
+      "texto": "Quienes buscan comprender el funcionamiento del narcotráfico en México encuentran una investigación periodística sobre sus conexiones con las instituciones. Anabel Hernández estudia el ascenso de Joaquín Guzmán Loera dentro de un contexto de corrupción y deterioro institucional.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La versión abreviada incorpora una actualización posterior a la captura, dos características que distinguen esta revisión del trabajo de Anabel Hernández. El volumen en castellano, con cubierta flexible y 544 páginas, tiene como fecha editorial el 26 de enero de 2027.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El asunto central es la evolución histórica del narcotráfico en México, abordada por Anabel Hernández. Esta edición presenta una versión abreviada y actualizada de la obra, con un enfoque vinculado a la historia y la política.",
+      "texto": "La investigación examina la participación de empresarios, responsables políticos y agentes policiales en el crecimiento de las organizaciones narcotraficantes. Anabel Hernández analiza el poder adquirido por figuras como Caro Quintero y Don Neto desde la perspectiva de sus conexiones con sectores aparentemente legales de la sociedad mexicana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 544 páginas y permite consultar pasajes concretos sobre el papel. Kindle facilita el transporte y la lectura en dispositivos electrónicos, mientras que el audiolibro permite seguir la obra sin necesidad de dedicar tiempo exclusivo a la lectura visual.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y temática con El traidor: El diario secreto del hijo del Mayo, el rey del narcotráfico (Ocio, entretenimiento y viajes). Mientras este último centra su atención en un testimonio personal, la obra de Anabel Hernández sobre los señores del narcotráfico adopta una perspectiva histórica más amplia.",
+      "texto": "El traidor: El diario secreto del hijo del Mayo, el rey del narcotráfico (Ocio, entretenimiento y viajes) comparte el interés por las figuras centrales del crimen organizado mexicano. Su planteamiento gira alrededor del diario del hijo del Mayo, mientras que Los Señores del Narco: La Historia Real del Narcotráfico En México (Edición Abreviada Y Actualizada Tras La Captura) / Narcoland: The Mexican Drug Lords and Their Godfathers examina una red más amplia de intereses criminales e institucionales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788425370779"
@@ -42,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "037197757cec18e9",
+  "fuente_hash": "565dab803bbd8cb7",
   "origen": "chatgpt-web"
 }

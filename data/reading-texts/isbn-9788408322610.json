@@ -4,51 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la poesía épica, las aventuras clásicas y las obras de Homero. Su extensión de 960 páginas y su naturaleza poética encajan menos con quienes buscan una novela breve de estructura contemporánea.",
+      "texto": "960 páginas reúnen Ilíada y Odisea de Homero en un estuche de Austral Editorial. Amazon lo colocó nº 1 en Poesía antigua y clásica el 2026-12-23, dentro de Poesía épica.",
       "evidencias": [
-        "autores",
-        "categorias",
         "numero_paginas",
-        "afines_catalogo"
+        "titulo",
+        "autores",
+        "editorial",
+        "mas_vendidos_amazon",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Austral Editorial reúne la Ilíada y la Odisea en un estuche de edición limitada con cantos decorados. La edición está publicada en castellano, presenta encuadernación en tapa dura y suma 960 páginas.",
+      "texto": "Cantos decorados y estuche definen esta edición limitada de Austral Editorial del 2026-06-03. Incluye Ilíada y Odisea juntas en 960 páginas, frente a volúmenes sueltos de cada poema.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "idioma",
+        "fecha_publicacion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege los volúmenes durante su conservación y las sucesivas consultas. Con 960 páginas, un estuche y cantos decorados, esta presentación tiene una orientación física hacia la biblioteca personal y el regalo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Odisea. Edición limitada con cantos decorados comparte autoría y acabado decorativo con este estuche. La diferencia reside en el contenido: aquella edición se centra en la Odisea, mientras que el estuche reúne también la Ilíada.",
+      "texto": "Odisea. Edición limitada con cantos decorados comparte cantos decorados, pero contiene solo Odisea. Pack Homero (contiene: La odisea | La Ilíada) (Ediciones Conmemorativas) también junta ambos, en Ediciones Conmemorativas y no en este estuche de Austral Editorial.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788408322108",
-        "isbn-9788427255982"
+        "isbn-9788427255982",
+        "isbn-9788491058144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f645e994db9a0da8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ddff97c73d4b8ec2",
+  "origen": "meta-web"
 }

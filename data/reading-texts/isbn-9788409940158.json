@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores pequeños que empiezan con cuentos de animales, por sus 32 páginas en castellano y su inclusión en infantil. No encaja con quien busque novela juvenil larga, porque La Luciérnaga y la Mariquita (El rincón de las luciérnagas) de Rosa Gracia Campillo es un álbum corto pensado para lectura compartida.",
+      "texto": "Una mariquita llegada del otro lado del río despierta a la luciérnaga entre flores de manzano y le confía un sueño secreto. De 3 a 8 años, Rosa Gracia Campillo trata amistad y contar lo que se siente en el segundo volumen de El rincón de las luciérnagas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "edad_recomendada",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La Luciérnaga y la Mariquita (El rincón de las luciérnagas) aguanta bien el uso repetido de 32 páginas y el pase de mano en mano. Es el único formato disponible, en edición de Rosa Gracia Campillo en castellano.",
+      "modulo": "como_se_utiliza",
+      "texto": "Buscar detalles escondidos en las ilustraciones es el juego final, junto a curiosidades de mariquitas. También incluye cómo nació la historia y la relación de primas entre luciérnagas y mariquitas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La Luciérnaga y la Lechuza (El rincón de las luciérnagas), de Rosa Gracia Campillo es el título más cercano: misma autora, misma colección y misma protagonista luciérnaga, cambia la compañera de mariquita a lechuza. Ambos comparten extensión corta y enfoque infantil con toque de autoayuda.",
+      "modulo": "edad_y_formato",
+      "texto": "Cuadrado de 21.59 × 0.2 × 21.59 cm y 113 g, suma 32 páginas para 3 a 8 años. Al cuento de la mariquita se añaden curiosidades, parentesco entre luciérnagas y mariquitas y búsqueda de detalles en ilustraciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788409940134"
+        "medidas_y_peso",
+        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "lecturas_afines: repite otro bloque",
+    "faltan módulos: lecturas_afines"
+  ],
   "version": 3,
-  "fuente_hash": "8da5165397b1401a",
+  "fuente_hash": "5795a428940f6747",
   "origen": "meta-web"
 }

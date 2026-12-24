@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obra completa: 997 (Básica de Bolsillo), de Federico García Lorca, reúne su producción literaria bajo una propuesta de obra completa. La clasificación incluye poesía, relatos y narrativa juvenil, por lo que el volumen permite abordar distintas formas de escritura del autor. Su extensión de 4316 páginas corresponde a una recopilación amplia.",
+      "texto": "4316 páginas separan esta Obra completa: 997 (Básica de Bolsillo) de una lectura breve de Federico García Lorca. La edición de Ediciones Akal de 2008 reúne en un solo volumen materiales clasificados como historia, novela juvenil, relatos y poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 4316 páginas de Obra completa: 997 (Básica de Bolsillo) corresponden a una edición en tapa blanda de Ediciones Akal. Publicada en castellano en noviembre de 2008, pertenece a Básica de Bolsillo y lleva el número 997. La extensión distingue este volumen recopilatorio de las ediciones centradas en una obra individual de Federico García Lorca.",
+      "modulo": "lecturas_afines",
+      "texto": "Obra selecta de Federico García Lorca (AUSTRAL EDICIONES ESPECIALES) plantea una selección, mientras que este tomo se presenta como Obra completa: 997 (Básica de Bolsillo). La casa de Bernarda Alba (CLÁSICOS - Clásicos Hispánicos) reduce el foco a una sola pieza teatral de Federico García Lorca.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467036848",
+        "isbn-9788431685034",
+        "isbn-9788469833704",
+        "isbn-9788421825488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78fb5526fbd21d2d",
-  "origen": "copilot-web"
+  "fuente_hash": "f5b69368b20b1fc7",
+  "origen": "meta-web"
 }

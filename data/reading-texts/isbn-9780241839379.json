@@ -4,39 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La civilización azteca es el centro de esta enciclopedia visual juvenil de DK, concebida para niños interesados en la historia de los grandes imperios. Los aztecas (Civilizaciones antiguas para niños): La vida en la era de un gran imperio (Enciclopedia visual juvenil) plantea una aproximación histórica centrada en una civilización concreta.",
+      "texto": "Juveniles a partir de 12 años interesados en la historia de los aztecas encuentran en esta enciclopedia visual un recorrido por la vida en la era de un gran imperio. Sus 160 páginas en tapa dura orientan el enfoque hacia el pasado azteca y los lugares y culturas asociados a esa civilización. Quienes busquen una novela o una guía práctica de viaje no hallarán aquí ese formato.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "DK publica este volumen sobre los aztecas en tapa dura, con 160 páginas en castellano. La edición pertenece a la línea de enciclopedias visuales juveniles y está identificada con el ISBN 9780241839379.",
-      "evidencias": [
-        "editorial",
+        "genero_amazon",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "titulo",
-        "isbn13"
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual) comparte con el libro sobre los aztecas el estudio histórico de una civilización, pero se centra en la cultura griega y su legado. Mientras Antigua Grecia recorre más de tres mil años de historia, el volumen de los aztecas pertenece a una colección concebida para niños.",
+      "texto": "Frente a Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual), de DK, este título centra su foco en la civilización azteca y en un tramo juvenil desde los 12 años, mientras el volumen griego abarca más de tres mil años de historia y cultura mediterránea. También comparte catálogo con Mapas: Historia anotada de la cartografía (Mapa a mapa) (Enciclopedia visual), de DK, aunque allí manda la evolución de los mapas y no la vida cotidiana de un imperio concreto.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "genero_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9780241804582",
         "isbn-9780241837610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b46e7466621a3040",
-  "origen": "copilot-web"
+  "fuente_hash": "55f2d6a66f9f077e",
+  "origen": "gemini-web"
 }

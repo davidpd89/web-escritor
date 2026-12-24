@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oscuridad entre paréntesis acompaña a Oscura Rendición, de Gonçalo Fernandes Correia, en una historia de fantasía y romance. Sus 309 páginas se dirigen a quien sigue ese cruce entre rendición y oscuridad anunciado en el título.",
+      "texto": "Isabella DeLacroix, heredera de un clan vampírico europeo, protagoniza un dark romance paranormal ambientado en París. Gonçalo Fernandes Correia lo presenta como número 1 de Oscuridad, con 309 páginas y contenido erótico según su clasificación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Oscura Rendición (Oscuridad) se publicó el 18 de diciembre de 2026 en tapa blanda, con Gonçalo Fernandes Correia como autor y como editorial. Son 309 páginas en castellano, con ISBN 9788409966097. La referencia entre paréntesis, Oscuridad, ayuda a distinguir esta edición al buscarla.",
+      "modulo": "encaje_documentado",
+      "texto": "París funciona como tablero de poder, pasión y traición tras el 250.º aniversario de Isabella DeLacroix. Dos hombres reclaman su atención mientras ella decide entre libertad y deseo dentro de rituales y secretos de su clan.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Oscura (edición limitada) (El Bosque Voraz 2) (Campaña | Ahora por menos) es secuela de Anatema y enfrenta a Maevyth y Zevander a un poder malévolo, mientras Oscura Rendición (Oscuridad) abre la serie Oscuridad con Isabella DeLacroix en París. Reino de magia oscura nº 01 Un pacto sangriento: 1 (Romantasy) parte de un pacto de Samara con un prisionero; aquí el conflicto nace de un clan vampírico.",
       "evidencias": [
         "titulo",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "saga_amazon",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466395434",
+        "isbn-9788445022726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6ccefd2c0267043",
+  "fuente_hash": "66a2ef78b17935b8",
   "origen": "meta-web"
 }

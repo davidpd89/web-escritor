@@ -4,43 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ali Hazelwood firma La hipótesis del amor, una novela de romance contemporáneo de 440 páginas publicada por Contraluz. Su extensión la sitúa entre las novelas largas de la autora dentro de este catálogo, con una hipótesis como eje del título.",
+      "texto": "Ali Hazelwood firma esta novela romántica contemporánea de 440 páginas publicada por Contraluz. Su clasificación erótica sitúa La hipótesis del amor en lectura adulta, dentro del romance actual.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Contraluz presenta La hipótesis del amor como libro de bolsillo en tapa blanda, con 440 páginas. Es el único formato registrado para la edición en castellano del 2024-05-16.",
-      "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La química del amor y La teoría del amor comparten con La hipótesis del amor a Ali Hazelwood y el vocabulario científico en el título. La diferencia visible está en el concepto que encabeza cada novela: hipótesis frente a química y teoría.",
+      "texto": "La química del amor y La teoría del amor comparten autora y planteamiento romántico con títulos científicos. Novia (Romantasy) se separa de La hipótesis del amor al anunciarse como romantasy, no como contemporánea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "genero_amazon"
       ],
       "enlaces": [
         "isbn-9788419822185",
-        "isbn-9788419822192"
+        "isbn-9788419822192",
+        "isbn-9791387739058"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6e337f5fc0691d3",
+  "fuente_hash": "6047deb47fad21ab",
   "origen": "meta-web"
 }

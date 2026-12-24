@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pedro J. Torres Muñoz presenta Una celebración inolvidable dentro del misterio, en 203 páginas. Quien busca una novela breve de ese género tiene aquí un título único de 38ediciones.",
+      "texto": "Pablo se muda a una urbanización tras un desamor y queda ante un acontecimiento fatal ligado a un evento del vecindario. El suspense psicológico se apoya en su curiosidad por saber qué ha ocurrido realmente.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "203 páginas en tapa blanda componen la edición de 38ediciones firmada por Pedro J. Torres Muñoz. los formatos disponibles no suma otra versión a Una celebración inolvidable.",
+      "modulo": "encaje_documentado",
+      "texto": "Un cambio de vida buscado para superar un desamor se vuelve peligroso para Pablo. La lectura avanza entre templanza, cordura y una encrucijada en la urbanización.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Malas raíces (Narrativa) parte del regreso de Sierra a la isla de Santa Cecilia. Una celebración inolvidable arranca con la mudanza de Pablo a una urbanización y un evento vecinal con desenlace fatal.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399297928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bcb9369c6a3c1640",
+  "fuente_hash": "818d83b10fbe4710",
   "origen": "meta-web"
 }

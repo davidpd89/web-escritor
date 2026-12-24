@@ -3,46 +3,48 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de las aventuras de Stitch y de los cuentos relacionados con la vida escolar. Sus 28 páginas se ajustan a lecturas breves, frente a las narraciones infantiles de mayor extensión.",
+      "modulo": "como_se_utiliza",
+      "texto": "El libro de cartón de 28 páginas de Stitch. Stitch va al colegio. Pequecuentos permite pasar hojas gruesas sin depender de un lector autónomo. Funciona como lectura guiada o de apoyo junto a títulos de la misma línea como Pequeña Biblioteca Disney. Stitch es educado.",
       "evidencias": [
         "titulo",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "El formato de cartón permite compartir la lectura entre un adulto y un niño mientras este manipula las páginas. La temática escolar también permite conversar sobre las experiencias cotidianas en el colegio durante la lectura.",
-      "evidencias": [
-        "edicion",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura está realizada en cartón, un material que facilita la manipulación infantil y resiste el uso frecuente. Sus 28 páginas permiten organizar sesiones breves de lectura compartida.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte personajes y autoría con 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos (Disney. Lilo & Stitch). La diferencia está en la propuesta de lectura: el recopilatorio reúne varias historias, mientras que este peque cuento se centra en una aventura escolar.",
+      "texto": "Respecto a Zootrópolis 2. Pequecuentos, Stitch. Stitch va al colegio. Pequecuentos comparte la fórmula de cuento corto de la colección, pero se apoya en la rutina escolar del personaje. Con Agente Stitch 4. Doble desafío: Narrativa mantiene el protagonista, aunque se aleja del formato de cartón de 28 páginas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "edicion",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387901158",
+        "isbn-9791387901493"
+      ]
+    },
+    {
+      "modulo": "para_quien",
+      "texto": "Stitch protagoniza este pequescuento centrado en ir al colegio, un relato breve de aventuras de Disney para público infantil. Editado por Libros Disney en castellano, abarca 28 páginas en formato reducido.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791387901516"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "42e3f5e2748c4c3b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e730394907204ad5",
+  "origen": "gemini-web"
 }

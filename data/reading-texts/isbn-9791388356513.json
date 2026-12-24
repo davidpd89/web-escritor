@@ -1,32 +1,40 @@
 {
   "id": "isbn-9791388356513",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Roberto Vudoyra titula Corte/frecuencia: 652 un libro de poesía de 98 páginas. La barra del título y su brevedad lo presentan para quien elige poesía contemporánea en volumen corto.",
+      "texto": "Roberto Vudoyra escribe sobre llamadas interrumpidas, recuerdos fragmentados y silencios en 98 páginas. Quien lee poesía experimental sobre tecnología, identidad y soledad encuentra ese planteamiento en Corte/frecuencia: 652.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Valparaíso Ediciones edita Corte/frecuencia: 652 en tapa blanda, en castellano y con 98 páginas. No consta otra encuadernación entre los formatos disponibles de este libro de Roberto Vudoyra.",
+      "modulo": "encaje_documentado",
+      "texto": "Música, cine, física y nuevas tecnologías aportan imágenes para convertir cuerpo, memoria y deseo en señales. La pregunta de fondo es qué ocurre cuando las palabras nunca llegan a su destino.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Reeducación química ―ou san Antón en la orilla―: 21 (Poéticas del desencuentro) es experimental y plurilingüe sobre paternidad e identidad, frente a las señales y llamadas de Roberto Vudoyra. Advenir nombra lo que sucede y lo que está por llegar, un eje temporal distinto a la fragilidad de los vínculos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410212749",
+        "isbn-9791399079395"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e82b2235a5f2142a",
+  "fuente_hash": "84dcc54eb3e347b1",
   "origen": "meta-web"
 }

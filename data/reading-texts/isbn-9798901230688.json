@@ -4,34 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía con romance y aventuras en una novela de 496 páginas de Katee Robert. Quien prefiera una lectura breve o sin componente romántico tendrá aquí una extensión considerable y ese cruce de géneros.",
+      "texto": "Kestrel compite como Campeona de la Luna en las Pruebas del Tarot, tras la ejecución de su madre, antigua ganadora y gobernante de la Cinque. Katee Robert combina torneo, alianzas y del odio al amor en 496 páginas de fantasía romántica.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
+        "numero_paginas",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El tarot ordena el mundo y el sistema mágico de esta novela, deudora de Los Juegos del Hambre según su presentación. La Corte Menor, la Cinque y la traición segura en las Pruebas marcan un conflicto de torneo con romance.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Cantos pintados distinguen esta edición limitada de Plaza & Janés, fechada el 22 de diciembre de 2026. El título añade The Tarot Trials (Limited Sprayed Edges Edition) y mantiene las 496 páginas en castellano.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición se distingue por ser limitada y llevar cantos pintados, como indica el título Las Pruebas del Tarot (Edición Limitada Con Cantos Pintados) / The Tarot Trials (Limited Sprayed Edges Edition). Se publica en castellano, en tapa blanda y con 496 páginas.",
+      "modulo": "lecturas_afines",
+      "texto": "La corte de la reina vampira (Matchstories Romántica Fantasy) comparte autora, Katee Robert, y el cruce de romance y fantasía que anuncia su colección. Dioses eléctricos (Electric Idol): Serie Dark Olympus, 2 (Bestseller) pertenece a una serie numerada, mientras aquí el eje es el torneo de Kestrel en las Pruebas del Tarot.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que la elección pasa por cuidar los cantos pintados de esta edición limitada. Sus 496 páginas piden un rato de lectura en casa o una bolsa amplia para transportarlo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055049",
+        "isbn-9788427052789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47ef4aed0373f18a",
+  "fuente_hash": "5f4cd2972b9e3393",
   "origen": "meta-web"
 }

@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere en El robo de los ptolomeos: Y otras distracciones memorables en la Biblioteca Nacional (ENSAYO), de Carlos García Santa Cecilia, un ensayo extenso sobre la Biblioteca Nacional. No encaja con quien busca ficción o un texto breve, porque son 428 páginas centradas en arte y diseño, historia y ensayo.",
+      "texto": "Biblioteca Nacional de España, robos de obras valiosas y mercado de joyas bibliográficas forman el núcleo de Carlos García Santa Cecilia. Sus veinticinco años de trabajo en la BNE y los testimonios de trabajadores sostienen una lectura para quien sigue archivos, bibliotecas y patrimonio impreso.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El robo de los ptolomeos: Y otras distracciones memorables en la Biblioteca Nacional (ENSAYO) está disponible en tapa blanda, con 428 páginas de MAR Editor. Ese formato hace más llevadero un volumen de este grosor para lectura seguida y para anotaciones.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Leonardo da Vinci, Claudio Ptolomeo, Galileo Galilei y Joan Blaeu aparecen entre los autores de piezas sustraídas o codiciadas. Notas extensas y un capítulo cierre, Mapas robados, completan el rastreo de Carlos García Santa Cecilia por la Biblioteca Nacional.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calavera: Una historia cultural del símbolo eterno comparte el gusto por seguir un objeto cultural a través de anécdotas y leyendas. Carlos García Santa Cecilia se concentra en robos concretos de la Biblioteca Nacional de España; Mery Cuesta sigue un símbolo, la calavera, como hilo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434441187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "beb61941458a86cf",
+  "fuente_hash": "839421674366adbf",
   "origen": "meta-web"
 }

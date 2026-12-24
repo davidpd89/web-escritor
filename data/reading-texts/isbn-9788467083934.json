@@ -4,56 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la novela negra y de reconstruir un crimen a partir de pistas y testimonios. No encaja con quien busque acción continua ni con quien prefiera conocer la resolución desde el principio.",
+      "texto": "Quienes disfrutan reconstruyendo enigmas criminales a partir de secretos personales tienen aquí una novela de investigación detectivesca. El conocimiento que posee Roger Ackroyd sobre un envenenamiento anterior constituye uno de los elementos centrales de la intriga.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "titulo"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una investigación detectivesca centrada en Roger Ackroyd, un hombre que sabía demasiado sobre un envenenamiento. La lectura avanza por lo que los personajes sabían y callaron, hasta el enigma final.",
+      "texto": "El misterio combina investigación criminal y relaciones sentimentales comprometidas por delitos anteriores. La mujer amada por Roger Ackroyd está vinculada al envenenamiento de su primer marido, circunstancia que introduce el pasado de los personajes en el conflicto detectivesco.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Editorial Espasa usa tapa dura con sobrecubierta y cantos tintados. La solución queda guardada en un sobre cerrado que se abre al terminar la lectura, dentro de un volumen de 272 páginas.",
+      "texto": "Los cantos tintados y un sobre cerrado que contiene la solución del misterio distinguen esta versión especial de Editorial Espasa. Publicada en castellano, reúne 272 páginas bajo una cubierta rígida con sobrecubierta.",
       "evidencias": [
-        "edicion",
+        "titulo",
         "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 272 páginas y los cantos tintados se conservan mejor para la relectura y el regalo. En tapa blanda resulta más manejable, en Kindle se lleva entero en el móvil y en audiolibro se escucha la investigación sin leer.",
-      "evidencias": [
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El enigmático míster Quin, de Agatha Christie, comparte autora y misterio, pero reúne doce relatos en lugar de una novela con un solo enigma. Asesinato en el campo de golf (Biblioteca Agatha Christie), de Agatha Christie, se acerca más por ser también una investigación larga de la misma autora.",
+      "texto": "El enigmático míster Quin comparte con esta novela de Agatha Christie el interés por situaciones misteriosas que requieren esclarecimiento. La diferencia principal está en la estructura: aquel volumen reúne doce relatos, mientras que la historia de Roger Ackroyd desarrolla su enigma dentro de una sola novela.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408331520",
-        "isbn-9788467083507"
+        "isbn-9788408331520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79ace50bb7189e57",
-  "origen": "meta-web"
+  "fuente_hash": "43873280f6835893",
+  "origen": "chatgpt-web"
 }

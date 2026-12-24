@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía épica, las aventuras clásicas y los viajes literarios. Quienes prefieran una novela de aventuras contemporánea encontrarán una propuesta perteneciente a otra tradición literaria.",
+      "texto": "Homero aparece como autor de una Odisea incluida por la editorial en viajes y poesía. Sus 448 páginas en castellano la sitúan como lectura del poema épico, no como novela contemporánea.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada se distingue por los cantos decorados y su presentación en formato de bolsillo. Austral Editorial publica la obra en castellano, con 448 páginas y encuadernación en tapa blanda.",
+      "texto": "Homero llega con cantos decorados en Austral Editorial, en una presentación limitada de 448 páginas en libro de bolsillo. Su fecha editorial es 2026-06-03 y la editorial lo incluye en viajes y poesía. Frente al Estuche Ilíada & Odisea. Edición limitada con cantos decorados, esta ficha contiene solo Odisea.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
+        "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo facilita el transporte de sus 448 páginas durante los desplazamientos. Los cantos decorados añaden un componente ornamental al ejemplar físico que también puede tener interés como regalo.",
+      "modulo": "lecturas_afines",
+      "texto": "Estuche Ilíada & Odisea. Edición limitada con cantos decorados reúne ambos poemas, mientras esta ficha contiene solo Odisea. Pack Homero (contiene: La odisea | La Ilíada) (Ediciones Conmemorativas) también junta los dos títulos de Homero.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408322610",
+        "isbn-9788427255982",
+        "isbn-9788491058144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81af6cd7817f40d5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "305f666d0ff3278d",
+  "origen": "meta-web"
 }

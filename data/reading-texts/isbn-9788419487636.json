@@ -4,36 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Toy Story. El nuevo juguete usa letra MAYÚSCULA en 48 páginas para quien está aprendiendo a leer. Quien ya lee textos largos sin apoyo encontrará una propuesta demasiado guiada.",
+      "texto": "Pensado para aprender a leer con letra mayúscula, este volumen de 48 páginas de Disney y Cliper Plus gira en torno a El nuevo juguete dentro de Toy Story. En la ficha editorial aparece vinculado a aventuras y ficción literaria en tapa blanda.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "48 páginas en tapa blanda se manejan bien en sesiones cortas de lectura inicial. El papel permite seguir la letra MAYÚSCULA con el dedo y volver atrás sin depender de una pantalla.",
-      "evidencias": [
-        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney) comparte Toy Story y la letra MAYÚSCULA. Este título se presenta como historia para aprender a leer, no como cómic.",
+      "texto": "A diferencia de Toy Story 5 (Disney-Pixar. La historia completa): Con actividades educativas en el interior (Aprendo con Disney), este ejemplar de 48 páginas se centra en la letra mayúscula de Cliper Plus. Respecto a Agente Stitch 4. Doble desafío: Narrativa, ambos salen del catálogo de Disney, aunque este título mantiene el foco en el juguete nuevo de Toy Story.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788419487889",
-        "isbn-9788419487704"
+        "isbn-9788419487711",
+        "isbn-9791387901493"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61e31f4e3100d156",
-  "origen": "meta-web"
+  "fuente_hash": "2b629792363b6778",
+  "origen": "gemini-web"
 }

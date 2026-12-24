@@ -4,46 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuel corona da nombre a este volumen de Mónica García Martínez, clasificado en arte y diseño. La edición en castellano tiene 100 páginas. El interés se concentra en la figura que anuncia el título, no en un lugar como ocurre en otros títulos de la autora.",
+      "texto": "Manuel corona es la figura nombrada en las 100 páginas de Mónica García Martínez para Ceiba World Music. Su publicación en castellano queda clasificada por Amazon entre los libros de música.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Manuel corona, de Mónica García Martínez, sale en tapa blanda en Ceiba World Music, en castellano. Son 100 páginas clasificadas en arte y diseño, con publicación editorial el 6 de diciembre de 2026. Kindle y audiolibro quedan fuera de los formatos disponibles para este volumen centrado en Manuel corona.",
-      "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
-        "edicion",
         "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "categorias",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carlos Gardel - la voz del tango, de Mónica García Martínez, comparte autora y un protagonista nombrado. Manuel corona cambia el foco a otra figura, sin la referencia al tango del título afín.",
+      "texto": "Sindo Garay y Carlos Gardel - la voz del tango comparten con Manuel corona a Mónica García Martínez y un nombre musical al frente, pero cada volumen cambia la figura nombrada. Las damas del Bolero se aparta de ese esquema: lo firma Federico Garcia Antonio y reúne a varias damas en torno al Bolero. Manuel corona queda así como la opción centrada en Manuel corona, en 100 páginas de Ceiba World Music clasificadas en música.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "editorial",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9791388158872"
+        "isbn-9791388158872",
+        "isbn-9791388158810",
+        "isbn-9791388158728"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eea928f38c3e661c",
+  "fuente_hash": "bfdd705ebd29764d",
   "origen": "meta-web"
 }

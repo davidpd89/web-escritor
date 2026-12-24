@@ -4,34 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos en castellano de Irène Némirovsky y quiere tres piezas cortas reunidas en 144 páginas, con edición de Olañeta Ediciones. No encaja con quien busca novela larga de la misma autora o un libro de poesía. Su fecha editorial de 2026-10-28 lo sitúa como reedición reciente en tapa blanda.",
+      "texto": "Irène Némirovsky reúne aquí Las orillas dichosas, el eco y domingo en el número 212 de Centellas, con 144 páginas en Olañeta Ediciones. Amazon lo clasifica simplemente como Novela y la editorial lo incluye en narrativa contemporánea.",
       "evidencias": [
+        "autores",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda en Olañeta Ediciones, con 144 páginas. Ese formato permite leer cada relato por separado sin perder el hilo y llevarlo en bolso. Al ser una edición en castellano de 2026-10-28, el texto de Irène Némirovsky queda en un cuaderno manejable.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "fecha_publicacion",
-        "autores",
-        "idioma",
-        "formato_edicion"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a David Golder: 14 (Clásicos), de Irène Némirovsky, comparte autora y editorial en castellano, pero este es un volumen de relatos y no una novela. Con El baile: 178 (Narrativa), de Irène Némirovsky, coincide en tono de crítica social breve, mientras que Las orillas dichosas - el eco - domingo: 212 (Centellas) reúne tres piezas y no una sola historia.",
+      "texto": "El baile: 178 (Narrativa), de Irène Némirovsky y publicada en 1930, combina crítica social y vínculos familiares en una novela representativa de la autora. David Golder: 14 (Clásicos) comparte autoría y colección distinta, mientras este volumen de Centellas agrupa tres piezas bajo Las orillas dichosas - el eco - domingo.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -45,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d67ea10021787e6c",
+  "fuente_hash": "0d40fcdd50dc831c",
   "origen": "meta-web"
 }

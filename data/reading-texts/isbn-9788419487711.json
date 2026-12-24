@@ -4,45 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que disfrutan de las aventuras fantásticas y de las actividades relacionadas con sus lecturas. Su componente educativo lo distingue de los cuentos destinados únicamente a seguir una historia.",
+      "texto": "Toy Story 5 llega en esta edición de Cliper Plus que reúne la historia completa de Disney-Pixar junto con actividades educativas en su interior. Pertenece a la colección Aprendo con Disney y se enmarca en la narrativa infantil de aventuras y fantasía en castellano.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "idioma",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro combina la narración completa con actividades de carácter educativo. Puede utilizarse para alternar momentos de lectura compartida con sesiones dedicadas a realizar las propuestas incluidas en sus páginas.",
+      "texto": "Combina la lectura de la historia completa en sus 72 páginas de tapa dura con actividades educativas integradas en el propio libro. Publicado por Cliper Plus en castellano, alterna el seguimiento de la trama con los ejercicios propuestos.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne la historia y las actividades educativas en 72 páginas. La cubierta rígida proporciona mayor resistencia a la manipulación frecuente durante la lectura infantil y la realización de las actividades.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "edicion",
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Enredados. Voy a leer: Un cuento para leer solo (Disney. Enredados) comparte el público infantil y la autoría de Disney. Aquel título se orienta hacia la lectura autónoma, mientras que este volumen incorpora actividades educativas junto con la narración.",
+      "texto": "Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney) comparte el universo de Toy Story 5 y la colección, pero adopta el formato cómic con letra mayúscula. En contraste, Enredados. Voy a leer: Un cuento para leer solo se enfoca en la lectura autónoma de otro título de Disney.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387901790"
+        "isbn-9791387901790",
+        "isbn-9788419487704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d381760ca61f259",
-  "origen": "chatgpt-web"
+  "fuente_hash": "15a26fd374063eb0",
+  "origen": "gemini-web"
 }

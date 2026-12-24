@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Carlos Martín firma 0047. Lo que el río se lleva, una novela de misterio de 365 páginas. El número 0047 del título y el río anuncian una intriga centrada en lo que se pierde o se arrastra.",
+      "texto": "Elena Voss, inspectora, sigue en Carena el caso de una joven hallada en el río, en 365 páginas. Juan Carlos Martín, criminólogo, sitúa la pesquisa entre corrupción, poder y crimen organizado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "0047. Lo que el río se lleva, de Juan Carlos Martín, se publica el 13 de diciembre de 2026 con Editorial Letra Minúscula. La edición en castellano reúne 365 páginas en tapa blanda. Ese es el formato a elegir para esta novela, frente a una tapa dura, un Kindle o un audiolibro que no figuran entre sus formatos.",
+      "modulo": "encaje_documentado",
+      "texto": "Carena huele a sal y gasolina entre muelles oxidados, y casi nadie cuenta la verdad completa. Máscaras, silencios amenazantes y pistas parciales empujan la investigación hacia el poder, la corrupción y el crimen organizado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lacrima: El agua no olvida (Literatura), de Lucien Arcan, parte del cuerpo de un niño en el río Ebro. 0047. Lo que el río se lleva parte del cuerpo de una joven en Carena y sigue a Elena Voss.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388395147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "404a40281269b191",
+  "fuente_hash": "711b4ffd5445eab6",
   "origen": "meta-web"
 }

@@ -4,41 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere en castellano una historia de crimen y misterio extensa de Dolores Redondo, Premio Planeta 2016, en libro de bolsillo de Booket. No encaja con quien busca una lectura corta o infantil, porque tiene 624 páginas y un entramado de secretos familiares y ambición.",
+      "texto": "Todo esto te daré: Premio Planeta 2016 (Crimen y misterio), de Dolores Redondo, combina narrativa literaria con misterio criminal. Amazon lo sitúa específicamente en procedimientos policíacos y thriller violento, y el catálogo lo relaciona con Esperando al diluvio (Crimen y misterio), otra obra de la autora vinculada al mismo ámbito narrativo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 624 páginas de Booket resultan manejables para llevar en mochila y para relectura en formato bolsillo. Al estar solo en Tapa blanda, no hay alternativa en tapa dura, Kindle o audiolibro.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Esperando al diluvio (Crimen y misterio), de Dolores Redondo, por compartir autora y adscripción a crimen y misterio. Se diferencia de Las que no duermen NASH: Edición limitada a precio especial (Colección Especial), de Dolores Redondo, que parte de un escenario de Valles Tranquilos y secretos enterrados, mientras este título es el Premio Planeta 2016.",
+      "texto": "Los privilegios del ángel (Novela) permite comparar dos orientaciones de la narrativa de Dolores Redondo. Todo esto te daré: Premio Planeta 2016 (Crimen y misterio) aparece asociado a los procedimientos policíacos y al thriller violento; Los privilegios del ángel se clasifica en narrativa contemporánea relacionada con el duelo y la pérdida.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423369492",
-        "isbn-9788423371273"
+        "isbn-9788423369515"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57cfb2979a3837e6",
-  "origen": "meta-web"
+  "fuente_hash": "4f019d46c653b8a7",
+  "origen": "copilot-web"
 }

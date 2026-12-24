@@ -4,40 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cliff Booth protagoniza la nueva novela de Quentin Tarantino tras Érase una vez en Hollywood. Hollywood en 1977, con un doble de acción que ofrece servicios clandestinos, marca su lector.",
+      "texto": "Hollywood, 1977: Clifford Booth ha sido héroe de guerra, doble de acción, barman y proyeccionista de cine. Quentin Tarantino lo recupera tras Érase una vez en Hollywood en una novela de 256 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Héroe de guerra, doble de acción, barman y proyeccionista de cine conviven en Clifford Booth. La década de los años 60 ya pasó en el relato y sus servicios clandestinos mueven la trama.",
+      "texto": "Clifford Booth, ya lejos de los años 60, acepta encargos clandestinos para amigos en Hollywood, 1977. Su pasado como doble de acción, barman y proyeccionista define al protagonista de Quentin Tarantino.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Reservoir Books reparte Las aventuras de Cliff Booth entre tapa blanda de 256 páginas, Kindle y audiolibro. Quentin Tarantino sitúa a Clifford Booth en Hollywood en 1977, y esa triple salida permite elegir impreso, lectura digital o escucha.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Tom Sawyer también se construye alrededor de un protagonista muy reconocible, Tom Sawyer frente a Cliff Booth en Hollywood en 1977. Odisea: Ediciones icónicas aporta la aventura clásica, muy lejos del doble de acción de Quentin Tarantino.",
+      "texto": "Las aventuras de Tom Sawyer, de Mark Twain, comparte título de aventuras y protagonista reconocible, pero Las aventuras de Cliff Booth se queda en Hollywood, 1977. Odisea: Ediciones icónicas, de Homero, es la aventura clásica frente a este doble de acción.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491058762",
@@ -47,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c3f78716f915040",
+  "fuente_hash": "576904d8fcd9e86c",
   "origen": "meta-web"
 }

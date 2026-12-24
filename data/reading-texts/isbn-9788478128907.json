@@ -4,31 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bruno Lanzarote Pérez plantea en Un siglo planeando madrid una lectura breve sobre la planificación de la capital, adecuada para quienes buscan un panorama histórico y urbanístico conciso. Su extensión de 23 páginas encaja con quien quiere una aproximación rápida antes que un tratado extenso.",
+      "texto": "Bruno Lanzarote Pérez resume en 23 páginas un siglo planeando Madrid, en edición grapada del Ayuntamiento de Madrid. La brevedad lo hace distinto de un volumen extenso de urbanismo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición del Ayuntamiento de Madrid se presenta en grapado y tapa blanda, con 23 páginas en castellano y fecha del 12 de diciembre de 2026. No figuran variantes digitales ni en tapa dura en el catálogo.",
+      "modulo": "lecturas_afines",
+      "texto": "Una mirada al Catálogo de Elementos Protegidos de Madrid trata los elementos protegidos de la ciudad. Un siglo planeando madrid recorre en cambio cien años de planeamiento en solo 23 páginas.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788478128891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c58ad3d7588dd89",
-  "origen": "gemini-web"
+  "fuente_hash": "1cb84a91b2e85ee9",
+  "origen": "meta-web"
 }

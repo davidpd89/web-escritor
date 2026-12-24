@@ -4,58 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos que buscan novelas detectivescas de Agatha Christie y disfrutan reconstruyendo un crimen a partir de pistas y sospechosos. La investigación de Miss Marple y el misterio planteado alrededor de una reunión en una casa inglesa definen su lectura; no es una novela centrada en acción o aventuras.",
+      "texto": "Los aficionados al misterio detectivesco tradicional encontrarán una investigación protagonizada por Miss Marple, cuya capacidad de observación e intuición resulta decisiva. El entorno de Chipping Cleghorn sitúa el crimen dentro de una pequeña comunidad rural.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela desarrolla un misterio de habitación cerrada alrededor de un asesinato anunciado públicamente, con Miss Marple como investigadora. La reunión de vecinos y curiosos en el lugar señalado transforma una convocatoria aparentemente extravagante en un caso criminal que exige reconstruir lo sucedido.",
+      "texto": "El misterio detectivesco gira alrededor de un crimen anunciado de antemano en el periódico de Chipping Cleghorn. La concentración de testigos en Little Paddocks y el disparo durante un apagón plantean una investigación en la que las circunstancias del asesinato adquieren especial importancia.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de Booket pertenece a la Colección Especial y presenta la novela en formato de bolsillo, con 288 páginas en castellano. Es una edición de tapa blanda identificada como Se anuncia un asesinato: Edición limitada a precio especial (Colección Especial), de Agatha Christie.",
+      "texto": "Booket publica una versión limitada a precio especial dentro de Colección Especial. El volumen contiene 288 páginas en castellano y se presenta en formato de bolsillo con cubierta flexible.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 288 páginas en un volumen de bolsillo, una presentación física manejable para llevar y leer fuera de casa. Es el formato disponible para esta edición, por lo que la elección no plantea diferencias entre versiones digitales, audiolibro o tapa dura.",
-      "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El misterio de las siete esferas (Biblioteca Agatha Christie) comparte autora y el componente detectivesco, aunque parte de una reunión de amigos en una mansión durante un fin de semana. El asesinato de Roger Ackroyd (Edición especial con cantos tintados) también pertenece a la narrativa de investigación criminal de Agatha Christie, pero se distingue por su edición coleccionista con cantos tintados y un sobre sellado para la resolución.",
+      "texto": "El misterio de las siete esferas (Biblioteca Agatha Christie) comparte con esta novela el planteamiento de una intriga alrededor de una reunión social. En Chimneys, el punto de partida es una broma entre amigos; en Chipping Cleghorn, la curiosidad de los vecinos ante el anuncio de un asesinato.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467083934",
         "isbn-9788467085082"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42af13b5629b82b3",
+  "fuente_hash": "43cbe0dae488f387",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los artículos escogidos de Ernesto López-Parra correspondientes al periodo 1916-1935 constituyen el contenido de Pluma y pensamiento. Artículos escogidos (1916-1935): 1 (Filológica). La obra se dirige a lectores interesados en el pensamiento expresado mediante artículos y en textos vinculados a ese periodo histórico.",
+      "texto": "Artículos de Ernesto López-Parra escritos entre 1916 y 1935, reunidos por Pablo Rojas en 372 páginas, permiten seguir polémicas literarias de aquel periodo. La selección suma setenta y nueve textos sobre escritores, teatro, vanguardia y cultura popular.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Orígenes reúne Pluma y pensamiento. Artículos escogidos (1916-1935): 1 (Filológica) en un volumen de tapa blanda de 372 páginas. La publicación está fechada el 30 de diciembre de 2026 y presenta los textos en castellano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Bohemios del Madrid literario, Galdós, Bécquer, Larra, teatro y controversias de la vanguardia recorren los artículos. Ernesto López-Parra también escribe sobre amor y cultura popular, y discute con los jóvenes del 27 desde su experiencia ultraísta.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La máscara maravillosa: El misterio de Valle-Inclán (Ensayo) se concentra en una figura de la literatura española del siglo XX, mientras Pluma y pensamiento. Artículos escogidos (1916-1935): 1 (Filológica) recupera textos de Ernesto López-Parra de ese periodo. Claros del bosque: Edición especial con cantos tintados: 8 (Especial (Únicos)) reúne voces de María Zambrano, no artículos periodísticos de 1916 a 1935.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370093600",
+        "isbn-9791388236495"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e2b3470980da723",
-  "origen": "copilot-web"
+  "fuente_hash": "e128e2cb95dac147",
+  "origen": "meta-web"
 }

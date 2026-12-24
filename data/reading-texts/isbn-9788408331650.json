@@ -4,47 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El silencio de la ciudad blanca (Trilogía de la ciudad blanca, 1): Edición limitada a precio especial (Colección Especial) se dirige a lectores adultos de novela negra e investigaciones criminales con conexiones históricas. Combina arqueología, leyendas de Álava, secretos familiares y psicología criminal; no es una novela centrada exclusivamente en la acción policial.",
+      "texto": "Quienes busquen un thriller policial con arqueología y mitología local encontrarán en El silencio de la ciudad blanca (Trilogía de la ciudad blanca, 1): Edición limitada a precio especial (Colección Especial) el arranque del caso del inspector Unai López de Ayala, Kraken, en Vitoria. La trama conecta los asesinatos en la Catedral Vieja y la Casa del Cordón con el arqueólogo Tasio Ortiz de Zárate y la subcomisaria Alba. Entre sus rutas de Amazon figura Novela > Fantasía > Mitos, leyendas y sagas, pero el motor es la investigación criminal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela desarrolla una investigación policial en Vitoria alrededor de unos asesinatos relacionados con un caso anterior y con elementos arqueológicos. El trabajo de Unai López de Ayala, alias Kraken, articula una trama que incorpora perfiles criminales, leyendas de Álava y conexiones entre el pasado y el presente.",
+      "texto": "La novela de Eva García Sáenz de Urturi articula el suspense a partir de restos arqueológicos, leyendas de Álava y perfiles criminales en Vitoria. La investigación de Unai López de Ayala —alias Kraken— enlaza los crímenes de la Catedral Vieja y la Casa del Cordón con el caso de Tasio Ortiz de Zárate. Su presencia en Novela > Contemporánea y literaria > Sagas y vida familiar y Novela > Fantasía > Mitos, leyendas y sagas refleja ese cruce entre saga urbana y ambientación simbólica.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket presenta El silencio de la ciudad blanca (Trilogía de la ciudad blanca, 1): Edición limitada a precio especial (Colección Especial) en formato de bolsillo y tapa blanda. Esta versión en castellano reúne 480 páginas y corresponde al primer volumen de la trilogía.",
+      "texto": "Booket edita El silencio de la ciudad blanca (Trilogía de la ciudad blanca, 1): Edición limitada a precio especial (Colección Especial) en bolsillo de 480 páginas, previsto para 2027-01-08 como apertura de la Trilogía de la Ciudad Blanca junto a Los ritos del agua y Los señores del tiempo. A diferencia de El Silencio de la Ciudad Blanca (edición especial con cantos decorados): SERIE KRAKEN: 1 (Autores Españoles e Iberoamericanos), prioriza el formato de colección especial a precio reducido.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 480 páginas en una edición de bolsillo de Booket. Kindle permite llevar la novela en formato digital, mientras que el audiolibro ofrece la alternativa de escucharla; los tres formatos están disponibles para esta obra.",
-      "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Libro Negro de las Horas (edición especial con cantos decorados): SERIE KRAKEN: 4 (Autores Españoles e Iberoamericanos) comparte la autoría y pertenece a la misma serie protagonizada por Kraken, pero corresponde al cuarto volumen. El silencio de la ciudad blanca (Trilogía de la ciudad blanca, 1): Edición limitada a precio especial (Colección Especial) inicia otra trilogía de la autora, con una investigación vinculada a la arqueología y las leyendas de Álava.",
+      "texto": "Frente a El Silencio de la Ciudad Blanca (edición especial con cantos decorados): SERIE KRAKEN: 1 (Autores Españoles e Iberoamericanos), de Eva García Sáenz de Urturi, comparte la investigación de Kraken en Vitoria pero cambia el acabado de cantos decorados por la edición limitada de bolsillo. Con Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, coincide en colección y autoría, aunque allí el escenario abandona la criminología alavesa por la historia medieval.",
       "evidencias": [
         "titulo",
         "autores",
@@ -52,14 +46,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408310938",
-        "isbn-9788408310884",
-        "isbn-9788408322702"
+        "isbn-9788408326649",
+        "isbn-9788408310884"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "084548bc25f0b451",
-  "origen": "chatgpt-web"
+  "fuente_hash": "26bc9df09432fc37",
+  "origen": "gemini-web"
 }

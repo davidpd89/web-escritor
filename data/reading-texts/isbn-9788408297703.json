@@ -4,35 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Tú lo harías? (Biblioteca Megan Maxwell) convierte una pregunta directa en título de la novela romántica de Megan Maxwell. Son 496 páginas en libro de bolsillo de Booket.",
+      "texto": "¿Tú lo harías? combina romance erótico y romántica LGBTQ+ según sus rutas de Amazon, con Megan Maxwell como autora. Estuvo nº 1 en Libros de ficción erótica lesbiana el 2026-12-24 y suma 496 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "genero_amazon",
         "autores",
-        "numero_paginas",
-        "edicion",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket registra tapa blanda y Kindle para ¿Tú lo harías? (Biblioteca Megan Maxwell), con 496 páginas en bolsillo. No consta audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "edicion"
+        "mas_vendidos_amazon",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nuestro largo adiós (Biblioteca Megan Maxwell) comparte autora, colección y extensión de bolsillo en Booket. La diferencia está en el planteamiento del título: pregunta aquí, adiós largo allí.",
+      "texto": "Nuestro largo adiós (Biblioteca Megan Maxwell) comparte colección, autora y 496 páginas con ¿Tú lo harías?. Este título se distingue por su clasificación erótica y LGBTQ+, rasgos que no figuran en la presentación de Nuestro largo adiós.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "editorial"
+        "numero_paginas",
+        "genero_amazon"
       ],
       "enlaces": [
         "isbn-9788408323297"
@@ -41,6 +29,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58e696d6458b4a7f",
+  "fuente_hash": "ba05fb70278cc269",
   "origen": "meta-web"
 }

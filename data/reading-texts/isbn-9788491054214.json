@@ -4,39 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en textos de religión y espiritualidad y en obras clásicas de autoría anónima. No encaja con quien busca una novela contemporánea con autor identificado ni una lectura infantil.",
+      "texto": "Penguin Clásicos lo edita en libro de bolsillo y lo incluye en clásicos, historia y narrativa contemporánea. Amazon lo coloca en Poesía > Periodos de tiempo > Antigua, clásica y medieval, con 296 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en una edición de bolsillo de 296 páginas. Ese formato facilita llevarlo y consultarlo fuera de casa, aunque exige más cuidado que una encuadernación rígida.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "sinopsis_editorial",
+        "genero_amazon",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El libro de Enoc, también atribuido a Anónimo y vinculado a la tradición religiosa. Se diferencia de Curso Superior De Religion porque Popol Vuh se presenta como obra clásica, frente al planteamiento de curso que anuncia el otro título.",
+      "texto": "Comparado con Bhagavad Gita (edición bilingüe sánscrito-español): con introducción de un profesor de la Universidad de Cambridge, este Popol Vuh de Penguin Clásicos no se anuncia como edición bilingüe. Dhammapada (edición bilingüe): con introducción de un profesor de la Universidad de Cambridge comparte esa presentación bilingüe que aquí no consta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781021250063",
-        "isbn-9786078688999"
+        "isbn-9788491050704",
+        "isbn-9788491050711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "790da322633a49c8",
+  "fuente_hash": "12c542b237e0e3f9",
   "origen": "meta-web"
 }

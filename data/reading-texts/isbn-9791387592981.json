@@ -3,56 +3,30 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la historia de las ideas, las transformaciones sociales y la influencia cultural de la religión. Su perspectiva histórica y su amplitud cronológica lo alejan de las lecturas destinadas exclusivamente a la práctica religiosa o a la reflexión devocional.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Atico de los Libros presenta una edición especial limitada de 624 páginas en castellano. La encuadernación en tapa dura y la decoración pictórica de los cantos distinguen físicamente este volumen de una presentación convencional.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
       "modulo": "temas_y_enfoque",
-      "texto": "Tom Holland analiza cómo el cristianismo ha configurado las costumbres y el pensamiento occidental, incluso en sociedades donde retrocede la fe religiosa. El recorrido abarca desde las guerras entre persas y griegos hasta cuestiones contemporáneas como el feminismo y las crisis migratorias. Su enfoque relaciona la evolución de las creencias religiosas con las transformaciones culturales y sociales.",
+      "texto": "Feminismo, Iglesia primitiva y mente occidental aparecen como hilos de una misma pregunta sobre raíces cristianas. Holland enlaza tradiciones e instintos actuales con esa revolución inicial.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación rígida para un volumen de 624 páginas destinado a lecturas prolongadas y consultas posteriores. Los cantos pintados aportan un elemento ornamental específico para quienes buscan una edición física de colección o de regalo.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Asia Menor en tiempos de Pablo, Lucas y Juan: Aspectos sociales y económicos para la comprensión del Nuevo Testamento (Colección el Almendro), de Eduardo Arens, comparte el interés por las raíces históricas del cristianismo. Eduardo Arens estudia las circunstancias económicas y sociales de sus orígenes, mientras que Tom Holland amplía el análisis a la influencia cristiana sobre la cultura occidental hasta la actualidad.",
+      "texto": "Historia del diablo: Siglos XII-XX acota su recorrido a una figura entre los siglos XII y XX. Dominio amplía el arco hasta el presente y pone el cristianismo entero como fuerza transformadora.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425455346"
+        "isbn-9788437508719"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: copia 8 palabras seguidas de la sinopsis",
+    "esta_edicion: subtítulo: «subtítulo» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
+    "faltan módulos: esta_edicion, para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "1bd11a13bddd3741",
-  "origen": "chatgpt-web"
+  "fuente_hash": "27d8c7f7d3f32669",
+  "origen": "meta-web"
 }

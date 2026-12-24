@@ -4,33 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un gato lector llamado Trajano protagoniza el libro infantil de Ana Durá Gómez en Alexia Editorial. La clasificación editorial suma historia a infantil, dato útil para quien busque ese cruce concreto y no solo un animal protagonista.",
+      "texto": "De 8 a 10 años, Trajano es el gato de Aurora, hija del emperador en la antigua Roma, y prefiere leer papiros en sus cojines a los ovillos o los pájaros. Ana Durá Gómez lo hace caer de la litera camino de la villa de verano, solo y sin saber el final de Jasón y los argonautas. Una pandilla de gatos salvajes lo acoge y le enseña a contar historias.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 86 páginas en tapa blanda de Alexia Editorial, Trajano el gato lector tiene extensión de novela corta para De 8 a 10 años. Amazon lo coloca además entre 6 y 8 años en animales y mascotas, cuentos, fábulas y mitos e historia. Dentro, Trajano cae de una litera en el bosque, pasa hambre, convive con gatos salvajes, caza mirlos y se enfrenta a una banda rival sin saber cómo termina Jasón y los argonautas.",
+      "evidencias": [
+        "numero_paginas",
         "editorial",
+        "titulo",
+        "edad_recomendada",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "86 páginas en tapa blanda componen la edición de Alexia Editorial fechada el 14 de diciembre de 2026. Está en castellano y lleva el ISBN 9791399341003, sin encuadernación en tapa dura citada.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Rimbombanta y Exprés, de Ana Durá Gómez, comparte autora con Trajano el gato lector. Aquel título nombra a Rimbombanta y Exprés; este se centra en Trajano y su condición de gato lector.",
+      "texto": "Rimbombanta y Exprés es el otro título de Ana Durá Gómez en el catálogo, útil si se quiere seguir con la misma autora. Trajano el gato lector se distingue por su gato lector en la antigua Roma, entre papiros, mirlos y gatos salvajes. Su tema declarado es la amistad, compartir y la magia de la lectura.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788418641596"
@@ -39,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea8f24d13d13d2a4",
+  "fuente_hash": "e4301dd6b8fba361",
   "origen": "meta-web"
 }

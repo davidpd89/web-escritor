@@ -4,36 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la narrativa contemporánea de Cynthia Rimsky y busca un libro breve, de 164 páginas, para leer en pocas sesiones. No encaja con quien busca una guía práctica, un texto de consulta o una trama de género cerrada. Su atractivo está en la autoría y en la forma narrativa, no en una utilidad inmediata.",
+      "texto": "Cuad. Catedra Alfonso Reyes enmarca Ramal (Cuad. Catedra Alfonso Reyes), de Cynthia Rimsky, en 164 páginas de F.c.econom. Aunque Amazon lo coloca en Novela, la editorial lo incluye en ensayo, una tensión útil para quien busca narrativa contemporánea breve.",
       "evidencias": [
+        "titulo",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, formato ligero para una lectura de 164 páginas que se termina en pocos días. Se lleva en el bolso sin el peso de una edición rígida y se lee bien en trayectos cortos. No hay opción digital para seguirlo en el móvil si se deja en casa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El futuro es un lugar extraño, también de Cynthia Rimsky, comparte autoría y narrativa contemporánea. La elección entre ambos depende del título concreto que se quiera seguir de su obra.",
+      "texto": "El futuro es un lugar extraño y Yomurí / Yomurí comparten autoría de Cynthia Rimsky con Ramal (Cuad. Catedra Alfonso Reyes). Ramal se diferencia por la colección Cuad. Catedra Alfonso Reyes, la edición de F.c.econom de 2000 y sus 164 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788439745228"
+        "isbn-9788439745228",
+        "isbn-9788439745211"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb7fb54ddb4cae36",
+  "fuente_hash": "80eaaee98f57b5e4",
   "origen": "meta-web"
 }

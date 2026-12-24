@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El suicidio aparece desde el propio título de La tienda de los suicidas, de Jean Teule. La obra figura en el ámbito del cómic y la novela gráfica, además de la narrativa contemporánea, y su clasificación incluye el humor. Esa combinación sitúa la lectura en torno a un asunto delicado tratado desde un registro humorístico.",
+      "texto": "Jean Teule firma La tienda de los suicidas en Libros del Zorro Rojo, con 160 páginas. Novela contemporánea y literaria es su ubicación en Amazon, junto a cómic y novela gráfica en la ficha editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "numero_paginas",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La tienda de los suicidas puede compararse con Astérix y los normandos. Edición especial por su vinculación con el humor y el cómic. La diferencia principal está en el asunto que anuncia cada título: Jean Teule parte de una tienda relacionada con el suicidio, mientras que René Goscinny sitúa a los normandos en el centro de su obra.",
+      "texto": "En modo avión (Ficción), de Azafata hipóxica y Cinta Villalobos, comparte ficción contemporánea frente a los manga del entorno. La tienda de los suicidas, de Jean Teule, se distingue por Libros del Zorro Rojo y sus 160 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788469646472"
+        "isbn-9788425359927"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f2f362c4e775b09",
-  "origen": "copilot-web"
+  "fuente_hash": "5f901f871713d12f",
+  "origen": "meta-web"
 }

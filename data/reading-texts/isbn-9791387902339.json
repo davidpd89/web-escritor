@@ -4,37 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores a partir de 5 años que disfrutan del humor y las aventuras de personajes prehistóricos narradas mediante viñetas. Al reunir historias inéditas, encaja menos con quienes buscan exclusivamente la reproducción del argumento de una película.",
+      "texto": "Historias inéditas en viñetas definen Ice Age. El cómic, de Disney, un título de 32 páginas en tapa dura clasificado entre 3 y 5 años por Amazon y a partir de 5 años en su ficha editorial. Encaja con quienes buscan humor de manada y una entrega vinculada a Ice Age: En ebullición.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de 32 páginas facilita la lectura compartida y protege el ejemplar durante el uso frecuente. En Kindle, una tableta ofrece una superficie de lectura más amplia que el móvil para apreciar las viñetas.",
-      "evidencias": [
-        "edicion",
+        "titulo",
+        "autores",
+        "genero_amazon",
         "numero_paginas",
-        "formatos_disponibles",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Toy Story 5. La novela gráfica (DISNEY. TOY STORY 5) la autoría de Disney y la narración mediante viñetas. La diferencia es que reúne historias inéditas de una manada prehistórica, mientras que el otro libro reproduce el argumento de una película.",
+      "texto": "Respecto a Aprendo a leer con cómics Disney - Ice Age: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney), Ice Age. El cómic comparte la franquicia y el formato de cómic, pero reúne historias inéditas de 32 páginas en lugar de centrarse en la alfabetización en mayúsculas. Frente a Toy Story 5. La novela gráfica, mantiene el registro humorístico infantil con una extensión más contenida.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419487704",
+        "isbn-9788419487889",
         "isbn-9791387902285"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "801dd3e717e5d20b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c06b41504beb5a14",
+  "origen": "gemini-web"
 }

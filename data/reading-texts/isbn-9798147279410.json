@@ -3,31 +3,46 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "esta_edicion",
-      "texto": "Las anotaciones y reproducciones facsimilares de los manuscritos distinguen este volumen de una recopilación convencional de poemas. Publicado por Independently Published, reúne en 162 páginas los textos literarios y los materiales documentales que los acompañan.",
+      "modulo": "para_quien",
+      "texto": "Carlos, un muchacho de veinte años, espera que los socios del casino de su ciudad decidan en secreto si lo admiten en el drama que Federico García Lorca empezó en 1936. Quien llega a Federico García Lorca por primera vez, un club de lectura o un aula encuentra además los once Sonetos del amor oscuro con nota para cada soneto.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cada hoja conservada de La bola negra aparece reproducida y transcrita, con anotaciones sobre su contenido y sobre los límites de lo que permite saber. Después llegan los once Sonetos del amor oscuro comentados uno a uno, Grito hacia Roma, la Oda a Walt Whitman y una selección del Diván del Tamarit con seis gacelas y una casida.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Un total de 26 reproducciones de manuscritos, una cronología que va de 1898 a 2017, epílogo e índice de primeros versos acompañan los textos en estas 162 páginas. T.P.P. firma la introducción, y el volumen añade una guía pensada para clubes de lectura y aulas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sonetos del amor oscuro - Diván del Tamarit: 75 (Los versos de Cordelia) comparte dos núcleos poéticos presentes en este volumen. La recopilación anotada amplía ese conjunto mediante La bola negra y otras composiciones, además de incorporar reproducciones de manuscritos.",
+      "texto": "Sonetos del amor oscuro (Facsímiles) se limita a Sonetos del amor oscuro, mientras que aquí se añaden La bola negra, la Oda a Walt Whitman, Grito hacia Roma y poemas del Diván del Tamarit. Sonetos del amor oscuro y Diván del Tamarit (Best Seller | Ediciones Conmemorativas) reúne esas dos obras, sin el facsímil anotado de las cuatro hojas del drama sobre Carlos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412932836",
-        "isbn-9788419124234"
+        "isbn-9788419124234",
+        "isbn-9788418567797",
+        "isbn-9788466396943"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0557b9980209d9f5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "408e5a3faeeb239d",
+  "origen": "meta-web"
 }

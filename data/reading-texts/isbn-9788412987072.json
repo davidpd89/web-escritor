@@ -4,31 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de terror que siguen a Álvaro Aparicio y quieren 375 páginas de El Transbordador. Es una lectura más extensa que un volumen breve de relatos, para quien busca quedarse en ese género. Quien prefiera evitar el terror o busque fantasía juvenil e infantil no encaja con esta propuesta.",
+      "texto": "Señora de los caidos: 20 (Endeavor), de Álvaro Aparicio, se sitúa en el terror de fantasmas y forma parte de la colección Endeavor. Su propuesta se dirige a lectores adultos interesados en relatos de temática sobrenatural, dentro de una publicación de El Transbordador que lleva el número 20 en el título.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial",
         "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Señora de los caidos: 20 (Endeavor) está en tapa blanda de El Transbordador, con 375 páginas. Resulta más ligera para llevar que una tapa dura de la misma extensión y se presta con facilidad. No hay Kindle para alternar entre papel y móvil.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Gamelore: 18 (Endeavor), de Álvaro Aparicio, se clasifica en fantasía y relatos frente al terror de este título. Más allá de Lovecraft: 26 (Disovery) comparte autor y terreno de terror.",
+      "texto": "Gamelore: 18 (Endeavor) comparte con Señora de los caidos: 20 (Endeavor) la autoría de Álvaro Aparicio y la identificación con Endeavor, aunque sus títulos señalan números distintos. Más allá de Lovecraft: 26 (Disovery) también es de Álvaro Aparicio, pero pertenece a la línea Disovery; Señora de los caidos: 20 (Endeavor) está clasificada específicamente como terror de fantasmas.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias"
+        "genero_amazon"
       ],
       "enlaces": [
         "isbn-9788412823189",
@@ -38,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a1eb893bbe2eafc",
-  "origen": "meta-web"
+  "fuente_hash": "d4437fec7f113ee4",
+  "origen": "copilot-web"
 }

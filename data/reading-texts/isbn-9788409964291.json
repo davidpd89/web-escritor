@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Descubriendo a Axel (Saga Black nº1): 1 presenta a Axel y el título lo identifica como el n.º 1 de Saga Black. Lilian De Cózar González lo firma como narrativa juvenil de 250 páginas. Esa numeración marca el punto de entrada a la saga antes que cualquier otro volumen.",
+      "texto": "Belinda Black desconfía de Axel Bloom en un Londres de brujos, vampiros, lobos y hadas enfermos por un virus. Desde 12 años, misterio y romántica juvenil se cruzan en el número 1 de Saga Black.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lilian de Cózar González edita Descubriendo a Axel (Saga Black nº1): 1 en tapa blanda. Son 250 páginas en castellano, con fecha del 12 de diciembre de 2026. Para este n.º 1 de Saga Black no consta Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Hace veinte años hubo asesinatos y desapariciones y el Consejo culpó a los Bloom sin probarlo. La atracción entre Belinda y Axel complica investigar si él está tras los nuevos ataques.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La lista de los deseos (Premio Jaén de Narrativa Juvenil 2026) (Serie Infinita), de María Peláez García, comparte estantería juvenil y serie. Descubriendo a Axel (Saga Black nº1): 1 se distingue por Londres, brujos, vampiros, lobos, hadas y la familia Bloom acusada por el Consejo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387973988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8720ef312a11f51",
+  "fuente_hash": "d2a2d65b3e6e5a63",
   "origen": "meta-web"
 }

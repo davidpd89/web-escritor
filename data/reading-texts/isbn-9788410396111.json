@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nía Blanco firma esta propuesta de 528 páginas enmarcada en fantasía y romance juvenil, pensada para quienes buscan aventuras con componente romántico. La ficha de Montena la ubica en rutas juveniles a partir de 12 años.",
+      "texto": "Juvenil desde 12 años en Montena, Piel de cuervo (edición especial con cantos pintados): Con Cantos Tintados se sitúa en fantasía y ciencia ficción, ficción literaria y romántica. La obra de Nía Blanco reúne 528 páginas y figura en los apartados editoriales de aventuras, fantasía, romance y novela juvenil. Quien busque una historia breve o centrada fuera de esos cruces encontrará un volumen extenso.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
         "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Montena publicó el 2025-05-08 esta tirada en castellano de Piel de cuervo (edición especial con cantos pintados): Con Cantos Tintados con cantos tintados y 528 páginas. Frente a otras versiones del catálogo, Nía Blanco aparece vinculada a una continuación, Sangre de cuervo (Serie Infinita). Su ficha reúne formato impreso y digital en Tapa dura y Kindle.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial",
-        "editorial"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sangre de cuervo (Serie Infinita), también de Nía Blanco, retoma el mundo de piel de cuervo como continuación directa en el catálogo. Los reyes de las sombras. Eidolon (edición especial limitada en tapa dura con cantos pintados): El best seller internacional de romantasy y monster ... los lectores de todo el mundo (WonderFantasy) coincide en el reclamo de cantos pintados, pero pertenece a otra autora y serie.",
+      "texto": "Sangre de cuervo (Serie Infinita), de Nía Blanco comparte autoría y continuidad con Piel de cuervo (edición especial con cantos pintados): Con Cantos Tintados, al proponer regresar a su mundo. Los reyes de las sombras. Eidolon (edición especial limitada en tapa dura con cantos pintados): El best seller internacional de romantasy y monster ... los lectores de todo el mundo (WonderFantasy) coincide en el reclamo de cantos pintados, pero se aleja por su firma y enfoque de romantasy. En la lectura comparada, el vínculo con Nía Blanco marca el salto directo de trama.",
       "evidencias": [
+        "titulo",
         "autores",
         "afines_catalogo",
         "sinopsis_editorial"
@@ -27,10 +42,7 @@
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "9230567974c802bf",
   "origen": "gemini-web"

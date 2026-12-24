@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jyoti Baharani firma Legado: 1 (Colección Literaria Mujeres Pasión) como un volumen de relatos en castellano de 359 páginas. Quienes busquen colecciones breves editadas por Liberlibro.com A.c. encontrarán aquí una entrega fechada el 12 de diciembre de 2026. El título sitúa la obra como el primer número de su serie.",
+      "texto": "Jyoti Baharani abre con Legado: 1 la Colección Literaria Mujeres Pasión, en un volumen de 359 páginas. Amazon lo coloca entre relatos y antologías de narrativa contemporánea y literaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato registrado para Legado: 1 (Colección Literaria Mujeres Pasión) en el catálogo. Esta edición de Liberlibro.com A.c. reúne 359 páginas en castellano bajo el sello Tapa blanda · Liberlibro.com A.c. Publicada el 12 de diciembre de 2026, no cuenta con alternativa digital ni audiolibro en estos datos.",
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos selectos (Edhasa Literaria), de Francis Scott Fitzgerald, reúne cuentos de un autor clásico en otra colección. Legado: 1 (Colección Literaria Mujeres Pasión) es el primer título identificado de su colección y lo firma Jyoti Baharani.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788435011914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ecb1d3e1d19d013",
-  "origen": "gemini-web"
+  "fuente_hash": "1f98a1c1d1cb2d7f",
+  "origen": "meta-web"
 }

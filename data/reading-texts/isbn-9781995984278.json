@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The Enemies Within: English-Spanish Bilingual Edition, de Mohammed Umar, combina una propuesta infantil de aventuras y novela histórica con una presentación bilingüe en inglés y español. El título introduce la idea de enemigos internos como referencia al conflicto. Salaam Publishing publica esta obra dentro del ámbito de la literatura infantil.",
+      "texto": "English-Spanish Bilingual Edition define esta propuesta de Mohammed Umar para edades de 5 a 10 años. Salaam Publishing lo incluye en aventuras, novela histórica e infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "edad_recomendada",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "The Enemies Within: English-Spanish Bilingual Edition tiene 32 páginas y se publica en tapa blanda. Salaam Publishing firma esta edición identificada como bilingüe inglés-español, con fecha editorial del 11 de diciembre de 2026. El volumen corresponde a la obra de Mohammed Umar.",
+      "modulo": "edad_y_formato",
+      "texto": "32 páginas y edad recomendada de 5 a 10 años conviven con la clasificación de Amazon de 3 a 5 años. El dato bilingüe English-Spanish forma parte del nombre completo de la edición.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "fecha_publicacion",
-        "autores"
+        "edad_recomendada",
+        "genero_amazon",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las flechas de los siux: ¡Viaja por el tiempo con el reloj descifrador y descubre los siux! Libros para niños y niñas a partir de 10 años.: 5 (Los Exploradores del Tiempo) se dirige a partir de 10 años, techo de la franja de 5 a 10 aquí. El príncipe y el mendigo (Clásicos), de Marc Twain, aporta un clásico frente a una edición bilingüe de 32 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "edad_recomendada",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788419898593",
+        "isbn-9788412804607",
+        "isbn-9788416827947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae0856b066191466",
-  "origen": "copilot-web"
+  "fuente_hash": "1753eeb234c21197",
+  "origen": "meta-web"
 }

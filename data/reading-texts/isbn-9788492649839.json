@@ -4,36 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El retrato político de Stefan Zweig en Fouché: Retrato de un hombre político: 217 se extiende a lo largo de 288 páginas. Conviene a lectores interesados en biografía y trayectoria histórica bajo el sello Editorial Acantilado. Su publicación en castellano figura el 29 de diciembre de 2011.",
+      "texto": "Fouché, retrato de un hombre político, ocupa 288 páginas de Stefan Zweig en Editorial Acantilado. La editorial lo incluye en historia, en castellano y solo en tapa blanda, desde el 29 de diciembre de 2011. Quien busque una figura política concreta tiene aquí un solo protagonista, frente a las memorias de El mundo de ayer: memorias de un europeo: 44.",
       "evidencias": [
-        "autores",
         "titulo",
         "numero_paginas",
-        "categorias",
+        "autores",
         "editorial",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 288 páginas en tapa blanda, esta edición de Editorial Acantilado es la única recogida. Lleva el ISBN 9788492649839 y se publicó el 29 de diciembre de 2011. No aparecen alternativas en tapa dura, Kindle ni audiolibro.",
-      "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "isbn13",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En contraste con María Estuardo: 263, de Stefan Zweig: María Estuardo: 263, de Stefan Zweig., esta obra centra el perfil en la acción política de un solo personaje de 288 páginas. También se diferencia de El mundo de ayer: memorias de un europeo: 44, de Stefan Zweig: El mundo de ayer: memorias de un europeo: 44, de Stefan Zweig. porque no parte del testimonio en primera persona del autor.",
+      "texto": "María Estuardo: 263 también pone a una figura histórica, María Estuardo, al frente de un libro de Stefan Zweig. El mundo de ayer: memorias de un europeo: 44 cambia el retrato ajeno por memorias propias.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788495359490",
@@ -44,6 +32,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d057be8c5c8428ca",
-  "origen": "gemini-web"
+  "fuente_hash": "348bcfba3f40e936",
+  "origen": "meta-web"
 }

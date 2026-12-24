@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eduardo Grüner firma este ensayo sobre Sartre contra la corriente: Argumentos para un retorno (CONTRACORRIENTES) bajo el sello Marea. Quien busque una aproximación filosófica de extensión media encontrará aquí un volumen de 264 páginas publicado en 2026-12-07.",
+      "texto": "Jean-Paul Sartre en el siglo XXI es la pregunta de Eduardo Grüner en 264 páginas de ensayo filosófico político. Quien quiera releer al autor de El ser y la nada como filósofo, novelista, dramaturgo y militante tiene aquí ese recorrido integral.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
+        "autores",
         "numero_paginas",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 264 páginas en su edición impresa, Sartre contra la corriente: Argumentos para un retorno (CONTRACORRIENTES) convive con la versión Kindle. La encuadernación física de Marea es en tapa blanda, mientras que la alternativa digital prescinde del papel.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Marxismo, colonialismo, revolución, racismo, literatura y ética aparecen entre los debates e intervenciones políticas de Sartre. Cinismo político, desigualdades extremas y crisis de las ideas emancipatorias enmarcan el retorno que propone Eduardo Grüner.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mito de la verdad: Tres estudios sobre Heidegger (El libro de bolsillo - Filosofía), de Arturo Leyte, se centra en Heidegger y Ser y tiempo, frente a la relectura de Sartre de Eduardo Grüner. El paseo: Desespectacularizar la vida (Argumentos), de Remedios Zafra, reflexiona sobre el paseo, no sobre militancia y colonialismo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370093891",
+        "isbn-9788433952103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6500d92b2168df7a",
-  "origen": "gemini-web"
+  "fuente_hash": "62aa29d9089d47e8",
+  "origen": "meta-web"
 }

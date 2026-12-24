@@ -4,49 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie Pecados de Ana Huang y con lectores de romance que ya conocen la saga. No encaja con quien busca un título autoconclusivo fuera de serie ni con quien evita continuaciones.",
+      "texto": "El tercer volumen de Pecados, de seis, sitúa a Ana Huang en mitad de una serie de romance. Quien empieza por Rey de la codicia entra con dos entregas anteriores ya publicadas en la saga.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición especial de Pecados 3. Rey de la codicia. Edición especial con cantos tintados. Se publica en tapa dura, con 364 páginas, editada por Crossbooks; el título lo identifica como el n.º 3.",
+      "texto": "Cantos tintados distinguen físicamente este Pecados 3 de Crossbooks, presentado como edición especial en tapa dura. La publicación editorial es del 5 de marzo de 2025 y el texto va en castellano. Son 364 páginas para el tercer volumen de una saga de 6.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, con 364 páginas, de Crossbooks, con cantos tintados según indica el título. La tapa dura protege mejor los cantos y la sobrecubierta en la relectura dentro de la serie Pecados 3. Ese grosor se presta al regalo y a mantener el bloque recto en estantería.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "titulo"
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Rey de la codicia (Serie Pecados, 3): Edición limitada a precio especial (Colección Especial), de Ana Huang, es el mismo título de la serie Pecados 3 pero esta ficha corresponde a la edición especial con cantos tintados en tapa dura. Frente a Pecados 6. Rey de la gula. Edición Especial: Edición especial con cantos tintados (Ficción), de Ana Huang, comparte colección y tipo de edición, pero aquel es el n.º 6.",
+      "texto": "Pecados 6. Rey de la gula. Edición Especial: Edición especial con cantos tintados (Ficción) comparte serie y acabado con cantos tintados. La diferencia es el lugar en Pecados: este es el 3 de 6 y aquel cierra la numeración citada.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788408324706",
-        "isbn-9788408328599"
+        "isbn-9788408324706"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "962d162a532061c1",
+  "fuente_hash": "a1853ee19acfc3c5",
   "origen": "meta-web"
 }

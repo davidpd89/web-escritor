@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque poesía de Blas de Otero en castellano tiene En castellano (Blas de otero) en El Gallo de ORO. La clasificación editorial es poesía y el título subraya la lengua, sin presentarlo como narrativa ni ensayo.",
+      "texto": "Blas de Otero escribe para quien no sabe leer, según los versos de Cantar de amigo que cierran En castellano. La censura impidió en 1960 su publicación en España tras editarse en Francia en 1959 como Parler Clair.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "idioma",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "122 páginas en tapa blanda forman el volumen de El Gallo de ORO fechado el 14 de diciembre de 2026. Está en castellano y se identifica con el ISBN 9791399321401, sin otra encuadernación citada.",
+      "modulo": "encaje_documentado",
+      "texto": "Nombrar se vuelve gesto de libertad frente a discursos de poder en estos poemas de Blas de Otero. Juan José Lanz prologa una escritura apelativa, pensada para dialogar con quien lee.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "genero_amazon",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Parler Clair fue el nombre con que En castellano salió en Francia en 1959, antes del veto de la censura en España en 1960 y de su salida en México. El Gallo de ORO lo presenta ahora con prólogo de Juan José Lanz, 122 páginas y fecha del 14 de diciembre de 2026.",
+      "evidencias": [
+        "sinopsis_editorial",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología personal (Poesía), de Luis García Montero, selecciona poesía en antología personal. Ahora que te has ido: Corona poética en homenaje a José Manuel de Lara: 249 (Otros títulos), de Manuel José de Lara Ródenas, homenajea a José Manuel de Lara (Motril, 1929-Huelva, 2025).",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388381485",
+        "isbn-9788437508535"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fcce79571faece67",
+  "fuente_hash": "9db2410b18994090",
   "origen": "meta-web"
 }

@@ -4,37 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jaime Sakäsmä firma Terrores cotidianos (edición bilingüe español/zoque) / Everyday Fears (Bilingual Edition) en relatos. Quien busca narrativa breve en edición bilingüe español/zoque tiene ese rasgo en el propio título.",
+      "texto": "La búsqueda de identidad de Pablo Cundapí sitúa estos cuentos entre las lecturas sobre diversidad sexual y presión social. Interesa especialmente a quienes buscan ficción literaria centrada en las consecuencias personales de cuestionar las normas de una comunidad tradicional.",
       "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Diez relatos componen un retrato colectivo de una comunidad que podría situarse en Copainalá, en Chiapas. Jaime Sakäsmä utiliza una escritura basada en la insinuación para tratar la homofobia, la violencia doméstica y el deseo reprimido desde la intimidad de sus personajes.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Random House Grupo Editorial publica la edición bilingüe español/zoque con título también en inglés, Everyday Fears (Bilingual Edition). Son 224 páginas en tapa blanda en castellano.",
+      "texto": "El carácter bilingüe español/zoque distingue este volumen de 224 páginas publicado por Penguin Random House Grupo Editorial. La presencia de ambas lenguas forma parte del propósito literario de Jaime Sakäsmä: reivindicar la posibilidad de contar la propia experiencia mediante la lengua de origen.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Terrores cotidianos (edición bilingüe español/zoque) / Everyday Fears (Bilingual Edition) ocupa 224 páginas en tapa blanda de Penguin Random House Grupo Editorial. Kindle mantiene el título bilingüe de Jaime Sakäsmä en pantalla, sin audiolibro citado.",
+      "modulo": "lecturas_afines",
+      "texto": "A la hora de la rata comparte el interés por la identidad mediante relatos breves, aunque incorpora distintas épocas y tradiciones mitológicas. Cuentos de invierno (Narrativa) coincide en mostrar conflictos sociales desde experiencias íntimas, pero introduce la precariedad económica, mientras Jaime Sakäsmä presta especial atención a la represión sexual.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
+        "afines_catalogo",
+        "sinopsis_editorial",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388356384",
+        "isbn-9791388019982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8ba28dfe4d10244",
-  "origen": "meta-web"
+  "fuente_hash": "b258b9c7f22a54ee",
+  "origen": "chatgpt-web"
 }

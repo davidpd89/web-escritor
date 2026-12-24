@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388292170",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crónicas de Gaia, de Robert García, reúne ciencia ficción con filosofía y narrativa contemporánea en 314 páginas. Esa mezcla marca una novela para quien busca especulación con carga reflexiva, no solo aventura.",
+      "texto": "Robert García pone a Sathor, ser extraterrestre, y a Samala, su joven discípula, a conversar durante 314 páginas. Atlántida, antiguas civilizaciones y otras humanidades del cosmos marcan el recorrido.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,21 +13,29 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "314 páginas en tapa blanda componen Crónicas de Gaia, de Robert García. Editorial la Cueva del Topo lo saca en castellano el 28 de diciembre de 2026. Al no constar Kindle ni audiolibro, quien lo quiera en ciencia ficción lo lee en ese único volumen impreso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Orígenes del planeta, antiguas civilizaciones y presencia de otras humanidades se exponen mediante conversaciones y enseñanzas de Sathor a Samala. Editorial la Cueva del Topo lo incluye en ciencia ficción, filosofía y narrativa contemporánea.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las religiones del antiguo Egipto y de Babilonia: La concepción de lo divino entre egipcios y babilonios (El velo de Isis), de Archibald Henry Sayce, comparte civilizaciones antiguas y lo divino. Crónicas de Gaia lo traslada a Sathor, Samala y la Atlántida.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413055572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0eb2a2dc99831af",
+  "fuente_hash": "9a8a0be9a25d3194",
   "origen": "meta-web"
 }

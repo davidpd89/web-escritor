@@ -4,39 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores adultos que quieren reunir tres títulos de Alex Michaelides en un solo lote. Queda lejos de quien busca una novela aislada o un género ajeno al misterio y las aventuras.",
+      "texto": "Pack Alex Michaelides reúne La paciente silenciosa, La furia y Las Doncellas en un solo producto de Penguin Bolsillo. Está clasificado en misterio y también en aventuras por la editorial.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, como libro de bolsillo de Penguin Bolsillo, facilita agrupar tres obras en estantería o equipaje. En Kindle permite llevar el conjunto en un lector digital sin sumar peso físico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con La paciente silenciosa (Best Seller | Ficción), de Alex Michaelides, y con La furia (Best Seller | Ficción), de Alex Michaelides, porque forman parte del propio lote. La diferencia está en el alcance: el pack reúne los tres títulos, mientras que cada referencia afín corresponde a una entrega suelta.",
+      "texto": "La paciente silenciosa (Best Seller | Ficción), de Alex Michaelides, ofrece una sola de las tres novelas incluidas en Pack Alex Michaelides. El pack suma además La furia y Las Doncellas, por lo que sirve para leer al autor en conjunto.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
+        "isbn-9788466351935",
         "isbn-9788466381949",
-        "isbn-9788466351935"
+        "isbn-9788466391450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d8ffd41c638ee69",
-  "origen": "gemini-web"
+  "fuente_hash": "e482cc0604d53a94",
+  "origen": "meta-web"
 }

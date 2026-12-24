@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amanecer en Bilbao, de Joseba Sasía Muñoz, se dirige a lectores de poesía interesados en una obra cuyo título sitúa Bilbao como referencia geográfica. La imagen del amanecer introduce un momento concreto del día asociado a esa ciudad. Editorial Poesía Eres Tú publica el libro en castellano.",
+      "texto": "Alzheimer, una mujer que sale con la cesta de la compra por el Ensanche y un cuidador durante más de veinte años sostienen el poemario de Joseba Sasía Muñoz. Personas enfermas, cuidadoras y familias cercanas son las destinatarias que nombra el propio libro, escrito en memoria de sus padres.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Amanecer en Bilbao se presenta en tapa blanda, con 94 páginas en castellano. La edición figura bajo el sello Poesia Eres TU y tiene fecha de publicación del 14 de diciembre de 2026. El volumen corresponde a la obra poética de Joseba Sasía Muñoz.",
+      "modulo": "encaje_documentado",
+      "texto": "Bilbao ordena las imágenes: monte Pagasarri, teatro Arriaga, sirimiri, ría y mar Cantábrico. En 94 páginas de poesía, ella pierde palabras, calles y nombres mientras él sostiene casa, noches y desmayos.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma",
-        "autores",
-        "categorias"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En esta ciudad turgente comparte la ciudad como memoria y lugar de pertenencia difícil. Joseba Sasía Muñoz fija esa ciudad en Bilbao y la cruza con el Alzheimer; Cecilia Taboada Palafox la plantea como escenario, herencia y refugio.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410212787"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a045f16358449fc",
-  "origen": "copilot-web"
+  "fuente_hash": "6550f0719dbc3c66",
+  "origen": "meta-web"
 }

@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela de ajedrez (Contemporánea | Narrativa) se resuelve en 96 páginas de Stefan Zweig, adecuada para quien busca una ficción breve y cerrada en castellano. El desarrollo condensado favorece una lectura seguida sin tramas secundarias.",
+      "texto": "Novela de ajedrez (Contemporánea | Narrativa), de Stefan Zweig, suma 96 páginas en Penguin Bolsillo y la editorial la incluye en narrativa contemporánea. Amazon la coloca además en política y en ficción literaria juvenil desde 12 años.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo distribuye esta edición en Tapa blanda bajo Libro de bolsillo · Penguin Bolsillo, con fecha de 2025-05-14. Sus 96 páginas conforman la única presentación registrada, sin alternativa en tapa dura ni digital.",
-      "evidencias": [
         "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Novela de ajedrez: 10, de Stefan Zweig: Novela de ajedrez: 10, de Stefan Zweig, conserva el mismo argumento central pero se inserta en la colección de bolsillo de 2025. En contraste con Carta de una desconocida (Clásicos ilustrados), de Stefan Zweig: Carta de una desconocida (Clásicos ilustrados), de Stefan Zweig, prescinde del planteamiento ilustrado.",
+      "texto": "Una historia crepuscular: 69 y Amok figuran entre las lecturas cercanas de Stefan Zweig. Frente a ellas, Novela de ajedrez (Contemporánea | Narrativa) se presenta en Penguin Bolsillo con tapa blanda, Kindle y audiolibro.",
       "evidencias": [
         "afines_catalogo",
-        "edicion",
-        "fecha_publicacion"
+        "autores",
+        "titulo",
+        "editorial",
+        "formatos_disponibles"
       ],
       "enlaces": [
         "isbn-9788495359452",
-        "isbn-9788418933554"
+        "isbn-9788416011681",
+        "isbn-9781021186362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5585bcc9721572fc",
-  "origen": "gemini-web"
+  "fuente_hash": "c943a05e2e4213c5",
+  "origen": "meta-web"
 }

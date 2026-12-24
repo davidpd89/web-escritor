@@ -4,49 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con quien busca romance y clásicos de Charlotte Brontë en una edición especial conmemorativa de 600 páginas. tiene sentido para quien ya quiere Jane Eyre y valora tenerlo en una edición señalada como conmemorativa. no encaja con quien quiere una lectura breve, una edición sencilla de bolsillo o leerlo en pantalla.",
+      "texto": "Jane Eyre (edición especial conmemorativa) (Ediciones Conmemorativas) ofrece la novela de Charlotte Brontë dentro de una colección dedicada a ediciones especiales. Penguin Clásicos la incluye entre los clásicos, la narrativa contemporánea y el romance. Sus 600 páginas corresponden a una edición en castellano para lectores adultos.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
         "titulo",
-        "formatos_disponibles"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "se distingue porque el título la presenta como edición especial conmemorativa dentro de Ediciones Conmemorativas. consta en tapa dura y con 600 páginas, datos que la separan de una edición corriente.",
+      "texto": "La pertenencia a Ediciones Conmemorativas distingue esta versión de Jane Eyre publicada por Penguin Clásicos. Salió el 18 de noviembre de 2021 en castellano, con 600 páginas y tapa dura. Su identificación como edición especial conmemorativa es el elemento editorial que la diferencia de las presentaciones habituales de la novela.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "consta solo en tapa dura, con 600 páginas y presentación de edición especial conmemorativa. ese formato encaja con conservarla, exponerla en la estantería o regalarla, y protege mejor un lomo grueso. no es la opción más cómoda para llevarla a diario en el bolsillo o leer de pie en trayectos.",
-      "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "se relaciona con El profesor (Clásicos románticos), de Charlotte Brontë, por la misma autora. frente a Jane Eyre: 13 (Club Victoria), esta se anuncia como edición especial conmemorativa.",
+      "texto": "Cumbres borrascosas (edición especial conmemorativa) (Ediciones Conmemorativas), de Emily Brontë, comparte con esta Jane Eyre la pertenencia a Ediciones Conmemorativas. Son novelas distintas de las hermanas Brontë: la primera corresponde a Emily Brontë y la segunda a Charlotte Brontë. La edición de Jane Eyre publicada por Penguin Clásicos contiene 600 páginas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370310493",
-        "isbn-9791399083491"
+        "isbn-9791399083491",
+        "isbn-9788491056645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23c390791c61d171",
-  "origen": "meta-web"
+  "fuente_hash": "179d247e96e05268",
+  "origen": "copilot-web"
 }

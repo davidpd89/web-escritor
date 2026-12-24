@@ -4,30 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 488 páginas, El mundo de ayer (Contemporánea | Narrativa) ofrece el testimonio retrospectivo de Stefan Zweig, orientado a quienes prefieren el recorrido vital en primera persona frente a la crónica puntual. La extensión exige continuidad de lectura en castellano.",
+      "texto": "488 páginas ocupa El mundo de ayer (Contemporánea | Narrativa), de Stefan Zweig, en Penguin Bolsillo. Su extensión lo separa de las piezas breves del autor y lo acerca a un balance amplio de época.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Libro de bolsillo · Penguin Bolsillo reúne las 488 páginas de esta tirada en Tapa blanda, fechada el 2025-09-04. Es la única opción recogida en el catálogo, sin variante en tapa dura ni edición electrónica.",
-      "evidencias": [
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Magallanes, de Stefan Zweig: Magallanes, de Stefan Zweig, este título prioriza la memoria personal del autor sobre el seguimiento biográfico de una expedición ajena. En relación con El mundo de ayer: Memorias de un europeo (Clásicos), de Stefan Zweig: El mundo de ayer: Memorias de un europeo (Clásicos), de Stefan Zweig, comparte el mismo núcleo testimonial con distinto encuadre de catálogo.",
+      "texto": "El mundo de ayer: memorias de un europeo: 44 añade memorias de un europeo al mismo título base. Magallanes, también de Stefan Zweig, pone el foco en Magallanes en lugar del mundo de ayer.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788495359490",
@@ -38,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a47b6605142036ec",
-  "origen": "gemini-web"
+  "fuente_hash": "57a0b2241c86179e",
+  "origen": "meta-web"
 }

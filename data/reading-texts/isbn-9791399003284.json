@@ -4,33 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía completa y relatos de Álvaro Pombo en castellano con 340 páginas. No encaja con quien busca novela histórica o desarrollo personal por forma y por tipo de lectura.",
+      "texto": "340 páginas reúnen la Poesía completa: 1041 (Baños del Carmen) de Álvaro Pombo en Ediciones Vitruvio. Quien busca un volumen único de su poesía, frente a una novela o un libro de cuentos del mismo autor, encuentra aquí esa recopilación en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Poesía completa: 1041 (Baños del Carmen) solo consta en tapa blanda, con 340 páginas en castellano en edición de Ediciones Vitruvio. El papel favorece la relectura de poemas, el subrayado y la lectura en voz alta sin depender de batería.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Protocolos (1973-2003) (Poesía), de Álvaro Pombo, del mismo autor y género de poesía. Poesía completa: 1041 (Baños del Carmen) reúne obra poética completa, mientras el otro cubre un tramo fechado y acotado.",
+      "texto": "Protocolos (1973-2003) (Poesía) comparte autor y el rótulo Poesía, pero acota su título a los años 1973-2003. Poesía completa: 1041 (Baños del Carmen) se presenta, en cambio, como completa y suma 340 páginas en Ediciones Vitruvio.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788426414465"
@@ -39,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5da6ba1948c2652f",
+  "fuente_hash": "f1fd6ac8f975884a",
   "origen": "meta-web"
 }

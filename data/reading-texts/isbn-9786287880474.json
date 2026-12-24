@@ -1,33 +1,39 @@
 {
   "id": "isbn-9786287880474",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de narrativa contemporánea en español interesados en la prosa de Daniel Samper Ospina encuentran en Serafín una obra breve publicada por Alfaguara. Su extensión contenida de 192 páginas se ajusta a quienes buscan una ficción actual de lectura corrida.",
+      "texto": "Un periodista en crisis de los cincuenta, dependiente de los likes y con hijas adolescentes, sufre un infarto. Serafín, el perro que nadie quiere adoptar, entra entonces como compañía central.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Audiolibro, Kindle y Tapa blanda integran los formatos disponibles de Serafín en el catálogo de Alfaguara. El ejemplar en rústica suma 192 páginas en castellano con fecha 2026-12-08, mientras las modalidades digital y sonora amplían el acceso sin cambiar de editorial.",
+      "modulo": "encaje_documentado",
+      "texto": "Primera novela de Daniel Samper Ospina, combina humor con quiebre físico y emocional del narrador. El padre que envía mensajes de audio y la mujer que recoge gente de la calle completan el retrato contemporáneo.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La llorería (Mapa de las lenguas) (Hispánica) gira sobre el amor cuando ya no hay amor y el oficio de narrar. Serafín desplaza ese centro hacia un perro adoptado tras el infarto de un periodista cincuentón.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388364648"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "183dfeef969ed2ea",
-  "origen": "gemini-web"
+  "fuente_hash": "5ed4fc9b71bcc886",
+  "origen": "meta-web"
 }

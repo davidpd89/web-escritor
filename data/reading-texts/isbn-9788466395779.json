@@ -4,50 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Penitencia (Best Seller | Ficción), de Pablo Rivero, encaja con lectores adultos que buscan misterio psicológico, secretos ocultos y personajes cuya identidad plantea conflictos. Su ambientación en un bosque y la presencia de sucesos escabrosos la alejan de quienes prefieren una lectura ligera o historias sin tensión.",
+      "texto": "Los lectores atraídos por el suspense íntimo y la culpa encuentran en Penitencia (Best Seller | Ficción) la historia de Jon, actor durante veinte años en la ficción televisiva española. Al aislarse en una vivienda forestal junto a un pueblo, sucesos perturbadores reactivan el peso de su papel.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Penitencia (Best Seller | Ficción) desarrolla un thriller psicológico centrado en la relación entre identidad personal y personaje interpretado. La trama combina el aislamiento en un entorno rural, los secretos del pasado y unos acontecimientos que alteran la tranquilidad del protagonista.",
+      "texto": "La ficción literaria y el misterio se cruzan aquí en un relato sobre la identidad de un intérprete marcado por su personaje. A lo largo de 344 páginas, el conflicto gira entre el intento de desaparecer de la prensa y los secretos que rodean el bosque.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "genero_amazon",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 344 páginas en una edición de bolsillo de Penguin Bolsillo, manejable para llevar y leer fuera de casa. Kindle permite acceder al libro desde el móvil o un lector electrónico, sin transportar el ejemplar físico.",
-      "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La canguro (edición limitada) (Campaña | Ahora por menos), de Pablo Rivero, comparte la transformación de situaciones cotidianas en escenarios de amenaza. Penitencia (Best Seller | Ficción) desplaza esa tensión hacia el aislamiento en un bosque y los conflictos de identidad de un actor, mientras que La canguro parte de un entorno doméstico.",
+      "texto": "Frente a La canguro (edición limitada) (Campaña | Ahora por menos), de Pablo Rivero, este título desplaza el foco desde lo cotidiano convertido en pesadilla hacia el retiro de un actor acosado por su propio papel. Con Los doce secretos, de Robert Gold, comparte el escenario de un pueblo pequeño, aunque aquí el motor es la ficción televisiva de Jon.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "genero_amazon",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466391184"
+        "isbn-9788466391184",
+        "isbn-9791387574598"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0abe3e4595abdaf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bccdb50954f1f43e",
+  "origen": "gemini-web"
 }

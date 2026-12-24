@@ -4,48 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de los relatos de misterio con situaciones extrañas e inquietantes y con un observador que descifra la naturaleza humana. No encaja con quien busca una novela larga con un único caso, porque aquí el formato es el cuento.",
+      "texto": "La narrativa breve de misterio constituye el principal interés de este volumen para quienes buscan acercarse a Agatha Christie mediante relatos. Sus doce historias presentan situaciones extrañas e inquietantes vinculadas a personajes recurrentes.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El enigmático míster Quin reúne doce piezas breves protagonizadas por míster Quin y por el señor Satterthwaite. Cada pieza presenta un enredo extraño que Satterthwaite observa y ayuda a aclarar, así que se puede leer una cada vez.",
+      "texto": "La observación del comportamiento humano ocupa un lugar central en estos misterios detectivescos. El señor Satterthwaite actúa como figura recurrente, enfrentado a circunstancias desconcertantes que ponen de relieve su conocimiento de las personas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 304 páginas se prestan a leer un relato cada vez, en casa o fuera de ella. El formato rústico lo hace manejable para llevarlo y retomarlo sin perder el hilo entre cuentos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie) comparte la estructura de doce relatos de Agatha Christie, pero cambia de protagonista y de detective. Parker Pyne investiga (Biblioteca Agatha Christie) también reúne investigaciones breves de la misma autora, con otro personaje al frente de los casos.",
+      "texto": "Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie) comparte la estructura de doce narraciones breves reunidas alrededor de personajes recurrentes. En aquel volumen la figura central es Poirot, mientras que El enigmático míster Quin incorpora al señor Satterthwaite como observador de situaciones inquietantes.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408325680",
-        "isbn-9788408318132"
+        "isbn-9788408325680"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a44cf436c908a84",
-  "origen": "meta-web"
+  "fuente_hash": "ad409b8391870e38",
+  "origen": "chatgpt-web"
 }

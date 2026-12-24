@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano novela histórica y aventuras de Arturo Pérez-Reverte, con edición breve de 280 páginas. No encaja con quien busca misterio actual o manual técnico.",
+      "texto": "Con 280 páginas en tapa blanda, Cabo Trafalgar (Best Seller | Ficción) es el volumen más breve de este grupo de Arturo Pérez-Reverte, editado por Penguin Bolsillo el 2015-05-21. Conviene a quien prefiere una novela histórica de aventuras contenida en formato de bolsillo, en lugar de ediciones de mayor extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "genero_amazon",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, en libro de bolsillo de Penguin Bolsillo, con 280 páginas fáciles de transportar. Al ser una edición corta, entra en un bolsillo grande y aguanta el uso diario.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción), comparte autor y el terreno de aventuras marítimas. Frente a El capitán Alatriste (Las aventuras del capitán Alatriste 1) (Best Seller | Ficción), también de Arturo Pérez-Reverte, mantiene la novela histórica pero cambia de época y protagonista.",
+      "texto": "En comparación con La isla de la mujer dormida (Best Seller | Ficción), de Arturo Pérez-Reverte, mantiene el catálogo de bolsillo de Penguin Bolsillo y el registro de aventuras, pero se acota a 280 páginas. Frente a El capitán Blood (Zenda-Edhasa), de Rafael Sabatini, Arturo Pérez-Reverte, se ciñe a la firma de Arturo Pérez-Reverte y a una única edición impresa en tapa blanda.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias"
+        "genero_amazon",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466329194",
-        "isbn-9788466329149"
+        "isbn-9788466390323",
+        "isbn-9788435055703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "309f1fe6bc2106e1",
-  "origen": "meta-web"
+  "fuente_hash": "b7a1cf08deed2888",
+  "origen": "gemini-web"
 }

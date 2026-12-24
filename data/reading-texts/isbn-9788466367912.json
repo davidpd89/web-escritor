@@ -4,46 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Isabel Allende vuelve a La casa de los espíritus en una edición especial firmada por la autora. Quien ya conoce el título encuentra aquí esa firma como rasgo diferencial de portada.",
+      "texto": "Las relaciones familiares y la herencia cultural sitúan La casa de los espíritus (edición especial firmada por la autora) (Campaña | Libros firmados) entre las novelas para adultos interesados en las sagas familiares. La clasificación de Amazon combina literatura mundial, vida familiar y novela histórica, con Isabel Allende como autora.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo la presenta como edición especial firmada por la autora, dentro de Campaña | Libros firmados. Tiene 456 páginas y fecha de publicación 2026-03-05.",
+      "texto": "La firma de Isabel Allende distingue La casa de los espíritus (edición especial firmada por la autora) (Campaña | Libros firmados) de otras presentaciones de la novela. Penguin Bolsillo publica esta versión en castellano, en formato de bolsillo y con 456 páginas. Su fecha de publicación es 2026-03-05.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "idioma",
         "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "456 páginas en tapa blanda componen esta edición de Penguin Bolsillo. No consta Kindle ni audiolibro entre sus formatos.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Inés del alma mía (Best Seller | Ficción), de Isabel Allende, comparte autora con La casa de los espíritus (edición especial firmada por la autora) (Campaña | Libros firmados). La diferencia está en la firma anunciada y en el título centrado en la casa frente a Inés.",
+      "texto": "Estuche La casa de los espíritus | Mi nombre es Emilia del Valle (Best Seller | Ficción) comparte con esta edición la presencia de La casa de los espíritus, de Isabel Allende. La diferencia está en el contenido: el estuche reúne dos títulos, mientras que La casa de los espíritus (edición especial firmada por la autora) (Campaña | Libros firmados) ofrece una edición individual firmada.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466357609"
+        "isbn-9788466381161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e1b7838fda06dcb",
-  "origen": "meta-web"
+  "fuente_hash": "410bda98687f8e0d",
+  "origen": "copilot-web"
 }

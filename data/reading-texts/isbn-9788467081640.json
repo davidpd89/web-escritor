@@ -4,52 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hola, ¿te acuerdas de mí?. Edición especial. (Biblioteca Megan Maxwell) plantea desde el título una pregunta de reencuentro en la memoria. Megan Maxwell lo firma como novela romántica contemporánea de 456 páginas.",
+      "texto": "Una pregunta sobre la memoria abre Hola, ¿te acuerdas de mí?, romance de Megan Maxwell de 456 páginas. Amazon lo sitúa en romántica histórica, mientras la editorial lo agrupa con narrativa contemporánea y romance.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Espasa lo integra en Biblioteca Megan Maxwell como Edición especial en tapa dura. La fecha editorial es 2026-04-15, con 456 páginas en castellano.",
+      "texto": "Biblioteca Megan Maxwell acoge esta edición especial de Editorial Espasa, fechada el 2026-04-15. El volumen en tapa dura contiene 456 páginas de narrativa contemporánea y romance.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "edicion",
+        "editorial",
         "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuatro vías constan para Hola, ¿te acuerdas de mí?. Edición especial. (Biblioteca Megan Maxwell): tapa dura, tapa blanda, Kindle y audiolibro. La edición en tapa dura de Editorial Espasa suma 456 páginas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las ranas también se enamoran. Edición especial. (Biblioteca Megan Maxwell) comparte autora, colección y edición especial. Aquí el gancho del título es acordarse de alguien, no las ranas que se enamoran.",
+      "texto": "Melocotón loco. Edición especial. (Biblioteca Megan Maxwell) coincide en colección, editorial y fecha con Hola, ¿te acuerdas de mí?. Aquí el gancho es reencontrar a alguien del pasado según la pregunta del título; en Melocotón loco manda un apodo frutal y tono de enredo.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "editorial",
+        "fecha_publicacion"
       ],
       "enlaces": [
-        "isbn-9788467081657"
+        "isbn-9788467081664"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42ef9f3a3fe61c77",
+  "fuente_hash": "bc3dc37b1b3eec79",
   "origen": "meta-web"
 }

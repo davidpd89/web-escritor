@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 8 de Las aventuras del capitán Alatriste, con una misión en París. Arturo Pérez-Reverte sitúa así la entrega dentro de una serie ya iniciada, dato clave antes de empezar por este volumen.",
+      "texto": "Las aventuras del capitán Alatriste alcanza aquí el número 8 de 8 según la ficha, con 360 páginas firmadas por Arturo Pérez-Reverte. Estuvo en el puesto nº 1 en Historia del siglo de oro y de la edad moderna temprana el 2026-12-23, lo que la sitúa para seguidores de la serie que busquen su cierre.",
       "evidencias": [
         "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "360 páginas en castellano tiene el impreso en tapa blanda de Misión en París, publicado por Alfaguara el 2025-09-03. Arturo Pérez-Reverte también está disponible en Kindle para esta entrega identificada en el título como Las aventuras del capitán Alatriste 8. Entre tapa blanda y Kindle se agotan los formatos disponibles, sin audiolibro para seguir la serie en audio.",
-      "evidencias": [
+        "autores",
+        "genero_amazon",
+        "saga_amazon",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "autores"
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción), de Arturo Pérez-Reverte, lleva otro número en el título y remite al Levante. Sidi (Hispánica), del mismo autor, no se presenta como entrega de Las aventuras del capitán Alatriste.",
+      "texto": "Se vincula directamente con El capitán Alatriste: (edición pack con: El capitán Alatriste | Limpieza de sangre | El sol de Breda |: 26200 (Best Seller | Ficción) por compartir universo y protagonista, aunque aquí se trata del octavo volumen publicado por Alfaguara el 2025-09-03. Frente a Sidi (Hispánica), conserva el tono de aventuras ligado al Siglo de Oro y la serie completa de ocho entregas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "saga_amazon",
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420435473",
-        "isbn-9788466329194"
+        "isbn-9788466356732",
+        "isbn-9788420435473"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "463732ad8ab04838",
-  "origen": "meta-web"
+  "fuente_hash": "f75cf7ba07951d46",
+  "origen": "gemini-web"
 }

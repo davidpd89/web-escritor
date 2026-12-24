@@ -1,33 +1,39 @@
 {
   "id": "isbn-9791370631833",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La reconstrucción familiar de José Manuel, su hermana Mónica y la tía Gabriela en Medellín define el foco de El rompecabezas, de Luis Fernando Escobar Ramírez. Encaja con lectores atraídos por relatos de memoria donde los recuerdos infantiles chocan con versiones distintas del pasado.",
+      "texto": "Una fotografía conservada por Mónica contradice lo que José Manuel creyó desde los cinco años sobre su madre. Luis Fernando Escobar Ramírez cruza memoria y ficción en 132 páginas para seguir a tres hermanos separados por la ruptura de sus padres.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El rompecabezas llega en tapa blanda de 132 páginas en castellano, editado por Letrame con ISBN 9791370631833. La publicación está fijada para el 15 de diciembre de 2026 y mantiene una extensión contenida para seguir el relato de memoria familiar. La ficha no incluye edición en tapa dura ni versiones electrónicas o de audio.",
+      "modulo": "encaje_documentado",
+      "texto": "Medellín, la casa de la tía Gabriela y una máquina de coser vuelven mediante recuerdos y fotos del padre. Reconstruir la infancia funciona como armar piezas que no siempre encajan.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desierto sonoro sigue a una familia desde Nueva York hasta la frontera en clave de migración y justicia. El día menos pensado (Autores Españoles e Iberoamericanos) de Mónica Carrillo trata de elegirnos cuando el corazón mira atrás, sin la fotografía materna que mueve a José Manuel y Mónica.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388111099",
+        "isbn-9788408328308"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f90841104b77db93",
-  "origen": "gemini-web"
+  "fuente_hash": "363b0d307131d5cb",
+  "origen": "meta-web"
 }

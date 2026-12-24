@@ -4,32 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mientras todo cambia pertenece al ámbito de la literatura infantil y juvenil, con una clasificación editorial vinculada también a la familia y la crianza. Diana Galena firma esta obra publicada por Diana Pérez Pérez. Su extensión de 348 páginas la sitúa entre los volúmenes infantiles de lectura prolongada.",
+      "texto": "Maya tiene doce años, su hermana Julia ya es adolescente y se acerca el final de primaria. Quien vive ese cambio de amistades, chats y secretos encuentra una novela de Diana Galena contada con colores para Lu, rosa chicle, y Jota, verde menta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mientras todo cambia cuenta con una edición de 348 páginas encuadernadas en tapa blanda. Diana Pérez Pérez figura como responsable de la publicación, fechada el 2026-12-06. El volumen de Diana Galena está escrito en castellano y corresponde a esa presentación impresa.",
+      "modulo": "edad_y_formato",
+      "texto": "Maya tiene doce años y la edad recomendada va de 10 a 14 años, mientras Amazon lo coloca de 9 a 12 años en desarrollo personal y social, ficción literaria y humor. Son 348 páginas en tapa blanda, de 14.81 × 2.01 × 21.01 cm y 535 g, una extensión de novela y no de álbum breve. La lectura inclusiva busca que leer resulte más cómodo y accesible sin simplificar los conflictos de amistad y hermanas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "genero_amazon",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "autores",
-        "idioma"
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brianna se supera / Becoming Brianna: 4 (Emmie & Amigos), de Terri Libenson, comparte el entenderse a una misma en edad escolar. Mientras todo cambia se centra en Maya, Julia y Jota ante el final de primaria, sin misterios imposibles ni grandes aventuras extraordinarias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798890989758"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da88506ce2bc7a2a",
-  "origen": "copilot-web"
+  "fuente_hash": "1fab0020b575849a",
+  "origen": "meta-web"
 }

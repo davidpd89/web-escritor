@@ -4,53 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Espía de Dios (edición limitada · Black Friday) (Campaña | Black Friday) pertenece a la narrativa de misterio y aventuras de Juan Gómez-Jurado. Su planteamiento combina ambos ámbitos narrativos y se presenta como una novela de 400 páginas.",
+      "texto": "400 páginas de Juan Gómez-Jurado en misterio y aventuras, clasificadas en acción y aventura y en mujeres detectives. Su catálogo afín lo separa de Amanda Black 1 - Una herencia peligrosa, escrita con Bárbara Montes, porque aquí firma solo Juan Gómez-Jurado.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Black Friday identifica la campaña comercial asociada a esta edición limitada de Espía de Dios (edición limitada · Black Friday) (Campaña | Black Friday). Penguin Bolsillo la publica con fecha 2026-10-01, en castellano y dentro de su línea de libros de bolsillo.",
+      "texto": "Libro de bolsillo de Penguin Bolsillo, 400 páginas y fecha 2026-10-01 identifican esta presentación. La novela de Juan Gómez-Jurado queda clasificada por la editorial en misterio y aventuras.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El ejemplar de Espía de Dios (edición limitada · Black Friday) (Campaña | Black Friday) identificado con el ISBN 9791388147241 tiene encuadernación de tapa blanda. Esta presentación física reúne 400 páginas y corresponde al formato de compra recogido para el libro de Juan Gómez-Jurado.",
-      "evidencias": [
-        "titulo",
-        "isbn13",
-        "formato_edicion",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "autores"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amanda Black 1 - Una herencia peligrosa y Espía de Dios (edición limitada · Black Friday) (Campaña | Black Friday) comparten la autoría de Juan Gómez-Jurado y referencias a situaciones de riesgo. Amanda Black 1 - Una herencia peligrosa sitúa una herencia peligrosa en el centro de su planteamiento, mientras Espía de Dios pertenece al ámbito del misterio y las aventuras.",
+      "texto": "Frente a Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado y Bárbara Montes, aquí firma solo Juan Gómez-Jurado. Amanda Black 10 - La película maldita (Juan Gómez-Jurado y Bárbara Montes) además forma parte de una serie numerada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788417921378"
+        "isbn-9788417921378",
+        "isbn-9788419910547"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e09c51b4b4c2f9ca",
-  "origen": "copilot-web"
+  "fuente_hash": "1df397c9236876e6",
+  "origen": "meta-web"
 }

@@ -3,41 +3,50 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "esta_edicion",
-      "texto": "Sekotia publica esta edición en castellano con fecha prevista del 19 de enero de 2027, bajo el subtítulo de Mi expediente favorito. El volumen reúne 224 páginas en rústica y añade el prólogo de Noelia López, vinculando el recuerdo familiar con el examen criminológico del adoctrinamiento.",
+      "modulo": "para_quien",
+      "texto": "La experiencia de Álvaro Aparicio dentro del grupo fundado por su padre permite estudiar el adoctrinamiento desde el testimonio de alguien que lo vivió durante su infancia. El libro combina esa trayectoria familiar con el examen criminológico de líderes como Jim Jones y Charles Manson.",
       "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Sekotia publica Sectas: mentes bajo control: La ingeniería del adoctrinamiento. Desde la seducción hasta la destrucción (Mi expediente favorito) en castellano, con 224 páginas. Incorpora un prólogo de Noelia López, que también estuvo sometida a la autoridad de Sahú Ari Merek durante años.",
+      "evidencias": [
+        "titulo",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
         "idioma",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La anatomía del poder sectario vertebra el libro, desde la captación inicial hasta el encierro en la sierra de Córdoba. Se desarman recursos como la manipulación lingüística, las restricciones sexuales, el reparto de castigos y recompensas y el derrumbe final ante profecías incumplidas. El enfoque coteja esos mecanismos con expedientes conocidos de grupos coercitivos.",
+      "texto": "El adoctrinamiento se examina desde la captación inicial hasta las situaciones de aislamiento y sometimiento. Álvaro Aparicio explica mecanismos como la regulación de la sexualidad, las recompensas, los castigos y la construcción de creencias, relacionándolos con su experiencia en Argentina y con los casos de David Koresh, Keith Raniere y Osho.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible en el catálogo para Sectas: mentes bajo control: La ingeniería del adoctrinamiento. Desde la seducción hasta la destrucción (Mi expediente favorito), con 224 páginas editadas por Sekotia.",
+      "modulo": "lecturas_afines",
+      "texto": "Señora de los caidos: 20 (Endeavor) comparte autor con este libro, pero pertenece al terror de ficción. Sectas: mentes bajo control: La ingeniería del adoctrinamiento. Desde la seducción hasta la destrucción (Mi expediente favorito) se diferencia por reconstruir hechos vividos por Álvaro Aparicio y estudiar el funcionamiento de grupos sectarios reales.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo",
+        "genero_amazon"
+      ],
+      "enlaces": [
+        "isbn-9788412987072"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "7e36a6203fea87e2",
-  "origen": "gemini-web"
+  "fuente_hash": "ed49f03d4da20dd7",
+  "origen": "copilot-web"
 }

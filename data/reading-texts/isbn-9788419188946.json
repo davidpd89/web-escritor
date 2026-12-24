@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ángel Vázquez centra La vida perra de Juanita Narboni (NARRATIVA) en Juanita Narboni, nombre que ocupa el título. Son 272 páginas de narrativa contemporánea para quien busca una novela construida alrededor de ese personaje.",
+      "texto": "Juanita, solterona tangerina, vive sola y juzga sin pausa a quienes la rodean en la novela de Ángel Vázquez. Celos hacia su hermana, música y cine alimentan su mirada sobre una ciudad cosmopolita en desaparición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Paseo Editorial ofrece La vida perra de Juanita Narboni (NARRATIVA) en tapa blanda, con 272 páginas, y también en Kindle. La elección es entre esa edición impresa en castellano y la edición Kindle de la novela de Ángel Vázquez.",
+      "modulo": "encaje_documentado",
+      "texto": "Tánger como punto de encuentro de artistas y culturas sostiene una mirada intransigente, con anhelos sexuales y soledad extrema. Amazon lo coloca en novela contemporánea y literaria.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Cincuenta años después del logro de Ángel Vázquez, El Paseo Editorial lo reedita con prólogo de Javier Rioyo, citado también en la presentación de Juanita. La salida del 14 de diciembre de 2026 suma 272 páginas en castellano y consta además en Kindle.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sin remedio / No Remedy, de Antonio Caballero, se presenta como novela de culto colombiana sobre el desencanto de una generación. La campana de cristal (edición especial con cantos pintados) (Campaña | Edición con cantos tintados), de Sylvia Plath, se distingue por traducción inédita de Eugenia Vázquez Nacarino y prólogo de Aixa de la Cruz.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466396387",
+        "isbn-9786287880627"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "971ebd08027bccdd",
+  "fuente_hash": "b737f9fca8d0f3ee",
   "origen": "meta-web"
 }

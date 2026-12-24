@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Liz Moody articula en 368 páginas un repertorio de pautas sobre salud, bienestar y relaciones bajo el título 100 formas de cambiar tu vida: La ciencia detrás de potenciar la salud, la felicidad, las relaciones y el éxito / 100 Ways to Change Your Life: La ... la felic idad, las relaciones y el éxito. Encaja con quien busca un catálogo numerado de hábitos antes que un único método narrativo.",
+      "texto": "Liz Moody reúne respuestas sobre salud, felicidad, relaciones y éxito a partir de entrevistas con médicos, científicos y pensadores. Las preguntas van de la hinchazón y el estreñimiento al carisma, las amistades y el agotamiento al final del día.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Vintage Espanol ofrece esta obra de 368 páginas en Tapa blanda como único formato disponible en la ficha. La edición registrada es Tapa blanda · Vintage Espanol, asociada al ISBN 9798890981776 en el catálogo.",
+      "modulo": "esta_edicion",
+      "texto": "Vintage Espanol publica en castellano esta versión de 100 Ways to Change Your Life, organizada en 100 viñetas. Cada viñeta puede leerse seguida, una por día o por necesidad concreta, sin seguir el orden completo.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Más mujer, menos drama: Cómo vivir la menopausia sin perderte entre los cambios del cuerpo, las emociones y la pareja, de Marien Figueredo García, este título reparte su atención entre varios ámbitos vitales en lugar de centrarse en la menopausia. Frente a Entre hormonas y comilonas, de Juan Llorca, Melisa Gómez, no se limita a la alimentación infantil y familiar.",
+      "texto": "Más mujer, menos drama: Cómo vivir la menopausia sin perderte entre los cambios del cuerpo, las emociones y la pareja se concentra en la menopausia. Liz Moody, en cambio, reparte sus 100 viñetas entre salud, relaciones, energía y autopercepción.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409916429",
-        "isbn-9788419820143"
+        "isbn-9788409916429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33e20b74d9110e3b",
-  "origen": "gemini-web"
+  "fuente_hash": "edcdb7ac8594f336",
+  "origen": "meta-web"
 }

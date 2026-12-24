@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Semiología está centrada en la disciplina que da título al libro, dentro del ámbito de los manuales y la formación. Dr. Salvatore Giardullo firma esta publicación especializada de Salvatore Giardullo Ediciones, con una extensión de 415 páginas.",
+      "texto": "Estudiantes y docentes universitarios, comunicadores, publicistas, periodistas, educadores e investigadores son el público que nombra Dr. Salvatore Giardullo. El tema es leer signos en anuncios, noticias, logotipos, redes sociales y algoritmos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "14 capítulos en 4 grandes partes reúnen pensadores, métodos de análisis paso a paso y casos de medios, cultura, arte, literatura, consumo y publicidad. Cierra con era digital, inteligencia artificial, ejercicios prácticos y glosario completo, en 415 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 415 páginas de La Semiología se presentan en tapa blanda. Salvatore Giardullo Ediciones publica esta obra de Dr. Salvatore Giardullo en castellano, con ISBN 9788409963928 y fecha del 11 de diciembre de 2026.",
+      "modulo": "lecturas_afines",
+      "texto": "Introducción a la inteligencia artificial se centra en historia de la inteligencia artificial; La Semiología usa la inteligencia artificial como uno de sus desafíos dentro del estudio de signos. Inteligencia artificial con Python: Sistemas de aprendizaje, machine learning y deep learning paso a paso es guía práctica de programación.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426742803",
+        "isbn-9791370275600"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82db0987ee845571",
-  "origen": "copilot-web"
+  "fuente_hash": "dea392b2e089c17f",
+  "origen": "meta-web"
 }

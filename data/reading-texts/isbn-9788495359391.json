@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Veinticuatro horas en la vida de una mujer: 6 condensa su relato en 104 páginas de Stefan Zweig. El título lo identifica como el n.º 6 y encaja con lectores que buscan una pieza breve de corte clásico sin comprometerse con un tomo largo.",
+      "texto": "Veinticuatro horas en la vida de una mujer: 6 reúne 104 páginas de Stefan Zweig en Editorial Acantilado. Clásicos, narrativa contemporánea, novela juvenil y relatos son los ámbitos editoriales, una combinación más amplia que la de Carta de una desconocida: 21. Solo consta en tapa blanda, publicado el 29 de agosto de 2001.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Acantilado edita Veinticuatro horas en la vida de una mujer: 6 en tapa blanda, el único formato registrado. Cuenta con 104 páginas en castellano y vio la luz el 29 de agosto de 2001.",
-      "evidencias": [
+        "autores",
         "editorial",
-        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Veinticuatro horas en la vida de una mujer: Edición con prólogo y notas, de Stefan Zweig comparte la misma historia base, pero añade aparato crítico frente a la edición de 104 páginas. Novela de ajedrez: 10, de Stefan Zweig mantiene el pulso breve de Stefan Zweig con otro foco argumental.",
+      "texto": "Carta de una desconocida: 21 comparte autor, Stefan Zweig, y una mujer como referencia central frente a las veinticuatro horas de este volumen. Confusión de sentimientos: 235 desplaza el foco a los sentimientos, también con Stefan Zweig. Novela de ajedrez: 10 cambia ese terreno íntimo por el ajedrez.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410903838",
-        "isbn-9788495359452"
+        "isbn-9788495359452",
+        "isbn-9788495359476",
+        "isbn-9788415689973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9567dc808df5ff6",
-  "origen": "gemini-web"
+  "fuente_hash": "4607752efa500561",
+  "origen": "meta-web"
 }

@@ -4,35 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El atrevimiento de mirar (Ensayo) pertenece a la escritura de Antonio Muñoz Molina sobre arte y cuestiones culturales. Su combinación de ensayo, historia y arte lo sitúa entre las lecturas para adultos interesados en una aproximación literaria al ámbito artístico.",
+      "texto": "Antonio Muñoz Molina firma un ensayo de 216 páginas situado por Galaxia Gutenberg entre el arte y el diseño. Su ubicación en Arte y fotografía de los siglos XX y XXI lo orienta hacia la lectura ensayística sobre arte, no hacia una novela del mismo autor.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Galaxia Gutenberg publicó El atrevimiento de mirar (Ensayo) en tapa blanda, con 216 páginas en castellano. Esta edición de Antonio Muñoz Molina apareció el 29 de mayo de 2019 y corresponde al formato impreso recogido para la obra.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "autores",
-        "fecha_publicacion"
+        "editorial",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rondas Del Prado (Cátedra Museo del Prado) comparte con El atrevimiento de mirar (Ensayo) el interés por el arte desde la escritura de Antonio Muñoz Molina. Rondas Del Prado (Cátedra Museo del Prado) identifica un museo concreto como referencia, mientras que El atrevimiento de mirar (Ensayo) presenta un enfoque artístico sin delimitar ese espacio en su título.",
+      "texto": "Rondas Del Prado (Cátedra Museo del Prado) comparte autor y el territorio del arte, pero su título lo vincula al Museo del Prado. El atrevimiento de mirar (Ensayo) se presenta en cambio como ensayo de Galaxia Gutenberg sobre arte de los siglos XX y XXI.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "editorial",
+        "genero_amazon"
       ],
       "enlaces": [
         "isbn-9788419008060"
@@ -41,6 +29,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75b5d76abc1e50c3",
-  "origen": "copilot-web"
+  "fuente_hash": "dcbf513d01d38917",
+  "origen": "meta-web"
 }

@@ -4,46 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Breve y de 80 páginas, este título de Stefan Zweig encaja con quien busca una lectura corta dentro de Clásicos ilustrados. Su catalogación en narrativa contemporánea convive con la etiqueta de clásicos de la propia editorial.",
+      "texto": "80 páginas bastan para Los ojos del hermano eterno (Clásicos ilustrados), de Stefan Zweig, en Editorial Alma, dentro de clásicos y narrativa contemporánea. Consta solo en tapa dura y su publicación editorial es del 15 de enero de 2025. Carta de una desconocida (Clásicos ilustrados) y Mendel, el de los libros (Clásicos ilustrados) permiten seguir en la misma colección con otras piezas breves.",
       "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo",
         "numero_paginas",
+        "titulo",
         "autores",
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura de Editorial Alma reúne estas 80 páginas en castellano bajo el sello Clásicos ilustrados desde el 15 de enero de 2025. Identificada con el ISBN 9788419599988, es la única presentación listada para este título. No constan variantes en rústica, edición electrónica ni audiolibro en el catálogo.",
-      "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "titulo",
-        "fecha_publicacion",
-        "isbn13",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carta de una desconocida (Clásicos ilustrados), de Stefan Zweig, comparte el mismo sello y formato ilustrado de extensión contenida. Respecto a Novela de ajedrez (Clásicos ilustrados), de Stefan Zweig, cambia el título y el foco narrativo aun manteniendo el marco de colección.",
+      "texto": "Mendel, el de los libros (Clásicos ilustrados) comparte colección y autor con esta obra. Miedo: 85 (Cuadernos) se presenta en Cuadernos, mientras Los ojos del hermano eterno (Clásicos ilustrados) figura en Clásicos ilustrados.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788418933554",
-        "isbn-9788495359476",
-        "isbn-9788418933523"
+        "isbn-9788418933547",
+        "isbn-9788416748969"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "429b9641a2b9581c",
-  "origen": "gemini-web"
+  "fuente_hash": "0d87506942c2d0be",
+  "origen": "meta-web"
 }

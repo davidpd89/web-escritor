@@ -4,32 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren leer a Pablo Neruda en edición bilingüe y en formato breve. Twenty Love Poems and a Song of Despair: Dual-Language Edition (Penguin Classics) tiene 80 páginas y está en Poesía. No encaja con quien busca narrativa extensa o manual práctico.",
+      "texto": "Ochenta páginas reúne esta edición de Penguin Publishing Group dentro de Penguin Classics, firmada por Pablo Neruda. Quien prefiere un volumen corto de poesía de Neruda tiene aquí una extensión muy distinta de las ediciones de más de doscientas páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Twenty Love Poems and a Song of Despair: Dual-Language Edition (Penguin Classics) suma 80 páginas, fácil de llevar y regalar. Ese único formato disponible conserva el diseño de Penguin Classics para lectura en papel.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Veinte poemas de amor y una canción desesperada: 1 (Contemporánea), de Pablo Neruda, Twenty Love Poems and a Song of Despair: Dual-Language Edition (Penguin Classics) es la misma obra de Pablo Neruda pero en edición dual en inglés y español. Con Odas elementales (Contemporánea), de Pablo Neruda, comparte autor y género de Poesía, pero difiere en tema y selección de poemas.",
+      "texto": "Veinte poemas de amor y una canción desesperada: 1 (Contemporánea) también es de Pablo Neruda, pero pertenece a Contemporánea y no a Penguin Classics. Odas elementales (Contemporánea) repite autor y cambia de nuevo la colección, por lo que ambas comparaciones se ordenan por serie editorial y no por otro poeta.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788432249334",
@@ -39,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4997ecc75eb129d7",
+  "fuente_hash": "3301906e0bb36996",
   "origen": "meta-web"
 }

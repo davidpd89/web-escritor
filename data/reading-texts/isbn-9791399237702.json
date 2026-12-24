@@ -4,30 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El exilio de los mosquitos danzantes japoneses: 26 (Narrativa), de Marino Magliani, pertenece a la narrativa contemporánea. El título introduce el exilio y una referencia japonesa, mientras la numeración 26 lo identifica dentro de Narrativa, sin establecer por sí misma una continuidad argumental.",
+      "texto": "Los lectores interesados en el desarraigo y la memoria personal encontrarán una historia centrada en un traductor que abandonó voluntariamente su tierra natal. Su regreso a Liguria permite explorar la distancia entre el pasado vivido y los recuerdos que todavía conserva.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Carpe Noctem publica El exilio de los mosquitos danzantes japoneses: 26 (Narrativa) en tapa blanda, con 248 páginas en castellano. El volumen de Marino Magliani lleva fecha del 20 de enero de 2027 y está identificado mediante el ISBN 9791399237702.",
+      "modulo": "encaje_documentado",
+      "texto": "La narración recupera personajes y escenarios de El ojo de Rembrandt para explorar el paso del tiempo. Marino Magliani construye una novela introspectiva mediante recuerdos fragmentarios y encuentros con personas que conocieron al protagonista antes de su exilio.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Carpe Noctem publica este volumen de Marino Magliani en castellano, con 248 páginas y encuadernación rústica. Su publicación está fechada el 20 de enero de 2027 y recupera el universo narrativo de El ojo de Rembrandt.",
+      "evidencias": [
         "editorial",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "formato_edicion",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un puñado de luz (La noche polar) comparte la figura del traductor que se acerca a un pasado vinculado a un lugar concreto, aunque parte de la muerte de un familiar. Vino y pan: 48 (Narrativa) coincide en el regreso del exiliado a su tierra natal, pero introduce la militancia política y la clandestinidad, mientras Marino Magliani centra el conflicto en la memoria personal.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410002524",
+        "isbn-9788410435575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6cca9b45d4635c82",
-  "origen": "copilot-web"
+  "fuente_hash": "52a52da5711c5889",
+  "origen": "chatgpt-web"
 }

@@ -4,61 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con Robert Langdon como protagonista, esta entrega de Dan Brown cuadra con lectores de misterio y thriller que buscan enigmas vinculados a la ciencia noética y a la conciencia humana. La desaparición de Katherine Solomon y su manuscrito sostienen un conflicto de persecución en Praga.",
+      "texto": "Los lectores interesados en los enigmas científicos y simbólicos encuentran una investigación centrada en Robert Langdon. El misterio vincula las investigaciones sobre la conciencia humana con antiguas creencias y leyendas de Praga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Misterio y thriller en clave de persecución urbana marcan la propuesta de El último secreto: Edición limitada a precio especial (Colección Especial). Símbolos, códigos y una organización secreta articulan la trama en la Ciudad de las Cien Torres.",
+      "texto": "Combina el thriller de persecución con la resolución de códigos y símbolos. La desaparición de Katherine Solomon y de su manuscrito desencadena una búsqueda contrarreloj en la que interviene una organización vinculada a un proyecto secreto.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Colección Especial reúne este título en un volumen de 832 páginas publicado por Booket en castellano. Su fecha de publicación editorial figura como 2027-01-27 con encuadernación en tapa dura.",
+      "texto": "Booket publica esta tirada limitada a precio especial dentro de Colección Especial, con fecha editorial del 27 de enero de 2027. El volumen reúne 832 páginas en castellano y presenta una encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "editorial",
-        "edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura, Kindle y Audiolibro componen las opciones de El último secreto: Edición limitada a precio especial (Colección Especial) en el catálogo. La edición física de Booket alcanza las 832 páginas, mientras que el audio y el formato digital prescinden del volumen impreso.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El código Da Vinci. Edición especial con cantos decorados (Colección Especial), esta novela repite el eje de códigos y simbología, pero traslada el foco a Praga y a la científica Katherine Solomon. Con El silencio de la ciudad blanca (Trilogía de la ciudad blanca, 1): Edición limitada a precio especial (Colección Especial) comparte el pulso de intriga, aunque allí mandan los restos arqueológicos y no una investigación noética.",
+      "texto": "El silencio de la ciudad blanca (Trilogía de la ciudad blanca, 1): Edición limitada a precio especial (Colección Especial) comparte el planteamiento de un thriller cuyas incógnitas remiten al pasado. En la novela de Eva García Sáenz de Urturi resultan determinantes los restos arqueológicos, mientras que Dan Brown relaciona las claves del misterio con la investigación de la mente humana.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408307938",
         "isbn-9788408331650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c1fbebdd65edbc8",
-  "origen": "gemini-web"
+  "fuente_hash": "e15af3bb3f404e28",
+  "origen": "chatgpt-web"
 }

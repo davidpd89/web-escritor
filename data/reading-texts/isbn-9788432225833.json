@@ -4,38 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que quieren una novela larga de Antonio Muñoz Molina, de 448 páginas. Quien prefiera una lectura breve del autor puede encontrarla excesiva en extensión.",
+      "texto": "Plenilunio nombra la luna llena en el título de Antonio Muñoz Molina, dentro de la Biblioteca A. Muñoz Molina. Booket la incluye en narrativa contemporánea y la edición suma 448 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda es un libro de bolsillo voluminoso por sus 448 páginas; en Kindle ese grosor desaparece en el móvil o en el lector. Para trayectos largos, la pantalla aligera el transporte.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Beltenebros: 560 (Letras Hispánicas), también de Antonio Muñoz Molina y cercano al misterio. Frente a El invierno en Lisboa (Biblioteca A. Muñoz Molina), este título se presenta solo como misterio y thriller.",
+      "texto": "El invierno en Lisboa (Biblioteca A. Muñoz Molina) nombra Lisboa en el título, mientras Plenilunio nombra la luna llena. Sefarad (Biblioteca A. Muñoz Molina) comparte colección, con un título de una sola palabra distinta.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788437621456",
-        "isbn-9788432225826"
+        "isbn-9788432225826",
+        "isbn-9788432232329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8956d5a65188d613",
+  "fuente_hash": "95d36be869304f7d",
   "origen": "meta-web"
 }

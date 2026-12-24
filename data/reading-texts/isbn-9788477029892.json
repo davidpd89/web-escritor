@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los 138 números de Gótica en Valdemar sitúan esta entrega de Abraham Merritt en una tradición de fantasía oscura y misterio para lectores adultos. El volumen reúne ¡Arde, bruja, arde! & ¡Arrástrate, sombra, arrástrate!: 138 (Gótica) con 496 páginas de extensión sostenida. Quien busque un relato breve o de lectura ligera notará un bloque denso de catálogo.",
+      "texto": "Brujas asesinas, magos diabólicos y entidades ancestrales pueblan las dos últimas novelas de Abraham Merritt. Quien busca detectives de lo Oculto con trama policial y atmósfera sobrenatural tiene aquí ese cruce.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Valdemar publica ¡Arde, bruja, arde! & ¡Arrástrate, sombra, arrástrate!: 138 (Gótica) en tapa dura con 496 páginas. No consta alternativa en tapa blanda, Kindle ni audiolibro dentro de los formatos disponibles de esta ficha. Quien quiera esta edición de Abraham Merritt en el catálogo debe contar con el volumen físico encuadernado.",
+      "modulo": "encaje_documentado",
+      "texto": "¡Arde, bruja, arde! y su continuación ¡Arrástrate, sombra, arrástrate! forman un continuum temporal y temático con personajes compartidos. Jesús Palacios las presenta en el prólogo como pioneras del «weird noir».",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Óscar Mariscal traduce el volumen 138 de Gótica en Valdemar, con 496 páginas y 980 g, publicado en diciembre de 2026. Reúne ¡Arde, bruja, arde! y ¡Arrástrate, sombra, arrástrate!, las dos últimas novelas de Abraham Merritt, con prólogo de Jesús Palacios.",
+      "evidencias": [
+        "traduccion",
         "titulo",
-        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "medidas_y_peso",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gravespell. Un nuevo dark academia repleto de sospechas, magia y romance enemies to lovers.: Una historia de magos, muerte y caos (Ficción juvenil) mezcla magia y romance juvenil. ¡Arde, bruja, arde! & ¡Arrástrate, sombra, arrástrate!: 138 (Gótica) se mueve en cambio entre literatura policial y rituales en la oscuridad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427258846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1af3b58e372fc96",
-  "origen": "gemini-web"
+  "fuente_hash": "0725345f4d47abdc",
+  "origen": "meta-web"
 }

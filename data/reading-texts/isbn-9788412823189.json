@@ -4,42 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de terror y relatos de Álvaro Aparicio, en una edición de El Transbordador de 286 páginas. La referencia a Lovecraft en el título orienta a quien busca ese territorio dentro del terror. No encaja con quien prefiera una novela única y extensa o lectura infantil.",
-      "evidencias": [
-        "categorias",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Más allá de Lovecraft: 26 (Disovery) está en tapa blanda de El Transbordador, con 286 páginas. Ese grosor medio facilita leer relatos por separado en casa o en trayectos y dejar el libro entre piezas. No hay Kindle para llevar los relatos en el móvil.",
+      "texto": "Más allá de Lovecraft: 26 (Disovery) se sitúa en el terror narrativo de Álvaro Aparicio. El Transbordador lo publicó el 5 de diciembre de 2024 con 286 páginas, y el título incorpora el número 26 de Disovery.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "genero_amazon",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Señora de los caidos: 20 (Endeavor) y Gamelore: 18 (Endeavor) comparten autor, Álvaro Aparicio. Más allá de Lovecraft: 26 (Disovery) se distingue por la referencia a Lovecraft en el título.",
+      "texto": "Señora de los caidos: 20 (Endeavor) comparte con Más allá de Lovecraft: 26 (Disovery) la autoría de Álvaro Aparicio y su vinculación con el terror. La primera pertenece a Endeavor, mientras que Más allá de Lovecraft: 26 (Disovery) figura en Disovery y se presenta como una obra de terror de 286 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "genero_amazon",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788412987072",
-        "isbn-9788412987027"
+        "isbn-9788412987072"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8fa90b6e42e08b8b",
-  "origen": "meta-web"
+  "fuente_hash": "54458e806b7486ec",
+  "origen": "copilot-web"
 }

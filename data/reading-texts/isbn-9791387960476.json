@@ -4,58 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia visual de Madrid contada por fotógrafos. No encaja con quien busque novela o guía práctica; Madrid.: Retrato de una ciudad. (Libros de Autor), de Varios autores, reúne más de un siglo de vida madrileña en 304 páginas, con imágenes de Alfonso o Robert Capa.",
+      "texto": "Seguidores de la fotografía documental y la memoria urbana hallarán en Madrid.: Retrato de una ciudad. (Libros de Autor) más de un siglo de escenas madrileñas. Abre el tomo un texto de Antonio Muñoz Molina sobre el paisaje humano de la capital. Aunque la ficha editorial cite novela juvenil, el contenido es un archivo fotográfico e histórico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Es la edición en tapa dura de 304 páginas en castellano, publicada el 2026-11-10. Se presenta como revisada y ampliada, con catorce fotógrafos añadidos y un capítulo que cubre desde 2020 hasta la actualidad, con ensayo inicial de Antonio Muñoz Molina.",
+      "texto": "La Fábrica Editorial saca esta puesta al día en tapa dura, con 304 páginas y fecha de 2026-11-10. Incorpora 14 fotógrafos adicionales y un apartado desde la pandemia hasta el retorno a la calle. Incluye miradas de Alfonso, Henri Cartier-Bresson, Robert Capa, Gerda Taro, Estela de Castro y Lúa Ribeira.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
+        "editorial",
+        "edicion",
         "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda Madrid como paisaje humano a partir de fotografías de Alfonso, Henri Cartier-Bresson, Robert Capa, Gerda Taro, William Klein o Alberto García-Alix, entre otros. Recorre la guerra, la posguerra, el desarrollismo y la Movida hasta la pandemia, sumando miradas de Estela de Castro o Lúa Ribeira.",
+      "texto": "Más de cien años de historia urbana articulan el libro, desde las crónicas de Alfonso a principios del siglo XX y la guerra hasta la posguerra, el desarrollismo y la Movida. El tramo final atiende a una generación posterior retratada por Jorge Fuembuena, entre otros autores. El enfoque es visual y cronológico, apoyado en el texto inicial de Antonio Muñoz Molina.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa dura. Con 304 páginas, la tapa dura sostiene mejor la reproducción fotográfica y el uso como libro de mesa y consulta.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 fotografías que remueven la conciencia, de Varios autores, centrado en imágenes icónicas internacionales, este título se centra en Madrid. Con Las vidas de los objetos, de Varios autores, comparte autoría coral y enfoque visual, pero aquí el hilo es la ciudad y no los objetos.",
+      "texto": "Con 100 fotografías que remueven la conciencia, de Varios autores, comparte el peso de la imagen documental como testimonio histórico. Esta edición de La Fábrica concentra su archivo en un único territorio urbano y en su evolución por etapas, frente al arco global de aquella selección. Frente a Díalogos de escultura ibérica: El Musée du Louvre en el Museo Arqueológico Nacional, de Varios autores, privilegia la fotografía callejera sobre el patrimonio escultórico.",
       "evidencias": [
+        "editorial",
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388023989",
-        "isbn-9788481819380"
+        "isbn-9788480036818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee62fbb208dae4f3",
-  "origen": "meta-web"
+  "fuente_hash": "359329990772686e",
+  "origen": "gemini-web"
 }

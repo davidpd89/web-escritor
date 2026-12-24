@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ali Begun firma un título catalogado en autoayuda bajo el sello de Penguin Random House Grupo Editorial. Su extensión de 256 páginas en castellano encaja con quienes buscan lecturas breves de desarrollo personal publicadas el 2026-12-08.",
+      "texto": "Dudar del propósito, debilitarse el amor propio o cerrarse una puerta son las situaciones que Ali Begun nombra al abrir. El tono es de conversación íntima para momentos de claridad buscada.",
       "evidencias": [
         "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda reúne 256 páginas en la edición de Penguin Random House Grupo Editorial con ISBN 9786073877268. Quienes prefieran lectura digital o escucha cuentan también con Kindle y Audiolibro dentro de los formatos disponibles.",
+      "modulo": "contenido_y_uso",
+      "texto": "256 páginas repartidas en capítulos independientes permiten entrar directamente por el asunto que pese ese día, sin seguir una secuencia obligada. Ali Begun presenta cada capítulo como una señal para situaciones concretas: dudar del propósito, sentir debilitado el amor propio, ver cerrarse una puerta o cargar un peso excesivo. Los temas se suceden en torno a soltar, perdonarse, romper patrones, manifestar desde el amor frente a la carencia, elegirse y confiar en la vida.",
       "evidencias": [
-        "formato_edicion",
+        "autores",
         "numero_paginas",
-        "editorial",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el corazón llora: Hacer las paces con el pasado para mejorar tu presente y disfrutar del futuro pone el foco en reconciliarse con el pasado. Lee esto (cuando necesites una señal) / Read This (When You Need a Sign) permite entrar por cualquier capítulo según la necesidad del momento.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419802248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b1c78599f3e50cc",
-  "origen": "gemini-web"
+  "fuente_hash": "3dee591840b7c30e",
+  "origen": "meta-web"
 }

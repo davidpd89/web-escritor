@@ -4,39 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atlas de aves nidificantes de la Comarca de Pamplona = Iruñerriko hegazti habiagileen atlasa se dirige a lectores adultos interesados en ornitología, naturaleza y documentación científica local. Su delimitación geográfica lo diferencia de las guías generales de aves y de los libros de divulgación sobre ciencia sin un territorio concreto.",
+      "texto": "La Comarca de Pamplona delimita este atlas de aves nidificantes firmado por Xabier Esparza, Maite Laso, Olatz Aizpurua, Luis M. Carrascal, Javier Rodríguez-Pérez y Juan Arizaga. Sus 358 páginas y el título bilingüe lo orientan a consulta ornitológica local.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda las aves nidificantes de la Comarca de Pamplona desde el formato de atlas territorial. El título en castellano y euskera delimita el ámbito de estudio y señala su carácter de referencia sobre la avifauna reproductora de esa zona, frente a una guía general de identificación de especies.",
+      "texto": "Aves nidificantes e Iruñerriko hegazti habiagileen atlasa definen un atlas territorial, no una guía general de identificación. La Sociedad de Ciencias Aranzadi lo publica centrado en la Comarca de Pamplona.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El atlas está disponible en tapa blanda, con 358 páginas publicadas por Sociedad de Ciencias Aranzadi. Su extensión permite utilizarlo como volumen de consulta sobre las aves nidificantes de la Comarca de Pamplona, tanto para lectura continuada como para búsquedas puntuales.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atlas de aves nidificantes de la Comarca de Pamplona = Iruñerriko hegazti habiagileen atlasa comparte objeto de estudio con Vitoria-Gasteizko hegazti habiagileen Atlasa = Atlas de aves nidificantes de Vitoria-Gasteiz. Ambos se centran en aves nidificantes y comparten autores como Juan Arizaga y Maite Laso; la diferencia principal es el territorio documentado, la Comarca de Pamplona frente a Vitoria-Gasteiz.",
+      "texto": "Vitoria-Gasteizko hegazti habiagileen Atlasa = Atlas de aves nidificantes de Vitoria-Gasteiz aplica el mismo tipo de atlas a Vitoria-Gasteiz. Este volumen cambia el territorio a la Comarca de Pamplona y mantiene a varios autores comunes.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788410192300"
@@ -45,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce5134e4f809a558",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d493ee9f487e2d43",
+  "origen": "meta-web"
 }

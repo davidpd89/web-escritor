@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The Darkness vol. 1 plantea una historia de terror y fantasía protagonizada por Jackie Estacado, que regresa convertido en La Oscuridad. Su conflicto sobrenatural y la ambientación dominada por las sombras sitúan la lectura en el terreno del cómic fantástico de temática oscura.",
+      "texto": "Jackie Estacado regresa convertido en La Oscuridad entre sombras, en un mundo consumido por ellas. Marc Silvestri, Matt Hawkins y Ryan Cady figuran entre los autores de este volumen de 240 páginas. Ed Benes, Raymond Gay, Giuseppe Cafaro y Agustín Padilla completan parte del equipo acreditado por Moztros Producciones.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Jackie Estacado regresa a un mundo sometido a las sombras y experimenta una transformación vinculada a La Oscuridad. The Darkness vol. 1 combina ese conflicto sobrenatural con los elementos de terror y fantasía que definen su propuesta narrativa.",
+      "texto": "Sombras y La Oscuridad marcan este cómic de terror, con el título identificándolo como vol. 1. Moztros Producciones lo incluye en cómic y novela gráfica y terror.",
       "evidencias": [
         "titulo",
+        "editorial",
         "sinopsis_editorial",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 240 páginas de The Darkness vol. 1 se presentan en tapa blanda y en castellano. Moztros Producciones SL publica esta edición con fecha del 17 de diciembre de 2026, con Marc Silvestri, Matt Hawkins, Ryan Cady y otros autores entre sus responsables.",
+      "modulo": "lecturas_afines",
+      "texto": "Cyberforce: Libro uno también lleva a Marc Silvestri, pero presenta Cyberforce como equipo en su título. The Darkness vol. 1 se centra en Jackie Estacado convertido en La Oscuridad, entre sombras. Conan Rey 2 comparte a Marc Silvestri y cambia el escenario a Conan.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "edicion",
-        "fecha_publicacion",
-        "autores"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370133146",
+        "isbn-9791387953751"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dbd85053ab67d506",
-  "origen": "copilot-web"
+  "fuente_hash": "257c90efc0c4fa29",
+  "origen": "meta-web"
 }

@@ -4,31 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "LA PICULINA: Isabel Daza Cordero. Una mujer adelantada a su tiempo., escrita por José Espinosa Daza, se dirige a lectores de Biografías y memorias interesados en la figura de Isabel Daza Cordero. Con 132 páginas, ofrece un retrato biográfico breve y delimitado. Ediciones Tranvía publica esta edición en castellano.",
+      "texto": "Isabel Daza Cordero, presentada como una mujer adelantada a su tiempo, centra esta biografía de José Espinosa Daza. Sus 132 páginas la sitúan en una lectura breve sobre una vida concreta, no en una panorámica histórica general.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para LA PICULINA: Isabel Daza Cordero. Una mujer adelantada a su tiempo., editada por Ediciones Tranvía. Cuenta con 132 páginas en castellano y fecha de publicación del 10 de diciembre de 2026. No figura edición en Kindle ni en audiolibro.",
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Isabel Zendal: La mujer que llevó la vacuna de la viruela al fin del mundo (Biblioteca de Historia), también centrada en una mujer, aquí el foco es Isabel Daza Cordero y su condición de adelantada a su tiempo. Lucrecia y aquellas mujeres nuestras amplía el marco a varias mujeres, mientras este volumen se concentra en una sola protagonista.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387812447",
+        "isbn-9791388226489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5705b9b9858dab8",
-  "origen": "gemini-web"
+  "fuente_hash": "629ff16f9e7b6a6a",
+  "origen": "meta-web"
 }

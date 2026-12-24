@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carolina centra esta novela histórica de Sindo Carbó, pensada para quien busca una protagonista femenina como eje del relato. Sus 302 páginas sitúan la lectura en una extensión media dentro del género.",
+      "texto": "Sindo Carbó centra Carolina, una mujer de su tiempo en Carolina, con 302 páginas en Verba Editorial. La editorial la incluye en novela histórica, así que la lectura se sitúa en una protagonista femenina y su tiempo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Verba Editorial publica Carolina, una mujer de su tiempo en tapa blanda. El volumen suma 302 páginas en castellano.",
+      "modulo": "lecturas_afines",
+      "texto": "Doña Gracia: La mujer que le recordó el camino a su pueblo, de Aaron Nommaz, también pone a una mujer en el título. Carolina, una mujer de su tiempo, de Sindo Carbó, se diferencia por nombrar a Carolina y por sus 302 páginas en Verba Editorial.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "editorial",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9789659335961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6b244c19001d38a",
+  "fuente_hash": "6967f0542f15813c",
   "origen": "meta-web"
 }

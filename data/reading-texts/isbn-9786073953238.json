@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Hora Antes del Alba. Premio Planeta 2026 (Autores Españoles E Iberoamericanos) encaja con lectores adultos interesados en la novela histórica y los asuntos familiares. Su clasificación como narrativa de ficción la distingue de los libros prácticos sobre crianza o de los estudios históricos documentales.",
+      "texto": "Alba Trueba vuelve a ocupar el centro de una historia vinculada a La casa de los espíritus. La novela de Isabel Allende continúa su trayectoria después de la muerte de su abuelo y plantea un conflicto entre la supervivencia, los vínculos afectivos y las consecuencias de la violencia familiar y política.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 352 páginas en un volumen físico pensado para conservar o regalar. Kindle permite leer la obra en formato digital, mientras que el audiolibro ofrece la posibilidad de escucharla sin depender de la lectura en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "La amenaza de un antiguo captor convierte el pasado de Alba Trueba en un peligro presente. Ambientada bajo una dictadura, esta ficción familiar combina la espera de un amor desaparecido, la protección de los espíritus ancestrales y el intento de romper una herencia de represión y violencia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa de los espíritus (edición especial firmada por la autora) (Campaña | Libros firmados) permite establecer una comparación directa por el universo narrativo compartido. La Hora Antes del Alba. Premio Planeta 2026 (Autores Españoles E Iberoamericanos) continúa la historia de Alba Trueba y sitúa el conflicto en las secuelas de la dictadura y la amenaza de su antiguo captor.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408328834",
+        "isbn-9788466367912"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eee03d3cccf75b68",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dde7a7639b0a228d",
+  "origen": "copilot-web"
 }

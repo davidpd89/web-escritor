@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los tiempos de Marlem: El séptimo reinado (La saga de Marlem), de Alejandro Bernat, pertenece a la fantasía de aventuras y se presenta como parte de La saga de Marlem. El título sitúa el interés en un séptimo reinado, por lo que la sucesión de poderes aparece como referencia temática. La denominación de la saga permite identificar el universo narrativo al que pertenece.",
+      "texto": "Lucas, un chico de Madrid, sigue a un pájaro blanco y cruza a Marlem acompañado en la historia por Nora. Alejandro Bernat plantea ese paso entre dos mundos como inicio de Los tiempos de Marlem.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 288 páginas de Los tiempos de Marlem: El séptimo reinado (La saga de Marlem) se presentan en tapa blanda. Alejandro Bernat Amat figura como responsable de esta edición en castellano, publicada el 15 de diciembre de 2026. El volumen reúne la obra de Alejandro Bernat identificada con La saga de Marlem.",
+      "modulo": "encaje_documentado",
+      "texto": "Criaturas legendarias, magia y Berloth, un hechicero oscuro, sostienen la fantasía épica de espadas y brujería. El conflicto es impedir el nacimiento del Séptimo Reinado en 288 páginas.",
       "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche Guardianes de la Ciudadela (contiene: El bestiario de Axlin | El secreto de Xein | La misión de Rox) (Best Seller | Ficción) agrupa tres entregas de Laura Gallego. Los tiempos de Marlem: El séptimo reinado (La saga de Marlem) concentra en un volumen el paso de Lucas y Nora a Marlem.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387871758"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4fcfed039ec1509f",
-  "origen": "copilot-web"
+  "fuente_hash": "a15f43d773838a25",
+  "origen": "meta-web"
 }

@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título Agente Stitch 4. Doble desafío: Narrativa identifica esta entrega con el número 4. La obra de Disney pertenece a la narrativa infantil y combina aventuras y misterio. Su planteamiento se dirige a lectores interesados en las historias de Agente Stitch y en conflictos vinculados con esos dos géneros.",
+      "texto": "Con 224 páginas, Agente Stitch 4. Doble desafío: Narrativa traslada el universo de Disney a una extensión larga dentro de la ficción literaria infantil y el cómic. El sello Libros Disney lo publica en tapa blanda el 1 de abril de 2026, con una trama de aventuras y misterio protagonizada por Stitch.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Agente Stitch 4. Doble desafío: Narrativa cuenta con una edición de 224 páginas en tapa blanda de Libros Disney y también figura en Kindle. La edición impresa está en castellano y tiene fecha de publicación del 1 de abril de 2026. Las opciones permiten escoger entre el volumen físico y la versión digital.",
-      "evidencias": [
-        "titulo",
+        "genero_amazon",
         "numero_paginas",
-        "edicion",
+        "formato_edicion",
         "editorial",
-        "idioma",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agente Stitch 5. Los roedores de Roswell comparte con Agente Stitch 4. Doble desafío: Narrativa el personaje de Stitch y la línea de aventuras con misterio. El título identifica a Doble desafío con el número 4 y a Los roedores de Roswell con el 5. Este último anuncia un misterio intergaláctico con Stitch y sus amigos, mientras que Doble desafío se presenta como narrativa infantil de aventuras y misterio.",
+      "texto": "Respecto a Agente Stitch 5. Los roedores de Roswell, comparte el mismo protagonista y el tono de misión de Disney, pero ocupa el cuarto tramo frente a la entrega posterior. En comparación con 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, cambia la estructura de piezas breves reunidas por una narración de 224 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "genero_amazon",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901943"
+        "isbn-9791387901943",
+        "isbn-9791387901516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9ac152ae2661a30",
-  "origen": "copilot-web"
+  "fuente_hash": "b82716402fdc60dc",
+  "origen": "gemini-web"
 }

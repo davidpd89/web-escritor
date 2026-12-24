@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hermano árbol, de Natalia Reyes, pertenece a la narrativa contemporánea. El título establece una relación de parentesco simbólico con un árbol, una imagen que identifica la obra. Tinta Viva Ediciones publica este texto en castellano.",
+      "texto": "Natalia Reyes publica Hermano árbol en Tinta Viva Ediciones, con 46 páginas de narrativa contemporánea. Quien quiera una pieza breve en castellano, identificada por ese título de árbol y hermano, encuentra aquí esa extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 46 páginas de Hermano árbol se presentan en tapa blanda. Tinta Viva Ediciones, S.l. figura como responsable de esta edición en castellano de la obra de Natalia Reyes. El volumen lleva fecha editorial del 11 de diciembre de 2026.",
+      "modulo": "lecturas_afines",
+      "texto": "Del árbol al papel, de Jaime Meléndez Medina, comparte el árbol en el título con Hermano árbol. La obra de Natalia Reyes consta de 46 páginas y se clasifica como narrativa contemporánea en Tinta Viva Ediciones.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma",
         "autores",
-        "fecha_publicacion"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781470954857"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a3126e1b1bea20f",
-  "origen": "copilot-web"
+  "fuente_hash": "915308d2ab68ad6b",
+  "origen": "meta-web"
 }

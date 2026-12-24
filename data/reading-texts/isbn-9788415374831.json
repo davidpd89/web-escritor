@@ -4,49 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea de Camilo José Cela. No encaja con quien busque una lectura breve o juvenil, porque Mazurca Para Dos Muertos: Prólogo de Agustín Fernández Mallo: 37 suma 296 páginas.",
+      "texto": "Camilo José Cela firma Mazurca Para Dos Muertos: Prólogo de Agustín Fernández Mallo: 37, una novela de 296 páginas incluida en narrativa contemporánea. Su extensión y el prólogo de Agustín Fernández Mallo la sitúan como lectura de autor para adultos, no como título juvenil de serie.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se distingue por el prólogo de Agustín Fernández Mallo que anuncia Mazurca Para Dos Muertos: Prólogo de Agustín Fernández Mallo: 37. La edición es de Ediciones del Viento, en tapa blanda y con 296 páginas.",
+      "texto": "Agustín Fernández Mallo aporta el prólogo que identifica esta entrega numerada como 37 dentro de su título completo. Ediciones del Viento la publicó el 23 de noviembre de 2015 en castellano, con 296 páginas.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "editorial",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 296 páginas quedan en un ejemplar físico para leer y guardar junto a otros títulos de Camilo José Cela. Quien lo quiera en pantalla no encontrará alternativa digital en esta ficha.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cristo versus Arizona (Contemporánea | Narrativa), de Camilo José Cela, por compartir autor. Se diferencia de La colmena (Contemporánea | Narrativa), también de Camilo José Cela, porque esta edición incorpora el prólogo de Agustín Fernández Mallo.",
+      "texto": "Junto a La familia de Pascual Duarte, de Camilo José Cela, comparte autor y catalogación como novela, pero Mazurca Para Dos Muertos: Prólogo de Agustín Fernández Mallo: 37 se distingue por incorporar ese prólogo en el propio título. Frente a Madera de boj: 1 (Contemporánea), también de Camilo José Cela, el número 37 marca otra posición editorial distinta del 1 de aquel volumen.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788466354974",
-        "isbn-9788466349338"
+        "isbn-9788423307326",
+        "isbn-9788423917129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ff97763af71094c",
+  "fuente_hash": "4f9a8ed6ccd4a5b4",
   "origen": "meta-web"
 }

@@ -4,44 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Relatos dibujados variados en tono y estilo esperan a quien quiere probar autores distintos en un solo volumen. Quien busque una única historia larga y continuada no encontrará esa estructura.",
+      "texto": "Revista novela gráfica 3 reúne relatos dibujados del panorama nacional e internacional, variados en tono y estilo. Plan B Publicaciones suma 256 páginas de Varios autores, con selección de historias de novela gráfica.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "256 páginas funcionan como revista-antología: piezas dibujadas breves, de autores nacionales e internacionales, con cambios de tono entre una y otra. La lectura no sigue una trama única, sino una selección de relatos gráficos.",
+      "texto": "Relatos dibujados de distintos géneros y sensibilidades forman el contenido de Revista novela gráfica 3. El número 3 del título lo sitúa como entrega de una revista, no como novela gráfica única de un solo autor.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "256 páginas de relatos dibujados variados piden un formato que se abra por cualquier historia: la tapa blanda de Plan B Publicaciones facilita ese hojeo y el transporte. No es un tomo rígido de colección, sino una revista gruesa para leer a ratos y cambiar de autor sin esfuerzo.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "As Old as Time nº 01: 1 (Disney Manga) comparte el terreno del cómic, pero su título apunta a una serie concreta. Revista novela gráfica 3, en cambio, reúne selección variada de relatos dibujados.",
+      "texto": "Revista novela gráfica 2 es la entrega anterior por numeración de la misma revista. Manga Issho nº 08: 8 (Universo Planeta Manga) también es antología, pero de manga europea y con más de 300 páginas, frente a las 256 de Revista novela gráfica 3.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "sinopsis_editorial"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791387920753"
+        "isbn-9791388102486",
+        "isbn-9791388074615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30bf1f73460c9a50",
+  "fuente_hash": "2b00f59e66e73f33",
   "origen": "meta-web"
 }

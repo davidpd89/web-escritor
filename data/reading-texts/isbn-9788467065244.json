@@ -4,33 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Agatha Christie firma La ratonera en una edición de Austral Editorial de 192 páginas. Su clasificación en Teatro y en Misterio y thriller marca la expectativa: texto dramático con intriga.",
+      "texto": "La ratonera reúne el interés por el misterio de Agatha Christie y su vertiente artística. Austral Editorial publica este título en castellano dentro de su catálogo de misterio, arte y diseño, en un volumen de 192 páginas.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "editorial",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Austral Editorial lo ofrece como libro de bolsillo en tapa blanda y en Kindle. La extensión impresa es de 192 páginas.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie) reúne relatos con Poirot, mientras La ratonera se clasifica también como Teatro. Asesinato en el campo de golf (Biblioteca Agatha Christie) mantiene a Agatha Christie en formato novelesco.",
+      "texto": "Asesinato en el campo de golf (Biblioteca Agatha Christie) comparte con La ratonera el interés por el misterio, con un crimen situado en un entorno deportivo. Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie) reúne, en cambio, varias historias vinculadas a un mismo investigador.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467083507",
@@ -40,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bf4bfee70f3aff7",
-  "origen": "meta-web"
+  "fuente_hash": "ea6ada0d14f8dfc8",
+  "origen": "chatgpt-web"
 }

@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La (im)posibilidad, de Luis Malaver, pertenece a la narrativa contemporánea. Es una obra de 110 páginas para lectores interesados en este ámbito literario y en una extensión más breve que la de muchas novelas de largo recorrido.",
+      "texto": "Luis Malaver propone una novela breve, de 110 páginas, con personajes de nombres corrientes y sin ciudad ni fecha reconocibles. Amor, amistad, vínculos familiares y muerte se cruzan con un elemento fantástico que no desaparece del todo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Avant Editorial edita La (im)posibilidad en tapa blanda, con 110 páginas en castellano. El volumen de Luis Malaver está fechado el 13 de diciembre de 2026 y corresponde a la edición impresa recogida para este título.",
+      "modulo": "encaje_documentado",
+      "texto": "La frontera entre posible e imposible se mueve como una moneda que cae de un lado, del otro o de canto. Ese vaivén permite que un resquicio real o imaginario altere una vida, o que quede aprender a convivir con lo inexplicable.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El canto invisible (Hispánica), de Claudia Piñeiro, se centra en duelo, amistad y silencios. La (im)posibilidad amplía ese terreno a amores, familia y una muerte que no detiene del todo lo fantástico.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387975753"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8fae67565aeeadc",
-  "origen": "copilot-web"
+  "fuente_hash": "66c2e65fe35bc1be",
+  "origen": "meta-web"
 }

@@ -3,61 +3,42 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en fantasía romántica, luchas por el poder y conflictos entre el deber político y los sentimientos. La trama reúne aspiraciones al trono, pruebas para alcanzar la corona y un enfrentamiento entre las promesas matrimoniales y los deseos personales; no se centra únicamente en una historia de amor independiente del conflicto político.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Fearless (edición especial Pae & Kai) (Saga Powerless 3) (Sin límites) desarrolla un conflicto de fantasía romántica alrededor de la sucesión al trono y la división social de Ilya. Paedyn debe afrontar nuevas pruebas para convertirse en reina y unir a los distintos grupos del reino, mientras Kai se enfrenta a sus propias obligaciones; el título lo identifica como el n.º 3 de la saga.",
+      "texto": "Paedyn Gray vuelve para casarse con Kitt, hijo del rey que mató, y superar nuevas Pruebas que la colocarían en el trono de Ilya. Como reina podría unir el reino para que los vulgares vivan sin miedo, mientras Kai Azer la reclama desafiando a su rey en 656 páginas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La versión de Fearless publicada por Alfaguara incorpora el capítulo adicional «Felices plagas» y una conversación con Lauren Roberts. El ejemplar también contiene cinco ilustraciones reunidas en un cuadernillo, guardas en color, firmas de los protagonistas y un diseño de cantos tintados que adquiere sentido al juntar las tres entregas especiales.",
+      "texto": "Alfaguara publica esta versión Pae & Kai en tapa dura el 26 de noviembre de 2026, con 656 páginas, capítulo extra «Felices plagas» y entrevista a Lauren Roberts. Añade cubierta ilustrada nueva, interiores rediseñados, guardas a todo color, firmas de Paedyn y Kai, cinco ilustraciones y cantos tintados puzle.",
       "evidencias": [
         "editorial",
-        "edicion",
-        "sinopsis_editorial",
-        "autores",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura concentra sus 656 páginas en un volumen físico y presenta los materiales adicionales de esta edición especial. Es la opción de esta edición Pae & Kai, con capítulo extra, entrevista, ilustraciones y cantos tintados; reúne tanto la novela como sus contenidos complementarios en un mismo ejemplar.",
-      "evidencias": [
-        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
         "sinopsis_editorial",
-        "titulo"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Powerless (edición especial Pae & Kai) (Saga Powerless 1) (Sin límites) y Reckless (edición especial Pae & Kai) (Saga Powerless 2) (Sin límites), de Lauren Roberts, comparten la misma saga y presentación especial. Se distinguen por el número de entrega que figura en sus títulos: Powerless corresponde al primero, Reckless al segundo y Fearless al tercero.",
+      "texto": "Reckless (edición especial Pae & Kai) (Saga Powerless 2) (Sin límites) deja a Kai persiguiendo a Paedyn para llevarla ante la justicia. Fearless la coloca ante el compromiso con Kitt y el trono.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388277115",
-        "isbn-9791388277122"
+        "isbn-9791388277122",
+        "isbn-9791388277115"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: título: «El título lo identifica» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "22c723a5dc0f1c80",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1198ffd18b48ee5c",
+  "origen": "meta-web"
 }

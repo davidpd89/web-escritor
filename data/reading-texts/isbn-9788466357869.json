@@ -4,40 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flandes y misterio se combinan en un título de Arturo Pérez-Reverte para lectores adultos de intriga con fondo histórico. Quien busque solo aventuras de capa y espada puede encontrar aquí un planteamiento más centrado en el enigma.",
+      "texto": "El cruce entre misterio y reconstrucción histórica define La tabla de Flandes (Best Seller | Ficción), novela de 416 páginas de Arturo Pérez-Reverte. Editada por Penguin Bolsillo el 25 de marzo de 2021 en formato de bolsillo, encaja con quien busca intriga apoyada en el pasado antes que una crónica documental.",
       "evidencias": [
+        "genero_amazon",
         "titulo",
+        "numero_paginas",
         "autores",
-        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo lo edita como libro de bolsillo de 416 páginas, cómodo para llevar. Kindle reduce ese volumen a la pantalla y facilita retomar la lectura en cualquier momento.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El capitán Blood (Zenda-Edhasa) reúne a Rafael Sabatini y Arturo Pérez-Reverte, mientras que aquí firma solo Arturo Pérez-Reverte. Ambos miran al pasado, pero este título pone Flandes y el misterio en primer plano.",
+      "texto": "A diferencia de Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción), de Arturo Pérez-Reverte: Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción), de Arturo Pérez-Reverte, centrada en la acción marítima, este título desplaza el foco hacia el enigma y la ambientación histórica. Con La isla de la mujer dormida (Best Seller | Ficción), de Arturo Pérez-Reverte: La isla de la mujer dormida (Best Seller | Ficción), de Arturo Pérez-Reverte comparte la presencia del sello Penguin Bolsillo y el peso narrativo de la trama, pero sin el marco de episodio naval.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788435055703"
+        "isbn-9788466329194",
+        "isbn-9788466390323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfd5212d08646b2c",
-  "origen": "meta-web"
+  "fuente_hash": "9e64bc56d2a97e07",
+  "origen": "gemini-web"
 }

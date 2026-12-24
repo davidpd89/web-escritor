@@ -1,35 +1,39 @@
 {
   "id": "isbn-9798237961676",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La reconciliación matrimonial narrada desde la experiencia personal de Paula Pires es el eje de Crónicas de una Reconciliación. El libro continúa Crónicas de una separación y recoge los diarios escritos mientras la autora intentaba reconstruir la relación con su esposo. La fe, las conversaciones difíciles y el reencuentro familiar forman parte de ese proceso.",
+      "texto": "Diarios escritos durante una separación matrimonial forman este libro de Paula Pires para quien sigue una reconciliación contada desde dentro. Ella le hablaba a su esposo en esas páginas y él solo las conoció después de restaurarse el matrimonio.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Crónicas de una Reconciliación se ofrece en tapa blanda, con 342 páginas en castellano. Paula Pires figura como autora y responsable editorial del volumen, identificado mediante el ISBN 9798237961676. La edición impresa reúne los diarios relacionados con su separación y posterior reconciliación matrimonial.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Tras Crónicas de una separación, Paula Pires pasa de hablar a distancia a viajar a Brasil para el reencuentro familiar. Llamadas, diálogos difíciles y planes aplazados acompañan temores, preguntas y oraciones durante ese proceso.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "autores",
-        "editorial",
-        "edicion",
-        "isbn13",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El diario íntimo del papa Francisco (Biografías y Memorias) reúne pensamientos íntimos del papa Francisco en forma de diario, como aquí los diarios de Paula Pires sostienen el relato. La diferencia está en el destinatario y el arco: separación, viaje a Brasil y reencuentro matrimonial, frente a Cara a cara con el demonio: Una historia real de posesión y liberación, centrada en Ania Goledzinowska, moda, televisión y adicciones.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388406331",
+        "isbn-9791388522017"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54498d39cd2cc4a6",
-  "origen": "copilot-web"
+  "fuente_hash": "df27accfe48030e7",
+  "origen": "meta-web"
 }

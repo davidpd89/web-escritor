@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poesía y prosa poética conviven en Palabras al viento: Un canto a la vida (Poesía y prosa poética), de Carlos Fernando Fondón Zaballa. El subtítulo Un canto a la vida marca el asunto declarado del libro.",
+      "texto": "La experiencia de convivir con la esclerosis lateral amiotrófica ocupa un lugar específico en este libro de poesía. Carlos Fernando Fondón Zaballa dedica parte de su escritura a acompañar a las personas que pierden el habla a causa de la enfermedad y a quienes permanecen junto a ellas.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Dos presentaciones ofrece Durii Editorial para Carlos Fernando Fondón Zaballa: tapa blanda y Kindle. La impresa suma 186 páginas, salió en diciembre de 2026 y lleva el ISBN 9788410075870.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a los 18 años. Entre los asuntos emocionalmente sensibles aparecen la ausencia de un hermano, la muerte vinculada a la historia de unos gemelos y la pérdida de un padre, cuya presencia permanece mediante la palabra.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Carlos Fernando Fondón Zaballa combina poemas con textos agrupados bajo la denominación «Historias de la vida», escritos con un lenguaje próximo al habla cotidiana. Las calles de Madrid, el Mar Menor y los barcos de papel aportan referencias concretas a una escritura vinculada con los recuerdos y los afectos.",
+      "evidencias": [
         "autores",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Xodó / Xodo comparte con Palabras al viento: Un canto a la vida (Poesía y prosa poética) la expresión de los afectos mediante poemas. Mientras que Faty Salinas y Jairo Guerrero presentan una colección interactiva dedicada al amor de pareja, Carlos Fernando Fondón Zaballa amplía su temática a los vínculos familiares, el duelo y la enfermedad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073951067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e71ae84cc241f411",
-  "origen": "meta-web"
+  "fuente_hash": "20af2fbe56d83b65",
+  "origen": "chatgpt-web"
 }

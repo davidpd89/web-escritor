@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una historia, dos amores plantea desde el título un conflicto entre dos amores para público juvenil. Alberto Óscar Sarfati López lo resuelve en 144 páginas, una extensión breve para una novela.",
+      "texto": "Destinos entrelazados y dos amores articulan la novela romántica de Alberto Óscar Sarfati López en 144 páginas. Amazon lo coloca en juvenil desde 12 años y la editorial en novela juvenil.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Una historia, dos amores, de Alberto Óscar Sarfati López, se publica en tapa blanda con Punto Rojo Libros. La edición juvenil en castellano tiene 144 páginas, fecha del 11 de diciembre de 2026 e ISBN 9791388580758. Es la presentación recogida para esta novela breve.",
+      "modulo": "encaje_documentado",
+      "texto": "Giros y contragiros mueven una historia donde el amor se presenta como primer sentimiento, entre aguas tranquilas y mareas embravecidas. Esa alternancia marca el tono frente a una trama romántica lineal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Solo déjate llevar (Novela), de Sandra Miró, une banda de rock, Ruta 66 y un amor que crece a escondidas. Cuando te atrevas a sentir (Novela romántica), de Tamara Molina, parte de una protagonista que ha perdido la esperanza, mientras aquí mandan los destinos entrelazados.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408326960",
+        "isbn-9791387739614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfdebe33a8e57eeb",
+  "fuente_hash": "4cf81e39633fc87b",
   "origen": "meta-web"
 }

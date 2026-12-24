@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela histórica con tintes de aventura, ya que la editorial la incluye en aventuras y novela histórica. Es apropiada para adultos que disfrutan de tramas ambientadas en épocas pasadas, mientras que quien prefiere relatos contemporáneos sin contexto histórico puede no sentir afinidad. El formato de tapa blanda permite una lectura cómoda y ligera.",
+      "texto": "Saga La Catedral del Mar agrupa en un solo título de Penguin Bolsillo la serie histórica de Ildefonso Falcones. La editorial lo sitúa entre aventuras, narrativa contemporánea y novela histórica.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "formato_edicion"
+        "titulo",
+        "editorial",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se asemeja a El pintor de almas (Novela histórica), de Ildefonso Falcones, pues comparten autor y la indicación de novela histórica en el título, lo que sugiere una temática vinculada al pasado. También se relaciona con La reina descalza (Best Seller | Ficción), de Ildefonso Falcones; aunque ambos aparecen como afines, el segundo lleva el distintivo \"Best Seller | Ficción\" que indica un enfoque narrativo distinto al del título anterior.",
+      "texto": "La catedral del mar (edición especial con cantos pintados): 1 (Campaña | Edición con cantos tintados) ofrece únicamente el primer volumen numerado. Saga La Catedral del Mar se presenta como conjunto de la saga, en libro de bolsillo de Penguin Bolsillo.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo",
+        "edicion",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788466393102",
-        "isbn-9788425372421",
-        "isbn-9788490624029"
+        "isbn-9788466388177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81089783b4b49627",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "fuente_hash": "f93a98531ddf242f",
+  "origen": "meta-web"
 }

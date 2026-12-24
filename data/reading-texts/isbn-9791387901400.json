@@ -4,39 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stitch. Cine en casa: Cuento y proyector sigue a Lilo y Stitch en 30 páginas infantiles con imágenes para proyectar. Quien prefiera solo texto, sin proyector, usará una parte del conjunto.",
+      "texto": "Orientado a la lectura infantil compartida, Stitch. Cine en casa: Cuento y proyector acompaña a Lilo, Stitch y la familia Pelekai en situaciones como un concurso canino o una competición de surf. La edición de Libros Disney suma 30 páginas en tapa dura y un proyector de diapositivas con 20 imágenes.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Stitch. Cine en casa: Cuento y proyector reúne 30 páginas, proyector de diapositivas y 20 imágenes, así que la tapa dura protege un conjunto que se manipula durante la lectura. Conviene tenerlo en casa, con espacio para proyectar, más que tratarlo como cuento ligero para llevar sin el accesorio.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "7 cuentos de Lilo & Stitch: Recopilatorio de cuentos reúne relatos de Lilo & Stitch para leer. Stitch. Cine en casa: Cuento y proyector comparte personajes y autoría de Disney, pero suma la proyección de imágenes.",
+      "texto": "Se acerca a Stitch. Mi libro para llevar, de Disney por centrarse en el personaje en formatos pensados para acompañarlo, pero añade proyección de diapositivas sobre la lectura. A diferencia de 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, de Disney, articula 30 páginas en torno a un dispositivo óptico con 20 imágenes.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791387901998",
         "isbn-9791387901516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3fff7bba04b4497",
-  "origen": "meta-web"
+  "fuente_hash": "8822224c784de0fe",
+  "origen": "gemini-web"
 }

@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La naturaleza ilustrada. Más de 200 obras de arte botánico contemporáneo, de Ana de Izaguirre, está pensado para quien busca arte botánico contemporáneo reunido en 248 páginas. La obra se centra en el cruce entre ilustración y botánica.",
+      "texto": "Más de 200 obras de arte botánico contemporáneo de más de cuarenta artistas componen el volumen de Ana de Izaguirre en Hoaki. Ilustradores, diseñadores y amantes del arte encuentran capítulos por artista con semblanza, estilo, técnicas e influencias.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Hoaki edita este libro en tapa blanda con 248 páginas en castellano y fecha de publicación prevista para 2027-01-10. Tapa blanda es el único formato recogido.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Plantas, flores y formas botánicas se muestran en ilustraciones, pinturas, serigrafías, litografías y grabados. El recorrido va del realismo detallado a la abstracción expresiva, organizado por artistas individuales de distintas nacionalidades y generaciones.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars. Los diseños: Planos y dibujos técnicos originales de la saga Skywalker, de DK, también es un libro visual, pero de diseño cinematográfico y planos técnicos. Animales, paletas de color, de Lauren Wager, mira el color en los animales, mientras Ana de Izaguirre reúne arte botánico contemporáneo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780241838075",
+        "isbn-9788410651074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1f9aa18e9a1820b",
-  "origen": "gemini-web"
+  "fuente_hash": "8e48188a18a3f050",
+  "origen": "meta-web"
 }

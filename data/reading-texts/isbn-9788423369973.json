@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a César Pérez Gellida y busca una segunda entrega de Crimen y misterio con dos personajes unidos por el deseo y condenados por su destino. Quien no haya leído la primera parte puede perderse parte de esa continuidad, porque el título lo identifica como el n.º 2.",
+      "texto": "Quienes buscan un cruce entre historia del siglo XX y XXI y misterio violento tienen en Nada bueno germina: 2 (Crimen y misterio) un volumen de 528 páginas firmado por César Pérez Gellida. Booket lo publica en castellano con fecha del 29 de abril de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 528 páginas resultan manejables como libro de bolsillo de Booket para leer en casa o fuera. En Kindle se lleva entero en el móvil sin cargar con el volumen, y en audiolibro se escucha la historia sin necesidad de sostener el libro.",
-      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Bajo tierra seca: Edición limitada a precio especial (Colección Especial), del mismo autor, comparte a los dos personajes unidos por el deseo y condenados por su destino, pero esta edición es la segunda entrega de Nada bueno germina. Frente a Pack Bajo tierra seca + Nada bueno germina (Crimen y misterio), también de César Pérez Gellida, este volumen es solo la segunda parte, sin la primera novela del pack.",
+      "texto": "Frente a Bajo tierra seca: Edición limitada a precio especial (Colección Especial), de César Pérez Gellida, este ejemplar corresponde a la edición de bolsillo de Booket y no a la tirada especial de esa novela. Con El espía (Novela), de Jorge Díaz, comparte el terreno de la ficción con trasfondo de intriga, aunque bajo otra firma y planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "genero_amazon",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788423371259",
-        "isbn-9788423371266",
-        "isbn-9788423370085"
+        "isbn-9788408318675"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be540eddc32702e6",
-  "origen": "meta-web"
+  "fuente_hash": "6cbe73fb2687f32f",
+  "origen": "gemini-web"
 }

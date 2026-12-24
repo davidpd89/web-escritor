@@ -4,51 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La diferencia entre resolver un problema y comprobar una solución es la cuestión central de ¿P = NP? En la frontera de lo imposible. Marcelo Ungarit explica este problema matemático sin utilizar fórmulas y recurre al sudoku como ejemplo. El recorrido incluye los antecedentes históricos de la computación y sus implicaciones para la seguridad de los datos.",
+      "texto": "Marcelo Ungarit explica P = NP sin una sola fórmula matemática, a partir de un Sudoku difícil frente a uno terminado. En 148 páginas conecta ese enigma con dinero en el banco, mensajes privados, tráfico y medicina.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El problema P frente a NP se presenta mediante la comparación entre encontrar soluciones y verificar resultados. Marcelo Ungarit organiza la explicación en cuatro etapas y aborda las máquinas de Alan Turing, la carta de Kurt Gödel de 1956 y los trabajos de Stephen Cook y Leonid Levin. También relaciona el problema con la seguridad bancaria, las comunicaciones privadas y la medicina.",
+      "texto": "Cuatro etapas ordenan el misterio: qué significan P y NP y los cimientos con Alan Turing, Kurt Gödel en 1956, Stephen Cook y Leonid Levin. El enfoque evita fórmulas y presenta el problema como una investigación intelectual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "¿P = NP? En la frontera de lo imposible tiene 148 páginas en tapa blanda, publicadas en castellano por Ediciones Doble a. La edición contiene una exposición sin fórmulas matemáticas, organizada alrededor de cuatro etapas del problema P frente a NP.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La guía WTF del universo: Cómo poner tu cerebro del revés para entender la realidad (Drakontos) y ¿P = NP? En la frontera de lo imposible comparten el propósito de explicar cuestiones científicas que desafían la intuición. Antonio Martínez Ron recorre distintas ideas sobre el universo; Marcelo Ungarit concentra sus 148 páginas en un problema de complejidad computacional, sus antecedentes históricos y sus consecuencias prácticas.",
+      "texto": "Mate a las mates, de Miquel Capó Dolz, propone 120 retos de ingenio y matemáticas, frente a la explicación de un solo problema sin resolver. El universo cuántico: Hacia una nueva visión de la realidad (Metatemas), de Dani Jiménez Albiac, divulga física cuántica, no computación.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491999621"
+        "isbn-9788426740892",
+        "isbn-9788411078795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66982a58450b0f8f",
-  "origen": "copilot-web"
+  "fuente_hash": "5b3915645f556152",
+  "origen": "meta-web"
 }

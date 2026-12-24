@@ -4,40 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores adultos interesados en política, historia y ensayo firmados por Javier Cercas. Puede quedarse corto para quien busca un desarrollo extenso, dado que consta de 144 páginas.",
+      "texto": "La democracia y sus estructuras políticas son el ámbito de lectura de El periódico de la democracia, de Javier Cercas. Está situado en el ensayo político para adultos, con especial relación con los procesos institucionales y las ideologías políticas. Su publicación por Random House lo incorpora a la vertiente ensayística del autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, esta edición de Random House ofrece un soporte firme para sus 144 páginas, adecuado para biblioteca o regalo. En Kindle facilita la consulta en el móvil y en Audiolibro permite seguirlo en desplazamientos sin pantalla.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se sitúa junto a Malentendidos de la modernidad, de Javier Cercas: Un agudo diagnóstico del panorama literario actual. y El loco de Dios en el fin del mundo (Best Seller | Ficción), de Javier Cercas: El loco de Dios en el fin del mundo (Best Seller | Ficción), de Javier Cercas.. Mientras Malentendidos de la modernidad atiende al panorama literario y El loco de Dios en el fin del mundo (Best Seller | Ficción) se acerca a la religión y la espiritualidad, El periódico de la democracia concentra su foco en la política y el poder.",
+      "texto": "Malentendidos de la modernidad comparte con El periódico de la democracia la escritura ensayística de Javier Cercas, pero aborda el panorama literario contemporáneo. El periódico de la democracia se sitúa, en cambio, en el terreno de las estructuras y las ideologías políticas. La diferencia principal está en el objeto de reflexión: literatura en el primero y política en el segundo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "genero_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466391382",
         "isbn-9788439747086"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f146d206c67508bf",
-  "origen": "gemini-web"
+  "fuente_hash": "8a0f7f0c6f7d5bde",
+  "origen": "copilot-web"
 }

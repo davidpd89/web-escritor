@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jane Eyre da nombre a la protagonista en Jane Eyre (VINTAGE), de Charlotte Brontë. Newton Compton Editores publica esta versión en 416 páginas para quien busca esa novela con la indicación VINTAGE.",
+      "texto": "Jane Eyre (VINTAGE) incorpora la novela de Charlotte Brontë a la colección VINTAGE de Newton Compton Editores. La editorial la presenta entre los clásicos, la narrativa contemporánea y la novela histórica. Esta versión en castellano tiene 416 páginas y está destinada a la lectura de ficción adulta.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Newton Compton Editores publica Jane Eyre (VINTAGE), de Charlotte Brontë, en tapa dura de 416 páginas con fecha del 2026-07-06. Es el único formato disponible y el texto está en castellano.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion",
-        "idioma"
+        "idioma",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La señora Dalloway (VINTAGE), de Virginia Woolf, comparte la indicación VINTAGE y titula con otra protagonista nombrada. El profesor (Clásicos románticos), de Charlotte Brontë, mantiene la autora, pero cambia el nombre propio por una profesión.",
+      "texto": "La señora Dalloway (VINTAGE), de Virginia Woolf, comparte con Jane Eyre (VINTAGE) su pertenencia a la línea VINTAGE. La diferencia está en la autoría y en la obra: Jane Eyre corresponde a Charlotte Brontë y La señora Dalloway a Virginia Woolf. La edición de Jane Eyre publicada por Newton Compton Editores tiene 416 páginas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370310493",
+        "isbn-9791399083491",
         "isbn-9791387788810"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d5183fb94d43dd9",
-  "origen": "meta-web"
+  "fuente_hash": "74a5b62c6a51b4e1",
+  "origen": "copilot-web"
 }

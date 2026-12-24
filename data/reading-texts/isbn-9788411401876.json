@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen My Hero Academia y están al día con la serie de Kohei Horikoshi. No encaja con quien busca el inicio de la historia, porque el título lo identifica como el n.º 37.",
+      "texto": "Kohei Horikoshi firma el tomo 37 de My Hero Academia para Planeta Cómic, dentro del manga shōnen. Sus 200 páginas se clasifican como cómic y novela gráfica, con fantasía y ciencia ficción para público infantil y juvenil.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle, con 200 páginas. La tapa blanda mantiene el tomo en la colección junto a los demás números; el Kindle permite llevarlo en el móvil y leerlo sin cargar el tomo. La elección depende de si se quiere el volumen físico o la lectura en pantalla.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Shonen Starter Set My Hero Academia nº 1+2+3 (Manga Shonen), My Hero Academia nº 37 (Manga Shonen) continúa la serie de Kohei Horikoshi en lugar de presentarla. El primero reúne el inicio; este número 37 presupone conocer a los personajes y la trama. Ambos son manga shonen del mismo autor y con la misma línea de aventuras.",
+      "texto": "Shonen Starter Set My Hero Academia nº 1+2+3 (Manga Shonen) reúne el arranque de la serie de Kohei Horikoshi, frente a este tomo identificado como n.º 37. Dragon Ball Color Origen nº 2/8 (Manga Shonen), de Akira Toriyama, comparte el shōnen pero cambia de serie y de autor.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788411610308",
+        "isbn-9791388102493",
         "isbn-9791388100284",
-        "isbn-9791388102493"
+        "isbn-9788416889884"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eea136f42892107c",
+  "fuente_hash": "66955c1b657f7a96",
   "origen": "meta-web"
 }

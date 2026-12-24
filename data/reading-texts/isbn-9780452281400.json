@@ -4,40 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que siguen a Julia Alvarez y buscan narrativa contemporánea en castellano de largo aliento. Yo! (Spanish Language Edition) tiene 416 páginas, así que no encaja con quien necesita una historia muy breve o poesía.",
+      "texto": "Julia Alvarez firma Yo! (Spanish Language Edition), novela en castellano de Penguin Publishing Group con 416 páginas. Quien busca narrativa contemporánea en español de Julia Alvarez tiene aquí una edición identificada expresamente como Spanish Language Edition.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La edición en Tapa blanda de 416 páginas sirve para subrayar y guardar; en Kindle se transporta completa en el móvil para leer en ratos sueltos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Habia una Vez una Quinceañera: De Niña A Mujer en EEUU, de Julia Alvarez mantiene la misma autora, Julia Alvarez, y el foco en experiencia latina, pero Yo! (Spanish Language Edition) es narrativa contemporánea de 416 páginas. Frente a otros títulos del listado, aquí la autoría individual marca la voz narrativa.",
+      "texto": "Habia una Vez una Quinceañera: De Niña A Mujer en EEUU comparte autora con Yo! (Spanish Language Edition): en ambos casos consta Julia Alvarez. Cometas en el cielo / The Kite Runner consta de Khaled Hosseini, de modo que cambia la autoría frente a los dos libros de Julia Alvarez.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9780452289390"
+        "isbn-9780452289390",
+        "isbn-9786073865692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37a0c06985022863",
+  "fuente_hash": "1b5b59eeb35f154d",
   "origen": "meta-web"
 }

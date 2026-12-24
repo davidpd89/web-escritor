@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ARTHUR & WILLIAM. La aventura del albañil (La Minutera), de Lucía Robledo, pertenece a la narrativa juvenil de aventuras. El título identifica a Arthur y William y presenta una aventura vinculada a la figura de un albañil. La obra también figura relacionada con los clásicos y la narrativa contemporánea.",
+      "texto": "Desde 12 años según su clasificación juvenil, Arthur y William salen de Palo Alto (California) con dos Harley-Davidson y cámaras. Lucía Robledo abre saga en 233 páginas tras el Tesoro de Moctezuma.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 233 páginas de ARTHUR & WILLIAM. La aventura del albañil (La Minutera) se presentan en tapa blanda. Juan Pablo Minguillon figura como responsable de esta edición en castellano, publicada el 15 de diciembre de 2026. El volumen pertenece a La Minutera, denominación incluida en su título.",
+      "modulo": "encaje_documentado",
+      "texto": "Washington Irving y La aventura del albañil sirven de brújula para cruzar España por carreteras secundarias. Fotografía, motos, leyendas y misterio histórico se suceden capítulo a capítulo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El año que me comí la Gran Manzana (Ficción crossover) de Ceci Wallace comparte cruce de públicos, pero no ruta motera por España. Las deudas del chamán de Boris Gorjón parte de Tania muriendo por una enfermedad inexplicable, conflicto distinto del Tesoro de Moctezuma.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789709614619",
+        "isbn-9788427247949"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87341fafafcd9fd7",
-  "origen": "copilot-web"
+  "fuente_hash": "53645d0fd6a5d633",
+  "origen": "meta-web"
 }

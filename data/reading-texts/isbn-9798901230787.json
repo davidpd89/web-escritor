@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José María Zavala firma La Madre / The Mother como novela histórica de 512 páginas. El título bilingüe y la extensión marcan una lectura larga dentro de ese género.",
+      "texto": "Siglo I, Éfeso y Roma enmarcan a Lucio Fedro, antiguo guardia pretoriano, y a su esposa Flavia junto a María de Nazaret. José María Zavala desarrolla esa historia en 512 páginas y estuvo en el nº 1 en Ficción religiosa y espiritual el 2026-12-23.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones B cita cuatro opciones para el ISBN 9798901230787: tapa dura, tapa blanda, Kindle y audiolibro. La referencia impresa de La Madre / The Mother suma 512 páginas y tiene fecha editorial de 2026-12-22. Esa amplitud de formatos distingue la salida de José María Zavala de una edición limitada a un solo soporte.",
+      "modulo": "encaje_documentado",
+      "texto": "Calígula quiere una reliquia con la sangre de Jesús mientras Flavia busca consuelo en María de Nazaret. La voz de María reconstruye haber visto crecer a su hijo, dejarlo marchar y permanecer junto a la cruz.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "isbn13",
-        "titulo",
-        "numero_paginas",
-        "fecha_publicacion",
-        "autores"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El profeta (Histórica), de José María Zavala, es la novela anterior citada por la editorial antes de abordar a María de Nazaret. La Madre / The Mother desplaza el centro a María y lo entrelaza con Lucio Fedro, Flavia y la persecución de Calígula.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466682770"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0de2039db8e9de5d",
+  "fuente_hash": "432e6322a5432e53",
   "origen": "meta-web"
 }

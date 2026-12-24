@@ -4,46 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca David Golder: 14 (Clásicos), de Irène Némirovsky, una novela de 184 páginas incluida en clásicos y narrativa contemporánea. No encaja con quien busca cómic o manual, porque es una edición en tapa blanda de Punto de Vista Editores.",
+      "texto": "184 páginas en Punto de Vista Editores sitúan David Golder dentro de Clásicos. Irène Némirovsky aparece clasificada en clásicos y narrativa contemporánea en esta edición en castellano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda en la edición de Punto de Vista Editores, con 184 páginas en castellano, según la ficha de David Golder: 14 (Clásicos), de Irène Némirovsky. Ese formato es manejable para lectura seguida y para anotar al margen, sin el volumen de una tapa dura. Es la única opción entre los formatos disponibles para este título.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "edicion",
-        "idioma",
         "titulo",
         "autores",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se alinea con El baile: 178 (Narrativa), de Irène Némirovsky por compartir autora y sello narrativo centrado en vínculos familiares. Frente a Film hablado (Minilecturas), de Irène Némirovsky, David Golder: 14 (Clásicos) es más extenso, con 184 páginas frente al formato minilectura.",
+      "texto": "Film hablado (Minilecturas), también de Irène Némirovsky, se presenta en Minilecturas, mientras Mujeres de París, mujeres de letras reúne textos inéditos sobre escritoras francesas. David Golder: 14 (Clásicos) es en cambio una novela de 184 páginas en Punto de Vista Editores, fechada el 30 de septiembre de 2026. Su clasificación lo sitúa en clásicos y narrativa contemporánea, solo en tapa blanda.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9788419877918",
-        "isbn-9791387563806"
+        "isbn-9791387563806",
+        "isbn-9791387928636"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49d168a734ffeccf",
+  "fuente_hash": "779594210375e52b",
   "origen": "meta-web"
 }

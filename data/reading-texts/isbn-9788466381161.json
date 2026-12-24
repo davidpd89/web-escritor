@@ -4,41 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la ficción histórica, las relaciones familiares y la obra de Isabel Allende. La reunión de dos novelas en un mismo estuche encaja menos con quienes buscan una lectura breve o una introducción a la autora mediante un único título.",
+      "texto": "La casa de los espíritus y Mi nombre es Emilia del Valle aparecen reunidos en un mismo estuche de Isabel Allende. La propuesta se orienta a adultos interesados en la narrativa familiar que quieran disponer de ambos títulos, con una extensión conjunta de 832 páginas y publicación a cargo de Penguin Bolsillo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El estuche presenta dos novelas en formato de bolsillo y tapa blanda, con una extensión conjunta de 832 páginas en castellano. La separación en volúmenes permite transportar únicamente la novela que se está leyendo, mientras que el conjunto reúne ambas obras para conservarlas o regalarlas juntas.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
+        "afines_catalogo",
+        "genero_amazon",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La casa de los espíritus (edición especial firmada por la autora) (Campaña | Libros firmados) permite adquirir por separado una de las novelas del estuche, con el añadido de la firma. Hija de la fortuna (Best Seller | Ficción) amplía la lectura de Isabel Allende mediante una obra distinta de las reunidas en este conjunto.",
+      "texto": "La casa de los espíritus (edición especial firmada por la autora) (Campaña | Libros firmados) comparte una de las obras incluidas en Estuche La casa de los espíritus | Mi nombre es Emilia del Valle (Best Seller | Ficción). La edición especial presenta únicamente La casa de los espíritus y destaca por la firma de Isabel Allende; el estuche añade Mi nombre es Emilia del Valle.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466360685",
         "isbn-9788466367912"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c6a92f673a678e4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "539fa2637bc967f6",
+  "origen": "copilot-web"
 }

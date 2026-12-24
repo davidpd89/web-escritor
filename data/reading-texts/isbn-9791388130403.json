@@ -1,33 +1,40 @@
 {
   "id": "isbn-9791388130403",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El aprendedor, de Curro Rodriguez Lopez, pertenece al ámbito de economía y empresa. Su título sitúa el aprendizaje en el centro de una obra publicada por LID Editorial, por lo que su orientación temática resulta relevante para lectores interesados en el aprendizaje dentro del entorno empresarial.",
+      "texto": "Curro Rodriguez Lopez cuenta la trayectoria de Curro Rodríguez, fundador de más de 30 empresas en España y países complicados. Fracasos, síndrome del impostor y triunfos ordenan una lectura de empresa en 224 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 224 páginas de El aprendedor se publican en tapa blanda bajo el sello LID Editorial. Esta edición de Curro Rodriguez Lopez está escrita en castellano y tiene como fecha de publicación el 12 de enero de 2027.",
+      "modulo": "contenido_y_uso",
+      "texto": "Más de 20 capítulos de aprendizaje cierran con píldoras extraídas de cada episodio biográfico. Cada capítulo combina peripecias empresariales con enseñanzas sobre fracaso y síndrome del impostor.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta los cojones de fracasar, de Juan Carlos Rodríguez Pérez, pone el fracaso en el título. El aprendedor lo recorre desde Curro Rodríguez y sus más de 30 empresas, con cierre de aprendizaje por capítulo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412846782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25ad85c3cffe6df3",
-  "origen": "copilot-web"
+  "fuente_hash": "9407f3c98dc1051e",
+  "origen": "meta-web"
 }

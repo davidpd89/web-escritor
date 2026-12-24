@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlos Marx firma Contribución a la crítica de la economía política: Con una introducción crítica. El título declara una crítica de la economía política con introducción crítica añadida.",
+      "texto": "Quien estudia los fundamentos económicos del pensamiento de Carlos Marx encontrará en esta obra una exposición temprana de sus principales conceptos. Publicada en 1859, permite examinar cómo articulaba su análisis del intercambio y del dinero antes de desarrollar El capital.",
       "evidencias": [
+        "titulo",
         "autores",
-        "titulo"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kindle acompaña a la tapa blanda en Contribución a la crítica de la economía política: Con una introducción crítica. Editorial Progreso recoge el impreso con 264 páginas y esa alternativa digital.",
+      "modulo": "esta_edicion",
+      "texto": "Editorial Progreso reúne el texto publicado en 1859 con la introducción de 1857, una reseña de Engels y una introducción crítica que abre el volumen. La edición castellana tiene 264 páginas y permite leer la obra principal junto a materiales que amplían su contexto teórico.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El análisis parte de la mercancía y examina el papel del dinero en los intercambios económicos. Carlos Marx relaciona estas cuestiones con una interpretación de los procesos históricos basada en sus condiciones materiales. El enfoque es teórico y sistemático, con conceptos que posteriormente desarrollaría en El capital.",
+      "evidencias": [
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Filosofía del marketing: Una breve introducción (Master) cruza filosofía y economía aplicada, como Contribución a la crítica de la economía política: Con una introducción crítica. Javier Jaspe Nieto se centra en el marketing; Carlos Marx, en la crítica de la economía política.",
+      "texto": "La lógica del capital (GENERAL) comparte el interés por la teoría del capital de Marx, pero plantea qué queda por investigar dentro de ella. Contribución a la crítica de la economía política: Con una introducción crítica permite acudir a una formulación de 1859 anterior a El capital y leerla acompañada de textos complementarios.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411922463"
+        "isbn-9791388244025"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bd804d9484c7209",
-  "origen": "meta-web"
+  "fuente_hash": "6702e6ec8b6efec0",
+  "origen": "copilot-web"
 }

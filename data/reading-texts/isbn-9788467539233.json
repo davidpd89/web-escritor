@@ -4,38 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que leen aventuras breves de piratas, aquí junto a una princesa. No encaja con quien busca una novela infantil larga, porque tiene 24 páginas de Ana María Romero Yebra.",
+      "texto": "24 páginas ocupa El pirata Pepe y la princesa: 59 (Cuentos de ahora), de Ana María Romero Yebra, con Pepe y una princesa como pareja del título. Ediciones SM lo publicó el 17 de febrero de 2010 dentro de relatos, aventuras e infantil.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, resistente para el uso infantil, la relectura y el préstamo entre hermanos o en clase. Sus 24 páginas lo dejan en cuento corto para una sentada, sin necesidad de marcar dónde se quedó la lectura. Para niños que manipulan mucho los libros, esa rigidez ayuda a que dure más.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El pirata Pepe y la tortuga, también de Ana María Romero Yebra y con el mismo pirata en el título. Se diferencia de El pirata Pepe y los animales porque aquí lo acompaña una princesa.",
+      "texto": "La princesa aburrida: 45 (Cuentos de ahora) comparte colección y princesa, pero sin Pepe y con el número 45 frente al 59 de este título. EPP. El pirata Pepe y la princesa recupera a la misma pareja sin la referencia a Cuentos de ahora.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411209939",
-        "isbn-9788411209922"
+        "isbn-9788413923949",
+        "isbn-9788434895416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d2ee289d8c037e4",
+  "fuente_hash": "8801c83391b742cd",
   "origen": "meta-web"
 }

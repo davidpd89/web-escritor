@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensamientos míos, de José Manuel Beato Mateos, consta como narrativa contemporánea y alcanza 328 páginas en Letrame. Esa extensión lo coloca lejos del relato breve y en una lectura narrativa de recorrido medio, en castellano.",
+      "texto": "El Puerto de Santa María permanece como escenario de memoria, nostalgia e incertidumbre en José Manuel Beato Mateos. Sus 328 páginas alternan pasado y futuro, realidad y ficción, con guasa gaditana.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "José Manuel Beato Mateos publica Pensamientos míos con Letrame en tapa blanda y en castellano, clasificado como narrativa contemporánea. Son 328 páginas sin tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Dos dimensiones sostienen Pensamientos míos: vaivenes diarios y un personaje onírico que se resiste a lo predestinado. Félix Grande y Ramón de Campoamor aparecen citados al abrir el recorrido.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro lleno de Alejandra Queizán también cruza memoria y ficción, con deseo en el centro. Historia oficial del amor (Ed. Conmemorativa) / Official History of Love (Commemorative Edition) recorre Colombia por generaciones familiares, frente al El Puerto de José Manuel Beato Mateos.",
+      "evidencias": [
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786287880740",
+        "isbn-9791387596835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aabd1b1df77c8d38",
+  "fuente_hash": "b4a6c05c9b1e837a",
   "origen": "meta-web"
 }

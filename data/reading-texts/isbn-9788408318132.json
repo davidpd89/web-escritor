@@ -4,41 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Agatha Christie que buscan casos de misterio en formato breve y con un investigador como protagonista. No encaja con quien prefiera una novela larga de misterio, porque este libro de Booket tiene 224 páginas y se presenta como una entrega de la Biblioteca Agatha Christie.",
+      "texto": "Los lectores de misterio interesados en las investigaciones de Parker Pyne encontrarán este título dentro de Biblioteca Agatha Christie. Booket lo incorpora a su catálogo de narrativa contemporánea y misterio en un volumen de 224 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
         "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición de libro de bolsillo de Booket. Sus 224 páginas lo hacen cómodo de llevar en el bolso o en la mochila y de leer en trayectos cortos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y misterio con El enigmático míster Quin, que reúne doce relatos protagonizados por un personaje singular de Agatha Christie. Se diferencia de Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie), que centra sus doce relatos en Poirot, mientras que aquí investiga Parker Pyne.",
+      "texto": "Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie) comparte colección y temática detectivesca, pero reúne investigaciones vinculadas a Poirot. El enigmático míster Quin ofrece otra aproximación al misterio de Agatha Christie mediante doce relatos centrados en un personaje diferente de Parker Pyne.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408331520",
-        "isbn-9788408325680"
+        "isbn-9788408325680",
+        "isbn-9788408331520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f0d149adead9854",
-  "origen": "meta-web"
+  "fuente_hash": "e1d0a2fbd488e3f1",
+  "origen": "chatgpt-web"
 }

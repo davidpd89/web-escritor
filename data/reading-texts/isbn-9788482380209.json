@@ -4,45 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cydno de Mytilene firma Canciones lesbianas (Sin coleccion), poesía de Libsa en 160 páginas. Quien busca canciones en verso, y no una novela romántica, tiene el género aclarado por la clasificación.",
+      "texto": "Cydno de Mytilene es el autor que consta en Canciones lesbianas (Sin coleccion), clasificado en Poesía y también en romance por Libsa. La edición suma 160 páginas y fecha de 1 de febrero de 2000.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cydno de Mytilene aparece en Libsa con Canciones lesbianas (Sin coleccion) únicamente en tapa blanda, con 160 páginas en castellano. Esta edición de 2000, clasificada en Poesía, no consta en tapa dura, Kindle ni audiolibro. Quien quiera leer estas canciones en verso tiene solo ese volumen Sin coleccion de 160 páginas.",
-      "evidencias": [
-        "autores",
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ana Cecilia, de Osvaldo Torres Santiago, lleva un nombre propio como título frente a las canciones de Cydno de Mytilene. A la deriva (Eria), de Bartolomé Ferrando, pertenece a Eria, mientras Canciones lesbianas (Sin coleccion) se presenta sin colección.",
+      "texto": "A la deriva (Eria), de Bartolomé Ferrando, aparece junto a Canciones lesbianas (Sin coleccion) en el catálogo afín. La diferencia visible está en la autoría, Cydno de Mytilene frente a Bartolomé Ferrando, y en la marca Sin coleccion de Libsa.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9780557047512",
         "isbn-9791387753757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d690d7150ee19e51",
+  "fuente_hash": "8061f19b9e25c379",
   "origen": "meta-web"
 }

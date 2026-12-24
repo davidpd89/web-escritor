@@ -4,39 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "William Gibson firma Neuromante (Ciencia Ficción), novela de ciencia ficción en edición de bolsillo. Quien busca un título suelto de Gibson, sin número de serie en portada, tiene este.",
+      "texto": "William Gibson abre con Neuromante una saga de tres volúmenes clasificada como ciberpunk. Booket lo ofrece en libro de bolsillo de 400 páginas, en castellano. Ingeniería genética e historia y crítica completan su ubicación dentro de la ciencia ficción.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "400 páginas en tapa blanda de Booket componen Neuromante (Ciencia Ficción). No hay otro formato disponible para esta edición.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
+        "saga_amazon",
+        "genero_amazon",
         "editorial",
-        "titulo"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Japan Sinks (Ciencia Ficción), de Sakyo Komatsu, comparte el rótulo Ciencia Ficción entre paréntesis. Neuromante (Ciencia Ficción) se diferencia por la autoría de William Gibson frente a Sakyo Komatsu.",
+      "texto": "Expediente Hermes: Premio Minotauro 2025 (Ciencia Ficción), de Sabino Cabeza Abuín, comparte estante de ciencia ficción con Neuromante. Japan Sinks (Ciencia Ficción), de Sakyo Komatsu, cambia de autor y de tradición dentro del género.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "genero_amazon"
       ],
       "enlaces": [
+        "isbn-9788445022450",
         "isbn-9788445021262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff132c733bc35b53",
+  "fuente_hash": "12fb92cc1d144be2",
   "origen": "meta-web"
 }

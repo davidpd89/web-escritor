@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee a Stefan Zweig en forma breve y busca aforismos para pensar despacio. No encaja con quien busque una novela o una biografía, porque este libro de 112 páginas se presenta como ensayo y filosofía.",
+      "texto": "Editorial Alfabeto publica La verdad nunca es vana: Aforismos en 112 páginas de Stefan Zweig. La editorial lo incluye en ensayo y filosofía, aunque Amazon lo coloca en ficción literaria y literatura mundial.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 112 páginas se prestan a la lectura fragmentada y a la anotación; en Kindle se lleva entero en el móvil. La primera conviene para releer aforismos en papel, la segunda para consultarlos en cualquier momento.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Nietzsche (Clásicos), de Stefan Zweig, este libro de aforismos ofrece frases breves en lugar de un retrato biográfico. Ambos comparten autor y reflexión, pero uno condensa ideas en aforismos y el otro se centra en una vida.",
+      "texto": "Montaigne: 160 y Nietzsche (Clásicos) ponen el foco en Montaigne y en Nietzsche como figuras centrales de Stefan Zweig. Freud: Esbozo del alma: 14 (seriecero) hace algo parecido con Freud. La verdad nunca es vana: Aforismos cambia ese retrato de una figura por aforismos reunidos en 112 páginas, entre ensayo y filosofía.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388182563"
+        "isbn-9788496834293",
+        "isbn-9791388182563",
+        "isbn-9791399083750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7ed308941a92c64",
+  "fuente_hash": "f9b5eaafc107d4a8",
   "origen": "meta-web"
 }

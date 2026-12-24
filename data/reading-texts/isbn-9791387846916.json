@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arturo Pérez-Reverte aparece aquí en una edición 90º aniversario Guerra Civil de Línea de fuego, dentro de Hispánica. Sus 96 páginas la distinguen por brevedad frente a novelas históricas más extensas del mismo autor.",
+      "texto": "La acción bélica y la novela histórica definen Línea de fuego (edición 90º aniversario Guerra Civil) (Hispánica), de Arturo Pérez-Reverte, centrada en el marco de la Guerra Civil. Sus 96 páginas en tapa blanda encajan con quien prefiere una lectura breve frente a novelas extensas del mismo autor. La mención al 90º aniversario marca un interés concreto por la efeméride dentro del catálogo de Alfaguara.",
       "evidencias": [
+        "titulo",
         "autores",
-        "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Hispánica acoge esta Línea de fuego (edición 90º aniversario Guerra Civil) (Hispánica) en tapa blanda de Alfaguara. El volumen tiene 96 páginas en castellano, sin otro formato citado.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
+        "genero_amazon",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Misión en París (Las aventuras del capitán Alatriste 8), de Arturo Pérez-Reverte, traslada la acción nombrada a París y a una serie numerada. Sidi (Hispánica), también de Arturo Pérez-Reverte, comparte colección, pero su título no remite a la Guerra Civil.",
+      "texto": "Respecto a Misión en París (Las aventuras del capitán Alatriste 8), de Arturo Pérez-Reverte, este volumen abandona la serie del capitán Alatriste y reduce la extensión a 96 páginas. Frente a El capitán Blood (Zenda-Edhasa), de Rafael Sabatini, Arturo Pérez-Reverte, prescinde de la aventura corsaria clásica para centrarse en la Guerra Civil y la edición de tapa blanda.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "genero_amazon",
+        "numero_paginas",
+        "formato_edicion",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788420479446",
-        "isbn-9788420435473"
+        "isbn-9788435055703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "123f56e03fb58d9a",
-  "origen": "meta-web"
+  "fuente_hash": "cdb4f29408ccbc9c",
+  "origen": "gemini-web"
 }

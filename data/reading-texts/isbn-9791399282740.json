@@ -4,36 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 200 páginas publicadas por Core Soulware, El Último Pago de Alicia Sarel encaja con lectores de ficción especulativa que buscan una obra breve. Su tono cercano a los clásicos y al terreno fantástico se orienta a quienes prefieren tramas de corte tradicional.",
+      "texto": "Alicia Sarel publica El Último Pago en Core Soulware, con 200 páginas y clasificación en fantasía de acción y aventura. También figura en antologías de fantasía, un dato que conviene tener en cuenta al elegirlo.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda · Core Soulware reúne las 200 páginas de El Último Pago en castellano, en la única edición registrada para este ISBN. La publicación fechada el 12 de diciembre de 2026 mantiene el formato impreso rústico como referencia de la ficha.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Antología de la literatura fantástica: 45 (Pocket), de Adolfo Bioy Casares, J.L. Borges, Silvia Ocampo, El Último Pago concentra la lectura en una sola obra de Alicia Sarel en vez de reunir piezas breves de varios autores. Comparte el terreno de lo fantástico, pero se acerca más a un volumen unitario que a una recopilación de bolsillo.",
+      "texto": "Antología de la literatura fantástica: 45 (Pocket), de Adolfo Bioy Casares, J.L. Borges y Silvia Ocampo, es una antología firmada por tres nombres. El Último Pago lleva una sola autora, Alicia Sarel, y se clasifica además en acción y aventura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "genero_amazon",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788435017947"
@@ -42,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0185e6384e878611",
-  "origen": "gemini-web"
+  "fuente_hash": "bd3bb5580b03d1b3",
+  "origen": "meta-web"
 }

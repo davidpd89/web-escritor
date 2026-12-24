@@ -4,36 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Homero en 64 páginas de cómic es la propuesta de Odisea (cómic) para público juvenil. Austral Editorial lo sitúa entre fantasía, aventuras y cómic y novela gráfica, con extensión breve frente a ODISEA Liberada (edición portátil). Quien quiera acercarse a Homero en viñetas tiene aquí una entrega corta y juvenil.",
+      "texto": "Desde 12 años sitúa Amazon esta Odisea (cómic) de Homero, de 64 páginas en Austral Editorial. Cómic y novela gráfica, clásicos y novela juvenil son las etiquetas que le asigna la editorial.",
       "evidencias": [
+        "genero_amazon",
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
         "numero_paginas",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Austral Editorial ofrece Odisea (cómic) en tapa blanda y Kindle. El impreso tiene 64 páginas en castellano.",
-      "evidencias": [
-        "titulo",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Odisea ilustrada (Novela gráfica), de Carmen Estrada, Miguel Brieva y Homero, también adapta la Odisea a novela gráfica. Odisea (cómic) se distingue por sus 64 páginas y la firma de Homero.",
+      "texto": "Leo solito la Odisea (Castellano - A PARTIR DE 3 AÑOS - LIBROS DIDÁCTICOS - Otros libros) baja la edad a partir de 3 años frente a los 12 años de este cómic. La Odisea ilustrada (Novela gráfica) suma a Carmen Estrada y Miguel Brieva junto a Homero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "genero_amazon",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788469646137",
         "isbn-9788413411491",
         "isbn-9788427255982"
       ]
@@ -41,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b298fa8b5d5fa6e3",
+  "fuente_hash": "e8800967904df7d6",
   "origen": "meta-web"
 }

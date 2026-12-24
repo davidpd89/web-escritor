@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En mundos diferentes pero en el mismo barco., de Andrea Arce Gonzalez, pertenece al romance juvenil. El título contrapone la idea de pertenecer a mundos diferentes con la de compartir una misma situación, una referencia que sitúa el vínculo entre personas distintas como eje anunciado. Su clasificación combina romance y narrativa juvenil.",
+      "texto": "Mackenzie Howard dirige el negocio familiar de langostas; James Alexander trabaja como segundo en un pesquero del puerto. Sus 477 páginas se clasifican como romántica juvenil desde 12 años.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 477 páginas de En mundos diferentes pero en el mismo barco. se presentan en tapa blanda. Andrea Arce Gonzalez figura como autora y responsable de esta edición en castellano. El volumen lleva fecha editorial del 11 de diciembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Empresa de langostas frente a tripulación pesquera: la relación profesional entre Mackenzie Howard y James Alexander pasa a sentimientos inesperados. La muerte de los padres de Mackenzie y su legado heredado pesan en ese contraste de mundos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hecha de estrellas (Romántica), de Fátima Sánchez, se presenta como carta a las historias de instituto, escenario distinto al puerto pesquero de James Alexander. Sin reglas (Game On 1) (Ficción juvenil), de Cristina Prieto Solano, abre una serie numerada, mientras esta historia se concentra en Mackenzie Howard y su empresa.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419831934",
+        "isbn-9788427258808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61ee7a1b1e0b5709",
-  "origen": "copilot-web"
+  "fuente_hash": "6782c9b556781f6d",
+  "origen": "meta-web"
 }

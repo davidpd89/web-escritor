@@ -4,41 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "192 páginas hacen de Juego de dos, de Ali Hazelwood, una novela de romance breve dentro de Contraluz. El título pone el foco en una pareja y en un juego compartido por dos personas.",
+      "texto": "192 páginas de Ali Hazelwood en Contraluz, adscritas a narrativa contemporánea y romance. La editorial fecha esta entrega el 2026-03-26 en castellano, y el catálogo afín la relaciona con La hipótesis del amor, La química del amor y La teoría del amor.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
         "editorial",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Contraluz ofrece Juego de dos en tapa blanda de 192 páginas y también en Kindle. La elección queda entre esa edición impresa fechada el 2026-03-26 y la versión Kindle registrada.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La hipótesis del amor, también de Ali Hazelwood, comparte autora con Juego de dos. Aquí el título abandona el término científico y se centra en el juego entre dos, mientras aquel lo centra en una hipótesis.",
+      "texto": "La hipótesis del amor y La química del amor mantienen a Ali Hazelwood en romance, mientras que esta entrega se queda en 192 páginas. Alfa desplaza su propuesta hacia fantasía y romance.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788419822178"
+        "isbn-9788419822178",
+        "isbn-9788419822185",
+        "isbn-9788419988799"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14295fcc601e440a",
+  "fuente_hash": "6f3d915ef4ced521",
   "origen": "meta-web"
 }

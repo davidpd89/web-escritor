@@ -4,48 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien disfruta resolviendo enigmas mediante la observación de detalles arquitectónicos tiene aquí una investigación sobre viviendas sospechosas. Los espacios ocultos y las irregularidades de su distribución sirven para formular hipótesis criminales.",
+      "texto": "Quienes se interesan por el misterio arquitectónico y el terror de Uketsu encuentran en Strange houses (edición limitada) (Strange Books) (Campaña | Ahora por menos) una novela breve de 224 páginas. Parte del análisis de planos de viviendas en Japón para sospechar habitaciones ocultas y crímenes impunes.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La investigación detectivesca adquiere una dimensión geográfica al plantear la posible existencia de viviendas similares por todo Japón. El conflicto gira alrededor de una hipótesis inquietante: que determinadas construcciones hayan sido concebidas para facilitar delitos.",
+      "texto": "Combina literatura mundial y misterio centrado en detectives amateurs e investigadores privados a partir de trampillas y tabiques sospechosos. La trama se apoya en la revisión de planos domésticos antes que en una investigación policial convencional.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo presenta la primera obra de repercusión editorial de Uketsu en una edición limitada de bolsillo. El volumen reúne 224 páginas en castellano y tiene encuadernación flexible.",
+      "texto": "Corresponde a la edición de bolsillo de Penguin Bolsillo fechada el 2027-01-07, identificada como edición limitada dentro de Strange Books. En el catálogo figura en campaña promocional y con 224 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Strange maps (Strange Books) (Roja y negra) comparte con esta novela el planteamiento de un misterio asociado a una representación gráfica. Mientras aquel título convierte un mapa antiguo en el centro del enigma, Strange houses (edición limitada) (Strange Books) (Campaña | Ahora por menos) trabaja con la distribución arquitectónica de una vivienda.",
+      "texto": "A diferencia de Strange maps (Strange Books) (Roja y negra), de Uketsu, que gira en torno a un mapa antiguo, aquí el enigma nace de los planos de casas. Frente a La Milla Verde (edición especial limitada Verano) (Campaña | Ahora por menos), de Stephen King, conserva el reclamo de edición limitada en campaña, pero con un origen japonés y un foco en la arquitectura.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "genero_amazon",
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387740672"
+        "isbn-9791387740672",
+        "isbn-9788466391313"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9760e6f17010ea1c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "30d2a7ee99c3825d",
+  "origen": "gemini-web"
 }

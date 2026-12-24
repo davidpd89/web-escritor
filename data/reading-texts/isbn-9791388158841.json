@@ -4,42 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mónica García Martínez pone el foco en La quinta de los molinos, un lugar nombrado como centro del libro. La editorial lo incluye en tiempo libre y el catálogo lo sitúa en viajes y ocio. Son 100 páginas en castellano, una extensión contenida para acercarse a ese enclave.",
+      "texto": "La quinta de los molinos, de Mónica García Martínez, suma 100 páginas y Ceiba World Music lo incluye en tiempo libre. Quien ya conoce otros títulos breves de la autora en esa editorial encuentra aquí otro volumen de la misma extensión.",
       "evidencias": [
-        "autores",
         "titulo",
-        "sinopsis_editorial",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Ceiba World Music edita La quinta de los molinos en tapa blanda y en castellano. El libro de Mónica García Martínez suma 100 páginas. No existe versión en Kindle ni en audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "sinopsis_editorial",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El parque y el palacio del Capricho, de Mónica García Martínez, también pone un enclave en primer plano. La quinta de los molinos se distingue por el lugar que nombra, frente al parque y el palacio del otro título.",
+      "texto": "El parque y el palacio del Capricho, también de Mónica García Martínez, nombra un parque y un palacio concretos, frente a la quinta del título principal. Carlos Gardel - la voz del tango cambia el foco a una figura musical, con la misma autora y editorial.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388158780"
+        "isbn-9791388158780",
+        "isbn-9791388158872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38d49c81400379df",
+  "fuente_hash": "7b35e79b709acd30",
   "origen": "meta-web"
 }

@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier F. Rodríguez extiende su ciclo en Caos: (Libro 2: La Saga de Orden y Caos), una novela de 514 páginas en castellano. Encaja con lectores que ya siguen el universo de la serie y buscan un volumen extenso con cruce de fantasía y terror. El título lo identifica como el n.º 2.",
+      "texto": "Neón, Fere y Atsira continúan una guerra entre Ordenados y Caóticos en el libro 2 de La Saga de Orden y Caos. Javier F. Rodríguez cierra la serie de 2 volúmenes en 514 páginas de fantasía épica.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "saga_amazon",
         "autores",
         "numero_paginas",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Javier Fernández Rodríguez edita Caos: (Libro 2: La Saga de Orden y Caos) en tapa blanda como única opción disponible. Suma 514 páginas en castellano y figura con fecha del 10 de diciembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Reinos aliados, nuevos soldados y disputas por el poder sostienen una fantasía oscura donde Fere se liga a los límites entre vida y muerte. Atsira busca venganza mientras los secretos de Obsidian tensan lealtades y dioses.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ciudad de la oscuridad sitúa el límite entre vida y muerte en una ciudad donde el sol ha desaparecido y manda una oscuridad eterna. Caos lleva ese límite a Fere, pieza de los planes de Caos, dentro de una guerra de reinos entre Ordenados y Caóticos. Además es el libro 2 de La Saga de Orden y Caos, con Neón y Atsira en disputas por el poder.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ],
+      "enlaces": [
+        "isbn-9791388424182"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67dde2720bcb7c7d",
-  "origen": "gemini-web"
+  "fuente_hash": "92b5ea31273cd21e",
+  "origen": "meta-web"
 }

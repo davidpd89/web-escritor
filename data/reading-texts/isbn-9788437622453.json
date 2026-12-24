@@ -1,31 +1,35 @@
 {
   "id": "isbn-9788437622453",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa de Bernarda Alba: 43 (Letras Hispánicas), de Federico García Lorca, corresponde a una obra teatral integrada en la colección Letras Hispánicas. Su presentación como volumen individual permite identificar esta edición para lectores adultos interesados en el teatro del autor y en las publicaciones de Ediciones Cátedra.",
+      "texto": "Con 288 páginas, La casa de Bernarda Alba: 43 (Letras Hispánicas) es la edición de Ediciones Cátedra de esta obra teatral de Federico García Lorca. El número 43 lo sitúa dentro de Letras Hispánicas para quien sigue esa colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La casa de Bernarda Alba: 43 (Letras Hispánicas) se publica en tapa blanda y tiene 288 páginas. Ediciones Cátedra editó este volumen en castellano en julio de 2005. Su identificación como número 43 de Letras Hispánicas permite diferenciar esta edición de otras versiones de la misma obra.",
+      "modulo": "lecturas_afines",
+      "texto": "Bodas de sangre: 231 (Letras Hispánicas) comparte colección y autor, pero es otra obra y lleva el número 231 frente al 43 de La casa de Bernarda Alba: 43 (Letras Hispánicas). La casa de Bernarda Alba (CLÁSICOS - Clásicos Hispánicos) mantiene la misma obra en CLÁSICOS - Clásicos Hispánicos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437605609",
+        "isbn-9788469833704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61496e4ef2e292cc",
-  "origen": "copilot-web"
+  "fuente_hash": "925a228e58707226",
+  "origen": "meta-web"
 }

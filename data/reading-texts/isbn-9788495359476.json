@@ -4,43 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stefan Zweig concentra Carta de una desconocida: 21 en una carta y una desconocida, según anuncia su propio título. Con 72 páginas y presencia entre clásicos y narrativa contemporánea, encaja con quien busca una pieza breve de Zweig y no un volumen de memorias o ensayos.",
+      "texto": "Carta de una desconocida: 21 ocupa 72 páginas de Stefan Zweig en Editorial Acantilado, en castellano. Clásicos y narrativa contemporánea son los ámbitos que le da la editorial, con publicación del 18 de enero de 2002. Solo consta en tapa blanda, una extensión cercana a Mendel el de los libros: 33.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Carta de una desconocida: 21 consta en Editorial Acantilado con ISBN 9788495359476 y fecha 18 de enero de 2002. Su único formato es tapa blanda, con 72 páginas en castellano para esta narrativa breve de Stefan Zweig.",
-      "evidencias": [
-        "titulo",
         "editorial",
-        "isbn13",
         "sinopsis_editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "autores"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carta de una desconocida (Clásicos) repite Carta de una desconocida y cambia el 21 por Clásicos en el título. Novela de ajedrez: 10 sustituye la carta por el ajedrez como elemento nombrado.",
+      "texto": "Mendel el de los libros: 33 comparte autor, Stefan Zweig, y una extensión breve frente a las 72 páginas de Carta de una desconocida: 21. Novela de ajedrez: 10 mantiene a Stefan Zweig y desplaza el centro hacia el ajedrez. Miedo: 85 (Cuadernos) ofrece otra opción breve del mismo autor, con Miedo como palabra principal.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387833503",
+        "isbn-9788416748969",
+        "isbn-9788496834903",
         "isbn-9788495359452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1486cf86fc11bda4",
+  "fuente_hash": "01c50f45438d095f",
   "origen": "meta-web"
 }

@@ -4,34 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 400 páginas en el sello Motus Thriller, El asesino del metro se sitúa en el cruce de misterio y novela juvenil que firma Andrew Reid. Su publicación fechada el 2027-01-06 llega en castellano con el ISBN 9791399227406 para lectores atraídos por tramas de investigación.",
+      "texto": "Los lectores de suspense centrado en amenazas personales encontrarán en El asesino del metro un conflicto ligado al pasado de Ben Cross. El protagonista recibe mensajes anónimos de alguien que conoce sus secretos y utiliza esa información para someterlo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años es la edad recomendada para El asesino del metro. Entre sus contenidos figuran el asesinato de pasajeros, las amenazas de muerte y la presión psicológica ejercida sobre Ben Cross.",
+      "evidencias": [
+        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alterna entre Tapa blanda y Kindle para El asesino del metro, con la edición impresa de Motus Thriller fijada en 400 páginas. La ficha de tapa blanda reúne el texto en castellano bajo el ISBN 9791399227406, mientras Kindle ofrece la vía digital sin sumar papel.",
+      "modulo": "encaje_documentado",
+      "texto": "La investigación policial transcurre mientras un tren recorre Manhattan y aumentan las víctimas. La detective Kelly Hendricks debe colaborar con Ben Cross para identificar al responsable antes de que el metro alcance su destino final.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Maria quiere ser tu amiga comparte con El asesino del metro el uso de mensajes vinculados al pasado del protagonista como origen del conflicto. En la novela de Andrew Reid, esa comunicación desencadena una sucesión de asesinatos dentro de un tren.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388273056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41d5a33049bd0d53",
-  "origen": "gemini-web"
+  "fuente_hash": "1d777b161316bb76",
+  "origen": "chatgpt-web"
 }

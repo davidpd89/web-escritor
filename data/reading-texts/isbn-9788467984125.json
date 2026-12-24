@@ -4,42 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca el arte de CLAMP fuera de una serie concreta tiene en Clamp color kuro uno de los dos libros nacidos de la exposición de Tokyo de 2024. Su referencia temporal arranca en el debut profesional de CLAMP en el 1989.",
+      "texto": "Kuro, en Norma Editorial, reúne 148 páginas de arte de CLAMP vinculadas a la muestra celebrada en Tokyo durante 2024, en su Centro Nacional de Arte. El recorrido parte de su debut profesional en 1989 y muestra cómo su técnica llevó un universo etéreo y subjetivo, más allá de la fantasía, al manga y al anime. Es uno de los dos libros surgidos de aquella exposición, disponibles en España.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Tokyo y su Centro Nacional de Arte articulan el origen de Clamp color kuro tras la exposición de 2024. Antes, el texto sitúa la técnica de CLAMP y su universo etéreo más allá de la fantasía.",
+      "texto": "La técnica de CLAMP para plasmar un universo etéreo y subjetivo centra el recorrido, con el manga y el anime como campos donde trascendió. Kuro se anuncia junto a otro libro de arte derivado de la misma exposición.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Clamp color kuro comparte extensión con su volumen compañero: 148 páginas en tapa blanda. Norma Editorial lo fecha el 2026-12-04, en castellano, ISBN 9788467984125. No aparece Kindle ni otra encuadernación entre los formatos disponibles.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Clamp color shiro es el otro libro de arte de CLAMP vinculado a la exposición del Centro Nacional de Arte de Tokyo. X nº 02: 2 (Manga Shojo) pertenece en cambio a una serie de manga de CLAMP.",
+      "texto": "Clamp color shiro completa la pareja de libros de arte de CLAMP, mientras este es el volumen kuro. X nº 02: 2 (Manga Shojo) también lleva la firma de CLAMP, pero pertenece a una serie manga y no a la exposición de Tokyo en 2024.",
       "evidencias": [
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788467984118",
@@ -49,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "557714c67619eabc",
+  "fuente_hash": "b1f7494d7995d0c2",
   "origen": "meta-web"
 }

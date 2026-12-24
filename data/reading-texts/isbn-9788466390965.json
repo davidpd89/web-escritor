@@ -4,55 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren un recorrido por la historia de España firmado por Arturo Pérez-Reverte en 256 páginas. No encaja igual si se busca una novela del autor o un estudio extenso, porque esta obra se presenta directamente como una historia.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Una historia de España (edición especial limitada Verano) (Campaña | Ahora por menos) se distingue por ser la edición especial limitada Verano de Penguin Bolsillo, dentro de la campaña Ahora por menos. Es un libro de bolsillo en tapa blanda y en castellano, de Arturo Pérez-Reverte, publicado el 2026-06-04 con 256 páginas e ISBN 9788466390965. Como solo consta en tapa blanda, esa combinación de bolsillo, campaña e ISBN es la que identifica este ejemplar frente a otra presentación del mismo título.",
+      "texto": "Lectores adultos que buscan un repaso sintético de la trayectoria española en bolsillo tienen en Una historia de España (edición especial limitada Verano) (Campaña | Ahora por menos) una puerta de entrada de 256 páginas. Arturo Pérez-Reverte firma esta entrega de Penguin Bolsillo pensada para quienes prefieren una visión panorámica antes que una monografía exhaustiva. Si se busca un estudio académico especializado por periodos, su extensión de bolsillo resulta más breve.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en formato de bolsillo. Sus 256 páginas hacen que esta edición sea la práctica para leer fuera de casa o llevarla en una mochila, frente a una tapa dura pensada para estantería.",
+      "modulo": "esta_edicion",
+      "texto": "Con sello Penguin Bolsillo y fecha del 2026-06-04, esta impresión de 256 páginas se identifica como edición especial limitada Verano vinculada a la campaña de historia del catálogo. El ISBN 9788466390965 corresponde a la tirada en castellano bajo Una historia de España (edición especial limitada Verano) (Campaña | Ahora por menos). A diferencia de otras ediciones del catálogo, fija su salida en junio y limita el selector a tapa blanda.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "isbn13",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Cabo Trafalgar (Best Seller | Ficción), de Arturo Pérez-Reverte, pero Una historia de España (edición especial limitada Verano) (Campaña | Ahora por menos) anuncia un recorrido histórico general. Frente a El capitán Alatriste (Las aventuras del capitán Alatriste 1) (Best Seller | Ficción), de Arturo Pérez-Reverte y Carlota Pérez-Reverte, aquí no hay un personaje que dé título a la obra.",
+      "texto": "A diferencia de Cabo Trafalgar (Best Seller | Ficción), de Arturo Pérez-Reverte, que dramatiza un episodio naval concreto, este volumen se plantea como síntesis de historia. Con Enviado Especial / Special Correspondent, de Arturo Pérez-Reverte, comparte la mirada periodística y de no ficción del autor, pero desplaza el foco desde la crónica contemporánea hacia el recorrido histórico general.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788490626603",
-        "isbn-9788466329149"
+        "isbn-9786073875196",
+        "isbn-9788490626603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9055cf96e381e52f",
-  "origen": "meta-web"
+  "fuente_hash": "e1c62724b39d0eb5",
+  "origen": "gemini-web"
 }

@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a aficionados al cine que desean ampliar sus lecturas sobre esta disciplina artística mediante los escritos de Miguel Marías. Su planteamiento ensayístico se distancia de las novelas de ficción y de las lecturas centradas en el entretenimiento narrativo.",
+      "texto": "John Ford y el western clásico centran las 312 páginas de Miguel Marías, con biografía y análisis de su cine. Quien siga el cine americano del siglo XX encuentra la revisión de un director discutido y relegado a su muerte.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 312 páginas de escritos sobre cine en castellano. Su cubierta flexible permite transportar el ejemplar y facilita una lectura repartida en varias sesiones.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Miguel Marías combina biografía de John Ford y análisis de su cine, con atención al western clásico y a su legado en el siglo XX. Narrativa, imágenes, personajes, humor y complejidad moral articulan ese examen en 312 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "idioma"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Oeste sin fronteras: el imaginario del wéstern en la cultura española contemporánea, de David Río y Juan Ignacio Guijarro, estudia el wéstern en la cultura española contemporánea. Miguel Marías, en cambio, concentra su análisis en John Ford, su biografía y el western clásico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491926238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62beea705510c649",
-  "origen": "chatgpt-web"
+  "fuente_hash": "24cc465cc84857c4",
+  "origen": "meta-web"
 }

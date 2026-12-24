@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela histórica con enfoque familiar y estilo de narrativa contemporánea. El libro, Estuche Saga La Cartuja (contiene La dama de La Cartuja | La pintora de la luz) de Inma Aguilera, se publica en formato de tapa blanda de bolsillo. No es apropiado para quien prefiere géneros como fantasía, ciencia ficción o romance puro.",
+      "texto": "Dos novelas de Inma Aguilera vienen juntas en este estuche: La dama de La Cartuja y La pintora de la luz. Sirve a quien quiere leer la saga La Cartuja en orden sin comprar cada volumen por separado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a La dama de La Cartuja (La Cartuja 1) (Best Seller | Ficción) de Inma Aguilera, otro volumen del mismo saga que también gira en torno a secretos e intrigas familiares. También guarda relación con La pintora de la luz (edición limitada) (La Cartuja 2) (Campaña | Ahora por menos) de Inma Aguilera, cuya trama se sitúa en la Sevilla de comienzos del siglo XX y explora pasiones artísticas. Ambos comparten autor, ambientación histórica y tono de suspense, pero difieren en el foco del protagonista y en la disponibilidad del formato, pues el segundo está en edición limitada.",
+      "texto": "La dama de La Cartuja (La Cartuja 1) (Best Seller | Ficción) es solo el primer volumen, mientras este estuche añade La pintora de la luz. La hija del joyero, también de Inma Aguilera, empieza en Málaga, 1867, fuera de La Cartuja.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -22,12 +21,13 @@
       ],
       "enlaces": [
         "isbn-9791387652814",
-        "isbn-9791387652883"
+        "isbn-9791387652883",
+        "isbn-9788466685016"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6fe76a9c464827f",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "fuente_hash": "cad32fd4dc49e7ff",
+  "origen": "meta-web"
 }

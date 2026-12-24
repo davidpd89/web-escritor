@@ -4,55 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 21/27 de Eerie nº 21/27, un tomo de 264 páginas de terror y cómic centrado en personajes como Torre, Darklon y Hunter. Encaja con seguidores de archivo que buscan la celebración del número 100 de la cabecera.",
+      "texto": "Quienes siguen los Archivos de Eerie encuentran en Eerie nº 21/27 el tomo dedicado a la celebración del número 100. Incluye personajes como Torre, Darklon y Hunter en 264 páginas de cartoné.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Historias de terror vinculadas al Apocalipsis articulan este tomo de archivo publicado por Planeta Cómic. Reúne episodios con personajes como Torre, Darklon y Hunter, incluida la entrega vinculada al número 100 de Eerie, en 264 páginas.",
+      "texto": "Historias apocalípticas y de personajes recurrentes definen el planteamiento de este volumen dentro de Cómic y manga > Terror. Planeta Cómic lo publica en castellano con 264 páginas y disponibilidad en tapa dura y Kindle.",
       "evidencias": [
-        "titulo",
+        "genero_amazon",
         "editorial",
         "numero_paginas",
-        "categorias",
+        "formatos_disponibles",
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura sin s/cub. (cartoné) y Kindle son las dos opciones disponibles para Eerie nº 21/27, con ISBN 9788411406529 en castellano. El tomo impreso de Planeta Cómic reúne 264 páginas con fecha del 2027-01-27, adecuado si buscas el volumen recopilatorio con encuadernación cartoné. Kindle ofrece la alternativa digital de la misma entrega de terror y cómic sin pasar por el lomo impreso.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Eerie nº 20/27 (Terror), de Varios autores comparte la numeración correlativa y el tono de terror de archivo, pero precede al tomo que recoge la celebración del número 100. También se relaciona con Eerie nº 17/27 (Terror), de Varios autores por el mismo formato antológico de la serie.",
+      "texto": "Eerie 19/27 (Terror) comparte la cabecera de Varios autores y el formato de archivo de Planeta Cómic, pero abarca un tramo distinto de la colección. Eerie nº 10/27 (Terror) ofrece otra entrega previa sin el foco conmemorativo del número 100 de este tomo.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387921873",
-        "isbn-9788411406512"
+        "isbn-9788411406505",
+        "isbn-9788411406413"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f10bd1f0964bab46",
+  "fuente_hash": "55fccca32c62f7ca",
   "origen": "gemini-web"
 }

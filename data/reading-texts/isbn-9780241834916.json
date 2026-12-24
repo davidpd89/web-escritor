@@ -4,46 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles interesados en los bichos y en los libros que permiten tocar y manipular elementos. Su propuesta de pestañas, lengüetas y texturas se aleja de los cuentos pensados únicamente para seguir una narración.",
+      "texto": "Cuentos infantiles con mecanismos define la propuesta de DK para quienes buscan un libro de bichos centrado en la exploración táctil más que en una trama larga. En Infantil y juvenil > Edad sin indicar > Educación y consulta, sirve como apoyo temprano para nombrar y descubrir criaturas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La interacción consiste en explorar las pestañas, mover las lengüetas y tocar las distintas texturas relacionadas con los bichos. El libro combina estos mecanismos con una extensión de 24 páginas, de modo que la exploración física forma parte de la lectura.",
+      "texto": "Veinticuatro páginas en cartón permiten accionar pestañas y lengüetas sin que el soporte ceda al manoseo frecuente. Se lee por turnos cortos, probando texturas y observando cada lámina.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la opción de compra de esta obra, publicada por DK en una edición de cartón de 24 páginas. Es un formato físico que permite conservar el volumen en una estantería infantil y entregarlo como regalo, sin depender de un dispositivo electrónico.",
-      "evidencias": [
-        "formatos_disponibles",
         "edicion",
-        "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dinos: El libro (Animalotes): ¡Con pestañas, lengüetas, texturas y más! (Cuentos infantiles con mecanismos) comparte autoría editorial y recursos manipulativos con este título. La diferencia está en los animales protagonistas: aquel se centra en dinosaurios y Bichos: El libro (Animalotes): ¡Con pestañas, lengüetas, texturas y más! (Cuentos infantiles con mecanismos) en bichos.",
+      "texto": "Dinos: El libro (Animalotes): ¡Con pestañas, lengüetas, texturas y más! (Cuentos infantiles con mecanismos), de DK es su pareja directa en estructura y cartón, con la diferencia de que sustituye los insectos por dinosaurios. Respecto a Dibujos adorables paso a paso (Dibujos adorables paso a paso): Más de 600 dibujitos súper monos, de DK, este volumen prioriza el estímulo sensorial inmediato frente a la copia guiada de trazos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
+        "genero_amazon",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9780241834909"
+        "isbn-9780241834909",
+        "isbn-9780241821305"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72b21499545cc3ef",
-  "origen": "chatgpt-web"
+  "fuente_hash": "047406da943ddb1c",
+  "origen": "gemini-web"
 }

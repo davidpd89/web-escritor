@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kian Noren abre Los Diarios de Atlas con Espejismos de Carbono, presentado como saga thriller ciberpunk. Misterio y ciencia ficción sostienen una novela adulta de 496 páginas. El subtítulo ya avisa de continuidad dentro de una saga.",
+      "texto": "Cuarto volumen de Los Diarios de Atlas, con X Freeman en el centro de la Tercera Guerra de Clanes. Kyra espera su tercer hijo mientras No-One se acerca a ser la mayor red de información del país.",
       "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Atlas se desangra entre gobierno, clanes y El Director, con una verdad enterrada que desata venganza. Kian Noren plantea 496 páginas de conspiraciones y guerras criminales alrededor de la empresa y la familia de X.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "496 páginas en tapa blanda componen Espejismos de Carbono, de Kian Noren. Voros Studios lo publica en castellano el 2026-12-17 como único formato disponible. No aparece tapa dura entre las opciones.",
+      "modulo": "lecturas_afines",
+      "texto": "Expediente 411 se sitúa en Nova Barcelona, 2097, otro escenario futuro urbano frente a Atlas. Las Crónicas de Steamfield vuelve a Andrew Anderson y Abby Rawson tras resolver crímenes, mientras aquí X intenta contener una guerra ya empezada.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387905446",
+        "isbn-9791388225413"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a1af5724b0dd6ed",
+  "fuente_hash": "b9b4ad7673378d8d",
   "origen": "meta-web"
 }

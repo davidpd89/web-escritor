@@ -4,50 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Juan Gómez-Jurado y busca aventura de largo aliento en edición de bolsillo. No encaja con quien prefiera relato breve o ensayo, ni con quien evite tramas de capa y espada.",
+      "texto": "664 páginas de Juan Gómez-Jurado en Penguin Bolsillo se incluyen en aventuras. Quien sigue al autor fuera de Amanda Black, escrita con Bárbara Montes, encuentra aquí una novela larga en solitario.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es La leyenda del ladrón (edición limitada · Verano) (Campaña | Ahora por menos) en libro de bolsillo de Penguin Bolsillo. Consta de 664 páginas y la editorial la incluye en aventuras, con publicación editorial 2026-05-06 en castellano.",
+      "texto": "Penguin Bolsillo fecha el 6 de mayo de 2026 esta edición limitada de Verano de Juan Gómez-Jurado, con 664 páginas. Se separa de Amanda Black por llevar solo su nombre y por su extensión.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
         "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda como libro de bolsillo, con 664 páginas que pesan pero caben en mochila. Ese formato favorece llevarlo de viaje en verano y no contempla tapa dura, Kindle o audiolibro en los formatos disponibles.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Amanda Black 1 - Una herencia peligrosa, del mismo Juan Gómez-Jurado con Bárbara Montes, comparten autor y aventura pero Amanda Black apunta a público más joven y formato de serie. La leyenda del ladrón ofrece una novela histórica autoconclusiva y extensa, no una entrega infantil.",
+      "texto": "Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado y Bárbara Montes, abre una serie numerada; este libro firma solo Juan Gómez-Jurado y suma 664 páginas. Amanda Black 4 - La Campana de Jade (Juan Gómez-Jurado y Bárbara Montes) continúa esa serie compartida.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
+        "isbn-9788418688270",
         "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b24b906512ac83d4",
+  "fuente_hash": "ee220ed691b67c24",
   "origen": "meta-web"
 }

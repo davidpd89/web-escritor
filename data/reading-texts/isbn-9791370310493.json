@@ -4,44 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El profesor (Clásicos románticos), de Charlotte Brontë, se presenta como clásico romántico. RBA Libros lo publica en 304 páginas, una extensión menor que otros títulos de Charlotte Brontë del catálogo afín.",
+      "texto": "El profesor (Clásicos románticos), de Charlotte Brontë, figura tanto en ficción literaria juvenil desde los 12 años como en romántica histórica. RBA Libros lo incorpora a su colección Clásicos románticos y lo clasifica también dentro de la novela histórica. Esta edición reúne 304 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El profesor (Clásicos románticos), de Charlotte Brontë, se ofrece en tapa dura, Kindle y audiolibro en RBA Libros. La impresa suma 304 páginas en castellano, con fecha del 2026-04-29, frente a las opciones digitales y sonoras.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jane Eyre, de Charlotte Brontë, comparte autora, pero titula con un nombre propio femenino. Cumbres borrascosas (Contempla), de Emily Brontë, pasa a otra hermana Brontë, mientras El profesor (Clásicos románticos) nombra una profesión.",
+      "texto": "Jane Eyre: 13 (Club Victoria) permite continuar con Charlotte Brontë después de El profesor (Clásicos románticos). Ambos títulos comparten autora, pero pertenecen a presentaciones editoriales distintas: El profesor aparece en Clásicos románticos de RBA Libros, mientras que Jane Eyre: 13 figura en Club Victoria.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419688132",
-        "isbn-9791399083491",
-        "isbn-9788414065976"
+        "isbn-9791399083491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59f255e1a2d66294",
-  "origen": "meta-web"
+  "fuente_hash": "c2208490f082c067",
+  "origen": "copilot-web"
 }

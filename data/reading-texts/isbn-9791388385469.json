@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paula Garra Crespo plantea El paisaje herido ante el espejo dentro de Arte y diseño para quienes buscan un estudio extenso en castellano. Sus 740 páginas implican una lectura de largo recorrido, centrada en el trabajo visual de la autora. Encaja mejor con quien prefiere un volumen único de gran extensión frente a piezas breves o panorámicas.",
+      "texto": "740 páginas de Paula Garra Crespo sobre arte y fotografía hacen de El paisaje herido ante el espejo una lectura extensa para quien sigue ese ámbito. Mandala Ediciones lo publica en castellano, con el paisaje y el espejo como ejes nombrados en el título.",
       "evidencias": [
+        "numero_paginas",
         "autores",
         "titulo",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "genero_amazon",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mandala Ediciones edita El paisaje herido ante el espejo en tapa blanda con 740 páginas en castellano. El catálogo recoge únicamente esa encuadernación bajo el ISBN 9791388385469.",
+      "modulo": "lecturas_afines",
+      "texto": "Estética y videojuegos: 4 (Materiales de Arte y Estética), de Alejandro Lozano, comparte el terreno de la estética, pero lo lleva a los videojuegos. El paisaje herido ante el espejo, de Paula Garra Crespo, se sitúa en arte y fotografía y suma 740 páginas frente a ese enfoque acotado.",
       "evidencias": [
-        "editorial",
+        "afines_catalogo",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "autores",
+        "genero_amazon",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410911529"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30b05a0bb4099fb0",
-  "origen": "gemini-web"
+  "fuente_hash": "90b75b54145fea03",
+  "origen": "meta-web"
 }

@@ -4,36 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Demonios y dragones ocupan esta primera parte sobre demonología y leyendas del diablo, según indica el título con el numeral I. Moncure Daniel Conway es el autor de esta entrega de El velo de Isis.",
+      "texto": "El primer tomo de Demonología y leyendas del diablo interesa a quienes buscan comprender el origen religioso y cultural de las figuras demoníacas. Moncure Daniel Conway combina el estudio de las creencias con relatos tradicionales y un tratamiento irónico de sus protagonistas sobrenaturales.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "366 páginas suma el volumen en tapa blanda de Ediciones Nowtilus. Kindle figura como alternativa digital.",
+      "modulo": "esta_edicion",
+      "texto": "Los grabados originales del estudio publicado en 1879 acompañan una nueva traducción completa del primer tomo. Ediciones Nowtilus reúne estos materiales en 366 páginas, con una introducción sobre el contexto y la recepción crítica del trabajo de Moncure Daniel Conway.",
       "evidencias": [
-        "numero_paginas",
+        "autores",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Moncure Daniel Conway interpreta los demonios como representaciones de amenazas humanas, entre ellas la enfermedad y el hambre. También estudia cómo las divinidades de los pueblos derrotados adquieren atributos demoníacos dentro de las creencias de sus vencedores.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Demonología y leyendas del diablo II: El diablo. De Ahriman a Mefistófeles (El velo de Isis), de Moncure Daniel Conway, continúa el asunto con Ahriman y Mefistófeles. Este primer tomo se anuncia con demonios y dragones, así que el orden entre ambos viene marcado por I y II.",
+      "texto": "Mitos de China y Japón: Dragones, dioses y paraísos del Extremo Oriente (El velo de Isis) comparte el interés por el simbolismo mitológico del dragón. Donald A. Mackenzie recoge su asociación con fenómenos naturales como la lluvia, mientras que Moncure Daniel Conway estudia figuras como Apofis y Vritra dentro de la tradición demonológica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413055664"
+        "isbn-9788413055633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebfeff3dff97ae34",
-  "origen": "meta-web"
+  "fuente_hash": "5b89185a721ac81c",
+  "origen": "chatgpt-web"
 }

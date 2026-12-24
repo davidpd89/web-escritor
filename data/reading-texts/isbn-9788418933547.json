@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mendel, el de los libros (Clásicos ilustrados) coloca a Mendel y su vínculo con los libros en el centro. Stefan Zweig construye la pieza alrededor de ese personaje, reconocible ya desde el título.",
+      "texto": "Mendel, el de los libros (Clásicos ilustrados) suma 64 páginas en Editorial Alma, con Stefan Zweig como autor, entre clásicos y narrativa contemporánea. Es la opción más corta de este grupo de Clásicos ilustrados y consta solo en tapa dura. Carta de una desconocida (Clásicos ilustrados) y Novela de ajedrez (Clásicos ilustrados) prolongan la colección.",
       "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Mendel, el de los libros (Clásicos ilustrados) ocupa 64 páginas en castellano. Editorial Alma lo presenta en tapa dura dentro de Clásicos ilustrados, con fecha de 2023-02-15. El ISBN 9788418933547 corresponde a esta versión breve de Stefan Zweig.",
-      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo",
         "titulo",
         "numero_paginas",
-        "sinopsis_editorial",
         "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "isbn13",
-        "autores"
+        "autores",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carta de una desconocida (Clásicos ilustrados) comparte colección y brevedad de planteamiento, aunque su título remite a una carta. Novela de ajedrez (Clásicos ilustrados) gira en torno al ajedrez, mientras que Mendel, el de los libros (Clásicos ilustrados) se define por Mendel y los libros.",
+      "texto": "Mendel, el de los libros: 1 (Clásicos Libres) ofrece la misma obra de Stefan Zweig en Clásicos Libres, frente a los Clásicos ilustrados de Editorial Alma. Amok (Clásicos) cambia de pieza y de colección. Carta de una desconocida (Clásicos ilustrados) conserva Clásicos ilustrados con otra obra breve.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788418933554",
-        "isbn-9788418933523"
+        "isbn-9791370195779",
+        "isbn-9791387833510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e176e0b1de2fc49",
+  "fuente_hash": "ed594d44f9828a2c",
   "origen": "meta-web"
 }

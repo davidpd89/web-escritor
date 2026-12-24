@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Jorge Luis Borges que quieren Historia universal de la infamia (Contemporánea | Narrativa), 144 páginas de relatos y narrativa contemporánea. No es para quien busca novela larga o cómic, por su formato breve.",
+      "texto": "Historia universal de la infamia (Contemporánea | Narrativa) pertenece a la narrativa breve de Jorge Luis Borges. La editorial la vincula con los relatos y la narrativa contemporánea, y esta edición de Penguin Bolsillo cuenta con 144 páginas. Su extensión permite identificarla como un volumen breve dentro de la producción del autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Aparece en libro de bolsillo de Penguin Bolsillo, en tapa blanda, con formato ligero para llevar y subrayar. Al no figurar tapa dura ni versión digital en los datos listados, la consulta se hace en papel.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas",
         "editorial",
-        "formato_edicion",
-        "titulo"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se complementa con Ficciones (edición especial conmemorativa) (Best Seller | Ediciones Conmemorativas). Las dos son de Jorge Luis Borges, una como Historia universal de la infamia, la otra como Ficciones, ambas en relatos y narrativa contemporánea con distinta extensión.",
+      "texto": "Historia universal de la infamia (Contemporánea | Narrativa) puede ponerse junto a Cuentos completos (edición especial en tapa dura), de Jorge Luis Borges. Ambos pertenecen a su narrativa breve, pero Cuentos completos reúne todos sus cuentos, mientras que Historia universal de la infamia es un título concreto, publicado en esta edición de Penguin Bolsillo con 144 páginas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466380850"
+        "isbn-9788466392297"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b130816db50dbe24",
-  "origen": "meta-web"
+  "fuente_hash": "5db9c6360b22001a",
+  "origen": "copilot-web"
 }

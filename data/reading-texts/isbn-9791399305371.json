@@ -4,33 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Beatriz Parra Martínez reúne en Flores del destino un conjunto poético breve de 104 páginas. Encaja con lectores habituales de poesía en castellano que prefieren libros contenidos.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Puerta Granada edita Flores del destino, de Beatriz Parra Martínez, solo en tapa blanda y en castellano, sin versiones en tapa dura, Kindle o audiolibro. El volumen reúne 104 páginas (ISBN 9791399305371) en un único formato impreso registrado. Quien busque este poemario en el catálogo no tiene alternativa de lectura electrónica ni de audio frente a la rústica de 104 páginas.",
+      "texto": "Beatriz Parra Martínez publica Flores del destino en Puerta Granada, un libro de poesía de 104 páginas. Quien sigue poemarios breves en castellano de autoras actuales tiene aquí una entrega individual, no una antología colectiva.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "idioma",
-        "isbn13",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Pasan vencejos: Antología poética de granada (1964-2026), Flores del destino no se presenta como antología panorámica de varias décadas. Respecto a En tus pies llevas la sal, mantiene el registro lírico en castellano con una autoría distinta.",
+      "texto": "Pasan vencejos: Antología poética de granada (1964-2026) reúne poesía de granada entre 1964 y 2026 en forma de antología. Flores del destino, en cambio, es un poemario de una sola autora, Beatriz Parra Martínez, como En tus pies llevas la sal lo es de Nino Pérez Calero.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399305340",
@@ -40,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f69394daa7355f4f",
-  "origen": "gemini-web"
+  "fuente_hash": "112abb0ad10d685c",
+  "origen": "meta-web"
 }

@@ -4,40 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luna: Una historia ilustrada (La guía visual definitiva) está dirigida a adultos interesados en astronomía, exploración espacial e historia cultural. Combina explicaciones científicas con fotografías, documentos y mapas; responde menos a quienes buscan exclusivamente un manual técnico de astronomía o una narración de ficción.",
+      "texto": "Pensado para adultos que buscan una aproximación visual a la astronomía y a la historia cultural de nuestro satélite. Sus 256 páginas combinan mapas detallados, fotografías y documentos históricos, lo que encaja mejor con quien prefiere una consulta ilustrada que con quien busca un tratado técnico de astrofísica.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "categorias",
+        "numero_paginas",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "DK aborda el origen de la Luna, su influencia sobre las mareas y su presencia en mitologías, calendarios y manifestaciones artísticas. También recorre la exploración espacial, desde las primeras misiones hasta Artemis, e incorpora mapas y una guía de observación de accidentes lunares. El enfoque combina ciencia, historia y recursos visuales.",
+      "texto": "Revisa el origen del cuerpo celeste en tiempos remotos, la llegada del telescopio óptico y las misiones de la NASA en el programa Artemis bajo un prisma divulgativo. Completa el recorrido con mareas, cómputos de tiempo, mitos antiguos y pautas para localizar cráteres y mares.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura y contiene 256 páginas dedicadas a la Luna desde perspectivas científicas, históricas y culturales. El volumen incorpora fotografías, ilustraciones, documentos históricos y mapas, elementos que pueden consultarse directamente en sus páginas impresas durante la lectura o la observación lunar.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro de los aviones (Transportes): Helicópteros, planeadores, dirigibles y otras aeronaves (Enciclopedia visual), de DK, comparte con La luna: Una historia ilustrada (La guía visual definitiva) el formato de obra visual divulgativa. El primero se centra en distintos tipos de aeronaves, mientras que el segundo estudia un cuerpo celeste e incorpora su historia cultural y una guía de observación.",
+      "texto": "El libro de los aviones (Transportes): Helicópteros, planeadores, dirigibles y otras aeronaves (Enciclopedia visual), de DK comparte el formato enciclopédico y el repertorio de máquinas de esta editorial. La luna: Una historia ilustrada (La guía visual definitiva), de DK se centra en un único cuerpo celeste, su observación y su huella cultural, frente al catálogo de aeronaves de la otra obra.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9780241837696"
@@ -46,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a65ae18d660dd7f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "85b90a6d46e5e5bf",
+  "origen": "gemini-web"
 }

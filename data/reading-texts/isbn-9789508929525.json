@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes leen ensayo psicológico breve hallan en Ensayo de extimidad una pieza concisa de Alfredo Nemirovsky. Sus 100 páginas encajan con lectores habituados a reflexiones conceptuales sin extensión enciclopédica.",
+      "texto": "Alfredo Nemirovsky dedica Ensayo de extimidad, 100 páginas en Lugar Editorial (argentina), a un solo concepto, la extimidad. Entra en psicología y ensayo, pensado para quien sigue debates psicoanalíticos conceptuales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cien páginas en rústica definen la edición de Lugar Editorial (argentina) para Ensayo de extimidad, sin variante digital ni audiolibro en el catálogo. El texto se publica en castellano bajo el sello argentino.",
+      "modulo": "lecturas_afines",
+      "texto": "El malestar en la cultura del soglo XXI lleva el malestar a la cultura del siglo XXI, mientras Ensayo de extimidad se concentra en la extimidad como noción. Solos, sueltos y narcisistas describe figuras sociales; Alfredo Nemirovsky trabaja un término teórico.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789877713367",
+        "isbn-9789874441799"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4cbd3b253e34eaea",
-  "origen": "gemini-web"
+  "fuente_hash": "418229ccbae26bf5",
+  "origen": "meta-web"
 }

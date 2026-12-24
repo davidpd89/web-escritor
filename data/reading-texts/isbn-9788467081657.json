@@ -4,48 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Megan Maxwell firma este romance contemporáneo recogido en Biblioteca Megan Maxwell. Su extensión de 384 páginas marca una novela completa de la autora, no una entrega breve de colección.",
+      "texto": "Megan Maxwell reúne narrativa contemporánea y romance en 384 páginas clasificadas para sentirse bien. Las ranas también se enamoran forma parte de Biblioteca Megan Maxwell.",
       "evidencias": [
         "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Espasa integra esta edición especial en Biblioteca Megan Maxwell y la fecha el 2026-04-15. Es la versión en tapa dura de una novela de narrativa contemporánea y romance, con 384 páginas.",
+      "evidencias": [
+        "editorial",
         "titulo",
+        "fecha_publicacion",
+        "edicion",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Biblioteca Megan Maxwell identifica esta versión como edición especial de Las ranas también se enamoran. Editorial Espasa la publica en tapa dura con fecha de 15 de abril de 2026.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuatro vías constan para Las ranas también se enamoran: tapa dura, tapa blanda, Kindle y audiolibro. La versión descrita de Editorial Espasa es la de tapa dura, con 384 páginas.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Melocotón loco. Edición especial. (Biblioteca Megan Maxwell) comparte autora, colección y condición de edición especial. La diferencia visible está en el título y en que Las ranas también se enamoran se presenta como otro romance independiente dentro de Biblioteca Megan Maxwell.",
+      "texto": "Hola, ¿te acuerdas de mí?. Edición especial. (Biblioteca Megan Maxwell) comparte autora, colección y tapa dura con Las ranas también se enamoran. La diferencia visible está en el arranque: uno pregunta por un recuerdo compartido y el otro anuncia un enamoramiento con ranas en el título.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788467081664"
+        "isbn-9788467081640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d905b753002ca7f",
+  "fuente_hash": "ce2ac67cb4a2a850",
   "origen": "meta-web"
 }

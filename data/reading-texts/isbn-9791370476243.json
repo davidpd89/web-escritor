@@ -4,30 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Preparados medicinales, de Escribonio Largo, se incluye en historia y suma 248 páginas. Quien se interese por la medicina como objeto histórico tiene aquí ese foco concreto. No se presenta como manual sanitario actual.",
+      "texto": "Escribonio Largo, médico cercano a Celso y con posición en la corte de Claudio, reunió 271 recetas a instancias de Julio Calisto. Junto a las prescripciones destaca la ética médica, sobre todo el trato humano y desinteresado con pacientes.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Dykinson ofrece en tapa blanda las 248 páginas de Escribonio Largo. El texto está en castellano y la publicación editorial es de diciembre de 2026. Preparados medicinales no aparece en Kindle ni en audiolibro.",
+      "modulo": "esta_edicion",
+      "texto": "Editorial Dykinson presenta el 9 de diciembre de 2026 su primera traducción al español, en 248 páginas. El volumen mide 24 × 17 × 1.1 cm, pesa 505 g y recoge una farmacopea vigente durante siglos según Galeno y Marcelo Empírico.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
-        "idioma",
         "fecha_publicacion",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Julio Calisto impulsó una farmacopea en lenguaje claro, coloquial y a veces vulgar, no toda original. Se arraiga en la tradición griega hipocratea y en escuelas médicas romanas, con 271 recetas y una ética centrada en pacientes.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Frente de Álava: Primera parte: de la sublevación militar a vísperas de la batalla de Villarreal (Ensayo) estudia combates de 1936. Preparados medicinales se remonta a Escribonio Largo y a sus 271 recetas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387673536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0364e66bf1ed677",
+  "fuente_hash": "b97811af9db9bbd5",
   "origen": "meta-web"
 }

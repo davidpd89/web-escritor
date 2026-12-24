@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "América Rodas firma una novela juvenil de romance titulada La conquista perfecta / The Perfect Conquest. Su extensión de 336 páginas la sitúa entre las lecturas juveniles largas de un solo volumen.",
+      "texto": "Andy y Edward protagonizan una historia de amor juvenil que avanza mediante tutorías y consejos sentimentales. La relación cambia cuando Andy empieza a cuestionarse lo que siente por Edward, mientras este intenta conquistar a otro chico del colegio.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Random House Grupo Editorial ofrece tapa blanda, Kindle y audiolibro para los 336 páginas. La elección queda entre el impreso en castellano y las versiones digitales o en audio del mismo título.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, La conquista perfecta / The Perfect Conquest trata el enamoramiento entre chicos, los prejuicios sobre la homosexualidad y las dificultades académicas. La fama de homofóbico de Edward influye en la desconfianza inicial de Andy, aunque las tutorías modifican su percepción.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El intercambio de ayuda académica por consejos de conquista organiza el conflicto romántico de La conquista perfecta / The Perfect Conquest. América Rodas combina los exámenes que Andy necesita aprobar con los intentos de Edward de acercarse a otro estudiante y el cambio de sentimientos entre ambos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "titulo",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El chico que me gusta no es un chico 04 también presenta una relación entre jóvenes que supera los límites de la amistad. Mitsuki y Aya afrontan ese cambio cerca de la graduación, mientras que Andy y Edward lo viven durante unas tutorías y un acuerdo para ayudar a Edward a conquistar a otro chico.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370582319"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c454a66faa148c39",
-  "origen": "meta-web"
+  "fuente_hash": "63fb0480f98f2a98",
+  "origen": "copilot-web"
 }

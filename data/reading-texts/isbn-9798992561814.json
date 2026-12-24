@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo, filosofía y política y actualidad que quieran leer a Ángel Ganivet. Idearium español: Seguido de El porvenir de España ocupa 184 páginas, una extensión manejable para leer con pausas. Quien busque narrativa o una lectura ligera de ficción puede encontrarlo alejado de ese plan.",
+      "texto": "Helsinki fue el lugar de escritura y Granada el de publicación en 1897, sin firma, para Ángel Ganivet. Quien estudia regeneracionismo y abulia nacional encuentra aquí 184 páginas de ensayo histórico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda para esta edición de Editorial Cidiana LLC. Con 184 páginas, es un formato cómodo para subrayar, llevar en la mochila y consultar por partes. Para conservarlo como ejemplar de estantería, habrá que cuidarlo más que un tomo en tapa dura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "España se interpreta desde el carácter que su territorio deja en quienes la habitan, más que desde episodios externos. Ganivet propone replegar hacia dentro fuerzas antes gastadas fuera, y se añade El porvenir de España.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Granada la bella (CIUDADES) comparte autor, Ángel Ganivet, pero pone el foco en Granada frente al diagnóstico nacional del Idearium español. Desobediencia civil y otros escritos (Urgentes) plantea la obediencia desde Henry D. Thoreau, otro marco político.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387675264",
+        "isbn-9791370093877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "136d70800cfbb497",
+  "fuente_hash": "6b6490abb2e99d75",
   "origen": "meta-web"
 }

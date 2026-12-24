@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana Castañeda pone a Catherine en el centro de Siempre tuya, Catherine, un romance de 465 páginas. Esa extensión corresponde a una novela adulta desarrollada, no a una historia corta. La edición lleva fecha del 2026-12-17.",
+      "texto": "Boston, otoño de 1996: Sarah halla una caja de cartas de más de trescientos años atrás en su casa familiar. Quien disfruta romances reconstruidos por correspondencia sigue aquí dos historias de amor enlazadas en 465 páginas.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Siempre tuya, Catherine solo puede elegirse en tapa blanda, con 465 páginas en castellano. Ana Cristina Castañeda Sánchez figura como editorial de esta edición del 2026-12-17. No consta tapa dura entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Carta tras carta, Sarah reconstruye la vida de una desconocida mientras cambia su propia historia. Ana Castañeda combina romance contemporáneo y suspense romántico según la clasificación de la ficha.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mentiras heredadas comparte segundas oportunidades y verdades capaces de destruirlo todo. Siempre tuya, Catherine se diferencia por las cartas centenarias encontradas por Sarah en Boston en 1996.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409944705"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5cf9e231136102e3",
+  "fuente_hash": "40c09abcda7230e6",
   "origen": "meta-web"
 }

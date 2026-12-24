@@ -4,37 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Umbral pertenece a la narrativa contemporánea y está firmado por Jaime Acevedo Altamira. Su publicación en Mandala Ediciones reúne 180 páginas en castellano, una extensión concreta para lectores interesados en la obra narrativa de este autor.",
+      "texto": "Jaime Acevedo Altamira publica Umbral en castellano con Mandala Ediciones, en una novela de 180 páginas fechada el 8 de diciembre de 2026. Amazon la ubica en Novela y la editorial en narrativa contemporánea, sin serie ni volumen que obligue a leer otro título antes.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "editorial",
         "numero_paginas",
+        "fecha_publicacion",
+        "genero_amazon",
+        "sinopsis_editorial",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Umbral se presenta en tapa blanda, con 180 páginas y encuadernación correspondiente a la edición de Mandala Ediciones. El ejemplar en castellano lleva el ISBN 9791388385490 y está fechado en diciembre de 2026.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Las ciudades invisibles: 3 (Biblioteca Italo Calvino) y Umbral figuran como obras narrativas de Italo Calvino y Jaime Acevedo Altamira, respectivamente. La primera identifica expresamente una colección y unas ciudades como materia de su título, mientras Umbral presenta un título centrado en la idea de un límite o punto de paso, sin una localización concreta.",
+      "texto": "Las ciudades invisibles: 3 (Biblioteca Italo Calvino), de Italo Calvino, pertenece a Biblioteca Italo Calvino. Umbral, de Jaime Acevedo Altamira, es una novela contemporánea de 180 páginas en Mandala Ediciones, fuera de esa biblioteca.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419553065"
@@ -43,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d90d6579b8fc7e1b",
-  "origen": "copilot-web"
+  "fuente_hash": "6ea76059862308ab",
+  "origen": "meta-web"
 }

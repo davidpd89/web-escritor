@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Confesiones de una mente ansiosa, de Magdalena Willi, pertenece al ámbito de las biografías y memorias. El título sitúa la ansiedad y la expresión confesional como referencias centrales de una obra de carácter personal.",
+      "texto": "Magdalena Willi cuenta en primera persona años de ansiedad escondida tras una sonrisa y una vida aparentemente normal. No ofrece respuestas rápidas para dejar de sentir ansiedad, sino el relato de sentirse sola con ataques de pánico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Confesiones de una mente ansiosa se ofrece en tapa blanda y Kindle. La edición impresa de Libero Editorial tiene 198 páginas en castellano y está firmada por Magdalena Willi; Kindle constituye la alternativa digital de esta publicación.",
+      "modulo": "esta_edicion",
+      "texto": "Grupo Editorial Libero publica en tapa blanda las 198 páginas de Magdalena Willi, con medidas de 15.24 × 1.27 × 22.86 cm y 358 g. También consta en Kindle entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
+        "autores",
+        "medidas_y_peso",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Veinticuatro textos breves recorren control, culpa, temor a morir, medicación y esfuerzo por parecer bien. Magdalena Willi escribe desde la experiencia vivida y no desde una consulta profesional.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ansiedad. ¿Cómo se sale de aquí?, de Gemma Correll, presenta el País de la Ansiedad como un parque de atracciones no pedido, un planteamiento distinto a las veinticuatro confesiones de Magdalena Willi. A ver si esto lo aguantas, de María Corazón Gallardo, parte de fotos de casos extremos según su presentación en el catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788402431967",
+        "isbn-9791387748616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3e077e7dedea5f8",
-  "origen": "copilot-web"
+  "fuente_hash": "bec8a9b34f17a0c1",
+  "origen": "meta-web"
 }

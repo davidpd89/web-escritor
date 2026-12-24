@@ -4,37 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores infantiles que leen en letra MAYÚSCULA y conocen Toy Story 5. Sus 32 páginas lo hacen breve, por lo que no encaja con quien busca un libro más extenso.",
+      "texto": "La letra mayúscula de Toy Story 5. Primeros lectores en letra MAYÚSCULA sitúa esta obra de Disney en la etapa de descifrado inicial. Sus 32 páginas en tapa dura, publicadas por Libros Disney el 27 de mayo de 2026, ofrecen un recorrido acotado para quienes empiezan a leer por sí mismos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege un libro corto de 32 páginas pensado para manos infantiles y relecturas. Kindle permite llevarlo en el móvil, aunque la lectura en letra MAYÚSCULA se aprecia en pantalla según el tamaño elegido.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "genero_amazon",
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Disney. Aprende a leer con letra MAYÚSCULA - Toy Story. El nuevo juguete: La historia de Toy Story: 5 (Aprendo con Disney) en el uso de letra MAYÚSCULA para aprender a leer. Toy Story 5. Primeros lectores en letra MAYÚSCULA se centra en Toy Story 5 y tiene 32 páginas.",
+      "texto": "Coincide en la tipografía de apoyo con Disney. Aprende a leer con letra MAYÚSCULA - Toy Story. El nuevo juguete: La historia de Toy Story: 5 (Aprendo con Disney), pero prescinde del planteamiento de viñetas de Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney). Frente a Toy Story 5. Gran Libro de la película, reduce de forma notable la extensión.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788419487636"
+        "isbn-9788419487704",
+        "isbn-9788419487636",
+        "isbn-9788419487711",
+        "isbn-9791387901653"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4361dd21f5e5bc6",
-  "origen": "meta-web"
+  "fuente_hash": "f68f69c585ff5627",
+  "origen": "gemini-web"
 }

@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana Huang firma esta entrega de romance donde el título lo identifica como el n.º 6 de Pecados. Encaja con quien busca historias sentimentales extensas en castellano y puede quedar corta para lectores que prefieren relatos breves o géneros ajenos al romance.",
+      "texto": "Sebastian Laurent y Maya Singh cierran Pecados como número 6 de 6, tras una rivalidad desde la infancia. Ana Huang los obliga a trabajar juntos pese a odiar perder el uno contra el otro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 512 páginas y encuadernación en rústica como única opción en el catálogo, Rey de la Gula / King of Gluttony (Pecados 6) se presenta en papel bajo el sello de Ana Huang y su editora mexicana. Encaja bien en la mochila para desplazamientos diarios y mantiene la lectura física tradicional.",
+      "modulo": "encaje_documentado",
+      "texto": "Rivales desde la infancia, Sebastian Laurent y Maya Singh quedan obligados a trabajar juntos tras una cadena de desastres. Ella juega a ganar y odia perder contra él, mientras él, acostumbrado a vencer, no deja de pensar en Maya. Proximidad forzada, romance laboral y enamoramiento primero de él definen el cierre de Pecados, número 6 de 6 con 512 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rey de la codicia (Serie Pecados, 3): Edición limitada a precio especial (Colección Especial) ocupa un lugar anterior en Pecados frente a este cierre con Sebastian Laurent y Maya Singh. Twisted Hate: Él La Odia... Casi Tanto Como La Desea (Twisted 3) también enfrenta a dos enemigos, pero dentro de Twisted y no en un romance de trabajo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ],
+      "enlaces": [
+        "isbn-9788408328599",
+        "isbn-9786073947947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33b29470c2d32930",
-  "origen": "gemini-web"
+  "fuente_hash": "e0a47b6077b2d0b4",
+  "origen": "meta-web"
 }

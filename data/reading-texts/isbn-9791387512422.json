@@ -4,37 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Freida McFadden firma Querida Debbie, clasificado en Misterio y thriller y con 320 páginas. Quien lea misterio contemporáneo de esa autora tiene una opción directa; quien evite el suspense o busque novela histórica no encontrará ese registro.",
+      "texto": "Humor negro y thriller doméstico coinciden en 320 páginas de Freida McFadden en Suma de Letras. Quien busca ese cruce dentro del misterio encuentra aquí la variante con humor de la autora.",
       "evidencias": [
+        "genero_amazon",
+        "numero_paginas",
         "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son las dos vías para estas 320 páginas. El ejemplar físico se presta y se deja en casa con facilidad, mientras que Kindle conviene para leer en trayectos sin añadir peso.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El recluso (Best Seller | Ficción) comparte autora, Freida McFadden, y terreno de misterio. Querida Debbie se diferencia ya en el título, centrado en un nombre propio, frente al encierro que sugiere aquel otro volumen.",
+      "texto": "El Divorcio / The Divorce, de Freida McFadden, se presenta como thriller sin el humor negro señalado en este libro. Nunca mientas (Best Seller | Ficción) comparte autora y 320 páginas, frente a la edición en Suma de Letras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "genero_amazon",
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788466389747"
+        "isbn-9788466391610",
+        "isbn-9798890989451"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bcce43063eed2ed",
+  "fuente_hash": "a60c860c339263a0",
   "origen": "meta-web"
 }

@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Preparaciones con poco tiempo al fogón centran Cocinar Poco y Disfrutar Mucho: Querer es Poder, firmado por Guillermo Rodríguez García. Encaja con quienes buscan recetas prácticas dentro de una obra extensa.",
+      "texto": "Guillermo Rodríguez García organiza la cocina según el día: cuidarse, darse un homenaje o resolver una cena rápida. Son 136 recetas en 302 páginas, con aperitivos, sopas y guisos entre sus apartados destacados.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda de 302 páginas compone el ejemplar de Guillermo Rodríguez García en castellano. No figuran otras ediciones alternativas en el catálogo.",
+      "modulo": "contenido_y_uso",
+      "texto": "Seis grandes apartados agrupan las 136 recetas de Cocinar Poco y Disfrutar Mucho: Querer es Poder. Cada receta viene explicada paso a paso, y la entrada se hace por la situación o el apetito, no por una lista única de platos.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "20 minutos ¡y listo!, de Jamie Oliver, comparte la preocupación por cocinar en poco tiempo. Aquí no hay un límite único de minutos: hay 136 recetas repartidas en seis apartados para situaciones distintas, frente a Mucho más que arroz (Cocina), centrado en la arrocera.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788448049768",
+        "isbn-9788425374074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e5df83ae0296f62",
-  "origen": "gemini-web"
+  "fuente_hash": "9a9d5f8209c095c5",
+  "origen": "meta-web"
 }

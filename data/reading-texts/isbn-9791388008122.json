@@ -1,47 +1,38 @@
 {
   "id": "isbn-9791388008122",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Cómo te ha ido el año que viene en Centraland? plantea una ficción distópica sobre vigilancia, control corporal y obediencia institucional. David Fox sitúa la historia en Centraland, una ciudad donde la actividad humana está sometida a protocolos técnicos. El protagonista debe afrontar un sistema que condiciona su trabajo, sus movimientos y sus decisiones.",
+      "texto": "Centraland filtra cada respiración y audita cada pensamiento en 470 páginas de David Fox. El protagonista trabaja como engranaje del protocolo thetan operante, endeudado con la Plusvalía Internacional.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Fuera de la ciudad técnicamente perfecta quedan ruinas tóxicas, pandemias mortales y simbiontes contaminados. Dentro, entrenamientos militares violentos y simulacros indistinguibles de la realidad enfrentan seguridad artificial y libertad.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Universo de Letras publica ¿Cómo te ha ido el año que viene en Centraland? en tapa blanda, con 470 páginas en castellano. La edición de David Fox está identificada con el ISBN 9791388008122. Su fecha de publicación es el 2026-12-17.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La niebla de ninguna parte comparte con ¿Cómo te ha ido el año que viene en Centraland? la representación de sociedades donde la vigilancia se justifica mediante mecanismos de protección. En La niebla de ninguna parte, los procedimientos institucionales penetran en la vida privada; Centraland lleva ese control hasta la respiración, los pensamientos y el rendimiento laboral. Ambas obras están firmadas por David Fox.",
+      "texto": "La niebla de ninguna parte, también de David Fox, presenta la vigilancia como protección, un control cercano al de Centraland. Iridium se centra en La Ciudad como último refugio de la humanidad, sin el protocolo thetan operante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388422072"
+        "isbn-9791388422072",
+        "isbn-9791370631888"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5417edf23fa72dc1",
-  "origen": "copilot-web"
+  "fuente_hash": "a56ffec7a8080c35",
+  "origen": "meta-web"
 }

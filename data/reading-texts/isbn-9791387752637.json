@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieran un clásico breve de Stefan Zweig en narrativa contemporánea. No encaja con quien busque una novela larga o una lectura juvenil, porque consta de 112 páginas y se centra en un solo día.",
+      "texto": "112 páginas reúnen Veinticuatro horas en la vida de una mujer (Pocket), de Stefan Zweig, en Editorial Alma. La editorial lo incluye en clásicos y narrativa contemporánea, con publicación fechada el 2026-06-10.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda en la edición Pocket de Editorial Alma, pensada para llevar en el bolso o en el bolsillo del abrigo. Sus 112 páginas se leen en dos o tres sesiones cortas, sin necesidad de reservar una tarde entera. Al ser en castellano y de tapa blanda, resulta práctico para leer en el transporte y para prestar después de terminarlo.",
-      "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Carta de una desconocida (Clásicos) la autoría de Stefan Zweig y el formato de relato concentrado en una confesión. Se diferencia en el marco temporal: aquí la acción se condensa en veinticuatro horas en la vida de una mujer.",
+      "texto": "Amok (Clásicos) y Carta de una desconocida (Clásicos) son alternativas de Stefan Zweig dentro de Clásicos. Esta opción se diferencia por presentarse como Pocket en Editorial Alma y por sus 112 páginas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788408331704",
-        "isbn-9791387833503"
+        "isbn-9791387833510",
+        "isbn-9791387833503",
+        "isbn-9788495359476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfa99bdec21379bf",
+  "fuente_hash": "6be42ff441cf1e28",
   "origen": "meta-web"
 }

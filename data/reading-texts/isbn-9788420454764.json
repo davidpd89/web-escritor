@@ -4,36 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Bob Pop y busca narrativa contemporánea breve en castellano. Mansos (Hispánica), de Bob Pop, consta de 128 páginas en tapa blanda pensadas para una lectura de tarde, así que no encaja si se quiere una novela extensa o una historia con otro tono y asunto.",
+      "texto": "Mansos (Hispánica), de Bob Pop, se sitúa en la narrativa contemporánea para adultos, con una clasificación que también lo relaciona con la literatura erótica. Sus 128 páginas ofrecen una extensión breve dentro de la producción narrativa del autor, que también trata el amor, la amistad y el dolor personal en Dolor de mercado (Hispánica).",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "genero_amazon",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 128 páginas de Alfaguara que se manejan bien para lectura continuada y anotaciones. Al pertenecer a Hispánica, conserva el acabado de colección en estantería y para regalo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "formato_edicion"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Dolor de mercado (Hispánica), de Bob Pop, comparte autoría y sello Hispánica dentro de narrativa contemporánea. Dolor de mercado (Hispánica) se describe como juego de espejos sobre amistad y contar el propio dolor, mientras Mansos (Hispánica) mantiene su propio planteamiento en 128 páginas.",
+      "texto": "Dolor de mercado (Hispánica) es una referencia cercana a Mansos (Hispánica) dentro de la narrativa de Bob Pop. El primero desarrolla una reflexión sobre la amistad, el amor y el coste de exponer el sufrimiento personal; Mansos se presenta como una obra de narrativa contemporánea de 128 páginas, también situada por Amazon en el ámbito erótico.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ],
       "enlaces": [
         "isbn-9791388473074"
@@ -42,6 +32,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b889d261bd51f49",
-  "origen": "meta-web"
+  "fuente_hash": "1486fd80203f52ea",
+  "origen": "copilot-web"
 }

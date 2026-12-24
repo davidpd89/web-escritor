@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La memoria que nos tocaba presenta la memoria como algo recibido, según el título de Nofer Tanios Sobhy. Son 100 páginas de relato memorialístico en primera persona plural sugerida por «nos».",
+      "texto": "100 páginas de Nofer Tanios Sobhy siguen a un protagonista que tropieza con los mismos recuerdos. Quien busque identidad y pasado que no suelta, en registro directo, tiene aquí esa materia sin extensión de novela larga.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La memoria que nos tocaba, de Nofer Tanios Sobhy, se edita en tapa blanda con Editorial Autografía. El volumen en castellano tiene 100 páginas, fecha del 10 de diciembre de 2026 e ISBN 9791388470714. Esa es la presentación recogida para este relato de memoria.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Memoria con fallos, cosas preferidas borradas y carga a la espalda articulan el relato. Avanzar cuando el pasado no suelta y aprender de ello cierran el enfoque sobre la identidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tiempo que pasa recorre la España de la posguerra con mirada de un niño que ya no lo es. La memoria que nos tocaba se aparta de ese marco histórico y se concentra en recuerdos repetidos e identidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788401040580"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "245b3d0cc6246005",
+  "fuente_hash": "2e05dd4eca76a8bd",
   "origen": "meta-web"
 }

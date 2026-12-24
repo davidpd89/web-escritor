@@ -4,37 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que disfrutan de los juegos de búsqueda y los personajes de Toy Story. Su planteamiento encaja menos con quienes prefieren cuentos centrados en una historia narrativa.",
+      "texto": "Los juegos de búsqueda alrededor de Toy Story. ¿Dónde están los juguetes? (¿Dónde está?) orientan esta propuesta de Disney hacia lectores infantiles que buscan actividades de observación. Sus 48 páginas en tapa dura, editadas por Libros Disney en mayo de 2026, mantienen un formato breve pensado para sesiones cortas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "genero_amazon",
+        "numero_paginas",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 48 páginas destinadas al entretenimiento infantil. La cubierta rígida protege el volumen durante las consultas repetidas y facilita su conservación cuando se comparte entre varios niños.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Ice Age. ¿Dónde está Scrat? la autoría de Disney y el planteamiento de búsqueda de elementos concretos. Mientras aquel propone encontrar una bellota, este volumen centra la actividad en localizar juguetes.",
+      "texto": "Frente a Princesas. ¿Dónde están las Princesas? Jardines secretos (¿Dónde está?), de Disney: Princesas., comparte la dinámica de localizar personajes en escenarios ilustrados. La diferencia para quien consulta el catálogo está en el universo: aquí manda el reparto de Toy Story. ¿Dónde están los juguetes? (¿Dónde está?), mientras que Zootrópolis. ¿Dónde están Judy y Nick? (¿Dónde está?) traslada la búsqueda a otro elenco.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9791387902353"
+        "isbn-9791387901202",
+        "isbn-9791387901455"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6a6ee2ac724c2ba",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6d1361cd1a9cb89c",
+  "origen": "gemini-web"
 }

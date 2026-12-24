@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elegías de San Cecilio: 6 (Troppo Mare), de Alberto Salamanca Ballesteros, pertenece a la poesía y anuncia mediante su título una composición vinculada al género elegíaco. La referencia a San Cecilio delimita el motivo nominal de la obra. El título la identifica como el n.º 6 de Troppo Mare.",
+      "texto": "Hospital San Cecilio de Granada marca el escenario de Alberto Salamanca Ballesteros, entre biopsia, noches de turno y operación. Ciento cuatro entradas con fecha y hora alternan verso y prosa según avanza la enfermedad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 120 páginas de Elegías de San Cecilio: 6 (Troppo Mare) se presentan en tapa blanda. Grupo Dauro Cultural publica esta edición en castellano, con fecha editorial del 17 de diciembre de 2026. El volumen reúne la obra de Alberto Salamanca Ballesteros identificada con Troppo Mare.",
+      "modulo": "encaje_documentado",
+      "texto": "Mayo de 2026 y unas notas anónimas en una carpeta arrojada a la papelera dan origen al libro. Es el número 6 de Troppo Mare, colección de poesía de Grupo Dauro, con un informe de alta escrito en verso.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al irse la luz (POESIA) sitúa el verso como sustancia primigenia, sin el calendario de treinta y cinco días antes y treinta y nueve días después. Amanecer en Bilbao sigue a una mujer con cesta de la compra por el Ensanche, una escena urbana distinta.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412885439",
+        "isbn-9791387806583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73456b51566901ed",
-  "origen": "copilot-web"
+  "fuente_hash": "5feeaa56228a7081",
+  "origen": "meta-web"
 }

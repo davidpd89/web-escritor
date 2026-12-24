@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nacer: Misión Imposible se presenta como una obra de biografías y memorias de Jero Manotas Medina. El nacimiento aparece como asunto central de su título, que lo describe mediante la expresión Misión Imposible.",
+      "texto": "Sabadell en 1968, una familia llegada del sur y una espera que se alarga dan forma al arranque de Nacida en el 68. Jero Manotas Medina lo cuenta con humor en 146 páginas, entre taxis caros, falsas alarmas y falta de camas hospitalarias.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nacer: Misión Imposible tiene versiones en tapa blanda y Kindle. La edición impresa de Jerónima Manotas Medina consta de 146 páginas en castellano, está fechada el 11 de diciembre de 2026 y se identifica con el ISBN 9788409964697.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Los días previos a nacer en 1968 retratan familia trabajadora, vecinas que lo sabían todo, No-Do y baby boom. Incluye una canción original y abre la saga Nacida en el 68.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al andar: Vivencias del Camino de Santiago se mueve por kilómetros y personas del Camino; Nacer: Misión Imposible se queda en Sabadell en 1968. Llegan los cuervos: Un paseo con El Drogas (ORREAGA) sigue un paseo con El Drogas, no una llegada al mundo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388099496",
+        "isbn-9791388215384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8db61d15df0a27ef",
-  "origen": "copilot-web"
+  "fuente_hash": "91b075ae68920262",
+  "origen": "meta-web"
 }

@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bella,amarga,imperfecta encadena bella, amarga e imperfecta sin espacios tras las comas. Arantxa Fernández Álvarez firma este poemario de 64 páginas.",
+      "texto": "Primer poemario de Arantxa Fernández Álvarez, en 64 páginas, para quien lee poesía sobre paso del tiempo y emociones cotidianas. Arraigo y desarraigo, soledad, euforia y duelo aparecen en reflexiones recogidas durante años.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "64 páginas en tapa blanda forman Bella,amarga,imperfecta, de Bajamar Editores. No consta en tapa dura, Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Cuatro bloques recopilan etapas vitales, desde detalles cotidianos hasta amor y dolor en realidades más complejas. La transformación agridulce puede leerse en primera o tercera persona y deja espacio para la interpretación de quien lee.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Intentémoslo, de Andreina Pérez Armas, estructura en verso las emociones a través de las estaciones vitales, un orden cercano a los cuatro bloques de este libro. Carena: 27 (Letras doradas) reconstruye la muerte de la madre de Juan Jesús Payán Martín, un duelo concreto frente al arraigo, la soledad y la euforia de Arantxa Fernández Álvarez.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388243578",
+        "isbn-9788410195899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eaf6eda68c2ca422",
+  "fuente_hash": "cc9533763043f277",
   "origen": "meta-web"
 }

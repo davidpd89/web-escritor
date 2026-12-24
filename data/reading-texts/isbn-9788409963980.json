@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Muerte de una decepción es la novela de SR Daniel Mico Bonora en narrativa contemporánea, con 352 páginas. Quien busca una narración actual extensa bajo ese título tiene aquí la obra de SR Daniel Mico Bonora.",
+      "texto": "Ciro ha sido eliminado y el lector debe preguntarse quién lo juzgó, por qué conducta y si merecía ese castigo. SR Daniel Mico Bonora sitúa el conflicto en redes sociales y páginas de contactos, con misterio desde el primer capítulo. Las 352 páginas invitan además a asumir el papel de juez y emitir un veredicto propio sobre Ciro.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "352 páginas forman la edición en tapa blanda de Amazon. Muerte de una decepción no consta en Kindle ni en audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Redes sociales y, en concreto, páginas de contactos son el terreno donde se juzga la conducta de Ciro antes de su eliminación. El misterio no espera al final: desde el primer capítulo se busca quién lo ha juzgado y el lector puede emitir su veredicto. Esa mezcla coloca la novela entre ficción literaria y thriller policíaco, con un tema de actualidad como motor.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aunque caminen por el valle de la muerte, de Álvaro Colomer, comparte vecindad de catálogo sin el eje de páginas de contactos. Muerte de una decepción se organiza alrededor de Ciro y del juicio sobre su conducta.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788439732150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4a037e7c38fcfe5",
+  "fuente_hash": "d60b971e993ab903",
   "origen": "meta-web"
 }

@@ -4,47 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Charlotte Brontë es la autora de Jane Eyre en una edición especial con cantos tintados pensada para lectores de clásicos y romance. Sus 620 páginas marcan una lectura larga, muy distinta de una novela breve contemporánea, y el texto está en castellano.",
+      "texto": "Jane Eyre: Edición especial con cantos tintados reúne la novela de Charlotte Brontë en una presentación de Alianza Editorial. Su inclusión editorial entre los clásicos y el romance la sitúa como una lectura de ficción literaria para adultos, con una extensión de 620 páginas.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Alianza Editorial distingue su Jane Eyre por los cantos tintados, la tapa dura y sus 620 páginas en castellano. La fecha editorial recogida es 2026-09-10, dato útil para no confundirla con Jane Eyre: 13 (Club Victoria) ni con otras ediciones de Charlotte Brontë.",
+      "texto": "Los cantos tintados son el rasgo distintivo de Jane Eyre: Edición especial con cantos tintados. Alianza Editorial publicó esta versión en castellano el 10 de septiembre de 2026, con 620 páginas y encuadernación en tapa dura. La presentación especial permite identificarla frente a otras ediciones de la novela de Charlotte Brontë.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "autores",
+        "editorial",
         "edicion",
-        "numero_paginas",
-        "idioma",
         "fecha_publicacion",
-        "afines_catalogo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "620 páginas encuadernadas en tapa dura componen la única opción de Jane Eyre en esta presentación de Alianza Editorial. Los cantos tintados forman parte de esa misma edición especial en castellano, sin alternativa en otro formato disponible.",
-      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cumbres Borrascosas: Edición especial con cantos tintados comparte presentación y apellido Brontë, aunque su autora es Emily Brontë. Jane Eyre, de Charlotte Brontë, se ofrece sola en 620 páginas, mientras Estuche Hermanas Brontë (Contiene: Cumbres borrascosas y Jane Eyre) (Campaña edición con cantos tintados) reúne ambas novelas.",
+      "texto": "Estuche Hermanas Brontë (Contiene: Cumbres borrascosas y Jane Eyre) (Campaña edición con cantos tintados) comparte la presencia de Jane Eyre y el acabado de cantos tintados. La edición de Alianza Editorial se centra en la novela de Charlotte Brontë, mientras que el estuche reúne también Cumbres borrascosas, de Emily Brontë.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788491058403",
@@ -55,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db62e3fa740c8d7c",
-  "origen": "meta-web"
+  "fuente_hash": "2c6c1cc7296c4f49",
+  "origen": "copilot-web"
 }

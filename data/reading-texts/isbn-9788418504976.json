@@ -1,33 +1,37 @@
 {
   "id": "isbn-9788418504976",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esperanza de vida: 35, de Ana Gorría, pertenece al ámbito de la poesía. Es una lectura para adultos interesados en la obra poética de esta autora y en un volumen publicado por Candaya. Su extensión alcanza las 270 páginas.",
+      "texto": "Clepsidra (2004) abre un recorrido de Ana Gorría que llega hasta Autorretratos (2026), inédito hasta aquí. Marta Cabrera prologa y antologa 270 páginas para quien sigue poesía española contemporánea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Candaya publica Esperanza de vida: 35 en tapa blanda, con 270 páginas y texto en castellano. Esta edición de Ana Gorría corresponde al volumen identificado con el número 35 en su título. El formato disponible es el impreso de tapa blanda.",
+      "modulo": "encaje_documentado",
+      "texto": "Fragilidad, cuerpo y resistencia atraviesan poemas breves que dialogan con Maya Deren, Mei Sa Guo, Marta Azparren y Messiaen. También aparecen Li Qingzhao, He Huisheng, Paul Celan, Cervantes y Philip Larkin como resonancias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas de las cosas que vibran (ESPASAesPOESÍA) propone que la poesía explique el universo, frente al cuerpo que sufre y resiste en Ana Gorría. Concepto equivocado se adentra en cuerpo e identidad desde un registro onírico, más cercano en tema.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467084702",
+        "isbn-9791399291766"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5edf2e7313aaed7d",
-  "origen": "copilot-web"
+  "fuente_hash": "814ba0d0105aa7a9",
+  "origen": "meta-web"
 }

@@ -4,26 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chanel, pequeña terrier curiosa, y Milo, perro grande y tranquilo, inician aquí una serie infantil de Julia L Rosengren y Paul Davis. El parque Maplewood y el viejo roble sitúan su primer encuentro.",
+      "texto": "Chanel, pequeña terrier curiosa, conoce a Milo, perro grande y tranquilo, en el parque Maplewood. Chanel y Milo: Comienza La Leyenda, de Julia L Rosengren y Paul Davis, tiene 30 páginas y abre una serie sobre esa amistad entre perros distintos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "30 páginas en tapa blanda publica Gatekeeper Press para Chanel y Milo: Comienza La Leyenda. los formatos disponibles recoge únicamente tapa blanda para esta primera historia de Chanel y Milo.",
+      "modulo": "lecturas_afines",
+      "texto": "La Luciérnaga y la Mariquita (El rincón de las luciérnagas) también junta dos animales pequeños en primavera, frente a los perros Chanel y Milo en Maplewood. Cinco pequeños dinosaurios (PRIMEROS LECTORES) cambia perros por dinosaurios hambrientos.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491459774",
+        "isbn-9788409940158"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3bb20a301b27ef90",
+  "fuente_hash": "dffbdf6e1a6dd73e",
   "origen": "meta-web"
 }

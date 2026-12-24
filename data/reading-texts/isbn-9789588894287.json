@@ -4,21 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El periodismo de Gabriel García Márquez interesa aquí tanto al lector de literatura como al estudiante de comunicación. El volumen reúne 816 páginas en castellano y pertenece al ámbito editorial del ensayo y los relatos.",
+      "texto": "816 páginas juntan artículos juveniles de Gabriel García Márquez escritos para El Universal. El periodo va de 1948, tras morir Jorge Eliécer Gaitán el 9 de abril, hasta cerrar 1952, cuando aún tenía unos veinte años.",
       "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "genero_amazon",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Jacques Gilard recopila y prologa piezas donde una noticia cotidiana ya anticipa temas de Cien años de soledad o Crónica de una muerte anunciada. Periodismo y literatura se cruzan en el primer volumen de su obra periodística.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Entre cachacos: 1954-1955 / Among the Cachacos: 1954-1955: 2 (OBRA PERIODÍSTICA) permite continuar la lectura de la producción periodística de Gabriel García Márquez. Ambos volúmenes pertenecen a la misma serie, pero corresponden a periodos diferentes: 1948-1952 y 1954-1955, respectivamente.",
+      "texto": "Entre cachacos: 1954-1955 / Among the Cachacos: 1954-1955: 2 (OBRA PERIODÍSTICA), de Gabriel García Márquez, reúne los artículos de 1954 y 1955. Textos costeños: 1948-1952 / Coastal Texts: 1948-1952: 1 (OBRA PERIODÍSTICA) queda antes, en El Universal y en los años de Gaitán.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9789588894164"
@@ -27,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1086030af60b60c0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e366536fa5df4a4d",
+  "origen": "meta-web"
 }

@@ -1,33 +1,39 @@
 {
   "id": "isbn-9788409959402",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Raices Y Caminos: de Como Apareci En Este Universo se dirige a lectores adultos interesados en memorias familiares relacionadas con la historia social. Pilar Losada reconstruye las experiencias de sus abuelos, sus padres y su propia generación. El relato incorpora el contexto político y económico de cada etapa para explicar las circunstancias que marcaron esas vidas.",
+      "texto": "Pilar Losada escribe tras ver cómo su madre perdía la memoria, para conservar la historia de sus abuelos y sus padres. Las 256 páginas sitúan cada etapa familiar en su momento político y social.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Raices Y Caminos: de Como Apareci En Este Universo tiene 256 páginas encuadernadas en tapa blanda. Maria Pilar Losada Garcia figura como responsable editorial de esta publicación en castellano, fechada el 2026-12-05. El volumen de Pilar Losada reúne recuerdos familiares y referencias históricas dentro de esa extensión.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Abuelos y padres que trabajaron y emigraron ocupan el centro del relato de Pilar Losada. Cada etapa familiar se lee con su contexto político, social y económico, además de las normas de entonces.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Secretos y mentiras: Crónica sentimental de la Transición, de Nativel Preciado, acota su memoria a la Transición, frente a varias generaciones familiares en Pilar Losada. Cómo me gustaría contarte no figura aquí; La niñera anónima: Confesiones de una niñera infiltrada en el mundo de los ultrarricos (Testimonios de vida) cambia el testimonio a un entorno de ultrarricos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388220661",
+        "isbn-9788467084269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16e443534f16f4a4",
-  "origen": "copilot-web"
+  "fuente_hash": "0b383314a0d35f35",
+  "origen": "meta-web"
 }

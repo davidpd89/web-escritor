@@ -4,47 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una historia crepuscular: 69 es una pieza breve de 64 páginas de Stefan Zweig, construida como relato contenido dentro de la narrativa contemporánea. Editorial Acantilado la edita en castellano desde el 22 de julio de 2015.",
+      "texto": "64 páginas forman Una historia crepuscular: 69, de Stefan Zweig, entre clásicos, narrativa contemporánea y novela juvenil. Editorial Acantilado lo publicó en castellano el 22 de julio de 2015.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
         "editorial",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única presentación registrada para Una historia crepuscular: 69 en Editorial Acantilado, con 64 páginas en castellano. Su edición corresponde al 22 de julio de 2015 bajo la etiqueta Tapa blanda · Editorial Acantilado. Queda identificada con el ISBN 9788416011681.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "edicion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparada con Carta de una desconocida: 21, de Stefan Zweig, Una historia crepuscular: 69 mantiene la brevedad psicológica característica de Stefan Zweig. No coincide en extensión con Novela de ajedrez: 10, de Stefan Zweig al resolverse en apenas 64 páginas.",
+      "texto": "Junto a Novela de ajedrez: 10, de Stefan Zweig, comparte brevedad editorial, pero cambia el ajedrez por una historia crepuscular. Miedo: 85 (Cuadernos) nombra una emoción concreta y pertenece a Cuadernos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788495359452",
-        "isbn-9788495359476"
+        "isbn-9788416748969"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "451f611f696fb312",
-  "origen": "gemini-web"
+  "fuente_hash": "c022f01cedc8d1de",
+  "origen": "meta-web"
 }

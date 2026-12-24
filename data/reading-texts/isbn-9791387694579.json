@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Manuel Lechado firma Terra incognita (N.Histórica), una novela histórica de 356 páginas. Su extensión pide un lector adulto dispuesto a seguir una narración larga dentro de ese género.",
+      "texto": "Moisés el cetinero cierra aquí su serie en la tercera y última parte de sus correrías. Quien lo haya seguido encontrará el encargo de Felipe II y un salto posterior hacia el río Pilcomayo.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "356 páginas en tapa blanda publica Sílex Ediciones para Terra incognita (N.Histórica), de José Manuel Lechado. Es una novela histórica en castellano con una única presentación impresa. No hay Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Flandes, la guerra contra los rebeldes flamencos y una piedra alquímica para El Escorial abren la aventura histórica. Después, negocios rentables y una expedición a América del Sur desplazan el escenario.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1356 (Histórica 20 años), de Bernard Cornwell, sigue a Thomas de Hookton con mercenarios en el sur de Francia, en clave bélica. Hidalgo; la última aventura de don quijote (Novela Histórica), de Sergio Gil Torrijos, comparte época de hidalgos, sin el encargo real a Flandes de Moisés.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370204297",
+        "isbn-9791388504358"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88e0e739b1227621",
+  "fuente_hash": "1ee4cd0f3f158ce4",
   "origen": "meta-web"
 }

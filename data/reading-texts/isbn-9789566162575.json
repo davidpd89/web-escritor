@@ -1,33 +1,41 @@
 {
   "id": "isbn-9789566162575",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Neurosimple: Un viaje al centro de tu cerebro explica la relación entre el funcionamiento cerebral y experiencias como aprender, enamorarse o sentir miedo. Jaime Olivos Daza plantea estas cuestiones desde una perspectiva divulgativa vinculada a la psicología y el desarrollo personal. El contenido se dirige a lectores adultos interesados en comprender procesos mentales cotidianos.",
+      "texto": "Jaime Olivos Daza plantea el cerebro como un manual por leer para quien quiere entender por qué se enamora, aprende o siente miedo. Son 244 páginas de psicología divulgativa, sin planteamiento universitario pese a figurar también en ciencias sociales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Neurosimple: Un viaje al centro de tu cerebro se publica en tapa blanda y tiene 244 páginas. Viral figura como editorial de esta obra de Jaime Olivos Daza, fechada el 2026-12-05. La edición está escrita en castellano y corresponde a esa extensión impresa.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Enamoramiento, aprendizaje, miedo e ideas se explican desde el funcionamiento cerebral. El enfoque parte de esa máquina cotidiana que cada persona lleva consigo y de la ausencia de instrucciones para usarla.",
       "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor ordena el tema por momentos del día, mientras Neurosimple: Un viaje al centro de tu cerebro recorre funciones como enamorarse o aprender. Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo) desplaza el foco hacia conciencia y cultura.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388038129",
+        "isbn-9791388054129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "928dd5bf2230d29b",
-  "origen": "copilot-web"
+  "fuente_hash": "d4a28df0d4ec8304",
+  "origen": "meta-web"
 }

@@ -4,44 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes busquen un poemario breve de 120 páginas en castellano tienen en Un día cualquiera... una entrega de María José Domínguez Díaz. Mandala Ediciones publica este volumen con un título centrado en lo cotidiano.",
+      "texto": "María José Domínguez Díaz publica Un día cualquiera... en Mandala Ediciones, con 120 páginas. La editorial lo incluye en poesía y Amazon lo coloca también en Poesía, así que la lectura esperada es de poemas, no de narrativa seguida.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda resume la edición registrada de Un día cualquiera..., con 120 páginas y publicación de Mandala Ediciones. Figura en castellano bajo el ISBN 9791388385421.",
-      "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma",
-        "isbn13"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Luz de la Nada es Presencia, de Miguel Angel Cervantes Almodóvar comparte sello de Mandala Ediciones con Un día cualquiera.... Se separan en extensión y voz autoral, con 120 páginas en el poemario de María José Domínguez Díaz.",
+      "texto": "Del pasado recuerdos, de José María García Páez, acompaña en el catálogo a Un día cualquiera... de María José Domínguez Díaz. La cercanía viene de esa vecindad poética registrada, mientras la autoría y las 120 páginas distinguen este volumen.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388385018"
+        "isbn-9788417659011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb2e31d0d1a8d359",
-  "origen": "gemini-web"
+  "fuente_hash": "2e8ce4480451babc",
+  "origen": "meta-web"
 }
