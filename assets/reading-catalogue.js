@@ -1464,6 +1464,35 @@ const readingOffers = (() => {
     if (legacy > 0 && since && !since.value) { const [y, m, d] = madridDate.format(new Date()).split('-').map(Number); since.value = new Date(Date.UTC(y, m - 1, d - legacy)).toISOString().slice(0, 10); }
     apply(false);
   }
+  // Paginador de la página 1 antes de hidratar (ver su llamada): mismas clases que el estático, páginas de la vista
+  // que se ve (recuento pregenerado / tamaño de página) y enlaces #pagina=N en la ruta actual.
+  function renderPrePager() {
+    const grid = root.querySelector('.catalogue-grid'), total = Number((root.querySelector('[data-catalogue-count]')?.textContent || '').replace(/\D/g, ''));
+    const pages = Math.ceil(total / pageSize);
+    if (!grid || !(pages > 1) || root.querySelector('[data-catalogue-pagination]') || Number(staticNav?.dataset.cataloguePageCount) === pages) return null;
+    const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+    const link = (text, page, cls) => { const a = el('a', cls, text); a.href = location.pathname + '#pagina=' + page; return a; };
+    const nav = el('nav', 'catalogue-pagination'); nav.dataset.cataloguePagination = ''; nav.setAttribute('aria-label', 'Páginas del catálogo');
+    const prev = el('span', 'catalogue-pagination__step', '← Anterior'); prev.setAttribute('aria-disabled', 'true');
+    const numbers = el('span', 'catalogue-pagination__pages'), current = el('span', '', '1'); current.setAttribute('aria-current', 'page');
+    numbers.append(current);
+    // Ventana de la página 1 (pager_window en el generador): 1 2 … N.
+    for (const page of pages > 3 ? [2, 0, pages] : pages === 3 ? [2, 3] : [2]) {
+      if (!page) { const gap = el('span', 'catalogue-pagination__gap', '…'); gap.setAttribute('aria-hidden', 'true'); numbers.append(gap); continue; }
+      const a = link(String(page), page); a.setAttribute('aria-label', 'Página ' + page); numbers.append(a);
+    }
+    nav.append(prev, numbers, link('Siguiente →', 2, 'catalogue-pagination__step'), el('span', 'catalogue-pagination__position sr-only', 'Página 1 de ' + pages));
+    // Como el paginador estático (goPage): tras pulsar, el título del listado sube a la vista.
+    nav.addEventListener('click', event => {
+      if (hydrated || !event.target.closest?.('a[href]') || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
+      if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'}); }
+    });
+    if (staticNav) staticNav.hidden = true;
+    grid.after(nav);
+    return nav;
+  }
+
   function renderPagination(pages) {
     if (!form) return;
 
@@ -1644,6 +1673,11 @@ const readingOffers = (() => {
     // Lo pesado de hidratar (leer el índice) espera a que acabe el toque y se pinte su respuesta: con el índice ya en la
     // caché, leerlo entre el pointerdown y el click retrasaba el click y con él el INP del primer toque (23/12).
     let released = Promise.resolve();
+    // Paginador antes de hidratar (QA del catálogo, 24/12): /kindle/ y /audiolibros/ no traen paginador estático y, hasta
+    // tocar un control, no había forma de pasar de la página 1 (48 de 7.784). La primera página trae el del catálogo
+    // entero (con los próximos: «de 544» cuando la vista tiene 504). Se pinta ya el de la vista que se ve, con enlaces
+    // #pagina=N: el hashchange hidrata y abre esa página, y renderPagination reutiliza este nav al acabar.
+    const preNav = !location.hash.slice(1) && !resume ? renderPrePager() : null;
     if (!location.hash.slice(1) && !resume) await new Promise(resolve => {
       const events = ['pointerdown', 'focusin', 'keydown'], controls = 'input, select, textarea, button, summary, label, [data-catalogue-view]';
       const go = event => {
@@ -1683,6 +1717,8 @@ const readingOffers = (() => {
     const hydratedOk = await hydrate(() => released.then(afterPaint));
     root.classList.remove('catalogue-is-loading'); root.querySelector('.catalogue-grid')?.removeAttribute('aria-busy');
     if (!hydratedOk) {
+      // Sin índice, los enlaces #pagina=N no llevan a nada: vuelve el paginador estático (si lo hay).
+      if (preNav) { preNav.remove(); if (staticNav) staticNav.hidden = false; }
       // «Ver resultados» vive en el fieldset: deshabilitado, el lector quedaba atrapado.
       // Si va a recargarse, los controles siguen vivos hasta cerrar el panel.
       if (!reloadPending) { enableControls(false); const open = document.querySelector('[data-catalogue-refine]'); if (open?.open) open.close(); }
