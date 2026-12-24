@@ -4,36 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan investigaciones criminales, secretos del pasado y misterios que se reconstruyen desde el presente. La muerte de una adolescente, una desaparición y las consecuencias de recuperar recuerdos ocultos sitúan la lectura en el terreno del thriller, no en el de la novela juvenil de misterio.",
+      "texto": "Los lectores de misterios relacionados con secretos del pasado encontrarán una investigación que recupera una desaparición ocurrida en 1999. El conflicto adquiere una dimensión personal porque Quintana Torres había convertido la historia de la adolescente desaparecida en materia literaria.",
       "evidencias": [
-        "categorias",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone un thriller de investigación con dos líneas temporales conectadas por un secreto. La protagonista regresa a un pueblo del País Vasco para reconstruir unos acontecimientos relacionados con una adolescente desaparecida en 1999, mientras una fotografía de su diario cuestiona la historia que hasta entonces se conocía.",
+      "texto": "Combina suspense doméstico e investigación criminal mediante una trama que conecta acontecimientos separados por años. La acción transcurre entre Bilbao, Madrid y Urkizu, mientras una fotografía del diario de Alba obliga a reconsiderar lo sucedido durante la Noche de San Juan.",
       "evidencias": [
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 688 páginas, la tapa dura ofrece una edición más resistente para conservar, mientras que la tapa blanda permite manejar el volumen con mayor comodidad. Kindle facilita llevar toda la novela en un dispositivo y el audiolibro permite seguir la investigación escuchándola.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El mentiroso (Trilogía de Illumbe 1) (edición especial firmada por el autor) (Campaña | Libros firmados), de Mikel Santiago, comparte autor y género de thriller. La diferencia identificable está en su pertenencia a la Trilogía de Illumbe, mientras que La chica del lago desarrolla una investigación vinculada a una escritora, un diario desaparecido y unos hechos ocurridos en el País Vasco.",
+      "texto": "El mentiroso (Trilogía de Illumbe 1) (edición especial firmada por el autor) (Campaña | Libros firmados) y esta novela pertenecen a la narrativa de misterio de Mikel Santiago. A diferencia de la obra que abre la Trilogía de Illumbe, aquí la investigación nace de la relación entre una novela publicada por Quintana Torres y la muerte real que inspiró su argumento.",
       "evidencias": [
-        "afines_catalogo",
+        "autores",
+        "genero_amazon",
         "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410381544"
@@ -42,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6102220257fcef0",
+  "fuente_hash": "4984af07d0c1e45f",
   "origen": "chatgpt-web"
 }

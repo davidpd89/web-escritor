@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La adaptación de Olga M Yuste de El hombre invisible, de H.G. Wells, está orientada al público infantil y juvenil dentro de la ciencia ficción. Susaeta - El hombre invisible presenta una versión adaptada de la obra, centrada en la figura de un hombre invisible.",
+      "texto": "Susaeta - El hombre invisible, de H.G. Wells y Olga M. Yuste, reúne ciencia ficción y novela juvenil en 72 páginas. Quien busca un primer acercamiento breve a un clásico de ciencia ficción en castellano encuentra aquí un formato contenido dentro del sello Susaeta Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Susaeta - El hombre invisible tiene 72 páginas en una edición de tapa dura de Susaeta Ediciones. El volumen está publicado en castellano, lleva el ISBN 9788411960304 y tiene fecha editorial del 26 de diciembre de 2023.",
+      "texto": "Susaeta Ediciones publica este título únicamente en tapa dura, con 72 páginas en castellano y fecha del 26 de diciembre de 2023. Al no haber versión en tapa blanda, Kindle ni audiolibro, la elección se centra en esta edición única de Susaeta Ediciones.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "isbn13",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El hombre invisible, de H.G. Wells, comparte con Susaeta - El hombre invisible el título principal y la autoría original, pero la edición de Susaeta incorpora expresamente la adaptación de Olga M Yuste. La guerra de los mundos: Ediciones icónicas, también de H.G. Wells, pertenece a la ciencia ficción, aunque cambia el asunto anunciado de la invisibilidad por una guerra entre mundos.",
+      "texto": "Frente a El hombre invisible, de H.G. Wells, esta edición de Susaeta Ediciones suma a Olga M. Yuste en 72 páginas. También contrasta con La máquina del tiempo: Ediciones icónicas, centrada en un científico que construye una máquina para viajar por el tiempo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491056522",
-        "isbn-9788491055419"
+        "isbn-9788491055419",
+        "isbn-9788491052395"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db2439aeaf387bd9",
-  "origen": "copilot-web"
+  "fuente_hash": "bb51d0c82d551c5f",
+  "origen": "gemini-web"
 }

@@ -4,36 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El jugador, de Fiódor Dostoyevski, pertenece a la narrativa clásica publicada en la colección NUEVA FONTANA. Su clasificación como narrativa contemporánea y la extensión de 192 páginas permiten situar esta edición entre las novelas del autor destinadas a lectores adultos.",
+      "texto": "La dependencia del juego y sus consecuencias personales constituyen el interés temático de esta novela clásica para adultos. Fiódor Dostoyevski incorpora a la ficción su propia experiencia con las apuestas de ruleta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El jugador: 86 (NUEVA FONTANA) se presenta en tapa blanda, con 192 páginas en castellano. Olmak Trade publica esta edición impresa de Fiódor Dostoyevski, identificada con el ISBN 9788416827855.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "isbn13"
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El jugador (El libro de bolsillo - Bibliotecas de autor - Biblioteca Dostoyevski), de Fiódor Dostoyevski, permite comparar dos ediciones de la misma novela sobre la adicción a la ruleta. El jugador: 86 (NUEVA FONTANA) pertenece a otra colección y presenta el texto en 192 páginas de tapa blanda, mientras que la edición de Biblioteca Dostoyevski se distingue por su pertenencia a esa línea editorial.",
+      "texto": "El jugador (El libro de bolsillo - Bibliotecas de autor - Biblioteca Dostoyevski) ofrece otra edición de la novela de Fiódor Dostoyevski sobre la adicción a las apuestas. El volumen de NUEVA FONTANA presenta 192 páginas en tapa blanda, por lo que la comparación corresponde a distintas presentaciones de una misma obra.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion"
       ],
       "enlaces": [
         "isbn-9791370093723"
@@ -42,6 +29,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7bcf937c773496b",
-  "origen": "copilot-web"
+  "fuente_hash": "90504a79beb1b320",
+  "origen": "chatgpt-web"
 }

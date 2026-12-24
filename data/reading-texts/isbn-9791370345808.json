@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores que disfrutan de cuentos con ilustraciones y textos en letra manuscrita. Quien busque una sola historia larga encontrará aquí varios relatos en 240 páginas.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, un formato resistente para Cuentos para soñar y sus 240 páginas de historias con ilustraciones y letra manuscrita. Las cubiertas rígidas aguantan mejor el uso diario, las relecturas compartidas y el paso de manos entre primeros lectores. Para regalo o para dejarlo en la mesilla, el ejemplar físico conserva mejor su presencia que una edición blanda.",
+      "texto": "Primeros lectores que empiezan con letra manuscrita encuentran en Cuentos para soñar historias breves como La campanilla de plata o El enano Barabay. Sus ilustraciones y el tono de relatos infantiles encajan con niños que se inician en la lectura autónoma.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte equipo autor con Tesoros de princesas (Mi estuche de libros), de Equipo Susaeta, y con Animales de la granja, de Equipo Susaeta. Se diferencia porque Cuentos para soñar reúne historias como La campanilla de plata y Serafina no creía en brujas, frente al tema de princesas o de granja de los otros títulos.",
+      "modulo": "que_formato_elegir",
+      "texto": "Un volumen de 240 páginas en tapa dura es la única opción registrada para Cuentos para soñar. La edición publicada por Susaeta Ediciones en castellano reúne los relatos con encuadernación rígida.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Susaeta - Unicornios (Cuentos de 5 minutos), de Susaeta Ediciones, este título comparte el catálogo de Susaeta Ediciones y el enfoque en cuentos breves. Frente a Animales, de Susaeta Ediciones, centrado en seis relatos con animales, aquí ganan peso las tramas de fantasía y la letra manuscrita.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370344610",
-        "isbn-9791370342357"
+        "isbn-9791370341596",
+        "isbn-9791370341589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d5bc899fd401300",
-  "origen": "meta-web"
+  "fuente_hash": "33b32cb7c28e4f32",
+  "origen": "gemini-web"
 }

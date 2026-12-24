@@ -4,71 +4,76 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Saiyuki: la edición definitiva 3 (Shônen) se dirige a lectores juveniles de manga fantástico y aventuras con conflictos entre compañeros de viaje. Los enfrentamientos con los yokai y las heridas personales de los protagonistas lo alejan de las historias centradas exclusivamente en el humor o la vida cotidiana.",
+      "texto": "Juvenil es el público de referencia de este tomo de Kazuya Minekura, centrado en la travesía hacia el Oeste de Sanzo, Goku, Gojyo y Hakkai. El título lo identifica como el n.º 3 de la edición definitiva, por lo que presupone familiaridad con el grupo y con el acoso de los yokai de Tôgenkyô.",
       "evidencias": [
         "titulo",
+        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Juvenil es el enfoque de este tomo, centrado en heridas personales y enfrentamientos con yokai en clave shônen. El relato pone en primer plano los vínculos de sangre y las tensiones internas entre Sanzo, Goku, Gojyo y Hakkai.",
+      "evidencias": [
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La editorial clasifica Saiyuki: la edición definitiva 3 (Shônen) como lectura juvenil. Su argumento incluye persecuciones, enfrentamientos con seres sobrenaturales y heridas emocionales que ponen en peligro la unión del grupo, elementos relevantes para lectores sensibles a la violencia y los conflictos personales.",
+      "modulo": "encaje_documentado",
+      "texto": "Manga de fantasía y aventuras en clave shônen, esta entrega prolonga el viaje del cuarteto protagonista bajo el sello Distrito Manga. El conflicto combina la persecución externa con las fracturas entre compañeros.",
       "evidencias": [
         "titulo",
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es un manga de aventuras fantásticas construido alrededor de una travesía hacia el Oeste y las relaciones entre sus protagonistas. La amenaza de los yokai de Tôgenkyô se combina con tensiones internas, de modo que el conflicto afecta tanto al avance del grupo como a sus vínculos.",
-      "evidencias": [
+        "editorial",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Saiyuki: la edición definitiva 3 (Shônen), de Kazuya Minekura, reúne 400 páginas en tapa dura con sobrecubierta. Distrito Manga publica este volumen en castellano y el título lo identifica como el n.º 3 de la edición definitiva.",
+      "texto": "Distrito Manga publica el 2026-11-05 este tercer volumen de Saiyuki: la edición definitiva 3 (Shônen), obra de Kazuya Minekura en castellano. Su encuadernación en tapa dura con sobrecubierta reúne 400 páginas, con orientación juvenil y ISBN 9788410305793.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "edicion",
         "editorial",
-        "idioma"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "edad_recomendada",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con sobrecubierta es el formato disponible de Saiyuki: la edición definitiva 3 (Shônen). Sus 400 páginas se reúnen en un volumen físico, adecuado para conservar la colección en una estantería y consultar las páginas impresas durante la lectura.",
+      "texto": "Tapa dura con sobrecubierta es la única edición recogida para este tomo de 400 páginas de Distrito Manga. No hay alternativa digital ni en rústica registrada en los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Saiyuki: la edición definitiva 4 (Shônen) comparte la autoría de Kazuya Minekura y pertenece a la misma edición definitiva, aunque su título identifica otro volumen. El guardaespaldas de Honeko Akabane 7 (Shônen), de Masamitsu Nigatsu, también presenta enfrentamientos y amenazas contra un grupo, pero su conflicto gira alrededor de organizaciones criminales en lugar de seres sobrenaturales.",
+      "texto": "Junto a Kiyoshi, el exorcista 1 (Shônen) coincide en el registro shônen de enfrentamientos sobrenaturales, aunque Saiyuki: la edición definitiva 3 (Shônen) articula el relato como viaje de carretera con cuatro protagonistas de largo recorrido. Frente a El guardaespaldas de Honeko Akabane 7 (Shônen), centrado en disputas entre organizaciones criminales escolares, aquí el choque se libra contra yokai.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410305809",
-        "isbn-9791387962142"
+        "isbn-9791387962142",
+        "isbn-9791387962029"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "edad_y_formato: módulo no permitido"
+  ],
   "version": 3,
   "fuente_hash": "e635e7f42f57b467",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

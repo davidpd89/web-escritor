@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fiona Watt firma ¡Viva el verano! (Visto a mis amigas), un libro infantil de 44 páginas sobre el verano. La serie Visto a mis amigas, citada entre paréntesis, orienta sobre el grupo de amigas del título.",
+      "texto": "¡Viva el verano! (Visto a mis amigas), de Fiona Watt, combina infantil y ocio y aficiones en torno al verano. Tiene 44 páginas en castellano y Ediciones Usborne lo publicó el 10 de junio de 2026 dentro de Visto a mis amigas.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¡Viva el verano! (Visto a mis amigas), de Fiona Watt, salió el 2026-06-10 en Ediciones Usborne solo en tapa blanda. Son 44 páginas infantiles en castellano dentro de Visto a mis amigas. Kindle y audiolibro no figuran entre los formatos disponibles.",
+      "texto": "44 páginas en tapa blanda definen la edición de Ediciones Usborne de ¡Viva el verano! (Visto a mis amigas). Es el único formato disponible, en castellano, con ISBN 9781806070411 y fecha del 10 de junio de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "fecha_publicacion",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "idioma",
+        "isbn13",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprendo a dibujar (Biblioteca creativa), de Equipo Susaeta, propone dibujar, mientras ¡Viva el verano! (Visto a mis amigas) se centra en el verano y las amigas. Super enigmas de fútbol: Más de 50 juegos y misterios para poner a prueba tu ingenio (Libros de deportes), de Varios autores, cambia el tema al fútbol y a los enigmas.",
+      "texto": "Comparado con Aprendo a dibujar (Biblioteca creativa), este libro gira en torno al verano y a Visto a mis amigas, no a aprender dibujo. Super enigmas de fútbol: Más de 50 juegos y misterios para poner a prueba tu ingenio (Libros de deportes) se diferencia por su temática deportiva y sus enigmas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387994204",

@@ -4,57 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carmina Such, junto con Ilustraciones de AdiósMargarita!, firma una entrega de prosa poética y fragmentos de amor en edición ilustrada de 128 páginas. La Conga Editorial sitúa esta obra en narrativa contemporánea, novela juvenil y poesía en castellano. Quien busque piezas breves acompañadas de imagen encuentra aquí una propuesta centrada en ese cruce.",
+      "texto": "Los fragmentos de amor y la prosa poética definen la lectura de Lo que nunca te cuento. Carmina Such. Edición Ilustrada. | Prosa poética, Fragmentos de amor, Edición ilustrada, La Conga Editorial. La combinación de escritura poética e ilustraciones de AdiósMargarita! dirige la atención tanto al texto como a su acompañamiento visual.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La Conga Editorial publica el 13 de febrero de 2026 una tirada en castellano identificada como Lo que nunca te cuento. Carmina Such. Edición Ilustrada. | Prosa poética, Fragmentos de amor, Edición ilustrada, La Conga Editorial. Incorpora el trabajo gráfico de Ilustraciones de AdiósMargarita! en 128 páginas. El sello la presenta como edición ilustrada frente a ediciones de texto corrido.",
-      "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
         "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura · La Conga Editorial concentra las 128 páginas de esta edición ilustrada en un único soporte físico. No se ofrecen alternativas en tapa blanda, Kindle ni audiolibro. La encuadernación rígida acompaña el componente visual de Ilustraciones de AdiósMargarita!.",
-      "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "autores"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Las ilustraciones de AdiósMargarita! forman parte de esta edición ilustrada de la obra de Carmina Such. La Conga Editorial la publicó el 13 de febrero de 2026, con el ISBN 9788409831548.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Lo que nunca te cuento se presenta en tapa dura, con 128 páginas de prosa poética y fragmentos de amor de Carmina Such. Esta edición de La Conga Editorial incorpora ilustraciones de AdiósMargarita!, por lo que el contenido combina textos e imágenes. Está publicada en castellano y se identifica con el ISBN 9788409831548.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El dolor de decir adiós, de Faty Salinas, se acerca a Lo que nunca te cuento. Carmina Such. Edición Ilustrada. | Prosa poética, Fragmentos de amor, Edición ilustrada, La Conga Editorial por el registro lírico centrado en la emoción. Sin embargo, esta ficha incorpora Ilustraciones de AdiósMargarita! y 128 páginas en tapa dura. Respecto a Las Flores del Mal, de Charles Baudelaire, no comparte el marco de edición ilustrada contemporánea de La Conga Editorial.",
+      "texto": "El dolor de decir adiós es una referencia cercana a Lo que nunca te cuento por su vínculo temático con las emociones y los afectos. La obra de Carmina Such se distingue por presentarse expresamente como prosa poética y fragmentos de amor acompañados de ilustraciones de AdiósMargarita!.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9798279257607",
-        "isbn-9781387887804"
+        "isbn-9798279257607"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8c3212e2d02a36ce",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

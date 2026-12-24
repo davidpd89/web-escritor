@@ -4,52 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Elísabet Benavent y busca una historia de romance en formato bolsillo de 544 páginas. No encaja con quien busca misterio o una lectura centrada en aventuras.",
+      "texto": "Los lectores interesados en romances vinculados a la identidad profesional encontrarán en Elsa Benavides una protagonista que necesita reconciliarse con su oficio. Su conflicto nace del deseo de desprenderse de Valentina, el personaje responsable de su éxito literario.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La relación entre ficción y realidad forma parte del planteamiento de esta novela romántica contemporánea. La aparición de Darío, músico procedente de París, convierte la experiencia personal de Elsa Benavides en materia de su propia historia.",
+      "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es el libro de bolsillo de Penguin Bolsillo de Cómo (no) escribí nuestra historia (edición limitada) (Campaña | Ahora por menos). Consta de 544 páginas y se identifica por su sello de campaña, distinto de otras ediciones con cantos tintados o firmadas.",
+      "texto": "Penguin Bolsillo publica esta versión limitada dentro de la campaña Ahora por menos. La novela de Elísabet Benavent se presenta en formato de bolsillo, con 544 páginas en castellano.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formato_edicion",
+        "autores",
+        "sinopsis_editorial",
+        "edicion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, libro de bolsillo de Penguin Bolsillo con 544 páginas, ocupa menos en bolso y estantería para llevar Cómo (no) escribí nuestra historia (edición limitada) (Campaña | Ahora por menos). En Kindle se lleva entero en el móvil y en audiolibro, también en formatos disponibles, permite seguir la historia sin pasar páginas y retomar entre pausas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El arte de engañar al karma (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados), también de Elísabet Benavent, comparte autora y tono romántico pero es un título distinto dentro del catálogo romance. Respecto a Toda la verdad de mis mentiras (edición especial firmada por la autora) (Campaña | Libros firmados), coincide en autora y sello de campaña, con historia y personajes diferentes.",
+      "texto": "El arte de engañar al karma (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) comparte el interés por las dificultades profesionales de las mujeres dedicadas a actividades creativas. Mientras Elsa Benavides atraviesa una crisis como escritora, la protagonista de aquella novela intenta desarrollar su carrera interpretativa.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466380836",
-        "isbn-9788466390392",
-        "isbn-9788466395014"
+        "isbn-9788466380836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7abb1da479cf2b5f",
-  "origen": "meta-web"
+  "fuente_hash": "58c9a0c98bb119d5",
+  "origen": "chatgpt-web"
 }

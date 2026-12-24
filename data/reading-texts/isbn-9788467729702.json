@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pinocho es una adaptación infantil de fantasía firmada por Adaptación de Sara Torrico. La obra presenta al personaje de Pinocho en una versión de 48 páginas publicada por Susaeta Ediciones. Su clasificación infantil y fantástica determina el tipo de lectura.",
+      "texto": "Pinocho, firmado por Sara Torrico, llega a lectores infantiles con 48 páginas publicadas por Susaeta Ediciones el 19 de mayo de 2014. Resulta cercano para quienes buscan una lectura breve de fantasía en castellano sin extenderse en tramas largas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pinocho figura en tapa dura, tapa blanda y Kindle. La edición de Susaeta Ediciones descrita para este título tiene 48 páginas en tapa dura y está publicada en castellano. La tapa blanda ofrece otra encuadernación y Kindle constituye la alternativa electrónica de esta adaptación.",
+      "texto": "Tapa dura, tapa blanda y Kindle figuran entre las opciones de Pinocho, con la edición de Susaeta Ediciones en tapa dura fijada en 48 páginas. Si se busca el volumen físico de 2014 en castellano, la referencia de catálogo corresponde a esa encuadernación.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "edicion",
-        "editorial",
         "numero_paginas",
+        "fecha_publicacion",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Principito comparte con Pinocho su carácter de adaptación infantil de fantasía y la firma de Adaptación de Sara Torrico. La diferencia está en el personaje que identifica cada obra: El Principito presenta al protagonista de ese nombre, mientras que Pinocho se centra en el personaje homónimo. Ambas pertenecen al ámbito de los cuentos infantiles adaptados.",
+      "texto": "El Principito, de Sara Torrico: El Principito, de Sara Torrico comparte autoría y extensión breve con Pinocho, aunque centra su recorrido en un tono distinto al del relato de la marioneta. Frente a La sirenita, de Sara Torrico: La sirenita, de Sara Torrico, ambos títulos mantienen la misma firma de Susaeta Ediciones y un desarrollo condensado.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467739879"
+        "isbn-9788467739879",
+        "isbn-9788467729719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fceeb594a5899df",
-  "origen": "copilot-web"
+  "fuente_hash": "19f99c809649ce1c",
+  "origen": "gemini-web"
 }

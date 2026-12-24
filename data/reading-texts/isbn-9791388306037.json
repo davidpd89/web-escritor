@@ -4,45 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror que prefieren historias breves donde el miedo surge en ambientes cotidianos y afecta a personajes adultos. Se aleja de las historias centradas en aventuras sobrenaturales o relaciones sentimentales reconfortantes, pues parte de una ruptura matrimonial y del malestar provocado por la abstinencia.",
+      "texto": "Steve Davis, tras recibir la carta de divorcio de Diane y afrontar la abstinencia de nicotina, protagoniza este relato breve. Stephen King plantea un encuentro tenso en un restaurante de Manhattan con el abogado William Humboldt. Quienes busquen un arco de larga duración lo notarán condensado en 96 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de terror en la que el deterioro emocional del protagonista precede a una situación amenazante. La separación matrimonial y la dependencia del tabaco aportan una dimensión psicológica al conflicto, que acaba trasladándose a un restaurante de Manhattan.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 96 páginas, una extensión que permite abordar el relato en pocas sesiones. Al tratarse de una publicación individual de una historia aparecida originalmente en una antología, facilita su lectura sin adquirir una recopilación más extensa.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con Carrie (edición serie) la autoría de Stephen King y el protagonismo de personajes sometidos a presión emocional. Mientras Carrie (edición serie) aborda el acoso escolar y el fanatismo religioso en el ámbito familiar, este relato sitúa el conflicto inicial en una separación matrimonial y la dependencia del tabaco.",
+      "modulo": "encaje_documentado",
+      "texto": "Relato de terror urbano nacido en la antología Dark Love de 1995 que condensa crisis personal y amenaza en una comida. La pieza de Nórdica Libros se lee de una sentada frente a novelas de mayor metraje.",
       "evidencias": [
-        "autores",
+        "categorias",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda de 96 páginas es el único formato recogido para esta edición de Nórdica Libros fechada el 2026-11-02. Identificada con el ISBN 9791388306037, fija la lectura en castellano en un volumen ligero.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El misterio de Salem's Lot (Best Seller | Ficción), de Stephen King desarrolla una amenaza prolongada sobre una población, en contraste con la cita puntual en el café Gotham. Carrie (edición serie), de Stephen King construye una tragedia de recorrido completo frente a la brevedad de este encuentro.",
+      "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466396806"
+        "isbn-9788466396806",
+        "isbn-9788466370707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "323b2100e020ab5d",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

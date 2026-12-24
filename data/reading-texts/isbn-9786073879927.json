@@ -4,17 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flor Salvador firma una continuación romántica vinculada a Wattpad. Boulevard, donde el título lo identifica como el n.º 2 para lectores habituados a la serie. El reclamo de edición ilustrada por Mmivens orienta la lectura hacia quienes valoran el componente visual dentro del romance juvenil.",
+      "texto": "La historia de Hasley interesa a lectores de romance juvenil centrado en la reconstrucción emocional después de una pérdida. La aparición de Harry Beckinsale introduce la posibilidad de establecer una nueva relación sentimental.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es a partir de 14 años. Entre los contenidos emocionalmente sensibles destacan la muerte de Luke, el duelo y las dificultades de Hasley para afrontar la ausencia de una persona querida.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto sentimental gira alrededor de la convivencia entre los recuerdos de una relación pasada y las expectativas de futuro. La intervención de la madre de Hasley incorpora la perspectiva familiar al proceso de recuperación de la protagonista.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Montena distingue esta entrega con el subtítulo Edición Ilustrada Por Mmivens y la presenta en tapa dura con 272 páginas. Su procedencia de Wattpad. Boulevard y el trabajo gráfico asociado marcan la diferencia frente a un lanzamiento sin ilustraciones acreditadas.",
+      "texto": "Montena publica en tapa dura y con 272 páginas la continuación de la historia de Hasley tras la pérdida de Luke. El volumen incorpora ilustraciones de Mmivens y corresponde a la publicación en papel de esta continuación.",
       "evidencias": [
         "titulo",
         "editorial",
@@ -24,30 +37,21 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura de 272 páginas de Montena constituye el único formato disponible en el catálogo para esta entrega. Quien priorice conservar las láminas de Mmivens encuentra en esa encuadernación la opción cerrada.",
-      "evidencias": [
-        "editorial",
-        "formato_edicion",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Fleur. Mi desesperada decisión (edición revisada por la autora) (DARKS 0) (Wattpad), de Ariana Godoy, Boulevard 2: Después de Él (Edición Ilustrada Por Mmivens) / Boulevard 2: After Him (Illustrated Edition by Mmivens) (Wattpad. Boulevard) mantiene el origen en Wattpad pero se apoya en una continuación ilustrada. Con Belle Morte 1 - Belle Morte (edición en español): Fantasía, romance y vampiros (Wattpad), de Bella Higgin, se separa por no incorporar elementos de fantasía sobrenatural.",
+      "texto": "Comparte con Noches blancas: Edición ilustrada por Nuria Riaza (Especial (Ilustrados)) el interés por el deseo de establecer un vínculo amoroso y la presentación ilustrada. La historia de Flor Salvador sitúa ese deseo en el contexto de la recuperación emocional tras una muerte.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419085603",
-        "isbn-9788418798719"
+        "isbn-9791370094409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "366651c6bd42a9a7",
-  "origen": "gemini-web"
+  "fuente_hash": "b8ade1b89924125c",
+  "origen": "chatgpt-web"
 }

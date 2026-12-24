@@ -1,45 +1,51 @@
 {
   "id": "isbn-9788426740892",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un tablero de 64 casillas sostiene los 120 retos de Miquel Capó Dolz, sin necesidad de saber jugar al ajedrez. Hay rompecabezas visuales, geometría, ilusiones ópticas, estrategia ganadora y desafíos con piezas, para jóvenes y adultos.",
+      "texto": "Con 120 retos de ingenio ligados a un tablero de ajedrez, Mate a las mates encaja con aficionados a los acertijos matemáticos sin exigir experiencia previa en el juego. Cada desafío aporta los datos necesarios para resolverlo, por lo que sirve tanto para practicar a solas como para compartir problemas en grupo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los 64 escaques funcionan como laboratorio para trabajar rompecabezas visuales, geometría, ilusiones ópticas y estrategias ganadoras. Miquel Capó Dolz plantea los problemas desde el razonamiento y la formulación de hipótesis, conectando ajedrez y cálculo recreativo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marcombo presenta Mate a las mates, de Miquel Capó Dolz, en tapa blanda con 148 páginas. Dentro caben 120 retos sobre un tablero de 64 casillas, con geometría, ilusiones ópticas, piezas de ajedrez y la información necesaria en cada problema. La edición en castellano tiene fecha editorial 2027-01-21.",
+      "texto": "Marcombo publica Mate a las mates en una edición de tapa blanda de 148 páginas en castellano. Al figurar un único formato disponible, la decisión se reduce a esa tirada impresa fechada el 21 de enero de 2027.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "autores",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial",
-        "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El enigma de tu pareja: 60 juegos y retos para poneros a prueba se juega de dos en dos con lógica, música, memoria y creatividad, frente a los 120 retos de tablero de Miquel Capó Dolz. 80 crímenes imposibles de resolver (FUERA DE ESCENA) cambia las casillas por misterios al estilo de Agatha Christie.",
+      "texto": "Con 99 JUEGOS DE MAGIA MATEMÁTICA con la explicación matemática correspondiente: 40 juegos sin cartas y 59 juegos con cartas comparte el uso del cálculo como base de pasatiempos, pero Mate a las mates centra sus 120 pruebas en el tablero de ajedrez y la geometría en vez de en trucos manipulativos. Frente a Cuaderno del jardinero (NO FICCIÓN), el planteamiento deja la observación botánica para centrarse en lógica formal y juegos de estrategia.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388015816",
-        "isbn-9788408330615"
+        "isbn-9788467084962",
+        "isbn-9798180947437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0b57b44cbfe1ae6",
-  "origen": "meta-web"
+  "fuente_hash": "ace17ef3489f6975",
+  "origen": "gemini-web"
 }

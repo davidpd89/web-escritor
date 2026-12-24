@@ -4,55 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela sobre la infancia en el Madrid de principios del siglo XX contada desde una niña. No encaja con quien espera una trama de acción o un retrato contemporáneo.",
+      "texto": "La infancia reconstruida desde la memoria interesa a lectores de narrativa literaria con componentes autobiográficos. Rosa Chacel explora las diferencias sociales a través de Isabel y Elena, dos niñas cuyas circunstancias familiares condicionan su amistad.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial",
-        "titulo"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de narrativa contemporánea con base autobiográfica: una niña quitando hilos de un paño de lino en un caserón del barrio. El barrio entero funciona como personaje del Madrid de principios del siglo XX.",
+      "texto": "El Madrid de principios del siglo XX tiene tanta presencia narrativa como sus habitantes. La vida doméstica, las relaciones vecinales y las transformaciones de la calle articulan una novela en la que el entorno urbano participa en la formación emocional de los personajes.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición se distingue como edición especial conmemorativa de la colección Best Seller | Ediciones Conmemorativas, en tapa dura de Penguin Bolsillo. Consta de 288 páginas, en castellano, y su publicación editorial es 2027-03-04. No es una reimpresión básica, sino una edición conmemorativa identificada como tal en el título.",
+      "texto": "Penguin Bolsillo recupera la novela de raíz autobiográfica de Rosa Chacel dentro de Best Seller | Ediciones Conmemorativas. El volumen de 288 páginas, encuadernado en tapa dura, reúne la ficción en la que la autora transforma sus recuerdos infantiles en materia literaria.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion",
         "editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 288 páginas aguantan mejor la relectura y el regalo de una edición conmemorativa. En Kindle se lleva entero en el móvil para lectura en cualquier sitio.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Teresa (Narrativa), de Rosa Chacel, comparte autora y sello de narrativa literaria. Barrio de Maravillas se centra en la infancia en un caserón y su barrio madrileño, mientras Teresa aborda otra figura y periodo.",
+      "texto": "David Copperfield (edición especial en tapa dura) (Ediciones Conmemorativas) comparte con la novela de Rosa Chacel la incorporación de elementos autobiográficos a la ficción. En el caso de Rosa Chacel, la reconstrucción de la experiencia personal concede especial protagonismo al barrio madrileño y a la amistad infantil.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788426434579"
+        "isbn-9788491058250"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbb36c3b297cd1ae",
-  "origen": "meta-web"
+  "fuente_hash": "e2baa193a0f7de65",
+  "origen": "chatgpt-web"
 }

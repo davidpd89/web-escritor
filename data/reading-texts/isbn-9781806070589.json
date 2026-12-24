@@ -4,35 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aprender a decir la hora es el objetivo de Aprendo a decir la hora (Libros pizarra para practicar), de Jessica Greenwell. Pertenece a una colección infantil centrada en la práctica de habilidades, por lo que su contenido se orienta al aprendizaje del reloj y la expresión de las horas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Aprendo a decir la hora (Libros pizarra para practicar) tiene 24 páginas y se presenta en tapa blanda. Ediciones Usborne publica esta edición en castellano, con fecha del 17 de junio de 2026. El volumen forma parte de Libros pizarra para practicar, una colección cuyo nombre identifica su orientación hacia las actividades prácticas.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Aprendo a dibujar (Biblioteca creativa), de Equipo Susaeta, comparte con Aprendo a decir la hora (Libros pizarra para practicar) el planteamiento de aprendizaje infantil mediante la práctica. La diferencia está en la habilidad trabajada: Jessica Greenwell se centra en aprender a expresar la hora, mientras que Equipo Susaeta aborda el dibujo dentro de Biblioteca creativa.",
+      "texto": "Aprendo a decir la hora (Libros pizarra para practicar), de Jessica Greenwell, se dirige al aprendizaje infantil de las horas mediante práctica tipo pizarra. Son 24 páginas en castellano, publicadas por Ediciones Usborne el 17 de junio de 2026.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "24 páginas en tapa blanda forman Aprendo a decir la hora (Libros pizarra para practicar) en Ediciones Usborne. Solo figura ese formato, en castellano, con ISBN 9781806070589 y publicación del 17 de junio de 2026.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a ¡Viva el verano! (Visto a mis amigas), aquí el eje es decir la hora y practicar en formato pizarra. Aprendo a dibujar (Biblioteca creativa) comparte el aprendizaje práctico, pero aplicado al dibujo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9781806070411",
         "isbn-9791370342296"
       ]
     }
@@ -40,5 +44,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "de5f173d0df7a122",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

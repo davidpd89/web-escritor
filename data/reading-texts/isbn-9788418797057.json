@@ -1,43 +1,41 @@
 {
   "id": "isbn-9788418797057",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título identifica Harry Potter y las reliquias de la muerte - Gryffindor como el n.º 7 de Harry Potter, en su edición del 20º aniversario. Esta obra de J.K. Rowling pertenece a la fantasía juvenil y forma parte de una serie de aventuras, por lo que su identificación numérica permite situarla respecto a las entregas anteriores.",
+      "texto": "El 7 del título sitúa Harry Potter y las reliquias de la muerte - Gryffindor, de J.K. Rowling, al final de Harry Potter. Sus 736 páginas piden seguir la serie en orden antes de llegar a este volumen Gryffindor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 736 páginas de Harry Potter y las reliquias de la muerte - Gryffindor se presentan en tapa dura. Salamandra publica esta versión en castellano dentro de la edición del 20º aniversario de Harry Potter, con la identificación Gryffindor incorporada al título.",
+      "texto": "Gryffindor da nombre a esta tapa dura de Salamandra, fechada el 2022-11-24. Sus 736 páginas corresponden a la edición del 20º aniversario señalada en el título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
+        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la Orden del Fénix – Gryffindor (Harry Potter [edición del 20º aniversario] 5) comparte con Harry Potter y las reliquias de la muerte - Gryffindor la presentación Gryffindor y la edición conmemorativa del 20º aniversario. El título identifica la primera como la entrega 5 y la segunda como la 7, una diferencia relevante para seguir la secuencia de Harry Potter.",
+      "texto": "Harry Potter y el misterio del príncipe (Harry Potter 6) precede en numeración a Harry Potter y las reliquias de la muerte - Gryffindor (Harry Potter (edición del 20º aniversario) 7). La diferencia visible está en la presentación Gryffindor y del 20º aniversario frente al título numerado sin esa marca.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788418174605"
+        "isbn-9788498386363"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5bda406a846ca63",
-  "origen": "copilot-web"
+  "fuente_hash": "ead0e84493388548",
+  "origen": "meta-web"
 }

@@ -4,58 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Herederos del cielo (Academia Bloodwing 3) Edición especial con cantos tintados es la tercera entrega de Academia Bloodwing. La historia continúa los conflictos de Medra y Florence después de un invierno de traiciones, por lo que parte de relaciones y acontecimientos desarrollados anteriormente.",
+      "texto": "Herederos del cielo (Academia Bloodwing 3) Edición especial con cantos tintados lleva en su título el n.º 3 de Academia Bloodwing. La historia de Briar Boleyn continúa los conflictos de Medra y sus compañeros, por lo que su lectura se vincula a los acontecimientos anteriores de la academia y al despertar de nuevos dragones.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El despertar de un dragón corrompido desencadena una lucha por el poder entre los altasangres. Briar Boleyn combina este conflicto con el vínculo sobrenatural de Florence y las dudas de Medra sobre sus aliados, dentro de una historia de fantasía y romance ambientada en Bloodwing Academy.",
+      "texto": "Un segundo dragón despierta con el corazón corrompido y su poder queda en manos de dos altasangres. Herederos del cielo (Academia Bloodwing 3) Edición especial con cantos tintados combina ese conflicto de fantasía con la desconfianza de Medra, el vínculo entre Florence y un dragón y las consecuencias de las traiciones sufridas en Bloodwing Academy.",
       "evidencias": [
-        "autores",
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados distinguen Herederos del cielo (Academia Bloodwing 3) Edición especial con cantos tintados como presentación especial de Editorial Planeta. Su publicación está fechada el 2027-02-10 y corresponde a una edición en castellano identificada con el ISBN 9788408332152.",
+      "texto": "Los cantos tintados identifican la edición especial de Herederos del cielo (Academia Bloodwing 3) Edición especial con cantos tintados. Editorial Planeta publica este volumen en castellano, con tapa dura y 624 páginas, con fecha editorial del 10 de febrero de 2027.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
+        "edicion",
         "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El volumen de 624 páginas de Herederos del cielo (Academia Bloodwing 3) Edición especial con cantos tintados tiene encuadernación en tapa dura. Editorial Planeta ofrece esta presentación como formato disponible para la obra de Briar Boleyn.",
-      "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ever and after 2. La boda oscura: Edición con cantos tintados comparte con Herederos del cielo (Academia Bloodwing 3) Edición especial con cantos tintados la relación entre vínculos afectivos y amenazas sobrenaturales. Stella Tack plantea un conflicto nacido del beso del amor verdadero, mientras que Briar Boleyn desarrolla las consecuencias de la conexión entre Florence y el dragón que la salvó.",
+      "texto": "Lazos de fuego (Academia Bloodwing 2) Edición especial con cantos tintados comparte con Herederos del cielo (Academia Bloodwing 3) Edición especial con cantos tintados la Academia Bloodwing y el peligro asociado al poder de los dragones. La diferencia está en el conflicto: el primero plantea las consecuencias de un legado, mientras el segundo desarrolla el despertar de otro dragón y los vínculos de Medra y Florence.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410399426"
+        "isbn-9788408327271"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "2410b0fbb8dc53d0",
   "origen": "copilot-web"

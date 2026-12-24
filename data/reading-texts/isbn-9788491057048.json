@@ -4,36 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que prefieran una obra contenida de Fiódor M. Dostoievski, de 224 páginas, frente a sus novelas más extensas. Quienes busquen un desarrollo monumental de larga duración pueden percibirlo más acotado.",
+      "texto": "El jugador permite acercarse a la narrativa clásica de Fiódor M. Dostoievski mediante una novela de extensión contenida. Sus 224 páginas ofrecen una primera toma de contacto con la producción literaria del autor sin comenzar por sus obras más extensas.",
       "evidencias": [
+        "titulo",
         "autores",
+        "genero_amazon",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en formato de bolsillo hace que sus 224 páginas resulten ligeras para leer en el transporte o en una tarde. Kindle permite consultar el texto en el móvil o lector digital sin ocupar sitio físico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "En comparación con El doble, comparte autoría y brevedad relativa frente a los tomos largos, pero aborda un conflicto distinto. Frente a El idiota: Ediciones icónicas, mantiene la firma de Fiódor M. Dostoievski con una extensión mucho menor.",
+      "texto": "El jugador comparte con Estuche Dostoievski (contiene: Crimen y castigo | Memorias del subsuelo | El idiota): Ediciones icónicas el interés por la narrativa clásica del mismo escritor. La diferencia está en el alcance de la lectura: El jugador constituye una novela independiente, mientras que el estuche reúne tres obras distintas.",
       "evidencias": [
+        "titulo",
         "autores",
+        "genero_amazon",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491058571",
-        "isbn-9788491058175"
+        "isbn-9788491057314",
+        "isbn-9788491058175",
+        "isbn-9788491058182"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ca644d0ca6c6a05",
-  "origen": "gemini-web"
+  "fuente_hash": "3950a4d784cea8a5",
+  "origen": "chatgpt-web"
 }

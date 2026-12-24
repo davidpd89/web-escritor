@@ -4,47 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Código de comercio y Leyes Mercantiles de S.L. Editorial Colex está destinado a adultos que necesitan estudiar o consultar legislación mercantil. Su alcance comprende el Código de comercio y otras leyes mercantiles, con herramientas para relacionar disposiciones y localizar materias jurídicas.",
+      "texto": "Editorial Colex S.L. compila en este tomo la normativa mercantil básica para quienes manejan tráfico empresarial y sociedades en español. La edición de Colex, fechada en 2025, concentra textos de referencia en un único volumen.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El Código de comercio se presenta junto con leyes mercantiles y legislación complementaria. Las concordancias relacionan disposiciones, las modificaciones resaltadas permiten identificar cambios y los índices analíticos facilitan la localización de materias. La recopilación combina así varios textos legales con instrumentos de consulta.",
+      "texto": "Índices analíticos, concordancias y modificaciones resaltadas ordenan las 966 páginas de este compendio mercantil. Facilita localizar leyes complementarias y contrastar remisiones internas durante la revisión jurídica.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 966 páginas, el Código de comercio y Leyes Mercantiles se publica en tapa blanda bajo el sello Colex. La edición en castellano lleva fecha de enero de 2025 y el ISBN 9791370115876. Su extensión corresponde a un volumen que reúne legislación mercantil y materiales complementarios.",
+      "texto": "Tapa blanda identifica la única edición disponible bajo el ISBN 9791370115876, con 966 páginas en castellano publicadas por Colex. Es el volumen más extenso de la serie legal reunida en este lote.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
+        "isbn13",
+        "numero_paginas",
         "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estatuto de los Trabajadores y Ley de la Jurisdicción Social: Contiene concordancias, modificaciones resaltadas e índices analíticos (texto legal basico) comparte el sistema de concordancias, cambios destacados e índices. La diferencia principal es normativa: Código de comercio y Leyes Mercantiles reúne legislación mercantil, mientras que el título afín se centra en el Estatuto de los Trabajadores y la jurisdicción social.",
+      "texto": "Con Constitución Española y Ley Orgánica del Tribunal Constitucional: Contiene concordancias, modificaciones resaltadas e índices analíticos (texto legal basico), de Editorial Colex S.L. mantiene el mismo aparato de índices y concordancias, pero se centra en el marco constitucional frente al mercantil. Frente a Estatuto de los Trabajadores y Ley de la Jurisdicción Social: Contiene concordancias, modificaciones resaltadas e índices analíticos (texto legal basico), de Editorial Colex S.L., cambia la regulación laboral y procesal social por las leyes mercantiles.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9791370115425",
         "isbn-9791370115548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f25c3254d30b191f",
-  "origen": "copilot-web"
+  "fuente_hash": "bdac57160dfd5f09",
+  "origen": "gemini-web"
 }

@@ -4,38 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Stephen King que buscan una novela larga de misterio y terror en castellano. Sus 608 páginas piden una lectura con tiempo, no una historia breve para un rato. Quien no disfrute del suspense prolongado ni del terror puede encontrarla demasiado extensa.",
+      "texto": "Quien busca una lectura extensa de suspense sobrenatural tiene en No tengas miedo (Best Seller | Ficción) una novela de 608 páginas. Stephen King combina en este título los ámbitos narrativos del misterio y el terror.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 608 páginas se leen bien en casa, aunque el volumen pesa en el bolso. En Kindle se lleva entero en el móvil y resulta más cómodo para una novela tan larga. Quien la lea en trayectos o de noche agradecerá la versión digital.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cadena perpetua (Best Seller | Ficción), de Stephen King, comparte autor y colección, pero su historia se aparta del terror hacia otro tipo de tensión. Casa Negra (El Talismán 2) (Éxitos), de Stephen King, Peter Straub, también pertenece a su universo de misterio, aunque es una obra escrita a cuatro manos y segunda parte de una saga.",
+      "texto": "El suspense permite relacionar No tengas miedo (Best Seller | Ficción) con Misery (edición especial con cantos pintados) (Campaña | Edición con cantos tintados). En Misery destaca la dependencia entre sus personajes, mientras No tengas miedo se inscribe en el misterio de carácter sobrenatural.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "titulo",
+        "afines_catalogo",
+        "genero_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466380997",
-        "isbn-9788401040290"
+        "isbn-9788466395540"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "087c7478d97b19d1",
-  "origen": "meta-web"
+  "fuente_hash": "492baa6e8ecb00b7",
+  "origen": "chatgpt-web"
 }

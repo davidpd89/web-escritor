@@ -1,20 +1,20 @@
 {
   "slug": "arthur-c-clarke",
   "identificado": true,
-  "intro": "Arthur C. Clarke fue un escritor británico de ciencia ficción y divulgación científica. Sus novelas abordan la exploración del universo, la inteligencia artificial, el encuentro con civilizaciones extraterrestres y el futuro de la especie humana. Junto con Isaac Asimov y Robert A. Heinlein, formó parte de la generación que consolidó la ciencia ficción moderna. Entre sus obras destacan 2001: Una odisea espacial, Cita con Rama y El fin de la infancia.",
-  "biografia": "Arthur Charles Clarke nació el 16 de diciembre de 1917 en Minehead, Inglaterra. Durante su infancia desarrolló una afición por la astronomía y la literatura de ciencia ficción. Sirvió como especialista en radar de la Real Fuerza Aérea británica durante la Segunda Guerra Mundial. En 1948 terminó sus estudios de Física y Matemáticas en el King's College de Londres. Presidió también la Sociedad Interplanetaria Británica.\n\nEn 1945 propuso un sistema de comunicaciones mediante satélites geoestacionarios. Compaginó la escritura de novelas con la publicación de ensayos sobre astronáutica y tecnología. En 1956 se trasladó a Sri Lanka, donde practicó el submarinismo. En 1961 recibió el Premio Kalinga de la Unesco por su actividad divulgativa. Colaboró con Stanley Kubrick en el guion de 2001: Una odisea espacial, estrenada en 1968.\n\nObtuvo los premios Hugo y Nébula por Cita con Rama y por su novela de 1979 sobre la construcción de un ascensor espacial. En 1985 recibió la distinción de Gran Maestro de la asociación estadounidense de escritores de ciencia ficción y fantasía. Durante los años ochenta presentó programas televisivos dedicados a fenómenos científicos y misterios naturales. Falleció el 19 de marzo de 2008 en Colombo, Sri Lanka.",
+  "intro": "Arthur C. Clarke (1917-2008) fue un escritor, divulgador científico y futurista británico, uno de los principales representantes de la ciencia ficción del siglo XX junto a Isaac Asimov y Robert A. Heinlein. Sus novelas exploran el contacto con civilizaciones extraterrestres, la evolución humana y las posibilidades de la tecnología. Es conocido por 2001: Una odisea espacial, Cita con Rama y El fin de la infancia, obras que combinan conocimientos científicos con especulación filosófica.",
+  "biografia": "Arthur Charles Clarke nació el 16 de diciembre de 1917 en Minehead, Inglaterra. La astronomía despertó su interés durante la infancia. Trabajó en el servicio de radares de la aviación militar británica durante la Segunda Guerra Mundial. En 1945 planteó el uso de satélites geoestacionarios para las telecomunicaciones. Tres años después terminó sus estudios de física y matemáticas en Londres.\n\nComenzó su carrera literaria con relatos de ciencia ficción y novelas sobre viajes espaciales. En 1953 publicó El fin de la infancia, donde abordó la evolución de la humanidad mediante el contacto extraterrestre. Se trasladó a Sri Lanka en 1956 y compaginó la escritura con la exploración submarina. Recibió el Premio Kalinga de la Unesco en 1961 por su labor de divulgación científica.\n\nTrabajó con el director Stanley Kubrick en la creación de 2001: Una odisea espacial, cuya película y novela aparecieron en 1968. Ganó los premios Hugo y Nebula con Cita con Rama. Escribió tres continuaciones de esta novela junto a Gentry Lee y desarrolló otros proyectos literarios con Stephen Baxter y Frederik Pohl. Falleció en Colombo el 19 de marzo de 2008.",
   "por_donde_empezar": [
     {
       "titulo": "Cita con Rama",
-      "motivo": "Primera novela del ciclo de Rama y ganadora de los premios Hugo y Nébula. Introduce el tratamiento del contacto extraterrestre característico de Clarke mediante la exploración de una nave de origen desconocido."
+      "motivo": "Una expedición científica investiga una gigantesca nave de origen desconocido. Ganadora de los premios Hugo y Nebula, permite conocer la ciencia ficción de Clarke sin necesidad de continuar con las secuelas."
     },
     {
       "titulo": "El fin de la infancia",
-      "motivo": "Novela independiente que aborda el futuro evolutivo de la humanidad y su relación con una civilización extraterrestre. Permite conocer la vertiente filosófica del autor sin iniciar una saga."
+      "motivo": "Novela independiente sobre la llegada de una civilización extraterrestre y sus consecuencias para la humanidad. Introduce las inquietudes filosóficas y evolutivas del autor."
     },
     {
       "titulo": "Una odisea espacial: La saga completa",
-      "motivo": "Reúne las cuatro novelas del ciclo de las odiseas espaciales, desde el descubrimiento del monolito hasta las consecuencias del contacto extraterrestre para las generaciones futuras."
+      "motivo": "Reúne las cuatro novelas del ciclo iniciado con 2001: Una odisea espacial, desarrollada en paralelo a la película de Stanley Kubrick. Permite recorrer toda la saga en orden de publicación."
     }
   ],
   "obras": [
@@ -33,10 +33,11 @@
     {
       "titulo": "Islas en el cielo",
       "anio": 1952,
-      "titulo_original": "Islands in the Sky"
+      "titulo_original": "Islands in the Sky",
+      "saga": "Trilogía del espacio"
     },
     {
-      "titulo": "Contra la caída de la noche",
+      "titulo": "A la caída de la noche",
       "anio": 1953,
       "titulo_original": "Against the Fall of Night"
     },
@@ -51,10 +52,9 @@
       "titulo_original": "Expedition to Earth"
     },
     {
-      "titulo": "Claro de tierra",
+      "titulo": "Luz de Tierra",
       "anio": 1955,
-      "titulo_original": "Earthlight",
-      "saga": "Trilogía del espacio"
+      "titulo_original": "Earthlight"
     },
     {
       "titulo": "La ciudad y las estrellas",
@@ -77,9 +77,23 @@
       "titulo_original": "A Fall of Moondust"
     },
     {
-      "titulo": "Relatos de diez mundos",
+      "titulo": "Perfiles del futuro",
       "anio": 1962,
-      "titulo_original": "Tales of Ten Worlds"
+      "titulo_original": "Profiles of the Future"
+    },
+    {
+      "titulo": "Glide Path",
+      "anio": 1963
+    },
+    {
+      "titulo": "La isla de los delfines",
+      "anio": 1963,
+      "titulo_original": "Dolphin Island"
+    },
+    {
+      "titulo": "Los nueve mil millones de nombres de Dios",
+      "anio": 1967,
+      "titulo_original": "The Nine Billion Names of God"
     },
     {
       "titulo": "2001: Una odisea espacial",
@@ -126,11 +140,6 @@
       "saga": "Rama"
     },
     {
-      "titulo": "El espectro del Titanic",
-      "anio": 1990,
-      "titulo_original": "The Ghost from the Grand Banks"
-    },
-    {
       "titulo": "El jardín de Rama",
       "anio": 1991,
       "titulo_original": "The Garden of Rama",
@@ -154,11 +163,6 @@
       "saga": "Odisea espacial"
     },
     {
-      "titulo": "Luz de otros días",
-      "anio": 2000,
-      "titulo_original": "The Light of Other Days"
-    },
-    {
       "titulo": "El ojo del tiempo",
       "anio": 2003,
       "titulo_original": "Time's Eye",
@@ -174,14 +178,17 @@
       "titulo": "Firstborn",
       "anio": 2007,
       "saga": "Una odisea en el tiempo"
-    },
-    {
-      "titulo": "El último teorema",
-      "anio": 2008,
-      "titulo_original": "The Last Theorem"
     }
   ],
   "sagas": [
+    {
+      "nombre": "Trilogía del espacio",
+      "libros": [
+        "Preludio al espacio",
+        "Las arenas de Marte",
+        "Islas en el cielo"
+      ]
+    },
     {
       "nombre": "Odisea espacial",
       "libros": [
@@ -209,55 +216,64 @@
       ]
     }
   ],
-  "parecidos": [],
+  "parecidos": [
+    {
+      "nombre": "Eduardo Vaquerizo",
+      "motivo": "Comparte la especulación sobre el desarrollo tecnológico, las sociedades futuras y las consecuencias de los avances científicos sobre la civilización."
+    },
+    {
+      "nombre": "Hugh Howey",
+      "motivo": "Explora sociedades transformadas por la tecnología, los límites del conocimiento humano y la investigación de entornos cuyo funcionamiento permanece oculto."
+    },
+    {
+      "nombre": "Nnedi Okorafor",
+      "motivo": "Coincide en el interés por el contacto extraterrestre, las formas alternativas de inteligencia y las transformaciones que estos encuentros provocan en la humanidad."
+    }
+  ],
   "faq": [
     {
-      "pregunta": "¿En qué orden se leen los libros de Odisea espacial?",
-      "respuesta": "El orden es 2001: Una odisea espacial (1968), 2010: Odisea dos (1982), 2061: Odisea tres (1987) y 3001: Odisea final (1997). Las cuatro novelas están disponibles en un volumen titulado Una odisea espacial: La saga completa."
+      "pregunta": "¿En qué orden hay que leer los libros de Odisea espacial de Arthur C. Clarke?",
+      "respuesta": "El orden de publicación es 2001: Una odisea espacial (1968), 2010: Odisea dos (1982), 2061: Odisea tres (1987) y 3001: Odisea final (1997). Los cuatro están disponibles en castellano en un volumen recopilatorio."
     },
     {
-      "pregunta": "¿Cuál es el orden de lectura de la saga Rama?",
-      "respuesta": "La serie comienza con Cita con Rama (1973), seguida de Rama II (1989), El jardín de Rama (1991) y Rama revelada (1993). Clarke escribió las tres continuaciones en colaboración con Gentry Lee."
+      "pregunta": "¿En qué orden se lee la saga Rama de Arthur C. Clarke?",
+      "respuesta": "La serie consta de Cita con Rama, Rama II, El jardín de Rama y Rama revelada. Las tres últimas novelas fueron escritas en colaboración con Gentry Lee."
     },
     {
-      "pregunta": "¿Qué fue primero, el libro o la película de 2001: Una odisea espacial?",
-      "respuesta": "La película se estrenó antes de que se publicara la novela, aunque ambas aparecieron en 1968. Clarke y Stanley Kubrick desarrollaron simultáneamente el proyecto cinematográfico y literario, tomando como punto de partida varios relatos del escritor, entre ellos El centinela."
+      "pregunta": "¿Qué libros de Arthur C. Clarke se han adaptado al cine?",
+      "respuesta": "2001: Una odisea espacial se desarrolló simultáneamente como novela y película bajo la dirección cinematográfica de Stanley Kubrick. Su continuación, 2010: Odisea dos, fue llevada al cine por Peter Hyams en 1984."
     },
     {
-      "pregunta": "¿Qué libros incluye Trilogía del espacio de Arthur C. Clarke?",
-      "respuesta": "El volumen reúne Islas en el cielo, Las arenas de Marte y Claro de tierra. Son tres novelas independientes de su primera etapa literaria, no una saga con una trama continuada."
-    },
-    {
-      "pregunta": "¿Qué relación tiene Arthur C. Clarke con los satélites de comunicaciones?",
-      "respuesta": "En 1945 propuso utilizar satélites situados en órbita geoestacionaria para transmitir comunicaciones a grandes distancias. La órbita geoestacionaria también recibe el nombre de órbita de Clarke en reconocimiento a esta contribución."
+      "pregunta": "¿Qué aportó Arthur C. Clarke a la ciencia?",
+      "respuesta": "En 1945 propuso utilizar satélites situados en órbita geoestacionaria como repetidores de comunicaciones. En reconocimiento a esta contribución, dicha órbita también recibe el nombre de órbita de Clarke."
     }
   ],
   "fuentes": [
     {
-      "titulo": "Wikipedia en español - Arthur C. Clarke",
+      "titulo": "The Arthur C. Clarke Foundation - Biography",
+      "url": "https://clarkefoundation.org/arthur-c-clarke-biography/"
+    },
+    {
+      "titulo": "King's College London - Sir Arthur C. Clarke",
+      "url": "https://www.kcl.ac.uk/people/arthur-c-clarke"
+    },
+    {
+      "titulo": "Wikipedia - Arthur C. Clarke",
       "url": "https://es.wikipedia.org/wiki/Arthur_C._Clarke"
     },
     {
-      "titulo": "Wikipedia en inglés - Arthur C. Clarke",
-      "url": "https://en.wikipedia.org/wiki/Arthur_C._Clarke"
-    },
-    {
-      "titulo": "Arthur C. Clarke bibliography",
+      "titulo": "Wikipedia - Arthur C. Clarke bibliography",
       "url": "https://en.wikipedia.org/wiki/Arthur_C._Clarke_bibliography"
     },
     {
-      "titulo": "The Nebula Awards - Arthur C. Clarke",
-      "url": "https://nebulas.sfwa.org/grand-masters/arthur-c-clarke/"
+      "titulo": "Macmillan - Arthur C. Clarke",
+      "url": "https://us.macmillan.com/author/arthurcclarke/"
     },
     {
-      "titulo": "Penguin Random House - Star of the Guardians Series",
-      "url": "https://www.penguinrandomhouse.com/series/SOG/star-of-the-guardians/"
-    },
-    {
-      "titulo": "Alister Mairon - Bibliografía oficial",
-      "url": "https://alisterbooks.carrd.co/"
+      "titulo": "Penguin Random House - Arthur C. Clarke",
+      "url": "https://www.penguinrandomhouse.com/authors/5058/arthur-c-clarke/"
     }
   ],
-  "fecha_revision": "2026-12-13",
+  "fecha_revision": "2026-12-22",
   "origen": "chatgpt-web-instant"
 }

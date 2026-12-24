@@ -4,41 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Terror y Relatos clásicos de H. P. Lovecraft en castellano, con Los mitos de Cthulhu (Panorama) reunido en un solo volumen. No encaja con quien evita el terror cósmico o prefiere novela larga en lugar de relatos breves.",
+      "texto": "Los aficionados al terror clásico que buscan una lectura extensa de H. P. Lovecraft tienen en Los mitos de Cthulhu (Panorama) un volumen de 576 páginas. Editorial Alma lo incorpora a su catálogo de clásicos del género.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 576 páginas aguantan mejor la relectura y el regalo, según la edición Tapa dura · Editorial Alma de Editorial Alma. Es el único formato listado, pensado para conservar el conjunto.",
-      "evidencias": [
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cuentos de H. P. Lovecraft (Austral Cuentos), coincide en Terror y en autor, pero Los mitos de Cthulhu (Panorama) se presenta como panorama en 576 páginas. Respecto a Cuentos de Terror / Horror Stories, comparte el foco en relatos con otra selección y otra edición.",
+      "texto": "Cuentos de Terror / Horror Stories reúne cuentos y novelas breves de terror sobrenatural, mientras que Los mitos de Cthulhu (Panorama) se presenta bajo la denominación de los mitos. Ambos volúmenes pertenecen a la narrativa de terror de H. P. Lovecraft.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445020616",
         "isbn-9786073878524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "883308814864b73d",
-  "origen": "meta-web"
+  "fuente_hash": "88a2e99f63718a26",
+  "origen": "chatgpt-web"
 }

@@ -4,38 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Todo pasa en Derry (contiene: It | Un saco de huesos | El cazador de sueños | Insomnia | 22/11/63) (Best Seller | Ficción), de Stephen King, encaja con quien quiere cinco novelas largas de terror y fantasía del mismo autor en un solo lote. Reúne títulos vinculados a Derry y exige tiempo de lectura. No encaja con quien busca una novela breve autoconclusiva ni con quien evita el terror.",
+      "texto": "El terror sobrenatural de Stephen King reúne aquí a quienes buscan varias de sus obras relacionadas con Derry. El estuche contiene It, Un saco de huesos, El cazador de sueños, Insomnia y 22/11/63, con presencia del terror y la fantasía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Estuche Todo pasa en Derry (contiene: It | Un saco de huesos | El cazador de sueños | Insomnia | 22/11/63) (Best Seller | Ficción) está en Tapa blanda y Kindle. La Tapa blanda permite tener los cinco libros en papel juntos en la estantería y alternar lectura. El Kindle permite llevar los cinco títulos en el móvil y buscar pasajes sin cargar peso.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Casa Negra (El Talismán 2) (Éxitos) y con El Talismán: 1 (Éxitos), ambos de Stephen King, Peter Straub. Comparten autoría de Stephen King y la inclusión en terror y fantasía, mientras el estuche reúne cinco títulos distintos de Stephen King. Casa Negra y El Talismán son entregas de una misma saga en colaboración, frente al formato antológico de Derry.",
+      "texto": "Otros mundos (El Talismán 3) comparte con el estuche Todo pasa en Derry la presencia de elementos fantásticos. La diferencia está en la organización narrativa: Otros mundos recupera la historia de Jack Sawyer y los Territorios, mientras el estuche agrupa distintas obras alrededor de Derry.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788401040290",
-        "isbn-9788401034541"
+        "isbn-9788401034541",
+        "isbn-9788401039560"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe0a0b52d801e47b",
-  "origen": "meta-web"
+  "fuente_hash": "0a49c19f741a908d",
+  "origen": "chatgpt-web"
 }

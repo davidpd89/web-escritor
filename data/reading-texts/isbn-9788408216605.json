@@ -1,46 +1,36 @@
 {
   "id": "isbn-9788408216605",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antología poética (Contemporánea), de Federico García Lorca, reúne una selección de su producción poética en lugar de centrarse en un único poemario. Su clasificación combina poesía e historia, y el carácter de antología anunciado en el título permite identificarla como una recopilación de textos del autor.",
+      "texto": "Quienes buscan una selección de la poesía del siglo XX de Federico García Lorca encuentran en Antología poética (Contemporánea) una aproximación antológica a su producción. El volumen de Editorial Planeta reúne 432 páginas de lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Antología poética (Contemporánea) tiene 432 páginas y se presenta en tapa blanda. Editorial Planeta publicó esta edición en castellano en octubre de 2019. La denominación Contemporánea identifica el volumen, cuya extensión corresponde a una antología de la poesía de Federico García Lorca.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "genero_amazon",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "autores"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lorca, puño y letra: Antología poética con dibujos y páginas manuscritas del autor comparte con Antología poética (Contemporánea) el formato de selección poética de Federico García Lorca. La diferencia está en los materiales anunciados: Lorca, puño y letra incorpora dibujos y páginas manuscritas, mientras que Antología poética (Contemporánea) se identifica como una antología de 432 páginas publicada por Editorial Planeta.",
+      "texto": "Poesía completa - Federico García Lorca comparte el interés por la producción poética del autor, pero plantea una recopilación integral en lugar de una selección antológica. Federico García Lorca para niños y jóvenes: 3 (Biblioteca Alba y Mayo, Poesía) ofrece un acercamiento destinado expresamente al público infantil y juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798147437902"
+        "isbn-9788479607135",
+        "isbn-9789500354059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "adbca50e8b94df0d",
-  "origen": "copilot-web"
+  "fuente_hash": "fbd276a14b6517c3",
+  "origen": "chatgpt-web"
 }

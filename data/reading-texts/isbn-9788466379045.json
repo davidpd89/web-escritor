@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Balzac ocupa en solitario las 512 páginas que Stefan Zweig le dedica en Contemporánea | Narrativa. Penguin Bolsillo fecha la edición el 28 de mayo de 2026, con una extensión que pide detenerse en esa figura durante una lectura larga. No es un esbozo breve ni un retrato compartido con otros nombres.",
+      "texto": "Con 512 páginas, este estudio biográfico de Stefan Zweig encaja con lectores dispuestos a sostener un recorrido extenso sobre la figura del novelista. El sello Penguin Bolsillo lo sitúa en un formato compacto de catálogo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
+        "numero_paginas",
         "editorial",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kindle acompaña a la tapa blanda de Penguin Bolsillo en este caso. El impreso suma 512 páginas en libro de bolsillo y no hay audiolibro entre los formatos disponibles.",
+      "texto": "Kindle y Tapa blanda conviven en la ficha de Balzac (Contemporánea | Narrativa), con 512 páginas en la edición impresa. Penguin Bolsillo publica el volumen en castellano desde el 28 de mayo de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tres maestros: Balzac, Dickens, Dostoievski: 101 comparte a Balzac, pero lo coloca junto a Dickens y Dostoievski. Freud: Esbozo del alma: 14 (seriecero) cambia de figura y se anuncia como esbozo, frente a las 512 páginas de este Balzac.",
+      "texto": "El mundo de ayer (Contemporánea | Narrativa) comparte colección y autor con este libro, aunque centra el foco en la memoria propia de Stefan Zweig. Magallanes, en cambio, desplaza la atención hacia una figura histórica distinta dentro del mismo catálogo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788496136847",
-        "isbn-9791399083750"
+        "isbn-9788466378970",
+        "isbn-9788495359490",
+        "isbn-9788494966859"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "594eb1e1885b2b4f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

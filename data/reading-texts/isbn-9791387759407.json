@@ -4,29 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los mamíferos de la cuenca del Segura delimitan el interés de este atlas de Tundra, firmado por Varios autores. Sirve a quien busca una obra de referencia acotada a esa cuenca y a ese grupo animal.",
+      "texto": "La cuenca del Segura delimita el territorio de Atlas de los mamíferos de la cuenca del Segura, una obra de guías y referencia centrada en mamíferos. Varios autores firman el atlas y Tundra lo incluye editorialmente en ciencia, con publicación el 2026-09-18. Su utilidad está en consultar los mamíferos de esa cuenca concreta, no en seguir una historia con protagonistas.",
       "evidencias": [
         "titulo",
+        "categorias",
         "autores",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tundra publica Atlas de los mamíferos de la cuenca del Segura en tapa blanda, con 574 páginas en castellano y fecha editorial del 18 de septiembre de 2026. Varios autores firman este atlas acotado a los mamíferos de la cuenca del Segura, sin otra encuadernación entre los formatos disponibles.",
+      "texto": "574 páginas en tapa blanda dan cuerpo a Atlas de los mamíferos de la cuenca del Segura en la edición de Tundra en castellano. La fecha editorial es el 2026-09-18 y el único formato recogido es tapa blanda. Con esa extensión, es un atlas voluminoso de consulta, sin alternativa en tapa dura dentro de los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "edicion",
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Els torrents clàssics de la Serra de Tramuntana comparte el interés por un territorio concreto, pero se centra en torrents de la Serra de Tramuntana. Atlas de los mamíferos de la cuenca del Segura cambia el objeto a los mamíferos y el ámbito a la cuenca del Segura.",
+      "texto": "Els torrents clàssics de la Serra de Tramuntana comparte el interés por un territorio concreto, pero se centra en torrentes de la Serra de Tramuntana. Atlas de los mamíferos de la cuenca del Segura cambia el foco a los mamíferos de la cuenca del Segura.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8b96446fffe16e2",
+  "fuente_hash": "0c3e02f5bf7bd4ed",
   "origen": "meta-web"
 }

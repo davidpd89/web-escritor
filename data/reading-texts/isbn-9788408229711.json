@@ -4,50 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Osito Tito celebra la Navidad en un libro infantil de Benji Davies. Sus 10 páginas en libro de cartón apuntan a primeros lectores que aún manipulan el volumen.",
+      "texto": "Los pequeños lectores que buscan una lectura navideña protagonizada por Osito Tito encuentran aquí un volumen infantil de 10 páginas. Benji Davies firma este título publicado en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Cartón y 10 páginas hacen de Osito Tito. ¡Feliz Navidad! un libro para pasar hojas resistentes con niños pequeños. Timun Mas Infantil lo publica como libro de cartón, no como álbum de papel fino.",
+      "texto": "Osito Tito. ¡Feliz Navidad! permite compartir una lectura breve de temática navideña entre adultos y niños. Sus 10 páginas de cartón facilitan la participación del pequeño al pasar las hojas mientras el adulto lee el texto en castellano.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
         "titulo",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "10 páginas en tapa dura registran la única opción, pese a describirse como libro de cartón. Osito Tito. ¡Feliz Navidad! no consta en Kindle ni en audiolibro.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "edicion",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Osito Tito. ¡Vamos al zoo! lleva al mismo personaje al zoo, frente a la Navidad de este título. Osito Tito. Bomberos al rescate cambia la fiesta por los bomberos, manteniendo a Benji Davies.",
+      "texto": "Osito Tito. ¡Vamos al zoo! y Osito Tito. Un día en la granja comparten el personaje central de Benji Davies. La diferencia temática está en la Navidad de este volumen y los entornos animales anunciados en los otros títulos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408158080",
-        "isbn-9788408128342"
+        "isbn-9788408128366"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02117c6d20d93536",
-  "origen": "meta-web"
+  "fuente_hash": "642ef181c951da81",
+  "origen": "chatgpt-web"
 }

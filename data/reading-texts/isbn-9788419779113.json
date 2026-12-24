@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Matthew Henry y el estudio bíblico marcan el uso de esta Biblia de José María de Rus Martínez. Su interior a dos colores y Comfort Print apuntan a una lectura de consulta continuada, no a una edición breve de bolsillo.",
+      "texto": "Matthew Henry da nombre a esta Biblia de estudio Legado cristiano, con interior a dos colores y Comfort Print. José María de Rus Martínez figura como autor en la ficha de Clie, dentro de religión y espiritualidad. Su publicación editorial es 2026-10-13, en castellano.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Clie reúne 2240 páginas en tapa blanda para esta edición. El título menciona tapa dura, pero los formatos disponibles solo recoge tapa blanda, con interior a dos colores y Comfort Print.",
+      "texto": "2240 páginas reúne esta Biblia de estudio en tapa blanda de Clie, identificada con el isbn13 9788419779113. Su interior a dos colores y Comfort Print forman parte de la identificación de esta presentación concreta. Es el único formato citado entre los formatos disponibles y su fecha de publicación es 2026-10-13.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores (con Índice) Comfort Print, esta versión cambia la cubierta Leathersoft por la presentación indicada en su título. Ambas comparten Matthew Henry, interior a dos colores y Comfort Print; la afín añade índice en su denominación.",
+      "texto": "Biblia de estudio Matthew Henry Legado cristiano, Interior a dos colores, con Índice, Comfort Print comparte autor, interior a dos colores y Comfort Print con este volumen. La diferencia visible en el título es que aquella presentación añade con Índice, un elemento que no aparece en el título de esta.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788419779021"
+        "isbn-9788419779120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4c44ad56a0209ae",
+  "fuente_hash": "ff4e3d749a975066",
   "origen": "meta-web"
 }

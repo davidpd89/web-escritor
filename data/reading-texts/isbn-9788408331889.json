@@ -3,62 +3,46 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Esta entrega de Rebecca Yarros encaja con lectores de fantasía romántica que buscan dragones, conflictos militares y relaciones personales condicionadas por la guerra. Se aleja de quienes prefieren romances realistas o aventuras independientes, pues desarrolla un conflicto perteneciente a una serie.",
-      "evidencias": [
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "La novela combina fantasía militar y romance dentro de una misión diplomática en territorio desconocido. La búsqueda de aliados, las amenazas internas y la necesidad de proteger a sus seres queridos obligan a Violet Sorrengail a afrontar decisiones con consecuencias personales y colectivas.",
+      "texto": "La búsqueda de aliados fuera de Aretia sitúa la historia en la fantasía de aventuras con componentes bélicos. Las infiltraciones enemigas y la necesidad de proteger un secreto introducen conflictos de confianza y lealtad, junto al componente sentimental.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta edición especial limitada en castellano, con 896 páginas, cantos decorados y encuadernación en tapa blanda. El título la identifica como el n.º 3 de la Serie Empíreo y su presentación corresponde al formato de bolsillo.",
+      "texto": "Los cantos decorados y la encuadernación en tapa blanda distinguen esta versión limitada de Alas de Ónix, perteneciente a la Colección Especial de Booket. Su publicación está fechada el 10 de febrero de 2027 y reúne 896 páginas en formato de bolsillo, en castellano. El ISBN 9788408331889 identifica esta presentación frente a la edición coleccionista enriquecida y limitada de la misma novela.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "titulo",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda combina el formato de bolsillo con los cantos decorados de una presentación especial. Sus 896 páginas forman un volumen extenso, por lo que conviene distinguir entre el tamaño reducido de la edición y el grosor que supone reunir toda la novela en papel.",
-      "evidencias": [
-        "formatos_disponibles",
         "edicion",
-        "titulo",
-        "numero_paginas"
+        "formato_edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alas de Hierro. Edición especial limitada con cantos decorados: Empíreo, 2 (Colección Especial) comparte autora, serie y acabado ornamental, pero su título la sitúa en la entrega anterior. Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada corresponde a la misma entrega, con una presentación identificada como edición de coleccionista frente al formato de bolsillo.",
+      "texto": "Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada contiene la misma entrega de Rebecca Yarros en una presentación editorial diferente. Ambas corresponden al mismo conflicto narrativo, mientras que la versión de Booket se distingue por su formato de bolsillo y sus cantos decorados.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408326472",
         "isbn-9788408310129"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: título: «El título identifica» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "b08c60fd91e19830",
+  "fuente_hash": "b0d6047a3f31a739",
   "origen": "chatgpt-web"
 }

@@ -1,46 +1,50 @@
 {
   "id": "isbn-9788467729719",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sirenita encaja con público infantil que busca fantasía en una adaptación breve de Sara Torrico. Sus 48 páginas no responden a quien busque una novela larga o contenido para adultos.",
+      "texto": "Cuarenta y ocho páginas en castellano definen La sirenita, obra de Sara Torrico editada por Susaeta Ediciones el 19 de mayo de 2014. Responde a un público infantil que busca una historia de fantasía contenida dentro del catálogo de la editorial.",
       "evidencias": [
+        "numero_paginas",
+        "idioma",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La sirenita se ofrece en tapa dura, con edición de Susaeta Ediciones en castellano. Sus 48 páginas forman un cuento breve, fácil de abrir en lectura compartida y de conservar como regalo. La cubierta rígida protege mejor un libro infantil pensado para volver a él varias veces.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Cuarenta y ocho páginas en tapa dura componen la edición de Susaeta Ediciones para La sirenita, publicada en castellano en 2014. Todo el recorrido catalogado se concentra en esa encuadernación rígida.",
+      "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "titulo",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La bella durmiente comparte Adaptación de Sara Torrico y un planteamiento de fantasía para público infantil. Cambia la protagonista que anuncia el título, La sirenita frente a La bella durmiente, así que la elección depende del cuento que se busque. Este volumen tiene 48 páginas, una extensión breve para una o pocas sesiones.",
+      "texto": "Las princesas bailarinas, de Sara Torrico: Las princesas bailarinas, de Sara Torrico comparte con La sirenita la firma de Sara Torrico y el mismo cierre editorial de Susaeta Ediciones, con un reparto y un escenario distintos. En contraste con El Principito, de Sara Torrico: El Principito, de Sara Torrico, el título mantiene la misma procedencia pero se apoya en otro referente narrativo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788467729658"
+        "isbn-9788467739879",
+        "isbn-9788467729726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c846c2d6617e1d28",
-  "origen": "meta-web"
+  "fuente_hash": "5d4b0085ae4c86ad",
+  "origen": "gemini-web"
 }

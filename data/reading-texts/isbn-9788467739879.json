@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Principito es una adaptación infantil de fantasía firmada por Adaptación de Sara Torrico. Esta versión del relato está publicada por Susaeta Ediciones y tiene 72 páginas. Su planteamiento corresponde a una lectura infantil centrada en el personaje que da título a la obra.",
+      "texto": "Setenta y dos páginas de fantasía infantil y juvenil reúne El Principito, de Sara Torrico, editado por Susaeta Ediciones desde agosto de 2020. Se ajusta a lectores de tramo infantil que buscan una extensión corta frente a volúmenes de mayor metraje.",
       "evidencias": [
+        "numero_paginas",
+        "categorias",
         "titulo",
         "autores",
-        "categorias",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Principito se ofrece en tapa dura, tapa blanda y audiolibro. La edición impresa de Susaeta Ediciones tiene 72 páginas en tapa dura y está publicada en castellano. La tapa blanda cambia la encuadernación, mientras que el audiolibro ofrece una modalidad de escucha de esta adaptación.",
+      "texto": "Tres opciones figuran para El Principito: Tapa dura de 72 páginas, Tapa blanda y Audiolibro. La referencia principal corresponde a la edición en castellano de Susaeta Ediciones publicada el 2020-08-24.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - El principito (Nuevos clásicos juveniles) es la comparación más directa con El Principito, ya que ambos títulos identifican el mismo relato y están firmados por Adaptación de Sara Torrico. La diferencia está en su presentación editorial: Susaeta - El principito (Nuevos clásicos juveniles) pertenece a Nuevos clásicos juveniles, mientras que El Principito se presenta como una edición infantil de fantasía.",
+      "texto": "La sirenita, de Sara Torrico, y Pinocho, de Sara Torrico, coinciden con El Principito en la firma de Sara Torrico y en su adscripción a la fantasía infantil. Se apartan en el título y en el desarrollo propio de cada historia dentro de Susaeta Ediciones.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9791370342531"
+        "isbn-9788467729719",
+        "isbn-9788467729702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd7495c63dd11e6e",
-  "origen": "copilot-web"
+  "fuente_hash": "cf44bfcb08f5c357",
+  "origen": "gemini-web"
 }

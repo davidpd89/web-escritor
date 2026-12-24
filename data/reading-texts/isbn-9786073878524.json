@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta colección encaja con lectores adultos interesados en el terror clásico y los cuentos de ficción. Sus 512 páginas ofrecen una recopilación extensa de relatos de un mismo autor, frente a las novelas que desarrollan una única trama. Por su género, se aleja de las preferencias de quienes buscan romance o narrativa contemporánea.",
+      "texto": "El interés por los mitos de Cthulhu define al lector de Cuentos de Terror / Horror Stories. La antología comienza con una reflexión de H. P. Lovecraft sobre el horror sobrenatural en la literatura, que aporta contexto teórico antes de las narraciones.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuentos de Terror / Horror Stories puede leerse en tapa blanda o Kindle. La edición física de Penguin Clásicos reúne 512 páginas en castellano y permite conservar los relatos en papel; Kindle facilita llevar esa misma extensión en un lector electrónico o en el móvil. La elección depende de si se prefiere manejar un volumen impreso o leer en pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "El terror sobrenatural se construye alrededor de criaturas cósmicas cuya naturaleza supera la comprensión humana. Las seis narraciones seleccionadas forman parte de los mitos de Cthulhu, entre ellas «El horror de Dunwich» y «En las montañas de la locura».",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Esta recopilación comparte autor con Dagón y otros relatos, otra obra vinculada al terror y la narrativa breve. La diferencia está en la firma: aquí aparece un único autor, mientras que el título afín acredita también a Tomás Hijo. Con 512 páginas, esta edición ofrece una extensión concreta para comparar ambas lecturas.",
+      "texto": "La llamada de Cthulhu y El color que cayó del cielo (Ficción Kids) comparte sus dos narraciones titulares con Cuentos de Terror / Horror Stories. La antología de Penguin Clásicos amplía esa selección con otros cuatro relatos pertenecientes a la misma mitología.",
       "evidencias": [
-        "autores",
-        "afines_catalogo",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445019856"
+        "isbn-9788427251670"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43f53a3acfe378f5",
-  "origen": "copilot-web"
+  "fuente_hash": "a43e54d4d69748dd",
+  "origen": "chatgpt-web"
 }

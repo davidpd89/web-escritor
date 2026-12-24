@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "AMA a Ese Perro / Love That Dog pone un perro en el centro de la poesía infantil de Sharon Creech. Son 128 páginas, una extensión breve que permite leer poemas sueltos sin seguir una novela. El título bilingüe deja claro el animal protagonista desde la cubierta.",
+      "texto": "De 8 a 12 años, AMA a Ese Perro / Love That Dog ofrece una introducción a la escritura poética desde la perspectiva de un niño que rechaza inicialmente los poemas. Jack aprende a expresar sus propias experiencias mediante las tareas que le asigna su maestra.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El 30 de marzo de 2027 llega encuadernado en tapa blanda, sin versión en Kindle. Tampoco consta audiolibro entre sus formatos disponibles. El ISBN 9786073951548 identifica esa única referencia impresa en castellano.",
+      "modulo": "como_se_utiliza",
+      "texto": "Los ejercicios de escritura que plantea la señorita Stretchberry permiten seguir el aprendizaje poético de Jack. El volumen termina con una selección de poemas clásicos que amplía el material de lectura para niños y docentes.",
       "evidencias": [
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "isbn13",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los poemas en verso libre ocupan las 128 páginas de un volumen infantil con encuadernación flexible. La edad recomendada comprende de los 8 a los 12 años, etapa en la que se sitúa su propuesta de iniciación a la poesía.",
+      "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Odia a Ese Gato / Hate That Cat repite a Sharon Creech y sustituye el perro por un gato. Llegará mi voz a tu planeta (ILUSTRADOS), de Angelina Delgado Librero, cambia el animal por un planeta.",
+      "texto": "Odia a Ese Gato / Hate That Cat recupera a Jack y a la señorita Stretchberry en otro curso escolar, con nuevos descubrimientos poéticos. AMA a Ese Perro / Love That Dog se centra en el aprendizaje inicial de la escritura en verso y en cómo Jack supera su rechazo a la poesía.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073951531",
-        "isbn-9788410016637"
+        "isbn-9786073951531"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dcd9dd9d19e5538a",
-  "origen": "meta-web"
+  "fuente_hash": "c7369a52f38993b6",
+  "origen": "chatgpt-web"
 }

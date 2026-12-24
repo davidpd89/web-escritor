@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788498389944",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [edición de lujo totalmente ilustrada a color] 4): Edición de lujo totalmente ilustrada a color está pensado para el público infantil y juvenil que sigue las aventuras fantásticas de J.K. Rowling con apoyo visual. El título lo identifica como el n.º 4 de Harry Potter y destaca su tratamiento ilustrado a color.",
+      "texto": "El cáliz de fuego ocupa aquí el lugar que el título identifica como el n.º 4 de Harry Potter. J.K. Rowling aparece en una edición de lujo totalmente ilustrada a color, clasificada en fantasía, juvenil y aventuras.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,32 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 464 páginas de Harry Potter y el cáliz de fuego (Harry Potter [edición de lujo totalmente ilustrada a color] 4): Edición de lujo totalmente ilustrada a color se presentan en tapa dura. Salamandra publicó esta versión ilustrada en castellano, identificada con el ISBN 9788498389944.",
+      "texto": "464 páginas y tapa dura definen la propuesta de Salamandra en castellano, fechada en noviembre de 2019. Su rasgo distintivo, repetido en el título, es ser una edición de lujo totalmente ilustrada a color, sin otros formatos listados.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
         "idioma",
-        "isbn13"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [ediciones ilustradas interactivas] 4): Un precioso libro regalo profusamente ilustrado a color y repleto de mágicas sorpresas interactivas presenta la misma entrega de J.K. Rowling con ilustraciones a color. La diferencia está en el tratamiento editorial: esa versión anuncia elementos interactivos, mientras que Harry Potter y el cáliz de fuego (Harry Potter [edición de lujo totalmente ilustrada a color] 4): Edición de lujo totalmente ilustrada a color destaca su presentación de lujo ilustrada.",
+      "texto": "Harry Potter y la Orden del Fénix (Harry Potter [edición de lujo totalmente ilustrada a color] 5) (edición con marcapáginas de regalo): Edición de lujo totalmente ilustrada a color sigue la misma línea ilustrada, pero el título lo identifica como el n.º 5. Harry Potter y el cáliz de fuego (Harry Potter [edición con ilustraciones de Xavier Bonet] 4): La edición perfecta para los lectores más jóvenes trata el mismo n.º 4 con ilustraciones de Xavier Bonet, frente al planteamiento de lujo a color de esta versión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788419868497",
+        "isbn-9788418797415",
         "isbn-9788419275837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8e921e444fce731",
-  "origen": "copilot-web"
+  "fuente_hash": "7de427052aeb2e53",
+  "origen": "meta-web"
 }

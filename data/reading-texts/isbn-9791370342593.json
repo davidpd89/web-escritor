@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La adaptación de Aurora Molina presenta Susaeta - La isla del tesoro (Nuevos clásicos juveniles) como una lectura breve de 96 páginas centrada en la aventura clásica. Encaja con lectores infantiles que buscan una versión acotada de la historia sin el despliegue de una edición extensa. Su brevedad la separa de quienes prefieren aproximaciones más largas al relato.",
+      "texto": "Aurora Molina firma Susaeta - La isla del tesoro (Nuevos clásicos juveniles), editado por Susaeta Ediciones con 96 páginas en octubre de 2026. Encaja con quien busca aventuras infantiles en castellano de extensión media dentro de la colección.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Susaeta Ediciones publica esta edición en tapa dura de 96 páginas con fecha 2026-10-08. Es la única opción recogida en el catálogo para este título, sin variante en rústica ni soporte electrónico.",
+      "texto": "Tapa dura · Susaeta Ediciones es el único formato listado para Susaeta - La isla del tesoro (Nuevos clásicos juveniles), con 96 páginas en castellano. La ficha no recoge ediciones alternativas en otro soporte.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
+        "edicion",
+        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - La isla misteriosa comparte el espacio insular y el sello de Susaeta Ediciones, pero esta entrega se apoya en la adaptación de Aurora Molina en lugar de la de Consuelo Delgado. Frente a Susaeta - Colmillo Blanco (Nuevos clásicos juveniles), el foco deja el protagonismo animal para situarse en la travesía de la isla.",
+      "texto": "Susaeta - Don Quijote de la Mancha (Nuevos clásicos juveniles), de María Asensio, Susaeta Ediciones: Susaeta - Don Quijote de la Mancha (Nuevos clásicos juveniles), de María Asensio, Susaeta Ediciones comparte la misma colección y sello con Susaeta - La isla del tesoro (Nuevos clásicos juveniles), pero cambia de autoría y de escenario. Con Susaeta - La vuelta al mundo en 80 días (Nuevos clásicos juveniles), de Consuelo Delgado: Susaeta - La vuelta al mundo en 80 días (Nuevos clásicos juveniles), de Consuelo Delgado coincide en la serie, aunque traslada el viaje a otro planteamiento.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
         "editorial"
       ],
       "enlaces": [
-        "isbn-9791370342647"
+        "isbn-9791370342548",
+        "isbn-9791370342623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f664f87d6b22ef65",
+  "fuente_hash": "217f3f1123cfa3bb",
   "origen": "gemini-web"
 }

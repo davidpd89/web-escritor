@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memorias de un europeo sitúa el interés en la vida de Stefan Zweig contada por él mismo. Quien busca un testimonio personal amplio tiene aquí 512 páginas, no una biografía escrita por otra persona.",
+      "texto": "El mundo de ayer: Memorias de un europeo (Clásicos) reúne 512 páginas de Stefan Zweig, dirigido a quienes buscan memorias extensas con vocación de fondo en castellano. Su extensión sitúa la lectura en un registro sostenido.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Arpa Editores publica esta versión en tapa blanda dentro de Clásicos. Son 512 páginas en castellano, sin alternativa en Kindle o audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
         "idioma"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Arpa Editores publica esta edición en Tapa blanda con 512 páginas, fechada el 2025-05-07. El catálogo solo contempla este formato para la referencia, sin edición en tapa dura ni soporte electrónico.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Montaigne: 160, también de Stefan Zweig, este volumen cambia el retrato de otra figura por las memorias del propio autor. Momentos estelares de la humanidad (NO FICCIÓN) comparte autor, pero su título apunta a episodios de la humanidad y no a una vida europea narrada en primera persona.",
+      "texto": "En relación con El mundo de ayer: memorias de un europeo: 44, de Stefan Zweig: El mundo de ayer: memorias de un europeo: 44, de Stefan Zweig, mantiene el mismo relato autobiográfico bajo el sello de Arpa Editores y 512 páginas. Frente a María Estuardo: 263, de Stefan Zweig: María Estuardo: 263, de Stefan Zweig, desplaza el foco desde la biografía histórica hacia la propia trayectoria del autor.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788419990211",
-        "isbn-9788496834293"
+        "isbn-9788495359490",
+        "isbn-9788415689294",
+        "isbn-9788418933578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ef8f4d6cf232424",
-  "origen": "meta-web"
+  "fuente_hash": "563a3c2002f65758",
+  "origen": "gemini-web"
 }

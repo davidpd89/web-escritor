@@ -4,41 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cuentos breves de Fiódor M. Dostoievski en castellano, reunidos en un solo volumen de 544 páginas. No encaja con quien espera una novela larga y unitaria, porque la edición se presenta dentro de relatos.",
+      "texto": "La narrativa breve de Fiódor M. Dostoievski es el principal interés de Novela en nueve cartas y otros cuentos: 463 (Libros del Tiempo). El volumen de 544 páginas reúne diferentes piezas narrativas, por lo que permite acercarse a su producción literaria mediante historias independientes en lugar de una única novela extensa.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda. Con sus 544 páginas resulta manejable para lectura continuada y para llevarlo fuera de casa, manteniendo el texto íntegro de Ediciones Siruela.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cuentos de Fiódor Dostoievski (Austral Cuentos), de Fiódor M. Dostoievski, comparte autor y formato de relatos breves, aunque este volumen reúne 544 páginas. Respecto a Crimen y castigo (edición especial conmemorativa) (Ediciones Conmemorativas), de Fiódor M. Dostoievski, ambos son del mismo autor, pero aquel es novela extensa y este se presenta como colección de cuentos.",
+      "texto": "Cuentos de Fiódor Dostoievski comparte el interés por la narrativa breve del autor, mientras que Novela en nueve cartas y otros cuentos: 463 (Libros del Tiempo) identifica expresamente una pieza de estructura epistolar. Los pájaros y otras historias de cine: Relatos que inspiraron grandes películas: 48 (Colección Escolar) reúne textos de distintos escritores seleccionados por su relación con el cine.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408320449",
-        "isbn-9788491056270",
-        "isbn-9788491057314"
+        "isbn-9791388032189",
+        "isbn-9788408320449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a57bc804deea9b3",
-  "origen": "meta-web"
+  "fuente_hash": "184809a3e8b5c35b",
+  "origen": "chatgpt-web"
 }

@@ -4,54 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 3 de Harry Potter [edición con ilustraciones de Xavier Bonet], por lo que encaja con quien ya sigue esa línea de fantasía infantil de J.K. Rowling. Sus 384 páginas la sitúan en un tramo intermedio dentro de las entregas ilustradas de Salamandra. Conviene tener leídas las entregas anteriores del ciclo para no perder el hilo de la serie.",
+      "texto": "Los lectores infantiles que buscan continuar la fantasía de J.K. Rowling encuentran aquí Harry Potter y el prisionero de Azkaban. Sus 384 páginas permiten situar la extensión de la lectura dentro de la literatura fantástica infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
+        "sinopsis_editorial",
+        "genero_amazon",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Xavier Bonet firma las ilustraciones de esta entrega de Salamandra, publicada el 3 de octubre de 2024 en castellano. El ISBN 9788419275820 reúne 384 páginas bajo la etiqueta de edición para los lectores más jóvenes. Frente a otras tiradas de J.K. Rowling, su rasgo propio es ese acompañamiento gráfico vinculado al sello Salamandra.",
+      "texto": "Xavier Bonet firma las ilustraciones de esta versión de Harry Potter y el prisionero de Azkaban. Salamandra publicó el volumen en castellano y con encuadernación en tapa dura el 3 de octubre de 2024.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es la única opción registrada para Harry Potter y el prisionero de Azkaban (Harry Potter [edición con ilustraciones de Xavier Bonet] 3): La edición perfecta para los lectores más jóvenes en Salamandra. Reúne 384 páginas en castellano con encuadernación rígida. No hay variantes digitales ni de bolsillo listadas en esta ficha.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Harry Potter y la cámara secreta (Harry Potter [edición con ilustraciones de Xavier Bonet] 2), mantiene las ilustraciones de Xavier Bonet pero avanza al tomo 3. Con Harry Potter y el prisionero de Azkaban (edición MinaLima) comparte entrega y cambia hacia un formato interactivo.",
+      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [edición con ilustraciones de Xavier Bonet] 4): La edición perfecta para los lectores más jóvenes comparte la propuesta ilustrada para el público infantil. Ambos volúmenes mantienen el trabajo de Xavier Bonet, aunque corresponden a entregas diferentes de Harry Potter.",
       "evidencias": [
         "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788419275813",
-        "isbn-9788419275202"
+        "isbn-9788419275837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7cfd77d3ec0cc73a",
-  "origen": "gemini-web"
+  "fuente_hash": "c5a84ba443e2e709",
+  "origen": "chatgpt-web"
 }

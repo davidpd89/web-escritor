@@ -1,36 +1,38 @@
 {
   "id": "isbn-9788467729733",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a público infantil interesado en fantasía y en La Bella y la Bestia, con Adaptación de Olga M Yuste. Quien prefiera aventuras extensas o narrativa para adultos encontrará aquí solo 48 páginas.",
+      "texto": "Olga M. Yuste firma La Bella y la Bestia para lectores infantiles de Fantasía. Son 48 páginas en la edición de Susaeta Ediciones publicada el 19 de mayo de 2014.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Bella y la Bestia consta solo en tapa dura, en edición de Susaeta Ediciones y en castellano. Con 48 páginas es un volumen breve que se sostiene bien en lectura compartida y aguanta mejor el uso repetido que una cubierta flexible. Encaja como regalo físico para público infantil, pero no resuelve la lectura en móvil ni la escucha.",
+      "texto": "48 páginas componen el ejemplar en Tapa dura de La Bella y la Bestia. Es el único formato que figura entre los formatos disponibles de Susaeta Ediciones.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Susaeta - Blancanieves, también con Adaptación de Olga M Yuste. Ambos se sitúan en fantasía infantil, pero cambian la historia y los personajes que anuncia cada título.",
+      "texto": "Susaeta - Blancanieves también es de Olga M. Yuste y pertenece a Fantasía e Infantil y juvenil. La diferencia visible está en el título: Blancanieves frente a La Bella y la Bestia.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "categorias"
+        "categorias",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788467729740"
@@ -39,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2b856f5c57b8fba",
+  "fuente_hash": "53a8137c05d086bb",
   "origen": "meta-web"
 }

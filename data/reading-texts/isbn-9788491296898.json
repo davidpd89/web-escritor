@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que siguen a Elísabet Benavent y aceptan una novela larga de 624 páginas para leer durante varios días. También encaja con quien busque narrativa contemporánea además de romance, según recoge su edición. No encaja con quien quiera una lectura breve, un libro ligero para el bolso o una historia que se cierre en pocas sesiones.",
+      "texto": "Una niña buena pone a una niña en el centro del título y lleva la firma de Elísabet Benavent. Suma de Letras la encuadra en narrativa contemporánea y romance. Su publicación editorial está fechada el 2026-04-14 y el texto es en castellano.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Una niña buena se lee en papel con un tomo flexible, aunque sus 624 páginas ya forman un volumen grueso. En Kindle se evita cargar ese peso y se puede seguir en el móvil o en un lector en cualquier lugar. Para casa y estantería sirve el papel; para leer fuera, la pantalla resulta más manejable.",
+      "texto": "624 páginas ocupan el impreso en tapa blanda de Una niña buena publicado por Suma de Letras en castellano. Kindle es la otra opción registrada para este título fechado el 2026-04-14. No figura tapa dura entre sus formatos disponibles.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Omnibus bilogia sofia, de la misma autora, Elísabet Benavent, y también de romance. La diferencia es de formato editorial y extensión: aquel reúne una bilogía en un tomo, mientras que Una niña buena se presenta como título único de 624 páginas. Quien prefiera una sola historia cerrada en un volumen encontrará aquí esa opción.",
+      "texto": "Omnibus bilogia sofia remite a una bilogía reunida, mientras Una niña buena se presenta como título único de 624 páginas. Ambos llevan la firma de Elísabet Benavent y esta ficha sitúa Una niña buena en romance.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387512859"

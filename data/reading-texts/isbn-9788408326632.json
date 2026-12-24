@@ -4,74 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 16 años, quienes siguen historias románticas centradas en redes sociales y relaciones fingidas encuentran en Hasta que nos quedemos sin estrellas (edición especial) una propuesta acorde con su franja. La firma Inma Rubiales y el foco en la rutina digital de Liam y Michelle delimitan su público.",
+      "texto": "Hasta que nos quedemos sin estrellas (edición especial), de Inma Rubiales, plantea un romance juvenil atravesado por la exposición en redes sociales y una relación fingida. Liam ha perdido el interés por su actividad digital y mantiene una relación falsa con Michelle, dos elementos que sitúan el conflicto sentimental en un entorno contemporáneo.",
       "evidencias": [
-        "edad_recomendada",
         "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Con una recomendación desde 16 años, el relato gira en torno al desgaste en redes sociales y a un vínculo fingido entre Liam y Michelle. No aparecen advertencias de violencia extrema ni tramas de terror en los datos de la obra.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Romance juvenil con eje en el desgaste digital de Liam y su vínculo fingido con Michelle es lo que plantea Hasta que nos quedemos sin estrellas (edición especial). Esta entrega de 600 páginas suma ilustraciones firmadas por Vero Navarro.",
+      "texto": "La edad recomendada de Hasta que nos quedemos sin estrellas (edición especial) es a partir de 16 años. El contenido conocido gira alrededor de Liam, su relación falsa con Michelle y el desgaste de su interés por las redes sociales, dentro de una novela clasificada como romance juvenil.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editada por Editorial Planeta el 2026-10-28 en castellano, esta edición especial suma ilustraciones de Vero Navarro. Su encuadernación es en tapa dura con sobrecubierta y reúne 600 páginas bajo el ISBN 9788408326632.",
+      "texto": "Las ilustraciones de Vero Navarro distinguen Hasta que nos quedemos sin estrellas (edición especial) de una presentación convencional del texto. Editorial Planeta publica esta versión en tapa dura con sobrecubierta, 600 páginas y fecha editorial del 28 de octubre de 2026.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "sinopsis_editorial",
-        "edicion",
-        "numero_paginas",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y Kindle son las dos opciones disponibles para Hasta que nos quedemos sin estrellas (edición especial). La edición impresa de Editorial Planeta reúne 600 páginas con sobrecubierta e ilustraciones de Vero Navarro, mientras que Kindle ofrece la lectura en soporte digital.",
-      "evidencias": [
-        "formatos_disponibles",
         "titulo",
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas",
         "edicion",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El arte de ser nosotros (edición especial), de Inma Rubiales, este volumen comparte autoría y registro juvenil, pero parte de una relación falsa ligada a las redes sociales. Con Maxton Hall 1 (Edición especial): Save Me, de Mona Kasten, coincide en el atractivo del romance juvenil de edición especial, aunque cambia el entorno y el reparto.",
+      "texto": "El arte de ser nosotros (edición especial) es otra referencia romántica de Inma Rubiales dentro del catálogo. Hasta que nos quedemos sin estrellas (edición especial) se distingue por el conflicto de Liam con las redes sociales y su relación fingida con Michelle, además de incorporar ilustraciones de Vero Navarro en esta versión.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408311140",
-        "isbn-9788408300533"
+        "isbn-9788408311140"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: afirmaciones sin respaldo: premi",
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: encaje_documentado, que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "238bf92e1206b3e1",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

@@ -4,51 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de fantasía que disfrutan de las aventuras extensas y quieren comenzar una saga. Sus 800 páginas pueden resultar excesivas para quienes prefieren novelas breves o buscan una lectura independiente de una serie.",
+      "texto": "Canción de Hielo y Fuego 1 identifica Juego de tronos en su título. George R. R. Martin abre ahí una serie de aventuras y fantasía.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial de Penguin Bolsillo combina la encuadernación en tapa dura con los cantos pintados. Publicada en noviembre de 2025, reúne 800 páginas en castellano y el título lo identifica como el n.º 1 de Canción de Hielo y Fuego.",
+      "texto": "Cantos pintados y Campaña | Edición con cantos tintados nombran esta edición especial. Penguin Bolsillo la publica en tapa dura con 800 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura responde tanto al uso de lectura como al interés por conservar una edición decorada. Las 800 páginas hacen que el volumen resulte menos manejable durante los desplazamientos que una novela de menor extensión. Los cantos pintados aportan un elemento ornamental al ejemplar físico.",
+      "texto": "800 páginas reúne Juego de tronos en tapa dura de Penguin Bolsillo. Ese es el único formato recogido para la edición con cantos pintados.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y universo narrativo con El caballero de los Siete Reinos (Canción de Hielo y Fuego) (edición especial con cantos pintados) (Campaña | Edición con cantos tintados). Mientras este último reúne precuelas oficiales, el título del presente volumen lo identifica como el n.º 1 de la saga principal.",
+      "texto": "El caballero de los Siete Reinos (Canción de Hielo y Fuego) (Best Seller | Ficción) comparte mundo con Juego de tronos. Juego de tronos (Canción de Hielo y Fuego 1) (edición especial con cantos pintados): Los libros que inspiraron la serie Juego de Tronos de HBO (Campaña | Edición con cantos tintados) marca el inicio numerado.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788466392679",
-        "isbn-9788466396516"
+        "isbn-9788466392679"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cf0a2bea3b2ef94d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

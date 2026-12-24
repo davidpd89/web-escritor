@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 12 años, la cacería del conde de Transilvania en Drácula (edición coleccionista) convence a quienes buscan terror gótico clásico con un punto juvenil. Bram Stoker plantea el conflicto alrededor de un abogado enviado a cerrar un trato y un grupo encabezado por Van Helsing en Inglaterra.",
+      "texto": "A partir de 12 años se sitúa esta edición coleccionista de Bram Stoker, pensada para quien busca el relato gótico del viaje a Transilvania y la persecución encabezada por el profesor Van Helsing. Encaja con lectores de terror clásico que prefieran una presentación ilustrada.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,9 +14,8 @@
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los ataques inexplicables y una enfermedad misteriosa en Inglaterra marcan el umbral sensible de Drácula (edición coleccionista), fijado a partir de 12 años. La persecución nocturna de una presencia antigua concentra el peso del miedo sin desviarse del marco de novelas juveniles.",
+      "texto": "Marcada a partir de 12 años, la obra gira en torno a ataques inexplicables, una enfermedad misteriosa y la caza de un vampiro. La editorial la encuadra en terror y novelas juveniles, con el componente gótico propio del personaje.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -24,55 +23,55 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La persecución epistolar y el acoso de un aristócrata transilvano sitúan a Drácula (edición coleccionista) dentro del terror de ambientación victoriana. Bram Stoker articula la trama entre el viaje inicial a Transilvania y la defensa de Inglaterra ante el profesor Van Helsing.",
+      "texto": "Novela de terror catalogada también en novelas juveniles, articula el avance entre el acuerdo en Transilvania y la amenaza en Inglaterra. El sello Molino respalda esta tirada fechada el 2026-10-29.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cantos tintados y un acabado en tapa dura distinguen a Drácula (edición coleccionista) dentro del sello Molino. Publicada en castellano el 2026-10-29 por Bram Stoker, esta tirada reúne 472 páginas bajo el ISBN 9788427256194.",
+      "texto": "Molino publica esta edición coleccionista de 472 páginas en castellano con encuadernación en tapa dura. Incorpora ilustraciones de Adara Sánchez y cantos tintados sobre el texto de Bram Stoker.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "isbn13",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura de 472 páginas en Molino reúne el acabado físico de Drácula (edición coleccionista), mientras Kindle y audiolibro amplían el acceso digital. Quien quiera cantos tintados y láminas de Adara Sánchez depende del ejemplar impreso.",
+      "texto": "Tapa dura reúne los acabados coleccionistas de 472 páginas en Molino, mientras Kindle ofrece lectura en pantalla y Audiolibro permite escuchar la historia. El formato físico conserva el trabajo gráfico de la edición; el audio prescinde de la página.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a It (edición especial · cantos tintados), Drácula (edición coleccionista) comparte el acabado de cantos tintados y el terror sobrenatural, pero cambia el pueblo estadounidense por la Inglaterra victoriana y el viaje a Transilvania. Con Invisible (edición Luna) apenas coincide en el atractivo juvenil, ya que aquí pesa el folclore vampírico de Bram Stoker.",
+      "texto": "Con Cuentos góticos (Álbumes ilustrados) comparte la atmósfera gótica y la firma de Bram Stoker, pero Drácula (edición coleccionista) sostiene una única novela de 472 páginas en lugar de piezas breves variadas. Frente a Invisible (edición Luna), centrada en el acoso y el aislamiento cotidiano, este título mantiene el conflicto con un vampiro y la cacería de Van Helsing.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788414073575",
         "isbn-9788419514318"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "edad_y_formato: módulo no permitido"
+  ],
   "version": 3,
   "fuente_hash": "d87d117b1776ece1",
   "origen": "gemini-web"

@@ -4,44 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stefan Zweig firma una novela breve centrada en el ajedrez, según anuncia el título. Con 106 páginas, pide una lectura concentrada en una sola pieza narrativa y no una saga extensa.",
+      "texto": "Stefan Zweig firma en Novela de ajedrez: Edición anotada con prólogo (UNIVERSO STEFAN ZWEIG) una pieza breve de 106 páginas con tensión psicológica y tablero. Encaja con lectores que buscan un relato contenido con apoyo crítico previo antes de entrar en la historia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "UNIVERSO STEFAN ZWEIG agrupa esta Novela de ajedrez anotada y con prólogo, rasgos que la separan de una reproducción sin aparato. Independently Published la fecha el 5 de mayo de 2026 y la registra con ISBN 9798195713263. El texto está en castellano y ocupa 106 páginas.",
+      "texto": "Independently Published publica esta entrega de 106 páginas en castellano el 5 de mayo de 2026 con prólogo y anotaciones. El título incorpora la mención UNIVERSO STEFAN ZWEIG y reúne el texto breve en un volumen compacto.",
       "evidencias": [
         "titulo",
         "editorial",
-        "sinopsis_editorial",
-        "isbn13",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ISBN 9798195713263 identifica la tapa blanda de 106 páginas de Independently Published, fechada el 5 de mayo de 2026. Ese único impreso reúne la Novela de ajedrez de Stefan Zweig con prólogo y anotaciones de UNIVERSO STEFAN ZWEIG. La lista de formatos disponibles no incluye Kindle ni audiolibro, así que la lectura anotada se hace sobre papel en castellano.",
+      "texto": "Tapa blanda es el único formato disponible para Novela de ajedrez: Edición anotada con prólogo (UNIVERSO STEFAN ZWEIG), con 106 páginas. No se ofrecen ediciones en tapa dura, Kindle ni audiolibro en esta ficha.",
       "evidencias": [
-        "isbn13",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Novela de ajedrez: 10 repite título y autor, Stefan Zweig, pero no anuncia prólogo ni anotaciones. Carta de una desconocida: Edición con prólogo y notas comparte el aparato de prólogo, aunque cambia la pieza narrativa.",
+      "texto": "Novela de ajedrez: 10 presenta el mismo relato de Stefan Zweig sin el añadido explícito de anotaciones y prólogo que declara esta edición de 106 páginas. Carta de una desconocida: Edición con prólogo y notas comparte el aparato preliminar, pero desplaza el foco hacia una confesión íntima en lugar del duelo mental.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788495359452",
@@ -51,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4113db2bad68c1b",
-  "origen": "meta-web"
+  "fuente_hash": "15234a417e466343",
+  "origen": "gemini-web"
 }

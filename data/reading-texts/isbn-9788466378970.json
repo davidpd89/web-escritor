@@ -1,46 +1,43 @@
 {
   "id": "isbn-9788466378970",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mundo de ayer lleva a Stefan Zweig hasta las 488 páginas en Penguin Bolsillo. Esa extensión lo separa de sus títulos breves y lo sitúa como una lectura larga dentro de Contemporánea | Narrativa.",
+      "texto": "Con 488 páginas, El mundo de ayer (Contemporánea | Narrativa) ofrece el testimonio retrospectivo de Stefan Zweig, orientado a quienes prefieren el recorrido vital en primera persona frente a la crónica puntual. La extensión exige continuidad de lectura en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo edita El mundo de ayer como libro de bolsillo en tapa blanda, único formato disponible. Stefan Zweig suma aquí 488 páginas en castellano dentro de Contemporánea | Narrativa. La fecha de publicación indicada es el 4 de septiembre de 2025.",
+      "texto": "Libro de bolsillo · Penguin Bolsillo reúne las 488 páginas de esta tirada en Tapa blanda, fechada el 2025-09-04. Es la única opción recogida en el catálogo, sin variante en tapa dura ni edición electrónica.",
       "evidencias": [
-        "editorial",
-        "titulo",
         "edicion",
-        "formatos_disponibles",
-        "autores",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Momentos estelares de la humanidad (Contemporánea | Narrativa) comparte autor y colección con El mundo de ayer. Novela de ajedrez (Contemporánea | Narrativa) desplaza el foco hacia el ajedrez anunciado en su título.",
+      "texto": "Comparado con Magallanes, de Stefan Zweig: Magallanes, de Stefan Zweig, este título prioriza la memoria personal del autor sobre el seguimiento biográfico de una expedición ajena. En relación con El mundo de ayer: Memorias de un europeo (Clásicos), de Stefan Zweig: El mundo de ayer: Memorias de un europeo (Clásicos), de Stefan Zweig, comparte el mismo núcleo testimonial con distinto encuadre de catálogo.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466378963",
-        "isbn-9788466378987",
-        "isbn-9788495359490"
+        "isbn-9788495359490",
+        "isbn-9788494966859",
+        "isbn-9788410313835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b3398b2290675a2",
-  "origen": "meta-web"
+  "fuente_hash": "a47b6605142036ec",
+  "origen": "gemini-web"
 }

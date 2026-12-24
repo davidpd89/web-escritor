@@ -4,55 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Toda la verdad de mis mentiras (edición especial firmada por la autora) (Campaña | Libros firmados), de Elísabet Benavent, se dirige a lectores adultos de narrativa romántica. Con 544 páginas, plantea una lectura de extensión considerable y una edición orientada también a quienes coleccionan libros firmados. No responde a la búsqueda de una novela breve ni de una obra de otro género.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición especial se distingue por incorporar la firma de Elísabet Benavent y presentarse en tapa dura. Publicada por Penguin Bolsillo, contiene 544 páginas en castellano. La combinación de firma y encuadernación rígida diferencia este ejemplar por su presentación física.",
+      "texto": "Toda la verdad de mis mentiras contrapone verdad y mentiras ya en el título de Elísabet Benavent. Penguin Bolsillo lo sitúa en romance. Esta salida en castellano lleva fecha editorial del 2026-03-05.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "categorias",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Firmada por la autora es el rasgo que el propio título añade a Toda la verdad de mis mentiras. Penguin Bolsillo la presenta en tapa dura, no en libro de bolsillo. El volumen suma 544 páginas.",
+      "evidencias": [
+        "titulo",
+        "editorial",
         "edicion",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato de esta edición especial firmada de Toda la verdad de mis mentiras (edición especial firmada por la autora) (Campaña | Libros firmados). Sus 544 páginas convierten la encuadernación rígida en una característica relevante para conservar el ejemplar y releerlo. La firma de Elísabet Benavent añade un elemento físico de interés para quien quiera regalarlo o incorporarlo a su colección.",
+      "texto": "Penguin Bolsillo registra únicamente tapa dura para Toda la verdad de mis mentiras (edición especial firmada por la autora) (Campaña | Libros firmados). Ese impreso tiene 544 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo (no) escribí nuestra historia (edición limitada) (Campaña | Ahora por menos), de Elísabet Benavent, comparte autora y orientación romántica con Toda la verdad de mis mentiras, aunque se presenta como edición limitada y no como ejemplar firmado. Los abrazos lentos (edición especial firmada por la autora): Esbozos, reflexiones y vida (Campaña | Libros firmados) comparte la característica de la firma, pero anuncia reflexiones y esbozos en lugar de una novela romántica.",
+      "texto": "Cómo (no) escribí nuestra historia (edición limitada) (Campaña | Ahora por menos) también se anuncia como edición limitada de Elísabet Benavent. Toda la verdad de mis mentiras, en cambio, se distingue en su título por ir firmada por la autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466394758",
-        "isbn-9788466396974"
+        "isbn-9788466394758"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4a5fa1f2f0258596",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

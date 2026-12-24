@@ -4,37 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cinco cuentos de hadas con humor y peligro de muerte forman Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) (Harry Potter). Quien busque una novela continua encontrará relatos separados con comentarios de Albus Dumbledore.",
+      "texto": "Cinco cuentos de hadas permiten a los lectores infantiles explorar las tradiciones mágicas del universo de Harry Potter mediante historias independientes. Cada relato incorpora comentarios de Albus Dumbledore sobre sus enseñanzas y detalles relacionados con Hogwarts, mientras que las narraciones combinan humor y situaciones de peligro mortal.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cinco cuentos de hadas en 144 páginas se ofrecen en tapa blanda, Kindle y Audiolibro. En papel o Kindle se leen también los comentarios de Albus Dumbledore al final de cada relato; en audiolibro se escuchan los cuentos sin seguir esos comentarios en página.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter), de J.K. Rowling, es un compendio de animales fantásticos. Los cuentos de Beedle el bardo reúne cinco cuentos de hadas comentados.",
+      "texto": "La biblioteca de Hogwarts también incluye Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter), un compendio de criaturas mágicas atribuido a Newt Scamander. Ambos títulos amplían el universo de Harry Potter mediante libros pertenecientes a su mundo ficticio, pero este volumen reúne cuentos tradicionales comentados por Albus Dumbledore en lugar de describir animales.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466395687",
-        "isbn-9788418796746"
+        "isbn-9788466395687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ec1849d71c95ae8",
-  "origen": "meta-web"
+  "fuente_hash": "d4f8b6f8d346f6f8",
+  "origen": "chatgpt-web"
 }

@@ -4,50 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores que disfrutan de las novelas de misterio y prefieren una lectura extensa, con el suspense como principal interés. Sus 504 páginas encajan menos con quienes buscan una narración breve o una historia centrada fundamentalmente en las relaciones románticas.",
+      "texto": "El misterio asociado al verano de Tom Harvey corresponde a una lectura de intriga vinculada a la investigación privada. Su planteamiento temático interesa a quienes buscan novelas criminales de Mikel Santiago dentro de esa vertiente del género.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo presenta esta edición especial limitada de verano en junio de 2026. El volumen contiene 504 páginas en castellano y combina la extensión de una novela larga con una presentación de bolsillo en tapa blanda.",
+      "texto": "La campaña Verano distingue esta edición especial limitada publicada por Penguin Bolsillo el 4 de junio de 2026. El volumen reúne 504 páginas en una presentación de bolsillo con cubierta flexible.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
         "edicion",
         "formato_edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo facilita transportar una novela de misterio que alcanza las 504 páginas. Su extensión permite plantear la lectura para varias jornadas de vacaciones o sesiones prolongadas, mientras la presentación de bolsillo favorece llevar el ejemplar durante los desplazamientos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con El mentiroso (Trilogía de Illumbe 1) (edición especial firmada por el autor) (Campaña | Libros firmados). Este último título identifica su posición dentro de una trilogía y corresponde a una edición firmada, mientras la presente novela de Mikel Santiago se comercializa como edición especial limitada de verano.",
+      "texto": "Las madres (Inspectora Elena Blanco 4) (edición especial limitada Verano) (Campaña | Ahora por menos) comparte con esta novela el interés por la investigación criminal. La diferencia está en el enfoque: la obra de Carmen Mola pertenece a una serie identificada con una inspectora, mientras que la de Mikel Santiago se sitúa en la vertiente de los investigadores privados.",
       "evidencias": [
         "titulo",
         "autores",
+        "genero_amazon",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410381544"
+        "isbn-9788466382687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c7aeef39045f72f",
+  "fuente_hash": "4e8f4da905cfe6d3",
   "origen": "chatgpt-web"
 }

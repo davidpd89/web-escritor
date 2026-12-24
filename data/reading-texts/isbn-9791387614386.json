@@ -4,46 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juego de canastas #1 identifica a La jugada de Bea como inicio de serie para público infantil. Andrea Rovira y Bea Gregores firman una historia de 160 páginas en Editorial Flamboyant.",
+      "texto": "Con el título Juego de canastas #1, La jugada de Bea (Juego de canastas #1) de Andrea Rovira y Bea Gregores apunta a lectores infantiles que buscan una historia vinculada al baloncesto. Sus 160 páginas en castellano sitúan la propuesta dentro de la franja infantil que marca Editorial Flamboyant.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Bea da título al volumen que abre Juego de canastas, así que la lectura empieza por este tomo. Sus 160 páginas permiten seguir la jugada anunciada sin entrar por un número posterior.",
+      "texto": "El juego gira en torno a la lectura seguida de la edición de 160 páginas firmada por Andrea Rovira y Bea Gregores. Al ser un volumen impreso en tapa blanda publicado el 2026-10-15, funciona como lectura compartida o autónoma sin piezas sueltas añadidas en la ficha.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Flamboyant, S.l. lo publica en tapa blanda con 160 páginas. No figura otra versión entre los formatos disponibles, por lo que esa es la edición a buscar.",
+      "texto": "Tapa blanda es la única presentación registrada para La jugada de Bea (Juego de canastas #1) en este catálogo. Reúne 160 páginas bajo el sello de Editorial Flamboyant, S.l. con fecha de publicación del 2026-10-15.",
       "evidencias": [
-        "edicion",
+        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pequeño triceratops (Monto y juego con dinosaurios), de Equipo Susaeta, también se presenta para montar y jugar. La jugada de Bea, en cambio, abre la serie Juego de canastas con una protagonista nombrada en el título.",
+      "texto": "Como Ningún Lugar En El Mundo / No Place on Earth, de Andrea Beatriz Arango figura en el catálogo junto a La jugada de Bea (Juego de canastas #1), de Andrea Rovira y Bea Gregores. Ambas comparten espacio en la oferta infantil, pero el título de Andrea Beatriz Arango es bilingüe en su enunciado frente al volumen en castellano de Editorial Flamboyant.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "idioma",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9791370342234"
+        "isbn-9798890988430"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "df37a8846bd5442e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

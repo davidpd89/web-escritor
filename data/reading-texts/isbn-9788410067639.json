@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "704 páginas convierten Pack Las Mejores Obras de Stefan Zweig: 0 en una entrada amplia al autor, no en la lectura de un solo relato. Mestas Ediciones, S.l. lo publicó el 1 de septiembre de 2025 agrupando varias obras bajo la etiqueta de mejores obras. Apunta a quien quiere reunir mucho Zweig en un único volumen antes que escoger un título suelto.",
+      "texto": "Pack Las Mejores Obras de Stefan Zweig: 0 concentra 704 páginas firmadas por Stefan Zweig, pensado para quien busca una reunión amplia de textos en un solo volumen en castellano. El formato antológico permite alternar piezas sin depender de una novela larga.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mestas Ediciones, S.l. lo presenta en tapa blanda con 704 páginas. No hay Kindle ni audiolibro entre los formatos disponibles para este pack.",
+      "texto": "Mestas Ediciones, S.l. edita este conjunto en Tapa blanda con 704 páginas y fecha del 2025-09-01. No convive con otras modalidades en el catálogo, por lo que todo el volumen se resuelve en esa encuadernación.",
       "evidencias": [
         "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de Stefan Zweig también agrupa piezas del autor, mientras que este pack se anuncia como Las Mejores Obras y llega a 704 páginas. Mendel el de los libros: 33, en cambio, nombra a un personaje concreto y no una selección amplia.",
+      "texto": "Junto a Cuentos de Stefan Zweig, de Stefan Zweig: Cuentos de Stefan Zweig, de Stefan Zweig, este recopilatorio amplía el marco de selección hasta las 704 páginas. Frente a Amok, de Stefan Zweig: Amok, de Stefan Zweig, reúne un abanico más extenso en lugar de centrarse en una sola pieza corta.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788496834903",
-        "isbn-9788408320463"
+        "isbn-9788408320463",
+        "isbn-9781021186362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9650f8ba38385185",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

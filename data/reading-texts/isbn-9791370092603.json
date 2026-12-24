@@ -4,36 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El idiota (13/20), de Fiódor Dostoyevski, ofrece una lectura extensa de narrativa clásica para adultos. Sus 1000 páginas sitúan esta publicación de Alianza Editorial entre los volúmenes de mayor extensión del lote, con una dedicación lectora distinta de la que requieren las obras breves del mismo autor.",
+      "texto": "El idiota (13/20) responde al interés por las novelas clásicas de Fiódor Dostoyevski en castellano. Las 1000 páginas del volumen publicado por Alianza Editorial lo sitúan entre las lecturas extensas del autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El idiota (13/20) puede elegirse en tapa dura, Kindle o audiolibro. La edición de Alianza Editorial tiene 1000 páginas en tapa dura, mientras las otras opciones ofrecen respectivamente lectura electrónica y una versión sonora de la obra de Fiódor Dostoyevski.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "editorial",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El jugador (El libro de bolsillo - Bibliotecas de autor - Biblioteca Dostoyevski), de Fiódor Dostoyevski, comparte con El idiota (13/20) su pertenencia a la narrativa clásica del autor. El jugador concentra su conflicto en la adicción a la ruleta, mientras El idiota se presenta en una edición de 1000 páginas que plantea una lectura considerablemente más extensa.",
+      "texto": "Dentro de la narrativa de Fiódor Dostoyevski, El jugador (El libro de bolsillo - Bibliotecas de autor - Biblioteca Dostoyevski) ofrece otra aproximación a los clásicos literarios. Su argumento se concentra en la dependencia del juego y tiene un componente autobiográfico vinculado a la experiencia del escritor con la ruleta.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788416827855",
@@ -43,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70a86cb5af488725",
-  "origen": "copilot-web"
+  "fuente_hash": "251e79dab2ae41a2",
+  "origen": "chatgpt-web"
 }

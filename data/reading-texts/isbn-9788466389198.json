@@ -4,53 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madrid en 1938 y Moscú en 1939 marcan el comienzo de la historia de Pablo, un niño separado de su madre durante la Guerra Civil. El niño que perdió la guerra (edición especial firmada por la autora) (Campaña | Libros firmados) sigue las consecuencias familiares de esa decisión y la vida bajo el estalinismo. La represión política y la pérdida de libertad son elementos centrales de la lectura.",
+      "texto": "El exilio infantil durante la Guerra Civil constituye el punto de partida para lectores interesados en las consecuencias familiares de los conflictos políticos. La separación de Pablo y Clotilde permite examinar cómo las convicciones ideológicas condicionan los vínculos afectivos.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Clotilde intenta impedir que su marido envíe a Pablo a la Unión Soviética cuando la República está próxima a caer. Julia Navarro articula la novela entre la madre que permanece en España y Anya, que acoge al niño en Moscú. El crecimiento de Pablo conecta ambas experiencias con la Guerra Civil, el terror estalinista y las consecuencias de las ideologías totalitarias.",
+      "texto": "La narración conecta el Madrid de 1938 con el Moscú de 1939 para explorar la formación de la identidad bajo distintos sistemas políticos. La relación de Anya con la poesía y la música introduce el conflicto entre libertad cultural y represión estalinista.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La firma de Julia Navarro es el rasgo distintivo de El niño que perdió la guerra (edición especial firmada por la autora) (Campaña | Libros firmados). Penguin Bolsillo publica esta edición especial en castellano y tapa dura. Su ISBN es 9788466389198 y la fecha editorial indicada es el 11 de marzo de 2027.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El niño que perdió la guerra (edición especial firmada por la autora) (Campaña | Libros firmados) figura en tapa dura, tapa blanda, Kindle y audiolibro. La edición de Penguin Bolsillo con ISBN 9788466389198 corresponde a la tapa dura firmada por Julia Navarro. Las otras opciones permiten acceder a la novela en papel, formato digital o narración sonora.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "isbn13",
-        "autores",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La isla de la mujer dormida (edición limitada) (Campaña | Ahora por menos), de Arturo Pérez-Reverte, comparte con El niño que perdió la guerra el contexto de la Guerra Civil española. La primera sitúa su historia de amor y aventuras en el Egeo, mientras que Julia Navarro sigue el traslado de Pablo desde Madrid hasta Moscú y las consecuencias de la represión estalinista.",
+      "texto": "La firma de Julia Navarro distingue esta edición especial de su novela sobre el desarraigo de un niño español en la Unión Soviética. Penguin Bolsillo publica el volumen en tapa dura el 11 de marzo de 2027.",
       "evidencias": [
         "titulo",
         "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "editorial",
+        "formato_edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La isla de la mujer dormida (edición limitada) (Campaña | Ahora por menos) comparte el marco histórico de la Guerra Civil española. Arturo Pérez-Reverte sitúa una historia de amor y aventuras marítimas en el Egeo, mientras que Julia Navarro examina el exilio, la educación y la identidad en territorio soviético.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466390408"
@@ -59,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "963ddff07a55bb16",
-  "origen": "copilot-web"
+  "fuente_hash": "aa2f33e297f6db1a",
+  "origen": "chatgpt-web"
 }

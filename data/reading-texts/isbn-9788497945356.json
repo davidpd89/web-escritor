@@ -4,40 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien quiere leer a Bram Stoker en una edición de 350 páginas de terror. Quien busque una versión juvenil breve encontrará aquí un volumen más extenso y en tapa dura.",
+      "texto": "El terror clásico de Bram Stoker constituye el principal interés de Drácula: 65 (Piel de clásicos). La presentación de Edimat Libros reúne 350 páginas en castellano dentro de su colección de clásicos.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura de Edimat Libros, con 350 páginas. Aguanta mejor la relectura, el préstamo y el paso por la estantería que una cubierta flexible. A cambio, pesa más para llevarlo a diario y se lee con más comodidad en casa que en transporte.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación inmediata es Drácula, también de Bram Stoker, por compartir título y autoría. Drácula: 65 (Piel de clásicos) se distingue por su presentación en tapa dura y sus 350 páginas.",
+      "texto": "Piel de clásicos distingue este volumen de Drácula, otra presentación de la misma obra de Bram Stoker. Cuentos góticos (Álbumes ilustrados) amplía la lectura del autor hacia la narrativa breve de tradición gótica, junto a textos de Mary Shelley y Edgar Allan Poe.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408326816"
+        "isbn-9788408326816",
+        "isbn-9788414073575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9358f7ef2593a94a",
-  "origen": "meta-web"
+  "fuente_hash": "1da6ca8eaddf7d55",
+  "origen": "chatgpt-web"
 }

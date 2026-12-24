@@ -4,41 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jane Austen es la autora de Emma, identificado como 3 (Nueva) en esta edición de Rinoceronte Editora. Se incluye en clásicos y narrativa contemporánea, con 448 páginas y fecha 2026-11-18. Quien busque a Jane Austen en una edición numerada tiene aquí esa referencia concreta.",
+      "texto": "La vertiente romántica de los clásicos de Jane Austen interesa a lectores adultos que buscan narrativa de ambientación histórica. Rinoceronte Editora recupera Emma: 3 (Nueva) en castellano, dentro de su catálogo de clásicos literarios.",
       "evidencias": [
+        "titulo",
         "autores",
-        "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "448 páginas en tapa blanda, Kindle y audiolibro son las tres opciones para Emma: 3 (Nueva). Rinoceronte Editora recoge así impreso, digital y audio.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Persuasión, de Jane Austen, comparte autoría con Emma: 3 (Nueva). La diferencia visible está en el título, Persuasión frente a Emma, y en que esta edición se identifica como 3 (Nueva).",
+      "texto": "Emma (Pocket) ofrece otra presentación de la misma novela de Jane Austen, mientras que Emma: 3 (Nueva) corresponde a la publicación de Rinoceronte Editora. Las obras maestras de Jane Austen (Cofanetto) amplía la lectura a una recopilación de su producción narrativa.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781387858644"
+        "isbn-9791387752606",
+        "isbn-9791388015564"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fdc55727709f42dc",
-  "origen": "meta-web"
+  "fuente_hash": "454efec314523d83",
+  "origen": "chatgpt-web"
 }

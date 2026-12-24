@@ -1,54 +1,46 @@
 {
   "id": "isbn-9788419275844",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y la Orden del Fénix (Harry Potter [edición con ilustraciones de Xavier Bonet] 5): La edición perfecta para los lectores más jóvenes figura como el n.º 5 de la serie de J.K. Rowling, según su título. Está pensada para público infantil y juvenil que afronta un volumen extenso de fantasía y aventuras. Su extensión de 880 páginas exige constancia lectora.",
+      "texto": "Los lectores infantiles de fantasía y aventuras encuentran en este volumen de J.K. Rowling una lectura de 880 páginas. Forma parte de la selección de clásicos infantiles de Salamandra.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Xavier Bonet firma las ilustraciones de este tomo editado por Salamandra el 2025-11-06. A diferencia de otras tiradas de la saga, el subtítulo la presenta como una edición pensada para lectores más jóvenes. Sus 880 páginas mantienen el formato de obra larga en castellano.",
+      "texto": "Xavier Bonet ilustra esta versión de la novela de J.K. Rowling destinada al público infantil, diferenciada de las ediciones conmemorativas del 20º aniversario. Salamandra publicó el volumen en castellano el 6 de noviembre de 2025, con 880 páginas y encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
+        "sinopsis_editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra dispone de este ejemplar en Tapa dura, con 880 páginas y encuadernación rígida. No figura edición paralela en tapa blanda ni en soporte electrónico dentro de los formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la piedra filosofal (Harry Potter [edición con ilustraciones de Xavier Bonet] 1): La edición perfecta para los lectores más jóvenes mantiene el mismo ilustrador y enfoque, pero abre la serie en lugar de situarse en el quinto tomo. Frente a Harry Potter y la Orden del Fénix (Harry Potter [edición de lujo totalmente ilustrada a color] 5) (edición con marcapáginas de regalo): Edición de lujo totalmente ilustrada a color, corresponde a la misma entrega numerada pero con otra línea editorial.",
+      "texto": "Comparte obra con Harry Potter y la Orden del Fénix – Gryffindor (Harry Potter [edición del 20º aniversario] 5). Ambas versiones contienen la misma novela de J.K. Rowling, pero pertenecen a colecciones editoriales diferentes: una dedicada al aniversario y otra ilustrada por Xavier Bonet.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419275806",
-        "isbn-9788418797415",
-        "isbn-9788418174605"
+        "isbn-9788418174605",
+        "isbn-9788478887422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87ad1e12e364d99f",
-  "origen": "gemini-web"
+  "fuente_hash": "67776c22c0e414c3",
+  "origen": "chatgpt-web"
 }

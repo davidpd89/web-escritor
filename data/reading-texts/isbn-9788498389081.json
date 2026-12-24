@@ -1,45 +1,44 @@
 {
   "id": "isbn-9788498389081",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los crimenes de Grindelwald: Guion original de la película: 2 (Harry Potter) está concebido como un guion cinematográfico de J.K. Rowling. El título lo identifica con el n.º 2 y lo vincula a Harry Potter; su formato de guion marca la diferencia respecto a las novelas de fantasía de la serie.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Los crimenes de Grindelwald: Guion original de la película: 2 (Harry Potter) se publicó en tapa dura, con 272 páginas. La edición de Salamandra está en castellano, lleva el ISBN 9788498389081 y tiene fecha de publicación del 28 de noviembre de 2018.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el misterio del príncipe (Harry Potter 6) comparte con Los crimenes de Grindelwald: Guion original de la película: 2 (Harry Potter) la autoría de J.K. Rowling y su vinculación con Harry Potter. La diferencia principal es la forma narrativa: Los crimenes de Grindelwald se identifica expresamente como guion cinematográfico, mientras que Harry Potter y el misterio del príncipe pertenece a la serie numerada de novelas.",
+      "texto": "Grindelwald da nombre a un guion original de la película, tal como anuncia el título completo de J.K. Rowling. El título lo identifica como el n.º 2 dentro de Harry Potter y la ficha lo clasifica entre fantasía y juvenil, con 272 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "272 páginas en tapa dura componen la versión en castellano de Salamandra, fechada el 28 de noviembre de 2018. No figura Kindle, audiolibro ni tapa blanda entre los formatos disponibles para este guion.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Harry Potter y el legado maldito (Harry Potter 8): Partes uno y dos también se presenta dividido en partes, mientras que Los crimenes de Grindelwald: Guion original de la película: 2 (Harry Potter) se anuncia expresamente como guion de película. Harry Potter y la cámara secreta (Harry Potter 2) comparte el número 2 en el título, aunque pertenece a la serie principal de Harry Potter.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788498386363"
+        "isbn-9788466393621",
+        "isbn-9788498386325"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b18c97cfbc11e627",
-  "origen": "copilot-web"
+  "fuente_hash": "0ae3f696da04cd76",
+  "origen": "meta-web"
 }

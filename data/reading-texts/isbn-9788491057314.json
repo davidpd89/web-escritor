@@ -4,38 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos dispuestos a una novela de 720 páginas de Fiódor M. Dostoievski, Crimen y castigo: Ediciones icónicas. Exige varias sesiones y constancia, no una lectura de un fin de semana corto. No encaja con quien busque algo breve o ligero en extensión.",
+      "texto": "Crimen y castigo: Ediciones icónicas interesa a quienes buscan una novela clásica con componentes de misterio dentro de la literatura mundial. Las 720 páginas del volumen de Penguin Clásicos sitúan la lectura entre las propuestas de largo recorrido de Fiódor M. Dostoievski.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 720 páginas forman un volumen grueso de bolsillo, mejor para leer en casa que para llevarlo a diario. En Kindle se evita cargar ese peso y se sigue en el móvil o en un lector. Para una novela así, la pantalla alivia el transporte; el papel deja el ejemplar en la estantería.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "editorial",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El idiota: Ediciones icónicas, de Fiódor M. Dostoievski, por compartir autor y presentación en Ediciones icónicas. La diferencia está en la novela elegida: Crimen y castigo: Ediciones icónicas frente a El idiota: Ediciones icónicas. Sirve para decidir qué título del autor se lee primero dentro de la misma línea editorial.",
+      "texto": "Crimen y castigo: Ediciones icónicas y Memorias del subsuelo (edición de lujo ilustrada) (Pensamiento) ofrecen dos acercamientos a la narrativa de Fiódor M. Dostoievski. El primero incorpora elementos de misterio, mientras que el segundo presenta una novela de orientación filosófica acompañada de ilustraciones.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491056270",
-        "isbn-9788491058175"
+        "isbn-9788430628742"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5ca04868de73d57",
-  "origen": "meta-web"
+  "fuente_hash": "a2755bd426a097df",
+  "origen": "chatgpt-web"
 }

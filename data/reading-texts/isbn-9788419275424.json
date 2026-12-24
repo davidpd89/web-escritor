@@ -4,65 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores juveniles de fantasía y aventuras que siguen los conflictos entre clanes de gatos guerreros. La profecía, la amenaza del Bosque Oscuro y una batalla por la supervivencia marcan el conflicto; se aleja de las historias infantiles centradas en situaciones cotidianas.",
+      "texto": "Juvenil es el tramo de este cierre de El augurio de las estrellas, pensado para quien sigue a Glayo, Ala de Tórtola y Leonado frente a los alumnos de Estrella de Tigre dentro del Bosque Oscuro. El título lo identifica como el n.º 6 del arco, de modo que exige conocer los clanes y la profecía de los Tres.",
       "evidencias": [
+        "titulo",
         "edad_recomendada",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Salamandra presenta la obra de Erin Hunter en rústica con solapas. Sus 352 páginas están escritas en castellano y corresponden al cierre del ciclo de El augurio de las estrellas.",
+      "texto": "Salamandra publica este volumen en castellano con fecha 2026-11-05 y encuadernación en tapa blanda con solapas. En sus 352 páginas reúne el sexto tramo de El augurio de las estrellas bajo el sello de Erin Hunter.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "autores",
+        "editorial",
         "edicion",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se lee como una novela de aventuras, siguiendo los preparativos de los clanes y el enfrentamiento anunciado por la profecía. La lectura avanza mediante los acontecimientos narrados, sin una dinámica de juego asociada al libro; el conflicto gira alrededor de los guerreros y su supervivencia.",
+      "texto": "La lectura de este tomo se apoya en el seguimiento continuo de los clanes felinos y en la espera del cuarto guerrero señalado por la profecía. Conviene tener presentes los conflictos previos entre los guerreros de clan y el Bosque Oscuro para ubicar cada batalla.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "La clasificación editorial es juvenil y el libro contiene 352 páginas de fantasía y aventuras. La edición física está publicada en castellano, en tapa blanda con solapas, y desarrolla una amenaza contra los clanes que desemboca en una batalla por la supervivencia.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "categorias",
-        "edicion",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas permite leer las 352 páginas en un volumen físico que puede guardarse junto a otras entregas. Kindle ofrece la misma obra en formato digital para llevarla en el móvil o en un lector electrónico, sin transportar el ejemplar impreso.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Los Gatos Guerreros: Comienzan las profecías (una novela gráfica) (COMIC) comparte autoría con esta obra de Erin Hunter y pertenece al universo de Los Gatos Guerreros, pero utiliza la novela gráfica en lugar de la narración en prosa. Indomables 1. El despertar de la magia, también de Erin Hunter, presenta conflictos entre gatas en un mundo dividido, mientras aquí el enfrentamiento implica a clanes de guerreros y una profecía.",
+      "texto": "Con Los Gatos Guerreros: Comienzan las profecías (una novela gráfica) (COMIC) comparte el universo de clanes felinos de Erin Hunter, pero aquí el desarrollo se apoya en 352 páginas de prosa y en el desenlace de El augurio de las estrellas. Frente a Indomables 1. El despertar de la magia, que arranca con dos gatas huérfanas en una ciudad hostil, este volumen concentra el conflicto en la supervivencia de los clanes.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410647121",
@@ -70,8 +46,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "edad_y_formato: repite otro bloque",
+    "que_formato_elegir: «Quien prefiera» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
+    "faltan módulos: edad_y_formato, que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "23cbb641fa6aa6a4",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

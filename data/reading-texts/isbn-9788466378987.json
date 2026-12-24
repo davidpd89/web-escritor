@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "96 páginas bastan a Stefan Zweig para plantear Novela de ajedrez dentro de Contemporánea | Narrativa. El lector buscado es el que quiere entrar en Zweig por una narración corta con el ajedrez en el título, publicada por Penguin Bolsillo el 14 de mayo de 2025. No es una lectura de memorias ni de vidas ajenas, sino una novela concentrada.",
+      "texto": "Novela de ajedrez (Contemporánea | Narrativa) se resuelve en 96 páginas de Stefan Zweig, adecuada para quien busca una ficción breve y cerrada en castellano. El desarrollo condensado favorece una lectura seguida sin tramas secundarias.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
         "titulo",
-        "editorial",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo lo ofrece como libro de bolsillo en tapa blanda. La extensión queda en 96 páginas y no figuran Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Penguin Bolsillo distribuye esta edición en Tapa blanda bajo Libro de bolsillo · Penguin Bolsillo, con fecha de 2025-05-14. Sus 96 páginas conforman la única presentación registrada, sin alternativa en tapa dura ni digital.",
       "evidencias": [
         "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con El mundo de ayer (Contemporánea | Narrativa), este título se aparta del relato de una vida y se queda en una novela breve sobre ajedrez. Tres poetas de sus vidas (Contemporánea | Narrativa) comparte autor y colección, pero anuncia tres vidas de poetas en lugar de una partida como eje.",
+      "texto": "Respecto a Novela de ajedrez: 10, de Stefan Zweig: Novela de ajedrez: 10, de Stefan Zweig, conserva el mismo argumento central pero se inserta en la colección de bolsillo de 2025. En contraste con Carta de una desconocida (Clásicos ilustrados), de Stefan Zweig: Carta de una desconocida (Clásicos ilustrados), de Stefan Zweig, prescinde del planteamiento ilustrado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "edicion",
+        "fecha_publicacion"
       ],
       "enlaces": [
-        "isbn-9788466378970",
-        "isbn-9788466379007"
+        "isbn-9788495359452",
+        "isbn-9788418933554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5585bcc9721572fc",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

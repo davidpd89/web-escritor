@@ -4,37 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "40 páginas de busca y encuentra orientan Harry Potter. Un libro de busca y encuentra (Harry Potter) a público infantil. Quien busque una novela seguida encontrará una actividad visual breve.",
-      "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Buscar y encontrar es la actividad que anuncia el título en 40 páginas. Se usa mirando cada página y localizando elementos, en solitario o compartiendo la búsqueda.",
+      "texto": "Los pequeños lectores interesados en el universo fantástico de Harry Potter encontrarán aquí un libro de actividades de J.K. Rowling. Sus 40 páginas combinan el interés por la fantasía infantil con los juegos de búsqueda.",
       "evidencias": [
         "titulo",
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra lo publica en tapa dura con 40 páginas de actividad visual. La cubierta rígida protege un libro que se abre, se mira y se repite sobre una mesa; no es un formato de lectura seguida para llevar en el bolsillo.",
+      "modulo": "como_se_utiliza",
+      "texto": "La actividad central consiste en buscar y encontrar elementos relacionados con Harry Potter. El planteamiento pertenece a los juegos de observación y localización visual dentro de la literatura infantil.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Duelo con varitas (Harry Potter): Guía oficial de hechizos para aprendices de magia, de J.K. Rowling, incluye dos varitas interactivas. Harry Potter. Un libro de busca y encuentra (Harry Potter) se limita a buscar en sus páginas.",
+      "texto": "Duelo con varitas (Harry Potter): Guía oficial de hechizos para aprendices de magia comparte el componente lúdico del universo creado por J.K. Rowling. Su actividad interactiva incorpora dos varitas y gira alrededor de los hechizos, mientras que este volumen se centra en los juegos de búsqueda.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "genero_amazon"
       ],
       "enlaces": [
         "isbn-9788419868800"
@@ -43,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "900944f571bf02e7",
-  "origen": "meta-web"
+  "fuente_hash": "961959a7828618a4",
+  "origen": "chatgpt-web"
 }

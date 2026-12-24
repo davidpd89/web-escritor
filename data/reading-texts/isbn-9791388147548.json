@@ -4,47 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Siete agujas de coser presenta una historia coral protagonizada por mujeres de distintas edades y circunstancias personales. El título la identifica como el n.º 1 de Siete agujas de coser, y su argumento reúne amistad femenina, conflictos familiares y cambios vitales alrededor de una academia de costura.",
+      "texto": "La amistad femenina y la recuperación de la autonomía personal son los principales intereses de lectura de esta novela. Amelia afronta la viudedad después de una vida condicionada por su marido, mientras que Laura intenta compaginar sus responsabilidades profesionales y familiares con sus propias necesidades.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Madrid, en 1991, es el escenario de una narración construida alrededor de siete personajes femeninos. Julia quiere abrir una academia de costura, Amelia afronta la viudedad y Laura intenta conciliar sus responsabilidades profesionales y familiares; sus historias se entrecruzan a través de las clases.",
+      "texto": "Ambientada en Madrid en 1991, la novela construye una historia coral alrededor de una academia de costura. Julia quiere convertir en profesión la afición que heredó de su madre, y las experiencias de sus alumnas introducen conflictos familiares, sentimentales y generacionales.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La firma de Lucía Chacón caracteriza esta edición especial de Siete agujas de coser, publicada por Penguin Bolsillo. El volumen contiene 560 páginas, está encuadernado en tapa dura y tiene como fecha editorial el 11 de marzo de 2027.",
+      "texto": "La firma de Lucía Chacón distingue esta edición especial publicada por Penguin Bolsillo. El volumen tiene 560 páginas, encuadernación en tapa dura y fecha de publicación del 11 de marzo de 2027.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Siete agujas de coser ofrece cuatro formatos: tapa dura, tapa blanda, Kindle y audiolibro. La tapa dura corresponde al volumen de Penguin Bolsillo, mientras que la tapa blanda cambia la encuadernación; Kindle permite leer la versión digital y el audiolibro ofrece la narración sonora.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "formatos_disponibles"
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Trilogía Siete agujas de coser: (edición estuche con: Siete agujas de coser | Los días que cosemos juntas | El atelier de la calle Lagasca) (Best Seller | Ficción) comparte con Siete agujas de coser la obra inicial de Lucía Chacón. La diferencia está en el contenido: el estuche reúne tres títulos, mientras que esta edición corresponde únicamente a Siete agujas de coser.",
+      "texto": "El mismo relato forma parte de Trilogía Siete agujas de coser: (edición estuche con: Siete agujas de coser | Los días que cosemos juntas | El atelier de la calle Lagasca) (Best Seller | Ficción). Ambas opciones permiten comenzar la historia de la academia de costura, pero el estuche reúne también las novelas posteriores, mientras que este volumen contiene la entrega inicial firmada.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -54,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1ecd99a49400a98",
-  "origen": "copilot-web"
+  "fuente_hash": "9199b802ef0f79ba",
+  "origen": "chatgpt-web"
 }

@@ -4,32 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que buscan una novela romántica contemporánea escrita por Elísabet Benavent y publicada en 2026. La edición de tapa blanda de bolsillo la hace fácil de llevar y adecuada para lecturas ligeras en cualquier momento. No es recomendable para quienes prefieren géneros de terror, ciencia ficción o relatos infantiles.",
+      "texto": "Mi isla y Toda la verdad de mis mentiras aparecen reunidos bajo el rótulo Un verano con Elísabet Benavent. Penguin Bolsillo lo sitúa en romance y lo presenta en libro de bolsillo en castellano.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "formato_edicion",
-        "fecha_publicacion",
-        "editorial"
+        "editorial",
+        "edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparada con Cómo (no) escribí nuestra historia (edición limitada) (Campaña | Ahora por menos) y con El arte de engañar al karma (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados), ambas obras también son de Elísabet Benavent y comparten un tono romántico y contemporáneo. Sin embargo, la primera se presenta en edición limitada con contenido extra, mientras que la segunda incorpora cantos tintados y un formato de coleccionista, a diferencia de la edición de bolsillo de este libro que se centra en la lectura sencilla.",
+      "texto": "Toda la verdad de mis mentiras (edición especial serie Netflix) (Best Seller | Ficción) comparte una de las dos obras nombradas en el título de este volumen. Frente a ese título único, Un verano con Elísabet Benavent. Mi isla · Toda la verdad de mis mentiras: Dos maneras de vivirlo (Best Seller | Ficción) suma también Mi isla.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466394758",
-        "isbn-9788466380836"
+        "isbn-9788466395014"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1b1d4d2b46c7ad0e",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "origen": "meta-web"
 }

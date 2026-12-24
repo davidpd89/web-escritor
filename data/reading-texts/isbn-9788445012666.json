@@ -4,39 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una lectura breve de terror de H. P. Lovecraft, de 96 páginas. Quien prefiera una recopilación amplia o evite el género puede quedarse corto con este volumen.",
+      "texto": "Quienes buscan una aproximación breve a los clásicos narrativos de H. P. Lovecraft tienen en La llamada de Cthulhu un volumen de 96 páginas. Austral Editorial lo publica dentro de su oferta de relatos clásicos.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Austral Editorial encaja con un libro breve de terror de 96 páginas que se puede terminar en pocas sesiones y llevar en un bolso sin apenas peso. Su cubierta flexible se dobla con más facilidad en la mochila, por lo que para regalarlo o guardarlo durante años conviene tratarlo con más cuidado que un volumen rígido.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Cuentos de Terror / Horror Stories, de H. P. Lovecraft, por autoría y por el terror que anuncia el título. Este se concentra en La llamada de Cthulhu y aquel se presenta como conjunto de cuentos.",
+      "texto": "La llamada de Cthulhu y El color que cayó del cielo (Ficción Kids) incluye el mismo título narrativo junto a otro relato de H. P. Lovecraft. La edición de Austral Editorial presenta La llamada de Cthulhu en un volumen de 96 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9786073878524"
+        "isbn-9788427251670"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66a24f1ec75dacc4",
-  "origen": "meta-web"
+  "fuente_hash": "acab031e8e372db9",
+  "origen": "chatgpt-web"
 }

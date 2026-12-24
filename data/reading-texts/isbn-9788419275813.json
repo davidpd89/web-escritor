@@ -4,55 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 2 de Harry Potter [edición con ilustraciones de Xavier Bonet], pensado para quien continúa la fantasía de J.K. Rowling tras el arranque del ciclo. Cuenta con 320 páginas en castellano editadas por Salamandra. Resulta más adecuada para quienes ya conocen el punto de partida de la serie que para una primera toma de contacto aislada.",
+      "texto": "Quienes leen aventuras fantásticas infantiles de J.K. Rowling tienen en Harry Potter y la cámara secreta una lectura de 320 páginas. La obra pertenece también al ámbito de los clásicos de la literatura infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Salamandra editó en 2024 esta entrega ilustrada por Xavier Bonet con ISBN 9788419275813. Sus 320 páginas se presentan en tapa dura y bajo la orientación declarada hacia los lectores más jóvenes. Es la contrapartida en ese sello frente a reediciones de bolsillo centradas en la portada.",
+      "texto": "Salamandra publicó el 6 de junio de 2024 esta versión de Harry Potter y la cámara secreta ilustrada por Xavier Bonet. La presentación combina el texto en castellano con una encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra ofrece únicamente tapa dura en Harry Potter y la cámara secreta (Harry Potter [edición con ilustraciones de Xavier Bonet] 2): La edición perfecta para los lectores más jóvenes. La encuadernación rígida alberga 320 páginas en castellano. Quien busque edición de bolsillo o audio no encontrará esos formatos.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Harry Potter y la piedra filosofal (Harry Potter [edición con ilustraciones de Xavier Bonet] 1), conserva a Xavier Bonet pero pasa al tomo 2. Con Harry Potter y la cámara secreta (edición con portada de Jonny Duddle) coincide en entrega y cambia la estética de cubierta.",
+      "texto": "Harry Potter y el prisionero de Azkaban (edición MinaLima) (Harry Potter [ediciones ilustradas interactivas] 3): Un precioso libro regalo profusamente ... y repleto de mágicas sorpresas interactivas comparte el planteamiento ilustrado de las novelas de Harry Potter. Además de tratarse de otra entrega, incorpora elementos interactivos que distinguen su propuesta editorial de la versión con ilustraciones de Xavier Bonet.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419275806",
-        "isbn-9788466393645"
+        "isbn-9788419275202",
+        "isbn-9788418173028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4357762c48097377",
-  "origen": "gemini-web"
+  "fuente_hash": "5d9582d0987bedfb",
+  "origen": "chatgpt-web"
 }

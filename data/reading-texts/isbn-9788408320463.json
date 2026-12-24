@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de Stefan Zweig agrupa piezas breves en 144 páginas de Austral Editorial. La fecha editorial es el 27 de mayo de 2026, según consta en formato 2026-05-27, y el plural del título marca una lectura por cuentos. Encaja con quien quiere probar a Zweig en textos cortos reunidos, sin pasar a un pack extenso.",
+      "texto": "Relatos breves en 144 páginas orientan este volumen de Stefan Zweig hacia quien prefiere piezas cortas frente a una novela larga. Austral Editorial lo reúne en castellano dentro de su catálogo de clásicos.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "editorial",
-        "fecha_publicacion",
-        "autores"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Austral Editorial lo edita en tapa blanda con 144 páginas. No aparecen Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Austral Editorial ofrece Cuentos de Stefan Zweig únicamente en Tapa blanda, con 144 páginas fechadas el 2026-05-27. No figura edición Kindle ni audiolibro asociada a esta referencia.",
       "evidencias": [
+        "titulo",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pack Las Mejores Obras de Stefan Zweig: 0 también reúne obras, pero se anuncia como pack y selección de mejores obras. Mendel el de los libros: 33 se centra en Mendel, mientras que aquí manda el plural cuentos.",
+      "texto": "Amok figura entre las obras cercanas de Stefan Zweig en el catálogo, con un enfoque de pieza breve similar al de este volumen. Cuentos completos: 337 (Voces / Literatura) reúne un corpus más amplio que esta selección de 144 páginas.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410067639",
-        "isbn-9788496834903"
+        "isbn-9788483933251",
+        "isbn-9781021186362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f6d754ad03543797",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

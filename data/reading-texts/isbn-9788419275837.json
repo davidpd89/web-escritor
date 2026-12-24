@@ -4,52 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 4 de Harry Potter, con ilustraciones de Xavier Bonet, pensado para quienes siguen la serie de J.K. Rowling en castellano. Su extensión de 656 páginas en Salamandra supone un tramo largo dentro de la colección. Funciona para lectores que ya conocen el recorrido previo de la obra y buscan esa entrega concreta.",
+      "texto": "Dentro de la literatura infantil, este volumen de J.K. Rowling combina fantasía y aventuras en una lectura de 656 páginas. Salamandra lo incorpora a su selección de clásicos para el público infantil.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
+        "genero_amazon",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Salamandra publicó esta entrega el 10 de julio de 2025 bajo el ISBN 9788419275837 con ilustraciones de Xavier Bonet. Reúne 656 páginas en tapa dura dentro de la línea de Harry Potter orientada a lectores jóvenes. Se distingue de otras tiradas por esa fecha de salida y el trabajo gráfico indicado en el título.",
+      "texto": "Las ilustraciones de Xavier Bonet pertenecen a la colección de Harry Potter destinada a los lectores infantiles, diferenciada de la colección de ediciones ilustradas interactivas. Este volumen de J.K. Rowling reúne 656 páginas en castellano y fue publicado por Salamandra el 10 de julio de 2025 con encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
+        "sinopsis_editorial",
         "fecha_publicacion",
         "numero_paginas",
         "formato_edicion",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el único formato disponible para este ISBN de Salamandra, con un volumen de 656 páginas. Quien busque esta edición con ilustraciones de Xavier Bonet no dispone de alternativa en tapa blanda, Kindle o audiolibro en esta ficha.",
-      "evidencias": [
-        "formato_edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Harry Potter y la piedra filosofal (Harry Potter [edición con ilustraciones de Xavier Bonet] 1): La edición perfecta para los lectores más jóvenes, este volumen comparte ilustrador y editorial, pero el título lo identifica como el n.º 4 frente al n.º 1. Con Harry Potter y el cáliz de fuego (Harry Potter [ediciones ilustradas interactivas] 4): Un precioso libro regalo profusamente ilustrado a color y repleto de mágicas sorpresas interactivas coincide en entrega, aunque cambia el planteamiento de edición interactiva con sorpresas.",
+      "texto": "Pertenece a la misma colección ilustrada que Harry Potter y la cámara secreta (Harry Potter [edición con ilustraciones de Xavier Bonet] 2): La edición perfecta para los lectores más jóvenes. Ambos títulos comparten ilustrador y público infantil, pero corresponden a novelas diferentes de J.K. Rowling.",
       "evidencias": [
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419275806",
-        "isbn-9788419868497",
-        "isbn-9788498389944"
+        "isbn-9788419275813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dab035c80f05885e",
-  "origen": "gemini-web"
+  "fuente_hash": "9bb5a0d7a5062525",
+  "origen": "chatgpt-web"
 }

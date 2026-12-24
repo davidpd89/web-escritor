@@ -4,55 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paul Sheldon inmovilizado en casa de Annie Wilkes sitúa la tensión en un encierro y una dependencia extrema. Quien evita escenas de dolor, cautiverio y amenaza constante puede encontrarla demasiado opresiva.",
+      "texto": "Paul Sheldon, atrapado tras un accidente por Annie Wilkes en una casa remota, centra este caso de encierro y obsesión literaria. Stephen King plantea un pulso psicológico en torno a la supervivencia de un escritor. Quienes prefieren tramas sobrenaturales amplias o pueblos enteros bajo asedio encuentran aquí un foco cerrado en dos personajes.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Stephen King encierra a Paul Sheldon, inmovilizado tras un accidente, en la casa de montaña de Annie Wilkes. Ella había sido enfermera y era su fan número uno, y el peligro aumenta cuando sabe qué hizo él con Misery Chastain.",
+      "texto": "Terror y suspense de cámara se cruzan en la relación entre un autor inmovilizado y su fan más peligrosa. El conflicto gira en torno a la exigencia de resucitar a Misery Chastain a cambio de analgésicos. Las 408 páginas sostienen una tensión constante sin salir de la montaña.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo anuncia para 2027-04-08 una edición especial con cantos pintados en tapa dura. Tiene 408 páginas y se presenta también como edición con cantos tintados.",
+      "texto": "Cuatrocientas ocho páginas en tapa dura con cantos pintados distinguen este tiraje de Penguin Bolsillo. Identificada con el ISBN 9788466395540 y fecha prevista del 2027-04-08, reúne la novela en castellano dentro de la campaña de ediciones especiales.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
         "titulo",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 408 páginas, la tapa dura conserva los cantos pintados y aguanta bien en estantería o como regalo. Kindle facilita llevarla fuera de casa y el audiolibro permite seguirla sin leer en pantalla.",
+      "texto": "Tapa dura de 408 páginas, Kindle y audiolibro forman el catálogo de formatos de esta entrega de Penguin Bolsillo. El volumen impreso fija la encuadernación con cantos tintados, mientras las opciones digitales y de audio replican el texto en castellano.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Casa Negra (El Talismán 2) (Éxitos), comparte autoría de Stephen King, aunque aquel suma a Peter Straub. Aquí el peso recae en Paul Sheldon y Annie Wilkes, sin coautoría.",
+      "texto": "El resplandor (edición especial con cantos pintados) (Campaña | Edición con cantos tintados), de Stephen King comparte el aislamiento invernal en un recinto cerrado, pero incorpora lo sobrenatural frente al encierro humano de Annie Wilkes. It (edición especial · cantos tintados) (Campaña | Edición con cantos tintados), de Stephen King amplía el foco hacia una amenaza cíclica sobre un pueblo entero.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788401040290"
+        "isbn-9788466393164",
+        "isbn-9788466394697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c7e290513a71705c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

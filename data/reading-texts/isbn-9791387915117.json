@@ -3,52 +3,29 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Dublín e Irlanda (GUIARAMA COMPACT) está pensada para quienes preparan una visita breve a Dublín y otros lugares de Irlanda. Elisa Blanco Barba combina recorridos urbanos por el Trinity College y la Guinness Storehouse con excursiones a los acantilados de Moher y la península de Dingle.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "temas_y_enfoque",
-      "texto": "La combinación de patrimonio urbano y paisajes costeros define los recorridos de Dublín e Irlanda (GUIARAMA COMPACT). Elisa Blanco Barba dedica atención al Trinity College, la National Gallery of Ireland y la Guinness Storehouse, además de proponer visitas a la península de Dingle y los acantilados de Moher. La cartografía permite relacionar estos destinos con sus respectivas zonas geográficas.",
+      "texto": "El recorrido articula monumentos urbanos, paisajes costeros y servicios esenciales para moverse por el territorio. Combina fichas de visita con un apartado de informaciones prácticas y cartografía, entre la que sobresale un plano desplegable de Dublín. El enfoque prioriza la planificación operativa sobre el ensayo o la crónica extensa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Anaya Touring publica Dublín e Irlanda (GUIARAMA COMPACT) en tapa blanda, con 168 páginas en castellano. Esta edición incorpora un plano desplegable de Dublín, mapas de los principales destinos turísticos de Irlanda y un diseño de cubierta renovado.",
+      "texto": "Anaya Touring publica Dublín e Irlanda (GUIARAMA COMPACT) en tapa blanda con 168 páginas y un rediseño de cubierta. El volumen reúne en un solo cuerpo de consulta los mapas y la sección práctica previstos para la edición en castellano.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
         "sinopsis_editorial"
       ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Formentera Vuelta a la isla (Guia & Mapa) comparte con Dublín e Irlanda (GUIARAMA COMPACT) el planteamiento de guía territorial apoyada en cartografía. La primera concentra su recorrido en Formentera, mientras Elisa Blanco Barba abarca Dublín y distintos enclaves de Irlanda, con información sobre visitas culturales y espacios naturales.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
-      ],
-      "enlaces": [
-        "isbn-9791388246180"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: copia 8 palabras seguidas de la sinopsis",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "fuente_hash": "9ed4e6577903875d",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

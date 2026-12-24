@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y juveniles interesados en ampliar sus conocimientos sobre el universo de Harry Potter mediante cuentos, criaturas imaginarias y deportes mágicos. Quienes busquen una novela con una trama continuada encontrarán una colección de textos independientes con distintas estructuras.",
+      "texto": "La Biblioteca de Hogwarts reúne lecturas infantiles de fantasía para conocer aspectos complementarios del universo de Harry Potter. Combina el estudio de las criaturas mágicas, la historia del quidditch y la tradición de los cuentos entre los magos.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Bolsillo presenta en un estuche tres obras en castellano y tapa blanda. Reúne un repertorio de criaturas mágicas actualizado con nuevas especies, un volumen dedicado a la historia del quidditch y una colección de cuentos con comentarios, notas e ilustraciones.",
+      "texto": "El estuche de Penguin Bolsillo agrupa los volúmenes de la Biblioteca de Hogwarts en formato de bolsillo. Entre sus contenidos figuran el prólogo de Newt Scamander al compendio de animales y los comentarios de Albus Dumbledore a los cuentos traducidos ficticiamente por Hermione Granger, además de notas e ilustraciones de J.K. Rowling.",
       "evidencias": [
+        "titulo",
         "editorial",
         "edicion",
-        "idioma",
-        "formatos_disponibles",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter) comparte autoría y universo ficticio con este estuche. La edición individual se concentra en las criaturas mágicas, mientras que la colección añade cuentos tradicionales de ese mundo y contenidos sobre su deporte característico.",
+      "texto": "Harry Potter (estuche Envío especial - Correo por Lechuza) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]): Contiene las tres primeras novelas reúne el comienzo de la historia principal. Ambos estuches pertenecen al mismo universo, pero el de la Biblioteca de Hogwarts contiene textos complementarios que desarrollan sus costumbres, conocimientos y tradiciones literarias.",
       "evidencias": [
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466395687",
         "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2e244a0ece8a1db",
+  "fuente_hash": "54084b25b455e020",
   "origen": "chatgpt-web"
 }

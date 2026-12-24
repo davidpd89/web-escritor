@@ -4,62 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jane Austen firma Sanditon: Nueva traducción al español: 84 (Clasicos en espanol), un fragmento de novela articulado en prólogo y doce capítulos. Encaja con lectores atraídos por la prosa de la autora en castellano.",
+      "texto": "Quienes buscan explorar la producción novelística de Jane Austen más allá de sus obras completas encontrarán aquí un fragmento narrativo. Su carácter fragmentario resulta especialmente relevante para lectores interesados en los textos inconclusos de la autora.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El tono de novela inacabada de Jane Austen marca Sanditon: Nueva traducción al español: 84 (Clasicos en espanol), entre la tradición literaria clásica y la narrativa en español. Su lectura se acerca a una pieza breve de autoría reconocida más que a una novela cerrada.",
+      "texto": "El carácter fragmentario de este clásico de Jane Austen determina la experiencia de lectura: se trata de una novela inconclusa, no de una narración con un desenlace desarrollado. El contenido se organiza en 12 capítulos precedidos por un prólogo. Su adscripción al humor permite situarlo dentro de la vertiente cómica de la narrativa de la autora.",
       "evidencias": [
-        "titulo",
         "autores",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Rosetta Edu publica Sanditon: Nueva traducción al español: 84 (Clasicos en espanol) en tapa blanda, con 80 páginas e ISBN 9781836472674. Su fecha de publicación editorial corresponde a diciembre de 2026.",
+      "texto": "Rosetta Edu publica una nueva traducción al castellano dentro de su colección de clásicos en español. La presentación en rústica ocupa 80 páginas y lleva el número 84 de la colección.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda · Rosetta Edu es el único formato indicado para Sanditon: Nueva traducción al español: 84 (Clasicos en espanol), con 80 páginas. No se enumeran ediciones bilingües ni digitales.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sanditon - Sanditon: Texto paralelo bilingüe - Bilingual edition: Inglés - Español / English - Spanish: 81 (Ediciones Bilingues), de Jane Austen recoge la misma obra con cotejo inglés-español, mientras Sanditon: Nueva traducción al español: 84 (Clasicos en espanol) se presenta solo en castellano. Frente a Mansfield Park (Clásicos), de Jane Austen, este título ofrece un tramo inconcluso de 80 páginas.",
+      "texto": "Sanditon - Sanditon: Texto paralelo bilingüe - Bilingual edition: Inglés - Español / English - Spanish: 81 (Ediciones Bilingues) contiene el mismo fragmento narrativo. La diferencia reside en la presentación lingüística: reúne el texto inglés y su traducción española, mientras que este volumen ofrece una nueva traducción al castellano.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781836472704",
-        "isbn-9788410481206"
+        "isbn-9781836472704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3ef0d86dfb83709",
-  "origen": "gemini-web"
+  "fuente_hash": "316b1b1d6e298eeb",
+  "origen": "chatgpt-web"
 }

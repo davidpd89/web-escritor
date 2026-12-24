@@ -4,43 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en acontecimientos insólitos, personajes singulares y curiosidades de la historia española. Su carácter documental lo aleja de las antologías de ficción fantástica y de las narraciones sobrenaturales concebidas como entretenimiento.",
+      "texto": "Procesos judiciales, crónicas antiguas y pliegos de cordel articulan el interés de Gabinete maravilloso de curiosidades y fenómenos del Dr. Carabba para lectores atraídos por lo insólito documentado en España. Cada caso cierra con una referencia bibliográfica que remite a su origen documental.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina sucesos extraordinarios desde una perspectiva histórica y documental. Recurre a expedientes judiciales, publicaciones periodísticas, investigaciones científicas y testimonios escritos de carácter popular. Cada relato termina con referencias bibliográficas que permiten consultar su procedencia.",
+      "texto": "Sucesos y personajes extraordinarios de distintos puntos de España se examinan aquí cruzando prensa, estudios científicos y estampas populares. Teodoro Carabba defiende el valor de los impresos antiguos como vía por la que circulaban noticias entre la población.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 164 páginas en tapa blanda permiten alternar la lectura continuada con la consulta de episodios individuales. El formato impreso facilita volver a las referencias bibliográficas que acompañan a cada relato.",
+      "texto": "Edición en rústica de Editorial Páramo con 164 páginas, fechada el 2026-11-15 en castellano, define el único soporte disponible para Gabinete maravilloso de curiosidades y fenómenos del Dr. Carabba. La ficha no contempla alternativa en tapa dura ni edición electrónica.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con Bella ciao: Historia de un himno popular: 32 (Tascabili) el interés por las manifestaciones culturales del pasado. El libro de Teodoro Carabba reúne acontecimientos extraordinarios procedentes de distintos lugares, mientras que el de Marcello Flores concentra su atención en la historia de una canción popular.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788410435292"
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "464ba213b079ccde",
-  "origen": "chatgpt-web"
+  "fuente_hash": "be9d3db4660542b1",
+  "origen": "gemini-web"
 }

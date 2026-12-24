@@ -1,57 +1,37 @@
 {
   "id": "isbn-9788418173110",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "El título identifica Harry Potter y el cáliz de fuego como el n.º 4 de Harry Potter, por lo que permite situar esta obra de J.K. Rowling dentro de la serie. Pertenece a la fantasía y las aventuras juveniles y esta versión se reconoce por la portada ilustrada por Jonny Duddle.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "esta_edicion",
-      "texto": "Jonny Duddle firma la ilustración de portada que identifica esta versión de Harry Potter y el cáliz de fuego. Penguin Bolsillo la publicó el 2020-06-04 en castellano, dentro de su línea de libros de bolsillo, con una extensión de 672 páginas.",
+      "texto": "Jonny Duddle firma la ilustración de cubierta de esta versión en castellano. Penguin Bolsillo publicó el volumen el 4 de junio de 2020, con encuadernación en tapa blanda y presentación de bolsillo.",
       "evidencias": [
         "titulo",
         "editorial",
         "fecha_publicacion",
-        "idioma",
+        "formato_edicion",
         "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 4) se presenta en tapa blanda, como libro de bolsillo de Penguin Bolsillo. El volumen tiene 672 páginas y corresponde a la edición castellana de esta entrega de J.K. Rowling.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el prisionero de Azkaban (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 3) comparte con Harry Potter y el cáliz de fuego la misma línea de portadas de Jonny Duddle. El título identifica el primero como el n.º 3 y el segundo como el n.º 4 de Harry Potter, de modo que corresponden a entregas distintas dentro de una presentación editorial común.",
+      "texto": "Dentro de la misma colección de cubiertas ilustradas, Harry Potter y el prisionero de Azkaban (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 3) corresponde a la entrega anterior. Ambos títulos mantienen la identidad gráfica de Jonny Duddle, pero ocupan posiciones consecutivas en la serie de J.K. Rowling.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418173028",
-        "isbn-9788418796746"
+        "isbn-9788418173028"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: título: «El título identifica» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "240d154c42fa199a",
-  "origen": "copilot-web"
+  "fuente_hash": "d5279b0d112f747f",
+  "origen": "chatgpt-web"
 }

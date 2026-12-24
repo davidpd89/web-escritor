@@ -4,36 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un estuche con El camino de los reyes, Palabras radiantes y Juramentada se dirige a quien quiere reunir varios volúmenes. Quien busque un solo libro ligero puede preferir una edición individual.",
+      "texto": "El camino de los reyes, Palabras radiantes y Juramentada forman el contenido de este estuche. Responde al interés por comenzar El Archivo de las Tormentas y reunir varias novelas de aventuras fantásticas de Brandon Sanderson en una misma compra.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Estuche en tapa blanda y libro de bolsillo: esa es la presentación disponible. Reúne El camino de los reyes, Palabras radiantes y Juramentada, según el título. Su uso natural es conservar el conjunto en casa, no llevarlo entero a diario.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "titulo"
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El camino de los reyes (El Archivo de las Tormentas 1) comparte autor, Brandon Sanderson, y aparece también dentro de este estuche. La diferencia está entre un volumen suelto y el conjunto reunido.",
+      "texto": "La continuación del conjunto se encuentra en El Ritmo de la Guerra (El Archivo de las Tormentas 4) (Best Seller | Ficción). El estuche agrupa las novelas anteriores, mientras que ese volumen permite avanzar en la misma serie sin adquirir nuevamente los títulos incluidos.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466657662"
+        "isbn-9788413148649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7f846bd549617dc",
-  "origen": "meta-web"
+  "fuente_hash": "5a533a79ac0c0e1e",
+  "origen": "chatgpt-web"
 }

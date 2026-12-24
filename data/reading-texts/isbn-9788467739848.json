@@ -4,43 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Heidi encaja con público infantil que puede seguir una adaptación de Sara Torrico en 72 páginas. No es la opción de quien busque un cuento de pocas páginas ni una novela para adultos.",
+      "texto": "Setenta y dos páginas de lectura breve reúne Heidi, de Sara Torrico, con un tono pensado para público infantil dentro de Susaeta Ediciones. Responde a quienes buscan un relato corto de autoría de Sara Torrico publicado en enero de 2015.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Heidi consta solo en tapa dura, en edición de Susaeta Ediciones y en castellano. Sus 72 páginas dan un libro infantil con más recorrido que un cuento corto, pero todavía fácil de llevar y prestar. La cubierta rígida ayuda si va a pasar por varias manos.",
+      "texto": "Tapa dura y 72 páginas identifican la edición en castellano de Heidi registrada con el ISBN 9788467739848. Susaeta Ediciones no lista otras variantes en formatos disponibles para esta ficha.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
+        "formato_edicion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "titulo",
+        "isbn13",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los tres cerditos comparte Adaptación de Sara Torrico y público infantil. La diferencia visible está en el personaje y el planteamiento del título, Heidi frente a Los tres cerditos. Este volumen suma 72 páginas, así que pide más continuidad que un cuento breve.",
+      "texto": "Los tres cerditos, de Sara Torrico, y La bella durmiente, de Sara Torrico, comparten con Heidi la autoría de Sara Torrico y la presencia en el catálogo de Susaeta Ediciones. Varían en el motivo central de cada entrega respecto a las 72 páginas de esta edición.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas"
       ],
       "enlaces": [
+        "isbn-9788467729658",
         "isbn-9788467729665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19e5b9dd954f20d9",
-  "origen": "meta-web"
+  "fuente_hash": "88645ae750f04222",
+  "origen": "gemini-web"
 }

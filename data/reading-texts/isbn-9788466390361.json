@@ -4,53 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "144 páginas de Gabriel García Márquez hacen de En agosto nos vemos (edición limitada) (Campaña | Ahora por menos) una lectura breve de narrativa contemporánea. Penguin Bolsillo lo presenta en libro de bolsillo.",
+      "texto": "Una novela breve de Gabriel García Márquez para lectores interesados en su narrativa contemporánea. Sus 144 páginas ofrecen una extensión contenida dentro de la producción literaria del autor.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
         "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Edición limitada y Campaña | Ahora por menos forman parte del título de Penguin Bolsillo. Son 144 páginas en libro de bolsillo, con fecha editorial 2026-07-02.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "edicion",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Libro de bolsillo es la presentación de Penguin Bolsillo, con 144 páginas. Solo consta tapa blanda entre los formatos disponibles.",
-      "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todos los cuentos reúne cuentos de Gabriel García Márquez, frente a este volumen breve de 144 páginas. Crónica de una muerte anunciada (Best Seller | Ediciones Conmemorativas) se abre con Santiago Nasar esperando el buque del obispo.",
+      "texto": "Estuche esencial Gabriel García Márquez: contiene: Cien años de soledad | El amor en los tiempos del cólera | Crónica de una muerte anunciada | El ... agosto nos vemos (Contemporánea | Narrativa) incorpora esta novela dentro de una selección conmemorativa. La diferencia es el alcance de la lectura: una obra independiente frente a una recopilación de títulos representativos de la narrativa del autor.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466395137",
-        "isbn-9788439748540"
+        "isbn-9788466395120",
+        "isbn-9788466395137"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "853cfcf1502bd1cd",
-  "origen": "meta-web"
+  "fuente_hash": "00bb044671d64e51",
+  "origen": "chatgpt-web"
 }

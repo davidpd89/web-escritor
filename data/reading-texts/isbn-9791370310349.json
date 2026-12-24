@@ -4,32 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca leer un clásico de Francis Scott Fitzgerald en una edición de Clásicos de la literatura. Quien prefiera relatos breves o libros de temas actuales puede sentirlo alejado de su gusto.",
+      "texto": "Clásicos de la literatura acoge El gran Gatsby de Francis Scott Fitzgerald. RBA Libros lo incluye en clásicos y narrativa contemporánea, con fecha 2026-05-20. Es la novela suelta, distinta de Cuentos selectos citado entre los afines.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 224 páginas se prestan a la relectura y al regalo. En Kindle se lleva entero en el móvil, y el audiolibro permite escucharlo sin tener el ejemplar a mano.",
+      "texto": "224 páginas tiene la tapa dura de El gran Gatsby en RBA Libros. Kindle y Audiolibro figuran junto al impreso de Clásicos de la literatura. Francis Scott Fitzgerald se ofrece en papel, digital y audio.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El gran Gatsby (edición especial con cantos pintados) (Campaña edición con cantos tintados), comparte autor y obra, pero esta edición se presenta como Clásicos de la literatura. Cuentos selectos (Edhasa Literaria), también de Francis Scott Fitzgerald, cambia la novela por el relato breve para quien quiera probar su escritura en formato corto.",
+      "texto": "Doña perfecta (Clásicos de la literatura) comparte colección con El gran Gatsby (Clásicos de la literatura). Benito Pérez Galdós firma aquella, mientras Francis Scott Fitzgerald firma esta.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788491057284",
-        "isbn-9788435011914"
+        "isbn-9791388051050",
+        "isbn-9791370311766"
       ]
     }
   ],

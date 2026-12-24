@@ -4,57 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título identifica El libro de Azrael como el n.º 1 de Dioses y monstruos, por lo que permite comenzar por la entrega inicial de la serie. La historia de Dianna y Liam combina una enemistad ancestral con una alianza forzada, dentro de un conflicto fantástico que amenaza al universo.",
+      "texto": "La fantasía romántica juvenil encuentra aquí una historia protagonizada por una villana y un antiguo rey. Dianna y Liam mantienen una enemistad ancestral, pero deben colaborar para impedir la destrucción del universo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Dianna ha dejado atrás su humanidad tras sacrificar su vida por su hermana, mientras Liam carga con las consecuencias de haber abandonado su reino. La narración articula la fantasía y el romance alrededor de dos enemigos obligados a colaborar, con una reliquia robada y la Guerra de los Dioses como elementos del conflicto.",
+      "texto": "El sacrificio de Dianna para proteger a su hermana introduce un conflicto moral dentro de una historia de fantasía romántica. El robo de una reliquia y el regreso de Liam a sus antiguas responsabilidades articulan una trama de amenazas sobrenaturales y enfrentamientos entre criaturas.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos pintados distinguen la edición especial de El libro de Azrael, publicada por Molino. El volumen tiene 688 páginas, está encuadernado en tapa dura y su fecha de publicación editorial es 2027-04-08.",
+      "texto": "Los cantos pintados distinguen esta edición especial de la novela de Amber V. Nicole publicada por Molino. El volumen tiene 688 páginas, está escrito en castellano y presenta una encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El libro de Azrael puede adquirirse en tapa dura, tapa blanda o Kindle. La tapa dura corresponde a la edición especial de Molino con cantos pintados; la tapa blanda ofrece otra encuadernación y Kindle es la alternativa digital.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "sinopsis_editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El ocaso del rey (Dioses y monstruos 5) comparte con El libro de Azrael el universo de Dioses y monstruos y la autoría de Amber V. Nicole. La diferencia documentada es su numeración: el título de El libro de Azrael lo identifica como el n.º 1, mientras que El ocaso del rey figura como el n.º 5.",
+      "texto": "La furia de los caídos (Dioses y monstruos 4) (Ficción crossover) y El ocaso del rey (Dioses y monstruos 5) continúan el ciclo de fantasía romántica de Amber V. Nicole. La numeración de sus títulos los sitúa después de la novela que introduce el conflicto entre Dianna y Liam.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427258280"
+        "isbn-9788427258280",
+        "isbn-9788427252981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7cbd50f2ed434c22",
-  "origen": "copilot-web"
+  "fuente_hash": "41a8a90c8779f4ef",
+  "origen": "chatgpt-web"
 }

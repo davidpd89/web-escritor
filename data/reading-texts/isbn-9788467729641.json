@@ -1,47 +1,50 @@
 {
   "id": "isbn-9788467729641",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susaeta - Pulgarcito presenta una adaptación infantil de fantasía centrada en Pulgarcito. Adaptación de Sara Torrico firma esta versión del cuento, que Susaeta Ediciones publica en una extensión de 32 páginas. Su clasificación corresponde a la literatura infantil.",
+      "texto": "Susaeta - Pulgarcito reúne 32 páginas en castellano bajo el sello de Susaeta Ediciones y la firma de Sara Torrico. El registro del 19 de mayo de 2014 lo sitúa en la franja infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Susaeta - Pulgarcito figura en tapa dura, tapa blanda y audiolibro. La edición impresa de Susaeta Ediciones tiene 32 páginas en tapa dura y está publicada en castellano. La alternativa de tapa blanda cambia la encuadernación, mientras que el audiolibro presenta el cuento mediante audio.",
+      "texto": "Tapa dura, tapa blanda y audiolibro forman el repertorio de Susaeta - Pulgarcito, permitiendo alternar lectura impresa de 32 páginas y escucha. La edición de referencia de Susaeta Ediciones corresponde a tapa dura en castellano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pinocho comparte con Susaeta - Pulgarcito su carácter de adaptación de un cuento infantil y la firma de Adaptación de Sara Torrico. La diferencia está en el protagonista identificado por cada título: Pinocho se centra en el personaje homónimo, mientras que Susaeta - Pulgarcito presenta la historia de Pulgarcito dentro de una obra de fantasía infantil.",
+      "texto": "Las princesas bailarinas, de Sara Torrico: Las princesas bailarinas, de Sara Torrico coincide en el sello de Susaeta Ediciones y en la autoría de Sara Torrico, pero cambia el foco del relato respecto a Susaeta - Pulgarcito. Respecto a Pinocho, de Sara Torrico: Pinocho, de Sara Torrico, este volumen conserva el registro de 32 páginas de Susaeta Ediciones.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788467729726",
         "isbn-9788467729702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cbc871ef078ddd8f",
-  "origen": "copilot-web"
+  "fuente_hash": "c2d89b9a87dbd104",
+  "origen": "gemini-web"
 }

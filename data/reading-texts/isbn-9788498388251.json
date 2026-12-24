@@ -4,38 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título identifica Harry Potter y el prisionero de Azkaban como el n.º 3 de Harry Potter, dentro de una edición ilustrada. Esta obra de J.K. Rowling pertenece a la fantasía infantil y las aventuras, con una presentación gráfica que acompaña la lectura de esta entrega de la serie.",
+      "texto": "Los lectores infantiles que siguen las aventuras fantásticas de J.K. Rowling encuentran aquí una versión ilustrada cuya numeración identifica el tercer volumen de Harry Potter. La extensión de 336 páginas permite combinar la lectura de la novela con el acompañamiento de las ilustraciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Salamandra publicó esta versión ilustrada de Harry Potter y el prisionero de Azkaban el 2017-11-29. La edición reúne 336 páginas en castellano y se identifica expresamente como parte de Harry Potter [edición ilustrada], lo que la distingue de las versiones con únicamente la portada ilustrada.",
+      "texto": "Salamandra publicó esta versión ilustrada en castellano el 29 de noviembre de 2017. Su encuadernación en tapa dura y su presentación ilustrada distinguen este volumen de las versiones identificadas únicamente por la ilustración de cubierta.",
       "evidencias": [
         "titulo",
         "editorial",
         "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 336 páginas de Harry Potter y el prisionero de Azkaban (Harry Potter [edición ilustrada] 3) Español están encuadernadas en tapa dura. Esta publicación de Salamandra combina el formato impreso con la presentación ilustrada indicada en su título.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles"
+        "formato_edicion",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el prisionero de Azkaban (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 3) permite comparar dos presentaciones de la misma obra de J.K. Rowling. La versión afín identifica a Jonny Duddle como ilustrador de la portada, mientras que Harry Potter y el prisionero de Azkaban (Harry Potter [edición ilustrada] 3) Español se presenta como una edición ilustrada de la obra.",
+      "texto": "Una alternativa interactiva de la misma novela es Harry Potter y el prisionero de Azkaban (edición MinaLima) (Harry Potter [ediciones ilustradas interactivas] 3): Un precioso libro regalo profusamente ... y repleto de mágicas sorpresas interactivas. Ambas versiones corresponden a la tercera entrega de J.K. Rowling, aunque la de MinaLima incorpora elementos interactivos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -49,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7cf65e8bb9e2e3d3",
-  "origen": "copilot-web"
+  "fuente_hash": "c5706bd777234376",
+  "origen": "chatgpt-web"
 }

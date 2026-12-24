@@ -4,40 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Salem's Lot nombra el lugar del misterio de terror de Stephen King publicado por Penguin Bolsillo. Sus 608 páginas lo hacen una novela extensa dentro de la clasificación de terror. El paréntesis Best Seller | Ficción lo presenta además como ficción de gran circulación editorial.",
+      "texto": "Los lectores de terror que buscan una novela extensa de Stephen King encontrarán aquí una obra de 608 páginas. Penguin Bolsillo la publica en castellano dentro de su catálogo de ficción de terror.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo lo ofrece en tapa blanda y Kindle. El impreso suma 608 páginas, dato que marca la diferencia de volumen frente a la lectura digital.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "It (edición especial con cantos tintados) (Best Seller) comparte autor, Stephen King, y condición de Best Seller. Este título se distingue por Salem's Lot y por su presentación en Penguin Bolsillo.",
+      "texto": "Estuche Todo pasa en Derry (contiene: It | Un saco de huesos | El cazador de sueños | Insomnia | 22/11/63) (Best Seller | Ficción) reúne varias obras de Stephen King en una misma presentación. El misterio de Salem's Lot (Best Seller | Ficción) permite centrarse en una única novela de terror del escritor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788466382045"
+        "isbn-9788466390163"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d00896416140267",
-  "origen": "meta-web"
+  "fuente_hash": "e965aae9c42049f5",
+  "origen": "chatgpt-web"
 }

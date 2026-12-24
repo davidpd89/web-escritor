@@ -4,30 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca La Metamorfosis. Y otros relatos, de Franz Kafka, en 160 páginas y en castellano. La reunión de relatos permite leer una pieza, parar y seguir otro día sin perder un hilo largo. Quien prefiera una novela única y extensa encontrará aquí textos breves reunidos.",
+      "texto": "La narrativa breve clásica de Franz Kafka constituye el centro de La Metamorfosis. Y otros relatos. El volumen de Editorial Edaf reúne 160 páginas para quienes buscan conocer al autor a través de sus relatos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Edaf en tapa blanda suma 160 páginas, manejable para subrayar, llevar en bolso y prestar. En Kindle se lee en pantalla, con letra ajustable y acceso desde el móvil en trayectos. El papel deja el ejemplar visible en casa; el digital ocupa menos espacio al viajar.",
-      "evidencias": [
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a La metamorfosis y otros cuentos: Ediciones icónicas, de Franz Kafka, por reunir la misma pieza central con otros relatos. Se diferencia en la edición elegida y en detalles como sus 160 páginas.",
+      "texto": "La metamorfosis y otros cuentos: Ediciones icónicas comparte la obra central y la estructura de recopilación de La Metamorfosis. Y otros relatos. Ambas publicaciones permiten acercarse a la narrativa breve de Franz Kafka, aunque la primera pertenece a Ediciones icónicas y la segunda corresponde a Editorial Edaf.",
       "evidencias": [
-        "afines_catalogo",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788491058168"
@@ -36,6 +29,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10b0fc0dc29ce55d",
-  "origen": "meta-web"
+  "fuente_hash": "04aaebcf05ad4e12",
+  "origen": "chatgpt-web"
 }

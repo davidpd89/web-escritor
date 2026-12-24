@@ -4,31 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres títulos en un estuche, Crimen y castigo, Memorias del subsuelo y El idiota, sirven a quien quiera leer seguido a Fiódor M. Dostoievski. No encaja con quien busque una lectura breve.",
+      "texto": "Crimen y castigo, Memorias del subsuelo y El idiota forman una selección para lectores adultos interesados en recorrer distintas obras de Fiódor M. Dostoievski. El estuche de Penguin Clásicos suma 1401 páginas y permite abordar su narrativa clásica mediante varias novelas independientes.",
       "evidencias": [
         "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "1401 páginas con Crimen y castigo, Memorias del subsuelo y El idiota se leen por partes en tapa blanda, en casa. Kindle evita cargar el estuche completo y permite cambiar de título en el móvil.",
-      "evidencias": [
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lata Dostoievski: Ediciones icónicas, de Fiódor M. Dostoievski, también reúne clásicos en estuche. Este conjunto suma Memorias del subsuelo y El idiota junto a Crimen y castigo.",
+      "texto": "Memorias del subsuelo (edición de lujo ilustrada) (Pensamiento) recoge por separado la novela filosófica incluida en el estuche y añade ilustraciones. Lata Dostoievski: Ediciones icónicas comparte el planteamiento de reunir clásicos del autor en una presentación conjunta, aunque contiene dos obras en lugar de las tres de esta selección.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491057314",
-        "isbn-9788491058175",
         "isbn-9788491058892",
         "isbn-9788430628742"
       ]
@@ -36,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37ed7a54a497a567",
-  "origen": "meta-web"
+  "fuente_hash": "90456709a5337aaa",
+  "origen": "chatgpt-web"
 }

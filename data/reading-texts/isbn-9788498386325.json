@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y la cámara secreta continúa la serie de fantasía de J.K. Rowling: el título lo identifica como el n.º 2. Su posición dentro de Harry Potter la vincula con la entrega inicial y permite reconocerla como una lectura de continuidad para el público infantil y juvenil.",
+      "texto": "La cámara secreta da título a Harry Potter y la cámara secreta (Harry Potter 2), de J.K. Rowling. El título lo identifica como el n.º 2 y Salamandra lo incluye en ciencia ficción, clásicos, fantasía e infantil, una ubicación que marca su público antes que una edad concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Salamandra publica Harry Potter y la cámara secreta en tapa blanda, con una extensión de 296 páginas. Esta edición en castellano de la obra de J.K. Rowling está identificada mediante el ISBN 9788498386325.",
+      "texto": "296 páginas forman esta salida de Salamandra en tapa blanda, publicada en diciembre de 2014. Es el único formato recogido para Harry Potter y la cámara secreta (Harry Potter 2), sin alternativa en tapa dura dentro de esta ficha.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "autores",
-        "isbn13"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el prisionero de Azkaban (Harry Potter 3) pertenece a la misma serie fantástica que Harry Potter y la cámara secreta (Harry Potter 2), ambas obras de J.K. Rowling. Sus títulos las identifican como las entregas n.º 3 y n.º 2, respectivamente, de modo que la diferencia principal es su posición consecutiva dentro de la historia.",
+      "texto": "Con Harry Potter y el prisionero de Azkaban (Harry Potter 3), de J.K. Rowling, comparte la sucesión numerada de Harry Potter, pero aquel avanza al n.º 3 y cambia el eje del título a Azkaban. Harry Potter y la cámara secreta (Harry Potter [edición con ilustraciones de Xavier Bonet] 2): La edición perfecta para los lectores más jóvenes repite la cámara secreta añadiendo ilustraciones de Xavier Bonet.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498386332"
+        "isbn-9788498386332",
+        "isbn-9788419275813",
+        "isbn-9788419275202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b30d5d2a42e10e87",
-  "origen": "copilot-web"
+  "fuente_hash": "cb71ccb303ebb0cf",
+  "origen": "meta-web"
 }

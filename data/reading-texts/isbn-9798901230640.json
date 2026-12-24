@@ -4,44 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jackie Morera firma Por si las moscas / In Case of las Moscas, un libro infantil de 40 páginas vinculado a familia. Su extensión breve y el título bilingüe lo sitúan para lectura infantil en familia.",
+      "texto": "Los pequeños lectores interesados en las palabras y sus dobles sentidos encontrarán una historia construida alrededor de una confusión lingüística. Diego interpreta literalmente una expresión de su abuela y convierte una conversación familiar en una misión escolar.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Por si las moscas / In Case of las Moscas, de Jackie Morera, viene en tapa dura de Vintage Espanol con 40 páginas en castellano. Este libro infantil fechado el 2027-03-09 no suma tapa blanda ni Kindle, así que queda el álbum impreso de 40 páginas.",
+      "modulo": "esta_edicion",
+      "texto": "Vintage Espanol publica este álbum ilustrado de Jackie Morera en castellano y con encuadernación en tapa dura. El título, Por si las moscas / In Case of las Moscas, combina expresiones en español e inglés.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "numero_paginas",
+        "autores",
         "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "categorias"
+        "formato_edicion",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El juego lingüístico consiste en distinguir el significado literal de una expresión de su sentido figurado. Las maniobras de vigilancia y los preparativos de Diego contra las moscas permiten reconocer las consecuencias de interpretar incorrectamente una frase cotidiana.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Entre los 4 y los 8 años se sitúa la edad recomendada para este cuento sobre las confusiones entre idiomas. Sus 40 páginas ilustradas se presentan en un volumen de tapa dura que desarrolla la aventura mediante situaciones familiares y escolares.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casi familia / Almost Family, de Ana Romero, comparte título bilingüe y cercanía con lo familiar. Por si las moscas / In Case of las Moscas se distingue por sus 40 páginas y por la firma de Jackie Morera.",
+      "texto": "Tíos y Tías (AMOR DE FAMILIA) comparte el formato de álbum ilustrado y la presencia de relaciones familiares. Mientras Margarita del Mazo centra su historia en el vínculo entre tíos y sobrinos, Jackie Morera utiliza una expresión de la abuela para desencadenar una aventura humorística.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073875011"
+        "isbn-9788410438491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5375f41bccaf6c37",
-  "origen": "meta-web"
+  "fuente_hash": "1ad326079ed72d81",
+  "origen": "chatgpt-web"
 }

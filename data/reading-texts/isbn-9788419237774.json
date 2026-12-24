@@ -4,31 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa de Bernarda alba: Edición para ESO y Bachillerato, de Federico García Lorca, se presenta para estudiantes de ESO y Bachillerato. El título identifica una obra teatral concreta y delimita el público académico al que se orienta esta publicación. Su clasificación incluye clásicos y arte y diseño.",
+      "texto": "Los estudiantes de ESO y Bachillerato que buscan una tragedia de Federico García Lorca cuentan con esta versión destinada a su etapa educativa. Editorial Letra Minúscula presenta el clásico teatral en 94 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La casa de Bernarda alba: Edición para ESO y Bachillerato tiene 94 páginas y encuadernación de tapa blanda. Editorial Letra Minúscula publicó esta edición en castellano en marzo de 2022. Su extensión permite identificar esta versión concreta de La casa de Bernarda alba frente a otras publicaciones del mismo título.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "genero_amazon",
         "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La casa de Bernarda Alba: 18 (NyC-Biblioteca de Aula) recoge la misma obra de Federico García Lorca que La casa de Bernarda alba: Edición para ESO y Bachillerato. Ambas presentan una orientación vinculada al ámbito educativo, pero la primera pertenece a NyC-Biblioteca de Aula, mientras que la segunda identifica expresamente ESO y Bachillerato como niveles destinatarios.",
+      "texto": "La casa de Bernarda Alba: La edición más barata para colegios y universidades ofrece otra presentación de la misma tragedia con finalidad educativa. Ambas se diferencian por el público señalado en sus títulos: esta concreta las etapas de ESO y Bachillerato, mientras que la alternativa menciona también el ámbito universitario.",
       "evidencias": [
         "titulo",
-        "autores",
+        "genero_amazon",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -40,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f1863925cf63f68",
-  "origen": "copilot-web"
+  "fuente_hash": "d857a6272fe6e94c",
+  "origen": "chatgpt-web"
 }

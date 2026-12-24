@@ -4,48 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que disfrutan formulando hipótesis a partir de objetos y símbolos enigmáticos. Resulta menos afín a quienes prefieren historias cotidianas sin muertes sospechosas ni elementos asociados al terror.",
+      "texto": "Los aficionados a los enigmas visuales encontrarán una investigación centrada en un mapa antiguo con figuras monstruosas. El interés reside en interpretar ese documento y relacionarlo con la muerte de la abuela de Kurihara.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura se plantea como un enigma que invita a relacionar una muerte con el contenido de un mapa antiguo. Las figuras monstruosas representadas en ese objeto introducen una dimensión inquietante dentro de una investigación de origen familiar.",
+      "texto": "El misterio psicológico parte de una investigación familiar iniciada en 2015 por un estudiante universitario. La muerte de su abuela convierte un documento aparentemente indescifrable en la principal incógnita del relato.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Reservoir Books publica esta edición en castellano, con encuadernación en tapa blanda y 416 páginas. Su ISBN 9791387740672 permite identificar esta presentación concreta de la obra de Uketsu.",
+      "texto": "Reservoir Books incorpora Strange maps (Strange Books) (Roja y negra) a su colección de narrativa criminal, con publicación prevista para abril de 2027. Esta presentación en castellano del misterio de Uketsu reúne 416 páginas en tapa blanda. Su ISBN 9791387740672 permite identificar la edición concreta dentro de Strange Books.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "idioma",
+        "autores",
+        "fecha_publicacion",
+        "numero_paginas",
         "formato_edicion",
-        "numero_paginas",
-        "isbn13",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una presentación orientada a la lectura habitual y al transporte del libro. Sus 416 páginas permiten disponer de la historia completa en papel y volver físicamente a los pasajes que contienen pistas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Strange houses (edición limitada) (Strange Books) (Campaña | Ahora por menos) comparte autoría con esta obra y parte igualmente de un elemento físico inquietante. Allí el misterio se relaciona con una habitación escondida, mientras que aquí las preguntas surgen de un mapa vinculado a una muerte.",
+      "texto": "Strange houses (edición limitada) (Strange Books) (Campaña | Ahora por menos) comparte el interés por los secretos asociados a elementos físicos. Allí la inquietud nace de una habitación escondida, mientras que en Strange maps (Strange Books) (Roja y negra) surge de un mapa relacionado con una muerte familiar.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788466394932"
@@ -54,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e0b64440f906a1b",
+  "fuente_hash": "07e3aa9d9a7652db",
   "origen": "chatgpt-web"
 }

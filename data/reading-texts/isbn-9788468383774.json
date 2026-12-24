@@ -4,52 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primeros lectores en castellano hallan en M. Carme Roca una propuesta de 52 páginas con episodios breves. El título lo identifica como el n.º 1 de PRIMEROS LECTORES. MATNÍFICO dentro de Infantil y juvenil.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Edebé publica esta entrega en castellano con 52 páginas y encuadernación en tapa blanda, prevista para el 20 de enero de 2027. Tapa blanda es la única edición recogida en el catálogo para el ISBN 9788468383774.",
-      "evidencias": [
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "MATNÍFICO: Un gato hechizado: 2 (PRIMEROS LECTORES. MATNÍFICO) mantiene la autoría de M. Carme Roca, la letra ligada y el tono de primeros lectores. Su argumento gira en torno a un felino encantado, frente al arranque de esta primera entrega.",
-      "evidencias": [
-        "autores",
-        "afines_catalogo",
-        "titulo"
-      ],
-      "enlaces": [
-        "isbn-9788468383781"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Los juegos de palabras y las rimas de MATNÍFICO permiten practicar la comprensión mientras se siguen las aventuras de Mat y Mi. La letra ligada facilita el reconocimiento de las palabras escritas. El juego lingüístico del nombre Matnífico, relacionado con magnífico, forma parte de la presentación del protagonista.",
+      "texto": "Los niños que empiezan a leer de forma autónoma son el público de esta colección escrita con letra ligada. Las aventuras de Mat y su gato Mi introducen la lectura mediante situaciones protagonizadas por un niño curioso.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
       ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Los juegos de palabras permiten practicar la comprensión lectora durante las aventuras de Mat y Mi. Las rimas incorporan el reconocimiento de semejanzas sonoras entre palabras como parte de la actividad.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El primer volumen de PRIMEROS LECTORES. MATNÍFICO se publica en tapa blanda, con 52 páginas y texto en castellano. La edición de Edebé emplea letra ligada, una característica tipográfica destinada a facilitar el aprendizaje lector. Su contenido combina las aventuras de Mat y Mi con rimas y juegos de palabras que complementan la narración.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "MATNÍFICO: Un gato hechizado: 2 (PRIMEROS LECTORES. MATNÍFICO) comparte protagonista y colección con este volumen. Los títulos distinguen dos aventuras: una centrada en un objeto volador y otra relacionada con un hechizo sobre un gato. El título de este libro lo identifica como el n.º 1.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788468383781"
+      ]
     }
   ],
-  "descartados": [
-    "como_se_utiliza: «mochila» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
-    "faltan módulos: como_se_utiliza"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "0bb2b2dd5cb2915d",
-  "origen": "gemini-web"
+  "origen": "chatgpt-web"
 }

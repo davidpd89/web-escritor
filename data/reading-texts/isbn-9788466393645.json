@@ -4,51 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es una lectura de fantasía y aventuras dirigida al público infantil y juvenil, especialmente a quienes siguen la colección Harry Potter. Sus 320 páginas requieren más continuidad lectora que un cuento breve, mientras que su género lo aleja de las historias estrictamente realistas.",
+      "texto": "A partir de los 12 años, los lectores interesados en la fantasía y las aventuras de J.K. Rowling tienen aquí una novela de 320 páginas en castellano. Penguin Bolsillo la incluye entre los clásicos de la literatura infantil, mientras que su clasificación comercial corresponde a la ficción literaria juvenil.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "genero_amazon",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Bolsillo incorpora una portada ilustrada por Jonny Duddle y un marcapáginas de regalo. El título la identifica como el n.º 2 de Harry Potter; se publica en castellano, en tapa blanda, con 320 páginas y fecha del 16 de julio de 2026.",
+      "texto": "Jonny Duddle firma la ilustración de cubierta de este volumen publicado por Penguin Bolsillo. La presentación en castellano incorpora un marcapáginas de regalo y utiliza una encuadernación de bolsillo.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 320 páginas en un libro de bolsillo, más flexible para llevar a clase o durante los desplazamientos. Esta presentación incluye el marcapáginas anunciado en el título, un detalle práctico para interrumpir y retomar la lectura en papel.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "titulo"
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter (estuche Envío especial - Correo por Lechuza) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]): Contiene las tres primeras novelas reúne varias entregas de J.K. Rowling, mientras que esta edición contiene un solo volumen. Ambas comparten la portada de la colección ilustrada por Jonny Duddle, pero el estuche agrupa las primeras novelas.",
+      "texto": "Harry Potter y la cámara secreta (Harry Potter [edición con ilustraciones de Xavier Bonet] 2): La edición perfecta para los lectores más jóvenes presenta la misma novela de J.K. Rowling. La diferencia entre ambas versiones está en el tratamiento gráfico: Xavier Bonet aporta las ilustraciones de aquella, mientras que Jonny Duddle firma la cubierta de este volumen.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418796746"
+        "isbn-9788418796746",
+        "isbn-9788419275813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d19c69583cc13ff3",
+  "fuente_hash": "3f15fe56508f2275",
   "origen": "chatgpt-web"
 }

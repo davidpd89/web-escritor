@@ -4,53 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tesoros de princesas se dirige a público infantil que manipula libros de cartón breves. Equipo Susaeta lo incluye en Mi estuche de libros, dato que lo vincula a un conjunto. Las 12 páginas y las princesas del título delimitan tema y extensión.",
+      "texto": "Las princesas y sus tesoros son el tema de Tesoros de princesas (Mi estuche de libros), una publicación infantil de Susaeta Ediciones. Su clasificación incluye fantasía y relatos, mientras que la colección Mi estuche de libros identifica su presentación. Tiene 12 páginas de cartón.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Mi estuche de libros indica que Tesoros de princesas se guarda y se usa como parte de un estuche. Susaeta Ediciones lo presenta en libro de cartón de 12 páginas firmado por Equipo Susaeta. Las princesas del título son el eje temático de ese volumen breve.",
+      "texto": "Tesoros de princesas (Mi estuche de libros) plantea una lectura infantil centrada en el mundo de las princesas. La colección Mi estuche de libros identifica su presentación editorial y el contenido se distribuye en 12 páginas de cartón. La propuesta pertenece al ámbito de la fantasía y los relatos.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
         "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "12 páginas en libro de cartón, registradas como tapa dura, forman la edición de Susaeta Ediciones. Equipo Susaeta firma Tesoros de princesas dentro de Mi estuche de libros. La fecha editorial registrada es 2026-06-10.",
+      "texto": "Tesoros de princesas (Mi estuche de libros) se presenta en tapa dura, con páginas de cartón. La edición de Susaeta Ediciones contiene 12 páginas en castellano y está fechada el 10 de junio de 2026. Forma parte de la colección Mi estuche de libros.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
         "titulo",
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos para soñar, de Equipo Susaeta, se presenta como cuentos, mientras Tesoros de princesas pertenece a Mi estuche de libros. Insectos (Construye en 3D) cambia el juego hacia la construcción en 3D.",
+      "texto": "Susaeta - Unicornios (Cuentos de 5 minutos) comparte con Tesoros de princesas (Mi estuche de libros) una temática infantil vinculada a la fantasía. El primero se identifica como una colección de cuentos breves sobre unicornios; el segundo se centra en las princesas y pertenece a Mi estuche de libros. Ambos son títulos de Susaeta Ediciones.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370345808",
-        "isbn-9791370344634"
+        "isbn-9791370341596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78323f424391dd1f",
-  "origen": "meta-web"
+  "fuente_hash": "bc7500057d8717c0",
+  "origen": "copilot-web"
 }

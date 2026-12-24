@@ -4,50 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter Y El Misterio del Príncipe pertenece a la fantasía juvenil de J.K. Rowling. Esta versión identifica a Xavier Bonet en el título como responsable de las ilustraciones y mantiene el nombre inglés Harry Potter and the Half-Blood Prince junto al castellano.",
+      "texto": "El sexto volumen de los 7 que componen Harry Potter continúa la formación mágica del protagonista en Hogwarts. Su trama combina los misterios relacionados con las clases de Pociones y los preparativos para enfrentarse a lord Voldemort.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a partir de los 10 años. El ambiente de temor provocado por lord Voldemort y la proximidad de un enfrentamiento en el mundo mágico introducen situaciones de amenaza que conviene tener presentes al elegir la lectura.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un antiguo manual de Pociones con anotaciones de su anterior propietario introduce el componente de misterio dentro de la fantasía escolar. La identidad del Príncipe Mestizo y los secretos asociados al libro constituyen una de las incógnitas centrales de la novela.",
+      "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Xavier Bonet figura expresamente en el título de esta edición de Harry Potter Y El Misterio del Príncipe. Salamandra la publica en castellano, con 576 páginas y encuadernación en tapa blanda, el 26 de enero de 2027.",
+      "texto": "Xavier Bonet firma las ilustraciones de esta versión de Salamandra, que incorpora cubiertas y guardas ilustradas, dibujos al comienzo de los capítulos y escenas a doble página. El volumen reúne 576 páginas en tapa blanda y está publicado en castellano.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "edicion",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Harry Potter Y El Misterio del Príncipe se ofrece en tapa blanda y Kindle. La edición impresa de Salamandra tiene 576 páginas y lleva en su título la referencia a las ilustraciones de Xavier Bonet; Kindle constituye la alternativa digital de esta obra.",
-      "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el Misterio del Príncipe (Harry Potter [edición ilustrada] 6): Edición de lujo totalmente ilustrada a color es la comparación más directa para esta obra de J.K. Rowling. Las dos corresponden a Harry Potter y el Misterio del Príncipe, pero la primera se identifica como edición de lujo ilustrada a color y esta versión destaca las ilustraciones de Xavier Bonet.",
+      "texto": "Harry Potter y la Orden del Fénix (Harry Potter [edición con ilustraciones de Xavier Bonet] 5): La edición perfecta para los lectores más jóvenes pertenece a la misma colección ilustrada. Es la entrega inmediatamente anterior al volumen centrado en el misterio del Príncipe Mestizo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419868848"
+        "isbn-9788419275844"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4476195304ad8f49",
-  "origen": "copilot-web"
+  "fuente_hash": "a53593734839bff7",
+  "origen": "chatgpt-web"
 }

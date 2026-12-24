@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los ojos del hermano eterno. Amok reúne dos títulos de Stefan Zweig en un mismo volumen. Quien quiere leer ambas piezas seguidas, dentro de Biblioteca Zweig, encuentra esa reunión ya anunciada en portada.",
+      "texto": "Doble título de Stefan Zweig en 152 páginas, pensado para quien quiere leer relatos breves agrupados bajo la Biblioteca Zweig. La editorial lo sitúa entre clásicos y narrativa contemporánea en castellano.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los ojos del hermano eterno. Amok (El libro de bolsillo - Bibliotecas de autor - Biblioteca Zweig) reúne 152 páginas en castellano. Alianza Editorial lo publica en tapa dura, con fecha de 2024-02-22. Biblioteca Zweig y el ISBN 9788411485890 señalan esta edición doble de Stefan Zweig.",
+      "texto": "Tapa dura en Alianza Editorial es la única edición registrada para este volumen de 152 páginas, integrado en El libro de bolsillo - Bibliotecas de autor - Biblioteca Zweig. Salió el 22 de febrero de 2024 en castellano bajo el ISBN 9788411485890. Carece de variantes en rústica, e-book o audiolibro en el catálogo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "editorial",
         "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "titulo",
         "fecha_publicacion",
+        "idioma",
         "isbn13",
-        "autores"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los ojos del hermano eterno (Clásicos ilustrados) aisla la primera pieza en otra colección. Los ojos del hermano eterno. Amok (El libro de bolsillo - Bibliotecas de autor - Biblioteca Zweig) añade Amok, y Carta de una desconocida (Clásicos ilustrados) cambia además de historia.",
+      "texto": "Cuentos completos: 337 (Voces / Literatura), de Stefan Zweig, amplía el recorrido por la narrativa breve del autor mucho más allá de este volumen. En oposición a Los ojos del hermano eterno (Clásicos ilustrados), de Stefan Zweig, aquí el propio título ya suma Amok en el mismo tomo.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419599988",
-        "isbn-9788418933554"
+        "isbn-9788483933251",
+        "isbn-9788419599988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d4a2cbae66ad0d4",
-  "origen": "meta-web"
+  "fuente_hash": "b6c06e0aa58de8d7",
+  "origen": "gemini-web"
 }

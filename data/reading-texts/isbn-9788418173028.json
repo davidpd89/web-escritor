@@ -4,51 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y el prisionero de Azkaban ocupa la posición identificada como n.º 3 en el título de esta edición de Harry Potter. La obra de J.K. Rowling combina fantasía y aventuras infantiles y se integra en la serie de publicaciones con portadas ilustradas por Jonny Duddle.",
+      "texto": "Harry Potter y el prisionero de Azkaban pertenece a la narrativa fantástica y de aventuras destinada al público infantil. Sus 384 páginas ofrecen una referencia de extensión para los jóvenes lectores de J.K. Rowling.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo presenta Harry Potter y el prisionero de Azkaban con una portada ilustrada por Jonny Duddle. Esta versión castellana se publicó el 2020-06-04 y reúne 384 páginas, dentro de la colección de libros de bolsillo de la editorial.",
+      "texto": "Jonny Duddle es el ilustrador de la cubierta de esta versión de Harry Potter y el prisionero de Azkaban. Penguin Bolsillo publicó el texto en castellano el 4 de junio de 2020, en formato de bolsillo con encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El volumen de 384 páginas de Harry Potter y el prisionero de Azkaban (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 3) está encuadernado en tapa blanda. Penguin Bolsillo lo comercializa como libro de bolsillo en castellano, con la portada específica de Jonny Duddle.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter (estuche Envío especial - Correo por Lechuza) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]): Contiene las tres primeras novelas comparte con Harry Potter y el prisionero de Azkaban la línea gráfica de Jonny Duddle. La diferencia está en el contenido: el estuche reúne las tres primeras novelas de Harry Potter, mientras que este volumen corresponde únicamente a Harry Potter y el prisionero de Azkaban.",
+      "texto": "Harry Potter (estuche Envío especial - Correo por Lechuza) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]): Contiene las tres primeras novelas reúne las entregas iniciales con cubiertas del mismo ilustrador. La diferencia está en el contenido: el estuche agrupa tres novelas, mientras que este volumen contiene Harry Potter y el prisionero de Azkaban.",
       "evidencias": [
         "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418796746"
+        "isbn-9788418796746",
+        "isbn-9788419275202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a037b6beb49c5385",
-  "origen": "copilot-web"
+  "fuente_hash": "b93ea453cd0d01ec",
+  "origen": "chatgpt-web"
 }

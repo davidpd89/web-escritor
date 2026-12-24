@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encuentros con libros: 405 reúne la escritura ensayística de Stefan Zweig en torno a los libros. Quien lee sobre lectura y autores, en vez de seguir una trama, encuentra ese objeto declarado desde el título.",
+      "texto": "El ensayo Encuentros con libros: 405, firmado por Stefan Zweig, corresponde a quienes leen reflexión literaria breve y numerada. Editorial Acantilado lo publica en castellano con 272 páginas desde el 18 de marzo de 2020.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Encuentros con libros: 405 alcanza 272 páginas en la edición en castellano de Editorial Acantilado. La presentación de Stefan Zweig es en tapa blanda y está fechada el 2020-03-18. Su ISBN, 9788417346652, separa este volumen ensayístico de otros títulos del autor en la misma editorial.",
+      "texto": "La encuadernación en rústica de Encuentros con libros: 405 reúne 272 páginas en Editorial Acantilado, sin variantes alternativas listadas en esta ficha. Su identificación corresponde al ISBN 9788417346652.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "editorial",
-        "autores",
         "formatos_disponibles",
-        "fecha_publicacion",
-        "isbn13",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tres maestros: Balzac, Dickens, Dostoievski: 101 ordena su interés alrededor de tres escritores nombrados. Encuentros con libros: 405, en cambio, pone los libros mismos como punto de encuentro, y Montaigne: 160 reduce el foco a una sola figura.",
+      "texto": "Dentro del catálogo de Stefan Zweig, Encuentros con libros: 405 se aproxima a Momentos estelares de la humanidad: catorce miniaturas históricas: 64, de Stefan Zweig por el formato de piezas breves reunidas. Difiere de Castellio contra Calvino: Conciencia contra violencia: 48, de Stefan Zweig en que no desarrolla un duelo ideológico prolongado, sino calas ensayísticas de 272 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788496834293",
-        "isbn-9788496136847"
+        "isbn-9788495359568",
+        "isbn-9788495359926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2c2f001fc59b203a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

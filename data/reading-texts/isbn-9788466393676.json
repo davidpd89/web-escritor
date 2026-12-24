@@ -4,45 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las reliquias de la muerte ocupan 704 páginas de fantasía y aventuras para público juvenil. Quien prefiera lecturas breves o empiece la saga por este punto tendrá un volumen largo y avanzado, pues el título lo identifica como el n.º 7.",
+      "texto": "Con 704 páginas, este volumen de J.K. Rowling corresponde a lectores jóvenes habituados a novelas extensas de fantasía y aventuras. La publicación forma parte del catálogo de clásicos infantiles de Penguin Bolsillo.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Jonny Duddle firma la portada ilustrada de esta edición de Penguin Bolsillo. Incluye marcapáginas de regalo y se presenta como libro de bolsillo en castellano.",
+      "texto": "Jonny Duddle firma la ilustración de cubierta de esta publicación de Penguin Bolsillo, que incorpora un marcapáginas de regalo. El libro se publicó el 2026-07-16 en castellano, dentro de la colección de bolsillo y con encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Un tomo de 704 páginas gana portabilidad en tapa blanda frente a una encuadernación rígida equivalente. La lectura queda limitada al papel, sin opción digital entre los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "edicion",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 4) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo comparte autora, portada de Jonny Duddle y marcapáginas. Difiere en el episodio narrado y en su lugar dentro de la serie, anterior al de las reliquias de la muerte.",
+      "texto": "Harry Potter y el misterio del príncipe (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 6) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo pertenece a la misma colección de novelas fantásticas de J.K. Rowling. La numeración presente en los títulos distingue ambos volúmenes como los números 6 y 7 de Harry Potter.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418796746",
-        "isbn-9788466393669"
+        "isbn-9788466393638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7192c6444ef51d9b",
-  "origen": "meta-web"
+  "fuente_hash": "f4c91ff8c2e85133",
+  "origen": "chatgpt-web"
 }

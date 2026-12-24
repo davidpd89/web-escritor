@@ -3,54 +3,28 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "La Corriente: Ríos, Agua y Naturaleza salvaje (Colección Naturaleza Salvaje) relaciona la observación de los ríos británicos con cuestiones personales y ecológicas. Amy-Jane Beer escribe para lectores interesados en la naturaleza que también quieran explorar cómo el agua se vincula con la memoria, la pérdida y los procesos de transformación.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "temas_y_enfoque",
-      "texto": "Los cursos fluviales de Gran Bretaña sirven a Amy-Jane Beer para examinar la relación humana con el entorno natural. La Corriente: Ríos, Agua y Naturaleza salvaje (Colección Naturaleza Salvaje) conecta los movimientos del salmón en Escocia, los paisajes rocosos de Gales y los ríos de Yorkshire Wolds con reflexiones sobre mitología, historia, duelo y recuperación.",
+      "texto": "El agua actúa como hilo conductor para enlazar ecología, historia, mitología y vivencias de distintos territorios. Cruza paisajes y testimonios para tratar la pérdida, la curación, la ciclicidad y la transformación. Su mirada es ensayística y paisajística antes que técnica o hidrológica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Carbrame presenta La Corriente: Ríos, Agua y Naturaleza salvaje (Colección Naturaleza Salvaje) en tapa blanda, con 503 páginas en castellano. La edición de Amy-Jane Beer está fechada el 3 de febrero de 2027 y reúne su recorrido por distintos paisajes fluviales británicos.",
+      "texto": "Editorial Carbrame ofrece La Corriente: Ríos, Agua y Naturaleza salvaje (Colección Naturaleza Salvaje) en tapa blanda y 503 páginas. Es una extensión amplia para una edición impresa en castellano dentro de su colección.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Temporada de mariposas: Lo que la naturaleza me enseñó sobre el sentido de la vida (Pensamiento) comparte con La Corriente: Ríos, Agua y Naturaleza salvaje (Colección Naturaleza Salvaje) la reflexión personal a partir de la observación natural. Lea Korsgaard centra su búsqueda en las mariposas de Dinamarca, mientras Amy-Jane Beer sigue ríos británicos para relacionar sus paisajes con la pérdida, la memoria y la transformación.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
-      ],
-      "enlaces": [
-        "isbn-9788430629251"
+        "formatos_disponibles"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: afirmaciones sin respaldo: galard",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "fuente_hash": "496fa039032a6d82",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

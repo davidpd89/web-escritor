@@ -4,59 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 1 de Harry Potter, con cubierta de Dolores Avendaño y cantos pintados, adecuado para entrar en la obra de J.K. Rowling. Sus 288 páginas en Salamandra ofrecen un arranque breve en comparación con entregas posteriores. Encaja con quien prioriza un ejemplar de colección con acabado cromático en los cantos.",
+      "texto": "El público infantil interesado en los clásicos de fantasía y aventuras cuenta con este volumen de J.K. Rowling publicado por Salamandra. Sus 288 páginas delimitan la extensión de esta lectura en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cantos pintados y portada ilustrada por Dolores Avendaño definen esta edición especial de Salamandra fechada el 29 de mayo de 2025. Registra el ISBN 9788419868282 y 288 páginas en castellano. Ese acabado exterior la separa de otras reimpresiones del primer título.",
+      "texto": "Dolores Avendaño firma la ilustración de la cubierta clásica recuperada en esta edición especial con cantos pintados. Salamandra publicó esta versión en tapa dura el 29 de mayo de 2025.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "sinopsis_editorial",
         "fecha_publicacion",
-        "numero_paginas",
-        "isbn13",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 288 páginas en tapa dura, esta edición especial de Salamandra se limita a un único formato físico bajo el ISBN 9788419868282. Publicada el 29 de mayo de 2025 en castellano, añade cantos pintados y cubierta de Dolores Avendaño sin alternativas en tapa blanda, Kindle o audiolibro.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles",
-        "isbn13",
-        "idioma"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Harry Potter y la piedra filosofal (Harry Potter [edición con ilustraciones de Xavier Bonet] 1): La edición perfecta para los lectores más jóvenes, ambos corresponden al primer título de J.K. Rowling, pero difieren en el ilustrador y en el reclamo de cantos pintados. Respecto a Estuche de lujo Harry Potter (Harry Potter [edición con la portada ilustrada por Jonny Duddle]), cambia de un tomo unitario con portada de Dolores Avendaño a un estuche de varios libros.",
+      "texto": "Contiene la misma novela que Harry Potter y la piedra filosofal (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 1) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo. Las diferencias están en la presentación: esta versión incorpora cantos pintados y una cubierta de Dolores Avendaño, mientras que la otra incluye un marcapáginas y una portada de Jonny Duddle.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466393690",
         "isbn-9788498388879",
         "isbn-9788418174070",
-        "isbn-9788419275806",
-        "isbn-9788418796487"
+        "isbn-9788419275806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d98e4c73d5d98452",
-  "origen": "gemini-web"
+  "fuente_hash": "5066aa4826a2e9e2",
+  "origen": "chatgpt-web"
 }

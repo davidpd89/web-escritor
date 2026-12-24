@@ -4,38 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve como puerta de entrada a la fantasía y las aventuras de Brandon Sanderson para quienes quieran empezar una trilogía desde el primer volumen. No encaja con quien busque un relato autoconclusivo ni con quienes rechacen las novelas de 680 páginas.",
+      "texto": "La fantasía de aventuras de Brandon Sanderson reúne en la Trilogía Original Mistborn una historia distribuida en varios volúmenes. El Imperio Final abre la secuencia que continúa con El Pozo de la Ascensión y concluye con El Héroe de las Eras.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el único formato contemplado para esta edición de 680 páginas. Aporta mayor firmeza en biblioteca y encaja mejor como pieza de colección o regalo que una edición de bolsillo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El Héroe de las Eras (Trilogía Original Mistborn: edición ilustrada 3), el título lo identifica como el n.º 1 de la trilogía original de Brandon Sanderson y no como su cierre. Comparte autor con El camino de los reyes (El Archivo de las Tormentas 1), si bien pertenece a otra serie.",
+      "texto": "El Héroe de las Eras (Trilogía Original Mistborn: edición ilustrada 3) comparte la continuidad narrativa de la trilogía. Su edición ilustrada corresponde al desenlace de la serie, mientras que El Imperio Final pertenece a su comienzo.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788490708910",
+        "isbn-9788413143187",
         "isbn-9788418037290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28b1f2c983d93f38",
-  "origen": "gemini-web"
+  "fuente_hash": "5b6f62531f4754c3",
+  "origen": "chatgpt-web"
 }

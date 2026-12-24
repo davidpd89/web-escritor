@@ -1,43 +1,48 @@
 {
   "id": "isbn-9788466379007",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres poetas y sus vidas ordenan este volumen de Stefan Zweig en 336 páginas. Penguin Bolsillo lo fecha el 26 de marzo de 2026 dentro de Contemporánea | Narrativa, con tres trayectorias en lugar de una sola historia. El lector al que apunta busca ese seguimiento plural, no una novela corta de un único protagonista.",
+      "texto": "Tres poetas de sus vidas (Contemporánea | Narrativa) reúne 336 páginas de perfil biográfico y ensayo firmadas por Stefan Zweig. Conviene a lectores interesados en retratos cruzados de creadores más que en una biografía aislada.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "336 páginas componen el libro de bolsillo de Penguin Bolsillo. Va en tapa blanda, sin Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Penguin Bolsillo publica Tres poetas de sus vidas (Contemporánea | Narrativa) en Tapa blanda con 336 páginas en castellano, bajo la referencia Libro de bolsillo · Penguin Bolsillo. La ficha del 26 de marzo de 2026 no incluye edición Kindle ni audiolibro, de modo que todo el recorrido sobre Stefan Zweig queda acotado a ese volumen impreso. Si buscas lectura digital o escucha paralela, este catálogo no ofrece alternativa distinta a la encuadernación indicada.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
+        "titulo",
+        "autores",
         "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amok se presenta con un título único y cerrado, frente a las tres vidas de poetas que anuncia este volumen. El mundo de ayer (Contemporánea | Narrativa) comparte colección, pero su título remite a un mundo pasado y no a tres poetas.",
+      "texto": "Balzac (Contemporánea | Narrativa) mantiene la misma línea de catálogo de Stefan Zweig, pero concentra el desarrollo en un único autor. Freud: Esbozo del alma: 14 (seriecero) traslada el retrato hacia el terreno de la psicología y el ensayo breve.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466378970",
-        "isbn-9781021186362"
+        "isbn-9791399083750",
+        "isbn-9788466379045"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d9635f05d6089d9",
-  "origen": "meta-web"
+  "fuente_hash": "fa18dbdb990be1d3",
+  "origen": "gemini-web"
 }

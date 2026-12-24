@@ -1,44 +1,40 @@
 {
   "id": "isbn-9788419868497",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título identifica Harry Potter y el cáliz de fuego como el n.º 4 de Harry Potter, en una versión ilustrada e interactiva. Esta obra de J.K. Rowling pertenece a la fantasía y las aventuras juveniles; su presentación incorpora ilustraciones a color y elementos interactivos que distinguen esta edición de las convencionales.",
+      "texto": "El título lo identifica como el n.º 4 de Harry Potter [ediciones ilustradas interactivas], dentro de Narrativa juvenil. Harry Potter y el cáliz de fuego se ofrece aquí ilustrado a color y con sorpresas interactivas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 608 páginas de Harry Potter y el cáliz de fuego se presentan en tapa dura en esta edición de Salamandra. El volumen incorpora ilustraciones a color y sorpresas interactivas, características que forman parte de su presentación editorial en castellano.",
+      "texto": "Sus 608 páginas van en tapa dura de Salamandra. Es una edición ilustrada a color, sin otro formato en la lista de esta ficha.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "edicion",
+        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [edición con ilustraciones de Xavier Bonet] 4): La edición perfecta para los lectores más jóvenes ofrece otra presentación de la misma obra de J.K. Rowling. La diferencia para el lector está en el enfoque declarado de cada versión: la de Xavier Bonet destaca expresamente al público más joven, mientras que la edición interactiva se identifica como libro regalo.",
+      "texto": "Harry Potter y la Orden del Fénix (Harry Potter [edición con ilustraciones de Xavier Bonet] 5): La edición perfecta para los lectores más jóvenes continúa la serie tras este volumen. Frente a sus ilustraciones de Xavier Bonet, el cáliz de fuego se distingue por ser edición ilustrada interactiva a color.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788498389944",
-        "isbn-9788419275837"
+        "isbn-9788419275844",
+        "isbn-9788418174605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7017109e4933bd40",
-  "origen": "copilot-web"
+  "fuente_hash": "4026d9de677df0ff",
+  "origen": "meta-web"
 }

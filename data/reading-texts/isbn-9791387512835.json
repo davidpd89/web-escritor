@@ -4,42 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "232 páginas de Elísabet Benavent en Suma de Letras proponen una lectura personal ligada a viajar y recordar. Mientras espero se dirige a público adulto que sigue su escritura en primera persona.",
+      "texto": "Mientras espero se aparta del romance en la clasificación de Suma de Letras: autoayuda, biografías y memorias y viajes. Elísabet Benavent firma un libro de 232 páginas fechado el 2026-09-17.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "autores",
         "editorial",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Suma de Letras lo presenta en tapa dura con 232 páginas. Kindle figura como la otra opción registrada para Mientras espero.",
+      "texto": "232 páginas tiene Mientras espero en su impreso en tapa dura de Suma de Letras. Kindle completa la pareja de formatos registrados para el título. No consta tapa blanda en esta ficha, fechada el 2026-09-17.",
       "evidencias": [
-        "editorial",
-        "edicion",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Una niña buena comparte autora, Elísabet Benavent, frente a este volumen de memorias y viajes de 232 páginas. Cómo (no) escribí nuestra historia (edición limitada) (Campaña | Ahora por menos) se distingue por su edición limitada.",
-      "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ],
-      "enlaces": [
-        "isbn-9788491296898",
-        "isbn-9788466394758"
+        "editorial",
+        "fecha_publicacion"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "lecturas_afines: repite otro bloque",
+    "faltan módulos: lecturas_afines"
+  ],
   "version": 3,
   "fuente_hash": "c0222ef346613c9c",
   "origen": "meta-web"

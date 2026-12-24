@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Constitución Española y Ley Orgánica del Tribunal Constitucional aparecen reunidas en un mismo volumen de S.L. Editorial Colex. Quien busca esos textos legales juntos, con concordancias e índices analíticos, tiene aquí esa reunión concreta.",
+      "texto": "Derecho constitucional y jurisdicción orgánica marcan el uso de Constitución Española y Ley Orgánica del Tribunal Constitucional: Contiene concordancias, modificaciones resaltadas e índices analíticos (texto legal basico). La compilación de Editorial Colex S.L. se ajusta a quienes necesitan el articulado básico con remisiones rápidas en 130 páginas.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Índices analíticos, concordancias y modificaciones resaltadas acompañan a la Constitución Española y a la Ley Orgánica del Tribunal Constitucional. El subtítulo lo presenta como texto legal basico, así que el contenido se ordena para localizar preceptos y cambios.",
+      "texto": "Índices analíticos y concordancias ordenan ambos textos legales en esta edición de texto legal básico. Permite localizar reformas señaladas y cruzar garantías constitucionales con el funcionamiento del tribunal.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "130 páginas componen la edición de Colex en tapa blanda descrita en la ficha. También consta tapa dura entre los formatos disponibles, sin Kindle ni audiolibro.",
+      "texto": "Tapa dura y tapa blanda figuran entre los formatos disponibles para este título de Colex de 130 páginas en castellano. El registro de edición indica Tapa blanda · Colex como referencia principal del catálogo.",
       "evidencias": [
-        "numero_paginas",
         "editorial",
         "edicion",
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Como Estatuto de los Trabajadores y Ley de la Jurisdicción Social: Contiene concordancias, modificaciones resaltadas e índices analíticos (texto legal basico), comparte estructura de consulta y sello Colex. Cambia la materia: aquí mandan Constitución Española y Tribunal Constitucional, allí trabajadores y jurisdicción social.",
+      "texto": "Estatuto de los Trabajadores y Ley de la Jurisdicción Social: Contiene concordancias, modificaciones resaltadas e índices analíticos (texto legal basico), de Editorial Colex S.L. conserva el mismo esquema de concordancias, pero se concentra en el conflicto laboral. Código de comercio y Leyes Mercantiles: Concordancias, modificaciones resaltadas, índices analíticos y legislación complementaria (texto legal basico), de Editorial Colex S.L. difiere al reunir normativa mercantil y un volumen complementario más amplio.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370115548"
+        "isbn-9791370115548",
+        "isbn-9791370115876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9539ddb3db94dc7e",
-  "origen": "meta-web"
+  "fuente_hash": "76e3bc5749f3165e",
+  "origen": "gemini-web"
 }

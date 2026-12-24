@@ -3,51 +3,45 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Los murales de Barcelona y la memoria colectiva de Roc Blackblock encajan con lectores interesados en crónica gráfica militante y movimientos sociales. Quien busque un estudio académico desapegado o ficción narrativa convencional encontrará un enfoque más cercano al testimonio de calle.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "temas_y_enfoque",
-      "texto": "El arte urbano como herramienta de comunicación política articula el recorrido desde 1999, cuando Roc Blackblock pintó su primer mural en la calle. La obra entrelaza la memoria colectiva de vecinos y movimientos sociales con textos firmados por Mar Carrera, Jesús Rodríguez y otros autores.",
+      "texto": "El recorrido parte de la trayectoria pictórica iniciada en 1999 con spray para leer las paredes como archivo de luchas colectivas. Combina testimonio en primera persona y comunicación política sobre el espacio público.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pol·len Edicions publica este volumen en tapa blanda, en castellano, con 224 páginas y fecha de publicación del 20 de enero de 2027. Es la única opción recogida en el catálogo para consultar la crónica gráfica de Barcelona.",
+      "texto": "Pol·len Edicions publica Las calles son nuestras: Una crónica gráfrica de la Barcelona rebelde: 19 (De l'ull al dit) en tapa blanda, con 224 páginas en español y fecha prevista para el 20 de enero de 2027. La ficha recoge únicamente este formato impreso dentro de la serie De l'ull al dit, sin variantes en cartoné ni lectura digital. El ISBN 9788410255661 identifica esta tirada de extensión media para reunir murales y contribuciones.",
       "evidencias": [
+        "titulo",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formato_edicion",
         "idioma",
-        "numero_paginas",
-        "fecha_publicacion",
+        "isbn13",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con La ciudad de los 15 minutos: Una solución para recuperar nuestro tiempo y nuestro planeta (Pensamiento), de Carlos Moreno comparte el debate sobre el espacio urbano, pero centra su propuesta en el urbanismo y no en la gráfica mural. Frente a El rey que fue / The King He Was: 276 (Teatro), de Albert Boadella, Ramon Fontserè, se aleja del formato escénico para apoyarse en la viñeta y el activismo callejero.",
+      "texto": "Metrópolis Barcelona, de Rosina Vinyes i Ballbé, comparte el anclaje urbano en la ciudad condal, aunque prioriza la lectura histórica frente al muralismo reivindicativo de Las calles son nuestras: Una crónica gráfrica de la Barcelona rebelde: 19 (De l'ull al dit). Respecto a Utopías artísticas de revuelta: Claremont road, Reclaim the streets, La ciudad de Sol: 2 (Ensayo), de Julia Ramírez-Blanco, el cruce está en la protesta en la calle, pero aquí pesa más el archivo de un autor.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788430628346",
-        "isbn-9788410060715"
+        "isbn-9788487881602",
+        "isbn-9791399253924"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: copia 8 palabras seguidas de la sinopsis",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "3304b6d5b3e2d915",
+  "fuente_hash": "274037f729c930eb",
   "origen": "gemini-web"
 }
