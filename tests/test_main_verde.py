@@ -84,6 +84,20 @@ class MainVerdeTest(unittest.TestCase):
         self.assertEqual(rc, 0)
         self.assertIn('ya pasan', salida)
 
+    def test_un_contrato_que_no_termina_al_repetirlo_no_para_la_carga(self):
+        """Carga 51485990753 (24/12): el repetido venció el plazo; solo el que falla de verdad firma."""
+        with tempfile.TemporaryDirectory() as tmp:
+            rc, salida, _, _ = self.comprobar([[run(2, conclusion='failure')]], firmas=['tests/test-lento.py'],
+                                              rcs={'test-lento.py': 124}, entorno={'RUNNER_TEMP': tmp})
+            self.assertEqual(rc, 0)
+            self.assertIn('no terminó al repetirlo', salida)
+            rc, _, _, _ = self.comprobar([[run(2, conclusion='failure')]],
+                                         firmas=['tests/test-lento.py', 'tests/test_roto.py'],
+                                         rcs={'test-lento.py': 124}, entorno={'RUNNER_TEMP': tmp})
+            self.assertEqual(rc, 1)
+            anotado = json.loads(Path(tmp, noche.FALLO).read_text(encoding='utf-8'))
+            self.assertNotIn('test-lento', anotado['firma'])
+
     def test_espera_a_la_comprobacion_en_curso(self):
         rc, _, llamadas, t = self.comprobar([[run(3, status='in_progress', conclusion=''), run(2, conclusion='failure')],
                                              [run(3, status='in_progress', conclusion='')],

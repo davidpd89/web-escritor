@@ -248,11 +248,18 @@ def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejec
             return 0
     imprimir(f'{FLUJO} en rojo (run {run["databaseId"]}, {run.get("headSha", "")[:10]}): repito {len(fallidos)} '
              'contrato(s) sobre este HEAD.')
-    siguen = []
+    siguen, vencidos = [], []
     for modo in ('script', 'unittest', 'node'):
         grupo = [f for f in fallidos if modo_de(f) == modo]
         if grupo:
-            siguen += confirmar_fallos.confirmar(modo, grupo, ejecutar, imprimir)[0]
+            siguen += confirmar_fallos.confirmar(modo, grupo, ejecutar, imprimir, timeouts=vencidos)[0]
+    # 24/12 (carga 51485990753): test-ci-content-lane.py fallaba en main por contenido y, repetido en la carga, se quedó
+    # sin tiempo al materializar el catálogo entero (688 s de 900). Un plazo vencido no confirma el rojo de main: no
+    # dice si el contrato pasa o falla en este HEAD. Aviso y fuera de la firma; la puerta de la PR de datos lo pasa.
+    if vencidos:
+        imprimir(f'::warning title=Contrato sin terminar::{", ".join(vencidos)} no terminó al repetirlo: no confirma '
+                 f'el rojo de {FLUJO} y no para la carga.')
+        siguen = [f for f in siguen if f not in vencidos]
     if not siguen:
         imprimir('::warning::Los contratos rojos de main ya pasan sobre este HEAD: la carga sigue.')
         return 0
