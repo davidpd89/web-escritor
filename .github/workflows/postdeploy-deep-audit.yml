@@ -2,8 +2,12 @@ name: Post-deploy deep audit
 
 on:
   # 23/12 (David): la QA pesada ya no corre en cada push a main (58 pushes/día); de noche y a mano.
+  # 24/12: los cron llegan con horas de retraso o se descartan (del 09/12 al 23/12 ningún cron terminó en
+  # success). El segundo es respaldo: el job «ventana» lo deja en segundos si hoy ya hubo auditoría completa.
+  # tests/test_postdeploy_ventana.py vigila que siga habiendo dos cron separados y la ventana.
   schedule:
     - cron: '41 3 * * *'
+    - cron: '41 13 * * *'
   workflow_dispatch:
 
 permissions:
@@ -26,6 +30,29 @@ env:
   RELOJ_ESTRICTO: ${{ github.event_name == 'pull_request' && '0' || '1' }}
 
 jobs:
+  # Cron: como mucho una auditoría completa al día (UTC); a mano siempre. Ver scripts/postdeploy_ventana.py.
+  ventana:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      correr: ${{ steps.decidir.outputs.correr }}
+    steps:
+      - name: Checkout script
+        uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            scripts/postdeploy_ventana.py
+            scripts/gh_listas.py
+          sparse-checkout-cone-mode: false
+      - name: ¿Ya hubo auditoría completa hoy?
+        id: decidir
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/postdeploy_ventana.py
+
   static-regression:
     permissions:
       contents: read
@@ -178,11 +205,13 @@ jobs:
     # comprueba comportamiento que la PR acaba de cambiar, y produccion todavia
     # sirve el anterior.
     name: production-focus-contract
+    needs: ventana
     if: >-
+      needs.ventana.outputs.correr == 'true' && (
       github.event_name == 'pull_request' ||
       github.event_name == 'schedule' ||
       github.event_name == 'workflow_dispatch' ||
-      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success')
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success'))
     runs-on: ubuntu-24.04
     # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
     # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
@@ -260,10 +289,12 @@ jobs:
     permissions:
       contents: read
       actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
+    needs: ventana
     if: >-
+      needs.ventana.outputs.correr == 'true' && (
       github.event_name == 'schedule' ||
       github.event_name == 'workflow_dispatch' ||
-      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success')
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success'))
     runs-on: ubuntu-24.04
     # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
     # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
