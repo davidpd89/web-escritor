@@ -22,6 +22,28 @@ test('lo exacto sigue mandando cuando hay palabra real', () => {
   assert.deepEqual(ids('anna'), ['pegada']);
 });
 
+test('la palabra entera parecida manda sobre el principio parecido (24/12: «el hobit» daba 99 libros)', () => {
+  const libros = [libro('habitamos', 'El lugar que habitamos', 'Ana Ruiz'), libro('hobbit', 'El hobbit', 'J. R. R. Tolkien')];
+  assert.deepEqual(filtrar(libros, { q: 'el hobit' }, { today: '2026-12-20' }).ids, ['hobbit']);
+  assert.deepEqual(filtrar(libros, { q: 'habitem' }, { today: '2026-12-20' }).ids, ['habitamos']);
+});
+
+test('a un solo cambio va antes que a dos', () => {
+  const libros = [libro('principe', 'El príncipe', 'Nicolás Maquiavelo'), libro('principito', 'El principito', 'Antoine de Saint-Exupéry')];
+  assert.deepEqual(filtrar(libros, { q: 'el principto' }, { today: '2026-12-20' }).ids, ['principito', 'principe']);
+});
+
+test('«el» y «la» no deciden el orden si hay otra palabra', () => {
+  const libros = [libro('joven', 'Quijote de guardia', 'Malaclypse El Joven'), { ...libro('quijote', 'El Quijote', 'Miguel de Cervantes'), published: '2025-01-01' }];
+  assert.deepEqual(filtrar(libros, { q: 'el quijote' }, { today: '2026-12-20' }).ids, ['quijote', 'joven']);
+  assert.deepEqual(filtrar(libros, { q: 'el' }, { today: '2026-12-20' }).ids[0], 'joven');
+});
+
+test('el título buscado entero va antes que otro que empieza igual, aunque sea más antiguo', () => {
+  const libros = [{ ...libro('vigila', 'La asistenta te vigila (La asistenta 3)', 'Freida McFadden'), published: '2026-01-01' }, libro('asistenta', 'La asistenta: Edición limitada', 'Freida McFadden')];
+  assert.deepEqual(filtrar(libros, { q: 'la asistenta' }, { today: '2026-12-20' }).ids, ['asistenta', 'vigila']);
+});
+
 test('sin palabra parecida, lo pegado se conserva', () => {
   const sinAlana = LIBROS.filter(b => b.bookId !== 'alana');
   assert.deepEqual(filtrar(sinAlana, { q: 'alanna' }, { today: '2026-12-20' }).ids, ['pegada']);
