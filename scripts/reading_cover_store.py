@@ -167,13 +167,34 @@ def read_bytes(path: str, root: Path = ROOT, *, get=None) -> bytes:
     return get(public_url(path, root))
 
 
+PORTADA = re.compile(re.escape(LOGICAL_PREFIX) + r'([a-z0-9][a-z0-9-]*\.(?:webp|jpg|jpeg|png))')
+
+
+def reescritor(data: dict):
+    """Función texto -> texto que cambia cada referencia (ruta del sitio o URL completa) a una portada del almacén.
+
+    Se prepara una vez para toda la web: el conjunto de portadas (62.000) se rehacía en cada página y el patrón empezaba
+    por una parte opcional, que obliga a probar en cada letra. 3 min de cada construcción (24/12)."""
+    stored = frozenset(data['archivos'])
+
+    def reescribir(text: str) -> str:
+        partes, hasta = [], 0
+        for m in PORTADA.finditer(text) if stored else ():
+            name = m.group(1)
+            if name not in stored:
+                continue
+            desde = m.start()
+            if desde - len(SITE) >= hasta and text.startswith(SITE, desde - len(SITE)):
+                desde -= len(SITE)
+            partes += (text[hasta:desde], url_of(data, name), '/', name)
+            hasta = m.end()
+        return ''.join((*partes, text[hasta:])) if partes else text
+    return reescribir
+
+
 def rewrite_text(text: str, data: dict) -> str:
     """Sustituye en un texto cada referencia (ruta del sitio o URL completa) a una portada del almacén."""
-    stored = set(data['archivos'])
-    if not stored:
-        return text
-    pattern = re.compile(r'(?:' + re.escape(SITE) + r')?' + re.escape(LOGICAL_PREFIX) + r'([a-z0-9][a-z0-9-]*\.(?:webp|jpg|jpeg|png))')
-    return pattern.sub(lambda m: f'{url_of(data, m.group(1))}/{m.group(1)}' if m.group(1) in stored else m.group(0), text)
+    return reescritor(data)(text)
 
 
 def allow_img_host(text: str, data: dict) -> str:
@@ -209,6 +230,7 @@ def apply_to_dist(out_dir: Path, root: Path = ROOT) -> int:
         print(f'Aviso almacén: {len(stale)} portadas con otros bytes en el repo se publican desde el repo: {", ".join(stale[:5])}')
         data = {**data, 'archivos': [n for n in data['archivos'] if n not in set(stale)]}
     changed = 0
+    reescribir = reescritor(data)
     base = out_dir.resolve()
     for path in out_dir.rglob('*'):
         if path.is_symlink() or not path.is_file() or path.suffix.lower() not in TEXT_SUFFIXES:
@@ -219,7 +241,7 @@ def apply_to_dist(out_dir: Path, root: Path = ROOT) -> int:
             original = path.read_text(encoding='utf-8')
         except UnicodeDecodeError:
             continue
-        text = rewrite_text(original, data)
+        text = reescribir(original)
         if path.suffix.lower() == '.html':
             text = allow_img_host(text, data)
         if text != original:
