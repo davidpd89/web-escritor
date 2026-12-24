@@ -779,14 +779,17 @@ RECIENTE_DIAS = 30
 
 def urgencia(b, hoy=None):
     """(grupo, cercanía) para ordenar de mayor a menor: 1 = por salir o salido en los últimos RECIENTE_DIAS (antes cuanto
-    más cerca de hoy), 0 = anterior (antes lo más nuevo). 24/12 (David): «siempre presente y futuro lo más importante y
+    más cerca de hoy), 0 = anterior (antes lo más nuevo), -1 = anterior y aún sin sinopsis: la carga trae miles por noche y
+    escribir la ficha antes obligaba a rehacerla al llegar. 24/12 (David): «siempre presente y futuro lo más importante y
     luego ya pasado»; el orden por evidencia metía libros de hace años por delante de los de esta semana."""
     hoy = hoy or datetime.now(ZoneInfo('Europe/Madrid')).date()
     try:
         dias = (datetime.strptime((b.get('fecha_publicacion') or '')[:10], '%Y-%m-%d').date() - hoy).days
     except ValueError:
-        return 0, -10 ** 6
-    return (1, -abs(dias)) if dias >= -RECIENTE_DIAS else (0, dias)
+        dias = -10 ** 6
+    if dias >= -RECIENTE_DIAS:
+        return 1, -abs(dias)
+    return (0 if source_text(b) else -1), dias
 
 
 def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, complete):
@@ -1683,7 +1686,7 @@ def next_batch(books, parked, size, out=None, agrupar_autor=False, dueno=None):
     hoy = datetime.now(ZoneInfo('Europe/Madrid')).date()
     actual = {b['id']: urgencia(b, hoy)[0] for b in pool}
     if agrupar_autor:
-        pool = [b for g in (1, 0) for b in agrupar_por_autor([b for b in pool if actual[b['id']] == g])]
+        pool = [b for g in (1, 0, -1) for b in agrupar_por_autor([b for b in pool if actual[b['id']] == g])]
     if out is None:
         return pool[:size]
     ocupados = reservados_por_otros(out)

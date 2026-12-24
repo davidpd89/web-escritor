@@ -99,16 +99,17 @@ def test_la_orden_la_entiende_reading_texts(monkeypatch):
     assert [a.batch for a in vistos] == [ia.lote for ia in cu.IAS]
 
 
-def libro(i, fecha, autor='A'):
-    return {'id': i, 'titulo': i, 'autores': [autor], 'fecha_publicacion': fecha}
+def libro(i, fecha, autor='A', sinopsis='Una historia.'):
+    return {'id': i, 'titulo': i, 'autores': [autor], 'fecha_publicacion': fecha, 'sinopsis_completa': sinopsis}
 
 
 def test_presente_y_futuro_antes_que_pasado():
     hoy = date(2026, 12, 24)
     libros = [libro('viejo', '2019-05-01'), libro('manana', '2026-12-25'), libro('marzo', '2027-03-01'),
-              libro('hace20', '2026-12-04'), libro('noviembre', '2026-11-01'), libro('sin', None)]
+              libro('hace20', '2026-12-04'), libro('noviembre', '2026-11-01'), libro('sin', None),
+              libro('mudo', '2026-10-01', sinopsis=None), libro('mudo-manana', '2026-12-26', sinopsis=None)]
     orden = sorted(libros, key=lambda b: rt.urgencia(b, hoy), reverse=True)
-    assert [b['id'] for b in orden] == ['manana', 'hace20', 'marzo', 'noviembre', 'viejo', 'sin']
+    assert [b['id'] for b in orden] == ['manana', 'mudo-manana', 'hace20', 'marzo', 'noviembre', 'viejo', 'sin', 'mudo']
 
 
 def test_agrupar_por_autor_no_adelanta_libros_viejos():
