@@ -662,7 +662,7 @@ def sinopsis_de_respaldo(catalogue, state, config, day, stats, parar=lambda: Fal
     """Sinopsis para las fichas que la ficha editorial no cubre (altas de Amazon); anota en `stats` cuántas y la
     cobertura."""
     # Las altas de Amazon llegan sin sinopsis: primero la ficha de todostuslibros por ISBN (1 s por petición,
-    # 1000 por noche ~17 min, cercanas primero; sin ficha, se reintenta a la semana) y la misma noche Google Books
+    # `max_ttl_synopsis` por noche (7.000 desde el 24/12, ~2 h, lo que deje `parar`), cercanas primero; sin ficha, se reintenta a la semana) y la misma noche Google Books
     # para lo que quede (sin resultado, otra vez a los 2 días). Lo que Google no da en dos intentos queda en
     # `sinopsis_pendientes` del informe; la auditoría local lee además la ficha de Amazon (reading-amazon-audit).
     red = os.getenv('READING_SYNOPSIS_NETWORK', '1') == '1' and not os.getenv('PYTEST_CURRENT_TEST')
