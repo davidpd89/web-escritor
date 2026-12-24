@@ -33,7 +33,7 @@ git -C "$Arbol" checkout -q --detach origin/main
 "@ | Set-Content -LiteralPath $lanzador -Encoding ascii
 $action = New-ScheduledTaskAction -Execute 'cmd.exe' -Argument "/c `"$lanzador`" >> `"$log`" 2>&1"
 $trigger = New-ScheduledTaskTrigger -Daily -At $Hora
-$settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
+$settings = New-ScheduledTaskSettingsSet -Priority 5 -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
     -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Hours 4) -Disable
 Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger -Settings $settings -Force `
     -Description 'Reseñas de lectores: escaneo (Edge 9295) -> ChatGPT -> PR de datos. Ver scripts/resenas_lectores.py' | Out-Null
