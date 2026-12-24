@@ -8,3 +8,4 @@ Rojos en main 21-23/12 que se repiten en cada push: Sitewide Reflow QA (62 runs 
   - Coste: ~5.200 min de runner en 3 días quemados en rojos conocidos, compitiendo con la cola de las PR (p90 de cola 45-52 min).
   - Arreglo permanente propuesto: (1) facet-count-dependent con presupuesto de pasos y tiempo por perfil, no recorrido completo de 26.000 libros; (2) target-size/F.2: decidir con los datos qué páginas (fallo web o umbral viejo); (3) método: un QA de main rojo más de 24 h pasa a schedule hasta su arreglo, en vez de correr en cada push (cambio de workflow: lo decide el jefe, ADR 0008).
   - Relacionada: 2026-12-23-qa-catalogo-7-rojos-de-recommendations-b.md.
+  - 24/12: Recommendations QA sigue roja (51469231375); Sitewide Reflow sin run completado desde 51305839496 (23/12, rojo), solo cancelados. Workflow: jefe.

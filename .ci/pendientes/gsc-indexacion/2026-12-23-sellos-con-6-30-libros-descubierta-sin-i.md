@@ -5,3 +5,4 @@ tarea: "Sellos con 6-30 libros «Descubierta: sin indexar» (11 de 15 en la mues
 pr: ""
 ---
 Dependen de que Google los rastree (sin fecha de rastreo ni URL de referencia). Medir de nuevo con la muestra de 200 antes de decidir otro umbral.
+  - 24/12: sigue abierta; depende del rastreo de Google, decidir en enero tras la muestra de 200.
