@@ -64,11 +64,15 @@ class CatalogoRealTest(unittest.TestCase):
 
 class AutoresEnLineaTest(unittest.TestCase):
     def test_enlace_de_autor_no_es_inline_block(self):
-        """Con inline-block un nombre largo que se parte en dos líneas deja la coma sola al inicio de la tercera."""
+        """Con inline-block un nombre largo que se parte en dos líneas deja la coma sola al inicio de la tercera. En la
+        tarjeta no puede pasar (una sola línea con puntos suspensivos) y necesita inline-block para medir 24 px."""
         css = (ROOT / 'assets/reading-catalogue.css').read_text(encoding='utf-8')
         reglas = re.findall(r'[^{}]*\.catalogue-author a\{[^}]*\}', css)
         self.assertGreaterEqual(len(reglas), 2)  # la de la ficha y la de la tarjeta
         for regla in reglas:
+            if 'data-card="libro"' in regla:
+                self.assertRegex(css, r'\[data-card="libro"\] \.catalogue-author\{[^}]*white-space:nowrap')
+                continue
             self.assertNotIn('inline-block', regla)
 
 

@@ -677,6 +677,7 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     # sin arrancar. Solo las fichas que reciben sinopsis ahora: el resto ya pasó por la carga.
     import reparar_en_origen
     stats['repaired'] = reparar_en_origen.reparar_uno_a_uno(con_sinopsis)
+    stats['repaired'] |= reparar_en_origen.reparar_de_lote(data['libros'])  # frente al catálogo entero
     stats['accents_repaired'] = reading_quarantine.repair_title_accents([book for book, _ in published], tree, today)
     catalogue_store.save(tree / 'data/reading-catalogue.json', data)
     autores_path = tree / 'data/reading-authors.json'

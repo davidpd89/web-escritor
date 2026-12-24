@@ -710,18 +710,22 @@ def reparar_uno_a_uno(libros, contexto=None):
     return cuenta
 
 
+def reparar_de_lote(libros):
+    """Las reglas que comparan cada libro con el resto: `libros` es el catálogo entero. Las pasan la carga (`reparar`) y
+    la publicación de Amazon, que el 24/12 dejó la sinopsis de «Hirayasumi 10» en «La nobleza de las flores 21» y paró
+    la carga siguiente. Una regla de lote nueva va aquí, no en quien llama. Devuelve {regla: libros reparados}."""
+    cuenta = {'sinopsis_repetida': repara_sinopsis_repetida(libros),       # la sinopsis frente a las de todo el catálogo
+              'editorial_grafia_unica': repara_grafia_de_editorial(libros)}  # un sello, una grafía
+    return {regla: n for regla, n in cuenta.items() if n}
+
+
 def reparar(libros, previos=None, recuperadores=()):
     """Repara en su sitio todo lo reparable de cada libro. Devuelve {regla: libros reparados}.
     Idempotente: un libro limpio sale idéntico. Corre antes de escribir data/ y antes de la puerta."""
     contexto = Contexto(previos=previos or {}, recuperadores=tuple(recuperadores))
     libros = [b for b in libros if isinstance(b, dict)]
     reading_normalizar.normalizar(libros)  # lo genérico (HTML, sinopsis, sustitución «�»…) ya probado por ensayo_carga
-    cuenta = reparar_uno_a_uno(libros, contexto)
-    if reparados := repara_sinopsis_repetida(libros):   # regla de lote: mira la sinopsis frente a las de todo el catálogo
-        cuenta['sinopsis_repetida'] = reparados
-    if reparados := repara_grafia_de_editorial(libros):   # regla de lote: un sello, una grafía en todo el catálogo
-        cuenta['editorial_grafia_unica'] = reparados
-    return cuenta
+    return {**reparar_uno_a_uno(libros, contexto), **reparar_de_lote(libros)}
 
 
 def sin_reparar(libro):
