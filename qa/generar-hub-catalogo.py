@@ -24,7 +24,7 @@ outs = {'recomendaciones/index.html': hubs[0]}
 for n, page in enumerate(hubs[1:], start=2):
     outs[b.catalogue_page_url(n).lstrip('/') + 'index.html'] = page
 if hasattr(b, 'catalogue_index'):
-    outs[b.CATALOGUE_INDEX_PATH] = b.catalogue_index(data, ctx)
+    outs.update(b.catalogue_index_files(data, ctx))
 for rel, text in outs.items():
     f = out / rel
     f.parent.mkdir(parents=True, exist_ok=True)
