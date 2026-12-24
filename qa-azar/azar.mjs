@@ -36,7 +36,7 @@ const acciones = {
   infantil: async () => { const x = p.locator('.catalogue-show-only--grandes label', { hasText: 'Infantil' }); if (!await x.first().isVisible().catch(() => false)) return null; await x.first().click(); return ''; },
   hijo: async () => { const l = await visibles('.catalogue-cascade__kid'); if (!l.length) return null; const x = elige(l), t = (await x.innerText()).trim(); await x.click(); return t; },
   equis: async () => { const l = await visibles('.catalogue-cascade__chip'); if (!l.length) return null; const x = elige(l), t = (await x.innerText()).trim(); await x.click(); return t; },
-  dobleEquis: async () => { const l = await visibles('.catalogue-cascade__chip'); if (!l.length) return null; const c = await l[0].boundingBox(); await p.mouse.click(c.x + c.width - 14, c.y + c.height / 2); await p.waitForTimeout(azar() * 500 + 60); await p.mouse.click(c.x + c.width - 14, c.y + c.height / 2); return ''; },
+  dobleEquis: async () => { const l = await visibles('.catalogue-cascade__chip'); if (!l.length) return null; const c = await l[0].boundingBox(); await p.mouse.click(c.x + c.width - 14, c.y + c.height / 2); await p.waitForTimeout(azar() * 500 + 60); const q = await p.evaluate(([x, y]) => { const e = document.elementFromPoint(x, y); return e ? e.tagName + '.' + e.className + ' ' + (e.textContent || '').trim().slice(0, 40) : ''; }, [c.x + c.width - 14, c.y + c.height / 2]); await p.mouse.click(c.x + c.width - 14, c.y + c.height / 2); return 'segundo toque en ' + q; },
   atras: async () => { if (await p.evaluate(() => history.length) < 4) return null; await p.goBack({ waitUntil: 'load' }).catch(() => {}); if (!p.url().includes('/recomendaciones/') || p.url().includes('about:')) { await p.goto('https://davidportodiaz.com/recomendaciones/'); } return ''; },
   adelante: async () => { await p.goForward({ waitUntil: 'load' }).catch(() => {}); return ''; },
   recargar: async () => { await p.reload({ waitUntil: 'load' }); return ''; },
@@ -45,7 +45,7 @@ const acciones = {
   vista: async () => { const l = await visibles('[data-catalogue-view], [data-format-view]'); if (!l.length) return null; const x = elige(l), t = (await x.innerText()).trim(); await x.click(); return t; },
   orden: async () => { const x = p.locator('[data-filter="orden"]'); const o = await x.locator('option:not([disabled])').evaluateAll(l => l.map(e => e.value)); const v = elige(o); await x.selectOption(v); return v; },
   chipDeFiltro: async () => { const l = await visibles('.catalogue-active .catalogue-chip, [data-catalogue-active] .catalogue-chip'); if (!l.length) return null; const x = elige(l), t = (await x.innerText()).trim(); await x.click(); return t; },
-  casilla: async () => { const t = p.locator('[data-catalogue-refine-toggle]'); const movil = await t.isVisible(); if (movil) { await t.click(); await p.waitForTimeout(500); } const l = await visibles('details[data-facet-group][open] label:has(input:not(:disabled))'); if (!l.length) { const d = await visibles('details[data-facet-group] > summary'); if (d.length) await elige(d).click(); await p.waitForTimeout(200); } const m = await visibles('details[data-facet-group][open] label:has(input:not(:disabled))'); if (!m.length) return null; const x = elige(m), n = (await x.innerText()).trim(); await x.click(); return n; },
+  casilla: async () => { if (nombre === 'escritorio' && azar() > 0.3) return null; const t = p.locator('[data-catalogue-refine-toggle]'); const movil = await t.isVisible(); if (movil) { await t.click(); await p.waitForTimeout(500); } const l = await visibles('details[data-facet-group][open] label:has(input:not(:disabled))'); if (!l.length) { const d = await visibles('details[data-facet-group] > summary'); if (d.length) await elige(d).click(); await p.waitForTimeout(200); } const m = await visibles('details[data-facet-group][open] label:has(input:not(:disabled))'); if (!m.length) return null; const x = elige(m), n = (await x.innerText()).trim(); await x.click(); return n; },
 };
 const nombres = ['grupo', 'infantil', 'infantil', 'hijo', 'hijo', 'equis', 'equis', 'equis', 'dobleEquis', 'dobleEquis', 'atras', 'atras', 'adelante', 'recargar', 'otraPestana', 'ficha', 'vista', 'orden', 'casilla', 'chipDeFiltro'];
 for (let i = 0; i < Number(pasos); i++) {
@@ -55,7 +55,9 @@ for (let i = 0; i < Number(pasos); i++) {
   try { que = await acciones[a](); } catch (e) { fallos.push(`${i} ${a}: ${e.message.split('\n')[0].slice(0, 140)}`); que = 'error'; }
   if (que === null) continue;
   await listo().catch(() => fallos.push(`${i} ${a}: no termina de cargar`));
-  const ms = Date.now() - t0; await p.waitForTimeout(900);
+  const ms = Date.now() - t0;
+  if (['grupo', 'infantil', 'hijo', 'equis'].includes(a)) { const r = await estado(); if (r.marcadas.length ? r.fila || !r.chips.length : !r.fila) fallos.push(`${i} ${a}: los botones no cambian al momento`); }
+  await p.waitForTimeout(900);
   const inp = await p.evaluate(() => { const m = Math.max(0, ...(window.__ev || [])); window.__ev = []; return m; }).catch(() => 0); if (inp) (tiempos[a] ||= []).push(inp);
   const e = await estado(); log.push(`${i} ${a} ${que}`.replace(/\s+/g, ' ').trim());
   const mal = m => fallos.push(`${i} ${a} «${String(que).replace(/\s+/g, ' ')}»: ${m}\n     antes ${JSON.stringify(antes)}\n     ahora ${JSON.stringify(e)}\n     recorrido: ${log.slice(-7).join(' > ')}`);
