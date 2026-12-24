@@ -46,6 +46,14 @@ class RepartoTest(unittest.TestCase):
         self.assertIn('reparto_tests_intake.py trozo', flujo)
         self.assertNotIn("discover -s tests -p 'test_reading*.py'", flujo)
 
+    def test_materializa_lo_generado_antes_de_los_tests(self):
+        """24/12 (t17): lo generado ya no se versiona; sin materializar, ~20 tests caían con FileNotFoundError."""
+        flujo = (RAIZ / '.github' / 'workflows' / 'reading-intake-qa.yml').read_text(encoding='utf-8')
+        trabajo = flujo[flujo.index('  offline-tests:'):]
+        self.assertIn('uses: ./.github/actions/materializar', trabajo)
+        self.assertLess(trabajo.index('uses: ./.github/actions/materializar'),
+                        trabajo.index('reparto_tests_intake.py trozo'))
+
 
     def test_no_repite_en_pr_lo_que_ya_corre_la_puerta(self):
         """r23 (02/12): la puerta corre todos los tests/test_*.py y test-*.py; esta suite en cada PR/lote era un duplicado."""
