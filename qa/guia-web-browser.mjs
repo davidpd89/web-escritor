@@ -67,13 +67,11 @@ const ZONAS = {
   '/recomendaciones/': 'catalogo',
   '/recomendaciones/autores/': 'autores',
   '/recomendaciones/editoriales/': 'sellos',
-  '/recomendaciones/generos/': 'generos',
   '/recomendaciones/novedades-de-la-semana/': 'novedades-semana',
 };
 const FICHAS = {
   ficha: ['/recomendaciones/', /^\/recomendaciones\/libros\/[^/]+\/$/],
   autor: ['/recomendaciones/autores/', /^\/recomendaciones\/autores\/[^/]+\/$/],
-  genero: ['/recomendaciones/generos/', /^\/recomendaciones\/generos\/[^/]+\/$/],
   sello: ['/recomendaciones/editoriales/', /^\/recomendaciones\/editoriales\/[^/]+\/$/],
 };
 // Pasos de cada zona tal como los declara assets/guia-web.js: [selector, título]. Sirven para decir QUÉ selector

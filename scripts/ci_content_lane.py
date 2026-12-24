@@ -89,9 +89,6 @@ CONTENT_GLOBS = (
     'recomendaciones/autores/*/pagina/*/index.html',  # autor con más de una página de libros (como las editoriales)
     'recomendaciones/editoriales/*/index.html',
     'recomendaciones/editoriales/*/pagina/*/index.html',
-    'recomendaciones/generos/index.html',
-    'recomendaciones/generos/*/index.html',
-    'recomendaciones/generos/*/feed.xml',
     'recomendaciones/sagas/*/index.html',
     'recomendaciones/parecidos/*/index.html',
     'recomendaciones/categorias/index.html',

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "descripcion": "Páginas SEO por categoría de Amazon (David, 23/12/2026): /recomendaciones/categorias/<tipo>/<género>/ del árbol de config/generos-jerarquia.json. Lo aplica scripts/build-reading-catalogue.py (build_amazon_categories). Criterio (GPT High con búsqueda, 23/12): página propia con al menos minimo_libros libros publicados y minimo_autores autores; sin URL nueva si ya hay un género propio con la misma intención (equivalentes, o mismo nombre salvo en los tipos de sin_equivalencia_por_nombre): se enlaza a /recomendaciones/generos/<slug>/. excluir: categorías sin intención de lista (Universitarios, Sociedad, cajones de Amazon).",
+  "descripcion": "Páginas SEO por categoría de Amazon (David, 23/12/2026): /recomendaciones/categorias/<tipo>/<género>/ del árbol de config/generos-jerarquia.json. Lo aplica scripts/build-reading-catalogue.py (build_amazon_categories). Criterio (GPT High con búsqueda, 23/12): página propia con al menos minimo_libros libros publicados y minimo_autores autores. Desde el 24/12 no hay páginas de género propias (/recomendaciones/generos/): cada una redirige a su categoría con config/generos-retirados.json. excluir: categorías sin intención de lista (Universitarios, Sociedad, cajones de Amazon).",
   "minimo_libros": 20,
   "minimo_autores": 5,
   "excluir": [
@@ -13,29 +13,18 @@
     "teatro/generos-teatrales",
     "teatro/regional-y-cultural"
   ],
-  "sin_equivalencia_por_nombre": ["comic-y-manga", "infantil-y-juvenil"],
-  "equivalentes": {
-    "infantil-y-juvenil": "infantil",
-    "comic-y-manga": "comic-y-novela-grafica",
-    "novela/contemporanea-y-literaria": "narrativa",
-    "novela/romantica-y-erotica": "romance",
-    "novela/historica": "novela-historica",
-    "novela/accion-y-aventura": "aventuras",
-    "historia-y-ensayo/arte-y-fotografia": "arte-y-diseno",
-    "historia-y-ensayo/ciencia-y-tecnologia": "divulgacion-cientifica",
-    "historia-y-ensayo/ensayo-y-critica-literaria": "ensayo",
-    "historia-y-ensayo/politica": "politica-y-actualidad",
-    "historia-y-ensayo/religion": "religion-y-espiritualidad",
-    "estudio-y-trabajo/consulta": "guias-y-referencia",
-    "salud-y-crecimiento/desarrollo-personal-y-autoayuda": "desarrollo-personal",
-    "salud-y-crecimiento/bienestar-y-vida-sana": "nutricion-y-bienestar",
-    "salud-y-crecimiento/familia-y-relaciones": "familia-y-crianza"
-  },
   "prefijos": {
     "comic-y-manga": "Cómics de",
     "infantil-y-juvenil": "Libros infantiles"
   },
   "titulos": {
+    "comic-y-manga": "Cómics y manga",
+    "infantil-y-juvenil": "Libros infantiles y juveniles",
+    "novela/contemporanea-y-literaria": "Novela contemporánea y literaria",
+    "novela/romantica-y-erotica": "Novela romántica y erótica",
+    "novela/historica": "Novela histórica",
+    "novela/accion-y-aventura": "Novelas de acción y aventura",
+    "novela/humor": "Novelas de humor",
     "novela": "Novelas",
     "salud-y-crecimiento": "Libros de salud y crecimiento personal",
     "novela/clasicos": "Clásicos de la literatura",

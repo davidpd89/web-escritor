@@ -142,7 +142,7 @@ def muestra_urls(origen: str, n_fichas: int, n_autores: int, n_edit: int, semill
     lote = rnd.sample(libros, min(len(libros), n_fichas * 4))
     saga = [u for u in lote if re.search(r'(?:saga|serie|tomo|volumen|-vol-|-libro-\d)', u.rsplit('-', 1)[0])]
     elegidas = saga[: n_fichas // 6] + [u for u in lote if u not in saga]
-    base = ['/', '/recomendaciones/', '/libros/', '/lecturas/', '/cuaderno/', '/editoriales/', '/autores/', '/generos/']
+    base = ['/', '/recomendaciones/', '/libros/', '/lecturas/', '/cuaderno/', '/editoriales/', '/autores/', '/recomendaciones/categorias/']
     return (base + elegidas[:n_fichas] + rnd.sample(autores, min(len(autores), n_autores))
             + rnd.sample(edit, min(len(edit), n_edit)) + rnd.sample(arts, min(len(arts), 10)))
 

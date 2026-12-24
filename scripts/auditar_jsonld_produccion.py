@@ -27,7 +27,7 @@ import jsonld_reglas  # noqa: E402
 DOMAIN = 'https://davidportodiaz.com'
 UA = 'Mozilla/5.0 (auditoria-jsonld)'
 CUOTAS = [('libro', '/recomendaciones/libros/', 45), ('autor', '/recomendaciones/autores/', 25),
-          ('editorial', '/recomendaciones/editoriales/', 15), ('genero', '/recomendaciones/generos/', 12),
+          ('editorial', '/recomendaciones/editoriales/', 15), ('categoria', '/recomendaciones/categorias/', 12),
           ('herramienta', '/herramientas/', 15), ('listado', '/recomendaciones/pagina/', 5)]
 
 

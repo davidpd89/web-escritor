@@ -28,11 +28,11 @@ const autores = (await sitemapLocs('sitemap-autores.xml')).filter((p) => /autore
 const editoriales = (await sitemapLocs('sitemap-editoriales.xml')).filter((p) => /editoriales\/[^/]+\/$/.test(p));
 const types = {
   portada: ['/'],
-  catalogo: ['/recomendaciones/', '/recomendaciones/generos/', '/recomendaciones/novedades-de-la-semana/', '/recomendaciones/autores/', '/recomendaciones/editoriales/'],
+  catalogo: ['/recomendaciones/', '/recomendaciones/categorias/', '/recomendaciones/novedades-de-la-semana/', '/recomendaciones/autores/', '/recomendaciones/editoriales/'],
   ficha: pick(libros, PER_TYPE),
   autor: pick(autores, PER_TYPE),
   editorial: pick(editoriales, PER_TYPE),
-  genero: pick(pages.filter((p) => /^\/recomendaciones\/generos\/[^/]+\/$/.test(p)), PER_TYPE),
+  categoria: pick(pages.filter((p) => /^\/recomendaciones\/categorias\/.+\/$/.test(p)), PER_TYPE),
   articulo: pick(pages.filter((p) => /^\/cuaderno\/[^/]+\/$/.test(p) && !p.includes('/temas/')), PER_TYPE),
   herramienta: pick(pages.filter((p) => /^\/herramientas\/[^/]+\/$/.test(p)), PER_TYPE),
 };
