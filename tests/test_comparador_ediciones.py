@@ -86,9 +86,13 @@ def render(editions, current=0):
         builder.WORK_EDITIONS['w_test'] = ('Obra de Prueba Sintética', ['Autora Sintética'], editions)
         builder.WORK_OF.update({e['id']: 'w_test' for e in editions})
     data = {'libros': editions, 'libro_categorias': [], 'categorias': []}
+    # 24/12: con CATALOGO_HOY del entorno (main-contratos lo fija con el día de Madrid) las ofertas sintéticas del
+    # 20/12 caducaban a los OFFER_MAX_DAYS y desaparecían «La más económica» y su pregunta. El día de los datos manda.
+    hoy, builder.HOY = builder.HOY, None
     try:
         return builder.render_book(data, editions[current], TEMPLATE)
     finally:
+        builder.HOY = hoy
         builder.WORK_EDITIONS.clear()
         builder.WORK_OF.clear()
 
