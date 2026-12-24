@@ -36,6 +36,13 @@ class ThirdPartyHomonyms(unittest.TestCase):
             "b/index.html": page({"@type": "Book", "name": "Dinosaurios", "@id": base + "dinosaurios-9791370343149/#book"}),
         }), 0)
 
+    def test_two_works_with_the_same_title_pass(self):
+        # «La República» de Platón y la de Jorge Volpi (carga del 24/12).
+        self.assertEqual(self.run_on({
+            f"{n}/index.html": page({"@type": "Book", "@id": f"https://davidportodiaz.com/recomendaciones/libros/{n}-979138783348{n}/#book",
+                                     "exampleOfWork": {"@type": "Book", "name": "La República", "@id": f"urn:davidportodiaz:obra:w_00019{n}"}})
+            for n in (1, 2)}), 0)
+
     def test_own_entity_fragmentation_still_fails(self):
         self.assertEqual(self.run_on({
             "a/index.html": page({"@type": "Book", "name": "Obra", "@id": "https://davidportodiaz.com/#book-obra"}),

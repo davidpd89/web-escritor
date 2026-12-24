@@ -12,7 +12,7 @@
     "autores": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1, "pattern": "\\S"}},
     "slug": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
     "estado": {"enum": ["publicado", "borrador"]},
-    "formato_edicion": {"enum": ["tapa-blanda", "tapa-dura", "ebook", "audiolibro"]},
+    "formato_edicion": {"enum": ["tapa-blanda", "tapa-dura", "bolsillo", "ebook", "audiolibro"]},
     "editorial": {"type": "string", "minLength": 1, "pattern": "\\S"},
     "idioma": {"type": "string", "minLength": 2},
     "portada_local": {"type": "string", "pattern": "^/assets/"},

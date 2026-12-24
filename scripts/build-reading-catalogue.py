@@ -7095,11 +7095,13 @@ def registry_entries(books):
     return [{"id": "reading-book-" + b["id"], "url": url(b), "label": b["titulo"], "shortLabel": b["titulo"], "type": "article", "territory": "recomendaciones", "parentId": "recommendations-hub", "hubId": "recommendations-hub", "discoverability": "secondary", "audience": ["reader"], "jobs": ["buscar-lecturas"], "sourceFile": url(b).lstrip('/') + 'index.html'} for b in books]
 
 
-RETIRABLE = ('reading-book-', 'reading-author-', 'reading-publisher-')
+RETIRABLE = ('reading-book-', 'reading-author-', 'reading-publisher-', 'reading-saga-', 'reading-category-', 'reading-parecidos-')
 
 
 # Ids que solo crea este builder: si ya no se generan, la entrada vieja se retira (retired_entries), no se arrastra.
-GENERATED_ID_PREFIXES = ('reading-book-', 'reading-author-', 'reading-publisher-', 'reading-index-', 'reading-page-', 'reading-genre-')
+# Un prefijo que falte deja la entrada sin página y tumba la carga (24/12: tres «parecidos» que salieron del piloto);
+# tests/test_registro_idempotente.py exige que estén todos los del registro.
+GENERATED_ID_PREFIXES = (*RETIRABLE, 'reading-index-', 'reading-page-', 'reading-genre-')
 
 
 def retired_entries(previous, current):
