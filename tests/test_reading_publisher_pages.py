@@ -83,6 +83,26 @@ class PublisherPagesTest(unittest.TestCase):
         self.assertEqual(org['@id'], 'https://davidportodiaz.com/recomendaciones/editoriales/sello-sur/#org')
         self.assertNotIn('rel="prev"', self.page(1))
 
+    def test_ningun_libro_se_repite_en_la_ficha(self):
+        """QA 24/12: las novedades y los próximos salían otra vez en «Libros de X» (Lastura: 3 de 4 libros, dos veces)."""
+        fechas = ['2027-01-15', '2027-02-01', '2026-11-20', '2026-10-30', '2026-12-01']  # 2 próximos y 3 recientes
+        for total in (5, 8, SIZE + 20):
+            books = libros(total)
+            for b, f in zip(books, fechas):
+                b['fecha_publicacion'] = f
+            books.sort(key=lambda b: b['fecha_publicacion'], reverse=True)
+            pages = builder.publisher_page_count(PUB, books)
+            vistos = []
+            for n in range(1, pages + 1):
+                page = self.page(n, books)
+                ids = re.findall(r'data-book-id="([^"]+)"', page)
+                self.assertEqual(len(ids), len(set(ids)), (total, n))
+                vistos += ids
+            self.assertEqual(sorted(vistos), sorted(b['id'] for b in books), total)
+        solo_novedades = libros(2)
+        solo_novedades[0]['fecha_publicacion'], solo_novedades[1]['fecha_publicacion'] = '2027-01-15', '2026-11-20'
+        self.assertIn('Todos sus libros del catálogo están en las secciones de arriba.', self.page(1, solo_novedades))
+
     def test_pocos_libros_sin_paginador(self):
         page = self.page(1, libros(5))
         self.assertNotIn('Mostrando', page)

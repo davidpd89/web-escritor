@@ -5619,7 +5619,13 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     require(type(page_number) is int and 1 <= page_number <= pages, 'Página de sello fuera de rango')
     first = page_number == 1
     offset = (page_number - 1) * CATALOGUE_PAGE_SIZE
-    selected = every[offset:offset + CATALOGUE_PAGE_SIZE]
+    # 24/12 (QA taxonomías): como en la ficha de autor, la secuencia paginada es próximos + novedades + el resto, y la
+    # rejilla «Libros de X» no repite lo ya pintado arriba (antes salía cada novedad dos veces en la misma página).
+    coming, recent = publisher_release_blocks(every, data_anchor(books))
+    shown_ids = {b['id'] for b in coming + recent}
+    sequence = coming + recent + [b for b in every if b['id'] not in shown_ids]
+    selected = sequence[offset:offset + CATALOGUE_PAGE_SIZE]
+    listed = [b for b in selected if b['id'] not in shown_ids] if first else selected
     canonical = SITE + publisher_page_url(p, page_number)
     base = SITE + publisher_url(p)
     count = len(every)
@@ -5648,7 +5654,6 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
                     + (' y ' + str(rest) + (' autor más' if rest == 1 else ' autores más') if rest else '') + '.</p>')
     context += '</section>'
     trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Editoriales del catálogo', '/recomendaciones/editoriales/'), (p['nombre'], publisher_url(p))]
-    coming, recent = publisher_release_blocks(every, data_anchor(books))
     releases = ''
     if coming:
         releases += '<section aria-labelledby="publisher-upcoming"><h2 id="publisher-upcoming">Próximos lanzamientos</h2>' + card_grid(coming, data, data_anchor(books)) + '</section>'
@@ -5667,7 +5672,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
                + '</ul>' + ('<p class="catalogue-source">Historia y preguntas revisadas ' + esc(_on_date(life_date_label(own['fecha_revision']))) + '.</p>' if own and own.get('fecha_revision') else '') + '</details>') if first and (p['fuentes'] or own_sources or (own and own.get('fecha_revision'))) else ''
     cuerpo = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
             '<header class="catalogue-author-hero"><p class="eyebrow">Editoriales · Libros recomendados</p><h1>' + heading + '</h1>' + lead + (release_milestones(every, data_anchor(books)) + publisher_amazon_cta(p) if first else '') + '</header>' + toc + releases + own_before + context
-            + '<section aria-labelledby="publisher-books"><h2 id="publisher-books">Libros de ' + esc(p['nombre']) + ' en el catálogo</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p>' + position + card_grid(selected, data, data_anchor(books))
+            + '<section aria-labelledby="publisher-books"><h2 id="publisher-books">Libros de ' + esc(p['nombre']) + ' en el catálogo</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p>' + position + (card_grid(listed, data, data_anchor(books)) if listed else '<p>Todos sus libros del catálogo están en las secciones de arriba.</p>')
             + catalogue_pager(page_number, pages, publisher_url(p)) + '</section>' + own_after + sources
             + '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
     # Un sello que comparte nombre con un autor (p. ej. «DK») se distingue para no mezclar entidades.
