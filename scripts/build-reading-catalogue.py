@@ -666,7 +666,7 @@ def validate(data, root, actual):
     PUBLISHED_URLS = {f"/recomendaciones/libros/{b['slug']}/" for b in published}
     # Igual que el barrido: el tramo de edad de Infantil y juvenil sale de aquí, así render_hub y los tests que
     # pintan una página suelta ven las mismas rutas que render_outputs (#2728 rojo por omitir set_route_ages).
-    set_route_genres(data)
+    set_route_genres(data, books)
     set_route_ages(books)
     return published
 
@@ -3124,15 +3124,23 @@ ROUTE_MIGAS: dict = {}
 # Géneros de antes de cada libro: solo para dar categoría de Amazon a los que aún no la tienen (24/12: 4.344 libros sin
 # ninguna no salían en los filtros). La fija validate, como las edades y las migas.
 ROUTE_GENRES: dict = {}
+# Público infantil o juvenil de cada libro según su grupo antiguo (book_group): los que Amazon pone solo en categorías
+# de adultos reciben además la ruta de Infantil y juvenil (amazon_rutas_catalogo.aplicar_infantil, 24/12).
+ROUTE_CHILDREN: dict = {}
 
 
-def set_route_genres(data):
+def set_route_genres(data, books=()):
     genres = {}
     for r in data['libro_categorias']:
         genres.setdefault(r['libro_id'], set()).add(r['categoria_id'])
-    if genres != ROUTE_GENRES:
+    index = category_index(data) if books else None
+    children = {b['id']: p for b in books
+                if (p := amazon_rutas_catalogo.publico_infantil(book_group(categories(data, b, index), b), b.get('edad_recomendada') or ''))}
+    if genres != ROUTE_GENRES or children != ROUTE_CHILDREN:
         ROUTE_GENRES.clear()
         ROUTE_GENRES.update(genres)
+        ROUTE_CHILDREN.clear()
+        ROUTE_CHILDREN.update(children)
         amazon_routes.cache_clear()
 
 
@@ -3168,7 +3176,8 @@ def amazon_routes():
     if not AMAZON_ROUTES_PATH.exists():
         return None
     raw = amazon_rutas_catalogo.aplicar_migas(json.loads(AMAZON_ROUTES_PATH.read_text(encoding='utf-8')), ROUTE_MIGAS)
-    raw = route_ages(amazon_rutas_catalogo.aplicar_equivalencias(raw, ROUTE_GENRES))
+    raw = amazon_rutas_catalogo.aplicar_equivalencias(raw, ROUTE_GENRES)
+    raw = route_ages(amazon_rutas_catalogo.aplicar_infantil(raw, ROUTE_CHILDREN))
     names = {k: sorted(((s, t) for s, t in raw['nombres'][k].items() if not route_is_season(s, t)), key=lambda item: genre_sort_key(item[1]))
              for k in ('tipo', 'gen', 'sub')}
     names['grande'] = [tuple(g) for g in raw['grandes']]
