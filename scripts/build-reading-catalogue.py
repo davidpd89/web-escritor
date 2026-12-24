@@ -1492,7 +1492,7 @@ def author_qids(root):
 def sin_wikidata_ajena(fuentes, qid):
     """Fuentes sin las fichas de Wikidata que no son la comprobada de ese autor. La IA cita a veces la de un homónimo
     y nadie la verifica: salía como fuente y como identidad (`sameAs`) de la persona (24/12/2026, 12 autores)."""
-    return [f for f in fuentes if (urlparse(f['url']).hostname or '').removeprefix('www.') != 'wikidata.org'
+    return [f for f in fuentes if not re.search(r'(?:^|\.)wikidata\.org$', urlparse(f['url']).hostname or '')  # también m.
             or (qid and re.search('/' + qid + r'(?:[/?#]|$)', f['url']))]
 
 

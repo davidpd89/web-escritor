@@ -770,12 +770,20 @@ def display_author(value: str) -> str:
     return _TILDE_MAYUSCULA_DENTRO.sub(lambda m: m.group(0).lower(), name)
 
 
+_ORDEN_RELIGIOSA = re.compile(r'\s*\(\(((?:[A-ZÀ-Ý]\.?\s+){1,5})\)\)$')
+
+
+def _orden_religiosa(name: str) -> str:
+    """Siglas de la orden como llegan de la biblioteca: «Baltasar de Vitoria ((O F M ))» → «Baltasar de Vitoria (O.F.M.)»."""
+    return _ORDEN_RELIGIOSA.sub(lambda m: ' (' + ''.join(s.rstrip('.') + '.' for s in m.group(1).split()) + ')', name)
+
+
 def display_author_page(value: str) -> str:
     """Firma tal como se pinta en fichas y tarjetas: `display_author` y, además, los apellidos gritados en nombre
     propio. Va aparte porque `display_author` es también la grafía canónica con la que los datos se unen a su ficha
     de autor (`author_index`, contrato «una persona por autor»): meter ahí esta regla obligaba a reescribir libros y
     retirar fichas. El constructor pasa libros y fichas por esta misma función, así siguen unidos por el nombre."""
-    return _apellidos_gritados(display_author(value))
+    return _orden_religiosa(_apellidos_gritados(display_author(value)))
 
 
 def display_publisher(value: str) -> str:
