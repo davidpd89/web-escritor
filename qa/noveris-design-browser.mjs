@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { assertCssColor } from './lib/css-color.mjs';
 
 const ORIGIN = process.env.QA_ORIGIN || 'http://127.0.0.1:4173';
 const OUT = process.env.QA_OUT || 'artifacts/sitewide-reflow';
@@ -173,7 +174,7 @@ try {
       assert.match(mapFrame.backgroundImage, /linear-gradient/, `${name}: mapa sin rail`);
       assert.match(mapFrame.backgroundSize, /2\.5px\s+100%/, `${name}: rail de mapa no es 2.5px`);
       const mapImg = await css(mapFigure.locator('img'));
-      assert.equal(mapImg.borderTopColor, MAP_FRAME, `${name}: mapa no conserva el marco azul documental al 50%`);
+      assertCssColor(mapImg.borderTopColor, MAP_FRAME, `${name}: mapa no conserva el marco azul documental al 50%`);
       const mapBox = await rect(mapFigure.locator('img'));
       assert.ok(mapBox.width > Math.min(260, width * .55), `${name}: mapa pierde presencia visual (${mapBox.width}px)`);
 
