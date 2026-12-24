@@ -91,11 +91,26 @@ def _synopsis_paragraphs(value):
     return paragraphs
 
 
+CIERRE_CITA = {'«': '»', '“': '”', '"': '"'}
+
+
+def _tras_cita(text):
+    """El párrafo sin la cita del principio si lo que sigue es una frase de 10 palabras o más; si no, entero."""
+    fin = text.find(CIERRE_CITA.get(text[:1], ''), 1) if text[:1] in CIERRE_CITA else -1
+    resto = text[fin + 1:].lstrip(' .,;:—–-') if fin > 0 else ''
+    return resto if resto[:1].isupper() and len(resto.split()) >= 10 else text
+
+
 def editorial_excerpt(value, limit=24):
     """A short attributed excerpt for cards and meta descriptions."""
-    candidates = [p for p in _synopsis_paragraphs(value) if len(p.split()) >= 10
-                  and not normalize_text(p).startswith(SYNOPSIS_STOP)
-                  and not p.startswith(('«', '“', '"'))]
+    paragraphs = [p for p in _synopsis_paragraphs(value) if len(p.split()) >= 10
+                  and not normalize_text(p).startswith(SYNOPSIS_STOP)]
+    candidates = [p for p in paragraphs if not p.startswith(('«', '“', '"'))]
+    if not candidates:
+        # Todos empiezan con comillas: es la sinopsis misma («Una vez leí que…». A Jordi…), no una cita de prensa
+        # junto a ella (t20: 41 fichas de Amazon se quedaban sin sinopsis). Va lo que sigue a la cita si arranca
+        # frase; si no («Memorias de un somier» de Joaquín Belda…), el párrafo entero.
+        candidates = [_tras_cita(p) for p in paragraphs]
     if not candidates:
         return ''
     def score(text):
