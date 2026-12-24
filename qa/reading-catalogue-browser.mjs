@@ -143,7 +143,7 @@ try {
     const shownPct = new Map((await allBooks(page)).filter(b => !b['no-cover']).map((b, i) => [b['book-id'] ?? b.id, best[i]]));
     const anyCurrent = shownIds.some(id => shownPct.get(id) > 0);
     if (anyCurrent) await page.waitForFunction(() => document.querySelector('.catalogue-format__off.is-current'), null, { polling: 250 });
-    else console.log(`::warning::Sin descuentos vigentes en el catálogo (último barrido de precios: ${sweep}). Aviso, no fallo.`);
+    else console.log(`::warning::Sin descuentos vigentes en la primera página (último barrido de precios: ${sweep}). Aviso, no fallo.`);
     const badges = await page.locator('[data-catalogue-book] .catalogue-format__off.is-current').count();
     if (anyCurrent) assert.ok(badges > 0, 'no discount badges rendered');
     else assert.equal(badges, 0, 'discount badges rendered without any current discount');
@@ -152,7 +152,8 @@ try {
     await openFilters(page);
     await page.locator('[data-facet-group="formato"]').evaluate(d => { d.open = true; });
     const discountBox = page.locator('[data-filter="descuento"]');
-    if (!anyCurrent) {
+    // La casilla mira todo el catálogo; las insignias, solo las tarjetas pintadas (24/12/2026: ofertas fuera de la primera página).
+    if (!best.some(pct => pct > 0)) {
       // Sin descuentos vigentes la casilla sale desactivada: es lo correcto, no hay nada que filtrar (18/12/2026).
       assert.ok(await discountBox.isDisabled(), 'descuento enabled without any current discount');
     } else {
