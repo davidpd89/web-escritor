@@ -866,6 +866,18 @@ def releases_soon(book,now):
     return now.date()<=published<=now.date()+timedelta(days=RELEASE_WATCH_DAYS)
 
 
+RECENT_RELEASE_DAYS=7
+
+
+def recently_released(book,now):
+    """Salió hace menos de RECENT_RELEASE_DAYS (sin contar hoy, que ya cubre releases_soon)."""
+    try:
+        published=date.fromisoformat(str(book.get('fecha_publicacion') or ''))
+    except ValueError:
+        return False
+    return now.date()-timedelta(days=RECENT_RELEASE_DAYS)<=published<now.date()
+
+
 def price_asins(book,batched=True):
     """ASINs that price this book: the verified ones or, for a 978 book still without
     one, its ISBN-10 (the ASIN of the printed edition; the ISBN check in select_offers
@@ -2000,10 +2012,13 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
     unpriced=sum(not b.get('precios_amazon_revision') for b in books)
     share=max(unpriced,-(-len(books)//max(1,sweep_days)))
     # Un lote encadenado la misma noche no repite lo que otro ya revisó hoy.
-    due=[b for b in books[:share] if b.get('precios_amazon_revision')!=day]
-    # A book coming out these days is re-read every night, not on its weekly turn:
-    # its release-day announcement only links an Amazon product checked in the last two days.
-    due+=[b for b in books[share:] if b.get('precios_amazon_revision')!=day and releases_soon(b,now)]
+    # Las novedades (salen en RELEASE_WATCH_DAYS o salieron hace menos de RECENT_RELEASE_DAYS) se releen cada noche y
+    # VAN PRIMERO: el anuncio del día de salida solo enlaza un producto revisado hace dos días, y la preventa cambia de
+    # precio y gana Kindle al salir. Al final de la cola, el corte por tiempo las dejaba fuera: el 24/12 una novedad del
+    # 23/12 seguía con el precio y los formatos del 13/12 (y la ficha decía que no había Kindle).
+    fresh=[b for b in books if b.get('precios_amazon_revision')!=day and (releases_soon(b,now) or recently_released(b,now))]
+    fresh_ids={b['id'] for b in fresh}
+    due=fresh+[b for b in books[:share] if b.get('precios_amazon_revision')!=day and b['id'] not in fresh_ids]
     searching=set()
     backfill=set()
     unpriced={}
