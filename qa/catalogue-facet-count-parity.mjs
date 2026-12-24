@@ -24,6 +24,9 @@ try {
   assert.ok(options.length>=20,`${route}: solo ${options.length} opciones de filtro con libros`);
   for (const option of options) {
     await page.goto(BASE+route+'#'+option.facet+'='+encodeURIComponent(option.value),{waitUntil:'networkidle'});
+    // Cambiar solo el hash es navegación en el mismo documento: el hashchange (restore) llega después de goto.
+    // Se espera a que el catálogo esté listo y la casilla aplicada; si nunca se marca, el assert de abajo falla igual.
+    await page.waitForFunction(({facet,value})=>{const root=document.querySelector('[data-reading-catalogue]');return root?.dataset.catalogueReady&&!root.dataset.facetsPending&&document.querySelector(`input[data-facet="${facet}"][value="${CSS.escape(value)}"]`)?.checked;},option,{timeout:5000,polling:100}).catch(()=>{});
     const result=await page.evaluate(async({facet,value})=>{
       const visible=[...document.querySelectorAll('[data-catalogue-book]')].filter(c=>!c.hidden);
       // «ofertas-amazon» se calcula en el navegador: descuento vigente (reconfirmado hace ≤3 días) de 10 % o más.
