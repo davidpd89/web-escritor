@@ -44,8 +44,29 @@ class NombreDeAutorTests(unittest.TestCase):
         self.assertEqual(display_author("BOLLÉE"), "BOLLÉE")  # seudónimo en mayúsculas: no es un fallo
         self.assertEqual(display_author("MARÍA DE LA O"), "María de la O")
 
+    def test_apellidos_en_mayusculas_junto_al_nombre(self):
+        # QA de 60 fichas (24/12): 79 firmas del catálogo salían «Bonifacio MARTÍN ESCURÍN» en ficha y tarjetas.
+        casos = {
+            "Bonifacio MARTÍN ESCURÍN": "Bonifacio Martín Escurín",
+            "ZELTIA Asorey IGLESIAS SILVESTRE": "Zeltia Asorey Iglesias Silvestre",
+            "José Manuel BANDRÉZ SÁNCHEZ-CRUZAT": "José Manuel Bandréz Sánchez-Cruzat",
+            "Javier DE LA FUENTE": "Javier de la Fuente",
+            "Lucas MALLAD Y PUEYO": "Lucas Mallad y Pueyo",
+            "ANA GONZáLEZ IZQUIERDO": "Ana González Izquierdo",
+            "Dr. ALEJANDRO JUNGER": "Dr. Alejandro Junger",
+        }
+        for crudo, visto in casos.items():
+            self.assertEqual(display_author(crudo), visto)
+
+    def test_siglas_romanos_entidades_y_seudonimos_no_se_tocan(self):
+        for nombre in ("SANTIPEREZ", "DOBBS", "Lee A. Grant MB ChB BA(Oxon) MRCS FRCR", "Comisión Permanente HOAC",
+                       "SEPG - Sociedad Española de Psicogeriatría", "Anónimo del siglo XIII", "Juan Carlos I",
+                       "Editorial SALVAT Ediciones", "Neil Gaiman", "J.R.R. Tolkien"):
+            self.assertEqual(display_author(nombre), nombre)
+
     def test_es_idempotente(self):
-        for nombre in ("osvaldo cibils", "DOBBS.", "Gema SÁnchez JimÉnez", "Neil Gaiman", "Saku."):
+        for nombre in ("osvaldo cibils", "DOBBS.", "Gema SÁnchez JimÉnez", "Neil Gaiman", "Saku.",
+                       "Bonifacio MARTÍN ESCURÍN", "ANA GONZáLEZ IZQUIERDO"):
             self.assertEqual(display_author(display_author(nombre)), display_author(nombre))
 
 
