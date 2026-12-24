@@ -61,7 +61,7 @@ try { while (Date.now() - inicio < LIMITE && !recarga) {
   const marcadas = ops.flatMap(o => o.on), quitar = marcadas.length > 3 || (marcadas.length && azar(4) === 0);
   const grupo = ops.filter(o => o.off.length)[azar(ops.filter(o => o.off.length).length)];
   if (azar(12) === 0) {
-    await page.locator('.catalogue-refine select[data-filter="paginas"]').evaluate((s, i) => { s.closest('details').open = true; const o = [...s.options].filter(x => !x.disabled); s.value = o[i % o.length].value; s.dispatchEvent(new Event('input', { bubbles: true })); }, azar(5));
+    await page.locator('.catalogue-refine select[data-filter="paginas"]').evaluate((s, i) => { s.closest('details').open = true; const o = [...s.options].filter(x => !x.disabled); const otras = o.filter(x => !x.selected); if (!otras.length) return; s.value = otras[i % otras.length].value; s.dispatchEvent(new Event('input', { bubbles: true })); }, azar(5));
     historia.push('páginas');
   } else {
     const id = quitar ? marcadas[azar(marcadas.length)] : grupo?.off[azar(grupo.off.length)];
@@ -80,7 +80,9 @@ try { while (Date.now() - inicio < LIMITE && !recarga) {
     if (await caja.isChecked() === quitar) mal(id + ' no cambia al pulsarla');
     if (sola && hay !== anunciado) mal(`${id} anuncia ${anunciado} y salen ${hay}`);
     if (!quitar && !hay) mal(id + ' deja 0 libros');
-    if (y != null && y2 != null && Math.abs(y2 - y) > 60 && antes.cabecera >= 0 && hay) mal(`${id} se mueve ${Math.round(y2 - y)}px bajo el dedo`);
+    // Kindle y audiolibro, solos, son vistas propias: su lista deja de ofrecer los demás formatos y encoge a propósito.
+    const vista = /^formato=(ebook|audiolibro)$/.test(id);
+    if (!vista && y != null && y2 != null && Math.abs(y2 - y) > 60 && antes.cabecera >= 0 && hay) mal(`${id} se mueve ${Math.round(y2 - y)}px bajo el dedo`);
   }
   await quieto();
   const e = await estado(), hay = num(e.cuenta);

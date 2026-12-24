@@ -3440,10 +3440,13 @@ def top_row_groups(grandes):
     return rows + [(names[s], [s]) for s in known if s not in seen]
 
 
-def route_chips(counts):
+def route_chips(counts, categories=()):
     """Fila de grupos arriba (David, 22/12: «para vagos»; maqueta 4, 23/12: 8 grupos fijos). Cada botón marca el
     primer tipo de su grupo (la casilla oculta del grupo «grande» del panel); los demás tipos del grupo (Poesía y
-    Teatro en Novela) van en `data-route-siblings` y la cascada los ofrece como hijos del grupo."""
+    Teatro en Novela) van en `data-route-siblings` y la cascada los ofrece como hijos del grupo.
+    Fila 004 (jefe 24/12, por delegación de David): sin scroll lateral, como mucho 2 líneas (reading-catalogue.js
+    esconde los que no caben) y un último chip «Ver todas» que abre la hoja con las categorías que tienen página,
+    enlaces <a href> rastreables sin JS."""
     data = amazon_routes()
     if not data:
         return ''
@@ -3456,7 +3459,13 @@ def route_chips(counts):
         siblings = f' data-route-siblings="{esc(" ".join(live[1:]))}"' if len(live) > 1 else ''
         items += (f'<label class="catalogue-show-only__item"><input type="checkbox" value="{esc(live[0])}" data-show-only data-facet-for="grande"'
                   f'{siblings} data-route-group="{esc(name)}" disabled><span>{esc(name)}</span></label>')
-    return f'<fieldset class="catalogue-show-only catalogue-show-only--grandes" data-catalogue-show-only><legend class="sr-only">Tipo de libro</legend>{items}</fieldset>' if items else ''
+    if not items:
+        return ''
+    sheet = category_sheet(categories)
+    more = ('<button type="button" class="catalogue-show-only__item catalogue-show-only__all" data-genres-open aria-haspopup="dialog" '
+            'aria-expanded="false">Ver todas</button>') if sheet else ''
+    row = f'<fieldset class="catalogue-show-only catalogue-show-only--grandes" data-catalogue-show-only><legend class="sr-only">Tipo de libro</legend>{items}{more}</fieldset>'
+    return f'<div class="quick-genres quick-genres--rutas">{row}{sheet}</div>' if sheet else row
 
 
 def facet_counts(data, books, anchor):
@@ -3552,6 +3561,21 @@ def genre_sort_key(name):
     return ''.join(ch for ch in plain if unicodedata.category(ch) != 'Mn')
 
 
+def category_sheet(categories):
+    """Hoja (dialog) de «Ver todas» con las categorías que tienen página, por orden alfabético: enlaces HTML, rastreables
+    sin JS. El tipo de libro acompaña al nombre porque se repite (Terror: Novela y Cómic). La abre un botón con
+    data-genres-open dentro del mismo .quick-genres."""
+    listed = sorted(((c['nombre'], (c.get('parent') or {}).get('nombre', ''), c) for c in categories), key=lambda x: (genre_sort_key(x[0]), genre_sort_key(x[1])))
+    if not listed:
+        return ''
+    grid = ''.join(f'<li><a href="{esc(c["link"])}" data-genre-name="{esc((name + " " + parent).strip().casefold())}"><span>{esc(name)}</span>'
+                   f'<small>{esc(parent + " · " if parent else "")}{miles(len(c["libros"]))}</small></a></li>' for name, parent, c in listed)
+    return ('<dialog class="genres-sheet" aria-label="Elegir categoría"><div class="genres-sheet__head"><strong>Categorías</strong>'
+            '<button type="button" data-genres-close aria-label="Cerrar">×</button></div>'
+            '<label class="genres-sheet__search"><span class="sr-only">Buscar una categoría</span><input type="search" placeholder="Buscar una categoría" autocomplete="off" data-genres-search></label>'
+            f'<ul class="genres-sheet__grid">{grid}</ul><p class="genres-sheet__empty" hidden>Ninguna categoría con ese nombre.</p></dialog>')
+
+
 def filter_panel(search, facets, controls, quick=''):
     """Un panel para libros, autores y sellos; los motores conservan sus propios filtros."""
     form_id = 'catalogue-search-form'
@@ -3580,7 +3604,7 @@ def filter_section(key, label, content, opened=False):
     return f'<details class="catalogue-facet" data-panel-section="{key}"' + (' open' if opened else '') + f'><summary>{label}</summary><div class="catalogue-panel-fields">{content}</div></details>'
 
 
-def render_filters(data, type_options, counts=None, show_only=()):
+def render_filters(data, type_options, counts=None, show_only=(), categories=()):
     def select(key, label, options, extra=''):
         return f'<label><span class="sr-only">{label}</span><select name="{key}" data-filter="{key}" {extra}>' + ''.join(f'<option value="{esc(v)}">{esc(t)}</option>' for v, t in options) + '</select></label>'
     search = '<label class="catalogue-search"><span class="sr-only">Buscar por título, autor o ISBN</span><input type="search" name="q" data-filter="q" maxlength="200" autocomplete="off" placeholder="Buscar por título, autor o ISBN"></label>'
@@ -3630,7 +3654,7 @@ def render_filters(data, type_options, counts=None, show_only=()):
     controls += filter_section('fechas', 'Fecha de publicación', dates)
     # Con las rutas de Amazon el género se elige en el panel (tipo → género → subgénero): el botón «Filtrar por
     # género» sobraba entre el buscador y la fila de grupos (David, 22/12).
-    quick_links = route_chips(counts) if routes_on else show_only_bar(type_options, show_only)
+    quick_links = route_chips(counts, categories) if routes_on else show_only_bar(type_options, show_only)
     return filter_panel(search, facets, controls, quick_links)
 
 
@@ -4057,7 +4081,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
         counts = facet_counts(data, books, anchor)
         if fmt:
             counts = {k: n for k, n in counts.items() if k[0] == 'formato'} | {k: n for k, n in facet_counts(data, pool, anchor).items() if k[0] != 'formato'}
-    filters = render_filters(data, group_options(groups), counts, SHOW_ONLY_GROUPS).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
+    filters = render_filters(data, group_options(groups), counts, SHOW_ONLY_GROUPS, category_pages(data, books)).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
     if fmt:
         checkbox = f'id="formato={fmt}" name="formato" value="{fmt}" data-facet="formato">'
         require(filters.count(checkbox) == 1, 'Falta la casilla del formato de la vista')
@@ -4066,7 +4090,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
         show = sort = upcoming = views = ''
     # Página 1: el recuento de la vista por defecto, el mismo que da el JS al cargar; las demás son el listado completo.
     static_count = f'{(sum(in_default_view(b, anchor, ctx["group_of"][b["id"]]) for b in pool) if page_number == 1 else len(pool)):,} libros'.replace(',', '.')
-    catalogue ='<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><div class="catalogue-results-controls">' + show + sort + '</div>' + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><h2 class="sr-only">Libros recomendados</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + ('' if fmt else catalogue_pager(page_number, page_count)) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if pool else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div>' + NOSCRIPT_CATALOGO + '</div></div></section>'
+    catalogue ='<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><div class="catalogue-results-controls">' + show + sort + '</div>' + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><h2 class="sr-only">Libros recomendados</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + ('' if fmt else catalogue_pager(page_number, page_count)) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if pool else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear-all>Quitar filtros</button>' if books and filters else '') + '</div>' + NOSCRIPT_CATALOGO + '</div></div></section>'
     if page_number > 1:
         catalogue = '<p class="catalogue-static-note">Estás en el listado completo, sin filtros. <a class="text-action" href="/recomendaciones/#catalogo" target="_self">Filtrar, buscar y ordenar todo el catálogo →</a></p>' + catalogue
     # Las vistas pertenecen a la barra de resultados, junto al contador y al orden.

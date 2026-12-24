@@ -11,6 +11,7 @@ import re
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -226,6 +227,47 @@ class ExistingPrTest(unittest.TestCase):
     def test_encuentra_la_que_llego_a_crearse(self):
         with self._con_gh(lambda n: [{'url': 'https://x/pull/1'}]):
             self.assertEqual(self.mod._existing_pr(('pr', 'create', '--head', 'rama')), 'https://x/pull/1')
+
+
+class ReservaDeCupo(unittest.TestCase):
+    """24/12: una medida gastó las 5.000 llamadas por hora de la cuenta y la carga del catálogo no se pudo lanzar."""
+
+    def setUp(self):
+        self.addCleanup(gh_listas._cupo_bajo.clear)
+        gh_listas._cupo_bajo.clear()
+
+    def respuesta(self, quedan, limite=5000, codigo=0):
+        texto = f'HTTP/2.0 200 OK\r\nX-Ratelimit-Limit: {limite}\r\nX-Ratelimit-Remaining: {quedan}\r\n\r\n{{"id": 1}}'
+        return mock.patch.object(gh_listas.subprocess, 'run',
+                                 return_value=mock.Mock(returncode=codigo, stdout=texto, stderr='HTTP 403'))
+
+    def test_stops_asking_when_only_the_reserve_is_left(self):
+        with self.respuesta(2000):
+            self.assertEqual(gh_listas.medir_api('x'), {'id': 1})
+            self.assertEqual(gh_listas.medir_api('x'), {'id': 1})
+        with self.respuesta(1999):
+            self.assertEqual(gh_listas.medir_api('x'), {'id': 1})
+        with self.respuesta(5000) as run, self.assertRaises(gh_listas.CupoBajo):
+            gh_listas.medir_api('x')
+        run.assert_not_called()
+
+    def test_the_reserve_follows_the_limit_of_each_token(self):
+        with self.respuesta(900, limite=1000):  # GITHUB_TOKEN de un workflow
+            gh_listas.medir_api('x')
+            self.assertEqual(gh_listas.medir_api('x'), {'id': 1})
+
+    def test_a_rejected_call_stops_the_rest(self):
+        with self.respuesta(0, codigo=1), self.assertRaisesRegex(RuntimeError, '403'):
+            gh_listas.medir_api('x')
+        with self.assertRaises(gh_listas.CupoBajo):
+            gh_listas.medir_api('x')
+
+    def test_measures_that_ask_once_per_run_use_it(self):
+        for nombre in ('consumo_actions', 'ci_tiempos', 'ci_valor_checks', 'puerta_jobs'):
+            with self.subTest(nombre):
+                texto = (ROOT / 'scripts' / f'{nombre}.py').read_text(encoding='utf-8')
+                self.assertIn('medir_api', texto)
+                self.assertNotIn("['gh', 'api'", texto)
 
 
 if __name__ == '__main__':

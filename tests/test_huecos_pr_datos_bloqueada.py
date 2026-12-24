@@ -54,7 +54,10 @@ def gh_falso(*, previa='failure', intento_previo='failure', estado='failure', de
 class ReintentoMainVerde(unittest.TestCase):
     def decidir(self, gh, entorno=ENTORNO):
         anotados, despachos = [], []
-        resultado = rmv.decidir(gh, entorno, OBLIGATORIOS, anotar=lambda c, m: anotados.append((c, m)) or 0,
+        # Sin PR roja, el libro (noche.py main-verde --cabeza sin-pr) dice que no paró por main rojo: 1, no despacha.
+        # Ese otro camino lo prueban tests/test_carga_sin_publicar.py.
+        resultado = rmv.decidir(gh, entorno, OBLIGATORIOS,
+                                anotar=lambda c, m: 1 if c == rmv.SIN_PR else (anotados.append((c, m)) or 0),
                                 despachar=lambda: despachos.append(1), imprimir=lambda *_: None)
         return resultado, anotados, despachos
 

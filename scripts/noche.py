@@ -85,6 +85,8 @@ FALLO = 'carga-fallo.json'     # en $RUNNER_TEMP; lo escribe el publicador (publ
 # refresh-reading-catalogue.degrade deja aquí las fases caídas y `cerrar` apunta `degradado` con ellas en la firma.
 DEGRADADA = 'carga-degradada.json'
 DIFERIDA = 'carga-diferida.json'   # en $RUNNER_TEMP; la deja main_verde.diferir (CI-026)
+SIN_PR = 'sin-pr'            # cabeza de main-verde cuando la carga paró antes de abrir su PR de datos
+MAIN_ROJO = 'main rojo'      # prefijo de la firma que deja main_verde.anotar al parar la carga por main en rojo
 ESENCIALES = ('altas de Amazon', 'precios y portadas')  # sin ellas la noche no está hecha: se vuelve a cargar
 MAX_DEGRADADAS = 2           # cargas degradadas en lo esencial por noche: después se espera a mañana (y al reparador)
 
@@ -224,8 +226,18 @@ def toca_main_verde(libro: dict | None, now: datetime, cabeza: str, main: str) -
     tope = agotada(r)
     if tope:
         return False, tope
+    if cabeza == SIN_PR:
+        # 24/12 (run 51543633601): la carga manual de las 09:15 paró en «Main must pass its contracts» antes de abrir
+        # PR de datos. Sin PR roja, reintento_main_verde no reanudaba nada y la carga esperaba a la noche con main ya
+        # verde. Si lo último que dice algo del código de esta noche es una parada por main rojo, se reanuda ya.
+        ultimo = r['ultimo_juzgable']
+        if not ultimo or ultimo[1] != 'fallido' or not str(ultimo[0].get('firma') or '').startswith(MAIN_ROJO):
+            return False, 'sin PR de datos roja ni una carga parada por main rojo esta noche'
     if any((i.get('main_verde') or {}) == {'cabeza': cabeza, 'main': main} for i in noche['intentos']):
         return False, f'ya se reintentó la cabeza {cabeza[:12]} con el verde de main {main[:12]}'
+    if cabeza == SIN_PR:
+        return True, (f"main volvió a verde ({main[:12]}) y la carga {r['ultimo_juzgable'][0].get('run')} había parado "
+                      'por main rojo: se relanza ya, también de día')
     return True, f'main volvió a verde ({main[:12]}) y la PR de datos ({cabeza[:12]}) sigue roja: se reanuda ya'
 
 
@@ -436,6 +448,23 @@ def _resumen_job(texto):
             fh.write(texto + '\n')
 
 
+SIN_PUBLICAR = ('aplazado', 'degradado')
+
+
+def sin_publicar(resultado, firma=None, imprimir=print):
+    """Una carga aplazada o degradada sale en verde (la cadena sigue) pero no publicó todo: que se vea en el resumen
+    y como anotación de error. 24/12: la 51485895680 acabó «success» con «aplazado» y del 22 al 24/12 nada llegó a
+    main sin que nadie lo viera. La anotación no cambia el código de salida: la cadena nocturna no se rompe."""
+    if resultado not in SIN_PUBLICAR:
+        return False
+    detalle = ('datos guardados en su rama o PR de datos abierta, sin llegar a main' if resultado == 'aplazado'
+               else f'faltaron fases: {firma or "sin detalle"}')
+    imprimir(f'::error title=CARGA SIN PUBLICAR::Carga {resultado}: {detalle}. El pulso la relanza si pasan 30 h '
+             'sin una carga fusionada en main.')
+    _resumen_job(f'**CARGA SIN PUBLICAR** ({resultado}): {detalle}.')
+    return True
+
+
 def _juez(now, _run, _intento, _args) -> int:
     try:
         cargar, porque = decidir(leer(), now)
@@ -494,6 +523,7 @@ def _cerrar(now, run, intento, args) -> int:
         resultado = 'aplazado' if args.resultado == 'success' and _aplazada() else args.resultado
         if resultado == 'success' and (fases := _fases_degradadas()):
             resultado, clase, firma = 'degradado', 'degradado', ', '.join(fases)
+        sin_publicar(resultado, firma)
         sha, codigo = _head(), _codigo()
 
         def cierra(lib):

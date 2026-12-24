@@ -9,6 +9,7 @@ reading-catalogue-sync.yml con motivo=reintento solo si:
   1. este verde sigue a un rojo: el intento anterior de esta misma ejecución (la autorreparación relanza el rojo) o, si
      es el primero, la última ejecución terminada anterior en main (sin contar canceladas ni omitidas) fue failure;
   2. hay una PR de lote propio (OWN_BATCH) abierta con algún contexto obligatorio en failure/error en su cabeza;
+     o, sin ella, la última carga de esta noche paró por main rojo antes de abrir su PR (24/12, 51543633601);
   3. no hay otra carga en cola ni en curso;
   4. el libro de la noche (`noche.py main-verde`) no la reintentó ya con esa cabeza y ese verde de main, ni tiene otro
      despacho pendiente ni la noche agotada. Él anota el pendiente que deja cargar a la carga despachada de día.
@@ -35,6 +36,7 @@ FLUJO_CARGA = 'reading-catalogue-sync.yml'
 OWN_BATCH = re.compile(r'automation/reading-catalogue-\d{4}-\d{2}-\d{2}-[A-Za-z0-9-]+')
 ACTIVOS = {'queued', 'in_progress', 'waiting', 'pending', 'requested'}
 INTERRUMPIDA = 'publicación interrumpida'  # publish-radar-refresh.INTERRUMPIDA: no es un rojo
+SIN_PR = 'sin-pr'  # = noche.SIN_PR: la carga paró por main rojo antes de abrir su PR de datos
 NO_CUENTAN = {'cancelled', 'skipped', 'stale', None, ''}
 
 
@@ -106,13 +108,22 @@ def decidir(gh, entorno, obligatorios, anotar=anotar, despachar=despachar, impri
             imprimir('Main verde sin rojo previo: nada que reanudar.')
             return 'sin_rojo'
         roja = pr_roja(gh, repo, obligatorios)
-        if roja is None:
-            imprimir('Main volvió a verde y no hay PR de datos propia con obligatorios en rojo.')
-            return 'sin_pr'
         activas = carga_activa(gh)
     except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError, KeyError) as error:
         imprimir(f'::warning::No se pudo decidir el reintento por main verde ({error}); lo reanuda la noche.')
         return 'error'
+    if roja is None:
+        # 24/12 (51543633601): la carga paró por main rojo ANTES de abrir su PR de datos; sin PR roja no se reanudaba
+        # y esperaba a la noche con main ya verde. El libro dice si la última carga de esta noche paró así.
+        if activas:
+            imprimir('Main volvió a verde sin PR de datos roja y hay una carga activa: nada que reanudar.')
+            return 'sin_pr'
+        if anotar(SIN_PR, main) != 0:
+            imprimir('Main volvió a verde y no hay PR de datos propia con obligatorios en rojo.')
+            return 'sin_pr'
+        despachar()
+        imprimir(f'Reintento despachado: main volvió a verde ({main[:12]}) y la última carga había parado por main rojo.')
+        return 'despachado_sin_pr'
     numero, cabeza, malos = roja
     if activas:
         imprimir(f'PR #{numero} roja ({", ".join(malos)}), pero hay una carga activa ({activas[0]}): ella la reanuda.')

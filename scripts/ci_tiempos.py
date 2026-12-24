@@ -26,7 +26,6 @@ import hashlib
 import json
 import os
 import statistics
-import subprocess
 import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
@@ -34,7 +33,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from gh_listas import rest_todas  # noqa: E402
+from gh_listas import medir_api, rest_todas  # noqa: E402
 
 REPO = 'davidpd89/web-escritor'
 RAIZ = Path(__file__).resolve().parent.parent
@@ -113,10 +112,7 @@ def gh_api(ruta: str):
         fichero = Path(cache) / (hashlib.sha256(ruta.encode()).hexdigest() + '.json')
         if fichero.exists():
             return json.loads(fichero.read_text(encoding='utf-8'))
-    p = subprocess.run(['gh', 'api', ruta], capture_output=True, text=True, encoding='utf-8')
-    if p.returncode != 0:
-        raise RuntimeError(f'gh api {ruta}: {p.stderr.strip()[:300]}')
-    datos = json.loads(p.stdout or 'null')
+    datos = medir_api(ruta)
     if fichero:
         fichero.parent.mkdir(parents=True, exist_ok=True)
         fichero.write_text(json.dumps(datos), encoding='utf-8')

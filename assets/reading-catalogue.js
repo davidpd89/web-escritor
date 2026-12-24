@@ -897,6 +897,21 @@ const readingOffers = (() => {
     if ((s.dataset.facetFor || 'grupo') === 'grande') { if (s.checked) chooseRoute('grande', s.value); else dropRoute('grande'); return; }
     const b = chipBox(s); if (!b) return; b.checked = s.checked; b.dispatchEvent(new Event('change', {bubbles: true}));
   }));
+  // Fila de grupos en 2 líneas como mucho (fila 004, 24/12): esconde por el final los chips que no caben para que
+  // «Ver todas» (el último) quede siempre a la vista. El CSS ya recorta a 2 líneas, así que esconder no mueve nada (CLS 0).
+  function fitGrandRow() {
+    if (!grandRow || grandRow.hidden) return;
+    const all = grandRow.querySelector('.catalogue-show-only__all');
+    const chips = [...grandRow.querySelectorAll('label.catalogue-show-only__item')];
+    chips.forEach(c => { c.hidden = false; });
+    const rows = () => new Set([...chips.filter(c => !c.hidden), all].filter(Boolean).map(el => Math.round(el.offsetTop))).size;
+    for (let i = chips.length - 1; i > 0 && rows() > 2; i--) chips[i].hidden = true;
+  }
+  let fitQueued = false;
+  const queueFit = () => { if (fitQueued) return; fitQueued = true; requestAnimationFrame(() => { fitQueued = false; fitGrandRow(); }); };
+  window.addEventListener('resize', queueFit);
+  document.fonts?.ready.then(queueFit);
+  fitGrandRow();
 
   const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = catalogueRules.dates(card.dataset)); };
   const releasedBy = (card, day) => catalogueRules.releasedBy(card.dataset, day, cardDates(card), lowerOf(card));
@@ -1205,6 +1220,7 @@ const readingOffers = (() => {
     // La fila de arriba no deja marcar un grupo sin libros con lo demás elegido.
     for (const s of showOnly) { const bs = groupBoxes(s); if (!bs.length) continue; const off = bs.every(b => b.disabled && !b.checked); if (ready && s.disabled !== off) s.disabled = off; s.closest('label')?.classList.toggle('is-empty', off); }
     renderCascade();
+    fitGrandRow();
   }
   let facetJob = 0, restoredHash = null, lastPath = location.pathname;
   function apply(save = true) {
@@ -1717,6 +1733,8 @@ const readingOffers = (() => {
       }
     }));
     root.querySelector('[data-catalogue-clear]')?.addEventListener('click', clearAll);
+    // Estado vacío (fila 005, 24/12): la única acción es quitar los filtros; ya no enlaza al cuaderno.
+    root.querySelector('[data-catalogue-clear-all]')?.addEventListener('click', clearAll);
     form.addEventListener('submit', event => { event.preventDefault(); currentPage = 1; apply(); });
     // «Restablecer» dentro de una vista la conserva (como «Borrar todo»): el reset nativo vuelve a la casilla de la página estática.
     form.addEventListener('reset', () => { setTimeout(() => { currentPage = 1; pushNext = Boolean(formatRoutes['']) && location.pathname !== routeFor(''); apply(); pushNext = false; }, 0); });
@@ -1785,5 +1803,46 @@ const readingOffers = (() => {
       if (error?.name === 'AbortError') return;
       say('No se pudo compartir');
     }
+  });
+})();
+
+// Hoja de categorías («Ver todas»): abre/cierra el diálogo y filtra al escribir.
+(() => {
+  const norm = t => (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  document.addEventListener('click', e => {
+    const open = e.target.closest('[data-genres-open]');
+    if (open) {
+      const sheet = open.closest('.quick-genres')?.querySelector('.genres-sheet');
+      if (sheet?.showModal) { sheet.showModal(); open.setAttribute('aria-expanded', 'true'); sheet.querySelector('[data-genres-search]')?.focus(); }
+      return;
+    }
+    const sheet = e.target.closest('.genres-sheet') || (e.target.matches?.('.genres-sheet') ? e.target : null);
+    if (e.target.closest('[data-genres-close]')) e.target.closest('.genres-sheet')?.close();
+    else if (e.target.matches?.('.genres-sheet')) e.target.close();
+    else if (sheet && e.target.closest('a')) sheet.close();
+  });
+  // Con el teclado virtual abierto solo se encoge el viewport visual: la hoja (anclada abajo) quedaba tapada.
+  // Se mide en cada resize/scroll del visualViewport y la hoja sube sobre el teclado y limita su altura al hueco visible.
+  const fit = () => {
+    const sheet = document.querySelector('.genres-sheet[open]'), vv = window.visualViewport;
+    if (!sheet) return;
+    const covered = vv ? Math.max(0, Math.round(innerHeight - vv.height - vv.offsetTop)) : 0;
+    if (covered > 0) { sheet.style.setProperty('--sheet-lift', covered + 'px'); sheet.style.setProperty('--sheet-room', Math.round(vv.height) + 'px'); }
+    else { sheet.style.removeProperty('--sheet-lift'); sheet.style.removeProperty('--sheet-room'); }
+    if (covered > 0) { const input = sheet.querySelector('[data-genres-search]'); if (input && document.activeElement === input) input.scrollIntoView({block: 'nearest'}); }
+  };
+  window.visualViewport?.addEventListener('resize', fit); window.visualViewport?.addEventListener('scroll', fit);
+  document.addEventListener('focusin', e => { if (e.target.matches?.('[data-genres-search]')) { fit(); setTimeout(fit, 300); } });
+  document.addEventListener('close', e => e.target.matches?.('.genres-sheet') && e.target.parentElement.querySelector('[data-genres-open]')?.setAttribute('aria-expanded', 'false'), true);
+  document.addEventListener('input', e => {
+    const box = e.target.closest?.('[data-genres-search]');
+    if (!box) return;
+    const sheet = box.closest('.genres-sheet'), q = norm(box.value);
+    let shown = 0;
+    sheet.querySelectorAll('.genres-sheet__grid li').forEach(li => {
+      const ok = !q || norm(li.querySelector('a')?.dataset.genreName).includes(q);
+      li.hidden = !ok; if (ok) shown++;
+    });
+    sheet.querySelector('.genres-sheet__empty').hidden = shown > 0;
   });
 })();
