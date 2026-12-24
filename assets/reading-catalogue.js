@@ -993,7 +993,8 @@ const readingOffers = (() => {
     let best = 0;
     for (const card of cards) if (card.dataset.formatDiscounts || offersIndex.has(card.dataset.bookId)) for (const o of matchingOffers(card, {})) if (o.pct > best) best = o.pct;
     for (const o of root.querySelectorAll('[data-filter="descuento"] option')) if (o.value) o.disabled = !readingOffers.pending && Number(o.value) > best;
-    const valid = {offers: validOffer, ratings: validRating, sales_ranks: validRank};
+    // «Mejor valorados» ordena por la nota de Amazon de los últimos 30 días (compareRatings): sin ninguna, no se ofrece.
+    const valid = {offers: validOffer, ratings: r => validRating(r) && r.fuente === 'amazon' && fresh(r, 720), sales_ranks: validRank};
     for (const o of root.querySelectorAll('[data-sort-market]')) { const k = o.dataset.sortMarket; o.disabled = !market[k]?.some(valid[k]); o.hidden = o.disabled; }
     for (const f of fields) if ((f.disabled || (f.tagName === 'SELECT' && f.selectedOptions[0]?.disabled)) && f.value) setField(f, f.dataset.filter === 'orden' ? 'editorial' : '');
 
