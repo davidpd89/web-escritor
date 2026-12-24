@@ -31,10 +31,10 @@ import json
 import re
 import sys
 import unicodedata
-from datetime import date
 from pathlib import Path
 
 import generos_jerarquia
+from site_clock import site_today  # 24/12: el reloj de la cadena es site_today (R5-13), no date.today
 
 ROOT = Path(__file__).resolve().parents[1]
 RAIZ = '599364031'  # Libros (amazon.es)
@@ -305,7 +305,7 @@ def generar(barrido, root=ROOT):
     migas, migas_nombres = indice_migas(rutas)
     datos = {
         'schema_version': 2,
-        'generado': date.today().isoformat(),
+        'generado': site_today().isoformat(),
         'fuente': {'tarjetas': total, 'nodos': len(arbol), 'libros': len(libros), 'casados': len(asignadas) - aprendidos,
                    'aprendidos': aprendidos, 'sin_ruta': len(libros) - len(asignadas)},
         'nombres': {k: {v: n for v, n in sorted(getattr(rutas, k).nombres.items()) if v in vivos[k]} for k in ('tipo', 'gen', 'sub')},
