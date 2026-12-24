@@ -1152,14 +1152,14 @@ def fallback_cover_urls(book,fetch_json):
 
 
 def recheck_generated_covers(catalogue,root,provider,fetch_bytes,convert,now,fetch_json=None,limit=3000,max_requests=600,
-                             deadline=None,clock=None):
+                             deadline=None,clock=None,stop=None):
     """Pasada propia de portadas, cada noche y aparte del barrido de precios (que solo veía los libros a los que
     tocaba precio ese día): todo libro con portada tipográfica se pregunta a la Creators API (diez ASIN por
     petición; por ISBN si no tiene ASIN) y, si Amazon no tiene imagen o no vale, a otras fuentes por ISBN.
     Los que siguen sin portada se vuelven a mirar la noche siguiente: una preventa recibe su cubierta días después.
 
     `deadline` (instante de `clock`): pasado, no se pide nada más ni se mira otro libro; stats['cortado_por_tiempo']
-    queda a True y los libros sin mirar (sin portadas_amazon_buscadas de hoy) vuelven mañana."""
+    queda a True y los libros sin mirar (sin portadas_amazon_buscadas de hoy) vuelven mañana. `stop()` corta igual."""
     day=now.astimezone(timezone.utc).date().isoformat()
     books=[b for b in catalogue['libros'] if generated_cover(b) and b.get('portada_local') and b.get('portadas_amazon_buscadas','')<day]
     books.sort(key=lambda b:b.get('portadas_amazon_buscadas',''))
@@ -1170,7 +1170,7 @@ def recheck_generated_covers(catalogue,root,provider,fetch_bytes,convert,now,fet
     clock=clock or time.monotonic
 
     def late():
-        if deadline is not None and clock()>=deadline:
+        if (deadline is not None and clock()>=deadline) or (stop and stop()):
             stats['cortado_por_tiempo']=True
         return stats.get('cortado_por_tiempo',False)
 
@@ -1990,7 +1990,7 @@ def time_left(deadline,clock):
 
 
 def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,sweep_days=7,cover=None,
-                   deadline=None,clock=None,log=None):
+                   deadline=None,clock=None,log=None,stop=None):
     """Nightly sweep: books never priced plus the ones checked longest ago, so the
     whole catalogue comes round every sweep_days. ASINs are priced ten per request
     across PRICE_GROUP books (a 978 book without ASIN goes by its ISBN-10); books
@@ -2116,8 +2116,8 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
             left=time_left(deadline,clock)
             say(f"Precios Amazon (avance): peticiones={stats['requests']} libros={stats['updated']}/{len(due)} "
                 f"restante={'sin plazo' if left is None else f'{int(left)}s'}")
-        if deadline is not None and clock()>=deadline:
-            # Sin tiempo para otro grupo: lo guardado se queda y el resto vuelve mañana (no se lanza nada).
+        if (deadline is not None and clock()>=deadline) or (stop and stop()):
+            # Sin tiempo para otro grupo (o la carga espera el turno: `stop`): lo guardado se queda y el resto vuelve mañana (no se lanza nada).
             stats['cortado_por_tiempo']=True
             break
         group=due[start:start+PRICE_GROUP]
