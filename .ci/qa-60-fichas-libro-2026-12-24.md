@@ -20,7 +20,7 @@ Todo correcto salvo un fallo real de texto:
 
 | Fallo | Clase | Arreglo |
 |---|---|---|
-| Firmas con los apellidos en mayúsculas: «ZELTIA Asorey IGLESIAS SILVESTRE», «Bonifacio MARTÍN ESCURÍN» ([captura](fichas60-nombre-mayusculas-390.png)) | 79 firmas del catálogo; `clean_author` solo arreglaba las firmas enteras en mayúsculas | `display_author` (capa de presentación, `scripts/reading_intake_core.py`) pasa a nombre propio las palabras gritadas de una firma de persona; respeta siglas (MRCS, HOAC), romanos (XIII), entidades y seudónimos de una palabra (SANTIPEREZ). Pruebas en `tests/test_reading_nombres_presentados.py` |
+| Firmas con los apellidos en mayúsculas: «ZELTIA Asorey IGLESIAS SILVESTRE», «Bonifacio MARTÍN ESCURÍN» ([captura](fichas60-nombre-mayusculas-390.png)) | 79 firmas del catálogo; `clean_author` solo arreglaba las firmas enteras en mayúsculas | `display_author_page` (nueva, `scripts/reading_intake_core.py`; la usa el constructor para libros y fichas de autor) pasa a nombre propio las palabras gritadas de una firma de persona; respeta siglas (MRCS, HOAC), romanos (XIII), entidades y seudónimos de una palabra (SANTIPEREZ). Pruebas en `tests/test_reading_nombres_presentados.py`. No va en `display_author` porque es la grafía canónica de los datos (contrato «una persona por autor»): ahí obligaba a reescribir 28 libros y retirar 10 fichas |
 
 Descartado tras comprobarlo dos veces (no son fallos):
 
@@ -41,5 +41,11 @@ Descartado tras comprobarlo dos veces (no son fallos):
 - 4.906 libros con `categorias_amazon` repetidas en bucle (32 tramos); el builder las deduplica al pintar.
 - 55 `descripcion_breve` con «la incluye en para padres» (hueco en la plantilla); no sale en la ficha.
 - Tras el despliegue, comprobar en la ficha de «Las tics en el aula de educación infantil» que sale «Zeltia Asorey Iglesias Silvestre».
+
+## Verificación local
+
+- Verdes: `test_reading_nombres_presentados`, `test_reading_intake_core`, `test_reading_institution_authors_smoke`, los 4 de antes de cada push y la puerta del primer commit (19 contratos).
+- `test_reading_author_split::test_retired_profiles_point_to_existing_heirs` falla igual sin este cambio (solo lee datos; `consuelo-delgado`). `test_reading_full_synopsis_taxonomy` necesita el HTML generado: lo comprueba la CI.
+- La puerta del segundo commit (toca el constructor) pasó de 10 min en local: la cubre Actions.
 
 Scripts de la prueba (locales, no versionados): `qa-artifacts/fichas60/probar.mjs` y el selector de muestra.
