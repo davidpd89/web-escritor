@@ -54,6 +54,18 @@ camino de Amazon con la configuración. Infantil y juvenil: el primer nivel es e
   «Infantil (edad sin indicar)» según el departamento de Amazon. Mejora sola al llenarse `edad_recomendada`.
 - El JSON de rutas de la página pesa menos (92 KB frente a 123 KB) al unir sinónimos.
 
+## Ampliación (24/12/2026): taxonomía de Amazon en todo el catálogo
+
+David (22/12) pide sustituir la clasificación vieja por la de Amazon. Regla única en la entrada, sin tocar libros a
+mano: `amazon_rutas_catalogo.aplicar_migas` convierte las migas de cada libro (`categorias_amazon`, nombres largos de
+Amazon) en rutas con la tabla `migas` del JSON (camino de nombres del árbol → ruta, la misma regla que el barrido) y
+las suma a las del barrido. La usan el generador y el builder (`amazon_routes`, con las migas que fija
+`set_route_ages`), así lo que la carga nocturna trae con migas se clasifica al construir sin esperar a otro barrido.
+Una miga que se queda en un contenedor («Cómics y novelas gráficas», «Ficción por género») deja el libro en su tipo.
+Lo deducido de las categorías de antes (≥ 60 % de 8 libros) sigue, pero va en `heredadas` y se cae en cuanto el libro
+trae migas; sin nada claro, el libro se queda sin ruta. `schema_version` 2. Cifras en
+`.ci/reclasificar-taxonomia-amazon-2026-12-24.md`. Control: `tests/test_rutas_migas_amazon.py`.
+
 ## Control automático
 
 `tests/test_generos_jerarquia.py`: casos sintéticos y contratos sobre la carga real (ningún tipo con más de

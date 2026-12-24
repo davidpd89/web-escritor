@@ -10,8 +10,15 @@ Universitarios no sale al marcar Thriller + Derecho). El árbol (tipos, grupos g
 `config/generos-jerarquia.json` vía `generos_jerarquia.py` (David, D6, 23/12; ADR 0012): por compatibilidad con las
 casillas, el tipo de libro va en la faceta «grande», el género en «tipo», el subgénero en «gen» y el resto en «sub».
 
-Libros sin tarjeta en el barrido: se les da la ruta que tienen los libros ya casados con sus mismas categorías
-antiguas, solo si es clara (≥ 60 % de al menos 8 libros); si no, se queda sin ruta (no inventa).
+Migas de la ficha (David, 22/12: la taxonomía de Amazon en todo el catálogo, reparada en la entrada): las rutas de
+`categorias_amazon` («Literatura y ficción > Ficción por género > Fantasía») se convierten con la misma regla que el
+barrido mediante la tabla `migas` (camino de nombres del árbol → ruta), que va dentro del JSON. `aplicar_migas` la
+usan este script y `build-reading-catalogue.py`, así un libro que la carga nocturna trae con migas se clasifica al
+construir sin esperar a otro barrido.
+
+Libros sin tarjeta ni migas: se les da la ruta que tienen los libros ya casados con sus mismas categorías antiguas,
+solo si es clara (≥ 60 % de al menos 8 libros), y quedan en `heredadas` (clasificación de antes, no de Amazon); si
+no es clara, se quedan sin ruta (no inventa).
 
 Uso: python scripts/amazon_rutas_catalogo.py [--barrido DIR] [--salida data/reading-amazon-rutas.json]
 """
@@ -32,6 +39,7 @@ import generos_jerarquia
 ROOT = Path(__file__).resolve().parents[1]
 RAIZ = '599364031'  # Libros (amazon.es)
 SALIDA = ROOT / 'data' / 'reading-amazon-rutas.json'
+SEP = ' > '  # separador de las migas y de categorias_amazon
 
 # Nombres cortos de los departamentos (los de Amazon son largos para una casilla).
 CORTO = {'902613031': 'Cocina', '902498031': 'Biografías y memorias', '902503031': 'Ciencia y tecnología',
@@ -98,6 +106,10 @@ class Rutas:
 
     def niveles(self, r):
         """Camino de nodos → (tipo de libro, [género, subgénero, sub-subgéneros…]) según la configuración."""
+        if r and r[-1] in CONTENEDOR:
+            # Una miga que se queda en el contenedor («Cómics y novelas gráficas», «Ficción por género») no dice
+            # género: el libro queda en su tipo (el barrido siempre llega a la hoja y nunca lo pintaba como género).
+            r = r[:-1]
         i = 2 if len(r) > 2 and r[1] in CONTENEDOR else 1
         base = self.tipo_base(r)
         if not base:
@@ -115,6 +127,79 @@ class Rutas:
         """Rutas menos concretas de un camino para los aprendidos: hasta el género y solo el tipo."""
         i = 2 if len(r) > 2 and r[1] in CONTENEDOR else 1
         return [self.texto(r[:i + 1]), self.texto(r[:1])] if len(r) > i + 1 else [self.texto(r[:1])] if len(r) > 1 else []
+
+
+def indice_migas(rutas):
+    """{«Departamento > … > nodo»: ruta} de cada nodo del árbol con tipo de libro, con los nombres largos de Amazon
+    (los que llevan las migas y `categorias_amazon`), y los nombres de las casillas que usan esas rutas. Un nodo con
+    la misma ruta que su padre no entra: `ruta_de_miga` sube al antecesor y da lo mismo (la tabla pesa la mitad)."""
+    indice, de_nodo = {}, {}
+    for c in sorted(filter(None, map(rutas.camino, rutas.arbol)), key=len):
+        texto = rutas.texto(c)
+        de_nodo[c[-1]] = texto
+        if texto.split('|')[-1] and texto != de_nodo.get(c[-2] if len(c) > 1 else ''):
+            indice.setdefault(SEP.join(rutas.arbol[x][0] for x in c), texto)
+    vivos = valores_de(indice.values())
+    return indice, {k: {v: n for v, n in sorted(getattr(rutas, k).nombres.items()) if v in vivos[k]} for k in ('tipo', 'gen', 'sub')}
+
+
+
+def valores_de(textos):
+    return {k: {v for r in textos for v in filter(None, r.split('|')[pos].split(','))} for k, pos in (('tipo', 0), ('gen', 1), ('sub', 2))}
+
+
+def ruta_de_miga(indice, miga):
+    """Una miga («Libros > Juvenil > Fantasía > Épica») → su ruta; si el último nodo no está en el árbol, la de su
+    antecesor más fino que sí esté. '' si ni el departamento casa (Tienda Kindle…)."""
+    partes = [p.strip() for p in str(miga or '').split('>') if p.strip()]
+    if partes[:1] == ['Libros']:
+        partes = partes[1:]
+    while partes:
+        if (texto := indice.get(SEP.join(partes))):
+            return texto
+        partes = partes[:-1]
+    return ''
+
+
+def _domina(a, b):
+    """La ruta `b` dice todo lo de `a` y algo más (mismo tipo; género, subgénero y sub-subgéneros de `a` contenidos)."""
+    ga, sa, ssa, ta = a.split('|')
+    gb, sb, ssb, tb = b.split('|')
+    return a != b and ta == tb and ga in ('', gb) and sa in ('', sb) and set(filter(None, ssa.split(','))) <= set(filter(None, ssb.split(',')))
+
+
+def sin_prefijos(textos):
+    """Quita las rutas que otra del mismo libro ya contiene (Fantasía|| junto a Fantasía|Épica|)."""
+    return sorted(t for t in set(textos) if not any(_domina(t, o) for o in textos))
+
+
+def aplicar_migas(datos, migas_por_libro):
+    """Regla de entrada: cada libro con migas de Amazon que casen con la tabla `migas` suma sus rutas a las del
+    barrido; si tenía una heredada, la pierde y deja de estar en `heredadas`. Sin migas que casen, conserva lo que
+    tenía. Devuelve unos datos nuevos (no toca los de entrada) con rutas, nombres y recuentos rehechos."""
+    indice = datos.get('migas') or {}
+    if not indice:
+        return datos
+    heredadas = set(datos.get('heredadas') or ())
+    por_libro = {bid: [datos['rutas'][i] for i in idx] for bid, idx in datos['libros'].items()}
+    con_migas = 0
+    for bid, migas in migas_por_libro.items():
+        nuevas = {t for m in migas or () if (t := ruta_de_miga(indice, m))}
+        if not nuevas:
+            continue
+        con_migas += 1
+        previas = [] if bid in heredadas else por_libro.get(bid, [])
+        heredadas.discard(bid)
+        por_libro[bid] = sin_prefijos({*previas, *nuevas})
+    usadas = sorted({r for rs in por_libro.values() for r in rs})
+    pos = {r: i for i, r in enumerate(usadas)}
+    vivos = valores_de(usadas)
+    nombres = {k: {v: n for v, n in sorted({**(datos.get('migas_nombres') or {}).get(k, {}), **datos['nombres'].get(k, {})}.items()) if v in vivos[k]}
+               for k in ('tipo', 'gen', 'sub')}
+    fuente = {**datos.get('fuente', {}), 'con_migas': con_migas, 'heredadas': len(heredadas),
+              'sin_ruta': max(0, datos.get('fuente', {}).get('libros', 0) - len(por_libro))}
+    return {**datos, 'fuente': fuente, 'nombres': nombres, 'rutas': usadas, 'heredadas': sorted(heredadas),
+            'libros': {bid: [pos[r] for r in rs] for bid, rs in sorted(por_libro.items())}}
 
 
 def libros_catalogo(root):
@@ -193,7 +278,7 @@ def generar(barrido, root=ROOT):
         if b['id'] in firma:
             aprender[firma[b['id']]].update(vistos)
             aprender[firma[b['id']]]['#'] += 1
-    aprendidos = 0
+    aprendidos, heredadas = 0, []
     for b in libros:
         if b['id'] in asignadas or b['id'] not in firma:
             continue
@@ -204,13 +289,15 @@ def generar(barrido, root=ROOT):
         claras = [(r.count(',') + len([p for p in r.split('|')[:3] if p]), r) for r, n in cuenta.items() if r != '#' and n / cuenta['#'] >= CUOTA_APRENDIDO]
         if claras:
             asignadas[b['id']] = [max(claras)[1]]
+            heredadas.append(b['id'])
             aprendidos += 1
 
     usadas = sorted({r for rs in asignadas.values() for r in rs})
     indice = {r: i for i, r in enumerate(usadas)}
-    vivos = {k: {v for r in usadas for v in filter(None, r.split('|')[pos].split(','))} for k, pos in (('tipo', 0), ('gen', 1), ('sub', 2))}
-    return {
-        'schema_version': 1,
+    vivos = valores_de(usadas)
+    migas, migas_nombres = indice_migas(rutas)
+    datos = {
+        'schema_version': 2,
         'generado': date.today().isoformat(),
         'fuente': {'tarjetas': total, 'nodos': len(arbol), 'libros': len(libros), 'casados': len(asignadas) - aprendidos,
                    'aprendidos': aprendidos, 'sin_ruta': len(libros) - len(asignadas)},
@@ -218,7 +305,14 @@ def generar(barrido, root=ROOT):
         'grandes': [list(g) for g in rutas.grandes],
         'rutas': usadas,
         'libros': {i: [indice[r] for r in rs] for i, rs in sorted(asignadas.items())},
+        'heredadas': sorted(heredadas),
+        'migas': migas,
+        'migas_nombres': migas_nombres,
     }
+    datos = aplicar_migas(datos, {b['id']: b.get('categorias_amazon') for b in libros if b.get('categorias_amazon')})
+    # En `migas_nombres` solo lo que no está ya en `nombres` (aplicar_migas junta los dos).
+    datos['migas_nombres'] = {k: {v: n for v, n in migas_nombres[k].items() if v not in datos['nombres'][k]} for k in migas_nombres}
+    return datos
 
 
 def primer_nivel(datos):
@@ -252,8 +346,8 @@ def main(argv=None):
         sys.exit('Árbol de géneros fuera de contrato:\n' + '\n'.join(errores))
     a.salida.write_text(json.dumps(datos, ensure_ascii=False, separators=(',', ':'), sort_keys=False) + '\n', encoding='utf-8', newline='\n')  # LF también en Windows
     f = datos['fuente']
-    print(f"{a.salida.name}: {f['casados']} casados + {f['aprendidos']} aprendidos de {f['libros']} libros "
-          f"({f['sin_ruta']} sin ruta); {len(datos['rutas'])} rutas; tarjetas {f['tarjetas']}")
+    print(f"{a.salida.name}: {f['casados']} casados + {f['con_migas']} con migas + {f['heredadas']} heredadas de "
+          f"{f['libros']} libros ({f['sin_ruta']} sin ruta); {len(datos['rutas'])} rutas; tarjetas {f['tarjetas']}")
 
 
 if __name__ == '__main__':
