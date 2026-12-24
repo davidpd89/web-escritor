@@ -74,3 +74,10 @@ Pruebas: estado de las PR con `gh pr view`, ficheros y código con `git ls-tree`
 
 - Fila 026: hay que crear un medidor de la primera búsqueda escrita (como `qa/medir-primer-toque.mjs`) y medir en producción. Si pasa de 1 s de hilo bloqueado, refactorizar `reading-catalogue.js`. No es una tarea pequeña, así que no la toqué aquí.
 - No encontré ningún fallo pequeño abierto que no sea visual, así que no hay PR de arreglo aparte.
+
+## Verificación local y CI
+
+- `python scripts/puerta_previa.py --lista`: le afectan 2 contratos (`test_pendientes_por_fichero.py` y `test_validate_fija_route_ages.py`): 37 passed.
+- Batería previa a push (reparar_en_origen, cobertura, gh_listas, git_rutas_nul): 54 passed.
+- `pendientes_indice.py --comprobar`: 143 entradas en 14 secciones, todas válidas.
+- Al empujar, el último run completado de «Contratos en main tras fusionar» estaba en failure (51459246503, 6fd49aca8) y había otro en curso (51483739949). La PR va con auto-merge, que espera a los checks obligatorios. El seguimiento lo hace el jefe.
