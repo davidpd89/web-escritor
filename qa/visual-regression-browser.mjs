@@ -168,6 +168,16 @@ async function settle(page) {
     // This affects only the test browser; production keeps loading="lazy".
     for (const img of document.images) img.loading = 'eager';
     await Promise.all(Array.from(document.images, (img) => img.decode().catch(() => {})));
+    // 24/12: home móvil salió dos veces seguidas con otra altura (las dos capturas del reintento). La captura
+    // completa no empieza hasta que la altura del documento lleva tres lecturas iguales (tope 4 s).
+    let last = -1;
+    let same = 0;
+    for (let i = 0; i < 27 && same < 3; i += 1) {
+      await new Promise((resolve) => setTimeout(resolve, 150));
+      const h = document.documentElement.scrollHeight;
+      same = h === last ? same + 1 : 0;
+      last = h;
+    }
   });
   await page.waitForTimeout(200);
 }
@@ -198,7 +208,7 @@ function diffPngs(baselineBuffer, currentBuffer) {
   const width = Math.max(baseline.width, current.width);
   const height = Math.max(baseline.height, current.height);
   if (baseline.width !== current.width || baseline.height !== current.height) {
-    return { diffRatio: 1, dimensionMismatch: true, width, height, diffImage: null };
+    return { diffRatio: 1, dimensionMismatch: `${baseline.width}x${baseline.height} -> ${current.width}x${current.height}`, width, height, diffImage: null };
   }
   const diff = new PNG({ width, height });
   const diffPixels = pixelmatch(baseline.data, current.data, diff.data, width, height, { threshold: PIXEL_THRESHOLD });
@@ -259,7 +269,7 @@ async function main() {
           fs.writeFileSync(path.join(OUTPUT_DIR, fileName.replace(/\.png$/, '.diff.png')), diffImage);
         }
         const label = failed ? (softGated ? 'soft' : 'FAIL') : 'ok  ';
-        console.log(`${label} [${fileName}] diff=${(diffRatio * 100).toFixed(3)}%${dimensionMismatch ? ' (dimensiones distintas)' : ''}`);
+        console.log(`${label} [${fileName}] diff=${(diffRatio * 100).toFixed(3)}%${dimensionMismatch ? ` (dimensiones distintas ${dimensionMismatch})` : ''}`);
         if (failed && !softGated) results.push({ fileName, diffRatio, dimensionMismatch });
       }
     }
