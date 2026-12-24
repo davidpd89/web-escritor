@@ -146,7 +146,9 @@ class ModulosConEvidenciaTest(unittest.TestCase):
         for bid, f in self.despues.items():
             if f['ficha']:
                 self.assertRegex(f['ficha'], r'^<section class="catalogue-own-text"><h2>Antes de elegir este libro</h2><h3>')
-                self.assertTrue(f['ficha'].endswith('<h2 class="catalogue-synopsis-heading">Sinopsis de la editorial</h2>'))
+                rotulo = ('Sinopsis de la editorial' if builder.has_real_synopsis(self.fichas[bid])
+                          else 'Descripción de la edición')  # t22: sin sinopsis no se promete una
+                self.assertTrue(f['ficha'].endswith(f'<h2 class="catalogue-synopsis-heading">{rotulo}</h2>'))
                 self.assertNotIn('<h3></h3>', f['ficha'])
                 self.assertNotRegex(f['ficha'], r'</h3>(?!<p>)')
             if f['meta']:

@@ -1654,8 +1654,11 @@ def own_text_section(b, data=None):
     blocks = ''.join(own_block_html(x, live, b['titulo']) for x in t['bloques']) if t else ''
     if not blocks:
         return ''
+    # Sin sinopsis de la editorial, debajo va la descripción base de la carga («Edición de X en castellano… Consta de
+    # N páginas»): rotularla «Sinopsis» prometía un argumento que no hay (t22, 24/12, «La guerra de los mundos»).
+    heading = 'Sinopsis de la editorial' if has_real_synopsis(b) else 'Descripción de la edición'
     return ('<section class="catalogue-own-text"><h2>Antes de elegir este libro</h2>' + blocks
-            + '</section><h2 class="catalogue-synopsis-heading">Sinopsis de la editorial</h2>')
+            + '</section><h2 class="catalogue-synopsis-heading">' + heading + '</h2>')
 
 
 # Reseñas de lectores (scripts/resenas_lectores.py, decisión de David del 23/12/2026): síntesis sin firma de opiniones
