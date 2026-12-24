@@ -23,3 +23,23 @@ def test_causas_distintas_no_se_silencian_entre_si():
     _, _, estado = pulso.decidir_avisos({'a': (False, 'mal')}, {}, t)
     caidos, _, _ = pulso.decidir_avisos({'a': (False, 'mal'), 'b': (False, 'mal')}, estado, t)
     assert caidos == [('b', 'mal')]
+
+
+def test_solo_lo_que_hace_david_llega_al_movil(tmp_path, monkeypatch):
+    """24/12: 50 avisos al día al móvil sin nada que él pudiera hacer. El resto, a la bandeja que revisa un trabajador."""
+    enviados = []
+    monkeypatch.setattr(pulso.urllib.request, 'urlopen', lambda *a, **k: enviados.append(a) or __import__('io').BytesIO())
+    monkeypatch.setattr(pulso, 'BANDEJA', tmp_path / 'avisos')
+    monkeypatch.setenv('PULSO_NTFY_TOPIC', 'tema-de-prueba')
+    assert pulso.ntfy('Pulso: 1 proceso(s) parados', '• tarea «x»: parada') is True
+    assert enviados == []
+    fila, = (tmp_path / 'avisos' / 'bandeja.jsonl').read_text(encoding='utf-8').splitlines()
+    assert '«x»: parada' in fila and '"origen": "pulso"' in fila
+    assert pulso.ntfy_david('Copilot sin sesión', 'entra') is True
+    assert len(enviados) == 1
+
+
+def test_sin_bandeja_en_actions_no_falla(tmp_path, monkeypatch):
+    monkeypatch.setattr(pulso, 'BANDEJA', tmp_path / 'no-existe' / 'avisos')
+    assert pulso.ntfy('a', 'b') is True
+    assert not (tmp_path / 'no-existe').exists()

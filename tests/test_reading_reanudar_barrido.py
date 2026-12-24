@@ -88,9 +88,9 @@ class RefreshConBarridoVencido(unittest.TestCase):
             write_if_changed=lambda *a, **k: None,
             save_checkpoint=lambda day, root=refresh.ROOT, branch=None: 'automation/reading-datos-nuevo',
             market_refresh=lambda config, barrido=True: llamadas.append(('market_refresh', barrido)) or False,
-            sinopsis_refresh=lambda config, publish=False: False,
-            autores_refresh=lambda: False,
-            sellos_refresh=lambda: False,
+            sinopsis_refresh=lambda config, publish=False: llamadas.append('sinopsis'),
+            autores_refresh=lambda: llamadas.append('autores'),
+            sellos_refresh=lambda: llamadas.append('sellos'),
             follow_main=lambda root=refresh.ROOT: None,
             health_report=lambda config: None,
             drop_checkpoint=lambda branch, root=refresh.ROOT: llamadas.append(('drop', branch)),
@@ -103,6 +103,7 @@ class RefreshConBarridoVencido(unittest.TestCase):
              patch.object(refresh.git_estado, 'restaurar'), \
              patch.object(refresh.estado, 'guardar'), \
              patch.object(refresh.cover_store, 'reconcile_local', side_effect=lambda root: llamadas.append('reconcile_local')), \
+             patch.object(refresh.reading_quarantine, 'apply', side_effect=lambda root: llamadas.append('cuarentena') or []), \
              patch.object(refresh.publisher, 'resume_pending', return_value='carry'), \
              patch.object(refresh.publisher.publication, 'gh', return_value='{"number": 2345}'):
             refresh.refresh(publish=True)
@@ -121,6 +122,23 @@ class RefreshConBarridoVencido(unittest.TestCase):
         for origen in ({'pendiente': PR}, {'puntos': [PUNTO]}):
             llamadas = self.correr(barrido='2026-12-13', **origen)
             self.assertLess(llamadas.index('reconcile_local'), llamadas.index('amazon_intake'))
+
+    def test_un_libro_defectuoso_se_aparta_antes_de_las_altas(self):
+        # 21-24/12: tres días sin publicar porque las altas validan el catálogo entero y la cuarentena solo corría al montar.
+        for origen in ({}, {'pendiente': PR}, {'puntos': [PUNTO]}):
+            llamadas = self.correr(barrido='2026-12-13', **origen)
+            self.assertLess(llamadas.index('cuarentena'), llamadas.index('amazon_intake'))
+
+    def test_con_libros_esperando_primero_se_publica(self):
+        repasos = {'sinopsis', 'autores', 'sellos'}
+        for origen in ({'pendiente': PR}, {'puntos': [PUNTO_DE_AYER]}):
+            llamadas = self.correr(barrido='2026-12-13', **origen)
+            self.assertFalse(repasos & {c for c in llamadas if isinstance(c, str)})
+            self.assertFalse([c for c in llamadas if c[0] == 'market_refresh'])
+            self.assertTrue([c for c in llamadas if c[0] == 'assemble'])
+        # Una carga normal, o un guardado sin libros nuevos, sí hace los repasos.
+        for extra in ({}, {'puntos': [PUNTO], 'trasladados': ()}):
+            self.assertLessEqual(repasos, {c for c in self.correr(barrido='2026-12-13', **extra) if isinstance(c, str)})
 
     def test_traslado_con_barrido_de_hoy_no_consulta(self):
         llamadas = self.correr(barrido=HOY, pendiente=PR)

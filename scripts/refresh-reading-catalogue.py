@@ -629,6 +629,15 @@ def refresh(*, publish=False):
         # 24/12 (run 51485895680): los datos trasladados traían 14 portadas con otra huella en el manifiesto. assemble()
         # lo reconcilia, pero las altas y los sellos validan antes: una sola portada (isbn-9788430629770) tiraba todas.
         cover_store.reconcile_local(ROOT)
+    if publish:
+        # Ningún libro defectuoso para a los demás (David, 24/12: tres días sin publicar por dos libros). La cuarentena
+        # solo corría al montar, pero las altas y los sellos validan el catálogo entero antes: un libro que ya venía mal,
+        # por la causa que sea, tiraba la hora de altas completa. Aquí sale (o vuelve a su versión publicada) primero.
+        apartados = reading_quarantine.apply(ROOT)
+        print(f'Cuarentena antes de las altas: {len(apartados)} libros apartados', flush=True)
+    # Con libros de otro día sin publicar, primero se publican: los repasos (portadas y precios, sinopsis, autores y
+    # sellos: 47 min en la carga del 24/12, que se quedó sin tiempo para montar) tienen su propio job y vuelven mañana.
+    urgente = bool(heredado and heredado['new_books'])
     amazon = config.get('amazon_catalogo', {}).get('enabled')
     failure = None
     if amazon and publish:
@@ -678,11 +687,13 @@ def refresh(*, publish=False):
     MARKET_STATUS.clear()
     # El barrido de precios y portadas de Amazon (~2 h 38 min) va en su job, Precios Amazon (precios_job): aquí solo
     # de respaldo, si ese job lleva más de un día sin barrer. Así no vuelve al camino crítico de la carga (18/12).
-    respaldo = barrido_vencido(ultimo_barrido(), ahora_utc())
+    if urgente:
+        print('::notice::Hay libros de otra carga sin publicar: sin repaso de precios, portadas, sinopsis, autores ni sellos', flush=True)
+    respaldo = not urgente and barrido_vencido(ultimo_barrido(), ahora_utc())
     print(f'Barrido de precios: {"de respaldo en la carga" if respaldo else "lo hace el job Precios Amazon"} '
           f'(último: {ultimo_barrido() or "ninguno"})', flush=True)
     try:
-        changed = market_refresh(config, barrido=respaldo)
+        changed = False if urgente else market_refresh(config, barrido=respaldo)
     except (Exception, SystemExit) as exc:  # noqa: BLE001
         market_failure = exc
         print(f'::error::Precios y portadas fallidos ({type(exc).__name__}: {exc}); se deshacen y siguen las altas',
@@ -696,7 +707,7 @@ def refresh(*, publish=False):
     # Las altas de Amazon llegan sin sinopsis y `ingest` (que las completaba) no corre en esta ruta: fase propia, con
     # la misma regla que el mercado (si falla, se deshace solo lo suyo). Entre el 17/11 y el 29/11 no corrió ninguna noche.
     synopsis_failure = None
-    if amazon:
+    if amazon and not urgente:
         antes = git_estado.foto(ROOT, *SOURCE_PATHS)
         try:
             changed = sinopsis_refresh(config, publish=True) or changed
@@ -709,7 +720,7 @@ def refresh(*, publish=False):
     authors_failure = None
     antes = git_estado.foto(ROOT, *SOURCE_PATHS)
     try:
-        changed = autores_refresh() or changed
+        changed = (not urgente and autores_refresh()) or changed
     except (Exception, SystemExit) as exc:  # noqa: BLE001
         authors_failure = exc
         print(f'::error::Autores fallidos ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)
@@ -719,7 +730,7 @@ def refresh(*, publish=False):
     publishers_failure = None
     antes = git_estado.foto(ROOT, *SOURCE_PATHS)
     try:
-        changed = sellos_refresh() or changed
+        changed = (not urgente and sellos_refresh()) or changed
     except (Exception, SystemExit) as exc:  # noqa: BLE001
         publishers_failure = exc
         print(f'::error::Fichas de sello fallidas ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)

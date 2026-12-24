@@ -599,8 +599,30 @@ def tema_ntfy():
     return ''
 
 
+BANDEJA = Path(os.environ.get('IA_AVISOS') or Path.home() / 'ia' / 'avisos')
+
+
 def ntfy(titulo, texto, prioridad='high'):
-    """Envía un aviso a ntfy; sin tema solo queda en el registro."""
+    """Aviso que David no tiene que atender: a la bandeja que revisa y arregla un trabajador (cola.ps1), no al móvil.
+
+    24/12: llegaban unos 50 avisos al día al móvil («cron relanzado», «proceso parado»…), ninguno con algo que él pudiera
+    hacer, y acabó ignorándolos todos. Al móvil solo va `ntfy_david`. Sin bandeja (Actions, otro PC), queda en el registro."""
+    print(f'{titulo}: {texto}')
+    if not BANDEJA.parent.is_dir():
+        return True
+    fila = {'fecha': dt.datetime.now().strftime('%Y-%m-%d %H:%M:%S'), 'origen': 'pulso', 'titulo': titulo, 'texto': texto}
+    try:
+        BANDEJA.mkdir(exist_ok=True)
+        with (BANDEJA / 'bandeja.jsonl').open('a', encoding='utf-8', newline='\n') as f:
+            f.write(json.dumps(fila, ensure_ascii=False) + '\n')
+        return True
+    except OSError as e:
+        print(f'bandeja de avisos no escrita: {e}', file=sys.stderr)
+        return False
+
+
+def ntfy_david(titulo, texto, prioridad='high'):
+    """Envía al móvil lo que solo puede hacer David (iniciar sesión, PingID, captcha); sin tema queda en el registro."""
     tema = tema_ntfy()
     if not tema:
         print('sin tema de ntfy: aviso solo en el registro', file=sys.stderr)

@@ -59,7 +59,7 @@ class Fuente(unittest.TestCase):
     def test_reserva_extra_antes_de_las_fases(self):
         fija = FUENTE.index("RESERVA['extra'] = CICLO_CI_PR if heredado else 0")
         self.assertLess(fija, FUENTE.index('sinopsis_refresh(config, publish=True)'))
-        self.assertLess(fija, FUENTE.index('changed = autores_refresh() or changed'))
+        self.assertLess(fija, FUENTE.index('changed = (not urgente and autores_refresh()) or changed'))
 
     def test_consumida_se_borra_tras_el_guardado_nuevo(self):
         guardado = FUENTE.index('saved = save_checkpoint(day, branch=temprano)')
