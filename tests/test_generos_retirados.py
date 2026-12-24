@@ -70,10 +70,11 @@ class CatalogoRealTest(unittest.TestCase):
         cls.books = builder.published_books(cls.data)
         cls.template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
         cls.pages = builder.category_pages(cls.data, cls.books)
+        cls.tree = builder.amazon_categories(cls.data, cls.books)
 
     def test_every_destination_is_a_category_of_the_tree(self):
         """Un destino mal escrito no se nota (cae al tipo de libro): aquí se compara con el árbol real."""
-        nodes = {n['key'] for t in builder.amazon_categories(self.data, self.books) for n in [t] + t['generos']}
+        nodes = {n['key'] for t in self.tree for n in [t] + t['generos']}
         self.assertEqual({c for c in RETIRADOS.values() if c} - nodes, set())
 
     def test_categories_with_a_page_list_each_book_once(self):
