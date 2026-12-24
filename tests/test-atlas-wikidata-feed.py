@@ -94,6 +94,23 @@ class FeedTest(unittest.TestCase):
         found, errors = feed.collect({**config, "max_runtime_seconds": 60}, query_fn=query, sleep=lambda _: None, clock=lambda: next(ticks))
         self.assertEqual(errors, ["bookshop/GB: tiempo agotado"])
 
+    def test_lotes_por_idioma_y_consulta_con_orden_fijado(self) -> None:
+        """t16 (24/12): cada consulta agotaba los 60 s de WDQS (500) y las 125 del lunes se comían el job (run
+        50724385549). Lotes por idioma de etiqueta (el nombre sale en el mismo idioma que con un país por consulta) y
+        uniones en orden fijado."""
+        config = json.loads((ROOT / "data/atlas/feed-config.json").read_text(encoding="utf-8"))
+        lotes = feed.lotes(config)
+        self.assertEqual(sorted(i for lote in lotes for i in lote), sorted(config["countries"]))
+        for lote in lotes:
+            self.assertEqual({feed.label_languages([i]) for i in lote}, {feed.label_languages(lote)})
+        self.assertLessEqual(len(lotes) * len(config["kinds"]), 60)
+        self.assertLessEqual(config["max_runtime_seconds"], 2400)  # deja al publicador tiempo para la CI de la PR
+        texto = feed.sparql("Q200764", ["DE", "AT"], 3, 24)
+        self.assertIn('hint:Query hint:optimizer "None"', texto)
+        self.assertLess(texto.index("wdt:P31 wd:Q200764"), texto.index("wdt:P17 ?country"))
+        self.assertLess(texto.index("LIMIT 24"), texto.index("SERVICE wikibase:label"))
+        self.assertEqual(feed.lotes({"countries": ["ES", "FR", "GB"], "countries_per_query": 2}), [["ES", "FR"], ["GB"]])
+
     def test_merge_caps_new_entries_and_expires_old_ones(self) -> None:
         old = {"places": [
             {"qid": "Q1", "name": "Vista", "city": "A", "country_iso2": "ES", "place_type": "library", "sitelinks": 9, "last_seen": "2026-10-20", "first_seen": "2026-10-01"},
