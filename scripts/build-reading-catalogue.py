@@ -3238,10 +3238,13 @@ def top_row_groups(grandes):
     return rows + [(names[s], [s]) for s in known if s not in seen]
 
 
-def route_chips(counts):
+def route_chips(counts, hubs=()):
     """Fila de grupos arriba (David, 22/12: «para vagos»; maqueta 4, 23/12: 8 grupos fijos). Cada botón marca el
     primer tipo de su grupo (la casilla oculta del grupo «grande» del panel); los demás tipos del grupo (Poesía y
-    Teatro en Novela) van en `data-route-siblings` y la cascada los ofrece como hijos del grupo."""
+    Teatro en Novela) van en `data-route-siblings` y la cascada los ofrece como hijos del grupo.
+    Fila 004 (jefe 24/12, por delegación de David): sin scroll lateral, como mucho 2 líneas (reading-catalogue.js
+    esconde los que no caben) y un último chip «Ver todas» que abre la hoja con todos los géneros de los datos (hubs),
+    enlaces <a href> rastreables sin JS."""
     data = amazon_routes()
     if not data:
         return ''
@@ -3254,7 +3257,13 @@ def route_chips(counts):
         siblings = f' data-route-siblings="{esc(" ".join(live[1:]))}"' if len(live) > 1 else ''
         items += (f'<label class="catalogue-show-only__item"><input type="checkbox" value="{esc(live[0])}" data-show-only data-facet-for="grande"'
                   f'{siblings} data-route-group="{esc(name)}" disabled><span>{esc(name)}</span></label>')
-    return f'<fieldset class="catalogue-show-only catalogue-show-only--grandes" data-catalogue-show-only><legend class="sr-only">Tipo de libro</legend>{items}</fieldset>' if items else ''
+    if not items:
+        return ''
+    sheet = genres_sheet(hubs)
+    more = ('<button type="button" class="catalogue-show-only__item catalogue-show-only__all" data-genres-open aria-haspopup="dialog" '
+            'aria-expanded="false">Ver todas</button>') if sheet else ''
+    row = f'<fieldset class="catalogue-show-only catalogue-show-only--grandes" data-catalogue-show-only><legend class="sr-only">Tipo de libro</legend>{items}{more}</fieldset>'
+    return f'<div class="quick-genres quick-genres--rutas">{row}{sheet}</div>' if sheet else row
 
 
 def facet_counts(data, books, anchor):
@@ -3354,16 +3363,24 @@ def genre_menu(hubs):
     """Géneros: solo el desplegable «Filtrar por género» (hoja con buscador y todos los géneros con libros, en orden
     alfabético). Las bolitas de los géneros más grandes se quitaron (P10-1, 18/12): repetían la hoja y empujaban
     el listado hacia abajo en móvil. Todo son enlaces HTML."""
-    if not hubs:
+    sheet = genres_sheet(hubs)
+    if not sheet:
         return ''
-    listed = sorted(((c, n) for c, n in hubs if n > 0), key=lambda item: genre_sort_key(item[0]['nombre']))
+    more = '<button type="button" class="quick-genres__all" data-genres-open aria-haspopup="dialog" aria-expanded="false">Filtrar por género <span aria-hidden="true">▾</span></button>'
+    return '<nav class="quick-genres" aria-label="Géneros">' + more + sheet + '</nav>'
+
+
+def genres_sheet(hubs):
+    """Hoja (dialog) con todos los géneros que tienen libros, en orden alfabético: enlaces HTML a su página, rastreables
+    sin JS. La abre un botón con data-genres-open dentro del mismo .quick-genres. La lista sale de los datos (hubs)."""
+    listed = sorted(((c, n) for c, n in hubs or () if n > 0), key=lambda item: genre_sort_key(item[0]['nombre']))
+    if not listed:
+        return ''
     grid = ''.join(f'<li><a href="{genre_url(c)}" data-genre-name="{esc(c["nombre"].casefold())}"><span>{esc(c["nombre"])}</span><small>{format(n, ",").replace(",", ".")}</small></a></li>' for c, n in listed)
-    more = ('<button type="button" class="quick-genres__all" data-genres-open aria-haspopup="dialog" aria-expanded="false">Filtrar por género <span aria-hidden="true">▾</span></button>'
-            '<dialog class="genres-sheet" aria-label="Elegir género"><div class="genres-sheet__head"><strong>Género</strong>'
+    return ('<dialog class="genres-sheet" aria-label="Elegir género"><div class="genres-sheet__head"><strong>Género</strong>'
             '<button type="button" data-genres-close aria-label="Cerrar">×</button></div>'
             '<label class="genres-sheet__search"><span class="sr-only">Buscar un género</span><input type="search" placeholder="Buscar un género" autocomplete="off" data-genres-search></label>'
             f'<ul class="genres-sheet__grid">{grid}</ul><p class="genres-sheet__empty" hidden>Ningún género con ese nombre.</p></dialog>')
-    return '<nav class="quick-genres" aria-label="Géneros">' + more + '</nav>'
 
 
 def filter_panel(search, facets, controls, quick=''):
@@ -3446,7 +3463,7 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
     # arrancado y no crean URLs combinatorias nuevas.
     # Con las rutas de Amazon el género se elige en el panel (tipo → género → subgénero): el botón «Filtrar por
     # género» sobraba entre el buscador y la fila de grupos (David, 22/12).
-    quick_links = route_chips(counts) if routes_on else genre_menu(quick) + show_only_bar(type_options, show_only)
+    quick_links = route_chips(counts, quick) if routes_on else genre_menu(quick) + show_only_bar(type_options, show_only)
     return filter_panel(search, facets, controls, quick_links)
 
 

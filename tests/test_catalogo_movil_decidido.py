@@ -35,6 +35,47 @@ JS = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
 CSS = (ROOT / 'assets/reading-catalogue.css').read_text(encoding='utf-8')
 
 
+class FilaVerTodas(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        path = Path(self.tmp.name) / 'rutas.json'
+        path.write_text(json.dumps(ROUTES), encoding='utf-8')
+        self.saved = m.AMAZON_ROUTES_PATH
+        m.AMAZON_ROUTES_PATH = path
+        m.amazon_routes.cache_clear()
+
+    def tearDown(self):
+        m.AMAZON_ROUTES_PATH = self.saved
+        m.amazon_routes.cache_clear()
+        self.tmp.cleanup()
+
+    def test_ver_todas_es_el_ultimo_chip_y_abre_la_hoja_de_los_datos(self):
+        html = m.route_chips(None, HUBS)
+        row = re.search(r'<fieldset class="catalogue-show-only catalogue-show-only--grandes".*?</fieldset>', html, re.S).group(0)
+        self.assertTrue(row.endswith('data-genres-open aria-haspopup="dialog" aria-expanded="false">Ver todas</button></fieldset>'))
+        self.assertTrue(html.startswith('<div class="quick-genres quick-genres--rutas">'), 'el JS busca la hoja dentro de .quick-genres')
+        sheet = html.split('</fieldset>', 1)[1]
+        self.assertEqual(re.findall(r'<a href="([^"]+)"', sheet), ['/recomendaciones/generos/cocina/', '/recomendaciones/generos/terror/'],
+                         'todos los géneros con libros, en orden alfabético y como enlaces')
+        self.assertNotIn('<img', sheet)
+
+    def test_sin_generos_no_hay_ver_todas(self):
+        html = m.route_chips(None, ())
+        self.assertNotIn('Ver todas', html)
+        self.assertNotIn('<dialog', html)
+        self.assertTrue(html.startswith('<fieldset'))
+
+    def test_el_builder_pasa_los_generos_a_la_fila(self):
+        self.assertIn('route_chips(counts, quick) if routes_on', SOURCE)
+
+
+class FilaSinScroll(unittest.TestCase):
+    def test_sin_scroll_lateral_y_js_que_recorta(self):
+        self.assertNotIn('show-only--grandes{flex-wrap:nowrap;overflow-x:auto', CSS)
+        self.assertIn('function fitGrandRow()', JS)
+        self.assertIn('.catalogue-show-only--grandes .catalogue-show-only__item[hidden]{display:none;}', CSS)
+
+
 class EstadoVacio(unittest.TestCase):
     def test_sin_cuaderno_y_con_quitar_filtros(self):
         self.assertNotIn('href="/cuaderno/#lecturas">Explorar las guías de lectura', SOURCE)
