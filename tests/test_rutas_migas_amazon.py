@@ -141,14 +141,63 @@ class ContratoCargaReal(unittest.TestCase):
             self.assertEqual(usados - conocidos, set(), k)
 
     def test_aplicar_otra_vez_no_cambia_nada(self):
-        """El generador ya aplicó las migas del catálogo: el builder, con las mismas, deja las rutas igual."""
+        """Regla estable: aplicarla sobre su propia salida deja las rutas igual. No se compara con el JSON guardado: el
+        lector de Amazon trae migas nuevas cada día (#2883) y el builder ya las aplica sin regenerarlo."""
         libros = []
         for p in sorted((ROOT / 'data' / 'reading-catalogue' / 'libros').glob('*.json')):
             libros += json.loads(p.read_text(encoding='utf-8'))
-        out = m.aplicar_migas(self.raw, {b['id']: b['categorias_amazon'] for b in libros if b.get('categorias_amazon')})
-        self.assertEqual(out['heredadas'], self.raw['heredadas'])
-        self.assertEqual({k: sorted(out['rutas'][i] for i in v) for k, v in out['libros'].items()},
-                         {k: sorted(self.raw['rutas'][i] for i in v) for k, v in self.raw['libros'].items()})
+        migas = {b['id']: b['categorias_amazon'] for b in libros if b.get('categorias_amazon')}
+        una = m.aplicar_migas(self.raw, migas)
+        dos = m.aplicar_migas(una, migas)
+        self.assertEqual(dos['heredadas'], una['heredadas'])
+        self.assertEqual(dos['libros'], una['libros'])
+        self.assertEqual(dos['rutas'], una['rutas'])
+        self.assertLessEqual(set(una['heredadas']), set(self.raw['heredadas']))
+
+    def test_ningun_libro_publicado_se_queda_sin_categoria(self):
+        """David, 24/12: todos los libros con la clasificación de Amazon (4.344 no tenían ninguna y no salían al filtrar)."""
+        generos, publicados = {}, []
+        for r in json.loads((ROOT / 'data' / 'reading-catalogue' / 'libro-categorias.json').read_text(encoding='utf-8')):
+            generos.setdefault(r['libro_id'], set()).add(r['categoria_id'])
+        migas = {}
+        for p in sorted((ROOT / 'data' / 'reading-catalogue' / 'libros').glob('*.json')):
+            for b in json.loads(p.read_text(encoding='utf-8')):
+                if b.get('estado') == 'publicado':
+                    publicados.append(b['id'])
+                if b.get('categorias_amazon'):
+                    migas[b['id']] = b['categorias_amazon']
+        out = m.aplicar_equivalencias(m.aplicar_migas(self.raw, migas), generos)
+        # Los libros nuevos de una carga no paran la publicación por esto: se admite un resto mínimo y visible.
+        sin = [i for i in publicados if not out['libros'].get(i)]
+        self.assertLess(len(sin), max(5, len(publicados) // 500), sin[:20])
+
+    def test_las_equivalencias_usan_categorias_que_existen(self):
+        tabla = json.loads(m.EQUIVALENCIAS.read_text(encoding='utf-8'))
+        rutas = [r for _g, r in tabla['primero']] + [r for k in ('generos', 'genericos') for rs in tabla[k].values() for r in rs]
+        tipos = {g[0] for g in self.raw['grandes']}
+        for ruta in rutas:
+            gen, sub, _subsub, tipo = ruta.split('|')
+            self.assertIn(tipo, tipos, ruta)
+            self.assertTrue(not gen or gen in self.raw['nombres']['tipo'], ruta)
+            self.assertTrue(not sub or sub in self.raw['nombres']['gen'], ruta)
+
+
+class Equivalencias(unittest.TestCase):
+    def datos(self):
+        return {'libros': {'a': [0]}, 'rutas': ['terror|||novela'], 'heredadas': [], 'fuente': {'libros': 3},
+                'nombres': {'tipo': {'terror': 'Terror', 'fantasia': 'Fantasía', 'infantil': 'Infantil'}, 'gen': {}, 'sub': {}}}
+
+    def test_solo_a_los_que_no_tienen_y_quedan_como_heredadas(self):
+        out = m.aplicar_equivalencias(self.datos(), {'a': {'fantasia'}, 'b': {'fantasia', 'humor'}, 'c': {'infantil', 'fantasia'}, 'd': {'adultos'}})
+        rutas = {k: [out['rutas'][i] for i in v] for k, v in out['libros'].items()}
+        self.assertEqual(rutas, {'a': ['terror|||novela'], 'b': ['fantasia|||novela'], 'c': ['infantil|||infantil-y-juvenil']})
+        self.assertEqual(out['heredadas'], ['b', 'c'])
+
+    def test_la_categoria_de_amazon_sustituye_a_la_equivalente(self):
+        out = m.aplicar_equivalencias(self.datos(), {'b': {'fantasia'}})
+        out = m.aplicar_migas({**out, 'migas': {'Terror': 'terror|||novela'}}, {'b': ['Terror']})
+        self.assertEqual([out['rutas'][i] for i in out['libros']['b']], ['terror|||novela'])
+        self.assertEqual(out['heredadas'], [])
 
 
 if __name__ == '__main__':

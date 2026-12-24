@@ -634,6 +634,7 @@ def validate(data, root, actual):
     PUBLISHED_URLS = {f"/recomendaciones/libros/{b['slug']}/" for b in published}
     # Igual que el barrido: el tramo de edad de Infantil y juvenil sale de aquí, así render_hub y los tests que
     # pintan una página suelta ven las mismas rutas que render_outputs (#2728 rojo por omitir set_route_ages).
+    set_route_genres(data)
     set_route_ages(books)
     return published
 
@@ -797,6 +798,14 @@ GENRE_FAMILIES = {
                   'religion-y-espiritualidad', 'ocio-y-aficiones', 'viajes', 'arte-y-diseno'),
 }
 GENRE_FAMILY = {g: fam for fam, members in GENRE_FAMILIES.items() for g in members}
+# Los mismos colores para los géneros con nombre de Amazon (24/12); los que coinciden en id ya están arriba.
+GENRE_FAMILY.update({'romantica-y-erotica': 'romance', 'historica': 'historia', 'comic-y-manga': 'comic', 'infantil-y-juvenil': 'infantil',
+                     **dict.fromkeys(('novela', 'contemporanea-y-literaria', 'accion-y-aventura', 'biografica-y-autoficcion', 'lgbtq'), 'narrativa'),
+                     **dict.fromkeys(('ensayo-y-critica-literaria', 'ciencia-y-tecnologia', 'politica', 'sociedad', 'consulta', 'informatica',
+                                      'idiomas-y-lengua', 'libros-de-texto', 'estudio-y-trabajo'), 'ensayo'),
+                     **dict.fromkeys(('desarrollo-personal-y-autoayuda', 'bienestar-y-vida-sana', 'familia-y-relaciones', 'religion',
+                                      'mente-cuerpo-y-espiritualidad', 'arte-y-fotografia', 'deportes', 'hogar-y-manualidades',
+                                      'ocio-y-viajes'), 'bienestar')})
 
 
 def genre_family(cats):
@@ -813,7 +822,10 @@ def genre_attr(cats):
 
 
 def tag_href(c, hubs=()):
-    """Un género con página propia enlaza a ella (rastreable); el resto, al filtro del catálogo."""
+    """Un género con página propia enlaza a ella (rastreable); el resto, al filtro del catálogo. Los de Amazon
+    (amazon_genres) ya traen su enlace."""
+    if c.get('href'):
+        return esc(c['href'])
     if c['tipo'] == 'genero' and c['id'] in hubs:
         return genre_url(c)
     return f'/recomendaciones/#{esc(c["tipo"])}={esc(c["id"])}'
@@ -2948,7 +2960,7 @@ def llms_book_lines(data, books, index=None):
         facts = llms_authors(b['autores'], max(40, LLMS_FACTS_END - len(head) - len(edition) - 4)) + '. ' + edition
         age = b.get('edad_recomendada') or ', '.join(c['nombre'] for c in cats if c['tipo'] == 'edad')
         extras = [label + ': ' + ', '.join(names) for label, tipo in (('Género', 'genero'),)
-                  if (names := [c['nombre'] for c in cats if c['tipo'] == tipo])] + [age and 'Edad: ' + age]
+                  if (names := [c['nombre'] for c in amazon_genres(b)] or [c['nombre'] for c in cats if c['tipo'] == tipo])] + [age and 'Edad: ' + age]
         for extra in extras:
             if extra and len(head) + len(facts) + len(extra) + 2 <= LLMS_FACTS_END:
                 facts += '. ' + extra.rstrip('.')
@@ -3051,6 +3063,19 @@ ROUTE_AGES: dict = {}
 # Migas de Amazon de cada libro (`categorias_amazon`, David 22/12): la regla de entrada de amazon_rutas_catalogo
 # (aplicar_migas) las convierte en rutas al construir, sin esperar a regenerar el JSON con otro barrido.
 ROUTE_MIGAS: dict = {}
+# Géneros de antes de cada libro: solo para dar categoría de Amazon a los que aún no la tienen (24/12: 4.344 libros sin
+# ninguna no salían en los filtros). La fija validate, como las edades y las migas.
+ROUTE_GENRES: dict = {}
+
+
+def set_route_genres(data):
+    genres = {}
+    for r in data['libro_categorias']:
+        genres.setdefault(r['libro_id'], set()).add(r['categoria_id'])
+    if genres != ROUTE_GENRES:
+        ROUTE_GENRES.clear()
+        ROUTE_GENRES.update(genres)
+        amazon_routes.cache_clear()
 
 
 def set_route_ages(books):
@@ -3083,7 +3108,8 @@ def amazon_routes():
     y cada ruta como índices «tipo|género|sub,sub|grande,grande». Las tarjetas llevan los números de sus rutas."""
     if not AMAZON_ROUTES_PATH.exists():
         return None
-    raw = route_ages(amazon_rutas_catalogo.aplicar_migas(json.loads(AMAZON_ROUTES_PATH.read_text(encoding='utf-8')), ROUTE_MIGAS))
+    raw = amazon_rutas_catalogo.aplicar_migas(json.loads(AMAZON_ROUTES_PATH.read_text(encoding='utf-8')), ROUTE_MIGAS)
+    raw = route_ages(amazon_rutas_catalogo.aplicar_equivalencias(raw, ROUTE_GENRES))
     names = {k: sorted(((s, t) for s, t in raw['nombres'][k].items() if not route_is_season(s, t)), key=lambda item: genre_sort_key(item[1]))
              for k in ('tipo', 'gen', 'sub')}
     names['grande'] = [tuple(g) for g in raw['grandes']]
@@ -3142,42 +3168,167 @@ def book_routes(b):
     return data['books'].get(b['id'], []) if data else []
 
 
-def hub_tags(cats, hubs):
-    """Los géneros del libro con página propia (/recomendaciones/generos/…/): enlaces rastreables que las etiquetas
-    de Amazon no dan, porque estas van al catálogo con #tipo=…"""
-    return [f'<li><a href="{genre_url(c)}"{genre_attr([c])}>{esc(c["nombre"])}</a></li>'
-            for c in public(cats) if c['tipo'] == 'genero' and c['id'] in hubs]
+# Tipos de libro que ya son un género para quien lee («Poesía», «Cocina»): su etiqueta es el tipo, no lo que cuelga de él.
+GENRE_IS_TYPE = ('comic-y-manga', 'infantil-y-juvenil', 'poesia', 'teatro', 'cocina')
+# Cajones de Amazon que no dicen de qué trata el libro: van detrás de cualquier otra categoría suya.
+VAGUE_GENRES = ('universitarios', 'sociedad', 'edad-sin-indicar')
+CARD_TAG_CHARS = 34
+VAGUE_SUBGENRES = ('desarrollo-y-cuestiones-personales-y-sociales', 'actividades-manualidades-y-juegos')
 
 
-def amazon_tags(b, limit=None, extra=()):
-    """Etiquetas de la ficha con las categorías de Amazon (David, 22/12): tipo, géneros y subgéneros del libro, cada
-    una enlazada al catálogo con ese camino ya marcado (#tipo=…&gen=…&sub=…, sin URL nueva para buscadores).
-    Vacío si el libro no tiene rutas: la ficha sigue con las etiquetas de antes."""
+def ordered_routes(b):
+    """Rutas del libro como {grande, tipo, gen, sub}, de la principal a la menos: el tipo y el género que más se repiten,
+    con los cajones detrás. Una sola regla para la tarjeta, la ficha, la miga y los datos estructurados."""
     data = amazon_routes()
-    if not data:
+    values = [v for i in book_routes(b) if (v := data['values'][i])['grande']]
+    count = {}
+    for v in values:
+        for key in ((v['grande'][0],), (v['grande'][0], *v['tipo'][:1])):
+            count[key] = count.get(key, 0) + 1
+    return sorted(values, key=lambda v: (v['tipo'][:1] in [[x] for x in VAGUE_GENRES], -count[(v['grande'][0],)],
+                                         -count[(v['grande'][0], *v['tipo'][:1])], not v['gen'],
+                                         v['gen'][:1] in [[x] for x in VAGUE_SUBGENRES]))
+
+
+def _route_chip(level, slug, trail):
+    names = _route_names()
+    return {'tipo': 'genero', 'id': slug, 'nombre': names[level][slug],
+            'href': '/recomendaciones/#' + '&'.join(f'{k}={s}' for k, s in trail)}
+
+
+def _route_names():
+    data = amazon_routes()
+    if 'por_slug' not in data:  # una vez por construcción: por tarjeta eran 24 s con 28.000 libros
+        data['por_slug'] = {k: dict(names) for k, names in data['names'].items()}
+    return data['por_slug']
+
+
+def amazon_genres(b):
+    """Géneros del libro con los nombres de Amazon, del principal al menos, con la forma de las categorías ({tipo, id,
+    nombre, href}): lo que cuentan las páginas de autor y de sello. [] sin rutas."""
+    out = {}
+    for v in ordered_routes(b) if amazon_routes() else ():
+        grande, genre = v['grande'][0], (v['tipo'] or [None])[0]
+        if genre and grande not in GENRE_IS_TYPE:
+            out.setdefault(genre, _route_chip('tipo', genre, [('grande', grande), ('tipo', genre)]))
+        else:
+            out.setdefault(grande, _route_chip('grande', grande, [('grande', grande)]))
+    if len(out) > 1:
+        out.pop('universitarios', None)
+    return list(out.values())
+
+
+def card_genres(b, limit=None):
+    """Etiquetas de la tarjeta (David, 24/12: las de Amazon, no las de antes): la categoría principal y lo que la concreta;
+    si sobra sitio, la siguiente. La edad no va: la sugiere la portada. [] sin rutas."""
+    out = {}
+    for v in ordered_routes(b) if amazon_routes() else ():
+        grande = v['grande'][0]
+        trail = [('grande', grande)]
+        if grande in GENRE_IS_TYPE:
+            out.setdefault(grande, _route_chip('grande', grande, trail))
+        for level in ('tipo', 'gen'):
+            if not v[level]:
+                break
+            slug = v[level][0]
+            trail = trail + [(level, slug)]
+            if not (level == 'tipo' and grande == 'infantil-y-juvenil'):
+                out.setdefault(slug, _route_chip(level, slug, trail))
+        if len(trail) == 1:
+            out.setdefault(grande, _route_chip('grande', grande, trail))
+    chips = list({c['nombre'].casefold(): c for c in reversed(out.values())}.values())[::-1]
+    # Un nombre secundario muy largo («Guías de estilos personales y estilos de vida») se queda para la ficha.
+    return (chips[:1] + [c for c in chips[1:] if len(c['nombre']) <= CARD_TAG_CHARS])[:limit or CARD_TAGS]
+
+
+def card_tags(b, cats):
+    chips = card_genres(b)
+    if not chips:
+        return tags(cats, compact=True)
+    family = genre_attr(cats)
+    return ('<ul class="catalogue-tags catalogue-tags--compact">'
+            + ''.join(f'<li><a href="{esc(c["href"])}"{family}>{esc(c["nombre"])}</a></li>' for c in chips) + '</ul>')
+
+
+def category_links(data, books):
+    """Enlace rastreable de cada categoría de Amazon con página propia o género equivalente: {(tipo, género|None): url}, y
+    los géneros propios por nombre, para los subgéneros que se llaman igual (Filosofía, Psicología…)."""
+    def compute():
+        nodes = {}
+        for t in amazon_categories(data, books):
+            for n in (t, *t['generos']):
+                if '#' not in n['link']:
+                    nodes[(t['slug'], n['slug'] if n is not t else None)] = n['link']
+        return nodes, {_plain_name(c['nombre']): genre_url(c) for c, _ in genre_hubs(data, books)}
+    return cached(data, 'category_links', compute)
+
+
+def book_trail(b, data, books):
+    """Miga de la ficha entre «Libros recomendados» y el título: tipo de libro y género de su categoría principal, solo los
+    que tienen página (nunca un fragmento ni un 404)."""
+    routes = ordered_routes(b) if amazon_routes() else []
+    if not routes:
+        return []
+    names, (links, _hubs) = _route_names(), category_links(data, books)
+    grande, genre = routes[0]['grande'][0], (routes[0]['tipo'] or [None])[0]
+    trail = [(names['grande'][grande], links.get((grande, None)))]
+    if genre:
+        trail.append((names['tipo'][genre], links.get((grande, genre))))
+    seen, out = set(), []
+    for label, href in trail:
+        if href and href not in seen:
+            seen.add(href)
+            out.append((label, href))
+    return out
+
+
+def own_list_links(cats, data, books, page):
+    """Enlaces al pie de la ficha a las listas propias de sus géneros que la página aún no enlaza (Romantasy no es una
+    categoría de Amazon): sin ellos esas páginas perderían el enlace de sus libros."""
+    hubs = genre_hub_ids(data, books)
+    urls = [(genre_url(c), c) for c in public(cats) if c['tipo'] == 'genero' and c['id'] in hubs]
+    return ''.join(f'<a class="text-action" href="{href}">Libros de {esc(_genre_label(c))}</a>' for href, c in urls if f'href="{href}"' not in page)
+
+
+def schema_genres(b):
+    """`genre` del JSON-LD: los géneros y subgéneros de Amazon del libro, sin edades ni repetidos."""
+    names, out = (_route_names(), []) if amazon_routes() else ({}, [])
+    for v in ordered_routes(b) if names else ():
+        levels = ('grande', 'gen') if v['grande'][0] == 'infantil-y-juvenil' or not v['tipo'] else ('tipo', 'gen')
+        if v['grande'][0] in GENRE_IS_TYPE and levels[0] == 'tipo':
+            levels = ('grande', 'tipo', 'gen')
+        out += [names[k][s] for k in levels for s in v[k]]
+    return list(dict.fromkeys(out))
+
+
+def amazon_tags(b, limit=None, links=None):
+    """Etiquetas de la ficha: solo categorías de Amazon (David, 22/12 y 24/12): tipo, géneros y subgéneros del libro, con la
+    principal delante. Cada una enlaza a su página si la tiene (`links`, category_links: enlaces rastreables a los géneros)
+    y, si no, al catálogo con ese camino marcado (#grande=…&tipo=…). Vacío si el libro no tiene rutas."""
+    if not amazon_routes():
         return ''
-    levels = ('grande', 'tipo', 'gen', 'sub')
-    names = {k: dict(data['names'][k]) for k in levels}
+    levels, names = ('grande', 'tipo', 'gen', 'sub'), _route_names()
+    pages, hubs = links or ({}, {})
     chips, seen = [], set()
-    for i in book_routes(b):
-        val = data['values'][i]
+    for v in ordered_routes(b):
         trail = []
         for k in levels:
-            slugs = [s for s in val[k] if s in names[k]]
+            slugs = [s for s in v[k] if s in names[k]]
             if not slugs:
                 break
             for s in slugs:
-                if (k, s) not in seen:
-                    seen.add((k, s))
-                    href = '/recomendaciones/#' + '&'.join(f'{kk}={ss}' for kk, ss in trail + [(k, s)])
-                    chips.append((levels.index(k), f'<li><a href="{esc(href)}">{esc(names[k][s])}</a></li>'))
+                label = names[k][s]
+                if label.casefold() not in seen:
+                    seen.add(label.casefold())
+                    page = (pages.get((s, None)) if k == 'grande' else pages.get((v['grande'][0], s)) if k == 'tipo'
+                            else hubs.get(_plain_name(label)))
+                    href = page or '/recomendaciones/#' + '&'.join(f'{kk}={ss}' for kk, ss in trail + [(k, s)])
+                    chips.append((levels.index(k), f'<li><a href="{esc(href)}">{esc(label)}</a></li>'))
             trail.append((k, slugs[0]))
     if not chips:
         return ''
     chips.sort(key=lambda item: item[0])
-    hub_names = {li.rsplit('">', 1)[-1].lower() for li in extra}
-    chips = [c for c in chips if c[1].rsplit('">', 1)[-1].lower() not in hub_names]  # mismo nombre: gana la página
-    return '<ul class="catalogue-tags" data-amazon-tags>' + ''.join(html for _lvl, html in chips[:limit]) + ''.join(extra) + '</ul>'
+    return '<ul class="catalogue-tags" data-amazon-tags>' + ''.join(html for _lvl, html in chips[:limit]) + '</ul>'
 
 
 def route_facet_keys(b):
@@ -3828,7 +3979,7 @@ def book_card(b, cats, anchor, lazy=True):
     # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
     # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
     ribbon = novelty(b, '')
-    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{bestseller_badge(b)}{edition_badge(b)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{stars_line(b)}{byline(b) or CARD_EMPTY_BYLINE}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
+    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{bestseller_badge(b)}{edition_badge(b)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{stars_line(b)}{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
 
 
 
@@ -4169,6 +4320,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     description=own_meta_description(b,data) or book_meta_description(data,b)
     own_before=own_text_section(b,data)
     cats=categories(data,b)
+    trail=book_trail(b,data,published_books(data))
     upcoming=b in cached(data,'upcoming',lambda:upcoming_books(published_books(data)))
     countries=author_countries(b)
     # El ISBN no se ve (D4 tarea 8): va en el JSON-LD y en <meta property="book:isbn">.
@@ -4196,18 +4348,19 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     # Título visible sin el paréntesis de colección/sello/campaña de Amazon (siempre un prefijo del original, que
     # sigue en los datos y en alternateName del JSON-LD): el mismo que ya usan los relacionados.
     shown=display_title(b['titulo'])
-    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+saga_link(data,b)+parecidos_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+amazon_rating_block(b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+sample_link(b)+reader_review_section(b)+isbn_facts_block(data,b)+edition_data_section(b)+(amazon_tags(b, limit=DETAIL_TAGS, extra=hub_tags(cats, genre_hub_ids(data, published_books(data)))) or tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data))))
+    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li>'+''.join('<li><a href="'+esc(href)+'">'+esc(label)+'</a></li>' for label,href in trail)+'<li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+saga_link(data,b)+parecidos_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+amazon_rating_block(b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+sample_link(b)+reader_review_section(b)+isbn_facts_block(data,b)+edition_data_section(b)+(amazon_tags(b, limit=DETAIL_TAGS, links=category_links(data, published_books(data))) or tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data))))
     if b.get('autoria_propia'):
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     channel=genre_channel(cats)
     compare,compare_faq,faq=edition_compare(b,anchor)
-    main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+compare+start_reading(data,b)+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
+    main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+compare+start_reading(data,b)+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq
+    main+='<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a>'+own_list_links(cats,data,published_books(data),main)+'</div></main>'
     authors=author_records()
     work_props=work_schema(b,anchor)
     saga=book_saga(b,authors)
-    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':a['pais']}} if a.get('pais') else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,'item':({'@id':canonical+'#book'} if i-1==saga_position(saga,b['titulo']) else {'@type':'Book','name':x})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
+    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':a['pais']}} if a.get('pais') else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,'item':({'@id':canonical+'#book'} if i-1==saga_position(saga,b['titulo']) else {'@type':'Book','name':x})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
     # La serie de Amazon con página propia (render_saga): el BookSeries de la ficha apunta a ella.
     if (series_page := saga_page_of(data, b)) and not saga and schema['@graph'][0].get('isPartOf', {}).get('name') == b['saga_amazon']['nombre']:
         schema['@graph'][0]['isPartOf']['url'] = SITE + saga_url(series_page)
@@ -4743,7 +4896,7 @@ def author_genres(data, selected):
     """Géneros del autor por número de libros (los temas no cuentan como «escribe»)."""
     counted = {}
     for b in selected:
-        for c in public(categories(data, b)):
+        for c in amazon_genres(b) or public(categories(data, b)):
             if c['tipo'] == 'genero':
                 counted.setdefault(c['id'], [c, 0])[1] += 1
     return [c for c, _ in _dominant(sorted(counted.values(), key=lambda t: (-t[1], t[0]['nombre'])), len(selected))]
@@ -5178,7 +5331,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     canonical=SITE+author_page_url(a,page_number)
     base=SITE+author_url(a)
     anchor=anchor or data_anchor(books)
-    topics={c['id']:c for b in selected for c in categories(data,b) if c['tipo'] in {'genero','tematica'}}
+    topics={c['id']:c for b in selected for c in amazon_genres(b) or categories(data,b) if c['tipo'] in {'genero','tematica'}}
     genres=author_genres(data,selected)
     publishers={b.get('editorial_slug') or b.get('editorial'):b for b in selected if b.get('editorial')}
     count=len(selected)
@@ -5404,7 +5557,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     canonical = SITE + publisher_page_url(p, page_number)
     base = SITE + publisher_url(p)
     count = len(every)
-    topics = {c['id']: c for b in every for c in categories(data, b) if c['tipo'] in {'genero', 'tematica'}}
+    topics = {c['id']: c for b in every for c in amazon_genres(b) or categories(data, b) if c['tipo'] in {'genero', 'tematica'}}
     profiles_list = authors
     # Desempate por el nombre exacto: «Varios Autores»/«VARIOS AUTORES» empataban y el orden del set cambiaba la
     # página en cada ejecución (2026-11-06, --check fallaba en un sello distinto cada vez).
@@ -6861,7 +7014,8 @@ def entity_stats(bs, data, index, anchor):
     cats = {b['id']: categories(data, b, index) for b in bs}
     shown = {}
     for b in bs:
-        for c in public(cats[b['id']]):
+        own = amazon_genres(b)  # los géneros, con los nombres de Amazon; la edad, la de siempre
+        for c in own + [c for c in public(cats[b['id']]) if not own or c['tipo'] != 'genero']:
             shown.setdefault(c['tipo'], {}).setdefault(c['id'], [c, 0])[1] += 1
     genres = _dominant(sorted(shown.get('genero', {}).values(), key=lambda t: (-t[1], t[0]['nombre'])), len(bs))
     if 'genero' in shown:
@@ -7016,7 +7170,7 @@ def render_hub_filters(data, rows, counts, spec):
     groups = {g for r in rows for g in r['groups']}
     facets = facet_group('grupo', 'Tipo que escribe' if spec['key'] == 'autores' else 'Tipo de libro', group_options(groups), True, counts)
     for kind in (kind for kind in PUBLIC_TYPES if kind != 'edad'):
-        choices = sorted((c for c in data['categorias'] if c['tipo'] == kind and c['activa'] and c['id'] in used), key=age_order if kind == 'edad' else lambda c: (c['orden'], c['id']))
+        choices = sorted({c['id']: c for r in rows for c in r['genres']}.values(), key=lambda c: genre_sort_key(c['nombre']))
         options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if NO_VALUE[kind]['id'] in used else [])
         if options:
             facets += facet_group(kind, TYPES[kind] if kind == 'genero' else 'Edad del lector', options, counts=counts)

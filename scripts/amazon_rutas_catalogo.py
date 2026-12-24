@@ -17,8 +17,9 @@ usan este script y `build-reading-catalogue.py`, así un libro que la carga noct
 construir sin esperar a otro barrido.
 
 Libros sin tarjeta ni migas: se les da la ruta que tienen los libros ya casados con sus mismas categorías antiguas,
-solo si es clara (≥ 60 % de al menos 8 libros), y quedan en `heredadas` (clasificación de antes, no de Amazon); si
-no es clara, se quedan sin ruta (no inventa).
+solo si es clara (≥ 60 % de al menos 8 libros), y quedan en `heredadas` (clasificación de antes, no de Amazon). A los
+que siguen sin ruta, `aplicar_equivalencias` les da al construir la de su género de antes (config/generos-a-amazon.json):
+el 24/12 eran 4.344 libros, invisibles en los filtros.
 
 Uso: python scripts/amazon_rutas_catalogo.py [--barrido DIR] [--salida data/reading-amazon-rutas.json]
 """
@@ -39,6 +40,7 @@ from site_clock import site_today  # 24/12: el reloj de la cadena es site_today 
 ROOT = Path(__file__).resolve().parents[1]
 RAIZ = '599364031'  # Libros (amazon.es)
 SALIDA = ROOT / 'data' / 'reading-amazon-rutas.json'
+EQUIVALENCIAS = ROOT / 'config' / 'generos-a-amazon.json'
 SEP = ' > '  # separador de las migas y de categorias_amazon
 
 # Nombres cortos de los departamentos (los de Amazon son largos para una casilla).
@@ -191,15 +193,43 @@ def aplicar_migas(datos, migas_por_libro):
         previas = [] if bid in heredadas else por_libro.get(bid, [])
         heredadas.discard(bid)
         por_libro[bid] = sin_prefijos({*previas, *nuevas})
+    return _rehacer(datos, por_libro, heredadas, con_migas=con_migas)
+
+
+def _rehacer(datos, por_libro, heredadas, **fuente):
+    """Los datos con esas rutas por libro: rutas, nombres y recuentos rehechos."""
     usadas = sorted({r for rs in por_libro.values() for r in rs})
     pos = {r: i for i, r in enumerate(usadas)}
     vivos = valores_de(usadas)
     nombres = {k: {v: n for v, n in sorted({**(datos.get('migas_nombres') or {}).get(k, {}), **datos['nombres'].get(k, {})}.items()) if v in vivos[k]}
                for k in ('tipo', 'gen', 'sub')}
-    fuente = {**datos.get('fuente', {}), 'con_migas': con_migas, 'heredadas': len(heredadas),
+    fuente = {**datos.get('fuente', {}), **fuente, 'heredadas': len(heredadas),
               'sin_ruta': max(0, datos.get('fuente', {}).get('libros', 0) - len(por_libro))}
     return {**datos, 'fuente': fuente, 'nombres': nombres, 'rutas': usadas, 'heredadas': sorted(heredadas),
             'libros': {bid: [pos[r] for r in rs] for bid, rs in sorted(por_libro.items())}}
+
+
+def rutas_de_generos(generos, tabla):
+    """Rutas de Amazon que corresponden a los géneros de antes de un libro (config/generos-a-amazon.json); [] si a ninguno."""
+    for genero, ruta in tabla['primero']:
+        if genero in generos:
+            return [ruta]
+    for grupo in ('generos', 'genericos'):
+        if rutas := {r for g in generos for r in tabla[grupo].get(g, ())}:
+            return sorted(rutas)
+    return []
+
+
+def aplicar_equivalencias(datos, generos_por_libro, tabla=None):
+    """Ningún libro sin categoría (David, 24/12): los que no tienen ruta reciben la de sus géneros de antes y quedan en
+    `heredadas`, así que la de Amazon la sustituye en cuanto llega. Va después de `aplicar_migas`."""
+    tabla = tabla or json.loads(EQUIVALENCIAS.read_text(encoding='utf-8'))
+    nuevas = {bid: rutas for bid, generos in generos_por_libro.items()
+              if not datos['libros'].get(bid) and (rutas := rutas_de_generos(generos, tabla))}
+    if not nuevas:
+        return datos
+    por_libro = {bid: [datos['rutas'][i] for i in idx] for bid, idx in datos['libros'].items()}
+    return _rehacer(datos, {**por_libro, **nuevas}, set(datos.get('heredadas') or ()) | set(nuevas))
 
 
 def libros_catalogo(root):

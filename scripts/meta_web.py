@@ -342,7 +342,7 @@ def avisar_login(puerto, horas=AVISO_H, ahora=None, ntfy=None, marca=None, nombr
     try:
         if ntfy is None:
             sys.path.insert(0, str(Path(__file__).resolve().parent))
-            from pulso import ntfy
+            from pulso import ntfy_david as ntfy  # iniciar sesión: solo puede él
         enviado = bool(ntfy(titulo or f'{nombre} sin sesión',
                             texto or f'{nombre} pide iniciar sesión en el Edge del puerto {puerto}. '
                                      'Entra en la pestaña que ha quedado abierta; el bucle sigue solo.'))

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "descripcion": "Categoría de Amazon de los libros a los que Amazon aún no se la ha dado (David, 24/12/2026: todos los libros con la clasificación nueva). Lo aplica scripts/amazon_rutas_catalogo.py (aplicar_equivalencias) al construir: solo a libros sin ruta propia ni migas, y desaparece en cuanto llegan. Cada género de antes lleva a una ruta «género|subgénero|subsub|tipo» del árbol de config/generos-jerarquia.json. primero: el primero que tenga el libro decide él solo. generos: suman todos. genericos: solo si no hay ninguno de los anteriores.",
+  "primero": [
+    ["comic-y-novela-grafica", "|||comic-y-manga"],
+    ["narrativa-juvenil", "juvenil|||infantil-y-juvenil"],
+    ["fantasia-juvenil", "juvenil|||infantil-y-juvenil"],
+    ["infantil", "infantil|||infantil-y-juvenil"],
+    ["juvenil", "juvenil|||infantil-y-juvenil"],
+    ["cocina", "|||cocina"],
+    ["poesia", "|||poesia"],
+    ["teatro", "|||teatro"]
+  ],
+  "generos": {
+    "romantasy": ["fantasia|||novela", "romantica-y-erotica|||novela"],
+    "romance": ["romantica-y-erotica|||novela"],
+    "fantasia": ["fantasia|||novela"],
+    "fantasia-oscura": ["fantasia|||novela"],
+    "ciencia-ficcion": ["ciencia-ficcion|||novela"],
+    "terror": ["terror|||novela"],
+    "misterio-y-thriller": ["misterio-y-thriller|||novela"],
+    "novela-historica": ["historica|||novela"],
+    "biografias-y-memorias": ["biografias-y-memorias|||historia-y-ensayo"],
+    "historia": ["historia|||historia-y-ensayo"],
+    "politica-y-actualidad": ["politica|||historia-y-ensayo"],
+    "religion-y-espiritualidad": ["religion|||historia-y-ensayo"],
+    "arte-y-diseno": ["arte-y-fotografia|||historia-y-ensayo"],
+    "divulgacion-cientifica": ["ciencia-y-tecnologia|||historia-y-ensayo"],
+    "filosofia": ["sociedad|filosofia||historia-y-ensayo"],
+    "psicologia": ["sociedad|psicologia||historia-y-ensayo"],
+    "desarrollo-personal": ["desarrollo-personal-y-autoayuda|||salud-y-crecimiento"],
+    "nutricion-y-bienestar": ["bienestar-y-vida-sana|||salud-y-crecimiento"],
+    "familia-y-crianza": ["familia-y-relaciones|||salud-y-crecimiento"],
+    "viajes": ["viajes|||ocio-y-viajes"],
+    "economia-y-empresa": ["economia-y-empresa|||estudio-y-trabajo"],
+    "derecho": ["derecho|||estudio-y-trabajo"]
+  },
+  "genericos": {
+    "ocio-y-aficiones": ["|||ocio-y-viajes"],
+    "ensayo": ["ensayo-y-critica-literaria|||historia-y-ensayo"],
+    "guias-y-referencia": ["consulta|||estudio-y-trabajo"],
+    "manuales-y-formacion": ["|||estudio-y-trabajo"],
+    "aventuras": ["accion-y-aventura|||novela"],
+    "humor": ["humor|||novela"],
+    "relatos": ["contemporanea-y-literaria|relatos-y-antologias||novela"],
+    "narrativa": ["contemporanea-y-literaria|||novela"],
+    "clasicos": ["clasicos|||novela"]
+  }
+}
