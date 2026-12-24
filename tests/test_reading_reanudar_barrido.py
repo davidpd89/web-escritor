@@ -102,6 +102,7 @@ class RefreshConBarridoVencido(unittest.TestCase):
              patch.object(refresh.git_estado, 'foto', return_value={}), \
              patch.object(refresh.git_estado, 'restaurar'), \
              patch.object(refresh.estado, 'guardar'), \
+             patch.object(refresh.cover_store, 'reconcile_local', side_effect=lambda root: llamadas.append('reconcile_local')), \
              patch.object(refresh.publisher, 'resume_pending', return_value='carry'), \
              patch.object(refresh.publisher.publication, 'gh', return_value='{"number": 2345}'):
             refresh.refresh(publish=True)
@@ -114,6 +115,12 @@ class RefreshConBarridoVencido(unittest.TestCase):
         (_, informe, extra), = [c for c in llamadas if c[0] == 'assemble']
         self.assertEqual(informe['new_books'], ['isbn-1', 'isbn-2', 'nuevo'])
         self.assertEqual((extra['replaced'], extra['source']), (2345, PR))
+
+    def test_las_portadas_trasladadas_se_reconcilian_antes_de_las_altas(self):
+        # 24/12 (run 51485895680): una portada trasladada con otra huella tiraba todas las altas de Amazon.
+        for origen in ({'pendiente': PR}, {'puntos': [PUNTO]}):
+            llamadas = self.correr(barrido='2026-12-13', **origen)
+            self.assertLess(llamadas.index('reconcile_local'), llamadas.index('amazon_intake'))
 
     def test_traslado_con_barrido_de_hoy_no_consulta(self):
         llamadas = self.correr(barrido=HOY, pendiente=PR)

@@ -726,7 +726,9 @@ def apply(root=ROOT, today=None, flagged=None):
     # Después de las reparaciones: el género de respaldo por sello cuenta solo lo que sigue publicado.
     from reading_taxonomy import repair_classification
     repair_classification(data, today=today)
-    por_libro = preflagged(data['libros'], published)
+    # También los apartados de otras noches: isolate() vuelve a probarlos y, sin señalar, entraban al lote y costaban
+    # otra vuelta entera de contratos (24/12, run 51485895680: isbn-9781329655430 «A», y la carga ya no llegó a montar).
+    por_libro = preflagged(data['libros'] + [h['libro'] for h in held], published)
     # Ids que entran a la cuarentena (catálogo + apartados de noches anteriores), antes de que isolate saque altas.
     entering = {'libros': [{'id': i} for i in {b['id'] for b in data['libros']} | {h['libro']['id'] for h in held}]}
     clean, out = isolate(data, root, published, held, today=today, flagged=flagged, por_libro=por_libro)

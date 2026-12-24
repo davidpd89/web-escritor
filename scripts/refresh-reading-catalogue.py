@@ -625,6 +625,10 @@ def refresh(*, publish=False):
     # Con datos recuperados de otra carga, sinopsis, autores y sellos reservan una vuelta de montaje más: con la reserva
     # de una sola, la segunda vuelta no cabía y la carga se aplazaba noche tras noche (21→23/12, 7 ramas sin montar).
     RESERVA['extra'] = CICLO_CI_PR if heredado else 0
+    if heredado:
+        # 24/12 (run 51485895680): los datos trasladados traían 14 portadas con otra huella en el manifiesto. assemble()
+        # lo reconcilia, pero las altas y los sellos validan antes: una sola portada (isbn-9788430629770) tiraba todas.
+        cover_store.reconcile_local(ROOT)
     amazon = config.get('amazon_catalogo', {}).get('enabled')
     failure = None
     if amazon and publish:
