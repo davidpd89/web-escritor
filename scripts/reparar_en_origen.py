@@ -43,7 +43,7 @@ from reading_intake_core import _glue_colons  # noqa: E402
 from reading_titles import (basura_de_fuente, editorial_al_final, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
                             sin_basura_de_fuente,
                             sin_editorial_en_titulo, sin_etiqueta_de_edicion, etiqueta_de_edicion, tidy_title,
-                            sin_traduccion_inglesa, traduccion_inglesa,
+                            sin_traduccion_inglesa, traduccion_inglesa, campana_en_titulo, sin_campana_en_titulo,
                             titulo_legible)
 
 REGISTRO = 'data/reading-reglas-por-reparar.json'
@@ -138,6 +138,16 @@ def detecta_traduccion_inglesa(book):
 
 def repara_traduccion_inglesa(book, ctx):
     return cambiar_titulo(book, sin_traduccion_inglesa(_titulo(book)))
+
+
+# --- campaña en el título («Edición limitada a precio especial») y «contiene: contiene», 24/12/2026 ----------------
+def detecta_campana_en_titulo(book):
+    campana = campana_en_titulo(_titulo(book))
+    return f'campaña o palabra repetida en el título: «{campana}»' if campana else None
+
+
+def repara_campana_en_titulo(book, ctx):
+    return cambiar_titulo(book, sin_campana_en_titulo(_titulo(book)))
 
 
 # --- minúscula tras el punto que cierra frase en el título («Dc premiere. amanecer de dc»), 19/12/2026 -------------
@@ -611,6 +621,7 @@ REGLAS = {
     'texto_nulo': Regla('texto_nulo', detecta_texto_nulo, repara_texto_nulo),
     'etiqueta_edicion': Regla('etiqueta_edicion', detecta_etiqueta_edicion, repara_etiqueta_edicion),
     'traduccion_inglesa': Regla('traduccion_inglesa', detecta_traduccion_inglesa, repara_traduccion_inglesa),
+    'campana_en_titulo': Regla('campana_en_titulo', detecta_campana_en_titulo, repara_campana_en_titulo),
     'mayuscula_tras_punto': Regla('mayuscula_tras_punto', detecta_mayuscula_tras_punto, repara_mayuscula_tras_punto),
     'editorial_en_titulo': Regla('editorial_en_titulo', detecta_editorial_en_titulo, repara_editorial_en_titulo),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
@@ -654,6 +665,7 @@ CONTRATOS = {
     'test_reading_title_editorial.EditorialEnElTitulo.test_tras_reparar_ningun_libro_del_catalogo_conserva_su_editorial_en_el_titulo': 'editorial_en_titulo',
     'test_reading_title_edition_label.EtiquetaDeEdicion.test_tras_reparar_ningun_titulo_publicado_lleva_etiqueta_de_idioma_o_formato': 'etiqueta_edicion',
     'test_reading_title_traduccion_inglesa.TraduccionInglesa.test_tras_reparar_ningun_titulo_publicado_lleva_su_traduccion_inglesa': 'traduccion_inglesa',
+    'test_reading_title_campana.CampanaEnTitulo.test_tras_reparar_ningun_titulo_publicado_lleva_campana_ni_contiene_repetido': 'campana_en_titulo',
     'test_reading_title_sentence_case.MayusculaTrasPunto.test_tras_reparar_ningun_titulo_publicado_sigue_en_minuscula_tras_punto': 'mayuscula_tras_punto',
     'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': 'dos_puntos',
     'test_reading_text_encoding': 'mojibake',
