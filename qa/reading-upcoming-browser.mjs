@@ -32,7 +32,9 @@ try {
     await page.locator('[data-catalogue-toggle]').waitFor({state: 'visible'});
     const started = Date.now();
     await page.evaluate(() => { location.hash = 'estado=proximos'; });
-    await page.waitForFunction(() => document.querySelector('[data-catalogue-pagination] [aria-current="page"]')?.textContent === '1', null, {timeout: 60000});
+    await page.waitForFunction(() => document.querySelector('[data-catalogue-pagination] [aria-current="page"]')?.textContent === '1'
+      // El paginador provisional ya dice «1» mientras se prepara la búsqueda: manda el recuento.
+      && /^\s*\d/.test(document.querySelector('[data-catalogue-count]')?.innerText || ''), null, {timeout: 60000});
     const elapsed = Date.now() - started;
     const first = await visible(page);
     const label = await countText(page);

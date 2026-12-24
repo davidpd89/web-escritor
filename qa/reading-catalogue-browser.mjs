@@ -138,7 +138,10 @@ try {
     const best = await allBooks(page).then(books => books.filter(b => !b['no-cover'])).then(books => page.evaluate(([books, today, sweep]) => books.map(card => Math.max(0, ...(card['format-discounts'] || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , d]) => (Date.parse(today) - Date.parse(d || sweep)) / 864e5 <= 3).map(([, pct]) => Number(pct)))), [books, madrid, sweep]));
     // Descuentos vigentes: solo se espera la insignia si alguna ficha tiene uno (> 0). Con el barrido de precios
     // de hace más de 3 días no hay ninguno y entonces no debe verse ninguna (17/12/2026: 30 s de espera en vano).
-    const anyCurrent = best.some(pct => pct > 0);
+    // Y solo si la tiene alguna de las tarjetas pintadas: con el catálogo por fecha, la primera página puede no traer ninguna.
+    const shownIds = await page.locator('[data-catalogue-book]').evaluateAll(cards => cards.map(c => c.dataset.bookId));
+    const shownPct = new Map((await allBooks(page)).filter(b => !b['no-cover']).map((b, i) => [b['book-id'] ?? b.id, best[i]]));
+    const anyCurrent = shownIds.some(id => shownPct.get(id) > 0);
     if (anyCurrent) await page.waitForFunction(() => document.querySelector('.catalogue-format__off.is-current'), null, { polling: 250 });
     else console.log(`::warning::Sin descuentos vigentes en el catálogo (último barrido de precios: ${sweep}). Aviso, no fallo.`);
     const badges = await page.locator('[data-catalogue-book] .catalogue-format__off.is-current').count();
