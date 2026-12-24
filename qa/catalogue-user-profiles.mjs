@@ -7,6 +7,7 @@
 // filtro fuera de escena (el de una página de género) se quita con su etiqueta de filtros activos.
 // Uso: QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-user-profiles.mjs [--only=estable|tipo|solo|perfiles|botones|otros]
 import { chromium } from 'playwright';
+import { catalogoListo, casillaAplicada } from './lib/catalogo-listo.mjs';
 const ORIGIN = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
 const CHANNEL = process.env.QA_BROWSER_CHANNEL || undefined;
 const ONLY = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
@@ -16,7 +17,7 @@ const ok = (cond, msg, extra = '') => { if (!cond) fails++; console.log((cond ? 
 const num = t => Number(String(t || '').replace(/[^\d]/g, '')) || 0;
 const TYPE = 'tipo', GENRE = 'gen';
 
-async function open(mobile, url) {
+async function open(mobile, url, { listo = true } = {}) {
   const browser = await chromium.launch(CHANNEL ? { channel: CHANNEL } : {});
   const ctx = await browser.newContext(mobile ? { serviceWorkers: 'block', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 } : { serviceWorkers: 'block', viewport: { width: 1366, height: 900 } });
   await ctx.addInitScript(() => { try { sessionStorage.setItem('dp-guia-web-v1', JSON.stringify({ahora: 'no'})); } catch {} });
@@ -24,6 +25,8 @@ async function open(mobile, url) {
   page.errors = []; page.on('pageerror', e => page.errors.push(e.message));
   await page.goto(ORIGIN + url, { waitUntil: 'load' });
   await page.waitForTimeout(1200);
+  // st0 de «estable» se lee antes de `ready` a propósito (HTML estático frente a vista cargada): ahí no se espera.
+  if (listo) await ready(page);
   return { browser, page };
 }
 const tap = async (page, loc) => {
@@ -32,7 +35,8 @@ const tap = async (page, loc) => {
   await page.mouse.click(b.x + b.width / 2, b.y + b.height / 2, { delay: 90 });
   await page.waitForTimeout(700);
 };
-const ready = page => page.waitForFunction(() => document.querySelector('[data-catalogue-ready="true"]') && !document.querySelector('.catalogue-is-loading'), null, { timeout: 60000 }).catch(() => {}).then(() => page.waitForTimeout(800));
+// Catálogo quieto (qa/lib/catalogo-listo.mjs): antes no miraba data-facets-pending ni data-catalogue-painting.
+const ready = page => catalogoListo(page).catch(() => {}).then(() => page.waitForTimeout(300));
 const snap = page => page.evaluate(([TYPE, GENRE]) => {
   const facet = k => [...document.querySelectorAll(`[data-facet-group="${k}"] input[data-facet]`)].filter(i => !i.closest('label').hidden).map(i => i.value + (i.checked ? '*' : '') + ':' + (i.closest('label').querySelector('[data-facet-count]')?.textContent || ''));
   const cards = [...document.querySelectorAll('li.catalogue-card')].filter(c => !c.hidden && c.offsetParent !== null);
@@ -69,7 +73,9 @@ async function box(page, mobile, k, value) {
   if (!(await label.isVisible())) { const more = g.locator('[data-facet-more]'); if (await more.count() && await more.isVisible()) await tap(page, more); }
   if (!(await label.isVisible())) { await panel(page, mobile, false); return null; }
   const badge = num(await label.locator('[data-facet-count]').textContent());
-  await tap(page, label); await page.waitForTimeout(500);
+  const was = await label.locator('input').isChecked();
+  // Se espera a la casilla aplicada y al catálogo quieto: a los 500 ms el recuento aún era el de antes (run 51497758538).
+  await tap(page, label); await casillaAplicada(page, k, value, !was);
   await panel(page, mobile, false);
   return badge;
 }
@@ -86,7 +92,7 @@ for (const mobile of [false, true]) {
   for (const p of PAGES) {
     if (ONLY && ONLY !== 'estable') break;
     // 1) Sin cambios al cargar: el HTML y la vista cargada dicen lo mismo.
-    const { browser, page } = await open(mobile, p);
+    const { browser, page } = await open(mobile, p, { listo: false });
     const st0 = await snap(page);
     await panel(page, mobile, true);
     await tap(page, page.locator(`details[data-facet-group="${GENRE}"] > summary`).first());
