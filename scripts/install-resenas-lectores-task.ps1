@@ -29,9 +29,11 @@ set PYTHONIOENCODING=utf-8
 git -C "$repo" fetch -q origin main
 if not exist "$Arbol\.git" git -C "$repo" worktree add --detach "$Arbol" origin/main
 git -C "$Arbol" checkout -q --detach origin/main
-"$python" -u "$Arbol\scripts\resenas_lectores.py" bucle --n $Libros
+"$python" -u "$Arbol\scripts\resenas_lectores.py" bucle --n $Libros >> "$log" 2>&1
 "@ | Set-Content -LiteralPath $lanzador -Encoding ascii
-$action = New-ScheduledTaskAction -Execute 'cmd.exe' -Argument "/c `"$lanzador`" >> `"$log`" 2>&1"
+# El registro lo abre el .cmd: con más de dos comillas, `cmd /c` quita la primera y la última y la orden queda rota
+# (24/12: la tarea salía con 1 sin ejecutar nada ni dejar registro).
+$action = New-ScheduledTaskAction -Execute 'cmd.exe' -Argument "/c `"$lanzador`""
 $trigger = New-ScheduledTaskTrigger -Daily -At $Hora
 $settings = New-ScheduledTaskSettingsSet -Priority 5 -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
     -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Hours 4) -Disable

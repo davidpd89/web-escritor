@@ -27,6 +27,7 @@ Se cubre la clase, no el caso (mismo método que `chatgpt_edge` de RRSS, que ya 
   intentando cada SIN_SESION_ESPERA_S, de modo que el bucle sigue solo en cuanto David entra.
 """
 import atexit
+import json
 import os
 import socket
 import subprocess
@@ -189,6 +190,24 @@ def edge_responde(puerto, timeout=5):
         with urllib.request.urlopen(f'http://127.0.0.1:{puerto}/json/version', timeout=timeout) as r:  # skipcq: BAN-B310
             return r.status == 200
     except Exception:  # noqa: BLE001 - cualquier fallo de red local = no responde
+        return False
+
+
+def vaciar_pestanas(puerto, timeout=5):
+    """Deja el Edge abierto con una sola pestaña en blanco: la sesión sigue en su proceso y la página no ocupa memoria
+    entre turnos (24/12/2026: la de Copilot, 600 MB todo el día para una hora de uso). True si quedó así."""
+    base = f'http://127.0.0.1:{puerto}/json'
+    try:
+        with urllib.request.urlopen(f'{base}/list', timeout=timeout) as r:  # skipcq: BAN-B310
+            viejas = [t['id'] for t in json.loads(r.read()) if t.get('type') == 'page']
+        nueva = urllib.request.Request(f'{base}/new?about:blank', method='PUT')
+        with urllib.request.urlopen(nueva, timeout=timeout) as r:  # skipcq: BAN-B310 - antes que cerrar: sin pestañas Edge se cierra
+            json.loads(r.read())['id']
+        for pestana in viejas:
+            with urllib.request.urlopen(f'{base}/close/{pestana}', timeout=timeout):  # skipcq: BAN-B310
+                pass
+        return True
+    except (OSError, ValueError, KeyError):  # el turno ya acabó: la página abierta solo cuesta memoria
         return False
 
 

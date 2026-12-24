@@ -194,6 +194,7 @@ class Impresos(Base):
         self.assertEqual((fila['asin'], fila['formato'], fila['precio_centimos'], fila['fecha']),
                          ('B0H8Z34ZBR', 'Tapa dura', 2490, '2027-02-01'))
         self.assertEqual(fila['nodos'], ['599364031', '900002031'])
+        self.assertEqual(s.poner_cola([], HOY), 0)  # al rehacer la cola sale también de IMPRESOS_B0
         self.assertEqual(json.loads(al.IMPRESOS_B0.read_text(encoding='utf-8')), {})
         self.assertEqual(json.loads(su.HECHOS.read_text(encoding='utf-8'))['B0H8Z34ZBR']['estado'], 'isbn')
         self.assertFalse(s.pendiente(HOY))
@@ -218,6 +219,14 @@ class Impresos(Base):
         self.assertEqual(s.turno(HOY), 'captcha')
         self.assertEqual(s.impresos, ['B0CAPTCHA1'])
 
+    def test_solo_lo_cercano_o_futuro_pasa_delante_de_las_fichas(self):
+        for fecha, delante in (('2027-06-03', True), (HOY, True), ('2026-12-15', True), ('2026-11-01', False)):
+            al._escribir(al.IMPRESOS_B0, {'B0H8Z34ZBR': self.fila('B0H8Z34ZBR', fecha)})
+            s = self.sueltos({})
+            s.poner_cola([], HOY)
+            self.assertEqual(s.impreso_cercano(HOY), delante, fecha)
+        self.assertFalse(self.sueltos({}).impreso_cercano(HOY))
+
     def test_impresos_van_antes_que_los_isbn_sin_ruta(self):
         b = libro(1, '842000001')
         al._escribir(al.IMPRESOS_B0, {'B0H8Z34ZBR': self.fila('B0H8Z34ZBR', '2027-02-01')})
@@ -236,7 +245,7 @@ class Bucle(unittest.TestCase):
         spec.loader.exec_module(audit)
         return audit
 
-    def correr(self, books, resultados):
+    def correr(self, books, resultados, cercano=False):
         audit = self.cargar_auditoria()
         hechos, vueltas = [], iter(range(4))
 
@@ -249,6 +258,9 @@ class Bucle(unittest.TestCase):
 
             def pendiente(self, hoy):
                 return bool(resultados)
+
+            def impreso_cercano(self, hoy):
+                return cercano and bool(resultados)
 
             def turno(self, hoy):
                 hechos.append('suelto')
@@ -277,6 +289,10 @@ class Bucle(unittest.TestCase):
         hechos, sueltos = self.correr([{'id': 'a', 'estado': 'publicado'}], ['ruta'])
         self.assertNotIn('suelto', hechos)
         self.assertEqual(sueltos.colas, [1])
+
+    def test_un_impreso_cercano_se_intercala_con_las_fichas(self):
+        hechos, _ = self.correr([{'id': 'a', 'estado': 'publicado'}], ['isbn', 'isbn'], cercano=True)
+        self.assertEqual([h for h in hechos if h in ('suelto', 'ficha')][:4], ['suelto', 'ficha', 'suelto', 'ficha'])
 
     def test_sin_otra_cosa_que_hacer_la_cola_avanza_sin_tope_y_el_captcha_frena(self):
         hechos, _ = self.correr([], ['ruta', 'captcha', 'sin_ficha'])

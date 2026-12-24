@@ -23,6 +23,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
+from ci import proceso  # noqa: E402  (git con plazo en red y árbol entero)
 import git_estado  # noqa: E402
 import gh_listas  # noqa: E402
 import push_rama  # noqa: E402
@@ -69,8 +70,8 @@ def write_json(path, value):
 
 def git(*args, cwd=ROOT, capture=False):
     if capture:
-        return subprocess.check_output(['git', *args], cwd=cwd, text=True, encoding='utf-8')
-    subprocess.run(['git', *args], cwd=cwd, check=True)
+        return proceso.git(['git', *args], cwd=cwd, check=True, stdout=subprocess.PIPE, text=True, encoding='utf-8').stdout
+    proceso.git(['git', *args], cwd=cwd, check=True)
 
 
 def sin_sinopsis(book):
@@ -169,13 +170,21 @@ def suelto_turn(sueltos, today):
         return 'error'
 
 
+def impreso_turn(sueltos, today):
+    """Un impreso sin ISBN en su tarjeta que sale ahora o pronto (Sueltos.impreso_cercano): como `listing_turn`."""
+    if sueltos is None or not sueltos.impreso_cercano(today):
+        return None
+    return suelto_turn(sueltos, today)
+
+
 def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=None):
-    """Fichas por auditar, intercaladas con una página de listado y una página de autor mientras quede trabajo de
-    cada uno: listado, ficha, autor, ficha, listado... Lo que no tiene trabajo cede su turno al otro (o a la ficha).
+    """Fichas por auditar, intercaladas con una página de listado, una de autor y la de un impreso sin ISBN que sale
+    ahora o pronto, mientras quede trabajo de cada uno: listado, ficha, autor, ficha, impreso, ficha, listado... Lo que
+    no tiene trabajo cede su turno al siguiente (o a la ficha).
     Sin fichas, listados ni autores por leer, la cola de ISBN sin ruta de Amazon (`sueltos`), sin tope: solo la
     frena un captcha o un 429."""
     records = read_json(RECORD, {})
-    listing, author_first = False, False
+    listing, turno_de = False, 0
     deadline = time.time() + args.hours * 3600
     backoff, publishing, last, data, loaded, vistos = 0, None, '', None, 0, {}
     while time.time() < deadline:
@@ -210,11 +219,10 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
         listing = not listing or not books
         today = now.date().isoformat()
         result = None
-        if listing:  # el hueco entre fichas se turna entre listado y autor; el que no tiene trabajo lo cede
-            turnos = [(listing_turn, barredor), (author_turn, autores)]
-            if author_first:
-                turnos.reverse()
-            author_first = not author_first
+        if listing:  # el hueco entre fichas se turna entre los tres; el que no tiene trabajo lo cede al siguiente
+            turnos = [(listing_turn, barredor), (author_turn, autores), (impreso_turn, sueltos)]
+            turnos = turnos[turno_de:] + turnos[:turno_de]
+            turno_de = (turno_de + 1) % len(turnos)
             for turno, lector in turnos:
                 result = turno(lector, today)
                 if result is not None:

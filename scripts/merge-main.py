@@ -15,13 +15,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import git_estado  # noqa: E402
+from ci import proceso  # noqa: E402  (git con plazo en red y árbol entero)
 import materializar_generados as materializar  # noqa: E402
 
 
 def git(*args, check=True):
     # Rutas literales: un `[` o `*` en el nombre de una ficha no se expande como patrón.
-    return subprocess.run(['git', *args], cwd=ROOT, check=check, capture_output=True, text=True, encoding='utf-8',
-                          env={**os.environ, 'GIT_LITERAL_PATHSPECS': '1'})
+    return proceso.git(['git', *args], cwd=ROOT, check=check, capture_output=True, text=True, encoding='utf-8',
+                       env={**os.environ, 'GIT_LITERAL_PATHSPECS': '1'})
 
 
 def nul(*args):

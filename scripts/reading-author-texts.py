@@ -79,9 +79,10 @@ def words(text):
 
 # ---------------------------------------------------------------- qué autores y con qué datos
 
-def context(root=ROOT):
-    data = catalogue_store.load(root / 'data/reading-catalogue.json')
-    catalogue.index_categories(data)
+def context(root=ROOT, data=None):
+    if data is None:  # el carril de libros pasa el suyo: una segunda copia son ~500 MB
+        data = catalogue_store.load(root / 'data/reading-catalogue.json')
+        catalogue.index_categories(data)
     books = [b for b in data['libros'] if b['estado'] == 'publicado']
     authors = [a for a in read_json(root / 'data/reading-authors.json')['autores'] if a.get('slug')]
     return data, books, authors
@@ -526,11 +527,11 @@ _PENDING = {'at': 0.0, 'rows': []}
 PENDING_TTL_S = 1800
 
 
-def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time):
+def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time, datos=None):
     """Una ficha de autor con el `send` de otro proveedor (Copilot, Gemini, Meta): la usan los carriles de libros cuando
     no les queda ningún libro. La lista de pendientes se recalcula cada PENDING_TTL_S; lo ya escrito por otro proceso
     se salta por su fichero o su reserva. Devuelve None si no hay autor libre, o True/False según se guardó."""
-    data, books, authors = context()
+    data, books, authors = context(data=datos) if datos is not None else context()
     with_amazon_bios(authors, amazon_bios())
     if now() - _PENDING['at'] > PENDING_TTL_S or not _PENDING['rows']:
         _PENDING.update(at=now(), rows=[a['slug'] for a in pending(data, books, authors, read_json(state_path, {}), out)])

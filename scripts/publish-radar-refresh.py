@@ -636,8 +636,8 @@ TOPE_FICHEROS_PR = 3000
 
 
 def _git_salida(*args, cwd=None):
-    return subprocess.run(['git', *args], cwd=cwd, check=True, capture_output=True, text=True, encoding='utf-8',
-                          errors='replace', timeout=600).stdout
+    return proceso.git(['git', *args], cwd=cwd, check=True, capture_output=True, text=True, encoding='utf-8',
+                       errors='replace', timeout=600).stdout
 
 
 def _ficheros_git(git, base, head):

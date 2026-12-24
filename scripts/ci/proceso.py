@@ -101,6 +101,37 @@ def red(cmd, timeout: float = PLAZO_RED, check: bool = False, **kw) -> subproces
     return done
 
 
+RED_GIT = frozenset({'fetch', 'push', 'pull', 'ls-remote', 'clone'})
+_OPCIONES_CON_VALOR = frozenset({'-C', '-c', '--git-dir', '--work-tree', '--namespace', '--exec-path'})
+
+
+def orden_git(cmd) -> str:
+    """La suborden de `['git', <opciones globales>, <orden>, ...]`: `git -C dir fetch` -> 'fetch'."""
+    partes = [str(p) for p in cmd[1:]]
+    i = 0
+    while i < len(partes):
+        if partes[i] in _OPCIONES_CON_VALOR:
+            i += 2
+        elif partes[i].startswith('-'):
+            i += 1
+        else:
+            return partes[i]
+    return ''
+
+
+def git(cmd, timeout: float | None = None, **kw) -> subprocess.CompletedProcess:
+    """Envoltorio único de git (24/12/2026): las órdenes de red (fetch, push, pull, ls-remote, clone) van por red()
+    con su plazo (`timeout` o PLAZO_RED); las locales por run(), con `timeout` si se da. Mismo contrato que
+    subprocess.run (check, capture_output, input, cwd, env…). Al vencer una de red, con check=True sale
+    CalledProcessError (código VENCIDO), como cualquier fallo de red.
+
+    El 24/12 la publicación de textos estuvo 77 min parada en un `git('fetch', ...)` de un envoltorio
+    `def git(*args): subprocess.run(['git', *args])`: tests/test_git_red_con_plazo.py exige estos envoltorios aquí."""
+    if orden_git(cmd) in RED_GIT:
+        return red(cmd, timeout=PLAZO_RED if timeout is None else timeout, **kw)
+    return run(cmd, timeout=timeout, **kw)
+
+
 def ejecutar(cmd, plazo: float, salida=None, **kw) -> tuple[int, str]:
     """Ejecuta `cmd` con plazo. Devuelve (rc, texto).
 

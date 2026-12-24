@@ -47,6 +47,7 @@ import subprocess
 import re
 import sys
 import time
+from collections.abc import MutableMapping
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote
@@ -499,6 +500,38 @@ def carriles_fondo(conocidos, estado, hoy, path=None, cupo=PASADO_DIA, pasado=Tr
 _FONDO_LEIDO = {}  # ruta -> (inodo, bytes leídos, últimos bytes leídos, filas)
 
 
+class Filas(MutableMapping):
+    """{isbn13: fila} con cada fila guardada como texto JSON y descifrada al pedirla.
+
+    24/12/2026: las 272.000 filas del fondo como diccionarios ocupaban 660 MB del lector de Amazon, todo el día, para
+    consultarse un rato cada media hora; como texto son 150 MB. Lo que devuelve `filas[isbn]` es una copia: para
+    cambiar una fila hay que volver a asignarla."""
+
+    def __init__(self, textos=None):
+        self._textos = dict(textos or {})
+
+    def __getitem__(self, isbn):
+        return json.loads(self._textos[isbn])
+
+    def __setitem__(self, isbn, fila):
+        self._textos[isbn] = json.dumps(fila, ensure_ascii=False, sort_keys=True).encode('utf-8')
+
+    def __delitem__(self, isbn):
+        del self._textos[isbn]
+
+    def __iter__(self):
+        return iter(self._textos)
+
+    def __len__(self):
+        return len(self._textos)
+
+    def __contains__(self, isbn):  # sin descifrar la fila
+        return isbn in self._textos
+
+    def copy(self):
+        return Filas(self._textos)
+
+
 def _unir_linea(filas, linea):
     try:
         isbn, fila = json.loads(linea)
@@ -519,7 +552,7 @@ def leer_fondo(path=None):
     otra se leen solo las líneas nuevas. 23/12: el lector de Amazon releía entero un fondo de 225 MB cada 30 min
     (poner_cola) y, con la RAM justa, el hilo principal pasaba más de una hora dentro y no llegaba a publicar.
     Si el fichero se reescribe (otro inodo, más corto o distinto antes de lo ya leído) se relee desde cero.
-    Devuelve un dict nuevo: quien lo modifica no toca la caché."""
+    Devuelve unas `Filas` nuevas: quien las modifica no toca la caché."""
     path = Path(path or FONDO)
     clave = str(path.resolve()) if path.exists() else str(path)
     try:
@@ -531,7 +564,7 @@ def leer_fondo(path=None):
                 f.seek(pos - len(cola))
                 valido = f.read(len(cola)) == cola
             if not valido:
-                pos, filas = 0, {}
+                pos, filas = 0, Filas()
             f.seek(pos)
             for linea in f:
                 if not linea.endswith(b'\n'):
@@ -541,9 +574,9 @@ def leer_fondo(path=None):
                 cola = linea[-64:]
     except OSError:
         _FONDO_LEIDO.pop(clave, None)
-        return {}
+        return Filas()
     _FONDO_LEIDO[clave] = (st.st_ino, pos, cola if pos else b'', filas)
-    return dict(filas)
+    return filas.copy()
 
 
 def compactar_fondo(path=None):
@@ -552,8 +585,8 @@ def compactar_fondo(path=None):
     filas = leer_fondo(path)
     tmp = path.with_suffix('.tmp')
     with open(tmp, 'w', encoding='utf-8') as f:
-        for isbn, fila in sorted(filas.items()):
-            f.write(json.dumps([isbn, fila], ensure_ascii=False, sort_keys=True) + '\n')
+        for isbn in sorted(filas):
+            f.write(json.dumps([isbn, filas[isbn]], ensure_ascii=False, sort_keys=True) + '\n')
     tmp.replace(path)
     return filas
 

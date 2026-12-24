@@ -12,6 +12,10 @@ import argparse
 import re
 import subprocess
 import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ci import proceso  # noqa: E402  (git con plazo en red y árbol entero)
 
 # requirements*.txt / *.in (con o sin hashes de pip-compile) y package.json, estén donde estén.
 ES_DEPENDENCIAS = re.compile(r'(^|/)(requirements[^/]*\.(txt|in)|package\.json)$')
@@ -70,7 +74,7 @@ def _git(orden, *datos, opciones=(), rutas=()):
     comando = ['git', orden, *opciones, '--end-of-options', *datos]
     if rutas:
         comando += ['--', *rutas]
-    return subprocess.run(comando, check=True, capture_output=True, text=True, encoding='utf-8').stdout
+    return proceso.git(comando, check=True, capture_output=True, text=True, encoding='utf-8').stdout
 
 
 def _mostrar(ref, fichero):

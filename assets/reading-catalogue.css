@@ -714,8 +714,8 @@ html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__i
 /* Fila de grupos (fila 004, jefe 24/12 por delegación de David): sin scroll lateral, como mucho 2 líneas. El alto
    queda fijado desde el HTML (CLS 0) y reading-catalogue.js esconde los chips que no caben para que «Ver todas»,
    el último, siempre se vea. El relleno de 5 px deja ver el contorno de foco dentro del recorte. */
-html.v1 .reading-catalogue .catalogue-show-only--grandes{flex-wrap:wrap;max-height:calc(88px + .4rem + 10px);overflow:hidden;padding:5px;margin:calc(.6rem - 5px) -5px 0;}
-html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item{flex:0 0 auto;white-space:nowrap;}
+html.v1 .reading-catalogue .catalogue-show-only--grandes{flex-wrap:wrap;max-height:calc(max(88px,4.2rem) + .4rem + 10px);overflow:hidden;padding:5px;margin:calc(.6rem - 5px) -5px 0;}
+html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item{flex:0 0 auto;max-width:100%;}
 html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item[hidden]{display:none;}
 html.v1 .reading-catalogue .catalogue-show-only__all{border-style:dashed;font-weight:600;text-transform:none;letter-spacing:normal;box-shadow:none;}
 html.v1 .reading-catalogue .catalogue-show-only__all:focus-visible{outline:3px solid var(--catalogue-deep);outline-offset:2px;}

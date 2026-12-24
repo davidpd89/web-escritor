@@ -113,26 +113,32 @@ class AuditParser(HTMLParser):
                 break
 
 
-errors: list[str] = []
-checked = 0
-for path in tracked_html():
-    rel = path.relative_to(ROOT).as_posix()
-    parser = AuditParser(rel)
-    try:
-        parser.feed(path.read_text(encoding="utf-8"))
-        parser.close()
-    except Exception as exc:
-        errors.append(f"{rel}: parser failure: {exc}")
-        continue
-    checked += 1
-    if parser.viewport_count > 1:
-        errors.append(f"{rel}: duplicate viewport meta tags ({parser.viewport_count})")
-    errors.extend(parser.errors)
+def main() -> int:
+    errors: list[str] = []
+    checked = 0
+    for path in tracked_html():
+        rel = path.relative_to(ROOT).as_posix()
+        parser = AuditParser(rel)
+        try:
+            parser.feed(path.read_text(encoding="utf-8"))
+            parser.close()
+        except Exception as exc:
+            errors.append(f"{rel}: parser failure: {exc}")
+            continue
+        checked += 1
+        if parser.viewport_count > 1:
+            errors.append(f"{rel}: duplicate viewport meta tags ({parser.viewport_count})")
+        errors.extend(parser.errors)
 
-if errors:
-    print("INTERACTION/A11Y CONTRACTS: FAIL")
-    for error in errors:
-        print(" -", error)
-    sys.exit(1)
+    if errors:
+        print("INTERACTION/A11Y CONTRACTS: FAIL")
+        for error in errors:
+            print(" -", error)
+        return 1
 
-print(f"INTERACTION/A11Y CONTRACTS: PASS ({checked} tracked public HTML files)")
+    print(f"INTERACTION/A11Y CONTRACTS: PASS ({checked} tracked public HTML files)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

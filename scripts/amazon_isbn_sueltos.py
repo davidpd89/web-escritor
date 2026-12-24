@@ -40,6 +40,8 @@ import amazon_listados_aplicar  # noqa: E402
 import fecha_cercana  # noqa: E402
 
 HECHOS = amazon_listados.LOCAL / 'isbn-sueltos.json'  # {isbn13: {'visto': día, 'estado': ...}}
+CERCANOS_DIAS = 14  # impresos sin ISBN salidos desde hace tanto (y todo el futuro): no esperan a las fichas
+FILAS_B0 = 1000  # filas de impresos en memoria: de sobra para la media hora entre dos poner_cola
 REPETIR_DIAS = 30  # un ISBN buscado (con ruta o sin ficha) vuelve a la cola al cabo de tanto
 FRENO = (429, 503)  # estados HTTP de la página con los que Amazon pide frenar, como un captcha
 FICHA_JS = Path(__file__).with_name('amazon_edge_extraer.js')
@@ -127,6 +129,7 @@ class Sueltos:
         self.listado_js = amazon_listados.EXTRACTOR.read_text(encoding='utf-8')
         self.hechos = amazon_listados._leer(HECHOS, {})
         self.pendientes, self.previas, self.impresos = [], {}, []
+        self.filas_b0 = {}  # filas de los primeros impresos de la cola: abrir uno no relee los 69 MB de IMPRESOS_B0
 
     def poner_cola(self, libros, hoy, registros=None):
         """Recalcula la cola con el catálogo publicado y las filas y el árbol locales; devuelve su largo (ISBN sin
@@ -135,13 +138,35 @@ class Sueltos:
         self.pendientes = cola(libros, filas, arbol, self.hechos, hoy, registros)
         # La fila que ya hubiera de un ISBN de la cola (listado sin nodo en el árbol) se conserva al añadirle la ruta.
         self.previas = {isbn: filas[isbn] for isbn in self.pendientes if isbn in filas}
-        self.impresos = cola_impresos(amazon_listados._leer(amazon_listados.IMPRESOS_B0, {}), self.hechos, hoy)
+        impresos = self.quitar_abiertos(amazon_listados._leer(amazon_listados.IMPRESOS_B0, {}))
+        self.impresos = cola_impresos(impresos, self.hechos, hoy)
+        self.filas_b0 = {asin: impresos[asin] for asin in self.impresos[:FILAS_B0]}
         print(f'ISBN sueltos sin ruta de Amazon: {len(self.pendientes)} en cola; impresos B0 sin ISBN: '
               f'{len(self.impresos)}', flush=True)
         return len(self.pendientes) + len(self.impresos)
 
     def pendiente(self, hoy=None):
         return bool(self.pendientes or self.impresos)
+
+    def quitar_abiertos(self, impresos):
+        """IMPRESOS_B0 sin los ya abiertos (con ISBN o sin él) desde que el listado los vio; se quitan todos de una vez
+        al rehacer la cola y no uno a uno, que reescribía el fichero entero en cada ficha."""
+        fuera = [asin for asin, fila in impresos.items()
+                 if (h := self.hechos.get(asin)) and h.get('estado') in ('isbn', 'sin_isbn')
+                 and (h.get('visto') or '') >= ((fila or {}).get('visto') or '')]
+        for asin in fuera:
+            del impresos[asin]
+        if fuera:
+            amazon_listados._escribir(amazon_listados.IMPRESOS_B0, impresos)
+        return impresos
+
+    def impreso_cercano(self, hoy):
+        """¿El primer impreso B0… de la cola sale desde hoy − CERCANOS_DIAS en adelante? Esos no esperan a que se acaben
+        las fichas: son libros que faltan en el catálogo (24/12/2026: 1.756 sin abrir, la cola nunca llegaba)."""
+        if not self.impresos:
+            return False
+        fecha = (self.filas_b0.get(self.impresos[0]) or {}).get('fecha') or ''
+        return fecha >= (date.fromisoformat(hoy) - timedelta(days=CERCANOS_DIAS)).isoformat()
 
     def leer(self, url, extractor):
         """(estado HTTP, datos) de la página; OSError si la pestaña se pierde."""
@@ -215,7 +240,8 @@ class Sueltos:
         isbn = None if datos.get('no_encontrada') else isbn_de_ficha(datos)
         resultado = 'sin_isbn'
         if isbn13_valido(isbn):
-            fila = dict(amazon_listados._leer(amazon_listados.IMPRESOS_B0, {}).get(asin) or {}, asin=asin)
+            fila = dict(self.filas_b0.get(asin) or amazon_listados._leer(amazon_listados.IMPRESOS_B0, {}).get(asin) or {},
+                        asin=asin)
             fila.setdefault('visto', hoy)
             if (ruta := ruta_de_migas(datos)) and len(ruta) >= 2:
                 arbol = amazon_listados._leer(amazon_listados.ARBOL_ISBN, {})
@@ -233,14 +259,12 @@ class Sueltos:
         return resultado
 
     def apuntar_impreso(self, asin, resultado, hoy):
-        """Fuera de la cola y de IMPRESOS_B0 (si el listado lo vuelve a ver, vuelve; HECHOS frena REPETIR_DIAS)."""
+        """Fuera de la cola y apuntado en HECHOS; de IMPRESOS_B0 lo saca `quitar_abiertos` al rehacer la cola (si el
+        listado lo vuelve a ver, vuelve; HECHOS frena REPETIR_DIAS)."""
         if self.impresos and self.impresos[0] == asin:
             self.impresos.pop(0)
         self.hechos[asin] = {'visto': hoy, 'estado': resultado}
         amazon_listados._escribir(HECHOS, self.hechos)
-        impresos = amazon_listados._leer(amazon_listados.IMPRESOS_B0, {})
-        if resultado != 'error' and impresos.pop(asin, None) is not None:  # con pestaña perdida se guarda la fila
-            amazon_listados._escribir(amazon_listados.IMPRESOS_B0, impresos)
 
     def turno(self, hoy):
         """Una tapa B0… por abrir primero (libros de la ventana, frescos); si no, el primer ISBN de la cola:

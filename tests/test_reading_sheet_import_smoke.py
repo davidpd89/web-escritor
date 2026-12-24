@@ -41,11 +41,20 @@ class SheetImportReproducesCatalogue(unittest.TestCase):
                                     json.loads(json.dumps(catalogue)), ROOT)
         except ValueError as exc:
             self.fail(str(exc))
+        sheet.temporadas_en_espera(catalogue)  # las de fichas ya publicadas las lleva la próxima carga
         if data != catalogue:
-            got = {b['id']: b for b in data['libros']}
-            want = {b['id']: b for b in catalogue['libros']}
-            differ = sorted(i for i in got.keys() | want.keys() if got.get(i) != want.get(i))
-            self.fail('Importación desactualizada: ' + (' '.join(differ[:50]) or 'cambian tablas fuera de libros'))
+            self.fail('Importación desactualizada: ' + sheet.diferencia(catalogue, data))
+
+    def test_una_temporada_en_espera_no_es_un_fallo_y_lo_demas_si(self):
+        catalogue = {'categorias': [], 'libros': [{'id': 'isbn-1', 'titulo': 'Cuentos de Halloween'}], 'libro_categorias': []}
+        self.assertEqual(sheet.temporadas_en_espera(catalogue), ['isbn-1'])
+        self.assertEqual(sheet.temporadas_en_espera(catalogue), [])  # ya aplicada
+        otro = json.loads(json.dumps(catalogue))
+        otro['libros'][0]['titulo'] = 'Otro'
+        otro['libro_categorias'].append({'libro_id': 'isbn-1', 'categoria_id': 'terror'})
+        aviso = sheet.diferencia(catalogue, otro)
+        self.assertIn('1 libros (isbn-1) en titulo', aviso)
+        self.assertIn("faltan [('isbn-1', 'terror')]", aviso)
 
 
 def sheet_book():
