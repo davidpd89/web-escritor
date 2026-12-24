@@ -63,7 +63,8 @@
     toggle.addEventListener('click', () => { if (panel.open) close(); else { panel.showModal(); toggle.setAttribute('aria-expanded', 'true'); } });
     layout.addEventListener('close', () => toggle.setAttribute('aria-expanded', 'false'), true);
     layout.addEventListener('click', e => { if (mobile.matches && e.target === panel) { const r = panel.getBoundingClientRect(); if (e.clientY < r.top) close(); } });
-    layout.querySelector('[data-catalogue-fold]').addEventListener('click', () => fold(true));
+    // Al plegar, el botón pulsado desaparece: el foco pasa al carril («Desplegar filtros») y no se cae al body (t21).
+    layout.querySelector('[data-catalogue-fold]').addEventListener('click', () => { fold(true); layout.querySelector('[data-catalogue-unfold=""]')?.focus(); });
     // «Ver N libros» y «Aplicar filtros» hacen lo mismo en móvil: cierran el panel y dejan los resultados a la vista.
     const showResults = () => {
       close();
