@@ -267,8 +267,10 @@ def family(cat_ids, synopsis):
     return next((name for name, ids in FAMILIES if cat_ids & ids), 'narrativa')
 
 
-def payload(data, b):
-    """Lo único que ve el modelo: evidencias de la edición con clave y los módulos que admite el libro."""
+def payload(data, b, con_afines=True):
+    """Lo único que ve el modelo: evidencias de la edición con clave y los módulos que admite el libro.
+
+    con_afines=False da la misma huella (source_hash no los mira) sin buscarlos: son el 97 % del coste."""
     cats = catalogue.categories(data, b)
     fields = ('titulo', 'autores', 'editorial', 'edicion', 'fecha_publicacion', 'numero_paginas', 'edad_recomendada', 'formato_edicion',
               'idioma', 'isbn13', 'avisos_contenido')
@@ -291,7 +293,7 @@ def payload(data, b):
                      key=list(FORMAT_LABELS).index)
     if formats:
         evidence['formatos_disponibles'] = [FORMAT_LABELS[f] for f in formats]
-    affines = bought_together(data, b, affine_books(data, b, {c['id'] for c in cats}))
+    affines = bought_together(data, b, affine_books(data, b, {c['id'] for c in cats})) if con_afines else []
     if affines:
         # De qué va cada afín, no sus etiquetas: el modelo compara contenido y no el menú de la web.
         evidence['afines_catalogo'] = [f"«{x['titulo']}», de {', '.join(x['autores'])}: {gist(x)}" for x, _ in affines]
@@ -733,12 +735,18 @@ def claim_pending_cache(out, key):
 
 
 def saved_summary(path, p, h):
-    """Lo que pending() mira de un texto guardado: firma de la fuente, versión, descartados y bloques que ya no valen."""
+    """Lo que pending() mira de un texto guardado: firma de la fuente, versión, descartados y bloques que ya no valen.
+
+    p() da el payload completo. Solo se pide para un texto vigente: uno de otra fuente o de otra versión se reescribe
+    entero, y validar lo que se va a tirar costaba más que todo lo demás (24/12: el 98 % de los guardados)."""
     saved = read_json(path)
     if not saved:
         return None
-    stale = [f"{x.get('modulo')}: " + '; '.join(errors)
-             for x in map(cleaned, saved.get('bloques', [])) if (errors := validate_block(p, x, legado=True))]
+    stale = []
+    if saved.get('fuente_hash') == h and saved.get('version') == VERSION:
+        full = p()
+        stale = [f"{x.get('modulo')}: " + '; '.join(errors)
+                 for x in map(cleaned, saved.get('bloques', [])) if (errors := validate_block(full, x, legado=True))]
     return {'fuente_hash': saved.get('fuente_hash'), 'version': saved.get('version'),
             'descartados': bool(saved.get('descartados')), 'stale': stale, 'h': h}
 
@@ -785,10 +793,9 @@ def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, c
                 pass
             print(f'  calculando pendientes: {n} de {len(books)} libros', flush=True)
             beat = time.monotonic()
-        p = None
         cached = books_cache.get(b['id'])
         if cached is None:
-            p = payload(data, b)
+            p = payload(data, b, con_afines=False)
             cached = books_cache[b['id']] = [source_hash(p), len(p['modulos_permitidos'])]
             dirty = True
         h, modules = cached
@@ -810,7 +817,7 @@ def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, c
                 summary = known
             else:
                 # Un texto vigente vuelve a la cola mientras le falten bloques que se descartaron o que el validador ya no acepta.
-                summary = saved_summary(path, p or payload(data, b), h)
+                summary = saved_summary(path, lambda b=b: payload(data, b), h)
                 if summary is not None:
                     saved_cache[b['id']] = {**summary, 'stamp': stamp}
                     dirty = True
