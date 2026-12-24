@@ -922,7 +922,8 @@ def amazon_intake(config, publish):
     code = catalogo_amazon.main([phase, '--dia', day, '--peticiones', str(requests), '--altas', str(altas)])
     new = sorted(catalogue_store.ids(catalogue_store.load(catalogue_path)) - before)
     if publish:
-        presupuesto.anotar(estado.WORK, day, len(new))
+        # Guardadas (cupo) y, aparte, las que llegaron a main: del 22 al 24/12 contaba 353 y 978 que no llegaron.
+        presupuesto.anotar(estado.WORK, day, len(new), presupuesto.publicadas_en_main())
     summary = read_json(catalogo_amazon.WORK / f'informe-{day}.json', {})
     if code:
         # Libros vaciados o desaparecidos respecto a la foto anterior. No lo causa la ingesta (solo añade y enlaza);

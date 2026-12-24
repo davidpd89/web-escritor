@@ -25,6 +25,14 @@ no el código de salida:
   «cron de despliegue perdido, relanzado», como mucho una vez cada `cada_min` (60). El 23/12 el cron */30 de Deploy
   Pages no saltó de 11:30 a 13:40 y lo fusionado no llegó a producción hasta un despacho a mano. Con `--sin-avisos`
   solo dice que lo relanzaría. No va en `--actions`: el estado del último relanzamiento vive en este PC.
+- `carga_publicada`: horas desde la última PR de carga (automation/reading-catalogue-AAAA-MM-DD-*) FUSIONADA en main.
+  Con más de `max_horas` (30) actúa antes de avisar: relanza la carga con motivo=manual (sin carga en curso ni PR de
+  carga abierta ni main-contratos en rojo; una cada `cada_h`, nunca con la misma firma y huella de código), la
+  relanza al volver main a verde si paró por main rojo, y encarga el arreglo a la cola si el fallo se repite. Al
+  móvil de David solo con `aviso_david_h` (48) sin publicar y la corrección ya fallada, una vez al día. Del 22 al
+  24/12 las cargas guardaron datos sin abrir PR y una salió «success» con «aplazado»: nadie lo vio en 3 días.
+- `hueco_novedades`: libros de la web de los próximos `dias` (14) frente a los españoles de amazon-listados.json, por
+  fecha; el umbral sale de la cobertura mediana de la ventana (31/12: 28 en Amazon, 3 en la web).
 - `disco`: GB libres de la unidad por debajo de `minimo_gb` (10): el disco C: lleno paró tareas el 15/12.
 - `cupo_workers`: invocaciones de Workers de hoy (UTC, GraphQL) por encima de `umbral` × `cupo_workers`. Al pasar el
   cupo (100.000 en el plan Free) Cloudflare responde 1027 en todo el host hasta las 00:00 UTC: el 06/12 producción
@@ -582,6 +590,278 @@ def chequear_frescura(c, t, raiz=None):
     return viejos <= c.get('max_libros', 0), texto
 
 
+# --- carga publicada (24/12) ----------------------------------------------------------------------------------------
+# Las cargas del 22, 23 y 24/12 guardaron sus datos en automation/reading-datos-* sin abrir PR; la 51485895680 salió
+# en «success» con resultado «aplazado» y nadie se enteró hasta que el jefe miró main: la última carga fusionada era
+# la #2591 (21/12 09:24). Aquí la señal es lo que llegó a main, no el color del run.
+LOTE_CARGA = re.compile(r'automation/reading-catalogue-(\d{4}-\d{2}-\d{2})-[A-Za-z0-9-]+')  # = OWN_BATCH
+FLUJO_MAIN = 'main-contratos.yml'
+RUIDO_NOCHE = ('.ci', 'redes-sociales', 'pagefind', 'docs')  # = noche.RUIDO: misma huella que anota `cerrar`
+COLA = Path(os.environ.get('IA_COLA') or Path.home() / 'ia' / 'cola')
+CARPETAS_COLA = ('pendientes', 'en-curso', 'espera', 'retenidas')
+INCORPORA = re.compile(r'Incorpora (\d+) ediciones')
+AVISO_DAVID = 'Llevamos {dias} días sin publicar libros nuevos. Estoy en ello; no tienes que hacer nada.'
+
+
+def prs_carga(repo, estado, gh=None, n=30):
+    """PR de lote propio de la carga (no textos ni amazon) en `estado` (merged|open) contra main."""
+    gh = gh or _gh
+    prs = json.loads(gh('pr', 'list', '-R', repo, '--state', estado, '--base', 'main', '--search',
+                        'head:automation/reading-catalogue-', '--json', 'number,headRefName,mergedAt,body',
+                        '-L', str(n)) or '[]')
+    return [p for p in prs if LOTE_CARGA.fullmatch(p.get('headRefName') or '')]
+
+
+def publicadas_por_dia(prs):
+    """Altas que llegaron a main por día de la carga (la fecha de la rama): suma «Incorpora N ediciones» de cada PR."""
+    dias = {}
+    for p in prs:
+        m, n = LOTE_CARGA.fullmatch(p.get('headRefName') or ''), INCORPORA.search(p.get('body') or '')
+        if m:
+            dias[m.group(1)] = dias.get(m.group(1), 0) + (int(n.group(1)) if n else 0)
+    return dias
+
+
+def altas_guardadas(repo, gh=None):
+    """Altas guardadas por día (altas-por-dia.json de catalogo-estado): las que la carga sumó, lleguen o no a main."""
+    import base64
+    gh = gh or _gh
+    datos = json.loads(gh('api', f'repos/{repo}/contents/altas-por-dia.json?ref=catalogo-estado'))
+    ledger = json.loads(base64.b64decode(datos['content']).decode('utf-8'))
+    return {d: n for d, n in ledger.items() if isinstance(n, int) and not isinstance(n, bool)}
+
+
+def huella_main(repo, gh=None):
+    """La huella de noche._codigo() calculada desde la API (git ls-tree HEAD de main sin RUIDO)."""
+    import hashlib
+    gh = gh or _gh
+    arbol = json.loads(gh('api', f'repos/{repo}/git/trees/main'))['tree']
+    texto = ''.join(f"{e['mode']} {e['type']} {e['sha']}\t{e['path']}\n" for e in arbol
+                    if e['path'] not in RUIDO_NOCHE)
+    return hashlib.sha1(texto.encode()).hexdigest() if texto.strip() else None
+
+
+def libro_noche(repo, gh=None):
+    """noche.json de la rama catalogo-estado; {} si no se lee."""
+    import base64
+    gh = gh or _gh
+    try:
+        datos = json.loads(gh('api', f'repos/{repo}/contents/noche.json?ref=catalogo-estado'))
+        return json.loads(base64.b64decode(datos['content']).decode('utf-8'))
+    except (RuntimeError, ValueError, KeyError):
+        return {}
+
+
+def ultima_cerrada(libro):
+    """El último intento cerrado del libro que dice algo del código (un corte no), o None."""
+    cerrados = [i for i in (libro or {}).get('intentos', [])
+                if i.get('resultado') in ('publicado', 'aplazado', 'degradado', 'fallido', 'cancelado')
+                and i.get('clase') != 'corte']
+    cerrados.sort(key=lambda i: (i.get('fin') or i.get('inicio') or '', i.get('run') or 0))
+    return cerrados[-1] if cerrados else None
+
+
+def main_contratos(repo, gh=None):
+    """Último veredicto de main-contratos en main: (conclusion, createdAt) o (None, None)."""
+    gh = gh or _gh
+    runs = gh_listas.ultimas(gh, 'run', 'list', '-R', repo, '-w', FLUJO_MAIN, '-b', 'main', '-s', 'completed',
+                             '--json', 'conclusion,createdAt', n=10)
+    for r in runs:
+        if r.get('conclusion') in VEREDICTOS:
+            return r['conclusion'], r.get('createdAt')
+    return None, None
+
+
+def _slug(texto, tope=60):
+    return re.sub(r'[^a-z0-9]+', '-', (texto or '').lower()).strip('-')[:tope].strip('-') or 'sin-firma'
+
+
+def encargar_arreglo(firma, run, cola=None):
+    """Un encargo por firma en la cola de trabajadores; False si ya hay uno (en cola, en curso o en espera)."""
+    cola = Path(cola or COLA)
+    nombre = f'cualquiera__a1-carga-{_slug(firma)}.txt'
+    if not (cola / 'pendientes').is_dir():
+        return False
+    if any((cola / d).is_dir() and any((cola / d).glob(f'*a1-carga-{_slug(firma)}*')) for d in CARPETAS_COLA):
+        return False
+    (cola / 'pendientes' / nombre).write_text(
+        'MODELO: opus\nESFUERZO: medium\n\n'
+        f'Tarea (pulso, {dt.date.today():%d/%m}): la carga del catálogo cae siempre en el mismo fallo y no publica. '
+        'Repo davidpd89/web-escritor.\n\n'
+        'Lee C:\\Users\\pblac\\ia\\norma-corta.md. Parte de origin/main.\n\n'
+        f'Firma del fallo (noche.json, rama catalogo-estado): {firma}\nÚltimo run: {run}\n\n'
+        'Pasos: reproduce el fallo en local (gh run view <run> --log-failed), arréglalo en origen con su test y '
+        'deja la carga en condiciones de publicar. El pulso la relanza sola cuando cambie la huella del código.\n'
+        'Informe breve en .ci/ y última línea con el número de PR.\n', encoding='utf-8')
+    return True
+
+
+def chequear_carga(c, t, previo, actuar=True, gh=None, avisar=None, avisar_david=None, cola=None):
+    """Horas desde la última PR de carga fusionada en main; con más de `max_horas` actúa: (bien, texto, estado).
+
+    Relanza reading-catalogue-sync.yml con motivo=manual (las de reloj no cargan de día) si no hay carga en curso ni
+    PR de carga abierta, main-contratos no está en rojo y la última carga no cayó en un fallo determinista con esta
+    misma huella de código. Como mucho una vez cada `cada_h` (6), salvo que la última parase por main rojo y main ya
+    esté verde: esa se relanza en cuanto vuelve el verde, también de día. Un fallo repetido con la misma firma deja un
+    encargo en la cola (uno por firma). Al móvil de David solo con `aviso_david_h` (48) sin publicar y la corrección
+    automática ya fallada, una vez al día; el resto va a la bandeja (`ntfy`). Sin `actuar` (--sin-avisos) solo lo dice."""
+    gh, avisar, avisar_david = gh or _gh, avisar or ntfy, avisar_david or ntfy_david
+    repo, wf = c.get('repo', 'davidpd89/web-escritor'), c['carga_publicada']
+    try:
+        fusionadas = prs_carga(repo, 'merged', gh)
+    except (RuntimeError, ValueError) as e:
+        return None, f'gh no responde: {e}', previo
+    ultima = max((p for p in fusionadas if p.get('mergedAt')), key=lambda p: p['mergedAt'], default=None)
+    edad = horas(_fecha(ultima['mergedAt']), t) if ultima else None
+    desde = (f"última carga publicada #{ultima['number']} hace {edad:.0f} h" if ultima
+             else 'ninguna carga publicada en las últimas PR')
+    if edad is not None and edad <= c.get('max_horas', 30):
+        return True, desde, {k: v for k, v in previo.items() if k in ('encargos',)}
+    nuevo = dict(previo)
+    try:
+        abiertas = prs_carga(repo, 'open', gh)
+        runs = gh_listas.ultimas(gh, 'run', 'list', '-R', repo, '-w', wf,
+                                 '--json', 'databaseId,status,conclusion,createdAt,event', n=20)
+        contratos, contratos_t = main_contratos(repo, gh)
+        libro = libro_noche(repo, gh)
+        huella = huella_main(repo, gh)
+    except (RuntimeError, ValueError, KeyError) as e:
+        return None, f'{desde}; gh no responde: {e}', previo
+    try:
+        guardadas = altas_guardadas(repo, gh)
+    except (RuntimeError, ValueError, KeyError):  # sin el registro, el aviso sigue sin el desglose
+        guardadas = {}
+    publicadas = publicadas_por_dia(fusionadas)
+    dias_altas = sorted(set(guardadas) | set(publicadas))[-3:]
+    if dias_altas:
+        desde += '; altas guardadas/publicadas: ' + ', '.join(
+            f'{d[8:10]}/{d[5:7]} {guardadas.get(d, 0)}/{publicadas.get(d, 0)}' for d in dias_altas)
+    cerrada = ultima_cerrada(libro)
+    firma = (cerrada or {}).get('firma') if (cerrada or {}).get('resultado') == 'fallido' else None
+    por_main_rojo = bool(firma and firma.startswith('main rojo'))
+    repetiria = bool(firma and cerrada.get('clase') == 'determinista' and cerrada.get('codigo') == huella)
+    en_vuelo = [r for r in runs if r.get('status') in EN_VUELO]
+    ultimo_lanzado = _fecha(previo.get('relanzado'))
+    ya_fallo = bool(ultimo_lanzado and not en_vuelo)  # se relanzó, acabó y seguimos sin publicar
+
+    def david():
+        hoy = t.astimezone(ZoneInfo('Europe/Madrid')).date().isoformat()
+        if not actuar or edad is not None and edad < c.get('aviso_david_h', 48) or not ya_fallo:
+            return
+        if nuevo.get('david') == hoy:
+            return
+        dias = max(2, int((edad or 48) // 24))
+        if avisar_david('Libros sin publicar', AVISO_DAVID.format(dias=dias)):
+            nuevo['david'] = hoy
+
+    if en_vuelo:
+        texto = f'{desde}; carga {en_vuelo[0]["databaseId"]} en curso'
+    elif abiertas:
+        texto = f"{desde}; PR de carga #{abiertas[0]['number']} abierta: la reanuda la siguiente carga"
+    elif contratos != 'success' and contratos is not None:
+        texto = f'{desde}; main-contratos en rojo: se relanza al volver a verde'
+    elif repetiria:
+        texto = f"{desde}; la última carga ({cerrada.get('run')}) cayó en «{firma}» con este mismo código"
+        if actuar and firma not in nuevo.get('encargos', []) and encargar_arreglo(firma, cerrada.get('run'), cola):
+            nuevo['encargos'] = [*nuevo.get('encargos', []), firma][-20:]
+            avisar('Pulso: carga sin publicar, encargado el arreglo', f'{texto}; encargo a1-carga-{_slug(firma)}')
+            texto += '; arreglo encargado'
+    else:
+        verde_tras_parada = (por_main_rojo and contratos == 'success' and contratos_t
+                             and _fecha(contratos_t) > _fecha(cerrada.get('fin') or cerrada.get('inicio')))
+        reciente = [r for r in runs if horas(_fecha(r['createdAt']), t) < c.get('cada_h', 6)]
+        if (reciente or ultimo_lanzado and horas(ultimo_lanzado, t) < c.get('cada_h', 6)) and not (
+                verde_tras_parada and previo.get('reanudada') != cerrada.get('run')):
+            texto = f'{desde}; ya hubo una carga hace menos de {c.get("cada_h", 6)} h'
+        elif not actuar:
+            texto = f'{desde}: se relanzaría {wf} (motivo=manual)'
+        else:
+            try:
+                gh('workflow', 'run', wf, '-R', repo, '--ref', 'main', '-f', 'motivo=manual')
+            except RuntimeError as e:
+                david()
+                return False, f'{desde} y no se pudo relanzar: {e}', nuevo
+            nuevo.update(relanzado=t.isoformat(), firma=firma, codigo=huella)
+            if verde_tras_parada:
+                nuevo['reanudada'] = cerrada.get('run')
+            texto = f'{desde}: carga relanzada (motivo=manual)' + (' tras volver main a verde' if verde_tras_parada else '')
+            avisar('Pulso: carga sin publicar, relanzada', texto)
+    david()
+    return False, texto, nuevo
+
+
+def _es_espanol(isbn, fila):
+    """Edición española: el idioma de la fila si lo trae; si no (copia de la rama, solo fecha), el prefijo 978-84."""
+    idioma = str((fila or {}).get('idioma') or '').lower()
+    return idioma.startswith(('es', 'cast', 'spa')) if idioma else str(isbn).startswith('97884')
+
+
+def huecos_novedades(listados, libros, hoy, dias=14, minimo=5, apartados=None):
+    """Días de los próximos `dias` en que la web trae muchas menos novedades españolas que Amazon.
+
+    El umbral sale de los propios datos: la cobertura web/Amazon mediana de la ventana. Un día cae si Amazon trae al
+    menos `minimo` y la web cubre menos de la mitad de esa mediana (31/12 medido el 24/12: 28 en Amazon y 3 en la web).
+    Un festivo sin lanzamientos (Amazon 0) no es un fallo. Devuelve (umbral, [(día, amazon, web, [(isbn, motivo)])])."""
+    fin = (dt.date.fromisoformat(hoy) + dt.timedelta(days=dias)).isoformat()
+    estado = {str(l.get('isbn13')): l.get('estado') for l in libros if l.get('isbn13')}
+    publicados = {i for i, e in estado.items() if e == 'publicado'}
+    por_dia = {}
+    for isbn, fila in (listados or {}).items():
+        fecha = str((fila or {}).get('fecha') or '')[:10]
+        if hoy <= fecha <= fin and _es_espanol(isbn, fila):
+            por_dia.setdefault(fecha, []).append(str(isbn))
+    cobertura = sorted(sum(i in publicados for i in isbns) / len(isbns)
+                       for isbns in por_dia.values() if len(isbns) >= minimo)
+    if not cobertura:
+        return None, []
+    umbral = cobertura[len(cobertura) // 2] / 2
+    apartados = apartados or {}
+    malos = []
+    for fecha in sorted(por_dia):
+        isbns = por_dia[fecha]
+        web = sum(i in publicados for i in isbns)
+        if len(isbns) >= minimo and web / len(isbns) < umbral:
+            faltan = [(i, apartados.get(i) or (f'en el catálogo como {estado[i]}' if estado.get(i)
+                                               else 'sin alta todavía'))
+                      for i in sorted(isbns) if i not in publicados]
+            malos.append((fecha, len(isbns), web, faltan))
+    return umbral, malos
+
+
+def _leer_json(ruta, defecto):
+    try:
+        return json.loads(Path(ruta).read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return defecto
+
+
+def chequear_hueco(c, t, raiz=None):
+    """Hueco de novedades: compara por fecha los libros de la web de los próximos `dias` (14) con los españoles de
+    amazon-listados.json (el listado del lector de Amazon). Lista los ISBN que faltan con su motivo."""
+    raiz = Path(raiz or os.environ.get('AUTOREPAIR_REPO') or ROOT)
+    carpeta = raiz / 'data/reading-catalogue/libros'
+    listados = _leer_json(raiz / c.get('listados', '.local/amazon-listados/amazon-listados.json'), None)
+    if not carpeta.is_dir() or not isinstance(listados, dict):
+        return None, 'sin catálogo o sin amazon-listados.json en este checkout'
+    libros = [l for trozo in sorted(carpeta.glob('*.json')) for l in _leer_json(trozo, [])]
+    apartados = {str(i): 'vetado' for i in _leer_json(raiz / 'data/reading-vetados.json', {}).get('isbn13') or []}
+    for fila in _leer_json(raiz / 'data/reading-quarantine.json', {}).get('libros') or []:
+        if isinstance(fila, dict) and fila.get('isbn'):
+            apartados[str(fila['isbn'])] = f"en cuarentena: {str(fila.get('causa') or '')[:80]}"
+    hoy = t.astimezone(ZoneInfo('Europe/Madrid')).date().isoformat()
+    umbral, malos = huecos_novedades(listados, libros, hoy, c.get('dias', 14), c.get('minimo', 5), apartados)
+    if umbral is None:
+        return True, f'sin días con {c.get("minimo", 5)} o más novedades españolas en Amazon en {c.get("dias", 14)} días'
+    if not malos:
+        return True, f'novedades de {c.get("dias", 14)} días cubiertas (umbral {umbral:.0%} de lo de Amazon)'
+    tope = c.get('max_isbn', 40)
+    faltan = [f'{i} ({m})' for _, _, _, fs in malos for i, m in fs]
+    texto = ('; '.join(f'{d}: {a} en Amazon, {w} en la web' for d, a, w, _ in malos)
+             + f' (umbral {umbral:.0%}). Faltan: ' + ', '.join(faltan[:tope])
+             + (f' y {len(faltan) - tope} más' if len(faltan) > tope else ''))
+    return False, texto
+
+
 # --- Avisos -------------------------------------------------------------------------------------------------------
 
 def tema_ntfy():
@@ -703,6 +983,11 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
                 resultados[n] = chequear_disco(c, t)
             elif 'frescura' in c:
                 resultados[n] = chequear_frescura(c, t)
+            elif 'carga_publicada' in c:
+                bien, texto, logs[n] = chequear_carga(c, t, logs.get(n, {}), actuar)
+                resultados[n] = (bien, texto)
+            elif 'hueco_novedades' in c:
+                resultados[n] = chequear_hueco(c, t)
             elif 'cupo_workers' in c:
                 resultados[n] = chequear_cupo_workers(c, t, cupo)
         except Exception as e:  # una comprobación rota se avisa como tal, no tumba las demás

@@ -240,14 +240,61 @@ def motivo_sin_cupo(work, day, _libros_ahora=None, primario=None):
     return 'espacio' if ultima_medida() else 'sin-medida'
 
 
-def anotar(work, day, altas):
-    """Suma las altas de la noche; guarda solo los últimos 14 días.
+PUBLICADAS = '_publicadas'  # {día: altas que llegaron a main}; _ledger lo salta (no es un entero)
+LOTE_CARGA = re.compile(r'automation/reading-catalogue-(\d{4}-\d{2}-\d{2})-[A-Za-z0-9-]+')  # = OWN_BATCH
+INCORPORA = re.compile(r'Incorpora (\d+) ediciones')
 
+
+def _crudo(work):
+    try:
+        datos = json.loads((Path(work) / LEDGER).read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+    return datos if isinstance(datos, dict) else {}
+
+
+def publicadas(work):
+    """Altas que llegaron a main por día de carga (lo que vio la última `anotar`); {} si no consta."""
+    datos = _crudo(work).get(PUBLICADAS)
+    return {d: n for d, n in datos.items() if isinstance(n, int) and not isinstance(n, bool)} if isinstance(datos, dict) else {}
+
+
+def publicadas_en_main(gh=None):
+    """{día: altas} de las PR de carga fusionadas en main (fecha de la rama, «Incorpora N ediciones» del cuerpo).
+
+    24/12: altas-por-dia contaba 353 y 978 altas del 22 y 23/12 que nunca llegaron a main: guardadas no es publicadas.
+    None si gh no responde: se conserva lo anterior."""
+    def _gh(*args):
+        return subprocess.run(['gh', *args], capture_output=True, text=True, check=True, timeout=120).stdout
+    try:
+        prs = json.loads((gh or _gh)('pr', 'list', '--state', 'merged', '--base', 'main', '--search',
+                                     'head:automation/reading-catalogue-', '--json', 'headRefName,body',
+                                     '-L', '40') or '[]')
+    except (OSError, subprocess.SubprocessError, ValueError):
+        return None
+    dias = {}
+    for pr in prs:
+        lote, n = LOTE_CARGA.fullmatch(pr.get('headRefName') or ''), INCORPORA.search(pr.get('body') or '')
+        if lote:
+            dias[lote.group(1)] = dias.get(lote.group(1), 0) + (int(n.group(1)) if n else 0)
+    return dias
+
+
+def anotar(work, day, altas, publicadas_main=None):
+    """Suma las altas GUARDADAS de la noche (las que cuenta el cupo); guarda solo los últimos 14 días.
+
+    Las publicadas (lo que llegó a main) van aparte, en `_publicadas`, con `publicadas_main` si se pudo leer.
     Se escribe aparte y se sustituye de una vez: un corte a mitad no deja un registro truncado que mañana valdría
     como vacío y doblaría el cupo de la noche."""
     ledger = _ledger(work)
     ledger[day] = ledger.get(day, 0) + altas
     ledger = dict(sorted(ledger.items())[-14:])
+    previas = publicadas(work) if publicadas_main is None else publicadas_main
+    import datetime
+    limite = (datetime.date.fromisoformat(max(ledger)) - datetime.timedelta(days=13)).isoformat()
+    previas = {d: n for d, n in previas.items() if d >= limite}  # los mismos 14 días por fecha
+    if previas:
+        ledger[PUBLICADAS] = dict(sorted(previas.items()))
     Path(work).mkdir(parents=True, exist_ok=True)
     destino = Path(work) / LEDGER
     tmp = destino.with_name(destino.name + '.tmp')
