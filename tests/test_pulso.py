@@ -94,6 +94,17 @@ class Logs(unittest.TestCase):
         self.escribir('run desactivado: x\nisbn-1: ok\n')  # vuelve a correr: se vigila de nuevo
         self.assertFalse(pulso.chequear_log(c, T, {'cuenta': 1, 'desde': hace(31)})[0])
 
+    def test_registro_de_tarea_desactivada_no_avisa_y_activa_si(self):
+        # 24/12: «progreso expertos» avisaba de 51 h sin escribir con web-escritor-expertos desactivada a propósito
+        c = {**self.c, 'de_tarea': 'web-escritor-expertos'}
+        self.escribir('isbn-1: ok\n')
+        tarde = T + dt.timedelta(hours=40)
+        bien, texto, _ = pulso.chequear_log(c, tarde, {}, lambda _: {'estado': 'Disabled'})
+        self.assertTrue(bien)
+        self.assertIn('desactivada', texto)
+        self.assertFalse(pulso.chequear_log(c, tarde, {}, lambda _: {'estado': 'Ready'})[0])
+        self.assertFalse(pulso.chequear_log(c, tarde, {}, lambda _: None)[0])  # si no se sabe, se vigila
+
     def test_patron_o_ruta_fuera_de_lo_permitido_avisa_sin_leer(self):
         # Sonar S2631/S2083 (03/12): la configuración nombra patrones del código y solo rutas de C:/GIT o temporales
         self.escribir('isbn-1: ok\n')
