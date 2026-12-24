@@ -5155,11 +5155,24 @@ def similar_authors(a, data, books, all_authors, limit=6):
     return [o for _, _, o in sorted(ranked, key=lambda t: (t[0], t[1]))[:limit]]
 
 
+AUTHOR_WORK_NUMBER = re.compile(r'\s*:\s*(\d{1,4})\s*$')
+
+
+def author_work_title(title, b):
+    """Título de una obra del catálogo en el texto del autor sin el número de colección de Amazon que arrastra
+    («Una historia romántica: 694», n.º 694 de Andanzas; t22, 24/12): solo si la tarjeta de su ficha tampoco lo
+    muestra. Se conserva la grafía del texto del autor."""
+    m = AUTHOR_WORK_NUMBER.search(title)
+    if not m or re.search(r':\s*' + m.group(1) + r'\b', display_title(b['titulo'])):
+        return title
+    return title[:m.start()]
+
+
 def author_title_link(title, a, by_key):
     """Título de una obra: a su ficha si está en el catálogo; si no, a la búsqueda de Amazon con el autor y el tag."""
     b = by_key.get(edition_key(title))
     if b:
-        return '<a href="' + url(b) + '">' + esc(title) + '</a>'
+        return '<a href="' + url(b) + '">' + esc(author_work_title(title, b)) + '</a>'
     search = amazon_es('https://www.amazon.es/s?k=' + quote(title + ' ' + a['nombre']) + '&i=stripbooks&tag=' + AUTHOR_TAG)
     return ('<a href="' + esc(search) + '" target="_blank" rel="sponsored nofollow noopener noreferrer">' + esc(title)
             + ' <span aria-hidden="true">↗</span>' + NEW_TAB + '</a>')
