@@ -4,58 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Danny, un niño de cinco años con percepciones ligadas al espejo, y un hotel aislado durante seis meses definen el núcleo de esta novela. Stephen King articula el relato en torno a la fractura familiar y el horror doméstico. Quienes busquen tramas corales abiertas no verán aquí ese planteamiento.",
+      "texto": "El terror psicológico centrado en la convivencia familiar es el principal interés para sus lectores. La crisis matrimonial de los padres de Danny y las inquietantes obsesiones paternas introducen una amenaza dentro del propio núcleo familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Terror psicológico y sobrenatural se entrelazan en el encierro invernal de una familia en un hotel de más de cien habitaciones. Sus 656 páginas desarrollan la degradación del padre junto a la intuición infantil.",
+      "texto": "Un hotel de lujo incomunicado por la nieve durante seis meses concentra el suspense de la novela. Danny, un niño de cinco años, experimenta visiones que anticipan acontecimientos relacionados con la muerte.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Seiscientas cincuenta y seis páginas en tapa dura con cantos pintados caracterizan esta tirada de Penguin Bolsillo. El ISBN 9788466393164 ampara la edición en castellano dentro de la campaña con cantos tintados.",
+      "texto": "Con 656 páginas, cantos pintados y encuadernación en tapa dura, el volumen de Penguin Bolsillo corresponde al primero de los dos libros de la serie El resplandor. Contiene la historia inicial de Danny y su familia en el hotel.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
+        "formato_edicion",
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura de 656 páginas, Kindle y audiolibro componen las opciones disponibles para este título de Penguin Bolsillo. El ejemplar físico reúne la extensión completa bajo encuadernación rígida y cantos pintados.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casa Negra (El Talismán 2) (Éxitos), de Stephen King, Peter Straub desplaza la fantasía oscura hacia una colaboración de largo recorrido, mientras aquí domina el aislamiento en un solo edificio. It (edición especial · cantos tintados) (Campaña | Edición con cantos tintados), de Stephen King traslada el peligro infantil a la escala de una comunidad entera.",
+      "texto": "It (edición especial · cantos tintados) (Campaña | Edición con cantos tintados) comparte la presencia de menores expuestos al horror. La diferencia está en el alcance del conflicto: los crímenes afectan a una población norteamericana, mientras que aquí la amenaza se concentra en una familia aislada.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466394697",
-        "isbn-9788401040290"
+        "isbn-9788466394697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba26375cfa519a63",
-  "origen": "gemini-web"
+  "fuente_hash": "49c4646cc622641d",
+  "origen": "chatgpt-web"
 }

@@ -4,47 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a bebés y lectores iniciales, ¿Cómo se consigue un beso? (Édouard Manceau) plantea la búsqueda de un beso para mamá. La propuesta de Édouard Manceau consta de 10 páginas con trazos y contrastes cromáticos.",
+      "texto": "Para un bebé, Édouard Manceau plantea cómo cultivar un beso para mamá en solo 10 páginas de Editorial Kókinos. Las ilustraciones de colores contrastados acompañan una lectura sencilla y cercana. El cartón con esquinas redondeadas está pensado para manipularlo durante ese juego.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Editorial Kókinos publica este ejemplar en castellano bajo el sello Libro de cartón · Editorial Kókinos, con ISBN 9791387686611. Su fecha de publicación es el 17 de febrero de 2027 e incorpora esquinas redondeadas.",
-      "evidencias": [
-        "editorial",
-        "idioma",
-        "edicion",
-        "isbn13",
-        "fecha_publicacion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Funciona como un juego compartido en voz alta mientras se pasa de una página a otra. Las ilustraciones marcadas sirven de apoyo visual para acompañar el recorrido hasta conseguir un beso.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es la única opción disponible en el catálogo para ¿Cómo se consigue un beso? (Édouard Manceau). Reúne 10 páginas en un formato cartonado y manejable de Editorial Kókinos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "edicion",
         "editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Kókinos lo publica en castellano como libro de cartón, con esquinas redondeadas y formato manejable. Consta de 10 páginas ilustradas con colores contrastados. Su publicación editorial es el 17 de febrero de 2027.",
+      "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee jugando con el bebé mientras avanza, página a página, cómo cultivar un beso para mamá. El adulto nombra las ilustraciones de colores contrastados y el bebé toca el cartón de esquinas redondeadas. Son solo 10 páginas de Editorial Kókinos, en un formato manejable para repetir la lectura. Édouard Manceau firma esa historia breve y cercana en castellano.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Libro sonoro (Hervé Tullet), centrado en sonidos dibujados a mano y trazos, aquí el foco recae en la escena afectiva hacia mamá. Con Buenas noches, osito comparte el terreno de la rutina breve para los más pequeños, pero prescinde del motivo del sueño.",
+      "texto": "Frente a Libro sonoro (Hervé Tullet), donde Hervé Tullet dibuja sonidos creados con su voz, aquí el juego gira en torno a conseguir un beso para mamá. Buenas noches, osito se centra en que Osito tiene que dormir.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -57,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e513e39415d22454",
-  "origen": "gemini-web"
+  "fuente_hash": "8d67dbd73e2e4e77",
+  "origen": "meta-web"
 }

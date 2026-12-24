@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan humor en formato de cómic y una gata como centro del título, Esta gata es Mía: Manual de cuidados gatunos. Quien espere una novela larga o una historia sin viñetas encontrará un libro breve, de 96 páginas, firmado por Pedro Zuazua.",
+      "texto": "Pedrín acepta una gatita de una señora con chándal amarillo fosforito y debe ocultarla a su madre. A partir de 6 años, Mía cuenta también su versión en esta aventura ilustrada basada en hechos reales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato ligero para llevar y hojear sus 96 páginas en casa o fuera. Al no figurar tapa dura ni Kindle entre los formatos disponibles, la elección es esa edición en papel de Editorial Eccomi.",
+      "modulo": "esta_edicion",
+      "texto": "Olga Capdevila ilustra a Pedro Zuazua en una aventura ilustrada basada en hechos reales, con la versión de Mía y un manual de cuidados gatunos incluido. Editorial Eccomi publica en castellano el 1 de marzo de 2027 esta historia posterior a En mi casa no entra un gato.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "96 páginas en tapa blanda cubren de 6 a 12 años según la edad recomendada. El manual sobre qué necesita un gato en casa ocupa parte de esa extensión breve.",
+      "evidencias": [
         "numero_paginas",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Mundiales del Humor (Súper Humor Mortadelo 69), de Francisco Ibáñez, por el humor gráfico, pero aquí el foco que anuncia el título es una gata y sus cuidados. Frente a Zipi y Zape. Futbolerías: ¡Las aventuras más futboleras de Zipi y Zape!, de Josep Escobar, cambia el fútbol por el tema gatuno.",
+      "texto": "Benvinguda, Mia!: Inclou un manual per aprendre a tenir cura dels gats es la versión en catalán de Pedro Zuazua con manual gatuno. Esta gata es Mía lo ofrece en castellano, con Pedrín escondiendo a Mía en casa.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788402431585",
-        "isbn-9788402431592"
+        "isbn-9791388217289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3946eb2be731f43",
+  "fuente_hash": "e69ba526465f68f5",
   "origen": "meta-web"
 }

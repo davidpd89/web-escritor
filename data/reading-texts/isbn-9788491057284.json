@@ -4,50 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jay Gatsby reina sobre West Egg en los años veinte de El gran Gatsby. Francis Scott Fitzgerald lo liga al sueño americano, la Generación Perdida y la pasión con desafecto. Penguin Clásicos lo sitúa entre clásicos y narrativa contemporánea.",
+      "texto": "Jay Gatsby reina sobre West Egg en los años veinte, entre la Primera Guerra Mundial y la Segunda. Francis Scott Fitzgerald centra así una fábula sobre el sueño americano publicada por primera vez en 1925.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "1925 es la primera publicación citada para El gran Gatsby. Su fábula del sueño americano se mueve entre la Primera Guerra Mundial y la Segunda, con triunfo y caída. Jay Gatsby encarna juventud y deslumbramiento antes de la tragedia.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Cantos pintados definen esta edición especial de El gran Gatsby en Penguin Clásicos. Campaña edición con cantos tintados aparece también en el título y la encuadernación es tapa dura.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Kindle y Audiolibro acompañan a la tapa dura de El gran Gatsby. Penguin Clásicos fecha el impreso en 2027-04-15, dentro de la Campaña edición con cantos tintados. Francis Scott Fitzgerald se puede leer en papel, en digital o escuchar.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "West Egg y los años veinte sitúan a Jay Gatsby entre la Primera Guerra Mundial y la Segunda, en plena Generación Perdida. La lectura se ordena como fábula del sueño americano: triunfo, juventud y deslumbramiento que giran hacia tragedia, decadencia y caída. Publicada por primera vez en 1925, la novela se presenta además como La Gran Novela Americana.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Clásicos publica El gran Gatsby (edición especial con cantos pintados) (Campaña edición con cantos tintados) en tapa dura. La fecha editorial es 2027-04-15 y constan Kindle y audiolibro.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "edicion",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Fiesta (Clásicos ilustrados) comparte años veinte con El gran Gatsby, pero Ernest Hemingway pasa por cafés de París y fiestas de San Fermín. Francis Scott Fitzgerald se queda en West Egg con Jay Gatsby y el sueño americano. Ambos miran a expatriados o a una generación marcada, desde escenarios distintos.",
+      "texto": "Fiesta (Clásicos ilustrados), de Ernest Hemingway, comparte años veinte, con cafés de París y fiestas de San Fermín. El gran Gatsby se queda en West Egg con Jay Gatsby y el sueño americano.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -57,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "948691bfe07101c5",
+  "fuente_hash": "85ef2a308bae7a6e",
   "origen": "meta-web"
 }

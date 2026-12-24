@@ -4,30 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 1 de Cançó de gel i foc, con la denominación Joc de Trons y colección Sin límites. Quien empieza la serie de George R. R. Martin por esta entrega sigue después con el volumen numerado como 2 en el catálogo afín.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "824 páginas suma la edición de Alfaguara fechada el 2017-07-20. Consta únicamente en tapa blanda, dentro de Sin límites.",
+      "texto": "824 páginas de George R. R. Martin en Joc de Trons (Cançó de gel i foc 1) piden compromiso con una fantasía larga desde el primer volumen. Amazon lo ubica en Juvenil (desde 12 años), y la editorial añade aventuras y novela juvenil.",
       "evidencias": [
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "titulo"
+        "autores",
+        "titulo",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Xoc de Reis (Cançó de gel i foc 2) (Sin límites) continúa directamente esta primera entrega numerada. En cambio, Fuego y Sangre (Canción de Hielo y Fuego) (edición especial serie HBO): 300 años antes de Juego de Tronos. Historia de los Targaryen (Best Seller | Ficción) se sitúa 300 años antes y se centra en los Targaryen.",
+      "texto": "Xoc de Reis (Cançó de gel i foc 2) (Sin límites) continúa la numeración de Cançó de gel i foc tras este 1, así que es lectura posterior, no alternativa. Fuego y Sangre (Canción de Hielo y Fuego) (edición especial serie HBO): 300 años antes de Juego de Tronos. Historia de los Targaryen (Best Seller | Ficción) retrocede a los Targaryen en lugar de abrir la serie principal.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788420487083",
@@ -38,6 +29,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bee7590856222c78",
+  "fuente_hash": "1d14f2a1614fe2c8",
   "origen": "meta-web"
 }

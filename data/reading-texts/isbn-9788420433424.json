@@ -4,27 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cadáver exquisito (Mapa de las lenguas) (Hispánica), de Agustina Bazterrica, encaja con quien busca ciencia ficción dentro de la narrativa contemporánea y está dispuesto a una lectura de 256 páginas con trasfondo de fantasía. Puede no encajar con quien evita distopías de control social sostenido.",
+      "texto": "Agustina Bazterrica aparece en Alfaguara con 256 páginas incluidas en fantasía, narrativa contemporánea y ciencia ficción. Mapa de las lenguas e Hispánica enmarcan el volumen, fechado el 10 de abril de 2018.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo",
+        "fecha_publicacion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El formato disponible es Tapa blanda, con 256 páginas, manejable para lectura continuada y para anotaciones. Al figurar solo esa opción, la edición de Alfaguara se presenta como ejemplar físico único.",
+      "modulo": "lecturas_afines",
+      "texto": "Las indignas (Hispánica) y Diecinueve garras y un pájaro oscuro (Hispánica) comparten autora, Agustina Bazterrica, y colección Hispánica. Si sintieras bajo los pies las estructuras mayores (Mapa de las lenguas) (Hispánica), de Roberto Chuit Roganovich, comparte Mapa de las lenguas con otro autor.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788420477169",
+        "isbn-9791387846145",
+        "isbn-9791387846503"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7aa4645f6c2b0fcd",
+  "fuente_hash": "0fd6ff3d2e634367",
   "origen": "meta-web"
 }

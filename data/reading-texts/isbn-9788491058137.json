@@ -4,60 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ilíada (edición especial conmemorativa) (Ediciones Conmemorativas) presenta a Homero en Penguin Clásicos. Son 568 páginas en tapa dura, con fecha 2026-06-11. Quien busque esa edición conmemorativa concreta la reconoce por colección y encuadernación.",
+      "texto": "Homero y la Ilíada ocupan 568 páginas de Penguin Clásicos en Ediciones Conmemorativas, en tapa dura. La editorial la sitúa entre clásicos, historia y narrativa contemporánea. Frente a Pack Homero (contiene: La odisea | La Ilíada) (Ediciones Conmemorativas), este tomo trae solo la Ilíada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Edición especial conmemorativa y Ediciones Conmemorativas aparecen en el título de Ilíada, de Homero. Penguin Clásicos la fecha el 2026-06-11 y le asigna 568 páginas en tapa dura. Esos tres datos la separan de un pack o de una edición portátil.",
-      "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
+        "editorial",
+        "edicion",
+        "sinopsis_editorial",
         "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura con 568 páginas es el ejemplar de Penguin Clásicos para Ilíada, fechado el 2026-06-11. También constan tapa blanda, Kindle y audiolibro. Homero y Ediciones Conmemorativas identifican la edición especial conmemorativa frente a esas alternativas.",
-      "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Pack Homero (contiene: La odisea | La Ilíada) (Ediciones Conmemorativas) junta La odisea y La Ilíada de Homero en un mismo pack. Ilíada (edición especial conmemorativa) (Ediciones Conmemorativas) ofrece solo Ilíada, con 568 páginas en tapa dura. Comparten colección, pero cambia si se quiere un título o los dos reunidos.",
+      "texto": "Pack Homero (contiene: La odisea | La Ilíada) (Ediciones Conmemorativas) añade La odisea a esta Ilíada sola. ILÍADA Liberada (edición portátil) ofrece el mismo título de Homero en edición portátil.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788491058144",
+        "isbn-9791388154713",
         "isbn-9788427255982"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
-  "fuente_hash": "e29c70b80d6f1c76",
+  "fuente_hash": "14c9ed0a970be1e8",
   "origen": "meta-web"
 }
