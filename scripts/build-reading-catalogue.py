@@ -7721,7 +7721,7 @@ def main():
         print(f'ERROR: {exc}', file=sys.stderr)
         fallos = getattr(exc, 'fallos', None) or ({exc.libro: exc.regla or str(exc)} if getattr(exc, 'libro', None) else {})
         if fallos and os.environ.get(FALLOS_ENV):
-            Path(os.environ[FALLOS_ENV]).write_text(json.dumps(fallos, ensure_ascii=False), encoding='utf-8')
+            Path(os.environ[FALLOS_ENV]).write_text(json.dumps(fallos, ensure_ascii=False), encoding='utf-8', newline='\n')
         return 1
 
 
