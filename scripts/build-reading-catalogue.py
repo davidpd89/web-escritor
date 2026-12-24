@@ -6277,9 +6277,11 @@ def render_category(c, data, books, template, active_authors=()):
         return ('<section aria-labelledby="category-' + key + '"><h2 id="category-' + key + '">' + esc(title) + '</h2><p>' + esc(intro)
                 + '</p><ul class="catalogue-author-books">' + _book_items(items, None, anchor) + '</ul></section>') if items else ''
 
+    # Con «Incluir próximamente»: la cifra del enlace cuenta también lo que aún no ha salido (789, no 722).
+    whole = '&estado=todos'
     if parent:
         fragment = 'grande=' + c['tipo'] + '&tipo=' + c['slug']
-        children = [('<a href="/recomendaciones/#' + esc(fragment + '&gen=' + s) + '">' + esc(n) + '</a>', k) for s, n, k in c['subs'][:CATEGORY_CHILDREN]]
+        children = [('<a href="/recomendaciones/#' + esc(fragment + '&gen=' + s + whole) + '">' + esc(n) + '</a>', k) for s, n, k in c['subs'][:CATEGORY_CHILDREN]]
         children_title = 'Subgéneros'
         siblings = [g for g in parent['generos'] if g is not c and g['page']][:CATEGORY_RELATED]
         related = ([('<a href="' + parent['link'] + '">' + esc(parent['title']) + '</a>', len(parent['libros']))] if parent['page'] else []) + [
@@ -6306,7 +6308,7 @@ def render_category(c, data, books, template, active_authors=()):
     faq_html = ('<section aria-labelledby="category-faq"><h2 id="category-faq">Preguntas frecuentes</h2>' + ''.join('<h3>' + esc(q) + '</h3><p>' + esc(a) + '</p>' for q, a in faq) + '</section>') if faq else ''
     related_html = ('<section aria-labelledby="category-related"><h2 id="category-related">Categorías relacionadas</h2><ul class="directory-list">'
                     + ''.join('<li>' + a + ' (' + miles(k) + ')</li>' for a, k in related) + '</ul></section>') if related else ''
-    all_link = '/recomendaciones/#' + esc(fragment)
+    all_link = '/recomendaciones/#' + esc(fragment + whole)
     actions = ([('#category-recent', 'Novedades')] if shown_recent else []) + ([('#category-upcoming', 'Próximos lanzamientos')] if shown_upcoming else []) + [(all_link, 'Ver los ' + miles(count) + ' libros con filtros')]
     actions_html = '<nav class="genre-actions" aria-label="Explorar ' + esc(label) + '">' + ''.join('<a href="' + h + '">' + esc(t) + '</a>' for h, t in actions) + '</nav>'
     trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Categorías', CATEGORIES_BASE)]

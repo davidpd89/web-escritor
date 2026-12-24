@@ -225,7 +225,7 @@ for (const mobile of [false, true]) {
       let { browser, page } = await open(mobile, `/recomendaciones/#genero=${g}`);
       await ready(page); const a = await snap(page);
       console.log(`\n${tagv} Enlace antiguo #genero=${g}: ${a.count} (${a.path})`);
-      ok(a.count > 0 && a.checked === 'genero=' + g && a.path === '/recomendaciones/', `${g}: el enlace antiguo filtra en el catálogo`, `${a.path} ${a.count} [${a.checked}]`);
+      ok(num(a.count) > 0 && a.checked === 'genero=' + g && a.path === '/recomendaciones/', `${g}: el enlace antiguo filtra en el catálogo`, `${a.path} ${a.count} [${a.checked}]`);
       await reloadSame(page, `#genero=${g}`);
       ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
       await browser.close();
@@ -234,7 +234,7 @@ for (const mobile of [false, true]) {
       const total = Number(((await link.textContent()) || '').replace(/\D/g, ''));
       await tap(page, link); await page.waitForURL(u => u.pathname === '/recomendaciones/');
       await ready(page); const b = await snap(page);
-      ok(b.checked.includes('tipo=' + tipo) && b.count > 0 && b.count <= total, `${tipo}: su página lleva al catálogo con la categoría marcada`, `${b.path} ${b.count} de ${total} [${b.checked}]`);
+      ok(b.checked.includes('tipo=' + tipo) && total > 0 && num(b.count) === total, `${tipo}: su página lleva al catálogo con la categoría marcada y los libros que anuncia`, `${b.path} ${b.count} de ${total} [${b.checked}]`);
       ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
       await browser.close();
     }
