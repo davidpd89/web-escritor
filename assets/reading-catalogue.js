@@ -846,7 +846,13 @@ const readingOffers = (() => {
     for (const t of [g.main, ...g.siblings]) routeGroups.set(t, g);
   }
   const groupBoxes = s => { const g = routeGroups.get(s.value); return (g && s.dataset.facetFor === 'grande' ? [g.main, ...g.siblings] : [s.value]).map(v => groupBox(v, s.dataset.facetFor || 'grupo')).filter(Boolean); };
-  let cascade = null, cascadeFocus = '', cascadeOpen = false;
+  let cascade = null, cascadeFocus = '', cascadeOpen = false, shownRoute = '';
+  // El camino elegido cambia en el mismo toque; sus géneros, al acabar de contar los libros. Esperar a contar dejaba los
+  // botones de antes hasta un segundo, y quien volvía a tocar deshacía lo que acababa de elegir (24/12).
+  const previewCascade = v => {
+    const route = JSON.stringify(ROUTE_ORDER.map(k => v[k]));
+    if (route !== shownRoute) { shownRoute = route; if (ready) renderCascade(true); }
+  };
   const chooseRoute = (k, value) => {
     const box = routeBoxes(k).find(b => b.value === value); if (!box) return;
     clearFrom(k); box.checked = true; cascadeOpen = false; cascadeFocus = 'children';
@@ -858,7 +864,7 @@ const readingOffers = (() => {
     const box = routeBoxes('grande').find(b => b.value === main); if (!box) { dropRoute('grande'); return; }
     clearFrom('grande'); box.checked = true; cascadeOpen = false; cascadeFocus = 'chips'; currentPage = 1; pushNext = true; apply(); pushNext = false;
   };
-  function renderCascade() {
+  function renderCascade(counting = false) {
     if (!grandRow || !routeData) return;
     if (!cascade) {
       cascade = document.createElement('div'); cascade.className = 'catalogue-cascade'; cascade.dataset.catalogueCascade = '';
@@ -869,7 +875,9 @@ const readingOffers = (() => {
     const seq = grandes.length ? ['grande', ...(grandes.every(b => skipTipo(b.value)) ? [] : ['tipo']), 'gen', 'sub'] : ['tipo', 'gen', 'sub'];
     const deepest = seq.reduce((at, k, i) => checkedIn(k).length ? i : at, -1);
     const next = chosen.length ? seq[deepest + 1] : null;
+    const height = counting ? (cascade.hidden ? grandRow : cascade).offsetHeight : 0;
     grandRow.hidden = chosen.length > 0;
+    cascade.style.minHeight = height ? height + 'px' : '';
     const hadFocus = cascade.contains(document.activeElement);
     cascade.replaceChildren(); cascade.hidden = !chosen.length;
     if (!chosen.length) { if (hadFocus || cascadeFocus) grandRow.querySelector('input:not(:disabled)')?.focus({preventScroll: true}); cascadeFocus = ''; return; }
@@ -888,10 +896,10 @@ const readingOffers = (() => {
     cascade.append(path);
     // Hijos en orden alfabético (maqueta 4: «géneros alfabéticos en todos los niveles»), salvo los de orden fijo (edades).
     const kidsOf = k => routeBoxes(k).map(b => ({k, b, n: Number(b.closest('label')?.dataset.count) || 0})).filter(o => o.n > 0 && !o.b.checked);
-    const kids = next ? kidsOf(next).sort((a, b) => (orderRank(next, a.b.value) - orderRank(next, b.b.value)) || routeName(a.b).localeCompare(routeName(b.b), 'es')) : [];
+    const kids = next && !counting ? kidsOf(next).sort((a, b) => (orderRank(next, a.b.value) - orderRank(next, b.b.value)) || routeName(a.b).localeCompare(routeName(b.b), 'es')) : [];
     // Los otros tipos del grupo, detrás de los géneros y siempre a la vista (no cuentan para «Ver todos»).
     const onlyGrande = chosen.every(o => o.k === 'grande');
-    const siblings = onlyGrande && group && group.main === grandes[0].value ? kidsOf('grande').filter(o => group.siblings.includes(o.b.value)).sort((a, b) => group.siblings.indexOf(a.b.value) - group.siblings.indexOf(b.b.value)) : [];
+    const siblings = !counting && onlyGrande && group && group.main === grandes[0].value ? kidsOf('grande').filter(o => group.siblings.includes(o.b.value)).sort((a, b) => group.siblings.indexOf(a.b.value) - group.siblings.indexOf(b.b.value)) : [];
     if (kids.length || siblings.length) {
       const row = document.createElement('ul'), LIMIT = 12; row.className = 'catalogue-cascade__kids';
       row.setAttribute('aria-label', 'Dentro de ' + (siblings.length && group.name ? group.name : routeName(chosen[chosen.length - 1].b)));
@@ -917,19 +925,21 @@ const readingOffers = (() => {
     const chips = [...cascade.querySelectorAll('.catalogue-cascade__chip')];
     const target = cascadeFocus === 'more' ? cascade.querySelector('.catalogue-cascade__more') : cascadeFocus === 'children' ? cascade.querySelector('.catalogue-cascade__kid') || chips.pop() : (cascadeFocus === 'chips' || hadFocus) ? chips.pop() : null;
     if (target) target.focus({preventScroll: true});
-    cascadeFocus = '';
+    if (!counting) cascadeFocus = '';
   }
   // Al quitar «Infantil y juvenil ×» la fila de grupos aparece justo debajo del cursor (y al elegir uno, sus géneros): el
   // segundo toque de un doble clic, o el de quien repite porque la lista tarda, volvía a marcar una categoría (David,
-  // 24/12). Se ignora un toque en el mismo punto que el que acaba de cambiar la categoría, hasta 0,7 s después de pintar.
+  // 24/12). Se ignora un toque en el mismo punto que el que acaba de cambiar la categoría, hasta 0,7 s después de pintar,
+  // caiga donde caiga: al subir la lista, debajo puede quedar la etiqueta de una tarjeta, que también filtra.
   let routeTap = null, repeated = false;
   const onRoute = event => event.target.closest?.('.catalogue-cascade, .catalogue-show-only--grandes');
   root.addEventListener('pointerdown', event => {
-    repeated = Boolean(routeTap && onRoute(event) && event.timeStamp < routeTap.until && Math.hypot(event.clientX - routeTap.x, event.clientY - routeTap.y) < 24);
+    repeated = Boolean(routeTap && event.timeStamp < routeTap.until && Math.hypot(event.clientX - routeTap.x, event.clientY - routeTap.y) < 24);
   }, {capture: true, passive: true});
   root.addEventListener('click', event => {
-    if (!event.detail || !onRoute(event)) return;
+    if (!event.detail) return;
     if (repeated) { event.preventDefault(); event.stopPropagation(); return; }
+    if (!onRoute(event)) return;
     const tap = routeTap = {x: event.clientX, y: event.clientY, until: Infinity};
     requestAnimationFrame(() => setTimeout(() => { tap.until = performance.now() + 700; }, 0));
   }, true);
@@ -1273,7 +1283,7 @@ const readingOffers = (() => {
   let facetJob = 0, restoredHash = null, lastPath = location.pathname;
   function apply(save = true) {
     const v = values();
-    syncShowOnly();
+    syncShowOnly(); previewCascade(v);
     const nullable = (x, y, desc = false) => x == null ? (y == null ? 0 : 1) : y == null ? -1 : desc ? y - x : x - y;
     const authorDate = card => { const m = memoFor(card), now = today(), key = (v.estado === 'proximos' ? 'p' : 'r') + now; if (m.adKey !== key) { const d = cardDates(card), pick = v.estado === 'proximos' ? d.find(x => x > now) : d.filter(x => x <= now).pop(); m.adKey = key; m.ad = pick ? Date.parse(pick) : null; } return m.ad; };
     const dateOf = card => { if (card.dataset.dates !== undefined) return authorDate(card); const m = memoFor(card); if (m.date === undefined) m.date = card.dataset.published || card.dataset.publishedMonth || card.dataset.year ? Date.parse(card.dataset.published || (card.dataset.publishedMonth ? card.dataset.publishedMonth + '-01' : card.dataset.year + '-01-01')) : null; return m.date; };
