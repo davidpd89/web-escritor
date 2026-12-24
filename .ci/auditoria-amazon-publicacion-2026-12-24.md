@@ -19,6 +19,11 @@
 - Test nuevo + tests rápidos de la norma: 58 passed.
 - `puerta_previa.py`: pasó de 10 min en local, cortada; la cubre Actions.
 
+## Publicación real (intentada, no completada)
+- Lancé `publish()` desde el worktree con el registro real (mismos junctions que el lanzador y sin esperar CI).
+  A los 20 min el límite de la sesión cortó el proceso, con solo 2 portadas escritas y sin PR (lo más probable es que
+  esperase el candado del catálogo, que permite una sola carga por equipo). No lo relancé. Árbol temporal y enlaces borrados.
+
 ## Pendiente
 - La tarea coge el arreglo en su siguiente arranque desde origin/main y publica a las 18 h. Cuando fusione esa PR de
   auditoría, medir los campos en data/ de main y borrar la fila.
