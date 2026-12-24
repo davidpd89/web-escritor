@@ -520,6 +520,11 @@ const readingOffers = (() => {
   // Categorías de Amazon (David, 22/12): «Tipo de libro» > «Género» > «Subgénero», dependientes entre sí, y la fila de
   // grupos grandes. Las casillas se crean aquí a partir del JSON de la página (1.500 subgéneros en HTML doblaban su
   // peso); las rutas son índices «tipo|género|sub,sub|grande,grande» y cada tarjeta lleva los números de las suyas.
+  // Arranque en tres trozos (TBT, 24/12): crear las 1.500 casillas, la primera maquetación (fitGrandRow) y el resto iban
+  // en una sola tarea de 0,6-1 s en móvil con CPU x4. Ceder el hilo aquí, antes de `boxes` y antes de los oyentes de la
+  // fila de grupos lo baja a ~0,2 s sin cambiar lo que se pinta (.ci/tbt-catalogo-2026-12-24.md).
+  const ceder = () => new Promise(resolve => setTimeout(resolve, 0));
+  await ceder();
   const ROUTE_KEYS = catalogueRules.ROUTE_KEYS;
   const routeData = (() => { try { const el = form?.querySelector('script[data-catalogue-routes]'); const d = el ? JSON.parse(el.textContent) : null; return d && d.names && Array.isArray(d.routes) ? d : null; } catch { return null; } })();
   const routeTable = catalogueRules.routeTable(routeData);
@@ -562,6 +567,7 @@ const readingOffers = (() => {
     }
     list.append(frag);
   }
+  await ceder();
   const boxes = form ? [...form.querySelectorAll('input[data-facet]')] : [];
   // Las casillas no cambian tras crearse: por faceta y con su <label>, para no recorrer las 1.500 en cada pintura.
   const boxesByFacet = new Map();
@@ -913,6 +919,7 @@ const readingOffers = (() => {
     cascadeFocus = '';
   }
   // La fila de grupos es la raíz de la cascada: elegir uno deja solo ese (ya no se suman).
+  await ceder();
   showOnly.forEach(s => s.addEventListener('change', () => {
     if ((s.dataset.facetFor || 'grupo') === 'grande') { if (s.checked) chooseRoute('grande', s.value); else dropRoute('grande'); return; }
     const b = chipBox(s); if (!b) return; b.checked = s.checked; b.dispatchEvent(new Event('change', {bubbles: true}));
@@ -1641,6 +1648,9 @@ const readingOffers = (() => {
   const refresh = () => { pruneOffers(); renderNovelty(); renderMarket(); if (ready) apply(false); };
   readingOffers.onChange(() => { renderMarket(); if (ready) { apply(false); markReady(); } });
   window.addEventListener('pageshow', refresh); document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); }); setInterval(() => { if (!document.hidden) refresh(); }, 60000);
+  // Con el arranque en trozos (ceder) la carga de la página y el estado de ofertas pueden haber llegado antes que estos
+  // oyentes: se aplican ahora, como cuando todo el arranque iba en una sola tarea.
+  if (document.readyState === 'complete') refresh(); else if (!readingOffers.pending) renderMarket();
   if (root.dataset.catalogueMarket !== 'off') fetch('/assets/reading-market.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); renderMarket(); if (ready) restore(); } }).catch(() => {   }); refresh();
   if (document.fonts) document.fonts.load('1em "CatalogueNovelty"').then(faces => { root.classList.add(faces.length ? 'catalogue-fonts-ready' : 'catalogue-fonts-failed'); }).catch(() => root.classList.add('catalogue-fonts-failed'));
   else root.classList.add('catalogue-fonts-failed');
