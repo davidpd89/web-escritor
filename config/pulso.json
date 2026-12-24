@@ -182,6 +182,21 @@
    "max_dias": 9
   },
   {
+   "nombre": "carga publicada",
+   "_motivo": "22-24/12: tres días de cargas que guardaron datos sin llegar a main y un run «success» aplazado sin aviso.",
+   "carga_publicada": "reading-catalogue-sync.yml",
+   "max_horas": 30,
+   "cada_h": 6,
+   "aviso_david_h": 48
+  },
+  {
+   "nombre": "hueco novedades",
+   "_motivo": "24/12: para el 31/12 Amazon tenía 28 novedades españolas y la web 3.",
+   "hueco_novedades": true,
+   "dias": 14,
+   "minimo": 5
+  },
+  {
    "nombre": "autores pendientes",
    "workflow": "reading-authors-sync.yml",
    "max_horas": 30

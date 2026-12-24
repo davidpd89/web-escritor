@@ -539,7 +539,8 @@ class Comprobar(unittest.TestCase):
         for c in config['comprobaciones']:
             self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'racha_main',
                                                 'pr_atascada', 'pr_dirty', 'cupo_workers', 'bugs_web', 'slo_ci', 'disco',
-                                                'frescura', 'relanzar_despliegue')), 1, c)
+                                                'frescura', 'relanzar_despliegue', 'carga_publicada',
+                                                'hueco_novedades')), 1, c)
             if 'patron' in c:
                 self.assertIn(c['patron'], pulso.PATRONES, c)
                 self.assertIn(c.get('pausa', 'run-desactivado'), pulso.PAUSAS, c)
