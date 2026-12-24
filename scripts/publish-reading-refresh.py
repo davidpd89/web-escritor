@@ -15,6 +15,7 @@ if spec is None or spec.loader is None:
     raise ImportError('no se puede cargar scripts/publish-radar-refresh.py')
 publication = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(publication)
+proceso = publication.proceso
 
 EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/reading-catalogue.json', 'data/reading-classification-gpt.json', 'data/reading-classification-verdicts.json', 'data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-publishers.json', 'data/reading-intake-state.json', 'data/reading-covers-store.json', 'data/reading-author-links.json', 'data/reading-amazon-audit.json', 'data/reading-pinterest-state.json', 'data/reading-quarantine.json', 'data/reading-works.json',
          # reparar_en_origen.REGISTRO: la carga lo escribe al apartar un libro por una regla sin reparador (#2263).
@@ -88,7 +89,8 @@ def clean_main_tree(root, tree):
     """
     def git(*args, cwd=root):
         subprocess.run(['git', *args], cwd=cwd, check=True)  # skipcq: BAN-B607 - git del PATH del runner
-    git('fetch', '-q', 'origin', 'main')
+    # Con plazo: el 24/12 un fetch se quedó parado y la publicación de los textos esperó 77 min sin decir nada.
+    proceso.red(['git', 'fetch', '-q', 'origin', 'main'], cwd=root, check=True)
     if not is_worktree_root(tree):
         set_aside_lost_tree(tree)
         # -f: un worktree borrado a mano sigue registrado y git se niega a recrearlo en la misma ruta.
