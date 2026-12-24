@@ -64,6 +64,7 @@ EDGE = os.environ.get('RESENAS_EDGE_EXE', r'C:\Program Files (x86)\Microsoft\Edg
 PUERTOS_PROHIBIDOS = {9240, 9261}   # libros y fichas: el escaneo y la transformación nunca los tocan
 RRSS_TOOLS = Path(os.environ.get('RRSS_TOOLS', r'C:\GIT\RRSS_DavidPorto\tools'))
 FALLO_GPT = 'gpt-consulta salió con'
+CAIDAS_MAX = 2                      # veces que se reabre el Edge del escaneo en una pasada
 MAX_INTENTOS = 3                    # fallos de escaneo o de transformación antes de aparcar el libro
 BOT = {'GIT_AUTHOR_NAME': 'github-actions[bot]', 'GIT_COMMITTER_NAME': 'github-actions[bot]',
        'GIT_AUTHOR_EMAIL': '41898282+github-actions[bot]@users.noreply.github.com',
@@ -216,9 +217,13 @@ def edge_propio(cfg):
     try:
         navegador = pw.chromium.connect_over_cdp(f'http://127.0.0.1:{puerto}', timeout=30000)
         contexto = navegador.contexts[0]
-        pagina = contexto.pages[0] if contexto.pages else contexto.new_page()
-        for extra in contexto.pages[1:]:   # una sola pestaña
-            extra.close()
+        pagina = contexto.new_page()       # nueva: la que hubiera puede estar caída por falta de memoria
+        for extra in contexto.pages:       # una sola pestaña
+            if extra is not pagina:
+                try:
+                    extra.close()
+                except Exception as exc:  # noqa: BLE001 - una pestaña caída puede no responder al cierre
+                    print(f'  pestaña vieja sin cerrar: {type(exc).__name__}', flush=True)
         aligerar(contexto, pagina)
         yield pagina
     finally:
@@ -377,6 +382,14 @@ def segundos_retry_after(valor, defecto=60):
         return max(0, int((cuando - dt.datetime.now(cuando.tzinfo)).total_seconds()))
     except (TypeError, ValueError):
         return defecto
+
+
+class PaginaCaida(RuntimeError):
+    """La pestaña o el Edge han muerto (falta de memoria): con ellos ya no se lee nada, ni de este libro ni de otro."""
+
+
+def caida(exc):
+    return any(m in str(exc) for m in ('Page crashed', 'Target crashed', 'has been closed', 'Target closed'))
 
 
 def visitar(pagina, url, cfg):
@@ -574,6 +587,8 @@ def escanear_libro(pagina, item, cfg, estado):
         except NoPermitido as exc:
             print(f'  {nombre}: robots.txt no permite {exc}', flush=True)
         except Exception as exc:  # noqa: BLE001 - una fuente que falla no para las demás
+            if caida(exc):
+                raise PaginaCaida(str(exc)[:160]) from exc
             print(f'  {nombre} falló: {type(exc).__name__}: {str(exc)[:160]}', flush=True)
     return opiniones, False
 
@@ -594,18 +609,42 @@ def escanear(cfg, cola, n, base, estado):
     avisos = estado.setdefault('_avisos', {})
     avisos.pop('amazon_pide_sesion', None)   # ya no se visita /product-reviews/ ni se pide sesión
     try:
+        for vuelta in range(CAIDAS_MAX + 1):
+            try:
+                hechos += _escanear_tanda(cfg, todos, base, estado, avisos)
+                break
+            except PaginaCaida as exc:
+                print(f'  pestaña caída ({exc}); se abre otro Edge', flush=True)
+                if vuelta == CAIDAS_MAX:
+                    raise
+    finally:
+        (avisos.get('portales_bloqueados') or {}).pop('_pasada', None)
+    return hechos
+
+
+def _escanear_tanda(cfg, todos, base, estado, avisos):
+    """Lee los libros de `todos` y los va sacando de la lista; si la pestaña cae, el libro a medias se queda en ella."""
+    hechos = []
+    if todos:
         with edge_propio(cfg) as pagina:
-            for i, item in enumerate(todos):
-                if i:
+            primero = True
+            while todos:
+                item = todos[0]
+                if not primero:
                     pausa(cfg['escaneo']['pausa_libro_s'])
+                primero = False
                 print('escaneo', item['id'], piloto.titulo_corto(item['libro'].get('titulo')), flush=True)
                 inicio = time.monotonic()
                 try:
                     opiniones, captcha = escanear_libro(pagina, item, cfg, estado)
+                except PaginaCaida:
+                    raise
                 except Exception as exc:  # noqa: BLE001 - un libro que falla no para la cola
+                    todos.pop(0)
                     marcar(estado, item['id'], 'escaneo', 'error', motivo=f'{type(exc).__name__}: {str(exc)[:200]}')
                     print('  fallo:', type(exc).__name__, str(exc)[:200], flush=True)
                     continue
+                todos.pop(0)
                 if captcha:
                     marcar(estado, item['id'], 'escaneo', 'error', motivo='captcha de Amazon')
                     avisos['captcha'] = hoy()
@@ -620,8 +659,6 @@ def escanear(cfg, cola, n, base, estado):
                 print(f'  total {len(opiniones)} opiniones {cuenta} ({time.monotonic() - inicio:.0f} s)', flush=True)
                 hechos.append(item['id'])
                 escribir(base / 'estado.json', estado)
-    finally:
-        (avisos.get('portales_bloqueados') or {}).pop('_pasada', None)
     return hechos
 
 

@@ -324,6 +324,50 @@ class ChatGPTCaido(unittest.TestCase):
         self.assertEqual(self.pasada({}, [])[2], [])
 
 
+class PestanaCaida(unittest.TestCase):
+    """24/12: la pestaña murió por memoria y los libros siguientes quedaron «sin opiniones» sin haberlos leído."""
+
+    def pasada(self, resultados):
+        abiertos, estado = [], {}
+
+        @contextlib.contextmanager
+        def edge(_cfg):
+            abiertos.append(1)
+            yield object()
+
+        def libro(_pagina, item, _cfg, _estado):
+            r = resultados.pop(0)
+            if isinstance(r, Exception):
+                raise r
+            return r, False
+        cola = [{'id': i, 'libro': LIBRO} for i in 'ab']
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(rl, 'edge_propio', edge), \
+                mock.patch.object(rl, 'escanear_libro', libro), mock.patch.object(rl, 'pausa', lambda _r: None):
+            (Path(tmp) / 'opiniones').mkdir()
+            try:
+                hechos = rl.escanear(CFG, cola, 5, Path(tmp), estado)
+            except rl.PaginaCaida:
+                hechos = 'parada'
+        return hechos, len(abiertos), estado
+
+    def test_reabre_y_repite_el_libro_a_medias(self):
+        bien = [{'texto': 'x', 'fuente': 'goodreads'}] * 5
+        hechos, abiertos, estado = self.pasada([rl.PaginaCaida('Page crashed'), bien, bien])
+        self.assertEqual((hechos, abiertos), (['a', 'b'], 2))
+        self.assertEqual(estado['a']['escaneo']['estado'], 'ok')
+
+    def test_si_sigue_cayendo_para_sin_marcar_libros(self):
+        hechos, abiertos, estado = self.pasada([rl.PaginaCaida('Page crashed')] * 5)
+        self.assertEqual((hechos, abiertos), ('parada', 3))
+        self.assertNotIn('a', estado)
+
+    def test_una_fuente_caida_no_es_un_libro_sin_opiniones(self):
+        with mock.patch.object(rl, 'escanear_goodreads', side_effect=RuntimeError('Page.goto: Page crashed')), \
+                mock.patch.object(rl, 'escanear_amazon', side_effect=RuntimeError('Page.goto: Page crashed')):
+            with self.assertRaises(rl.PaginaCaida):
+                rl.escanear_libro(object(), {'id': LIBRO['id'], 'libro': LIBRO, 'asin': 'B000000000'}, CFG, {})
+
+
 class Ficha(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
