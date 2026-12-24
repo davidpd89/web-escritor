@@ -37,7 +37,10 @@ for book in catalogue['libros']:
     parser = Anchors()
     parser.feed(path.read_text(encoding='utf-8'))
     hrefs = {a.get('href') for a in parser.anchors}
+    solo_terceros = (book.get('formatos_solo_terceros') or {}).get('formatos') or ()
     for option in options:
+        if option.get('formato') in solo_terceros:  # la web no enlaza a lo que solo venden terceros (#2822)
+            continue
         # Igual que purchase_formats: un formato hermano sin precio de la API se busca en Amazon, no se enlaza.
         if not option.get('precio_centimos') and option.get('formato') != book.get('formato_edicion'):
             continue

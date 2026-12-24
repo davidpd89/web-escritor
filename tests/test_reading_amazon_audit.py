@@ -255,6 +255,19 @@ class AmazonAuditTests(unittest.TestCase):
             self.assertEqual((public['faltan'], public['portada']), ([], 'amazon'))
             self.assertEqual(public['mostrados'], ['tapa-blanda', 'ebook', 'audiolibro'])
 
+    def test_una_sinopsis_de_otra_obra_no_se_publica(self):
+        """24/12: Amazon llevaba en la ficha de un manga la sinopsis de otro; main quedó en rojo y la carga no arrancó."""
+        from unittest import mock
+        import reparar_en_origen
+        with tempfile.TemporaryDirectory() as tmp:
+            tree = Path(tmp)
+            (tree / 'data').mkdir()
+            (tree / 'data/reading-catalogue.json').write_text(json.dumps({'libros': [dict(BOOK)]}), encoding='utf-8')
+            with mock.patch.object(reparar_en_origen, 'reparar_de_lote', return_value={'sinopsis_repetida': 1}) as lote:
+                stats = audit.apply_records(tree, {}, 'davidporto-21')
+        self.assertEqual([b['id'] for b in lote.call_args.args[0]], ['lib-1'])  # el catálogo entero, no solo lo nuevo
+        self.assertEqual(stats['repaired'], {'sinopsis_repetida': 1})
+
     def test_listing_timestamps_reach_the_book_as_plain_days(self):
         with tempfile.TemporaryDirectory() as tmp:
             tree = Path(tmp)
