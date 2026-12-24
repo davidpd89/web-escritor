@@ -17,6 +17,7 @@ import re
 import shutil
 import sys
 import tempfile
+import time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urlencode
@@ -671,12 +672,16 @@ def sinopsis_de_respaldo(catalogue, state, config, day, stats, parar=lambda: Fal
             catalogue, consulta_ttl(), state.setdefault('sinopsis_ttl', {}), day,
             int(config.get('max_ttl_synopsis', 1000)), extraer=ttl_sinopsis, reintento_dias=7, parar=parar)
     # Respaldo para las fichas que siguen sin sinopsis: Google Books por ISBN exacto y en español (P1-11).
-    # Sin clave (tests, ensayos locales) no sale a la red.
+    # Sin clave (tests, ensayos locales) no sale a la red. Sin tope propio de libros (24/12: con 120 por carga y
+    # ~99 % de acierto, 22.000 fichas sin sinopsis tardaban meses): el freno es la cuota de Google (403/429 la
+    # detiene) y un plazo de 15 min para que una API lenta no alargue la carga.
     google_key = os.getenv('GOOGLE_BOOKS_API_KEY', '').strip()
+    limite_google = time.monotonic() + int(config.get('google_synopsis_seconds', 900))
     stats['synopses_google'] = sinopsis_google_books.rellenar(
         catalogue, sinopsis_google_books.consulta_google(google_key), state.setdefault('sinopsis_google', {}),
-        day, int(config.get('max_google_synopsis', 120)),
-        fallos=state.setdefault('sinopsis_fallos_google', {}), parar=parar) if google_key and red else 0
+        day, int(config.get('max_google_synopsis', 1000)),
+        fallos=state.setdefault('sinopsis_fallos_google', {}),
+        parar=lambda: parar() or time.monotonic() > limite_google) if google_key and red else 0
     # También se anota el acierto: si un contrato devuelve el libro a su versión sin sinopsis, no se vuelve a pedir
     # y a apartar cada noche (arrastraría sus precios); se reintenta a la semana.
     for isbn, book in vacias.items():
