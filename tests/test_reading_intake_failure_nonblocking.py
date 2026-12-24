@@ -74,8 +74,18 @@ class IntakeFailure(unittest.TestCase):
         return calls, error
 
     def test_sinopsis_runs_in_the_amazon_load_and_its_failure_stays_alone(self):
-        def ok(config, publish):
+        # 24/12 (run 51485895680): con altas esperando, las sinopsis no van antes de publicarlas (van en Autores
+        # pendientes); una carga sin libros que publicar sí las busca.
+        def con_altas(config, publish):
             return {'new_books': ['isbn-9788400000001'], 'updated_books': [], 'stats': {'accepted': 1}}
+        with patch.object(refresh.git_estado, 'foto'):
+            calls, error = self.run_refresh(con_altas)
+            self.assertIsNone(error)
+            calls.sinopsis.assert_not_called()
+            calls.assemble.assert_called_once()
+
+        def ok(config, publish):
+            return {'new_books': [], 'updated_books': ['isbn-9788400000001'], 'stats': {'accepted': 0}}
         with patch.object(refresh.git_estado, 'foto'):
             calls, error = self.run_refresh(ok)
             self.assertIsNone(error)
