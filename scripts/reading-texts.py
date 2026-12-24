@@ -774,8 +774,24 @@ def pending(data, out=OUT, state=None, only=None):
                 pass
 
 
+RECIENTE_DIAS = 30
+
+
+def urgencia(b, hoy=None):
+    """(grupo, cercanía) para ordenar de mayor a menor: 1 = por salir o salido en los últimos RECIENTE_DIAS (antes cuanto
+    más cerca de hoy), 0 = anterior (antes lo más nuevo). 24/12 (David): «siempre presente y futuro lo más importante y
+    luego ya pasado»; el orden por evidencia metía libros de hace años por delante de los de esta semana."""
+    hoy = hoy or datetime.now(ZoneInfo('Europe/Madrid')).date()
+    try:
+        dias = (datetime.strptime((b.get('fecha_publicacion') or '')[:10], '%Y-%m-%d').date() - hoy).days
+    except ValueError:
+        return 0, -10 ** 6
+    return (1, -abs(dias)) if dias >= -RECIENTE_DIAS else (0, dias)
+
+
 def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, complete):
     dirty = False
+    hoy = datetime.now(ZoneInfo('Europe/Madrid')).date()
     beat = time.monotonic()
     # Cada payload busca afines entre todo el catálogo: sin el índice, categories() recorre todas las relaciones
     # por libro y afín, y el coste crece con el cubo del catálogo (con 1.800 libros, horas).
@@ -828,11 +844,12 @@ def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, c
         if stale:  # el motivo llega al prompt como «corregir»
             base = entry if entry.get('hash') == h else {'hash': h, 'intentos': 0}
             state[b['id']] = {**base, 'errores': list(dict.fromkeys([*base.get('errores', []), *stale]))}
-        rows.append((bool(catalogue.amazon_destination(b)), modules, b.get('fecha_publicacion') or '', b))
+        grupo, cercania = urgencia(b, hoy)
+        rows.append((grupo, bool(catalogue.amazon_destination(b)), cercania, modules, b))
     if dirty or lock is not None:  # si dos escriben a la vez, gana uno y el otro recalcula lo suyo
         write_pending_cache(out, key, books_cache, saved_cache, complete)
-    # Primero lo que se puede comprar, con más evidencia aprovechable y más reciente.
-    return [r[-1] for r in sorted(rows, key=lambda r: r[:3], reverse=True)]
+    # Primero lo próximo y lo recién salido; dentro, lo que se puede comprar, lo más cercano y con más evidencia.
+    return [r[-1] for r in sorted(rows, key=lambda r: r[:4], reverse=True)]
 
 
 # 18/12: la regla genérica «varía cómo empiezan los bloques» no bastaba: en las fichas del día «la edición en» abría
@@ -1492,7 +1509,10 @@ def consult_batch(payloads, state, args):
         print(f'Lote {ids[0]}…: {type(exc).__name__}: {str(exc)[:300]}; espera {wait // 60:.0f} min', flush=True)
         if type(exc).__name__ in LOGIN_ERRORS:
             avisar_sin_sesion(args)
-        esperar(args, wait)
+        if getattr(args, 'salir_sin_cupo', False):  # el carril único cambia de IA en vez de dormir con esta
+            args.espera_s = wait
+        else:
+            esperar(args, wait)
         # Sin sesión o sin cupo, ningún lote podía salir: no es culpa de estos libros y no cuenta para apartarlos
         # (09/12: un chat web sin cupo apartó lote tras lote toda la noche).
         return SIN_SESION if type(exc).__name__ in LOGIN_ERRORS | {'SinCupo', 'ChatGPTUnusualActivity'} else None
@@ -1552,6 +1572,30 @@ def autor_si_vacio(args, out):
     if done is not None:
         args.ocioso = 0
     return done
+
+
+SALIDA_SIN_CUPO = 76   # sin sesión o sin cupo: el carril único pasa a la siguiente IA
+SALIDA_SIN_FRUTO = 77  # la IA contesta, pero no se guarda nada (o falla lote tras lote)
+SIN_FRUTO_LOTES = 4
+_INTERCALADAS = {'n': 0}
+
+
+def ficha_intercalada(args, out, datos=None):
+    """Una ficha de autor o de editorial (por turnos) entre lotes de libros, con el mismo chat. True/False según se
+    guardó; None si no había ninguna pendiente o falló: los libros siguen. `datos` es el catálogo ya cargado: así no
+    se abre una segunda copia (~500 MB) por cada ficha."""
+    _INTERCALADAS['n'] += 1
+    nombre, script = (('autor', 'reading-author-texts') if _INTERCALADAS['n'] % 2 else
+                      ('editorial', 'reading-publisher-texts'))
+    try:
+        if script not in _AUTORES:
+            _AUTORES[script] = load_module(script.replace('-', '_') + '_carril', f'scripts/{script}.py')
+        base = Path(out).resolve().parent.parent / script
+        return _AUTORES[script].una_ficha(args.send, getattr(args, 'port', None), getattr(args, 'wait_min', 25),
+                                          base / 'out', base / 'state.json', datos=datos)
+    except Exception as exc:  # noqa: BLE001 - una ficha intercalada no tumba el carril de libros
+        print(f'Ficha de {nombre} sin hacer: {type(exc).__name__}: {str(exc)[:200]}', flush=True)
+        return None
 
 
 def esperar(args, segundos, dormir=None):
@@ -1635,14 +1679,18 @@ def next_batch(books, parked, size, out=None, agrupar_autor=False, dueno=None):
     lote y los demás no lo toman mientras tanto."""
     fresh = [b for b in books if b['id'] not in parked]
     pool = fresh or books
+    # Agrupar por autor no adelanta sus libros antiguos a los próximos de otros.
+    hoy = datetime.now(ZoneInfo('Europe/Madrid')).date()
+    actual = {b['id']: urgencia(b, hoy)[0] for b in pool}
     if agrupar_autor:
-        pool = agrupar_por_autor(pool)
+        pool = [b for g in (1, 0) for b in agrupar_por_autor([b for b in pool if actual[b['id']] == g])]
     if out is None:
         return pool[:size]
     ocupados = reservados_por_otros(out)
     propias, de_otros = afinidades(out, dueno)
     if propias:
-        pool = sorted(pool, key=lambda b: clave_reserva(b) not in propias)  # estable: conserva el orden de cada grupo
+        # estable: conserva el orden de cada grupo
+        pool = sorted(pool, key=lambda b: (-actual[b['id']], clave_reserva(b) not in propias))
     ajenos = ({c for c in ocupados.values() if c} | {clave_reserva(b) for b in books if b['id'] in ocupados}
               | de_otros)
     elegidos = []
@@ -2248,6 +2296,9 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
         last, since_publish = leer_publicacion(pub_path)
     pub_saved = (last, since_publish)
     streak, parked = {}, set()
+    salir = getattr(args, 'salir_sin_cupo', False)
+    cada = getattr(args, 'intercalar', 0) or 0
+    lotes = guardados = fallidos = 0
     out = getattr(args, 'out', None) or OUT
     WORN['dir'], WORN['at'] = out, 0.0
     args.send = None
@@ -2321,15 +2372,28 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
                 marcar_afinidad(out, books, dueno)  # antes de liberar: el autor no queda libre ni un instante
                 liberar(out, reserved_ids)
             if rows is SIN_SESION:
+                if salir:
+                    print(f'Sin cupo o sin sesión: cambio de IA (vuelve en {getattr(args, "espera_s", 0) // 60:.0f} min)', flush=True)
+                    return SALIDA_SIN_CUPO
                 continue
             if rows is None:
                 streak = note_failure([b['id'] for b in books], streak, parked)
+                fallidos += 1
+                if salir and fallidos >= SIN_FRUTO_LOTES - 1:
+                    print(f'{fallidos} lotes seguidos fallidos: cambio de IA', flush=True)
+                    return SALIDA_SIN_FRUTO
                 continue
             streak, args.ocioso = {}, 0
             write_json(state_path, state)
             done += len(books)
             since_publish += saved
             print(f'Lote de {len(books)}: {saved} guardados, {rejected} rechazados', flush=True)
+            lotes, guardados, fallidos = lotes + 1, guardados + saved, 0
+            if salir and lotes >= SIN_FRUTO_LOTES and not guardados:
+                print(f'{lotes} lotes sin guardar nada: cambio de IA', flush=True)
+                return SALIDA_SIN_FRUTO
+            if cada and lotes % cada == 0:
+                ficha_intercalada(args, out, data)
         elif cola:  # todo lo pendiente lo tienen reservado otros bucles: se espera a que acaben o caduque la reserva
             esperar(args, 60)
         elif not args.refresh_data:
@@ -2380,6 +2444,11 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     ru.add_argument('--refresh-data', action='store_true', help='releer el catálogo de origin/main tras cada lote')
     ru.add_argument('--autores-si-vacio', action='store_true',
                     help='sin libros pendientes, escribir fichas de autor con el mismo proveedor en vez de esperar')
+    ru.add_argument('--salir-sin-cupo', action='store_true',
+                    help=f'terminar ({SALIDA_SIN_CUPO}/{SALIDA_SIN_FRUTO}) en vez de esperar cuando la IA se queda sin cupo, '
+                         'sin sesión o no saca nada: textos_carril_unico.py pasa a la siguiente')
+    ru.add_argument('--intercalar', type=int, default=0,
+                    help='una ficha de autor o editorial, por turnos, cada N lotes de libros (0 = nunca)')
     ru.add_argument('--proveedor', choices=['chatgpt', 'gemini', 'gemini-web', 'copilot-web', 'groq', 'meta', 'enrutador'], default='chatgpt',
                     help='chatgpt = chat web por Edge (--port); gemini/groq = API (scripts/llm_api.py); '
                     'meta = chat web por Edge (--meta-port, scripts/meta_web.py); '
@@ -2460,7 +2529,7 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
         for i, o in different.items():
             print(i, '| nuestro:', ', '.join(o['genero_nuestro']) or '-', o['publico_nuestro'], '| GPT:', o['genero_gpt'], o['publico_gpt'], '|', o['motivo'])
     elif args.cmd == 'run':
-        loop(args)
+        return loop(args) or 0
     elif args.cmd == 'publish':
         # La autorreparación vigila esta publicación como un workflow más (scripts/estado_local.py).
         sys.path.insert(0, str(ROOT / 'scripts'))

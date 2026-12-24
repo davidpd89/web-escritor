@@ -52,9 +52,12 @@ read_json, write_json, fold, clean_text = au.read_json, au.write_json, au.fold, 
 
 # ---------------------------------------------------------------- qué sellos y con qué datos
 
-def context(root=ROOT):
-    data = rt.catalogue_store.load(root / 'data/reading-catalogue.json')  # JSON único o troceado
-    catalogue.index_categories(data)
+def context(root=ROOT, data=None):
+    if data is None:
+        data = rt.catalogue_store.load(root / 'data/reading-catalogue.json')  # JSON único o troceado
+        catalogue.index_categories(data)
+    else:
+        data = dict(data)  # el catálogo es del carril de libros: el mercado se añade a una copia superficial
     books = [b for b in data['libros'] if b['estado'] == 'publicado']
     publishers = read_json(root / 'data/reading-publishers.json')['editoriales']
     data['mercado_amazon'] = amazon_market(root)
@@ -246,17 +249,46 @@ def converse(p, port, wait_min, send=None):
     return au.converse_with(p, port, wait_min, send, validate, build_prompt(p), 'fichas-editorial', weak_parts)
 
 
-def save(p, text, errors, state, out=OUT):
+def save(p, text, errors, state, out=OUT, origen=None):
     entry = state.get(p['slug'], {})
     h = source_hash(p)
     base = entry if entry.get('hash') == h else {'hash': h, 'intentos': 0}
     if text is not None and not errors:
-        write_json(out / (p['slug'] + '.json'), {**text, 'fuente_hash': h, 'version': VERSION, 'origen': 'chatgpt-web-' + au.gpt_modo('fichas-editorial'),
+        write_json(out / (p['slug'] + '.json'), {**text, 'fuente_hash': h, 'version': VERSION, 'origen': origen or 'chatgpt-web-' + au.gpt_modo('fichas-editorial'),
                                                   'fecha_revision': datetime.now(ZoneInfo('Europe/Madrid')).strftime('%Y-%m-%d')})
         state[p['slug']] = {'hash': h, 'intentos': 0}
         return True
     state[p['slug']] = {**base, 'intentos': base.get('intentos', 0) + 1, 'errores': errors[:8]}
     return False
+
+
+_PENDING = {'at': 0.0, 'rows': []}
+
+
+def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time, datos=None):
+    """Una ficha de editorial con el chat del carril de libros (gemela de la de autores): True/False según se guardó,
+    None si no queda ninguna."""
+    data, books, publishers = context(data=datos) if datos is not None else context()
+    if now() - _PENDING['at'] > au.PENDING_TTL_S or not _PENDING['rows']:
+        _PENDING.update(at=now(), rows=[p['slug'] for p in pending(data, books, publishers, read_json(state_path, {}), out)])
+    by_slug = {p['slug']: p for p in publishers}
+    while _PENDING['rows']:
+        slug = _PENDING['rows'].pop(0)
+        if slug not in by_slug or not au.reservar(slug, out):
+            continue
+        try:
+            p = payload(by_slug[slug], data, books)
+            origen = getattr(send, 'origen', None)
+            print(f'Editorial {slug} ({len(p["libros_en_la_web"])} obras) con {origen or "chatgpt-web"}', flush=True)
+            text, errors = converse(p, port, wait_min, send)
+            state = read_json(state_path, {})
+            ok = save(p, text, errors, state, out, origen)
+            write_json(state_path, state)
+            print('  editorial guardada' if ok else '  editorial rechazada: ' + '; '.join(errors), flush=True)
+            return ok
+        finally:
+            au.liberar(slug, out)
+    return None
 
 
 def loop(args):
