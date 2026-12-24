@@ -2,7 +2,8 @@
 
 1. Plegar filtros del catálogo con teclado: el botón «Plegar filtros» desaparece al plegar y el foco caía al body
    (Playwright, 2 intentos con la página quieta). El manejador debe pasar el foco al carril «Desplegar filtros».
-2. Etiqueta en el nombre (WCAG 2.5.3): un enlace o botón con aria-label debe contener su texto visible, para que quien
+2. Anillo de foco del título de la tarjeta: la contención de pintado lo recortaba (ver la clase).
+3. Etiqueta en el nombre (WCAG 2.5.3): un enlace o botón con aria-label debe contener su texto visible, para que quien
    usa control por voz pueda decir lo que ve. /prensa y /ai decían «Comprar en Amazon» con un nombre que no lo incluía.
 """
 import html
@@ -22,6 +23,22 @@ class FocoAlPlegarFiltros(unittest.TestCase):
         self.assertIn('fold(true)', m.group(1))
         self.assertIn('[data-catalogue-unfold=""]', m.group(1))
         self.assertIn('.focus()', m.group(1))
+
+
+class AnilloDelTituloDeTarjeta(unittest.TestCase):
+    """La tarjeta lleva content-visibility:auto (contención de pintado): todo lo que sobresale de su caja no se pinta.
+    El anillo de foco del título va en un ::after que cubre la tarjeta; con outline-offset positivo quedaba fuera y no se
+    veía con teclado (Playwright, 6 de 6 tarjetas, escritorio y móvil). Debe ir hacia dentro."""
+
+    def test_anillo_hacia_dentro(self):
+        css = (ROOT / 'assets/reading-catalogue.css').read_text(encoding='utf-8')
+        self.assertRegex(css, r'\.catalogue-card\{[^}]*content-visibility:auto')
+        m = re.search(r'\.catalogue-card\[data-card="libro"\] h3 a:focus-visible::after\{([^}]*)\}', css)
+        self.assertIsNotNone(m, 'falta el anillo de foco del título de la tarjeta')
+        self.assertIn('outline:2px solid', m.group(1))
+        off = re.search(r'outline-offset:\s*(-?[\d.]+)px', m.group(1))
+        self.assertIsNotNone(off)
+        self.assertLessEqual(float(off.group(1)) + 2, 0, 'el anillo sobresale de la tarjeta y la contención lo recorta')
 
 
 class EtiquetaEnElNombre(unittest.TestCase):
