@@ -55,31 +55,24 @@ jobs:
 
       # Después de materializar: lista el árbol publicado y, sin lo generado, lo construiría sin caché
       # (tests/test_navegador_tras_materializar.py).
-      - name: Global public-route and shell contract
-        run: python scripts/check-global-discoverability.py
-
-      - name: Staging/gated publication gate (real dist + fixture regression)
+      # En serie no cabían en el job (24/12: cancelado a los 25 min en «Local assets», sin llegar nunca al navegador): solo
+      # leen el árbol, así que van a la vez. La puerta de staging construye y revisa ella misma el dist real en un
+      # temporal; aquí se construía otra vez, dentro del árbol que los demás recorren.
+      - name: Contratos de lectura en paralelo
         run: |
-          python tests/test-staging-publication-gate.py
-          python scripts/build-public-dist.py --out .preview-dist-ci
-          python scripts/build-public-dist.py --out .preview-dist-ci --check-contents
-          rm -rf .preview-dist-ci
+          python scripts/ci/pasos_paralelo.py --jobs 4 \
+            'python scripts/check-global-discoverability.py' \
+            'python tests/test-staging-publication-gate.py' \
+            'python scripts/check-navigation-coverage.py' \
+            'python scripts/check-internal-graph.py' \
+            'python scripts/check-local-assets.py' \
+            'python scripts/check-ai-discoverability.py --site-root . --strict-pages' \
+            'python scripts/check-canonical-entity-ids.py' \
+            'python tests/test-machine-authority.py' \
+            'python scripts/build-surprise-content.py data/surprise-content.json assets/surprise-content.generated.js --root . --check' \
+            'node tests/test-pwa-api-bypass.mjs'
 
-      - name: Existing navigation coverage contract
-        run: python scripts/check-navigation-coverage.py
-
-      - name: Internal graph
-        run: python scripts/check-internal-graph.py
-
-      - name: Local assets
-        run: python scripts/check-local-assets.py
-
-      - name: AI discoverability and canonical entities
-        run: |
-          python scripts/check-ai-discoverability.py --site-root . --strict-pages
-          python scripts/check-canonical-entity-ids.py
-          python tests/test-machine-authority.py
-
+      # Reescribe los sitemap: solo, cuando nadie más lee el árbol.
       - name: Sitemap current and reproducible
         shell: bash
         run: |
@@ -89,12 +82,6 @@ jobs:
           python scripts/build-sitemap.py
           python scripts/build-sitemap.py
           test -z "$(git status --porcelain -- 'sitemap.xml' 'sitemap-*.xml')"
-
-      - name: Surprise pool generated parity
-        run: python scripts/build-surprise-content.py data/surprise-content.json assets/surprise-content.generated.js --root . --check
-
-      - name: Service worker API isolation
-        run: node tests/test-pwa-api-bypass.mjs
 
       - name: Upload authoritative route inventory
         if: always()
