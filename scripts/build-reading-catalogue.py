@@ -929,11 +929,21 @@ def schema_synopsis(b):
     return clip(synopsis(b), 500)
 
 
+def cita_limpia(text, titles):
+    """Los modelos copian el título con la etiqueta de Amazon («(Campaña | Black Friday)», «(Novela histórica)»): al
+    publicar se cita como en la tarjeta (display_title). El más largo primero: un título puede contener a otro."""
+    for raw in sorted(set(titles) - {''}, key=len, reverse=True):
+        shown = display_title(raw)
+        if shown != raw:
+            text = text.replace(raw, shown)
+    return text
+
+
 def own_summary(b):
     """«Para quién es» validado, en una línea para índices de texto (llms.txt)."""
     t = OWN_TEXTS.get(b['id'])
     block = next((x for x in t['bloques'] if x['modulo'] == 'para_quien'), None) if t else None
-    return clip(block['texto'], 200) if block else ''
+    return clip(cita_limpia(block['texto'], [b['titulo']]), 200) if block else ''
 
 
 def synopsis_paragraphs(b):
@@ -980,7 +990,7 @@ def card_text(b):
         blocks = {x.get('modulo'): x.get('texto') for x in t.get('bloques') or ()}
         text = next((blocks[m] for m in CARD_OWN_MODULES if isinstance(blocks.get(m), str) and blocks[m].strip()), '')
         if text:
-            return ' '.join(text.split())
+            return ' '.join(cita_limpia(text, [b.get('titulo') or '']).split())
     return ' '.join(synopsis_paragraphs(b))
 
 
@@ -1614,14 +1624,7 @@ def own_block_html(x, live, own_title=''):
     """
     if any(i not in live for i in x.get('enlaces', [])):
         return ''
-    text = x['texto']
-    # 18/12: los modelos copian el título con la etiqueta de Amazon («(Campaña | Black Friday)», «(OZ MAXI)»); al
-    # publicar se cita como en la tarjeta (display_title). El más largo primero: un título puede contener a otro.
-    for raw in sorted({own_title, *(live[i]['titulo'] for i in x.get('enlaces', []))} - {''}, key=len, reverse=True):
-        shown = display_title(raw)
-        if shown != raw:
-            text = text.replace(raw, shown)
-    text = esc(text)
+    text = esc(cita_limpia(x['texto'], [own_title, *(live[i]['titulo'] for i in x.get('enlaces', []))]))
     spans = []  # (inicio, fin, i) resueltos sobre el texto original, sin solaparse entre sí
     for i in x.get('enlaces', []):
         title = esc(display_title(live[i]['titulo']))
@@ -4230,7 +4233,7 @@ def editorial_signals(b=None, selected=None):
     return ('<details class="catalogue-details catalogue-signals"><summary>Cómo recomendamos y de dónde salen los datos</summary>'
             f'<p>Los libros relacionados se ordenan por categorías compartidas, autor y edad lectora; la afiliación no decide qué obras se incluyen ni en qué orden. <a href="{POLICY_URL}#como-se-verifica">Metodología</a>.</p>'
             f'<p>{esc(origin)}{esc(price)}</p>'
-            f'<p>Los enlaces de compra son de afiliado (<code>rel="sponsored"</code>): si compras, Amazon nos paga una comisión sin coste extra para ti. <a href="{POLICY_URL}#afiliacion">Afiliación</a>.</p>'
+            f'<p>Los enlaces de compra son de afiliado: si compras, Amazon nos paga una comisión sin coste extra para ti. <a href="{POLICY_URL}#afiliacion">Afiliación</a>.</p>'
             '</details>')
 
 PILOT_LIMIT = 25127  # piloto SEO P0 (13/12: 1.500 -> 4.500 -> 9.000 -> sin tope práctico; 15.000 y 25.127 dan lo mismo: 12.815 fichas elegibles): las fichas con menos texto propio; el resto queda igual

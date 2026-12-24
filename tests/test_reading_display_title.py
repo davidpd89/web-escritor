@@ -1,10 +1,15 @@
 """display_title: quita al mostrar las etiquetas de colección/campaña de Amazon y conserva series numeradas (03/12)."""
+import importlib.util
 import sys
 import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from reading_titles import display_title  # noqa: E402
+
+_spec = importlib.util.spec_from_file_location('builder_cita', Path(__file__).resolve().parents[1] / 'scripts/build-reading-catalogue.py')
+builder = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(builder)
 
 
 class DisplayTitleTest(unittest.TestCase):
@@ -96,6 +101,19 @@ class DisplayTitleTest(unittest.TestCase):
             if not corto or not b['titulo'].strip().startswith(corto):
                 malos[b['id']] = f'título mostrado «{corto}» no es prefijo de «{b["titulo"]}»'
         incumplen('display_title vacío o no prefijo del título', malos)
+
+
+class CitaEnLosTextosPropios(unittest.TestCase):
+    def test_la_tarjeta_y_el_indice_citan_el_titulo_limpio(self):
+        """25/12: la ficha ya lo limpiaba, pero la tarjeta sin sinopsis enseñaba «Sendero de estrellas (Novela histórica) pertenece…»."""
+        libro = {'id': 'isbn-1', 'titulo': 'Sendero de estrellas (Novela histórica)', 'descripcion_breve': 'x'}
+        builder.OWN_TEXTS['isbn-1'] = {'bloques': [{'modulo': 'para_quien', 'texto': libro['titulo'] + ' pertenece a la ficción.'}]}
+        try:
+            self.assertEqual(builder.card_text(libro), 'Sendero de estrellas pertenece a la ficción.')
+            self.assertEqual(builder.own_summary(libro), 'Sendero de estrellas pertenece a la ficción.')
+        finally:
+            del builder.OWN_TEXTS['isbn-1']
+
 
 if __name__ == '__main__':
     unittest.main()
