@@ -229,6 +229,44 @@ class CachePorClaveTest(_RepoGit):
         self.assertNotIn('data/reading-catalogue.json', rr.CACHES_POR_CLAVE)
         self.assertNotIn('data/reading-catalogue.json', rr.RELACIONES)
 
+    def preparar_textos(self, rama):
+        ficha, opiniones = 'data/reading-texts/isbn-1.json', rr.OPINIONES
+        self.git('switch', '-q', 'main')
+        self.write(ficha, self.js({'t': 'vieja'})); self.write(opiniones, self.js({'a': 1, 'b': 1, 'c': 1}))
+        self.commit('base textos')
+        self.git('switch', '-qc', rama)
+        self.write(ficha, self.js({'t': 'tanda nueva'})); self.write(opiniones, self.js({'a': 2, 'b': 1, 'c': 1, 'e': 5}))
+        self.write('data/reading-author-texts/x.json', self.js({'t': 'autor nuevo'}))
+        self.commit('tanda')
+        self.git('switch', '-q', 'main')
+        self.write(ficha, self.js({'t': 'tanda anterior'})); self.write(opiniones, self.js({'a': 3, 'b': 4, 'd': 4}))
+        self.write('data/reading-author-texts/x.json', self.js({'t': 'autor anterior'}))
+        self.commit('tanda anterior')
+        self.git('switch', '-q', rama)
+
+    def leer(self, ruta):
+        return json.loads((self.root / ruta).read_text(encoding='utf-8'))
+
+    def test_dos_tandas_de_textos_con_fichas_en_comun(self):
+        for modo in ('rebase', 'merge'):
+            with self.subTest(modo):
+                rama = rr.RAMA_DE_TEXTOS + modo
+                self.preparar_textos(rama)
+                (rr.rebasar if modo == 'rebase' else rr.mezclar)('main')
+                self.assertEqual(rr.rama_actual(), rama)
+                self.assertEqual(self.leer('data/reading-texts/isbn-1.json'), {'t': 'tanda nueva'})
+                self.assertEqual(self.leer('data/reading-author-texts/x.json'), {'t': 'autor nuevo'})
+                self.assertEqual(self.leer(rr.OPINIONES), {'a': 2, 'b': 4, 'd': 4, 'e': 5})
+                self.assertEqual(self.git('status', '--porcelain'), '')
+
+    def test_en_otra_rama_la_ficha_en_conflicto_es_de_una_persona(self):
+        self.preparar_textos('fix/a-mano')
+        with self.assertRaisesRegex(SystemExit, 'los resuelve una persona.*isbn-1'):
+            rr.rebasar('main')
+
+    def test_ficha_borrada_en_un_lado_no_se_resuelve_sola(self):
+        self.assertIsNone(rr.unir_textos('data/reading-texts/x.json', '{}', None, '{"t": 1}'))
+
     def test_relaciones_se_unen_como_conjunto(self):
         def f(c, l):
             return {'categoria_id': c, 'libro_id': l}
