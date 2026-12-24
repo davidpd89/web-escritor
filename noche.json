@@ -7,10 +7,10 @@
    "sha": "a4d9a05bbe7a885d81155343fa0559ff6fa2f17b",
    "motivo": "respaldo",
    "inicio": "2026-12-24T00:04:01Z",
-   "fin": null,
-   "resultado": "en_curso",
-   "clase": null,
-   "firma": null,
+   "fin": "2026-12-24T00:40:15Z",
+   "resultado": "fallido",
+   "clase": "determinista",
+   "firma": "main rojo: tests/test-ci-content-lane.py, tests/test_catalogue_index.py, tests/test_empleados_registro.py, tests/test_git_estado_rutas.py, tests/test_materializar_generados.py, tests/test_reading_catalogue_geo.py, tests/test_reading_sheet_import_smoke.py",
    "codigo": "3348dd3f573d82de65a8d91214462ef56dafab9b"
   }
  ]
