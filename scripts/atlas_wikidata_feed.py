@@ -68,19 +68,26 @@ def label_languages(isos: list[str]) -> str:
 
 
 def sparql(kind_qid: str, isos: list[str], min_sitelinks: int, limit: int) -> str:
+    """t16 (24/12): con el optimizador de WDQS cada consulta (aun de un solo país) agotaba sus 60 s y devolvía 500;
+    las 125 consultas del lunes se comían 107 min y el job entero. Con el orden de las uniones fijado (tipo, enlaces,
+    país, coordenadas, web) y las etiquetas fuera de la subconsulta, cada tipo con los 25 países tarda 0,5-6 s."""
     values = " ".join(f'"{iso}"' for iso in isos)
     return f"""
 SELECT ?item ?itemLabel ?itemDescription ?cityLabel ?coord ?website ?sitelinks ?iso WHERE {{
-  VALUES ?iso {{ {values} }}
-  ?country wdt:P297 ?iso .
-  ?item wdt:P31 wd:{kind_qid} ; wdt:P17 ?country ; wdt:P625 ?coord ; wdt:P856 ?website ;
-        wikibase:sitelinks ?sitelinks .
-  FILTER(?sitelinks >= {min_sitelinks})
+  {{ SELECT ?item ?coord ?website ?sitelinks ?iso WHERE {{
+    hint:Query hint:optimizer "None" .
+    ?item wdt:P31 wd:{kind_qid} .
+    ?item wikibase:sitelinks ?sitelinks .
+    FILTER(?sitelinks >= {min_sitelinks})
+    ?item wdt:P17 ?country .
+    ?country wdt:P297 ?iso .
+    VALUES ?iso {{ {values} }}
+    ?item wdt:P625 ?coord .
+    ?item wdt:P856 ?website .
+  }} ORDER BY DESC(?sitelinks) LIMIT {limit} }}
   OPTIONAL {{ ?item wdt:P131 ?city . }}
   SERVICE wikibase:label {{ bd:serviceParam wikibase:language "{label_languages(isos)}". }}
 }}
-ORDER BY DESC(?sitelinks)
-LIMIT {limit}
 """.strip()
 
 
@@ -152,15 +159,27 @@ def parse_row(row: dict, place_type: str, iso2: str, min_sitelinks: int) -> dict
     }
 
 
+def lotes(config: dict) -> list[list[str]]:
+    """Grupos de países de cada consulta. `countries_per_query` es un número (1 por defecto) o "idioma": un lote por
+    idioma de etiqueta, así cada país sigue recibiendo los nombres en su idioma (`label_languages`) y el lunes
+    son 12 consultas por tipo en vez de 25 (t16, 24/12)."""
+    countries = list(config["countries"])
+    size = config.get("countries_per_query", 1)
+    if size == "idioma":
+        grupos: dict[str, list[str]] = {}
+        for iso in countries:
+            grupos.setdefault(label_languages([iso]), []).append(iso)
+        return list(grupos.values())
+    size = max(1, int(size))
+    return [countries[i:i + size] for i in range(0, len(countries), size)]
+
+
 def collect(config: dict, query_fn=run_query, sleep=time.sleep, clock=time.monotonic) -> tuple[list[dict], list[str]]:
-    """Una consulta por tipo y grupo de países (`countries_per_query`, 1 por defecto: las consultas de
-    varios países a la vez agotan el tiempo de WDQS en los tipos más comunes); tope por país al leer."""
+    """Una consulta por tipo y lote de países (`lotes`); tope por país al leer."""
     found: dict[str, dict] = {}
     errors: list[str] = []
     per_country = int(config["limit_per_query"])
-    batch_size = max(1, int(config.get("countries_per_query", 1)))
-    countries = list(config["countries"])
-    batches = [countries[i:i + batch_size] for i in range(0, len(countries), batch_size)]
+    batches = lotes(config)
     deadline = clock() + float(config.get("max_runtime_seconds", 7200))
     for kind in config["kinds"]:
         min_links = kind.get("min_sitelinks", config["min_sitelinks"])
@@ -270,8 +289,7 @@ def main() -> int:
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
     previous = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.is_file() else {"places": []}
     fresh, errors = collect(config)
-    size = max(1, int(config.get("countries_per_query", 1)))
-    queries = len(config["kinds"]) * -(-len(config["countries"]) // size)
+    queries = len(config["kinds"]) * len(lotes(config))
     if len(errors) > queries // 2:
         print(f"FAIL: demasiadas consultas fallidas ({len(errors)}/{queries}); no se escribe nada", file=sys.stderr)
         return 1
