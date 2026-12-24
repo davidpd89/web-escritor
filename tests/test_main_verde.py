@@ -50,17 +50,15 @@ class MainVerdeTest(unittest.TestCase):
                           existe=(lambda f: f in existen) if existen is not None else (lambda f: True))
         return rc, '\n'.join(salida), llamadas, reloj.t
 
-    def test_main_rojo_de_verdad_para_la_carga_y_lo_anota_para_el_libro(self):
+    def test_main_rojo_de_verdad_no_para_la_carga_y_deja_apuntados_los_contratos(self):
         with tempfile.TemporaryDirectory() as tmp:
             rc, salida, llamadas, _ = self.comprobar(
                 [[run(2, conclusion='failure'), run(1)]], firmas=['tests/test_roto.py', 'tests/test-inestable.py'],
                 rcs={'test-inestable.py': 0}, entorno={'RUNNER_TEMP': tmp})
-            self.assertEqual(rc, 1)
+            self.assertEqual(rc, 0, '24/12: cuatro cargas perdidas por contratos rotos en main ajenos a los libros')
             self.assertEqual(len(llamadas), 2, 'solo repite los contratos rojos, no la suite')
-            anotado = json.loads(Path(tmp, noche.FALLO).read_text(encoding='utf-8'))
-            self.assertEqual(anotado['clase'], noche.DETERMINISTA)
-            self.assertIn('tests/test_roto.py', anotado['firma'])
-            self.assertNotIn('test-inestable', anotado['firma'])
+            self.assertEqual(json.loads(Path(tmp, mv.ROJOS).read_text(encoding='utf-8')), ['tests/test_roto.py'])
+            self.assertFalse(Path(tmp, noche.FALLO).exists(), 'sin firma: ni el libro ni los relojes la dan por fallida')
             self.assertIn('Main en rojo', salida)
 
     def test_un_contrato_renombrado_no_para_la_carga(self):
@@ -75,7 +73,7 @@ class MainVerdeTest(unittest.TestCase):
         rc, _, llamadas, _ = self.comprobar([[run(2, conclusion='failure')]],
                                             firmas=['tests/test-viejo.py', 'tests/test_roto.py'],
                                             existen={'tests/test_roto.py'})
-        self.assertEqual(rc, 1)
+        self.assertEqual(rc, 0)
         self.assertEqual(len(llamadas), 1)
 
     def test_si_ya_pasa_sobre_este_head_sigue(self):
@@ -94,9 +92,8 @@ class MainVerdeTest(unittest.TestCase):
             rc, _, _, _ = self.comprobar([[run(2, conclusion='failure')]],
                                          firmas=['tests/test-lento.py', 'tests/test_roto.py'],
                                          rcs={'test-lento.py': 124}, entorno={'RUNNER_TEMP': tmp})
-            self.assertEqual(rc, 1)
-            anotado = json.loads(Path(tmp, noche.FALLO).read_text(encoding='utf-8'))
-            self.assertNotIn('test-lento', anotado['firma'])
+            self.assertEqual(rc, 0)
+            self.assertEqual(json.loads(Path(tmp, mv.ROJOS).read_text(encoding='utf-8')), ['tests/test_roto.py'])
 
     def test_espera_a_la_comprobacion_en_curso(self):
         rc, _, llamadas, t = self.comprobar([[run(3, status='in_progress', conclusion=''), run(2, conclusion='failure')],
@@ -118,14 +115,14 @@ class MainVerdeTest(unittest.TestCase):
         self.assertIn('tras 0 min', salida)
         rc, _, llamadas, t = self.comprobar([[run(2, conclusion='failure')]], firmas=['tests/test_roto.py'],
                                             entorno={'MAIN_VERDE_YA_ESPERADO': 'true'})
-        self.assertEqual((rc, t), (1, 0), 'un main rojo sigue parando la carga')
+        self.assertEqual((rc, t), (0, 0), 'un main rojo no para la carga')
 
     def test_en_curso_con_la_anterior_roja_repite_sus_contratos(self):
         """Carga 51485895680 (24/12): otra comprobación en curso no tapa el rojo de la anterior terminada."""
         en_curso = [run(3, status='in_progress', conclusion=''), run(2, conclusion='failure'), run(1)]
         rc, salida, llamadas, _ = self.comprobar([en_curso], firmas=['tests/test_roto.py'],
                                                  entorno={'MAIN_VERDE_YA_ESPERADO': 'true'})
-        self.assertEqual((rc, len(llamadas)), (1, 1))
+        self.assertEqual((rc, len(llamadas)), (0, 1))
         self.assertIn('anterior terminada en rojo', salida)
         rc, _, llamadas, _ = self.comprobar([en_curso], firmas=['tests/test_roto.py'], rcs={'test_roto.py': 0},
                                             entorno={'MAIN_VERDE_YA_ESPERADO': 'true'})
@@ -178,9 +175,10 @@ class MainVerdeTest(unittest.TestCase):
                          ['script', 'unittest', 'node'])
 
     def test_la_firma_bloquea_el_reintento_con_el_mismo_codigo(self):
-        """La firma que deja main_verde la lee `cerrar` y la respeta el reintento, como la del publicador."""
+        """La firma de un fallo determinista la lee `cerrar` y la respeta el reintento."""
         with tempfile.TemporaryDirectory() as tmp:
-            mv.anotar(['tests/test_roto.py'], {'RUNNER_TEMP': tmp})
+            Path(tmp, noche.FALLO).write_text(json.dumps(
+                {'clase': noche.DETERMINISTA, 'firma': 'main rojo: tests/test_roto.py'}), encoding='utf-8')
             import os
             viejo = os.environ.get('RUNNER_TEMP')
             os.environ['RUNNER_TEMP'] = tmp
@@ -282,7 +280,7 @@ class CargaDiferidaTest(unittest.TestCase):
         rc, diferida, out, _ = self.comprobar(lambda: [run(3), run(2, conclusion='cancelled')])
         self.assertEqual((rc, diferida, out), (0, False, ''))
         rc, diferida, _, _ = self.comprobar(lambda: [run(3, conclusion='failure')], firmas=['tests/test_roto.py'])
-        self.assertEqual((rc, diferida), (1, False), 'main rojo sigue parando la carga')
+        self.assertEqual((rc, diferida), (0, False), 'main rojo ni para ni difiere la carga')
 
     def test_ultimo_reloj_respaldo_y_despachos_no_difieren(self):
         en_curso = lambda: [run(3, status='in_progress', conclusion='')]  # noqa: E731

@@ -179,9 +179,8 @@ jobs:
           npm ci --ignore-scripts
       - name: Main must pass its contracts
         id: main
-        # La PR de datos corre todos los contratos: con main en rojo caería en la puerta tras ~2 h de carga. Espera a
-        # main-contratos.yml si está en curso y, si está rojo y sus fallos se repiten sobre este HEAD, para aquí con la
-        # firma anotada en el libro de la noche (scripts/main_verde.py). Falla abierto.
+        # No para la carga (24/12): si main-contratos.yml está rojo y sus fallos se repiten sobre este HEAD, los apunta
+        # en main-rojo.json y la carga sigue sin atribuírselos a sus libros (scripts/main_verde.py).
         if: ${{ !inputs.dry_run && steps.libro.outputs.cargar == 'true' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -705,7 +705,7 @@ def chequear_carga(c, t, previo, actuar=True, gh=None, avisar=None, avisar_david
     """Horas desde la última PR de carga fusionada en main; con más de `max_horas` actúa: (bien, texto, estado).
 
     Relanza reading-catalogue-sync.yml con motivo=manual (las de reloj no cargan de día) si no hay carga en curso ni
-    PR de carga abierta, main-contratos no está en rojo y la última carga no cayó en un fallo determinista con esta
+    PR de carga abierta y la última carga no cayó en un fallo determinista con esta
     misma huella de código. Como mucho una vez cada `cada_h` (6), salvo que la última parase por main rojo y main ya
     esté verde: esa se relanza en cuanto vuelve el verde, también de día. Un fallo repetido con la misma firma deja un
     encargo en la cola (uno por firma). Al móvil de David solo con `aviso_david_h` (48) sin publicar y la corrección
@@ -763,8 +763,6 @@ def chequear_carga(c, t, previo, actuar=True, gh=None, avisar=None, avisar_david
         texto = f'{desde}; carga {en_vuelo[0]["databaseId"]} en curso'
     elif abiertas:
         texto = f"{desde}; PR de carga #{abiertas[0]['number']} abierta: la reanuda la siguiente carga"
-    elif contratos != 'success' and contratos is not None:
-        texto = f'{desde}; main-contratos en rojo: se relanza al volver a verde'
     elif repetiria:
         texto = f"{desde}; la última carga ({cerrada.get('run')}) cayó en «{firma}» con este mismo código"
         if actuar and firma not in nuevo.get('encargos', []) and encargar_arreglo(firma, cerrada.get('run'), cola):

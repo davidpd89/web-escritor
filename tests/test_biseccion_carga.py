@@ -231,6 +231,43 @@ class SondaConPaginasTest(unittest.TestCase):
             self.assertEqual(llamadas, [])
 
 
+class ContratosAjenosTest(unittest.TestCase):
+    """Un contrato que ya fallaba en main no se atribuye a los libros de la carga."""
+
+    def test_la_lista_de_main_verde_quita_esos_contratos_y_solo_esos(self):
+        fallos = [{'test': 'test_reading_card_contract.T.test_a (libro=1)', 'texto': 'x'},
+                  {'test': 'tests/test-page-order.py', 'texto': 'x'}, {'test': 'test_reading_formats.T.test_b', 'texto': 'x'}]
+        with tempfile.TemporaryDirectory() as tmp, patch.dict('os.environ', {'RUNNER_TEMP': tmp}), \
+                patch.object(refresh, 'AJENOS', set()):
+            self.assertEqual(refresh.sin_ajenos(fallos), fallos)
+            Path(tmp, 'main-rojo.json').write_text(
+                json.dumps(['tests/test_reading_card_contract.py', 'tests/test-page-order.py']), encoding='utf-8')
+            self.assertEqual(refresh.sin_ajenos(fallos), fallos[2:])
+            Path(tmp, 'main-rojo.json').write_text('roto', encoding='utf-8')
+            self.assertEqual(refresh.sin_ajenos(fallos), fallos)
+
+    def bisecar(self, puerta):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / refresh.reading_quarantine.CATALOGUE
+            path.parent.mkdir(parents=True)
+            path.write_text(json.dumps({'libros': [libro('a'), libro('n1')], 'libro_categorias': []}), encoding='utf-8')
+            nada = {'preparar': lambda s: None, 'restaurar': lambda s: None}
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh, 'data_contract_failures', puerta), \
+                    patch.object(refresh, 'AJENOS', set()), patch.multiple(refresh.PaginasDeSonda, **nada), \
+                    patch.object(refresh.reading_quarantine, 'committed',
+                                 lambda r: {'libros': [libro('a')], 'libro_categorias': []}):
+                self.assertEqual(refresh.bisect_unattributed([{'test': 'm.C.t', 'texto': 'x'}]), {})
+                return set(refresh.AJENOS)
+
+    def test_la_biseccion_apunta_el_que_falla_sin_ningun_libro_de_la_carga(self):
+        self.assertEqual(self.bisecar(lambda *a: [{'test': 'm.C.t', 'texto': 'x'}]), {'m.C.t'})
+
+    def test_el_que_no_se_pudo_evaluar_no_se_da_por_ajeno(self):
+        self.assertEqual(self.bisecar(lambda *a: [{'test': 'm.C.t', 'tipo': 'tiempo', 'texto': 'x'}]), set())
+        self.assertEqual(self.bisecar(lambda *a: []), set())
+
+
 class FixturesYCargaTest(unittest.TestCase):
     def test_el_fallo_de_un_fixture_se_repite_por_su_clase_o_modulo(self):
         self.assertEqual(bis.ids_solo([{'test': 'setUpClass (test_reading_texts.ReadingTextsTest)'},
@@ -331,6 +368,13 @@ class AssembleTest(unittest.TestCase):
         # bisect = [] vacía: si se llamara a la bisección, pop() fallaría
         calls = self.run_assemble([], [self.SEO], [])
         self.assertEqual(calls['flagged'], [{}])
+        self.assertEqual(len(calls['published']), 1)
+
+    def test_un_contrato_que_ya_fallaba_en_main_no_para_la_carga(self):
+        # 24/12: cuatro cargas perdidas por contratos rotos en main. La bisección prueba que falla sin los libros.
+        with patch.object(refresh, 'AJENOS', {'test_reading_texts.T.test_ejemplo'}):
+            calls = self.run_assemble([self.SIN_LIBRO], [], {})
+        self.assertEqual(calls['flagged'], [{}])  # ningún libro apartado
         self.assertEqual(len(calls['published']), 1)
 
     def test_un_contrato_de_datos_sin_libro_ni_culpable_sigue_parando(self):

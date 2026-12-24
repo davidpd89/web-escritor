@@ -1286,15 +1286,47 @@ def open_issue(title, body, label='fallo'):
         print(f'::warning::No se pudo abrir la issue «{title}»: {exc}', flush=True)
 
 
+# Contratos que ya fallan en main sin los libros de esta carga: no dicen nada de ellos. Entran por main-rojo.json (lo
+# que main_verde.py repitió sobre este HEAD: ficheros tests/...) y por la bisección (ids que fallan aun retirando toda
+# la carga). 24/12: cuatro cargas seguidas se perdieron por contratos rotos en main por PR de código.
+AJENOS = set()
+
+
+def contratos_ajenos():
+    """AJENOS más la lista de main_verde.py; sin lista legible, solo AJENOS."""
+    try:
+        lista = json.loads(Path(os.environ['RUNNER_TEMP'], 'main-rojo.json').read_text(encoding='utf-8'))
+    except (KeyError, OSError, ValueError):
+        lista = []
+    return AJENOS | {f for f in lista if isinstance(f, str)}
+
+
+def sin_ajenos(failures):
+    """Los fallos que no estaban ya en main. Los ajenos se avisan: quedan por arreglar en main, no aquí."""
+    ajenos = contratos_ajenos()
+    if not ajenos:
+        return failures
+    propios, fuera = [], []
+    for f in failures:
+        ids = biseccion_carga.ids_solo([f])
+        es_ajeno = any(i in ajenos or f'tests/{i.split(".")[0]}.py' in ajenos for i in ids)
+        (fuera if es_ajeno else propios).append(f)
+    if fuera:
+        print('::warning title=Contratos ya rotos en main::No se atribuyen a los libros de esta carga: '
+              + '; '.join(f['test'] for f in fuera)[:600], flush=True)
+    return propios
+
+
 def data_contract_failures(*extra):
-    """Corre los contratos de datos; devuelve sus fallos ([{test, texto}], vacío si pasan)."""
+    """Corre los contratos de datos; devuelve sus fallos ([{test, texto}], vacío si pasan), sin los que ya estaban en
+    main (sin_ajenos)."""
     with tempfile.TemporaryDirectory() as tmp:
         out = Path(tmp) / 'fallos.json'
         code = subprocess.run([sys.executable, 'scripts/check-reading-data.py', *extra, '--fallos', str(out)], cwd=ROOT).returncode
         failures = json.loads(out.read_text(encoding='utf-8')) if out.exists() else []
     if code and not failures:
         raise RuntimeError(f'check-reading-data salió con {code} sin fallos de contrato (error de carga de los tests)')
-    return failures
+    return sin_ajenos(failures)
 
 
 def code_contract_failures(only=None):
@@ -1435,6 +1467,9 @@ def bisect_unattributed(unattributed, reconstruir=None):
             modo['paginas'] = True
             print('Bisección: el contrato lee las páginas generadas; se reconstruyen en cada sonda', flush=True)
             found = bis.culpables(cands, falla, hasta=hasta, reloj=time.time)
+        if found is None and falla(cands):
+            # Sin ningún libro de la carga, y con sus páginas reconstruidas, sigue fallando: ya estaba en main.
+            AJENOS.update(ids)
     except (bis.SinTiempo, bis.SinResolver) as exc:
         print(f'::warning::{exc}', flush=True)
         found = None
@@ -1678,6 +1713,8 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
             print('::warning::Tests de código que fallan también sin los libros de la carga: '
                   + '; '.join(f['test'] for f in unattributed)[:600], flush=True)
             break
+        if not named and not sin_ajenos(unattributed):
+            continue  # la bisección ha probado que fallan sin los libros de la carga: otra vuelta sin contarlos
         if not named:
             raise ReglaRota('regla: contratos sin libro', 'check-reading-data falló en contratos que no nombran ningún libro: '
                                + '; '.join(f['test'] for f in unattributed)[:600])

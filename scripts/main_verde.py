@@ -9,9 +9,10 @@ fusión de código; aquí la carga:
   1. espera (hasta ESPERA_MIN) si main-contratos está en curso o en cola: una reparación puede estar comprobándose;
   2. si la última comprobación terminada (sin contar las canceladas por una fusión posterior) es verde, sigue;
   3. si es roja, repite sobre su propio HEAD solo los `FALLA: tests/...` de esa ejecución (confirmar_fallos). Si
-     siguen fallando, deja la firma en $RUNNER_TEMP/carga-fallo.json (clase determinista, como el publicador) y sale 1:
-     el libro de la noche la anota y ni el reintento ni los relojes repiten la carga hasta que cambie el código. Si ya
-     pasan (main se arregló con un commit que no relanzó el flujo, o fue inestable), sigue con un aviso.
+     siguen fallando, los apunta en $RUNNER_TEMP/main-rojo.json, avisa y la carga SIGUE. Hasta el 24/12 paraba aquí
+     porque la PR de datos caería en la puerta; desde el 23/12 las PR ya no pasan esos contratos, y el 24/12 se
+     perdieron cuatro cargas seguidas por rojos de código ajenos a los libros. refresh-reading-catalogue.py lee la
+     lista y no culpa a los libros de la noche de un contrato que ya fallaba en main.
 
 Falla abierto: sin el flujo, sin registros legibles o con gh caído, la carga sigue como antes.
 
@@ -129,15 +130,17 @@ def modo_de(fichero):
     return 'unittest' if nombre.startswith('test_') else 'script'
 
 
-def anotar(firmas, entorno):
+ROJOS = 'main-rojo.json'     # en $RUNNER_TEMP; la lee refresh-reading-catalogue.contratos_ajenos
+
+
+def anotar(rojos, entorno, imprimir=print):
+    """Deja la lista de contratos (tests/...) que ya fallan en main, para que la carga no los atribuya a sus libros."""
     if not entorno.get('RUNNER_TEMP'):
         return
     try:
-        Path(entorno['RUNNER_TEMP'], 'carga-fallo.json').write_text(
-            json.dumps({'clase': 'determinista', 'firma': 'main rojo: ' + ', '.join(firmas)}, ensure_ascii=False),
-            encoding='utf-8')
-    except OSError:
-        pass
+        Path(entorno['RUNNER_TEMP'], ROJOS).write_text(json.dumps(rojos, ensure_ascii=False), encoding='utf-8')
+    except OSError as exc:
+        imprimir(f'::warning::No pude apuntar los contratos rojos de main ({exc}).')
 
 
 # 24/12: desde el 23/12 main-contratos ya no corre tras cada fusión, solo a las 21:20 y 10:20 UTC. El 23/12 el cron de
@@ -219,7 +222,7 @@ def esperar(consulta=gh_runs, dormir=time.sleep, reloj=time.monotonic, imprimir=
 
 def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejecutar, dormir=time.sleep,
               reloj=time.monotonic, imprimir=print, entorno=None, existe=None, ahora=None):
-    """0 si la carga puede seguir; 1 si main falla de verdad en su HEAD (con la firma anotada)."""
+    """Siempre 0: la carga sigue. Los contratos que fallan de verdad en este HEAD quedan apuntados (anotar)."""
     entorno = os.environ if entorno is None else entorno
     existe = existe or (lambda f: Path(f).is_file())
     # r29 (02/12): el job `contratos` ya esperó hasta ESPERA_MIN fuera del presupuesto; esperar otra vez aquí restaba
@@ -280,11 +283,10 @@ def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejec
     if not siguen:
         imprimir('::warning::Los contratos rojos de main ya pasan sobre este HEAD: la carga sigue.')
         return 0
-    anotar(siguen, entorno)
-    imprimir(f'::error title=Main en rojo::La PR de datos caería en la puerta con {", ".join(siguen)}. '
-             'La carga no consulta las fuentes; la autorreparación de main-contratos lo arregla y el libro de la '
-             'noche no la repite con este mismo código.')
-    return 1
+    anotar(siguen, entorno, imprimir)
+    imprimir(f'::warning title=Main en rojo::{", ".join(siguen)} ya falla en main sin los libros de esta carga: hay '
+             'que arreglarlo en main, pero la carga sigue y no se lo atribuye a sus libros.')
+    return 0
 
 
 if __name__ == '__main__':
