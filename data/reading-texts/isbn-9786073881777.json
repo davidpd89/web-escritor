@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La novela de Mei Ivens encaja con adolescentes interesados en la narrativa contemporánea y acostumbrados a lecturas de largo recorrido. Sus 520 páginas y la numeración del título ofrecen un punto de entrada para quienes buscan comenzar una serie, más que una lectura infantil breve.",
+      "texto": "El primer volumen de Escuela para trastornos y enfermedades presenta a Depresión, Insomnio y Cáncer durante su etapa en la preparatoria Lunáticos a Bordo. La historia está orientada al público juvenil desde los 12 años y desarrolla conflictos de convivencia, prejuicios y relaciones escolares mediante personajes identificados con diagnósticos.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 520 páginas permiten conservar el volumen físico y reunirlo con otras entregas. La edición Kindle resulta más manejable para alternar sesiones de lectura en casa y fuera de ella, especialmente desde el móvil.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años es la edad recomendada para EPTYE: Escuela para trastornos y enfermedades 1 / The School for Disorders and Diseases 1. La presencia de personajes llamados Depresión, Insomnio y Cáncer introduce temas de salud mental y enfermedad, tratados mediante conflictos escolares, prejuicios y situaciones absurdas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El humor negro y la ficción juvenil se combinan en la preparatoria Lunáticos a Bordo, donde los diagnósticos dan nombre a los personajes. El ingreso de Depresión, Insomnio y Cáncer en el Club de Consejeros convierte los problemas de otros alumnos en el eje de una historia sobre identidad, convivencia y estigmas.",
+      "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "EPTYE: Escuela para trastornos y enfermedades 2 / The School for Disorders and Diseases 2 comparte autora y denominación de serie con este libro, cuyo título lo identifica como el n.º 1. Asesinos del arte / Art Assassins también pertenece a la producción literaria de Mei Ivens, pero presenta una denominación distinta de la serie escolar.",
+      "texto": "EPTYE: Escuela para trastornos y enfermedades 2 / The School for Disorders and Diseases 2 continúa la historia de Mei Ivens y mantiene el conflicto entre identidad y enfermedad. La diferencia está en la etapa vital: el primer volumen sitúa a Depresión, Insomnio y Cáncer ante los problemas del Club de Consejeros, mientras el segundo plantea las dificultades de vivir por cuenta propia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9786073865142",
         "isbn-9786073881852"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9957e663f026fad",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e4199ff9ca7a4c6d",
+  "origen": "copilot-web"
 }

@@ -4,52 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque comenzar el Universo Magnolia Parks tiene aquí su primera entrega. La novela de Jessa Hastings se inscribe en la narrativa romántica juvenil y se desarrolla entre personajes pertenecientes a la alta sociedad londinense.",
+      "texto": "Magnolia Parks y BJ Ballentine protagonizan el primer libro del Universo Magnolia Parks, una historia romántica ambientada en la alta sociedad londinense. La relación entre ambos se caracteriza por las separaciones, los celos y los reencuentros, con secretos de una relación anterior que siguen condicionando sus decisiones.",
       "evidencias": [
         "titulo",
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El conflicto romántico nace de la incapacidad de Magnolia Parks y BJ Ballentine para romper definitivamente su relación. Las infidelidades, los intentos de distanciamiento y los secretos compartidos condicionan sus decisiones sentimentales.",
-      "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Las relaciones sentimentales de Magnolia Parks y BJ Ballentine sostienen el conflicto de esta novela romántica de Jessa Hastings. Magnolia intenta distanciarse mediante nuevas parejas, mientras BJ mantiene relaciones con otras mujeres como represalia. La ambientación en la alta sociedad londinense sitúa sus conflictos personales dentro de un entorno de privilegios y exposición pública.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Molino publica el 11 de marzo de 2027 una edición especial limitada del primer volumen del Universo Magnolia Parks. Presenta la novela de Jessa Hastings en castellano, con encuadernación en tapa dura y 464 páginas.",
+      "texto": "La edición especial limitada de Magnolia Parks (Universo Magnolia Parks 1) (edición especial limitada): ¿Cuántos amores te tocan en una vida? (Ficción crossover) corresponde a una publicación de Molino fechada el 11 de marzo de 2027. Se presenta en castellano, con tapa dura y 464 páginas, y recupera el primer título del Universo Magnolia Parks.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
+        "edicion",
         "idioma",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magnolia Parks. Hacia la oscuridad (Universo Magnolia Parks 5): Hacia la oscuridad/ Magnolia Parks: Into the Dark (Ficción crossover) continúa la línea narrativa de Magnolia Parks en el quinto volumen. Daisy Haites. La gran liberación (Universo Magnolia Parks 4): La Gran Liberacións / The Great Undoing (Ficción crossover) pertenece al mismo universo, pero desarrolla la otra línea de la serie, centrada en Daisy Haites.",
+      "texto": "Magnolia Parks. Hacia la oscuridad (Universo Magnolia Parks 5): Hacia la oscuridad/ Magnolia Parks: Into the Dark (Ficción crossover), de Jessa Hastings, pertenece al mismo universo romántico. La diferencia de orden es relevante: esta edición presenta la relación de Magnolia Parks y BJ Ballentine en el primer título, mientras Hacia la oscuridad aparece identificado como el quinto.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788427246287",
         "isbn-9788427246294"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c43f0246ac5d2f1b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aa10dbdbbb619efc",
+  "origen": "copilot-web"
 }

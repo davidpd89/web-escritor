@@ -4,48 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil que disfruta de las aventuras de superhéroes con elementos fantásticos y referencias al fútbol. Sus 368 páginas plantean una lectura más extensa que la de un cuento breve, por lo que encaja menos con quienes buscan historias para terminar en una sola sesión.",
+      "texto": "Los 368 páginas de Los Once 1. El delantero que volaba al atardecer. Edición limitada a precio espe (Superhéroes Roberto Santiago) encajan con lectores infantiles que buscan fútbol, superhéroes y misterio en formato de cómic. Roberto Santiago firma este volumen publicado por Destino Infantil & Juvenil el 2025-07-02. Además, figuró como nº 1 en Cómics de la vida escolar para niños el 2026-12-24.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Es una edición limitada en tapa blanda publicada por Destino Infantil & Juvenil en julio de 2025. El volumen contiene 368 páginas en castellano y el título lo identifica como el n.º 1 de Los Once.",
-      "evidencias": [
-        "titulo",
+        "autores",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite llevar las 368 páginas en la mochila sin el peso adicional de una cubierta rígida. Es un formato práctico para distribuir la lectura entre varias sesiones en casa o durante los desplazamientos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "genero_amazon",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Once 10. El brazalete dorado (Superhéroes Roberto Santiago) comparte colección y autoría con este libro. La diferencia está en la numeración de sus títulos y en la participación de Eduardo de los Santos Molina como coautor de la otra entrega.",
+      "texto": "Los Gamers Piratas 1. Destino: Mítica Infinite (Superhéroes Roberto Santiago) comparte el universo de superhéroes de Roberto Santiago y el enfoque de cómic para público infantil. Frente a ese volumen centrado en el juego digital y los mundos de gamers, este título gira en torno al deporte escolar y el fútbol. También coincide en autoría con Escuadrón K 1. Sin límites. Edición manga, aunque allí el eje es un grupo musical.",
       "evidencias": [
         "titulo",
         "autores",
+        "genero_amazon",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408311072"
+        "isbn-9788408260226",
+        "isbn-9788408322924"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Tapa blanda de Destino Infantil & Juvenil publicada el 2025-07-02 con 368 páginas y la mención de edición limitada a precio especial en el propio título. Estuvo en el puesto nº 1 en Cómics de la vida escolar para niños el 2026-12-24.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "titulo",
+        "mas_vendidos_amazon"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
-  "fuente_hash": "e1caf38e9c753b53",
-  "origen": "chatgpt-web"
+  "fuente_hash": "86b2d69deb081e65",
+  "origen": "gemini-web"
 }

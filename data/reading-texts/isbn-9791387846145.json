@@ -4,31 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diecinueve garras y un pájaro oscuro (Hispánica), de Agustina Bazterrica, encaja con quien busca relatos de terror en 192 páginas y sigue la línea de narrativa contemporánea de la autora. No encaja con quien quiere una novela larga de trama única.",
+      "texto": "192 páginas de Alfaguara reúnen Diecinueve garras y un pájaro oscuro (Hispánica), de Agustina Bazterrica. La editorial lo incluye en narrativa contemporánea y relatos, dentro de Novela > Terror.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda con 192 páginas, formato que facilita llevarlo y leer un cuento suelto. Al ser la única opción listada, la edición de Alfaguara funciona como volumen de relatos físico.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Las indignas (Hispánica) comparte autora, editorial y extensión de 192 páginas, mientras Diecinueve garras y un pájaro oscuro (Hispánica) se organiza como colección de relatos frente a una novela. Quien disfrutó de la novela encuentra aquí piezas breves del mismo universo oscuro.",
+      "texto": "Las indignas (Hispánica) comparte autora, Agustina Bazterrica, y colección Hispánica en Alfaguara. Este volumen se presenta como relatos de terror en 192 páginas, frente a esa otra novela de la misma autora.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ],
       "enlaces": [
         "isbn-9788420477169"
@@ -37,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "747340833bbd3b4c",
+  "fuente_hash": "70aa25f04b92f497",
   "origen": "meta-web"
 }

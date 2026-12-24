@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El romance contemporáneo de Inma Rubiales pertenece a la narrativa juvenil clasificada desde los 12 años. Sus 576 páginas sitúan esta novela entre las lecturas románticas juveniles de extensión considerable.",
+      "texto": "576 páginas sitúan El arte de ser nosotros (edición especial), de Inma Rubiales, como romántica juvenil larga. Amazon lo coloca en Juvenil (desde 12 años) y también en Ficción literaria.",
       "evidencias": [
+        "titulo",
         "autores",
+        "numero_paginas",
         "genero_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Planeta publicó en noviembre de 2025 esta edición especial de El arte de ser nosotros, novela romántica juvenil de Inma Rubiales. El volumen contiene 576 páginas en castellano y presenta una encuadernación en tapa dura. Su ISBN 9788408311140 permite identificar esta presentación concreta entre las distintas ediciones de la novela.",
+      "texto": "Editorial Planeta fecha esta versión especial el 2025-11-26 y la ofrece también en Kindle. Son 576 páginas en tapa dura para una novela juvenil de romance con componente de narrativa contemporánea.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial",
-        "isbn13"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Como alternativa a un volumen individual de Inma Rubiales, Estuche Todos los lugares + Nuestro lugar en el mundo (Novela) reúne varios títulos de la misma escritora. La diferencia documentada entre ambas propuestas reside en la presentación conjunta de las novelas frente al volumen especial individual.",
+      "texto": "Maxton Hall 1 (Edición especial): Save Me, de Mona Kasten, ofrece otra edición especial juvenil para comparar. Este título es de Inma Rubiales y suma ficción literaria a la romántica, con 576 páginas de Editorial Planeta.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "genero_amazon",
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788408327516"
+        "isbn-9788408300533"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1539f362a2c9a2f6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8f877813f4b3c612",
+  "origen": "meta-web"
 }

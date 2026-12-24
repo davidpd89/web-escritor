@@ -4,42 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Nicolás Maquiavelo sobre poder y política en una edición con introducción. No encaja con quien busque narrativa o un manual práctico de gestión actual.",
+      "texto": "La teoría del gobierno y el ejercicio de la autoridad son los principales intereses de lectura de este tratado de Nicolás Maquiavelo. Su reflexión sobre el poder pertenece al pensamiento político desarrollado en el contexto de las disputas por el gobierno de Florencia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Clásicos incluye la introducción de Manuel Arias Maldonado, como indica el título El Príncipe: Introducción de Manuel Arias Maldonado. Es un libro de bolsillo de 224 páginas publicado el 2023-02-09.",
+      "texto": "Manuel Arias Maldonado firma la introducción que distingue este volumen de Penguin Clásicos. El tratado político de Nicolás Maquiavelo y su texto introductorio se reúnen en una edición de bolsillo de 224 páginas publicada en 2023.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda en libro de bolsillo de Penguin Clásicos, práctica para llevar El Príncipe: Introducción de Manuel Arias Maldonado y consultarlo fuera de casa. Con 224 páginas, el tomo se maneja bien para leer por partes y volver a la introducción de Manuel Arias Maldonado. Quien prefiera un ejemplar rígido para conservar en estantería no tiene esa alternativa entre los formatos disponibles.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "titulo",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a El príncipe (El libro de bolsillo - Ciencias sociales), de Nicolás Maquiavelo, porque es la misma obra en otra edición de bolsillo. Se diferencia de El arte de la guerra (El libro de bolsillo - Filosofía), de Nicolás Maquiavelo, centrado en la guerra según su título.",
+      "texto": "El Príncipe: El tratado político clave de Nicolás Maquiavelo sobre el poder y la estrategia de Estado. (No ficción) comparte el texto clásico y presenta su contexto de redacción en 1513. El arte de la guerra (El libro de bolsillo - Filosofía) permite comparar el pensamiento sobre el gobierno con la reflexión estratégica aplicada a los conflictos militares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
         "isbn-9791388115486",
@@ -50,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4d80f3fde5f75e9",
-  "origen": "meta-web"
+  "fuente_hash": "d91f84ac5a71c309",
+  "origen": "chatgpt-web"
 }

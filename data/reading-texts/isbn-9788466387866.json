@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Canción de Hielo y Fuego 1 identifica Juego de tronos en su título. George R. R. Martin abre ahí una serie de aventuras y fantasía.",
+      "texto": "800 páginas abren Canción de Hielo y Fuego 1 con Juego de tronos, de George R. R. Martin. Amazon lo sitúa en fantasía de mitos, leyendas y sagas.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cantos pintados y Campaña | Edición con cantos tintados nombran esta edición especial. Penguin Bolsillo la publica en tapa dura con 800 páginas.",
+      "texto": "Penguin Bolsillo fecha el 2025-11-20 esta versión con cantos pintados del inicio de Canción de Hielo y Fuego. El título recuerda además la serie Juego de Tronos de HBO, y son 800 páginas en tapa dura de fantasía y aventuras.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "800 páginas reúne Juego de tronos en tapa dura de Penguin Bolsillo. Ese es el único formato recogido para la edición con cantos pintados.",
-      "evidencias": [
+        "fecha_publicacion",
+        "titulo",
         "numero_paginas",
-        "titulo",
         "edicion",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El caballero de los Siete Reinos (Canción de Hielo y Fuego) (Best Seller | Ficción) comparte mundo con Juego de tronos. Juego de tronos (Canción de Hielo y Fuego 1) (edición especial con cantos pintados): Los libros que inspiraron la serie Juego de Tronos de HBO (Campaña | Edición con cantos tintados) marca el inicio numerado.",
+      "texto": "El caballero de los Siete Reinos (Canción de Hielo y Fuego) (Best Seller | Ficción), de George R. R. Martin, comparte saga. Juego de tronos lleva el n.º 1 en el título y 800 páginas con cantos pintados.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788466392679"
@@ -46,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf0a2bea3b2ef94d",
+  "fuente_hash": "4600cbc8a9326514",
   "origen": "meta-web"
 }

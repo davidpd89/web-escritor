@@ -4,39 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta novela gráfica infantil se dirige a quienes buscan aventuras fantásticas relacionadas con los dinosaurios. Su presentación en formato de cómic la diferencia de los libros informativos y de las novelas narradas únicamente mediante prosa.",
+      "texto": "El pasado prehistórico recibe a Jack y Annie antes de que sepan de dónde salió la casa del árbol. De 6 a 9 años, el riesgo es no volver antes del anochecer y acabar como cena de un dinosaurio.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 176 páginas en castellano y corresponde a la edición de Vintage Espanol. Permite leer la novela gráfica en papel, con sus páginas reunidas en un volumen físico que puede guardarse junto a otros títulos de la colección.",
+      "modulo": "esta_edicion",
+      "texto": "Vintage Espanol estrena en novela gráfica la aventura prehistórica con ilustraciones de Kelly y Nichole Matthews. Mary Pope Osborne firma esta versión en castellano, en tapa blanda, publicada el 2027-01-26 con 176 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "editorial",
-        "titulo"
+        "sinopsis_editorial",
+        "autores",
+        "formato_edicion",
+        "fecha_publicacion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "176 páginas en cómic infantil sostienen el viaje prehistórico para 6 a 9 años, con ruta de 6 a 8 años en novela gráfica. Jack y Annie deben volver antes de anochecer, y ese plazo se cuenta en viñetas de Kelly y Nichole Matthews.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Caballero del Alba (Novela Gráfica) / The Knight at Dawn (Graphic Novel) (Magic Tree House Novela Gráfica) comparte autora, colección y formato, pero cambia los dinosaurios por una aventura de caballeros. Dinosaurios / Dinosaurs: Libro Informativo Complementario de Magic Tree House #1 Dinosaurios Al Atardecer (Magic Tree House: Exploradores) trata el mismo tema desde un enfoque informativo, en lugar de presentarlo como novela gráfica.",
+      "texto": "El Caballero del Alba (Novela Gráfica) / The Knight at Dawn (Graphic Novel) (Magic Tree House Novela Gráfica) comparte a Jack y Annie y a Mary Pope Osborne. Aquí la casa del árbol los lleva al pasado prehistórico, con dinosaurios y la vuelta antes de anochecer.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9798890989659",
-        "isbn-9798890989383"
+        "isbn-9798890989659"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d6c13e089a92116",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dd9938ba86cd4f7c",
+  "origen": "meta-web"
 }

@@ -4,75 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 12 años se sitúa esta edición coleccionista de Bram Stoker, pensada para quien busca el relato gótico del viaje a Transilvania y la persecución encabezada por el profesor Van Helsing. Encaja con lectores de terror clásico que prefieran una presentación ilustrada.",
+      "texto": "Transilvania e Inglaterra conectan al joven abogado, el aristócrata y el profesor Van Helsing. Bram Stoker construye una cacería contra una presencia antigua que acecha en la noche.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Marcada a partir de 12 años, la obra gira en torno a ataques inexplicables, una enfermedad misteriosa y la caza de un vampiro. La editorial la encuadra en terror y novelas juveniles, con el componente gótico propio del personaje.",
+      "texto": "A partir de 12 años se recomienda esta historia de ataques inexplicables y enfermedad misteriosa en Inglaterra. El terror gótico procede de la fuerza antigua perseguida por Van Helsing.",
       "evidencias": [
         "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Novela de terror catalogada también en novelas juveniles, articula el avance entre el acuerdo en Transilvania y la amenaza en Inglaterra. El sello Molino respalda esta tirada fechada el 2026-10-29.",
+      "texto": "Transilvania, un joven abogado y un aristócrata enigmático abren el viaje que luego sacude Inglaterra con ataques inexplicables. Van Helsing lidera la cacería contra la presencia antigua que acecha en la noche. Amazon lo coloca en terror gótico y en juvenil desde 12 años, con recomendación a partir de 12 años.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Molino publica esta edición coleccionista de 472 páginas en castellano con encuadernación en tapa dura. Incorpora ilustraciones de Adara Sánchez y cantos tintados sobre el texto de Bram Stoker.",
+      "texto": "Adara Sánchez ilustra la edición coleccionista de Molino, con cantos tintados y tapa dura. Bram Stoker ocupa 472 páginas entre Transilvania, Inglaterra y el grupo de Van Helsing. También consta en Kindle y audiolibro, con publicación el 29 de octubre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "editorial",
         "edicion",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura reúne los acabados coleccionistas de 472 páginas en Molino, mientras Kindle ofrece lectura en pantalla y Audiolibro permite escuchar la historia. El formato físico conserva el trabajo gráfico de la edición; el audio prescinde de la página.",
-      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Cuentos góticos (Álbumes ilustrados) comparte la atmósfera gótica y la firma de Bram Stoker, pero Drácula (edición coleccionista) sostiene una única novela de 472 páginas en lugar de piezas breves variadas. Frente a Invisible (edición Luna), centrada en el acoso y el aislamiento cotidiano, este título mantiene el conflicto con un vampiro y la cacería de Van Helsing.",
+      "texto": "Cuentos góticos (Álbumes ilustrados) reúne textos góticos de autores como Mary Shelley, Edgar Allan Poe y Bram Stoker. Frente a esa antología, este Drácula sigue una sola cacería liderada por Van Helsing.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414073575",
-        "isbn-9788419514318"
+        "isbn-9788414073575"
       ]
     }
   ],
-  "descartados": [
-    "edad_y_formato: módulo no permitido"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "d87d117b1776ece1",
-  "origen": "gemini-web"
+  "fuente_hash": "d5967e33c5fc1384",
+  "origen": "meta-web"
 }

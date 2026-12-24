@@ -4,40 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una canción para Lya lleva el número 29 en el título de George R. R. Martin. La editorial lo incluye en ciencia ficción, dentro de un volumen de bolsillo.",
+      "texto": "La editorial incluye Una canción para Lya: 29 en cómic y novela gráfica además de ciencia ficción, un cruce que define a su lector adulto. George R. R. Martin firma este volumen publicado el 2022-02-02.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "352 páginas suma Una canción para Lya en libro de bolsillo. Tapa blanda es el formato recogido por Ediciones Gigamesh.",
-      "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
-        "editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Canciones de sombras y estrellas: 30 sigue la numeración cercana a Una canción para Lya: 29. Ambos títulos de George R. R. Martin se presentan como volúmenes numerados, no como una sola novela.",
+      "texto": "Canciones que cantan los muertos: 32 comparte autor, George R. R. Martin, y numeración posterior a este 29. Una canción para Lya: 29 se clasifica en ciencia ficción y tiene 352 páginas.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "titulo",
-        "autores"
+        "genero_amazon",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788417507565"
+        "isbn-9788418701177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b4b98a398530deb",
+  "fuente_hash": "fac253d98db717d9",
   "origen": "meta-web"
 }
