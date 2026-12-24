@@ -64,7 +64,7 @@ class IndicesComponenteComunTests(unittest.TestCase):
 
     def test_los_dos_indices_comparten_filtro_y_recuentos(self):
         rows = [{'categories': ['editorial-a', 'editorial-b'], 'groups': ['novela'], 'owners': ['A', 'B'], 'dates': ['2020-01-01'], 'latest': '2020-01-01',
-                 'pairs': [('editorial', 'editorial-a'), ('editorial', 'editorial-b')]}] * 6
+                 'pairs': [('editorial', 'editorial-a'), ('editorial', 'editorial-b')], 'genres': []}] * 6
         data = {'categorias': []}
         counts = BRC.hub_facet_counts(rows)
         autores = BRC.render_hub_filters(data, rows, counts, BRC.author_hub_spec())

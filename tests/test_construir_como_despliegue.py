@@ -32,7 +32,19 @@ class ConstruirComoDespliegue(unittest.TestCase):
             self.assertNotIn('--solo-construir', texto, f'{wf.name}: usa {ACCION}, no la cadena a mano')
         accion = (ROOT / ACCION / 'action.yml').read_text(encoding='utf-8')
         self.assertIn('CATALOGO_HOY: ${{ inputs.hoy }}', accion)
-        self.assertIn('materializar_generados.py --solo-construir', accion)
+        self.assertIn('materializar_generados.py --asegurar', accion)
+        # Rehacer siempre la cadena costaba 9-10 min por despliegue aunque la caché acertara (24/12).
+        self.assertNotIn('--solo-construir', accion)
+
+    def test_el_dia_se_fija_antes_de_materializar(self):
+        # El día entra en la huella: fijado después, la caché podría ser de otro día (medianoche, auditoría de ayer).
+        accion = yaml.safe_load((ROOT / ACCION / 'action.yml').read_text(encoding='utf-8'))
+        pasos = accion['runs']['steps']
+        fija = next(i for i, p in enumerate(pasos) if 'CATALOGO_HOY=' in str(p.get('run', '')))
+        materializa = next(i for i, p in enumerate(pasos) if p.get('uses') == './.github/actions/materializar')
+        self.assertLess(fija, materializa)
+        self.assertEqual(pasos[fija]['env'], {'HOY': '${{ inputs.hoy }}'})
+        self.assertIn('GITHUB_ENV', pasos[fija]['run'])
 
     def test_despliegue_y_auditoria_usan_la_accion(self):
         usos = {(wf, job) for wf, job, pasos in jobs() if any(p.get('uses') == ACCION for p in pasos)}

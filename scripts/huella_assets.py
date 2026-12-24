@@ -68,6 +68,15 @@ def aplicar(dist: Path, *, escribir: bool = True) -> dict:
 
     huella: dict[Path, str] = {}
     en_curso: set[Path] = set()
+    # El dist no cambia mientras se calcula y casi todas las páginas citan los mismos assets con ruta absoluta:
+    # resolver cada cita en el disco eran 860.280 `resolve()` para 132 assets, casi 4 min por construcción (24/12).
+    resueltos: dict[tuple[Path | None, str], Path | None] = {}
+
+    def resolver(p: Path, ref: str) -> Path | None:
+        clave = (None if ref.startswith('/') else p.parent, ref)
+        if clave not in resueltos:
+            resueltos[clave] = _resolver(dist, p, ref)
+        return resueltos[clave]
 
     def reescribir(p: Path, contenido: str) -> tuple[str, int, list[str]]:
         cambios = 0
@@ -75,7 +84,7 @@ def aplicar(dist: Path, *, escribir: bool = True) -> dict:
 
         def sub(m: re.Match) -> str:
             nonlocal cambios
-            destino = _resolver(dist, p, m.group('ref'))
+            destino = resolver(p, m.group('ref'))
             if destino is None:
                 sueltas.append(m.group(0))
                 return m.group(0)

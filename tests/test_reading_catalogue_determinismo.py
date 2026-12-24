@@ -23,7 +23,7 @@ rows = []
 for owners in owners_by_row:
     extra = ["editorial-" + brc.slugify(o) for o in owners]
     rows.append({"categories": extra, "groups": [], "owners": owners, "dates": ["2020-01-01"], "latest": "2020-01-01",
-                 "pairs": [("editorial", v) for v in extra]})
+                 "pairs": [("editorial", v) for v in extra], "genres": []})
 data = {"categorias": []}
 sys.stdout.write(brc.render_author_filters(data, rows, brc.author_facet_counts(rows)))
 '''

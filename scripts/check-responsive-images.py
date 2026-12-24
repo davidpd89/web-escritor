@@ -38,6 +38,7 @@ import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado e
 import reading_cover_store as cover_store  # noqa: E402  (portadas servidas desde el almacén externo)
 import argparse
 import subprocess
+from concurrent.futures import ProcessPoolExecutor
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse, unquote
@@ -57,18 +58,11 @@ class TagParser(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.tags: list[tuple[str, dict[str, str], int]] = []
+        self.noindex = False
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         if tag in ('img', 'source'):
             self.tags.append((tag, {key.lower(): value or '' for key, value in attrs}, self.getpos()[0]))
-
-
-class RobotsParser(HTMLParser):
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.noindex = False
-
-    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         if tag != 'meta':
             return
         values = {key.lower(): (value or '').strip().lower() for key, value in attrs}
@@ -80,18 +74,19 @@ class RobotsParser(HTMLParser):
 ICON_CLASS_HINTS = ("icon", "avatar", "logo", "badge", "emoji")
 
 
-def parse_tags(html: str) -> list[tuple[str, dict[str, str], int]]:
+def parse(html: str) -> TagParser:
     parser = TagParser()
     parser.feed(html)
     parser.close()
-    return parser.tags
+    return parser
+
+
+def parse_tags(html: str) -> list[tuple[str, dict[str, str], int]]:
+    return parse(html).tags
 
 
 def is_noindex(html: str) -> bool:
-    parser = RobotsParser()
-    parser.feed(html)
-    parser.close()
-    return parser.noindex
+    return parse(html).noindex
 
 
 def is_decorative_or_icon(attrs: dict[str, str], src: str) -> bool:
@@ -142,12 +137,13 @@ def parse_srcset(value: str) -> list[tuple[str, str]]:
 
 def audit_file(path: Path, root: Path) -> list[str]:
     html = path.read_text(encoding="utf-8", errors="replace")
-    if is_noindex(html):
+    parsed = parse(html)  # una sola pasada: robots y etiquetas (dos eran 5-10 min con 32.000 paginas, 24/12)
+    if parsed.noindex:
         return []  # el gate cubre superficie publica indexable
     rel = path.relative_to(root).as_posix()
     errors: list[str] = []
 
-    tags = parse_tags(html)
+    tags = parsed.tags
     for _tag, attrs, line in (t for t in tags if t[0] == 'img'):
         src = attrs.get("src", "")
 
@@ -202,6 +198,19 @@ def tracked_html(root: Path) -> list[Path]:
     return paths
 
 
+def _audit(args: tuple[Path, Path]) -> list[str]:
+    return audit_file(*args)
+
+
+def audit_pages(pages: list[Path], root: Path) -> list[str]:
+    """Cada pagina es independiente: se reparten entre los nucleos y el informe sale en el mismo orden."""
+    trabajo = [(page, root) for page in pages]
+    if len(trabajo) < 500:
+        return [e for t in trabajo for e in _audit(t)]
+    with ProcessPoolExecutor(max_workers=min(4, _os.cpu_count() or 1)) as pool:
+        return [e for errores in pool.map(_audit, trabajo, chunksize=100) for e in errores]
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--root", default=str(ROOT))
@@ -210,9 +219,7 @@ def main() -> int:
     root = Path(args.root).resolve()
 
     pages = tracked_html(root)
-    all_errors: list[str] = []
-    for page in pages:
-        all_errors.extend(audit_file(page, root))
+    all_errors = audit_pages(pages, root)
 
     by_kind: dict[str, int] = {}
     for e in all_errors:

@@ -181,14 +181,14 @@ class DespliegueTest(unittest.TestCase):
     def test_lo_generado_se_rehace_con_el_dia_antes_de_publicar(self):
         pasos = self.pasos_build()
         nombres = [p.get('name', '') for p in pasos]
-        rehacer = nombres.index('Rehacer lo generado con el día')
+        rehacer = nombres.index('Asegurar lo generado con el día')
         self.assertLess(nombres.index('Materializar generados'), rehacer)
         self.assertLess(rehacer, nombres.index('Build public artifact (allowlist-first)'))
         self.assertEqual(pasos[rehacer]['env']['CATALOGO_HOY'], '${{ inputs.hoy }}')  # = steps.hoy.outputs.hoy
         # la cadena acaba en `npx --no-install pagefind`: Node y el lockfile instalados antes de rehacer
-        self.assertLess(nombres.index('Set up Node'), rehacer)
+        self.assertLess(nombres.index('Set up Node'), nombres.index('Materializar generados'))
         npm = nombres.index('Instalar Pagefind (lockfile)')
-        self.assertLess(npm, rehacer)
+        self.assertLess(npm, nombres.index('Materializar generados'))
         self.assertIn('npm ci', pasos[npm]['run'])
 
 
