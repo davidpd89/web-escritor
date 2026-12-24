@@ -26,7 +26,7 @@ publication = publisher.publication
 UTC = timezone.utc
 DIA = datetime(2026, 12, 17, 11, 0, tzinfo=UTC)      # 12:00 en Madrid: de día
 RAMA = 'automation/reading-catalogue-2026-12-17-50117773869'
-OBLIGATORIOS = {'Required merge gate', 'lighthouse'}
+OBLIGATORIOS = {'Required merge gate', 'public-artifact-contract'}
 ENTORNO = {'GITHUB_REPOSITORY': 'o/r', 'GITHUB_SHA': 'main2', 'GITHUB_RUN_ID': '100', 'GITHUB_RUN_ATTEMPT': '1'}
 
 
@@ -44,7 +44,7 @@ def gh_falso(*, previa='failure', intento_previo='failure', estado='failure', de
         if args[:2] == ('pr', 'list'):
             return json.dumps([{'number': 2407, 'headRefName': rama, 'headRefOid': 'cabeza1'}])
         if args[-1].endswith('/status?per_page=100'):
-            return json.dumps([{'statuses': [{'context': 'lighthouse', 'state': estado, 'description': descripcion}]}])
+            return json.dumps([{'statuses': [{'context': 'public-artifact-contract', 'state': estado, 'description': descripcion}]}])
         if '/check-runs' in args[-1]:
             return json.dumps([{'check_runs': []}])
         raise AssertionError(args)
@@ -115,16 +115,16 @@ class PublicacionInterrumpida(unittest.TestCase):
         informes = []
 
         def interna(*_a, abiertos, **_k):
-            abiertos[('o/r', 'sha', 'lighthouse')] = 'u1'
-            abiertos[('o/r', 'sha', 'pa11y-baseline')] = 'u2'
-            abiertos.pop(('o/r', 'sha', 'pa11y-baseline'))  # este sí tuvo veredicto
+            abiertos[('o/r', 'sha', 'public-artifact-contract')] = 'u1'
+            abiertos[('o/r', 'sha', 'Marcadores de salto de CI')] = 'u2'
+            abiertos.pop(('o/r', 'sha', 'Marcadores de salto de CI'))  # este sí tuvo veredicto
             raise publication.PrAbierta('CI timed out')
 
         with patch.object(publication, '_publish_generated', interna), \
                 patch.object(publication, 'report_job', lambda *a, **k: informes.append((a, k))):
             with self.assertRaises(publication.PrAbierta):
                 publication.publish_generated(RAMA, lambda _: True, ['lighthouse-ci.yml'])
-        self.assertEqual(informes, [(('o/r', 'sha', 'lighthouse', 'error', 'u1'),
+        self.assertEqual(informes, [(('o/r', 'sha', 'public-artifact-contract', 'error', 'u1'),
                                      {'description': publication.INTERRUMPIDA})])
 
     def test_con_veredicto_no_toca_nada(self):
@@ -138,24 +138,24 @@ class PublicacionInterrumpida(unittest.TestCase):
         ahora = DIA
         viejo = (ahora - timedelta(hours=3)).isoformat().replace('+00:00', 'Z')
         nuevo = (ahora - timedelta(minutes=5)).isoformat().replace('+00:00', 'Z')
-        estados = [{'context': 'lighthouse', 'state': 'pending', 'updated_at': viejo, 'target_url': 'u'},
-                   {'context': 'pa11y-baseline', 'state': 'pending', 'updated_at': nuevo},
-                   {'context': 'reflow-sitewide', 'state': 'success', 'updated_at': viejo},
+        estados = [{'context': 'public-artifact-contract', 'state': 'pending', 'updated_at': viejo, 'target_url': 'u'},
+                   {'context': 'Marcadores de salto de CI', 'state': 'pending', 'updated_at': nuevo},
+                   {'context': 'Required merge gate', 'state': 'success', 'updated_at': viejo},
                    {'context': 'CodeRabbit', 'state': 'pending', 'updated_at': viejo}]
         informes = []
         with patch.object(publication, 'gh', lambda *a: json.dumps([{'statuses': estados}])), \
                 patch.object(publication, 'report_job', lambda *a, **k: informes.append((a, k))):
             cerrados = publication.cerrar_pendientes_viejos('o/r', 'sha', 5400, ahora)
-        self.assertEqual(cerrados, ['lighthouse'])
-        self.assertEqual(informes, [(('o/r', 'sha', 'lighthouse', 'error', 'u'),
+        self.assertEqual(cerrados, ['public-artifact-contract'])
+        self.assertEqual(informes, [(('o/r', 'sha', 'public-artifact-contract', 'error', 'u'),
                                      {'description': publication.INTERRUMPIDA})])
         self.assertNotIn('success', [a[3] for a, _ in informes])
 
     def test_failed_checks_no_cuenta_una_interrupcion_como_rojo(self):
-        estados = [{'context': 'lighthouse', 'state': 'error', 'description': publication.INTERRUMPIDA},
-                   {'context': 'pa11y-baseline', 'state': 'failure', 'description': 'x'}]
+        estados = [{'context': 'public-artifact-contract', 'state': 'error', 'description': publication.INTERRUMPIDA},
+                   {'context': 'Marcadores de salto de CI', 'state': 'failure', 'description': 'x'}]
         with patch.object(publication, 'gh', lambda *a: json.dumps([{'statuses': estados}])):
-            self.assertEqual(publisher.failed_checks('o/r', 'sha'), ['pa11y-baseline'])
+            self.assertEqual(publisher.failed_checks('o/r', 'sha'), ['Marcadores de salto de CI'])
 
 
 class TextosInterrumpidos(unittest.TestCase):
@@ -175,7 +175,7 @@ class TextosInterrumpidos(unittest.TestCase):
                                        {'number': 10, 'headRefName': 'automation/reading-catalogue-textos-1',
                                         'headRefOid': 'b'}])
 
-                cerrar_pendientes_viejos = staticmethod(lambda repo, sha, plazo: ['lighthouse'] if sha == 'b' else [])
+                cerrar_pendientes_viejos = staticmethod(lambda repo, sha, plazo: ['public-artifact-contract'] if sha == 'b' else [])
 
             plazo_ci = staticmethod(lambda: 5400)
 

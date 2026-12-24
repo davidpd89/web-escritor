@@ -33,11 +33,11 @@ class RequiredJobsExistenTest(unittest.TestCase):
             for contexto in contextos:
                 self.assertTrue(any(p.fullmatch(contexto) for p in patrones), (workflow, contexto))
 
-    def test_content_indexes_cubre_los_grupos_de_la_matriz(self):
-        texto = (ROOT / '.github' / 'workflows' / 'content-index-check.yml').read_text(encoding='utf-8')
-        grupos = json.loads(re.search(r"\|\| '(\[.+?\])'", texto).group(1))
-        esperados = {f'content-indexes ({g})' for g in grupos}
-        self.assertEqual(esperados, set(module.REQUIRED_JOBS['content-index-check.yml']))
+    def test_solo_exige_lo_que_exige_el_ruleset(self):
+        """24/12: el publicador exigía nueve flujos y el ruleset dos; un enlace externo caído dejaba la noche sin libros."""
+        pr = json.loads((ROOT / 'config' / 'checks-requeridos.json').read_text(encoding='utf-8'))['pr']
+        self.assertEqual(set(module.WORKFLOWS), set(pr['workflows']))
+        self.assertLessEqual(set(pr['requeridos']), module.required_contexts())
 
 
 class ComprobarRulesetTest(unittest.TestCase):

@@ -175,10 +175,10 @@ scenario(skipped_job=True)
 scenario(skipped_job=True, plan_job='success')
 # Un plan caído no autoriza saltos: el job tendría que haber corrido.
 scenario(skipped_job=True, plan_job='failure')
-reused = module.WORKFLOWS[:4]
+reused = module.WORKFLOWS
 scenario(pr_runs=reused)
 scenario(reused[0], pr_runs=reused)
-scenario(pr_runs=reused[2:], blocked=reused[:2])
+scenario(pr_runs=reused[1:], blocked=reused[:1])
 scenario(conflict=True)
 # A job record that lags behind its completed run is awaited, not reported as failed.
 scenario(lagging_job=2)
