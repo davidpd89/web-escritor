@@ -12,6 +12,13 @@ def run(i, nombre, evento, creado, inicio, fin, conclusion='success', status='co
             'updated_at': fin, 'conclusion': conclusion, 'status': status}
 
 
+class ReservaDeCupo(unittest.TestCase):
+    def test_a_reserved_quota_leaves_the_run_without_detail(self):
+        def api(ruta):
+            raise ca.gh_listas.CupoBajo(ruta)
+        self.assertIsNone(ca.jobs_de(1, api))
+
+
 class Resumir(unittest.TestCase):
     def test_groups_by_workflow_and_event_with_queue_and_wall_minutes(self):
         runs = [
