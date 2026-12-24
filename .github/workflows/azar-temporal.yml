@@ -1,0 +1,24 @@
+name: Recorridos al azar (temporal)
+on:
+  push:
+    branches: ['qa/azar-**']
+permissions:
+  contents: read
+jobs:
+  azar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        perfil: ['chromium|escritorio|1', 'webkit|escritorio|1', 'chromium|Pixel 7|4', 'webkit|iPhone 13|1']
+        semilla: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: qa-azar
+      - run: |
+          cd qa-azar && npm init -y >/dev/null && npm i playwright@1 >/dev/null 2>&1
+          IFS='|' read -r motor nombre ralenti <<< "${{ matrix.perfil }}"
+          npx playwright install --with-deps "$motor" >/dev/null 2>&1
+          timeout 1200 node azar.mjs "$motor" "$nombre" ${{ matrix.semilla }} 60 "$ralenti" | cut -c1-1500
