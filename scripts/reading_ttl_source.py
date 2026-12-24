@@ -20,6 +20,7 @@ from reading_editorial_sources import SourceError, editorial_excerpt, editorial_
 from reading_generic_source import _euros, _format, _text
 from reading_catalogue_publishers import clean_group
 from reading_intake_core import clean_title, edition_date, isbn13, normalize_text
+from reading_titles import fix_mojibake
 
 HOST = 'www.todostuslibros.com'
 PRODUCT_PATH = re.compile(r'/libros/[a-z0-9-]+_(97[89][0-9-]{10,14})')
@@ -152,7 +153,7 @@ def ttl_publisher(document: str) -> tuple[str, str]:
     publisher = LEGAL.sub('', _dd(document, 'Editorial')).strip()
     maker = MAKER.search(document)
     group = LEGAL.sub('', re.sub(r'\s*\(.*?\)', '', html.unescape(maker.group(1)))).strip(' ,') if maker else ''
-    return publisher, group
+    return fix_mojibake(publisher), fix_mojibake(group)
 
 
 def ttl_canonical(document: str) -> str:

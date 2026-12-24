@@ -11,6 +11,7 @@ import re
 from urllib.parse import urlsplit
 
 from reading_intake_core import normalize_text
+from reading_titles import fix_mojibake
 
 SMALL_WORDS = {'de', 'del', 'la', 'las', 'el', 'los', 'y', 'e', 'en', 'para', 'a', 'i'}
 GROUPS = {'www.penguinlibros.com': 'Penguin Random House Grupo Editorial', 'www.planetadelibros.com': 'Grupo Planeta'}
@@ -77,7 +78,8 @@ _GROUP_LABEL = re.compile(r'(?:nombre(?: de la empresa)?|raz[oó]n social|empres
 
 def clean_group(text: str) -> str:
     """El grupo editorial limpio, o '' si no tiene pinta de nombre (letras, cifras y puntuación de razón social)."""
-    text = re.sub(r'[﻿​-‍⁠]', '', text or '').strip()
+    # UTF-8 leído como Windows-1252 («KÃ³kinos», 24/12): así llegaba el grupo a la ficha y al listado de sellos.
+    text = re.sub(r'[﻿​-‍⁠]', '', fix_mojibake(text or '')).strip()
     text = _GROUP_LABEL.sub('', text, count=1).strip().rstrip('.').strip() if _GROUP_LABEL.match(text) else text
     return text if _VALID_GROUP.fullmatch(text) else ''
 
