@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un recorrido alfabético por las emociones define Viaje al mundo de las emociones (de la A a la Z) (Cuentos que cuentan), concebido para lectura infantil. Ana Serna Vara estructura el volumen en 48 páginas pensadas para acercar el vocabulario afectivo a los más pequeños.",
+      "texto": "Kandi, Bruno, Tritri, Nico, Julie y Leo suben a un globo para reconocer alegría, miedo, rabia, tristeza, curiosidad y gratitud. A partir de 4 años, cada parada presenta una emoción en situaciones cotidianas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "48 páginas en tapa dura de Penguin Kids, para lectoras y lectores a partir de 4 años. Ana Serna Vara ordena las emociones de la A a la Z dentro de Cuentos que cuentan, en paradas del globo.",
+      "evidencias": [
         "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "edad_recomendada",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Kids ofrece este ejemplar en tapa dura con 48 páginas en castellano y fecha de publicación del 14 de enero de 2027. No figuran variantes en bolsillo, Kindle ni audiolibro asociadas a este ISBN.",
+      "modulo": "lecturas_afines",
+      "texto": "Emociones: Cuentos infantiles para comprender lo que sentimos: 2 (APRENDE), de Pau Ju y Ric Caralca, enumera 19 emociones en otros tantos mundos. Ana Serna Vara ordena las suyas alfabéticamente durante un trayecto en globo protagonizado por Kandi y Leo, entre otros niños.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388410109"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7db4722929053c93",
-  "origen": "gemini-web"
+  "fuente_hash": "d26db43ad1604a23",
+  "origen": "meta-web"
 }

@@ -1,33 +1,39 @@
 {
   "id": "isbn-9791387521547",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maria Jesus Zamora concentra en la palabra Estigma su libro publicado por Abada Editores el 2027-01-13. Quien lee historia en castellano tiene en ese único término el eje anunciado, sin subtítulo que acote época o lugar.",
+      "texto": "Brujas, hechiceras, pícaras y viudas de los siglos XVI y XVII son el centro de Estigma, de Maria Jesus Zamora. Su lectura conviene a quien examine honra, marginación y violencia sobre mujeres en la sociedad hispánica.",
       "evidencias": [
-        "autores",
+        "sinopsis_editorial",
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Honra e infamia se revisan desde literatura, historia, antropología y estudios de género. Maria Jesus Zamora pregunta quién señaló a brujas, hechiceras, pícaras o viudas y qué intereses sostuvieron ese descrédito.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El género en público: Historias, mujeres, biologías (Serie General Universitaria) se acerca por su mirada histórica y social. Estigma, de Maria Jesus Zamora, se anuncia con un título mucho más escueto y sin subtítulo.",
+      "texto": "Creadoras y protagonistas: mujeres en el cine y la televisión españoles de los años setenta mira a mujeres en pantallas españolas. Estigma se desplaza a la cultura áurea, con sospechas sobre la honra y marcas impuestas a numerosas mujeres.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387639495"
+        "isbn-9788491925989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd48b27464c2c08e",
+  "fuente_hash": "ff85810ac1db3f4e",
   "origen": "meta-web"
 }

@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desnuda pertenece a la poesía y se orienta a lectores adultos interesados en este tipo de escritura. Concepción Corcobado Márquez firma una obra cuyo título remite a la desnudez como imagen central, publicada por Editamás, Edición de Contenidos Digitales.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Desnuda se presenta en tapa blanda y tiene 140 páginas. La edición en castellano de Editamás, Edición de Contenidos Digitales recoge la obra poética de Concepción Corcobado Márquez en un volumen identificado con el ISBN 9791388219283.",
+      "texto": "Concepción Corcobado Márquez reúne en Desnuda 140 páginas clasificadas en poesía antigua, clásica y medieval. Editamás, Edición de Contenidos Digitales lo publica en castellano el 3 de diciembre de 2026, en un volumen de 15 × 0.6 × 22 cm. Quien busca un poemario breve de una sola autora, situado en ese marco temporal, tiene aquí sus datos de partida.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "medidas_y_peso"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "120 poemas para Pablo de Rokha reúne poemas dirigidos a Pablo de Rokha y a varios autores, frente a la autoría única de Concepción Corcobado Márquez en Desnuda. Al Filo del Crepúsculo, de Dhilma Nya Ponce, comparte el terreno poético sin ese marco de poesía antigua, clásica y medieval.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "genero_amazon",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781312778887",
+        "isbn-9789997926937"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "246ac44bc00b4f3c",
-  "origen": "copilot-web"
+  "fuente_hash": "b324eb8bbf61ec23",
+  "origen": "meta-web"
 }

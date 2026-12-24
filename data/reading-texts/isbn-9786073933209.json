@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sofía da nombre a Los Amores de Sofía (Novela) / The Loves of Sofía (a Novel), de Guadalupe Loaeza. La novela se anuncia también en inglés en el título, aunque el texto de esta edición está en castellano.",
+      "texto": "Tercera parte de la saga iniciada con Las yeguas finas: Sofía cumple dieciocho años tras el Colegio Francés. Quien siga a Guadalupe Loaeza llega aquí a su trabajo en la embajada de Uruguay y a una estancia en París.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tres vías hay para leer a Sofía en la novela de Guadalupe Loaeza: tapa blanda, Kindle y Audiolibro. La impresa suma 216 páginas, salió en diciembre de 2026 y lleva el ISBN 9786073933209.",
+      "modulo": "encaje_documentado",
+      "texto": "Romance histórico situado en el París de 1966, antes del Mayo francés, con pretendientes y un jefe en la embajada. Ilusiones y desengaños prueban lo que Sofía creía saber del amor hasta el hombre con quien se casará.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los amores paralelos (Novela), de Mayte Uceda, sigue a Estefanía y Selina en Oviedo entre imágenes religiosas y matrimonio ideal. Los Amores de Sofía (Novela) / The Loves of Sofía (a Novel) continúa una saga y traslada a Sofía al París de 1966, frente a ese entorno ovetense.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408331858"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e1f43ef592614f3",
+  "fuente_hash": "fec32cc1eb0dc82b",
   "origen": "meta-web"
 }

@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Al fin y al cabo: 2 (Narrativa) pertenece a la narrativa contemporánea y se dirige a lectores adultos de ficción literaria. Lourdes Oñederra Olaizola firma esta obra publicada por Betagarri Liburuak. El título la identifica como el n.º 2 dentro de una referencia editorial de narrativa, sin establecer por sí mismo una continuidad argumental.",
+      "texto": "Una madre de 79 años y su única hija de 54 protagonizan cuatro de los cinco capítulos en un único día. Lourdes Oñederra Olaizola concentra en 152 páginas distancia física y emotiva, afecto, dudas y recelos entre ambas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Al fin y al cabo: 2 (Narrativa) cuenta con 152 páginas en tapa blanda. Betagarri Liburuak publicó el volumen de Lourdes Oñederra Olaizola en castellano el 2026-12-04. La edición corresponde a esa presentación impresa y mantiene la identificación 2 (Narrativa) en el título.",
+      "modulo": "encaje_documentado",
+      "texto": "Siete años separan el último capítulo, con 86 y 61 años, de los anteriores, y ese salto ordena la memoria familiar. Franquismo, Guerra Civil y terrorismo de ETA aparecen fragmentarios, con el silencio como resultado común.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Años de vida (NE) (Carrachinas) sigue a una familia marcada por la Guerra Civil. Al fin y al cabo: 2 (Narrativa) reduce el foco a madre e hija y suma el terrorismo de ETA y la historia reciente del País Vasco.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416461837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ab571d883932811",
-  "origen": "copilot-web"
+  "fuente_hash": "f46571f5f7c285f4",
+  "origen": "meta-web"
 }

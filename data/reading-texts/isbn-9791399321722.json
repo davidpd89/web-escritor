@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ferrol en las novelas de Guillermo Llorca, de Aurora Vázquez Aneiros, pone una ciudad y un novelista en el centro. Quien sigue la obra de Guillermo Llorca o el Ferrol literario encuentra ese cruce en el título.",
+      "texto": "Ferrol y las novelas de Guillermo Llorca marcan el punto de partida de Aurora Vázquez Aneiros en 136 páginas. Sirve a quien quiere recorrer edificios emblemáticos y lugares singulares de esa ciudad desde su presencia literaria.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "136 páginas en tapa blanda de Publicaciones Arenas forman la edición en castellano. Es el único formato disponible.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Edificios emblemáticos y espacios urbanos singulares de Ferrol articulan el recorrido visual. El enfoque une el lugar físico con las novelas de Guillermo Llorca citadas en el título.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tierras de Almería, de José Navarro Ballesteros, también titula con un territorio, pero sin un novelista asociado como Guillermo Llorca. Cultura herida, de Cristina Moreiras Menor, plantea un tema cultural sin ciudad en el título.",
+      "texto": "Cultura herida, de Cristina Moreiras Menor, comparte el interés por la cultura española desde otro ángulo, sin el recorrido urbano por Ferrol. Europeana: Una breve historia del siglo XX: 24 (Serie menor), de Patrik Ouredník, amplía la mirada a un siglo europeo frente al foco local en Guillermo Llorca.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370331726",
-        "isbn-9788412637359"
+        "isbn-9788410171947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "059e6003771087fa",
+  "fuente_hash": "fbeb7c4e1e3f2991",
   "origen": "meta-web"
 }

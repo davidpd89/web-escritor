@@ -4,30 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Óscar Figueruelo Burrieza firma Estraperlo dentro de la novela histórica, con un recorrido amplio en su extensión. Resulta adecuado para lectores habituados a tramas largas que cruzan historia y narrativa contemporánea.",
+      "texto": "Óscar Figueruelo Burrieza firma Estraperlo, una novela contemporánea de 620 páginas publicada por Salto Al Vacío0. Su extensión marca la decisión principal frente a novelas breves del mismo género.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Seiscientas veinte páginas concentra Estraperlo en su edición de tapa blanda con Salto Al Vacío0. Solo aparece ese formato en la ficha, sin edición digital ni en tapa dura.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "A oscuras (Andanzas), de Thomas Pynchon comparte con Estraperlo el peso de la prosa extensa, aunque con un tono y una tradición distintos de la novela histórica. 6:01, de Miguel Angel Felipe ofrece una alternativa narrativa breve frente al volumen de esta obra.",
+      "texto": "6:01, de Miguel Angel Felipe, y A oscuras (Andanzas), de Thomas Pynchon, aparecen como comparaciones de ficción contemporánea para Estraperlo. Frente a esos títulos, el dato distintivo aquí son las 620 páginas de Óscar Figueruelo Burrieza en Salto Al Vacío0.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "autores",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9781678189235",
@@ -37,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9db4c31b41787b53",
-  "origen": "gemini-web"
+  "fuente_hash": "34aaa9c8aac914c8",
+  "origen": "meta-web"
 }

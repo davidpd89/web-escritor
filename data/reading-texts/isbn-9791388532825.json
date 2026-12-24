@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hijos de Nareth es una obra de Eva Wells incluida en narrativa contemporánea y clásicos. El título sitúa a Nareth como referencia central, mediante una relación de descendencia expresada en su formulación. La publicación pertenece al catálogo de Editorial Autografía y tiene una extensión de 300 páginas.",
+      "texto": "Nareth, Reino de la Memoria Eterna, se fractura cuando el rey Oannes manipula el tiempo para burlar el olvido. Eva Wells pone a una joven marcada por una profecía ancestral, la Heredera del Tiempo, ante ese desgarro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Autografía presenta Hijos de Nareth en un volumen de tapa blanda de 300 páginas. Esta publicación de Eva Wells está editada en castellano y lleva fecha de diciembre de 2026. La encuadernación flexible corresponde al formato recogido para el título.",
+      "modulo": "encaje_documentado",
+      "texto": "Mundos unidos que debieron permanecer separados y un tejido cósmico que se desgarra forman el conflicto central. La restauración del equilibrio recae en la Heredera del Tiempo frente a sombras que acechan Nareth.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Iberia Mítica 1 ambienta su misión en Tarsis, reino rico de una antigua Edad del Bronce entre alianzas, comercio y guerras del Gran Mar. Hijos de Nareth traslada la crisis a Nareth, Reino de la Memoria Eterna, fracturado cuando el rey Oannes manipula el tiempo para burlar el olvido. Allí la respuesta recae en la Heredera del Tiempo, marcada por una profecía ancestral.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388241413"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69b75a4e938c8e6e",
-  "origen": "copilot-web"
+  "fuente_hash": "c3e770169274c9e5",
+  "origen": "meta-web"
 }

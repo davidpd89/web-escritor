@@ -1,34 +1,38 @@
 {
   "id": "isbn-9791399295252",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La incursión aérea contra Tokio del 18 de abril de 1942 constituye el centro de Warbirds 03. b-25 mitchell - tormenta sobre tokyo. Richard D. Nolane y Vladimir Aleksic combinan los preparativos de la operación de Doolittle con un protagonista ficticio. El relato se orienta a lectores interesados en aviación militar e historia bélica narrada mediante cómic.",
+      "texto": "Dieciséis bombarderos B-25 Mitchell despegando del Hornet el 18 de abril de 1942 marcan la lectura de Richard D. Nolane y Vladimir Aleksic. Gustará a quien busque la incursión de Doolittle contada en cómic, con protagonista ficticio junto a Jimmy Doolittle.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Warbirds 03. b-25 mitchell - tormenta sobre tokyo se publica en tapa dura, con 56 páginas en castellano. Cascaborra presenta esta edición de Richard D. Nolane y Vladimir Aleksic con el ISBN 9791399295252. La fecha de publicación es el 2026-12-03.",
+      "modulo": "encaje_documentado",
+      "texto": "56 páginas bastan para los preparativos y la ejecución del ataque a Tokio tras Pearl Harbor. Después, el relato sitúa al B-25 en todos los frentes contra objetivos terrestres y marítimos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Johnny Red. El Hurricane (One Shot) también pone aviación de la Segunda Guerra Mundial en primer plano, pero en Stalingrado y con cazas soviéticos. Warbirds 03. b-25 mitchell - tormenta sobre tokyo se concentra en una misión concreta sobre Tokio y en un bombardero específico.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388003738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7191df08e2e59ba1",
-  "origen": "copilot-web"
+  "fuente_hash": "65c805a619de3fbb",
+  "origen": "meta-web"
 }

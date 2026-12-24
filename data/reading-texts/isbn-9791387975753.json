@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea sobre duelo y amistad a partir de la muerte de Marina, bióloga de aves. No encaja con quien espere ornitología técnica o thriller, porque el eje es manuscrito inconcluso sobre canto de pájaros y secretos familiares.",
+      "texto": "Julia, editora y amiga de Marina, toma su voz tras la muerte de la bióloga dedicada a las aves. Claudia Piñeiro pone el duelo y la amistad en el centro, con un manuscrito inconcluso sobre el canto de los pájaros.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone novela de 288 páginas donde Julia, amiga y editora, continúa manuscrito de Marina tras su muerte y se instala en quinta heredada. La premisa combina duelo, amistad y silencios que marcan una vida, con emergencia de una verdad oculta.",
+      "texto": "Una quinta heredada de Marina acoge el trabajo de Julia y hace emerger una verdad oculta toda una vida. Secretos familiares, mandatos y tensiones ideológicas convierten lo íntimo en político en 288 páginas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "sinopsis_editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El canto invisible (Hispánica) está en tapa blanda de Alfaguara con 288 páginas, en Kindle y en audiolibro. Con 288 páginas, la tapa blanda resulta ligera para lectura seguida del manuscrito sobre canto de pájaros. En Kindle cabe en el móvil y el audiolibro permite seguir la historia de Julia y Marina mientras se pasea.",
+      "modulo": "lecturas_afines",
+      "texto": "Agua pesada, de Pia Prezelj, también parte de una muerte cercana: Ida queda sola tras morir su marido en una comunidad rural. El canto invisible (Hispánica) desplaza el duelo a Julia y Marina, unidas por la edición y el canto de los pájaros.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399192155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9cbc3f03710c474d",
+  "fuente_hash": "1dace1fce8ed09b5",
   "origen": "meta-web"
 }

@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La octava planta, de Ricardo Romero Piqueras, pertenece a la narrativa contemporánea y figura también vinculada a la historia en su clasificación editorial. El título sitúa una planta concreta como referencia de la obra, publicada por Edin — Editores Independientes.",
+      "texto": "Olga huye en 1939, pasa por el gueto de Lodz y Auschwitz y después busca empezar de nuevo en Valencia. Ricardo Romero Piqueras desarrolla esa trayectoria de supervivencia y memoria en 320 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La octava planta tiene 320 páginas en tapa blanda, en una edición en castellano de Edin — Editores Independientes. El volumen de Ricardo Romero Piqueras está fechado en diciembre de 2026 y pertenece a la narrativa contemporánea.",
+      "modulo": "encaje_documentado",
+      "texto": "David encuentra a Olga durante su fuga y ambos hallan consuelo antes de la captura y deportación de ella. Tras la guerra, la aparente tranquilidad en España choca con recuerdos de dolor y pérdida que siguen acechándola.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Regreso a Trieste pregunta por lealtades y hogar tras la guerra de los Balcanes, con Alma de vuelta a Trieste. La octava planta sitúa el regreso en Valencia después de Auschwitz, con Olga enfrentada a lo que dejó atrás.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "autores",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388111075"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d32863fd0d1df4d1",
-  "origen": "copilot-web"
+  "fuente_hash": "4144fc80a4d168c5",
+  "origen": "meta-web"
 }

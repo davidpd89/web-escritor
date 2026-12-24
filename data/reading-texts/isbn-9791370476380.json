@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La herramienta que forjó un imperio se orienta a lectores adultos de novela histórica y aventuras. Carlos Fernández de Cañete Echegoyen firma esta obra, cuyo título sitúa una herramienta y su relación con la formación de un imperio como elementos centrales.",
+      "texto": "Inés de Utrera y tres galeones del siglo XVI articulan una lectura para quien sigue rutas imperiales entre el Caribe, Acapulco y Manila. Carlos Fernández de Cañete Echegoyen desarrolla ese trayecto en 446 páginas con corsarios, huracanes y calmas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La herramienta que forjó un imperio cuenta con 446 páginas en tapa blanda. Editorial Dykinson publica esta edición en castellano de Carlos Fernández de Cañete Echegoyen, identificada con el ISBN 9791370476380.",
+      "modulo": "encaje_documentado",
+      "texto": "Tres quillas nacidas en tres astilleros funcionan como biografía de los barcos y de Inés de Utrera, no como gesta de un héroe único. Fe, codicia, ley y fraude se cruzan en la ruta atlántica y pacífica del Imperio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La isla de la mujer dormida (edición limitada) (Campaña | Ahora por menos) sitúa su aventura marítima en el Egeo durante la Guerra Civil española. La herramienta que forjó un imperio retrocede al ocaso del siglo XVI y sigue tres galeones hasta Manila.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466390408"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23182207486f33b2",
-  "origen": "copilot-web"
+  "fuente_hash": "51af6d416529aa05",
+  "origen": "meta-web"
 }

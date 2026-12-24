@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Rioja de 1936 y el exilio tras la Guerra Civil sostienen una novela de Sergio Marrodán pensada para lectores atraídos por relatos de supervivencia y memoria familiar. Quien busque una intriga sin trasfondo bélico ni desarraigo encontrará aquí un conflicto constante.",
+      "texto": "La Rioja en 1936 abre la trayectoria de Tobías Luezas, acusado injustamente al estallar la Guerra Civil. Quien siga historias de huida, frente norte y exilio en Francia tendrá ese arco completo en 384 páginas.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Sergio Marrodán reconstruye la huida de Tobías Luezas desde las trincheras del frente norte hasta combatir en la Segunda Guerra Mundial. La premisa combina romance de origen desigual con crónica de guerra y pérdida en 384 páginas.",
+      "texto": "Sergio Marrodán combina novela bélica e histórica al llevar a Tobías desde las trincheras hasta combatir en la Segunda Guerra Mundial. El vínculo con la Mari, de clase social distinta, sostiene la parte íntima frente a la supervivencia.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para Nunca hablábamos de la guerra (Ediciones B), con 384 páginas en castellano. Ediciones B fija su publicación editorial para el 14 de enero de 2027.",
+      "modulo": "lecturas_afines",
+      "texto": "La isla de la mujer dormida (edición limitada) (Campaña | Ahora por menos) también cruza amor y Guerra Civil española, aunque Arturo Pérez-Reverte la sitúa en el Egeo. Nunca hablábamos de la guerra (Ediciones B) se desplaza de La Rioja al frente norte y a Francia.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466390408"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73b3db3fbc10cb10",
-  "origen": "gemini-web"
+  "fuente_hash": "80c877b0be2d3183",
+  "origen": "meta-web"
 }

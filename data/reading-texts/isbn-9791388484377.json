@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sean Lewis y Hayden Sherman firman Sobre Serpientes, un cómic clasificado en Fantasía y Aventuras. Sus 120 páginas lo colocan como volumen breve dentro de esa combinación de géneros.",
+      "texto": "Dirt busca vengar el asesinato de Dorothea acompañado por Speck, un buitre parlante, en un wéstern cruzado con fantasía. Sean Lewis y Hayden Sherman firman una historia de venganza e ira en 120 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sobre Serpientes llega en castellano como volumen en tapa blanda de Moztros Producciones, con 120 páginas y fecha editorial del 14 de enero de 2027. La ficha de formatos recoge solo esa edición impresa para el cómic de Sean Lewis y Hayden Sherman.",
+      "modulo": "encaje_documentado",
+      "texto": "Arquetipos del wéstern y de la venganza estadounidense se combinan con un elemento fantástico central, Speck. El volumen recopila Above Snakes núms. 1-5 USA, así que la historia llega cerrada en esta entrega.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblioteca wonder woman 02 recopila material de Wonder Woman vol., dentro del universo de superheroínas. Sobre Serpientes se aparta hacia el wéstern fantástico de Dirt, Dorothea y el buitre Speck.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370582586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ae518a45dbe0a35",
+  "fuente_hash": "7f684a7c1d56008f",
   "origen": "meta-web"
 }
