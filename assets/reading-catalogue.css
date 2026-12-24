@@ -407,17 +407,19 @@ html.v1 .reading-catalogue .catalogue-search-area input[type="search"]{height:46
 html.v1 .catalogue-sidebar .catalogue-filters{margin:0;padding:0;border:0;background:none;box-shadow:none;}
 html.v1 .reading-catalogue .catalogue-refine{display:block;position:relative;inset:auto;box-sizing:border-box;width:100%;max-width:none;max-height:none;margin:0;padding:.5rem;border:1px solid #1714121c;border-radius:16px;background:#fff;color:var(--color-text);}
 
-html.v1 .catalogue-panel-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.4rem .3rem .7rem;border-bottom:1px solid #1714121c;font-size:1rem;}
+html.v1 .catalogue-panel-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.4rem .3rem .7rem;font-size:1rem;}
 html.v1 .reading-catalogue .catalogue-panel-head button{min-height:30px;padding:0 .5rem;border:1px solid #1714121c;border-radius:9px;background:#fff;color:var(--color-muted);font-size:1rem;}
 html.v1 .reading-catalogue .catalogue-panel-head .catalogue-panel-apply{display:none;}
-html.v1 .catalogue-refine .catalogue-facets{margin:.25rem 0;gap:0;}
+html.v1 .catalogue-refine .catalogue-facets{margin:.25rem 0 0;gap:0;}
 html.v1 .catalogue-refine .catalogue-facet{border-color:#1714121c;}
-html.v1 .catalogue-refine .catalogue-facet:first-child{border-top:0;}
+/* Una sola raya entre secciones: la pone cada sección encima, también la primera visible; la cabecera «Filtros» no lleva. */
 html.v1 .catalogue-refine .catalogue-facet>summary{min-height:40px;padding:.3rem .45rem;font-size:.7rem;letter-spacing:.08em;color:var(--color-muted);}
 html.v1 .catalogue-refine .catalogue-facet>summary::after{content:'⌄';position:static;width:auto;height:auto;margin-left:auto;border:0;background:none;transform:none;}
 html.v1 .catalogue-refine .catalogue-facet:not([open])>summary::after{transform:rotate(-90deg);}
-html.v1 .catalogue-refine .catalogue-facet__options{max-height:none;overflow:visible;}
-html.v1 .catalogue-refine [data-facet-group="grupo"] .catalogue-facet__options{max-height:18rem;overflow-y:auto;overscroll-behavior:contain;}
+/* Cada lista larga se desplaza dentro de su sección (David, 24/12): abrir «Género» no empuja las demás a 4.000 px. El
+   degradado de abajo avisa de que hay más y desaparece al llegar al final; el subtítulo del tipo queda a la vista. */
+html.v1 .catalogue-refine .catalogue-facet__options{position:relative;max-height:18.5rem;overflow-y:auto;overscroll-behavior:auto;scrollbar-width:thin;scroll-padding-top:1.9rem;background:linear-gradient(#fff,#fff) bottom/100% 1.6rem no-repeat local,linear-gradient(#fff0,#17141224) bottom/100% .7rem no-repeat scroll,#fff;}
+html.v1 .catalogue-refine .catalogue-facet__section{position:sticky;top:0;z-index:1;margin:0;padding:.45rem .45rem .25rem;background:#fff;}
 html.v1 .catalogue-refine .catalogue-check{padding:.35rem .45rem;min-height:32px;border-radius:9px;}
 @media(hover:hover){html.v1 .catalogue-refine .catalogue-check:hover{background:#f8f6f2;}}
 html.v1 .catalogue-refine .catalogue-check input{min-height:0;width:16px;height:16px;padding:0;border-radius:5px;accent-color:var(--color-accent);}

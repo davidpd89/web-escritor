@@ -2486,7 +2486,7 @@ SPECIAL_EDITION = 'edicion-especial'
 
 
 def special_edition(b):
-    """Misma regla que la banda: el filtro «Solo ediciones especiales» enseña justo los libros que la llevan."""
+    """Misma regla que la banda: el filtro «Ediciones especiales» enseña justo los libros que la llevan."""
     return edicion_especial.es_especial(b)
 
 
@@ -3612,7 +3612,7 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
     # reading-catalogue.js trata cualquier faceta nueva como categoría, sin código propio.
     # Sin casilla de autopublicados (David, 23/12): no se publican (portada_provisional.en_la_web).
     if counts is None or counts.get(('edicion', SPECIAL_EDITION), 0):
-        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Solo ediciones especiales')], counts=counts)
+        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Ediciones especiales')], counts=counts)
     # El precio y los descuentos usan el único grupo de casillas «Formato».
     # Se conserva el parámetro antiguo en un campo oculto para enlaces ya compartidos.
     price = '<select hidden aria-label="Formato del precio" name="precio_formato" data-filter="precio_formato"><option value=""></option>' + ''.join(f'<option value="{k}">{esc(FORMATS[k])}</option>' for k in PRICE_FILTER_FORMATS) + '</select>'

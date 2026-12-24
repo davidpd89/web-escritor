@@ -1084,6 +1084,19 @@ const readingOffers = (() => {
     }
     return true;
   };
+  // Al filtrar habiendo bajado por la lista, la página se quedaba al final: con 5 libros en vez de 500 el documento encoge y
+  // el navegador recorta el desplazamiento (David, 24/12). Si la cabecera de los resultados ha quedado por encima, se sube a ella.
+  const showResultsTop = () => { const head = root.querySelector('.catalogue-results-head'); if (head && head.getBoundingClientRect().top < 0) head.scrollIntoView({block: 'start', behavior: 'instant'}); };
+  // La casilla recién pulsada no se mueve bajo el dedo aunque encima aparezcan o desaparezcan opciones: se mide respecto a
+  // cada zona con desplazamiento que la contiene (su lista y el panel) y se corrige ahí.
+  const holdInPlace = paint => {
+    const label = form.contains(document.activeElement) ? document.activeElement.closest('.catalogue-check') : null, areas = [];
+    for (let el = label?.parentElement; el && el !== root; el = el.parentElement) if (/auto|scroll/.test(getComputedStyle(el).overflowY)) areas.push(el);
+    const gap = area => label.getBoundingClientRect().top - area.getBoundingClientRect().top, before = areas.map(gap);
+    paint();
+    if (label && !label.hidden) areas.forEach((area, i) => { const move = gap(area) - before[i]; if (Math.abs(move) > 1) area.scrollTop += move; });
+  };
+  let shownState = null, filterMoved = false;
   async function renderFacetsLater(v, job) {
     if (!form) return true;
     const key = facetKey(v);
@@ -1092,7 +1105,8 @@ const readingOffers = (() => {
       if (!await inSlices(cards, t.add, () => job !== facetJob) || job !== facetJob) return false;
       facetCache = {key, counts: t.done()};
     }
-    renderFacets(v, facetCache.counts);
+    holdInPlace(() => renderFacets(v, facetCache.counts));
+    if (filterMoved) { filterMoved = false; showResultsTop(); }
     return true;
   }
   function renderFacets(v, counts = null) {
@@ -1167,8 +1181,8 @@ const readingOffers = (() => {
         list.prepend(...sequence);
         if (focused && document.activeElement !== focused) focused.focus({preventScroll: true});
       }
-      // «Tipo de libro» nunca se pliega (David, 22/12): «Ver todas» escondía tipos; la lista entera va con scroll.
-      const shown = ordered.filter(label => !label.hidden), limit = k === 'grupo' || k === 'tipo' || k === 'grande' ? Infinity : heads.length ? (live.size < 2 ? 6 : 3 * live.size) : k === 'genero' ? 6 : 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
+      // Las listas de categorías no se pliegan: van enteras con desplazamiento propio (David, 22 y 24/12), sin «Ver todas».
+      const shown = ordered.filter(label => !label.hidden), limit = k === 'grupo' || ROUTE_KEYS.includes(k) ? Infinity : heads.length ? (live.size < 2 ? 6 : 3 * live.size) : k === 'genero' ? 6 : 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
       let more = group.querySelector('[data-facet-more]');
       if (shown.length > limit && !more) {
         more = document.createElement('button'); more.type = 'button'; more.className = 'catalogue-facet__more'; more.dataset.facetMore = '';
@@ -1287,6 +1301,7 @@ const readingOffers = (() => {
       root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (visible && fuzzyQuery && fuzzyQuery === v.q ? ' parecidos (sin coincidencia exacta)' : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
       const applyButton = root.querySelector('[data-catalogue-apply]'); if (applyButton) applyButton.textContent = 'Ver ' + noun(visible);
       renderActive(v); renderRelax(v, visible);
+      const state = JSON.stringify(v); if (save && ready && shownState !== null && shownState !== state) { filterMoved = true; showResultsTop(); } shownState = state;
       if (save) { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeOf(v) + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; }
       else if (!held && location.hash === restoredHash) {
 

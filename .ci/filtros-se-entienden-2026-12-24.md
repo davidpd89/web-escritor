@@ -20,6 +20,20 @@ Pedido de David: probar los filtros como un lector, comprobar que las categoría
 - Pytest dirigidos (fila de arriba, jerarquía, rutas), `test-busqueda-iniciales.mjs` y `check-js-lint.py`: pasan.
 - Las baterías `catalogue-filter-matrix` y `catalogue-user-profiles` no acabaron lanzadas en paralelo (navegador caído, 3 GB de RAM libres).
 
+## Segunda vuelta, tras la revisión de David (24/12, tarde)
+La primera no usó el panel a clics habiendo bajado por la lista; David encontró fallos que la prueba no miraba.
+7. Al filtrar habiendo bajado, la página acababa al final (de 11.900 a 3.900 px con 5 libros). Ahora sube al principio de los resultados (`showResultsTop`) y la casilla pulsada no se mueve en el panel (`holdInPlace`).
+8. Raya doble bajo «Filtros» (el `<script>` de las rutas iba delante y anulaba `:first-child`) y raya ausente entre «Precio» y «Páginas». Una por sección.
+9. «Género», «Subgénero» y «Sub-subgénero» abiertos medían hasta 7.900 px. Cada lista se desplaza dentro de su sección (18,5 rem), con el tipo de libro fijo arriba y un degradado que avisa de que hay más; sin «Ver todas».
+10. «Solo ediciones especiales» → «Ediciones especiales» (el nombre era nuestro, no de Amazon).
+
+Prueba nueva: `qa/catalogo-panel-uso-real.mjs` (clics y toques al azar con semilla, bajando por la lista). Web actual, 24 pasos: 86 fallos. Rama con datos de producción: 0 fallos en 1366 px (29 pasos), 1024 px (28) y móvil de 320 px (16); antes de los últimos ajustes, 0 en 390 px (15).
+`catalogue-user-profiles` contra la web actual: 88 comprobaciones bien y ninguna mal; cortada por tiempo a los 580 s, sin llegar al final.
+
+## Páginas de género: cómo están
+- Botón «Géneros» quitado del menú (#2676). Siguen publicadas, en el sitemap (40), indexables, y enlazadas desde el pie, el catálogo y el mapa del sitio. De 32 inspeccionadas por Google, 29 indexadas.
+- Search Console, 24/11 a 21/12: 35 páginas, 55 clics y 1.914 impresiones, de 11.405 clics en toda la web (0,5 %).
+
 ## Decisión aplicada
 - Los 227 infantiles que Amazon pone solo en categorías de adultos, y los cómics en el mismo caso, se quedan como Amazon: David pidió el 24/12 «categorizado como Amazon».
 
