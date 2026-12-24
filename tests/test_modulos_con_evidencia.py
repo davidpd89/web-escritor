@@ -176,7 +176,8 @@ class ModulosConEvidenciaTest(unittest.TestCase):
 
     def test_la_build_aplica_el_filtro_con_el_catalogo(self):
         self.assertIn('[D4 fase', self.aviso.getvalue())
-        self.assertEqual(set(builder.RETIRADOS), {self.mixta, self.vacia, self.edicion, self.suelta})
+        # La mixta solo tenía FORMATO como suppress, y ese ya no llega a la build en ninguna ficha (MODULOS_FUERA).
+        self.assertEqual(set(builder.RETIRADOS), {self.vacia, self.edicion, self.suelta})
         # render_outputs carga los textos con el catálogo (si no, la build real no retiraría nada).
         self.assertIn('load_texts(root, data)', inspect.getsource(builder.render_outputs))
 
