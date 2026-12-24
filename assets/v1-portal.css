@@ -185,7 +185,8 @@ html.v1 .portal-tile:hover,html.v1 .portal-tile:focus-within,html.v1 .portal-til
 html.v1 .portal-tile:hover .portal-tile__arrow,html.v1 .portal-tile__link:focus-visible .portal-tile__arrow{transform:translateX(3px);background:#e0b54a}
 
 /* La fuente va en el párrafo: su strut usa la misma fuente que el enlace y el alto no depende de si la serif del cuerpo llegó a cargarse. */
-html.v1 .portal__ayuda{margin:clamp(1rem,2vw,1.4rem) 0 0;text-align:center;font-family:var(--font-ui);font-size:var(--text-sm,.9rem);line-height:1.5}
+/* A 390 px la frase medía 349 de 350 y a veces dejaba «minuto» solo en otra línea: holgura y, si parte, a medias. */
+html.v1 .portal__ayuda{margin:clamp(1rem,2vw,1.4rem) 0 0;text-align:center;font-family:var(--font-ui);font-size:var(--text-sm,.9rem);line-height:1.5;letter-spacing:-.01em;text-wrap:balance}
 html.v1 .portal__ayuda a{
   font-weight:600;
   color:var(--color-accent);
