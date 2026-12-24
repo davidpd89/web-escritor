@@ -61,47 +61,11 @@
    "max_horas": 30
   },
   {
-   "nombre": "progreso textos",
-   "ruta": "C:/GIT/wt-textos-bucle/.local/reading-texts/bucle.log",
-   "patron": "textos",
-   "max_horas": 30
-  },
-  {
-   "nombre": "progreso textos Meta",
-   "ruta": "C:/GIT/wt-textos-meta/.local/reading-texts/bucle_meta.log",
-   "patron": "textos",
-   "max_horas": 30
-  },
-  {
-   "nombre": "progreso fichas Gemini 9229",
-   "_motivo": "21/12: la poda de worktrees borró el código de los 4 carriles web y estuvieron 2 h sin guardar fichas sin aviso.",
-   "ruta": "C:/GIT/web-escritor/.worktrees/gemini-verificacion-1213/.local/gemini-meta/gemini-servicio.log",
+   "nombre": "progreso fichas IA (carril único)",
+   "_motivo": "24/12: una sola IA a la vez (scripts/textos_carril_unico.py); sustituye a los cinco carriles.",
+   "ruta": "C:/GIT/wt-textos-bucle/.local/reading-texts/carril.log",
    "patron": "textos",
    "max_horas": 3
-  },
-  {
-   "nombre": "progreso fichas Meta 9239",
-   "ruta": "C:/GIT/web-escritor/.worktrees/gemini-verificacion-1213/.local/gemini-meta/meta-servicio.log",
-   "patron": "textos",
-   "max_horas": 3
-  },
-  {
-   "nombre": "progreso fichas Copilot 9264",
-   "ruta": "C:/GIT/web-escritor/.worktrees/gemini-verificacion-1213/.local/gemini-meta/copilot-servicio.log",
-   "patron": "textos",
-   "max_horas": 3
-  },
-  {
-   "nombre": "progreso fichas Copilot 9266",
-   "ruta": "C:/GIT/web-escritor/.worktrees/gemini-verificacion-1213/.local/gemini-meta/copilot2-servicio.log",
-   "patron": "textos",
-   "max_horas": 3
-  },
-  {
-   "nombre": "progreso fichas de autor",
-   "ruta": "C:/GIT/wt-textos-bucle/.local/reading-texts/bucle_fichas.log",
-   "patron": "fichas",
-   "max_horas": 30
   },
   {
    "nombre": "progreso expertos",

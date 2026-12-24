@@ -1,0 +1,187 @@
+"""24/12/2026 (David): una sola IA a la vez escribiendo fichas, con relevo cuando se queda sin cupo, y lo próximo antes."""
+import importlib.util
+import sys
+import types
+from datetime import date, datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import textos_carril_unico as cu  # noqa: E402
+
+
+def cargar(nombre, rel):
+    spec = importlib.util.spec_from_file_location(nombre, ROOT / rel)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+rt = cargar('rt_carril_unico', 'scripts/reading-texts.py')
+
+
+def nombres(ias):
+    return [ia.nombre for ia in ias]
+
+
+def test_orden_de_david():
+    assert nombres(cu.IAS)[:3] == ['meta', 'gemini', 'chatgpt']
+
+
+def test_sin_cupo_pasa_a_la_siguiente_y_vuelve_a_la_primera():
+    pausas = {}
+    meta, gemini = cu.IAS[0], cu.IAS[1]
+    assert cu.elegir(cu.IAS, pausas, 0) is meta
+    assert cu.anotar(meta, cu.SIN_CUPO, pausas, 0) == cu.PAUSA_CUPO_S
+    assert cu.elegir(cu.IAS, pausas, 10) is gemini
+    assert cu.elegir(cu.IAS, pausas, cu.PAUSA_CUPO_S + 1) is meta
+
+
+def test_respeta_la_pausa_que_pide_el_servicio():
+    assert cu.anotar(cu.IAS[0], cu.SIN_CUPO, {}, 0, resto=3 * 3600) == 3 * 3600
+
+
+def test_los_fallos_repetidos_descansan_cada_vez_mas_y_un_turno_bueno_lo_borra():
+    pausas, ia = {}, cu.IAS[0]
+    esperas = [cu.anotar(ia, 125, pausas, 0) for _ in range(6)]
+    assert esperas[:3] == [cu.PAUSA_FALLO_S, 2 * cu.PAUSA_FALLO_S, 4 * cu.PAUSA_FALLO_S]
+    assert max(esperas) == cu.PAUSA_MAX_S
+    assert cu.anotar(ia, 0, pausas, 0) == 0 and not pausas
+
+
+def test_nunca_hay_dos_ia_a_la_vez_y_si_todas_descansan_espera(tmp_path, monkeypatch):
+    monkeypatch.setattr(cu, 'LOCAL', tmp_path)
+    monkeypatch.setattr(cu, 'Control', lambda puerto: types.SimpleNamespace(remaining=lambda: 0))
+    reloj, visto, activos = [0.0], [], []
+
+    def turno(ia, out, horas):
+        assert not activos
+        activos.append(ia)
+        visto.append(ia.nombre)
+        reloj[0] += 60
+        activos.pop()
+        return cu.SIN_CUPO
+
+    def dormir(s):
+        reloj[0] += s
+    cu.servir(types.SimpleNamespace(hasta=0.9, out=tmp_path), turno=turno, reloj=lambda: reloj[0], dormir=dormir)
+    assert visto == nombres(cu.IAS)  # una vuelta entera; luego espera sin martillear a ninguna
+
+
+def test_un_edge_que_no_abre_no_para_el_carril(tmp_path, monkeypatch):
+    monkeypatch.setattr(cu, 'LOCAL', tmp_path)
+    monkeypatch.setattr(cu, 'Control', lambda puerto: types.SimpleNamespace(remaining=lambda: 0))
+    reloj, visto = [0.0], []
+
+    def turno(ia, out, horas):
+        visto.append(ia.nombre)
+        reloj[0] += 3600
+        if ia.nombre == 'meta':
+            raise RuntimeError('el Edge no responde')
+        return 0
+    cu.servir(types.SimpleNamespace(hasta=2, out=tmp_path), turno=turno, reloj=lambda: reloj[0],
+              dormir=lambda s: reloj.__setitem__(0, reloj[0] + s))
+    assert visto[:2] == ['meta', 'gemini'] or visto[:2] == ['meta', 'meta']
+
+
+def test_la_orden_la_entiende_reading_texts(monkeypatch):
+    vistos = []
+    monkeypatch.setattr(rt, 'loop', lambda args: vistos.append(args) or 76)
+    monkeypatch.setattr(rt, 'cargar_catalogo', lambda path: {'libros': []})
+    monkeypatch.setattr(rt.catalogue, 'index_categories', lambda data: None)
+    for ia in cu.IAS:
+        cmd = cu.orden(ia, Path('out'), 1.0)
+        assert rt.main(cmd[cmd.index('run'):]) == 76  # el código llega al supervisor
+    assert all(a.salir_sin_cupo and a.intercalar == cu.INTERCALAR and a.agrupar_autor for a in vistos)
+    assert [a.batch for a in vistos] == [ia.lote for ia in cu.IAS]
+
+
+def libro(i, fecha, autor='A'):
+    return {'id': i, 'titulo': i, 'autores': [autor], 'fecha_publicacion': fecha}
+
+
+def test_presente_y_futuro_antes_que_pasado():
+    hoy = date(2026, 12, 24)
+    libros = [libro('viejo', '2019-05-01'), libro('manana', '2026-12-25'), libro('marzo', '2027-03-01'),
+              libro('hace20', '2026-12-04'), libro('noviembre', '2026-11-01'), libro('sin', None)]
+    orden = sorted(libros, key=lambda b: rt.urgencia(b, hoy), reverse=True)
+    assert [b['id'] for b in orden] == ['manana', 'hace20', 'marzo', 'noviembre', 'viejo', 'sin']
+
+
+def test_agrupar_por_autor_no_adelanta_libros_viejos():
+    hoy = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
+    cola = [libro('a-hoy', hoy, 'A'), libro('b-hoy', hoy, 'B'), libro('a-viejo', '2010-01-01', 'A')]
+    assert [b['id'] for b in rt.next_batch(cola, set(), 2, agrupar_autor=True)] == ['a-hoy', 'b-hoy']
+
+
+def test_el_bucle_sale_en_vez_de_dormir(monkeypatch):
+    class SinCupo(RuntimeError):
+        segundos = 7200
+    monkeypatch.setattr(rt, 'consult_with_fallback', lambda *a: (_ for _ in ()).throw(SinCupo('x')))
+    monkeypatch.setattr(rt, 'esperar', lambda *a, **k: pytest.fail('no debe dormir'))
+    args = types.SimpleNamespace(salir_sin_cupo=True)
+    assert rt.consult_batch([{'id': 'x'}], {}, args) is rt.SIN_SESION
+    assert args.espera_s
+
+
+def test_intercala_autor_y_editorial_con_el_catalogo_ya_cargado(monkeypatch, tmp_path):
+    vistos = []
+
+    def falso(nombre):
+        return types.SimpleNamespace(una_ficha=lambda *a, datos=None, **k: vistos.append((nombre, datos)) or True)
+    monkeypatch.setattr(rt, '_AUTORES', {'reading-author-texts': falso('autor'), 'reading-publisher-texts': falso('editorial')})
+    monkeypatch.setattr(rt, '_INTERCALADAS', {'n': 0})
+    datos = {'libros': []}
+    args = types.SimpleNamespace(send=None, port=1)
+    for _ in range(3):
+        assert rt.ficha_intercalada(args, tmp_path / 'reading-texts/out', datos)
+    assert [v[0] for v in vistos] == ['autor', 'editorial', 'autor'] and all(v[1] is datos for v in vistos)
+
+
+class FalsoProceso:
+    def __init__(self, codigo):
+        self.codigo = codigo
+
+    def poll(self):
+        return self.codigo
+
+
+def publicador(tmp_path, codigos, ahora):
+    out = tmp_path / 'reading-texts/out'
+    out.mkdir(parents=True)
+    (out / 'x.json').write_text('{}', encoding='utf-8')
+    falso = types.SimpleNamespace(PUBLISH_DEFERRED=75, PUBLISH_RETRY=1800, hora_fija_vigente=rt.hora_fija_vigente,
+                                  unpublished_verdicts=lambda: 0, start_publish=lambda: FalsoProceso(codigos.pop(0)))
+    return cu.Publicador(falso, out, tmp_path / 'pub.json', reloj=lambda: ahora[0]), out
+
+
+def test_publica_a_su_hora_una_vez_y_reintenta_la_fallida(tmp_path):
+    base = datetime(2030, 1, 10, 21, 5, tzinfo=ZoneInfo('Europe/Madrid')).timestamp()
+    ahora = [base]
+    p, _ = publicador(tmp_path, [1, 75, 0], ahora)
+    assert p.paso() == 'lanzada' and p.paso() == 'fallida' and p.paso() == ''
+    ahora[0] += p.REINTENTO_FALLO_S
+    assert p.paso() == 'lanzada' and p.paso() == 'aplazada'
+    ahora[0] += 1800
+    assert p.paso() == 'lanzada' and p.paso() == 'publicada'
+    ahora[0] += 60
+    assert p.paso() == ''  # ya salió la de las 21 h
+
+
+def test_sin_fichas_nuevas_no_publica(tmp_path):
+    ahora = [datetime(2030, 1, 10, 21, 5, tzinfo=ZoneInfo('Europe/Madrid')).timestamp()]
+    p, out = publicador(tmp_path, [], ahora)
+    p.estado['hasta'] = (out / 'x.json').stat().st_mtime + 1
+    assert p.paso() == ''
+
+
+def test_editorial_y_autor_aceptan_el_catalogo_cargado(monkeypatch, tmp_path):
+    pub = cargar('pub_carril', 'scripts/reading-publisher-texts.py')
+    datos = {'libros': []}
+    monkeypatch.setattr(pub, 'read_json', lambda *a, **k: {'editoriales': []} if len(a) == 1 else a[1])
+    monkeypatch.setattr(pub, 'amazon_market', lambda root: {'ranks': {}, 'ratings': {}})
+    assert pub.una_ficha(None, 1, 1, out=tmp_path, state_path=tmp_path / 's.json', datos=datos) is None
+    assert 'mercado_amazon' not in datos  # no ensucia el catálogo del carril de libros
