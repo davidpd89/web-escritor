@@ -118,9 +118,10 @@ def resolve_groups(channels: list[dict], groups: dict | None) -> list[dict]:
 
 
 def from_reading_catalogue(
-    path: Path, channels_path: Path, groups: dict | None = None, cover_root: Path | None = None
+    path: Path, channels_path: Path, groups: dict | None = None, cover_root: Path | None = None, links: dict | None = None
 ) -> dict:
-    """Adapt the existing catalogue, preserving reviewed Amazon destinations."""
+    """Adapt the existing catalogue, preserving reviewed Amazon destinations. `links`: {book id: Amazon URL} for
+    editions without one (only the labelled preview uses it)."""
     source = catalogue_store.load(path)
     config = json.loads(channels_path.read_text(encoding="utf-8"))
     if config.get("enabled") is not True:
@@ -154,7 +155,7 @@ def from_reading_catalogue(
     books, pending, seen = [], [], set()
     for book in source["libros"]:
         published = book.get("fecha_publicacion", "")
-        url = book.get("url_amazon_afiliada", "")
+        url = book.get("url_amazon_afiliada") or (links or {}).get(book.get("id"), "")
         asin = asin_from_url(url)
         try:
             exact = bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", published))
@@ -1079,6 +1080,23 @@ def run(
     return results
 
 
+def pick_test_edition(books: list, today: str) -> tuple[str, str]:
+    """(id, enlace de Amazon) del último libro ya publicado con sinopsis y edición en Amazon.
+
+    24/12/2026: la prueba usaba el ASIN de Coraline, el único libro con enlace propio, y se puso en rojo al borrarla
+    del catálogo. En el envío real el enlace lo pone reading_telegram_worker al verificar cada libro del día."""
+    ready = []
+    for book in books:
+        url = next((o["url"] for o in book.get("formatos_compra") or [] if asin_from_url(o.get("url", ""))), "")
+        published = str(book.get("fecha_publicacion") or "")
+        if url and re.fullmatch(r"\d{4}-\d{2}-\d{2}", published) and published <= today \
+                and book.get("sinopsis_breve") and book.get("fuente_publicacion_url") and en_la_web(book):
+            ready.append((published, book["id"], url))
+    if not ready:
+        raise ValueError("No eligible edition in the existing catalogue")
+    return max(ready)[1:]
+
+
 def smoke(
     catalog: dict,
     asin: str,
@@ -1135,7 +1153,8 @@ def main() -> None:
     parser.add_argument("--db", type=Path)
     parser.add_argument("--date", type=date.fromisoformat, help="Preview date only")
     parser.add_argument(
-        "--test-asin", help="One labelled test edition; uses a separate smoke database"
+        "--test-asin",
+        help="One labelled test edition, or 'auto' for the latest one; uses a separate smoke database",
     )
     parser.add_argument(
         "--send", action="store_true", help="Enable real Telegram delivery"
@@ -1156,7 +1175,11 @@ def main() -> None:
     try:
         while True:
             today = args.date or datetime.now(ZoneInfo("Europe/Madrid")).date()
-            catalog = from_reading_catalogue(args.catalog, args.channels)
+            links = None
+            if args.test_asin == "auto":
+                links = dict([pick_test_edition(catalogue_store.load(args.catalog)["libros"], today.isoformat())])
+                args.test_asin = asin_from_url(next(iter(links.values())))
+            catalog = from_reading_catalogue(args.catalog, args.channels, links=links)
             print(
                 json.dumps(
                     {
