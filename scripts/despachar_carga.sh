@@ -7,7 +7,9 @@
 set -euo pipefail
 motivo="$1"
 aqui="$(dirname "$0")"
-despachar() { gh workflow run reading-catalogue-sync.yml --repo "$GITHUB_REPOSITORY" --ref main -f motivo="$motivo"; }
+# `respaldo` (relojes perdidos, desde el segador) entra como un cron: decide ci_intake_backup.py y nunca repite una carga.
+if [ "$motivo" = respaldo ]; then campo='respaldo=true'; else campo="motivo=$motivo"; fi
+despachar() { gh workflow run reading-catalogue-sync.yml --repo "$GITHUB_REPOSITORY" --ref main -f "$campo"; }
 if [ -n "${REPARADOR_APP_ID:-}" ] && token="$(node "$aqui/app_token.mjs")"; then
   if GH_TOKEN="$token" despachar; then exit 0; fi
 fi

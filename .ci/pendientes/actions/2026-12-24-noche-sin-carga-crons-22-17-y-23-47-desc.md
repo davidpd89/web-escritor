@@ -1,0 +1,7 @@
+---
+estado: "[ ]"
+prioridad: "alta"
+tarea: "Noche sin carga: crons 22:17 y 23:47 descartados y reloj externo parado"
+pr: ""
+---
+23-24/12: GitHub descartó los dos relojes y night-autorepair.py (reloj externo respaldo=true) está parado; carga despachada a mano 51468244479. Arreglo permanente: el segador horario pide respaldo (noche.py juez + sin cargas activas, 22-04 UTC). Cerrar al ver en una noche real «Respaldo: ... despachado» o la carga normal.
