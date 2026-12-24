@@ -113,5 +113,6 @@ Los «Exigir que…», «Todos los grupos en verde» y «Aggregate shard results
 
 ## Comprobado / pendiente
 
+- Puerta local: tests rápidos de la norma + test_check_reading_data_cobertura, test_pendientes_por_fichero, test_scripts_sin_salida_al_importar y test_consumo_actions verdes (58). `puerta_previa.py` (35 contratos) superó los 580 s materializando generados en local, sin veredicto: la cubre Actions.
 - Comprobado: medidas y firmas con la API; logs de 7 jobs rojos; tests de consumo_actions en local; el tramo de enlaces del contrato atlas en local.
 - Pendiente: tiempos del shard 2/3 en main tras fusionar; Recommendations, Reflow y Contratos en main siguen rojos (filas); cambios de workflow propuestos son del jefe.
