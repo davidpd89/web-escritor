@@ -135,6 +135,22 @@ class AmazonAuditTests(unittest.TestCase):
             self.assertIn('En cada línea y en estas páginas', saved['sinopsis_completa'])
             self.assertGreaterEqual(stats['accents_repaired'], 1)
 
+    def test_amazon_synopsis_cut_by_the_source_ends_in_a_full_sentence(self):
+        # 24/12: cinco sinopsis de Amazon acabadas a media frase dejaron main en rojo y la carga sin arrancar.
+        import reading_sinopsis_corte as corte
+        record = audit_book({**BOOK}, lambda url: PAGE + DESCRIPTION, '2026-11-03')
+        entera = record['sinopsis_amazon'].rstrip()
+        record['sinopsis_amazon'] = entera + ' No siempre recordamos las cosas tal como'
+        with tempfile.TemporaryDirectory() as tmp:
+            tree = Path(tmp)
+            (tree / 'data').mkdir()
+            (tree / 'data/reading-catalogue.json').write_text(json.dumps({'libros': [{**BOOK}]}), encoding='utf-8')
+            stats = audit.apply_records(tree, {'lib-1': record}, 'davidporto-21', covers=0)
+            saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'][0]
+        self.assertIsNone(corte.detecta_sinopsis_cortada(saved))
+        self.assertNotIn('tal como', saved['sinopsis_completa'])
+        self.assertEqual(stats['repaired'].get('sinopsis_cortada'), 1)
+
     def test_books_without_synopsis_not_yet_read_for_it_go_first_closest_first(self):
         now = datetime(2026, 11, 3, 12, tzinfo=ZoneInfo('Europe/Madrid'))
         books = [{'id': 'viejo', 'estado': 'publicado', 'fecha_publicacion': '2020-01-01'},
@@ -231,7 +247,7 @@ class AmazonAuditTests(unittest.TestCase):
             record = audit_book(book, lambda url: PAGE, '2026-11-03')
             stats = audit.apply_records(tree, {'lib-1': record}, 'davidporto-21', fetch_bytes=lambda url: b'img',
                                         convert=lambda raw: (b'big', b'small', (800, 1200)))
-            self.assertEqual(stats, {'formats_added': 3, 'covers_replaced': 1, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0, 'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ficha_fields': {}, 'format_covers_added': 0, 'ratings': 0, 'author_ids_added': 0, 'accents_repaired': 0})
+            self.assertEqual(stats, {'formats_added': 3, 'covers_replaced': 1, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0, 'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ficha_fields': {}, 'format_covers_added': 0, 'ratings': 0, 'author_ids_added': 0, 'repaired': {}, 'accents_repaired': 0})
             saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'][0]
             self.assertTrue(saved['portada_sustituida'])
             self.assertEqual((tree / saved['portada_local'].lstrip('/').replace('.webp', '-320.webp')).read_bytes(), b'small')

@@ -197,7 +197,7 @@ const readingOffers = (() => {
   // Página 1 con filtros (QA-01, 21/12): el paginador estático llevaba a /pagina/N/, el listado completo sin filtros, y el
   // total saltaba de la vista por defecto (sin Manuales) al catálogo entero. Con JS, el número pasa a #pagina=N: hidrata
   // y pagina la misma vista. Sin JS y para buscadores, los enlaces siguen siendo las páginas estáticas.
-  if (staticNav && !/^(ebook|audiolibro|genero)$/.test(root.dataset.catalogueFormatPage || '') && location.pathname === BASE && root.querySelector('[data-catalogue-filters]')) {
+  if (staticNav && !/^(ebook|audiolibro)$/.test(root.dataset.catalogueFormatPage || '') && location.pathname === BASE && root.querySelector('[data-catalogue-filters]')) {
     const goPage = n => {
       const hash = new URLSearchParams(location.hash.slice(1));
       if (n > 1) hash.set('pagina', String(n)); else hash.delete('pagina');
@@ -225,7 +225,7 @@ const readingOffers = (() => {
 
   // Vista Kindle o Audiolibros (/recomendaciones/kindle/, 20/12): sus tarjetas son un subconjunto del catálogo, así que
   // la hidratación lee todas las páginas, también la primera (BASE), y conserva las tarjetas ya pintadas.
-  const formatPage = /^(ebook|audiolibro|genero)$/.test(root.dataset.catalogueFormatPage || '') ? root.dataset.catalogueFormatPage : '';
+  const formatPage = /^(ebook|audiolibro)$/.test(root.dataset.catalogueFormatPage || '') ? root.dataset.catalogueFormatPage : '';
   const pageCount = Number.parseInt(staticNav?.dataset.cataloguePageCount || (formatPage && root.dataset.cataloguePageCount) || '', 10);
   const continuation = pageCount > 1 || (formatPage && pageCount > 0)
     ? Array.from({length: formatPage ? pageCount : pageCount - 1}, (_, i) => ({href: formatPage && !i ? BASE : `${BASE.slice(0, -1)}/pagina/${i + (formatPage ? 1 : 2)}/`}))
@@ -663,19 +663,15 @@ const readingOffers = (() => {
   const formatRoutes = (() => {
     try {
       const raw = JSON.parse(root.dataset.catalogueFormatRoutes || '{}'), out = {};
-      // Además de los formatos, los géneros con página propia (/recomendaciones/generos/fantasia/): «genero:<id>».
-      for (const k of Object.keys(raw).filter(k => ['', 'ebook', 'audiolibro'].includes(k) || /^genero:[a-z0-9-]+$/.test(k))) { const r = raw[k]; if (r && /^\/[a-z0-9/-]*\/$/.test(r.url || '') && typeof r.title === 'string' && typeof r.h1 === 'string') out[k] = r; }
+      for (const k of Object.keys(raw).filter(k => ['', 'ebook', 'audiolibro'].includes(k))) { const r = raw[k]; if (r && /^\/[a-z0-9/-]*\/$/.test(r.url || '') && typeof r.title === 'string' && typeof r.h1 === 'string') out[k] = r; }
       return out[''] ? out : {};
     } catch { return {}; }
   })();
   const formatMode = v => { const f = v.formato || []; return f.length === 1 && f[0] && formatRoutes[f[0]] ? f[0] : ''; };
-  // Un solo género marcado con página propia manda sobre el formato: /generos/fantasia/#formato=ebook.
-  const genreMode = v => { const g = v.genero || []; return g.length === 1 && g[0] && formatRoutes['genero:' + g[0]] ? 'genero:' + g[0] : ''; };
-  const routeKey = v => genreMode(v) || formatMode(v);
   const modeOfPath = path => Object.keys(formatRoutes).find(k => k && formatRoutes[k].url === path) || '';
   const routeFor = mode => mode ? formatRoutes[mode].url : modeOfPath(location.pathname) ? formatRoutes[''].url : location.pathname;
-  const routeOf = v => routeFor(routeKey(v));
-  const hashOf = v => stateHash(genreMode(v) ? {...v, genero: []} : formatMode(v) ? {...v, formato: []} : v);
+  const routeOf = v => routeFor(formatMode(v));
+  const hashOf = v => stateHash(formatMode(v) ? {...v, formato: []} : v);
   const priceField = () => fields.find(f => f.dataset.filter === 'precio_formato');
   // El orden por precio de otro formato no tiene sentido dentro de una vista: vuelve al de por defecto.
   const fitMode = () => {
@@ -693,13 +689,11 @@ const readingOffers = (() => {
       if (a.getAttribute('aria-pressed') !== String(on)) a.setAttribute('aria-pressed', String(on));
       // Pulsado: sale al catálogo con los demás filtros. Sin pulsar: entra en su vista con los demás filtros.
       const orden = !on && /^precio_/.test(v.orden || '') && v.orden !== 'precio_' + f ? 'editorial' : v.orden;
-      const next = {...v, formato: on ? [] : [f], precio_formato: on ? v.precio_formato : '', orden}, key = routeKey(next), hash = hashOf(next);
+      const next = {...v, formato: on ? [] : [f], precio_formato: on ? v.precio_formato : '', orden}, key = formatMode(next), hash = hashOf(next);
       const href = (key ? formatRoutes[key].url : formatRoutes[''].url) + (hash.size ? '#' + hash : '');
       if (a.getAttribute('href') !== href) a.setAttribute('href', href);
     }
-    const key = routeKey(v), route = formatRoutes[key] || formatRoutes[''];
-    // Lo editorial de un género (por dónde empezar, próximos, preguntas) solo se ve en su ruta.
-    for (const extra of document.querySelectorAll('[data-route-extra]')) { const hide = extra.dataset.routeExtra !== key; if (extra.hidden !== hide) extra.hidden = hide; }
+    const route = formatRoutes[mode] || formatRoutes[''];
     if (document.title !== route.title) document.title = route.title;
     const h1 = document.querySelector('.catalogue-heading h1'); if (h1 && h1.textContent !== route.h1) h1.textContent = route.h1;
     const canonical = document.querySelector('link[rel=canonical]'); if (canonical) { const href = new URL(route.url, canonical.href).href; if (canonical.href !== href) canonical.href = href; }
@@ -1317,7 +1311,7 @@ const readingOffers = (() => {
 
 
         const page = currentPage > 1 ? String(currentPage) : null, path = formatRoutes[''] ? routeOf(v) : location.pathname;
-        // Al cambiar de ruta el hash se rehace con el estado: el filtro que pasa a la ruta (#genero=terror → /generos/terror/) no se repite y el que daba la ruta anterior (/kindle/) no se pierde.
+        // Al cambiar de ruta el hash se rehace con el estado: el filtro que pasa a la ruta (#formato=ebook → /kindle/) no se repite y el que daba la ruta anterior (/kindle/) no se pierde.
         const hash = path !== location.pathname ? hashOf(v) : new URLSearchParams(location.hash.slice(1));
         if ((hash.get('pagina') !== page && (hash.has('pagina') || page)) || path !== location.pathname) { if (page) hash.set('pagina', page); else hash.delete('pagina'); history.replaceState(history.state, '', path + location.search + (hash.size ? '#' + hash : '')); restoredHash = location.hash; lastPath = location.pathname; }
       }
@@ -1722,7 +1716,7 @@ const readingOffers = (() => {
       if (b.dataset.facet === 'formato') { const legacy = fields.find(f=>f.dataset.filter === 'precio_formato'); if (legacy) legacy.value = ''; fitMode(); }
       // Marcar solo Kindle en el panel es lo mismo que pulsar «Kindle» arriba: entra en la vista (con su URL y su historial).
       const before = lastPath;
-      currentPage = 1; pushNext = ROUTE_KEYS.includes(b.dataset.facet) || (['formato', 'genero'].includes(b.dataset.facet) && formatRoutes[''] && routeOf(values()) !== before); apply(); pushNext = false;
+      currentPage = 1; pushNext = ROUTE_KEYS.includes(b.dataset.facet) || (b.dataset.facet === 'formato' && formatRoutes[''] && routeOf(values()) !== before); apply(); pushNext = false;
 
       if (b.dataset.facet === 'grupo' && b.checked) for (const group of form.querySelectorAll('[data-facet-group]')) if (group.dataset.facetGroup !== 'grupo') group.open = group.dataset.facetGroup === 'genero' || group.querySelector('input:checked') !== null;
       // Al marcar una opción se despliega el siguiente bloque de filtros.
@@ -1806,7 +1800,7 @@ const readingOffers = (() => {
   });
 })();
 
-// Hoja «Todos los géneros»: abre/cierra el diálogo y filtra al escribir.
+// Hoja de categorías («Ver todas»): abre/cierra el diálogo y filtra al escribir.
 (() => {
   const norm = t => (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
   document.addEventListener('click', e => {

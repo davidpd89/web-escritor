@@ -18,7 +18,7 @@ $log = Join-Path (Split-Path $dest) 'almacen.log'
 $cmd = "/c set `"PATH=$gh;$git;$ssh;%PATH%`" && `"$python`" `"$script`" auto >> `"$log`" 2>&1"
 $action = New-ScheduledTaskAction -Execute 'cmd.exe' -Argument $cmd
 $trigger = New-ScheduledTaskTrigger -Daily -At '10:40'
-$settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
+$settings = New-ScheduledTaskSettingsSet -Priority 5 -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
     -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Minutes 10)
 Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger -Settings $settings -Force `
     -Description 'Abre el siguiente almacén de portadas si el activo pasa de 700 MB. Ver scripts/almacen_portadas.py' | Out-Null

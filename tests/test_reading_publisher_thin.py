@@ -78,7 +78,7 @@ class PublisherThinTest(unittest.TestCase):
         original = '<main><!-- reading-catalogue-map:start --><!-- reading-catalogue-map:end --></main>'
         for books, enlazado in ((libros(1), False), (libros(builder.PUBLISHER_THIN_MAX_BOOKS + 1), True)):
             with mock.patch.object(builder, 'data_anchor', return_value='2026-12-15'):
-                bloque = builder.render_map(original, books, (), [PUB], 1, (), 1)
+                bloque = builder.render_map(original, books, (), [PUB], 1, 1)
             self.assertEqual('/recomendaciones/editoriales/sello-sur/' in bloque, enlazado)
 
 

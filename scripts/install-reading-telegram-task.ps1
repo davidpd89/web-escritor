@@ -27,7 +27,7 @@ $worker = Join-Path $runtime 'reading_telegram_worker.py'
 $arguments = '"' + $worker + '" --root "' + $resolvedRoot + '" --send'
 $action = New-ScheduledTaskAction -Execute $PythonExecutable -Argument $arguments -WorkingDirectory $runtime
 $trigger = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(1) -RepetitionInterval (New-TimeSpan -Minutes 15)
-$settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -MultipleInstances IgnoreNew `
+$settings = New-ScheduledTaskSettingsSet -Priority 5 -StartWhenAvailable -MultipleInstances IgnoreNew `
     -ExecutionTimeLimit (New-TimeSpan -Minutes 12) -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
 $identity = [Security.Principal.WindowsIdentity]::GetCurrent().Name
 $principal = New-ScheduledTaskPrincipal -UserId $identity -LogonType Interactive -RunLevel Limited

@@ -33,9 +33,6 @@ try {
     page.on('pageerror',e=>errors.push(e.message));
     await page.clock.install({time:new Date('2026-10-21T10:00:00Z')});
     await context.route('**/recomendaciones/',r=>r.fulfill({contentType:'text/html',body:fixture.catalogues[count].html}));
-    // Un género con página propia cambia la ruta (/recomendaciones/generos/terror/): al recargar ahí se sirve el mismo
-    // catálogo del fixture, que marca el género por la ruta; si no, llegaría la página real del servidor.
-    await context.route(/\/recomendaciones\/generos\/[a-z0-9-]+\/$/,r=>r.fulfill({contentType:'text/html',body:fixture.catalogues[count].html}));
     for (const [path, body] of Object.entries(fixture.catalogues[count].pages)) await context.route('**'+path,r=>r.fulfill({contentType:'text/html',body}));
     await context.route('**/assets/reading-covers/qa-*',r=>r.fulfill({contentType:'image/png',body:Buffer.from(fixture.cover,'base64')}));
     await context.route('**/assets/reading-market.json',r=>r.fulfill({json:{schema_version:1,offers:[],ratings:[]}}));
@@ -115,8 +112,6 @@ try {
     page.on('pageerror',error=>errors.push(error.message));
     await page.clock.install({time:new Date('2026-10-21T10:00:00Z')});
     await context.route('**/recomendaciones/',r=>r.fulfill({contentType:'text/html',body:fixture.catalogues[100].html}));
-    // Al marcar terror la URL pasa a /recomendaciones/generos/terror/ y la recarga debe recibir el mismo catálogo del fixture.
-    await context.route(/\/recomendaciones\/generos\/[a-z0-9-]+\/$/,r=>r.fulfill({contentType:'text/html',body:fixture.catalogues[100].html}));
     for (const [path, body] of Object.entries(fixture.catalogues[100].pages)) await context.route('**'+path,r=>r.fulfill({contentType:'text/html',body}));
     await context.route('**/assets/reading-market.json',r=>r.fulfill({json:{schema_version:1,offers:[],ratings:[]}}));
     await page.goto(base+'/recomendaciones/',{waitUntil:'networkidle'});
@@ -151,7 +146,11 @@ try {
     };
     const set=async (key,value,checked)=>{
       await page.locator(`details[data-facet-group="${key}"]`).evaluate(e=>e.open=true);
-      await page.locator(`input[data-facet="${key}"][value="${value}"]`).setChecked(checked);
+      // Con Tipo de libro/Género/Subgénero de Amazon en el panel (#2897), «grupo» y «genero» antiguos no se enseñan,
+      // pero siguen filtrando los enlaces guardados: si la casilla no se ve, se marca con su evento.
+      const box=page.locator(`input[data-facet="${key}"][value="${value}"]`);
+      if(await box.isVisible())await box.setChecked(checked);
+      else await box.evaluate((i,c)=>{i.checked=c;i.dispatchEvent(new Event('change',{bubbles:true}));},checked);
       await page.waitForFunction(()=>!document.querySelector('[data-facets-pending]'));
     };
     assert.equal(await verify(),100);
@@ -181,10 +180,8 @@ try {
     assert(conBusqueda>=1,'La búsqueda debe encontrar el libro buscado');
     const hash=new URLSearchParams(new URL(page.url()).hash.slice(1));
     assert.deepEqual(hash.getAll('grupo'),['novela']);
-    // Un género con página propia va en la ruta (/recomendaciones/generos/terror/), no en el hash.
-    const rutaTerror=await page.evaluate(()=>{try{return JSON.parse(document.querySelector('[data-reading-catalogue]').dataset.catalogueFormatRoutes||'{}')['genero:terror']?.url||'';}catch{return '';}});
-    if(rutaTerror){assert.equal(new URL(page.url()).pathname,rutaTerror);assert.deepEqual(hash.getAll('genero'),[]);}
-    else assert.deepEqual(hash.getAll('genero'),['terror']);
+    assert.equal(new URL(page.url()).pathname,'/recomendaciones/');
+    assert.deepEqual(hash.getAll('genero'),['terror']);
     assert.equal(hash.get('q'),'Prueba técnica 000');
     await page.reload({waitUntil:'networkidle'});
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });

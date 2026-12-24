@@ -22,12 +22,11 @@ class WeekPageTest(unittest.TestCase):
         cls.data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         cls.books = builder.published_books(cls.data)  # sin validate: no exige portadas locales
         cls.template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
-        cls.hubs = builder.genre_hubs(cls.data, cls.books)
 
     def render(self, day):
         builder.HOY = day
         try:
-            return builder.render_week_page(self.books, self.data, self.template, self.hubs)
+            return builder.render_week_page(self.books, self.data, self.template)
         finally:
             builder.HOY = None
 
@@ -65,9 +64,22 @@ class WeekPageTest(unittest.TestCase):
         html = self.render('1990-01-03')
         self.assertIn('no hay libros con día de salida', html)
 
-    def test_discoverable_from_llms_and_genres_index(self):
+    def test_discoverable_from_llms_categories_index_and_map(self):
         self.assertIn(builder.WEEK_URL, builder.render_llms_index(self.data, self.books, [], []))
-        self.assertIn(builder.WEEK_URL, builder.render_genres_index(self.hubs, self.books, self.template))
+        self.assertIn(builder.WEEK_URL, builder.render_categories_index(self.data, self.books, self.template))
+        self.assertIn(builder.WEEK_URL, builder.render_map('<main></main>', self.books[:1]))
+
+    def test_genres_of_the_week_are_amazon_ones(self):
+        """Géneros de Amazon, con enlace a su página o al catálogo filtrado; nunca a las páginas de género retiradas."""
+        html = self.render(builder.data_anchor(self.books))
+        block = re.search(r'<section aria-labelledby="week-genres">(.*?)</section>', html, re.S)
+        if not block:
+            self.skipTest('sin libros con día de salida esta semana en los datos')
+        links = re.findall(r'<a href="([^"]+)">', block[1])
+        self.assertTrue(links)
+        for href in links:
+            self.assertRegex(href, r'^/recomendaciones/(?:categorias/[a-z0-9-]+/(?:[a-z0-9-]+/)?$|#)')
+        self.assertNotIn('/recomendaciones/generos/', html)
 
 
 if __name__ == '__main__':

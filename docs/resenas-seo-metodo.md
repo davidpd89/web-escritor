@@ -11,16 +11,36 @@ Las reseñas **no las escribe Claude**. `scripts/resenas_lectores.py` (prompt y 
 `config/resenas-lectores.json`, tests en `tests/test_resenas_lectores.py`):
 
 1. **Escaneo** (`escanear`): Edge propio por CDP (puerto 9295, perfil `%USERPROFILE%\.edge-resenas-9295`, sin
-   extensiones, una pestaña, ritmo humano) abre las opiniones de Amazon.es del ASIN y, si no hay, las de Goodreads por
-   ISBN. Desde 2024 la página `/product-reviews/` de Amazon pide sesión: sin ella se leen las opiniones destacadas de
-   la ficha `/dp/` (6-14 por libro). Para leer más, David inicia sesión en Amazon en el Edge 9295. El texto se guarda
-   en `%LOCALAPPDATA%\web-escritor\resenas\opiniones` (fuera de git; solo texto, estrellas y país, sin nombres).
-   Prioridad: más valoraciones en `data/reading-amazon-audit.json`, una edición por obra. Un captcha para la pasada.
+   extensiones, una pestaña, ritmo humano). **No se inicia sesión en ningún sitio** (decisión de David, 24/12: que no
+   se asocie actividad a su cuenta). Las fuentes se **suman**, en este orden, hasta `max_opiniones` (30):
+   1. Amazon.es, ficha `/dp/` del ASIN: las destacadas (6-14). `/product-reviews/` (todas, `filterByStar` o
+      `sortBy=recent`) redirige a `/ap/signin` sin sesión (comprobado el 24/12 en 4 libros), así que no se visita.
+   2. Goodreads por ISBN (`/book/isbn/<isbn>`): unas 25-30 reseñas en la ficha.
+   3. Lecturalia: comentarios de lectores en la ficha `/libro/<n>/`, localizada con DuckDuckGo
+      (`site:lecturalia.com "título" autor`).
+   4. Si aún faltan, blogs: DuckDuckGo HTML con `"título" autor reseña`, una entrada por dominio (máx. `max_blogs`),
+      solo el cuerpo de la entrada (sin comentarios, barras ni autoría). Tiendas, redes y portales quedan fuera
+      (`NO_BLOGS`).
+
+   Buscador: DuckDuckGo HTML, porque el `robots.txt` de Google y de Bing prohíbe `/search`. Cada página se comprueba
+   antes de leerla: ISBN en el texto, o título en la cabecera (pestaña o `h1`) y apellido del autor en la página. Se
+   respeta `robots.txt` de cada sitio, `429`/`Retry-After` (una espera; si vuelve, se deja) y el ritmo humano. Un
+   portal que bloquea al navegador automatizado (verificación anti-robots, 401/403) se descarta y se apunta en
+   `estado.json` (`_avisos.portales_bloqueados`); no se intenta saltar ni la sesión ni un captcha. Descartado el 24/12:
+   **Babelio** (`es.babelio.com` responde 403 «Vérification de sécurité»). Un captcha de Amazon para la pasada.
+
+   El texto se guarda en `%LOCALAPPDATA%\web-escritor\resenas\opiniones` (fuera de git): por opinión, texto,
+   estrellas, país, `fuente` (`amazon.es`, `goodreads`, `lecturalia`, `blog`) y `url` de la página; sin nombres ni
+   perfiles de lectores. Prioridad: más valoraciones en `data/reading-amazon-audit.json`, una edición por obra.
+   `escanear --ids <id...> --rehacer` vuelve a escanear libros ya hechos.
 2. **Transformación** (`transformar`): un chat de ChatGPT por libro (`scripts/gpt-consulta.mjs`, Edge 9263 por
-   defecto; nunca 9240 ni 9261) con las opiniones de 4-5 estrellas y la ficha. Salida: 400-650 palabras en 4-6
-   párrafos, positiva, sin firma ni atribución, sin plataformas ni cifras. Puerta (`contrato`): sin tramos de 6
-   palabras iguales a las opiniones o a la sinopsis, solapamiento de shingles de 4 palabras ≤ 0,12 (sobre texto
-   anonimizado), listas del piloto (negativos, firma, comodín, edición) más plataformas y polémica. Si falla, se
+   defecto; nunca 9240 ni 9261) con las opiniones de 4-5 estrellas (y las sin estrellas: Lecturalia y blogs) y la
+   ficha; el prompt no lleva fuentes ni URL. Salida: 400-650 palabras en 4-6 párrafos, positiva, sin firma ni
+   atribución, sin plataformas ni cifras. Puerta (`contrato`): sin tramos de 6 palabras iguales a **cualquiera** de
+   las opiniones guardadas (todas las fuentes, blogs incluidos, y de cualquier puntuación) o a la sinopsis,
+   solapamiento de shingles de 4 palabras ≤ 0,12 (sobre texto anonimizado), listas del piloto (negativos, firma,
+   comodín, edición) más plataformas (`PLATAFORMAS`: Amazon, Goodreads, Lecturalia, Babelio, blogs, booktubers, webs
+   de reseñas…) y polémica. Si falla, se
    repregunta en el mismo chat (2 veces por pasada); el estado por libro y fase está en `estado.json`.
 3. **Subida** (`publicar`): las que pasan la puerta y la similitud anonimizada (< 0,8 frente a las demás) van a
    `data/reading-resenas/<id>.json` en un árbol limpio de origin/main, commit con identidad bot, PR

@@ -698,17 +698,25 @@ FAMILIAS = {
 }
 
 
-def reparar(libros, previos=None, recuperadores=()):
-    """Repara en su sitio todo lo reparable de cada libro. Devuelve {regla: libros reparados}.
-    Idempotente: un libro limpio sale idéntico. Corre antes de escribir data/ y antes de la puerta."""
-    contexto = Contexto(previos=previos or {}, recuperadores=tuple(recuperadores))
+def reparar_uno_a_uno(libros, contexto=None):
+    """Las reglas que miran un solo libro, sin las de lote: lo usa quien escribe unas pocas fichas fuera de la
+    carga (publicación de Amazon). Devuelve {regla: libros reparados}."""
+    contexto = contexto or Contexto(previos={}, recuperadores=())
     cuenta = {}
-    libros = [b for b in libros if isinstance(b, dict)]
-    reading_normalizar.normalizar(libros)  # lo genérico (HTML, sinopsis, sustitución «�»…) ya probado por ensayo_carga
     for libro in libros:
         for regla in REGLAS.values():
             if regla.repara and regla.detecta(libro) and regla.repara(libro, contexto):
                 cuenta[regla.id] = cuenta.get(regla.id, 0) + 1
+    return cuenta
+
+
+def reparar(libros, previos=None, recuperadores=()):
+    """Repara en su sitio todo lo reparable de cada libro. Devuelve {regla: libros reparados}.
+    Idempotente: un libro limpio sale idéntico. Corre antes de escribir data/ y antes de la puerta."""
+    contexto = Contexto(previos=previos or {}, recuperadores=tuple(recuperadores))
+    libros = [b for b in libros if isinstance(b, dict)]
+    reading_normalizar.normalizar(libros)  # lo genérico (HTML, sinopsis, sustitución «�»…) ya probado por ensayo_carga
+    cuenta = reparar_uno_a_uno(libros, contexto)
     if reparados := repara_sinopsis_repetida(libros):   # regla de lote: mira la sinopsis frente a las de todo el catálogo
         cuenta['sinopsis_repetida'] = reparados
     if reparados := repara_grafia_de_editorial(libros):   # regla de lote: un sello, una grafía en todo el catálogo

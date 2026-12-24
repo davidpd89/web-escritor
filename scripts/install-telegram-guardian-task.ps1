@@ -12,7 +12,7 @@ $log = Join-Path $dest 'vigilante.log'
 $cmd = "/c set `"PATH=$gh;%PATH%`" && `"$python`" `"$script`" >> `"$log`" 2>&1"
 $action = New-ScheduledTaskAction -Execute 'cmd.exe' -Argument $cmd
 $triggers = @((New-ScheduledTaskTrigger -Daily -At '11:25'), (New-ScheduledTaskTrigger -Daily -At '11:50'), (New-ScheduledTaskTrigger -Daily -At '12:30'), (New-ScheduledTaskTrigger -Daily -At '13:30'), (New-ScheduledTaskTrigger -Daily -At '15:00'))
-$settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -WakeToRun -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
+$settings = New-ScheduledTaskSettingsSet -Priority 5 -StartWhenAvailable -WakeToRun -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
     -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Minutes 5)
 Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $triggers -Settings $settings -Force `
     -Description 'Lanza el ciclo de Telegram/Discord si GitHub no lo ha arrancado. Ver scripts/telegram_guardian.py' | Out-Null

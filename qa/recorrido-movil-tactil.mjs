@@ -25,11 +25,11 @@ const todas = hijos.length ? hijos : await locs('sitemap-paginas.xml');
 const re = (r) => todas.filter((p) => r.test(p));
 const tipos = {
   portada: ['/'],
-  catalogo: ['/recomendaciones/', '/recomendaciones/generos/', '/recomendaciones/novedades-de-la-semana/', '/recomendaciones/autores/', '/recomendaciones/editoriales/'],
+  catalogo: ['/recomendaciones/', '/recomendaciones/categorias/', '/recomendaciones/novedades-de-la-semana/', '/recomendaciones/autores/', '/recomendaciones/editoriales/'],
   ficha: pick(re(/^\/recomendaciones\/libros\/[^/]+\/$/), N),
   autor: pick(re(/^\/recomendaciones\/autores\/[^/]+\/$/), OTROS),
   editorial: pick(re(/^\/recomendaciones\/editoriales\/[^/]+\/$/), OTROS),
-  genero: pick(re(/^\/recomendaciones\/generos\/[^/]+\/$/), OTROS),
+  categoria: pick(re(/^\/recomendaciones\/categorias\/.+\/$/), OTROS),
   articulo: pick(re(/^\/cuaderno\/[^/]+\/$/), OTROS),
   otras: pick(re(/^\/(herramientas|guias|recursos|libros|comunidad|premios|ferias|eventos)[^]*$/), OTROS),
 };

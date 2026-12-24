@@ -285,7 +285,7 @@ const paginas2 = [
   ...elegir(/^\/recomendaciones\/editoriales\/[^/]+\/$/, 18),
   ...elegir(/^\/recomendaciones\/generos\/[^/]+\/$/, 12),
   ...elegir(/saga|serie/, 4),
-  "/recomendaciones/novedades-de-la-semana/", "/recomendaciones/generos/",
+  "/recomendaciones/novedades-de-la-semana/", "/recomendaciones/categorias/novela/fantasia/",
 ];
 for (const vp of vps) {
   const ctx = await nuevoContexto(vp);

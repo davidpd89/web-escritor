@@ -1,12 +1,12 @@
 """Catálogo en el móvil, filas 002, 004 y 005 (jefe 24/12, por delegación de David).
 
 Contratos:
-- 004: la fila de grupos termina en un chip «Ver todas» que abre la hoja con todos los géneros de los datos (hubs),
-  como enlaces <a href> rastreables sin JS; sin géneros no hay chip ni hoja. El CSS ya no la hace deslizar en
+- 004: la fila de grupos termina en un chip «Ver todas» que abre la hoja con las categorías que tienen página,
+  como enlaces <a href> rastreables sin JS; sin categorías no hay chip ni hoja. El CSS ya no la hace deslizar en
   horizontal y el JS esconde lo que no cabe en 2 líneas.
 - 005: el estado vacío del catálogo no enlaza al cuaderno y su acción es quitar los filtros.
 - 002: en móvil, Telegram y Discord van en la línea del h1 (que sigue siendo texto) y «Resumen de la semana» debajo.
-Sin libros fijos: rutas y géneros sintéticos.
+Sin libros fijos: rutas y categorías sintéticas.
 """
 import importlib.util
 import json
@@ -28,8 +28,10 @@ ROUTES = {
     'rutas': ['fantasia|||novela', 'vegana|||cocina'],
     'libros': {'l1': [0], 'l2': [1]},
 }
-HUBS = [({'tipo': 'genero', 'id': 'terror', 'slug': 'terror', 'nombre': 'Terror'}, 7), ({'tipo': 'genero', 'id': 'cocina', 'slug': 'cocina', 'nombre': 'Cocina'}, 3),
-        ({'tipo': 'genero', 'id': 'vacio', 'slug': 'vacio', 'nombre': 'Vacío'}, 0)]
+BASE = '/recomendaciones/categorias/'
+CATEGORIAS = [{'nombre': 'Terror', 'parent': {'nombre': 'Novela'}, 'link': BASE + 'novela/terror/', 'libros': [1] * 7},
+              {'nombre': 'Terror', 'parent': {'nombre': 'Cómic y manga'}, 'link': BASE + 'comic-y-manga/terror/', 'libros': [1] * 4},
+              {'nombre': 'Cocina', 'link': BASE + 'cocina/', 'libros': [1] * 3}]
 SOURCE = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
 JS = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
 CSS = (ROOT / 'assets/reading-catalogue.css').read_text(encoding='utf-8')
@@ -50,23 +52,24 @@ class FilaVerTodas(unittest.TestCase):
         self.tmp.cleanup()
 
     def test_ver_todas_es_el_ultimo_chip_y_abre_la_hoja_de_los_datos(self):
-        html = m.route_chips(None, HUBS)
+        html = m.route_chips(None, CATEGORIAS)
         row = re.search(r'<fieldset class="catalogue-show-only catalogue-show-only--grandes".*?</fieldset>', html, re.S).group(0)
         self.assertTrue(row.endswith('data-genres-open aria-haspopup="dialog" aria-expanded="false">Ver todas</button></fieldset>'))
         self.assertTrue(html.startswith('<div class="quick-genres quick-genres--rutas">'), 'el JS busca la hoja dentro de .quick-genres')
         sheet = html.split('</fieldset>', 1)[1]
-        self.assertEqual(re.findall(r'<a href="([^"]+)"', sheet), ['/recomendaciones/generos/cocina/', '/recomendaciones/generos/terror/'],
-                         'todos los géneros con libros, en orden alfabético y como enlaces')
+        self.assertEqual(re.findall(r'<a href="([^"]+)"', sheet), [BASE + 'cocina/', BASE + 'comic-y-manga/terror/', BASE + 'novela/terror/'],
+                         'todas las categorías con página, en orden alfabético y como enlaces')
+        self.assertIn('<span>Terror</span><small>Novela · 7</small>', sheet)
         self.assertNotIn('<img', sheet)
 
-    def test_sin_generos_no_hay_ver_todas(self):
+    def test_sin_categorias_no_hay_ver_todas(self):
         html = m.route_chips(None, ())
         self.assertNotIn('Ver todas', html)
         self.assertNotIn('<dialog', html)
         self.assertTrue(html.startswith('<fieldset'))
 
-    def test_el_builder_pasa_los_generos_a_la_fila(self):
-        self.assertIn('route_chips(counts, quick) if routes_on', SOURCE)
+    def test_el_builder_pasa_las_categorias_a_la_fila(self):
+        self.assertIn('route_chips(counts, categories) if routes_on', SOURCE)
 
 
 class FilaSinScroll(unittest.TestCase):

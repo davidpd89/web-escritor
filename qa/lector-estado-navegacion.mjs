@@ -33,8 +33,8 @@ async function estado(p){
     // Todas las facetas de la página, también las rutas de Amazon (tipo, gen, sub, grande), no una lista fija de cuatro.
     const keys=new Set([...r.querySelectorAll('input[data-facet]')].map(b=>b.dataset.facet));
     const fromHash=[...h.entries()].filter(([k])=>keys.has(k)).map(([k,v])=>`${k}=${v}`);
-    // Formato o género con ruta propia (/recomendaciones/kindle/, /recomendaciones/generos/terror/): el filtro va en la ruta.
-    try{const rutas=JSON.parse(r.dataset.catalogueFormatRoutes||'{}');const k=Object.keys(rutas).find(k=>k&&rutas[k].url===location.pathname);if(k)fromHash.push(k.includes(':')?k.replace(':','='):'formato='+k);}catch{}
+    // Formato con ruta propia (/recomendaciones/kindle/): el filtro va en la ruta.
+    try{const rutas=JSON.parse(r.dataset.catalogueFormatRoutes||'{}');const k=Object.keys(rutas).find(k=>k&&rutas[k].url===location.pathname);if(k)fromHash.push('formato='+k);}catch{}
     fromHash.sort((a,b)=>a.localeCompare(b));
     const cards=[...r.querySelectorAll('.catalogue-card')].filter(c=>!c.hidden&&c.offsetParent!==null);
     const text=r.querySelector('[data-catalogue-count]')?.textContent||'';

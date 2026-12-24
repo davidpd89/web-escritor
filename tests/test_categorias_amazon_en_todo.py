@@ -34,8 +34,8 @@ VALUES = [ruta('novela', 'fantasia', 'epica', 'dragones'), ruta('estudio-y-traba
           ruta('infantil-y-juvenil', 'edad-9-12', 'desarrollo-y-cuestiones-personales-y-sociales'),
           ruta('infantil-y-juvenil', 'edad-9-12', 'fantasia-y-ciencia-ficcion')]
 BOOKS = {'fantasia': [0], 'fisica': [1, 2], 'poesia': [3], 'infantil': [4, 5], 'solo-uni': [1]}
-LINKS = ({('novela', None): '/recomendaciones/categorias/novela/', ('novela', 'fantasia'): '/recomendaciones/generos/fantasia/',
-          ('historia-y-ensayo', None): '/recomendaciones/categorias/historia-y-ensayo/'}, {'fisica': '/recomendaciones/generos/fisica/'})
+LINKS = {('novela', None): '/recomendaciones/categorias/novela/', ('novela', 'fantasia'): '/recomendaciones/categorias/novela/fantasia/',
+          ('historia-y-ensayo', None): '/recomendaciones/categorias/historia-y-ensayo/'}
 
 
 class CategoriasEnTodo(unittest.TestCase):
@@ -65,23 +65,16 @@ class CategoriasEnTodo(unittest.TestCase):
     def test_ficha_enlaza_a_las_paginas_que_existen(self):
         html = m.amazon_tags({'id': 'fantasia'}, limit=8, links=LINKS)
         self.assertEqual(re.findall('>([^<]+)</a>', html), ['Novela', 'Fantasía', 'Épica', 'Dragones'])
-        self.assertIn('href="/recomendaciones/generos/fantasia/"', html)
+        self.assertIn('href="/recomendaciones/categorias/novela/fantasia/"', html)
         self.assertIn('#grande=novela&amp;tipo=fantasia&amp;gen=epica"', html)
-        self.assertIn('href="/recomendaciones/generos/fisica/"', m.amazon_tags({'id': 'fisica'}, links=LINKS))
+        self.assertIn('href="/recomendaciones/#grande=historia-y-ensayo&amp;tipo=ciencia-y-tecnologia&amp;gen=fisica"', m.amazon_tags({'id': 'fisica'}, links=LINKS))
 
     def test_miga_solo_con_paginas_que_existen(self):
         self.assertEqual(m.book_trail({'id': 'fantasia'}, {}, []), [('Novela', '/recomendaciones/categorias/novela/'),
-                                                                 ('Fantasía', '/recomendaciones/generos/fantasia/')])
+                                                                 ('Fantasía', '/recomendaciones/categorias/novela/fantasia/')])
         self.assertEqual(m.book_trail({'id': 'fisica'}, {}, []), [('Historia y ensayo', '/recomendaciones/categorias/historia-y-ensayo/')])
         self.assertEqual(m.book_trail({'id': 'solo-uni'}, {}, []), [])
         self.assertEqual(m.book_trail({'id': 'sin-ruta'}, {}, []), [])
-
-    def test_las_listas_propias_conservan_su_enlace(self):
-        cats = [{'id': i, 'slug': i, 'nombre': n, 'tipo': 'genero', 'activa': True, 'orden': 1}
-                for i, n in (('romantasy', 'Romantasy'), ('fantasia', 'Fantasía'), ('sin-pagina', 'Sin página'))]
-        with mock.patch.object(m, 'genre_hub_ids', lambda data, books: {'romantasy', 'fantasia'}):
-            html = m.own_list_links(cats, {}, [], '<a href="/recomendaciones/generos/fantasia/">Fantasía</a>')
-        self.assertEqual(re.findall('href="([^"]+)">([^<]+)', html), [('/recomendaciones/generos/romantasy/', 'Libros de romantasy')])
 
     def test_genre_del_json_ld(self):
         self.assertEqual(m.schema_genres({'id': 'fisica'}), ['Ciencia y tecnología', 'Física', 'Universitarios'])

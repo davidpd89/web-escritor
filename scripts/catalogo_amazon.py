@@ -308,12 +308,29 @@ def ttl_listing_url(category, mode, order, page):
     return f'{TTL_HOST}/categoria/{category}?{mode}=true&idiomas%5B%5D=spa&sort=publication-date+{order}&page={page}'
 
 
-def semillas_fechas(get, day, known, max_requests=300, ahead=30, back=7, pause=1.0):
+def fechas_conocidas(libros, listados):
+    """{isbn13: fecha de salida} de lo que ya tenemos en casa: las fichas del catálogo y lo que el Edge lector vio en los
+    listados de Amazon (amazon-listados.json). semillas_fechas no pide la ficha de todostuslibros de esos ISBN."""
+    fechas = {i: f for i, row in (listados or {}).items() if isinstance(row, dict) and (f := dia_valido(row.get('fecha')))}
+    for libro in libros or ():
+        fecha = dia_valido(libro.get('fecha_publicacion'))
+        if fecha and libro.get('isbn13'):
+            fechas[libro['isbn13']] = fecha  # la del catálogo manda: es la que la web publica
+    return fechas
+
+
+def semillas_fechas(get, day, known, max_requests=300, ahead=30, back=7, pause=1.0, conocidas=None):
     """Novedades y próximas apariciones en castellano de todostuslibros → cola de semillas con su `fecha`.
     Por rondas (la página 1 de cada listado antes que la 2 de ninguno): si el cupo se acaba, lo que queda sin
     leer es lo más lejano. Cada listado para al salir de [hoy−back, hoy+ahead], al vaciarse o al repetirse.
-    Una vez al día: los lotes siguientes de la misma noche ya encuentran la cola hecha."""
-    from reading_ttl_source import ttl_publication_date
+    Una vez al día: los lotes siguientes de la misma noche ya encuentran la cola hecha.
+
+    24/12 (run 51485895680): 1036 peticiones, 504 listados y ~532 fichas solo para leer la fecha de la última tarjeta.
+    Con `conocidas` (fechas_conocidas) esa fecha sale de casa si el ISBN ya está en el catálogo o en los listados de
+    Amazon, y la pausa de 1 s cuenta desde la petición anterior, no desde su respuesta: el mismo ritmo, sin esperar dos
+    veces."""
+    from reading_ttl_source import ttl_publication_date, url_isbn
+    conocidas = conocidas or {}
     state = read_json(seeds_path(), {})
     if state.get('fechas', {}).get('dia') == day:
         return state['fechas'] | {'ya_leidas_hoy': True}
@@ -326,12 +343,14 @@ def semillas_fechas(get, day, known, max_requests=300, ahead=30, back=7, pause=1
     # (del 7 al 11/11) va antes que una de «novedades» que llega del 4 al 2/11.
     jobs = [{'categoria': c, 'modo': m, 'orden': o, 'pagina': 1, 'antes': None, 'cota': day}
             for c in TTL_CATEGORIES for m, o in TTL_LISTINGS]
-    used, added, dated, pages, errors, streak = 0, 0, 0, 0, [], 0
+    used, added, dated, pages, errors, streak, from_home = 0, 0, 0, 0, [], 0, 0
+    last_start = None
 
     def fetch(url):
-        nonlocal used, streak
-        if used and pause:
-            time.sleep(pause)  # un visitante educado: una petición por segundo
+        nonlocal used, streak, last_start
+        if last_start is not None and pause:
+            time.sleep(max(0.0, pause - (time.monotonic() - last_start)))  # un visitante educado: una petición por segundo
+        last_start = time.monotonic()
         used += 1
         try:
             document = get(url)
@@ -355,6 +374,10 @@ def semillas_fechas(get, day, known, max_requests=300, ahead=30, back=7, pause=1
             pages += 1
             stamp = None
             for link in list(dict.fromkeys(TTL_CARD_LINK.findall(document)))[::-1][:2]:  # última tarjeta (o penúltima)
+                stamp = conocidas.get(url_isbn(link))
+                if stamp:
+                    from_home += 1
+                    break
                 if used >= max_requests:
                     break
                 stamp = ttl_publication_date(fetch(link) or '')
@@ -377,6 +400,7 @@ def semillas_fechas(get, day, known, max_requests=300, ahead=30, back=7, pause=1
                 if stamp:
                     job['cota'] = stamp
     state['fechas'] = {'dia': day, 'peticiones': used, 'paginas': pages, 'nuevas': added, 'fechadas': dated,
+                       'fechas_de_casa': from_home,
                        'ventana': [first, last], 'listados_sin_terminar': len(jobs), 'errores': errors[-5:]}
     write_json(seeds_path(), state)
     return state['fechas']
@@ -2287,6 +2311,19 @@ def http_get(url):
         return response.read().decode('utf-8', errors='replace')
 
 
+def fase(nombre, desde, dato=None):
+    """Una línea de registro por fase de las altas (24/12: 60 min sin ninguna). Devuelve el instante para la siguiente."""
+    ahora = time.monotonic()
+    extra = ''
+    if isinstance(dato, dict):
+        claves = ('peticiones', 'paginas', 'nuevas', 'fechas_de_casa', 'publicados', 'candidatos', 'fallos', 'vencidos')
+        extra = ', '.join(f'{k} {dato[k]}' for k in claves if isinstance(dato.get(k), (int, float)))
+    elif dato is not None:
+        extra = str(dato)
+    print(f'Altas · {nombre}: {ahora - desde:.0f} s' + (f' ({extra})' if extra else ''), flush=True)
+    return ahora
+
+
 def main(argv=None):
     if hasattr(sys.stdout, 'reconfigure'):
         sys.stdout.reconfigure(encoding='utf-8')  # consola Windows (cp1252): «→», «ñ» en ayuda e informe
@@ -2301,7 +2338,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
     tag, cfg = config()
     report = {'dia': args.dia, 'inicio': datetime.now().isoformat(timespec='seconds')}
-    started = time.monotonic()
+    started = paso = time.monotonic()
     limit = args.altas or cfg.get('max_altas', 1000)
     if args.fase in ('descargar', 'todo'):
         budget = args.peticiones or cfg.get('max_requests', 1500)
@@ -2321,33 +2358,40 @@ def main(argv=None):
             report['reintentos'] = {'peticiones': used, 'vencidos': due}
             write_json(marker, report['reintentos'])
             budget -= used
+        paso = fase('reintentos (Creators)', paso, report['reintentos'])
         # Con más obras aplazadas de las que caben en tres pasadas no se buscan semillas nuevas: solo crecería la
         # cola. Cuenta obras (grupo), no ASIN: cada obra trae varias ediciones. Las semillas esperan en semillas.json.
         backlog = len({row.get('grupo', asin) for asin, row in read_json(pending_path(), {}).items()
                        if row.get('motivo') == MOTIVO_CUPO})
-        known = {b.get('isbn13') for b in catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']}
+        libros = catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']
+        known = {b.get('isbn13') for b in libros}
         dated = cfg.get('semillas_fechas', {})
         if dated.get('peticiones', 300):  # lo que sale cada día, sin depender de qué sellos conozcamos
             try:
-                report['semillas_fechas'] = semillas_fechas(http_get, args.dia, known, dated.get('peticiones', 300),
-                                                            dated.get('adelante', FRESH_AHEAD), dated.get('atras', FRESH_BACK))
+                report['semillas_fechas'] = semillas_fechas(
+                    http_get, args.dia, known, dated.get('peticiones', 300), dated.get('adelante', FRESH_AHEAD),
+                    dated.get('atras', FRESH_BACK), conocidas=fechas_conocidas(libros, read_json(amazon_listings_path(), {})))
             except (OSError, ValueError) as exc:  # sin listados hoy: la cola de días anteriores sigue valiendo
                 report['semillas_fechas'] = {'error': str(exc)[:120]}
+            paso = fase('listados por fecha (todostuslibros)', paso, report['semillas_fechas'])
         if cfg.get('semillas_mas_vendidos', True):  # P10-5: Top semanal de librerías, foto + ausentes a la cola
             try:
                 report['semillas_mas_vendidos'] = semillas_mas_vendidos(http_get, args.dia, known)
             except (OSError, ValueError) as exc:  # sin la lista hoy: la foto de la semana sigue valiendo
                 report['semillas_mas_vendidos'] = {'error': str(exc)[:120]}
+            paso = fase('más vendidos (todostuslibros)', paso, report['semillas_mas_vendidos'])
         if cfg.get('semillas_amazon_listados', True):  # ADR 0011 fase 3: lo que el Edge lector vio por fecha
             report['semillas_amazon_listados'] = semillas_amazon_listados(args.dia, known)
         if cfg.get('semillas_amazon_autores', True):  # todos los libros de los autores con ficha (página de autor)
             report['semillas_amazon_autores'] = semillas_amazon_autores(args.dia, known)
+        paso = fase('listados y autores del lector de Amazon (sin peticiones)', paso)
         added = 0
         if backlog < 3 * limit and cfg.get('semillas_sitemaps', 2):
             try:
                 added = semillas_ttl(http_get, args.dia, known, cfg.get('semillas_sitemaps', 2))
             except (OSError, ValueError) as exc:  # sin sitemap hoy: la cola de días anteriores sigue valiendo
                 added = f'error: {str(exc)[:120]}'
+            paso = fase('sitemap (todostuslibros)', paso, f'nuevas {added}')
         # Las cercanas (salen ±CERCA días de hoy) van antes que el fondo de autores: son la prioridad de la web y con
         # un pico de novedades el fondo se las comía (D7, 23/12/2026). La sobra sigue sirviendo al resto.
         only_dated = backlog >= 3 * limit
@@ -2356,11 +2400,12 @@ def main(argv=None):
         with raw.open('a', encoding='utf-8') as out:
             near_report = por_isbn(provider(tag), tag, args.dia, out, max(budget - reserve, 0), only_dated, cerca=True)
         budget -= near_report['peticiones']
+        paso = fase('semillas cercanas (Creators)', paso, near_report)
         by_author = cfg.get('semillas_autores')
         if backlog < 3 * limit and by_author is not None and budget > 0:  # catálogo de los autores con ficha
             authors = [a for a in read_json(ROOT / 'data/reading-authors.json', {}).get('autores', [])
                        if person(a.get('nombre') or '') not in {'Varios autores', 'Anónimo'}]
-            books = catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']
+            books = libros  # el mismo catálogo de arriba: las semillas no lo cambian (cargarlo cuesta segundos)
             covered = Counter(key(person(n)) for b in books for n in b.get('autores') or [])
             # Sin `peticiones` propias: lo que quede de la noche tras reintentos, menos la mitad que se guarda para
             # resolver lo que esta fuente encole (semillas y sellos). El 429 lo para el propio cliente.
@@ -2371,6 +2416,7 @@ def main(argv=None):
                                                           altas=autores_de_altas(books, read_json(ROOT / 'data/reading-intake-state.json', {}), args.dia),
                                                           cobertura=covered)
             budget -= report['semillas_autores']['peticiones']
+            paso = fase('autores con ficha (Creators)', paso, report['semillas_autores'])
         with raw.open('a', encoding='utf-8') as out:
             # Las semillas rinden ~98 %: van primero y a los sellos se les guarda solo una reserva. Con la cola de
             # aplazados llena, solo las fechadas: las novedades cercanas son la prioridad de la web.
@@ -2380,23 +2426,28 @@ def main(argv=None):
         if backlog >= 3 * limit:
             report['semillas']['en_espera_por_aplazados'] = backlog
         budget -= rest['peticiones']
+        paso = fase('resto de semillas (Creators)', paso, rest)
         if args.modo == 'sellos':
             report['descargar'] = por_sellos(provider(tag), tag, args.dia, max_requests=budget,
                                              horizon_days=cfg.get('horizonte_dias', 60), retry_budget=0)
         else:
             report['descargar'] = descargar(provider(tag), tag, args.dia, max_requests=budget, retry_budget=0,
                                             max_depth=args.profundidad if args.profundidad is not None else cfg.get('max_depth', 3))
+        paso = fase(f'novedades por {args.modo} (Creators)', paso, report['descargar'])
     if args.fase in ('transformar', 'aplicar', 'todo'):
         catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         result = transformar(args.dia, catalogue, write_pending=args.fase == 'transformar')
         report['transformar'] = {k: v for k, v in result.items() if k not in ('fallos', 'resueltos', 'cola')} | {'rechazos': len(result['fallos'])}
+        paso = fase('transformar', paso, report['transformar'])
         if args.fase in ('aplicar', 'todo'):
             pool = read_json(WORK / f'candidatos-{args.dia}.json')
             previous = result['resueltos']
             candidates, deferred = priorizar(pool, args.dia, limit, {a: r.get('primera', args.dia) for a, r in previous.items()},
                                             [a['nombre'] for a in read_json(ROOT / 'data/reading-authors.json', {}).get('autores', [])],
                                             {a['nombre']: a['distancia'] for a in autores_de_novedades(catalogue['libros'], [], args.dia)})
+            paso = fase('priorizar', paso, f'candidatos {len(candidates)}, aplazados {len(deferred)}')
             report['aplicar'] = aplicar(args.dia, tag, candidates, result['fallos']) | {'aplazados': len(deferred)}
+            paso = fase('aplicar (portadas, textos y cuarentena)', paso, report['aplicar'])
             published = {b['isbn13'] for b in catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']}
             report['aplicar']['reencolados'] = reencolar(
                 args.dia, deferred, [r for r in candidates if r['isbn13'] not in published], previous, result['cola'])
@@ -2408,6 +2459,7 @@ def main(argv=None):
     if args.fase in ('revisar', 'todo'):
         review = revisar(args.dia, catalogue_store.load(ROOT / 'data/reading-catalogue.json'))
         report['revisar'] = {k: (len(v) if isinstance(v, list) else v) for k, v in review.items()}
+        paso = fase('revisar', paso)
     report['segundos'] = round(time.monotonic() - started)
     write_json(WORK / f'informe-{args.dia}.json', report)
     guardar_informe_artefacto(report, args.dia, args.fase)

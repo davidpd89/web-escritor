@@ -208,7 +208,7 @@ try {
       assert(grupos.length <= 8 && grupos.every(g => ORDEN_GRUPOS.includes(g)), `Fila de arriba con los 8 grupos fijos: ${grupos.join(', ')}`);
       assert.deepEqual(grupos, ORDEN_GRUPOS.filter(g => grupos.includes(g)), 'Los grupos de arriba van en su orden fijo');
       // Fila 004 (jefe 24/12, por delegación de David): sin scroll lateral, como mucho 2 líneas y «Ver todas» al final,
-      // siempre visible, que abre la hoja con todos los géneros (enlaces <a href>, 2 columnas en móvil); Escape la cierra.
+      // siempre visible, que abre la hoja con las categorías que tienen página (enlaces <a href>, 2 columnas en móvil); Escape la cierra.
       const fila = await page.locator('.catalogue-show-only--grandes').evaluate(row => {
         const vis = [...row.querySelectorAll('.catalogue-show-only__item')].filter(e => !e.hidden && e.offsetParent);
         const r = row.getBoundingClientRect(), all = row.querySelector('.catalogue-show-only__all');
@@ -222,9 +222,9 @@ try {
       await page.locator('.catalogue-show-only__all').click();
       const hoja = page.locator('.genres-sheet[open]');
       await hoja.waitFor();
-      assert(await hoja.locator('.genres-sheet__grid a[href^="/recomendaciones/generos/"]').count() > 10, 'La hoja enseña los géneros como enlaces');
+      assert(await hoja.locator('.genres-sheet__grid a[href^="/recomendaciones/categorias/"]').count() > 10, 'La hoja enseña las categorías como enlaces');
       if ((page.viewportSize()?.width || 0) < 700) {
-        assert.equal(await hoja.locator('.genres-sheet__grid').evaluate(g => getComputedStyle(g).gridTemplateColumns.split(' ').length), 2, 'Hoja de géneros en 2 columnas en móvil');
+        assert.equal(await hoja.locator('.genres-sheet__grid').evaluate(g => getComputedStyle(g).gridTemplateColumns.split(' ').length), 2, 'Hoja de categorías en 2 columnas en móvil');
       }
       await page.keyboard.press('Escape');
       await page.waitForFunction(() => !document.querySelector('.genres-sheet[open]'));

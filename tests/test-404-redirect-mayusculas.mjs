@@ -40,34 +40,25 @@ assert.equal(destino('/Novedades/'), ORIGEN + '/novedades/');
 // Lo que no es atajo sigue siendo 404 (sin bucle).
 assert.equal(destino('/recomendaciones/no-existe/'), null);
 assert.equal(destino('/constructor/'), null);
-// Género sin "/generos/" (FUN-05 de Copilot QA): solo si la página del género existe.
-async function destinoGenero(pathname, existe) {
+// Categoría sin "/categorias/<tipo>/" (FUN-05 de Copilot QA): se busca en el índice publicado. Nombre aproximado (23/12):
+// una única categoría que lo contiene; con dos candidatas, 404. Si el nombre está en dos tipos, manda el primero (Novela).
+async function destinoCategoria(pathname, { ok = true, rutas = ['novela', 'novela/fantasia', 'novela/historica', 'novela/misterio-y-thriller',
+  'novela/romantica-y-erotica', 'novela/terror', 'comic-y-manga/terror', 'infantil-y-juvenil', 'historia-y-ensayo', 'historia-y-ensayo/historia', 'cocina'] } = {}) {
   let ir = null;
   const pedidas = [];
-  const fetch = (u) => { pedidas.push(u); return Promise.resolve({ ok: existe }); };
+  const html = rutas.map((s) => `<a href="/recomendaciones/categorias/${s}/">x</a>`).join('');
+  const fetch = (u) => { pedidas.push(u); return Promise.resolve({ ok, text: () => Promise.resolve(html) }); };
   vm.runInNewContext(codigo, { fetch, location: { origin: ORIGEN, pathname, search: '', hash: '#f=1', replace: (u) => { ir = u; } } });
-  await new Promise((r) => setTimeout(r, 0));
+  for (let i = 0; i < 5; i++) await new Promise((res) => setTimeout(res, 0));
   return { ir, pedidas };
 }
-let r = await destinoGenero('/recomendaciones/infantil/', true);
-assert.deepEqual(r.pedidas, [ORIGEN + '/recomendaciones/generos/infantil/']);
-assert.equal(r.ir, ORIGEN + '/recomendaciones/generos/infantil/#f=1');
-r = await destinoGenero('/recomendaciones/no-existe/', false);
-assert.equal(r.ir, null);
-r = await destinoGenero('/recomendaciones/autores/x/', true);
-assert.deepEqual(r.pedidas, []);
-// Nombre aproximado (23/12): un único género de la lista publicada que lo contiene; con dos candidatos, 404.
-async function destinoAproximado(pathname) {
-  let ir = null;
-  const lista = ['fantasia', 'historia', 'novela-historica', 'misterio-y-thriller', 'romance', 'romantasy']
-    .map((s) => `<a href="/recomendaciones/generos/${s}/">x</a>`).join('');
-  const fetch = (u, o) => Promise.resolve(o && o.method === 'HEAD' ? { ok: false } : { ok: true, text: () => Promise.resolve(lista) });
-  vm.runInNewContext(codigo, { fetch, location: { origin: ORIGEN, pathname, search: '', hash: '', replace: (u) => { ir = u; } } });
-  for (let i = 0; i < 5; i++) await new Promise((res) => setTimeout(res, 0));
-  return ir;
+const A = ORIGEN + '/recomendaciones/categorias/';
+for (const [de, a] of [['fantasia', 'novela/fantasia'], ['infantil', 'infantil-y-juvenil'], ['terror', 'novela/terror'], ['historia', 'historia-y-ensayo/historia'],
+  ['thriller', 'novela/misterio-y-thriller'], ['novela-negra', 'novela/misterio-y-thriller'], ['romantica', 'novela/romantica-y-erotica'],
+  ['romance', 'novela/romantica-y-erotica'], ['romantasy', 'novela/fantasia'], ['novela-historica', 'novela/historica'], ['recetas', 'cocina']]) {
+  assert.equal((await destinoCategoria(`/recomendaciones/${de}/`)).ir, `${A}${a}/#f=1`, de);
 }
-assert.equal(await destinoAproximado('/recomendaciones/thriller/'), ORIGEN + '/recomendaciones/generos/misterio-y-thriller/');
-assert.equal(await destinoAproximado('/recomendaciones/novela-negra/'), ORIGEN + '/recomendaciones/generos/misterio-y-thriller/');
-assert.equal(await destinoAproximado('/recomendaciones/romantica/'), ORIGEN + '/recomendaciones/generos/romance/');
-assert.equal(await destinoAproximado('/recomendaciones/historica/'), null);
+assert.equal((await destinoCategoria('/recomendaciones/no-existe/')).ir, null);
+assert.equal((await destinoCategoria('/recomendaciones/fantasia/', { ok: false, rutas: [] })).ir, null);
+assert.deepEqual((await destinoCategoria('/recomendaciones/autores/x/')).pedidas, []);
 console.log('PASS 404-redirect-mayusculas');

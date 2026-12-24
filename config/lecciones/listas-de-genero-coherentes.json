@@ -1,9 +1,10 @@
 {
   "id": "listas-de-genero-coherentes",
   "clase": "contenido",
-  "invariante": "En una página de género la cabecera «N libros (X ya publicados, Y próximos…)» suma N (los libros solo con mes o año futuro se cuentan aparte) y ningún libro sale dos veces entre «Por dónde empezar», novedades, próximos y más recientes ni en el ItemList. Caso 16/12 (ronda samuel84): 14 de 35 géneros restaban 1-15 libros sin explicar y «El niño feliz» / «Trilogía rural» salían dos veces.",
+  "invariante": "En una página de lista (desde el 24/12, las de categoría; las de género se retiraron) ningún libro sale dos veces entre novedades, próximos y más recientes ni en el ItemList, y la cifra de la cabecera es la del catálogo. Caso 16/12 (ronda samuel84): 14 de 35 géneros restaban 1-15 libros sin explicar y «El niño feliz» / «Trilogía rural» salían dos veces.",
   "control": [
-    "tests/test_reading_genre_coherencia.py",
+    "tests/test_generos_retirados.py",
+    "tests/test_paginas_categoria_amazon.py",
     "qa/recorrido-listas-tematicas.mjs"
   ],
   "estado": "automatica"

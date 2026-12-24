@@ -75,6 +75,7 @@ class AutoresJob(unittest.TestCase):
             read_json=lambda ruta, *a: dict(self.CONFIG),
             checkpoints=lambda root=refresh.ROOT: list(puntos),
             fichas_de_autor_y_sello=lambda: llamadas.append('fichas') or list(caidas),
+            sinopsis_del_job=lambda config: llamadas.append('sinopsis') or [],  # 24/12: ya no van en la carga
             degrade=lambda fase, exc, resto: llamadas.append(('degrade', fase)),
             save_checkpoint=lambda day, root=refresh.ROOT, branch=None: llamadas.append('guardado') or 'automation/reading-datos-x',
             follow_main=lambda root=refresh.ROOT: llamadas.append('follow_main'),
@@ -89,7 +90,7 @@ class AutoresJob(unittest.TestCase):
 
     def test_busca_y_publica_por_el_camino_de_la_carga(self):
         llamadas = self.correr()
-        self.assertEqual(llamadas[:3], ['fichas', 'guardado', 'follow_main'])
+        self.assertEqual(llamadas[:4], ['fichas', 'sinopsis', 'guardado', 'follow_main'])
         (_, informe, extra), = [c for c in llamadas if c[0] == 'assemble']
         self.assertEqual(informe['new_books'], [])
         self.assertEqual(informe['stats']['fuente'], refresh.AUTORES_FUENTE)
@@ -102,7 +103,7 @@ class AutoresJob(unittest.TestCase):
                 self.assertEqual(self.correr(**caso), [])
 
     def test_sin_cambios_no_hay_pr(self):
-        self.assertEqual(self.correr(cambia=False), ['fichas'])
+        self.assertEqual(self.correr(cambia=False), ['fichas', 'sinopsis'])
 
     def test_fase_caida_avisa_y_publica_lo_de_la_otra(self):
         llamadas = self.correr(caidas=[('fichas de sello', RuntimeError('ttl caído'))])

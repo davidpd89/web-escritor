@@ -5,9 +5,14 @@ Las reseñas NO las escribe Claude. Tres fases, cada una con su cola por libro, 
 arquitectura que scripts/reading-texts.py):
 
   escanear     Edge propio por CDP (puerto 9295, perfil %USERPROFILE%\\.edge-resenas-9295, sin extensiones, una
-               pestaña, ritmo humano) abre las opiniones de Amazon.es del ASIN y, si no hay, las de Goodreads por
-               ISBN, y guarda su texto por libro en el almacén local (fuera de git: el texto ajeno no se publica).
-               Prioridad: libros con más valoraciones en data/reading-amazon-audit.json, uno por obra.
+               pestaña, ritmo humano) y SIN iniciar sesión en ningún sitio (decisión de David, 24/12). Suma fuentes
+               hasta `max_opiniones`: las destacadas de la ficha /dp/ de Amazon.es, Goodreads por ISBN, los
+               comentarios de Lecturalia y, si aún faltan, blogs que hayan reseñado el libro (buscados en
+               DuckDuckGo HTML: Google y Bing prohíben /search en su robots.txt). Cada página se comprueba (título y
+               autor, o ISBN) y respeta robots.txt y 429/Retry-After; un portal que bloquea al navegador
+               automatizado se descarta y se apunta. Guarda el texto con su fuente y URL en el almacén local
+               (fuera de git: el texto ajeno no se publica). Prioridad: libros con más valoraciones en
+               data/reading-amazon-audit.json, uno por obra.
   transformar  Una conversación de ChatGPT por libro (scripts/gpt-consulta.mjs; nunca los Edge 9240 ni 9261) con
                el bloque de opiniones y los datos de la ficha. Prompt versionado en config/resenas-lectores.json.
                La puerta de calidad (`contrato`) mide el solapamiento con las opiniones y la sinopsis; si falla, se
@@ -23,12 +28,14 @@ arquitectura que scripts/reading-texts.py):
   python scripts/resenas_lectores.py publicar [--aqui]
 
 Almacén: %LOCALAPPDATA%\\web-escritor\\resenas (RESENAS_ALMACEN lo cambia): opiniones/<id>.json, textos/<id>.json y
-estado.json. Las opiniones guardan solo texto, estrellas y país: ni nombres ni perfiles de quien las escribió.
+estado.json. Las opiniones guardan solo texto, estrellas, país, fuente y URL de la página: ni nombres ni perfiles de
+quien las escribió.
 """
 from __future__ import annotations
 
 import argparse
 import datetime as dt
+import email.utils
 import json
 import os
 import random
@@ -37,6 +44,11 @@ import socket
 import subprocess
 import sys
 import time
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
+import urllib.robotparser
 from contextlib import contextmanager
 from pathlib import Path
 
@@ -56,7 +68,22 @@ BOT = {'GIT_AUTHOR_NAME': 'github-actions[bot]', 'GIT_COMMITTER_NAME': 'github-a
        'GIT_COMMITTER_EMAIL': '41898282+github-actions[bot]@users.noreply.github.com'}
 RAMA = 'automation/reading-catalogue-resenas-'
 # Además de las listas del piloto: ni plataformas ni polémica en el texto publicado.
-PLATAFORMAS = [r'\bamazon\b', r'\bgoodreads\b', r'\bkindle\b', r'\bcompra verificada\b']
+PLATAFORMAS = [r'\bamazon\b', r'\bgoodreads\b', r'\bkindle\b', r'\bcompra verificada\b', r'\blecturalia\b',
+               r'\bbabelio\b', r'\bcasa del libro\b', r'\bfnac\b', r'\bblog\w*', r'\bbooktub\w*', r'\bbookstagram\w*',
+               r'\bwebs? de rese[ñn]as\b', r'\bportal(es)? de (rese[ñn]as|lectura)\b', r'\brese[ñn]as? (en|de) internet\b',
+               r'\bforos? de lectores\b']
+# Portales con reseñas públicas de lectores probados el 24/12 sin sesión. Los descartados no se visitan.
+PORTALES_DESCARTADOS = {'babelio': 'es.babelio.com responde 403 «Vérification de sécurité» al navegador automatizado (24/12)'}
+# Dominios que no son blogs de reseñas (tiendas, portales que ya se leen aparte, redes y buscadores).
+NO_BLOGS = ('amazon.', 'goodreads.', 'lecturalia.', 'babelio.', 'casadellibro.', 'fnac.', 'elcorteingles.',
+            'todostuslibros.', 'agapea.', 'iberlibro.', 'abebooks.', 'ebay.', 'tagus.', 'audible.', 'storytel.',
+            'scribd.', 'perlego.', 'kobo.', 'google.', 'bing.', 'duckduckgo.', 'youtube.', 'instagram.', 'facebook.',
+            'tiktok.', 'twitter.', 'x.com', 'pinterest.', 'wikipedia.', 'planetadelibros.', 'penguinlibros.',
+            'megustaleer.', 'lafeltrinelli.', 'buscalibre.', 'gandhi.', 'mercadolibre.', 'elsotano.', 'carrefour.',
+            'dokumen.', 'reddit.', 'linkedin.', 'spotify.', 'apple.', 'ivoox.',
+            # Resúmenes comerciales, tiendas y el texto de la obra (prueba del 24/12): no son reseñas de lectores.
+            '12min.', 'blinkist.', 'bookfinderia.', 'tulibro.', 'worldhistory.', 'getabstract.', 'resumido.')
+UA_ROBOTS = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 Edg/131.0'
 POLEMICA = [r'pol[eé]mic', r'\bcr[ií]ticas? (negativ|dur)', r'\bdetractor', r'\bhaters?\b', r'\bno (es|será) para todos\b']
 # Aperturas de molde: la prueba del 23/12 repitió el mismo esqueleto en los 10 textos (ambientación, personajes,
 # escritura, a quién le gusta). Con miles de fichas eso es una plantilla: se rechaza al inicio de párrafo.
@@ -145,7 +172,7 @@ def matar_perfil(ruta):
 @contextmanager
 def edge_propio(cfg):
     """Edge del escaneo: lo abre si está cerrado y, si lo abrió este proceso, lo cierra entero al salir (también si
-    falla). Si ya estaba abierto (David iniciando sesión en Amazon) no lo cierra."""
+    falla). Si ya estaba abierto no lo cierra: no es suyo. Nunca se inicia sesión en él (decisión de David, 24/12)."""
     puerto = int(cfg['escaneo']['puerto'])
     if puerto in PUERTOS_PROHIBIDOS:
         raise SystemExit(f'el Edge {puerto} no es del escaneo de reseñas')
@@ -191,9 +218,20 @@ def bajar_como_persona(pagina, cfg, pasos=(6, 10)):
 
 
 # --- escaneo -----------------------------------------------------------------------------------------------------
+#
+# Sin sesión en ningún sitio (decisión de David, 24/12): nada de cuentas asociadas al escaneo. Las fuentes se SUMAN,
+# en este orden, hasta `max_opiniones`: Amazon.es /dp/ -> Goodreads -> Lecturalia -> blogs. Cada opinión guarda su
+# fuente y la URL de la página (nunca el nombre ni el perfil de quien la escribió).
+
+class Bloqueado(Exception):
+    """La página pide verificación, responde 401/403 o sigue en 429 tras esperar su Retry-After."""
+
+
+class NoPermitido(Exception):
+    """robots.txt no deja leer esa URL."""
+
 
 JS_AMAZON = r'''() => {
-  const sesion = location.pathname.startsWith('/ap/signin');
   const captcha = location.href.includes('captcha') || !!document.querySelector('form[action*="validateCaptcha"]');
   const vistas = new Set(), out = [];
   for (const r of document.querySelectorAll('[data-hook="review"]')) {
@@ -207,7 +245,7 @@ JS_AMAZON = r'''() => {
     const pais = fecha ? (/Reseñado en ([^\d]+?) el /.exec(fecha.innerText) || [])[1] || '' : '';
     out.push({texto, estrellas: m ? Number(m[1]) : null, pais: pais.trim()});
   }
-  return {sesion, captcha, opiniones: out};
+  return {captcha, opiniones: out};
 }'''
 
 JS_GOODREADS = r'''() => {
@@ -224,85 +262,345 @@ JS_GOODREADS = r'''() => {
   return {opiniones: out};
 }'''
 
+# Lecturalia: comentarios de lectores en la ficha /libro/<n>/<slug>. Solo el texto del comentario (.text), no la
+# cabecera con el alias.
+JS_LECTURALIA = r'''() => {
+  const vistas = new Set(), out = [];
+  for (const c of document.querySelectorAll('li.commentbox')) {
+    const cuerpo = c.querySelector('.text') || c.querySelector('.commentbox__content');
+    const texto = (cuerpo ? cuerpo.innerText : '').replace(/\s+/g, ' ').trim();
+    if (texto.length < 40 || vistas.has(texto)) continue;
+    vistas.add(texto);
+    out.push({texto, estrellas: null, pais: ''});
+  }
+  return {opiniones: out};
+}'''
 
-def escanear_amazon(pagina, asin, cfg):
-    """Opiniones de Amazon.es: primero la página de opiniones (pide sesión desde 2024) y, si la pide, las destacadas
-    de la ficha /dp/, que se ven sin sesión. Devuelve (opiniones, pide_sesion, captcha)."""
-    pide_sesion = False
-    for url in (f'https://www.amazon.es/product-reviews/{asin}/?reviewerType=all_reviews&sortBy=helpful',
-                f'https://www.amazon.es/dp/{asin}'):
-        pagina.goto(url, timeout=90000, wait_until='domcontentloaded')
-        pausa((3, 6))
-        rechazar = pagina.locator('#sp-cc-rejectall-link')
-        if rechazar.count():
-            rechazar.first.click()
-            pausa((1, 2))
-        bajar_como_persona(pagina, cfg)
-        datos = pagina.evaluate(JS_AMAZON)
-        if datos['captcha']:
-            return [], pide_sesion, True
-        if datos['sesion']:
-            pide_sesion = True
-            continue
-        if datos['opiniones']:
-            return datos['opiniones'], pide_sesion, False
-    return [], pide_sesion, False
+# Cabecera (título de la pestaña y h1) y texto visible: para comprobar que la página es de ESE libro.
+JS_PAGINA = r'''() => ({cabecera: document.title + ' \n ' + ((document.querySelector('h1') || {}).innerText || ''),
+                       texto: (document.body ? document.body.innerText : '').slice(0, 40000)})'''
+
+# Blogs: solo el cuerpo de la entrada (párrafos), sin comentarios, barras, autoría, botones ni entradas relacionadas.
+JS_BLOG = r'''() => {
+  const zona = document.querySelector('[itemprop="articleBody"], .entry-content, .post-body, .post-content, ' +
+                                      '.article-content, .td-post-content, .single-content, article');
+  if (!zona) return '';
+  const copia = zona.cloneNode(true);
+  for (const x of copia.querySelectorAll('script, style, nav, aside, footer, form, iframe, figcaption, ' +
+      '.sharedaddy, .jp-relatedposts, #comments, .comments, .comment-list, .wp-block-buttons, [class*="related"], ' +
+      '[class*="author"], [class*="share"], [class*="comment"]')) x.remove();
+  return [...copia.querySelectorAll('p')].map(p => p.innerText.replace(/\s+/g, ' ').trim())
+    .filter(t => t.length > 60).join('\n');
+}'''
+
+JS_DDG = r'''() => ({reto: !!document.querySelector('.anomaly-modal, #challenge-form, form[action*="anomaly"]')
+                     || /bots use DuckDuckGo|Unfortunately, bots/i.test(document.body ? document.body.innerText : ''),
+                     urls: [...document.querySelectorAll('a.result__a')].map(a => a.href)})'''
+
+RETO = ('vérification de sécurité', 'verificación de seguridad', 'just a moment', 'un momento', 'attention required',
+        'access denied', 'acceso denegado', 'are you a robot', 'robot check', 'captcha')
+_ROBOTS = {}
 
 
-def escanear_goodreads(pagina, isbn, cfg):
-    pagina.goto(f'https://www.goodreads.com/book/isbn/{isbn}', timeout=90000, wait_until='domcontentloaded')
-    pausa((4, 7))
+def _plano(texto):
+    sin_tildes = ''.join(c for c in unicodedata.normalize('NFKD', str(texto or '')) if not unicodedata.combining(c))
+    return re.sub(r'[^a-z0-9]+', ' ', sin_tildes.lower()).strip()
+
+
+def es_del_libro(pagina, libro):
+    """¿La página es de ESE libro? Vale el ISBN en el texto, o el título en la cabecera (pestaña o h1) más el
+    apellido de una de las personas autoras en el texto. `pagina` = {'cabecera', 'texto'} (JS_PAGINA)."""
+    texto = str(pagina.get('texto') or '')
+    isbn = isbn_de(libro)
+    if isbn and isbn in re.sub(r'(?<=\d)[-\s](?=\d)', '', texto):
+        return True
+    corto = piloto.titulo_corto(libro.get('titulo'))
+    titulos = {_plano(corto), _plano(titulo_busqueda(libro))} - {''}
+    cabecera = f" {_plano(pagina.get('cabecera'))} "
+    plano = f" {_plano(pagina.get('cabecera'))} {_plano(texto)} "
+    apellidos = [_plano(a).split()[-1] for a in libro.get('autores') or [] if _plano(a)]
+    return any(f' {t} ' in cabecera for t in titulos) and any(f' {a} ' in plano for a in apellidos)
+
+
+def dominio(url):
+    return urllib.parse.urlsplit(url).netloc.lower().removeprefix('www.')
+
+
+def permitido(url):
+    """robots.txt del sitio para cualquier agente (*). Sin robots legible (5xx, red) o con 401/403, no se entra; un
+    404 permite todo (la norma de robots.txt)."""
+    p = urllib.parse.urlsplit(url)
+    base = f'{p.scheme}://{p.netloc}'
+    if base not in _ROBOTS:
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            req = urllib.request.Request(base + '/robots.txt', headers={'User-Agent': UA_ROBOTS})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                rp.parse(r.read().decode('utf-8', 'replace').splitlines())
+        except urllib.error.HTTPError as exc:
+            rp.parse(['User-agent: *', 'Disallow: /'] if exc.code in (401, 403) or exc.code >= 500 else [])
+        except (OSError, ValueError):
+            rp.parse(['User-agent: *', 'Disallow: /'])
+        _ROBOTS[base] = rp
+    return _ROBOTS[base].can_fetch('*', url)
+
+
+def segundos_retry_after(valor, defecto=60):
+    """Retry-After en segundos o como fecha HTTP."""
+    if not valor:
+        return defecto
+    if str(valor).strip().isdigit():
+        return int(valor)
+    try:
+        cuando = email.utils.parsedate_to_datetime(valor)
+        return max(0, int((cuando - dt.datetime.now(cuando.tzinfo)).total_seconds()))
+    except (TypeError, ValueError):
+        return defecto
+
+
+def visitar(pagina, url, cfg):
+    """Abre la URL si robots.txt la deja; ante un 429 (o 503 con Retry-After) espera lo que pida el sitio una vez.
+    Una verificación anti-robots, 401/403 o un segundo 429 lanzan Bloqueado: no se intenta saltar."""
+    if not permitido(url):
+        raise NoPermitido(url)
+    for intento in range(2):
+        r = pagina.goto(url, timeout=90000, wait_until='domcontentloaded')
+        codigo = r.status if r else 200
+        espera = r.headers.get('retry-after') if r else None
+        if codigo == 429 or (codigo == 503 and espera):
+            segundos = segundos_retry_after(espera)
+            if intento == 0 and segundos <= cfg['escaneo'].get('max_retry_after_s', 900):
+                print(f'  {codigo} en {dominio(url)}: espero {segundos} s (Retry-After)', flush=True)
+                time.sleep(segundos)
+                continue
+            raise Bloqueado(f'{codigo} en {dominio(url)}')
+        break
+    pausa((3, 6))
+    titulo = (pagina.title() or '').lower()
+    if codigo in (401, 403) or any(m in titulo for m in RETO):
+        raise Bloqueado(f'{codigo} «{titulo[:60]}» en {dominio(url)}')
+    return codigo
+
+
+def url_real(href):
+    """Destino de un resultado de DuckDuckGo (/l/?uddg=...); los anuncios (y.js) y lo que no es http(s) se quitan."""
+    p = urllib.parse.urlsplit(href or '')
+    if p.netloc.endswith('duckduckgo.com') and p.path.startswith('/l/'):
+        href = urllib.parse.parse_qs(p.query).get('uddg', [''])[0]
+        p = urllib.parse.urlsplit(href)
+    if p.scheme not in ('http', 'https') or p.netloc.endswith('duckduckgo.com'):
+        return ''
+    return href
+
+
+def buscar(pagina, consulta, cfg):
+    """Resultados de DuckDuckGo HTML (su robots.txt lo permite; el /search de Google y Bing no)."""
+    url = 'https://html.duckduckgo.com/html/?' + urllib.parse.urlencode({'q': consulta, 'kl': 'es-es'})
+    visitar(pagina, url, cfg)
+    datos = pagina.evaluate(JS_DDG)
+    if datos['reto']:
+        raise Bloqueado('duckduckgo pide verificación')
+    return [u for u in (url_real(h) for h in datos['urls']) if u]
+
+
+def es_blog(url):
+    d = dominio(url)
+    return bool(d) and not any(x in d for x in NO_BLOGS)
+
+
+def escanear_amazon(pagina, libro, asin, cfg):
+    """Destacadas de la ficha /dp/ de Amazon.es (6-14), que se ven sin sesión. /product-reviews/ (todas, por
+    estrellas con filterByStar o recientes con sortBy=recent) redirige a /ap/signin sin sesión (comprobado el 24/12
+    en 4 libros): no se visita. Devuelve (opiniones, captcha)."""
+    url = f'https://www.amazon.es/dp/{asin}'
+    visitar(pagina, url, cfg)
+    rechazar = pagina.locator('#sp-cc-rejectall-link')
+    if rechazar.count():
+        rechazar.first.click()
+        pausa((1, 2))
+    bajar_como_persona(pagina, cfg)
+    datos = pagina.evaluate(JS_AMAZON)
+    if datos['captcha']:
+        return [], True
+    if not es_del_libro(pagina.evaluate(JS_PAGINA), libro):
+        print('  amazon.es: la ficha no es de este libro', flush=True)
+        return [], False
+    return [dict(o, fuente='amazon.es', url=url) for o in datos['opiniones']], False
+
+
+def escanear_goodreads(pagina, libro, cfg):
+    visitar(pagina, f'https://www.goodreads.com/book/isbn/{isbn_de(libro)}', cfg)
+    if '/book/show/' not in pagina.url:
+        return []   # el ISBN no tiene ficha: Goodreads cae a su buscador
     cerrar = pagina.locator('.Overlay__window button[aria-label="Close"]')
     if cerrar.count():
         cerrar.first.click()
         pausa((1, 2))
     bajar_como_persona(pagina, cfg, pasos=(8, 12))
-    return pagina.evaluate(JS_GOODREADS)['opiniones']
+    if not es_del_libro(pagina.evaluate(JS_PAGINA), libro):
+        return []
+    url = pagina.url.split('?')[0]
+    return [dict(o, fuente='goodreads', url=url) for o in pagina.evaluate(JS_GOODREADS)['opiniones']]
+
+
+def titulo_busqueda(libro):
+    """Título sin subtítulo ni coletilla: «Las Hijas de la Criada. Premio Planeta 2023 / The Maid…» -> «Las Hijas de
+    la Criada»."""
+    return re.split(r'\.\s', piloto.titulo_corto(libro.get('titulo')))[0].strip()
+
+
+def consulta_de(libro, extra=''):
+    autor = (libro.get('autores') or [''])[0]
+    return f'"{titulo_busqueda(libro)}" {autor} {extra}'.strip()
+
+
+def escanear_lecturalia(pagina, libro, cfg):
+    urls = [u for u in buscar(pagina, 'site:lecturalia.com ' + consulta_de(libro), cfg)
+            if re.match(r'https://www\.lecturalia\.com/libro/\d+/', u)][:2]
+    for url in urls:
+        pausa(cfg['escaneo']['pausa_paso_s'])
+        visitar(pagina, url, cfg)
+        bajar_como_persona(pagina, cfg, pasos=(4, 7))
+        if es_del_libro(pagina.evaluate(JS_PAGINA), libro):
+            return [dict(o, fuente='lecturalia', url=url) for o in pagina.evaluate(JS_LECTURALIA)['opiniones']]
+    return []
+
+
+def escanear_blogs(pagina, libro, cfg, faltan):
+    """Blogs que reseñan el libro: una entrada por dominio, solo su cuerpo y solo si la página es de ESE libro."""
+    e = cfg['escaneo']
+    urls, dominios = [], set()
+    for u in buscar(pagina, consulta_de(libro, 'reseña'), cfg):
+        if es_blog(u) and dominio(u) not in dominios:
+            dominios.add(dominio(u))
+            urls.append(u)
+    salida = []
+    for url in urls[:e.get('max_blogs', 6)]:
+        if len(salida) >= faltan:
+            break
+        pausa(e['pausa_paso_s'])
+        try:
+            visitar(pagina, url, cfg)
+            bajar_como_persona(pagina, cfg, pasos=(3, 6))
+            if not es_del_libro(pagina.evaluate(JS_PAGINA), libro):
+                continue
+            cuerpo = pagina.evaluate(JS_BLOG)
+        except (Bloqueado, NoPermitido) as exc:
+            print(f'  blog saltado ({type(exc).__name__}): {dominio(url)}', flush=True)
+            continue
+        except Exception as exc:  # noqa: BLE001 - un blog roto no para el libro
+            print(f'  blog con fallo {dominio(url)}: {type(exc).__name__}', flush=True)
+            continue
+        if len(cuerpo) >= e.get('min_caracteres_blog', 400):
+            salida.append({'texto': cuerpo[:e.get('max_caracteres_blog', 6000)], 'estrellas': None, 'pais': '',
+                           'fuente': 'blog', 'url': url})
+    return salida
 
 
 def isbn_de(libro):
     return libro.get('isbn13') or re.sub(r'^isbn-', '', libro['id'])
 
 
+def sumar(opiniones, nuevas, tope):
+    """Añade las nuevas sin repetir texto hasta el tope; devuelve cuántas entraron."""
+    vistas = {o['texto'][:300] for o in opiniones}
+    antes = len(opiniones)
+    for o in nuevas:
+        if len(opiniones) >= tope:
+            break
+        if o['texto'][:300] not in vistas:
+            vistas.add(o['texto'][:300])
+            opiniones.append(o)
+    return len(opiniones) - antes
+
+
+def escanear_libro(pagina, item, cfg, estado):
+    """Opiniones de un libro sumando fuentes. Devuelve (opiniones, captcha_de_amazon)."""
+    libro, tope = item['libro'], cfg['escaneo']['max_opiniones']
+    bloqueados = estado.setdefault('_avisos', {}).setdefault('portales_bloqueados', {})
+    opiniones = []
+    if item.get('asin'):
+        try:
+            nuevas, captcha = escanear_amazon(pagina, libro, item['asin'], cfg)
+        except Bloqueado as exc:
+            nuevas, captcha = [], True
+            print('  amazon.es:', exc, flush=True)
+        except Exception as exc:  # noqa: BLE001 - una ficha que no carga no deja al libro sin las demás fuentes
+            nuevas, captcha = [], False
+            print(f'  amazon.es falló: {type(exc).__name__}: {str(exc)[:120]}', flush=True)
+        if captcha:
+            return opiniones, True
+        print(f'  amazon.es: +{sumar(opiniones, nuevas, tope)}', flush=True)
+    fuentes = (('goodreads', lambda: escanear_goodreads(pagina, libro, cfg)),
+               ('lecturalia', lambda: escanear_lecturalia(pagina, libro, cfg)),
+               ('blog', lambda: escanear_blogs(pagina, libro, cfg, tope - len(opiniones))))
+    for nombre, leer_fuente in fuentes:
+        if len(opiniones) >= tope:
+            break
+        sin_buscador = 'duckduckgo' in bloqueados.get('_pasada', ()) and nombre != 'goodreads'
+        if nombre in PORTALES_DESCARTADOS or nombre in bloqueados or sin_buscador:
+            continue
+        pausa(cfg['escaneo']['pausa_paso_s'])
+        try:
+            n = sumar(opiniones, leer_fuente(), tope)
+            print(f'  {nombre}: +{n}', flush=True)
+        except Bloqueado as exc:
+            print(f'  {nombre} bloquea al navegador automatizado: se descarta ({exc})', flush=True)
+            if 'duckduckgo' in str(exc):
+                bloqueados.setdefault('_pasada', []).append('duckduckgo')   # solo esta pasada
+            else:
+                bloqueados[nombre] = {'fecha': hoy(), 'motivo': str(exc)[:200]}
+        except NoPermitido as exc:
+            print(f'  {nombre}: robots.txt no permite {exc}', flush=True)
+        except Exception as exc:  # noqa: BLE001 - una fuente que falla no para las demás
+            print(f'  {nombre} falló: {type(exc).__name__}: {str(exc)[:160]}', flush=True)
+    return opiniones, False
+
+
+def cuenta_fuentes(opiniones):
+    cuenta = {}
+    for o in opiniones:
+        cuenta[o.get('fuente') or '?'] = cuenta.get(o.get('fuente') or '?', 0) + 1
+    return cuenta
+
+
 def escanear(cfg, cola, n, base, estado):
-    """Escanea los n primeros pendientes. Para en seco ante un captcha (lo apunta en el estado)."""
+    """Escanea los n primeros pendientes. Para en seco ante un captcha de Amazon (lo apunta en el estado)."""
     hechos = []
-    tope = cfg['escaneo']['max_opiniones']
     todos = [c for c in cola if pendiente(estado, c['id'], 'escaneo')][:n]
     if not todos:
         return hechos
-    with edge_propio(cfg) as pagina:
-        for i, item in enumerate(todos):
-            if i:
-                pausa(cfg['escaneo']['pausa_libro_s'])
-            libro = item['libro']
-            print('escaneo', item['id'], piloto.titulo_corto(libro.get('titulo')), flush=True)
-            inicio = time.monotonic()
-            try:
-                opiniones, pide_sesion, captcha = escanear_amazon(pagina, item['asin'], cfg) if item['asin'] else ([], False, False)
+    avisos = estado.setdefault('_avisos', {})
+    avisos.pop('amazon_pide_sesion', None)   # ya no se visita /product-reviews/ ni se pide sesión
+    try:
+        with edge_propio(cfg) as pagina:
+            for i, item in enumerate(todos):
+                if i:
+                    pausa(cfg['escaneo']['pausa_libro_s'])
+                print('escaneo', item['id'], piloto.titulo_corto(item['libro'].get('titulo')), flush=True)
+                inicio = time.monotonic()
+                try:
+                    opiniones, captcha = escanear_libro(pagina, item, cfg, estado)
+                except Exception as exc:  # noqa: BLE001 - un libro que falla no para la cola
+                    marcar(estado, item['id'], 'escaneo', 'error', motivo=f'{type(exc).__name__}: {str(exc)[:200]}')
+                    print('  fallo:', type(exc).__name__, str(exc)[:200], flush=True)
+                    continue
                 if captcha:
                     marcar(estado, item['id'], 'escaneo', 'error', motivo='captcha de Amazon')
-                    estado.setdefault('_avisos', {})['captcha'] = hoy()
+                    avisos['captcha'] = hoy()
                     print('  captcha de Amazon: paro el escaneo', flush=True)
                     break
-                if pide_sesion:
-                    estado.setdefault('_avisos', {})['amazon_pide_sesion'] = hoy()
-                fuente = 'amazon.es'
-                if not opiniones:
-                    opiniones, fuente = escanear_goodreads(pagina, isbn_de(libro), cfg), 'goodreads'
-            except Exception as exc:  # noqa: BLE001 - un libro que falla no para la cola
-                marcar(estado, item['id'], 'escaneo', 'error', motivo=f'{type(exc).__name__}: {str(exc)[:200]}')
-                print('  fallo:', type(exc).__name__, str(exc)[:200], flush=True)
-                continue
-            opiniones = opiniones[:tope]
-            escribir(base / 'opiniones' / f"{item['id']}.json",
-                     {'id': item['id'], 'fuente': fuente, 'fecha': hoy(), 'pide_sesion_amazon': pide_sesion,
-                      'opiniones': opiniones})
-            valor = 'ok' if len(opiniones) >= cfg['escaneo']['min_opiniones'] else 'sin_opiniones'
-            marcar(estado, item['id'], 'escaneo', valor, fuente=fuente, n=len(opiniones))
-            print(f'  {fuente}: {len(opiniones)} opiniones ({time.monotonic() - inicio:.0f} s)', flush=True)
-            hechos.append(item['id'])
-            escribir(base / 'estado.json', estado)
+                cuenta = cuenta_fuentes(opiniones)
+                escribir(base / 'opiniones' / f"{item['id']}.json",
+                         {'id': item['id'], 'fuente': '+'.join(cuenta) or 'ninguna', 'fuentes': cuenta,
+                          'fecha': hoy(), 'opiniones': opiniones})
+                valor = 'ok' if len(opiniones) >= cfg['escaneo']['min_opiniones'] else 'sin_opiniones'
+                marcar(estado, item['id'], 'escaneo', valor, fuente='+'.join(cuenta), n=len(opiniones))
+                print(f'  total {len(opiniones)} opiniones {cuenta} ({time.monotonic() - inicio:.0f} s)', flush=True)
+                hechos.append(item['id'])
+                escribir(base / 'estado.json', estado)
+    finally:
+        (avisos.get('portales_bloqueados') or {}).pop('_pasada', None)
     return hechos
 
 
@@ -598,6 +896,7 @@ def main(argv=None):
     ap.add_argument('--n', type=int, default=10, help='libros por fase y pasada')
     ap.add_argument('--ids', nargs='*', help='solo estos libros (en el orden de prioridad)')
     ap.add_argument('--aqui', action='store_true', help='publicar en este árbol, sin PR')
+    ap.add_argument('--rehacer', action='store_true', help='con --ids: vuelve a escanear esos libros aunque ya estén')
     args = ap.parse_args(argv)
     cfg = cargar_config()
     base = almacen()
@@ -611,6 +910,9 @@ def main(argv=None):
     cola = prioridad(piloto.cargar_catalogo(), json.loads(AUDITORIA.read_text(encoding='utf-8'))['libros'])
     if args.ids:
         cola = [c for c in cola if c['id'] in set(args.ids)]
+        if args.rehacer:
+            for c in cola:
+                (estado.get(c['id']) or {}).pop('escaneo', None)
     if args.orden in ('escanear', 'bucle'):
         escanear(cfg, cola, args.n, base, estado)
     if args.orden in ('transformar', 'bucle'):

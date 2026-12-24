@@ -93,7 +93,7 @@ def test_recorrido_incompleto_no_da_huerfanas_profundas():
     mod = _cargar('enlaces_internos_recorrido')
     for ruta in ('libros/x-9788400000000', 'autores/ana', 'parecidos/x-9788400000000', 'editoriales/anagrama'):
         assert mod.ruta_profunda(f'https://davidportodiaz.com/recomendaciones/{ruta}/'), ruta
-    for ruta in ('/recomendaciones/', '/recomendaciones/generos/', '/herramientas/x/'):
+    for ruta in ('/recomendaciones/', '/recomendaciones/categorias/', '/herramientas/x/'):
         assert not mod.ruta_profunda(f'https://davidportodiaz.com{ruta}'), ruta
 
 
