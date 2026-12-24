@@ -207,6 +207,27 @@ try {
       const grupos = await page.locator('.catalogue-show-only--grandes label span').allTextContents();
       assert(grupos.length <= 8 && grupos.every(g => ORDEN_GRUPOS.includes(g)), `Fila de arriba con los 8 grupos fijos: ${grupos.join(', ')}`);
       assert.deepEqual(grupos, ORDEN_GRUPOS.filter(g => grupos.includes(g)), 'Los grupos de arriba van en su orden fijo');
+      // Fila 004 (jefe 24/12, por delegación de David): sin scroll lateral, como mucho 2 líneas y «Ver todas» al final,
+      // siempre visible, que abre la hoja con todos los géneros (enlaces <a href>, 2 columnas en móvil); Escape la cierra.
+      const fila = await page.locator('.catalogue-show-only--grandes').evaluate(row => {
+        const vis = [...row.querySelectorAll('.catalogue-show-only__item')].filter(e => !e.hidden && e.offsetParent);
+        const r = row.getBoundingClientRect(), all = row.querySelector('.catalogue-show-only__all');
+        const a = all?.getBoundingClientRect();
+        return {scroll: row.scrollWidth > row.clientWidth + 1, lineas: new Set(vis.map(e => Math.round(e.getBoundingClientRect().top))).size,
+          ultima: vis.at(-1) === all, dentro: Boolean(a && a.height && a.bottom <= r.bottom + 0.5 && a.right <= r.right + 0.5)};
+      });
+      assert(!fila.scroll, 'La fila de grupos no tiene scroll lateral');
+      assert(fila.lineas <= 2, `La fila de grupos ocupa como mucho 2 líneas (${fila.lineas})`);
+      assert(fila.ultima && fila.dentro, '«Ver todas» es el último chip y se ve entero');
+      await page.locator('.catalogue-show-only__all').click();
+      const hoja = page.locator('.genres-sheet[open]');
+      await hoja.waitFor();
+      assert(await hoja.locator('.genres-sheet__grid a[href^="/recomendaciones/generos/"]').count() > 10, 'La hoja enseña los géneros como enlaces');
+      if ((page.viewportSize()?.width || 0) < 700) {
+        assert.equal(await hoja.locator('.genres-sheet__grid').evaluate(g => getComputedStyle(g).gridTemplateColumns.split(' ').length), 2, 'Hoja de géneros en 2 columnas en móvil');
+      }
+      await page.keyboard.press('Escape');
+      await page.waitForFunction(() => !document.querySelector('.genres-sheet[open]'));
       const grande = page.locator('.catalogue-show-only--grandes label:not(.is-empty)').first();
       const grupoElegido = (await grande.locator('span').textContent()).trim();
       await grande.click();

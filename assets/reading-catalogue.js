@@ -903,6 +903,21 @@ const readingOffers = (() => {
     if ((s.dataset.facetFor || 'grupo') === 'grande') { if (s.checked) chooseRoute('grande', s.value); else dropRoute('grande'); return; }
     const b = chipBox(s); if (!b) return; b.checked = s.checked; b.dispatchEvent(new Event('change', {bubbles: true}));
   }));
+  // Fila de grupos en 2 líneas como mucho (fila 004, 24/12): esconde por el final los chips que no caben para que
+  // «Ver todas» (el último) quede siempre a la vista. El CSS ya recorta a 2 líneas, así que esconder no mueve nada (CLS 0).
+  function fitGrandRow() {
+    if (!grandRow || grandRow.hidden) return;
+    const all = grandRow.querySelector('.catalogue-show-only__all');
+    const chips = [...grandRow.querySelectorAll('label.catalogue-show-only__item')];
+    chips.forEach(c => { c.hidden = false; });
+    const rows = () => new Set([...chips.filter(c => !c.hidden), all].filter(Boolean).map(el => Math.round(el.offsetTop))).size;
+    for (let i = chips.length - 1; i > 0 && rows() > 2; i--) chips[i].hidden = true;
+  }
+  let fitQueued = false;
+  const queueFit = () => { if (fitQueued) return; fitQueued = true; requestAnimationFrame(() => { fitQueued = false; fitGrandRow(); }); };
+  window.addEventListener('resize', queueFit);
+  document.fonts?.ready.then(queueFit);
+  fitGrandRow();
 
   const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = catalogueRules.dates(card.dataset)); };
   const releasedBy = (card, day) => catalogueRules.releasedBy(card.dataset, day, cardDates(card), lowerOf(card));
@@ -1211,6 +1226,7 @@ const readingOffers = (() => {
     // La fila de arriba no deja marcar un grupo sin libros con lo demás elegido.
     for (const s of showOnly) { const bs = groupBoxes(s); if (!bs.length) continue; const off = bs.every(b => b.disabled && !b.checked); if (ready && s.disabled !== off) s.disabled = off; s.closest('label')?.classList.toggle('is-empty', off); }
     renderCascade();
+    fitGrandRow();
   }
   let facetJob = 0, restoredHash = null, lastPath = location.pathname;
   function apply(save = true) {
@@ -1723,6 +1739,8 @@ const readingOffers = (() => {
       }
     }));
     root.querySelector('[data-catalogue-clear]')?.addEventListener('click', clearAll);
+    // Estado vacío (fila 005, 24/12): la única acción es quitar los filtros; ya no enlaza al cuaderno.
+    root.querySelector('[data-catalogue-clear-all]')?.addEventListener('click', clearAll);
     form.addEventListener('submit', event => { event.preventDefault(); currentPage = 1; apply(); });
     // «Restablecer» dentro de una vista la conserva (como «Borrar todo»): el reset nativo vuelve a la casilla de la página estática.
     form.addEventListener('reset', () => { setTimeout(() => { currentPage = 1; pushNext = Boolean(formatRoutes['']) && location.pathname !== routeFor(''); apply(); pushNext = false; }, 0); });
