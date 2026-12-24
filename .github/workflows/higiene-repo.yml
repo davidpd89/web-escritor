@@ -96,12 +96,18 @@ jobs:
           EVENTO: ${{ github.event_name }}
           BASE: ${{ github.event.pull_request.base.sha }}
           HISTORICO: ${{ inputs.historico && '1' || '' }}
+          ANTES: ${{ github.event.before || '' }}
         run: |
           # En una PR, solo sus commits; en el semanal, el último mes; a mano con «historico», todo. --redact: el
           # valor nunca sale en el log. Fuera las salidas generadas (fichas, índice, portadas): son el 98 % de los
           # cambios y, con el clon parcial, git bajaba blob a blob sus diffs; el semanal agotaba los 20 min y salía
           # cancelado (23/11 y 30/11). Sin espacios en cada exclusión: gitleaks parte --log-opts por espacios.
-          if [ "$EVENTO" = "pull_request" ]; then rango="$BASE..HEAD"; elif [ -n "$HISTORICO" ]; then rango="HEAD"; else rango="--since=35.days"; fi
+          # 24/12: en push a main el último mes son miles de commits y gitleaks agotaba los 20 min (4 de 4 runs
+          # cancelados el 23-24/12): un push revisa solo lo que trae, como la PR. El mes entero queda para el semanal.
+          if [ "$EVENTO" = "pull_request" ]; then rango="$BASE..HEAD"; elif [ -n "$HISTORICO" ]; then rango="HEAD";
+          elif [ "$EVENTO" = "push" ]; then
+            if [ -n "$ANTES" ] && git cat-file -e "$ANTES^{commit}" 2>/dev/null; then rango="$ANTES..HEAD"; else rango="HEAD~1..HEAD"; fi
+          else rango="--since=35.days"; fi
           fuera="-- . :(exclude)recomendaciones :(exclude)pagefind :(exclude)assets/reading-covers"
           docker run --rm -v "$PWD:/repo" ghcr.io/gitleaks/gitleaks:v8.24.3 git /repo \
             --redact --no-banner --log-opts="$rango $fuera" --report-format json --report-path /repo/gitleaks.json \

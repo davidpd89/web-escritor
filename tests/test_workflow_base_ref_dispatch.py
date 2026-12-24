@@ -15,7 +15,7 @@ EXPR = re.compile(r"\$\{\{([^}]*)\}\}")
 SOLO_PR = re.compile(r"\bgithub\.base_ref\b|\bgithub\.event\.pull_request\.base\.")
 # Workflows que usan el valor sin `||` porque tratan el vacío explícitamente. Sin entradas muertas.
 TRATA_VACIO = {
-    "higiene-repo.yml": "fuera de pull_request usa --since=35.days",
+    "higiene-repo.yml": "en push usa github.event.before..HEAD; en schedule/dispatch, --since=35.days",
     "lighthouse-ci.yml": "${BASE_SHA:-origin/main} y rama explícita por event_name",
     "pa11y-baseline.yml": "${BASE_SHA:-origin/main} y rama explícita por event_name",
     "sitewide-reflow-qa.yml": "${BASE_SHA:-origin/main} y rama explícita por event_name",
