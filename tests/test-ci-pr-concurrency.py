@@ -43,7 +43,10 @@ DAYTIME_OK = {"radar-clock-refresh.yml", "reading-catalogue-sync.yml", "reading-
              # las fichas de autor/sello pendientes avanzan de día (petición de David 18/12).
              "reading-authors-sync.yml",
              # main-contratos: corre antes de cada carga (21:20 y 10:20 UTC) en vez de en cada push (23/12).
-             "main-contratos.yml"}
+             "main-contratos.yml",
+             # postdeploy-deep-audit: el segundo cron es respaldo, a 6 h o más del nocturno (test_postdeploy_ventana);
+             # si la auditoría de la noche terminó, el job «ventana» lo deja en segundos (#2859).
+             "postdeploy-deep-audit.yml"}
 daytime = []
 for path in sorted((ROOT / ".github" / "workflows").glob("*.yml")):
     if path.name in DAYTIME_OK:
