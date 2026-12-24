@@ -2513,6 +2513,12 @@ def numero_uno_reciente(b, today):
     return str(mv.get('fecha') or '')[:10] >= since and any(p.get('puesto') == 1 for p in mv.get('puestos') or [])
 
 
+def cover_badges(*badges):
+    """Insignias de la portada separadas por un espacio: el texto visible del enlace de la portada es «Más vendido Novedad», no
+    «Más vendidoNovedad», y su nombre accesible lo repite tal cual (WCAG 2.5.3; la web lo completa en reading-catalogue.js)."""
+    return ''.join(' ' + x for x in badges if x)
+
+
 def bestseller_badge(b):
     """Insignia «Más vendido» arriba a la izquierda de la portada, sin número ni categoría (David, 21/12)."""
     today = HOY or site_clock.site_today().isoformat()
@@ -4062,7 +4068,7 @@ def book_card(b, cats, anchor, lazy=True):
     # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
     # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
     ribbon = novelty(b, '')
-    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{bestseller_badge(b)}{edition_badge(b)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{stars_line(b)}{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
+    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{cover_badges(bestseller_badge(b), edition_badge(b), ribbon)}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{stars_line(b)}{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
 
 
 
@@ -5565,10 +5571,11 @@ def list_book(b, anchor, metadata, extra='', upcoming=False, new_tab=False):
     amazon = ' target="_blank" rel="sponsored nofollow noopener noreferrer"'
     suffix = '' if upcoming else buy_suffix(b, anchor)
     if upcoming:
-        text, label = 'Ver en Amazon', 'Ver «' + display_title(b['titulo']) + '» en Amazon (otra pestaña)'
+        text, label = 'Ver en Amazon', 'Ver en Amazon: «' + display_title(b['titulo']) + '» (otra pestaña)'
     else:
         text = ('<span class="catalogue-list-buy__fmt">' + esc(suffix[3:]) + '</span> en Amazon') if suffix else 'Comprar en Amazon'
-        label = 'Comprar «' + display_title(b['titulo']) + '» en Amazon' + suffix + ' (otra pestaña)'
+        # WCAG 2.5.3: el nombre accesible empieza por el texto visible («Tapa blanda · 15,00 € en Amazon»); el título va detrás.
+        label = (suffix[3:] + ' en Amazon' if suffix else 'Comprar en Amazon') + ': «' + display_title(b['titulo']) + '» (otra pestaña)'
     return ('<li><a class="catalogue-list-book" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(display_title(b['titulo'])) + ' en Amazon (otra pestaña)">' + image(b, True) + '<span>' + esc(display_title(b['titulo'])) + '</span></a><p>' + metadata + '</p>' + extra
             + '<p class="catalogue-list-actions"><a class="catalogue-list-buy" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(label) + '">' + text + ' <span aria-hidden="true">↗</span></a>'
             + '<a class="catalogue-list-ficha" href="' + url(b) + '"' + ficha_attrs + ' aria-label="Ver ficha de ' + esc(display_title(b['titulo'])) + (' (otra pestaña)' if new_tab else '') + '">Ver ficha</a></p></li>')
