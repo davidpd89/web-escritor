@@ -6,6 +6,21 @@ import {chromium} from 'playwright';
 // Kindle prometía 1226 libros y daba 581, y el audiolibro 198 y daba 0 (descuento contado en otra edición).
 const BASE=(process.env.QA_ORIGIN||process.env.SITE_BASE_URL||'http://127.0.0.1:4173').replace(/\/$/,'');
 const STATES=(process.env.FACET_STATES||'descuento=5;descuento=25;precio_max=10;precio_min=20&precio_max=30;descuento=10&precio_formato=ebook;paginas=breve;estado=todos&descuento=1').split(';');
+// Con 24.188 libros eran 4.521 opciones (13-20 min, y vencía el plazo de 1200 s, 24/12) y crecen con cada etiqueta nueva.
+// Por estado y faceta: las más y las menos numerosas (los extremos donde fallaba) y unas de en medio que rotan cada día,
+// así el coste es fijo y todas acaban pasando. FACET_MUESTRA=0 las comprueba todas.
+const MUESTRA=Number(process.env.FACET_MUESTRA??12);
+const muestra=options=>{
+  if (!MUESTRA) return options;
+  const facetas=Map.groupBy(options,o=>o.facet), dia=Math.floor(Date.now()/864e5), out=[];
+  for (const lista of facetas.values()) {
+    if (lista.length<=MUESTRA) { out.push(...lista); continue; }
+    const orden=[...lista].sort((a,b)=>b.count-a.count||a.value.localeCompare(b.value)), n=Math.floor(MUESTRA/3);
+    const medio=orden.slice(n,-n), hueco=MUESTRA-2*n;
+    out.push(...orden.slice(0,n),...orden.slice(-n),...Array.from({length:Math.min(hueco,medio.length)},(_,i)=>medio[(dia*hueco+i)%medio.length]));
+  }
+  return out;
+};
 const browser=await chromium.launch({headless:true,...(process.env.QA_CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.QA_CHROMIUM_EXECUTABLE_PATH}:{})});
 const errors=[];
 const ready=page=>page.waitForFunction(()=>document.querySelector('[data-reading-catalogue]')?.dataset.catalogueReady==='true',null,{timeout:90000});
@@ -19,9 +34,9 @@ try {
     await page.goto(`${BASE}/recomendaciones/#${state}`,{waitUntil:'networkidle'});
     await page.reload({waitUntil:'networkidle'});
     await ready(page); await page.waitForTimeout(500);
-    const options=await page.$$eval('[data-catalogue-filters] input[data-facet]',boxes=>boxes
+    const options=muestra(await page.$$eval('[data-catalogue-filters] input[data-facet]',boxes=>boxes
       .filter(b=>!b.closest('label').hidden&&!b.disabled&&!b.checked&&Number(b.closest('label').dataset.count)>0)
-      .map(b=>({facet:b.dataset.facet,value:b.value,count:Number(b.closest('label').dataset.count)})));
+      .map(b=>({facet:b.dataset.facet,value:b.value,count:Number(b.closest('label').dataset.count)}))));
     for (const o of options) {
       // Mismo documento: el cambio de hash restaura el estado sin recargar (rápido y es lo que hace el enlace compartido).
       // Un paso con un solo formato con vista propia (formato=ebook|audiolibro) deja la URL en /recomendaciones/kindle/ o
