@@ -27,6 +27,10 @@ MUESTRA = 2000
 DATA['libros'] = DATA['libros'][:MUESTRA]
 _ids = {b['id'] for b in DATA['libros']}
 DATA['libro_categorias'] = [r for r in DATA['libro_categorias'] if r['libro_id'] in _ids]
+# validate() normaliza la presentación (display_publisher…). Con una regla nueva, lo publicado sigue con la forma vieja
+# hasta la carga siguiente y «el resto no se toca» fallaba por eso (25/12, Harpercollins -> HarperCollins, run
+# 51684456955). La muestra parte ya normalizada: los casos miden la cuarentena, no esa deuda.
+q.build.validate(DATA, ROOT)
 
 
 def clone(value):
