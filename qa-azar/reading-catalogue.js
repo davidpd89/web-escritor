@@ -1,0 +1,1935 @@
+
+'use strict';
+
+// Mejora progresiva solo de los relacionados en fichas; la lista y sus enlaces ya son HTML.
+(() => {
+  for (const section of document.querySelectorAll('[data-related-carousel]')) {
+    const list = section.querySelector('ul'), controls = section.querySelector('[data-related-controls]');
+    const previous = section.querySelector('[data-related-prev]'), next = section.querySelector('[data-related-next]');
+    if (!list || !controls || !previous || !next) continue;
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    const update = () => {
+      controls.hidden = list.scrollWidth <= list.clientWidth + 2;
+      previous.disabled = list.scrollLeft <= 2;
+      next.disabled = list.scrollLeft + list.clientWidth >= list.scrollWidth - 2;
+    };
+    const move = left => list.scrollTo({left, behavior: reduced.matches ? 'instant' : 'smooth'});
+    previous.addEventListener('click', () => move(list.scrollLeft - list.clientWidth));
+    next.addEventListener('click', () => move(list.scrollLeft + list.clientWidth));
+    list.addEventListener('keydown', event => {
+      if (event.target !== list || !['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      if (event.key === 'Home') move(0);
+      else if (event.key === 'End') move(list.scrollWidth);
+      else {
+        const step = (list.firstElementChild?.getBoundingClientRect().width || 160) + parseFloat(getComputedStyle(list).columnGap || '0');
+        move(list.scrollLeft + (event.key === 'ArrowRight' ? step : -step));
+      }
+    });
+    list.addEventListener('scroll', update, {passive: true});
+    // ResizeObserver ya llama a update() tras el primer layout y antes de pintar; llamarlo aquí además forzaba un
+    // layout síncrono de toda la ficha (~360 ms en móvil lento, Lighthouse forced-reflow, 23/12/2026).
+    if (typeof ResizeObserver === 'function') new ResizeObserver(update).observe(list);
+    else { window.addEventListener('resize', update); update(); }
+  }
+})();
+
+(() => {
+  for (const layout of document.querySelectorAll('.catalogue-layout')) {
+    let panel = layout.querySelector('[data-catalogue-refine]');
+    if (!panel) continue;
+    const mobile = matchMedia('(max-width:900px)'), toggle = layout.querySelector('[data-catalogue-refine-toggle]');
+    toggle.disabled = false;
+    layout.querySelector('[data-catalogue-mobile-sort]').disabled = false;
+    const storageKey = 'catalogue-filters-folded';
+    let folded = false;
+    try { folded = localStorage.getItem(storageKey) === '1'; } catch {   }
+    const fold = value => {
+      folded = value; layout.classList.toggle('is-folded', value);
+      layout.querySelector('[data-catalogue-fold]').setAttribute('aria-expanded', String(!value));
+      try { localStorage.setItem(storageKey, value ? '1' : '0'); } catch {   }
+    };
+    const close = () => { if (panel.open) panel.close(); toggle.setAttribute('aria-expanded', 'false'); };
+    const resize = () => {
+      close();
+      const tag = mobile.matches ? 'dialog' : 'div';
+      if (panel.localName !== tag) {
+        const next = document.createElement(tag);
+        for (const attr of panel.attributes) if (attr.name !== 'open') next.setAttribute(attr.name, attr.value);
+        next.append(...panel.childNodes); panel.replaceWith(next); panel = next;
+      }
+    };
+    resize(); fold(folded); mobile.addEventListener('change', resize);
+    toggle.addEventListener('click', () => { if (panel.open) close(); else { panel.showModal(); toggle.setAttribute('aria-expanded', 'true'); } });
+    layout.addEventListener('close', () => toggle.setAttribute('aria-expanded', 'false'), true);
+    layout.addEventListener('click', e => { if (mobile.matches && e.target === panel) { const r = panel.getBoundingClientRect(); if (e.clientY < r.top) close(); } });
+    layout.querySelector('[data-catalogue-fold]').addEventListener('click', () => fold(true));
+    // «Ver N libros» y «Aplicar filtros» hacen lo mismo en móvil: cierran el panel y dejan los resultados a la vista.
+    const showResults = () => {
+      close();
+      const head = layout.querySelector('.catalogue-results-head') || document.querySelector('.catalogue-results-head');
+      setTimeout(() => head?.scrollIntoView({block: 'start', behavior: 'smooth'}), 60);
+    };
+    layout.querySelector('[data-catalogue-apply]').addEventListener('click', showResults);
+    layout.querySelector('form.catalogue-filters')?.addEventListener('submit', () => { if (mobile.matches) showResults(); });
+    layout.querySelectorAll('[data-catalogue-unfold]').forEach(button => button.addEventListener('click', () => {
+      fold(false);
+      const key = button.dataset.catalogueUnfold;
+      const group = key && panel.querySelector(`[data-facet-group="${key}"], [data-panel-section="${key}"]`);
+      if (group) { group.open = true; group.querySelector('summary').focus(); }
+      else panel.querySelector('[data-catalogue-fold]').focus();
+    }));
+    layout.querySelector('[data-catalogue-mobile-sort]').addEventListener('click', () => {
+      const original = layout.querySelector('[data-filter="orden"], [data-index-filter="orden"]');
+      if (!original) return;
+      const sheet = document.createElement('dialog'), head = document.createElement('div'), title = document.createElement('h2'), select = original.cloneNode(true), done = document.createElement('button');
+      sheet.className = 'catalogue-sort-sheet'; sheet.setAttribute('aria-label', 'Ordenar'); head.className = 'catalogue-sort-sheet__head';
+      title.textContent = 'Ordenar'; done.textContent = '×'; done.type = 'button'; done.setAttribute('aria-label', 'Cerrar');
+      for (const attr of ['id', 'name', 'form', 'data-filter', 'data-index-filter']) select.removeAttribute(attr);
+      select.setAttribute('aria-label', 'Ordenar por'); select.value = original.value;
+      // Elegir un orden cierra la hoja, lo aplica y lleva al inicio de los resultados (como «Filtrar»).
+      select.addEventListener('change', () => {
+        sheet.close();
+        original.value = select.value; original.dispatchEvent(new Event('input',{bubbles:true})); original.dispatchEvent(new Event('change',{bubbles:true}));
+        (layout.querySelector('.catalogue-results-head') || document.querySelector('.catalogue-results-head'))?.scrollIntoView({block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+      });
+      done.addEventListener('click', () => sheet.close()); sheet.addEventListener('close', () => sheet.remove());
+      head.append(title,done);
+      sheet.append(head,select); layout.append(sheet); sheet.showModal();
+    });
+  }
+})();
+
+(() => {
+  for (const jump of document.querySelectorAll('form[data-catalogue-jump]')) {
+    jump.hidden = false;
+    jump.addEventListener('submit', event => {
+      event.preventDefault();
+      const input = jump.querySelector('input'), raw = input.value.trim();
+      const page = /^\d+$/.test(raw) ? Math.max(1, Math.min(Number(input.max) || 1, Number(raw))) : 1;
+      const base = jump.closest('[data-catalogue-base]')?.dataset.catalogueBase || jump.dataset.catalogueBase || '/recomendaciones/';
+      location.assign(page === 1 ? base : `${base.replace(/\/$/, '')}/pagina/${page}/`);
+    });
+  }
+})();
+
+// <reglas-catalogo>
+// Reglas puras del listado, UNA sola copia (23/12): la QA del catálogo estuvo en rojo del 20 al 23/12 porque cinco
+// pruebas llevaban su propia versión de «qué sale por defecto» y se quedaron atrás con «Incluir próximamente» (#2577)
+// y las rutas de Amazon (#2686, #2728). Sin DOM ni estado: `d` es el dataset de una tarjeta (o una fila del índice con
+// las mismas claves camelCase) y `day` el día de Madrid (AAAA-MM-DD). El motor de abajo las usa con su memo; los QA las
+// cargan de aquí con qa/lib/reglas-catalogo.mjs (lee lo que hay entre estas dos marcas). No las copies: impórtalas.
+const catalogueRules = (() => {
+  const pick = x => Array.isArray(x) ? x : x ? [x] : [];
+  const exactDay = s => { if (!/^\d{4}-\d{2}-\d{2}$/.test(s || '')) return NaN; const t = Date.parse(s + 'T00:00:00Z'); return Number.isFinite(t) && new Date(t).toISOString().slice(0, 10) === s ? t : NaN; };
+  const ageDays = (s, day) => (Date.parse(day + 'T00:00:00Z') - exactDay(s)) / 86400000;
+  // «Novedades · 7 días»: fecha exacta entre hoy-6 y hoy; mes o año sueltos no cuentan.
+  const inWeek = (s, day) => { const n = ageDays(s, day); return n >= 0 && n < 7; };
+  // Fecha más temprana y más tardía posibles: día exacto, o el mes o el año enteros.
+  const bounds = d => {
+    const published = d.published, month = d.publishedMonth, year = d.year;
+    return {
+      lower: published || (month ? month + '-01' : year ? year + '-01-01' : ''),
+      upper: published || (month ? new Date(Date.UTC(Number(month.slice(0, 4)), Number(month.slice(5)), 0)).toISOString().slice(0, 10) : year ? year + '-12-31' : ''),
+    };
+  };
+  // Fichas con varias ediciones (autor, sello): `data-dates` con todas; sin el atributo manda la fecha de la ficha.
+  const dates = d => (d.dates || '').split(/\s+/).filter(x => Number.isFinite(exactDay(x))).sort();
+  const releasedBy = (d, day, ds = dates(d), lower = bounds(d).lower) => d.dates === undefined ? !lower || lower <= day : !ds.length || ds.some(x => x <= day);
+  const upcomingBy = (d, day, ds = dates(d), lower = bounds(d).lower) => d.dates === undefined ? Boolean(lower) && lower > day : ds.some(x => x > day);
+  const freshBy = (d, day, ds = dates(d)) => d.dates === undefined ? inWeek(d.published, day) : ds.some(x => inWeek(x, day));
+  // Vista: sin «estado», ya publicados; al buscar texto, todos. «Incluir próximamente» (#2577) pone estado=todos.
+  const view = v => v.estado || (v.q && v.q.trim() ? 'todos' : 'publicados');
+  // viewOk recibe las tres preguntas ya resueltas (el motor las memoiza por tarjeta); inView, sin memo, para los QA.
+  const viewOk = (w, released, upcoming, fresh) => w === 'todos' || (w === 'novedades' ? fresh() : w === 'proximos' ? upcoming() : released());
+  const inView = (d, v, day) => viewOk(view(v), () => releasedBy(d, day), () => upcomingBy(d, day), () => freshBy(d, day));
+  // Portada provisional (data-no-cover): fuera del listado salvo al buscar por texto (#2582).
+  const coverOk = (d, v) => d.noCover === undefined || Boolean(v.q);
+  // Orden por precio de un formato: solo los libros con precio real en ese formato (#2617).
+  const priceSortFormat = v => /^precio_/.test(v.orden || '') ? v.orden.slice(7) : '';
+  const formatPrices = d => new Map((d.formatPrices || '').split(' ').filter(Boolean).map(x => x.split(':')).map(([f, c]) => [f, Number(c)]));
+  const priceOf = (d, formats) => { const prices = [...formatPrices(d)].filter(([f]) => !formats.length || formats.includes(f)).map(([, c]) => c); return prices.length ? Math.min(...prices) : null; };
+  const pricedForSort = (d, v) => { const f = priceSortFormat(v); return !f || priceOf(d, [f]) != null; };
+  // Rutas de Amazon (tipo > gen > sub, y grande): un libro casa si UNA de sus rutas cumple a la vez todo lo marcado.
+  const ROUTE_KEYS = ['tipo', 'gen', 'sub', 'grande'];
+  const routeTable = data => data && data.names && Array.isArray(data.routes) ? data.routes.map(r => { const parts = String(r).split('|'), out = {}; ROUTE_KEYS.forEach((k, i) => { out[k] = (parts[i] || '').split(',').filter(Boolean).map(n => data.names[k]?.[Number(n)]?.[0]).filter(x => typeof x === 'string'); }); return out; }) : [];
+  const routesOf = (d, table) => (d.rutas || '').split(' ').filter(Boolean).map(i => table[Number(i)]).filter(Boolean);
+  const routeOk = (r, v, keys, without) => keys.every(k => { if (k === without) return true; const c = pick(v[k]); return !c.length || c.some(x => r[k].includes(x)); });
+  const routesMatch = (routes, v, keys) => !keys.some(k => pick(v[k]).length) || routes.some(r => routeOk(r, v, keys));
+  const routeValues = (routes, v, keys, k) => { const out = new Set(); for (const r of routes) if (routeOk(r, v, keys, k)) for (const x of r[k]) out.add(x); return out; };
+  // Grupo: puede haber varios separados por espacios; el resto de casillas, en `categories`.
+  const groups = d => (d.group || '').split(' ');
+  const categories = d => (d.categories || '').split(' ');
+  // Texto donde busca el buscador: `search` del índice o, sin él (índice v2, #2744), título, autor, editorial e ISBN.
+  const searchSource = (d, isbn = '') => d.search || `${d.title} ${d.author} ${d.publisher || ''} ${d.isbn || isbn || ''}`;
+  return {searchSource, pick, exactDay, ageDays, inWeek, bounds, dates, releasedBy, upcomingBy, freshBy, view, viewOk, inView, coverOk, priceSortFormat, formatPrices, priceOf, pricedForSort, ROUTE_KEYS, routeTable, routesOf, routeOk, routesMatch, routeValues, groups, categories};
+})();
+// </reglas-catalogo>
+
+const readingOffers = (() => {
+  const MAX_DAYS = 3, listeners = [];
+  const madrid = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' });
+
+  const api = { checked: null, pending: true };
+  api.current = own => { const d = own || api.checked; return /^\d{4}-\d{2}-\d{2}$/.test(d || '') && (Date.parse(madrid.format(new Date())) - Date.parse(d)) / 864e5 <= MAX_DAYS; };
+  api.prune = (scope = document) => { for (const badge of scope.querySelectorAll('.catalogue-format__off')) badge.classList.toggle('is-current', api.current(badge.dataset.offerChecked)); };
+  api.onChange = fn => listeners.push(fn);
+  const refresh = () => { api.prune(); for (const fn of listeners) fn(); };
+  api.prune();
+  fetch('/recomendaciones/ofertas-estado.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && /^\d{4}-\d{2}-\d{2}$/.test(p.comprobado || '')) { api.checked = p.comprobado; } }).catch(() => {}).finally(() => { api.pending = false; refresh(); });
+  window.addEventListener('pageshow', refresh); document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); }); setInterval(() => { if (!document.hidden) refresh(); }, 60000);
+  return api;
+})();
+(async () => {
+  const root = document.querySelector('[data-reading-catalogue]');
+  if (!root) return;
+  // Portadas con margen propio (imagen casi cuadrada o apaisada): sin sombra, que dibujaba una caja alrededor del margen.
+  const markWideCover = img => { if (img.naturalWidth && img.naturalWidth / img.naturalHeight > 0.8) img.dataset.coverWide = ''; };
+  root.addEventListener('load', e => { if (e.target.tagName === 'IMG' && e.target.closest('.catalogue-card__cover')) markWideCover(e.target); }, true);
+  root.querySelectorAll('.catalogue-card__cover img').forEach(img => { if (img.complete) markWideCover(img); });
+
+  const BASE = /^\/[a-z0-9/-]*\/$/.test(root.dataset.catalogueBase || '') ? root.dataset.catalogueBase : '/recomendaciones/';
+  const NOUN = [root.dataset.nounOne || 'libro', root.dataset.nounMany || 'libros'];
+  const fmt = n => String(n).split('').map((c, i, a) => (i && (a.length - i) % 3 === 0 ? '.' : '') + c).join(''), noun = n => fmt(n) + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
+
+  const staticNav = root.querySelector('[data-catalogue-static-pagination]');
+  let staticFallback = false; // la descarga del catálogo falló: el paginador vuelve a ser el estático
+  // Página 1 con filtros (QA-01, 21/12): el paginador estático llevaba a /pagina/N/, el listado completo sin filtros, y el
+  // total saltaba de la vista por defecto (sin Manuales) al catálogo entero. Con JS, el número pasa a #pagina=N: hidrata
+  // y pagina la misma vista. Sin JS y para buscadores, los enlaces siguen siendo las páginas estáticas.
+  if (staticNav && !/^(ebook|audiolibro)$/.test(root.dataset.catalogueFormatPage || '') && location.pathname === BASE && root.querySelector('[data-catalogue-filters]')) {
+    const goPage = n => {
+      const hash = new URLSearchParams(location.hash.slice(1));
+      if (n > 1) hash.set('pagina', String(n)); else hash.delete('pagina');
+      location.hash = hash.toString();
+      // Como el paginador que dibuja el JS: subir al título del listado. Sin esto, tocar «Siguiente» al pie dejaba la
+      // vista abajo del todo, lejos de la página nueva (recorrido móvil, 23/12).
+      const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
+      if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'}); }
+    };
+    staticNav.addEventListener('click', event => {
+      const link = event.target.closest?.('a[href]');
+      if (staticFallback || !link || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const url = new URL(link.href, location.href), m = url.pathname.slice(BASE.length).match(/^pagina\/([1-9]\d*)\/$/);
+      if (url.origin !== location.origin || !(m || url.pathname === BASE)) return;
+      event.preventDefault(); goPage(m ? Number(m[1]) : 1);
+    }, true);
+    staticNav.addEventListener('submit', event => {
+      const jump = event.target.closest?.('form[data-catalogue-jump]');
+      if (staticFallback || !jump) return;
+      event.preventDefault(); event.stopImmediatePropagation();
+      const input = jump.querySelector('input'), raw = input?.value.trim() || '';
+      goPage(/^\d+$/.test(raw) ? Math.max(1, Number(raw)) : 1);
+    }, true);
+  }
+
+  // Vista Kindle o Audiolibros (/recomendaciones/kindle/, 20/12): sus tarjetas son un subconjunto del catálogo, así que
+  // la hidratación lee todas las páginas, también la primera (BASE), y conserva las tarjetas ya pintadas.
+  const formatPage = /^(ebook|audiolibro)$/.test(root.dataset.catalogueFormatPage || '') ? root.dataset.catalogueFormatPage : '';
+  const pageCount = Number.parseInt(staticNav?.dataset.cataloguePageCount || (formatPage && root.dataset.cataloguePageCount) || '', 10);
+  const continuation = pageCount > 1 || (formatPage && pageCount > 0)
+    ? Array.from({length: formatPage ? pageCount : pageCount - 1}, (_, i) => ({href: formatPage && !i ? BASE : `${BASE.slice(0, -1)}/pagina/${i + (formatPage ? 1 : 2)}/`}))
+    : [...new Map([...(staticNav?.querySelectorAll('a[data-catalogue-page]') || [])].map(a => [a.href, a])).values()];
+
+  const MARK = '<li class="catalogue-card" data-catalogue-book';
+  const decode = s => s.replace(/&(?:#x([0-9a-f]+)|#(\d+)|(amp|lt|gt|quot|apos));/gi, (m, hex, dec, name) => hex ? String.fromCodePoint(parseInt(hex, 16)) : dec ? String.fromCodePoint(Number(dec)) : ({amp: '&', lt: '<', gt: '>', quot: '"', apos: "'"})[name.toLowerCase()]);
+  const splitCards = text => {
+    const start = text.indexOf('<ul class="catalogue-grid">'), nav = text.indexOf('data-catalogue-static-pagination', start), end = text.lastIndexOf('</ul>', nav);
+    if (start < 0 || nav < 0 || end < start) throw new Error('Invalid catalogue page');
+    const out = [];
+    for (let at = text.indexOf(MARK, start); at >= 0 && at < end;) {
+      const next = text.indexOf(MARK, at + MARK.length), stop = next >= 0 && next < end ? next : end;
+      const chunk = text.slice(at, stop).trimEnd(), close = chunk.indexOf('>');
+      if (close < 0 || !chunk.endsWith('</li>')) throw new Error('Invalid catalogue page');
+      const attrs = [...chunk.slice(3, close).matchAll(/([a-z][a-z0-9-]*)(?:="([^"]*)")?/g)].map(m => [m[1], decode(m[2] || '')]);
+      out.push({attrs, html: chunk.slice(close + 1, -5)});
+      at = stop === end ? -1 : stop;
+    }
+    return out;
+  };
+  const readPage = async (link, attempt = 0) => {
+    const url = new URL(link.href, location.href);
+    if (url.origin !== location.origin || !((formatPage && url.pathname === BASE) || url.pathname.startsWith(BASE + 'pagina/') && /^[1-9]\d*\/$/.test(url.pathname.slice(BASE.length + 7))) || url.search || url.hash) throw new Error('Invalid catalogue page');
+    try {
+      const response = await fetch(url.href, { cache: 'no-cache', signal: AbortSignal.timeout(30000) });
+      if (!response.ok || !response.headers.get('content-type')?.includes('text/html')) throw new Error('Catalogue unavailable');
+      const text = await response.text();
+      const canonical = new URL(url.pathname, document.querySelector('link[rel=canonical]').href).href;
+      const version = text.match(/data-catalogue-version="([^"]*)"/)?.[1];
+      if (decode(text.match(/<link rel="canonical" href="([^"]*)"/)?.[1] || '') !== canonical) throw new Error('Invalid catalogue page');
+      return { version, cards: splitCards(text) };
+    } catch (error) {
+      if (attempt || error.message === 'Invalid catalogue page') throw error;
+      return readPage(link, 1);
+    }
+  };
+  // En móvil «Filtrar» abre un diálogo: no se recarga con él abierto.
+  // La recarga espera a que se cierre; el estado elegido ya viaja en el hash.
+  let reloadPending = false;
+  const reloadWhenPanelClosed = () => {
+    reloadPending = true;
+    const panel = () => document.querySelector('[data-catalogue-refine]');
+    if (!panel()?.open) { location.reload(); return; }
+    document.addEventListener('close', function again() { if (!panel()?.open) { document.removeEventListener('close', again, true); location.reload(); } }, true);
+  };
+  // La web cambió mientras se leía: se recarga una vez; true = recargando.
+  const stale = version => {
+    const target = String(version);
+    let retry = false;
+    try { retry = sessionStorage.getItem('catalogue-reload') !== target; sessionStorage.setItem('catalogue-reload', target); } catch {   }
+        if (retry) { try { sessionStorage.setItem('catalogue-hydrate', '1'); } catch {   } if (!location.hash.slice(1)) { const pending = stateHash(values()); if (pending.size) history.replaceState(null, '', location.pathname + '#' + pending); } reloadWhenPanelClosed(); return true; }
+    throw new Error('Catalogue changed');
+  };
+  // Formato 2 (23/12, encode_catalogue_index): por columnas, con diccionario en las repetidas y book-id 0 = «isbn-» + ISBN.
+  // Se deshace aquí a las filas de texto del formato 1, así el resto del script no cambia.
+  const decodeIndex = data => {
+    if (data?.schema_version !== 2) return data;
+    const cols = data.cols, dict = data.dict || {}, columns = data.columns || {}, total = data.total;
+    if (!Array.isArray(cols) || !Number.isSafeInteger(total) || total < 0 || !cols.every(col => Array.isArray(columns[col]) && columns[col].length === total)) return null;
+    const isbn = cols.indexOf('isbn');
+    const rows = new Array(total);
+    for (let i = 0; i < total; i++) {
+      const row = new Array(cols.length);
+      for (let c = 0; c < cols.length; c++) { const v = columns[cols[c]][i]; row[c] = Array.isArray(dict[cols[c]]) ? dict[cols[c]][v] ?? '' : v; }
+      if (row[0] === 0 && isbn >= 0) row[0] = 'isbn-' + row[isbn];
+      rows[i] = row;
+    }
+    return {schema_version: 1, version: data.version, total, page_size: data.page_size, cols, rows};
+  };
+  // Índice compacto (recomendaciones/indice-catalogo.json): atributos de todas las tarjetas.
+  const readIndex = async (beforeParse = () => Promise.resolve()) => {
+    const url = new URL(root.dataset.catalogueIndex, location.href);
+    if (url.origin !== location.origin || url.pathname !== '/recomendaciones/indice-catalogo.json' || url.hash || !/^(\?v=[0-9a-f]{1,32})?$/.test(url.search)) throw new Error('Invalid catalogue index');
+    const indexVersion = /^\?v=([0-9a-f]{1,32})$/.exec(url.search)?.[1];
+    // Ruta fija más la versión ya validada: nada del atributo llega tal cual a fetch.
+    const response = await fetch('/recomendaciones/indice-catalogo.json' + (indexVersion ? '?v=' + encodeURIComponent(indexVersion) : ''), { signal: AbortSignal.timeout(30000) });
+    if (!response.ok) throw new Error('Catalogue index unavailable');
+    // Leer el JSON (4 MB) y deshacer sus columnas son dos tareas largas: entre ellas se cede el hilo para que un toque
+    // o un frame no esperen a las dos seguidas.
+    await beforeParse();
+    const raw = await response.json();
+    await yieldTask();
+    const data = decodeIndex(raw);
+    if (data?.schema_version !== 1 || !Array.isArray(data.cols) || !Array.isArray(data.rows) || !Number.isSafeInteger(data.page_size) || data.page_size < 1 || !data.cols.includes('book-id') || !data.cols.every(col => /^[a-z][a-z-]*$/.test(col))) throw new Error('Invalid catalogue index');
+    return data;
+  };
+  // Cada libro es un registro; el <li> solo se crea para los de la página visible.
+  const camel = name => name.replace(/-([a-z])/g, (m, c) => c.toUpperCase());
+  class Card {
+    constructor(dataset, el = null, attrs = null) { this.dataset = dataset; this.el = el; this.attrs = attrs; this.isbn = ''; this.order = 0; this.memo = null; }
+  }
+  const cardFromElement = el => { const card = new Card(el.dataset, el); card.isbn = el.querySelector('[data-isbn]')?.dataset.isbn || ''; return card; };
+  const elementOf = card => {
+    if (card.el) return card.el;
+    const el = document.createElement('li');
+    if (card.attrs) for (const [name, value] of card.attrs) el.setAttribute(name, value);
+    else {
+      el.className = 'catalogue-card'; el.setAttribute('data-catalogue-book', ''); el.setAttribute('data-card', 'libro');
+      for (const key in card.dataset) el.setAttribute('data-' + key.replace(/[A-Z]/g, c => '-' + c.toLowerCase()), card.dataset[key]);
+    }
+    return card.el = el;
+  };
+  // A trozos (inSlices): las 26.000 de una vez eran otra tarea larga justo después de leer el índice.
+  const cardsFromIndex = async (data, start = data.page_size) => {
+    const keys = data.cols.map(camel), rows = data.rows.slice(start), out = new Array(rows.length);
+    await inSlices(rows, (row, k) => {
+      const dataset = {};
+      for (let c = 0; c < keys.length; c++) if (row[c] !== '') dataset[keys[c]] = keys[c] === 'noCover' ? '' : String(row[c]);
+      const card = new Card(dataset);
+      lazyCards.set(card, {page: Math.floor((k + start) / data.page_size) + 1});
+      out[k] = card;
+    });
+    return out;
+  };
+  // El HTML de una tarjeta se pide a su página estática solo al pintarla.
+  const pageCache = new Map();
+  const pageHtml = page => {
+    let job = pageCache.get(page);
+    if (!job) {
+      job = readPage({href: formatPage && page === 1 ? BASE : `${BASE.slice(0, -1)}/pagina/${page}/`}).then(result => {
+        if (result.version !== root.dataset.catalogueVersion) { stale(result.version); throw new Error('Catalogue changed'); }
+        return new Map(result.cards.map(({attrs, html}) => [attrs.find(([name]) => name === 'data-book-id')?.[1], html]));
+      });
+      job.catch(() => pageCache.delete(page));
+      pageCache.set(page, job);
+    }
+    return job;
+  };
+  const lazyCards = new WeakMap();
+  let paintJob = 0, paintDone = Promise.resolve(), fullCards = null;
+  const hydrate = async (beforeParse = () => Promise.resolve()) => {
+
+
+    try {
+      let parts = null, data = null;
+      if (root.dataset.catalogueIndex) { try { data = await readIndex(beforeParse); } catch { data = null; } }
+      // Un índice de otra versión o total no se usa: se lee de las páginas.
+      if (data && (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal) || (!formatPage && cards.length !== Math.min(data.page_size, data.rows.length)))) data = null;
+      if (data) {
+        await yieldTask();
+        parts = await cardsFromIndex(data, formatPage ? 0 : data.page_size);
+      } else {
+        const pages = await Promise.all(continuation.map(link => readPage(link)));
+        const other = pages.find(page => page.version !== root.dataset.catalogueVersion);
+        if (other && stale(other.version)) return false;
+        parts = pages.flatMap(page => page.cards).map(({attrs, html}) => {
+          const dataset = {};
+          for (const [name, value] of attrs) if (name.startsWith('data-')) dataset[camel(name.slice(5))] = value;
+          const card = new Card(dataset, null, attrs);
+          lazyCards.set(card, html);
+          return card;
+        });
+      }
+      try { sessionStorage.removeItem('catalogue-reload'); } catch {   }
+      const original = cards;
+      if (formatPage) {
+        // Vista de formato: el catálogo entero llega leído; las tarjetas ya pintadas sustituyen a las suyas.
+        const shown = new Map(original.map(card => [card.dataset.bookId, card]));
+        parts = parts.map(card => shown.get(card.dataset.bookId) || card);
+        const ids = new Set(parts.map(card => card.dataset.bookId));
+        if (ids.has(undefined) || ids.size !== parts.length || ids.size !== Number(root.dataset.catalogueTotal) || original.some(card => !ids.has(card.dataset.bookId))) throw new Error('Incomplete catalogue');
+        fullCards = parts;
+      } else {
+        const ids = new Set([...original, ...parts].map(card => card.dataset.bookId));
+        if (ids.has(undefined) || ids.size !== original.length + parts.length || ids.size !== Number(root.dataset.catalogueTotal)) throw new Error('Incomplete catalogue');
+        fullCards = [...original, ...parts];
+      }
+      cards.slice(pageSize).forEach(card => { card.el.hidden = true; });
+    } catch {
+      cards.forEach(card => { card.el.hidden = false; });
+      staticFallback = true;
+      const count = root.querySelector('[data-catalogue-count]');
+      if (count) count.textContent = 'No se pudo preparar la búsqueda completa. Puedes recorrer las páginas del catálogo.';
+      return false;
+    }
+    if (staticNav) { staticNav.hidden = true; staticNav.classList.remove('catalogue-pagination'); }
+    return true;
+  };
+  if (!continuation.length && staticNav) { staticNav.hidden = true; staticNav.classList.remove('catalogue-pagination'); }
+  const FACET_SEARCH_FROM = 8;
+  // toLowerCase y un solo reemplazo de comas y espacios (24/12): mismo resultado que toLocaleLowerCase('es') (el español
+  // no tiene reglas propias de minúsculas) y ~40 % menos al normalizar las 26.000 tarjetas en la primera búsqueda.
+  const normalize = s => (/^[\x00-\x7f]*$/.test(s) ? s : s.normalize('NFD').replace(/[\u0300-\u036f]/g, '')).toLowerCase().replace(/[,\s]+/g, ' ').trim();
+
+  const compact = s => normalize(s).replace(/[^\p{L}\p{N}]+/gu, '');
+
+  const searchQuery = raw => {
+    // Etiquetas HTML pegadas («<b>quijote</b>») no son parte del título; los términos que son solo símbolos
+    // (emoji, «&», «·») no están en el índice y vaciaban la búsqueda si había otra palabra.
+    const s = raw.replace(/<\/?[a-z][^<>]*>/gi, ' ');
+    const candidate = s.trim().replace(/^ISBN(?:-13)?\s*:?\s*/i, '');
+    if (/^97[89](?:[\s-]*\d){10}$/.test(candidate)) return candidate.replace(/[\s-]/g, '');
+
+    const terms = normalize(s).split(' ');
+    const words = terms.filter(w => /[\p{L}\p{N}]/u.test(w));
+    return (words.length ? words : terms).map(w => /^97[89](?:-?\d)+-?$/.test(w) ? w.replace(/-/g, '') : w).join(' ');
+  };
+  const form = root.querySelector('[data-catalogue-filters]');
+  let cards, hasDiscounts;
+  const searchOf = card => card.search ?? (card.search = normalize(catalogueRules.searchSource(card.dataset, card.isbn)));
+  // Relevancia (19/12, David): «alana» debe traer primero a la autora Alana, no títulos con «catalana».
+  // Palabra exacta > inicio de palabra; el autor pesa más que el título y este más que la editorial.
+  const wordsOf = s => normalize(s || '').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const fieldWords = card => card.fieldWords ?? (card.fieldWords = [wordsOf(card.dataset.author), wordsOf(card.dataset.title), wordsOf(card.dataset.publisher)]);
+  const FIELD_WEIGHT = [3, 2, 1];
+  const relevance = (card, terms, raw = [], fuzzy = false) => {
+    let score = 0;
+    const fieldsOfCard = fieldWords(card);
+    for (const [term, flat] of terms) {
+      let best = 0;
+      // Con erratas, la palabra parecida («alanna» → Alana) también puntúa, con el peso de su campo.
+      const max = fuzzy ? fuzzyMax(term) : 0;
+      fieldsOfCard.forEach((words, i) => { for (const w of words) { const s = w === term || w === flat ? 4 : w.startsWith(term) || (flat && w.startsWith(flat)) ? 2 : max && nearTerm(term, w, max) ? 1 : 0; if (s * FIELD_WEIGHT[i] > best) best = s * FIELD_WEIGHT[i]; } });
+      score += best;
+    }
+    // Desempate: la palabra escrita tal cual (con su ñ o su tilde) en el autor o el título va antes que la que solo casa al plegar acentos.
+    if (raw && `${card.dataset.author || ''} ${card.dataset.title || ''}`.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).some(w => raw.includes(w) && w.length >= 3)) score += 1;
+    return score;
+  };
+  // Erratas: solo si la búsqueda exacta no encuentra nada, una palabra vale con 1 cambio (2 desde 7 letras).
+  const nearWord = (a, b, max) => {
+    if (Math.abs(a.length - b.length) > max) return false;
+    let prev = Array.from({length: b.length + 1}, (_, j) => j);
+    for (let i = 1; i <= a.length; i++) {
+      const cur = [i]; let low = i;
+      for (let j = 1; j <= b.length; j++) { cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (cur[j] < low) low = cur[j]; }
+      if (low > max) return false;
+      prev = cur;
+    }
+    return prev[b.length] <= max;
+  };
+  const fuzzyMax = term => term.length >= 7 ? 2 : term.length >= 4 ? 1 : 0;
+  const nearTerm = (term, w, max) => nearWord(term, w, max) || (w.length > term.length && nearWord(term, w.slice(0, term.length), max));
+  const fuzzyTerm = (card, term) => {
+    const max = fuzzyMax(term);
+    if (!max) return searchOf(card).includes(term);
+    return searchOf(card).includes(term) || fieldWords(card).some(words => words.some(w => nearTerm(term, w, max)));
+  };
+  let fuzzyQuery = null, cardsEpoch = 0, searchWarm = null, searchWarmed = false;
+  const indexCards = list => {
+    cards = list; cardsEpoch++;
+    cards.forEach((card, i) => { card.order = i; });
+    hasDiscounts = cards.some(card => card.dataset.formatDiscounts);
+    searchWarm = null; searchWarmed = false;
+  };
+  // Texto de búsqueda de cada tarjeta preparado a trozos antes de la primera búsqueda escrita (24/12): apply() lo
+  // normalizaba para las 26.000 de golpe, una tarea de 1,7-3 s en móvil con CPU 4x (qa/medir-primera-busqueda.mjs).
+  // El índice solo se lee al empezar a buscar, así que no hay rato libre antes: la búsqueda espera a este paso.
+  const warmSearch = () => searchWarm || (searchWarm = (async (epoch, list) => {
+    if (await inSlices(list, compactOf, () => epoch !== cardsEpoch) && epoch === cardsEpoch) searchWarmed = true;
+  })(cardsEpoch, cards));
+  indexCards([...root.querySelectorAll('[data-catalogue-book]')].map(cardFromElement));
+  const fields = form ? [...form.elements].filter(f => f.dataset.filter) : [];
+  const sortField = fields.find(f => f.dataset.filter === 'orden');
+  // Resalta lo buscado en título, autor y editorial como un Ctrl+F (<mark> ya trae el amarillo del navegador).
+  const HIT_SELECTOR = 'h3, .catalogue-author, .catalogue-byline';
+  const foldChar = ch => { const n = normalize(ch); return n.length === 1 ? n : ch.toLocaleLowerCase('es'); };
+  // Con erratas («alanna» → «19 libros parecidos») se marca la palabra parecida que trajo el libro (20/12).
+  const markHits = (els, terms, fuzzy = false) => {
+    const words = [...new Set(terms.map(([term]) => term).filter(t => t.length >= 2))];
+    const near = fuzzy ? words.map(w => [w, fuzzyMax(w)]).filter(([, max]) => max) : [];
+    for (const el of els) {
+      for (const old of el.querySelectorAll('mark.catalogue-hit')) old.replaceWith(old.textContent);
+      if (!words.length) continue;
+      for (const target of el.querySelectorAll(HIT_SELECTOR)) {
+        target.normalize();
+        const walker = document.createTreeWalker(target, NodeFilter.SHOW_TEXT), nodes = [];
+        while (walker.nextNode()) nodes.push(walker.currentNode);
+        for (const node of nodes) {
+          const text = node.nodeValue, flat = [...text].map(foldChar).join('');
+          if (flat.length !== text.length) continue;
+          const ranges = [];
+          for (const w of words) for (let at = flat.indexOf(w); at >= 0; at = flat.indexOf(w, at + w.length)) ranges.push([at, at + w.length]);
+          if (near.length) for (const m of flat.matchAll(/[\p{L}\p{N}]+/gu)) if (near.some(([w, max]) => nearTerm(w, m[0], max))) ranges.push([m.index, m.index + m[0].length]);
+          if (!ranges.length) continue;
+          ranges.sort((a, b) => a[0] - b[0]);
+          const out = document.createDocumentFragment(); let pos = 0;
+          for (const [start, end] of ranges) {
+            if (start < pos) continue;
+            if (start > pos) out.append(text.slice(pos, start));
+            const mark = document.createElement('mark'); mark.className = 'catalogue-hit'; mark.textContent = text.slice(start, end); out.append(mark);
+            pos = end;
+          }
+          if (pos < text.length) out.append(text.slice(pos));
+          node.replaceWith(out);
+        }
+      }
+    }
+  };
+
+  // Categorías de Amazon (David, 22/12): «Tipo de libro» > «Género» > «Subgénero», dependientes entre sí, y la fila de
+  // grupos grandes. Las casillas se crean aquí a partir del JSON de la página (1.500 subgéneros en HTML doblaban su
+  // peso); las rutas son índices «tipo|género|sub,sub|grande,grande» y cada tarjeta lleva los números de las suyas.
+  // Arranque en tres trozos (TBT, 24/12): crear las 1.500 casillas, la primera maquetación (fitGrandRow) y el resto iban
+  // en una sola tarea de 0,6-1 s en móvil con CPU x4. Ceder el hilo aquí, antes de `boxes` y antes de los oyentes de la
+  // fila de grupos lo baja a ~0,2 s sin cambiar lo que se pinta (.ci/tbt-catalogo-2026-12-24.md).
+  const ceder = () => new Promise(resolve => setTimeout(resolve, 0));
+  await ceder();
+  const ROUTE_KEYS = catalogueRules.ROUTE_KEYS;
+  const routeData = (() => { try { const el = form?.querySelector('script[data-catalogue-routes]'); const d = el ? JSON.parse(el.textContent) : null; return d && d.names && Array.isArray(d.routes) ? d : null; } catch { return null; } })();
+  const routeTable = catalogueRules.routeTable(routeData);
+  const ROUTE_NAMES = Object.fromEntries(ROUTE_KEYS.map(k => [k, new Map((routeData?.names?.[k] || []).map(x => [x[0], x[1]]))]));
+  // De quién cuelga cada opción: «Romántica» es de Cómic y manga, no de Novela; fuera de su tipo no se entendía (24/12).
+  const PARENT_OF = {tipo: 'grande', gen: 'tipo', sub: 'gen'};
+  const routeParents = Object.fromEntries(Object.entries(PARENT_OF).map(([k, up]) => {
+    const of = new Map();
+    for (const r of routeTable) for (const x of r[k]) { if (!of.has(x)) of.set(x, new Set()); r[up].forEach(y => of.get(x).add(y)); }
+    const order = [...ROUTE_NAMES[up].keys()];
+    return [k, new Map([...of].map(([x, ys]) => [x, order.filter(y => ys.has(y))]))];
+  }));
+  if (routeData) for (const k of ROUTE_KEYS) {
+    const list = form.querySelector('[data-facet-group="' + k + '"] .catalogue-facet__options');
+    if (!list || list.children.length) continue;
+    const frag = document.createDocumentFragment(), sections = new Map();
+    for (const [value, name, count] of Array.isArray(routeData.names[k]) ? routeData.names[k] : []) {
+      if (typeof value !== 'string' || typeof name !== 'string') continue;
+      const label = document.createElement('label'), input = document.createElement('input'), span = document.createElement('span'), small = document.createElement('small');
+      label.className = 'catalogue-check';
+      input.type = 'checkbox'; input.id = k + '=' + value; input.name = k; input.value = value; input.dataset.facet = k;
+      span.textContent = name; small.dataset.facetCount = ''; small.textContent = '(' + fmt(Number(count) || 0) + ')';
+      // Sin libros, oculta desde la primera pintura, como la deja renderFacets: si no, aparecía y desaparecía al cargar.
+      if (!(Number(count) > 0)) { label.hidden = true; input.disabled = true; }
+      label.append(input, span, small);
+      const parents = routeParents[k]?.get(value) || [];
+      // «Género», con subtítulo por tipo de libro (David, 21/12). El que está en dos tipos (Terror: novela y cómic) va bajo
+      // los dos nombres juntos: su casilla trae libros de ambos.
+      if (k === 'tipo' && parents.length) { const id = parents.join(' '); label.dataset.section = id; if (!sections.has(id)) sections.set(id, {parents, labels: []}); sections.get(id).labels.push(label); continue; }
+      // «Subgénero» y «Sub-subgénero»: de qué género cuelga, en gris (solo se ve sin nada elegido por encima: data-facet-context).
+      if (parents.length && parents.length < 3) span.dataset.context = parents.map(y => ROUTE_NAMES[PARENT_OF[k]].get(y)).join(' / ');
+      frag.append(label);
+    }
+    const rank = [...ROUTE_NAMES.grande.keys()], at = (section, i) => section.parents[i] ? rank.indexOf(section.parents[i]) : -1;
+    for (const [id, section] of [...sections].sort(([, a], [, b]) => at(a, 0) - at(b, 0) || at(a, 1) - at(b, 1))) {
+      const head = document.createElement('p'); head.className = 'catalogue-facet__section'; head.dataset.sectionHead = id;
+      head.textContent = section.parents.map(y => ROUTE_NAMES.grande.get(y)).join(' · ');
+      head.hidden = section.labels.every(label => label.hidden);
+      frag.append(head, ...section.labels);
+    }
+    list.append(frag);
+  }
+  await ceder();
+  const boxes = form ? [...form.querySelectorAll('input[data-facet]')] : [];
+  // Las casillas no cambian tras crearse: por faceta y con su <label>, para no recorrer las 1.500 en cada pintura.
+  const boxesByFacet = new Map();
+  for (const b of boxes) { const k = b.dataset.facet; if (!boxesByFacet.has(k)) boxesByFacet.set(k, []); boxesByFacet.get(k).push(b); }
+  const boxesOf = k => boxesByFacet.get(k) || [];
+  const labelOfBox = new WeakMap(), labelOf = box => { let label = labelOfBox.get(box); if (label === undefined) labelOfBox.set(box, label = box.closest('label')); return label; };
+  const KNOWN_FACETS = ['grupo', 'genero', 'edad', 'formato'], pageFacets = new Set(boxes.map(b => b.dataset.facet));
+  const FACETS = [...KNOWN_FACETS.filter(k => pageFacets.has(k) || !boxes.length), ...[...pageFacets].filter(k => !KNOWN_FACETS.includes(k))];
+
+  if (form && location.search) {
+    const query = new URLSearchParams(location.search), names = new Set([...fields.map(f => f.dataset.filter), ...FACETS]);
+    if ([...query.keys()].some(k => names.has(k))) {
+      const keep = new URLSearchParams(), hash = new URLSearchParams();
+      for (const [k, value] of query) {
+        if (!names.has(k)) keep.append(k, value);
+        else if (value && !(k === 'orden' && value === 'editorial')) hash.append(k, value);
+      }
+      history.replaceState(null, '', location.pathname + (keep.size ? '?' + keep : '') + (hash.size ? '#' + hash : location.hash));
+    }
+  }
+  // Los de Amazon, en orden alfabético (los grandes, en su orden fijo): el del JSON.
+  const FIXED_ORDER = ['grupo', 'edad', 'formato', ...ROUTE_KEYS];
+  const ROUTE_FACETS = ROUTE_KEYS.filter(k => FACETS.includes(k));
+  const pick = x => Array.isArray(x) ? x : x ? [x] : [];
+  let market = { offers: [], ratings: [], sales_ranks: [] };
+  let currentPage = 1;
+  let pushNext = false;
+  // El mismo tamaño que pinta el servidor: con 24 fijo, al hidratar la página se recortaba (48 a 24) mientras se bajaba.
+  const pageSize = Number(root.dataset.cataloguePageSize) || Math.max(24, cards.length);
+  let offersIndex = new Map(), ratingsIndex = new Map(), ranksIndex = new Map();
+  const stamp = s => typeof s === 'string' && /T.*(?:Z|[+-]\d\d:\d\d)$/.test(s) ? Date.parse(s) : NaN;
+  const fresh = (e, hours) => { const start = stamp(e.actualizado_en), end = stamp(e.caduca_en), now = Date.now(); return Number.isFinite(start) && Number.isFinite(end) && start <= now && end > now && end > start && end - start <= hours * 3600000 && now - start <= hours * 3600000; };
+  const safeURL = (raw, hosts, path) => { try { const u = new URL(raw); return u.protocol === 'https:' && !u.username && !u.password && !u.port && hosts.includes(u.hostname) && path.test(u.pathname) ? u : null; } catch { return null; } };
+  const validOffer = o => { const u = safeURL(o.url, ['amazon.es', 'www.amazon.es'], /\/(?:dp|gp\/product)\/[A-Z0-9]{10}(?:\/|$)/); return fresh(o, 24) && o.moneda === 'EUR' && o.tipo === 'compra' && ['tapa-blanda', 'tapa-dura', 'bolsillo', 'ebook', 'audiolibro'].includes(o.formato) && Number.isSafeInteger(o.precio_centimos) && o.precio_centimos > 0 && o.precio_centimos < 100000000 && u && /^[A-Za-z0-9-]+$/.test(u.searchParams.get('tag') || ''); };
+
+  const validRank = r => fresh(r, 216) && r.fuente === 'amazon_es_books' && Number.isSafeInteger(r.posicion) && r.posicion > 0 && r.posicion < 1e8;
+  const rankFor = id => ranksIndex.get(id)?.posicion ?? null;
+  const ratingSource = r => ['google_books', 'hardcover', 'amazon'].includes(r.fuente) ? r.fuente : !r.fuente || r.fuente === 'goodreads' ? 'goodreads' : null;
+  const validRating = r => {
+    if (!fresh(r, 720) || !Number.isFinite(r.puntuacion) || r.puntuacion < 1 || r.puntuacion > 5 || !Number.isSafeInteger(r.numero_valoraciones) || r.numero_valoraciones < (r.fuente === 'amazon' ? 1 : 5)) return false;
+    const source = ratingSource(r);
+    if (source === 'goodreads') return Boolean(safeURL(r.url, ['www.goodreads.com', 'goodreads.com'], /^\/book\/show\/\d/));
+    if (source === 'google_books') { const link = safeURL(r.url, ['books.google.com'], /^\/books$/); return Boolean(link && /^[A-Za-z0-9_-]{1,150}$/.test(link.searchParams.get('id') || '')); }
+    if (source === 'hardcover') return Boolean(safeURL(r.url, ['hardcover.app', 'www.hardcover.app'], /^\/books\/[a-z0-9]+(?:-[a-z0-9]+)*$/));
+    if (source === 'amazon') return Boolean(safeURL(r.url, ['www.amazon.es', 'amazon.es'], /^\/dp\/[A-Z0-9]{10}$/));
+    return false;
+  };
+
+  const discount = o => Number.isSafeInteger(o.precio_referencia_centimos) && o.precio_referencia_centimos > o.precio_centimos ? Math.round((o.precio_referencia_centimos - o.precio_centimos) / o.precio_referencia_centimos * 100) : 0;
+
+  const offersFor = id => (offersIndex.get(id) || []).filter(o => fresh(o, 24));
+  // «Mejor valorados» junta nota y cantidad de votos (David, 24/12): un 5,0 con 30 votos no gana a un 4,8 con 4.000.
+  // Media ponderada: cada libro parte de 500 votos de 4 estrellas y los suyos mandan más cuantos más tiene.
+  const amazonRating = id => ratingsIndex.get(id)?.find(r => r.fuente === 'amazon' && fresh(r, 720));
+  const weighted = r => (r.puntuacion * r.numero_valoraciones + 4 * 500) / (r.numero_valoraciones + 500);
+  const byRating = (a, b) => {
+    const x = amazonRating(a), y = amazonRating(b);
+    if (!x || !y) return x ? -1 : y ? 1 : 0;
+    return weighted(y) - weighted(x) || y.numero_valoraciones - x.numero_valoraciones;
+  };
+  const ratingFor = id => (ratingsIndex.get(id) || []).find(r => fresh(r, 720));
+  const madridDate = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' });
+  let dateMinute = -1, dateValue;
+  const today = () => {
+    const minute = Math.floor(Date.now() / 60000);
+    if (minute !== dateMinute) { dateMinute = minute; dateValue = madridDate.format(new Date()); }
+    return dateValue;
+  };
+  const ageDays = s => catalogueRules.ageDays(s, today());
+  const daysAgo = n => new Date(Date.parse(today() + 'T00:00:00Z') - n * 86400000).toISOString().slice(0, 10);
+  const isNew = (s, window) => { const days = ageDays(s); return window === 'proximamente' ? days < 0 : days >= 0 && (window === '15' ? days < 15 : days <= Number(window)); };
+  function renderNovelty(scope = root) {
+    for (const label of scope.querySelectorAll('[data-release-label]')) {
+      const fresh = isNew(label.dataset.releaseLabel, '30'),
+      upcoming = !fresh && isNew(label.dataset.releaseLabel, 'proximamente');
+      const text = fresh ? 'Novedad' : upcoming ? 'Pr\u00f3ximamente' : '';
+      const estado = fresh ? 'novedad' : upcoming ? 'proximo' : '';
+      if (label.dataset.estado !== estado) label.dataset.estado = estado;
+      if (label.dataset.releaseFallback !== undefined) {
+        const shown = text || label.dataset.releaseFallback;
+        if (label.textContent !== shown) label.textContent = shown;
+        label.classList.toggle('catalogue-novelty', fresh || upcoming);
+      } else { if (label.textContent !== text) label.textContent = text; if (label.hidden !== !text) label.hidden = !text; }
+    }    syncCoverNames(scope);
+  }
+
+  // WCAG 2.5.3: la portada es un enlace cuyo texto visible son sus insignias («Más vendido», «Novedad»); el nombre accesible las lleva delante.
+  function syncCoverNames(scope) {
+    for (const link of scope.querySelectorAll('.catalogue-card__cover')) {
+      if (link.dataset.nameBase === undefined) link.dataset.nameBase = link.getAttribute('aria-label') || '';
+      const base = link.dataset.nameBase;
+      if (!base) continue;
+      const shown = [...link.querySelectorAll('.catalogue-badge, .catalogue-novelty')].filter(n => !n.hidden && n.textContent.trim()).map(n => n.textContent.trim());
+      const name = shown.length ? shown.join(' ') + ': ' + base : base;
+      if (link.getAttribute('aria-label') !== name) link.setAttribute('aria-label', name);
+    }
+  }
+
+  function stateHash(v) {
+    const hash = new URLSearchParams(Object.entries(v).filter(([k, value]) => !FACETS.includes(k) && value && !(k === 'orden' && value === 'editorial')));
+    for (const k of FACETS) for (const x of v[k]) hash.append(k, x);
+    return hash;
+  }
+  // Un número fuera de los límites absolutos (0–100000 €) no es un filtro; el min/max dinámico del campo es el de los resultados y no lo invalida («Hasta 5 €» con todo a más de 37 € da 0 libros).
+  const NUMBER_LIMITS = [0, 1e5];
+  const outOfRange = f => f.type === 'number' && f.value !== '' && !(f.value >= NUMBER_LIMITS[0] && f.value <= NUMBER_LIMITS[1]);
+  const fieldValue = f => f.type === 'checkbox' ? (f.checked ? f.value : '') : outOfRange(f) ? '' : f.value.trim();
+  const setField = (f, value) => { if (f.type === 'checkbox') { f.checked = !!value; f.value = value || '1'; } else { f.value = value; if (outOfRange(f)) f.value = ''; } };
+  const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled ? '' : fieldValue(f)])), ...Object.fromEntries(FACETS.map(k => [k, boxesOf(k).filter(b => b.checked).map(b => b.value)]))});
+  // Vistas Kindle y Audiolibros (20/12, David): pulsar «Kindle» arriba es exactamente marcar solo Kindle en el panel.
+  // El modo es «un solo formato marcado que tiene vista propia»: URL, título, h1, cabecera y enlaces pasan a los de esa vista.
+  const formatRoutes = (() => {
+    try {
+      const raw = JSON.parse(root.dataset.catalogueFormatRoutes || '{}'), out = {};
+      for (const k of Object.keys(raw).filter(k => ['', 'ebook', 'audiolibro'].includes(k))) { const r = raw[k]; if (r && /^\/[a-z0-9/-]*\/$/.test(r.url || '') && typeof r.title === 'string' && typeof r.h1 === 'string') out[k] = r; }
+      return out[''] ? out : {};
+    } catch { return {}; }
+  })();
+  const formatMode = v => { const f = v.formato || []; return f.length === 1 && f[0] && formatRoutes[f[0]] ? f[0] : ''; };
+  const modeOfPath = path => Object.keys(formatRoutes).find(k => k && formatRoutes[k].url === path) || '';
+  const routeFor = mode => mode ? formatRoutes[mode].url : modeOfPath(location.pathname) ? formatRoutes[''].url : location.pathname;
+  const routeOf = v => routeFor(formatMode(v));
+  const hashOf = v => stateHash(formatMode(v) ? {...v, formato: []} : v);
+  const priceField = () => fields.find(f => f.dataset.filter === 'precio_formato');
+  // El orden por precio de otro formato no tiene sentido dentro de una vista: vuelve al de por defecto.
+  const fitMode = () => {
+    const mode = formatMode(values());
+    if (!mode) return;
+    if (sortField && /^precio_/.test(sortField.value) && sortField.value !== 'precio_' + mode) sortField.value = 'editorial';
+    const pf = priceField(); if (pf && pf.value && pf.value !== mode) pf.value = '';
+  };
+  const syncMode = v => {
+    if (!formatRoutes['']) return;
+    const mode = formatMode(v);
+    for (const a of root.querySelectorAll('[data-format-view]')) {
+      const f = a.dataset.formatView, on = f === mode;
+      if (!formatRoutes[f]) continue;
+      if (a.getAttribute('aria-pressed') !== String(on)) a.setAttribute('aria-pressed', String(on));
+      // Pulsado: sale al catálogo con los demás filtros. Sin pulsar: entra en su vista con los demás filtros.
+      const orden = !on && /^precio_/.test(v.orden || '') && v.orden !== 'precio_' + f ? 'editorial' : v.orden;
+      const next = {...v, formato: on ? [] : [f], precio_formato: on ? v.precio_formato : '', orden}, key = formatMode(next), hash = hashOf(next);
+      const href = (key ? formatRoutes[key].url : formatRoutes[''].url) + (hash.size ? '#' + hash : '');
+      if (a.getAttribute('href') !== href) a.setAttribute('href', href);
+    }
+    const route = formatRoutes[mode] || formatRoutes[''];
+    if (document.title !== route.title) document.title = route.title;
+    const h1 = document.querySelector('.catalogue-heading h1'); if (h1 && h1.textContent !== route.h1) h1.textContent = route.h1;
+    const canonical = document.querySelector('link[rel=canonical]'); if (canonical) { const href = new URL(route.url, canonical.href).href; if (canonical.href !== href) canonical.href = href; }
+    if (mode) { if (root.dataset.formatMode !== mode) root.dataset.formatMode = mode; } else delete root.dataset.formatMode;
+    for (const intro of root.querySelectorAll('[data-format-intro]')) { const hide = intro.dataset.formatIntro !== mode; if (intro.hidden !== hide) intro.hidden = hide; }
+    // Dentro de la vista solo se ofrece el precio y el orden por precio de su formato.
+    const pf = priceField();
+    for (const o of [...(sortField?.options || [])].filter(o => /^precio_/.test(o.value)).concat([...(pf?.options || [])].filter(o => o.value))) {
+      const value = o.value.replace(/^precio_/, ''), off = Boolean(mode) && value !== mode;
+      if (o.hidden !== off) { o.hidden = off; o.disabled = off; }
+    }
+  };
+  // En la vista, la tarjeta lleva a la compra de ese formato: portada, título y botón; el audiolibro, a la compra (la prueba
+  // de Audible va una vez, arriba); «Ver ficha», a los formatos de la ficha. Al salir de la vista se restaura.
+  const MODE_BUY = {ebook: 'Comprar en Kindle', audiolibro: 'Comprar el audiolibro'}, modeSaved = new WeakMap();
+  const modeCards = (els, mode) => {
+    for (const el of els) {
+      let saved = modeSaved.get(el);
+      if ((saved?.mode ?? '') === mode) continue;
+      if (saved) for (const [node, s] of saved.nodes) {
+        node.setAttribute('href', s.href);
+        if (s.label == null) node.removeAttribute('aria-label'); else node.setAttribute('aria-label', s.label);
+        if (s.html != null) { node.className = s.cls; node.innerHTML = s.html; if (s.gc == null) delete node.dataset.gc; else node.dataset.gc = s.gc; }
+      }
+      saved = {mode, nodes: new Map()}; modeSaved.set(el, saved);
+      if (!mode) continue;
+      const keep = (node, html = false) => { if (!saved.nodes.has(node)) saved.nodes.set(node, {href: node.getAttribute('href'), label: node.getAttribute('aria-label'), cls: node.className, html: html ? node.innerHTML : null, gc: node.dataset.gc ?? null}); return node; };
+      const ficha = el.querySelector('.catalogue-card__ficha');
+      if (ficha?.getAttribute('href')) keep(ficha).setAttribute('href', ficha.getAttribute('href').split('#')[0] + '#formatos');
+      // Portada de ese formato (David, 21/12): solo cambia la imagen; sin la suya, se queda la general.
+      const own = el.querySelector('.catalogue-card__cover img[data-cover-' + mode + ']');
+      if (own) {
+        keep(own.closest('.catalogue-card__cover'), true);
+        const at = n => own.getAttribute('data-cover-' + mode + n), [w, h] = (at('-size') || '').split(' ');
+        if (at('-srcset')) own.setAttribute('srcset', at('-srcset')); else own.removeAttribute('srcset');
+        own.setAttribute('src', at(''));
+        if (w && h) { own.setAttribute('width', w); own.setAttribute('height', h); }
+      }
+      const cell = el.querySelector('.catalogue-formats--card [data-purchase-format="' + mode + '"]');
+      const buy = cell && (cell.dataset.buyHref || cell.getAttribute('href'));
+      if (!buy) continue;
+      for (const node of el.querySelectorAll('.catalogue-card__cover, h3 a')) if (/\bsponsored\b/.test(node.rel)) keep(node).setAttribute('href', buy);
+      const cta = el.querySelector('.catalogue-card__buy');
+      if (cta) {
+        const label = cta.getAttribute('aria-label') || '';
+        keep(cta, true).setAttribute('href', buy);
+        const arrow = document.createElement('span'); arrow.setAttribute('aria-hidden', 'true'); arrow.textContent = '\u2197';
+        cta.replaceChildren(MODE_BUY[mode] + ' ', arrow);
+        if (label.includes(':')) cta.setAttribute('aria-label', MODE_BUY[mode] + label.slice(label.indexOf(':')));
+      }
+      if (cell.dataset.buyHref) {
+        keep(cell, true).setAttribute('href', cell.dataset.buyHref);
+        cell.classList.remove('is-trial'); cell.dataset.gc = 'audiolibro-compra-vista';
+        const strong = cell.querySelector('strong'); if (strong && cell.dataset.buyPrice) strong.textContent = cell.dataset.buyPrice;
+        const sr = cell.querySelector('.sr-only'); if (sr) sr.textContent = cell.dataset.buyPrice ? ': ' + cell.dataset.buyPrice + ' en Amazon (otra pestaña)' : ' en Amazon (otra pestaña)';
+      }
+    }
+  };
+  // La etiqueta de la tarjeta es la categoría principal del libro; con un filtro puesto, la que ha hecho que salga. Si no, 1 de
+  // cada 4 tarjetas decía otra cosa (Terror marcado y «Misterio y thriller» en más de la mitad, 24/12). Al quitarlo vuelve la suya.
+  const tagsSaved = new WeakMap(), TAG_CHARS = 34;
+  const routeTags = (list, v) => {
+    if (!routeData) return;
+    const key = JSON.stringify(ROUTE_KEYS.map(k => pick(v[k]))), filtered = ROUTE_KEYS.some(k => pick(v[k]).length);
+    for (const card of list) {
+      const ul = elementOf(card).querySelector('.catalogue-tags--compact');
+      if (!ul) continue;
+      let saved = tagsSaved.get(ul);
+      if (!saved) { if (!filtered) continue; tagsSaved.set(ul, saved = {key: '', nodes: [...ul.children]}); }
+      if (saved.key === key) continue;
+      saved.key = key;
+      const back = () => { if (ul.firstChild !== saved.nodes[0]) ul.replaceChildren(...saved.nodes); };
+      // Las edades no van en la tarjeta: con una elegida basta «Infantil y juvenil».
+      const chosen = k => pick(v[k]).filter(x => !x.startsWith('edad-')), deepest = ['sub', 'gen', 'tipo', 'grande'].find(k => chosen(k).length);
+      const says = saved.nodes.some(li => { const q = new URLSearchParams((li.querySelector('a')?.getAttribute('href') || '').split('#')[1] || ''); return deepest && ['grande', 'tipo', 'gen', 'sub'].every(k => !chosen(k).length || chosen(k).includes(q.get(k))); });
+      const route = filtered && deepest && !says ? cardRoutes(card).find(r => catalogueRules.routeOk(r, v, ROUTE_FACETS)) : null;
+      if (!route) { back(); continue; }
+      const trail = [], chips = [];
+      for (const k of ['grande', 'tipo', 'gen', 'sub']) {
+        const value = pick(v[k]).find(x => route[k].includes(x)) || (k === 'sub' ? '' : route[k][0]);
+        if (!value) break;
+        trail.push([k, value]);
+        if (!value.startsWith('edad-')) chips.push({k, name: ROUTE_NAMES[k].get(value) || value, href: '/recomendaciones/#' + new URLSearchParams(trail)});
+      }
+      // Dos como mucho y la elegida siempre: con ella la que la acompaña (género y subgénero), si cabe.
+      const at = Math.max(0, chips.findIndex(c => c.k === deepest)), own = chips[at], next = chips[at + 1], up = at > 1 ? chips[at - 1] : null;
+      const pair = deepest === 'grande' && next ? [own, next] : up ? [up, own] : next ? [own, next] : [own];
+      const shown = pair.reduce((n, c) => n + c.name.length, 0) > TAG_CHARS ? [own] : pair, family = saved.nodes[0]?.querySelector('a')?.dataset.genero;
+      ul.replaceChildren(...shown.map(c => { const li = document.createElement('li'), a = document.createElement('a'); a.href = c.href; if (family) a.dataset.genero = family; a.textContent = c.name; li.append(a); return li; }));
+    }
+  };
+  const formatDiscounts = card => (card.dataset.formatDiscounts || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , checked]) => readingOffers.current(checked)).map(([formato, pct]) => ({formato, pct: Number(pct)}));
+
+  // Lo calculado de cada tarjeta (fechas, rutas, categorías) va en la propia tarjeta: no depende del mercado, así que
+  // refrescar precios (cada minuto y al volver a la pestaña) ya no lo tira entero. Solo los formatos dependen de las
+  // ofertas: llevan la época del mercado en que se calcularon (marketEpoch).
+  let marketEpoch = 0;
+  const memoFor = card => card.memo || (card.memo = {});
+  const cardCategories = card => { const m = memoFor(card); return m.cats || (m.cats = catalogueRules.categories(card.dataset)); };
+  const cardGroups = card => { const m = memoFor(card); return m.groups || (m.groups = catalogueRules.groups(card.dataset)); };
+  // «Solo mostrar» (David, 21/12): casillas arriba que reflejan las de «Tipo de libro»; se suman y sin ninguna sale todo.
+  const showOnly = [...root.querySelectorAll('input[data-show-only]')];
+  // La fila de grupos grandes (data-facet-for="grande") usa el mismo mecanismo con su grupo oculto del panel.
+  const groupBox = (value, facet = 'grupo') => boxesOf(facet).find(b => b.value === value);
+  const chipBox = s => groupBox(s.value, s.dataset.facetFor || 'grupo');
+  const syncShowOnly = () => { for (const s of showOnly) { const b = chipBox(s); s.checked = Boolean(b?.checked); } };
+  // Categorías en cascada, como en Pasajes (David, 22/12; árbol D6 23/12, ADR 0012): un solo camino Tipo de libro >
+  // Género > Subgénero > Sub-subgénero (facetas grande > tipo > gen > sub). Arriba, lo elegido en chips con ×; debajo,
+  // solo los hijos con libros del último nivel. Un tipo con un único género baja directo al subgénero. Los géneros
+  // de primer nivel son como mucho 12 por tipo (config/generos-jerarquia.json); en Infantil y juvenil son las edades.
+  const tiposDe = new Map();
+  for (const r of routeTable) for (const g of r.grande) { if (!tiposDe.has(g)) tiposDe.set(g, new Set()); r.tipo.forEach(t => tiposDe.get(g).add(t)); }
+  const skipTipo = g => (tiposDe.get(g)?.size || 0) <= 1;
+  // Orden fijo de un nivel (las edades, de menor a mayor); el resto, alfabético (maqueta 4).
+  const fixedOrder = k => { const list = routeData?.orden?.[k]; return Array.isArray(list) ? list : []; };
+  const orderRank = (k, v) => { const i = fixedOrder(k).indexOf(v); return i < 0 ? Infinity : i; };
+  const ROUTE_ORDER = ['grande', 'tipo', 'gen', 'sub'];
+  const routeBoxes = k => boxesOf(k).slice();
+  const checkedIn = k => routeBoxes(k).filter(b => b.checked);
+  const tipoNames = new Set((routeData?.names?.tipo || []).map(x => x[1]));
+  // «Sociología (Sociedad)»: el tipo entre paréntesis sobra dentro de la cascada, que ya lo lleva en el camino.
+  const routeName = b => { const t = b.nextElementSibling?.textContent || b.value; return t.replace(/\s\(([^)]+)\)$/, (m, x) => tipoNames.has(x) ? '' : m); };
+  const clearFrom = k => { const from = ROUTE_ORDER.indexOf(k); for (const b of boxes) if (ROUTE_ORDER.indexOf(b.dataset.facet) >= from) b.checked = false; };
+  const grandRow = root.querySelector('.catalogue-show-only--grandes');
+  // Maqueta 4 (David, 23/12): 8 grupos fijos arriba. Un botón marca el primer tipo de su grupo; los demás tipos del
+  // grupo (data-route-siblings: Poesía y Teatro en Novela) salen como hijos suyos en la cascada, detrás de sus géneros.
+  const routeGroups = new Map();
+  for (const s of showOnly) {
+    if (s.dataset.facetFor !== 'grande') continue;
+    const g = {main: s.value, name: s.dataset.routeGroup || '', siblings: (s.dataset.routeSiblings || '').split(' ').filter(Boolean)};
+    for (const t of [g.main, ...g.siblings]) routeGroups.set(t, g);
+  }
+  const groupBoxes = s => { const g = routeGroups.get(s.value); return (g && s.dataset.facetFor === 'grande' ? [g.main, ...g.siblings] : [s.value]).map(v => groupBox(v, s.dataset.facetFor || 'grupo')).filter(Boolean); };
+  let cascade = null, cascadeFocus = '', cascadeOpen = false;
+  const chooseRoute = (k, value) => {
+    const box = routeBoxes(k).find(b => b.value === value); if (!box) return;
+    clearFrom(k); box.checked = true; cascadeOpen = false; cascadeFocus = 'children';
+    box.dispatchEvent(new Event('change', {bubbles: true}));
+  };
+  const dropRoute = k => { clearFrom(k); cascadeOpen = false; cascadeFocus = 'chips'; currentPage = 1; pushNext = true; apply(); pushNext = false; };
+  // Quitar Poesía o Teatro (hermanos dentro de Novela) vuelve a Novela, no a todo el catálogo (David, 22/12).
+  const dropToGroup = main => {
+    const box = routeBoxes('grande').find(b => b.value === main); if (!box) { dropRoute('grande'); return; }
+    clearFrom('grande'); box.checked = true; cascadeOpen = false; cascadeFocus = 'chips'; currentPage = 1; pushNext = true; apply(); pushNext = false;
+  };
+  function renderCascade() {
+    if (!grandRow || !routeData) return;
+    if (!cascade) {
+      cascade = document.createElement('div'); cascade.className = 'catalogue-cascade'; cascade.dataset.catalogueCascade = '';
+      grandRow.after(cascade);
+    }
+    const chosen = ROUTE_ORDER.flatMap(k => checkedIn(k).map(b => ({k, b})));
+    const grandes = checkedIn('grande');
+    const seq = grandes.length ? ['grande', ...(grandes.every(b => skipTipo(b.value)) ? [] : ['tipo']), 'gen', 'sub'] : ['tipo', 'gen', 'sub'];
+    const deepest = seq.reduce((at, k, i) => checkedIn(k).length ? i : at, -1);
+    const next = chosen.length ? seq[deepest + 1] : null;
+    grandRow.hidden = chosen.length > 0;
+    const hadFocus = cascade.contains(document.activeElement);
+    cascade.replaceChildren(); cascade.hidden = !chosen.length;
+    if (!chosen.length) { if (hadFocus || cascadeFocus) grandRow.querySelector('input:not(:disabled)')?.focus({preventScroll: true}); cascadeFocus = ''; return; }
+    const path = document.createElement('ul'); path.className = 'catalogue-cascade__path'; path.setAttribute('aria-label', 'Categoría elegida');
+    const addChip = (text, k, last, drop = () => dropRoute(k)) => {
+      const li = document.createElement('li'), chip = document.createElement('button'), label = document.createElement('span'), x = document.createElement('span');
+      chip.type = 'button'; chip.className = 'catalogue-chip catalogue-cascade__chip'; chip.setAttribute('aria-label', 'Quitar ' + text + (last ? '' : ' y lo que cuelga de ahí'));
+      label.textContent = text; x.className = 'catalogue-chip__x'; x.setAttribute('aria-hidden', 'true'); x.textContent = '×';
+      chip.append(label, x); chip.addEventListener('click', drop);
+      li.append(chip); path.append(li);
+    };
+    // Poesía o Teatro elegidos desde Novela: el camino empieza por el grupo (Novela › Poesía › …).
+    const group = grandes.length === 1 ? routeGroups.get(grandes[0].value) : null;
+    if (group && group.main !== grandes[0].value && group.name) addChip(group.name, 'grande', false);
+    for (const {k, b} of chosen) addChip(routeName(b), k, k === 'sub', k === 'grande' && group && group.name && group.main !== b.value ? () => dropToGroup(group.main) : undefined);
+    cascade.append(path);
+    // Hijos en orden alfabético (maqueta 4: «géneros alfabéticos en todos los niveles»), salvo los de orden fijo (edades).
+    const kidsOf = k => routeBoxes(k).map(b => ({k, b, n: Number(b.closest('label')?.dataset.count) || 0})).filter(o => o.n > 0 && !o.b.checked);
+    const kids = next ? kidsOf(next).sort((a, b) => (orderRank(next, a.b.value) - orderRank(next, b.b.value)) || routeName(a.b).localeCompare(routeName(b.b), 'es')) : [];
+    // Los otros tipos del grupo, detrás de los géneros y siempre a la vista (no cuentan para «Ver todos»).
+    const onlyGrande = chosen.every(o => o.k === 'grande');
+    const siblings = onlyGrande && group && group.main === grandes[0].value ? kidsOf('grande').filter(o => group.siblings.includes(o.b.value)).sort((a, b) => group.siblings.indexOf(a.b.value) - group.siblings.indexOf(b.b.value)) : [];
+    if (kids.length || siblings.length) {
+      const row = document.createElement('ul'), LIMIT = 12; row.className = 'catalogue-cascade__kids';
+      row.setAttribute('aria-label', 'Dentro de ' + (siblings.length && group.name ? group.name : routeName(chosen[chosen.length - 1].b)));
+      const addKid = o => {
+        const li = document.createElement('li'), btn = document.createElement('button'), small = document.createElement('small');
+        btn.type = 'button'; btn.className = 'catalogue-cascade__kid'; btn.textContent = routeName(o.b);
+        if (o.k === 'grande') btn.dataset.routeSibling = o.b.value;
+        small.textContent = fmt(o.n); btn.append(' ', small);
+        btn.addEventListener('click', () => chooseRoute(o.k, o.b.value));
+        li.append(btn); row.append(li);
+      };
+      kids.forEach((o, i) => { if (i < LIMIT || cascadeOpen) addKid(o); });
+      if (kids.length > LIMIT) {
+        const li = document.createElement('li'), more = document.createElement('button');
+        more.type = 'button'; more.className = 'catalogue-cascade__more'; more.setAttribute('aria-expanded', String(cascadeOpen));
+        more.textContent = cascadeOpen ? 'Ver menos' : 'Ver todos (' + kids.length + ')';
+        more.addEventListener('click', () => { cascadeOpen = !cascadeOpen; cascadeFocus = 'more'; renderCascade(); });
+        li.append(more); row.append(li);
+      }
+      siblings.forEach(addKid);
+      cascade.append(row);
+    }
+    const chips = [...cascade.querySelectorAll('.catalogue-cascade__chip')];
+    const target = cascadeFocus === 'more' ? cascade.querySelector('.catalogue-cascade__more') : cascadeFocus === 'children' ? cascade.querySelector('.catalogue-cascade__kid') || chips.pop() : (cascadeFocus === 'chips' || hadFocus) ? chips.pop() : null;
+    if (target) target.focus({preventScroll: true});
+    cascadeFocus = '';
+  }
+  // Al quitar «Infantil y juvenil ×» la fila de grupos aparece justo debajo del cursor (y al elegir uno, sus géneros): el
+  // segundo toque de un doble clic, o el de quien repite porque la lista tarda, volvía a marcar una categoría (David,
+  // 24/12). Se ignora un toque en el mismo punto que el que acaba de cambiar la categoría, hasta 0,7 s después de pintar.
+  let routeTap = null, repeated = false;
+  const onRoute = event => event.target.closest?.('.catalogue-cascade, .catalogue-show-only--grandes');
+  root.addEventListener('pointerdown', event => {
+    repeated = Boolean(routeTap && onRoute(event) && event.timeStamp < routeTap.until && Math.hypot(event.clientX - routeTap.x, event.clientY - routeTap.y) < 24);
+  }, {capture: true, passive: true});
+  root.addEventListener('click', event => {
+    if (!event.detail || !onRoute(event)) return;
+    if (repeated) { event.preventDefault(); event.stopPropagation(); return; }
+    const tap = routeTap = {x: event.clientX, y: event.clientY, until: Infinity};
+    requestAnimationFrame(() => setTimeout(() => { tap.until = performance.now() + 700; }, 0));
+  }, true);
+  // La fila de grupos es la raíz de la cascada: elegir uno deja solo ese (ya no se suman).
+  await ceder();
+  showOnly.forEach(s => s.addEventListener('change', () => {
+    if ((s.dataset.facetFor || 'grupo') === 'grande') { if (s.checked) chooseRoute('grande', s.value); else dropRoute('grande'); return; }
+    const b = chipBox(s); if (!b) return; b.checked = s.checked; b.dispatchEvent(new Event('change', {bubbles: true}));
+  }));
+  // Fila de grupos en 2 líneas como mucho (fila 004, 24/12): esconde por el final los chips que no caben para que
+  // «Ver todas» (el último) quede siempre a la vista. El CSS ya recorta a 2 líneas, así que esconder no mueve nada (CLS 0).
+  function fitGrandRow() {
+    if (!grandRow || grandRow.hidden) return;
+    const all = grandRow.querySelector('.catalogue-show-only__all');
+    const chips = [...grandRow.querySelectorAll('label.catalogue-show-only__item')];
+    chips.forEach(c => { c.hidden = false; });
+    const rows = () => new Set([...chips.filter(c => !c.hidden), all].filter(Boolean).map(el => Math.round(el.offsetTop))).size;
+    for (let i = chips.length - 1; i > 0 && rows() > 2; i--) chips[i].hidden = true;
+  }
+  let fitQueued = false;
+  const queueFit = () => { if (fitQueued) return; fitQueued = true; requestAnimationFrame(() => { fitQueued = false; fitGrandRow(); }); };
+  window.addEventListener('resize', queueFit);
+  document.fonts?.ready.then(queueFit);
+  fitGrandRow();
+
+  const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = catalogueRules.dates(card.dataset)); };
+  const releasedBy = (card, day) => catalogueRules.releasedBy(card.dataset, day, cardDates(card), lowerOf(card));
+  const upcomingBy = (card, day) => catalogueRules.upcomingBy(card.dataset, day, cardDates(card), lowerOf(card));
+  const hasReleased = card => { const m = memoFor(card), day = today(); if (m.relDay !== day) { m.relDay = day; m.rel = releasedBy(card, day); m.upc = upcomingBy(card, day); } return m.rel; };
+  const hasUpcoming = card => { hasReleased(card); return memoFor(card).upc; };
+
+  const inWeek = s => catalogueRules.inWeek(s, today());
+  const isFresh = card => catalogueRules.freshBy(card.dataset, today(), cardDates(card));
+
+  const effectiveView = catalogueRules.view;
+  // Conmutador «Incluir próximamente» (20/12): encendido con todos o próximos; al pulsarlo alterna publicados ↔ todos.
+  const isToggle = a => a.hasAttribute('data-catalogue-toggle'), toggleOn = view => view === 'todos' || view === 'proximos';
+  const viewTarget = (a, view) => isToggle(a) ? (toggleOn(view) ? 'publicados' : 'todos') : a.dataset.catalogueView;
+  const markView = (a, view) => { if (isToggle(a)) a.setAttribute('aria-checked', String(toggleOn(view))); else if (a.dataset.catalogueView === view) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); };
+  const estadoOk = (card, v) => catalogueRules.viewOk(effectiveView(v), () => hasReleased(card), () => hasUpcoming(card), () => isFresh(card));
+
+  const freshDate = card => (card.dataset.dates === undefined ? [card.dataset.published || ''] : cardDates(card)).filter(inWeek).sort().pop() || '';
+  const cardFormats = card => { const m = memoFor(card); if (m.formatsEpoch !== marketEpoch) { m.formatsEpoch = marketEpoch; m.formats = new Set([...(card.dataset.formats || '').split(' '), ...offersFor(card.dataset.bookId).map(o => o.formato)]); } return m.formats; };
+
+  const pruneOffers = readingOffers.prune;
+  const matchingOffers = (card, v) => [...offersFor(card.dataset.bookId).map(o => ({formato: o.formato, pct: discount(o)})), ...formatDiscounts(card)].filter(o => (!priceFormats(v).length || priceFormats(v).includes(o.formato)) && (!v.descuento || o.pct >= Number(v.descuento)));
+
+  const ratingOk = (card, v) => { if (!v.valoracion) return true; const r = ratingFor(card.dataset.bookId)?.puntuacion; return r != null && (v.valoracion === 'menos-3' ? r < 3 : r >= Number(v.valoracion)); };
+
+  const formatPrices = card => catalogueRules.formatPrices(card.dataset);
+
+  const priceFormats = v => v.precio_formato ? [v.precio_formato] : pick(v.formato);
+  const priceOf = (card, formats) => { const prices = [...formatPrices(card)].filter(([f]) => !formats.length || formats.includes(f)).map(([, c]) => c); return prices.length ? Math.min(...prices) : null; };
+  const priceOk = (card, v) => {
+    if (!v.precio_min && !v.precio_max) return true;
+    const min = v.precio_min ? Math.round(Number(v.precio_min) * 100) : 0, max = v.precio_max ? Math.round(Number(v.precio_max) * 100) : Infinity, formats = priceFormats(v);
+    return [...formatPrices(card)].some(([f, c]) => (!formats.length || formats.includes(f)) && c >= min && c <= max);
+  };
+  const fillCard = (card, html) => { card.style.minHeight = ''; card.innerHTML = html; pruneOffers(card); renderNovelty(card); };
+  const materialize = card => {
+    const lazy = lazyCards.get(card);
+    if (lazy === undefined) return;
+    const el = elementOf(card);
+    if (typeof lazy === 'string') { lazyCards.delete(card); fillCard(el, lazy); return; }
+    if (lazy.promise) return lazy.promise;
+    el.style.minHeight = '14rem';
+    return lazy.promise = pageHtml(lazy.page).then(cards => {
+      const html = cards.get(card.dataset.bookId);
+      if (html === undefined) throw new Error('Card missing');
+      lazyCards.delete(card); fillCard(el, html);
+    }).catch(() => {
+      lazy.promise = null; el.style.minHeight = '';
+      if (!el.firstChild) { const title = document.createElement('h3'); title.textContent = card.dataset.title || ''; el.append(title); }
+    });
+  };
+  function renderMarket() {
+    offersIndex = new Map(); ratingsIndex = new Map(); ranksIndex = new Map(); marketEpoch++;
+    for (const r of market.sales_ranks.filter(validRank)) if (!ranksIndex.has(r.libro_id) || ranksIndex.get(r.libro_id).posicion > r.posicion) ranksIndex.set(r.libro_id, r);
+    for (const offer of market.offers.filter(validOffer)) {
+      if (!offersIndex.has(offer.libro_id)) offersIndex.set(offer.libro_id, []);
+      offersIndex.get(offer.libro_id).push(offer);
+    }
+    const priority = {goodreads: 0, amazon: 1, hardcover: 2, google_books: 3};
+    for (const rating of market.ratings.filter(validRating).sort((a, b) => priority[ratingSource(a)] - priority[ratingSource(b)])) {
+      if (!ratingsIndex.has(rating.libro_id)) ratingsIndex.set(rating.libro_id, []);
+      ratingsIndex.get(rating.libro_id).push(rating);
+    }
+
+    for (const f of root.querySelectorAll('[data-market-control]')) {
+      f.disabled = !(f.dataset.marketControl === 'offers' && hasDiscounts) && !market[f.dataset.marketControl].some(f.dataset.marketControl === 'offers' ? validOffer : validRating);
+      f.closest('label').hidden = f.disabled;
+    }
+
+    // Solo miran ofertas las tarjetas que tienen alguna (antes se creaban 26.000 listas vacías en cada refresco).
+    let best = 0;
+    for (const card of cards) if (card.dataset.formatDiscounts || offersIndex.has(card.dataset.bookId)) for (const o of matchingOffers(card, {})) if (o.pct > best) best = o.pct;
+    for (const o of root.querySelectorAll('[data-filter="descuento"] option')) if (o.value) o.disabled = !readingOffers.pending && Number(o.value) > best;
+    // «Mejor valorados» ordena por la nota de Amazon de los últimos 30 días (compareRatings): sin ninguna, no se ofrece.
+    const valid = {offers: validOffer, ratings: r => validRating(r) && r.fuente === 'amazon' && fresh(r, 720), sales_ranks: validRank};
+    for (const o of root.querySelectorAll('[data-sort-market]')) { const k = o.dataset.sortMarket; o.disabled = !market[k]?.some(valid[k]); o.hidden = o.disabled; }
+    for (const f of fields) if ((f.disabled || (f.tagName === 'SELECT' && f.selectedOptions[0]?.disabled)) && f.value) setField(f, f.dataset.filter === 'orden' ? 'editorial' : '');
+
+  }
+  let lastQuery = null, lastNormalized = [''];
+  // Texto sin signos: se calcula solo si la búsqueda lo necesita.
+  const compactOf = card => card.compact ?? (card.compact = searchOf(card).replace(/[^\p{L}\p{N}]+/gu, ''));
+  const queryOf = v => { const q = v.q || ''; if (q !== lastQuery) { lastQuery = q; lastNormalized = searchQuery(q).split(' ').map(term => [term, compact(term)]); } return lastNormalized; };
+  const boundsOf = card => { const m = memoFor(card); if (m.lower == null) { const b = catalogueRules.bounds(card.dataset); m.lower = b.lower; m.upper = b.upper; } return m; };
+  const lowerOf = card => boundsOf(card).lower;
+  const rangeOf = card => { const pages = Number(card.dataset.pages); return !pages ? '' : pages < 200 ? 'breve' : pages < 400 ? 'media' : pages < 600 ? 'larga' : 'muy-larga'; };
+
+  // Sin texto buscado casan todas: antes se normalizaba el texto de las 26.000 tarjetas para comparar con '' (~1 s en
+  // móvil con CPU 4x en el primer toque de una pestaña, 23/12).
+  const textMatch = (card, v) => !v.q ? true : v.q === fuzzyQuery
+    ? queryOf(v).every(([term, flat]) => fuzzyTerm(card, term) || (flat && compactOf(card).includes(flat)))
+    : queryOf(v).every(([term, flat]) => searchOf(card).includes(term) || (flat && compactOf(card).includes(flat)));
+  // Sin portada real (portada provisional) no sale en el listado salvo al buscar por texto: la ficha sigue y vuelve sola al llegar la portada.
+  const baseMatch = (card, v) => catalogueRules.coverOk(card.dataset, v) && textMatch(card, v) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
+  // Rutas de Amazon: un libro casa si alguna de sus rutas cumple a la vez todo lo marcado en tipo, género, subgénero y
+  // grupo. Así las opciones dependen unas de otras en los dos sentidos (Cocina → sus géneros; Acampada → sus tipos).
+  const cardRoutes = card => { const m = memoFor(card); return m.routes || (m.routes = catalogueRules.routesOf(card.dataset, routeTable)); };
+  const routesMatch = (card, v) => catalogueRules.routesMatch(cardRoutes(card), v, ROUTE_FACETS);
+  const routeValues = (card, v, k) => catalogueRules.routeValues(cardRoutes(card), v, ROUTE_FACETS, k);
+  const facetMatch = (card, v, k) => {
+    const chosen = pick(v[k]);
+    if (!chosen.length) return true;
+    if (ROUTE_FACETS.includes(k)) return routesMatch(card, v);
+    if (k === 'grupo') return chosen.some(x => cardGroups(card).includes(x));
+    if (k === 'formato') { const formats = cardFormats(card); return chosen.some(x => formats.has(x)); }
+    const cats = cardCategories(card); return chosen.some(x => cats.includes(x));
+  };
+  function matches(card, v) {
+    return baseMatch(card, v) && FACETS.every(k => facetMatch(card, v, k));
+  }
+
+  function facetValues(card, k) {
+    if (k === 'formato') return cardFormats(card);
+    if (ROUTE_FACETS.includes(k)) { const m = memoFor(card), key = 'route_' + k; return m[key] || (m[key] = new Set(cardRoutes(card).flatMap(r => r[k]))); }
+    const m = memoFor(card), key = k === 'grupo' ? 'groupSet' : 'catSet';
+    return m[key] || (m[key] = new Set(k === 'grupo' ? cardGroups(card) : cardCategories(card)));
+  }
+  let dateLimits = {low: '', high: ''}, syncDates = () => {};
+  // Recuentos del panel en dos pasos (23/12, primer toque en móvil): `facetTally` recorre las tarjetas y `renderFacets`
+  // pinta. El recorrido de las 26.000 era una sola tarea de 2-4 s con CPU 4x que retrasaba también el pintado de las
+  // tarjetas de la vista pedida; ahora va a trozos (renderFacetsLater) y su resultado se guarda para el mismo estado, así
+  // que buscar dentro de un filtro o «Ver todas» solo repintan.
+  const facetSources = () => ({pagesField: form.querySelector('select[data-filter="paginas"]'), priceField: form.querySelector('[data-filter="precio_min"]'), dateField: form.querySelector('[data-filter="desde"]')});
+  function facetTally(v) {
+    const totalsBy = new Map(FACETS.map(k => [k, new Set()])), countsBy = new Map(FACETS.map(k => [k, new Map()]));
+
+    const perFormat = !v.precio_formato && Boolean(v.descuento || v.precio_min || v.precio_max), others = FACETS.filter(k => k !== 'formato');
+    const bump = (k, x) => { const counts = countsBy.get(k); counts.set(x, (counts.get(x) || 0) + 1); };
+    const {pagesField, priceField, dateField} = facetSources(), pageV = v.paginas ? {...v, paginas: ''} : v, pageCounts = new Map();
+    let anyRange = false;
+    const priceV = v.precio_min || v.precio_max ? {...v, precio_min: '', precio_max: ''} : v, dateV = v.desde || v.hasta ? {...v, desde: '', hasta: ''} : v, priceFmts = priceFormats(v);
+    let lowPrice = Infinity, highPrice = -Infinity, lowDate = '', highDate = '';
+    const add = card => {
+      if (pagesField && rangeOf(card)) anyRange = true;
+      // Sin filtro de precio o de fecha, sus límites salen de los libros de la vista (23/12, fila 024): con «||» entraban
+      // también los próximos y «Publicado desde» dejaba elegir hasta 2027 con 0 libros.
+      let base; const inBase = () => (base === undefined ? (base = baseMatch(card, v)) : base);
+      for (const k of FACETS) for (const x of facetValues(card, k)) totalsBy.get(k).add(x);
+      // Las de Amazon cuentan juntas: «falla» la ruta entera ('') y cada opción se cuenta con las demás de su ruta.
+      const failingPlain = others.filter(k => !ROUTE_FACETS.includes(k) && !facetMatch(card, v, k)), routeFine = routesMatch(card, v);
+      const failing = routeFine ? failingPlain : [...failingPlain, ''];
+      if (pagesField && !failing.length && facetMatch(card, v, 'formato') && baseMatch(card, pageV)) { const r = rangeOf(card); if (r) pageCounts.set(r, (pageCounts.get(r) || 0) + 1); }
+      if (!failing.length && FACETS.includes('formato')) for (const x of facetValues(card, 'formato')) if (baseMatch(card, perFormat ? {...v, formato: [x]} : v)) bump('formato', x);
+      if (priceField && !failing.length && facetMatch(card, v, 'formato') && (priceV === v ? inBase() : baseMatch(card, priceV))) for (const [f, c] of formatPrices(card)) if (!priceFmts.length || priceFmts.includes(f)) { if (c < lowPrice) lowPrice = c; if (c > highPrice) highPrice = c; }
+      if (dateField && !failing.length && facetMatch(card, v, 'formato') && (dateV === v ? inBase() : baseMatch(card, dateV))) { const b = boundsOf(card); if (b.lower && (!lowDate || b.lower < lowDate)) lowDate = b.lower; if (b.upper && b.upper > highDate) highDate = b.upper; }
+      if (failingPlain.length > 1 || !facetMatch(card, v, 'formato') || !inBase()) return;
+      if (!failingPlain.length) for (const k of ROUTE_FACETS) for (const x of routeValues(card, v, k)) bump(k, x);
+      if (!routeFine) return;
+      for (const k of failingPlain.length ? failingPlain : others.filter(k => !ROUTE_FACETS.includes(k))) for (const x of facetValues(card, k)) bump(k, x);
+    };
+    return {add, done: () => ({totalsBy, countsBy, pageCounts, anyRange, lowPrice, highPrice, lowDate, highDate})};
+  }
+  // La clave es todo lo que cambia los recuentos: el estado, las tarjetas, el mercado y el día (novedades, próximos).
+  let facetCache = null;
+  const facetKey = v => JSON.stringify(v) + '|' + cardsEpoch + '|' + marketEpoch + '|' + today();
+  const tallyAll = (v, key = facetKey(v)) => { if (facetCache?.key !== key) { const t = facetTally(v); for (const card of cards) t.add(card); facetCache = {key, counts: t.done()}; } return facetCache.counts; };
+  // Ceder el hilo entre trozos: scheduler.yield donde existe (vuelve antes que otras tareas), si no setTimeout.
+  const yieldTask = () => globalThis.scheduler?.yield ? globalThis.scheduler.yield() : new Promise(resolve => setTimeout(resolve, 0));
+  const SLICE_MS = 35;
+  // Recorre `list` a trozos de SLICE_MS; `stale()` cierto entre trozos lo abandona (devuelve false).
+  const inSlices = async (list, fn, stale = () => false) => {
+    for (let i = 0; i < list.length;) {
+      const stop = performance.now() + SLICE_MS;
+      do fn(list[i], i); while (++i < list.length && performance.now() < stop);
+      if (i < list.length) { await yieldTask(); if (stale()) return false; }
+    }
+    return true;
+  };
+  // Al filtrar habiendo bajado por la lista, la página se quedaba al final: con 5 libros en vez de 500 el documento encoge y
+  // el navegador recorta el desplazamiento (David, 24/12). Si la cabecera de los resultados ha quedado por encima, se sube a ella.
+  const showResultsTop = () => { const head = root.querySelector('.catalogue-results-head'); if (head && head.getBoundingClientRect().top < 0) head.scrollIntoView({block: 'start', behavior: 'instant'}); };
+  // La casilla o el campo que se está usando no se mueve bajo el dedo aunque encima aparezcan o desaparezcan opciones: se mide respecto a
+  // cada zona con desplazamiento que la contiene (su lista y el panel) y se corrige ahí.
+  const holdInPlace = paint => {
+    const label = form.contains(document.activeElement) ? document.activeElement.closest('.catalogue-check, .catalogue-panel-fields') : null, areas = [];
+    for (let el = label?.parentElement; el && el !== root; el = el.parentElement) if (/auto|scroll/.test(getComputedStyle(el).overflowY)) areas.push(el);
+    const gap = area => label.getBoundingClientRect().top - area.getBoundingClientRect().top, before = areas.map(gap);
+    // Listas abiertas por encima de lo que se usa: si al acortarse no queda desplazamiento que lo compense (tableta, panel
+    // casi entero a la vista), conservan su alto hasta el siguiente cambio.
+    const lists = label ? [...form.querySelectorAll('details[open] > .catalogue-facet__options')].filter(l => !l.contains(label) && l.compareDocumentPosition(label) & Node.DOCUMENT_POSITION_FOLLOWING).map(l => [l, l.offsetHeight]) : [];
+    for (const l of form.querySelectorAll('.catalogue-facet__options')) l.style.minHeight = '';
+    paint();
+    if (!label || label.hidden) return;
+    const settle = () => areas.reduce((worst, area, i) => { const move = gap(area) - before[i]; if (Math.abs(move) > 1) area.scrollTop += move; return Math.max(worst, before[i] - gap(area)); }, 0);
+    if (settle() > 1) { for (const [l, height] of lists) l.style.minHeight = height + 'px'; settle(); }
+  };
+  let shownState = null, filterMoved = false;
+  async function renderFacetsLater(v, job) {
+    if (!form) return true;
+    const key = facetKey(v);
+    if (facetCache?.key !== key) {
+      const t = facetTally(v);
+      if (!await inSlices(cards, t.add, () => job !== facetJob) || job !== facetJob) return false;
+      facetCache = {key, counts: t.done()};
+    }
+    holdInPlace(() => renderFacets(v, facetCache.counts));
+    if (filterMoved) { filterMoved = false; showResultsTop(); }
+    return true;
+  }
+  function renderFacets(v, counts = null) {
+    if (!form) return;
+    counts = counts || tallyAll(v);
+    const typed = pick(v.grupo).length > 0, viewMode = formatRoutes[''] ? formatMode(v) : '';
+    const {totalsBy, countsBy, pageCounts, anyRange, lowPrice, highPrice, lowDate, highDate} = counts, {pagesField, priceField, dateField} = facetSources();
+    // Extensiones sin libros con el resto de filtros: no se ofrecen (la elegida se conserva). Sin páginas declaradas no se desactiva ninguna.
+    if (pagesField) for (const o of pagesField.options) if (o.value) { const off = anyRange && !pageCounts.get(o.value) && !o.selected; if (o.disabled !== off) o.disabled = off; }
+    // Precio y fechas: solo valores con algún libro en los resultados (sin ese filtro); sin datos, sin límite.
+    if (priceField) {
+      const lo = lowPrice < Infinity ? Math.floor(lowPrice / 100) : 0, hi = highPrice > -Infinity ? Math.ceil(highPrice / 100) : 100000;
+      for (const [f, min, max] of [[priceField, lo, hi], [form.querySelector('[data-filter="precio_max"]'), lo, hi]]) if (f) { if (f.min !== String(min)) f.min = min; if (f.max !== String(max)) f.max = max; }
+    }
+    dateLimits = {low: lowDate, high: highDate}; if (dateField) syncDates();
+    for (const k of FACETS) {
+
+      const group = form.querySelector('[data-facet-group="' + k + '"]');
+      if (!group) continue;
+      const own = boxesOf(k);
+
+      let finder = group.querySelector('[data-facet-search]');
+      if (!finder && own.length > FACET_SEARCH_FROM) {
+        finder = document.createElement('input'); finder.type = 'search'; finder.className = 'catalogue-facet__search'; finder.dataset.facetSearch = '';
+        const name = group.querySelector('summary').firstChild.textContent.trim();
+        finder.placeholder = 'Buscar en ' + name.toLocaleLowerCase('es') + '…'; finder.setAttribute('aria-label', 'Buscar opciones de ' + name.toLocaleLowerCase('es'));
+        finder.addEventListener('input', () => renderFacets(values()));
+        finder.addEventListener('keydown', e => { if (e.key === 'Enter') e.preventDefault(); });
+        group.querySelector('.catalogue-facet__options').before(finder);
+      }
+      // Sin nada elegido por encima, cada subgénero dice de qué género es y también se encuentra buscando ese género.
+      const loose = (k === 'gen' || k === 'sub') && !ROUTE_KEYS.some(x => x !== k && !(k === 'gen' && x === 'sub') && pick(v[x]).length);
+      if (group.hasAttribute('data-facet-context') !== loose) group.toggleAttribute('data-facet-context', loose);
+      const textIn = label => loose ? label.textContent + ' ' + (label.querySelector('[data-context]')?.dataset.context || '') : label.textContent;
+      const query = finder ? normalize(finder.value) : '', queryFlat = finder ? compact(finder.value) : '';
+      const totals = totalsBy.get(k), counts = countsBy.get(k);
+      for (const box of own) {
+        const total = totals.has(box.value);
+        const count = counts.get(box.value) || 0, label = labelOf(box);
+
+        // Las opciones sin libros desaparecen en vez de quedarse en gris (David, 22/12): menos scroll.
+        const hide = (!total || (!count && k !== 'grupo') || (viewMode && k === 'formato' && box.value !== viewMode) || (!count && box.value.startsWith('sin-')) || (typed && k !== 'grupo' && !count) || (query && !normalize(textIn(label)).includes(query) && !(queryFlat && compact(textIn(label)).includes(queryFlat)))) && !box.checked;
+        if (label.hidden !== hide) label.hidden = hide;
+        const badge = label.querySelector('[data-facet-count]'), text = '(' + fmt(count) + ')';
+        if (badge.textContent !== text) badge.textContent = text;
+        const off = !count && !box.checked;
+        if (box.disabled !== off) box.disabled = off;
+        label.classList.toggle('is-empty', off);
+        if (label.dataset.count !== String(count)) label.dataset.count = count;
+      }
+      const chosen = own.filter(b => b.checked).length;
+
+      const list = group.querySelector('.catalogue-facet__options'), labels = own.map(labelOf).filter(label => label.parentElement === list);
+      // Orden estable: el de la primera pintura. Reordenar por el recuento vivo o subir la marcada hacía saltar las casillas bajo el cursor.
+      labels.forEach((label, i) => { if (label.dataset.order == null) label.dataset.order = i; if (label.dataset.base == null) label.dataset.base = label.dataset.count || 0; });
+      // Las vacías sí bajan al final (y quedan desactivadas): la marcada ya no sube, así que no se mueve bajo el cursor.
+      const empty = label => label.classList.contains('is-empty') && !label.querySelector('input').checked ? 1 : 0;
+      // Géneros por tipo de libro (David, 21/12): subtítulo por tipo y sus géneros debajo. Las vacías bajan al final de su tipo.
+      const heads = [...list.querySelectorAll(':scope > [data-section-head]')], sectionOf = new Map(heads.map((h, i) => [h.dataset.sectionHead, i]));
+      const section = label => sectionOf.has(label.dataset.section) ? sectionOf.get(label.dataset.section) : heads.length;
+      // La clave de orden de cada casilla se calcula una vez: el comparador leía dataset y buscaba su input en cada
+      // comparación (~30.000 con los 1.500 subgéneros). Mismo orden: sección, vacías al final, base, orden inicial.
+      const fixed = FIXED_ORDER.includes(k), sortKey = new Map(labels.map(label => [label, [section(label), empty(label), fixed ? 0 : Number(label.dataset.base), Number(label.dataset.order)]]));
+      const ordered = [...labels].sort((a, b) => { const x = sortKey.get(a), y = sortKey.get(b); return x[0] - y[0] || x[1] - y[1] || y[2] - x[2] || x[3] - y[3]; });
+      // Con un tipo marcado la lista ya es solo de sus géneros: los subtítulos sobran salvo que haya más de un tipo a la vista.
+      const live = new Set(ordered.filter(label => !label.hidden).map(label => label.dataset.section));
+      const sequence = heads.length ? ordered.flatMap((label, i) => label.dataset.section !== ordered[i - 1]?.dataset.section && heads[section(label)] ? [heads[section(label)], label] : [label]) : ordered;
+      for (const h of heads) { const off = !live.has(h.dataset.sectionHead) || live.size < 2 || (k === 'tipo' && pick(v.grande).length === 1); if (h.hidden !== off) h.hidden = off; }
+      if (sequence.some((node, i) => list.children[i] !== node)) {
+        // Mover un nodo en el DOM le quita el foco: con el teclado, marcar una casilla (que sube a «elegidas») dejaba el foco en <body>.
+        const focused = list.contains(document.activeElement) ? document.activeElement : null;
+        list.prepend(...sequence);
+        if (focused && document.activeElement !== focused) focused.focus({preventScroll: true});
+      }
+      // Las listas de categorías no se pliegan: van enteras con desplazamiento propio (David, 22 y 24/12), sin «Ver todas».
+      const shown = ordered.filter(label => !label.hidden), limit = k === 'grupo' || ROUTE_KEYS.includes(k) ? Infinity : heads.length ? (live.size < 2 ? 6 : 3 * live.size) : k === 'genero' ? 6 : 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
+      let more = group.querySelector('[data-facet-more]');
+      if (shown.length > limit && !more) {
+        more = document.createElement('button'); more.type = 'button'; more.className = 'catalogue-facet__more'; more.dataset.facetMore = '';
+        more.addEventListener('click', () => { group.dataset.expanded = group.dataset.expanded === 'true' ? 'false' : 'true'; renderFacets(values()); });
+        list.after(more);
+      }
+      if (more) {
+
+        const keep = limit;
+        const collapsible = shown.length > keep;
+        more.hidden = !collapsible;
+        // Con subtítulos se pliega por tipo: los 3 primeros géneros de cada uno, no los 6 primeros del primer tipo.
+        const rank = new Map();
+        shown.forEach(label => { const s = heads.length ? label.dataset.section : ''; const i = rank.get(s) || 0; rank.set(s, i + 1); label.classList.toggle('is-collapsed', collapsible && !expanded && i >= (heads.length && live.size > 1 ? 3 : keep) && !label.querySelector('input').checked); });
+        more.textContent = expanded ? 'Ver menos' : 'Ver todas (' + shown.length + ')';
+        more.setAttribute('aria-expanded', String(expanded));
+      }
+      // Los grupos «fuera de escena» (el antiguo tipo/género y el de los grupos grandes) siguen filtrando, pero no se ven.
+      // El que ya se ha visto y se queda sin libros sigue en su sitio con «sin libros»: al esconderlo, lo de debajo (las
+      // fechas que se estaban cambiando) subía de golpe en el móvil (David, 24/12).
+      const barren = !query && own.every(b => labelOf(b).hidden), offstage = group.hasAttribute('data-facet-offstage');
+      if (!barren && !offstage) group.dataset.seen = '';
+      group.hidden = offstage || (barren && !('seen' in group.dataset));
+      group.classList.toggle('is-empty', barren);
+      group.querySelector('[data-facet-selected]').textContent = chosen ? '(' + chosen + (chosen === 1 ? ' elegida)' : ' elegidas)') : barren ? '(sin libros)' : '';
+      // Marcar un tipo abre «Género» con solo los suyos; marcar un género abre «Subgénero» (David, 22/12).
+      // Un grupo grande de arriba abre también «Género» y «Subgénero» (como en el maquetado).
+      // Se abre una vez, al elegirla: si el lector lo cierra, no se le vuelve a abrir con cada filtro. Y al quitar la
+      // categoría se cierra lo que se abrió solo: quedaban «Género» y «Subgénero» desplegados enteros (David, 24/12).
+      const parent = pick(v.tipo).length || pick(v.grande).length;
+      const wanted = Boolean(chosen || (k === 'gen' && parent) || (k === 'sub' && (pick(v.gen).length || parent)));
+      if (wanted && !('wanted' in group.dataset)) {
+        group.dataset.wanted = group.open ? '' : 'auto'; group.open = true;
+      } else if (!wanted && 'wanted' in group.dataset) {
+        if (group.dataset.wanted === 'auto' && !group.contains(document.activeElement)) group.open = false;
+        delete group.dataset.wanted;
+      }
+    }
+    // La fila de arriba no deja marcar un grupo sin libros con lo demás elegido.
+    for (const s of showOnly) { const bs = groupBoxes(s); if (!bs.length) continue; const off = bs.every(b => b.disabled && !b.checked); if (ready && s.disabled !== off) s.disabled = off; s.closest('label')?.classList.toggle('is-empty', off); }
+    renderCascade();
+    fitGrandRow();
+  }
+  let facetJob = 0, restoredHash = null, lastPath = location.pathname;
+  function apply(save = true) {
+    const v = values();
+    syncShowOnly();
+    const nullable = (x, y, desc = false) => x == null ? (y == null ? 0 : 1) : y == null ? -1 : desc ? y - x : x - y;
+    const authorDate = card => { const m = memoFor(card), now = today(), key = (v.estado === 'proximos' ? 'p' : 'r') + now; if (m.adKey !== key) { const d = cardDates(card), pick = v.estado === 'proximos' ? d.find(x => x > now) : d.filter(x => x <= now).pop(); m.adKey = key; m.ad = pick ? Date.parse(pick) : null; } return m.ad; };
+    const dateOf = card => { if (card.dataset.dates !== undefined) return authorDate(card); const m = memoFor(card); if (m.date === undefined) m.date = card.dataset.published || card.dataset.publishedMonth || card.dataset.year ? Date.parse(card.dataset.published || (card.dataset.publishedMonth ? card.dataset.publishedMonth + '-01' : card.dataset.year + '-01-01')) : null; return m.date; };
+    const rating = card => ratingFor(card.dataset.bookId)?.puntuacion ?? null;
+    const compare = (a, b) => {
+
+
+      if (v.orden === 'editorial' && v.estado === 'novedades') return freshDate(b).localeCompare(freshDate(a)) || nullable(dateOf(a), dateOf(b), true);
+      if (v.orden === 'editorial' && v.valoracion) return nullable(rating(a), rating(b)) || nullable(dateOf(a), dateOf(b), true);
+      if (v.orden === 'editorial' && v.estado === 'proximos') return nullable(dateOf(a), dateOf(b));
+      switch (v.orden) {
+        case 'editorial': case 'fecha_desc': case 'fecha_asc': return nullable(dateOf(a), dateOf(b), v.orden !== 'fecha_asc');
+        case 'paginas_asc': case 'paginas_desc': return nullable(Number(a.dataset.pages) || null, Number(b.dataset.pages) || null, v.orden === 'paginas_desc');
+        case 'precio_tapa-dura': case 'precio_tapa-blanda': case 'precio_ebook': case 'precio_audiolibro': { const format = [v.orden.slice(7)]; return nullable(priceOf(a, format), priceOf(b, format)); }
+
+        case 'ventas': return nullable(rankFor(a.dataset.bookId), rankFor(b.dataset.bookId)) || nullable(dateOf(a), dateOf(b), true);
+        case 'nombre': return (a.dataset.sortName || a.dataset.title || '').localeCompare(b.dataset.sortName || b.dataset.title || '', 'es', {sensitivity: 'base'});
+        case 'libros_desc': return nullable(Number(a.dataset.books) || null, Number(b.dataset.books) || null, true) || nullable(dateOf(a), dateOf(b), true);
+        case 'destacados': return (Number(b.dataset.score) || 0) - (Number(a.dataset.score) || 0) || nullable(dateOf(a), dateOf(b), true);
+        case 'nacimiento_asc': case 'nacimiento_desc': return nullable(Number(a.dataset.born) || null, Number(b.dataset.born) || null, v.orden === 'nacimiento_desc');
+        case 'valoracion_desc': return byRating(a.dataset.bookId, b.dataset.bookId) || nullable(dateOf(a), dateOf(b), true);
+        default: return 0;
+      }
+    };
+
+    if (fuzzyQuery !== v.q) fuzzyQuery = null;
+    let hits = cards.filter(card => matches(card, v));
+    const fuzzyWorth = v.q && fuzzyQuery !== v.q && queryOf(v).some(([term]) => term.length >= 4);
+    if (fuzzyWorth && !hits.length) { fuzzyQuery = v.q; hits = cards.filter(card => matches(card, v)); if (!hits.length) fuzzyQuery = null; }
+    else if (fuzzyWorth && queryOf(v).some(([term]) => /\p{L}/u.test(term)) && !hits.some(card => relevance(card, queryOf(v)) > 0)) {
+      // Lo exacto solo casa pegando palabras («alanna» dentro de «…al Anna…»): si las erratas traen una palabra parecida de verdad, mandan ellas.
+      fuzzyQuery = v.q; const near = cards.filter(card => matches(card, v));
+      if (near.some(card => relevance(card, queryOf(v), [], true) > 0)) hits = near; else fuzzyQuery = null;
+    }
+    // Orden por precio de un formato: solo los libros con precio real en ese formato (no «Prueba gratis» ni sin precio).
+    if (catalogueRules.priceSortFormat(v)) hits = hits.filter(card => catalogueRules.pricedForSort(card.dataset, v));
+    // Con texto buscado y el orden por defecto, primero lo más pertinente; el orden elegido a mano se respeta.
+    const terms = v.q ? queryOf(v) : [], byRelevance = terms.length && (!v.orden || v.orden === sortField?.options[0]?.value);
+    const rawWords = byRelevance ? v.q.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).filter(Boolean) : [];
+    const score = byRelevance ? new Map(hits.map(card => [card, relevance(card, terms, rawWords, fuzzyQuery === v.q)])) : null;
+    const grid = root.querySelector('.catalogue-grid'), found = hits.sort((a, b) => (score ? score.get(b) - score.get(a) : 0) || compare(a, b) || ((a.dataset.noCover !== undefined) - (b.dataset.noCover !== undefined)) || a.order - b.order), visible = found.length;
+
+    const job = ++facetJob;
+    root.dataset.facetsPending = 'true';
+    requestAnimationFrame(() => setTimeout(() => { if (job === facetJob) renderFacetsLater(values(), job).then(done => { if (done && job === facetJob) delete root.dataset.facetsPending; }, () => { if (job === facetJob) delete root.dataset.facetsPending; }); }, 0));
+    const pages = Math.max(1, Math.ceil(visible / pageSize));
+
+    const held = !save && readingOffers.pending;
+    if (!held) currentPage = Math.min(currentPage, pages);
+    const shownPage = Math.min(currentPage, pages);
+    const page = found.slice((shownPage - 1) * pageSize, shownPage * pageSize);
+
+    const fills = page.map(materialize).filter(Boolean);
+    if (grid) {
+      const els = page.map(elementOf);
+      if (grid.children.length !== els.length || els.some((el, i) => grid.children[i] !== el)) {
+        const added = els.filter(el => el.parentNode !== grid);
+        grid.replaceChildren(...els);
+        for (const el of added) { pruneOffers(el); renderNovelty(el); }
+      }
+      for (const el of els) if (el.hidden) el.hidden = false;
+    }
+    // Con tarjetas sin HTML, la paginación espera a que se pinten.
+    const paint = ++paintJob;
+    // `data-catalogue-painting` marca ese hueco (la QA espera a que desaparezca).
+    const mode = form && formatRoutes[''] ? formatMode(v) : '';
+    const highlight = () => { if (grid) { const els = page.map(elementOf); markHits(els, terms, fuzzyQuery === v.q); if (formatRoutes['']) modeCards(els, mode); if (form) routeTags(page, v); } };
+    if (fills.length) { root.dataset.cataloguePainting = 'true'; paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) { highlight(); renderPagination(pages); delete root.dataset.cataloguePainting; } }); } else { highlight(); paintDone = Promise.resolve(); renderPagination(pages); delete root.dataset.cataloguePainting; }
+    if (form) {
+      const refineCount = root.querySelector('[data-catalogue-refine-count]');
+      const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos' || !!root.querySelector('[data-catalogue-views]');
+
+      for (const a of root.querySelectorAll('[data-catalogue-view]')) {
+        const shown = effectiveView(v), view = viewTarget(a, shown), current = !isToggle(a) && view === shown;
+        markView(a, shown);
+        // Con la ruta delante (como la paginación): un href «#q=…» apunta a un ancla inexistente (Pa11y G1 NoSuchID, 24/12).
+        const target = {...v, estado: view === 'publicados' && !v.q ? '' : view, orden: view === 'novedades' && !current ? 'editorial' : v.orden}, hash = hashOf(target), href = hash.size ? (formatRoutes[''] ? routeOf(target) : BASE) + '#' + hash : '#';
+        if (a.getAttribute('href') !== href) a.setAttribute('href', href);
+      }
+      const daily = root.querySelector('[data-catalogue-daily]'); if (daily) daily.hidden = effectiveView(v) !== 'novedades';
+      syncMode(v);
+      if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && fieldValue(f) && !f.disabled).length + boxes.filter(b => b.checked && !(mode && b.dataset.facet === 'formato' && b.value === mode)).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
+      root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (visible && fuzzyQuery && fuzzyQuery === v.q ? ' parecidos (sin coincidencia exacta)' : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
+      const applyButton = root.querySelector('[data-catalogue-apply]'); if (applyButton) applyButton.textContent = 'Ver ' + noun(visible);
+      renderActive(v); renderRelax(v, visible);
+      const state = JSON.stringify(v); if (save && ready && shownState !== null && shownState !== state) { filterMoved = true; showResultsTop(); } shownState = state;
+      if (save) { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeOf(v) + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; }
+      else if (!held && location.hash === restoredHash) {
+
+
+        const page = currentPage > 1 ? String(currentPage) : null, path = formatRoutes[''] ? routeOf(v) : location.pathname;
+        // Al cambiar de ruta el hash se rehace con el estado: el filtro que pasa a la ruta (#formato=ebook → /kindle/) no se repite y el que daba la ruta anterior (/kindle/) no se pierde.
+        const hash = path !== location.pathname ? hashOf(v) : new URLSearchParams(location.hash.slice(1));
+        if ((hash.get('pagina') !== page && (hash.has('pagina') || page)) || path !== location.pathname) { if (page) hash.set('pagina', page); else hash.delete('pagina'); history.replaceState(history.state, '', path + location.search + (hash.size ? '#' + hash : '')); restoredHash = location.hash; lastPath = location.pathname; }
+      }
+    }
+  }
+
+  const textOf = el => el.textContent.replace(/\s+/g, ' ').trim();
+  const dateText = iso => { const [y, m, d] = iso.split('-'); return d + '/' + m + '/' + y; };
+  function activeFilters(v) {
+    const out = [];
+    for (const f of fields) {
+      const k = f.dataset.filter, value = fieldValue(f);
+      if (!value || f.disabled || k === 'orden') continue;
+
+      if (k === 'precio_formato' && !v.precio_min && !v.precio_max) continue;
+      const name = textOf(f.closest('label')?.firstChild || f);
+      let text;
+      if (k === 'descuento') text = 'Solo con descuento';
+      else if (k === 'q') text = '«' + value + '»';
+      else if (k === 'precio_min') text = 'Desde ' + value.replace('.', ',') + ' €';
+      else if (k === 'precio_max') text = 'Hasta ' + value.replace('.', ',') + ' €';
+      else if (k === 'precio_formato') { const t = textOf(f.selectedOptions[0]); text = 'Precio en ' + (t === 'Kindle' ? t : t.toLocaleLowerCase('es')); }
+      else if (k === 'estado') text = value === 'todos' ? 'Publicados y próximos' : textOf(f.selectedOptions[0]);
+      else if (f.type === 'date') text = name + ' ' + dateText(value);
+      else if (f.tagName === 'SELECT') text = textOf(f.selectedOptions[0]);
+      else text = name + ': ' + value;
+
+      out.push({text, clear: () => { setField(f, ''); }, without: s => ({...s, [k]: ''})});
+    }
+
+    // En la vista Kindle o Audiolibros su formato no es un filtro que quitar: se sale con el botón de arriba.
+    const mode = formatRoutes[''] ? formatMode(v) : '';
+    for (const box of boxes) if (box.checked && !(mode && box.dataset.facet === 'formato' && box.value === mode)) { const k = box.dataset.facet; out.push({facet: k, text: textOf(box.nextElementSibling), clear: () => { box.checked = false; }, without: s => ({...s, [k]: (s[k] || []).filter(x => x !== box.value)})}); }
+    return out;
+  }
+
+
+
+  let relaxToken = 0;
+  function renderRelax(v, visible) {
+    const empty = root.querySelector('[data-catalogue-empty]');
+    if (!empty) return;
+    let holder = empty.querySelector('.catalogue-relax');
+    if (!holder) { holder = document.createElement('div'); holder.className = 'catalogue-relax'; const title = empty.querySelector('h2'); if (title) title.after(holder); else empty.prepend(holder); }
+
+    if (holder.contains(document.activeElement)) { const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]'); if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); } }
+    holder.replaceChildren();
+    const token = ++relaxToken;
+    holder.hidden = true;
+    const active = visible ? [] : activeFilters(v);
+    if (!active.length) return;
+    const counts = active.map(() => 0), states = active.map(item => item.without(v));
+
+    let at = 0; const batch = Math.max(1, Math.floor(200 / states.length));
+    const step = () => {
+      if (token !== relaxToken) return;
+      const until = performance.now() + 10;
+      while (at < cards.length && performance.now() < until) {
+        const end = Math.min(cards.length, at + batch);
+        for (; at < end; at++) for (let i = 0; i < states.length; i++) if (matches(cards[at], states[i])) counts[i]++;
+      }
+      if (at < cards.length) setTimeout(step, 0);
+      else fillRelax(holder, active.map((item, i) => ({item, n: counts[i]})));
+    };
+    setTimeout(step, 0);
+  }
+  function fillRelax(holder, all) {
+    const options = all.filter(o => o.n > 0).sort((a, b) => b.n - a.n).slice(0, 3);
+    holder.hidden = false;
+    const lead = document.createElement('p');
+    lead.textContent = options.length ? 'Amplía tu búsqueda quitando un filtro:' : 'Quitar un solo filtro no es suficiente. Prueba a combinar menos filtros.';
+    holder.append(lead);
+
+    const count = root.querySelector('[data-catalogue-count]');
+    if (count) { const said = document.createElement('span'); said.className = 'sr-only'; said.textContent = options.length ? '. ' + (options.length === 1 ? 'Hay una opción' : 'Hay ' + options.length + ' opciones') + ' para ampliar la búsqueda' : '. Quitar un solo filtro no es suficiente'; count.append(said); }
+    if (!options.length) return;
+    const list = document.createElement('ul'); list.className = 'catalogue-relax__list';
+    for (const {item, n} of options) {
+      const li = document.createElement('li'), button = document.createElement('button');
+      button.type = 'button'; button.className = 'catalogue-chip';
+      button.textContent = 'Quitar ' + (item.text.startsWith('«') ? item.text : '«' + item.text + '»') + ' · ' + noun(n);
+      button.addEventListener('click', () => {
+        item.clear(); currentPage = 1; apply();
+        const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
+        if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'nearest'}); }
+      });
+      li.append(button); list.append(li);
+    }
+    holder.append(list);
+  }
+  function renderActive(v) {
+    const holder = root.querySelector('[data-catalogue-active]'), link = root.querySelector('[data-catalogue-clear]');
+    if (!holder) return;
+    // Las categorías de Amazon ya salen como camino en la cascada de arriba: aquí repetían chip (Cómic y manga dos veces).
+    const active = activeFilters(v).filter(item => !ROUTE_KEYS.includes(item.facet));
+    // Quitar el último chip con el teclado destruía el botón enfocado y el foco caía al <body>: se devuelve al primer chip que quede o al recuento.
+    const hadFocus = holder.contains(document.activeElement);
+    const restoreFocus = () => { if (!hadFocus) return; const next = holder.querySelector('.catalogue-chip') || root.querySelector('.catalogue-results-head h2, [data-catalogue-count]'); if (next) { next.tabIndex = next.matches('button') ? next.tabIndex : -1; next.focus({preventScroll: true}); } };
+    holder.replaceChildren(); holder.hidden = !active.length; if (link) link.hidden = !active.length;
+    if (!active.length) { restoreFocus(); return; }
+    const list = document.createElement('ul'); list.className = 'catalogue-active__list'; list.setAttribute('aria-label', 'Filtros aplicados');
+    for (const item of active) {
+      const li = document.createElement('li'), chip = document.createElement('button');
+      chip.type = 'button'; chip.className = 'catalogue-chip'; chip.setAttribute('aria-label', 'Quitar el filtro ' + item.text);
+      const label = document.createElement('span'); label.textContent = item.text;
+      const x = document.createElement('span'); x.setAttribute('aria-hidden', 'true'); x.className = 'catalogue-chip__x'; x.textContent = '×';
+      chip.append(label, x);
+      chip.addEventListener('click', () => { item.clear(); currentPage = 1; apply(); (root.querySelector('.catalogue-chip') || root.querySelector('.catalogue-results-head h2, [data-catalogue-count]')).focus({preventScroll: true}); });
+      li.append(chip); list.append(li);
+    }
+    const all = document.createElement('button'); all.type = 'button'; all.className = 'catalogue-clear-link'; all.textContent = 'Eliminar todos';
+    all.addEventListener('click', clearAll);
+    holder.append(list, all); restoreFocus();
+  }
+  // Eliminar todos quita también el formato: desde Kindle o Audiolibros se vuelve al catálogo entero (casilla = botón).
+  function clearAll() {
+    for (const f of fields) setField(f, f.dataset.filter === 'orden' ? f.value : '');
+    for (const box of boxes) box.checked = false;
+    currentPage = 1; pushNext = Boolean(formatRoutes['']) && location.pathname !== routeFor(''); apply(); pushNext = false;
+    const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
+    if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); }
+  }
+  const pageFromHash = raw => /^\d+$/.test(raw || '') ? Math.max(1, Math.min(100000, Number(raw))) : 1;
+  function restore() {
+    restoredHash = location.hash;
+    const params = new URLSearchParams(location.hash.slice(1));
+    currentPage = pageFromHash(params.get('pagina'));
+    for (const f of fields) { if (f.type === 'date' && f === document.activeElement) continue; const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); setField(f, f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v); }
+    for (const box of boxes) box.checked = params.getAll(box.dataset.facet).includes(box.value);
+    // La ruta de la vista (/recomendaciones/kindle/) es su formato: la URL no lo repite en el hash.
+    const pathKey = formatRoutes[''] ? modeOfPath(location.pathname) : '', [pathFacet, pathValue] = pathKey.includes(':') ? pathKey.split(':') : ['formato', pathKey];
+    if (pathKey && !params.getAll(pathFacet).length) for (const box of boxes) if (box.dataset.facet === pathFacet && box.value === pathValue) box.checked = true;
+    lastPath = location.pathname;
+
+    const rawLegacy = params.get('novedad') || '', legacy = /^[0-9]+$/.test(rawLegacy) ? Math.min(Number(rawLegacy), 36500) : 0, since = form?.querySelector('[data-filter="desde"]');
+
+    if (legacy > 0 && since && !since.value) { const [y, m, d] = madridDate.format(new Date()).split('-').map(Number); since.value = new Date(Date.UTC(y, m - 1, d - legacy)).toISOString().slice(0, 10); }
+    apply(false);
+  }
+  // Paginador de la página 1 antes de hidratar (ver su llamada): mismas clases que el estático, páginas de la vista
+  // que se ve (recuento pregenerado / tamaño de página) y enlaces #pagina=N en la ruta actual.
+  function renderPrePager() {
+    const grid = root.querySelector('.catalogue-grid'), total = Number((root.querySelector('[data-catalogue-count]')?.textContent || '').replace(/\D/g, ''));
+    const pages = Math.ceil(total / pageSize);
+    if (!grid || !(pages > 1) || root.querySelector('[data-catalogue-pagination]') || Number(staticNav?.dataset.cataloguePageCount) === pages) return null;
+    const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+    const link = (text, page, cls) => { const a = el('a', cls, text); a.href = location.pathname + '#pagina=' + page; return a; };
+    const nav = el('nav', 'catalogue-pagination'); nav.dataset.cataloguePagination = ''; nav.setAttribute('aria-label', 'Páginas del catálogo');
+    const prev = el('span', 'catalogue-pagination__step', '← Anterior'); prev.setAttribute('aria-disabled', 'true');
+    const numbers = el('span', 'catalogue-pagination__pages'), current = el('span', '', '1'); current.setAttribute('aria-current', 'page');
+    numbers.append(current);
+    // Ventana de la página 1 (pager_window en el generador): 1 2 … N.
+    for (const page of pages > 3 ? [2, 0, pages] : pages === 3 ? [2, 3] : [2]) {
+      if (!page) { const gap = el('span', 'catalogue-pagination__gap', '…'); gap.setAttribute('aria-hidden', 'true'); numbers.append(gap); continue; }
+      const a = link(String(page), page); a.setAttribute('aria-label', 'Página ' + page); numbers.append(a);
+    }
+    nav.append(prev, numbers, link('Siguiente →', 2, 'catalogue-pagination__step'), el('span', 'catalogue-pagination__position sr-only', 'Página 1 de ' + pages));
+    // Como el paginador estático (goPage): tras pulsar, el título del listado sube a la vista.
+    nav.addEventListener('click', event => {
+      if (hydrated || !event.target.closest?.('a[href]') || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
+      if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'}); }
+    });
+    if (staticNav) staticNav.hidden = true;
+    grid.after(nav);
+    return nav;
+  }
+
+  function renderPagination(pages) {
+    if (!form) return;
+
+    const at = Math.min(currentPage, pages);
+    let nav = root.querySelector('[data-catalogue-pagination]');
+    if (!nav) {
+      nav = document.createElement('nav'); nav.className = 'catalogue-pagination';
+      nav.dataset.cataloguePagination = ''; nav.setAttribute('aria-label', 'Páginas del catálogo');
+      root.querySelector('.catalogue-grid').after(nav);
+    }
+    nav.replaceChildren(); nav.hidden = pages <= 1;
+    const move = (label, page, disabled) => {
+      const button = document.createElement(disabled ? 'span' : 'a');
+      button.textContent = label;
+      if (/Anterior|Siguiente/.test(label)) button.className = 'catalogue-pagination__step';
+      if (disabled) button.setAttribute('aria-disabled', 'true');
+      else { const v = values(), hash = hashOf(v); if (page > 1) hash.set('pagina', String(page)); button.href = (formatRoutes[''] ? routeOf(v) : BASE) + (hash.size ? '#' + hash : ''); }
+      button.addEventListener('click', event => {
+        if (disabled || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        currentPage = page; pushNext = true; apply(); pushNext = false;
+        const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
+        heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'});
+      });
+      return button;
+    };
+
+    const numbers = document.createElement('span'); numbers.className = 'catalogue-pagination__pages';
+    let last = 0;
+    for (let page = 1; page <= pages; page++) {
+      if (page !== 1 && page !== pages && Math.abs(page - at) > 1) continue;
+      if (page - last > 1) { const gap = document.createElement('span'); gap.className = 'catalogue-pagination__gap'; gap.setAttribute('aria-hidden', 'true'); gap.textContent = '…'; numbers.append(gap); }
+      const number = move(String(page), page, false); number.setAttribute('aria-label', 'Página ' + page);
+      if (page === at) number.setAttribute('aria-current', 'page');
+      numbers.append(number); last = page;
+    }
+    const position = document.createElement('span'); position.className = 'catalogue-pagination__position sr-only'; position.textContent = 'Página ' + at + ' de ' + pages;
+    // Caja «Ir a la página»: con cientos de páginas no se imprimen todos los números.
+    const jump = document.createElement('form'); jump.className = 'catalogue-pagination__jump';
+    const label = document.createElement('label'); label.textContent = 'Ir a la página ';
+    const input = document.createElement('input'); Object.assign(input, {type: 'number', min: 1, max: pages, value: at, required: true});
+    input.inputMode = 'numeric'; label.append(input);
+    const go = document.createElement('button'); go.type = 'submit'; go.textContent = '→'; go.setAttribute('aria-label', 'Ir a la página indicada');
+    jump.append(label, ' de ' + pages + ' ', go);
+    jump.addEventListener('submit', event => {
+      event.preventDefault();
+      const raw = input.value.trim();
+      currentPage = /^\d+$/.test(raw) ? Math.max(1, Math.min(pages, Number(raw))) : currentPage; pushNext = true; apply(); pushNext = false;
+      const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
+      heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'});
+    });
+    nav.append(move('← Anterior', at - 1, at === 1), numbers, move('Siguiente →', at + 1, at === pages), position, jump);
+  }
+  function setupQuiz() {
+    if (!form || !cards.length) return;
+    const quiz = root.querySelector('.catalogue-quiz');
+    if (!quiz) return;
+    const panel = quiz.querySelector('.catalogue-quiz__panel');
+    panel.replaceChildren();
+    let criteria = {}, index = 0, history = [], started = false, done = false;
+    const optionsFrom = name => FACETS.includes(name) ? boxes.filter(b => b.dataset.facet === name && !b.value.startsWith('sin-')).map(b => ({label: b.nextElementSibling.textContent, values: {[name]: b.value}})) : [...(fields.find(f => f.dataset.filter === name)?.options || [])].filter(o => o.value && !o.disabled).map(o => ({label: o.textContent, values: {[name]: o.value}}));
+    const steps = [
+      {key: 'grupo', question: '¿Qué tipo de libro buscas?', options: () => optionsFrom('grupo')},
+      {key: 'novedad', question: '¿Buscas algo recién publicado?', options: () => [
+        {label: 'Sí, de los últimos 30 días', values: {desde: daysAgo(30)}},
+        {label: 'Un próximo lanzamiento', values: {estado: 'proximos'}}]},
+      {key: 'genero', question: '¿Qué género te apetece?', options: () => optionsFrom('genero')},
+      {key: 'edad', question: '¿Para quién buscas el libro?', options: () => optionsFrom('edad')},
+      {key: 'epoca', question: '¿De qué época?', options: () => optionsFrom('epoca')},
+      {key: 'paginas', question: '¿Cuánto te apetece leer?', options: () => optionsFrom('paginas')},
+      {key: 'formato', question: '¿Tienes un formato en mente?', options: () => optionsFrom('formato')},
+
+      {key: 'precio_max', question: () => criteria.formato ? '¿Qué presupuesto prefieres en ' + optionsFrom('formato').find(o => o.values.formato === criteria.formato).label.toLocaleLowerCase('es') + '?' : '¿Qué presupuesto prefieres (en cualquier formato)?', options: () => [10, 20, 30].map(price => ({label: 'Hasta ' + price + ' €', values: {precio_max: String(price)}}))}
+    ];
+
+    const usable = step => {
+      const left = cards.filter(card => matches(card, criteria)).length;
+      return step.options().filter(o => { const n = cards.filter(card => matches(card, {...criteria, ...o.values})).length; return n > 0 && n < left; });
+    };
+    const button = (label, action) => {
+      const element = document.createElement('button'); element.type = 'button'; element.textContent = label;
+      element.addEventListener('click', action); return element;
+    };
+    const reset = () => { criteria = {}; index = 0; history = []; done = false; render(); };
+    const showResults = () => {
+      for (const field of fields) setField(field, criteria[field.dataset.filter] || (field.dataset.filter === 'orden' ? 'editorial' : ''));
+      for (const box of boxes) box.checked = pick(criteria[box.dataset.facet]).includes(box.value);
+      currentPage = 1; apply(); done = true; render();
+      const result = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]'); result.tabIndex = -1; result.focus({preventScroll: true}); result.scrollIntoView({block: 'start'});
+    };
+    function render() {
+      panel.replaceChildren();
+      const count = cards.filter(card => matches(card, criteria)).length;
+
+      if (count <= 3) index = steps.length;
+      while (index < steps.length && !usable(steps[index]).length) index++;
+      const status = document.createElement('p'); status.className = 'catalogue-quiz__progress'; status.setAttribute('role', 'status');
+      const heading = document.createElement('h2'); heading.tabIndex = -1;
+      const choices = document.createElement('div'); choices.className = 'catalogue-quiz__choices';
+      if (done) {
+
+        status.textContent = 'Resultados del test aplicados · ' + noun(cards.filter(card => matches(card, values())).length);
+        heading.textContent = 'Estos son tus ' + NOUN[1];
+        choices.append(button('Restablecer filtros', () => { form.reset(); reset(); }));
+      } else if (index < steps.length) {
+        const question = steps[index].question;
+        heading.textContent = typeof question === 'function' ? question() : question;
+        for (const option of [...usable(steps[index]), {label: 'Me da igual, continuar', values: {}}]) {
+          choices.append(button(option.label, () => {
+            history.push({index, criteria: {...criteria}}); criteria = {...criteria, ...option.values}; index++; render();
+          }));
+        }
+      } else {
+        status.textContent = noun(count) + (count === 1 ? ' encaja con tus respuestas' : ' encajan con tus respuestas');
+        heading.textContent = count ? 'Tu próxima lectura te espera' : 'Los datos han cambiado. Prueba otra selección';
+        if (count) choices.append(button('Ver mis resultados', showResults));
+      }
+      const actions = document.createElement('div'); actions.className = 'catalogue-filter-actions';
+
+      if (!done && index < steps.length) { const now = button('Mostrar ya los resultados (' + noun(count) + ')', showResults); now.className = 'catalogue-quiz__now'; actions.append(now); }
+      if (history.length) actions.append(button('← Volver', () => { const previous = history.pop(); done = false; index = previous.index; criteria = previous.criteria; render(); }));
+      actions.append(button('Empezar de nuevo', reset));
+      status.hidden = !status.textContent;
+      panel.append(status, heading, choices, actions); heading.focus({preventScroll: true});
+    }
+    quiz.addEventListener('toggle', () => { if (quiz.open && !started) { started = true; render(); } });
+  }
+  const enableControls = on => {
+    if (!form) return;
+    form.querySelector('fieldset').disabled = !on; form.querySelector('[type="reset"]').disabled = !on;
+    for (const select of root.querySelectorAll('[data-filter="orden"], [data-filter="estado"]')) select.disabled = !on;
+    // El buscador está fuera del fieldset (form="…"): se habilita y deshabilita aparte.
+    for (const search of fields) if (search.dataset.filter === 'q') search.disabled = !on;
+    for (const s of showOnly) { const bs = groupBoxes(s); s.disabled = !on || Boolean(bs.length && bs.every(b => b.disabled) && !s.checked); }
+    const viewsNav = root.querySelector('[data-catalogue-views]'); if (viewsNav) viewsNav.toggleAttribute('data-ready', on);
+  };
+  let hydrated = !continuation.length, ready = false, payload = null, touched = false;
+
+  const adoptMarket = () => {
+    if (!payload) return;
+    const ids = new Set(cards.map(card => card.dataset.bookId)), known = x => x && typeof x === 'object' && ids.has(x.libro_id);
+    market = { offers: payload.offers.filter(known), ratings: payload.ratings.filter(known), sales_ranks: (Array.isArray(payload.sales_ranks) ? payload.sales_ranks : []).filter(known) };
+  };
+
+  const markReady = () => { if (ready && !readingOffers.pending) paintDone.then(() => { root.dataset.catalogueReady = 'true'; }, () => { root.dataset.catalogueReady = 'true'; }); };
+  const refresh = () => { pruneOffers(); renderNovelty(); renderMarket(); if (ready) apply(false); };
+  readingOffers.onChange(() => { renderMarket(); if (ready) { apply(false); markReady(); } });
+  window.addEventListener('pageshow', refresh); document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); }); setInterval(() => { if (!document.hidden) refresh(); }, 60000);
+  // Con el arranque en trozos (ceder) la carga de la página y el estado de ofertas pueden haber llegado antes que estos
+  // oyentes: se aplican ahora, como cuando todo el arranque iba en una sola tarea.
+  if (document.readyState === 'complete') refresh(); else if (!readingOffers.pending) renderMarket();
+  if (root.dataset.catalogueMarket !== 'off') fetch('/assets/reading-market.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); renderMarket(); if (ready) restore(); } }).catch(() => {   }); refresh();
+  if (document.fonts) document.fonts.load('1em "CatalogueNovelty"').then(faces => { root.classList.add(faces.length ? 'catalogue-fonts-ready' : 'catalogue-fonts-failed'); }).catch(() => root.classList.add('catalogue-fonts-failed'));
+  else root.classList.add('catalogue-fonts-failed');
+  // Un role=switch se acciona también con Espacio (en un enlace solo responde Intro).
+  root.addEventListener('keydown', event => { if (event.key === ' ' && event.target.matches?.('[data-catalogue-toggle], [data-format-view]')) { event.preventDefault(); event.target.click(); } });
+  // La vista estática (/recomendaciones/kindle/) queda, antes de hidratar, igual que tras pulsar el botón: menú, CTA y ficha.
+  if (form && formatRoutes[''] && !hydrated) {
+    const v0 = values(), m0 = formatMode(v0);
+    if (m0) {
+      syncMode(v0); modeCards(cards.map(card => card.el).filter(Boolean), m0);
+      for (const box of boxes) if (box.dataset.facet === 'formato' && box.value !== m0 && !box.checked) { const label = box.closest('label'); if (label) label.hidden = true; }
+    }
+  }
+  if (!hydrated) {
+
+    enableControls(true);
+    // Hasta que llega el índice las pestañas ya reflejan el hash: sin esto «Próximos» seguía marcando «Ya publicados» durante toda la carga y parecía no responder.
+    const previewView = () => {
+      const p = new URLSearchParams(location.hash.slice(1)), links = [...root.querySelectorAll('[data-catalogue-view]')], asked = p.get('estado') || (p.get('q')?.trim() ? 'todos' : 'publicados');
+      const view = ['publicados', 'novedades', 'proximos', 'todos'].includes(asked) ? asked : 'publicados';
+      for (const l of links) { markView(l, view); if (isToggle(l)) l.setAttribute('href', '#estado=' + viewTarget(l, view)); }
+    };
+    previewView(); window.addEventListener('hashchange', previewView);
+
+    form?.addEventListener('submit', event => { event.preventDefault(); touched = true; });
+    root.addEventListener('input', () => { touched = true; }, true);
+    root.addEventListener('change', () => { touched = true; }, true);
+    let resume = false;
+    try { resume = sessionStorage.getItem('catalogue-hydrate') === '1'; sessionStorage.removeItem('catalogue-hydrate'); } catch {   }
+    // Lo pesado de hidratar (leer el índice) espera a que acabe el toque y se pinte su respuesta: con el índice ya en la
+    // caché, leerlo entre el pointerdown y el click retrasaba el click y con él el INP del primer toque (23/12).
+    let released = Promise.resolve();
+    // Paginador antes de hidratar (QA del catálogo, 24/12): /kindle/ y /audiolibros/ no traen paginador estático y, hasta
+    // tocar un control, no había forma de pasar de la página 1 (48 de 7.784). La primera página trae el del catálogo
+    // entero (con los próximos: «de 544» cuando la vista tiene 504). Se pinta ya el de la vista que se ve, con enlaces
+    // #pagina=N: el hashchange hidrata y abre esa página, y renderPagination reutiliza este nav al acabar.
+    const preNav = !location.hash.slice(1) && !resume ? renderPrePager() : null;
+    if (!location.hash.slice(1) && !resume) await new Promise(resolve => {
+      const events = ['pointerdown', 'focusin', 'keydown'], controls = 'input, select, textarea, button, summary, label, [data-catalogue-view]';
+      const go = event => {
+        if (event.type !== 'hashchange' && !event.target.closest?.(controls)) return;
+
+        if (event.target.closest?.('[data-catalogue-jump]')) return;
+        // El aviso de carga cambia el recuento y desplaza la fila de pestañas entre pointerdown y click:
+        // el click caía en la cabecera y el primer toque en «Próximos» se perdía (19/12). La pestaña se elige ya aquí.
+        const tab = event.type === 'pointerdown' && event.button === 0 && !(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) ? event.target.closest?.('a[data-catalogue-view]') : null;
+        // El clic de ese mismo toque ya no cuenta: en móvil llega tras el hashchange, con el href del conmutador ya
+        // invertido, y lo volvía a apagar («Solo ya publicados» al primer toque, 20/12).
+        if (tab && (isToggle(tab) || tab.getAttribute('aria-current') !== 'true')) {
+          location.hash = new URL(tab.href, location.href).hash;
+          // Marcada ya en este mismo frame: el hashchange llega en otra tarea, tras lo que haya en cola.
+          previewView();
+          const swallow = e => { if (e.target.closest?.('a[data-catalogue-view]') === tab) e.preventDefault(); };
+          root.addEventListener('click', swallow, {capture: true, once: true}); setTimeout(() => root.removeEventListener('click', swallow, true), 1500);
+        }
+        if (event.type === 'pointerdown') released = new Promise(done => {
+          const end = () => { ['pointerup', 'pointercancel'].forEach(type => window.removeEventListener(type, end, true)); clearTimeout(timer); done(); };
+          const timer = setTimeout(end, 1000);
+          ['pointerup', 'pointercancel'].forEach(type => window.addEventListener(type, end, true));
+        });
+        events.forEach(type => root.removeEventListener(type, go, true));
+        window.removeEventListener('hashchange', go);
+        resolve();
+      };
+      events.forEach(type => root.addEventListener(type, go, true));
+      window.addEventListener('hashchange', go);
+    });
+    const count = root.querySelector('[data-catalogue-count]');
+    if (count) count.textContent = 'Preparando la búsqueda en todo el catálogo…';
+    // Con red móvil lenta el índice tarda ~10 s: sin aviso la lista vieja seguía y el filtro parecía no funcionar.
+    // Se atenúa y se marca ocupada mientras llega (una precarga en reposo se midió y empeoraba, 18/12).
+    root.classList.add('catalogue-is-loading'); root.querySelector('.catalogue-grid')?.setAttribute('aria-busy', 'true');
+    const afterPaint = () => new Promise(done => { const timer = setTimeout(done, 100); requestAnimationFrame(() => setTimeout(() => { clearTimeout(timer); done(); }, 0)); });
+    const hydratedOk = await hydrate(() => released.then(afterPaint));
+    root.classList.remove('catalogue-is-loading'); root.querySelector('.catalogue-grid')?.removeAttribute('aria-busy');
+    if (!hydratedOk) {
+      // Sin índice, los enlaces #pagina=N no llevan a nada: vuelve el paginador estático (si lo hay).
+      if (preNav) { preNav.remove(); if (staticNav) staticNav.hidden = false; }
+      // «Ver resultados» vive en el fieldset: deshabilitado, el lector quedaba atrapado.
+      // Si va a recargarse, los controles siguen vivos hasta cerrar el panel.
+      if (!reloadPending) { enableControls(false); const open = document.querySelector('[data-catalogue-refine]'); if (open?.open) open.close(); }
+      return;
+    }
+
+    const pause = () => new Promise(resolve => setTimeout(resolve, 0));
+    hydrated = true; window.removeEventListener('hashchange', previewView); await pause(); indexCards(fullCards); pruneOffers(); await pause(); adoptMarket(); renderNovelty(); await pause(); renderMarket(); await pause();
+  }
+  if (form) {
+    enableControls(true);
+
+    const from = form.querySelector('[data-filter="desde"]'), to = form.querySelector('[data-filter="hasta"]');
+
+    const partialDate = f => f.type === 'date' && f.value !== '' && Number(f.value.slice(0, 4)) < 1000;
+    const linkDates = (clamp = true) => { if (!from || !to) return; if (clamp && from.value && to.value && to.value < from.value) to.value = from.value; to.min = from.value || dateLimits.low || '1000-01-01'; from.max = to.value || dateLimits.high || '2100-12-31'; from.min = dateLimits.low || '1000-01-01'; to.max = dateLimits.high || '2100-12-31'; };
+    syncDates = () => linkDates(false);
+    // Texto: la primera pulsación filtra al momento; dentro de una ráfaga (<180 ms entre letras) se espera a que se deje
+    // de teclear. Filtrar en cada letra repintaba la rejilla varias veces por palabra.
+    let typing = 0, lastTyped = -Infinity, warmWait = false;
+    fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => {
+      if (partialDate(f)) return;
+      // Ordenar por el precio de un formato marca ese formato: la lista queda en él, con su vista y su URL.
+      if (f.dataset.filter === 'orden' && /^precio_/.test(f.value)) {
+        const want = f.value.slice(7);
+        if (boxes.some(b => b.dataset.facet === 'formato' && b.value === want)) for (const b of boxes) if (b.dataset.facet === 'formato') b.checked = b.value === want;
+      }
+      const run = () => {
+        typing = 0;
+        // Primera búsqueda escrita: espera al texto preparado a trozos (warmSearch) y filtra una vez con lo que haya escrito.
+        if (f.dataset.filter === 'q' && f.value && !searchWarmed) { if (!warmWait) { warmWait = true; warmSearch().then(() => { warmWait = false; run(); }); } return; }
+        linkDates(document.activeElement !== f); currentPage = 1; apply();
+      };
+      clearTimeout(typing);
+      if (f.dataset.filter === 'q' && f.value) {
+        const now = performance.now(), burst = now - lastTyped < 180;
+        lastTyped = now;
+        if (burst) { typing = setTimeout(run, 180); return; }
+      }
+      run();
+    }));
+    [from, to].forEach(f => f?.addEventListener('blur', () => { if (partialDate(f)) return; const before = to?.value; linkDates(); if (to && to.value !== before) { currentPage = 1; apply(); } }));
+    boxes.forEach(b => b.addEventListener('change', () => {
+      if (b.dataset.facet === 'formato') { const legacy = fields.find(f=>f.dataset.filter === 'precio_formato'); if (legacy) legacy.value = ''; fitMode(); }
+      // Marcar solo Kindle en el panel es lo mismo que pulsar «Kindle» arriba: entra en la vista (con su URL y su historial).
+      const before = lastPath;
+      currentPage = 1; pushNext = ROUTE_KEYS.includes(b.dataset.facet) || (b.dataset.facet === 'formato' && formatRoutes[''] && routeOf(values()) !== before); apply(); pushNext = false;
+
+      if (b.dataset.facet === 'grupo' && b.checked) for (const group of form.querySelectorAll('[data-facet-group]')) if (group.dataset.facetGroup !== 'grupo') group.open = group.dataset.facetGroup === 'genero' || group.querySelector('input:checked') !== null;
+      // Al marcar una opción se despliega el siguiente bloque de filtros.
+      if (b.checked && !ROUTE_KEYS.includes(b.dataset.facet)) {
+        const sections = [...form.querySelectorAll('details.catalogue-facet')], here = sections.indexOf(b.closest('details.catalogue-facet'));
+        const next = here >= 0 ? sections[here + 1] : null;
+        if (next && !next.open) { next.open = true; if (matchMedia('(max-width:900px)').matches) setTimeout(() => next.scrollIntoView({block: 'nearest', behavior: 'smooth'}), 50); }
+      }
+    }));
+    root.querySelector('[data-catalogue-clear]')?.addEventListener('click', clearAll);
+    // Estado vacío (fila 005, 24/12): la única acción es quitar los filtros; ya no enlaza al cuaderno.
+    root.querySelector('[data-catalogue-clear-all]')?.addEventListener('click', clearAll);
+    form.addEventListener('submit', event => { event.preventDefault(); currentPage = 1; apply(); });
+    // «Restablecer» dentro de una vista la conserva (como «Borrar todo»): el reset nativo vuelve a la casilla de la página estática.
+    form.addEventListener('reset', () => { setTimeout(() => { currentPage = 1; pushNext = Boolean(formatRoutes['']) && location.pathname !== routeFor(''); apply(); pushNext = false; }, 0); });
+    window.addEventListener('hashchange', () => { if (location.hash !== restoredHash) restore(); });
+    // Atrás/adelante entre /recomendaciones/ y /recomendaciones/kindle/ con el mismo hash no lanza hashchange.
+    // Los pasos de la cascada (pushState con otro hash) tampoco lo lanzan en todos los motores: se compara también el hash.
+    window.addEventListener('popstate', () => { if (location.pathname !== lastPath || location.hash !== restoredHash) restore(); });
+
+    root.addEventListener('click', event => {
+      const a = event.target.closest?.('[data-format-view]');
+      if (!a || !formatRoutes[''] || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const f = a.dataset.formatView, own = boxes.filter(b => b.dataset.facet === 'formato');
+      if (!own.some(b => b.value === f)) return;
+      event.preventDefault();
+      const on = a.getAttribute('aria-pressed') === 'true';
+      for (const b of own) b.checked = !on && b.value === f;
+      const pf = priceField(); if (pf) pf.value = '';
+      fitMode(); currentPage = 1; pushNext = true; apply(); pushNext = false;
+      a.focus({preventScroll: true});
+    });
+
+    root.addEventListener('click', event => {
+      const a = event.target.closest?.('[data-catalogue-view]'), select = root.querySelector('[data-filter="estado"]');
+      if (!a || !select || select.disabled || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const view = viewTarget(a, select.value || (root.querySelector('[data-filter="q"]')?.value.trim() ? 'todos' : 'publicados')), orden = root.querySelector('[data-filter="orden"]');
+      event.preventDefault(); if (a.getAttribute('aria-current') === 'true') return;
+      select.value = view === 'publicados' && !root.querySelector('[data-filter="q"]')?.value.trim() ? '' : view;
+      if (view === 'novedades' && orden) orden.value = 'editorial';
+      currentPage = 1; pushNext = true; apply(); pushNext = false;
+    });
+
+    let renderedDay = today();
+    const refreshDay = () => { const day = today(); if (day === renderedDay) return; renderedDay = day; apply(false); };
+    setInterval(refreshDay, 30000); document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshDay(); }); window.addEventListener('focus', refreshDay);
+    // Lo marcado mientras cargaba el índice vale igual que tras cargar: una casilla de formato entra en su vista.
+    // Con texto escrito (o en el enlace) se prepara antes el texto de búsqueda a trozos (warmSearch).
+    if (root.querySelector('[data-filter="q"]')?.value.trim() || new URLSearchParams(location.hash.slice(1)).get('q')?.trim()) await warmSearch();
+    if (touched && !location.hash.slice(1)) { const before = lastPath; fitMode(); currentPage = 1; pushNext = Boolean(formatRoutes['']) && routeOf(values()) !== before; apply(); pushNext = false; } else restore();
+  }
+  setupQuiz();
+
+  const quizBox = root.querySelector('.catalogue-quiz');
+  if (quizBox?.open) quizBox.dispatchEvent(new Event('toggle'));
+  ready = true; markReady();
+})();
+
+// Compartir ficha: hoja nativa del móvil o, sin ella, copia el enlace (delegado).
+(() => {
+  let toast = null, timer = 0;
+  const say = text => {
+    if (!toast) { toast = document.createElement('div'); toast.className = 'catalogue-toast'; toast.setAttribute('role', 'status'); document.body.append(toast); }
+    toast.textContent = text; toast.classList.add('is-on');
+    clearTimeout(timer); timer = setTimeout(() => toast.classList.remove('is-on'), 2200);
+  };
+  document.addEventListener('click', async event => {
+    const button = event.target.closest?.('.catalogue-share');
+    if (!button) return;
+    event.preventDefault(); event.stopPropagation();
+    const link = new URL(button.dataset.shareUrl, location.origin);
+    if (link.origin !== location.origin) return;
+    const data = {title: button.dataset.shareTitle, url: link.href};
+    try {
+      if (navigator.share) { await navigator.share(data); return; }
+      await navigator.clipboard.writeText(link.href); say('Enlace copiado');
+    } catch (error) {
+      if (error?.name === 'AbortError') return;
+      say('No se pudo compartir');
+    }
+  });
+})();
+
+// Hoja de categorías («Ver todas»): abre/cierra el diálogo y filtra al escribir.
+(() => {
+  const norm = t => (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  document.addEventListener('click', e => {
+    const open = e.target.closest('[data-genres-open]');
+    if (open) {
+      const sheet = open.closest('.quick-genres')?.querySelector('.genres-sheet');
+      if (sheet?.showModal) { sheet.showModal(); open.setAttribute('aria-expanded', 'true'); sheet.querySelector('[data-genres-search]')?.focus(); }
+      return;
+    }
+    const sheet = e.target.closest('.genres-sheet') || (e.target.matches?.('.genres-sheet') ? e.target : null);
+    if (e.target.closest('[data-genres-close]')) e.target.closest('.genres-sheet')?.close();
+    else if (e.target.matches?.('.genres-sheet')) e.target.close();
+    else if (sheet && e.target.closest('a')) sheet.close();
+  });
+  // Con el teclado virtual abierto solo se encoge el viewport visual: la hoja (anclada abajo) quedaba tapada.
+  // Se mide en cada resize/scroll del visualViewport y la hoja sube sobre el teclado y limita su altura al hueco visible.
+  const fit = () => {
+    const sheet = document.querySelector('.genres-sheet[open]'), vv = window.visualViewport;
+    if (!sheet) return;
+    const covered = vv ? Math.max(0, Math.round(innerHeight - vv.height - vv.offsetTop)) : 0;
+    if (covered > 0) { sheet.style.setProperty('--sheet-lift', covered + 'px'); sheet.style.setProperty('--sheet-room', Math.round(vv.height) + 'px'); }
+    else { sheet.style.removeProperty('--sheet-lift'); sheet.style.removeProperty('--sheet-room'); }
+    if (covered > 0) { const input = sheet.querySelector('[data-genres-search]'); if (input && document.activeElement === input) input.scrollIntoView({block: 'nearest'}); }
+  };
+  window.visualViewport?.addEventListener('resize', fit); window.visualViewport?.addEventListener('scroll', fit);
+  document.addEventListener('focusin', e => { if (e.target.matches?.('[data-genres-search]')) { fit(); setTimeout(fit, 300); } });
+  document.addEventListener('close', e => e.target.matches?.('.genres-sheet') && e.target.parentElement.querySelector('[data-genres-open]')?.setAttribute('aria-expanded', 'false'), true);
+  document.addEventListener('input', e => {
+    const box = e.target.closest?.('[data-genres-search]');
+    if (!box) return;
+    const sheet = box.closest('.genres-sheet'), q = norm(box.value);
+    let shown = 0;
+    sheet.querySelectorAll('.genres-sheet__grid li').forEach(li => {
+      const ok = !q || norm(li.querySelector('a')?.dataset.genreName).includes(q);
+      li.hidden = !ok; if (ok) shown++;
+    });
+    sheet.querySelector('.genres-sheet__empty').hidden = shown > 0;
+  });
+})();

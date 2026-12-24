@@ -11,8 +11,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        perfil: ['chromium|escritorio|1', 'webkit|escritorio|1', 'chromium|Pixel 7|4', 'webkit|iPhone 13|1']
-        semilla: [1, 2, 3]
+        perfil: ['chromium|escritorio|1', 'webkit|escritorio|1', 'chromium|Pixel 7|4', 'chromium|escritorio|3', 'webkit|iPhone 13|1']
+        semilla: [1, 2, 3, 4]
     steps:
       - uses: actions/checkout@v4
         with:

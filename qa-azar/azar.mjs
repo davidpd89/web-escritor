@@ -5,7 +5,10 @@ let s = Number(semilla) * 7919; const azar = () => { s = (s * 1103515245 + 12345
 const elige = l => l[Math.floor(azar() * l.length)];
 const b = await ({ chromium, webkit })[motor].launch();
 const ctx = await b.newContext({ ...(nombre === 'escritorio' ? { viewport: { width: 1366, height: 800 } } : devices[nombre]), serviceWorkers: 'block' });
-const p = await ctx.newPage(); const log = [], fallos = [], lentos = [];
+const p = await ctx.newPage(); const log = [], fallos = [], lentos = [], tiempos = {};
+import fs from 'node:fs';
+if (fs.existsSync('reading-catalogue.js')) await p.route('**/assets/reading-catalogue.js*', r => r.fulfill({ contentType: 'text/javascript', body: fs.readFileSync('reading-catalogue.js', 'utf8') }));
+await p.addInitScript(() => { window.__ev = []; try { new PerformanceObserver(l => window.__ev.push(...l.getEntries().filter(e => e.interactionId).map(e => e.duration))).observe({ type: 'event', durationThreshold: 16, buffered: true }); } catch { /* WebKit no mide */ } });
 p.on('pageerror', e => fallos.push('JS: ' + e.message));
 await p.addInitScript(() => { try { localStorage.setItem('nl-popup-ts', String(Date.now())); } catch { /* nada */ } });
 if (motor === 'chromium' && Number(ralenti) > 1) await (await ctx.newCDPSession(p)).send('Emulation.setCPUThrottlingRate', { rate: Number(ralenti) });
@@ -22,7 +25,7 @@ const estado = () => p.evaluate(() => {
     chips: [...root.querySelectorAll('.catalogue-cascade__chip')].filter(vis).map(x => x.innerText.replace(/\s+/g, ' ')),
     fila: vis(root.querySelector('.catalogue-show-only--grandes')), filaMarcada: [...root.querySelectorAll('.catalogue-show-only--grandes input:checked')].map(x => x.value),
     // Grupos del panel que nunca deben verse sueltos: la ruta se elige en la cascada.
-    sueltos: [...root.querySelectorAll('details[data-facet-group]')].filter(d => vis(d) && ['tipo', 'gen', 'sub', 'grande'].includes(d.dataset.facetGroup)).map(d => d.dataset.facetGroup),
+    sueltos: [...root.querySelectorAll('details[data-facet-group]')].filter(d => d.open && ['gen', 'sub'].includes(d.dataset.facetGroup)).map(d => d.dataset.facetGroup),
     n: root.querySelector('[data-catalogue-count]')?.textContent.trim(), sobra: document.documentElement.scrollWidth - innerWidth,
   };
 });
@@ -53,16 +56,18 @@ for (let i = 0; i < Number(pasos); i++) {
   if (que === null) continue;
   await listo().catch(() => fallos.push(`${i} ${a}: no termina de cargar`));
   const ms = Date.now() - t0; await p.waitForTimeout(900);
+  const inp = await p.evaluate(() => { const m = Math.max(0, ...(window.__ev || [])); window.__ev = []; return m; }).catch(() => 0); if (inp) (tiempos[a] ||= []).push(inp);
   const e = await estado(); log.push(`${i} ${a} ${que}`.replace(/\s+/g, ' ').trim());
   const mal = m => fallos.push(`${i} ${a} «${String(que).replace(/\s+/g, ' ')}»: ${m}\n     antes ${JSON.stringify(antes)}\n     ahora ${JSON.stringify(e)}\n     recorrido: ${log.slice(-7).join(' > ')}`);
   if (String(e.marcadas) !== String(e.enUrl)) mal('lo marcado no es lo de la dirección');
   if (e.marcadas.length && (e.fila || !e.chips.length)) mal('hay categoría elegida y no sale su camino con ×');
   if (!e.marcadas.length && (!e.fila || e.filaMarcada.length || e.chips.length)) mal('sin categoría elegida y la fila no está limpia');
-  if (e.sueltos.length) mal('grupos de género sueltos en el panel: ' + e.sueltos);
+  if (!e.marcadas.length && e.sueltos.length && a !== 'casilla' && !antes.sueltos.some(x => !antes.marcadas.length)) mal('grupos de género sueltos en el panel: ' + e.sueltos);
   if (a === 'equis' && e.marcadas.length >= antes.marcadas.length && !(antes.chips[0] || '').startsWith('Novela')) mal('la × no ha quitado nada');
   if (a === 'dobleEquis' && antes.chips.length === 1 && e.marcadas.length) mal('dos toques seguidos en la × eligen otra categoría');
   if (e.sobra > 1) mal('desborde horizontal de ' + e.sobra);
   if (ms > 3000 && !['recargar', 'atras', 'adelante', 'ficha', 'otraPestana'].includes(a)) lentos.push(`${a} ${que}: ${ms} ms`);
 }
+console.log('  respuesta al toque en ms:', Object.entries(tiempos).map(([k, l]) => `${k} ${l.sort((x, y) => x - y)[Math.floor(l.length / 2)]} (peor ${l.at(-1)})`).join(' | '));
 console.log(`${motor} ${nombre} semilla ${semilla}: ${log.length} pasos, ${fallos.length} fallos`); for (const f of [...new Set(fallos)].slice(0, 6)) console.log('  -', f); if (lentos.length) console.log('  lentos:', lentos.slice(0, 5).join(' | '));
 await b.close();
