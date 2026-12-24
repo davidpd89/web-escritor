@@ -81,6 +81,19 @@ class NombreDeSelloTests(unittest.TestCase):
         self.assertEqual(display_publisher("Saku."), "Saku")
         self.assertEqual(display_publisher("Oficina Española de Patentes y Marcas."), "Oficina Española de Patentes y Marcas")
 
+    def test_un_sello_con_varias_grafias_se_muestra_con_una_sola(self):
+        for crudo, visto in (("Trotalibros Editorial", "Trotalibros"), ("Olejnik", "Ediciones Olejnik"),
+                             ("Metales Pesados", "Ediciones Metales Pesados"), ("Editions Jonglez", "Jonglez"),
+                             ("Miño y Dávila", "Miño y Dávila Editores"), ("Editorial Losada", "Losada"),
+                             ("Plaza y Valdes", "Plaza y Valdés Editores"), ("Harpercollins", "HarperCollins"),
+                             ("Harper Collins", "HarperCollins")):
+            self.assertEqual(display_publisher(crudo), visto)
+            self.assertEqual(display_publisher(visto), visto)
+
+    def test_sellos_distintos_no_se_unen(self):
+        for nombre in ("Libros Cúpula", "Ediciones la Cúpula", "Arco Libros", "Editorial Arco", "Lumen", "Lumen Press"):
+            self.assertEqual(display_publisher(nombre), nombre)
+
     def test_sellos_correctos_no_cambian(self):
         for nombre in ("DK", "Lulu Press, Inc.", "Gato Sueco Editorial S. Coop. Mad.", "Penguin Bolsillo", "1st-ed 1st-im"):
             self.assertEqual(display_publisher(nombre), nombre)
