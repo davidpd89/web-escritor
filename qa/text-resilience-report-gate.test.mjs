@@ -71,4 +71,9 @@ assert.equal(reconciled.checks[0].failure, false);
 assert.equal(reconciled.checks[1].failure, true);
 assert.equal(reconciled.checks[2].failure, true);
 
+// La línea de valoración de la tarjeta corta por diseño (#2779); fuera de la tarjeta, no.
+const VALORACION = 'div > p.catalogue-rating-line:nth-of-type(3) > span:nth-of-type(2)';
+assert.equal(classifyIntentionalVisualHiding({ selector: `li.catalogue-card:nth-of-type(1) > ${VALORACION}` }), 'catalogue-card-designed-truncation');
+assert.equal(classifyIntentionalVisualHiding({ selector: `main > ${VALORACION}` }), null);
+
 console.log('text-resilience-report-gate.test: OK');

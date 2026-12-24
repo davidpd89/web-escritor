@@ -42,13 +42,15 @@ def test_enlaces_en_lista_alcanzan_24px_con_padding_sin_mover_la_maquetacion(css
 
 
 def test_miga_corta_alcanza_24px_de_ancho_sin_mover_la_maquetacion():
-    """Run 51520905332: «DK» de /recomendaciones/editoriales/dk/pagina/2/ medía 15x25 px. padding-inline amplía la caja
-    medida y margin-inline negativo del mismo valor lo compensa: el texto y los separadores no se mueven."""
+    """Run 51520905332: «DK» de /recomendaciones/editoriales/dk/pagina/2/ medía 15x25 px. El relleno va solo al final,
+    compensado con el mismo margen negativo, y cabe en el hueco del separador: a los dos lados, «Inicio» se salía 5 px
+    por la izquierda donde la miga empieza en el borde (/las-manecillas-del-recuerdo/ a 390 y 768 px, 24/12)."""
     m = re.search(re.escape('html.v1 .book-breadcrumb a') + r'\{([^}]*)\}', leer('assets/v1-components.css'))
     assert m
-    pad = re.search(r'padding-inline:\s*(\d+)px', m.group(1))
-    assert pad and 15 + 2 * int(pad.group(1)) >= 24, 'la miga de 15 px no llega a 24 px de ancho'
-    assert f'margin-inline:-{pad.group(1)}px' in m.group(1), 'sin margen negativo igual, la miga se desplaza'
+    pad = re.search(r'padding-inline-end:\s*(\d+)px', m.group(1))
+    assert pad and 15 + int(pad.group(1)) >= 24, 'la miga de 15 px no llega a 24 px de ancho'
+    assert f'margin-inline-end:-{pad.group(1)}px' in m.group(1), 'sin margen negativo igual, la miga se desplaza'
+    assert not re.search(r'margin-inline(?:-start)?:\s*-', m.group(1)), 'un margen negativo al principio se sale de la pantalla'
 
 
 def test_aviso_de_formato_puede_encoger_con_texto_al_200():
