@@ -221,11 +221,12 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
         result = None
         if listing:  # el hueco entre fichas se turna entre los tres; el que no tiene trabajo lo cede al siguiente
             turnos = [(listing_turn, barredor), (author_turn, autores), (impreso_turn, sueltos)]
-            turnos = turnos[turno_de:] + turnos[:turno_de]
-            turno_de = (turno_de + 1) % len(turnos)
-            for turno, lector in turnos:
+            for i in range(len(turnos)):
+                puesto = (turno_de + i) % len(turnos)
+                turno, lector = turnos[puesto]
                 result = turno(lector, today)
-                if result is not None:
+                if result is not None:  # sigue el de detrás de quien ha leído: si no, el que cubre un hueco repetía
+                    turno_de = (puesto + 1) % len(turnos)
                     break
         if result is not None and result != 'captcha':
             backoff = 0
