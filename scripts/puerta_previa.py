@@ -251,6 +251,37 @@ def duracion_media(fichero: Path = DURACIONES) -> float:
     return media if media > 0 else DURACION_DEFECTO_S
 
 
+MEMORIA_POR_CONTRATO_GB = 0.6  # medido el 24/12: 330-560 MB cada uno con el catálogo cargado
+MEMORIA_LIBRE_MINIMA_GB = 1.5
+
+
+def memoria_libre_gb() -> float | None:
+    """GB de RAM libres (Windows y Linux); None si no se puede saber."""
+    try:
+        if os.name == 'nt':
+            import ctypes
+
+            class Estado(ctypes.Structure):
+                _fields_ = [('largo', ctypes.c_ulong), ('carga', ctypes.c_ulong)] + [
+                    (n, ctypes.c_ulonglong) for n in ('total', 'libre', 'pag_total', 'pag_libre', 'virt_total', 'virt_libre', 'extra')]
+            estado = Estado(largo=ctypes.sizeof(Estado))
+            return estado.libre / 2 ** 30 if ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(estado)) else None
+        for linea in Path('/proc/meminfo').read_text(encoding='ascii').splitlines():
+            if linea.startswith('MemAvailable:'):
+                return int(linea.split()[1]) / 2 ** 20
+    except (OSError, ValueError, AttributeError):
+        pass
+    return None
+
+
+def hilos_que_caben(nucleos: int, libre_gb: float | None) -> int:
+    """Contratos a la vez sin agotar la memoria. 24/12: un trabajador lanzaba 12 (uno por núcleo) y dejaba el equipo con
+    0,6 GB libres: todo iba más lento, también esos contratos, y la cola no podía lanzar a nadie más."""
+    if libre_gb is None:
+        return max(1, nucleos)
+    return max(1, min(nucleos, int((libre_gb - MEMORIA_LIBRE_MINIMA_GB) / MEMORIA_POR_CONTRATO_GB)))
+
+
 def umbral(hilos: int, media: float | None = None) -> int:
     """Cuántos contratos caben en PRESUPUESTO_S con `hilos` en paralelo (mínimo UMBRAL_MINIMO)."""
     media = media if media and media > 0 else DURACION_DEFECTO_S
@@ -341,8 +372,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument('--instalar', action='store_true', help='instalar el gancho pre-push en este clon')
     ap.add_argument('--completa', action='store_true', help='correr todos los contratos elegidos, sin delegar en Actions')
     ap.add_argument('--desde-gancho', action='store_true', help=argparse.SUPPRESS)
-    ap.add_argument('-j', type=int, default=os.cpu_count() or 4)
+    ap.add_argument('-j', type=int, default=0, help='contratos a la vez (0 = los que quepan en la memoria libre)')
     a = ap.parse_args(argv)
+    a.j = a.j or hilos_que_caben(os.cpu_count() or 4, memoria_libre_gb())
     os.environ.setdefault('WEB_ESCRITOR_LLAMANTE', 'puerta_previa')   # cerrojo_build_pesado: delega en Actions al agotar el tope
     for flujo in (sys.stdout, sys.stderr):      # la consola de Windows no es UTF-8 y la salida de los tests sí
         flujo.reconfigure(encoding='utf-8', errors='replace')
