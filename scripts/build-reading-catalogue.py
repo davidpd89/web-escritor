@@ -29,7 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
 from cerrojo_build_pesado import cerrojo  # un solo build pesado a la vez entre worktrees
 from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX, publisher_key
-from reading_intake_core import strip_shouting, decode_text_entities, display_author, display_publisher
+from reading_intake_core import strip_shouting, decode_text_entities, display_author_page, display_publisher
 from reading_titles import display_title, etiqueta_paginas
 from miles_es import miles
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, work_key
@@ -360,7 +360,7 @@ def presentar_nombres(libros):
     Las fichas de autor y de sello pasan por las mismas funciones al leerse, así el nombre sigue uniendo libro y ficha.
     Idempotente: la cuarentena vuelve a validar el mismo lote."""
     for b in libros:
-        b['autores'] = [display_author(n) for n in b['autores']]
+        b['autores'] = [display_author_page(n) for n in b['autores']]
         if b.get('editorial'):
             b['editorial'] = display_publisher(b['editorial'])
     return libros
@@ -1972,7 +1972,7 @@ def author_records(root=ROOT):
     key = (str(path), stat.st_mtime_ns, stat.st_size)
     if key not in AUTHOR_CACHE:
         AUTHOR_CACHE.clear()
-        AUTHOR_CACHE[key] = sin_fotos_sin_fichero(presentar_registros(load_author_records(path), display_author), root)
+        AUTHOR_CACHE[key] = sin_fotos_sin_fichero(presentar_registros(load_author_records(path), display_author_page), root)
     return AUTHOR_CACHE[key]
 
 

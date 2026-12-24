@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from reading_intake_core import display_author, display_publisher  # noqa: E402
+from reading_intake_core import display_author, display_author_page, display_publisher  # noqa: E402
 
 spec = importlib.util.spec_from_file_location("builder_nombres", ROOT / "scripts/build-reading-catalogue.py")
 builder = importlib.util.module_from_spec(spec)
@@ -44,9 +44,35 @@ class NombreDeAutorTests(unittest.TestCase):
         self.assertEqual(display_author("BOLLÉE"), "BOLLÉE")  # seudónimo en mayúsculas: no es un fallo
         self.assertEqual(display_author("MARÍA DE LA O"), "María de la O")
 
+    def test_apellidos_en_mayusculas_junto_al_nombre(self):
+        # QA de 60 fichas (24/12): 79 firmas del catálogo salían «Bonifacio MARTÍN ESCURÍN» en ficha y tarjetas.
+        casos = {
+            "Bonifacio MARTÍN ESCURÍN": "Bonifacio Martín Escurín",
+            "ZELTIA Asorey IGLESIAS SILVESTRE": "Zeltia Asorey Iglesias Silvestre",
+            "José Manuel BANDRÉZ SÁNCHEZ-CRUZAT": "José Manuel Bandréz Sánchez-Cruzat",
+            "Javier DE LA FUENTE": "Javier de la Fuente",
+            "Lucas MALLAD Y PUEYO": "Lucas Mallad y Pueyo",
+            "ANA GONZáLEZ IZQUIERDO": "Ana González Izquierdo",
+            "Dr. ALEJANDRO JUNGER": "Dr. Alejandro Junger",
+        }
+        for crudo, visto in casos.items():
+            self.assertEqual(display_author_page(crudo), visto)
+
+    def test_siglas_romanos_entidades_y_seudonimos_no_se_tocan(self):
+        for nombre in ("SANTIPEREZ", "DOBBS", "Lee A. Grant MB ChB BA(Oxon) MRCS FRCR", "Comisión Permanente HOAC",
+                       "SEPG - Sociedad Española de Psicogeriatría", "Anónimo del siglo XIII", "Juan Carlos I",
+                       "Editorial SALVAT Ediciones", "Neil Gaiman", "J.R.R. Tolkien"):
+            self.assertEqual(display_author_page(nombre), nombre)
+
+    def test_la_grafia_canonica_de_los_datos_no_cambia(self):
+        # display_author une los datos con su ficha (author_index): reescribirla obligaba a retirar fichas.
+        self.assertEqual(display_author("Bonifacio MARTÍN ESCURÍN"), "Bonifacio MARTÍN ESCURÍN")
+
     def test_es_idempotente(self):
-        for nombre in ("osvaldo cibils", "DOBBS.", "Gema SÁnchez JimÉnez", "Neil Gaiman", "Saku."):
+        for nombre in ("osvaldo cibils", "DOBBS.", "Gema SÁnchez JimÉnez", "Neil Gaiman", "Saku.",
+                       "Bonifacio MARTÍN ESCURÍN", "ANA GONZáLEZ IZQUIERDO"):
             self.assertEqual(display_author(display_author(nombre)), display_author(nombre))
+            self.assertEqual(display_author_page(display_author_page(nombre)), display_author_page(nombre))
 
 
 class NombreDeSelloTests(unittest.TestCase):
@@ -79,13 +105,16 @@ class ConstructorTests(unittest.TestCase):
         self.assertEqual(sorted(s["nombre"] for s in sellos if display_publisher(s["nombre"]) != s["nombre"]), [])
 
     def test_libro_y_ficha_siguen_unidos_por_el_nombre_tras_el_cambio(self):
-        crudas = [{"nombre": "osvaldo cibils"}, {"nombre": "Gema SÁnchez JimÉnez"}, {"nombre": "Neil Gaiman"}]
-        libros = [{"autores": ["osvaldo cibils"]}, {"autores": ["Gema SÁnchez JimÉnez", "Neil Gaiman"]}]
+        crudas = [{"nombre": "osvaldo cibils"}, {"nombre": "Gema SÁnchez JimÉnez"}, {"nombre": "Neil Gaiman"},
+                  {"nombre": "Anna MILBOURNE"}]
+        libros = [{"autores": ["osvaldo cibils"]}, {"autores": ["Gema SÁnchez JimÉnez", "Neil Gaiman"]},
+                  {"autores": ["Anna MILBOURNE"]}]
         antes = sum(any(f["nombre"] in b["autores"] for b in libros) for f in crudas)
         builder.presentar_nombres(libros)
-        builder.presentar_registros(crudas, display_author)
+        builder.presentar_registros(crudas, display_author_page)
         despues = sum(any(f["nombre"] in b["autores"] for b in libros) for f in crudas)
-        self.assertEqual((antes, despues), (3, 3))
+        self.assertEqual((antes, despues), (4, 4))
+        self.assertEqual(libros[2]["autores"], ["Anna Milbourne"])
 
 
 if __name__ == "__main__":
