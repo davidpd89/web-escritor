@@ -114,7 +114,8 @@ class LinkInputSelectionTests(unittest.TestCase):
                                         'archivos':[],'sha256':{}}),encoding='utf-8')
         args=selector.store_excludes(self.root,'changed-html')
         self.assertEqual(args,["--exclude '^https://x\\.github\\.io/portadas/'","--exclude '^https://y\\.github\\.io/p2/'"])
-        self.assertEqual(selector.store_excludes(self.root,'full-site'),[])
+        # t16 (24/12): la auditoría completa tampoco pide las portadas una a una (las audita check_store_covers.py).
+        self.assertEqual(selector.store_excludes(self.root,'full-site'),args)
         manifest.unlink()
         self.assertEqual(selector.store_excludes(self.root,'changed-html'),[])
         workflow=(ROOT/'.github/workflows/broken-links.yml').read_text(encoding='utf-8')
