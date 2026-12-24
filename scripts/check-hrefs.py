@@ -2,10 +2,6 @@
 import html
 import re, sys
 
-path = 'herramientas/index.html'
-txt = open(path, encoding='utf-8').read()
-hrefs = re.findall(r'href=["\']([^"\']+)["\']', txt)
-
 
 def is_allowed(href: str) -> bool:
     if href.startswith(('/', 'http', '#')):
@@ -17,9 +13,16 @@ def is_allowed(href: str) -> bool:
     return decoded.startswith('mailto:')
 
 
-bad = [h for h in hrefs if not is_allowed(h)]
-if bad:
-    print('BAD_HREFS', bad)
-    sys.exit(2)
-print('HREF-OK')
-sys.exit(0)
+def main():
+    with open('herramientas/index.html', encoding='utf-8') as fh:
+        hrefs = re.findall(r'href=["\']([^"\']+)["\']', fh.read())
+    bad = [h for h in hrefs if not is_allowed(h)]
+    if bad:
+        print('BAD_HREFS', bad)
+        return 2
+    print('HREF-OK')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
