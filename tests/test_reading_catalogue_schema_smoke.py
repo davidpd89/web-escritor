@@ -72,6 +72,11 @@ class ValidatorTest(unittest.TestCase):
     def test_good_book_passes(self):
         self.assertEqual(errors(self.GOOD, SCHEMA), [])
 
+    def test_admite_los_formatos_del_catalogo(self):
+        # «bolsillo» faltaba aquí y la carga del 24/12 apartó por eso dos libros buenos.
+        import reading_amazon_market
+        self.assertEqual(set(SCHEMA['properties']['formato_edicion']['enum']), set(reading_amazon_market.FORMAT_ORDER))
+
     def test_each_kind_of_breakage_is_caught(self):
         cases = {'isbn13': '978849838237', 'autores': [], 'slug': 'Con Mayúsculas', 'estado': 'retirado',
                  'formato_edicion': 'rustica', 'titulo': '   ', 'portada_local': 'https://x/y.jpg',
