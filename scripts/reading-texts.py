@@ -1441,7 +1441,7 @@ def converse(payloads, state, port, wait_min, send=chat):
     """Consulta de un lote en un único chat: respuesta, hasta REPAIR_TURNS correcciones con los motivos del
     validador y un turno final de mejora. Devuelve las fichas fundidas; validate_text decide al guardar."""
     by_id = {p['id']: p for p in payloads}
-    fichas, phase = {}, {'mejora': 0}
+    fichas, phase = {}, {'mejora': 0, 'pedido': None}
     ids = ', '.join(by_id)
 
     def follow_up(answer, n):
@@ -1451,7 +1451,12 @@ def converse(payloads, state, port, wait_min, send=chat):
                 'Devuelve otra vez la respuesta completa: un único bloque ```json con {"fichas": [...]} y estos id: ' + ids)
         absorb(by_id, fichas, rows, improving=bool(phase['mejora']))
         message = repair_message(by_id, fichas) if not phase['mejora'] and n <= REPAIR_TURNS else None
+        if message and message == phase['pedido']:
+            # 25/12: 59 de 107 cuartos turnos pedían lo mismo que el tercero, que no había cambiado nada. Se sigue con lo aceptado.
+            print(f'  turno {n + 1}: la corrección anterior no cambió nada; no se repite', flush=True)
+            message = None
         if message:
+            phase['pedido'] = message
             print(f'  turno {n + 1}: corrección ({repair_reasons(message)})', flush=True)
             return message
         message = improve_message(by_id, fichas) if phase['mejora'] < IMPROVE_PASSES else None
