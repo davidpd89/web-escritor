@@ -10,9 +10,9 @@ import argparse, glob, json, random, re, sys, unicodedata
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
-from playwright.sync_api import sync_playwright
-
 RAIZ = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(RAIZ / "scripts"))
+import portada_provisional  # noqa: E402  (regla única de qué libro tiene ficha en la web)
 BASES = {"publicada": "https://davidportodiaz.com", "local": "http://127.0.0.1:4173"}
 SALIDA = RAIZ / "qa-artifacts" / "enlaces-fichas"
 
@@ -22,10 +22,23 @@ def norm(t):
     return re.sub(r"[^a-z0-9]+", " ", "".join(c for c in t if not unicodedata.combining(c))).strip()
 
 
+CONTADOR_CON_RESULTADOS = """() => /^\\s*[1-9][\\d.]*\\s+autor/.test(
+  (document.querySelector('[data-catalogue-count]') || {}).textContent || '')"""
+
+
+def autores_encontrados(pagina, espera_ms=8000):
+    """¿El índice de Autores filtrado por #q= muestra al menos un autor? Espera al contador en vez de un tiempo fijo."""
+    try:
+        pagina.wait_for_function(CONTADOR_CON_RESULTADOS, timeout=espera_ms)
+        return True
+    except Exception:  # noqa: BLE001 - TimeoutError de Playwright: el contador no llegó a ≥ 1
+        return False
+
+
 def muestra(n, seed):
     libros = []
     for f in sorted(glob.glob(str(RAIZ / "data/reading-catalogue/libros/*.json"))):
-        libros += [b for b in json.load(open(f, encoding="utf-8")) if b.get("estado") == "publicado" and b.get("slug")]
+        libros += [b for b in json.load(open(f, encoding="utf-8")) if portada_provisional.en_la_web(b) and b.get("slug")]
     r = random.Random(seed)
     grupos = {
         "novedad": [b for b in libros if (b.get("fecha_publicacion") or "") >= "2026-09"],
@@ -57,6 +70,7 @@ def main():
     base = BASES[a.base]
     SALIDA.mkdir(parents=True, exist_ok=True)
     hallazgos = []
+    from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         nav = p.chromium.launch()
         try:
@@ -101,11 +115,11 @@ def main():
                     if "/recomendaciones/autores/#q=" in href:
                         dpg = ctx.new_page()
                         dpg.goto(href, wait_until="networkidle")
-                        dpg.wait_for_timeout(400)
-                        m = re.search(r"([\d.]+) autor", dpg.locator("main").first.inner_text())
-                        dpg.close()
-                        if not m or m.group(1) == "0":
+                        # El contador lo reescribe el filtro en JS: con una espera fija de 400 ms se leía antes de
+                        # tiempo y salían «0 autores» que no lo eran (24/12). Se espera a que diga ≥ 1 (hasta 8 s).
+                        if not autores_encontrados(dpg):
                             anota("mas_del_autor_vacio", href=href)
+                        dpg.close()
                 ed = b.get("editorial_catalogo_slug")
                 if ed and any("/recomendaciones/editoriales/" in h for h, _ in enlaces) and not any(f"/editoriales/{ed}/" in h for h, _ in enlaces):
                     anota("editorial_distinta_del_catalogo", editorial_slug=ed)
