@@ -1,0 +1,65 @@
+# CodeQL (gratis en repositorios públicos): fallos y código inseguro en Python, JS y workflows.
+# No usa el «default setup» porque ese corre en cada PR de datos de los robots y satura la cola de Actions:
+# aquí solo cuando cambia código, y una pasada semanal completa de madrugada.
+name: CodeQL
+
+on:
+  # 23/12 (David): la QA pesada ya no corre en cada push a main (58 pushes/día); de noche y a mano.
+  schedule:
+    - cron: '20 4 * * 0'
+  workflow_dispatch:
+
+concurrency:
+  group: codeql-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+  security-events: write
+  actions: read
+
+jobs:
+  analizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [python, javascript-typescript, actions]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+      - uses: github/codeql-action/init@v4
+        with:
+          languages: ${{ matrix.language }}
+          queries: security-and-quality
+          # 06/12: ~550 alertas abiertas tapaban las útiles. Fuera: código que no se publica ni corre en la CI
+          # (lab, experimentos, research) y las reglas de estilo que ya vigila Ruff (F) en analisis-estatico.yml.
+          config: |
+            paths-ignore:
+              - recomendaciones
+              - pagefind
+              - data
+              - node_modules
+              - lab
+              - experimentos
+              - research
+            query-filters:
+              - exclude:
+                  id:
+                    - py/unused-import
+                    - py/import-and-import-from
+                    - py/repeated-import
+                    - py/unused-local-variable
+                    - py/unused-global-variable
+                    - py/multiple-definition
+                    - py/cyclic-import
+                    - js/automatic-semicolon-insertion
+      - uses: github/codeql-action/analyze@v4
+        with:
+          category: /language:${{ matrix.language }}
