@@ -139,10 +139,10 @@
    "sha": "64fefe387113d638464ce8adad5d5f02e66db2ee",
    "motivo": "manual",
    "inicio": "2026-12-24T18:17:50Z",
-   "fin": null,
-   "resultado": "en_curso",
-   "clase": null,
-   "firma": null,
+   "fin": "2026-12-24T18:19:50Z",
+   "resultado": "fallido",
+   "clase": "determinista",
+   "firma": "main rojo: tests/test_ficha_lector_exploratorio.py, tests/test_published_book_author_parity.py, tests/test_reading_card_contract.py, tests/test_reading_llms_index.py",
    "codigo": "cbbabb69bcf2a446fb748ead8ab98824e230689c"
   }
  ]
