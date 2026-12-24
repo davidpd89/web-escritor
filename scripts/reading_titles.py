@@ -211,7 +211,7 @@ def tidy_title(title, proper=None):
     names = getattr(proper, 'names', set())
     title = fix_mojibake(title).lstrip(' .,;:')  # un punto delante no es parte del título: la tarjeta lo recorta
     title = OPEN_TAIL.sub('', SELLER_NOTE.sub('', SELLER_MARKS.sub('', title)).rstrip()).rstrip() or title
-    title = sin_traduccion_inglesa(sin_etiqueta_de_edicion(title))
+    title = sin_campana_en_titulo(sin_traduccion_inglesa(sin_etiqueta_de_edicion(title)))
     entero = is_shouting(title)
     if entero or grita_al_inicio(title):
         words = []
@@ -440,6 +440,30 @@ def sin_traduccion_inglesa(titulo):
             limpio = limpio[:inicio] + limpio[fin:]
         limpio = re.sub(r' {2,}', ' ', limpio).strip()
     return limpio if isinstance(limpio, str) and limpio.strip(' :.') else titulo
+
+
+# Campaña de tienda y palabra repetida en el título (24/12/2026, 72 fichas de Planeta y sus sellos): «Cómo ser un
+# estoico: Edición limitada a precio especial (Colección Especial)». «a precio especial» es la campaña, no la edición:
+# queda «: Edición limitada», que sigue distinguiendo la ficha de la edición normal de la misma obra. «Contiene:
+# contiene: …» (la fuente repite la etiqueta del pack) queda en un solo «Contiene:». Un detector, dos usos: tidy_title
+# al entrar y el reparador de entrada (reparar_en_origen.campana_en_titulo). La dirección (slug) no cambia.
+CAMPANA_PRECIO = re.compile(r'(?<=edici[oó]n limitada) a precio especial\b', re.I)
+CONTIENE_REPETIDO = re.compile(r'\b(contiene)(\s*:\s*contiene\b)+', re.I)
+
+
+def campana_en_titulo(titulo):
+    """El fragmento de campaña o la palabra repetida que lleva el título, o None."""
+    if not isinstance(titulo, str):
+        return None
+    hallado = CAMPANA_PRECIO.search(titulo) or CONTIENE_REPETIDO.search(titulo)
+    return hallado.group(0).strip() if hallado else None
+
+
+def sin_campana_en_titulo(titulo):
+    """El título sin «a precio especial» tras «Edición limitada» y con un solo «contiene»."""
+    if not isinstance(titulo, str):
+        return titulo
+    return CONTIENE_REPETIDO.sub(r'\1', CAMPANA_PRECIO.sub('', titulo))
 
 
 # Valores vacíos o errores de hoja de cálculo que la fuente vuelca como texto (15/12/2026, 5 fichas publicadas):
