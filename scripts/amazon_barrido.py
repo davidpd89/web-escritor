@@ -86,10 +86,9 @@ def carpeta_defecto():
 
 
 def ficheros_tarjetas(actual):
-    """Rotados (del más viejo al más nuevo) y después el actual, si existen."""
-    actual = Path(actual)
-    rotados = sorted(actual.parent.glob(f'{actual.stem}-*{actual.suffix}'))
-    return rotados + ([actual] if actual.exists() else [])
+    """Rotados (del más viejo al más nuevo) y después el actual, si existen. Definida en amazon_rutas_catalogo."""
+    from amazon_rutas_catalogo import ficheros_tarjetas as ficheros
+    return ficheros(actual)
 
 
 def fila_tarjeta(t, nodo, pagina):

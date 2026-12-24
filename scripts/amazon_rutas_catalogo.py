@@ -219,9 +219,16 @@ def claves_libro(b):
     return isbns, asins
 
 
+def ficheros_tarjetas(actual):
+    """Rotados (del más viejo al más nuevo) y después el actual, si existen. Vive aquí y no en amazon_barrido para
+    que el builder del catálogo, que importa este módulo, no arrastre el barrido de Amazon a sus FUENTES."""
+    actual = Path(actual)
+    rotados = sorted(actual.parent.glob(f'{actual.stem}-*{actual.suffix}'))
+    return rotados + ([actual] if actual.exists() else [])
+
+
 def lineas_tarjetas(tarjetas):
     """Líneas de tarjetas.jsonl y de sus rotados (tarjetas-SELLO.jsonl, barrido continuo), del más viejo al actual."""
-    from amazon_barrido import ficheros_tarjetas
     for path in ficheros_tarjetas(tarjetas):
         with open(path, encoding='utf-8') as f:
             yield from f
