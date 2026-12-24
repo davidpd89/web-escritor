@@ -120,6 +120,21 @@ class AmazonAuditTests(unittest.TestCase):
                 self.assertIsNone(gate.search(saved.get(field) or ''), (field, saved.get(field)))
             self.assertTrue(saved['sinopsis_completa'].startswith('Dicen que las princesas'))
 
+    def test_amazon_synopsis_gets_the_accents_check_copy_tildes_requires(self):
+        # 24/12 (#2883): 641 sinopsis de Amazon entraron con «en cada linea» o «estas paginas» y tumbaron
+        # check-copy-tildes en main; esta publicación no pasa por la carga, que es la que las reparaba.
+        sin_tildes = DESCRIPTION.replace('Mora Florentina', 'En cada linea y en estas paginas, Mora Florentina')
+        with tempfile.TemporaryDirectory() as tmp:
+            tree = Path(tmp)
+            (tree / 'data').mkdir()
+            (tree / 'data/reading-catalogue.json').write_text(json.dumps({'libros': [{**BOOK}]}), encoding='utf-8')
+            record = audit_book({**BOOK}, lambda url: PAGE + sin_tildes, '2026-11-03')
+            self.assertIn('cada linea', record['sinopsis_amazon'])  # la fuente sí la trae sin tilde
+            stats = audit.apply_records(tree, {'lib-1': record}, 'davidporto-21', covers=0)
+            saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'][0]
+            self.assertIn('En cada línea y en estas páginas', saved['sinopsis_completa'])
+            self.assertGreaterEqual(stats['accents_repaired'], 1)
+
     def test_books_without_synopsis_not_yet_read_for_it_go_first_closest_first(self):
         now = datetime(2026, 11, 3, 12, tzinfo=ZoneInfo('Europe/Madrid'))
         books = [{'id': 'viejo', 'estado': 'publicado', 'fecha_publicacion': '2020-01-01'},
@@ -216,7 +231,7 @@ class AmazonAuditTests(unittest.TestCase):
             record = audit_book(book, lambda url: PAGE, '2026-11-03')
             stats = audit.apply_records(tree, {'lib-1': record}, 'davidporto-21', fetch_bytes=lambda url: b'img',
                                         convert=lambda raw: (b'big', b'small', (800, 1200)))
-            self.assertEqual(stats, {'formats_added': 3, 'covers_replaced': 1, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0, 'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ficha_fields': {}, 'format_covers_added': 0, 'ratings': 0, 'author_ids_added': 0})
+            self.assertEqual(stats, {'formats_added': 3, 'covers_replaced': 1, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0, 'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ficha_fields': {}, 'format_covers_added': 0, 'ratings': 0, 'author_ids_added': 0, 'accents_repaired': 0})
             saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'][0]
             self.assertTrue(saved['portada_sustituida'])
             self.assertEqual((tree / saved['portada_local'].lstrip('/').replace('.webp', '-320.webp')).read_bytes(), b'small')

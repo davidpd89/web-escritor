@@ -657,6 +657,11 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     for book, record in published:
         if record.get('fuente') != 'listado':  # el registro publicado es el de las fichas abiertas
             public[book['id']] = public_record(book, record)
+    # Las sinopsis, edades y ediciones de Amazon llegan a veces sin tildes («en cada linea», «biografia»): se reparan
+    # aquí con la misma regla que la carga (reading_quarantine.repair_title_accents), porque esta publicación no pasa
+    # por la carga. Origen (24/12, #2883): 641 sinopsis nuevas tumbaron check-copy-tildes en main con 8 avisos.
+    import reading_quarantine
+    stats['accents_repaired'] = reading_quarantine.repair_title_accents([book for book, _ in published], tree, today)
     catalogue_store.save(tree / 'data/reading-catalogue.json', data)
     autores_path = tree / 'data/reading-authors.json'
     if autores_path.exists():
