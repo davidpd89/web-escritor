@@ -169,6 +169,56 @@ def _collective(name: str) -> str:
     return _COLLECTIVE.get(collective_fold(name), name)
 
 
+# La misma persona con nombres que ninguna regla de grafía puede unir (transliteración, inicial, idioma, tratamiento).
+# Medido el 24/12 sobre el catálogo publicado: Dostoievski tenía tres fichas y Tolstói, Conan Doyle, Homero o Verne,
+# dos; quien entraba en una no veía los libros de la otra. Lista cerrada y comprobada libro a libro: quitar iniciales
+# por regla juntaría a James Robinson (cómic) con James A. Robinson (economía). Grafía que se muestra: variantes.
+AUTORES_UNIFICADOS = {
+    'Alana S. Portero': ('Alana Portero',),
+    'Alba Quintas Garciandia': ('Alba Quintas',),
+    'Allan R Brewer-Carías': ('Allan Brewer-Carías',),
+    'Ana Oncina': ('Ana Oncina Tortosa',),
+    'Anne Aband': ('Anne R. Aband',),
+    'Arthur Conan Doyle': ('Sir Arthur Conan Doyle',),
+    'Baltasar de Vitoria': ('Baltasar de Vitoria ((O F M ))', 'Baltasar de (O F M ) Vitoria'),
+    'Enrique V. Vegas': ('Enrique Vegas',),
+    'F. Scott Fitzgerald': ('Francis Scott Fitzgerald',),
+    'Fiódor Dostoievski': ('Fiódor M. Dostoievski', 'Fiódor Dostoyevski', 'Fiódor M. Dostoyevski'),
+    'Francisco Mellado Benavente': ('Francisco M. Mellado Benavente',),
+    'Georgina Lázaro': ('Georgina Lázaro León',),
+    'Gustavo Geirola': ('Gustavo O Geirola',),
+    'Harold Foster': ('Harold R. Foster',),
+    'Héctor García (Kirai)': ('Héctor García',),
+    'Homero': ('Homer',),
+    'Humberto Sprovieri Humby': ('Humberto i Sprovieri Humby',),
+    'J. Nicolás Ferrando': ('Nicolás Ferrando',),
+    'JC Deveney': ('Jc Deveney 84372',),
+    'Jessica Felleman': ('Jessica M Felleman',),
+    'John M. Cobin': ('John Cobin',),
+    'Julio Verne': ('Jules Verne',),
+    'León Tolstói': ('Lev Tolstói', 'Lev N. Tolstói'),
+    'Luis de la Puente': ('Luis de la Puente ((S I ))',),
+    'Maria Grau i Saló': ('Maria Grau Saló',),
+    'Myriam M. Lejardi': ('Myriam L. Lejardi',),
+    'Ramón María del Valle-Inclán': ('Ramón del Valle-Inclán',),
+    'Real Academia Española': ('Real Academia Española (Madrid)',),
+    'Robert E. Howard': ('Robert Ervin Howard',),
+    'Stephen Hawking': ('Stephen W. Hawking',),
+    'Tomás de Kempis': ('Thomas (a Kempis)', 'Thomas a Kempis'),
+    'Vicenç Fisas Armengol': ('Vicenç Fisas i Armengol',),
+    'Vicente J. Valera Gómez de la Peña': ('Vicente Valera',),
+    'Viktor Frankl': ('Viktor E. Frankl',),
+    'Virgilio': ('Publio Virgilio Marón',),
+    'Wilkie Collins': ('W. Wilkie Collins',),
+}
+_AUTOR_UNIFICADO = {_fold(v): nombre for nombre, variantes in AUTORES_UNIFICADOS.items() for v in variantes}
+
+
+def _persona_unica(name: str) -> str:
+    """La grafía de `AUTORES_UNIFICADOS` si la firma es una de sus variantes; si no, la firma tal cual."""
+    return _AUTOR_UNIFICADO.get(_fold(name), name)
+
+
 def _drop_concatenated(name: str) -> str:
     """«Hyūga Natsu Hyuganatsu» → «Hyūga Natsu»: la fuente repite el nombre pegado al final."""
     words = name.split(" ")
@@ -256,7 +306,8 @@ def split_authors(names) -> list[str]:
         for piece in _AUTHOR_SEPARATOR.split(_drop_role(_LIFE_YEARS.sub(" ", _HANDLE.sub("", str(raw))))):
             for pair in _split_pair(clean_title(_drop_role(piece)), r"\s+(?:y|&|and)\s+"):
                 for part in _split_pair(pair, r"\s*,\s+"):
-                    name = _collective(_drop_repeated(_surname_first(_drop_concatenated(clean_author(part.strip(" ,;/"))))))
+                    name = _persona_unica(_collective(
+                        _drop_repeated(_surname_first(_drop_concatenated(clean_author(part.strip(" ,;/")))))))
                     if name and _fold(name) not in {_fold(n) for n in out}:
                         out.append(name)
     return out

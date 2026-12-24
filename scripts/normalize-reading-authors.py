@@ -24,7 +24,7 @@ RETIREMENTS = ROOT / 'data/reading-author-retirements.json'
 AUTHOR_URL = '/recomendaciones/autores/{}/'
 sys.path.insert(0, str(ROOT / 'scripts'))
 
-from reading_intake_core import canonical_authors, split_authors, unify_spellings  # noqa: E402
+from reading_intake_core import _name_words, canonical_authors, split_authors, unify_spellings  # noqa: E402
 from reading_intake_fetch import write_if_changed  # noqa: E402
 from reading_intake_pipeline import alta_autores, update_authors  # noqa: E402
 from reading_ratings_refresh import write_changed  # noqa: E402
@@ -86,6 +86,37 @@ def remove_retired_pages(retired, recorded, root=ROOT):
     return removed
 
 
+def mismo_identificador(authors, cuenta):
+    """{nombre: nombre} de fichas bibliográficas distintas con el mismo Wikidata o el mismo autor de Amazon.
+
+    24/12: 15 personas tenían dos fichas con el mismo identificador. El identificador solo no basta: «Kishimoto» (una
+    comedia romántica) llevaba el de Masashi Kishimoto. Se piden dos nombres de dos palabras o más con el apellido
+    final en común; lo demás lo avisa el control y se decide en `AUTORES_UNIFICADOS`. Gana la de más libros."""
+    mapping, avisos = {}, []
+    for campo in ('wikidata', 'amazon_autor_id'):
+        grupos = collections.defaultdict(list)
+        for a in authors['autores']:
+            if a.get(campo) and cuenta.get(a['nombre']):
+                grupos[a[campo]].append(a)
+        for ident, fichas in grupos.items():
+            palabras = [_name_words(a['nombre']) for a in fichas]
+            if len(fichas) < 2:
+                continue
+            if all(len(p) >= 2 for p in palabras) and len({p[-1] for p in palabras}) == 1:
+                best = min(fichas, key=lambda a: (a.get('tipo') == 'bibliografico', -cuenta[a['nombre']], a['nombre']))
+                mapping.update({a['nombre']: best['nombre'] for a in fichas
+                                if a is not best and a.get('tipo') == 'bibliografico'})
+            else:
+                avisos.append(f'{campo} {ident}: ' + ' / '.join(sorted(a['nombre'] for a in fichas)))
+    # Una cadena A → B → C por dos identificadores acaba en la última ficha.
+    for origen in list(mapping):
+        vistos = {origen}
+        while mapping[origen] in mapping and mapping[origen] not in vistos:
+            vistos.add(mapping[origen])
+            mapping[origen] = mapping[mapping[origen]]
+    return {o: d for o, d in mapping.items() if o != d}, avisos
+
+
 def work_key(book, names):
     """La clave que el contrato de datos exige única: título y autores."""
     return book['titulo'].strip().casefold(), tuple(sorted(n.strip().casefold() for n in names))
@@ -97,6 +128,12 @@ def unify_variants(catalogue, authors):
     books = [b for b in catalogue['libros'] if b['estado'] == 'publicado']
     mapping = unify_spellings([b['autores'] for b in books], [a['nombre'] for a in authors['autores']],
                               [a['nombre'] for a in authors['autores'] if a.get('tipo') != 'bibliografico'])
+    cuenta = collections.Counter(mapping.get(n, n) for b in books for n in b['autores'])
+    iguales, avisos = mismo_identificador(authors, cuenta)
+    for aviso in avisos:
+        print(f'::warning::Dos fichas de autor con el mismo identificador y nombres distintos ({aviso}): '
+              'unirlas en AUTORES_UNIFICADOS o corregir el identificador')
+    mapping = {**iguales, **{n: iguales.get(d, d) for n, d in mapping.items()}}
     taken = {}
     for b in catalogue['libros']:
         taken[work_key(b, b['autores'])] = taken.get(work_key(b, b['autores']), 0) + 1
