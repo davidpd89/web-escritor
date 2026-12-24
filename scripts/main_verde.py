@@ -41,7 +41,9 @@ import gh_listas  # noqa: E402
 
 FLUJO = 'main-contratos.yml'
 ACTIVOS = ('in_progress', 'queued', 'waiting', 'pending', 'requested')
-ESPERA_MIN = 45
+# 15 y no 45 (25/12): un rojo ya no para la carga, así que esperar más solo la retrasaba (con fusiones seguidas siempre
+# hay una comprobación en curso). Agotada la espera se decide con la última terminada.
+ESPERA_MIN = 15
 CADA_S = 60
 # Relojes (cron de reading-catalogue-sync.yml) tras los que esta noche queda otro -> hora UTC (h, m) de ese otro.
 # El último no difiere nunca. tests/test_main_verde.py comprueba que son todos los crons del workflow menos el último
@@ -229,6 +231,17 @@ def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejec
     # hasta 45 min más a la carga. Con esa espera hecha, una sola consulta: si sigue en curso, la carga sigue.
     ya_esperado = entorno.get('MAIN_VERDE_YA_ESPERADO') == 'true'
     final = esperar(consulta, dormir, reloj, imprimir, espera_min=0 if ya_esperado else ESPERA_MIN)
+    if final is not None and final[0] == 'en_curso':
+        # Carga 51485895680 (24/12): tras 27 min esperando una comprobación que acabó roja, salió otra en curso y la
+        # carga siguió sin mirar el rojo. Con una en curso manda la última terminada: roja, se repite sobre este HEAD;
+        # verde, la carga sigue. Tampoco se difiere: con fusiones seguidas nunca hay un main sin nada en curso (25/12).
+        previa = ultima_terminada(ultimas_vistas[0])
+        if previa is not None:
+            verde = previa.get('conclusion') == 'success'
+            imprimir(f'{FLUJO} en curso (run {final[1].get("databaseId")}) y la anterior terminada en '
+                     f'{"verde" if verde else "rojo"} (run {previa.get("databaseId")})'
+                     + ('.' if verde else ': repito sus contratos.'))
+            final = ('verde' if verde else 'rojo', previa)
     sin_comprobar = ('sin estado legible de ' + FLUJO if final is None
                      else f'{FLUJO} sigue en curso' if final[0] == 'en_curso'
                      else f'{FLUJO} sin ejecuciones terminadas' if final[0] == 'desconocido'
@@ -236,14 +249,6 @@ def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejec
                      else None)
     if sin_comprobar and queda_otro_reloj(entorno, ahora) and diferir(sin_comprobar, entorno, imprimir):
         return 0
-    if final is not None and final[0] == 'en_curso':
-        # Carga 51485895680 (24/12): tras 27 min esperando una comprobación que acabó roja, salió otra en curso y la
-        # carga siguió sin mirar el rojo. Con una en curso, la última terminada roja se repite sobre este HEAD.
-        previa = ultima_terminada(ultimas_vistas[0])
-        if previa is not None and previa.get('conclusion') != 'success':
-            imprimir(f'{FLUJO} en curso (run {final[1].get("databaseId")}) y la anterior terminada en rojo '
-                     f'(run {previa.get("databaseId")}): repito sus contratos.')
-            final = ('rojo', previa)
     if final is None or final[0] == 'en_curso':
         return 0
     situacion, run = final
