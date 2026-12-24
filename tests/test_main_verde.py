@@ -282,6 +282,15 @@ class CargaDiferidaTest(unittest.TestCase):
         rc, diferida, _, _ = self.comprobar(lambda: [run(3, conclusion='failure')], firmas=['tests/test_roto.py'])
         self.assertEqual((rc, diferida), (0, False), 'main rojo ni para ni difiere la carga')
 
+    def test_en_curso_con_una_anterior_terminada_no_difiere(self):
+        # 25/12: con fusiones seguidas siempre hay una comprobación en curso; diferir dejaba la noche sin carga.
+        for previa in ('success', 'failure'):
+            with self.subTest(previa):
+                rc, diferida, out, _ = self.comprobar(
+                    lambda previa=previa: [run(3, status='in_progress', conclusion=''), run(2, conclusion=previa)],
+                    firmas=['tests/test_roto.py'])
+                self.assertEqual((rc, diferida, out), (0, False, ''))
+
     def test_ultimo_reloj_respaldo_y_despachos_no_difieren(self):
         en_curso = lambda: [run(3, status='in_progress', conclusion='')]  # noqa: E731
         for reloj_cron, evento in (('17 1 * * *', 'schedule'), ('', 'workflow_dispatch'), ('17 22 * * *', 'push')):

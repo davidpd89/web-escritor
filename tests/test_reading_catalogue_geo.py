@@ -56,7 +56,7 @@ class CatalogueGEO(unittest.TestCase):
                 lines.setdefault(url.removeprefix(builder.SITE), l)
         for b in with_audience:
             line = lines[builder.url(b)]
-            who = builder.own_summary(b)
+            who = builder.own_summary(b).translate(builder.SIN_ANGULOS)  # «>» de una ruta de categorías sale como «›»
             # Entero, salvo cuando la línea llega al tope de 700: entonces cede espacio, pero empieza igual.
             self.assertIn('Para quién es: ' + (who if len(line) < 640 else who[:40]), line, b['id'])
             self.assertLessEqual(len(line), 700, b['id'])

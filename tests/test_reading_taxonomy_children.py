@@ -135,6 +135,10 @@ class ChildrenGenreTests(unittest.TestCase):
         self.assertEqual(bad, [], 'Un libro infantil lleva género de adultos: ejecuta reading_taxonomy.repair_classification')
         self.assertEqual(tax.repair_children_brands(json.loads(json.dumps(data)), {k: set(v) for k, v in by_book.items()}), [],
                          'Libro de marca infantil sin etiqueta infantil: ejecuta reading_taxonomy.repair_classification')
+        # Una ficha reescrita puede quitar la temporada que puso la anterior; la carga la retira horas después (25/12, dos
+        # libros de «halloween»). Se mira el resultado de ese repaso, que además no debe dejar nada para una segunda pasada.
+        tax.sync_seasons(data, by_book)
+        self.assertEqual(tax.sync_seasons(data, by_book), [], 'sync_seasons no es idempotente')
         seasons = {c['id'] for c in data['categorias'] if c.get('tipo') == 'temporada'}
         stray = [(b['id'], sorted(by_book.get(b['id'], set()) & seasons)) for b in data['libros']
                  if by_book.get(b['id'], set()) & seasons - (tax.season_ids(b) - set(b.get('categorias_excluidas', [])))]
