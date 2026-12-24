@@ -103,17 +103,18 @@ try {
   for (const publisher of new Set(imported.filter(b => b.editorial_catalogo_slug).map(b => b.editorial_catalogo_slug))) {
     // Paginada de 96 en 96 (#1828): se suman los libros de todas sus páginas siguiendo rel="next".
     let next = base + '/recomendaciones/editoriales/' + publisher + '/';
-    let listed = 0;
+    const listed = new Set();
     for (let guard = 0; next && guard < 200; guard++) {
       await page.goto(next);
       assert.equal(await page.locator('h1').count(), 1);
-      // Solo la lista paginada del catálogo: «Próximos lanzamientos» y «Novedades» repiten libros con la misma clase.
-      // Desde «Tarjetas iguales» (#2779) son las tarjetas del catálogo (ul.catalogue-grid); antes, la lista vieja.
-      listed += await page.locator('section[aria-labelledby="publisher-books"] :is(.catalogue-author-books li, .catalogue-grid > li)').count();
+      // Los de «Próximos lanzamientos» y «Novedades» ya no se repiten en la lista (24/12: 41 en ella y 12 arriba): cuenta la
+      // unión de las tres secciones, que es lo que ve el lector.
+      const secciones = ['publisher-upcoming', 'publisher-recent', 'publisher-books'].map(id => `section[aria-labelledby="${id}"] .catalogue-grid > li a[href*="/recomendaciones/libros/"]`).join(', ');
+      for (const href of await page.locator(secciones).evaluateAll(as => as.map(a => new URL(a.href).pathname))) listed.add(href);
       const rel = page.locator('.catalogue-static-pagination a[rel="next"]');
       next = await rel.count() ? new URL(await rel.first().getAttribute('href'), page.url()).href : '';
     }
-    assert.equal(listed, books.filter(b => publisherSlug(b) === publisher).length, 'La ficha del sello lista sus libros');
+    assert.equal(listed.size, books.filter(b => publisherSlug(b) === publisher).length, `La ficha del sello ${publisher} lista sus libros`);
   }
   console.log(`PASS ${imported.length} imported books (${sample.length} detail pages in browser), ${new Set(imported.map(b => b.editorial_slug || b.editorial_catalogo_slug)).size} publishers, sitemap disclosure, edition identity, author links, Madrid/DST novelty boundaries`);
 } finally { await browser.close(); }

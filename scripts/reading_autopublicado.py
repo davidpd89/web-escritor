@@ -25,7 +25,10 @@ SELLOS_DE_PAGO = ('letrame', 'universo de letras', 'circulo rojo', 'caligrama', 
 PLATAFORMAS = SELLOS_DE_PAGO + (
     'independently published', 'createspace', 'kdp', 'kindle direct publishing', 'self publisher', 'self published',
     'autoeditado', 'autoedicion', 'autopublicado', 'autopublicacion', 'lulu', 'lulu com', 'palibrio', 'xlibris',
-    'authorhouse', 'trafford publishing', 'blurb')
+    'authorhouse', 'trafford publishing', 'blurb',
+    # 24/12: seguían en la web con ficha de editorial (53 de BoD, 46 de ExLibric, 40 de Autografía, 22 de Punto Rojo…).
+    'books on demand', 'bod', 'punto rojo', 'exlibric', 'libros indie', 'editorial autografia', 'draft2digital',
+    'selfpublishing', 'kindle direct')
 # 978-84-09: la Agencia del ISBN lo asigna a autores-editores (autoedición), sin sello que respalde la ficha.
 ISBN_AUTOR_EDITOR = ('9788409',)
 # Un sello con nombre de empresa no es el autor firmando como editor («Susaeta Ediciones», «RBA Coleccionables»).
