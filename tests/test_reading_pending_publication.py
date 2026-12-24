@@ -39,7 +39,7 @@ class PendingPublicationTests(unittest.TestCase):
             if args[0] == 'api' and '/compare/' in args[-1]:
                 return json.dumps({'behind_by': behind})
             if args[0] == 'api' and '/status?' in args[-1]:
-                return json.dumps([{'statuses': [{'context': 'reflow-sitewide', 'state': 'failure' if failed else 'success'}]}])
+                return json.dumps([{'statuses': [{'context': 'public-artifact-contract', 'state': 'failure' if failed else 'success'}]}])
             if args[0] == 'api' and '/commits' in args[-1]:
                 return json.dumps([commits])
             if args[0] == 'api':
@@ -57,7 +57,7 @@ class PendingPublicationTests(unittest.TestCase):
         def status(*args):
             return json.dumps([{'statuses': [{'context': 'DeepSource: Python', 'state': 'failure'},
                                              {'context': 'CodeRabbit', 'state': 'error'},
-                                             {'context': 'reflow-sitewide', 'state': 'success'}]}])
+                                             {'context': 'public-artifact-contract', 'state': 'success'}]}])
         with patch.object(publisher.publication, 'gh', side_effect=status):
             self.assertEqual(publisher.failed_checks('o/r', 's'), [])
 
@@ -65,9 +65,9 @@ class PendingPublicationTests(unittest.TestCase):
         def status(*args):
             return json.dumps([{'statuses': [{'context': 'DeepSource: Python', 'state': 'failure'},
                                              {'context': 'reading-catalogue-publication', 'state': 'failure'}]},
-                               {'statuses': [{'context': 'reflow-sitewide', 'state': 'failure'}]}])
+                               {'statuses': [{'context': 'public-artifact-contract', 'state': 'failure'}]}])
         with patch.object(publisher.publication, 'gh', side_effect=status):
-            self.assertEqual(publisher.failed_checks('o/r', 's'), ['reading-catalogue-publication', 'reflow-sitewide'])
+            self.assertEqual(publisher.failed_checks('o/r', 's'), ['public-artifact-contract', 'reading-catalogue-publication'])
 
     def test_own_failure_on_a_later_status_page_is_seen(self):
         """r22: más de 30 contextos; el fallo propio en la página 2 también tumba el lote."""
@@ -76,9 +76,9 @@ class PendingPublicationTests(unittest.TestCase):
         def status(*args):
             llamadas.append(args)
             return json.dumps([{'statuses': [{'context': f'externo-{i}', 'state': 'success'} for i in range(100)]},
-                               {'statuses': [{'context': 'reflow-sitewide', 'state': 'failure'}]}])
+                               {'statuses': [{'context': 'public-artifact-contract', 'state': 'failure'}]}])
         with patch.object(publisher.publication, 'gh', side_effect=status):
-            self.assertEqual(publisher.failed_checks('o/r', 's'), ['reflow-sitewide'])
+            self.assertEqual(publisher.failed_checks('o/r', 's'), ['public-artifact-contract'])
         self.assertIn('--paginate', llamadas[0])
 
     def test_current_batch_resumes_without_closing_or_regenerating(self):
@@ -137,7 +137,7 @@ class PendingPublicationTests(unittest.TestCase):
         close = [c for c in calls if c[:2] == ('pr', 'close')]
         self.assertEqual(len(close), 1)
         self.assertFalse(any('--delete-branch' in c for c in calls))
-        self.assertIn('reflow-sitewide', close[0][-1])
+        self.assertIn('public-artifact-contract', close[0][-1])
 
     def con_main(self, conclusion, **caso):
         """resume_pending con main-contratos en `conclusion` en main (None = sin ejecuciones legibles)."""

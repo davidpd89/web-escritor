@@ -286,7 +286,8 @@ def close_proposal(number, comment):
     print(f'Closed stale bot proposal #{number}', flush=True)
 
 
-UNRELATED_WORKFLOWS = ('pro-resources-qa.yml', 'convocatorias-browser-qa.yml')
+# QA propia de los datos de lectura: en main, después de fusionar (una fusión con GITHUB_TOKEN no lanza los `push`).
+TRAS_FUSION = ('content-index-check.yml', 'recommendations-browser-qa.yml', 'reading-pinterest-rss-qa.yml')
 
 
 def own_contexts():
@@ -342,12 +343,9 @@ def run(branch, timeout=None):
         publication.gh('api', '--method', 'PUT', f'repos/{repo}/pulls/{pr["number"]}/update-branch',
                        '-f', f'expected_head_sha={pr["headRefOid"]}')
         esperar_cabeza_nueva(branch, pr['headRefOid'])
-    # Las fichas no tocan recursos profesionales ni convocatorias: esos navegadores solo alargaban la cola.
-    # reading-intake-qa ya no se despacha (r23, 02/12): sus tests los corre la puerta obligatoria en el mismo commit.
-    workflows = tuple(dict.fromkeys((*(w for w in publication.WORKFLOWS if w not in UNRELATED_WORKFLOWS),
-                                    'recommendations-browser-qa.yml', 'reading-pinterest-rss-qa.yml')))
     try:
-        publication.publish_generated(branch, allowed_path, workflows, timeout=timeout, deploy_before=True)
+        publication.publish_generated(branch, allowed_path, publication.WORKFLOWS, timeout=timeout, deploy_before=True,
+                                      tras_fusion=TRAS_FUSION)
     except publication.StaleMerge:
         raise
     except RuntimeError as exc:

@@ -72,11 +72,11 @@ def fresh_branch(prefix, cwd=None):
         name, n = f'{base}-r{n}', n + 1
     return name
 
+# Solo lo que exige el ruleset (config/checks-requeridos.json, `pr`), igual que cualquier otra PR. Hasta el 24/12 el
+# publicador se exigía además otros siete flujos (reflow, Pa11y, Lighthouse, visual, índices, enlaces externos…): una web
+# ajena caída o una captura inestable dejaba la noche sin libros. Esa QA corre en main (ADR 0009) y de noche.
 WORKFLOWS = (
     'required-merge-gate.yml',
-    'sitewide-reflow-qa.yml', 'pa11y-baseline.yml', 'lighthouse-ci.yml',
-    'visual-regression-qa.yml', 'pro-resources-qa.yml',
-    'convocatorias-browser-qa.yml', 'content-index-check.yml', 'broken-links.yml',
     # Obligatorio en el ruleset (04/12) y solo escucha pull_request: una PR abierta con GITHUB_TOKEN no lo lanza.
     'pr-marcadores.yml',
 )
@@ -84,14 +84,6 @@ WORKFLOWS = (
 # lleva también public-artifact-contract, que antes era un workflow suelto que repetía el mismo build (06/12).
 REQUIRED_JOBS = {
     'required-merge-gate.yml': ('Required merge gate', 'public-artifact-contract'),
-    'sitewide-reflow-qa.yml': ('reflow-sitewide',),
-    'pa11y-baseline.yml': ('pa11y-baseline',),
-    'lighthouse-ci.yml': ('lighthouse',),
-    'visual-regression-qa.yml': ('Compare against committed baselines',),
-    # Obligatorio en el ruleset: release-readiness de la puerta omite lo que este ya comprueba.
-    # #1890 partió el job en tres grupos de matriz: cada uno es un contexto propio del ruleset.
-    'content-index-check.yml': ('content-indexes (catalogo)', 'content-indexes (paginas)',
-                                'content-indexes (general)'),
     'pr-marcadores.yml': ('Marcadores de salto de CI',),
 }
 
@@ -771,7 +763,7 @@ def publish_generated(branch, allowed_path, workflows, **opciones):
 
 
 def _publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_before=False, pr_wait=120,
-                       ceder_a=(), qa_refreshes=QA_REFRESHES, abiertos):
+                       ceder_a=(), qa_refreshes=QA_REFRESHES, tras_fusion=(), abiertos):
     # La rama acaba como argumento de `gh`: solo ramas generadas, sin espacios ni opciones.
     if not GENERATED_BRANCH.fullmatch(branch):
         raise ValueError(f'Rama no generada: {branch!r}')
@@ -957,7 +949,7 @@ def _publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_
                     remaining = timeout - (time.monotonic() - started)  # descontar la actualización y los sondeos
                     return publish_generated(branch, allowed_path, workflows, timeout=int(remaining),
                                              deploy_before=deploy_before, pr_wait=pr_wait, ceder_a=ceder_a,
-                                             qa_refreshes=qa_refreshes - 1)
+                                             qa_refreshes=qa_refreshes - 1, tras_fusion=tras_fusion)
                 firmas = firmas_deterministas(repo, result['databaseId'])
                 if firmas:  # también tras un reintento: la carga cae por esto y el libro de la noche lo anota
                     anotar_fallo(firmas)
@@ -1025,6 +1017,11 @@ def _publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_
     propio = despachar(repo, 'deploy-pages.yml', 'main', **({'before_sha': pr['baseRefOid']} if deploy_before else {}))
     merged_sha = merged['mergeCommit']['oid']
     print(f'Dispatched Pages after validated merge {merged_sha}', flush=True)
+    for workflow in tras_fusion:  # la QA de lo publicado corre en main y no frena: su rojo lo recoge el pulso
+        try:
+            despachar(repo, workflow, 'main')
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired, RuntimeError, ValueError, KeyError) as error:
+            print(f'::warning::No se pudo lanzar {workflow} en main tras la fusión ({error})', flush=True)
     if deploy_before:
         deadline = recortar_al_job(time.monotonic() + 1800)
         followed = None  # deploy posterior que contiene merged_sha, tras cancelarse el nuestro por concurrencia
