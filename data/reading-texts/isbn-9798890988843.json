@@ -4,51 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Isabel Cañas firma una obra incluida por la editorial en fantasía y terror. La casa de las gardenias (Edición cantos pintados) / The House of Gardenias (Sprayed Edges Edition) se presenta también con título en inglés.",
+      "texto": "La combinación de terror gótico e intriga política interesa a lectores juveniles que buscan protagonistas enfrentadas a relaciones de poder desiguales. Minerva debe encontrar su lugar entre los intereses políticos de Encarnación del Valle y los secretos de su familia.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial",
-        "titulo"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Isabel Cañas aparece en Vintage Espanol con cantos pintados, rasgo que nombra la propia edición en castellano. El título añade The House of Gardenias (Sprayed Edges Edition) como versión inglesa de esa denominación.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, la lectura incorpora situaciones de violencia doméstica, maltrato físico y amenazas sobrenaturales. La protagonista ha sufrido agresiones durante su infancia y se enfrenta posteriormente a la perspectiva de una matanza de rebeldes.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "titulo",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Vintage Espanol registra 304 páginas en tapa blanda para Isabel Cañas, en la edición de cantos pintados. La casa de las gardenias (Edición cantos pintados) / The House of Gardenias (Sprayed Edges Edition) tiene fecha editorial de 2027-01-05.",
+      "modulo": "encaje_documentado",
+      "texto": "El terror sobrenatural se desarrolla dentro de una fortaleza familiar aislada entre montañas. La Casa de las Gardenias funciona como escenario de una amenaza que altera la percepción visual y convierte la propia oscuridad en un peligro.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Los cantos pintados son el rasgo distintivo de esta edición de la primera novela juvenil de Isabel Cañas. Vintage Espanol presenta el texto en castellano, en un volumen de 304 páginas con encuadernación en tapa blanda. El acabado decorativo de los bordes de las páginas identifica esta presentación impresa frente a la versión en audiolibro.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "autores",
-        "titulo",
-        "fecha_publicacion"
+        "formato_edicion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Otros Mundos / Other Worlds Than These (Talisman), de Stephen King y Peter Straub, comparte la presentación bilingüe del título. Dioses pequeños, de Amparo Montejano, aparece sin esa edición de cantos pintados que distingue al libro de Isabel Cañas.",
+      "texto": "La unión de violencia política y elementos sobrenaturales permite establecer un paralelo con Cosamala, de Alana S. Portero. Mientras esta última transforma un crimen de la guerra civil en una historia de brujas, Isabel Cañas sitúa el conflicto alrededor de la restitución de un virrey y una mansión amenazada por fuerzas oscuras.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798890988775",
-        "isbn-9786072683525"
+        "isbn-9788432251436"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1c713dd94762fbc",
-  "origen": "meta-web"
+  "fuente_hash": "a9606b75e88997e0",
+  "origen": "chatgpt-web"
 }

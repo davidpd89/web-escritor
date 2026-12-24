@@ -4,39 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "144 páginas de cuentos de Fiódor M. Dostoievski convienen a quien quiera entrar en su obra sin una novela larga. No encaja con quien busque una trama continuada o un volumen extenso de Austral Editorial.",
+      "texto": "Quienes buscan conocer la narrativa breve de Fiódor M. Dostoievski encontrarán en Cuentos de Fiódor Dostoievski una recopilación de relatos clásicos. Austral Editorial reúne estas piezas en un volumen de 144 páginas, cuya estructura permite abordar las narraciones por separado.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
         "autores",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Austral Editorial lo ofrece en tapa blanda, manejable para leer un cuento cada vez y dejarlo marcado. Al constar solo ese formato, funciona como libro de bolsillo para prestar o llevar encima.",
-      "evidencias": [
         "editorial",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Novela en nueve cartas y otros cuentos: 463 (Libros del Tiempo), de Fiódor M. Dostoievski, también reúne cuentos del mismo autor. Cuentos de Fiódor Dostoievski se presenta en 144 páginas de Austral Editorial.",
+      "texto": "La narrativa breve vincula Cuentos de Fiódor Dostoievski con Los pájaros y otras historias de cine: Relatos que inspiraron grandes películas: 48 (Colección Escolar). El primero reúne textos de un único escritor, mientras que el segundo combina relatos de diferentes autores seleccionados por su relación con el cine.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388032509"
+        "isbn-9791388032189"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa6d99e570c56934",
-  "origen": "meta-web"
+  "fuente_hash": "8d205e7e0f066ebe",
+  "origen": "chatgpt-web"
 }

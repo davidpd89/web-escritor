@@ -1,45 +1,44 @@
 {
   "id": "isbn-9788478887422",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y la Orden del Fénix pertenece a una fase avanzada de la serie fantástica de J.K. Rowling: el título lo identifica como el n.º 5. Su extensión de 896 páginas y su posición dentro de Harry Potter lo sitúan como una lectura juvenil de continuidad, vinculada a las entregas anteriores.",
+      "texto": "896 páginas ocupan Harry Potter y la Orden del Fénix (Harry Potter 5): Harry Potter y la orden del fenix - Español, de J.K. Rowling. El título lo identifica como el n.º 5, así que su lectura presupone el recorrido anterior de Harry Potter antes de llegar a la Orden del Fénix.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Salamandra presenta Harry Potter y la Orden del Fénix en una edición de tapa dura con 896 páginas. El volumen está publicado en castellano y lleva el ISBN 9788478887422, correspondiente a esta presentación de la obra de J.K. Rowling.",
+      "texto": "Salamandra lo publicó en tapa dura el 19 de febrero de 2004, con 896 páginas en castellano. No hay otro formato para esta ficha, por lo que la elección se reduce a aceptar esa encuadernación rígida y esa extensión.",
       "evidencias": [
         "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "autores"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el misterio del príncipe (Harry Potter 6) comparte con Harry Potter y la Orden del Fénix (Harry Potter 5): Harry Potter y la orden del fenix - Español la continuidad narrativa de la serie de J.K. Rowling. Los títulos identifican respectivamente los números 6 y 5, por lo que la diferencia relevante es su posición consecutiva dentro de Harry Potter.",
+      "texto": "Harry Potter y el misterio del príncipe (Harry Potter 6), de J.K. Rowling, continúa la numeración que aquí marca el título con el n.º 5. También se distingue de Harry Potter y la Orden del Fénix (Harry Potter [edición con ilustraciones de Xavier Bonet] 5): La edición perfecta para los lectores más jóvenes, porque aquella incorpora ilustraciones de Xavier Bonet y se orienta expresamente a lectores más jóvenes.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498386363"
+        "isbn-9788498386363",
+        "isbn-9788419275844",
+        "isbn-9788418174605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ffec78cac25eb9c",
-  "origen": "copilot-web"
+  "fuente_hash": "0095f3dd0de410fa",
+  "origen": "meta-web"
 }

@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biblioteca Saint-Exupéry acoge El nuevo viaje de El Principito (ed. tapa blanda) (Biblioteca Saint-Exupéry), de Eloy Moreno, orientado a público juvenil. Con 120 páginas, es una novela corta frente a otras obras juveniles más extensas del autor.",
+      "texto": "Eloy Moreno firma El nuevo viaje de El Principito (Biblioteca Saint-Exupéry) dentro de la narrativa juvenil señalada por Salamandra. Sus 120 páginas sitúan la lectura en un volumen breve vinculado por el título a El Principito.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Salamandra ofrece tapa dura, tapa blanda, Kindle y audiolibro para este título de 120 páginas. La ficha corresponde a tapa blanda, con fecha 2026-06-11.",
+      "texto": "Salamandra lo ofrece en Tapa dura, Tapa blanda, Kindle y Audiolibro. La ficha de 120 páginas corresponde a la Tapa blanda en castellano.",
       "evidencias": [
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "edicion",
-        "fecha_publicacion"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Invisible, también de Eloy Moreno, no lleva en el título la referencia a El Principito ni a Biblioteca Saint-Exupéry. Diferente (edición limitada · Verano) (Campaña | Ahora por menos) se distingue por presentarse como edición limitada de verano.",
+      "texto": "Frente a Invisible, también de Eloy Moreno, este título se presenta ligado a Biblioteca Saint-Exupéry y a El Principito. Redes (Invisible 2) (edición especial) marca su continuidad con el 2 del título, mientras aquí el vínculo declarado es con El Principito.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788416588435",
-        "isbn-9791387652296"
+        "isbn-9788419514486"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e6f577c8854688c",
+  "fuente_hash": "281bf0bde17055f3",
   "origen": "meta-web"
 }

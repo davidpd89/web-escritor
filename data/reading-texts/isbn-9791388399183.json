@@ -4,42 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chanel Miller firma Tengo un nombre en una edición Bolsillo clasificada en biografías y memorias. Sus 400 páginas corresponden a un relato personal adulto, presentado por Blackie Books.",
+      "texto": "Tengo un nombre pertenece al ámbito de las biografías y memorias, con Chanel Miller como autora. La obra está clasificada como no ficción autobiográfica y se presenta como una lectura centrada en una experiencia vital. Blackie Books publica esta versión en castellano dentro de su catálogo de memorias.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Blackie Books lo anuncia como edición Bolsillo, en castellano y tapa dura, con 400 páginas. Esa combinación es la presentación indicada para Tengo un nombre.",
+      "texto": "Tengo un nombre se publica en tapa dura, con una extensión de 400 páginas. Blackie Books presenta esta edición de Chanel Miller en castellano, con fecha editorial del 20 de enero de 2027. El formato corresponde a un volumen impreso con encuadernación rígida.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Cuanta más gente se muere, más ganas de vivir tengo (Biografías y Memorias), de Maruja Torres, comparte el terreno de las memorias, con la muerte en primer plano del título. Quiero estar despierto cuando muera: Diario de un genocidio, de Atef Abu Saif, se presenta como diario, mientras que Chanel Miller titula su libro Tengo un nombre.",
-      "evidencias": [
-        "afines_catalogo",
+        "numero_paginas",
+        "editorial",
         "autores",
-        "titulo"
-      ],
-      "enlaces": [
-        "isbn-9791388279140",
-        "isbn-9791387748302"
+        "idioma",
+        "fecha_publicacion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13da869bb3781c20",
-  "origen": "meta-web"
+  "fuente_hash": "e0fce2e7b25f4797",
+  "origen": "copilot-web"
 }

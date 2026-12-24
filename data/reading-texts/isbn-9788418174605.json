@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788418174605",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y la Orden del Fénix – Gryffindor (Harry Potter [edición del 20º aniversario] 5) pertenece a la serie fantástica de J.K. Rowling y el título lo identifica como el n.º 5. Su extensión de 976 páginas plantea una lectura larga dentro de la continuidad de Harry Potter, especialmente relevante para quienes siguen sus entregas en orden.",
+      "texto": "Gryffindor encabeza la identificación de esta Orden del Fénix, que el título sitúa como el n.º 5 en la edición del 20º aniversario. J.K. Rowling firma un volumen de 976 páginas clasificado en fantasía, juvenil, aventuras y narrativa juvenil.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,33 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 976 páginas de Harry Potter y la Orden del Fénix – Gryffindor (Harry Potter [edición del 20º aniversario] 5) se presentan en tapa dura. Salamandra publicó esta edición en castellano el 11 de noviembre de 2021, con ISBN 9788418174605.",
+      "texto": "976 páginas en tapa dura, en castellano, es lo que publicó Salamandra el 11 de noviembre de 2021 para esta versión Gryffindor. No aparecen tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
         "idioma",
+        "editorial",
         "fecha_publicacion",
-        "isbn13"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la Orden del Fénix (Harry Potter [edición con ilustraciones de Xavier Bonet] 5): La edición perfecta para los lectores más jóvenes comparte con la versión Gryffindor la misma entrega de J.K. Rowling. La diferencia para el lector está en el tratamiento visual: la primera incorpora ilustraciones de Xavier Bonet y se presenta para lectores más jóvenes, mientras que la segunda pertenece a la colección conmemorativa del 20º aniversario.",
+      "texto": "Harry Potter y las reliquias de la muerte - Gryffindor (Harry Potter (edición del 20º aniversario) 7) comparte la casa Gryffindor y el aniversario, aunque su título lo identifica como el n.º 7. Harry Potter y la Orden del Fénix (Harry Potter [edición con ilustraciones de Xavier Bonet] 5): La edición perfecta para los lectores más jóvenes aborda el mismo n.º 5 desde las ilustraciones de Xavier Bonet, no desde Gryffindor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788419275844",
-        "isbn-9788418797415"
+        "isbn-9788418797057",
+        "isbn-9788478887422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8e61debd62e829c",
-  "origen": "copilot-web"
+  "fuente_hash": "a34ec6ee704c859d",
+  "origen": "meta-web"
 }

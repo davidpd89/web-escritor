@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Antonio Muñoz Molina que llevan años leyendo Don Quijote de la Mancha y quieren unir memoria personal e investigación literaria. No encaja con quien busca una edición anotada de la novela o una biografía de Cervantes.",
+      "texto": "El verano de Cervantes: Una escritura desatada (Biblioteca A. Muñoz Molina) está pensado para lectores adultos interesados en Don Quijote y en la formación de la vocación literaria. Antonio Muñoz Molina examina la influencia de Cervantes en otros novelistas mientras incorpora su propia experiencia como lector.",
       "evidencias": [
-        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El verano de Cervantes: Una escritura desatada (Biblioteca A. Muñoz Molina) trata Don Quijote de la Mancha, su peso en la vocación del autor y su huella en Melville, Balzac, Joyce, Thomas Mann y Mark Twain. Antonio Muñoz Molina expone recuerdos de infancia y de lecturas tempranas y la idea de que las ficciones alimentan y pueden confundir la mente, con relevancia ante tecnologías actuales.",
+      "texto": "La influencia de Don Quijote en la historia de la novela constituye el eje de El verano de Cervantes: Una escritura desatada (Biblioteca A. Muñoz Molina). Antonio Muñoz Molina combina investigación literaria y recuerdos personales para relacionar a Cervantes con Melville, Balzac, Joyce, Thomas Mann y Mark Twain, además de examinar cómo la ficción modifica nuestra percepción de la realidad.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,28 +23,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda son 448 páginas para lectura pausada; en Kindle, permite buscar nombres y pasajes. En Audiolibro, también, acompaña la reflexión sobre lectura y ficción sin necesidad de páginas a la vista.",
+      "texto": "Booket ofrece El verano de Cervantes: Una escritura desatada (Biblioteca A. Muñoz Molina) en libro de bolsillo de 448 páginas. También figuran Kindle y audiolibro entre sus formatos, de modo que el ensayo de Antonio Muñoz Molina puede leerse en papel o digitalmente, o escucharse.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El atrevimiento de mirar- Rústica (Ensayo), de Antonio Muñoz Molina, que mira al arte, El verano de Cervantes: Una escritura desatada (Biblioteca A. Muñoz Molina) mira a la novela cervantina. Con Todo lo que era sólido, de Antonio Muñoz Molina, comparte la voz ensayística del autor, pero uno examina el presente cultural y otro la lectura prolongada de Don Quijote de la Mancha.",
+      "texto": "El atrevimiento de mirar (Ensayo) comparte con El verano de Cervantes: Una escritura desatada (Biblioteca A. Muñoz Molina) la escritura ensayística de Antonio Muñoz Molina. El verano de Cervantes: Una escritura desatada (Biblioteca A. Muñoz Molina) estudia Don Quijote mediante recuerdos y análisis literario, mientras que El atrevimiento de mirar (Ensayo) se vincula al ámbito artístico.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417747732",
-        "isbn-9788432215445"
+        "isbn-9788417747732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "011cc7ca124da977",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

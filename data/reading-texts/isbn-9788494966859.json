@@ -1,46 +1,50 @@
 {
   "id": "isbn-9788494966859",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Magallanes da nombre y protagonista al libro de Stefan Zweig. Quien busca seguir a esa figura y un desplazamiento asociado a los viajes tiene el centro de la obra señalado sin rodeos.",
+      "texto": "Stefan Zweig articula Magallanes como una crónica biográfica de exploración marítima, pensada para quienes buscan reconstrucciones históricas centradas en una expedición concreta. El volumen de Capitán Swing Libros reúne 256 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Magallanes, de Stefan Zweig, llega en castellano de la mano de Capitán Swing Libros. El volumen tiene 256 páginas en tapa blanda y fecha de 2020-10-05. El ISBN 9788494966859 identifica esta edición concreta frente a versiones de otras editoriales.",
+      "texto": "Capitán Swing Libros edita Magallanes en tapa blanda con 256 páginas, el único formato registrado para esta ficha. La edición figura en castellano bajo la referencia ISBN 9788494966859.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
         "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amok y El candelabro enterrado son títulos narrativos de Stefan Zweig sin un personaje histórico en portada. Magallanes se aparta de ambos porque anuncia a su protagonista real y lo convierte en eje del volumen.",
+      "texto": "Frente a Américo Vespucio: Relato de un error histórico: 94, de Stefan Zweig, Magallanes desplaza el foco hacia una travesía completa de 256 páginas en Capitán Swing Libros. Con El mundo de ayer: Memorias de un europeo (Clásicos), de Stefan Zweig comparte el pulso documental de Zweig, aunque este último gira en torno al testimonio personal.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021186362",
-        "isbn-9788410900400"
+        "isbn-9788418933578",
+        "isbn-9788495359490",
+        "isbn-9788417346508",
+        "isbn-9788410313835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9ff74e610577eaa",
-  "origen": "meta-web"
+  "fuente_hash": "17f2a3d080f774d9",
+  "origen": "gemini-web"
 }

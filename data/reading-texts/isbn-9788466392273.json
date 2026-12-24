@@ -4,44 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos de fantasía y aventuras que quieran continuar la serie La Torre Oscura de Stephen King. El título identifica esta entrega como la n.º 3, por lo que no es el punto de partida más directo para quien todavía no conoce los volúmenes anteriores.",
+      "texto": "Las tierras baldías pertenece a la narrativa fantástica y de aventuras de Stephen King, con una clasificación comercial vinculada también al terror. Sus 624 páginas constituyen una entrega extensa de La Torre Oscura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Penguin Bolsillo se distingue por sus cantos pintados, un acabado señalado expresamente en el título. Publicada el 16 de julio de 2026, contiene 624 páginas en castellano y mantiene el formato de libro de bolsillo con tapa blanda.",
+      "texto": "Los cantos pintados distinguen la presentación especial de Las tierras baldías publicada por Penguin Bolsillo. El volumen en castellano salió el 16 de julio de 2026 dentro de la campaña dedicada a La Torre Oscura.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "edicion",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 624 páginas en un volumen de bolsillo, aunque su extensión supone un libro relativamente grueso. Esta versión combina la encuadernación flexible con los cantos pintados, de modo que conserva el acabado especial sin recurrir a una cubierta rígida.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "titulo"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La llegada de los tres (La Torre Oscura 2) (edición especial con cantos pintados) (Campaña | Edición con cantos tintados) comparte serie, autor y acabado editorial con Las tierras baldías. El título identifica aquella entrega como la n.º 2 y esta como la n.º 3, por lo que representan posiciones consecutivas dentro de La Torre Oscura.",
+      "texto": "Su antecedente inmediato en la numeración editorial es La llegada de los tres (La Torre Oscura 2) (edición especial con cantos pintados) (Campaña | Edición con cantos tintados). Los dos libros pertenecen a La Torre Oscura y presentan entregas consecutivas de la misma serie de Stephen King.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466392266",
@@ -51,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f35cd6051d7bb38",
+  "fuente_hash": "91379e91869c1e0f",
   "origen": "chatgpt-web"
 }

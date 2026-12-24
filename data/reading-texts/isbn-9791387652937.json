@@ -4,31 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "1416 páginas y el n.º 5 en el título sitúan esta fantasía para quien ya sigue El Archivo de las Tormentas. Quien quiera empezar por una novela breve e independiente puede encontrar aquí una barrera clara.",
+      "texto": "Quienes siguen El Archivo de las Tormentas tienen aquí otra entrega de la narrativa fantástica de Brandon Sanderson. Sus 1416 páginas responden a un interés por las novelas de aventuras de gran extensión.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "1416 páginas pesan menos en Kindle, pensado para leer en pantalla o en el móvil sin cargar el tomo. La tapa blanda mantiene el volumen físico de bolsillo de Penguin Bolsillo para quien subraya, presta o colecciona la serie. El título lo identifica como el n.º 5 de El Archivo de las Tormentas, dato útil al colocarlo junto a los demás. Quien prefiera escuchar no tiene audiolibro en esta ficha.",
-      "evidencias": [
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Ritmo de la Guerra (El Archivo de las Tormentas 4) (Best Seller | Ficción) comparte serie y autor, Brandon Sanderson. El título de este volumen lo identifica como el n.º 5, posterior en la secuencia.",
+      "texto": "La continuidad más próxima dentro de la serie es El Ritmo de la Guerra (El Archivo de las Tormentas 4) (Best Seller | Ficción). La numeración de ambos volúmenes sitúa esa novela inmediatamente antes de Viento y verdad.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788413148649"
@@ -37,6 +27,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc9f8973f9693c55",
-  "origen": "meta-web"
+  "fuente_hash": "a18ad00ba14595f3",
+  "origen": "chatgpt-web"
 }

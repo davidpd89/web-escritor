@@ -4,46 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela corta de amor no correspondido y confidencias durante cuatro noches en San Petersburgo. Quien prefiera una trama con muchos personajes o acción externa encontrará aquí una historia centrada en un joven solitario y Nástenka.",
+      "texto": "El enamoramiento idealizado y la necesidad de sentirse correspondido definen el interés de esta novela corta. Su protagonista interpreta los encuentros con Nástenka desde sus propias expectativas, mientras ella permanece pendiente de otra persona, lo que sitúa el conflicto en la desigualdad de sus deseos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura íntima sobre ilusionarse pronto y confundir el deseo con lo que ocurre. El conflicto nace de la condición de que él no debe enamorarse mientras ella espera a alguien que no llega.",
+      "texto": "Los paseos nocturnos por San Petersburgo articulan una narración concentrada en cuatro noches. Las conversaciones entre los protagonistas sostienen una historia íntima de tono melancólico, condicionada por el compromiso del joven de no enamorarse.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Alianza Editorial se distingue por las ilustraciones de Nuria Riaza y por presentarse en tapa dura. Tiene 112 páginas, un formato breve para una novela corta ilustrada.",
+      "texto": "Nuria Riaza aporta las ilustraciones de esta versión del clásico de Fiódor Dostoyevski, centradas en la intimidad emocional del protagonista. Alianza Editorial publica el volumen ilustrado en tapa dura, con 112 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "edicion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura se conservan las ilustraciones de Nuria Riaza en papel y el volumen sirve también como regalo. En Kindle se lleva en el móvil para leer las 112 páginas en trayectos, y en audiolibro se puede escuchar sin mirar la página.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El doble, también de Fiódor Dostoyevski, esta historia pone el foco en el deseo de amar durante cuatro noches. El doble se centra en Yákov Petróvich Goliadkin, un funcionario solitario de San Petersburgo marcado por la inseguridad y la desconfianza.",
+      "texto": "El doble comparte con esta novela la ambientación en San Petersburgo y la presencia de un protagonista marcado por la soledad. Mientras que el funcionario de El doble vive condicionado por la inseguridad y la desconfianza, el joven enamorado de Noches blancas encuentra refugio en sus expectativas sentimentales.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388472152"
@@ -52,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2e83913d1c5767d",
-  "origen": "meta-web"
+  "fuente_hash": "a0088ff189d7dc85",
+  "origen": "chatgpt-web"
 }

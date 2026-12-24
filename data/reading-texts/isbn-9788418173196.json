@@ -1,47 +1,45 @@
 {
   "id": "isbn-9788418173196",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack Harry Potter - La serie completa: Harry Potter [ versión en español] reúne la serie completa de fantasía y aventuras de J.K. Rowling. Su presentación como pack responde a quien busca el conjunto de Harry Potter en castellano, dentro de una colección clasificada para público infantil y juvenil.",
+      "texto": "Pack Harry Potter - La serie completa: Harry Potter [ versión en español] anuncia en su propio título un pack de la serie completa en español. J.K. Rowling figura como autora y la clasificación lo sitúa en fantasía, juvenil y aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo presenta Pack Harry Potter - La serie completa: Harry Potter [ versión en español] como una edición de bolsillo en tapa blanda. La ficha editorial indica 320 páginas, publicación el 22 de octubre de 2020 e ISBN 9788418173196 para esta referencia en castellano.",
+      "texto": "Penguin Bolsillo firma esta salida del 22 de octubre de 2020 en libro de bolsillo, con tapa blanda como formato disponible. La ficha le asigna 320 páginas y castellano como idioma, datos que conviene contrastar con la idea de serie completa del título.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "fecha_publicacion",
         "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion",
-        "isbn13",
-        "idioma"
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche de lujo Harry Potter (Harry Potter [edición con la portada ilustrada por Jonny Duddle]) comparte con Pack Harry Potter - La serie completa: Harry Potter [ versión en español] la presentación conjunta de obras de J.K. Rowling. El primero destaca su formato de estuche de lujo y la portada ilustrada por Jonny Duddle; el segundo se identifica como pack de la serie completa en español y pertenece a Penguin Bolsillo.",
+      "texto": "Estuche de lujo Harry Potter (Harry Potter [edición con la portada ilustrada por Jonny Duddle]) también agrupa Harry Potter, pero se presenta como estuche de lujo con portada de Jonny Duddle. Este pack, en cambio, se anuncia como la serie completa en versión en español y sale en Penguin Bolsillo. Harry Potter y el prisionero de Azkaban (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 3) se limita al título que se identifica como el n.º 3.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788418796487"
+        "isbn-9788418796487",
+        "isbn-9788418173028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ce1ad17560076a1",
-  "origen": "copilot-web"
+  "fuente_hash": "248b90c562e83cce",
+  "origen": "meta-web"
 }

@@ -4,55 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 1 de Harry Potter, con ilustraciones de Xavier Bonet, pensado para quienes inician la serie de J.K. Rowling en castellano. Cuenta con 288 páginas en Salamandra. Resulta apropiado para lectores jóvenes que buscan la puerta de entrada ilustrada de esta colección.",
+      "texto": "Para el público infantil interesado en la fantasía y las aventuras de J.K. Rowling, Harry Potter y la piedra filosofal reúne ambas modalidades narrativas. La lectura tiene una extensión de 288 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Xavier Bonet firma las ilustraciones de esta edición de Salamandra publicada el 2024-06-06 bajo el ISBN 9788419275806. Suma 288 páginas en tapa dura en español. Su rasgo propio es combinar el primer volumen con el trabajo gráfico de esa tirada.",
+      "texto": "Las ilustraciones de Xavier Bonet distinguen esta versión de Harry Potter y la piedra filosofal publicada por Salamandra. El volumen apareció el 6 de junio de 2024, en castellano y con encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "isbn13",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el formato disponible en esta ficha de Salamandra, con 288 páginas. No contempla alternativas en tapa blanda, Kindle o audiolibro para este ISBN.",
-      "evidencias": [
-        "formato_edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Harry Potter y la cámara secreta (Harry Potter [edición con ilustraciones de Xavier Bonet] 2): La edición perfecta para los lectores más jóvenes, conserva el ilustrador y la editorial, pero cambia del n.º 1 al n.º 2 de la serie. Con Harry Potter y la piedra filosofal (edición Gryffindor del 20º aniversario) (Harry Potter 1): Valor · Coraje · Audacia (Español), coincide en el primer libro de J.K. Rowling aunque adopta otra conmemoración y diseño.",
+      "texto": "Harry Potter y la piedra filosofal (edición MinaLima) (Harry Potter [ediciones ilustradas interactivas] 1): Un precioso libro regalo profusamente ... y repleto de mágicas sorpresas interactivas presenta la misma novela mediante una propuesta visual interactiva. La diferencia entre ambas versiones reside en el planteamiento de las ilustraciones, con Xavier Bonet en este volumen y los elementos interactivos en la edición MinaLima.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419275813",
         "isbn-9788498388879",
-        "isbn-9788418174070"
+        "isbn-9788418174070",
+        "isbn-9788498382662"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c986867c65b5726e",
-  "origen": "gemini-web"
+  "fuente_hash": "b6f6cfc1df94667a",
+  "origen": "chatgpt-web"
 }

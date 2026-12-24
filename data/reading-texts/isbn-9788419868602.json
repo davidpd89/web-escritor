@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luna Lovegood identifica esta entrega infantil de Pocket Potters, vinculada al universo de Harry Potter. La obra de J.K. Rowling tiene 32 páginas y presenta un volumen breve dentro de una colección organizada alrededor de personajes de la serie.",
+      "texto": "Luna Lovegood protagoniza el título de este Pocket Potters de J.K. Rowling. Está clasificado en Fantasía e Infantil y juvenil, con 32 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen Pocket Potters - Luna Lovegood (Harry Potter) tiene 32 páginas encuadernadas en tapa dura. Salamandra lo publica en castellano con fecha editorial de 2026-02-26, dentro de la colección Pocket Potters y con Luna Lovegood como personaje identificado en el título.",
+      "texto": "Pocket Potters - Luna Lovegood (Harry Potter) se publica en tapa dura con Salamandra, en castellano. La edición tiene 32 páginas, fecha de 26 de febrero de 2026 e ISBN 9788419868602. Esos tres datos identifican la versión disponible para elegir.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
+        "formatos_disponibles",
         "editorial",
         "idioma",
+        "numero_paginas",
         "fecha_publicacion",
-        "formatos_disponibles"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pocket Potters - Hermione Granger (Harry Potter) pertenece a la misma colección que Pocket Potters - Luna Lovegood (Harry Potter), ambas obras de J.K. Rowling. Los títulos comparten su planteamiento centrado en personajes de Harry Potter, pero uno identifica a Hermione Granger y el otro a Luna Lovegood.",
+      "texto": "Comparado con Pocket Potters - Dobby: 7 (Harry Potter), este título mantiene Pocket Potters y cambia el personaje central a Luna Lovegood. Los dos llevan Harry Potter en el título y a J.K. Rowling como autora. Aquí la extensión es de 32 páginas, un dato concreto para situarlo junto al volumen de Dobby.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788419868596",
-        "isbn-9788419868442",
+        "isbn-9788419868855",
+        "isbn-9788419868862",
         "isbn-9788419868459",
         "isbn-9788419868435"
       ]
@@ -43,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b067829c8356324",
-  "origen": "copilot-web"
+  "fuente_hash": "2bf93da89c1dc978",
+  "origen": "meta-web"
 }

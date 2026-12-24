@@ -4,35 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Javier Marías en 104 páginas y moverse entre poesía, relatos y ensayo sin comprometerse con una novela. La edición de Alfaguara en tapa blanda lo sitúa como lectura breve para sesiones cortas. No encaja con quien busque una trama larga y continuada ni con quien prefiera ficción extensa.",
-      "evidencias": [
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Si yo amaneciera otra vez (Hispánica) solo está en tapa blanda, en la edición de Alfaguara, sin alternativa en Kindle entre los formatos disponibles. Con 104 páginas de Javier Marías, entre poesía, relatos y ensayo, se lleva en un bolso pequeño, se lee en trayectos cortos y se relee por pasajes sin cargar un volumen grueso. Encaja con quien subraya en papel o lo regala como lectura breve; quien lea solo en el móvil tendrá que asumir el ejemplar físico.",
+      "texto": "Los lectores interesados en la poesía estadounidense encuentran en Si yo amaneciera otra vez (Hispánica) una faceta de la producción literaria de Javier Marías. Sus 104 páginas corresponden a un volumen que Alfaguara sitúa entre la poesía, los relatos y el ensayo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "autores",
-        "sinopsis_editorial"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Desde que te vi morir (Hispánica) por autor y colección, aunque este es más breve. Miramientos (Hispánica) también es de Javier Marías, pero cambia el título y el enfoque que anuncia.",
+      "texto": "Desde que te vi morir (Hispánica) y Miramientos (Hispánica) permiten continuar la lectura de Javier Marías dentro de la misma línea editorial. El rasgo distintivo de Si yo amaneciera otra vez (Hispánica) es su vinculación con la tradición poética estadounidense.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "genero_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788420477695",
@@ -42,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f150ab4ecfe6d8f",
-  "origen": "meta-web"
+  "fuente_hash": "7c2697b44edbd4a6",
+  "origen": "chatgpt-web"
 }

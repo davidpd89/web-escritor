@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Veinticuatro horas en la vida de una mujer: 6 condensa su marco temporal en el título, con Stefan Zweig como autor. En 104 páginas se lee como narrativa breve, no como novela extensa.",
+      "texto": "Veinticuatro horas en la vida de una mujer: 6 condensa su relato en 104 páginas de Stefan Zweig. El título lo identifica como el n.º 6 y encaja con lectores que buscan una pieza breve de corte clásico sin comprometerse con un tomo largo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Veinticuatro horas en la vida de una mujer: 6, de Stefan Zweig, consta en Editorial Acantilado con ISBN 9788495359391 y fecha 29 de agosto de 2001. Se ofrece solo en tapa blanda, con 104 páginas en castellano, una extensión breve frente a sus volúmenes memorialísticos.",
+      "texto": "Editorial Acantilado edita Veinticuatro horas en la vida de una mujer: 6 en tapa blanda, el único formato registrado. Cuenta con 104 páginas en castellano y vio la luz el 29 de agosto de 2001.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "isbn13",
-        "sinopsis_editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Veinticuatro horas en la vida de una mujer: Edición con prólogo y notas repite el título principal y añade prólogo y notas frente a esta versión numerada 6. Mendel el de los libros: 33 cambia a la mujer del título por Mendel y los libros.",
+      "texto": "Veinticuatro horas en la vida de una mujer: Edición con prólogo y notas, de Stefan Zweig comparte la misma historia base, pero añade aparato crítico frente a la edición de 104 páginas. Novela de ajedrez: 10, de Stefan Zweig mantiene el pulso breve de Stefan Zweig con otro foco argumental.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "numero_paginas",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788410903838",
-        "isbn-9788496834903"
+        "isbn-9788495359452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "664fd29dc07ee073",
-  "origen": "meta-web"
+  "fuente_hash": "a9567dc808df5ff6",
+  "origen": "gemini-web"
 }

@@ -4,29 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieran dos textos de Fiódor M. Dostoievski reunidos: Noches blancas y El pequeño héroe, en 160 páginas. Es una vía breve para acercarse al autor sin una novela larga. No encaja con quien busque una sola historia extensa y continua.",
+      "texto": "Noches blancas · El pequeño héroe (Clásica) responde al interés por conocer varias piezas de la narrativa clásica de Fiódor M. Dostoievski en una misma lectura. El volumen de Austral Editorial reúne ambas obras en 160 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Austral Editorial viene en tapa blanda, con 160 páginas. Su extensión breve facilita llevarlo, leer un texto y dejar el otro para otra sesión. No hay alternativa en Kindle ni en audio entre los formatos disponibles.",
-      "evidencias": [
         "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cuentos de Fiódor Dostoievski, de Fiódor M. Dostoievski, por reunir textos breves del mismo autor. Se diferencia porque aquí el título nombra Noches blancas · El pequeño héroe (Clásica).",
+      "texto": "Cuentos de Fiódor Dostoievski comparte con Noches blancas · El pequeño héroe (Clásica) la posibilidad de conocer varias narraciones del escritor dentro de un mismo volumen. El rasgo distintivo de Noches blancas · El pequeño héroe (Clásica) es que reúne específicamente las dos obras identificadas en su título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408320449"
@@ -35,6 +29,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1eadd42b4e635410",
-  "origen": "meta-web"
+  "fuente_hash": "653f32230b6dac4a",
+  "origen": "chatgpt-web"
 }

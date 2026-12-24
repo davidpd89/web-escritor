@@ -4,45 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pier Paolo Pasolini reúne aquí una Antología poética de 640 páginas, publicada por Galaxia Gutenberg en castellano. La extensión marca la diferencia: no es un poemario breve, sino un volumen antológico para leer a Pier Paolo Pasolini con amplitud. La fecha editorial recogida es 2026-09-30.",
+      "texto": "Pier Paolo Pasolini reúne su poesía en La insomne felicidad. Antología poética (POESÍA), según el propio título. Las 640 páginas indican una antología extensa, no una selección corta.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Galaxia Gutenberg publica las 640 páginas de La insomne felicidad en tapa blanda, con fecha 2026-09-30. Es un volumen grueso en castellano y no consta en Kindle ni en audiolibro entre los formatos disponibles. Quien lo elija asume, por tanto, esa única presentación impresa de la Antología poética de Pier Paolo Pasolini.",
+      "texto": "640 páginas en Tapa blanda componen la propuesta de Galaxia Gutenberg en castellano. Es el único formato recogido.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "fecha_publicacion",
-        "sinopsis_editorial",
-        "autores"
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No pudimos ser amables. Antología poética (1916-1956) (POESÍA) también es una antología, pero de Bertolt Brecht y con fechas en el título. Antologia Poetica-Machado, de Antonio Machado, ofrece el contraste de otro autor antologado frente a Pier Paolo Pasolini.",
+      "texto": "No pudimos ser amables. Antología poética (1916-1956) (POESÍA), de Bertolt Brecht, comparte la forma de antología poética y la marca POESÍA. La de Pier Paolo Pasolini se titula La insomne felicidad y no lleva años en el título, frente al 1916-1956 de Bertolt Brecht.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788419392329",
-        "isbn-9788476401552",
-        "isbn-9788477894421"
+        "isbn-9788408216605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "978dbd0b51e1b738",
+  "fuente_hash": "a12592d1dbb31bd1",
   "origen": "meta-web"
 }

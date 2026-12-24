@@ -4,49 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La relación entre Fermina Daza y Florentino Ariza se extiende durante más de sesenta años y sitúa el paso del tiempo en el centro de la lectura. Gabriel García Márquez construye una historia sentimental marcada por la espera, el amor no correspondido y los cambios que experimentan sus protagonistas.",
+      "texto": "Los lectores interesados en las relaciones sentimentales que evolucionan durante toda una vida encontrarán en Fermina Daza y Florentino Ariza dos trayectorias marcadas por el paso del tiempo. La historia abarca más de sesenta años y explora distintas manifestaciones del amor.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El amor en los tiempos del cólera utiliza recursos del folletín sentimental para narrar una relación prolongada durante décadas. El escenario es una localidad portuaria del Caribe, y Gabriel García Márquez combina la sucesión cronológica de los acontecimientos con elementos próximos al mito y la leyenda.",
+      "texto": "La ambientación caribeña combina los recursos del folletín sentimental con una narrativa próxima al mito y la leyenda. Los olores y sabores tropicales adquieren presencia en una prosa que transforma el entorno portuario en parte fundamental del relato.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Los cantos pintados y la encuadernación en tapa dura distinguen esta presentación especial de Penguin Bolsillo. Recupera en castellano la novela de Gabriel García Márquez centrada en la relación sentimental entre Fermina Daza y Florentino Ariza.",
       "evidencias": [
         "titulo",
+        "edicion",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Los cantos pintados caracterizan la edición especial de El amor en los tiempos del cólera, de Gabriel García Márquez. Penguin Bolsillo publica este volumen en castellano y tapa dura, con fecha editorial 2027-04-08.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El amor en los tiempos del cólera cuenta con cuatro opciones: tapa dura, tapa blanda, Kindle y audiolibro. Las dos primeras son ediciones impresas con distinta encuadernación; Kindle ofrece el texto digital y el audiolibro permite escuchar la narración.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Crónica de una muerte anunciada (Best Seller | Ediciones Conmemorativas) comparte con El amor en los tiempos del cólera la autoría de Gabriel García Márquez. Sin embargo, la primera parte del anuncio de la muerte de Santiago Nasar, mientras que la segunda desarrolla durante décadas la relación entre Fermina Daza y Florentino Ariza.",
+      "texto": "Crónica de una muerte anunciada (Best Seller | Ediciones Conmemorativas) comparte el interés por construir una narración alrededor de un destino personal. Mientras la historia de Santiago Nasar parte del anuncio de su muerte, la de Fermina Daza y Florentino Ariza desarrolla las consecuencias de una relación sentimental prolongada durante décadas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466395137"
@@ -55,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ec21581f1d1b9d2",
-  "origen": "copilot-web"
+  "fuente_hash": "5565a7ed79b39603",
+  "origen": "chatgpt-web"
 }

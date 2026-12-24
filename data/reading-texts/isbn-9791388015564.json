@@ -4,38 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "2304 páginas de Jane Austen en Las obras maestras de Jane Austen (Cofanetto) encajan con quien quiere varias obras reunidas en tapa blanda. Quien busque una sola novela breve chocará con esa extensión total.",
+      "texto": "Una recopilación de 2304 páginas permite abordar la producción narrativa de Jane Austen con mayor amplitud que mediante una novela individual. El conjunto publicado por Newton Compton Editores interesa especialmente a lectores adultos que desean reunir varios clásicos de la autora en castellano.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
         "titulo",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Hay tapa blanda como único formato registrado para 2304 páginas, un volumen pensado más para casa que para llevar a diario. Sin Kindle, quien lea en el móvil tendrá que asumir ese grosor impreso.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mansfield Park (Clásicos) ofrece una sola novela de Jane Austen frente a este conjunto de obras maestras. Sentido y sensibilidad (VINTAGE) también separa un título concreto, mientras aquí el atractivo es la reunión en un cofanetto.",
+      "texto": "Sanditon: Nueva traducción al español: 84 (Clasicos en espanol) ofrece una aproximación específica a la narrativa de Jane Austen mediante un fragmento novelístico acompañado de un prólogo. Lady Susan (Clásicos ilustrados) permite explorar otro título individual de su producción con una presentación ilustrada, a diferencia del planteamiento recopilatorio de Las obras maestras de Jane Austen (Cofanetto).",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410481206",
-        "isbn-9791387788377"
+        "isbn-9781836472674",
+        "isbn-9791387752132",
+        "isbn-9781836472704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f7d8991f42e7957",
-  "origen": "meta-web"
+  "fuente_hash": "0a5fd503495e670b",
+  "origen": "chatgpt-web"
 }

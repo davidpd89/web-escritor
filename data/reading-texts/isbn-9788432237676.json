@@ -4,43 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "H. P. Lovecraft sitúa el horror en unas montañas asociadas a la locura, según el propio título. Quien lee terror clásico en piezas de 192 páginas tiene aquí una obra autónoma de Austral Editorial.",
+      "texto": "Para quienes buscan clásicos de H. P. Lovecraft, En las montañas de la locura ofrece una lectura de 192 páginas. Austral Editorial publica este título dentro de su catálogo de narrativa clásica en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Austral Editorial reúne En las montañas de la locura en tapa dura, con 192 páginas en castellano. Su ISBN es 9788432237676 y la publicación data del 2021-02-03. No figuran tapa blanda ni Kindle entre los formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La llamada de Cthulhu, de H. P. Lovecraft, comparte autor y universo de terror, pero su título apunta a Cthulhu. En las montañas de la locura desplaza el foco a un escenario montañoso.",
+      "texto": "Dentro de la narrativa de H. P. Lovecraft, Cuentos de H. P. Lovecraft reúne varios textos breves del escritor. En las montañas de la locura presenta un título concreto de su producción narrativa en un volumen de 192 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788445012666"
+        "isbn-9788445020616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a6703c5de598387",
-  "origen": "meta-web"
+  "fuente_hash": "ac243212c4e888ff",
+  "origen": "chatgpt-web"
 }

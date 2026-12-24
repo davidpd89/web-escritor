@@ -4,42 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes disfrutan de las novelas de fantasía extensas tienen aquí una lectura de 800 páginas perteneciente al Cosmere. Su extensión resulta menos adecuada para quienes prefieren historias breves o buscan terminar un libro en pocas sesiones.",
+      "texto": "Los lectores interesados en explorar el Cosmere de Brandon Sanderson encuentran en Elantris una novela de fantasía y aventuras. También responde al interés por coleccionar las publicaciones especiales de este universo narrativo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Los cantos tintados y la encuadernación en tapa dura caracterizan esta edición especial limitada de Penguin Bolsillo. El volumen contiene 800 páginas en castellano y combina la presentación de colección con el formato de novela.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 800 páginas en tapa dura favorecen una lectura pausada en casa frente al transporte diario del ejemplar. El acabado con cantos tintados también responde a un uso de colección, exposición en la estantería o regalo.",
+      "modulo": "esta_edicion",
+      "texto": "Los cantos tintados distinguen esta publicación especial limitada de Elantris. Penguin Bolsillo reúne la novela en un volumen de 800 páginas, encuadernado en tapa dura y publicado en castellano.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Hombre Iluminado: Una novela del Cosmere comparte con este libro la autoría de Brandon Sanderson y su pertenencia al mismo universo fantástico. Elantris (edición especial limitada): Una novela del Cosmere (Campaña | Edición con cantos tintados) añade el atractivo material de una presentación específicamente concebida como edición de colección.",
+      "texto": "El Hombre Iluminado: Una novela del Cosmere comparte con Elantris el universo fantástico de Brandon Sanderson. Para quienes coleccionan obras del Cosmere, Elantris ofrece una presentación especial limitada de 800 páginas con cantos tintados.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419260123"
@@ -48,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08b003d8c3577831",
+  "fuente_hash": "909a20cdaa1764f1",
   "origen": "chatgpt-web"
 }

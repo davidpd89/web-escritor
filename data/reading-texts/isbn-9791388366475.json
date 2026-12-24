@@ -1,41 +1,52 @@
 {
   "id": "isbn-9791388366475",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Asesores fiscales, directores financieros y profesionales vinculados a la tributación disponen aquí de un compendio de referencia. Integra novedades normativas, doctrinales y jurisprudenciales con más de 24.700 citas para resolver consultas de aplicación directa.",
+      "texto": "Asesores fiscales, directores financieros y profesionales del tributo forman el público principal de Memento Fiscal 2027. La obra responde a consultas técnicas de aplicación inmediata respaldadas por más de 24.700 citas normativas, jurisprudenciales y doctrinales.",
       "evidencias": [
         "titulo",
-        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Toda la fiscalidad vigente se sistematiza en un único volumen con ejemplos prácticos y actualización respecto a la edición anterior. Incorpora el servicio web Extras Mementos en www.efl.es y alertas semanales por correo electrónico sobre cambios marginales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dos mil doscientas noventa páginas en tapa blanda reúnen todo el análisis fiscal en un solo tomo, sin alternativa en otro formato. Incluye acceso al servicio Extras Mementos en www.efl.es y alertas semanales por correo electrónico.",
+      "texto": "Tapa blanda de 2290 páginas define la única edición disponible en el catálogo para Memento Fiscal 2027, editada por Lefebvre en castellano. Su fecha de publicación editorial figura el 11 de marzo de 2027.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Memento Cierre Fiscal-Contable. Ejercicio 2026, de Lefebvre, comparte el enfoque de apoyo a la toma de decisiones, pero abarca toda la fiscalidad en lugar de centrarse en la planificación del cierre del ejercicio. Respecto a Formularios Prácticos Concursales 2027, de Lefebvre, prioriza el análisis normativo y jurisprudencial frente a modelos documentales de tramitación.",
+      "texto": "Dentro de la misma firma, Memento Cierre Fiscal-Contable. Ejercicio 2026, de Lefebvre, acota la planificación del cierre contable y fiscal de 2026, en tanto que Memento Fiscal 2027 abarca el conjunto del ordenamiento tributario. Por su parte, Memento Concursal 2027, de Lefebvre, se concentra en concursos de acreedores y procedimientos preconcursales.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388366055",
-        "isbn-9791388366154"
+        "isbn-9791388366147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc3d809e0e0018a2",
+  "fuente_hash": "9f02845c77e92eb0",
   "origen": "gemini-web"
 }

@@ -4,40 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica dispuestos a seguir una obra de 640 páginas de Julia Navarro. Quien prefiera lecturas breves o ajenas al pasado encontrará en esa extensión y en el género sus principales barreras.",
+      "texto": "Quienes buscan ficción vinculada a la historia tienen en El niño que perdió la guerra (Julia Navarro) una novela de narrativa contemporánea. Sus 640 páginas corresponden a una lectura de extensión considerable.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Penguin Bolsillo permite leer sus 640 páginas en papel y prestarlo o conservarlo en la estantería. En Kindle, ese mismo volumen se traslada al móvil o al lector electrónico sin cargar con el ejemplar.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Una familia moderna, de Julia Navarro, por la autoría compartida, aunque ese título centra su presentación en Martha y Thomas. Una historia compartida: Con ellos, sin ellos, por ellos, frente a ellos (Julia Navarro) también lleva su firma, mientras que El niño que perdió la guerra (Julia Navarro) se sitúa en la novela histórica.",
+      "texto": "Una familia moderna y El niño que perdió la guerra (Julia Navarro) pertenecen a la producción narrativa de Julia Navarro. La primera gira alrededor de la familia de Martha y Thomas, mientras que la segunda combina narrativa contemporánea e historia.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466389198",
-        "isbn-9788401033797",
-        "isbn-9788466374897"
+        "isbn-9788401033797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad4fd72566c03fb4",
-  "origen": "meta-web"
+  "fuente_hash": "fed1296af37b2c70",
+  "origen": "chatgpt-web"
 }

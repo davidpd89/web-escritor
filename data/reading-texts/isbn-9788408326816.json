@@ -4,40 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Bram Stoker en una edición extensa de 576 páginas en castellano. Drácula, en tapa blanda, pide constancia y sesiones largas más que una primera aproximación breve. Quien busque una versión corta, juvenil o para terminar en un fin de semana encontrará aquí un volumen considerablemente más largo.",
+      "texto": "Quienes buscan clásicos de la literatura de terror en castellano tienen en Drácula una obra de Bram Stoker publicada por Austral Editorial. Sus 576 páginas corresponden a una presentación en tapa blanda de la novela.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "idioma",
         "titulo",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda, pese a las 576 páginas. Resulta más flexible y menos pesada que una tapa dura de extensión parecida, pero su grosor sigue pidiendo leerlo sobre todo en casa. Para trayectos diarios ocupa mucho en el bolso y la cubierta flexible se marca con más facilidad.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Drácula: 65 (Piel de clásicos), también de Bram Stoker. Esta edición, titulada Drácula, llega a 576 páginas en tapa blanda, frente a una presentación en tapa dura.",
+      "texto": "La narrativa de terror de Bram Stoker comparte espacio literario con Cuentos de terror, de Edgar Allan Poe. Drácula ofrece una historia de extensión novelística, mientras que el volumen de Edgar Allan Poe reúne narraciones breves del mismo género.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788497945356"
+        "isbn-9788467083927"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca3a5855e799ee60",
-  "origen": "meta-web"
+  "fuente_hash": "b69df5ee8d010c07",
+  "origen": "chatgpt-web"
 }

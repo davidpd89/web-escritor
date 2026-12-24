@@ -1,48 +1,52 @@
 {
   "id": "isbn-9786073872096",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ensayo Las Otras / The Others, de Alia Trabucco Zerán, se dirige a lectores interesados en la prosa reflexiva de extensión media, con 224 páginas. Su lanzamiento editorial está fijado para el 2027-03-16 bajo el sello Lumen Press. Queda lejos de quienes busquen guías prácticas o tramas de entretenimiento rápido.",
+      "texto": "Las Otras / The Others responde al interés por interpretar las tensiones sociales contemporáneas desde una perspectiva literaria. Alia Trabucco Zerán combina experiencias personales, recuerdos y lecturas para examinar cuestiones relacionadas con el feminismo y la memoria ancestral.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "fecha_publicacion",
-        "editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lumen Press publica la edición en castellano en tapa blanda con 224 páginas, junto a disponibilidad en Kindle y audiolibro. La tapa blanda ofrece el recorrido paginado completo de la obra, en tanto que Kindle y audiolibro adaptan la lectura a soporte electrónico o escucha. El ISBN 9786073872096 identifica esta publicación fechada el 2027-03-16.",
+      "modulo": "esta_edicion",
+      "texto": "Lumen Press publica en castellano esta recopilación de aproximadamente quince ensayos de Alia Trabucco Zerán. El volumen impreso reúne los textos en 224 páginas y lleva como título Las Otras / The Others.",
       "evidencias": [
         "editorial",
         "idioma",
-        "formato_edicion",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "isbn13",
-        "fecha_publicacion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El poder del lenguaje para dar visibilidad o borrar determinadas realidades constituye una de las cuestiones examinadas. La autora también reflexiona sobre la censura, los neofascismos, la situación palestina y la relación entre el cuerpo y el islam.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En relación con Las homicidas (Ensayo), de Alia Trabucco Zerán, mantiene la misma voz autoral y una arquitectura de ensayo centrada en problemáticas sociales. Respecto a Bitácora de una escribidora, de Soledad Morillo Belloso, se distancia por no plantearse como registro diario de oficio, sino como pieza ensayística unitaria. Con La resta / The Remainder (Narrativa), también de Alia Trabucco Zerán, contrasta el tratamiento ensayístico frente al desarrollo novelesco.",
+      "texto": "La actualidad como epidemia: Teoría política y crítica cultural del presente (Ensayo) comparte con Las Otras / The Others el examen crítico de la sociedad contemporánea. Mientras Luis Gonzalo Díez recurre a Balzac para interpretar fenómenos intelectuales difundidos por redes y medios, Alia Trabucco Zerán incorpora vivencias propias y reflexiones sobre la circulación digital de imágenes.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426407573",
-        "isbn-9788426426154",
-        "isbn-9780557781805"
+        "isbn-9791388236488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "586e355d2cb9eab5",
-  "origen": "gemini-web"
+  "fuente_hash": "79c853ccb683840a",
+  "origen": "chatgpt-web"
 }

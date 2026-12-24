@@ -4,52 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "112 páginas contienen las veinticuatro horas que Stefan Zweig pone en el título de esta narración. Editorial Letra Minúscula la fecha el 29 de agosto de 2025 y la acompaña con prólogo y notas. Encaja con quien quiere un relato breve ordenado por un plazo de un día y con apoyo editorial.",
+      "texto": "Stefan Zweig concentra en Veinticuatro horas en la vida de una mujer: Edición con prólogo y notas un relato breve de 112 páginas centrado en un lapso decisivo. Resulta adecuado para quienes prefieren piezas cortas con contexto editorial antes que novelas extensas.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
         "autores",
-        "editorial",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Veinticuatro horas en la vida de una mujer se distingue aquí por el prólogo y las notas que anuncia Editorial Letra Minúscula. Son 112 páginas en tapa blanda, fechadas el 29 de agosto de 2025 y en castellano. El rasgo propio no es el soporte, sino ese acompañamiento al texto de Stefan Zweig.",
+      "texto": "Editorial Letra Minúscula edita este volumen de 112 páginas en castellano, publicado el 29 de agosto de 2025, con prólogo y notas. El aparato crítico acompaña al texto de Stefan Zweig dentro de una tirada en tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
         "idioma",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "112 páginas componen la tapa blanda de Editorial Letra Minúscula. Los formatos disponibles no incluyen Kindle ni audiolibro.",
+      "texto": "Tapa blanda es la única opción recogida para Veinticuatro horas en la vida de una mujer: Edición con prólogo y notas, con 112 páginas de Editorial Letra Minúscula. Tampoco figuran alternativas digitales ni en audio asociadas a esta referencia.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El candelabro enterrado propone un objeto enterrado como centro del título, no un día en la vida de una mujer. Cuentos de Stefan Zweig agrupa cuentos, mientras que aquí se sigue una sola historia con prólogo y notas.",
+      "texto": "Veinticuatro horas en la vida de una mujer: 6 corresponde al mismo título de Stefan Zweig pero sin el prólogo y las notas explicitados en esta edición de 112 páginas. Amok mantiene la prosa breve del autor, aunque traslada el conflicto a un marco narrativo distinto del episodio de veinticuatro horas.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410900400",
-        "isbn-9788408320463"
+        "isbn-9788495359391",
+        "isbn-9781021186362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a1d520c432a07c1",
-  "origen": "meta-web"
+  "fuente_hash": "b8949882d606752f",
+  "origen": "gemini-web"
 }

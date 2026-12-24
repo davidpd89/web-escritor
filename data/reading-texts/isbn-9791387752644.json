@@ -4,40 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Simone Weil y busca lectura de filosofía y ensayo en 128 páginas. No encaja con quien quiere novela histórica o narrativa larga de ficción.",
+      "texto": "Quienes buscan una aproximación breve al pensamiento filosófico de Simone Weil encuentran un volumen de 128 páginas. Editorial Alma lo publica dentro de Pensamiento Ilustrado y lo sitúa en el ámbito del ensayo filosófico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, y esa edición de Editorial Alma con 128 páginas aguanta bien la relectura y el subrayado. Al ser tapa dura, sirve para tener a mano y regalar sin depender de pantalla.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El genio griego: Ilíada o el poema de la fuerza y otros textos (Contemporánea | Narrativa), de Simone Weil, que explora el núcleo del pensamiento griego en los últimos años de su vida, este volumen mantiene la autoría de Simone Weil pero en un formato más breve. Con Esenciales, de Simone Weil, comparte la mirada panorámica a la obra de la autora, aunque aquí el recorte viene dado por el título Entre lo divino y lo humano (Pensamiento Ilustrado).",
+      "texto": "El genio griego: Ilíada o el poema de la fuerza y otros textos (Contemporánea | Narrativa) comparte el interés por el pensamiento filosófico de Simone Weil y recoge su acercamiento intelectual a la cultura griega. Entre lo divino y lo humano (Pensamiento Ilustrado) pertenece a una línea editorial diferente, publicada por Editorial Alma.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466394604",
-        "isbn-9788430629138"
+        "isbn-9788466394604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cec72f7bfe58f7f1",
-  "origen": "meta-web"
+  "fuente_hash": "af8e983d76b99b81",
+  "origen": "chatgpt-web"
 }

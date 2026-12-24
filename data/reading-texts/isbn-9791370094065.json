@@ -4,60 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos dispuestos a afrontar una novela de 880 páginas sobre ideas revolucionarias, lealtad y un asesinato. No encaja con quien busque una lectura breve o ligera, porque Fiódor Dostoyevski desarrolla el poder de quien afirma tener todas las respuestas.",
+      "texto": "La radicalización política y la obediencia a dirigentes ideológicos constituyen el núcleo de interés de Los demonios. Fiódor Dostoyevski examina cómo la adhesión a una causa puede transformar la lealtad entre compañeros en complicidad criminal y comprometer la autonomía moral del individuo.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Fiódor Dostoyevski toma como arranque un homicidio ocurrido en 1869: Serguéi Necháyev implicó a compañeros suyos en la muerte de Iván Ivánov. Desde ahí, la novela sigue cómo una promesa de transformación puede exigir obediencia y complicidad.",
+      "texto": "Un crimen cometido en 1869 proporciona el fundamento histórico de esta novela de ficción literaria. El asesinato del estudiante Iván Ivánov por integrantes del grupo revolucionario de Serguéi Necháyev sirve de punto de partida para explorar las consecuencias de la manipulación ideológica.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Alianza Editorial publica Los demonios: Edición especial con cantos tintados, de Fiódor Dostoyevski, en tapa dura y en castellano, con 880 páginas e ISBN 9791370094065. La fecha editorial es el 2027-02-18 y los cantos tintados distinguen físicamente esta presentación de otras ediciones de la novela.",
+      "texto": "Los cantos tintados son el elemento distintivo de esta edición especial de Alianza Editorial. El texto se presenta en un volumen de 880 páginas, encuadernado en tapa dura y con fecha de publicación del 18 de febrero de 2027.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con cantos tintados favorece conservar y regalar un volumen de 880 páginas. Kindle evita cargar ese peso y permite retomar la lectura en el móvil o en un lector electrónico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crimen y castigo: Edición especial con cantos tintados, de Fiódor Dostoyevski, comparte autoría y tipo de edición, aunque plantea otro conflicto moral. El doble, de Fiódor Dostoyevski, se centra en Yákov Petróvich Goliadkin, un funcionario de San Petersburgo, frente al grupo revolucionario de Los demonios: Edición especial con cantos tintados.",
+      "texto": "El jugador (El libro de bolsillo - Bibliotecas de autor - Biblioteca Dostoyevski) comparte con Los demonios el interés por las conductas que comprometen la libertad individual. La diferencia reside en el origen de esa dependencia: la adicción al juego en El jugador y la subordinación a una causa ideológica en Los demonios.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370093303",
-        "isbn-9791388472152"
+        "isbn-9791370093723"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03e16b36728d1a88",
-  "origen": "meta-web"
+  "fuente_hash": "8893f4fe7a2c8ecf",
+  "origen": "chatgpt-web"
 }

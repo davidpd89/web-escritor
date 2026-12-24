@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea clásica dispuestos a una lectura de 816 páginas. Quien busque un libro breve o de avance rápido tiene aquí el obstáculo principal en la extensión de la obra de James Joyce.",
+      "texto": "James Joyce y las 816 páginas definen Ulises (Narrativa) en Galaxia Gutenberg. La editorial lo sitúa entre clásicos y narrativa contemporánea, con una extensión muy superior a una novela breve.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda de Galaxia Gutenberg, con 816 páginas. Es más ligera que una edición rígida del mismo grosor, pero sigue siendo un volumen para leer sobre todo en casa y con apoyo.",
+      "texto": "Galaxia Gutenberg lo publica en Tapa blanda con 816 páginas en castellano. Esa Tapa blanda es el único formato recogido para Ulises (Narrativa).",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación inmediata es Dublineses, de James Joyce, por la autoría compartida. Ulises- rústica (Narrativa) se separa por su extensión de 816 páginas y por presentarse como narrativa, frente a la otra obra del mismo autor.",
+      "texto": "Dublineses, de James Joyce, comparte autor con Ulises (Narrativa). Exiliados (Contemporánea | Narrativa), también de James Joyce, se presenta con Contemporánea en el título, mientras Ulises lleva Narrativa entre paréntesis.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408309475"
+        "isbn-9788408309475",
+        "isbn-9788466378161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62791dd0ef925c4f",
+  "fuente_hash": "c9dff0d0dc3f482e",
   "origen": "meta-web"
 }

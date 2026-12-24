@@ -4,35 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror y ciencia ficción en formato de relatos. No encaja con quien busca fantasía sin componente inquietante ni con quien prefiere libros de menos de 416 páginas.",
-      "evidencias": [
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Nómadas nocturnos: 33 está en tapa blanda, en edición de libro de bolsillo de 416 páginas. Ese tamaño permite leer un relato en un trayecto y retomarlo luego sin cargar una edición rígida. A cambio, su grosor hace que pese más que un bolsillo fino y que convenga no forzar la apertura.",
+      "texto": "Nómadas nocturnos aparece numerado como 33 en el título. George R. R. Martin queda asociado aquí a terror, ciencia ficción y relatos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "416 páginas tiene Nómadas nocturnos en libro de bolsillo de Ediciones Gigamesh. Tapa blanda es su formato recogido.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Canciones que cantan los muertos: 32, de George R. R. Martin, por autoría y por el planteamiento en relatos. Se diferencia de Canciones de sombras y estrellas: 30 en el número del título y en sus 416 páginas.",
+      "texto": "Una canción para Lya: 29 comparte autor y numeración de serie con Nómadas nocturnos: 33. La diferencia inmediata está en el número que cada título muestra y en sus 416 páginas frente a aquella presentación.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788418701177",
-        "isbn-9788417507565"
+        "isbn-9788418701153"
       ]
     }
   ],

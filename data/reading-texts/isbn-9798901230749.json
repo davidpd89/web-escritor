@@ -4,46 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone pertenece a la fantasía infantil de J.K. Rowling. El título reúne las denominaciones castellana e inglesa de la obra, que forma parte del universo de Harry Potter y está clasificada también dentro de las aventuras.",
+      "texto": "El primer volumen de los 7 que componen la saga Harry Potter introduce al lector en la fantasía escolar. La historia comienza con el descubrimiento de los poderes mágicos del protagonista y su incorporación a Hogwarts.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone se ofrece en tapa blanda y Kindle. La edición impresa de Salamandra tiene 288 páginas en castellano y fecha editorial de 2026-12-22; Kindle constituye la alternativa digital de esta publicación.",
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada comienza a los 8 años, mientras que el protagonista tiene once cuando conoce su condición de mago. Las 288 páginas combinan aventuras de fantasía con el descubrimiento de un colegio de magia, Hogwarts. Esta publicación de Salamandra, fechada el 22 de diciembre de 2026, presenta la novela en castellano y en tapa blanda.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
         "fecha_publicacion",
-        "edicion"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la piedra filosofal (Harry Potter [edición con ilustraciones de Xavier Bonet] 1): La edición perfecta para los lectores más jóvenes permite comparar dos presentaciones de la misma obra de J.K. Rowling. La versión afín destaca las ilustraciones de Xavier Bonet y su orientación hacia lectores más jóvenes, mientras que Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone incorpora ambos títulos, en castellano e inglés, en su denominación.",
+      "texto": "Comparte el universo mágico de Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter). Mientras este último reúne información sobre criaturas mágicas, la novela narra el descubrimiento de la magia a través de las experiencias de un estudiante de Hogwarts.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498388879",
-        "isbn-9788418174070",
-        "isbn-9788498382662",
-        "isbn-9788419868282",
-        "isbn-9788419275806"
+        "isbn-9788466395687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d01e91007800a115",
-  "origen": "copilot-web"
+  "fuente_hash": "44f9915cd55ab065",
+  "origen": "chatgpt-web"
 }

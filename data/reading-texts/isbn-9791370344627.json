@@ -4,52 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil interesado en las máquinas y en formatos compactos presentados en estuche. No es la opción indicada para lectores que busquen novelas largas o desarrollos complejos, dado su planteamiento de 12 páginas de Equipo Susaeta.",
+      "texto": "Las máquinas son el tema de Máquinas ¡a toda marcha! (Mi estuche de libros), una propuesta infantil de Susaeta Ediciones. Sus 12 páginas y su presentación en libro de cartón sitúan la lectura en un formato breve, centrado en ese tema y dentro de la colección Mi estuche de libros.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se concibe como un libro de cartón integrado en un estuche para manejarlo y guardarlo con facilidad en sesiones breves. Editado por Susaeta Ediciones en castellano, reúne 12 páginas orientadas al juego y al relato breve.",
+      "texto": "Mi estuche de libros es la colección a la que pertenece Máquinas ¡a toda marcha! (Mi estuche de libros). El recorrido de lectura se organiza alrededor de las máquinas y se desarrolla en un libro de cartón de 12 páginas, con una extensión que permite recorrerlo de principio a fin en una sesión breve.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "edicion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura en libro de cartón ofrece resistencia ante el manejo diario y resulta práctica para regalar o llevar en estuche. Solo figura disponible en ese formato físico, sin alternativas en lectura digital ni audiolibro.",
+      "texto": "El formato de Máquinas ¡a toda marcha! (Mi estuche de libros) es tapa dura, en una edición de Susaeta Ediciones identificada con el ISBN 9791370344627. Su publicación corresponde al 10 de junio de 2026 y está editada en castellano. La referencia identifica esta presentación concreta de la colección.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría de Equipo Susaeta con Animales de la granja, aunque desplaza el foco desde el entorno rural hacia las máquinas. Respecto a Construye una excavadora (Construye en 3D), mantiene el interés mecánico pero cambia la propuesta de estuche por el montaje en 3D.",
+      "texto": "Construye una excavadora (Construye en 3D) comparte con Máquinas ¡a toda marcha! (Mi estuche de libros) el interés por las máquinas, pero centra su título en una excavadora y pertenece a otra colección. Construye un robot (Construye en 3D) también se aproxima por su temática mecánica, aunque identifica un robot como objeto concreto.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370342357",
+        "isbn-9791370344641",
         "isbn-9791370344658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97c7aaad6a4d6e05",
-  "origen": "gemini-web"
+  "fuente_hash": "a52eb32b5d938b2b",
+  "origen": "copilot-web"
 }

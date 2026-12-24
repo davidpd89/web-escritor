@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres primeras novelas de Harry Potter reunidas en un estuche sirven a quien empieza la serie de J.K. Rowling desde el principio. Quien ya tenga esos volúmenes por separado duplicará contenido con este conjunto.",
+      "texto": "El estuche reúne las tres primeras novelas de Harry Potter para quienes desean comenzar la saga desde su inicio. La selección pertenece a la narrativa infantil de fantasía y aventuras de J.K. Rowling.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Correo por Lechuza da nombre a este estuche de Penguin Bolsillo con portada ilustrada por Jonny Duddle. Contiene las tres primeras novelas, dato que lo distingue de los volúmenes sueltos.",
+      "texto": "Penguin Bolsillo presenta los volúmenes en castellano bajo el nombre Envío especial - Correo por Lechuza. Los libros llevan cubiertas ilustradas por Jonny Duddle y se publican en formato de bolsillo.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la piedra filosofal (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 1) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo es uno de los títulos que este estuche agrupa en conjunto. Harry Potter y el cáliz de fuego (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 4) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo queda fuera, porque el estuche contiene las tres primeras novelas.",
+      "texto": "Harry Potter y el prisionero de Azkaban (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 3) comparte con el estuche el ilustrador de las cubiertas. La publicación individual permite adquirir por separado una de las novelas que forman parte del conjunto.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466393690",
-        "isbn-9788466393669"
+        "isbn-9788418173028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89d7efe254e42fb7",
-  "origen": "meta-web"
+  "fuente_hash": "82eea7f8f22a5a6c",
+  "origen": "chatgpt-web"
 }

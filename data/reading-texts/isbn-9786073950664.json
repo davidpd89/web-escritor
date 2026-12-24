@@ -3,48 +3,36 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Empíreo sitúa esta entrega de Rebecca Yarros como el n.º 2 según el título, tras el inicio de la serie. Sus 896 páginas exigen seguir el orden de Empíreo antes que entrar por esta edición especial limitada.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "esta_edicion",
-      "texto": "Los cantos llevan decoración en esta tirada limitada del segundo Empíreo. Rebecca Yarros firma un volumen rígido de 896 páginas en castellano.",
+      "texto": "Esta versión mexicana de Alas de Hierro combina cantos decorados y cubiertas rígidas en una tirada especial limitada. Sus 896 páginas están en castellano y su denominación comercial incorpora el título inglés, Iron Flame.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
+        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "896 páginas en tapa dura forman la única opción recogida para Alas de Hierro en esta edición. No figura alternativa en tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada continúa la numeración de Empíreo después de este volumen 2. Ambas son de Rebecca Yarros, pero aquella se presenta como edición coleccionista enriquecida y esta como especial limitada con cantos decorados.",
+      "texto": "Alas de Hierro. Edición especial limitada con cantos decorados: Empíreo, 2 (Colección Especial) ofrece la misma obra de fantasía militar y aventuras con dragones. Las diferencias entre ambas versiones son editoriales: la mexicana presenta una denominación bilingüe y la otra pertenece a la Colección Especial.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "genero_amazon",
+        "editorial",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408310129"
+        "isbn-9788408326472"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: título: «El título identifica» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "b1a5f47a31d4bc6c",
-  "origen": "meta-web"
+  "fuente_hash": "2413eee403cde8c9",
+  "origen": "chatgpt-web"
 }

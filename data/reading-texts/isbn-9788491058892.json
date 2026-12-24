@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crimen y castigo junto a Noches blancas conviene a quien quiera contrastar dos registros de Fiódor M. Dostoievski en un estuche. No encaja con quien busque una sola novela suelta o una lectura infantil.",
+      "texto": "Lata Dostoievski: Ediciones icónicas reúne Crimen y castigo y Noches blancas para lectores interesados en conocer dos vertientes literarias de Fiódor M. Dostoievski. Ambas obras se presentan juntas en un estuche de Penguin Clásicos con los libros en castellano y formato de bolsillo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial",
-        "autores"
+        "editorial",
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Intensidad psicológica en Crimen y castigo y romanticismo melancólico en Noches blancas marcan dos experiencias complementarias. Penguin Clásicos las presenta en libro de bolsillo dentro de un estuche único.",
+      "texto": "La intensidad psicológica caracteriza Crimen y castigo, mientras que Noches blancas presenta una sensibilidad romántica marcada por la melancolía. El conjunto permite contrastar dos registros de la ficción literaria de Fiódor M. Dostoievski: la exploración de los conflictos interiores y la experiencia afectiva.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial",
-        "editorial",
-        "edicion"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El jugador, de Fiódor M. Dostoievski, comparte autoría con Lata Dostoievski: Ediciones icónicas. Aquí no hay un título suelto, sino Crimen y castigo y Noches blancas reunidos para leer en contraste.",
+      "texto": "Estuche Dostoievski (contiene: Crimen y castigo | Memorias del subsuelo | El idiota): Ediciones icónicas comparte Crimen y castigo con esta recopilación, pero amplía la selección con otras dos obras. Noches blancas, Memorias del subsuelo y El jugador: Edición coleccionista (Inolvidables) comparte Noches blancas y reúne tres textos en un único volumen con cantos tintados.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788491058182",
         "isbn-9788491057314",
-        "isbn-9788491057048"
+        "isbn-9788491058175",
+        "isbn-9788491057048",
+        "isbn-9788427258761"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b99a679697f73f7",
-  "origen": "meta-web"
+  "fuente_hash": "f2268b25623dbca2",
+  "origen": "chatgpt-web"
 }

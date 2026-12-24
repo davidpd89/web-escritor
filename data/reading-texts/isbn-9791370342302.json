@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dibujar es la actividad infantil de este volumen de Equipo Susaeta en Biblioteca creativa. Sus 128 páginas dan espacio a esa práctica frente a títulos breves de la misma editorial.",
+      "texto": "Orientado a público infantil con interés en el dibujo, Dibujar es fácil (Biblioteca creativa) reúne una propuesta práctica firmada por Susaeta Ediciones. Publicado el 14 de abril de 2026 en castellano, responde a quienes buscan una iniciación vinculada a la colección Biblioteca creativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dibujar es fácil (Biblioteca creativa) consta solo en tapa blanda, con 128 páginas de Susaeta Ediciones y fecha 2026-04-14. No se registra Kindle ni audiolibro para este volumen infantil de Equipo Susaeta.",
+      "texto": "Con 128 páginas, la edición de Susaeta Ediciones se publica en tapa blanda bajo el ISBN 9791370342302. Es la única opción de los formatos disponibles para este título en castellano, fechada el 14 de abril de 2026.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "fecha_publicacion",
-        "autores"
+        "formatos_disponibles",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprendo a dibujar (Biblioteca creativa) comparte colección y actividad de dibujo con Dibujar es fácil (Biblioteca creativa). El matiz está en el enunciado: aprender a dibujar frente a afirmar que dibujar es fácil.",
+      "texto": "Frente a Aprendo a dibujar (Biblioteca creativa), de Susaeta Ediciones, comparte la misma colección y sello editorial, pero centra su planteamiento en la facilidad del trazo desde el título. Respecto a Mi libro de magia (Biblioteca creativa), de Susaeta Ediciones, conserva el marco de Biblioteca creativa aunque desplaza el foco del dibujo hacia el ilusionismo.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370342296"
+        "isbn-9791370342296",
+        "isbn-9791370342289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3938f238bd0d92e",
-  "origen": "meta-web"
+  "fuente_hash": "21d56a969ee93802",
+  "origen": "gemini-web"
 }

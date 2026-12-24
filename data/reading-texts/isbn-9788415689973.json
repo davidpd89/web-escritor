@@ -4,44 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los sentimientos confusos dan título a Confusión de sentimientos: 235, de Stefan Zweig, sin un protagonista nombrado. Sus 112 páginas, entre romance, clásicos y narrativa juvenil según su clasificación editorial, lo dejan como pieza breve y no como recopilación.",
+      "texto": "De Stefan Zweig, Confusión de sentimientos: 235 ofrece un recorrido de 112 páginas centrado en vínculos emocionales y tensiones íntimas. Editorial Acantilado lo publica en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Confusión de sentimientos: 235 consta en Editorial Acantilado con ISBN 9788415689973 y salida en enero de 2014. Su único formato es tapa blanda, con 112 páginas en castellano para esta narrativa de Stefan Zweig.",
+      "texto": "Editorial Acantilado comercializa Confusión de sentimientos: 235 en tapa blanda, con un total de 112 páginas y sin otras ediciones listadas. Su código corresponde al ISBN 9788415689973.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "isbn13",
-        "fecha_publicacion",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "autores"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Novelas: 220 usa el plural Novelas frente al singular conflicto de Confusión de sentimientos: 235. Carta de una desconocida: 21 nombra a una desconocida y su carta, no una confusión de sentimientos.",
+      "texto": "Cerca de Veinticuatro horas en la vida de una mujer: 6, de Stefan Zweig, Confusión de sentimientos: 235 comparte la indagación afectiva de Stefan Zweig en formato corto. Se aparta de Miedo: 85 (Cuadernos), de Stefan Zweig por desarrollar su trama en 112 páginas con mayor margen para el conflicto interior.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788415689157",
-        "isbn-9788410392540",
-        "isbn-9788495359476"
+        "isbn-9788495359391",
+        "isbn-9788416748969"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec9b278dcccf722e",
-  "origen": "meta-web"
+  "fuente_hash": "14137eebd679729c",
+  "origen": "gemini-web"
 }

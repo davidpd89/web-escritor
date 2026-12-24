@@ -4,33 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poemas para niños chicos (Miau) está destinado al público infantil y reúne poesía de Federico García Lorca. Su pertenencia a Miau y su extensión de 32 páginas identifican una propuesta de iniciación a la poesía dentro de una colección de Ediciones Jaguar.",
+      "texto": "Los niños que empiezan a familiarizarse con la poesía encuentran aquí una selección infantil de Federico García Lorca. Sus 32 páginas permiten un primer acercamiento a los versos del autor mediante un volumen breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 32 páginas de Poemas para niños chicos (Miau) se presentan en tapa dura, dentro de la colección Miau de Ediciones Jaguar. El volumen está publicado en castellano y utiliza esa encuadernación como formato de su edición.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi primer libro de poemas (LITERATURA INFANTIL - Sopa de Libros) comparte con Poemas para niños chicos (Miau) la orientación hacia la poesía infantil y la presencia de Federico García Lorca. La diferencia está en la autoría: Mi primer libro de poemas también incluye a Juan Ramón Jiménez y Rafael Alberti, mientras que Poemas para niños chicos (Miau) está atribuido únicamente a Federico García Lorca.",
+      "texto": "Mi primer libro de poemas (LITERATURA INFANTIL - Sopa de Libros) comparte la finalidad de acercar la poesía al público infantil, pero reúne también textos de Juan Ramón Jiménez y Rafael Alberti. Poemas para niños chicos (Miau) concentra la lectura en Federico García Lorca.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -41,6 +29,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7919e2f9a2f84de9",
-  "origen": "copilot-web"
+  "fuente_hash": "234f710d2f34739d",
+  "origen": "chatgpt-web"
 }

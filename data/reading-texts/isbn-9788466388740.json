@@ -4,48 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El albatros negro (Best Seller | Ficción), de María Oruña, combina misterio y novela histórica. La obra pertenece a una narrativa que relaciona la intriga con elementos históricos, según su clasificación editorial. Penguin Bolsillo publica esta referencia en castellano.",
+      "texto": "La combinación de misterio histórico y aventuras náuticas caracteriza esta novela de María Oruña. Su público reúne a quienes buscan intrigas vinculadas al pasado dentro de historias de temática marítima.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo publica El albatros negro (Best Seller | Ficción) en libro de bolsillo y Kindle. La edición impresa de María Oruña tiene 616 páginas en castellano y lleva el ISBN 9788466388740. El libro de bolsillo corresponde a una encuadernación de tapa blanda, mientras que Kindle ofrece la alternativa digital.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "formato_edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Babilonia, 1580 (Best Seller | Ficción), de Susana Gijón, comparte con El albatros negro (Best Seller | Ficción) la combinación de referencias históricas y narrativa de misterio. La diferencia está en la identificación temporal: Susana Gijón incorpora expresamente 1580 a su título, mientras que María Oruña utiliza la figura del albatros negro como elemento distintivo. Ambas obras pertenecen a Best Seller | Ficción.",
+      "texto": "El primer caso de Unamuno (Best Seller | Ficción) ofrece otro punto de encuentro entre el misterio y las referencias históricas. El albatros negro (Best Seller | Ficción) se distingue por incorporar la aventura náutica a esa combinación narrativa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "genero_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466379922"
+        "isbn-9788466379847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c774a362e23ac2d2",
-  "origen": "copilot-web"
+  "fuente_hash": "9b35fa1cde309e16",
+  "origen": "chatgpt-web"
 }

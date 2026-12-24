@@ -4,41 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que se acercan a Bram Stoker en una edición de 192 páginas. Quien busque el texto en una edición extensa para adultos preferirá otra presentación más larga.",
+      "texto": "Desde los 12 años, los lectores interesados en iniciarse en la literatura clásica de terror cuentan con Drácula (CLÁSICOS - Clásicos a Medida). Anaya Infantil y Juvenil presenta la novela de Bram Stoker en un volumen de 192 páginas orientado al público adolescente.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda de Anaya Infantil y Juvenil, con 192 páginas. Es ligera para mochila, lectura escolar o personal, y se abre con facilidad sin manejar un tomo grueso de Bram Stoker. Quien quiera conservarla muchos años o regalarla en una presentación más sólida no tiene aquí opción en tapa dura.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "autores"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Drácula: 65 (Piel de clásicos), también de Bram Stoker. Esta edición, Drácula (CLÁSICOS - Clásicos a Medida), suma 192 páginas y se orienta al público juvenil, frente a una presentación distinta del mismo autor.",
+      "texto": "La orientación juvenil de Clásicos a Medida distingue este volumen de Drácula: 65 (Piel de clásicos), que presenta la misma novela en otra colección. Cuentos góticos (Álbumes ilustrados) ofrece un acercamiento diferente a Bram Stoker mediante relatos reunidos con los de otros autores.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788414073575",
         "isbn-9788497945356"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3db984f1b5c117d3",
-  "origen": "meta-web"
+  "fuente_hash": "f46c4011e8c9d54c",
+  "origen": "chatgpt-web"
 }

@@ -4,44 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre los muertos (edición limitada · Black Friday) (Trilogía de Illumbe 3) (Campaña | Black Friday) está orientado a lectores adultos de misterio interesados en historias vinculadas a una trilogía. Sus 480 páginas y la numeración del título lo hacen menos adecuado para quien busca una novela breve o prefiere evitar las series.",
+      "texto": "Quienes siguen la narrativa de misterio de Mikel Santiago tienen aquí una entrega de la Trilogía de Illumbe. La serie reúne novelas del autor entre las que también figura El mentiroso.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Entre los muertos (edición limitada · Black Friday) (Trilogía de Illumbe 3) (Campaña | Black Friday) se presenta en tapa blanda de bolsillo bajo el sello Penguin Bolsillo. Publicada en octubre de 2026, contiene 480 páginas en castellano y el título la identifica como el n.º 3 de Trilogía de Illumbe.",
+      "texto": "La campaña Black Friday de Penguin Bolsillo incluye una tirada limitada de esta entrega de la Trilogía de Illumbe. El volumen reúne 480 páginas en castellano y se publica en formato de bolsillo.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "editorial",
-        "edicion",
-        "formato_edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Entre los muertos se ofrece en tapa blanda, con 480 páginas distribuidas en un libro de bolsillo. Es una opción física para leer y conservar esta entrega identificada con Trilogía de Illumbe, sin depender de batería, conexión o dispositivos de lectura digital.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "idioma",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mentiroso (Trilogía de Illumbe 1) (edición especial firmada por el autor) (Campaña | Libros firmados) comparte autor y trilogía con esta novela de Mikel Santiago. Mientras su título lo identifica como el n.º 1 y destaca una presentación firmada, el de esta obra señala el n.º 3 y su pertenencia a una campaña de ediciones limitadas.",
+      "texto": "El mentiroso (Trilogía de Illumbe 1) (edición especial firmada por el autor) (Campaña | Libros firmados) pertenece a la misma serie de misterio. La numeración que figura en ambos títulos permite distinguir la primera entrega de la tercera.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "genero_amazon"
       ],
       "enlaces": [
         "isbn-9788410381544"
@@ -50,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c907d2631d445e78",
+  "fuente_hash": "aa8b2d357977c93f",
   "origen": "chatgpt-web"
 }

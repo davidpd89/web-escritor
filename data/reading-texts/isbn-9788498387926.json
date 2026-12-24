@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quidditch a través de los tiempos (Un libro de la biblioteca de Hogwarts) se centra en el Quidditch y su historia dentro del universo fantástico de Hogwarts. J.K. Rowling firma esta obra de 104 páginas, cuyo enfoque temático permite conocer un elemento concreto de ese mundo en lugar de seguir una narración de aventuras.",
+      "texto": "Quidditch a través de los tiempos (Un libro de la biblioteca de Hogwarts) se presenta como un volumen de esa biblioteca, centrado en el Quidditch que nombra el título. J.K. Rowling firma 104 páginas para lectores juveniles de fantasía familiarizados con Hogwarts.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,32 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Quidditch a través de los tiempos (Un libro de la biblioteca de Hogwarts) tiene 104 páginas en tapa dura. Salamandra publicó esta edición en castellano el 16 de marzo de 2017, identificada con el ISBN 9788498387926.",
+      "texto": "Salamandra publicó esta versión en castellano el 16 de marzo de 2017, con tapa dura como único formato disponible. Son 104 páginas para Quidditch a través de los tiempos (Un libro de la biblioteca de Hogwarts), de J.K. Rowling.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
         "fecha_publicacion",
-        "isbn13"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) comparte con Quidditch a través de los tiempos (Un libro de la biblioteca de Hogwarts) su pertenencia a la biblioteca de Hogwarts y la autoría de J.K. Rowling. La diferencia está en el contenido anunciado: uno reúne cuentos y el otro se centra en el Quidditch y su trayectoria a través del tiempo.",
+      "texto": "Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) comparte con este título esa procedencia de la biblioteca de Hogwarts y la firma de J.K. Rowling. La diferencia está en el objeto: aquí manda el Quidditch nombrado en el título, mientras que aquel se anuncia como cuentos. Harry Potter y el prisionero de Azkaban (Harry Potter 3), en cambio, sí se identifica como el n.º 3 de la serie.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498387933"
+        "isbn-9788498387933",
+        "isbn-9788498386332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3080cdc6147c62e5",
-  "origen": "copilot-web"
+  "fuente_hash": "7c63cd15c697e3f4",
+  "origen": "meta-web"
 }

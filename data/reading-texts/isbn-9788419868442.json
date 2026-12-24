@@ -4,45 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter da nombre a este volumen infantil de Pocket Potters, una colección vinculada a los personajes de J.K. Rowling. Sus 32 páginas presentan una extensión reducida dentro del universo de fantasía y aventuras de Harry Potter.",
+      "texto": "Harry Potter da nombre a este Pocket Potters de J.K. Rowling, clasificado en Infantil y juvenil. Su extensión de 32 páginas lo sitúa como pieza breve centrada en ese personaje.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Salamandra edita Pocket Potters - Harry Potter en tapa dura, con 32 páginas y texto en castellano. La publicación corresponde al 2025-09-05 y forma parte de Pocket Potters, con Harry Potter como personaje central identificado en el título.",
+      "texto": "Con 32 páginas, Pocket Potters - Harry Potter sale en tapa dura en Salamandra. No figuran tapa blanda, Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pocket Potters - Ron Weasley: 2 (Harry Potter) comparte colección y autoría con Pocket Potters - Harry Potter. Los dos volúmenes presentan personajes del mismo universo, pero uno identifica a Ron Weasley y lleva el número 2 en el título, mientras que el otro está dedicado a Harry Potter.",
+      "texto": "Pocket Potters - Hermione Granger (Harry Potter) sigue el mismo formato de personaje único dentro de Pocket Potters. Cambia el foco, de Harry Potter a Hermione Granger, manteniendo a J.K. Rowling como autora.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788419868459",
         "isbn-9788419868435",
-        "isbn-9788419868602",
-        "isbn-9788419868596"
+        "isbn-9788419868855",
+        "isbn-9788419868862",
+        "isbn-9788419868602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8713f6a3b7846fa",
-  "origen": "copilot-web"
+  "fuente_hash": "62fbb43183bc9743",
+  "origen": "meta-web"
 }

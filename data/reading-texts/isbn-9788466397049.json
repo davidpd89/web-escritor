@@ -4,63 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nueve relatos y novelas cortas repartidos por seis mundos del Cosmere hacen de Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados) una lectura para quienes buscan ampliar su conocimiento del universo de Brandon Sanderson. Su estructura fragmentada encaja menos con quien prefiere seguir una única trama continua.",
+      "texto": "Los lectores familiarizados con El Archivo de las Tormentas, Nacidos de la Bruma (Mistborn) o Elantris encontrarán historias complementarias de sus respectivos mundos. La colección amplía el conocimiento de los sistemas mágicos y las conexiones internas del Cosmere.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La colección reúne nueve textos fantásticos ambientados en seis mundos del Cosmere, cada uno con sus propios sistemas de magia. Combina relatos y novelas cortas con materiales complementarios, como ilustraciones y notas, de modo que la lectura permite alternar entre escenarios y explorar conexiones dentro del universo creado por Brandon Sanderson.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Los cantos pintados distinguen esta edición especial de Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados). Penguin Bolsillo la publica en castellano, en tapa dura y con 784 páginas. El volumen reúne nueve relatos y novelas cortas e incorpora ilustraciones y notas.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con cantos pintados es el formato disponible de Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados). Sus 784 páginas forman un volumen físico extenso, pensado para conservar en una biblioteca o regalar; reúne nueve textos que pueden abordarse por separado dentro de la misma colección.",
+      "modulo": "encaje_documentado",
+      "texto": "La estructura combina relatos y novelas cortas ambientados en seis mundos del Cosmere. Los escenarios representados son Sel, Scadrial, Taldain, Threnody, Primero del Sol y Roshar. La narración se reparte entre nueve textos, en lugar de desarrollar una única trama extensa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Los cantos pintados distinguen esta presentación especial de Penguin Bolsillo, encuadernada en tapa dura y con 784 páginas. Además del contenido narrativo, el volumen incorpora ilustraciones y notas relacionadas con el universo de Brandon Sanderson.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
+        "editorial",
+        "formato_edicion",
         "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El camino de los reyes (El Archivo de las Tormentas 1) comparte con Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados) el universo fantástico de Brandon Sanderson. La diferencia es estructural: el título del primero lo identifica como el n.º 1 de El Archivo de las Tormentas, mientras que Arcanum Ilimitado reúne nueve relatos y novelas cortas distribuidos por seis mundos.",
+      "texto": "Elantris (edición especial limitada): Una novela del Cosmere (Campaña | Edición con cantos tintados) comparte con la antología el universo fantástico de Brandon Sanderson. Mientras Elantris desarrolla una historia en formato de novela, la recopilación amplía la ambientación de Sel mediante textos más breves y explora otros mundos con sistemas mágicos diferentes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788413149615",
-        "isbn-9788466657662"
+        "isbn-9788413147376"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fcbe7cd7fd844bf7",
-  "origen": "copilot-web"
+  "fuente_hash": "760d8074b4241905",
+  "origen": "chatgpt-web"
 }

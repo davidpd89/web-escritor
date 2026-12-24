@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que prefieren relatos a una novela extensa. No encaja con quien busca terror o fantasía como género principal, y sus 352 páginas exigen varias sesiones.",
+      "texto": "Una canción para Lya lleva el número 29 en el título de George R. R. Martin. La editorial lo incluye en ciencia ficción, dentro de un volumen de bolsillo.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción es tapa blanda, cómoda para leer en trayectos y guardar en una mochila. Con 352 páginas mantiene un grosor moderado para ese uso.",
+      "texto": "352 páginas suma Una canción para Lya en libro de bolsillo. Tapa blanda es el formato recogido por Ediciones Gigamesh.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Canciones de sombras y estrellas: 30, de George R. R. Martin, por autoría y por el formato breve. Frente a Nómadas nocturnos: 33, el título lo identifica como el n.º 29 y es más corto, con 352 páginas.",
+      "texto": "Canciones de sombras y estrellas: 30 sigue la numeración cercana a Una canción para Lya: 29. Ambos títulos de George R. R. Martin se presentan como volúmenes numerados, no como una sola novela.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788417507565",
-        "isbn-9788417507411"
+        "isbn-9788417507565"
       ]
     }
   ],

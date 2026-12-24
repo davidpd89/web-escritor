@@ -4,36 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emma pertenece a la narrativa romántica de Jane Austen y se clasifica como lectura para adultos. La edición de Ediciones Mi-lla presenta la obra en un volumen de 560 páginas, una extensión que permite distinguirla de otras publicaciones de la autora dentro del catálogo.",
+      "texto": "Emma forma parte de la narrativa clásica de Jane Austen y tiene como público principal a lectores adultos interesados en su producción literaria. Ediciones Mi-lla publica este título en castellano dentro de su catálogo vinculado a la historia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Emma puede elegirse en tapa dura o Kindle. La versión impresa de Ediciones Mi-lla SL contiene 560 páginas en castellano, mientras que Kindle constituye la alternativa de lectura electrónica de la obra de Jane Austen.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "autores"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Jane Austen: Sentido y sensibilidad · Orgullo y prejuicio · Emma (Biblioteca Jane Austen) incluye Emma junto a otras obras de Jane Austen. La diferencia es el alcance de la publicación: el estuche agrupa varios títulos, mientras que la edición de Ediciones Mi-lla está dedicada exclusivamente a Emma y contiene 560 páginas.",
+      "texto": "El Estuche Jane Austen: Sentido y sensibilidad · Orgullo y prejuicio · Emma (Biblioteca Jane Austen) incorpora Emma junto con otras novelas de la autora. La publicación individual de Ediciones Mi-lla permite acceder a esa misma obra sin adquirir la recopilación de la Biblioteca Jane Austen.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788491057345",
@@ -44,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a542a23fd03e330",
-  "origen": "copilot-web"
+  "fuente_hash": "89adca0a1d8d6556",
+  "origen": "chatgpt-web"
 }

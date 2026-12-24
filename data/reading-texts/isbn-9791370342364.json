@@ -4,49 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con prelectores que disfrutan buscando y nombrando dinosaurios en libros de cartón. No encaja con quien busca narración larga o texto corrido, porque son 10 páginas pensadas para manipular.",
+      "texto": "Busca dinosaurios (Mezcla y encuentra) combina la temática de los dinosaurios con una actividad infantil de búsqueda. El título pertenece a la colección Mezcla y encuentra, que identifica una propuesta de exploración y combinación. Susaeta Ediciones lo publica como libro de cartón de 10 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro de cartón de la serie Mezcla y encuentra, para observar, señalar y buscar dinosaurios en cada doble página. Las 10 páginas de Susaeta Ediciones están pensadas para manos pequeñas y lectura acompañada.",
-      "evidencias": [
-        "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura como libro de cartón, con 10 páginas resistentes al uso repetido. Ese formato sostiene mejor el juego de buscar y la manipulación que un Kindle o tapa blanda.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "edicion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Con A dormir (Abrazalibro), de Susaeta Ediciones, comparte editorial, formato infantil y lectura breve para acompañar. Con A rodar, de Susaeta Ediciones, coincide en la propuesta interactiva y se diferencia en el tema, dinosaurios frente a acción con interruptores.",
+      "modulo": "como_se_utiliza",
+      "texto": "Buscar y combinar son las acciones que estructuran Busca dinosaurios (Mezcla y encuentra). El lector participa en una actividad de localización relacionada con los dinosaurios, siguiendo el planteamiento de la colección Mezcla y encuentra. El contenido se distribuye en 10 páginas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Busca dinosaurios (Mezcla y encuentra) se presenta en tapa dura y con páginas de cartón. La edición de Susaeta Ediciones contiene 10 páginas en castellano y está fechada el 12 de marzo de 2026. El ISBN 9791370342364 identifica esta presentación.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "edicion",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Busca y encuentra los dinosaurios comparte con Busca dinosaurios (Mezcla y encuentra) el tema prehistórico y la actividad de búsqueda. El primero presenta escenas de dinosaurios en un libro de cartón, mientras que el segundo incorpora la propuesta de combinación identificada por Mezcla y encuentra. Susaeta - Dinosaurios (Busca, encuentra y escucha) añade una dimensión sonora a la búsqueda.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370340629",
-        "isbn-9791370344283"
+        "isbn-9791370346270",
+        "isbn-9791370340841"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "84566ad38ab534b0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

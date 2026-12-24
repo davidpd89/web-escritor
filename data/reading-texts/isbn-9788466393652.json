@@ -4,51 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y el prisionero de Azkaban se orienta a lectores juveniles interesados en la fantasía y las aventuras de una serie continuada. Con 384 páginas, exige menos tiempo que los volúmenes más extensos; resulta menos adecuado para quienes buscan relatos independientes y muy breves.",
+      "texto": "Dentro de la ficción literaria infantil, este volumen de J.K. Rowling reúne fantasía y aventuras. Sus 384 páginas ofrecen una lectura extensa para niños que ya están familiarizados con novelas de varios cientos de páginas.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "genero_amazon",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Penguin Bolsillo incorpora una portada ilustrada por Jonny Duddle y un marcapáginas de regalo. Presenta 384 páginas en castellano y formato de bolsillo; el título la identifica como el n.º 3 de Harry Potter.",
+      "texto": "La cubierta ilustrada por Jonny Duddle y el marcapáginas incluido distinguen esta publicación de Penguin Bolsillo. El volumen apareció el 2026-07-16 en castellano, con encuadernación en tapa blanda y formato de bolsillo.",
       "evidencias": [
         "titulo",
         "editorial",
+        "fecha_publicacion",
+        "formato_edicion",
         "edicion",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 384 páginas forman un volumen de bolsillo que puede llevarse en una mochila o un bolso. Esta edición física incluye un marcapáginas para señalar el punto de lectura y es la opción recogida entre los formatos disponibles.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter (estuche Envío especial - Correo por Lechuza) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]): Contiene las tres primeras novelas reúne obras de J.K. Rowling en un estuche. Frente a esa recopilación, Harry Potter y el prisionero de Azkaban se presenta como un único volumen de bolsillo de 384 páginas, identificado en su título con el n.º 3.",
+      "texto": "Harry Potter y el prisionero de Azkaban (Harry Potter [edición ilustrada] 3) Español recoge la misma novela de J.K. Rowling en castellano. Ambas publicaciones se distinguen por su presentación gráfica: una corresponde a la colección ilustrada y la otra lleva una cubierta de Jonny Duddle.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "edicion",
-        "numero_paginas"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418796746"
+        "isbn-9788418796746",
+        "isbn-9788419275202",
+        "isbn-9788498388251"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38706a93eb5ea0cf",
+  "fuente_hash": "7bb3e0b351d8f893",
   "origen": "chatgpt-web"
 }

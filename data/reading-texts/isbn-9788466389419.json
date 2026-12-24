@@ -4,53 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que disfrutan de los misterios con elementos de terror y buscan una novela de extensión moderada. Su combinación de géneros se aleja de las historias centradas en las relaciones románticas o el humor.",
+      "texto": "Los seguidores de Uketsu interesados en el misterio con componentes violentos son el público de esta novela. Sus 288 páginas ofrecen una extensión intermedia dentro de la narrativa de suspense.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La edición especial limitada de verano de la novela de misterio de Uketsu forma parte de la campaña editorial de Penguin Bolsillo de julio de 2026. Reúne 288 páginas en castellano con encuadernación en tapa blanda y formato de bolsillo. Frente a una presentación en tapa dura, este tipo de encuadernación reduce el peso y facilita el transporte durante vacaciones o desplazamientos cotidianos.",
-      "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "edicion",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo permite transportar la novela durante desplazamientos y vacaciones. Sus 288 páginas ofrecen una extensión manejable para repartir la lectura entre varias sesiones.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "genero_amazon",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y género de misterio con Strange houses (edición limitada) (Strange Books) (Campaña | Ahora por menos) y Strange maps (Strange Books) (Roja y negra). La primera plantea una incógnita alrededor de una habitación escondida, mientras que la segunda centra su misterio en un mapa antiguo.",
+      "modulo": "esta_edicion",
+      "texto": "Penguin Bolsillo presenta Strange pictures (edición especial limitada Verano) (Campaña | Ahora por menos) dentro de su campaña estival de ediciones limitadas. Esta presentación de la novela de Uketsu reúne 288 páginas en castellano, con encuadernación flexible.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Strange maps (Strange Books) (Roja y negra) y Strange pictures (edición especial limitada Verano) (Campaña | Ahora por menos) pertenecen a la narrativa de misterio de Uketsu. Sus respectivos títulos remiten a referentes visuales diferentes: los mapas en el primero y las imágenes en el segundo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466394932",
         "isbn-9791387740672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8ad9ea43561f625",
+  "fuente_hash": "ea166503468971b2",
   "origen": "chatgpt-web"
 }

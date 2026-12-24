@@ -1,49 +1,52 @@
 {
   "id": "isbn-9786073882996",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sesenta y cuatro páginas dedicadas a Kpop Demon Hunters. Fan Book Oficial, de Jessica Yoon, orientan este volumen a seguidores del universo de la serie. Su planteamiento de ocio se aparta de una novela convencional con trama extensa.",
+      "texto": "Entre los 6 y los 9 años, el público de Kpop Demon Hunters. Fan Book Oficial son los seguidores infantiles de la película. Su contenido permite conocer mejor a Rumi, Mira y Zoey, además de personajes como Derpy y Sussie.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sesenta y cuatro páginas en tapa blanda conforman la edición de Montena para Kpop Demon Hunters. Fan Book Oficial, firmada por Jessica Yoon en castellano. Su fecha de publicación editorial está fijada para el 2027-03-23 y no incorpora variantes en cartoné ni digital.",
+      "modulo": "como_se_utiliza",
+      "texto": "Los acertijos, cuestionarios y pasatiempos permiten participar activamente en el universo de Kpop Demon Hunters. Fan Book Oficial. También incorpora más de 50 pegatinas relacionadas con la película.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 64 páginas impresas a todo color corresponden a un libro infantil de actividades. Montena publica Kpop Demon Hunters. Fan Book Oficial en castellano y con encuadernación flexible.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
         "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jessica Yoon firma también Kpop Demon Hunters. Libro Oficial de Retos / Kpop Demon Hunters: Official Would You Rather?, centrada en dinámicas de juego. Con K-Pop Demon Hunters: Libro Oficial de Actividades / K-Pop Demon Hunters: Official Activity Book, el contraste está en la propuesta de ejercicios frente a este fan book.",
+      "texto": "Kpop Demon Hunters. Libro Oficial de Retos / Kpop Demon Hunters: Official Would You Rather? comparte las actividades basadas en la película, pero centra su propuesta en poner a prueba los conocimientos del público. Kpop Demon Hunters. Fan Book Oficial amplía ese contenido con fichas dedicadas a los personajes.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9786073880688",
-        "isbn-9786073874175",
         "isbn-9791387924638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "498554de8458bdfd",
-  "origen": "gemini-web"
+  "fuente_hash": "857c64c9306b1595",
+  "origen": "chatgpt-web"
 }

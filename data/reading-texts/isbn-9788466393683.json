@@ -4,46 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Orden del Fénix suma 928 páginas de fantasía juvenil, una extensión para lectores habituados a tomos largos. Quien busque una primera toma de contacto breve tendrá aquí un punto avanzado, pues el título lo identifica como el n.º 5.",
+      "texto": "A partir de los 12 años, los aficionados a las aventuras fantásticas de J.K. Rowling tienen aquí una novela de lectura extensa. El volumen alcanza las 928 páginas dentro de la colección de Harry Potter.",
       "evidencias": [
-        "titulo",
+        "genero_amazon",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publica esta versión con portada ilustrada por Jonny Duddle. Añade marcapáginas de regalo a un libro de bolsillo en castellano.",
+      "texto": "El marcapáginas incluido con el ejemplar forma parte de la presentación publicada por Penguin Bolsillo el 2026-07-16. El volumen está encuadernado en formato de bolsillo y lleva una cubierta ilustrada por Jonny Duddle.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Transportar 928 páginas resulta más sencillo en tapa blanda que en un volumen rígido de igual grosor. No consta alternativa en Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el misterio del príncipe (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 6) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo continúa la misma línea editorial de J.K. Rowling. Se diferencia porque aborda el episodio siguiente al de la Orden del Fénix.",
+      "texto": "Dentro de la misma colección figura Harry Potter y el misterio del príncipe (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 6) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo. Ambos volúmenes mantienen el mismo planteamiento de cubierta y se distinguen por su posición en la colección, identificada con los números 5 y 6 respectivamente.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418796746",
         "isbn-9788466393638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "adbc73e39cbe9fa1",
-  "origen": "meta-web"
+  "fuente_hash": "43081de7a7998a5a",
+  "origen": "chatgpt-web"
 }

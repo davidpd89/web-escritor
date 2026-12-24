@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos completos: 337 (Voces / Literatura) anuncia una reunión amplia de los cuentos de Stefan Zweig. Quien quiere recorrer su narrativa breve en un solo conjunto, en vez de elegir una pieza suelta, tiene ahí el planteamiento.",
+      "texto": "Volumen de narrativa breve de Stefan Zweig pensado para lectores de relatos que busquen una obra integral de gran extensión. Cuentos completos: 337 (Voces / Literatura) reúne 1352 páginas en el sello Páginas de Espuma.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos completos: 337 (Voces / Literatura) reúne 1352 páginas en castellano. Páginas de Espuma lo encuaderna en tapa dura y lo fecha el 2023-01-25. Voces / Literatura, el número 337 y el ISBN 9788483933251 identifican este volumen de Stefan Zweig.",
+      "texto": "Encuadernada en tapa dura, esta edición de Páginas de Espuma figura exclusivamente en Tapa dura con 1352 páginas. Su registro editorial corresponde a Tapa dura · Páginas de Espuma, publicado el 25 de enero de 2023.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "editorial",
         "formatos_disponibles",
-        "fecha_publicacion",
-        "isbn13",
-        "autores"
+        "editorial",
+        "numero_paginas",
+        "edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mendel el de los libros: 33 y Veinticuatro horas en la vida de una mujer: 6 aíslan sendas piezas con protagonistas señalados. Cuentos completos: 337 (Voces / Literatura) se diferencia por su alcance de conjunto, frente a esos títulos individuales.",
+      "texto": "Comparado con Cuentos de Stefan Zweig, de Stefan Zweig, este tomo agrupa el conjunto completo en 1352 páginas de Páginas de Espuma. Frente a Mendel el de los libros: 33, de Stefan Zweig, amplía el marco de una pieza individual a un corpus integral de relatos.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788496834903",
-        "isbn-9788495359391"
+        "isbn-9788408320463",
+        "isbn-9788496834903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e58ea1edaa5ac1cd",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

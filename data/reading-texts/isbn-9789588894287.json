@@ -4,38 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "1948-1952 en el título acota los textos costeños de Gabriel García Márquez a esos años. El volumen suma 816 páginas, extensión de consulta por piezas periodísticas.",
+      "texto": "El periodismo de Gabriel García Márquez interesa aquí tanto al lector de literatura como al estudiante de comunicación. El volumen reúne 816 páginas en castellano y pertenece al ámbito editorial del ensayo y los relatos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la presentación registrada, con un total de 816 páginas. No figura otra alternativa entre los formatos disponibles para los textos costeños.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Entre cachacos: 1954-1955 / Among the Cachacos: 1954-1955: 2 (OBRA PERIODÍSTICA) sigue en fechas a los textos de 1948-1952. Por la libre / On the Loose: 4 (OBRA PERIODÍSTICA) avanza más dentro de la misma serie periodística.",
+      "texto": "Entre cachacos: 1954-1955 / Among the Cachacos: 1954-1955: 2 (OBRA PERIODÍSTICA) permite continuar la lectura de la producción periodística de Gabriel García Márquez. Ambos volúmenes pertenecen a la misma serie, pero corresponden a periodos diferentes: 1948-1952 y 1954-1955, respectivamente.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
-        "titulo"
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9789588894164",
-        "isbn-9789588894270"
+        "isbn-9789588894164"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35b77e0d217b9214",
-  "origen": "meta-web"
+  "fuente_hash": "1086030af60b60c0",
+  "origen": "chatgpt-web"
 }

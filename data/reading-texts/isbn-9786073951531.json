@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en la poesía y en las lecturas que aluden a los animales. Su propuesta se ajusta mejor a quienes desean familiarizarse con el lenguaje poético que a quienes buscan exclusivamente narraciones en prosa.",
+      "texto": "Entre los 8 y los 12 años, Odia a Ese Gato / Hate That Cat permite acercarse a la poesía mediante una historia escolar narrada desde la perspectiva de Jack. Su relación con un gato negro acompaña el aprendizaje de nuevas formas de expresión.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita llevar el libro al colegio o utilizarlo durante las sesiones de lectura en casa. Sus 152 páginas permiten distribuir la lectura en varios momentos y regresar a los pasajes poéticos que se quieran releer.",
+      "modulo": "como_se_utiliza",
+      "texto": "Las experiencias escolares de Jack sirven para conocer recursos poéticos como las metáforas, las aliteraciones y las onomatopeyas. Las clases de la señorita Stretchberry introducen poemas de William Carlos Williams, Valerie Worth y T. S. Eliot.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 152 páginas distribuyen en verso las vivencias de Jack durante un curso escolar. El volumen se publica en castellano, con encuadernación flexible, para el público infantil de 8 a 12 años.",
+      "evidencias": [
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "formato_edicion",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "AMA a Ese Perro / Love That Dog comparte autora y una referencia a los animales desde el título. Sharon Creech contrapone en ambos títulos actitudes diferentes: el rechazo hacia un gato y el afecto hacia un perro.",
+      "texto": "AMA a Ese Perro / Love That Dog presenta por primera vez a Jack, que reaparece en Odia a Ese Gato / Hate That Cat. Ambas novelas introducen la poesía mediante sus experiencias personales, aunque la segunda incorpora nuevos recursos literarios y su encuentro con un gato negro.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a04f5a5deb8e9f06",
+  "fuente_hash": "b3dfcba68633f4c8",
   "origen": "chatgpt-web"
 }

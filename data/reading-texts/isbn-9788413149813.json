@@ -4,41 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 1 de una trilogía de fantasía de Brandon Sanderson, con 680 páginas. Quien no quiera empezar una serie o busque una novela corta tendrá que contar con esa extensión.",
+      "texto": "El Imperio Final permite comenzar la Trilogía Original Mistborn desde su primera novela. Sus 680 páginas corresponden a una entrega de fantasía de aventuras cuya continuación se desarrolla en El Pozo de la Ascensión y El Héroe de las Eras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo ofrece tapa blanda para llevar el tomo de 680 páginas con menos peso que un tapa dura. Kindle evita cargar el libro y permite leer en el móvil.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El camino de los reyes (El Archivo de las Tormentas 1) también abre una serie de fantasía de Brandon Sanderson. Aquí el arranque es Nacidos de la bruma y son 680 páginas, un punto de entrada distinto.",
+      "texto": "Mistborn - Trilogía original (edición especial limitada): (contiene: Nacidos de la Bruma | El Pozo de la Ascensión | El Héroe de las Eras): 1;2;3 (Campaña | Edición con cantos tintados) incluye la misma novela junto con sus dos continuaciones. El volumen de Penguin Bolsillo publicado en 2024 contiene únicamente la primera entrega.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788413149615",
-        "isbn-9788466657662"
+        "isbn-9788490708910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3cfb78fa99e0a697",
-  "origen": "meta-web"
+  "fuente_hash": "102060ae93f298c1",
+  "origen": "chatgpt-web"
 }

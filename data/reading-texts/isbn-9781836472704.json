@@ -4,61 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jane Austen deja en Sanditon - Sanditon: Texto paralelo bilingüe - Bilingual edition: Inglés - Español / English - Spanish: 81 (Ediciones Bilingues) un fragmento narrativo que conviene a quienes leen en contraste entre inglés y español. Resulta más adecuado para cotejar traducciones de sus doce capítulos que para seguir una novela cerrada.",
+      "texto": "El interés por la escritura original de Jane Austen y sus equivalencias en castellano define el público de este volumen. Su presentación bilingüe permite alternar ambos idiomas durante la lectura de un clásico literario.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Doce capítulos y un prólogo fragmentario estructuran esta entrega vinculada al catálogo de clásicos y narrativa contemporánea. Su lectura avanza como texto inacabado de Jane Austen, con el atractivo añadido del cotejo lingüístico.",
+      "texto": "El componente humorístico sitúa este fragmento de Jane Austen dentro de la narrativa clásica con elementos de comedia. El contenido literario se distribuye en 12 capítulos precedidos por un prólogo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias",
-        "autores"
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Rosetta Edu publica este volumen en tapa blanda con 160 páginas en castellano, articulado en prólogo, fragmento de novela y doce capítulos de Jane Austen. El título lo identifica como el n.º 81 dentro de Ediciones Bilingues, con cotejo directo entre inglés y español. La edición figura adscrita a clásicos y narrativa contemporánea bajo la referencia ISBN 9781836472704.",
+      "texto": "La presentación bilingüe de Rosetta Edu dispone el texto inglés y su traducción española en paralelo, lo que permite contrastar directamente las expresiones y construcciones de Jane Austen con su equivalente traducido. El volumen tiene 160 páginas, el doble que Sanditon: Nueva traducción al español: 84 (Clasicos en espanol), del mismo sello. Ambos recogen el fragmento novelístico, pero esta presentación incorpora las dos versiones lingüísticas.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial",
         "titulo",
-        "categorias",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda figura como único formato disponible para este ejemplar de 160 páginas de Rosetta Edu. La disposición en texto paralelo exige consultar ambas columnas en el mismo pliego impreso.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Sanditon: Nueva traducción al español: 84 (Clasicos en espanol), esta edición suma el espejo en inglés en lugar de limitarse a la versión castellana. En comparación con Mansfield Park (Clásicos), ofrece un tramo breve e inconcluso frente al desarrollo completo de una novela.",
+      "texto": "Sanditon: Nueva traducción al español: 84 (Clasicos en espanol) reproduce el mismo fragmento novelístico con su prólogo y su división en capítulos. La diferencia práctica entre ambos volúmenes es que aquel presenta la traducción castellana, mientras que este incorpora también el texto inglés.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781836472674",
-        "isbn-9788410481206"
+        "isbn-9781836472674"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a58b7d223a9ae2e",
-  "origen": "gemini-web"
+  "fuente_hash": "9a6a3589d6cc01ee",
+  "origen": "chatgpt-web"
 }

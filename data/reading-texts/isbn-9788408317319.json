@@ -4,38 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Franz Kafka que buscan una obra extensa de 464 páginas para leer con calma. Quien prefiera relatos breves puede encontrar esta extensión menos ajustada a su momento.",
-      "evidencias": [
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El castillo, de Franz Kafka, está en tapa dura de Austral Editorial y en Kindle. Con 464 páginas, la tapa dura protege esquinas y lomo si se guarda en estantería, se presta o se relee por partes. El Kindle evita cargar ese grosor, deja ajustar la letra y permite seguir en el móvil desde el punto marcado.",
+      "texto": "El castillo interesa a quienes buscan la narrativa extensa de Franz Kafka dentro de los clásicos literarios. Austral Editorial publica esta novela en castellano con una extensión de 464 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Carta al padre: Edición con prólogo y notas, de Franz Kafka, útil para pasar de la ficción a un texto personal. Se diferencia porque El castillo se presenta como obra narrativa extensa de 464 páginas.",
+      "texto": "La metamorfosis y otros cuentos (edición especial con cantos pintados) (Campaña | Edición con cantos tintados) permite conocer la faceta de Franz Kafka como autor de relatos. Incluye La metamorfosis, La condena y El fogonero, mientras que El castillo presenta una novela independiente.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410908239"
+        "isbn-9788466397148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f84f9d2bd43fe66",
-  "origen": "meta-web"
+  "fuente_hash": "0d56cb1b7cc53dc3",
+  "origen": "chatgpt-web"
 }

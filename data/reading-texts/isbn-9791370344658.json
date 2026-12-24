@@ -4,45 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Construye una excavadora se dirige a público infantil interesado en máquinas y montaje. Equipo Susaeta lo incluye en Construye en 3D y lo presenta como libro de cartón. Las 12 páginas mantienen breve el soporte mientras la excavadora concentra la actividad.",
+      "texto": "Construye una excavadora (Construye en 3D) combina el interés infantil por las máquinas de obra con una propuesta de construcción tridimensional. La excavadora es el objeto central de la actividad, identificada por la colección Construye en 3D. El título pertenece al catálogo de Susaeta Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La excavadora se construye en 3D, como anuncia la colección de Equipo Susaeta. Susaeta Ediciones acompaña ese montaje con un libro de cartón de 12 páginas. El objeto final es la excavadora citada en el título.",
+      "texto": "El montaje de una excavadora constituye la actividad que plantea Construye una excavadora (Construye en 3D). La colección Construye en 3D identifica el carácter tridimensional de la propuesta. El resultado de la actividad gira alrededor de la máquina mencionada en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "12 páginas en libro de cartón, registradas como tapa dura, componen la edición de Susaeta Ediciones. Equipo Susaeta firma Construye una excavadora dentro de Construye en 3D. La fecha editorial registrada es 2026-06-10.",
+      "texto": "La referencia ISBN 9791370344658 identifica la presentación de Construye una excavadora (Construye en 3D) en tapa dura. Se trata de un libro de cartón con 12 páginas, publicado en castellano por Susaeta Ediciones. La fecha de publicación de esta edición es el 10 de junio de 2026.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
         "titulo",
+        "isbn13",
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "editorial",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Construye un robot (Construye en 3D) comparte colección y autor, Equipo Susaeta, pero el objeto es un robot. Insectos (Construye en 3D) mantiene la construcción y cambia la excavadora por insectos.",
+      "texto": "Construye un robot (Construye en 3D) e Insectos (Construye en 3D) comparten colección con Construye una excavadora (Construye en 3D). Los tres títulos se relacionan con la construcción tridimensional, pero cada uno propone un objeto diferente: un robot, insectos o una excavadora.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370344641",
@@ -52,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c9ecfa7e775af48",
-  "origen": "meta-web"
+  "fuente_hash": "35bf71810fd34939",
+  "origen": "copilot-web"
 }

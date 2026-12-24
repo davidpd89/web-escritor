@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de fantasía y aventuras que quieran recorrer una historia extensa desarrollada a lo largo de siete novelas. Quienes busquen una lectura realista, independiente o alejada de los mundos mágicos encontrarán aquí una propuesta de otro género.",
+      "texto": "Quienes desean comenzar Harry Potter desde el principio o completar su lectura disponen de la serie íntegra en este estuche. La recopilación comprende desde Harry Potter y la piedra filosofal hasta Harry Potter y las Reliquias de la Muerte.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Las siete novelas presentan una historia fantástica protagonizada por Harry Potter, un personaje vinculado al mundo de la magia. La colección permite seguir la evolución de la serie desde su primer título hasta su desenlace, con cada volumen integrado en una misma saga.",
+      "texto": "La colección reúne siete novelas de fantasía pertenecientes al mismo universo narrativo creado por J.K. Rowling. Entre los volúmenes incluidos figuran Harry Potter y el cáliz de fuego y Harry Potter y la Orden del Fénix, además de las entregas iniciales y finales.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Bolsillo presenta los siete títulos en un único estuche y utiliza las portadas ilustradas por Jonny Duddle. Es una colección completa en libro de bolsillo, con tapa blanda, que agrupa todas las novelas de J.K. Rowling en una sola presentación.",
+      "texto": "Penguin Bolsillo presenta las novelas en castellano dentro de un estuche con forma de baúl. Los ejemplares tienen formato de bolsillo y pertenecen a la colección cuyas portadas están ilustradas por Jonny Duddle, concebida en este estuche como regalo navideño.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "edicion",
-        "formato_edicion",
-        "formatos_disponibles",
+        "idioma",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter (estuche Envío especial - Correo por Lechuza) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]): Contiene las tres primeras novelas comparte autoría, protagonista y presentación ilustrada con esta colección. La diferencia es el alcance: aquel estuche reúne una selección inicial de tres entregas, mientras que esta edición incorpora la colección completa. Son dos presentaciones de la misma saga, pero con distinta cantidad de novelas.",
+      "texto": "Harry Potter (estuche Envío especial - Correo por Lechuza) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]): Contiene las tres primeras novelas comparte la presentación en estuche y el ilustrador de las portadas. La diferencia está en su alcance: aquel reúne las entregas iniciales y este contiene la saga completa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -49,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "909aa87ba396da00",
+  "fuente_hash": "37fecd60bcfbec75",
   "origen": "chatgpt-web"
 }

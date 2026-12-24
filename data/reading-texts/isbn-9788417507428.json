@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y ciencia ficción que prefieren relatos a una novela larga. Sus 480 páginas piden constancia, así que no encaja con quien busca una lectura breve o un solo arco cerrado.",
-      "evidencias": [
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Retratos de los hijos: 33 solo está en tapa blanda, así que la decisión es si ese volumen de 480 páginas encaja en tu rutina de lectura. Al ser libro de bolsillo se transporta mejor que una edición grande, pero su grosor pide mochila y apoyo al leer en casa. Para leer relatos sueltos en trayectos funciona; para llevarlo en un bolso pequeño resulta incómodo.",
+      "texto": "Retratos de los hijos: 33 reúne relatos de George R. R. Martin vinculados a fantasía y ciencia ficción. El 33 del título marca su lugar dentro de una secuencia, no una historia continuada en un solo arco.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Canciones de sombras y estrellas: 30, también de George R. R. Martin, por autoría y por el formato de relatos. Se diferencia de Canciones que cantan los muertos: 32 en el número que indica el título y en la extensión de esta edición.",
+      "modulo": "que_formato_elegir",
+      "texto": "480 páginas alcanza Retratos de los hijos: 33 en libro de bolsillo de Ediciones Gigamesh, con fecha del 2022-02-02. Consta en tapa blanda, sin alternativa en tapa dura, Kindle ni audiolibro entre los formatos recogidos. Es un volumen más extenso que Canciones de sombras y estrellas: 30, el afín numerado tres puestos antes en el título.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
+        "numero_paginas",
         "titulo",
-        "numero_paginas"
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canciones de sombras y estrellas: 30 precede a este 33 dentro de los volúmenes numerados de George R. R. Martin. Nómadas nocturnos: 33 comparte el mismo número, por lo que el título, y no la cifra, permite distinguirlos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788417507565",
-        "isbn-9788418701177"
+        "isbn-9788417507411"
       ]
     }
   ],

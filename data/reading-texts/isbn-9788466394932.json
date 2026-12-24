@@ -4,49 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que disfrutan examinando planos y relacionando detalles arquitectónicos con posibles crímenes. Resulta menos adecuado para quienes prefieren relatos alejados del terror y las investigaciones criminales.",
+      "texto": "Quien disfruta resolviendo enigmas mediante la observación de detalles arquitectónicos tiene aquí una investigación sobre viviendas sospechosas. Los espacios ocultos y las irregularidades de su distribución sirven para formular hipótesis criminales.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El misterio arquitectónico constituye el centro de la lectura, con elementos propios del terror. La distribución de una vivienda funciona como punto de partida para investigar posibles crímenes, de modo que los espacios físicos adquieren importancia dentro de la intriga.",
+      "texto": "La investigación detectivesca adquiere una dimensión geográfica al plantear la posible existencia de viviendas similares por todo Japón. El conflicto gira alrededor de una hipótesis inquietante: que determinadas construcciones hayan sido concebidas para facilitar delitos.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se trata de una edición limitada de bolsillo publicada por Penguin Bolsillo. Contiene 224 páginas en castellano, encuadernadas en tapa blanda.",
+      "texto": "Penguin Bolsillo presenta la primera obra de repercusión editorial de Uketsu en una edición limitada de bolsillo. El volumen reúne 224 páginas en castellano y tiene encuadernación flexible.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo combina una extensión de 224 páginas con una presentación manejable para leer durante trayectos o vacaciones. El formato impreso también permite marcar páginas y retroceder para revisar detalles arquitectónicos conforme avanza la investigación. Este uso resulta pertinente en una novela cuyo misterio gira alrededor de la distribución de una vivienda.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
+        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Strange maps (Strange Books) (Roja y negra) la autoría de Uketsu y el planteamiento de un misterio asociado a una representación gráfica. Mientras esta novela parte del plano de una vivienda, la otra centra su enigma en un mapa antiguo.",
+      "texto": "Strange maps (Strange Books) (Roja y negra) comparte con esta novela el planteamiento de un misterio asociado a una representación gráfica. Mientras aquel título convierte un mapa antiguo en el centro del enigma, Strange houses (edición limitada) (Strange Books) (Campaña | Ahora por menos) trabaja con la distribución arquitectónica de una vivienda.",
       "evidencias": [
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387740672"
@@ -55,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b21e2191c5781fc1",
+  "fuente_hash": "9760e6f17010ea1c",
   "origen": "chatgpt-web"
 }

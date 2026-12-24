@@ -4,30 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de terror que quieren a H. P. Lovecraft en letra grande. Quien busque relatos breves encontrará una historia extensa de 386 páginas.",
+      "texto": "Los lectores interesados en los clásicos donde confluyen fantasía y terror encontrarán ambos géneros en la clasificación editorial de El caso de Charles Dexter Ward: Ediciones Letra Grande. El volumen de H. P. Lovecraft tiene 386 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la letra grande se lee en papel sin depender de batería ni de ajustar una pantalla, algo decisivo en un volumen de 386 páginas. Kindle permite llevar El caso de Charles Dexter Ward: Ediciones Letra Grande en el móvil, cambiar el tamaño de lectura y no cargar el tomo. Si la prioridad es comodidad visual en casa, el papel cumple; si es transportarlo y leer fuera, el digital evita el peso.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con El caso de Charles Dexter Ward y otros relatos: 88 (NUEVA FONTANA) por compartir personaje y autor, H. P. Lovecraft. Aquel añade otros relatos, mientras que este anuncia letra grande.",
+      "texto": "El caso de Charles Dexter Ward y otros relatos: 88 (NUEVA FONTANA) comparte la narración que da nombre a este libro, pero anuncia también otros relatos. La diferencia entre ambos títulos reside en la presentación individual de la obra o su incorporación a una selección narrativa.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788416827879"
@@ -36,6 +27,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e55a4d6c20d7334e",
-  "origen": "meta-web"
+  "fuente_hash": "37fc3b5bfcd3bfc1",
+  "origen": "chatgpt-web"
 }

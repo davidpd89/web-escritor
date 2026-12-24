@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror y ciencia ficción que buscan relatos de George R. R. Martin. No encaja con quien evita el terror o quiere una historia única y breve, porque suma 512 páginas.",
+      "texto": "Canciones que cantan los muertos se numera como 32 en su título. George R. R. Martin aparece vinculado a terror, ciencia ficción y relatos en este volumen.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, práctica para transportar un volumen de 512 páginas. Para relecturas frecuentes conviene tratar el lomo con cuidado.",
+      "texto": "512 páginas reúne Canciones que cantan los muertos en libro de bolsillo. Ediciones Gigamesh lo ofrece en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Nómadas nocturnos: 33, de George R. R. Martin, por autoría y por reunir relatos. Frente a Retratos de los hijos: 33, el título lo identifica como el n.º 32 y esta edición tiene 512 páginas.",
+      "texto": "Nómadas nocturnos: 33 continúa la secuencia numérica tras Canciones que cantan los muertos: 32. Los dos son de George R. R. Martin y se distinguen por el número visible en cada título.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788417507411",
-        "isbn-9788417507428"
+        "isbn-9788417507411"
       ]
     }
   ],

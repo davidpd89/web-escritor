@@ -1,54 +1,42 @@
 {
   "id": "isbn-9788418796432",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gryffindor marca el rumbo de este estuche de J.K. Rowling para quienes buscan la serie completa en un volumen conjunto de 4144 páginas. Su alcance encaja con seguidores de la fantasía y las aventuras centradas en Hogwarts que prefieren tener reunida la línea temática de la casa.",
+      "texto": "El estuche Gryffindor reúne una lectura de fantasía y aventuras de J.K. Rowling con una extensión total de 4144 páginas. Penguin Bolsillo lo incluye dentro de su oferta de literatura infantil en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo reúne esta edición limitada en castellano dentro de Harry Potter [ediciones de las casas de Hogwarts], publicada el 21 de noviembre de 2024. El sello fija la encuadernación como Libro de bolsillo · Penguin Bolsillo bajo el ISBN 9788418796432.",
+      "texto": "La colección dedicada a las casas de Hogwarts presenta este estuche de Gryffindor como una edición limitada. Penguin Bolsillo lo publicó el 21 de noviembre de 2024 en formato de bolsillo y tapa blanda.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
+        "sinopsis_editorial",
         "fecha_publicacion",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuatro mil ciento cuarenta y cuatro páginas en tapa blanda definen la única opción registrada para este estuche de J.K. Rowling. El catálogo no ofrece alternativa digital ni de cubierta rígida para esta referencia.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Estuche Harry Potter Ravenclaw (Harry Potter [ediciones de las casas de Hogwarts]) (edición limitada), de J.K. Rowling: Estuche Harry Potter Ravenclaw (Harry Potter [ediciones de las casas de Hogwarts]) (edición limitada), de J.K, cambia el emblema de casa manteniendo el formato de estuche limitado. Con Estuche de lujo Harry Potter (Harry Potter [edición con la portada ilustrada por Jonny Duddle]), de J.K. Rowling: Estuche de lujo Harry Potter (Harry Potter [edición con la portada ilustrada por Jonny Duddle]), de J.K comparte el planteamiento de cofre de la serie, ciñéndose aquí a la variante de Gryffindor.",
+      "texto": "Su equivalente dentro de la misma colección es Estuche Harry Potter Ravenclaw (Harry Potter [ediciones de las casas de Hogwarts]) (edición limitada). Ambos presentan las novelas de J.K. Rowling en estuches de edición limitada y se distinguen por la casa de Hogwarts a la que están dedicados.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418796821",
-        "isbn-9788418796487"
+        "isbn-9788418796821"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89cf065a305f20d1",
-  "origen": "gemini-web"
+  "fuente_hash": "725b31954346e968",
+  "origen": "chatgpt-web"
 }

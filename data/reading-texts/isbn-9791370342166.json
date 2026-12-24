@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de los álbumes ilustrados y de los temas de granja, en un libro corto de 24 páginas. No encaja con lectores que ya buscan capítulos largos o historias sin apoyo visual.",
+      "texto": "La granja y Pepito son las referencias centrales de La granja de Pepito (Albúm ilustrado), de Susaeta Ediciones. Es una propuesta infantil perteneciente a una colección de álbumes ilustrados. Sus 24 páginas delimitan una lectura breve centrada en ese entorno rural.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, ligera para leer sus 24 páginas con un niño y pasar las hojas con facilidad. Al ser un álbum ilustrado breve, funciona bien para lecturas repetidas en casa.",
+      "texto": "Las 24 páginas de La granja de Pepito (Albúm ilustrado) se presentan en tapa blanda. Susaeta Ediciones publica este volumen en castellano, con el ISBN 9791370342166. La encuadernación corresponde a la edición impresa de este título de la colección Albúm ilustrado.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Animales, de Susaeta Ediciones, porque ambos acercan los animales a lectores infantiles. Se diferencia en que La granja de Pepito (Albúm ilustrado) se centra en una granja, mientras que Animales reúne cuentos ilustrados con animales protagonistas.",
+      "texto": "Animales de la granja (Libro con asa) comparte con La granja de Pepito (Albúm ilustrado) la ambientación de granja, pero pertenece a una colección identificada por su formato con asa. Dinoescondite (Albúm ilustrado) comparte la presentación como álbum ilustrado, aunque sustituye el entorno de la granja por una temática de dinosaurios.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370341589",
-        "isbn-9791370343064"
+        "isbn-9791370342142",
+        "isbn-9791370342968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af12f3836a227669",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

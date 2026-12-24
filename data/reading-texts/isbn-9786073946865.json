@@ -4,40 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jorge Luis Borges aparece aquí desde la infancia, dentro de Cuando los Grandes Eran Pequeños / When The Greatest Were Little. Georgina Lázaro firma un álbum breve de 40 páginas pensado para primeros lectores que se acercan a una figura literaria.",
+      "texto": "Los niños interesados en conocer la infancia de Jorge Luis Borges encontrarán una primera aproximación a esta figura literaria. Georgina Lázaro presenta el tema en un volumen de 40 páginas concebido para el público infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Jorge Luis Borges ocupa 40 páginas en la única presentación disponible, encuadernada en rústica. No hay versión en Kindle ni en audiolibro para este título de Georgina Lázaro.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Federico Garcia Lorca (Cuando los Grandes Eran Pequeños / When The Greatest Were Little) comparte serie y autora, Georgina Lázaro, pero cambia al protagonista. Gabriel García Márquez (Cuando los Grandes Eran Pequeños / When The Greatest Were Little) mantiene ese mismo planteamiento infantil centrado en la niñez de otro escritor.",
+      "texto": "Federico Garcia Lorca (Cuando los Grandes Eran Pequeños / When The Greatest Were Little) comparte el acercamiento infantil a figuras de la literatura desde sus primeros años. De niños, inventos y pinceles. La infancia de Leonardo da Vinci / The Childhood of Leonardo da Vinci traslada ese interés por la niñez de personajes conocidos al terreno de los inventos y la pintura.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9786073946889",
-        "isbn-9786073946872"
+        "isbn-9786073873482"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0dea3334bffaa4ef",
-  "origen": "meta-web"
+  "fuente_hash": "6c5b273db5e7db2c",
+  "origen": "chatgpt-web"
 }

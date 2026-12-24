@@ -4,36 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que quieren reunir en un estuche los títulos de Wax & Wayne de Brandon Sanderson. No encaja con quien busca una sola novela suelta para probar al autor.",
+      "texto": "Quienes buscan la serie Wax & Wayne reunida en un estuche tienen aquí sus cuatro novelas de fantasía. La colección comienza con Aleación de ley, continúa con Sombras de identidad y Brazales de Duelo y termina con El metal perdido.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, el estuche permite leer cada volumen por separado y llevar uno cada vez. En Kindle se accede al conjunto en el móvil o en un lector sin transportar los libros impresos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a El Héroe de las Eras (Trilogía Original Mistborn: edición ilustrada 3) en la autoría de Brandon Sanderson y en el terreno de la fantasía. Se diferencia porque este reúne un estuche de Wax & Wayne, mientras el otro es un volumen ilustrado concreto.",
+      "texto": "Trilogía Original Mistborn (Trilogía Original Mistborn): La serie de fantasía épica que ha conquistado el mundo: 603016 (Best Seller | Ficción) comparte con Wax & Wayne la estructura de una serie de fantasía compuesta por varias novelas. La diferencia está en la secuencia narrativa: la trilogía original reúne tres entregas y Wax & Wayne contiene cuatro títulos distintos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418037290"
+        "isbn-9788413143187",
+        "isbn-9788490708910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a2ad1a7d82df4b6",
-  "origen": "meta-web"
+  "fuente_hash": "f2d158dae961551a",
+  "origen": "chatgpt-web"
 }

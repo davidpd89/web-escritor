@@ -4,40 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es una lectura de fantasía y aventuras orientada al público infantil y juvenil, especialmente a quienes buscan una novela de la serie Harry Potter. Harry Potter y la piedra filosofal, de J.K. Rowling, tiene 288 páginas y encaja menos con lectores que prefieren relatos realistas o libros muy breves.",
+      "texto": "La ficción fantástica de J.K. Rowling reúne en este volumen aventuras destinadas tanto al público infantil como al juvenil desde los 12 años, según su clasificación comercial. Sus 288 páginas permiten situar la extensión de la novela al elegir una lectura para esas edades.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "genero_amazon",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Bolsillo incorpora la portada ilustrada por Jonny Duddle y un marcapáginas de regalo. Es un libro de bolsillo en tapa blanda, publicado el 16 de julio de 2026, con 288 páginas en castellano; el título lo identifica como el n.º 1 de Harry Potter.",
+      "texto": "El formato de bolsillo combina una cubierta ilustrada por Jonny Duddle con un marcapáginas incluido como regalo. Penguin Bolsillo publicó esta versión en castellano el 2026-07-16, con encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
+        "edicion",
         "editorial",
-        "edicion",
         "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo facilita llevar las 288 páginas de Harry Potter y la piedra filosofal en una mochila o bolsa. Esta edición física incluye un marcapáginas de regalo y una portada ilustrada por Jonny Duddle, dos características que también cuentan al elegirla para regalar.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "titulo"
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter (estuche Envío especial - Correo por Lechuza) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]): Contiene las tres primeras novelas reúne varias lecturas de J.K. Rowling, mientras que esta edición ofrece una sola novela con marcapáginas. Harry Potter y el cáliz de fuego (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 4) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo comparte presentación, pero el título lo identifica como el n.º 4 frente al n.º 1.",
+      "texto": "Harry Potter y la piedra filosofal (Harry Potter [edición clásica con la portada ilustrada por Dolores Avendaño] 1) (edición especial con cantos pintados): Con Cantos Pintados/ Sprayed Edges contiene la misma novela de J.K. Rowling. Las diferencias entre ambas versiones afectan al diseño de cubierta y a los cantos pintados que incorpora la edición clásica especial.",
       "evidencias": [
         "titulo",
         "autores",
@@ -45,12 +34,12 @@
       ],
       "enlaces": [
         "isbn-9788418796746",
-        "isbn-9788466393669"
+        "isbn-9788419868282"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77205a596c279b8a",
+  "fuente_hash": "0cf0e114eda9d561",
   "origen": "chatgpt-web"
 }

@@ -4,63 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 9 años, Harry Potter y el misterio del príncipe plantea una historia de fantasía con amenazas crecientes y secretos relacionados con la magia. Harry afronta su sexto curso en Hogwarts mientras lord Voldemort extiende el miedo y Dumbledore lo prepara para una batalla.",
+      "texto": "Desde los 9 años, reúne elementos de fantasía escolar y misterio para lectores que siguen las aventuras de Harry. La investigación sobre la identidad del Príncipe Mestizo transcurre durante el sexto curso del protagonista en Hogwarts, en un contexto de creciente amenaza.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Las ilustraciones de Xavier Bonet distinguen esta edición de Salamandra, que incorpora imágenes al comienzo de cada capítulo y composiciones dobles de distintas escenas. También presenta un formato ampliado, cubiertas y guardas ilustradas, con 576 páginas encuadernadas en tapa dura.",
+      "texto": "Xavier Bonet ilustra esta versión publicada por Salamandra, que presenta un formato de mayor tamaño. Incluye guardas ilustradas, dibujos al comienzo de los capítulos y varias ilustraciones de escenas que ocupan dos páginas.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "La edad recomendada para Harry Potter y el misterio del príncipe comienza a los 9 años. Esta edición de Salamandra tiene 576 páginas en tapa dura y combina el texto de J.K. Rowling con ilustraciones interiores de Xavier Bonet, incluidas imágenes de apertura de capítulo y escenas a doble página.",
-      "evidencias": [
-        "titulo",
-        "edad_recomendada",
-        "editorial",
-        "numero_paginas",
-        "edicion",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Harry Potter y el misterio del príncipe figura en tapa dura, tapa blanda, Kindle y audiolibro. La edición de tapa dura de Salamandra tiene 576 páginas y destaca por su formato ampliado, sus guardas ilustradas y las imágenes de Xavier Bonet; el audiolibro ofrece la alternativa de escuchar la historia.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 576 páginas y encuadernación en tapa dura, el volumen presenta una lectura extensa dentro de la franja infantil recomendada. La preparación de Harry para enfrentarse a lord Voldemort incorpora situaciones de miedo y peligro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "formato_edicion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la piedra filosofal: (Edición serie) permite comparar el comienzo de Harry Potter con el sexto curso que presenta Harry Potter y el misterio del príncipe. Mientras el primero se identifica como el libro con el que empieza la historia, el segundo sitúa a Harry ante la amenaza de lord Voldemort y el secreto del Príncipe Mestizo.",
+      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [edición con ilustraciones de Xavier Bonet] 4): La edición perfecta para los lectores más jóvenes pertenece a la misma colección ilustrada. En cambio, Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) (Harry Potter) reúne cuentos del universo mágico en lugar de continuar la historia escolar de Harry.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387906375"
+        "isbn-9788419275837",
+        "isbn-9788466395694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7c7a570b25f4f3c",
-  "origen": "copilot-web"
+  "fuente_hash": "ab1cb5b5fcd6c83b",
+  "origen": "chatgpt-web"
 }

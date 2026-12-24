@@ -1,45 +1,51 @@
 {
   "id": "isbn-9788495359490",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memorias de un europeo es el eje de El mundo de ayer: memorias de un europeo: 44, de Stefan Zweig. Su lectura corresponde a quien quiere seguir una vida contada por su protagonista y el mundo que la rodeó.",
+      "texto": "El mundo de ayer: memorias de un europeo: 44 ofrece un relato memorialístico de Stefan Zweig de 552 páginas para lectores interesados en historia, biografía y narrativa contemporánea. Su publicación en Editorial Acantilado data del 12 de septiembre de 2012. Combina testimonio en primera persona con el catálogo de la editorial en castellano.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "552 páginas tiene El mundo de ayer: memorias de un europeo: 44 en la edición en castellano de Editorial Acantilado. La encuadernación es en tapa blanda y la fecha editorial, 2012-09-12. El ISBN 9788495359490 permite distinguir este volumen de Stefan Zweig de presentaciones posteriores con otra paginación.",
+      "texto": "Tapa blanda es la única presentación registrada para El mundo de ayer: memorias de un europeo: 44 en Editorial Acantilado. Cuenta con 552 páginas en castellano y apareció el 12 de septiembre de 2012. No figuran ediciones en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "sinopsis_editorial",
         "editorial",
-        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "idioma",
         "fecha_publicacion",
-        "isbn13",
-        "autores"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carta de una desconocida: 21 y Novela de ajedrez: 10 son piezas narrativas de Stefan Zweig, con personajes y conflictos inventados. El mundo de ayer: memorias de un europeo: 44 se separa de ellas porque el propio autor ocupa el centro del relato.",
+      "texto": "Junto a El mundo de ayer: Memorias de un europeo (Clásicos), de Stefan Zweig: El mundo de ayer: Memorias de un europeo (Clásicos), de Stefan Zweig., esta edición de 552 páginas conserva el mismo núcleo memorialístico del autor. En cambio, Magallanes, de Stefan Zweig: Magallanes, de Stefan Zweig. desplaza el foco hacia una figura histórica concreta en lugar de la memoria personal.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788495359476",
-        "isbn-9788495359452"
+        "isbn-9788466378970",
+        "isbn-9788410313835",
+        "isbn-9788494966859"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b34100641348214",
-  "origen": "meta-web"
+  "fuente_hash": "049aa4f710c714bb",
+  "origen": "gemini-web"
 }

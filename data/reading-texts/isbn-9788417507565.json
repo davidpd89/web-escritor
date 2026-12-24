@@ -4,34 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Canciones de sombras y estrellas: 30 reúne a George R. R. Martin en un volumen numerado como 30. Quien sigue esa serie de entregas cortas tiene aquí la pieza que el título identifica con ese número.",
+      "texto": "Canciones de sombras y estrellas: 30 agrupa relatos de George R. R. Martin entre fantasía y ciencia ficción. Su numeración como 30 lo distingue de una novela única y lo sitúa en una secuencia de volúmenes breves.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Gigamesh lo publica en libro de bolsillo con 336 páginas. Esa es la única presentación recogida para Canciones de sombras y estrellas: 30.",
+      "texto": "336 páginas tiene el libro de bolsillo de Ediciones Gigamesh publicado el 2022-02-02. Consta solo en tapa blanda.",
       "evidencias": [
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Retratos de los hijos: 33 comparte autor y numeración cercana con este volumen 30 de George R. R. Martin. Canciones que cantan los muertos: 32 mantiene esa secuencia, mientras que aquí el título une sombras y estrellas.",
+      "texto": "Retratos de los hijos: 33 comparte autor y numeración alta, pero su número es posterior al 30 de este volumen. Una canción para Lya: 29 queda justo antes en esa misma serie numerada de George R. R. Martin.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788417507428",
-        "isbn-9788418701177"
+        "isbn-9788418701153"
       ]
     }
   ],

@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta útil para público infantil y familiar aficionado a consultas rápidas y curiosidades. Quien busque una trama continua o análisis especializado no encaja en este planteamiento.",
+      "texto": "F. Valiente reúne 1.100 preguntas, respuestas y curiosidades en un volumen infantil de tiempo libre. Sus 464 páginas lo sitúan como consulta extensa, no como lectura breve de una sola sentada.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Viene en tapa blanda y suma 464 páginas bajo el sello de Susaeta Ediciones. Es un volumen amplio pensado para ir picoteando preguntas en ratos libres más que para llevarlo sin peso.",
+      "texto": "464 páginas en tapa blanda forman la única edición de Susaeta Ediciones para 1.100 preguntas, respuestas y curiosidades. Salió el 12 de marzo de 2026 en castellano, con ISBN 9791370342135, y no figura en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte sello y vocación de consulta con Animales de la granja, de Equipo Susaeta, y con Aprendo a dibujar (Biblioteca creativa), de Equipo Susaeta. Frente a esos títulos centrados en un único campo, 1.100 preguntas, respuestas y curiosidades reúne un repertorio variado firmado por F. Valiente y Equipo Susaeta.",
+      "texto": "Frente a Aprendo a dibujar (Biblioteca creativa), este título organiza el tiempo libre mediante preguntas y respuestas en lugar de una actividad de dibujo. También se distingue de Animales de la granja por abarcar curiosidades generales en 464 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "editorial"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9791370342357",
@@ -37,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f606d643f006e5e",
-  "origen": "gemini-web"
+  "fuente_hash": "b27654040fdd619a",
+  "origen": "meta-web"
 }

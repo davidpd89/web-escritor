@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biblioteca Zweig acoge El mundo de ayer (El libro de bolsillo - Bibliotecas de autor - Biblioteca Zweig), de Stefan Zweig. Quien busca su evocación del mundo pasado dentro de una biblioteca de autor tiene esa ubicación editorial clara.",
+      "texto": "Con 512 páginas firmadas por Stefan Zweig, esta edición de Alianza Editorial responde a quien busca memorias extensas en castellano. El sello la vincula a su Biblioteca Zweig dentro de El libro de bolsillo, un rasgo útil para lectores que siguen su catálogo reunido.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "512 páginas forman El mundo de ayer (El libro de bolsillo - Bibliotecas de autor - Biblioteca Zweig) en castellano. Alianza Editorial lo encuaderna en tapa dura, con publicación de 2025-04-03. Biblioteca Zweig y el ISBN 9788411489416 distinguen esta edición de Stefan Zweig de otras con distinta paginación.",
+      "texto": "Tapa dura es el único formato registrado para esta tirada de 512 páginas en Alianza Editorial. Quien busque rústica o lectura digital no encontrará aquí otra opción declarada en la ficha.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "sinopsis_editorial",
-        "editorial",
         "formatos_disponibles",
-        "fecha_publicacion",
-        "isbn13",
-        "autores"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo de ayer: Memorias de un europeo (Clásicos) hace explícito el carácter memorialístico en el subtítulo. Montaigne: 160 desplaza el foco a Montaigne, mientras que El mundo de ayer (El libro de bolsillo - Bibliotecas de autor - Biblioteca Zweig) mantiene el pasado de Stefan Zweig como centro.",
+      "texto": "Fouché: Retrato de un hombre político: 217, de Stefan Zweig, comparte autor y enfoque biográfico con este volumen. Frente a Américo Vespucio: Relato de un error histórico: 94, de Stefan Zweig, aquí el título remite a una memoria de largo aliento en lugar de un episodio acotado.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788496834293",
-        "isbn-9788410313835"
+        "isbn-9788417346508",
+        "isbn-9788492649839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8e7284dcdbe921c",
-  "origen": "meta-web"
+  "fuente_hash": "41630e1b99d47446",
+  "origen": "gemini-web"
 }

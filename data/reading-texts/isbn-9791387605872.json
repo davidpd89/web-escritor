@@ -4,41 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Federico García Lorca en escena completa y tener Teatro completo (Obras Completas) como volumen de referencia. Con 800 páginas de textos dramáticos, no encaja con quien busca solo una obra suelta para un trabajo corto.",
+      "texto": "El lector interesado en recorrer toda la producción dramática de Federico García Lorca dispone de un volumen dedicado íntegramente a su teatro. Galaxia Gutenberg reúne ese corpus en 800 páginas dentro de Obras Completas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda y, con 800 páginas, funciona como libro de consulta en casa y para marcar actos y acotaciones. Ese grosor pide mesa de apoyo y marcapáginas, no lectura de pie en transporte.",
-      "evidencias": [
-        "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Bodas de sangre (Contemporánea | Narrativa), de Federico García Lorca, Teatro completo (Obras Completas) no es una pieza aislada sino la reunión de todo el teatro del autor. Con La casa de Bernarda Alba (Contemporánea | Narrativa), de Federico García Lorca, comparte autoría y género dramático, pero aquí el lector encuentra el conjunto y allí una sola tragedia.",
+      "texto": "La casa de Bernarda Alba | Doña Rosita la soltera (Teatro completo 4) (Contemporánea | Narrativa) permite leer juntas dos piezas del repertorio dramático de Federico García Lorca. Bodas de sangre: Edición para ESO y Bachillerato presenta ese mismo teatro desde una finalidad educativa y se concentra en una sola pieza.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788466337878",
-        "isbn-9791370093549",
-        "isbn-9788466337854"
+        "isbn-9788497933353",
+        "isbn-9788419237767",
+        "isbn-9788481516425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2dc6bde0b4c9fc69",
-  "origen": "meta-web"
+  "fuente_hash": "38975a9e6177794f",
+  "origen": "chatgpt-web"
 }

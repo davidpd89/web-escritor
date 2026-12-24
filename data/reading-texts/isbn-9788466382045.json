@@ -4,50 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "1504 páginas de terror de Stephen King exigen semanas de lectura y gusto por los volúmenes muy largos. Quien busque una novela breve para terminar en pocos días encontrará aquí justo lo contrario. También pesa en la mochila, así que encaja mejor como lectura de sillón que de trayecto. La edición especial con cantos tintados añade un atractivo de colección para quien ya siga al autor.",
+      "texto": "El terror combinado con elementos fantásticos define esta lectura de Stephen King. Por su extensión de 1504 páginas, responde a la búsqueda de una novela de terror de largo recorrido.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
         "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Debolsillo publica en castellano la edición especial con cantos tintados, en tapa dura. Su fecha editorial es 2026-10-08 y el volumen alcanza 1504 páginas. Los cantos tintados son la señal externa frente a otras presentaciones.",
+      "texto": "Debolsillo presenta It (edición especial con cantos tintados) (Best Seller) con encuadernación en tapa dura. El ejemplar contiene 1504 páginas en castellano y cuenta con cantos decorados.",
       "evidencias": [
         "editorial",
         "titulo",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Únicamente consta tapa dura entre las opciones de compra de esta ficha. Con 1504 páginas conviene reservarla para leer en casa y conservarla en la estantería. Para llevarla a diario, el peso y el grosor juegan en contra.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El misterio de Salem's Lot (Best Seller | Ficción) comparte la firma de Stephen King y el terreno del terror. Frente a esa alternativa, It se presenta con cantos tintados y 1504 páginas. La decisión práctica pasa por asumir o no esa extensión.",
+      "texto": "Entre las lecturas relacionadas figuran Casa Negra (El Talismán 2) (Éxitos) y El Talismán: 1 (Éxitos). Estas dos obras pertenecen a un mismo ciclo narrativo escrito conjuntamente por Stephen King y Peter Straub, mientras que It (edición especial con cantos tintados) (Best Seller) lleva únicamente la firma de Stephen King.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466370707"
+        "isbn-9788401040290",
+        "isbn-9788401034541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84a17778f720998d",
-  "origen": "meta-web"
+  "fuente_hash": "10483aa83493a328",
+  "origen": "chatgpt-web"
 }

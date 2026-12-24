@@ -1,46 +1,45 @@
 {
   "id": "isbn-9788467962390",
-  "familia": "no_ficcion",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La bomba, de ALCANTE, BOLLÉE y RODIER, ocupa 472 páginas en Norma Editorial, una extensión propia de novela gráfica histórica de largo recorrido. El título lo identifica como el n.º 1 y añade ED. Rustica para distinguir esta presentación.",
+      "texto": "ALCANTE, BOLLÉE y RODIER firman La bomba: 1 como un cómic vinculado a la historia. El título lo identifica como el n.º 1, dato a tener en cuenta si se busca empezar por el principio de esa numeración.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "472 páginas en tapa dura forman La bomba ED. Rustica: 1, de ALCANTE, BOLLÉE y RODIER, publicado por Norma Editorial el 23 de junio de 2023. Aunque el título dice Rustica, la encuadernación citada para este ISBN en castellano es tapa dura, sin otra presentación.",
+      "texto": "472 páginas en tapa dura definen la edición de Norma Editorial de La bomba: 1, firmada por ALCANTE, BOLLÉE y RODIER. Es la edición en castellano publicada el 2023-06-23, situada en Historia y Cómic y novela gráfica, y el título lo identifica como el n.º 1.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
+        "sinopsis_editorial",
         "fecha_publicacion",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La bomba ED. Cartone: 1 es la referencia más cercana, con los mismos ALCANTE, BOLLÉE y RODIER y el mismo n.º 1, diferenciada por Cartone frente a Rustica. Estampas 1936 (COMIC EUROPEO) comparte el cómic histórico, pero fija su marco en 1936.",
+      "texto": "Droga: Una historia mundial, de Pécau y OTERO, anuncia en el título un recorrido mundial, mientras La bomba: 1 se presenta numerado y centrado en la bomba de su título. Estampas 1936 (COMIC EUROPEO), de Felipe Hernández Cava y Miguel Navia, acota su referencia a 1936 frente a esa numeración inicial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467962512",
+        "isbn-9788467985948",
         "isbn-9788467941432"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cca3804829c742bf",
+  "fuente_hash": "48a53603f13583eb",
   "origen": "meta-web"
 }

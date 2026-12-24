@@ -4,49 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguidores de La Torre Oscura que ya avanzan en la serie tienen aquí el título identificado como La Torre Oscura 4. Empezar por este volumen de 928 páginas deja fuera el recorrido previo de la saga.",
+      "texto": "El componente romántico de Mago y cristal coincide con su clasificación comercial dentro de la narrativa romántica. Su clasificación editorial incorpora también la fantasía y las aventuras de Stephen King.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo lo publica el 2026-09-23 como libro de bolsillo con cantos tintados. Son 928 páginas en castellano de Stephen King.",
+      "texto": "Con 928 páginas, Mago y cristal cuenta con una edición de bolsillo en castellano publicada por Penguin Bolsillo. Pertenece a la campaña de cantos tintados del 23 de septiembre de 2026.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "edicion",
+        "sinopsis_editorial",
         "titulo",
         "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "928 páginas pesan menos en Kindle para leer en trayectos, en la cama o fuera de casa durante semanas. La tapa blanda conserva los cantos tintados y el lugar en la serie, mientras el audiolibro permite avanzar escuchando cuando no se puede sostener el volumen.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antes de Canción de Susannah (edición cantos tintados) (La Torre Oscura 6) (Campaña | Edición con cantos tintados), este título se identifica como La Torre Oscura 4. Ambos son de Stephen King y comparten edición con cantos tintados.",
+      "texto": "Dentro de La Torre Oscura, su continuación en la numeración editorial es Lobos del Calla (La Torre Oscura 5) (edición especial con cantos pintados) (Campaña | Edición con cantos tintados). Los dos volúmenes pertenecen a la serie de Stephen King y cuentan con ediciones especiales de cantos decorados.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466392358",
-        "isbn-9788466392365"
+        "isbn-9788466392365",
+        "isbn-9788466392341"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a4ea8ab1e7a931a",
-  "origen": "meta-web"
+  "fuente_hash": "20845428b4ca48c3",
+  "origen": "chatgpt-web"
 }

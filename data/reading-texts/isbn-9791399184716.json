@@ -4,35 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan un libro breve de Azul López, con 40 páginas. Quien busque una novela larga o una lectura para adultos encontrará aquí una extensión y una clasificación distintas.",
+      "texto": "Croco, de Azul López, pertenece al apartado infantil de Tiliabooks y se lee en castellano. Sus 40 páginas lo dejan en el tramo breve frente a títulos infantiles de cientos de páginas, con publicación del 30 de marzo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
+        "editorial",
+        "idioma",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, un formato que protege mejor un libro infantil de 40 páginas en el uso repetido. También facilita guardarlo o regalarlo sin que las cubiertas se doblen con facilidad.",
+      "texto": "Croco, de Azul López, se compra en la edición Tapa dura · Tiliabooks, con 40 páginas en castellano. Tiliabooks lo publicó el 30 de marzo de 2026 dentro de infantil, con ISBN 9791399184716, y la tapa dura es el único formato disponible frente a tapa blanda, Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1.100 preguntas, respuestas y curiosidades, de F. Valiente, Equipo Susaeta, Croco se presenta como un título infantil breve de 40 páginas. Aquel anuncia preguntas y curiosidades en su título, mientras que este no plantea ese formato de consulta.",
+      "texto": "Junto a La letra B desaparece: 1 (Letras con cuento), Croco comparte el ámbito infantil, aunque aquel título anuncia un conflicto centrado en la letra B. Magic Animals 11. El tesoro del laberinto, en cambio, se presenta como entrega numerada de una serie.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791370342135"
+        "isbn-9788412635881",
+        "isbn-9788408316763"
       ]
     }
   ],

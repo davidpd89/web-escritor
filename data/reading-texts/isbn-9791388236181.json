@@ -4,54 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poeta en Nueva York se presenta en esta publicación como una obra poética acompañada de introducción y notas. La intervención de Andrew A. Anderson permite abordar el texto de Federico García Lorca mediante una edición que incorpora materiales explicativos.",
+      "texto": "Los interesados en estudiar la poesía del siglo XX desde su texto original encuentran aquí una edición comentada de Poeta en Nueva York. Las anotaciones de Andrew A. Anderson acompañan la lectura del poemario de Federico García Lorca.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La introducción y las notas de Andrew A. Anderson distinguen esta publicación de Poeta en Nueva York, identificada en el título como primera edición del original. Galaxia Gutenberg la publica en castellano el 23 de septiembre de 2026, con el ISBN 9791388236181.",
+      "texto": "Galaxia Gutenberg presenta en 320 páginas una publicación identificada como primera edición del original. Andrew A. Anderson firma tanto el estudio introductorio como las notas que acompañan el texto poético.",
       "evidencias": [
         "titulo",
         "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 320 páginas de Poeta en Nueva York- 2026 se presentan en tapa blanda. Galaxia Gutenberg publica esta edición de Federico García Lorca en castellano, con encuadernación flexible y los materiales de Andrew A. Anderson anunciados en el título.",
-      "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "autores",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poesía completa (Obras Completas) comparte con Poeta en Nueva York- 2026 la autoría de Federico García Lorca y el interés por su producción poética. La diferencia está en el alcance: Poesía completa reúne la obra poética del autor, mientras que la publicación de Galaxia Gutenberg se concentra en Poeta en Nueva York y añade una introducción y notas de Andrew A. Anderson.",
+      "texto": "Poeta en Nueva York: 260 (Centenario Generación del 27) ofrece otra edición del mismo poemario, mientras que la publicación de Galaxia Gutenberg destaca por el trabajo introductorio de Andrew A. Anderson. Poesía completa (Obras Completas) amplía el alcance a la producción poética de Federico García Lorca en su conjunto.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
         "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388236099"
+        "isbn-9791388236099",
+        "isbn-9788419237262",
+        "isbn-9788437607252"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0b62e4f127c0f38",
-  "origen": "copilot-web"
+  "fuente_hash": "c5287cf2c94cb87b",
+  "origen": "chatgpt-web"
 }

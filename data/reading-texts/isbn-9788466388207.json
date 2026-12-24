@@ -4,44 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romancero gitano (edición especial) (Best Seller | Ediciones Conmemorativas) reúne el interés por la poesía de Federico García Lorca y por las publicaciones conmemorativas. Se trata de una edición especial de ese título concreto, integrada en la línea Ediciones Conmemorativas.",
+      "texto": "Quienes buscan la dimensión social y reivindicativa de la poesía de Federico García Lorca tienen en Romancero gitano una lectura vinculada a la protesta. El volumen se concentra en este poemario, a diferencia de las recopilaciones que reúnen diferentes obras del escritor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo incorpora Romancero gitano (edición especial) (Best Seller | Ediciones Conmemorativas) a su colección Ediciones Conmemorativas. La publicación está identificada como edición especial y lleva fecha editorial del 2026-02-12.",
+      "texto": "Penguin Bolsillo incorpora Romancero gitano a su colección Best Seller | Ediciones Conmemorativas. Esta presentación especial del poemario consta de 144 páginas encuadernadas en tapa dura.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 144 páginas de Romancero gitano (edición especial) (Best Seller | Ediciones Conmemorativas) se presentan en tapa dura. Penguin Bolsillo publica esta edición en castellano, identificada con el ISBN 9788466388207.",
-      "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13"
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Romancero gitano: 1 (Literatura ilustrada) ofrece otra edición del Romancero gitano de Federico García Lorca, esta vez con Ricardo Cavolo y dentro de Literatura ilustrada. Romancero gitano (edición especial) (Best Seller | Ediciones Conmemorativas) pertenece, en cambio, a Ediciones Conmemorativas de Penguin Bolsillo.",
+      "texto": "Romancero gitano: 1 (Literatura ilustrada) presenta el mismo poemario con la participación de Ricardo Cavolo y un enfoque gráfico. Poema del Cante Jondo; Romancero gitano (Centenario Generación del 27) reúne dos títulos poéticos de Federico García Lorca en una sola publicación.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788437601144",
         "isbn-9788446035350",
         "isbn-9788417858407"
       ]
@@ -49,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c114eda7e2b986f9",
-  "origen": "copilot-web"
+  "fuente_hash": "daa11984b0970d67",
+  "origen": "chatgpt-web"
 }

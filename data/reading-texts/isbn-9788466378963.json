@@ -1,42 +1,47 @@
 {
   "id": "isbn-9788466378963",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Momentos estelares de la humanidad anuncia episodios señalados, no una sola vida seguida de principio a fin. Stefan Zweig lo desarrolla en 296 páginas dentro de Contemporánea | Narrativa.",
+      "texto": "Stefan Zweig articula Momentos estelares de la humanidad (Contemporánea | Narrativa) como una sucesión de estampas históricas breves, pensada para quien busca episodios decisivos antes que un tratado cronológico continuo. Sus 296 páginas en castellano encajan con lectores habituados a la prosa literaria de no ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "296 páginas en libro de bolsillo definen esta salida de Penguin Bolsillo. Va en tapa blanda y no suma Kindle ni audiolibro a los formatos disponibles.",
+      "texto": "Penguin Bolsillo publica esta edición en Tapa blanda bajo la línea Libro de bolsillo · Penguin Bolsillo, con fecha de 2025-09-04. Reúne 296 páginas en un único formato físico sin alternativas digitales ni de audio.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
         "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo de ayer (Contemporánea | Narrativa) mira a un mundo pasado desde un título personal, mientras que aquí el plural momentos marca piezas diferenciadas. Novela de ajedrez (Contemporánea | Narrativa) se estrecha a un tablero y una novela, lejos de la humanidad del título.",
+      "texto": "Frente a El mundo de ayer (Contemporánea | Narrativa), de Stefan Zweig: El mundo de ayer (Contemporánea | Narrativa), de Stefan Zweig, este volumen reparte la atención entre escenas puntuales en lugar de sostener un arco vital extenso. También contrasta con Momentos estelares de la humanidad: 14 miniaturas históricas, de Stefan Zweig: Momentos estelares de la humanidad: 14 miniaturas históricas, de Stefan Zweig por su adscripción editorial a la edición de bolsillo de 2025.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "edicion",
+        "fecha_publicacion"
       ],
       "enlaces": [
         "isbn-9788466378970",
-        "isbn-9788466378987",
-        "isbn-9788495359490"
+        "isbn-9788418933530",
+        "isbn-9788495359490",
+        "isbn-9788441442030",
+        "isbn-9788495359926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bbb904403ccf89d",
-  "origen": "meta-web"
+  "fuente_hash": "de6b321423af383d",
+  "origen": "gemini-web"
 }

@@ -4,47 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Ley de Enjuiciamiento Criminal y legislación complementaria de S.L. Editorial Colex responde a las necesidades de adultos que estudian o consultan normativa procesal penal. Su contenido se centra en la legislación de enjuiciamiento criminal y añade materiales complementarios para trabajar con ese marco jurídico.",
+      "texto": "Editorial Colex S.L. ofrece esta compilación procesal para profesionales y estudiantes que trabajan con el procedimiento penal en castellano. El volumen de Colex, editado en 2026, reúne normas básicas de consulta rápida.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El volumen reúne la Ley de Enjuiciamiento Criminal con legislación complementaria e incorpora concordancias y modificaciones resaltadas. Estos recursos sirven para relacionar preceptos y localizar cambios normativos. El título también identifica una encuadernación con espiral.",
+      "texto": "Legislación complementaria y referencias de consulta estructuran las 390 páginas de esta edición procesal de Colex. Permite cotejar trámites y normas asociadas al proceso penal en un solo tomo.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 390 páginas de esta edición de Colex se presentan en tapa blanda, aunque el título incorpora la indicación ENCUADERNACIÓN CON ESPIRAL. Publicada en enero de 2026, la referencia editorial es el ISBN 9791370116095. La ficha comercial identifica el formato como tapa blanda.",
+      "texto": "Tapa blanda es el formato disponible para el ISBN 9791370116095, editado por Colex con 390 páginas en español. Su portada indica encuadernación con espiral dentro del propio título de la obra.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "isbn13",
-        "formatos_disponibles"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ley de Enjuiciamiento Civil - ENCUADERNACIÓN CON ESPIRAL: Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico) es una referencia cercana por su presentación legislativa y sus herramientas de consulta. La diferencia está en la materia: esta obra se ocupa del enjuiciamiento criminal y la otra del enjuiciamiento civil.",
+      "texto": "Con Legislación administrativa - ENCUADERNACIÓN CON ESPIRAL: Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico), de Editorial Colex S.L. comparte el formato en espiral del título, pero resuelve el ámbito administrativo en lugar del enjuiciamiento criminal. En contraste con Código Penal y legislación complementaria: Contiene concordancias, modificaciones resaltadas, índice analítico y legislación complementaria (texto legal basico), de Editorial Colex S.L., desplaza el foco del delito sustantivo al cauce procesal.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370116033"
+        "isbn-9791370116019",
+        "isbn-9791370117283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32a793bb6f9d7a54",
-  "origen": "copilot-web"
+  "fuente_hash": "b44fd619736b5168",
+  "origen": "gemini-web"
 }

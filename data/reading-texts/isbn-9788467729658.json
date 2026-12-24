@@ -1,46 +1,50 @@
 {
   "id": "isbn-9788467729658",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La bella durmiente encaja con público infantil que busca fantasía en una adaptación de Sara Torrico. Sus 32 páginas lo hacen breve frente a quien busque una lectura larga o para adultos.",
+      "texto": "La bella durmiente se ubica en el ámbito infantil de Susaeta Ediciones con 32 páginas firmadas por Sara Torrico. La ficha del 19 de mayo de 2014 lo presenta en castellano como un volumen corto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La bella durmiente se ofrece en tapa dura, con edición de Susaeta Ediciones en castellano. Sus 32 páginas mantienen el libro ligero, mientras la cubierta rígida protege un cuento infantil de uso repetido. Encaja para regalo físico y lectura en casa, no para llevarlo en el móvil.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
-        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La sirenita comparte Adaptación de Sara Torrico y el ámbito de la fantasía infantil. Ambos son cuentos breves, pero cambia la protagonista que presenta cada título, La bella durmiente frente a La sirenita. Este volumen tiene 32 páginas, una extensión pensada para sesiones cortas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa dura · Susaeta Ediciones define la única opción disponible para La bella durmiente, con 32 páginas en castellano. No hay variante en tapa blanda ni archivo digital asociado a esta referencia.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pinocho, de Sara Torrico: Pinocho, de Sara Torrico comparte la autoría de Sara Torrico y el sello de Susaeta Ediciones, pero cambia el título y el recorrido respecto a las 32 páginas de La bella durmiente. Con La sirenita, de Sara Torrico: La sirenita, de Sara Torrico mantiene la misma firma dentro del catálogo de Susaeta Ediciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467729719"
+        "isbn-9788467729719",
+        "isbn-9788467729702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c818fe01f06bef86",
-  "origen": "meta-web"
+  "fuente_hash": "ed0d3857a937d413",
+  "origen": "gemini-web"
 }

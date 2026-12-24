@@ -4,45 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La novela juvenil romántica de Inma Rubiales en Un amigo gratis atrae a quienes buscan una historia breve en extensión media dentro de su catálogo. Editorial Planeta la edita en castellano con 432 páginas desde el 13 de mayo de 2026.",
+      "texto": "Un amigo gratis combina romance juvenil y narrativa contemporánea dentro de la producción de Inma Rubiales. Sus 432 páginas corresponden a una novela clasificada para el público juvenil desde los 12 años.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda de 432 páginas define la edición impresa de Editorial Planeta para Un amigo gratis, acompañada por Kindle y audiolibro. Quien busque escucha o lectura digital cuenta con esas dos vías frente al ejemplar en rústica.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Nuevos comienzos (Serie Green Valley 1), Un amigo gratis deja atrás el marco de serie numerada para centrarse en la propuesta de Inma Rubiales. Frente a Estuche Todos los lugares + Nuestro lugar en el mundo (Novela), prescinde del formato de cofre doble y se queda en un único volumen de 432 páginas.",
+      "texto": "Entre las novelas individuales de Inma Rubiales figura también Hasta que nos quedemos sin estrellas (edición especial), cuyo protagonista Liam atraviesa una pérdida de interés por las redes sociales. Aquella presentación incorpora ilustraciones de Vero Navarro, mientras que Un amigo gratis se publica en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9788408327516",
-        "isbn-9788408305033"
+        "isbn-9788408326632"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aaf7c55b9a6040f6",
-  "origen": "gemini-web"
+  "fuente_hash": "e81a9b1e252e23a6",
+  "origen": "chatgpt-web"
 }

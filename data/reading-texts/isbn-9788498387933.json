@@ -4,43 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) reúne cuentos relacionados con el universo fantástico de Hogwarts. J.K. Rowling firma este volumen de 120 páginas, orientado a un público infantil y juvenil interesado en relatos de fantasía y en las historias vinculadas a la biblioteca de Hogwarts.",
+      "texto": "Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) reúne cuentos en 120 páginas, con Beedle el bardo como referencia del título. J.K. Rowling lo vincula a la biblioteca de Hogwarts, en un volumen breve de fantasía para público infantil.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) cuenta con una edición de 120 páginas en tapa dura. Salamandra la publicó en castellano el 22 de marzo de 2017, con el ISBN 9788498387933.",
+      "texto": "Con fecha de 22 de marzo de 2017, Salamandra lo ofrece en castellano y en tapa dura, sin otro formato en la lista. El volumen suma 120 páginas para un conjunto de cuentos, no para una novela continuada.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "editorial",
         "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales fantásticos - ilustrado (Harry Potter) comparte con Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) la autoría de J.K. Rowling y su relación con la fantasía de Harry Potter. La diferencia está en el contenido: Los cuentos de Beedle el bardo reúne relatos, mientras que Animales fantásticos - ilustrado se presenta como una obra ilustrada centrada en criaturas fantásticas.",
+      "texto": "Animales fantásticos - ilustrado (Harry Potter) coincide en el universo Harry Potter y en J.K. Rowling, pero su título destaca el carácter ilustrado. Frente a ese volumen, Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) se define por los cuentos y por Beedle el bardo. El cerdito de Navidad: 502007 (Colección Salamandra Middle Grade) [versión en español] pertenece a otra colección de Salamandra, la Middle Grade.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788498388237"
+        "isbn-9788498388237",
+        "isbn-9788418637742"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45b39b7e7b39bf50",
-  "origen": "copilot-web"
+  "fuente_hash": "956ed58357286048",
+  "origen": "meta-web"
 }

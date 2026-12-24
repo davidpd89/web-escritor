@@ -1,45 +1,50 @@
 {
   "id": "isbn-9791388139871",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La experiencia de Yaya Bushcraft bajo el Patronato de Protección a la Mujer durante la dictadura franquista constituye el núcleo de Nacidas para no ser amadas: Hay heridas que nos ayudan a ser libres (No ficción). El relato parte de 1973, cuando tenía dieciocho años, y aborda el miedo, la culpa y el abandono desde una experiencia autobiográfica.",
+      "texto": "Con cincuenta y cuatro años de silencio detrás, el testimonio de Yaya Bushcraft conecta con lectores que buscan memorias centradas en el control del Patronato de Protección a la Mujer en 1973. Quienes prefieren relatos de superación construidos a partir de la vida en el bosque a los setenta años encuentran aquí el trasfondo de esa trayectoria.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Roca Editorial publica Nacidas para no ser amadas: Hay heridas que nos ayudan a ser libres (No ficción) en tapa blanda. Esta edición en castellano consta de 288 páginas y tiene como fecha de publicación editorial el 18 de marzo de 2027.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El Patronato de Protección a la Mujer durante la dictadura franquista articula el eje de este relato, narrado desde la experiencia de una joven barcelonesa de 18 años. La autora expone el miedo, la culpa y el abandono junto con el tránsito hacia la autonomía personal.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Roca Editorial publica esta edición en tapa blanda con 288 páginas y en castellano, sin alternativas digitales o sonoras listadas en el catálogo. Su fecha de publicación editorial figura fijada para el 18 de marzo de 2027.",
+      "evidencias": [
         "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tras las palabras: Vivir con escriptofobia comparte con Nacidas para no ser amadas: Hay heridas que nos ayudan a ser libres (No ficción) el relato de una experiencia personal prolongada durante años. Ángela Llamí aborda la convivencia con la escriptofobia, mientras Yaya Bushcraft reconstruye una vivencia de represión vinculada al Patronato de Protección a la Mujer en 1973.",
+      "texto": "Frente a Treinta y cuatro, de Carolina Lapausa, que alude a heridas sin cicatriz, Nacidas para no ser amadas: Hay heridas que nos ayudan a ser libres (No ficción) ancla su testimonio en 1973 y en la represión franquista. También se aleja de Martín Vigil, el amigo amable: Una memoria inconfesable (Obras diversas), de Miguel Fernández, centrada en la figura literaria y religiosa del franquismo, al centrarse en la propia vivencia de Yaya Bushcraft.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409962440"
+        "isbn-9788401039898",
+        "isbn-9788403526853"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1e4a8ffbda504fa",
-  "origen": "copilot-web"
+  "fuente_hash": "904f67621baf3d42",
+  "origen": "gemini-web"
 }

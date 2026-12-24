@@ -1,46 +1,42 @@
 {
   "id": "isbn-9788498386370",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y las reliquias de la muerte (Harry Potter 7) identifica en su título el n.º 7 de la serie de J.K. Rowling. Con 704 páginas, esta entrega de fantasía está vinculada a una continuidad narrativa numerada, un dato importante para quien quiera seguir Harry Potter en orden.",
+      "texto": "Las reliquias de la muerte cierran el recorrido numerado en Harry Potter y las reliquias de la muerte (Harry Potter 7), de J.K. Rowling. El título lo identifica como el n.º 7, así que su sentido depende de los libros anteriores de Harry Potter.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Salamandra presenta Harry Potter y las reliquias de la muerte (Harry Potter 7) en tapa blanda, con 704 páginas. Esta edición en castellano se publicó el 28 de mayo de 2015 y lleva el ISBN 9788498386370.",
+      "texto": "704 páginas componen la versión en tapa blanda de Salamandra publicada el 28 de mayo de 2015. Esa extensión y esa encuadernación son las únicas recogidas para Harry Potter y las reliquias de la muerte (Harry Potter 7).",
       "evidencias": [
         "titulo",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "fecha_publicacion",
-        "isbn13"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el misterio del príncipe (Harry Potter 6) es la comparación más directa dentro de la serie de J.K. Rowling. Ambos títulos pertenecen a Harry Potter y comparten su clasificación fantástica, pero el primero se identifica como el n.º 6 y Harry Potter y las reliquias de la muerte (Harry Potter 7) como el n.º 7.",
+      "texto": "Harry Potter y las reliquias de la muerte - Gryffindor (Harry Potter (edición del 20º aniversario) 7) comparte el n.º 7 y las reliquias de la muerte, pero se presenta como edición del 20º aniversario vinculada a Gryffindor. Harry Potter y el prisionero de Azkaban (Harry Potter 3), en cambio, retrocede al prisionero de Azkaban dentro de la misma serie de J.K. Rowling.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498386363"
+        "isbn-9788498386332",
+        "isbn-9788418797057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b05bb24740a2ce5",
-  "origen": "copilot-web"
+  "fuente_hash": "6933440716e0f9b2",
+  "origen": "meta-web"
 }

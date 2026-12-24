@@ -4,43 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Catorce miniaturas históricas componen Momentos estelares de la humanidad: catorce miniaturas históricas: 64, de Stefan Zweig. Quien prefiere episodios históricos breves frente a una biografía única tiene esa estructura en 312 páginas.",
+      "texto": "Catorce miniaturas históricas articulan Momentos estelares de la humanidad: catorce miniaturas históricas: 64, un libro de 312 páginas firmado por Stefan Zweig. Encaja con quien busca episodios breves de historia y ensayo editados por Editorial Acantilado. Salió en castellano el 18 de julio de 2012.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Momentos estelares de la humanidad: catorce miniaturas históricas: 64, de Stefan Zweig, consta en Editorial Acantilado con ISBN 9788495359926. Salió el 18 de julio de 2012 solo en tapa blanda, con 312 páginas en castellano repartidas en catorce miniaturas históricas.",
+      "texto": "Encuadernada en tapa blanda, la edición de Editorial Acantilado consta de 312 páginas en español. El catálogo registra únicamente este formato desde el 18 de julio de 2012. Quienes busquen tapa dura, versión Kindle o audiolibro no disponen de otra opción.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formato_edicion",
         "editorial",
-        "isbn13",
-        "sinopsis_editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Momentos estelares de la humanidad: 14 miniaturas históricas escribe 14 en cifra frente a catorce en este título. Montaigne: 160 concentra su título en Montaigne, no en miniaturas de la humanidad.",
+      "texto": "Respecto a Momentos estelares de la humanidad: 14 miniaturas históricas, de Stefan Zweig: Momentos estelares de la humanidad: 14 miniaturas históricas, de Stefan Zweig., este ejemplar mantiene las 312 páginas y la numeración 64 de Editorial Acantilado. Por su parte, Américo Vespucio: Relato de un error histórico: 94, de Stefan Zweig: Américo Vespucio: Relato de un error histórico: 94, de Stefan Zweig. concentra la atención en un único episodio en vez de un conjunto de catorce.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788441442030",
         "isbn-9788419990211",
-        "isbn-9788496834293",
-        "isbn-9788441442030"
+        "isbn-9788418933530",
+        "isbn-9788417346508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "68df23d637769ea9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }
