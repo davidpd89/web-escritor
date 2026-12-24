@@ -26,6 +26,29 @@ class AllowedPath(unittest.TestCase):
                 self.assertFalse(mod.allowed_path(path))
 
 
+class ArbolYaTocado(unittest.TestCase):
+    def test_lo_que_dejo_la_materializacion_no_impide_publicar_ni_se_publica(self):
+        """24/12 (run 51679110718): el job deja generados tocados y «exige un checkout limpio» impedía publicar siempre."""
+        import subprocess
+        from unittest import mock
+        preparadas, estado = [], [['index.html'], ['index.html', 'data/atlas/directory.json', 'atlas-literario/index.html']]
+
+        class Stop(Exception):
+            pass
+
+        def preparar(cwd, paths, env=None):
+            preparadas.extend(paths)
+            raise Stop
+
+        with (mock.patch.object(mod.git_estado, 'rutas', side_effect=lambda cwd: estado.pop(0)),
+              mock.patch.object(mod.git_estado, 'preparar', preparar), mock.patch.object(mod, 'command'),
+              mock.patch.object(mod.gh_listas, 'lista', return_value=[]),
+              mock.patch.object(subprocess, 'check_output', return_value=' M data/atlas/directory.json')):
+            with self.assertRaises(Stop):
+                mod.refresh(publish=True)
+        self.assertEqual(preparadas, ['data/atlas/directory.json', 'atlas-literario/index.html'])
+
+
 class PendingBotPr(unittest.TestCase):
     """09/11: la PR #1250 cayó en broken-links y se conservaba, así que bloqueaba cada sincronización siguiente."""
 

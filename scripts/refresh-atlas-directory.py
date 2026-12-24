@@ -38,8 +38,12 @@ def command(*args):
 
 
 def refresh(*, publish=False):
-    if publish and subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=all'], cwd=ROOT, text=True).strip():
-        raise ValueError('La publicación automática exige un checkout limpio')
+    # 24/12 (run 51679110718): el job materializa los generados antes de publicar y eso ya deja ficheros tocados; exigir
+    # el árbol limpio impedía publicar siempre, y sin decir cuáles. Lo que ya estaba tocado no se publica ni cuenta
+    # como cambio de esta ejecución.
+    previos = {p for p in git_estado.rutas(ROOT) if not allowed_path(p)} if publish else set()
+    if previos:
+        print(f'Ya tocados antes de empezar, fuera de la PR ({len(previos)}): ' + ', '.join(sorted(previos)[:20]), flush=True)
     opened = gh_listas.lista(publication.gh, 'pr', 'list', '--state', 'open', '--base', 'main', '--json', 'headRefName')
     pending = [p['headRefName'] for p in opened if BRANCH_RE.fullmatch(p['headRefName'])]
     for branch in pending:
@@ -77,7 +81,7 @@ def refresh(*, publish=False):
     command(sys.executable, 'tests/test-atlas-pages.py')
     command(sys.executable, 'tests/test-atlas-wikidata-feed.py')
     command('git', 'diff', '--check')
-    paths = git_estado.rutas(ROOT)
+    paths = [p for p in git_estado.rutas(ROOT) if p not in previos]
     outside = [p for p in paths if not allowed_path(p)]
     if not paths:
         print('Sin cambios frente a main tras regenerar el Atlas: no se abre PR', flush=True)
