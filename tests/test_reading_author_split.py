@@ -220,6 +220,12 @@ class AuthorSplitTest(unittest.TestCase):
         libros = catalogue_store.load(ROOT / "data/reading-catalogue.json")["libros"]
         # Y con la grafía de su ficha de autor (canonical_authors): si no, el libro no la enlaza.
         fijo = {b["id"]: canonical_authors(split_authors(b["autores"])) for b in libros}
+        # Salvo la edición que quedaría con el título y los autores de otra (el normalizador la deja como estaba; dos
+        # sellos publican «El doble» de Dostoievski, 24/12): reunirlas en una ficha lo decide la carga.
+        clave = lambda b, autores: (b["titulo"].strip().casefold(), tuple(sorted(n.strip().casefold() for n in autores)))  # noqa: E731
+        ocupadas = {clave(b, b["autores"]) for b in libros}
+        fijo.update({b["id"]: b["autores"] for b in libros
+                     if fijo[b["id"]] != b["autores"] and clave(b, fijo[b["id"]]) in ocupadas - {clave(b, b["autores"])}})
         incumplen("una persona por autor", {b["id"]: f'{b["autores"]} -> {fijo[b["id"]]}'
                                             for b in libros if fijo[b["id"]] != b["autores"]})
 
