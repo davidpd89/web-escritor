@@ -389,11 +389,23 @@ function fallbackCopy(text, done) {
           return;
         }
         if (!emailEl || !isValidNewsletterEmail(emailEl.value) || !gdprEl || !gdprEl.checked) {
-          if (statusEl) statusEl.textContent = gdprEl && !gdprEl.checked
+          // Prueba de formularios 2026-12-24: el error se anunciaba (role=status) pero el
+          // campo no se marcaba ni recibia el foco, a diferencia del boletin general.
+          const emailOk = !!emailEl && isValidNewsletterEmail(emailEl.value);
+          const culprit = emailOk ? gdprEl : emailEl;
+          if (statusEl) statusEl.textContent = emailOk
             ? "Acepta el consentimiento del programa de lectores beta para continuar."
             : "Introduce un email válido.";
+          if (emailEl) emailEl.removeAttribute("aria-invalid");
+          if (gdprEl) gdprEl.removeAttribute("aria-invalid");
+          if (culprit) {
+            culprit.setAttribute("aria-invalid", "true");
+            culprit.focus({ preventScroll: true });
+          }
           return;
         }
+        if (emailEl) emailEl.removeAttribute("aria-invalid");
+        if (gdprEl) gdprEl.removeAttribute("aria-invalid");
         if (statusEl) statusEl.textContent = "";
         submitBtn.dataset.submitting = "true";
         submitBtn.disabled = true;
