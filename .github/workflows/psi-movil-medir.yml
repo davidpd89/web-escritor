@@ -1,0 +1,73 @@
+name: Rendimiento movil - medir con PSI
+
+# Solo manual (24/12). Lighthouse local no vale para decidir: el PC de trabajo esta cargado y la misma pagina dio
+# TBT de 283 y 7.995 ms. Este job mide en produccion con la API de PageSpeed Insights (secreto CRUX_API_KEY),
+# 3 pasadas por pagina y mediana, sobre la portada, /recomendaciones/ y una ficha (o las que se pidan).
+# Si la clave esta restringida y PSI la rechaza (400/403/429), scripts/psi_movil.py cae a Lighthouse en este runner
+# de Actions, con la misma configuracion movil; el resumen dice que motor se uso en cada pagina.
+on:
+  workflow_dispatch:
+    inputs:
+      paginas:
+        description: 'Ids o rutas de scripts/psi_movil.py separadas por comas'
+        required: false
+        default: 'portada,recomendaciones,ficha-todo-bajo-control'
+      pasadas:
+        description: 'Pasadas por pagina (se toma la mediana)'
+        required: false
+        default: '3'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: psi-movil-medir
+  cancel-in-progress: false
+
+jobs:
+  medir:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/psi_movil.py
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Medir (PSI; si la rechaza, Lighthouse en el runner)
+        env:
+          CRUX_API_KEY: ${{ secrets.CRUX_API_KEY }}
+          PAGINAS: ${{ inputs.paginas }}
+          PASADAS: ${{ inputs.pasadas }}
+        run: |
+          set -o pipefail
+          python scripts/psi_movil.py --pasadas "$PASADAS" --solo "$PAGINAS" --salida psi-movil \
+            > tabla.md 2> avisos.txt || true
+          {
+            echo '## Rendimiento movil (mediana de las pasadas)'
+            echo
+            cat tabla.md
+            echo
+            if grep -q 'PSI no disponible' avisos.txt; then
+              echo "PSI rechazo la clave o no respondio ($(grep -o 'PSI no disponible ([0-9]*)' avisos.txt | head -1)):"
+              echo 'las paginas marcadas «LH ... local» se midieron con Lighthouse en el runner de Actions.'
+            fi
+            grep -v 'PSI no disponible' avisos.txt | tail -20 | sed 's/^/    /'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+          grep '^| [a-z]' tabla.md | grep -qv FALLO
+      - name: Informes Lighthouse
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: psi-movil
+          path: |
+            psi-movil/
+            tabla.md
+          retention-days: 14

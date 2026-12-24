@@ -46,9 +46,9 @@ class ReadingTextsTest(unittest.TestCase):
         real, memo = texts.payload, {}
         cls.real_payload = real
 
-        def payload(data, b):
+        def payload(data, b, con_afines=True):  # con o sin afines, la huella es la misma: vale el completo
             if data is not cls.data:
-                return real(data, b)
+                return real(data, b, con_afines)
             key = (id(b), texts.MIN_AFFINITY)  # el mismo objeto libro: una copia retocada se calcula aparte
             if key not in memo or memo[key][0] is not b:
                 memo[key] = (b, real(data, b))
@@ -690,6 +690,19 @@ class ReadingTextsTest(unittest.TestCase):
             (out / (self.book['id'] + '.json')).unlink()
             self.assertNotIn(self.book['id'], [b['id'] for b in texts.pending(self.data, out, state, only={self.book['id']})])
 
+    def test_the_hash_is_the_same_without_looking_for_affines(self):
+        """24/12: buscar los afines de 28.000 libros era el 97 % del cálculo de pendientes y la huella no los mira."""
+        with mock.patch.object(texts, 'affine_books', side_effect=AssertionError('no se buscan')):
+            light = {b['id']: texts.source_hash(type(self).real_payload(self.data, b, False)) for b in self.sample[:60]}
+        self.assertEqual(light, {b['id']: texts.source_hash(texts.payload(self.data, b)) for b in self.sample[:60]})
+
+    def test_pending_does_not_validate_a_text_that_will_be_rewritten(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'x.json'
+            texts.write_json(path, {'version': texts.VERSION, 'fuente_hash': 'otra', 'bloques': [self.block]})
+            summary = texts.saved_summary(path, lambda: self.fail('pidió los afines'), 'nueva')
+            self.assertEqual((summary['fuente_hash'], summary['stale']), ('otra', []))
+
     def test_pending_reuses_the_disk_cache_and_only_recomputes_what_changed(self):
         """18/12: cada carril pagaba ~13 min de payloads al arrancar cada hora; con la caché en out solo cuenta lo nuevo."""
         import tempfile
@@ -698,9 +711,9 @@ class ReadingTextsTest(unittest.TestCase):
             out, calls = Path(tmp), []
             real = texts.payload
 
-            def counted(data, b):
+            def counted(data, b, **kw):
                 calls.append(b['id'])
-                return real(data, b)
+                return real(data, b, **kw)
             with mock.patch.object(texts, 'payload', counted):
                 first = [b['id'] for b in texts.pending(self.data, out, {}, only=ids)]
                 self.assertTrue(calls)
@@ -728,9 +741,9 @@ class ReadingTextsTest(unittest.TestCase):
             out, calls = Path(tmp), []
             real = texts.payload
 
-            def counted(data, b):
+            def counted(data, b, **kw):
                 calls.append(b['id'])
-                return real(data, b)
+                return real(data, b, **kw)
             one = mock.patch.object(texts, 'published', lambda data: [self.book])  # un libro basta; el catálogo, minutos
             one.start()
             self.addCleanup(one.stop)

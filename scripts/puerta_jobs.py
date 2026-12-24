@@ -15,7 +15,6 @@ from __future__ import annotations
 import argparse
 import json
 import statistics
-import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
@@ -24,19 +23,12 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from gh_listas import rest_todas  # noqa: E402
+from gh_listas import medir_api, rest_todas  # noqa: E402
 
 REPO = 'davidpd89/web-escritor'
 RAIZ = Path(__file__).resolve().parent.parent
 GATE = RAIZ / '.github' / 'workflows' / 'required-merge-gate.yml'
 CORTO_S = 90
-
-
-def gh_api(ruta: str):
-    p = subprocess.run(['gh', 'api', ruta], capture_output=True, text=True, encoding='utf-8')
-    if p.returncode != 0:
-        raise RuntimeError(f'gh api {ruta}: {p.stderr.strip()[:300]}')
-    return json.loads(p.stdout or 'null')
 
 
 def t(valor: str) -> datetime:
@@ -93,7 +85,7 @@ def resumen(jobs_por_run: list[list[dict]], nivel: dict[str, int]) -> list[dict]
     return out
 
 
-def recolectar(n_runs: int, api=gh_api) -> list[list[dict]]:
+def recolectar(n_runs: int, api=medir_api) -> list[list[dict]]:
     ruta = f'repos/{REPO}/actions/workflows/required-merge-gate.yml/runs?event=pull_request&status=success'
     runs: list[dict] = []
     pagina = 1

@@ -76,7 +76,8 @@ def por_psi(url, clave):
         with urlopen(PSI + urlencode(params), timeout=180) as resp:  # noqa: S310  # skipcq: BAN-B310 - googleapis
             return json.load(resp).get('lighthouseResult')
     except HTTPError as e:
-        if e.code in (403, 429):
+        # 400: clave no válida o restringida (API_KEY_INVALID); 403: la clave no tiene la API; 429: cuota.
+        if e.code in (400, 403, 429):
             print(f'PSI no disponible ({e.code}); uso Lighthouse local', file=sys.stderr)
             return None
         raise
@@ -170,6 +171,24 @@ def extraer(r):
         'oportunidades': oportunidades(a),
         'bench': (r.get('environment') or {}).get('benchmarkIndex'),
         'version': r.get('lighthouseVersion'),
+        'hilo': hilo_principal(a),
+    }
+
+
+def hilo_principal(audits, n=6):
+    """Qué ocupa el hilo principal (traza de Lighthouse): reparto por tipo, scripts y tareas largas."""
+    def items(aid):
+        return (audits.get(aid) or {}).get('details', {}).get('items', []) or []
+    reparto = sorted(items('mainthread-work-breakdown'), key=lambda i: -(i.get('duration') or 0))
+    scripts = sorted(items('bootup-time'), key=lambda i: -(i.get('total') or 0))
+    largas = sorted(items('long-tasks'), key=lambda i: -(i.get('duration') or 0))
+    corto = lambda u: str(u or '').replace(BASE, '')[:90]  # noqa: E731
+    return {
+        'reparto': [f"{i.get('groupLabel') or i.get('group')}: {round(i.get('duration') or 0)} ms" for i in reparto[:n]],
+        'scripts': [f"{corto(i.get('url'))}: {round(i.get('total') or 0)} ms (eval {round(i.get('scripting') or 0)}, "
+                    f"parse {round(i.get('scriptParseCompile') or 0)})" for i in scripts[:n]],
+        'tareas_largas': [f"{corto(i.get('url'))} a {round(i.get('startTime') or 0)} ms: {round(i.get('duration') or 0)} ms"
+                          for i in largas[:n]],
     }
 
 
@@ -188,7 +207,9 @@ def main():
     print('| Página | Perf | LCP s (pasadas) | CLS | TBT ms | Peso KB (JS/img/fuentes) | Pet. | Motor (CPU) |')
     print('|---|---|---|---|---|---|---|---|')
     for pid, ruta in PAGINAS.items():
-        if args.solo and not any(t in ruta or t == pid for t in args.solo.split(',')):
+        tokens = [t for t in args.solo.split(',') if t]
+        # Un id exacto (p. ej. «recomendaciones») elige solo esa página; un texto que no es id filtra por ruta.
+        if tokens and not any(t == pid or (t not in PAGINAS and t in ruta) for t in tokens):
             continue
         runs = []
         for i in range(args.pasadas):
@@ -234,6 +255,11 @@ def main():
         print(f"| {pid} | {med['perf']} | {med['lcp_ms'] / 1000:.1f} ({', '.join(map(str, med['lcp_todas']))}) | "
               f"{med['cls_mediana']:.3f} | {med['tbt_mediana']:.0f} | {med['peso_kb']} ({med['js_kb']}/{med['img_kb']}/"
               f"{med['fuentes_kb']}) | {med['peticiones']} | {motor} |", flush=True)
+    for pid, med in resumen.items():
+        hilo = med.get('hilo') or {}
+        print(f"\n### Hilo principal en {pid} (pasada mediana)")
+        for clave, titulo in (('reparto', 'Reparto'), ('scripts', 'Scripts'), ('tareas_largas', 'Tareas largas')):
+            print(f"- {titulo}: " + ('; '.join(hilo.get(clave) or []) or 'sin datos'))
     (out / 'resumen.json').write_text(json.dumps(resumen, ensure_ascii=False, indent=1), encoding='utf-8')
     print(f'\nResumen: {out / "resumen.json"}')
 

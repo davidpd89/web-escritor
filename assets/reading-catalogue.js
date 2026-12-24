@@ -522,10 +522,20 @@ const readingOffers = (() => {
   // peso); las rutas son índices «tipo|género|sub,sub|grande,grande» y cada tarjeta lleva los números de las suyas.
   const ROUTE_KEYS = catalogueRules.ROUTE_KEYS;
   const routeData = (() => { try { const el = form?.querySelector('script[data-catalogue-routes]'); const d = el ? JSON.parse(el.textContent) : null; return d && d.names && Array.isArray(d.routes) ? d : null; } catch { return null; } })();
+  const routeTable = catalogueRules.routeTable(routeData);
+  const ROUTE_NAMES = Object.fromEntries(ROUTE_KEYS.map(k => [k, new Map((routeData?.names?.[k] || []).map(x => [x[0], x[1]]))]));
+  // De quién cuelga cada opción: «Romántica» es de Cómic y manga, no de Novela; fuera de su tipo no se entendía (24/12).
+  const PARENT_OF = {tipo: 'grande', gen: 'tipo', sub: 'gen'};
+  const routeParents = Object.fromEntries(Object.entries(PARENT_OF).map(([k, up]) => {
+    const of = new Map();
+    for (const r of routeTable) for (const x of r[k]) { if (!of.has(x)) of.set(x, new Set()); r[up].forEach(y => of.get(x).add(y)); }
+    const order = [...ROUTE_NAMES[up].keys()];
+    return [k, new Map([...of].map(([x, ys]) => [x, order.filter(y => ys.has(y))]))];
+  }));
   if (routeData) for (const k of ROUTE_KEYS) {
     const list = form.querySelector('[data-facet-group="' + k + '"] .catalogue-facet__options');
     if (!list || list.children.length) continue;
-    const frag = document.createDocumentFragment();
+    const frag = document.createDocumentFragment(), sections = new Map();
     for (const [value, name, count] of Array.isArray(routeData.names[k]) ? routeData.names[k] : []) {
       if (typeof value !== 'string' || typeof name !== 'string') continue;
       const label = document.createElement('label'), input = document.createElement('input'), span = document.createElement('span'), small = document.createElement('small');
@@ -534,11 +544,24 @@ const readingOffers = (() => {
       span.textContent = name; small.dataset.facetCount = ''; small.textContent = '(' + fmt(Number(count) || 0) + ')';
       // Sin libros, oculta desde la primera pintura, como la deja renderFacets: si no, aparecía y desaparecía al cargar.
       if (!(Number(count) > 0)) { label.hidden = true; input.disabled = true; }
-      label.append(input, span, small); frag.append(label);
+      label.append(input, span, small);
+      const parents = routeParents[k]?.get(value) || [];
+      // «Género», con subtítulo por tipo de libro (David, 21/12). El que está en dos tipos (Terror: novela y cómic) va bajo
+      // los dos nombres juntos: su casilla trae libros de ambos.
+      if (k === 'tipo' && parents.length) { const id = parents.join(' '); label.dataset.section = id; if (!sections.has(id)) sections.set(id, {parents, labels: []}); sections.get(id).labels.push(label); continue; }
+      // «Subgénero» y «Sub-subgénero»: de qué género cuelga, en gris (solo se ve sin nada elegido por encima: data-facet-context).
+      if (parents.length && parents.length < 3) span.dataset.context = parents.map(y => ROUTE_NAMES[PARENT_OF[k]].get(y)).join(' / ');
+      frag.append(label);
+    }
+    const rank = [...ROUTE_NAMES.grande.keys()], at = (section, i) => section.parents[i] ? rank.indexOf(section.parents[i]) : -1;
+    for (const [id, section] of [...sections].sort(([, a], [, b]) => at(a, 0) - at(b, 0) || at(a, 1) - at(b, 1))) {
+      const head = document.createElement('p'); head.className = 'catalogue-facet__section'; head.dataset.sectionHead = id;
+      head.textContent = section.parents.map(y => ROUTE_NAMES.grande.get(y)).join(' · ');
+      head.hidden = section.labels.every(label => label.hidden);
+      frag.append(head, ...section.labels);
     }
     list.append(frag);
   }
-  const routeTable = catalogueRules.routeTable(routeData);
   const boxes = form ? [...form.querySelectorAll('input[data-facet]')] : [];
   // Las casillas no cambian tras crearse: por faceta y con su <label>, para no recorrer las 1.500 en cada pintura.
   const boxesByFacet = new Map();
@@ -735,6 +758,39 @@ const readingOffers = (() => {
       }
     }
   };
+  // La etiqueta de la tarjeta es la categoría principal del libro; con un filtro puesto, la que ha hecho que salga. Si no, 1 de
+  // cada 4 tarjetas decía otra cosa (Terror marcado y «Misterio y thriller» en más de la mitad, 24/12). Al quitarlo vuelve la suya.
+  const tagsSaved = new WeakMap(), TAG_CHARS = 34;
+  const routeTags = (list, v) => {
+    if (!routeData) return;
+    const key = JSON.stringify(ROUTE_KEYS.map(k => pick(v[k]))), filtered = ROUTE_KEYS.some(k => pick(v[k]).length);
+    for (const card of list) {
+      const ul = elementOf(card).querySelector('.catalogue-tags--compact');
+      if (!ul) continue;
+      let saved = tagsSaved.get(ul);
+      if (!saved) { if (!filtered) continue; tagsSaved.set(ul, saved = {key: '', nodes: [...ul.children]}); }
+      if (saved.key === key) continue;
+      saved.key = key;
+      const back = () => { if (ul.firstChild !== saved.nodes[0]) ul.replaceChildren(...saved.nodes); };
+      // Las edades no van en la tarjeta: con una elegida basta «Infantil y juvenil».
+      const chosen = k => pick(v[k]).filter(x => !x.startsWith('edad-')), deepest = ['sub', 'gen', 'tipo', 'grande'].find(k => chosen(k).length);
+      const says = saved.nodes.some(li => { const q = new URLSearchParams((li.querySelector('a')?.getAttribute('href') || '').split('#')[1] || ''); return deepest && ['grande', 'tipo', 'gen', 'sub'].every(k => !chosen(k).length || chosen(k).includes(q.get(k))); });
+      const route = filtered && deepest && !says ? cardRoutes(card).find(r => catalogueRules.routeOk(r, v, ROUTE_FACETS)) : null;
+      if (!route) { back(); continue; }
+      const trail = [], chips = [];
+      for (const k of ['grande', 'tipo', 'gen', 'sub']) {
+        const value = pick(v[k]).find(x => route[k].includes(x)) || (k === 'sub' ? '' : route[k][0]);
+        if (!value) break;
+        trail.push([k, value]);
+        if (!value.startsWith('edad-')) chips.push({k, name: ROUTE_NAMES[k].get(value) || value, href: '/recomendaciones/#' + new URLSearchParams(trail)});
+      }
+      // Dos como mucho y la elegida siempre: con ella la que la acompaña (género y subgénero), si cabe.
+      const at = Math.max(0, chips.findIndex(c => c.k === deepest)), own = chips[at], next = chips[at + 1], up = at > 1 ? chips[at - 1] : null;
+      const pair = deepest === 'grande' && next ? [own, next] : up ? [up, own] : next ? [own, next] : [own];
+      const shown = pair.reduce((n, c) => n + c.name.length, 0) > TAG_CHARS ? [own] : pair, family = saved.nodes[0]?.querySelector('a')?.dataset.genero;
+      ul.replaceChildren(...shown.map(c => { const li = document.createElement('li'), a = document.createElement('a'); a.href = c.href; if (family) a.dataset.genero = family; a.textContent = c.name; li.append(a); return li; }));
+    }
+  };
   const formatDiscounts = card => (card.dataset.formatDiscounts || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , checked]) => readingOffers.current(checked)).map(([formato, pct]) => ({formato, pct: Number(pct)}));
 
   // Lo calculado de cada tarjeta (fechas, rutas, categorías) va en la propia tarjeta: no depende del mercado, así que
@@ -855,6 +911,21 @@ const readingOffers = (() => {
     if ((s.dataset.facetFor || 'grupo') === 'grande') { if (s.checked) chooseRoute('grande', s.value); else dropRoute('grande'); return; }
     const b = chipBox(s); if (!b) return; b.checked = s.checked; b.dispatchEvent(new Event('change', {bubbles: true}));
   }));
+  // Fila de grupos en 2 líneas como mucho (fila 004, 24/12): esconde por el final los chips que no caben para que
+  // «Ver todas» (el último) quede siempre a la vista. El CSS ya recorta a 2 líneas, así que esconder no mueve nada (CLS 0).
+  function fitGrandRow() {
+    if (!grandRow || grandRow.hidden) return;
+    const all = grandRow.querySelector('.catalogue-show-only__all');
+    const chips = [...grandRow.querySelectorAll('label.catalogue-show-only__item')];
+    chips.forEach(c => { c.hidden = false; });
+    const rows = () => new Set([...chips.filter(c => !c.hidden), all].filter(Boolean).map(el => Math.round(el.offsetTop))).size;
+    for (let i = chips.length - 1; i > 0 && rows() > 2; i--) chips[i].hidden = true;
+  }
+  let fitQueued = false;
+  const queueFit = () => { if (fitQueued) return; fitQueued = true; requestAnimationFrame(() => { fitQueued = false; fitGrandRow(); }); };
+  window.addEventListener('resize', queueFit);
+  document.fonts?.ready.then(queueFit);
+  fitGrandRow();
 
   const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = catalogueRules.dates(card.dataset)); };
   const releasedBy = (card, day) => catalogueRules.releasedBy(card.dataset, day, cardDates(card), lowerOf(card));
@@ -1022,6 +1093,19 @@ const readingOffers = (() => {
     }
     return true;
   };
+  // Al filtrar habiendo bajado por la lista, la página se quedaba al final: con 5 libros en vez de 500 el documento encoge y
+  // el navegador recorta el desplazamiento (David, 24/12). Si la cabecera de los resultados ha quedado por encima, se sube a ella.
+  const showResultsTop = () => { const head = root.querySelector('.catalogue-results-head'); if (head && head.getBoundingClientRect().top < 0) head.scrollIntoView({block: 'start', behavior: 'instant'}); };
+  // La casilla recién pulsada no se mueve bajo el dedo aunque encima aparezcan o desaparezcan opciones: se mide respecto a
+  // cada zona con desplazamiento que la contiene (su lista y el panel) y se corrige ahí.
+  const holdInPlace = paint => {
+    const label = form.contains(document.activeElement) ? document.activeElement.closest('.catalogue-check') : null, areas = [];
+    for (let el = label?.parentElement; el && el !== root; el = el.parentElement) if (/auto|scroll/.test(getComputedStyle(el).overflowY)) areas.push(el);
+    const gap = area => label.getBoundingClientRect().top - area.getBoundingClientRect().top, before = areas.map(gap);
+    paint();
+    if (label && !label.hidden) areas.forEach((area, i) => { const move = gap(area) - before[i]; if (Math.abs(move) > 1) area.scrollTop += move; });
+  };
+  let shownState = null, filterMoved = false;
   async function renderFacetsLater(v, job) {
     if (!form) return true;
     const key = facetKey(v);
@@ -1030,7 +1114,8 @@ const readingOffers = (() => {
       if (!await inSlices(cards, t.add, () => job !== facetJob) || job !== facetJob) return false;
       facetCache = {key, counts: t.done()};
     }
-    renderFacets(v, facetCache.counts);
+    holdInPlace(() => renderFacets(v, facetCache.counts));
+    if (filterMoved) { filterMoved = false; showResultsTop(); }
     return true;
   }
   function renderFacets(v, counts = null) {
@@ -1061,6 +1146,10 @@ const readingOffers = (() => {
         finder.addEventListener('keydown', e => { if (e.key === 'Enter') e.preventDefault(); });
         group.querySelector('.catalogue-facet__options').before(finder);
       }
+      // Sin nada elegido por encima, cada subgénero dice de qué género es y también se encuentra buscando ese género.
+      const loose = (k === 'gen' || k === 'sub') && !ROUTE_KEYS.some(x => x !== k && !(k === 'gen' && x === 'sub') && pick(v[x]).length);
+      if (group.hasAttribute('data-facet-context') !== loose) group.toggleAttribute('data-facet-context', loose);
+      const textIn = label => loose ? label.textContent + ' ' + (label.querySelector('[data-context]')?.dataset.context || '') : label.textContent;
       const query = finder ? normalize(finder.value) : '', queryFlat = finder ? compact(finder.value) : '';
       const totals = totalsBy.get(k), counts = countsBy.get(k);
       for (const box of own) {
@@ -1068,7 +1157,7 @@ const readingOffers = (() => {
         const count = counts.get(box.value) || 0, label = labelOf(box);
 
         // Las opciones sin libros desaparecen en vez de quedarse en gris (David, 22/12): menos scroll.
-        const hide = (!total || (!count && k !== 'grupo') || (viewMode && k === 'formato' && box.value !== viewMode) || (!count && box.value.startsWith('sin-')) || (typed && k !== 'grupo' && !count) || (query && !normalize(label.textContent).includes(query) && !(queryFlat && compact(label.textContent).includes(queryFlat)))) && !box.checked;
+        const hide = (!total || (!count && k !== 'grupo') || (viewMode && k === 'formato' && box.value !== viewMode) || (!count && box.value.startsWith('sin-')) || (typed && k !== 'grupo' && !count) || (query && !normalize(textIn(label)).includes(query) && !(queryFlat && compact(textIn(label)).includes(queryFlat)))) && !box.checked;
         if (label.hidden !== hide) label.hidden = hide;
         const badge = label.querySelector('[data-facet-count]'), text = '(' + fmt(count) + ')';
         if (badge.textContent !== text) badge.textContent = text;
@@ -1094,15 +1183,15 @@ const readingOffers = (() => {
       // Con un tipo marcado la lista ya es solo de sus géneros: los subtítulos sobran salvo que haya más de un tipo a la vista.
       const live = new Set(ordered.filter(label => !label.hidden).map(label => label.dataset.section));
       const sequence = heads.length ? ordered.flatMap((label, i) => label.dataset.section !== ordered[i - 1]?.dataset.section && heads[section(label)] ? [heads[section(label)], label] : [label]) : ordered;
-      for (const h of heads) { const off = !live.has(h.dataset.sectionHead) || live.size < 2; if (h.hidden !== off) h.hidden = off; }
+      for (const h of heads) { const off = !live.has(h.dataset.sectionHead) || live.size < 2 || (k === 'tipo' && pick(v.grande).length === 1); if (h.hidden !== off) h.hidden = off; }
       if (sequence.some((node, i) => list.children[i] !== node)) {
         // Mover un nodo en el DOM le quita el foco: con el teclado, marcar una casilla (que sube a «elegidas») dejaba el foco en <body>.
         const focused = list.contains(document.activeElement) ? document.activeElement : null;
         list.prepend(...sequence);
         if (focused && document.activeElement !== focused) focused.focus({preventScroll: true});
       }
-      // «Tipo de libro» nunca se pliega (David, 22/12): «Ver todas» escondía tipos; la lista entera va con scroll.
-      const shown = ordered.filter(label => !label.hidden), limit = k === 'grupo' || k === 'tipo' || k === 'grande' ? Infinity : heads.length ? (live.size < 2 ? 6 : 3 * live.size) : k === 'genero' ? 6 : 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
+      // Las listas de categorías no se pliegan: van enteras con desplazamiento propio (David, 22 y 24/12), sin «Ver todas».
+      const shown = ordered.filter(label => !label.hidden), limit = k === 'grupo' || ROUTE_KEYS.includes(k) ? Infinity : heads.length ? (live.size < 2 ? 6 : 3 * live.size) : k === 'genero' ? 6 : 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
       let more = group.querySelector('[data-facet-more]');
       if (shown.length > limit && !more) {
         more = document.createElement('button'); more.type = 'button'; more.className = 'catalogue-facet__more'; more.dataset.facetMore = '';
@@ -1122,7 +1211,7 @@ const readingOffers = (() => {
       }
       // Los grupos «fuera de escena» (el antiguo tipo/género y el de los grupos grandes) siguen filtrando, pero no se ven.
       group.hidden = group.hasAttribute('data-facet-offstage') || (!query && own.every(b => labelOf(b).hidden));
-      group.querySelector('[data-facet-selected]').textContent = chosen ? '(' + chosen + ' elegidas)' : '';
+      group.querySelector('[data-facet-selected]').textContent = chosen ? '(' + chosen + (chosen === 1 ? ' elegida)' : ' elegidas)') : '';
       // Marcar un tipo abre «Género» con solo los suyos; marcar un género abre «Subgénero» (David, 22/12).
       // Un grupo grande de arriba abre también «Género» y «Subgénero» (como en el maquetado).
       const parent = pick(v.tipo).length || pick(v.grande).length;
@@ -1131,6 +1220,7 @@ const readingOffers = (() => {
     // La fila de arriba no deja marcar un grupo sin libros con lo demás elegido.
     for (const s of showOnly) { const bs = groupBoxes(s); if (!bs.length) continue; const off = bs.every(b => b.disabled && !b.checked); if (ready && s.disabled !== off) s.disabled = off; s.closest('label')?.classList.toggle('is-empty', off); }
     renderCascade();
+    fitGrandRow();
   }
   let facetJob = 0, restoredHash = null, lastPath = location.pathname;
   function apply(save = true) {
@@ -1202,7 +1292,7 @@ const readingOffers = (() => {
     const paint = ++paintJob;
     // `data-catalogue-painting` marca ese hueco (la QA espera a que desaparezca).
     const mode = form && formatRoutes[''] ? formatMode(v) : '';
-    const highlight = () => { if (grid) { const els = page.map(elementOf); markHits(els, terms, fuzzyQuery === v.q); if (formatRoutes['']) modeCards(els, mode); } };
+    const highlight = () => { if (grid) { const els = page.map(elementOf); markHits(els, terms, fuzzyQuery === v.q); if (formatRoutes['']) modeCards(els, mode); if (form) routeTags(page, v); } };
     if (fills.length) { root.dataset.cataloguePainting = 'true'; paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) { highlight(); renderPagination(pages); delete root.dataset.cataloguePainting; } }); } else { highlight(); paintDone = Promise.resolve(); renderPagination(pages); delete root.dataset.cataloguePainting; }
     if (form) {
       const refineCount = root.querySelector('[data-catalogue-refine-count]');
@@ -1221,6 +1311,7 @@ const readingOffers = (() => {
       root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (visible && fuzzyQuery && fuzzyQuery === v.q ? ' parecidos (sin coincidencia exacta)' : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
       const applyButton = root.querySelector('[data-catalogue-apply]'); if (applyButton) applyButton.textContent = 'Ver ' + noun(visible);
       renderActive(v); renderRelax(v, visible);
+      const state = JSON.stringify(v); if (save && ready && shownState !== null && shownState !== state) { filterMoved = true; showResultsTop(); } shownState = state;
       if (save) { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeOf(v) + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; }
       else if (!held && location.hash === restoredHash) {
 
@@ -1642,6 +1733,8 @@ const readingOffers = (() => {
       }
     }));
     root.querySelector('[data-catalogue-clear]')?.addEventListener('click', clearAll);
+    // Estado vacío (fila 005, 24/12): la única acción es quitar los filtros; ya no enlaza al cuaderno.
+    root.querySelector('[data-catalogue-clear-all]')?.addEventListener('click', clearAll);
     form.addEventListener('submit', event => { event.preventDefault(); currentPage = 1; apply(); });
     // «Restablecer» dentro de una vista la conserva (como «Borrar todo»): el reset nativo vuelve a la casilla de la página estática.
     form.addEventListener('reset', () => { setTimeout(() => { currentPage = 1; pushNext = Boolean(formatRoutes['']) && location.pathname !== routeFor(''); apply(); pushNext = false; }, 0); });

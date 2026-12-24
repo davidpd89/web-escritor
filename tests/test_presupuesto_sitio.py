@@ -176,6 +176,7 @@ class CargaSinPresupuesto(unittest.TestCase):
                  patch.object(refresh.estado, 'WORK', work), \
                  patch.object(refresh.presupuesto, 'cupo_de_hoy', return_value=cupo), \
                  patch.object(refresh.presupuesto, 'primario_efectivo', return_value=workers), \
+                 patch.object(refresh.presupuesto, 'publicadas_en_main', return_value={__import__('datetime').date.today().isoformat(): 5}), \
                  patch.object(refresh, 'write_if_changed'):
                 report = refresh.amazon_intake(config, publish=True)
                 ledger = json.loads((work / ps.LEDGER).read_text(encoding='utf-8')) if (work / ps.LEDGER).exists() else {}
@@ -204,7 +205,9 @@ class CargaSinPresupuesto(unittest.TestCase):
         argv = calls[0]
         self.assertEqual(argv[argv.index('--altas') + 1], '30')
         self.assertEqual(report['stats']['accepted'], 2)
-        self.assertEqual(sum(ledger.values()), 2)
+        # Guardadas (enteros por día) aparte de las publicadas en main (`_publicadas`, 24/12).
+        self.assertEqual(sum(v for v in ledger.values() if isinstance(v, int)), 2)
+        self.assertIn(ps.PUBLICADAS, ledger)
 
     def test_ledger_is_persisted_with_the_load_state(self):
         self.assertIn(ps.LEDGER, refresh.estado.FILES)

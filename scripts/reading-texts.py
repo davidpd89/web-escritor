@@ -267,8 +267,10 @@ def family(cat_ids, synopsis):
     return next((name for name, ids in FAMILIES if cat_ids & ids), 'narrativa')
 
 
-def payload(data, b):
-    """Lo único que ve el modelo: evidencias de la edición con clave y los módulos que admite el libro."""
+def payload(data, b, con_afines=True):
+    """Lo único que ve el modelo: evidencias de la edición con clave y los módulos que admite el libro.
+
+    con_afines=False da la misma huella (source_hash no los mira) sin buscarlos: son el 97 % del coste."""
     cats = catalogue.categories(data, b)
     fields = ('titulo', 'autores', 'editorial', 'edicion', 'fecha_publicacion', 'numero_paginas', 'edad_recomendada', 'formato_edicion',
               'idioma', 'isbn13', 'avisos_contenido')
@@ -291,7 +293,7 @@ def payload(data, b):
                      key=list(FORMAT_LABELS).index)
     if formats:
         evidence['formatos_disponibles'] = [FORMAT_LABELS[f] for f in formats]
-    affines = bought_together(data, b, affine_books(data, b, {c['id'] for c in cats}))
+    affines = bought_together(data, b, affine_books(data, b, {c['id'] for c in cats})) if con_afines else []
     if affines:
         # De qué va cada afín, no sus etiquetas: el modelo compara contenido y no el menú de la web.
         evidence['afines_catalogo'] = [f"«{x['titulo']}», de {', '.join(x['autores'])}: {gist(x)}" for x, _ in affines]
@@ -682,6 +684,10 @@ def write_pending_cache(out, key, books, saved, complete):
 PENDING_LOCK = '.cache/pendientes-{}.lock'
 PENDING_LOCK_STALE_S = 180   # quien calcula renueva el cerrojo cada pocos cientos de libros; uno parado más de esto murió
 PENDING_LOCK_POLL_S = 10
+# 24/12: con el equipo sin memoria el cálculo pasaba de 30 min sin escribir una línea; el bucle lo daba por colgado, lo
+# mataba y la tanda siguiente empezaba de cero: cuatro horas sin una sola ficha. Cada tramo guarda lo hecho y lo dice.
+PENDING_SAVE_S = 60
+PENDING_WAIT_LINE_S = 300
 
 
 def claim_pending_cache(out, key):
@@ -692,6 +698,7 @@ def claim_pending_cache(out, key):
     lo suelte y lee la caché. Si el que calculaba muere, el cerrojo deja de renovarse y otro lo toma."""
     lock = pending_path(out, PENDING_LOCK, key)
     lock.parent.mkdir(parents=True, exist_ok=True)
+    said = time.monotonic()
     while True:
         try:
             fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
@@ -707,6 +714,9 @@ def claim_pending_cache(out, key):
                     pass
             else:
                 time.sleep(PENDING_LOCK_POLL_S)
+                if time.monotonic() - said >= PENDING_WAIT_LINE_S:
+                    said = time.monotonic()
+                    print('  otro carril está calculando los pendientes: espero su resultado', flush=True)
             if not lock.exists():
                 books, saved, complete = load_pending_cache(out, key)
                 if complete:
@@ -725,12 +735,18 @@ def claim_pending_cache(out, key):
 
 
 def saved_summary(path, p, h):
-    """Lo que pending() mira de un texto guardado: firma de la fuente, versión, descartados y bloques que ya no valen."""
+    """Lo que pending() mira de un texto guardado: firma de la fuente, versión, descartados y bloques que ya no valen.
+
+    p() da el payload completo. Solo se pide para un texto vigente: uno de otra fuente o de otra versión se reescribe
+    entero, y validar lo que se va a tirar costaba más que todo lo demás (24/12: el 98 % de los guardados)."""
     saved = read_json(path)
     if not saved:
         return None
-    stale = [f"{x.get('modulo')}: " + '; '.join(errors)
-             for x in map(cleaned, saved.get('bloques', [])) if (errors := validate_block(p, x, legado=True))]
+    stale = []
+    if saved.get('fuente_hash') == h and saved.get('version') == VERSION:
+        full = p()
+        stale = [f"{x.get('modulo')}: " + '; '.join(errors)
+                 for x in map(cleaned, saved.get('bloques', [])) if (errors := validate_block(full, x, legado=True))]
     return {'fuente_hash': saved.get('fuente_hash'), 'version': saved.get('version'),
             'descartados': bool(saved.get('descartados')), 'stale': stale, 'h': h}
 
@@ -760,26 +776,28 @@ def pending(data, out=OUT, state=None, only=None):
 
 def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, complete):
     dirty = False
-    computed = 0
+    beat = time.monotonic()
     # Cada payload busca afines entre todo el catálogo: sin el índice, categories() recorre todas las relaciones
     # por libro y afín, y el coste crece con el cubo del catálogo (con 1.800 libros, horas).
     catalogue.index_categories(data)
     rows = []
-    for b in published(data):
+    books = published(data)
+    for n, b in enumerate(books):
         if only is not None and b['id'] not in only:  # solo esos libros: el resto del catálogo cuenta para los afines
             continue
-        p = None
+        if lock is not None and time.monotonic() - beat >= PENDING_SAVE_S:
+            write_pending_cache(out, key, books_cache, saved_cache, False)  # a medias: si muere aquí, el siguiente sigue
+            try:
+                os.utime(lock)  # sigo vivo: los otros carriles esperan en vez de calcular lo mismo
+            except OSError:
+                pass
+            print(f'  calculando pendientes: {n} de {len(books)} libros', flush=True)
+            beat = time.monotonic()
         cached = books_cache.get(b['id'])
         if cached is None:
-            p = payload(data, b)
+            p = payload(data, b, con_afines=False)
             cached = books_cache[b['id']] = [source_hash(p), len(p['modulos_permitidos'])]
             dirty = True
-            computed += 1
-            if lock is not None and computed % 200 == 0:
-                try:
-                    os.utime(lock)  # sigo vivo: los otros carriles esperan en vez de calcular lo mismo
-                except OSError:
-                    pass
         h, modules = cached
         if not modules:
             continue
@@ -799,7 +817,7 @@ def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, c
                 summary = known
             else:
                 # Un texto vigente vuelve a la cola mientras le falten bloques que se descartaron o que el validador ya no acepta.
-                summary = saved_summary(path, p or payload(data, b), h)
+                summary = saved_summary(path, lambda b=b: payload(data, b), h)
                 if summary is not None:
                     saved_cache[b['id']] = {**summary, 'stamp': stamp}
                     dirty = True

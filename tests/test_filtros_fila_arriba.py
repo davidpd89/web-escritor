@@ -101,5 +101,22 @@ class CascadaJS(unittest.TestCase):
         self.assertNotIn('b.n - a.n', cuerpo, 'la cascada ordena alfabéticamente (maqueta 4), no por recuento')
 
 
+class SeEntiende(unittest.TestCase):
+    """24/12: con las categorías de Amazon el panel perdió los subtítulos por tipo de libro («Romántica» era de cómic y no
+    lo decía) y 1 de cada 4 tarjetas enseñaba otra categoría que la filtrada. En navegador: qa/catalogo-filtros-se-entienden.mjs."""
+
+    js = CascadaJS.js
+
+    def test_genero_lleva_subtitulo_por_tipo(self):
+        creacion = self.js[self.js.index('const routeTable = '):self.js.index('const boxes = form')]
+        self.assertIn('dataset.sectionHead', creacion)
+        self.assertIn('label.dataset.section', creacion)
+        self.assertIn('span.dataset.context', creacion, 'cada subgénero dice de qué género cuelga')
+
+    def test_la_tarjeta_ensena_la_categoria_filtrada(self):
+        pintado = self.js[self.js.index('const highlight = '):]
+        self.assertIn('routeTags(page, v)', pintado[:pintado.index('\n')])
+
+
 if __name__ == '__main__':
     unittest.main()

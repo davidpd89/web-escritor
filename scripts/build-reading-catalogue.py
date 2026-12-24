@@ -724,6 +724,35 @@ def cached(data, key, compute):
     return cache[key]
 
 
+_POR_LISTA: dict[str, tuple] = {}
+
+
+def una_vez(nombre, entradas, compute):
+    """`compute()` una sola vez por construcción para las mismas `entradas` (los mismos objetos, no iguales).
+
+    Sellos y autores recorrían el catálogo entero en cada ficha, y las 85 páginas del índice de autores rehacían las
+    filas y las tarjetas de los 4.000 autores. Solo con el índice activo (index_categories): fuera de la
+    construcción, los tests cambian los datos entre llamadas y se calcula al vuelo."""
+    if CATEGORY_INDEX is None:
+        return compute()
+    clave = (CATEGORY_INDEX, *entradas)
+    hit = _POR_LISTA.get(nombre)
+    if hit is None or len(hit[0]) != len(clave) or any(a is not b for a, b in zip(hit[0], clave)):
+        hit = _POR_LISTA[nombre] = (clave, compute())
+    return hit[1]
+
+
+def libros_por(books, nombre, claves):
+    """{clave: [libros]} en el orden de `books`; `claves(b)` da las de cada libro."""
+    def compute():
+        out = {}
+        for b in books:
+            for clave in dict.fromkeys(claves(b)):
+                out.setdefault(clave, []).append(b)
+        return out
+    return una_vez(nombre, (books,), compute)
+
+
 def published_books(data):
     return cached(data, 'published', lambda: [x for x in data['libros'] if portada_provisional.en_la_web(x)])
 
@@ -2120,7 +2149,7 @@ def publisher_page_url(p, number):
 
 
 def publisher_books(p, books):
-    return _newest_first([b for b in books if book_publisher_slug(b) == p['slug']])
+    return _newest_first(list(libros_por(books, 'por-sello', lambda b: (book_publisher_slug(b),)).get(p['slug'], ())))
 
 
 def publisher_page_count(p, books):
@@ -2486,7 +2515,7 @@ SPECIAL_EDITION = 'edicion-especial'
 
 
 def special_edition(b):
-    """Misma regla que la banda: el filtro «Solo ediciones especiales» enseña justo los libros que la llevan."""
+    """Misma regla que la banda: el filtro «Ediciones especiales» enseña justo los libros que la llevan."""
     return edicion_especial.es_especial(b)
 
 
@@ -3120,10 +3149,11 @@ def set_route_genres(data):
 
 def set_route_ages(books):
     """Edad recomendada de cada libro (ficha de Amazon o editorial) para el primer nivel de Infantil y juvenil; sin
-    ella, la que dice su colección (generos_jerarquia.edad_de_coleccion). Sin ninguna, «Edad sin indicar».
+    ella, la que dicen su título o su sinopsis (edad_de_texto) o su colección (edad_de_coleccion). Sin ninguna, «Edad sin
+    indicar».
     Fija también las migas de Amazon de cada libro (ROUTE_MIGAS): las dos cosas dependen de los libros validados."""
     jer = generos_jerarquia.Jerarquia()
-    ages = {b['id']: age for b in books if (age := b.get('edad_recomendada') or jer.edad_de_coleccion(b))}
+    ages = {b['id']: age for b in books if (age := b.get('edad_recomendada') or jer.edad_de_texto(b) or jer.edad_de_coleccion(b))}
     migas = {b['id']: list(b['categorias_amazon']) for b in books if b.get('categorias_amazon')}
     if ages != ROUTE_AGES or migas != ROUTE_MIGAS:
         ROUTE_AGES.clear()
@@ -3429,10 +3459,13 @@ def top_row_groups(grandes):
     return rows + [(names[s], [s]) for s in known if s not in seen]
 
 
-def route_chips(counts):
+def route_chips(counts, hubs=()):
     """Fila de grupos arriba (David, 22/12: «para vagos»; maqueta 4, 23/12: 8 grupos fijos). Cada botón marca el
     primer tipo de su grupo (la casilla oculta del grupo «grande» del panel); los demás tipos del grupo (Poesía y
-    Teatro en Novela) van en `data-route-siblings` y la cascada los ofrece como hijos del grupo."""
+    Teatro en Novela) van en `data-route-siblings` y la cascada los ofrece como hijos del grupo.
+    Fila 004 (jefe 24/12, por delegación de David): sin scroll lateral, como mucho 2 líneas (reading-catalogue.js
+    esconde los que no caben) y un último chip «Ver todas» que abre la hoja con todos los géneros de los datos (hubs),
+    enlaces <a href> rastreables sin JS."""
     data = amazon_routes()
     if not data:
         return ''
@@ -3445,7 +3478,13 @@ def route_chips(counts):
         siblings = f' data-route-siblings="{esc(" ".join(live[1:]))}"' if len(live) > 1 else ''
         items += (f'<label class="catalogue-show-only__item"><input type="checkbox" value="{esc(live[0])}" data-show-only data-facet-for="grande"'
                   f'{siblings} data-route-group="{esc(name)}" disabled><span>{esc(name)}</span></label>')
-    return f'<fieldset class="catalogue-show-only catalogue-show-only--grandes" data-catalogue-show-only><legend class="sr-only">Tipo de libro</legend>{items}</fieldset>' if items else ''
+    if not items:
+        return ''
+    sheet = genres_sheet(hubs)
+    more = ('<button type="button" class="catalogue-show-only__item catalogue-show-only__all" data-genres-open aria-haspopup="dialog" '
+            'aria-expanded="false">Ver todas</button>') if sheet else ''
+    row = f'<fieldset class="catalogue-show-only catalogue-show-only--grandes" data-catalogue-show-only><legend class="sr-only">Tipo de libro</legend>{items}{more}</fieldset>'
+    return f'<div class="quick-genres quick-genres--rutas">{row}{sheet}</div>' if sheet else row
 
 
 def facet_counts(data, books, anchor):
@@ -3545,16 +3584,24 @@ def genre_menu(hubs):
     """Géneros: solo el desplegable «Filtrar por género» (hoja con buscador y todos los géneros con libros, en orden
     alfabético). Las bolitas de los géneros más grandes se quitaron (P10-1, 18/12): repetían la hoja y empujaban
     el listado hacia abajo en móvil. Todo son enlaces HTML."""
-    if not hubs:
+    sheet = genres_sheet(hubs)
+    if not sheet:
         return ''
-    listed = sorted(((c, n) for c, n in hubs if n > 0), key=lambda item: genre_sort_key(item[0]['nombre']))
+    more = '<button type="button" class="quick-genres__all" data-genres-open aria-haspopup="dialog" aria-expanded="false">Filtrar por género <span aria-hidden="true">▾</span></button>'
+    return '<nav class="quick-genres" aria-label="Géneros">' + more + sheet + '</nav>'
+
+
+def genres_sheet(hubs):
+    """Hoja (dialog) con todos los géneros que tienen libros, en orden alfabético: enlaces HTML a su página, rastreables
+    sin JS. La abre un botón con data-genres-open dentro del mismo .quick-genres. La lista sale de los datos (hubs)."""
+    listed = sorted(((c, n) for c, n in hubs or () if n > 0), key=lambda item: genre_sort_key(item[0]['nombre']))
+    if not listed:
+        return ''
     grid = ''.join(f'<li><a href="{genre_url(c)}" data-genre-name="{esc(c["nombre"].casefold())}"><span>{esc(c["nombre"])}</span><small>{format(n, ",").replace(",", ".")}</small></a></li>' for c, n in listed)
-    more = ('<button type="button" class="quick-genres__all" data-genres-open aria-haspopup="dialog" aria-expanded="false">Filtrar por género <span aria-hidden="true">▾</span></button>'
-            '<dialog class="genres-sheet" aria-label="Elegir género"><div class="genres-sheet__head"><strong>Género</strong>'
+    return ('<dialog class="genres-sheet" aria-label="Elegir género"><div class="genres-sheet__head"><strong>Género</strong>'
             '<button type="button" data-genres-close aria-label="Cerrar">×</button></div>'
             '<label class="genres-sheet__search"><span class="sr-only">Buscar un género</span><input type="search" placeholder="Buscar un género" autocomplete="off" data-genres-search></label>'
             f'<ul class="genres-sheet__grid">{grid}</ul><p class="genres-sheet__empty" hidden>Ningún género con ese nombre.</p></dialog>')
-    return '<nav class="quick-genres" aria-label="Géneros">' + more + '</nav>'
 
 
 def filter_panel(search, facets, controls, quick=''):
@@ -3619,7 +3666,7 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
     # reading-catalogue.js trata cualquier faceta nueva como categoría, sin código propio.
     # Sin casilla de autopublicados (David, 23/12): no se publican (portada_provisional.en_la_web).
     if counts is None or counts.get(('edicion', SPECIAL_EDITION), 0):
-        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Solo ediciones especiales')], counts=counts)
+        facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Ediciones especiales')], counts=counts)
     # El precio y los descuentos usan el único grupo de casillas «Formato».
     # Se conserva el parámetro antiguo en un campo oculto para enlaces ya compartidos.
     price = '<select hidden aria-label="Formato del precio" name="precio_formato" data-filter="precio_formato"><option value=""></option>' + ''.join(f'<option value="{k}">{esc(FORMATS[k])}</option>' for k in PRICE_FILTER_FORMATS) + '</select>'
@@ -3637,7 +3684,7 @@ def render_filters(data, type_options, counts=None, quick=(), show_only=()):
     # arrancado y no crean URLs combinatorias nuevas.
     # Con las rutas de Amazon el género se elige en el panel (tipo → género → subgénero): el botón «Filtrar por
     # género» sobraba entre el buscador y la fila de grupos (David, 22/12).
-    quick_links = route_chips(counts) if routes_on else genre_menu(quick) + show_only_bar(type_options, show_only)
+    quick_links = route_chips(counts, quick) if routes_on else genre_menu(quick) + show_only_bar(type_options, show_only)
     return filter_panel(search, facets, controls, quick_links)
 
 
@@ -3705,7 +3752,11 @@ NO_COMIC = re.compile(r'novela ligera|light novel|\(\s*novela\s*\)|\bmanga novel
 
 
 def comic_por_formato(book):
-    texto = f"{book.get('titulo') or ''} ({book.get('coleccion') or ''})"
+    return _texto_de_comic(f"{book.get('titulo') or ''} ({book.get('coleccion') or ''})")
+
+
+@functools.lru_cache(maxsize=1 << 17)
+def _texto_de_comic(texto):
     return bool(COMIC_TITLE.search(texto)) and not NO_COMIC.search(texto)
 
 
@@ -3726,10 +3777,14 @@ NO_VIDEOJUEGO = FICTION_GENRES | {'aventuras', 'narrativa-juvenil', 'fantasia-ju
 def es_videojuego(book, ids):
     if ids & NO_VIDEOJUEGO:
         return False
-    texto = f"{book.get('titulo') or ''} ({book.get('coleccion') or ''})"
-    if VIDEOJUEGO_PALABRA.search(texto):
-        return True
-    return 'infantil' not in ids and bool(VIDEOJUEGO_SAGA.search(texto))
+    palabra, saga = _texto_de_videojuego(f"{book.get('titulo') or ''} ({book.get('coleccion') or ''})")
+    return palabra or ('infantil' not in ids and saga)
+
+
+@functools.lru_cache(maxsize=1 << 17)
+def _texto_de_videojuego(texto):
+    """(dice «videojuego», nombra una saga de videojuegos)."""
+    return bool(VIDEOJUEGO_PALABRA.search(texto)), bool(VIDEOJUEGO_SAGA.search(texto))
 
 
 def book_group(cats, book=None):
@@ -4085,7 +4140,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None, genre=N
         show = sort = upcoming = views = ''
     # Página 1: el recuento de la vista por defecto, el mismo que da el JS al cargar; las demás son el listado completo.
     static_count = f'{(sum(in_default_view(b, anchor, ctx["group_of"][b["id"]]) for b in pool) if page_number == 1 else len(pool)):,} libros'.replace(',', '.')
-    catalogue ='<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><div class="catalogue-results-controls">' + show + sort + '</div>' + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><h2 class="sr-only">Libros recomendados</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + ('' if subset else catalogue_pager(page_number, page_count)) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if pool else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div>' + NOSCRIPT_CATALOGO + '</div></div></section>'
+    catalogue ='<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><div class="catalogue-results-controls">' + show + sort + '</div>' + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><h2 class="sr-only">Libros recomendados</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + ('' if subset else catalogue_pager(page_number, page_count)) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if pool else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear-all>Quitar filtros</button>' if books and filters else '') + '</div>' + NOSCRIPT_CATALOGO + '</div></div></section>'
     if page_number > 1:
         catalogue = '<p class="catalogue-static-note">Estás en el listado completo, sin filtros. <a class="text-action" href="/recomendaciones/#catalogo" target="_self">Filtrar, buscar y ordenar todo el catálogo →</a></p>' + catalogue
     # Las vistas pertenecen a la barra de resultados, junto al contador y al orden.
@@ -5367,7 +5422,7 @@ def amazon_author_sameas(a):
 def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1):  # skipcq: PY-R1000
     """Ficha de autor. Con más de CATALOGUE_PAGE_SIZE libros sigue en .../pagina/N/ como los sellos: la página 1 no cambia
     de URL y conserva todo lo editorial; las siguientes solo listan sus libros (próximos primero y luego publicados)."""
-    selected=catalogue_order([b for b in books if a['nombre'] in b['autores']])
+    selected=catalogue_order(list(libros_por(books, 'por-autor',lambda b:b['autores']).get(a['nombre'],())))
     pages=author_page_count(len(selected))
     require(type(page_number) is int and 1 <= page_number <= pages, 'Página de autor fuera de rango')
     first=page_number==1
@@ -5395,8 +5450,9 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
         context+='<p>Géneros y temas presentes en sus libros:</p>'+tags(list(topics.values()), hubs=genre_hub_ids(data, books))
     if publishers:
         context+='<p>Editoriales: '+', '.join(publisher_link(b) for b in publishers.values())+'.</p>'
-    related=similar_authors(a,data,books,all_authors) if all_authors else []
-    related_pool={o['nombre']:o for o in (similar_authors(a,data,books,all_authors,limit=8) if own and all_authors else [])}
+    ranked=similar_authors(a,data,books,all_authors,limit=8) if all_authors else []
+    related=ranked[:6]
+    related_pool={o['nombre']:o for o in (ranked if own else [])}
     if related and not (own and any(x.get('nombre') in related_pool for x in own.get('parecidos',[]))):
         context+='<p>Autores de géneros parecidos: '+', '.join('<a href="'+esc(author_url(o))+'">'+esc(o['nombre'])+'</a>' for o in related)+'.</p>'
     context+=amazon_author_line(a,selected)+'</section>'
@@ -7264,6 +7320,12 @@ def hub_static_count(rows, noun1, nounn, first, offset, shown):
     return miles(released) + ' ' + (noun1 if released == 1 else nounn)
 
 
+def hub_cards(spec, rows):
+    """(tarjetas de todas las filas, versión del índice): las mismas para todas sus páginas."""
+    cards = [spec['card'](r, i > 3) for i, r in enumerate(rows)]
+    return cards, hashlib.sha256(''.join(cards).encode()).hexdigest()[:16]
+
+
 def render_hub_index(spec, rows, books, template, data, page_number=1):
     """Índice de un tipo de ficha del catálogo (autores, editoriales) con el mismo formato que el catálogo de libros:
     test, filtros con recuentos, «Mostrar», «Ordenar por», tarjetas y páginas estáticas de 96 que el JS une para filtrar y
@@ -7276,8 +7338,7 @@ def render_hub_index(spec, rows, books, template, data, page_number=1):
     offset = (page_number - 1) * size
     visible = rows[offset:offset + size]
     canonical = SITE + hub_page_url(spec, page_number)
-    all_cards = [spec['card'](r, i > 3) for i, r in enumerate(rows)]
-    version = hashlib.sha256(''.join(all_cards).encode()).hexdigest()[:16]
+    all_cards, version = una_vez('tarjetas-' + base, (rows,), lambda: hub_cards(spec, rows))
     cards = all_cards[offset:offset + size]
     first = page_number == 1
     filters = render_hub_filters(data, rows, hub_facet_counts(rows), spec) if first else ''
@@ -7339,7 +7400,7 @@ def author_hub_spec():
 
 
 def render_authors_index(authors, books, template, data=None, page_number=1, publishers=()):
-    rows = author_rows(authors, books, data, publishers, data_anchor(books))
+    rows = una_vez('filas-autores', (authors, books, data, publishers), lambda: author_rows(authors, books, data, publishers, data_anchor(books)))
     return render_hub_index(author_hub_spec(), rows, books, template, data, page_number)
 
 
@@ -7538,7 +7599,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     if fallos:  # todos juntos: la carga los aparta de una vez, sin una vuelta por libro
         raise FichasSinPintar(fallos)
     fases.marca(f'fichas de libro ({len(books)})')
-    active_authors = [a for a in authors if any(a['nombre'] in b['autores'] for b in books)]
+    names_with_books = {name for b in books for name in b['autores']}
+    active_authors = [a for a in authors if a['nombre'] in names_with_books]
     anchor = data_anchor(books)
     require(all(a['slug'] != 'pagina' for a in active_authors), 'Un autor con slug «pagina» chocaría con /recomendaciones/autores/pagina/N/')
     author_counts = author_book_counts(books)
@@ -7548,7 +7610,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
             outputs[author_page_url(a, number).lstrip('/') + 'index.html'] = render_author(a, data, books, template, active_authors, anchor, number)
     fases.marca(f'fichas de autor ({len(active_authors)}, {sum(author_pages_of.values())} páginas)')
     catalogue_publishers = all_publisher_records(root)
-    author_pages = max(1, math.ceil(len(author_rows(active_authors, books, data, catalogue_publishers, data_anchor(books))) / CATALOGUE_PAGE_SIZE))
+    author_pages = max(1, math.ceil(len(una_vez('filas-autores', (active_authors, books, data, catalogue_publishers), lambda: author_rows(active_authors, books, data, catalogue_publishers, data_anchor(books)))) / CATALOGUE_PAGE_SIZE))
     publisher_index_pages = max(1, math.ceil(len(publisher_rows(catalogue_publishers, books, data, data_anchor(books))) / hub_page_size(publisher_hub_spec())))
     for number in range(1, author_pages + 1):
         outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(active_authors, books, template, data, number, catalogue_publishers)
@@ -7558,7 +7620,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     if map_path.exists():
         outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, authors, catalogue_publishers, author_pages, map_genres(data, books), publisher_index_pages, amazon_sagas(data), category_pages(data, books), [(a, author_pages_of[a['slug']]) for a in active_authors if author_pages_of[a['slug']] > 1])
     fases.marca('créditos y mapa')
-    active_publishers = [p for p in catalogue_publishers if any(book_publisher_slug(b) == p['slug'] for b in books)]
+    slugs_with_books = {book_publisher_slug(b) for b in books}
+    active_publishers = [p for p in catalogue_publishers if p['slug'] in slugs_with_books]
     publisher_pages = {p['slug']: publisher_page_count(p, books) for p in active_publishers}
     for p in active_publishers:
         for number in range(1, publisher_pages[p['slug']] + 1):

@@ -200,10 +200,10 @@ class CoverStoreWriteTest(unittest.TestCase):
         store.put(self.root, '/assets/reading-covers/isbn-9780000000003.webp', b'tercera')
         self.assertEqual(store.flush(root=self.root), 1)
         self.assertEqual(store.names(self.root), {'isbn-9780000000001.webp', 'isbn-9780000000003.webp'})
-        # caso 9 de la ronda 2: un nombre sin bytes en origin ni en la copia local es una pérdida real y para
+        # un nombre sin bytes en origin ni en la copia local sale del manifiesto: no puede quedar como URL 404
         store.register(self.root, 'fantasma.webp', store.digest(b'nada'))
-        with self.assertRaisesRegex(RuntimeError, 'fantasma.webp'):
-            store.flush(root=self.root)
+        store.flush(root=self.root)
+        self.assertNotIn('fantasma.webp', store.names(self.root))
 
     def test_a_store_push_that_clashes_sends_the_covers_back_to_the_repo(self):
         import os
@@ -298,6 +298,30 @@ class CoverStoreWriteTest(unittest.TestCase):
         self.assertEqual((folder / 'v.webp').read_bytes(), b'portada-v2')
         self.assertEqual((folder / 'solo-repo.webp').read_bytes(), b'imagen-valida')
         self.assertFalse({'v.webp', 'solo-repo.webp'} & store.names(self.root))
+
+    def test_a_lost_cover_leaves_the_manifest_and_the_rest_is_published(self):
+        # 24/12: 2 portadas sin bytes buenos en ningún sitio (de un libro ya en cuarentena) tiraron la carga entera.
+        run, _ = self._remote_and_clone()
+        store.put(self.root, '/assets/reading-covers/base.webp', b'base')
+        store.flush(root=self.root)
+        (Path(self.dir.name) / 'perdida.webp').write_bytes(b'otros bytes')
+        store.register(self.root, 'perdida.webp', store.digest(b'los certificados'))
+        store.register(self.root, 'ausente.webp', store.digest(b'nada'))
+        store.put(self.root, '/assets/reading-covers/isbn-9780000000001.webp', b'buena')
+        store.flush(root=self.root)
+        self.assertEqual(store.names(self.root), {'base.webp', 'isbn-9780000000001.webp'})
+        self.assertEqual(run('show', 'origin/main:isbn-9780000000001.webp', cwd=self.dir.name).stdout, 'buena')
+        self.assertFalse((self.root / 'assets/reading-covers/perdida.webp').exists())
+
+    def test_a_broken_store_copy_still_stops(self):
+        self._remote_and_clone()
+        store.put(self.root, '/assets/reading-covers/base.webp', b'base')
+        store.flush(root=self.root)
+        for i in range(store.LOST_MAX + 1):
+            store.register(self.root, f'x{i}.webp', store.digest(b'nada'))
+        with self.assertRaisesRegex(RuntimeError, 'no están en origin'):
+            store.flush(root=self.root)
+        self.assertIn('x0.webp', store.names(self.root))
 
 
 BASE2 = 'https://otro.github.io/web-escritor-portadas-2'

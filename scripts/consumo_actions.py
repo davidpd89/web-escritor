@@ -17,7 +17,6 @@ import collections
 import datetime as dt
 import json
 import os
-import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
@@ -39,10 +38,7 @@ def _acotar(ruta):
     raise SystemExit(f'consumo_actions: {ruta} fuera del repo y del temporal')
 
 
-def _gh(ruta):
-    """Una página de `gh api` (JSON); las páginas las recorre gh_listas.rest_todas, que avisa si se corta."""
-    out = subprocess.run(['gh', 'api', ruta], check=True, capture_output=True, text=True, encoding='utf-8').stdout
-    return json.loads(out)
+_gh = gh_listas.medir_api
 
 
 def _fecha(s):
@@ -84,7 +80,7 @@ def jobs_de(run_id, api=_gh):
     """Jobs ejecutados de un run, con los intentos anteriores (`filter=all`): un relanzamiento también gastó runner."""
     try:
         jobs = gh_listas.rest_todas(api, f'repos/{REPO}/actions/runs/{run_id}/jobs?filter=all', 'jobs')
-    except subprocess.CalledProcessError:  # run borrado o API caída: se cuenta aparte, no tumba la medida
+    except RuntimeError:  # run borrado, API caída o cupo reservado: se cuenta aparte, no tumba la medida
         return None
     return [j for j in jobs if j.get('conclusion') != 'skipped']
 
@@ -365,7 +361,7 @@ def main(argv=None):
         texto += ('\n### Por job (top 30)\n\n| job | ejecuciones | min de runner | cola media (min) |\n'
                   '|---|---|---|---|\n')
         if sin_detalle:
-            texto = f'> {len(sin_detalle)} runs sin detalle de jobs (API caída o run borrado).\n\n' + texto
+            texto = f'> {len(sin_detalle)} runs sin detalle de jobs (API caída, run borrado o cupo de la API reservado a los demás).\n\n' + texto
         for f in por_job(detalle)[:30]:
             texto += f'| {f["job"]} | {f["jobs"]} | {f["minutos"]:.0f} | {f["cola_media"]:.1f} |\n'
         if a.medidas:
