@@ -8,7 +8,7 @@ normal apenas le quedaban minutos. Contrato:
   grupo de concurrencia que la carga (no escriben a la vez data/reading-catalogue.json), y cabe el barrido entero;
 - la carga ya no llama al barrido (`--precios` no va en su workflow; market_refresh(barrido=False) salvo respaldo,
   cubierto en tests/test_reading_reanudar_barrido.py);
-- precios_job publica por el camino de la carga (punto de guardado + assemble) y no abre PR encima de datos en vuelo;
+- precios_job publica por el camino de la carga (punto de guardado + assemble) y no abre PR encima de otra PR de datos abierta;
 - RESERVA_PUBLICAR se define una vez: montaje (MIN_TRASLADO) + un ciclo de CI de la PR.
 """
 import importlib.util
@@ -84,9 +84,12 @@ class ReservaUnica(unittest.TestCase):
 class PreciosJob(unittest.TestCase):
     CONFIG = {'autopublish': True, 'amazon_price_refresh': {'enabled': True}}
 
-    def correr(self, *, abiertas=(), puntos=(), cambia=True):
+    def correr(self, *, abiertas=(), puntos=(), cambia=True, ultimo='2026-12-24T00:00:00Z', ahora='2026-12-24T06:00:00Z'):
         llamadas = []
         parches = dict(
+            ultimo_barrido=lambda root=refresh.ROOT: ultimo,
+            ahora_utc=lambda: ahora,
+            degrade=lambda fase, exc, queda: llamadas.append(('aviso', fase)),
             read_json=lambda ruta, *a: dict(self.CONFIG),
             checkpoints=lambda root=refresh.ROOT: list(puntos),
             barrido_amazon=lambda config, market=None, reserva=None: llamadas.append(('barrido', reserva)) or cambia,
@@ -110,10 +113,15 @@ class PreciosJob(unittest.TestCase):
         self.assertEqual(extra, {'changed': True, 'checkpoint': 'automation/reading-datos-x'})
 
     def test_no_abre_pr_encima_de_una_carga_en_vuelo(self):
-        for caso in ({'abiertas': ['automation/reading-catalogue-2026-12-18-1']},
-                     {'puntos': ['automation/reading-datos-2026-12-18-1']}):
-            with self.subTest(**caso):
-                self.assertEqual(self.correr(**caso), [])
+        self.assertEqual(self.correr(abiertas=['automation/reading-catalogue-2026-12-18-1']), [])
+
+    def test_aplazado_dos_dias_avisa(self):
+        self.assertEqual(self.correr(abiertas=['automation/reading-catalogue-2026-12-18-1'], ahora='2026-12-26T06:00:00Z'),
+                         [('aviso', 'precios y portadas')])
+
+    def test_un_punto_de_guardado_de_una_carga_caida_no_lo_frena(self):
+        """20-24/12/2026: cinco noches sin precios ni portadas, en verde, porque cada carga caída dejaba uno."""
+        self.assertEqual(self.correr(puntos=['automation/reading-datos-2026-12-18-1'])[0], ('barrido', refresh.RESERVA_PUBLICAR))
 
     def test_sin_cambios_no_hay_pr(self):
         self.assertEqual(self.correr(cambia=False), [('barrido', refresh.RESERVA_PUBLICAR)])

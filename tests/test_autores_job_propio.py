@@ -5,7 +5,7 @@ Wikipedia en serie), el 18/12 quedaban 2.522 autores sin buscar, meses al ritmo 
 
 - existe .github/workflows/reading-authors-sync.yml con el MISMO grupo de concurrencia que la carga y que Precios
   Amazon (nunca escriben a la vez), su PUBLICAR_HASTA, un cron de día (fuera de la noche y del barrido) y `--autores`;
-- autores_job publica por el camino de la carga (punto de guardado + assemble) y no abre PR encima de datos en vuelo;
+- autores_job publica por el camino de la carga (punto de guardado + assemble) y no abre PR encima de otra PR de datos abierta;
 - una fase caída se avisa con `degrade` y no impide publicar lo de la otra; sin cambios no hay PR;
 - los publicadores automáticos le ceden el paso igual que a la carga (CARGA en publish-radar-refresh.py).
 """
@@ -97,10 +97,10 @@ class AutoresJob(unittest.TestCase):
         self.assertEqual(extra, {'changed': True, 'checkpoint': 'automation/reading-datos-x'})
 
     def test_no_abre_pr_encima_de_una_carga_en_vuelo(self):
-        for caso in ({'abiertas': ['automation/reading-catalogue-2026-12-18-1']},
-                     {'puntos': ['automation/reading-datos-2026-12-18-1']}):
-            with self.subTest(**caso):
-                self.assertEqual(self.correr(**caso), [])
+        self.assertEqual(self.correr(abiertas=['automation/reading-catalogue-2026-12-18-1']), [])
+
+    def test_un_punto_de_guardado_de_una_carga_caida_no_lo_frena(self):
+        self.assertEqual(self.correr(puntos=['automation/reading-datos-2026-12-18-1'])[:2], ['fichas', 'sinopsis'])
 
     def test_sin_cambios_no_hay_pr(self):
         self.assertEqual(self.correr(cambia=False), ['fichas', 'sinopsis'])
