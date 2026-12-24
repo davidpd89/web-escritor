@@ -770,12 +770,13 @@ def display_author(value: str) -> str:
     return _TILDE_MAYUSCULA_DENTRO.sub(lambda m: m.group(0).lower(), name)
 
 
-_ORDEN_RELIGIOSA = re.compile(r'\s*\(\(((?:[A-ZÀ-Ý]\.?\s+){1,5})\)\)$')
-
-
 def _orden_religiosa(name: str) -> str:
     """Siglas de la orden como llegan de la biblioteca: «Baltasar de Vitoria ((O F M ))» → «Baltasar de Vitoria (O.F.M.)»."""
-    return _ORDEN_RELIGIOSA.sub(lambda m: ' (' + ''.join(s.rstrip('.') + '.' for s in m.group(1).split()) + ')', name)
+    cabeza, _, cola = name.partition('((')
+    siglas = [s.rstrip('.') for s in cola.removesuffix('))').split()] if cola.endswith('))') else []
+    if not siglas or not all(len(s) == 1 and s.isupper() for s in siglas):
+        return name
+    return f"{cabeza.rstrip()} ({'.'.join(siglas)}.)"
 
 
 def display_author_page(value: str) -> str:
