@@ -765,23 +765,24 @@ html.v1 .reading-catalogue .catalogue-show-only--grandes[hidden]{display:none;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-badge{position:absolute;z-index:2;max-width:calc(100% - 12px);padding:.2rem .45rem;border-radius:3px;font:700 .62rem/1.25 var(--font-ui);letter-spacing:.04em;pointer-events:none;box-shadow:0 1px 3px rgba(23,20,18,.18);}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-badge--bestseller{top:6px;left:6px;border:1px solid #c7861a;background:#fff1cc;color:#5c3d00;text-transform:uppercase;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-badge--edition{bottom:6px;left:6px;border:1px solid rgba(23,20,18,.25);background:rgba(255,255,255,.94);color:var(--color-text);}
-html.v1 .catalogue-rating-line{margin:0 0 .15rem;color:var(--catalogue-ink);font:600 .85rem/1.4 var(--font-ui);font-variant-numeric:tabular-nums;}
-html.v1 .catalogue-rating-line a{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0 .4rem;min-height:24px;color:inherit;text-decoration:none;}
+html.v1 .catalogue-rating-line{min-width:0;overflow-wrap:anywhere;margin:0 0 .15rem;color:var(--catalogue-ink);font:600 .85rem/1.4 var(--font-ui);font-variant-numeric:tabular-nums;}
+html.v1 .catalogue-rating-line a{max-width:100%;display:inline-flex;flex-wrap:wrap;align-items:center;gap:0 .4rem;min-height:24px;color:inherit;text-decoration:none;}
 html.v1 .catalogue-rating-line a:hover{text-decoration:underline;text-underline-offset:3px;}
-html.v1 .catalogue-rating-line__icons{position:relative;display:inline-block;font-size:1.05rem;line-height:1;letter-spacing:.05em;}
-html.v1 .catalogue-rating-line__icons::before{content:'★★★★★';color:#cfcac2;}
-html.v1 .catalogue-rating-line__fill{position:absolute;inset:0 auto 0 0;width:0;overflow:hidden;white-space:nowrap;}
-html.v1 .catalogue-rating-line__fill::before{content:'★★★★★';color:#f0a500;}
-html.v1 .catalogue-rating-line__icons[data-half="1"] .catalogue-rating-line__fill{width:10%;}
-html.v1 .catalogue-rating-line__icons[data-half="2"] .catalogue-rating-line__fill{width:20%;}
-html.v1 .catalogue-rating-line__icons[data-half="3"] .catalogue-rating-line__fill{width:30%;}
-html.v1 .catalogue-rating-line__icons[data-half="4"] .catalogue-rating-line__fill{width:40%;}
-html.v1 .catalogue-rating-line__icons[data-half="5"] .catalogue-rating-line__fill{width:50%;}
-html.v1 .catalogue-rating-line__icons[data-half="6"] .catalogue-rating-line__fill{width:60%;}
-html.v1 .catalogue-rating-line__icons[data-half="7"] .catalogue-rating-line__fill{width:70%;}
-html.v1 .catalogue-rating-line__icons[data-half="8"] .catalogue-rating-line__fill{width:80%;}
-html.v1 .catalogue-rating-line__icons[data-half="9"] .catalogue-rating-line__fill{width:90%;}
-html.v1 .catalogue-rating-line__icons[data-half="10"] .catalogue-rating-line__fill{width:100%;}
+html.v1 .catalogue-rating-line a>*{min-width:0;}
+/* Un solo texto pintado con degradado hasta la nota; con el texto al 200 % en móvil la columna mide menos que las cinco
+   estrellas: se recortan dentro de su hueco y la cifra sigue entera. */
+html.v1 .catalogue-rating-line__icons{--nota:0%;display:inline-block;max-width:100%;overflow:hidden;white-space:nowrap;font-size:1.05rem;line-height:1;letter-spacing:.05em;}
+html.v1 .catalogue-rating-line__icons::before{content:'★★★★★';display:inline-block;background:linear-gradient(90deg,#f0a500 var(--nota),#cfcac2 var(--nota));-webkit-background-clip:text;background-clip:text;color:transparent;}
+html.v1 .catalogue-rating-line__icons[data-half="1"]{--nota:10%;}
+html.v1 .catalogue-rating-line__icons[data-half="2"]{--nota:20%;}
+html.v1 .catalogue-rating-line__icons[data-half="3"]{--nota:30%;}
+html.v1 .catalogue-rating-line__icons[data-half="4"]{--nota:40%;}
+html.v1 .catalogue-rating-line__icons[data-half="5"]{--nota:50%;}
+html.v1 .catalogue-rating-line__icons[data-half="6"]{--nota:60%;}
+html.v1 .catalogue-rating-line__icons[data-half="7"]{--nota:70%;}
+html.v1 .catalogue-rating-line__icons[data-half="8"]{--nota:80%;}
+html.v1 .catalogue-rating-line__icons[data-half="9"]{--nota:90%;}
+html.v1 .catalogue-rating-line__icons[data-half="10"]{--nota:100%;}
 /* Ficha: nota de Amazon junto al botón de compra (D4, tarea 9; solo con dato de 30 días o menos). */
 /* Formatos (tapa dura, Kindle, Kindle Unlimited, Audible…) con aspecto de enlace: azul y subrayado. */
 html.v1 .catalogue-format>span:first-child,html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format>span:first-child{color:var(--color-accent);text-decoration:underline;text-underline-offset:2px;}

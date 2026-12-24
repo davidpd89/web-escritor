@@ -2612,7 +2612,7 @@ def amazon_rating_line(b):
     shown, votes, day = rating_facts(hit)
     link = amazon_rating_link(b, hit)
     # Medias estrellas por atributo y CSS: un style en línea chocaría con el CSP sin 'unsafe-inline'.
-    line = (f'<span class="catalogue-rating-line__icons" data-half="{round(hit[0] * 2)}" aria-hidden="true"><span class="catalogue-rating-line__fill"></span></span>'
+    line = (f'<span class="catalogue-rating-line__icons" data-half="{round(hit[0] * 2)}" aria-hidden="true"></span>'
             f'<span>{shown}<span class="sr-only"> de 5 en Amazon, dato del {day}</span> ({miles(hit[1])}<span class="sr-only"> {votes.split()[1]}</span>)</span>')
     if link:
         line = f'<a href="{esc(link)}" target="_blank" rel="sponsored nofollow noopener noreferrer">{line}{NEW_TAB}</a>'

@@ -84,9 +84,8 @@ try {
     assert((await page.locator('[data-catalogue-book]:visible').evaluateAll(es=>es.map(e=>Number(e.dataset.pages)))).every(n=>n>=400&&n<600));
     await page.getByRole('button',{name:'Restablecer',exact:true}).click();
     assert.equal(await page.locator('.catalogue-quiz').count(),0,'El test tiene página propia');
-    const genre = page.locator('[data-facet-group="genero"]');
-    if (!(await genre.evaluate(el=>el.open))) await genre.locator('summary').click();
-    await page.locator('input[data-facet="genero"][value="terror"]').check();
+    // El grupo antiguo de géneros ya no se enseña (24/12, #2897), pero los enlaces guardados con él siguen filtrando.
+    await page.locator('input[data-facet="genero"][value="terror"]').evaluate(i=>{i.checked=true;i.dispatchEvent(new Event('change',{bubbles:true}));});
     await page.locator('[data-filter="desde"]').fill('2026-09-21');
     await page.locator('[data-filter="desde"]').dispatchEvent('change');
     assert(await page.locator('input[data-facet="genero"][value="terror"]').isChecked());

@@ -83,7 +83,8 @@ try {
     await settle();
     assert.equal(await visibleBooks().count(), Math.min(either, PAGE_SIZE), 'Recuperar la URL restaura la selección múltiple');
     // Una tarjeta sin nota vigente no pinta nada: nunca 0,0 (0).
-    const ratings = (await page.locator('.catalogue-card-rating').allInnerTexts()).map(t => t.replace(/\s+/g, ' ').trim());
+    // textContent: innerText sale vacío en las tarjetas que content-visibility aún no ha pintado.
+    const ratings = (await page.locator('.catalogue-card-rating').allTextContents()).map(t => t.replace(/\s+/g, ' ').trim());
     assert.ok(ratings.every(text => /^★ ?[1-5],\d \([1-9]\d*K?\)$/.test(text)), `Valoración: estrella, nota y número (${ratings.join(' | ').slice(0, 300)})`);
     const tagCounts = await page.locator('[data-catalogue-book] .catalogue-tags li').evaluateAll(list => list.length);
     assert.ok(await page.locator('[data-catalogue-book]').evaluateAll(cards => cards.every(c => c.querySelectorAll('.catalogue-tags li').length <= 3)), 'Máximo 3 categorías por tarjeta');

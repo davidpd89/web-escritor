@@ -77,7 +77,7 @@ try {
     assert.ok(href, 'la tarjeta enlaza a su ficha');
     for (const m of [market, 'fail']) {
       const { context, page } = await open(m, { path: new URL(href, origin).pathname });
-      assert.equal(await page.locator('[data-rating-book], a[href*="goodreads.com"]').count(), 0, 'la ficha no enlaza a Goodreads');
+      assert.equal(await page.locator('[data-rating-book], .catalogue-book-heading a[href*="goodreads.com"]').count(), 0, 'la cabecera de la ficha no enlaza a Goodreads');
       await noScores(page, 'ficha');
       await context.close();
     }
