@@ -3,6 +3,11 @@ name: Recommendations browser QA
 on:
   # 23/12 (David): la QA pesada ya no corre en cada push a main (58 pushes/día); de noche y a mano.
   workflow_dispatch:
+    inputs:
+      minificar:
+        description: 'Minificar los JS/CSS del árbol servido como el dist publicado (t24)'
+        type: boolean
+        default: false
 
   schedule:
     - cron: '5 2 * * *'
@@ -62,6 +67,10 @@ jobs:
           node-version: '22'
       - name: Install CI/QA dependencies (Node)
         run: npm ci --ignore-scripts
+
+      - name: Minificar el árbol servido como el dist publicado (t24; solo con la entrada minificar)
+        if: ${{ inputs.minificar }}
+        run: python scripts/minificar_assets.py --en-sitio .
 
       - name: Cache Playwright browsers
         id: playwright-cache
