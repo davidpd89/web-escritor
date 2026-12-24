@@ -59,10 +59,19 @@ jobs:
       actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     if: github.event_name == 'pull_request' || github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
+    # 24/12 (run 51534340351): en un solo job pasaba de 60 min (36 min de contratos en serie + release-readiness
+    # entero en 4 CPU). Cuatro trozos a la vez, cada uno con su parte de release-readiness y su parte de los
+    # contratos que release-readiness no ejecuta. tests/test_postdeploy_trozos.py vigila que la unión de los
+    # trozos sea la lista completa. Máximo 4: hay 20 jobs simultáneos para todo.
+    strategy:
+      fail-fast: false
+      matrix:
+        trozo: [1, 2, 3, 4]
+    name: static-regression (${{ matrix.trozo }}/4)
     # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
-    # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
+    # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de cada trozo.
     concurrency:
-      group: ${{ github.event_name == 'push' && 'qa-main-carril-1' || format('qa-{0}-static-regression', github.run_id) }}
+      group: ${{ github.event_name == 'push' && 'qa-main-carril-1' || format('qa-{0}-static-regression-{1}', github.run_id, matrix.trozo) }}
       queue: max
     timeout-minutes: 60
     steps:
@@ -94,15 +103,19 @@ jobs:
         with:
           pagefind: 'true'
 
+      # Pasos ligeros (<1 min): solo en el trozo 1, para no repetirlos cuatro veces.
       - name: Check JS Europe/Madrid civil clock boundaries
+        if: matrix.trozo == 1
         run: node tests/test-site-civil-clock.mjs
 
       - name: Run Python test-discovery and calendar regressions
+        if: matrix.trozo == 1
         run: |
           python tests/test-python-test-discovery-structure.py
           python tests/test-event-calendars.py
 
       - name: Syntax-check new production audits
+        if: matrix.trozo == 1
         run: |
           node --check qa/production-professional-resources-audit.mjs
           node --check qa/site-civil-clock.mjs
@@ -149,49 +162,56 @@ jobs:
       # En pull_request estos contratos y release-readiness ya corren en content-index-check y en la puerta
       # obligatoria (43 de los 44 min del job en la run 47514572956). Aquí solo en push/dispatch; en la PR
       # queda lo que no corre en otro sitio. tests/test_postdeploy_sin_duplicados.py vigila que siga cubierto.
+      # Reparto por tiempo medido en la run 51534340351 (en serie): responsive 6,4 min; orphan 3,7; html-safety 3,2.
       - name: Contracts not covered by the PR gate
+        shell: bash
+        env:
+          TROZO: ${{ matrix.trozo }}
         run: |
-          python scripts/check-orphan-assets.py --exclude-campaign-assets
-          python scripts/check-responsive-images.py
+          set -euo pipefail
+          case "$TROZO" in
+            1)
+              python scripts/check-responsive-images.py
+              ;;
+            2)
+              python scripts/check-orphan-assets.py --exclude-campaign-assets
+              ;;
+          esac
 
+      # Solo los contratos que release-readiness NO ejecuta: los otros 17 de esta lista (dom-integrity, seo-meta,
+      # heading, jsonld, social-cards, local-assets, internal-graph, navigation, hrefs...) ya corren con el mismo
+      # comando en «Generate consolidated static evidence» de este mismo run, con la lista entera; repetirlos
+      # eran 30 de los 36 min del paso (run 51534340351). tests/test_postdeploy_trozos.py vigila que ninguno se pierda.
       - name: Re-run global static contracts after main integration
         if: github.event_name != 'pull_request'
         shell: bash
+        env:
+          TROZO: ${{ matrix.trozo }}
         run: |
           set -euo pipefail
-          python scripts/check-professional-resources.py
-          python scripts/check-global-discoverability.py
-          python scripts/check-dom-integrity.py
-          python scripts/check-seo-meta-quality.py
-          python scripts/check-breadcrumb-parity.py
-          python scripts/check-heading-structure.py
-          python scripts/check-jsonld-absolute-urls.py
-          python scripts/check-social-cards.py --strict
-          python scripts/check-local-assets.py
-          python scripts/check-internal-graph.py
-          python scripts/check-navigation-coverage.py
-          python scripts/check-asset-versions.py
-          python scripts/check-secrets.py
-          python scripts/audit-public-email-exposure.py --strict
-          python scripts/check-wikidata-sameas.py
-          python scripts/check-copy-tildes.py
-          python scripts/check-public-text-encoding.py
-          python scripts/check-public-html-safety.py
-          python scripts/check-head-icons.py --check
-          python tests/test-head-icon-normalizer.py
-          python scripts/check-interaction-a11y-contracts.py
-          python scripts/check-public-document-form-contract.py
-          python scripts/check-hrefs.py
+          case "$TROZO" in
+            3)
+              python scripts/check-public-html-safety.py
+              python scripts/check-public-text-encoding.py
+              ;;
+            4)
+              python scripts/check-breadcrumb-parity.py
+              python scripts/check-asset-versions.py
+              python scripts/check-secrets.py
+              python scripts/audit-public-email-exposure.py --strict
+              ;;
+          esac
 
+      # Cada trozo corre su parte K/4 de la lista completa de release-readiness (reparto LPT de repartir()).
       - name: Generate consolidated static evidence
         if: github.event_name != 'pull_request'
-        run: python scripts/release-readiness.py --output artifacts/postdeploy/static-readiness.md
+        run: python scripts/release-readiness.py --output artifacts/postdeploy/static-readiness-${{ matrix.trozo }}.md --parte ${{ matrix.trozo }}/4
 
       - name: Upload static evidence
         if: always() && github.event_name != 'pull_request'
         uses: actions/upload-artifact@v7
         with:
-          name: postdeploy-static-evidence
+          name: postdeploy-static-evidence-${{ matrix.trozo }}
           path: artifacts/postdeploy/
           if-no-files-found: warn
           retention-days: 14
