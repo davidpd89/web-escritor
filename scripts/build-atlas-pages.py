@@ -104,7 +104,8 @@ def merge_directory(catalogue: dict, directory: dict, config: dict) -> dict:
     have_names = {(norm(p["name"]), p["destination_id"]) for p in merged["places"]}
     have_urls = {p.get("official_url") for p in merged["places"] if p.get("official_url")}
     for entry in places[:cap]:
-        if entry["official_url"] in have_urls:
+        # Sin web (el feed la quita si ya no responde) la tarjeta no llevaría a ninguna parte: espera a que reviva.
+        if not entry.get("official_url") or entry["official_url"] in have_urls:
             continue
         key = (norm(entry["city"]), entry["country_iso2"])
         dest = dests.get(key)

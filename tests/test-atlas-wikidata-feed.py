@@ -237,6 +237,12 @@ class DirectoryMergeTest(unittest.TestCase):
         new = next(p for p in merged["places"] if p["id"] == "wd-q1001")
         self.assertEqual(new["destination_id"], "dublin")
         self.assertEqual(len(catalogue["places"]) + 2, len(merged["places"]))
+        # El feed deja sin web al lugar cuya página cae (25/12: KeyError y Atlas sin publicar): no se lista, y el resto sí.
+        del directory["places"][0]["official_url"]
+        ids = {p["id"] for p in builder.merge_directory(catalogue, directory, {})["places"]}
+        self.assertNotIn("wd-q1001", ids)
+        self.assertIn("wd-q1002", ids)
+        directory["places"][0]["official_url"] = "https://biblioteca.example/"
         # Una segunda fusión con la misma web oficial no duplica
         again = builder.merge_directory(merged, directory, {})
         self.assertEqual(len(again["places"]), len(merged["places"]))
