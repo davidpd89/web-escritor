@@ -8,7 +8,7 @@ que reconstruyen el catálogo chocan siempre en esos ficheros, aunque el código
    código o datos de verdad, aborta el rebase y lo dice (eso sí necesita una persona);
 3. al terminar, ejecuta los builders en el mismo orden que la carga nocturna y hace un commit «Regenerar artefactos»
    si cambió algo;
-4. comprueba con los `--check` de los builders y `check-asset-versions.py`.
+4. comprueba con los `--check` de los builders de lo versionado y `check-asset-versions.py`.
 
 Con `--rederivar-catalogo` el catálogo (`data/reading-catalogue.json`) también se trata como derivado: la rama declara
 que su cambio en él es solo lo que produce el código de clasificación (`reading_taxonomy.repair_classification`, que la
@@ -450,17 +450,26 @@ def regenerar() -> None:
     materializar._py(ROOT, 'check-asset-versions.py', '--sync-refs')
     for script, *args in SECUNDARIOS:
         materializar._py(ROOT, script, *args)
-    materializar.construir(ROOT)
+    # Fuera de git (tras el corte del HTML), Pagefind no llega a ningún commit y lo construido solo sirve para lo
+    # versionado que sale de ello (registro, mapa del sitio, estadísticas). El --check del final volvía a construir
+    # el catálogo entero para comparar algo que nadie sube: 45-56 min por PR (#2789, #2891). Lo comprueba su puerta.
+    en_git = materializar.versionado(ROOT)
+    indexan = materializar.INDEXAN if en_git else tuple(
+        b for b in materializar.INDEXAN if b[0] != 'build-pagefind-index.py')
+    materializar.construir(ROOT, indexan=indexan)
     for script, *args in POSTERIORES:
         materializar._py(ROOT, script, *args)
     # Los posteriores reescriben páginas ya indexadas (las estadísticas van dentro de autor.html) y necesitan el
     # sitio ya montado, así que no pueden ir antes: se repite lo que indexa (shell, sitemap, Pagefind), que es
     # idempotente. Sin esto, cada cambio de recuentos dejaba Pagefind desfasado y el --check abortaba (06/12, #1873).
-    for script, *args in materializar.INDEXAN:
+    for script, *args in indexan:
         materializar._py(ROOT, script, *args)
     for script, *args in SECUNDARIOS + POSTERIORES:
         materializar._py(ROOT, script, *args, '--check')
-    materializar.comprobar(ROOT)
+    if en_git:
+        materializar.comprobar(ROOT)
+    else:
+        materializar._py(ROOT, 'check-asset-versions.py')
 
 
 def resolver_commit(ref: str) -> str:

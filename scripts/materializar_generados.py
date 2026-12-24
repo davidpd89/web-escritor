@@ -142,12 +142,12 @@ def asegurar_dependencias(root: Path = ROOT) -> None:
                        cwd=root, check=True)
 
 
-def construir(root: Path = ROOT, antes_de_indexar=None) -> None:
+def construir(root: Path = ROOT, antes_de_indexar=None, indexan=INDEXAN) -> None:
     asegurar_dependencias(root)
     for script, *args in CREAN_RUTAS:
         _py(root, script, *args)
     (antes_de_indexar or registrar_rutas_nuevas)(root)
-    for script, *args in INDEXAN:
+    for script, *args in indexan:
         _py(root, script, *args)
 
 

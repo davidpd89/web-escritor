@@ -374,12 +374,33 @@ class CoberturaBuildersTest(unittest.TestCase):
         self.assertEqual(sorted(en_ci - cubiertos), [],
                          'añadir a SECUNDARIOS/POSTERIORES de scripts/rebase-regenerando.py o a SIN_REGENERAR con motivo')
 
-    def test_regenerar_construye_comprueba_en_orden(self):
+    def _regenerar(self, en_git):
         llamadas = []
         with patch.object(rr.materializar, '_py', lambda root, s, *a: llamadas.append((s, a))), \
-                patch.object(rr.materializar, 'construir', lambda root: llamadas.append(('construir', ()))), \
+                patch.object(rr.materializar, 'versionado', lambda root: en_git), \
+                patch.object(rr.materializar, 'construir',
+                             lambda root, indexan: llamadas.append(('construir', tuple(b[0] for b in indexan)))), \
                 patch.object(rr.materializar, 'comprobar', lambda root: llamadas.append(('comprobar', ()))):
             rr.regenerar()
+        return llamadas
+
+    def test_con_lo_generado_fuera_de_git_no_indexa_ni_construye_dos_veces(self):
+        """#2891 (24/12): 45 min en construir Pagefind dos veces y el catálogo otra vez para un --check que nadie sube."""
+        llamadas = self._regenerar(en_git=False)
+        nombres = [s for s, _ in llamadas]
+        self.assertNotIn('comprobar', nombres)
+        self.assertNotIn('build-pagefind-index.py', nombres + list(dict(llamadas)['construir']))
+        self.assertEqual(llamadas[-1], ('check-asset-versions.py', ()))
+        # Lo versionado se rehace y se comprueba igual, y el shell y el sitemap van tras los posteriores.
+        ultimo_posterior = max(nombres.index(s) for s, *_ in rr.POSTERIORES)
+        for script in ('build-site-shell.py', 'build-sitemap.py'):
+            self.assertIn(script, dict(llamadas)['construir'])
+            self.assertIn(script, nombres[ultimo_posterior:])
+        for script, *args in rr.SECUNDARIOS + rr.POSTERIORES:
+            self.assertIn((script, (*args, '--check')), llamadas)
+
+    def test_regenerar_construye_comprueba_en_orden(self):
+        llamadas = self._regenerar(en_git=True)
         nombres = [s for s, _ in llamadas]
         self.assertLess(nombres.index('build-atlas-pages.py'), nombres.index('construir'))
         self.assertLess(nombres.index('construir'), nombres.index('build-human-site-stats.py'))
