@@ -26,6 +26,29 @@ export function classifyIntentionalVisualHiding(entry) {
     return 'masthead-logo-text-fallback';
   }
 
+  // Floating Telegram button: the label is a 1px clipped visually-hidden span
+  // (accessible name of an icon control). Source: v1-recommendations.css.
+  if (selector.includes('a.dp-telegram-fab') && selector.includes('.dp-telegram-fab__label')) {
+    return 'telegram-fab-hidden-label';
+  }
+
+  // Catalogue card teasers truncate by design (equal-height cards approved by
+  // David, #2779, 23/12): title/description line-clamp, author/publisher
+  // ellipsis, one row of compact tags. The full text lives on the linked
+  // fiche and stays in the DOM. Only these teaser elements, nothing else in
+  // the card; counted apart so the debt stays visible.
+  const lastStep = selector.split(' > ').pop() || '';
+  if (selector.includes('li.catalogue-card')
+    && /^(p\.catalogue-card__description|p\.catalogue-author|a\.catalogue-publisher|span\.catalogue-publisher)(?:[:.]|$)/.test(lastStep)) {
+    return 'catalogue-card-designed-truncation';
+  }
+  if (selector.includes('li.catalogue-card') && /\bh3 > a(?:[:.]|$)/.test(selector) && lastStep.startsWith('a')) {
+    return 'catalogue-card-designed-truncation';
+  }
+  if (selector.includes('ul.catalogue-tags.catalogue-tags--compact') && /^a(?:[:.]|$)/.test(lastStep)) {
+    return 'catalogue-card-designed-truncation';
+  }
+
   return null;
 }
 

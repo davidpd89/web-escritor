@@ -213,6 +213,25 @@ async function measureOverflow(page) {
       return false;
     }
 
+    // Un antepasado con overflow-x hidden/clip recorta a sus hijos: lo que sobresale de él no ensancha la página
+    // (p. ej. la línea de autores con text-overflow:ellipsis de las tarjetas, #2779). Se mide solo la parte visible;
+    // si el antepasado mismo se sale del viewport, ya se cuenta él. Run 51507069879: 243 falsos positivos así.
+    function clippedHorizontalBounds(node, rect) {
+      let left = rect.left;
+      let right = rect.right;
+      let parent = node.parentElement;
+      while (parent && parent !== document.body) {
+        const style = window.getComputedStyle(parent);
+        if (style.overflowX === 'hidden' || style.overflowX === 'clip') {
+          const clip = parent.getBoundingClientRect();
+          left = Math.max(left, clip.left);
+          right = Math.min(right, clip.right);
+        }
+        parent = parent.parentElement;
+      }
+      return { left, right };
+    }
+
     function selectorFor(el) {
       if (el.id) return `#${CSS.escape(el.id)}`;
       const parts = [];
@@ -245,9 +264,11 @@ async function measureOverflow(page) {
 
       const rect = el.getBoundingClientRect();
       if (rect.width <= 0 || rect.height <= 0) continue;
+      const visible = clippedHorizontalBounds(el, rect);
+      if (visible.right - visible.left <= 0) continue;
 
-      const rightOverflow = rect.right / zoom - vw;
-      const leftOverflow = -(rect.left / zoom);
+      const rightOverflow = visible.right / zoom - vw;
+      const leftOverflow = -(visible.left / zoom);
       const overflow = Math.max(0, rightOverflow, leftOverflow);
       if (overflow > maxOverflow) maxOverflow = overflow;
       if (overflow > 1) {
