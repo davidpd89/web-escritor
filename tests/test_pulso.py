@@ -424,19 +424,20 @@ class RelanzarDespliegue(unittest.TestCase):
 
     def relanzar(self, previo=None, actuar=True, t=T, **kw):
         self.avisos = []
-        return pulso.chequear_despliegue(self.C, t, previo or {}, actuar, self.gh(**kw),
-                                         lambda titulo, texto: self.avisos.append((titulo, texto)))
+        with unittest.mock.patch.object(pulso, 'ntfy', lambda titulo, texto, *a, **k: self.avisos.append((titulo, texto))):
+            return pulso.chequear_despliegue(self.C, t, previo or {}, actuar, self.gh(**kw))
 
     def despachos(self):
         return [a for a in self.llamadas if a[:2] == ('workflow', 'run')]
 
-    def test_cron_perdido_relanza_en_main_y_avisa(self):
+    def test_cron_perdido_relanza_en_main_sin_aviso(self):
         bien, texto, estado = self.relanzar()
         self.assertTrue(bien)
         self.assertEqual(self.despachos(), [('workflow', 'run', 'deploy-pages.yml', '-R', 'davidpd89/web-escritor',
                                              '--ref', 'main')])
-        self.assertEqual(len(self.avisos), 1)
-        self.assertIn('cron de despliegue perdido, relanzado', self.avisos[0][0])
+        # 24/12: relanzar ya es el arreglo; el aviso a la bandeja nunca pedía nada.
+        self.assertEqual(self.avisos, [])
+        self.assertIn('cron de despliegue perdido, relanzado', texto)
         self.assertIn('hace 90 min', texto)
         self.assertEqual(estado['relanzado'], T.isoformat())
 
