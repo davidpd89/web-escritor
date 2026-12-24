@@ -19,7 +19,8 @@ construir sin esperar a otro barrido.
 Libros sin tarjeta ni migas: se les da la ruta que tienen los libros ya casados con sus mismas categorías antiguas,
 solo si es clara (≥ 60 % de al menos 8 libros), y quedan en `heredadas` (clasificación de antes, no de Amazon). A los
 que siguen sin ruta, `aplicar_equivalencias` les da al construir la de su género de antes (config/generos-a-amazon.json):
-el 24/12 eran 4.344 libros, invisibles en los filtros.
+el 24/12 eran 4.344 libros, invisibles en los filtros. Y `aplicar_infantil` suma la ruta de Infantil y juvenil a los
+libros de grupo antiguo infantil o juvenil que Amazon pone solo en categorías de adultos (268 el 24/12).
 
 Uso: python scripts/amazon_rutas_catalogo.py [--barrido DIR] [--salida data/reading-amazon-rutas.json]
 """
@@ -261,6 +262,45 @@ def aplicar_equivalencias(datos, generos_por_libro, tabla=None):
         return datos
     por_libro = {bid: [datos['rutas'][i] for i in idx] for bid, idx in datos['libros'].items()}
     return _rehacer(datos, {**por_libro, **nuevas}, set(datos.get('heredadas') or ()) | set(nuevas))
+
+
+# Libros para niños que Amazon pone solo en categorías de adultos (24/12, decisión delegada por David: colección
+# Triceratops en Hogar > Mascotas, «Enganchados al fútbol» en Deportes): además de su ruta de Amazon, que se conserva,
+# reciben la del departamento infantil o juvenil de su grupo antiguo. Por regla, nunca por lista de ISBN.
+TIPO_INFANTIL = 'infantil-y-juvenil'
+RUTA_INFANTIL = {'infantil': f'infantil|||{TIPO_INFANTIL}', 'juvenil': f'juvenil|||{TIPO_INFANTIL}'}
+NOMBRE_INFANTIL = {'infantil': 'Infantil', 'juvenil': 'Juvenil'}
+
+
+def publico_infantil(grupo, edad=''):
+    """'infantil' o 'juvenil' si nuestros datos dicen que el libro es para ese público; None si no.
+    El indicio es el grupo antiguo (Infantil o Juvenil, de las categorías de la editorial). La edad recomendada o la
+    colección solas no bastan: el 24/12 eran 39 libros de otros grupos y casi todos de adultos («A partir de 16/18
+    años», guías sobre adolescentes). Una edad de adultos lo descarta aunque el grupo sea infantil."""
+    if grupo not in RUTA_INFANTIL:
+        return None
+    edad = (edad or '').strip().casefold()
+    if edad.startswith('adult') or ((m := re.match(r'a partir de (\d+)', edad)) and int(m.group(1)) >= 18):
+        return None
+    return grupo
+
+
+def aplicar_infantil(datos, publico_por_libro):
+    """Suma la ruta infantil o juvenil (RUTA_INFANTIL) a los libros de `publico_por_libro` ({id: 'infantil'|'juvenil'})
+    que no tienen ninguna ruta de Infantil y juvenil; conservan las suyas y no pasan a `heredadas`. Los que ya tienen
+    una ruta infantil, aunque sea de otro departamento, no cambian. Va después de `aplicar_equivalencias`."""
+    rutas = datos['rutas']
+    es_infantil = lambda i: 0 <= i < len(rutas) and rutas[i].split('|')[3:4] == [TIPO_INFANTIL]
+    nuevos = {bid: RUTA_INFANTIL[p] for bid, p in publico_por_libro.items()
+              if p in RUTA_INFANTIL and not any(es_infantil(i) for i in datos['libros'].get(bid, ()))}
+    if not nuevos:
+        return datos
+    por_libro = {bid: [rutas[i] for i in idx if 0 <= i < len(rutas)] for bid, idx in datos['libros'].items()}
+    for bid, ruta in nuevos.items():
+        por_libro[bid] = [*por_libro.get(bid, []), ruta]
+    tipos = {**NOMBRE_INFANTIL, **datos['nombres'].get('tipo', {})}
+    return _rehacer({**datos, 'nombres': {**datos['nombres'], 'tipo': tipos}}, por_libro, set(datos.get('heredadas') or ()),
+                    infantiles=len(nuevos))
 
 
 def libros_catalogo(root):
