@@ -230,11 +230,25 @@ try {
         const camino = await page.locator('.catalogue-cascade__chip span:first-child').allTextContents();
         assert.deepEqual(camino, [grupoElegido, nombre], 'El camino de Poesía/Teatro empieza por su grupo');
         assert(await page.locator('.catalogue-cascade__kid').count() > 0, 'Debajo de Poesía/Teatro salen sus géneros');
-        await page.locator('.catalogue-cascade__chip').first().click();
-        await page.waitForFunction(() => !document.querySelector('.catalogue-cascade__chip'));
-        await grande.click();
+        // Quitar Poesía/Teatro vuelve a su grupo, no a todo el catálogo (David, 22/12; QA en producción 24/12).
+        await page.locator('.catalogue-cascade__chip').last().click();
         await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
+        assert.deepEqual(await page.locator('.catalogue-cascade__chip span:first-child').allTextContents(), [grupoElegido], 'Quitar Poesía/Teatro vuelve a su grupo');
       }
+      // Atrás y Adelante recorren los pasos de la cascada sin salir de la página (antes era replaceState: Atrás salía).
+      const pasoGrupo = page.url();
+      await page.locator('.catalogue-cascade__kid:not([data-route-sibling])').first().click();
+      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 2);
+      const pasoHijo = page.url();
+      assert.notEqual(pasoHijo, pasoGrupo, 'La URL refleja el hijo elegido');
+      await page.goBack();
+      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
+      assert.equal(page.url(), pasoGrupo, 'Atrás vuelve al grupo');
+      await page.goForward();
+      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 2);
+      assert.equal(page.url(), pasoHijo, 'Adelante vuelve al hijo');
+      await page.locator('.catalogue-cascade__chip').last().click();
+      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
       await page.locator('.catalogue-cascade__kid').first().click();
       await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 2);
       assert.equal(await page.locator('[data-catalogue-active] .catalogue-chip').count(), 0, 'El camino no se repite en la barra de filtros activos');

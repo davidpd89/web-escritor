@@ -766,7 +766,12 @@ const readingOffers = (() => {
     clearFrom(k); box.checked = true; cascadeOpen = false; cascadeFocus = 'children';
     box.dispatchEvent(new Event('change', {bubbles: true}));
   };
-  const dropRoute = k => { clearFrom(k); cascadeOpen = false; cascadeFocus = 'chips'; currentPage = 1; apply(); };
+  const dropRoute = k => { clearFrom(k); cascadeOpen = false; cascadeFocus = 'chips'; currentPage = 1; pushNext = true; apply(); pushNext = false; };
+  // Quitar Poesía o Teatro (hermanos dentro de Novela) vuelve a Novela, no a todo el catálogo (David, 22/12).
+  const dropToGroup = main => {
+    const box = routeBoxes('grande').find(b => b.value === main); if (!box) { dropRoute('grande'); return; }
+    clearFrom('grande'); box.checked = true; cascadeOpen = false; cascadeFocus = 'chips'; currentPage = 1; pushNext = true; apply(); pushNext = false;
+  };
   function renderCascade() {
     if (!grandRow || !routeData) return;
     if (!cascade) {
@@ -783,17 +788,17 @@ const readingOffers = (() => {
     cascade.replaceChildren(); cascade.hidden = !chosen.length;
     if (!chosen.length) { if (hadFocus || cascadeFocus) grandRow.querySelector('input:not(:disabled)')?.focus({preventScroll: true}); cascadeFocus = ''; return; }
     const path = document.createElement('ul'); path.className = 'catalogue-cascade__path'; path.setAttribute('aria-label', 'Categoría elegida');
-    const addChip = (text, k, last) => {
+    const addChip = (text, k, last, drop = () => dropRoute(k)) => {
       const li = document.createElement('li'), chip = document.createElement('button'), label = document.createElement('span'), x = document.createElement('span');
       chip.type = 'button'; chip.className = 'catalogue-chip catalogue-cascade__chip'; chip.setAttribute('aria-label', 'Quitar ' + text + (last ? '' : ' y lo que cuelga de ahí'));
       label.textContent = text; x.className = 'catalogue-chip__x'; x.setAttribute('aria-hidden', 'true'); x.textContent = '×';
-      chip.append(label, x); chip.addEventListener('click', () => dropRoute(k));
+      chip.append(label, x); chip.addEventListener('click', drop);
       li.append(chip); path.append(li);
     };
     // Poesía o Teatro elegidos desde Novela: el camino empieza por el grupo (Novela › Poesía › …).
     const group = grandes.length === 1 ? routeGroups.get(grandes[0].value) : null;
     if (group && group.main !== grandes[0].value && group.name) addChip(group.name, 'grande', false);
-    for (const {k, b} of chosen) addChip(routeName(b), k, k === 'sub');
+    for (const {k, b} of chosen) addChip(routeName(b), k, k === 'sub', k === 'grande' && group && group.name && group.main !== b.value ? () => dropToGroup(group.main) : undefined);
     cascade.append(path);
     // Hijos en orden alfabético (maqueta 4: «géneros alfabéticos en todos los niveles»), salvo los de orden fijo (edades).
     const kidsOf = k => routeBoxes(k).map(b => ({k, b, n: Number(b.closest('label')?.dataset.count) || 0})).filter(o => o.n > 0 && !o.b.checked);
@@ -1617,7 +1622,7 @@ const readingOffers = (() => {
       if (b.dataset.facet === 'formato') { const legacy = fields.find(f=>f.dataset.filter === 'precio_formato'); if (legacy) legacy.value = ''; fitMode(); }
       // Marcar solo Kindle en el panel es lo mismo que pulsar «Kindle» arriba: entra en la vista (con su URL y su historial).
       const before = lastPath;
-      currentPage = 1; pushNext = ['formato', 'genero'].includes(b.dataset.facet) && formatRoutes[''] && routeOf(values()) !== before; apply(); pushNext = false;
+      currentPage = 1; pushNext = ROUTE_KEYS.includes(b.dataset.facet) || (['formato', 'genero'].includes(b.dataset.facet) && formatRoutes[''] && routeOf(values()) !== before); apply(); pushNext = false;
 
       if (b.dataset.facet === 'grupo' && b.checked) for (const group of form.querySelectorAll('[data-facet-group]')) if (group.dataset.facetGroup !== 'grupo') group.open = group.dataset.facetGroup === 'genero' || group.querySelector('input:checked') !== null;
       // Al marcar una opción se despliega el siguiente bloque de filtros.
@@ -1631,9 +1636,10 @@ const readingOffers = (() => {
     form.addEventListener('submit', event => { event.preventDefault(); currentPage = 1; apply(); });
     // «Restablecer» dentro de una vista la conserva (como «Borrar todo»): el reset nativo vuelve a la casilla de la página estática.
     form.addEventListener('reset', () => { setTimeout(() => { currentPage = 1; pushNext = Boolean(formatRoutes['']) && location.pathname !== routeFor(''); apply(); pushNext = false; }, 0); });
-    window.addEventListener('hashchange', restore);
+    window.addEventListener('hashchange', () => { if (location.hash !== restoredHash) restore(); });
     // Atrás/adelante entre /recomendaciones/ y /recomendaciones/kindle/ con el mismo hash no lanza hashchange.
-    window.addEventListener('popstate', () => { if (location.pathname !== lastPath) restore(); });
+    // Los pasos de la cascada (pushState con otro hash) tampoco lo lanzan en todos los motores: se compara también el hash.
+    window.addEventListener('popstate', () => { if (location.pathname !== lastPath || location.hash !== restoredHash) restore(); });
 
     root.addEventListener('click', event => {
       const a = event.target.closest?.('[data-format-view]');
