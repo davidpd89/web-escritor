@@ -1,6 +1,6 @@
 ---
 estado: "[ ]"
-prioridad: "media"
+prioridad: "normal"
 tarea: "Mirar a fin de enero de 2027 si las páginas de categoría (/recomendaciones/categorias/) traen visitas; si no, retirarlas como las de género"
 pr: ""
 ---
