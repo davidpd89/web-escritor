@@ -4,34 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que siguen a Javier Cercas y aceptan una novela de 456 páginas. La edición de Penguin Bolsillo lo sitúa también junto a la historia, según su presentación editorial. Quien prefiera novelas cortas o busque solo entretenimiento ligero deberá contar con esa extensión.",
+      "texto": "El impostor (Best Seller | Ficción), de Javier Cercas, ofrece una lectura de ficción para adultos vinculada con la historia y la narrativa contemporánea. Sus 456 páginas permiten identificar una novela de extensión considerable dentro de la producción del autor. El interés principal para el lector está en esa combinación de ficción e historia, sin una ambientación militar señalada para esta obra.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Puede elegirse en tapa blanda o en Kindle. La tapa blanda corresponde a Libro de bolsillo · Penguin Bolsillo, útil para llevar las 456 páginas en papel sin el volumen de una tapa dura. El Kindle conviene si se lee en el móvil o se viaja con varios libros de Javier Cercas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "autores"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Soldados de Salamina (Best Seller | Ficción), también de Javier Cercas. La diferencia inmediata es el título y la edición de El impostor (Best Seller | Ficción), con 456 páginas en tapa blanda y Kindle.",
+      "texto": "Soldados de Salamina (Best Seller | Ficción) es una referencia cercana a El impostor (Best Seller | Ficción) por su autor, Javier Cercas, y su relación editorial con la historia. Sin embargo, Soldados de Salamina (Best Seller | Ficción) pertenece específicamente a la novela histórica militar, mientras que El impostor (Best Seller | Ficción) se presenta como novela sin esa delimitación temática.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "genero_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466388627"
@@ -40,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "712e0f1e27722340",
-  "origen": "meta-web"
+  "fuente_hash": "fc6a0728133ca204",
+  "origen": "copilot-web"
 }

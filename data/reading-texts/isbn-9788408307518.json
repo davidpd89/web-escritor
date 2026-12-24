@@ -4,37 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan misterio en una novela de 344 páginas de Roberto Santiago. No encaja con niños que aún leen cuentos breves ni con quien evita el suspense juvenil.",
+      "texto": "Juvenil (desde 12 años) en ficción literaria, misterio y thriller y temas sociales y familiares según las rutas de Amazon. Encaja con quien busca una novela de Roberto Santiago alejada del tono deportivo de sus series infantiles.",
       "evidencias": [
+        "genero_amazon",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se maneja bien una novela juvenil de 344 páginas para llevar al colegio o de viaje. En Kindle se lee en el móvil o en lector electrónico sin cargar el volumen.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Escuadrón K 1. Sin límites (Superhéroes Roberto Santiago), aunque aquel título anuncia un grupo y este se presenta como El Círculo. Frente a Los Gamers Piratas 1. Destino: Mítica Infinite (Superhéroes Roberto Santiago), aquí no hay referencia a videojuegos en el título.",
+      "texto": "Los Gamers Piratas 5. El juego de los mil mundos (Superhéroes Roberto Santiago) comparte autor y editorial de Destino Infantil & Juvenil, pero se apoya en la aventura de videojuegos frente al planteamiento de El Círculo. Los Once 1. El delantero que volaba al atardecer. Edición limitada a precio espe (Superhéroes Roberto Santiago) prioriza el deporte y los superhéroes escolares.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "editorial",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788408275541",
-        "isbn-9788408260226"
+        "isbn-9788408297420",
+        "isbn-9788408305934"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "681445542bda4c81",
-  "origen": "meta-web"
+  "fuente_hash": "c16c96d2c2556191",
+  "origen": "gemini-web"
 }

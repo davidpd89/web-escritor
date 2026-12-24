@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía épica y tradición clásica que buscan ILÍADA Liberada (edición portátil) de Homero en castellano. Resulta menos indicada para quien prefiere prosa breve o rechaza las obras de largo aliento, con 464 páginas.",
+      "texto": "Clásicos Liberados publica la Ilíada de Homero en 464 páginas, como edición portátil en tapa blanda. La editorial la sitúa entre clásicos, historia y narrativa contemporánea, con publicación el 2026-09-16. Frente a ODISEA Liberada (edición portátil), este tomo trae la Ilíada.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, esta edición de 464 páginas de Clásicos Liberados facilita el manejo cotidiano y el traslado. En Kindle, el texto completo cabe en el móvil o lector electrónico sin sumar peso en la mochila.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "edicion",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y base épica con La Ilíada, de Homero, aunque esta entrega se presenta como edición portátil frente a la referencia general. También dialoga con La Odisea (edición coleccionista) (Inolvidables), de Homero, si bien allí cambia el foco del poema y el planteamiento de edición.",
+      "texto": "ODISEA Liberada (edición portátil) comparte el formato portátil y cambia la Ilíada por la Odisea de Homero. Ilíada (edición especial conmemorativa) (Ediciones Conmemorativas) ofrece el mismo título en edición conmemorativa.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387521455",
+        "isbn-9788410323995",
+        "isbn-9788491058137",
         "isbn-9788427255982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52202a31d032c4d4",
-  "origen": "gemini-web"
+  "fuente_hash": "8e4aa9252df515d1",
+  "origen": "meta-web"
 }

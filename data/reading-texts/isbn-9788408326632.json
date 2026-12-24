@@ -4,57 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hasta que nos quedemos sin estrellas (edición especial), de Inma Rubiales, plantea un romance juvenil atravesado por la exposición en redes sociales y una relación fingida. Liam ha perdido el interés por su actividad digital y mantiene una relación falsa con Michelle, dos elementos que sitúan el conflicto sentimental en un entorno contemporáneo.",
+      "texto": "Liam, metido en una relación falsa con Michelle tras perder su pasión por las redes sociales, centra esta novela romántica juvenil de Inma Rubiales. Sus 600 páginas piden una lectura larga de romance contemporáneo, no una historia breve.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada de Hasta que nos quedemos sin estrellas (edición especial) es a partir de 16 años. El contenido conocido gira alrededor de Liam, su relación falsa con Michelle y el desgaste de su interés por las redes sociales, dentro de una novela clasificada como romance juvenil.",
+      "texto": "A partir de 16 años marca la edad recomendada para seguir a Liam y su relación falsa con Michelle. Ese umbral lo sitúa por encima del tramo juvenil desde 12 años en el que Amazon lo clasifica como Romántica.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "sinopsis_editorial",
-        "categorias"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Redes sociales y una relación falsa con Michelle son el punto de partida de Liam en esta ficción romántica juvenil. El conflicto nace de esa exposición pública y del vínculo fingido, no de una aventura externa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Las ilustraciones de Vero Navarro distinguen Hasta que nos quedemos sin estrellas (edición especial) de una presentación convencional del texto. Editorial Planeta publica esta versión en tapa dura con sobrecubierta, 600 páginas y fecha editorial del 28 de octubre de 2026.",
+      "texto": "Vero Navarro firma las ilustraciones de Hasta que nos quedemos sin estrellas (edición especial), publicada por Editorial Planeta. Se presenta en tapa dura con sobrecubierta y 600 páginas, frente a la lectura en Kindle.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
         "editorial",
         "edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El arte de ser nosotros (edición especial) es otra referencia romántica de Inma Rubiales dentro del catálogo. Hasta que nos quedemos sin estrellas (edición especial) se distingue por el conflicto de Liam con las redes sociales y su relación fingida con Michelle, además de incorporar ilustraciones de Vero Navarro en esta versión.",
+      "texto": "El arte de ser nosotros (edición especial), también de Inma Rubiales, comparte autora y formato especial en tapa dura. Aquí el arranque documentado es Liam con Michelle y las redes sociales, un conflicto concreto que lo distingue dentro de su romántica juvenil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "genero_amazon"
       ],
       "enlaces": [
         "isbn-9788408311140"
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: afirmaciones sin respaldo: premi",
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: encaje_documentado, que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "238bf92e1206b3e1",
-  "origen": "copilot-web"
+  "fuente_hash": "71fbe4df7ffa4a81",
+  "origen": "meta-web"
 }

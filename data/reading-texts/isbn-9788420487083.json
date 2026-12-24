@@ -4,29 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cançó de gel i foc ordena la lectura: el título lo identifica como el n.º 2 de esa serie. George R. R. Martin firma Xoc de Reis (Cançó de gel i foc 2) (Sin límites), en la colección Sin límites.",
+      "texto": "Xoc de Reis (Cançó de gel i foc 2) (Sin límites), de George R. R. Martin, tiene 888 páginas en Alfaguara. Fantasía y misterio aparecen entre las materias que le asigna la editorial.",
       "evidencias": [
         "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "888 páginas alcanza Xoc de Reis (Cançó de gel i foc 2) (Sin límites) en tapa blanda. Alfaguara no suma Kindle ni audiolibro a los formatos disponibles.",
-      "evidencias": [
+        "autores",
         "numero_paginas",
-        "titulo",
         "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Joc de Trons (Cançó de gel i foc 1) (Sin límites) comparte autor, George R. R. Martin, serie y colección Sin límites. La diferencia numérica es clara en los títulos: aquel es el 1 y este es el 2 de Cançó de gel i foc.",
+      "texto": "Joc de Trons (Cançó de gel i foc 1) (Sin límites) comparte autor y colección Sin límites con este volumen. Xoc de Reis (Cançó de gel i foc 2) (Sin límites) suma 888 páginas en Alfaguara.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788420487076"
@@ -35,6 +29,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "efbe58e012810da3",
+  "fuente_hash": "d837be6527f39349",
   "origen": "meta-web"
 }

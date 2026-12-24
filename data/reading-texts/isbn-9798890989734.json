@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles y juveniles que prefieren las historias narradas mediante recursos de novela gráfica. Su planteamiento visual y narrativo lo diferencia de una novela histórica convencional o de un libro de aventuras escrito únicamente en prosa.",
+      "texto": "Bud, de diez años, huye en Flint, Míchigan, en 1936 buscando a Herman E. Calloway a partir de unos folletos. Quien lee de 9 a 12 años sigue esa búsqueda con su maleta y sus reglas para mentir mejor.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 352 páginas en un volumen físico, con espacio para seguir la narración gráfica y sus ilustraciones. Es el formato disponible de esta edición en castellano publicada por Vintage Espanol.",
+      "modulo": "esta_edicion",
+      "texto": "Christopher Paul Curtis aparece adaptado e ilustrado por Micheline Hess en novela gráfica a todo color. Vintage Espanol publica esta versión en castellano el 13 de abril de 2027.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "352 páginas en tapa blanda sitúan el volumen por encima de un cómic breve para 9 a 12 años. Las viñetas sostienen la huida de Bud y el hambre y el miedo que encuentra en el camino.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma"
+        "edad_recomendada",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Magnífica Miss Malone / The Mighty Miss Malone comparte autoría con Me llamo Bud, no Buddy (Novela gráfica) / Bud, Not Buddy (Graphic Novel), Christopher Paul Curtis. Los niños de la Resistencia 10. La guerra no ha acabado también se dirige al público juvenil y utiliza el cómic para contar acontecimientos históricos, aunque pertenece a otra serie y tiene una autoría diferente.",
+      "texto": "La Magnífica Miss Malone / The Mighty Miss Malone comparte autor, Christopher Paul Curtis, y ficción literaria infantil. Frente a ese título, este convierte la historia de Bud en novela gráfica histórica y biográfica con ilustración de Micheline Hess.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9798890987693",
-        "isbn-9791388439254"
+        "isbn-9798890987693"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f5d523bf538842a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "712b58924518a3e3",
+  "origen": "meta-web"
 }

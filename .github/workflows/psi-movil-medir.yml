@@ -59,7 +59,7 @@ jobs:
               echo "PSI rechazo la clave o no respondio ($(grep -o 'PSI no disponible ([0-9]*)' avisos.txt | head -1)):"
               echo 'las paginas marcadas «LH ... local» se midieron con Lighthouse en el runner de Actions.'
             fi
-            grep -v 'PSI no disponible' avisos.txt | tail -20 | sed 's/^/    /'
+            { grep -v 'PSI no disponible' avisos.txt || true; } | tail -20 | sed 's/^/    /'
           } | tee -a "$GITHUB_STEP_SUMMARY"
           grep '^| [a-z]' tabla.md | grep -qv FALLO
       - name: Informes Lighthouse

@@ -77,6 +77,8 @@ try {
     assert.notEqual(await count.innerText(), total, 'el filtro no cambia el recuento');
     assert.match(page.url(), new RegExp(`#${TYPE}=`), 'el filtro no llega a la URL compartible');
     await page.keyboard.press('Escape');
+    // El navegador avisa del cierre («close») en una tarea posterior a la tecla: leerlo al instante era una carrera.
+    await page.waitForFunction(() => document.querySelector('[data-catalogue-refine-toggle]').getAttribute('aria-expanded') === 'false', null, { timeout: 5000 }).catch(() => {});
     assert.equal(await toggle.getAttribute('aria-expanded'), 'false', 'Escape no cierra Filtros');
     assert.equal(await page.locator('[data-catalogue-refine]').isVisible(), false);
     assert.equal(await toggle.evaluate(e => e === document.activeElement), true, 'Escape no devuelve el foco a Filtros');

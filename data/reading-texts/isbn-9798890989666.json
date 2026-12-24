@@ -4,36 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles que disfrutan de las aventuras fantásticas narradas mediante viñetas. La temática de las momias y el formato de novela gráfica encajan con quienes prefieren combinar texto e imágenes, frente a quienes buscan una lectura informativa sobre historia.",
+      "texto": "Una reina fallecida en una pirámide del antiguo Egipto pide ayuda a Jack y Annie para resolver un acertijo centenario y salir del laberinto. De 6 a 9 años se sigue esa búsqueda en novela gráfica de Mary Pope Osborne, con magia, misterio y viajes en el tiempo.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 176 páginas y permite seguir la novela gráfica en papel. Es una opción para leer en casa o transportar el volumen, especialmente cuando se prefiere pasar páginas físicas en lugar de utilizar una pantalla.",
+      "modulo": "esta_edicion",
+      "texto": "Magic Tree House (Novela gráfica) numera este tomo como 1 de 1, y Kelly y Nichole Matthews aportan las nuevas ilustraciones. Vintage Espanol lo publica en castellano el 2027-02-23, en tapa blanda, como primera versión gráfica de la aventura de Mary Pope Osborne.",
       "evidencias": [
-        "formatos_disponibles",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 176 páginas en tapa blanda, el formato gráfico acompaña la edad de 6 a 9 años, frente a la ruta de 6 a 8 años en cómic infantil. La momia, la pirámide y el laberinto se presentan en viñetas para esa franja.",
+      "evidencias": [
         "numero_paginas",
-        "titulo"
+        "formato_edicion",
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dinosaurios Al Atardecer (Novela Gráfica) / Dinosaurs Before Dark (Graphic Novel) (Magic Tree House Novela Gráfica), de Mary Pope Osborne, pertenece a la misma línea de novelas gráficas. Ambos títulos comparten autoría y formato, pero uno gira alrededor de los dinosaurios y Una Momia Al Amanecer (Novela Gráfica) / Mummies in the Morning Graphic Novel (Magic Tree House Novela Gráfica) sitúa las momias en el centro de su propuesta.",
+      "texto": "Piratas Después del Mediodía (Novela Gráfica) / Pirates Past Noon Graphic Novel cambia Egipto por piratas y un tesoro. Ambos comparten Jack y Annie, Mary Pope Osborne y novela gráfica, pero el conflicto aquí es el acertijo de la reina.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ],
       "enlaces": [
-        "isbn-9798890989642"
+        "isbn-9798890989697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de8d01acdea729e4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "80e1ca5fbc975090",
+  "origen": "meta-web"
 }

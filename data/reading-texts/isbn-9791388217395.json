@@ -4,51 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primeros lectores y familias buscan en El libro de los abrazos una propuesta breve de 30 páginas firmada por Eunyoung Seo. La edición de cartón facilita la lectura compartida en edades tempranas. Su vínculo con el afecto cotidiano lo sitúa dentro de la oferta infantil con matiz de autoayuda.",
+      "texto": "De 0 a 3 años es el tramo de El libro de los abrazos, de Eunyoung Seo, en libro de cartón. Amazon lo sitúa en Desarrollo y cuestiones personales y sociales para 0 a 2 años.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
-        "numero_paginas",
         "autores",
         "edicion",
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro de los abrazos se emplea como lectura breve en voz alta, apoyada en sus 30 páginas de cartón. La ficha de Editorial Eccomi describe la edición como libro de cartón, pensada para pasar hojas con facilidad en casa. Su cruce de infantil y autoayuda encaja con conversaciones sencillas sobre el afecto.",
+      "texto": "30 páginas de cartón permiten pasar El libro de los abrazos con bebés de 0 a 3 años en lecturas compartidas breves. Su tema de abrazos y su clasificación en desarrollo personal y social orientan ese uso acompañado.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "editorial",
         "edicion",
+        "edad_recomendada",
+        "titulo",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura aparece como único formato disponible para este ejemplar de 30 páginas de Editorial Eccomi. En la descripción de edición figura como libro de cartón, sin opciones en rústica, Kindle o audiolibro. El soporte rígido reduce el desgaste durante el uso infantil repetido.",
+      "modulo": "edad_y_formato",
+      "texto": "Editorial Eccomi lo edita en libro de cartón con 30 páginas para 0 a 3 años. Esa extensión corta encaja con la franja de 0 a 2 años que indica Amazon.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "edicion",
+        "numero_paginas",
+        "edad_recomendada",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los abrazos de la abuela (¡Me encantan los abrazos!) comparte el motivo del gesto afectivo, pero acota el vínculo a una figura familiar concreta. Corazón Crece, El. Enzo Tiene Una Hermanita: 5 | CUENTO interactivo con SOLAPAS para gestionar los celos de manera respetuosa cuando llega un nuevo hermanito. introduce mecánicas de solapas y un conflicto de celos ausente aquí.",
+      "texto": "Los abrazos de la abuela (¡Me encantan los abrazos!), de Anna MILBOURNE, comparte el tema de los abrazos en su título. El libro de los abrazos es de Eunyoung Seo, en cartón y para 0 a 3 años, sin centrarse en la abuela.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "edicion",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9781836068334",
-        "isbn-9788410252585"
+        "isbn-9781836068334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7317f541ddb8a802",
-  "origen": "gemini-web"
+  "fuente_hash": "de6f337dfbfd35fe",
+  "origen": "meta-web"
 }

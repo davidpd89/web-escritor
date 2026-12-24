@@ -4,29 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cocai Design reúne flores y otras maravillas botánicas en un volumen infantil de la serie Naturpedia. Son 80 páginas dedicadas a ese mundo vegetal, según anuncia Flores: y otras maravillas botánicas (Naturpedia). La divulgación científica aparece junto al público infantil en su clasificación.",
+      "texto": "Desde los 7 años, quien se fija en plantas de montaña o de estanque encuentra ejemplos como el edelweiss y los nenúfares. Cocai Design firma esta guía ilustrada pensada para jóvenes naturalistas.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "80 páginas en tapa dura forman Flores: y otras maravillas botánicas (Naturpedia), de Cocai Design. Editorial Eccomi fecha esta edición en castellano el 2027-05-03. No figuran tapa blanda ni Kindle entre los formatos disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "Naturpedia arranca con este primer título de Editorial Eccomi, en tapa dura y 80 páginas. Incluye ilustraciones detalladas y textos breves sobre praderas, bosques, selvas y desiertos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "80 páginas ilustradas quedan para lectores desde 7 años, dentro del tramo de 6 a 8 años de Amazon. La guía enseña partes de una flor y cómo viaja el polen con viento, agua y murciélagos.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El magnífico libro de las hormigas, de Manuela Román, comparte divulgación ilustrada sobre naturaleza. Flores: y otras maravillas botánicas (Naturpedia) se centra en plantas con flores y en identificar sus partes y el polen.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410849297"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1172d4530cea176f",
+  "fuente_hash": "61016568a56dbe2f",
   "origen": "meta-web"
 }

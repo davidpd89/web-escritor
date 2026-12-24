@@ -4,35 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miss Malone protagoniza el título bilingüe La Magnífica Miss Malone / The Mighty Miss Malone, de Christopher Paul Curtis. Vintage Espanol la incluye en novela histórica e infantil, con 320 páginas. Esa extensión exige sostener una novela larga, no un cuento ilustrado breve.",
+      "texto": "320 páginas de Vintage Espanol forman La Magnífica Miss Malone / The Mighty Miss Malone, de Christopher Paul Curtis. La editorial lo incluye en historia, novela histórica e infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Vintage Espanol edita La Magnífica Miss Malone / The Mighty Miss Malone en tapa blanda, con 320 páginas. Christopher Paul Curtis consta como autor de la edición del 2026-10-20, en idioma es. No hay Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "titulo",
         "numero_paginas",
+        "editorial",
+        "titulo",
         "autores",
-        "fecha_publicacion",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Me llamo Bud, no Buddy (Novela gráfica) / Bud, Not Buddy (Graphic Novel) comparte autor, Christopher Paul Curtis, y título bilingüe. La diferencia formal está en el paréntesis: aquel se anuncia como novela gráfica y este como novela histórica.",
+      "texto": "Me llamo Bud, no Buddy (Novela gráfica) / Bud, Not Buddy (Graphic Novel), de Christopher Paul Curtis, comparte autor y es novela gráfica a todo color. La Magnífica Miss Malone / The Mighty Miss Malone consta como novela histórica infantil en 320 páginas.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9798890989734"
@@ -41,6 +29,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "210a9f67fb4c611d",
+  "fuente_hash": "0bb27e2e81a8d86b",
   "origen": "meta-web"
 }

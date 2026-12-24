@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores infantiles que prefieren las aventuras fantásticas en formato de novela gráfica, con una temática de caballeros. Quien busque un libro histórico de consulta o una narración exclusivamente en prosa encontrará aquí un planteamiento diferente.",
+      "texto": "Un castillo con pasadizo secreto y un banquete en el Gran Salón reciben mal a Jack y Annie tras viajar a la Edad Media. De 6 a 9 años, esa aventura de Mary Pope Osborne se lee en novela gráfica con magia, misterio y viajes en el tiempo.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Vintage Espanol se presenta en tapa blanda y tiene 176 páginas en castellano. Este formato permite conservar la novela gráfica en papel y consultar sus páginas sin depender de un dispositivo electrónico.",
+      "modulo": "esta_edicion",
+      "texto": "Magic Tree House (Graphic Novels) lo numera como 1 de 1, y Kelly y Nichole Matthews ilustran esta primera versión gráfica. Vintage Espanol lo publica en castellano el 2027-01-26, en tapa blanda y con 176 páginas.",
       "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial",
         "editorial",
-        "formatos_disponibles",
+        "fecha_publicacion",
+        "formato_edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Tapa blanda y 176 páginas definen el objeto para 6 a 9 años, aunque se clasifica de 6 a 8 años en cómic y novela gráfica. El banquete, el pasadizo secreto y la llegada al castillo se cuentan en viñetas.",
+      "evidencias": [
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dinosaurios Al Atardecer (Novela Gráfica) / Dinosaurs Before Dark (Graphic Novel) (Magic Tree House Novela Gráfica) comparte autora y formato, pero sustituye la temática de caballeros por los dinosaurios. Piratas Después del Mediodía (Novela Gráfica) / Pirates Past Noon Graphic Novel mantiene la aventura gráfica de Mary Pope Osborne y cambia el escenario temático hacia los piratas.",
+      "texto": "Una Momia Al Amanecer (Novela Gráfica) / Mummies in the Morning Graphic Novel (Magic Tree House Novela Gráfica) comparte a Jack y Annie y a Mary Pope Osborne. Aquí hay un castillo con pasadizo secreto y un banquete en el Gran Salón.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9798890989642",
-        "isbn-9798890989697"
+        "isbn-9798890989666"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f7910ae2fc39ba4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d0d18edf8d6b048f",
+  "origen": "meta-web"
 }

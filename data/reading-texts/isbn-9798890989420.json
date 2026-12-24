@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores infantiles interesados en la historia de la independencia de Estados Unidos. Su carácter de libro informativo lo distingue de las aventuras de ficción y lo aleja de quienes buscan principalmente una novela gráfica.",
+      "texto": "Jack y Annie investigan la vida colonial, la Ley del Timbre y a los Minutemen. De 7 a 10 años, este informativo acompaña al n.° 22 de Magic Tree House.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 128 páginas en castellano, publicadas por Vintage Espanol. Es una opción física manejable para consultar contenidos históricos y volver a determinados apartados durante la lectura.",
+      "modulo": "edad_y_formato",
+      "texto": "128 páginas de Exploradores con fotos, ilustraciones y datos curiosos se dirigen a 7 a 10 años en tapa blanda. Vintage Espanol lo publica el 2027-01-26 como complementario del n.° 22, clasificado de 6 a 8 años en Educación y consulta e Historia.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "formato_edicion",
         "editorial",
-        "categorias"
+        "fecha_publicacion",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Peregrinos / Pilgrims comparte la autoría de Mary Pope Osborne y la temática histórica, aunque aborda un asunto distinto. Dinosaurios / Dinosaurs: Libro Informativo Complementario de Magic Tree House #1 Dinosaurios Al Atardecer (Magic Tree House: Exploradores) pertenece también a la línea de libros informativos, pero cambia la historia estadounidense por los dinosaurios.",
+      "texto": "Peregrinos / Pilgrims comparte a Jack y Annie investigando hechos en un libro informativo de Mary Pope Osborne. Este se centra en la época colonial, la Ley del Timbre y el Boston Tea Party.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9798890989369",
-        "isbn-9798890989383"
+        "isbn-9798890989369"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00e846b9176227b0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9485257cfd42685e",
+  "origen": "meta-web"
 }

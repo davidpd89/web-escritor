@@ -118,7 +118,8 @@ try{
       assert.equal(title.color,'rgb(29, 79, 150)',`${name}: H1 pierde azul canónico`);
       assert.notEqual(firstRecord.backgroundImage,'none',`${name}: Ganador pierde tratamiento documental destacado`);
       assert.notEqual(firstRecord.boxShadow,'none',`${name}: Ganador pierde filete jerárquico`);
-      assert.ok(parseFloat(firstResult.fontSize)>parseFloat(secondResult.fontSize),`${name}: primer reconocimiento deja de tener jerarquía tipográfica sobre el segundo`);
+      // Un solo estilo de título (#2774, David 23/12): los dos resultados miden lo mismo. Al ganador lo distinguen el fondo y el filete.
+      assert.ok(parseFloat(firstResult.fontSize)>=parseFloat(secondResult.fontSize),`${name}: el primer reconocimiento queda más pequeño que el segundo`);
       assert.equal(sourceRail.borderTopWidth,'2px',`${name}: procedencia pierde rail de evidencia`);
       assert.notEqual(receptionHeading.color,recognitionHeading.color,`${name}: Recepción vuelve a tener el mismo peso cromático que Reconocimientos`);
 

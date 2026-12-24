@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos que quieren reunir la Ilíada y la Odisea de Homero en un mismo estuche. No encaja con quien busca una sola obra breve o una novela actual, porque aquí conviven dos poemas épicos con Aquiles y Ulises.",
+      "texto": "Aquiles y Ulises se leen aquí reunidos en una lata de Penguin Clásicos. Homero firma los dos poemas épicos incluidos, la Ilíada y la Odisea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Reúne en un estuche los dos poemas épicos de Homero, con lecturas muy distintas entre sí. Una se concentra en el tramo final de una guerra larga y en Aquiles; la otra sigue a Ulises cuando intenta regresar a Ítaca pese a dioses y monstruos.",
+      "texto": "Juntos, Ilíada y Odisea contrastan cincuenta y un días de un conflicto de diez años con el regreso de Ulises frente a dioses y monstruos. Aquiles ocupa el centro del primer poema y Ulises el del segundo. Ambos se atribuyen a Homero.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
@@ -21,21 +21,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Estuche Ilíada & Odisea. Edición limitada con cantos decorados en reunir ambas obras de Homero, aunque esta edición se presenta como Lata vintage Odisea (contiene: Odisea | Iliada): Ediciones icónicas. Frente a La Odisea (edición coleccionista) (Inolvidables), que se limita a la Odisea, aquí también está la Ilíada.",
+      "texto": "Odisea: Ediciones icónicas ofrece solo el regreso de Ulises, sin la Ilíada de Aquiles que incluye esta lata. Estuche Ilíada & Odisea. Edición limitada con cantos decorados también reúne ambos títulos, con otro estuche.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408322610",
-        "isbn-9788427255982",
-        "isbn-9788408322108"
+        "isbn-9788491058762",
+        "isbn-9788408322610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfa9e2acd400b0ae",
+  "fuente_hash": "5e754cbb87e9913c",
   "origen": "meta-web"
 }
