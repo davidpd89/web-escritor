@@ -273,6 +273,38 @@ class ValidationError(ValueError):
         self.posicion, self.relacion = posicion, relacion
 
 
+FALLOS_ENV = 'CATALOGO_FALLOS'  # fichero donde main() deja {id de libro: motivo} de lo que no se pudo pintar
+
+
+class FichasSinPintar(ValidationError):
+    """Libros que validan pero no se pueden pintar: {id: motivo}."""
+
+    def __init__(self, fallos):
+        libro, regla = next(iter(fallos.items()))
+        super().__init__('Fichas sin pintar: ' + '; '.join(f'{i}: {r}' for i, r in list(fallos.items())[:20]), libro=libro, regla=regla)
+        self.fallos = fallos
+
+
+def con_dueno(posicion):
+    """Un error al pintar un libro sale como ValidationError con su id, para que la carga aparte ese libro.
+
+    24/12: el primer libro en edición de bolsillo lanzó «KeyError: 'bolsillo'», sin decir de quién era, y la carga perdió
+    2 h y 932 altas. Los fallos de validate() ya tenían dueño; los de pintar, no."""
+    def decorar(pintar):
+        @functools.wraps(pintar)
+        def pinta(*args, **kwargs):
+            try:
+                return pintar(*args, **kwargs)
+            except ValidationError:
+                raise
+            except (LookupError, TypeError, ValueError, AttributeError) as exc:
+                libro = args[posicion]['id']
+                regla = f'no se puede pintar: {type(exc).__name__} {exc}'
+                raise ValidationError(f'{libro}: {regla}', libro=libro, regla=regla) from exc
+        return pinta
+    return decorar
+
+
 def fallo_general(carga):
     """Los fallos al validar un fichero común salen como generales (`ValidationError.general`)."""
     @functools.wraps(carga)
@@ -696,7 +728,7 @@ def published_books(data):
     return cached(data, 'published', lambda: [x for x in data['libros'] if portada_provisional.en_la_web(x)])
 
 
-HEADING_FORMATS = {'tapa-dura': 'tapa dura', 'tapa-blanda': 'tapa blanda', 'ebook': 'ebook', 'audiolibro': 'audiolibro'}
+HEADING_FORMATS = {'tapa-dura': 'tapa dura', 'tapa-blanda': 'tapa blanda', 'bolsillo': 'bolsillo', 'ebook': 'ebook', 'audiolibro': 'audiolibro'}
 
 
 def book_headings(data):
@@ -1144,7 +1176,7 @@ def work_schema(b, anchor=None):
 # ficha; sin dato, «—»; una fila sin dato en ninguna columna no se pinta. El ISBN no se ve: va solo en el JSON-LD.
 EDITION_COMPARE_SCROLL = 5  # desde aquí, desplazamiento lateral con la primera columna fija
 EDITION_FAQ_ID = '#preguntas-ediciones'
-BOOK_FORMATS_SCHEMA = {'tapa-dura': 'Hardcover', 'tapa-blanda': 'Paperback', 'ebook': 'EBook', 'audiolibro': 'AudiobookFormat'}
+BOOK_FORMATS_SCHEMA = {'tapa-dura': 'Hardcover', 'tapa-blanda': 'Paperback', 'bolsillo': 'Paperback', 'ebook': 'EBook', 'audiolibro': 'AudiobookFormat'}
 
 
 def work_editions(b):
@@ -1308,7 +1340,7 @@ def edition_example(e, anchor=None):
 
 
 # Formato de la caja de compra -> bookFormat de schema.org (el bolsillo es una tapa blanda; schema.org no lo distingue).
-PURCHASE_FORMAT_SCHEMA = {**BOOK_FORMATS_SCHEMA, 'bolsillo': 'Paperback'}
+PURCHASE_FORMAT_SCHEMA = BOOK_FORMATS_SCHEMA
 
 
 def offer_schema(o, b, anchor):
@@ -2944,7 +2976,7 @@ def render_llms_index(data, books, authors, publishers, parts=None):
 
 def llms_book_lines(data, books, index=None):
     """Una línea de menos de 700 caracteres por ficha, ordenadas por título."""
-    formats = {'tapa-dura': 'tapa dura', 'tapa-blanda': 'tapa blanda', 'ebook': 'ebook', 'audiolibro': 'audiolibro'}
+    formats = HEADING_FORMATS
     index = index if index is not None else category_index(data)
     lines = []
     for b in sorted(books, key=lambda b: (b['titulo'].casefold(), b['id'])):
@@ -3959,6 +3991,7 @@ def format_intro(f, current):
 CARD_EMPTY_BYLINE = '<p class="catalogue-byline"></p>'
 
 
+@con_dueno(0)
 def book_card(b, cats, anchor, lazy=True):
     """Tarjeta de libro del catálogo: la misma en el catálogo, sus géneros y vistas y en la ficha de cada sello.
 
@@ -4314,6 +4347,7 @@ def amazon_edition_rows(b):
     return rows
 
 
+@con_dueno(1)
 def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     canonical=SITE+url(b)
     title=book_title(b,title_siblings(data,b))
@@ -4360,7 +4394,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     authors=author_records()
     work_props=work_schema(b,anchor)
     saga=book_saga(b,authors)
-    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':a['pais']}} if a.get('pais') else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,'item':({'@id':canonical+'#book'} if i-1==saga_position(saga,b['titulo']) else {'@type':'Book','name':x})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
+    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':a['pais']}} if a.get('pais') else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,'item':({'@id':canonical+'#book'} if i-1==saga_position(saga,b['titulo']) else {'@type':'Book','name':x})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
     # La serie de Amazon con página propia (render_saga): el BookSeries de la ficha apunta a ella.
     if (series_page := saga_page_of(data, b)) and not saga and schema['@graph'][0].get('isPartOf', {}).get('name') == b['saga_amazon']['nombre']:
         schema['@graph'][0]['isPartOf']['url'] = SITE + saga_url(series_page)
@@ -7486,8 +7520,14 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     for number, page in enumerate(hubs[1:], start=2):
         outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = page
     fases.marca('hubs y portada')
+    fallos = {}
     for b in books:
-        outputs[url(b).lstrip('/') + 'index.html'] = render_book(data, b, template)
+        try:
+            outputs[url(b).lstrip('/') + 'index.html'] = render_book(data, b, template)
+        except ValidationError as exc:
+            fallos[exc.libro or b['id']] = exc.regla or str(exc)
+    if fallos:  # todos juntos: la carga los aparta de una vez, sin una vuelta por libro
+        raise FichasSinPintar(fallos)
     fases.marca(f'fichas de libro ({len(books)})')
     active_authors = [a for a in authors if any(a['nombre'] in b['autores'] for b in books)]
     anchor = data_anchor(books)
@@ -7632,6 +7672,9 @@ def main():
             return _construir_y_comparar(args, root)
     except (ValidationError, ValueError, KeyError, TypeError) as exc:
         print(f'ERROR: {exc}', file=sys.stderr)
+        fallos = getattr(exc, 'fallos', None) or ({exc.libro: exc.regla or str(exc)} if getattr(exc, 'libro', None) else {})
+        if fallos and os.environ.get(FALLOS_ENV):
+            Path(os.environ[FALLOS_ENV]).write_text(json.dumps(fallos, ensure_ascii=False), encoding='utf-8')
         return 1
 
 
