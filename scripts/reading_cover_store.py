@@ -509,11 +509,17 @@ def _unregister(root: Path, gone: set[str]) -> None:
     write_manifest(root, data)
 
 
+# Portadas perdidas que se apartan sin parar la carga (o el 1 % del almacén, si es más).
+LOST_MAX = 20
+
+
 def _back_to_repo(root: Path, directory: Path, git, remote: set[str], *, reset: bool = False) -> None:
     """Caso 9 de la ronda 2 GPT (25/11): el manifiesto decide la URL pública, así que un nombre dado de alta que no
     está en origin sería una portada 404 en la web. En vez de parar la carga, esa portada vuelve a este repo (sus
-    bytes siguen en la copia local del almacén) y sale del manifiesto. Solo si los bytes no están en ningún sitio
-    se para: eso es una pérdida real, no un fallo de subida."""
+    bytes siguen en la copia local del almacén) y sale del manifiesto. Si los bytes no están en ningún sitio, también
+    sale: el nombre queda sin portada, la validación aparta solo a su libro si lo tiene y el resto se publica (24/12:
+    2 portadas de un libro ya en cuarentena tiraron una carga de 1.078). Solo se para si faltan tantas que lo roto es
+    la copia del almacén, no las portadas: vaciar el manifiesto dejaría la web sin imágenes."""
     missing = sorted(active_names(root) - remote)  # las de otros almacenes viven en otro repo
     if not missing:
         return
@@ -523,17 +529,21 @@ def _back_to_repo(root: Path, directory: Path, git, remote: set[str], *, reset: 
     # bytes) o la misma imagen: se conserva y no se pisa. Si no, se trae la del almacén solo si es la certificada.
     from_store = [n for n in missing if not (folder / n).is_file()]
     lost = [n for n in from_store if not (directory / n).is_file() or digest((directory / n).read_bytes()) != expected.get(n)]
-    if lost:
+    if len(lost) > max(LOST_MAX, len(active_names(root)) // 100):
         raise RuntimeError(f'Almacén de portadas: {len(lost)} portadas del manifiesto no están en origin ni en la copia '
                            f'local (darían 404): {", ".join(lost[:10])}')
     folder.mkdir(parents=True, exist_ok=True)
     for name in from_store:
-        (folder / name).write_bytes((directory / name).read_bytes())
+        if name not in lost:
+            (folder / name).write_bytes((directory / name).read_bytes())
     _unregister(root, set(missing))
     if reset:
         # Un commit local que origin no acepta haría fallar igual cada subida siguiente de esta carga.
         git('reset', '--quiet', '--hard', 'origin/main', check=False)
-    print(f'Aviso almacén: {len(missing)} portadas no llegaron al almacén y se publican desde el repo: {", ".join(missing[:5])}')
+    if lost:
+        print(f'::warning::Almacén: {len(lost)} portadas perdidas salen del manifiesto y la carga sigue: {", ".join(lost[:10])}')
+    if kept := [n for n in missing if n not in lost]:
+        print(f'Aviso almacén: {len(kept)} portadas no llegaron al almacén y se publican desde el repo: {", ".join(kept[:5])}')
 
 
 if __name__ == '__main__':
