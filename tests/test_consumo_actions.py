@@ -2,6 +2,7 @@ import datetime as dt
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import consumo_actions as ca  # noqa: E402
@@ -10,6 +11,31 @@ import consumo_actions as ca  # noqa: E402
 def run(i, nombre, evento, creado, inicio, fin, conclusion='success', status='completed'):
     return {'id': i, 'name': nombre, 'event': evento, 'created_at': creado, 'run_started_at': inicio,
             'updated_at': fin, 'conclusion': conclusion, 'status': status}
+
+
+class ReservaDeCupo(unittest.TestCase):
+    def setUp(self):
+        self.addCleanup(ca._cupo_bajo.clear)
+        ca._cupo_bajo.clear()
+
+    def respuesta(self, quedan, codigo=0):
+        texto = f'HTTP/2.0 200 OK\r\nX-Ratelimit-Remaining: {quedan}\r\n\r\n' + '{"jobs": [{"name": "a"}], "total_count": 1}'
+        return mock.patch.object(ca.subprocess, 'run', return_value=mock.Mock(returncode=codigo, stdout=texto, stderr=''))
+
+    def test_stops_asking_when_only_the_reserve_is_left(self):
+        with self.respuesta(ca.RESERVA) as run_:
+            self.assertEqual([j['name'] for j in ca.jobs_de(1)], ['a'])
+            self.assertFalse(ca._cupo_bajo.is_set())
+        with self.respuesta(ca.RESERVA - 1):
+            self.assertEqual([j['name'] for j in ca.jobs_de(2)], ['a'])
+        with self.respuesta(ca.RESERVA) as run_:
+            self.assertIsNone(ca.jobs_de(3))
+            run_.assert_not_called()
+
+    def test_a_rejected_call_counts_as_missing_and_stops_the_rest(self):
+        with self.respuesta(0, codigo=1):
+            self.assertIsNone(ca.jobs_de(1))
+        self.assertTrue(ca._cupo_bajo.is_set())
 
 
 class Resumir(unittest.TestCase):
