@@ -31,6 +31,7 @@ DATA_CONTRACTS = (
     'test_reading_catalogue_navigation_ux', 'test_reading_collection_lastmod', 'test_reading_editorial_shouting',
     'test_reading_title_editorial.EditorialEnElTitulo.test_tras_reparar_ningun_libro_del_catalogo_conserva_su_editorial_en_el_titulo',
     'test_reading_title_edition_label.EtiquetaDeEdicion.test_tras_reparar_ningun_titulo_publicado_lleva_etiqueta_de_idioma_o_formato',
+    'test_reading_title_traduccion_inglesa.TraduccionInglesa.test_tras_reparar_ningun_titulo_publicado_lleva_su_traduccion_inglesa',
     'test_reading_title_sentence_case.MayusculaTrasPunto.test_tras_reparar_ningun_titulo_publicado_sigue_en_minuscula_tras_punto',
     'test_editorial_grafia_unica.GrafiaUnica.test_tras_reparar_ningun_sello_publicado_conserva_dos_grafias',
     'test_reading_formats', 'test_reading_format_pages', 'test_reading_text_encoding', 'test_reading_title_only_fiction.PublishedCatalogueTests', 'test_reading_full_synopsis_taxonomy', 'test_reading_itemlist_detail_title_parity',

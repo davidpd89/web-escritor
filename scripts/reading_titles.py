@@ -209,7 +209,7 @@ def tidy_title(title, proper=None):
     names = getattr(proper, 'names', set())
     title = fix_mojibake(title).lstrip(' .,;:')  # un punto delante no es parte del título: la tarjeta lo recorta
     title = OPEN_TAIL.sub('', SELLER_NOTE.sub('', SELLER_MARKS.sub('', title)).rstrip()).rstrip() or title
-    title = sin_etiqueta_de_edicion(title)
+    title = sin_traduccion_inglesa(sin_etiqueta_de_edicion(title))
     entero = is_shouting(title)
     if entero or grita_al_inicio(title):
         words = []
@@ -360,6 +360,84 @@ def sin_etiqueta_de_edicion(titulo):
         return titulo
     limpio = re.sub(r' {2,}', ' ', ETIQUETA_EDICION.sub('', titulo)).strip()
     return limpio if limpio.strip(' :.') else titulo
+
+
+# Traducción inglesa del título tras una barra (24/12/2026, ~800 fichas publicadas, sobre todo sellos de Penguin Random
+# House en América): «El Erotismo / Erotism», «El hijo de Neptuno / The Son of Neptune: 2 (Los héroes del Olimpo / The
+# Heroes of Olympus)», «El Lightstick Mágico / The Magic Lightstick: ¡Una aventura…». No es del título: el h1, el <title>,
+# el slug y la búsqueda del Kindle o del audiolibro arrastran el inglés. Se prefiere precisión a cobertura: el segmento
+# tras « / » (hasta «/», «(», «)», «:» o el final) se quita solo si es ASCII, no lleva ninguna palabra vacía española y sí
+# una inglesa o un sufijo inglés, y lo de delante suena a español. Packs y estuches («No-cosas / Infocracia») siguen.
+# Un detector, dos usos: tidy_title al entrar y el reparador de entrada (reparar_en_origen.traduccion_inglesa).
+VACIAS_ES = frozenset('de la el los las y en del un una para con por que sin su sus al lo o e mi tu como es se'.split())
+VACIAS_EN = frozenset('the of and to for with how we is are my your our from on that what why who when it you be this all '
+                      'can does an at by about into get going make will was were has have its his her their they she us '
+                      'i do not edition novel memoir book books stories story'.split())
+SUFIJO_EN = re.compile(r'[a-z]{3,}(?:ing|tions?|ness|ship|ful|less|ism)$')
+TRADUCCION = re.compile(r' / ([^/():]+?)(?=\s*(?:$|[/():]))')
+EMPIEZA_LOTE = re.compile(r'^\s*(?:pack|estuche|lote|caja|colecci[oó]n|set|serie)\b', re.I)
+
+
+def _palabras(texto):
+    return re.findall(r"[^\W\d_]+(?:'[a-z]+)?", texto.lower())
+
+
+def _suena_ingles(texto):
+    if not texto.isascii():
+        return False
+    palabras = _palabras(texto)
+    if not palabras or any(p in VACIAS_ES for p in palabras):
+        return False
+    return any(p in VACIAS_EN for p in palabras) or any(SUFIJO_EN.match(p) for p in palabras)
+
+
+def _suena_espanol(texto):
+    palabras = _palabras(texto)
+    return bool(palabras) and (not texto.isascii() or any(p in VACIAS_ES for p in palabras))
+
+
+# Lo que sigue a la traducción: un subtítulo tras «:» (con sus paréntesis: «Tales of a Woman in (Nearly) Perpetual
+# Crisis», pero no si acaba en un paréntesis, que se mira aparte: «(Vintage Espanol)» es la colección; o hasta el primer
+# «(» si así no suena inglés) o un paréntesis.
+SUBTITULOS_PEGADOS = (re.compile(r'\s*:\s*([^/:]*?[^/:)\s])(?=\s*(?:$|[/:]))'), re.compile(r'\s*:\s*([^/():]+?)(?=\s*(?:$|[/(:]))'),
+                      re.compile(r'\s*\(([^()]+)\)'))
+
+
+def _traducciones(titulo):
+    """Tramos (inicio, fin) de cada traducción inglesa tras barra, con su subtítulo o paréntesis inglés pegados."""
+    if not isinstance(titulo, str) or EMPIEZA_LOTE.match(titulo):
+        return []
+    tramos = []
+    for m in TRADUCCION.finditer(titulo):
+        delante = re.sub(r'\s*\([^()]*\)\s*$', '', titulo[:m.start()])  # «Los Huérfanos (Novela Negra) / The…»
+        delante = re.split(r'[/():]', delante)[-1]
+        if not (_suena_ingles(m.group(1)) and _suena_espanol(delante)):
+            continue
+        fin = m.end()
+        while True:  # «/ A Country for All: An Immigrant Manifesto», «/ The Orphans (Noir)»: el inglés que sigue va con él
+            pegados = (p.match(titulo, fin) for p in SUBTITULOS_PEGADOS)
+            pegado = next((p for p in pegados if p and _suena_ingles(p.group(1))), None)
+            if not pegado:
+                break
+            fin = pegado.end()
+        tramos.append((m.start(), fin))
+    return tramos
+
+
+def traduccion_inglesa(titulo):
+    """El primer segmento « / …» que es la traducción inglesa del título, o None."""
+    tramos = _traducciones(titulo)
+    return titulo[tramos[0][0]:tramos[0][1]].strip() if tramos else None
+
+
+def sin_traduccion_inglesa(titulo):
+    """El título sin las traducciones inglesas tras barra; si quedara vacío, el original."""
+    limpio = titulo
+    while tramos := _traducciones(limpio):  # «… / Tranquility by Tuesday: … / 9 Ways to…»: la segunda se ve tras quitar la primera
+        for inicio, fin in reversed(tramos):
+            limpio = limpio[:inicio] + limpio[fin:]
+        limpio = re.sub(r' {2,}', ' ', limpio).strip()
+    return limpio if isinstance(limpio, str) and limpio.strip(' :.') else titulo
 
 
 # Valores vacíos o errores de hoja de cálculo que la fuente vuelca como texto (15/12/2026, 5 fichas publicadas):
