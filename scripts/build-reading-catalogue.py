@@ -1480,10 +1480,26 @@ AUTHOR_TEXTS = {}
 AUTHOR_TEXT_KEYS = ('intro', 'biografia', 'por_donde_empezar', 'obras', 'faq', 'fuentes')
 
 
+def author_qids(root):
+    """{slug: QID} de los autores casados con Wikidata y comprobados (data/reading-authors.json)."""
+    try:
+        records = json.loads((root / 'data/reading-authors.json').read_text(encoding='utf-8'))['autores']
+    except (OSError, ValueError, KeyError):
+        return {}
+    return {a['slug']: a['wikidata'] for a in records if a.get('wikidata')}
+
+
+def sin_wikidata_ajena(fuentes, qid):
+    """Fuentes sin las fichas de Wikidata que no son la comprobada de ese autor. La IA cita a veces la de un homónimo
+    y nadie la verifica: salía como fuente y como identidad (`sameAs`) de la persona (24/12/2026, 12 autores)."""
+    return [f for f in fuentes if (urlparse(f['url']).hostname or '').removeprefix('www.') != 'wikidata.org'
+            or (qid and re.search('/' + qid + r'(?:[/?#]|$)', f['url']))]
+
+
 def load_author_texts(root):
     """Fichas de autor validadas por scripts/reading-author-texts.py, una por slug. Un fichero roto se ignora con aviso
     y la ficha sigue con los datos de Wikidata y del catálogo."""
-    texts = {}
+    texts, qids = {}, author_qids(root)
     for path in sorted((root / AUTHOR_TEXTS_DIR).glob('*.json')):
         try:
             t = json.loads(path.read_text(encoding='utf-8'))
@@ -1495,6 +1511,7 @@ def load_author_texts(root):
         if not ok:
             print(f'::warning::{path.name}: texto de autor ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
             continue
+        t['fuentes'] = sin_wikidata_ajena(t['fuentes'], qids.get(t['slug'])) or t['fuentes']
         t = repair_text_record(t, titles=tuple(record_titles(t)))
         if t is None:
             print(f'::warning::{path.name}: texto de autor ignorado (marcado, nombres internos o tildes sin arreglo)', flush=True)
