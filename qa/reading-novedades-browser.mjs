@@ -37,6 +37,8 @@ const allCards = async page => extract(await fichasDelIndice(page));
 // Vista efectiva: la del select oculto (vacío = publicados, o todos si hay búsqueda).
 const current = page => page.evaluate(() => [document.querySelector('[data-filter="estado"]').value || (document.querySelector('[data-filter="q"]')?.value.trim() ? 'todos' : 'publicados')]);
 const toggle = page => page.locator('[data-catalogue-toggle]');
+// El href lleva la ruta delante («/recomendaciones/#estado=todos…», Pa11y G1 24/12): se lee su hash, no slice(1).
+const toggleEstado = async page => new URLSearchParams(new URL(await toggle(page).getAttribute('href'), base).hash.slice(1)).get('estado');
 const switchOn = async page => (await toggle(page).getAttribute('aria-checked')) === 'true';
 const waitView = (page, v) => page.waitForFunction(v => (document.querySelector('[data-filter="estado"]')?.value || (document.querySelector('[data-filter="q"]')?.value.trim() ? 'todos' : 'publicados')) === v, v);
 // Novedades y próximos ya no tienen enlace en la barra: se llega por hash, conservando los demás parámetros.
@@ -111,7 +113,7 @@ try {
     // El conmutador conserva los demás filtros (orden) y solo cambia el estado.
     await setOrden(page, 'fecha_asc');
     await page.waitForFunction(() => /orden=fecha_asc/.test(document.querySelector('[data-catalogue-toggle]')?.getAttribute('href') || ''));
-    assert.equal(new URLSearchParams((await toggle(page).getAttribute('href')).slice(1)).get('estado'), 'todos', `${label}: apagado, el conmutador lleva a «todos»`);
+    assert.equal(await toggleEstado(page), 'todos', `${label}: apagado, el conmutador lleva a «todos»`);
     // Teclado: Espacio enciende el conmutador, el foco se queda y la página no salta.
     await toggle(page).scrollIntoViewIfNeeded();
     const scrollBefore = await page.evaluate(() => scrollY);
@@ -123,7 +125,7 @@ try {
     assert.match(page.url(), /estado=todos/);
     assert.equal(await page.locator('[data-filter="orden"]').inputValue(), 'fecha_asc', `${label}: el conmutador no cambia el orden`);
     assert.ok(Math.abs(await page.evaluate(() => scrollY) - scrollBefore) < 2, `${label}: cambiar de vista no salta arriba`);
-    assert.equal(new URLSearchParams((await toggle(page).getAttribute('href')).slice(1)).get('estado'), null, `${label}: encendido, el conmutador vuelve a publicados`);
+    assert.equal(await toggleEstado(page), null, `${label}: encendido, el conmutador vuelve a publicados`);
     // Intro lo apaga otra vez (un enlace con role=switch responde a las dos teclas).
     await page.keyboard.press('Enter');
     await page.waitForFunction(() => document.querySelector('[data-catalogue-toggle]')?.getAttribute('aria-checked') === 'false');
