@@ -12,6 +12,26 @@ assert.equal(
 );
 assert.equal(classifyIntentionalVisualHiding({ selector: 'div.card > p' }), null);
 
+// Run 51507069879 (24/12): selectores reales del informe.
+assert.equal(
+  classifyIntentionalVisualHiding({ selector: 'a.dp-telegram-fab:nth-of-type(2) > span.dp-telegram-fab__label' }),
+  'telegram-fab-hidden-label',
+);
+for (const selector of [
+  'ul.catalogue-grid > li.catalogue-card:nth-of-type(5) > div > p.catalogue-card__description:nth-of-type(5)',
+  'ul.catalogue-grid > li.catalogue-card:nth-of-type(1) > div > p.catalogue-author:nth-of-type(2)',
+  'li.catalogue-card:nth-of-type(3) > div > p.catalogue-byline > a.catalogue-publisher',
+  'li.catalogue-card:nth-of-type(3) > div > p.catalogue-byline > span.catalogue-publisher',
+  'li.catalogue-card:nth-of-type(2) > div > h3 > a',
+  'div > ul.catalogue-tags.catalogue-tags--compact > li:nth-of-type(2) > a',
+]) {
+  assert.equal(classifyIntentionalVisualHiding({ selector }), 'catalogue-card-designed-truncation', selector);
+}
+// Fuera de los avances de tarjeta, un recorte sigue contando.
+assert.equal(classifyIntentionalVisualHiding({ selector: 'li.catalogue-card > div > p.catalogue-format' }), null);
+assert.equal(classifyIntentionalVisualHiding({ selector: 'main > p.catalogue-author' }), null);
+assert.equal(classifyIntentionalVisualHiding({ selector: 'section > h3 > a' }), null);
+
 const reconciled = reconcileTextResilience({
   textResilience: {
     mode: 'report',

@@ -124,6 +124,9 @@ html.v1 .portal-tile__link{
 html.v1 .portal-tile__link::after{content:"";position:absolute;inset:0;z-index:0}
 html.v1 .portal-tile__link:focus-visible{outline:none}
 html.v1 .portal-tile__title{
+  /* Al 200 % + text-spacing una palabra larga no podía encoger y echaba la flecha fuera de la tarjeta (F.2, 24/12). */
+  min-width:0;
+  overflow-wrap:anywhere;
   font-family:var(--font-ui);
   font-weight:800;
   font-size:clamp(1.3rem,.9rem + .9vw,1.7rem);
