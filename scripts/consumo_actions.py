@@ -25,6 +25,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gh_listas  # noqa: E402
 
 REPO = os.environ.get('GITHUB_REPOSITORY', 'davidpd89/web-escritor')
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def _acotar(ruta):
+    """--datos/--desde-datos solo dentro del repo o del temporal (Sonar S8707: ruta de argv sin acotar)."""
+    import tempfile
+    from pathlib import Path
+    real = Path(ruta).resolve()
+    for base in (RAIZ, os.environ.get('RUNNER_TEMP'), tempfile.gettempdir()):
+        if base and real.is_relative_to(Path(base).resolve()):
+            return str(real)
+    raise SystemExit(f'consumo_actions: {ruta} fuera del repo y del temporal')
 
 
 def _gh(ruta):
@@ -248,6 +260,8 @@ def main(argv=None):
     p.add_argument('--datos', help='guarda runs y jobs recogidos en este JSON (para analizar sin red)')
     p.add_argument('--desde-datos', help='analiza un JSON guardado con --datos, sin llamar a la API')
     a = p.parse_args(argv)
+    a.datos = a.datos and _acotar(a.datos)
+    a.desde_datos = a.desde_datos and _acotar(a.desde_datos)
     if a.desde_datos:
         with open(a.desde_datos, encoding='utf-8') as fh:
             d = json.load(fh)

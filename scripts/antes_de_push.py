@@ -64,7 +64,7 @@ TOPE_MINIMO_S, TOPE_DEFECTO_S = 120, 300
 _LIMITE: list[float] = []     # instante (monotonic) en que se agota el tope; vacío = sin tope
 
 # S8707: una opción de salida/ruta que llega por la línea de órdenes y se usa sin acotar.
-OPCION_RUTA = re.compile(r"""add_argument\(\s*['"]--?(?:out|output|salida|informe|json|dir|directory|dest|destino|ruta|path|file|fichero|report)\b""")
+OPCION_RUTA = re.compile(r"""add_argument\(\s*['"]--?(?:out|output|salida|informe|json|dir|directory|dest|destino|ruta|path|file|fichero|report|datos|desde-datos)\b""")  # 24/12: --datos (#2848)
 ARGV_JS = re.compile(r'process\.argv')
 ACOTA_PY = re.compile(r'basename\(|realpath\(|is_relative_to\(|relative_to\(|sonar-ok')
 ACOTA_JS = re.compile(r'path\.basename\(|path\.relative\(|startsWith\(|sonar-ok')
