@@ -4,27 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las indignas (Hispánica), de Agustina Bazterrica, encaja con quien busca terror y ciencia ficción en formato breve, dentro de la narrativa contemporánea. No encaja con quien prefiere novelas extensas sin atmósfera opresiva.",
+      "texto": "Alfaguara publica Las indignas (Hispánica), de Agustina Bazterrica, en 192 páginas de terror. La editorial lo incluye además en narrativa contemporánea y ciencia ficción.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y consta de 192 páginas, por lo que se lee en pocas sesiones y ocupa poco en la mochila. Al no haber otros formatos listados, la edición de Alfaguara se utiliza como libro físico ligero.",
+      "modulo": "lecturas_afines",
+      "texto": "Diecinueve garras y un pájaro oscuro (Hispánica), de Agustina Bazterrica, comparte autora y colección Hispánica. Las indignas (Hispánica) consta como terror con ciencia ficción en 192 páginas, mientras aquel título se asocia a relatos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387846145"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5be9cdb7a43319f5",
+  "fuente_hash": "559e64ac202e52f6",
   "origen": "meta-web"
 }

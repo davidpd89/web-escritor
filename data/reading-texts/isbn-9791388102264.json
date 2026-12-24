@@ -4,33 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de Aventuras, Ciencia ficción y Cómic y novela gráfica que siguen la serie de Hayao Miyazaki y buscan continuar con Nausicaa nº 07: 7 (Manga Seinen). No encaja con quien no lee manga en formato seriado, porque el título lo identifica como el n.º 07.",
+      "texto": "Planeta Cómic edita Nausicaa nº 07: 7 (Manga Seinen) dentro del manga seinen, con 224 páginas firmadas por Hayao Miyazaki. En la ficha editorial también figura en cómic y novela gráfica y en novela juvenil, con fecha del 2026-10-07. El volumen se dirige a quien sigue la serie en formato impreso de Tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda en la edición de Planeta Cómic, con 224 páginas. Ese formato mantiene las páginas a doble vista y pesa poco para llevar en mochila.",
-      "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nausicaa nº 06: 6 (Manga Seinen) es el tomo previo de la misma obra de Hayao Miyazaki y comparte el mismo título base que Nausicaa nº 07: 7 (Manga Seinen). Nausicaa Edición Coleccionista (Manga Seinen) ofrece la misma historia en otro acabado, para quien prefiere reunir la serie en lugar de seguir número a número.",
+      "texto": "Nausicaa nº 06: 6 (Manga Seinen), de Hayao Miyazaki mantiene la misma línea de manga seinen y autoría que Nausicaa nº 07: 7 (Manga Seinen), con numeración inmediatamente anterior. Nausicaa Edición Coleccionista (Manga Seinen) reúne la obra completa en dos volúmenes, mientras esta entrega de 224 páginas va suelta. Comparten creador, pero el tramo de numeración distingue cada tomo.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388102257",
         "isbn-9791388102752",
         "isbn-9791388100017"
       ]
@@ -38,6 +33,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2dd4ac53586aa7f8",
-  "origen": "meta-web"
+  "fuente_hash": "916f03669a4acdd7",
+  "origen": "gemini-web"
 }

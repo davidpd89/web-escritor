@@ -4,32 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este volumen de narrativa contemporánea juvenil se orienta a adolescentes interesados en seguir la serie de Mei Ivens, pues el título lo identifica como el n.º 2. Sus 488 páginas encajan menos con quienes buscan una lectura corta o prefieren comenzar por el primer volumen.",
+      "texto": "El segundo y último volumen de Escuela para trastornos y enfermedades continúa la historia de Depresión, Cáncer e Insomnio cuando se acerca el final de su etapa escolar. Está pensado para lectores juveniles desde los 12 años que quieran seguir las consecuencias de las decisiones de estos personajes y sus dificultades para afrontar la vida adulta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 488 páginas y permite conservar este volumen junto al anterior en una colección física. Kindle ofrece una alternativa para quienes leen durante los desplazamientos o prefieren llevar varias entregas en un mismo dispositivo.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años, esta continuación aborda conflictos emocionales vinculados al crecimiento, la enfermedad y las relaciones personales. Cáncer desatiende los avisos del hospital, mientras Depresión afronta su graduación sin saber qué hacer después; también aparecen amistades deterioradas y heridas del pasado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "afines_catalogo"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La transición entre la preparatoria Lunáticos a Bordo y la vida posterior estructura esta novela juvenil de Mei Ivens. Depresión se aproxima a la graduación, Cáncer trabaja en un establecimiento de hamburguesas e Insomnio continúa acumulando problemas personales. El conflicto gira alrededor de las consecuencias de decisiones anteriores y de relaciones que siguen sin resolverse.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "EPTYE: Escuela para trastornos y enfermedades 1 / The School for Disorders and Diseases 1 es la referencia más directa por compartir autora y nombre de serie. La numeración de ambos títulos permite distinguir el orden de los volúmenes de Mei Ivens y orientar al lector que desea empezar desde el principio.",
+      "texto": "EPTYE: Escuela para trastornos y enfermedades 1 / The School for Disorders and Diseases 1 es la comparación directa por su pertenencia a la misma serie de Mei Ivens. El primer libro presenta la convivencia con diagnósticos convertidos en identidades; el segundo desplaza el conflicto hacia la graduación de Depresión, las responsabilidades de Cáncer y las consecuencias del pasado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9786073881777"
@@ -38,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5f18327d8e05a38",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5f2375114866a647",
+  "origen": "copilot-web"
 }

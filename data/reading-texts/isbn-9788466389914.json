@@ -4,21 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca una lectura extensa de suspense sobrenatural tiene en No tengas miedo (Best Seller | Ficción) una novela de 608 páginas. Stephen King combina en este título los ámbitos narrativos del misterio y el terror.",
+      "texto": "El suspense sobrenatural es el ámbito de lectura de No tengas miedo (Best Seller | Ficción). Sus 608 páginas corresponden a un volumen de narrativa extensa de Stephen King situado entre el misterio y el terror.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "genero_amazon",
+        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El suspense permite relacionar No tengas miedo (Best Seller | Ficción) con Misery (edición especial con cantos pintados) (Campaña | Edición con cantos tintados). En Misery destaca la dependencia entre sus personajes, mientras No tengas miedo se inscribe en el misterio de carácter sobrenatural.",
+      "texto": "Misery (edición especial con cantos pintados) (Campaña | Edición con cantos tintados) ofrece otro acercamiento al suspense de Stephen King. Su conflicto gira alrededor de una relación de dependencia entre dos personajes, mientras que No tengas miedo (Best Seller | Ficción) pertenece al ámbito del thriller sobrenatural.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "autores",
+        "titulo",
         "genero_amazon",
         "sinopsis_editorial"
       ],
@@ -29,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "492baa6e8ecb00b7",
+  "fuente_hash": "f756d1a8f17513d5",
   "origen": "chatgpt-web"
 }

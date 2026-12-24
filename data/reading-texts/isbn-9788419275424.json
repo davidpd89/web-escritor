@@ -4,54 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juvenil es el tramo de este cierre de El augurio de las estrellas, pensado para quien sigue a Glayo, Ala de Tórtola y Leonado frente a los alumnos de Estrella de Tigre dentro del Bosque Oscuro. El título lo identifica como el n.º 6 del arco, de modo que exige conocer los clanes y la profecía de los Tres.",
+      "texto": "Glayo, Ala de Tórtola y Leonado afrontan el ataque preparado desde el Bosque Oscuro por seguidores de Estrella de Tigre. Erin Hunter cierra aquí el augurio de las estrellas con su sexta entrega.",
       "evidencias": [
-        "titulo",
-        "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Salamandra publica este volumen en castellano con fecha 2026-11-05 y encuadernación en tapa blanda con solapas. En sus 352 páginas reúne el sexto tramo de El augurio de las estrellas bajo el sello de Erin Hunter.",
+      "texto": "Salamandra edita en castellano este volumen de 352 páginas de Erin Hunter. La serie Los Gatos Guerreros figura traducida a cuarenta idiomas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La lectura de este tomo se apoya en el seguimiento continuo de los clanes felinos y en la espera del cuarto guerrero señalado por la profecía. Conviene tener presentes los conflictos previos entre los guerreros de clan y el Bosque Oscuro para ubicar cada batalla.",
+      "texto": "La profecía del cuarto guerrero ordena la lectura de esta sexta entrega. Los Tres deben convertirse en cuatro antes del ataque desde el Bosque Oscuro.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "352 páginas desarrollan la batalla de los clanes con edad recomendada juvenil. Amazon lo clasifica desde 12 años en misterio y thriller y fantasía y ciencia ficción. Glayo, Ala de Tórtola y Leonado guían a sus compañeros en esa extensión.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Los Gatos Guerreros: Comienzan las profecías (una novela gráfica) (COMIC) comparte el universo de clanes felinos de Erin Hunter, pero aquí el desarrollo se apoya en 352 páginas de prosa y en el desenlace de El augurio de las estrellas. Frente a Indomables 1. El despertar de la magia, que arranca con dos gatas huérfanas en una ciudad hostil, este volumen concentra el conflicto en la supervivencia de los clanes.",
+      "texto": "Los Gatos Guerreros: Comienzan las profecías (una novela gráfica) (COMIC) presenta el mismo mundo de clanes en formato gráfico. Este volumen avanza hasta Glayo, Ala de Tórtola, Leonado y la profecía del cuarto guerrero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410647121",
-        "isbn-9791388042027"
+        "isbn-9788410647121"
       ]
     }
   ],
-  "descartados": [
-    "edad_y_formato: repite otro bloque",
-    "que_formato_elegir: «Quien prefiera» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
-    "faltan módulos: edad_y_formato, que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "23cbb641fa6aa6a4",
-  "origen": "gemini-web"
+  "fuente_hash": "36872ad14609e3a0",
+  "origen": "meta-web"
 }

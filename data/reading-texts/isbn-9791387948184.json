@@ -4,40 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para bebés y niños pequeños, este libro de Hairun Sunshine introduce los sonidos y texturas de la naturaleza en español. La edición en libro de cartón de 14 páginas pertenece a la colección Libros Con Sonido de Editorial el Pirata.",
+      "texto": "Viento, lluvia, olas, río, truenos y fuego acompañan a animales en páginas con sonido y textura. Hairun Sunshine firma el libro para bebés y niños pequeños, de 0 a 3 años. Botones e ilustraciones coloridas guían la escucha y el tacto.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Al combinar sonidos y texturas en 14 páginas de cartón, el ejemplar está diseñado para que los bebés y niños pequeños interactúen con cada página mientras escuchan elementos de la naturaleza. El adulto acompaña la exploración nombrando en español lo que suena y se toca.",
+      "texto": "Botones de sonido se pulsan para oír viento, lluvia, olas, río, truenos y fuego. Las texturas se tocan mientras las ilustraciones muestran animales. Escuchar, tocar, mirar e imitar se alternan en 14 páginas de cartón.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libro de cartón en tapa dura de 14 páginas es el único formato en el que Editorial el Pirata edita El Sonido de la Naturaleza / The Sounds of Nature: Libro de Sonidos Y Texturas En Español Para Bebés Y Niños Pequeños. Descubre El ... Sonidos de la Naturaleza (Libros Con Sonido). No hay versión en tapa blanda ni en Kindle en este catálogo.",
+      "modulo": "edad_y_formato",
+      "texto": "14 páginas de libro de cartón corresponden a bebés de 0 a 3 años recomendados. Amazon lo coloca en aprendizaje temprano de 0 a 2 años. Sonidos de naturaleza y texturas ocupan ese formato breve de Hairun Sunshine.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No le hagas cosquillas al muñeco de nieve (Toco y escucho) comparte el juego de tocar y escuchar. Aquí los sonidos son viento, lluvia, olas, río, truenos y fuego, con texturas en libro de cartón.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edicion"
+      ],
+      "enlaces": [
+        "isbn-9781806072705"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50e3eba37da4f2e9",
-  "origen": "gemini-web"
+  "fuente_hash": "92477d48cd2134f4",
+  "origen": "meta-web"
 }

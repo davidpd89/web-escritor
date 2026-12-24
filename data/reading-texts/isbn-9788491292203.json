@@ -4,38 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela histórica y acepta una lectura larga de 500 páginas de Christian Gálvez en torno a Rafael. No encaja con quien busca una novela breve o contemporánea.",
+      "texto": "Rafael, en el título de Christian Gálvez, marca una novela biográfica e histórica de 500 páginas. Quien busque ficción sobre una figura artística, con componentes de misterio y romance según Suma de Letras, encuentra aquí ese cruce concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es Tapa blanda, con 500 páginas en papel. Conviene si se va a leer en casa o en trayectos largos sin depender de una pantalla.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con He vencido al mundo (Saga Jesús de Nazaret 2), también de Christian Gálvez. Este título se centra en Rafael; el otro se identifica en su título como parte de la saga Jesús de Nazaret.",
+      "texto": "He vencido al mundo (Saga Jesús de Nazaret 2), también de Christian Gálvez, comparte autor y fondo histórico biográfico. Salvar a Rafael se centra en Rafael y en movimientos artísticos, mientras aquel título se identifica como el n.º 2 de la Saga Jesús de Nazaret.",
       "evidencias": [
         "titulo",
         "autores",
+        "genero_amazon",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387512682",
-        "isbn-9788466392877"
+        "isbn-9791387512682"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e73f9e8f7ca3a1de",
+  "fuente_hash": "be5e6ba56b46d8c3",
   "origen": "meta-web"
 }
