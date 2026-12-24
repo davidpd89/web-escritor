@@ -175,7 +175,7 @@ def con_mas_vendidos(filas, mas_vendidos):
     """Pone en cada fila el distintivo visto en el trozo de más vendidos, con el día en que se vio (`insignia_visto`);
     la fila del trozo manda si es la más reciente (el libro que no tenía fila la toma entera) y los departamentos se
     suman."""
-    filas = dict(filas)
+    filas = filas.copy()  # sin pasar a dict: las del fondo (amazon_listados.Filas) van como texto por la memoria
     for isbn, mv in mas_vendidos.items():
         base = filas.get(isbn) or {}
         junto = {**base, **mv} if mv.get('visto', '') >= base.get('visto', '') else {

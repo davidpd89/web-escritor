@@ -144,6 +144,17 @@ class Barredor(unittest.TestCase):
             self.assertEqual(filas['9781'], {'visto': '2026-12-20', 'nodos': ['11', '12'], 'precio_centimos': 950})
             self.assertEqual(len(path.read_text(encoding='utf-8').splitlines()), 1)
 
+    def test_filas_del_fondo_como_texto_se_comportan_como_un_dict(self):
+        filas = al.Filas()
+        filas['9781'] = {'visto': '2026-12-24', 'titulo': 'Ñu'}
+        copia = filas.copy()
+        copia['9782'] = {'visto': '2026-12-23'}
+        copia['9781'] = {**copia['9781'], 'nodos': ['1']}
+        self.assertEqual(filas, {'9781': {'visto': '2026-12-24', 'titulo': 'Ñu'}})  # la copia no toca la caché
+        self.assertEqual(copia['9781'], {'visto': '2026-12-24', 'titulo': 'Ñu', 'nodos': ['1']})
+        self.assertEqual((len(copia), '9783' in copia, copia.get('9783')), (2, False, None))
+        self.assertTrue(al.Filas() == {} and not al.Filas())
+
     def test_leer_fondo_incremental_lee_solo_lo_nuevo_y_relee_si_se_reescribe(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / 'fondo.jsonl'
