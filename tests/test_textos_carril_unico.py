@@ -213,3 +213,45 @@ def test_al_acabar_el_turno_copilot_conserva_su_edge_y_los_demas_no(monkeypatch,
     for ia in cu.IAS:
         assert cu.turno(ia, tmp_path, 1) == 0
     assert hecho == [('cierra', 9239), ('cierra', 9267), ('vacia', 9264)]
+
+
+def test_resenas_entre_turnos_una_vez_por_hora_y_publican_una_vez_al_dia(tmp_path):
+    ahora = [datetime(2030, 1, 10, 18, 0, tzinfo=ZoneInfo('Europe/Madrid')).timestamp()]
+    r = cu.Resenas(tmp_path / 'r.json', lanzar=lambda accion, plazo: 0, reloj=lambda: ahora[0])
+    assert r.paso(9999) == [('escanear', 0), ('transformar', 0)]
+    ahora[0] += 600
+    assert r.paso(9999) == []  # aún no ha pasado una hora
+    ahora[0] += 2 * 3600
+    assert [a for a, _ in r.paso(9999)] == ['escanear', 'transformar', 'publicar']
+    ahora[0] += 3600
+    assert [a for a, _ in cu.Resenas(tmp_path / 'r.json', lanzar=lambda a, p: 0, reloj=lambda: ahora[0]).paso(9999)] == [
+        'escanear', 'transformar']  # ya publicado hoy, también tras reiniciar
+    assert cu.Resenas(tmp_path / 'x.json', lanzar=lambda a, p: 0, reloj=lambda: ahora[0]).paso(60) == []  # no cabe
+
+
+def test_resenas_y_fichas_nunca_a_la_vez_y_un_fallo_no_para_el_carril(tmp_path, monkeypatch):
+    monkeypatch.setattr(cu, 'LOCAL', tmp_path)
+    monkeypatch.setattr(cu, 'Control', lambda puerto: types.SimpleNamespace(remaining=lambda: 0))
+    reloj, visto = [0.0], []
+
+    def turno(ia, out, horas):
+        visto.append(ia.nombre)
+        reloj[0] += 3600
+        return 0
+
+    class Falla:
+        def paso(self, quedan):
+            visto.append('resenas')
+            raise RuntimeError('Edge')
+    cu.servir(types.SimpleNamespace(hasta=2, out=tmp_path), turno=turno, reloj=lambda: reloj[0],
+              dormir=lambda s: None, resenas=Falla())
+    assert visto == ['resenas', 'meta', 'resenas', 'meta']
+
+
+def test_las_ordenes_de_resenas_existen(monkeypatch):
+    import resenas_lectores as rl
+    monkeypatch.setattr(rl, 'cargar_config', lambda: (_ for _ in ()).throw(KeyboardInterrupt))  # solo se comprueba la orden
+    for accion in ('escanear', 'transformar', 'publicar'):
+        cmd = cu.orden_resenas(accion)
+        with pytest.raises(KeyboardInterrupt):
+            rl.main(cmd[cmd.index(accion):])
