@@ -24,8 +24,8 @@ from pathlib import Path
 
 SCRIPT_JS = Path(__file__).resolve().with_name("minificar_assets.mjs")
 EXTENSIONES = (".js", ".mjs", ".css")
-# Ya vienen minificados por su herramienta o no son nuestros para reescribir.
-EXCLUIR_PREFIJOS = ("pagefind/", "node_modules/")
+# Carpetas de primer nivel que ya vienen minificadas por su herramienta (el índice de búsqueda) o no son nuestras.
+EXCLUIR_CARPETAS = {"pagefind", "node_modules"}
 
 
 class MinificarError(RuntimeError):
@@ -38,7 +38,7 @@ def candidatos(dist: Path) -> list[str]:
         if not p.is_file() or not p.name.endswith(EXTENSIONES):
             continue
         rel = p.relative_to(dist).as_posix()
-        if rel.startswith(EXCLUIR_PREFIJOS) or ".min." in p.name:
+        if rel.split("/", 1)[0] in EXCLUIR_CARPETAS or ".min." in p.name:
             continue
         out.append(rel)
     return sorted(out)
