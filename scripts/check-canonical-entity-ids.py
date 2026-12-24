@@ -43,7 +43,10 @@ WATCHED_TYPES = {"Book", "Person", "Organization"}
 # Third-party works (reading recommendations) are identified by their own
 # ISBN-based page, so two different books sharing a title ("Dinosaurios")
 # are two entities, not a fragmented one.
-THIRD_PARTY_ID = re.compile(r"/recomendaciones/libros/[^/]+-\d{13}/#book$")
+# The same goes for a work of theirs (urn:davidportodiaz:obra:w_000195, exampleOfWork in
+# build-reading-catalogue.py): Platón's and Jorge Volpi's "La República" are two works, and
+# this check stopped the 2026-12-24 load over them.
+THIRD_PARTY_ID = re.compile(r"/recomendaciones/libros/[^/]+-\d{13}/#book$|^urn:davidportodiaz:obra:w_\d+$")
 LD_BLOCK = re.compile(r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", re.S | re.I)
 
 # Identificadores canonicos fijados. La comprobacion de consistencia por si sola

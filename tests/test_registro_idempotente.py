@@ -4,6 +4,7 @@ Con el filtro por prefijo, un id generado fuera de esos prefijos (reading-autore
 pasada anterior y se añadía otra vez: regenerar-pr de #1793 caía con «Catálogo desactualizado: content-registry».
 """
 import importlib.util
+import json
 import unittest
 from pathlib import Path
 
@@ -34,6 +35,20 @@ class RegistroIdempotente(unittest.TestCase):
         self.assertEqual(por_id['reading-book-a']['label'], 'ahora')
         self.assertEqual(por_id['reading-book-viejo']['status'], 'deprecated')
         self.assertEqual(len(merged), 3)
+
+    def test_lo_que_deja_de_generarse_no_se_arrastra(self):
+        # Sagas, categorías y «parecidos» que salen: declaradas como retiradas, sin página ni sitemap.
+        ids = ['reading-saga-x', 'reading-category-x', 'reading-parecidos-x']
+        for e in builder.merge_registry([_e(i, sourceFile='recomendaciones/x/index.html') for i in ids], []):
+            self.assertEqual((e['status'], e['sourceFile'], e['sitemap']), ('deprecated', '', False), e['id'])
+
+    def test_todo_lo_generado_del_registro_tiene_prefijo(self):
+        # Una familia nueva de páginas sin su prefijo pasa meses en verde y tumba la carga el día que pierde la primera.
+        entradas = json.loads((ROOT / 'data/content-registry.json').read_text(encoding='utf-8'))['entries']
+        fijas = {'reading-autores-creditos-fotos', 'reading-policy'}  # siempre existen
+        sueltas = [e['id'] for e in entradas if e['id'].startswith('reading-') and e['id'] not in fijas
+                   and not e['id'].startswith(builder.GENERATED_ID_PREFIXES)]
+        self.assertEqual(sueltas, [])
 
     def test_ningun_id_repetido(self):
         generadas = [_e('reading-book-a'), _e('reading-autores-creditos-fotos')]

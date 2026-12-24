@@ -60,9 +60,10 @@ html.v1 .catalogue-card__description{margin:.2rem 0 .5rem;font-size:.84rem;line-
 html.v1 .catalogue-card .text-action{margin-top:auto;padding-top:.3rem;color:var(--catalogue-blue);}
 html.v1 .catalogue-book-layout{display:grid;grid-template-columns:minmax(180px,.65fr) minmax(0,1.4fr);gap:clamp(2rem,5vw,5rem);margin-block:2rem 3rem;align-items:start;}
 html.v1 .catalogue-cover-panel{position:sticky;top:8rem;padding:1rem;border:1px solid var(--catalogue-rule);border-top:3px solid var(--catalogue-blue);background:var(--catalogue-pale);box-shadow:inset 0 2px 0 var(--catalogue-gold);}
-html.v1 .catalogue-book-heading{padding-bottom:1rem;margin-bottom:1.25rem;border-bottom:1px solid var(--catalogue-blue);}
+html.v1 .catalogue-book-heading{padding-bottom:.65rem;margin-bottom:1.25rem;border-bottom:1px solid var(--catalogue-blue);}
 html.v1 .catalogue-book-heading h1{margin:.3rem 0 .65rem;color:var(--catalogue-blue);max-width:26ch;font:400 clamp(1.95rem,4.3vw,3.8rem)/1.08 var(--font-display);letter-spacing:-.025em;overflow-wrap:anywhere;}
-html.v1 .catalogue-book-heading .catalogue-author{margin-bottom:.5rem;}
+html.v1 .catalogue-book-heading .catalogue-author{margin-block:0 .15rem;}
+html.v1 .catalogue-book-heading .catalogue-byline{margin-bottom:.2rem;}
 html.v1 .reading-catalogue [data-catalogue-description]{font-size:1.05rem;line-height:1.75;max-width:65ch;}
 html.v1 .reading-catalogue audio{display:block;min-width:0;max-width:100%;width:100%;color-scheme:light;}
 html.v1 .catalogue-tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:1rem 0;padding:0;}
@@ -81,9 +82,7 @@ html.v1 .catalogue-buy{padding:.6rem 1rem;border:1px solid var(--catalogue-rule)
 html.v1 .catalogue-buy summary span{display:block;padding-left:1.1rem;font-size:.75rem;font-weight:400;}
 html.v1 .catalogue-buy ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;padding:0;list-style:none;}
 html.v1 .catalogue-buy-link{width:100%;}
-html.v1 .catalogue-rating{min-height:44px;color:var(--catalogue-blue);font-size:.85rem;overflow-wrap:anywhere;}
-html.v1 .catalogue-rating a,html.v1 .catalogue-price a{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.3em;min-height:44px;max-width:100%;}
-html.v1 .catalogue-stars{font-size:clamp(11px,2.3vw,16px);color:transparent;background:linear-gradient(to right,#926600 var(--rating),#8a8d91 var(--rating));background-clip:text;-webkit-background-clip:text;letter-spacing:.1em;}
+html.v1 .catalogue-price a{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.3em;min-height:44px;max-width:100%;}
 html.v1 .catalogue-price{color:var(--catalogue-blue);font:600 .95rem/1.5 var(--font-ui);}
 html.v1 .catalogue-empty{padding:2rem 0;border-bottom:1px solid var(--catalogue-rule);max-width:65ch;}
 html.v1 .catalogue-end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding:1.5rem 0;border-top:1px solid var(--catalogue-blue);}
@@ -200,14 +199,11 @@ html.v1 .catalogue-novelty:not([hidden])+.catalogue-date::before{content:'·';ma
 html.v1 .catalogue-calendar{display:inline-flex;align-items:center;min-height:24px;color:var(--catalogue-blue);font:600 .75rem/1.4 var(--font-ui);letter-spacing:0;text-transform:none;text-decoration-color:var(--catalogue-gold);text-underline-offset:3px;}
 html.v1 .catalogue-byline{margin:0 0 .6rem;color:#5a5650;font:500 .85rem/1.45 var(--font-ui);overflow-wrap:anywhere;}
 html.v1 .catalogue-byline a{display:inline-flex;align-items:center;min-height:24px;min-width:24px;color:inherit;text-decoration-color:var(--catalogue-gold);text-underline-offset:3px;}
-html.v1 .catalogue-card .catalogue-rating{min-height:0;}
-html.v1 .catalogue-card .catalogue-rating a{min-height:24px;font-size:.76rem;}
 /* Compra: azul oscuro compartido con las tarjetas, sin naranja de Amazon. */
 html.v1 a.catalogue-buy-link{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:.45rem .8rem;color:#fff;background:var(--color-accent-hover);border:1px solid var(--color-accent-hover);border-radius:6px;font-weight:700;letter-spacing:.01em;box-shadow:none;text-decoration:none;}
 html.v1 a.catalogue-buy-link:focus-visible{color:#fff;background:var(--catalogue-deep);border-color:var(--color-accent);transform:none;box-shadow:none;}
 @media(hover:hover){html.v1 a.catalogue-buy-link:hover{color:#fff;background:var(--catalogue-deep);border-color:var(--color-accent);transform:none;box-shadow:none;}}
 @media(max-width:640px){html.v1 a.catalogue-buy-link{min-height:44px;}}
-html.v1 .catalogue-rating a{color:#1f2a37;text-decoration:none;font:500 .85rem/1.4 var(--font-ui);}
 html.v1 .catalogue-price-range__fields{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;}
 html.v1 .catalogue-price-range__hint{margin:0 0 .5rem;font-size:.78rem;line-height:1.4;}
 html.v1 .catalogue-price-range__format{display:grid;gap:.2rem;margin-bottom:.5rem;font-size:.78rem;}
@@ -253,7 +249,6 @@ html.v1 .reading-catalogue .catalogue-index__bio{color:var(--catalogue-ink);opac
 html.v1 .catalogue-card .catalogue-when{flex-direction:column;align-items:flex-start;gap:0;}
 html.v1 .catalogue-card .catalogue-novelty{font-size:1.15rem;line-height:1.3;}
 html.v1 .catalogue-card .catalogue-novelty+.catalogue-date::before{content:none;}
-html.v1 .catalogue-card .catalogue-stars{font-size:11px;letter-spacing:0;}
 html.v1 .catalogue-formats{margin:0 0 .9rem;}
 html.v1 .catalogue-formats__audible{margin:.35rem 0 0;font:400 .75rem/1.4 var(--font-ui);}
 html.v1 .catalogue-formats__audible small{font:inherit;}
@@ -319,7 +314,8 @@ html.v1 .catalogue-faq details{margin:.5rem 0;}
 html.v1 .catalogue-author-toc{margin:1.5rem 0;padding:.75rem 1rem;border-left:2px solid var(--catalogue-blue);}
 html.v1 .catalogue-author-toc p{margin:0 0 .35rem;font-weight:600;}
 html.v1 .catalogue-author-toc ul{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;list-style:none;margin:0;padding:0;}
-html.v1 .catalogue-author-toc a{display:inline-flex;align-items:center;min-height:24px;}
+html.v1 .catalogue-author-toc li{min-width:0;}
+html.v1 .catalogue-author-toc a{display:inline-flex;align-items:center;min-height:24px;min-width:0;overflow-wrap:anywhere;}
 html.v1 .catalogue-author-start a,html.v1 .catalogue-author-works a{display:inline-block;min-height:24px;line-height:24px;}
 /* Un enlace inline-block/inline-flex mide lo que su palabra más larga: */
 html.v1 .reading-catalogue :is(li,p,dd,dt,strong,small,h2,h3,h4)>a{max-width:100%;}
@@ -765,28 +761,25 @@ html.v1 .reading-catalogue .catalogue-show-only--grandes[hidden]{display:none;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-badge{position:absolute;z-index:2;max-width:calc(100% - 12px);padding:.2rem .45rem;border-radius:3px;font:700 .62rem/1.25 var(--font-ui);letter-spacing:.04em;pointer-events:none;box-shadow:0 1px 3px rgba(23,20,18,.18);}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-badge--bestseller{top:6px;left:6px;border:1px solid #c7861a;background:#fff1cc;color:#5c3d00;text-transform:uppercase;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-badge--edition{bottom:6px;left:6px;border:1px solid rgba(23,20,18,.25);background:rgba(255,255,255,.94);color:var(--color-text);}
-html.v1 .catalogue-rating-line{display:flex;align-items:center;gap:.35rem;margin:.15rem 0 .35rem;color:var(--color-muted);font:600 var(--text-xs)/1.2 var(--font-ui);font-variant-numeric:tabular-nums;}
-html.v1 .catalogue-rating-line__icons{position:relative;display:inline-block;font-size:.95rem;line-height:1;letter-spacing:.05em;}
-html.v1 .catalogue-rating-line__icons::before{content:'★★★★★';color:#cfcac2;}
-html.v1 .catalogue-rating-line__fill{position:absolute;inset:0 auto 0 0;width:0;overflow:hidden;white-space:nowrap;}
-html.v1 .catalogue-rating-line__fill::before{content:'★★★★★';color:#B99A63;}
-html.v1 .catalogue-rating-line__icons[data-half="1"] .catalogue-rating-line__fill{width:10%;}
-html.v1 .catalogue-rating-line__icons[data-half="2"] .catalogue-rating-line__fill{width:20%;}
-html.v1 .catalogue-rating-line__icons[data-half="3"] .catalogue-rating-line__fill{width:30%;}
-html.v1 .catalogue-rating-line__icons[data-half="4"] .catalogue-rating-line__fill{width:40%;}
-html.v1 .catalogue-rating-line__icons[data-half="5"] .catalogue-rating-line__fill{width:50%;}
-html.v1 .catalogue-rating-line__icons[data-half="6"] .catalogue-rating-line__fill{width:60%;}
-html.v1 .catalogue-rating-line__icons[data-half="7"] .catalogue-rating-line__fill{width:70%;}
-html.v1 .catalogue-rating-line__icons[data-half="8"] .catalogue-rating-line__fill{width:80%;}
-html.v1 .catalogue-rating-line__icons[data-half="9"] .catalogue-rating-line__fill{width:90%;}
-html.v1 .catalogue-rating-line__icons[data-half="10"] .catalogue-rating-line__fill{width:100%;}
+html.v1 .catalogue-rating-line{min-width:0;overflow-wrap:anywhere;margin:0 0 .15rem;color:var(--catalogue-ink);font:600 .85rem/1.4 var(--font-ui);font-variant-numeric:tabular-nums;}
+html.v1 .catalogue-rating-line a{max-width:100%;display:inline-flex;flex-wrap:wrap;align-items:center;gap:0 .4rem;min-height:24px;color:inherit;text-decoration:none;}
+html.v1 .catalogue-rating-line a:hover{text-decoration:underline;text-underline-offset:3px;}
+html.v1 .catalogue-rating-line a>*{min-width:0;}
+/* Un solo texto pintado con degradado hasta la nota; con el texto al 200 % en móvil la columna mide menos que las cinco
+   estrellas: se recortan dentro de su hueco y la cifra sigue entera. */
+html.v1 .catalogue-rating-line__icons{--nota:0%;display:inline-block;max-width:100%;overflow:hidden;white-space:nowrap;font-size:1.05rem;line-height:1;letter-spacing:.05em;}
+html.v1 .catalogue-rating-line__icons::before{content:'★★★★★';display:inline-block;background:linear-gradient(90deg,#f0a500 var(--nota),#cfcac2 var(--nota));-webkit-background-clip:text;background-clip:text;color:transparent;}
+html.v1 .catalogue-rating-line__icons[data-half="1"]{--nota:10%;}
+html.v1 .catalogue-rating-line__icons[data-half="2"]{--nota:20%;}
+html.v1 .catalogue-rating-line__icons[data-half="3"]{--nota:30%;}
+html.v1 .catalogue-rating-line__icons[data-half="4"]{--nota:40%;}
+html.v1 .catalogue-rating-line__icons[data-half="5"]{--nota:50%;}
+html.v1 .catalogue-rating-line__icons[data-half="6"]{--nota:60%;}
+html.v1 .catalogue-rating-line__icons[data-half="7"]{--nota:70%;}
+html.v1 .catalogue-rating-line__icons[data-half="8"]{--nota:80%;}
+html.v1 .catalogue-rating-line__icons[data-half="9"]{--nota:90%;}
+html.v1 .catalogue-rating-line__icons[data-half="10"]{--nota:100%;}
 /* Ficha: nota de Amazon junto al botón de compra (D4, tarea 9; solo con dato de 30 días o menos). */
-html.v1 .catalogue-amazon-rating{display:grid;gap:.15rem;margin:.75rem 0 1rem;font-family:var(--font-ui);}
-html.v1 .catalogue-amazon-rating__score{display:flex;align-items:baseline;gap:.4rem;margin:0;color:var(--color-text);}
-html.v1 .catalogue-amazon-rating__score strong{font:700 2rem/1 var(--font-ui);color:var(--catalogue-ink);font-variant-numeric:tabular-nums;}
-html.v1 .catalogue-amazon-rating__score span{font-size:.95rem;}
-html.v1 .catalogue-amazon-rating__meta{margin:0;color:var(--color-muted);font-size:var(--text-xs);}
-html.v1 .catalogue-amazon-rating__link{display:inline-flex;align-items:center;gap:.3em;min-height:44px;width:fit-content;color:var(--color-accent);text-decoration:underline;text-underline-offset:2px;font-size:.9rem;}
 /* Formatos (tapa dura, Kindle, Kindle Unlimited, Audible…) con aspecto de enlace: azul y subrayado. */
 html.v1 .catalogue-format>span:first-child,html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format>span:first-child{color:var(--color-accent);text-decoration:underline;text-underline-offset:2px;}
 html.v1 a.catalogue-format:hover>span:first-child,html.v1 a.catalogue-format:focus-visible>span:first-child{color:var(--color-accent-hover);text-decoration-thickness:2px;}
@@ -813,16 +806,21 @@ html.v1 .catalogue-editions__table[data-editions-scroll] :is(th[scope="row"],the
 @media (max-width:700px){html.v1 .catalogue-editions__table{width:auto;min-width:100%;}html.v1 .catalogue-editions__table :is(thead th,td){width:10rem;min-width:10rem;}html.v1 .catalogue-editions__table th[scope="row"]{width:7rem;min-width:7rem;}html.v1 .catalogue-editions__table :is(th[scope="row"],thead td:first-child){position:sticky;left:0;z-index:1;box-shadow:1px 0 0 var(--catalogue-rule);}}
 html.v1 .catalogue-editions-faq{margin-block:2rem;}
 /* Tarjetas iguales (diseño aprobado por David el 23/12/2026, maqueta «Tarjetas iguales», todo a la izquierda): todas
-   miden lo mismo. Título en un hueco fijo de 2 líneas (1 línea: centrada en vertical); autores, editorial, estrellas
+   miden lo mismo. Título en un hueco fijo de 2 líneas (1 línea: centrada en vertical); fecha y nota, autores, editorial
    y etiquetas en 1 línea; la sinopsis llena lo que queda hasta los precios y corta en la última línea entera. Cada
-   bloque tiene altura fija, así que la tarjeta solo varía con las filas de precio (37 px; 45 px en móvil) y con la
-   línea de estrellas (opcional desde D4 tarea 9, 23 px): la sinopsis recibe lo que falte. Mínimos elegidos para que
-   sobren menos de 8 px: escritorio 3 formatos = 6 líneas justas, 4 formatos = 4 líneas (+3 px); móvil 4 formatos =
-   4 líneas justas, 3 = 6 (+5 px). Vista Kindle o Audiolibros: una sola fila de precio. Precios, sin tocar. */
-html.v1 .catalogue-card[data-card="libro"]{--card-syn4:calc(6 * 1.55em - 37px);--card-syn3:calc(6 * 1.55em);--card-syn1:calc(9 * 1.55em);--card-star:0px;}
-html.v1 .catalogue-card[data-card="libro"]:not(:has(.catalogue-rating-line)){--card-star:1.45rem;}
-@media(max-width:640px){html.v1 .catalogue-card[data-card="libro"]{--card-syn4:calc(4 * 1.55em);--card-syn3:calc(4 * 1.55em + 45px);--card-syn1:calc(10 * 1.55em);}}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-when,html.v1 .catalogue-card[data-card="libro"] .catalogue-when:empty{display:block;min-height:1.4em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+   bloque tiene altura fija, así que la tarjeta solo varía con las filas de precio (37 px; 45 px en móvil): 3 formatos =
+   7 líneas de sinopsis, 4 formatos = 5. Vista Kindle o Audiolibros: una sola fila de precio. La nota va en la línea de
+   la fecha, a la derecha (David, 24/12): no ocupa altura. Precios, sin tocar. */
+html.v1 .catalogue-card[data-card="libro"]{--card-syn4:calc(6 * 1.55em - 37px + 1.45rem);--card-syn3:calc(6 * 1.55em + 1.45rem);--card-syn1:calc(9 * 1.55em + 1.45rem);}
+@media(max-width:640px){html.v1 .catalogue-card[data-card="libro"]{--card-syn4:calc(4 * 1.55em + 1.45rem);--card-syn3:calc(4 * 1.55em + 45px + 1.45rem);--card-syn1:calc(10 * 1.55em + 1.45rem);}}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-when,html.v1 .catalogue-card[data-card="libro"] .catalogue-when:empty{display:flex;flex-flow:row nowrap;align-items:center;gap:.35rem;min-height:1.4em;overflow:hidden;white-space:nowrap;container-type:inline-size;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-date{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;}
+/* La fecha larga y la nota no caben juntas en una columna estrecha: ahí se ve la corta («30 sep 2026»), en todas las
+   tarjetas de la rejilla, y el texto accesible sigue siendo el largo. */
+@container (max-width:14.75rem){html.v1 .catalogue-card[data-card="libro"] .catalogue-date[data-corta]{font-size:0;}html.v1 .catalogue-card[data-card="libro"] .catalogue-date[data-corta]::after{content:attr(data-corta);font-size:var(--text-xs);}}
+@container (max-width:9rem){html.v1 .catalogue-card[data-card="libro"] .catalogue-date[data-corta]::after,html.v1 .catalogue-card[data-card="libro"] .catalogue-card-rating{font-size:.68rem;letter-spacing:0;}}
+html.v1 .catalogue-card-rating{display:inline-flex;flex:none;align-items:center;gap:.2rem;margin-left:auto;color:var(--color-text);font:600 var(--text-xs)/1.4 var(--font-ui);letter-spacing:0;font-variant-numeric:tabular-nums;}
+html.v1 .catalogue-card-rating__star{color:#f0a500;font-size:1.15em;line-height:1;}
 html.v1 .catalogue-card[data-card="libro"] h3{display:flex;align-items:center;min-height:2.2em;text-align:left;}
 html.v1 .catalogue-card[data-card="libro"] h3 a{display:-webkit-box;min-width:0;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
@@ -830,21 +828,14 @@ html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{height:24px;align-i
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a{font-weight:400;text-decoration:underline;text-decoration-color:rgba(23,20,18,.28);}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a:hover{color:var(--color-accent);text-decoration-color:currentColor;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>a{display:block;line-height:24px;}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-rating-line{min-height:.95rem;flex-wrap:nowrap;white-space:nowrap;overflow:hidden;}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-rating-line>span{flex:none;}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-rating-line>span:last-child{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact{flex-wrap:wrap;height:24px;overflow:hidden;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact li{min-width:0;max-width:100%;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact :is(a,span){max-width:100%;overflow:hidden;white-space:nowrap;}
 /* La caja de la sinopsis mide sus líneas justas (sin asomar la siguiente) y lo que sobra del hueco va a su margen. */
-html.v1 .catalogue-card[data-card="libro"] .catalogue-card__description{--syn-min:calc(var(--card-syn4) + var(--card-star));--syn-lines:4;flex:none;height:calc(var(--syn-lines) * 1.55em);margin-bottom:calc(var(--syn-min) - var(--syn-lines) * 1.55em);overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--syn-lines);line-clamp:var(--syn-lines);}
-html.v1 .catalogue-card[data-card="libro"]:not(:has(.catalogue-rating-line)) .catalogue-card__description{--syn-lines:5;}
-html.v1 .catalogue-card[data-card="libro"]:not(:has(.catalogue-formats--card li:nth-child(4))) .catalogue-card__description{--syn-min:calc(var(--card-syn3) + var(--card-star));--syn-lines:6;}
-html.v1 .catalogue-card[data-card="libro"]:not(:has(.catalogue-formats--card li:nth-child(4))):not(:has(.catalogue-rating-line)) .catalogue-card__description{--syn-lines:7;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-card__description{--syn-min:var(--card-syn4);--syn-lines:5;flex:none;height:calc(var(--syn-lines) * 1.55em);margin-bottom:calc(var(--syn-min) - var(--syn-lines) * 1.55em);overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--syn-lines);line-clamp:var(--syn-lines);}
+html.v1 .catalogue-card[data-card="libro"]:not(:has(.catalogue-formats--card li:nth-child(4))) .catalogue-card__description{--syn-min:var(--card-syn3);--syn-lines:7;}
 /* [data-card][data-card]: más específico que las reglas de 3 formatos de arriba (en esta vista se ve una sola fila). */
-html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audiolibro"]) .catalogue-card[data-card="libro"][data-card] .catalogue-card__description{--syn-min:calc(var(--card-syn1) + var(--card-star));--syn-lines:9;}
-html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audiolibro"]) .catalogue-card[data-card="libro"][data-card]:not(:has(.catalogue-rating-line)) .catalogue-card__description{--syn-lines:10;}
+html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audiolibro"]) .catalogue-card[data-card="libro"][data-card] .catalogue-card__description{--syn-min:var(--card-syn1);--syn-lines:10;}
 @media(max-width:640px){
-html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audiolibro"]) .catalogue-card[data-card="libro"][data-card] .catalogue-card__description{--syn-lines:10;}
-html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audiolibro"]) .catalogue-card[data-card="libro"][data-card]:not(:has(.catalogue-rating-line)) .catalogue-card__description{--syn-lines:11;}
+html.v1 .reading-catalogue:is([data-format-mode="ebook"],[data-format-mode="audiolibro"]) .catalogue-card[data-card="libro"][data-card] .catalogue-card__description{--syn-lines:11;}
 }

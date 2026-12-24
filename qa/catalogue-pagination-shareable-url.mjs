@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
+import {readFileSync} from 'node:fs';
 
 const BASE=(process.env.QA_ORIGIN||process.env.SITE_BASE_URL||'http://127.0.0.1:4173').replace(/\/$/,'');
 const route='/recomendaciones/';
@@ -10,6 +11,27 @@ const snapshotNow=page=>page.evaluate(()=>[...document.querySelectorAll('[data-c
 try {
   const context=await browser.newContext();
   await context.addInitScript(()=>localStorage.setItem('nl-popup-ts',String(Date.now())));
+  // QA_LOCAL_JS=assets/reading-catalogue.js: sirve ese JS en lugar del publicado (probar un arreglo con datos reales).
+  if(process.env.QA_LOCAL_JS){const body=readFileSync(process.env.QA_LOCAL_JS,'utf8');await context.route(/\/assets\/reading-catalogue\.js(\?|$)/,r=>r.fulfill({contentType:'application/javascript; charset=utf-8',body}));}
+
+  // Antes del primer toque (QA 24/12): /kindle/ y /audiolibros/ no tenían paginador hasta tocar un control (48 libros
+  // y nada más), y la página 1 decía «de 544» con 504 páginas en la vista. Sin forzar la hidratación: tal cual llega.
+  for(const path of [route,route+'kindle/',route+'audiolibros/']){
+    const page=await context.newPage();
+    const res=await page.goto(BASE+path,{waitUntil:'load'});
+    if(path!==route&&res?.status()===404){await page.close();continue;}
+    const info=()=>page.evaluate(()=>{const root=document.querySelector('[data-reading-catalogue]');const nav=[...document.querySelectorAll('.catalogue-pagination')].find(n=>!n.hidden&&n.offsetParent!==null);return{total:Number((document.querySelector('[data-catalogue-count]')?.textContent||'').replace(/\D/g,'')),size:Number(root?.dataset.cataloguePageSize)||0,nav:nav?.querySelector('.catalogue-pagination__position')?.textContent||'',ids:[...document.querySelectorAll('[data-catalogue-book]')].filter(c=>c.offsetParent!==null).map(c=>c.dataset.bookId)};});
+    const s=await info();
+    if(!s.size||s.total<=s.size){await page.close();continue;}
+    const pages=Math.ceil(s.total/s.size);
+    assert.equal(s.nav,`Página 1 de ${pages}`,`${path}: antes de tocar nada, el paginador dice «${s.nav}» y la vista tiene ${s.total} libros (${pages} páginas)`);
+    await page.locator('.catalogue-pagination:visible a').filter({hasText:'Siguiente'}).first().click();
+    await page.waitForFunction(p=>[...document.querySelectorAll('.catalogue-pagination')].some(n=>!n.hidden&&n.textContent.includes(`Página 2 de ${p}`)),pages,{timeout:60000});
+    const s2=await info();
+    assert.ok(s2.ids.length&&!s2.ids.some(id=>s.ids.includes(id)),`${path}: «Siguiente» antes de hidratar no pasa a otros libros`);
+    await page.close();
+  }
+
   const first=await context.newPage();
   await first.goto(BASE+route,{waitUntil:'domcontentloaded'});
   await first.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });

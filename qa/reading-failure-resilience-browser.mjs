@@ -92,12 +92,7 @@ async function runCase(width,mode){
       assert.equal(page.url(),before,'Market result must preserve the shareable URL');
       assert.deepEqual(await visible(page),[selected.id],'Market failure must not reset or hide the result');
       assert.equal(await page.locator('[data-price-book]:visible').count(),0,'No fabricated price after failed or empty market response');
-      const ratings = await page.locator('[data-rating-book]').evaluateAll(boxes => boxes.map(box => ({
-        text: box.textContent.trim(),
-        label: box.querySelector('a')?.getAttribute('aria-label'),
-        fill: box.querySelector('.catalogue-stars')?.style.getPropertyValue('--rating')
-      })));
-      assert(ratings.every(r => !r.text || (r.text === 'Goodreads · ver opiniones' && !r.fill && !r.label)),'Without verified ratings only a neutral Goodreads link may appear, never a 0/5 score');
+      assert.equal(await page.locator('[data-rating-book], .catalogue-stars').count(),0,'Without verified ratings no score box may appear');
       assert.equal(await page.locator('[data-filter="valoracion"]').count(),0,'Sin filtro de valoración: la API no da notas');
       assert(await page.locator('[data-filter="precio_max"]').isEnabled(),'Static Amazon price filtering stays available without market data');
       const maximum = Math.ceil(Math.min(...(selected.formatos_compra||[]).map(o=>o.precio_centimos).filter(Boolean)) / 100);

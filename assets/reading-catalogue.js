@@ -601,7 +601,7 @@ const readingOffers = (() => {
   const rankFor = id => ranksIndex.get(id)?.posicion ?? null;
   const ratingSource = r => ['google_books', 'hardcover', 'amazon'].includes(r.fuente) ? r.fuente : !r.fuente || r.fuente === 'goodreads' ? 'goodreads' : null;
   const validRating = r => {
-    if (!fresh(r, 720) || !Number.isFinite(r.puntuacion) || r.puntuacion < 1 || r.puntuacion > 5 || !Number.isSafeInteger(r.numero_valoraciones) || r.numero_valoraciones < 5) return false;
+    if (!fresh(r, 720) || !Number.isFinite(r.puntuacion) || r.puntuacion < 1 || r.puntuacion > 5 || !Number.isSafeInteger(r.numero_valoraciones) || r.numero_valoraciones < (r.fuente === 'amazon' ? 1 : 5)) return false;
     const source = ratingSource(r);
     if (source === 'goodreads') return Boolean(safeURL(r.url, ['www.goodreads.com', 'goodreads.com'], /^\/book\/show\/\d/));
     if (source === 'google_books') { const link = safeURL(r.url, ['books.google.com'], /^\/books$/); return Boolean(link && /^[A-Za-z0-9_-]{1,150}$/.test(link.searchParams.get('id') || '')); }
@@ -613,6 +613,14 @@ const readingOffers = (() => {
   const discount = o => Number.isSafeInteger(o.precio_referencia_centimos) && o.precio_referencia_centimos > o.precio_centimos ? Math.round((o.precio_referencia_centimos - o.precio_centimos) / o.precio_referencia_centimos * 100) : 0;
 
   const offersFor = id => (offersIndex.get(id) || []).filter(o => fresh(o, 24));
+  // «Mejor valorados»: la misma nota de Amazon que enseña la tarjeta. A igual nota, antes la que tiene más votos; con
+  // menos de 5 votos la nota dice poco y va detrás de las demás.
+  const amazonRating = id => ratingsIndex.get(id)?.find(r => r.fuente === 'amazon' && fresh(r, 720));
+  const byRating = (a, b) => {
+    const x = amazonRating(a), y = amazonRating(b);
+    if (!x || !y) return x ? -1 : y ? 1 : 0;
+    return (y.numero_valoraciones >= 5) - (x.numero_valoraciones >= 5) || y.puntuacion - x.puntuacion || y.numero_valoraciones - x.numero_valoraciones;
+  };
   const ratingFor = id => (ratingsIndex.get(id) || []).find(r => fresh(r, 720));
   const madridDate = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' });
   let dateMinute = -1, dateValue;
@@ -958,20 +966,7 @@ const readingOffers = (() => {
     const min = v.precio_min ? Math.round(Number(v.precio_min) * 100) : 0, max = v.precio_max ? Math.round(Number(v.precio_max) * 100) : Infinity, formats = priceFormats(v);
     return [...formatPrices(card)].some(([f, c]) => (!formats.length || formats.includes(f)) && c >= min && c <= max);
   };
-  function renderRatingBoxes(scope) {
-    for (const box of scope.querySelectorAll('[data-rating-book]')) {
-      if (box.dataset.ratingDone) continue;
-      box.dataset.ratingDone = 'true';
-      const isbn = /^\d{13}$/.test(box.dataset.isbn || '') && box.dataset.isbn;
-      box.replaceChildren(); box.hidden = Boolean(box.closest('.catalogue-card')) || !isbn;
-      if (box.hidden) continue;
-      const ref = document.createElement('a'); ref.target = '_blank'; ref.rel = 'noopener noreferrer'; ref.className = 'catalogue-rating__ref';
-      ref.href = 'https://www.goodreads.com/search?q=' + isbn; ref.dataset.ratingState = 'unavailable'; ref.textContent = 'Goodreads · ver opiniones';
-      box.append(ref);
-    }
-  }
-
-  const fillCard = (card, html) => { card.style.minHeight = ''; card.innerHTML = html; pruneOffers(card); renderNovelty(card); renderRatingBoxes(card); };
+  const fillCard = (card, html) => { card.style.minHeight = ''; card.innerHTML = html; pruneOffers(card); renderNovelty(card); };
   const materialize = card => {
     const lazy = lazyCards.get(card);
     if (lazy === undefined) return;
@@ -1001,7 +996,6 @@ const readingOffers = (() => {
       ratingsIndex.get(rating.libro_id).push(rating);
     }
 
-    renderRatingBoxes(root);
     for (const f of root.querySelectorAll('[data-market-control]')) {
       f.disabled = !(f.dataset.marketControl === 'offers' && hasDiscounts) && !market[f.dataset.marketControl].some(f.dataset.marketControl === 'offers' ? validOffer : validRating);
       f.closest('label').hidden = f.disabled;
@@ -1011,8 +1005,9 @@ const readingOffers = (() => {
     let best = 0;
     for (const card of cards) if (card.dataset.formatDiscounts || offersIndex.has(card.dataset.bookId)) for (const o of matchingOffers(card, {})) if (o.pct > best) best = o.pct;
     for (const o of root.querySelectorAll('[data-filter="descuento"] option')) if (o.value) o.disabled = !readingOffers.pending && Number(o.value) > best;
-    const valid = {offers: validOffer, ratings: validRating, sales_ranks: validRank};
-    for (const o of root.querySelectorAll('[data-sort-market]')) { const k = o.dataset.sortMarket; o.disabled = !market[k]?.some(valid[k]); o.hidden = o.disabled && k === 'sales_ranks'; }
+    // «Mejor valorados» ordena por la nota de Amazon de los últimos 30 días (compareRatings): sin ninguna, no se ofrece.
+    const valid = {offers: validOffer, ratings: r => validRating(r) && r.fuente === 'amazon' && fresh(r, 720), sales_ranks: validRank};
+    for (const o of root.querySelectorAll('[data-sort-market]')) { const k = o.dataset.sortMarket; o.disabled = !market[k]?.some(valid[k]); o.hidden = o.disabled; }
     for (const f of fields) if ((f.disabled || (f.tagName === 'SELECT' && f.selectedOptions[0]?.disabled)) && f.value) setField(f, f.dataset.filter === 'orden' ? 'editorial' : '');
 
   }
@@ -1258,7 +1253,7 @@ const readingOffers = (() => {
         case 'libros_desc': return nullable(Number(a.dataset.books) || null, Number(b.dataset.books) || null, true) || nullable(dateOf(a), dateOf(b), true);
         case 'destacados': return (Number(b.dataset.score) || 0) - (Number(a.dataset.score) || 0) || nullable(dateOf(a), dateOf(b), true);
         case 'nacimiento_asc': case 'nacimiento_desc': return nullable(Number(a.dataset.born) || null, Number(b.dataset.born) || null, v.orden === 'nacimiento_desc');
-        case 'valoracion_desc': return nullable(ratingFor(a.dataset.bookId)?.puntuacion ?? null, ratingFor(b.dataset.bookId)?.puntuacion ?? null, true);
+        case 'valoracion_desc': return byRating(a.dataset.bookId, b.dataset.bookId) || nullable(dateOf(a), dateOf(b), true);
         default: return 0;
       }
     };
@@ -1296,7 +1291,7 @@ const readingOffers = (() => {
       if (grid.children.length !== els.length || els.some((el, i) => grid.children[i] !== el)) {
         const added = els.filter(el => el.parentNode !== grid);
         grid.replaceChildren(...els);
-        for (const el of added) { pruneOffers(el); renderNovelty(el); renderRatingBoxes(el); }
+        for (const el of added) { pruneOffers(el); renderNovelty(el); }
       }
       for (const el of els) if (el.hidden) el.hidden = false;
     }
@@ -1469,6 +1464,35 @@ const readingOffers = (() => {
     if (legacy > 0 && since && !since.value) { const [y, m, d] = madridDate.format(new Date()).split('-').map(Number); since.value = new Date(Date.UTC(y, m - 1, d - legacy)).toISOString().slice(0, 10); }
     apply(false);
   }
+  // Paginador de la página 1 antes de hidratar (ver su llamada): mismas clases que el estático, páginas de la vista
+  // que se ve (recuento pregenerado / tamaño de página) y enlaces #pagina=N en la ruta actual.
+  function renderPrePager() {
+    const grid = root.querySelector('.catalogue-grid'), total = Number((root.querySelector('[data-catalogue-count]')?.textContent || '').replace(/\D/g, ''));
+    const pages = Math.ceil(total / pageSize);
+    if (!grid || !(pages > 1) || root.querySelector('[data-catalogue-pagination]') || Number(staticNav?.dataset.cataloguePageCount) === pages) return null;
+    const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+    const link = (text, page, cls) => { const a = el('a', cls, text); a.href = location.pathname + '#pagina=' + page; return a; };
+    const nav = el('nav', 'catalogue-pagination'); nav.dataset.cataloguePagination = ''; nav.setAttribute('aria-label', 'Páginas del catálogo');
+    const prev = el('span', 'catalogue-pagination__step', '← Anterior'); prev.setAttribute('aria-disabled', 'true');
+    const numbers = el('span', 'catalogue-pagination__pages'), current = el('span', '', '1'); current.setAttribute('aria-current', 'page');
+    numbers.append(current);
+    // Ventana de la página 1 (pager_window en el generador): 1 2 … N.
+    for (const page of pages > 3 ? [2, 0, pages] : pages === 3 ? [2, 3] : [2]) {
+      if (!page) { const gap = el('span', 'catalogue-pagination__gap', '…'); gap.setAttribute('aria-hidden', 'true'); numbers.append(gap); continue; }
+      const a = link(String(page), page); a.setAttribute('aria-label', 'Página ' + page); numbers.append(a);
+    }
+    nav.append(prev, numbers, link('Siguiente →', 2, 'catalogue-pagination__step'), el('span', 'catalogue-pagination__position sr-only', 'Página 1 de ' + pages));
+    // Como el paginador estático (goPage): tras pulsar, el título del listado sube a la vista.
+    nav.addEventListener('click', event => {
+      if (hydrated || !event.target.closest?.('a[href]') || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
+      if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'}); }
+    });
+    if (staticNav) staticNav.hidden = true;
+    grid.after(nav);
+    return nav;
+  }
+
   function renderPagination(pages) {
     if (!form) return;
 
@@ -1649,6 +1673,11 @@ const readingOffers = (() => {
     // Lo pesado de hidratar (leer el índice) espera a que acabe el toque y se pinte su respuesta: con el índice ya en la
     // caché, leerlo entre el pointerdown y el click retrasaba el click y con él el INP del primer toque (23/12).
     let released = Promise.resolve();
+    // Paginador antes de hidratar (QA del catálogo, 24/12): /kindle/ y /audiolibros/ no traen paginador estático y, hasta
+    // tocar un control, no había forma de pasar de la página 1 (48 de 7.784). La primera página trae el del catálogo
+    // entero (con los próximos: «de 544» cuando la vista tiene 504). Se pinta ya el de la vista que se ve, con enlaces
+    // #pagina=N: el hashchange hidrata y abre esa página, y renderPagination reutiliza este nav al acabar.
+    const preNav = !location.hash.slice(1) && !resume ? renderPrePager() : null;
     if (!location.hash.slice(1) && !resume) await new Promise(resolve => {
       const events = ['pointerdown', 'focusin', 'keydown'], controls = 'input, select, textarea, button, summary, label, [data-catalogue-view]';
       const go = event => {
@@ -1688,6 +1717,8 @@ const readingOffers = (() => {
     const hydratedOk = await hydrate(() => released.then(afterPaint));
     root.classList.remove('catalogue-is-loading'); root.querySelector('.catalogue-grid')?.removeAttribute('aria-busy');
     if (!hydratedOk) {
+      // Sin índice, los enlaces #pagina=N no llevan a nada: vuelve el paginador estático (si lo hay).
+      if (preNav) { preNav.remove(); if (staticNav) staticNav.hidden = false; }
       // «Ver resultados» vive en el fieldset: deshabilitado, el lector quedaba atrapado.
       // Si va a recargarse, los controles siguen vivos hasta cerrar el panel.
       if (!reloadPending) { enableControls(false); const open = document.querySelector('[data-catalogue-refine]'); if (open?.open) open.close(); }
