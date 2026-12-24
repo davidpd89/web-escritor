@@ -27,6 +27,19 @@ class TaxonomyTests(unittest.TestCase):
         self.assertNotIn('tema-cocina-vegetal', self.ids(palabras_clave=['vegetal'], titulo='Poemas'))
         self.assertIn('tema-cocina-vegetal', self.ids(palabras_clave=['recetas', 'vegetal'], titulo='Verde'))
 
+    def test_habits_in_title_alone_is_not_self_help(self):
+        # «Los extraños hábitos de Tsumiki Ogami 05» (manga de Ivrea) salía como desarrollo personal (24/12).
+        self.assertNotIn('desarrollo-personal', self.ids(palabras_clave=[], titulo='Los extraños habitos de tsumiki ogami 05'))
+        self.assertIn('desarrollo-personal', self.ids(palabras_clave=['autoayuda'], titulo='El poder de los hábitos'))
+
+    def test_weak_title_word_does_not_keep_amazon_genre_without_subject(self):
+        from reading_taxonomy import rule_supported
+        book = {'fuente_bibliografica_url': 'https://www.amazon.es/dp/B0HWDTG63Q',
+                'titulo': 'Los extraños habitos de tsumiki ogami 05', 'descripcion_breve': 'Edición de Ivrea.'}
+        self.assertFalse(rule_supported(book, 'desarrollo-personal'))
+        self.assertTrue(rule_supported(dict(book, titulo='Crecimiento personal'), 'desarrollo-personal'))
+        self.assertTrue(rule_supported(dict(book, titulo='Sin pistas'), 'desarrollo-personal'))  # género del nodo
+
     def test_no_signal_means_no_extra_category_and_cap_applies(self):
         self.assertEqual(self.ids(palabras_clave=['otros'], titulo='Algo'), [])
         many = keyword_list('thriller,fantasia,romance,terror,aventura,humor,poesia,familia,amistad,venganza')

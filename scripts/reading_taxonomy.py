@@ -99,12 +99,22 @@ def own_keywords(record: dict) -> list[str]:
     return kept
 
 
+# Palabras que valen como materia pero no solas en el título: «Los extraños hábitos de Tsumiki Ogami 05» (manga de
+# Ivrea, 24/12) salía como desarrollo personal. Los libros de hábitos de verdad traen «autoayuda» en su materia.
+TITLE_WEAK_WORDS = re.compile(r'\bhabitos\b')
+
+
+def title_backs(pattern: str, own_text: str) -> bool:
+    """El título o la colección respaldan la regla sin contar las palabras débiles."""
+    return bool(re.search(pattern, TITLE_WEAK_WORDS.sub(' ', own_text)))
+
+
 def rule_allowed(kind: str, pattern: str, subject_text: str, own_text: str) -> bool:
     """Una regla vale si la respalda la materia/palabra clave o, salvo los temas, el título o la colección.
 
     Un tema por el título solo es una palabra suelta («Una conspiración de monstruos encantadores» no es un libro de
     política). Las temporadas no pasan por aquí: solo el título o la colección (ver SEASONS)."""
-    return bool(re.search(pattern, subject_text) or (kind != 'tematica' and re.search(pattern, own_text)))
+    return bool(re.search(pattern, subject_text) or (kind != 'tematica' and title_backs(pattern, own_text)))
 
 
 def extra_categories(record: dict) -> list[tuple[str, str, str]]:
@@ -297,9 +307,12 @@ def rule_supported(book: dict, ident: str) -> bool:
     if ident not in RULE_OF or AMAZON_SOURCE not in (book.get('fuente_bibliografica_url') or ''):
         return True
     subjects = subject_text(book)
-    if not subjects and RULE_OF[ident][1] == 'genero':
-        return True  # altas antiguas sin materia: el género del nodo es la única pista que hay
     own = normalize_text(' , '.join([book.get('coleccion') or '', book.get('titulo') or '']))
+    if not subjects and RULE_OF[ident][1] == 'genero':
+        # Altas antiguas sin materia: el género del nodo es la única pista que hay, salvo si la etiqueta solo la
+        # puso una palabra débil del título (TITLE_WEAK_WORDS).
+        pattern = RULE_OF[ident][0]
+        return not re.search(pattern, own) or title_backs(pattern, own)
     return rule_allowed(RULE_OF[ident][1], RULE_OF[ident][0], subjects, own)
 
 
