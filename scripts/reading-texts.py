@@ -2150,11 +2150,51 @@ def after_publish(code, owed, clock):
     return (owed if code else 0), 0
 
 
+def hora_fija_vigente(horas, now):
+    """La última hora de --publish-at ya alcanzada (hoy o, si aún no llegó ninguna, ayer), como 'AAAA-MM-DD HH'."""
+    for dias in (0, 1):
+        pasadas = [h for h in horas if dias or h <= now.hour]
+        if pasadas:
+            return f'{now - timedelta(days=dias):%Y-%m-%d} {max(pasadas):02d}'
+    return ''
+
+
 def publish_due(args, now, last):
-    """Toca publicar: a una de las horas de --publish-at (Madrid), una vez por hora y día, o al llegar a --publish-every."""
+    """Toca publicar: a una de las horas de --publish-at (Madrid), una vez por hora fija, o al llegar a --publish-every.
+
+    24/12: el 22/12 el bucle se colgó antes de las 21 h y el 23/12 arrancó a las 22:35; con «now.hour == 21» se perdieron
+    dos publicaciones con los textos guardados. Ahora una hora fija ya pasada que no se publicó se recupera al momento.
+    """
     if args.publish_at:
-        return now.hour in args.publish_at and now.strftime('%Y-%m-%d %H') != last
+        return hora_fija_vigente(args.publish_at, now) > last
     return bool(args.publish_every)
+
+
+def publicacion_path(state_path):
+    """Junto al estado del bucle: la última hora publicada y los textos guardados que aún no salieron."""
+    path = Path(state_path)
+    return path.with_name(path.stem + '.publicacion.json')
+
+
+def leer_publicacion(path):
+    """(última hora publicada, textos sin publicar) que dejó el proceso anterior; vacío si no hay o está roto."""
+    try:
+        prev = json.loads(Path(path).read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return '', 0
+    if not isinstance(prev, dict):
+        return '', 0
+    try:
+        return str(prev.get('last') or ''), max(0, int(prev.get('sin_publicar') or 0))
+    except (TypeError, ValueError):
+        return str(prev.get('last') or ''), 0
+
+
+def guardar_publicacion(path, last, sin_publicar):
+    try:
+        atomic_json(Path(path), {'last': last, 'sin_publicar': sin_publicar})
+    except OSError as exc:  # no tumba el bucle: como mucho se repite o retrasa una publicación
+        print(f'Estado de publicación sin guardar: {exc}', flush=True)
 
 
 def start_publish():
@@ -2183,6 +2223,12 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     deadline = time.time() + args.hours * 3600
     done = since_publish = owed = 0
     publishing, last, retry_at = None, '', 0
+    # 24/12: la hora publicada y los textos guardados sin publicar sobreviven al proceso (cuelgue, relanzo o arranque
+    # tardío); antes empezaban en vacío y lo guardado antes de morir no contaba para la siguiente hora fija.
+    pub_path = publicacion_path(state_path) if getattr(args, 'publish_at', None) else None
+    if pub_path:
+        last, since_publish = leer_publicacion(pub_path)
+    pub_saved = (last, since_publish)
     streak, parked = {}, set()
     out = getattr(args, 'out', None) or OUT
     WORN['dir'], WORN['at'] = out, 0.0
@@ -2229,6 +2275,9 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
             owed = ready
             publishing, last, since_publish, retry_at = start_publish(), now.strftime('%Y-%m-%d %H'), 0, 0
             print('Publicación lanzada en segundo plano', flush=True)
+        if pub_path and (last, since_publish + (owed if publishing is not None else 0)) != pub_saved:
+            pub_saved = (last, since_publish + (owed if publishing is not None else 0))
+            guardar_publicacion(pub_path, *pub_saved)
         cola = pending(data, out=out, state=state)
         if getattr(args, 'desde_final', False):  # un segundo bucle (API) recorre la cola al revés sin pisar al primero
             cola.reverse()
@@ -2279,8 +2328,12 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
                 data, seen = refreshed_catalogue(data, seen)
             except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError) as exc:  # p. ej. la publicación tiene la referencia bloqueada
                 print(f'Catálogo sin refrescar: {exc}', flush=True)
+    if pub_path and (last, since_publish + (owed if publishing is not None else 0)) != pub_saved:
+        guardar_publicacion(pub_path, last, since_publish + (owed if publishing is not None else 0))
     if publishing is not None:
-        publishing.wait()
+        code = publishing.wait()
+        if pub_path and not code:  # salió bien al cerrar: lo que debía ya está en la PR
+            guardar_publicacion(pub_path, last, since_publish)
     elif since_publish and not args.publish_at and args.publish_every:
         publish()
 

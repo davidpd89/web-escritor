@@ -536,7 +536,30 @@ class ReadingTextsTest(unittest.TestCase):
         at = datetime(2026, 11, 3, 21, 5)
         self.assertTrue(texts.publish_due(args, at, ''))
         self.assertFalse(texts.publish_due(args, at, '2026-11-03 21'))
-        self.assertFalse(texts.publish_due(args, datetime(2026, 11, 3, 10), ''))
+        self.assertFalse(texts.publish_due(args, datetime(2026, 11, 3, 10), '2026-11-02 21'))
+
+    def test_a_missed_fixed_hour_is_published_when_the_loop_comes_back(self):
+        """24/12: colgado antes de las 21 h (22/12) o arrancado a las 22:35 (23/12): dos noches sin publicar textos."""
+        from datetime import datetime
+        from types import SimpleNamespace
+        args = SimpleNamespace(publish_at=[21], publish_every=25)
+        self.assertTrue(texts.publish_due(args, datetime(2026, 12, 23, 22, 35), '2026-12-21 21'))
+        self.assertTrue(texts.publish_due(args, datetime(2026, 12, 24, 0, 35), '2026-12-22 21'))  # la de ayer
+        self.assertFalse(texts.publish_due(args, datetime(2026, 12, 24, 0, 35), '2026-12-23 22'))  # ya recuperada
+        self.assertFalse(texts.publish_due(args, datetime(2026, 12, 24, 20, 59), '2026-12-23 22'))
+        self.assertTrue(texts.publish_due(args, datetime(2026, 12, 24, 21, 0), '2026-12-23 22'))
+        self.assertEqual(texts.hora_fija_vigente([9, 21], datetime(2026, 12, 24, 10, 0)), '2026-12-24 09')
+        self.assertEqual(texts.hora_fija_vigente([9, 21], datetime(2026, 12, 24, 8, 0)), '2026-12-23 21')
+
+    def test_publication_state_survives_the_process(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = texts.publicacion_path(Path(tmp) / 'state.json')
+            self.assertEqual(path.name, 'state.publicacion.json')
+            self.assertEqual(texts.leer_publicacion(path), ('', 0))
+            texts.guardar_publicacion(path, '2026-12-21 21', 37)
+            self.assertEqual(texts.leer_publicacion(path), ('2026-12-21 21', 37))
+            path.write_text('[roto', encoding='utf-8')
+            self.assertEqual(texts.leer_publicacion(path), ('', 0))
 
     def test_publication_deferred_by_a_catalogue_load_retries_within_the_hour_and_keeps_its_texts(self):
         """27/11: aplazada a las 21 h por una carga en CI esperaba al día siguiente (#1562 roja desde el 24/11)."""
