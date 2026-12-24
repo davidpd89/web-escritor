@@ -9,6 +9,10 @@ cola pendiente, daba 41 /parecidos/ «huérfanas» que sí enlaza su ficha. Este
    `en_la_web` (Python) o `enLaWeb` (qa/lib/reading-catalogue.mjs).
 2. El muestreo de fichas no devuelve libros de portada provisional, autopublicados ni borradores.
 3. Con el recorrido incompleto, una ficha profunda (libro, autor, parecidos, editorial) no cuenta como huérfana.
+
+24/12: tampoco los QA que comparan con el total del catálogo (`data-catalogue-total`), que el generador cuenta
+con `en_la_web`. «Catalogue failure resilience» salió rojo en main (run 51324675811: 26032 !== 28156) porque
+contaba `estado === 'publicado'`; #2843 lo pasó a `enLaWeb` y la regla 1 cubre ahora también ese caso.
 """
 from __future__ import annotations
 
@@ -35,12 +39,13 @@ def test_qa_que_visitan_fichas_usan_la_regla_unica():
     malos = []
     for f in sorted([*QA.glob('*.py'), *QA.glob('*.mjs')]):
         texto = f.read_text(encoding='utf-8', errors='replace')
-        if 'recomendaciones/libros/' not in texto:
+        if 'recomendaciones/libros/' not in texto and 'catalogue-total' not in texto:
             continue
         for n, linea in enumerate(texto.splitlines(), 1):
             if FILTRO_ESTADO.search(linea) and not REGLA.search(linea):
                 malos.append(f'{f.relative_to(RAIZ).as_posix()}:{n}: {linea.strip()[:120]}')
-    assert not malos, ('Estos QA visitan fichas de libro pero eligen libros por estado; usa '
+    assert not malos, ('Estos QA visitan fichas de libro o comparan con data-catalogue-total pero eligen libros por '
+                       'estado; usa '
                        'portada_provisional.en_la_web / enLaWeb (los provisionales no tienen ficha):\n'
                        + '\n'.join(malos))
 
