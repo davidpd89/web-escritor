@@ -138,8 +138,14 @@ def chequear_tarea(c, t, info=tarea_info):
     return True, f'resultado {res}'
 
 
-def chequear_log(c, t, previo):
+def chequear_log(c, t, previo, info=tarea_info):
     """Cuenta líneas de progreso. El estado guarda la cuenta y desde cuándo no crece; si baja, el log rotó."""
+    # 24/12: «progreso expertos» avisaba de 51 h sin escribir con su tarea web-escritor-expertos desactivada a propósito
+    # (la comprobación de la tarea ya la daba por buena). Con «de_tarea», el registro de una tarea desactivada no avisa.
+    if c.get('de_tarea'):
+        i = info(c['de_tarea'])
+        if i and i.get('estado') == 'Disabled':
+            return True, f"parada deliberada: tarea {c['de_tarea']} desactivada", previo
     patron, pausa = PATRONES.get(c['patron']), PAUSAS.get(c['pausa']) if c.get('pausa') else None
     if patron is None or (c.get('pausa') and pausa is None):
         return False, f"patrón desconocido: {c['patron']!r}/{c.get('pausa')!r} (ver PATRONES y PAUSAS)", previo
@@ -955,7 +961,7 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
             if 'tarea' in c:
                 resultados[n] = chequear_tarea(c, t, tarea)
             elif 'patron' in c:
-                bien, texto, logs[n] = chequear_log(c, t, logs.get(n, {}))
+                bien, texto, logs[n] = chequear_log(c, t, logs.get(n, {}), tarea)
                 resultados[n] = (bien, texto)
             elif 'local' in c:
                 resultados[n] = chequear_local(c, t, locales)
