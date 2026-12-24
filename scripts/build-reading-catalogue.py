@@ -1755,7 +1755,9 @@ def _own_meta(b, ident=''):
     plain = titles + [n.split(' / ')[0].strip() for n in titles if ' / ' in n]
     # Etapas: autoría completa, «y otros», título sin traducción y, solo al final, título recortado por palabras.
     stages = [(who, titles) for who in authors] + [(who, plain) for who in authors]
-    stages += [(who, [clip_words(plain[-1], 160 - len(f", de {who}. Antes de elegirlo: para quién es.") - (len(ident) + 2 if ident else 0))]) for who in authors[-1:]]
+    # El hueco se calcula con el tema que lleva de verdad: con «para quién es» fijo, los temas más largos se pasaban de 160.
+    tema = MODULE_TITLES[t['bloques'][0]['modulo']].lower()
+    stages += [(who, [clip_words(plain[-1], 160 - len(f", de {who}. Antes de elegirlo: {tema}.") - (len(ident) + 2 if ident else 0))]) for who in authors[-1:]]
     for who, names in stages:
         # El identificador de edición (solo si hay choque con otra ficha) no cae nunca.
         for parts in ((ident, fmt, pages, age), (ident, fmt, age), (ident, age), (ident,)):

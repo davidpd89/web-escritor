@@ -147,7 +147,11 @@ class OneBadBookDoesNotSinkTheBatch(unittest.TestCase):
         entry = next(r for r in report if r['id'] == target['id'])
         self.assertTrue(entry.get('error'), 'el libro defectuoso debe quedar nombrado en el informe')
         self.assertEqual(len(data['libros']), len(catalogue['libros']))
-        self.assertEqual(data, catalogue)
+        # Nunca assertEqual de dos catálogos enteros: si difieren, unittest redacta la diferencia de más de 100 MB y el
+        # contrato agotaba sus 900 s sin decir qué fallaba (main-contratos 51629925280, 24/12/2026).
+        sheet.temporadas_en_espera(catalogue)
+        if data != catalogue:
+            self.fail('Importación desactualizada: ' + sheet.diferencia(catalogue, data))
 
     def test_the_sheet_is_read_without_a_row_limit(self):
         source = (ROOT / 'scripts/import-reading-sheet.py').read_text(encoding='utf-8')
