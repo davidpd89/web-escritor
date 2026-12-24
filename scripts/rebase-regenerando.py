@@ -136,6 +136,43 @@ def unir_cache(base: str | None, main: str | None, rama: str | None) -> str | No
     return json.dumps(out, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
 
 
+# Fichas de texto (una por libro, autor o sello) y segunda opinión de clasificación. 24/12 (PR #2975): la tanda
+# anterior (#2955) se fusionó con la siguiente ya creada; las dos traían 96 fichas en común y regenerar-pr abortaba
+# con «Conflictos que no son generados» en cada pasada. Cada ficha es una unidad que se escribe entera, y publicar
+# otra vez sobre main ya pone la de la tanda: en una rama de textos gana la suya. En cualquier otra rama, chocar con
+# una ficha sigue siendo cosa de una persona.
+RAMA_DE_TEXTOS = 'automation/reading-catalogue-textos-'
+FICHAS_DE_TEXTO = ('data/reading-texts/', 'data/reading-author-texts/', 'data/reading-publisher-texts/')
+OPINIONES = 'data/reading-classification-gpt.json'
+
+
+def rama_actual() -> str:
+    """Nombre de la rama, también a mitad de un rebase (HEAD suelta)."""
+    for carpeta in ('rebase-merge', 'rebase-apply'):
+        ruta = ROOT / git('rev-parse', '--git-path', f'{carpeta}/head-name').stdout.strip()
+        if ruta.is_file():
+            return ruta.read_text(encoding='utf-8').strip().removeprefix('refs/heads/')
+    return git('symbolic-ref', '--quiet', '--short', 'HEAD', check=False).stdout.strip()
+
+
+def unir_textos(ruta: str, base: str | None, main: str | None, rama: str | None) -> str | None:
+    """Ficha de una tanda de textos: la de la rama. Opiniones: unión por clave; si chocan, la de la rama."""
+    if main is None or rama is None:
+        return None  # borrada en un lado: lo decide una persona
+    try:
+        b, m, r = (json.loads(x) if x is not None else {} for x in (base, main, rama))
+    except ValueError:
+        return None
+    if not all(isinstance(x, dict) for x in (b, m, r)):
+        return None
+    if ruta != OPINIONES:
+        return rama
+    quitadas = {k for k in b if (k not in r and m.get(k) == b[k]) or (k not in m and r.get(k) == b[k])}
+    # La rama solo gana en lo que ella cambió: lo demás es de main.
+    unidas = {**r, **m, **{k: v for k, v in r.items() if v != b.get(k)}}
+    return json.dumps({k: unidas[k] for k in sorted(unidas) if k not in quitadas}, ensure_ascii=False, indent=2) + '\n'
+
+
 # Tablas de relaciones (listas de filas): las de dos ramas se unen como conjuntos. 18/12 (PR #2479, run de
 # regenerar-pr del 18/12 10:51): la carga añadió 1.101 filas de libros nuevos y #2450 reclasificó otros en
 # `libro-categorias.json`, y regenerar-pr abortaba con «Conflictos que no son generados» sin conflicto real.
@@ -219,12 +256,16 @@ def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> li
 
     `main_n`/`rama_n`: etapa del índice de cada lado (rebase: 2 main, 3 rama; merge: al revés)."""
     quedan = []
+    de_textos = bool(rutas) and rama_actual().startswith(RAMA_DE_TEXTOS)
     for ruta in rutas:
         lados = etapa(ruta, 1), etapa(ruta, main_n), etapa(ruta, rama_n)
         if ruta in CACHES_POR_CLAVE and (texto := unir_cache(*lados)) is not None:
             como = 'caché unida por clave (la fecha más reciente si chocan)'
         elif ruta in RELACIONES and (texto := unir_relaciones(*lados)) is not None:
             como = 'relaciones unidas como conjunto (altas de los dos lados, bajas de cada uno)'
+        elif (de_textos and (ruta == OPINIONES or ruta.startswith(FICHAS_DE_TEXTO))
+              and (texto := unir_textos(ruta, *lados)) is not None):
+            como = 'tanda de textos: gana la ficha de la rama'
         elif (texto := solo_versiones(*lados)) is not None:
             como = 'solo versiones ?v= en la rama; contenido de main con esas versiones'
         elif json_de_datos(ruta) and (texto := solo_formato(*lados)) is not None:
