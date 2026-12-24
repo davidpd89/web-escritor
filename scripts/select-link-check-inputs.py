@@ -153,10 +153,11 @@ def store_excludes(root,scope):
     """27/11 (PR #1603): con el almacén activo cada portada es una URL del mismo host, y lychee va de una en una
     (--host-concurrency 1, 750 ms): 87 páginas de recomendaciones agotaron los 40 min. El manifiesto solo registra
     portadas cuyo contenido ya se verificó en el almacén (`reading_cover_store._verified`), y las que no están en él
-    siguen como fichero local y lychee las comprueba en disco; en la revisión parcial basta el manifiesto. La auditoría
-    completa (programada) sigue pidiendo cada portada al almacén."""
-    if scope=='full-site':
-        return []
+    siguen como fichero local y lychee las comprueba en disco.
+    24/12 (t16): la auditoría completa también las excluye. Pedía las ~64.700 portadas de una en una (más de 13 h) y
+    se cancelaba a los 120 min sin informe; el almacén entero lo audita `scripts/check_store_covers.py` (lista del
+    repositorio de cada almacén y muestra servida por Pages), en el mismo job."""
+    del scope  # misma exclusión en todos los alcances; se conserva la firma
     try:
         data=json.loads((Path(root)/COVER_MANIFEST).read_text(encoding='utf-8'))
     except (OSError,ValueError):
@@ -348,6 +349,7 @@ def main():
     with open(os.environ['GITHUB_OUTPUT'],'a',encoding='utf-8') as output:
         output.write('files=--files-from '+inputs.as_posix()+'\n')
         output.write('skip='+('true' if not files else 'false')+'\n')
+        output.write('scope='+result['scope']+'\n')
         output.write('store_args='+' '.join(store_excludes(Path.cwd(),result['scope']))+'\n')
     message=f"Link scope: {result['scope']}; {len(result['files'])} HTML pages. {result['reason']}."
     print(message)
