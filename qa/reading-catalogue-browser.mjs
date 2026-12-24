@@ -230,8 +230,9 @@ try {
       await page.waitForFunction(() => !document.querySelector('.genres-sheet[open]'));
       const grande = page.locator('.catalogue-show-only--grandes label:not(.is-empty)').first();
       const grupoElegido = (await grande.locator('span').textContent()).trim();
-      await grande.click();
-      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
+      // El camino sale en el mismo toque, sin esperar a contar los libros (24/12): si tarda, se vuelve a tocar.
+      assert.equal(await grande.locator('input').evaluate(i => { i.click(); return document.querySelectorAll('.catalogue-cascade__chip').length; }), 1, 'El grupo elegido se ve en el mismo toque');
+      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1 && !document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
       assert(await page.locator('.catalogue-show-only--grandes').isHidden(), 'Con un grupo elegido la fila de grupos deja sitio al camino');
       assert.equal(await page.locator('input[data-facet="tipo"]:checked').count(), 0, 'Elegir un grupo no marca sus tipos');
       // Dos toques seguidos en la × quitan la categoría y nada más: el segundo caía en la fila de grupos y volvía a
@@ -241,7 +242,7 @@ try {
       assert.equal(await page.locator('.catalogue-cascade__chip').count(), 0, 'Dos toques seguidos en la × no eligen otra categoría');
       assert.deepEqual(await page.locator('[data-facet-group="gen"], [data-facet-group="sub"]').evaluateAll(ds => ds.map(d => d.open)), [false, false], 'Sin categoría, Género y Subgénero no se quedan desplegados');
       await grande.click();
-      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
+      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1 && !document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
       const kidCounts = async () => page.locator('.catalogue-cascade__kid:not([data-route-sibling]) small').evaluateAll(xs => xs.map(x => Number(x.textContent.replace(/\D/g, ''))));
       const kidNames = async () => page.locator('.catalogue-cascade__kid:not([data-route-sibling])').evaluateAll(xs => xs.map(x => x.firstChild.textContent.trim()));
       const first = await kidCounts();
@@ -255,31 +256,31 @@ try {
       if (await hermano.count()) {
         const nombre = (await hermano.evaluate(x => x.firstChild.textContent)).trim();
         await hermano.click();
-        await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 2);
+        await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 2 && !document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
         const camino = await page.locator('.catalogue-cascade__chip span:first-child').allTextContents();
         assert.deepEqual(camino, [grupoElegido, nombre], 'El camino de Poesía/Teatro empieza por su grupo');
         assert(await page.locator('.catalogue-cascade__kid').count() > 0, 'Debajo de Poesía/Teatro salen sus géneros');
         // Quitar Poesía/Teatro vuelve a su grupo, no a todo el catálogo (David, 22/12; QA en producción 24/12).
         await page.locator('.catalogue-cascade__chip').last().click();
-        await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
+        await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1 && !document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
         assert.deepEqual(await page.locator('.catalogue-cascade__chip span:first-child').allTextContents(), [grupoElegido], 'Quitar Poesía/Teatro vuelve a su grupo');
       }
       // Atrás y Adelante recorren los pasos de la cascada sin salir de la página (antes era replaceState: Atrás salía).
       const pasoGrupo = page.url();
       await page.locator('.catalogue-cascade__kid:not([data-route-sibling])').first().click();
-      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 2);
+      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 2 && !document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
       const pasoHijo = page.url();
       assert.notEqual(pasoHijo, pasoGrupo, 'La URL refleja el hijo elegido');
       await page.goBack();
-      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
+      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1 && !document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
       assert.equal(page.url(), pasoGrupo, 'Atrás vuelve al grupo');
       await page.goForward();
-      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 2);
+      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 2 && !document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
       assert.equal(page.url(), pasoHijo, 'Adelante vuelve al hijo');
       await page.locator('.catalogue-cascade__chip').last().click();
-      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
+      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1 && !document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
       await page.locator('.catalogue-cascade__kid').first().click();
-      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 2);
+      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 2 && !document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
       assert.equal(await page.locator('[data-catalogue-active] .catalogue-chip').count(), 0, 'El camino no se repite en la barra de filtros activos');
       await page.locator('.catalogue-cascade__chip').first().click();
       await page.waitForFunction(() => !document.querySelector('.catalogue-cascade__chip'));
