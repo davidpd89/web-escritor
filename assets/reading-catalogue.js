@@ -636,6 +636,18 @@ const readingOffers = (() => {
         if (label.textContent !== shown) label.textContent = shown;
         label.classList.toggle('catalogue-novelty', fresh || upcoming);
       } else { if (label.textContent !== text) label.textContent = text; if (label.hidden !== !text) label.hidden = !text; }
+    }    syncCoverNames(scope);
+  }
+
+  // WCAG 2.5.3: la portada es un enlace cuyo texto visible son sus insignias («Más vendido», «Novedad»); el nombre accesible las lleva delante.
+  function syncCoverNames(scope) {
+    for (const link of scope.querySelectorAll('.catalogue-card__cover')) {
+      if (link.dataset.nameBase === undefined) link.dataset.nameBase = link.getAttribute('aria-label') || '';
+      const base = link.dataset.nameBase;
+      if (!base) continue;
+      const shown = [...link.querySelectorAll('.catalogue-badge, .catalogue-novelty')].filter(n => !n.hidden && n.textContent.trim()).map(n => n.textContent.trim());
+      const name = shown.length ? shown.join(' ') + ': ' + base : base;
+      if (link.getAttribute('aria-label') !== name) link.setAttribute('aria-label', name);
     }
   }
 

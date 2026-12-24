@@ -560,7 +560,7 @@ html.v1 .catalogue-card[data-card="libro"] h3 a:focus-visible{outline:0;}
 html.v1 .catalogue-card[data-card="libro"] h3 a:focus-visible::after{outline:2px solid var(--focus-color);outline-offset:2px;border-radius:4px;}
 html.v1 .catalogue-card[data-card="libro"]:hover h3 a{color:var(--color-accent-hover);}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author{font:400 var(--text-sm)/1.45 var(--font-ui);}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-author a{position:relative;z-index:2;display:inline;padding-block:.2rem;color:var(--color-text);text-decoration-color:rgba(23,20,18,.28);text-underline-offset:.22em;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-author a{position:relative;z-index:2;display:inline-block;vertical-align:top;padding-block:.2rem;color:var(--color-text);text-decoration-color:rgba(23,20,18,.28);text-underline-offset:.22em;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author a:hover{color:var(--color-accent);text-decoration-color:currentColor;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{font:400 var(--text-xs)/1.45 var(--font-ui);}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a{position:relative;z-index:2;display:inline;min-height:0;min-width:0;padding-block:5px;text-decoration-color:transparent;text-underline-offset:.22em;}
@@ -822,7 +822,7 @@ html.v1 .catalogue-editions-faq{margin-block:2rem;}
 html.v1 .catalogue-card[data-card="libro"]{--card-syn4:calc(6 * 1.55em - 37px);--card-syn3:calc(6 * 1.55em);--card-syn1:calc(9 * 1.55em);--card-star:0px;}
 html.v1 .catalogue-card[data-card="libro"]:not(:has(.catalogue-rating-line)){--card-star:1.45rem;}
 @media(max-width:640px){html.v1 .catalogue-card[data-card="libro"]{--card-syn4:calc(4 * 1.55em);--card-syn3:calc(4 * 1.55em + 45px);--card-syn1:calc(10 * 1.55em);}}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-when,html.v1 .catalogue-card[data-card="libro"] .catalogue-when:empty{display:block;height:1.4em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-when,html.v1 .catalogue-card[data-card="libro"] .catalogue-when:empty{display:block;min-height:1.4em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
 html.v1 .catalogue-card[data-card="libro"] h3{display:flex;align-items:center;min-height:2.2em;text-align:left;}
 html.v1 .catalogue-card[data-card="libro"] h3 a{display:-webkit-box;min-width:0;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
@@ -830,7 +830,7 @@ html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{height:24px;align-i
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a{font-weight:400;text-decoration:underline;text-decoration-color:rgba(23,20,18,.28);}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a:hover{color:var(--color-accent);text-decoration-color:currentColor;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>a{display:block;line-height:24px;}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-rating-line{height:.95rem;flex-wrap:nowrap;white-space:nowrap;overflow:hidden;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-rating-line{min-height:.95rem;flex-wrap:nowrap;white-space:nowrap;overflow:hidden;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-rating-line>span{flex:none;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-rating-line>span:last-child{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact{flex-wrap:wrap;height:24px;overflow:hidden;}
