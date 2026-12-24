@@ -185,3 +185,31 @@ def test_editorial_y_autor_aceptan_el_catalogo_cargado(monkeypatch, tmp_path):
     monkeypatch.setattr(pub, 'amazon_market', lambda root: {'ranks': {}, 'ratings': {}})
     assert pub.una_ficha(None, 1, 1, out=tmp_path, state_path=tmp_path / 's.json', datos=datos) is None
     assert 'mercado_amazon' not in datos  # no ensucia el catálogo del carril de libros
+
+
+def test_el_edge_que_se_conserva_queda_en_blanco_y_nunca_sin_pestanas(monkeypatch):
+    import io
+    import json
+    pasos = []
+
+    def abrir(url, timeout):
+        url = getattr(url, 'full_url', url)
+        pasos.append(url.split('/json/')[1])
+        if url.endswith('/list'):
+            return io.BytesIO(json.dumps([{'id': 'A', 'type': 'page'}, {'id': 'B', 'type': 'iframe'}]).encode())
+        return io.BytesIO(b'{"id": "N"}')
+    monkeypatch.setattr(cu.meta_web.urllib.request, 'urlopen', abrir)
+    assert cu.meta_web.vaciar_pestanas(9264)
+    assert pasos == ['list', 'new?about:blank', 'close/A']
+
+
+def test_al_acabar_el_turno_copilot_conserva_su_edge_y_los_demas_no(monkeypatch, tmp_path):
+    hecho = []
+    monkeypatch.setattr(cu, 'abrir', lambda ia: None)
+    monkeypatch.setattr(cu.subprocess, 'Popen', lambda *a, **k: FalsoProceso(0))
+    monkeypatch.setattr(cu, 'esperar_hijo', lambda hijo, plazo: 0)
+    monkeypatch.setattr(cu.meta_web, 'vaciar_pestanas', lambda puerto: hecho.append(('vacia', puerto)))
+    monkeypatch.setattr(cu.meta_web, 'matar_perfil', lambda puerto: hecho.append(('cierra', puerto)))
+    for ia in cu.IAS:
+        assert cu.turno(ia, tmp_path, 1) == 0
+    assert hecho == [('cierra', 9239), ('cierra', 9267), ('vacia', 9264)]
