@@ -20,6 +20,14 @@ for path in ['data/reading-catalogue.json', 'recomendaciones/libros/obra-9780140
              'assets/page-order.generated.js', 'recomendaciones/pagina/2/index.html',
              'assets/reading-covers/isbn-9781021169068-v06df4a22.webp', 'assets/reading-covers/isbn-9781021169068-v06df4a22-320.webp']:
     assert m.allowed_path(path), path
+# Portada propia de Kindle y audiolibro: el nombre que pone el lector tiene que caber (24/12: la publicación de Amazon de las
+# 18 h abortó entera por las 51 primeras).
+import reading_amazon_market as market  # noqa: E402
+import reading_cover_store as cover_store  # noqa: E402
+for general in ('/assets/reading-covers/isbn-9780140328721.webp', '/assets/reading-covers/isbn-9780140328721-v06df4a22.webp'):
+    for fmt in market.FORMAT_COVER_FORMATS:
+        propia = cover_store.fresh_name(market.format_cover_path({'portada_local': general}, fmt), b'imagen').lstrip('/')
+        assert m.allowed_path(propia) and m.allowed_path(propia.replace('.webp', '-320.webp')), propia
 # Contrato: todo lo que escribe build-reading-catalogue debe poder publicarlo la ingesta (la paginación de #1161
 # no estaba admitida y la ejecución 41981533719 falló al ensamblar la PR).
 builder_spec = importlib.util.spec_from_file_location('reading_builder_contract', ROOT / 'scripts/build-reading-catalogue.py')

@@ -39,7 +39,7 @@ def allowed_path(path):
         r'recomendaciones/llms/[a-z0-9-]+\.txt|'
         r'recomendaciones/bot-books/[0-9]{2}\.json|'  # trozos del índice de bots (scripts/build-bot-index.py)
         r'editoriales/[a-z0-9-]+/index\.html|'
-        r'assets/reading-covers/isbn-97[89][0-9]{10}(?:-v[0-9a-f]{8})?(?:-320)?\.webp|'  # -vHASH: portada sustituida en el almacén (fresh_name)
+        r'assets/reading-covers/isbn-97[89][0-9]{10}(?:-(?:ebook|audiolibro))?(?:-v[0-9a-f]{8})?(?:-320)?\.webp|'  # formato (format_cover_path) y -vHASH (fresh_name)
         r'assets/reading-audio/[a-z0-9-]+-[a-f0-9]{12}\.mp3|'
         r'assets/pinterest/feeds/[a-z0-9-]+\.xml|'
         r'data/reading-texts/(?:isbn-97[89][0-9]{10}|lib-[0-9]{4})\.json|'
