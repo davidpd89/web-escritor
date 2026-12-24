@@ -23,12 +23,6 @@
     const l = T(d.querySelector('.rpi-attribute-label')?.innerText), v = T(d.querySelector('.rpi-attribute-value')?.innerText);
     if (l && v && !(l in detalles)) detalles[l] = v;
   });
-  // Ficha de Audible: tabla «Detalles de Audible» (Duración de la escucha, Narrado por…). Selector sin confirmar en la
-  // página real (t25): pendiente de comprobar con un audiolibro de verdad.
-  document.querySelectorAll('#audibleProductDetails tr, #audibleProductDetails_feature_div tr').forEach(tr => {
-    const l = T(tr.querySelector('th')?.innerText).replace(/:$/, ''), v = T(tr.querySelector('td')?.innerText);
-    if (l && v && !(l in detalles)) detalles[l] = v;
-  });
   const bloque = [...document.querySelectorAll('#detailBulletsWrapper_feature_div li, #productDetails_detailBullets_sections1 tr')]
     .map(e => T(e.innerText)).find(t => /más vendidos/i.test(t)) || '';
   const mas_vendidos = [...bloque.matchAll(/n\.?º\s*([\d.]+)\s+en\s+(.+?)(?=\s*\(|\s+n\.?º|$)/g)]

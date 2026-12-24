@@ -1514,7 +1514,8 @@ def audible_public_price(fetch,asin,member=None):
 
 
 ETIQUETA_NARRADOR=re.compile(r'^(?:narrad[oa]s?\s+por|narrad(?:or|ora|ores|oras))$',re.I)
-ETIQUETA_DURACION=re.compile(r'^duraci[oó]n(?:\s+(?:de\s+(?:la\s+)?)?(?:escucha|audio|audiolibro))?$',re.I)
+# «Duración del título»: etiqueta real de la ficha de Audible (B0F2QYMFN3, vista el 25/12).
+ETIQUETA_DURACION=re.compile(r'^duraci[oó]n(?:\s+(?:del?\s+(?:la\s+)?)?(?:escucha|audio|audiolibro|t[ií]tulo))?$',re.I)
 DURACION_UNIDADES=re.compile(r'(\d+(?:[.,]\d+)?)\s*(horas?|hrs?|h|minutos?|mins?|min|m)(?![a-záéíóú])',re.I)
 DURACION_MAX_MIN=6000  # 100 h: más es un dato mal leído
 
