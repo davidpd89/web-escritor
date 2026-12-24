@@ -695,7 +695,9 @@ def refresh(*, publish=False):
     print(f'Barrido de precios: {"de respaldo en la carga" if respaldo else "lo hace el job Precios Amazon"} '
           f'(último: {ultimo_barrido() or "ninguno"})', flush=True)
     try:
-        changed = False if urgente else market_refresh(config, barrido=respaldo)
+        # Con libros esperando, sin barrido (respaldo es False): solo valoraciones y formatos, que no tienen otro job;
+        # el repaso de portadas y precios (26,5 min el 24/12) queda para Precios Amazon.
+        changed = market_refresh(config, barrido=respaldo)
     except (Exception, SystemExit) as exc:  # noqa: BLE001
         market_failure = exc
         print(f'::error::Precios y portadas fallidos ({type(exc).__name__}: {exc}); se deshacen y siguen las altas',
