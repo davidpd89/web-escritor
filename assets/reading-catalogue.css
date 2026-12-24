@@ -831,7 +831,8 @@ html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a:hover{color:var(-
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>a{display:block;line-height:24px;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact{flex-wrap:wrap;height:24px;overflow:hidden;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact li{min-width:0;max-width:100%;}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact :is(a,span){max-width:100%;overflow:hidden;white-space:nowrap;}
+/* Etiqueta mas larga que la tarjeta (p. ej. «Desarrollo personal y autoayuda» en movil): puntos suspensivos, no corte seco (t19). text-overflow solo actua en cajas de bloque; la altura sigue en 24px. */
+html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact :is(a,span){display:block;max-width:100%;padding-block:0;line-height:22px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
 /* La caja de la sinopsis mide sus líneas justas (sin asomar la siguiente) y lo que sobra del hueco va a su margen. */
 html.v1 .catalogue-card[data-card="libro"] .catalogue-card__description{--syn-min:var(--card-syn4);--syn-lines:5;flex:none;height:calc(var(--syn-lines) * 1.55em);margin-bottom:calc(var(--syn-min) - var(--syn-lines) * 1.55em);overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--syn-lines);line-clamp:var(--syn-lines);}
 html.v1 .catalogue-card[data-card="libro"]:not(:has(.catalogue-formats--card li:nth-child(4))) .catalogue-card__description{--syn-min:var(--card-syn3);--syn-lines:7;}
