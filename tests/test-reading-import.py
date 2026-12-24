@@ -19,7 +19,7 @@ snapshot=json.loads((ROOT/'data/reading-sheet-snapshot.json').read_text(encoding
 review=json.loads((ROOT/'data/reading-import-review.json').read_text(encoding='utf-8'))
 existing=catalogue_store.load(ROOT/'data/reading-catalogue.json')
 data,report=imp.convert(snapshot,review,copy.deepcopy(existing),ROOT)
-imp.temporadas_en_espera(existing)  # las de fichas ya publicadas las lleva la próxima carga
+imp.como_en_la_web(existing)  # las de fichas ya publicadas las lleva la próxima carga
 assert data==existing, imp.diferencia(existing,data)
 assert len(data['libros'])==len(existing['libros']) and len(data['libro_categorias'])==len(existing['libro_categorias'])
 # La hoja real ya no tiene libros (se borró el piloto hecho a mano): una fila sintética sin revisar entra como borrador.

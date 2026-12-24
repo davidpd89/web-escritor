@@ -88,6 +88,11 @@ class ReconcileDeployTests(unittest.TestCase):
 
 class StuckDataTests(unittest.TestCase):
     def setUp(self):
+        # refresh() pasa la cuarentena sobre el catálogo del repo antes de las altas: aquí se prueba qué hace con los
+        # datos atascados, y con un libro por apartar en main el contrato escribía en los datos reales.
+        cuarentena = patch.object(refresh.reading_quarantine, 'apply', return_value=[])
+        cuarentena.start()
+        self.addCleanup(cuarentena.stop)
         self.tmp = tempfile.TemporaryDirectory()
         self.repo = Repo(self.tmp.name)
         os.environ.pop('GITHUB_RUN_ID', None)

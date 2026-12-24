@@ -124,7 +124,8 @@ class ErrorDeRedSuelto(unittest.TestCase):
 
     def test_fetch_y_ls_remote_se_repiten_con_espera(self):
         import subprocess
-        real, fallos, esperas = subprocess.run, {'fetch': 2, 'ls-remote': 2}, []
+        # refresh.git va por proceso.git (git de red con plazo, #2929): el 502 se simula ahí.
+        real, fallos, esperas = refresh.proceso.git, {'fetch': 2, 'ls-remote': 2}, []
 
         def run(cmd, *a, **kw):
             orden = cmd[1] if cmd[:1] == ['git'] else None
@@ -137,7 +138,7 @@ class ErrorDeRedSuelto(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Repo(tmp)
             repo.main_moves({'otro.txt': 'x\n'})
-            with patch.object(refresh.subprocess, 'run', side_effect=run), \
+            with patch.object(refresh.proceso, 'git', side_effect=run), \
                     duerme_refresh(esperas.append):
                 self.assertEqual(refresh.follow_main(root=repo.work), repo.git('rev-parse', 'origin/main'))
                 self.assertEqual(refresh.checkpoints(root=repo.work), [])

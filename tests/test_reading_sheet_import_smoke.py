@@ -41,9 +41,15 @@ class SheetImportReproducesCatalogue(unittest.TestCase):
                                     json.loads(json.dumps(catalogue)), ROOT)
         except ValueError as exc:
             self.fail(str(exc))
-        sheet.temporadas_en_espera(catalogue)  # las de fichas ya publicadas las lleva la próxima carga
+        sheet.como_en_la_web(catalogue)  # las de fichas ya publicadas las lleva la próxima carga
         if data != catalogue:
             self.fail('Importación desactualizada: ' + sheet.diferencia(catalogue, data))
+
+    def test_un_nombre_que_la_web_ya_presenta_bien_no_es_un_fallo(self):
+        """#2936: la regla de apellidos en mayúsculas llegó antes que los datos y el control se puso rojo."""
+        guardado = {'categorias': [], 'libro_categorias': [], 'libros': [{'id': 'isbn-1', 'titulo': 'T', 'estado': 'publicado', 'autores': ['osvaldo cibils']}]}
+        sheet.como_en_la_web(guardado)
+        self.assertEqual(guardado['libros'][0]['autores'], ['Osvaldo Cibils'])
 
     def test_una_temporada_en_espera_no_es_un_fallo_y_lo_demas_si(self):
         catalogue = {'categorias': [], 'libros': [{'id': 'isbn-1', 'titulo': 'Cuentos de Halloween'}], 'libro_categorias': []}
@@ -147,7 +153,11 @@ class OneBadBookDoesNotSinkTheBatch(unittest.TestCase):
         entry = next(r for r in report if r['id'] == target['id'])
         self.assertTrue(entry.get('error'), 'el libro defectuoso debe quedar nombrado en el informe')
         self.assertEqual(len(data['libros']), len(catalogue['libros']))
-        self.assertEqual(data, catalogue)
+        # Nunca assertEqual de dos catálogos enteros: si difieren, unittest redacta la diferencia de más de 100 MB y el
+        # contrato agotaba sus 900 s sin decir qué fallaba (main-contratos 51629925280, 24/12/2026).
+        sheet.como_en_la_web(catalogue)
+        if data != catalogue:
+            self.fail('Importación desactualizada: ' + sheet.diferencia(catalogue, data))
 
     def test_the_sheet_is_read_without_a_row_limit(self):
         source = (ROOT / 'scripts/import-reading-sheet.py').read_text(encoding='utf-8')

@@ -217,6 +217,14 @@ def temporadas_en_espera(data):
     return taxonomy.sync_seasons(data, by_book)
 
 
+def como_en_la_web(data):
+    """Deja `data` como lo pinta el generador: nombres de autor y sello presentados y temporadas de las fichas. Son
+    reglas de código que los datos guardados recogen en la siguiente carga; sin esto, cada mejora de nombres ponía
+    main en rojo hasta entonces (79 autores en mayúsculas, #2936, 24/12/2026). Devuelve los libros con temporada nueva."""
+    builder.presentar_nombres([b for b in data['libros'] if builder.portada_provisional.en_la_web(b)])  # como validate()
+    return temporadas_en_espera(data)
+
+
 def diferencia(actual, data):
     """Qué no cuadra, en una línea: sin esto el fallo solo decía «desactualizada» y había que repetirlo en local."""
     partes = []
@@ -256,7 +264,7 @@ def main():
     text = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
     if args.check:
         actual = catalogue_store.load(target)
-        if esperan := temporadas_en_espera(actual):
+        if esperan := como_en_la_web(actual):
             print(f'::notice::{len(esperan)} libros con temporada nueva de su ficha; la próxima carga la lleva al catálogo')
         if actual != data:
             raise SystemExit('Importación desactualizada: ' + diferencia(actual, data))
