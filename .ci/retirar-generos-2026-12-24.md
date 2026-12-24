@@ -9,11 +9,17 @@ Decisión de David (24/12): fuera `/recomendaciones/generos/`. Repetían el cat�
 - Las categorías que antes enlazaban a la página del género (Fantasía, Terror, Historia…) tienen ahora la suya en `/recomendaciones/categorias/`.
 - «Géneros» sale del pie, del panel «Explorar», del mapa del sitio, de `llms.txt` y del registro. «Novedades de la semana» usa los géneros de Amazon.
 - Los enlaces compartidos con el filtro antiguo (`/recomendaciones/#genero=fantasia`) siguen funcionando.
+- «Ver todas» (#2910, de otra sesión, el mismo día) abría una lista de enlaces a las páginas de género: ahora lista las categorías de Amazon que tienen página, con su tipo de libro al lado.
+- «Ver los N libros con filtros» de cada categoría abre el catálogo con los próximos incluidos: en Fantasía anunciaba 789 y salían 722.
 - `/recomendaciones/fantasia/`, `/recomendaciones/thriller/`… escritos a mano llevan a su categoría (`assets/404-redirect.js`).
 
 ## Comprobado
 
 - Redirecciones con `wrangler dev` 4.169.0 sobre una web de prueba: con y sin barra, RSS, índice, género inventado y parámetros `?utm`; todas en un solo salto a una página 200.
+- Generación completa en local: 26.071 libros, 67 categorías; en 2.379 páginas, 0 enlaces a géneros y 0 rotos.
+- Navegador, escritorio: el enlace antiguo `#genero=` filtra y cada categoría abre el catálogo con los libros que anuncia (789, 471 y 243).
+- Filtros de #2897 en producción: 74 filtros y 2.732 tarjetas, sin fallos.
+- En producción tras el despliegue (24/12, 15:10): 47 direcciones antiguas con 301 a una página 200; 67 categorías y 50 páginas más (portada, mapas, `llms.txt`, RSS) en 200 y sin enlaces a géneros; «Ver todas» bien en móvil y escritorio; uso real de los filtros, 27 pasos en escritorio y 18 en móvil, sin fallos.
 - Contratos nuevos: `tests/test_generos_retirados.py` (destinos reales, sin cadenas, sin enlaces a las páginas retiradas) y `tests/test_reading_category_pages_smoke.py` (puerta de datos de la carga).
 
 ## Pendiente
