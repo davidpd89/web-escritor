@@ -77,7 +77,7 @@ def calendar_events(payload):
 class ReleaseCalendarCrossParity(unittest.TestCase):
     def test_committed_calendar_matches_all_published_book_pages(self):
         data = catalogue_store.load(DATA)
-        published = [b for b in data['libros'] if portada_provisional.en_la_web(b)]
+        published = builder.presentar_nombres([b for b in data['libros'] if portada_provisional.en_la_web(b)])  # como la web
         # El mismo día que el builder (CATALOGO_HOY fijado por la puerta o, sin él, el de los datos): recalcularlo aquí
         # dejaba fuera los libros que salen el día de la compilación al cruzar medianoche (23/12).
         anchor = builder.data_anchor(published)

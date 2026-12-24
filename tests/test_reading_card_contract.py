@@ -81,6 +81,7 @@ class CardContractTest(unittest.TestCase):
         # Antes lo hacía el navegador libro a libro (más de 15 min en CI); aquí cubre todas las fichas en segundos.
         books = [b for b in catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']
                  if portada_provisional.en_la_web(b)]
+        m.presentar_nombres(books)  # la página lleva el nombre presentado; el dato lo recoge la próxima carga
         self.assertGreater(len(books), 100)
         known_authors = {a['nombre'] for a in m.author_records()}
         fallos = {}

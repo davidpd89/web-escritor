@@ -29,7 +29,7 @@ class ReadingLlmsIndexTest(unittest.TestCase):
         self.parts = {link: (ROOT / link.removeprefix(SITE + '/')).read_text(encoding='utf-8') for link in part_links}
         self.text = self.index_text + ''.join(self.parts.values())
         self.data = data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-        self.books = [b for b in data['libros'] if portada_provisional.en_la_web(b)]
+        self.books = brc.presentar_nombres([b for b in data['libros'] if portada_provisional.en_la_web(b)])  # como la web
         self.entries = dict(re.findall(r'^- \[(?:\\.|[^\]\\])+\]\((' + re.escape(SITE) + r'/recomendaciones/libros/[^)]+/)\): (.+)$', self.text, re.M))
 
     def test_every_published_book_has_one_entry_with_its_edition_data(self):

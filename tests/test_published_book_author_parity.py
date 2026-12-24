@@ -6,6 +6,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
 import portada_provisional  # noqa: E402
+from reading_intake_core import display_author_page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -48,7 +49,7 @@ class PublishedAuthorParity(unittest.TestCase):
                 if isinstance(raw, dict):
                     raw = [raw]
                 actual = [a.get('name') if isinstance(a, dict) else a for a in raw]
-                expected = book['autores']
+                expected = [display_author_page(n) for n in book['autores']]  # como lo pinta la web (#2936)
                 self.assertCountEqual(actual, expected, f'{page}: autores {actual!r} distintos de {expected!r}')
                 checked += 1
         self.assertGreater(checked, 0, 'No se revisó ninguna autoría')
