@@ -82,10 +82,9 @@ try {
     await page.waitForFunction(([k, v]) => document.querySelector(`input[data-facet="${k}"][value="${v}"]`)?.checked, [GENRE, g2.value]);
     await settle();
     assert.equal(await visibleBooks().count(), Math.min(either, PAGE_SIZE), 'Recuperar la URL restaura la selección múltiple');
-    await page.waitForFunction(() => [...document.querySelectorAll('[data-rating-book]')].every(box => box.hidden || box.textContent.trim()));
-    const ratings = (await page.locator('[data-rating-book] a').allTextContents()).map(t => t.replace(/\s+/g, ' ').trim());
-    // Las tarjetas sin nota verificada no pintan nada (David, 2026-11-08): puede no haber ninguna en esta página.
-    assert.ok(ratings.every(text => /^(Goodreads|Amazon|Hardcover|Google Books)/.test(text) && (/\d,\d+\s+\(\d/.test(text) || /· (ver opiniones|menos de 5 valoraciones)$/.test(text)) && !/0,0 \(0\)/.test(text)), 'Valoración: fuente y nota (n) verificada, o enlace neutro; nunca 0,0 (0)');
+    // Una tarjeta sin nota vigente no pinta nada: nunca 0,0 (0).
+    const ratings = (await page.locator('.catalogue-card-rating').allInnerTexts()).map(t => t.replace(/\s+/g, ' ').trim());
+    assert.ok(ratings.every(text => /^★ ?[1-5],\d \([1-9]\d*K?\)$/.test(text)), `Valoración: estrella, nota y número (${ratings.join(' | ').slice(0, 300)})`);
     const tagCounts = await page.locator('[data-catalogue-book] .catalogue-tags li').evaluateAll(list => list.length);
     assert.ok(await page.locator('[data-catalogue-book]').evaluateAll(cards => cards.every(c => c.querySelectorAll('.catalogue-tags li').length <= 3)), 'Máximo 3 categorías por tarjeta');
     assert.ok(tagCounts >= 0);

@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 
-// Valoraciones (David, 2026-11-08): la Creators API no las da, así que no se pinta ninguna nota en ningún
-// sitio. Fuera de la ficha no hay nada (ni caja, ni estrellas, ni filtro, ni orden); la ficha solo enlaza a
-// Goodreads por ISBN, aunque reading-market.json traiga una nota «verificada». Antes (#1005) 62 de 88
-// tarjetas mostraban «Goodreads ★★★★★ 0,0 (0)».
+// Valoraciones (David, 24/12): la única nota a la vista es la vigente de Amazon que la carga escribe en el HTML: en la
+// tarjeta, a la derecha de la fecha (.catalogue-card-rating); en la ficha, entre el autor y la editorial
+// (.catalogue-rating-line). El navegador no pinta notas de reading-market.json (Goodreads, Hardcover…): solo las usa,
+// las de Amazon, para «Mejor valorados». Antes (#1005) 62 de 88 tarjetas mostraban «Goodreads ★★★★★ 0,0 (0)».
 const origin = process.env.QA_ORIGIN || 'http://127.0.0.1:4173';
 const now = Date.parse('2026-10-30T12:00:00Z');
 const iso = ms => new Date(ms).toISOString().replace('.000Z', 'Z');
@@ -33,17 +33,15 @@ async function open(market, { width = 1280, javaScriptEnabled = true, path = '/r
 }
 const noScores = async (page, where) => {
   assert.equal(await page.locator('.catalogue-stars').count(), 0, `${where}: estrellas`);
-  // D4 (David, 21/12): la tarjeta pinta la nota vigente de Amazon que trae el HTML de la carga
-  // (.catalogue-rating-line). Fuera de esa línea no puede haber notas, ni las del mercado (Goodreads, Hardcover…).
   const text = await page.locator('main').evaluate(m => {
     const c = m.cloneNode(true);
-    c.querySelectorAll('.catalogue-rating-line').forEach(n => n.remove());
+    c.querySelectorAll('.catalogue-card-rating, .catalogue-rating-line').forEach(n => n.remove());
     document.body.append(c);
     const t = c.innerText;
     c.remove();
     return t;
   });
-  assert.doesNotMatch(text, /★|\d,\d \(\d/, `${where}: una nota a la vista fuera de la línea de Amazon`);
+  assert.doesNotMatch(text, /★|\d,\d \(\d/, `${where}: una nota a la vista que no es la de Amazon`);
   assert.doesNotMatch(await page.locator('main').innerText(), /4,2 \(12/, `${where}: la nota de Goodreads del mercado`);
 };
 const cards = page => page.locator('.catalogue-card:not([hidden])').evaluateAll(list => list.map(c => ({ id: c.dataset.bookId, href: c.querySelector('.catalogue-card__ficha')?.getAttribute('href') })));
@@ -63,7 +61,8 @@ try {
     for (const width of where === 'con notas' ? [390, 768, 1280] : [1280]) {
       const { context, page, external } = await open(m, { width });
       assert.equal(await page.locator('[data-rating-book]').count(), 0, `${where}: caja de valoración en el listado`);
-      assert.equal(await page.locator('[data-filter="valoracion"], option[value="valoracion_desc"]').count(), 0, `${where}: filtro u orden por valoración`);
+      assert.equal(await page.locator('[data-filter="valoracion"]').count(), 0, `${where}: filtro por valoración`);
+      assert.equal(await page.locator('option[value="valoracion_desc"]').evaluate(o => !o.disabled && !o.hidden), where === 'con notas', `${where}: «Mejor valorados» solo se ofrece con notas`);
       await noScores(page, `${where} @${width}`);
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
       assert.ok(overflow <= 0, `${width}px: scroll horizontal de ${overflow} px`);
@@ -72,24 +71,30 @@ try {
     }
   }
 
-  // 2. Ficha: solo el enlace a Goodreads por ISBN, aunque el mercado traiga una nota.
+  // 2. Ficha: ni caja de Goodreads ni notas del mercado.
   {
     const href = visible.find(c => c.id === ids[0])?.href;
     assert.ok(href, 'la tarjeta enlaza a su ficha');
     for (const m of [market, 'fail']) {
       const { context, page } = await open(m, { path: new URL(href, origin).pathname });
-      const box = page.locator('[data-rating-book]');
-      assert.equal(await box.count(), 1);
-      const isbn = await box.getAttribute('data-isbn');
-      if (/^\d{13}$/.test(isbn || '')) {
-        const link = box.locator('a');
-        await link.waitFor();
-        assert.equal(await link.innerText(), 'Goodreads · ver opiniones');
-        assert.equal(await link.getAttribute('href'), `https://www.goodreads.com/search?q=${isbn}`);
-      } else assert.equal(await box.isHidden(), true, 'sin ISBN no hay enlace que ofrecer');
+      assert.equal(await page.locator('[data-rating-book], a[href*="goodreads.com"]').count(), 0, 'la ficha no enlaza a Goodreads');
       await noScores(page, 'ficha');
       await context.close();
     }
+  }
+
+  // 2b. Mejor valorados: de mayor a menor nota de Amazon; a igual nota, más votos antes; menos de 5 votos, detrás; otras
+  // fuentes y notas caducadas no cuentan.
+  {
+    const nota = (libro_id, puntuacion, numero_valoraciones, extra = {}) => ({ ...dated, libro_id, fuente: 'amazon', puntuacion, numero_valoraciones, url: 'https://www.amazon.es/dp/B000000001?tag=davidporto-21#customerReviews', ...extra });
+    const [a, b, c, d, e, f] = ids;
+    const { context, page } = await open({ schema_version: 1, offers: [], ratings: [
+      nota(a, 4.6, 900), nota(b, 5, 2), nota(c, 4.8, 40), nota(d, 4.8, 3000), nota(e, 5, 90, stale),
+      nota(f, 5, 90, { fuente: 'hardcover', url: 'https://hardcover.app/books/qa-uno' }),
+    ] });
+    await page.selectOption('[data-filter="orden"]', 'valoracion_desc');
+    assert.deepEqual((await cards(page)).slice(0, 4).map(x => x.id), [d, c, a, b], 'mejor valorados');
+    await context.close();
   }
 
   // 3. Más vendidos: solo se ofrece con puestos vigentes de Amazon.es; con puesto primero (1, 2…), el resto después.
@@ -122,4 +127,4 @@ try {
 } finally {
   await browser.close();
 }
-console.log('PASS catalogue ratings: no scores anywhere; the book page only links to Goodreads by ISBN');
+console.log('PASS catalogue ratings: only the dated Amazon score of the HTML; best rated order from Amazon only');

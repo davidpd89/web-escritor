@@ -42,17 +42,16 @@ class RatingLine(unittest.TestCase):
         self._tmp.cleanup()
 
     def test_latest_amazon_rating_without_store_text(self):
-        html = m.stars_line({'id': 'a'})
-        self.assertIn('4,6 (1.497 valoraciones)', html)
-        self.assertIn('data-half="9"', html)
+        html = m.card_rating({'id': 'a'})
+        self.assertIn('4,6 (1K)', html)
+        self.assertIn('1.497 valoraciones', html)
         self.assertIn('dato del 20/12/2026', html)  # el lector de pantalla oye el día del dato
-        self.assertNotIn('Amazon', html)
         self.assertNotIn('style=', html)  # CSP sin 'unsafe-inline'
 
     def test_no_line_without_current_rating(self):
         # D4, tarea 9: sin nota vigente la tarjeta queda como hoy, sin hueco ni «0 (0)».
         for book_id in ('g', 'z', 'sin-datos'):  # Goodreads no cuenta; 0 valoraciones no es nota
-            self.assertEqual(m.stars_line({'id': book_id}), '')
+            self.assertEqual(m.card_rating({'id': book_id}), '')
 
 
 class Bestseller(unittest.TestCase):

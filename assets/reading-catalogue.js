@@ -578,7 +578,7 @@ const readingOffers = (() => {
   const rankFor = id => ranksIndex.get(id)?.posicion ?? null;
   const ratingSource = r => ['google_books', 'hardcover', 'amazon'].includes(r.fuente) ? r.fuente : !r.fuente || r.fuente === 'goodreads' ? 'goodreads' : null;
   const validRating = r => {
-    if (!fresh(r, 720) || !Number.isFinite(r.puntuacion) || r.puntuacion < 1 || r.puntuacion > 5 || !Number.isSafeInteger(r.numero_valoraciones) || r.numero_valoraciones < 5) return false;
+    if (!fresh(r, 720) || !Number.isFinite(r.puntuacion) || r.puntuacion < 1 || r.puntuacion > 5 || !Number.isSafeInteger(r.numero_valoraciones) || r.numero_valoraciones < (r.fuente === 'amazon' ? 1 : 5)) return false;
     const source = ratingSource(r);
     if (source === 'goodreads') return Boolean(safeURL(r.url, ['www.goodreads.com', 'goodreads.com'], /^\/book\/show\/\d/));
     if (source === 'google_books') { const link = safeURL(r.url, ['books.google.com'], /^\/books$/); return Boolean(link && /^[A-Za-z0-9_-]{1,150}$/.test(link.searchParams.get('id') || '')); }
@@ -590,6 +590,14 @@ const readingOffers = (() => {
   const discount = o => Number.isSafeInteger(o.precio_referencia_centimos) && o.precio_referencia_centimos > o.precio_centimos ? Math.round((o.precio_referencia_centimos - o.precio_centimos) / o.precio_referencia_centimos * 100) : 0;
 
   const offersFor = id => (offersIndex.get(id) || []).filter(o => fresh(o, 24));
+  // «Mejor valorados»: la misma nota de Amazon que enseña la tarjeta. A igual nota, antes la que tiene más votos; con
+  // menos de 5 votos la nota dice poco y va detrás de las demás.
+  const amazonRating = id => ratingsIndex.get(id)?.find(r => r.fuente === 'amazon' && fresh(r, 720));
+  const byRating = (a, b) => {
+    const x = amazonRating(a), y = amazonRating(b);
+    if (!x || !y) return x ? -1 : y ? 1 : 0;
+    return (y.numero_valoraciones >= 5) - (x.numero_valoraciones >= 5) || y.puntuacion - x.puntuacion || y.numero_valoraciones - x.numero_valoraciones;
+  };
   const ratingFor = id => (ratingsIndex.get(id) || []).find(r => fresh(r, 720));
   const madridDate = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' });
   let dateMinute = -1, dateValue;
@@ -881,20 +889,7 @@ const readingOffers = (() => {
     const min = v.precio_min ? Math.round(Number(v.precio_min) * 100) : 0, max = v.precio_max ? Math.round(Number(v.precio_max) * 100) : Infinity, formats = priceFormats(v);
     return [...formatPrices(card)].some(([f, c]) => (!formats.length || formats.includes(f)) && c >= min && c <= max);
   };
-  function renderRatingBoxes(scope) {
-    for (const box of scope.querySelectorAll('[data-rating-book]')) {
-      if (box.dataset.ratingDone) continue;
-      box.dataset.ratingDone = 'true';
-      const isbn = /^\d{13}$/.test(box.dataset.isbn || '') && box.dataset.isbn;
-      box.replaceChildren(); box.hidden = Boolean(box.closest('.catalogue-card')) || !isbn;
-      if (box.hidden) continue;
-      const ref = document.createElement('a'); ref.target = '_blank'; ref.rel = 'noopener noreferrer'; ref.className = 'catalogue-rating__ref';
-      ref.href = 'https://www.goodreads.com/search?q=' + isbn; ref.dataset.ratingState = 'unavailable'; ref.textContent = 'Goodreads · ver opiniones';
-      box.append(ref);
-    }
-  }
-
-  const fillCard = (card, html) => { card.style.minHeight = ''; card.innerHTML = html; pruneOffers(card); renderNovelty(card); renderRatingBoxes(card); };
+  const fillCard = (card, html) => { card.style.minHeight = ''; card.innerHTML = html; pruneOffers(card); renderNovelty(card); };
   const materialize = card => {
     const lazy = lazyCards.get(card);
     if (lazy === undefined) return;
@@ -924,7 +919,6 @@ const readingOffers = (() => {
       ratingsIndex.get(rating.libro_id).push(rating);
     }
 
-    renderRatingBoxes(root);
     for (const f of root.querySelectorAll('[data-market-control]')) {
       f.disabled = !(f.dataset.marketControl === 'offers' && hasDiscounts) && !market[f.dataset.marketControl].some(f.dataset.marketControl === 'offers' ? validOffer : validRating);
       f.closest('label').hidden = f.disabled;
@@ -935,7 +929,7 @@ const readingOffers = (() => {
     for (const card of cards) if (card.dataset.formatDiscounts || offersIndex.has(card.dataset.bookId)) for (const o of matchingOffers(card, {})) if (o.pct > best) best = o.pct;
     for (const o of root.querySelectorAll('[data-filter="descuento"] option')) if (o.value) o.disabled = !readingOffers.pending && Number(o.value) > best;
     const valid = {offers: validOffer, ratings: validRating, sales_ranks: validRank};
-    for (const o of root.querySelectorAll('[data-sort-market]')) { const k = o.dataset.sortMarket; o.disabled = !market[k]?.some(valid[k]); o.hidden = o.disabled && k === 'sales_ranks'; }
+    for (const o of root.querySelectorAll('[data-sort-market]')) { const k = o.dataset.sortMarket; o.disabled = !market[k]?.some(valid[k]); o.hidden = o.disabled; }
     for (const f of fields) if ((f.disabled || (f.tagName === 'SELECT' && f.selectedOptions[0]?.disabled)) && f.value) setField(f, f.dataset.filter === 'orden' ? 'editorial' : '');
 
   }
@@ -1162,7 +1156,7 @@ const readingOffers = (() => {
         case 'libros_desc': return nullable(Number(a.dataset.books) || null, Number(b.dataset.books) || null, true) || nullable(dateOf(a), dateOf(b), true);
         case 'destacados': return (Number(b.dataset.score) || 0) - (Number(a.dataset.score) || 0) || nullable(dateOf(a), dateOf(b), true);
         case 'nacimiento_asc': case 'nacimiento_desc': return nullable(Number(a.dataset.born) || null, Number(b.dataset.born) || null, v.orden === 'nacimiento_desc');
-        case 'valoracion_desc': return nullable(ratingFor(a.dataset.bookId)?.puntuacion ?? null, ratingFor(b.dataset.bookId)?.puntuacion ?? null, true);
+        case 'valoracion_desc': return byRating(a.dataset.bookId, b.dataset.bookId) || nullable(dateOf(a), dateOf(b), true);
         default: return 0;
       }
     };
@@ -1200,7 +1194,7 @@ const readingOffers = (() => {
       if (grid.children.length !== els.length || els.some((el, i) => grid.children[i] !== el)) {
         const added = els.filter(el => el.parentNode !== grid);
         grid.replaceChildren(...els);
-        for (const el of added) { pruneOffers(el); renderNovelty(el); renderRatingBoxes(el); }
+        for (const el of added) { pruneOffers(el); renderNovelty(el); }
       }
       for (const el of els) if (el.hidden) el.hidden = false;
     }

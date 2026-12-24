@@ -47,8 +47,7 @@ try {
   await field('orden').selectOption('fecha_asc'); assert.deepEqual(await ids(), ['contrato-dos', 'contrato-uno']);
   await field('orden').selectOption('editorial'); assert.deepEqual(await ids(), ['contrato-uno', 'contrato-dos']);
   assert.equal(await field('orden').locator('option[value="titulo"], option[value="titulo_desc"], option[value="autor"]').count(), 0, 'Sin ordenaciones por título o autor');
-  // La Creators API no da valoraciones: ni filtro ni orden por nota (David, 08/11).
-  assert.equal(await page.locator('[data-filter="valoracion"], option[value="valoracion_desc"]').count(), 0);
+  assert.equal(await page.locator('[data-filter="valoracion"]').count(), 0);
   await field('hasta').fill('1990-12-31'); assert.deepEqual(await ids(), ['contrato-dos']);
   await field('hasta').fill('');
   await page.clock.fastForward(25 * 3600000);
@@ -104,15 +103,8 @@ try {
   assert(catalogo.length >= 3, `camino lector sin entradas en data/navigation.json: ${JSON.stringify(catalogo)}`);
   assert.deepEqual(lector.filter(t => catalogo.includes(t)), catalogo, `menú lector de la portada: ${JSON.stringify(lector)}`);
   await live.goto(`${base}/recomendaciones/libros/coraline-edicion-ilustrada-coleccion-salamandra-middle-grade-9788418637032/`);
-  // La ficha solo enlaza a Goodreads por ISBN, aunque el mercado traiga una nota (David, 08/11). Desde #2334 es la
-  // búsqueda por ISBN: /book/isbn/<isbn> da 404 cuando Goodreads no tiene la edición.
-  const ratingLink = live.locator('[data-rating-book] a');
-  await ratingLink.waitFor();
-  assert.match(await ratingLink.getAttribute('href'), /^https:\/\/www\.goodreads\.com\/search\?q=\d{13}$/);
-  assert.equal(await ratingLink.innerText(), 'Goodreads · ver opiniones');
-  assert.equal(await live.locator('.catalogue-stars').count(), 0);
-  const target = await ratingLink.boundingBox();
-  assert(target.width >= 44 && target.height >= 44, 'Goodreads must be a usable touch target');
+  // La ficha no pinta notas del mercado del navegador ni enlaza a Goodreads (David, 24/12): solo la de Amazon del HTML.
+  assert.equal(await live.locator('[data-rating-book], .catalogue-stars').count(), 0);
   const formats = await live.locator('[data-purchase-format]').evaluateAll(links => links.map(a => ({ format: a.dataset.purchaseFormat, href: a.href, rel: a.rel })));
   assert(formats.length >= 1);
   // Cada formato distinto lleva a su propio producto.
