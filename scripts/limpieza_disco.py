@@ -42,6 +42,19 @@ ROOT = Path(os.environ.get('WEB_ESCRITOR_REPO')
             or Path(__file__).resolve().parents[1])
 COPIA = Path(os.environ.get('LOCALAPPDATA', str(Path.home()))) / 'web-escritor-limpieza'
 TAREA = 'web-escritor limpieza disco'
+# Todo lo que la copia necesita para arrancar fuera del repo (24/12: faltaba `ci` y la tarea moría al importar worktrees).
+# tests/test_limpieza_disco.py arranca una copia hecha solo con esto.
+PIEZAS = ('limpieza_disco.py', 'worktrees.py', 'gh_listas.py', 'ci')
+# El lanzador refresca la copia desde origin/main antes de cada pasada; si git falla o la red se para, sigue con la que hay.
+LANZADOR = '''@echo off
+rem Lo escribe scripts/limpieza_disco.py --instalar. No editar aqui.
+set "D=%~dp0"
+set GIT_TERMINAL_PROMPT=0
+"{git}" -C "{repo}" -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=60 fetch -q origin main
+"{git}" -C "{repo}" archive --format=tar -o "%D%copia.tar" origin/main {rutas} && "%SystemRoot%/System32/tar.exe" -xf "%D%copia.tar" --strip-components=1 -C "%D%."
+if exist "%D%copia.tar" del /q "%D%copia.tar"
+"{python}" "%D%limpieza_disco.py" --borrar --log "%D%limpieza.log"
+'''
 # Solo lo que crean herramientas de forma desechable. Nunca perfiles con nombre propio (edge-mini-9263, .qa-edge-*)
 # ni la carpeta de la sesión de Claude en curso (va por proceso vivo y por edad).
 PATRONES = ('scoped_dir*', 'tmp*', 'ph-*', 'pt[0-9]*', 'playwright*', '*.tmp', 'pytest-of-*', 'chrome_*')
@@ -180,18 +193,33 @@ def ruta_de_log(valor: str) -> Path | None:
     return None
 
 
+def copiar_piezas(destino: Path) -> None:
+    for name in PIEZAS:
+        origen = Path(__file__).with_name(name)
+        if origen.is_dir():
+            shutil.copytree(origen, destino / name, dirs_exist_ok=True, ignore=shutil.ignore_patterns('__pycache__'))
+        else:
+            shutil.copy2(origen, destino / name)
+
+
 def instalar() -> int:
-    """Copia los dos scripts fuera del repo (un worktree se borra al fusionar) y programa la tarea cada 3 h."""
+    """Copia los scripts fuera del repo (un worktree se borra al fusionar) y, si no existe, programa la tarea cada 3 h."""
     COPIA.mkdir(parents=True, exist_ok=True)
-    for name in ('limpieza_disco.py', 'worktrees.py', 'gh_listas.py'):
-        shutil.copy2(Path(__file__).with_name(name), COPIA / name)
+    copiar_piezas(COPIA)
     repo = Path(subprocess.run(['git', 'rev-parse', '--path-format=absolute', '--git-common-dir'], cwd=ROOT,
                                capture_output=True, text=True, check=True, **SIN_VENTANA).stdout.strip()).parent
     (COPIA / 'repo.txt').write_text(str(repo), encoding='utf-8')
     # pythonw: sin ventana de consola cada 3 horas; la salida va a limpieza.log (--log).
     pyw = Path(sys.executable).with_name('pythonw.exe')
     py = pyw if pyw.is_file() else Path(sys.executable)
-    accion = f'"{py}" "{COPIA / "limpieza_disco.py"}" --borrar --log "{COPIA / "limpieza.log"}"'
+    texto = LANZADOR.format(repo=repo, python=py, git=shutil.which('git') or 'git',
+                            rutas=' '.join(f'scripts/{n}' for n in PIEZAS))
+    (COPIA / 'ejecutar.cmd').write_text(texto, encoding='utf-8', newline='\r\n')
+    existe = subprocess.run(['schtasks', '/Query', '/TN', TAREA], capture_output=True, **SIN_VENTANA).returncode == 0
+    if existe:  # se respeta cómo la lanza (sin ventana): solo se renueva lo que ejecuta
+        print(f'{TAREA}: ya programada; copia y lanzador renovados')
+        return 0
+    accion = f'cmd.exe /c "{COPIA / "ejecutar.cmd"}"'
     r = subprocess.run(['schtasks', '/Create', '/F', '/TN', TAREA, '/SC', 'HOURLY', '/MO', '3', '/TR', accion],
                        capture_output=True, text=True, encoding='utf-8', errors='replace', **SIN_VENTANA)
     print((r.stdout or r.stderr).strip())

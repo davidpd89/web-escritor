@@ -29,7 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
 from cerrojo_build_pesado import cerrojo  # un solo build pesado a la vez entre worktrees
 from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX, publisher_key
-from reading_intake_core import strip_shouting, decode_text_entities, display_author, display_publisher
+from reading_intake_core import strip_shouting, decode_text_entities, display_author_page, display_publisher
 from reading_titles import display_title, etiqueta_paginas
 from miles_es import miles
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, work_key
@@ -360,7 +360,7 @@ def presentar_nombres(libros):
     Las fichas de autor y de sello pasan por las mismas funciones al leerse, así el nombre sigue uniendo libro y ficha.
     Idempotente: la cuarentena vuelve a validar el mismo lote."""
     for b in libros:
-        b['autores'] = [display_author(n) for n in b['autores']]
+        b['autores'] = [display_author_page(n) for n in b['autores']]
         if b.get('editorial'):
             b['editorial'] = display_publisher(b['editorial'])
     return libros
@@ -1480,10 +1480,26 @@ AUTHOR_TEXTS = {}
 AUTHOR_TEXT_KEYS = ('intro', 'biografia', 'por_donde_empezar', 'obras', 'faq', 'fuentes')
 
 
+def author_qids(root):
+    """{slug: QID} de los autores casados con Wikidata y comprobados (data/reading-authors.json)."""
+    try:
+        records = json.loads((root / 'data/reading-authors.json').read_text(encoding='utf-8'))['autores']
+    except (OSError, ValueError, KeyError):
+        return {}
+    return {a['slug']: a['wikidata'] for a in records if a.get('wikidata')}
+
+
+def sin_wikidata_ajena(fuentes, qid):
+    """Fuentes sin las fichas de Wikidata que no son la comprobada de ese autor. La IA cita a veces la de un homónimo
+    y nadie la verifica: salía como fuente y como identidad (`sameAs`) de la persona (24/12/2026, 12 autores)."""
+    return [f for f in fuentes if (urlparse(f['url']).hostname or '').removeprefix('www.') != 'wikidata.org'
+            or (qid and re.search('/' + qid + r'(?:[/?#]|$)', f['url']))]
+
+
 def load_author_texts(root):
     """Fichas de autor validadas por scripts/reading-author-texts.py, una por slug. Un fichero roto se ignora con aviso
     y la ficha sigue con los datos de Wikidata y del catálogo."""
-    texts = {}
+    texts, qids = {}, author_qids(root)
     for path in sorted((root / AUTHOR_TEXTS_DIR).glob('*.json')):
         try:
             t = json.loads(path.read_text(encoding='utf-8'))
@@ -1495,6 +1511,7 @@ def load_author_texts(root):
         if not ok:
             print(f'::warning::{path.name}: texto de autor ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
             continue
+        t['fuentes'] = sin_wikidata_ajena(t['fuentes'], qids.get(t['slug'])) or t['fuentes']
         t = repair_text_record(t, titles=tuple(record_titles(t)))
         if t is None:
             print(f'::warning::{path.name}: texto de autor ignorado (marcado, nombres internos o tildes sin arreglo)', flush=True)
@@ -1955,7 +1972,7 @@ def author_records(root=ROOT):
     key = (str(path), stat.st_mtime_ns, stat.st_size)
     if key not in AUTHOR_CACHE:
         AUTHOR_CACHE.clear()
-        AUTHOR_CACHE[key] = sin_fotos_sin_fichero(presentar_registros(load_author_records(path), display_author), root)
+        AUTHOR_CACHE[key] = sin_fotos_sin_fichero(presentar_registros(load_author_records(path), display_author_page), root)
     return AUTHOR_CACHE[key]
 
 
@@ -2494,6 +2511,12 @@ def numero_uno_reciente(b, today):
     mv = b.get('mas_vendidos_amazon') or {}
     since = (date.fromisoformat(today) - timedelta(days=BESTSELLER_DAYS)).isoformat()
     return str(mv.get('fecha') or '')[:10] >= since and any(p.get('puesto') == 1 for p in mv.get('puestos') or [])
+
+
+def cover_badges(*badges):
+    """Insignias de la portada separadas por un espacio: el texto visible del enlace de la portada es «Más vendido Novedad», no
+    «Más vendidoNovedad», y su nombre accesible lo repite tal cual (WCAG 2.5.3; la web lo completa en reading-catalogue.js)."""
+    return ''.join(' ' + x for x in badges if x)
 
 
 def bestseller_badge(b):
@@ -4053,7 +4076,7 @@ def book_card(b, cats, anchor, lazy=True):
     # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
     # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
     ribbon = novelty(b, '')
-    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{bestseller_badge(b)}{edition_badge(b)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}{card_rating(b)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
+    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{cover_badges(bestseller_badge(b), edition_badge(b), ribbon)}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}{card_rating(b)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
 
 
 
@@ -5556,10 +5579,11 @@ def list_book(b, anchor, metadata, extra='', upcoming=False, new_tab=False):
     amazon = ' target="_blank" rel="sponsored nofollow noopener noreferrer"'
     suffix = '' if upcoming else buy_suffix(b, anchor)
     if upcoming:
-        text, label = 'Ver en Amazon', 'Ver «' + display_title(b['titulo']) + '» en Amazon (otra pestaña)'
+        text, label = 'Ver en Amazon', 'Ver en Amazon: «' + display_title(b['titulo']) + '» (otra pestaña)'
     else:
         text = ('<span class="catalogue-list-buy__fmt">' + esc(suffix[3:]) + '</span> en Amazon') if suffix else 'Comprar en Amazon'
-        label = 'Comprar «' + display_title(b['titulo']) + '» en Amazon' + suffix + ' (otra pestaña)'
+        # WCAG 2.5.3: el nombre accesible empieza por el texto visible («Tapa blanda · 15,00 € en Amazon»); el título va detrás.
+        label = (suffix[3:] + ' en Amazon' if suffix else 'Comprar en Amazon') + ': «' + display_title(b['titulo']) + '» (otra pestaña)'
     return ('<li><a class="catalogue-list-book" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(display_title(b['titulo'])) + ' en Amazon (otra pestaña)">' + image(b, True) + '<span>' + esc(display_title(b['titulo'])) + '</span></a><p>' + metadata + '</p>' + extra
             + '<p class="catalogue-list-actions"><a class="catalogue-list-buy" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(label) + '">' + text + ' <span aria-hidden="true">↗</span></a>'
             + '<a class="catalogue-list-ficha" href="' + url(b) + '"' + ficha_attrs + ' aria-label="Ver ficha de ' + esc(display_title(b['titulo'])) + (' (otra pestaña)' if new_tab else '') + '">Ver ficha</a></p></li>')

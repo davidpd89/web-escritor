@@ -50,7 +50,7 @@ class ListasAmazonTest(unittest.TestCase):
         finally:
             m.amazon_destination, m.buy_suffix = original_dest, original_suffix
         self.assertIn('<span class="catalogue-list-buy__fmt">Tapa blanda · 15,00 €</span> en Amazon', html)
-        self.assertIn('aria-label="Comprar «Prueba: un subtítulo» en Amazon · Tapa blanda · 15,00 € (otra pestaña)"', html)
+        self.assertIn('aria-label="Tapa blanda · 15,00 € en Amazon: «Prueba: un subtítulo» (otra pestaña)"', html)
 
     def test_every_new_tab_link_names_the_new_tab(self):
         original = m.amazon_destination

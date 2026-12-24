@@ -245,6 +245,19 @@ class BuilderTest(unittest.TestCase):
             (folder / 'roto.json').write_text('{', encoding='utf-8')
             self.assertEqual(list(builder.load_author_texts(Path(tmp))), ['ana-perez'])
 
+    def test_wikidata_de_un_homonimo_no_es_fuente_ni_identidad(self):
+        text, _ = rat.validate(PAYLOAD, answer(), year=2026)
+        buena, ajena = ({'titulo': 'Wikidata', 'url': f'https://www.wikidata.org/wiki/{q}'} for q in ('Q12', 'Q123'))
+        otra = {'titulo': 'Editorial', 'url': 'https://www.example.com/ana'}
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / builder.AUTHOR_TEXTS_DIR
+            folder.mkdir(parents=True)
+            (folder / 'ana-perez.json').write_text(json.dumps({**text, 'fuentes': [otra, buena, ajena]}), encoding='utf-8')
+            self.assertEqual(builder.load_author_texts(Path(tmp))['ana-perez']['fuentes'], [otra])  # sin comprobar: ninguna
+            (Path(tmp) / 'data/reading-authors.json').write_text(
+                json.dumps({'autores': [{'slug': 'ana-perez', 'wikidata': 'Q12'}]}), encoding='utf-8')
+            self.assertEqual(builder.load_author_texts(Path(tmp))['ana-perez']['fuentes'], [otra, buena])
+
     def test_sections_link_catalogue_books_and_amazon_with_tag(self):
         text, _ = rat.validate(PAYLOAD, answer(), year=2026)
         text['fecha_revision'] = '2026-11-23'

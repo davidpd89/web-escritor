@@ -1,6 +1,7 @@
 """Limpieza del disco: solo temporales desechables, viejos y que ningún proceso vivo usa."""
 import os
 import stat
+import subprocess
 import sys
 import tempfile
 import time
@@ -22,6 +23,24 @@ def envejecer(path, segundos):
         for name in files + dirs:
             os.utime(os.path.join(base, name), (t, t))
     os.utime(path, (t, t))
+
+
+class CopiaInstaladaTest(unittest.TestCase):
+    def test_la_copia_arranca_sola_fuera_del_repo(self):
+        # Un import nuevo en worktrees.py que no esté en PIEZAS deja la tarea muerta sin que nadie lo vea (24/12).
+        with tempfile.TemporaryDirectory() as tmp:
+            ld.copiar_piezas(Path(tmp))
+            env = {k: v for k, v in os.environ.items() if k != 'PYTHONPATH'} | {'WEB_ESCRITOR_REPO': str(ROOT)}
+            for guion in ('limpieza_disco.py', 'worktrees.py'):
+                r = subprocess.run([sys.executable, str(Path(tmp) / guion), '--help'], cwd=tmp, env=env, check=False,
+                                   capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=60)
+                self.assertEqual(r.returncode, 0, f'{guion}: {r.stderr[-600:]}')
+
+    def test_el_lanzador_trae_todas_las_piezas_y_no_espera_a_una_red_parada(self):
+        texto = ld.LANZADOR.format(repo='R', python='P', git='G', rutas=' '.join(f'scripts/{n}' for n in ld.PIEZAS))
+        for pieza in ld.PIEZAS:
+            self.assertIn(f'scripts/{pieza}', texto)
+        self.assertIn('http.lowSpeedTime', texto)
 
 
 class CandidatosTest(unittest.TestCase):

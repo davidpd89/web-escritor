@@ -4,7 +4,7 @@
    a numbered-ledger or archival-marginalia composition (Samuel, and future
    families per doc 25) instead of duplicating these primitives per file. */
 html.v1 .book-breadcrumb{padding-top:clamp(1.5rem,3vw,2.5rem)}
-html.v1 .book-breadcrumb ol{display:flex;flex-wrap:wrap;gap:.35rem .7rem;margin:0;padding:0;list-style:none;font-size:.78rem;color:var(--color-muted)}
+html.v1 .book-breadcrumb ol{display:flex;flex-wrap:wrap;gap:.6rem .7rem;margin:0;padding:0;list-style:none;font-size:.78rem;color:var(--color-muted)}
 html.v1 .book-breadcrumb li:not(:last-child)::after{content:"/";margin-left:.7rem;color:var(--color-border)}
 html.v1 .book-breadcrumb a{padding-block:4px;padding-inline-end:10px;margin-inline-end:-10px;color:var(--color-text)}
 html.v1 .book-breadcrumb a:hover,html.v1 .book-breadcrumb a:focus-visible{opacity:.68}

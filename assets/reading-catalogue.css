@@ -555,7 +555,7 @@ html.v1 .catalogue-card[data-card="libro"] h3 a:focus-visible{outline:0;}
 html.v1 .catalogue-card[data-card="libro"] h3 a:focus-visible::after{outline:2px solid var(--focus-color);outline-offset:2px;border-radius:4px;}
 html.v1 .catalogue-card[data-card="libro"]:hover h3 a{color:var(--color-accent-hover);}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author{font:400 var(--text-sm)/1.45 var(--font-ui);}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-author a{position:relative;z-index:2;display:inline;padding-block:.2rem;color:var(--color-text);text-decoration-color:rgba(23,20,18,.28);text-underline-offset:.22em;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-author a{position:relative;z-index:2;display:inline-block;vertical-align:top;padding-block:.2rem;color:var(--color-text);text-decoration-color:rgba(23,20,18,.28);text-underline-offset:.22em;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author a:hover{color:var(--color-accent);text-decoration-color:currentColor;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{font:400 var(--text-xs)/1.45 var(--font-ui);}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a{position:relative;z-index:2;display:inline;min-height:0;min-width:0;padding-block:5px;text-decoration-color:transparent;text-underline-offset:.22em;}
@@ -812,7 +812,7 @@ html.v1 .catalogue-editions-faq{margin-block:2rem;}
    la fecha, a la derecha (David, 24/12): no ocupa altura. Precios, sin tocar. */
 html.v1 .catalogue-card[data-card="libro"]{--card-syn4:calc(6 * 1.55em - 37px + 1.45rem);--card-syn3:calc(6 * 1.55em + 1.45rem);--card-syn1:calc(9 * 1.55em + 1.45rem);}
 @media(max-width:640px){html.v1 .catalogue-card[data-card="libro"]{--card-syn4:calc(4 * 1.55em + 1.45rem);--card-syn3:calc(4 * 1.55em + 45px + 1.45rem);--card-syn1:calc(10 * 1.55em + 1.45rem);}}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-when,html.v1 .catalogue-card[data-card="libro"] .catalogue-when:empty{display:flex;flex-flow:row nowrap;align-items:center;gap:.35rem;height:1.4em;overflow:hidden;white-space:nowrap;container-type:inline-size;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-when,html.v1 .catalogue-card[data-card="libro"] .catalogue-when:empty{display:flex;flex-flow:row nowrap;align-items:center;gap:.35rem;min-height:1.4em;overflow:hidden;white-space:nowrap;container-type:inline-size;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-date{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;}
 /* La fecha larga y la nota no caben juntas en una columna estrecha: ahí se ve la corta («30 sep 2026»), en todas las
    tarjetas de la rejilla, y el texto accesible sigue siendo el largo. */
