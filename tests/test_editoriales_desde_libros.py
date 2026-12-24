@@ -191,7 +191,9 @@ class ColaAutomaticaTest(unittest.TestCase):
     def test_la_carga_nocturna_llama_a_la_fase_y_el_estado_guarda_los_intentos(self):
         root = Path(__file__).resolve().parents[1]
         refresh = (root / 'scripts/refresh-reading-catalogue.py').read_text(encoding='utf-8')
-        self.assertIn('sellos_refresh() or changed', refresh)
+        # Lo que cambian los sellos cuenta para publicar, se escriba como se escriba la condición (24/12: la carga urgente
+        # los deja para la nocturna y el texto exacto dejó main en rojo).
+        self.assertRegex(refresh, r'changed = .*\bsellos_refresh\(\).* or changed')
         self.assertIn("degrade('fichas de sello'", refresh)
         estado = (root / 'scripts/catalogo_estado.py').read_text(encoding='utf-8')
         self.assertIn("'intentos-sellos.json'", estado)
