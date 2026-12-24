@@ -576,11 +576,15 @@ def subir_fondo(path=None):
 
 
 def arbol_completo(estado=None):
-    """Árbol de departamentos del barredor con el del barrido rápido (ARBOL_BARRIDO) debajo y, debajo de todo, las
-    migas de las fichas buscadas por ISBN (ARBOL_ISBN): lo que el barredor apuntó manda."""
-    arbol = dict(_leer(ARBOL_ISBN, {}))
+    """Árbol de departamentos: manda el del barrido rápido (ARBOL_BARRIDO, baja desde «Libros»), luego las migas de las
+    fichas buscadas por ISBN (ARBOL_ISBN) y, solo para los nodos que nadie más trae, lo que apuntó el barredor.
+
+    El barredor entra directo en departamentos sueltos y, si el panel le enseña antes al antepasado, lo apunta como
+    hijo: 138 de sus 302 nodos tenían el padre al revés. Mandaba él y, mezclado con el bueno, 1.391 nodos acababan
+    siendo antepasados de sí mismos y 4.815 libros con rutas en bucle (24/12/2026)."""
+    arbol = dict((estado if estado is not None else _leer(ESTADO, {})).get('arbol') or {})
+    arbol.update(_leer(ARBOL_ISBN, {}))
     arbol.update(_leer(ARBOL_BARRIDO, {}))
-    arbol.update((estado if estado is not None else _leer(ESTADO, {})).get('arbol') or {})
     return arbol
 
 
