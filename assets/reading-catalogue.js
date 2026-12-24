@@ -407,7 +407,9 @@ const readingOffers = (() => {
   };
   if (!continuation.length && staticNav) { staticNav.hidden = true; staticNav.classList.remove('catalogue-pagination'); }
   const FACET_SEARCH_FROM = 8;
-  const normalize = s => (/^[\x00-\x7f]*$/.test(s) ? s : s.normalize('NFD').replace(/[\u0300-\u036f]/g, '')).toLocaleLowerCase('es').replace(/,/g, ' ').replace(/\s+/g, ' ').trim();
+  // toLowerCase y un solo reemplazo de comas y espacios (24/12): mismo resultado que toLocaleLowerCase('es') (el español
+  // no tiene reglas propias de minúsculas) y ~40 % menos al normalizar las 26.000 tarjetas en la primera búsqueda.
+  const normalize = s => (/^[\x00-\x7f]*$/.test(s) ? s : s.normalize('NFD').replace(/[\u0300-\u036f]/g, '')).toLowerCase().replace(/[,\s]+/g, ' ').trim();
 
   const compact = s => normalize(s).replace(/[^\p{L}\p{N}]+/gu, '');
 
@@ -463,12 +465,19 @@ const readingOffers = (() => {
     if (!max) return searchOf(card).includes(term);
     return searchOf(card).includes(term) || fieldWords(card).some(words => words.some(w => nearTerm(term, w, max)));
   };
-  let fuzzyQuery = null, cardsEpoch = 0;
+  let fuzzyQuery = null, cardsEpoch = 0, searchWarm = null, searchWarmed = false;
   const indexCards = list => {
     cards = list; cardsEpoch++;
     cards.forEach((card, i) => { card.order = i; });
     hasDiscounts = cards.some(card => card.dataset.formatDiscounts);
+    searchWarm = null; searchWarmed = false;
   };
+  // Texto de búsqueda de cada tarjeta preparado a trozos antes de la primera búsqueda escrita (24/12): apply() lo
+  // normalizaba para las 26.000 de golpe, una tarea de 1,7-3 s en móvil con CPU 4x (qa/medir-primera-busqueda.mjs).
+  // El índice solo se lee al empezar a buscar, así que no hay rato libre antes: la búsqueda espera a este paso.
+  const warmSearch = () => searchWarm || (searchWarm = (async (epoch, list) => {
+    if (await inSlices(list, compactOf, () => epoch !== cardsEpoch) && epoch === cardsEpoch) searchWarmed = true;
+  })(cardsEpoch, cards));
   indexCards([...root.querySelectorAll('[data-catalogue-book]')].map(cardFromElement));
   const fields = form ? [...form.elements].filter(f => f.dataset.filter) : [];
   const sortField = fields.find(f => f.dataset.filter === 'orden');
@@ -1600,7 +1609,7 @@ const readingOffers = (() => {
     syncDates = () => linkDates(false);
     // Texto: la primera pulsación filtra al momento; dentro de una ráfaga (<180 ms entre letras) se espera a que se deje
     // de teclear. Filtrar en cada letra repintaba la rejilla varias veces por palabra.
-    let typing = 0, lastTyped = -Infinity;
+    let typing = 0, lastTyped = -Infinity, warmWait = false;
     fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => {
       if (partialDate(f)) return;
       // Ordenar por el precio de un formato marca ese formato: la lista queda en él, con su vista y su URL.
@@ -1608,7 +1617,12 @@ const readingOffers = (() => {
         const want = f.value.slice(7);
         if (boxes.some(b => b.dataset.facet === 'formato' && b.value === want)) for (const b of boxes) if (b.dataset.facet === 'formato') b.checked = b.value === want;
       }
-      const run = () => { typing = 0; linkDates(document.activeElement !== f); currentPage = 1; apply(); };
+      const run = () => {
+        typing = 0;
+        // Primera búsqueda escrita: espera al texto preparado a trozos (warmSearch) y filtra una vez con lo que haya escrito.
+        if (f.dataset.filter === 'q' && f.value && !searchWarmed) { if (!warmWait) { warmWait = true; warmSearch().then(() => { warmWait = false; run(); }); } return; }
+        linkDates(document.activeElement !== f); currentPage = 1; apply();
+      };
       clearTimeout(typing);
       if (f.dataset.filter === 'q' && f.value) {
         const now = performance.now(), burst = now - lastTyped < 180;
@@ -1668,6 +1682,8 @@ const readingOffers = (() => {
     const refreshDay = () => { const day = today(); if (day === renderedDay) return; renderedDay = day; apply(false); };
     setInterval(refreshDay, 30000); document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshDay(); }); window.addEventListener('focus', refreshDay);
     // Lo marcado mientras cargaba el índice vale igual que tras cargar: una casilla de formato entra en su vista.
+    // Con texto escrito (o en el enlace) se prepara antes el texto de búsqueda a trozos (warmSearch).
+    if (root.querySelector('[data-filter="q"]')?.value.trim() || new URLSearchParams(location.hash.slice(1)).get('q')?.trim()) await warmSearch();
     if (touched && !location.hash.slice(1)) { const before = lastPath; fitMode(); currentPage = 1; pushNext = Boolean(formatRoutes['']) && routeOf(values()) !== before; apply(); pushNext = false; } else restore();
   }
   setupQuiz();
