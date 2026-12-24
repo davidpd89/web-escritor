@@ -11,6 +11,7 @@
 // Sale con código 1 si algo falla. No toca nada del sitio: solo lee.
 import { chromium, webkit, devices } from 'playwright';
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
+import { rutaSalidaSegura } from './lib/salida-qa.mjs';
 
 // Géneros de primer nivel de Novela y nombres de los grupos de arriba, según config/generos-jerarquia.json (ADR 0012).
 const cfg = JSON.parse(readFileSync(new URL('../config/generos-jerarquia.json', import.meta.url), 'utf8'));
@@ -20,7 +21,7 @@ const GRUPOS = new Set(cfg.fila_arriba.map(g => g.nombre));
 const args = process.argv.slice(2);
 const URL_ = args.find(a => a.startsWith('http')) || 'https://davidportodiaz.com/recomendaciones/';
 const opt = k => args.includes(k) ? args[args.indexOf(k) + 1] : '';
-const jsonOut = opt('--json'), localJs = opt('--js'), solo = opt('--solo');
+const jsonArg = opt('--json'), jsonOut = jsonArg ? rutaSalidaSegura(jsonArg) : '', localJs = opt('--js'), solo = opt('--solo');
 const DEVICES = [
   {name: 'escritorio', engine: chromium, ctx: {viewport: {width: 1366, height: 900}}},
   {name: 'Pixel 7', engine: chromium, ctx: devices['Pixel 7']},
