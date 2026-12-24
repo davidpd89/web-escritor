@@ -36,4 +36,8 @@ vigilados = next((ast.literal_eval(n.value) for n in arbol.body
                   if isinstance(n, ast.Assign) and any(getattr(t, 'id', '') == 'VIGILADOS' for t in n.targets)), ())
 assert vigilados, 'night-autorepair.py ya no define VIGILADOS'
 assert 'main-contratos.yml' in vigilados, 'night-autorepair.py no vigila main-contratos.yml'
+# 24/12: los contratos que corre la carga se comprueban en main al fusionar código del catálogo.
+catalogo = (RAIZ / '.github/workflows/contratos-catalogo.yml').read_text(encoding='utf-8')
+for trozo in ('push:', 'scripts/build-reading-catalogue.py', 'run: python scripts/check-reading-data.py'):
+    assert trozo in catalogo, f'contratos-catalogo.yml sin {trozo!r}'
 print('main-contratos tras fusión: OK')

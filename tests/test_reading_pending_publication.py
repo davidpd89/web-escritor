@@ -156,10 +156,11 @@ class PendingPublicationTests(unittest.TestCase):
     def test_red_of_code_in_main_is_not_a_data_failure_and_touches_nothing(self):
         # 14/12: PR de datos roja + main-contratos rojo en main = rojo de CÓDIGO. Antes la PR se cerraba (y se volvía a
         # consultar a las fuentes) o se trasladaba para caer en la misma puerta. Ahora los datos no se tocan.
-        for behind in (0, 3):
+        # 24/12: solo si la PR ya está al día; si main avanzó, sus datos se trasladan al código nuevo sin cerrarla.
+        for behind, accion in ((0, 'esperar_main'), (3, 'carry')):
             with self.subTest(behind=behind):
                 action, calls, run = self.con_main('failure', behind=behind, failed=True)
-                self.assertEqual(action, 'esperar_main')
+                self.assertEqual(action, accion)
                 run.assert_not_called()
                 self.assertFalse(any(c[:2] == ('pr', 'close') for c in calls))
 

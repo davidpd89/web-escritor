@@ -140,15 +140,19 @@ class CargaPublicada(unittest.TestCase):
         previo = {'relanzado': (T - dt.timedelta(hours=2)).isoformat()}
         self.assertIn('menos de 6 h', chequear(GhFalso(), previo)[1])
 
-    def test_main_rojo_espera_y_al_volver_a_verde_relanza_de_dia_aunque_haya_carga_reciente(self):
+    def test_main_rojo_no_impide_relanzar_y_al_volver_a_verde_relanza_aunque_haya_carga_reciente(self):
         parada = {'run': 51543633601, 'intento': 1, 'motivo': 'manual', 'inicio': '2026-12-24T08:15:52Z',
                   'fin': '2026-12-24T08:17:15Z', 'resultado': 'fallido', 'clase': 'determinista',
                   'firma': 'main rojo: tests/test-ci-pr-concurrency.py', 'codigo': 'codigo-viejo'}
         reciente = [{'databaseId': 51543633601, 'status': 'completed', 'conclusion': 'failure',
                      'createdAt': '2026-12-24T08:15:52Z'}]
         rojo = GhFalso(runs=reciente, contratos=('failure', '2026-12-24T08:00:00Z'), noche_json=libro(parada))
-        self.assertIn('main-contratos en rojo', chequear(rojo)[1])
+        self.assertIn('menos de 6 h', chequear(rojo)[1])
         self.assertEqual(rojo.lanzados, [])
+        # 24/12: main en rojo ya no para la carga, así que tampoco impide relanzarla.
+        sin_reciente = GhFalso(contratos=('failure', '2026-12-24T08:00:00Z'))
+        chequear(sin_reciente)
+        self.assertEqual(len(sin_reciente.lanzados), 1)
         verde = GhFalso(runs=reciente, contratos=('success', '2026-12-24T10:30:00Z'), noche_json=libro(parada))
         bien, texto, estado, _ = chequear(verde)
         self.assertEqual(len(verde.lanzados), 1)

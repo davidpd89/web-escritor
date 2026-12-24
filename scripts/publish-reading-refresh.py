@@ -170,8 +170,8 @@ def resume_pending(branch):
     replacement exists; also red but behind main: the fix may already be in main, so its data is rebuilt with the
     new code instead of being queried again, 06/11: one failed test discarded 181 accepted books) or 'regenerate'
     (red after its rerun and already on current main: closed, the caller runs the full intake) or 'esperar_main'
-    (red AND main-contratos is red on main: the failure is code in main, not this data; nothing is closed,
-    carried or regenerated, the data stay untouched until main is green again).
+    (red, already on current main AND main-contratos is red: the failure may be code in main, not this data; nothing
+    is closed or regenerated. As soon as main advances, its data is carried onto the new code).
     Old HTML/indices may conflict with a newer renderer or lack new workflows, so stale output is never merged.
     Never close a human PR or a proposal containing non-generated changes (generated_by_bot lo decide por los
     commits, no por quién abrió la PR).
@@ -200,7 +200,9 @@ def resume_pending(branch):
     current = json.loads(publication.gh('pr', 'view', branch, '--json', 'headRefOid'))
     if current['headRefOid'] != pr['headRefOid']:
         raise ValueError('Pending proposal changed during validation')
-    if failed and main_en_rojo():
+    # Solo si ya está al día con main; por detrás se traslada. Las PR no pasan los contratos de main-contratos desde el
+    # 23/12: su rojo ya no explica por sí solo una PR roja, y esperar el verde retenía los libros sin motivo (24/12).
+    if failed and not comparison['behind_by'] and main_en_rojo():
         # 14/12: una PR de datos roja por un contrato que también falla en main se cerraba y se regeneraba (otra
         # consulta a las fuentes) para caer en la misma puerta. Un rojo de código no se arregla con datos nuevos.
         return 'esperar_main'
