@@ -35,6 +35,10 @@ import reading_catalogue_store as catalogue_store  # noqa: E402
 
 LOCAL = ROOT / '.local/reading-amazon-audit'
 RECORD = LOCAL / 'audit.json'
+# El árbol limpio de origin/main para publicar NO va dentro de LOCAL: desde el 22/12 el lanzador de la tarea enlaza
+# LOCAL (junction) a %LOCALAPPDATA%/amazon-fichas-estado, su ruta real queda fuera del repo y reading_catalogue_store
+# rechaza el catálogo («Catálogo fuera del repo»). Así no se publicó ninguna auditoría del 22/12 al 24/12.
+TREE = ROOT / '.local/reading-amazon-audit-main'
 PUBLISHED = 'data/reading-amazon-audit.json'
 AUDIT_AFTER = timedelta(days=7)  # un libro auditado bien se repasa cada semana
 RETRY_AFTER = timedelta(days=1)  # sin ASIN todavía (la API lo busca cada noche), sin ficha o error: al día siguiente
@@ -688,7 +692,7 @@ def publish():
         print('Sin registro que publicar')
         return False
     publisher = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
-    tree = publisher.clean_main_tree(ROOT, LOCAL / 'main')
+    tree = publisher.clean_main_tree(ROOT, TREE)
     config = read_json(tree / 'data/reading-intake-config.json')
     import amazon_autores
     stats = apply_records(tree, records, config['amazon_partner_tag'], filas=filas,
