@@ -191,7 +191,16 @@ def _load(path, quitar):
     return join(lambda rel: (folder / rel).read_text(encoding='utf-8'), names, quitar)
 
 
+def _solo_fuera_de_contratos(target):
+    """Los contratos corren con CONTRATO_ACTUAL: si uno escribe en el catálogo del repo, falla él y con su nombre. Antes
+    solo se veía al final del trozo («Un test escribió en los datos») y había que buscarlo entre 770 (24/12/2026)."""
+    contrato = os.environ.get('CONTRATO_ACTUAL')
+    if contrato and Path(target).resolve().is_relative_to(Path(__file__).resolve().parents[1] / 'data'):
+        raise RuntimeError(f'{contrato} escribe en los datos del repositorio ({Path(target).name}): usa un directorio temporal')
+
+
 def _write(target, text):
+    _solo_fuera_de_contratos(target)
     target.parent.mkdir(parents=True, exist_ok=True)
     tmp = target.with_name(f'{target.name}.{os.getpid()}.tmp')  # único por proceso: dos escritores no se pisan
     tmp.write_text(text, encoding='utf-8', newline='\n')

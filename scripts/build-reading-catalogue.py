@@ -4678,13 +4678,14 @@ def amazon_related(data, book):
         return []
     by_id = cached(data, 'published_by_id', lambda: {x['id']: x for x in published_books(data)})
     own = related_work(book)
-    out, seen = [], set()
+    out, seen, works = [], set(), set()
     for campo, motivo in (('tambien_compraron', 'También lo compraron en Amazon'), ('tambien_vieron', 'También lo vieron en Amazon')):
         for i in book.get(campo) or []:
             x = by_id.get(i)
-            if x is None or i in seen or i == book['id'] or same_work_as(own, related_work(x)):
+            if x is None or i in seen or i == book['id'] or same_work_as(own, work := related_work(x)) or work in works:
                 continue
             seen.add(i)
+            works.add(work)
             out.append((None, motivo, x))
             if len(out) == AMAZON_RELATED_MAX:
                 return out
@@ -4700,8 +4701,8 @@ def related_books(data, book):
         return ''
     ranked=[(None,related_reason(data,candidate,authors,weight,mine),candidate) for candidate in ranked]
     if amazon:
-        taken={c['id'] for _,_,c in amazon}
-        ranked=amazon+[r for r in ranked if r[2]['id'] not in taken]
+        taken={related_work(c) for _,_,c in amazon}  # por obra: el resto podía traer otra edición de la misma
+        ranked=amazon+[r for r in ranked if related_work(r[2]) not in taken]
     items =''.join('<li><a class="catalogue-related__cover" href="'+url(candidate)+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+url(candidate)+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'+(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+'</li>' for _,why,candidate in ranked[:6])
     controls = ('<div class="catalogue-related__controls" data-related-controls hidden>'
                 '<button type="button" data-related-prev aria-controls="related-books-list" aria-label="Ver libros relacionados anteriores">←</button>'

@@ -28,11 +28,15 @@ def rutas(nodos, arbol):
     el principio de otra se quita: cuenta la más fina."""
     hechas = set()
     for nodo in nodos or ():
-        nombres, actual = [], nodo
-        for _ in range(32):
+        nombres, actual, vistos = [], nodo, set()
+        while True:
             dato = arbol.get(actual)
             if not dato or not dato.get('padre'):
                 break
+            if actual in vistos:  # antepasado de sí mismo: el árbol está mal ahí y no hay ruta que dar
+                nombres = []
+                break
+            vistos.add(actual)
             nombres.append(str(dato.get('nombre') or '').strip())
             actual = dato['padre']
         if nombres and all(nombres):

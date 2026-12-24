@@ -27,6 +27,10 @@ class IntakeFailure(unittest.TestCase):
         entorno = patch.dict('os.environ', {'RUNNER_TEMP': tmp.name})
         entorno.start()
         self.addCleanup(entorno.stop)
+        # La cuarentena previa a las altas (24/12) trabaja sobre el catálogo del repo: aquí no se prueba y lo escribiría.
+        cuarentena = patch.object(refresh.reading_quarantine, 'apply', return_value=[])
+        cuarentena.start()
+        self.addCleanup(cuarentena.stop)
 
     def run_refresh(self, intake, market_error=None, issue_error=None, price_status=None, assemble_error=None,
                     sinopsis_error=None, autores_error=None):

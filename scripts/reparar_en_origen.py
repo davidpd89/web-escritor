@@ -22,6 +22,7 @@ la entrada (la borra sola cuando el contrato deja de apartarlo).
 """
 from __future__ import annotations
 
+import functools
 import json
 import re
 import sys
@@ -33,6 +34,7 @@ from typing import Callable, Optional
 from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import amazon_rutas_catalogo  # noqa: E402
 import reading_normalizar  # noqa: E402
 from reading_amazon_market import precio_de_socio_audible  # noqa: E402
 import reading_sinopsis_corte  # noqa: E402
@@ -552,7 +554,55 @@ def repara_grafia_de_editorial(libros, ctx=None):
     return reparados
 
 
+# --- PVP que no puede ser el de esa encuadernación (test_reading_pvp_coherence) -------------------------------------
+PVP_LIMITE = 1.5
+
+
+def detecta_pvp_incoherente(book):
+    """Con el precio fijo, Amazon vende un libro nuevo a su PVP o hasta un 5 % menos. Si la misma encuadernación cuesta
+    más de 1,5 veces el PVP, el PVP es de otra cosa (el ebook de la tienda del sello, un listado antiguo)."""
+    pvp, edicion = book.get('pvp_centimos'), book.get('formato_edicion')
+    for oferta in book.get('formatos_compra') or []:
+        precio = oferta.get('precio_centimos') if isinstance(oferta, dict) else None
+        if pvp and precio and oferta.get('formato') == edicion and precio > pvp * PVP_LIMITE:
+            return f'{edicion} a {precio} céntimos con PVP {pvp}'
+    return None
+
+
+def repara_pvp_incoherente(book, ctx):
+    """Se quita el PVP, que es lo que no cuadra; el precio de compra es el que ve quien abre Amazon."""
+    book.pop('pvp_centimos', None)
+    book.pop('pvp_fecha_verificacion', None)
+    return 1
+
+
+# --- rutas de Amazon en bucle (amazon_listados.arbol_completo, 24/12/2026) -------------------------------------------
+@functools.lru_cache(maxsize=1)
+def _finales_de_rutas():
+    try:
+        migas = json.loads(amazon_rutas_catalogo.SALIDA.read_text(encoding='utf-8')).get('migas') or {}
+    except (OSError, ValueError):
+        migas = {}
+    return amazon_rutas_catalogo.finales_de(migas)
+
+
+def detecta_ruta_en_bucle(book):
+    malas = sum(isinstance(m, str) and amazon_rutas_catalogo.en_bucle(m) for m in book.get('categorias_amazon') or ())
+    return f'{malas} rutas de Amazon en bucle' if malas else None
+
+
+def repara_ruta_en_bucle(book, ctx):
+    rutas = amazon_rutas_catalogo.sin_bucles(book['categorias_amazon'], _finales_de_rutas())
+    if rutas:
+        book['categorias_amazon'] = rutas
+    else:
+        book.pop('categorias_amazon')
+    return 1
+
+
 REGLAS = {
+    'pvp_incoherente': Regla('pvp_incoherente', detecta_pvp_incoherente, repara_pvp_incoherente),
+    'ruta_en_bucle': Regla('ruta_en_bucle', detecta_ruta_en_bucle, repara_ruta_en_bucle),
     'dos_puntos': Regla('dos_puntos', detecta_dos_puntos, repara_dos_puntos),
     'precios': Regla('precios', detecta_precios, repara_precios),
     'fecha_imposible': Regla('fecha_imposible', detecta_fecha_imposible, repara_fecha_imposible),
@@ -626,7 +676,7 @@ CONTRATOS = {
     'test_reading_multibook_ics_page_parity': None, 'test_reading_open_graph_book': None,
     'test_author_names.DatosReales': None,   # una persona con una grafía: lo unifica normalize-reading-authors
     'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': None,
-    'test_reading_pvp_coherence': None, 'test_reading_related_books': None, 'test_reading_taxonomy_derived': None,
+    'test_reading_pvp_coherence': 'pvp_incoherente', 'test_reading_related_books': None, 'test_reading_taxonomy_derived': None,
     'test_published_book_jsonld_identity_parity': None, 'test_book_title_schema_consistency': None,
     'test_reading_category_invariants': None, 'test_book_heading_unique': None,
     'test_reading_texts.ReadingTextsTest.test_every_published_book_gets_its_own_reader_module': None,

@@ -175,6 +175,37 @@ def sin_prefijos(textos):
     return sorted(t for t in set(textos) if not any(_domina(t, o) for o in textos))
 
 
+def en_bucle(miga):
+    """¿La ruta pasa dos veces por el mismo tramo («Ficción histórica > Biográfica > Ficción histórica > Biográfica…»)?"""
+    partes = miga.split(SEP)
+    tramos = list(zip(partes, partes[1:]))
+    return len(set(tramos)) != len(tramos)
+
+
+def finales_de(migas):
+    """{final de un camino del árbol: caminos que acaban así} de la tabla `migas`."""
+    finales = collections.defaultdict(set)
+    for camino in migas:
+        partes = tuple(camino.split(SEP))
+        for i in range(len(partes)):
+            finales[partes[i:]].add(camino)
+    return finales
+
+
+def sin_bucles(categorias, finales):
+    """Rutas de un libro con las que están en bucle cambiadas por su camino de verdad: el único del árbol que acaba como
+    ella (el final más largo que exista). Si no hay ninguno o hay varios, la ruta se quita: no dice cuál es."""
+    out = []
+    for miga in categorias:
+        if en_bucle(miga):
+            partes = tuple(miga.split(SEP))
+            caminos = next((c for n in range(min(8, len(partes)), 0, -1) if (c := finales.get(partes[-n:]))), ())
+            miga = next(iter(caminos)) if len(caminos) == 1 else None
+        if miga and miga not in out:
+            out.append(miga)
+    return out
+
+
 def aplicar_migas(datos, migas_por_libro):
     """Regla de entrada: cada libro con migas de Amazon que casen con la tabla `migas` suma sus rutas a las del
     barrido; si tenía una heredada, la pierde y deja de estar en `heredadas`. Sin migas que casen, conserva lo que
