@@ -61,8 +61,9 @@ EXPECTED_EXPLORE_TERRITORY_IDS = [
 ]
 REQUIRED_WORK_IDS = ("work-manecillas", "work-samuel")
 LEGAL_PUBLIC_NOINDEX = {"/privacidad", "/aviso-legal"}
-# Fichas del catálogo que el mapa del sitio no lista una a una: libros y autores (no sus páginas de listado).
-CATALOGUE_ITEM = re.compile(r"/recomendaciones/(?:libros/[^/]+|autores/(?!pagina/)[^/]+)/")
+# Fichas del catálogo que el mapa del sitio no lista una a una: libros, autores y «Si te gustó X» (parecidos/<ficha>/,
+# #2810: una por libro, enlazada desde su ficha; crecen con el catálogo). No sus páginas de listado.
+CATALOGUE_ITEM = re.compile(r"/recomendaciones/(?:libros/[^/]+|autores/(?!pagina/)[^/]+|parecidos/[^/]+)/")
 
 
 def tracked_files() -> list[str]:
