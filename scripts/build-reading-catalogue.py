@@ -1015,6 +1015,12 @@ MODULE_TITLES = {
 }
 
 
+# «Qué formato elegir» (legado, ya no se pide desde #2811) afirma qué formatos existen el día en que se escribió:
+# envejece por diseño (24/12: la ficha de LETIZIA decía que no había Kindle y lo había). El selector de formatos ya
+# lo dice con datos del barrido, así que no se pinta en ninguna ficha, tampoco en el control D4; el JSON no se toca.
+MODULOS_FUERA = frozenset({'que_formato_elegir'})
+
+
 def load_own_texts(root):
     """Módulos validados por scripts/reading-texts.py, uno por libro y fuera del JSON que reescribe el barrido."""
     texts = {}
@@ -1027,6 +1033,8 @@ def load_own_texts(root):
             continue
         blocks = []
         for x in t.get('bloques', []):
+            if x.get('modulo') in MODULOS_FUERA:
+                continue
             texto = publishable_prose(x.get('texto', ''))
             if texto is None:
                 print(f"::warning::{path.name}: bloque {x['modulo']} retirado (marcado, nombres internos o tildes sin arreglo)", flush=True)
