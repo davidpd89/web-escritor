@@ -139,7 +139,8 @@ try {
     const dialog = page.locator('[data-explore-dialog]');
     assert.equal(await dialog.evaluate((el) => el.open), true, `Explore ${vp.name}: dialog not open`);
     assert.equal(await trigger.getAttribute('aria-expanded'), 'true', `Explore ${vp.name}: aria-expanded`);
-    assert(await page.locator('.explore-row').count() >= 7, `Explore ${vp.name}: expected six canonical rows plus assistant enhancement`);
+    // Tres caminos (libros para leer, David, soy escritor; #2560) y el Asistente que añade el script.
+    assert.equal(await page.locator('.explore-list .explore-row').count(), 4, `Explore ${vp.name}: tres caminos y el Asistente`);
     for (let i = 0; i < 8; i++) {
       await page.keyboard.press('Tab');
       const inside = await page.evaluate(() => {
@@ -175,9 +176,9 @@ try {
     const trigger = page.locator('[data-explore-open]').first();
     await revealExploreTrigger(page, trigger);
     await trigger.click();
-    await page.locator('.explore-row[href="/autor"]').click();
+    await page.locator('.explore-row[href="/david-porto-diaz/"]').click();
     await page.waitForLoadState('load');
-    assert.equal(new URL(page.url()).pathname, '/autor', 'Explore mobile: one tap did not navigate');
+    assert.equal(new URL(page.url()).pathname, '/david-porto-diaz/', 'Explore mobile: one tap did not navigate');
     report.contracts.singleTap = true;
     await context.close();
   }
