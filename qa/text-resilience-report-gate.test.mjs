@@ -71,9 +71,9 @@ assert.equal(reconciled.checks[0].failure, false);
 assert.equal(reconciled.checks[1].failure, true);
 assert.equal(reconciled.checks[2].failure, true);
 
-// La línea de valoración de la tarjeta corta por diseño (#2779); fuera de la tarjeta, no.
-const VALORACION = 'div > p.catalogue-rating-line:nth-of-type(3) > span:nth-of-type(2)';
-assert.equal(classifyIntentionalVisualHiding({ selector: `li.catalogue-card:nth-of-type(1) > ${VALORACION}` }), 'catalogue-card-designed-truncation');
-assert.equal(classifyIntentionalVisualHiding({ selector: `main > ${VALORACION}` }), null);
+// La fecha de la tarjeta cede el sitio a la nota y corta por diseño (David, 24/12); fuera de la tarjeta, no.
+const FECHA = 'div > p.eyebrow.catalogue-when:nth-of-type(1) > time.catalogue-date';
+assert.equal(classifyIntentionalVisualHiding({ selector: `li.catalogue-card:nth-of-type(1) > ${FECHA}` }), 'catalogue-card-designed-truncation');
+assert.equal(classifyIntentionalVisualHiding({ selector: `main > ${FECHA}` }), null);
 
 console.log('text-resilience-report-gate.test: OK');

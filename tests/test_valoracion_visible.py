@@ -1,6 +1,6 @@
 """D4, tarea 9 (parte visible, diseño aprobado por David el 23/12): la nota de Amazon se ve en la tarjeta (estrellas,
-nota y «(N valoraciones)» bajo el autor) y en la ficha (bloque junto al botón de compra y una pregunta al final), solo
-si el dato tiene 30 días o menos, siempre con número y fecha, y nunca en el JSON-LD.
+nota y número a la derecha de la fecha, David 24/12) y en la ficha (cinco estrellas entre el autor y la editorial, en
+lugar del enlace a Goodreads, y una pregunta al final), solo si el dato tiene 30 días o menos y nunca en el JSON-LD.
 
 Contratos sintéticos: dato viejo = no sale; sin número = no sale; nada de la nota en aggregateRating ni en el JSON-LD.
 Libros y mercado inventados: nada de la carga real.
@@ -88,37 +88,46 @@ class VisibleAmazonRating(unittest.TestCase):
             with self.subTest(book_id):
                 b = book(book_id)
                 self.assertIsNone(builder.amazon_rating_fresh(b))
-                self.assertEqual(builder.stars_line(b), '')
+                self.assertEqual(builder.card_rating(b), '')
                 html = self.render(b)
-                self.assertNotIn('catalogue-amazon-rating', html)
+                self.assertNotIn('catalogue-rating-line', html)
                 self.assertNotIn('Qué opinan los lectores', html)
                 self.assertNotIn('98.765', html)
 
-    def test_card_stars_under_author_with_number(self):
-        line = builder.stars_line(book())
-        self.assertIn('4,3 (98.765 valoraciones)', line)
-        self.assertIn('dato del 20/12/2026', line)
-        self.assertIn('(1 valoración)', builder.stars_line(book('sint-limite')))
-        src = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
-        self.assertIn('<p class="catalogue-author">{author_links(b)}</p>{stars_line(b)}', src)
-        css = (ROOT / 'assets/reading-catalogue.css').read_text(encoding='utf-8')
-        self.assertRegex(css, r"catalogue-rating-line__fill::before\{content:'★★★★★';color:#B99A63;\}")
+    def test_card_rating_on_the_date_line(self):
+        line = builder.card_rating(book())
+        self.assertIn('4,3 (98K)', line)
+        self.assertEqual(line.count('★'), 1)
+        self.assertIn('4,3 de 5 estrellas en Amazon, 98.765 valoraciones, dato del 20/12/2026', line)
+        self.assertIn('(1)', builder.card_rating(book('sint-limite')))
+        card = builder.book_card(book(), [], HOY)
+        when = re.search(r'<p class="eyebrow catalogue-when">(.*?)</p>', card, re.S).group(1)
+        self.assertLess(when.index('</time>'), when.index('catalogue-card-rating'))
+        self.assertIn('data-corta="1 ene 2025">1 de enero de 2025</time>', when)
+        self.assertNotIn('catalogue-card-rating', builder.book_card(book('sint-viejo'), [], HOY))
 
-    def test_detail_block_next_to_buy_with_number_date_and_affiliate_link(self):
+    def test_votes_from_a_thousand_are_shortened_downwards(self):
+        self.assertEqual([builder.votos_cortos(n) for n in (1, 999, 1000, 1999, 2000, 28300)], ['1', '999', '1K', '1K', '2K', '28K'])
+
+    def test_short_date_of_the_narrow_card(self):
+        for fecha, corta in (({'fecha_publicacion': '2026-09-30'}, '30 sep 2026'), ({'fecha_publicacion_parcial': '2027-05'}, 'may 2027'),
+                             ({'anio_publicacion': 1998}, '1998')):
+            self.assertEqual(builder.fecha_corta(fecha), corta)
+
+    def test_detail_stars_between_author_and_publisher_with_affiliate_link(self):
         html = self.render(book())
-        block = re.search(r'<div class="catalogue-amazon-rating">(.*?)</div>', html, re.S)
-        self.assertTrue(block, 'falta el bloque de la nota en la ficha')
-        block = block.group(1)
-        self.assertIn('<strong>4,3</strong>', block)
-        self.assertIn('de 5 en Amazon', block)
-        self.assertIn('98.765 valoraciones · dato del 20/12/2026', block)
-        link = re.search(r'<a [^>]*class="catalogue-amazon-rating__link"[^>]*>', block).group(0)
-        self.assertIn('rel="sponsored nofollow noopener noreferrer"', link)
-        self.assertIn('tag=davidporto-21', link)
-        self.assertIn('#customerReviews', link)
-        self.assertIn('Leer las valoraciones en Amazon', block)
-        self.assertLess(html.index('</header>'), html.index('catalogue-amazon-rating'))
-        self.assertLess(html.index('catalogue-amazon-rating'), html.index('data-catalogue-description'))
+        line = re.search(r'<p class="catalogue-rating-line">(.*?)</p>', html, re.S)
+        self.assertTrue(line, 'falta la nota en la ficha')
+        line = line.group(1)
+        self.assertIn('data-half="9"', line)
+        self.assertIn('4,3<span class="sr-only"> de 5 en Amazon, dato del 20/12/2026</span> (98.765<span class="sr-only"> valoraciones</span>)', line)
+        self.assertIn('rel="sponsored nofollow noopener noreferrer"', line)
+        self.assertIn('tag=davidporto-21', line)
+        self.assertIn('#customerReviews', line)
+        self.assertNotIn('style=', line)  # CSP sin 'unsafe-inline'
+        self.assertLess(html.index('<p class="catalogue-author">'), html.index('catalogue-rating-line'))
+        self.assertLess(html.index('catalogue-rating-line'), html.index('<p class="catalogue-byline"'))
+        self.assertNotIn('data-rating-book', html)  # la caja que el navegador rellenaba con Goodreads
 
     def test_faq_at_the_end_with_number_and_date(self):
         html = self.render(book())

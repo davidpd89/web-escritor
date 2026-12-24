@@ -177,7 +177,7 @@ class CatalogueDealsAndFilters(unittest.TestCase):
             self.assertNotIn(f'data-facet="{hidden}"', hub)
             self.assertNotIn(f'data-facet-group="{hidden}"', hub)
         self.assertNotIn('data-filter="valoracion"', hub)
-        self.assertNotIn('valoracion_desc', hub)
+        self.assertIn('<option value="valoracion_desc" data-sort-market="ratings" disabled hidden>Mejor valorados</option>', hub)
         self.assertNotIn('data-rating-book', hub)
         self.assertNotIn(builder.DEALS_SEASON, hub)
         shown = {c for found in re.findall(r'data-categories="([^"]*)"', hub) for c in found.split()}

@@ -122,7 +122,7 @@ export function filtrar(libros, consulta, ctx = {}) {
       case 'paginas_asc': case 'paginas_desc': return nullable(Number(a.pages) || null, Number(b.pages) || null, orden === 'paginas_desc');
       case 'precio_tapa-dura': case 'precio_tapa-blanda': case 'precio_ebook': case 'precio_audiolibro': { const format = [orden.slice(7)]; return nullable(priceOf(a, format), priceOf(b, format)); }
       case 'ventas': return nullable(rankFor(a.bookId), rankFor(b.bookId)) || nullable(dateOf(a), dateOf(b), true);
-      case 'valoracion_desc': return nullable(ratingFor(a.bookId), ratingFor(b.bookId), true);
+      case 'valoracion_desc': return nullable(ratingFor(a.bookId), ratingFor(b.bookId), true) || nullable(dateOf(a), dateOf(b), true);
       default: return 0;
     }
   };

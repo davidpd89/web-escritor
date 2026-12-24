@@ -62,7 +62,6 @@ try {
         ageTags: cards.reduce((n, c) => n + c.querySelectorAll('.catalogue-tags a[href*="#edad="]').length, 0),
         maxTags: Math.max(0, ...cards.map(c => c.querySelectorAll('.catalogue-tags li').length)),
         factsBackground: facts ? getComputedStyle(facts).backgroundColor : '',
-        emptyRatings: cards.filter(c => { const b = c.querySelector('[data-rating-book]'); return b && !b.hidden && !b.textContent.trim(); }).length,
         firstTop: first ? Math.round(first.getBoundingClientRect().top + scrollY) : -1,
         smallTargets: small.length,
         bookNodes: [...document.querySelectorAll('script[type="application/ld+json"]')].reduce((n, s) => n + (s.textContent.match(/"@type":\s*"Book"/g) || []).length, 0),
@@ -72,7 +71,6 @@ try {
     check(state.ageTags === 0, `${state.ageTags} etiquetas de edad en tarjetas`);
     check(state.maxTags <= 3, `una tarjeta lleva ${state.maxTags} etiquetas`);
     check(['rgba(0, 0, 0, 0)', 'transparent'].includes(state.factsBackground), `la línea editorial conserva fondo ${state.factsBackground}`);
-    check(state.emptyRatings === 0, `${state.emptyRatings} cajas de valoración vacías reservan altura`);
     check(state.smallTargets === 0, `${state.smallTargets} enlaces de menos de 24 px en las primeras tarjetas`);
     check(state.bookNodes >= 6, 'el ItemList no publica nodos Book');
     const hub = await perf(page);

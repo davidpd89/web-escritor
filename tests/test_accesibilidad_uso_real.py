@@ -84,7 +84,8 @@ class ZonasTactilesYEspaciadoTest(unittest.TestCase):
         self.assertNotRegex(css, r'catalogue-when:empty\{[^}]*[;{]height:1\.4em')
         self.assertNotRegex(css, r'catalogue-rating-line\{height:\.95rem')
         self.assertIn('min-height:1.4em', css)
-        self.assertIn('catalogue-rating-line{min-height:.95rem', css)
+        # La nota va en la línea de la fecha (David, 24/12): crece con ella.
+        self.assertNotRegex(css, r'catalogue-card-rating\{[^}]*[;{]height:')
 
 
 if __name__ == '__main__':

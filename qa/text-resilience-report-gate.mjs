@@ -45,8 +45,8 @@ export function classifyIntentionalVisualHiding(entry) {
   if (selector.includes('li.catalogue-card') && /\bh3 > a(?:[:.]|$)/.test(selector) && lastStep.startsWith('a')) {
     return 'catalogue-card-designed-truncation';
   }
-  // «4,1 (81 valoraciones)»: one line by the same design; the grade comes first and only the count is cut.
-  if (selector.includes('li.catalogue-card') && /\bp\.catalogue-rating-line(?:[:.][^ ]*)? > span(?:[:.]|$)/.test(selector)) {
+  // «30 de septiembre de 2026 ★ 4,1 (81)»: one line by the same design; the date gives way to the grade.
+  if (selector.includes('li.catalogue-card') && /^time\.catalogue-date(?:[:.]|$)/.test(lastStep)) {
     return 'catalogue-card-designed-truncation';
   }
   if (selector.includes('ul.catalogue-tags.catalogue-tags--compact') && /^a(?:[:.]|$)/.test(lastStep)) {
