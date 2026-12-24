@@ -23,6 +23,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
+from ci import proceso  # noqa: E402  (git con plazo en red y árbol entero)
 import git_estado  # noqa: E402
 import gh_listas  # noqa: E402
 import push_rama  # noqa: E402
@@ -69,8 +70,8 @@ def write_json(path, value):
 
 def git(*args, cwd=ROOT, capture=False):
     if capture:
-        return subprocess.check_output(['git', *args], cwd=cwd, text=True, encoding='utf-8')
-    subprocess.run(['git', *args], cwd=cwd, check=True)
+        return proceso.git(['git', *args], cwd=cwd, check=True, stdout=subprocess.PIPE, text=True, encoding='utf-8').stdout
+    proceso.git(['git', *args], cwd=cwd, check=True)
 
 
 def sin_sinopsis(book):

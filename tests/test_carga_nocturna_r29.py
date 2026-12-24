@@ -23,16 +23,17 @@ class FetchConPlazo(unittest.TestCase):
             if len(vistos) == 1:
                 raise subprocess.TimeoutExpired(cmd, kw['timeout'])
             return subprocess.CompletedProcess(cmd, 0, b'ok', b'')
-        with patch.object(refresh.subprocess, 'run', run), patch.object(refresh.time, 'sleep'):
+        with patch.object(refresh.proceso, 'run', run), patch.object(refresh.time, 'sleep'):
             self.assertEqual(refresh.git('fetch', 'origin', 'main'), b'ok')
         self.assertEqual(vistos, [refresh.RED_PLAZO, refresh.RED_PLAZO])
 
     def test_fetch_colgado_siempre_acaba_en_error(self):
         def run(cmd, **kw):
             raise subprocess.TimeoutExpired(cmd, kw['timeout'])
-        with patch.object(refresh.subprocess, 'run', run), patch.object(refresh.time, 'sleep'):
-            with self.assertRaises(subprocess.TimeoutExpired):
+        with patch.object(refresh.proceso, 'run', run), patch.object(refresh.time, 'sleep'):
+            with self.assertRaises(subprocess.CalledProcessError) as caida:
                 refresh.git('ls-remote', 'origin')
+        self.assertEqual(caida.exception.returncode, refresh.proceso.VENCIDO)
 
     def test_ordenes_locales_sin_plazo_ni_reintento(self):
         vistos = []
@@ -40,9 +41,9 @@ class FetchConPlazo(unittest.TestCase):
         def run(cmd, **kw):
             vistos.append(kw)
             return subprocess.CompletedProcess(cmd, 0, b'', b'')
-        with patch.object(refresh.subprocess, 'run', run):
+        with patch.object(refresh.proceso, 'run', run):
             refresh.git('status')
-        self.assertNotIn('timeout', vistos[0])
+        self.assertIsNone(vistos[0].get('timeout'))
 
 
 class BorradoSinBloqueo(unittest.TestCase):

@@ -29,6 +29,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ci import proceso  # noqa: E402  (git con plazo en red y árbol entero)
 import fecha_cercana  # noqa: E402
 import gh_listas  # noqa: E402
 import reading_catalogue_store as store  # noqa: E402
@@ -252,8 +253,8 @@ def aplicar(catalogo, estado, hoy):
 
 
 def git(*args, entrada=None, entorno=None):
-    return subprocess.run(['git', *args], cwd=ROOT, input=entrada, capture_output=True, check=True,
-                          env={**os.environ, **(entorno or {})}).stdout.decode('utf-8').strip()
+    return proceso.git(['git', *args], cwd=ROOT, input=entrada, capture_output=True, check=True,
+                       env={**os.environ, **(entorno or {})}).stdout.decode('utf-8').strip()
 
 
 def commit_sobre(base, ficheros, mensaje):

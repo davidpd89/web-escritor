@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import git_estado  # noqa: E402
 import gh_listas  # noqa: E402
+from ci import proceso  # noqa: E402  (git con plazo en red y árbol entero)
 PREFIX = 'revision/'
 MAX_LINEAS = 1800
 SKIP = '[skip ci]'
@@ -43,8 +44,8 @@ EXT = ('.py', '.mjs', '.js', '.sh', '.yml', '.yaml')
 
 
 def git(*args, env=None):
-    return subprocess.run(['git', *args], cwd=ROOT, check=True, capture_output=True, text=True,
-                          env={**os.environ, **(env or {})}).stdout.strip()
+    return proceso.git(['git', *args], cwd=ROOT, check=True, capture_output=True, text=True,
+                       env={**os.environ, **(env or {})}).stdout.strip()
 
 
 def gh(*args):

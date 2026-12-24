@@ -22,8 +22,12 @@ import json
 import os
 import re
 import subprocess
+import sys
 from pathlib import Path
 from urllib.parse import urlparse
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ci import proceso  # noqa: E402  (git con plazo en red y árbol entero)
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = 'data/reading-covers-store.json'
@@ -385,7 +389,7 @@ def fresh_name(path: str, content: bytes) -> str:
 
 def _store_git(directory: Path):
     def git(*args, check=True):
-        return subprocess.run(['git', '-C', str(directory), *args], capture_output=True, text=True, check=check, encoding='utf-8')
+        return proceso.git(['git', '-C', str(directory), *args], capture_output=True, text=True, check=check, encoding='utf-8')
     return git
 
 
