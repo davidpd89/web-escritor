@@ -1,6 +1,6 @@
 {
- "nota": "Reseñas de lectores para posicionamiento (decisión de David, 23/12/2026). Lo usa scripts/resenas_lectores.py; método en docs/resenas-seo-metodo.md. Cambiar el prompt sube la versión: los textos guardados con otra versión se vuelven a pedir.",
- "version": 2,
+ "nota": "Reseñas de lectores para posicionamiento (decisión de David, 23/12/2026). Sin iniciar sesión en ningún sitio (24/12): fuentes sumadas Amazon /dp/, Goodreads, Lecturalia y blogs. Lo usa scripts/resenas_lectores.py; método en docs/resenas-seo-metodo.md. Cambiar el prompt sube la versión: los textos guardados con otra versión se vuelven a pedir.",
+ "version": 3,
  "escaneo": {
   "puerto": 9295,
   "perfil": "%USERPROFILE%\\.edge-resenas-9295",
@@ -8,7 +8,11 @@
   "min_opiniones": 3,
   "min_estrellas_prompt": 4,
   "pausa_libro_s": [25, 55],
-  "pausa_paso_s": [1.2, 3.5]
+  "pausa_paso_s": [1.2, 3.5],
+  "max_blogs": 6,
+  "min_caracteres_blog": 400,
+  "max_caracteres_blog": 6000,
+  "max_retry_after_s": 900
  },
  "gpt": {
   "puerto": 9263,
@@ -46,7 +50,7 @@
   "2. Solo en positivo: lo que disfrutan los lectores. Sin pegas, sin «pero», sin «divide opiniones», sin comparar a la baja.",
   "3. No copies frases de las opiniones ni de la sinopsis (ni 6 palabras seguidas iguales): reescríbelo todo con palabras propias. Nada de citas entre comillas.",
   "4. Sin firma y sin atribuir nada a personas: nada de «un lector», «una lectora», nombres, alias ni «según X». Como mucho, «los lectores» en general.",
-  "5. No menciones Amazon, Goodreads, estrellas, puntuaciones ni número de opiniones.",
+  "5. No menciones de dónde salen las opiniones: ni Amazon, Goodreads, Lecturalia, blogs, webs o portales de reseñas, ni estrellas, puntuaciones ni número de opiniones.",
   "6. Sin destripar: nada del final, de giros ni de quién es culpable; como mucho, la premisa de la sinopsis.",
   "7. Nada de fechas ni datos de una edición concreta (año, precio, formato).",
   "8. Concreto y propio de ESTE libro. Prohibidas las frases comodín: «imprescindible», «obra maestra», «desde la primera página», «no te dejará indiferente», «de principio a fin», «te atrapará», «una joya», «una montaña rusa».",

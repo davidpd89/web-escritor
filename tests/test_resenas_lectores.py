@@ -146,6 +146,106 @@ class Transformacion(unittest.TestCase):
         self.assertNotIn('chat', salida[LIBRO['id']])   # lo publicado no lleva el chat ni las opiniones
 
 
+BLOG = ('En esta entrada cuento que la farera guarda el diario bajo una baldosa suelta y lo relee cada noche de '
+        'temporal mientras escucha cómo las olas golpean la escollera del puerto viejo.')
+
+
+class VariasFuentes(unittest.TestCase):
+    """24/12: las opiniones salen de Amazon /dp/, Goodreads, Lecturalia y blogs, y el texto ajeno de TODAS (blogs
+    incluidos) cuenta en el contrato de solapamiento; el prompt y la reseña no citan portales ni blogs."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.base = Path(self.tmp.name)
+        for sub in ('opiniones', 'textos'):
+            (self.base / sub).mkdir()
+        opiniones = [{'texto': OPINION, 'estrellas': 5, 'pais': 'España', 'fuente': 'amazon.es',
+                      'url': 'https://www.amazon.es/dp/X'},
+                     {'texto': 'Una lectura serena sobre la soledad y el mar, con un final muy emotivo y redondo.',
+                      'estrellas': 4, 'pais': '', 'fuente': 'goodreads', 'url': 'https://www.goodreads.com/book/show/1'},
+                     {'texto': BLOG, 'estrellas': None, 'pais': '', 'fuente': 'blog', 'url': 'https://blog.example/faro'}]
+        rl.escribir(self.base / 'opiniones' / f"{LIBRO['id']}.json",
+                    {'id': LIBRO['id'], 'fuente': 'amazon.es+goodreads+blog', 'opiniones': opiniones})
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_frase_copiada_de_un_blog_falla_en_transformacion_y_en_puerta(self):
+        def enviar(texto, _cfg, url=None):
+            return json.dumps({'parrafos': parrafos(extra=' ' + BLOG)}), 'https://chatgpt.com/c/blog'
+
+        g = rl.transformar_uno({'id': LIBRO['id'], 'libro': LIBRO}, self.base, CFG, enviar=enviar)
+        self.assertFalse(g['contrato']['ok'])
+        self.assertTrue(any('copiados' in f for f in g['contrato']['fallos']), g['contrato'])
+        rl.escribir(self.base / 'textos' / f"{LIBRO['id']}.json",
+                    {'id': LIBRO['id'], 'version': CFG['version'], 'fecha': '2026-12-24',
+                     'parrafos': parrafos(extra=' ' + BLOG), 'fuente': 'blog', 'chat': 'https://chatgpt.com/c/x'})
+        self.assertEqual(rl.puerta(self.base, {LIBRO['id']: LIBRO}, CFG), {})
+
+    def test_el_blog_entra_en_el_prompt_sin_su_url(self):
+        guardadas = rl.leer(self.base / 'opiniones' / f"{LIBRO['id']}.json")['opiniones']
+        prompt = rl.prompt_de(LIBRO, rl.opiniones_para_prompt(guardadas, CFG), CFG)
+        self.assertIn(BLOG, prompt)
+        self.assertNotIn('blog.example', prompt)
+        self.assertNotIn('goodreads.com', prompt)
+
+    def test_portales_y_blogs_son_plataformas(self):
+        for frase in (' En Lecturalia la comentan mucho.', ' Los blogs literarios la recomiendan.',
+                      ' Muchos booktubers la citan.', ' En las webs de reseñas gusta.', ' En Babelio gusta.'):
+            fallos, _ = rl.contrato(parrafos(extra=frase), LIBRO, [OPINION], CFG)
+            self.assertTrue(any('plataforma' in f for f in fallos), (frase, fallos))
+        regla = next(l for l in CFG['prompt'] if l.startswith('5.'))
+        for clave in ('Lecturalia', 'blogs', 'portales de reseñas'):
+            self.assertIn(clave, regla)
+
+    def test_es_del_libro(self):
+        libro = {**LIBRO, 'titulo': 'Todo vuelve (Todo arde 2) (Best Seller | Ficción)', 'autores': ['Juan Gómez-Jurado'],
+                 'isbn13': '9788413149745'}
+        self.assertTrue(rl.es_del_libro({'cabecera': 'Reseña: «Todo vuelve», de Juan Gómez-Jurado', 'texto': '...'}, libro))
+        self.assertTrue(rl.es_del_libro({'cabecera': 'Otra cosa', 'texto': 'ISBN: 978-84-1314-974-5'}, libro))
+        # La ficha de otro libro de la saga cita «Todo vuelve» en el texto, no en la cabecera.
+        self.assertFalse(rl.es_del_libro({'cabecera': 'Todo muere - Juan Gómez-Jurado',
+                                          'texto': 'Antes leí Todo vuelve, de Gómez-Jurado'}, libro))
+        self.assertFalse(rl.es_del_libro({'cabecera': 'Todo vuelve', 'texto': 'de otra autora'}, libro))
+        planeta = {**LIBRO, 'titulo': 'Las Hijas de la Criada. Premio Planeta 2023 / The Maid', 'autores': ['Sonsoles Ónega']}
+        self.assertTrue(rl.es_del_libro({'cabecera': 'Las hijas de la criada by Sonsoles Ónega | Goodreads', 'texto': ''}, planeta))
+        self.assertEqual(rl.consulta_de(planeta, 'reseña'), '"Las Hijas de la Criada" Sonsoles Ónega reseña')
+
+    def test_resultados_del_buscador_y_blogs(self):
+        href = 'https://duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.criticaspolares.com%2Fresena%2F&rut=x'
+        self.assertEqual(rl.url_real(href), 'https://www.criticaspolares.com/resena/')
+        self.assertEqual(rl.url_real('https://duckduckgo.com/l/?uddg=https%3A%2F%2Fduckduckgo.com%2Fy.js%3Fad%3D1'), '')
+        self.assertTrue(rl.es_blog('https://lahabitaciondelibros.blogspot.com/2023/todo-vuelve.html'))
+        for tienda in ('https://www.amazon.es/dp/1', 'https://www.lecturalia.com/libro/1/x', 'https://es.babelio.com/x'):
+            self.assertFalse(rl.es_blog(tienda))
+
+    def test_robots_y_retry_after(self):
+        rp = rl.urllib.robotparser.RobotFileParser()
+        rp.parse(['User-agent: *', 'Disallow: /privado/'])
+        rl._ROBOTS['https://ejemplo.test'] = rp
+        self.assertTrue(rl.permitido('https://ejemplo.test/libro/1'))
+        self.assertFalse(rl.permitido('https://ejemplo.test/privado/1'))
+        self.assertEqual(rl.segundos_retry_after('120'), 120)
+        self.assertEqual(rl.segundos_retry_after(None, 30), 30)
+
+    def test_sumar_no_repite_y_respeta_el_tope(self):
+        ops = [{'texto': 'a' * 50, 'fuente': 'amazon.es'}]
+        self.assertEqual(rl.sumar(ops, [{'texto': 'a' * 50, 'fuente': 'goodreads'},
+                                        {'texto': 'b' * 50, 'fuente': 'goodreads'},
+                                        {'texto': 'c' * 50, 'fuente': 'blog'}], tope=2), 1)
+        self.assertEqual(rl.cuenta_fuentes(ops), {'amazon.es': 1, 'goodreads': 1})
+
+    def test_sin_inicio_de_sesion(self):
+        """Decisión de David (24/12): ni /product-reviews/ (pide sesión) ni peticiones de iniciar sesión."""
+        codigo = (ROOT / 'scripts' / 'resenas_lectores.py').read_text(encoding='utf-8')
+        self.assertNotIn('/product-reviews/{asin}', codigo)
+        self.assertNotIn('David inicia', codigo)
+        self.assertNotIn('David iniciando', codigo)
+        doc = (ROOT / 'docs' / 'resenas-seo-metodo.md').read_text(encoding='utf-8')
+        self.assertNotIn('inicia sesión en Amazon en el Edge', doc)
+        self.assertIn('babelio', rl.PORTALES_DESCARTADOS)
+
+
 class Config(unittest.TestCase):
     def test_puertos_y_prompt(self):
         self.assertEqual(CFG['escaneo']['puerto'], 9295)
