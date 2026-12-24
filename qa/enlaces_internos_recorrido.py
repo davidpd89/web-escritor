@@ -177,6 +177,15 @@ def seguir(s, url, base, maxsaltos=6):
     return cadena, r
 
 
+# Fichas a las que solo se llega desde otra ficha: si el recorrido se corta con cola pendiente, no alcanzarlas no
+# las hace huérfanas (24/12: 41 /parecidos/ enlazadas desde su ficha salían como huérfanas con 19.824 en cola).
+PROFUNDA = re.compile(r"/recomendaciones/(?:libros|autores|parecidos|editoriales)/[^/]+/$")
+
+
+def ruta_profunda(u):
+    return bool(PROFUNDA.search(urlsplit(u).path))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", choices=BASES, default="publicada")
@@ -297,8 +306,7 @@ def main():
         alcanzadas = set(estado) | {c[-1] for c, _ in estado.values()}
         sin_visitar = len(vistos) - len(estado)
         for u in sorted(sm):
-            profundo = re.search(r"/recomendaciones/(?:libros|autores)/[^/]+/$", u)
-            if u not in alcanzadas and u not in enlaces_a and (sin_visitar == 0 or not profundo):
+            if u not in alcanzadas and u not in enlaces_a and (sin_visitar == 0 or not ruta_profunda(u)):
                 hallazgos.append({"clase": "huerfana_sitemap", "url": u})
     except Exception as e:  # noqa
         hallazgos.append({"clase": "error_sitemap", "detalle": str(e)})

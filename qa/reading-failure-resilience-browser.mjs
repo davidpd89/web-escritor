@@ -3,13 +3,13 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import fs from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
-import {readCatalogue, cataloguePageSize} from './lib/reading-catalogue.mjs';
+import {readCatalogue, cataloguePageSize, enLaWeb} from './lib/reading-catalogue.mjs';
 const PAGE_SIZE = cataloguePageSize();
 
 const origin=(process.env.QA_BASE_URL||'http://127.0.0.1:4175').replace(/\/$/,'');
 const out=process.env.QA_ARTIFACT_DIR||'.ci/reading-resilience';
 const catalogue=readCatalogue();
-const books=catalogue.libros.filter(b=>b.estado==='publicado');
+const books=catalogue.libros.filter(enLaWeb);
 const staticIds=new Set([...((await fs.readFile('recomendaciones/index.html','utf8')).matchAll(/data-book-id="([^"]+)"/g))].map(m=>m[1]));
 const selected=books.find(b=>b.isbn13&&staticIds.has(b.id));
 assert(selected,'The real catalogue must contain an ISBN to exercise search.');
