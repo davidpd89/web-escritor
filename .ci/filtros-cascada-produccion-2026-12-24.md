@@ -40,7 +40,7 @@ Arreglo probado con datos reales: `--js assets/reading-catalogue.js` sirve el JS
   Si vuelven a salir tras desplegar, mirar si hay una carrera entre `popstate` y un `apply` que aún esté pendiente.
 
 Puerta local: los 4 tests de «antes de cada push» pasan (54) y `check-js-lint.py` también. `puerta_previa` afecta a 198
-contratos (>50): los cubre Actions. Los pytest del JS (navegación, versiones) se pasaron de tiempo y quedaron sin resultado.
+contratos (>50): los cubre Actions. Pytest del JS (ascii_regex, navigation_ux, versiones_sin_choque, reglas_catalogo_unica): 7 pasan y 1 falla porque falta `recomendaciones/index.html` (no se genera en el worktree parcial; es del entorno, no del cambio).
 
 Observación (no es de la cascada, sin cambiar): el recuento inicial pregenerado del HTML dice 24.161 y el que calcula el
 cliente con el índice completo, 24.163. Sin investigar la causa (puede ser que haya libros publicados después de la compilación).
