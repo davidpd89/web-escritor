@@ -635,9 +635,6 @@ def refresh(*, publish=False):
         # por la causa que sea, tiraba la hora de altas completa. Aquí sale (o vuelve a su versión publicada) primero.
         apartados = reading_quarantine.apply(ROOT)
         print(f'Cuarentena antes de las altas: {len(apartados)} libros apartados', flush=True)
-    # Con libros de otro día sin publicar, primero se publican: los repasos (portadas y precios, sinopsis, autores y
-    # sellos: 47 min en la carga del 24/12, que se quedó sin tiempo para montar) tienen su propio job y vuelven mañana.
-    urgente = bool(heredado and heredado['new_books'])
     amazon = config.get('amazon_catalogo', {}).get('enabled')
     failure = None
     if amazon and publish:
@@ -666,6 +663,10 @@ def refresh(*, publish=False):
         report = unir_heredado(report, heredado)
     write_if_changed(ROOT / '.ci/reading-intake/publisher-report.json', report)
     print(json.dumps(report['stats'], ensure_ascii=True), flush=True)
+    # Con libros esperando (de otro día o de las altas de hoy), primero se publican: ningún repaso va por delante
+    # (portadas y precios, sinopsis, autores y sellos: 47 min en la carga del 24/12, run 51485895680, con 932 altas
+    # esperando). Tienen su propio job: Precios Amazon (precios_job) y Autores pendientes (autores_job, también sinopsis).
+    urgente = bool(report.get('new_books'))
     if not publish:
         if amazon:
             sinopsis_refresh(config, publish=False)
@@ -688,12 +689,15 @@ def refresh(*, publish=False):
     # El barrido de precios y portadas de Amazon (~2 h 38 min) va en su job, Precios Amazon (precios_job): aquí solo
     # de respaldo, si ese job lleva más de un día sin barrer. Así no vuelve al camino crítico de la carga (18/12).
     if urgente:
-        print('::notice::Hay libros de otra carga sin publicar: sin repaso de precios, portadas, sinopsis, autores ni sellos', flush=True)
+        print('::notice::Hay libros sin publicar: primero se publican; sin repaso de precios, portadas, sinopsis, autores '
+              'ni sellos (van en sus jobs)', flush=True)
     respaldo = not urgente and barrido_vencido(ultimo_barrido(), ahora_utc())
     print(f'Barrido de precios: {"de respaldo en la carga" if respaldo else "lo hace el job Precios Amazon"} '
           f'(último: {ultimo_barrido() or "ninguno"})', flush=True)
     try:
-        changed = False if urgente else market_refresh(config, barrido=respaldo)
+        # Con libros esperando, sin barrido (respaldo es False): solo valoraciones y formatos, que no tienen otro job;
+        # el repaso de portadas y precios (26,5 min el 24/12) queda para Precios Amazon.
+        changed = market_refresh(config, barrido=respaldo)
     except (Exception, SystemExit) as exc:  # noqa: BLE001
         market_failure = exc
         print(f'::error::Precios y portadas fallidos ({type(exc).__name__}: {exc}); se deshacen y siguen las altas',
@@ -843,8 +847,10 @@ def fichas_de_autor_y_sello():
 
 
 def publicar_recuperado(report, **kwargs):
-    """`assemble` de un lote recuperado, con sus fases de autor y sello antes y su aviso de fase caída después."""
-    caidas = fichas_de_autor_y_sello()
+    """`assemble` de un lote recuperado, con sus fases de autor y sello antes y su aviso de fase caída después.
+
+    Con libros esperando, ningún repaso va por delante de publicarlos (24/12): autores y sellos quedan para su job."""
+    caidas = [] if report.get('new_books') else fichas_de_autor_y_sello()
     result = assemble(report, changed=True, **kwargs)
     for fase, exc in caidas:
         degrade(fase, exc, 'el resto de la carga siguió')
@@ -1501,6 +1507,39 @@ def conservar_publicados(report, root=None):
     return devueltos
 
 
+CATALOGO_RUTAS = ('data/reading-catalogue.json', 'data/reading-catalogue', 'data/reading-quarantine.json')
+
+
+def huella_catalogo():
+    """Huella de las fichas y la cuarentena tal como están ahora (lo cambiado frente a HEAD)."""
+    import hashlib
+    h = hashlib.sha256()
+    for ruta, contenido in sorted(git_estado.foto(ROOT, *CATALOGO_RUTAS).items()):
+        h.update(ruta.encode() + b'\0' + (contenido if contenido is not None else b'<borrado>') + b'\0')
+    return h.hexdigest()
+
+
+def contratos_antes_de_construir(quarantined):
+    """Contratos que solo leen datos (check-reading-data.py --sin-paginas), antes de pintar 29.607 páginas: los libros
+    que nombran se apartan ya aquí, sin gastar una vuelta de montaje (24/12, run 51485895680: el título «A» se vio tras
+    ~20 min de páginas, buscador y contratos). Devuelve (cuarentena, huella del catálogo si pasaron todos, o None).
+    Lo que no nombra libros, o vuelve a nombrar los mismos, lo decide la pasada completa tras construir."""
+    flagged = {}
+    while True:
+        inicio = time.monotonic()
+        failures = data_contract_failures('--sin-paginas')
+        print(f'Contratos de datos antes de construir: {len(failures)} fallos en {time.monotonic() - inicio:.0f} s', flush=True)
+        if not failures:
+            return quarantined, huella_catalogo()
+        named, _ = reading_quarantine.split_flagged(failures, catalogue_store.load(ROOT / reading_quarantine.CATALOGUE))
+        if not named or set(named) <= set(flagged):
+            return quarantined, None
+        flagged.update(named)
+        quarantined = reading_quarantine.apply(ROOT, flagged=flagged)
+        print(f'::warning::{len(named)} libros apartados antes de construir: '
+              + '; '.join(f'{i}: {why}' for i, why in list(named.items())[:10])[:600], flush=True)
+
+
 def construir_paginas(quarantined):
     """Pinta el catálogo; los libros que no se pueden pintar se apartan y se repite. Devuelve la cuarentena vigente.
 
@@ -1557,6 +1596,9 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     command(sys.executable, 'scripts/normalize-reading-authors.py')
     # Ediciones de una misma obra: el registro guarda ids estables, así que va antes del builder que los publica.
     command(sys.executable, 'scripts/reading-works.py')
+    previos = None
+    if report['new_books'] or report['updated_books']:  # los libros defectuosos llegan con las altas
+        quarantined, previos = contratos_antes_de_construir(quarantined)
     # A scheduled RSS item can become due without a new book or rating. Build
     # current pages first, then advance feeds inside this SAME daily writer.
     quarantined = construir_paginas(quarantined)
@@ -1587,15 +1629,23 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     # versión publicada, y esa segunda ronda es la que la cuarentena por fin puede apartar de verdad (isolate()
     # la retira). Solo para si, además de repetirse, la cuarentena no mueve nada (como hacía antes de verificar).
     vuelta = 0.0
+    repetir = []  # contratos de datos que fallaron en la vuelta anterior
     while True:
         exigir_tiempo(guardado, vuelta)  # también en la primera: construir las páginas y los feeds ya gastó tiempo
         inicio = time.monotonic()
         # Misma cadena que rebase-regenerando y merge-main (scripts/materializar_generados.py).
         materializar.construir(ROOT, antes_de_indexar=registrar)
-        materializar.comprobar(ROOT, assets=False)
         # Solo los contratos de datos: el código ya lo probó la batería completa del Required merge gate en main.
-        failures = data_contract_failures()
+        # Los de solo datos ya pasaron antes de construir: si el catálogo no cambió desde entonces, no se repiten.
+        # Tras apartar libros, primero solo los contratos que fallaron (segundos): si siguen fallando, la vuelta se
+        # resuelve sin pagar la pasada entera (12 a 22 min en el run 51485895680); si pasan, va la entera, porque
+        # apartar libros cambia el catálogo. Ningún contrato se salta.
+        failures = data_contract_failures('--solo', ','.join(repetir)) if repetir else []
+        if not failures:
+            failures = data_contract_failures(*(['--con-paginas'] if previos and huella_catalogo() == previos else []))
+        previos = None
         stage = 'datos'
+        repetir = [f['test'] for f in failures]
         if not failures and wide != []:
             # Con los datos en verde, una vez los tests de código que leen el catálogo real (28/11: usaban el primer
             # libro como ejemplo y la PR salía roja sin nombrar ninguno). Luego solo lo que falló.
@@ -1648,6 +1698,9 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
         released = held_before - {h['libro']['id'] for h in quarantined}
         drop_orphan_pages(quarantined)
         guardar_apartados(checkpoint)
+    # La comprobación de lo generado (cada builder con --check: ~9 min por vuelta en el run 51485895680) solo mira que
+    # repetir el montaje dé lo mismo y no nombra libros: una vez, sobre lo que se publica, no en cada vuelta.
+    materializar.comprobar(ROOT, assets=False)
     quarantine_alert(report, quarantined)
     command('git', 'diff', '--check')
     paths = git_estado.rutas(ROOT)
@@ -1777,6 +1830,19 @@ def precios_job(*, publish=False):
                     changed=True, checkpoint=saved)
 
 
+def sinopsis_del_job(config):
+    """Sinopsis de las fichas que no la tienen, en el job Autores pendientes: la carga ya no las busca antes de publicar
+    cuando hay libros esperando (24/12). Si falla, se deshace solo lo suyo. Devuelve las fases caídas."""
+    antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+    try:
+        sinopsis_refresh(config, publish=True)
+    except (Exception, SystemExit) as exc:  # noqa: BLE001
+        print(f'::error::Sinopsis fallidas ({type(exc).__name__}: {exc}); se deshacen y sigue el job', flush=True)
+        git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
+        return [('sinopsis', exc)]
+    return []
+
+
 def autores_job(*, publish=False):
     """Job Autores pendientes (reading-authors-sync.yml): fichas de autor (Wikidata, fotos, webs) y de sello con
     presupuesto propio, de día. La carga solo les garantiza AUTORES_MINIMO y SELLOS_MINIMO por noche: con ~30 s por
@@ -1792,7 +1858,7 @@ def autores_job(*, publish=False):
         print(f'Autores pendientes (ensayo): se buscaría hasta {RESERVA_PUBLICAR // 60} min antes del límite del job', flush=True)
         return None
     antes = git_estado.foto(ROOT, *SOURCE_PATHS)
-    caidas = fichas_de_autor_y_sello()
+    caidas = fichas_de_autor_y_sello() + sinopsis_del_job(config)
     for fase, exc in caidas:
         degrade(fase, exc, 'lo de la otra fase se publica')
     if git_estado.foto(ROOT, *SOURCE_PATHS) == antes:

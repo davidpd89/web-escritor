@@ -64,13 +64,13 @@ class RefreshConBarridoVencido(unittest.TestCase):
 
     CONFIG = {'autopublish': True, 'amazon_catalogo': {'enabled': True}}
 
-    def correr(self, *, barrido, pendiente=None, puntos=(), trasladados=('isbn-1', 'isbn-2')):
+    def correr(self, *, barrido, pendiente=None, puntos=(), trasladados=('isbn-1', 'isbn-2'), altas=('nuevo',)):
         """Devuelve (llamadas, assemble) de un refresh() con todo lo lento simulado."""
         llamadas = []
 
         def intake(config, publish):
             llamadas.append('amazon_intake')
-            return {'new_books': ['nuevo'], 'updated_books': [], 'stats': {'accepted': 1}}
+            return {'new_books': list(altas), 'updated_books': [], 'stats': {'accepted': len(altas)}}
 
         parches = dict(
             read_json=lambda ruta: dict(self.CONFIG),
@@ -134,10 +134,15 @@ class RefreshConBarridoVencido(unittest.TestCase):
         for origen in ({'pendiente': PR}, {'puntos': [PUNTO_DE_AYER]}):
             llamadas = self.correr(barrido='2026-12-13', **origen)
             self.assertFalse(repasos & {c for c in llamadas if isinstance(c, str)})
-            self.assertFalse([c for c in llamadas if c[0] == 'market_refresh'])
+            self.assertNotIn(('market_refresh', True), llamadas)  # valoraciones sí; el barrido, en su job
             self.assertTrue([c for c in llamadas if c[0] == 'assemble'])
-        # Una carga normal, o un guardado sin libros nuevos, sí hace los repasos.
-        for extra in ({}, {'puntos': [PUNTO], 'trasladados': ()}):
+        # 24/12 (run 51485895680, 932 altas esperando tras 47 min de repasos): las altas de hoy también esperan; los
+        # repasos van en sus jobs (Precios Amazon; Autores pendientes, también sinopsis).
+        llamadas = self.correr(barrido='2026-12-13')
+        self.assertFalse(repasos & {c for c in llamadas if isinstance(c, str)})
+        self.assertLess(llamadas.index('amazon_intake'), [i for i, c in enumerate(llamadas) if c[0] == 'assemble'][0])
+        # Una carga sin libros que publicar sí hace los repasos.
+        for extra in ({'altas': ()}, {'puntos': [PUNTO], 'trasladados': (), 'altas': ()}):
             self.assertLessEqual(repasos, {c for c in self.correr(barrido='2026-12-13', **extra) if isinstance(c, str)})
 
     def test_traslado_con_barrido_de_hoy_no_consulta(self):
@@ -155,12 +160,14 @@ class RefreshConBarridoVencido(unittest.TestCase):
 
     def test_la_carga_no_barre_precios_si_el_job_propio_barrio(self):
         # 18/12 (run 50182197198): el barrido dentro de la carga se comió el job. Lo hace el job Precios Amazon.
-        llamadas = self.correr(barrido='2026-12-16T05:30:00Z')
+        llamadas = self.correr(barrido='2026-12-16T05:30:00Z', altas=())
         self.assertIn(('market_refresh', False), llamadas)
 
     def test_la_carga_barre_de_respaldo_si_el_job_propio_no_corrio_en_un_dia(self):
-        llamadas = self.correr(barrido='2026-12-15T05:30:00Z')
+        llamadas = self.correr(barrido='2026-12-15T05:30:00Z', altas=())
         self.assertIn(('market_refresh', True), llamadas)
+        # Con altas esperando, ni el de respaldo va antes de publicarlas.
+        self.assertIn(('market_refresh', False), self.correr(barrido='2026-12-15T05:30:00Z'))
 
     def test_punto_de_guardado_con_barrido_de_hoy_no_consulta(self):
         llamadas = self.correr(barrido=HOY, puntos=[PUNTO])

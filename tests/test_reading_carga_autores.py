@@ -39,6 +39,7 @@ class CargaNormalizaAutores(unittest.TestCase):
              patch.object(refresh.catalogue_store, 'load', return_value={'libros': []}), \
              patch.object(refresh.subprocess, 'check_output', return_value=''), \
              patch.object(refresh, 'command', side_effect=lambda *a: llamadas.append(a[1])), \
+             patch.object(refresh, 'contratos_antes_de_construir', side_effect=lambda q: (llamadas.append('contratos'), (q, None))[1]), \
              patch.object(refresh.materializar, 'construir', construir):
             with self.assertRaises(Corte):
                 refresh.assemble({'new_books': ['a'], 'updated_books': [], 'stats': {}}, changed=True)

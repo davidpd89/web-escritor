@@ -16,6 +16,7 @@ valida cada libro al construir; esto cubre lo que se ve entre páginas.
 import importlib.util
 import json
 import os
+import re
 import shlex
 import subprocess
 import tempfile
@@ -168,6 +169,35 @@ def contracts():
     return list(DATA_CONTRACTS) + sorted(found - set(DATA_CONTRACTS))
 
 
+# 24/12 (run 51485895680): un título «A» (test_amazon_published_copy_smoke, que solo lee data/) se vio tras construir
+# 29.607 páginas y el buscador, y costó una vuelta entera de montaje (~30 min). Los contratos que no leen nada generado
+# corren antes de construir (`--sin-paginas`) y la carga aparta ya ahí los libros que nombran; tras construir, la primera
+# pasada corre solo el resto (`--con-paginas`) si el catálogo no cambió entre medias. Ningún contrato deja de correr.
+# Es solo-datos el módulo cuyo texto (y el de los módulos de tests/ que importa) no nombra nada que salga del montaje.
+RASTROS_DE_PAGINAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio', 'page-order', 'sitemap', 'pagefind', 'llms',
+                      'content-registry', 'reading-market', 'assets/', '.html', 'build-', 'build_', 'materializar',
+                      'render', 'generated', 'GENERATED', 'site-shell', 'feeds', 'subprocess')
+IMPORT_LOCAL = re.compile(r'^\s*(?:from|import)\s+([A-Za-z_][A-Za-z0-9_]*)', re.M)
+
+
+def solo_datos(name, root=None):
+    root = root or ROOT
+    pendientes, vistos = [name.split('.')[0]], set()
+    while pendientes:
+        modulo = pendientes.pop()
+        if modulo in vistos:
+            continue
+        vistos.add(modulo)
+        fichero = root / 'tests' / f'{modulo}.py'
+        if not fichero.is_file():
+            continue  # de scripts/ o de la biblioteca: su lectura de páginas la delata el propio test (build-, render…)
+        texto = fichero.read_text(encoding='utf-8', errors='ignore')
+        if any(r in texto for r in RASTROS_DE_PAGINAS):
+            return False
+        pendientes += IMPORT_LOCAL.findall(texto)
+    return True
+
+
 class Resultado(unittest.TextTestResult):
     """Guarda los libros que declara cada contrato con `contrato_libros.incumplen` (R4-2b), por objeto de test:
     dos subTests con los mismos parámetros comparten `test.id()` y uno pisaría los libros del otro."""
@@ -308,6 +338,10 @@ def elegidos(argv):
     comprobadores del artefacto); None en scripts = todos los que lean el catálogo."""
     if '--amplia' in argv:
         return amplia(), [], comprobaciones_del_artefacto()
+    if '--sin-paginas' in argv:  # antes de construir: solo los que leen datos
+        return [c for c in contracts() if solo_datos(c)], [], []
+    if '--con-paginas' in argv:  # tras construir, si los de solo datos ya pasaron con este mismo catálogo
+        return [c for c in contracts() if not solo_datos(c)], None, []
     if '--solo' not in argv:
         return contracts(), None, []
     names = [n for n in argv[argv.index('--solo') + 1].split(',') if n]
