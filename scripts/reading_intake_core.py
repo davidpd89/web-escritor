@@ -723,12 +723,59 @@ def _en_minusculas(name: str) -> bool:
     return bool(letters) and " " in name and not any(ch.isupper() or ch.isdigit() for ch in name) and name.casefold() not in NOMBRES_EN_MINUSCULAS
 
 
+# Siglas que pueden ir dentro de una firma («Lee A. Grant MB ChB FRCR», «Comisión Permanente HOAC»): no son apellidos.
+_SIGLAS_EN_FIRMA = frozenset({'PHD', 'MBBS', 'FRCR', 'MRCS', 'FACS', 'FAAAS', 'FAAA', 'ACVM', 'DSC', 'FRCP', 'FRCS',
+                              'MBCHB', 'MSC', 'HOAC', 'CEOE', 'AECA', 'SAGO', 'CERMI', 'AAVV', 'VVAA', 'UNED', 'CSIC',
+                              'UNESCO', 'ONCE', 'OTAN', 'UNICEF', 'AEPD', 'IESE', 'ESADE'})
+_VOCALES = frozenset('AEIOUÁÉÍÓÚÜÀÈÌÒÙÏ')
+_ROMANO = re.compile(r'[IVXLCDM]+')
+# Entidades que `may_have_card` deja pasar y que llevan siglas («SEPG - Sociedad Española de Psicogeriatría»).
+_ENTIDAD_EN_FIRMA = re.compile(r'\b(sociedad|comisi[oó]n|federaci[oó]n|colegio|centro|servicio|academia|confederaci[oó]n)\b', re.I)
+
+
+def _palabra_gritada(word: str) -> bool:
+    """«MARTÍN», «SÁNCHEZ-CRUZAT», «GONZáLEZ» (tilde en minúscula de la fuente): palabra en mayúsculas con vocal.
+    Las siglas («JM.», «MB», «FRCR») y los números romanos («XIII») no cuentan."""
+    letters = word.replace('-', '').replace('’', '').replace("'", '')
+    upper = letters.translate(str.maketrans('áéíóú', 'ÁÉÍÓÚ'))
+    return (letters.isalpha() and upper.isupper() and upper == letters.upper() and sum(c.isupper() for c in letters) >= 2
+            and bool(_VOCALES & set(upper)) and upper not in _SIGLAS_EN_FIRMA and not _ROMANO.fullmatch(upper))
+
+
+def _apellidos_gritados(name: str) -> str:
+    """«Bonifacio MARTÍN ESCURÍN» → «Bonifacio Martín Escurín», «Javier DE LA FUENTE» → «Javier de la Fuente»: la
+    costumbre de escribir los apellidos (o el nombre) en mayúsculas junto a palabras ya bien escritas. Solo en
+    personas (no «Comisión Permanente HOAC») y solo si hay una palabra gritada de 4+ letras. Las firmas enteras en
+    mayúsculas ya llegan arregladas de `clean_author`, salvo con una tilde en minúscula («ANA GONZáLEZ»); los
+    seudónimos de una palabra («DOBBS», «SANTIPEREZ») se respetan."""
+    words = name.split(' ')
+    if len(words) < 2 or not _may_have_card(name) or _ENTIDAD_EN_FIRMA.search(name) or not any(len(w) >= 4 and _palabra_gritada(w) for w in words):
+        return name
+    out = []
+    for i, word in enumerate(words):
+        if i and word.isupper() and word.lower() in _NAME_PARTICLES:
+            out.append(word.lower())
+        elif not _palabra_gritada(word):
+            out.append(word)
+        else:
+            out.append('-'.join(p[:1] + p[1:].lower() for p in word.split('-')))
+    return ' '.join(out)
+
+
 def display_author(value: str) -> str:
     """Firma de autor como se muestra: `clean_author` más las tres formas rotas de arriba. Idempotente."""
     name = _sin_punto_final(clean_author(value))
     if _en_minusculas(name):
         name = _con_mayusculas(name)
     return _TILDE_MAYUSCULA_DENTRO.sub(lambda m: m.group(0).lower(), name)
+
+
+def display_author_page(value: str) -> str:
+    """Firma tal como se pinta en fichas y tarjetas: `display_author` y, además, los apellidos gritados en nombre
+    propio. Va aparte porque `display_author` es también la grafía canónica con la que los datos se unen a su ficha
+    de autor (`author_index`, contrato «una persona por autor»): meter ahí esta regla obligaba a reescribir libros y
+    retirar fichas. El constructor pasa libros y fichas por esta misma función, así siguen unidos por el nombre."""
+    return _apellidos_gritados(display_author(value))
 
 
 def display_publisher(value: str) -> str:

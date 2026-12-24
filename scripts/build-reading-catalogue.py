@@ -29,7 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
 from cerrojo_build_pesado import cerrojo  # un solo build pesado a la vez entre worktrees
 from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX, publisher_key
-from reading_intake_core import strip_shouting, decode_text_entities, display_author, display_publisher
+from reading_intake_core import strip_shouting, decode_text_entities, display_author_page, display_publisher
 from reading_titles import display_title, etiqueta_paginas
 from miles_es import miles
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, work_key
@@ -360,7 +360,7 @@ def presentar_nombres(libros):
     Las fichas de autor y de sello pasan por las mismas funciones al leerse, así el nombre sigue uniendo libro y ficha.
     Idempotente: la cuarentena vuelve a validar el mismo lote."""
     for b in libros:
-        b['autores'] = [display_author(n) for n in b['autores']]
+        b['autores'] = [display_author_page(n) for n in b['autores']]
         if b.get('editorial'):
             b['editorial'] = display_publisher(b['editorial'])
     return libros
@@ -1972,7 +1972,7 @@ def author_records(root=ROOT):
     key = (str(path), stat.st_mtime_ns, stat.st_size)
     if key not in AUTHOR_CACHE:
         AUTHOR_CACHE.clear()
-        AUTHOR_CACHE[key] = sin_fotos_sin_fichero(presentar_registros(load_author_records(path), display_author), root)
+        AUTHOR_CACHE[key] = sin_fotos_sin_fichero(presentar_registros(load_author_records(path), display_author_page), root)
     return AUTHOR_CACHE[key]
 
 
@@ -2511,6 +2511,12 @@ def numero_uno_reciente(b, today):
     mv = b.get('mas_vendidos_amazon') or {}
     since = (date.fromisoformat(today) - timedelta(days=BESTSELLER_DAYS)).isoformat()
     return str(mv.get('fecha') or '')[:10] >= since and any(p.get('puesto') == 1 for p in mv.get('puestos') or [])
+
+
+def cover_badges(*badges):
+    """Insignias de la portada separadas por un espacio: el texto visible del enlace de la portada es «Más vendido Novedad», no
+    «Más vendidoNovedad», y su nombre accesible lo repite tal cual (WCAG 2.5.3; la web lo completa en reading-catalogue.js)."""
+    return ''.join(' ' + x for x in badges if x)
 
 
 def bestseller_badge(b):
@@ -4062,7 +4068,7 @@ def book_card(b, cats, anchor, lazy=True):
     # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
     # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
     ribbon = novelty(b, '')
-    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{bestseller_badge(b)}{edition_badge(b)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{stars_line(b)}{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
+    return (f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{cover_badges(bestseller_badge(b), edition_badge(b), ribbon)}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{stars_line(b)}{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
 
 
 
@@ -5565,10 +5571,11 @@ def list_book(b, anchor, metadata, extra='', upcoming=False, new_tab=False):
     amazon = ' target="_blank" rel="sponsored nofollow noopener noreferrer"'
     suffix = '' if upcoming else buy_suffix(b, anchor)
     if upcoming:
-        text, label = 'Ver en Amazon', 'Ver «' + display_title(b['titulo']) + '» en Amazon (otra pestaña)'
+        text, label = 'Ver en Amazon', 'Ver en Amazon: «' + display_title(b['titulo']) + '» (otra pestaña)'
     else:
         text = ('<span class="catalogue-list-buy__fmt">' + esc(suffix[3:]) + '</span> en Amazon') if suffix else 'Comprar en Amazon'
-        label = 'Comprar «' + display_title(b['titulo']) + '» en Amazon' + suffix + ' (otra pestaña)'
+        # WCAG 2.5.3: el nombre accesible empieza por el texto visible («Tapa blanda · 15,00 € en Amazon»); el título va detrás.
+        label = (suffix[3:] + ' en Amazon' if suffix else 'Comprar en Amazon') + ': «' + display_title(b['titulo']) + '» (otra pestaña)'
     return ('<li><a class="catalogue-list-book" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(display_title(b['titulo'])) + ' en Amazon (otra pestaña)">' + image(b, True) + '<span>' + esc(display_title(b['titulo'])) + '</span></a><p>' + metadata + '</p>' + extra
             + '<p class="catalogue-list-actions"><a class="catalogue-list-buy" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(label) + '">' + text + ' <span aria-hidden="true">↗</span></a>'
             + '<a class="catalogue-list-ficha" href="' + url(b) + '"' + ficha_attrs + ' aria-label="Ver ficha de ' + esc(display_title(b['titulo'])) + (' (otra pestaña)' if new_tab else '') + '">Ver ficha</a></p></li>')
@@ -5619,7 +5626,13 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     require(type(page_number) is int and 1 <= page_number <= pages, 'Página de sello fuera de rango')
     first = page_number == 1
     offset = (page_number - 1) * CATALOGUE_PAGE_SIZE
-    selected = every[offset:offset + CATALOGUE_PAGE_SIZE]
+    # 24/12 (QA taxonomías): como en la ficha de autor, la secuencia paginada es próximos + novedades + el resto, y la
+    # rejilla «Libros de X» no repite lo ya pintado arriba (antes salía cada novedad dos veces en la misma página).
+    coming, recent = publisher_release_blocks(every, data_anchor(books))
+    shown_ids = {b['id'] for b in coming + recent}
+    sequence = coming + recent + [b for b in every if b['id'] not in shown_ids]
+    selected = sequence[offset:offset + CATALOGUE_PAGE_SIZE]
+    listed = [b for b in selected if b['id'] not in shown_ids] if first else selected
     canonical = SITE + publisher_page_url(p, page_number)
     base = SITE + publisher_url(p)
     count = len(every)
@@ -5648,7 +5661,6 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
                     + (' y ' + str(rest) + (' autor más' if rest == 1 else ' autores más') if rest else '') + '.</p>')
     context += '</section>'
     trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Editoriales del catálogo', '/recomendaciones/editoriales/'), (p['nombre'], publisher_url(p))]
-    coming, recent = publisher_release_blocks(every, data_anchor(books))
     releases = ''
     if coming:
         releases += '<section aria-labelledby="publisher-upcoming"><h2 id="publisher-upcoming">Próximos lanzamientos</h2>' + card_grid(coming, data, data_anchor(books)) + '</section>'
@@ -5667,7 +5679,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
                + '</ul>' + ('<p class="catalogue-source">Historia y preguntas revisadas ' + esc(_on_date(life_date_label(own['fecha_revision']))) + '.</p>' if own and own.get('fecha_revision') else '') + '</details>') if first and (p['fuentes'] or own_sources or (own and own.get('fecha_revision'))) else ''
     cuerpo = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
             '<header class="catalogue-author-hero"><p class="eyebrow">Editoriales · Libros recomendados</p><h1>' + heading + '</h1>' + lead + (release_milestones(every, data_anchor(books)) + publisher_amazon_cta(p) if first else '') + '</header>' + toc + releases + own_before + context
-            + '<section aria-labelledby="publisher-books"><h2 id="publisher-books">Libros de ' + esc(p['nombre']) + ' en el catálogo</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p>' + position + card_grid(selected, data, data_anchor(books))
+            + '<section aria-labelledby="publisher-books"><h2 id="publisher-books">Libros de ' + esc(p['nombre']) + ' en el catálogo</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p>' + position + (card_grid(listed, data, data_anchor(books)) if listed else '<p>Todos sus libros del catálogo están en las secciones de arriba.</p>')
             + catalogue_pager(page_number, pages, publisher_url(p)) + '</section>' + own_after + sources
             + '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
     # Un sello que comparte nombre con un autor (p. ej. «DK») se distingue para no mezclar entidades.
