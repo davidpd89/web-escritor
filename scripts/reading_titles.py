@@ -1,6 +1,7 @@
 """Normalización común de títulos para todas las fuentes del catálogo (Amazon, todostuslibros, editoriales)."""
 from __future__ import annotations
 
+import functools
 import re
 import unicodedata
 
@@ -91,6 +92,7 @@ def _nombra(grupo, titulo):
     return bool(propias & set(key(titulo).split()))
 
 
+@functools.lru_cache(maxsize=1 << 17)  # el generador lo pide 1,5 millones de veces para 28.000 títulos
 def display_title(title):
     """Título para mostrar sin las etiquetas que Amazon añade al final entre paréntesis: colección, sello o campaña
     («(Best Seller | Ficción)», «(Shônen)», «(Campaña | Ahora por menos)»). 03/12: David no quiere ese ruido en

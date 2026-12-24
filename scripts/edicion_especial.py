@@ -13,6 +13,7 @@ El campo `edicion` («Tapa dura · Planeta») y `formato_edicion` (tapa blanda/d
 """
 from __future__ import annotations
 
+import functools
 import re
 
 ESPECIAL = 'Edición especial'
@@ -52,6 +53,7 @@ def _etiqueta_de(palabra: str) -> str:
     return ETIQUETAS.get('limitada' if palabra == 'numerada' else palabra, ESPECIAL)
 
 
+@functools.lru_cache(maxsize=1 << 17)  # 1,1 millones de llamadas por construcción para 28.000 libros
 def marca_titulo(titulo: str) -> str:
     """Texto de la banda que pide el título solo ('' si no es edición especial)."""
     titulo = titulo or ''
@@ -64,6 +66,7 @@ def marca_titulo(titulo: str) -> str:
     return ''
 
 
+@functools.lru_cache(maxsize=1 << 17)
 def marca_sinopsis(texto: str) -> str:
     """Texto de la banda que pide la sinopsis de la editorial ('' si no habla de una edición especial)."""
     for patron in _SINOPSIS:
