@@ -22,7 +22,7 @@ no el código de salida:
   precios terminaba con éxito sin barrer si la carga tenía datos en vuelo, y nadie lo veía (21/12).
 - `relanzar_despliegue`: main va por delante del último despliegue con éxito, que tiene más de `max_min` (45) min, y
   no hay ningún run del workflow en cola o en marcha: el pulso lo despacha (`gh workflow run ... --ref main`) y avisa
-  «cron de despliegue perdido, relanzado», como mucho una vez cada `cada_min` (60). El 23/12 el cron */30 de Deploy
+  lo apunta en el registro (sin aviso: relanzar ya es el arreglo), como mucho una vez cada `cada_min` (60). El 23/12 el cron */30 de Deploy
   Pages no saltó de 11:30 a 13:40 y lo fusionado no llegó a producción hasta un despacho a mano. Con `--sin-avisos`
   solo dice que lo relanzaría. No va en `--actions`: el estado del último relanzamiento vive en este PC.
 - `carga_publicada`: horas desde la última PR de carga (automation/reading-catalogue-AAAA-MM-DD-*) FUSIONADA en main.
@@ -442,12 +442,13 @@ def estado_despliegue(workflow, repo, gh=None):
     return sha, (exitos[0] if exitos else None), any(r.get('status') in EN_VUELO for r in recientes)
 
 
-def chequear_despliegue(c, t, previo, actuar=True, gh=None, avisar=None):
+def chequear_despliegue(c, t, previo, actuar=True, gh=None):
     """Relanza el despliegue si su cron se perdió (main por delante, éxito viejo, nada en vuelo): (bien, texto, estado).
 
-    Sin `actuar` (--sin-avisos) solo lo dice. El relanzamiento avisa él mismo por ntfy: cada uno es un hecho nuevo,
-    no un estado que deba deduplicar `decidir_avisos`. Solo un `gh workflow run` fallido queda en MAL."""
-    gh, avisar = gh or _gh, avisar or ntfy
+    Sin `actuar` (--sin-avisos) solo lo dice. Un relanzamiento con éxito ya es el arreglo: queda en el registro y no
+    va a la bandeja de avisos (24/12: «cron de despliegue perdido, relanzado» llegaba al lote sin nada que hacer).
+    Solo un `gh workflow run` fallido queda en MAL y avisa por `decidir_avisos`."""
+    gh = gh or _gh
     repo, wf = c.get('repo', 'davidpd89/web-escritor'), c['relanzar_despliegue']
     try:
         sha, exito, en_vuelo = estado_despliegue(wf, repo, gh)
@@ -473,7 +474,6 @@ def chequear_despliegue(c, t, previo, actuar=True, gh=None, avisar=None):
     except RuntimeError as e:
         return False, f'main {sha[:7]} sin desplegar ({desde}) y no se pudo relanzar: {e}', previo
     texto = f'cron de despliegue perdido, relanzado: main {sha[:7]} sin desplegar ({desde})'
-    avisar('Pulso: cron de despliegue perdido, relanzado', texto)
     return True, texto, {**previo, 'relanzado': t.isoformat(), 'sha': sha}
 
 
