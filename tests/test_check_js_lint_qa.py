@@ -42,11 +42,12 @@ def test_la_puerta_previa_lanza_el_lint_al_tocar_qa():
     assert not patron.match('qa/notas.md')
 
 
-def test_s_del_recorrido_movil_se_declara_fuera_del_bloque_de_genero():
+def test_s_del_recorrido_movil_se_declara_fuera_del_bloque_de_un_paso():
     texto = (RAIZ / 'qa/recorrido-bugs-movil.mjs').read_text(encoding='utf-8')
     declaracion = texto.index('\n    let s;\n')
     assert declaracion < texto.index("s = await coherencia('busqueda quijote')")
-    assert declaracion < texto.index("paso('chips de la hoja de genero retirados (#2695)')")
+    # El paso de los chips de género se retiró con sus páginas (#2909); el último que la usa es el del orden.
+    assert declaracion < texto.index("s = await coherencia(`orden ${val}`)")
 
 
 @pytest.mark.skipif(not (RAIZ / 'node_modules/eslint/bin/eslint.js').exists() or not shutil.which('node'),

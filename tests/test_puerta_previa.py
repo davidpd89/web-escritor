@@ -171,3 +171,13 @@ if __name__ == '__main__':
             prueba(Path(d))
     test_claves_de_un_modulo_de_paquete()
     print('ok test_puerta_previa')
+
+
+def test_los_hilos_caben_en_la_memoria_libre() -> None:
+    """24/12: 12 contratos a la vez dejaban el equipo sin RAM."""
+    pp = puerta_previa
+    assert pp.hilos_que_caben(12, 0.6) == 1
+    assert pp.hilos_que_caben(12, 4.0) == 4
+    assert pp.hilos_que_caben(4, 30.0) == 4
+    assert pp.hilos_que_caben(12, None) == 12
+    assert (pp.memoria_libre_gb() or 1) > 0
