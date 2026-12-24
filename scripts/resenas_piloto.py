@@ -57,7 +57,9 @@ FIRMA = [
     r'\b(un|una|algún|alguna) (lector|lectora|reseñador|reseñadora|usuario|usuaria)\b', r'\bsegún [A-ZÁÉÍÓÚ][a-z]',
     r'\bDavid Porto\b', r'\bescribe (un|una)\b', r'\bcomenta (un|una)\b',
 ]
-VALORACION = [r'estrellas?', r'\b\d[.,]\d\s*(de|sobre)\s*5\b', r'\bvaloraciones\b', r'\bcalificaciones\b', r'\bopiniones en amazon\b']
+# Solo la puntuación («cinco estrellas»), no el cielo ni un título: «Cuando no queden más estrellas que contar» gastaba
+# una ronda de GPT por nombrarse (25/12).
+VALORACION = [r'\b(?:\d|una|dos|tres|cuatro|cinco)\s+estrellas?\b',r'\b\d[.,]\d\s*(de|sobre)\s*5\b', r'\bvaloraciones\b', r'\bcalificaciones\b', r'\bopiniones en amazon\b']
 COMODIN = [  # frases que valen para cualquier libro: no ayudan ni a Google ni a una IA a distinguir este
     r'no (te )?dejará indiferente', r'desde la primera página', r'imprescindible', r'obra maestra', r'una joya',
     r'no podrás soltar', r'engancha desde', r'de principio a fin', r'lectura obligada', r'para todos los públicos',
