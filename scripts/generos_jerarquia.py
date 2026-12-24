@@ -22,6 +22,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / 'config' / 'generos-jerarquia.json'
+# Edad dicha con todas sus letras en el título o la sinopsis: «(Castellano - A PARTIR DE 3 AÑOS - ÁLBUMES)», «para niños y
+# niñas de 8 a 11 años», «lectores de +7 años». Sin «los» en la primera («a partir de los 12 años vivió en…» es biografía)
+# y con quién lee delante en la segunda.
+_EDAD_TEXTO = (re.compile(r'\ba partir de (\d{1,2}) anos\b'),
+               re.compile(r'\b(?:ninos|ninas|lectores|lectoras|peques|edades|recomendado|recomendada)(?: y ninas| y ninos)?(?: a partir)?(?: de| entre| desde)*(?: los)? ?\+? ?(\d{1,2})(?: ?(?:a|y|-) ?\d{1,2})? anos\b'))
 _VACIAS = frozenset('y e de del la el los las a en por para'.split())
 
 
@@ -147,6 +152,13 @@ class Jerarquia:
         hay = lambda p, t: re.search(r'\b' + re.escape(plano(p)) + r'\b', t)
         edades = [v for t in map(plano, textos) if t and not any(hay(a, t) for a in ambiguas)
                   for k, v in palabras.items() if hay(k, t)]
+        return f'A partir de {min(edades)} años' if edades else ''
+
+    def edad_de_texto(self, libro):
+        """Edad que dicen el título o la sinopsis de un libro para niños (24/12: 163 libros «sin indicar» la llevaban en
+        el título); '' si no la dicen o pasa de 16 años. La menor de las que aparezcan."""
+        edades = [n for campo in ('titulo', 'sinopsis_completa') for rx in _EDAD_TEXTO
+                  for m in rx.finditer(plano(libro.get(campo) or '')) if (n := int(m.group(1))) <= 16]
         return f'A partir de {min(edades)} años' if edades else ''
 
     def banda_edad(self, texto, depto=''):

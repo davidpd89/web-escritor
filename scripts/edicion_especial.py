@@ -1,5 +1,5 @@
 """Detector único de ediciones especiales (David, 23/12): banda «Edición especial» de la portada, filtro
-«Solo ediciones especiales» del catálogo y categoría derivada `edicion-especial` de la taxonomía.
+«Ediciones especiales» del catálogo y categoría derivada `edicion-especial` de la taxonomía.
 
 Señales, de más a menos fiable (medido sobre los 28.274 libros del 23/12):
 - Título (sale de Amazon): «Edición ilustrada/coleccionista/limitada/especial/aniversario…», «Edición numerada»,

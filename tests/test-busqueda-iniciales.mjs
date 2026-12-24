@@ -58,7 +58,7 @@ test('ambos buscadores aplican la forma compacta al emparejar', () => {
   // Forma perezosa: compactOf(card) calcula y cachea la forma compacta en card.compact.
   assert.match(catalogo, /const compactOf = card => card\.compact \?\? \(card\.compact = searchOf\(card\)\.replace\(\/\[\^\\p\{L\}\\p\{N\}\]\+\/gu, ''\)\)/);
   assert.match(catalogo, /compactOf\(card\)\.includes\(flat\)/);
-  assert.match(catalogo, /compact\(label\.textContent\)\.includes\(queryFlat\)/);
+  assert.match(catalogo, /compact\(textIn\(label\)\)\.includes\(queryFlat\)/);
   assert.match(autores, /it\.flat\.includes\(flat\)/);
 });
 

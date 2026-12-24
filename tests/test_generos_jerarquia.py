@@ -84,6 +84,17 @@ class Sintetico(unittest.TestCase):
                          ['e0', 'e0', 'e3', 'e3', 'e12', 'e12'])
         self.assertEqual([b('', 'Infantil'), b('', 'Juvenil'), b('', 'Otro')], ['esin', 'e12', ''])
 
+    def test_edad_de_texto(self):
+        e = lambda titulo, sinopsis='': self.j.edad_de_texto({'titulo': titulo, 'sinopsis_completa': sinopsis})
+        self.assertEqual(e('Isla Casita, 4 (Castellano - A PARTIR DE 3 AÑOS - PERSONAJES)'), 'A partir de 3 años')
+        self.assertEqual(e('¡Explora, bebé! (Castellano - A PARTIR DE 0 AÑOS)'), 'A partir de 0 años')
+        self.assertEqual(self.j.banda_edad(e('x (A PARTIR DE 0 AÑOS)')), 'e0')
+        self.assertEqual(e('Golazos', 'Recomendado para niños y niñas de 8 a 11 años.'), 'A partir de 8 años')
+        self.assertEqual(e('Pocket', 'Perfecta para lectores de +7 años'), 'A partir de 7 años')
+        for no in ('Hace 10 - 12 años que se fue', 'La historia de una niña de 6 años perdida', 'A partir de los 12 años vivió en Roma',
+                   'Yoga a partir de 40 años', '100 años de soledad'):
+            self.assertEqual(e('Título', no), '', no)
+
     def test_edad_por_la_coleccion_antes_del_departamento(self):
         """Un libro de Infantil sin edad recomendada va al tramo que dice su colección (campo, paréntesis del título o
         prefijo «Colección. Título»); una colección sin tramo claro o un número suelto no son señal: «sin indicar»."""

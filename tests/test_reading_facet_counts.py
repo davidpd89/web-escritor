@@ -65,13 +65,13 @@ class FacetCountTests(unittest.TestCase):
         self.assertTrue(m.edition_badge(b))
 
     def test_filter_reads_only_special_editions(self):
-        # Decisión de David 23/12: la casilla dice «Solo ediciones especiales» y se oculta sin ninguna.
-        html = m.facet_group('edicion', 'Edición', [(m.SPECIAL_EDITION, 'Solo ediciones especiales')],
+        # Decisión de David 24/12: la casilla dice «Ediciones especiales», sin «Solo», y se oculta sin ninguna.
+        html = m.facet_group('edicion', 'Edición', [(m.SPECIAL_EDITION, 'Ediciones especiales')],
                              counts={('edicion', m.SPECIAL_EDITION): 7})
-        self.assertIn('>Solo ediciones especiales<', html)
+        self.assertIn('>Ediciones especiales<', html)
         self.assertIn(f'value="{m.SPECIAL_EDITION}"', html)
         source = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
-        self.assertIn("[(SPECIAL_EDITION, 'Solo ediciones especiales')]", source)
+        self.assertIn("[(SPECIAL_EDITION, 'Ediciones especiales')]", source)
 
     def test_facet_box_prints_the_count(self):
         html = m.facet_group('genero', 'Género', [('novela', 'Novela'), ('poesia', 'Poesía')],
