@@ -4,37 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller en una novela extensa de 448 páginas de Santiago Díaz. No encaja con quien prefiera una lectura breve o alejada del suspense.",
+      "texto": "El suspense psicológico y los procedimientos policíacos sitúan Talión (Autores Españoles e Iberoamericanos) entre las lecturas de misterio con contenido violento. Santiago Díaz combina estas vertientes del thriller en una novela de 448 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor un volumen de 448 páginas si se va a conservar en la estantería o a regalar. A cambio, pesa más para llevarlo a diario en transporte o en un bolso pequeño. Quien lea sobre todo en casa gana resistencia; quien lea en trayectos notará el grosor.",
-      "evidencias": [
-        "formatos_disponibles",
+        "genero_amazon",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Jotadé (Jotadé 1), también de Santiago Díaz y dentro del mismo terreno de misterio. Se diferencia porque aquel título lo identifica como el n.º 1 de su serie y este se presenta sin esa numeración.",
+      "texto": "Jotadé (Jotadé 1) y El amo (Jotadé 2) comparten una denominación numerada dentro de la bibliografía de Santiago Díaz. Talión (Autores Españoles e Iberoamericanos) se presenta bajo un título diferenciado de esas publicaciones.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788420479286",
         "isbn-9788410299498"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c6e11e30b57a27e",
-  "origen": "meta-web"
+  "fuente_hash": "fde620fcfdd52da8",
+  "origen": "chatgpt-web"
 }

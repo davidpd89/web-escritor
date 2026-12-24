@@ -4,33 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "México da título a estas estampas de Antonio Chicharro Chamorro, reunidas en solo 56 páginas. Alhulia las incluye en ensayo e historia y las sitúa en la serie SYL-LABA. Su brevedad contrasta con otros volúmenes del mismo autor en el catálogo.",
+      "texto": "México centra las 56 páginas de Estampas de México (SYL-LABA), de Antonio Chicharro Chamorro, publicado por Alhulia en 2021. Quien busca un texto breve situado entre ensayo e historia, y no una novela extensa sobre México, encuentra aquí esa escala concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cincuenta y seis páginas en tapa blanda forman Estampas de México (SYL-LABA), editado por Alhulia en castellano. La fecha editorial indicada es el 12 de julio de 2021. No consta versión en Kindle ni en audiolibro.",
-      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Notas de otoño y asombro: 16 (SYL-LABAM), de Antonio Chicharro Chamorro, comparte autor y cercanía de serie con Estampas de México (SYL-LABA). Este volumen se diferencia por su referencia a México y su brevedad de 56 páginas.",
+      "texto": "Notas de otoño y asombro: 16 (SYL-LABAM), también de Antonio Chicharro Chamorro, comparte autor y una colección de nombre cercano, SYL-LABAM frente a SYL-LABA. La diferencia visible está en el objeto nombrado: México en Estampas de México (SYL-LABA) y el otoño en Notas de otoño y asombro: 16 (SYL-LABAM).",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399224764"
@@ -39,6 +29,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9563fc8d3d55db04",
+  "fuente_hash": "97f61fc06eab3f05",
   "origen": "meta-web"
 }

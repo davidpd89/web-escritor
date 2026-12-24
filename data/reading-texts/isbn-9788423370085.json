@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer seguidas las dos novelas de César Pérez Gellida reunidas en un solo volumen. No encaja con quien prefiere un único título breve o empezar por una historia suelta.",
+      "texto": "Un volumen conjunto de 1040 páginas orienta Pack Bajo tierra seca + Nada bueno germina (Crimen y misterio) hacia lectores que quieren leer de corrido las dos entregas de César Pérez Gellida en tapa blanda. La ficha de Booket lo sitúa en Novela y lo vincula a historia y misterio, un recorrido largo pensado para quien no quiere esperar entre títulos. No resulta práctico para quien busca una novela breve o un primer tanteo ligero.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 1040 páginas reúnen Bajo tierra seca y Nada bueno germina sin cambiar de libro. El volumen pesa más que una novela suelta, así que conviene reservarlo para la lectura en casa.",
-      "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Bajo tierra seca: Edición limitada a precio especial (Colección Especial), de César Pérez Gellida, la primera de las dos historias incluidas. Se diferencia porque el pack añade Nada bueno germina, de César Pérez Gellida, y permite seguir ambas en orden dentro del mismo volumen.",
+      "texto": "Frente a Bajo tierra seca: Edición limitada a precio especial (Colección Especial), de César Pérez Gellida —centrada en un incendio y una investigación policial—, este conjunto suma también el tramo de Nada bueno germina: Edición limitada a precio especial (Colección Especial). Con Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, comparte la presencia en el catálogo de ediciones de colección, pero aquí el contenido reúne dos títulos de crimen y misterio de Gellida.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423371259",
         "isbn-9788423369973",
-        "isbn-9788423371266"
+        "isbn-9788423371266",
+        "isbn-9788423371259",
+        "isbn-9788408326649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "646fda1f3c00061f",
-  "origen": "meta-web"
+  "fuente_hash": "c134ea6018abbbe1",
+  "origen": "gemini-web"
 }

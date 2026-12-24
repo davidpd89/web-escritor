@@ -1,31 +1,47 @@
 {
   "id": "isbn-9783836570794",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Julie Waseige dedica 452 páginas a Magritte en un libro de arte y diseño. Quien busca un volumen extenso centrado en ese nombre propio tiene aquí una monografía amplia de Taschen.",
+      "texto": "René Magritte y sus sombreros de bombín, pipas, manzanas y palomas ocupan esta publicación de Julie Waseige en Taschen. Quien busca surrealismo en imagen encontrará ensamblajes de objetos cotidianos a escala Baby-SUMO.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Taschen publica Magritte en tapa blanda y en castellano, con 452 páginas. Es el único formato de esta ficha, con fecha del 14 de diciembre de 2026.",
+      "modulo": "esta_edicion",
+      "texto": "Dos volúmenes limitados a 10.000 copias numeradas, con cantos dorados y estuche de bisagra forrado de seda, definen el objeto. Incluye un extenso volumen cronológico y suma 452 páginas.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Sombreros de bombín junto a manzanas que tapan rostros resumen el repertorio visual de René Magritte en el volumen de Julie Waseige. Objetos cotidianos combinados de forma surrealista y motivos que engañan al mirar sostienen el recorrido por su pintura.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Katsushika Hokusai. Una vida en imágenes (ARTE), de Ryoko Matsuba, recorre la trayectoria de un artista en imágenes. Grandes manuscritos medievales (edición limitada con cantos pintados): 27, de Christopher de Hamel, cambia la pintura surrealista por manuscritos medievales.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387592998",
+        "isbn-9791387934286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "403921bddc6aa079",
+  "fuente_hash": "e131887381e76ce9",
   "origen": "meta-web"
 }

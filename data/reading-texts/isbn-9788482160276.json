@@ -4,41 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "M. Lufterjohann firma Thai para viajeros, una guía de referencia de 100 páginas pensada para desplazarse con el idioma. Quien viaja y necesita thai práctico tiene aquí el uso declarado en el propio título.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editions Sua presenta Thai para viajeros, de M. Lufterjohann, únicamente en tapa blanda. Son 100 páginas en castellano de guía para viajeros, sin versión en Kindle, tapa dura ni audiolibro.",
+      "texto": "Editions Sua mantiene Thai para viajeros, de M. Lufterjohann, entre guías y referencia, con ensayo e historia como materias añadidas. El volumen es breve, 100 páginas en castellano, y consta únicamente en tapa blanda. Su publicación data del 3 de noviembre de 1995, un dato central frente a guías de referencia más recientes del catálogo.",
       "evidencias": [
         "editorial",
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diccionario Básico de Español-Inglés e Inglés-Español: 4, de Equipo Editorial, sirve para traducir entre español e inglés, mientras Thai para viajeros se limita al thai de viaje. Diccionario Básico de Español-Francés e Francés-Español: 3, de Equipo Editorial, cambia el par de lenguas al francés.",
+      "texto": "Frente a Diccionario Básico de Español-Inglés e Inglés-Español: 4, de Equipo Editorial, Thai para viajeros lleva la firma de M. Lufterjohann y se sitúa en guías y referencia. El otro título se presenta como diccionario básico entre español e inglés, con autoría de Equipo Editorial.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466242899",
         "isbn-9788466242905"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57ba083b08c25dd7",
+  "fuente_hash": "c8430cbdea1972e7",
   "origen": "meta-web"
 }

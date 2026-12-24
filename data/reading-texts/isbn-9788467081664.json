@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 432 páginas, Melocotón loco ofrece un romance contemporáneo extenso de Megan Maxwell. Biblioteca Megan Maxwell lo agrupa con otras novelas de la autora recuperadas como edición especial.",
+      "texto": "Melocotón loco suena a romance de enredo por el apodo que da título a la novela de Megan Maxwell. Ocupa 432 páginas dentro de narrativa contemporánea y romance.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
         "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Espasa fecha esta edición especial el 15 de abril de 2026. El distintivo Biblioteca Megan Maxwell aparece en el propio título de Melocotón loco.",
+      "texto": "El 2026-04-15 Editorial Espasa publica esta edición especial dentro de Biblioteca Megan Maxwell. Llega en tapa dura, en castellano y con 432 páginas de narrativa contemporánea y romance.",
       "evidencias": [
-        "editorial",
         "fecha_publicacion",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura, tapa blanda, Kindle y audiolibro aparecen como formatos de Melocotón loco. La ficha descrita corresponde a tapa dura de Editorial Espasa y suma 432 páginas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las ranas también se enamoran. Edición especial. (Biblioteca Megan Maxwell) es el paralelo más cercano por colección y autora. Melocotón loco se distingue por su título y por plantearse como otra novela romántica autónoma de Megan Maxwell.",
+      "texto": "Las ranas también se enamoran. Edición especial. (Biblioteca Megan Maxwell) comparte colección y edición especial con Melocotón loco. Ambas son de Megan Maxwell; esta entrega suma 432 páginas de narrativa contemporánea y romance.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467081657"
@@ -46,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bc620e240767507",
+  "fuente_hash": "f46c87366bdca6a0",
   "origen": "meta-web"
 }

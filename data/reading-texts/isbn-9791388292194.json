@@ -1,31 +1,41 @@
 {
   "id": "isbn-9791388292194",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pruebas de haber vivido, de Francisco Manuel Ruiz Ramos, se lee desde la poesía y la reflexión filosófica. El título convierte lo vivido en prueba, materia para mirar la propia experiencia. Quien busque verso con pregunta sobre la vida encuentra ese cruce ya anunciado.",
+      "texto": "Francisco Manuel Ruiz Ramos escribe un poemario de 102 páginas sobre miedo, deseo, vulnerabilidad y soledad. Versos libres y frases breves sostienen una voz contenida sobre la vida cotidiana.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "102 páginas en tapa blanda publica Editorial la Cueva del Topo en castellano. La fecha editorial es el 28 de diciembre de 2026. Pruebas de haber vivido queda así como un libro breve, solo en esa presentación.",
+      "modulo": "encaje_documentado",
+      "texto": "Pruebas de haber vivido se sitúa en Poesía y también en Historia y ensayo > Sociedad > Filosofía. Su indagación gira sobre incertidumbres cotidianas, sin salir de territorios íntimos de la experiencia humana.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "titulo"
+        "titulo",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "CANTOS A LA SOLEDAD Poemario, de Jorge Banda, comparte soledad como eje poético declarado. Francisco Manuel Ruiz Ramos suma miedo, deseo y vulnerabilidad en versos libres y frases breves.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781257910861"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07a17cb9545f000c",
+  "fuente_hash": "58ff3dbd3d381bca",
   "origen": "meta-web"
 }

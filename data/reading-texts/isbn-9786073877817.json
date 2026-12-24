@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Augusto Cruz firma un volumen de 232 páginas adscrito a ensayo y tiempo libre en Penguin Random House Grupo Editorial. Conviene a quienes buscan reflexión breve en castellano publicada el 2026-12-08.",
+      "texto": "Augusto Cruz escribe para quien sigue el fútbol y discute cada silbatazo del árbitro. La figura pasa de héroe a villano y queda amenazada por aficionados, delincuentes, políticos y computadoras.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Historia cultural del arbitraje, desde necesidad reglamentaria hasta supercomputadoras, es el recorrido central. Autoridad, justicia e imparcialidad se examinan con anécdotas polémicas y personajes emblemáticos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda presenta 232 páginas en la edición de Penguin Random House Grupo Editorial con ISBN 9786073877817. Como alternativa electrónica figura Kindle entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Érase una vez el fútbol; historias y sabiduría de un fútbol que no volverá mira hacia un fútbol desaparecido. El árbitro / The Referee se concentra en el colegiado y en si la máquina desplaza su juicio.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
-        "isbn13",
-        "formatos_disponibles"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387955298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67b00879bd6b3fdb",
-  "origen": "gemini-web"
+  "fuente_hash": "cb5ce88c3fbf42ce",
+  "origen": "meta-web"
 }

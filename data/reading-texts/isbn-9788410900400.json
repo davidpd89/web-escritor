@@ -4,44 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela histórica de 148 páginas firmada por Stefan Zweig, orientada a quien prefiere ficciones breves de ambientación histórica. La ficha editorial añade además historia, narrativa contemporánea y relatos como etiquetas secundarias.",
+      "texto": "El candelabro enterrado, de Stefan Zweig, se mueve entre historia, narrativa contemporánea y relatos en 148 páginas. Esa combinación da una lectura histórica breve, distinta de una novela histórica de gran extensión.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura identifica la edición de Editorial Letra Minúscula para El candelabro enterrado, publicada en octubre de 2024. Reúne 148 páginas en castellano bajo el ISBN 9788410900400, sin alternativas en tapa blanda ni en soporte digital. Quien busque otras tiradas o presentaciones de la obra no las encontrará declaradas en esta ficha.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "titulo",
-        "fecha_publicacion",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "edicion"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magallanes, de Stefan Zweig, prolonga el interés por el pasado desde la misma firma autoral. Por el contrario, Cuentos de Stefan Zweig, de Stefan Zweig, reúne piezas sueltas frente a la unidad de título de esta novela.",
+      "texto": "Ante Amok, de Stefan Zweig, El candelabro enterrado se presenta vinculado a la historia y a las antologías históricas. Cuentos de Stefan Zweig, en cambio, anuncia en su título una recopilación de cuentos y no un único candelabro como centro.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408320463",
-        "isbn-9788494966859"
+        "isbn-9781021186362",
+        "isbn-9788408320463"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c006d39ef90f109",
-  "origen": "gemini-web"
+  "fuente_hash": "41ceef4d9ff0229a",
+  "origen": "meta-web"
 }

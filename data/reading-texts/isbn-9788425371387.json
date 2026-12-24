@@ -4,35 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en la libertad individual, la persecución religiosa y el comercio de libros. Sus 784 páginas y los conflictos relacionados con la violencia y el cautiverio lo alejan de las aventuras breves y desenfadadas.",
+      "texto": "La vida de Joan Serra cambia tras un ataque pirata a finales del siglo XV. Prométeme que serás libre (Novela histórica) sigue su lucha por recuperar a su familia y a la mujer que ama, mientras intenta convertirse en librero. Sus 784 páginas desarrollan una trayectoria que pasa por Barcelona, el Mediterráneo e Italia.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela histórica de aventuras ambientada a finales del siglo XV. Los conflictos personales se desarrollan en escenarios marcados por la Inquisición, la navegación mediterránea y la búsqueda de independencia, con el oficio de librero como aspiración del protagonista.",
+      "texto": "El conflicto de Joan Serra combina supervivencia, cautiverio y búsqueda de libertad en un escenario histórico concreto. La novela de Jorge Molist comienza con las consecuencias de un asalto pirata y continúa entre la Inquisición de Barcelona y la Italia de los Borgia. Los libros forman parte de las aspiraciones personales del protagonista.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 784 páginas y ofrece una cubierta rígida para conservar el ejemplar físico. La versión Kindle permite transportar la novela en un dispositivo electrónico sin cargar con el volumen impreso y ajustar el tamaño de la letra.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Daré el cielo por ti (Best Seller | Ficción), también de Jorge Molist, comparte el interés por los conflictos históricos. Aquella novela sitúa su intriga en la etapa final de la Orden del Temple, mientras que esta aborda la libertad personal y el mundo de los libros a finales del siglo XV.",
+      "texto": "Daré el cielo por ti (Best Seller | Ficción) y Prométeme que serás libre (Novela histórica) comparten autor y una ambientación histórica vinculada a conflictos de poder. Jorge Molist sitúa la primera en los últimos años de la Orden del Temple; en la segunda, Joan Serra debe sobrevivir a la esclavitud en una galera y abrirse camino en la Italia de los Borgia.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -42,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "284dbabbc4a3d592",
-  "origen": "chatgpt-web"
+  "fuente_hash": "55f8c198d65cb66c",
+  "origen": "copilot-web"
 }

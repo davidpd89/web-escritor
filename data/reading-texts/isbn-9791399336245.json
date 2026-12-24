@@ -4,31 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien cursa la UF0059 tiene en Manuel Liberal García el manual de servicio básico de alimentos y bebidas en restaurante. Las tareas de postservicio marcan su contenido frente a unidades de bar.",
-      "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "UF0059 suma 94 páginas bajo cubierta blanda en Liberial, sin el rótulo de guía del docente. Su ISBN es 9791399336245 y la fecha recogida es 2027-01-01. La edición en castellano no tiene alternativa de encuadernación.",
+      "texto": "Servicio básico de alimentos y bebidas y tareas de postservicio en el restaurante definen UF0059 para el alumnado, en 94 páginas. Manuel Liberal García separa este manual de la guía docente correspondiente.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "isbn13",
-        "fecha_publicacion",
-        "idioma"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guía del docente UF0059. Servicio básico de alimentos y bebidas y tareas de postservicio en el restaurante trata la misma unidad desde el puesto docente. UF0060. Aprovisionamiento y almacenaje de alimentos y bebidas en el bar desplaza el aprendizaje al aprovisionamiento en el bar.",
+      "texto": "Guía del docente UF0059. Servicio básico de alimentos y bebidas y tareas de postservicio en el restaurante es el complemento docente de esta UF0059. UF0060. Aprovisionamiento y almacenaje de alimentos y bebidas en el bar desplaza el foco al almacenaje en bar.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399336252",
@@ -38,6 +27,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "edf94bd3cebee637",
+  "fuente_hash": "cda7e9af6215bc75",
   "origen": "meta-web"
 }

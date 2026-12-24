@@ -1,35 +1,38 @@
 {
   "id": "isbn-9791388377242",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Introducción a la física y tecnología del plasma está destinado a estudiantes de grado y máster e investigadores que comienzan a trabajar con plasmas. Enric Bertran Serra y José Luis Andújar Bella explican la dinámica de partículas cargadas y su comportamiento en campos electromagnéticos. El contenido conecta esos fundamentos con equipos y procesos utilizados en investigación.",
+      "texto": "Estudiantes de grado y máster e investigadores noveles encuentran aquí una guía teórico-práctica de física del plasma y dinámica de partículas cargadas. Enric Bertran Serra y José Luis Andújar Bella conectan ese nivel formativo con aplicaciones en tratamiento de materiales, deposición y grabado.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "652 páginas se reparten entre el movimiento de partículas en campos electromagnéticos y los plasmas fríos, con colisiones y vainas. Incluye descargas DC, RF y microondas, sondas de Langmuir, deposición CVD y PVD, pulverización catódica, experimentos de laboratorio y problemas resueltos.",
+      "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aula Magna Proyecto Clave Mcgraw Hill publica Introducción a la física y tecnología del plasma en tapa blanda, con 652 páginas en castellano. El volumen de Enric Bertran Serra y José Luis Andújar Bella incorpora problemas resueltos y experimentos de laboratorio. Su ISBN es 9791388377242 y está fechado el 2026-12-15.",
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Aprendiendo en movimiento: Guía docente para diseñar e implementar clases físicamente activas a través de la METODOLOGÍA SINERGIA, pensado para docentes de Primaria y Secundaria, este manual se centra en partículas, descargas y procesos de plasma. Ambos combinan teoría y práctica, pero uno diseña clases activas y el otro trabaja con sondas de Langmuir y deposición de materiales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "formatos_disponibles",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788497294812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8396043e7413222d",
-  "origen": "copilot-web"
+  "fuente_hash": "bd67ea2ce7f93a67",
+  "origen": "meta-web"
 }

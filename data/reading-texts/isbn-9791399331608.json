@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Joaquín Campos reúne poesía en La totalidad del cosmos: Poesía reunida: 2, con 364 páginas. Quien busque poesía reunida en un volumen extenso, y no un poemario breve, encuentra esa condición en el propio título.",
+      "texto": "Once años de poesía autobiográfica de Joaquín Campos reúnen viajes, sexo, humor y amores imposibles en 364 páginas. Quien busca borracheras, despedidas y reflexiones sobre la muerte sin buenas maneras encuentra ese tono aquí.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sr. Scott Libros publica La totalidad del cosmos: Poesía reunida: 2 en tapa blanda, con 364 páginas en castellano. Esa encuadernación es la única entre los formatos disponibles de este libro de Joaquín Campos.",
+      "modulo": "encaje_documentado",
+      "texto": "Viajes, borracheras y despedidas se mezclan con la muerte y las miserias cotidianas en clave autobiográfica. Joaquín Campos pone el amor en el centro, con humor, sexo, provocación y ternura, y trata lo demás con menos solemnidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dog Show: 550 reúne veinticinco poemas sobre perros, frente a los once años de viajes y amores imposibles de Joaquín Campos. Casa en venta: II Premio Internacional de Poesía \"Gonzalo de Berceo\": 258 (Calle del Aire) usa un monólogo de agente inmobiliario, un dispositivo muy distinto a la poesía autobiográfica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388356506",
+        "isbn-9791388381409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7eda1034fa081485",
+  "fuente_hash": "22378b238ea69cd0",
   "origen": "meta-web"
 }

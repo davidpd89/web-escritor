@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tino y Tina en la era de los dinosaurios, de Irony Creations, plantea una ficción juvenil protagonizada por Tino y Tina en un contexto relacionado con los dinosaurios. Su clasificación combina ciencia ficción y narrativa juvenil, de modo que el interés se concentra en esos personajes y en la época anunciada por el título. La obra también figura vinculada al ocio y el tiempo libre.",
+      "texto": "Desde 12 años, Tino, Tina y el perro Trasto viajan millones de años atrás hasta criaturas gigantescas. Irony Creations lo organiza como libro-juego ilustrado de 197 páginas, con decisiones que condicionan el avance.",
       "evidencias": [
-        "titulo",
+        "genero_amazon",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 197 páginas de Tino y Tina en la era de los dinosaurios se publican en tapa blanda. Irony Creations figura como autor y responsable de la edición en castellano. La fecha editorial del volumen es el 15 de diciembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Cinco capítulos piden tomar decisiones correctas, y entre ellos aparecen códigos secretos, patrones, lógica, estrategia y observación. También incluye fichas informativas sobre características, dimensiones, alimentación y comportamiento de los dinosaurios.",
       "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dan Diésel 2: En poder de Khan es una segunda entrega juvenil, mientras Tino y Tina en la era de los dinosaurios exige elegir en cinco capítulos para volver a casa. Divergente (estuche con: Divergente | Insurgente | Leal | Cuatro) reúne varios títulos en estuche, frente a este único libro-juego ilustrado.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413921433",
+        "isbn-9791388147999"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "adb6e5cf5230990b",
-  "origen": "copilot-web"
+  "fuente_hash": "8e4eafb7e0f88a47",
+  "origen": "meta-web"
 }

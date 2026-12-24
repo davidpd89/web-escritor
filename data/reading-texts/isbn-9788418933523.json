@@ -4,41 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ajedrez da título y centro a Novela de ajedrez (Clásicos ilustrados), de Stefan Zweig. Quien se acerca a su ficción por un conflicto organizado alrededor del juego tiene esa señal inmediata.",
+      "texto": "Novela de ajedrez (Clásicos ilustrados), de Stefan Zweig, se publica en Editorial Alma con 96 páginas, entre clásicos y narrativa contemporánea. Consta solo en tapa dura y su publicación editorial es del 15 de febrero de 2023. Carta de una desconocida (Clásicos ilustrados) y Los ojos del hermano eterno (Clásicos ilustrados) ofrecen el mismo marco de colección.",
       "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Novela de ajedrez (Clásicos ilustrados) suma 96 páginas en la edición en castellano de Editorial Alma. La encuadernación es en tapa dura y la fecha editorial, 2023-02-15. Para esta presentación de Stefan Zweig, el identificador es el ISBN 9788418933523.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
         "sinopsis_editorial",
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion",
+        "afines_catalogo",
+        "titulo",
         "autores",
-        "isbn13"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Novela de ajedrez: 10 comparte obra y asunto, con otra numeración editorial. Mendel, el de los libros (Clásicos ilustrados) comparte colección, pero sustituye el tablero por Mendel y los libros frente a Novela de ajedrez (Clásicos ilustrados).",
+      "texto": "Mendel, el de los libros (Clásicos ilustrados) mantiene la misma colección de Editorial Alma. Una historia crepuscular: 69 se presenta con numeración 69, sin la referencia a Clásicos ilustrados.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788418933547",
-        "isbn-9788495359452"
+        "isbn-9788416011681"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d74874fe5b82454b",
+  "fuente_hash": "be9c8b94842c6252",
   "origen": "meta-web"
 }

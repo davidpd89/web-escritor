@@ -4,43 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La hija del joyero, de Inma Aguilera, está dirigida a lectores adultos de novela histórica que buscan conflictos familiares y secretos vinculados a una investigación. La historia combina el oficio de la joyería, las restricciones sociales impuestas a una mujer y varias muertes relacionadas con la familia real. No se plantea como una novela contemporánea.",
+      "texto": "Ágata Guirado crece en Málaga, 1867, entre piedras y metales preciosos, en una novela para adultos de 560 páginas. Su rebeldía contra apartarla del oficio de joyera orienta la lectura histórica y familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es una novela histórica ambientada en Málaga en 1867 y Madrid en 1878, con una investigación alrededor de un anillo robado. Ágata Guirado debe afrontar las barreras que encuentra para ejercer la joyería y buscar respuestas sobre la desaparición de la pieza. El conflicto une las desigualdades sociales de la época con secretos familiares y posibles conexiones con muertes de la familia real.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La hija del joyero está disponible en tapa dura, Kindle y audiolibro. La edición física de Ediciones B tiene sobrecubierta y 560 páginas, apropiada para conservar el volumen; Kindle permite leerlo en un dispositivo compatible sin cargar con el libro. El audiolibro ofrece la alternativa de escuchar la narración durante desplazamientos o actividades cotidianas.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La pintora de la luz (edición limitada) (La Cartuja 2) (Campaña | Ahora por menos) comparte autora con La hija del joyero. Ambas obras de Inma Aguilera permiten explorar su narrativa desde títulos vinculados a distintos oficios artísticos, aunque La hija del joyero centra su conflicto en las dificultades de una mujer para ejercer la joyería y en el robo de un anillo.",
+      "modulo": "encaje_documentado",
+      "texto": "Madrid, 1878, es el destino de Ágata Guirado cuando falta un anillo del taller familiar. Allí relaciona la joya con muertes cercanas a la familia real, en una capital marcada por desigualdades.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La pintora de la luz (edición limitada) (La Cartuja 2) (Campaña | Ahora por menos) se sitúa en Sevilla, 1911, y continúa una serie. La hija del joyero arranca en Málaga, 1867, con Ágata Guirado y no lleva número de saga en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387652883"
@@ -49,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bcfe7226e9d4fb81",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3a73409fe31418ca",
+  "origen": "meta-web"
 }

@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca acercarse a Kahlo a través de Andrea Kettenmann en un volumen de arte y diseño. No encaja con quien espere una novela, pues la editorial lo incluye en Biografías y memorias.",
+      "texto": "Andrea Kettenmann dedica Kahlo a la artista de ese apellido, en un volumen de Taschen America Llc situado en Historia y ensayo > Arte y fotografía. La editorial lo incluye en arte y diseño y lo publicó en castellano el 1 de marzo de 1992.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kahlo: Ba (Basic Art), del mismo Andrea Kettenmann, comparte protagonista y enfoque biográfico con este Kahlo y se diferencia por formato y extensión. Frida Kahlo: Obra pictórica completa, de Andrea Kettenmann, Marina Vázquez Ramos, mantiene el mismo núcleo y amplía hacia el catálogo de obra pictórica.",
+      "texto": "Frida Kahlo: Obra pictórica completa, de Andrea Kettenmann y Marina Vázquez Ramos, anuncia en su título la obra pictórica completa. Kahlo, solo de Andrea Kettenmann, se presenta con el apellido a secas, sin ese alcance de obra completa en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9783836500807",
         "isbn-9783754400562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20aaeb3aac579c53",
+  "fuente_hash": "8920104375381a7d",
   "origen": "meta-web"
 }

@@ -4,43 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de novela histórica y aventuras que siguen a Arturo Pérez-Reverte y prefieren tapa dura. Son 376 páginas editadas por Alfaguara en castellano. No encaja con quien busque poesía breve o guía práctica.",
+      "texto": "Arturo Pérez-Reverte sitúa Sidi (Hispánica) en la novela histórica y las aventuras, con una extensión de 376 páginas publicada por Alfaguara el 18 de septiembre de 2019. Encaja con quien busca una lectura de ficción histórica extensa en tapa dura dentro de esta línea editorial, más que con quien prefiere formatos digitales o un relato breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "genero_amazon",
         "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Alfaguara tiene 376 páginas y es de 18 de septiembre de 2019. El cartón resiste la relectura y protege mejor las esquinas en viajes largos. En castellano, queda bien como volumen de biblioteca y como regalo que aguanta el paso del tiempo.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción) comparte autor, Arturo Pérez-Reverte, y el encuadre de novela histórica y aventuras. Sidi (Hispánica) es de Alfaguara en tapa dura. Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción) figura en el mismo catálogo como título del mismo firmante con distinto episodio histórico.",
+      "texto": "Frente a Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción), de Arturo Pérez-Reverte, esta edición de Alfaguara se presenta en tapa dura y suma 376 páginas en el catálogo. Con Cabo Trafalgar (Best Seller | Ficción), de Arturo Pérez-Reverte comparte el sello de novela histórica y aventuras, aunque Sidi (Hispánica) mantiene una única edición impresa en tapa dura.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "genero_amazon",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466329194"
+        "isbn-9788466329194",
+        "isbn-9788490626603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c509a704da73eaf1",
-  "origen": "meta-web"
+  "fuente_hash": "f3e8eaef29d165c4",
+  "origen": "gemini-web"
 }

@@ -4,48 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Construido como un misterio policial centrado en la ficción dentro de la ficción, Todas las noches, todas las ciudades encaja con quienes buscan intriga de largo aliento. Dolores Redondo sitúa el arranque en el interrogatorio a Benedict Newman cuando unos crímenes replican su última novela.",
+      "texto": "Benedict Newman es un escritor al que la policía interroga por unos asesinatos que reproducen los descritos en su último libro. Todas las noches, todas las ciudades se sitúa en el thriller psicológico para adultos y plantea un conflicto entre la ficción criminal y una investigación policial real dentro de la historia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La propuesta combina novela negra y suspense psicológico a partir del colapso de un escritor célebre ante la policía. El conflicto gira en torno a la frontera entre lo que el autor escribe y los hechos que se investigan.",
+      "texto": "La coincidencia entre los crímenes investigados y los narrados por Benedict Newman constituye el núcleo del misterio. La llegada inesperada de la policía a su domicilio desencadena un interrogatorio que termina con el colapso del escritor. Dolores Redondo utiliza así la relación entre autor, personajes y delitos como punto de partida del thriller.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Destino reúne sus 752 páginas en tapa dura con sobrecubierta como edición de referencia para una novela extensa. Quienes busquen otras vías disponen de tapa blanda, Kindle y audiolibro.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Un crimen dialéctico, más volcado en el razonamiento filosófico sobre la elección humana, Todas las noches, todas las ciudades articula el enigma alrededor de un autor acusado de imitar sus propias páginas. Respecto a Esperando al diluvio (Crimen y misterio), mantiene el registro de investigación criminal de Dolores Redondo con otro planteamiento narrativo.",
+      "texto": "Las que no duermen NASH: Edición limitada a precio especial (Colección Especial) comparte con Todas las noches, todas las ciudades la autoría de Dolores Redondo y el misterio criminal. En la primera, el conflicto gira alrededor de una desaparición y de secretos que permanecen enterrados; en la segunda, la policía investiga unos asesinatos que coinciden con los descritos en el último libro de un escritor.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788423369492",
-        "isbn-9788423370931"
+        "isbn-9788423371273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "092b1f5d913106e4",
-  "origen": "gemini-web"
+  "fuente_hash": "042ea56813e1ab53",
+  "origen": "copilot-web"
 }

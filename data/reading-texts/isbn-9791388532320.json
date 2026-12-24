@@ -4,31 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan biografías y memorias firmadas por Anabel Hernández. No es la opción más adecuada para quienes prefieren ficción o manuales técnicos.",
+      "texto": "Las memorias personales contadas desde el humor son el principal interés de El jardín de Anabela. Su protagonista comparte experiencias dolorosas y situaciones absurdas sin convertir sus vivencias en un programa de autoayuda ni ofrecer instrucciones al lector.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, El jardín de Anabela reúne 264 páginas publicadas por Editorial Autografía. Es el formato indicado para anotar pasajes sobre el papel y conservar el ejemplar en estantería.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La experiencia de Anabela en prisión forma parte de una reflexión personal sobre las adversidades. El relato concede importancia a los matices de cada experiencia y utiliza la comicidad para abordar recuerdos que también provocan dolor.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con El traidor: El diario secreto del hijo del Mayo, el rey del narcotráfico (Ocio, entretenimiento y viajes), de Anabel Hernández. La diferencia está en el enfoque: El jardín de Anabela figura en biografías y memorias, mientras que el título afín se asocia a un relato de narcotráfico.",
+      "texto": "El traidor: El diario secreto del hijo del Mayo, el rey del narcotráfico (Ocio, entretenimiento y viajes) comparte el interés por experiencias individuales relacionadas con circunstancias delictivas. El jardín de Anabela se distingue por el tratamiento humorístico de las desgracias personales y por incluir la experiencia carcelaria de su protagonista.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788425370779"
@@ -37,6 +33,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7690ac684c0b32b",
-  "origen": "gemini-web"
+  "fuente_hash": "a1cd07ebf3d05ec5",
+  "origen": "chatgpt-web"
 }

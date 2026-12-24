@@ -4,38 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca La Ilíada de Homero en una edición extensa de 1200 páginas. No encaja con quien quiere una versión corta o una lectura rápida.",
+      "texto": "1200 páginas ocupa La Ilíada de Homero en Abada Editores, publicada el 30 de abril de 2026. Amazon la ubica en Literatura antigua y medieval, Mitos, leyendas y sagas y Poesía épica.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura sirve para conservar y consultar sus 1200 páginas en casa, con lectura en mesa. En Kindle se transporta sin peso y permite buscar pasajes en pantalla, mientras que en audiolibro se escucha sin leer. Para una obra tan extensa, el formato decide si se lee en casa, en trayectos o de oído.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Ilíada (Austral Singular), también de Homero, por compartir la obra nombrada en el título. Esta edición se presenta como La Ilíada, de Abada Editores, y alcanza 1200 páginas. La diferencia práctica para decidir es esa extensión frente a otra presentación de la misma obra.",
+      "texto": "Ilíada (Austral Singular) presenta Ilíada en la colección Austral Singular, frente a las 1200 páginas de Abada Editores. Odisea (13/20) cambia de poema dentro de Homero, de Ilíada a Odisea.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467055214"
+        "isbn-9788467055214",
+        "isbn-9791370092795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecb45fb7c254e3cd",
+  "fuente_hash": "ec12ac973d1247da",
   "origen": "meta-web"
 }

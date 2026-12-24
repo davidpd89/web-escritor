@@ -4,52 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio interesados en continuar una serie de narrativa contemporánea de Eva García Sáenz de Urturi. Quienes prefieran comenzar por el inicio de una colección deben tener presente que el título identifica esta novela como el n.º 4.",
+      "texto": "Quienes siguen la línea de misterio de Eva García Sáenz de Urturi encuentran en El Libro Negro de las Horas (edición especial con cantos decorados): SERIE KRAKEN: 4 (Autores Españoles e Iberoamericanos) una entrega vinculada a sagas y vida familiar. La ficha de Editorial Planeta reúne 384 páginas en castellano dentro de su catálogo de ficción.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El elemento distintivo de esta edición especial es la decoración de los cantos, visible en los bordes de las páginas. Editorial Planeta publicó en noviembre de 2025 esta versión en castellano, con encuadernación en tapa blanda y 384 páginas.",
+      "texto": "Esta tirada de Editorial Planeta se distingue por sus cantos decorados y por figurar como SERIE KRAKEN: 4 (Autores Españoles e Iberoamericanos). A diferencia de otras propuestas del catálogo en varios soportes, aquí solo figura en tapa blanda con fecha de 2025-11-26.",
       "evidencias": [
         "titulo",
         "editorial",
         "fecha_publicacion",
-        "idioma",
-        "formato_edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite distribuir las 384 páginas entre sesiones de lectura en casa y durante los desplazamientos. Los cantos decorados añaden un componente ornamental al ejemplar físico que también puede influir en su elección como regalo.",
-      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su referencia dentro de la misma serie es El Silencio de la Ciudad Blanca (edición especial con cantos decorados): SERIE KRAKEN: 1 (Autores Españoles e Iberoamericanos). Las dos novelas comparten autora y tratamiento decorativo de los cantos, aunque el título de esta obra la identifica como el n.º 4.",
+      "texto": "En comparación con El Silencio de la Ciudad Blanca (edición especial con cantos decorados): SERIE KRAKEN: 1 (Autores Españoles e Iberoamericanos), de Eva García Sáenz de Urturi, comparte acabado ornamental y autoría, pero corresponde a otro tramo de la serie. Frente a Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, se aleja del planteamiento de colección especial de precio reducido.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408310884",
         "isbn-9788408322702",
-        "isbn-9788408331650"
+        "isbn-9788408326649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afb1f62b7c311a6d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bad0dd5d7de78182",
+  "origen": "gemini-web"
 }

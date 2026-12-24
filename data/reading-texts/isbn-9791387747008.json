@@ -4,35 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ignacio Aldecoa firma Cuaderno de godo, un volumen de 176 páginas editado por Ediciones Remotas. Interesa a lectores de literatura de viajes en castellano que busquen una obra breve de esta firma. Su publicación editorial se registra el 10 de diciembre de 2026.",
+      "texto": "Ignacio Aldecoa recorrió Canarias en 1957 para el diario Arriba y convirtió el encargo en Cuaderno de Godo cuatro años después. Quien busque literatura de viaje con texto original y crónicas encontrará ambas capas reunidas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Remotas comercializa Cuaderno de godo en una única opción en tapa blanda, identificada como Tapa blanda · Ediciones Remotas y catalogada en viajes. El volumen reúne 176 páginas en castellano bajo el ISBN 9791387747008, sin alternativa digital ni edición en tapa dura en el catálogo. Su registro de publicación editorial figura el 10 de diciembre de 2026.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Canarias se mira como poética del viaje, no como guía práctica. La edición suma fotografías de José Pastor Caro, la conferencia Un mar de historia y un estudio crítico de Zebensuí Rodríguez.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Isla de Tenerife (GUIARAMA COMPACT) es una guía práctica y actualizada; Aldecoa ofrece crónicas de 1957. Berlín: 7 (¡Buen viaje!) parte de la división de Alemania, frente al recorrido canario para Arriba.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399142501",
+        "isbn-9791387915070"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38d02166e2252a2e",
-  "origen": "gemini-web"
+  "fuente_hash": "11ccf1f95ecaa28e",
+  "origen": "meta-web"
 }

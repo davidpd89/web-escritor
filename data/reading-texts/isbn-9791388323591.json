@@ -1,32 +1,42 @@
 {
   "id": "isbn-9791388323591",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores dispuestos a afrontar 660 páginas de ciencia en castellano encontrarán en Femgu la propuesta de Carlos Nouredine para Edición Punto Didot. Su extensión y su adscripción a la divulgación científica piden paciencia sostenida más que una lectura breve.",
+      "texto": "Carlos Nouredine desarrolla en 660 páginas una propuesta clasificada en Física sobre espacio, masa y tiempo. Plantea que espacio y masa se limitan mutuamente y que la materia es síntoma, no raíz.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Edición Punto Didot lo ofrece en tapa blanda, con 660 páginas registradas para el 23 de diciembre de 2026. No figuran alternativas en Kindle ni audiolibro, de modo que la edición física es la única vía recogida.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La materia como síntoma, la luz nunca vista en tránsito entre emisor y receptor y el presente continuo como constante absoluta son sus axiomas. El tiempo no fluye, se sostiene, en la equivalencia tiempo-antitiempo que plantea Femgu.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "titulo",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aparece un mundo: Un viaje a la conciencia (Ciencia y Tecnología), de Michael Pollan, explora la conciencia dentro y más allá del cerebro. Femgu se aparta de la conciencia y centra sus 660 páginas en espacio, masa, luz y tiempo absoluto.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387904456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4faeaaece4698470",
-  "origen": "gemini-web"
+  "fuente_hash": "235f09ccea8676f0",
+  "origen": "meta-web"
 }

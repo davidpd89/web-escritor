@@ -4,40 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "496 páginas de romance firma Casey McQuiston en Rojo, blanco y sangre azul (Best Seller | Ficción). Es la novela previa a la correspondencia posterior de Alex y Henry, según el título afín citado en el catálogo.",
+      "texto": "Desde los 12 años, según su clasificación juvenil, Rojo, blanco y sangre azul se sitúa en ficción literaria y romántica. Casey McQuiston firma esta edición de Penguin Bolsillo de 496 páginas, incluida por la editorial en novela juvenil.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "autores",
+        "genero_amazon",
         "titulo",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo lo edita como libro de bolsillo en tapa blanda, con 496 páginas. No constan Kindle ni audiolibro entre los formatos disponibles de esta edición.",
-      "evidencias": [
+        "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La correspondencia privada: Un libro de Rojo, blanco y sangre azul (Ficción crossover) retoma a Alex y Henry después de esta novela. The Pairing (Menú para dos): Algunas cosas saben mejor juntas comparte autora, Casey McQuiston, sin continuar esa historia.",
+      "texto": "La correspondencia privada: Un libro de Rojo, blanco y sangre azul (Ficción crossover) pregunta qué fue de Alex y Henry después. Una última parada / One Last Stop cambia de pareja y de historia dentro de la obra de Casey McQuiston.",
       "evidencias": [
         "afines_catalogo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9786073847872",
+        "isbn-9786073808439",
         "isbn-9788427258754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0913200cbb7ca5c7",
+  "fuente_hash": "b47ef0d9894908cf",
   "origen": "meta-web"
 }

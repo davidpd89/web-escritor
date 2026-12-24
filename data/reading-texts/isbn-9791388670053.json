@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo leer El Quijote, de Jesús Pons Dominguis, está orientado a quienes buscan una aproximación a la lectura de El Quijote. Su título identifica una obra clásica concreta como objeto de estudio, mientras que la clasificación editorial la relaciona con la filosofía. Liberlibro.com A.c. publica el volumen en castellano.",
+      "texto": "Noventa páginas de Jesús Pons Dominguis proponen leer El Quijote desde la filosofía, con ilustraciones a color de pasajes cervantinos. Sirve a quien quiera claves sobre deseo, locura, discreción y poder de las historias.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cómo leer El Quijote tiene 90 páginas y se presenta en tapa blanda. Liberlibro.com A.c. publica esta edición en castellano de la obra de Jesús Pons Dominguis. La fecha editorial es el 18 de diciembre de 2026.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Risa y melancolía, parodia y tragedia, ficción y riesgo de creérsela conviven en su interpretación de la novela cervantina. Jesús Pons Dominguis la trata como tragicomedia y juego de espejos, no como resumen de la aventura caballeresca.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sartre: Una guía ilustrada (Filosofía - Filosofía y Ensayo) presenta a Sartre en formato ilustrado, mientras Cómo leer El Quijote usa ilustraciones a color para interpretar la novela cervantina. Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual) recorre historia antigua; este ensayo se concentra en una sola obra.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
-        "autores",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788430995165",
+        "isbn-9780241837610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10a95c309a4d7bf1",
-  "origen": "copilot-web"
+  "fuente_hash": "5d8ba22077108bf9",
+  "origen": "meta-web"
 }

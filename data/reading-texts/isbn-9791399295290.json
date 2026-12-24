@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gol. Jota y Juan Alvarez titulan Cisneros una obra clasificada en Biografías y memorias, Historia y Cómic y novela gráfica, publicada por Cascaborra el 2026-12-10. Las 64 páginas y el apellido como único título la plantean como retrato gráfico breve de Cisneros.",
+      "texto": "Francisco Jiménez de Cisneros pasa del hábito franciscano a confesor de Isabel la Católica por recomendación del cardenal Mendoza. Gol. Jota y Juan Alvarez condensan esa carrera en 64 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cascaborra edita Cisneros, de Gol. Jota y Juan Alvarez, en tapa dura de 64 páginas, con fecha 2026-12-10. El único formato disponible es ese impreso en castellano, sin tapa blanda ni Kindle entre las opciones.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Arzobispo de Toledo, cardenal y gobernante del reino en dos ocasiones, Cisneros aparece entre devoción y mano dura. El trabajo busca disipar sombras sobre su memoria sin ocultar medidas represivas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Promesa: Antonio Benaiges. El maestro que prometió el mar arranca con una desaparición en julio de 1936; Cisneros retrocede a la corte de Isabel la Católica. Elsa. La huella de Oesterheld (Sillón Orejero) comparte el retrato biográfico en viñetas, con un protagonista muy distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387927363",
+        "isbn-9791388454349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bef7d858dff5fac8",
+  "fuente_hash": "ab0e80a28eba18fc",
   "origen": "meta-web"
 }

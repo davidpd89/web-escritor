@@ -4,46 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adonay Bermúdez firma Esto es lo verdadero como una obra centrada en el arte y el diseño, pensada para quienes buscan una lectura breve de 104 páginas. Publicada por Editora Regional de Extremadura el 2026-12-15, mantiene el foco en su ámbito temático sin añadir datos biográficos ni narrativos.",
+      "texto": "Adonay Bermúdez publica Esto es lo verdadero en Editora Regional de Extremadura, con 104 páginas y ubicación en Arte europeo. Quien sigue publicaciones breves de arte y diseño de esa editora tiene aquí un título concreto de 2026-12-15.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editora Regional de Extremadura edita Esto es lo verdadero en castellano con encuadernación de tapa dura y 104 páginas. El catálogo recoge únicamente esta edición física bajo el ISBN 9788498528947, fechada el 2026-12-15.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "idioma",
-        "formato_edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "isbn13",
+        "genero_amazon",
+        "sinopsis_editorial",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo aparece vinculada a Un viaje por la danza, de Elena Macías, Deli Sánchez: Un viaje por la danza, de Elena Macías, Deli Sánchez. y a American Friends: Una antología de filias artísticas panamericanas: 1, de Alberto Casal González: American Friends: Una antología de filias artísticas panamericanas: 1, de Alberto Casal González. Mientras la primera cruza su materia con la danza y la segunda reúne una antología de filias artísticas panamericanas, Esto es lo verdadero se ciñe a una entrega unitaria de 104 páginas.",
+      "texto": "American Friends: Una antología de filias artísticas panamericanas: 1, de Alberto Casal González, se presenta como antología panamericana. Esto es lo verdadero, de Adonay Bermúdez, es un volumen único de 104 páginas en Editora Regional de Extremadura, sin ese marco antológico.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788498528787",
         "isbn-9791399247213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5faf4b2d40e207d5",
-  "origen": "gemini-web"
+  "fuente_hash": "327c00285463c9e8",
+  "origen": "meta-web"
 }

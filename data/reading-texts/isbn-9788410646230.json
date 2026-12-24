@@ -4,42 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los 464 páginas de misterio y aventuras firmadas por MrBeast y James Patterson corresponden a una obra de ficción extensa en formato impreso. Quien busque no ficción, poesía o un relato breve se aleja de este registro.",
+      "texto": "464 páginas de MrBeast y James Patterson en Harpercollins, dentro de acción y aventura y misterio y thriller. La editorial también lo incluye en narrativa contemporánea y aventuras.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "categorias",
+        "autores",
+        "editorial",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, el volumen de Harpercollins ofrece una lectura física convencional de 464 páginas; en Kindle cabe en el móvil para avanzar a ratos. El audiolibro permite seguir la trama sin pantalla durante trayectos o tareas.",
-      "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "formato_edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con La hora de la araña, de James Patterson, y con Los juegos más peligrosos: la novela gráfica, de MrBeast, James Patterson. Frente a ese título de novela gráfica, Los juegos más peligrosos consta de 464 páginas, y no coincide en el secuestro de Maggie Rose que figura en La hora de la araña.",
+      "texto": "Los juegos más peligrosos: la novela gráfica adapta la misma historia con ilustraciones y 1000 000 000 $ como reclamo. La hora de la araña gira en torno al secuestro de Maggie Rose, caso distinto de James Patterson.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388273001",
-        "isbn-9788410648104"
+        "isbn-9788410648104",
+        "isbn-9791388273001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a10b5ae53ad6704",
-  "origen": "gemini-web"
+  "fuente_hash": "6ad0b080191103f0",
+  "origen": "meta-web"
 }

@@ -3,50 +3,45 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "La construcción cultural del cristianismo es el eje de Mito y discurso en los cristianismos primitivos: Para una filosofía de la construcción cultural cristiana: 5 (Ciencia y religión.). El planteamiento de Eliseo Ferrer se dirige a lectores adultos interesados en examinar filosóficamente los cristianismos primitivos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Mito y discurso en los cristianismos primitivos se presenta vinculado a una filosofía de la construcción cultural cristiana. Star Publishers, S.l. lo incluye en religión y espiritualidad, con Eliseo Ferrer como autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Los mitos y los discursos de los cristianismos primitivos constituyen el objeto de estudio de Eliseo Ferrer. El subtítulo sitúa su tratamiento en la filosofía de la construcción cultural cristiana, mientras que la pertenencia a Ciencia y religión vincula la obra con ese ámbito de reflexión.",
-      "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Star Publishers, S.l. publica este volumen en tapa blanda, con 578 páginas en castellano. La edición corresponde al título identificado con el número 5 de Ciencia y religión. y tiene como fecha de publicación el 22 de diciembre de 2026.",
-      "evidencias": [
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los estudios postseculares. Historia, filosofía y literatura (Plural) comparte con el libro de Eliseo Ferrer el interés por la filosofía y la religión, pero incorpora expresamente la historia y la literatura. La doctrina de la gracia en san Agustín. La luz del 397. La filosofía primera y los misterios revelados (Fuera de Colección) concentra su estudio en el cambio doctrinal de san Agustín en 397, mientras Ferrer plantea una investigación sobre los cristianismos primitivos.",
+      "texto": "Sacrificio y drama del Rey Sagrado: Genealogía, antropología e historia del mito de Cristo: 1 (Ciencia y religión), también de Eliseo Ferrer, comparte serie y atención al mito de Cristo. Este volumen 5 se centra en cristianismos primitivos y construcción cultural cristiana, frente al sacrificio y el Rey Sagrado de aquel.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370381790",
-        "isbn-9788431341824"
+        "isbn-9788412148701"
+      ]
+    },
+    {
+      "modulo": "para_quien",
+      "texto": "Eliseo Ferrer dedica 578 páginas a mito y discurso en los cristianismos primitivos. La colección Ciencia y religión. y Star Publishers, S.l. enmarcan una filosofía de la construcción cultural cristiana.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "9586571778d9615a",
-  "origen": "copilot-web"
+  "fuente_hash": "3d71958de4f9a339",
+  "origen": "meta-web"
 }

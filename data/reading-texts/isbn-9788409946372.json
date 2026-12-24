@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El bosque encantado es el escenario que anuncia Aventuras en el camping, de Sr Beto Martinez. Aventuras y relatos son las etiquetas de una historia de camping con ese bosque como reclamo.",
+      "texto": "Desde los 9 años, Aventuras en el camping: El bosque encantado presenta las vacaciones de Lucas en el Camping Valle Verde como el inicio de una investigación compartida con otros cuatro amigos. Es la primera entrega de una serie y combina exploración, amistad y humor alrededor de una antigua leyenda.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "226 páginas en tapa blanda recogen Aventuras en el camping: El bosque encantado. Beto Martinez lo publica solo en ese formato impreso en castellano.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es de 9 a 17 años y el protagonista, Lucas, tiene nueve. El misterio del Bosque Encantado gira alrededor de una tormenta antigua, pistas y secretos del pasado; la tensión procede de esa investigación y de las preguntas que surgen mientras los amigos exploran.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El verano de 1995 sirve de escenario a una aventura de misterio ambientada en el Camping Valle Verde. Lucas, Marcos, Nico, Sara y Álvaro investigan la leyenda del Bosque Encantado mediante recorridos por los alrededores y relatos de don Julián y Antonio. La narración combina vacaciones, amistad e investigación de sucesos antiguos.",
+      "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "7 cuentos de Lilo & Stitch: Recopilatorio de cuentos también ofrece ficción centrada en personajes reconocibles y varias historias, pero utiliza el formato de recopilación. Aventuras en el camping: El bosque encantado desarrolla una sola investigación protagonizada por cinco amigos durante el verano de 1995, con el Mirador del Roble Viejo como parte del misterio.",
+      "evidencias": [
         "titulo",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387901516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62d9943dea2daea3",
-  "origen": "meta-web"
+  "fuente_hash": "47a1449b57d4106b",
+  "origen": "copilot-web"
 }

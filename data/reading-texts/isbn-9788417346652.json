@@ -4,44 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ensayo Encuentros con libros: 405, firmado por Stefan Zweig, corresponde a quienes leen reflexión literaria breve y numerada. Editorial Acantilado lo publica en castellano con 272 páginas desde el 18 de marzo de 2020.",
+      "texto": "272 páginas de ensayo de Stefan Zweig forman el volumen 405 de Editorial Acantilado. La editorial lo incluye en ensayo, aunque Amazon lo sitúa en Novela.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en rústica de Encuentros con libros: 405 reúne 272 páginas en Editorial Acantilado, sin variantes alternativas listadas en esta ficha. Su identificación corresponde al ISBN 9788417346652.",
-      "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "isbn13"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro del catálogo de Stefan Zweig, Encuentros con libros: 405 se aproxima a Momentos estelares de la humanidad: catorce miniaturas históricas: 64, de Stefan Zweig por el formato de piezas breves reunidas. Difiere de Castellio contra Calvino: Conciencia contra violencia: 48, de Stefan Zweig en que no desarrolla un duelo ideológico prolongado, sino calas ensayísticas de 272 páginas.",
+      "texto": "Tres maestros: Balzac, Dickens, Dostoievski: 101 reúne a Stefan Zweig con Balzac, Dickens y Dostoievski en el nombre. Castellio contra Calvino: Conciencia contra violencia: 48 plantea un enfrentamiento entre Castellio y Calvino.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788495359568",
-        "isbn-9788495359926"
+        "isbn-9788496136847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c2f001fc59b203a",
-  "origen": "gemini-web"
+  "fuente_hash": "f885a08857159e4a",
+  "origen": "meta-web"
 }

@@ -4,35 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana María Romero Yebra pone al pirata Pepe junto a los animales en un cuento infantil de 32 páginas. Ediciones SM lo clasifica como infantil, de modo que el protagonista y ese acompañamiento animal definen la lectura.",
+      "texto": "Pepe protagoniza un libro infantil de 32 páginas de Ana María Romero Yebra en Ediciones SM, clasificado en aprendizaje temprano. Los animales del título marcan el tema concreto frente a otras entregas de Pepe centradas en una princesa o una tortuga.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Ana María Romero Yebra firma El pirata Pepe y los animales en un volumen infantil de 32 páginas de Ediciones SM. Salió el 2023-02-09 en castellano y consta solo en tapa dura, sin tapa blanda, Kindle ni audiolibro citados.",
-      "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pirata Pepe y la tortuga, también de Ana María Romero Yebra, mantiene al mismo pirata y cambia los animales por una tortuga en el título. El pirata Pepe y la princesa: 59 (Cuentos de ahora) desplaza el acompañamiento hacia una princesa y añade el número 59.",
+      "texto": "El pirata Pepe y la tortuga comparte a Pepe y a Ana María Romero Yebra, pero acota el acompañante a una tortuga. El pirata Pepe y la princesa: 59 (Cuentos de ahora) también es de Ana María Romero Yebra y lo ubica en Cuentos de ahora con el número 59.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467539233",
@@ -42,6 +26,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a453243beb52e328",
+  "fuente_hash": "f38bb96a05644db3",
   "origen": "meta-web"
 }

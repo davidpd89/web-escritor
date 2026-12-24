@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en el maltrato como asunto literario y en obras que combinan misterio y reflexión filosófica. Por su temática, se aleja de las lecturas destinadas al entretenimiento infantil o familiar.",
+      "texto": "ESCOMBROS es la entrega numerada 3 de Relatos de un Maltratador, escrita por Jota Camacho y publicada por Cui Bono Editorial el 20 de noviembre de 2026. Sus 350 páginas en tapa blanda se mueven entre filosofía, misterio y ensayo según la clasificación editorial, mientras Amazon lo sitúa en Estudio y trabajo, Universitarios y Humanidades.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta 350 páginas en castellano. Su encuadernación permite disponer de un ejemplar físico para una lectura repartida en varias sesiones, con posibilidad de marcar pasajes relacionados con su dimensión filosófica.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su relación más directa es con RELATOS DE UN MALTRATADOR: No nací sabiendo hacer daño, lo aprendí por el camino: 0. Ambas obras pertenecen a Jota Camacho y comparten la temática del maltrato, aunque sus títulos presentan numeraciones diferentes dentro de ese planteamiento.",
+      "texto": "Relatos de un maltratador: No nací sabiendo hacer daño, lo aprendí por el camino: 0 precede a este tercer volumen de Jota Camacho. El Diario de Carmen: Relatos de un Maltratador (segunda parte): 2 queda entre ambos, con Carmen en el título.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399335224"
+        "isbn-9791399335224",
+        "isbn-9791399335262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3aceaed54dc89e73",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f94da219f147b6bc",
+  "origen": "meta-web"
 }

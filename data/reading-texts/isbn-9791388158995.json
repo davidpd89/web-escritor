@@ -4,43 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Federico Garcia Antonio y Antonio Rodríguez Valdés firman Manual del palero, dentro de sus manuales de Ceiba World Music. Se distingue de la serie del oriate por centrarse en el palero, según el propio título.",
+      "texto": "El palero, no el oriate, protagoniza este manual de 150 páginas de Federico Garcia Antonio y Antonio Rodríguez Valdés. Ceiba World Music lo clasifica en religión, como al resto de su serie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "150 páginas en tapa blanda tiene Manual del palero, de Federico Garcia Antonio y Antonio Rodríguez Valdés, en Ceiba World Music. La edición en castellano, del 2026-12-07, es el único formato disponible, sin Kindle ni audiolibro.",
-      "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "idioma"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual del oriate I abre la serie del oriate de los mismos autores, frente al palero de este manual. El oráculo de Ifa y sus refranes I se ocupa de Ifa y sus refranes, otro asunto dentro del mismo conjunto.",
+      "texto": "Manual del oriate I, Manual del oriate II y Manual del oriate III forman la secuencia numerada sobre el oriate de Federico Garcia Antonio y Antonio Rodríguez Valdés. Este volumen de 150 páginas, publicado por Ceiba World Music dentro de religión, queda fuera de esa numeración porque su figura es el palero.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "editorial",
+        "numero_paginas",
+        "genero_amazon"
       ],
       "enlaces": [
         "isbn-9791388158964",
-        "isbn-9791388158933"
+        "isbn-9791388158971",
+        "isbn-9791388158988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d2172e1f3ed038f",
+  "fuente_hash": "6972cf75dd462720",
   "origen": "meta-web"
 }

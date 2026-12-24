@@ -4,34 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Bob Pop y busca un texto breve de ensayo sobre política y actualidad en castellano. No encaja con quien espera una novela larga o un manual técnico, porque son 96 páginas en formato Minor.",
+      "texto": "Un miércoles de enero (Minor), de Bob Pop, se presenta editorialmente dentro del ensayo y la narrativa contemporánea. Sus 96 páginas y su pertenencia a la colección Minor de Turner permiten identificar una publicación breve, diferenciada de los volúmenes más extensos del autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 96 páginas en la edición de Turner. Ese formato ligero se guarda y transporta sin peso extra y sirve para lectura rápida.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Como las grecas (Serie ENDEBATE), del mismo autor Bob Pop, comparte autoría y enfoque ensayístico breve. Se diferencia en que Un miércoles de enero (Minor) es una entrega de 96 páginas en tapa blanda de Turner, mientras el otro pertenece a la Serie ENDEBATE.",
+      "texto": "Como las grecas (Serie ENDEBATE) es una referencia cercana a Un miércoles de enero (Minor) por la autoría de Bob Pop y su presentación en colecciones editoriales identificadas. La diferencia visible está en esas colecciones: Un miércoles de enero (Minor) pertenece a Minor, de Turner, y consta de 96 páginas, mientras que Como las grecas (Serie ENDEBATE) se identifica con la serie ENDEBATE.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419951380"
@@ -40,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54ccc881cc329a2c",
-  "origen": "meta-web"
+  "fuente_hash": "20d8a9622b8cf431",
+  "origen": "copilot-web"
 }

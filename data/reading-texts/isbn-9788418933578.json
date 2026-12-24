@@ -4,36 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memorias de Stefan Zweig publicadas por Editorial Alma en octubre de 2023, pensadas para lectores adultos atraídos por el testimonio vital y la historia europea. El título El mundo de ayer (Clásicos ilustrados) reúne 416 páginas en una edición ilustrada vinculada a su recorrido autobiográfico.",
+      "texto": "El mundo de ayer (Clásicos ilustrados), de Stefan Zweig, ocupa 416 páginas en Editorial Alma y la editorial lo incluye en narrativa contemporánea. Su publicación editorial es del 5 de octubre de 2023, en tapa dura.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 416 páginas y encuadernación en tapa dura, la edición de Editorial Alma corresponde al formato Tapa dura registrado en el catálogo. Su registro editorial figura como Tapa dura · Editorial Alma, publicado en octubre de 2023.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "fecha_publicacion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El mundo de ayer: memorias de un europeo: 44, de Stefan Zweig, esta entrega añade la etiqueta Clásicos ilustrados y fija 416 páginas en Editorial Alma. Con Magallanes, de Stefan Zweig comparte autor y catálogo, pero cambia el enfoque de memorias propias por una figura histórica distinta.",
+      "texto": "Magallanes nombra a Magallanes como centro de esa lectura de Stefan Zweig. El mundo de ayer: memorias de un europeo: 44 comparte obra, pero no se presenta como Clásicos ilustrados.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788494966859",
@@ -44,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4871740702783438",
-  "origen": "gemini-web"
+  "fuente_hash": "7b2fe60219cc9bef",
+  "origen": "meta-web"
 }

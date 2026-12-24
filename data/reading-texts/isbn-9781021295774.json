@@ -4,34 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Description Genealogica Y Historical De La Ilustre Casa De Sousa... de Anónimo encaja con quien investiga historia genealógica en un volumen de 554 páginas. No encaja con quien busca ficción breve o divulgación general de pocas páginas.",
+      "texto": "La Ilustre Casa De Sousa centra esta descripción genealógica e histórica de Anónimo, clasificada en Historia. Sus 554 páginas piden una consulta pausada de linajes y antecedentes familiares, no una lectura breve sobre un episodio concreto.",
       "evidencias": [
         "titulo",
         "autores",
+        "genero_amazon",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Description Genealogica Y Historical De La Ilustre Casa De Sousa... de Anónimo se presenta en tapa blanda con 554 páginas en castellano, editado por Legare Street Press. Por su extensión y su materia de historia, funciona como volumen de consulta para leer por capítulos con marcapáginas; es el único formato disponible listado.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cronicon Mayoricense: Noticias Y Relaciones Históricas De Mallorca Desde 1229 Á 1800 ......, Description Genealogica Y Historical De La Ilustre Casa De Sousa... comparte autoría de Anónimo y tema de historia con mirada documental. Uno traza linaje nobiliario, el otro recoge noticias de Mallorca, ambos en tapa blanda y tono de crónica.",
+      "texto": "Frente a Cronicon Mayoricense: Noticias Y Relaciones Históricas De Mallorca Desde 1229 Á 1800 ......, también de Anónimo, aquí el eje es una casa ilustre y su genealogía. Aquel otro título ordena noticias de Mallorca entre 1229 y 1800, mientras este sigue la trayectoria de la Casa De Sousa.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781021181862"
@@ -40,6 +28,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c661eca4256246f1",
+  "fuente_hash": "c7af2e8d4f1059e9",
   "origen": "meta-web"
 }

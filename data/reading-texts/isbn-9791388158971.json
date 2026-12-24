@@ -4,42 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual del oriate II presupone interés por la función del oriate y por continuar una serie ya iniciada. El título lo identifica como el n.º II, firmado por Federico Garcia Antonio y Antonio Rodríguez Valdés.",
+      "texto": "Segundo manual del oriate de Federico Garcia Antonio y Antonio Rodríguez Valdés, con 150 páginas en Ceiba World Music. Su lugar entre el I y el III importa para seguir la serie en orden.",
       "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Manual del oriate II pertenece a la serie de Federico Garcia Antonio y Antonio Rodríguez Valdés publicada por Ceiba World Music el 7 de diciembre de 2026. Tiene 150 páginas en tapa blanda y castellano, sin alternativa digital entre los formatos disponibles.",
-      "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
         "editorial",
-        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual del oriate I precede a este volumen dentro de la misma serie sobre el oriate. Manual del palero conserva el carácter de manual y los autores, pero cambia el destinatario nombrado en el título.",
+      "texto": "Manual del oriate I va antes y Manual del oriate III va después, ambos de los mismos autores. Esa posición intermedia distingue este tomo de Manual del palero, centrado en otra figura.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
         "autores"
       ],
       "enlaces": [
         "isbn-9791388158964",
+        "isbn-9791388158988",
         "isbn-9791388158995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86ff28541ca165e6",
+  "fuente_hash": "99bc4b1f20142dc5",
   "origen": "meta-web"
 }

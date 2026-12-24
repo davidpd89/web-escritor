@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 88 páginas en formato de cómic y novela gráfica, 300 Miller de MILLER,FRANKIVARLEY,LYNN se dirige a lectores que buscan una entrega compacta publicada el 16 de diciembre de 2026. Su brevedad lo sitúa lejos de los tomos extensos del género.",
+      "texto": "MILLER,FRANKIVARLEY,LYNN firman 300 Miller, cómic clasificado como histórico y biográfico por Norma Editorial. Sus 88 páginas lo hacen una lectura breve frente a series afines como Las aguilas de Roma 4 o Issak 17, que ya van numeradas. Se publica en castellano y solo consta en tapa blanda.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "genero_amazon",
+        "editorial",
         "numero_paginas",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 88 páginas en tapa blanda, la edición de 300 Miller de Norma Editorial (publicada el 16 de diciembre de 2026 e identificada con el ISBN 9788467981469) concentra todo el catálogo disponible para este título. No constan variantes en tapa dura, Kindle ni audiolibro en castellano.",
+      "modulo": "lecturas_afines",
+      "texto": "Las aguilas de Roma 4 lleva Roma y el número 4 en el título, frente a las 88 páginas de 300 Miller. 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja se presenta como segunda parte.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13",
-        "idioma"
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788467984958",
+        "isbn-9788467985542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7d2f57dfac77cbc",
-  "origen": "gemini-web"
+  "fuente_hash": "439cdf0665e52dce",
+  "origen": "meta-web"
 }

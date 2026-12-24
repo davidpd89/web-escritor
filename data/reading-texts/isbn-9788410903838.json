@@ -4,54 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stefan Zweig concentra en Veinticuatro horas en la vida de una mujer: Edición con prólogo y notas un relato breve de 112 páginas centrado en un lapso decisivo. Resulta adecuado para quienes prefieren piezas cortas con contexto editorial antes que novelas extensas.",
+      "texto": "Stefan Zweig concentra en 112 páginas una ficción literaria y femenina según su clasificación en novela contemporánea. Veinticuatro horas en la vida de una mujer: Edición con prólogo y notas se lee como pieza breve, no como novela extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Letra Minúscula edita este volumen de 112 páginas en castellano, publicado el 29 de agosto de 2025, con prólogo y notas. El aparato crítico acompaña al texto de Stefan Zweig dentro de una tirada en tapa blanda.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única opción recogida para Veinticuatro horas en la vida de una mujer: Edición con prólogo y notas, con 112 páginas de Editorial Letra Minúscula. Tampoco figuran alternativas digitales ni en audio asociadas a esta referencia.",
+      "texto": "Prólogo y notas distinguen esta salida de Editorial Letra Minúscula frente a otras de Veinticuatro horas en la vida de una mujer. Publicada el 29 de agosto de 2025 en castellano, suma ese aparato a las 112 páginas de Stefan Zweig.",
       "evidencias": [
         "titulo",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Veinticuatro horas en la vida de una mujer: 6 corresponde al mismo título de Stefan Zweig pero sin el prólogo y las notas explicitados en esta edición de 112 páginas. Amok mantiene la prosa breve del autor, aunque traslada el conflicto a un marco narrativo distinto del episodio de veinticuatro horas.",
+      "texto": "Carta de una desconocida: Edición con prólogo y notas comparte autor y el mismo tipo de edición anotada en el título. Amok, también de Stefan Zweig, aparece sin esa mención a prólogo y notas, así que la comparación es de obra breve frente a obra breve.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788495359391",
+        "isbn-9788410392540",
         "isbn-9781021186362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8949882d606752f",
-  "origen": "gemini-web"
+  "fuente_hash": "4041926d4a0f3d3a",
+  "origen": "meta-web"
 }

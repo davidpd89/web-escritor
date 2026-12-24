@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La oculta felicidad, de Isabel Yáñez Fenoy, pertenece a la narrativa contemporánea. El título introduce la felicidad como concepto central, con el matiz de algo oculto, mientras que su clasificación editorial la sitúa dentro de la ficción contemporánea. Grupo Editorial Arcanas publica esta obra en castellano.",
+      "texto": "Una voz en primera persona se confiesa mientras destapa a otros protagonistas en la novela de Isabel Yáñez Fenoy. Grupo Editorial Arcanas la incluye en narrativa contemporánea, con 184 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "editorial",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 184 páginas de La oculta felicidad se presentan en tapa blanda en la edición de Grupo Editorial Arcanas. El volumen está publicado en castellano y lleva fecha editorial del 14 de diciembre de 2026. Esta edición corresponde a la obra de Isabel Yáñez Fenoy.",
+      "modulo": "encaje_documentado",
+      "texto": "Una visión premonitoria y cierta sensualidad abren La oculta felicidad antes de que una voz en primera persona se confiese y escrute a los demás. Cuando la tragedia parece cebarse en algunos protagonistas, la historia gira hacia otros personajes y destinos. El final queda abierto para que quien lee lo interprete y lo cierre, buscando su complicidad.",
       "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas) gira en torno al adulterio de Anna Karénina. La oculta felicidad usa una confesión en primera persona y un final abierto de Isabel Yáñez Fenoy.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491058397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91061aae70f536fb",
-  "origen": "copilot-web"
+  "fuente_hash": "d041744b41e9918d",
+  "origen": "meta-web"
 }

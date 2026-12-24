@@ -4,41 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles y aficionados a la ciencia ficción narrada mediante viñetas que buscan una lectura extensa. Sus 576 páginas lo alejan de quienes prefieren cómics breves o novelas de ciencia ficción escritas exclusivamente en prosa.",
+      "texto": "Antonio Segura firma este tomo integral de 576 páginas de ciencia ficción postapocalíptica, indicado a partir de 16 años. Resulta adecuado para quienes buscan supervivencia en ruinas y desiertos en un volumen único de tapa dura.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "edad_recomendada",
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 576 páginas de cómic en un único volumen. La encuadernación rígida favorece su conservación durante las relecturas y su almacenamiento en una colección, aunque la extensión hace más cómoda la lectura sobre una superficie de apoyo.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 16 años, la obra plantea un entorno de tribus enfrentadas y supervivencia sin ley civilizada. El tono crudo y el volumen de 576 páginas piden un lector juvenil avanzado o adulto habituado a la ciencia ficción dura.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Devir publica la saga completa en un volumen integral basado en escaneos recientes de las planchas de José Ortiz. En Amazon, el 2026-12-23 constaba como nº 1135 en Novelas gráficas de ciencia ficción y nº 22446 en Libros juveniles.",
+      "evidencias": [
+        "editorial",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Burton & Cyb (Cómic Gold) y Kraken permiten ampliar la lectura de la obra de Antonio Segura desde títulos distintos. Frente a estas alternativas del mismo autor, Hombre integral (José Ortiz): 1 ofrece una edición de ciencia ficción de 576 páginas en tapa dura, un rasgo relevante para quienes buscan volúmenes extensos.",
+      "texto": "Frente a Hombre vol. 1 de 2, de Antonio Segura y Hombre vol. 2 de 2, de Antonio Segura, José Ortiz, esta edición reúne el conjunto en un solo tomo integral. Respecto a Kraken, de Antonio Segura, desplaza el foco desde el autor compartido hacia un escenario de desierto y ruinas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370520144",
+        "isbn-9788410330351",
+        "isbn-9788419972965",
         "isbn-9791388003042"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e8cd87f2dc2f232",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f04056035cb0c3ec",
+  "origen": "gemini-web"
 }

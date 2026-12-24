@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spider-Man y los equipos titánicos llegan en formato de primer cómic, según identifica el título como el n.º 3. Quien prefiera un cuento narrado sin viñetas o una lectura extensa tiene aquí 64 páginas de cómic.",
+      "texto": "Sesenta y cuatro páginas de viñetas estructuran Spider-Man. Equipos titánicos: Mi primer cómic 3, obra de Disney editada por Libros Disney el 2026-07-22 en tapa dura. Su ruta Infantil y juvenil > Edad sin indicar > Cómic y novela gráfica lo sitúa como un cómic de aventuras pensado para el público infantil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 64 páginas se conservan y se regalan mejor en tapa dura, con el cómic completo en papel. En Kindle, Spider-Man. Equipos titánicos: Mi primer cómic 3 se lleva en el móvil o la tableta sin cargar el volumen.",
-      "evidencias": [
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Toy Story 5. La novela gráfica también traslada una historia de Disney al formato cómic. La diferencia está en el protagonista y en la serie: aquí manda Spider-Man y el título lo identifica como el n.º 3 de Mi primer cómic.",
+      "texto": "Se aproxima a Toy Story 5. La novela gráfica, de Disney por el soporte de historieta infantil, y a Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney), de Disney como puerta de entrada al medio. Se separa de Spider-Man. Equipos titánicos: Mi primer cómic 3 el planteamiento de 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, de Disney, organizado como recopilación de cuentos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387902285"
+        "isbn-9788419487704",
+        "isbn-9788419487889",
+        "isbn-9791387902285",
+        "isbn-9791387901516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8a7f0d71b7a550b",
-  "origen": "meta-web"
+  "fuente_hash": "6b32b700e62d9b01",
+  "origen": "gemini-web"
 }

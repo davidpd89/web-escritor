@@ -4,31 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sally ocupa el centro de este libro de Pesadilla antes de Navidad, presentado como un diario. La propuesta se dirige al público infantil interesado en conocer ese universo a través de un personaje concreto y de una obra de 208 páginas, más extensa que los cuentos breves de la misma temática.",
+      "texto": "Con 208 páginas dentro de la ficción literaria y la fantasía de Disney, Pesadilla antes de Navidad. El diario de Sally encaja con lectores infantiles que prefieren una extensión media frente al cuento breve. La edición de Libros Disney salió el 2026-09-30 bajo el sello de Disney.",
       "evidencias": [
         "titulo",
+        "autores",
+        "genero_amazon",
         "numero_paginas",
-        "categorias",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pesadilla antes de Navidad. El diario de Sally tiene una edición de 208 páginas en tapa dura publicada por Libros Disney y también figura en formato Kindle. La tapa dura corresponde a la edición impresa descrita en castellano; Kindle constituye la alternativa digital de este mismo título.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Gravity Falls. Diario 3 (Disney. Gravity Falls) comparte con El diario de Sally la presentación mediante un diario, aunque pertenece al universo de Gravity Falls y no al de Pesadilla antes de Navidad. Pesadilla antes de Navidad. Cine en casa: Cuento y proyector mantiene la misma ambientación de referencia, pero sustituye el enfoque de diario por un cuento con proyector.",
+      "texto": "A diferencia de Pesadilla antes de Navidad. Cine en casa: Cuento y proyector, Pesadilla antes de Navidad. El diario de Sally amplía el espacio hasta 208 páginas sin depender de proyector. Con Gravity Falls. Diario 3 (Disney. Gravity Falls) comparte el formato de diario en el catálogo de Disney, aunque se centra en Sally.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -39,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fedb87841f76204",
-  "origen": "copilot-web"
+  "fuente_hash": "f7a2057e4682a81c",
+  "origen": "gemini-web"
 }

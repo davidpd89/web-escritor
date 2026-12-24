@@ -4,31 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mundo de ayer: Memorias de un europeo (Clásicos) reúne 512 páginas de Stefan Zweig, dirigido a quienes buscan memorias extensas con vocación de fondo en castellano. Su extensión sitúa la lectura en un registro sostenido.",
+      "texto": "Memorias de un europeo es el eje de las 512 páginas de Stefan Zweig en Arpa Editores, dentro de Clásicos. Biografías y memorias, ensayo e historia son los ámbitos que le asigna la editorial, en castellano y en tapa blanda o Kindle. Frente a María Estuardo: 263, aquí el centro es la propia trayectoria de Stefan Zweig.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Arpa Editores publica esta edición en Tapa blanda con 512 páginas, fechada el 2025-05-07. El catálogo solo contempla este formato para la referencia, sin edición en tapa dura ni soporte electrónico.",
-      "evidencias": [
         "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En relación con El mundo de ayer: memorias de un europeo: 44, de Stefan Zweig: El mundo de ayer: memorias de un europeo: 44, de Stefan Zweig, mantiene el mismo relato autobiográfico bajo el sello de Arpa Editores y 512 páginas. Frente a María Estuardo: 263, de Stefan Zweig: María Estuardo: 263, de Stefan Zweig, desplaza el foco desde la biografía histórica hacia la propia trayectoria del autor.",
+      "texto": "María Estuardo: 263 es otro título de Stefan Zweig centrado en una figura histórica nombrada. El mundo de ayer: memorias de un europeo: 44 comparte autor y memorias, con otra numeración editorial.",
       "evidencias": [
         "afines_catalogo",
-        "editorial",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788495359490",
@@ -39,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "563a3c2002f65758",
-  "origen": "gemini-web"
+  "fuente_hash": "62e90bcba2312c6d",
+  "origen": "meta-web"
 }

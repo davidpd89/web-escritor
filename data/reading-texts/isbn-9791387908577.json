@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "146 páginas bastan para plantear El lirio negro, de Eduardo Oller, como misterio concentrado y no como novela extensa. Oblicuas lo publicó el 9 de diciembre de 2026 en castellano, dentro de Misterio y thriller. El lirio del título es la imagen que identifica esta intriga breve frente a relatos de saga.",
+      "texto": "Eduardo Oller firma El lirio negro, novela de misterio de 146 páginas en Oblicuas. Su extensión breve y el lirio negro del título lo sitúan para quien busca un thriller corto en castellano.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
         "autores",
         "editorial",
-        "sinopsis_editorial",
-        "categorias"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la presentación de Oblicuas para El lirio negro, fechada el 9 de diciembre de 2026. El volumen suma 146 páginas en castellano y los formatos disponibles se limitan a esa encuadernación. Quien busque Kindle o audiolibro no encuentra esas vías en esta edición.",
+      "modulo": "lecturas_afines",
+      "texto": "Cuervo negro, de Ann Cleeves, comparte el negro y el misterio, pero cambia lirio por cuervo y autor por Ann Cleeves. Angel negro (FICCIÓN), de Manuel Gago, también juega con lo negro; El lirio negro es de Eduardo Oller y se queda en 146 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788417302276",
+        "isbn-9788410424098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6682497d0690441",
+  "fuente_hash": "067fe4df89e6c4f2",
   "origen": "meta-web"
 }

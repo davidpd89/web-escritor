@@ -4,45 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ora Pro nobis une misterio y thriller con narrativa juvenil en 218 páginas de Rafael Marín Trechera. Apache Libros lo incluye en Habeas corpus, la misma colección citada para Memento mori entre los títulos afines.",
+      "texto": "Apache Libros publica Ora Pro nobis (Habeas corpus) como novela de terror de Rafael Marín Trechera, en 218 páginas. Su clasificación editorial añade misterio y novela juvenil, una combinación que conviene tener presente frente a un terror sin esa segunda etiqueta.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "218 páginas en tapa blanda componen el volumen de Habeas corpus firmado por Rafael Marín Trechera. Apache Libros lo publicó en castellano el 2018-10-15, sin Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
+        "genero_amazon",
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Memento mori (Habeas Corpus), de Rafael Marín Trechera, comparte autor, colección Habeas Corpus y título en latín con Ora Pro nobis (Habeas corpus). Mobtel (Sin coleccion) se aparta por su título de una sola palabra y por figurar sin colección.",
+      "texto": "Memento mori (Habeas Corpus) comparte con Ora Pro nobis (Habeas corpus) autor, Apache Libros y la mención Habeas Corpus en el título. La diferencia visible está en la clasificación: este se anuncia como terror y aquel como fantasía, con 218 páginas frente a una extensión distinta en el otro volumen.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "genero_amazon",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412130706",
-        "isbn-9788494351600"
+        "isbn-9788412130706"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "150cf52f5bacd65b",
+  "fuente_hash": "4a33938af14ce644",
   "origen": "meta-web"
 }

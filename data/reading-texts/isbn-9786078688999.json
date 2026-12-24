@@ -4,39 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enoc da título a El libro de Enoc, atribuido a Anónimo y publicado por Aroha. Quien busca ese libro concreto dentro de religión y espiritualidad lo distingue de otros textos bíblicos por el nombre de Enoc.",
+      "texto": "Enoc es el nombre que centra estas 212 páginas que Aroha publicó el 2025-08-15 dentro de religión y espiritualidad. Anónimo figura como autor, sin un autor moderno que firme un ensayo sobre el tema. Su ubicación en Historia y ensayo > Religión lo sitúa junto a textos religiosos, no junto a narrativa contemporánea.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "212 páginas tiene el impreso de Aroha en Tapa blanda, fechado el 2025-08-15. También figuran Kindle y Audiolibro, así que El libro de Enoc puede leerse en papel o en digital y escucharse.",
-      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
         "editorial",
-        "formatos_disponibles",
         "fecha_publicacion",
-        "titulo"
+        "genero_amazon",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Epístolas Católicas De Santiago, San Pedro, San Juan Y De San Judas Tadeo, de Anónimo, agrupa epístolas de varios autores nombrados. El libro de Enoc se concentra en Enoc y no se presenta como colección de cartas.",
+      "texto": "Epístolas Católicas De Santiago, San Pedro, San Juan Y De San Judas Tadeo reúne textos atribuidos a Santiago, San Pedro, San Juan y San Judas Tadeo, frente al nombre único de Enoc. Curso Superior De Religion plantea un curso de religión, mientras El libro de Enoc se presenta como libro singular de 212 páginas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
+        "isbn-9781021250063",
         "isbn-9781021293022"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "132633150a70fb37",
+  "fuente_hash": "a3c70fde11075cf3",
   "origen": "meta-web"
 }

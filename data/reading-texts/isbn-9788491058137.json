@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Homero y la Ilíada ocupan 568 páginas de Penguin Clásicos en Ediciones Conmemorativas, en tapa dura. La editorial la sitúa entre clásicos, historia y narrativa contemporánea. Frente a Pack Homero (contiene: La odisea | La Ilíada) (Ediciones Conmemorativas), este tomo trae solo la Ilíada.",
+      "texto": "Homero en 568 páginas ocupa el centro de esta Ilíada de Penguin Clásicos, en Literatura antigua y medieval y Poesía épica. La fecha del 11 de junio de 2026 y la colección Ediciones Conmemorativas sitúan su lectura.",
       "evidencias": [
         "autores",
-        "titulo",
         "numero_paginas",
+        "titulo",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Ediciones Conmemorativas distingue esta Ilíada especial conmemorativa de Penguin Clásicos, publicada el 2026-06-11. Frente a un pack con La odisea, aquí el volumen se centra solo en Ilíada y suma 568 páginas.",
+      "evidencias": [
+        "titulo",
         "editorial",
-        "edicion",
-        "sinopsis_editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pack Homero (contiene: La odisea | La Ilíada) (Ediciones Conmemorativas) añade La odisea a esta Ilíada sola. ILÍADA Liberada (edición portátil) ofrece el mismo título de Homero en edición portátil.",
+      "texto": "Pack Homero (contiene: La odisea | La Ilíada) (Ediciones Conmemorativas) reúne los dos poemas, mientras esta Ilíada conmemorativa va sola. ILÍADA Liberada (edición portátil) ofrece el mismo título de Homero en edición portátil, no conmemorativa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788491058144",
@@ -30,10 +38,7 @@
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "14c9ed0a970be1e8",
   "origen": "meta-web"

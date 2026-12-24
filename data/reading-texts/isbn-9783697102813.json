@@ -1,34 +1,41 @@
 {
   "id": "isbn-9783697102813",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes desean mover ahorros de una cuenta pasiva hacia fondos y ETF hallan en Sebastian Kopischke una guía centrada en rentabilidad, seguridad y liquidez. Parte de la experiencia en asesoría bancaria para ordenar objetivos de inversión.",
+      "texto": "Sebastian Kopischke parte de cero para quien empieza a invertir y quiere fijar objetivos personales. En 54 páginas trata seguridad, rentabilidad, liquidez, jubilación y errores de inversor novato.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "54 páginas en tapa blanda y castellano es la única edición disponible de Lucid Page Media para este manual de Sebastian Kopischke, fechada el 18 de diciembre de 2026. Ese volumen breve concentra la comparativa entre fondos y ETF, el triángulo de liquidez, rentabilidad y seguridad, y diez fallos de principiante en una consulta rápida. Si buscas un desarrollo exhaustivo de carteras o apéndices técnicos, su extensión acotada se queda en lo operativo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Fondos frente a ETF ocupan el núcleo, junto a clases de riesgo y tipos de fondos. También aparecen coste medio, interés compuesto y 10 errores que evitar como inversor novato.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles",
+        "titulo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Invertir para principiantes y patrimonio a largo plazo: Invierte con cabeza y crea patrimonio paso a paso con las 4 opciones clásicas plantea 4 opciones clásicas, mientras Sebastian Kopischke compara fondos y ETF. Tu plan vital para tu Independencia Financiera: Solo si crees que es posible, será inevitable pone el acento en Independencia Financiera.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9783697102516",
+        "isbn-9788494898365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "763a8242102e551e",
-  "origen": "gemini-web"
+  "fuente_hash": "c92f75e3a7082a1c",
+  "origen": "meta-web"
 }

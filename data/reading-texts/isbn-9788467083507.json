@@ -4,45 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este misterio de Agatha Christie en 256 páginas conecta con quienes leen la Biblioteca Agatha Christie en español. Sirve a quien prefiere una novela breve de intriga sin el peso de ediciones especiales.",
+      "texto": "El interés por los misterios criminales de Agatha Christie es el principal criterio de lectura de Asesinato en el campo de golf (Biblioteca Agatha Christie). Booket incluye este título en su oferta de narrativa de misterio en castellano.",
       "evidencias": [
+        "titulo",
         "autores",
-        "titulo",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Booket ofrece Asesinato en el campo de golf (Biblioteca Agatha Christie) en tapa blanda y en Kindle, con el impreso en formato de bolsillo de 256 páginas. La edición de bolsillo («Libro de bolsillo · Booket») fija la fecha de publicación en 2026-09-23 y comparte el recuento de 256 páginas con la ficha impresa. Si quieres cotejar el volumen físico antes de comprar, el ISBN 9788467083507 y el sello de Booket delimitan esa tirada frente a la lectura en Kindle.",
-      "evidencias": [
         "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "edicion",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dialoga con El misterio de las siete esferas (Biblioteca Agatha Christie) por pertenecer al mismo sello de Agatha Christie y a la misma línea de catálogo. A diferencia de Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie), articulado en doce relatos, aquí se lee en 256 páginas bajo Booket.",
+      "texto": "Dentro de la narrativa criminal de Agatha Christie, Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie) ofrece una alternativa organizada en narraciones breves. Asesinato en el campo de golf (Biblioteca Agatha Christie) presenta un título individual de misterio centrado en un asesinato.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9788467085082",
         "isbn-9788408325680"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9860651b842ed357",
-  "origen": "gemini-web"
+  "fuente_hash": "27d84ed0ed329022",
+  "origen": "chatgpt-web"
 }

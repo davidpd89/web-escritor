@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adivinanza, de Juan Carlos Suñén García-Vaquero, pertenece al ámbito de la poesía. Su publicación bajo el sello Juan Carlos Suñén y su clasificación poética lo sitúan entre las obras literarias de este género.",
+      "texto": "Juan Carlos Suñén García-Vaquero, poeta desde los años ochenta, mira la historia de su generación y una naturaleza en relación musical. Son 156 páginas con variaciones políticas, humorísticas, dramáticas y oníricas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Adivinanza cuenta con 156 páginas en tapa blanda y está publicado en castellano. La edición figura bajo el sello Juan Carlos Suñén, con fecha del 12 de diciembre de 2026, dentro del ámbito de la poesía.",
+      "modulo": "encaje_documentado",
+      "texto": "Poesía del siglo XXI y del siglo XX son las dos rutas de Adivinanza, de Juan Carlos Suñén García-Vaquero, poeta que empezó a publicar en los años ochenta. Estuvo en el nº 34 en Poesía del siglo XXI y en el nº 52 en Poesía del siglo XX el 2026-12-23. Su materia une historia de una generación, naturaleza en relación musical y variaciones políticas, humorísticas, dramáticas y oníricas.",
       "evidencias": [
+        "genero_amazon",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "autores",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuerpo, feminidad y ocupación: Antología de poetas palestinas contemporáneas (POESIA) reúne a poetas palestinas contemporáneas. Adivinanza es obra individual de Juan Carlos Suñén García-Vaquero sobre su generación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387604752"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf1b44591bb58a79",
-  "origen": "copilot-web"
+  "fuente_hash": "eb0dddfec772e99b",
+  "origen": "meta-web"
 }

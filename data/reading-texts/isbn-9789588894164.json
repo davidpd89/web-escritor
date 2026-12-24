@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes estudian la producción periodística de Gabriel García Márquez encuentran en este volumen una lectura de 920 páginas. Su clasificación dentro del ensayo y los relatos amplía el interés del libro al ámbito literario.",
+      "texto": "920 páginas, número 2 de 5 de OBRA PERIODÍSTICA: Gabriel García Márquez publica en El Espectador de Bogotá durante 1954 y 1955. Jaques Gilard recopila esos artículos para quien sigue su etapa periodística por orden.",
       "evidencias": [
-        "autores",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Camus y Hemingway aparecen entre las lecturas cuyas consecuencias se notan en estos textos escritos en caliente. Reflexión y análisis de hechos conviven con una ambición de contar que supera la información inmediata.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De Europa y América: 1955-1960 / From Europe and America: 1955-1960: 3 (OBRA PERIODÍSTICA) continúa la producción periodística de Gabriel García Márquez en una etapa marcada por experiencias políticas. Los periodos de ambos volúmenes coinciden parcialmente en 1955.",
+      "texto": "Textos costeños: 1948-1952 / Coastal Texts: 1948-1952: 1 (OBRA PERIODÍSTICA), de Gabriel García Márquez, cubre de mayo de 1948 a diciembre de 1952. Entre cachacos: 1954-1955 / Among the Cachacos: 1954-1955: 2 (OBRA PERIODÍSTICA) avanza a El Espectador de Bogotá en 1954 y 1955.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9789585863729"
+        "isbn-9789588894287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "851fba416776b745",
-  "origen": "chatgpt-web"
+  "fuente_hash": "60064b88787402d3",
+  "origen": "meta-web"
 }

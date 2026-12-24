@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aprender a empezar se sitúa en el ámbito del arte y el diseño, con una orientación editorial que también incluye el ensayo. Berta Bardí-Milà, Anna Clivillé y Daniel García Escudero firman esta publicación de Recolectores Urbanos, de 84 páginas.",
+      "texto": "Iniciación arquitectónica sin método único es el punto de partida de Berta Bardí-Milà, Anna Clivillé y Daniel García Escudero. Quien empieza arquitectura o la enseña y busca tradiciones de aprendizaje, no ejercicios cerrados, tiene aquí 84 páginas sobre ese comienzo.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Forma, materia, arquitectura precedente, experiencia y significado aparecen como apoyos distintos para aprender. Abstracción, contexto, cuerpo y técnica se contrastan sin clasificar ejercicios iniciales ni eliminar la dificultad.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 84 páginas de Aprender a empezar están publicadas en tapa blanda por Recolectores Urbanos. Es una edición en castellano, identificada con el ISBN 9791399289121 y fechada el 14 de diciembre de 2026.",
+      "modulo": "lecturas_afines",
+      "texto": "Jida 13 comparte docencia e innovación en arquitectura, con el Research by Design como marco. Aprender a empezar reconstruye tradiciones de iniciación en 84 páginas; Jida 13 es el decimotercer volumen de Textos de Arquitectura, Docencia e Innovación.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412957549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "849370a68290e50b",
-  "origen": "copilot-web"
+  "fuente_hash": "264e8281056a924f",
+  "origen": "meta-web"
 }

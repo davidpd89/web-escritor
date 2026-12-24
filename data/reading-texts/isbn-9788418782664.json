@@ -4,36 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien busca un texto breve de Bob Pop en clave poética con 56 páginas en castellano. Quien espere novela larga o ensayo extenso no encajará, porque la editorial lo incluye en poesía y en la colección Libros inútiles.",
+      "texto": "De cuerpo presente: 37 (Libros inútiles) pertenece a la producción poética de Bob Pop, dentro de la colección Libros inútiles. Sus 56 páginas delimitan una obra breve, publicada por Ediciones la Uña Rota, cuya clasificación editorial es poesía.",
       "evidencias": [
         "titulo",
         "autores",
+        "genero_amazon",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 56 páginas en castellano de Ediciones la Uña Rota en edición de tapa blanda; el formato fino invita a lectura concentrada y cabe en cualquier bolsillo. Publicada el 8 de abril de 2025 sin tapa dura, se guarda en papel y se relee rápido.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Como las grecas (Serie ENDEBATE), también breve, pero cambia de sello y de género hacia poesía. Frente a Días Ajenos: Otoño · Invierno, este título reduce la extensión y apuesta por la forma poética.",
+      "texto": "Días Ajenos: Otoño · Invierno comparte con De cuerpo presente: 37 (Libros inútiles) la autoría de Bob Pop. La diferencia documentada es la identificación editorial: De cuerpo presente pertenece a Libros inútiles, tiene 56 páginas y está clasificado como poesía; Días Ajenos: Otoño · Invierno se identifica por su división estacional.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
-        "autores"
+        "genero_amazon",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788419951380",
         "isbn-9788412011548",
         "isbn-9788412011562"
       ]
@@ -41,6 +32,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b671058c7b723161",
-  "origen": "meta-web"
+  "fuente_hash": "0239ffa8dd54d1b5",
+  "origen": "copilot-web"
 }

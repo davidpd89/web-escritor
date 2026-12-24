@@ -4,36 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee filosofía y ensayo sobre la obra de arte y su reproducibilidad técnica, en el texto de Walter Benjamin. No encaja con quien busca una historia general del arte sin ese enfoque teórico.",
+      "texto": "Walter Benjamin y la reproducibilidad técnica de la obra de arte ocupan 304 páginas en la colección LECTURAS DE FILOSOFÍA de Abada Editores. Amazon lo ubica en Estudio y trabajo, Universitarios y Humanidades, y la editorial en filosofía y ensayo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es Tapa blanda, con 304 páginas para leer y subrayar en papel. Es el formato a elegir si se quiere llevar el ensayo en la mochila sin depender de una pantalla.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Obra completa, también de Walter Benjamin, por autoría compartida. Se diferencia en el alcance: este libro se concentra en la obra de arte en la época de su reproducibilidad técnica.",
+      "texto": "Obra completa, de Walter Benjamin, forma parte de la traducción al español de la edición más completa de sus obras, un alcance mayor que este título concreto sobre reproducibilidad técnica. Ser-Arte (LECTURAS DE HISTORIA DE LAS IDEAS), de Juna Miguel Hernández León, comparte el terreno del arte desde otra colección y otro autor.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387521530"
+        "isbn-9791387521530",
+        "isbn-9791387521370"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0a80b5319555086",
+  "fuente_hash": "22a65c8506e80598",
   "origen": "meta-web"
 }

@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en el ensayo histórico y la antropología, quienes buscan entender la evolución de la humanidad. No encaja con lectores de narrativa de ficción o con aquellas personas que prefieren biografías literarias sin enfoque analítico global.",
+      "texto": "Sapiens. De animales a dioses y Nexus forman un estuche de Yuval Noah Harari centrado en la historia humana y las redes de información. La combinación reúne una breve historia de la humanidad con otra que recorre las redes de información desde la Edad de Piedra hasta la IA, dentro del ensayo histórico y científico.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se diferencia de «Nexus: Una breve historia de las redes de información desde la Edad de Piedra hasta la IA (Best Seller | Ficción)» al abarcar una visión global de la humanidad en vez de centrarse exclusivamente en las redes de información. Comparte con «Sapiens. De animales a dioses: Una breve historia de la humanidad (Best Seller | Ficción)» al autor y la temática, aunque este estuche agrupa ambos títulos en un solo volumen de bolsillo.",
+      "texto": "Estuche Harari (contiene: Sapiens | 21 lecciones para el siglo XXI | Homo Deus): La voz más influyente del siglo XXI (Best Seller | Ficción) también incluye Sapiens, de Yuval Noah Harari. Su selección añade 21 lecciones para el siglo XXI y Homo Deus, mientras que este estuche incorpora Nexus y su recorrido por las redes de información desde la Edad de Piedra hasta la IA.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466389020",
-        "isbn-9788466347518"
+        "isbn-9788466377355",
+        "isbn-9788466391658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43f576855ee0b4f0",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "fuente_hash": "5db86e056c79b56a",
+  "origen": "copilot-web"
 }

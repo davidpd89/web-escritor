@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que conocen a Stitch y prefieren un libro magnético para vestirlo con imanes. Es una propuesta breve y manipulativa, distinta de un recopilatorio de historias. No encaja con quien quiera seguir una aventura narrada de principio a fin.",
+      "texto": "A diferencia de 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, Stitch. Vísteme con imanes: Libro magnético se dirige a público infantil que prefiere manipular piezas magnéticas en vez de seguir una recopilación narrativa. Sus 10 páginas en tapa dura, editadas por Libros Disney el 2026-10-07, priorizan el juego interactivo sobre el desarrollo extenso. Solo figura en tapa dura.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa dura, con 10 páginas para usar los imanes sobre una superficie firme. Su tamaño reducido en páginas facilita guardarlo y sacarlo para jugar un rato. No consta edición en Kindle entre los formatos disponibles.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "genero_amazon",
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion",
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte personaje con 5 cuentos de Stitch para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney), pero aquel se lee como cuentos nocturnos y este se usa con imanes. También se diferencia de 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, centrado en relatos. La autoría de Disney y el público infantil los acercan.",
+      "texto": "Respecto a Princesas. Vísteme con imanes 2: Libro magnético, de Disney, Stitch. Vísteme con imanes: Libro magnético comparte la mecánica de piezas magnéticas, pero cambia el protagonismo hacia el personaje de Stitch. En comparación con 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, de Disney, se separa del formato de recopilación narrativa para centrarse en un libro de 10 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788419487810",
+        "isbn-9791387901424",
         "isbn-9791387901516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fa754d91ca539e0",
-  "origen": "meta-web"
+  "fuente_hash": "5df39b6fcd11a252",
+  "origen": "gemini-web"
 }

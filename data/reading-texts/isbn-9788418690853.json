@@ -4,39 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la ironía sobre el mundo literario y las iniciativas editoriales. Su planteamiento se aleja de las lecturas centradas en la aventura o el entretenimiento fantástico.",
+      "texto": "Quien ha seguido el Catálogo a ciegas de Editorial Barrett encuentra aquí su cierre, el número 8 firmado por Anónimo. Las 368 páginas parten de la página web Cervante yo soi guapa y de una burla a las fiestas editoriales.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura contemporánea vinculada a una página web homónima y a la reflexión sobre la actividad editorial. La obra cierra una colección literaria y cuestiona con ironía el entusiasmo de los editores por sus propias celebraciones.",
+      "texto": "Novela contemporánea y ficción literaria acogen un cierre de colección construido desde una web homónima. Su burla apunta a editores que celebran sumar otro propietario cultural e intentan contagiar ese entusiasmo con fiestas y colecciones especiales.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Barrett reúne 368 páginas en castellano y constituye una opción para quienes prefieren leer en papel sin el peso adicional de una encuadernación rígida. Por su extensión, resulta manejable para alternar la lectura en casa con los desplazamientos habituales. También permite completar en formato físico la colección literaria que cierra este volumen.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "sinopsis_editorial"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Sistema: 7 (Catálogo a ciegas) comparte colección y autoría anónima con Cervante yo soi guapa: 8 (Catálogo a ciegas). El primero aborda el duelo, la identidad y la precariedad mediante el humor, mientras que el segundo dirige su ironía hacia el ámbito editorial.",
+      "texto": "El Sistema: 7 (Catálogo a ciegas) es el penúltimo volumen y trata duelo, migración, identidad y precariedad con humor agridulce. Cervante yo soi guapa: 8 (Catálogo a ciegas) cierra la serie volviéndose hacia el propio mundo editorial y su página web de origen.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788418690846"
@@ -45,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10354f5cc0b36123",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a8ca195a75568332",
+  "origen": "meta-web"
 }

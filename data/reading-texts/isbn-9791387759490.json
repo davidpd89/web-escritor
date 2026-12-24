@@ -1,31 +1,39 @@
 {
   "id": "isbn-9791387759490",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un perro y una amistad dan origen a Entre montañas. Un camino de regreso, de Pedro Jose Armesilla Diaz. El arraigo en un territorio se cuenta a través de su historia natural y cultural.",
+      "texto": "Un perro enfermo y el cuidado durante esa enfermedad ocupan el centro de Entre montañas. Un camino de regreso, de Pedro Jose Armesilla Diaz. Quien busca seguir el arraigo en un territorio a través de sus plantas, animales y estaciones encontrará esa mirada en 224 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El cambio, la soledad y la pérdida se cruzan con la historia natural y cultural de un paisaje a lo largo de miles de años. Los encuentros con plantas, animales y otras humanidades sostienen esa reflexión sobre qué significa enraizar.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tundra publica Entre montañas. Un camino de regreso en tapa blanda, con 224 páginas. Pedro Jose Armesilla Diaz firma este recorrido por un paisaje y sus protagonistas presentes.",
+      "modulo": "lecturas_afines",
+      "texto": "Los restos del naufragio, de Natalio Grueso, también parte de una vida para mirar un tiempo más amplio, allí un siglo y una manera de entender la vida. Aquí el eje es distinto: un perro, un territorio y el paso de las estaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388049750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a352cfd47e2a0dd3",
+  "fuente_hash": "5bfedbed3277a530",
   "origen": "meta-web"
 }

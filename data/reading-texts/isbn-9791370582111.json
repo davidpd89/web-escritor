@@ -1,35 +1,32 @@
 {
   "id": "isbn-9791370582111",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela gráfica juvenil de Gabe Soria y Sandy Jarrell encuadrada en la línea DC Young Adults. Recoge Jimmy Olsen's SuperCyclopedia y gira en torno a Jimmy Olsen, el mejor amigo de Superman, en su día a día como chico corriente.",
+      "texto": "Desde 12 años, Jimmy Olsen vive a la sombra de Superman, su extremadamente fuerte, volador y heroico compañero. Gabe Soria y Sandy Jarrell recogen Jimmy Olsen's SuperCyclopedia en 160 páginas.",
       "evidencias": [
-        "titulo",
+        "genero_amazon",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Formato bunko en tapa blanda de 160 páginas para la edición en castellano de Gabe Soria y Sandy Jarrell, identificada con el ISBN 9791370582111. Panini DC fija su lanzamiento editorial el 2026-12-17 y no ofrece variantes en tapa dura, Kindle o audiolibro dentro del catálogo.",
+      "modulo": "lecturas_afines",
+      "texto": "Archie y Sabrina 2 (SIN COLECCION) comparte a Sandy Jarrell entre sus autores, con Archie y Sabrina como protagonistas. Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids) abre otra serie juvenil, sin Jimmy Olsen ni Superman.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467944020",
+        "isbn-9788427222823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de7086bf48d26e2a",
-  "origen": "gemini-web"
+  "fuente_hash": "115c64a37c482aeb",
+  "origen": "meta-web"
 }

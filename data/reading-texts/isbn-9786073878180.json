@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La merma / The Decline, de María Moreno, pertenece al ámbito de las memorias y el ensayo personal. El título reúne las denominaciones La merma y The Decline, y su clasificación temática lo sitúa entre los relatos de experiencia personal y la reflexión ensayística.",
+      "texto": "María Moreno escribe tras un ACV que le afectó todo el lado derecho, entre UCI y clínica durante el Covid. Su cuerpo y los cuerpos cercanos se observan desde esa recuperación lenta.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La merma / The Decline cuenta con ediciones en tapa blanda y Kindle. Penguin Random House Grupo Editorial publica el volumen impreso de María Moreno en castellano, con 160 páginas y el ISBN 9786073878180; Kindle constituye la alternativa digital de esta edición.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Escribir con la izquierda, los influencers disca en TikTok y la sala de kinesiólogos con el mandato de caminar forman parte del mismo registro. El enfoque mezcla vulnerabilidad corporal y cambio de estilo, porque la mano izquierda mutila el barroco que era su marca.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, de María Belmonte, agrupa figuras inconformistas y rebeldes. La merma / The Decline se queda en una sola experiencia, la de María Moreno tras el ACV en la UCI y la clínica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93e8061c1b200c9d",
-  "origen": "copilot-web"
+  "fuente_hash": "b33a8fb1bc98171e",
+  "origen": "meta-web"
 }

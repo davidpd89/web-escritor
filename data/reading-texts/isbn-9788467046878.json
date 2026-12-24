@@ -4,36 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romancero gitano, de Federico García Lorca, se centra en una obra poética concreta del autor. Su título identifica el romancero gitano como contenido principal y la edición de Austral Editorial permite acceder a esta obra de forma independiente, dentro de la producción poética de Federico García Lorca.",
+      "texto": "Romancero gitano, con solo dos palabras en el título, es el poemario de Federico García Lorca editado por Austral Editorial. Ocupa 144 páginas, por lo que se lee como un libro poético breve y cerrado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Romancero gitano cuenta con una edición de 144 páginas en tapa dura publicada por Austral Editorial. El volumen apareció en castellano en febrero de 2016. La combinación de esta extensión y la encuadernación rígida permite identificar esta versión concreta de la obra de Federico García Lorca.",
-      "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poema del Cante Jondo; Romancero gitano (Centenario Generación del 27) comparte con Romancero gitano, de Federico García Lorca, la obra poética que da título a este último volumen. La diferencia está en el contenido anunciado: la edición de Centenario Generación del 27 reúne Poema del Cante Jondo y Romancero gitano, mientras que la publicación de Austral Editorial se centra en Romancero gitano y tiene 144 páginas en tapa dura.",
+      "texto": "Poema del Cante Jondo; Romancero gitano (Centenario Generación del 27) junta dos títulos en un mismo volumen, frente a este Romancero gitano solo. Romancero gitano: 1 (Literatura ilustrada) incorpora a Ricardo Cavolo junto a Federico García Lorca.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -45,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d1991eb9694b645",
-  "origen": "copilot-web"
+  "fuente_hash": "1604fe023fd3d587",
+  "origen": "meta-web"
 }

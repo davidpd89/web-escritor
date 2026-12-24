@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El silencio de la sombra, de Meda Herrera, pertenece al género de misterio y thriller. Su clasificación editorial lo sitúa entre las obras de intriga, con un título que vincula el silencio y la sombra como elementos centrales de su presentación.",
+      "texto": "Ellis busca refugio en los libros mientras en su pueblo reaparecen fantasmas de un pasado dado por enterrado. Meda Herrera combina venganza, tortura, mentiras y una investigación policial en 184 páginas, con vidas marcadas por dolor, culpa y sufrimiento. El conflicto no es un caso aislado: los sucesos violentos amenazan todo lo que parecía a salvo.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El silencio de la sombra tiene 184 páginas en tapa blanda, en una edición en castellano de Autor Independiente. El volumen de Meda Herrera está fechado en diciembre de 2026 y figura dentro del género de misterio.",
+      "modulo": "encaje_documentado",
+      "texto": "Mentiras entrelazadas y sucesos violentos mueven este thriller y policíaca de pueblo. La culpa y el sufrimiento de varias vidas quedan expuestos cuando la policía saca a la luz secretos enterrados durante años.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "fecha_publicacion",
-        "categorias",
-        "idioma"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La buena muerte oculta historias en la Ribeira Sacra, un territorio concreto frente al pueblo sin nombre de Ellis. Lacrima: El agua no olvida (Literatura) parte del hallazgo del cuerpo de un niño en el río Ebro, un arranque policial distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466685344",
+        "isbn-9791388395147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45f83d6ce559ddf3",
-  "origen": "copilot-web"
+  "fuente_hash": "416c246c34267400",
+  "origen": "meta-web"
 }

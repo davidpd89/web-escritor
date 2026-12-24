@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa de Bernarda Alba (CLÁSICOS - Clásicos Hispánicos), de Federico García Lorca, está vinculada al público juvenil y a la lectura de clásicos. Su pertenencia a Clásicos Hispánicos, de Anaya Infantil y Juvenil, permite identificar esta edición de la obra teatral dentro de una colección dirigida también a lectores jóvenes.",
+      "texto": "Desde los 12 años, La casa de Bernarda Alba (CLÁSICOS - Clásicos Hispánicos) acerca el teatro de Federico García Lorca en la edición de Anaya Infantil y Juvenil. Sus 200 páginas y la colección CLÁSICOS - Clásicos Hispánicos lo sitúan como lectura juvenil de un clásico hispánico, no como edición general para adultos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "genero_amazon",
+        "numero_paginas",
         "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La casa de Bernarda Alba (CLÁSICOS - Clásicos Hispánicos) tiene 200 páginas y se presenta en tapa blanda. Anaya Infantil y Juvenil publicó esta edición en castellano en abril de 2017. La identificación CLÁSICOS - Clásicos Hispánicos permite distinguirla de otras versiones de la misma obra de Federico García Lorca.",
+      "modulo": "lecturas_afines",
+      "texto": "La zapatera prodigiosa: Edición para ESO y Bachillerato comparte autor y orientación escolar, pero cambia la pieza de Federico García Lorca por La zapatera prodigiosa. La casa de Bernarda Alba | Doña Rosita la soltera (Teatro completo 4) (Contemporánea | Narrativa) añade Doña Rosita la soltera a La casa de Bernarda Alba, frente a esta edición centrada en una sola obra.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798255119790",
+        "isbn-9788419360076",
+        "isbn-9788497933353",
+        "isbn-9788421825488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b82349b9e7882eca",
-  "origen": "copilot-web"
+  "fuente_hash": "adab18c4aa7ddd7c",
+  "origen": "meta-web"
 }

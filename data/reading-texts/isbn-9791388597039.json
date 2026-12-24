@@ -4,28 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miguel Ángel Cabodevilla Iribarrren firma Intérpretes de la palabra: 1, clasificado como narrativa contemporánea. El título lo identifica como el n.º 1, dato a tener en cuenta antes de buscar continuaciones.",
+      "texto": "Miguel Ángel Cabodevilla Iribarrren firma este primer volumen, identificado en el título como Intérpretes de la palabra: 1. Sus 204 páginas se clasifican entre los clásicos de literatura antigua y medieval.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ulzama Ediciones pone Intérpretes de la palabra: 1, de Miguel Ángel Cabodevilla Iribarrren, en tapa blanda y en castellano. Son 204 páginas sin alternativa en Kindle, audiolibro o tapa dura.",
+      "modulo": "lecturas_afines",
+      "texto": "Seis pasos desdeb el Cid a la Celestina: 12 (Frutos Secos Narrativa), de Juan Ángel Castaño, nombra dos referentes medievales concretos, el Cid y la Celestina. Este libro, en cambio, abre serie con el número 1 y queda bajo literatura antigua y medieval.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "genero_amazon"
+      ],
+      "enlaces": [
+        "isbn-9791399167887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfe2e82a141722bf",
+  "fuente_hash": "171771fff2b52b79",
   "origen": "meta-web"
 }

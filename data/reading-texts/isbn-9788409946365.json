@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Cuentos de Gusanete reúne tres historias infantiles protagonizadas por Gusanete, escritas por Silvia R.D. Los títulos anuncian encuentros con sus amigos, una historia relacionada con las luciérnagas y otra ambientada en una cueva de galletas, dentro de una obra clasificada también como relatos.",
+      "texto": "De 2 a 5 años es la edad recomendada para Gusanete, gusano verde, con Choc, Poin y Cri en un jardín. Silvia R.D. trabaja amistad, obediencia, generosidad, valentía y convivencia en tres cuentos.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los Cuentos de Gusanete se publica en tapa blanda, con 98 páginas en castellano. La edición de Silvia Ruiz de Pascual Dominguez, fechada en diciembre de 2026, reúne Gusanete y sus amigos, Gusanete y las luciérnagas y Gusanete y la cueva de las galletas.",
+      "modulo": "edad_y_formato",
+      "texto": "98 páginas reúnen Gusanete y sus amigos, Gusanete y las luciérnagas y Gusanete y la cueva de las galletas. Animales y mascotas de 0 a 2 años es la ruta, aunque la edad recomendada es de 2 a 5 años.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "titulo",
+        "genero_amazon",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos infantiles para dormir a partir de 3 años: 20 historias para leer en voz alta sobre animales, naturaleza y amistad antes de dormir ofrece veinte historias de animales. Aquí son tres cuentos seguidos de Gusanete, Choc, Poin y Cri.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9783697102530"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40f19c35ec703202",
-  "origen": "copilot-web"
+  "fuente_hash": "bec9819d95b886d5",
+  "origen": "meta-web"
 }

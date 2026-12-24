@@ -4,35 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan aventuras en castellano dentro de la colección Cuentos que cuentan, con protagonista animal. No encaja con quien busca novela larga para adultos, porque son 48 páginas y la editorial lo incluye en infantil y juvenil.",
+      "texto": "Perla y la princesa (Perla, la súper perrita) (Cuentos que cuentan) es un cuento infantil de Isabel Allende protagonizado, según el nombre de la serie, por Perla. Sus 48 páginas y su pertenencia a Cuentos que cuentan permiten situarlo entre las lecturas infantiles breves. La editorial Penguin Kids también lo vincula a las aventuras.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El único formato disponible es Tapa dura, edición de Penguin Kids en castellano de 48 páginas. Perla y la princesa (Perla, la súper perrita) (Cuentos que cuentan), de Isabel Allende, publicado el 2026-09-03, aguanta en ese cartoné el paso de manos y la lectura compartida en voz alta. Con esa extensión corta, queda a mano para llevar en mochila y para regalo visible en estantería.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas",
         "titulo",
         "autores",
-        "fecha_publicacion"
+        "numero_paginas",
+        "editorial",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Ciudad de las Bestias (Black Friday) (Memorias del Águila y del Jaguar 1), de Isabel Allende comparte autora y vena de aventuras, pero es novela juvenil extensa. Perla y la princesa (Perla, la súper perrita) (Cuentos que cuentan) es un cuento ilustrado breve de 48 páginas, con enfoque infantil.",
+      "texto": "La Ciudad de las Bestias (Black Friday) (Memorias del Águila y del Jaguar 1) comparte con Perla y la princesa (Perla, la súper perrita) (Cuentos que cuentan) la autoría de Isabel Allende y su vinculación con las aventuras. La diferencia visible está en las series: Perla pertenece a Cuentos que cuentan y gira alrededor de una perrita, mientras que La Ciudad de las Bestias se identifica como el primer título de Memorias del Águila y del Jaguar.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466359603"
@@ -41,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a65e3638bebf21e",
-  "origen": "meta-web"
+  "fuente_hash": "7d48e6d756587a86",
+  "origen": "copilot-web"
 }

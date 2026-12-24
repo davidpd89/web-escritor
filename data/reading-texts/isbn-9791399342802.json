@@ -4,37 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 1, y La llave I: Los buscadores de almas: 1 abre el recorrido de Vanessa Aguilar en Ediciones la Llave con 456 páginas. Llega en castellano el 1 de enero de 2027 como puerta de entrada a la serie.",
+      "texto": "Vanessa Aguilar abre con La llave I: Los buscadores de almas: 1 una fantasía de 456 páginas editada por Ediciones la Llave. La extensión y la numeración lo colocan como inicio de una lectura seriada.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "idioma",
+        "editorial",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición impresa de Ediciones la Llave reúne 456 páginas en Tapa blanda bajo el ISBN 9791399342802. Quienes busquen lectura en pantalla disponen de Kindle para este mismo volumen en castellano.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Relacionado con La llave II: Los Siete: 2, de Vanessa Aguilar, este volumen comparte autora, sello y numeración correlativa dentro de la serie. La diferencia para quien lee está en su papel como entrega inicial frente a la continuación de la trama.",
+      "texto": "La llave II: Los Siete: 2, de Vanessa Aguilar, es la continuación numerada de esta fantasía de 456 páginas publicada por Ediciones la Llave. Conviene empezar por Los buscadores de almas y dejar Los Siete para después, manteniendo el orden que marcan ambos títulos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
+        "numero_paginas",
         "editorial",
-        "afines_catalogo"
+        "genero_amazon",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399342826"
@@ -43,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "045ed20663ef6692",
-  "origen": "gemini-web"
+  "fuente_hash": "be00d169496da7aa",
+  "origen": "meta-web"
 }

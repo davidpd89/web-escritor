@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que empiezan a leer solos y conocen Frozen, porque el propio título lo presenta como un cuento para leer solo. Con 32 páginas, queda corto para quien ya busca capítulos largos o una historia de varias sesiones.",
+      "texto": "De 32 páginas en tapa dura, Frozen. Voy a leer: Un cuento para leer solo está planteado como lectura individual breve dentro de la ficción infantil de Disney. Libros Disney lo editó el 1 de abril de 2026 con un enfoque de cuento y aventuras.",
       "evidencias": [
         "titulo",
+        "autores",
+        "genero_amazon",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de Libros Disney. Para un cuento de 32 páginas que se relee y se pasa de mano en mano, la cubierta rígida protege mejor las esquinas que una blanda.",
-      "evidencias": [
-        "formatos_disponibles",
+        "formato_edicion",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Enredados. Voy a leer: Un cuento para leer solo, de Disney, en planteamiento y en público, porque ambos se anuncian para leer solo. Cambia el universo de referencia: aquí es Frozen y allí Enredados, así que manda el personaje que el niño reconozca.",
+      "texto": "Junto a Enredados. Voy a leer: Un cuento para leer solo, conserva la misma extensión corta y la fórmula de lectura autónoma de Disney, variando el reino y los personajes. Frente a Pesadilla antes de Navidad. Cine en casa: Cuento y proyector, prescinde del componente de proyección doméstica para centrarse en el volumen impreso.",
       "evidencias": [
         "titulo",
         "autores",
+        "genero_amazon",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901790"
+        "isbn-9791387901790",
+        "isbn-9791387526986"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2fc1c7f4bdbf68d",
-  "origen": "meta-web"
+  "fuente_hash": "a000431b9f361def",
+  "origen": "gemini-web"
 }

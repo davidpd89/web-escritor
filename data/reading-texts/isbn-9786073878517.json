@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores dispuestos a sostener una novela extensa de 624 páginas de Virginia Woolf tienen aquí una pieza vinculada a los clásicos en castellano. La edición de Penguin Random House Grupo Editorial se publicó el 2026-11-24.",
+      "texto": "624 páginas ocupa Noche y día, segunda novela de Virginia Woolf, sobre dos parejas que tratan de formalizar su relación. Sufragio femenino y relaciones igualitarias atraviesan esta comedia de costumbres en la tradición de Jane Austen.",
       "evidencias": [
+        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda fija las 624 páginas de esta edición de Penguin Random House Grupo Editorial, y el catálogo suma disponibilidad en Kindle. Ambos soportes corresponden al mismo título bilingüe Noche y día / Night and Day en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Expectativas sociales y anhelos personales chocan en una historia de amor que cuestiona la herencia literaria clásica. La fugacidad de la experiencia se suma a ese choque entre lo clásico y lo renovador.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al faro: Nueva traducción al español: 82 (Clásicos en español), de Virginia Woolf gira en torno a una familia y una excursión junto al mar, mientras Noche y día / Night and Day se presenta en un volumen de 624 páginas. Con Flush: Biografía de un perro (Contemporánea | Narrativa), de Virginia Woolf, la diferencia radica en el foco canino de esa obra frente a la extensión de esta edición.",
+      "texto": "Flush (FICCIÓN), de Virginia Woolf, se presenta como lectura sobre amor incondicional a través de Flush, frente a las dos parejas de Noche y día. Orlando (Contemporánea | Narrativa), también de Virginia Woolf, comparte autora, pero Noche y día se centra en formalizar relaciones y en el sufragio femenino.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466373579",
-        "isbn-9781836472568"
+        "isbn-9788419990921",
+        "isbn-9788490623831"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56c527139fc019bc",
-  "origen": "gemini-web"
+  "fuente_hash": "389f68d65ed57c2b",
+  "origen": "meta-web"
 }

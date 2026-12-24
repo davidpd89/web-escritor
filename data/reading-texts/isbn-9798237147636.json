@@ -1,29 +1,37 @@
 {
   "id": "isbn-9798237147636",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Andrés Molina, de cuarenta y seis años, pasa una noche en una macrogranja del páramo de Teruel junto a un desconocido que dice llamarse Jesús. Juan Ignacio Gallez concentra la acción entre medianoche y el amanecer, con una oferta laboral por decidir.",
+      "texto": "Andrés Molina, de cuarenta y seis años, debe decidir antes de las seis de la mañana si acepta vivir junto a una macrogranja en el páramo de Teruel. Quien busca una noche de conversación con un desconocido que dice llamarse Jesús tiene aquí 192 páginas.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "192 páginas en tapa blanda publica Grupo Editorial Segura el 10 de diciembre de 2026. los formatos disponibles solo recoge tapa blanda para Una noche a solas con Jesús.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La deuda tras cerrar su taller, su hija adolescente lejos y una oferta para vivir junto a las naves presionan a Andrés Molina. La ronda nocturna avanza entre partos de cerdos, frío en las trampillas y la llegada del camión al amanecer.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jesús, el hombre que despertó, de José Luis Molina Millán, comparte la figura de Jesús como centro. Una noche a solas con Jesús lo coloca en una nave cerrada por dentro, acompañando la ronda de Andrés Molina.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409424719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d97636da73d0d81d",
+  "fuente_hash": "ceee9f9928b068bf",
   "origen": "meta-web"
 }

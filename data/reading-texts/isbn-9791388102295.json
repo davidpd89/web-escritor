@@ -4,50 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Episodios de series en marcha y relatos breves articulan Planeta Manga nº 07: 7 (Universo Planeta Manga). Quienes siguen entregas periódicas de Varios autores tienen aquí un número de 144 páginas, no una obra autoconclusiva.",
+      "texto": "Desde los 12 años según su clasificación juvenil, Planeta Manga nº 07: 7 (Universo Planeta Manga) continúa series e incorpora Brain, de Nil Valderrama. Planeta Cómic suma 144 páginas con Amor en Píxels, Awaken, Gray Paradigma, Valentine y Pigüi.",
       "evidencias": [
+        "genero_amazon",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un agente infiltrado tras la captura de un niño vinculado a un kaiju abre Brain, de Nil Valderrama, dentro de esta entrega. Completan el sumario Amor en Píxels, Awaken, Gray Paradigma, Valentine y Pigüi.",
+      "texto": "Brain, de Nil Valderrama, parte de un kaiju enorme abatido por Estados Unidos y de un niño vinculado a sus restos. Junto a ese seinen conviven Amor en Píxels, Awaken, Gray Paradigma, Valentine y Pigüi.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son los formatos disponibles para Planeta Manga nº 07: 7 (Universo Planeta Manga). La edición de Planeta Cómic en castellano reúne 144 páginas y salió el 2026-11-25.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Planeta Manga nº 06: 6 (Universo Planeta Manga), Planeta Manga nº 07: 7 (Universo Planeta Manga) avanza en la numeración de la revista con el arranque de Brain. Ambos comparten cabecera y Varios autores, pero el número 06 corresponde a la entrega anterior del catálogo.",
+      "texto": "Planeta Manga nº 06: 6 (Universo Planeta Manga) es el número anterior de la misma cabecera. Manga Issho nº 08: 8 (Universo Planeta Manga) es antología de manga europea de más de 300 páginas, frente a las 144 de este número 07.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
+        "isbn-9791388102486",
         "isbn-9791388100048"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad7e5be3537df130",
-  "origen": "gemini-web"
+  "fuente_hash": "96e487f40856e8cb",
+  "origen": "meta-web"
 }

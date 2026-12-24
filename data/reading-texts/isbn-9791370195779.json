@@ -4,39 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mendel y su relación con los libros dan nombre a Mendel, el de los libros: 1 (Clásicos Libres), de Stefan Zweig. La editorial lo sitúa entre clásicos y narrativa contemporánea. Sus 66 páginas lo diferencian de una novela extensa de Stefan Zweig y lo dejan como pieza corta dentro de Clásicos Libres.",
+      "texto": "Mendel y los libros dan título a esta pieza de 66 páginas de Stefan Zweig en Clásicos Libres. Ed. Perelló la incluye entre clásicos y narrativa contemporánea, en formato breve para una sola sentada.",
       "evidencias": [
         "titulo",
         "autores",
         "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Ed. Perelló ofrece las 66 páginas en tapa blanda, y además constan Kindle y audiolibro. La elección queda entre esa tapa blanda de Ed. Perelló y las dos versiones no impresas citadas.",
-      "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Novela de ajedrez (Clásicos), de Stefan Zweig, gira en su título en torno al ajedrez, mientras Mendel, el de los libros: 1 (Clásicos Libres) remite a Mendel y los libros. Carta de una desconocida (Clásicos), también de Stefan Zweig, se distingue por la carta que anuncia.",
+      "texto": "Amok (Clásicos) y Carta de una desconocida (Clásicos) comparten a Stefan Zweig, pero ninguno pone a Mendel en el título. Mendel el de los libros: 33 sí repite personaje y libros, con otro número de colección.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387833510",
         "isbn-9791387833503",
-        "isbn-9791387833527"
+        "isbn-9788495359476",
+        "isbn-9788496834903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c9c5c53ef8029e9",
+  "fuente_hash": "d8572a06d03fae23",
   "origen": "meta-web"
 }

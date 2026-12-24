@@ -1,32 +1,31 @@
 {
   "id": "isbn-9791388409721",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obligatoriedad y la voluntariedad de las vacunas en España constituyen una cuestión central para los lectores de esta obra. Enrique Álvarez Romero y Breida Nayive Álvarez Casal se dirigen a adultos interesados en la regulación jurídica de la vacunación, sus antecedentes históricos y sus consecuencias en las relaciones laborales y funcionariales.",
+      "texto": "Enrique Álvarez Romero y Breida Nayive Álvarez Casal examinan si la vacunación en España debe ser obligatoria o voluntaria. El recorrido va de la evolución histórica de las vacunas a las relaciones laborales, funcionariales y estatutarias.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 396 páginas de La vacunación en España: Evolución histórica y problemática jurídica se presentan en tapa blanda. J.m. Bosch Editor publica esta edición en castellano, firmada por Enrique Álvarez Romero y Breida Nayive Álvarez Casal, con el ISBN 9791388409721.",
+      "modulo": "lecturas_afines",
+      "texto": "Las parejas no casadas en el Derecho privado español, de Ángel Acedo Penco, también aborda un vacío de regulación estatal en España. Aquí el problema jurídico concreto es la vacunación forzosa y la vacunación condicionante.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "autores",
-        "isbn13"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388510724"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f3cf4d7c7660f16",
-  "origen": "copilot-web"
+  "fuente_hash": "94b2c0f370a36d17",
+  "origen": "meta-web"
 }

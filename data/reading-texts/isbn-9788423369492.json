@@ -4,42 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Dolores Redondo y busca en castellano una historia de Crimen y misterio con 576 páginas. No encaja con quien quiere un texto breve o ajeno al misterio, pues la editorial la incluye en misterio y supera las quinientas páginas.",
+      "texto": "Esperando al diluvio (Crimen y misterio), de Dolores Redondo, se dirige al público adulto interesado en la novela de misterio. La clasificación de Amazon lo sitúa en este género y Booket presenta una edición de 576 páginas, una extensión que conviene tener en cuenta al elegir la próxima lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
+        "genero_amazon",
         "sinopsis_editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 576 páginas resisten mejor la relectura y el préstamo continuado; en tapa blanda, las mismas 576 páginas pesan menos en la mochila. En Kindle se lleva entero en el móvil y en audiolibro permite avanzar sin tener el libro a mano.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y colección con Las que no duermen NASH: Edición limitada a precio especial (Colección Especial), que también transcurre en misterios con secretos y verdades ocultas, pero con ambientación y extensión distintas a Esperando al diluvio (Crimen y misterio). Con Todo esto te daré: Premio Planeta 2016 (Crimen y misterio) coincide en autoría de Dolores Redondo y en etiqueta de Crimen y misterio, manteniendo trama y personajes propios de cada título.",
+      "texto": "Todo esto te daré: Premio Planeta 2016 (Crimen y misterio) es una referencia cercana por su vinculación con Dolores Redondo y el misterio. Las que no duermen NASH: Edición limitada a precio especial (Colección Especial) introduce secretos y verdades ocultas en los Valles Tranquilos; Esperando al diluvio (Crimen y misterio) se presenta, en cambio, bajo una identificación general de crimen y misterio.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423371273",
-        "isbn-9788423369508"
+        "isbn-9788423369508",
+        "isbn-9788423371273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67cb9f642f3e86c7",
-  "origen": "meta-web"
+  "fuente_hash": "3275bc2bb8770854",
+  "origen": "copilot-web"
 }

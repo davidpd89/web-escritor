@@ -4,43 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca La paciente silenciosa (Best Seller | Ficción), de Alex Michaelides, como misterio de 400 páginas en libro de bolsillo. Su encuadre en misterio atrae a quien sigue thrillers de investigación psicológica; no encaja con quien evita tramas centradas en crimen o prefiere relatos muy breves.",
+      "texto": "400 páginas de misterio y aventuras de Alex Michaelides, en libro de bolsillo de Penguin Bolsillo desde el 2022-03-24. Su catálogo afín lo sitúa junto a La furia (Best Seller | Ficción) y Las Doncellas (edición especial limitada Verano) (Campaña | Ahora por menos), con Tapa blanda y Kindle disponibles.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La paciente silenciosa (Best Seller | Ficción) suma 400 páginas de Penguin Bolsillo, cómoda para subrayar y prestar. En Kindle se lleva completa en el móvil y permite ajustar letra para lectura prolongada.",
-      "evidencias": [
-        "titulo",
         "editorial",
-        "numero_paginas",
+        "fecha_publicacion",
+        "afines_catalogo",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La furia (Best Seller | Ficción), de Alex Michaelides, comparte autor y encuadre en misterio, aunque cambia caso y protagonistas. Frente a La paciente silenciosa (edición especial con cantos pintados) (Campaña | Edición con cantos tintados), de Alex Michaelides, es la misma obra de Alex Michaelides con acabado coleccionista, no una historia distinta.",
+      "texto": "Ante Autopsia (Doctora Kay Scarpetta 25) (edición especial película) (Best Seller | Ficción), de Patricia Cornwell, este título no se presenta como entrega numerada de serie. La furia (Best Seller | Ficción) comparte autor y misterio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466381949",
-        "isbn-9788466396547",
-        "isbn-9788466387880",
-        "isbn-9788466376785"
+        "isbn-9791387871000"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc0d293b200b3084",
+  "fuente_hash": "a4104af16558134a",
   "origen": "meta-web"
 }

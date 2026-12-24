@@ -4,42 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un clásico extenso de Stendhal en edición de 560 páginas. No encaja con quien quiere relato breve o autoría distinta, porque la editorial lo incluye en clásicos y narrativa contemporánea.",
+      "texto": "560 páginas ocupa Rojo y negro-grandes clasicos-alba (Sin coleccion), de Stendhal, en Libsa. Su clasificación editorial reúne clásicos e historia junto a narrativa contemporánea, una combinación que lo sitúa como novela extensa de fondo histórico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Rojo y negro-grandes clasicos-alba (Sin coleccion) solo está en tapa blanda, con 560 páginas de Libsa. Con ese volumen en castellano, la rústica facilita la lectura por bloques y las anotaciones al margen, aunque ocupa más que una edición breve.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Napoleón: Vida Y Momorias (Penguin Clásicos), de Stendhal. Mientras Rojo y negro-grandes clasicos-alba (Sin coleccion) es novela de 560 páginas, Napoleón: Vida Y Momorias (Penguin Clásicos) remite a biografía, con enfoque y extensión distintos dentro del mismo autor.",
+      "texto": "Napoleón: Vida Y Momorias comparte autor, Stendhal, con Rojo y negro-grandes clasicos-alba (Sin coleccion). Frente a esa coincidencia de firma, Amok (Clásicos), de Stefan Zweig, cambia de autor y mantiene la referencia a Clásicos en su denominación.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491054108"
+        "isbn-9788491054108",
+        "isbn-9791387833510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4218119eb8a9278c",
+  "fuente_hash": "1a6b24b9d3c1fb31",
   "origen": "meta-web"
 }

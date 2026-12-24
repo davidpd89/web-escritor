@@ -4,34 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que quieren leer El lazarillo de Tormes en una edición adaptada para jóvenes. No encaja con quien busca el texto sin adaptar o una lectura para adultos.",
+      "texto": "Jóvenes es el destinatario declarado en esta edición adaptada de El lazarillo de Tormes, de 144 páginas. Alfaguara la incluye en aventuras, clásicos, infantil, dentro de Ficción literaria y Lugares y culturas.",
       "evidencias": [
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda tiene 144 páginas y sirve para leer en clase o en casa. En Kindle se lleva en el móvil o en un lector y ocupa menos en la mochila.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Las mil y una noches (Panorama), también firmado por Anónimo y con relatos encadenados noche a noche. Este, en cambio, se ofrece adaptado para jóvenes y se centra en Tormes.",
+      "texto": "La Vida Del Lazarillo De Tormes, Y Sus Fortunas Y Adversidades comparte Lazarillo De Tormes, pero su título añade Sus Fortunas Y Adversidades y no menciona a los jóvenes. Las mil y una noches (Panorama) presenta a una joven que narra un cuento cada noche al sultán Shahriar, frente a las 144 páginas para jóvenes de Alfaguara.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791387752842"
+        "isbn-9791387752842",
+        "isbn-9781021227621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60f6d49769a2be0e",
+  "fuente_hash": "07dd691cb224a0e8",
   "origen": "meta-web"
 }

@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obra selecta de Federico García Lorca (AUSTRAL EDICIONES ESPECIALES) reúne una selección de la producción del autor en un volumen de 778 páginas. Su clasificación incluye poesía y arte y diseño, y el carácter selecto anunciado en el título la distingue de las ediciones dedicadas a una obra concreta.",
+      "texto": "778 páginas en tapa dura de Editorial Espasa hacen de Obra selecta de Federico García Lorca (AUSTRAL EDICIONES ESPECIALES) una lectura de conjunto, no de un solo título. La editorial lo incluye en arte y diseño y poesía, con fecha del 1 de enero de 1999.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 778 páginas de Obra selecta de Federico García Lorca (AUSTRAL EDICIONES ESPECIALES) se presentan en tapa dura. Editorial Espasa publica esta edición en castellano, identificada expresamente con AUSTRAL EDICIONES ESPECIALES.",
+      "modulo": "lecturas_afines",
+      "texto": "Obra completa: 997 (Básica de Bolsillo) se anuncia como completa y en Básica de Bolsillo, frente a la selección de AUSTRAL EDICIONES ESPECIALES. Bodas de sangre: 231 (Letras Hispánicas), por su parte, aísla un único título de Federico García Lorca en Letras Hispánicas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788476004135",
+        "isbn-9788437605609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f55b3e97a87cb44c",
-  "origen": "copilot-web"
+  "fuente_hash": "d4c3dd54381894a6",
+  "origen": "meta-web"
 }

@@ -4,48 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obra breve de Carmen de Burgos pensada para quienes leen clásicos en castellano dentro de la narrativa contemporánea. Sus 96 páginas ofrecen una entrada rápida al catálogo de la autora junto a otras piezas publicadas en el mismo fondo.",
+      "texto": "Pura, en los campos de Níjar, va a casarse con Antonio sin amarlo cuando un ramo de claveles despierta otra pasión. Carmen de Burgos publicó en 1931 su versión del crimen de Níjar.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Reference publica Puñal de claveles en tapa dura y en castellano, en un tomo breve de 96 páginas que figura como única edición en la ficha. La encuadernación coincide con la línea de Reference y acompaña a una obra catalogada en clásicos y narrativa contemporánea. No existen alternativas en tapa blanda, Kindle ni audiolibro dentro de los formatos registrados para este ISBN.",
+      "modulo": "encaje_documentado",
+      "texto": "Pura se prepara en los campos de Níjar para casarse con Antonio, a quien no ama, mientras su familia ve seguridad en esa boda. Un ramo de claveles despierta una pasión que la obliga a decidir. Carmen de Burgos publicó en 1931 esta versión del crimen de Níjar, anterior al estreno de Bodas de sangre de Federico García Lorca, en 96 páginas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "isbn13"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La rampa: Mujeres en busca de independencia, centrada en dos amigas empleadas en un bazar de Madrid, Puñal de claveles propone un volumen mucho más corto en tapa dura de Reference. También se distingue de La malcasada, donde Dolores busca separarse de Antonio, y de Los inadaptados, ambientada tras el encallamiento de un vapor en Rodalquilar.",
+      "texto": "Los inadaptados vuelve a Rodalquilar y Níjar desde un vapor encallado y su carga de naranjas, con una fiesta improvisada. Puñal de claveles se concentra en Pura y Antonio antes de la boda, cuando llega un ramo de claveles. Ambos libros de Carmen de Burgos miran Níjar, pero uno parte de un suceso colectivo y el otro de una decisión matrimonial.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399165517",
-        "isbn-9791399337655",
-        "isbn-9791399337686",
         "isbn-9791399337648"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "158258f7a49129e0",
-  "origen": "gemini-web"
+  "fuente_hash": "8da3f5158df3ebbe",
+  "origen": "meta-web"
 }

@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Bru Peral reúne en Cuentos de vida una lectura de relatos breves frente a la novela larga. Las 174 páginas permiten avanzar cuento a cuento sin seguir una única trama extensa.",
+      "texto": "Diez historias de Javier Bru Peral, ligadas a ciudades o barrios donde ha estado o residido, forman el centro de Cuentos de vida. Quien busca relatos con crítica social y problema medioambiental encuentra aquí esos dos asuntos como temas principales.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Adarve presenta Cuentos de vida en tapa blanda y en castellano. El tomo tiene 174 páginas.",
+      "modulo": "encaje_documentado",
+      "texto": "La extensión cambia mucho de una pieza a otra, desde textos de poco más de mil palabras hasta uno cercano a nueve mil. También cambia quién cuenta: a veces el protagonista, a veces un testigo y a veces una voz omnisciente.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Adarve reúne en 174 páginas las diez historias, el poema corto y el epílogo de Javier Bru Peral. La fecha de publicación indicada es el 15 de diciembre de 2026 y consta también en Kindle.",
+      "evidencias": [
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No sé cómo lo sé: Cuentos para descubrir lo que llevamos dentro, de Salud Pedraza Gómez, comparte el formato de cuentos breves. Cuentos de vida se diferencia por vincular casi cada historia a una ciudad o un barrio vivido por Javier Bru Peral y por tratar el problema medioambiental.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388013720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e8629dd486d15eb",
+  "fuente_hash": "5b4ecaabeed74e47",
   "origen": "meta-web"
 }

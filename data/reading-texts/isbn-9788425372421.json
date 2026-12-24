@@ -4,40 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Ildefonso Falcones que buscan una novela histórica larga, de 688 páginas. Quien prefiera una lectura breve o contemporánea encontrará aquí una extensión que exige más tiempo.",
+      "texto": "Grijalbo edita las 688 páginas de esta novela histórica de Ildefonso Falcones. Su clasificación en herencia cultural la coloca junto a sus otros títulos históricos, con historia como materia editorial declarada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 688 páginas forman un volumen sólido para casa y para regalar. En Kindle se lleva entero en el móvil o en un lector, sin cargar con el peso del tomo de Grijalbo.",
-      "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es La catedral del mar (edición especial con cantos pintados): 1 (Campaña | Edición con cantos tintados), del mismo Ildefonso Falcones. También se acerca a La reina descalza (Best Seller | Ficción), igualmente suya, aunque El pintor de almas (Novela histórica) es un título distinto de ambos.",
+      "texto": "Ante El elefante de marfil (Novela histórica), de Nerea Riesco, el parecido está en la novela histórica. La diferencia inmediata es la autoría de Ildefonso Falcones y su cercanía a La catedral del mar (edición especial con cantos pintados): 1 (Campaña | Edición con cantos tintados).",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466393102",
         "isbn-9788466388177",
-        "isbn-9788490624029"
+        "isbn-9788425374593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2f8c43017c12a6f",
+  "fuente_hash": "bd29633b542dde34",
   "origen": "meta-web"
 }

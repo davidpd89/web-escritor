@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los fantasmas de Marley (Monstruos y adolescentes) de Rubén Benítez Bravo encaja con lectores juveniles que buscan 110 páginas de fantasía con toque de terror y romance. No encaja tanto si busca ensayo o una novela histórica larga, porque la editorial lo incluye en fantasía, terror, romance, novela juvenil.",
+      "texto": "Los lectores que siguen Monstruos y adolescentes tienen aquí el cuarto y último volumen de la serie, compuesta por 4 libros. La historia combina apariciones sobrenaturales con el conflicto sentimental de un adolescente que debe asumir nuevas responsabilidades.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda. Los fantasmas de Marley (Monstruos y adolescentes) ofrece sus 110 páginas en Autoeditado, cómodo para mochila y lectura rápida. Al estar solo en tapa blanda entre los formatos disponibles, no hay opción Kindle para llevar entero en el móvil.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja recomendada abarca de 12 a 17 años, con contenidos relacionados con el embarazo adolescente y el consumo de una bebida adulterada. La inseguridad personal y el miedo ante una paternidad inesperada forman parte del conflicto de Marley.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las visitas de los fantasmas funcionan como desencadenantes de la transformación personal de Marley. El componente sobrenatural de la historia se vincula con la aceptación del amor y la posibilidad de reconstruir su relación con Juno.",
+      "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El instituto de los muertos de Rubén Benítez Bravo, Los fantasmas de Marley (Monstruos y adolescentes) mantiene al mismo autor pero cambia de escenario. Ambos están en terror y fantasía para público juvenil; uno se ambienta en instituto y el otro, por el título, en torno a Marley y a monstruos y adolescentes.",
+      "texto": "Donde nace la noche (Romantasy) ofrece otro punto de encuentro entre fantasía y romance. Los fantasmas de Marley (Monstruos y adolescentes) concreta esa combinación en un relato de 110 páginas sobre la responsabilidad afectiva de un adolescente que trabaja en un cementerio.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "genero_amazon",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409937332"
+        "isbn-9788445018798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c14fb5e99625bf2",
-  "origen": "meta-web"
+  "fuente_hash": "8d3d040ab88427c5",
+  "origen": "chatgpt-web"
 }

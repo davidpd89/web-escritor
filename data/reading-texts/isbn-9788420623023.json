@@ -4,30 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia historia económica y quiere un panorama de la Europa preindustrial en 100 páginas. No encaja con quien busca economía actual ni una novela histórica, porque firma Carlo M. Cipolla un texto de historia.",
+      "texto": "Carlo M. Cipolla concentra en 100 páginas una historia económica de la Europa preindustrial editada por Alianza Editorial en 1992. Amazon la ubica en Universitarios, en Negocios y finanzas, y la editorial la incluye en economía.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, adecuada para conservar un texto breve de historia económica. Sus 100 páginas sobre la Europa preindustrial no lo hacen pesado pese a la cubierta rígida. Encaja en una biblioteca de estudio; para leer en trayectos no hay versión digital que lo sustituya.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Historia económica de la población mundial (Libros de Historia), también de Carlo M. Cipolla, este se limita a la Europa preindustrial. Aquel amplía el foco a la población mundial, según marca su título.",
+      "texto": "Historia económica de la población mundial (Libros de Historia) comparte autor, Carlo M. Cipolla, y el enfoque histórico económico. La diferencia está en el objeto: población mundial en aquel volumen y Europa preindustrial en Historia economica de la Europa preindustrial, de 100 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +32,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f0b9751d77d0a3a",
+  "fuente_hash": "a557ecd92c339024",
   "origen": "meta-web"
 }

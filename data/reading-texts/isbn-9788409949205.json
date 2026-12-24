@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Voz del Raudal (Las Llaves de Jayyān), de Raul Navas Montero, pertenece a la fantasía y lleva en su título la referencia a Las Llaves de Jayyān. Esa denominación permite identificar la obra dentro de un universo narrativo con nombre propio. Su planteamiento se presenta como ficción fantástica en castellano.",
+      "texto": "Desde 12 años, Raúl, María e Ignacio siguen en la Magdalena, en Jaén, el rastro de una perrita Yorkshire y de un agua turbia en los grifos. Es el número 1 de Las Llaves de Jayyān, una novela de 296 páginas ambientada entre el colegio y el subsuelo de la ciudad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "idioma"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "saga_amazon",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 296 páginas de La Voz del Raudal (Las Llaves de Jayyān) se publican en tapa blanda. Raul Navas Montero figura tanto como autor como responsable de la edición en castellano. El volumen corresponde a la publicación editorial del 13 de diciembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Un medallón que marca el agua, planos de un alarife andalusí y una caja de acebuche de casi mil años sostienen el misterio. Salvar el manantial exige bajar adonde nadie ha bajado y escuchar un violonchelo.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El medallón maldito: La biblioteca mágica de los Buks: 2, de Nina George, Jens J. Krammer, pone en peligro una biblioteca mágica. La Voz del Raudal (Las Llaves de Jayyān) pone en peligro el manantial de Jaén y usa un medallón del agua.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387752446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac737dfba6dbe849",
-  "origen": "copilot-web"
+  "fuente_hash": "6f854be26f43d50a",
+  "origen": "meta-web"
 }

@@ -4,29 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "VIVIR: Fotografía de Bodas para parejas y foógrafos: 1, firmado por Fernando Terrasa Perdomo, reúne material de fotografía de bodas; el título lo identifica como el n.º 1. Consta de 168 páginas en castellano editadas por Fernando Terrasa.",
+      "texto": "Fernando Terrasa Perdomo dedica 168 páginas a la fotografía de bodas, con parejas y fotógrafos en el propio título VIVIR. Amazon lo coloca entre Fotografía y vídeo y Guías de estilos personales y estilos de vida.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Fernando Terrasa ofrece este ejemplar únicamente en tapa dura, con 168 páginas y ISBN 9791399339406. La ficha consigna el 31 de diciembre de 2026 como fecha de publicación editorial.",
+      "modulo": "lecturas_afines",
+      "texto": "Unánime: Cocina y fotografía, de Bernd H. Knöller y Xavier Mollà i Revert, comparte la fotografía pero la une a la cocina. VIVIR: Fotografía de Bodas para parejas y foógrafos: 1 se concentra en bodas y en sus dos destinatarios nombrados.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494520242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ffbe1381a4a9c69",
-  "origen": "gemini-web"
+  "fuente_hash": "624cccb3f3acfd1b",
+  "origen": "meta-web"
 }

@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores habituados a la poesía y a las selecciones colectivas con sensibilidad hacia el diseño editorial. Quien prefiera novelas con trama lineal, prosa argumentativa o guías técnicas quedará fuera de su registro.",
+      "texto": "Un siglo de la revista Litoral vertebra esta selección poética, dirigida a quienes siguen la poesía en español desde Miguel de Unamuno y Juan Ramón Jiménez hasta voces recientes. Quien busque un manual introductorio o una lectura breve se encontrará con 352 páginas de antología histórica vinculada a una cabecera concreta.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "editorial",
+        "numero_paginas",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 352 páginas ofrece un volumen manejable para hojear poemas y llevar en mochila. No dispone de edición en tapa dura, Kindle ni audiolibro en este catálogo, por lo que su uso se ciñe al papel ligero.",
+      "modulo": "encaje_documentado",
+      "texto": "Antologías de poesía en español delimitan el alcance de este tomo, con más de trescientos poemas y más de cien ilustraciones firmadas por escritores y pintores. El puesto 37 en Antologías poéticas en Amazon el 2026-12-23 refleja un cierre centenario de cabecera, no una serie temática cerrada.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "titulo",
+        "genero_amazon",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se aproxima a El mejor poema del mundo, 2026 (Poesía), de Varios autores: El mejor poema del mundo, 2026 (Poesía), de Varios autores. y a 120 poemas para Pablo de Rokha, de Varios autores: 120 poemas para Pablo de Rokha, de Varios autores. por su naturaleza coral y poética. Mientras El mejor poema del mundo, 2026 (Poesía) acota un recorte anual y 120 poemas para Pablo de Rokha gira en torno a un autor, Antología final: 282 se presenta como una recopilación más amplia.",
+      "texto": "Lugar: Antología de poetas de la revista Lares: 6 (La estrella de la mañana), de Varios autores se acerca en el formato de antología ligada a una revista, aunque Antología final: 282 abarca un arco cronológico más amplio y documenta el cierre de Litoral. En contraste con Tú me quieres alba: POESÍA DE MUJERES HISPANOHABLANTES (SXVI – SXX), de Varios autores, Alfonsina Storni, Sor Juana Inés de la Cruz, Delmira Agustini, Dolores Guerrero, Rosalía de Castro, Concha Urquiza, Gabriela Mistral, María Josefa Mujia, Irene del Valle, no acota el índice por autoría femenina.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781312778887",
-        "isbn-9788484598275"
+        "isbn-9788419689443",
+        "isbn-9798275148275"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41deb24ad257a97e",
+  "fuente_hash": "8bac975f8a592656",
   "origen": "gemini-web"
 }

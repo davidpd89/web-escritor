@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Secreto de Lumin abre Las entrañas del mundo como primera parte, según indica el título completo. Pavis Cristina Beiras Morán firma una propuesta de fantasía y aventuras de 236 páginas para seguir un mundo inventado desde su inicio.",
+      "texto": "Los lectores interesados en aventuras colectivas y personajes que desarrollan nuevas habilidades encontrarán una historia centrada en la cooperación. El objetivo de recuperar el contacto con sus familias da una dimensión personal a los desafíos del grupo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Grupo Editorial Círculo Rojo ofrece 236 páginas en tapa blanda y también versión Kindle. La elección queda entre ese volumen impreso en castellano y la lectura digital del mismo título.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada abarca de los 10 a los 17 años. Entre los elementos potencialmente inquietantes figuran la aparición de un monstruo, la transformación física de los personajes y las consecuencias de las atrocidades humanas.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La fantasía de Pavis Cristina Beiras Morán combina la exploración de un planeta organizado en dos anillos con una reflexión sobre el legado de la humanidad. La conservación del equilibrio energético constituye uno de los objetivos centrales de los protagonistas.",
+      "evidencias": [
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El secreto del volcán, de Nathalie Pons, también coloca un secreto en el centro del título. Aquí ese secreto se liga a Lumin y a una primera parte de Las entrañas del mundo, mientras el volcán marca el escenario del otro libro.",
+      "texto": "El secreto del volcán comparte el interés por criaturas extraordinarias vinculadas al entorno natural. Mientras aquella historia sitúa a Alba en Lanzarote, Pavis Cristina Beiras Morán desarrolla la aventura en un planeta cuyos habitantes deben adaptarse a nuevas condiciones de existencia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370673598",
         "isbn-9791388238246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5bfd56dc3b5ce1e",
-  "origen": "meta-web"
+  "fuente_hash": "6762594f596fae33",
+  "origen": "chatgpt-web"
 }

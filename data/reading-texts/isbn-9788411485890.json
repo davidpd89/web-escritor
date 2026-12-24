@@ -4,37 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Doble título de Stefan Zweig en 152 páginas, pensado para quien quiere leer relatos breves agrupados bajo la Biblioteca Zweig. La editorial lo sitúa entre clásicos y narrativa contemporánea en castellano.",
+      "texto": "Dos títulos reunidos, Los ojos del hermano eterno y Amok, forman este volumen de Stefan Zweig en Biblioteca Zweig. Sus 152 páginas y su inclusión en clásicos y narrativa contemporánea lo sitúan como lectura breve de dos piezas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura en Alianza Editorial es la única edición registrada para este volumen de 152 páginas, integrado en El libro de bolsillo - Bibliotecas de autor - Biblioteca Zweig. Salió el 22 de febrero de 2024 en castellano bajo el ISBN 9788411485890. Carece de variantes en rústica, e-book o audiolibro en el catálogo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo",
-        "fecha_publicacion",
-        "idioma",
-        "isbn13",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos completos: 337 (Voces / Literatura), de Stefan Zweig, amplía el recorrido por la narrativa breve del autor mucho más allá de este volumen. En oposición a Los ojos del hermano eterno (Clásicos ilustrados), de Stefan Zweig, aquí el propio título ya suma Amok en el mismo tomo.",
+      "texto": "Frente a Cuentos completos: 337 (Voces / Literatura), este libro limita la selección a Los ojos del hermano eterno y Amok. Los ojos del hermano eterno (Clásicos ilustrados) comparte una de esas piezas, pero su título no incluye Amok.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788483933251",
@@ -44,6 +29,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6c06e0aa58de8d7",
-  "origen": "gemini-web"
+  "fuente_hash": "060ed40b7a2efac0",
+  "origen": "meta-web"
 }

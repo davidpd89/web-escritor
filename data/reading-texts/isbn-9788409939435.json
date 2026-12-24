@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La quinta estrella: Primera parte, de Rocío del Barco Redondo, pertenece a la fantasía juvenil y se presenta como una primera parte. Su clasificación también la vincula con las aventuras, por lo que se sitúa entre las lecturas juveniles de ficción fantástica. La extensión de esta entrega es de 511 páginas.",
+      "texto": "La competición entre estudiantes con poderes sobrenaturales centra esta lectura de fantasía juvenil. Darcy ocupa el último puesto entre los 200 alumnos de la academia Blackrose y recibe una misión que podría modificar su posición dentro de esa jerarquía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La quinta estrella: Primera parte cuenta con una edición de 511 páginas en tapa dura y una opción Kindle. La edición impresa está publicada en castellano por Rocío del Barco Redondo. Ambas presentaciones corresponden a la obra de fantasía juvenil identificada como Primera parte.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comprende de 14 a 17 años. Entre los contenidos que pueden afectar a lectores sensibles figuran la ansiedad del protagonista, el aislamiento de los estudiantes y el temor de Darcy ante su propio futuro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El componente fantástico nace de una habilidad que permite a Darcy conocer acontecimientos pasados y futuros mediante el contacto físico. La aventura incorpora así un conflicto psicológico relacionado con las consecuencias de conocer anticipadamente lo que puede suceder.",
+      "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los fantasmas de Marley (Monstruos y adolescentes) comparte el protagonismo de un adolescente marcado por sus inseguridades. Mientras Marley afronta dificultades económicas y empieza a trabajar en un cementerio, Darcy debe desenvolverse dentro de una institución que clasifica a sus estudiantes según sus poderes.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409958870"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1bd902a2c765ddb",
-  "origen": "copilot-web"
+  "fuente_hash": "f8a493f9c6223a6b",
+  "origen": "chatgpt-web"
 }

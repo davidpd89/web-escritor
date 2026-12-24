@@ -3,45 +3,48 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "encaje_documentado",
-      "texto": "La búsqueda de aliados fuera de Aretia sitúa la historia en la fantasía de aventuras con componentes bélicos. Las infiltraciones enemigas y la necesidad de proteger un secreto introducen conflictos de confianza y lealtad, junto al componente sentimental.",
+      "modulo": "para_quien",
+      "texto": "La continuación de la trayectoria de Violet Sorrengail interesa a quienes ya conocen sus experiencias en el Colegio de Guerra Basgiath. La historia combina la búsqueda de aliados militares con la necesidad de proteger sus vínculos personales en plena guerra.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La fantasía militar adquiere protagonismo mediante la defensa de Navarre y la presencia de infiltrados entre sus combatientes. La acción se extiende más allá de Aretia e incorpora conflictos de confianza, secretos capaces de alterar el equilibrio del mundo y el empleo de la magia.",
+      "evidencias": [
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos decorados y la encuadernación en tapa blanda distinguen esta versión limitada de Alas de Ónix, perteneciente a la Colección Especial de Booket. Su publicación está fechada el 10 de febrero de 2027 y reúne 896 páginas en formato de bolsillo, en castellano. El ISBN 9788408331889 identifica esta presentación frente a la edición coleccionista enriquecida y limitada de la misma novela.",
+      "texto": "Booket publica una tirada especial limitada que incorpora cantos decorados y conserva el formato de bolsillo. El volumen reúne 896 páginas en castellano y tiene fijada su publicación para el 10 de febrero de 2027.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "formato_edicion",
-        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "isbn13",
-        "afines_catalogo"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada contiene la misma entrega de Rebecca Yarros en una presentación editorial diferente. Ambas corresponden al mismo conflicto narrativo, mientras que la versión de Booket se distingue por su formato de bolsillo y sus cantos decorados.",
+      "texto": "Alas de Hierro. Edición especial limitada con cantos decorados: Empíreo, 2 (Colección Especial) pertenece a la misma secuencia narrativa, cuya continuación sitúa a Violet Sorrengail ante una guerra abierta. Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada presenta otra edición de la misma entrega, con características editoriales diferentes.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788408326472",
         "isbn-9788408310129"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: título: «El título identifica» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "b0d6047a3f31a739",
   "origen": "chatgpt-web"

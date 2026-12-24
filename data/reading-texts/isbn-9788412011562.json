@@ -4,43 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien sigue el diario de Bob Pop y busca la entrega de primavera y verano en 240 páginas en castellano. Quien espere novela de misterio o un ensayo académico puro no lo encontrará, porque la obra se sitúa en biografías y memorias.",
+      "texto": "Días Ajenos: Primavera · Verano, de Bob Pop, pertenece a una línea editorial situada entre las memorias, el ensayo y la historia. Sus 240 páginas, publicadas por Somos Libros, ofrecen una extensión intermedia dentro de los títulos de Bob Pop relacionados con esta clasificación.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 240 páginas en castellano de Somos Libros en edición de tapa blanda; el rústico facilita la lectura continuada y cabe en mochila para llevar a diario. Publicada el 8 de julio de 2019 sin tapa dura, prima la manejabilidad en papel.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Complementa a Días Ajenos: Otoño · Invierno, del mismo Bob Pop, que abre el ciclo con el mismo sello. Frente a Días simétricos (Hispánica), mantiene la estructura diarística pero con otro periodo estacional y editorial distinta.",
+      "texto": "Días Ajenos: Otoño · Invierno es el título más próximo a Días Ajenos: Primavera · Verano por su autor, Bob Pop, y por la división estacional que identifica ambos libros. El volumen de primavera y verano tiene 240 páginas y Somos Libros lo sitúa entre las memorias, el ensayo y la historia. La comparación permite distinguir los periodos anunciados en sus títulos sin atribuirles una continuidad narrativa.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412011548",
-        "isbn-9788420455426"
+        "isbn-9788412011548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ba2f60f6905c982",
-  "origen": "meta-web"
+  "fuente_hash": "3c7e17caf4ee2c91",
+  "origen": "copilot-web"
 }

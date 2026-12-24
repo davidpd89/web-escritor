@@ -4,44 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes lean poesía breve en castellano hallan en La Luz de la Nada es Presencia una obra de 182 páginas firmada por Miguel Angel Cervantes Almodóvar. Su título apunta a un registro lírico contemplativo editado por Mandala Ediciones.",
+      "texto": "182 páginas de poesía en Mandala Ediciones reúne Miguel Angel Cervantes Almodóvar bajo La Luz de la Nada es Presencia. La editorial lo incluye en poesía y Amazon también lo clasifica en Poesía.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "editorial",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato recogido para La Luz de la Nada es Presencia, con 182 páginas y sello de Mandala Ediciones. Esta edición corresponde al castellano y lleva el ISBN 9791388385018.",
-      "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un día cualquiera..., de María José Domínguez Díaz comparte editorial con La Luz de la Nada es Presencia, ambas bajo Mandala Ediciones. Presentan distinta extensión y autoría, con 182 páginas en la obra de Miguel Angel Cervantes Almodóvar.",
+      "texto": "El escombro perfecto, de Miguel Ángel Cañada, comparte estantería poética con La Luz de la Nada es Presencia. Antología Personal (Para Oreste Macrí), de Ángel Crespo, es una antología personal, frente a los 182 páginas de Miguel Angel Cervantes Almodóvar en Mandala Ediciones.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
         "numero_paginas",
-        "editorial",
-        "afines_catalogo"
+        "autores",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9791388385421"
+        "isbn-9791399296600",
+        "isbn-9791399217889"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d28edd9654e93e47",
-  "origen": "gemini-web"
+  "fuente_hash": "9c08fbe7cd741755",
+  "origen": "meta-web"
 }

@@ -3,35 +3,43 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta versión mexicana de Alas de Hierro combina cantos decorados y cubiertas rígidas en una tirada especial limitada. Sus 896 páginas están en castellano y su denominación comercial incorpora el título inglés, Iron Flame.",
+      "modulo": "para_quien",
+      "texto": "Los seguidores de Empíreo que disfrutan de la combinación de aventuras, dragones y fantasía militar constituyen el público de este volumen de Rebecca Yarros. La vertiente fantástica comparte espacio con la acción dentro de la propuesta narrativa.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Los cantos decorados y la encuadernación rígida distinguen esta edición especial de circulación limitada. Publicado en castellano el 24 de noviembre de 2026, el volumen tiene una extensión de 896 páginas.",
+      "evidencias": [
+        "titulo",
         "formato_edicion",
+        "idioma",
+        "fecha_publicacion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alas de Hierro. Edición especial limitada con cantos decorados: Empíreo, 2 (Colección Especial) ofrece la misma obra de fantasía militar y aventuras con dragones. Las diferencias entre ambas versiones son editoriales: la mexicana presenta una denominación bilingüe y la otra pertenece a la Colección Especial.",
+      "texto": "Alas de Hierro. Edición especial limitada con cantos decorados: Empíreo, 2 (Colección Especial) ofrece otra presentación editorial de la misma entrega de Rebecca Yarros. Estuche premium Serie Empíreo (Alas de sangre + Alas de hierro + Alas de ónix) amplía esa selección al reunir los tres títulos en un único conjunto.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "genero_amazon",
-        "editorial",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408326472"
+        "isbn-9788408326472",
+        "isbn-9788408319108"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: título: «El título identifica» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "2413eee403cde8c9",
   "origen": "chatgpt-web"

@@ -4,33 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Profesionales interesados en la dimensión simbólica dentro del trabajo clínico hallan en El proceso simbolico una síntesis concisa de Marta B. Guberman. Su brevedad favorece una lectura focalizada en el marco de la psicología.",
+      "texto": "Marta B. Guberman condensa El proceso simbolico en 92 páginas de Lugar Editorial (argentina), dentro de psicología y ensayo. Su brevedad y el concepto único del título lo orientan a lectores clínicos interesados en lo simbólico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Noventa y dos páginas conforman el ejemplar en castellano editado por Lugar Editorial (argentina) bajo ISBN 9789508929518. Solo figura Tapa blanda entre los formatos disponibles de El proceso simbolico.",
-      "evidencias": [
-        "numero_paginas",
-        "idioma",
         "editorial",
-        "isbn13",
-        "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La perspectiva relacional en nuestra practica clinica procede del mismo sello, pero El proceso simbolico delimita su argumento en torno a la simbolización con 92 páginas. Frente a El diagnóstico psicoanalítico. Comprender la estructura de la personalidad en el proceso clínico: 288 (Biblioteca de Psicología), esta obra evita el despliegue enciclopédico del diagnóstico estructural.",
+      "texto": "La perspectiva relacional en nuestra practica clinica, de Carlos Nemirovsky, comparte editorial y campo clínico, pero su eje es lo relacional y no el proceso simbólico. El diagnóstico psicoanalítico. Comprender la estructura de la personalidad en el proceso clínico: 288 (Biblioteca de Psicología) se centra en diagnóstico y personalidad.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9789508929549",
@@ -40,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ae7318dfe56889b",
-  "origen": "gemini-web"
+  "fuente_hash": "6ea8e1cfd9ffe67e",
+  "origen": "meta-web"
 }

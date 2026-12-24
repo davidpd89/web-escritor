@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El público juvenil aficionado al manga de aventuras y fantasía tiene en Nappa Komatsuda y Kana Akatsuki Suoh una entrega centrada en el rescate coral. El título lo identifica como el n.º 05 de la serie.",
+      "texto": "Nappa Komatsuda y Kana Akatsuki Suoh reúnen a Primavera, Verano e Invierno en 160 páginas. Quien sigue La danza de la primavera tiene aquí el plan para rescatar al Agente del Otoño.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La trama arranca con el secuestro del Agente del Otoño por los mismos insurgentes vinculados a Lady Hinagiku. Primavera, Verano e Invierno coordinan la misión, apoyando el avance en un conflicto de grupo.",
+      "texto": "Lady Hinagiku fue llevada años atrás por los mismos insurgentes que ahora retienen al Agente del Otoño. Primavera, Verano e Invierno se reúnen para preparar su rescate. Son 160 páginas de Nappa Komatsuda y Kana Akatsuki Suoh en Panini Comics.",
       "evidencias": [
+        "autores",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Panini Comics edita el volumen en tapa blanda (bunko) con 160 páginas en castellano. Es una entrega contenida de formato bolsillo pensada para seguir el arco de rescate sin pausas.",
+      "modulo": "lecturas_afines",
+      "texto": "Overlord 02 comparte editorial Panini Comics, pero su centro es Ainz Ooal Gown y no un rescate de Agentes. Kamisama kiss 10 enfrenta a Tomoe con Kirihito, con Nanami fuera del conflicto principal de este tomo.",
       "evidencias": [
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370584375",
+        "isbn-9791370584023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7e00b3ac38c452b",
-  "origen": "gemini-web"
+  "fuente_hash": "5d170f545ffb829c",
+  "origen": "meta-web"
 }

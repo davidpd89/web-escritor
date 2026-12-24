@@ -4,49 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de novelas de misterio que disfrutan siguiendo interrogantes a lo largo de una narración extensa. Sus 480 páginas y su pertenencia a una serie literaria encajan menos con quienes buscan relatos breves o lecturas centradas en el romance.",
+      "texto": "Atrae a lectores interesados en relatos de fantasía vinculados a mitos, leyendas y sagas, según la etiqueta de Amazon de Eva García Sáenz de Urturi. En la ficha aparece señalada como SERIE KRAKEN: 1 dentro del título, con 480 páginas en tapa blanda. El cruce con familia y crianza que recoge la ficha marca un tono coral más que un caso aislado.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "genero_amazon",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial incorpora cantos decorados y presenta la novela en tapa blanda. Publicada por Editorial Planeta en noviembre de 2025, reúne 480 páginas en castellano y se distingue por el acabado ornamental de los bordes del papel.",
+      "texto": "Cantos decorados y encuadernación en tapa blanda distinguen esta tirada de Editorial Planeta, fechada el 2025-11-26 con 480 páginas. Frente a la edición ilustrada del 10.º aniversario, prioriza el acabado ornamental de los cantos en una presentación de bolsillo amplio. Solo figura en tapa blanda dentro de las opciones de esta ficha.",
       "evidencias": [
         "titulo",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda combina las 480 páginas de la novela con el acabado decorativo de los cantos. La encuadernación flexible permite alternar la lectura doméstica con los desplazamientos, mientras que la decoración exterior aporta un elemento distintivo para conservar el ejemplar o regalarlo.",
-      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y serie con El Libro Negro de las Horas (edición especial con cantos decorados): SERIE KRAKEN: 4 (Autores Españoles e Iberoamericanos). Ambos títulos presentan cantos decorados, pero ocupan posiciones diferentes dentro de la serie: el título de esta novela la identifica como el n.º 1.",
+      "texto": "Respecto a El Libro Negro de las Horas (edición especial con cantos decorados): SERIE KRAKEN: 4 (Autores Españoles e Iberoamericanos), mantiene el acabado de cantos decorados y la firma de Eva García Sáenz de Urturi, pero cambia la posición dentro de la serie al tratarse del cuarto título. Con El Silencio de la Ciudad Blanca (edición ilustrada 10.º aniversario) (Autores Españoles e Iberoamericanos) comparte obra base y extensión de 480 páginas, aunque difiere en el enfoque conmemorativo.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788408310938"
+        "isbn-9788408310938",
+        "isbn-9788408322702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b4365ad4c1ee9ff",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3429839023839cd5",
+  "origen": "gemini-web"
 }

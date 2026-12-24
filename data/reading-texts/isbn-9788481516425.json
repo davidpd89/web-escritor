@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Doña Rosita La Soltera (Lorca), de Federico García Lorca, corresponde a una obra teatral vinculada al público juvenil. El título identifica a Doña Rosita como figura central y permite situar la lectura dentro de la producción dramática del autor.",
+      "texto": "Doña Rosita La Soltera (Lorca) lleva a Doña Rosita en el título y Amazon lo clasifica en Teatro. Federico García Lorca ocupa 96 páginas en Editorial Comares, con publicación editorial en julio de 1998.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El volumen de Doña Rosita La Soltera (Lorca) tiene 96 páginas y encuadernación de tapa blanda. Editorial Comares publicó esta edición en castellano en julio de 1998. La combinación de extensión, editorial y fecha permite identificar esta versión concreta de la obra de Federico García Lorca.",
+      "modulo": "lecturas_afines",
+      "texto": "La casa de Bernarda Alba | Doña Rosita la soltera (Teatro completo 4) (Contemporánea | Narrativa) empareja a Doña Rosita con Bernarda Alba en el número 4 de Teatro completo. Este volumen, Doña Rosita La Soltera (Lorca), la presenta sola, sin ese acompañamiento en el título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788469833704",
+        "isbn-9788497933353",
+        "isbn-9788421825488",
+        "isbn-9788437622453"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "becf722ca9336e25",
-  "origen": "copilot-web"
+  "fuente_hash": "4d32161f749a21c9",
+  "origen": "meta-web"
 }

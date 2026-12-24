@@ -1,44 +1,42 @@
 {
   "id": "isbn-9791388540059",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que busquen una historia en castellano de 250 páginas. La chispa de lex: El viaje de los sueños, de Manel Rodriguez Moreno, publicada por Livensoul en tapa blanda, no encaja con quien quiera ensayo o memoria factual.",
+      "texto": "De 9 a 12 años marca la edad recomendada para Teo, su gato Copito y su cuaderno azul de «chispas». Lex aparece desde un viejo ordenador y lo lleva a mundos donde las palabras cobran vida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "250 páginas para De 9 a 12 años sitúan La chispa de lex: El viaje de los sueños como lectura larga para esa franja. Mide 14.81 × 1.68 × 21.01 cm y pesa 413 g en la edición de Livensoul.",
+      "evidencias": [
         "numero_paginas",
+        "edad_recomendada",
+        "titulo",
+        "medidas_y_peso",
         "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 250 páginas. Ese volumen se sostiene bien en lectura en casa y permite compartir ejemplar, sin alternativa en Kindle o audiolibro que cambie la experiencia.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a ALZHÉIMER – Cuando los recuerdos se vuelven frágiles: Un viaje humano a través del alzhéimer: 1 (SANAR), de Manel Rodriguez Moreno, del mismo autor, cambia el género: aquí fantasía narrativa en lugar de divulgación sobre salud. Con La bruja buena del tiempo, de Manel Rodriguez Moreno, comparte autoría y tono de imaginario, pero La chispa de lex: El viaje de los sueños se presenta como viaje estructurado en 250 páginas.",
+      "texto": "El último baile, de Manel Rodriguez Moreno, es una novela de residencia de mayores para adultos. La chispa de lex: El viaje de los sueños, del mismo autor, sigue a Teo y Lex de 9 a 12 años entre ordenador, sueños y Copito.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388540028",
-        "isbn-9791388540035"
+        "isbn-9791388540073"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7805e2cd2a12e141",
+  "fuente_hash": "c27d79e568a19e12",
   "origen": "meta-web"
 }

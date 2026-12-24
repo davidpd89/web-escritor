@@ -4,50 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica y aventuras de Santiago Díaz en una lectura larga de 576 páginas. La edición en libro de bolsillo de Penguin Bolsillo facilita llevar ese volumen, pero no lo convierte en una lectura breve. No encaja con quien prefiera historias cortas o ambientadas en el presente.",
+      "texto": "Los nueve reinos (edición especial limitada Verano) (Campaña | Ahora por menos) reúne ficción histórica y aventuras de carácter militar. La presencia del componente romántico amplía el interés de esta novela de Santiago Díaz más allá de los conflictos bélicos.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se distingue por ser la edición especial limitada Verano de Los nueve reinos, publicada en libro de bolsillo por Penguin Bolsillo. Reúne 576 páginas en tapa blanda, una presentación manejable para una novela de esa extensión.",
+      "texto": "La versión especial limitada Verano de Santiago Díaz forma parte de la campaña Ahora por menos. Penguin Bolsillo publica este volumen de 576 páginas en castellano y en formato de bolsillo.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda y formato de bolsillo, sus 576 páginas se transportan mejor que en una edición grande de cubierta rígida. Aun así, el grosor se nota en un bolso pequeño y conviene reservarlo para mochila o lectura en casa. Para viaje largo, esa combinación de bolsillo y tapa flexible ayuda a abrirlo sin forzar tanto el lomo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Talión (Autores Españoles e Iberoamericanos) por compartir autor, Santiago Díaz. Se diferencia en el terreno anunciado, novela histórica y aventuras aquí frente al misterio del otro título en el catálogo.",
+      "texto": "Por su presentación editorial, comparte con La leyenda del ladrón (edición limitada · Verano) (Campaña | Ahora por menos) la pertenencia a una campaña de ediciones especiales estivales. El rasgo narrativo que distingue la novela de Santiago Díaz es la combinación de aventura militar, ficción histórica y romance.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo",
+        "genero_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408186076"
+        "isbn-9791387871574"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fddbaa3d1f2def1",
-  "origen": "meta-web"
+  "fuente_hash": "5989d0d2dab88661",
+  "origen": "chatgpt-web"
 }

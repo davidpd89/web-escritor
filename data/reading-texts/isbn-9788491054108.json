@@ -4,42 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias e historia interesados en la vida de Napoleón que anuncia el título, en 464 páginas de Stendhal. Quien busque ficción breve o lectura ligera encajará menos.",
+      "texto": "Napoleón centra las 464 páginas de Napoleón: Vida Y Momorias, de Stendhal, en Penguin Clásicos. La clasificación en historia y ensayo, política, y en biografías y memorias, poder y política, lo sitúa en lectura sobre poder, no en novela.",
       "evidencias": [
-        "categorias",
         "titulo",
         "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Es libro de bolsillo en tapa blanda, con 464 páginas de Stendhal, más transportable que una tapa dura pese a su extensión y útil para leer fuera de casa por tramos, subrayar y prestar. No hay Kindle para aligerar el peso ni tapa dura para conservarlo mejor en estantería. Quien lea en transporte a diario notará el grosor; quien lea en casa o en trayectos largos aprovechará el formato manejable.",
-      "evidencias": [
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "editorial",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Rojo y negro-grandes clasicos-alba (Sin coleccion) porque ambos son de Stendhal. Napoleón: Vida Y Momorias se encuadra en biografías y memorias e historia, con 464 páginas en bolsillo.",
+      "texto": "Rojo y negro-grandes clasicos-alba (Sin coleccion) es del mismo Stendhal, pero figura como novela frente a Napoleón: Vida Y Momorias. Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, mantiene el marco biográfico cambiando el personaje histórico a Adolfo Suárez.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "edicion"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788483360927"
+        "isbn-9788483360927",
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "610d56f88a12977d",
+  "fuente_hash": "d81a6c0e4b1ef0eb",
   "origen": "meta-web"
 }

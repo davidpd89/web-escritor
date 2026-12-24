@@ -4,35 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos españoles interesados en la formación emocional de los personajes y las consecuencias de una educación marcada por el pesimismo. El conflicto gira alrededor de los afectos y la mortalidad, más que de las aventuras externas o la intriga.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es una novela de formación con un componente psicológico y existencial, ambientada en la Ávila de principios del siglo xx. Examina cómo las enseñanzas recibidas durante la juventud condicionan la capacidad de establecer vínculos afectivos y afrontar la posibilidad de perderlos.",
+      "texto": "Pedro crece en Ávila a principios del siglo xx marcado por la soledad y por don Mateo Lesmes, contrario al apego. Miguel Delibes publicó aquí su primera novela, ganadora del Premio Nadal 1947, en 400 páginas. Amistad, amor y temor a la pérdida guían su paso a la vida adulta.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de 400 páginas favorece la conservación del ejemplar y su uso como regalo, mientras que la tapa blanda facilita el transporte. Kindle permite ajustar la letra durante las sesiones de lectura. El audiolibro ofrece una alternativa para seguir la novela durante paseos o desplazamientos.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Las ratas (Contemporánea) comparte autoría con esta novela de Miguel Delibes. La particularidad de La sombra del ciprés es alargada (Áncora & Delfín) es que constituye su primera novela y aborda la influencia de la educación recibida sobre el miedo a establecer vínculos afectivos.",
+      "modulo": "encaje_documentado",
+      "texto": "Clásicos y ficción literaria contemporánea sitúan el temor a la pérdida, la amistad y el descubrimiento del amor de Pedro. La fragilidad de la existencia y el miedo a perder atraviesan esa formación en Ávila.",
       "evidencias": [
-        "titulo",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las ratas (Contemporánea) comparte autor, Miguel Delibes, y colección contemporánea. La sombra del ciprés es alargada (Áncora & Delfín) se distingue como su primera novela y Premio Nadal 1947.",
+      "evidencias": [
         "afines_catalogo",
         "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -42,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dbeaeebe3524da1d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "871b27c62da71966",
+  "origen": "meta-web"
 }

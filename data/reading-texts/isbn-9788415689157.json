@@ -4,35 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 1560 páginas firmadas por Stefan Zweig, Novelas: 220 reúne un volumen extenso de narrativa centrado en el autor austriaco. El título lo identifica como el n.º 220 y encaja con quienes buscan una recopilación amplia de su obra sin depender de un solo relato.",
+      "texto": "1560 páginas reúne Novelas: 220, de Stefan Zweig, incluido en novela juvenil y romance. Editorial Acantilado lo publicó el 21 de noviembre de 2012 como un volumen de novelas, no como una pieza breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Acantilado edita Novelas: 220 en tapa dura como único formato disponible, un volumen de 1560 páginas en castellano. Su ficha indica la edición Tapa dura · Editorial Acantilado con fecha de publicación 2012-11-21 y ISBN 9788415689157. Para quien busca edición digital, audiolibro o rústica alternativa, no hay otras opciones registradas en el catálogo.",
-      "evidencias": [
         "editorial",
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Confusión de sentimientos: 235, de Stefan Zweig comparte autoría y enfoque dentro del catálogo, pero se presenta como una entrega independiente frente a la extensión de 1560 páginas de Novelas: 220. Novela de ajedrez: 10, de Stefan Zweig también pertenece al mismo universo de Stefan Zweig con un recorrido mucho más acotado.",
+      "texto": "Frente a Confusión de sentimientos: 235, este volumen agrupa Novelas en 1560 páginas y no una sola confusión de sentimientos. Novela de ajedrez: 10 se limita en su título a una novela vinculada al ajedrez.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788415689973",
@@ -42,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "091216f60ee093ff",
-  "origen": "gemini-web"
+  "fuente_hash": "0f5fe5e969cc7f50",
+  "origen": "meta-web"
 }

@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La evolución histórica de las motocicletas es el objeto de El libro de la motocicleta (Transportes): La historia visual definitiva (Enciclopedia visual). DK presenta el tema mediante un enfoque visual y enciclopédico, dentro de la colección Transportes. Su planteamiento corresponde a lectores interesados en la historia y el diseño de estos vehículos.",
+      "texto": "Trescientas veinte páginas en tapa dura dedica DK a la evolución de las motocicletas, pensadas para aficionados a la ingeniería, el diseño industrial y la ilustración técnica. No es un manual de conducción ni una guía de compra de segunda mano.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
         "autores",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 320 páginas de El libro de la motocicleta (Transportes): La historia visual definitiva (Enciclopedia visual) se publican en tapa dura. DK edita este volumen en castellano, con fecha de publicación 2026-05-07. La obra pertenece a la línea Enciclopedia visual.",
+      "modulo": "lecturas_afines",
+      "texto": "Mapas: Historia anotada de la cartografía (Mapa a mapa) (Enciclopedia visual), de DK comparte el formato enciclopédico ilustrado del sello, aunque cambia el objeto de estudio de los vehículos a la representación geográfica. Respecto a Star Wars Enciclopedia de naves, cazas estelares y otros vehículos, de DK, este volumen se ciñe a máquinas reales y a su historia tecnológica.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
+        "afines_catalogo",
+        "autores",
         "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9780241838068",
+        "isbn-9780241804582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c8bfa53778c2cfc",
-  "origen": "copilot-web"
+  "fuente_hash": "f1db88363a9c1acf",
+  "origen": "gemini-web"
 }

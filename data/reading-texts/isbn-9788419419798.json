@@ -1,34 +1,40 @@
 {
   "id": "isbn-9788419419798",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gozo: 507 (Nuevos Tiempos) propone una reflexión literaria sobre el descanso y la posibilidad de disfrutar sin estar produciendo constantemente. Azahara Alonso utiliza una escritura fragmentaria que incorpora pensamientos de Georges Perec, Susan Sontag, Roland Barthes y Maggie Nelson. La lectura se construye mediante ideas y asociaciones, no alrededor de una trama protagonizada por personajes.",
+      "texto": "Azahara Alonso escribe en prosa fragmentada sobre no hacer nada, o no hacer tanto por necesidad. Quien lea ensayo y autoficción encontrará referencias a Georges Perec, Susan Sontag, Roland Barthes y Maggie Nelson.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Siruela publica Gozo: 507 (Nuevos Tiempos) en tapa blanda, con 226 páginas en castellano. La edición de Azahara Alonso corresponde al ISBN 9788419419798. Su fecha de publicación es el 2026-12-16.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Gozo plantea el placer de detenerse frente al espejo del mar y darse una tregua. Su enfoque reúne voces afines en una constelación de pensamientos, sin una trama lineal que ordene esas pausas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esperanza: Sobre una relación inteligente con el mundo (Argumentos) reflexiona sobre las crisis contemporáneas, un marco más amplio que la tregua personal de Gozo. El Erotismo / Erotism se pregunta por el erotismo, la muerte y las prohibiciones sociales.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786076393031",
+        "isbn-9788433951953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4cd7eb10079ba88b",
-  "origen": "copilot-web"
+  "fuente_hash": "a9939c706f8952ae",
+  "origen": "meta-web"
 }

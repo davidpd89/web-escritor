@@ -4,34 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De Stefan Zweig, Confusión de sentimientos: 235 ofrece un recorrido de 112 páginas centrado en vínculos emocionales y tensiones íntimas. Editorial Acantilado lo publica en castellano.",
+      "texto": "Quien busca romance dentro de los clásicos tiene en Confusión de sentimientos: 235, de Stefan Zweig, una novela de 112 páginas. Editorial Acantilado lo incluye también en novela juvenil, así que su extensión breve se combina con esa doble ubicación entre clásicos y romance. La edición en castellano es del 8 de enero de 2014.",
       "evidencias": [
+        "titulo",
         "autores",
-        "titulo",
-        "numero_paginas",
         "editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Acantilado comercializa Confusión de sentimientos: 235 en tapa blanda, con un total de 112 páginas y sin otras ediciones listadas. Su código corresponde al ISBN 9788415689973.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "isbn13"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cerca de Veinticuatro horas en la vida de una mujer: 6, de Stefan Zweig, Confusión de sentimientos: 235 comparte la indagación afectiva de Stefan Zweig en formato corto. Se aparta de Miedo: 85 (Cuadernos), de Stefan Zweig por desarrollar su trama en 112 páginas con mayor margen para el conflicto interior.",
+      "texto": "Ante Veinticuatro horas en la vida de una mujer: 6, este título pone la confusión de sentimientos en el centro y no un plazo de veinticuatro horas. Miedo: 85 (Cuadernos) reduce ese campo emocional a una sola palabra, miedo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788495359391",
@@ -41,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14137eebd679729c",
-  "origen": "gemini-web"
+  "fuente_hash": "10926b958f31f492",
+  "origen": "meta-web"
 }

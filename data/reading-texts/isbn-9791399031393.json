@@ -4,35 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las fuerzas del Mall: 10 reúne poesía de Carlos Mazarío Torrijos en 84 páginas. El Mall y el número 10 del título dan las dos referencias concretas del volumen. El Garaje Ediciones lo publica para público adulto.",
+      "texto": "Carlos Mazarío Torrijos firma Las fuerzas del Mall: 10, un libro de poesía de 84 páginas. La edición de El Garaje Ediciones S.l. lo presenta con el número 10 incorporado al título.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "autores",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "84 páginas en tapa blanda forman Las fuerzas del Mall: 10, de Carlos Mazarío Torrijos. El Garaje Ediciones lo publica en castellano el 2026-12-16 como único formato disponible. No consta tapa dura entre las opciones.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El camino del haiku (Literatura), de Carlos Rubio, nombra una forma poética concreta, el haiku, frente al Mall de Carlos Mazarío Torrijos. Entonces y ahora: 40 (Cálamo poesía) se inscribe en Cálamo poesía.",
+      "texto": "El camino del haiku (Literatura) nombra una forma poética concreta, el haiku, frente al título Las fuerzas del Mall: 10. Entonces y ahora: 40 (Cálamo poesía) se distingue por pertenecer a Cálamo poesía.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410404359",
@@ -42,6 +27,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b5e7e4c6a4f6d52",
+  "fuente_hash": "ca5274d48bed9c17",
   "origen": "meta-web"
 }

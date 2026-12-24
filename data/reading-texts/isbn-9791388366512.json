@@ -1,33 +1,32 @@
 {
   "id": "isbn-9791388366512",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las novedades sociales de 2027 son el eje de Memento Express novedades sociales 2027, una publicación jurídica de Francis Lefebvre para lectores adultos interesados en esta materia. Su enfoque especializado la aleja de los libros de divulgación general y de las novelas sobre conflictos laborales o sociales.",
+      "texto": "Profesionales del ámbito laboral reciben aquí, por adelantado, las novedades del último año en materia social, en 218 páginas. Un índice alfabético y la numeración marginal de párrafos acortan la búsqueda antes de que aparezca el Memento Social 2027.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Memento Express novedades sociales 2027 puede ponerse junto a Negociacion colectiva en la transicion ecologica. por su relación con asuntos sociales y jurídicos. El primero anuncia novedades sociales de un año concreto, mientras que el segundo acota su asunto a la negociación colectiva vinculada a la transición ecológica. Ambos aparecen firmados por Varios autores.",
+      "texto": "Pack social memento Express y memento social 2027 incluye este Express junto al Memento Social 2027, mientras este volumen suelto se queda en las novedades sociales. Negociacion colectiva en la transicion ecologica. acota el tema a negociación colectiva y transición ecológica, sin el barrido anual de novedades laborales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788484176596"
+        "isbn-9788484176596",
+        "isbn-9791388366536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "317ed682586dd752",
-  "origen": "copilot-web"
+  "fuente_hash": "d10663ebce7eab62",
+  "origen": "meta-web"
 }

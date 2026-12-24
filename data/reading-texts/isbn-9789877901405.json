@@ -4,35 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sergio Bizzio reúne relatos en ZONA DE FICCIONES, con una extensión de 384 páginas. La lectura avanza por piezas separadas de narrativa contemporánea, no por una única trama continuada.",
+      "texto": "Sergio Bizzio reúne relatos en 384 páginas dentro de ZONA DE FICCIONES, en Interzona. La clasificación en relatos y antologías indica lectura por piezas breves, no una novela continua.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "ZONA DE FICCIONES es la colección de Relatos reunidos, de Sergio Bizzio, en la edición en tapa dura de Interzona en castellano. El volumen suma 384 páginas de narrativa contemporánea y relatos, con publicación editorial el 7 de diciembre de 2026. No hay Kindle ni audiolibro, de modo que esos 384 páginas solo se leen en el tomo impreso.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "editorial",
         "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "UGDU y otros relatos, de Rey Andújar, también agrupa piezas breves bajo un título colectivo. La diferencia está en la firma y la colección: Sergio Bizzio aparece en ZONA DE FICCIONES con 384 páginas.",
+      "texto": "UGDU y otros relatos, de Rey Andújar, comparte la forma breve señalada en su título. Relatos reunidos (ZONA DE FICCIONES) se distingue por agrupar textos de Sergio Bizzio en un volumen de 384 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "sinopsis_editorial",
         "titulo",
+        "autores",
         "numero_paginas"
       ],
       "enlaces": [
@@ -43,6 +32,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b62a68fb6e49d135",
+  "fuente_hash": "9988203cb99366ba",
   "origen": "meta-web"
 }

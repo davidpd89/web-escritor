@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desarrollar una historia desde su idea inicial hasta convertirla en novela es el objetivo de De la idea a la novela: Una guía práctica para desarrollar tu historia. Tali Rosu plantea una guía práctica centrada en el proceso de creación narrativa, dirigida a quienes quieren trabajar en la construcción de una novela.",
+      "texto": "Tali Rosu se dirige a quien empieza a escribir ficción y aún no ha ordenado su idea de novela. El punto de partida es ese proyecto propio, sin exigir planificación previa completa.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tiempo de Oro publica De la idea a la novela: Una guía práctica para desarrollar tu historia en tapa blanda, con 232 páginas en castellano. Esta es la edición impresa recogida para el libro de Tali Rosu, publicada el 12 de diciembre de 2026.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Teoría narrativa y ejercicios prácticos se combinan para trabajar sobre el proyecto propio, desde la idea inicial hasta su preparación. El proceso incluye explorar posibilidades, organizar ideas y tomar decisiones sobre qué contar.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Saberlo todo sobre todo, de Luis De La Rosa, pregunta hasta dónde puede llegar una mente sin límites a su curiosidad. De la idea a la novela: Una guía práctica para desarrollar tu historia se limita a convertir una intuición en narración mediante ejercicios.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410920620"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0c803b2e2afa4ea",
-  "origen": "copilot-web"
+  "fuente_hash": "71cec4315a03e7c0",
+  "origen": "meta-web"
 }

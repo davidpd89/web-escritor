@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sueño de Andreu encaja con lectores de narrativa juvenil interesados en misterios que incorporan elementos de ciencia ficción. Paul Fleming plantea una muerte inesperada y viajes en el tiempo como componentes de una misma historia.",
+      "texto": "Andreu despierta tras una pesadilla repetida a las 03:33 y arrastra a Judit y Nasim hacia la intriga. Paul Fleming hace entrar a Nicolae, anciano rumano, para abrir saltos entre la Roma antigua y 2033.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El sueño de Andreu combina el misterio con la alteración del tiempo, de modo que su planteamiento introduce una dimensión especulativa en la intriga. La obra de Paul Fleming también figura editorialmente como fantasía y novela histórica, lo que amplía su enfoque más allá del misterio convencional.",
+      "texto": "Intriga y viajes en el tiempo conviven en una novela corta de 166 páginas con 44 ilustraciones. Su clasificación cruza fantasía para jóvenes adultos, misterio histórico y ficción literaria juvenil.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El sueño de Andreu se publica en tapa blanda, con 166 páginas y unas dimensiones de 15,24 × 22,86 cm. Híbridos Books edita esta novela corta de Paul Fleming en castellano, con fecha del 15 de diciembre de 2026 e ISBN 9788409966967.",
+      "modulo": "lecturas_afines",
+      "texto": "La estrategia del parásito: 364 (Gran Angular) pertenece a la colección Gran Angular de César Mallorquí. El sueño de Andreu se distingue por las 44 ilustraciones y el salto entre Roma antigua y Europa en 2033.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491825234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c58b70f35001e6bd",
-  "origen": "copilot-web"
+  "fuente_hash": "f864a06ff5e0baf3",
+  "origen": "meta-web"
 }

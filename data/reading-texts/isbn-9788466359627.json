@@ -4,40 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Largo pétalo de mar (Best Seller | Ficción), de Isabel Allende, encaja con quien disfruta de la novela histórica en narrativa contemporánea. Quien busque un ensayo sobre historia quedará fuera, porque el peso está en la narración.",
+      "texto": "Largo pétalo de mar (Best Seller | Ficción), de Isabel Allende, se sitúa en la narrativa para adultos que combina inmigración e historia. Amazon la incluye entre las novelas literarias sobre inmigración y Penguin Bolsillo la identifica también como novela histórica. Esta combinación orienta la lectura hacia el desplazamiento de personas dentro de un marco histórico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Largo pétalo de mar (Best Seller | Ficción), de Isabel Allende, se ofrece en tapa blanda y en Kindle, en la edición de Penguin Bolsillo. Con 384 páginas, la tapa blanda se lee en pocos días y se lleva en una bolsa sin pesar demasiado. El Kindle permite llevar la novela entera en el móvil y retomar la lectura en cualquier momento.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Hija de la fortuna (Best Seller | Ficción), de Isabel Allende, comparte autora y novela histórica, pero con otra protagonista y otro viaje. Frente a Inés del alma mía (Best Seller | Ficción), de Isabel Allende, también es de la misma autora, aunque con otra época y otro escenario.",
+      "texto": "Hija de la fortuna (Best Seller | Ficción) es una referencia cercana a Largo pétalo de mar (Best Seller | Ficción) por su pertenencia a la narrativa histórica de Isabel Allende. La diferencia comprobable está en su extensión: Largo pétalo de mar tiene 384 páginas, mientras que Hija de la fortuna se presenta como otra obra de ficción de la autora dentro del catálogo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466360685",
-        "isbn-9788466357609"
+        "isbn-9788466360685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2b24479eeae9a41",
-  "origen": "meta-web"
+  "fuente_hash": "853458079ed4d1e6",
+  "origen": "copilot-web"
 }

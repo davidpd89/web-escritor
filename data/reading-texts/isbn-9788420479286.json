@@ -4,28 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller de Santiago Díaz y ya conoce la serie que nombra el título. El título lo identifica como el n.º 2, por lo que no es el punto de entrada más claro para empezar.",
+      "texto": "Para quienes siguen la narrativa criminal de Santiago Díaz, el título El amo (Jotadé 2) lo identifica como el n.º 2. Combina la novela negra con el misterio dentro de la narrativa contemporánea del autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda resulta más ligero para transportar sus 392 páginas. En Kindle ocupa solo el lector o el móvil, útil si se lee en desplazamientos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Jotadé (Jotadé 1), también de Santiago Díaz, porque ambos comparten serie y autor. Este se identifica como El amo (Jotadé 2), de modo que ocupa el lugar posterior frente al n.º 1. Para decidir el orden, el dato clave es esa numeración visible en los títulos.",
+      "texto": "Jotadé (Jotadé 1) es la lectura más directamente relacionada por la numeración que figura en ambos títulos. Los dos volúmenes pertenecen a la misma secuencia narrativa de Santiago Díaz, con El amo (Jotadé 2) situado después de Jotadé (Jotadé 1).",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410299498"
@@ -34,6 +27,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23ff4da40ce938f1",
-  "origen": "meta-web"
+  "fuente_hash": "ca5dc52750ab43c6",
+  "origen": "chatgpt-web"
 }

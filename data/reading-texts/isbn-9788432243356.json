@@ -4,50 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea dispuestos a abordar una novela de 624 páginas de Antonio Muñoz Molina. No encaja con quien busca una lectura corta ni con quien prefiere no ficción.",
+      "texto": "624 páginas y la inclusión en clásicos, narrativa contemporánea definen la escala de El jinete polaco: Prólogo de Pere Gimferrer. Antonio Muñoz Molina firma una novela extensa, en tapa dura de Austral Editorial, para una lectura adulta de largo recorrido.",
       "evidencias": [
+        "titulo",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Austral Editorial es en tapa dura e incluye un prólogo de Pere Gimferrer, como señala el título El jinete polaco: Prólogo de Pere Gimferrer. Se publicó el 2024-04-17 y consta de 624 páginas.",
+      "texto": "Pere Gimferrer aporta el prólogo que nombra el título completo de esta edición de Austral Editorial. Publicada el 2024-04-17 en tapa dura, con 624 páginas, se diferencia por ese prólogo frente a otras presentaciones de El jinete polaco.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "editorial",
-        "edicion",
         "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, una encuadernación resistente para conservar y releer un volumen de 624 páginas. Al no figurar Kindle entre los formatos disponibles, se lee en el ejemplar impreso.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Carlota Fainberg, de Antonio Muñoz Molina, por compartir autoría con El jinete polaco: Prólogo de Pere Gimferrer. También se acerca a Beltenebros: 560 (Letras Hispánicas), de Antonio Muñoz Molina, aunque esta edición se distingue por su prólogo de Pere Gimferrer y sus 624 páginas en tapa dura.",
+      "texto": "Carlota Fainberg y Sefarad (Biblioteca A. Muñoz Molina) aparecen como comparaciones de Antonio Muñoz Molina en el catálogo. El jinete polaco: Prólogo de Pere Gimferrer se separa de ambas por el prólogo de Pere Gimferrer y por sus 624 páginas en Austral Editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788420441610",
-        "isbn-9788437621456"
+        "isbn-9788432232329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f4b92b41e9b53c4",
+  "fuente_hash": "aa7d646c436ad95b",
   "origen": "meta-web"
 }

@@ -1,35 +1,35 @@
 {
   "id": "isbn-9788481514865",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Poema del cante jondo (Sin coleccion) cuenta con 208 páginas en tapa blanda. La edición de Editorial Comares está publicada en castellano y recoge la obra de Federico García Lorca.",
+      "modulo": "para_quien",
+      "texto": "Poema del cante jondo (Sin coleccion), de Federico García Lorca, centra la lectura en el cante jondo. Son 208 páginas de Editorial Comares, clasificadas en Poesía, con publicación editorial en julio de 1997.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "idioma",
-        "autores"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poema del Cante Jondo; Romancero gitano (Centenario Generación del 27) permite comparar dos formas de acceder a la poesía de Federico García Lorca. Ambos títulos incluyen Poema del Cante Jondo, pero el volumen del Centenario Generación del 27 anuncia también Romancero gitano, mientras que Poema del cante jondo (Sin coleccion) presenta una edición de 208 páginas centrada en la obra que le da título.",
+      "texto": "Poema del Cante Jondo; Romancero gitano (Centenario Generación del 27) reúne dos títulos en un mismo volumen. Aquí Poema del cante jondo (Sin coleccion) va solo, y se separa también de Sonetos-lorca (Sin coleccion), centrado en sonetos y no en el cante jondo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788437601144"
+        "isbn-9788437601144",
+        "isbn-9788481512748"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2effd8e8f1d43fed",
-  "origen": "copilot-web"
+  "fuente_hash": "a3895c10f3aaccd4",
+  "origen": "meta-web"
 }

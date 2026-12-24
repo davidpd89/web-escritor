@@ -4,44 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No Sé Dibujar, de Andrés Pi Andreu, pertenece a la literatura infantil y juvenil y plantea desde su título una dificultad relacionada con el dibujo. Su extensión de 24 páginas y su publicación por Reycraft Books identifican una obra breve centrada en esa cuestión.",
+      "texto": "Andrés Pi Andreu firma una ficción literaria juvenil de solo 24 páginas, clasificada desde 12 años. El título, No Sé Dibujar, pone el foco en la dificultad para dibujar, un punto de partida reconocible para lectores de esa edad. Reycraft Books la sitúa además en narrativa contemporánea y novela juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "No Sé Dibujar figura en tapa dura y tapa blanda, con una edición impresa de Reycraft Books de 24 páginas. La versión identificada corresponde a tapa blanda, está escrita en castellano y tiene fecha editorial del 2027-01-05.",
-      "evidencias": [
-        "titulo",
         "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Jugar en línea o al aire libre? (Yo Opino) comparte con No Sé Dibujar la autoría de Andrés Pi Andreu y el planteamiento de una cuestión cercana a las actividades infantiles. La primera presenta una elección entre el juego digital y el juego al aire libre; No Sé Dibujar sitúa el conflicto anunciado en la capacidad para dibujar, sin formularlo como una elección entre actividades.",
+      "texto": "Lo que sabe Alejandro (Nandibú), también de Andrés Pi Andreu, pertenece a la colección Nandibú. No Sé Dibujar se presenta como ficción literaria juvenil desde 12 años y suma solo 24 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "genero_amazon",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781543333510"
+        "isbn-9788497438674"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "552f491d649345bd",
-  "origen": "copilot-web"
+  "fuente_hash": "dd0e5391bd82f528",
+  "origen": "meta-web"
 }

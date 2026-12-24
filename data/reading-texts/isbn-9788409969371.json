@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Sang señala, de Sebastian Matias Vallbona Malfitano, combina novela histórica, misterio y aventuras. Esa clasificación sitúa la obra entre la ficción ambientada en un contexto histórico y una trama vinculada a la intriga. El título introduce la sangre como elemento central de su planteamiento, aunque no identifica por sí mismo un periodo concreto.",
+      "texto": "Santiago Molina llega desde Buenos Aires a Palma de Mallorca en 2008 para trabajar como periodista. Junto a Aina sigue pistas por la Catedral, los Baños Árabes, Bellver y las Cuevas del Drach.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Sang señala tiene 263 páginas y se publica en tapa blanda. Sebastian Matias Vallbona Malfitano figura como autor y responsable de esta edición en castellano. La fecha de publicación editorial es el 16 de diciembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "El ataque de 2002 al Sant Crist de la Sang pone en marcha una búsqueda centrada en su dedo. La Sang señala incluye una nota sobre lo real y lo ficticio y una ruta por cada escenario de la novela.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sangre de herejes se sitúa en 1272, mientras La Sang señala alterna el ataque de 2002 con la investigación de Santiago en 2008. ORIENTE: La señal del cielo (Mascarón ficción) arranca en el año 8 a., muy lejos de la Mallorca actual del recorrido.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370206086",
+        "isbn-9788409958795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abf397b5d67e2682",
-  "origen": "copilot-web"
+  "fuente_hash": "4112a88c3da7ec04",
+  "origen": "meta-web"
 }

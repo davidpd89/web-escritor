@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que quieren dos títulos de Eva García Sáenz de Urturi reunidos en un solo pack. No encaja con quien busca una novela breve o una sola historia, porque el conjunto suma 768 páginas.",
+      "texto": "Orientado a lectores de misterio y thriller con preferencia por volúmenes extensos, este pack de Eva García Sáenz de Urturi reúne 768 páginas en libro de bolsillo. La ficha lo sitúa en el ámbito del crimen y la narrativa contemporánea bajo el sello Booket. Conviene a quien busque dos obras reunidas en una sola compra en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "genero_amazon",
+        "editorial",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de libro de bolsillo de Booket. Con 768 páginas, ese formato concentra El libro negro de las horas y El ángel de la ciudad en un único volumen físico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "titulo"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El Libro Negro de las Horas (edición especial con cantos decorados): SERIE KRAKEN: 4 (Autores Españoles e Iberoamericanos), de Eva García Sáenz de Urturi, porque comparte autora y uno de los títulos del pack. Se diferencia en que este pack añade también El ángel de la ciudad y suma 768 páginas.",
+      "texto": "A diferencia de El Libro Negro de las Horas (edición especial con cantos decorados): SERIE KRAKEN: 4 (Autores Españoles e Iberoamericanos), este pack agrupa títulos de Eva García Sáenz de Urturi en bolsillo en vez de apostar por una edición unitaria decorada. Frente a Estuche La saga de los longevos (Novela), centra la selección en crimen y misterio en lugar de la saga de los longevos.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788408310938"
+        "isbn-9788408310938",
+        "isbn-9788408322603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2279ef0af246c9bb",
-  "origen": "meta-web"
+  "fuente_hash": "f6bfaddd079cb5ba",
+  "origen": "gemini-web"
 }

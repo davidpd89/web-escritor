@@ -1,35 +1,39 @@
 {
   "id": "isbn-9791399340808",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Volver a mí: apuntes para volver a casa trata la autoestima, los vínculos afectivos y la tendencia a cuestionarse constantemente las propias decisiones. Raquicida organiza el contenido en seis etapas y combina escritura personal con actividades que requieren la participación del lector.",
+      "texto": "Noches de libreta y una pregunta inicial, si da mucho porque es mucho o por temor a no bastar, abren el libro de Raquicida. Sus 112 páginas hablan claro de complejos, relaciones que no eran amor y conversaciones internas aplazadas, entre rabia y risa. Quien busque escribir dentro encontrará preguntas, listas y espacios para sus respuestas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Volver a mí: apuntes para volver a casa se publica en tapa blanda, con 112 páginas en castellano bajo el sello Postdata Ediciones. El volumen incluye espacios para escribir, tachar y subrayar, además de preguntas y ejercicios. Esta edición de Raquicida lleva el ISBN 9791399340808 y tiene como fecha editorial el 26 de diciembre de 2026.",
+      "modulo": "contenido_y_uso",
+      "texto": "Seis etapas ordenan preguntas, listas y ejercicios breves, con huecos para escribir respuestas propias. Raquicida invita a tachar, subrayar y releer esas páginas pasado un tiempo para comprobar el cambio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
         "sinopsis_editorial",
-        "isbn13",
-        "fecha_publicacion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autoayuda: Hasta los cojones de sentirme mal pregunta por sentirse mal y darle vueltas a todo, un punto cercano al de Raquicida. Cuando te prometieron para siempre se centra en despedidas y en lo que ya no sucederá, no en ejercicios para rellenar.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410928992",
+        "isbn-9788409937950"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a43b1b165ffc89eb",
-  "origen": "copilot-web"
+  "fuente_hash": "0a840818a317052a",
+  "origen": "meta-web"
 }

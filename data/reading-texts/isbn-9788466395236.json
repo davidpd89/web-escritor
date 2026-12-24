@@ -4,53 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en San Francisco 1866 y en Chile durante la guerra civil de 1891. No encaja con quien evita ficción con periodismo y con búsqueda de orígenes familiares ligada a la familia Del Valle.",
+      "texto": "Emilia del Valle protagoniza una historia de independencia personal, periodismo y búsqueda familiar situada entre San Francisco y Chile. Mi nombre es Emilia del Valle (edición limitada) (Campaña | Ahora por menos), de Isabel Allende, se dirige a lectores adultos interesados en novelas históricas protagonizadas por mujeres que desafían las convenciones de su época.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Mi nombre es Emilia del Valle (edición limitada) (Campaña | Ahora por menos), de Isabel Allende, propone novela histórica con amor, guerra, periodismo y aventura. Sigue a Emilia del Valle, hija de monja irlandesa y aristócrata chileno, que publica a los diecisiete años bajo pseudónimo masculino y va a Chile con Eric Whelan.",
+      "texto": "La guerra civil chilena de 1891 constituye el principal escenario de conflicto de Mi nombre es Emilia del Valle (edición limitada) (Campaña | Ahora por menos). Emilia trabaja como corresponsal junto a Eric Whelan y sus investigaciones periodísticas se entrecruzan con la búsqueda de su padre y de sus vínculos con la familia Del Valle. La narración combina acontecimientos históricos y una trama de identidad familiar.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es libro de bolsillo de Penguin Bolsillo con 368 páginas, dentro de campaña de edición limitada. Figura en el catálogo de la editorial como novela histórica, con presencia también de aventuras y narrativa contemporánea.",
+      "texto": "Mi nombre es Emilia del Valle (edición limitada) (Campaña | Ahora por menos) se identifica expresamente como edición limitada dentro de la campaña Ahora por menos. Penguin Bolsillo la publica en castellano, en formato de libro de bolsillo, con 368 páginas y fecha de publicación del 2027-01-07. Esta presentación permite distinguirla del Estuche La casa de los espíritus | Mi nombre es Emilia del Valle (Best Seller | Ficción), que reúne ambas novelas.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
+        "edicion",
+        "idioma",
         "numero_paginas",
-        "categorias",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 368 páginas, el bolsillo funciona para lectura seguida y para regalo dentro de campaña. En Kindle se lleva entero en el móvil y en audiolibro se sigue el recorrido entre San Francisco y Chile.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Estuche La casa de los espíritus | Mi nombre es Emilia del Valle (Best Seller | Ficción), de Isabel Allende, que reúne dos títulos, este es solo Mi nombre es Emilia del Valle (edición limitada). Frente a Hija de la fortuna (Best Seller | Ficción), de Isabel Allende, que también sigue a una mujer en 1866, aquí la protagonista ejerce como corresponsal en Chile en 1891 junto a Eric Whelan.",
+      "texto": "La casa de los espíritus (edición especial firmada por la autora) (Campaña | Libros firmados) pertenece al mismo universo familiar que Mi nombre es Emilia del Valle (edición limitada) (Campaña | Ahora por menos), según Isabel Allende. La diferencia está en el foco narrativo de esta última: Emilia del Valle ejerce el periodismo durante la guerra civil chilena de 1891 y busca sus orígenes familiares. Hija de la fortuna (Best Seller | Ficción) también forma parte de esa saga familiar.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466381161",
         "isbn-9788466360685",
         "isbn-9788466367912"
       ]
@@ -58,6 +51,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6487cc945d13118b",
-  "origen": "meta-web"
+  "fuente_hash": "e16f3e8b169719b6",
+  "origen": "copilot-web"
 }

@@ -4,32 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucy Foley recupera a Miss Marple en los Alpes suizos en 1950, dentro de un hotel de lujo aislado por la nieve. Políticos, aristócratas y estrellas de cine comparten espacio con la anciana detective.",
+      "texto": "Miss Marple vuelve 50 años después de su último caso, de la mano de Lucy Foley, en 416 páginas. En 1950, un hombre sube vivo a un teleférico en los Alpes suizos y aparece muerto en la cima.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un hombre sube vivo a un teleférico y aparece muerto en la cima del Grand Alpine Hotel. La tormenta corta la huida y convierte a los huéspedes en sospechosos mientras afloran secretos y traiciones.",
+      "texto": "Detectives tradicionales y amateurs enmarcan el Grand Alpine Hotel incomunicado por una tormenta de nieve. Políticos, estrellas de cine y aristócratas quedan bajo sospecha mientras Miss Marple observa.",
       "evidencias": [
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "416 páginas en tapa blanda publica Editorial Espasa, con Kindle como alternativa. El impreso pertenece a Biblioteca Agatha Christie, dato visible en el título completo.",
-      "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Noche eterna (Biblioteca Agatha Christie) comparte colección y universo de Agatha Christie, mientras Crimen en el Gran Hotel Alpine. Un nuevo caso de Miss Marple (Biblioteca Agatha Christie) está escrito por Lucy Foley. El enigma de Navidad sitúa su acción en Nochebuena de 1943, siete años antes del hotel alpino de 1950.",
+      "texto": "Noche eterna (Biblioteca Agatha Christie) comparte la colección Biblioteca Agatha Christie. Crimen en el Gran Hotel Alpine. Un nuevo caso de Miss Marple (Biblioteca Agatha Christie) lo firma Lucy Foley y sitúa el crimen en 1950 en los Alpes suizos.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -37,13 +29,12 @@
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467085099",
-        "isbn-9788419722263"
+        "isbn-9788467085099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec1d098157be1135",
+  "fuente_hash": "b949b69ef1dffca3",
   "origen": "meta-web"
 }

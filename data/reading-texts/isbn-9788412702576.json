@@ -4,38 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nacho Redondo firma Microteatro. Un árbol, dos hijos y este libro, identificado en el título como el n.º 11. Sus 250 páginas reúnen teatro en formato de microteatro.",
+      "texto": "Microteatro Ediciones publica en castellano a Nacho Redondo, en un volumen numerado 11 de 250 páginas. Artes escénicas marca su ubicación para quien sigue microteatro y busca Un árbol, dos hijos y este libro.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Microteatro Ediciones publica este volumen en tapa blanda. Tiene 250 páginas en castellano y es el único formato disponible.",
-      "evidencias": [
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Microteatro por amor: 2, de Varios autores, comparte serie y planteamiento de microteatro, con el amor como tema. 1936: 278 (Teatro), de Andrés Lima, Albert Boronat, Juan Cavestany y Juan Mayorga, sitúa su referencia en 1936.",
+      "texto": "Microteatro por amor: 2, de Varios autores, comparte microteatro y numeración de serie. Microteatro. Un árbol, dos hijos y este libro: 11 lleva firma única de Nacho Redondo frente a la autoría colectiva de aquel.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412702552",
-        "isbn-9788410060739"
+        "isbn-9788412702552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8781ff34adfa4d77",
+  "fuente_hash": "e2c7c66c262b7fad",
   "origen": "meta-web"
 }

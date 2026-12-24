@@ -1,33 +1,38 @@
 {
   "id": "isbn-9798237750447",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dejar la ciudad y vivir en el campo, de Tamara Blanca, examina cómo el tráfico nocturno, las notificaciones y la exposición continuada a noticias afectan al sueño, la atención y el estrés. También aborda opciones de empleo rural, como trabajar en una granja o establecer un negocio en un pueblo, a partir de la experiencia de la autora.",
+      "texto": "Barcelona y una masía catalana marcan el antes y el después de Tamara Blanca. Su recorrido interesa a quien sopesa teletrabajar, montar un negocio rural o trabajar por internet desde un pueblo.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Dejar la ciudad y vivir en el campo cuenta con 150 páginas en tapa blanda, en una edición en castellano de Grupo Editorial Segura. Publicado en diciembre de 2026, el volumen combina la experiencia de Tamara Blanca con estudios sobre el estrés, el descanso y los efectos del entorno urbano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Ruido urbano, prisas, pantallas y conversaciones vacías se examinan por su efecto en el cuerpo, el sueño y la cabeza. Hay estudios sobre estrés, atención, descanso y naturaleza, junto a escritos de hace siglos sobre buscar calma.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Walden: La vida en los bosques (NARRATIVA), de Henry David Thoreau, plantea qué se necesita realmente para vivir. Dejar la ciudad y vivir en el campo actualiza esa pregunta con teletrabajo y una masía en Cataluña.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411724524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "068a2a1878d200dd",
-  "origen": "copilot-web"
+  "fuente_hash": "9308261d8e611ae1",
+  "origen": "meta-web"
 }

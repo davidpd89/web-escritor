@@ -4,46 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles aficionados al cómic de terror y a los misterios que se desarrollan en lugares aislados. La presencia de desapariciones y personajes de aspecto inquietante puede resultar incómoda para quienes prefieren historias sin elementos macabros.",
+      "texto": "Akane Kuriya trabaja como cuidadora interna en una mansión del monte Kishio, también llamado Kishimo, donde desaparecen personas en los montes aledaños. Quien siga la serie de Kazuki Miura encuentra aquí el volumen con Kiwako Miyazono, la dueña de aspecto cadavérico.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Combina terror y misterio mediante una investigación que surge del trabajo de una cuidadora en una mansión apartada. Las desapariciones en los alrededores y los secretos del lugar alimentan la incertidumbre. Dentro de la serie, el título lo identifica como el n.º 02.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 208 páginas en un volumen manejable para leer fuera de casa. El soporte impreso permite apreciar la composición gráfica de las páginas y conservar el ejemplar junto al resto de la serie.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
+        "sinopsis_editorial",
+        "autores",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El cuidado del cadáver Núm. 01: 1 comparte serie y autoría con este volumen de Kazuki Miura. La diferencia está en la numeración: el primero ocupa una posición anterior, mientras que este corresponde a la segunda entrega.",
+      "modulo": "encaje_documentado",
+      "texto": "Misterio sobrenatural y horror se cruzan en la mansión apartada donde Akane conoce a sus colegas y a Kiwako Miyazono. Cada enigma abre otro mientras crece la amenaza sobre la cuidadora atrapada en ese entorno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cuidado del cadáver Núm. 01: 1 comparte autora, serie y mansión, y precede a este tomo en la historia de Akane Kuriya. Gideon Falls. Edición integral. Libro 1. La leyenda del granero negro (Sillón Orejero) también gira en torno a un lugar sobrenatural ligado a muerte y locura, pero con un granero en vez del monte Kishimo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370520113"
+        "isbn-9791370520113",
+        "isbn-9791387927714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d63da26e11a64ce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2d395fcc9116eb92",
+  "origen": "meta-web"
 }

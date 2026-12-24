@@ -4,42 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 3 años, Spidey y sus amigos intentan detener el plan de Rhino. Marvel firma este cuento para llevar de Libros Disney.",
+      "texto": "A partir de 3 años, Spidey entra en acción con su superequipo para frenar una travesura de Rhino. Son 10 páginas de cartón de Libros Disney, dentro de la franja de 3 a 5 años, con una aventura completa y muy breve para leer de una sentada.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Rhino plantea el problema y Spidey entra en acción con su superequipo durante 10 páginas. Se lee como cuento completo y breve, de principio a desenlace del plan, en libro de cartón para llevar.",
+      "texto": "Mi libro para llevar anuncia su uso en el título: un cuento breve para leer donde sea. Spidey y su superequipo. Mi libro para llevar se resuelve en 10 páginas de cartón, sin figuritas ni actividades añadidas.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
-        "numero_paginas",
-        "edicion",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Libros Disney lo presenta como libro de cartón de 10 páginas, en tapa dura. No hay Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Spidey y su superequipo. Misión contra Rhino: Cuento comparte a Rhino como antagonista en el título. Spidey y su superequipo. Mi libro para llevar se distingue por ser libro de cartón de 10 páginas a partir de 3 años.",
+      "texto": "Spidey y su superequipo. Misión contra Rhino: Cuento, de Marvel, comparte a Rhino como antagonista. La diferencia está en el formato para llevar y en las 10 páginas de cartón de este volumen.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788410362499"
@@ -48,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "024ffcd793cde3b4",
+  "fuente_hash": "51b26e9c32dbef1d",
   "origen": "meta-web"
 }

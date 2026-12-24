@@ -4,40 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pesadilla antes de Navidad. Cine en casa: Cuento y proyector está dirigido al público infantil que busca una historia de Disney presentada como cuento con proyector. Sus 32 páginas sitúan la propuesta en un formato breve, centrado en Pesadilla antes de Navidad.",
+      "texto": "Cuento ilustrado con proyector en 32 páginas, Pesadilla antes de Navidad. Cine en casa: Cuento y proyector está pensado para sesiones de lectura compartida en familia sobre el universo de Disney. Libros Disney lo publicó el 2026-09-30 en tapa dura como pieza breve de cine en casa.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 32 páginas de Pesadilla antes de Navidad. Cine en casa: Cuento y proyector se publican en tapa dura bajo el sello Libros Disney. El título identifica la propuesta como cuento y proyector, mientras que la edición disponible corresponde al volumen físico en castellano.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo comparte con este libro el universo de Pesadilla antes de Navidad y la autoría de Disney. La diferencia está en la presentación: aquel se identifica como cuento para leer solo, mientras que Pesadilla antes de Navidad. Cine en casa: Cuento y proyector incorpora el proyector a su propuesta.",
+      "texto": "Respecto a Pesadilla antes de Navidad. El diario de Sally, Pesadilla antes de Navidad. Cine en casa: Cuento y proyector reduce el recorrido a 32 páginas e incorpora proyector en lugar de centrarse en un volumen extenso. Frente a Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo, comparte el mismo imaginario de Disney pero prioriza la dinámica de cine en casa.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901806"
+        "isbn-9791387901806",
+        "isbn-9791387901882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8548e5c4c7e5757",
-  "origen": "copilot-web"
+  "fuente_hash": "d5ce22489ae2ca9d",
+  "origen": "gemini-web"
 }

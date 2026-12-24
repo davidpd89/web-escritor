@@ -4,40 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Registrar los primeros años de un bebé es la finalidad de Disney. Mis primeros años: Libro de recuerdos de tu bebé (Varios). La publicación de Disney se plantea como un libro de recuerdos familiares, con 40 páginas destinadas a esa etapa de la vida del bebé.",
+      "texto": "Pensado como registro familiar de los primeros años del bebé, Disney. Mis primeros años: Libro de recuerdos de tu bebé (Varios) suma 40 páginas en encuadernación en espiral. Libros Disney lo editó el 3 de junio de 2026 con el enfoque de familia y crianza y tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Disney. Mis primeros años se presenta en una edición de Libros Disney con encuadernación en espiral y 40 páginas. El formato comercial indicado es tapa blanda, y el contenido está concebido como un libro de recuerdos de los primeros años del bebé. La publicación está en castellano.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Stitch. Destroza este libro, de Disney, comparte con Disney. Mis primeros años su planteamiento de libro vinculado a una actividad, más allá de la lectura de una historia. La diferencia está en la finalidad: Destroza este libro propone intervenir sobre el propio volumen, mientras que Mis primeros años está dedicado a conservar recuerdos del bebé.",
+      "texto": "A diferencia de Stitch. Superstickers, que funciona como cuaderno de pegatinas centrado en el personaje, este volumen actúa como archivo cronológico del bebé. Frente a Princesas. ¿Dónde están las Princesas? Jardines secretos (¿Dónde está?), prioriza la conservación de recuerdos propios sobre los pasatiempos ilustrados.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901561"
+        "isbn-9791387526948",
+        "isbn-9791387901202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "783df07077c50307",
-  "origen": "copilot-web"
+  "fuente_hash": "63fd2081a31fe599",
+  "origen": "gemini-web"
 }

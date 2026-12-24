@@ -4,49 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con peques que disfrutan buscando y señalando en imágenes de bosque y con familias que quieren un cartón de 16 páginas para lectura breve. No encaja con quien espera texto largo o capítulos, porque Busca busca en el bosque (Álbumes ilustrados) de Caroline Dall'Ava es álbum en libro de cartón.",
+      "texto": "Un bosque para buscar organiza este álbum de Caroline Dall'Ava, clasificado en actividades, aprendizaje temprano y naturaleza. Con 16 páginas de cartón, Busca busca en el bosque (Álbumes ilustrados) pide mirar y señalar más que escuchar una historia larga.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Se usa como juego de observación: se abre el libro de cartón de tapa dura y se pide encontrar elementos entre los árboles. Sus 16 páginas de Editorial Luis Vives permiten señalar, contar y volver atrás para repasar lo encontrado.",
-      "evidencias": [
-        "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, en libro de cartón de Editorial Luis Vives. El cartón grueso resiste el manoseo repetido y mantiene las páginas rígidas para que el peque señale sin doblar.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con ¡Miau! Sonidos de los animales. Mi primer libro de sonidos (Libros con sonido), de Caroline Dall'Ava, comparte autora, sello y libro de cartón para primera infancia, pero aquel añade sonido y este propone búsqueda visual en el bosque. Ambos son de Editorial Luis Vives y se usan señalando y nombrando en voz alta.",
+      "texto": "¡Miau! Sonidos de los animales. Mi primer libro de sonidos (Libros con sonido), también de Caroline Dall'Ava, se apoya en sonidos de animales de compañía. Aquí, en cambio, el juego es buscar en el bosque sin que el título anuncie melodías ni sonidos.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408323112"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "como_se_utiliza: título: «como anuncia el título» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
+    "faltan módulos: como_se_utiliza"
+  ],
   "version": 3,
-  "fuente_hash": "19a08623fb35fcf9",
+  "fuente_hash": "667da38bf6bf8f58",
   "origen": "meta-web"
 }

@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los seguidores de Uketsu interesados en el misterio con componentes violentos son el público de esta novela. Sus 288 páginas ofrecen una extensión intermedia dentro de la narrativa de suspense.",
+      "texto": "Uketsu sitúa esta novela en el cruce de la ficción literaria y el misterio con componentes violentos, en una entrega de 288 páginas. Quien busque tramas de investigadores privados dentro de la narrativa contemporánea encuentra aquí una referencia directa del catálogo.",
       "evidencias": [
+        "titulo",
         "autores",
         "genero_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo presenta Strange pictures (edición especial limitada Verano) (Campaña | Ahora por menos) dentro de su campaña estival de ediciones limitadas. Esta presentación de la novela de Uketsu reúne 288 páginas en castellano, con encuadernación flexible.",
+      "texto": "Penguin Bolsillo publica el 2026-07-02 una tirada de bolsillo identificada como edición especial limitada Verano (Campaña | Ahora por menos) con ISBN 9788466389419. En el catálogo comparte estante con Strange houses (edición limitada) (Strange Books) (Campaña | Ahora por menos) y Strange maps (Strange Books) (Roja y negra), ambos firmados por Uketsu.",
       "evidencias": [
         "titulo",
-        "editorial",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Strange maps (Strange Books) (Roja y negra) y Strange pictures (edición especial limitada Verano) (Campaña | Ahora por menos) pertenecen a la narrativa de misterio de Uketsu. Sus respectivos títulos remiten a referentes visuales diferentes: los mapas en el primero y las imágenes en el segundo.",
+      "texto": "Comparte autoría y línea editorial con Strange houses (edición limitada) (Strange Books) (Campaña | Ahora por menos), de Uketsu, centrada en una habitación oculta. A diferencia de ese título y de Strange maps (Strange Books) (Roja y negra), esta edición de 288 páginas se vincula en las rutas de compra a investigadores privados y a la etiqueta de misterio violento.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788466394932",
         "isbn-9791387740672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea166503468971b2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1051dce07d7433f7",
+  "origen": "gemini-web"
 }

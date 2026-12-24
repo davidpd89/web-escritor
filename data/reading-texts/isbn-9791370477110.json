@@ -1,30 +1,31 @@
 {
   "id": "isbn-9791370477110",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hablar en público es la habilidad que anuncian José María Buceta y Alejandro Buceta en Saliendo a Escena. Su lector prepara intervenciones ante audiencia y busca un texto breve de 190 páginas.",
+      "texto": "Hablar en público y gestionar el miedo escénico ocupan las 190 páginas de José María Buceta y Alejandro Buceta. Saliendo a Escena. El arte de hablar en público trabaja conceptos y estrategias para el orador y sus discursos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
         "autores",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "190 páginas en tapa blanda edita Editorial Dykinson el 10 de diciembre de 2026. los formatos disponibles deja Saliendo a Escena. El arte de hablar en público en esa encuadernación.",
+      "modulo": "lecturas_afines",
+      "texto": "El síndrome de la impostora (edición especial): ¿Por qué las mujeres siguen sin creer en ellas mismas? (FEMINISMO) comparte el trabajo sobre inseguridad personal. Aquí esa inseguridad se concreta en miedo escénico y discursos ante una audiencia.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411005616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d586e9cfad57f4c",
+  "fuente_hash": "1dd9323cf55af5c5",
   "origen": "meta-web"
 }

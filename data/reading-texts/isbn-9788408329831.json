@@ -4,55 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mañana volverás a perder se dirige a lectores a partir de 16 años interesados en una novela romántica de Dara Kelton. Su planteamiento presenta una historia sentimental que cuestiona la posibilidad de encontrar salvación o un desenlace sin consecuencias dolorosas.",
+      "texto": "A partir de 16 años, Mañana volverás a perder plantea una novela romántica juvenil de Dara Kelton sin finales limpios. Crossbooks la vincula a la convocatoria Nuevos Talentos Crossbooks 2026.",
       "evidencias": [
+        "edad_recomendada",
         "titulo",
         "autores",
-        "edad_recomendada",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 16 años es la recomendación editorial para Mañana volverás a perder. La presentación de Dara Kelton anticipa una historia emocionalmente dolorosa, marcada por la ausencia de soluciones fáciles y finales reconfortantes.",
+      "texto": "La edad indicada es a partir de 16 años para sus 368 páginas. El tono descrito rechaza la salvación y los golpes de luz, un dato a tener en cuenta ante temas sociales y familiares.",
       "evidencias": [
-        "titulo",
-        "autores",
         "edad_recomendada",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El romance de Mañana volverás a perder parte de una visión poco complaciente de las relaciones sentimentales. Dara Kelton plantea una historia que rechaza la promesa de salvación y los desenlaces limpios, aunque su presentación no desarrolla una trama concreta ni identifica a sus protagonistas.",
+      "texto": "Romántica juvenil con ficción literaria y temas sociales y familiares: esa es la combinación que sitúa la novela de Dara Kelton. La historia se presenta sin promesa de final limpio.",
       "evidencias": [
-        "titulo",
+        "genero_amazon",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 368 páginas de Mañana volverás a perder se publican en rústica con solapas bajo el sello Crossbooks. También figura una versión Kindle, que ofrece el texto en formato digital frente a la encuadernación física de la edición impresa.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La noche que encendimos Nueva York, de Cristina Prada, comparte con Mañana volverás a perder el interés por las relaciones sentimentales intensas. Mientras el primero destaca una atracción que escapa a la voluntad, Dara Kelton presenta el amor desde una perspectiva que cuestiona los desenlaces felices y la posibilidad de salvación.",
+      "texto": "La noche que encendimos Nueva York, de Cristina Prada, comparte el eje romántico juvenil. Mañana volverás a perder se diferencia por su planteamiento sin salvación ni finales limpios, frente al latido rápido que anuncia aquel título.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408326823"
@@ -61,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f27b6214b855357",
-  "origen": "copilot-web"
+  "fuente_hash": "d5d059acf3568386",
+  "origen": "meta-web"
 }

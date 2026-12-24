@@ -4,38 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía de Ana María Matute y acepta una lectura muy larga de 768 páginas. No encaja con quien quiera terminar un libro en pocas sesiones o prefiera relatos breves.",
+      "texto": "Olvidado Rey Gudú, de Ana María Matute, se clasifica en fantasía gaslamp y en mitos, leyendas y sagas, con 768 páginas en Ediciones Destino. Esa extensión y esa doble ruta de fantasía lo separan de una novela juvenil breve, aunque la editorial también lo incluye entre clásicos y novela juvenil.",
       "evidencias": [
+        "titulo",
         "autores",
+        "genero_amazon",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Ediciones Destino reduce el peso de un volumen de 768 páginas frente a una cubierta rígida. Aun con esa ventaja, es un libro grueso para llevar a diario y se lee con más comodidad apoyado en mesa o en el regazo. Para conservarlo, conviene no forzar la apertura en las páginas centrales.",
-      "evidencias": [
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cuentos de Ana María Matute por compartir autora, pero la experiencia de lectura cambia por la extensión. Olvidado Rey Gudú suma 768 páginas frente al planteamiento de cuentos del otro título. Quien quiera conocer a Ana María Matute en piezas breves tiene ahí una vía distinta a esta novela larga.",
+      "texto": "El polizón del Ulises (LITERATURA JUVENIL - Clásicos Modernos) comparte autora con Olvidado Rey Gudú, pero aquel se anuncia como literatura juvenil y este como fantasía de mitos, leyendas y sagas. Luciérnagas (Contemporánea) lleva otra marca de colección, Contemporánea, frente a las 768 páginas de esta edición de Ediciones Destino.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "genero_amazon",
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788423370047"
+        "isbn-9788467860870",
+        "isbn-9788423344048"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21ab55cbdbf44ef1",
+  "fuente_hash": "256c781ce69772b0",
   "origen": "meta-web"
 }

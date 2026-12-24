@@ -4,40 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La lectura autónoma es la propuesta de Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo. Disney dirige este cuento al público infantil que se interesa por Pesadilla antes de Navidad y por los libros concebidos para leer individualmente.",
+      "texto": "Pensado como cuento para leer solo de 32 páginas en ficción literaria, Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo atiende a quienes buscan una lectura autónoma corta de Disney. Libros Disney publicó esta edición en tapa dura el 2026-09-30.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 32 páginas de Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo se presentan en tapa dura. Libros Disney publica esta edición en castellano y el catálogo recoge únicamente ese formato. El subtítulo identifica su propuesta como un cuento para leer solo.",
-      "evidencias": [
-        "titulo",
+        "genero_amazon",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "idioma",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pesadilla antes de Navidad. Cine en casa: Cuento y proyector permite comparar dos propuestas infantiles de Disney vinculadas a Pesadilla antes de Navidad. Ambas parten del mismo universo, pero Cine en casa añade un proyector y Voy a leer: Un cuento para leer solo pone el acento en la lectura individual.",
+      "texto": "Frente a Enredados. Voy a leer: Un cuento para leer solo, Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo conserva el enfoque de lectura autónoma pero cambia el universo por el de Pesadilla antes de Navidad. Respecto a Pesadilla antes de Navidad. El diario de Sally, condensa la experiencia en 32 páginas en lugar de un volumen de formato extenso.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387526986"
+        "isbn-9791387901790",
+        "isbn-9791387901882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1c7df1918c099e1",
-  "origen": "copilot-web"
+  "fuente_hash": "4f5524c50b2c5f82",
+  "origen": "gemini-web"
 }

@@ -4,31 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Meditaciones sobre los arcanos mayores del Tarot ocupan 716 páginas de Anónimo en Herder Editorial. Piden lectura pausada y continuada, no una consulta rápida de significados. Quien busque una guía breve o una novela no encontrará ese formato anunciado.",
+      "texto": "716 páginas de meditaciones se detienen en los arcanos mayores del Tarot. Herder Editorial lo sitúa entre filosofía, religión y espiritualidad y ensayo, con una extensión que marca una lectura pausada por piezas.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "autores",
+        "sinopsis_editorial",
         "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "716 páginas en Tapa blanda forman un tomo grueso de Herder Editorial, más de mesa que de bolso. No hay otro formato disponible para aliviar el peso ni leer en el móvil. Para volver a meditaciones concretas, el papel permite marcar y consultar.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Bhagavad Gita (edición bilingüe sánscrito-español): con introducción de un profesor de la Universidad de Cambridge comparte autoría de Anónimo y materia espiritual. Esa edición bilingüe difiere de las meditaciones sobre el Tarot de Los arcanos mayores del Tarot: Meditaciones (fuera de colección).",
+      "texto": "Bhagavad Gita (edición bilingüe sánscrito-español): con introducción de un profesor de la Universidad de Cambridge comparte el terreno espiritual, pero ofrece un texto bilingüe sánscrito-español. Los arcanos mayores del Tarot: Meditaciones organiza en cambio su materia como meditaciones en castellano.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo",
+        "idioma"
       ],
       "enlaces": [
         "isbn-9788491050704"
@@ -37,6 +27,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8747676af35f2fb6",
+  "fuente_hash": "9c0d33b886445f21",
   "origen": "meta-web"
 }

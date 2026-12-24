@@ -4,44 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Princesas. Vísteme con imanes 2: Libro magnético, de Disney, está orientado al público infantil que busca combinar escenarios y atuendos mediante piezas magnéticas. Sus 10 páginas en tapa dura priorizan la interacción directa sobre la lectura secuencial.",
+      "texto": "Manipulación directa con imanes sustituye a la lectura larga en Princesas. Vísteme con imanes 2: Libro magnético, un volumen de Libros Disney de apenas 10 páginas en tapa dura. Resulta adecuado para juego infantil centrado en vestir personajes, no para tramas extensas ni narración continuada. Su brevedad responde a la mecánica física del soporte.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el único formato disponible en esta edición de Libros Disney, fechada el 2026-10-07 con 10 páginas en castellano. No constan versiones en tapa blanda ni en Kindle, por lo que todo el conjunto depende del soporte impreso magnético.",
-      "evidencias": [
         "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
         "formato_edicion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Princesas. Viste a las princesas con imanes: Libro magnético, de Disney, coincide en el planteamiento de vestir princesas con piezas imantadas, como entrega cercana de la misma línea. Frente a Princesas. Superstickers, de Disney, cambia el recurso manipulativo de los imanes por adhesivos.",
+      "texto": "Comparte mecánica magnética con Princesas. Viste a las princesas con imanes: Libro magnético, aunque se presenta como segunda entrega del motivo de vestuario. Frente a Stitch. Vísteme con imanes: Libro magnético, mantiene el juego de cambiar atuendos pero traslada el foco de Stitch a las princesas de Libros Disney.",
       "evidencias": [
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788418335952",
-        "isbn-9791387526955"
+        "isbn-9791387901417"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f2f488db0a52ede",
+  "fuente_hash": "51f40763a47d2054",
   "origen": "gemini-web"
 }

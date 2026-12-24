@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las malas notas escolares desencadenan la aventura de El Bosque Feliz: Buenas Calificaciones: 1. James Malloy utiliza el encuentro de una niña con el señor Árbol y otros personajes parlantes para tratar el esfuerzo académico, la responsabilidad personal y la importancia de escuchar a los padres mediante un cuento infantil ilustrado.",
+      "texto": "Una niña triste por malas calificaciones entra en un bosque mágico y conoce al señor Árbol en El Bosque Feliz: Buenas Calificaciones: 1, de James Malloy. Son 24 páginas ilustradas sobre esforzarse en la escuela y escuchar a los padres.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Bosque Feliz: Buenas Calificaciones: 1 se presenta en tapa blanda y tiene 24 páginas. La edición de Good Stories está escrita en castellano e incluye ilustraciones que acompañan el encuentro de la protagonista con el señor Árbol y sus amigos del bosque.",
+      "modulo": "lecturas_afines",
+      "texto": "Los protectores del bosque de Sofía: 0 (La mirada de Daniel) también usa un bosque mágico, pero con cuatro jóvenes y sus fortalezas. El Bosque Feliz: Buenas Calificaciones: 1 se centra en una niña, el señor Árbol y las calificaciones escolares.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388537325"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "973edd3601921729",
-  "origen": "copilot-web"
+  "fuente_hash": "4ac8760f127ee095",
+  "origen": "meta-web"
 }

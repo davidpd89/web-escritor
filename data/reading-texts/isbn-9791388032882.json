@@ -1,31 +1,38 @@
 {
   "id": "isbn-9791388032882",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Espa?A interminable (El ojo del tiempo), de Cees Nooteboom, pertenece a la literatura de viajes y está vinculado a la colección El ojo del tiempo. Su clasificación combina el ensayo con la escritura viajera, por lo que sitúa el interés de la obra en la experiencia y la reflexión sobre los lugares.",
+      "texto": "Cees Nooteboom recopila crónicas escritas tras décadas recorriendo España desde los años cincuenta. Su relación con la cultura española incluye también a escritores y pintores a los que rinde homenaje.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Sesenta y cinco años de viajes continuados permiten contrastar la España franquista, el interior y las localidades costeras turísticas. Las crónicas personales observan además la transformación del país desde la década de 1950.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "España interminable: Crónicas de un viajero: 171 (El Ojo del Tiempo) es la comparación más directa con Espa?A interminable (El ojo del tiempo): ambos títulos pertenecen a Cees Nooteboom y remiten a España dentro de El Ojo del Tiempo. El primero identifica expresamente unas crónicas de viaje y el número 171 de la colección; el segundo presenta una denominación más breve, sin ese subtítulo ni numeración.",
+      "texto": "El desvío a Santiago: 2 (El Ojo del Tiempo) concentra el viaje de Cees Nooteboom en la ruta a Santiago. Esta selección recorre España durante décadas y suma artículos sobre su cultura, escritores y pintores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388032165"
+        "isbn-9788498413786"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ad65d08fdfd2bf8",
-  "origen": "copilot-web"
+  "fuente_hash": "c93f5025fb60b2a9",
+  "origen": "meta-web"
 }

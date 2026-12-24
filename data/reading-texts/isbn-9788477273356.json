@@ -4,30 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El món d'ahir: memòries d'un europeu: 9 (D'un dia a l'altre) se dirige a quienes buscan memorias extensas de Stefan Zweig, con 536 páginas. El título lo identifica como el n.º 9 y combina el registro biográfico con el contexto histórico.",
+      "texto": "El món d'ahir: memòries d'un europeu: 9 (D'un dia a l'altre) suma 536 páginas de Stefan Zweig en Quaderns Crema. Biografías y memorias es el ámbito editorial, en tapa blanda y con publicación del 10 de mayo de 2001. Su extensión supera a El mundo de ayer: Memorias de un europeo (Clásicos), también de Stefan Zweig.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Quaderns Crema publica este título en tapa blanda como única entrada de los formatos disponibles, con 536 páginas. La ficha indica idioma es y fecha de publicación del 10 de mayo de 2001.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo de ayer: Memorias de un europeo (Clásicos), de Stefan Zweig parte del mismo proyecto memorialístico, pero cambia el título y la presentación editorial respecto a El món d'ahir: memòries d'un europeu: 9 (D'un dia a l'altre). María Estuardo: 263, de Stefan Zweig traslada el interés de Stefan Zweig hacia una figura histórica concreta.",
+      "texto": "El mundo de ayer: Memorias de un europeo (Clásicos) comparte autor, Stefan Zweig, y memorias de un europeo. María Estuardo: 263 se centra en María Estuardo, no en memorias propias.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores"
       ],
       "enlaces": [
@@ -39,6 +31,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ffaaf5f6107ce13",
-  "origen": "gemini-web"
+  "fuente_hash": "dfcb6455ff2f4bca",
+  "origen": "meta-web"
 }

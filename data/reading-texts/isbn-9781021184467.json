@@ -4,44 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la correspondencia histórica y en las relaciones personales durante etapas políticas y militares. Su contenido epistolar encaja menos con quien busca una biografía narrada de manera continua o una novela histórica con personajes y escenas construidos.",
+      "texto": "Napoleón y Josefina se escriben durante la Primera Campaña de Italia, el Consulado y el Imperio en estas 176 páginas. Quien busca correspondencia histórica entre ambos, con cartas también de Josefina a su hija, tiene aquí ese conjunto.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Reúne cartas de Napoleón a Josefina correspondientes a la primera campaña de Italia, el Consulado y el Imperio, además de cartas de Josefina a Napoleón y a su hija. El enfoque documental permite acercarse a esas relaciones mediante correspondencia situada en diferentes momentos históricos.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa blanda contiene 176 páginas y presenta una recopilación de correspondencia histórica. Su extensión permite leer las cartas en sesiones separadas y volver a los intercambios de cada etapa, sin exigir el seguimiento de una narración extensa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Noticias Biográficas Del Escelentísimo Señor D. Manuel Pavía Y Lacy, Marqués De Novaliches, Vizconde De Rabosal ... comparte el interés por figuras históricas y sus trayectorias personales. Sin embargo, aquella obra se presenta como noticias biográficas, mientras que esta reúne cartas intercambiadas durante distintas etapas políticas y familiares.",
+      "texto": "Historia Y Cartas Autenticas En Prosa Y Verso Des Los Celebres Amantes Abelardo Y Eloisa... combina historia y cartas en prosa y verso de Abelardo y Eloisa, frente a la correspondencia de Napoleón y Josefina. Noticias Biográficas Del Escelentísimo Señor D. Manuel Pavía Y Lacy, Marqués De Novaliches, Vizconde De Rabosal ...: Publicadas En La Obra Titulada: Teatro De La Guerra En Cataluña... es biográfico sobre Manuel Pavía Y Lacy, no epistolar entre Napoleón y Josefina.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9781021215277",
         "isbn-9781021296184"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "temas_y_enfoque: repite otro bloque",
+    "faltan módulos: temas_y_enfoque"
+  ],
   "version": 3,
-  "fuente_hash": "768c95f76e97b2dc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bc3bc51dc7730763",
+  "origen": "meta-web"
 }

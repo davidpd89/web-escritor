@@ -4,50 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan misterio y thriller en una edición de 400 páginas. No es la opción indicada para quienes prefieren ensayo, divulgación o un volumen sin cantos tintados.",
+      "texto": "400 páginas de misterio de Alex Michaelides componen esta lectura para adultos. La editorial la incluye solo en misterio, sin la clasificación psicológica de otros títulos suyos del catálogo.",
       "evidencias": [
-        "categorias",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se distingue por ser una edición especial con cantos pintados dentro del sello Penguin Bolsillo. Conserva la encuadernación en tapa dura, las 400 páginas y la fecha de publicación del 15 de octubre de 2025.",
+      "texto": "Cantos pintados, tapa dura y 400 páginas definen la presentación de Penguin Bolsillo fechada el 2025-10-15. Es la novela de misterio de Alex Michaelides en castellano, clasificada en misterio y thriller y disponible solo en Tapa dura. Su catálogo afín la agrupa en Pack Alex Michaelides (contiene: La paciente silenciosa | La furia | Las Doncellas) (Best Seller | Ficción).",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
         "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En este catálogo figura en tapa dura, con 400 páginas y sello Penguin Bolsillo. Esa presentación física encaja mejor en estantería o para regalar que en una lectura ligera pensada para llevar en el móvil.",
-      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con La furia (Best Seller | Ficción), de Alex Michaelides, y con Las Doncellas (edición especial limitada Verano) (Campaña | Ahora por menos), de Alex Michaelides. A diferencia de esos títulos individuales o de Pack Alex Michaelides (contiene: La paciente silenciosa | La furia | Las Doncellas) (Best Seller | Ficción), reúne esta obra concreta en una tirada especial con cantos pintados.",
+      "texto": "Frente a Las Doncellas (edición especial limitada Verano) (Campaña | Ahora por menos), comparte autor y misterio en 400 páginas frente a una extensión menor del otro volumen. Pack Alex Michaelides (contiene: La paciente silenciosa | La furia | Las Doncellas) (Best Seller | Ficción) la agrupa con dos novelas más.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788466381949",
         "isbn-9788466391450",
+        "isbn-9788466381949",
         "isbn-9788466382748"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47f6e0563bd4365a",
-  "origen": "gemini-web"
+  "fuente_hash": "885bf757fd557bb9",
+  "origen": "meta-web"
 }

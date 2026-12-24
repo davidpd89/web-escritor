@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la narrativa histórica y las relaciones familiares dentro de una novela extensa. Sus 544 páginas se ajustan a quienes buscan desarrollar una lectura durante varias jornadas, frente a quienes prefieren relatos breves o ficción de otros géneros.",
+      "texto": "544 páginas de Ana Lena Rivera, incluidas por Penguin Bolsillo en narrativa contemporánea, novela histórica y familia y crianza. El título no indica serie, así que se lee como novela independiente dentro de su obra familiar.",
       "evidencias": [
-        "categorias",
+        "numero_paginas",
+        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial limitada de verano presenta la novela de Ana Lena Rivera en formato de bolsillo. Penguin Bolsillo la publica en julio de 2026 con 544 páginas en castellano y encuadernación en tapa blanda.",
+      "texto": "Penguin Bolsillo publica La casa de huéspedes (edición especial limitada Verano) (Campaña | Ahora por menos) en castellano, con 544 páginas. La fecha 2026-07-02 y el ISBN 9788466389037 concretan esta presentación de Ana Lena Rivera.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "edicion",
+        "numero_paginas",
         "editorial",
         "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El formato de bolsillo en tapa blanda reduce el espacio que ocupa una novela de 544 páginas durante los desplazamientos. Su encuadernación flexible facilita alternar la lectura doméstica con sesiones fuera de casa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora e interés por las relaciones familiares con Las herederas de la Singer (edición limitada) (Campaña | Ahora por menos). Esta otra novela de Ana Lena Rivera vincula la historia de varias generaciones de mujeres con una máquina de coser y un secreto familiar, lo que aporta un elemento concreto de comparación dentro de su narrativa.",
+      "texto": "Las herederas de la Singer (edición limitada) (Campaña | Ahora por menos) recorre cuatro generaciones ligadas a una máquina de coser. La casa de huéspedes (edición especial limitada Verano) (Campaña | Ahora por menos) comparte autora, Ana Lena Rivera, y suma 544 páginas.",
       "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788466377249"
@@ -49,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f447c5d3f4f2d02e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f58077c2c02d9ac6",
+  "origen": "meta-web"
 }

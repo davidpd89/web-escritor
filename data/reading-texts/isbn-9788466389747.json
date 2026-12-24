@@ -4,28 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adultos que siguen a Freida McFadden y buscan misterio en 328 páginas tienen aquí una lectura de bolsillo de Penguin Bolsillo. Quien prefiera ensayo, historia o una novela extensa encontrará género y extensión distintos.",
+      "texto": "Freida McFadden firma El recluso (Best Seller | Ficción) dentro del thriller doméstico y violento, con 328 páginas en Penguin Bolsillo. Quien ya leyó a la autora en La asistenta, citada en el estuche de sus thrillers, encuentra aquí otro título independiente de esa misma línea.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "genero_amazon",
         "numero_paginas",
         "editorial",
-        "edicion"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libro de bolsillo de Penguin Bolsillo ofrece la lectura en papel con 328 páginas. Kindle permite continuar en el móvil y cambiar de dispositivo.",
+      "modulo": "lecturas_afines",
+      "texto": "Nunca mientas (Best Seller | Ficción) y Tras la puerta (Best Seller | Ficción) comparten autora, Freida McFadden, y la etiqueta Best Seller | Ficción. Frente a esos dos, El recluso (Best Seller | Ficción) se sitúa en el thriller doméstico y violento según su clasificación, dato que no consta en los títulos afines citados.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "genero_amazon",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466391610",
+        "isbn-9788466389730"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14b30f2641744472",
+  "fuente_hash": "9687e32dd8a823a1",
   "origen": "meta-web"
 }

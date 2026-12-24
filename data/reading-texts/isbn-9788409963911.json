@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una piedra en la tinaja, de Susana Aparicio Rotaeta, pertenece al ámbito de los relatos. El título concentra su referencia en una piedra y una tinaja, objetos concretos que identifican la obra. La presentación editorial también la relaciona con el ensayo, aunque su clasificación principal corresponde a relatos.",
+      "texto": "Susana Aparicio Rotaeta recorre su vida mediante recuerdos de infancia, familia y amistades contados con ironía. Sus 156 páginas incluyen ilustraciones y fotografías junto a anécdotas de la vida cotidiana.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 156 páginas de Una piedra en la tinaja se presentan en tapa blanda. Susana Aparicio Rotaeta figura como autora y responsable de la edición en castellano. El volumen tiene fecha editorial del 16 de diciembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Recuerdos, experiencias y reflexiones personales se suceden con espontaneidad y humor en Una piedra en la tinaja. El conjunto funciona como homenaje a las personas que formaron parte de la historia de Susana Aparicio Rotaeta.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "autores",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la hora de la rata reúne quince relatos sobre épocas, mitologías y etapas de la vida, mientras Una piedra en la tinaja se centra en la biografía y el entorno de su autora. Tzompantli nuestro de cada día / Our Daily Tzompantli gira en cambio sobre el más allá mexicano.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073880398",
+        "isbn-9791388356384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5d7c720e6ab6d17",
-  "origen": "copilot-web"
+  "fuente_hash": "ec868ab79874daaf",
+  "origen": "meta-web"
 }

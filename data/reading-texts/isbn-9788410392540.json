@@ -4,44 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stefan Zweig reduce Carta de una desconocida: Edición con prólogo y notas a 68 páginas de lectura continua con aparato introductorio. Conviene a quienes buscan una historia breve de vínculo no correspondido con notas explicativas.",
+      "texto": "Stefan Zweig ocupa 68 páginas en una ficción literaria clasificada también como romance histórico. Quien busca una novela breve de Editorial Letra Minúscula, en castellano, tiene aquí esa extensión y ese cruce de géneros.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
+        "genero_amazon",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Letra Minúscula publica esta edición en castellano el 20 de junio de 2024 con 68 páginas, prólogo y notas. El formato de 68 páginas prioriza la brevedad frente a recopilaciones de mayor grosor del mismo autor.",
+      "texto": "Prólogo y notas acompañan a Carta de una desconocida en Editorial Letra Minúscula, publicada el 20 de junio de 2024. Son 68 páginas en castellano, en tapa blanda y también en Kindle. Esa brevedad la separa de Veinticuatro horas en la vida de una mujer: Edición con prólogo y notas solo por la obra reunida, no por el aparato editorial.",
       "evidencias": [
         "titulo",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda define la única edición disponible de Carta de una desconocida: Edición con prólogo y notas, con 68 páginas en Editorial Letra Minúscula. No consta edición en tapa dura, Kindle ni audiolibro.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carta de una desconocida: 21 recoge el mismo relato de Stefan Zweig sin el prólogo y notas que acompañan a estas 68 páginas. Veinticuatro horas en la vida de una mujer: Edición con prólogo y notas conserva el aparato crítico, pero desplaza el foco hacia otro episodio central.",
+      "texto": "Veinticuatro horas en la vida de una mujer: Edición con prólogo y notas comparte autor, Stefan Zweig, y el mismo tipo de edición con prólogo y notas. Carta de una desconocida: 21 ofrece otra edición de Stefan Zweig, sin ese añadido en el nombre.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410903838",
@@ -51,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7b244ac72d5a172",
-  "origen": "gemini-web"
+  "fuente_hash": "9184d05866ac163a",
+  "origen": "meta-web"
 }

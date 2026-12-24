@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La infraestructura invisible, de Jorge Díaz San Segundo, pertenece al ensayo y la divulgación científica. El título sitúa el interés en una infraestructura caracterizada como invisible, dentro de un planteamiento editorial vinculado a la ciencia. Editorial Autografía publica esta obra en castellano.",
+      "texto": "Microsoft, Visa, AWS, ASML y TSMC sirven como casos en las 492 páginas de Jorge Díaz San Segundo sobre infraestructuras económicas. Tokenización de activos, blockchain y stablecoins reciben aplicación específica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 492 páginas de La infraestructura invisible se presentan en tapa blanda. Editorial Autografía publica esta edición en castellano de la obra de Jorge Díaz San Segundo. La fecha editorial es el 11 de diciembre de 2026.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Infrastructure Economics Framework (IEF) e Infrastructure Systemic Depth Index (ISDI) miden profundidad estructural en diez dimensiones. Carreteras, electricidad, Internet, nube e inteligencia artificial se comparan por dependencia, interoperabilidad, regulación y captura de valor.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
-        "autores",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Future Timelines: 128 escenarios para el desarrollo de la inteligencia artificial, de Pablo Viejo García, pregunta hacia dónde va la inteligencia artificial mediante escenarios. Somos como dioses: Un manual de supervivencia para la era de la abundancia, de Peter Diamandis y Steven Kotler, amplía a tecnología y conciencia, frente al IEF y el ISDI aplicados a Microsoft o TSMC.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409960484",
+        "isbn-9788423441228"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a767b185307d4097",
-  "origen": "copilot-web"
+  "fuente_hash": "c38b901fddcd110e",
+  "origen": "meta-web"
 }

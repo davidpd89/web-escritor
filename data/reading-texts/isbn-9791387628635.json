@@ -4,31 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nilo (Premis Universitat de València d'Escriptura de Creació), de María Luisa Armiñana Sanmiguel, pertenece a la narrativa contemporánea. El título identifica la obra mediante el nombre Nilo y la vincula a Premis Universitat de València d'Escriptura de Creació. Edicions 96 publica el texto en castellano.",
+      "texto": "María Luisa Armiñana Sanmiguel firma Nilo (Premis Universitat de València d'Escriptura de Creació) en 28 páginas grapadas de Edicions 96. Quien busque narrativa contemporánea muy breve, vinculada a esos Premis Universitat de València d'Escriptura de Creació, tiene aquí ese formato.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nilo (Premis Universitat de València d'Escriptura de Creació) tiene 28 páginas y se presenta en encuadernación grapada. Edicions 96 S.l. figura como responsable de esta edición en castellano, fechada el 11 de diciembre de 2026. El volumen corresponde a la obra de María Luisa Armiñana Sanmiguel.",
+      "modulo": "lecturas_afines",
+      "texto": "Ama de casa (Narrativa), de Maria Roig, se presenta como narrativa con ese título doméstico. Nilo (Premis Universitat de València d'Escriptura de Creació), de María Luisa Armiñana Sanmiguel, se distingue por el premio en el título y sus 28 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426424785"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a77e54aea370cd6",
-  "origen": "copilot-web"
+  "fuente_hash": "11539374d56a0eb7",
+  "origen": "meta-web"
 }

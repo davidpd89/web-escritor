@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes leen ficción bilingüe o con trasfondo histórico en Las ermitañas del mar / The Hermits of the Sea tienen una propuesta de Alejandra Jaramillo Morales dentro de Alfaguara. El título doble sugiere un cruce de lenguas y una reconstrucción literaria alejada del ensayo breve.",
+      "texto": "Jonatás narra desde Paita, enferma y cercana a morir, tras acompañar a Manuela Sáenz durante décadas. Su mirada pasa de esclava a mujer libre y coloca el vínculo entre ambas por delante de los hechos políticos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kindle y Tapa blanda son las dos presentaciones registradas para Las ermitañas del mar / The Hermits of the Sea bajo Alfaguara. La edición impresa reúne 208 páginas en idioma es y consta con fecha de publicación 2026-12-08.",
+      "modulo": "encaje_documentado",
+      "texto": "Paita, las barracas, los orichas de la abuela y las campañas libertadoras aparecen como capas de memoria. Alejandra Jaramillo Morales pone en el centro el cuidado, la desigualdad y el amor entre Jonatás y Manuela Sáenz.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo más de la infamia sitúa en 1517 a Bartolomé de las Casas y la importación de negros a las colonias antillanas. Las ermitañas del mar / The Hermits of the Sea se concentra en Jonatás y Manuela Sáenz durante el exilio en Paita.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388241390"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d42d83e09c18dec",
-  "origen": "gemini-web"
+  "fuente_hash": "42ee772a665b4e14",
+  "origen": "meta-web"
 }

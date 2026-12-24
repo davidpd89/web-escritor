@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sobrina Purpurina es la serie infantil a la que pertenece Ya voy: Sobrina Purpurina: 3, de Natalia Peris Ombuena. El título lo identifica como el n.º 3, un dato relevante para quienes siguen las entregas de esta serie.",
+      "texto": "De 7 a 9 años, Sobrina prepara un disfraz de cohete entre el lunes y el viernes en el tercer libro de Sobrina Purpurina. Se puede leer en cualquier orden tras Ya lo sabía yo y Ya lo hará alguien.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Spark Ediciones presenta Ya voy: Sobrina Purpurina: 3 en un volumen de 92 páginas con encuadernación en tapa blanda. La edición está publicada en castellano y lleva fecha del 13 de diciembre de 2026.",
+      "modulo": "como_se_utiliza",
+      "texto": "Buscar al caracol en cada dibujo acompaña los seis capítulos, uno por día. Cada capítulo trae actividades de comprensión lectora y para docentes hay guía didáctica gratuita con siete sesiones.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Para 7 a 9 años, seis capítulos repartidos por días ocupan 92 páginas con letra grande y 22 ilustraciones a todo color. Natalia Peris Ombuena lo publica en Spark Ediciones el 13 de diciembre de 2026, como tercer Sobrina Purpurina legible en cualquier orden.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ya lo sabía yo: Sobrina Purpurina: 1 y Ya lo hará alguien: Sobrina Purpurina: 2 pertenecen a la misma serie infantil de Natalia Peris Ombuena que Ya voy: Sobrina Purpurina: 3. Los títulos identifican tres entregas distintas y permiten reconocer su numeración dentro de Sobrina Purpurina.",
+      "texto": "Ya lo hará alguien: Sobrina Purpurina: 2, de Natalia Peris Ombuena, gira en torno a cuidar a Rayo entre todos. Ya lo sabía yo: Sobrina Purpurina: 1, de la misma autora, parte de que la niña nueva de su calle es antipatiquísima.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -40,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4240bdbe1f24993",
-  "origen": "copilot-web"
+  "fuente_hash": "abaf8b7b3bd5d72a",
+  "origen": "meta-web"
 }

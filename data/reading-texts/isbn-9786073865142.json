@@ -4,43 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "464 páginas hacen de Asesinos del arte / Art Assassins, de Mei Ivens, una novela juvenil extensa. Narrativa contemporánea y novela juvenil aparecen en los datos de Penguin Random House Grupo Editorial. La fecha registrada es el 21 de abril de 2026.",
+      "texto": "Asesinos del arte / Art Assassins, de Mei Ivens, se sitúa en la ficción juvenil desde los 12 años, con presencia tanto en ficción literaria como en romántica. Sus 464 páginas y su inclusión editorial en narrativa contemporánea permiten identificarla como una novela juvenil extensa, aunque esos datos no permiten concretar el conflicto de sus personajes.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "9786073865142 identifica la salida de Penguin Random House Grupo Editorial fechada el 21 de abril de 2026. Asesinos del arte / Art Assassins consta en tapa blanda y en castellano, con 464 páginas. Mei Ivens no aparece en Kindle ni audiolibro entre los formatos.",
-      "evidencias": [
-        "isbn13",
-        "editorial",
-        "sinopsis_editorial",
-        "titulo",
-        "formatos_disponibles",
+        "genero_amazon",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "EPTYE: Escuela para trastornos y enfermedades 1 / The School for Disorders and Diseases 1, de Mei Ivens, comparte autora y se identifica como el n.º 1. Mi reflejo en tu mirada / My Reflection in Your Eyes (ETERNIDAD), de Carolina Concha, cambia de autora.",
+      "texto": "EPTYE: Escuela para trastornos y enfermedades 1 / The School for Disorders and Diseases 1 comparte con Asesinos del arte / Art Assassins la autoría de Mei Ivens y su presencia en el catálogo de narrativa juvenil. La diferencia documentada está en el planteamiento: EPTYE parte de un diagnóstico que condiciona la identidad de sus personajes, mientras que Asesinos del arte / Art Assassins figura también en la clasificación de romántica juvenil.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
-        "autores"
+        "genero_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073881777",
-        "isbn-9786073867054"
+        "isbn-9786073881777"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "639a4becc99d17bf",
-  "origen": "meta-web"
+  "fuente_hash": "155ff64dd36701bf",
+  "origen": "copilot-web"
 }

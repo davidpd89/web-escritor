@@ -4,30 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apunta a lectores atraídos por el misterio y el thriller que siguen la obra de Jota Camacho; el título lo identifica como el n.º 2. Puede resultar menos adecuada para quienes buscan historias ligeras o lecturas sin continuidad con entregas previas.",
+      "texto": "Carmen da título a esta segunda parte de Relatos de un Maltratador, identificada en el título con el número 2. Jota Camacho la publica en Cui Bono Editorial con 283 páginas y Amazon la coloca en Novela, Misterio y thriller.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 283 páginas en tapa blanda de Cui Bono Editorial, ofrece un volumen intermedio pensado para lectura seguida en papel. Al disponerse únicamente en tapa blanda, no cubre necesidades de lectura en móvil ni escucha en audiolibro.",
-      "evidencias": [
         "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mantiene continuidad directa con Relatos de un maltratador: No nací sabiendo hacer daño, lo aprendí por el camino: 0, de Jota Camacho, al compartir autor y ciclo. Frente a ESCOMBROS: Relatos de un Maltratador: 3, de Jota Camacho, ocupa una posición intermedia dentro de la secuencia.",
+      "texto": "ESCOMBROS: Relatos de un Maltratador: 3 continúa la numeración de Jota Camacho tras esta segunda parte centrada en Carmen. Relatos de un maltratador: No nací sabiendo hacer daño, lo aprendí por el camino: 0 se sitúa antes, con el 0 en su título.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791399335200",
@@ -37,6 +30,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c09c1b432b0aa978",
-  "origen": "gemini-web"
+  "fuente_hash": "1cca228b95d7c0c3",
+  "origen": "meta-web"
 }

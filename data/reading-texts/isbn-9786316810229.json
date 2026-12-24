@@ -4,33 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alexandria Watson, con tres trabajos y una infancia en el sistema de acogida, entra en una biblioteca mágica desde la Biblioteca Pública de Boston. La propuesta combina esa precariedad cotidiana con huidas por escenarios de Jane Austen, Sherlock Holmes y El gran Gatsby.",
+      "texto": "Alexandria Watson, Alix, trabaja en tres empleos y se refugia en la Biblioteca Pública de Boston antes de cruzar una puerta oculta. Kate Quinn la lleva a una biblioteca mágica en 320 páginas, con la Bibliotecaria como guardiana milenaria.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Kate Quinn convierte los libros en puertas a nuevas vidas y coloca a Alix bajo la protección de la Bibliotecaria. Un enemigo misterioso amenaza a los protegidos, de modo que la fantasía bibliotecaria avanza como persecución entre mundos literarios.",
+      "texto": "Jane Austen, Sherlock Holmes y El gran Gatsby marcan la huida de Alix y la Bibliotecaria por salones de la Regencia, callejones y fiestas con champán. Un enemigo misterioso amenaza a los protegidos de la Biblioteca Astral.",
       "evidencias": [
-        "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Stefano Books edita La biblioteca astral (CONTEMPORÁNEA) en tapa blanda, con 320 páginas, y consta también Kindle. No consta audiolibro entre los formatos de esta ficha editorial.",
+      "modulo": "lecturas_afines",
+      "texto": "Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter), de J.K. Rowling, comparte biblioteca y mundo mágico con Newt Scamander. La biblioteca astral (CONTEMPORÁNEA) entra en libros favoritos como Jane Austen y Sherlock Holmes.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter) también parte de un universo mágico ligado a libros y bibliotecas. La diferencia está en la forma: aquel es un compendio de Newt Scamander, mientras que Alix protagoniza una huida narrativa por la Biblioteca Astral.",
-      "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
       ],
@@ -41,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6a676ced2b52f41",
+  "fuente_hash": "cb07d0c62782d79f",
   "origen": "meta-web"
 }

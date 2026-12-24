@@ -4,27 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara una estancia en Roma y busca un atlas secreto en tapa dura, de Ginevra Lovatelli. No encaja con quien busca una guía de otro destino o una novela ambientada en Roma.",
+      "texto": "Roma concentra las 256 páginas de Ginevra Lovatelli en un atlas secreto, dentro de la colección Atlanti segreti. Quien prepare o recuerde una estancia en Roma tiene aquí un volumen de viajes centrado en una sola ciudad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es Tapa dura, con 256 páginas en papel. Es el formato para consultar el atlas en casa y llevarlo en la maleta.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Atenas de cerca 5 (Guías De cerca Lonely Planet), este libro se centra en Roma y en su atlas secreto. El otro se centra en Atenas, así que cambia el destino del viaje.",
+      "texto": "Atenas de cerca 5 (Guías De cerca Lonely Planet), de Alexis Averbuck, comparte el enfoque urbano de una guía de ciudad. Roma. El atlas secreto (Atlanti segreti) se distingue por presentarse como atlas de Roma y por la autoría de Ginevra Lovatelli frente a Lonely Planet.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -34,6 +27,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25a7d5f7a5203a1d",
+  "fuente_hash": "466d949df5a87da8",
   "origen": "meta-web"
 }

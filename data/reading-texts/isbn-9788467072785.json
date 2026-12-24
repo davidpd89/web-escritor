@@ -4,43 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Y no quedó ninguno (edición con recursos didácticos) combina una obra de misterio de Agatha Christie con materiales destinados a trabajar su lectura. Esta versión de Austral Editorial interesa especialmente a quienes buscan estudiar el texto y utilizar los recursos didácticos anunciados en el título.",
+      "texto": "Quienes buscan una novela de misterio de Agatha Christie acompañada de material didáctico tienen en Y no quedó ninguno (edición con recursos didácticos) una opción específica. Austral Editorial publica este volumen de 320 páginas, que incorpora recursos destinados al estudio de la obra.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Austral Editorial publica Y no quedó ninguno (edición con recursos didácticos) en tapa blanda, con 320 páginas en castellano. El título también figura en Kindle y audiolibro, aunque la edición impresa identificada con recursos didácticos corresponde a la publicación de 2024-03-27.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Asesinato en el campo de golf (Biblioteca Agatha Christie) comparte con Y no quedó ninguno (edición con recursos didácticos) la autoría de Agatha Christie y el interés por el misterio. El primero identifica expresamente un asesinato vinculado a un campo de golf; el segundo destaca por incorporar recursos didácticos a su edición.",
+      "texto": "Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie) permite continuar con el misterio de Agatha Christie mediante una estructura de relatos protagonizados por Poirot. Y no quedó ninguno (edición con recursos didácticos) presenta una novela acompañada de material para trabajar su lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "genero_amazon",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467083507"
+        "isbn-9788408325680"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f89247738192c55",
-  "origen": "copilot-web"
+  "fuente_hash": "e377cdce3f3fe3b4",
+  "origen": "chatgpt-web"
 }

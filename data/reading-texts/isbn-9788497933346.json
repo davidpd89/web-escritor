@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bodas de sangre | Yerma (Teatro completo 3) (Contemporánea | Narrativa), de Federico García Lorca, reúne dos obras teatrales en un mismo volumen. El título identifica expresamente Bodas de sangre y Yerma y lo vincula a Teatro completo, por lo que permite leer ambas piezas dentro de esa agrupación editorial.",
+      "texto": "Bodas de sangre y Yerma vienen juntas en Bodas de sangre | Yerma (Teatro completo 3) (Contemporánea | Narrativa), de Federico García Lorca. Penguin Bolsillo lo publica en castellano con 160 páginas, dentro de Teatro > Géneros teatrales > Tragedia.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bodas de sangre | Yerma (Teatro completo 3) (Contemporánea | Narrativa) tiene 160 páginas y se presenta como libro de bolsillo con encuadernación de tapa blanda. Penguin Bolsillo publicó esta edición en castellano en junio de 2004. El volumen reúne las dos obras anunciadas en el título bajo la identificación Teatro completo 3.",
+      "modulo": "lecturas_afines",
+      "texto": "Bodas de sangre (Contemporánea | Narrativa) deja fuera Yerma del título, mientras este Teatro completo 3 reúne Bodas de sangre y Yerma. La casa de Bernarda Alba | Doña Rosita la soltera (Teatro completo 4) (Contemporánea | Narrativa) continúa esa numeración con otros dos títulos de Federico García Lorca.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466337878",
+        "isbn-9788497933353",
+        "isbn-9788466337854",
+        "isbn-9798178049471"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b54866fdf9a0167",
-  "origen": "copilot-web"
+  "fuente_hash": "70433deb92032dc1",
+  "origen": "meta-web"
 }

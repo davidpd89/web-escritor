@@ -4,54 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana Rossetti reúne Señales Y Muestras: Prólogo de Manuel Rico (POESIA) en 72 páginas de poesía. Quien quiere un poemario breve con prólogo de Manuel Rico tiene esos dos datos antes de abrirlo.",
+      "texto": "Manuel Rico prologa este poemario de Ana Rossetti publicado por Bartleby Editores,s.l el 25 de abril de 2016. Son 72 páginas en castellano, una extensión corta que lo distingue de antologías colectivas de poesía con muchos autores.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Bartleby Editores firma Señales Y Muestras: Prólogo de Manuel Rico (POESIA), de Ana Rossetti, con prólogo de Manuel Rico anunciado en el título. Esta edición de 2016 suma 72 páginas en castellano dentro de POESIA.",
+      "texto": "Bartleby Editores,s.l publicó esta versión en castellano el 25 de abril de 2016. El prólogo de Manuel Rico y las 72 páginas identifican esta tirada frente a otros poemarios de Ana Rossetti.",
       "evidencias": [
         "editorial",
-        "titulo",
-        "autores",
         "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Ana Rossetti aparece en Bartleby Editores con Señales Y Muestras: Prólogo de Manuel Rico (POESIA) únicamente en tapa blanda. Son 72 páginas de poesía, sin tapa dura, Kindle ni audiolibro para esta edición con prólogo de Manuel Rico.",
-      "evidencias": [
-        "autores",
-        "editorial",
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Punto umbrío (Poesía), de Ana Rossetti, comparte autora y poesía, sin el prólogo de Manuel Rico que distingue a Señales Y Muestras: Prólogo de Manuel Rico (POESIA). Una mano de santos: 55 (Las Tres Edades), de Ana Rossetti, cambia el poema por la narrativa de Las Tres Edades.",
+      "texto": "Punto umbrío (Poesía) es otro poemario breve de Ana Rossetti, sin prólogo destacado en su título. Señales Y Muestras: Prólogo de Manuel Rico (POESIA) incorpora ese texto de Manuel Rico como rasgo distintivo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788494880018",
-        "isbn-9788478443727"
+        "isbn-9788494880018"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e61f18d3d860266",
+  "fuente_hash": "e2f89f7430079d3e",
   "origen": "meta-web"
 }

@@ -4,39 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las sopas de letras ocupan las 292 páginas de RobArte. Sopas de letras.: Volumen 1. Patricia Mestres López lo sitúa en ocio y tiempo libre, para quien busca pasatiempos con palabras en un volumen extenso.",
+      "texto": "Resolver robos mediante sopas de letras es la actividad central de este cuaderno, pensado para aficionados a los pasatiempos de deducción. Sus cuadrículas de 12 × 12 y 14 × 14 exigen localizar palabras y descifrar mensajes con las letras restantes. Las fichas sobre piezas como La Victoria de Samotracia y La noche estrellada incorporan conocimientos artísticos al juego.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "292 páginas componen la edición en tapa blanda de Oscar Rodríguez Pallàs. Ediciones Rompecocos. RobArte. Sopas de letras.: Volumen 1. no aparece en Kindle ni en audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "RobArte Junior. Sopas de letras.: Volumen 1 comparte autora y tipo de pasatiempo, con la marca Junior en el título. Esta versión sin Junior, RobArte. Sopas de letras.: Volumen 1., se diferencia por esa presentación y por sus 292 páginas.",
+      "texto": "RobArte Junior. Sopas de letras.: Volumen 1 comparte la investigación de robos artísticos, mientras que este volumen plantea 70 expedientes con dificultad progresiva. Los enigmas navideños de Sherlock Holmes: 25 casos para resolver junto al gran detective también reúne investigaciones participativas, pero las sitúa en el Londres de diciembre de 1895, en lugar de centrar los acertijos en obras artísticas desaparecidas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409964154"
+        "isbn-9788409964154",
+        "isbn-9788409952533"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3538b98163dd19c8",
-  "origen": "meta-web"
+  "fuente_hash": "5ec612ee6bd76db5",
+  "origen": "chatgpt-web"
 }

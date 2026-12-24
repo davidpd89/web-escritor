@@ -4,36 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 2, y La llave II: Los Siete: 2 prosigue la obra de Vanessa Aguilar en Ediciones la Llave con 892 páginas. Publicado el 1 de enero de 2027 en castellano, responde a quienes continúan la serie tras el arranque.",
+      "texto": "Con 892 páginas, La llave II: Los Siete: 2 exige seguir la fantasía de Vanessa Aguilar en un volumen mucho más largo que el anterior. Ediciones la Llave lo publica en castellano dentro de la misma serie numerada.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "idioma",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Repartido entre Tapa blanda y Kindle, La llave II: Los Siete: 2 alcanza 892 páginas en la edición de La Llave. La variante tapa blanda corresponde al ISBN 9791399342826, y Kindle ofrece la versión digital de esa misma extensión.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "isbn13",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "En diálogo con La llave I: Los buscadores de almas: 1, de Vanessa Aguilar, este segundo tomo mantiene el mismo universo y editorial. Quien lee nota el cambio de fase argumental al pasar del arranque de la serie a su continuación numerada.",
+      "texto": "La llave I: Los buscadores de almas: 1 comparte autora y serie con este segundo volumen. La diferencia práctica está en las 892 páginas de Los Siete frente al arranque de la secuencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399342802"
@@ -42,6 +28,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d69ac6d2746f2422",
-  "origen": "gemini-web"
+  "fuente_hash": "43742c2c2f0f185f",
+  "origen": "meta-web"
 }

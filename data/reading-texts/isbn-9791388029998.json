@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "IRRA firma Perros atados vol. 03, identificado en el título como vol. 03 y clasificado en Ciencia ficción y Cómic y novela gráfica. Publicado por Mondo Cane Books el 2026-12-10 con 152 páginas, pide tener en cuenta esa numeración dentro de la serie.",
+      "texto": "IRRA cierra el recorrido del cerrajero sin nombre en un vol. 03 señalado solo para adultos. Tras sobrevivir crucificado y destruido, vender su oficio en la torreta y caer al rascainfierno de Exorcity, el protagonista regresa en 2079 convertido en instrumento de venganza. Con un exoesqueleto destartalado y las deudas del pasado, sus 152 páginas avanzan hacia la batalla final sin plantear redención.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mondo Cane Books presenta Perros atados vol. 03, de IRRA, en tapa blanda (Bunko) de 152 páginas, fechada el 2026-12-10. Esa presentación en castellano es el único formato disponible, sin tapa dura ni digital recogidos.",
+      "modulo": "encaje_documentado",
+      "texto": "Exorcity y su rascainfierno quedan atrás después de vender su oficio en la torreta y renacer a duras penas. El cerrajero sin nombre se ha convertido en instrumento de venganza, sin espacio para la redención, en un cómic orientado al ajuste de cuentas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nausicaa Edición Coleccionista (Manga Seinen) recoge una obra completa en dos volúmenes; este es el vol. 03 de una serie en curso hacia su final. Dan da dan 23 mezcla vuelo y tiburones, frente al 2079 de Exorcity.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388102752",
+        "isbn-9788467984446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa0bdc9b926d64fa",
+  "fuente_hash": "8bf5dcfc1d6df269",
   "origen": "meta-web"
 }

@@ -4,43 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El romance juvenil es el terreno de Jaque mate al amor (Novela romántica), de Ali Hazelwood. Sus 464 páginas encajan con quien busca una novela romántica de cierta extensión, mientras que quien prefiera una lectura breve o centrada en otros géneros encontrará una propuesta distinta a sus intereses.",
+      "texto": "Desde 12 años marca la clasificación juvenil de esta novela romántica de Ali Hazelwood, con 464 páginas en Tubolsillo. La editorial la adscribe a romance y novela juvenil y la fecha el 2026-01-08, junto a afines como Caída libre (Novela romántica) y Novia (Romantasy).",
       "evidencias": [
-        "titulo",
+        "genero_amazon",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 464 páginas de Jaque mate al amor (Novela romántica) se presentan en tapa dura, publicada por Tubolsillo. Es una edición física que permite conservar el volumen en la biblioteca y consultarlo sin dispositivos electrónicos; su encuadernación también resulta pertinente para quien busca un libro de regalo.",
-      "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caída libre (Novela romántica) comparte con Jaque mate al amor (Novela romántica) la autoría de Ali Hazelwood y su identificación como novela romántica. Del odio al amor: Bajo el mismo techo. Atrapados. Bajo cero (Novela romántica) ofrece otra referencia de la misma autora; la diferencia visible está en los títulos y en la presentación de varias historias frente a una novela de 464 páginas.",
+      "texto": "Caída libre (Novela romántica) mantiene el romance de Ali Hazelwood sin la marca juvenil desde 12 años citada aquí. Mortal & Inmortal: Dos romances paranormales añade lo paranormal a la comparación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "genero_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387739386",
-        "isbn-9791387739454"
+        "isbn-9791388108341"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70158454a40bdd6e",
-  "origen": "copilot-web"
+  "fuente_hash": "359d1edebb695644",
+  "origen": "meta-web"
 }

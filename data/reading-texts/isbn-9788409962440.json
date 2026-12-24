@@ -1,33 +1,39 @@
 {
   "id": "isbn-9788409962440",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tras las palabras: Vivir con escriptofobia se dirige a lectores adultos interesados en testimonios personales sobre fobias y sus consecuencias cotidianas. Ángela Llamí cuenta cómo el miedo a escribir ante otras personas afectó a su autonomía, autoestima y salud. La experiencia se presenta mediante reflexiones personales y poemas, con el aprendizaje de convivir con ese temor como eje.",
+      "texto": "Ángela Llamí relata años viviendo con escriptofobia, el miedo a escribir en público ante la mirada ajena. Quien busca un testimonio personal sobre fobia, autoestima y autonomía encuentra reflexiones y poemas en 140 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tras las palabras: Vivir con escriptofobia se ofrece en tapa blanda y Kindle. La edición impresa de Ángela Llamí reúne 140 páginas y combina reflexiones personales con poemas sobre la experiencia de la escriptofobia. Ambos formatos corresponden al testimonio publicado en castellano el 2026-12-06.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Pérdidas, vulnerabilidad y necesidad de ser comprendida recorren Tras las palabras: Vivir con escriptofobia. El enfoque comparte la experiencia de convivir con la fobia mientras se supera, sin ofrecer respuestas definitivas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial",
-        "idioma",
-        "fecha_publicacion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No escuches las voces: Vivir con trastorno esquizoafectivo, de Andrómeda, comparte el relato de vivir con un trastorno nombrado en el título. Ángela Llamí se centra en la escriptofobia y en cómo escribir en público limitó su vida cotidiana.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410909151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4ebf69c0a9f76be",
-  "origen": "copilot-web"
+  "fuente_hash": "b69a4b23658f6270",
+  "origen": "meta-web"
 }

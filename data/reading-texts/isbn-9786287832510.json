@@ -4,33 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viña Machado reúne en 112 páginas una publicación de Grijalbo en castellano fechada el 2026-12-08. Encaja con lectores de poesía que también aceptan el cruce con autoayuda señalado por la editorial.",
+      "texto": "Viña Machado escribe para quien reconoce un amor no correspondido que no se cierra con la ausencia, sino que permanece en el cuerpo como memoria, piel y pulsión. El poemario recorre ese vínculo inconcluso en 112 páginas, con una voz contemporánea y sensorial. La imagen del volcán que espera activarse marca el tono: deseo contenido, recaída y búsqueda de sí tras perder al otro.",
       "evidencias": [
         "autores",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda reúne 112 páginas en castellano en la edición de Grijalbo fechada el 2026-12-08 bajo el ISBN 9786287832510. Quienes prefieran lectura electrónica cuentan con Kindle y quienes busquen escucha disponen de Audiolibro dentro de los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Tierra, aire, agua y fuego son los cuatro movimientos que recorren un vínculo inconcluso. La memoria aparece como piel y pulsión, con el volcán como imagen de activación contenida.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Detrás del nombre indaga en la palabra y el silencio entre lo íntimo y lo colectivo. La calma del volcán / The Calm of the Volcano organiza el deseo no correspondido en tierra, aire, agua y fuego.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399291933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6219db7fe648c073",
-  "origen": "gemini-web"
+  "fuente_hash": "cb4e3ff3e2d0b7d4",
+  "origen": "meta-web"
 }

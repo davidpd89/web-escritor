@@ -1,32 +1,42 @@
 {
   "id": "isbn-9791388225321",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan ejercicios de contemplación centrados en la no dualidad y la naturaleza sin forma encuentran en Helen Hamilton una obra breve de 80 páginas. Parte de preguntas sobre la mortalidad y la integración cotidiana de esa comprensión.",
+      "texto": "Ochenta páginas de Helen Hamilton preguntan cómo vivir tras despertar al verdadero Ser. Reflexiones y ejercicios de contemplación se dirigen a quien ya ha tenido revelaciones de su verdadera naturaleza.",
       "evidencias": [
-        "autores",
         "numero_paginas",
+        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Grupo Editorial Arcanas edita Ahora que eres sin forma en castellano con 80 páginas y encuadernación en tapa blanda. Tapa blanda constituye el único formato disponible anotado para el ISBN 9791388225321.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Helen Hamilton parte de una pregunta posterior al despertar: cómo vivir desde la comprensión del verdadero Ser en cada aspecto de la existencia. Ser sin forma, tener certeza de no poder morir y habitar la Verdad se trabajan con reflexiones y ejercicios de contemplación. El objetivo declarado es integrar esa revelación hasta desenvolverse en el mundo como un Sabio, libre de sufrimiento y de límites físicos.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todos somos yo cuestiona el yo que se defiende con empeño, un punto cercano a la idea del verdadero Ser que trabaja Helen Hamilton. Ahora que eres sin forma se diferencia por su recorrido práctico: reflexiones y ejercicios de contemplación para integrar el despertar y vivir como un Sabio. Su brevedad, 80 páginas, concentra ese itinerario en preguntas sobre no morir y vivir desde la Verdad.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores",
         "titulo",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles",
-        "isbn13"
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410908987"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1a7cc4be448773d",
-  "origen": "gemini-web"
+  "fuente_hash": "1ea97c9aa65ab2b1",
+  "origen": "meta-web"
 }

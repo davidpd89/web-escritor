@@ -4,38 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Infantil y juvenil que quieren 5 cuentos de Mickey para ir a la cama con el Método BabyREM y consejos para dormir bien. No encaja con quien busca una novela continuada, porque son 72 páginas de relatos cortos incluidos en clásicos, fantasía y relatos.",
+      "texto": "Cinco historias breves de Disney centradas en el momento de acostarse articulan este ejemplar de Cliper Plus, pensado para rutinas nocturnas de desarrollo y cuestiones personales y sociales. Incorpora pautas y consejos del método BabyREM para dormir bien, algo ausente en recopilaciones puramente narrativas. Con 72 páginas en tapa dura, resulta más acotado que un compendio de varias centenas de páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 72 páginas que aguantan el uso diario y el paso de manos en casa. La edición de Cliper Plus mantiene las páginas abiertas durante la lectura nocturna y sirve para regalo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y planteamiento con 5 cuentos de Stitch para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney), con cinco relatos para ir a la cama y tips del mismo método. Se diferencia de 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos (Disney. Lilo & Stitch), que reúne siete historias y no centra el contenido en aprender a dormir bien.",
+      "texto": "Frente a 5 cuentos de Stitch para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney), mantiene la misma estructura de relatos cortos y pautas del método BabyREM. La diferencia radica en el protagonista y en el repertorio de escenas: Mickey frente a Stitch dentro de Aprendo con Disney.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419487810",
-        "isbn-9791387901516"
+        "isbn-9788419487810"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd57a252f3e7c4ec",
-  "origen": "meta-web"
+  "fuente_hash": "b1a576a8270ce59b",
+  "origen": "gemini-web"
 }

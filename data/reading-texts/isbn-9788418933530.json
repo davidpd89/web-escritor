@@ -4,34 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recopilación histórica de Stefan Zweig centrada en episodios breves, dirigida a lectores interesados en el relato histórico en formato de viñetas. Momentos estelares de la humanidad: Catorce Miniatures Historicas (Clásicos ilustrados) suma 256 páginas en Editorial Alma.",
+      "texto": "Catorce Miniatures Historicas anuncia la estructura de Momentos estelares de la humanidad: Catorce Miniatures Historicas (Clásicos ilustrados), de Stefan Zweig. En 256 páginas, la lectura avanza por catorce piezas históricas y no por una sola biografía.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es la única presentación indicada en el catálogo para esta edición de Editorial Alma, con 256 páginas. Apareció el 15 de febrero de 2023 identificada como Tapa dura · Editorial Alma.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Momentos estelares de la humanidad: catorce miniaturas históricas: 64, de Stefan Zweig, este volumen incorpora el sello Clásicos ilustrados y 256 páginas en Editorial Alma. En contraste con El mundo de ayer (Clásicos ilustrados), de Stefan Zweig, deja las memorias personales para centrarse en catorce miniaturas históricas.",
+      "texto": "Junto a El mundo de ayer (Clásicos ilustrados), comparte autor y colección, pero aquí mandan las catorce miniaturas históricas. Momentos estelares de la humanidad: 14 miniaturas históricas repite esa estructura sin la mención a Clásicos ilustrados en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -45,6 +32,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b101a8b54271a40",
-  "origen": "gemini-web"
+  "fuente_hash": "b23a834e49f1978a",
+  "origen": "meta-web"
 }

@@ -4,46 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos completos (edición especial en tapa dura) se dirige a lectores adultos interesados en la narrativa breve de Jorge Luis Borges y en los relatos de imaginación literaria. Sus espejos, laberintos y bibliotecas forman parte de un universo narrativo que encaja menos con quienes buscan una única trama extensa y continuada.",
+      "texto": "La narrativa breve de Jorge Luis Borges combina enigmas intelectuales con motivos recurrentes como los espejos, los laberintos y las bibliotecas. Cuentos completos (edición especial en tapa dura) reúne piezas como Funes el memorioso, El Sur y Ulrica. Está destinado a lectores adultos interesados en explorar distintas historias del autor dentro de una misma recopilación.",
       "evidencias": [
         "titulo",
         "autores",
-        "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de Penguin Bolsillo presenta en tapa dura los cuentos de Jorge Luis Borges reunidos en un volumen de 560 páginas. Incluye títulos como El Aleph, Funes el memorioso y El Sur, dentro de una recopilación que abarca su producción cuentística.",
+      "texto": "Penguin Bolsillo publica Cuentos completos (edición especial en tapa dura) el 15 de octubre de 2026, con 560 páginas. Esta edición en castellano reúne toda la narrativa breve de Jorge Luis Borges, incluidos Funes el memorioso, El Sur y El Aleph, en lugar de limitarse a una colección concreta de sus cuentos.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato de esta edición de 560 páginas, que concentra los cuentos de Jorge Luis Borges en un único volumen físico. Su encuadernación rígida resulta práctica para conservar la recopilación, consultar relatos concretos y volver a ellos en distintas sesiones de lectura.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
-        "sinopsis_editorial"
+        "idioma",
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ficciones (Hispánica) y El Aleph (Hispánica), ambos de Jorge Luis Borges, comparten autoría con Cuentos completos (edición especial en tapa dura). La diferencia es el alcance: esta edición reúne todos los cuentos del autor, incluidos textos vinculados a esos títulos, en un solo volumen de 560 páginas.",
+      "texto": "Frente a Ficciones (Hispánica), Cuentos completos (edición especial en tapa dura) amplía el recorrido a toda la narrativa breve de Jorge Luis Borges. También se relaciona con El Aleph (Hispánica), cuyo título coincide con uno de los cuentos incluidos en este volumen. La diferencia práctica es el alcance: una recopilación completa frente a libros individuales.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387846107",
@@ -53,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4dc85e7b94475d42",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dc2c5fcd895abaee",
+  "origen": "copilot-web"
 }

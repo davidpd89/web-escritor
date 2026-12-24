@@ -4,43 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jordi Maíz Chacón examina en ¡Muera la Inquisición!: La ejecución del anarquista Josep Bernat i Cirerol (1894): 5 (Silenciades) el caso de Josep Bernat i Cirerol en 1894 dentro de la serie Silenciades. El título lo identifica como el n.º 5, con 95 páginas editadas por Calumnia.",
+      "texto": "Jordi Maíz Chacón reconstruye la ejecución del anarquista Josep Bernat i Cirerol en 1894 en ¡Muera la Inquisición! Son 95 páginas de Calumnia, con el 5 de Silenciades en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Calumnia publica esta edición en castellano en tapa blanda, con 95 páginas. Solo aparece esa opción para el ISBN 9791399269451, con fecha de 2026-12-15.",
-      "evidencias": [
         "editorial",
-        "idioma",
-        "formato_edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Entre los títulos afines figuran El legado del anarquismo negro: 4 (Devenir), de Lorenzo Kom’boa Ervin: El legado del anarquismo negro: 4 (Devenir), de Lorenzo Kom’boa Ervin. y Biografía De Don Santiago De Masarnau..., de Josep Maria Quadrado: Biografía De Don Santiago De Masarnau..., de Josep Maria Quadrado. A diferencia de la perspectiva de conjunto de El legado del anarquismo negro, este volumen se centra en el episodio de 1894 y en 95 páginas.",
+      "texto": "El legado del anarquismo negro: 4 (Devenir), de Lorenzo Kom’boa Ervin, trata el anarquismo negro como legado. ¡Muera la Inquisición!: La ejecución del anarquista Josep Bernat i Cirerol (1894): 5 (Silenciades) se diferencia por concentrarse en una ejecución fechada en 1894.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781021238757",
         "isbn-9791399269444"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e53563a2c0301eb7",
-  "origen": "gemini-web"
+  "fuente_hash": "1a96dac032f8552d",
+  "origen": "meta-web"
 }

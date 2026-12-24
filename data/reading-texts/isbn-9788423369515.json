@@ -4,37 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee en castellano a Dolores Redondo y busca una novela de 304 páginas dentro de Narrativa contemporánea. No encaja con quien quiere solo teatro o un manual breve, pues se trata de una novela en libro de bolsillo de Booket.",
+      "texto": "La muerte, el dolor y el duelo sitúan Los privilegios del ángel (Novela), de Dolores Redondo, entre las lecturas de narrativa literaria para adultos. Su clasificación también incluye historia de los siglos XX y XXI, por lo que reúne referencias temáticas históricas y cuestiones relacionadas con la pérdida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 304 páginas aguantan mejor la relectura y sirven para regalo; en tapa blanda o libro de bolsillo, las mismas 304 páginas resultan más ligeras para llevar a diario. En Kindle se lleva entero en el móvil y en audiolibro se escucha sin necesidad de páginas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "titulo"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede ponerse junto a Esperando al diluvio (Crimen y misterio), de la misma autora Dolores Redondo, que comparte editorial Booket y lengua castellana, pero uno se presenta como Novela y el otro como Crimen y misterio. Con Las que no duermen NASH: Edición limitada a precio especial (Colección Especial) coincide en autora y sello, con distinto enfoque dentro del catálogo de Dolores Redondo.",
+      "texto": "Esperando al diluvio (Crimen y misterio) comparte autoría con Los privilegios del ángel (Novela), pero se sitúa en el misterio y el thriller, mientras que este último aparece asociado al duelo y la narrativa literaria. Las que no duermen NASH: Edición limitada a precio especial (Colección Especial) plantea secretos en los Valles Tranquilos, un punto de partida distinto del enfoque sobre la pérdida.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "editorial",
-        "categorias",
-        "edicion"
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788423369492",
@@ -44,6 +29,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38703ee1e5ff63f0",
-  "origen": "meta-web"
+  "fuente_hash": "2e87feb03adf669d",
+  "origen": "copilot-web"
 }

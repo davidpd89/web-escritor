@@ -4,44 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tablero marca Novela de ajedrez: 10, de Stefan Zweig, ya desde un título que une forma novelesca y juego. Con 96 páginas, entre clásicos y narrativa contemporánea, se lee de una sentada frente a Una historia crepuscular: 69 o Carta de una desconocida: 21, cuyos títulos apuntan a una historia y a una carta. Quien busca a Zweig en breve y con el ajedrez como eje nombrado tiene aquí esa opción.",
+      "texto": "Novela de ajedrez: 10, de Stefan Zweig, concentra su lectura en 96 páginas de clásicos y narrativa contemporánea. El ajedrez del título distingue esta pieza breve dentro de Editorial Acantilado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Novela de ajedrez: 10 consta en Editorial Acantilado con ISBN 9788495359452 y fecha 29 de julio de 2013. Su único formato es tapa blanda, con 96 páginas en castellano para esta novela breve de Stefan Zweig.",
-      "evidencias": [
-        "titulo",
         "editorial",
-        "isbn13",
-        "sinopsis_editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Novela de ajedrez (Clásicos) conserva Novela de ajedrez y sustituye el 10 de esta edición por Clásicos, por lo que la diferencia visible está en la identificación editorial. Carta de una desconocida: 21 cambia el tablero por una carta y una desconocida, con otro foco narrativo ya desde el título.",
+      "texto": "Comparada con Una historia crepuscular: 69, esta novela nombra el ajedrez como elemento central. Carta de una desconocida: 21, en cambio, organiza su título alrededor de una carta y una desconocida.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387833527",
+        "isbn-9788416011681",
         "isbn-9788495359476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d88462dfcd6ad672",
+  "fuente_hash": "c92df42f27816639",
   "origen": "meta-web"
 }

@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Personas que buscan lecturas de desarrollo personal con título bilingüe encuentran en Imperturbable / Unflappable una propuesta de Maha Schekaibán. El volumen de 152 páginas encaja con quien prefiere un recorrido breve centrado en la serenidad y el manejo cotidiano.",
+      "texto": "Maha Schekaibán parte de violencia, pérdida, miedo y heridas familiares heredadas entre generaciones. Su recorrido va de la oscuridad hacia consciencia, resiliencia y calma interior.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kindle y Tapa blanda componen las opciones de Imperturbable / Unflappable bajo Penguin Random House Grupo Editorial. La edición impresa ofrece 152 páginas en castellano desde 2026-12-08, y la versión electrónica mantiene el título sin aportar otra cifra de extensión.",
+      "modulo": "contenido_y_uso",
+      "texto": "Meditaciones y prácticas de introspección se intercalan con el relato personal de Maha Schekaibán. En 152 páginas, cada apartado propone revisar patrones heredados y atender heridas emocionales concretas.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio ordena su propuesta en cinco pilares. Imperturbable / Unflappable la ordena desde la experiencia de Maha Schekaibán con meditaciones y ejercicios.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423440887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d93121933fa3ae0",
-  "origen": "gemini-web"
+  "fuente_hash": "983e397c03341823",
+  "origen": "meta-web"
 }

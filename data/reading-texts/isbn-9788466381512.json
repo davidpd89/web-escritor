@@ -4,43 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector de novela histórica de Jorge Molist que busca una lectura larga. Sus 704 páginas piden constancia. No encaja si se evita la novela histórica o se prefiere relato corto.",
+      "texto": "La reina sola (Best Seller | Ficción), de Jorge Molist, pertenece a la novela histórica según la clasificación editorial. Sus 704 páginas la sitúan entre las obras extensas del autor y permiten identificarla como una lectura de largo recorrido dentro de su narrativa histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda como único formato. La reina sola (Best Seller | Ficción) alcanza 704 páginas en libro de bolsillo de Penguin Bolsillo. En bolsillo sigue siendo transportable, aunque por extensión ocupa más en la mochila.",
-      "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El español (Best Seller | Ficción), de Jorge Molist: El español (Best Seller | Ficción), de Jorge Molist comparte autor, editorial Penguin Bolsillo y encuadre en novela histórica, con distinto periodo. Respecto a El latido del mar (Autores Españoles e Iberoamericanos), de Jorge Molist: El latido del mar (Autores Españoles e Iberoamericanos), de Jorge Molist mantiene la autoría de Jorge Molist y la novela histórica, con otra colección.",
+      "texto": "Daré el cielo por ti (Best Seller | Ficción) es una referencia cercana a La reina sola (Best Seller | Ficción) por la autoría de Jorge Molist y su relación con la ficción histórica. La primera desarrolla una intriga en los últimos años de la Orden del Temple; La reina sola figura como novela histórica y cuenta con 704 páginas en su edición de Penguin Bolsillo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
         "editorial"
       ],
       "enlaces": [
-        "isbn-9788466388016",
-        "isbn-9788408269243"
+        "isbn-9788466392846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7760a7dc8a31f392",
-  "origen": "meta-web"
+  "fuente_hash": "a6f24ad43bba59e0",
+  "origen": "copilot-web"
 }

@@ -1,31 +1,31 @@
 {
   "id": "isbn-9791388553677",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los extraños habitos de tsumiki ogami 05 se presenta como una entrega numerada de la obra de Miyu Morishita. El título identifica el número 05, por lo que interesa especialmente a quienes siguen la serie y buscan continuar con ese volumen concreto.",
+      "texto": "Yutaka estudia en el instituto Keiki y ha perdido de vista quién es al procurar encajar con los demás. Tsumiki, chica lobo amable y peculiar, entra en su vida en una sociedad donde conviven los Genjin, en 200 páginas de Miyu Morishita.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El formato Bunko de Los extraños habitos de tsumiki ogami 05 corresponde a una edición de tapa blanda de 200 páginas. Editorial Ivrea publica este volumen en castellano, con fecha del 24 de diciembre de 2026.",
+      "modulo": "lecturas_afines",
+      "texto": "Unholy Blood 01: 1 sitúa su acción en un mundo sobrenatural con romance, lejos del instituto Keiki. La bestia del rey 13 (Shôjo) lleva a Rangetsu al palacio como oficial semihumano, mientras Yutaka convive en clase con Tsumiki.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467985139",
+        "isbn-9791387962036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c86ef5bf71df5cf",
-  "origen": "copilot-web"
+  "fuente_hash": "a2369f12d0d16055",
+  "origen": "meta-web"
 }

@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mentiras heredadas encaja con quienes buscan una novela centrada en el romance con un desarrollo extenso de 434 páginas. La obra está firmada por Noelia Librán y publicada en castellano.",
+      "texto": "Grace Whitmore dejó a Jacob Hertford antes del altar y vuelve a cruzarse con él cuando lo acusan de asesinato. Noelia Librán combina segunda oportunidad amorosa y suspense romántico en 434 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda define la única edición disponible de Mentiras heredadas, con 434 páginas bajo el sello de Noelia Librán. Su publicación figura el 10 de diciembre de 2026 con ISBN 9788409944705.",
+      "modulo": "encaje_documentado",
+      "texto": "Demostrar la inocencia de Jacob Hertford obliga a Grace Whitmore a moverse entre secretos y lealtades. La investigación sobre quién mueve los hilos convive con los sentimientos que ella lleva años evitando.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor, nieve y chocolate (ROMÁNTICA), de Julie Caplin, también trata corazones rotos y segundas oportunidades, con el chocolate como elemento central. La mentira que nos separa (Verdades y mentiras), de Laura Grey, parte de Iván y un pasado que preferiría olvidar, sin una acusación de asesinato.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387788094",
+        "isbn-9788409960910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35cd6b2c1b2a395c",
-  "origen": "gemini-web"
+  "fuente_hash": "8dba915793905e6e",
+  "origen": "meta-web"
 }

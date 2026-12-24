@@ -3,43 +3,31 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aranzadi publica este volumen de 260 páginas únicamente en tapa blanda. No consta una alternativa en Kindle ni en audiolibro para esta edición en castellano.",
+      "modulo": "para_quien",
+      "texto": "260 páginas de Aranzadi recogen el análisis de Maria Jose Estrada Margareto sobre financiación pública y reglas europeas de competencia. El encuadre jurídico es el de un servicio calificado de interés económico general, dentro del derecho público.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La neutralidad del Estado en el sistema constitucional español: Realidad normativa y apariencia jurisprudencial (Estudios), centrado en la laicidad y el Tribunal Constitucional, este título de Maria Jose Estrada Margareto trata las ayudas públicas y el Derecho europeo de la competencia. Ambos comparten la colección Estudios y un enfoque jurídico sobre normas públicas.",
+      "texto": "La neutralidad del Estado en el sistema constitucional español: Realidad normativa y apariencia jurisprudencial (Estudios) comparte colección y análisis jurídico, pero se centra en la laicidad y el Tribunal Constitucional. Aquí el conflicto examinado es entre ayudas públicas y Derecho europeo de la competencia.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410856240"
       ]
-    },
-    {
-      "modulo": "para_quien",
-      "texto": "Maria Jose Estrada Margareto evalúa si las subvenciones destinadas a servicios esenciales de movilidad encajan con las normas comunitarias sobre libre competencia. Este estudio de 260 páginas sirve a especialistas en regulación y contratación pública.",
-      "evidencias": [
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
     }
   ],
-  "descartados": [
-    "para_quien: «transporte» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "16addbf5a49fee2d",
+  "fuente_hash": "2166cc4088524716",
   "origen": "meta-web"
 }

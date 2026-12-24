@@ -4,38 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que da el paso a leer solo y reconoce Del revés 2, como indica el subtítulo Un cuento para leer solo. Sus 32 páginas no encajan con quien busque una novela por capítulos ni una recopilación de varios cuentos.",
+      "texto": "Del revés 2. Voy a leer: Un cuento para leer solo está pensado para lectura autónoma en ficción literaria infantil, con un cruce entre aventuras y autoayuda. Libros Disney publicó esta edición en tapa dura el 1 de abril de 2026 en castellano.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, publicada por Libros Disney. En un libro breve de 32 páginas pensado para releer, esa cubierta aguanta mejor el uso repetido y el regalo que una tapa blanda.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "formato_edicion",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, de Disney, este es un solo cuento breve para leer solo. También se diferencia de Agente Stitch 4. Doble desafío: Narrativa, que plantea una historia larga de aventuras y misterio.",
+      "texto": "Frente a Frozen. Voy a leer: Un cuento para leer solo, comparte la fórmula de cuento breve para leer solo con personajes de Disney, pero cambia el reino helado por el elenco emocional de Del revés 2. En contraste con 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, ofrece una historia individual en lugar de una compilación de relatos.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901516",
-        "isbn-9791387901493"
+        "isbn-9791387901462",
+        "isbn-9791387901516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38d98a4b4b2bbae8",
-  "origen": "meta-web"
+  "fuente_hash": "61b9d644992d7b26",
+  "origen": "gemini-web"
 }

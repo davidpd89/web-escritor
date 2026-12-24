@@ -4,48 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil que empieza a familiarizarse con la música clásica mediante libros sonoros. Su propuesta se centra en Beethoven y reúne 7 melodías, por lo que responde a un interés musical concreto más que a la búsqueda de un cuento con argumento.",
+      "texto": "Beethoven centra este libro de cartón de Séverine Cordier, pensado para primeros contactos con arte, música y fotografía. Sus 14 páginas y las 7 melodías del título lo sitúan en una escucha breve, sin historia larga que seguir.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "edicion"
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza como libro musical para explorar 7 melodías relacionadas con Beethoven. Sus 14 páginas de cartón permiten recorrerlo en sesiones breves y volver a las piezas musicales, combinando la exploración de las páginas con la escucha.",
+      "texto": "Con 7 melodías anunciadas en Mi primer Beethoven. Con 7 melodías (Libros con sonido), el uso pasa por escuchar mientras se pasan las páginas de cartón. Timun Mas Infantil lo publica en castellano como libro sonoro, no como álbum para leer de corrido.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con páginas de cartón y 14 páginas de extensión. Este formato permite manipular físicamente el libro durante la exploración de sus 7 melodías y conservarlo para escuchas repetidas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "titulo"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi primer Carnaval de los animales. Con 7 melodías (Libros con sonido) comparte autoría con este libro y también presenta 7 melodías, pero cambia el foco musical hacia el Carnaval de los animales. Mis animales de la música clásica. Con 7 melodías (Libros con sonido) mantiene el formato sonoro y se distingue por su temática animal, frente al protagonismo de Beethoven.",
+      "texto": "Frente a Mis animales de la música clásica. Con 7 melodías (Libros con sonido), también de Séverine Cordier, aquí el eje es Beethoven y no los animales. Mis primeros instrumentos de la música clásica. Con 7 melodías (Libros con sonido) comparte formato sonoro, pero cambia el compositor por instrumentos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408320524",
-        "isbn-9788408320487"
+        "isbn-9788408320487",
+        "isbn-9788408320494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca2a27bbbc9f84c4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "54db902275d1d281",
+  "origen": "meta-web"
 }

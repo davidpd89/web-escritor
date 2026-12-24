@@ -1,30 +1,32 @@
 {
   "id": "isbn-9791388221378",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 192 páginas centradas en la obra de Séneca, El libro de oro de séneca -XS resulta cercano para quienes buscan orientación práctica sobre la vida diaria, la vejez o las riquezas. José Manuel García reúne reflexiones alejadas de la teoría moral árida, pensando en lectores que ya sienten curiosidad por el estoicismo aplicado.",
+      "texto": "Séneca orienta las reflexiones de José Manuel García sobre amistad, riqueza, vejez, Dios y muerte. El libro de oro de séneca -XS aplica ese pensamiento a empresa, vida cotidiana y decisiones diarias como coaching filosófico.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Amat Editorial publica esta edición en castellano bajo el sello Tapa blanda · Amat, con 192 páginas en tapa blanda. Su único formato en el catálogo es la tapa blanda, sin alternativa digital ni sonora registrada.",
+      "modulo": "lecturas_afines",
+      "texto": "Cómo ser un escéptico: El poder de la duda para una vida con sentido: lecciones de la filosofía de Cicerón comparte usar un filósofo clásico para la vida diaria. Aquí la referencia es Séneca; allí, Cicerón y la duda.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434441286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e53fda1ea2de61b1",
-  "origen": "gemini-web"
+  "fuente_hash": "af52496168fb6c89",
+  "origen": "meta-web"
 }

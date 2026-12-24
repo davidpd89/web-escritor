@@ -4,31 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nadie caminará por ti: MEMENTO MORI: Nadie caminará por ti.: 2 desarrolla una historia de terror psicológico centrada en la enfermedad y la pérdida de autonomía. Su protagonista utiliza una muleta azul y se instala en una casa antigua donde experimenta sucesos inquietantes. El título identifica esta obra como el n.º 2.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Bod - Books On Demand publica Nadie caminará por ti: MEMENTO MORI: Nadie caminará por ti.: 2 en tapa blanda. La edición de Isidro Canal Valero tiene 184 páginas en castellano y lleva el ISBN 9788410928770. Su publicación está fechada el 2026-12-17.",
+      "texto": "Una muleta azul, una casa vieja, espejos que juzgan y alguien que sube al desván de madrugada sostienen las 184 páginas de Isidro Canal Valero. Quim, Nil y María son las anclas frente a enfermedad, medicación y delirio.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Misery (edición especial con cantos pintados) (Campaña | Edición con cantos tintados), de Stephen King, comparte encierro y dependencia corporal. La cuidadora: 55 (Noches Negras), de Marcus Kliewer, anuncia ritos, mientras aquí el desván y la pluma de ave concentran la amenaza.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387690632",
+        "isbn-9788466395540"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7201b26c7f9540c",
-  "origen": "copilot-web"
+  "fuente_hash": "b7fb420210a308f8",
+  "origen": "meta-web"
 }

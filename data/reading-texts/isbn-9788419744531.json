@@ -4,42 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hipatia y Catalina de Alejandría dan nombre al ensayo de Ana Rossetti Somos un cuerpo herido: Hipatia y Catalina de Alejandría: 85 (Biblioteca de Ensayo / Serie menor). Quien busca esas dos figuras en un texto de 188 páginas tiene el asunto acotado desde el subtítulo.",
+      "texto": "Hipatia y Catalina de Alejandría dan nombre al ensayo de Ana Rossetti en la Biblioteca de Ensayo / Serie menor de Ediciones Siruela. Tiene 188 páginas y fecha de 22 de noviembre de 2023.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Siruela edita Somos un cuerpo herido: Hipatia y Catalina de Alejandría: 85 (Biblioteca de Ensayo / Serie menor), de Ana Rossetti, solo en tapa blanda. Son 188 páginas en castellano, sin Kindle ni audiolibro para este ensayo sobre Hipatia y Catalina de Alejandría.",
-      "evidencias": [
         "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una mano de santos: 55 (Las Tres Edades), de Ana Rossetti, es narrativa juvenil en otra colección, frente al ensayo sobre Hipatia y Catalina de Alejandría. El libro de las ciudades: 312 (Las Tres Edades), de Ana Rossetti, también se aparta del formato ensayístico de Biblioteca de Ensayo / Serie menor.",
+      "texto": "Una mano de santos: 55 (Las Tres Edades) también es de Ana Rossetti, pero pertenece a Las Tres Edades. Somos un cuerpo herido: Hipatia y Catalina de Alejandría: 85 (Biblioteca de Ensayo / Serie menor) se ubica en una colección de ensayo y gira en torno a Hipatia y Catalina de Alejandría.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788478443727",
-        "isbn-9788418708602"
+        "isbn-9788478443727"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7dc2a8032760efe9",
+  "fuente_hash": "60ce487f062b7367",
   "origen": "meta-web"
 }

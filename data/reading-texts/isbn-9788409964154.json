@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "RobArte Junior. Sopas de letras.: Volumen 1 se presenta para público infantil con pasatiempos de sopas de letras. Patricia Mestres López reúne 164 páginas de ocio y aficiones en este primer volumen.",
+      "texto": "Entre los 8 y los 12 años, este cuaderno reúne actividades para quienes disfrutan resolviendo misterios y buscando palabras ocultas. Las investigaciones de Vera Lince incorporan creaciones artísticas reales y ejercicios de coloreado, por lo que también responden al interés infantil por el arte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Oscar Rodríguez Pallàs. Ediciones Rompecocos edita las 164 páginas en tapa blanda. Ese es el único formato disponible para este Volumen 1 de RobArte Junior.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cada investigación comienza con la lectura de un expediente que presenta cuatro posibles culpables. Mediante una sopa de letras, el participante identifica al responsable del robo, el instrumento empleado y su ruta de escape. Puede registrar sus deducciones en el cuaderno correspondiente y comprobarlas en el solucionario final.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 164 páginas contienen 50 investigaciones con sopas de letras distribuidas en 4 niveles de dificultad. El contenido está concebido para niños de 8 a 12 años e incorpora dibujos de piezas artísticas que pueden colorearse directamente en el cuaderno.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "RobArte. Sopas de letras.: Volumen 1. comparte la búsqueda de piezas artísticas desaparecidas, aunque reúne 70 desapariciones en lugar de las 50 investigaciones de la versión infantil. Atrápame si puedes (Libro interactivo) también exige identificar culpables mediante pistas, mientras que RobArte Junior. Sopas de letras.: Volumen 1 añade actividades de coloreado relacionadas con el patrimonio artístico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409964680",
+        "isbn-9791388220500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67ca6b5c84ed841d",
-  "origen": "meta-web"
+  "fuente_hash": "59aa9d43bcd9344d",
+  "origen": "chatgpt-web"
 }

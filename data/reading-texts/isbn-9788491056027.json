@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con quien quiere leer a Charlotte Brontë en romance y clásicos, asumiendo 600 páginas. no encaja con quien busca una edición de regalo en tapa dura o una novela actual corta.",
+      "texto": "Jane Eyre (edición icónica): Ediciones icónicas reúne la novela de Charlotte Brontë dentro de una colección de clásicos literarios. Penguin Clásicos la clasifica entre la narrativa contemporánea y el romance, por lo que se sitúa en la ficción para adultos. Esta versión en castellano tiene 600 páginas.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "consta en tapa blanda y se presenta como edición icónica en libro de bolsillo según el título y la edición. es la opción a mirar si prima llevarlo encima frente a conservarlo como pieza de estantería.",
-      "evidencias": [
-        "formatos_disponibles",
         "titulo",
-        "edicion"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "puede compararse con El profesor (Clásicos románticos), de Charlotte Brontë, para seguir con la autora en otro título. se diferencia de Jane Eyre: 13 (Club Victoria), que es otra edición del mismo nombre central, Jane Eyre.",
+      "texto": "Jane Eyre | Charlotte Brontë | Colección Grandes Autores de la Literatura Gredos ofrece otra edición de la misma novela de Charlotte Brontë, centrada en el amor, la independencia y la superación. Jane Eyre (edición icónica): Ediciones icónicas se diferencia por su pertenencia a Ediciones icónicas de Penguin Clásicos y su presentación en libro de bolsillo de 600 páginas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370310493",
-        "isbn-9791399083491"
+        "isbn-9791399083491",
+        "isbn-9791370483005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f02d69e4a3b40e1",
-  "origen": "meta-web"
+  "fuente_hash": "de161209923583a0",
+  "origen": "copilot-web"
 }

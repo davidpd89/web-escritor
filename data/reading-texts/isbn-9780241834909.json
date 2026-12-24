@@ -4,46 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dinos: El libro (Animalotes): ¡Con pestañas, lengüetas, texturas y más! (Cuentos infantiles con mecanismos) está pensado para niños que disfrutan explorando libros con las manos y sienten curiosidad por los dinosaurios. Su propuesta de manipulación y sus 24 páginas encajan menos con quienes prefieren relatos largos sin elementos interactivos.",
+      "texto": "Pestañas, lengüetas y texturas convierten este título de DK en un primer acercamiento manipulativo a los dinosaurios, pensado para primeros lectores y acompañamiento en voz alta. Su clasificación en Infantil y juvenil > Edad sin indicar > Animales y mascotas apunta a un uso lúdico sin tramos de edad cerrados.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro propone explorar los dinosaurios mediante pestañas, lengüetas y superficies con distintas texturas. Los niños pueden levantar, desplazar y tocar sus mecanismos mientras recorren las 24 páginas, alternando la observación con la participación manual.",
+      "texto": "Cartón y 24 páginas sostienen la manipulación directa de los mecanismos integrados en cada escena. Funciona levantando solapas y palpando relieves como actividad breve antes que como lectura extensa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Dinos: El libro (Animalotes): ¡Con pestañas, lengüetas, texturas y más! (Cuentos infantiles con mecanismos) es de tapa dura y está realizada como libro de cartón. Sus 24 páginas y sus mecanismos físicos permiten utilizarlo en papel para tocar las texturas y mover las lengüetas durante la lectura.",
-      "evidencias": [
-        "titulo",
         "edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bichos: El libro (Animalotes): ¡Con pestañas, lengüetas, texturas y más! (Cuentos infantiles con mecanismos), también de DK, comparte los recursos táctiles y móviles de Dinos: El libro (Animalotes): ¡Con pestañas, lengüetas, texturas y más! (Cuentos infantiles con mecanismos). La diferencia está en los animales protagonistas: bichos en uno y dinosaurios en el otro.",
+      "texto": "Bichos: El libro (Animalotes): ¡Con pestañas, lengüetas, texturas y más! (Cuentos infantiles con mecanismos), de DK replica exactamente la mecánica táctil y el formato de cartón, pero cambia el repertorio zoológico hacia los insectos. Sin coincidir en el soporte físico, El libro de los juegos: 1.000 ideas para divertirse sin pantallas. Con tableros de juego incluidos (Hobbies), de DK propone dinámicas y tableros para grupos en vez de un libro-objeto de 24 páginas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
+        "genero_amazon",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9780241834916"
+        "isbn-9780241834916",
+        "isbn-9780241818985"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "579db41dcf6943d6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "da8fa7e0fa296f75",
+  "origen": "gemini-web"
 }

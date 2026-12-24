@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diario de un náufrago de sí mismo presenta a un náufrago de sí mismo en forma de diario. Miguel A. del Hierro lo desarrolla en 249 páginas de narrativa contemporánea.",
+      "texto": "Arturo, escritor frustrado en Madrid, protagoniza una novela contemporánea de 249 páginas sobre una vida cómoda y vacía alterada por una llamada de su hija. Miguel A. del Hierro lo desplaza a un caserón junto al mar en el norte, adonde se prometió no volver.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
         "autores",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Miguel Ángel del Hierro Díez edita Diario de un náufrago de sí mismo en tapa blanda. El volumen tiene 249 páginas y no consta en formato digital.",
+      "modulo": "encaje_documentado",
+      "texto": "Las visitas que se suceden en el caserón fuerzan a Arturo a mirar hacia etapas que había evitado. Martina, surfista de ojos verdes, despierta en él sentimientos que daba por perdidos.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almohada y asfalto presenta a Lucio, que fue una promesa del arte en París, un pasado creativo cercano al escritor frustrado Arturo. Aquí el movimiento va de Madrid a un caserón junto al mar y a Martina, surfista de ojos verdes, mientras Donde hay más luz se centra en el señor Voynich, librero anticuario y la memoria perdida de su esposa.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388599408",
+        "isbn-9791388003394"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "202494d9ed63d68f",
+  "fuente_hash": "21cf2c1c51401ae6",
   "origen": "meta-web"
 }

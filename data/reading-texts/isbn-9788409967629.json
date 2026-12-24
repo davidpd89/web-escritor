@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que prefieren relatos y una extensión contenida, porque Anatomía de un comienzo reúne esa forma en 114 páginas. No encaja con quien busque una novela larga y continua ni con quien espere literatura infantil, ya que Pedro Macarro firma un volumen breve de narrativa corta.",
+      "texto": "Quien siguió La anatomía de las olas y Anatomía de un adiós cierra aquí la trilogía de Pedro Macarro en 114 páginas. La prosa poética se ordena como preludio, Allegro, Adagio, Minué y coda tras una despedida.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, publicada por La Gran Belleza Editorial. Con 114 páginas, resulta fácil de llevar y de leer en sesiones cortas, aunque la cubierta flexible ofrece menos protección si se quiere conservar o regalar como ejemplar duradero.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La comparación natural es Anatomía de un adiós, de Pedro Macarro, por compartir autor y una fórmula de título muy cercana. También se distingue de La anatomía de las olas, del mismo autor, porque Anatomía de un comienzo pone el acento en un inicio frente al adiós o las olas de los otros títulos.",
+      "modulo": "encaje_documentado",
+      "texto": "Movimientos musicales dan forma a pasos lentos que pasan de caminar tras una despedida a bailar eligiendo cómo vivir. Ficción literaria y relatos y antologías son las rutas de Amazon para esta composición breve.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía de un adiós, de Pedro Macarro, forma parte de la misma trilogía que este cierre con preludio y coda. Cuentos: 12 (Siempreviva), de Emilia Pardo Bazán, es una obra adaptada por Cristina Sola e ilustrada por Amparo Saera, lejos de la arquitectura musical de Macarro.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788409951581",
-        "isbn-9788409926244"
+        "isbn-9788479934446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "951576136fffcf49",
+  "fuente_hash": "d275982f84d24b32",
   "origen": "meta-web"
 }

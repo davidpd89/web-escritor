@@ -4,49 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una novela de misterio con elementos históricos. Su combinación de géneros responde menos a quienes prefieren una lectura exclusivamente romántica o centrada en acontecimientos históricos reales.",
+      "texto": "Arturo Pérez-Reverte reúne en 464 páginas una novela de misterio y thriller que la propia ficha vincula a la narrativa contemporánea y a la novela histórica. Encaja con quienes buscan intrigas documentales o literarias dentro del catálogo del autor.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "genero_amazon",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial del 30 aniversario conmemora la trayectoria editorial de la novela de Arturo Pérez-Reverte. Alfaguara publicó esta versión en castellano el 13 de abril de 2023, con encuadernación en tapa dura y 464 páginas. Su carácter conmemorativo la distingue como ejemplar de colección.",
+      "texto": "Alfaguara lanzó el 13 de abril de 2023 esta tirada conmemorativa en tapa dura bajo el sello Hispánica, con el título completo El club Dumas. Edición Especial 30 aniversario / The Club Dumas: O la sombra de Richelieu (Hispánica). A diferencia de El club Dumas (Best Seller | Ficción), que figura entre los títulos afines del catálogo, esta edición reúne la mención al 30 aniversario y el ISBN 9788420475417.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "fecha_publicacion",
-        "numero_paginas",
         "formato_edicion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece la conservación del ejemplar durante sucesivas lecturas y su almacenamiento en una biblioteca personal. Con 464 páginas, resulta más apropiada para leer en casa que para quien prioriza la ligereza durante los desplazamientos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El problema final (edición serie) comparte con esta novela la autoría de Arturo Pérez-Reverte y el interés por el misterio. Mientras aquella plantea la resolución de un crimen imposible, esta obra combina el misterio con elementos de narrativa histórica y contemporánea.",
+      "texto": "Frente a El club Dumas (Best Seller | Ficción), esta edición especial de 464 páginas mantiene el mismo núcleo argumental pero incorpora la marca de colección Hispánica. En comparación con La tabla de Flandes (Best Seller | Ficción), también de Arturo Pérez-Reverte en el catálogo, la ficha la sitúa bajo Novela > Misterio y thriller.",
       "evidencias": [
+        "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "genero_amazon",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466355278",
-        "isbn-9788466389136"
+        "isbn-9788490628348",
+        "isbn-9788466357869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0fd13862e7b8db93",
-  "origen": "chatgpt-web"
+  "fuente_hash": "63d4f0a05ea55e62",
+  "origen": "gemini-web"
 }

@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el ensayo sobre el mañana desde la ciencia. Sus 496 páginas piden una lectura atenta, así que no encaja con quien busque una novela o una lectura breve.",
+      "texto": "Homo Deus ocupa el segundo lugar de los tres libros de la serie Sapiens, según Amazon. Yuval Noah Harari aborda el mañana desde el ensayo científico, en una obra situada por Amazon entre los libros de ciencia y tecnología. Esta edición de Penguin Bolsillo contiene 496 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "saga_amazon",
+        "genero_amazon",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, en formato de libro de bolsillo, sus 496 páginas se llevan bien para leer fuera de casa. Es la única opción disponible y conviene a quien lea por capítulos y vuelva a pasajes concretos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y mirada sobre la humanidad con Sapiens (edición limitada): Breve historia de la humanidad (Campaña Ahora por menos), de Yuval Noah Harari. Homo Deus: Breve historia del mañana (Best Seller | Ficción) mira hacia el mañana, mientras Sapiens mira hacia la historia de la humanidad.",
+      "texto": "Nexus: Una breve historia de las redes de información desde la Edad de Piedra hasta la IA (Best Seller | Ficción) comparte con Homo Deus la autoría de Yuval Noah Harari y el interés por la tecnología. Nexus delimita su recorrido a las redes de información, mientras que Homo Deus plantea una historia del mañana desde un enfoque científico más amplio.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores"
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466391658",
-        "isbn-9788466380461"
+        "isbn-9788466389020"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05222617c8bcd620",
-  "origen": "meta-web"
+  "fuente_hash": "22412998d2b03c81",
+  "origen": "copilot-web"
 }

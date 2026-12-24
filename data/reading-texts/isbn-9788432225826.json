@@ -4,41 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una novela de Antonio Muñoz Molina donde se crucen romance y misterio, sin enfrentarse a un volumen largo: son 240 páginas. El título sitúa la referencia en Lisboa y la edición es de Booket, en libro de bolsillo, un dato útil para quien ya sigue esa biblioteca de autor. No encaja con quien busque ensayo, historia o no ficción del autor, porque aquí el terreno es narrativo.",
+      "texto": "Lisboa y el invierno dan título a esta novela de Antonio Muñoz Molina en la Biblioteca A. Muñoz Molina. Booket la sitúa en narrativa contemporánea y Amazon en Novela > Romántica y erótica, en 240 páginas.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
         "titulo",
-        "editorial",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda es un libro de bolsillo de 240 páginas; en Kindle se lee en pantalla y en audiolibro se escucha sin mirar el texto. La opción útil depende de leer en papel, en móvil o de camino.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Beltenebros: 560 (Letras Hispánicas) y con Plenilunio (Biblioteca A. Muñoz Molina), de Antonio Muñoz Molina. Este volumen une romance y misterio, un cruce que lo distingue dentro de esa compañía.",
+      "texto": "Plenilunio (Biblioteca A. Muñoz Molina) comparte colección y autor, pero su título no nombra una ciudad como Lisboa. La noche de los tiempos (Biblioteca A. Muñoz Molina) también es de esa biblioteca, con un título centrado en los tiempos y no en una estación.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788437621456",
-        "isbn-9788432225833"
+        "isbn-9788432225833",
+        "isbn-9788432232862"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a548ce438b0b82ed",
+  "fuente_hash": "3d964f9a7d8af46d",
   "origen": "meta-web"
 }

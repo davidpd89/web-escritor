@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan romance en una novela de 352 páginas. No encaja con quien prefiera una lectura infantil breve, porque su extensión y su inclusión en romance y novela juvenil lo sitúan en otro público.",
+      "texto": "Via Tang y Aaron Hales protagonizan este romance juvenil ambientado en el internado Ashtonford, clasificado en Amazon para jóvenes desde 12 años. Conecta con quienes buscan dramas de internado, rivalidades de estatus y relaciones forzadas por un encargo común. No encaja con quien busque fantasía sobrenatural ni misterio policial.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 352 páginas. Es la opción ligera para llevar una novela juvenil extensa en la mochila, aunque la cubierta se marca con más facilidad que una rígida.",
+      "modulo": "encaje_documentado",
+      "texto": "La Lista Dorada, una web exclusiva del internado, impulsa el conflicto central entre una recién llegada que busca pertenecer y un alumno presionado por las expectativas familiares. Sus 352 páginas desarrollan un romance juvenil centrado en apariencias, fama y trabajo en el comité estudiantil.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría colectiva con Vaya semana para ser pasota! (Sin coleccion), firmado también por Varios autores. Se diferencia de ese título porque Untitled Sl6101 se incluye en romance y novela juvenil, un encuadre que no aparece en el título comparado.",
+      "texto": "En relación con Vaya semana para ser pasota! (Sin coleccion), de Varios autores, este título sitúa el conflicto en la reputación dentro de un internado y en el vínculo entre dos protagonistas opuestos. Atrápame si puedes (Libro interactivo), de Varios autores se separa por su mecánica de pistas y enigmas frente a la trama romántica de Ashtonford.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788484412465"
+        "isbn-9788484412465",
+        "isbn-9791388220500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a893a65b710298cf",
-  "origen": "meta-web"
+  "fuente_hash": "32baad71ca13790b",
+  "origen": "gemini-web"
 }

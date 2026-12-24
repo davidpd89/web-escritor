@@ -4,35 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "S. Seráev examina la experiencia histórica del PCUS con las cooperativas en la agricultura. Su lectura pide interés por esa transformación socialista concreta y su significado internacional.",
+      "texto": "S. Seráev recorre a Marx, Engels y Lenin sobre cooperativismo y la experiencia soviética tras 1917. La NEP y el paso a la producción colectiva ocupan la primera parte.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La base es Editorial Progreso, Moscú, 1981, con traducción de Castul Pérez, reeditada en 348 páginas el 6 de diciembre de 2026. Dmitry Chasovennikov abre el volumen con una introducción crítica que lo sitúa en su tiempo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Cooperativas empleadas para la transformación socialista de la agricultura forman el caso estudiado. Editorial Progreso publica ese análisis del PCUS y de su significado internacional.",
+      "texto": "La segunda parte examina Cuba revolucionaria, con datos sobre la ANAP, y cooperativas agrarias en México, Perú y Panamá. La pregunta que ordena el recorrido es si la cooperativa puede conducir al socialismo, desde Marx, Engels y Lenin hasta la experiencia soviética.",
       "evidencias": [
-        "titulo",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "348 páginas en tapa blanda componen la edición en castellano de Editorial Progreso, fechada el 6 de diciembre de 2026. El socialismo y las cooperativas, de Seráev, estudia la experiencia del PCUS en la agricultura dentro de ese volumen impreso. No consta tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "El socialismo: Análisis económico y sociológico (9.ª edición rústica) (Clásicos de la libertad), de Ludwig von Mises, aborda el socialismo desde el análisis económico. S. Seráev se concentra en cooperativas, PCUS y agricultura.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788472099869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a200cfe50e3c9d77",
+  "fuente_hash": "7f142d5c57d488ec",
   "origen": "meta-web"
 }

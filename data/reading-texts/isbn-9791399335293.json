@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Puta de Estado: Pagada con dinero público, de Valentina Oliveira, se presenta como una obra de misterio y thriller vinculada también a la narrativa contemporánea. El subtítulo introduce expresamente el dinero público como elemento de su planteamiento. Esa combinación sitúa la intriga en un marco temático relacionado con el Estado y los recursos públicos.",
+      "texto": "Valentina Oliveira narra en primera persona cobros de ciento cincuenta euros, un piso en Madrid y un puesto en la administración. Cui Bono Editorial lo sitúa en espías y política y thrillers psicológicos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 373 páginas de Puta de Estado: Pagada con dinero público corresponden a la edición en tapa blanda de Cui Bono Editorial. El libro está publicado en castellano y tiene fecha editorial del 14 de diciembre de 2026. Esta presentación reúne la obra de Valentina Oliveira en un volumen impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Chamberí, reservados, una bolsa con veinticinco mil euros y una oferta de dieciséis mil quinientos por nombre marcan la confesión. Puta de Estado: Pagada con dinero público vincula dinero público, silencios y contratos.",
       "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La realidad difusa, de Alberte Momán Noval, figura entre los títulos cercanos del catálogo. Frente a ese título, Puta de Estado: Pagada con dinero público expone pagos, un piso en Madrid y nombres comprados.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "autores"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781326334260"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "871ad26783a505d1",
-  "origen": "copilot-web"
+  "fuente_hash": "545fe19daaf6fe63",
+  "origen": "meta-web"
 }

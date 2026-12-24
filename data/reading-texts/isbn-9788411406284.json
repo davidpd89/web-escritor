@@ -4,47 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores aficionados al cómic de terror macabro y a las recopilaciones de historietas firmadas por distintos creadores. Resulta menos adecuado para quienes prefieren el suspense sin violencia gráfica o son sensibles a las representaciones de mutilaciones.",
+      "texto": "Quienes coleccionan antologías clásicas de horror gráfico encuentran en este tomo el vigesimosexto volumen de la serie. Reúne cinco entregas históricas en 296 páginas publicadas por Planeta Cómic.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura antológica de terror gráfico que reúne los números 123 a 127 de Creepy. La participación de distintos guionistas y dibujantes permite alternar historias independientes con motivos sobrenaturales, criaturas monstruosas y escenas macabras.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 296 páginas de historietas recopiladas. La cubierta rígida favorece la conservación del volumen y su incorporación a una colección física destinada a consultas y relecturas.",
-      "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Relatos breves de horror con monstruos, tumbas y guiones de Nicola Cuti, Alex Toth, Martín Salvador y Bruce Jones articulan este tomo. El conjunto se sitúa en Cómic y novela gráfica > Terror con una presentación de recopilación en tapa dura.",
+      "evidencias": [
+        "genero_amazon",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 11/29 y Creepy nº 25/29 comparten colección, autoría colectiva y orientación hacia el terror. Esta entrega se distingue por reunir los números 123 a 127 de Creepy, con historias que incluyen monstruos, mutilaciones y motivos navideños tratados desde el género macabro.",
+      "texto": "Creepy nº 25/29 mantiene el mismo anfitrión, el Tío Creepy, y la línea de recopilaciones de la cabecera, aunque con otra selección de historias. En cambio, Eerie 09/27 (Terror) traslada el terror de Varios autores a la revista hermana del catálogo.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411406130",
-        "isbn-9788411406277"
+        "isbn-9788411406277",
+        "isbn-9788411406406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e448f30dfd035cf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "252a597f1e6784bc",
+  "origen": "gemini-web"
 }

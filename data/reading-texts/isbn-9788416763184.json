@@ -4,25 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Adam Smith en un formato de 200 páginas vinculado al cómic y la novela gráfica. No encaja con quien espera el tratado completo en prosa ni una lectura infantil.",
+      "texto": "Adam Smith llega aquí en 200 páginas de Herder & Herder, clasificado por la editorial en cómic y novela gráfica. Esa presentación gráfica distingue esta La Riqueza de Las Naciones de las ediciones solo textuales de la misma obra.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura aguanta mejor el uso repetido y el regalo; la tapa blanda pesa menos para llevar sus 200 páginas. Kindle sirve para leer en pantalla y el audiolibro para escuchar sin mirar la página.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se diferencia de La riqueza de las naciones: Libros I-II-III y selección de los Libros IV y V (El libro de bolsillo - Ciencias sociales) por su presentación en cómic y novela gráfica. Comparte autor con La mano invisible (Serie Great Ideas), aunque el planteamiento visual marca la distancia.",
+      "texto": "La riqueza de las naciones: Libros I-II-III y selección de los Libros IV y V (El libro de bolsillo - Ciencias sociales) ofrece el texto de Adam Smith en selección de libros, sin el envoltorio de cómic y novela gráfica. La mano invisible (Serie Great Ideas) reduce el foco a ese concepto dentro de la Serie Great Ideas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,14 +23,14 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788430601011",
         "isbn-9798174107830",
-        "isbn-9788420650968"
+        "isbn-9788420650968",
+        "isbn-9788430601011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b4a9dcbeaf6ce18",
+  "fuente_hash": "5f7a136898419546",
   "origen": "meta-web"
 }

@@ -4,44 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libro primero identifica en el título el arranque de La leyenda del navegante. Libro primero: Crisei (Futuropolis), de Rafael Marín Trechera. Miraguano Ediciones lo clasifica en fantasía, narrativa contemporánea y ciencia ficción, con 192 páginas.",
+      "texto": "Crisei abre La leyenda del navegante como Libro primero, dentro de Futuropolis, en 192 páginas de Rafael Marín Trechera. Miraguano Ediciones lo incluye en ciencia ficción, fantasía y narrativa contemporánea en su edición de 1992, así que el punto de entrada es el inicio de esa leyenda y no un volumen suelto.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Crisei, libro primero de La leyenda del navegante, tiene 192 páginas en tapa blanda en Futuropolis. Miraguano Ediciones publicó en castellano a Rafael Marín Trechera el 1992-04-01, sin otro formato disponible.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "sinopsis_editorial",
-        "autores",
-        "fecha_publicacion"
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mundo de dioses, de Rafael Marín Trechera, comparte autor y desplaza el título desde un navegante y Crisei hacia un mundo de dioses. Mobtel (Sin coleccion) también es de Rafael Marín Trechera, pero su título breve no nombra navegante ni lugar legendario.",
+      "texto": "Mundo de dioses, de Rafael Marín Trechera, anuncia dioses en el título frente al navegante y Crisei de este Libro primero. El muchacho inca (La cuna de Ulises) cambia además de colección, La cuna de Ulises frente a Futuropolis, y sitúa a un muchacho inca como referencia central.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788498890181",
-        "isbn-9788494351600"
+        "isbn-9788478131129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd4807e3d55b00ed",
+  "fuente_hash": "29da1b20f7d20baa",
   "origen": "meta-web"
 }

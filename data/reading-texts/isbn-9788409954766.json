@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Relaciones construidas sobre apariencias sostienen Todo lo que fingimos, novela de Mar Rodríguez. Resulta adecuada para lectores de romance dispuestos a afrontar un desarrollo largo.",
+      "texto": "Nora Collins y Luke Miller, antiguos mejores amigos, vuelven a convivir en la universidad con reproches acumulados desde la adolescencia. Natalie Hayes y Nate Collins, estrella del baloncesto universitario, forman la segunda pareja de Todo lo que fingimos, de Mar Rodríguez.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Encuadernación en tapa blanda y 415 páginas configuran la edición de Maria del Mar Moya Rodríguez registrada con ISBN 9788409954766 en castellano. El registro no contempla alternativas en formato electrónico o sonoro. Esa extensión en rústica marca el único modo de acceso disponible.",
+      "modulo": "encaje_documentado",
+      "texto": "Comedia romántica contemporánea de amigos a enamorados, con deporte universitario y 415 páginas. Nora conoce cicatrices ocultas de Luke mientras Nate intenta que Natalie acepte ser elegida pese al miedo.",
       "evidencias": [
+        "genero_amazon",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Espíritu salvaje, de Adriana Criado, también parte de Gia y Seth, que una vez fueron amigos. En Todo lo que fingimos hay dos parejas entrelazadas en la universidad, una con Luke Miller y otra con Nate Collins camino del Draft.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388001369"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95317fa802089349",
-  "origen": "gemini-web"
+  "fuente_hash": "dbb201abc441d640",
+  "origen": "meta-web"
 }

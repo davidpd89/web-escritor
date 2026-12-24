@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores atraídos por relatos vitales centrados en la reconstrucción personal tras una crisis encuentran en La mujer que no se rompió: Un hotel - Traición y reconstrucción el testimonio de Ángeles Machuca Donado. El subtítulo ya acota el eje del relato en torno a un hotel y a la traición.",
+      "texto": "Lucía sostiene el centro de un relato sobre un hotel, una traición y la reconstrucción tras perderlo todo. Quien siga historias de resiliencia frente a un concurso de acreedores encontrará también tráfico de influencias y corrupción judicial.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kindle y tapa blanda conviven en la oferta de La mujer que no se rompió: Un hotel - Traición y reconstrucción, con 204 páginas en la edición impresa. Ambos formatos corresponden a la publicación en castellano firmada por María de los Ángeles Machuca Donado.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La crisis de 2008 activa una cacería desde despachos tras el concurso de acreedores de Lucía. El enfoque cruza acoso sistemático, tráfico de influencias y corrupción judicial con su capacidad de levantarse.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La reina: La vida golpea. Tú decides cómo termina el combate (No ficción) comparte el eje de una historia real de resiliencia. Aquí, en cambio, la caída de Lucía se liga a un hotel, la crisis de 2008 y un concurso de acreedores.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387629441"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "732a2f9b7c5967a8",
-  "origen": "gemini-web"
+  "fuente_hash": "0ce8705e6e363eee",
+  "origen": "meta-web"
 }

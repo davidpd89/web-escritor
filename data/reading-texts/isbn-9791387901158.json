@@ -4,52 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zootrópolis 2. Pequecuentos pertenece a la línea infantil de Disney y presenta una lectura vinculada a Zootrópolis 2. Sus 28 páginas y su edición en libro de cartón delimitan una propuesta breve dentro del catálogo de aventuras infantiles de Libros Disney.",
+      "texto": "Pequecuentos de Zootrópolis 2 ofrece una historia breve de aventuras de Disney pensada para público infantil. Con 28 páginas publicadas por Libros Disney en castellano, se adapta a las primeras lecturas o a la lectura compartida.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "edicion",
         "editorial",
-        "categorias"
+        "idioma",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Zootrópolis 2. Pequecuentos se utiliza como libro de lectura infantil en formato de cartón. Sus 28 páginas reúnen el contenido de este título de Disney en un único volumen. La denominación Pequecuentos identifica la propuesta editorial, mientras que la edición de Libros Disney establece su presentación material.",
+      "texto": "Su encuadernación en libro de cartón permite manipular las 28 páginas de forma resistente durante la lectura. Al tratarse de un pequescuento de Disney en castellano, se lee de principio a fin como un relato corto de aventuras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "edicion",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Zootrópolis 2. Pequecuentos se publica en tapa dura, con páginas de cartón y una extensión de 28 páginas. Libros Disney firma la edición en castellano, identificada mediante el ISBN 9791387901158. El volumen pertenece a la oferta infantil de aventuras de Disney.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "isbn13",
-        "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Rey León. Pequeños tesoros Disney y Zootrópolis 2. Pequecuentos comparten la presentación de historias Disney mediante títulos de orientación infantil. La diferencia identificable es la obra de referencia: uno remite a El Rey León y el otro a Zootrópolis 2. Frente a Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney), Zootrópolis 2. Pequecuentos se identifica como libro de cartón de 28 páginas, no como cómic de aprendizaje con letra mayúscula.",
+      "texto": "El Rey León. Pequeños tesoros Disney comparte el enfoque de cuento infantil breve de la misma editorial, pero cambia el universo de Zootrópolis 2 por el de El Rey León. Por su parte, Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney) adopta el formato cómic con mayúsculas en vez de un libro de cartón.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
         "edicion",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788419487704",
@@ -59,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5099bd8a4dd2db5",
-  "origen": "copilot-web"
+  "fuente_hash": "5b1d1df5e5ffa860",
+  "origen": "gemini-web"
 }
