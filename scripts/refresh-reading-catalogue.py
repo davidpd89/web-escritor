@@ -1500,6 +1500,35 @@ def conservar_publicados(report, root=None):
     return devueltos
 
 
+def construir_paginas(quarantined):
+    """Pinta el catálogo; los libros que no se pueden pintar se apartan y se repite. Devuelve la cuarentena vigente.
+
+    Para solo si el generador no nombra ningún libro o vuelve a nombrar los mismos: entonces no es un dato."""
+    flagged = {}
+    with tempfile.TemporaryDirectory() as tmp:
+        fallos = Path(tmp) / 'fallos.json'
+        while True:
+            fallos.unlink(missing_ok=True)
+            os.environ[reading_quarantine.build.FALLOS_ENV] = str(fallos)
+            try:
+                command(sys.executable, 'scripts/build-reading-catalogue.py')
+                return quarantined
+            except subprocess.CalledProcessError:
+                named = read_json(fallos) if fallos.exists() else {}
+                antes = entradas(quarantined, named)
+                if not named:
+                    raise
+                repeated = set(named) <= set(flagged)
+                flagged.update(named)
+                quarantined = reading_quarantine.apply(ROOT, flagged=flagged)
+                if repeated and entradas(quarantined, named) == antes:
+                    raise
+                print(f'::warning::{len(named)} libros que no se pueden pintar, apartados: '
+                      + '; '.join(f'{i}: {why}' for i, why in list(named.items())[:10])[:600], flush=True)
+            finally:
+                os.environ.pop(reading_quarantine.build.FALLOS_ENV, None)
+
+
 def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     """Reconstruye todo lo derivado sobre el checkout actual, abre la PR y la publica por main protegido."""
     changed_ratings = changed
@@ -1529,7 +1558,8 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     command(sys.executable, 'scripts/reading-works.py')
     # A scheduled RSS item can become due without a new book or rating. Build
     # current pages first, then advance feeds inside this SAME daily writer.
-    command(sys.executable, 'scripts/build-reading-catalogue.py')
+    quarantined = construir_paginas(quarantined)
+    released = held_before - {h['libro']['id'] for h in quarantined}
     rss_config=read_json(ROOT / 'data/reading-pinterest-boards.json')
     command(sys.executable, 'scripts/build-reading-pinterest-rss.py', *(['--assign'] if rss_config.get('rss_enabled') else []))
     rss_changed=bool(subprocess.check_output(['git','status','--porcelain','--untracked-files=all','--','assets/pinterest/feeds','data/reading-pinterest-state.json'],cwd=ROOT,text=True).strip())
