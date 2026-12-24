@@ -60,6 +60,37 @@ class EtiquetaMul(unittest.TestCase):
         self.assertEqual(enrich.choose('Michel Foucault', {'Q44272': ent}), ('Q44272', 'escritor'))
 
 
+class Homonimos(unittest.TestCase):
+    """24/12: 40 fichas de autor contaban la vida (y enseñaban la foto) de otra persona con el mismo nombre."""
+
+    def test_senales(self):
+        def ficha(nombre='Eva Nueva', **extra):
+            return {'nombre': nombre, 'wikidata': 'Q7', **extra}
+        casos = [
+            (True, ficha(nacimiento='1936-03-07'), 'Eva Nueva es una escritora nacida en Madrid en 1969.'),
+            (True, ficha(nacimiento='1729'), 'Eva Nueva (Málaga, 1956) es una escritora.'),
+            (True, ficha(nacimiento='1852'), 'Eva Nueva (1928-2011) fue una novelista.'),
+            (True, ficha(wikidata_descripcion='actriz chilena'), 'Escribe. No debe confundirse con Eva Nueva Hernández, la actriz chilena.'),
+            (True, ficha('Kishimoto', nacimiento='1974'), 'No debe confundirse con Masashi Kishimoto, creador de Naruto, de 1974.'),
+            # La misma persona: fecha un poco distinta, año de un libro, o el aviso habla de otro que no es el enlazado.
+            (False, ficha(nacimiento='1968'), 'Lucía Eva Nueva (1965-2021) fue escritora.'),
+            (False, ficha(nacimiento='1982'), 'Eva Nueva publicó La volátil (2003). Nacida en Chacabuco, vive en Barcelona desde 2003.'),
+            (False, ficha('Ryū Murakami', biografia_breve='Escritor japonés'), 'No debe confundirse con Haruki Murakami, otro novelista japonés.'),
+            (False, ficha(), 'No debe confundirse con la cantante homónima.'),
+            (False, {'nombre': 'Eva Nueva', 'nacimiento': '1900'}, 'Nacida en Lugo en 1980.'),
+        ]
+        for esperado, autor, texto in casos:
+            with self.subTest(texto):
+                self.assertEqual(enrich.es_homonimo(autor, texto), esperado)
+
+    def test_una_palabra_no_casa_por_alias(self):
+        ent = human('Q1993', 'Masashi Kishimoto')
+        ent['aliases'] = {'es': [{'value': 'Kishimoto'}, {'value': 'Masashi K'}]}
+        self.assertEqual(enrich.choose('Kishimoto', {'Q1993': ent}), (None, 'sin candidato'))
+        self.assertEqual(enrich.choose('Masashi K', {'Q1993': ent}), ('Q1993', 'escritor'))
+        self.assertEqual(enrich.choose('Quino', {'Q1': human('Q1', 'Quino')}), ('Q1', 'escritor'))
+
+
 class Descripcion(unittest.TestCase):
     def test_spanish_short_description_only(self):
         casos = {'economista indio': 'economista indio', 'Escritora española': 'escritora española',
@@ -112,6 +143,33 @@ class Pasada(unittest.TestCase):
         self.assertEqual(nueva['wikidata_descripcion'], 'novelista chilena')
         self.assertEqual(stats['descripciones'], 1)
         self.assertEqual(self.leer('reading-authors-wikidata.json')['nueva']['descripcion'], enrich.DESCRIPCION)
+
+    def test_homonimo_se_suelta_y_no_vuelve(self):
+        autores = self.leer('reading-authors.json')
+        autores['autores'][1].update(
+            tipo='bibliografico', wikidata='Q7', nacimiento='1902', identificadores={'viaf': 'x'}, amazon_autor_id='B000000000',
+            foto={'fuente_url': 'https://commons.wikimedia.org/wiki/File:Otra.jpg'},
+            biografia_breve='Otra persona', biografia_fuente_url='https://es.wikipedia.org/wiki/Otra')
+        (self.root / 'data/reading-authors.json').write_text(json.dumps(autores), encoding='utf-8')
+        informe = self.leer('reading-authors-wikidata.json')
+        informe['nueva'] = {'qid': 'Q7', 'motivo': 'escritor'}
+        (self.root / 'data/reading-authors-wikidata.json').write_text(json.dumps(informe), encoding='utf-8')
+        textos = self.root / 'data/reading-author-texts'
+        textos.mkdir()
+        (textos / 'nueva.json').write_text(json.dumps({'intro': 'Eva Nueva, nacida en Lugo en 1980.', 'biografia': ''}), encoding='utf-8')
+        pedidos = []
+
+        def entities(ids):
+            pedidos.append(list(ids))
+            return {}
+
+        for _ in range(2):  # la segunda pasada tampoco lo recupera
+            with patch.object(enrich, 'search', return_value=['Q7', 'Q8']), patch.object(enrich, 'entities', side_effect=entities):
+                enrich.run(self.root, only={'nueva'}, photos=False, today=HOY, log=lambda m: None)
+        nueva = next(a for a in self.leer('reading-authors.json')['autores'] if a['slug'] == 'nueva')
+        self.assertEqual(nueva, {'slug': 'nueva', 'nombre': 'Eva Nueva', 'tipo': 'bibliografico', 'amazon_autor_id': 'B000000000'})
+        self.assertEqual(pedidos, [['Q8'], ['Q8']])
+        self.assertEqual(self.leer('reading-authors-wikidata.json')['nueva']['descartados'], ['Q7'])
 
     def test_busqueda_vacia_no_deshace_un_qid_verificado(self):
         """06/12: Michel Foucault (Q44272) pasó a «sin candidato» y su ficha seguía enlazando el QID: sameAs rojo."""

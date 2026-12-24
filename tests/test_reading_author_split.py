@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 sys.path.insert(0, str(ROOT / "tests"))
 from contrato_libros import incumplen  # noqa: E402
-from reading_intake_core import author_index, canonical_authors, split_authors, unify_spellings  # noqa: E402
+from reading_intake_core import AUTORES_UNIFICADOS, author_index, canonical_authors, split_authors, unify_spellings  # noqa: E402
 
 
 class AuthorVariantsTest(unittest.TestCase):
@@ -86,6 +86,33 @@ class AuthorVariantsTest(unittest.TestCase):
         # Con ficha escrita a mano manda esa grafía.
         self.assertEqual(unify_spellings([["Susaeta Ediciones"]] * 3 + [["Equipo Susaeta"]], pinned=["Equipo Susaeta"]),
                          {"Susaeta Ediciones": "Equipo Susaeta"})
+
+    def test_misma_persona_con_otro_nombre(self):
+        self.assertEqual(split_authors(["Fiódor M. Dostoievski"]), ["Fiódor Dostoievski"])
+        self.assertEqual(split_authors(["Fiodor Dostoyevski", "Lev Tolstoi"]), ["Fiódor Dostoievski", "León Tolstói"])
+        self.assertEqual(split_authors(["Sir Arthur Conan Doyle / Homer"]), ["Arthur Conan Doyle", "Homero"])
+        # Homónimos: la inicial es lo único que los distingue y no se toca.
+        for names in (["James Robinson"], ["James A. Robinson"], ["Ana Sánchez"], ["Ana C. Sánchez"], ["Kishimoto"]):
+            self.assertEqual(split_authors(names), names)
+        for name, variants in AUTORES_UNIFICADOS.items():
+            self.assertEqual(split_authors([name]), [name], "la grafía elegida no puede cambiar ni ser variante de otra")
+            for variant in variants:
+                self.assertEqual(split_authors([variant]), [name])
+
+    def test_mismo_identificador(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("normalize_authors_id", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        ficha = lambda n, q, tipo="bibliografico": {"nombre": n, "wikidata": q, "tipo": tipo}  # noqa: E731
+        authors = {"autores": [ficha("Ana María Gil", "Q1"), ficha("Ana Gil", "Q1"), ficha("Masashi Kishimoto", "Q2"),
+                               ficha("Kishimoto", "Q2"), ficha("Sola Pérez", "Q3"), ficha("Luis Sanz", "Q4"),
+                               ficha("L. Sanz", "Q4", "manual"), ficha("Sin Libros Gil", "Q1")]}
+        mapping, avisos = module.mismo_identificador(
+            authors, {"Ana María Gil": 1, "Ana Gil": 3, "Masashi Kishimoto": 7, "Kishimoto": 1, "Sola Pérez": 2,
+                      "Luis Sanz": 9, "L. Sanz": 1})
+        self.assertEqual(mapping, {"Ana María Gil": "Ana Gil", "Luis Sanz": "L. Sanz"})
+        self.assertEqual(avisos, ["wikidata Q2: Kishimoto / Masashi Kishimoto"])
 
     def test_published_catalogue_has_one_spelling_per_person(self):
         """Contrato de datos: salvo dos ediciones que quedarían con título y autores idénticos (las reúne la carga)."""
@@ -193,6 +220,12 @@ class AuthorSplitTest(unittest.TestCase):
         libros = catalogue_store.load(ROOT / "data/reading-catalogue.json")["libros"]
         # Y con la grafía de su ficha de autor (canonical_authors): si no, el libro no la enlaza.
         fijo = {b["id"]: canonical_authors(split_authors(b["autores"])) for b in libros}
+        # Salvo la edición que quedaría con el título y los autores de otra (el normalizador la deja como estaba; dos
+        # sellos publican «El doble» de Dostoievski, 24/12): reunirlas en una ficha lo decide la carga.
+        clave = lambda b, autores: (b["titulo"].strip().casefold(), tuple(sorted(n.strip().casefold() for n in autores)))  # noqa: E731
+        ocupadas = {clave(b, b["autores"]) for b in libros}
+        fijo.update({b["id"]: b["autores"] for b in libros
+                     if fijo[b["id"]] != b["autores"] and clave(b, fijo[b["id"]]) in ocupadas - {clave(b, b["autores"])}})
         incumplen("una persona por autor", {b["id"]: f'{b["autores"]} -> {fijo[b["id"]]}'
                                             for b in libros if fijo[b["id"]] != b["autores"]})
 

@@ -169,10 +169,75 @@ def values(entity: dict, prop: str) -> list:
             if c.get('rank') != 'deprecated' and c['mainsnak'].get('snaktype') == 'value']
 
 
-def names_of(entity: dict) -> set[str]:
+def names_of(entity: dict, *, alias: bool = True) -> set[str]:
     found = {v['value'] for v in entity.get('labels', {}).values()}
-    found |= {a['value'] for group in entity.get('aliases', {}).values() for a in group}
+    if alias:
+        found |= {a['value'] for group in entity.get('aliases', {}).values() for a in group}
     return {norm(n) for n in found}
+
+
+# Lo que la ficha tiene por su Q-id: si el Q-id era de otra persona, se va todo con él.
+DE_WIKIDATA = ('wikidata', 'wikidata_descripcion', 'identificadores', 'nacimiento', 'fallecimiento', 'pais', 'pais_wikidata',
+               'lugar_nacimiento')
+_ANIO = r'(1\d{3}|20[0-2]\d)'
+_NACIDO = re.compile(rf'\bnaci(?:ó|d[oa])\b[^.;()0-9]{{0,60}}(?:\d{{1,2}} de \w+ de )?{_ANIO}\b')
+_NACIDO_ENTRE_PARENTESIS = re.compile(rf'\((?:[^()0-9]{{2,40}}, {_ANIO}|{_ANIO}\s*[-–]\s*\d{{4}})\)')
+_NO_CONFUNDIR = re.compile(r'(?:no debe|sin) confundir(?:se|lo|la)? con ([^.;]{3,240})', re.I)
+MARGEN_NACIMIENTO = 10  # años: por debajo suele ser la misma persona con la fecha mal en una de las dos fuentes
+
+
+def _raices(text: str) -> set[str]:
+    return {w[:6] for w in re.findall(r'[a-z]{6,}', norm(text or ''))}
+
+
+def es_homonimo(author: dict, text: str) -> bool:
+    """La ficha propia (escrita leyendo sus libros) habla de otra persona que el elemento de Wikidata enlazado.
+
+    24/12: el nombre y el oficio de escribir no bastaban. 40 de 1.456 fichas contaban la vida de otro: Marcos Vázquez
+    (Fitness Revolucionario) era un informático uruguayo; Carlos Simón, médico y teólogo, un árbitro brasileño; Julia
+    Cameron, una fotógrafa de 1815; varias, con su foto. Dos señales: el año de nacimiento no cuadra ni de lejos, o el
+    texto avisa «no debe confundirse con…» y describe justo a la persona enlazada."""
+    if not author.get('wikidata') or not text:
+        return False
+    enlazado = (author.get('nacimiento') or '')[:4]
+    found = _NACIDO.search(text) or _NACIDO_ENTRE_PARENTESIS.search(text[:200])
+    if found and enlazado.isdigit() and abs(int(next(g for g in found.groups() if g)) - int(enlazado)) > MARGEN_NACIMIENTO:
+        return True
+    aviso = _NO_CONFUNDIR.search(text)
+    if not aviso:
+        return False
+    otro = norm(aviso[1])
+    propios = set(norm(author['nombre']).split())
+    mismo_nombre = propios <= set(re.findall(r'\w+', otro)) or 'mismo nombre' in otro or 'homonim' in otro
+    rasgos = _raices(f"{author.get('wikidata_descripcion') or ''} {author.get('biografia_breve') or ''}") - _raices(author['nombre'])
+    return mismo_nombre and bool((enlazado and enlazado in otro) or rasgos & _raices(aviso[1]))
+
+
+def soltar_identidad(author: dict, report: dict, today: dt.date) -> None:
+    """Quita de la ficha lo que vino de un Q-id ajeno y lo deja descartado: ninguna pasada posterior lo vuelve a elegir."""
+    entry = report.get(author['slug']) or {}
+    descartados = sorted({*entry.get('descartados', ()), author['wikidata']})
+    for key in DE_WIKIDATA:
+        author.pop(key, None)
+    if urllib.parse.urlparse((author.get('foto') or {}).get('fuente_url') or '').hostname == 'commons.wikimedia.org':
+        author.pop('foto')
+    if (urllib.parse.urlparse(author.get('biografia_fuente_url') or '').hostname or '').endswith('wikipedia.org'):
+        for key in ('biografia_breve', 'biografia_fecha_revision', 'biografia_fuente_nombre', 'biografia_fuente_url'):
+            author.pop(key, None)
+    report[author['slug']] = {'qid': None, 'motivo': 'homónimo', 'fecha': today.isoformat(), 'descartados': descartados}
+
+
+def soltar_homonimos(payload: dict, report: dict, root: Path, today: dt.date) -> int:
+    sueltos = 0
+    for author in payload['autores']:
+        path = root / 'data/reading-author-texts' / f"{author['slug']}.json"
+        if author.get('tipo') != 'bibliografico' or not author.get('wikidata') or not path.is_file():
+            continue
+        own = json.loads(path.read_text(encoding='utf-8'))
+        if es_homonimo(author, f"{own.get('intro') or ''} {own.get('biografia') or ''}"):
+            soltar_identidad(author, report, today)
+            sueltos += 1
+    return sueltos
 
 
 def is_human(entity: dict) -> bool:
@@ -190,7 +255,9 @@ VERIFICADO = frozenset({'escritor', 'escritor más conocido'})
 def choose(name: str, found: dict) -> tuple[str | None, str]:
     """Q-id del autor o None con el motivo (sin candidatos / ambiguo)."""
     wanted = norm(name)
-    people = [e for e in found.values() if is_human(e) and wanted in names_of(e)]
+    # Una sola palabra casa con el apellido o el apodo de cualquiera («Kishimoto» era el autor de Naruto y «Carlos», un
+    # actor): ahí solo vale el nombre principal del elemento, no sus alias.
+    people = [e for e in found.values() if is_human(e) and wanted in names_of(e, alias=len(wanted.split()) > 1)]
     if not people:
         return None, 'sin candidato'
     writers = [e for e in people if writes(e)]
@@ -490,6 +557,7 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     if photos is None:
         photos = cover_store.store_dir() is not None
     stats_sueltas = soltar_fotos_sin_fichero(payload, report, root)
+    homonimos = soltar_homonimos(payload, report, root, today)
     nuevas = altas(payload, root, today) if new_authors and not only else {'altas': 0, 'actualizados': 0}
     pending = [a for a in payload['autores'] if a['nombre'] not in COLLECTIVE
                and (a['slug'] in only if only else unfinished(a, report.get(a['slug']), photos, today))]
@@ -498,7 +566,7 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     if limit:
         pending = pending[:limit]
     titles = titles_by_author(root) if photos else {}
-    stats = {**nuevas, 'fotos_sin_fichero': stats_sueltas, 'pendientes': len(pending), 'mirados': 0, 'casados': 0, 'fotos': 0, 'amazon': 0, 'vida': 0, 'descripciones': 0, 'sin casar': 0}
+    stats = {**nuevas, 'fotos_sin_fichero': stats_sueltas, 'homonimos': homonimos, 'pendientes': len(pending), 'mirados': 0, 'casados': 0, 'fotos': 0, 'amazon': 0, 'vida': 0, 'descripciones': 0, 'sin casar': 0}
     # Biografías por identidad Wikidata, antes del bucle: con cientos de altas el bucle agota el plazo de la noche y
     # las dejaría sin turno (también las de autores casados en pasadas anteriores, que el bucle ya no mira).
     bios = WikipediaSummaries(budget=10 ** 6)
@@ -531,7 +599,8 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             # informe con la ficha aún enlazándolo, y check-wikidata-sameas tumbó la PR de la carga).
             previo = report.get(author['slug']) or {}
             conocido = previo.get('qid') if previo.get('motivo') in VERIFICADO else None
-            ids = search(author['nombre'])
+            descartados = previo.get('descartados') or []
+            ids = [i for i in search(author['nombre']) if i not in descartados]
             if conocido and conocido not in ids:
                 ids.append(conocido)
             found = entities(ids)
@@ -539,7 +608,8 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
                 log(f"Autores: {author['slug']} sin respuesta de Wikidata para {conocido}; se conserva lo verificado")
                 continue
             qid, why = choose(author['nombre'], found)
-            report[author['slug']] = {'qid': qid, 'motivo': why, 'fecha': today.isoformat()}
+            report[author['slug']] = {'qid': qid, 'motivo': why, 'fecha': today.isoformat(),
+                                      **({'descartados': descartados} if descartados else {})}
             if not qid:
                 stats['sin casar'] += 1
                 continue
@@ -574,6 +644,8 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             # quita para reintentarlo (CodeRabbit, #1863).
             if conocido:
                 report[author['slug']] = previo
+            elif previo.get('descartados'):
+                report[author['slug']] = {'descartados': previo['descartados']}  # sin fecha: se reintenta sin olvidar al ajeno
             else:
                 report.pop(author['slug'], None)
             log(f'  {author["slug"]}: error {type(exc).__name__}: {exc}')
@@ -586,7 +658,7 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     # Los intentos de biografía sin artículo no piden nada a Wikipedia pero sí fechan el informe: también se guardan.
     intentos = (intentos_antes != [(k, r.get('biografia')) for k, r in report.items()]
                 or lugares_antes != [(k, r.get('lugar')) for k, r in report.items()])
-    if stats['mirados'] or stats['altas'] or stats['actualizados'] or bios.requests or intentos or stats['lugares']:
+    if homonimos or stats['mirados'] or stats['altas'] or stats['actualizados'] or bios.requests or intentos or stats['lugares']:
         save(payload, report, root)
     return stats
 
