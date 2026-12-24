@@ -54,16 +54,26 @@ class VerdictsOnlyTriggerTests(unittest.TestCase):
   for main,n in (({},2),({'a':{'h':'1'}},1),({'a':{'h':'1'},'b':{'h':'2'}},0),({'a':{'h':'vieja'},'b':{'h':'2'}},1)):
    with self.subTest(main=main),patch.object(texts,'read_json',lambda *a:self.STATE),patch.object(texts,'git',lambda *a,**k:json.dumps(main)):
     self.assertEqual(texts.unpublished_verdicts(),n)
- def run_loop(self,unpublished,code=0):
+ def run_loop(self,unpublished,code=0,persisted=('',0),saved=None):
   args=types.SimpleNamespace(hours=1,max_books=9,batch=5,publish_at=list(range(24)),publish_every=0,refresh_data=False)
   clock=iter([0.0]+[float(i) for i in range(60)]+[9e9]*99)
   started=Mock(return_value=types.SimpleNamespace(poll=lambda:code,returncode=code,wait=lambda:code))
-  with patch.object(texts,'read_json',lambda *a:{}),patch.object(texts.catalogue,'index_categories',lambda d:None),    patch.object(texts,'pending',lambda *a,**k:[]),patch.object(texts,'unpublished_verdicts',lambda:unpublished),    patch.object(texts,'start_publish',started),patch.object(texts.time,'time',lambda:next(clock)),patch.object(texts.time,'sleep',lambda s:None):
+  saved=[] if saved is None else saved
+  with patch.object(texts,'leer_publicacion',lambda p:persisted),patch.object(texts,'guardar_publicacion',lambda p,*v:saved.append(v)),\
+    patch.object(texts,'read_json',lambda *a:{}),patch.object(texts.catalogue,'index_categories',lambda d:None),    patch.object(texts,'pending',lambda *a,**k:[]),patch.object(texts,'unpublished_verdicts',lambda:unpublished),    patch.object(texts,'start_publish',started),patch.object(texts.time,'time',lambda:next(clock)),patch.object(texts.time,'sleep',lambda s:None):
    texts.loop(args)
   return started
  def test_loop_publishes_verdicts_without_new_texts(self):
   self.assertEqual(self.run_loop(3).call_count,1)
   self.assertEqual(self.run_loop(0).call_count,0)
+ def test_texts_left_by_a_dead_loop_are_published_when_the_next_one_starts(self):
+  # 24/12: el bucle colgado (22/12) y el arranque tardío (23/12) perdían las 21 h y lo guardado en memoria.
+  saved=[]
+  self.assertEqual(self.run_loop(0,persisted=('2026-12-21 21',37),saved=saved).call_count,1)
+  self.assertTrue(saved and saved[-1][1]==0,saved)  # salió bien: no queda deuda
+  saved=[]
+  self.assertEqual(self.run_loop(0,code=1,persisted=('2026-12-21 21',37),saved=saved).call_count,1)
+  self.assertTrue(saved and saved[-1][1]==37,saved)  # falló: la deuda sigue para el siguiente arranque
 
 class PublisherPreflightTests(unittest.TestCase):
  def test_conflicted_generated_branch_does_not_start_obsolete_ci(self):
