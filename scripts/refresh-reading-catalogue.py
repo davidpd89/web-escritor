@@ -490,6 +490,7 @@ def _instante(texto):
 # El barrido tiene su job (Precios Amazon, reading-prices-sync.yml, cada noche): si su último barrido tiene más de
 # esto, el job no corrió o no guardó nada y la carga hace el barrido de respaldo.
 BARRIDO_RESPALDO_HORAS = 24
+BARRIDO_AVISO_HORAS = 48   # aplazado tanto tiempo ya no es un turno perdido: se avisa
 
 
 def barrido_vencido(ultimo, ahora):
@@ -1818,13 +1819,17 @@ AUTORES_FUENTE = 'autores_pendientes'
 
 def puede_publicar_aparte(job, config, *, publish, vuelve):
     """Guarda común de los jobs que publican aparte de la carga (precios, autores): checkout limpio y autopublicación
-    al publicar, y nunca otra PR de datos encima de una carga en vuelo (PR abierta o punto de guardado)."""
+    al publicar, y nunca otra PR de datos encima de una abierta.
+
+    Un punto de guardado sin PR no cuenta: la carga siguiente lo traslada sobre el main que haya (`carry`, sin
+    rebobinarlo). Contaba, y del 20 al 24/12/2026 el barrido de precios y portadas se saltó cinco noches en verde
+    porque cada carga caída dejaba uno: las preventas seguían ocultas a la espera de su cubierta."""
     if publish and subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=all'], cwd=ROOT, text=True).strip():
         raise ValueError('La publicación automática exige un checkout limpio')
     if publish and not config.get('autopublish'):
         raise ValueError('Autopublicación desactivada en la configuración')
     opened = gh_listas.lista(publisher.publication.gh, 'pr', 'list', '--state', 'open', '--base', 'main', '--json', 'headRefName')
-    en_vuelo = pending_batches(opened) + checkpoints()
+    en_vuelo = pending_batches(opened)
     if en_vuelo:
         print(f'::notice::{job}: la carga tiene datos en vuelo ({", ".join(en_vuelo)}); no se abre otra PR de '
               f'datos encima. {vuelve}', flush=True)
@@ -1839,14 +1844,18 @@ def precios_job(*, publish=False):
     Publica por el mismo camino que la carga: punto de guardado (automation/reading-datos-*), `assemble` y PR de datos
     automation/reading-catalogue-* con la identidad del bot y la publicación protegida. Si la PR no llega a fusionarse,
     la carga siguiente la reanuda o la traslada como cualquier lote suyo. Comparte el grupo de concurrencia con la
-    carga, así que nunca escriben a la vez; si la carga dejó datos en vuelo (PR abierta o punto de guardado), no se abre
-    otra PR de datos encima: el barrido espera a mañana y, si pasa un día, la carga lo hace de respaldo."""
+    carga, así que nunca escriben a la vez; si hay una PR de datos abierta, no se abre
+    otra encima: el barrido espera a mañana y, si pasa un día, la carga lo hace de respaldo."""
     config = read_json(ROOT / 'data/reading-intake-config.json')
     if not config.get('amazon_price_refresh', {}).get('enabled'):
         print('Precios Amazon: barrido desactivado en la configuración (amazon_price_refresh.enabled)', flush=True)
         return None
     if not puede_publicar_aparte('Precios Amazon', config, publish=publish,
                                  vuelve='El barrido vuelve mañana (o lo hace la carga de respaldo si pasa un día).'):
+        ultimo = ultimo_barrido()
+        if publish and (not ultimo or _instante(ahora_utc()) - _instante(ultimo) > timedelta(hours=BARRIDO_AVISO_HORAS)):
+            degrade('precios y portadas', RuntimeError('barrido aplazado con una PR de datos abierta'),
+                    f'el último barrido es de {ultimo or "ningún día"}; hay que fusionar o cerrar esa PR')
         return None
     if not publish:
         print(f'Precios Amazon (ensayo): se barrería con reserva de {RESERVA_PUBLICAR // 60} min para publicar; '
