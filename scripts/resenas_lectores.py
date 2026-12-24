@@ -62,6 +62,9 @@ AUDITORIA = ROOT / 'data' / 'reading-amazon-audit.json'
 DESTINO = 'data/reading-resenas'
 EDGE = os.environ.get('RESENAS_EDGE_EXE', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe')
 PUERTOS_PROHIBIDOS = {9240, 9261}   # libros y fichas: el escaneo y la transformación nunca los tocan
+RRSS_TOOLS = Path(os.environ.get('RRSS_TOOLS', r'C:\GIT\RRSS_DavidPorto\tools'))
+FALLO_GPT = 'gpt-consulta salió con'
+CAIDAS_MAX = 2                      # veces que se reabre el Edge del escaneo en una pasada
 MAX_INTENTOS = 3                    # fallos de escaneo o de transformación antes de aparcar el libro
 BOT = {'GIT_AUTHOR_NAME': 'github-actions[bot]', 'GIT_COMMITTER_NAME': 'github-actions[bot]',
        'GIT_AUTHOR_EMAIL': '41898282+github-actions[bot]@users.noreply.github.com',
@@ -132,10 +135,11 @@ def prioridad(catalogo, auditoria):
              'valoraciones': e['valoracion']['numero_valoraciones']} for e in elegidos]
 
 
-def marcar(estado, libro_id, fase, valor, **extra):
+def marcar(estado, libro_id, fase, valor, cuenta=True, **extra):
+    """Con cuenta=False el fallo no es del libro (navegador caído) y no gasta uno de sus intentos."""
     fila = estado.setdefault(libro_id, {})
     previo = fila.get(fase) or {}
-    intentos = previo.get('intentos', 0) + (1 if valor == 'error' else 0)
+    intentos = previo.get('intentos', 0) + (1 if valor == 'error' and cuenta else 0)
     fila[fase] = {'estado': valor, 'fecha': dt.datetime.now().isoformat(timespec='seconds'), 'intentos': intentos, **extra}
 
 
@@ -181,6 +185,24 @@ def aligerar(contexto, pagina):
     cdp.send('Network.setBlockedURLs', {'urls': SOBRA})
 
 
+def abrir_edge(puerto, ruta, *opciones):
+    """Abre el Edge de ese perfil si su puerto está cerrado. Devuelve True si lo abrió este proceso (y lo cierra él)."""
+    if puerto_abierto(puerto):
+        return False
+    matar_perfil(ruta)   # uno del mismo perfil vivo sin puerto se queda los arranques nuevos
+    subprocess.Popen([EDGE, f'--remote-debugging-port={puerto}', f'--user-data-dir={ruta}', '--no-first-run',
+                      '--no-default-browser-check', '--disable-extensions', '--disable-sync',
+                      '--disable-background-mode', '--renderer-process-limit=2', '--mute-audio', *opciones],
+                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                     creationflags=getattr(subprocess, 'DETACHED_PROCESS', 0))
+    for _ in range(40):
+        if puerto_abierto(puerto):
+            return True
+        time.sleep(1)
+    matar_perfil(ruta)
+    raise RuntimeError(f'el Edge {puerto} no abre su puerto')
+
+
 @contextmanager
 def edge_propio(cfg):
     """Edge del escaneo: lo abre si está cerrado y, si lo abrió este proceso, lo cierra entero al salir (también si
@@ -189,29 +211,19 @@ def edge_propio(cfg):
     if puerto in PUERTOS_PROHIBIDOS:
         raise SystemExit(f'el Edge {puerto} no es del escaneo de reseñas')
     ruta = perfil(cfg)
-    abierto_aqui = not puerto_abierto(puerto)
-    if abierto_aqui:
-        subprocess.Popen([EDGE, f'--remote-debugging-port={puerto}', f'--user-data-dir={ruta}', '--no-first-run',
-                          '--no-default-browser-check', '--disable-extensions', '--disable-sync',
-                          '--disable-background-mode', '--renderer-process-limit=2', '--disable-gpu', '--mute-audio',
-                          'about:blank'],
-                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
-                         creationflags=getattr(subprocess, 'DETACHED_PROCESS', 0))
-        for _ in range(40):
-            if puerto_abierto(puerto):
-                break
-            time.sleep(1)
-        else:
-            matar_perfil(ruta)
-            raise RuntimeError(f'el Edge {puerto} no abre su puerto')
+    abierto_aqui = abrir_edge(puerto, ruta, '--disable-gpu', 'about:blank')
     from playwright.sync_api import sync_playwright
     pw = sync_playwright().start()
     try:
         navegador = pw.chromium.connect_over_cdp(f'http://127.0.0.1:{puerto}', timeout=30000)
         contexto = navegador.contexts[0]
-        pagina = contexto.pages[0] if contexto.pages else contexto.new_page()
-        for extra in contexto.pages[1:]:   # una sola pestaña
-            extra.close()
+        pagina = contexto.new_page()       # nueva: la que hubiera puede estar caída por falta de memoria
+        for extra in contexto.pages:       # una sola pestaña
+            if extra is not pagina:
+                try:
+                    extra.close()
+                except Exception as exc:  # noqa: BLE001 - una pestaña caída puede no responder al cierre
+                    print(f'  pestaña vieja sin cerrar: {type(exc).__name__}', flush=True)
         aligerar(contexto, pagina)
         yield pagina
     finally:
@@ -370,6 +382,14 @@ def segundos_retry_after(valor, defecto=60):
         return max(0, int((cuando - dt.datetime.now(cuando.tzinfo)).total_seconds()))
     except (TypeError, ValueError):
         return defecto
+
+
+class PaginaCaida(RuntimeError):
+    """La pestaña o el Edge han muerto (falta de memoria): con ellos ya no se lee nada, ni de este libro ni de otro."""
+
+
+def caida(exc):
+    return any(m in str(exc) for m in ('Page crashed', 'Target crashed', 'has been closed', 'Target closed'))
 
 
 def visitar(pagina, url, cfg):
@@ -567,6 +587,8 @@ def escanear_libro(pagina, item, cfg, estado):
         except NoPermitido as exc:
             print(f'  {nombre}: robots.txt no permite {exc}', flush=True)
         except Exception as exc:  # noqa: BLE001 - una fuente que falla no para las demás
+            if caida(exc):
+                raise PaginaCaida(str(exc)[:160]) from exc
             print(f'  {nombre} falló: {type(exc).__name__}: {str(exc)[:160]}', flush=True)
     return opiniones, False
 
@@ -587,18 +609,42 @@ def escanear(cfg, cola, n, base, estado):
     avisos = estado.setdefault('_avisos', {})
     avisos.pop('amazon_pide_sesion', None)   # ya no se visita /product-reviews/ ni se pide sesión
     try:
+        for vuelta in range(CAIDAS_MAX + 1):
+            try:
+                hechos += _escanear_tanda(cfg, todos, base, estado, avisos)
+                break
+            except PaginaCaida as exc:
+                print(f'  pestaña caída ({exc}); se abre otro Edge', flush=True)
+                if vuelta == CAIDAS_MAX:
+                    raise
+    finally:
+        (avisos.get('portales_bloqueados') or {}).pop('_pasada', None)
+    return hechos
+
+
+def _escanear_tanda(cfg, todos, base, estado, avisos):
+    """Lee los libros de `todos` y los va sacando de la lista; si la pestaña cae, el libro a medias se queda en ella."""
+    hechos = []
+    if todos:
         with edge_propio(cfg) as pagina:
-            for i, item in enumerate(todos):
-                if i:
+            primero = True
+            while todos:
+                item = todos[0]
+                if not primero:
                     pausa(cfg['escaneo']['pausa_libro_s'])
+                primero = False
                 print('escaneo', item['id'], piloto.titulo_corto(item['libro'].get('titulo')), flush=True)
                 inicio = time.monotonic()
                 try:
                     opiniones, captcha = escanear_libro(pagina, item, cfg, estado)
+                except PaginaCaida:
+                    raise
                 except Exception as exc:  # noqa: BLE001 - un libro que falla no para la cola
+                    todos.pop(0)
                     marcar(estado, item['id'], 'escaneo', 'error', motivo=f'{type(exc).__name__}: {str(exc)[:200]}')
                     print('  fallo:', type(exc).__name__, str(exc)[:200], flush=True)
                     continue
+                todos.pop(0)
                 if captcha:
                     marcar(estado, item['id'], 'escaneo', 'error', motivo='captcha de Amazon')
                     avisos['captcha'] = hoy()
@@ -613,8 +659,6 @@ def escanear(cfg, cola, n, base, estado):
                 print(f'  total {len(opiniones)} opiniones {cuenta} ({time.monotonic() - inicio:.0f} s)', flush=True)
                 hechos.append(item['id'])
                 escribir(base / 'estado.json', estado)
-    finally:
-        (avisos.get('portales_bloqueados') or {}).pop('_pasada', None)
     return hechos
 
 
@@ -719,12 +763,62 @@ def puerto_gpt(cfg):
     return puerto
 
 
+class SinChatGPT(RuntimeError):
+    """El navegador o la página de ChatGPT no responden: no es culpa del libro."""
+
+
+def copiar_sesion(puerto, forzar=False):
+    """Sesión de ChatGPT copiada de otro Edge vivo de este equipo (la misma vía que los textos de las fichas)."""
+    if str(RRSS_TOOLS) not in sys.path:
+        sys.path.append(str(RRSS_TOOLS))
+    try:
+        import chatgpt_edge
+        return chatgpt_edge.ensure_session(puerto, force=forzar)
+    except Exception as exc:  # noqa: BLE001 - sin RRSS se sigue con la sesión que tenga el perfil
+        print(f'  sin copia de sesión: {type(exc).__name__}', flush=True)
+        return False
+
+
+@contextmanager
+def edge_gpt(cfg):
+    """Edge de ChatGPT de las reseñas: si está cerrado se abre y se cierra al acabar. Si ya estaba abierto lo usa otro
+    y no se cierra. 24/12: nadie lo abría desde que las reseñas van en el carril único y todas fallaban."""
+    puerto = puerto_gpt(cfg)
+    ruta = str(Path.home() / f'.edge-gpt-{puerto}')
+    abierto_aqui = abrir_edge(puerto, ruta, 'about:blank')
+    try:
+        copiar_sesion(puerto)
+        yield puerto
+    finally:
+        if abierto_aqui:
+            cerrar_edge(puerto, ruta)
+
+
+def cerrar_edge(puerto, ruta):
+    """Cierre normal por CDP, que guarda la sesión en el perfil; a la fuerza solo si no obedece."""
+    try:
+        from playwright.sync_api import sync_playwright
+        with sync_playwright() as pw:
+            pw.chromium.connect_over_cdp(f'http://127.0.0.1:{puerto}', timeout=15000).new_browser_cdp_session().send(
+                'Browser.close')
+    except Exception:  # noqa: BLE001 - el navegador corta la conexión al cerrarse
+        pass
+    for _ in range(10):
+        if not puerto_abierto(puerto):
+            break
+        time.sleep(1)
+    matar_perfil(ruta)
+
+
 def preguntar(texto, cfg, url=None):
     env = dict(os.environ, GPT_PUERTO=str(puerto_gpt(cfg)), GPT_MODO=cfg['gpt']['modo'])
     cmd = ['node', str(ROOT / 'scripts' / 'gpt-consulta.mjs')] + ([url] if url else [])
-    p = subprocess.run(cmd, input=texto, capture_output=True, text=True, encoding='utf-8', env=env, timeout=1800)
+    try:
+        p = subprocess.run(cmd, input=texto, capture_output=True, text=True, encoding='utf-8', env=env, timeout=1800)
+    except subprocess.TimeoutExpired as exc:
+        raise SinChatGPT('gpt-consulta sin respuesta en 30 min') from exc
     if p.returncode:
-        raise RuntimeError(f'gpt-consulta salió con {p.returncode}: {p.stderr[-300:]}')
+        raise SinChatGPT(f'{FALLO_GPT} {p.returncode}: {p.stderr[-300:]}')
     m = re.search(r'https://chatgpt\.com/c/[\w-]+', p.stderr + p.stdout)
     return p.stdout, (m.group(0) if m else url)
 
@@ -767,25 +861,48 @@ def transformar_uno(item, base, cfg, enviar=preguntar):
     return g
 
 
-def transformar(cfg, cola, n, base, estado):
+def reponer(estado):
+    """Devuelve los intentos a los libros aparcados porque ChatGPT no respondía, no por su texto."""
+    for fila in estado.values():
+        fase = fila.get('transformacion') or {}
+        if fase.get('estado') == 'error' and str(fase.get('motivo', '')).startswith(FALLO_GPT):
+            fase['intentos'] = 0
+
+
+def transformar(cfg, cola, n, base, estado, abrir=edge_gpt):
     hechos = []
+    reponer(estado)
     listos = [c for c in cola if ((estado.get(c['id']) or {}).get('escaneo') or {}).get('estado') == 'ok'
               and pendiente(estado, c['id'], 'transformacion')][:n]
-    for item in listos:
-        print('transformación', item['id'], piloto.titulo_corto(item['libro'].get('titulo')), flush=True)
-        try:
-            g = transformar_uno(item, base, cfg)
-        except (RuntimeError, ValueError, subprocess.TimeoutExpired) as exc:
-            marcar(estado, item['id'], 'transformacion', 'error', motivo=str(exc)[:200])
-            print('  fallo:', str(exc)[:200], flush=True)
-        else:
-            ok = g['contrato']['ok']
-            marcar(estado, item['id'], 'transformacion', 'ok' if ok else 'error', chat=g['chat'],
-                   **({} if ok else {'motivo': '; '.join(g['contrato']['fallos'])[:300]}))
-            print(f"  {'ok' if ok else 'NO CUMPLE'}: {len(piloto.palabras(' '.join(g['parrafos'])))} palabras, "
-                  f"solape {g['solape']}", flush=True)
-            hechos.append(item['id'])
-        escribir(base / 'estado.json', estado)
+    if not listos:
+        return hechos
+    with abrir(cfg) as puerto:
+        caidas = 0
+        for item in listos:
+            print('transformación', item['id'], piloto.titulo_corto(item['libro'].get('titulo')), flush=True)
+            try:
+                g = transformar_uno(item, base, cfg)
+            except SinChatGPT as exc:
+                caidas += 1
+                marcar(estado, item['id'], 'transformacion', 'error', cuenta=False, motivo=str(exc)[:200])
+                print('  ChatGPT no responde:', str(exc)[:200], flush=True)
+                escribir(base / 'estado.json', estado)
+                if caidas > 1:
+                    raise   # dos seguidas: no es un tropiezo; la pasada sale en rojo y la siguiente repite estos libros
+                copiar_sesion(puerto, forzar=True)
+                continue
+            except (RuntimeError, ValueError) as exc:
+                marcar(estado, item['id'], 'transformacion', 'error', motivo=str(exc)[:200])
+                print('  fallo:', str(exc)[:200], flush=True)
+            else:
+                ok = g['contrato']['ok']
+                marcar(estado, item['id'], 'transformacion', 'ok' if ok else 'error', chat=g['chat'],
+                       **({} if ok else {'motivo': '; '.join(g['contrato']['fallos'])[:300]}))
+                print(f"  {'ok' if ok else 'NO CUMPLE'}: {len(piloto.palabras(' '.join(g['parrafos'] or [])))} palabras, "
+                      f"solape {g['solape']}", flush=True)
+                hechos.append(item['id'])
+            caidas = 0
+            escribir(base / 'estado.json', estado)
     return hechos
 
 

@@ -83,7 +83,7 @@ try {
     }
   }
 
-  // 2b. Mejor valorados: de mayor a menor nota de Amazon; a igual nota, más votos antes; menos de 5 votos, detrás; otras
+  // 2b. Mejor valorados: nota de Amazon ponderada por sus votos (un 5,0 con pocos va detrás de un 4,6 con 900); otras
   // fuentes y notas caducadas no cuentan.
   {
     const nota = (libro_id, puntuacion, numero_valoraciones, extra = {}) => ({ ...dated, libro_id, fuente: 'amazon', puntuacion, numero_valoraciones, url: 'https://www.amazon.es/dp/B000000001?tag=davidporto-21#customerReviews', ...extra });
@@ -93,7 +93,7 @@ try {
       nota(f, 5, 90, { fuente: 'hardcover', url: 'https://hardcover.app/books/qa-uno' }),
     ] });
     await page.selectOption('[data-filter="orden"]', 'valoracion_desc');
-    assert.deepEqual((await cards(page)).slice(0, 4).map(x => x.id), [d, c, a, b], 'mejor valorados');
+    assert.deepEqual((await cards(page)).slice(0, 4).map(x => x.id), [d, a, c, b], 'mejor valorados');
     await context.close();
   }
 

@@ -147,7 +147,7 @@ try {
     for (const checked of await page.locator('.catalogue-format__off.is-current').evaluateAll((els, s) => els.map(e => e.dataset.offerChecked || s), sweep)) assert.ok((Date.parse(madrid) - Date.parse(checked)) / 864e5 <= 3, `expired badge ${checked}`);
     await page.locator('[data-filter="estado"]').evaluate(el => { el.value = 'todos'; for (const t of ['input', 'change']) el.dispatchEvent(new Event(t, { bubbles: true })); });
     await openFilters(page);
-    await page.locator('[data-panel-section="precio"]').evaluate(d => { d.open = true; });
+    await page.locator('[data-facet-group="formato"]').evaluate(d => { d.open = true; });
     const discountBox = page.locator('[data-filter="descuento"]');
     if (!anyCurrent) {
       // Sin descuentos vigentes la casilla sale desactivada: es lo correcto, no hay nada que filtrar (18/12/2026).
@@ -234,6 +234,14 @@ try {
       await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
       assert(await page.locator('.catalogue-show-only--grandes').isHidden(), 'Con un grupo elegido la fila de grupos deja sitio al camino');
       assert.equal(await page.locator('input[data-facet="tipo"]:checked').count(), 0, 'Elegir un grupo no marca sus tipos');
+      // Dos toques seguidos en la × quitan la categoría y nada más: el segundo caía en la fila de grupos y volvía a
+      // marcar una (David, 24/12). Y lo que el panel abrió solo se cierra con ella.
+      const equis = await page.locator('.catalogue-cascade__chip').first().boundingBox();
+      for (const espera of [150, 900]) { await page.mouse.click(equis.x + equis.width - 14, equis.y + equis.height / 2); await page.waitForTimeout(espera); }
+      assert.equal(await page.locator('.catalogue-cascade__chip').count(), 0, 'Dos toques seguidos en la × no eligen otra categoría');
+      assert.deepEqual(await page.locator('[data-facet-group="gen"], [data-facet-group="sub"]').evaluateAll(ds => ds.map(d => d.open)), [false, false], 'Sin categoría, Género y Subgénero no se quedan desplegados');
+      await grande.click();
+      await page.waitForFunction(() => document.querySelectorAll('.catalogue-cascade__chip').length === 1);
       const kidCounts = async () => page.locator('.catalogue-cascade__kid:not([data-route-sibling]) small').evaluateAll(xs => xs.map(x => Number(x.textContent.replace(/\D/g, ''))));
       const kidNames = async () => page.locator('.catalogue-cascade__kid:not([data-route-sibling])').evaluateAll(xs => xs.map(x => x.firstChild.textContent.trim()));
       const first = await kidCounts();

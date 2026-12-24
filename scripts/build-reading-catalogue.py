@@ -3626,7 +3626,7 @@ def filter_panel(search, facets, controls, quick=''):
     # (reading-catalogue.js lo habilita con el resto en enableControls) o aparenta buscar y solo recarga la página.
     search = search.replace('<input ', f'<input form="{form_id}" disabled ')
     rail = ''.join(f'<button type="button" data-catalogue-unfold="{key}" aria-label="Abrir {label}" title="{label}">{icon}</button>'
-                   for key, label, icon in [('tipo', 'Tipo de libro', '☷'), ('gen', 'Género', '▤'), ('sub', 'Subgénero', '▥'), ('grupo', 'Tipo de libro', '☷'), ('genero', 'Género', '▤'), ('formato', 'Formato', '▣'), ('precio', 'Precio', '€'), ('paginas', 'Páginas', '≡')]
+                   for key, label, icon in [('tipo', 'Tipo de libro', '☷'), ('gen', 'Género', '▤'), ('sub', 'Subgénero', '▥'), ('grupo', 'Tipo de libro', '☷'), ('genero', 'Género', '▤'), ('formato', 'Formato y precio', '€'), ('paginas', 'Páginas', '≡')]
                    if (f'data-facet-group="{key}"' in facets and f'data-facet-group="{key}" data-facet-offstage' not in facets) or f'data-panel-section="{key}"' in facets + controls)
     return ('<div class="catalogue-search-area">' + search + quick + '</div>'
             '<aside class="catalogue-sidebar">'
@@ -3644,6 +3644,15 @@ def filter_panel(search, facets, controls, quick=''):
 
 def filter_section(key, label, content, opened=False):
     return f'<details class="catalogue-facet" data-panel-section="{key}"' + (' open' if opened else '') + f'><summary>{label}</summary><div class="catalogue-panel-fields">{content}</div></details>'
+
+
+def price_fields():
+    """Desde, hasta y «Solo con descuento»: van dentro del grupo «Formato y precio», que les dice en qué formatos mirar."""
+    # Se conserva el parámetro antiguo en un campo oculto para enlaces ya compartidos.
+    price = '<select hidden aria-label="Formato del precio" name="precio_formato" data-filter="precio_formato"><option value=""></option>' + ''.join(f'<option value="{k}">{esc(FORMATS[k])}</option>' for k in PRICE_FILTER_FORMATS) + '</select>'
+    price += '<div class="catalogue-price-range__fields">' + ''.join(f'<label>{t}<input type="number" min="0" max="100000" step="0.01" inputmode="decimal" name="{k}" data-filter="{k}" placeholder="{ph}"></label>' for k, t, ph in (('precio_min', 'Precio desde (€)', '0'), ('precio_max', 'Precio hasta (€)', '100'))) + '</div>'
+    price += '<label class="catalogue-check"><input type="checkbox" name="descuento" value="1" data-filter="descuento" data-market-control="offers"><span>Solo con descuento</span></label>'
+    return price
 
 
 def render_filters(data, type_options, counts=None, show_only=(), categories=()):
@@ -3675,19 +3684,15 @@ def render_filters(data, type_options, counts=None, show_only=(), categories=())
         facets = route_filters(counts) + facets
     check_panel_facets(facets, routes_on)
     # En el filtro, «Edición de bolsillo» (David, 22/12); los botones de las tarjetas siguen diciendo «Bolsillo».
-    facets += facet_group('formato', 'Formato', [(k, 'Edición de bolsillo' if k == 'bolsillo' else t) for k, t in FORMATS.items()], counts=counts)
+    # El precio va dentro de este grupo, encima de las casillas (David, 24/12): sin formato marcado cuenta el más barato.
+    formats = facet_group('formato', 'Formato y precio', [(k, 'Edición de bolsillo' if k == 'bolsillo' else t) for k, t in FORMATS.items()], counts=counts)
+    facets += formats.replace('</summary>', '</summary><div class="catalogue-panel-fields">' + price_fields() + '</div>', 1)
     # Ediciones especiales (David, 22/12): la casilla filtra por la categoría que lleva la tarjeta con la cinta;
     # reading-catalogue.js trata cualquier faceta nueva como categoría, sin código propio.
     # Sin casilla de autopublicados (David, 23/12): no se publican (portada_provisional.en_la_web).
     if counts is None or counts.get(('edicion', SPECIAL_EDITION), 0):
         facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Ediciones especiales')], counts=counts)
-    # El precio y los descuentos usan el único grupo de casillas «Formato».
-    # Se conserva el parámetro antiguo en un campo oculto para enlaces ya compartidos.
-    price = '<select hidden aria-label="Formato del precio" name="precio_formato" data-filter="precio_formato"><option value=""></option>' + ''.join(f'<option value="{k}">{esc(FORMATS[k])}</option>' for k in PRICE_FILTER_FORMATS) + '</select>'
-    price += '<div class="catalogue-price-range__fields">' + ''.join(f'<label>{t}<input type="number" min="0" max="100000" step="0.01" inputmode="decimal" name="{k}" data-filter="{k}" placeholder="{ph}"></label>' for k, t, ph in (('precio_min', 'Desde', '0'), ('precio_max', 'Hasta', '100'))) + '</div>'
-    price += '<label class="catalogue-check"><input type="checkbox" name="descuento" value="1" data-filter="descuento" data-market-control="offers"><span>Solo con descuento</span></label>'
-    facets += filter_section('precio', 'Precio (€)', price)
-    # El panel aprobado ordena tipo, género, formato, precio, páginas y fecha de publicación.
+    # El panel aprobado ordena tipo, género, formato y precio, páginas y fecha de publicación.
     controls = select('paginas', 'Páginas', [('', 'Cualquier extensión'), ('breve', 'Menos de 200 páginas'), ('media', 'De 200 a 399 páginas'), ('larga', 'De 400 a 599 páginas'), ('muy-larga', '600 páginas o más')])
     controls = filter_section('paginas', 'Páginas', controls)
     dates = ''

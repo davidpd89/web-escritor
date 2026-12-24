@@ -51,9 +51,11 @@ assert m.shorten("Título corto") == "Título corto"
 
 # --- Trozos: mismos vecinos que el índice completo (lo que pintaba el pie antes de trocear) y tamaño acotado.
 def vecinos_antiguos(family, href):
-    items = family["items"]
-    pos = [h for h, _ in items].index(href)
-    return [pos, *(items[pos - 1] if pos else ["", ""]), *(items[pos + 1] if pos + 1 < len(items) else ["", ""])]
+    repetidas = family.get("repetidas") or {}   # otra edición de una entrega de saga: los vecinos de la que la representa
+    items = [x for x in family["items"] if x[0] not in repetidas]
+    i = [h for h, _ in items].index(repetidas.get(href, href))
+    pos = [h for h, _ in family["items"]].index(href)
+    return [pos, *(items[i - 1] if i else ["", ""]), *(items[i + 1] if i + 1 < len(items) else ["", ""])]
 
 
 def comprobar_trozos(data, parts):

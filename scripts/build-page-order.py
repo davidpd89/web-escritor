@@ -9,7 +9,8 @@ todavía no figura en él simplemente no muestra el pie.
 
 Orden: alfabético por título donde no hay un orden editorial (editoriales,
 libros, autores) y el orden del propio índice de la familia donde sí lo hay
-(herramientas, Cuaderno, Atlas).
+(herramientas, Cuaderno, Atlas). Los libros de una saga van seguidos y en su
+orden de lectura (scripts/orden_sagas.py), en el sitio de su primera entrega.
 
 Uso:
   python scripts/build-page-order.py           # escribe assets/page-order.generated.js
@@ -26,7 +27,11 @@ import sys
 import unicodedata
 from pathlib import Path
 
-ROOT = Path(os.environ.get("PAGE_ORDER_ROOT") or Path(__file__).resolve().parents[1])
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import orden_sagas  # noqa: E402
+
+REPO = Path(__file__).resolve().parents[1]
+ROOT = Path(os.environ.get("PAGE_ORDER_ROOT") or REPO)
 OUTPUT = ROOT / "assets" / "page-order.generated.js"
 PREFIX = "/* Generado por scripts/build-page-order.py: no editar a mano. */\nwindow.DP_PAGE_ORDER="
 SUFFIX = ";\n"
@@ -97,6 +102,25 @@ def hub_order(prefix: str) -> list[str]:
     return seen
 
 
+def con_sagas(ranked: list[str], sagas: list) -> tuple[list[str], dict[str, str]]:
+    """(orden con cada saga seguida, {edición repetida: la que la representa}).
+
+    La saga ocupa el sitio de su primera entrega con página. De cada entrega representa una edición; las demás van
+    detrás de ella y comparten sus vecinos: «Siguiente» lleva a la entrega siguiente, no a otra edición de la misma."""
+    paginas, bloque, repetidas = set(ranked), {}, {}
+    for entregas in sagas:
+        vivas = [e for e in ([h for h in ediciones if h in paginas] for ediciones in entregas) if e]
+        if len(vivas) < 2:
+            continue
+        bloque[vivas[0][0]] = [h for e in vivas for h in e]
+        repetidas.update({h: e[0] for e in vivas for h in e[1:]})
+    movidas = {h for hrefs in bloque.values() for h in hrefs}
+    orden: list[str] = []
+    for h in ranked:
+        orden += bloque.get(h, [] if h in movidas else [h])
+    return orden, repetidas
+
+
 def build() -> dict:
     families = []
     for prefix, label, order, skip in FAMILIES:
@@ -108,7 +132,10 @@ def build() -> dict:
             ranked += sorted((h for h in pages if h not in ranked), key=lambda h: sort_key(pages[h]))
         else:
             ranked = sorted(pages, key=lambda h: (sort_key(pages[h]), h))
-        families.append({"prefix": prefix, "hub": {"href": prefix if prefix != "/recomendaciones/libros/" else "/recomendaciones/", "label": label},
+        repetidas: dict[str, str] = {}
+        if prefix == "/recomendaciones/libros/":
+            ranked, repetidas = con_sagas(ranked, orden_sagas.del_repositorio(REPO))
+        families.append({"prefix": prefix, "repetidas": repetidas, "hub": {"href": prefix if prefix != "/recomendaciones/libros/" else "/recomendaciones/", "label": label},
                          "items": [[href, pages[href]] for href in ranked]})
     return {"schema_version": 1, "families": families}
 
@@ -134,10 +161,13 @@ def render_parts(data: dict) -> dict[str, str]:
     fams = [[f["prefix"], f["hub"]["href"], f["hub"]["label"], len(f["items"])] for f in data["families"]]
     parts: list[dict] = [{} for _ in range(BUCKETS)]
     for fi, family in enumerate(data["families"]):
-        items = family["items"]
+        items, repetidas = family["items"], family.get("repetidas") or {}
+        cadena = [x for x in items if x[0] not in repetidas]
+        sitio = {href: i for i, (href, _title) in enumerate(cadena)}
         for pos, (href, _title) in enumerate(items):
-            prev = items[pos - 1] if pos > 0 else ["", ""]
-            nxt = items[pos + 1] if pos + 1 < len(items) else ["", ""]
+            i = sitio[repetidas.get(href, href)]
+            prev = cadena[i - 1] if i > 0 else ["", ""]
+            nxt = cadena[i + 1] if i + 1 < len(cadena) else ["", ""]
             parts[bucket_of(href)][href] = [fi, pos, prev[0], prev[1], nxt[0], nxt[1]]
     return {f"{n:03d}.js": PART_PREFIX + json.dumps({"f": fams, "e": e}, ensure_ascii=False, separators=(",", ":")) + SUFFIX
             for n, e in enumerate(parts)}
