@@ -608,9 +608,12 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     published = [(book, {**records[book['id']], 'fecha': str(records[book['id']].get('fecha') or '')[:10] or today.isoformat()})
                  for book in data['libros'] if book.get('estado') == 'publicado' and records.get(book['id'])]
     asins = indice_asin(data['libros'], records)
+    con_sinopsis = []
     for book, record in published:
         stats['formats_added'] += apply_audit(book, record, tag)
-        stats['synopses_added'] += apply_synopsis(book, record)
+        if apply_synopsis(book, record):
+            stats['synopses_added'] += 1
+            con_sinopsis.append(book)
         puestos = apply_ficha(book, record, asins)
         stats['ages_added'] += 'edad' in puestos
         stats['pvps_added'] += 'pvp' in puestos
@@ -661,6 +664,10 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     # aquí con la misma regla que la carga (reading_quarantine.repair_title_accents), porque esta publicación no pasa
     # por la carga. Origen (24/12, #2883): 641 sinopsis nuevas tumbaron check-copy-tildes en main con 8 avisos.
     import reading_quarantine
+    # Lo mismo con el resto de reglas de la carga: el 24/12 cinco sinopsis cortadas dejaron main en rojo y la carga
+    # sin arrancar. Solo las fichas que reciben sinopsis ahora: el resto ya pasó por la carga.
+    import reparar_en_origen
+    stats['repaired'] = reparar_en_origen.reparar_uno_a_uno(con_sinopsis)
     stats['accents_repaired'] = reading_quarantine.repair_title_accents([book for book, _ in published], tree, today)
     catalogue_store.save(tree / 'data/reading-catalogue.json', data)
     autores_path = tree / 'data/reading-authors.json'
