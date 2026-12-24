@@ -1,0 +1,113 @@
+"""Qué entrega de qué saga es cada libro del catálogo, para que «Anterior / Siguiente» de la ficha siga la saga.
+
+Lo aprobó David el 24/12/2026: por orden alfabético, «La asistenta» llevaba a «La asistenta te vigila (La asistenta 3)»
+y se saltaba el segundo; y «Fire Force 10» iba antes que «Fire Force 2». La entrega sale, por este orden, de la saga del
+texto propio del autor, de la serie de Amazon y del número del título («(La asistenta 2)», «Blue period, vol. 19»).
+"""
+from __future__ import annotations
+
+import importlib.util
+import json
+import re
+import sys
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+# «(Serie Pecados, 3)», «(La asistenta 2)», «(Crimson Moth. Libro 2)», «(Juego de canastas #1)»: nombre sin cifras y número.
+PARENTESIS = re.compile(r'\(([^()\d]*[^\W\d_][^()\d]*?)[\s,.:;#-]*(\d{1,3})\)')
+# «Fire Force 22», «Blue period, vol. 19», «Campamento Mestizo 1 - La zona rebelde»: el número cierra el título o va
+# seguido de puntuación. «Los 7 hábitos…» no es una entrega.
+TOMO = re.compile(r'^(\D*?[^\W\d_]\D*?)[\s,.:;#-]*\b(\d{1,3})(?=\s*(?:$|[:.,;(\[–—-]))')
+# Lo que acompaña al número sin ser el nombre de la serie.
+ROTULO = re.compile(r'\b(?:libro|tomo|vol|volumen|volume|num|numero|n|no|parte|book)$')
+GENERICO = re.compile(r'^(?:(?:la|el)\s+)?(?:serie|saga|trilogia|bilogia|tetralogia|coleccion)\s+(?:(?:de|del)\s+)?')
+ARTICULO = re.compile(r'^(?:la|el|los|las|the)\s+')
+_CATALOGO = None
+
+
+def catalogo():
+    """build-reading-catalogue.py como módulo (claves de edición, lectura del catálogo y de los textos de autor)."""
+    global _CATALOGO  # noqa: PLW0603 - una sola carga por proceso
+    if _CATALOGO is None:
+        spec = importlib.util.spec_from_file_location('catalogo_sagas', AQUI / 'build-reading-catalogue.py')
+        _CATALOGO = importlib.util.module_from_spec(spec)
+        sys.modules[spec.name] = _CATALOGO
+        spec.loader.exec_module(_CATALOGO)
+    return _CATALOGO
+
+
+def nombre_serie(texto):
+    """Clave de una serie: sin tildes, rótulos («Serie…», «Libro») ni artículo inicial. '' si no queda un nombre."""
+    t = re.sub(r'[^a-z0-9]+', ' ', catalogo()._plain(texto)).strip()
+    t = ROTULO.sub('', t).strip()
+    t = ARTICULO.sub('', GENERICO.sub('', t)).strip()
+    return t if len(t) >= 3 else ''
+
+
+def del_titulo(titulo):
+    """(clave de la serie, número) que dice el título, o None. Manda el paréntesis: es la serie, no el nombre del tomo."""
+    for patron in (PARENTESIS, TOMO):
+        for m in patron.finditer(titulo):
+            if nombre := nombre_serie(m.group(1)):
+                return nombre, int(m.group(2))
+    return None
+
+
+def sagas(libros, autores, textos):
+    """Listas de entregas en orden de lectura; cada entrega es la lista de sus ediciones (la primera publicada, delante).
+
+    Una saga es del mismo primer autor y tiene al menos dos entregas distintas. El primer libro, que casi nunca lleva
+    número («La asistenta»), entra como el 1 si se titula como la serie."""
+    b = catalogo()
+    slug_de = {}
+    for a in autores:
+        slug_de.setdefault(a['nombre'], a.get('slug'))
+    grupos, sueltos = {}, {}
+    for libro in libros:
+        if libro.get('estado') != 'publicado' or not libro.get('autores') or libro['autores'][0] in b.COLLECTIVE_AUTHORS:
+            continue
+        autor, obra, dicho = libro['autores'][0], b.edition_key(libro['titulo']), None
+        for s in (textos.get(slug_de.get(autor)) or {}).get('sagas', []):
+            if any(b.edition_key(x) == obra for x in s['libros']) and nombre_serie(s['nombre']):
+                dicho = nombre_serie(s['nombre']), b.saga_position(s, libro['titulo']) + 1
+                break
+        amazon = libro.get('saga_amazon')
+        if not dicho and isinstance(amazon, dict) and type(amazon.get('numero')) is int and nombre_serie(amazon.get('nombre') or ''):
+            dicho = nombre_serie(amazon['nombre']), amazon['numero']
+        dicho = dicho or del_titulo(libro['titulo'])
+        if dicho:
+            grupos.setdefault((autor, dicho[0]), {}).setdefault((dicho[1], obra), []).append(libro)
+        else:
+            sueltos.setdefault((autor, nombre_serie(re.sub(r'\([^()]*\)', ' ', libro['titulo']))), []).append((obra, libro))
+    salida = []
+    for clave, entregas in sorted(grupos.items()):
+        if min(n for n, _ in entregas) > 1:
+            for obra, libro in sueltos.get(clave, ()):
+                entregas.setdefault((1, obra), []).append(libro)
+        if len(entregas) >= 2:
+            salida.append([sorted(entregas[k], key=lambda x: (x.get('fecha_publicacion') or '9999', x['slug']))
+                           for k in sorted(entregas)])
+    return salida
+
+
+def textos_con_saga(carpeta):
+    """{slug: texto} de los autores identificados con sagas. Sin load_author_texts: repara la prosa de los 2.700 textos
+    (50 s) y aquí solo se comparan títulos por su clave de edición."""
+    textos = {}
+    for path in sorted(Path(carpeta).glob('*.json')):
+        try:
+            t = json.loads(path.read_text(encoding='utf-8'))
+        except ValueError:
+            continue  # load_author_texts ya avisa del fichero roto
+        if isinstance(t, dict) and t.get('identificado') is True and isinstance(t.get('sagas'), list) and t['sagas']:
+            textos[path.stem] = t
+    return textos
+
+
+def del_repositorio(root):
+    """Las sagas del catálogo de `root` como listas de entregas de rutas de ficha; [] si no hay catálogo."""
+    b = catalogo()
+    datos = b.catalogue_store.load(Path(root) / 'data' / 'reading-catalogue.json')
+    autores = b.load_author_records(Path(root) / 'data' / 'reading-authors.json')
+    return [[[f"/recomendaciones/libros/{x['slug']}/" for x in ediciones] for ediciones in entregas]
+            for entregas in sagas(datos['libros'], autores, textos_con_saga(Path(root) / b.AUTHOR_TEXTS_DIR))]

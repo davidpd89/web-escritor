@@ -27,7 +27,7 @@ const OBLIGATORIOS = {
   catalogo: {
     exacto: false,
     // «Precio y formato» ya no sale: su bloque (select hidden de precio_formato) dejó de verse con el panel plegable (#2134); la guía
-    // debe apuntar a la sección «Precio (€)» cuando se suba la versión de v1-shell.js (95 páginas).
+    // debe apuntar al grupo «Formato y precio» cuando se suba la versión de v1-shell.js (95 páginas).
     // La vista ([data-catalogue-views]) es «Próximamente, Kindle y audiolibros» desde «Ya publicados por defecto» (#2577).
     escritorio: ['Busca lo que quieras', 'Afina la búsqueda', 'Próximamente, Kindle y audiolibros', 'Resultados', 'Otras formas de explorar'],
     movil: ['Busca lo que quieras', 'Filtros', 'Resultados', 'Otras formas de explorar'],

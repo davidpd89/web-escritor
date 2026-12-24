@@ -1110,14 +1110,20 @@ const readingOffers = (() => {
   // Al filtrar habiendo bajado por la lista, la página se quedaba al final: con 5 libros en vez de 500 el documento encoge y
   // el navegador recorta el desplazamiento (David, 24/12). Si la cabecera de los resultados ha quedado por encima, se sube a ella.
   const showResultsTop = () => { const head = root.querySelector('.catalogue-results-head'); if (head && head.getBoundingClientRect().top < 0) head.scrollIntoView({block: 'start', behavior: 'instant'}); };
-  // La casilla recién pulsada no se mueve bajo el dedo aunque encima aparezcan o desaparezcan opciones: se mide respecto a
+  // La casilla o el campo que se está usando no se mueve bajo el dedo aunque encima aparezcan o desaparezcan opciones: se mide respecto a
   // cada zona con desplazamiento que la contiene (su lista y el panel) y se corrige ahí.
   const holdInPlace = paint => {
-    const label = form.contains(document.activeElement) ? document.activeElement.closest('.catalogue-check') : null, areas = [];
+    const label = form.contains(document.activeElement) ? document.activeElement.closest('.catalogue-check, .catalogue-panel-fields') : null, areas = [];
     for (let el = label?.parentElement; el && el !== root; el = el.parentElement) if (/auto|scroll/.test(getComputedStyle(el).overflowY)) areas.push(el);
     const gap = area => label.getBoundingClientRect().top - area.getBoundingClientRect().top, before = areas.map(gap);
+    // Listas abiertas por encima de lo que se usa: si al acortarse no queda desplazamiento que lo compense (tableta, panel
+    // casi entero a la vista), conservan su alto hasta el siguiente cambio.
+    const lists = label ? [...form.querySelectorAll('details[open] > .catalogue-facet__options')].filter(l => !l.contains(label) && l.compareDocumentPosition(label) & Node.DOCUMENT_POSITION_FOLLOWING).map(l => [l, l.offsetHeight]) : [];
+    for (const l of form.querySelectorAll('.catalogue-facet__options')) l.style.minHeight = '';
     paint();
-    if (label && !label.hidden) areas.forEach((area, i) => { const move = gap(area) - before[i]; if (Math.abs(move) > 1) area.scrollTop += move; });
+    if (!label || label.hidden) return;
+    const settle = () => areas.reduce((worst, area, i) => { const move = gap(area) - before[i]; if (Math.abs(move) > 1) area.scrollTop += move; return Math.max(worst, before[i] - gap(area)); }, 0);
+    if (settle() > 1) { for (const [l, height] of lists) l.style.minHeight = height + 'px'; settle(); }
   };
   let shownState = null, filterMoved = false;
   async function renderFacetsLater(v, job) {
@@ -1224,8 +1230,13 @@ const readingOffers = (() => {
         more.setAttribute('aria-expanded', String(expanded));
       }
       // Los grupos «fuera de escena» (el antiguo tipo/género y el de los grupos grandes) siguen filtrando, pero no se ven.
-      group.hidden = group.hasAttribute('data-facet-offstage') || (!query && own.every(b => labelOf(b).hidden));
-      group.querySelector('[data-facet-selected]').textContent = chosen ? '(' + chosen + (chosen === 1 ? ' elegida)' : ' elegidas)') : '';
+      // El que ya se ha visto y se queda sin libros sigue en su sitio con «sin libros»: al esconderlo, lo de debajo (las
+      // fechas que se estaban cambiando) subía de golpe en el móvil (David, 24/12).
+      const barren = !query && own.every(b => labelOf(b).hidden), offstage = group.hasAttribute('data-facet-offstage');
+      if (!barren && !offstage) group.dataset.seen = '';
+      group.hidden = offstage || (barren && !('seen' in group.dataset));
+      group.classList.toggle('is-empty', barren);
+      group.querySelector('[data-facet-selected]').textContent = chosen ? '(' + chosen + (chosen === 1 ? ' elegida)' : ' elegidas)') : barren ? '(sin libros)' : '';
       // Marcar un tipo abre «Género» con solo los suyos; marcar un género abre «Subgénero» (David, 22/12).
       // Un grupo grande de arriba abre también «Género» y «Subgénero» (como en el maquetado).
       const parent = pick(v.tipo).length || pick(v.grande).length;

@@ -121,12 +121,8 @@ async function medir(perfil) {
     console.log(`  ${nombre}: CLS panel ${clsPanel.toFixed(3)}, interno ${clsInterno.toFixed(3)}, total ${cls.toFixed(3)} (${pasos.join(', ') || 'sin pasos'}); alto panel ${altos.join('/')} de ${inicial.vh}${quien ? '; mayores: ' + quien : ''}`);
     if (!pasos.length) bug('sin-campos', 'no se encontraron desde/hasta ni páginas en el panel');
     if (clsPanel >= UMBRAL) bug('cls-panel', `CLS del panel ${clsPanel.toFixed(3)} >= ${UMBRAL} al cambiar ${pasos.join(', ')} (${quien})`);
-    // Los grupos que se quedan sin libros se ocultan y los de debajo suben (decisión de diseño pendiente, 24/12):
-    // de momento se avisa; con QA_ESTRICTO=1 cuenta como fallo.
-    if (clsInterno >= UMBRAL) {
-      if (process.env.QA_ESTRICTO === '1') bug('cls-interno', `CLS dentro del panel ${clsInterno.toFixed(3)} >= ${UMBRAL} (${quien})`);
-      else console.log(`  ${nombre}: aviso: CLS dentro del panel ${clsInterno.toFixed(3)} (grupos que se ocultan al quedarse sin libros)`);
-    }
+    // Los grupos que se quedan sin libros siguen en su sitio con «sin libros» (David, 24/12): lo de debajo no sube.
+    if (clsInterno >= UMBRAL) bug('cls-interno', `CLS dentro del panel ${clsInterno.toFixed(3)} >= ${UMBRAL} (${quien})`);
     if (salto > 2) bug('alto-cambia', `el alto del panel cambia ${salto}px (${altos.join('/')})`);
     if (inicial.scrollH <= inicial.clientH + 1 && altos.length) console.log(`  ${nombre}: aviso: el panel no necesita scroll (filtros caben)`);
 
