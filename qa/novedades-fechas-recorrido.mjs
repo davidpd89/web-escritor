@@ -6,6 +6,8 @@ import path from 'node:path';
 import { chromium } from 'playwright';
 import { rutaInforme } from './lib/salida-qa.mjs';
 import { enLaWeb } from './lib/reading-catalogue.mjs';
+// Otro hash de la misma ruta es navegación en el mismo documento: se espera al hashchange y al catálogo quieto.
+import { irAlCatalogo } from './lib/catalogo-listo.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const baseKey = process.argv[2] || 'publicada';
@@ -47,8 +49,7 @@ try {
 
   const views = { novedades: c => c.published && age(c.published) >= 0 && age(c.published) < 7, proximos: c => c.published && age(c.published) < 0, publicados: c => !c.published || age(c.published) >= 0 };
   for (const view of ['novedades', 'proximos', 'publicados', 'todos']) {
-    await page.goto(`${BASE}/recomendaciones/#estado=${view}`, { waitUntil: 'networkidle' });
-    await page.waitForTimeout(1200);
+    await irAlCatalogo(page, `${BASE}/recomendaciones/#estado=${view}`, { waitUntil: 'networkidle' });
     const cards = await readCards();
     if (!cards.length && !(await emptyVisible())) fail('vista ' + view, 'lista vacía sin mensaje');
     if (view !== 'todos') for (const c of cards) if (!views[view](c)) fail('vista ' + view, `${c.isbn} ${c.published} no pertenece`);
@@ -67,8 +68,7 @@ try {
     const total = Number(/[Pp]ágina \d+ de (\d+)/.exec(nav)?.[1] ?? 1);
     let prev = dates.at(-1);
     for (const n of [...new Set([2, 3, Math.ceil(total / 2), total - 1, total])].filter(n => n >= 2 && n <= total)) {
-      await page.goto(`${BASE}/recomendaciones/#estado=${view}&pagina=${n}`, { waitUntil: 'domcontentloaded' });
-      await page.waitForTimeout(500);
+      await irAlCatalogo(page, `${BASE}/recomendaciones/#estado=${view}&pagina=${n}`);
       const more = await readCards();
       const md = more.map(c => c.published);
       const dated = md.filter(Boolean);
@@ -85,11 +85,10 @@ try {
   }
 
   // 2. Cruce de filtros (género) con vistas: nunca lista vacía sin mensaje
-  await page.goto(`${BASE}/recomendaciones/#estado=novedades`, { waitUntil: 'networkidle' });
+  await irAlCatalogo(page, `${BASE}/recomendaciones/#estado=novedades`, { waitUntil: 'networkidle' });
   const genres = await page.evaluate(() => [...new Set([...document.querySelectorAll('input[data-facet="genero"]')].map(i => i.value))].slice(0, 40));
   for (const view of ['novedades', 'proximos']) for (const g of genres) {
-    await page.goto(`${BASE}/recomendaciones/#estado=${view}&genero=${encodeURIComponent(g)}`, { waitUntil: 'domcontentloaded' });
-    await page.waitForTimeout(250);
+    await irAlCatalogo(page, `${BASE}/recomendaciones/#estado=${view}&genero=${encodeURIComponent(g)}`);
     if (!(await readCards()).length && !(await emptyVisible())) fail(`filtro ${view}+${g}`, 'vacío sin mensaje');
   }
 
