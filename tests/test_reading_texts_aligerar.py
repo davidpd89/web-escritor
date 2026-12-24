@@ -35,7 +35,9 @@ def test_ni_las_funciones_ajenas_que_usa_la_generacion_leen_un_campo_sobrante():
               'scripts/check-copy-tildes.py': ['_cased', 'clean_generated', 'technical_occurrence']}
     for rel, nombres in usadas.items():
         src = (ROOT / rel).read_text(encoding='utf-8')
-        funcs = {n.name: n for n in ast.walk(ast.parse(src)) if isinstance(n, ast.FunctionDef)}
+        # Solo las del módulo: una anidada ya va en el texto de la que la contiene, y por nombre se confundirían (hay
+        # varias «compute», una por cada dato que se guarda en caché; 24/12/2026).
+        funcs = {n.name: n for n in ast.parse(src).body if isinstance(n, ast.FunctionDef)}
         pendientes, vistas = list(nombres), set()
         while pendientes:
             nombre = pendientes.pop()
