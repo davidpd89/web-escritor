@@ -787,8 +787,36 @@ def display_author_page(value: str) -> str:
     return _orden_religiosa(_apellidos_gritados(display_author(value)))
 
 
+# Un mismo sello escrito de varias formas (medido el 24/12 sobre el catálogo publicado): cada grafía, normalizada con
+# normalize_text, apunta a la forma que se muestra. Solo sellos que son seguro el mismo; NO unir «Libros Cúpula» con
+# «Ediciones la Cúpula» (dos sellos), ni «Arco Libros» con «Editorial Arco», ni «Lumen» con «Lumen Press».
+SELLOS_UNIFICADOS = {
+    'Trotalibros': ('Trotalibros Editorial',),
+    'Ediciones Olejnik': ('Olejnik',),
+    'Ediciones Metales Pesados': ('Metales Pesados',),
+    'Jonglez': ('Jonglez Publishing', 'Editions Jonglez'),
+    'Miño y Dávila Editores': ('Miño y Dávila',),
+    'Losada': ('Editorial Losada',),
+    'Plaza y Valdés Editores': ('Plaza y Valdes',),
+    'HarperCollins': ('Harpercollins', 'Harper Collins'),
+    'Penguin Random House Grupo Editorial': ('Penguin Random House',),
+    'Panamericana': ('Editorial Panamericana',),
+    'Cazam Ah': ('Editorial Cazam Ah',),
+    'Hormesis': ('Editorial Hormesis',),
+    'Gades Books': ('Gades',),
+    'Cósmica Editorial': ('Cósmica',),
+    'Palabra Pura': ('Editorial Palabra Pura',),
+    'Tercios Viejos Editorial': ('Tercios Viejos',),
+    'Rudolf Steiner': ('Editorial Rudolf Steiner',),
+    'Instituto Lingüístico de Verano': ('Instituto de Lingüístico de Verano',),
+    'Editorial Baker Street': ('Baker Street',),
+}
+_SELLO_UNIFICADO = {normalize_text(v): canon for canon, variantes in SELLOS_UNIFICADOS.items() for v in variantes}
+
+
 def display_publisher(value: str) -> str:
-    """Nombre de sello como se muestra: sin el punto de cierre y con mayúsculas si viene todo en minúsculas
-    («editorial minúscula»). Idempotente."""
+    """Nombre de sello como se muestra: sin el punto de cierre, con mayúsculas si viene todo en minúsculas
+    («editorial minúscula») y con una sola grafía por sello (SELLOS_UNIFICADOS). Idempotente."""
     name = _sin_punto_final(clean_title(value))
-    return _con_mayusculas(name) if _en_minusculas(name) else name
+    name = _con_mayusculas(name) if _en_minusculas(name) else name
+    return _SELLO_UNIFICADO.get(normalize_text(name), name)

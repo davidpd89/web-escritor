@@ -1960,7 +1960,7 @@ def relink_published(books, resolve, skip=frozenset()):
 def publisher_resolver(root=ROOT):
     """Resolución local compartida por las altas y la recuperación de datos."""
     from reading_catalogue_publishers import display_name
-    from reading_intake_core import normalize_text, publisher_slug
+    from reading_intake_core import display_publisher, normalize_text, publisher_slug
     from reading_intake_publishers import resolve_publishers
 
     store = read_json(root / 'data/reading-publishers.json', {'schema_version': 1, 'editoriales': []})
@@ -1993,7 +1993,7 @@ def publisher_resolver(root=ROOT):
             return {'name': catalogue_slugs[slug]['nombre'], 'slug': slug, 'catalogo': True}
         # Sello desconocido: el libro sale con el nombre en texto, sin enlace. Crear su ficha es trabajo aparte
         # (lista de pendientes de creación), no de la ingesta diaria.
-        return {'name': display_name(name) or name, 'slug': None}
+        return {'name': display_publisher(display_name(name) or name), 'slug': None}
 
     return publisher_for
 
