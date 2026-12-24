@@ -4,15 +4,16 @@
       "categorias": [
         "poesia"
       ],
-      "causa": "contrato de datos test_published_commercial_cards_have_real_copy (book='isbn-<isbn>'): AssertionError: False is not true : isbn-<isbn>: título vacío o ilegible",
+      "causa": "reparar_en_origen titulo_vacio: título vacío o ilegible: 'A'",
       "desde": "2026-12-21",
       "fuente": "https://www.amazon.es/dp/1329655435",
-      "huella": "4e1faaa25b3cf978d7647eeb72b0f2caed7119a60f91692c4544433ef8e95712",
-      "intentos": 1,
+      "huella": "6e29ac38ac5cba889742599d870be3c93de821775a86bf9a3644fdf6914e62fc",
+      "intentos": 3,
       "isbn": "9781329655430",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9781329655430&tag=davidporto-21",
         "anio_publicacion": 2015,
+        "autopublicado": true,
         "autores": [
           "a"
         ],
@@ -59,8 +60,8 @@
         "slug": "a-9781329655430",
         "titulo": "A"
       },
-      "motivo": "isbn-9781329655430: contrato de datos test_published_commercial_cards_have_real_copy (book='isbn-9781329655430'): AssertionError: False is not true : isbn-9781329655430: título vacío o ilegible",
-      "ultimo_intento": "2026-12-21"
+      "motivo": "isbn-9781329655430: reparar_en_origen titulo_vacio: título vacío o ilegible: 'A'",
+      "ultimo_intento": "2026-12-24"
     }
   ],
   "schema_version": 1
