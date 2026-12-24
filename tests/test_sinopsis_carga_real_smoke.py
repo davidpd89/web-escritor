@@ -85,6 +85,33 @@ class Regla(unittest.TestCase):
         self.assertEqual(state['sinopsis_ttl'], {})
         self.assertEqual(state['sinopsis_google'], {})
 
+    def test_google_sin_tope_de_libros_pero_con_plazo(self):
+        """24/12: 120 por carga con ~99 % de acierto dejaba 22.000 fichas sin sinopsis meses; el freno es el plazo."""
+        reloj, google, llamada = [0.0], [], {}
+
+        def consulta(isbn):
+            google.append(isbn)
+            reloj[0] += 400  # 400 s por libro: el tercero ya no cabe en 900 s
+            return None
+
+        def rellenar(c, consulta_fn, intentos, hoy, max_libros=120, **k):
+            if consulta_fn is consulta:
+                llamada['max'] = max_libros
+                for b in [libro(f'97884000001{n:02d}') for n in range(5)]:
+                    if k['parar']():
+                        break
+                    consulta_fn(b['isbn13'])
+            return 0
+        with patch.dict(pipeline.os.environ, {'READING_SYNOPSIS_NETWORK': '1', 'GOOGLE_BOOKS_API_KEY': 'fixture'}), \
+             patch.object(pipeline, 'consulta_ttl', return_value=lambda isbn: None), \
+             patch.object(pipeline.sinopsis_google_books, 'consulta_google', return_value=consulta), \
+             patch.object(pipeline.sinopsis_google_books, 'rellenar', rellenar), \
+             patch.object(pipeline.time, 'monotonic', side_effect=lambda: reloj[0]):
+            pipeline.os.environ.pop('PYTEST_CURRENT_TEST', None)
+            pipeline.sinopsis_de_respaldo(catalogo(), {}, {}, HOY, {})
+        self.assertGreaterEqual(llamada['max'], 1000)
+        self.assertEqual(len(google), 3)
+
 
 class Fase(unittest.TestCase):
     def test_publicacion_previa_no_deja_la_fase_sin_consultas(self):
