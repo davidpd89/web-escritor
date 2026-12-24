@@ -28,8 +28,24 @@ CITABLE = {'.css', '.js', '.mjs'}
 # Ruta del asset (sin esquema: `//` o `http:` quedan fuera porque `:` no entra) + ?v= + valor literal.
 # Los bordes cortan en cualquier carácter de ruta (\w es Unicode, % de escapes, $ { + de plantillas): sin ellos
 # `niño.js?v=1` casaba `o.js?v=1` y `?v=1${x}` se quedaba en `?v=1` (crítica GPT High 10/12/2026).
-REF_RE = re.compile(r'(?<![\w./~:%-])(?P<ref>[A-Za-z0-9_./~-]*[A-Za-z0-9_-]\.(?:css|js|mjs))'
-                    r'\?v=(?P<v>[A-Za-z0-9_.-]+)(?![\w.%$+{-])')
+# Se busca primero `?v=`, que es raro, y desde ahí la ruta hacia atrás: empezar por la ruta probaba cada letra de 2 GB
+# de HTML (74 s frente a 5, 24/12). La ruta es la tira más larga de caracteres de ruta que acaba en `?v=`.
+VERSION_RE = re.compile(r'\?v=(?P<v>[A-Za-z0-9_.-]+)(?![\w.%$+{-])')
+RUTA = frozenset('ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_./~-')
+ASSET_RE = re.compile(r'[A-Za-z0-9_./~-]*[A-Za-z0-9_-]\.(?:css|js|mjs)')
+ANTES_RE = re.compile(r'[\w./~:%-]')
+
+
+def citas(texto: str):
+    """(inicio, fin, ref, v) de cada `<asset>?v=<valor>`, en orden."""
+    hasta = 0
+    for m in VERSION_RE.finditer(texto):
+        ini = m.start()
+        while ini > hasta and texto[ini - 1] in RUTA:
+            ini -= 1
+        if ASSET_RE.fullmatch(texto, ini, m.start()) and not (ini and ANTES_RE.match(texto[ini - 1])):
+            yield ini, m.end(), texto[ini:m.start()], m['v']
+            hasta = m.end()
 
 
 class CicloError(RuntimeError):
@@ -82,17 +98,19 @@ def aplicar(dist: Path, *, escribir: bool = True) -> dict:
         cambios = 0
         sueltas: list[str] = []
 
-        def sub(m: re.Match) -> str:
-            nonlocal cambios
-            destino = resolver(p, m.group('ref'))
+        partes: list[str] = []
+        hasta = 0
+        for ini, fin, ref, v in citas(contenido):
+            destino = resolver(p, ref)
             if destino is None:
-                sueltas.append(m.group(0))
-                return m.group(0)
+                sueltas.append(contenido[ini:fin])
+                continue
             h = calcular(destino)
-            if m.group('v') != h:
+            if v != h:
                 cambios += 1
-            return f"{m.group('ref')}?v={h}"
-        return REF_RE.sub(sub, contenido), cambios, sueltas
+                partes += (contenido[hasta:ini], ref, '?v=', h)
+                hasta = fin
+        return (''.join((*partes, contenido[hasta:])) if partes else contenido), cambios, sueltas
 
     def calcular(p: Path) -> str:
         if p in huella:
