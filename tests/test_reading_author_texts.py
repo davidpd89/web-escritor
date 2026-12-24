@@ -281,6 +281,18 @@ class BuilderTest(unittest.TestCase):
         self.assertIn('/autores/luis-gomez/', after)
         self.assertIn('Revisado el 23 de noviembre de 2026', after)
 
+    def test_catalogue_work_drops_amazon_collection_number(self):
+        """t22 (24/12): «Una historia romántica: 694» en «Por dónde empezar» de Scurati; la tarjeta no lleva el 694."""
+        link = builder.author_title_link
+        a = {'nombre': 'Antonio Scurati', 'slug': 'antonio-scurati'}
+        book = {'id': 'isbn-9788483831557', 'titulo': 'Una historia romántica: 694 (Andanzas)', 'slug': 'una-historia'}
+        by_key = {builder.edition_key(book['titulo']): book}
+        self.assertIn('>Una historia romántica</a>', link('Una historia romántica: 694', a, by_key))
+        kept = {'id': 'isbn-9788400000002', 'titulo': 'La libertad cristiana: De Pablo a Filemón: 94 (100XUNO)', 'slug': 'x'}
+        by_key = {builder.edition_key(kept['titulo']): kept}
+        self.assertIn('Filemón: 94</a>', link('La libertad cristiana: De Pablo a Filemón: 94', a, by_key))
+        self.assertIn('Amazon 2: 3', link('Amazon 2: 3', a, {}))  # fuera del catálogo no se sabe: se deja
+
     def test_ancient_work_shows_bc_label(self):
         text, _ = rat.validate(PAYLOAD, answer(obras=[{'titulo': 'Tao Te King', 'anio': -400}], sagas=[]), year=2026)
         _, before, _ = builder.author_text_sections({'nombre': 'Ana Pérez', 'slug': 'ana-perez'}, text, [], {})
