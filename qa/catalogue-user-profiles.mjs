@@ -219,7 +219,12 @@ for (const mobile of [false, true]) {
   if (!ONLY || ONLY === 'generos') {
     // 3b) Página de género = catálogo con ese género marcado: marcar solo ese género en el catálogo lleva a su URL con
     // el mismo recuento; lo editorial solo se ve en su ruta; desmarcarlo vuelve al catálogo entero.
-    for (const g of ['fantasia', 'romantasy', 'terror', 'misterio-y-thriller', 'ciencia-ficcion']) {
+    // Recorrido acotado por perfil (24/12): los 10 recorridos (5 géneros × 2 perfiles, ~2 min cada uno con 26.000
+    // libros) pasaban de los 1200 s del paso (run 51530701606, 9 de 10 en OK). Cada perfil hace un género grande, uno
+    // mediano o pequeño y, entre los dos, salen los cinco: grande (fantasia, misterio-y-thriller), mediano
+    // (ciencia-ficcion), pequeño (terror) y subgénero (romantasy). Las comprobaciones de cada recorrido son las mismas.
+    const muestra = mobile ? ['misterio-y-thriller', 'romantasy'] : ['fantasia', 'ciencia-ficcion', 'terror'];
+    for (const g of muestra) {
       let { browser, page } = await open(mobile, `/recomendaciones/generos/${g}/`);
       await ready(page); const a = await snap(page);
       const extra = () => page.evaluate(() => { const e = document.querySelector('[data-route-extra]'); return e ? !e.hidden : null; });
