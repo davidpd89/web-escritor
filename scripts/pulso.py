@@ -606,9 +606,8 @@ AVISO_DAVID = 'Llevamos {dias} días sin publicar libros nuevos. Estoy en ello; 
 def prs_carga(repo, estado, gh=None, n=30):
     """PR de lote propio de la carga (no textos ni amazon) en `estado` (merged|open) contra main."""
     gh = gh or _gh
-    prs = json.loads(gh('pr', 'list', '-R', repo, '--state', estado, '--base', 'main', '--search',
-                        'head:automation/reading-catalogue-', '--json', 'number,headRefName,mergedAt,body',
-                        '-L', str(n)) or '[]')
+    prs = gh_listas.ultimas(gh, 'pr', 'list', '-R', repo, '--state', estado, '--base', 'main', '--search',
+                            'head:automation/reading-catalogue-', '--json', 'number,headRefName,mergedAt,body', n=n)
     return [p for p in prs if LOTE_CARGA.fullmatch(p.get('headRefName') or '')]
 
 

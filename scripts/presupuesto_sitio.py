@@ -267,9 +267,8 @@ def publicadas_en_main(gh=None):
     def _gh(*args):
         return subprocess.run(['gh', *args], capture_output=True, text=True, check=True, timeout=120).stdout
     try:
-        prs = json.loads((gh or _gh)('pr', 'list', '--state', 'merged', '--base', 'main', '--search',
-                                     'head:automation/reading-catalogue-', '--json', 'headRefName,body',
-                                     '-L', '40') or '[]')
+        prs = gh_listas.ultimas(gh or _gh, 'pr', 'list', '--state', 'merged', '--base', 'main', '--search',
+                                'head:automation/reading-catalogue-', '--json', 'headRefName,body', n=40)
     except (OSError, subprocess.SubprocessError, ValueError):
         return None
     dias = {}
