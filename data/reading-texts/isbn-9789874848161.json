@@ -1,0 +1,58 @@
+{
+  "id": "isbn-9789874848161",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "esta_edicion",
+      "texto": "Confederación Espiritista Argentina edita en castellano la traducción del original francés, con publicación del 16 de diciembre de 2026. Esa procedencia distingue el volumen de una recopilación posterior de artículos sueltos.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "1863 y Año VI ordenan este tomo de Allan Kardec como entrega periódica de estudios psicológicos, no como monografía sobre un solo tema. Confederación Espiritista Argentina lo publica en castellano en 634 páginas, entre filosofía, psicología, religión y espiritualidad, antes de REVISTA ESPÍRITA 1864: PERIÓDICO DE ESTUDIOS PSICOLÓGICOS: Año VII — Traducción del original francés de Allan Kardec.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "REVISTA ESPÍRITA 1864: PERIÓDICO DE ESTUDIOS PSICOLÓGICOS: Año VII — Traducción del original francés de Allan Kardec continúa la serie al año siguiente, mientras este tomo cubre 1863. Compilación de oraciones espíritas: Traducción del original francés de 1866 (1.ª edición) cambia el formato periódico por una colección de oraciones.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789874848185",
+        "isbn-9786316827173"
+      ]
+    },
+    {
+      "modulo": "para_quien",
+      "texto": "El Año VI de la REVISTA ESPÍRITA 1863, con 634 páginas, interesa a quien sigue a Allan Kardec en su publicación periódica y quiere el tomo anterior al Año VII de 1864. Confederación Espiritista Argentina lo edita en castellano como traducción del original francés, con fecha editorial del 16 de diciembre de 2026. Es una lectura extensa de estudios psicológicos, lejos de una iniciación breve al espiritismo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    }
+  ],
+  "descartados": [
+    "para_quien: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
+    "faltan módulos: para_quien"
+  ],
+  "version": 3,
+  "fuente_hash": "9df3f4cbc36ef2f1",
+  "origen": "meta-web"
+}

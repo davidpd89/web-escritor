@@ -1,45 +1,39 @@
 {
   "id": "isbn-9788433951908",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La nieta (Compactos), de Bernhard Schlink, plantea una ficción familiar atravesada por la división política de Alemania. La búsqueda de Svenja por parte de Kaspar, tras descubrir el secreto que Birgit ocultó durante décadas, articula una historia sobre vínculos familiares, memoria y diferencias ideológicas.",
+      "texto": "Kaspar busca a Svenja, la bebé que Birgit dejó en Berlín Este en los años sesenta, y llega hasta Sigrun, su nieta. Bernhard Schlink plantea esa búsqueda familiar para lectores de novela contemporánea sobre la reunificación alemana.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Anagrama publica La nieta (Compactos) en tapa blanda, dentro de su colección Compactos. El volumen tiene 360 páginas en castellano y su fecha de publicación es el 13 de enero de 2027.",
+      "modulo": "encaje_documentado",
+      "texto": "Berlín Este y el Oeste dividen la biografía de Birgit y Kaspar, y esa fractura reaparece como distancia ideológica con la familia de Svenja. En 360 páginas, el acercamiento a Sigrun sostiene el intento de entendimiento entre generaciones.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La vida al final (Panorama de narrativas) es otra obra de Bernhard Schlink que puede ponerse junto a La nieta (Compactos) por su pertenencia al ámbito narrativo del autor. La nieta concreta su conflicto en la búsqueda de una hija abandonada y en las diferencias políticas entre generaciones de una familia alemana; La vida al final se presenta bajo el título y la colección Panorama de narrativas.",
+      "texto": "La vida al final (Panorama de narrativas) comparte autor, Bernhard Schlink, pero La nieta (Compactos) se ordena alrededor de Birgit, Svenja y Sigrun. Susana y los viejos (Compactos), de Marta Sanz, es coral sobre familia y doble moral, sin el eje de la reunificación alemana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433949356"
+        "isbn-9788433949356",
+        "isbn-9788433952011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e926f10bd4e4ae55",
-  "origen": "copilot-web"
+  "fuente_hash": "86fb5b33a0cffa94",
+  "origen": "meta-web"
 }

@@ -4,35 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan una narración de extensión contenida. Sus 176 páginas responden mejor a esa preferencia que a la de quienes buscan novelas juveniles de varios cientos de páginas.",
+      "texto": "A partir de 9 años, CRUSH 1 - Un secreto llamado tú se sitúa en ficción literaria de 9 a 12 años. África Vázquez firma 176 páginas en Montena, con el secreto anunciado en el título como gancho central.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 176 páginas de la edición en tapa blanda permiten llevar el libro en una mochila sin recurrir a una encuadernación rígida. El formato facilita la lectura en papel durante trayectos o ratos libres.",
-      "evidencias": [
+        "edad_recomendada",
+        "genero_amazon",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "CRUSH 1 - Un secreto llamado tú comparte autora con La balada de la hechicera: Trilogía El clan sin nombre 1 (Fantasía). Ambas permiten acercarse a la producción literaria de África Vázquez, aunque la segunda pertenece expresamente a una trilogía fantástica y presenta una orientación temática distinta en su título.",
+      "texto": "La balada de la hechicera: Trilogía El clan sin nombre 1 (Fantasía) comparte autora, África Vázquez, y se sitúa en fantasía. CRUSH 1 - Un secreto llamado tú se recomienda a partir de 9 años, mientras El valle de la bruja (Leyendas de los Dos Reinos) (SERIE NARANJA(+10)) marca +10 en su colección.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "edad_recomendada",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788491225881",
         "isbn-9791388365003"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "019a4842c6cba9dc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f4dda0b8aedddf3d",
+  "origen": "meta-web"
 }

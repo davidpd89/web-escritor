@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Don Fernando y don José protagonizan el título De las vivencias y andanzas de don Fernando y don José (El trocador de sueños), de Alfonso López Piñeiro. La editorial lo incluye en historia.",
+      "texto": "Fernando y José, estrategas de tradición familiar que aman la paz, sirven de eje para quien busca militares divididos por sus convicciones. Alfonso López Piñeiro los coloca en la España convulsa del siglo XIX, entre guerras civiles sucesivas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "196 páginas en tapa blanda publica Editorial Anáfora en castellano. Es el único formato disponible para este libro de Alfonso López Piñeiro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Pacifismo y profesión armada chocan en dos hombres obligados a convivir con violencia y muerte. El enfoque alcanza a sus familias y al precio de sostener ideales dentro de esa España del siglo XIX.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "autores"
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guerra civil, de Julio César, narra la campaña que encumbró a su autor como dictador. De las vivencias y andanzas de don Fernando y don José (El trocador de sueños) se detiene en dos estrategas pacifistas y en el coste familiar de las guerras civiles españolas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387896669"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3127ce77776d221e",
+  "fuente_hash": "efd964850a4888f2",
   "origen": "meta-web"
 }

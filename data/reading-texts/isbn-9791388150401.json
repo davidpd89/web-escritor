@@ -4,33 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maya cambia el cuento: 0 (El gato leon) presenta a Maya interviniendo en un cuento, en un libro infantil de Elena Ogando Pena. El 0 y El gato leon entre paréntesis lo sitúan dentro de esa referencia, publicado por Editorial Rimpompante en diciembre de 2026.",
+      "texto": "Maya escucha cuentos de su abuelo antes de dormir y nota que algo no encaja en esas historias. Elena Ogando Pena y la ilustradora Eva del Fraile Fiz lo cuentan en 43 páginas de Editorial Rimpompante.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "editorial",
-        "fecha_publicacion"
+        "otros_papeles",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Maya cambia el cuento: 0 (El gato leon), de Elena Ogando Pena, solo consta en tapa dura. Editorial Rimpompante lo publicó el 2026-12-03 en castellano, con 43 páginas. Su ISBN 9791388150401 identifica ese volumen infantil numerado con 0.",
+      "modulo": "lecturas_afines",
+      "texto": "Cosquillas para el corazón: 10 cuentos para aprender a ser feliz reúne diez cuentos. Maya cambia el cuento: 0 (El gato leon) sigue una sola historia, la de Maya con su abuelo y el momento de cambiar el cuento.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas",
-        "isbn13",
-        "categorias"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788434262706"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9eaf4b1edd5fd3f",
+  "fuente_hash": "c3e793ad661ca06a",
   "origen": "meta-web"
 }

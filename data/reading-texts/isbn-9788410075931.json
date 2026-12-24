@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Málaga en 1937, Madrid confinado en 2020 y una excavación de los nazis en Segovia se cruzan en la novela de Miguel Cáceres. Son 788 páginas para quien busca thriller con capas históricas.",
+      "texto": "Ainhoa recibe en Madrid confinado, en 2020, una foto de su padre periodista con un disquete escondido en el marco. Quien busque thriller histórico de Miguel Cáceres seguirá esa entrevista de 2002 nunca publicada.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ainhoa hereda una foto familiar con un disquete escondido en el marco y una entrevista de 2002 sin publicar. Juan Monterreal, su padre periodista, disputó a Franco las reliquias que más codiciaba.",
+      "texto": "788 páginas cruzan Málaga en 1937, una excavación nazi en Segovia y reliquias disputadas a Franco. Juan Monterreal murió con fama de inventarse noticias, y su hija hereda la historia que pudo matarlo.",
       "evidencias": [
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "788 páginas ocupa Cazarreliquias (Negra y Thriller) en tapa blanda de Durii Editorial, una extensión considerable para la historia de Ainhoa y Juan Monterreal. Kindle es la alternativa registrada. No consta audiolibro ni tapa dura.",
+      "modulo": "lecturas_afines",
+      "texto": "El enigma del retrato arranca con Blanca Hidalgo de las Heras desaparecida en 1929 tras su boda. Cazarreliquias (Negra y Thriller) enlaza 1937, 2002 y 2020 mediante un disquete y una foto familiar.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "editorial",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409953790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a971cb169a127e9",
+  "fuente_hash": "6b1ec1d3d37b70b7",
   "origen": "meta-web"
 }

@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "404 páginas dedicadas a la personalidad como arquitectura invisible sitúan a Víctor García entre el ensayo y la psicología. Quien quiera un desarrollo extenso sobre cómo se estructura la personalidad, y no una guía breve, encontrará esa escala en Editorial Autografía.",
+      "texto": "Víctor García pregunta por qué somos como somos en 404 páginas sobre infancia, vínculos y defensas. Resulta pertinente para quien quiera reconocer patrones propios y comprender su origen sin darlos por definitivos.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Autografía publica 404 páginas en tapa blanda. No hay otro formato disponible para La arquitectura invisible de la personalidad.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Infancia, vínculos, defensas, experiencias y entorno se presentan como piezas en la formación de cada persona. Reconocer patrones y su origen permite, según Víctor García, que la historia propia no fije el futuro.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tres ensayos sobre teoría sexual: 1 (Tabla Esmeralda), de Sigmund Freud, pregunta qué huellas deja la infancia en el deseo. La arquitectura invisible de la personalidad desplaza el foco hacia vínculos, defensas y entorno en la formación del carácter.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388135729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "230826886cfc1854",
+  "fuente_hash": "efc3a730906b38f3",
   "origen": "meta-web"
 }

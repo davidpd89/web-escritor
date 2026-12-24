@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Medidas Desesperadas: Cuenta atrás para Navidad encaja con lectores de romance interesados en las lecturas navideñas. Se aleja de los intereses de quienes buscan principalmente fantasía, aventuras o narrativa histórica.",
+      "texto": "Lía trabaja en ciberseguridad, vigila meses a un hombre tras la pantalla y dice a su abuela que lo llevará a cenar en Navidad. Nix Noir lo marca para público adulto (+18), con avisos detallados al inicio.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disfrutar de sus 312 páginas en papel y regalar un ejemplar durante las fiestas. Kindle facilita la lectura en dispositivos electrónicos y permite ajustar el tamaño de la letra.",
+      "modulo": "encaje_documentado",
+      "texto": "Obsesión y stalker se mezclan con comedia romántica navideña y escenas spicy. Una protagonista moralmente gris y un gato en problemas completan el tono, con cuenta atrás hasta la noche de Navidad.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A tu otro lado en la oscuridad (Bilogía Oscuridad), también de Nix Noir, comparte autora y oscuridad. Reino de magia oscura nº 01 Un pacto sangriento: 1 (Romantasy) pacta con un prisionero en un reino, lejos de la cena familiar y la ciberseguridad de Lía.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409917730",
+        "isbn-9788445022726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4efb92c232ed6328",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c96efda622ca3028",
+  "origen": "meta-web"
 }

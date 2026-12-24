@@ -4,39 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Contar a cidade (Obras de autor/a) pertenece al catálogo infantil de Kalandraka Editora y está firmado por Ailin Monjeau. Su título remite a la ciudad y al acto de contar, dentro de la colección Obras de autor/a. La edición reúne 32 páginas y está publicada en castellano.",
+      "texto": "A partir de 3 años se sitúa Contar a cidade (Obras de autor/a), de Ailin Monjeau, dentro del tramo de 3 a 5 años. Sus 32 páginas en tapa dura corresponden a un álbum breve para esa edad.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "genero_amazon",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Contar a cidade (Obras de autor/a) tiene una edición de Kalandraka Editora en tapa dura. El volumen contiene 32 páginas en castellano y está identificado con el ISBN 9788413434872. Su publicación está fechada el 2027-01-14.",
+      "modulo": "edad_y_formato",
+      "texto": "Treinta y dos páginas y tapa dura de Kalandraka Editora forman el objeto completo. La edad recomendada, a partir de 3 años, coincide con la franja de 3 a 5 años asignada al título.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "editorial",
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Contar la ciudad (Obras de autor/a) es el título afín a Contar a cidade (Obras de autor/a) dentro del catálogo de Ailin Monjeau. Ambos comparten la referencia a la ciudad y la colección Obras de autor/a, pero presentan denominaciones distintas. Contar la ciudad desarrolla escenas de convivencia urbana, mientras que Contar a cidade se identifica como una edición de 32 páginas en castellano de Kalandraka Editora.",
+      "texto": "Contar la ciudad (Obras de autor/a), también de Ailin Monjeau, celebra la ciudad como espacio diverso y abierto al encuentro. Frente a esa versión, Contar a cidade (Obras de autor/a) presenta el mismo planteamiento urbano con el título en su otra forma.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -46,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f71dd7bf806cc77",
-  "origen": "copilot-web"
+  "fuente_hash": "b756402af0e9d790",
+  "origen": "meta-web"
 }

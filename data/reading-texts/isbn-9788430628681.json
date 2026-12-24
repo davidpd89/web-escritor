@@ -4,22 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rosalía de Castro es la figura del volumen de María Xesus Lama dentro de Españoles Eminentes, publicado por Taurus el 2027-01-14. Quien sigue esa colección de biografías puede situarlo junto al título dedicado a Concepción Arenal.",
+      "texto": "Rosalía de Castro (Españoles Eminentes), de María Xesus Lama, se publica en Taurus dentro de Españoles Eminentes. La clasificación biográfica lo sitúa como vida de Rosalía de Castro, no como novela sobre ella.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "fecha_publicacion",
-        "afines_catalogo"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Concepción Arenal: La caminante y su sombra (Españoles Eminentes) comparte colección con Rosalía de Castro (Españoles Eminentes). Cambia la figura biografiada y la autora, Anna Caballé frente a María Xesus Lama.",
+      "texto": "Concepción Arenal: La caminante y su sombra (Españoles Eminentes), de Anna Caballé, comparte colección con este volumen de María Xesus Lama. La diferencia está en la biografiada, Concepción Arenal frente a Rosalía de Castro.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788430619283"
@@ -28,6 +28,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c862ad64d2b6db22",
+  "fuente_hash": "ea280fd07045daeb",
   "origen": "meta-web"
 }

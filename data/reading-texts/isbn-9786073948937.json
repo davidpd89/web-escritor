@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Traidores (Novela Histórica) / Traitors (a Historical Novel), de Will Fowler, se presenta expresamente como novela histórica. Su clasificación editorial también incorpora el romance y la familia y crianza, lo que permite reconocer esas líneas temáticas junto al componente histórico. El título introduce la traición como referencia central, sin identificar una época o unos personajes concretos.",
+      "texto": "México, 1897: Juan y Salvador, hermanos pobres, se separan cuando parientes adinerados adoptan a Salvador. Will Fowler sigue la culpa del adoptado y el reencuentro tras el estallido de la Revolución en 336 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 336 páginas, Traidores (Novela Histórica) / Traitors (a Historical Novel) se presenta en tapa blanda. Will Fowler firma este volumen en castellano, publicado por el sello Planeta.",
+      "modulo": "encaje_documentado",
+      "texto": "Salvador crece con privilegios tras ser adoptado y hereda la hacienda San Hilario; Juan, que quedó atrás en la pobreza, llega a jefe revolucionario. Morgana, decisiva para ambos desde jóvenes, vuelve cuando la Revolución ya los ha colocado en bandos contrarios. Will Fowler cruza así culpa fraternal, amor compartido y guerra en el México que parte de 1897, en 336 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sombra del odio sitúa en 1936 a Alfonso Perea, médico de Cazorla, ante la Guerra Civil y una herencia familiar. Traidores (Novela Histórica) / Traitors (a Historical Novel) traslada el conflicto fraternal a México, entre la hacienda San Hilario y la Revolución.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399232462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "264043bc4db5c8f7",
-  "origen": "copilot-web"
+  "fuente_hash": "7d422635f8683586",
+  "origen": "meta-web"
 }

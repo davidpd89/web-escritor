@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Nueva Persépolis, escrita por Andrés García Ferreiro, sitúa su propuesta en la ciencia ficción a lo largo de 321 páginas. Encaja con quien busca una novela especulativa editada por Edit-a.",
+      "texto": "321 páginas de Andrés García Ferreiro forman una novela que Amazon sitúa en Ciencia ficción y, dentro de ella, en Distopía. Edit-a la edita en castellano solo en tapa blanda, en un volumen de 15 × 1.7 × 21 cm y 421 g.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "genero_amazon",
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda concentra las 321 páginas en castellano de La Nueva Persépolis, bajo el ISBN 9791399046878. Edit-a no ofrece aquí edición en tapa dura ni archivo Kindle, por lo que no hay contraste entre formatos físicos o digitales. La obra de Andrés García Ferreiro se consulta exclusivamente en ese volumen en rústica.",
+      "modulo": "lecturas_afines",
+      "texto": "Bosa, 3036: Cuentos de ciencia ficción comunitaria reparte la autoría entre Karonlains Alarcón Forero, Said Abdunur Pedraza y otros firmantes, en forma de cuentos. La Nueva Persépolis concentra en cambio 321 páginas en una sola novela distópica de Andrés García Ferreiro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "afines_catalogo",
         "titulo",
-        "isbn13",
-        "editorial",
+        "numero_paginas",
+        "genero_amazon",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9786289757903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "434019e208ef2913",
-  "origen": "gemini-web"
+  "fuente_hash": "ef142b80e924fce5",
+  "origen": "meta-web"
 }

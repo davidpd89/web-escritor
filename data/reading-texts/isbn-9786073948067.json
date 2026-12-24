@@ -4,39 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores adultos de novela negra que buscan una obra extensa, vinculada también a temas familiares. No corresponde a un manual de crianza ni a una narración centrada exclusivamente en las relaciones domésticas.",
+      "texto": "Tres niños de un orfanato de Belfast forman años después los Huérfanos, con un imperio criminal entre Irlanda y la Costa del Sol. Quien siga a Carmen Mola en novela negra encuentra en Marbella a los Pastor y a la Hermana Mei moviendo hilos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 448 páginas de esta edición y permite leerla en papel. Kindle traslada la lectura al formato digital, mientras que el audiolibro permite seguir la novela mediante escucha, sin manejar el volumen físico.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Las hijas del norte (SUMA) y Los Huérfanos (Novela Negra) / The Orphans (Noir) aparecen vinculados a lecturas sobre relaciones familiares. El segundo se identifica expresamente como novela negra, mientras que el primero sitúa el vínculo entre hijas en su título; además, pertenecen a autorías distintas.",
-      "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791387512002"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Procedimiento policíaco con espías y política: la fiscal Laura Pastor investiga la acusación contra Trevor Strummer y halla vínculos entre los Pastor y los Huérfanos. Marbella, Irlanda y la Costa del Sol reparten un conflicto de lealtades familiares en 448 páginas.",
+      "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e64d222ffa5a1c5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9e76cfcc098c973e",
+  "origen": "meta-web"
 }

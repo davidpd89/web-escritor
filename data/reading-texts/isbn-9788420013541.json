@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cristian Rojas y Davide Ballabio firman CIENCIA de los ALIMENTOS: Diseño experimental, centrado en el diseño experimental aplicado a los alimentos. Es un manual técnico por su planteamiento y extensión.",
+      "texto": "Estudiantes, profesionales e investigadores del ámbito alimentario encuentran aquí diseño experimental aplicado a productos y procesos. Cristian Rojas y Davide Ballabio parten de conceptos básicos y llegan a métodos avanzados usados en industria.",
       "evidencias": [
         "autores",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "488 páginas en tapa blanda de Editorial Acribia componen esta edición en castellano. No figura otro formato disponible.",
+      "modulo": "esta_edicion",
+      "texto": "Editorial Acribia reúne en 488 páginas teoría, estadística y aplicaciones del diseño de experimentos. Seis casos de lácteos, carne y bebidas sin alcohol permiten reproducir la planificación en laboratorio o planta piloto.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marco teórico y principios normativos de la Calidad en la Edificación trata la calidad en edificación, mientras CIENCIA de los ALIMENTOS: Diseño experimental la trabaja en formulaciones y procesos alimentarios. Gestión de proyectos de inteligencia artificial se centra en proyectos de inteligencia artificial, no en experimentos reproducibles en laboratorio o planta piloto.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418255861",
+        "isbn-9788426742827"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad65e17b989beeee",
+  "fuente_hash": "40ef2f800970ceeb",
   "origen": "meta-web"
 }

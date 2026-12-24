@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 558 páginas, Mentes que coleccionan almas de Laia Lucas exige paciencia y margen de lectura dentro del misterio y el thriller. Resulta adecuada para quien prefiere tramas extensas editadas por Con M de Mujer Editorial.",
+      "texto": "Manchester y una serie de asesinatos aparentemente inconexos ponen a la SCBU tras mentes obsesionadas con dejar de ser quien se era. Laia Lucas desarrolla la investigación de Ethan Whitaker en 558 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "editorial"
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con M de Mujer Editorial publica Mentes que coleccionan almas en tapa blanda como única opción registrada. Sus 558 páginas en castellano llevan el ISBN 9791388226540.",
+      "modulo": "encaje_documentado",
+      "texto": "Un asesino detenido escapa durante su traslado a prisión y obliga a replantear si hubo criminales independientes. La sospecha pasa a un plan previo y a quién colocó a los asesinos en el mismo tablero.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tres en Raya: Un trepidante thriller policíaco británico con un giro impactante: 4 (La Inspectora Stephanie Broadbent: Serie de Thrillers Policíacos) se apoya en una inspectora seriada. Mentes que coleccionan almas reparte la investigación entre Ethan Whitaker y la SCBU en Manchester.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781805203902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a7abc6512232265",
-  "origen": "gemini-web"
+  "fuente_hash": "fbe7128a21eda33b",
+  "origen": "meta-web"
 }
