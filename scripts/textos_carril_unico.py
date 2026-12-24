@@ -12,6 +12,9 @@ los anteriores, y cada INTERCALAR lotes una ficha de autor o de editorial. Cómo
 - 76 (sin cupo o sin sesión): esa IA descansa PAUSA_CUPO_S, o lo que diga su control de pausa, y sigue otra.
 - 77 (contesta y no se guarda nada), 125 (colgada) u otro error: descansa PAUSA_FALLO_S, el doble cada vez que se repite.
 
+Entre turno y turno, cada RESENAS_CADA_S, un lote de reseñas de lectores (scripts/resenas_lectores.py): lee opiniones y
+las escribe con ChatGPT, abre y cierra su propio Edge y se publica una vez al día.
+
 La publicación de las 21 h también sale de aquí, en segundo plano, para que un cambio de IA no la corte.
 
 Uso (lo lanza la tarea web-escritor-textos): python -u scripts/textos_carril_unico.py --hasta 23.5
@@ -43,6 +46,10 @@ PAUSA_FALLO_S = 20 * 60
 PAUSA_MAX_S = 4 * 3600
 HORAS_PUBLICAR = [21]
 SIN_CUPO, SIN_FRUTO = 76, 77
+RESENAS_N = 6
+RESENAS_CADA_S = 3600
+RESENAS_PLAZO_S = 40 * 60
+RESENAS_PUBLICAR = 20  # una PR al día desde esta hora: antes que la de las fichas
 
 
 @dataclass(frozen=True)
@@ -215,9 +222,55 @@ class Publicador:
                 aviso(f'publicación {hecho}')
 
 
+# ---------------------------------------------------------------- reseñas
+
+def orden_resenas(accion):
+    return [sys.executable.replace('pythonw.exe', 'python.exe'), '-u', str(ROOT / 'scripts/resenas_lectores.py'), accion,
+            *(() if accion == 'publicar' else ('--n', str(RESENAS_N)))]
+
+
+def lanzar_resenas(accion, plazo_s):
+    hijo = subprocess.Popen(orden_resenas(accion), cwd=ROOT, stdin=subprocess.DEVNULL, stdout=sys.stdout, stderr=sys.stderr,
+                            creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+    try:
+        return esperar_hijo(hijo, plazo_s)
+    finally:
+        if hijo.poll() is None:
+            subprocess.run(['taskkill', '/PID', str(hijo.pid), '/T', '/F'], capture_output=True, timeout=30)
+
+
+class Resenas:
+    """Un lote de reseñas entre dos turnos de fichas. 24/12/2026: su tarea aparte abría otro Edge (1 GB) a la vez que
+    el del carril; David pidió un solo explorador. Un fallo aquí nunca para las fichas."""
+
+    def __init__(self, ruta, lanzar=lanzar_resenas, reloj=time.time):
+        self.ruta, self.lanzar, self.reloj, self.ultima = Path(ruta), lanzar, reloj, None
+        try:
+            self.publicado = json.loads(self.ruta.read_text(encoding='utf-8')).get('publicado', '')
+        except (OSError, ValueError):
+            self.publicado = ''
+
+    def paso(self, quedan):
+        """Hace el lote que toca; devuelve las órdenes que lanzó con su código."""
+        ahora = self.reloj()
+        if (self.ultima is not None and ahora - self.ultima < RESENAS_CADA_S) or quedan < RESENAS_PLAZO_S:
+            return []
+        self.ultima, hecho = ahora, []
+        fecha = datetime.fromtimestamp(ahora, ZoneInfo('Europe/Madrid'))
+        dia = fecha.date().isoformat()
+        acciones = ['escanear', 'transformar'] + (['publicar'] if fecha.hour >= RESENAS_PUBLICAR and dia != self.publicado else [])
+        for accion in acciones:
+            codigo = self.lanzar(accion, RESENAS_PLAZO_S / 2)
+            hecho.append((accion, codigo))
+            if accion == 'publicar' and codigo == 0:
+                self.publicado = dia
+                atomic_json(self.ruta, {'publicado': dia})
+        return hecho
+
+
 # ---------------------------------------------------------------- bucle
 
-def servir(args, ias=IAS, turno=turno, reloj=time.time, dormir=time.sleep):
+def servir(args, ias=IAS, turno=turno, reloj=time.time, dormir=time.sleep, resenas=None):
     fin = reloj() + args.hasta * 3600
     ruta = LOCAL / 'carril-pausas.json'
     try:
@@ -225,6 +278,13 @@ def servir(args, ias=IAS, turno=turno, reloj=time.time, dormir=time.sleep):
     except (OSError, ValueError):
         pausas = {}
     while (quedan := fin - reloj()) > 600:
+        if resenas is not None:
+            try:
+                if hecho := resenas.paso(quedan):
+                    aviso('reseñas: ' + ', '.join(f'{accion} ({codigo})' for accion, codigo in hecho))
+                    quedan = fin - reloj()
+            except Exception as exc:  # noqa: BLE001 - las reseñas nunca paran las fichas
+                aviso(f'reseñas sin hacer: {type(exc).__name__}: {str(exc)[:200]}')
         ia = elegir(ias, pausas, reloj())
         if ia is None:
             pronto = min(p['hasta'] for p in pausas.values())
@@ -264,7 +324,7 @@ def main(argv=None):
             hilo = threading.Thread(target=publicador.vigilar, args=(parar,), daemon=True)
             hilo.start()
             try:
-                return servir(args)
+                return servir(args, resenas=Resenas(LOCAL / 'carril-resenas.json'))
             finally:
                 parar.set()
                 hilo.join(5)
