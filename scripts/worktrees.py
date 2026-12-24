@@ -46,6 +46,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gh_listas  # noqa: E402
+from ci import proceso  # noqa: E402  (git con plazo en red y árbol entero)
 
 # Sin ventana de consola por cada git/gh/powershell cuando la tarea programada corre con pythonw.
 SIN_VENTANA = {'creationflags': subprocess.CREATE_NO_WINDOW} if os.name == 'nt' else {}
@@ -68,8 +69,8 @@ ALMACEN_DIAS = float(os.environ.get('NODE_ALMACEN_DIAS', 3))
 
 
 def git(*args: str, cwd: Path = REPO, check: bool = True) -> subprocess.CompletedProcess:
-    return subprocess.run(['git', *args], cwd=cwd, capture_output=True, text=True, encoding='utf-8',
-                          errors='replace', check=check, **SIN_VENTANA)
+    return proceso.git(['git', *args], cwd=cwd, capture_output=True, text=True, encoding='utf-8',
+                       errors='replace', check=check, **SIN_VENTANA)
 
 
 def ligero(path: Path) -> None:

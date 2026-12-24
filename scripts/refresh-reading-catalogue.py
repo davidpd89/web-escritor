@@ -19,6 +19,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
 import git_estado
 import gh_listas
+from ci import proceso  # git con plazo en red y árbol entero
 import reading_cover_store as cover_store
 import reading_quarantine
 import biseccion_carga
@@ -109,7 +110,7 @@ def git(*args, root=ROOT, data=None):
                                             'GIT_HTTP_LOW_SPEED_TIME': '60'}} if red else {}
     for intento in range(1, intentos + 1):
         try:
-            return subprocess.run(['git', *args], cwd=root, check=True, capture_output=True, input=data, **extra).stdout
+            return proceso.git(['git', *args], cwd=root, check=True, capture_output=True, input=data, **extra).stdout
         except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
             if intento == intentos:
                 raise

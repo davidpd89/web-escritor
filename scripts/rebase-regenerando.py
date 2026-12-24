@@ -60,7 +60,7 @@ def clasificar(estado) -> tuple[list[str], list[str]]:
 
 
 def git(*args, check=True) -> subprocess.CompletedProcess:
-    return subprocess.run(['git', *args], cwd=ROOT, text=True, capture_output=True, check=check, encoding='utf-8')
+    return proceso.git(['git', *args], cwd=ROOT, text=True, capture_output=True, check=check, encoding='utf-8')
 
 
 def git_paths(args, paths):
