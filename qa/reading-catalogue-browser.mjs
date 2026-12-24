@@ -147,7 +147,7 @@ try {
     for (const checked of await page.locator('.catalogue-format__off.is-current').evaluateAll((els, s) => els.map(e => e.dataset.offerChecked || s), sweep)) assert.ok((Date.parse(madrid) - Date.parse(checked)) / 864e5 <= 3, `expired badge ${checked}`);
     await page.locator('[data-filter="estado"]').evaluate(el => { el.value = 'todos'; for (const t of ['input', 'change']) el.dispatchEvent(new Event(t, { bubbles: true })); });
     await openFilters(page);
-    await page.locator('[data-panel-section="precio"]').evaluate(d => { d.open = true; });
+    await page.locator('[data-facet-group="formato"]').evaluate(d => { d.open = true; });
     const discountBox = page.locator('[data-filter="descuento"]');
     if (!anyCurrent) {
       // Sin descuentos vigentes la casilla sale desactivada: es lo correcto, no hay nada que filtrar (18/12/2026).

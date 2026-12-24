@@ -58,12 +58,16 @@ def test_views_are_in_results_bar_and_channels_keep_real_invitations():
     assert 'hidden aria-label="Vista del catálogo"' in page
 
 
-def test_filters_use_one_format_and_discount_checkbox_inside_price():
+def test_price_and_discount_live_above_the_formats_in_one_group():
     page = hub()
     assert 'data-facet="edad"' not in page
     assert page.count('data-facet-group="formato"') == 1
     assert '<select hidden aria-label="Formato del precio" name="precio_formato"' in page
-    price = re.search(r'data-panel-section="precio".*?</details>', page).group(0)
+    # David, 24/12: un solo grupo «Formato y precio», con el precio arriba y los formatos debajo.
+    assert 'data-panel-section="precio"' not in page
+    price = re.search(r'data-facet-group="formato".*?</details>', page).group(0)
+    assert '<summary>Formato y precio ' in price
+    assert price.index('name="precio_min"') < price.index('name="precio_max"') < price.index('data-facet="formato"')
     assert 'type="checkbox" name="descuento" value="1"' in price
     assert 'Solo con descuento' in price
     assert 'data-panel-section="paginas"' in page
