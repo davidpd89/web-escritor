@@ -15,6 +15,9 @@ def key(value: str) -> str:
 
 
 ARTICLE_AT_END = re.compile(r'^(.+?),\s*(el|la|los|las|lo|un|una|unos|unas)$', re.I)
+# El mismo artículo pospuesto cuando detrás sigue algo: «Hobbit, el. Edición especial», «Monje, el (Nueva biblioteca…)»,
+# «Catilinarias, Las (Narrativa)». Con ARTICLE_AT_END solo se veía al final del título (24/12/2026, 50 fichas).
+ARTICULO_POSPUESTO = re.compile(r'^([^:(.,]+), (el|la|los|las|lo|un|una|unos|unas)(?=$|[:(.]| \()', re.I)
 ROMAN = re.compile(r'^(?=[ivxlc]+$)c{0,3}(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,3})$', re.I)
 SHORT_WORDS = set('de la el en un mi tu su se no lo le al es me te si ya yo ni os ha he oh ay ti da ve va'.split())
 # «!» y «?» cierran frase solo con espacio detrás: pegados a letras son una «ñ» o una tilde perdida («Espa?a» no
@@ -247,8 +250,24 @@ def tidy_title(title, proper=None):
         if key(rest.split(' ')[0]) not in proper:
             rest = rest[:1].lower() + rest[1:]
         title = moved.group(2).capitalize() + ' ' + rest
+    title = articulo_delante(title, proper)
     title = mayuscula_tras_punto(SUBTITULO_NULO.sub('', title).rstrip() or title)
     return LOWER_START.sub(lambda m: m.group(1).upper(), title)
+
+
+def articulo_delante(titulo, proper=()):
+    """«Hobbit, el. Edición…» → «El hobbit. Edición…»; igual si el artículo no va pospuesto. La inicial baja salvo que
+    el título lleve Cada Palabra En Mayúscula, abra con sigla («FE») o con un nombre propio conocido."""
+    m = ARTICULO_POSPUESTO.match(titulo) if isinstance(titulo, str) else None
+    if not m:
+        return titulo
+    cabeza = m.group(1)
+    primera, *otras = cabeza.split(' ')
+    largas = [p for p in otras if len(p) > 3]
+    de_titulo = largas and sum(p[:1].isupper() for p in largas) * 2 > len(largas)
+    if not (de_titulo or (len(primera) > 1 and primera.isupper()) or key(primera) in proper):
+        cabeza = cabeza[:1].lower() + cabeza[1:]
+    return f'{m.group(2).capitalize()} {cabeza}{titulo[m.end():]}'
 
 
 # Minúscula tras el punto que cierra una frase del título (19/12/2026, ~30 fichas publicadas): «Dc premiere. amanecer
