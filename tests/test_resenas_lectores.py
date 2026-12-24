@@ -247,6 +247,19 @@ class VariasFuentes(unittest.TestCase):
 
 
 class Config(unittest.TestCase):
+    def test_el_escaneo_no_descarga_imagenes_ni_anuncios(self):
+        enviado = {}
+
+        class Contexto:
+            def new_cdp_session(self, pagina):
+                return self
+
+            def send(self, orden, datos=None):
+                enviado[orden] = datos
+        rl.aligerar(Contexto(), object())
+        self.assertIn('*amazon-adsystem.com*', enviado['Network.setBlockedURLs']['urls'])
+        self.assertIn('Network.enable', enviado)
+
     def test_puertos_y_prompt(self):
         self.assertEqual(CFG['escaneo']['puerto'], 9295)
         self.assertIn('.edge-resenas-9295', CFG['escaneo']['perfil'])

@@ -169,6 +169,18 @@ def matar_perfil(ruta):
     subprocess.run(['powershell', '-NoProfile', '-Command', script], capture_output=True, timeout=60, check=False)
 
 
+# Solo se lee texto: ni imágenes, ni vídeo, ni anuncios (los de Goodreads llenaban 700 MB de una sola ficha, 24/12).
+SOBRA = ['*.jpg*', '*.jpeg*', '*.png*', '*.gif*', '*.webp*', '*.avif*', '*.mp4*', '*.woff*', '*amazon-adsystem.com*',
+         '*doubleclick.net*', '*googlesyndication.com*', '*googletagmanager.com*', '*google-analytics.com*',
+         '*connatix.com*', '*minutemedia*', '*criteo*', '*pubmatic.com*', '*rubiconproject.com*', '*taboola.com*']
+
+
+def aligerar(contexto, pagina):
+    cdp = contexto.new_cdp_session(pagina)
+    cdp.send('Network.enable')
+    cdp.send('Network.setBlockedURLs', {'urls': SOBRA})
+
+
 @contextmanager
 def edge_propio(cfg):
     """Edge del escaneo: lo abre si está cerrado y, si lo abrió este proceso, lo cierra entero al salir (también si
@@ -181,7 +193,8 @@ def edge_propio(cfg):
     if abierto_aqui:
         subprocess.Popen([EDGE, f'--remote-debugging-port={puerto}', f'--user-data-dir={ruta}', '--no-first-run',
                           '--no-default-browser-check', '--disable-extensions', '--disable-sync',
-                          '--disable-background-mode', '--renderer-process-limit=2', 'about:blank'],
+                          '--disable-background-mode', '--renderer-process-limit=2', '--disable-gpu', '--mute-audio',
+                          'about:blank'],
                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
                          creationflags=getattr(subprocess, 'DETACHED_PROCESS', 0))
         for _ in range(40):
@@ -199,6 +212,7 @@ def edge_propio(cfg):
         pagina = contexto.pages[0] if contexto.pages else contexto.new_page()
         for extra in contexto.pages[1:]:   # una sola pestaña
             extra.close()
+        aligerar(contexto, pagina)
         yield pagina
     finally:
         pw.stop()

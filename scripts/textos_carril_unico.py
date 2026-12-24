@@ -132,7 +132,9 @@ def turno(ia, out, horas):
     finally:
         if hijo is not None and hijo.poll() is None:
             subprocess.run(['taskkill', '/PID', str(hijo.pid), '/T', '/F'], capture_output=True, timeout=30)
-        if ia.perfil is not None and not ia.conservar:
+        if ia.conservar:
+            meta_web.vaciar_pestanas(ia.puerto)
+        elif ia.perfil is not None:
             meta_web.matar_perfil(ia.puerto)
         if previo is None:
             os.environ.pop('META_EDGE_PROFILE', None)
