@@ -3112,10 +3112,11 @@ def set_route_genres(data):
 
 def set_route_ages(books):
     """Edad recomendada de cada libro (ficha de Amazon o editorial) para el primer nivel de Infantil y juvenil; sin
-    ella, la que dice su colección (generos_jerarquia.edad_de_coleccion). Sin ninguna, «Edad sin indicar».
+    ella, la que dicen su título o su sinopsis (edad_de_texto) o su colección (edad_de_coleccion). Sin ninguna, «Edad sin
+    indicar».
     Fija también las migas de Amazon de cada libro (ROUTE_MIGAS): las dos cosas dependen de los libros validados."""
     jer = generos_jerarquia.Jerarquia()
-    ages = {b['id']: age for b in books if (age := b.get('edad_recomendada') or jer.edad_de_coleccion(b))}
+    ages = {b['id']: age for b in books if (age := b.get('edad_recomendada') or jer.edad_de_texto(b) or jer.edad_de_coleccion(b))}
     migas = {b['id']: list(b['categorias_amazon']) for b in books if b.get('categorias_amazon')}
     if ages != ROUTE_AGES or migas != ROUTE_MIGAS:
         ROUTE_AGES.clear()
