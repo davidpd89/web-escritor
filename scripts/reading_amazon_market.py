@@ -1486,6 +1486,7 @@ def audit_book(book,fetch,day):
         audible=audible_public_price(fetch,record['amazon']['audiolibro'],ficha.get('precios',{}).get('audiolibro_socio'))
         if audible:
             ficha.setdefault('precios',{})['audiolibro']=audible
+        ficha.update(audible_datos(fetch,record['amazon']['audiolibro']))  # narrador y duración: la misma ficha, ya en caché
     covers=format_covers(book,record['amazon'],asin,document,fetch)
     return {**record,'estado':'ok','portada_amazon':page_cover_url(document),**({'valoracion':rating} if rating else {}),
             **({'portadas_formato':covers} if covers else {}),
@@ -1510,6 +1511,65 @@ def audible_public_price(fetch,asin,member=None):
     if not prices or (len(prices)==1 and prices[0]==member):
         return None
     return max(prices)
+
+
+ETIQUETA_NARRADOR=re.compile(r'^(?:narrad[oa]s?\s+por|narrad(?:or|ora|ores|oras))$',re.I)
+# «Duración del título»: etiqueta real de la ficha de Audible (B0F2QYMFN3, vista el 25/12).
+ETIQUETA_DURACION=re.compile(r'^duraci[oó]n(?:\s+(?:del?\s+(?:la\s+)?)?(?:escucha|audio|audiolibro|t[ií]tulo))?$',re.I)
+DURACION_UNIDADES=re.compile(r'(\d+(?:[.,]\d+)?)\s*(horas?|hrs?|h|minutos?|mins?|min|m)(?![a-záéíóú])',re.I)
+DURACION_MAX_MIN=6000  # 100 h: más es un dato mal leído
+
+
+def duracion_minutos(texto):
+    '''«8 horas y 15 minutos» / «8 h y 15 min» / «55 minutos» / «1 hora» -> minutos (int). None si no es una duración creíble.'''
+    total,visto=0,False
+    for numero,unidad in DURACION_UNIDADES.findall(texto if isinstance(texto,str) else ''):
+        valor=float(numero.replace(',','.'))
+        total+=valor*60 if unidad.lower().startswith('h') else valor
+        visto=True
+    total=round(total)
+    return total if visto and 1<=total<=DURACION_MAX_MIN else None
+
+
+def nombres_narradores(texto):
+    '''«Narrado por: Ana Gómez, Luis Pérez y Eva Ruiz» -> nombres sin repetir.'''
+    out=[]
+    for n in re.split(r'\s*[;,]\s*|\s+y\s+',re.sub(r'^\s*narrad[oa]s?\s+por\s*:?\s*','',texto if isinstance(texto,str) else '',flags=re.I)):
+        n=' '.join(n.split())
+        if n and n not in out and len(n)<=80:
+            out.append(n)
+    return out
+
+
+def ficha_audiolibro(data):
+    '''Narradores y duración (minutos) de la ficha de un audiolibro: filas «Narrado por» / «Duración» de los detalles
+    y los nombres de la firma con papel «Narrador». {} si la página no los trae.'''
+    detalles=data.get('detalles') if isinstance(data.get('detalles'),dict) else {}
+    narradores=[]
+    for etiqueta,valor in detalles.items():
+        if isinstance(etiqueta,str) and ETIQUETA_NARRADOR.match(etiqueta.strip().rstrip(':')) and isinstance(valor,str):
+            narradores+=[n for n in nombres_narradores(valor) if n not in narradores]
+    for c in data.get('firma') or []:
+        if isinstance(c,dict) and isinstance(c.get('nombre'),str) and re.match(r'narrad',re.sub(r'[(),]','',c.get('rol') or '').strip(),re.I):
+            nombre=' '.join(c['nombre'].split())
+            if nombre and nombre not in narradores:
+                narradores.append(nombre)
+    out={}
+    if narradores:
+        out['narradores']=narradores
+    duracion=next((d for e,v in detalles.items() if isinstance(e,str) and ETIQUETA_DURACION.match(e.strip().rstrip(':'))
+                   and (d:=duracion_minutos(v))),None)
+    if duracion:
+        out['duracion_min']=duracion
+    return out
+
+
+def audible_datos(fetch,asin):
+    '''Narradores y duración de la ficha del audiolibro (la misma que lee audible_public_price). {} si no se lee.'''
+    try:
+        return ficha_audiolibro(edge_extract(fetch(f'https://www.amazon.es/dp/{asin}')))
+    except (OSError,ValueError):
+        return {}
 
 
 SPANISH_MONTHS=('enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre')
@@ -1639,6 +1699,8 @@ CAMPOS_FICHA={
                               'se enlazan (build purchase_formats); agotado y preventa, registro; el aviso visible, diseño con David',
     'histograma':'registro: reparto 5★…1★ en %; pintarlo es diseño, con David',
     'segunda_mano_centimos':'registro: «segunda mano desde»; pintarlo es diseño, con David',
+    'narradores':'libro.narradores (apply_ficha_completa) si falta; solo de la ficha del audiolibro (audible_datos)',
+    'duracion_min':'libro.duracion_audiolibro_min (apply_ficha_completa) si falta; minutos',
     'campos_nuevos':'aviso de la auditoría: detalle o carrusel que la ficha trae y aún no tiene destino aquí',
 }
 # Etiquetas de «Detalles del producto» con destino (o descarte) conocido; cualquier otra sale en campos_nuevos.

@@ -16,6 +16,8 @@ CAMPOS_LIBRO_FICHA = (
     'peso_g',               # gramos de esta edición (idem)
     'tambien_compraron',    # [id de libro del catálogo]: carrusel «Los clientes que compraron este producto también»
     'tambien_vieron',       # [id de libro del catálogo]: «… vieron este producto también» y «Libros relacionados»
+    'narradores',           # [nombre]: «Narrado por» de la ficha del audiolibro (no se pinta aún: diseño con David)
+    'duracion_audiolibro_min',  # minutos de la ficha del audiolibro (idem)
     'formatos_solo_terceros',  # {fecha, formatos: [formato]}: Amazon no los vende (solo otros vendedores): no se enlazan
 )
 
@@ -91,6 +93,12 @@ def campos_invalidos(libro):
     peso = libro.get('peso_g')
     if peso is not None and not (type(peso) is int and 10 <= peso <= 10000):
         out.append('peso_g inválido')
+    na = libro.get('narradores')
+    if na is not None and not (isinstance(na, list) and na and all(_texto(x) for x in na)):
+        out.append('narradores inválido')
+    du = libro.get('duracion_audiolibro_min')
+    if du is not None and not (type(du) is int and 1 <= du <= 6000):
+        out.append('duracion_audiolibro_min inválido')
     st = libro.get('formatos_solo_terceros')
     if st is not None and not (isinstance(st, dict) and set(st) == {'fecha', 'formatos'} and _texto(st['fecha'])
                                and isinstance(st['formatos'], list) and st['formatos'] and all(_texto(x) for x in st['formatos'])
