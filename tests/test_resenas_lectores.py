@@ -4,12 +4,14 @@ Contrato de la transformación: la reseña no copia frases de las opiniones ni d
 solapamiento de shingles medidos), es positiva, sin firma ni atribución a personas ni plataformas; si falla se
 repregunta en el MISMO chat. Build: la ficha pinta «Qué destacan los lectores» con data/reading-resenas, sin
 Review ni AggregateRating, y un fichero roto no tumba el build."""
+import contextlib
 import importlib.util
 import json
 import re
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -267,6 +269,59 @@ class Config(unittest.TestCase):
         texto = '\n'.join(CFG['prompt'])
         for clave in ('extensas', 'positivas', 'sin polémica', 'tono humano', 'detalles del libro'):
             self.assertIn(clave, texto)
+
+
+class ChatGPTCaido(unittest.TestCase):
+    """24/12: el Edge de ChatGPT estaba cerrado, cada pasada gastaba un intento y los libros quedaban aparcados."""
+
+    def pasada(self, estado, respuestas, n=5):
+        sesiones, abiertos = [], []
+
+        @contextlib.contextmanager
+        def abrir(_cfg):
+            abiertos.append(1)
+            yield 9263
+
+        def uno(item, _base, _cfg):
+            r = respuestas.pop(0)
+            if isinstance(r, Exception):
+                raise r
+            return r
+        cola = [{'id': i, 'libro': LIBRO} for i in estado]
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(rl, 'transformar_uno', uno), \
+                mock.patch.object(rl, 'copiar_sesion', lambda p, forzar=False: sesiones.append(forzar)):
+            try:
+                hechos = rl.transformar(CFG, cola, n, Path(tmp), estado, abrir=abrir)
+            except rl.SinChatGPT:
+                hechos = 'parada'
+        return hechos, sesiones, abiertos
+
+    BIEN = {'contrato': {'ok': True, 'fallos': []}, 'chat': 'u', 'parrafos': ['uno dos'], 'solape': 0}
+
+    @staticmethod
+    def libros(*ids):
+        return {i: {'escaneo': {'estado': 'ok'}} for i in ids}
+
+    def test_un_tropiezo_renueva_la_sesion_y_sigue(self):
+        estado = self.libros('a', 'b')
+        hechos, sesiones, _ = self.pasada(estado, [rl.SinChatGPT('gpt-consulta salió con 1'), self.BIEN])
+        self.assertEqual((hechos, sesiones), (['b'], [True]))
+        self.assertEqual(estado['a']['transformacion']['intentos'], 0)
+
+    def test_dos_seguidos_paran_sin_gastar_intentos(self):
+        estado = self.libros('a', 'b', 'c')
+        caida = rl.SinChatGPT('gpt-consulta salió con 1')
+        self.assertEqual(self.pasada(estado, [caida, caida, self.BIEN])[0], 'parada')
+        self.assertTrue(all(rl.pendiente(estado, i, 'transformacion') for i in 'abc'))
+
+    def test_vuelven_los_aparcados_por_el_navegador_y_no_los_del_contrato(self):
+        estado = self.libros('a', 'b')
+        estado['a']['transformacion'] = {'estado': 'error', 'intentos': 3, 'motivo': 'gpt-consulta salió con 1: x'}
+        estado['b']['transformacion'] = {'estado': 'error', 'intentos': 3, 'motivo': 'solape 0.4'}
+        self.assertEqual(self.pasada(estado, [self.BIEN])[0], ['a'])
+
+    def test_sin_libros_no_abre_el_navegador(self):
+        self.assertEqual(self.pasada({}, [])[2], [])
 
 
 class Ficha(unittest.TestCase):
