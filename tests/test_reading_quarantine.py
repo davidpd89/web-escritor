@@ -502,6 +502,30 @@ class QuarantineTest(unittest.TestCase):
         self.assertEqual(list(flagged), ['isbn-1', 'isbn-2'])
         self.assertIn('titulo_vacio', flagged['isbn-1'])
 
+    def test_held_book_that_still_breaks_a_rule_never_reenters_the_batch(self):
+        # 24/12 (run 51485895680): «A», apartado el 21/12, volvía al lote y costaba una vuelta entera de contratos.
+        apartado = clone(DATA['libros'][0])
+        apartado.update(id='isbn-apartado-de-prueba', estado='publicado', titulo='A')
+        held = [{'libro': apartado, 'categorias': [], 'motivo': 'x', 'causa': 'x', 'desde': '2026-12-21', 'intentos': 1}]
+        vistos = {}
+
+        def isolate(data, root, previous=None, held=(), today=None, flagged=None, por_libro=None):
+            vistos.update(por_libro or {})
+            return data, list(held)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / q.QUARANTINE).parent.mkdir(parents=True)
+            (root / q.QUARANTINE).write_text(json.dumps({'schema_version': 1, 'libros': held}), encoding='utf-8')
+            datos = {'libros': [], 'libro_categorias': []}
+            with unittest.mock.patch.multiple(q, REPAIRS=(), committed=lambda _r: datos, isolate=isolate, repair_restored=unittest.mock.DEFAULT,
+                                     repair_retire_vetados=unittest.mock.DEFAULT, rate_alert=lambda *_a: False,
+                                     drop_retired_pages=unittest.mock.DEFAULT), \
+                    unittest.mock.patch.object(q.catalogue_store, 'load', return_value=clone(datos)), \
+                    unittest.mock.patch('reading_taxonomy.repair_classification'), \
+                    unittest.mock.patch('reparar_en_origen.registrar_reglas_nuevas'):
+                q.apply(root, '2026-12-24')
+        self.assertIn('titulo_vacio', vistos[apartado['id']])
+
     def test_per_book_rule_retires_an_intact_published_book_even_beside_a_changed_one(self):
         # Un contrato de recuento perdona a los intactos si hay un cambiado; una regla por libro (preflagged) no.
         data = clone(DATA)
