@@ -619,13 +619,14 @@ const readingOffers = (() => {
   const discount = o => Number.isSafeInteger(o.precio_referencia_centimos) && o.precio_referencia_centimos > o.precio_centimos ? Math.round((o.precio_referencia_centimos - o.precio_centimos) / o.precio_referencia_centimos * 100) : 0;
 
   const offersFor = id => (offersIndex.get(id) || []).filter(o => fresh(o, 24));
-  // «Mejor valorados»: la misma nota de Amazon que enseña la tarjeta. A igual nota, antes la que tiene más votos; con
-  // menos de 5 votos la nota dice poco y va detrás de las demás.
+  // «Mejor valorados» junta nota y cantidad de votos (David, 24/12): un 5,0 con 30 votos no gana a un 4,8 con 4.000.
+  // Media ponderada: cada libro parte de 500 votos de 4 estrellas y los suyos mandan más cuantos más tiene.
   const amazonRating = id => ratingsIndex.get(id)?.find(r => r.fuente === 'amazon' && fresh(r, 720));
+  const weighted = r => (r.puntuacion * r.numero_valoraciones + 4 * 500) / (r.numero_valoraciones + 500);
   const byRating = (a, b) => {
     const x = amazonRating(a), y = amazonRating(b);
     if (!x || !y) return x ? -1 : y ? 1 : 0;
-    return (y.numero_valoraciones >= 5) - (x.numero_valoraciones >= 5) || y.puntuacion - x.puntuacion || y.numero_valoraciones - x.numero_valoraciones;
+    return weighted(y) - weighted(x) || y.numero_valoraciones - x.numero_valoraciones;
   };
   const ratingFor = id => (ratingsIndex.get(id) || []).find(r => fresh(r, 720));
   const madridDate = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' });
@@ -918,6 +919,20 @@ const readingOffers = (() => {
     if (target) target.focus({preventScroll: true});
     cascadeFocus = '';
   }
+  // Al quitar «Infantil y juvenil ×» la fila de grupos aparece justo debajo del cursor (y al elegir uno, sus géneros): el
+  // segundo toque de un doble clic, o el de quien repite porque la lista tarda, volvía a marcar una categoría (David,
+  // 24/12). Se ignora un toque en el mismo punto que el que acaba de cambiar la categoría, hasta 0,7 s después de pintar.
+  let routeTap = null, repeated = false;
+  const onRoute = event => event.target.closest?.('.catalogue-cascade, .catalogue-show-only--grandes');
+  root.addEventListener('pointerdown', event => {
+    repeated = Boolean(routeTap && onRoute(event) && event.timeStamp < routeTap.until && Math.hypot(event.clientX - routeTap.x, event.clientY - routeTap.y) < 24);
+  }, {capture: true, passive: true});
+  root.addEventListener('click', event => {
+    if (!event.detail || !onRoute(event)) return;
+    if (repeated) { event.preventDefault(); event.stopPropagation(); return; }
+    const tap = routeTap = {x: event.clientX, y: event.clientY, until: Infinity};
+    requestAnimationFrame(() => setTimeout(() => { tap.until = performance.now() + 700; }, 0));
+  }, true);
   // La fila de grupos es la raíz de la cascada: elegir uno deja solo ese (ya no se suman).
   await ceder();
   showOnly.forEach(s => s.addEventListener('change', () => {
@@ -1239,8 +1254,16 @@ const readingOffers = (() => {
       group.querySelector('[data-facet-selected]').textContent = chosen ? '(' + chosen + (chosen === 1 ? ' elegida)' : ' elegidas)') : barren ? '(sin libros)' : '';
       // Marcar un tipo abre «Género» con solo los suyos; marcar un género abre «Subgénero» (David, 22/12).
       // Un grupo grande de arriba abre también «Género» y «Subgénero» (como en el maquetado).
+      // Se abre una vez, al elegirla: si el lector lo cierra, no se le vuelve a abrir con cada filtro. Y al quitar la
+      // categoría se cierra lo que se abrió solo: quedaban «Género» y «Subgénero» desplegados enteros (David, 24/12).
       const parent = pick(v.tipo).length || pick(v.grande).length;
-      if (chosen || (k === 'gen' && parent) || (k === 'sub' && (pick(v.gen).length || parent))) group.open = true;
+      const wanted = Boolean(chosen || (k === 'gen' && parent) || (k === 'sub' && (pick(v.gen).length || parent)));
+      if (wanted && !('wanted' in group.dataset)) {
+        group.dataset.wanted = group.open ? '' : 'auto'; group.open = true;
+      } else if (!wanted && 'wanted' in group.dataset) {
+        if (group.dataset.wanted === 'auto' && !group.contains(document.activeElement)) group.open = false;
+        delete group.dataset.wanted;
+      }
     }
     // La fila de arriba no deja marcar un grupo sin libros con lo demás elegido.
     for (const s of showOnly) { const bs = groupBoxes(s); if (!bs.length) continue; const off = bs.every(b => b.disabled && !b.checked); if (ready && s.disabled !== off) s.disabled = off; s.closest('label')?.classList.toggle('is-empty', off); }
