@@ -181,6 +181,14 @@ def gh_despachar():
 
 
 cancelada_sin_sustituta = [False]  # lo fija esperar(): la última ejecución acabó cancelada y nada la sustituyó
+ultimas_vistas = [[]]  # lo fija esperar(): las ejecuciones de la última consulta
+
+
+def ultima_terminada(runs):
+    """La última ejecución terminada (sin contar canceladas ni saltadas), o None."""
+    terminadas = [r for r in runs if r.get('status') not in ACTIVOS and r.get('conclusion') not in
+                  ('cancelled', 'skipped', None, '')]
+    return max(terminadas, key=lambda r: r.get('createdAt') or '', default=None)
 
 
 def esperar(consulta=gh_runs, dormir=time.sleep, reloj=time.monotonic, imprimir=print, espera_min=ESPERA_MIN):
@@ -191,6 +199,7 @@ def esperar(consulta=gh_runs, dormir=time.sleep, reloj=time.monotonic, imprimir=
         try:
             runs = consulta()
             situacion, run = estado(runs)
+            ultimas_vistas[0] = runs
         except Exception as exc:  # noqa: BLE001 - gh caído o sin el flujo: como antes
             imprimir(f'::warning::Sin estado de {FLUJO} ({exc}): la carga sigue.')
             return None
@@ -224,6 +233,14 @@ def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejec
                      else None)
     if sin_comprobar and queda_otro_reloj(entorno, ahora) and diferir(sin_comprobar, entorno, imprimir):
         return 0
+    if final is not None and final[0] == 'en_curso':
+        # Carga 51485895680 (24/12): tras 27 min esperando una comprobación que acabó roja, salió otra en curso y la
+        # carga siguió sin mirar el rojo. Con una en curso, la última terminada roja se repite sobre este HEAD.
+        previa = ultima_terminada(ultimas_vistas[0])
+        if previa is not None and previa.get('conclusion') != 'success':
+            imprimir(f'{FLUJO} en curso (run {final[1].get("databaseId")}) y la anterior terminada en rojo '
+                     f'(run {previa.get("databaseId")}): repito sus contratos.')
+            final = ('rojo', previa)
     if final is None or final[0] == 'en_curso':
         return 0
     situacion, run = final

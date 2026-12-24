@@ -120,6 +120,20 @@ class MainVerdeTest(unittest.TestCase):
                                             entorno={'MAIN_VERDE_YA_ESPERADO': 'true'})
         self.assertEqual((rc, t), (1, 0), 'un main rojo sigue parando la carga')
 
+    def test_en_curso_con_la_anterior_roja_repite_sus_contratos(self):
+        """Carga 51485895680 (24/12): otra comprobación en curso no tapa el rojo de la anterior terminada."""
+        en_curso = [run(3, status='in_progress', conclusion=''), run(2, conclusion='failure'), run(1)]
+        rc, salida, llamadas, _ = self.comprobar([en_curso], firmas=['tests/test_roto.py'],
+                                                 entorno={'MAIN_VERDE_YA_ESPERADO': 'true'})
+        self.assertEqual((rc, len(llamadas)), (1, 1))
+        self.assertIn('anterior terminada en rojo', salida)
+        rc, _, llamadas, _ = self.comprobar([en_curso], firmas=['tests/test_roto.py'], rcs={'test_roto.py': 0},
+                                            entorno={'MAIN_VERDE_YA_ESPERADO': 'true'})
+        self.assertEqual((rc, len(llamadas)), (0, 1), 'si ya pasa sobre este HEAD, la carga sigue')
+        rc, _, llamadas, _ = self.comprobar([[run(3, status='in_progress', conclusion=''), run(2)]],
+                                            entorno={'MAIN_VERDE_YA_ESPERADO': 'true'})
+        self.assertEqual((rc, llamadas), (0, []), 'con la anterior verde no repite nada')
+
     def test_el_workflow_pasa_la_espera_hecha(self):
         wf = (ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8')
         paso = wf.split('name: Main must pass its contracts', 1)[1].split('- name:', 1)[0]
