@@ -464,6 +464,14 @@ def apply_ficha_completa(book, record, ficha, asins):
     # ya estaba no se pisa; si es el mismo que dice la ficha y le faltaba la fuente, se le pone.
     fuente = {'origen': 'amazon_ficha_firma', 'url': f"https://www.amazon.es/dp/{record['asin']}",
               'fecha': str(record['fecha'])[:10]} if record.get('asin') and record.get('fecha') else None
+    narradores = ficha.get('narradores')
+    if not book.get('narradores') and isinstance(narradores, list) and narradores and all(isinstance(n, str) and n.strip() for n in narradores):
+        book['narradores'] = [n.strip() for n in narradores]
+        puestos.append('narradores')
+    duracion = ficha.get('duracion_min')
+    if not book.get('duracion_audiolibro_min') and type(duracion) is int and 1 <= duracion <= 6000:
+        book['duracion_audiolibro_min'] = duracion
+        puestos.append('duracion_audiolibro')
     for campo in ('traductores', 'ilustradores', 'otros_papeles'):
         valor = ficha.get(campo)
         if not (isinstance(valor, list) and valor):
