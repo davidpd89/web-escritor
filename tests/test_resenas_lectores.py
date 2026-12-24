@@ -96,6 +96,17 @@ class Contrato(unittest.TestCase):
         texto[2] = 'En el puerto, los personajes aportan calidez. ' + texto[2]  # en mitad del párrafo no es molde
         self.assertFalse(any('plantilla' in f for f in rl.contrato(texto, LIBRO, [OPINION], CFG)[0]))
 
+    def test_t23_especialmente_repetido_y_atractivos_de_molde_fallan(self):
+        """t23 (25/12): «especialmente» sale 32 veces en los 80 párrafos de 15 de las 16 reseñas guardadas."""
+        fallos, _ = rl.contrato(parrafos(extra=' Es especialmente cálida. Resulta especialmente fresca. Y especialmente breve.'), LIBRO, [OPINION], CFG)
+        self.assertTrue(any('especialmente' in f for f in fallos), fallos)
+        fallos, _ = rl.contrato(parrafos(extra=' Es especialmente cálida. Y especialmente breve.'), LIBRO, [OPINION], CFG)
+        self.assertFalse(any('especialmente' in f for f in fallos), fallos)
+        texto = parrafos()
+        texto[1] = 'Uno de los grandes atractivos de la novela es el viento. ' + texto[1]
+        fallos, _ = rl.contrato(texto, LIBRO, [OPINION], CFG)
+        self.assertTrue(any('plantilla' in f for f in fallos), fallos)
+
     def test_longitud_y_formato(self):
         self.assertTrue(any('palabras' in f for f in rl.contrato(['Breve.'] * 4, LIBRO, [], CFG)[0]))
         self.assertTrue(rl.contrato('no es una lista', LIBRO, [], CFG)[0])

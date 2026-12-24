@@ -101,6 +101,16 @@ class ValidateTest(unittest.TestCase):
         self.assertEqual(len(text['faq']), 2)  # fuera la de comprar
         self.assertEqual([f['url'] for f in text['fuentes']], ['https://es.wikipedia.org/wiki/Ana_P%C3%A9rez', 'https://www.destino.es/ana'])
 
+    def test_t23_texto_que_habla_de_la_web_o_de_sus_fichas_es_error(self):
+        """t23 (25/12): unos 160 textos de autor describen el proceso («en el catálogo español», «según las fichas»)."""
+        for frase in ('La saga disponible en el catálogo español forma parte de su obra.', 'Nació en Uruguay, según las fichas de autor de sus libros.',
+                      'Las obras recogidas en esta web son pocas.', 'Consta en las fichas consultadas.'):
+            self.assertTrue(rat.SOBRE_LA_WEB.search(frase), frase)
+            _, errors = rat.validate(PAYLOAD, answer(intro=INTRO + ' ' + frase), year=2026)
+            self.assertTrue(any(e.startswith('intro: habla de la web') for e in errors), (frase, errors))
+        for frase in ('Su catálogo incluye cuentos ilustrados.', 'Amplió su catálogo con una colección infantil.', 'Publica en el catálogo de Grijalbo.'):
+            self.assertFalse(rat.SOBRE_LA_WEB.search(frase), frase)
+
     def test_promotion_links_and_short_bio_are_errors(self):
         _, errors = rat.validate(PAYLOAD, answer(intro=INTRO + ' Una autora imprescindible.', biografia='Corta en https://x.es'), year=2026)
         self.assertTrue(any(e.startswith('intro: valoración') for e in errors))

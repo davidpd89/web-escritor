@@ -102,6 +102,22 @@ INTERCAMBIABLE = re.compile(
     r'sin\s+(?:añadir|sumar)\s+peso|peso\s+(?:adicional|añadido)|durante\s+(?:los|sus)\s+desplazamientos|biblioteca\s+personal|'
     r'consultas?\s+repetidas?|(?:facilita|permite)\s+su\s+conservación|intereses?\s+distint\w+\s+de|'
     r'alejad[ao]s?\s+de\s+(?:las\s+preferencias\s+de\s+)?quien|frente\s+a\s+quienes?\s+busca', re.I)
+# 25/12 (t23, lectura de 60 fichas recientes + n-gramas de 6 palabras sobre los 28.256 libros): el texto habla de la
+# ficha o del catálogo en vez de informar («recoge Kindle entre los formatos disponibles», «la única edición registrada»,
+# «no figuran variantes en el catálogo»: 5.710 libros), vuelca la fecha ISO tal cual («2026-09-17»: 7.184) y repite
+# «se lleva entero en el móvil» (542). Como INTERCAMBIABLE, se rechaza solo en lo nuevo (validate_text): sobre lo guardado
+# retiraría miles de textos de golpe.
+FICHA_FUENTE = re.compile(
+    r'\b(?:la|esta|su) ficha\b|\bfichas? (?:de|del) (?:amazon|la editorial|sus editoriales)\b|'
+    r'\b(?:en|este|nuestro) cat[aá]logo\b|\bcat[aá]logo (?:no )?(?:recoge|registra|incluye|muestra|indica)\b|'
+    r'\bentre los formatos disponibles\b|\b(?:no )?(?:constan?|figuran?|registra) (?:kindle|tapa|audiolibro|otras|variantes|ediciones)\b|'
+    r'\b(?:único formato|formato|edición|presentación|opción) registrad[oa]\b|\búnica (?:edición|opción) registrada\b|'
+    r'\bcatalogad[oa]s? en la web\b', re.I)
+FECHA_ISO = re.compile(r'\b(?:19|20)\d\d-\d\d-\d\d\b')
+MOVIL_PLANTILLA = re.compile(r'\bse lleva (?:entero )?en el m[oó]vil\b', re.I)
+# «los 422 páginas», «estos 272 páginas»: concordancia rota al pegar la cifra de la ficha (45 libros). Pocos casos y
+# error inequívoco: se aplica también a lo guardado (validate_block).
+PAGINAS_CONCORDANCIA = re.compile(r'\b(?:los|unos|estos|esos|aquellos) \d[\d.]* páginas\b', re.I)
 # 23/12 (plan D4 de posicionamiento, tarea 3, PR #2727): frases inferidas del título o del formato, consensos sin fuente
 # y experiencia de lectura que nadie de la web ha tenido. Es el patrón de «contenido escalado» que más pesa en las
 # 28.256 fichas con módulos IA. Como APERTURA_GASTADA e INTERCAMBIABLE, se rechaza en lo nuevo (validate_text) y no en
@@ -992,6 +1008,8 @@ def validate_block(p, x, legado=False):
         errors.append('habla de las fuentes en vez de informar: ' + meta.group(0).lower())
     if tell := AI_TELLS.search(plain):
         errors.append('muletilla: ' + tell.group(0).lower())
+    if cifra := PAGINAS_CONCORDANCIA.search(plain):
+        errors.append(f'concordancia: «{cifra.group(0)}» (las N páginas, no los N páginas)')
     if TAXONOMY.search(plain):
         errors.append('nombra las categorías del catálogo: explica el parecido para el lector (tema, tono, público, autoría)')
     if x['modulo'] == 'lecturas_afines' and not linked(p, text):
@@ -1091,6 +1109,10 @@ def validate_text(p, t):
             problems = [f'empieza con una fórmula gastada («{gastada.group(0)}»): abre con el dato propio de este libro']
         if not problems and (comodin := INTERCAMBIABLE.search(x['texto'])):
             problems = [f'«{comodin.group(0)}» vale para cualquier libro o es un descarte obvio: usa un dato propio de este']
+        if not problems and (ficha := FICHA_FUENTE.search(sin_titulos(p, x['texto'])) or FECHA_ISO.search(x['texto'])
+                             or MOVIL_PLANTILLA.search(x['texto'])):
+            problems = [f'«{ficha.group(0)}» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe '
+                        'el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha']
         if not problems and (inferida := inferencia(sin_titulos(p, x['texto']))):
             problems = [f'{inferida[0]}: «{inferida[1]}» deduce del título o del formato, o atribuye opiniones o lecturas '
                         'sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío']

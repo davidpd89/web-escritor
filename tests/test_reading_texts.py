@@ -244,6 +244,32 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertNotIn('INTERCAMBIABLE', valid)
         self.assertIn('INTERCAMBIABLE.search', src[src.index('def validate_text'):src.index('def extract_json')])
 
+    def test_t23_ficha_fecha_iso_y_movil_se_rechazan_en_lo_nuevo_y_la_concordancia_tambien_en_lo_guardado(self):
+        """t23 (25/12): medido en los 28.256 libros, 4.927 hablan de la ficha o del catálogo, 7.184 vuelcan la fecha ISO y
+        542 repiten «se lleva entero en el móvil». Se rechazan solo en validate_text (no retiran lo publicado). «los 422
+        páginas» (45 libros) es un error inequívoco y entra también en validate_block."""
+        for frase in ('Harpercollins recoge también Kindle entre los formatos disponibles.', 'Es la única edición registrada para este título.',
+                      'No figuran variantes digitales en el catálogo.', 'Es el formato que recoge la ficha de esta edición.',
+                      'No consta Kindle ni audiolibro.', 'No figuran Kindle ni audiolibro.'):
+            self.assertTrue(texts.FICHA_FUENTE.search(frase), frase)
+        for frase in ('Se publicó el 17 de septiembre de 2026 en tapa blanda.', 'Kindle figura entre los formatos de Penguin.',
+                      'El catálogo de Penguin incluye otras novelas.', 'Tiene 320 páginas en tapa dura.'):
+            self.assertFalse(texts.FICHA_FUENTE.search(frase), frase)
+        self.assertTrue(texts.FECHA_ISO.search('Su fecha editorial es 2026-09-17.'))
+        self.assertFalse(texts.FECHA_ISO.search('ISBN 9788466381147, 592 páginas.'))
+        self.assertTrue(texts.MOVIL_PLANTILLA.search('En Kindle se lleva entero en el móvil.'))
+        self.assertTrue(texts.MOVIL_PLANTILLA.search('Se lleva en el móvil.'))
+        for frase in ('Plaza & Janés distribuye estos 272 páginas.', 'Es la opción para los 422 páginas de esta obra.'):
+            self.assertTrue(texts.PAGINAS_CONCORDANCIA.search(frase), frase)
+        for frase in ('Sus 296 páginas se leen de una sentada.', 'Las 272 páginas en tapa blanda.', 'Los 3 tomos suman 900 páginas.'):
+            self.assertFalse(texts.PAGINAS_CONCORDANCIA.search(frase), frase)
+        src = (ROOT / 'scripts/reading-texts.py').read_text(encoding='utf-8')
+        valid = src[src.index('def valid_blocks'):src.index('def title_forms')]
+        for nombre in ('FICHA_FUENTE', 'FECHA_ISO', 'MOVIL_PLANTILLA'):
+            self.assertNotIn(nombre, valid)
+            self.assertIn(nombre + '.search', src[src.index('def validate_text'):src.index('def extract_json')])
+        self.assertIn('PAGINAS_CONCORDANCIA.search', src[src.index('def validate_block'):src.index('def cleaned')])
+
     def test_frases_inferidas_del_informe_d4_se_rechazan_en_lo_nuevo(self):
         """Plan D4 (PR #2727, tarea 3): las frases reales del informe y sus normas 2-4 (inferencias desde el título o el
         formato, consensos sin fuente, primera persona de experiencia) se rechazan con su tipo. Lo ya guardado no se
