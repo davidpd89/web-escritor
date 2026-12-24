@@ -35,6 +35,13 @@ JS = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
 CSS = (ROOT / 'assets/reading-catalogue.css').read_text(encoding='utf-8')
 
 
+class EstadoVacio(unittest.TestCase):
+    def test_sin_cuaderno_y_con_quitar_filtros(self):
+        self.assertNotIn('href="/cuaderno/#lecturas">Explorar las guías de lectura', SOURCE)
+        self.assertIn('data-catalogue-clear-all>Quitar filtros</button>', SOURCE)
+        self.assertIn("root.querySelector('[data-catalogue-clear-all]')?.addEventListener('click', clearAll)", JS)
+
+
 class CabeceraMovil(unittest.TestCase):
     def test_iconos_en_la_linea_del_titulo(self):
         bloque = CSS[CSS.index('(fila 002'):]
