@@ -699,6 +699,9 @@ PENDING_KEEP = 4  # claves vivas a la vez: una por versión de código en marcha
 # Lo que decide el payload y el validador además del catálogo: si cambia el código, la caché no vale.
 PENDING_CODE = ('scripts/reading-texts.py', 'scripts/build-reading-catalogue.py', 'scripts/check-copy-tildes.py',
                 'scripts/reading_taxonomy.py')
+# El código que corre es el que se leyó al arrancar: mirando el disco en cada llamada, un proceso de antes de un
+# despliegue guardaba sus cuentas con la clave del código nuevo y los turnos siguientes las daban por buenas (25/12).
+CODIGO_AL_ARRANCAR = [(ROOT / rel).read_bytes() if (ROOT / rel).exists() else rel.encode() for rel in PENDING_CODE]
 
 
 _HUELLA = {}
@@ -709,9 +712,8 @@ def pending_key(data):
     if _HUELLA.get('data') is not data:  # un catálogo nuevo es otro objeto; recorrer sus 50 MB costaba 5 s por lote
         _HUELLA.update(data=data, sha=hashlib.sha256(json.dumps(data, ensure_ascii=False, sort_keys=True).encode()))
     digest = _HUELLA['sha'].copy()
-    for rel in PENDING_CODE:
-        path = ROOT / rel
-        digest.update(path.read_bytes() if path.exists() else rel.encode())
+    for codigo in CODIGO_AL_ARRANCAR:
+        digest.update(codigo)
     return digest.hexdigest()[:24]
 
 
@@ -1113,7 +1115,10 @@ def validate_block(p, x, legado=False):
     """Errores de un bloque; las cifras y los nombres tienen que estar en las evidencias que el propio bloque cita.
 
     Con `legado` (lo ya guardado: valid_blocks, saved_summary) valen también los módulos retirados y las evidencias
-    de antes del 23/12 («categorias» de IA): endurecer la entrada no retira de golpe lo publicado."""
+    de antes del 23/12 («categorias» de IA): endurecer la entrada no retira de golpe lo publicado.
+    25/12: los afines cambian con cada carga (se recalculan entre todo el catálogo) y no entran en la huella del libro.
+    Volver a exigir los de hoy a un texto escrito con los de ayer marcó ~12.000 fichas buenas para repetir, las cuatro
+    IA se reescribían unas a otras y la web perdía ese bloque: lo que depende de los afines se mira solo al entrar."""
     allowed = {m['modulo'] for m in p['modulos_permitidos']}
     evidence = p['evidencias']
     if legado and p.get('legado'):
@@ -1142,7 +1147,8 @@ def validate_block(p, x, legado=False):
         errors.append(f'concordancia: «{cifra.group(0)}» (las N páginas, no los N páginas)')
     if TAXONOMY.search(plain):
         errors.append('nombra las categorías del catálogo: explica el parecido para el lector (tema, tono, público, autoría)')
-    if x['modulo'] == 'lecturas_afines' and not linked(p, text):
+    afines_de_entonces = legado and x['modulo'] == 'lecturas_afines'
+    if x['modulo'] == 'lecturas_afines' and not afines_de_entonces and not linked(p, text):
         errors.append('no nombra ningún título de afines_catalogo')
     cited = ' '.join(as_text(evidence[k]) for k in keys)
     if x['modulo'] == 'lecturas_afines':  # nombrar un afín trae su título y su autoría aunque no cite afines_catalogo
@@ -1158,7 +1164,7 @@ def validate_block(p, x, legado=False):
         frase = next((' '.join(w[i:i + COPY_WORDS]) for i in range(len(w)) if tuple(w[i:i + COPY_WORDS]) in copiadas), '')
         errors.append(f'copia {COPY_WORDS} palabras seguidas de la sinopsis' + (f' («{frase}»)' if frase else ''))
     numbers = set(re.findall(r'\d+', text)) - set(re.findall(r'\d+', cited + ' ' + own))
-    if numbers:
+    if numbers and not afines_de_entonces:
         errors.append('cifras sin respaldo: ' + ', '.join(sorted(numbers)))
     spans = title_spans(p, text)
     claims = {m.group(0).lower() for m in CLAIMS.finditer(text) if not any(a <= m.start() and m.end() <= b for a, b in spans)}
@@ -1172,7 +1178,7 @@ def validate_block(p, x, legado=False):
     names = {m.group(0) for m in re.finditer(r'[A-ZÁÉÍÓÚÑ][\wáéíóúñü]+', text)
              if (before := text[:m.start()].rstrip()) and before[-1] not in '.!?¿¡«"(:\n'}
     unknown = sorted(n for n in names if n.lower() not in known | GENERIC_NAMES)
-    if unknown:
+    if unknown and not afines_de_entonces:
         errors.append('nombres sin respaldo: ' + ', '.join(unknown[:5]))
     return errors
 
@@ -1324,7 +1330,7 @@ def answer_label(ids):
 
 def save_results(payloads, rows, state, out=OUT, origen='chatgpt-web'):
     by_id = {r.get('id'): r for r in rows if isinstance(r, dict)}
-    saved = rejected = 0
+    saved = rejected = repetidos = 0
     for p in payloads:
         entry = state.setdefault(p['id'], {})
         h = source_hash(p)
@@ -1347,11 +1353,14 @@ def save_results(payloads, rows, state, out=OUT, origen='chatgpt-web'):
         blocks = merged if blocks and (len(merged) > len(kept) or repaired) else []
         if not blocks:  # se reintenta con los motivos hasta MAX_ATTEMPTS
             rejected += 1
+            repetidos += not errors
             continue
         record = {'id': p['id'], 'familia': p['familia'], 'bloques': blocks,
                   'descartados': errors, 'version': VERSION, 'encargo': ENCARGO, 'fuente_hash': h, 'origen': origen}
         write_json(out / (p['id'] + '.json'), record)
         saved += 1
+    if repetidos:  # trabajo doble entre carriles, no mala calidad
+        print(f'  {repetidos} válidos, pero ya había uno igual de completo guardado', flush=True)
     return saved, rejected
 
 
