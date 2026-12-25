@@ -40,7 +40,7 @@ Todo sale de los libros del día de la web (`/recomendaciones/`), a las 11:30 ho
 - **Avisos entre canales.** `anuncios` en `data/communities.json` publica un aviso una sola vez por canal entre dos fechas.
 - «Ofertas de hoy» y «Los más votados» se retiraron (canales borrados en Telegram y Discord).
 - Descripción del libro: la sinopsis si la hay; si no, la ficha de la edición (`edition_note`: formato, páginas y cómo la clasifica la editorial).
-- Discord: onboarding con dos preguntas de géneros (ficción y no ficción; Discord admite 12 opciones por pregunta). Cada género abre su canal libro a libro y su resumen, y cada canal se puede silenciar por separado.
+- Discord: onboarding con dos preguntas de géneros (ficción y no ficción; desde diciembre de 2026 admite 50 respuestas por pregunta). `#kindle` y `#audiolibros` son canales predeterminados. Ningún envío menciona a nadie: no prometer menciones en los textos. Cada género abre su canal libro a libro y su resumen, y cada canal se puede silenciar por separado.
 
 ### Configuración privada
 
