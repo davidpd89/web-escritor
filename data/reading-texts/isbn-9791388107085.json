@@ -4,44 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flora Tortosa, detective privada, investiga la desaparición del Cristo Negro de la concatedral de Cáceres tras la muerte de una niña. Loli Galeano cruza ese robo con la tragedia de los Orellana-Clemente y la cercanía de la Semana Santa.",
+      "texto": "Aficionados a la novela negra con trasfondo religioso y escenario local encuentran en El ebanista del Cristo Negro un misterio ambientado en la concatedral de Cáceres. Loli Galeano plantea una pesquisa discreta a cargo de la detective privada Flora Tortosa antes de la llegada de la Semana Santa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "autores",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Semana Santa se acerca mientras el cabildo catedralicio busca discreción ante la prensa. Las leyendas sobre el Crucificado alimentan el miedo de los devotos durante la investigación.",
+      "texto": "La desaparición del Cristo Negro tras la muerte de una niña obliga al cabildo catedralicio a encargar una investigación que no trascienda a la prensa. El caso mezcla el robo de la talla con la tragedia de la familia Orellana-Clemente y las leyendas que rodean a la imagen durante siglos.",
       "evidencias": [
+        "genero_amazon",
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Sargantana publica El ebanista del Cristo Negro en tapa blanda con 304 páginas. No hay Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gideon Falls. Edición integral. Libro 1. La leyenda del granero negro (Sillón Orejero) gira en torno a un granero sobrenatural que siembra muerte y locura. El ebanista del Cristo Negro plantea en cambio un robo en la concatedral de Cáceres investigado por Flora Tortosa.",
+      "texto": "Respecto a Caso: El novato: Serie del inspector Paco López, mantiene la investigación de un delito en una ciudad española concreta, pero cambia el cadáver de Cartagena por el robo de una talla sacra. Con Gideon Falls. Edición integral. Libro 1. La leyenda del granero negro comparte el peso de una maldición, aunque aquí el conflicto gira en torno a una pesquisa policial y familiar.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
+        "isbn-9791399322002",
         "isbn-9791387927714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6d466f8aeede4b7",
-  "origen": "meta-web"
+  "fuente_hash": "59c49a9906554769",
+  "origen": "gemini-web"
 }

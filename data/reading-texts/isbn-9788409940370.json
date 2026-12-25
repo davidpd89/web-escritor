@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cayetana Alonso Fernandez une misterio y narrativa juvenil en Donde el recuerdo aprende a mentir. El recuerdo que miente, anunciado en el título, marca el conflicto para lectores jóvenes. La clasificación juvenil delimita el público al que se dirige la historia.",
+      "texto": "Jóvenes de 14 a 17 años atraídos por el suspense psicológico hallan en Donde el recuerdo aprende a mentir una novela de 205 páginas. El detonante es una libreta con letra propia que registra pensamientos antes de ocurrir.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "titulo"
+        "titulo",
+        "edad_recomendada",
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "205 páginas tiene la tapa blanda de Francisco Alonso González para Donde el recuerdo aprende a mentir. Cayetana Alonso Fernandez también lo ofrece en Kindle, en castellano. No hay tapa dura ni audiolibro entre las opciones.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientada a la franja de 14 a 17 años, gira en torno a la manipulación mental y la pérdida de confianza en la propia memoria. La idea de que alguien borre o altere recuerdos sostiene la tensión del relato.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La duda sobre la identidad y el origen de los secretos mueve una trama centrada en páginas que no encajan. Cada apunte inesperado desplaza la pregunta desde qué sucedió hacia quién interviene en la mente del narrador.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En relación con Porqué Tú: Algunas respuestas es mejor no encontrarlas., comparte la sospecha sobre recuerdos que no cuadran y silencios ocultos, pero aquí el eje recae en la escritura previa de la libreta. Frente a Los diarios de Emily the Strange. Los días perdidos, abandona el tono de personaje excéntrico para centrarse en el thriller psicológico.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409965977",
+        "isbn-9791388042959"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d1b58b49f5968f0",
-  "origen": "meta-web"
+  "fuente_hash": "2db669e33c01f339",
+  "origen": "gemini-web"
 }

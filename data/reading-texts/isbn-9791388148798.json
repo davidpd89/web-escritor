@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trescientas ocho páginas sostienen Las cuatro gotas, una propuesta de Félix Rozno situada en el cruce entre misterio, narrativa contemporánea y aventuras. El título encaja con lectores que buscan intriga de largo aliento en castellano.",
+      "texto": "Lectores de intriga con humor negro siguen en Las cuatro gotas a un asalariado madrileño cuya rutina salta por los aires. Félix Rozno construye una primera novela coral donde una vieja obsesión arrastra a media docena de personajes desquiciados.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "idioma"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para Las cuatro gotas, con 308 páginas en la edición de UNO Editorial. Publicada el 2026-11-25, no figura acompañada de edición digital ni de cubierta rígida en el catálogo.",
+      "modulo": "encaje_documentado",
+      "texto": "Esta ficción combina acción, aventura y humor bajo el prisma de una trama donde nada ocurre por azar. El conflicto nace cuando un padre de familia corriente persigue una meta disparatada que amenaza con arruinar su vida.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente al tono de comedia negra y venganza de Con uñas y dientes, aquí el detonante es el regreso de una fijación personal en clave de misterio. Tampoco comparte el componente sobrenatural de Detective Flory en el misterio de los juegos perdidos, pese a moverse en la intriga.",
+      "evidencias": [
+        "afines_catalogo",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388163746",
+        "isbn-9791388436581"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ea70845560f21b3",
+  "fuente_hash": "d72e137200ac4fd9",
   "origen": "gemini-web"
 }

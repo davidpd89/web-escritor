@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "John Williams (Música) se centra en John Williams como figura del ámbito musical. Conrado Xalabarder firma esta obra para lectores adultos interesados en el estudio de la música y de sus protagonistas, dentro de la colección identificada como Música.",
+      "texto": "Las bandas sonoras de John Williams constituyen el objeto de estudio de John Williams (Música), de Conrado Xalabarder. El libro explica cómo funcionan sus temas musicales dentro de películas como Star Wars, Indiana Jones y E.T. Está orientado a lectores adultos interesados en la composición cinematográfica y en las relaciones entre música, narración e imagen.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Redbook publica John Williams (Música) en tapa blanda, con 272 páginas en castellano. Esta edición de la obra de Conrado Xalabarder está fechada el 25 de noviembre de 2026 y corresponde al formato impreso recogido para el título.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El análisis de los leitmotivs permite estudiar cómo John Williams construye asociaciones musicales dentro de sus películas. Conrado Xalabarder examina sus colaboraciones con Steven Spielberg y George Lucas, además de composiciones menos conocidas y su influencia sinfónica. El volumen incorpora códigos QR para acceder a bandas sonoras y materiales complementarios relacionados con las obras estudiadas.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La música en Jerez entre 1900 y 1936 (Historia de la Música Andaluza) comparte con John Williams (Música) el estudio de la música dentro de un contexto cultural concreto. José David Guillén Monje sitúa su investigación en Jerez durante las primeras décadas del siglo XX; Conrado Xalabarder se concentra en las partituras cinematográficas de John Williams y sus recursos narrativos. Uno delimita un periodo y un lugar; el otro sigue la obra de un compositor.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
         "autores",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411318822"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72bb456efdf8f1d1",
+  "fuente_hash": "c6d71e36a424357f",
   "origen": "copilot-web"
 }

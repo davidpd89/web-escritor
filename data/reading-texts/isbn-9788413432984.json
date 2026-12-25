@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Infantil y poético, El baile diminuto (Poesía Ilustrada) agrupa textos breves de María José Ferrada sobre arañas, avispas, hormigas, polillas, grillos, mariquitas y libélulas. Sus 36 páginas presentan composiciones en verso pensadas para lectura compartida en voz alta.",
+      "texto": "Araña, avispa, hormiga, polilla, grillo, mariquita y libélula aparecen en poemas de María José Ferrada sobre el campo. Con 36 páginas, cada insecto recibe una composición breve con lenguaje metafórico.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Kalandraka Editora publica esta tirada de 36 páginas en español con ilustraciones de Sole Poirot elaboradas mediante collage. El volumen reúne las composiciones poéticas en una encuadernación de tapa dura.",
+      "texto": "Kalandraka Editora recupera El baile diminuto (Poesía Ilustrada) en una nueva edición fechada el 26 de noviembre de 2026. Sole Poirot aporta ilustraciones en collage para ese desfile de insectos.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion",
+        "titulo",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el único formato de El baile diminuto (Poesía Ilustrada) en este catálogo, con 36 páginas editadas por Kalandraka. La encuadernación rígida sostiene las composiciones de collage de Sole Poirot sin alternativa en rústica ni digital.",
+      "modulo": "lecturas_afines",
+      "texto": "Vientos verdes Genias de la poesía Antología ilustrada reúne a muchas poetas, entre ellas María José Ferrada, mientras que este poemario concentra la mirada en insectos concretos. Uno funciona como antología amplia y el otro como recorrido por el campo en 36 páginas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399026931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "032ad215e93b1e1b",
-  "origen": "gemini-web"
+  "fuente_hash": "9febfaa19f1dd6d8",
+  "origen": "meta-web"
 }

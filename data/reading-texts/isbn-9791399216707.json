@@ -1,29 +1,40 @@
 {
   "id": "isbn-9791399216707",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que busquen un volumen breve de Laura Sam, y no encaja con quien prefiera novela extensa o consulta enciclopédica. Con 96 páginas en edición de Caniche Editorial, se adapta a lecturas concentradas o a quien descubra a la autora. Quienes busquen manuales o narrativa de trama cerrada no encontrarán ese registro.",
+      "texto": "Meditación diaria y tratamiento con antidepresivos marcan el punto de partida de Laura Sam en estos poemas. Quien busque escritura sobre miedo, memoria e identidad encontrará un proceso registrado en 96 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción impresa indicada es tapa blanda, con 96 páginas fáciles de transportar en mochila o bolso. Su extensión contenida la hace manejable para leer en sesiones cortas o regalar como volumen compacto. No figura edición digital ni de audio en este catálogo.",
+      "modulo": "encaje_documentado",
+      "texto": "Subir la dosis: 23 nace de líneas escritas tras sentarse en silencio cada día durante meses. El silencio, la incertidumbre y los límites del lenguaje articulan una poesía de observación interior.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Afuera de mi adentro: Volamos como pájaros sin nido también trabaja el repliegue hacia el silencio interior. Laura Sam lo vincula de forma concreta a la meditación y a los antidepresivos tras un quebranto.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798982531001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "482ad4b7f35f4e3e",
-  "origen": "gemini-web"
+  "fuente_hash": "a4670765c1b92cc0",
+  "origen": "meta-web"
 }

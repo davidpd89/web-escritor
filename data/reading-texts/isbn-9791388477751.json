@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Federico Quintana González concentra el misterio de Cuando el monstruo sonrie en 88 páginas publicadas por Editorial Numancia. Quien busca una lectura de misterio muy breve, frente a novelas de varios cientos de páginas, tiene aquí ese monstruo que sonríe como centro del título.",
+      "texto": "Una investigación sobre abusos y setenta denuncias falsas sitúa Cuando el monstruo sonrie en la novela policiaca para adultos. El inspector Federico Quintana debe esclarecer unos hechos relacionados con la destrucción de una vida, en una trama ambientada en Gran Canaria que combina investigación y consecuencias personales.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Numancia edita a Federico Quintana González solo en tapa blanda para Cuando el monstruo sonrie. El volumen tiene 88 páginas en castellano, con fecha de 25 de noviembre de 2026, sin Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Setenta denuncias falsas constituyen una pieza central de la investigación que desarrolla Federico Quintana en Gran Canaria. El inspector utiliza un cuaderno negro para reconstruir unos hechos atravesados por el abuso, las dificultades burocráticas y el daño personal. Cuando el monstruo sonrie plantea un conflicto policial inspirado en una experiencia real, con la búsqueda de la verdad como eje narrativo.",
       "evidencias": [
-        "editorial",
-        "autores",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinos en la niebla y Cuando el monstruo sonrie parten de situaciones que exigen esclarecer hechos graves. En la obra de José Luis Córdoba, Rosa cuestiona que la muerte de su pareja fuese accidental; en la de Federico Quintana González, un inspector investiga setenta denuncias falsas y una situación de abuso en Gran Canaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410983427"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1059897b44a0f27",
-  "origen": "meta-web"
+  "fuente_hash": "51891bc2a4e74b4f",
+  "origen": "copilot-web"
 }

@@ -4,50 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre los 2 y los 6 años, Vainilla queda apartada de la fiesta de Ramón porque ciertos alimentos pueden dañarla. Mery Ros centra el cuento en esa exclusión y en buscar una celebración con todos dentro.",
+      "texto": "A los hogares y aulas que trabajan la convivencia entre los 2 y 6 años, este tercer título de Mis corazones molones: Alergias y emociones ofrece un relato sobre exclusión. La ausencia de Vainilla en la fiesta del león Ramón acerca las alergias alimentarias sin rodeos.",
       "evidencias": [
+        "titulo",
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Letra Minúscula publicó este volumen de 44 páginas el 9 de diciembre de 2026 con ilustraciones de Javier Fernández. Al final suma un apartado para adultos centrado en acompañar las emociones ante las alergias.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Vainilla y Ramón protagonizan un álbum de 44 páginas para niños de 2 a 6 años, con unas medidas de 13.97 × 0.28 × 21.59 cm y 109 g. Lila y Carlitos observan desde unas rocas cómo la alergia alimentaria deja a Vainilla fuera del cumpleaños. Javier Fernández ilustra este número 3 de 3 de Mis corazones molones: Alergias y emociones, pensado para familia o aula.",
+      "texto": "Con 44 páginas, 13.97 × 0.28 × 21.59 cm y 109 g, se ajusta a lectores de 2 a 6 años. Está disponible en tapa blanda dentro de Mis corazones molones: Alergias y emociones desde el 9 de diciembre de 2026.",
       "evidencias": [
-        "sinopsis_editorial",
         "numero_paginas",
         "edad_recomendada",
         "medidas_y_peso",
-        "saga_amazon"
+        "formatos_disponibles",
+        "saga_amazon",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La casa de muñecas de Gabby. Libro de cartón - Fiesta sorpresa de cumpleaños (Pequeñas manitas) también gira en torno a una fiesta de cumpleaños infantil. Vainilla y sus alergias alimentarias convierte esa fiesta en un problema de inclusión por la comida que puede dañar a Vainilla.",
+      "texto": "Junto a El picnic de Birdie comparte el motivo de la comida entre animales y la seguridad alimentaria, pero aquí el conflicto nace de no haber sido invitado. Con El ingrediente secreto coincide en la atención a las emociones, aunque lo ubica en un cumpleaños del bosque.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448872625"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Javier Fernández ilustra el volumen 3 de Mis corazones molones: Alergias y emociones, firmado por Mery Ros. Al final, las familias cuentan con orientaciones para acompañar a niños alérgicos cuando se sienten apartados.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon",
-        "autores"
+        "isbn-9788409876471",
+        "isbn-9798168239264"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: «mochila» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "415e5fa69e0adcfe",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

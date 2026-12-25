@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Albertine desaparecida y El tiempo recuperado cierran el volumen IV de En busca del tiempo perdido, de Marcel Proust. Quien ya recorre esa saga tiene aquí 680 páginas con esos dos títulos.",
+      "texto": "El cuarto volumen de En busca del tiempo perdido, de un total de cuatro según la serie, reúne Albertine desaparecida y El tiempo recuperado. Marcel Proust exige venir de los tomos anteriores para seguir al narrador tras la marcha de Albertine.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Marcel Proust reúne Albertine desaparecida y El tiempo recuperado en Alba Editorial en tapa dura y en Kindle. Este volumen IV impreso alcanza 680 páginas; el Kindle ofrece los mismos dos títulos sin ese tomo en tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "París durante la Primera Guerra Mundial marca el tramo final, mientras el olvido desplaza a los celos en la primera parte. La lectura se centra en cómo cambian los personajes y en la idea del libro que el narrador quiere escribir.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Por la senda de Guermantes (Literaturas) es el tercer volumen y sitúa al Narrador en un mundo social previo a esta pérdida. A la sombra de las muchachas en flor (En busca del tiempo perdido 2) (Literaturas) queda todavía más atrás en la secuencia de Albertine.",
+      "evidencias": [
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788420456355",
+        "isbn-9788410299290",
+        "isbn-9788466360999"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7e6b9bfb35d1618",
+  "fuente_hash": "8efe2cf5650f3adf",
   "origen": "meta-web"
 }

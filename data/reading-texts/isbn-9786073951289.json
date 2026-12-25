@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 744 páginas bajo la autoría de Andrés Manuel López Obrador, este volumen atiende a quienes buscan lectura extensa sobre poder y política en castellano. Publicado el 2026-11-26, suma interés para lectores de historia y ensayo.",
+      "texto": "Andrés Manuel López Obrador presenta Pueblo como complemento de Grandeza y sustento del Humanismo Mexicano. Son 744 páginas sobre la Cuarta Transformación desde 2018 y la política neoliberal anterior.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En rústica, el ejemplar alcanza 744 páginas con el sello citado en la ficha, y además se ofrece en Kindle y audiolibro. Quien priorice pantalla o escucha dispone de esas vías frente al impreso en castellano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Independencia de México, Reforma, Revolución Mexicana y presidentes del siglo XX ordenan el recorrido histórico. Cierra con la Cuarta Transformación y el gobierno de Claudia Sheinbaum.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gaza en crisis: Un análisis clave para entender los orígenes de la ocupación de Palestina (Best Seller | No Ficción), de Noam Chomsky, analiza otro conflicto, no doscientos años de República mexicana. Revista de occidente 546: Encuentros de Mexico y España reúne varios autores frente a la tesis única del Humanismo Mexicano.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387871376",
+        "isbn-9788409930371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63c22082126e761a",
-  "origen": "gemini-web"
+  "fuente_hash": "26fe38e6a9f13551",
+  "origen": "meta-web"
 }

@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Saïda aparece entre paréntesis en El efecto dominó (Saïda), de Sra Rosario Fernández Zúñiga, clasificado en misterio y narrativa contemporánea. Quien busca misterio en castellano se encuentra con 320 páginas y esa referencia a Saïda como pista principal del título.",
+      "texto": "Lectores de novela negra de proximidad siguen en El efecto dominó a Saïda, una mossa en prácticas destinada a su propio barrio. Es la primera y única entrega registrada de la serie Saïda, firmada por Sra Rosario Fernández Zúñiga y publicada por Amazon KDP.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "saga_amazon",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Amazon KDP publica El efecto dominó (Saïda) únicamente en tapa blanda. Son 320 páginas en la edición de Sra Rosario Fernández Zúñiga, sin Kindle registrado.",
+      "modulo": "encaje_documentado",
+      "texto": "El caso enfrenta a la investigadora con una excompañera de instituto denunciada por su madre tras un ingreso de urgencias, en una obra que figuró en el puesto 657 de Ficción negra en Amazon el 24 de diciembre de 2026. Al misterio policial se suma la presión de una familia y un prometido contrarios a su vocación.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "autores",
-        "formatos_disponibles"
+        "genero_amazon",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Su investigación policial contemporánea se distancia del crimen histórico ambientado en 1857 de Benbécula. En lugar de la estructura coral y de larga distancia de Estuche Dicker, concentra el conflicto en una agente novata que patrulla su entorno cercano.",
+      "evidencias": [
+        "afines_catalogo",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388412165",
+        "isbn-9788466396714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e712cc405f0b056d",
-  "origen": "meta-web"
+  "fuente_hash": "d5826a3f324be184",
+  "origen": "gemini-web"
 }

@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las tradiciones legendarias, las curiosidades históricas y los enigmas de España. Su planteamiento ensayístico encaja menos con quienes buscan una novela de fantasía o una narración de aventuras.",
+      "texto": "Brujas condenadas, espectros y objetos malditos de la tradición oral española son el material de J. V. Donaire. Quien busque folclore peninsular contado como crónica, entre aldeas gallegas y ciudades andalusíes, encuentra aquí ese territorio.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 268 páginas y ofrece una encuadernación rígida para conservar el ejemplar o regalarlo. La versión Kindle permite realizar consultas y continuar la lectura desde dispositivos compatibles sin transportar el volumen físico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Milagros inquietantes y enigmas sin resolver se ordenan como relatos de la España secreta, no como estudio académico de fuentes. El 24 de diciembre de 2026 figuraba en el puesto 196 de Fantasía histórica ficción y en el 492 de Historia social y cultural.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "mas_vendidos_amazon",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia moral de la España contemporánea; de 1808 a nuestros días recorre España desde la ética y los sentimientos, mientras Donaire se detiene en leyendas y misterios olvidados. Amor y sexo en España contado para escépticos (Historia) sigue otro hilo temático, de la prehistoria al cibersexo del siglo XXI.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419018892",
+        "isbn-9788408326441"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "147fa037535a6243",
-  "origen": "chatgpt-web"
+  "fuente_hash": "359b6302746858cb",
+  "origen": "meta-web"
 }
