@@ -27,6 +27,7 @@ EXTRACTOR = Path(__file__).with_name('amazon_edge_extraer.js')
 CARGA_S = 45          # tope de espera a que la ficha termine de cargar
 ARRANQUE_S = 40       # tope de espera a que un Edge recién lanzado abra su puerto
 ENTERA_S = 12         # tope de espera a los bloques que solo cargan al bajar por la ficha
+PAGINAS_POR_PESTANA = 100  # como el barrido: la misma pestaña todo el día llegó a 619 MB en 7 h (25/12)
 OCUPADO_S = 90        # un Edge que escucha y no contesta se espera tanto antes de tratarlo como colgado
 SW_SHOWMINNOACTIVE = 7
 EXTRA_FLAGS = []      # opciones propias de quien reutiliza el lanzador (el barrido quita imágenes, GPU...)
@@ -224,6 +225,7 @@ class Lector:
         self.ws = None
         self.tab = None
         self.n = 0
+        self.paginas = 0  # cargadas en la pestaña actual
         self.extractor = EXTRACTOR.read_text(encoding='utf-8')
 
     def __enter__(self):
@@ -243,6 +245,7 @@ class Lector:
             self.tab = crear_pestana_fondo()
             _PROPIAS.add(self.tab['id'])
             self.ws = websocket.create_connection(self.tab['webSocketDebuggerUrl'], timeout=CARGA_S, suppress_origin=True)
+            self.paginas = 0
             self.send('Page.enable')
             minimizar(self)
             # 25/12: con la ventana minimizada cada movimiento de ratón esperaba 5 s a un fotograma que no llega (15 s
@@ -266,6 +269,17 @@ class Lector:
         except (OSError, ValueError):  # /json/close responde texto plano, no JSON
             pass
         self.ws = self.tab = None
+
+    def renovar(self):
+        """Cambia de pestaña para soltar la memoria acumulada. Abre la nueva antes de cerrar la vieja: si fuera la
+        única, cerrarla primero cerraría Edge entero."""
+        vieja = Lector.__new__(Lector)
+        vieja.ws, vieja.tab = self.ws, self.tab
+        self.ws = self.tab = None
+        try:
+            self.abrir()
+        finally:
+            vieja.cerrar()
 
     def send(self, method, params=None):
         self.n += 1
@@ -302,6 +316,9 @@ class Lector:
             time.sleep(random.uniform(0.02, 0.05))
 
     def cargar(self, url):
+        if self.paginas >= PAGINAS_POR_PESTANA:
+            self.renovar()
+        self.paginas += 1
         self.send('Page.navigate', {'url': url})
         limite = time.time() + CARGA_S
         time.sleep(0.4)

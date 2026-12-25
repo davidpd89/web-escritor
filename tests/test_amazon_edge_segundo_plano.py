@@ -80,5 +80,32 @@ class SegundoPlano(unittest.TestCase):
         self.assertEqual(cerradas, ['/json/close/vieja'])
 
 
+class PestanaNueva(unittest.TestCase):
+    def test_cambia_de_pestana_y_abre_antes_de_cerrar(self):
+        pasos, numeros = [], iter(range(1, 9))
+        ws_mod = mock.MagicMock()
+        ws_mod.create_connection.side_effect = lambda *a, **k: mock.MagicMock()
+
+        def crear():
+            tid = f'T{next(numeros)}'
+            pasos.append(f'abre {tid}')
+            return {'id': tid, 'webSocketDebuggerUrl': 'ws://x'}
+
+        def json_falso(path, method='GET'):
+            pasos.append(path)
+        lector = amazon_edge.Lector()
+        with mock.patch.dict(sys.modules, {'websocket': ws_mod}), mock.patch.object(amazon_edge, '_json', json_falso), \
+                mock.patch.object(amazon_edge, 'lanzar_edge'), mock.patch.object(amazon_edge, 'limpiar_blancas'), \
+                mock.patch.object(amazon_edge, 'crear_pestana_fondo', crear), \
+                mock.patch.object(amazon_edge, 'PAGINAS_POR_PESTANA', 2), mock.patch.object(amazon_edge.time, 'sleep'), \
+                mock.patch.object(lector, 'send'), mock.patch.object(lector, 'evaluar', return_value='complete'):
+            lector.abrir()
+            for _ in range(5):
+                lector.cargar('https://www.amazon.es/dp/X')
+        self.assertEqual(pasos, ['abre T1', 'abre T2', '/json/close/T1', 'abre T3', '/json/close/T2'])
+        self.assertEqual(lector.tab['id'], 'T3')
+        self.assertEqual(lector.paginas, 1)
+
+
 if __name__ == '__main__':
     unittest.main()
