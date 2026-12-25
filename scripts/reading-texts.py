@@ -130,7 +130,13 @@ MOVIL_PLANTILLA = re.compile(r'\bse lleva (?:entero )?en el m[oó]vil\b', re.I)
 # que nombrar a quien lee. Solo a la entrada: lo ya publicado se renueva cuando le toca.
 NOMBRA_LECTOR = re.compile(r'lector|quien|niñ|famil|aficionad|seguidor|estudi|profesional|adolescen|j[oó]ven|peques|pequeñ|p[uú]blic|'
                            r'personas|interesa|docent|profesor|padres|madres|amantes|fans|curios|principiant|opositor|creyent|adult|'
-                           r'viajer|cociner|investigador', re.I)
+                           r'viajer|cociner|investigador|alumn|especialist|directiv|comit[eé]s|\w{4,}(?:istas|[oó]log[oa]s)\b|'
+                           # La forma de recomendar vale para cualquier oficio: «Para abogados que…», «Dibujantes que… encontrarán
+                           # aquí», «Conviene a…». La lista sola devolvía los textos más concretos (16 de 92 de Meta, 25/12).
+                           # «Para salvar a su hermana» y «Para Laura» son trama.
+                           r'conviene|recom[ie]+nd|corresponde al?\b|(?:encontrar[áa]n?|encuentran?|tienen?) aqu[ií]|'
+                           r'(?:[uú]til|pensad[oa]s?|dirigid[oa]s?|orientad[oa]s?|indicad[oa]s?) (?:para|al?)\b|'
+                           r'^\W*(?-i:Para (?!que\b|\w+[aei]r(?:se|l[aeo]s?|me|te|nos)?\b)[a-záéíóúñ])', re.I)
 NUMERAL = re.compile(r'^\d|cient|ient[oa]s$|veinti|dieci|enta$|inta$|einte|^(?:mil|un[oa]?|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)$')
 # 25/12: el tono y los temas que da la IA al leer la sinopsis. No se muestran: sirven para juntar libros parecidos.
 TONOS = ('divertido', 'inquietante', 'emotivo', 'reconfortante', 'oscuro', 'reflexivo', 'romántico', 'trepidante',
