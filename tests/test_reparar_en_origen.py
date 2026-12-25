@@ -363,7 +363,7 @@ class SinopsisRepetidaEntreAutores(unittest.TestCase):
     @staticmethod
     def libro(isbn, titulo, autores, texto, fuente, estado='publicado'):
         return {'id': f'isbn-{isbn}', 'isbn13': isbn, 'estado': estado, 'titulo': titulo, 'autores': autores,
-                'sinopsis_completa': texto, 'sinopsis_breve': texto[:130] + '…', 'sinopsis_tipo': 'extracto_editorial',
+                'sinopsis_completa': texto, 'sinopsis_breve': texto if len(texto) <= 130 else texto[:130] + '…', 'sinopsis_tipo': 'extracto_editorial',
                 'sinopsis_fuente_url': f'https://www.todostuslibros.com/libros/{fuente}_979-13-88495-38-0'}
 
     def lote_real(self):

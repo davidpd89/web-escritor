@@ -46,6 +46,17 @@ class DisplayTitleTest(unittest.TestCase):
             with self.subTest(titulo=titulo):
                 self.assertEqual(display_title(titulo), titulo)
 
+    def test_quita_numero_de_coleccion_suelto(self):
+        # 25/12/2026, revisión lectora: la fuente ya quitó la colección y el número quedó en el H1 (268 títulos).
+        casos = {'En alas de la canción: 136': 'En alas de la canción', 'Cimbra: 1318': 'Cimbra',
+                 'La última vanguardia rusa: Antología: 1326': 'La última vanguardia rusa: Antología'}
+        for original, esperado in casos.items():
+            with self.subTest(original=original):
+                self.assertEqual(display_title(original), esperado)
+        for titulo in ('Berlín. La caída: 1945', 'Black Bird Academy: 1', 'ISO 9001:2015', 'Mi vida en 2024: 2025'):
+            with self.subTest(titulo=titulo):
+                self.assertEqual(display_title(titulo), titulo)
+
     def test_quita_numero_de_coleccion_e_isbn_final(self):
         # 22/12: ~4 000 títulos mostrados acababan en «: N» (número dentro de la colección recortada) y 12 en el ISBN.
         casos = {
@@ -58,9 +69,9 @@ class DisplayTitleTest(unittest.TestCase):
             # La colección que se nombra en el título es la saga: el número se queda.
             'Rosa y el gato Rosalino: 12 (Rosa y el gato Rosalino)': 'Rosa y el gato Rosalino: 12',
             'Trono de cristal: 1 (Trono de cristal)': 'Trono de cristal: 1',
-            # Sin grupo detrás no hay nada que recortar.
-            'Cimbra: 1318': 'Cimbra: 1318',
-            'Madrid, línea 6: 549': 'Madrid, línea 6: 549',
+            # Sin grupo detrás, el número de colección suelto también se quita (25/12/2026, revisión lectora).
+            'Cimbra: 1318': 'Cimbra',
+            'Madrid, línea 6: 549': 'Madrid, línea 6',
             # Tomo repetido por la fuente.
             "Assassin's creed. Forgotten temple 05: 5": "Assassin's creed. Forgotten temple 05",
             'Planeta Manga: Alfa nº 01: 1 (Universo Planeta Manga)': 'Planeta Manga: Alfa nº 01',

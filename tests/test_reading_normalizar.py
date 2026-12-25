@@ -102,6 +102,51 @@ class NormalizarTest(unittest.TestCase):
         self.assertEqual(n.normalizar([b]), 0)
         self.assertEqual(b['sinopsis_completa'], texto)
 
+    def test_sello_sin_razon_social_ni_espanol(self):
+        # 25/12/2026, revisión lectora: «Editorial Planeta Mexicana S.a. de C.v.» en la ficha pública (~170 fichas).
+        casos = {'Editorial Planeta Mexicana S.a. de C.v.': 'Editorial Planeta Mexicana',
+                 'Ediciones Universidad de Navarra, S.a.': 'Ediciones Universidad de Navarra',
+                 'Mondriana, S.l.u.': 'Mondriana', 'Rapitbook SL': 'Rapitbook', 'Saco Roto S. L.': 'Saco Roto',
+                 'Nova Editorial Moll, S.l.,': 'Nova Editorial Moll', 'Vintage Espanol': 'Vintage Español'}
+        for sucio, limpio in casos.items():
+            with self.subTest(sucio=sucio):
+                b = libro(editorial=sucio, edicion=f'Tapa blanda · {sucio}',
+                          descripcion_breve=f'Coraline, de Neil Gaiman. Edición de {sucio} en castellano.')
+                self.assertGreater(n.normalizar([b]), 0)
+                self.assertEqual(b['editorial'], limpio)
+                self.assertEqual(b['edicion'], f'Tapa blanda · {limpio}')
+                self.assertIn(f'Edición de {limpio} en castellano', b['descripcion_breve'])
+                self.assertEqual(n.normalizar([b]), 0, 'idempotente')
+        for bien in ('Ra-ma S.a. Editorial y Publicaciones', 'Ediciones Saldaña, S.a. Sello: Iki', 'Ediciones SM', 'Salamandra'):
+            with self.subTest(bien=bien):
+                b = libro(editorial=bien)
+                n.normalizar([b])
+                self.assertEqual(b['editorial'], bien)
+
+    def test_textos_de_ficha(self):
+        self.prueba('edicion', 'Tapa dura sin s/cub. (cartoné) · Destino', 'Tapa dura sin sobrecubierta (cartoné) · Destino')
+        self.prueba('descripcion_breve', 'Grand Blue, de Kenji Inoue. Edición de Planeta Cómic en castellano, en rústica sin '
+                    'solapas con s/cub.. Consta de 208 páginas.', 'Grand Blue, de Kenji Inoue. Edición de Planeta Cómic en '
+                    'castellano, en rústica sin solapas con sobrecubierta. Consta de 208 páginas.')
+        self.prueba('descripcion_breve', '¿Mi mamá tuvo la culpa?, de Ana María Hoyos V.. Edición de Vergara en castellano.',
+                    '¿Mi mamá tuvo la culpa?, de Ana María Hoyos V. Edición de Vergara en castellano.')
+        self.prueba('sinopsis_breve', 'Cinco facciones. Cinco futuros.…', 'Cinco facciones. Cinco futuros.')
+        for bien in ('Y entonces llegó la noche…', 'Un viaje... con suspense', '«El Príncipe»…'):
+            with self.subTest(bien=bien):
+                b = libro(sinopsis_breve=bien)
+                n.normalizar([b])
+                self.assertEqual(b['sinopsis_breve'], bien)
+
+    def test_conjuncion_en_nombre_de_autor(self):
+        b = libro(autores=['Cayetano Vidal Y Valenciano'], descripcion_breve='Obras, de Cayetano Vidal Y Valenciano. Edición de X.')
+        self.assertGreater(n.normalizar([b]), 0)
+        self.assertEqual(b['autores'], ['Cayetano Vidal y Valenciano'])
+        self.assertEqual(b['descripcion_breve'], 'Obras, de Cayetano Vidal y Valenciano. Edición de X.')
+        self.assertEqual(n.normalizar([b]), 0, 'idempotente')
+        b = libro(autores=['Y. Kim', 'Ana Y'])
+        n.normalizar([b])
+        self.assertEqual(b['autores'], ['Y. Kim', 'Ana Y'])
+
     def test_el_catalogo_real_apenas_cambia(self):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         libros = copy.deepcopy(data['libros'][::10])
