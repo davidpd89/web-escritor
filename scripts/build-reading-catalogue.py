@@ -905,14 +905,17 @@ def tags(cats, compact=False, limit=None):
 
 
 ISO_DATE = re.compile(r'\b(\d{4})-(\d{2})-(\d{2})\b')
+# «el idioma indicado es es.», «en idioma es bajo el ISBN…»: el texto copió el código del dato (25/12/2026, ~60 fichas).
+IDIOMA_EN_CODIGO = re.compile(r'(\bidioma(?: de esta edición| indicado| registrado)?(?: es|,|:)?) es(?=[.,;]|$| (?:y|e|con|bajo|sin) )')
 
 
 def human_dates(text):
-    """«Publicación editorial: 2023-07-18» → «18 de julio de 2023»: la carga guardaba la fecha ISO en la descripción."""
+    """«Publicación editorial: 2023-07-18» → «18 de julio de 2023»: la carga guardaba la fecha ISO en la descripción.
+    Y «el idioma es es» → «el idioma es castellano»."""
     def long(m):
         year, month, day = (int(x) for x in m.groups())
         return f'{day} de {MONTHS_ES[month]} de {year}' if 1 <= month <= 12 and 1 <= day <= 31 else m.group(0)
-    return ISO_DATE.sub(long, text)
+    return IDIOMA_EN_CODIGO.sub(lambda m: m.group(1) + ' castellano', ISO_DATE.sub(long, text))
 
 
 def synopsis(b):
