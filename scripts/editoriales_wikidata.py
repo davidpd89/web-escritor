@@ -58,6 +58,12 @@ def wikidata_url(slug, root=ROOT):
     return _CACHE[clave].get(slug, {}).get('url', '')
 
 
+def web_oficial(slug, root=ROOT):
+    """Web oficial (P856) de una editorial emparejada y confirmada, o ''. Se pinta solo si el control la dio por viva."""
+    wikidata_url(slug, root)
+    return _CACHE[str(Path(root) / 'data/editoriales-wikidata.json')].get(slug, {}).get('web', '')
+
+
 def descargar():
     req = urllib.request.Request(ENDPOINT + '?' + urllib.parse.urlencode({'query': QUERY, 'format': 'json'}), headers={'User-Agent': UA})
     filas = json.load(urllib.request.urlopen(req, timeout=180))['results']['bindings']
@@ -111,6 +117,10 @@ def emparejar_datos(entidades, editoriales, libros):
         e = por_qid[qid]
         resultado[slug] = {'qid': qid, 'url': f'https://www.wikidata.org/wiki/{qid}', 'nombre_wikidata': e['nombre'],
                            'grupo_wikidata': e['grupo'], 'confirmado_por': via}
+        # La web oficial (P856) viaja con el emparejado: 25/12, 144 sellos con más de 20 libros salían sin otra fuente
+        # que una tienda teniéndola en Wikidata. Solo https (la ficha no enlaza http) y solo de entidades confirmadas.
+        if re.match(r'https://[^\s<>"]+$', e.get('web') or ''):
+            resultado[slug]['web'] = e['web']
     return resultado, sin_confirmar, sin_candidato
 
 
