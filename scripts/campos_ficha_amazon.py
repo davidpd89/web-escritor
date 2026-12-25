@@ -35,7 +35,8 @@ LENGUAS = {
     'finlandes': 'fi', 'fines': 'fi', 'griego': 'el', 'griego antiguo': 'grc', 'hungaro': 'hu', 'rumano': 'ro', 'bulgaro': 'bg', 'croata': 'hr', 'serbio': 'sr',
     'esloveno': 'sl', 'ucraniano': 'uk', 'arabe': 'ar', 'hebreo': 'he', 'hindi': 'hi', 'persa': 'fa', 'vietnamita': 'vi',
     'tailandes': 'th', 'indonesio': 'id', 'estonio': 'et', 'leton': 'lv', 'lituano': 'lt', 'islandes': 'is', 'latin': 'la',
-    'ucraniana': 'uk', 'tamil': 'ta', 'escoces': 'sco', 'frisio': 'fy', 'afrikaans': 'af', 'bosnio': 'bs', 'breton': 'br'}
+    'ucraniana': 'uk', 'tamil': 'ta', 'escoces': 'sco', 'frisio': 'fy', 'afrikaans': 'af', 'bosnio': 'bs', 'breton': 'br',
+    'gales': 'cy', 'malayalam': 'ml', 'marati': 'mr'}
 _ASIN = re.compile(r'[A-Z0-9]{10}')
 
 

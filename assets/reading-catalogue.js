@@ -503,7 +503,8 @@ const readingOffers = (() => {
   const indexCards = list => {
     cards = list; cardsEpoch++;
     cards.forEach((card, i) => { card.order = i; });
-    hasDiscounts = cards.some(card => card.dataset.formatDiscounts);
+    // Antes de bajar el índice solo están las tarjetas de esta página: lo que hay en todo el catálogo lo dice el HTML.
+    hasDiscounts = 'catalogueDiscounts' in root.dataset || cards.some(card => card.dataset.formatDiscounts);
     searchWarm = null; searchWarmed = false;
   };
   // Texto de búsqueda de cada tarjeta preparado a trozos antes de la primera búsqueda escrita (24/12): apply() lo
@@ -629,7 +630,7 @@ const readingOffers = (() => {
     }
   }
   // Los de Amazon, en orden alfabético (los grandes, en su orden fijo): el del JSON.
-  const FIXED_ORDER = ['grupo', 'edad', 'formato', ...ROUTE_KEYS];
+  const FIXED_ORDER = ['grupo', 'edad', 'formato', 'idioma', ...ROUTE_KEYS];
   const ROUTE_FACETS = ROUTE_KEYS.filter(k => FACETS.includes(k));
   const pick = x => Array.isArray(x) ? x : x ? [x] : [];
   let market = { offers: [], ratings: [], sales_ranks: [] };
