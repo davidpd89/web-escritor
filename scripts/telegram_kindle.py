@@ -1,4 +1,4 @@
-"""Selección diaria del canal «Libros Kindle gratis y ofertas»: corre en el PC y lanza el publicador de GitHub.
+"""Selección diaria del canal «Ebooks gratis y ofertas»: corre en el PC y lanza el publicador de GitHub.
 
 Los canales de libros con más público en español viven de esto: 159.435 suscriptores el que solo da Kindle gratis, frente
 a 3-15 en nuestros canales de novedades (t.me, 25/12/2026). Amazon da la lista de los más descargados gratis en una

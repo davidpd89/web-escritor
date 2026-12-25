@@ -32,7 +32,7 @@ Todo sale de los libros del día de la web (`/recomendaciones/`), a las 11:30 ho
 | Próximos lanzamientos: los 7 días siguientes, cada lunes, sin repetir | «Próximos lanzamientos» (por invitación) | `#proximos-lanzamientos` | `digest`, semanal (lunes) |
 | Un canal por género (23), libro a libro | un canal por grupo `temas` | categoría «POR GÉNERO» | `books`, diario |
 | Resumen por género (23), un mensaje | — | categoría «RESUMEN POR GÉNERO», `#<genero>-resumen` | `digest`, diario |
-| Libros Kindle: 3 gratis y 2 ofertas, por la tarde | `libros_kindle_gratis` | `#kindle` | formato `kindle` |
+| Libros Kindle: 3 gratis y 2 ofertas, por la tarde | `ebooks_gratis_ofertas` | `#ebooks-gratis` | formato `kindle` |
 | Audiolibros nuevos en Audible, hasta 5 al día | `audiolibros_gratis_es` | `#audiolibros` | formato `audiolibros`, diario |
 
 - **Reparto por la categoría de la web.** `scripts/canales_comunidad.py` (`canal_de`) lleva cada libro al canal de su primera ruta de `data/reading-amazon-rutas.json` (subgénero, género o tipo), según `rutas` de cada grupo en `data/communities.json`. Las `categories` antiguas quedan de respaldo. El botón de la ficha usa la misma función, así que lleva al canal donde sale el libro.
@@ -40,7 +40,7 @@ Todo sale de los libros del día de la web (`/recomendaciones/`), a las 11:30 ho
 - **Avisos entre canales.** `anuncios` en `data/communities.json` publica un aviso una sola vez por canal entre dos fechas.
 - «Ofertas de hoy» y «Los más votados» se retiraron (canales borrados en Telegram y Discord).
 - Descripción del libro: la sinopsis si la hay; si no, la ficha de la edición (`edition_note`: formato, páginas y cómo la clasifica la editorial).
-- Discord: onboarding con dos preguntas de géneros (ficción y no ficción; desde diciembre de 2026 admite 50 respuestas por pregunta). `#kindle` y `#audiolibros` son canales predeterminados. Ningún envío menciona a nadie: no prometer menciones en los textos. Cada género abre su canal libro a libro y su resumen, y cada canal se puede silenciar por separado.
+- Discord: onboarding con dos preguntas de géneros (ficción y no ficción; desde diciembre de 2026 admite 50 respuestas por pregunta). `#ebooks-gratis` y `#audiolibros` son canales predeterminados. Ningún envío menciona a nadie: no prometer menciones en los textos. Cada género abre su canal libro a libro y su resumen, y cada canal se puede silenciar por separado.
 
 ### Configuración privada
 
@@ -48,6 +48,7 @@ Todo sale de los libros del día de la web (`/recomendaciones/`), a las 11:30 ho
 - `READING_TELEGRAM_CHANNELS_EXTRA_JSON` (`{"channels": [...]}`, misma forma) guarda los canales añadidos desde el 25/12/2026: un alta no obliga a reescribir el secreto grande, que no tiene copia.
 - El ciclo escribe en el registro qué grupos de Telegram están guardados por `@nombre`: esos dejan de recibir si el canal pasa a privado o cambia de nombre.
 - Telegram admite 10 canales con nombre público por cuenta (20 con Premium). Están los 10 usados; el resto entra por enlace de invitación. El 25/12/2026 «Próximos lanzamientos» y «Ensayo» cedieron el suyo a Kindle y Audiolibros, que son los que más se buscan.
+- **Sin marcas de Amazon en los nombres.** Las políticas de Afiliados (Requisitos de Participación, 1(g)) prohíben «Kindle», «Amazon» o «Audible» en el nombre, enlace o icono de un canal o grupo; en el texto de los mensajes sí se puede decir. El id interno `kindle` no se ve. Cada canal nuevo con enlaces se declara en la lista de sitios de Afiliados (máximo 50).
 - **Dos enlaces por mensaje en Kindle y Audiolibros**, en este orden: el alta de la prueba gratis (`scripts/pruebas_amazon.py`) y el libro. Llevan el mismo `tag` y Amazon los paga por separado. Sin precio en los audiolibros: el del catálogo puede tener días.
 - El worker lee `data/communities.json` de `main`: **mergear antes de actualizar el secreto** si este nombra grupos nuevos, o el ciclo falla en `resolve_groups`.
 - Nunca guardar en el repositorio tokens de bot, `chat_id` privados ni URLs de webhook.

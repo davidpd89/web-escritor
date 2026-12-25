@@ -51,7 +51,8 @@ AVATARS = {
     "ciencia": (["CIENCIA"], 230),
     "estudio": (["ESTUDIO"], 88),
     "ocio": (["VIAJES", "Y OCIO"], 168),
-    "kindle": (["KINDLE", "GRATIS"], 48),
+    # Sin marcas de Amazon en nombre, enlace ni icono: políticas de Afiliados, Requisitos de Participación, 1(g).
+    "kindle": (["EBOOKS", "GRATIS"], 48),
     "audiolibros": (["AUDIO", "LIBROS"], 285),
 }
 # Terror y thriller más oscuros: se distinguen de sus vecinos y encajan con el género.
