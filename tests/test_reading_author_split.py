@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 sys.path.insert(0, str(ROOT / "tests"))
 from contrato_libros import incumplen  # noqa: E402
-from reading_intake_core import AUTORES_UNIFICADOS, author_index, canonical_authors, split_authors, unify_spellings  # noqa: E402
+from reading_intake_core import AUTORES_UNIFICADOS, author_index, canonical_authors, display_author_page, split_authors, unify_spellings  # noqa: E402
 
 
 class AuthorVariantsTest(unittest.TestCase):
@@ -226,8 +226,10 @@ class AuthorSplitTest(unittest.TestCase):
         ocupadas = {clave(b, b["autores"]) for b in libros}
         fijo.update({b["id"]: b["autores"] for b in libros
                      if fijo[b["id"]] != b["autores"] and clave(b, fijo[b["id"]]) in ocupadas - {clave(b, b["autores"])}})
+        # «Anna MILBOURNE» y «Anna Milbourne» se pintan igual y enlazan la misma ficha: no son dos personas (25/12).
+        vista = lambda autores: [display_author_page(n) for n in autores]  # noqa: E731
         incumplen("una persona por autor", {b["id"]: f'{b["autores"]} -> {fijo[b["id"]]}'
-                                            for b in libros if fijo[b["id"]] != b["autores"]})
+                                            for b in libros if vista(fijo[b["id"]]) != vista(b["autores"])})
 
     def test_canonical_authors(self):
         index = author_index(["H. P. Lovecraft", "CLAMP", "Ana Pérez", "Ana Perez"])
