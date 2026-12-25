@@ -112,7 +112,7 @@ class EdgeFichaTests(unittest.TestCase):
             self.assertIsNotNone(planas)
             # En pausa, nada de lo que busca libros nuevos; las fichas de los publicados, con la pestaña ligera.
             self.assertEqual([x is None for x in (barredor, sueltos, nuevos)], [bool(pausa)] * 3)
-            self.assertEqual((barrido.called, fake.LectorLigero.called), (not pausa, bool(pausa)))
+            self.assertEqual((barrido.called, fake.LectorLigero.called), (not pausa, True))  # los autores, siempre en ligero
 
 
 AUDIT_SPEC = importlib.util.spec_from_file_location('reading_amazon_audit_ficha', Path(__file__).resolve().parents[1] / 'scripts/reading-amazon-audit.py')
