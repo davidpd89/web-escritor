@@ -41,7 +41,7 @@ import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
 from reading_titles import (articulo_delante, basura_de_fuente, editorial_al_final, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
-                            sin_basura_de_fuente,
+                            sin_basura_de_fuente, etiqueta_de_tienda, sin_etiqueta_de_tienda,
                             sin_editorial_en_titulo, sin_etiqueta_de_edicion, etiqueta_de_edicion, tidy_title,
                             sin_traduccion_inglesa, traduccion_inglesa, campana_en_titulo, sin_campana_en_titulo,
                             titulo_legible)
@@ -194,6 +194,17 @@ def repara_basura_fuente(book, ctx):
         book['autores'] = nuevos
         cambios += 1
     return cambios
+
+
+# --- etiqueta de editorial o tienda en el título («(Nuevo pvp)», « - 9788490660690») -------------------------------------
+def detecta_etiqueta_de_tienda(book):
+    if etiqueta := etiqueta_de_tienda(_titulo(book)):
+        return f'etiqueta de tienda en el título: «{etiqueta}»'
+    return None
+
+
+def repara_etiqueta_de_tienda(book, ctx):
+    return cambiar_titulo(book, sin_etiqueta_de_tienda(_titulo(book)))
 
 
 # --- título/autor vacío o ilegible ---------------------------------------------------------------------------------
@@ -628,6 +639,7 @@ REGLAS = {
     'fecha_imposible': Regla('fecha_imposible', detecta_fecha_imposible, repara_fecha_imposible),
     'gritos': Regla('gritos', detecta_gritos, repara_gritos),
     'basura_fuente': Regla('basura_fuente', detecta_basura_fuente, repara_basura_fuente),
+    'etiqueta_de_tienda': Regla('etiqueta_de_tienda', detecta_etiqueta_de_tienda, repara_etiqueta_de_tienda),
     'texto_nulo': Regla('texto_nulo', detecta_texto_nulo, repara_texto_nulo),
     'etiqueta_edicion': Regla('etiqueta_edicion', detecta_etiqueta_edicion, repara_etiqueta_edicion),
     'traduccion_inglesa': Regla('traduccion_inglesa', detecta_traduccion_inglesa, repara_traduccion_inglesa),
@@ -648,6 +660,8 @@ REGLAS = {
                              reading_sinopsis_idioma.repara_sinopsis_idioma),
     'isbn': Regla('isbn', _detecta_con(reading_normalizar.normalizar_isbn),
                   _repara_con(reading_normalizar.normalizar_isbn)),
+    'paginas_de_estuche': Regla('paginas_de_estuche', _detecta_con(reading_normalizar.normalizar_paginas),
+                                _repara_con(reading_normalizar.normalizar_paginas)),
     'fechas_urls': Regla('fechas_urls', _detecta_con(lambda b: reading_normalizar.normalizar_fechas(b) + reading_normalizar.normalizar_urls(b)),
                          lambda b, ctx: reading_normalizar.normalizar_fechas(b) + reading_normalizar.normalizar_urls(b)),
 }
