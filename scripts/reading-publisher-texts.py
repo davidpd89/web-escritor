@@ -274,9 +274,15 @@ def escrita_desde(path, momento):
         return False
 
 
-def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time, datos=None):
+def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time, datos=None, solo_preparar=False,
+              preparada=None):
     """Una ficha de editorial con el chat del carril de libros (gemela de la de autores): True/False según se guardó,
-    None si no queda ninguna."""
+    None si no queda ninguna. `solo_preparar` y `preparada`, como en la de autores."""
+    if preparada:
+        try:
+            return escribir_ficha(preparada, send, port, wait_min, out, state_path)
+        finally:
+            au.liberar(preparada['slug'], out)
     data, books, publishers = context(data=datos) if datos is not None else context()
     if now() - _PENDING['at'] > au.PENDING_TTL_S or not _PENDING['rows']:
         _PENDING.update(at=now(), rows=[p['slug'] for p in pending(data, books, publishers, read_json(state_path, {}), out)])
@@ -285,21 +291,30 @@ def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time, da
         slug = _PENDING['rows'].pop(0)
         if slug not in by_slug or not au.reservar(slug, out):
             continue
+        entregada = False
         try:
             if escrita_desde(out / (slug + '.json'), _PENDING['at']):  # ya reservada: nadie más la escribe ahora
                 continue
             p = payload(by_slug[slug], data, books)
-            origen = getattr(send, 'origen', None)
-            print(f'Editorial {slug} ({len(p["libros_en_la_web"])} obras) con {origen or "chatgpt-web"}', flush=True)
-            text, errors = converse(p, port, wait_min, send)
-            state = read_json(state_path, {})
-            ok = save(p, text, errors, state, out, origen)
-            write_json(state_path, state)
-            print('  editorial guardada' if ok else '  editorial rechazada: ' + '; '.join(errors), flush=True)
-            return ok
+            if solo_preparar:
+                entregada = True
+                return p
+            return escribir_ficha(p, send, port, wait_min, out, state_path)
         finally:
-            au.liberar(slug, out)
+            if not entregada:
+                au.liberar(slug, out)
     return None
+
+
+def escribir_ficha(p, send, port, wait_min, out, state_path):
+    origen = getattr(send, 'origen', None)
+    print(f'Editorial {p["slug"]} ({len(p["libros_en_la_web"])} obras) con {origen or "chatgpt-web"}', flush=True)
+    text, errors = converse(p, port, wait_min, send)
+    state = read_json(state_path, {})
+    ok = save(p, text, errors, state, out, origen)
+    write_json(state_path, state)
+    print('  editorial guardada' if ok else '  editorial rechazada: ' + '; '.join(errors), flush=True)
+    return ok
 
 
 def loop(args):

@@ -393,14 +393,19 @@ def fichas_planas(ligero=None):
     """El lector sin navegador con el registro de este worktree. `ligero` (amazon_edge.LectorLigero): las pide con una
     pestaña del Edge, tres veces más deprisa; se usa con las altas en pausa, en lugar del barrido de categorías."""
     import amazon_plano
-    pedir = ligero.fetch if ligero else amazon_plano.fetch
+    if ligero:
+        import amazon_edge
+        pedir = amazon_edge.LectorParalelo(ligero, amazon_fichas_planas.HILOS_LIGERO).fetch
+    else:
+        pedir = amazon_plano.fetch
 
     def guardar(registro):
         write_json(RECORD_PLANO, registro)
     almacen = amazon_fichas_completas.Almacen(LOCAL / 'completas')
     return amazon_fichas_planas.FichasPlanas(
         lambda libro, dia: audit_book(libro, almacen.guardando(pedir, lambda: dia), dia), due, lambda: read_json(RECORD_PLANO, {}), guardar, MADRID,
-        ritmo=amazon_fichas_planas.RITMO_LIGERO if ligero else amazon_fichas_planas.RITMO)
+        ritmo=amazon_fichas_planas.RITMO_LIGERO if ligero else amazon_fichas_planas.RITMO,
+        hilos=amazon_fichas_planas.HILOS_LIGERO if ligero else 1)
 
 
 def start_publish():

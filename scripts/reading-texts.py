@@ -63,7 +63,7 @@ REPAIR_TURNS = 2  # correcciones dentro del mismo chat tras la primera respuesta
 SHORT_BLOCK = 180  # un bloque válido más corto se pide más concreto en el turno de mejora
 IMPROVE_PASSES = 1  # turnos de mejora por lote
 MEJORA_DESDE = 0.5  # parte de los libros con algún bloque escueto a partir de la que compensa otro turno
-LOTES_POR_CHAT = 5  # lotes seguidos en la misma conversación (25/12, David): las reglas van una vez y el repaso, en cada lote
+LOTES_POR_CHAT = 10  # lotes seguidos en la misma conversación (25/12, David): las reglas van una vez y el repaso, en cada lote
 COLA_VALE_S = 15 * 60  # la cola se reutiliza entre lotes: recalcularla costaba 15-60 s con la IA parada, dos veces por lote
 AFFINES = 5
 AUDIENCES = (('infantil', {'infantil'}), ('juvenil', {'juvenil', 'fantasia-juvenil'}), ('adultos', {'adultos'}))
@@ -942,7 +942,7 @@ def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, c
 # el 47 % de los que_formato_elegir de GPT, «esta edición de» el 76 % de los esta_edicion de Copilot y «encaja con
 # lectores» el 39 % de los para_quien de Meta. Las aperturas gastadas se miden en la propia salida (las fichas más
 # recientes de la misma IA) y se dan al modelo como prohibidas por módulo: la lista sigue a lo que se repita después.
-WORN = {'dir': None, 'origen': None, 'at': 0.0, 'openings': {}}
+WORN = {'dir': None, 'origen': None, 'at': 0.0, 'openings': {}, 'en_fondo': False}
 WORN_TTL = 30 * 60
 WORN_SAMPLE = 3000
 WORN_MIN_BLOCKS = 50
@@ -990,12 +990,12 @@ def worn_openings(out, origen=None, sample=WORN_SAMPLE):
     return result
 
 
-def worn_section(now=None):
+def worn_section(now=None, renovar=False):
     """Párrafo del prompt con las aperturas gastadas, '' si el bucle no lo activó (WORN['dir']) o no hay ninguna."""
     if not WORN['dir']:
         return ''
     now = time.time() if now is None else now
-    if now - WORN['at'] >= WORN_TTL:
+    if now - WORN['at'] >= WORN_TTL and (renovar or not WORN['en_fondo']):
         WORN['openings'], WORN['at'] = worn_openings(WORN['dir'], WORN['origen']), now
     if not WORN['openings']:
         return ''
@@ -1381,7 +1381,7 @@ def answer_label(ids):
 def save_results(payloads, rows, state, out=OUT, origen='chatgpt-web'):
     by_id = {r.get('id'): r for r in rows if isinstance(r, dict)}
     saved = rejected = 0
-    motivos = {}
+    motivos, opiniones = {}, {}
     for p in payloads:
         entry = state.setdefault(p['id'], {})
         h = source_hash(p)
@@ -1392,8 +1392,7 @@ def save_results(payloads, rows, state, out=OUT, origen='chatgpt-web'):
         if t is not None:
             record, _why = compare_classification(p, t.get('clasificacion'))
             if record:
-                where = CLASIFICACION if out is OUT else out / 'clasificacion.opiniones'  # fuera de *.json: publish copia solo textos
-                merge_json(where, {p['id']: record})
+                opiniones[p['id']] = record
         blocks, errors = ([], ['sin respuesta']) if t is None else validate_text(p, t)
         entry['errores'] = errors
         old = read_json(out / (p['id'] + '.json'))
@@ -1412,6 +1411,8 @@ def save_results(payloads, rows, state, out=OUT, origen='chatgpt-web'):
                   'descartados': errors, 'version': VERSION, 'encargo': ENCARGO, 'fuente_hash': h, 'origen': origen}
         write_json(out / (p['id'] + '.json'), record)
         saved += 1
+    if opiniones:  # de una vez: son 4 MB y se reescribían por cada libro
+        merge_json(CLASIFICACION if out is OUT else out / 'clasificacion.opiniones', opiniones)  # fuera de *.json: publish copia solo textos
     if motivos:  # sin esto un lote entero perdido no decía por qué (25/12)
         print('  sin guardar: ' + ', '.join(f'{m}×{n}' for m, n in sorted(motivos.items(), key=lambda x: -x[1])), flush=True)
     return saved, rejected
@@ -1883,6 +1884,30 @@ SIN_FRUTO_LOTES = 4
 _INTERCALADAS = {'n': 0}
 
 
+_PREPARADAS = {}
+
+
+def modulo_intercalado(out, turno):
+    script = 'reading-author-texts' if turno % 2 else 'reading-publisher-texts'
+    if script not in _AUTORES:
+        _AUTORES[script] = load_module(script.replace('-', '_') + '_carril', f'scripts/{script}.py')
+    return _AUTORES[script], Path(out).resolve().parent.parent / script
+
+
+def preparar_intercalada(out, datos):
+    """Elige y monta la próxima ficha de autor o editorial mientras la IA escribe: calcular sus pendientes tenía a ChatGPT
+    parado el 85 % del tiempo (muestreo del 25/12)."""
+    turno = _INTERCALADAS['n'] + 1
+    if turno in _PREPARADAS:
+        return
+    try:
+        modulo, base = modulo_intercalado(out, turno)
+        _PREPARADAS[turno] = modulo.una_ficha(None, None, None, base / 'out', base / 'state.json', datos=datos, solo_preparar=True)
+    except Exception as exc:  # noqa: BLE001 - es un extra: los libros siguen
+        print(f'Ficha intercalada sin preparar: {type(exc).__name__}: {str(exc)[:200]}', flush=True)
+        _PREPARADAS[turno] = None
+
+
 def ficha_intercalada(args, out, datos=None):
     """Una ficha de autor o de editorial (por turnos) entre lotes de libros, con el mismo chat. True/False según se
     guardó; None si no había ninguna pendiente o falló: los libros siguen. `datos` es el catálogo ya cargado: así no
@@ -1894,8 +1919,13 @@ def ficha_intercalada(args, out, datos=None):
         if script not in _AUTORES:
             _AUTORES[script] = load_module(script.replace('-', '_') + '_carril', f'scripts/{script}.py')
         base = Path(out).resolve().parent.parent / script
+        extra = {}
+        if _INTERCALADAS['n'] in _PREPARADAS:
+            if (lista := _PREPARADAS.pop(_INTERCALADAS['n'])) is None:
+                return None
+            extra = {'preparada': lista}
         return _AUTORES[script].una_ficha(args.send, getattr(args, 'port', None), getattr(args, 'wait_min', 25),
-                                          base / 'out', base / 'state.json', datos=datos)
+                                          base / 'out', base / 'state.json', datos=datos, **extra)
     except Exception as exc:  # noqa: BLE001 - una ficha intercalada no tumba el carril de libros
         print(f'Ficha de {nombre} sin hacer: {type(exc).__name__}: {str(exc)[:200]}', flush=True)
         return None
@@ -2579,9 +2609,17 @@ def start_publish():
                                 stderr=log, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
 
 
+REFRESCAR_CADA_S = 10 * 60  # mirar si main trae otro catálogo: un `git fetch` por lote tardaba más que el propio lote
+
+
 class Lotes:
     """El lote abierto de un carril: lo toma de la cola con sus reservas, lo guarda y lo suelta. `siguiente` encadena
-    LOTES_POR_CHAT en la misma conversación (25/12: cada lote abría pestaña, repetía 12.000 caracteres de reglas y cerraba)."""
+    LOTES_POR_CHAT en la misma conversación (25/12: cada lote abría pestaña, repetía 12.000 caracteres de reglas y cerraba).
+
+    Con `adelantar`, un hilo guarda el lote anterior y deja reservado y montado el siguiente mientras la IA escribe: al llegar
+    la respuesta solo hay que enviar. 25/12, muestreo en vivo: ChatGPT esperaba respuesta el 3 % del tiempo, Gemini el 23 %,
+    Meta el 45 % y Copilot el 68 %; el resto era este trabajo, con la IA parada. Un solo hilo, y nadie toca la cola, el
+    catálogo ni el estado sin esperarlo antes (`esperar_hilo`)."""
 
     def __init__(self, args, out, state, state_path, origen, dueno, deadline):
         self.args, self.out, self.state, self.state_path = args, out, state, state_path
@@ -2589,10 +2627,51 @@ class Lotes:
         self.data = self.seen = self._renovar = None
         self.books, self.payloads, self.parked, self.cola = [], [], set(), []
         self.cola_de, self.cola_hora = None, 0.0
+        self.adelantar = False
+        self._hilo = self._fallo = self._proximo = None
+        self._mirado = time.time()
         self.done = self.lotes = self.guardados = self.sin_publicar = self.en_chat = 0
+
+    def en_fondo(self, tarea):
+        def correr():
+            try:
+                tarea()
+            except Exception as exc:  # noqa: BLE001 - sale en el siguiente `esperar_hilo`
+                self._fallo = exc
+        self._hilo = threading.Thread(target=correr, name='lote-siguiente', daemon=True)
+        self._hilo.start()
+
+    def esperar_hilo(self):
+        if self._hilo is not None:
+            self._hilo.join()
+            self._hilo = None
+        if self._fallo is not None:
+            fallo, self._fallo = self._fallo, None
+            raise fallo
+
+    def preparar(self):
+        """En el hilo, con la IA escribiendo: catálogo al día, el lote siguiente reservado y montado, y la ficha intercalada."""
+        if self._proximo is None:
+            if time.time() - self._mirado > REFRESCAR_CADA_S:
+                self.refrescar()
+            worn_section(renovar=True)
+            self._proximo = self.tomar()
+        if getattr(self.args, 'intercalar', 0):
+            preparar_intercalada(self.out, self.data)
 
     def abrir(self):
         """Payloads del siguiente lote, ya reservado, o None si no hay libros libres."""
+        self.esperar_hilo()
+        lote, self._proximo = self._proximo or self.tomar(), None
+        if lote is None:
+            return None
+        self.books, self.payloads, self._renovar = lote
+        if self.adelantar:
+            self.en_fondo(self.preparar)
+        return self.payloads
+
+    def tomar(self):
+        """(libros, payloads, renovación de reservas) del siguiente lote, o None si no hay libros libres."""
         args = self.args
         for _ in range(3):  # otro bucle pudo guardar justo esos libros entre el cálculo de la cola y la reserva
             if self.cola_de is not self.data or not self.cola or time.time() - self.cola_hora > COLA_VALE_S:
@@ -2605,33 +2684,47 @@ class Lotes:
                                agrupar_autor=getattr(args, 'agrupar_autor', False), dueno=self.dueno)
             if not books:
                 return None
-            self.books = books
-            self._renovar = mantener_reservas(self.out, [b['id'] for b in books])
-            self._renovar.__enter__()
+            renovar = mantener_reservas(self.out, [b['id'] for b in books])
+            renovar.__enter__()
             vivos = {b['id'] for b in pending(self.data, out=self.out, state=self.state, only={b['id'] for b in books})}
             if quedan := [b for b in books if b['id'] in vivos]:
-                self.payloads = cabe_en_el_chat([payload(self.data, b) for b in quedan], self.state,
-                                                getattr(getattr(args, 'send', None), 'max_chars', None))
-                return self.payloads
+                return books, cabe_en_el_chat([payload(self.data, b) for b in quedan], self.state,
+                                              getattr(getattr(args, 'send', None), 'max_chars', None)), renovar
             self.cola = []  # los hizo otro carril desde que se calculó: se vuelve a mirar
-            self.soltar()
+            self.liberar_lote(books, renovar)
         return None
 
+    def liberar_lote(self, books, renovar):
+        renovar.__exit__(None, None, None)
+        marcar_afinidad(self.out, books, self.dueno)  # antes de liberar: el autor no queda libre ni un instante
+        liberar(self.out, [b['id'] for b in books])
+
     def soltar(self):
-        if not self.books:
-            return
-        self._renovar.__exit__(None, None, None)
-        marcar_afinidad(self.out, self.books, self.dueno)  # antes de liberar: el autor no queda libre ni un instante
-        liberar(self.out, [b['id'] for b in self.books])
+        if self.books:
+            self.liberar_lote(self.books, self._renovar)
         self.books, self.payloads = [], []
 
+    def cerrar(self):
+        """Al acabar el turno: devuelve a la cola lo que se había adelantado."""
+        self.esperar_hilo()
+        if self._proximo is not None:
+            (books, _payloads, renovar), self._proximo = self._proximo, None
+            self.liberar_lote(books, renovar)
+
     def guardar(self, rows):
-        saved, rejected = save_results(self.payloads, rows, self.state, out=self.out,
-                                       origen=getattr(self.args, 'origen_lote', self.origen))
-        n = len(self.payloads)
-        hechos = {p['id'] for p in self.payloads}  # guardado o devuelto, no se repite hasta la próxima cola
-        self.cola = [b for b in self.cola if b['id'] not in hechos]
-        self.soltar()
+        self.esperar_hilo()
+        lote, self.books, self.payloads = (self.books, self.payloads, self._renovar), [], []
+        self.guardar_lote(rows, *lote)
+
+    def guardar_lote(self, rows, books, payloads, renovar):
+        try:
+            saved, rejected = save_results(payloads, rows, self.state, out=self.out,
+                                           origen=getattr(self.args, 'origen_lote', self.origen))
+            n = len(payloads)
+            hechos = {p['id'] for p in payloads}  # guardado o devuelto, no se repite hasta la próxima cola
+            self.cola = [b for b in self.cola if b['id'] not in hechos]
+        finally:
+            self.liberar_lote(books, renovar)
         write_json(self.state_path, self.state)
         self.done += n
         self.sin_publicar += saved
@@ -2639,6 +2732,7 @@ class Lotes:
         print(f'Lote de {n}: {saved} guardados, {rejected} rechazados', flush=True)
 
     def refrescar(self):
+        self._mirado = time.time()
         if self.args.refresh_data:
             try:
                 self.data, self.seen = refreshed_catalogue(self.data, self.seen)
@@ -2647,12 +2741,24 @@ class Lotes:
 
     def siguiente(self, rows):
         """Lo llama la conversación al acabar un lote: lo guarda y da otro, o None para cerrarla."""
-        self.guardar(rows)
         self.en_chat += 1
-        if self.en_chat >= LOTES_POR_CHAT or time.time() > self.deadline or self.done >= self.args.max_books:
-            return None
-        self.refrescar()
-        return self.abrir()
+        ultimo = self.en_chat >= LOTES_POR_CHAT or time.time() > self.deadline or self.done + len(self.payloads) >= self.args.max_books
+        if ultimo or not self.adelantar:
+            self.guardar(rows)
+            return None if ultimo else self.abrir()
+        self.esperar_hilo()
+        anterior, proximo = (self.books, self.payloads, self._renovar), self._proximo
+        self._proximo = None
+        if proximo is None:  # no había más libros al adelantarse: tras guardar puede haberlos
+            self.guardar(rows)
+            return self.abrir()
+        self.books, self.payloads, self._renovar = proximo
+
+        def cerrar_y_preparar():
+            self.guardar_lote(rows, *anterior)
+            self.preparar()
+        self.en_fondo(cerrar_y_preparar)
+        return self.payloads
 
 
 def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
@@ -2708,6 +2814,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     dueno = f"{getattr(args, 'origen_lote', origen)}:{getattr(args, 'worker_id', None) or os.getpid()}"
     lote = Lotes(args, out, state, state_path, origen, dueno, deadline)
     lote.data = data
+    lote.adelantar = WORN['en_fondo'] = provider in ('chatgpt', 'meta', 'gemini-web', 'copilot-web') and args.refresh_data
     args.siguiente = None if getattr(args, 'respaldo_proveedores', False) else lote.siguiente
     while time.time() < deadline and lote.done < args.max_books:
         now = datetime.now(ZoneInfo('Europe/Madrid'))
@@ -2733,6 +2840,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
         if payloads := lote.abrir():
             try:
                 rows = consult_batch(payloads, state, args)
+                lote.esperar_hilo()
                 ids = [b['id'] for b in lote.books]
                 if ids and rows is not SIN_SESION and rows is not None:
                     lote.guardar(rows)
@@ -2773,7 +2881,9 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
             break
         elif autor_si_vacio(args, out) is None:  # sin pendientes se esperan los libros nuevos que traiga la ingesta
             esperar(args, 600)
-        lote.refrescar()
+        if not lote.adelantar:
+            lote.refrescar()
+    lote.cerrar()
     if pub_path and (last, since_publish + (owed if publishing is not None else 0)) != pub_saved:
         guardar_publicacion(pub_path, last, since_publish + (owed if publishing is not None else 0))
     if publishing is not None:

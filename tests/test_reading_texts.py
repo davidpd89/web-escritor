@@ -425,7 +425,7 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual(len(blocks), 3)
 
     def test_rejects_copy_opinion_and_unsupported_facts(self):
-        copied = ' '.join(texts.words(self.payload['evidencias']['sinopsis_editorial'])[:texts.COPY_WORDS])
+        copied = ' '.join(texts.words(self.payload['evidencias']['sinopsis_editorial'])[:texts.COPIA_SEGUIDA])
         self.assertTrue(any('copia' in e for e in self.check(texto='En resumen, la sinopsis dice esto: ' + copied + ', y nada más.')[1]))
         self.assertTrue(any('valoración' in e for e in self.check(texto='Una novela apasionante con un conflicto central claro y personajes que arriesgan.')[1]))
         self.assertTrue(any('cifras' in e for e in self.check(texto='Propone una historia ambientada en 1987 con un conflicto central claro y secretos.')[1]))
@@ -713,7 +713,7 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertNotIn('con quién no encaja', ' '.join(n for _f, n, _c in texts.MODULES.values()))
 
     def test_la_copia_dice_que_frase_y_las_consecuencias_no_hacen_ruido(self):
-        origen = 'uno dos tres cuatro cinco seis siete ocho nueve diez'
+        origen = 'uno dos tres cuatro cinco seis siete ocho nueve diez once doce'
         p = {**self.payload, 'evidencias': {**self.payload['evidencias'], 'sinopsis_editorial': origen + ' ' + CLAIM_FREE_SYNOPSIS}}
         x = {'modulo': 'para_quien', 'evidencias': ['sinopsis_editorial'], 'texto': 'Aquí va ' + origen + ' y después otra cosa para que tenga la longitud que hace falta.'}
         self.assertTrue(any('«uno dos tres' in e for e in texts.validate_block(p, x)), texts.validate_block(p, x))
