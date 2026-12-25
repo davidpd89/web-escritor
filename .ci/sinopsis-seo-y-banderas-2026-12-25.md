@@ -17,5 +17,5 @@ Banderas, filtros «Traducido a» y «Kindle Unlimited», aviso en la ficha y «
 Enlace de Kindle Unlimited comprobado: `kindle-dbs/hz/signup?tag=…` redirige a la página de suscripción y conserva la etiqueta.
 
 ## Pendiente
-- Carga 51759032633: publicando. «Sinopsis pendientes» 51769877717: en marcha.
+- Carga 51759032633: falló en «una persona por autor» (cinco clásicos con «Y»); arreglada en la rama fix/autor-y-conjuncion y por relanzar. «Sinopsis pendientes» 51769877717: en marcha.
 - Fase 3, por orden: orden de lectura de sagas, de qué trata y para quién es, valoraciones, comparativa de formatos y ediciones, libros parecidos y otros del autor.
