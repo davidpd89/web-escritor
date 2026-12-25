@@ -84,6 +84,13 @@ class Cola(unittest.TestCase):
         self.assertEqual(aa.ids_de_autores(texto), ['B001H6V7I0', 'B000APZGGS'])
         self.assertEqual(aa.ids_de_autores('no json'), [])
 
+    def test_los_de_mas_libros_se_leen_primero(self):
+        texto = json.dumps({'autores': [{'nombre': 'Ana', 'amazon_autor_id': 'B000000001'},
+                                        {'nombre': 'Beto', 'amazon_autor_id': 'B000000002'},
+                                        {'nombre': 'Caro', 'amazon_autor_id': 'B000000003'}]})
+        self.assertEqual(aa.ids_de_autores(texto, {'Beto': 20, 'Caro': 3}), ['B000000002', 'B000000003', 'B000000001'])
+        self.assertEqual(aa.ids_de_autores(texto, {}), ['B000000001', 'B000000002', 'B000000003'])
+
     def test_fusionar_gana_lo_mas_reciente(self):
         viejo = {'A': {'leido': '2026-12-01', 'x': 1}, 'B': {'leido': '2026-12-20', 'x': 2}}
         nuevo = {'A': {'leido': '2026-12-21', 'x': 3}, 'B': {'leido': '2026-12-10', 'x': 4}}

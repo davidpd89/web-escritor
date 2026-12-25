@@ -207,8 +207,12 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
                     barredor.conocidos = {b.get('isbn13') for b in data.get('libros') or [] if b.get('isbn13')}
                 if autores is not None:  # autores con página de Amazon conocida
                     import amazon_autores
+                    por_autor = {}
+                    for libro in data.get('libros') or []:
+                        for nombre in libro.get('autores') or []:
+                            por_autor[nombre] = por_autor.get(nombre, 0) + 1
                     autores.ids = amazon_autores.ids_de_autores(
-                        git('show', f'origin/main:{amazon_autores.AUTORES}', capture=True))
+                        git('show', f'origin/main:{amazon_autores.AUTORES}', capture=True), por_autor)
                 if sueltos is not None:  # libros publicados sin ruta de Amazon
                     sueltos.poner_cola(data.get('libros') or [], now.date().isoformat(), {**vistos, **records})
             except (subprocess.CalledProcessError, ValueError, OSError) as exc:
