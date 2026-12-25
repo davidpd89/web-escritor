@@ -19,6 +19,8 @@ spec.loader.exec_module(puerta)
 
 # Recorren libros de fixtures o de un repo temporal, no el catálogo publicado: un fallo es de código, no de un libro.
 CODIGO = {
+    # Libros sintéticos a y n1: comprueba la sonda de la bisección con las páginas ignoradas por git.
+    'test_biseccion_carga.SondaConPaginasTest.test_con_las_paginas_ignoradas_por_git_se_prueba_que_el_contrato_ya_fallaba_en_main',
     # Libros sintéticos con la forma de una ficha real (solo copian su estructura): contrato de las páginas de saga.
     'test_paginas_saga.PaginasSagaTest.test_fewer_than_three_entries_has_no_page_link_or_sitemap',
     'test_paginas_saga.PaginasSagaTest.test_every_edition_links_to_its_saga',
