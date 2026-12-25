@@ -45,7 +45,7 @@ class AuditDataTest(unittest.TestCase):
                  book('c', 'Tres', ['Eva Sol']), book('d', 'Cuatro', ['Eva Sol']),
                  book('e', 'Cinco', ['Eva Sol']), book('f', 'Oculto', ['Zoe Mar'], state='borrador')]
         data = audit_data({'libros': books}, [ficha('Fantasma', 'fantasma'), ficha('Ana Sin Foto', 'ana', foto={'url': 'x'})])
-        self.assertEqual(data['sin_ficha_elegibles'], ['Eva Sol'])
+        self.assertEqual(data['sin_ficha_elegibles'], ['Andres Guinaldo', 'Andrés Guinaldo', 'Eva Sol'])
         self.assertEqual(data['fichas_sin_libros'], ['Ana Sin Foto', 'Fantasma'])
         self.assertEqual(data['grafias_repartidas'], [['Andres Guinaldo', 'Andrés Guinaldo']])
         self.assertEqual(data['fichas_foto_sin_licencia'], ['Ana Sin Foto'])

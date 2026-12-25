@@ -467,7 +467,8 @@ class PublishOnlyData(unittest.TestCase):
                 mock.patch.object(audit, 'git'), \
                 mock.patch.object(audit.subprocess, 'run', side_effect=lambda cmd, **k: calls.append(cmd)):
             self.assertTrue(audit.publish())
-        self.assertEqual(calls, [])
+        # Solo la unificación de firmas de autor, que toca datos: ninguna construcción de páginas en este PC.
+        self.assertEqual([Path(c[-1]).name for c in calls], ['normalize-reading-authors.py'])
         self.assertEqual(regenerated, [77])
         publisher.run.assert_called_once()
 

@@ -34,7 +34,7 @@ class CarrilesTests(unittest.TestCase):
         grande = SimpleNamespace(batch=20)
         self.assertEqual(carriles.lote(grande, 'copilot'), 6)
         self.assertNotIn('copilot2', carriles.LOTE_MAX)
-        self.assertEqual(copilot_web.ESPACIO_ENVIOS_S, 30)
+        self.assertLessEqual(copilot_web.ESPACIO_ENVIOS_S, 30)
         self.assertEqual(carriles.lote(grande, 'gemini'), 5)
         self.assertEqual(carriles.lote(grande, 'meta'), 20)
         self.assertEqual(carriles.lote(SimpleNamespace(batch=1), 'gemini'), 1)

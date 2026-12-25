@@ -242,7 +242,7 @@ class ReadingTextsTest(unittest.TestCase):
         src = (ROOT / 'scripts/reading-texts.py').read_text(encoding='utf-8')
         valid = src[src.index('def valid_blocks'):src.index('def title_forms')]
         self.assertNotIn('INTERCAMBIABLE', valid)
-        self.assertIn('INTERCAMBIABLE.search', src[src.index('def validate_text'):src.index('def extract_json')])
+        self.assertIn('INTERCAMBIABLE.search', src[src.index('def errores_del_bloque'):src.index('def extract_json')])
 
     def test_t23_ficha_fecha_iso_y_movil_se_rechazan_en_lo_nuevo_y_la_concordancia_tambien_en_lo_guardado(self):
         """t23 (25/12): medido en los 28.256 libros, 4.927 hablan de la ficha o del catálogo, 7.184 vuelcan la fecha ISO y
@@ -268,7 +268,7 @@ class ReadingTextsTest(unittest.TestCase):
         valid = src[src.index('def valid_blocks'):src.index('def title_forms')]
         for nombre in ('FICHA_FUENTE', 'FECHA_ISO', 'MOVIL_PLANTILLA'):
             self.assertNotIn(nombre, valid)
-            self.assertIn(nombre + '.search', src[src.index('def validate_text'):src.index('def extract_json')])
+            self.assertIn(nombre + '.search', src[src.index('def errores_del_bloque'):src.index('def extract_json')])
         self.assertIn('PAGINAS_CONCORDANCIA.search', src[src.index('def validate_block'):src.index('def cleaned')])
 
     def test_frases_inferidas_del_informe_d4_se_rechazan_en_lo_nuevo(self):
@@ -303,7 +303,7 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual(texts.validate_block(self.payload, inferido), [])
         src = (ROOT / 'scripts/reading-texts.py').read_text(encoding='utf-8')
         self.assertNotIn('inferencia(', src[src.index('def validate_block'):src.index('def title_forms')])
-        self.assertIn('inferencia(', src[src.index('def validate_text'):src.index('def extract_json')])
+        self.assertIn('inferencia(', src[src.index('def errores_del_bloque'):src.index('def extract_json')])
 
     def test_auditoria_de_inferencias_cuenta_por_modulo_sin_tocar_textos(self):
         limpio = 'Sigue a una familia durante tres generaciones en un pueblo de la costa.'
@@ -425,7 +425,7 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual(len(blocks), 3)
 
     def test_rejects_copy_opinion_and_unsupported_facts(self):
-        copied = ' '.join(texts.words(self.payload['evidencias']['sinopsis_editorial'])[:texts.COPY_WORDS])
+        copied = ' '.join(texts.words(self.payload['evidencias']['sinopsis_editorial'])[:texts.COPIA_SEGUIDA])
         self.assertTrue(any('copia' in e for e in self.check(texto='En resumen, la sinopsis dice esto: ' + copied + ', y nada más.')[1]))
         self.assertTrue(any('valoración' in e for e in self.check(texto='Una novela apasionante con un conflicto central claro y personajes que arriesgan.')[1]))
         self.assertTrue(any('cifras' in e for e in self.check(texto='Propone una historia ambientada en 1987 con un conflicto central claro y secretos.')[1]))
@@ -713,7 +713,7 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertNotIn('con quién no encaja', ' '.join(n for _f, n, _c in texts.MODULES.values()))
 
     def test_la_copia_dice_que_frase_y_las_consecuencias_no_hacen_ruido(self):
-        origen = 'uno dos tres cuatro cinco seis siete ocho nueve diez'
+        origen = 'uno dos tres cuatro cinco seis siete ocho nueve diez once doce'
         p = {**self.payload, 'evidencias': {**self.payload['evidencias'], 'sinopsis_editorial': origen + ' ' + CLAIM_FREE_SYNOPSIS}}
         x = {'modulo': 'para_quien', 'evidencias': ['sinopsis_editorial'], 'texto': 'Aquí va ' + origen + ' y después otra cosa para que tenga la longitud que hace falta.'}
         self.assertTrue(any('«uno dos tres' in e for e in texts.validate_block(p, x)), texts.validate_block(p, x))

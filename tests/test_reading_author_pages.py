@@ -148,7 +148,7 @@ class AuthorPagesContractsTest(unittest.TestCase):
     def test_el_builder_genera_y_registra_las_continuaciones(self):
         fuente = Path(builder.__file__).read_text(encoding='utf-8')
         cuerpo = fuente[fuente.index('def render_outputs('):fuente.index('def main(')]
-        self.assertIn("render_author(a, data, books, template, active_authors, anchor, number)", cuerpo)
+        self.assertIn("render_author(a, data, books, template, listed_authors, anchor, number)", cuerpo)
         self.assertIn("'id':f'reading-page-autor-", cuerpo)  # registro: searchIndex false (Pagefind) y sitemap por canonical
         self.assertIn("glob('*/pagina/*/index.html')", cuerpo)
 

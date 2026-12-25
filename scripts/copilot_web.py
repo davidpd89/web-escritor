@@ -60,7 +60,7 @@ LIMITE = re.compile(r'volumen de solicitudes|volume of requests|too many request
 LIMITE_ESPERAS_S = (5 * 60, 15 * 60, 30 * 60, 60 * 60)
 # 22/12 (David): un solo carril de Copilot al doble de ritmo; antes 60 s repartidos entre dos carriles (9264 y 9266).
 # Si Copilot avisa de volumen, LIMITE_ESPERAS_S ya pausa 5/15/30/60 min.
-ESPACIO_ENVIOS_S = 30
+ESPACIO_ENVIOS_S = 3  # 25/12: un solo carril y sin avisos de volumen con 30; el aviso, si vuelve, pausa solo
 TRAMO_PAUSA_S = 10 * 60
 
 

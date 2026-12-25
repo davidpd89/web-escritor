@@ -140,7 +140,7 @@ class PaginasSagaTest(unittest.TestCase):
         self.assertNotIn('duo', {s['slug'] for s in sagas})
         self.assertFalse([e for e in builder.saga_registry_entries(sagas) if 'duo' in e['url']])
         duo = [b for b in books if b['saga_amazon']['nombre'] == 'Dúo']
-        self.assertTrue(all(builder.saga_link(data, b) == '' for b in duo))
+        self.assertTrue(all('href="#saga-libros"' in builder.saga_link(data, b) for b in duo), 'sin página: a las portadas de su ficha')
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             for saga in sagas:
@@ -220,6 +220,31 @@ class PaginasSagaTest(unittest.TestCase):
         books = [self.book('Diario 1', 'Diario', 1), tomo, self.book('Diario 3', 'Diario', 3), self.book('Diario 4', 'Diario', 4)]
         saga = builder.build_amazon_sagas(books, '2026-12-25')[0]
         self.assertEqual(builder.saga_number_of(saga, tomo), 2)
+
+    def test_casilla_sagas_y_orden_de_sus_resultados(self):
+        """David, 25/12: «un filtro que ponga Sagas, igual que ediciones especiales». La tarjeta lleva nombre y puesto."""
+        books, data = self.catalogue()
+        indice = builder.saga_index(data)
+        faro = [b for b in books if b['saga_amazon']['nombre'] == 'El faro' and b['idioma'] == 'es']
+        try:
+            builder.EN_SAGA.update({i: f'{n}|{p:04d}' for i, (n, _, p) in indice.items()})
+            en_orden = sorted(faro, key=lambda b: builder.EN_SAGA[b['id']])
+            self.assertEqual([b['saga_amazon']['numero'] for b in en_orden], [1, 2, 2, 4])
+            for b in faro:
+                self.assertIn(('saga', builder.DE_SAGA), builder.extra_tokens(b))
+                self.assertIn(('data-saga', builder.EN_SAGA[b['id']]), builder.card_attr_pairs(b, [], ''))
+        finally:
+            builder.EN_SAGA.clear()
+        self.assertNotIn(('saga', builder.DE_SAGA), builder.extra_tokens(faro[0]))
+        self.assertIn('saga', builder.CATALOGUE_INDEX_COLS)
+
+    def test_estantes_de_saga_en_autor_y_sello(self):
+        books, data = self.catalogue()
+        html = builder.saga_shelves(data, [b for b in books if 'Autora Sintética' in b['autores']])
+        self.assertIn('Saga El faro', html)
+        self.assertNotIn('Bosque', html)
+        self.assertEqual(builder.saga_shelves(data, []), '')
+        self.assertLessEqual(builder.saga_shelves(data, books, 1).count('</h2>'), 1)
 
 
 if __name__ == '__main__':

@@ -20,6 +20,7 @@ import os
 import re
 import unicodedata
 import sys
+import types
 import time
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
@@ -2611,13 +2612,17 @@ def edition_tokens(b):
 
 
 KINDLE_UNLIMITED = 'kindle-unlimited'
+DE_SAGA = 'de-saga'
+# {id: «nombre de la saga|0003»} de los libros con saga: la casilla «Sagas» del panel (David, 25/12) y el orden de sus
+# resultados. Lo llena render_outputs; vacío, no hay casilla.
+EN_SAGA: dict[str, str] = {}
 
 
 def extra_tokens(b):
     """[(grupo, valor)] de los grupos del panel que no son categorías: edición especial, incluido en Kindle Unlimited y
     lenguas a las que está traducido (David, 25/12). Los llevan data-categories y los recuentos."""
     return ([('edicion', t) for t in edition_tokens(b)] + ([('suscripcion', KINDLE_UNLIMITED)] if included(b, 'ebook') else [])
-            + [('idioma', t) for t in idiomas_libro.fichas_filtro(b)])
+            + [('idioma', t) for t in idiomas_libro.fichas_filtro(b)] + ([('saga', DE_SAGA)] if b['id'] in EN_SAGA else []))
 
 
 def edition_badge(b):
@@ -3751,6 +3756,8 @@ def render_filters(data, type_options, counts=None, show_only=(), categories=())
     # Sin casilla de autopublicados (David, 23/12): no se publican (portada_provisional.en_la_web).
     if counts is None or counts.get(('edicion', SPECIAL_EDITION), 0):
         facets += facet_group('edicion', 'Edición', [(SPECIAL_EDITION, 'Ediciones especiales')], counts=counts)
+    if (counts or {}).get(('saga', DE_SAGA), 0):
+        facets += facet_group('saga', 'Sagas', [(DE_SAGA, 'Libros de una saga, en orden')], counts=counts)
     if counts is None or counts.get(('suscripcion', KINDLE_UNLIMITED), 0):
         facets += facet_group('suscripcion', 'Kindle Unlimited', [(KINDLE_UNLIMITED, 'Incluidos en Kindle Unlimited')], counts=counts)
     if languages := idiomas_libro.opciones_filtro(counts):
@@ -4001,6 +4008,8 @@ def card_attr_pairs(b, cats, anchor):
     routes = book_routes(b)
     if routes:
         pairs.append(('data-rutas', ' '.join(map(str, routes))))
+    if b['id'] in EN_SAGA:
+        pairs.append(('data-saga', EN_SAGA[b['id']]))
     return pairs
 
 
@@ -4046,7 +4055,7 @@ def render_hub_pages(data, books, template, ctx=None):
 
 CATALOGUE_INDEX_PATH = 'recomendaciones/indice-catalogo.json'
 CATALOGUE_INDEX_COLS = ('book-id', 'group', 'categories', 'title', 'author', 'publisher', 'isbn', 'formats', 'published', 'no-cover',
-                        'published-month', 'year', 'pages', 'format-prices', 'format-discounts', 'genero', 'rutas')
+                        'published-month', 'year', 'pages', 'format-prices', 'format-discounts', 'genero', 'rutas', 'saga')
 # Solo hacen falta para buscar: van en otro fichero. Eran tres cuartos de lo que bajaba el primer filtro (24/12: 1,2 MB,
 # 10 s con móvil lento) y para filtrar por género, formato o fecha no se usan.
 CATALOGUE_TEXTS_PATH = 'recomendaciones/indice-textos.json'
@@ -4546,7 +4555,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     channel=genre_channel(cats,rutas=canales_comunidad.claves_de(ordered_routes(b)) if amazon_routes() else (),libro=b)
     compare,compare_faq,faq=edition_compare(b,anchor)
-    main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+compare+start_reading(data,b)+author_carousel(data,b)+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq
+    main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+compare+start_reading(data,b)+saga_carousel(data,b)+author_carousel(data,b)+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq
     main+='<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a>'+'</div></main>'
     authors=author_records()
     work_props=work_schema(b,anchor)
@@ -4979,6 +4988,72 @@ def author_carousel_books(data, book):
     return out if len(out) >= AUTHOR_CAROUSEL[0] else []
 
 
+PUBLISHER_SAGAS = 6  # filas de saga en la ficha de un sello: las de más libros
+SAGA_CAROUSEL = 16  # portadas de la saga en la ficha; el resto está en la ficha de cada una
+
+
+def saga_index(data):
+    """{id: (nombre, entregas, puesto)} de todos los libros con saga."""
+    def index():
+        por_idioma, out = {}, {}
+        for x in published_books(data):
+            por_idioma.setdefault(x.get('idioma'), []).append(x)
+        propio = types.SimpleNamespace(edition_key=edition_key, saga_position=saga_position, COLLECTIVE_AUTHORS=COLLECTIVE_AUTHORS)
+        for libros in por_idioma.values():
+            for nombre, entregas in orden_sagas.con_nombre(libros, author_records(), AUTHOR_TEXTS, propio):
+                for i, (_, ediciones) in enumerate(entregas):
+                    for x in ediciones:
+                        out.setdefault(x['id'], (nombre, entregas, i))
+        return out
+    return cached(data, 'saga_of', index)
+
+
+def saga_of(data, b):
+    """(nombre, [(número o None, ediciones)], puesto de esta ficha) de la saga de este libro, o None. Es el mismo orden que
+    el «Siguiente» del pie (orden_sagas): texto del autor, serie de Amazon y número del título. Cada idioma, su saga."""
+    return saga_index(data).get(b['id'])
+
+
+def _entrega(entrega, hoy):
+    """La edición que representa a una entrega: la última que ha salido o, si ninguna, la primera en salir."""
+    salidas = [x for x in entrega[1] if is_released(x, hoy)]
+    return salidas[-1] if salidas else entrega[1][0]
+
+
+def saga_shelves(data, books, tope=None):
+    """Una fila de portadas por cada saga de `books` (ficha de autor o de sello), en orden de lectura; las de más libros
+    delante. En un sello solo entran los libros que publica él."""
+    hoy, mios, sagas = data_anchor(published_books(data)), {b['id'] for b in books}, {}
+    for b in books:
+        if saga := saga_of(data, b):
+            sagas[id(saga[1])] = saga
+    filas = []
+    for nombre, entregas, _ in sagas.values():
+        propias = [(n, [x for x in ediciones if x['id'] in mios]) for n, ediciones in entregas]
+        propias = [e for e in propias if e[1]]
+        if len(propias) >= 2:
+            filas.append((nombre, [(_entrega(e, hoy), f'Libro {e[0]}' if e[0] else None) for e in propias]))
+    filas.sort(key=lambda f: (-len(f[1]), f[0]))
+    return ''.join(carousel(f'saga-{i}', 'Saga ' + nombre, 'Libros de la saga ' + nombre, 'de la saga', libros, authors=False)
+                   for i, (nombre, libros) in enumerate(filas[:tope], 1))
+
+
+def saga_carousel(data, b):
+    """«Saga …» en la ficha (David, 25/12): el anterior y el siguiente delante, y detrás las demás entregas en orden."""
+    if not (saga := saga_of(data, b)):
+        return ''
+    nombre, entregas, mio = saga
+    hoy = data_anchor(published_books(data))
+    orden = [i for i in (mio - 1, mio + 1) if 0 <= i < len(entregas)]
+    orden += [i for i in range(len(entregas)) if i != mio and i not in orden]
+    filas = []
+    for i in orden[:SAGA_CAROUSEL]:
+        numero = entregas[i][0]
+        papel = {mio - 1: 'Anterior', mio + 1: 'Siguiente'}.get(i)
+        filas.append((_entrega(entregas[i], hoy), ' · '.join(x for x in (papel, f'Libro {numero}' if numero else '') if x)))
+    return carousel('saga-libros', 'Saga ' + nombre, 'Libros de la saga', 'de la saga', filas, authors=False)
+
+
 def author_carousel(data, book):
     """«Otros libros de…» en la ficha (David, 25/12)."""
     books = author_carousel_books(data, book)
@@ -5319,7 +5394,11 @@ def similar_model(data, books):
     norms = {name: math.sqrt(sum(weight[g] ** 2 for g in sorted(ids))) for name, ids in by_author.items()}
     model = (by_author, weight, norms)
     _SIMILAR_MODEL['model'] = (key, data, books, model)
+    _SIMILAR_MODEL.pop('listas_de', None)  # las listas guardadas eran de otro catálogo
     return model
+
+
+SIMILAR_GUARDADOS = 12
 
 
 def similar_authors(a, data, books, all_authors, limit=6):
@@ -5330,16 +5409,25 @@ def similar_authors(a, data, books, all_authors, limit=6):
     if not mine:
         return []
     norm_mine = norms[a['nombre']] or 1
+    # Los mismos géneros dan la misma lista: con una página por cada uno de los 26.000 autores, compararlos todos con
+    # todos no acaba. Se guarda la lista sin quitar al propio autor, con hueco de sobra para el límite.
+    if _SIMILAR_MODEL.get('listas_de') is not all_authors:
+        _SIMILAR_MODEL.update(listas={}, listas_de=all_authors)
+    hechas, clave = _SIMILAR_MODEL['listas'], frozenset(mine)
+    if limit < SIMILAR_GUARDADOS and clave in hechas:
+        return [o for o in hechas[clave] if o['nombre'] != a['nombre']][:limit]
     ranked = []
     for other in all_authors:
         theirs = by_author.get(other['nombre'], set())
         shared = mine & theirs
-        if other['nombre'] == a['nombre'] or other['nombre'] in COLLECTIVE_AUTHORS or not shared:
+        if other['nombre'] in COLLECTIVE_AUTHORS or not shared:
             continue
         score = round(sum(weight[g] ** 2 for g in sorted(shared)) / (norm_mine * (norms[other['nombre']] or 1)), 9)
         if score >= 0.35:
             ranked.append((-score, other['nombre'], other))
-    return [o for _, _, o in sorted(ranked, key=lambda t: (t[0], t[1]))[:limit]]
+    ordenados = [o for _, _, o in sorted(ranked, key=lambda t: (t[0], t[1]))[:max(limit + 1, SIMILAR_GUARDADOS)]]
+    hechas[clave] = ordenados
+    return [o for o in ordenados if o['nombre'] != a['nombre']][:limit]
 
 
 AUTHOR_WORK_NUMBER = re.compile(r'\s*:\s*(\d{1,4})\s*$')
@@ -5411,7 +5499,7 @@ def saga_position(saga, title):
     return max(hits, key=lambda i: (len(mine & set(edition_subject(saga['libros'][i]).split())), -i))
 
 
-def author_text_sections(a, t, selected, related_by_name, editions=('author-books', 'Ediciones en España')):
+def author_text_sections(a, t, selected, related_by_name, editions=('author-books', 'Ediciones en España'), shelves=''):
     """Secciones del texto propio: (índice de la página, antes de las ediciones, después de las ediciones).
 
     `editions` es la sección de ediciones que existe en la página (ancla, rótulo), o None: un autor con solo
@@ -5430,10 +5518,15 @@ def author_text_sections(a, t, selected, related_by_name, editions=('author-book
                + ''.join('<li><span class="catalogue-author-works__year">' + work_year_label(w['anio']) + '</span> ' + link(w['titulo'])
                          + (' <span class="catalogue-author-works__original">(' + esc(w['titulo_original']) + ')</span>' if w.get('titulo_original') else '')
                          + (' · <span>' + esc(w['saga']) + '</span>' if w.get('saga') else '') + '</li>' for w in t['obras']) + '</ol></section>')
-    if t.get('sagas'):
-        nav.insert(2, ('sagas', 'Sagas'))
+    # Las sagas que salen enteras con portada (`shelves`, de saga_shelves) no se repiten en una lista de texto.
+    con_portada = {orden_sagas.nombre_serie(html.unescape(x)) for x in re.findall(r'id="saga-\d+">Saga ([^<]*)</h2>', shelves)}
+    en_texto = [s for s in t.get('sagas') or [] if orden_sagas.nombre_serie(orden_sagas.nombre_visible(s['nombre'])) not in con_portada
+                or any(edition_key(x) not in by_key for x in s['libros'])]
+    if shelves or en_texto:
+        nav.insert(2, ('sagas' if en_texto else 'saga-1', 'Sagas'))
+    if en_texto:
         before += ('<section class="catalogue-author-text" aria-labelledby="sagas"><h2 id="sagas">Sagas de ' + esc(name) + ' y orden de lectura</h2>'
-                   + ''.join('<h3>' + esc(s['nombre']) + '</h3><ol class="catalogue-author-works">' + ''.join('<li>' + link(x) + '</li>' for x in s['libros']) + '</ol>' for s in t['sagas'])
+                   + ''.join('<h3>' + esc(s['nombre']) + '</h3><ol class="catalogue-author-works">' + ''.join('<li>' + link(x) + '</li>' for x in s['libros']) + '</ol>' for s in en_texto)
                    + '</section>')
     paragraphs = [p.strip() for p in t['biografia'].split('\n\n') if p.strip()]
     after = ('<section class="catalogue-author-text" aria-labelledby="biografia"><h2 id="biografia">Biografía de ' + esc(name) + '</h2>' + ''.join('<p>' + esc(p) + '</p>' for p in paragraphs)
@@ -5608,6 +5701,26 @@ def amazon_author_sameas(a):
     return ['https://www.amazon.es/stores/author/' + a['amazon_autor_id']] if a.get('amazon_autor_id') and a.get('amazon_leido') else []
 
 
+def author_is_thin(a, books_count):
+    """Autor con un solo libro y sin nada contado de él (ni texto propio ni biografía): su página existe y su libro la
+    enlaza, pero sale «noindex,follow» y fuera del índice de autores, como los sellos finos. Al ganar un segundo libro,
+    una biografía o su texto se indexa sola."""
+    return (a.get('tipo') == 'bibliografico' and books_count <= 1 and not a.get('biografia_breve')
+            and a.get('slug') not in AUTHOR_TEXTS)
+
+
+def foto_de_amazon(a):
+    return '//www.amazon.es/' in ((a.get('foto') or {}).get('fuente_url') or '')
+
+
+def author_photo_credit_line(a):
+    """El crédito de la foto bajo la ficha: a la página de créditos o, si es de su página de autor en Amazon, a ella."""
+    if foto_de_amazon(a):
+        return ('<p class="catalogue-source">Foto: <a href="'+esc(amazon_es(a['foto']['fuente_url']+'?tag='+AUTHOR_TAG))+'" target="_blank" rel="sponsored nofollow noopener noreferrer">página de '
+                +esc(a['nombre'])+' en Amazon'+NEW_TAB+'</a></p>')
+    return '<p class="catalogue-source"><a href="'+PHOTO_CREDITS_URL+'#'+esc(a['slug'])+'">Créditos de la foto</a></p>'
+
+
 def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1):  # skipcq: PY-R1000
     """Ficha de autor. Con más de CATALOGUE_PAGE_SIZE libros sigue en .../pagina/N/ como los sellos: la página 1 no cambia
     de URL y conserva todo lo editorial; las siguientes solo listan sus libros (próximos primero y luego publicados)."""
@@ -5675,9 +5788,10 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     photo=('<figure class="catalogue-author-figure">'+author_photo(a,False)+'</figure>') if person_like else ''
     faq=author_faq(a,selected,genres,anchor) if person_like else []
     toc=before=after=''
+    shelves=saga_shelves(data,selected) if first else ''
     if own:
         editions=('author-books','Ediciones en España') if items else (('author-upcoming','Próximas ediciones') if coming else None)
-        toc,before,after=author_text_sections(a,own,selected,related_pool,editions)
+        toc,before,after=author_text_sections(a,own,selected,related_pool,editions,shelves)
         # Las del catálogo que el texto propio ya responde (nacimiento, géneros) ceden su sitio a las suyas.
         faq=[(x['pregunta'],x['respuesta']) for x in own['faq']]+[(q,r) for q,r in faq if not q.startswith(('¿Cuándo nació','¿Qué tipo de libros escribe'))]
     shown_ids=[(AUTHOR_ID_LABELS[k],a['identificadores'][k]) for k in ('web','wikipedia') if k in a.get('identificadores',{}) and (k!='web' or third_party_links.alive(a['identificadores'][k]))]
@@ -5700,9 +5814,9 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
               '<p>'+esc(summary)+' <a class="text-action" href="'+author_url(a)+'">Volver a la ficha del autor</a></p></div></header>')
         extra=''
     main=('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>'+crumbs+'</ol></nav>'
-          +hero+toc+before+books_html
+          +hero+toc+before+shelves+books_html
           +extra+faq_html+'<div class="catalogue-end"><a class="text-action" href="'+AUTHORS_BASE+'">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'
-          +(('<p class="catalogue-source"><a href="'+PHOTO_CREDITS_URL+'#'+esc(a['slug'])+'">Créditos de la foto</a></p>') if photo and a.get('foto') else '')+'</main>')
+          +(author_photo_credit_line(a) if photo and a.get('foto') else '')+'</main>')
     person={'@type':'Person' if person_like else 'Organization','@id':base+'#person','name':a['nombre'],'url':base,'description':bio}
     if a.get('nacimiento'):
         person['birthDate']=a['nacimiento']
@@ -5737,7 +5851,10 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
         meta='Página '+str(page_number)+' de '+str(pages)+' de los libros de '+a['nombre']+' en el catálogo, de los más recientes a los más antiguos.'
     if len(title)+len(' | David Porto Díaz')<=75:
         title+=' | David Porto Díaz'
-    return render_detail_page(template,main,canonical,title,meta if a.get('tipo') != 'bibliografico' or count else bio,schema,selected[0] if selected else None)
+    page=render_detail_page(template,main,canonical,title,meta if a.get('tipo') != 'bibliografico' or count else bio,schema,selected[0] if selected else None)
+    if author_is_thin(a,count):
+        page=page.replace('<meta name="robots" content="index,follow,max-image-preview:large" />','<meta name="robots" content="noindex,follow" />',1)
+    return page
 
 def release_milestones(selected, anchor):
     """«Último libro» (publicado, fecha <= hoy en Madrid) y «Próximo» (el más cercano después de hoy) de una
@@ -5893,7 +6010,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
                + ''.join('<li>' + ('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(f['titulo']) + NEW_TAB + '</a>' if third_party_links.alive(f['url']) else esc(f['titulo'])) + '</li>' for f in own_sources)
                + '</ul>' + ('<p class="catalogue-source">Historia y preguntas revisadas ' + esc(_on_date(life_date_label(own['fecha_revision']))) + '.</p>' if own and own.get('fecha_revision') else '') + '</details>') if first and (p['fuentes'] or own_sources or (own and own.get('fecha_revision'))) else ''
     cuerpo = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
-            '<header class="catalogue-author-hero"><p class="eyebrow">Editoriales · Libros recomendados</p><h1>' + heading + '</h1>' + lead + (release_milestones(every, data_anchor(books)) + publisher_amazon_cta(p) if first else '') + '</header>' + toc + releases + own_before + context
+            '<header class="catalogue-author-hero"><p class="eyebrow">Editoriales · Libros recomendados</p><h1>' + heading + '</h1>' + lead + (release_milestones(every, data_anchor(books)) + publisher_amazon_cta(p) if first else '') + '</header>' + toc + releases + own_before + (saga_shelves(data, every, PUBLISHER_SAGAS) if first else '') + context
             + '<section aria-labelledby="publisher-books"><h2 id="publisher-books">Libros de ' + esc(p['nombre']) + ' en el catálogo</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p>' + position + (card_grid(listed, data, data_anchor(books)) if listed else '<p>Todos sus libros del catálogo están en las secciones de arriba.</p>')
             + catalogue_pager(page_number, pages, publisher_url(p)) + '</section>' + own_after + sources
             + '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
@@ -6093,11 +6210,13 @@ def saga_number_of(saga, b):
 
 
 def saga_link(data, b):
-    """Enlace de la ficha a la página de su saga, con la clase del enlace «Más del autor» (sin diseño nuevo)."""
-    saga = saga_page_of(data, b)
-    if not saga:
+    """«Libro 3 de la saga «…»»: enlace a la página de la saga o, si no tiene, a sus portadas en esta ficha, con la clase del enlace «Más del autor» (sin diseño nuevo)."""
+    page, saga = saga_page_of(data, b), saga_of(data, b)
+    if not page and not saga:
         return ''
-    return '<p class="catalogue-more-author"><a href="' + saga_url(saga) + '">Orden de lectura de la saga «' + esc(saga['nombre']) + '»</a></p>'
+    numero = saga_number_of(page, b) if page else saga[1][saga[2]][0]
+    return ('<p class="catalogue-more-author"><a href="' + (saga_url(page) if page else '#saga-libros') + '">'
+            + (f'Libro {numero} de la saga' if numero else 'Pertenece a la saga') + ' «' + esc(page['nombre'] if page else saga[0]) + '»</a></p>')
 
 
 def saga_missing_numbers(saga):
@@ -6989,7 +7108,7 @@ def photo_credit(a):
 
 
 def render_photo_credits(authors, template):
-    shown = sorted((a for a in authors if a.get('foto')), key=lambda a: a['nombre'].casefold())
+    shown = sorted((a for a in authors if a.get('foto') and not foto_de_amazon(a)), key=lambda a: a['nombre'].casefold())
     trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Autores', AUTHORS_BASE), ('Créditos de las fotos', PHOTO_CREDITS_URL)]
     crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">Créditos de las fotos</li>'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
@@ -7466,6 +7585,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     WORK_EDITIONS.update(editions)
     WORK_OF.update(work_of)
     index_categories(data)
+    EN_SAGA.clear()
+    EN_SAGA.update({i: f'{nombre}|{puesto:04d}' for i, (nombre, _, puesto) in saga_index(data).items()})
     authors = author_records(root)
     fases.marca('cargar textos, obras y autores')
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
@@ -7490,20 +7611,23 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     require(all(a['slug'] != 'pagina' for a in active_authors), 'Un autor con slug «pagina» chocaría con /recomendaciones/autores/pagina/N/')
     author_counts = author_book_counts(books)
     author_pages_of = {a['slug']: author_page_count(author_counts.get(a['nombre'], 0)) for a in active_authors}
+    # El índice, los parecidos y el mapa llevan solo a los autores con algo que contar (author_is_thin).
+    thin_authors = {a['slug'] for a in active_authors if author_is_thin(a, author_counts.get(a['nombre'], 0))}
+    listed_authors = [a for a in active_authors if a['slug'] not in thin_authors]
     for a in active_authors:
         for number in range(1, author_pages_of[a['slug']] + 1):
-            outputs[author_page_url(a, number).lstrip('/') + 'index.html'] = render_author(a, data, books, template, active_authors, anchor, number)
+            outputs[author_page_url(a, number).lstrip('/') + 'index.html'] = render_author(a, data, books, template, listed_authors, anchor, number)
     fases.marca(f'fichas de autor ({len(active_authors)}, {sum(author_pages_of.values())} páginas)')
     catalogue_publishers = all_publisher_records(root)
-    author_pages = max(1, math.ceil(len(una_vez('filas-autores', (active_authors, books, data, catalogue_publishers), lambda: author_rows(active_authors, books, data, catalogue_publishers, data_anchor(books)))) / CATALOGUE_PAGE_SIZE))
+    author_pages = max(1, math.ceil(len(una_vez('filas-autores', (listed_authors, books, data, catalogue_publishers), lambda: author_rows(listed_authors, books, data, catalogue_publishers, data_anchor(books)))) / CATALOGUE_PAGE_SIZE))
     publisher_index_pages = max(1, math.ceil(len(publisher_rows(catalogue_publishers, books, data, data_anchor(books))) / CATALOGUE_PAGE_SIZE))
     for number in range(1, author_pages + 1):
-        outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(active_authors, books, template, data, number, catalogue_publishers)
+        outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(listed_authors, books, template, data, number, catalogue_publishers)
     fases.marca(f'índice de autores ({author_pages} páginas)')
     outputs[PHOTO_CREDITS_URL.lstrip('/') + 'index.html'] = render_photo_credits(active_authors, template)
     map_path = root / 'mapa-del-sitio/index.html'
     if map_path.exists():
-        outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, authors, catalogue_publishers, author_pages, publisher_index_pages, amazon_sagas(data), category_pages(data, books), [(a, author_pages_of[a['slug']]) for a in active_authors if author_pages_of[a['slug']] > 1])
+        outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, [a for a in authors if a['slug'] not in thin_authors], catalogue_publishers, author_pages, publisher_index_pages, amazon_sagas(data), category_pages(data, books), [(a, author_pages_of[a['slug']]) for a in active_authors if author_pages_of[a['slug']] > 1])
     fases.marca('créditos y mapa')
     slugs_with_books = {book_publisher_slug(b) for b in books}
     require('pagina' not in slugs_with_books, 'Un sello con slug «pagina» chocaría con /recomendaciones/editoriales/pagina/N/')
@@ -7576,7 +7700,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry = json.loads((root / 'data/content-registry.json').read_text(encoding='utf-8'))
     previous = list(registry['entries'])
     registry['entries'] = registry_entries(books)
-    registry['entries'] += [{'id': 'reading-author-' + a['slug'], 'url': author_url(a), 'label': a['nombre'], 'shortLabel': a['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': author_url(a).lstrip('/') + 'index.html'} for a in active_authors]
+    registry['entries'] += [{'id': 'reading-author-' + a['slug'], 'url': author_url(a), 'label': a['nombre'], 'shortLabel': a['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': author_url(a).lstrip('/') + 'index.html', **({'searchIndex': False, 'sitemap': False} if a['slug'] in thin_authors else {})} for a in active_authors]
     registry['entries'] += [{'id': 'reading-publisher-' + p['slug'], 'url': publisher_url(p), 'label': p['nombre'], 'shortLabel': p['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': publisher_url(p).lstrip('/') + 'index.html', **({'searchIndex': False, 'sitemap': False} if publisher_is_thin(p, books, anchor) else {})} for p in active_publishers]
     registry['entries'] += [{'id': 'reading-index-' + key, 'url': '/recomendaciones/' + key + '/', 'label': label, 'shortLabel': label, 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': 'recomendaciones/' + key + '/index.html'} for key, label in (('autores', 'Autores'), ('editoriales', 'Editoriales del catálogo'))]
     registry['entries'] += saga_registry_entries(sagas)

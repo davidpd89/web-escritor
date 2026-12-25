@@ -23,6 +23,41 @@ def titulos(sagas):
     return [[[x['titulo'] for x in e] for e in s] for s in sagas]
 
 
+class NombreYNumero(unittest.TestCase):
+    def saga(self, *libros, **textos):
+        salida = orden_sagas.con_nombre(list(libros), [{'nombre': 'Autora Uno', 'slug': 'autora-uno'}], textos)
+        return [(nombre, [(n, e[0]['titulo']) for n, e in entregas]) for nombre, entregas in salida]
+
+    def test_el_nombre_se_lee_como_esta_escrito_y_cada_entrega_lleva_su_numero(self):
+        self.assertEqual(self.saga(libro('La asistenta'), libro('El secreto (La asistenta 2)'), libro('La jefa (La asistenta 3)')),
+                         [('La asistenta', [(1, 'La asistenta'), (2, 'El secreto (La asistenta 2)'), (3, 'La jefa (La asistenta 3)')])])
+
+    def test_el_primero_de_la_lista_del_autor_es_el_1_y_la_novela_corta_no_lleva_numero(self):
+        texto = {'sagas': [{'nombre': 'La asistenta', 'libros': ['La asistenta', 'El secreto', 'La boda', 'La jefa']}]}
+        [(nombre, entregas)] = self.saga(libro('La asistenta'), libro('El secreto (La asistenta 2)'), libro('La boda'),
+                                         libro('La jefa (La asistenta 3)'), **{'autora-uno': texto})
+        self.assertEqual((nombre, [n for n, _ in entregas]), ('La asistenta', [1, 2, None, 3]))
+
+    def test_sin_libros_del_principio_no_se_renumera(self):
+        texto = {'autora-uno': {'sagas': [{'nombre': 'La casa', 'libros': ['La casa', 'El secreto', 'Vigila']}]}}
+
+        def numeros(*titulos):
+            return [n for _, entregas in self.saga(*map(libro, titulos), **texto) for n, _ in entregas]
+        self.assertEqual(numeros('El secreto', 'Vigila'), [2, 3])
+        self.assertEqual(numeros('La casa', 'El secreto', 'Vigila (La casa 3)'), [1, 2, 3])
+        self.assertEqual(numeros('La casa', 'El secreto', 'Vigila (La casa 2)'), [None, None, 2], 'hay una precuela: no se sabe cuál es el 1')
+
+    def test_nombre_sin_rotulos_ni_mayusculas(self):
+        for escrito, visible in {'Crimson Moth. Libro': 'Crimson Moth', 'Serie Pecados,': 'Pecados', 'Blue period, vol.': 'Blue period',
+                                 'HERO ORGANIZATION': 'Hero organization', 'MAD': 'MAD', 'manara': 'Manara', '¡Atrapa a ese!': '¡Atrapa a ese!',
+                                 'Detective conan n?': 'Detective conan'}.items():
+            with self.subTest(escrito):
+                self.assertEqual(orden_sagas.nombre_visible(escrito), visible)
+
+    def test_el_numero_de_una_coleccion_no_hace_saga(self):
+        self.assertEqual(self.saga(libro('Meditaciones'), libro('Meditaciones: 103 (Los pequeños libros de la sabiduría)')), [])
+
+
 class EntregaDelTitulo(unittest.TestCase):
     def test_lee_la_serie_y_el_numero(self):
         for titulo, esperado in {

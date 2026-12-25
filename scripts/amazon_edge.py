@@ -253,7 +253,8 @@ class Lector:
             lanzar_edge()
             self.tab = crear_pestana_fondo()
             _PROPIAS.add(self.tab['id'])
-            self.ws = websocket.create_connection(self.tab['webSocketDebuggerUrl'], timeout=CARGA_S, suppress_origin=True)
+            self.ws = websocket.create_connection(self.tab['webSocketDebuggerUrl'], timeout=CARGA_S, suppress_origin=True,
+                                                  skip_utf8_validation=True)  # en Python puro costaba 1 s por ficha (25/12)
             self.paginas = 0
             self.send('Page.enable')
             minimizar(self)
@@ -404,6 +405,64 @@ class LectorLigero(Lector):
             self.cerrar()
             raise OSError(f'Edge lector: {exc!r}') from exc
         return amazon_plano.con_bloque(documento, url)
+
+    def varias(self, urls):
+        """{url: HTML o HTTPError/OSError}: las fichas de una tanda, pedidas a la vez desde la pestaña ya en amazon.es."""
+        if self.ws is None:
+            self.abrir()
+            self.en_amazon = False
+        try:
+            if not getattr(self, 'en_amazon', False) or self.paginas >= PAGINAS_POR_PESTANA:
+                self.cargar(urls[0])  # renueva la pestaña si ya acumula muchas
+                self.en_amazon = True
+            self.paginas += len(urls)
+            pedidas = self.evaluar(VARIAS % json.dumps(list(urls)))
+        except (OSError, ValueError):
+            self.cerrar()
+            raise
+        except Exception as exc:  # websocket cerrado a mitad
+            self.cerrar()
+            raise OSError(f'Edge lector: {exc!r}') from exc
+        return {u: (html if estado == 200 else HTTPError(u, estado, 'Amazon', None, None) if estado else OSError(html))
+                for u, estado, html in pedidas}
+
+
+VARIAS = """Promise.all(%s.map(u => fetch(u, {credentials: 'include', signal: AbortSignal.timeout(30000)})
+    .then(async r => [u, r.status, await r.text()]).catch(e => [u, 0, String(e)])))"""
+
+
+class LectorParalelo:
+    """`fetch(url)` para varios hilos: quien llega con la pestaña ocupada espera, y el siguiente turno se lleva de una vez
+    todo lo que se haya juntado (hasta `tanda`). 25/12/2026: de una en una eran ~600 libros por hora; así, unos 5.000."""
+
+    def __init__(self, ligero, tanda=16, juntar=0.05):
+        self.ligero, self.tanda, self.juntar = ligero, tanda, juntar
+        self._cola = []
+        self._apuntar, self._turno = threading.Lock(), threading.Lock()
+
+    def fetch(self, url):
+        import amazon_plano
+        ficha = [url, None]  # propia de esta llamada: dos hilos pueden pedir la misma dirección
+        with self._apuntar:
+            self._cola.append(ficha)
+        while ficha[1] is None:
+            with self._turno:
+                if ficha[1] is None:
+                    time.sleep(self.juntar)
+                    self._tanda()
+        if isinstance(ficha[1], Exception):
+            raise ficha[1]
+        return amazon_plano.con_bloque(ficha[1], url)
+
+    def _tanda(self):
+        with self._apuntar:
+            van, self._cola = self._cola[:self.tanda], self._cola[self.tanda:]
+        try:
+            llegadas = self.ligero.varias(list(dict.fromkeys(u for u, _ in van)))
+        except Exception as exc:  # noqa: BLE001 - la tanda entera falla; nadie puede quedarse esperando
+            llegadas = {u: exc for u, _ in van}
+        for ficha in van:
+            ficha[1] = llegadas.get(ficha[0]) or OSError('Amazon no respondió')
 
 
 _LECTOR = None
