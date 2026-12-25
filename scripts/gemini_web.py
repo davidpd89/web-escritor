@@ -30,6 +30,23 @@ def sin_sesion(page):
                 or page.locator(ENTRAR).filter(has_text=ENTRAR_TEXTO).count())
 
 
+# Recién abierto el Edge, Google renueva la sesión y la cabecera enseña «Iniciar sesión» unos segundos: el 25 y el 26/12
+# el carril descansó una hora por eso y a la vuelta seguía con la misma sesión. Solo cuenta si aguanta las recargas.
+CONFIRMAR_SESION_S = (5, 15, 30)
+
+
+def confirmar_sesion(page, timeout_ms):
+    """True si hay sesión; recarga y vuelve a mirar antes de darla por perdida."""
+    for espera in CONFIRMAR_SESION_S:
+        if not sin_sesion(page):
+            return True
+        page.wait_for_timeout(espera * 1000)
+        page.goto(URL, wait_until='domcontentloaded', timeout=timeout_ms)
+        page.locator(EDITOR).first.wait_for(state='visible', timeout=timeout_ms)
+        page.wait_for_timeout(3000)
+    return not sin_sesion(page)
+
+
 class SinSesion(RuntimeError):
     segundos = 300
 
@@ -82,7 +99,7 @@ def make_send(puerto):
                 editor = page.locator(EDITOR).first
                 editor.wait_for(state='visible', timeout=min(timeout_ms, 90000))
                 page.wait_for_timeout(1500)  # el botón de la cabecera llega después que el editor
-                if sin_sesion(page):
+                if not confirmar_sesion(page, min(timeout_ms, NAVEGAR_MS)):
                     raise SinSesion('Gemini sin sesión de Google: hay que iniciarla a mano en el Edge del carril')
                 message, turn = question, 0
                 while message:
