@@ -15,6 +15,11 @@ no el código de salida:
 - `racha_main`: un workflow con `minimo` (2) o más fallos seguidos en main por push o schedule (16 rojos de
   recommendations-browser-qa y 37 de reading-failure-resilience pasaron sin aviso: el último veredicto ya lo daba
   `main_rojo`, pero nadie contaba la racha).
+- `veredicto_main`: el último veredicto en main (cualquier evento) de cada workflow de la lista es un fallo. Pide los
+  runs de ese workflow (`gh run list -w`), no la ventana común: con ~2.000 runs al día, los 300 de `racha_main` son
+  4-5 h y no llegan al run anterior de un flujo que corre cada 12 h. El 25/12 cinco contratos de
+  run-python-contracts.sh (main-contratos.yml y la batería nocturna de required-merge-gate.yml) llevaron horas
+  rojos en main sin aviso; solo se vieron cuando una PR de Atlas usó la comprobación amplia (#3009).
 - `pr_dirty`: PR abierta (no borrador) en DIRTY en dos vueltas seguidas del pulso: se avisa con número y rama.
 - `pr_atascada`: PR abierta con auto-merge activado desde hace más de `max_min` (60) minutos y en DIRTY o BLOCKED.
 - `bugs_web`: la cola de issues `bug-web` abiertas crece `dias` (3) días seguidos (scripts/bugs_web.py, jefe16).
@@ -65,7 +70,8 @@ RECORDATORIO_H = 24
 # Comprobaciones que solo necesitan gh: las que corre `--actions` en empleados-latido.yml (sin PC, sin cuota de Claude).
 # relanzar_despliegue también en Actions (23/12): GitHub descarta casi todos los schedules del repo y el pulso de
 # Windows es una sola máquina; con las dos redes el cron perdido se relanza aunque una falle (en_vuelo evita el doble).
-CLAVES_ACTIONS = ('workflow', 'main_rojo', 'racha_main', 'pr_atascada', 'pr_dirty', 'frescura', 'relanzar_despliegue')
+CLAVES_ACTIONS = ('workflow', 'main_rojo', 'racha_main', 'veredicto_main', 'pr_atascada', 'pr_dirty', 'frescura',
+                  'relanzar_despliegue')
 DEDUP_H = 3  # conserva la causa aunque se recupere entre dos pasadas
 _JUNTO = Path(__file__).resolve().with_name('pulso.json')
 CONFIG = _JUNTO if _JUNTO.is_file() else ROOT / 'config/pulso.json'
@@ -277,6 +283,37 @@ def chequear_racha_main(c, t, runs=None):
         return False, f'{len(rachas)} con racha roja: ' + ', '.join(
             f'{n} ({len(rs)} seguidos, runs {_ids_runs(rs)})' for n, rs in mayores)
     return True, f'ninguno con {c.get("minimo", 2)} rojos seguidos en main'
+
+
+def runs_workflow_main(workflow, repo, n=10):
+    """Los `n` runs terminados más recientes de un workflow en main."""
+    return gh_listas.ultimas(_gh, 'run', 'list', '-R', repo, '-w', workflow, '-b', 'main', '-s', 'completed',
+                             '--json', 'conclusion,createdAt,url,event', n=n)
+
+
+def chequear_veredicto_main(c, t, runs=runs_workflow_main):
+    """Avisa si el último veredicto en main de algún workflow de `veredicto_main` es un fallo: (bien, texto).
+
+    Un solo rojo basta: estos flujos corren pocas veces al día y cada rojo deja main sin validar horas.
+    """
+    repo = c.get('repo', 'davidpd89/web-escritor')
+    rojos, verdes = [], 0
+    for wf in c['veredicto_main']:
+        try:
+            lista = runs(wf, repo, c.get('ventana', 10))
+        except RuntimeError as e:
+            return None, f'gh no responde: {e}'
+        ultimo = next((r for r in sorted(lista, key=lambda r: r['createdAt'], reverse=True)
+                       if r.get('conclusion') in VEREDICTOS), None)
+        if ultimo is None:
+            continue
+        if ultimo['conclusion'] == 'success':
+            verdes += 1
+        else:
+            rojos.append(f"{wf} ({ultimo.get('event', '?')} {ultimo['createdAt']}, {ultimo['url']})")
+    if rojos:
+        return False, f'{len(rojos)} en rojo en main: ' + ', '.join(rojos)
+    return True, f'{verdes} con último veredicto verde en main'
 
 
 def _ids_runs(runs, tope=3):
@@ -972,6 +1009,8 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
                 resultados[n] = chequear_main_rojo(c, t)
             elif 'racha_main' in c:
                 resultados[n] = chequear_racha_main(c, t)
+            elif 'veredicto_main' in c:
+                resultados[n] = chequear_veredicto_main(c, t)
             elif 'pr_atascada' in c:
                 resultados[n] = chequear_pr_atascadas(c, t)
             elif 'pr_dirty' in c:
