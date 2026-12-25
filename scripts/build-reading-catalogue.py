@@ -1731,7 +1731,7 @@ def age_phrase(age):
 
 
 def own_meta_description(b, data=None):
-    """Meta con datos de la edición y lo que aporta la ficha; nunca la escribe el redactor.
+    """Meta con lo que dice «Para quién es» (textos con ENCARGO_META) o, si no, con los datos de la edición.
 
     Única en el catálogo (02/12/2026, PR de textos roja por 10 grupos de ediciones con la misma meta): con `data`, si
     el texto coincide con el de otra ficha publicada (ediciones especiales, volúmenes, reimpresiones con otro ISBN que
@@ -1766,7 +1766,32 @@ def _compute_shared_own_metas(data):
     return {t for t, ids in seen.items() if len(ids) > 1}
 
 
+# 25/12/2026: desde el encargo 2 (scripts/reading-texts.py, ENCARGO) «Para quién es» abre respondiendo con lo propio del
+# libro y pasa el control de calidad; antes la meta era solo «… Antes de elegirlo: para quién es», igual en todas.
+ENCARGO_META = 2
+FRASE = re.compile(r'(?<=[.!?»])(?<!\b[A-ZÁÉÍÓÚÑ]\.)\s+(?=[A-ZÁÉÍÓÚÑ¿¡«\d])')
+
+
+def meta_para_quien(b, ident=''):
+    """«Título, de Autoría. Primera frase de Para quién es.» sin cortar ninguna frase, en 160 caracteres; None si no cabe."""
+    t = OWN_TEXTS[b['id']]
+    texto = next((x['texto'] for x in t['bloques'] if x['modulo'] == 'para_quien'), '') if t.get('encargo', 0) >= ENCARGO_META else ''
+    frases = FRASE.split(' '.join(texto.split()))
+    if len(frases[0]) < 50 or frases[0][-1] != '.':
+        return None
+    quien = b['autores'][0] + (' y otros' if len(b['autores']) > 1 else '') if b['autores'] else ''
+    entradas = [f'{name}, de {quien}. ' for name in short_titles(display_title(b['titulo']))] if quien else []
+    cola = f' {ident}.' if ident else ''
+    for entrada in (*entradas, ''):
+        for n in (2, 1):
+            if len(meta := entrada + ' '.join(frases[:n]) + cola) <= 160 and meta.endswith('.'):
+                return meta
+    return None
+
+
 def _own_meta(b, ident=''):
+    if meta := meta_para_quien(b, ident):
+        return meta
     t = OWN_TEXTS[b['id']]
     fmt, pages, age = (b.get('formato_edicion', '').replace('-', ' '), etiqueta_paginas(b['numero_paginas']) if b.get('numero_paginas') else '',
                        age_phrase(b.get('edad_recomendada', '')))
