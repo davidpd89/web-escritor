@@ -53,7 +53,9 @@ let cerrada = false;
 const cerrar = async (code) => { if (!cerrada) { cerrada = true; await page.close().catch(() => {}); } process.exit(code); };
 process.on('uncaughtException', (e) => { console.error(String(e).slice(0, 300)); void cerrar(1); });
 process.on('unhandledRejection', (e) => { console.error(String(e).slice(0, 300)); void cerrar(1); });
-setTimeout(() => { console.error('plazo de 28 min agotado'); void cerrar(4); }, 28 * 60000);
+// GPT_PLAZO_MIN: quien llama con menos tiempo (las reseñas, 20 min por tanda) pone aquí el suyo.
+const PLAZO_MIN = Number(process.env.GPT_PLAZO_MIN) || 28;
+setTimeout(() => { console.error(`plazo de ${PLAZO_MIN} min agotado`); void cerrar(4); }, PLAZO_MIN * 60000);
 // argv[2] opcional: URL de una conversación para seguir en ella.
 // 90 s: con la máquina cargada chatgpt.com supera los 30 s por defecto (26/11, ronda 10).
 await page.goto(process.argv[2] || 'https://chatgpt.com/', {timeout: 90000});
