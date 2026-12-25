@@ -158,5 +158,26 @@ class NormalizarTest(unittest.TestCase):
         self.assertEqual(n.normalizar(libros), 0, 'idempotente sobre datos reales')
 
 
+class ConjuncionEnElNombre(unittest.TestCase):
+    def test_libro_y_ficha_de_autor_se_leen_igual(self):
+        # 25/12, run 51759032633: el libro pasaba a «y», la ficha seguía en «Y» y el contrato de autores tumbó la carga.
+        import reading_intake_core as core
+        libro = {'autores': ['José García de León Y Pizarro']}
+        n.normalizar_textos_de_ficha(libro)
+        ficha = core.author_index([core.display_author('José García de León Y Pizarro')])
+        self.assertEqual(libro['autores'], ['José García de León y Pizarro'])
+        self.assertEqual(core.canonical_authors(core.split_authors(libro['autores']), ficha), libro['autores'])
+
+    def test_pais_del_autor_con_tilde_y_sin_fechas(self):
+        from author_names import nombre_de_lugar
+        for bruto, limpio in (('Imperio aleman (1871-1949)', 'Imperio alemán'), ('Imperio alemán', 'Imperio alemán'), ('Georgia', 'Georgia')):
+            self.assertEqual(nombre_de_lugar(bruto), limpio)
+
+    def test_no_se_cambia_si_partiria_a_una_persona_en_dos(self):
+        libro = {'autores': ['Víctor López Seoane Y Pardo Montenegro']}
+        n.normalizar_textos_de_ficha(libro)
+        self.assertEqual(libro['autores'], ['Víctor López Seoane Y Pardo Montenegro'])
+
+
 if __name__ == '__main__':
     unittest.main()

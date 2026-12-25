@@ -13,7 +13,7 @@ import re
 import unicodedata
 from datetime import date
 
-from reading_intake_core import clean_author, clean_title, strip_shouting
+from reading_intake_core import Y_EN_NOMBRE, clean_author, clean_title, split_authors, strip_shouting
 from reading_titles import fix_mojibake
 
 LIGADURAS = {0xFB00: 'ff', 0xFB01: 'fi', 0xFB02: 'fl', 0xFB03: 'ffi', 0xFB04: 'ffl', 0xFB05: 'st', 0xFB06: 'st'}
@@ -236,8 +236,6 @@ SOBRECUBIERTA = re.compile(r'\bs/cub\.', re.I)
 PUNTO_DOBLE_PLANTILLA = re.compile(r'(?<!\.)\.\.(?= (?:Edición|Consta|La editorial|Publicación) )')
 # Sinopsis breve que acaba la frase y luego añade «…»: «Cinco facciones. Cinco futuros.…» (~280 fichas).
 ELIPSIS_TRAS_FRASE = re.compile(r'(?<=[.!?])…$')
-# Conjunción en mayúscula dentro de un nombre: «Cayetano Vidal Y Valenciano», «Mikecrack El Trollino Y Timba Vk» (56).
-Y_EN_NOMBRE = re.compile(r'(?<=[^\W\d_]) Y (?=[A-ZÁÉÍÓÚÑ])')
 
 
 def sello_limpio(editorial):
@@ -276,7 +274,8 @@ def normalizar_textos_de_ficha(book):
         cambios += _set(book, 'sinopsis_breve', ELIPSIS_TRAS_FRASE.sub('', book['sinopsis_breve']))
     autores = book.get('autores')
     if isinstance(autores, list) and all(isinstance(a, str) for a in autores):
-        nuevos = [Y_EN_NOMBRE.sub(' y ', a) for a in autores]
+        # Con «y» la separación de autores puede partir un nombre («Víctor López Seoane y Pardo Montenegro»): ese se queda.
+        nuevos = [n if len(split_authors([n := Y_EN_NOMBRE.sub(' y ', a)])) == len(split_authors([a])) else a for a in autores]
         if nuevos != autores:
             if isinstance(book.get('descripcion_breve'), str):
                 texto = book['descripcion_breve']

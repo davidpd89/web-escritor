@@ -796,6 +796,10 @@ NOMBRES_EN_MINUSCULAS = frozenset({'bell hooks', 'rupi kaur', 'danah boyd'})  # 
 _ABREVIATURAS_FINALES = frozenset({'inc', 'ltd', 'corp', 'coop', 'cía', 'sra', 'dra'})
 _TILDE_MAYUSCULA_DENTRO = re.compile(r"(?<=[A-Za-zñ])[ÁÉÍÓÚ](?=[a-zñáéíóú])")
 
+# «José García de León Y Pizarro» → «y». Va aquí, y no solo en el normalizador de libros, porque la ficha de autor tiene que
+# leerse igual: con el libro en «y» y la ficha en «Y» el contrato «una persona por autor» tumbó la carga (25/12, 51759032633).
+Y_EN_NOMBRE = re.compile(r'(?<=[^\W\d_]) Y (?=[A-ZÁÉÍÓÚÑ])')
+
 
 def _sin_punto_final(name: str) -> str:
     """Quita el punto que cierra la firma tras una palabra entera («Adams.»), no el de una inicial ni una abreviatura."""
@@ -865,7 +869,7 @@ def display_author(value: str) -> str:
     name = _sin_punto_final(clean_author(value))
     if _en_minusculas(name):
         name = _con_mayusculas(name)
-    return _TILDE_MAYUSCULA_DENTRO.sub(lambda m: m.group(0).lower(), name)
+    return Y_EN_NOMBRE.sub(' y ', _TILDE_MAYUSCULA_DENTRO.sub(lambda m: m.group(0).lower(), name))
 
 
 def _orden_religiosa(name: str) -> str:

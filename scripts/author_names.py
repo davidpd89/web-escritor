@@ -171,3 +171,13 @@ def photo_credit_name(raw: str) -> str:
     text = re.sub(r'^(?:Anonymous|An[oó]nimo)\s*(?:Autor desconocido)?(?=$|[\s;(])', 'Anónimo', text, flags=re.I)
     repeated = re.fullmatch(r'(.{3,}?)\s?\1', text)
     return (repeated.group(1) if repeated else text).strip()
+
+
+_ANIOS_DE_LUGAR = re.compile(r'\s*\(\d{3,4}\s*[-–]\s*\d{3,4}\)$')
+_ALEMAN = re.compile(r'\b([Aa])leman\b')
+
+
+def nombre_de_lugar(etiqueta):
+    """Etiqueta de Wikidata como se lee en la ficha: «Imperio aleman (1871-1949)» → «Imperio alemán». Sin esto la revisión de
+    tildes apartaba los libros de Lou Andreas-Salomé (25/12). Idempotente."""
+    return _ALEMAN.sub(r'\1lemán', _ANIOS_DE_LUGAR.sub('', etiqueta))
