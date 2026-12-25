@@ -222,15 +222,6 @@ class VariasFuentes(unittest.TestCase):
         self.assertFalse(rl.es_del_libro({'cabecera': 'Todo vuelve', 'texto': 'de otra autora'}, libro))
         planeta = {**LIBRO, 'titulo': 'Las Hijas de la Criada. Premio Planeta 2023 / The Maid', 'autores': ['Sonsoles Ónega']}
         self.assertTrue(rl.es_del_libro({'cabecera': 'Las hijas de la criada by Sonsoles Ónega | Goodreads', 'texto': ''}, planeta))
-        self.assertEqual(rl.consulta_de(planeta, 'reseña'), '"Las Hijas de la Criada" Sonsoles Ónega reseña')
-
-    def test_resultados_del_buscador_y_blogs(self):
-        href = 'https://duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.criticaspolares.com%2Fresena%2F&rut=x'
-        self.assertEqual(rl.url_real(href), 'https://www.criticaspolares.com/resena/')
-        self.assertEqual(rl.url_real('https://duckduckgo.com/l/?uddg=https%3A%2F%2Fduckduckgo.com%2Fy.js%3Fad%3D1'), '')
-        self.assertTrue(rl.es_blog('https://lahabitaciondelibros.blogspot.com/2023/todo-vuelve.html'))
-        for tienda in ('https://www.amazon.es/dp/1', 'https://www.lecturalia.com/libro/1/x', 'https://es.babelio.com/x'):
-            self.assertFalse(rl.es_blog(tienda))
 
     def test_robots_y_retry_after(self):
         rp = rl.urllib.robotparser.RobotFileParser()
@@ -256,26 +247,11 @@ class VariasFuentes(unittest.TestCase):
         self.assertNotIn('David iniciando', codigo)
         doc = (ROOT / 'docs' / 'resenas-seo-metodo.md').read_text(encoding='utf-8')
         self.assertNotIn('inicia sesión en Amazon en el Edge', doc)
-        self.assertIn('babelio', rl.PORTALES_DESCARTADOS)
 
 
 class Config(unittest.TestCase):
-    def test_el_escaneo_no_descarga_imagenes_ni_anuncios(self):
-        enviado = {}
-
-        class Contexto:
-            def new_cdp_session(self, pagina):
-                return self
-
-            def send(self, orden, datos=None):
-                enviado[orden] = datos
-        rl.aligerar(Contexto(), object())
-        self.assertIn('*amazon-adsystem.com*', enviado['Network.setBlockedURLs']['urls'])
-        self.assertIn('Network.enable', enviado)
-
     def test_puertos_y_prompt(self):
-        self.assertEqual(CFG['escaneo']['puerto'], 9295)
-        self.assertIn('.edge-resenas-9295', CFG['escaneo']['perfil'])
+        self.assertNotIn('puerto', CFG['escaneo'])  # el escaneo no abre navegador
         self.assertNotIn(CFG['gpt']['puerto'], rl.PUERTOS_PROHIBIDOS)
         texto = '\n'.join(CFG['prompt'])
         for clave in ('extensas', 'positivas', 'sin polémica', 'tono humano', 'detalles del libro'):
@@ -335,48 +311,62 @@ class ChatGPTCaido(unittest.TestCase):
         self.assertEqual(self.pasada({}, [])[2], [])
 
 
-class PestanaCaida(unittest.TestCase):
-    """24/12: la pestaña murió por memoria y los libros siguientes quedaron «sin opiniones» sin haberlos leído."""
+LARGA = 'Una lectura que se hace corta por su ritmo y por la voz de la protagonista. ' * 8
 
-    def pasada(self, resultados):
-        abiertos, estado = [], {}
 
-        @contextlib.contextmanager
-        def edge(_cfg):
-            abiertos.append(1)
-            yield object()
+class SinNavegador(unittest.TestCase):
+    """25/12 (David): las opiniones de Amazon ya están guardadas; una segunda fuente solo si traen poco texto."""
+    ITEM = {'id': LIBRO['id'], 'libro': LIBRO, 'asin': 'B000000000'}
 
-        def libro(_pagina, item, _cfg, _estado):
-            r = resultados.pop(0)
-            if isinstance(r, Exception):
-                raise r
-            return r, False
-        cola = [{'id': i, 'libro': LIBRO} for i in 'ab']
-        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(rl, 'edge_propio', edge), \
-                mock.patch.object(rl, 'escanear_libro', libro), mock.patch.object(rl, 'pausa', lambda _r: None):
+    def ops(self, n, texto, fuente='amazon.es'):
+        return [{'texto': f'{i} {texto}', 'estrellas': 5, 'pais': '', 'fuente': fuente, 'url': 'https://x'} for i in range(n)]
+
+    def test_con_amazon_basta_no_se_pide_goodreads(self):
+        with mock.patch.object(rl, 'opiniones_amazon', return_value=(self.ops(4, LARGA), ['Los lectores dicen…'])), \
+                mock.patch.object(rl, 'opiniones_goodreads') as gr:
+            opiniones, material = rl.escanear_libro(self.ITEM, CFG)
+        gr.assert_not_called()
+        self.assertEqual((len(opiniones), material), (4, ['Los lectores dicen…']))
+
+    def test_goodreads_completa_y_si_falla_se_sigue(self):
+        for gr, total in ((mock.Mock(return_value=self.ops(3, LARGA, 'goodreads')), 5), (mock.Mock(side_effect=rl.Bloqueado('403')), 2)):
+            with mock.patch.object(rl, 'opiniones_amazon', return_value=(self.ops(2, 'corta'), [])), mock.patch.object(rl, 'opiniones_goodreads', gr):
+                self.assertEqual(len(rl.escanear_libro(self.ITEM, CFG)[0]), total)
+
+    def test_usa_la_ficha_guardada_sin_pedir_nada(self):
+        import amazon_plano
+        bloque = {'titulo': LIBRO['titulo'], 'firma': [{'nombre': LIBRO['autores'][0]}], 'detalles': {}, 'resumen_opiniones': 'Gusta el ritmo',
+                  'opiniones': [{'texto': LARGA, 'estrellas': 5, 'pais': 'España'}, {'texto': 'Bien', 'estrellas': 5}]}
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(rl, 'FICHAS', Path(tmp)), \
+                mock.patch.object(amazon_plano, 'fetch', side_effect=AssertionError('no se pide')):
+            rl.fichas.Almacen(tmp).guardar('B000000000', bloque, '2026-12-25')
+            opiniones, material = rl.opiniones_amazon(LIBRO, 'B000000000')
+            self.assertEqual(([o['texto'] for o in opiniones], material), ([LARGA], ['Gusta el ritmo']))
+            rl.fichas.Almacen(tmp).guardar('B000000000', dict(bloque, titulo='Otro libro', firma=[]), '2026-12-25')
+            self.assertEqual(rl.opiniones_amazon(LIBRO, 'B000000000'), ([], []))
+
+    def test_goodreads_lee_el_json_de_la_pagina(self):
+        datos = {'props': {'pageProps': {'apolloState': {'Review:1': {'text': '<b>Me gustó</b> ' + LARGA, 'rating': 4}, 'Review:2': {'text': 'Bien'}, 'Book:1': {}}}}}
+        pagina = (f"<title>{LIBRO['titulo']} by {LIBRO['autores'][0]}</title><script id=\"__NEXT_DATA__\" type=\"application/json\">"
+                  + json.dumps(datos) + '</script>')
+        with mock.patch.object(rl, 'pedir', return_value=('https://www.goodreads.com/book/show/1-x?q=1', pagina)):
+            r = rl.opiniones_goodreads(LIBRO, CFG)
+        self.assertEqual([(o['estrellas'], o['url'], '<' in o['texto']) for o in r], [(4, 'https://www.goodreads.com/book/show/1-x', False)])
+        with mock.patch.object(rl, 'pedir', return_value=('https://www.goodreads.com/search?q=1', pagina)):
+            self.assertEqual(rl.opiniones_goodreads(LIBRO, CFG), [])
+
+    def test_captcha_para_la_pasada_sin_gastar_intentos_y_un_fallo_no(self):
+        cola = [{'id': i, 'libro': LIBRO} for i in 'abc']
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(rl, 'pausa', lambda _r: None), mock.patch.object(
+                rl, 'escanear_libro', side_effect=[ValueError('rara'), (self.ops(4, LARGA), []), rl.Bloqueado('captcha de Amazon')]):
+            estado = {}
             (Path(tmp) / 'opiniones').mkdir()
-            try:
-                hechos = rl.escanear(CFG, cola, 5, Path(tmp), estado)
-            except rl.PaginaCaida:
-                hechos = 'parada'
-        return hechos, len(abiertos), estado
+            self.assertEqual(rl.escanear(CFG, cola, 5, Path(tmp), estado), ['b'])
+        self.assertEqual([estado[i]['escaneo']['intentos'] for i in 'abc'], [1, 0, 0])
 
-    def test_reabre_y_repite_el_libro_a_medias(self):
-        bien = [{'texto': 'x', 'fuente': 'goodreads'}] * 5
-        hechos, abiertos, estado = self.pasada([rl.PaginaCaida('Page crashed'), bien, bien])
-        self.assertEqual((hechos, abiertos), (['a', 'b'], 2))
-        self.assertEqual(estado['a']['escaneo']['estado'], 'ok')
-
-    def test_si_sigue_cayendo_para_sin_marcar_libros(self):
-        hechos, abiertos, estado = self.pasada([rl.PaginaCaida('Page crashed')] * 5)
-        self.assertEqual((hechos, abiertos), ('parada', 3))
-        self.assertNotIn('a', estado)
-
-    def test_una_fuente_caida_no_es_un_libro_sin_opiniones(self):
-        with mock.patch.object(rl, 'escanear_goodreads', side_effect=RuntimeError('Page.goto: Page crashed')), \
-                mock.patch.object(rl, 'escanear_amazon', side_effect=RuntimeError('Page.goto: Page crashed')):
-            with self.assertRaises(rl.PaginaCaida):
-                rl.escanear_libro(object(), {'id': LIBRO['id'], 'libro': LIBRO, 'asin': 'B000000000'}, CFG, {})
+    def test_el_material_ayuda_y_tampoco_se_copia(self):
+        self.assertIn('Gusta el ritmo', rl.prompt_de(LIBRO, [OPINION], CFG, ['Gusta el ritmo']))
+        self.assertNotIn('MATERIAL DE APOYO', rl.prompt_de(LIBRO, [OPINION], CFG))
 
 
 class Ficha(unittest.TestCase):
