@@ -91,6 +91,8 @@ class AuthorVariantsTest(unittest.TestCase):
         self.assertEqual(split_authors(["Fiódor M. Dostoievski"]), ["Fiódor Dostoievski"])
         self.assertEqual(split_authors(["Fiodor Dostoyevski", "Lev Tolstoi"]), ["Fiódor Dostoievski", "León Tolstói"])
         self.assertEqual(split_authors(["Sir Arthur Conan Doyle / Homer"]), ["Arthur Conan Doyle", "Homero"])
+        # La fuente trae la firma sin tilde; publicada así, check-copy-tildes paraba el índice (25/12).
+        self.assertEqual(split_authors(["MATEO ALEMAN"]), ["Mateo Alemán"])
         # Homónimos: la inicial es lo único que los distingue y no se toca.
         for names in (["James Robinson"], ["James A. Robinson"], ["Ana Sánchez"], ["Ana C. Sánchez"], ["Kishimoto"]):
             self.assertEqual(split_authors(names), names)

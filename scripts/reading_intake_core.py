@@ -232,6 +232,8 @@ AUTORES_UNIFICADOS = {
     'Maria Grau i Saló': ('Maria Grau Saló',),
     'Mark Twain': ('Marc Twain',),
     'Masami Yuuki': ('Masami Yuki',),
+    # Sin tilde la firma rompía «Check content indexes» (check-copy-tildes en editorial-iberia, 25/12, run 51857707086).
+    'Mateo Alemán': ('Mateo Aleman',),
     'Matt Kindt': ('Matt Kind',),
     'Michel Fiffe': ('Michael Fiffe',),
     'Miguel de Cervantes': ('Miguel de Cervantes Saavedra',),
