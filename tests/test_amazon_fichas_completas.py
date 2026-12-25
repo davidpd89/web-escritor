@@ -260,7 +260,7 @@ class Lector(unittest.TestCase):
                 return False
 
         def sleep(_):
-            if len(hechos) >= 6:
+            if len(hechos) >= 8:
                 raise StopIteration
         with tempfile.TemporaryDirectory() as tmp, mock.patch.object(audit, 'RECORD', Path(tmp) / 'r.json'), \
                 mock.patch.object(audit, 'git', return_value='{"autores": []}'), \
@@ -268,7 +268,8 @@ class Lector(unittest.TestCase):
                 mock.patch.object(audit.time, 'sleep', side_effect=sleep):
             with self.assertRaises(StopIteration):
                 audit.loop(SimpleNamespace(hours=1, publish_at=[]), lambda url: '', Falso('listado'), Falso('autor'), nuevos=Falso('nuevo'))
-        self.assertEqual(hechos[:6], ['nuevo', 'listado', 'nuevo', 'autor', 'nuevo', 'nuevo'])
+        self.assertEqual(hechos[:8], [*['nuevo'] * audit.NUEVOS_POR_TURNO, 'listado', *['nuevo'] * audit.NUEVOS_POR_TURNO, 'autor'])
+        self.assertGreaterEqual(audit.NUEVOS_POR_TURNO, 3, 'los libros que faltan van delante (25/12: 80 por hora con 1.300 en cola)')
 
 
 if __name__ == '__main__':
