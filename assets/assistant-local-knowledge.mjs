@@ -515,3 +515,114 @@ export function resolveLocalAnswer(query, context = {}) {
 
   return null;
 }
+
+// ---- Preguntas de lector sobre el catálogo -------------------------------------------------------------------------
+// «¿Qué libros salen esta semana?», «novela negra en audiolibro», «libros para una niña de 8 años», «en qué orden leo La
+// asistenta», «algo parecido a Harry Potter»: el registro del asistente solo conoce páginas fijas y las mandaba a Obras o
+// a un «no encuentro nada» (25/12/2026). Aquí se traducen a los filtros que el catálogo ya entiende en su dirección.
+const CATALOGUE = "/recomendaciones/";
+const NOT_A_READER_QUESTION = /\b(david|porto|manecillas|samuel|noveris|manuscritos?|editorial(?:es)?|convocatorias?|concursos?|certamen|herramientas?|escrib\w*|publicar|publico|mandar|enviar|fragmentos?|capitulos?|firmas?|eventos?|premios?|prensa|entrevistas?|portales|portal|magia|cuaderno|articulos?|blog|web)\b/u;
+const READER_WORDS = /\b(libros?|novelas?|comics?|mangas?|cuentos?|audiolibros?|ebooks?|kindle|sagas?|lecturas?|leer|leo|poemas?|poesia|recetas|biografias|regal\w*)\b/u;
+
+const READER_GENRES = Object.freeze([
+  [/\b(novela negra|policiac\w+|thrillers?|suspense|misterio|detectives?|crimen|crimenes)\b/u, "novela", "misterio-y-thriller", "misterio y thriller"],
+  [/\b(ciencia ficcion|distopi\w+)\b/u, "novela", "ciencia-ficcion", "ciencia ficción"],
+  [/\b(novelas? historicas?|ficcion historica)\b/u, "novela", "historica", "novela histórica"],
+  [/\b(romantic\w+|romance|de amor|erotic\w+)\b/u, "novela", "romantica-y-erotica", "novela romántica"],
+  [/\b(fantasia|fantastic\w+)\b/u, "novela", "fantasia", "fantasía"],
+  [/\b(terror|de miedo)\b/u, "novela", "terror", "terror"],
+  [/\bclasicos\b/u, "novela", "clasicos", "clásicos"],
+  [/\bmangas?\b/u, "comic-y-manga", "manga", "manga"],
+  [/\b(comics?|novelas? graficas?|tebeos?)\b/u, "comic-y-manga", "", "cómic"],
+  [/\b(poesia|poemas?)\b/u, "poesia", "", "poesía"],
+  [/\bteatro\b/u, "teatro", "", "teatro"],
+  [/\b(cocina|recetas)\b/u, "cocina", "", "cocina"],
+  [/\b(autoayuda|desarrollo personal)\b/u, "salud-y-crecimiento", "desarrollo-personal-y-autoayuda", "autoayuda"],
+  [/\bbiografias\b/u, "historia-y-ensayo", "biografias-y-memorias", "biografías"],
+]);
+const READER_FORMATS = Object.freeze([
+  [/\b(audiolibros?|escuchar)\b/u, "audiolibro", "audiolibro"],
+  [/\b(kindle|ebooks?|electronicos?)\b/u, "ebook", "Kindle"],
+  [/\btapa dura\b/u, "tapa-dura", "tapa dura"],
+  [/\b(tapa blanda|bolsillo)\b/u, "tapa-blanda", "tapa blanda"],
+]);
+const AGE_BANDS = Object.freeze([[2, "edad-0-2", "de 0 a 2 años"], [5, "edad-3-5", "de 3 a 5 años"], [8, "edad-6-8", "de 6 a 8 años"],
+  [12, "edad-9-12", "de 9 a 12 años"], [17, "edad-juvenil", "juvenil"]]);
+
+function catalogueLink(filters, title, excerpt, action = "Abrir el catálogo") {
+  const hash = Object.entries(filters).filter(([, value]) => value)
+    .map(([name, value]) => `${name}=${String(value).replace(/[%#&=\\<>"']/gu, " ").trim().replace(/\s+/gu, "+")}`).join("&");
+  return { id: "catalogo-filtrado", url: CATALOGUE + (hash ? `#${hash}` : ""), title, excerpt, action };
+}
+
+function readerAge(q) {
+  const years = q.match(/\b(\d{1,2})\s*anos\b/u);
+  if (years && Number(years[1]) < 18) return AGE_BANDS.find(([limit]) => Number(years[1]) <= limit);
+  if (/\b(adolescentes?|juveniles|juvenil)\b/u.test(q)) return AGE_BANDS[4];
+  if (/\bbebes?\b/u.test(q)) return AGE_BANDS[0];
+  if (/\b(infantil(?:es)?|ninos?|ninas?)\b/u.test(q)) return [0, "", "infantil y juvenil"];
+  return null;
+}
+
+// Lo que va tras la fórmula, con sus tildes: «¿En qué orden leo La asistenta?» → «La asistenta».
+function topicAfter(query, formula) {
+  const clean = String(query).normalize("NFC").replace(/[¿?¡!«»"]/gu, " ").replace(/\s+/gu, " ").trim();
+  const match = foldQuery(clean).match(formula);
+  if (!match) return "";
+  return clean.slice(match.index + match[0].length).trim().replace(/[.,;:]+$/u, "");
+}
+
+/** Respuesta con enlaces al catálogo para una pregunta de lector, o null si no lo es.
+ *  `search` es lo que además se busca en el índice de la web y `prefer` qué páginas interesan de lo encontrado. */
+export function resolveReaderQuery(query) {
+  const q = foldQuery(query).replace(/[¿?¡!«»".,;:]/gu, " ").replace(/\s+/gu, " ").trim();
+  if (!q || NOT_A_READER_QUESTION.test(q)) return null;
+
+  const order = topicAfter(query, /\b(?:en que orden|cual es el orden|orden de (?:lectura|publicacion)|orden para leer)\b(?: (?:se|debo|hay que|puedo|tengo que))*(?: (?:leo|lee|leen|leer|leerlos|van))?(?: de(?= (?:los|las|la)\b))?(?: (?:los libros|las novelas|la saga|la serie))?(?: del?\b)?/u);
+  if (order.length > 2) {
+    return { intent: "reader-order", search: order, prefer: ["/recomendaciones/sagas/", "/recomendaciones/autores/", "/recomendaciones/libros/"],
+      answer: `Esto es lo que hay de «${order}». En la ficha de cada libro de una saga, «Siguiente» lleva al tomo que toca después.`,
+      links: [catalogueLink({ q: order }, `«${order}» en el catálogo`, "Todos sus libros, con fecha, formato y precio.")] };
+  }
+
+  const similar = topicAfter(query, /\b(?:parecid\w+|similar(?:es)?|del estilo|al estilo) (?:a|de) (?:los libros de |la saga )?/u);
+  if (similar.length > 2) {
+    return { intent: "reader-similar", search: similar, prefer: ["/recomendaciones/parecidos/", "/recomendaciones/libros/", "/recomendaciones/autores/"],
+      answer: `Para encontrar algo parecido a «${similar}», empieza por su ficha: al final tiene «También te puede interesar», con libros de su mismo género.`,
+      links: [catalogueLink({ q: similar }, `«${similar}» en el catálogo`, "Sus ediciones y los libros relacionados.")] };
+  }
+
+  if (!READER_WORDS.test(q) && !/\b(novedades|lanzamientos)\b/u.test(q)) return null;
+
+  if (/\besta semana\b/u.test(q)) {
+    return { intent: "reader-week", search: "", prefer: [], answer: "Aquí están los libros que salen esta semana en España, día por día.",
+      links: [{ id: "novedades-semana", url: "/recomendaciones/novedades-de-la-semana/", title: "Libros que salen esta semana", excerpt: "Por día de salida, con editorial y edición.", action: "Ver la semana" },
+        catalogueLink({ estado: "proximos" }, "Próximos lanzamientos", "Lo que llega después, por fecha.")] };
+  }
+
+  const filters = {}, used = [];
+  const age = readerAge(q), genre = READER_GENRES.find(([pattern]) => pattern.test(q));
+  if (age) {
+    Object.assign(filters, { grande: "infantil-y-juvenil", tipo: age[1] });
+    used.push(age[2]);
+    if (genre && genre[1] === "comic-y-manga") { filters.q = genre[2] || "cómic"; used.push(genre[3]); }
+  } else if (genre) {
+    Object.assign(filters, { grande: genre[1], tipo: genre[2] });
+    used.push(genre[3]);
+  }
+  const format = READER_FORMATS.find(([pattern]) => pattern.test(q));
+  if (format) { filters.formato = format[1]; used.push(format[2]); }
+  const price = q.match(/\b(?:menos de|hasta|por debajo de|maximo(?: de)?|no mas de|por) (\d{1,3})\s*(?:€|euros?)/u);
+  const limit = price ? Number(price[1]) : /\bbarat\w+\b/u.test(q) ? 10 : 0;
+  if (limit) { filters.precio_max = String(limit); used.push(`hasta ${limit} €`); }
+  if (/\b(proximos?|proximamente|proximas?|van a salir|por salir|futuros?)\b/u.test(q)) { filters.estado = "proximos"; used.push("próximos lanzamientos"); }
+  else if (/\b(novedades|nuevos|nuevas|recien|ultimos|ultimas)\b/u.test(q)) { filters.estado = "novedades"; used.push("novedades"); }
+  if (/\b(mas vendidos?|mas vendidas?|best ?sellers?)\b/u.test(q)) { filters.orden = "ventas"; used.push("los más vendidos primero"); }
+  else if (/\b(mejor valorad\w+|mejores)\b/u.test(q)) { filters.orden = "valoracion_desc"; used.push("los mejor valorados primero"); }
+  if (!used.length) return null;
+
+  const summary = used.join(" · ");
+  return { intent: "reader-catalogue", search: age || (genre && !format && !limit) ? query : "", prefer: ["/recomendaciones/libros/", "/recomendaciones/sagas/"],
+    answer: `He preparado el catálogo con lo que he entendido: ${summary}. Allí puedes afinar por formato, precio, edad y fecha.`,
+    links: [catalogueLink(filters, `Catálogo: ${summary}`, "Libros con esos filtros ya puestos.")] };
+}

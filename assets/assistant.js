@@ -11,7 +11,7 @@ import {
   rankLocalSources,
   makeSessionId,
 } from "/assets/assistant-core.mjs";
-import { resolveLocalAnswer } from "/assets/assistant-local-knowledge.mjs";
+import { resolveLocalAnswer, resolveReaderQuery } from "/assets/assistant-local-knowledge.mjs";
 
 upgradeStandaloneMarkup();
 
@@ -235,11 +235,21 @@ function normalizeLocalResult(item) {
   };
 }
 
-async function pagefindFallback(query) {
+async function readerSources(reader) {
+  const links = reader.links.map(normalizeLocalResult).filter(Boolean);
+  if (!reader.search) return links;
+  const found = await pagefindFallback(reader.search, 12);
+  const rank = (source) => reader.prefer.findIndex((prefix) => source.url.startsWith(prefix));
+  const pages = found.filter((source) => rank(source) >= 0).sort((a, b) => rank(a) - rank(b)).slice(0, 2);
+  // Manda el catálogo, salvo que lo preguntado tenga página propia (su saga, sus parecidos).
+  return pages.length && rank(pages[0]) === 0 && reader.intent !== "reader-catalogue" ? [...pages, ...links] : [...links, ...pages];
+}
+
+async function pagefindFallback(query, limit = 5) {
   try {
     const pagefind = await import("/pagefind/pagefind.js");
     const search = await pagefind.search(query);
-    const first = await Promise.all((search.results || []).slice(0, 5).map((item) => item.data()));
+    const first = await Promise.all((search.results || []).slice(0, limit).map((item) => item.data()));
     return first.map((item) => normalizeLocalResult({
       id: item.meta?.source_id || item.url,
       // public_url viene del registro (build-pagefind-index.py): /premios y no /premios.html.
@@ -543,6 +553,15 @@ async function submitQuery(value) {
   try {
     const registry = await getRegistry();
     if (serial !== requestSerial) return;
+
+    const reader = localContext?.pending ? null : resolveReaderQuery(query);
+    if (reader) {
+      const sources = await readerSources(reader);
+      if (serial !== requestSerial) return;
+      appendMessage("assistant", reader.answer, { sources });
+      localContext = { pending: null, lastIntent: reader.intent };
+      return;
+    }
 
     const localAnswer = resolveLocalAnswer(query, localContext);
     if (localAnswer) {
