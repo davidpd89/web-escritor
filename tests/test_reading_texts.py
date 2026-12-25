@@ -641,6 +641,19 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual(next(x for x in blocks if x['modulo'] == self.third)['texto'], longer['texto'])
         self.assertNotIn('1987', ' '.join(x['texto'] for x in blocks))
 
+    def test_para_quien_nombra_al_lector_y_nada_abre_con_las_paginas(self):
+        mal = ('De 9 a 12 años, Laura Moreno pasa de fan número uno a encargada de salvar el reino.',
+               'Olga, Belén y Ana cruzan sus vidas buscando amor y estabilidad.')
+        bien = ('A partir de 9 años, los lectores que sueñan con el escenario acompañan a Laura.',
+                'Interesa a estudiosos del último Lorca.', 'Con 9 años ya la disfruta quien sigue a Crowlyn.')
+        self.assertFalse([t for t in mal if texts.NOMBRA_LECTOR.search(t)])
+        self.assertEqual([t for t in bien if texts.NOMBRA_LECTOR.search(t)], list(bien))
+        for t in ('Trescientas ochenta y cuatro páginas articulan un policíaco.', '140 páginas abren la serie.', 'Ciento veintiocho páginas de Mafalda.',
+                  'Las 1.200 páginas recorren un siglo.', 'Setenta páginas de recetas.'):
+            self.assertTrue(texts.ABRE_PAGINAS.match(t), t)
+        for t in ('En 24 páginas, un oso aprende a dormir.', 'Dos hermanas llenan páginas de un diario.', 'La guerra ocupa sus páginas.'):
+            self.assertIsNone(texts.ABRE_PAGINAS.match(t), t)
+
     def test_varios_lotes_en_la_misma_conversacion(self):
         ficha = {'id': self.book['id'], 'bloques': [self.block, *self.others]}
         sent, guardadas, chats = [], [], []

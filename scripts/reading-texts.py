@@ -120,6 +120,12 @@ FICHA_FUENTE = re.compile(
     r'\bcatalogad[oa]s? en la web\b', re.I)
 FECHA_ISO = re.compile(r'\b(?:19|20)\d\d-\d\d-\d\d\b')
 MOVIL_PLANTILLA = re.compile(r'\bse lleva (?:entero )?en el m[oó]vil\b', re.I)
+# 25/12: «De 9 a 12 años, Laura Moreno pasa de fan a…» cuenta la trama y parece la edad de Laura: «Para quién es» tiene
+# que nombrar a quien lee. Solo a la entrada: lo ya publicado se renueva cuando le toca.
+NOMBRA_LECTOR = re.compile(r'lector|quien|niñ|famil|aficionad|seguidor|estudi|profesional|adolescen|j[oó]ven|peques|pequeñ|p[uú]blic|'
+                           r'personas|interesa|docent|profesor|padres|madres|amantes|fans|curios|principiant|opositor|creyent|adult|'
+                           r'viajer|cociner|investigador', re.I)
+ABRE_PAGINAS = re.compile(r'^\W*(?:(?:los|las|sus|estas)\s+)?(?:\d[\d.]*|\w*(?:cient[oa]s?|enta|inta|einte)\w*(?:\s+(?:y\s+)?\w+){0,3}?)\s+páginas\b', re.I)
 # «los 422 páginas», «estos 272 páginas»: concordancia rota al pegar la cifra de la ficha (45 libros). Pocos casos y
 # error inequívoco: se aplica también a lo guardado (validate_block).
 PAGINAS_CONCORDANCIA = re.compile(r'\b(?:los|unos|estos|esos|aquellos) \d[\d.]* páginas\b', re.I)
@@ -1203,7 +1209,13 @@ def validate_text(p, t):
         problems = validate_block(p, x)
         if not problems and (gastada := APERTURA_GASTADA.match(x['texto'].strip())):
             problems = [f'empieza con una fórmula gastada («{gastada.group(0)}»): abre con el dato propio de este libro']
-        if not problems and (comodin := INTERCAMBIABLE.search(x['texto'])):
+        if not problems and x['modulo'] == 'para_quien' and not NOMBRA_LECTOR.search(x['texto']):
+            problems = ['no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama']
+        if not problems and x['modulo'] != 'edad_y_formato' and ABRE_PAGINAS.match(x['texto'].strip()):
+            problems = ['abre con el número de páginas: empieza por lo que cuenta o enseña el libro']
+        # Un cuento sobre el transporte, o con una mochila en la trama, sí puede decirlo.
+        if (not problems and (comodin := INTERCAMBIABLE.search(x['texto']))
+                and comodin.group(0).lower() not in p['evidencias'].get('sinopsis_editorial', '').lower()):
             problems = [f'«{comodin.group(0)}» vale para cualquier libro o es un descarte obvio: usa un dato propio de este']
         if not problems and (ficha := FICHA_FUENTE.search(sin_titulos(p, x['texto'])) or FECHA_ISO.search(x['texto'])
                              or MOVIL_PLANTILLA.search(x['texto'])):
