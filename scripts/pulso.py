@@ -56,7 +56,7 @@ config/pulso.json del repo: la ruta no viene de argumentos, porque de ella salen
 """
 from __future__ import annotations
 
-import argparse, datetime as dt, json, os, re, shutil, subprocess, sys, tempfile, urllib.request
+import argparse, datetime as dt, glob, json, os, re, shutil, subprocess, sys, tempfile, urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -99,7 +99,13 @@ PATRONES = {
 PAUSAS = {
     # Guardia de scraping del bucle de Amazon: sale con 1 cada hora a propósito; no es una caída.
     'run-desactivado': r'^run desactivado:.*',
+    # 25/12 (avisos lote 2239): con las altas en pausa, reading-amazon-audit.py apaga a propósito el barrido rápido,
+    # los listados y su importación; el pulso avisaba cada hora de «1 h sin progreso» del barrido.
+    'altas-en-pausa': r'^Altas en pausa:.*',
 }
+# Cada vuelta del bucle empieza con «--- <fecha> arranque»: una pausa anunciada antes del último arranque ya no vale
+# (si al levantarla el bucle no vuelve a avanzar, se avisa en vez de quedar callado para siempre).
+ARRANQUE = r'^--- .* arranque\s*$'
 # Los registros vigilados viven en los repos de C:/GIT o en temporales; nada fuera (Sonar S2083/S6549, 03/12).
 RAICES_LOG = tuple(os.path.realpath(r) for r in (Path(ROOT.anchor) / 'GIT', ROOT, tempfile.gettempdir()))
 
@@ -164,10 +170,17 @@ def chequear_log(c, t, previo, info=tarea_info):
     real = os.path.realpath(os.path.expandvars(c['ruta']))
     if not any(real.startswith(raiz.rstrip(os.sep) + os.sep) for raiz in RAICES_LOG):
         return False, f"ruta fuera de las raíces permitidas: {c['ruta']}", previo
-    if not os.path.exists(real):
+    # 25/12 (avisos lote 2239): las fichas IA escriben un registro por IA (carril-<ia>.log, textos_carril_unico.py) y
+    # el pulso solo miraba carril.log, donde ya solo hay «lanzado»: «4 h sin progreso» con las cuatro IA guardando.
+    # Con «*» en la ruta se suman todos los registros que casan y cuenta el escrito más reciente.
+    reales = sorted(glob.glob(real)) if '*' in real else ([real] if os.path.exists(real) else [])
+    if not reales:
         return False, f'no existe {real}', previo
-    with open(real, encoding='utf-8', errors='replace') as fh:
-        texto = fh.read()
+    textos = []
+    for ruta in reales:
+        with open(ruta, encoding='utf-8', errors='replace') as fh:
+            textos.append(fh.read())
+    texto = textos[-1] if len(textos) == 1 else '\n'.join(textos)
     progresos = list(re.finditer(patron, texto, re.M))
     cuenta = len(progresos)
     antes, desde = previo.get('cuenta'), _fecha(previo.get('desde')) or t
@@ -177,9 +190,11 @@ def chequear_log(c, t, previo, info=tarea_info):
     # Parada deliberada (p. ej. guardia «run desactivado» del bucle de Amazon): si lo último que dice el registro es
     # la pausa, no es una caída. Vuelve a vigilarse en cuanto aparezca progreso después de la pausa.
     pausas = list(re.finditer(pausa, texto, re.M)) if pausa else []
-    if pausas and (not progresos or pausas[-1].start() > progresos[-1].start()):
+    arranques = list(re.finditer(ARRANQUE, texto, re.M)) if pausas else []
+    if (pausas and (not progresos or pausas[-1].start() > progresos[-1].start())
+            and (not arranques or pausas[-1].start() > arranques[-1].start())):
         return True, f'parada deliberada: {pausas[-1].group(0)[:80]}', nuevo
-    escrito = dt.datetime.fromtimestamp(os.path.getmtime(real), dt.timezone.utc)
+    escrito = dt.datetime.fromtimestamp(max(os.path.getmtime(r) for r in reales), dt.timezone.utc)
     max_h = c.get('max_horas', 26)
     if horas(escrito, t) > max_h:
         return False, f'el registro no se escribe desde hace {horas(escrito, t):.0f} h', nuevo
