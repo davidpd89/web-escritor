@@ -64,6 +64,7 @@ EDGE = os.environ.get('RESENAS_EDGE_EXE', r'C:\Program Files (x86)\Microsoft\Edg
 PUERTOS_PROHIBIDOS = {9240, 9261}   # libros y fichas: el escaneo y la transformación nunca los tocan
 RRSS_TOOLS = Path(os.environ.get('RRSS_TOOLS', r'C:\GIT\RRSS_DavidPorto\tools'))
 FALLO_GPT = 'gpt-consulta salió con'
+PLAZO_CONSULTA_MIN = 7               # menos que la tanda (20 min): una consulta colgada no se la come entera
 MAX_INTENTOS = 3                    # fallos de escaneo o de transformación antes de aparcar el libro
 BOT = {'GIT_AUTHOR_NAME': 'github-actions[bot]', 'GIT_COMMITTER_NAME': 'github-actions[bot]',
        'GIT_AUTHOR_EMAIL': '41898282+github-actions[bot]@users.noreply.github.com',
@@ -547,12 +548,14 @@ def cerrar_edge(puerto, ruta):
 
 
 def preguntar(texto, cfg, url=None):
-    env = dict(os.environ, GPT_PUERTO=str(puerto_gpt(cfg)), GPT_MODO=cfg['gpt']['modo'])
+    env = dict(os.environ, GPT_PUERTO=str(puerto_gpt(cfg)), GPT_MODO=cfg['gpt']['modo'],
+               GPT_PLAZO_MIN=str(PLAZO_CONSULTA_MIN))
     cmd = ['node', str(ROOT / 'scripts' / 'gpt-consulta.mjs')] + ([url] if url else [])
     try:
-        p = subprocess.run(cmd, input=texto, capture_output=True, text=True, encoding='utf-8', env=env, timeout=1800)
+        p = subprocess.run(cmd, input=texto, capture_output=True, text=True, encoding='utf-8', env=env,
+                           timeout=(PLAZO_CONSULTA_MIN + 1) * 60)
     except subprocess.TimeoutExpired as exc:
-        raise SinChatGPT('gpt-consulta sin respuesta en 30 min') from exc
+        raise SinChatGPT(f'gpt-consulta sin respuesta en {PLAZO_CONSULTA_MIN + 1} min') from exc
     if p.returncode:
         raise SinChatGPT(f'{FALLO_GPT} {p.returncode}: {p.stderr[-300:]}')
     m = re.search(r'https://chatgpt\.com/c/[\w-]+', p.stderr + p.stdout)
@@ -592,8 +595,12 @@ def transformar_uno(item, base, cfg, enviar=preguntar):
     while not g['contrato']['ok'] and g['rondas'] < tope:
         fallos = g['contrato']['fallos']
         print(f"  ronda {g['rondas']} ({g['chat']}):", '; '.join(fallos)[:300], flush=True)
-        respuesta, url = enviar('\n'.join(cfg['repregunta']).format(fallos='\n'.join(f'- {f}' for f in fallos)),
-                                cfg, g['chat'])
+        try:
+            respuesta, url = enviar('\n'.join(cfg['repregunta']).format(fallos='\n'.join(f'- {f}' for f in fallos)),
+                                    cfg, g['chat'])
+        except SinChatGPT:
+            escribir(ruta, {**g, 'chat': None})   # conversación atascada: la próxima vez, una nueva
+            raise
         g = guardar(piloto.extraer_json(respuesta).get('parrafos'), url, g['rondas'] + 1)
     return g
 
@@ -606,17 +613,27 @@ def reponer(estado):
             fase['intentos'] = 0
 
 
+def turno_de(estado, libro_id):
+    """Primero los que nunca se intentaron; los que fallaron, después y por antigüedad. 25/12: un solo libro colgado era
+    siempre el primero y se comió todas las tandas de 11 a 14 h."""
+    fase = (estado.get(libro_id) or {}).get('transformacion') or {}
+    return fase.get('fecha') or ''
+
+
 def transformar(cfg, cola, n, base, estado, abrir=edge_gpt):
     hechos = []
     reponer(estado)
-    listos = [c for c in cola if ((estado.get(c['id']) or {}).get('escaneo') or {}).get('estado') == 'ok'
-              and pendiente(estado, c['id'], 'transformacion')][:n]
+    listos = sorted((c for c in cola if ((estado.get(c['id']) or {}).get('escaneo') or {}).get('estado') == 'ok'
+                     and pendiente(estado, c['id'], 'transformacion')), key=lambda c: turno_de(estado, c['id']))[:n]
     if not listos:
         return hechos
     with abrir(cfg) as puerto:
         caidas = 0
         for item in listos:
             print('transformación', item['id'], piloto.titulo_corto(item['libro'].get('titulo')), flush=True)
+            # Anotado antes de preguntar: si el carril corta la tanda aquí, este libro pasa al final de la cola.
+            marcar(estado, item['id'], 'transformacion', 'error', cuenta=False, motivo='tanda cortada a medias')
+            escribir(base / 'estado.json', estado)
             try:
                 g = transformar_uno(item, base, cfg)
             except SinChatGPT as exc:

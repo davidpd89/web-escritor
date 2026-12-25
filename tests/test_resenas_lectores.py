@@ -150,6 +150,45 @@ class Transformacion(unittest.TestCase):
         rl.transformar_uno({'id': LIBRO['id'], 'libro': LIBRO}, self.base, CFG, enviar=enviar)
         self.assertEqual(len(llamadas), 2)
 
+    def test_conversacion_colgada_se_abandona(self):
+        """25/12: tres tandas seguidas murieron repreguntando en la misma conversación de un solo libro."""
+        urls = []
+
+        def enviar(_texto, _cfg, url=None):
+            urls.append(url)
+            if len(urls) == 2:
+                raise rl.SinChatGPT('colgado')
+            return json.dumps({'parrafos': parrafos(extra=' ' + OPINION if len(urls) == 1 else '')}), 'https://chatgpt.com/c/a'
+
+        item = {'id': LIBRO['id'], 'libro': LIBRO}
+        with self.assertRaises(rl.SinChatGPT):
+            rl.transformar_uno(item, self.base, CFG, enviar=enviar)
+        self.assertTrue(rl.transformar_uno(item, self.base, CFG, enviar=enviar)['contrato']['ok'])
+        self.assertEqual(urls, [None, 'https://chatgpt.com/c/a', None])
+
+    def test_tanda_cortada_no_repite_el_mismo_libro_primero(self):
+        class Corte(BaseException):
+            """El carril mata el proceso: nada de lo que venga después se ejecuta."""
+
+        cola = [{'id': f'isbn-{i}', 'libro': {'titulo': f'Libro {i}'}} for i in range(3)]
+        estado = {c['id']: {'escaneo': {'estado': 'ok'}} for c in cola}
+        rl.escribir(self.base / 'estado.json', estado)
+        vistos = []
+
+        def uno(item, *_a, **_k):
+            vistos.append(item['id'])
+            raise Corte
+
+        for _ in range(3):
+            with mock.patch.object(rl, 'transformar_uno', uno), self.assertRaises(Corte):
+                rl.transformar(CFG, cola, 3, self.base, rl.leer(self.base / 'estado.json'),
+                               abrir=lambda _cfg: contextlib.nullcontext(0))
+        self.assertEqual(vistos, ['isbn-0', 'isbn-1', 'isbn-2'])
+
+    def test_consulta_cabe_en_la_tanda(self):
+        import textos_carril_unico as carril
+        self.assertLess((rl.PLAZO_CONSULTA_MIN + 1) * 60 * 2, carril.RESENAS_PLAZO_S / 2)
+
     def test_puerta_y_registro_publicable(self):
         rl.escribir(self.base / 'textos' / f"{LIBRO['id']}.json",
                     {'id': LIBRO['id'], 'version': CFG['version'], 'fecha': '2026-12-23', 'parrafos': parrafos(),
