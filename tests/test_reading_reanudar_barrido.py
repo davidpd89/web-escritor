@@ -79,6 +79,7 @@ class RefreshConBarridoVencido(unittest.TestCase):
             reconcile_pending=lambda p: p[-1],
             checkpoints=lambda root=refresh.ROOT: list(puntos),
             sin_tiempo_para_trasladar=lambda origen: False,
+            pr_en_rojo=lambda rama: False,
             carry=lambda origen, root=refresh.ROOT, skipped=None: list(trasladados),
             report_skipped=lambda *a, **k: None,
             chain_report=lambda *a, **k: llamadas.append(('chain_report', k)),
@@ -117,6 +118,13 @@ class RefreshConBarridoVencido(unittest.TestCase):
         (_, informe, extra), = [c for c in llamadas if c[0] == 'assemble']
         self.assertEqual(informe['new_books'], ['isbn-1', 'isbn-2', 'nuevo'])
         self.assertEqual((extra['replaced'], extra['source']), (2345, PR))
+        self.assertFalse(extra['amplia'], 'main se adelantó: la PR no había fallado')
+        for fallan, amplia in (([], False), (['Construir generados'], True)):
+            with patch.object(refresh.publisher.publication, 'gh', return_value='{"headRefOid": "c"}'), \
+                 patch.object(refresh.publisher, 'failed_checks', return_value=fallan):
+                self.assertIs(refresh.pr_en_rojo(PR), amplia)
+        with patch.object(refresh.publisher.publication, 'gh', side_effect=OSError):
+            self.assertTrue(refresh.pr_en_rojo(PR), 'ante la duda, se comprueba')
 
     def test_las_portadas_trasladadas_se_reconcilian_antes_de_las_altas(self):
         # 24/12 (run 51485895680): una portada trasladada con otra huella tiraba todas las altas de Amazon.
