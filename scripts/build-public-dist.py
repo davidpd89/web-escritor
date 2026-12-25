@@ -358,6 +358,15 @@ def build(out_dir: Path, root: Path = ROOT) -> tuple[int, int]:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import reading_cover_store
     reading_cover_store.apply_to_dist(out_dir, root)
+    # t24: minificar JS/CSS del dist ANTES de la huella, para que la huella (y el service worker) vean los bytes que
+    # se sirven. MINIFICAR_ASSETS=1 (despliegue) exige esbuild; un fallo de esbuild para el build siempre.
+    import minificar_assets
+    try:
+        m = minificar_assets.aplicar(out_dir)
+    except minificar_assets.MinificarError as exc:
+        raise SystemExit(f"::error title=Minificar assets::{exc}") from None
+    if m:
+        print(f"Minificar assets (esbuild {m['esbuild']}): {m['ficheros']} ficheros, {m['antes']} -> {m['despues']} bytes")
     # ADR 0006 fase 2: `?v=` = huella del contenido del asset en el dist. Como el `?v=` del repo ya no se sube al
     # cambiar un asset, un fallo aquí dejaría al visitante con la caché vieja: es error, no aviso. HUELLA_ASSETS=0
     # lo apaga a propósito (solo diagnóstico).
