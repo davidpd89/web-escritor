@@ -643,6 +643,14 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual(next(x for x in blocks if x['modulo'] == self.third)['texto'], longer['texto'])
         self.assertNotIn('1987', ' '.join(x['texto'] for x in blocks))
 
+    def test_un_lote_grande_acaba_con_el_repaso_de_lo_que_mas_se_devuelve(self):
+        lote = texts.build_prompt([self.payload] * 6)
+        final = lote[lote.rindex('Antes de responder'):]
+        self.assertGreater(lote.rindex('Antes de responder'), lote.rindex(self.book['id']))
+        for clave in ('sinopsis_editorial', 'afines_catalogo', str(texts.COPY_WORDS)):
+            self.assertIn(clave, final)
+        self.assertNotIn('Antes de responder, repasa', texts.build_prompt([self.payload]))
+
     def test_una_correccion_que_no_cambia_nada_no_se_repite(self):
         wrong = {**self.others[2], 'texto': self.others[2]['texto'] + ' Se publicó en 1987.'}
         first = {'id': self.book['id'], 'bloques': [self.block, self.others[0], self.others[1], wrong]}
