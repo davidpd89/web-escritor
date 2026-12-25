@@ -147,6 +147,19 @@ class NormalizarTest(unittest.TestCase):
         n.normalizar([b])
         self.assertEqual(b['autores'], ['Y. Kim', 'Ana Y'])
 
+    def test_las_materias_se_leen_dentro_de_la_frase(self):
+        for antes, despues in (
+                ('para padres', ' La editorial la incluye en familia y crianza.'),
+                ('a partir de 7 años, infantil', ' La editorial la incluye en infantil.'),
+                ('de 0 a 3 años', ' La editorial la incluye en infantil.'),
+                ('filosofia, novela romantica', ' La editorial la incluye en filosofía, novela romántica.'),
+                ('temáticas', ''),
+                ('historia, ensayo', ' La editorial la incluye en historia, ensayo.')):
+            b = {'descripcion_breve': f'Uno, de Ana Ruiz. La editorial la incluye en {antes}. Publicación editorial: 3 de mayo de 2026.'}
+            n.normalizar([b])
+            self.assertEqual(b['descripcion_breve'], f'Uno, de Ana Ruiz.{despues} Publicación editorial: 3 de mayo de 2026.')
+            self.assertEqual(n.normalizar([b]), 0)
+
     def test_el_catalogo_real_apenas_cambia(self):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         libros = copy.deepcopy(data['libros'][::10])

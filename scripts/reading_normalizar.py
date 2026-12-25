@@ -214,6 +214,28 @@ def normalizar_urls(book):
 
 # «La editorial la incluye en . Publicación…»: la frase de plantilla sin su dato (materia retirada o vacía).
 FRASE_VACIA = re.compile(r' ?La editorial la incluye en\s*[.,;]+(?= |$)')
+# La materia tal como la escribe la tienda no siempre cabe en la frase: «la incluye en para padres», «en a partir de 7
+# años», «en filosofia» (25/12/2026, unos 130 libros). La clasificación lee las materias sin tildes: no cambia.
+MATERIAS_FRASE = re.compile(r'(La editorial la incluye en )([^.]*)(\.)')
+MATERIA_LEGIBLE = {
+    'filosofia': 'filosofía', 'poesia': 'poesía', 'psicologia': 'psicología', 'fantasia': 'fantasía', 'economia': 'economía',
+    'novela romantica': 'novela romántica', 'biografias y memorias': 'biografías y memorias', 'comic': 'cómic',
+    'para padres': 'familia y crianza', 'business': 'economía y empresa', 'tiempo libre (juvenil)': 'tiempo libre, juvenil',
+    'temáticas': '', 'romántica': 'novela romántica',
+}
+MATERIA_EDAD = re.compile(r'(?:a partir de|de \d+ a) \d+ años')
+
+
+def materias_legibles(texto):
+    def frase(m):
+        partes = []
+        for materia in m[2].split(', '):
+            nueva = 'infantil' if MATERIA_EDAD.fullmatch(materia.strip()) else MATERIA_LEGIBLE.get(materia.strip(), materia)
+            partes += [x for x in nueva.split(', ') if x and x not in partes]
+        return m[1] + ', '.join(partes) + m[3]
+    return MATERIAS_FRASE.sub(frase, texto)
+
+
 UNA_PAGINAS = re.compile(r'(?<![\d.,])1 páginas')  # «Consta de 1 páginas»: el singular concuerda
 
 
@@ -226,7 +248,7 @@ def normalizar_sinopsis(book):
             letras = [c for c in limpio if c.isalpha()]
             if letras and sum(c.isupper() for c in letras) / len(letras) > 0.6:  # gritada entera: solo entonces
                 limpio = strip_shouting(limpio)
-            limpio = FRASE_VACIA.sub('', limpio)
+            limpio = FRASE_VACIA.sub('', materias_legibles(limpio) if key == 'descripcion_breve' else limpio)
             if key == 'descripcion_breve':  # empieza por el título, con sus mismos signos sueltos
                 limpio = signos_sueltos(limpio)
             limpio = UNA_PAGINAS.sub('1 página', recortar(limpio, limite))
