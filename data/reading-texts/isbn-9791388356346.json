@@ -4,49 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mariam Bustos escribe Cartas del desamor como diario íntimo hecho de cartas que nunca se enviaron tras una ruptura. Quien busca seguir ese proceso paso a paso encontrará el recorrido completo, de la negación inicial a la aceptación, en 236 páginas.",
+      "texto": "Mariam Bustos arma en Valparaíso Ediciones un diario con cartas escritas y nunca enviadas. En 236 páginas atraviesa una ruptura desde negar la pérdida hasta aceptarla, con la escritura como forma de reconstruirse. La clasificación en Diarios y cartas sitúa la lectura en ese registro íntimo, no en una trama de ficción al uso.",
       "evidencias": [
         "autores",
-        "titulo",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Negación y aceptación marcan los extremos de un recorrido emocional construido carta a carta. Perder a alguien, dolerse y rehacerse escribiendo son los movimientos que ordenan las 236 páginas. El diario íntimo evita un narrador externo: la voz se forma en textos que no llegaron a su destinatario.",
+      "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Cartas no enviadas, no poemas sueltos ni una novela, dan forma al libro de Mariam Bustos sobre perder a alguien. Cada etapa de la ruptura se cuenta desde la escritura misma, que funciona como reconstrucción personal.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "236 páginas en tapa blanda publica Valparaíso Ediciones para Cartas del desamor, de Mariam Bustos, con fecha 2026-11-30. Es una extensión larga para un diario epistolar y no consta Kindle ni audiolibro.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La metafísica del verso: Cartas a safo: 621 también usa la carta como forma poética. Mariam Bustos la orienta a cartas no enviadas tras una ruptura, de la negación a la aceptación.",
+      "texto": "La metafísica del verso: Cartas a safo: 621 también usa cartas en su título, pero aquí son cartas no enviadas de una ruptura. Brumar (POESIA), de Luis Bugarini, se describe como secuencia de oleajes, frente al diario íntimo de Mariam Bustos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388356230"
+        "isbn-9791388356230",
+        "isbn-9791388356353"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10a8a42943f186b0",
+  "fuente_hash": "260f3d66e78ab881",
   "origen": "meta-web"
 }

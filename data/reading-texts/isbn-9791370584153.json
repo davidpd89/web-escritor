@@ -4,32 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los vengadores 15 aparece dentro de Biblioteca marvel 149, con Roy Thomas, Sal Buscema y John Buscema como autores. El título identifica la entrega de Los vengadores con el n.º 15 y el volumen de Biblioteca marvel con el 149. Esa doble numeración permite situar la lectura dentro de ambas referencias editoriales.",
+      "texto": "Los Vengadores se enfrentan a la Legión Letal, reciben a Lobo Rojo y pierden a cuatro miembros capturados por Zodíaco. Daredevil visita al equipo y llegan las Liberadoras en The Avengers 78-83.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Biblioteca marvel 149. Los vengadores 15 reúne 160 páginas en tapa blanda, con presentación bunko de Panini Marvel. La edición está publicada en castellano y fechada el 2027-01-21. Su ISBN es 9791370584153, correspondiente a este volumen concreto.",
+      "modulo": "encaje_documentado",
+      "texto": "Roy Thomas, Sal Buscema y John Buscema reúnen presentaciones de villanos y héroes en episodios seguidos. Las 160 páginas funcionan como sucesión de llegadas: Legión Letal, Lobo Rojo y Liberadoras.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La pertenencia a Biblioteca marvel relaciona Biblioteca marvel 149. Los vengadores 15 con Biblioteca marvel 145. El increible hulk 11. Roy Thomas figura entre los autores de ambos volúmenes, pero el primero se centra en Los vengadores y el segundo reúne The Incredible Hulk 130-134. La diferencia está en la serie protagonista y en los materiales identificados para cada entrega.",
+      "texto": "Biblioteca marvel 145. El increible hulk 11 recopila The Incredible Hulk 130-134, centrado en un solo héroe. Este tomo, en cambio, reparte la acción entre Los Vengadores, Daredevil y Zodíaco.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370582142"
@@ -38,6 +33,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a76e37e078c84f9",
-  "origen": "copilot-web"
+  "fuente_hash": "9188a7585a2428a6",
+  "origen": "meta-web"
 }

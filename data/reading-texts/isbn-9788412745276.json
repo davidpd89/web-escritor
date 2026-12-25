@@ -1,34 +1,35 @@
 {
   "id": "isbn-9788412745276",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en propuestas artísticas de formato breve y en títulos que recurren al juego verbal. Sus 64 páginas encajan menos con quienes buscan tratados extensos sobre arte, formación especializada o manuales de diseño.",
+      "texto": "Velázquez, Picasso, Rembrandt, Caravaggio y Maruja Mallo aparecen parodiados por Daniel Torrado Medina. Quien busca reírse con grandes pintores, y no estudiar sus obras famosas, tiene aquí 64 páginas en 28 × 1.1 × 28 cm.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "medidas_y_peso"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 64 páginas en castellano. La cubierta rígida proporciona protección adicional a un volumen artístico de escasa extensión, una característica útil para conservarlo, regalarlo o consultarlo repetidamente.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Picasso, Rembrandt, Caravaggio, Velázquez y Maruja Mallo son algunos de los pintores parodiados por Daniel Torrado Medina. El volumen suma 64 páginas en formato cuadrado de 28 × 1.1 × 28 cm, con ilustración y diseño gráfico del propio autor, y renuncia a explicar las obras famosas.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "medidas_y_peso"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ImbécilArte comparte autoría con Humor imbécil 6 y ambos títulos recurren a un juego verbal construido alrededor del mismo término. La diferencia está en el énfasis de cada propuesta: la primera se vincula expresamente al arte y la segunda presenta el humor como elemento central de su título.",
+      "texto": "Humor imbécil 6, de Daniel Torrado Medina, es cómic de humor absurdo para toda la familia. ImbécilArte concentra la broma en parodias de Velázquez, Picasso, Rembrandt, Caravaggio y Maruja Mallo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788412745283"
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c38a6e7ab143529",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ed079fd6e0d98123",
+  "origen": "meta-web"
 }

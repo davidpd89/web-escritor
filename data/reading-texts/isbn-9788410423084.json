@@ -1,27 +1,39 @@
 {
   "id": "isbn-9788410423084",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a quien sigue una serie romántica y busca una entrega ambientada en montaña; el título lo identifica como el n.º 6. No encaja tanto con quien quiere una historia autoconclusiva sin relación con otros volúmenes.",
+      "texto": "Serie Mont Blanc se cierra con este sexto volumen de J.R. Pace, legible también por separado. Trista atiende su clínica veterinaria en los Alpes; Hiro convive mejor con perros que con personas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "saga_amazon",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle, con 287 páginas. La Tapa blanda de Inkisle.com sirve para regalo y lectura en papel; el Kindle permite llevar las 287 páginas en el móvil y continuar la saga sin peso.",
+      "modulo": "encaje_documentado",
+      "texto": "Alpes, pasión y acción se combinan cuando alguien amenaza a los animales protegidos por Trista. Su centro de rehabilitación canino, aún por inaugurar, y la clínica veterinaria fijan el escenario.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta que nos encontremos, de Laura K. Roma, parte de Einar malherido tras un accidente en Skadi, planta petrolífera. A bordo del Destino: 347 (HQN), de Maia Clark, sigue a Olivia Alwood camino de Nueva York, lejos de la clínica veterinaria de Trista en los Alpes.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370177010",
+        "isbn-9791388337291"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2d5868e822aa57c",
+  "fuente_hash": "8ccf5d0fc81b9bd7",
   "origen": "meta-web"
 }

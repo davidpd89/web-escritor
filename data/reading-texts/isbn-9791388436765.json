@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Y fueron felices y comieron regalices: 0 (WOOOBOOKS), de Paula Carretero, pertenece a la fantasía infantil. Su título utiliza una fórmula de final feliz y la relaciona con los regalices, dentro de una publicación de la colección WOOOBOOKS.",
+      "texto": "Niñas y niños de 4 a 8 años que ya conocen princesas, dragones y caballeros de cuento encuentran aquí esos tres papeles puestos en duda desde la primera pregunta. Paula Carretero lo narra rimado en 36 páginas ilustradas por Clara Falcón, dentro de WOOOBOOKS de Babidi-bú. El conflicto no es vencer a nadie, sino sostener un sueño propio cuando la opinión de los otros pesa y cuesta escuchar la voz interior.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "otros_papeles",
+        "titulo",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Y fueron felices y comieron regalices: 0 (WOOOBOOKS) tiene 36 páginas en tapa dura. Babidi-bú publica esta edición de Paula Carretero en castellano, con fecha editorial del 2026-11-30 e ISBN 9791388436765.",
+      "modulo": "edad_y_formato",
+      "texto": "Son 36 páginas en tapa dura, en formato cuadrado de 23 × 1 × 23 cm y 381 g, pensado para la franja de 4 a 8 años. Clara Falcón firma la ilustración del cuento rimado de Paula Carretero publicado por Babidi-bú. La brevedad permite leerlo de una sentada y volver sobre las rimas de princesa, dragón y caballero.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
+        "medidas_y_peso",
+        "edad_recomendada",
+        "otros_papeles",
         "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El caballero Nacho y el príncipe feliz (Fora de col·lecció) presenta a un príncipe que busca silencio en una habitación azul. Y fueron felices y comieron regalices: 0 (WOOOBOOKS) cuestiona en rima qué se espera de princesa, dragón y caballero.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419913982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4fe99a6826c41b2c",
-  "origen": "copilot-web"
+  "fuente_hash": "b0ef4ec53939f52c",
+  "origen": "meta-web"
 }

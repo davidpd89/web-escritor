@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Avante encaja con lectores de narrativa contemporánea que siguen historias con base en biografías y memorias y relatos, como lo cataloga la editorial. Tiene 420 páginas y lo firma Mateo Cerdán Cárceles en edición de Editorial Pando. No encaja con quien busque ensayo puro o novela de género con convenciones cerradas.",
+      "texto": "Prisión en aislamiento y cama de hospital son los dos lugares desde los que Leandro, El Rascacio, repasa su existencia en 420 páginas. Mateo Cerdán Cárceles lo presenta como una persona corriente, entre aciertos y errores poco claros. Pobreza, superación, amor pasajero y profundo, enfermedad y pérdida de personas queridas recorren ese balance.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "autores",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 420 páginas resultan cómodas para lectura prolongada y anotaciones al margen. En Kindle se lleva entero en el móvil y permite ajustar letra para sesiones largas. Ambos formatos corresponden a la edición en castellano de Editorial Pando.",
+      "modulo": "encaje_documentado",
+      "texto": "Ficción literaria con un protagonista corriente, ni superhombre ni ejemplo de virtudes, según Mateo Cerdán Cárceles. Cárcel e ingreso hospitalario se convierten en lugares desde los que revisar independencia y pérdida.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Silencio rojo sigue a un protagonista cuya madre es prostituta en el Callejón de Santo Tomás. Avante narra a Leandro El Rascacio entre prisión, hospital y voluntad de seguir adelante.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388206931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2baf0ab8b2b85dbf",
+  "fuente_hash": "b6659cb511e3539e",
   "origen": "meta-web"
 }

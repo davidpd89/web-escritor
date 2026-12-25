@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No me desees que me enamoro (Anderson), de Kala D. V., pertenece al romance juvenil. Su título plantea una relación entre el deseo y el enamoramiento, dentro de una obra vinculada a Anderson.",
+      "texto": "Anderson llega a su segundo libro de dos con Toni enamorado en secreto de Andrew, amigo y representante de su tío. Es romance gay de amigos a enamorados, con Andrew habiendo cuidado a Toni durante años.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "No me desees que me enamoro (Anderson) se ofrece en tapa blanda y Kindle. La edición impresa de Manuela Collantes tiene 294 páginas en castellano y está firmada por Kala D. V.; Kindle constituye la alternativa digital de esta novela romántica juvenil.",
+      "modulo": "encaje_documentado",
+      "texto": "Una noche Toni percibe en Andrew una mirada cargada de deseo y decide comprobar si ya no lo ve como un niño. El conflicto nace de esa cercanía familiar previa y del papel de Andrew junto a su mejor amigo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "autores",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas con sabor Vainilla (Dulce Invierno), de Irene DLF, gira en torno a una promesa y a hornear un pastel tras una ausencia. No me desees que me enamoro (Anderson) concentra la tensión en Toni persiguiendo a Andrew dentro de su círculo familiar.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409955794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07ab2cf2b055c5f2",
-  "origen": "copilot-web"
+  "fuente_hash": "64e6c195766758d5",
+  "origen": "meta-web"
 }

@@ -4,35 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra de extensión moderada, con 233 páginas. Su orientación literaria responde menos a quienes desean una lectura de carácter instructivo, un manual práctico o una biografía documental.",
+      "texto": "Lupo, la inteligencia artificial creada por el protagonista, dialoga cada mañana con él sobre amor, guerra y amistad. Juan A. Jiménez plantea esa conversación para leer despacio en 233 páginas.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 233 páginas en un volumen físico de extensión moderada, adecuado para repartir la lectura entre varias sesiones. Kindle permite continuar desde el último punto leído en dispositivos compatibles y ajustar la tipografía según las preferencias personales.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada mañana, un hombre saluda a Lupo, la inteligencia artificial que creó, y dialogan sobre amor, pérdida, guerra, amistad y tiempo restante. Esa conversación, entre diálogo y prosa poética, sostiene la novela filosófica de Juan A. Jiménez, situada en autoficción y ficción literaria y en el nº 487 de Biográfico y autoficción el 24 de diciembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon",
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Enero en Ucrania permite continuar explorando la producción literaria del mismo autor. Ambos títulos comparten autoría, aunque el primero presenta una referencia temporal y geográfica concreta, mientras La pregunta olvidada: Diálogos sin voz anuncia un planteamiento centrado en la comunicación.",
+      "texto": "El ciclo infinito también parte de una pregunta antigua de la humanidad, como los diálogos con Lupo. La pregunta olvidada: Diálogos sin voz convierte esa pregunta en conversación diaria con una inteligencia artificial.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410907621"
+        "isbn-9791370633707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3646b843b7406598",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6445eb4f0f9966db",
+  "origen": "meta-web"
 }

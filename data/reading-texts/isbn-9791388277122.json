@@ -3,41 +3,48 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "encaje_documentado",
-      "texto": "Kai Azer persigue a Paedyn Gray por lealtad a Kitt, pero en una ciudad sin élites cambian cazador y presa. Deber y deseo se enfrentan durante 440 páginas tras la muerte del rey y el inicio de la resistencia.",
+      "modulo": "para_quien",
+      "texto": "Tras las Pruebas de la Purga, Paedyn Gray huye mientras Kai Azer recibe el encargo de capturarla. Esta entrega juvenil de fantasía romántica continúa el conflicto entre ambos personajes y las consecuencias de la muerte del rey de Ilya. La persecución enfrenta la lealtad de Kai hacia Kitt con sus sentimientos por Paedyn.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La persecución de Paedyn Gray estructura una historia donde el deber político y el vínculo romántico entran en conflicto. Kai Azer debe responder ante Kitt, el nuevo rey de Ilya, mientras busca a la responsable de la muerte de su antecesor. El desplazamiento a una ciudad sin élites altera la relación de fuerzas entre perseguidor y perseguida.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Alfaguara publica esta versión Pae & Kai en tapa dura el 26 de noviembre de 2026, con 440 páginas y capítulo 41 comentado por Lauren Roberts. Suma cubierta ilustrada nueva, interiores rediseñados, guardas a todo color, firmas de Paedyn y Kai, cinco ilustraciones y cantos tintados puzle de la trilogía.",
+      "texto": "El capítulo 41 comentado por Lauren Roberts es uno de los contenidos específicos de esta edición especial Pae & Kai de Alfaguara. Se añaden cinco ilustraciones, firmas de los protagonistas, guardas a todo color y una cubierta nueva. Los cantos tintados están diseñados para formar una imagen conjunta con las otras entregas de la trilogía.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Powerless (edición especial Pae & Kai) (Saga Powerless 1) (Sin límites) presenta a Paedyn entrando en las Pruebas de la Purga de Ilya. Reckless la muestra huyendo tras matar al rey, con Kai obligado a capturarla para Kitt.",
+      "texto": "Powerless (edición especial Pae & Kai) (Saga Powerless 1) (Sin límites) y Fearless (edición especial Pae & Kai) (Saga Powerless 3) (Sin límites) pertenecen a la misma trilogía que Reckless. Los números de sus títulos sitúan Reckless entre ambas entregas. Comparten la presentación coleccionista Pae & Kai, pero Reckless se distingue por incorporar comentarios de Lauren Roberts al capítulo 41.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9791388277139",
         "isbn-9791388277115"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: título: «El título lo identifica» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "3550bad1f204bfec",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

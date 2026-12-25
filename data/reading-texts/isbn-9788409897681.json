@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Agua y destrucción marcan las crónicas de Corrientes, de Charles Furudo, entre fantasía y aventuras. Quien lee fantasía extensa tiene aquí 432 páginas con ese conflicto anunciado en el subtítulo.",
+      "texto": "Mariah vive en un orfanato convencida de que quien se acerca a ella muere ahogado, y esa maldición marca el punto de partida para lectores jóvenes de fantasía urbana oscura. Charles Furudo suma organizaciones secretas, poderes divinos y representación LGBT en 432 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Charles Furudo firma Corrientes: Crónicas del Agua y la Destrucción en la edición en tapa blanda de Carlos Pérez Fernández. El volumen de fantasía y aventuras tiene 432 páginas en castellano y no ofrece Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Crónicas del Agua y la Destrucción arranca con el número 1 de su saga y mezcla misterio con magia en un entorno español. La muerte de la directora y la llegada de otra de ojos violetas obligan a los huérfanos a cooperar y a revisar en quién confían.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abril Abremundos 2 - El laberinto de las ilusiones también pone a Abril, Lolo y Mimí ante una misión mágica, aunque Corrientes: Crónicas del Agua y la Destrucción se centra en Mariah y en muertes por ahogamiento ligadas a su maldición. Criaturas imposibles: Gran fenómeno internacional: 1 (La isla del tiempo) comparte el arranque de serie fantástica, frente al orfanato y las organizaciones secretas de Charles Furudo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410298163",
+        "isbn-9788408286974"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6fa419f7fa1fd811",
+  "fuente_hash": "1fbaf92d746ee178",
   "origen": "meta-web"
 }

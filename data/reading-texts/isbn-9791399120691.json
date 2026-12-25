@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la historia científica y en la presencia de las mujeres en su desarrollo, incluido el público juvenil. Su planteamiento histórico y biográfico se distingue del de los manuales destinados al aprendizaje de procedimientos científicos especializados.",
+      "texto": "Desde los 17 años, Marieke Bigg presenta las vidas de 21 científicas memorables que alcanzaron hitos científicos. El recorrido de 528 páginas se detiene en la tenacidad necesaria para sortear obstáculos y en dificultades agotadoras. Sirve para poner nombres a una historia de la ciencia contada desde esas trayectorias.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El volumen en tapa blanda contiene 528 páginas en castellano. Su extensión permite distribuir la lectura en sesiones sucesivas y utilizar el ejemplar físico para señalar las figuras femeninas o los aspectos de la historia científica que se deseen consultar posteriormente.",
+      "modulo": "temas_y_enfoque",
+      "texto": "21 vidas articulan una historia de la ciencia distinta, centrada en hitos alcanzados por científicas memorables. Cada trayectoria muestra obstáculos interpuestos y dificultades agotadoras antes de esos logros. Marieke Bigg mantiene el foco en tenacidad y barreras, no en una cronología de descubrimientos sin protagonistas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Severo Ochoa: El secreto de la vida se centra en la historia de un solo científico español. Una historia de la ciencia en 21 mujeres reparte el relato entre 21 científicas, sus hitos y los obstáculos que sortearon. La diferencia está en el alcance: una biografía individual frente a un conjunto de vidas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788400116545"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0bf911a96745ae9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "37f3b40be1739efc",
+  "origen": "meta-web"
 }

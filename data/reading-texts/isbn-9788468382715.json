@@ -4,31 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La madriguera (Periscopio) plantea un thriller juvenil sobre conspiraciones, desinformación y dudas acerca de la realidad. Alfredo Moreno Vozmediano sigue a un estudiante de Ciencias Políticas que intenta comprender una sucesión de intrigas y asesinatos. La lectura se centra en distinguir los hechos de las interpretaciones conspirativas.",
+      "texto": "Un estudiante de Ciencias Políticas queda atrapado entre intrigas y asesinatos que apuntan a un complot con teorías conspiranoicas y bulos. Sus 184 páginas mantienen la duda de si todo es irreal y de qué puede saberse como cierto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La madriguera (Periscopio) tiene 184 páginas en tapa blanda. Edebé publica esta edición de Alfredo Moreno Vozmediano en castellano el 20 de enero de 2027. El volumen pertenece a Periscopio y desarrolla la historia de un estudiante de Ciencias Políticas enfrentado a un posible complot.",
+      "modulo": "lecturas_afines",
+      "texto": "El Círculo Escarlata: 3 (PERISCOPIO), de César Mallorquí, comparte colección Periscopio con La madriguera (Periscopio). Aquí el motor no es una saga numerada, sino un estudiante de Ciencias Políticas ante bulos y un posible complot para dominar la sociedad.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788468348964",
+        "isbn-9788468372198"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e613437d26a3ac85",
-  "origen": "copilot-web"
+  "fuente_hash": "ccfdf59753fcc18b",
+  "origen": "meta-web"
 }

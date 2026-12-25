@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Once melones y un rey de los mandones dan título a esta historia infantil de Maria Jimenez Rodriguez. Su extensión de 182 páginas la sitúa como relato largo para niños, no como álbum breve.",
+      "texto": "De 7 a 12 años, Alonso y sus amigos deben volver a casa desde un reino disparatado. El fútbol importa, pero también el ingenio y la ayuda de tres niñas con secretos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Maria Jimenez Rodriguez edita en tapa blanda las 182 páginas de Los once melones: Y el rey de los mandones. Es una historia infantil extensa en castellano, publicada el 2 de diciembre de 2026. No aparece Kindle ni tapa dura entre sus formatos.",
+      "modulo": "edad_y_formato",
+      "texto": "182 páginas en 15.24 × 1.09 × 22.86 cm y 336 g dan una novela infantil ya larga para lectores de 7 a 12 años. No es un cuento breve para una sola sentada corta, sino una aventura con recorrido para Alonso y sus amigos. El partido decisivo se juega más allá de la portería, con reglas del revés y tres niñas con secretos.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "categorias",
-        "idioma",
+        "medidas_y_peso",
+        "edad_recomendada",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Valientes FC: Un Equipo de Locos comparte fútbol, risas y remontadas con un equipo como centro. Los once melones: Y el rey de los mandones añade un reino disparatado, un rey mandón y la necesidad de regresar a casa. Aquí el partido no se resuelve solo jugando bien, porque Alonso y sus amigos necesitan ingenio y la ayuda de tres niñas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388322419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69210439e7126d52",
+  "fuente_hash": "bb0c92f29d6b93f9",
   "origen": "meta-web"
 }

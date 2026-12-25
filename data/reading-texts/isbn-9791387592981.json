@@ -3,29 +3,50 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Feminismo, Iglesia primitiva y mente occidental aparecen como hilos de una misma pregunta sobre raíces cristianas. Holland enlaza tradiciones e instintos actuales con esa revolución inicial.",
+      "modulo": "para_quien",
+      "texto": "624 páginas siguen a Tom Holland desde Nabucodonosor hasta los Beatles y el Estado Islámico. El eje es cómo hábitos y tradiciones de países modernos conservan raíz cristiana aunque la práctica de esa fe retroceda.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Atico de los Libros publica Dominio el 30 de noviembre de 2026 en tapa dura con los cantos pintados, como edición especial limitada. Cómo el cristianismo dio forma a Occidente acompaña al nombre principal en esta presentación de Tom Holland.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Grecia en el 480 a. C. abre un arco que llega a las migraciones de hoy pasando por Nabucodonosor y los Beatles. Holland pregunta por la persistencia revolucionaria del cristianismo y por su efecto sobre la idea occidental de persona.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Historia del diablo: Siglos XII-XX acota su recorrido a una figura entre los siglos XII y XX. Dominio amplía el arco hasta el presente y pone el cristianismo entero como fuerza transformadora.",
+      "texto": "Frente a El judaísmo del Segundo Templo: Historia y religión en tiempos de Jesús: 184 (Biblioteca de Estudios Bíblicos), centrado en los siglos VI a.C.-I d.C., Dominio prolonga su mirada hasta el presente. Historia del diablo: Siglos XII-XX acota en cambio un aspecto del imaginario occidental entre los siglos XII y XX.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788430123162",
         "isbn-9788437508719"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: copia 8 palabras seguidas de la sinopsis",
-    "esta_edicion: subtítulo: «subtítulo» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: esta_edicion, para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "27d8c7f7d3f32669",
   "origen": "meta-web"

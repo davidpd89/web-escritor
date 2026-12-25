@@ -4,34 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Daniel Bolmart firma Semillas de naranjo, clasificada en narrativa contemporánea y también vinculada al ensayo en los datos editoriales. Son 266 páginas bajo una imagen titular, las semillas de naranjo, que marca el tono simbólico del libro. Bifizz Books - Biluda Human Tech, S.l. lo publica en castellano el 1 de diciembre de 2026.",
+      "texto": "Matea, con un matrimonio roto y una caja sin abrir en el pasillo, vuelve a la memoria de Bartolo, su antiguo maestro. La novela habla a quien educa o cría y se pregunta por la huella de haber sido visto en la infancia.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bifizz Books - Biluda Human Tech, S.l. ofrece Semillas de naranjo, de Daniel Bolmart, en tapa blanda y en Kindle. El impreso suma 266 páginas en castellano y lleva el ISBN 9788409870585, con fecha editorial del 1 de diciembre de 2026. La decisión es entre ese volumen físico y la edición Kindle, las dos vías recogidas.",
+      "modulo": "encaje_documentado",
+      "texto": "Madrid, Ibiza y un pueblo natal en el Pirineo marcan el desplazamiento de Matea tras una noche frente al fuego. El pensamiento de Claudio Naranjo sobre educar a la persona entera atraviesa esa vuelta a la infancia.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Después de treinta inviernos (Novela), de Gabriel R. Cañizares, también regresa a un pueblo tras décadas, con Fidel Herguido atrapado por una tragedia. Semillas de naranjo pone el peso en Bartolo y en cómo una mirada infantil sigue en la vida adulta.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "isbn13",
-        "fecha_publicacion"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388155512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f5dab898aa872b8",
+  "fuente_hash": "ae50daa37b068660",
   "origen": "meta-web"
 }

@@ -4,7 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Andy y Edward protagonizan una historia de amor juvenil que avanza mediante tutorías y consejos sentimentales. La relación cambia cuando Andy empieza a cuestionarse lo que siente por Edward, mientras este intenta conquistar a otro chico del colegio.",
+      "texto": "Andy necesita aprobar exámenes y recibe tutorías de Edward, de quien circulan fama de grosero y homofóbico. A partir de 12 años, el intercambio de ayuda escolar por consejos de conquista mueve la relación entre ambos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "336 páginas tratan rechazo, tutorías y el enamoramiento secreto de Edward por otro chico de la escuela. La franja A partir de 12 años acompaña temas sociales y familiares junto a la romántica juvenil.",
+      "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tutorías y consejos de conquista forman el pacto entre Andy y Edward. Mientras Edward intenta acercarse al chico que le gusta, Andy revisa sus propios sentimientos en un entorno escolar.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
@@ -12,10 +30,12 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El chico que me gusta no es un chico 04 también presenta una relación entre jóvenes que supera los límites de la amistad. Mitsuki y Aya afrontan ese cambio cerca de la graduación, mientras que Andy y Edward lo viven durante unas tutorías y un acuerdo para ayudar a Edward a conquistar a otro chico.",
+      "texto": "El chico que me gusta no es un chico 04 sitúa a Mitsuki y Aya ante la graduación y el baile de promoción. La conquista perfecta, de América Rodas, parte en cambio de exámenes, tutorías y un pacto entre Andy y Edward.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791370582319"
@@ -24,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63fb0480f98f2a98",
-  "origen": "copilot-web"
+  "fuente_hash": "5103675cc1cb0678",
+  "origen": "meta-web"
 }

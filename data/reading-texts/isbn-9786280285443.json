@@ -3,42 +3,47 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Bases para la gestión de recursos marca la primera cuestión; la formulación de proyectos de inversión social marca la segunda. La editorial lo incluye en economía, con la cooperación internacional como marco común.",
+      "modulo": "para_quien",
+      "texto": "Carlos Polo y Sofía Gálvez escriben pensando en fundaciones, cooperativas, asociaciones, juntas de acción comunal y líderes sociales. Su guía en lenguaje sencillo ayuda a ordenar la organización y formular un proyecto para buscar apoyo de cooperación internacional.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "228 páginas en tapa blanda, publicadas el 22 de diciembre de 2026, reúnen la guía firmada por Carlos Polo y Sofía Gálvez. Él aporta su perfil en finanzas y asesoría en cooperación internacional a esta edición en castellano.",
+      "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "15 capítulos siguen a la Asociación Manos del Porvenir desde organizarse y definir el problema hasta presupuesto, cronograma, aliados y presentación ante el financiador. Los 7 apéndices añaden glosario, plantillas, directorio con 85 fondos y modelos de propuesta.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El nuevo valor de las empresas: crecer generando impacto social también une economía e impacto social, pero desde la empresa y no desde la cooperación internacional. Diccionario del (des)orden económico internacional (Estudios de economia y sociologia) ofrece consulta por entradas frente a las bases de gestión y formulación de Carlos Polo y Sofía Gálvez.",
+      "texto": "Gestión de asociaciones y entidades sociales. Organización, participación, financiación y dinamización del tercer sector, de Dolores Trujillo, comparte el terreno asociativo y de financiación; La cooperación internacional: Bases para la gestión de recursos y la formulación de proyectos de inversión social se concreta en marco lógico y 85 fondos. Domina el arte de los negocios, de Brian Tracy, se orienta a negocios y liderazgo en general.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370381295",
-        "isbn-9788440735393"
-      ]
-    },
-    {
-      "modulo": "para_quien",
-      "texto": "Carlos Polo y Sofía Gálvez escriben para quien gestiona recursos o formula proyectos de inversión social en cooperación internacional. El volumen alcanza 228 páginas y se presenta como bases para esa gestión y esa formulación. La editorial lo incluye en economía.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "isbn-9788466390514",
+        "isbn-9791388334375"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "1668296562aee118",
+  "fuente_hash": "2cb808d1b6ea2360",
   "origen": "meta-web"
 }

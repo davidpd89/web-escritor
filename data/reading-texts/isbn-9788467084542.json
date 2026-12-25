@@ -4,43 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Villabismo, un pueblo incomunicado por una nevada, concentra el misterio de Hielo, de José Camacho. La novela plantea una investigación criminal para lectores adultos interesados en los secretos de una comunidad pequeña, donde dos cadáveres y treinta y nueve vecinos delimitan el conflicto.",
+      "texto": "José Camacho encierra a treinta y nueve vecinos de Villabismo tras una nevada en las montañas del norte, con dos cadáveres. Quien lea thriller rural y noir nórdico tiene un pueblo incomunicado donde todos ocultan algo.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Dos cadáveres aparecen en un pueblo de las montañas del norte que ha perdido la comunicación con el exterior. Hielo utiliza el aislamiento de Villabismo y los secretos de sus treinta y nueve habitantes para construir un thriller rural español con una atmósfera asociada al noir nórdico.",
+      "texto": "Hielo combina novela negra, thriller psicológico y ambiente rural de ciudades pequeñas. La nieve corta Villabismo del resto del mundo y convierte a sus treinta y nueve vecinos en sospechosos.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Espasa publica Hielo en rústica con solapas y una extensión de 288 páginas. El título de José Camacho también figura en Kindle, por lo que puede elegirse entre la edición impresa de tapa blanda y el formato digital.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los crímenes del sanatorio (Serie Comisario Reykdal 1) comparte con Hielo un misterio criminal desarrollado en un lugar concreto y alrededor de varios posibles sospechosos. Ragnar Jónasson sitúa su historia en un sanatorio con cinco sospechosos, mientras que José Camacho presenta dos cadáveres en Villabismo, un pueblo aislado por la nieve cuyos treinta y nueve vecinos ocultan secretos.",
+      "texto": "Los crímenes del sanatorio (Serie Comisario Reykdal 1), de Ragnar Jónasson, parte de un sanatorio olvidado y cinco sospechosos. Hielo traslada ese encierro a Villabismo, con dos cadáveres y treinta y nueve vecinos aislados por la nieve.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788432251399"
@@ -49,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bd4a5ede36ae1ff",
-  "origen": "copilot-web"
+  "fuente_hash": "0e55c76c0872d4e6",
+  "origen": "meta-web"
 }

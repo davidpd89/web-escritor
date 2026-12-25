@@ -1,34 +1,38 @@
 {
   "id": "isbn-9789878956565",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Traumáquina, de Frédéric Neyrat, se mueve entre ensayo y filosofía en 256 páginas. La Cebra lo publicó el 1 de diciembre de 2026 en castellano. El neologismo del título es la puerta de entrada: quien busque ese concepto, y no una narración, tiene aquí su referencia.",
+      "texto": "Frédéric Neyrat examina el traumatismo antropológico de la IA y habla de fascismo artificial o tecnofascismo. Adultos que siguen filosofía de la tecnología encontrarán un frente teórico y otro de ficción y poesía especulativa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Cebra presenta Traumáquina en tapa blanda, fechado el 1 de diciembre de 2026. Frédéric Neyrat suma 256 páginas en castellano en esta edición. Tapa dura, Kindle y audiolibro no figuran entre los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Máquinas parlanchinas que deciden por nosotros, Singularidad e inconsciente maquínico estructuran la investigación filosófica. También se pregunta qué profecías políticas pueden oponerse a las predicciones algorítmicas.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esto no es inteligencia: Agencia Artificial: una nueva filosofía de la inteligencia artificial propone otra filosofía de la IA desde la agencia artificial. Traumáquina se distingue por sumar ficción y poesía especulativa a su filosofía de la IA y por el concepto de fascismo artificial.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413617954"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f3bef738e1959f1",
+  "fuente_hash": "a77c4a82a388ad5d",
   "origen": "meta-web"
 }

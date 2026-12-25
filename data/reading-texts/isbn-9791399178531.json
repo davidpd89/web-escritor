@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Isabel no tiene sueño y pide un cuento, así que su hermana debe encontrar el cuento que logre dormirla. David Navalón Bernabéu lo cuenta en 38 páginas, con Fílide Ediciones situándolo en poesía e infantil. Es una historia breve de hora de dormir entre dos hermanas, sin edad indicada en la clasificación infantil y juvenil.",
+      "texto": "Entre los 3 y los 5 años se sitúa Isabel, protagonista que no tiene sueño y reclama que le cuenten algo antes de dormir. Su hermana debe acertar con el cuento capaz de conseguirlo, y ese pequeño encargo sostiene las 38 páginas de David Navalón Bernabéu. Es una escena doméstica de hora de acostarse, contada para oyentes de educación infantil.",
       "evidencias": [
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Fílide Ediciones lo presenta en tapa dura para niños de 3 a 5 años, con ilustraciones de DEME VILLENA OLIVA. Son 38 páginas y 788 g de peso, un álbum breve para leer en voz alta mientras Isabel espera el cuento de su hermana.",
+      "evidencias": [
         "editorial",
-        "genero_amazon",
+        "edicion",
+        "edad_recomendada",
+        "otros_papeles",
+        "numero_paginas",
+        "medidas_y_peso",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rosa, el dinosaurio Hilario y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 9 (Rosa y el gato Rosalino) introduce a Hilario y Rosalino. No quiero dormir se queda con Isabel y su hermana buscando un cuento.",
+      "texto": "Rosa, el dinosaurio Hilario y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 9 (Rosa y el gato Rosalino) también es cuento para dormir, dentro de una serie numerada. No quiero dormir concentra la escena en Isabel y su hermana buscando el cuento adecuado.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399320008"
@@ -28,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ec9b75038e26d22",
+  "fuente_hash": "846c2c0ba6141db4",
   "origen": "meta-web"
 }

@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9789689795094",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Guadalupe Rueda y José Ortega firman un texto de economía de 178 páginas publicado por WAS Editorial. Quien busca un negocio rentable que trabaje sin su presencia constante encuentra aquí ese planteamiento concreto.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mentalidad Millonaria: Descubre los secretos y hábitos de los ricos con técnicas probadas para alcanzar la libertad financiera, forjar un éxito duradero, manifestar dinero y atraer la prosperidad. pone el acento en hábitos y libertad financiera. Aquí el eje es construir un negocio rentable que trabaje sin ti, no manifestar dinero.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781835123515"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rentabilidad y libertad del dueño son las dos metas que nombra Máquina de hacer dinero. El negocio que trabaje sin ti es el mecanismo buscado, dentro de la clasificación editorial en economía.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    }
+  ],
+  "descartados": [
+    "temas_y_enfoque: solo cita datos de ficha o la clasificación de Amazon: apóyalo en algo propio de esta obra (sinopsis_editorial, edad, saga, traducción o afines)",
+    "faltan módulos: temas_y_enfoque"
+  ],
+  "version": 3,
+  "fuente_hash": "7acf49081cf14d35",
+  "origen": "meta-web"
+}

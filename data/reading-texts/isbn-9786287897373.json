@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Celeste Wood demanda en Biloxi, Mississippi, a Pynex por el cáncer de pulmón de su marido, en un juicio con millones de dólares en juego. Quien lea thriller legal encontrará el peso puesto tanto en los abogados como en el jurado número dos.",
+      "texto": "Biloxi, Mississippi, acoge el juicio de Celeste Wood contra Pynex, tabacalera a la que culpa del cáncer de pulmón de su marido muerto cuatro años antes. John Grisham suma 592 páginas de suspense legal, millones en juego, un abogado prestigioso y un fondo secreto compartido por tabacaleras.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Suspense legal y avaricia corporativa se cruzan cuando entra el jurado número dos, con nombre, pasado y movimientos planeados. Pynex comparte con otras tabacaleras una cuenta secreta millonaria para afrontar casos como el de Celeste Wood. El veredicto y la propia Justicia quedan en entredicho en Biloxi.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "592 páginas sostienen un suspense legal donde Pynex dispone de una cuenta secreta compartida con otras tabacaleras. El jurado número dos ha planeado cada movimiento, y su pasado amenaza con salir a la luz durante el veredicto.",
+      "modulo": "lecturas_afines",
+      "texto": "La tapadera (La tapadera 1) arranca con Mitch McDeere tercero de su promoción en derecho en Harvard y ofertas de bufetes de todo Estados Unidos. El jurado, en cambio, concentra 592 páginas en Biloxi, Celeste Wood contra Pynex y un jurado número dos con pasado y movimientos planeados.",
       "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788401042706"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf23c2f3bf66365a",
+  "fuente_hash": "d5e16b7239750135",
   "origen": "meta-web"
 }

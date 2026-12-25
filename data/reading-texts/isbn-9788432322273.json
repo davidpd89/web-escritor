@@ -1,33 +1,40 @@
 {
   "id": "isbn-9788432322273",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eduardo Galeano reúne relatos en Espejos: 1 (Biblioteca Eduardo Galeano), un volumen extenso de 376 páginas. Su encaje está en quien busca piezas breves dentro de una colección dedicada al autor.",
+      "texto": "Eduardo Galeano da nombre a muertos anónimos: constructores de palacios y templos, mujeres ignoradas, rebeldes y perdedores. Biblioteca Eduardo Galeano reúne esas piezas en 376 páginas de relatos.",
       "evidencias": [
         "autores",
+        "sinopsis_editorial",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "376 páginas en tapa blanda reúne Espejos: 1 (Biblioteca Eduardo Galeano), de Eduardo Galeano. Siglo XXI de España Editores, S.a. publica esta edición en castellano de relatos. Los formatos disponibles no incluyen Kindle ni audiolibro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Pasado y presente se unen para que los muertos no se vayan, en palabras del propio arranque. El sur y el oriente del mundo, pensadores, curiosos y locos componen el mapa humano de Espejos: 1 (Biblioteca Eduardo Galeano).",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "edicion",
         "sinopsis_editorial",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del ultramarinos al hipermercado: Un recorrido por los sabores, recuerdos y costumbres de toda una generación (Imago Mundi), de Miguel Ángel Lurueña, recorre sabores y costumbres de una generación. Espejos: 1 (Biblioteca Eduardo Galeano) amplía la memoria a constructores anónimos, mujeres ignoradas y rebeldes de muchos mundos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788423364015"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb2581f1581d0477",
+  "fuente_hash": "e24780c04dc3e1d7",
   "origen": "meta-web"
 }

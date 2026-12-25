@@ -4,34 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sergio Bizzio reúne relatos en 384 páginas dentro de ZONA DE FICCIONES, en Interzona. La clasificación en relatos y antologías indica lectura por piezas breves, no una novela continua.",
+      "texto": "Sergio Bizzio reúne en Relatos reunidos cuentos vinculados a literatura latinoamericana y Argentina. Interzona lo publica en ZONA DE FICCIONES, con 384 páginas en tapa dura. Marcelo Garmendia aparece con El diletante y Javier Mattio con La voz del Interior entre los textos citados. La presentación subraya además que Bizzio evita las estrategias habituales para construir su figura de autor.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
         "editorial",
         "numero_paginas",
-        "genero_amazon"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "ZONA DE FICCIONES agrupa relatos y antologías dentro de narrativa contemporánea. La presentación destaca que Bizzio evita adoptar estrategias habituales para formatear su figura de autor. Esa resistencia ayuda a situar una recopilación amplia, de 384 páginas, frente a un libro de cuentos breve.",
+      "evidencias": [
+        "titulo",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "UGDU y otros relatos, de Rey Andújar, comparte la forma breve señalada en su título. Relatos reunidos (ZONA DE FICCIONES) se distingue por agrupar textos de Sergio Bizzio en un volumen de 384 páginas.",
+      "texto": "7 Mejores Cuentos - Bolivia reúne a Adela Zamudio, Ricardo Jaimes Freyre y Alcides Arguedas, frente a un solo autor argentino. Cuentos completos (CRONICA LATINOAMERICANA), de Diego Angelino, comparte recopilación latinoamericana de cuentos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466380850",
-        "isbn-9781300569435"
+        "isbn-9786582140310",
+        "isbn-9786582140334",
+        "isbn-9786582140327",
+        "isbn-9791399109221",
+        "isbn-9788491043799"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9988203cb99366ba",
+  "fuente_hash": "cab9017b67c7b27f",
   "origen": "meta-web"
 }

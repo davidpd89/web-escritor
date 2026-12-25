@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Malcolm, hermano mayor del acusado por el triple crimen de 1857 en Benbécula, vertebra un relato para lectores de crónicas oscuras y narradores poco fiables. Cinco años después de la tragedia, su versión despierta dudas sobre silencios y culpas familiares.",
+      "texto": "Benbécula, en las Hébridas Exteriores, acoge en 1857 el asesinato de los padres y la tía de Angus MacPhee. Graeme Macrae Burnet reconstruye el caso cinco años después desde su hermano Malcolm.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Graeme Macrae Burnet plantea un caso criminal basado en hechos reales donde la reconstrucción de los días previos pesa más que la resolución policial. El foco recae en la ambigüedad del testimonio y en el aislamiento en las Hébridas Exteriores.",
+      "texto": "Malcolm, repudiado y aislado en una casa deteriorada, relata los días previos a la matanza. Contradicciones y secretos ponen en duda su versión y desplazan la locura más allá de Angus.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Impedimenta ofrece Benbécula: Un crimen en las Tierras Altas en tapa blanda con 192 páginas en castellano. No figuran alternativas digitales ni de audio junto a esta edición impresa.",
+      "modulo": "lecturas_afines",
+      "texto": "La catedral de los muertos (HISTÓRICA) se presenta como thriller histórico. Benbécula: Un crimen en las Tierras Altas se apoya en un triple asesinato real de 1857 y en el relato posterior de Malcolm.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388015830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f71c7a568b65ee7",
-  "origen": "gemini-web"
+  "fuente_hash": "c86cf226d734fb82",
+  "origen": "meta-web"
 }

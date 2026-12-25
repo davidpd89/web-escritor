@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en conocer la trayectoria personal de Elliott Smith a través de una biografía. Responde a una búsqueda centrada en la vida del artista, antes que al interés por un manual de técnica musical.",
+      "texto": "Elliott Smith y su nominación al Óscar por Miss Misery marcan el arco de esta biografía. William Todd Schultz usa testimonios de familiares, amigos y colaboradores en 384 páginas, con traducción de Javier Peleteiro Nieto.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite transportar sus 384 páginas y repartir la lectura en varias sesiones. El soporte físico también facilita marcar pasajes y volver a ellos durante la lectura de la biografía.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Infancia, escena de Portland y conflictos de los últimos años ordenan la reconstrucción. Talento, vulnerabilidad y relación entre vida y creación atraviesan el retrato de Elliott Smith.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bob Destiny presenta a un cantante, pianista y bailarín de trayectoria singular. Santo de los Tormentos - La vida de Elliott Smith se apoya en testimonios cercanos y en la escena musical de Portland.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399116830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f216805686fd983",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3662b06122234e85",
+  "origen": "meta-web"
 }

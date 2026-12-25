@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romeo y Julieta aparece aquí como poemas de calle y amor en versión ilustrada, con The Mika King y William Shakespeare como autores. Sus 192 páginas y la clasificación en poesía lo separan de una edición teatral convencional.",
+      "texto": "The Mika King cuenta en prosa la tragedia de William Shakespeare y la responde con veinticinco poemas propios. Cinco actos, dieciséis escenas y cuatro días ordenan Romeo y Julieta: Poemas de calle y amor - Versión ilustrada en 192 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Romeo y Julieta: 20 (Fontana), de William Shakespeare, comparte los personajes y la autoría shakespeariana. La versión de The Mika King se diferencia al presentarse como poemas de calle y amor e ilustrada.",
+      "modulo": "encaje_documentado",
+      "texto": "Setenta y siete ilustraciones ocupan página entera junto a la prosa y los veinticinco poemas de The Mika King. Cuatro días, cinco actos y dieciséis escenas estructuran esa respuesta a la tragedia de William Shakespeare.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Romeo y Julieta: 20 (Fontana), de William Shakespeare, ofrece la obra sin los veinticinco poemas de respuesta ni las setenta y siete ilustraciones de The Mika King. El sueño de una noche de verano, de William Shakespeare, cambia la tragedia de Romeo y Julieta por otra pieza del mismo autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410109209",
-        "isbn-9791370311384"
+        "isbn-9791370311384",
+        "isbn-9788467080117"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25c2956d3d6988eb",
+  "fuente_hash": "4baa0d6798bc6a77",
   "origen": "meta-web"
 }

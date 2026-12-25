@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viñetas y relatos breves de Roberto Villar Blanco reúnen humor absurdo, negro e ingenuo en 154 páginas. Amor y Muerte aparecen como temas recurrentes, incluso con un cuento aparentemente infantil entre diálogos y vuelo poético.",
+      "texto": "Roberto Villar Blanco mezcla relatos y viñetas en 154 páginas, con humor absurdo, negro e ingenuo. Amor y Muerte son los dos temas que él mismo resume, con la Muerte como fondo último.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Relatos y dibujos conviven en Cuentahílos, con párrafos cercanos al guion y franqueza terrenal. Esa mezcla de formatos cortos diferencia la lectura de una novela continua y acerca algunas piezas a la viñeta.",
+      "texto": "Viñetas y relatos alternan dibujos, diálogos arriesgados y párrafos cercanos al guion en la colección Cuentahílos. Incluso aparece un cuento aparentemente infantil dentro de ese conjunto de humor y vuelo poético.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial",
         "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tzompantli nuestro de cada día, de Fernando Bonilla, reúne relatos donde el más allá mexicano se vuelve un más acá. Estamos hechos de partes que nos falt_n combina relatos con viñetas y humor absurdo o negro alrededor de Amor y Muerte.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073880398"
       ]
     }
   ],

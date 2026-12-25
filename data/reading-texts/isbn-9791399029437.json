@@ -1,45 +1,39 @@
 {
   "id": "isbn-9791399029437",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alicantina residente en Tenerife, Carmen Saiz Alcántara convierte en versos su crianza junto a Manufacturas Metálicas Mediterráneas. Manufacturas: ¿Dígame? es su primer libro y funciona como homenaje a los años vividos con sus padres y sus nueve hijos en aquel recinto.",
+      "texto": "Carmen Saiz Alcántara convierte en versos la infancia vivida junto a Manufacturas Metálicas Mediterráneas, en terrenos hoy ocupados por la Ciudad de la Luz. Quien busca poesía de memoria familiar, con nueve hermanos y una fábrica como escenario, encuentra aquí ese núcleo concreto.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Conais Gestión, S.a.l. publica Manufacturas: ¿Dígame? en flexible de 56 páginas, fechado el 1 de diciembre de 2026. El ISBN 9791399029437 identifica esa salida en castellano de Carmen Saiz Alcántara.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13",
+        "genero_amazon",
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Manufacturas: ¿Dígame? parte del recuerdo de la casa familiar instalada en la fábrica de su padre. El homenaje se construye desde la experiencia de la quinta de nueve hermanos, alicantina y residente en Tenerife, no desde una historia empresarial.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Maresía Canta, de Carmen Saiz Alcántara, es su segundo libro de poemas. Manufacturas: ¿Dígame? se diferencia por ser el primero y nacer del recuerdo de Manufacturas Metálicas Mediterráneas.",
+      "texto": "Maresía Canta continúa la poesía de Carmen Saiz Alcántara como segundo libro de poemas, mientras este se concentra en la fábrica y la infancia. El mundo en mi maleta, de Pilar D E Arístegui, también mira a la familia, pero recorre dos siglos marcados por la diplomacia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399029475"
+        "isbn-9791399029475",
+        "isbn-9791399190519"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86a6d67175fd44e0",
+  "fuente_hash": "3b6f0041acc8f01d",
   "origen": "meta-web"
 }

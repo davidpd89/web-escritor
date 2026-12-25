@@ -4,36 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes consultan La Biblia Latinoamérica Español & English - Letra grande: [edición cartoné] en dos idiomas hallan una edición paralela de estudio y lectura litúrgica. Bernardo Hurault figura como autor en una obra que reúne el texto bíblico en español y en inglés bajo la etiqueta de Historia y ensayo > Religión.",
+      "texto": "Hispanohablantes de América que consultan también en inglés encuentran textos enfrentados página a página. Bernardo Hurault firma una Biblia de 2592 páginas con notas de La Biblia Latinoamérica y texto inglés de la Christian Community Bible.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Verbo Divino fija su publicación el 22 de enero de 2027 en tapa dura con 2592 páginas y composición en letra grande. Enfrenta en cada página el español de La Biblia Latinoamérica con el inglés de la Christian Community Bible, lo que la distingue de ediciones monolingües.",
+      "texto": "Letra grande y edición cartoné distinguen este volumen de Editorial Verbo Divino, publicado el 22 de enero de 2027. Español e inglés van en paralelo, con diseño pensado para reunir dos textos bíblicos en una sola edición manejable.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "fecha_publicacion",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El volumen reúne el corpus bíblico acompañado de las notas de La Biblia Latinoamérica, difundida entre lectores hispanohablantes de América. Su enfoque es de consulta comparada entre ambas lenguas más que de comentario monográfico de un solo libro.",
+      "texto": "Texto bíblico y notas ocupan el centro, sin comentario externo añadido como eje. La versión española procede de La Biblia Latinoamérica y la inglesa de la Christian Community Bible, enfrentadas para lectura comparada.",
       "evidencias": [
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblia RVR 1960 letra grande, manual, tapa dura Cantar de Cantares flores rosada s comparte letra grande, en tamaño manual y ultrafino. La Biblia Latinoamérica Español & English - Letra grande: [edición cartoné] se diferencia por ser bilingüe y llegar a 2592 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9781644737729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "144a262fbd6b2ae4",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

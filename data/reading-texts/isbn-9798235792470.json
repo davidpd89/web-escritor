@@ -1,31 +1,40 @@
 {
   "id": "isbn-9798235792470",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Señales del destino, magia cotidiana y buena suerte articulan los treinta relatos de Elara Swanmere. El título lo identifica como el n.º 4 de Swanmere Lore - Señales y Presagios - Volumen 4.",
+      "texto": "Volumen 4 de Swanmere Lore reúne treinta relatos breves sobre presagios domésticos firmados por Elara Swanmere, presentada como bruja y escritora británica. Una herradura sobre la puerta, sal sobre la mesa, un aullido nocturno, un espejo en la entrada y el ópalo permiten comparar creencias de protección, mala suerte y destino entre culturas.",
       "evidencias": [
         "sinopsis_editorial",
         "autores",
+        "titulo",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Creencias antiguas sobre buena y mala suerte se explican a partir de objetos y escenas domésticas. El volumen 4 pregunta por qué la herradura protege y por qué el ópalo trae felicidad o desgracia.",
+      "evidencias": [
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "232 páginas en tapa blanda contienen los treinta relatos de Swanmere Lore - Señales y Presagios - Volumen 4. Uobey lo publica en castellano el 1 de diciembre de 2026.",
+      "modulo": "lecturas_afines",
+      "texto": "Los símbolos (ESTUDIOS Y DOCUMENTOS) plantea la imagen como comunicación de una idea. Swanmere Lore - Señales y Presagios - Volumen 4 aplica esa lectura simbólica a herraduras, sal, espejos y ópalos en treinta relatos.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "titulo",
-        "editorial",
-        "fecha_publicacion"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411724548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54ea28b5ecd54a96",
+  "fuente_hash": "e6f115a79f4694cb",
   "origen": "meta-web"
 }

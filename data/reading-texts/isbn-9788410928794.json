@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Esteve Galvañ firma una obra de misterio de 478 páginas construida alrededor de la cara oculta del tricornio. Esa extensión y el símbolo del título marcan una lectura adulta prolongada dentro del misterio.",
+      "texto": "Julián ingresa joven en la Guardia Civil y trabaja en Seguridad Ciudadana, investigación y servicios de información hasta chocar con narcotráfico, proxenetismo y corrupción interna. Al negarse a mirar hacia otro lado pierde placa, arma, reputación y libertad y acaba en aislamiento en la prisión de Estremera.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Juan Esteve Galvañ presenta RESURGIR: La cara Oculta del Tricornio como novela negra y crónica testimonial sobre sistema judicial y penitenciario. Estrés postraumático, culpa, colapso matrimonial y suicidio en las fuerzas de seguridad ocupan el núcleo, con datos de 2025 citados en la edición.",
+      "evidencias": [
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cansancio del alma: Cómo se pierde la fe en las personas y cómo se aprende a recuperarla sin volver a ser ingenuo, de Julio Lorenzo, comparte cercanía al misterio. RESURGIR: La cara Oculta del Tricornio se diferencia por el tricornio como elemento central y por sus 478 páginas.",
+      "texto": "El cuerpo equivocado (Novela de intriga), de Jorge Ortega, sigue al brigada Andrés Valencia en la España de los años sesenta, una investigación de época frente al guardia civil actual de Julián. El lugar de los secretos (Novela negra), de Tana French, parte de un asesinato sin resolver en un internado exclusivo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410920361"
+        "isbn-9788425377105",
+        "isbn-9791387739553"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d98fc63d2697468",
+  "fuente_hash": "ead625c83d22bc65",
   "origen": "meta-web"
 }

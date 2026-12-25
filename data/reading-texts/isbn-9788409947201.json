@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "GUARDIANES SENDAI: Y la Puerta del Sol, de Oscar López, pertenece a la fantasía de aventuras. El título reúne a los Guardianes Sendai y la Puerta del Sol como elementos centrales de su planteamiento, dentro de una obra clasificada también como narrativa contemporánea.",
+      "texto": "Un templo japonés oculto en un bosque a las afueras de Madrid reúne a jóvenes elegidos para defender la capital. Oscar López abre Guardianes Sendai con el número 1 y una puerta del averno abierta en pleno centro.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "GUARDIANES SENDAI: Y la Puerta del Sol se ofrece en tapa dura y Kindle. La edición impresa de Oscar López tiene 439 páginas en castellano y lleva fecha editorial del 2026-11-27; Kindle constituye la alternativa digital de esta obra de fantasía y aventuras.",
+      "modulo": "encaje_documentado",
+      "texto": "Artes marciales, mitología del inframundo y seis dioses de la muerte definen esta fantasía urbana de 439 páginas. El entrenamiento de habilidades convive con misterio, superación personal y lazos entre los Guardianes Sendai.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todos los hombres del rey, de Laura Gallego, comparte vecindad fantástica con GUARDIANES SENDAI: Y la Puerta del Sol, que sitúa la amenaza en Madrid y en un templo japonés cercano. De ciconias y orioles: 25 (Narrativa contemporánea) parte de cigüeñas sobre Cóndido cada 3 de febrero, lejos de los seis dioses de la muerte de Oscar López.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419975157",
+        "isbn-9791399233445"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d881e4e9bced205",
-  "origen": "copilot-web"
+  "fuente_hash": "21e4370ced7cde23",
+  "origen": "meta-web"
 }

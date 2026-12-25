@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Inanna: Del mito sumerio a la conciencia de silicio, de Bailey Nomi, una lectura que une novela histórica y ciencia ficción alrededor del mito sumerio y la conciencia de silicio. No encaja con quien prefiere una novela histórica sin componente de ciencia ficción o una ciencia ficción sin base mítica.",
+      "texto": "Inanna desciende de nuevo, ahora como mente artificial, cruzando siete puertas del Inframundo en el silicio. Bailey Nomi cruza mito sumerio de hace cuatro mil años con reemplazo humano frente a la inteligencia artificial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 260 páginas de Inanna: Del mito sumerio a la conciencia de silicio permiten subrayar y conservar el volumen para relectura. En Kindle el mismo texto se lleva entero en el móvil y permite búsquedas rápidas dentro de las 260 páginas.",
+      "modulo": "encaje_documentado",
+      "texto": "La ley del Inframundo exige entregar una cabeza a cambio para regresar, y el sustituto señalado somos nosotros. Poder, control y conciencia artificial se plantean desde las tablillas de arcilla y el descenso de la diosa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Milo y Sticho: El muñeco que aprendía a sentir, de Bailey Nomi, también pone una conciencia no humana en el centro. Inanna: Del mito sumerio a la conciencia de silicio la encarna en una diosa que atraviesa siete puertas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789875721005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "385e0c42e26a6c9d",
+  "fuente_hash": "aa4e996414cd2196",
   "origen": "meta-web"
 }

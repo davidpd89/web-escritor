@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ellah y la lluvia infinita: 0 (Suricatos 08.0), de Leni Wolfe, pertenece a la fantasía y las aventuras infantiles. El título identifica a Ellah y una lluvia que se presenta como infinita, dentro de la colección Suricatos 08.0.",
+      "texto": "De 10 a 14 años, Ellah vive con sus amigos en una aldea encantada hasta que un peligro extraño pone en riesgo ese hogar. Leni Wolfe combina la aventura de la hada, de espíritu alegre, con salvar la aldea, hallar su destino y aprender que la magia nace de creer en uno mismo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ellah y la lluvia infinita: 0 (Suricatos 08.0) tiene 102 páginas en tapa blanda. Babidi-bú publica esta edición de Leni Wolfe en castellano, con fecha editorial del 2026-11-30 e ISBN 9791388436147.",
+      "modulo": "edad_y_formato",
+      "texto": "102 páginas ilustradas por Guadalupe Manzanares (Malvag) componen el volumen publicado por Babidi-bú. La recomendación editorial marca de 10 a 14 años, frente al tramo de 9 a 12 años usado en otra clasificación.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "otros_papeles",
+        "edad_recomendada",
+        "genero_amazon",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anna Kadabra. El Gran Libro de Anna Kadabra. El despertar de las brujas: 1 lleva al club de la Luna Llena de viaje al reino de Oz. Ellah y la lluvia infinita: 0 (Suricatos 08.0) se queda en la aldea de Ellah y en salvarla creyendo en uno mismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408328933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c44903e7167d88f",
-  "origen": "copilot-web"
+  "fuente_hash": "04ee58c87836fe02",
+  "origen": "meta-web"
 }

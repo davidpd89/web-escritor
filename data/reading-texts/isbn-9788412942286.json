@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Antonio Pastor Sáez firma Cadaunadas (Narrativa), clasificada como narrativa contemporánea por Ézaro. Su salida consta el 18 de enero de 2027 y el volumen llega a 212 páginas. Es una lectura adulta de ficción continuada, con el título Cadaunadas como única pista temática antes de abrirlo.",
+      "texto": "José Antonio Pastor Sáez reúne relatos breves sobre contradicciones y pequeñas grandezas cotidianas. Sirve a quien alterna humor e ironía con mirada crítica sin seguir una única trama de 212 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ézaro edita Cadaunadas (Narrativa) en tapa blanda, en castellano y con 212 páginas. Entre los formatos disponibles no aparecen Kindle ni audiolibro. Así, la compra se reduce a ese impreso concreto de Ézaro.",
+      "modulo": "encaje_documentado",
+      "texto": "Entre lo cotidiano y lo absurdo, cada pieza retrata la sociedad desde situaciones reconocibles. La forma de colección permite leerlo a saltos, con la risa como respuesta ante un mundo sin arreglo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historias de mi tío Alfredo (Ilustrados) comparte el humor irreverente en 50 microrrelatos. Cadaunadas (Narrativa) se diferencia por relatos centrados en miserias y contradicciones humanas, sin un tío Alfredo como eje.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388299513"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2381cbb37cc37c2",
+  "fuente_hash": "8e88f11f37b137bf",
   "origen": "meta-web"
 }

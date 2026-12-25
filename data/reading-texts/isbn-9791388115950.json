@@ -4,43 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memorias de un somier: Novela satírica sobre la bohemia y la vida literaria del Madrid de entreguerras (El otro 27) se dirige a lectores adultos interesados en la sátira literaria y la representación del Madrid de entreguerras. Joaquín Belda sitúa el foco anunciado en la bohemia y la vida de los escritores. La obra tiene 64 páginas.",
+      "texto": "Joaquín Belda cede la voz a un somier que pasa por escaparates, pensiones bohemias, colegios religiosos y alcobas clandestinas del Madrid de entreguerras. Son 64 páginas de sátira sobre la bohemia y la vida literaria, con técnica próxima al esperpento.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Biblioteca Nueva publica Memorias de un somier: Novela satírica sobre la bohemia y la vida literaria del Madrid de entreguerras (El otro 27) en tapa blanda. La edición de Joaquín Belda contiene 64 páginas en castellano y lleva fecha del 2027-01-20. Es el formato recogido para este volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Memorias de un somier: Novela satírica sobre la bohemia y la vida literaria del Madrid de entreguerras (El otro 27) se lee como novela breve narrada por un objeto inanimado. Ese punto de vista recorre la sociedad madrileña y expone la moral burguesa de la España moderna.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Biblioteca Nueva lo publica dentro de El otro 27 como edición conmemorativa del centenario de la Generación del 27. Recupera así a Joaquín Belda y su sátira madrileña de entreguerras en 64 páginas.",
       "evidencias": [
         "editorial",
         "titulo",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Coquito, Novela comparte con Memorias de un somier: Novela satírica sobre la bohemia y la vida literaria del Madrid de entreguerras (El otro 27) la autoría de Joaquín Belda y su vinculación con la narrativa. La diferencia está en el enfoque explícito de Memorias de un somier, que anuncia una sátira sobre la bohemia y el ambiente literario madrileño de entreguerras, mientras que La Coquito, Novela presenta su carácter narrativo desde el título.",
+      "texto": "Domar a la divina garza, de Sergio Pitol, se presenta como cruce de comedia del arte, esperpento y tragedia. Memorias de un somier: Novela satírica sobre la bohemia y la vida literaria del Madrid de entreguerras (El otro 27) comparte el esperpento, pero lo aplica a un somier que observa pensiones y alcobas madrileñas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781021290762"
+        "isbn-9788433950987"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "461be421cbefa553",
-  "origen": "copilot-web"
+  "fuente_hash": "c934692dd2348ebd",
+  "origen": "meta-web"
 }

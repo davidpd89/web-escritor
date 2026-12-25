@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 12 años, Ophelia entra becada en la Universidad Sorrowsong, en Escocia, para investigar la muerte de sus padres. Autumn Woods abre Universidad Sorrowsong con venganza, un acosador y Alex Corbeau-Green.",
+      "texto": "Universidad Sorrowsong es el número 1 de 2 en la saga Universidad Sorrowsong, según saga_amazon. Ophelia llega con una beca a Escocia para investigar la muerte de sus padres y conoce a Alex Corbeau-Green.",
       "evidencias": [
-        "genero_amazon",
+        "saga_amazon",
         "sinopsis_editorial",
-        "autores",
-        "saga_amazon"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Dark academia con misterio y romance sitúa a Ophelia en Escocia, becada en un centro reservado a familias poderosas. Su investigación sobre sus padres choca con Alex Corbeau-Green, hijo del hombre al que sospecha.",
+      "texto": "Dark academia, venganza y un acosador se cruzan en la Universidad Sorrowsong, reservada a familias poderosas. Ophelia duda entre hacer justicia por sus padres y su unión creciente con Alex.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
@@ -22,32 +21,33 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica Nightshade (Universidad Sorrowsong, 1): Edición limitada a precio especial (Colección Especial) en libro de bolsillo, con 432 páginas y fecha 2027-01-08. Esa Colección Especial separa esta ficha de la edición con cantos tintados.",
+      "texto": "Booket data Nightshade (Universidad Sorrowsong, 1): Edición limitada (Colección Especial) el 2027-01-08, en libro de bolsillo de 432 páginas. Constan tapa blanda y Kindle.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
         "fecha_publicacion",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Daybreak (Universidad Sorrowsong 2) / Daybreak (Sorrowsong University Book 2) es el desenlace de Nightshade dentro de la bilogía Universidad Sorrowsong. Universidad Sorrowsong 1. Nightshade: Edición con cantos tintados (Ficción) ofrece el mismo arranque de Ophelia en otra edición, no una historia distinta.",
+      "texto": "Daybreak (Universidad Sorrowsong 2) / Daybreak (Sorrowsong University Book 2) se anuncia como desenlace de Nightshade. Estuche Universidad Sorrowsong: Nightshade + Daybreak (Ficción) reúne la bilogía; este volumen abre la historia de Ophelia.",
       "evidencias": [
         "afines_catalogo",
-        "saga_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9786073947299",
-        "isbn-9788408313052"
+        "isbn-9788408328018",
+        "isbn-9786073947299"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4428c52b53eadd98",
+  "fuente_hash": "723bf8d3f8eaa9c8",
   "origen": "meta-web"
 }

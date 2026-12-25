@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Jesús Payán Martín firma Carena: 27 (Letras doradas), un volumen breve de poesía que encaja con lectores atraídos por composiciones líricas concentradas. Sus 130 páginas ofrecen un recorrido recogido dentro de la colección Letras doradas. El título sugiere una entrega numerada dentro de su trayectoria.",
+      "texto": "Cuatro partes reconstruyen en Carena la muerte de la madre de Juan Jesús Payán Martín, con el duelo como ahogo y sequía. Quien lee poesía sobre pérdida encontrará sonetos junto a verso libre y escenas domésticas en 130 páginas, dentro de Letras doradas como número 27.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato registrado para Carena: 27 (Letras doradas) en esta ficha. Editorial Dalya publica esta edición en castellano con 130 páginas y fecha del 27 de noviembre de 2026. No se ofrece alternativa en Kindle ni en audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Muerte, tristeza y pérdida es la clasificación de un poemario donde las rutinas familiares cambian tras morir la madre. El vínculo con la ausente se sostiene sin negar lo irreparable, y la dificultad central es hablar de ella en presente.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mudez de los lagartos, de Rika Ponce Arcas, busca identidad mediante cuerpo, deseo y herida. Carena: 27 (Letras doradas) concentra la herida en una madre muerta, en cuatro partes con sonetos, verso libre y escenas de casa.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399261721"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b67e7c3bd4dd7edb",
-  "origen": "gemini-web"
+  "fuente_hash": "4c1743ffc654724d",
+  "origen": "meta-web"
 }

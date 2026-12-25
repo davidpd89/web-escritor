@@ -1,34 +1,37 @@
 {
   "id": "isbn-9783995160669",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "5.º de Primaria es el curso de Misiones, un cuaderno de repaso y refuerzo multiasignatura de 112 páginas de EduMaterial EduMaterial. Matemáticas, Lengua, Inglés y Conocimiento del Medio son sus materias, repartidas en 12 misiones. Incluye retos, juegos y solucionario para comprobar el trabajo.",
+      "texto": "Quinto de Primaria se repasa siguiendo a Lía, Omar y Radar, que trabajan para la Agencia, en Matemáticas, Lengua, Inglés y Conocimiento del Medio. El cuaderno de 112 páginas sirve para todo el curso, prepara el paso a sexto y sigue el currículo LOMLOE de 5.º. Los ejercicios piden elegir datos, ordenar pasos, localizar errores y justificar respuestas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Bosque, río y castillo reparten doce misiones a razón de una zona por trimestre. Cada misión combina expediente, pista por materia, retos con cifras, logros y chuleta final.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Refuerzo 2.º de Primaria. Multiasignatura: Matemáticas, Lengua, Inglés y Conocimiento del Medio en un cuaderno: ejercicios que hacen pensar, juegos y todas las soluciones explicadas cubre las mismas materias en 2.º de Primaria. Misiones corresponde a 5.º de Primaria y se ordena en 12 misiones.",
+      "texto": "Refuerzo 2.º de Primaria. Multiasignatura: Matemáticas, Lengua, Inglés y Conocimiento del Medio en un cuaderno: ejercicios que hacen pensar, juegos y todas las soluciones explicadas usa sesiones diarias para un curso menor. Chuleta de física y química ESO: Fórmulas, unidades y formulación de 2.º a 4.º de ESO, con ejemplos resueltos paso a paso y los errores que más se repiten se limita a fórmulas de ESO, sin misiones ni las cuatro materias de Primaria.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9783995165428",
         "isbn-9783995165107"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: repite otro bloque",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "9be698276e464d07",
+  "fuente_hash": "3c608f4ae9822de5",
   "origen": "meta-web"
 }

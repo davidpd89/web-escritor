@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el relato breve y en la literatura hispanoamericana. Quien busque una novela lineal puede preferir otra obra de Elena Garro, porque aquí se reúnen dos libros de relatos.",
+      "texto": "Elena Garro, dramaturga y novelista hispanoamericana, reúne aquí dos obras en 480 páginas. Quien busque su relato breve tiene La semana de colores y Andamos huyendo Lola en un solo volumen de Editorial Espasa.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial",
-        "titulo"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de relatos en dos obras de Elena Garro: La semana de colores y Andamos huyendo Lola. La autora, dramaturga y novelista, es presentada como maestra del relato breve dentro de la literatura hispanoamericana.",
+      "texto": "La semana de colores y Andamos huyendo Lola junta dos títulos de Elena Garro, maestra del relato breve según su presentación. La imaginación marca ambas piezas dentro de la literatura hispanoamericana.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
         "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 480 páginas aguantan mejor la relectura y el regalo; la edición es en cartoné sin sobrecubierta. El formato permite leer un relato cada vez y volver a los textos sin forzar el lomo.",
+      "modulo": "lecturas_afines",
+      "texto": "Los recuerdos del porvenir (Edición ilustrada) es otra obra de Elena Garro, en edición ilustrada. Este volumen se diferencia por agrupar La semana de colores y Andamos huyendo Lola, dos obras de relato breve en 480 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9786073875165"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6bfffeaca90728ce",
+  "fuente_hash": "10d3112ac40b79bd",
   "origen": "meta-web"
 }

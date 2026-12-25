@@ -4,30 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en historias sentimentales que incorporan cuestiones de salud mental. Su planteamiento narrativo responde menos a las necesidades de quienes buscan un manual psicológico de carácter práctico.",
+      "texto": "Bosco de la Cierva y Lucía quedan encerrados en un búnker de lujo tras limpiar una fiesta. Desde 12 años, la lectura combina proximidad forzada, acoso escolar, depresión y baja autoestima con romance limpio.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 242 páginas en papel y conservar el ejemplar en una biblioteca personal. La edición Kindle facilita la lectura desde dispositivos compatibles y permite ajustar el tamaño de la letra.",
+      "modulo": "encaje_documentado",
+      "texto": "Misterio y un punto apocalíptico sostienen la duda de si fuera ha ocurrido un fallo del sistema o algo mayor. Mia Faraday plantea polos opuestos con una cuenta pendiente de siete años y un perrito dentro del encierro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Las Pruebas de Unter: Exodus (Trilogía de Unter 3) (Ficción) y Las Pruebas de Unter: Inferno (Trilogía de Unter 2) (Ficción). Estos títulos de Mia Faraday se presentan como entregas de una trilogía, mientras que Contigo ni al fin del mundo: [Salud mental & Romance] identifica la salud mental y las relaciones sentimentales como sus ejes temáticos.",
+      "texto": "Las Pruebas de Unter (Trilogía de Unter 1) (Ficción), de Mia Faraday, abre una trilogía, frente a este búnker con Bosco y Lucía. Las Pruebas de Unter: Inferno (Trilogía de Unter 2) (Ficción) continúa esa serie, mientras aquí el conflicto nace de una fiesta y un encierro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788425373749",
         "isbn-9788425374685",
         "isbn-9788425373220"
       ]
@@ -35,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16dafc0a8d8f904d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dc097be2389c8804",
+  "origen": "meta-web"
 }

@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Martín protagoniza Martín y la gota mágica (OCHO SURICATOS), de Ariadna Rodríguez Collmalivern, para público infantil. La colección OCHO SURICATOS y sus 100 páginas marcan una historia más extensa que un álbum breve.",
+      "texto": "De 12 a 16 años, Martín, agricultor testarudo enfadado con la lluvia, sigue a una gota mágica. Ariadna Rodríguez Collmalivern lo lleva por arroyos, ríos, humedales, océanos y nubes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Martín y la gota mágica (OCHO SURICATOS), de Ariadna Rodríguez Collmalivern, sale en Babidi-bu Libros en tapa blanda y en castellano. Sus 100 páginas lo sitúan como lectura infantil y juvenil de capítulo largo dentro de OCHO SURICATOS, no como álbum breve. Entre los formatos disponibles solo figura esa tapa blanda, sin Kindle ni tapa dura para elegir.",
+      "modulo": "edad_y_formato",
+      "texto": "100 páginas en tapa blanda para De 12 a 16 años, con ilustraciones de Laura Camila Vargas Laiton. Mide 14 × 0.5 × 20 cm y pesa 250 g en la edición de Babidi-bú. La clasificación Juvenil (desde 12 años) lo sitúa en Ciencia y tecnología y en Educación y consulta, en línea con el recorrido por el ciclo del agua.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "formatos_disponibles",
-        "idioma",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "edad_recomendada",
+        "otros_papeles",
+        "medidas_y_peso",
+        "editorial",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lúa, la oruga viajera: 0 (La casita esdrújula) sigue a Lúa en su sueño de viajar por el mundo, mientras Martín recorre el ciclo del agua. Alfonso Balones y la amenaza de Némesis Incógnito (Suricatos 12.0) presenta a un niño de diez años que sueña con ser agente secreto, frente al agricultor y su invernadero.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388436574",
+        "isbn-9791388537639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "167145184d452ae8",
+  "fuente_hash": "b7f466cde756aeeb",
   "origen": "meta-web"
 }

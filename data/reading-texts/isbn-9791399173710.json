@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Como si hubiera ocurrido, obra de Lorenzo Coltellacci y Tamara Tantalo, se dirige a lectores atraídos por el romance resuelto en viñetas breves. Su extensión de 128 páginas favorece una lectura seguida centrada en el vínculo sentimental más que en tramas corales.",
+      "texto": "Francesco, ya mayor, viaja al funeral de Sophie cargando el amor juvenil que nunca pudo ser. Quien busca novela gráfica sobre remordimiento y decisiones no tomadas encontrará ese trayecto como centro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Trenti Ediciones publica Como si hubiera ocurrido en formato bunko de tapa blanda con 128 páginas en castellano. No figura alternativa en ebook ni audio, de modo que el ejemplar físico en rústica es la única vía registrada.",
+      "modulo": "encaje_documentado",
+      "texto": "Tamara Tantalo convierte el color en narrador mientras Francesco revive un fin de semana junto al mar. Lorenzo Coltellacci y Tamara Tantalo firman 128 páginas sobre lo que quedó sin decir.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Quiero comerme tu pancreas parte de un diario encontrado en un hospital, titulado Conviviendo con la enfermedad. Como si hubiera ocurrido mira hacia atrás desde la vejez de Francesco y el funeral de Sophie.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370581602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "569d3fe2bd4780aa",
-  "origen": "gemini-web"
+  "fuente_hash": "0ecc639484ad1f87",
+  "origen": "meta-web"
 }

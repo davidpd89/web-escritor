@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Al irse la luz (POESIA) reúne 104 páginas de poemas firmados por José Manuel García Gil. Resulta adecuado para lectores de poesía contemporánea en castellano que prefieren volúmenes contenidos.",
+      "texto": "José Manuel García Gil, poeta gaditano, publica en Bartleby Poesía un libro de 104 páginas. El hombre con sus penas y alegrías busca una grieta en este mundo para evaluar lo vivido.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bartleby Editores,s.l edita este poemario de 104 páginas en castellano, fechado el 2026-11-30. Solo aparece Tapa blanda en los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Verso como sustancia primigenia y protagonismo del autor en su contexto definen el planteamiento. Los golpes del olvido y la perecedera eternidad de cada día aparecen como claves que José pérez olivares señala.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El día en que Pippi Längstrump dejó de quererte: XXV PREMIO INTERNACIONAL DE POESÍA VICENTE NÚÑEZ (Lorca) recorre la identidad humana según su jurado, frente a penas y alegrías de un hombre concreto. Paseo de los tristes seguido de Sonetos del diente de oro: 900, de Javier Egea, une intimidad y aspiraciones colectivas en Cabo de Gata.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387811686",
+        "isbn-9788490023020"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "993419005b28e0a1",
-  "origen": "gemini-web"
+  "fuente_hash": "4d200dc00214d3ce",
+  "origen": "meta-web"
 }
