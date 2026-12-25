@@ -161,7 +161,12 @@ def _fold(word: str) -> str:
 
 _COLLECTIVE = {"aavv": "Varios autores", "vvaa": "Varios autores", "varios": "Varios autores",
                "variosautores": "Varios autores", "vautores": "Varios autores", "vvautores": "Varios autores",
-               "autoresvarios": "Varios autores", "anonimo": "Anónimo", "anonima": "Anónimo", "anonymous": "Anónimo"}
+               "autoresvarios": "Varios autores",
+               # Erratas y firmas dobles vistas en el catálogo (25/12/2026).
+               "vvaavariosautores": "Varios autores", "variosautoresvvaa": "Varios autores",
+               "variosautoresaavv": "Varios autores", "varioesautores": "Varios autores",
+               "variosaurores": "Varios autores", "autoresantiguosvarios": "Varios autores",
+               "anonimo": "Anónimo", "anonima": "Anónimo", "anonymous": "Anónimo"}
 
 
 def _collective(name: str) -> str:

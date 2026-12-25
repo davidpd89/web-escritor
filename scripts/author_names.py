@@ -20,6 +20,9 @@ import unicodedata
 COLLECTIVE_FOLDS = frozenset({
     'aavv', 'vvaa', 'varios', 'variosautores', 'vautores', 'vvautores', 'autoresvarios', 'anonimo', 'anonima',
     'anonymous', 'variosautoresas', 'variosautoras', 'autoresvariosas',
+    # Erratas y firmas dobles (25/12/2026): su nombre común está en reading_intake_core._COLLECTIVE.
+    'vvaavariosautores', 'variosautoresvvaa', 'variosautoresaavv', 'varioesautores', 'variosaurores',
+    'autoresantiguosvarios',
 })
 
 def _plain(text: str) -> str:

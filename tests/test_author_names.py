@@ -45,7 +45,7 @@ class ClaveDeAutor(unittest.TestCase):
             self.assertEqual(names.author_key(n), names.author_key(names.author_key(n)))
 
     def test_colectivos_y_entidades_sin_ficha(self):
-        for n in ('Varios autores', 'AA.VV.', 'Anónimo', '', 'Departamento de Documentación Iberley', 'Lefebvre',
+        for n in ('Varios autores', 'AA.VV.', 'VVAA Varios Autores', 'Varioes autores', 'Anónimo', '', 'Departamento de Documentación Iberley', 'Lefebvre',
                   'Euroinnova Editorial S.L.', 'Playformación SL', 'Enrique Rubio Polo Sl', 'Fleurus Éditions',
                   'Éditions Larousse', 'Edizioni EL'):
             self.assertFalse(names.may_have_card(n), n)
