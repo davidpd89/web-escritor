@@ -249,7 +249,9 @@ JS_REF_RE = re.compile(r'(?:href\s*=\s*|import\(|from\s+)["\']' + _PREFIJO + '('
 # --solo-versionado: puerta previa local. En un worktree nuevo `arbol_publicado.listar` materializa unas 6800
 # páginas generadas (minutos) solo para listarlas; aquí se comprueba el código fuente versionado y el candado de
 # hashes. La CI sigue comprobando el árbol publicado completo (sin esta opción).
-SOLO_VERSIONADO = "--solo-versionado" in sys.argv
+# --sync-refs igual: solo reescribe lo escrito a mano y los builders, y lo generado sale después ya con la versión buena.
+# Listarlo materializaba el sitio entero para tirarlo: cada PR de datos lo construía dos veces (25/12: de 5 a 9 min).
+SOLO_VERSIONADO = bool({"--solo-versionado", "--sync-refs"} & set(sys.argv))
 
 
 def _listar(*patrones):
