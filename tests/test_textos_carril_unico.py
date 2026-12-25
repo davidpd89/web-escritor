@@ -231,6 +231,15 @@ def test_publica_a_su_hora_una_vez_y_reintenta_la_fallida(tmp_path):
     assert p.paso() == ''  # ya salió la de las 21 h
 
 
+def test_un_reinicio_no_olvida_la_publicacion_a_medias(tmp_path):
+    ahora = [datetime(2030, 1, 10, 21, 5, tzinfo=ZoneInfo('Europe/Madrid')).timestamp()]
+    p, out = publicador(tmp_path, [75, 0], ahora)
+    assert p.paso() == 'lanzada' and p.paso() == 'aplazada'
+    otro = cu.Publicador(p.rt, out, p.ruta, reloj=lambda: ahora[0])  # el supervisor se reinicia antes del reintento
+    assert otro.paso() == 'lanzada' and otro.paso() == 'publicada'
+    assert cu.Publicador(p.rt, out, p.ruta, reloj=lambda: ahora[0]).paso() == ''
+
+
 def test_sin_fichas_nuevas_no_publica(tmp_path):
     ahora = [datetime(2030, 1, 10, 21, 5, tzinfo=ZoneInfo('Europe/Madrid')).timestamp()]
     p, out = publicador(tmp_path, [], ahora)
