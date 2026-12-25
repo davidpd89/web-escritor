@@ -25,8 +25,9 @@ HOY = '2026-12-25'
 
 
 def documento(isbn='9788491296027', **cambios):
-    bloque = {'titulo': 'Libro de prueba', 'portada': '71abc', 'firma': [{'nombre': 'Ana Ruiz', 'rol': 'Autor', 'id': None}],
-              'detalles': {'Idioma': 'Español', 'ISBN-13': f'{isbn[:3]}-{isbn[3:]}', 'Fecha de publicación': '8 enero 2027'},
+    bloque = {'titulo': 'Libro de prueba', 'portada': '71abc', 'migas': ['Libros', 'Literatura y ficción'],
+              'firma': [{'nombre': 'Ana Ruiz', 'rol': 'Autor', 'id': None}],
+              'detalles': {'Editorial': 'Suma', 'Idioma': 'Español', 'ISBN-13': f'{isbn[:3]}-{isbn[3:]}', 'Fecha de publicación': '8 enero 2027'},
               **cambios}
     return f'<script type="application/json" id="edge-extract">{json.dumps(bloque, ensure_ascii=False)}</script>'
 
@@ -42,13 +43,14 @@ class Cola(unittest.TestCase):
     def test_cuando_se_relee(self):
         with tempfile.TemporaryDirectory() as tmp:
             n = fc.Nuevos(None, tmp, dict)
-            n.registro = {'ok': {'estado': 'leido', 'fecha': '2026-12-01', 'portada': True},
-                          'sin': {'estado': 'leido', 'fecha': '2026-12-22', 'portada': False},
+            n.registro = {'ok': {'estado': 'leido', 'fecha': '2026-12-01'},
+                          'sin': {'estado': 'espera', 'motivo': 'sin portada', 'fecha': '2026-12-22'},
+                          'pronto': {'estado': 'espera', 'motivo': 'sin portada', 'fecha': '2026-12-24'},
                           'hoy': {'estado': 'espera', 'fecha': HOY}, 'ayer': {'estado': 'error', 'fecha': '2026-12-24'},
                           'no': {'estado': 'descartado', 'fecha': '2026-01-01'}}
             hoy = date(2026, 12, 25)
-            self.assertEqual({k: n.toca(k, hoy) for k in ('ok', 'sin', 'hoy', 'ayer', 'no', 'otro')},
-                             {'ok': False, 'sin': True, 'hoy': False, 'ayer': True, 'no': False, 'otro': True})
+            self.assertEqual({k: n.toca(k, hoy) for k in ('ok', 'sin', 'pronto', 'hoy', 'ayer', 'no', 'otro')},
+                             {'ok': False, 'sin': True, 'pronto': False, 'hoy': False, 'ayer': True, 'no': False, 'otro': True})
 
 
 class Turno(unittest.TestCase):
@@ -72,11 +74,31 @@ class Turno(unittest.TestCase):
         for doc, estado, motivo in ((documento('9788400000000'), 'descartado', 'ISBN'),
                                     (documento(detalles={'Idioma': 'Inglés'}), 'descartado', 'idioma'),
                                     (documento(firma=[]), 'espera', 'autor'),
+                                    (documento(portada=None), 'espera', 'portada'),
+                                    (documento(detalles={'Editorial': 'Independently published'}), 'descartado', 'autopublicado'),
+                                    (documento(titulo='Agenda 2027'), 'descartado', 'no es un libro de lectura'),
                                     (documento(titulo=''), 'error', 'sin ficha')):
             with self.subTest(motivo=motivo), tempfile.TemporaryDirectory() as tmp:
                 n, _ = self.nuevos(tmp, doc)
                 self.assertEqual(n.turno(HOY), estado)
                 self.assertIn(motivo, n.registro['9788491296027']['motivo'])
+
+    def test_lo_que_no_entra_no_se_abre(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            n = fc.Nuevos(None, tmp, lambda: {'9788409000001': {'fecha': HOY, 'titulo': 'Mis versos'},
+                                              '9788491296027': {'fecha': HOY, 'titulo': 'Agenda 2027'},
+                                              '9788491296028': {'fecha': HOY, 'titulo': 'Una novela'}})
+            self.assertEqual((n.poner_cola(set(), HOY), n.cola[0][0]), (1, '9788491296028'))
+
+    def test_un_cambio_de_reglas_vuelve_a_juzgar_sin_abrir_la_pagina(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            n, _ = self.nuevos(tmp, documento(detalles={'Editorial': 'Lulu.com'}))
+            n.turno(HOY)
+            for r in n.registro.values():
+                r.update(estado='leido', v=0)
+            n.registro_ruta.write_text(json.dumps(n.registro), encoding='utf-8')
+            otra = fc.Nuevos(None, tmp, n.fondo).registro['9788491296027']
+            self.assertEqual((otra['estado'], otra['v']), ('descartado', fc.REGLAS_V))
 
     def test_captcha_deja_el_libro_el_primero_y_un_fallo_no_para_la_cola(self):
         with tempfile.TemporaryDirectory() as tmp:

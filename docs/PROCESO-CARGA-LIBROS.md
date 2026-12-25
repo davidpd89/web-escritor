@@ -52,8 +52,8 @@ Cada libro del maestro tiene un estado:
 |---|---|---|
 | nuevo | Está en el maestro, no en la web, y su ficha no se ha leído | No está en `nuevos.json` |
 | leído | Ficha completa guardada; listo para publicar | `nuevos.json` |
-| espera | A la ficha le falta el título, el autor, la fecha o el ISBN; se relee cada día | `nuevos.json`, con el motivo |
-| descartado | La ficha es de otro ISBN o está en otro idioma | `nuevos.json`, con el motivo |
+| espera | A la ficha le falta título, autor, editorial, fecha, ISBN o portada; se relee cada día (sin portada, cada 3) | `nuevos.json`, con el motivo |
+| descartado | Otro idioma, autopublicado, no es de lectura (agendas, colorear) o la ficha es de otro ISBN | `nuevos.json`, con el motivo |
 | error | Amazon no la mostró; se reintenta al día siguiente | `nuevos.json`, con el motivo |
 | publicado | Está en la web | Catálogo de la web |
 
@@ -63,6 +63,7 @@ Entran los libros del maestro que salen de hoy en adelante, o salieron en los 7 
 
 - Código: `scripts/amazon_fichas_completas.py` (cola, estados y almacén), `scripts/amazon_edge.py` (navegador) y `scripts/amazon_edge_extraer.js` (qué se copia de la página).
 - Datos: un fichero por libro en `completas/` y el estado en `nuevos.json`, dentro de `%LOCALAPPDATA%\amazon-fichas-estado\reading-amazon-audit` en el PC de David. No se suben a git: llevan opiniones y textos ajenos.
+- No se abren los que ya se sabe que no entran: autopublicados (David, 23/12), agendas y libros de actividades.
 - Orden: primero las editoriales de España (ISBN 978-84 y 979-13), por cercanía de la fecha; después las ediciones extranjeras y los autopublicados.
 - Turnos: uno de cada dos es para un libro que falta; el resto, listados y autores.
 - Los libros ya publicados se releen sin navegador. Esa lectura trae todo menos «también compraron», el precio de cada formato y los vídeos, y no borra los que ya se tenían.
@@ -97,8 +98,8 @@ Si falta un dato en Amazon:
 
 | Falta | Qué se hace |
 |---|---|
-| Título, autor, fecha o ISBN | Queda en `espera` con su motivo y se relee al día siguiente |
-| Portada | Entra con la provisional y se relee cada 3 días |
+| Título, autor, editorial, fecha o ISBN | Queda en `espera` con su motivo y se relee al día siguiente |
+| Portada | Queda en `espera` y se relee cada 3 días: sin cubierta no se publica (David, 20/12) |
 | Sinopsis | Se busca en todostuslibros por ISBN; si tampoco está, entra sin ella |
 
 ## Fase 3. Publicar
@@ -117,4 +118,5 @@ La IA recibe la ficha ya guardada y escribe el texto propio. Las reseñas y opin
 
 Cada fase se da por cerrada cuando una muestra real demuestra que recoge todo lo de su tabla. El resultado se apunta aquí con su fecha.
 
+- 25/12/2026, fase 2: 30 libros reales que faltaban, abiertos uno a uno. Los 30 traen título, editorial, fecha, páginas, portada y categorías; 29, autor; 28, sinopsis; 28, precio. Faltan 661 de editoriales de España con fecha desde el 18/12.
 - 25/12/2026, fase 1: 64 tarjetas de 4 listados. Con autor, de 49 a 64. Con edad, de 0 a 15. Con segunda mano, 23. Los formatos en suscripción ya traen su precio de compra.
