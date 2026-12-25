@@ -6211,15 +6211,16 @@ def render_parecidos(b, picks, data, template):
     heading = 'Si te gustó «' + shown + '»: libros parecidos'
     title = 'Libros parecidos a ' + shown
     otros = sum(kind == 'franja' for _, kind, _ in picks)
-    band_names = sorted(n for x in parecidos_rutas(data)[0].get(b['id'], ((), ()))[1] if (n := nombres.get('tipo', {}).get(x)))
-    franja = (' y su franja de edad (' + _spanish_list(band_names) + ')') if band_names else ' y el público adulto'
+    bands = parecidos_rutas(data)[0].get(b['id'], ((), ()))[1]
+    band_names = sorted(n for x in bands if x not in VAGUE_GENRES and (n := nombres.get('tipo', {}).get(x)))
+    franja = (' y su franja de edad (' + _spanish_list(band_names) + ')') if band_names else ' y el público adulto' if 'adultos' in bands else ' y que son para niños o jóvenes'
     summary = (str(len(picks)) + ' libros del catálogo parecidos a «' + shown + '»' + by + ': comparten con él su género en Amazon ('
                + _spanish_list(genres[:3]) + ')' + (franja if otros else '') + '.')
     notes = {}
     for x, kind, shared in picks:
         lead = {'saga': 'De la misma saga', 'autor': 'Del mismo autor', 'franja': 'Mismo género'}[kind]
         notes[x['id']] = lead + ': ' + _spanish_list(_genre_names(shared, nombres)[:2])
-    facts = ('<p>Cada libro comparte con «' + esc(shown) + '» al menos un género de Amazon y, además, la franja de edad, el autor o la saga. '
+    facts = ('<p>Cada libro comparte con «' + esc(shown) + '» al menos un género de Amazon y, además, el público, el autor o la saga. '
              'No se cuentan otras ediciones del mismo libro.</p>'
              '<p><a href="' + url(b) + '">Ver la ficha de «' + esc(shown) + '»</a></p>')
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="' + url(b) + '">' + esc(shown) + '</a></li><li aria-current="page">Libros parecidos</li></ol></nav>'
@@ -6527,6 +6528,23 @@ def catalogue_range_url(first, last):
     return '/recomendaciones/#estado=todos&desde=' + first.isoformat() + '&hasta=' + last.isoformat()
 
 
+WEEK_POR_FIRMA = 2  # libros seguidos del mismo autor o sello antes de dar paso a los demás
+
+
+def con_variedad(books, limite=WEEK_POR_FIRMA):
+    """El mismo orden, con los que pasan de `limite` por autor o por editorial detrás de todos los demás. El 25/12/2026
+    una serie de autoedición de título casi igual («Curso Completo de Maestría…») llenaba las 12 portadas del lunes."""
+    cuenta, delante, detras = Counter(), [], []
+    for b in books:
+        firmas = {('autor', n) for n in b['autores'] if n not in COLLECTIVE_AUTHORS} | {('sello', b.get('editorial') or b['id'])}
+        if any(cuenta[f] >= limite for f in firmas):
+            detras.append(b)
+        else:
+            delante.append(b)
+            cuenta.update(firmas)
+    return delante + detras
+
+
 def render_week_page(books, data, template):
     """Libros que salen esta semana (lunes a domingo del día de referencia), por día, y lo que viene las siguientes.
     Solo cuenta el día exacto de salida: un libro con solo mes o año no se coloca en ningún día."""
@@ -6559,7 +6577,7 @@ def render_week_page(books, data, template):
 
     def weight(b):
         known = max((per_author.get(n, 0) for n in b['autores']), default=0)
-        return -(min(known, 20) + (5 if synopsis(b) else 0) + (3 if amazon_prices(b) else 0))
+        return -(min(known, 20) + (5 if has_real_synopsis(b) else 0) + (3 if amazon_prices(b) else 0))
 
     week = between(monday, sunday)
     publishers = {b['editorial'] for b in week if b.get('editorial')}
@@ -6577,7 +6595,7 @@ def render_week_page(books, data, template):
         selected = between(day, day)
         if not selected:
             continue
-        visible = sorted(selected, key=lambda b: (weight(b), b['titulo'].casefold(), b['id']))[:WEEK_DAY_LIMIT]
+        visible = con_variedad(sorted(selected, key=lambda b: (weight(b), b['titulo'].casefold(), b['id'])))[:WEEK_DAY_LIMIT]
         shown += visible
         name = DAYS_ES[offset].capitalize() + ' ' + str(day.day) + ' de ' + MONTHS_ES[day.month]
         state = 'hoy' if day == today else ('ya a la venta' if day < today else 'próximamente')
