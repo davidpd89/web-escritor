@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ETA: La memoria de los detalles, de Joseba Eceolaza, y se interesa por poder y política e historia en formato breve. No encaja con quien evita los ensayos de 116 páginas sobre conflicto político reciente.",
+      "texto": "Quienes revisan la historia reciente de ETA y el impacto de la violencia política hallan en estas 116 páginas un ensayo breve de Joseba Eceolaza. Prioriza el testimonio y la memoria de las víctimas frente a un tratado jurídico extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "ETA: La memoria de los detalles, de Joseba Eceolaza, está en Tapa blanda y en Kindle, con 116 páginas. En tapa blanda se lee de una sentada y se guarda fácil; en Kindle se lleva entero en el móvil y permite buscar nombres y fechas sin pasar páginas.",
+      "modulo": "esta_edicion",
+      "texto": "Ediciones Eunate lanza en noviembre de 2026 este volumen en tapa blanda, con medidas de 15 × 0.9 × 22 cm y 200 g, prologado por Marta Buesa. Incorpora las remembranzas iniciales de la prologuista como marco de lectura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "medidas_y_peso",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El desmontaje de los argumentos que justificaron la violencia y la atención a las secuelas cotidianas guían el texto. Su enfoque parte de los pormenores humanos para situar la responsabilidad cívica y la convivencia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Las voces de la República, de Joseba Eceolaza, comparte autor y enfoque de memoria histórica, pero este trata ETA: La memoria de los detalles. Respecto a Estado de golpe. Una historia de guerra sucia: 210 (Investigación), de Ernesto Ekaizer, ambos abordan poder y política desde la investigación, con distinto objeto de estudio.",
+      "texto": "Junto a Estado de golpe comparte el examen de episodios conflictivos de la historia contemporánea española, pero centra el foco en el impacto de ETA y el relato de sus víctimas. Con Las voces de la República mantiene la firma de Joseba Eceolaza, aunque cambia el periodo y el archivo tratado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788477685210",
-        "isbn-9791399081862"
+        "isbn-9788477685210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab12f19f1190179b",
-  "origen": "meta-web"
+  "fuente_hash": "169345aed9a89f4f",
+  "origen": "gemini-web"
 }

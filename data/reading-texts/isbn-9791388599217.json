@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jacinto Adamos y Marcelo Roth se enfrentan por editar una obra maestra en Una mesa italiana. Tomás García Barea plantea creación literaria contra negocio, con humor en las relaciones entre ambos.",
+      "texto": "Jacinto Adamos ha escrito su obra maestra y Marcelo Roth debe editarla, cada uno convencido de su aportación. Autor y hombre de negocios se enfrentan un viernes por la tarde en una mesa italiana.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un artista con imaginación y un hombre de negocios defienden intereses, logros y beneficios en una lucha dialéctica y dogmática. La cita de un viernes por la tarde convierte una mesa italiana en campo de batalla.",
+      "texto": "256 páginas enfrentan a Jacinto Adamos con Marcelo Roth por dinero, prestigio y control de una obra. El humor acompaña una disputa sobre quién crea, quién edita y quién se beneficia en las artes escénicas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tomás García Barea publica Una mesa italiana con Aliar 2015 Ediciones en tapa blanda. Son 256 páginas en castellano, con Jacinto Adamos y Marcelo Roth como protagonistas del conflicto editorial.",
+      "modulo": "lecturas_afines",
+      "texto": "Dolor de mercado (Hispánica) juega con amistad, amor y precio de contar el dolor propio. Una mesa italiana convierte en duelo cómico la relación entre Jacinto Adamos y su editor Marcelo Roth.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388473074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60967a7be28a44f4",
+  "fuente_hash": "2a44a39c547470e8",
   "origen": "meta-web"
 }

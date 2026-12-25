@@ -3,28 +3,34 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Yoshiki intenta rescatar a la entidad que ocupó el lugar de Hikaru después de que Satô la capture. Es una lectura seinen para quien sigue esta historia de pueblo, impostura y agujeros que hay que cerrar conteniendo a una impureza.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Asako, Kurebayashi y Tanaka colaboran con una impureza para cerrar el tercer agujero abierto en un edificio de apartamentos. Alguien debe quedarse conteniéndolo cuando se resista, y cierra una historia corta sobre el trabajo de Tanaka.",
+      "texto": "Asako acompaña a Yoshiki hasta el encuentro con Kurebayashi y Tanaka mientras una impureza colabora para sellar el tercer agujero del edificio de apartamentos. El volumen añade al final una historia corta sobre el trabajo de Tanaka en la empresa que buscaba al caído.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gideon Falls. Edición integral. Libro 1. La leyenda del granero negro gira en torno a un granero sobrenatural que reaparece sembrando muerte; aquí el peligro se concentra en Hikaru reemplazado y un agujero por cerrar. Ambos usan un lugar o cuerpo ocupado por algo ajeno, en pueblo y edificio distintos.",
+      "texto": "Gideon Falls. Edición integral. Libro 1. La leyenda del granero negro (Sillón Orejero) comparte un elemento sobrenatural ligado a un lugar que siembra muerte y locura. En el manga de MOKUMOKUREN el peligro se concentra en un pueblo, un amigo reemplazado y agujeros abiertos en un edificio.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791387927714"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: título: «El título lo identifica» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "b054c05931445a7d",
   "origen": "meta-web"

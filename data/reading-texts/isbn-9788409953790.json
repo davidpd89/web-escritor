@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un retrato es el objeto del enigma en El enigma del retrato, firmado por Club de Lectura Berta de la Dehesa. Combina novela histórica, misterio y aventuras en una misma propuesta. El interés está en resolver qué oculta ese retrato dentro de un marco histórico.",
+      "texto": "Seguidores de enigmas de época y detectives amateurs tienen en El enigma del retrato una pesquisa que arranca con la desaparición de Blanca Hidalgo de las Heras en 1929. El Club de Lectura Berta de la Dehesa enlaza la campiña onubense con Filipinas en los años treinta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "174 páginas componen la tapa blanda de Sonia Fernández Vázquez para El enigma del retrato. Club de Lectura Berta de la Dehesa lo ofrece en castellano solo en ese impreso breve. No hay Kindle, tapa dura ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Esta intriga histórica cruza restauración patrimonial y misterio familiar tras figurar entre los más vendidos de misterio histórico en Amazon el 24 de diciembre de 2026. El conflicto se activa cuando Selene se obsesiona con un retrato de bodas ligado a un caso sin resolver.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
+        "genero_amazon",
+        "mas_vendidos_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sangre de herejes comparte el cruce de historia y misterio, aunque su título apunta a un conflicto religioso. El enigma del Salón Victoria también parte de un enigma, pero ligado a un salón y no a un retrato.",
+      "texto": "En contraste con el espionaje bélico de El espía de Gibraltar, aquí la investigación gira en torno a un retrato familiar y una hacienda por restaurar. Comparte el gusto por los enigmas con El enigma del Salón Victoria, pero desplaza el foco hacia una desaparición de 1929.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "genero_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409958795",
-        "isbn-9788491890256"
+        "isbn-9788491890256",
+        "isbn-9788425374425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "600fea8c72e49361",
-  "origen": "meta-web"
+  "fuente_hash": "049d763a9c229fae",
+  "origen": "gemini-web"
 }

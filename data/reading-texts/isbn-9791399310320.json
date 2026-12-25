@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paola Herráez Pérez firma La tregua que nunca existió, que Editorial la Rueca incluye en historia y el catálogo vincula también a política y actualidad. Son 162 páginas en castellano, una extensión breve para seguir un asunto histórico planteado ya desde el título como una tregua negada.",
+      "texto": "Las zonas oscuras del postconflicto y la memoria institucional centran la investigación de Paola Herráez Pérez en La tregua que nunca existió. Encaja con lectores de historia del siglo XX y XXI que revisan cesiones políticas y expedientes bloqueados en España.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
+        "autores",
+        "genero_amazon",
         "sinopsis_editorial",
-        "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "162 páginas en tapa blanda componen la edición de Editorial la Rueca. Es el único formato recogido para La tregua que nunca existió.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cuestiona el relato oficial sobre el fin de la violencia y las redes de silencio administrativo en 162 páginas. Su enfoque examina cómo las disputas posteriores al conflicto siguen operando bajo una calma aparente.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conecta con Historia de la transicion por su interés en la construcción democrática española, aunque pone el acento en las omisiones pactadas del postconflicto. Se separa de Operación París: La historia jamás contada de Hipercor, el atentado que conmocionó a España (NO FICCIÓN NARRATIVA) al abordar el entramado de archivos y pactos más que un episodio concreto.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370206765",
+        "isbn-9788411005814"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9421b0dca214bd20",
-  "origen": "meta-web"
+  "fuente_hash": "0779d8c36cb69122",
+  "origen": "gemini-web"
 }

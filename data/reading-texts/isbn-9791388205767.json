@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en comprender el teatro como manifestación artística mediante una lectura de no ficción. Sus 62 páginas ofrecen una extensión ajustada para una primera aproximación al tema, frente a quienes buscan una obra dramática para representar.",
+      "texto": "Qué es el teatro ofrece una introducción al teatro entendido simultáneamente como literatura y representación escénica. José Luis González Subías examina la relación entre el texto dramático y el trabajo corporal, vocal e intelectual de quienes lo interpretan. Sus 62 páginas y su pertenencia a la colección Qué es permiten abordar esta cuestión mediante un ensayo breve.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 62 páginas en castellano. Su extensión permite abordar el tema en pocas sesiones de lectura y consultar el volumen durante actividades relacionadas con las artes escénicas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El ensayo estudia la doble naturaleza del teatro: una creación literaria que también existe como acontecimiento escénico. José Luis González Subías plantea cómo el intérprete aporta cuerpo, voz y emociones a una representación que parte habitualmente de un texto independiente. El enfoque relaciona esta forma artística con los orígenes de la civilización y la cultura.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Qué es el teatro comparte autor y ámbito artístico con Historias de la escena. Mientras el primero plantea una cuestión general sobre la naturaleza del teatro, el segundo orienta su título hacia las historias relacionadas con la escena.",
+      "texto": "Historias de la escena es otra obra de José Luis González Subías relacionada con el ámbito teatral. Qué es el teatro se distingue por plantear una cuestión conceptual: qué constituye el teatro y cómo se relacionan su dimensión literaria y su realización escénica. Además, pertenece a la colección Qué es y desarrolla ese planteamiento en 62 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0d226dc3f3ce63e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "59e6d2d7c5e8fb2a",
+  "origen": "copilot-web"
 }

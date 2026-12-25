@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nacho Pérez Cerón publica Espacios liminales como n.º 48 de Letra Bastarda, la colección de Letraversal. Son 56 páginas de poesía en castellano, un volumen breve para quien sigue esa colección numerada.",
+      "texto": "Lectores de poesía contemporánea con interés social tienen en Espacios liminales: 48 (Letra Bastarda) un poemario de 56 páginas de Nacho Pérez Cerón. El libro reúne versos escritos desde una conciencia lingüística y política sobre la fragilidad del habla cotidiana y los espacios que habitamos.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
+        "autores",
         "numero_paginas",
-        "categorias",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Letraversal reúne 56 páginas en tapa blanda, único formato recogido. Corresponde al n.º 48 de Letra Bastarda.",
+      "modulo": "encaje_documentado",
+      "texto": "Los poemas cruzan corporalidad, familia, crisis de la vivienda y turistificación para mostrar cómo se jerarquizan los lugares comunes. El tránsito, la precariedad y el deseo de hacer casa sostienen la tensión del volumen, que figuró en el puesto 4622 en Poesía el 24 de diciembre de 2026.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Arqueología del territorio, ambos libros vinculan paisaje y experiencia humana, aunque este se centra en la precariedad urbana y la vivienda en lugar de la ecología. Frente a Un bosque de pocas palabras, que recurre al haiku, el tanka y el dibujo, aquí predomina la fricción política del lenguaje.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ],
+      "enlaces": [
+        "isbn-9791388208126",
+        "isbn-9788432175848"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49eb2be5a9b56b41",
-  "origen": "meta-web"
+  "fuente_hash": "690e16bf4e81649e",
+  "origen": "gemini-web"
 }

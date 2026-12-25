@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Montserrat Huguet estudia en América victoriana la invención de la clase Media en estados Unidos. Siglo XXI de España Editores lo incluye en historia y suma 356 páginas en castellano para quien sigue la formación de esa clase social.",
+      "texto": "Lectores de historia social y cultural tienen en América victoriana un estudio de Montserrat Huguet sobre la formación de la clase media en Estados Unidos. El análisis arranca en el Nueva York de 1846, cuando Esther Howland impulsó el primer negocio de tarjetas de San Valentín en serie.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
-        "categorias",
-        "numero_paginas",
+        "autores",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "356 páginas en tapa blanda publica Siglo XXI de España Editores para América victoriana, en castellano. No hay Kindle ni audiolibro entre los formatos recogidos para el estudio de Montserrat Huguet sobre la clase Media.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El ensayo recorre cómo el victorianismo británico se adaptó a un país sin aristocracia para convertir hábitos cotidianos en marcas de estatus. Comida precocinada, restaurantes de autoservicio y casas prefabricadas ilustran ese proceso de mercantilización de los sentimientos y las relaciones sociales.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Cofradías en América durante la Edad Moderna, ambos abordan la historia americana desde lo social, pero aquel se centra en la religiosidad popular y este en el consumo y la vida doméstica. Frente a El antiguo Oriente, que estudia economía y sociedad en una etapa lejana, el marco aquí se concentra en la invención de la clase media estadounidense.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
+      ],
+      "enlaces": [
+        "isbn-9788497445603",
+        "isbn-9788491999362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e50ef10a06f05a5",
-  "origen": "meta-web"
+  "fuente_hash": "d2e324e1dfe846e2",
+  "origen": "gemini-web"
 }

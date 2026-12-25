@@ -1,34 +1,37 @@
 {
   "id": "isbn-9791388056413",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todos pasaban sin miedo: 380, de Jean Rolin, está dirigido a adultos interesados en las huidas clandestinas durante la segunda guerra mundial. El libro reconstruye los recorridos de ciudadanos franceses, judíos, miembros de la Resistencia y aviadores aliados que atravesaron los Pirineos hacia España. La atención se centra tanto en sus experiencias individuales como en las dificultades de las rutas de evasión.",
+      "texto": "Aviadores aliados, insumisos, resistentes y judíos cruzaron los Pirineos desde la Francia ocupada hacia España. Jean Rolin sigue esos hilos de huida en 152 páginas para quien busca historias poco conocidas de la segunda guerra mundial.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Encuentros improbables, rutas precarias y pasadores sin escrúpulos conviven con héroes y canallas. El título viene de Alfred Vigny y evoca a Carlomagno por los puertos pirenaicos, uniendo exilio y memoria vacilante.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libros del Asteroide edita Todos pasaban sin miedo: 380 en tapa blanda, con 152 páginas en castellano. La publicación de Jean Rolin está fechada el 25 de enero de 2027 y lleva el ISBN 9791388056413. El volumen reúne historias de evasión por los Pirineos durante la segunda guerra mundial.",
+      "modulo": "lecturas_afines",
+      "texto": "Al lago: Un viaje balcánico de guerra y paz: 6 (Ensayo) plantea otro viaje de guerra y paz; Todos pasaban sin miedo cruza Pirineos con fugitivos de la Francia ocupada. Naufragios (Historia y Biografías) parte en 1527 hacia Florida con seiscientos hombres.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "autores",
-        "fecha_publicacion",
-        "isbn13",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788432175329",
+        "isbn-9788418994692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44d0959bbd9fe8f9",
-  "origen": "copilot-web"
+  "fuente_hash": "c8eabd1250194d8e",
+  "origen": "meta-web"
 }

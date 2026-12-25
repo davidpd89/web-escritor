@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nara, sirena en un planeta lejano, e Izan, niño de Barcelona, nacieron a la misma hora sin conocerse. Albert Espinosa plantea una fábula ilustrada de 96 páginas sobre enfermedad, pérdida y acompañamiento para leer en familia.",
+      "texto": "Nara, sirena en un planeta a casi seis millones de años luz, e Izan, niño de Barcelona, comparten nacimiento y un vínculo que se activa en los momentos difíciles. Albert Espinosa plantea esa conexión para hablar de enfermedad, diferencia y pérdida en 96 páginas ilustradas.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Lumen publica Escamas doradas: La fuerza más grande del universo el 26 de noviembre de 2026, con ilustraciones de Eva Sánchez Gómez. Fue nº 1 en Historias de sirenas para niños el 23 de diciembre de 2026.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cree en los sueños y ellos te crearán (edición especial firmada por el autor) (Campaña | Libros firmados) comparte autor, pero no la pareja Nara e Izan ni el planeta a casi seis millones de años luz. El universo amarillo (edición limitada): La luz siempre vuelve si esperas lo suficiente (Campaña | Libros firmados) continúa otra línea de Albert Espinosa, sin sirena protagonista.",
+      "texto": "Frente a El universo amarillo (edición limitada): La luz siempre vuelve si esperas lo suficiente (Campaña | Libros firmados), que continúa El mundo amarillo para lectores adultos, aquí el acompañamiento ante el dolor se cuenta mediante Nara e Izan. Comparten el tema del vínculo que sostiene, pero cambia el formato de fábula ilustrada con sirenas y planetas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466390378",
-        "isbn-9788466382359",
-        "isbn-9788466380799"
+        "isbn-9788466382359"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: «2026-12-23» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "3294603ddc7b56be",
   "origen": "meta-web"

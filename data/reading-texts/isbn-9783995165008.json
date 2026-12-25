@@ -1,37 +1,41 @@
 {
   "id": "isbn-9783995165008",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para 3.º de Primaria, Marina Soler ordena el repaso diario en sesiones de Matemáticas, Lengua, Inglés y Conocimiento del Medio. Las órdenes cortas y el ejemplo en gris ayudan a que el niño avance sin explicación larga previa.",
+      "texto": "Niños de 3.º de Primaria que necesiten consolidar Matemáticas, Lengua, Inglés y Conocimiento del Medio disponen de 152 páginas alineadas con el currículo LOMLOE. Marina Soler estructura el repaso en 24 sesiones con 299 ejercicios, 12 juegos y ejemplos resueltos en gris.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El temario LOMLOE de 3.º se trabaja mediante 299 ejercicios repartidos en 24 sesiones. Hay además 12 juegos, 6 repasos mezclados y 17 apartados «Piensa un poco más», junto a soluciones explicadas y diploma para cerrar el cuaderno.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cada sesión encadena cuatro páginas en orden fijo —una por asignatura— con consignas breves encabezadas por verbo y recuadros de regla. Quien acompañe el estudio cuenta con 15 páginas de soluciones explicadas, rejillas resueltas para los juegos y la chuleta de Rodolfo.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Refuerzo 2.º de Primaria. Multiasignatura: Matemáticas, Lengua, Inglés y Conocimiento del Medio en un cuaderno: ejercicios que hacen pensar, juegos y todas las soluciones explicadas trabaja el curso anterior al de 3.º de este cuaderno. Refuerzo 5.º de Primaria. Multiasignatura: Matemáticas, Lengua, Inglés y Conocimiento del Medio en un cuaderno: ejercicios que hacen pensar, juegos y todas las soluciones explicadas se sitúa dos cursos por encima del nivel aquí repasado.",
+      "texto": "Con Refuerzo 2.º de Primaria. Multiasignatura comparte la mecánica diaria por materias y el apoyo visual, aunque este cuaderno eleva el nivel al tercer curso. Frente a Refuerzo 4.º de Primaria. Multiasignatura, ajusta las actividades a los contenidos previos sin adelantar el salto del cuarto.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9783995165107",
-        "isbn-9783995160478"
+        "isbn-9783995160461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6cc19b9c6de7b35",
-  "origen": "meta-web"
+  "fuente_hash": "d63cabad1a774724",
+  "origen": "gemini-web"
 }

@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Murcia Misteriosa sitúa La puerta del infierno, de Julio Pedauyé Ruiz, entre misterio y novela histórica. Quien busca esa combinación con referencia murciana en el título tiene aquí 184 páginas.",
+      "texto": "Las minas de Mazarrón y la explotación infantil de finales del siglo XIX sirven de escenario a una historia de horror y culpa. La puerta del infierno (Murcia Misteriosa) sigue a cuatro amigos marcados por experiencias violentas y por un secreto relacionado con el espiritismo. Pertenece a la serie Murcia Misteriosa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "184 páginas en castellano tiene La puerta del infierno (Murcia Misteriosa), de Julio Pedauyé Ruiz. Julio Pedauyé lo publica en tapa blanda, sin otra encuadernación ni edición digital entre las opciones recogidas para esta novela de misterio e historia.",
+      "modulo": "encaje_documentado",
+      "texto": "Sebas, Juato, Jesús y Toñin comienzan trabajando de niños en las galerías mineras de Mazarrón. La narración combina una ambientación histórica marcada por la explotación laboral con acontecimientos vinculados al espiritismo de principios del siglo XX. El conflicto se prolonga cuando los protagonistas abandonan las minas, pero siguen condicionados por el miedo y la culpa.",
       "evidencias": [
-        "numero_paginas",
         "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arcón del diablo: 2 (Recorridos por la historia) también vincula una ambientación histórica con elementos inquietantes, aunque parte de leyendas medievales. La puerta del infierno (Murcia Misteriosa) sitúa el origen del horror en las minas de Mazarrón, la explotación de cuatro niños y su posterior relación con el espiritismo.",
+      "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399303827"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "92de1f478a621309",
-  "origen": "meta-web"
+  "fuente_hash": "05d11190f8d58178",
+  "origen": "copilot-web"
 }

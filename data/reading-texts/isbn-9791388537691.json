@@ -4,31 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los cuentos de Mamiluna: 0 (El equilibrio de Morfeo) ofrece a los lectores infantiles relatos sobre cómo valorarse, actuar con sinceridad y comprender a los demás. Yenni Gutiérrez López utiliza cinco animales diferentes para representar conductas cotidianas, mientras una voz materna conduce la narración en un ambiente nocturno. Su estructura de cuentos permite abordar distintos aspectos del desarrollo emocional infantil.",
+      "texto": "Familias que buscan lectura nocturna comparten en Los cuentos de Mamiluna breves historias narradas por una madre al calor de la luna. Cinco animales —erizo, tortuga, conejita, elefanta y ratoncita— sostienen escenas sobre autoestima y empatía.",
       "evidencias": [
+        "genero_amazon",
         "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los cuentos de Mamiluna: 0 (El equilibrio de Morfeo) se presenta como álbum ilustrado de 40 páginas en tapa dura, publicado por Babidi-bú. La edición de Yenni Gutiérrez López está en castellano y fechada el 2027-01-25. El volumen corresponde al ISBN 9791388537691.",
+      "modulo": "lecturas_afines",
+      "texto": "Distinto de SUEÑOS MÁGICOS, concebido en mayúsculas para practicar la lectura inicial, Los cuentos de Mamiluna prioriza la voz narrativa familiar en un álbum de 40 páginas. Se acerca más a Cuentos infantiles para dormir a partir de 3 años por su tono de cierre de jornada.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial",
         "numero_paginas",
-        "edicion",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9783697102530",
+        "isbn-9781915270672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1acbd0b1407a4255",
-  "origen": "copilot-web"
+  "fuente_hash": "4a80ea16355e92ad",
+  "origen": "gemini-web"
 }
