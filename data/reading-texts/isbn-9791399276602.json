@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jesús Miranda debuta en poesía con poemas atribuidos a personajes imaginarios reunidos por Adalberto Guimarães. Quien busca prosa y poesía alternadas sobre identidad encuentra aquí ese juego.",
+      "texto": "Jesús Miranda, nacido en Martos en 1981, presenta su primera obra poética con poemas atribuidos a quince personajes imaginarios. Es para quien busque un juego de voces y autorías inventadas, con prosa y poesía alternándose.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Quince voces inventadas sostienen La orfandad del centinela: 43, reunidas por Adalberto Guimarães y presentadas por Jesús Miranda. Prosa y verso se alternan entre esos personajes remotos para pensar cómo una persona se multiplica en otras.",
-      "evidencias": [
-        "titulo",
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ultramarinos Editorial lo edita en tapa blanda con 216 páginas. Solo figura ese formato entre los disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Adalberto Guimarães reúne textos de figuras remotas e inverosímiles, incluido él mismo entre las quince. El asunto de fondo es cómo una identidad se multiplica al decir a otros y se busca a sí misma.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esperanza de vida: 35, de Ana Gorría, reúne más de veinte años de poesía propia sobre fragilidad y resistencia. La orfandad del centinela reparte en cambio la autoría entre quince figuras imaginarias recogidas por Adalberto Guimarães.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418504976"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9329cfea76e6e4f",
+  "fuente_hash": "1b667d6bcd0d635e",
   "origen": "meta-web"
 }

@@ -1,17 +1,12 @@
 {
- "nota": "Reseñas de lectores para posicionamiento (decisión de David, 23/12/2026). Sin iniciar sesión en ningún sitio (24/12): fuentes sumadas Amazon /dp/, Goodreads, Lecturalia y blogs. Lo usa scripts/resenas_lectores.py; método en docs/resenas-seo-metodo.md. Cambiar el prompt sube la versión: los textos guardados con otra versión se vuelven a pedir.",
+ "nota": "Reseñas de lectores para posicionamiento (decisión de David, 23/12/2026). Sin iniciar sesión en ningún sitio (24/12): la ficha de Amazon ya guardada y, si trae poco, Goodreads; sin navegador (25/12). Lo usa scripts/resenas_lectores.py; método en docs/resenas-seo-metodo.md. Cambiar el prompt sube la versión: los textos guardados con otra versión se vuelven a pedir.",
  "version": 3,
  "escaneo": {
-  "puerto": 9295,
-  "perfil": "%USERPROFILE%\\.edge-resenas-9295",
   "max_opiniones": 30,
   "min_opiniones": 3,
+  "min_caracteres_amazon": 1500,
   "min_estrellas_prompt": 4,
-  "pausa_libro_s": [25, 55],
-  "pausa_paso_s": [1.2, 3.5],
-  "max_blogs": 6,
-  "min_caracteres_blog": 400,
-  "max_caracteres_blog": 6000,
+  "pausa_libro_s": [15, 40],
   "max_retry_after_s": 900
  },
  "gpt": {

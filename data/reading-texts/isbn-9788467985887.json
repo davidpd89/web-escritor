@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ire Yonemoto firma el número 7 de 7 de WILD STRAWBERRY, con 208 páginas en Norma Editorial. Estuvo en el nº 5123 en Cómics, manga y novelas gráficas el 2026-12-23.",
+      "texto": "Séptimo volumen de WILD STRAWBERRY, de Ire Yonemoto, con Kingo entre los aspirantes que sobreviven al ataque a la FEF. Los lirios negros amenazan con absorber los nutrientes de todo Japón y pocos agentes especiales quedan con vida.",
       "evidencias": [
-        "autores",
         "saga_amazon",
-        "numero_paginas",
-        "editorial",
-        "mas_vendidos_amazon"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un ataque sorpresa desde la FEF deja a pocos agentes especiales con vida. La selección de Kingo queda interrumpida por esa ofensiva de los lirios negros.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Wild strawberry 06: 6, de Ire Yonemoto, es la entrega anterior de la misma serie. Dan da dan 19, de Yukinobu Tatsu, cambia de autor y de serie frente a este número 7 de WILD STRAWBERRY.",
+      "texto": "Wild strawberry 06: 6 es la entrega inmediata anterior de Ire Yonemoto en la misma serie. Wild strawberry 07: 7 sitúa a Kingo y los aspirantes tras el ataque interno de los lirios negros contra la FEF.",
       "evidencias": [
         "afines_catalogo",
-        "saga_amazon"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467979428",
-        "isbn-9788467981483"
+        "isbn-9788467979428"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fcc36efe9c629fa",
+  "fuente_hash": "6c30965bcec40b61",
   "origen": "meta-web"
 }

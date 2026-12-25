@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vallisoletanías II (Clásicos del siglo XXIII) orienta su lectura hacia el ensayo con un título que proyecta piezas hacia el siglo XXIII. José Peláez firma esta entrega en castellano pensada para quienes buscan prosa ensayística de extensión media.",
+      "texto": "Quienes disfrutan de la crónica urbana con ironía y memoria encuentran en Vallisoletanías II un recorrido por las calles y bares de Valladolid. José Peláez retoma el pulso de la ciudad tras figurar en el puesto 77 de Periodismo en Amazon el 24 de diciembre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "genero_amazon",
+        "mas_vendidos_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Doscientas setenta y cuatro páginas integran la edición en tapa blanda de Editorial Difácil, única disponible para Vallisoletanías II (Clásicos del siglo XXIII). La ficha registra su publicación en castellano el 2026-11-25.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El vínculo entre identidad, nostalgia y transformación urbana articula este volumen de 274 páginas de Editorial Difácil. La mirada mezcla humor y melancolía para sostener que un lugar pervive mientras alguien lo recuerda.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
+        "genero_amazon",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente al recorrido por mitos y misterios de Crónicas de la España insólita, aquí manda el retrato íntimo de una sola ciudad. Tampoco adopta el tono divulgativo sobre costumbres sexuales de Amor y sexo en España contado para escépticos, aunque comparte el anclaje español.",
+      "evidencias": [
+        "afines_catalogo",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410908796",
+        "isbn-9788408326441"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c8bb218817667eb",
+  "fuente_hash": "1729689020b8eb46",
   "origen": "gemini-web"
 }

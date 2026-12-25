@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como vol. 2 de Las crónicas de nyur nyur, con Nyur Nyur cuidando a Doni, un niño huérfano. Quien siga su huida de una amenaza contra la humanidad debe empezar por el volumen anterior.",
+      "texto": "Doni, niño huérfano, viaja huyendo con Nyur Nyur, joven escriptoriadora que lo protege de una amenaza contra la humanidad. Mientras escapan, ella le narra las peripecias de Xam, Aneris y Bastian camino de Utopía, donde espera el Rey Cubeta y un reencuentro familiar.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Xam, Aneris y Bastian protagonizan las crónicas que Nyur Nyur cuenta a Doni mientras escapan. El destino es Utopía, donde el Rey Cubeta impulsa un reencuentro familiar entre peligros y tragedias.",
+      "texto": "Xam, Aneris y Bastian protagonizan Las crónicas que Nyur Nyur explica a Doni, camino de Utopía y del Rey Cubeta. Reencuentro familiar, peligros y tragedias se mezclan en el cómic de Pau Castanyer y Pau Arévalo.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las crónicas de nyur nyur vol. 2 sale en Plan B Publicaciones en tapa dura, con 184 páginas en castellano. Es el único formato para seguir a Nyur Nyur, Doni, Xam, Aneris y Bastian hacia Utopía.",
+      "modulo": "lecturas_afines",
+      "texto": "Dragon Quest Emblem of Roto II nº 02: 2 (Manga Shonen) sigue a Aros sin recuerdos, distinto de Nyur Nyur protegiendo a Doni. Biblioteca conan. Conan el barbaro 25 reúne Conan the Barbarian 145-147, Annual 7 y Conan of the Isles.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388545146",
+        "isbn-9791370584115"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c8dd3171bc21ea8",
+  "fuente_hash": "cfda5f043300d02b",
   "origen": "meta-web"
 }

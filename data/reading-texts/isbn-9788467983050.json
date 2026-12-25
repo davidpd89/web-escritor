@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "UN DIA ME CONVERTI EN PRINCESA llega al número 8 de 8 con Spoon y Plutus en Norma Editorial, dentro de cómic y novela gráfica. El tomo reúne 272 páginas y 510 g, publicado el 2026-12-04. Estuvo en el nº 4500 en Cómics, manga y novelas gráficas el 2026-12-23.",
+      "texto": "El número 8 de 8 de UN DIA ME CONVERTI EN PRINCESA cierra la serie de Spoon y Plutus. Athanasia busca que el emperador, su padre, recupere sus recuerdos.",
       "evidencias": [
         "saga_amazon",
         "autores",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Athanasia vive reencarnada como princesa y afronta aquí una tarea decisiva. Contactar con su madre y olvidar su propia existencia forman parte del camino para devolver los recuerdos al emperador.",
+      "evidencias": [
         "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Norma Editorial publica en castellano este volumen de 272 páginas. La obra de Spoon y Plutus consta traducida a más de siete idiomas.",
+      "evidencias": [
+        "editorial",
         "numero_paginas",
-        "medidas_y_peso",
-        "fecha_publicacion",
-        "mas_vendidos_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un dia me converti en princesa 07: 7, de Spoon y Plutus, es la entrega anterior de la misma serie. Yona 45, princesa del amanecer, de Mizuho Kusanagi, cambia de autoría y llega al número 45.",
+      "texto": "Un dia me converti en princesa 07: 7 precede directamente a este cierre de Spoon y Plutus. Un dia me converti en princesa 08: 8 resuelve el enfrentamiento de Athanasia por los recuerdos del emperador.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467983043",
-        "isbn-9788467982206"
+        "isbn-9788467983043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "165f05b6ebdc545f",
+  "fuente_hash": "837e24b6b34e012f",
   "origen": "meta-web"
 }

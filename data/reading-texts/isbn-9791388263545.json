@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para quien busca una obra de Paz Martín-Pozuelo vinculada a la memoria o a la narrativa juvenil en castellano. Quienes prefieran un manual práctico o un tratado académico encontrarán otro registro. Su extensión de 178 páginas admite una lectura sostenida sin resultar abrumadora.",
+      "texto": "A partir de 16 años, Paz Martín-Pozuelo escribe a Carmen mientras duerme sedada tras un trasplante de riñón. La espera en el hospital y la amistad entre ambas sostienen las 178 páginas.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Carmen tiene además un problema pulmonar que los médicos no identifican, y Paz le escribe con la certeza de que podrá leerlo. Perdonar, ser perdonada y perdonarse aparecen como motivos declarados de esa escritura.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 178 páginas ofrecen un ejemplar ligero para llevar en mochila o leer en desplazamientos. Resulta práctico para uso cotidiano y lectura en papel sin el peso de una encuadernación rígida. No consta en tapa dura, Kindle ni audiolibro.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y sello con Canto de silencio (Poesía), de Paz Martín-Pozuelo, pero se orienta hacia la prosa y la memoria frente al registro poético. Respecto a (Historias) Bajo cero: De Barcelona a la Costa Brava: 28 (Narrativa), de Juan Vallejo Llanos, mantiene el pulso narrativo con otra firma y otro horizonte.",
+      "texto": "Canto de silencio (Poesía) es también de Paz Martín-Pozuelo, pero en forma de poemario. Catorce lunas: 246 (Narrativa) adopta la crónica de una espera hospitalaria dirigida a Carmen.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387838461",
-        "isbn-9788482169446"
+        "isbn-9791387838461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e377bf51f468caf4",
-  "origen": "gemini-web"
+  "fuente_hash": "8a971078132d4f1b",
+  "origen": "meta-web"
 }

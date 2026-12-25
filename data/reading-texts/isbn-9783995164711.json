@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Actas, correos y formularios dan forma al humor de oficina de J. Valcárcel, en lugar de una narración continua. Sus 160 páginas y la clasificación en narrativa contemporánea sitúan la lectura en ese juego con documentos laborales.",
+      "texto": "Actas selladas y correos corteses dejan ver reproches dentro de una empresa que acumula expedientes mensuales. Son 120 documentos entre enero y diciembre, leídos sin narrador que ordene los hechos por el lector.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Actas, correos internos, partes de incidencias, chats y notas de nevera forman el relato, junto al boletín La Grapa. Cada expediente cierra con una resolución oficial que casi nunca coincide con lo contado por los papeles.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Edumaterial publica el 23 de diciembre de 2026 los 160 folios de J. Valcárcel en castellano. El volumen mide 13.49 × 0.94 × 21.49 cm y pesa 259 g, con la grapadora desaparecida de la sala 3 abriendo enero.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "medidas_y_peso",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El humor de Borges: 103 (Los Cuatro Vientos), de Roberto Alifano, comparte el humor como reclamo principal. Actas de una oficina imposible se diferencia por construirlo con actas, correos y formularios de oficina.",
+      "texto": "Frente a El día que lo fuimos todo, de Ángel Martín, centrado en lo que cambia para siempre, aquí el cambio es una cafetera de 40 litros que nadie pidió en febrero. Dai Dark 02: 2 comparte el humor, pero lo lleva a un manga de acción y oscuridad, no a formularios sellados.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388381294"
+        "isbn-9788408327134",
+        "isbn-9788467981148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0b893927ac4f859",
+  "fuente_hash": "88238cf47a52d118",
   "origen": "meta-web"
 }

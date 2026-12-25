@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jānis Jaunsudrabiņš aparece como autor de esta entrega de 296 páginas, donde el título lo identifica como el n.º 6 dentro de arkhiv: archivos. Encaja con lectores de narrativa extensa dispuestos a seguir una serie numerada sin depender de resúmenes previos.",
+      "texto": "Bakú en 1917 y 1918 recibe a Vilis Vītols, letón huido de la Primera Guerra Mundial en busca de Ilze Nicmane. Es lectura de exilio, escasez e inflación, con supervivencia mediante contrabando y especulación.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Tortuga Búlgara distribuye Danza de la muerte: 6 (arkhiv: archivos) en tapa blanda con 296 páginas en español. Es la única encuadernación registrada en la ficha, sin edición cartoné ni versión electrónica.",
+      "modulo": "encaje_documentado",
+      "texto": "Publicada en 1924, la novela de Jānis Jaunsudrabiņš se ambienta entre levantamiento bolchevique y matanzas de armenios y tártaros. Rafael Martín Calvo firma la traducción de esta edición de La Tortuga Búlgara.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial",
+        "autores",
+        "traduccion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El milagro de San Genaro, de Sándor Márai, sitúa el exilio en Nápoles. Danza de la muerte: 6 (arkhiv: archivos), publicada en 1924 por Jānis Jaunsudrabiņš, desplaza a Vilis Vītols hasta Bakú en 1917 y 1918, entre inflación, escasez, contrabando y especulación mientras busca a Ilze Nicmane. Frente al exilio napolitano, aquí la guerra y la miseria erosionan identidad y principios morales.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387640705"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fdf49f89e183f4b3",
-  "origen": "gemini-web"
+  "fuente_hash": "edb36d66eb016bec",
+  "origen": "meta-web"
 }

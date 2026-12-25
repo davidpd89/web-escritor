@@ -4,30 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una gata enfadada y el libro desaparecido: 1 (PRIMEROS LECTORES. UNA GATA ENFADADA) está pensado para niños que empiezan a leer y disfrutan resolviendo pequeños misterios con humor. Gata, que detesta los ruidos y las fiestas, ayuda a su amigo Erizo a encontrar un libro perdido. El título lo identifica como el n.º 1.",
+      "texto": "A Gata le irritan fiestas, estornudos, ruido y polvo; prefiere siestas, meriendas y enigmas. En 64 páginas de lectura fácil ayuda a Erizo, su amigo, a localizar un libro extraviado.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Edebé publica Una gata enfadada y el libro desaparecido: 1 (PRIMEROS LECTORES. UNA GATA ENFADADA) en tapa dura, con 64 páginas en castellano. Esta edición de Vicki Fang pertenece a PRIMEROS LECTORES. UNA GATA ENFADADA y utiliza una narración de lectura sencilla, con situaciones humorísticas. Su publicación está fechada el 20 de enero de 2027.",
+      "modulo": "lecturas_afines",
+      "texto": "Pandilla Paloma 3 - El misterio del ladrón de nidos, de Andrew McDonald, Ben Wood, reparte el misterio entre Rock, Rizos, Piruetas, Mensa y GranPapada. Una gata enfadada y el libro desaparecido concentra el enigma en Gata y Erizo y abre su serie como volumen 1.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448873547"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55fab05aea9dcf56",
-  "origen": "copilot-web"
+  "fuente_hash": "fe84f54a8dee991d",
+  "origen": "meta-web"
 }

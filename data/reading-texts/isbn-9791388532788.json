@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Breve y concentrado en 64 páginas, Tres heridas de la sociedad de Nadia Mrini Mrini plantea un acercamiento conciso a la narrativa contemporánea. Editorial Autografía lo editó en castellano en diciembre de 2026 con un título centrado en conflictos sociales.",
+      "texto": "Nadieska investiga desigualdad, discriminación y precariedad en espacios cotidianos durante 64 páginas. Nadia Mrini Mrini pone el acento en escuchar a quienes no suelen ser escuchados.",
       "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Publicado bajo Tapa blanda · Editorial Autografía, este ejemplar de 64 páginas corresponde al ISBN 9791388532788 en español. No figuran ediciones en tapa dura, audiolibro ni formato electrónico para Tres heridas de la sociedad.",
+      "modulo": "encaje_documentado",
+      "texto": "Nadieska recorre espacios de la vida cotidiana con mirada de investigación periodística y observa desigualdad, discriminación y precariedad que suelen quedar ocultas. En 64 páginas, Nadia Mrini Mrini convierte esas tres heridas en preguntas sobre derechos, dignidad y responsabilidad colectiva.",
       "evidencias": [
-        "edicion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "isbn13",
-        "idioma",
-        "formatos_disponibles",
-        "titulo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dos almas se encuentran, de Nadia Mrini Mrini, se centra en sentimientos y encuentros, frente a la mirada social sobre precariedad. Babilonia (Best Seller | Ficción) parte de una cena entre vecinos de Yasmina Reza, escena cerrada distinta a recorrer espacios cotidianos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388532474",
+        "isbn-9788466382328"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23a069ac336ecd75",
-  "origen": "gemini-web"
+  "fuente_hash": "1606336205d7633a",
+  "origen": "meta-web"
 }

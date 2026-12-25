@@ -4,37 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en establecer vínculos afectivos y aprender a afrontar la pérdida de personas importantes. Su enfoque pertenece al desarrollo personal, por lo que responde a inquietudes emocionales antes que a la búsqueda de una historia de ficción.",
+      "texto": "Tras El mundo amarillo, Albert Espinosa pasa de presentar a esas personas situadas entre amor y amistad a explicar cómo localizarlas y permitir que aparezcan. También aborda qué hacer ante su pérdida, en el número 2 de 3 de la serie.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La edición limitada de Penguin Bolsillo se presenta en tapa dura y en castellano. El título identifica su pertenencia a una campaña de libros firmados, una característica relevante para quienes buscan ediciones especiales o ejemplares destinados a regalo.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "idioma"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "autores",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo amarillo, de Albert Espinosa, constituye el antecedente directo de este libro y presenta su concepción de los vínculos situados entre la amistad y el amor. La continuación amplía ese planteamiento con reflexiones sobre cómo establecer esas relaciones y afrontar su pérdida.",
+      "texto": "El mundo amarillo presenta primero a esas personas que iluminan con una conversación; este volumen pasa a cómo buscarlas. Estaba preparado para todo menos para ti (Best Seller | Ficción) es otro título de Albert Espinosa, fuera de esa secuencia numerada.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9788466357821",
         "isbn-9788483469071",
-        "isbn-9788466357821"
+        "isbn-9788466362214"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: «2027-03-11» habla de la ficha o del catálogo, vuelca la fecha ISO o es plantilla: escribe el dato para el lector («el 17 de septiembre de 2026») y no cuentes lo que consta en la ficha",
+    "faltan módulos: esta_edicion"
+  ],
   "version": 3,
-  "fuente_hash": "b47ac582bbac6fc4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "22b0caef4013e1d8",
+  "origen": "meta-web"
 }

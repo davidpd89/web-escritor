@@ -91,8 +91,12 @@ class FormatPagesTest(unittest.TestCase):
         audio = re.search(r'<div class="catalogue-format-intro" data-format-intro="audiolibro">(.*?)</div>', self.pages['audiolibro'], re.S)[1]
         self.assertIn('/kindle-dbs/hz/signup?tag=davidporto-21', kindle)
         self.assertIn('data-gc="kindle-unlimited-prueba-vista"', kindle)
-        self.assertIn(builder.esc(builder.AUDIBLE_TRIAL + '&tag=davidporto-21'), audio)
+        self.assertRegex(audio, r'/hz/audible/mlp/mfpdp/[A-Z0-9]{10}\?actionCode=AMSTM1450129210001&amp;tag=davidporto-21')
+        self.assertIn('Pruébalo gratis 30 días', audio)
+        self.assertNotIn('30 días', kindle)  # la duración de Kindle la cambia Amazon
         self.assertIn('data-gc="audible-prueba-vista"', audio)
+        self.assertIn('data-gc="telegram-canal-kindle"', kindle)
+        self.assertIn('data-gc="telegram-canal-audiolibros"', audio)
         for block in (kindle, audio):
             self.assertLess(block.index('Pruébalo gratis'), block.index('directamente'))
             self.assertIn('Publicidad · Enlace de afiliado', block)

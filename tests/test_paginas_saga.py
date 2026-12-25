@@ -213,5 +213,14 @@ class PaginasSagaTest(unittest.TestCase):
         self.assertEqual([x['numero'] for x in sagas['oscuridad']['entregas']], [1, 2, 3])
 
 
+    def test_la_ficha_de_un_tomo_que_entra_por_titulo_se_pinta(self):
+        """25/12: 17 fichas sin `saga_amazon` entraron en su saga por el título y el despliegue cayó con KeyError."""
+        tomo = self.book('Diario 2: días de perros', 'x', 0)
+        tomo.pop('saga_amazon')
+        books = [self.book('Diario 1', 'Diario', 1), tomo, self.book('Diario 3', 'Diario', 3), self.book('Diario 4', 'Diario', 4)]
+        saga = builder.build_amazon_sagas(books, '2026-12-25')[0]
+        self.assertEqual(builder.saga_number_of(saga, tomo), 2)
+
+
 if __name__ == '__main__':
     unittest.main()

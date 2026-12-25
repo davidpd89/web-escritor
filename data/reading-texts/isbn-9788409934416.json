@@ -4,31 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fénix, Víbora y Dragona nombran las tres figuras que ordenan el poemario de Belén Blasco Santa Cruz. Son 74 páginas de poesía en castellano bajo el título Fénix. La brevedad y esas figuras definen una lectura poética concentrada.",
+      "texto": "Belén Blasco Santa Cruz abre con Fénix la serie Fénix, Víbora y Dragona en un poemario de 74 páginas. Su centro es repetir vínculos intensos sabiendo cómo acaban y revisar qué identidad queda tras romper ese ciclo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "saga_amazon",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Belén Blasco Santa Cruz edita en tapa blanda las 74 páginas de Fénix (Fénix, Víbora y Dragona). La edición poética en castellano data del 2 de diciembre de 2026. No consta Kindle ni tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Arder, perderse y revisar qué queda después del incendio ordenan este poemario. Buscar el fuego tras conocer su final y sobrevivir sin saber vivir son sus dos movimientos centrales.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La calma del volcán, de Viña Machado, trata deseo, ausencia y huella de lo que no pudo ser. Fénix se diferencia por abrir una trilogía y centrarse en repetir una historia hasta quemarla.",
+      "evidencias": [
         "titulo",
-        "categorias",
-        "idioma",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ],
+      "enlaces": [
+        "isbn-9786287832510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9427f31a24710125",
+  "fuente_hash": "a957fccf7fd60241",
   "origen": "meta-web"
 }

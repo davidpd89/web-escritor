@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ánforas, de Nacho Acevedo Ruz, se queda en 72 páginas de narrativa contemporánea. Esa brevedad y el objeto clásico del título definen una lectura corta frente a la novela extensa.",
+      "texto": "Santiago de Chile, en sus márgenes, es el territorio donde un grupo de muchachos construye su fraternidad. Nacho Acevedo Ruz concentra en 72 páginas esa adolescencia compartida, marcada por lealtades, heridas y el Chile de la posdictadura.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Nazarí publica Ánforas en tapa blanda, con 72 páginas. No hay otro formato recogido para el libro de Nacho Acevedo Ruz.",
+      "modulo": "encaje_documentado",
+      "texto": "Barrio, calles y rincones ordenan la memoria de los muchachos como una geografía de pertenencia. Detrás de sus vivencias se perfila un país con profundas diferencias sociales, de modo que la amistad adolescente se lee también como memoria histórica y social.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Años de vida (NE) (Carrachinas), de Marta Borraz, sigue a una familia marcada por la Guerra Civil. Ánforas cambia ese marco por muchachos de Santiago de Chile en la posdictadura y por la amistad como pertenencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788416461837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6ca3af877d08fc9",
+  "fuente_hash": "91159fef6cf8cc36",
   "origen": "meta-web"
 }

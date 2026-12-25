@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luz de Aurora plantea en En visto cinco años a solo dos metros de distancia. Es Romance, incluido en narrativa contemporánea, con 394 páginas en castellano. Esa combinación de tiempo y proximidad define la novela frente a romances sin esa medida en el título.",
+      "texto": "Alda escribe cada noche a Alejandro, que deja las dos rayitas azules sin contestar, mientras Manuel se sienta a dos metros en la oficina. Quien busque comedia romántica de oficina, proximidad forzada y slow burn encontrará esos ingredientes declarados.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "394 páginas en tapa blanda o versión en Kindle ofrece En visto de Luz de Aurora. Esther Polo Márquez edita en castellano esta novela de Romance fechada el 2026-12-01. El ISBN de la edición impresa es 9788409954452.",
+      "modulo": "encaje_documentado",
+      "texto": "El encargo navideño de un cliente lleva a Alda y Manuel hasta Italia, donde comparten alojamiento y no pueden regresar a Málaga como ella quería. Chat, mensajes nocturnos y el bolígrafo negro robado en la oficina marcan En visto: Cinco años a solo dos metros de ti.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "categorias",
-        "fecha_publicacion",
-        "isbn13"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor con aroma a jengibre (ROMÁNTICA) sitúa el romance navideño entre dos mejores amigos en un pueblo idílico. En visto: Cinco años a solo dos metros de ti. cambia ese marco por compañeros de oficina, Italia como destino laboral y mensajes sin respuesta a Alejandro.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388259401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "caa0576687752991",
+  "fuente_hash": "02519c6237049a3b",
   "origen": "meta-web"
 }

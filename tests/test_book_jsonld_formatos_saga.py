@@ -116,6 +116,21 @@ class JsonLdFormatosTest(unittest.TestCase):
         self.assertNotIn('isPartOf', node)
         self.assertNotIn('position', node)
 
+    def test_la_ficha_que_entra_en_la_saga_por_su_titulo_se_pinta(self):
+        """25/12/2026: 17 fichas sin `saga_amazon` ocuparon su hueco de la saga por el título (#3056) y el despliegue cayó
+        con KeyError. Se pinta la ficha entera: la prueba de build_amazon_sagas pasaba con el fallo dentro."""
+        def tomo(n, con_saga=True):
+            extra = {'saga_amazon': {'nombre': 'Faro', 'numero': n}} if con_saga else {}
+            return ficha(f'faro-{n}', [], titulo=f'Faro {n}', isbn13=f'97910999900{n}0', **extra)
+        books = [tomo(1), tomo(2, con_saga=False), tomo(3), tomo(4)]
+        data = {'libros': books, 'libro_categorias': [], 'categorias': []}
+        with mock.patch.object(builder, 'HOY', HOY), mock.patch.object(builder, 'author_records', lambda: []):
+            self.assertIsNotNone(builder.saga_page_of(data, books[1]), 'el tomo sin serie entra por el título')
+            htmls = [builder.render_book(data, b, TEMPLATE) for b in books]
+        self.assertNotIn('isPartOf', book_node(htmls[1]))
+        self.assertIn('/recomendaciones/sagas/faro/', htmls[1])
+        self.assertTrue(book_node(htmls[0])['isPartOf']['url'].endswith('/recomendaciones/sagas/faro/'))
+
 
 if __name__ == '__main__':
     unittest.main()

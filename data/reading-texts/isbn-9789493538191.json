@@ -1,34 +1,41 @@
 {
   "id": "isbn-9789493538191",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hugo y el camp de mestalla dan nombre a esta aventura futbolística de 48 páginas publicada por Fans Legacy B V. Su extensión corta y el estadio como escenario lo colocan entre los títulos infantiles de fútbol de la misma serie de aventuras por recintos.",
+      "texto": "Hugo pisa por primera vez el Camp de Mestalla en un día de partido, en un cuento infantil de 48 páginas sobre un pequeño aficionado. Quien busca fútbol contado desde la llegada al estadio, con colores, sonidos y grada, tiene ese recorrido concreto.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial",
-        "afines_catalogo",
+        "numero_paginas",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "Acompañar a Hugo desde los alrededores hasta el rugido de la grada marca el uso del libro: seguir paso a paso su primer partido en el Camp de Mestalla. Las 48 páginas permiten leer esa llegada completa en una sola sesión compartida.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La aventura de aimar en mendizorrotza repite estructura de aventura y cambia protagonista y estadio, de hugo en el camp de mestalla a aimar en mendizorrotza. La aventura de gabi en el estadio metropolitano mantiene ese patrón con gabi, así que la elección entre los tres depende del recinto y del personaje buscado.",
+      "texto": "La aventura de gabi en el estadio metropolitano repite la primera vez de un pequeño aficionado, pero con Gabi y el Estadio Metropolitano en lugar de Hugo y el Camp de Mestalla. La aventura de aimar en mendizorrotza cambia también protagonista y estadio, Mendizorrotza.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789493538290",
-        "isbn-9789659328857"
+        "isbn-9789659328857",
+        "isbn-9789493538290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "149460d99e11955c",
+  "fuente_hash": "cb47caec71fb5376",
   "origen": "meta-web"
 }

@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja la agricultura biodinámica y quiere un calendario anual concreto, el de 2027 firmado por Maria Thun. No encaja con quien busca narrativa o recetario, porque es una guía incluida en Guías y referencia y Ocio y aficiones.",
+      "texto": "Quienes cultivan huertos o jardines con métodos biodinámicos encuentran en Maria Thun una agenda de trabajo específica para el año 2027. Resulta práctica para consultar predicciones meteorológicas y planificar el laboreo con azada frente a un clima cambiante. Además, en diciembre de 2026 figuró en el puesto nº 4 de Jardinería en Amazon.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "mas_vendidos_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 130 páginas, editado por Rudolf Steiner. Ese formato permite tenerlo abierto en la mesa de trabajo y consultarlo por meses sin depender de pantalla.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El suelo y su laboreo ocupan el centro de la edición de 2027, con atención al pH y a las sustancias presentes en la tierra. Explica cómo identificarlas y gestionarlas mediante el compost y la azada, prescindiendo en gran medida del riego para observar el zodiaco. Se suma además la previsión meteorológica anual.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El arte de saber dónde, centrado en direcciones y criterio en Madrid, este calendario se ocupa exclusivamente del trabajo agrícola y de jardinería según los ciclos anuales. También se aleja de Vintage Rolex, dedicado al coleccionismo de relojes, porque aquí la consulta diaria busca gestionar la tierra, el compost y la previsión meteorológica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409944712",
+        "isbn-9788419043887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "353e486175da6dc5",
-  "origen": "meta-web"
+  "fuente_hash": "6dd2e1a37d075cd1",
+  "origen": "gemini-web"
 }

@@ -249,13 +249,15 @@ def mandar(page, editor, message, intentos=3, espera_ms=15000):
     18/12: en los lotes con tres correcciones el cuarto mensaje no llegaba a la conversación (editor vacío, sin
     botón de detener) y enviar() lo daba por enviado; el turno esperaba entonces una respuesta que no iba a
     llegar hasta agotar el plazo. Lo que cuenta es el mensaje en la conversación, no el editor vacío."""
-    antes = page.locator(PREGUNTA).count()
+    # Por orden de llegada, no cuántas hay: Copilot solo deja en pantalla las últimas (3 el 25/12) y desde ahí el recuento no
+    # subía nunca; cada mensaje se daba por no recibido, se mandaba tres veces y se perdía el lote.
+    antes = ultima_respuesta(page, PREGUNTA)['n']
     for intento in range(intentos):
         if intento == 0 or editor_vacio(editor):
             escribir(page, editor, message)
         enviar(page, editor, SEND, STOP)
         for _ in range(max(1, espera_ms // 500)):
-            if page.locator(PREGUNTA).count() > antes:
+            if ultima_respuesta(page, PREGUNTA)['n'] > antes:
                 return intento
             page.wait_for_timeout(500)
     raise RuntimeError(f'Copilot no recibió el mensaje tras {intentos} envíos')

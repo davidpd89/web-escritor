@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Connor, Lev y Risa regresan marcados por Happy Jack y por una traición anunciada entre ellos. Quien ya los conoce sigue además la llegada de Cam, presentado como alguien imposible.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Neal Shusterman, autor de Siega, continúa una saga distópica con Connor, Lev y Risa. Cam, cuya existencia no debería ser posible, introduce el elemento imposible que mueve esta entrega.",
+      "texto": "Connor, Lev y Risa vuelven tras lo ocurrido en la Cosechadora Happy Jack, así que la lectura presupone conocerlos. Desde los 12 años, la fantasía y ciencia ficción juvenil de Neal Shusterman continúa esa historia.",
       "evidencias": [
         "sinopsis_editorial",
+        "genero_amazon",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "496 páginas en tapa blanda publica Fandom Books, con Kindle como alternativa. Reconexión se ofrece así en impreso extenso o en formato Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Una traición entre los tres protagonistas y la aparición de Cam mueven esta entrega distópica. Cam resulta imposible según las reglas conocidas, y ese enigma sostiene las 496 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De Ather a la Tierra - La Prueba plantea si la muerte es el final, pregunta cercana al mundo de Connor y Lev. Artemisa (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) es ciencia ficción adulta de Andy Weir, frente al público juvenil de Reconexión.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ],
+      "enlaces": [
+        "isbn-9788409963577",
+        "isbn-9791388147470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "311aa62b708771a7",
+  "fuente_hash": "51f055486a308cae",
   "origen": "meta-web"
 }

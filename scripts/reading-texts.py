@@ -50,12 +50,20 @@ VEREDICTOS = ROOT / '.local/clasificacion-veredictos/estado.json'  # scripts/rea
 PROMPT = ROOT / 'scripts/templates/reading-texts-prompt.md'
 RRSS_TOOLS = Path(os.environ.get('RRSS_TOOLS', r'C:\GIT\RRSS_DavidPorto\tools'))
 VERSION = 3
+# Sube cuando cambia lo que se puede esperar de un texto, sin invalidar los ya escritos (eso es VERSION). 2 = 25/12/2026:
+# «Para quién es» abre respondiendo a quien duda; build-reading-catalogue.py lo usa como descripción de la página.
+ENCARGO = 2
 MAX_ATTEMPTS = 4
 MIN_BLOCKS = 2
 COPY_WORDS = 8
-REPAIR_TURNS = 3  # correcciones dentro del mismo chat tras la primera respuesta
+# 25/12 (medido en 306 lotes de Meta): 5 mensajes por lote de media. Con la frase copiada señalada y sin las contradicciones del
+# prompt bastan dos correcciones; lo que quede vuelve a la cola con su motivo, y la mejora solo va si medio lote es escueto.
+REPAIR_TURNS = 2  # correcciones dentro del mismo chat tras la primera respuesta
 SHORT_BLOCK = 180  # un bloque válido más corto se pide más concreto en el turno de mejora
-IMPROVE_PASSES = 2  # 11/12: en Instant se mejora lo escueto hasta dos veces en el mismo chat (solo si queda algún bloque escueto)
+IMPROVE_PASSES = 1  # turnos de mejora por lote
+MEJORA_DESDE = 0.5  # parte de los libros con algún bloque escueto a partir de la que compensa otro turno
+LOTES_POR_CHAT = 5  # lotes seguidos en la misma conversación (25/12, David): las reglas van una vez y el repaso, en cada lote
+COLA_VALE_S = 15 * 60  # la cola se reutiliza entre lotes: recalcularla costaba 15-60 s con la IA parada, dos veces por lote
 AFFINES = 5
 AUDIENCES = (('infantil', {'infantil'}), ('juvenil', {'juvenil', 'fantasia-juvenil'}), ('adultos', {'adultos'}))
 MIN_AFFINITY = 2.5  # suma de log(N/df): dos etiquetas muy comunes no bastan
@@ -115,6 +123,15 @@ FICHA_FUENTE = re.compile(
     r'\bcatalogad[oa]s? en la web\b', re.I)
 FECHA_ISO = re.compile(r'\b(?:19|20)\d\d-\d\d-\d\d\b')
 MOVIL_PLANTILLA = re.compile(r'\bse lleva (?:entero )?en el m[oó]vil\b', re.I)
+# 25/12: «De 9 a 12 años, Laura Moreno pasa de fan a…» cuenta la trama y parece la edad de Laura: «Para quién es» tiene
+# que nombrar a quien lee. Solo a la entrada: lo ya publicado se renueva cuando le toca.
+NOMBRA_LECTOR = re.compile(r'lector|quien|niñ|famil|aficionad|seguidor|estudi|profesional|adolescen|j[oó]ven|peques|pequeñ|p[uú]blic|'
+                           r'personas|interesa|docent|profesor|padres|madres|amantes|fans|curios|principiant|opositor|creyent|adult|'
+                           r'viajer|cociner|investigador', re.I)
+NUMERAL = re.compile(r'^\d|cient|ient[oa]s$|veinti|dieci|enta$|inta$|einte|^(?:mil|un[oa]?|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)$')
+# 25/12: el tono y los temas que da la IA al leer la sinopsis. No se muestran: sirven para juntar libros parecidos.
+TONOS = ('divertido', 'inquietante', 'emotivo', 'reconfortante', 'oscuro', 'reflexivo', 'romántico', 'trepidante',
+         'inspirador', 'informativo', 'tierno', 'épico')
 # «los 422 páginas», «estos 272 páginas»: concordancia rota al pegar la cifra de la ficha (45 libros). Pocos casos y
 # error inequívoco: se aplica también a lo guardado (validate_block).
 PAGINAS_CONCORDANCIA = re.compile(r'\b(?:los|unos|estos|esos|aquellos) \d[\d.]* páginas\b', re.I)
@@ -175,14 +192,15 @@ FAMILIES = (  # Precedencia: lo infantil y lo práctico se reconocen antes que l
                     'religion-y-espiritualidad', 'viajes', 'arte-y-diseno'}),
 )
 EDITION = re.compile(r'traduc|prólogo|epílogo|introducción de|edición (especial|ilustrada|conmemorativa|limitada|revisada|anotada|definitiva|aniversario)|'
-                     r'ilustrad[oa] por|ilustraciones de|cantos|notas de|apéndice|texto íntegro|edición bilingüe', re.I)
+                     r'ilustrad[oa] por|ilustraciones de|cantos (?:pintad|tintad|decorad|impres|dorad)|notas (?:del?|de la) (?:traduc|edit|autor)|'
+                     r'apéndice|texto íntegro|edición bilingüe', re.I)  # 25/12: «notas de nevera» pedía este bloque
 INTERACTIVE = re.compile(r'solapa|rueda|cartón|pegatina|texturas|pop-up|desplegable|sonido|actividades|colorear|juego|busca y encuentra|troquel', re.I)
 CONTENTS = re.compile(r'recetas|ejercicios|índice|secciones|apartados|capítulos|pasos|técnicas|menús|planes', re.I)
 ALL = {'narrativa', 'no_ficcion', 'practico', 'infantil', 'residual'}
 MODULES = {  # módulo: (familias, necesidad del lector, condición sobre las evidencias)
     # 23/12: antes pedía e['categorias'] (las de IA), que tenía casi todo libro; con el árbol de Amazon un libro sin
     # ruta sigue teniendo su módulo propio (el contrato de calidad exige que cite algo más que la clasificación).
-    'para_quien': (ALL, 'saber en dos frases si encaja con lo que busca y con quién no encaja',
+    'para_quien': (ALL, 'saber en dos frases si encaja con lo que busca',
                    lambda e: True),
     'edad_y_sensibilidad': ({'narrativa'}, 'saber si encaja por edad y contenido sensible',
                             lambda e: e.get('avisos_contenido') or e.get('edad_recomendada', 'Adultos') != 'Adultos'),
@@ -606,6 +624,28 @@ def fold(text):
     return unicodedata.normalize('NFKD', str(text)).encode('ascii', 'ignore').decode().casefold().strip()
 
 
+def abre_con_paginas(texto):
+    """«Los 422 páginas…», «Ciento veinte páginas…»: delante de «páginas» solo hay un artículo y la cifra."""
+    primeras = re.findall(r'\w+', texto.casefold())[:7]
+    antes = primeras[:primeras.index('páginas')] if 'páginas' in primeras else []
+    return any(map(NUMERAL.search, antes)) and all(w in {'los', 'las', 'sus', 'estas', 'y'} or NUMERAL.search(w) for w in antes)
+
+
+def tono_y_temas(c):
+    """Lo que vale de «tono» (lista cerrada) y «temas» (de 1 a 4 palabras). Lo demás se ignora: no tumba la ficha."""
+    def lista(campo):
+        return [str(x) for x in c[campo]] if isinstance(c.get(campo), list) else []
+    por_clave = {fold(t): t for t in TONOS}
+    tonos = [por_clave[k] for k in dict.fromkeys(map(fold, lista('tono'))) if k in por_clave][:2]
+    vistos = {fold(g) for g in GENEROS}  # el género ya va en su campo
+    temas = []
+    for tema in (tildes.clean_generated(re.sub(r'\s+', ' ', x).strip(' .,;«»"')) for x in lista('temas')):
+        if tema and 3 <= len(tema) <= 40 and len(tema.split()) <= 4 and fold(tema) not in vistos:
+            vistos.add(fold(tema))
+            temas.append(tema)
+    return {**({'tono': tonos} if tonos else {}), **({'temas': temas[:4]} if temas else {})}
+
+
 def compare_classification(p, c):
     """Segunda opinión de ChatGPT frente a la clasificación propia: (registro, None) o (None, motivo de rechazo).
 
@@ -631,7 +671,7 @@ def compare_classification(p, c):
     seasons = reading_taxonomy.opinion_seasons(c.get('temporadas'))  # fuera de lista se ignora: no tumba la ficha
     if seasons is not None:
         record['temporadas_gpt'] = seasons
-    return record, None
+    return {**record, **tono_y_temas(c)}, None
 
 
 def source_hash(p):
@@ -658,9 +698,14 @@ PENDING_CODE = ('scripts/reading-texts.py', 'scripts/build-reading-catalogue.py'
                 'scripts/reading_taxonomy.py')
 
 
+_HUELLA = {}
+
+
 def pending_key(data):
     """Huella del catálogo y del código que lo convierte en payloads: cambia con la carga o con un despliegue."""
-    digest = hashlib.sha256(json.dumps(data, ensure_ascii=False, sort_keys=True).encode())
+    if _HUELLA.get('data') is not data:  # un catálogo nuevo es otro objeto; recorrer sus 50 MB costaba 5 s por lote
+        _HUELLA.update(data=data, sha=hashlib.sha256(json.dumps(data, ensure_ascii=False, sort_keys=True).encode()))
+    digest = _HUELLA['sha'].copy()
     for rel in PENDING_CODE:
         path = ROOT / rel
         digest.update(path.read_bytes() if path.exists() else rel.encode())
@@ -795,7 +840,7 @@ RECIENTE_DIAS = 30
 
 def urgencia(b, hoy=None):
     """(grupo, cercanía) para ordenar de mayor a menor: 2 = por salir o salido en los últimos RECIENTE_DIAS (antes cuanto
-    más cerca de hoy), 1 = lo mismo pero aún sin sinopsis, 0 = anterior (antes lo más nuevo), -1 = anterior y aún sin
+    más cerca de hoy), 1 = anterior (antes lo más nuevo), 0 = próximo o reciente aún sin sinopsis, -1 = anterior y aún sin
     sinopsis: la carga trae miles por noche y escribir la ficha antes obligaba a rehacerla al llegar. Los próximos sin
     sinopsis van detrás desde el 25/12: sin nada propio que citar, el contrato de calidad devolvía lotes de 4 de 20. No vale
     source_text(): incluye `descripcion_breve`, la frase de plantilla que tienen todos los libros. 24/12 (David): «siempre presente y futuro lo más importante y
@@ -806,8 +851,8 @@ def urgencia(b, hoy=None):
     except ValueError:
         dias = -10 ** 6
     if dias >= -RECIENTE_DIAS:
-        return (2 if catalogue.has_real_synopsis(b) else 1), -abs(dias)
-    return (0 if catalogue.has_real_synopsis(b) else -1), dias
+        return (2 if catalogue.has_real_synopsis(b) else 0), -abs(dias)
+    return (1 if catalogue.has_real_synopsis(b) else -1), dias
 
 
 def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, complete):
@@ -830,6 +875,10 @@ def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, c
                 pass
             print(f'  calculando pendientes: {n} de {len(books)} libros', flush=True)
             beat = time.monotonic()
+        if not catalogue.has_real_synopsis(b):
+            # 25/12: 21.496 de 29.094 textos se escribieron con solo título, páginas y editorial: family() exigía 200
+            # caracteres, pero contaba la frase de plantilla de descripcion_breve. Entra en la cola cuando llega su sinopsis.
+            continue
         cached = books_cache.get(b['id'])
         if cached is None:
             p = payload(data, b, con_afines=False)
@@ -939,35 +988,102 @@ def worn_section(now=None):
             'módulo puede empezar con estas palabras; empieza por el dato concreto de este libro:\n' + lines + '\n\n')
 
 
-def build_prompt(payloads, state=None):
-    """Cada libro va con los motivos del rechazo anterior: se repara en vez de abstenerse."""
-    state = state or {}
+# Lo que no ayuda a escribir ni a comprobar: en un lote de 20 eran 24.000 de 80.000 caracteres (25/12).
+SIN_USO_PARA_IA = ('isbn13', 'idioma')
+AFINES_PARA_IA = 3
+
+
+def fila_para_ia(p):
+    """El libro tal como lo ve la IA: sin nombres internos y sin nada dos veces. El validador y la huella siguen mirando
+    `payload` entero: aquí solo se quita lo repetido (la sinopsis iba hasta tres veces) y lo que no se puede usar."""
+    ev = {k: v for k, v in p.get('evidencias', {}).items() if k not in SIN_USO_PARA_IA}
+    modulos = [m['modulo'] for m in p.get('modulos_permitidos', ())]
+    if 'esta_edicion' not in modulos:
+        ev.pop('edicion', None)
+    if ev.get('formatos_disponibles'):
+        ev.pop('formato_edicion', None)
+    partes = [x.strip() for x in ev.get('sinopsis_editorial', '').split('\n\n') if x.strip()]
+    utiles = []
+    for i, parte in enumerate(partes):
+        inicio = ' '.join(words(parte.rstrip('… '))[:12])
+        # La sinopsis breve es el comienzo de la completa, y la última frase («… Consta de 112 páginas…») la escribe la carga.
+        if i and (any(' '.join(words(y)).startswith(inicio) for y in partes[:i]) or DESCRIPCION_PLANTILLA.search(parte)):
+            continue
+        utiles.append(parte)
+    if utiles:
+        ev['sinopsis_editorial'] = '\n'.join(utiles)
+    if ev.get('afines_catalogo'):  # el bloque compara con uno o dos: cinco eran la cuarta parte del encargo
+        ev['afines_catalogo'] = ev['afines_catalogo'][:AFINES_PARA_IA]
+    return {'id': p['id'], 'modulos_permitidos': modulos, 'evidencias': ev, 'clasificacion_actual': p.get('clasificacion_actual')}
+
+
+DESCRIPCION_PLANTILLA = re.compile(r'\bEdición de .{1,120}? en \w+.*(?:Consta de|Publicación editorial|La editorial la incluye)', re.S)
+
+
+def filas_para_ia(payloads, state):
+    """Las filas del lote, cada una con los motivos del rechazo anterior si los hay."""
     books = []
     for p in payloads:
-        row = {k: v for k, v in p.items() if k not in ('afines_ids', 'legado')}
-        entry = state.get(p['id'], {})
+        row = fila_para_ia(p)
+        entry = (state or {}).get(p['id'], {})
         if entry.get('errores') and entry.get('hash') == source_hash(p):
-            row['corregir'] = entry['errores']
+            row['corregir'] = motivos_utiles(entry['errores'])
         books.append(row)
-    control_lote = (
-        'Control del lote grande, por cada id: usa exclusivamente sus modulos_permitidos '
-        '(como_se_utiliza solo si figura en esa lista); en lecturas_afines escribe literalmente '
-        'al menos un título de su propio afines_catalogo y cita la evidencia afines_catalogo. '
-        'No traslades módulos ni títulos afines entre libros del lote.\n\n'
-        if len(payloads) > 5 else '')
+    return books
+
+
+def motivos_utiles(errors):
+    """Los motivos sin sus consecuencias: un bloque rechazado sale además como «faltan módulos» y, si era uno de dos, como
+    «menos de 2 bloques»; en 150 correcciones eran 890 de 1.750 líneas que no decían qué arreglar."""
+    con_motivo = {e.split(':', 1)[0] for e in errors}
+    out = []
+    for e in errors:
+        if e.startswith('faltan módulos: '):
+            faltan = [m for m in e.split(': ', 1)[1].split(', ') if m not in con_motivo]
+            if faltan:
+                out.append('faltan módulos: ' + ', '.join(faltan))
+        elif not re.match(r'menos de \d+ bloques válidos', e):
+            out.append(e)
+    return out or list(errors)
+
+
+MODULO_LINEA = re.compile(r'^- (?:' + '|'.join(map(re.escape, MODULES)) + r'): .+$', re.M)
+
+
+def solo_modulos(texto, payloads):
+    """La plantilla sin los módulos que no pide ningún libro del lote."""
+    pedidos = {m['modulo'] for p in payloads for m in p['modulos_permitidos']}
+    return re.sub(MODULO_LINEA.pattern + r'\n', lambda m: m.group(0) if m.group(0)[2:].split(':', 1)[0] in pedidos else '', texto, flags=re.M)
+
+
+def prompt_siguiente(payloads, state=None):
+    """Otro lote en la misma conversación: las reglas ya están arriba, solo van los libros y el repaso."""
+    return ('Siguiente lote, con las mismas reglas y el mismo formato de respuesta (un único bloque ```json con una ficha por '
+            'libro, clasificación incluida). Son libros nuevos: no reutilices frases ni comienzos de los anteriores, y en '
+            'lecturas_afines usa solo el afines_catalogo de cada libro.\n\nQué responde cada bloque de este lote:\n'
+            + '\n'.join(MODULO_LINEA.findall(solo_modulos(PROMPT.read_text(encoding='utf-8'), payloads))) + '\n\nLibros:\n'
+            + json.dumps(filas_para_ia(payloads, state), ensure_ascii=False) + repaso_lote(payloads))
+
+
+def repaso_lote(payloads):
     # Detrás de los libros, que es lo último que se lee: las reglas ya están arriba, pero en 134 lotes estos tres motivos
     # sumaron 1.000 bloques devueltos (25/12) y cada corrección es otra vuelta del único navegador.
-    repaso_lote = (
-        '\n\nAntes de responder, repasa cada bloque de cada libro:\n'
-        f'- ¿Repite {COPY_WORDS} o más palabras seguidas de su sinopsis_editorial? Cuéntalo con tus palabras, en otro orden.\n'
-        '- ¿Sus evidencias son solo título, autoría, editorial, páginas, formato o clasificación? Cita también algo propio '
-        'de la obra (sinopsis_editorial, edad, saga, traducción o afines_catalogo).\n'
-        '- ¿Nombra a una persona, un lugar o una obra que no está en las evidencias que cita? Quítalo o cita la que lo trae.'
-        if len(payloads) > 5 else '')
-    return control_lote + worn_section() + (PROMPT.read_text(encoding='utf-8').replace('{{GENEROS}}', ', '.join(f'«{g}»' for g in GENEROS))
-            .replace('{{TEMPORADAS}}', reading_taxonomy.season_prompt())
+    return ('\n\nAntes de responder, repasa cada bloque de cada libro:\n'
+            f'- ¿Repite {COPY_WORDS} o más palabras seguidas de su sinopsis_editorial? Cuéntalo con tus palabras, en otro orden.\n'
+            '- ¿Sus evidencias son solo título, autoría, editorial, páginas, formato o clasificación? Cita también algo propio '
+            'de la obra (sinopsis_editorial, edad, saga, traducción o afines_catalogo).\n'
+            '- ¿Usa solo sus modulos_permitidos y, en lecturas_afines, un título de su propio afines_catalogo (no del de otro libro)?\n'
+            '- ¿Nombra a una persona, un lugar o una obra que no está en las evidencias que cita? Quítalo o cita la que lo trae.'
+            if len(payloads) > 1 else '')
+
+
+def build_prompt(payloads, state=None):
+    """Cada libro va con los motivos del rechazo anterior: se repara en vez de abstenerse."""
+    books = filas_para_ia(payloads, state)
+    return worn_section() + (solo_modulos(PROMPT.read_text(encoding='utf-8'), payloads).replace('{{GENEROS}}', ', '.join(f'«{g}»' for g in GENEROS))
+            .replace('{{TEMPORADAS}}', reading_taxonomy.season_prompt()).replace('{{TONOS}}', ', '.join(f'«{t}»' for t in TONOS))
             .replace('{{APERTURAS_GASTADAS}}', ', '.join(f'«{a}»' for a in APERTURAS_GASTADAS))
-            .replace('{{LIBROS}}', json.dumps(books, ensure_ascii=False))) + repaso_lote
+            .replace('{{LIBROS}}', json.dumps(books, ensure_ascii=False))) + repaso_lote(payloads)
 
 
 def words(text):
@@ -1033,8 +1149,11 @@ def validate_block(p, x, legado=False):
     # Los títulos de los afines también son nombres: una saga cuya sinopsis cita el otro volumen no es copia.
     names = [evidence.get('titulo', ''), *evidence.get('autores', []),
              *(f for t in (p.get('afines_ids') or {}) for f in title_forms(t))]
-    if ngrams(text, names=names) & ngrams(source, names=names):
-        errors.append(f'copia {COPY_WORDS} palabras seguidas de la sinopsis')
+    if copiadas := ngrams(text, names=names) & ngrams(source, names=names):
+        # Con la frase: «copia de la sinopsis» a secas se corregía a ciegas (450 devoluciones en 150 correcciones, 25/12).
+        w = words(text)
+        frase = next((' '.join(w[i:i + COPY_WORDS]) for i in range(len(w)) if tuple(w[i:i + COPY_WORDS]) in copiadas), '')
+        errors.append(f'copia {COPY_WORDS} palabras seguidas de la sinopsis' + (f' («{frase}»)' if frase else ''))
     numbers = set(re.findall(r'\d+', text)) - set(re.findall(r'\d+', cited + ' ' + own))
     if numbers:
         errors.append('cifras sin respaldo: ' + ', '.join(sorted(numbers)))
@@ -1118,7 +1237,13 @@ def validate_text(p, t):
         problems = validate_block(p, x)
         if not problems and (gastada := APERTURA_GASTADA.match(x['texto'].strip())):
             problems = [f'empieza con una fórmula gastada («{gastada.group(0)}»): abre con el dato propio de este libro']
-        if not problems and (comodin := INTERCAMBIABLE.search(x['texto'])):
+        if not problems and x['modulo'] == 'para_quien' and not NOMBRA_LECTOR.search(x['texto']):
+            problems = ['no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama']
+        if not problems and x['modulo'] != 'edad_y_formato' and abre_con_paginas(x['texto']):
+            problems = ['abre con el número de páginas: empieza por lo que cuenta o enseña el libro']
+        # Un cuento sobre el transporte, o con una mochila en la trama, sí puede decirlo.
+        if (not problems and (comodin := INTERCAMBIABLE.search(x['texto']))
+                and comodin.group(0).lower() not in p['evidencias'].get('sinopsis_editorial', '').lower()):
             problems = [f'«{comodin.group(0)}» vale para cualquier libro o es un descarte obvio: usa un dato propio de este']
         if not problems and (ficha := FICHA_FUENTE.search(sin_titulos(p, x['texto'])) or FECHA_ISO.search(x['texto'])
                              or MOVIL_PLANTILLA.search(x['texto'])):
@@ -1203,7 +1328,7 @@ def save_results(payloads, rows, state, out=OUT, origen='chatgpt-web'):
             rejected += 1
             continue
         record = {'id': p['id'], 'familia': p['familia'], 'bloques': blocks,
-                  'descartados': errors, 'version': VERSION, 'fuente_hash': h, 'origen': origen}
+                  'descartados': errors, 'version': VERSION, 'encargo': ENCARGO, 'fuente_hash': h, 'origen': origen}
         write_json(out / (p['id'] + '.json'), record)
         saved += 1
     return saved, rejected
@@ -1372,6 +1497,21 @@ HINTS = (  # motivo del validador -> instrucción concreta para la corrección
 )
 
 
+def citar_lo_usado(p, x):
+    """Añade al bloque la evidencia que ya usa y no citó: un nombre o una cifra que sí está en los datos de su libro. Es
+    un olvido de forma, no un dato inventado, y devolverlo costaba otro turno. Lo que no está en ninguna se rechaza igual."""
+    keys, texto, evidence = x.get('evidencias'), x.get('texto'), p['evidencias']
+    if not isinstance(keys, list) or not isinstance(texto, str) or any(k not in evidence for k in keys):
+        return
+    usado = {m.group(0).lower() for m in re.finditer(r'[A-ZÁÉÍÓÚÑ][\wáéíóúñü]+|\d+', texto)}
+    faltan = usado - set(words(' '.join(as_text(evidence[k]) for k in keys)))
+    for k, v in evidence.items():
+        if faltan and k not in keys and (halla := faltan & set(words(as_text(v)))):
+            if any(h.isdigit() or len(h) > 3 for h in halla):
+                keys.append(k)
+                faltan -= halla
+
+
 def absorb(payloads, fichas, rows, improving=False):
     """Funde un turno en las fichas: el bloque nuevo sustituye al del mismo módulo si el anterior no pasaba el
     control o, en el turno de mejora, si el nuevo también pasa y es más completo."""
@@ -1386,6 +1526,7 @@ def absorb(payloads, fichas, rows, improving=False):
         for x in r['bloques']:
             if not isinstance(x, dict):
                 continue
+            citar_lo_usado(p, x)
             i = next((k for k, y in enumerate(blocks) if y.get('modulo') == x.get('modulo')), None)
             if i is None:
                 blocks.append(x)
@@ -1406,7 +1547,7 @@ def repair_message(payloads, fichas):
         _, errors = validate_text(p, fichas[p['id']])
         if 'módulo no permitido' in ' '.join(errors):
             errors.append('módulos permitidos: ' + ', '.join(m['modulo'] for m in p['modulos_permitidos']))
-        lines += [f"- {p['id']}: {e}" for e in errors]
+        lines += [f"- {p['id']}: {e}" for e in (motivos_utiles(errors) if errors else ())]
         hints += [h for key, h in HINTS for e in errors if key in e]
     if not lines:
         return None
@@ -1437,29 +1578,47 @@ def repair_reasons(message):
 
 def improve_message(payloads, fichas):
     """Turno de mejora: los bloques válidos pero escuetos se piden más concretos; None si no hay ninguno."""
-    lines = []
+    lines, escuetos = [], 0
     for p in payloads.values():
         blocks, _ = validate_text(p, fichas.get(p['id'], {'id': p['id'], 'bloques': []}))
-        lines += [f"- {p['id']} / {x['modulo']}: «{x['texto']}»" for x in blocks if len(x['texto']) < SHORT_BLOCK]
-    if not lines:
+        cortos = [f"- {p['id']} / {x['modulo']}: «{x['texto']}»" for x in blocks if len(x['texto']) < SHORT_BLOCK]
+        lines += cortos
+        escuetos += bool(cortos)
+    if not lines or escuetos < MEJORA_DESDE * len(payloads):
         return None
     return ('Estos bloques pasan el control pero son escuetos. Reescríbelos más concretos y útiles para decidir, con datos de las '
             'evidencias de su libro (puedes citar más claves de evidencias), de 2 a 4 frases y con las mismas reglas:\n' + '\n'.join(lines)
             + '\n\nResponde con un único bloque ```json {"fichas": [...]} que traiga solo esas fichas y esos bloques.')
 
 
-def converse(payloads, state, port, wait_min, send=chat):
+def converse(payloads, state, port, wait_min, send=chat, siguiente=None):
     """Consulta de un lote en un único chat: respuesta, hasta REPAIR_TURNS correcciones con los motivos del
-    validador y un turno final de mejora. Devuelve las fichas fundidas; validate_text decide al guardar."""
+    validador y un turno final de mejora. Devuelve las fichas fundidas; validate_text decide al guardar.
+
+    `siguiente(fichas)` recibe las del lote terminado, las guarda y da los payloads del siguiente (o None): va en la misma
+    conversación, sin cerrar ni abrir nada y sin repetir las reglas. Se devuelven solo las fichas del último lote abierto."""
     by_id = {p['id']: p for p in payloads}
-    fichas, phase = {}, {'mejora': 0, 'pedido': None}
-    ids = ', '.join(by_id)
+    fichas, phase = {}, {'mejora': 0, 'pedido': None, 'desde': 0}
 
     def follow_up(answer, n):
+        message = del_lote(answer, n - phase['desde'])
+        if message or siguiente is None:
+            return message
+        nuevos = siguiente(list(fichas.values()))
+        by_id.clear()
+        fichas.clear()
+        if not nuevos:
+            return None
+        by_id.update({p['id']: p for p in nuevos})
+        phase.update(mejora=0, pedido=None, desde=n)
+        print('  otro lote en la misma conversación', flush=True)
+        return prompt_siguiente(nuevos, state)
+
+    def del_lote(answer, n):
         rows = extract_json(answer or '')
         if rows is None:
             return None if n > REPAIR_TURNS else (
-                'Devuelve otra vez la respuesta completa: un único bloque ```json con {"fichas": [...]} y estos id: ' + ids)
+                'Devuelve otra vez la respuesta completa: un único bloque ```json con {"fichas": [...]} y estos id: ' + ', '.join(by_id))
         absorb(by_id, fichas, rows, improving=bool(phase['mejora']))
         message = repair_message(by_id, fichas) if not phase['mejora'] and n <= REPAIR_TURNS else None
         if message and message == phase['pedido']:
@@ -1562,10 +1721,11 @@ def consult_batch(payloads, state, args):
 def consult_with_fallback(payloads, state, args):
     primary = getattr(args, 'send', None)
     args.origen_lote = getattr(primary, 'origen', 'chatgpt-web')
+    seguir = {'siguiente': args.siguiente} if getattr(args, 'siguiente', None) else {}
     try:
         if primary:
-            return converse(payloads, state, args.port, args.wait_min, send=primary)
-        return converse(payloads, state, args.port, args.wait_min)
+            return converse(payloads, state, args.port, args.wait_min, send=primary, **seguir)
+        return converse(payloads, state, args.port, args.wait_min, **seguir)
     except Exception as exc:  # noqa: BLE001 - respaldo solo ante fallo, nunca ante rechazo del validador
         fallback = getattr(args, 'respaldo_send', None)
         if fallback is None:
@@ -2035,8 +2195,9 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     published_opinions = tree / 'data/reading-classification-gpt.json'
     # Los carriles (Copilot, Gemini, Meta) pasan --out como texto y guardan su opinión en out/clasificacion.opiniones,
     # no en CLASIFICACION: hasta el 22/12 nadie la publicaba (unas 10 000 opiniones en local). Se juntan las dos.
-    local = {**read_json(out / 'clasificacion.opiniones', {}), **read_json(CLASIFICACION, {})}
-    merged = {**read_json(published_opinions, {}), **{i: o for i, o in local.items() if i in books}}
+    merged = read_json(published_opinions, {})
+    for origen in (out / 'clasificacion.opiniones', CLASIFICACION):  # campo a campo: una opinión antigua no borra tono y temas
+        merged.update({i: {**merged.get(i, {}), **o} for i, o in read_json(origen, {}).items() if i in books})
     if merged != read_json(published_opinions, {}):
         write_json(published_opinions, dict(sorted(merged.items())))
     # Fichas de autor (scripts/reading-author-texts.py): se revalidan con los datos de main antes de copiarlas.
@@ -2316,6 +2477,82 @@ def start_publish():
                                 stderr=log, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
 
 
+class Lotes:
+    """El lote abierto de un carril: lo toma de la cola con sus reservas, lo guarda y lo suelta. `siguiente` encadena
+    LOTES_POR_CHAT en la misma conversación (25/12: cada lote abría pestaña, repetía 12.000 caracteres de reglas y cerraba)."""
+
+    def __init__(self, args, out, state, state_path, origen, dueno, deadline):
+        self.args, self.out, self.state, self.state_path = args, out, state, state_path
+        self.origen, self.dueno, self.deadline = origen, dueno, deadline
+        self.data = self.seen = self._renovar = None
+        self.books, self.payloads, self.parked, self.cola = [], [], set(), []
+        self.cola_de, self.cola_hora = None, 0.0
+        self.done = self.lotes = self.guardados = self.sin_publicar = self.en_chat = 0
+
+    def abrir(self):
+        """Payloads del siguiente lote, ya reservado, o None si no hay libros libres."""
+        args = self.args
+        for _ in range(3):  # otro bucle pudo guardar justo esos libros entre el cálculo de la cola y la reserva
+            if self.cola_de is not self.data or not self.cola or time.time() - self.cola_hora > COLA_VALE_S:
+                cola = pending(self.data, out=self.out, state=self.state)
+                if getattr(args, 'desde_final', False):  # un segundo bucle (API) recorre la cola al revés sin pisar al primero
+                    cola.reverse()
+                self.cola, self.cola_de, self.cola_hora = de_mi_parte(cola, getattr(args, 'parte', None)), self.data, time.time()
+            cola = self.cola
+            books = next_batch(cola, self.parked, args.batch, out=self.out,
+                               agrupar_autor=getattr(args, 'agrupar_autor', False), dueno=self.dueno)
+            if not books:
+                return None
+            self.books = books
+            self._renovar = mantener_reservas(self.out, [b['id'] for b in books])
+            self._renovar.__enter__()
+            vivos = {b['id'] for b in pending(self.data, out=self.out, state=self.state, only={b['id'] for b in books})}
+            if quedan := [b for b in books if b['id'] in vivos]:
+                self.payloads = cabe_en_el_chat([payload(self.data, b) for b in quedan], self.state,
+                                                getattr(getattr(args, 'send', None), 'max_chars', None))
+                return self.payloads
+            self.cola = []  # los hizo otro carril desde que se calculó: se vuelve a mirar
+            self.soltar()
+        return None
+
+    def soltar(self):
+        if not self.books:
+            return
+        self._renovar.__exit__(None, None, None)
+        marcar_afinidad(self.out, self.books, self.dueno)  # antes de liberar: el autor no queda libre ni un instante
+        liberar(self.out, [b['id'] for b in self.books])
+        self.books, self.payloads = [], []
+
+    def guardar(self, rows):
+        saved, rejected = save_results(self.payloads, rows, self.state, out=self.out,
+                                       origen=getattr(self.args, 'origen_lote', self.origen))
+        n = len(self.payloads)
+        hechos = {p['id'] for p in self.payloads}  # guardado o devuelto, no se repite hasta la próxima cola
+        self.cola = [b for b in self.cola if b['id'] not in hechos]
+        self.soltar()
+        write_json(self.state_path, self.state)
+        self.done += n
+        self.sin_publicar += saved
+        self.lotes, self.guardados = self.lotes + 1, self.guardados + saved
+        print(f'Lote de {n}: {saved} guardados, {rejected} rechazados', flush=True)
+
+    def refrescar(self):
+        if self.args.refresh_data:
+            try:
+                self.data, self.seen = refreshed_catalogue(self.data, self.seen)
+            except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError) as exc:  # p. ej. la publicación tiene la referencia bloqueada
+                print(f'Catálogo sin refrescar: {exc}', flush=True)
+
+    def siguiente(self, rows):
+        """Lo llama la conversación al acabar un lote: lo guarda y da otro, o None para cerrarla."""
+        self.guardar(rows)
+        self.en_chat += 1
+        if self.en_chat >= LOTES_POR_CHAT or time.time() > self.deadline or self.done >= self.args.max_books:
+            return None
+        self.refrescar()
+        return self.abrir()
+
+
 def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     provider = getattr(args, 'proveedor', 'chatgpt')
     state_path = getattr(args, 'estado', None) or (
@@ -2325,10 +2562,9 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     if state is None:
         state = read_json(STATE, {})
     data = cargar_catalogo(ROOT / 'data/reading-catalogue.json')
-    seen = None  # id del catálogo de main ya leído
     catalogue.index_categories(data)
     deadline = time.time() + args.hours * 3600
-    done = since_publish = owed = 0
+    since_publish = owed = 0
     publishing, last, retry_at = None, '', 0
     # 24/12: la hora publicada y los textos guardados sin publicar sobreviven al proceso (cuelgue, relanzo o arranque
     # tardío); antes empezaban en vacío y lo guardado antes de morir no contaba para la siguiente hora fija.
@@ -2336,10 +2572,10 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     if pub_path:
         last, since_publish = leer_publicacion(pub_path)
     pub_saved = (last, since_publish)
-    streak, parked = {}, set()
+    streak = {}
     salir = getattr(args, 'salir_sin_cupo', False)
     cada = getattr(args, 'intercalar', 0) or 0
-    lotes = guardados = fallidos = 0
+    fallidos = intercalado = 0
     out = getattr(args, 'out', None) or OUT
     WORN['dir'], WORN['at'] = out, 0.0
     args.send = None
@@ -2368,7 +2604,10 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     origen = args.send.origen if args.send else 'chatgpt-web'
     WORN['origen'] = None if provider == 'enrutador' else origen
     dueno = f"{getattr(args, 'origen_lote', origen)}:{getattr(args, 'worker_id', None) or os.getpid()}"
-    while time.time() < deadline and done < args.max_books:
+    lote = Lotes(args, out, state, state_path, origen, dueno, deadline)
+    lote.data = data
+    args.siguiente = None if getattr(args, 'respaldo_proveedores', False) else lote.siguiente
+    while time.time() < deadline and lote.done < args.max_books:
         now = datetime.now(ZoneInfo('Europe/Madrid'))
         if publishing is not None and publishing.poll() is not None:
             print(f'Publicación terminada ({publishing.returncode})', flush=True)
@@ -2388,54 +2627,40 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
         if pub_path and (last, since_publish + (owed if publishing is not None else 0)) != pub_saved:
             pub_saved = (last, since_publish + (owed if publishing is not None else 0))
             guardar_publicacion(pub_path, *pub_saved)
-        cola = pending(data, out=out, state=state)
-        if getattr(args, 'desde_final', False):  # un segundo bucle (API) recorre la cola al revés sin pisar al primero
-            cola.reverse()
-        cola = de_mi_parte(cola, getattr(args, 'parte', None))
-        books = next_batch(cola, parked, args.batch, out=out,
-                           agrupar_autor=getattr(args, 'agrupar_autor', False), dueno=dueno)
-        if books:
-            reserved_ids = [b['id'] for b in books]
+        lote.en_chat, antes = 0, lote.lotes
+        if payloads := lote.abrir():
             try:
-                with mantener_reservas(out, reserved_ids):
-                    # Otro bucle pudo guardar entre el cálculo de cola y nuestra reserva.
-                    still_pending = {b['id'] for b in pending(data, out=out, state=state, only=set(reserved_ids))}
-                    books = [b for b in books if b['id'] in still_pending]
-                    if not books:
-                        continue
-                    payloads = cabe_en_el_chat([payload(data, b) for b in books], state,
-                                               getattr(getattr(args, 'send', None), 'max_chars', None))
-                    rows = consult_batch(payloads, state, args)
-                    if rows is not SIN_SESION and rows is not None:
-                        saved, rejected = save_results(payloads, rows, state, out=out,
-                                                       origen=getattr(args, 'origen_lote', origen))
+                rows = consult_batch(payloads, state, args)
+                ids = [b['id'] for b in lote.books]
+                if ids and rows is not SIN_SESION and rows is not None:
+                    lote.guardar(rows)
             finally:
-                marcar_afinidad(out, books, dueno)  # antes de liberar: el autor no queda libre ni un instante
-                liberar(out, reserved_ids)
+                lote.soltar()
+            since_publish += lote.sin_publicar
+            lote.sin_publicar = 0
             if rows is SIN_SESION:
                 if salir:
                     print(f'Sin cupo o sin sesión: cambio de IA (vuelve en {getattr(args, "espera_s", 0) // 60:.0f} min)', flush=True)
                     return SALIDA_SIN_CUPO
                 continue
             if rows is None:
-                streak = note_failure([b['id'] for b in books], streak, parked)
+                if lote.lotes > antes:  # la conversación ya había dado lotes buenos: no es una IA que falla seguido
+                    fallidos = 0
+                streak = note_failure(ids, streak, lote.parked)
                 fallidos += 1
                 if salir and fallidos >= SIN_FRUTO_LOTES - 1:
                     print(f'{fallidos} lotes seguidos fallidos: cambio de IA', flush=True)
                     return SALIDA_SIN_FRUTO
                 continue
             streak, args.ocioso = {}, 0
-            write_json(state_path, state)
-            done += len(books)
-            since_publish += saved
-            print(f'Lote de {len(books)}: {saved} guardados, {rejected} rechazados', flush=True)
-            lotes, guardados, fallidos = lotes + 1, guardados + saved, 0
-            if salir and lotes >= SIN_FRUTO_LOTES and not guardados:
-                print(f'{lotes} lotes sin guardar nada: cambio de IA', flush=True)
+            fallidos = 0
+            if salir and lote.lotes >= SIN_FRUTO_LOTES and not lote.guardados:
+                print(f'{lote.lotes} lotes sin guardar nada: cambio de IA', flush=True)
                 return SALIDA_SIN_FRUTO
-            if cada and lotes % cada == 0:
-                ficha_intercalada(args, out, data)
-        elif cola:  # todo lo pendiente lo tienen reservado otros bucles: se espera a que acaben o caduque la reserva
+            if cada and lote.lotes - intercalado >= cada:
+                intercalado = lote.lotes
+                ficha_intercalada(args, out, lote.data)
+        elif lote.cola:  # todo lo pendiente lo tienen reservado otros bucles: se espera a que acaben o caduque la reserva
             esperar(args, 60)
         elif not args.refresh_data:
             # revisión de #1612: sigue vivo el reintento de una aplazada, o hay textos (de una fallida) para la próxima hora fija
@@ -2446,11 +2671,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
             break
         elif autor_si_vacio(args, out) is None:  # sin pendientes se esperan los libros nuevos que traiga la ingesta
             esperar(args, 600)
-        if args.refresh_data:
-            try:
-                data, seen = refreshed_catalogue(data, seen)
-            except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError) as exc:  # p. ej. la publicación tiene la referencia bloqueada
-                print(f'Catálogo sin refrescar: {exc}', flush=True)
+        lote.refrescar()
     if pub_path and (last, since_publish + (owed if publishing is not None else 0)) != pub_saved:
         guardar_publicacion(pub_path, last, since_publish + (owed if publishing is not None else 0))
     if publishing is not None:

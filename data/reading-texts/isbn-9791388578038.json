@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en la métrica tradicional y la literatura clásica. Sus 510 páginas y su composición en endecasílabos se ajustan menos a quienes buscan una lectura breve o prefieren la narrativa en prosa.",
+      "texto": "Sancho y don Quijote dialogan aquí en la segunda parte cervantina, con menos aventuras que en la primera y más contraste entre sus miradas. Ángel Hernández Expósito firma estas 510 páginas para lectores adultos interesados en cómo el escudero pierde fe en las promesas y el caballero recupera cordura.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Este volumen de 510 páginas se presenta en tapa blanda. Su extensión permite plantear una lectura repartida en varias sesiones, mientras que el soporte impreso facilita marcar versos y consultar pasajes anteriores.",
+      "modulo": "encaje_documentado",
+      "texto": "Dentro de los clásicos, la lectura se apoya en razonamientos frecuentes entre caballero y escudero y en la evolución psicológica de ambos. La frustración de don Quijote al recobrar el juicio convive con el alivio de llegar, por fin, a puerto seguro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Don quijote en endecasílabos Tomo I comparte con este libro la autoría de Ángel Hernández Expósito y el empleo de endecasílabos. La diferencia entre ambos reside en el volumen que identifica cada título: Tomo I y Tomo II, respectivamente.",
+      "texto": "Don quijote en endecasílabos Tomo I comparte autor y proyecto sobre Cervantes, pero corresponde a la parte anterior de la historia. Estuche Obras completas Miguel de Cervantes (Biblioteca clásica básica RAE) reúne la obra cervantina en ediciones de la Real Academia Española, mientras este tomo se centra solo en la segunda parte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388578021"
+        "isbn-9791388578021",
+        "isbn-9788467084214"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "131cff8eb8e5a487",
-  "origen": "chatgpt-web"
+  "fuente_hash": "67b699303fbd0249",
+  "origen": "meta-web"
 }

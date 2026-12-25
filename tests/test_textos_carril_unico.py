@@ -1,4 +1,4 @@
-"""24/12/2026 (David): una sola IA a la vez escribiendo fichas, con relevo cuando se queda sin cupo, y lo próximo antes."""
+"""Carriles de textos: cada IA en su proceso, todas a la vez si hay memoria (25/12/2026, David), y lo próximo antes."""
 import importlib.util
 import sys
 import types
@@ -21,6 +21,57 @@ def cargar(nombre, rel):
 
 
 rt = cargar('rt_carril_unico', 'scripts/reading-texts.py')
+
+
+@pytest.fixture(autouse=True)
+def con_memoria(monkeypatch):
+    monkeypatch.setattr(cu.servir, '__defaults__', (*cu.servir.__defaults__[:-1], lambda: 8000))
+
+
+class Hijo:
+    def __init__(self, cmd):
+        self.ia = next(x for x in cmd if x.startswith('--ia=')).split('=')[1]
+        self.fin, self.pid = None, 0
+
+    def poll(self):
+        return self.fin
+
+    def wait(self, timeout=None):
+        self.fin = 0
+        return 0
+
+
+def test_todas_las_ia_a_la_vez_y_la_que_cae_se_relanza(tmp_path):
+    reloj, lanzados, vivos = [0.0], [], []
+
+    def dormir(s):
+        reloj[0] += s
+        vivos.append(sum(h.poll() is None for h in lanzados))
+        if 300 < reloj[0] < 320:
+            lanzados[1].fin = 1
+    cu.supervisar(types.SimpleNamespace(hasta=0.5, out=tmp_path), lanzar=lambda cmd, **k: lanzados.append(Hijo(cmd)) or lanzados[-1],
+                  reloj=lambda: reloj[0], dormir=dormir)
+    assert max(vivos) == len(cu.IAS) == 4
+    assert [h.ia for h in lanzados] == nombres(cu.IAS) + [cu.IAS[1].nombre]
+
+
+def test_sin_memoria_no_se_abre_otro_turno_y_al_haberla_si(tmp_path, monkeypatch):
+    monkeypatch.setattr(cu, 'LOCAL', tmp_path)
+    monkeypatch.setattr(cu, 'Control', lambda puerto: types.SimpleNamespace(remaining=lambda: 0))
+    reloj, visto = [0.0], []
+
+    def turno(ia, out, horas):
+        visto.append(reloj[0])
+        reloj[0] += 3600
+        return 0
+    cu.servir(types.SimpleNamespace(hasta=1, out=tmp_path), ias=cu.IAS[1:2], turno=turno, reloj=lambda: reloj[0],
+              dormir=lambda s: reloj.__setitem__(0, reloj[0] + s), memoria=lambda: 300 if reloj[0] < 600 else 2000)
+    assert visto == [600]
+
+
+def test_memoria_libre_se_puede_leer():
+    libre = cu.memoria_libre_mb()
+    assert libre is None or libre > 0
 
 
 def nombres(ias):
@@ -52,7 +103,7 @@ def test_los_fallos_repetidos_descansan_cada_vez_mas_y_un_turno_bueno_lo_borra()
     assert cu.anotar(ia, 0, pausas, 0) == 0 and not pausas
 
 
-def test_nunca_hay_dos_ia_a_la_vez_y_si_todas_descansan_espera(tmp_path, monkeypatch):
+def test_un_carril_con_varias_ia_las_turna_y_si_todas_descansan_espera(tmp_path, monkeypatch):
     monkeypatch.setattr(cu, 'LOCAL', tmp_path)
     monkeypatch.setattr(cu, 'Control', lambda puerto: types.SimpleNamespace(remaining=lambda: 0))
     reloj, visto, activos = [0.0], [], []
@@ -110,7 +161,7 @@ def test_presente_y_futuro_antes_que_pasado():
               libro('hace20', '2026-12-04'), libro('noviembre', '2026-11-01'), libro('sin', None),
               libro('mudo', '2026-10-01', sinopsis=None), libro('mudo-manana', '2026-12-26', sinopsis=None)]
     orden = sorted(libros, key=lambda b: rt.urgencia(b, hoy), reverse=True)
-    assert [b['id'] for b in orden] == ['manana', 'hace20', 'marzo', 'mudo-manana', 'noviembre', 'viejo', 'sin', 'mudo']
+    assert [b['id'] for b in orden] == ['manana', 'hace20', 'marzo', 'noviembre', 'viejo', 'sin', 'mudo-manana', 'mudo']
 
 
 def test_agrupar_por_autor_no_adelanta_libros_viejos():
@@ -123,7 +174,7 @@ def test_agrupar_por_autor_no_pierde_ningun_grupo():
     hoy = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     cola = [libro('con', hoy, 'A'), libro('sin', hoy, 'B', sinopsis=None), libro('viejo', '2010-01-01', 'C'),
             libro('viejo-sin', '2010-01-01', 'D', sinopsis=None)]
-    assert [b['id'] for b in rt.next_batch(cola, set(), 4, agrupar_autor=True)] == ['con', 'sin', 'viejo', 'viejo-sin']
+    assert [b['id'] for b in rt.next_batch(cola, set(), 4, agrupar_autor=True)] == ['con', 'viejo', 'sin', 'viejo-sin']
 
 
 def test_el_bucle_sale_en_vez_de_dormir(monkeypatch):
@@ -235,6 +286,7 @@ def test_resenas_entre_turnos_una_vez_por_hora_y_publican_una_vez_al_dia(tmp_pat
     ahora[0] += 3600
     assert [a for a, _ in cu.Resenas(tmp_path / 'r.json', lanzar=lambda a, p: 0, reloj=lambda: ahora[0]).paso(9999)] == [
         'escanear', 'transformar']  # ya publicado hoy, también tras reiniciar
+    assert cu.Resenas(tmp_path / 'r.json', lanzar=lambda a, p: 0, reloj=lambda: ahora[0]).paso(9999) == []  # la hora también sobrevive
     assert cu.Resenas(tmp_path / 'x.json', lanzar=lambda a, p: 0, reloj=lambda: ahora[0]).paso(60) == []  # no cabe
 
 

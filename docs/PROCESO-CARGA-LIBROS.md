@@ -1,0 +1,142 @@
+# Proceso de carga de libros
+
+Documento maestro, acordado con David el 25/12/2026. Si el código y este documento no coinciden, uno de los dos está mal: se corrige en la misma PR.
+
+**Idea:** Amazon se lee una vez y se guarda entero. La carga no busca libros: publica los que ya están leídos.
+
+| Fase | Qué hace | Estado (25/12/2026) |
+|---|---|---|
+| 1. Listado | Recorre Amazon cada día, por categoría y fecha, y apunta todos los libros | Funciona |
+| 2. Ficha | Abre uno a uno los libros que faltan en la web y guarda la página entera | Funciona |
+| 3. Publicar | Sube los libros leídos que cumplen las reglas de entrada | Programada; falta verla en una carga real |
+| 4. Actualizar | Cambia en la web solo el dato que ha cambiado | Funciona por lotes; falta que sea dato a dato |
+| 5. Textos | La IA escribe el texto propio con la ficha guardada | Funciona aparte; falta darle la ficha guardada |
+
+## Qué libros entran
+
+Se decide en el PC, antes de la carga. A Actions solo llegan los libros en estado `leido`.
+
+| Caso | Estado | Qué se hace |
+|---|---|---|
+| En español, con editorial y con portada | `leido` | Se publica, tenga el ISBN del país que tenga |
+| Amazon pone la imagen gris de «no disponible» | `sin_portada` | No se publica. Se vuelve a abrir cuando el listado diario ya traiga portada |
+| Autopublicado: lo dice su editorial (KDP, Lulu, Círculo Rojo…, o el propio autor) o su ISBN (978-84-09) | `autopublicado` | No se publica |
+| Amazon no dice la editorial | `espera` | No se publica todavía. Se relee cada 7 días y entra si aparece |
+| Sin edición en español | `otro_idioma` | No se publica. Se guarda para un futuro catálogo aparte en ese idioma |
+| No es un libro de lectura (agendas, cuadernos, colorear), o la ficha es de otro ISBN | `descartado` | No se publica |
+| Falta título, autor, fecha o ISBN | `espera` | Se relee al día siguiente |
+| Amazon no mostró la página | `error` | Se reintenta al día siguiente |
+
+De todos los que se abren se conserva la ficha. Los que ya se ven autopublicados o agendas en el listado no se abren.
+
+Orden (David, 25/12): primero lo que sale de hoy a 7 días; después, semana a semana; al final, lo salido en los 7 últimos días. Dentro de cada semana, antes los que ya tienen portada.
+
+## Fase 1. Listado diario
+
+El lector abre cada categoría de Libros de amazon.es, en español y por fecha.
+
+| Dato de la tarjeta | Dónde se usa |
+|---|---|
+| ISBN o ASIN | Identifica el libro |
+| Título, autores, fecha y portada | Tarjeta y ficha |
+| Formatos, precio y precio recomendado | Precio, descuento, botones de compra y filtro «Formato y precio» |
+| Valoración y número de opiniones | Tarjeta, ficha y «Mejor valorados» |
+| «Más vendido» y su categoría | Distintivo de la tarjeta |
+| Categoría recorrida | Género y subgénero |
+| Edad | Infantil y juvenil |
+| Incluido en Kindle Unlimited o Audible | Ficha («Incluido en Kindle Unlimited», con el enlace de prueba) y filtro. En la tarjeta no (David, 25/12). Si en 45 días no se vuelve a ver, se quita |
+| Segunda mano desde | No se enseña (David, 25/12) |
+
+No se guarda: entrega, Prime, cuotas, promociones y anuncios.
+
+## Fase 2. Ficha del libro
+
+Entran los libros del listado que salen de hoy en adelante, o salieron en los 7 últimos días, y no están en la web.
+
+| Dato de la página | Dónde se ve en la web |
+|---|---|
+| Título, autores, traductor e ilustrador | Tarjeta, ficha y «Más datos de la edición» |
+| Sinopsis | Ficha, tal cual la da la editorial. Si falta, la busca aparte el trabajo «Sinopsis pendientes» (ver abajo) |
+| Editorial, fecha y páginas | Ficha |
+| Idioma e ISBN | «Más datos de la edición» |
+| Peso y medidas | «Más datos de la edición» |
+| Categorías | Género, subgénero y público |
+| Puestos en más vendidos | «Más datos de la edición» |
+| Saga y número | Orden de lectura y «Siguiente» |
+| Edad de lectura | Infantil y juvenil |
+| Precio y disponibilidad de cada formato | Botones de compra. Lo que solo venden terceros no se enlaza |
+| Comprados juntos y «también compraron» | Los primeros de «También te puede interesar» |
+| «También vieron» y relacionados | Completan «También te puede interesar» |
+| Página del autor | Se abre a continuación: foto, biografía y todos sus libros, para su ficha de autor |
+| Biografía del autor | Material para que la IA escriba su texto; no se copia |
+| Reseñas y «Los clientes dicen» | Material para la IA; no se copian |
+| Reparto de estrellas (5 a 1) | No se enseña (David, 25/12): bastan la nota y el número de opiniones |
+| La misma obra en otros idiomas | Banderas en la portada (3 como mucho y «+N»), filtro «Traducido a» y ediciones dentro de la ficha. Orden: catalán, gallego, euskera, inglés, francés, italiano y el resto (`scripts/idiomas_libro.py`) |
+| Imágenes interiores, láminas de la editorial y vídeos | No se enseñan: pesan y no ayudan a posicionar. El texto de las láminas sirve a la IA |
+| Otros libros del autor | Carrusel en la ficha y lista en la página del autor |
+
+**Ritmo:** 3 de cada 4 turnos del lector son para los libros que faltan; el resto, para autores y actualizaciones. No se sube más porque Amazon lo frena.
+
+**Sinopsis pendientes** (`reading-sinopsis.yml`, cada noche): pide a todostuslibros la de todos los libros que no la tienen, sin ocupar el turno de la carga, y las guarda en `sinopsis.json` (rama `catalogo-estado`). La carga siguiente las coloca todas de golpe, también en los libros nuevos.
+
+No se guarda: patrocinados, historial de navegación, entrega y garantías.
+
+Un dato que no conocemos no para nada: se apunta en `campos-nuevos.json` (y en `amazon-fichas.json`) con un ejemplo, para revisarlo a mano.
+
+De los libros relacionados solo se enlazan los que están en la web. Se añaden en la publicación siguiente a la del libro.
+
+## Fase 3. Publicar
+
+1. El lector sube cada hora los libros en estado `leido` a `amazon-fichas.json` (rama `catalogo-estado`), sin opiniones ni biografías porque la rama es pública.
+2. La carga los pasa al formato de la web con las reglas de títulos, autores, categorías y obras repetidas.
+3. Un libro que falla se aparta con su motivo y no para a los demás. Si lo que falla es una prueba del código y no un libro, se avisa y la carga sigue.
+4. Se abre la PR, se prueba una sola vez, se fusiona y se despliega.
+
+Una carga que se corta deja sus libros guardados en una rama `automation/reading-datos-*`. La siguiente recoge todas las que haya, las junta en una y las publica en un solo viaje: comprobar el catálogo cuesta más de una hora, con 60 libros o con 700. Si un libro está en varias, vale el dato más reciente.
+
+Si hay una carga esperando, los trabajos de autores y precios guardan lo suyo y le ceden el turno.
+
+Si el PC lleva más de 3 días sin subir fichas, la carga avisa y busca como antes.
+
+## Fase 4. Actualizar
+
+El listado del día se compara con el anterior. Si en un libro publicado cambia el precio, la valoración, la fecha, la portada o un formato, se cambia ese dato. Los libros nuevos pasan a la fase 2.
+
+## Fase 5. Textos
+
+La IA escribe «Para quién es» y el resto del texto propio a partir de la sinopsis. Un libro se publica sin esperar a su texto, y entra en la cola de la IA cuando tiene sinopsis: sin ella no se le pide texto, porque solo podría repetir el título y las páginas.
+
+En la misma respuesta la IA da también:
+
+| Dato | Para qué |
+|---|---|
+| Género, público y temporada | Segunda opinión sobre la clasificación de Amazon |
+| Tono (uno o dos de 12) y temas (de dos a cuatro) | Juntar libros parecidos. Se guardan y no se enseñan |
+
+La primera frase de «Para quién es» es la descripción que sale en Google. Solo en los textos escritos desde el 25/12/2026; el resto conserva la anterior hasta que se renueve.
+
+Escriben a la vez Meta, Gemini, ChatGPT y Copilot, cada una con lotes distintos y varios lotes por conversación. Primero los próximos lanzamientos, después lo ya publicado. Ritmo medido el 25/12: unos 800 libros por hora. Un Edge de la IA o del lector que pasa de 400 MB en su proceso gráfico se renueva solo (`scripts/edge_memoria.py`). Si el PC tiene menos de 1.300 MB libres, la IA espera. Los textos se publican a las 8, 14 y 21 h.
+
+La sinopsis de la editorial no se reescribe: se deja entera y se añade texto propio. Medido con Search Console (24/11 a 21/12, libros comparables de la web): con texto propio, 950 clics por mil fichas frente a 711; con la sinopsis entera, 30 impresiones por ficha frente a 20 sin ella. Son comparaciones, no un experimento.
+
+## Pendiente
+
+1. Ver la fase 3 en una carga real y comprobar los libros en la web.
+2. La carga que acabe sin publicar habiendo libros listos termina en rojo.
+3. Libros sin edición en español: recorrer también los listados de otros idiomas y guardarlos para un catálogo propio de cada idioma.
+4. Fase 4 dato a dato y fase 5 con la ficha guardada entera (opiniones, biografía), no solo con la sinopsis.
+5. Sinopsis que todostuslibros no tiene (4.979 el 25/12): las trae el lector de Amazon, que va por ellas empezando por los libros más cercanos.
+
+## Dónde está cada cosa
+
+- Listado: `scripts/amazon_listados.py`. Datos: `%LOCALAPPDATA%\amazon-listados-estado\fondo.jsonl`.
+- Ficha, reglas de entrada y estados: `scripts/amazon_fichas_completas.py`. Datos: `completas/` y `nuevos.json` en `%LOCALAPPDATA%\amazon-fichas-estado\reading-amazon-audit`. No se suben a git.
+- Publicar: `scripts/amazon_ficha_item.py` y `scripts/catalogo_amazon.py`. Se activa con `altas_de_fichas` en `data/reading-intake-config.json`.
+
+## Comprobado
+
+- 25/12/2026, fase 1: 73 tarjetas de 4 listados. Faltan en la web 1.380 libros, contando desde el 18/12.
+- 25/12/2026, fase 2: 30 libros de los que faltan. Los 30 con título, editorial, fecha, páginas y categorías; 29 con autor, 28 con sinopsis, 28 con precio y 22 con portada. Con las reglas de entrada: 5 se publican, 16 autopublicados, 7 sin portada, 1 en espera y 1 descartado.
+- 25/12/2026, inventario: 321 bloques distintos en 8 páginas enteras de libros muy diferentes. Todo lo que habla del libro se guarda, menos las fotos y vídeos que suben los clientes y la muestra de audio.
+- 25/12/2026, fase 3: 735 libros ya preparados esperaban en 10 ramas y cada carga recogía una.
+- 25/12/2026, fase 3, sin publicar: 12 fichas. 2 completas, 4 sin portada, 3 agendas o métodos de idiomas, 2 libros de texto y 1 sin género claro.

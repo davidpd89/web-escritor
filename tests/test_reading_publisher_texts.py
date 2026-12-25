@@ -1,6 +1,7 @@
 """Textos propios de editorial (scripts/reading-publisher-texts.py): validador, carga en el constructor y ficha del sello."""
 import importlib.util
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -134,6 +135,33 @@ class AmazonEvidenceTest(unittest.TestCase):
             m = rpt.amazon_market(Path(tmp))
             self.assertEqual(m, {'ranks': {'a': 7}, 'ratings': {'a': (4.5, 99)}})
             self.assertEqual(rpt.amazon_market(Path(tmp) / 'no'), {'ranks': {}, 'ratings': {}})
+
+
+class RepartoEntreIA(unittest.TestCase):
+    def test_no_repite_la_ficha_que_otra_ia_entrego_despues_de_leer_los_pendientes(self):
+        sellos = [{'slug': s, 'nombre': s} for s in ('entregada', 'vieja', 'libre')]
+        pedidas = []
+
+        def converse(p, *_a):
+            pedidas.append(p['slug'])
+            return {'slug': p['slug']}, []
+        with tempfile.TemporaryDirectory() as tmp:
+            out, state = Path(tmp) / 'out', Path(tmp) / 'state.json'
+            out.mkdir()
+            for slug, momento in (('entregada', 1100), ('vieja', 900)):  # la lista se lee en el segundo 1000
+                (out / (slug + '.json')).write_text('{}', encoding='utf-8')
+                os.utime(out / (slug + '.json'), (momento, momento))
+            rpt._PENDING.update(at=0.0, rows=[])
+            self.addCleanup(rpt._PENDING.update, at=0.0, rows=[])
+            with mock.patch.object(rpt, 'context', return_value=({}, [], sellos)), \
+                    mock.patch.object(rpt, 'pending', return_value=sellos), \
+                    mock.patch.object(rpt, 'payload', side_effect=lambda p, *_: {**p, 'libros_en_la_web': []}), \
+                    mock.patch.object(rpt, 'converse', side_effect=converse):
+                pedir = lambda: rpt.una_ficha(None, 1, 1, out, state, now=lambda: 1000)  # noqa: E731
+                self.assertTrue(pedir())
+                self.assertTrue(pedir())
+            self.assertEqual(pedidas, ['vieja', 'libre'])  # la caducada se renueva; la recién entregada no se repite
+            self.assertEqual(list((out / '.reservas').iterdir()), [])
 
 
 if __name__ == '__main__':

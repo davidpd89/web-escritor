@@ -1,49 +1,47 @@
 {
   "id": "isbn-9781000001556",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Revista salvaje 31 se presenta como una publicación periódica de carácter ensayístico vinculada editorialmente a la ciencia. Su identificación mediante el número 31 permite distinguir esta entrega de otros números de Revista Salvaje, con una autoría colectiva indicada como Varios autores.",
+      "texto": "Salvaje nº 31 es el número de invierno 2026, con Elvira Lindo de vuelta en Ademuz y Sabina Urraca siguiendo al tilacino. Quien lee crónica, fotografía y cómic en una misma revista encuentra esa mezcla en 120 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Revista salvaje 31 corresponde al invierno 2026 y cierra con un Salvajito invernal de María López Villodres ilustrado por Adrián Fuentes. Incluye cómic de Gerardo Vilches y Pablo Ríos sobre los gorriones de Mao, además de fotografías de Paisanaje.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Revista Salvaje publica Revista salvaje 31 en tapa blanda, con 120 páginas en castellano. La entrega está atribuida a Varios autores y tiene fecha de publicación 2026-11-26. Se trata de la edición impresa correspondiente al número 31 de la revista.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Ademuz, el Kalahari, Valdín y la comarca de Pinares aparecen como escenarios de piezas sobre herencia, regalo y reparto. El enfoque alterna memoria personal, como la de Elvira Lindo, con reportaje sobre frieiresas, corrales y montes que arden.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Revista de occidente 537: La locura del arte permite comparar Revista salvaje 31 con otra publicación colectiva organizada en entregas numeradas. La primera identifica el arte y la locura como asunto de su entrega, mientras que Revista salvaje 31 se vincula editorialmente a la ciencia y al ensayo. Ambas están atribuidas a Varios autores, pero anuncian enfoques temáticos diferentes.",
+      "texto": "Revista de occidente 546: Encuentros de Mexico y España también es un número de revista, pero organizado por el encuentro entre Mexico y España. Revista salvaje 31 se ordena en cambio por la riqueza que no cotiza, con tilacino, frieiresas y ju/'hoansi del Kalahari.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409821914"
+        "isbn-9788409930371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14268d8c83ecd736",
-  "origen": "copilot-web"
+  "fuente_hash": "832c1cdb90dcaf98",
+  "origen": "meta-web"
 }

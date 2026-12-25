@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "BIBLIOTECA DIBUJADA enmarca esta propuesta gráfica de Susana Benet Fayos, donde el humor y la fantasía sostienen una lectura breve y visual. El formato de tira o álbum corto encaja con quienes prefieren el lenguaje del cómic frente a la prosa extensa.",
+      "texto": "Miss Tela y el profesor Tropo protagonizan enredos de ciencia improbable y modales victorianos. Susana Benet Fayos escribe y Gabriel Alonso Marín ilustra estas 72 páginas de humor.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "otros_papeles",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Setenta y dos páginas en tapa blanda reúnen la edición de Ediciones Orígenes en castellano, con fecha del 25 de noviembre de 2026. Andanzas de una cabeza (BIBLIOTECA DIBUJADA) cuenta únicamente con esta presentación impresa.",
+      "modulo": "encaje_documentado",
+      "texto": "La mansión de Miss Tela acoge los casos de «El invitado» y «El magnetito», con el profesor Tropo metido en cada lío. «La vocación de Blas» y «La hazaña» cierran el conjunto como historietas breves.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Babs nº 01: 1 (Humor) también se presenta desde el humor gráfico. Andanzas de una cabeza (BIBLIOTECA DIBUJADA) concentra sus chistes en Miss Tela, el profesor Tropo y planes poco hospitalarios.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388101274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4050effbef5eb16c",
-  "origen": "gemini-web"
+  "fuente_hash": "5de2042c82b09ee7",
+  "origen": "meta-web"
 }

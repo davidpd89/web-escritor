@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hijo del Eco Libro 2 identifica esta entrega de Tavi García dentro de su serie, clasificada en aventuras y fantasía. Con 448 páginas, conviene situarla después del primer libro para seguir el orden de la saga.",
+      "texto": "David volvió a casa y Claudia nunca volvió: ese es el punto de partida del segundo libro de Hijo del Eco. Quien leyó Huida de Peiram encuentra aquí el regreso a Peiram, con el instituto y su madre presionando por lo que David calla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Peiram funciona como reino donde objetos cotidianos, una aguja o una pala, sirven para canalizar la magia. David regresa buscando a Claudia tras hallar su unicornio de peluche en la feria, en una mezcla de fantasía oscura, aventura y misterio.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Huida de Peiram: Hijo del Eco Libro 1, de Tavi García, es la entrega anterior de la misma serie. La niña perdida continúa esa numeración como Libro 2, por lo que el orden entre ambos queda marcado en los títulos.",
+      "texto": "Huida de Peiram: Hijo del Eco Libro 1 es la entrega previa de Tavi García, centrada en escapar de Peiram; La niña perdida: Hijo del Eco Libro 2 invierte el movimiento y David decide volver. Abril Abremundos 1 - El bosque susurrador abre otra serie middle grade de magia y humor, sin la desaparición de Claudia como motor.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399242034"
+        "isbn-9791399242034",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10a1420407783ad1",
+  "fuente_hash": "eef5362c568c4603",
   "origen": "meta-web"
 }

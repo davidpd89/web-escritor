@@ -196,5 +196,31 @@ class WorkflowAlmacenTest(unittest.TestCase):
         self.assertLess(block.index('almacen_portadas.py cupo'), block.index('git clone'))
 
 
+class TareaLocalTest(unittest.TestCase):
+    def test_la_tarea_rehace_la_carpeta_scripts_entera_y_no_una_lista_de_ficheros(self):
+        """25/12: copiaba solo almacen_portadas.py y reading_cover_store.py; al importar este ci.proceso, la tarea
+        murió con «No module named 'ci'» y el almacén pasó de 700 MB sin abrir el siguiente."""
+        ps1 = (ROOT / 'scripts/install-covers-store-task.ps1').read_text(encoding='utf-8')
+        self.assertIn('archive --format=tar', ps1)
+        self.assertRegex(ps1, r'origin/main scripts\b')
+        self.assertNotIn("'reading_cover_store.py'", ps1, 'vuelve una lista fija de ficheros')
+        self.assertIn(r'scripts\almacen_portadas.py`" auto', ps1)
+        # Lo que importa la cadena vive bajo scripts/ (la carpeta que se copia), también los imports perezosos.
+        import ast
+        pendientes, vistos = ['almacen_portadas'], set()
+        while pendientes:
+            mod = pendientes.pop()
+            ruta = ROOT / 'scripts' / (mod.replace('.', '/') + '.py')
+            if mod in vistos or not ruta.is_file():
+                continue
+            vistos.add(mod)
+            for nodo in ast.walk(ast.parse(ruta.read_text(encoding='utf-8'))):
+                if isinstance(nodo, ast.ImportFrom) and nodo.module and not nodo.level:
+                    pendientes += [nodo.module, *(f'{nodo.module}.{a.name}' for a in nodo.names)]
+                elif isinstance(nodo, ast.Import):
+                    pendientes += [a.name for a in nodo.names]
+        self.assertTrue({'reading_cover_store', 'ci.proceso', 'git_estado'} <= vistos, vistos)
+
+
 if __name__ == '__main__':
     unittest.main()

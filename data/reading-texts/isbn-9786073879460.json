@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlitos encuentra refugio en los peces koi del patio, mientras Mari vigila el cuarto de atrás donde está Teresa. Veinte años después, Fátima, cellista enamorada de Carlos, entra en esa familia de Laura Baeza.",
+      "texto": "Carlitos halla refugio junto a los koi del patio, mientras Mari observa el cuarto de atrás. Laura Baeza sigue a Teresa, la abuela y una utopía familiar a punto de quebrarse en 240 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Fe, rituales de Teresa para convocar potestades sanadoras y una abuela con el oído envenenado tensan la casa familiar de Carlitos y Mari. Laura Baeza alterna temporalidades y perspectivas hasta Fátima, cellista enamorada de Carlos veinte años después. Sueños infantiles convertidos en pesadillas adultas marcan el tono oscuro.",
       "evidencias": [
         "sinopsis_editorial",
         "autores",
@@ -12,16 +21,20 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Temporalidades y perspectivas se mueven entre lo real y lo imaginario alrededor de la fe y de rituales para convocar potestades sanadoras. La casa familiar intenta mantenerse en pie mientras la utopía colectiva de mamá y papá se quiebra.",
+      "modulo": "lecturas_afines",
+      "texto": "Época de cerezos / Cherry Blossom Season reúne once cuentos en una ciudad con planta nuclear. Santita del agua clara es una novela continua sobre Carlitos, Mari, Teresa y la casa familiar.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073877527"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e43bd41a1a6bc6d",
+  "fuente_hash": "af4b1cc389014808",
   "origen": "meta-web"
 }

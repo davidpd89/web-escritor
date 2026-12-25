@@ -1,25 +1,26 @@
-"""Un solo carril de textos con IA: un proceso y un Edge trabajando a la vez, cambiando de IA cuando una no puede más.
+"""Textos con IA: un proceso por cada IA, todas a la vez, y un supervisor que las relanza y publica.
 
-24/12/2026 (David): cinco IA a la vez (dos Meta, Gemini, Copilot y ChatGPT, más el de autores) ocupaban ~6 GB y dejaban
-el equipo sin memoria para probar la web. «Un solo explorador, y si se bloquea utilizas otro»: Meta hace las fichas; si
-se queda sin cupo, Gemini; si tampoco, ChatGPT, y Copilot de reserva. En cuanto a la primera se le pasa la pausa,
-vuelve a ella.
+24/12/2026 (David): cinco IA a la vez ocupaban ~6 GB y se dejó una sola con relevo. 25/12/2026 (David): «ponlas a crear
+fichas a todas»: Meta, Gemini, ChatGPT y Copilot trabajan a la vez, cada una en su proceso y con su registro
+(carril-<ia>.log), y el límite pasa a ser el que importaba: ninguna abre turno con menos de MEMORIA_MIN_MB libres. No se
+pisan: cada libro se reserva y cada autor se queda con la IA que lo empezó (reading-texts.py).
 
 Cada turno es un `reading-texts.py run --salir-sin-cupo` de TURNO_H horas: libros próximos y recientes primero, después
 los anteriores, y cada INTERCALAR lotes una ficha de autor o de editorial. Cómo acaba el turno decide el siguiente:
 
-- 0 o 124 (acabó su hora): se vuelve a elegir desde la primera IA disponible.
-- 76 (sin cupo o sin sesión): esa IA descansa PAUSA_CUPO_S, o lo que diga su control de pausa, y sigue otra.
+- 0 o 124 (acabó su hora): otro turno.
+- 76 (sin cupo o sin sesión): esa IA descansa PAUSA_CUPO_S, o lo que diga su control de pausa. Las demás siguen.
 - 77 (contesta y no se guarda nada), 125 (colgada) u otro error: descansa PAUSA_FALLO_S, el doble cada vez que se repite.
 
-Entre turno y turno, cada RESENAS_CADA_S, un lote de reseñas de lectores (scripts/resenas_lectores.py): lee opiniones y
+Entre los turnos de ChatGPT, cada RESENAS_CADA_S, un lote de reseñas de lectores (scripts/resenas_lectores.py): lee opiniones y
 las escribe con ChatGPT, abre y cierra su propio Edge y se publica una vez al día.
 
-La publicación de las 21 h también sale de aquí, en segundo plano, para que un cambio de IA no la corte.
+La publicación (HORAS_PUBLICAR) sale del supervisor, en segundo plano, para que un cambio de turno no la corte.
 
 Uso (lo lanza la tarea web-escritor-textos): python -u scripts/textos_carril_unico.py --hasta 23.5
 """
 import argparse
+import ctypes
 import importlib.util
 import json
 import os
@@ -34,6 +35,7 @@ from zoneinfo import ZoneInfo
 
 import meta_web
 from meta_control import Control, atomic_json, file_lock
+import edge_memoria
 from textos_web_bucle import esperar_hijo
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -44,7 +46,12 @@ INTERCALAR = 2  # 25/12: los libros ya tienen ficha (solo se renuevan) y a unos 
 PAUSA_CUPO_S = 60 * 60
 PAUSA_FALLO_S = 20 * 60
 PAUSA_MAX_S = 4 * 3600
-HORAS_PUBLICAR = [21]
+# 25/12: a las 14 h había 838 libros recientes escritos y sin publicar, esperando a las 21 h.
+HORAS_PUBLICAR = [8, 14, 21]
+MEMORIA_MIN_MB = 1300  # el proceso ocupa ~600 MB y su Edge otros ~500
+ESPERA_MEMORIA_S = 120
+ESCALON_S = 45       # entre arranques: cada carril lee el catálogo entero (~600 MB de pico)
+RELANZAR_S = 5 * 60  # un carril que acaba antes de tiempo se vuelve a lanzar
 SIN_CUPO, SIN_FRUTO = 76, 77
 RESENAS_N = 6
 RESENAS_CADA_S = 3600
@@ -62,17 +69,30 @@ class IA:
     conservar: bool = False     # Copilot pide el PingID con cada Edge nuevo: el suyo no se cierra
 
 
-# Orden de David: Meta, Gemini, ChatGPT. Copilot, el último: su Edge ya está abierto por la sesión y solo cuesta el turno.
+# Orden de arranque. Copilot conserva su Edge: solo él pide el PingID con cada uno nuevo.
 IAS = (
     IA('meta', 'meta', 9239, 20, SERVICIO / 'perfil-meta'),
-    IA('gemini', 'gemini-web', 9267, 5, SERVICIO / 'perfil-gemini'),
-    IA('chatgpt', 'chatgpt', 9240, 5),
-    IA('copilot', 'copilot-web', 9264, 6, Path.home() / '.edge-copilot-9264', True),
+    IA('gemini', 'gemini-web', 9267, 10, SERVICIO / 'perfil-gemini'),
+    IA('chatgpt', 'chatgpt', 9240, 10),
+    IA('copilot', 'copilot-web', 9264, 10, Path.home() / '.edge-copilot-9264', True),
 )
 
 
 def aviso(texto):
     print(f'--- {datetime.now():%Y-%m-%d %H:%M} {texto}', flush=True)
+
+
+def memoria_libre_mb():
+    """Memoria física disponible; None si no se puede saber (fuera de Windows no se frena)."""
+    if os.name != 'nt':
+        return None
+
+    class Estado(ctypes.Structure):
+        _fields_ = [('largo', ctypes.c_ulong), ('uso', ctypes.c_ulong)] + [
+            (n, ctypes.c_ulonglong) for n in ('total', 'libre', 'pag_total', 'pag_libre', 'virt_total', 'virt_libre', 'ext')]
+    e = Estado()
+    e.largo = ctypes.sizeof(e)
+    return e.libre // 2 ** 20 if ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(e)) else None
 
 
 # ---------------------------------------------------------------- qué IA toca
@@ -244,11 +264,17 @@ class Resenas:
     el del carril; David pidió un solo explorador. Un fallo aquí nunca para las fichas."""
 
     def __init__(self, ruta, lanzar=lanzar_resenas, reloj=time.time):
-        self.ruta, self.lanzar, self.reloj, self.ultima = Path(ruta), lanzar, reloj, None
+        self.ruta, self.lanzar, self.reloj = Path(ruta), lanzar, reloj
         try:
-            self.publicado = json.loads(self.ruta.read_text(encoding='utf-8')).get('publicado', '')
+            guardado = json.loads(self.ruta.read_text(encoding='utf-8'))
         except (OSError, ValueError):
-            self.publicado = ''
+            guardado = {}
+        # 25/12: la hora del último lote solo vivía en memoria y cada relanzamiento del carril volvía a contar una hora:
+        # de 14 a 17 h, con cuatro relanzamientos, no hubo ningún lote de reseñas.
+        self.publicado, self.ultima = guardado.get('publicado', ''), guardado.get('ultima')
+
+    def guardar(self):
+        atomic_json(self.ruta, {'publicado': self.publicado, 'ultima': self.ultima})
 
     def paso(self, quedan):
         """Hace el lote que toca; devuelve las órdenes que lanzó con su código."""
@@ -256,6 +282,7 @@ class Resenas:
         if (self.ultima is not None and ahora - self.ultima < RESENAS_CADA_S) or quedan < RESENAS_PLAZO_S:
             return []
         self.ultima, hecho = ahora, []
+        self.guardar()
         fecha = datetime.fromtimestamp(ahora, ZoneInfo('Europe/Madrid'))
         dia = fecha.date().isoformat()
         acciones = ['escanear', 'transformar'] + (['publicar'] if fecha.hour >= RESENAS_PUBLICAR and dia != self.publicado else [])
@@ -264,15 +291,16 @@ class Resenas:
             hecho.append((accion, codigo))
             if accion == 'publicar' and codigo == 0:
                 self.publicado = dia
-                atomic_json(self.ruta, {'publicado': dia})
+                self.guardar()
         return hecho
 
 
 # ---------------------------------------------------------------- bucle
 
-def servir(args, ias=IAS, turno=turno, reloj=time.time, dormir=time.sleep, resenas=None):
+def servir(args, ias=IAS, turno=turno, reloj=time.time, dormir=time.sleep, resenas=None, memoria=memoria_libre_mb):
     fin = reloj() + args.hasta * 3600
-    ruta = LOCAL / 'carril-pausas.json'
+    ruta = LOCAL / ('carril-pausas.json' if len(ias) > 1 else f'carril-pausas-{ias[0].nombre}.json')
+    frenado = False
     try:
         pausas = json.loads(ruta.read_text(encoding='utf-8'))
     except (OSError, ValueError):
@@ -292,6 +320,13 @@ def servir(args, ias=IAS, turno=turno, reloj=time.time, dormir=time.sleep, resen
             aviso('todas las IA descansan; la primera vuelve a las ' + datetime.fromtimestamp(pronto).strftime('%H:%M'))
             dormir(espera)
             continue
+        if (libre := memoria()) is not None and libre < MEMORIA_MIN_MB:
+            if not frenado:
+                aviso(f'{ia.nombre} espera: {libre} MB libres, hacen falta {MEMORIA_MIN_MB}')
+            frenado = True
+            dormir(ESPERA_MEMORIA_S)
+            continue
+        frenado = False
         aviso(f'turno de {ia.nombre} ({ia.puerto})')
         try:
             codigo = turno(ia, args.out, min(TURNO_H, quedan / 3600))
@@ -309,13 +344,68 @@ def servir(args, ias=IAS, turno=turno, reloj=time.time, dormir=time.sleep, resen
     return 0
 
 
+def carril(ia, args):
+    """Una IA hasta la hora de fin, en este proceso y con su registro (esperar_hijo mide su tamaño para saber si avanza)."""
+    sys.stdout = sys.stderr = open(LOCAL / f'carril-{ia.nombre}.log', 'a', encoding='utf-8', buffering=1)  # noqa: SIM115 - dura todo el proceso
+    try:
+        with file_lock(LOCAL / f'carril-{ia.nombre}.lock', blocking=False):
+            # Las reseñas escriben con ChatGPT: van en su carril, entre turno y turno, y no abren otro a la vez.
+            resenas = None
+            if ia.nombre == 'chatgpt':
+                resenas = Resenas(LOCAL / 'carril-resenas.json')
+                if resenas.ultima is None:
+                    resenas.ultima = time.time()  # primero un turno de fichas: al arrancar pasaba 40 min con reseñas
+            return servir(args, ias=(ia,), resenas=resenas)
+    except BlockingIOError:
+        aviso(f'ya hay un carril de {ia.nombre} en marcha')
+        return 0
+
+
+def supervisar(args, ias=IAS, lanzar=subprocess.Popen, reloj=time.time, dormir=time.sleep):
+    """Mantiene un proceso por IA hasta la hora de fin y no deja ninguno al salir."""
+    fin = reloj() + args.hasta * 3600
+    hijos, toca = {}, {ia.nombre: reloj() + i * ESCALON_S for i, ia in enumerate(ias)}
+    mirar_edge = reloj() + edge_memoria.CADA_S
+    try:
+        while (quedan := fin - reloj()) > 600:
+            for ia in ias:
+                hijo = hijos.get(ia.nombre)
+                if hijo is not None and hijo.poll() is not None:
+                    aviso(f'carril de {ia.nombre} terminado ({hijo.poll()}); se relanza en {RELANZAR_S // 60} min')
+                    hijos[ia.nombre], toca[ia.nombre] = None, reloj() + RELANZAR_S
+                elif hijo is None and reloj() >= toca[ia.nombre]:
+                    hijos[ia.nombre] = lanzar(
+                        [sys.executable.replace('pythonw.exe', 'python.exe'), '-u', str(Path(__file__).resolve()),
+                         f'--ia={ia.nombre}', f'--hasta={quedan / 3600:.2f}', f'--out={args.out}'],
+                        cwd=ROOT, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                        creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+                    aviso(f'carril de {ia.nombre} lanzado')
+            if reloj() >= mirar_edge:
+                edge_memoria.renovar(avisar=aviso)
+                mirar_edge = reloj() + edge_memoria.CADA_S
+            dormir(15)
+        for hijo in hijos.values():  # acaban solos: su plazo es el mismo
+            if hijo is not None:
+                try:
+                    hijo.wait(timeout=1800)
+                except subprocess.TimeoutExpired:
+                    pass
+    finally:
+        for hijo in hijos.values():
+            if hijo is not None and hijo.poll() is None:
+                subprocess.run(['taskkill', '/PID', str(hijo.pid), '/T', '/F'], capture_output=True, timeout=30)
+    return 0
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--hasta', type=float, default=23.5, help='horas de trabajo')
     parser.add_argument('--out', type=Path, default=LOCAL / 'out')
+    parser.add_argument('--ia', choices=[ia.nombre for ia in IAS], help='solo esta IA (lo usa el supervisor)')
     args = parser.parse_args(argv)
     LOCAL.mkdir(parents=True, exist_ok=True)
-    # Registro propio y en fichero: esperar_hijo mide su tamaño para saber si el turno avanza.
+    if args.ia:
+        return carril(next(ia for ia in IAS if ia.nombre == args.ia), args)
     sys.stdout = sys.stderr = open(LOCAL / 'carril.log', 'a', encoding='utf-8', buffering=1)  # noqa: SIM115 - dura todo el proceso
     try:
         with file_lock(LOCAL / 'carril.lock', blocking=False):
@@ -324,7 +414,7 @@ def main(argv=None):
             hilo = threading.Thread(target=publicador.vigilar, args=(parar,), daemon=True)
             hilo.start()
             try:
-                return servir(args, resenas=Resenas(LOCAL / 'carril-resenas.json'))
+                return supervisar(args)
             finally:
                 parar.set()
                 hilo.join(5)

@@ -86,6 +86,21 @@ class Logs(unittest.TestCase):
         self.assertFalse(bien)
         self.assertIn('no se escribe', texto)
 
+    def test_fichas_de_amazon_cuentan_las_que_el_lector_lee_antes_que_el_catalogo(self):
+        """25/12: «7 h sin progreso» con el lector leyendo libros nuevos, autores e impresos B0."""
+        patron = re.compile(pulso.PATRONES['amazon'], re.M)
+        log = ('isbn-979: ok amazon=tapa-blanda faltan=-\n'
+               'Nuevo 9783112256886 (2027-03-18): leido, quedan 593\n'
+               'Autor B004MOUB4U: leido, 31 libros, bio=no, foto=no\n'
+               'Impreso B0 B0HPPGG29X: isbn 9791388034985 (quedan 32362)\n'
+               'Impreso B0 B0HJT6XJDW: sin_isbn (quedan 32360)\n'
+               # no son lecturas: no cuentan
+               'Nuevo 9791043309687: sin leer (timeout)\n'
+               'Autor B0X: captcha\n'
+               'Impreso B0 B0Y: captcha o 429\n'
+               'Listado 13355894031 p1: sigue, 16 tarjetas\n')
+        self.assertEqual(len(patron.findall(log)), 5)
+
     def test_log_que_no_existe_avisa(self):
         self.assertFalse(pulso.chequear_log(self.c, T, {})[0])
 

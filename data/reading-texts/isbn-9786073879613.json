@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una Parca con una grieta en la costilla sostiene esta novela de 256 páginas orientada a lectores de ficción contemporánea centrada en el duelo. El conflicto se apoya en encuentros con personas que atraviesan la pérdida, la culpa y el tránsito de las almas. Quien espere una fantasía épica de sistemas mágicos complejos hallará un foco más introspectivo y relacional.",
+      "texto": "Grieta en una costilla y emociones nuevas definen a la Parca protagonista, que empieza a sentir cariño, pérdida y culpa mientras acompaña almas. Rodrigo Unda la pone a buscar una transición amable que alivie el dolor, en 256 páginas de Penguin Random House Grupo Editorial. La duda central es si amor y compasión le dan otro propósito o si sentir tiene un precio excesivo para quien no debía hacerlo.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El cruce entre literatura mundial y el motivo de la muerte define esta edición en tapa dura de Penguin Random House Grupo Editorial, fechada el 2027-01-19. Rodrigo Unda plantea la transición de las almas desde la mirada de una figura que empieza a sentir emociones humanas. El 2026-12-23 constó como nº 348 en Ficción hispanoamericana y nº 22523 en Ficción literaria.",
+      "texto": "Las Parcas habitan entre sombras del mundo terrenal con la tarea de llevar almas al más allá. En 256 páginas, una de ellas, marcada por una grieta en la costilla, se enfrenta en sus encuentros con personas al amor, la compasión y la culpa. La fantasía se apoya en esa función funeraria y en las conexiones que dejamos atrás, no en un reino separado.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion",
-        "genero_amazon",
         "sinopsis_editorial",
-        "mas_vendidos_amazon"
+        "numero_paginas",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde el agua no muerde, de Rodrigo Unda y Fa Orozco, trata resiliencia, amor, amistad y esperanza. Cuando vi a la muerte prestar su sombrero pone el amor y la compasión en una Parca que guía almas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073878760"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79eeb7c1ed0db614",
-  "origen": "gemini-web"
+  "fuente_hash": "3f38aa577d4dbe65",
+  "origen": "meta-web"
 }

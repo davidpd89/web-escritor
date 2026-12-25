@@ -6,6 +6,7 @@ import importlib.util
 import json
 import re
 import unittest
+import unittest.mock
 from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
@@ -93,6 +94,30 @@ class CatalogueGEO(unittest.TestCase):
         finally:
             builder.OWN_TEXTS.clear()
             builder.OWN_TEXTS.update(saved)
+
+
+class MetaParaQuien(unittest.TestCase):
+    """La descripción sale de «Para quién es» solo en los textos del encargo nuevo."""
+    TEXTO = 'Interesa a estudiosos del último Lorca: el volumen reúne el drama inacabado de 1936. J. A. Prueba lo anota acto por acto y lo compara con el manuscrito conservado.'
+
+    def meta(self, texto, titulo='Drama sin título', data=None, **t):
+        b = {'id': 'p', 'isbn13': '9780000000001', 'titulo': titulo, 'autores': ['Autora Prueba'], 'formato_edicion': 'tapa-blanda', 'numero_paginas': 240}
+        with unittest.mock.patch.dict(builder.OWN_TEXTS, {'p': {'id': 'p', 'bloques': [{'modulo': 'para_quien', 'texto': texto}], **t}}):
+            return builder._own_meta(b, **(data or {}))
+
+    def test_usa_la_primera_frase_entera(self):
+        self.assertEqual(self.meta(self.TEXTO, encargo=2),
+                         'Drama sin título, de Autora Prueba. Interesa a estudiosos del último Lorca: el volumen reúne el drama inacabado de 1936.')
+
+    def test_con_titulo_largo_queda_la_frase(self):
+        self.assertTrue(self.meta(self.TEXTO, titulo='Actas ' * 25, encargo=2).startswith('Interesa a estudiosos'))
+
+    def test_lleva_el_isbn_si_choca_con_otra_edicion(self):
+        self.assertTrue(self.meta(self.TEXTO, encargo=2, data={'ident': 'ISBN 9780000000001'}).endswith('ISBN 9780000000001.'))
+
+    def test_lo_antiguo_y_lo_que_no_cabe_siguen_como_estaban(self):
+        for texto, t in ((self.TEXTO, {}), ('Palabra ' * 30 + 'final.', {'encargo': 2}), ('Corta. Otra frase.', {'encargo': 2})):
+            self.assertIn('Antes de elegirlo: para quién es.', self.meta(texto, **t))
 
 
 class BookMetaUnique(unittest.TestCase):

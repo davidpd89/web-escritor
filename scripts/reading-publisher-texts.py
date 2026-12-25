@@ -265,6 +265,15 @@ def save(p, text, errors, state, out=OUT, origen=None):
 _PENDING = {'at': 0.0, 'rows': []}
 
 
+def escrita_desde(path, momento):
+    """¿Otra IA guardó esta ficha después de `momento`? 25/12: Copilot repitió la de Ático de los Libros, que Gemini
+    había entregado minutos antes, porque cada proceso sigue su propia lista de pendientes durante PENDING_TTL_S."""
+    try:
+        return path.stat().st_mtime >= momento
+    except FileNotFoundError:
+        return False
+
+
 def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time, datos=None):
     """Una ficha de editorial con el chat del carril de libros (gemela de la de autores): True/False según se guardó,
     None si no queda ninguna."""
@@ -277,6 +286,8 @@ def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time, da
         if slug not in by_slug or not au.reservar(slug, out):
             continue
         try:
+            if escrita_desde(out / (slug + '.json'), _PENDING['at']):  # ya reservada: nadie más la escribe ahora
+                continue
             p = payload(by_slug[slug], data, books)
             origen = getattr(send, 'origen', None)
             print(f'Editorial {slug} ({len(p["libros_en_la_web"])} obras) con {origen or "chatgpt-web"}', flush=True)

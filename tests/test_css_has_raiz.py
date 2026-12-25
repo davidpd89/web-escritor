@@ -100,7 +100,8 @@ def test_trinquete_has_raiz():
     total = {
         p.name: len(has_raiz(p.read_text(encoding="utf-8")))
         for p in sorted(ASSETS.glob("*.css"))
-        if not p.name.endswith(".min.css")
+        # atlas-base.css es una copia (25/12) de v1-tools, v1-recommendations y reading-catalogue: el Atlas la carga en vez de ellas.
+        if not p.name.endswith(".min.css") and p.name != "atlas-base.css"
     }
     suma = sum(total.values())
     peores = sorted(total.items(), key=lambda kv: -kv[1])[:5]

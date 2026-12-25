@@ -4,30 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El poder del Metal. Una historia muy Heavy (Música) está dedicado a la historia del metal como género musical. Miguel de Lys firma esta obra para lectores adultos interesados en conocer el recorrido histórico de esta música desde una perspectiva cultural.",
+      "texto": "Aficionados al heavy metal y a la divulgación histórica encuentran en este volumen de 480 páginas un cruce entre canciones y episodios del pasado. Miguel de Lys enlaza bandas, mitología y guerras en un recorrido ilustrado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 480 páginas de El poder del Metal. Una historia muy Heavy (Música) se presentan en tapa blanda. Redbook publicó esta edición en castellano de la obra de Miguel de Lys el 25 de noviembre de 2026.",
+      "modulo": "esta_edicion",
+      "texto": "Redbook edita en tapa blanda este ejemplar de 3.1 × 17 × 24 cm y 1030 g, con ilustraciones de David Mallo y prólogo de Víctor García. Incluye códigos QR para escuchar los temas citados y un póster cronológico de la humanidad.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "autores",
-        "fecha_publicacion"
+        "edicion",
+        "medidas_y_peso",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La Edad Media, las Guerras Mundiales, la Guerra Civil Española o las invasiones vikingas se leen aquí a través de referencias musicales. El enfoque privilegia la asociación cultural y el repaso temático frente a un manual académico.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con La banda sonora de nuestra vida, amplía el repertorio más allá de canciones icónicas en español para armar una cronología histórica mundial. Con Héroes del directo: Del Kaos a la Avalancha comparte el interés musical, pero sustituye el seguimiento de una banda por el cruce con la historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399135497",
+        "isbn-9788425370595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e87300d1441d73bd",
-  "origen": "copilot-web"
+  "fuente_hash": "bf6559789e2a7c4c",
+  "origen": "gemini-web"
 }

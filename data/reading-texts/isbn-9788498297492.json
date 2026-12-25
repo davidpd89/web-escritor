@@ -4,35 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Andrés vuelve hacia el Himalaya tras un rumor sobre Lito, perdido en una cumbre altísima, sin buscar conquistar otra. Ángel Sánchez Calderón \"Pizarraña\" combina expedición, amistad, cansancio, humor seco y pérdida en esa vuelta.",
+      "texto": "Lectores de ficción literaria ambientada en la alta montaña encuentran en El gran agujero en el cielo una novela de 176 páginas de Ángel Sánchez Calderón \"Pizarraña\". El relato sigue a Andrés en su regreso al Himalaya tras la desaparición de Lito, sin afán de conquista sino de duelo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Tiendas de montaña, glaciares, noches de altura y una expedición al Denali componen El gran agujero en el cielo, de Ángel Sánchez Calderón \"Pizarraña\". Andrés regresa tras un rumor llegado del Himalaya sobre Lito, desaparecido en la cumbre más alta, acompañado por alpinistas y un sadhu que espera sin explicar nada. Amistad, pérdida, cansancio, humor seco, miedo y silencio marcan esa travesía sin cima garantizada.",
+      "texto": "La trama entrelaza tiendas de altura, glaciares, una expedición al Denali y el encuentro con un sadhu para explorar la pérdida y el silencio. El viaje carece de una cumbre como objetivo final y se sostiene en la amistad, el miedo y el cansancio de los alpinistas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Desnivel publica El gran agujero en el cielo en tapa blanda de 176 páginas, en castellano. Solo ese formato figura entre los disponibles, sin Kindle ni audiolibro para la expedición de Andrés y la ausencia de Lito.",
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Sigue la luz del sol, comparte la idea de una travesía geográfica prolongada, pero cambia el viaje animal por una expedición humana marcada por el duelo. Con Detective Flory en el misterio de los juegos perdidos se distancia en tono y público, ya que esta novela prescinde del enigma fantástico infantil.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "numero_paginas",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "genero_amazon"
+      ],
+      "enlaces": [
+        "isbn-9791388436581",
+        "isbn-9791388436987"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "454f80518b859992",
-  "origen": "meta-web"
+  "fuente_hash": "b174de466c24b21f",
+  "origen": "gemini-web"
 }

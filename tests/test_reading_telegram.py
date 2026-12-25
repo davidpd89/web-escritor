@@ -42,7 +42,9 @@ class ReadingTelegramTests(unittest.TestCase):
                     old = {**own, "asin": "1234567892", "release_date": "2026-11-05"}
                     future = {**own, "asin": "1234567893", "release_date": "2026-11-12"}
                     jobs = channel_jobs(channel, [own, other, old, future], today, "")
-                    if name == "proximos":
+                    if group.get("formato"):
+                        self.assertEqual(jobs, [])  # Kindle y audiolibros no publican novedades en papel
+                    elif name == "proximos":
                         self.assertEqual(jobs, [])
                         self.assertEqual(len(channel_jobs(channel, [own, future], date(2026, 11, 9), "")), 3)  # cabecera + días 11 y 12
                     elif name == "todos":
@@ -560,7 +562,7 @@ class ReadingTelegramTests(unittest.TestCase):
             {"chat_id": "@resumen", "token_env": "TEST_TOKEN", "mode": "digest"}
         )
         checkpoints, order = [], []
-        sender = Mock(side_effect=lambda t, chat, text, photo=None: (order.append(chat), ("sent", 1))[1])
+        sender = Mock(side_effect=lambda t, chat, text, photo=None, **_x: (order.append(chat), ("sent", 1))[1])
         with (
             patch.dict("os.environ", {"TEST_TOKEN": "test"}),
             patch("reading_telegram.time.sleep"),
@@ -624,6 +626,27 @@ class ReadingTelegramTests(unittest.TestCase):
         bad = Mock(status_code=500, json=lambda: {})
         with patch("reading_telegram.requests.post", side_effect=[ok, bad]),                 patch("reading_telegram.time.sleep"), patch("builtins.print"):
             self.assertEqual(send_discord(hook, "d", text), ("uncertain", 11))
+
+    def test_only_the_first_message_of_each_channel_makes_noise(self):
+        """25/12/2026: «Novedades» envió 99 libros y el móvil de cada suscriptor sonó 99 veces."""
+        sender = Mock(side_effect=[("sent", n) for n in range(1, 60)])
+        catalog = self.catalog()
+        with patch.dict("os.environ", {"TEST_TOKEN": "test"}), patch("reading_telegram.time.sleep"):
+            run(catalog, date(2026, 11, 1), self.root / "silencio.db", True, sender=sender)
+        seen = set()
+        for call in sender.call_args_list:
+            chat = call.args[1]
+            self.assertEqual(call.kwargs.get("silent", False), chat in seen, chat)
+            seen.add(chat)
+        self.assertGreater(sender.call_count, len(seen), "la prueba necesita un canal con varios mensajes")
+
+    def test_silent_reaches_telegram_also_when_the_photo_falls_back_to_text(self):
+        bad = Mock(status_code=400, json=lambda: {"ok": False, "description": "x"})
+        ok = Mock(status_code=200, json=lambda: {"ok": True, "result": {"message_id": 7}})
+        with patch("reading_telegram.requests.post", side_effect=[bad, ok]) as post, \
+                patch("reading_telegram.padded_cover", return_value=None):
+            self.assertEqual(send("t", "@c", "texto", "https://x/y.jpg", silent=True), ("sent", 7))
+        self.assertEqual([c.kwargs["json"]["disable_notification"] for c in post.call_args_list], ["true", "true"])
 
     def test_transport_validates_response_and_redacts_errors(self):
         with patch(

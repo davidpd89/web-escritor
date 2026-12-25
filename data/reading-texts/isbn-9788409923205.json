@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Valle Dragón y una amistad sin barreras delimitan la fantasía infantil de Yvy Melsot en 130 páginas. El secreto anunciado en el título se une a ese escenario con dragones. Es una novela breve en castellano, no un cuento de pocas páginas.",
+      "texto": "Edrian tiene doce años y cruza el valle para conocer a Briljant y Turchese. La edad indicada es de 8 a 12 años, con una aventura ilustrada sobre miedo a lo diferente y amistad con dragones.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ymms Publishing publica en tapa blanda las 130 páginas de El Secreto del Valle Dragón: Una amistad sin barreras. También consta Kindle para esta fantasía infantil de Yvy Melsot. Ambas opciones recogen la misma novela breve en castellano.",
+      "modulo": "edad_y_formato",
+      "texto": "130 páginas y 399 g forman el primer libro de Valle Dragón, según la saga indicada. Sus medidas de 21.59 × 0.76 × 27.94 cm dan un volumen grande, acorde con la ilustración anunciada.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "categorias",
-        "autores",
-        "idioma"
+        "medidas_y_peso",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anna Kadabra. Estuche Aventuras legendarias 1 y 2 reúne dos entregas del Club de la Luna Llena. El Secreto del Valle Dragón: Una amistad sin barreras abre en cambio una saga con un pueblo entre montañas y secretos de dragones.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408295518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac336b903f0fc3bc",
+  "fuente_hash": "b2ab15185e46491f",
   "origen": "meta-web"
 }

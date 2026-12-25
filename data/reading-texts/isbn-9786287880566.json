@@ -4,32 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "168 páginas reúne esta edición 25 Aniversario de El desbarrancadero de Fernando Vallejo en Alfaguara. Quien ya conoce a Fernando Vallejo encuentra aquí la novela recuperada en tapa dura, también en Bolsillo, Kindle y Audiolibro.",
+      "texto": "Fernando Vallejo vuelve en Alfaguara con una edición 25 Aniversario de 168 páginas. Quien busca narrativa contemporánea y ficción literaria en un volumen breve tiene aquí esa combinación, con formatos que van de tapa dura a Audiolibro.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
         "autores",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las bolas de Cavendish comparte autor, Fernando Vallejo, pero no es una edición aniversario como El desbarrancadero (Ed. 25 Aniversario) / The Abyss (25th Anniversary Edition). Antigua luz (60.º aniversario de Alfaguara) (Literaturas), de John Banville, coincide en el aniversario de Alfaguara con otro autor y otra novela.",
+      "texto": "Las bolas de Cavendish comparte autor, Fernando Vallejo, con El desbarrancadero (Ed. 25 Aniversario). La diferencia visible está en la ocasión editorial: este volumen se identifica por su 25 aniversario en Alfaguara, mientras el otro título no lleva esa marca en su nombre.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420430645",
-        "isbn-9788420478791"
+        "isbn-9788420430645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b64d337548702433",
+  "fuente_hash": "c0e8437c21c11f6c",
   "origen": "meta-web"
 }

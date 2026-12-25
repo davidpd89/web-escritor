@@ -4,47 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores juveniles de manhwa que disfrutan de los torneos, los enfrentamientos y la fantasía centrada en conflictos de poder. Encaja menos con quienes prefieren aventuras sin combates o buscan una novela escrita en prosa en lugar de una narración gráfica.",
+      "texto": "Desde los 12 años, Jae-hwan afronta combates en un manhwa de fantasía y acción de 304 páginas, publicado por Planeta Cómic. Ha puesto en juego el mando del castillo en un torneo y decide medirse con todos sus rivales a la vez, mientras Gorgon queda bajo amenaza.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "The World After the Fall nº 05 combina narración gráfica, fantasía de acción y enfrentamientos competitivos. Los combates tienen consecuencias sobre el reparto del poder y la estabilidad del mundo narrativo, mientras una amenaza paralela amplía el conflicto más allá del torneo.",
+      "texto": "Gorgon queda bajo amenaza mientras Jae-Hwan pone en juego su posición al frente del castillo. The World After the Fall nº 05 convierte cada combate en una decisión sobre un mundo cercano al caos, no en una pelea aislada del torneo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas presenta el manhwa en un volumen de 304 páginas. La edición física permite apreciar la composición de las viñetas sobre el papel y conservar el ejemplar junto a otros tomos numerados.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "The World After the Fall nº 02: 2 (Manhwa) comparte autoría y denominación de serie con The World After the Fall nº 05. La diferencia visible entre ambos títulos es su numeración: corresponden a tomos distintos, por lo que la comparación responde a una continuidad de lectura más que a la búsqueda de historias independientes.",
+      "texto": "The World After the Fall nº 02: 2 (Manhwa) es anterior a este torneo por el castillo. Overgeared nº 01: 1 (Manhwa) mezcla fantasía épica y MMORPG alrededor de Grid, jugador de bajo nivel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387919191"
+        "isbn-9791387919191",
+        "isbn-9791388102554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e93c3f0c18986a13",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8216c0e59a898e75",
+  "origen": "meta-web"
 }

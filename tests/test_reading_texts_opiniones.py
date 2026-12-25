@@ -20,6 +20,26 @@ def load(name, rel):
 texts = load('reading_texts_opiniones_test', 'scripts/reading-texts.py')
 
 
+class TonoYTemasTest(unittest.TestCase):
+    P = {'clasificacion_actual': {'generos': ['Fantasía'], 'publico': 'adultos'}}
+
+    def opinion(self, **campos):
+        return texts.compare_classification(self.P, {'genero': 'Fantasía', 'publico': 'adultos', **campos})[0]
+
+    def test_se_guarda_solo_lo_que_vale(self):
+        record = self.opinion(tono=['Epico', 'cansino', 'oscuro', 'tierno'],
+                              temas=['fantasía', 'Guerra Civil', 'guerra civil', ' duelo por un hijo. ', 'x',
+                                     'una frase demasiado larga para ser un tema'])
+        self.assertEqual(record['tono'], ['épico', 'oscuro'])
+        self.assertEqual(record['temas'], ['Guerra Civil', 'duelo por un hijo'])
+
+    def test_sin_ellos_o_mal_formados_la_opinion_vale_igual(self):
+        for campos in ({}, {'tono': 'oscuro', 'temas': None}, {'tono': [None], 'temas': [3]}):
+            record = self.opinion(**campos)
+            self.assertTrue(record['coincide'])
+            self.assertFalse({'tono', 'temas'} & set(record))
+
+
 class Stop(Exception):
     pass
 
@@ -35,7 +55,7 @@ class OpinionesDeLosCarrilesTest(unittest.TestCase):
             data = {'libros': [{'id': i, 'estado': 'publicado'} for i in ('a', 'b', 'c')] + [{'id': 'z', 'estado': 'pendiente'}],
                     'categorias': []}
             texts.write_json(out / 'a.json', {'id': 'a', 'bloques': []})
-            texts.write_json(out / 'clasificacion.opiniones', {'a': {'genero_gpt': 'Fantasía'}, 'b': {'genero_gpt': 'Terror'},
+            texts.write_json(out / 'clasificacion.opiniones', {'a': {'genero_gpt': 'Fantasía'}, 'b': {'genero_gpt': 'Terror', 'tono': ['oscuro']},
                                                               'z': {'genero_gpt': 'Poesía'}})
             principal = Path(tmp, 'clasificacion.json')
             texts.write_json(principal, {'b': {'genero_gpt': 'Romántica'}})
@@ -54,7 +74,7 @@ class OpinionesDeLosCarrilesTest(unittest.TestCase):
                 with self.assertRaises(Stop):
                     texts._publish_once(out, publisher)
             publicadas = texts.read_json(tree / 'data/reading-classification-gpt.json')
-        self.assertEqual(publicadas, {'a': {'genero_gpt': 'Fantasía'}, 'b': {'genero_gpt': 'Romántica'},
+        self.assertEqual(publicadas, {'a': {'genero_gpt': 'Fantasía'}, 'b': {'genero_gpt': 'Romántica', 'tono': ['oscuro']},
                                       'c': {'genero_gpt': 'Ensayo'}})
 
 

@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Annick Louis reúne un estudio de 377 páginas sobre la mímesis en su vínculo con la ficción y la traducción, orientado a perfiles académicos. Encaja con especialistas en teoría literaria, estética o filosofía dispuestos a leer enfoques comparatistas y cognitivistas.",
+      "texto": "Annick Louis reúne voces de sinología, literatura, estética y filosofía en 377 páginas sobre mímesis. Quien trabaja traducción o ficción desde la universidad encuentra referencias a Ricœur, Schaeffer y Didi-Huberman.",
       "evidencias": [
         "titulo",
         "autores",
-        "genero_amazon",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Casa de Velázquez edita en tapa blanda este volumen fechado el 17 de diciembre de 2026, con aportaciones vinculadas a la sinología y la retórica. Su recorrido contrasta autores como Schaeffer, Ricœur y Didi-Huberman frente a ediciones centradas en un solo tratado.",
+      "texto": "Casa de Velázquez publica Mimésis, fiction et traduction: une approche interdisciplinaire en castellano, con título en francés. Reúne especialistas de varias disciplinas en un solo volumen de 377 páginas, no una monografía de una sola voz.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El volumen examina la dimensión antropológica y política de la representación más allá de los usos literarios restringidos. Cruza tradiciones artísticas chinas con marcos críticos europeos para discutir cómo se habita el mundo mediante la ficción.",
+      "texto": "La mímesis se reexamina ligada a la ficción y a la traducción, con enfoques naturalistas, cognitivistas y comparatistas. El recorrido pasa por Schaeffer, Ricœur, Didi-Huberman y las tradiciones artísticas chinas, con dimensión antropológica y política.",
       "evidencias": [
         "titulo",
-        "genero_amazon",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Erotismo, de Georges Bataille, también es ensayo filosófico, pero pregunta por erotismo, muerte y prohibiciones. Reflexiones sobre el dolor (Ensayo), de Umberto Eco, se centra en el dolor de San Agustín a Tarantino, no en mímesis y traducción.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786076393031",
+        "isbn-9788426434470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1cb42b0fb5fcbbc0",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

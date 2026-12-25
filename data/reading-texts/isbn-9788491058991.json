@@ -4,15 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los aficionados al terror cósmico y a las expediciones científicas encontrarán una narración ambientada en la Antártida. El profesor William Dyer cuenta lo sucedido con la intención de advertir sobre el peligro de repetir determinados descubrimientos.",
+      "texto": "Hielo antártico, ruinas anteriores a la humanidad y ciudades ciclópeas esperan a una expedición científica que excava demasiado hondo. El profesor William Dyer escribe para que nadie repita aquel hallazgo de H. P. Lovecraft.",
       "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El componente de ciencia ficción surge del descubrimiento de una civilización que existió antes que la humanidad. El horror nace de las implicaciones de sus ruinas y de la existencia de criaturas ancestrales capaces de cuestionar cuanto se conoce sobre el pasado terrestre.",
+      "texto": "Ciudades ciclópeas y criaturas antiquísimas aparecen tras lo que empieza como investigación científica. El terror es cósmico y sobrenatural, apoyado en una historia de la Tierra que contradice lo que los exploradores creen conocer.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
@@ -20,20 +20,30 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Clásicos incorpora este relato a Ediciones Conmemorativas mediante un volumen de 160 páginas en castellano. La presentación especial utiliza tapa dura y tiene prevista su publicación el 18 de marzo de 2027.",
+      "texto": "Penguin Clásicos presenta esta versión como edición especial conmemorativa en tapa dura, dentro de Ediciones Conmemorativas. Son 160 páginas centradas en la expedición antártica y el relato de William Dyer.",
       "evidencias": [
         "titulo",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "formato_edicion",
-        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En las montañas de la locura y otros relatos (Clásicos ilustrados) añade otros relatos e ilustraciones a la misma expedición antártica. Cuentos de Terror amplía el foco a una antología de H. P. Lovecraft, frente a esta narración única de 160 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788417430047",
+        "isbn-9786073878524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b46960c15bf63c67",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

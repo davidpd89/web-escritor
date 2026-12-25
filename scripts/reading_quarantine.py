@@ -144,6 +144,18 @@ def sigue_apartado(h, version, today):
     return bool(version and reciente and h.get('huella') == huella(h['libro'], h['categorias'], version))
 
 
+def validar_sin_presentar(data, root):
+    """build.validate() sin quedarse con los nombres que pinta la web. El validador deja autor y sello «presentados»
+    en los mismos libros; guardarlos hacía pasar por cambiados libros intactos y chocaba con la grafía de la ficha de
+    autor («Anna MILBOURNE»): 32 libros señalados y la pasada entera perdida (25/12/2026, 51734572705)."""
+    origen = [(b, {c: b[c] for c in ('autores', 'editorial') if c in b}) for b in data['libros'] if isinstance(b, dict)]
+    try:
+        return build.validate(data, root)
+    finally:
+        for libro, campos in origen:
+            libro.update(campos)
+
+
 def isolate(data, root, previous=None, held=(), today=None, flagged=None, por_libro=None):
     """Valida `data` apartando libros hasta que pasa. Devuelve (data, apartados) o lanza ValidationError.
 
@@ -186,7 +198,7 @@ def isolate(data, root, previous=None, held=(), today=None, flagged=None, por_li
             for book_id, why in blame.items():
                 if book_id not in reverted and any(b['id'] == book_id for b in data['libros']):
                     raise build.ValidationError(f'{book_id}: {why}', libro=book_id, regla=why)
-            build.validate(data, root)
+            validar_sin_presentar(data, root)
             return data, out + quietos
         except build.ValidationError as exc:
             book_id = owner(exc, data)
@@ -625,6 +637,9 @@ def retired_pages(data, root):
     last_authors = max(1, -(-len(shown) // build.CATALOGUE_PAGE_SIZE))
     pages += [p.relative_to(root).as_posix() for p in (root / 'recomendaciones/autores/pagina').glob('*/index.html')
               if p.parent.name.isdigit() and int(p.parent.name) > last_authors]
+    last_publishers = max(1, -(-len(sellos) // build.CATALOGUE_PAGE_SIZE))
+    pages += [p.relative_to(root).as_posix() for p in (root / 'recomendaciones/editoriales/pagina').glob('*/index.html')
+              if p.parent.name.isdigit() and int(p.parent.name) > last_publishers]
     # Continuaciones de sello (issue #1828): sobran las que pasan del último número con los libros publicados.
     for p in (root / 'recomendaciones/editoriales').glob('*/pagina/*/index.html'):
         n = sum(build.book_publisher_slug(b) == p.parents[2].name for b in published)
@@ -678,14 +693,16 @@ def preflagged(books, published):
     return out
 
 
-def repair_restored(clean, out, published, root, today):
+def repair_restored(clean, out, published, root, today, flagged=()):
     """Lo que isolate() devuelve a su versión publicada vuelve sin pasar por REPAIRS: «Cherry Baby (Spanish Edition)»
     (isbn-9786073872300) seguía así noche tras noche porque la versión nueva se apartaba y la vieja no se reparaba
-    (19/12). Se reparan también los restaurados; si el resultado no valida, se quedan como estaban (nunca tumba el lote)."""
+    (19/12). Se reparan también los restaurados; si el resultado no valida, se quedan como estaban (nunca tumba el lote).
+    Los señalados por un contrato (`flagged`) vuelven tal cual se publicaron: repararlos otra vez devolvía el mismo fallo en
+    cada vuelta y se perdía la carga entera por cinco libros que ya estaban bien en la web (25/12, run 51759032633)."""
     good = {b.get('id'): b for b in (published or {}).get('libros', []) if isinstance(b, dict)}
     apartados = {h['libro']['id'] for h in out if isinstance(h.get('libro'), dict)}
     sitios = [i for i, b in enumerate(clean['libros'])
-              if b.get('id') in apartados and good.get(b.get('id')) == b and b.get('estado') == 'publicado']
+              if b.get('id') in apartados and b.get('id') not in (flagged or ()) and good.get(b.get('id')) == b and b.get('estado') == 'publicado']
     if not sitios:
         return []
     candidato = json.loads(json.dumps(clean))
@@ -700,7 +717,7 @@ def repair_restored(clean, out, published, root, today):
     if candidato['libros'] == clean['libros']:
         return []
     try:
-        build.validate(candidato, root)
+        validar_sin_presentar(candidato, root)
     except build.ValidationError as exc:
         print(f'Cuarentena: los restaurados se quedan sin reparar ({exc})', flush=True)
         return []
@@ -735,7 +752,7 @@ def apply(root=ROOT, today=None, flagged=None):
     # isolate() puede devolver la versión publicada anterior de un libro vetado (vuelve sin pasar por las
     # reparaciones): el veto se aplica también a lo restaurado para que no siga en la web (Codex, #1719).
     repair_retire_vetados(clean['libros'], root, today)
-    repair_restored(clean, out, published, root, today)
+    repair_restored(clean, out, published, root, today, flagged)
     LAST['alert'] = rate_alert(out, entering, published)
     if clean != original:  # mismo formato que el último escritor del catálogo (precios), sin reordenar claves
         catalogue_store.save(path, clean)

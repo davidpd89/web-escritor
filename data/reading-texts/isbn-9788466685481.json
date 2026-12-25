@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ediciones B publica esta tirada en tapa blanda de 256 páginas para quienes buscan una novela de tono reflexivo sobre la pérdida y la memoria. Su protagonista, una de las Parcas, afronta el impacto de sentir afecto y culpa al guiar a las almas. No encaja con quien busque un volumen de gran extensión ni una aventura centrada en batallas.",
+      "texto": "Parca con la costilla agrietada y emociones humanas recién estrenadas: ese es el punto de partida de Rodrigo Unda en Ediciones B. Sus encuentros con personas le plantean cariño, pérdida y culpa mientras guía almas y busca aliviar su dolor con una transición amable. Las 256 páginas giran sobre si amor y compasión cambian su propósito o encarecen su oficio de guía.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores",
         "editorial",
-        "formato_edicion",
-        "numero_paginas",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La fecha de publicación del 2026-11-26 distingue este lanzamiento de Ediciones B dentro de la narrativa contemporánea y la literatura mundial. Rodrigo Unda construye el relato a partir de una grieta en la costilla que altera la rutina de acompañamiento a las almas. El texto examina el coste emocional de la empatía sin abandonar el marco simbólico de las Parcas.",
+      "texto": "Sombras del mundo terrenal y paso de las almas al más allá forman el escenario de 256 páginas en Ediciones B. La Parca protagonista busca un método empático para aliviar el dolor y revisa la ironía de sentir cariño, pérdida y culpa. Esa tensión entre oficio de guía y emociones humanas sostiene la lectura contemporánea de Rodrigo Unda.",
       "evidencias": [
-        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
         "editorial",
-        "fecha_publicacion",
         "genero_amazon",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde el agua no muerde une a Rodrigo Unda y Fa Orozco en una historia de resiliencia, amor, amistad y esperanza. Cuando vi a la muerte prestar su sombrero (Ediciones B) concentra amor y compasión en el trabajo de una Parca.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073878760"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2f3dd1c4a47f4f0c",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,39 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia de Pedro González, un niño guanche trasladado desde Tenerife a la corte francesa, plantea cuestiones de identidad, rechazo social y abuso de poder. La bestia guanche y la bella de París (Tallo de palabras) se clasifica también como ficción juvenil desde los 12 años y sitúa esos conflictos en el siglo XVI.",
+      "texto": "Pedro González, niño guanche nacido en la Tenerife del siglo XVI, centra esta novela para quien busca ficción histórica juvenil. Ernesto J. Rodríguez Abad lo lleva, secuestrado por un corsario, a la corte de Enrique II de Francia.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
+        "autores",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años marca la edad recomendada para una historia de rechazo por la apariencia física. La exclusión social, la conquista y el matrimonio urdido por Catalina de Médici forman el contenido sensible central.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "La Tenerife posterior a la conquista y la corte de Enrique II de Francia forman el escenario histórico de esta novela. Pedro González pasa de sufrir rechazo por su aspecto físico a quedar sometido a los intereses de la corte, donde Catalina de Médici interviene en su matrimonio. La narración relaciona la figura de Petrus Gonsalvus con el posible origen de La Bella y la Bestia.",
+      "texto": "Petrus Gonsalvus y Catherine conectan el relato con La Bella y la Bestia sin convertirlo en cuento tradicional. Las ilustraciones de Nareme Melián acompañan una mirada sobre identidad, poder y relaciones humanas.",
       "evidencias": [
         "sinopsis_editorial",
+        "otros_papeles",
         "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Nareme Melián ilustra esta versión de la historia de Petrus Gonsalvus y Catherine, escrita por Ernesto J. Rodríguez Abad. Diego PUN Ediciones la publica dentro de Tallo de palabras, en un volumen de 96 páginas. Las ilustraciones acompañan una narración que recupera personajes históricos relacionados con La Bella y la Bestia.",
+      "texto": "Diego PUN Ediciones lo publica en Tapa dura con 96 páginas y medidas de 19 × 1 × 27 cm, 230 g. La colección indicada en el título es Tallo de palabras y la ilustración es de Nareme Melián.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "medidas_y_peso",
+        "titulo",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En tierra de indios. El descubrimiento del Lejano Oeste (Descubridores) permite establecer una comparación por el contexto histórico y el contacto entre culturas. La bestia guanche y la bella de París (Tallo de palabras) se centra en las consecuencias de la conquista de Tenerife y el traslado de Pedro González a Francia, mientras que el título de Philippe Nessmann sitúa su asunto en el descubrimiento del Lejano Oeste.",
+      "texto": "En tierra de indios. El descubrimiento del Lejano Oeste (Descubridores) también parte de un territorio conquistado, pero en el Lejano Oeste. Aquí el desplazamiento va de Tenerife a la corte francesa y al matrimonio de Pedro González.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788483431757"
@@ -45,6 +55,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53842b3f1e3be810",
-  "origen": "copilot-web"
+  "fuente_hash": "a7f9eea297e2786a",
+  "origen": "meta-web"
 }

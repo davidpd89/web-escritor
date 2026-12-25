@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El millonario de la pasta de dientes: 15 (El jardín invisible) presenta a lectores infantiles una historia sobre emprendimiento, amistad y decisiones económicas. Rufus intenta fabricar dentífrico más barato con ayuda de Kate, y ambos deben resolver los problemas que surgen al empezar a venderlo entre sus vecinos.",
+      "texto": "Rufus decide fabricar pasta de dientes en casa porque la de la tienda le parece cara, y Kate le ayuda a probar fórmulas. Con 144 páginas, la historia sigue el paso de experimento casero a venta a los vecinos y los retos que eso plantea a su amistad.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Invisibles publica El millonario de la pasta de dientes: 15 (El jardín invisible) en tapa dura, con 144 páginas en castellano. Esta edición de Jean Merrill pertenece a El jardín invisible y tiene como fecha de publicación el 19 de enero de 2027.",
+      "modulo": "lecturas_afines",
+      "texto": "Mientras todo cambia presenta a Maya, de doce años, en una ficción infantil contemporánea. El millonario de la pasta de dientes: 15 (El jardín invisible) pone en cambio a Rufus y Kate ante un pequeño negocio de dentífrico, con vecinos como clientes y decisiones sobre valores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409961009"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "727096a4f6fb5c1e",
-  "origen": "copilot-web"
+  "fuente_hash": "ab0090a273894a0c",
+  "origen": "meta-web"
 }

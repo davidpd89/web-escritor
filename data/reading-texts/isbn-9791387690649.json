@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rey de espinas: 57 (Noches Negras), de Mark Lawrence, pertenece a la fantasía y está publicado dentro de Noches Negras. El título lo identifica como el n.º 57 de esa colección, una numeración editorial que permite localizar el volumen sin establecer por sí misma su posición dentro de una saga narrativa.",
+      "texto": "Jorg ya conoce quién mueve los hilos de la guerra que reduce el imperio a cenizas y ha recorrido un largo camino de venganza. Frente a sus puertas avanzan veinte mil hombres guiados por un héroe resplandeciente, mientras él descarta arrodillarse o combatir en una batalla justa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 472 páginas de Rey de espinas: 57 (Noches Negras) se presentan en tapa blanda bajo el sello Nocturna Ediciones. El volumen de Mark Lawrence está publicado en castellano y fechado el 18 de enero de 2027.",
+      "modulo": "encaje_documentado",
+      "texto": "Guerra interminable, peones por reunir y reglas por dominar definen la fantasía protagonizada por Jorg. Su ventaja no es militar: sabe qué piezas tumbar primero y asume que nunca pretendió jugar limpio ante un enemigo presentado como invencible.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mata a todos los magos: 1 (Las cuentas del bárbaro) sigue a Gotchimus buscando ayuda de magos del imperio. Rey de espinas: 57 (Noches Negras) pone a Jorg ante veinte mil hombres y un campeón reunificador.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419120649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf049c18cfef88b8",
-  "origen": "copilot-web"
+  "fuente_hash": "204e5a6ec05f8518",
+  "origen": "meta-web"
 }

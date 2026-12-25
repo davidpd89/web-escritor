@@ -4,33 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Shy 28, de Bukimi Miki, está orientado a lectores de cómic y manga que siguen entregas numeradas. El título lo identifica como el n.º 28, por lo que permite localizar un volumen concreto de Shy dentro de una serie publicada en castellano por Panini Comics.",
+      "texto": "Una falsa Shy comete fechorías y siembra caos en el mundo en Shy 28, de Bukimi Miki. Never Land, base de la organización Amalareiks, deja el fondo del lago Gekkyô y sube al cielo. El volumen tiene 192 páginas y lo publica Panini Comics.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "categorias",
-        "editorial",
-        "idioma"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Panini Comics publica Shy 28 en formato Bunko de tapa blanda, con 192 páginas en castellano. La edición de Bukimi Miki está fechada el 21 de enero de 2027 y se identifica mediante el ISBN 9791370584436.",
+      "modulo": "encaje_documentado",
+      "texto": "Never Land se convierte en isla voladora al abandonar el lago Gekkyô, mientras una falsa Shy altera el mundo con sus actos. La pregunta que mueve el tomo es quién perseguirá esa base de Amalareiks ya en el cielo. Bukimi Miki firma las 192 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Undead unluck 26, de Yoshifumi Tozuka, anuncia que Andy vuelve al campo de batalla. Shy 28, de Bukimi Miki, desplaza el peligro a una impostora y a Never Land ascendiendo desde el lago Gekkyô. El regreso de un personaje manda en un caso; la persecución de una isla voladora, en el otro.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370582357"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10c923d68215b874",
-  "origen": "copilot-web"
+  "fuente_hash": "65dff6b183d3c723",
+  "origen": "meta-web"
 }

@@ -4,41 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "99 casos de lógica y misterio, con tableros inspirados en la mecánica del buscaminas, forman Minemurder. 99 casos de lógica y misterio. Quien resuelve debe localizar al asesino según quién compartía habitación con la víctima.",
+      "texto": "Noventa y nueve tableros a todo color proponen deducir al culpable mediante lógica inspirada en el buscaminas. Está pensado para adultos que disfrutan de pasatiempos deductivos y escenarios de misterio sin trama novelada.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Minemurder. 99 casos de lógica y misterio, de E.R. Bucket, tiene 224 páginas en tapa blanda con solapas de Roca Editorial. Incluye 99 tableros ilustrados a todo color, con 3 niveles de dificultad. Está en castellano, con fecha editorial 2026-11-26, y los formatos disponibles recogen solo esa tapa blanda.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Crucicrímenes: Observa la escena del crimen. Completa el crucigrama. Resuelve el caso (Libro interactivo) resuelve mediante crucigramas, frente a los tableros de Minemurder. 99 casos de lógica y misterio. Cluedo. El libro oficial: Pon a prueba tus dotes de detective con más de 80 apasionantes desafíos (Libro interactivo) anuncia más de 80 desafíos, cifra distinta de los 99 casos.",
+      "texto": "Comparte con Crucicrímenes: Observa la escena del crimen. Completa el crucigrama. Resuelve el caso (Libro interactivo) la mecánica de deducción en tapa blanda, aunque resuelve cada caso con rejillas de proximidad en tres niveles de dificultad. Difiere de 80 crímenes imposibles de resolver (FUERA DE ESCENA) al prescindir de enigmas literarios en favor de 224 páginas de tableros.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388220586",
-        "isbn-9791388220395"
+        "isbn-9791388015816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6b6dbce796d7d18",
-  "origen": "meta-web"
+  "fuente_hash": "36a23f9c04d3f511",
+  "origen": "gemini-web"
 }

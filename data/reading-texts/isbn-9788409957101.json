@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeños sueños resbaladizos, firmado por Lola Marcos, se dirige a quienes buscan una ficción breve de 122 páginas. El sello Medusa Books edita este título en castellano dentro de su catálogo de prosa actual.",
+      "texto": "Lola Marcos reúne aquí cuarenta y siete piezas breves en 122 páginas, algunas reducidas a unas pocas líneas. El relato que da nombre al conjunto presenta a una mujer pescando desde su ventana algo que se le escapó: sus sueños.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Pérdida, miedos de infancia, dudas del amor, enfermedad y vejez se alternan con piezas que hacen reír y otras fantásticas. Las voces cambian, del niño ante un tiovivo a la anciana que perdió su bolsito, con finales casi siempre abiertos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kindle y tapa blanda conviven en la oferta de Pequeños sueños resbaladizos. La edición impresa de Medusa Books suma 122 páginas en castellano, publicada el 30 de noviembre de 2026.",
+      "modulo": "lecturas_afines",
+      "texto": "Al fin y al cabo: 2 (Narrativa), de Lourdes Oñederra Olaizola, se centra en una madre y su única hija en forma de novela. Hermanas, de Anna Dee, se presenta por su revelación psicológica, mientras aquí la unidad son cuarenta y siete cuentos breves.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388391620",
+        "isbn-9788412994087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "685830663ff78dc4",
-  "origen": "gemini-web"
+  "fuente_hash": "686697a8e0cd77fd",
+  "origen": "meta-web"
 }

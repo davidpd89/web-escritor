@@ -24,6 +24,15 @@ class UnaSolaCadena(unittest.TestCase):
             self.assertIn('materializar.construir(ROOT', texto, file)
             self.assertNotIn("('build-pagefind-index.py',)", texto, f'{file} vuelve a copiar la cadena')
 
+    def test_las_paginas_del_atlas_se_regeneran_en_un_conflicto(self):
+        """25/12, #3055: un conflicto en el hub del Atlas abortaba regenerar-pr aunque build-atlas-pages lo rehace."""
+        self.assertTrue(mat.regenerable('atlas-literario/index.html'))
+        self.assertTrue(mat.regenerable('atlas-literario/madrid/index.html'))
+        self.assertFalse(mat.generado('atlas-literario/index.html'))   # versionadas: no se ignoran
+        self.assertFalse(mat.regenerable('data/atlas/catalogue.json'))  # sus datos sí son un conflicto real
+        rebase = (ROOT / 'scripts' / 'rebase-regenerando.py').read_text(encoding='utf-8')
+        self.assertIn("('build-atlas-pages.py'", rebase, 'regenerable sin builder que las rehaga tras el rebase')
+
     def test_el_codigo_de_recomendaciones_no_es_generado(self):
         self.assertFalse(mat.generado('recomendaciones/reading-catalogue.js'))
         self.assertTrue(mat.generado('recomendaciones/libro/x/index.html'))

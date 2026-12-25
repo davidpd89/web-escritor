@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Reflexiones breves sobre el lenguaje articulan este volumen de Carmen Amores, concebido para lectores interesados en el pensamiento contemporáneo sobre la palabra. La obra se sitúa en la intersección entre el ensayo y la filosofía sin desarrollar una trama narrativa.",
+      "texto": "A partir de 16 años, Carmen Amores plantea el lenguaje como asunto de convivencia, acento y memoria compartida. Sus 138 páginas se mueven entre ética de nombrar, silencio fértil y herencia familiar.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ciento treinta y ocho páginas en tapa blanda definen el ejemplar de Editorial Manos de Pan en castellano, fechado el 25 de noviembre de 2026. No figuran alternativas digitales ni de audio para Una patria pequeña en la garganta: Pensamientos sobre el lenguaje hoy.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cuatro ejes ordenan este ensayo filosófico y poético sobre la palabra en la vida diaria. María Zambrano y Simone Weil aparecen como referencias para pensar responsabilidad, herida y belleza cotidiana.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esencia: (Al correr de los días): 10 (Ensayo) reúne aforismos sobre la vida y las contradicciones humanas. Una patria pequeña en la garganta: Pensamientos sobre el lenguaje hoy desarrolla un ensayo continuo centrado en nombrar, callar y convivir.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388292118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d5f68e0e4f88331",
-  "origen": "gemini-web"
+  "fuente_hash": "302ad9518a2a88d8",
+  "origen": "meta-web"
 }

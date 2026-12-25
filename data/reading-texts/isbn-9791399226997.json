@@ -1,32 +1,41 @@
 {
   "id": "isbn-9791399226997",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kakifly firma K-On! Vol. 3, cuyo título lo identifica como el n.º 3 de la serie. Es cómic y novela gráfica con humor, en 128 páginas editadas por Sekai Editorial. Leerlo después de los volúmenes anteriores mantiene el orden de la serie.",
+      "texto": "Kakifly continúa en 128 páginas las locuras de una banda musical absurda en manga seinen y yuri con humor. Quien siga la serie llega aquí tras los volúmenes anteriores y encuentra el mismo grupo como centro de las escenas.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sekai Editorial edita K-On! Vol. 3 en tapa blanda, con 128 páginas en castellano. Es el único formato disponible para este volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Humor y música definen esta entrega de manga seinen y yuri, situada entre los más vendidos de Manga yuri el 24 de diciembre de 2026. Las escenas giran en torno a las ocurrencias de la banda, sin un antagonista externo como eje.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "K-On! Vol. 2 precede directamente a este volumen de Kakifly y mantiene a la misma banda. Konosuba 11 cambia el club musical por Kazuma Sato, un hikikomori aficionado a videojuegos, manga y anime.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399226904",
+        "isbn-9791388487972"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6588a3a03d5ecc3e",
+  "fuente_hash": "65f9b1c13c9f29cb",
   "origen": "meta-web"
 }

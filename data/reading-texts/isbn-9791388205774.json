@@ -1,34 +1,38 @@
 {
   "id": "isbn-9791388205774",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recaredo Veredas aborda Qué es el trauma en 68 páginas, una extensión muy breve para una pregunta directa. Sílex Ediciones lo incluye en ciencia y el catálogo lo sitúa en psicología, así que encaja con quien busca una primera aproximación corta al tema.",
+      "texto": "68 páginas en la colección Qué es de Sílex Ediciones introducen el trauma a un público amplio. Recaredo Veredas lo define como herida psíquica y biológica capaz de detener el tiempo y condicionar la conducta.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial",
         "sinopsis_editorial",
-        "categorias"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "68 páginas en tapa blanda forman Qué es el trauma en Sílex Ediciones, en castellano. No hay Kindle ni audiolibro entre los formatos recogidos para este volumen breve de Recaredo Veredas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "De Charcot y Freud a Van der Kolk y Judith Lewis Herman, el recorrido examina consecuencias en personalidad y relaciones y vías de curación. Cierra rastreando el trauma en literatura y cine, de las tragedias griegas a Rambo.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Este dolor no es mío: Identifica y resuelve los traumas familiares heredados, Nueva edición ampliada y actualizada. (Psicoemoción), de Mark Wolynn, se centra en traumas familiares heredados. Qué es el trauma hace en cambio una síntesis histórica y cultural en 68 páginas.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788411082778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d80b57719362194e",
+  "fuente_hash": "f350cb14ad0ce42d",
   "origen": "meta-web"
 }

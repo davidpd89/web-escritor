@@ -4,25 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de manga fantástico interesados en el aprendizaje de la magia, las relaciones entre maestros y discípulos y los límites del conocimiento. Su conflicto familiar y los peligros de los conjuros prohibidos lo alejan de las historias centradas exclusivamente en aventuras cómicas.",
+      "texto": "Quinta entrega en tapa dura de la edición Grimorio de Kamome Shirahama, con 416 páginas. Coco parte hacia la Torre de los Libros en busca de un conjuro prohibido para salvar a su madre mientras se prepara el Festival de la Noche de Plata.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Milky Way Ediciones contiene 416 páginas. La encuadernación rígida ofrece mayor protección a un volumen ilustrado de esta extensión, especialmente si se conserva como parte de una colección o se relee con frecuencia.",
+      "modulo": "lecturas_afines",
+      "texto": "Continúa el arco directo de Atelier 04 OF Witch hat ED. Grimorio vol. 4 y amplía el conflicto de Qifrey, don Nornoa y los Sombreros de Ala en 416 páginas. Frente a Atelier OF Witch hat special stories, apuesta por una única línea argumental de larga extensión en vez de relatos cortos.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495236",
+        "isbn-9791388055843"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e1e75aad2b28839",
-  "origen": "chatgpt-web"
+  "fuente_hash": "98613bffb86c8fcb",
+  "origen": "gemini-web"
 }

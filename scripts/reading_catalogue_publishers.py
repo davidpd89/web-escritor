@@ -25,6 +25,12 @@ NOMBRE_MAX = 120
 SLUG_MAX = 60
 _VALID_NAME = re.compile(r"[^\W_](?:[^\W_]|[ &.,'’·/-]){1,%d}\Z" % (NOMBRE_MAX - 2))
 _GENERIC = {'editorial', 'varios', 'sin editorial', 'desconocida', 'n/a'}
+# Marcas de autoedición que no nombran a ningún sello: «Autoedición» llegó a tener ficha con libros de ISBN 978-84-09
+# de autores distintos (auditoría como lector de editoriales, 25/12). Las empresas de autoedición (Letrame, Círculo
+# Rojo) sí son sellos con nombre y no entran aquí.
+_SIN_SELLO = {'autoedicion', 'autoeditado', 'autoeditada', 'autopublicado', 'autopublicacion', 'edicion de autor',
+              'edicion del autor', 'autor editor', 'el autor', 'independently published', 'self published',
+              'self publishing', 'publicacion independiente', 'kdp', 'createspace', 'amazon kdp'}
 # Forma jurídica al final («, S.A.», «S.L.U.»). La clave de casado (catalogo_amazon.publisher_key) ya la ignora.
 LEGAL_FORM = re.compile(r'[\s,]+(?:(?i:s\.\s?[alc]\.?(?:\s?[asup]\.?)?|s\s?[alc]\.(?:\s?[asup]\.?)?|c\.\s?b\.?'
                         r'|ltd\.?|inc\.?|llc|gmbh)|S[ALC][ASUP]?|CB)\s*$')
@@ -99,7 +105,10 @@ def display_name(raw: str) -> str:
             out.append(word.lower())
         else:
             out.append(word[:1].upper() + word[1:].lower())
-    return ' '.join(out)
+    # Siglas con «&» o con puntos: «A&V PUBLISHING» daba «A&v Publishing» y «J.M. BOSCH» «J.m. Bosch» (auditoría
+    # como lector de editoriales, 25/12). «Liberlibro.com» sigue en minúsculas: solo letras sueltas entre puntos.
+    text = re.sub(r'(?<=&)([a-z])', lambda m: m.group(1).upper(), ' '.join(out))
+    return re.sub(r'\b(?:[A-Za-z]\.){2,}', lambda m: m.group(0).upper(), text)
 
 
 def slugify(name: str) -> str:
@@ -131,11 +140,13 @@ def catalogue_publisher(raw_name: str, store: dict, source_url: str, today: str,
     """
     name = display_name(bare_name(raw_name))
     key = normalize_text(name)
-    if not key or key in _GENERIC or not _VALID_NAME.fullmatch(name):
-        raise PublisherError('Nombre de sello no válido para una ficha automática')
     # Misma clave que la carga y el contrato (publisher_key): «Editorial Planeta», «PLANETA» y «Planeta, S.A.» son un
     # solo sello. Sin ella, «Maeva Ediciones» se creó junto a «Ediciones Maeva» del directorio (medido el 23/12).
     own_key = publisher_key(name)
+    # Sin clave propia el nombre es solo oficio («Ediciones», «Editores», «Publishing»): no identifica a un sello y su
+    # ficha juntaría libros de editoriales distintas (25/12).
+    if not key or key in _GENERIC or key in _SIN_SELLO or not own_key or own_key in {'libros', 'press'}             or not _VALID_NAME.fullmatch(name):
+        raise PublisherError('Nombre de sello no válido para una ficha automática')
     if key in directory_names or (own_key and own_key in {publisher_key(n) for n in directory_names}):
         raise PublisherError('El sello ya existe en el directorio: añadir un alias en la configuración')
     host = urlsplit(source_url).hostname

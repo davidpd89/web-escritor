@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde ya no existes, de Raquel Montiel, se clasifica en misterio y thriller y también en narrativa contemporánea. Sus 166 páginas en castellano lo dejan en una extensión corta para ese tipo de novela.",
+      "texto": "Quienes buscan suspense psicológico en clave íntima siguen en Donde ya no existes a Eva tras despertar en un hospital después de un accidente. Raquel Montiel arranca con la negación de sus recuerdos sobre su hija Celia y su relación con Lucas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "genero_amazon",
         "sinopsis_editorial",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Autografía publica Donde ya no existes únicamente en tapa blanda. El libro de Raquel Montiel suma 166 páginas, sin opción en Kindle registrada.",
+      "modulo": "encaje_documentado",
+      "texto": "Esta ficción contemporánea levanta la duda constante sobre si la protagonista ha perdido la cordura o si su entorno oculta algo oscuro. La búsqueda de pruebas empuja la trama hacia secretos inquietantes sobre la vida que Eva cree haber perdido.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la inquietud por los recuerdos que no encajan con Porqué Tú, centrándose en la amnesia y la identidad negada tras un accidente. Se aparta del entorno académico de Dragonhall: Las siete voces al situar el misterio en un hospital y el círculo cercano.",
+      "evidencias": [
+        "afines_catalogo",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409965977",
+        "isbn-9788409951635"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ee07ab349424ba4",
-  "origen": "meta-web"
+  "fuente_hash": "9ba9e731cfc061e9",
+  "origen": "gemini-web"
 }

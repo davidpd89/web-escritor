@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 2 de la serie AltramuzGL, por lo que encaja con lectores que siguen la continuidad de Lambo en Un amor en Suphan: 2 (AltramuzGL). Combina romance y humor en castellano con una trama ligada a la entrega anterior.",
+      "texto": "Sujintra, de la alta sociedad de Bangkok, debe convertirse en prometida de Klaokavee en Suphan Buri para conseguir unos terrenos. Lambo plantea comedia romántica entre arrozales, búfalos y gallinas, con deseo y convivencia forzada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Altramuz Editorial publica Un amor en Suphan: 2 (AltramuzGL) en tapa blanda con 272 páginas, único formato indicado en la ficha. La edición fechada el 2026-11-28 mantiene una extensión contenida de novela breve o estándar.",
+      "modulo": "encaje_documentado",
+      "texto": "Dos mujeres de mundos opuestos negocian dinero, barro e insectos antes que sentimientos declarados. La motocicleta y la camiseta de fertilizantes de Klaokavee marcan el choque con los modales de Sujintra en 272 páginas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alya a veces me susurra en ruso 9 (Shônen - Alya) es manga estudiantil de romance y enredos, con público y formato distintos. FELIZ NAVIDARK: Novela Dark RomCom mezcla comedia romántica y secuestro en Nochebuena, frente al pacto de prometida en Suphan Buri.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791043309670",
+        "isbn-9788409943463"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6bde67db754d57c5",
-  "origen": "gemini-web"
+  "fuente_hash": "5967839de53d252a",
+  "origen": "meta-web"
 }

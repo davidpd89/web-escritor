@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poemas breves y contención verbal definen Un bosque de pocas palabras, firmado por Ignacio Lombo Montañés. Encaja con lectores de poesía contemporánea que prefieren composiciones recogidas frente a desarrollos extensos.",
+      "texto": "Haikus, tankas y dibujos de Ignacio Lombo Montañés componen Un bosque de pocas palabras en 94 páginas. Quien lee poesía breve sobre la naturaleza, las estaciones y la luna tiene aquí esas tres formas reunidas por el propio autor ilustrador.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 94 páginas en tapa blanda, la edición de Editorial la Fragua del Trovador sale en castellano con fecha 2026-12-01. No figura alternativa digital ni de cubierta rígida entre sus formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Estaciones y paso del tiempo ordenan una primera parte de haikus sobre naturaleza. Después llega la luna en la oscuridad, el silencio y la armonía, antes de haikus-homenajes y tankas de cierre.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vivir es este instante: (Haikus abortados): 118 (Colección Literaria Ojo de Pez), de José Juan Martín-Gil Córdoba, comparte el haiku como forma breve. Bajo el silencio de las palabras desgastadas: 638, de Joan Antón Oltra, recorre las estaciones de la conciencia, mientras Ignacio Lombo Montañés las mira en la naturaleza y añade dibujos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788477894407",
+        "isbn-9791388356087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e430510d3cdeee4",
-  "origen": "gemini-web"
+  "fuente_hash": "6fa4563dc6e38bd9",
+  "origen": "meta-web"
 }

@@ -271,9 +271,19 @@ class BuilderFicha(unittest.TestCase):
                   {'id': 'ajeno', 'titulo': 'Dos', 'autores': ['Y'], 'estado': 'publicado'},
                   {'id': 'borr', 'titulo': 'Tres', 'autores': ['Z'], 'estado': 'borrador'},
                   {'id': 'visto', 'titulo': 'Cuatro', 'autores': ['W'], 'estado': 'publicado'}]
-        data = {'libros': libros}
+        data = {'libros': libros, 'categorias': []}
         out = builder.amazon_related(data, libros[0])
         self.assertEqual([(m, x['id']) for _, m, x in out], [('También lo compraron en Amazon', 'ajeno'), ('También lo vieron en Amazon', 'visto')])
+
+    def test_relacionados_de_amazon_del_mismo_publico_y_edad_cercana(self):
+        def libro(i, **k):
+            return {'id': i, 'titulo': i, 'autores': [i], 'estado': 'publicado', **k}
+        libros = [libro('yo', edad_recomendada='A partir de 6 años', tambien_compraron=['mayor', 'juvenil', 'cerca']),
+                  libro('mayor', edad_recomendada='A partir de 14 años'), libro('juvenil'), libro('cerca', edad_recomendada='A partir de 8 años')]
+        data = {'libros': libros, 'categorias': [{'id': c, 'nombre': c, 'tipo': 'publico', 'activa': True, 'orden': 1} for c in ('infantil', 'juvenil')],
+                'libro_categorias': [{'libro_id': 'yo', 'categoria_id': 'infantil'}, {'libro_id': 'juvenil', 'categoria_id': 'juvenil'},
+                                     {'libro_id': 'cerca', 'categoria_id': 'infantil'}]}
+        self.assertEqual([x['id'] for _, _, x in builder.amazon_related(data, libros[0])], ['cerca'])
 
 
 if __name__ == '__main__':

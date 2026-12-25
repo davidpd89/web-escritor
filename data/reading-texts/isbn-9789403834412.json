@@ -4,23 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Francisco Jimenez Conde recorre Los reyes de españa en 176 páginas para quien busca un panorama de los monarcas españoles en un solo volumen. Bookmundo lo publica en castellano, con fecha editorial del 22 de diciembre de 2026. La editorial lo incluye en biografías y memorias.",
+      "texto": "176 páginas bastan a Francisco Jimenez Conde para encadenar semblanzas breves de monarcas españoles. El arco abarca más de cinco siglos, desde la conformación de España como nación reconocible hoy.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Francisco Jimenez Conde resume en biografías breves a los Reyes que han gobernado España durante más de quinientos años. Parte de que el presente se entiende por ese devenir de acontecimientos y busca dar luz sobre cinco siglos, en 176 páginas.",
+      "evidencias": [
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Don juan de Austria: Entre la gloria y el destino, también de Francisco Jimenez Conde, se centra en una figura concreta. Los reyes de españa abarca en cambio a los reyes en plural.",
+      "texto": "Don juan de Austria: Entre la gloria y el destino, de Francisco Jimenez Conde, se concentra en una figura nombrada en su título. Los reyes de españa, en cambio, encadena biografías resumidas de gobernantes durante más de quinientos años.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9789403977027"
@@ -29,6 +33,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47d7f9a20dba1f0c",
+  "fuente_hash": "b52723a0e650acd4",
   "origen": "meta-web"
 }

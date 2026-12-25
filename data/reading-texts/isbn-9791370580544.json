@@ -4,50 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguidores de Conan en su etapa con Bruce Jones, Val Mayerik y John Buscema encuentran aquí Conan the Barbarian 139-144. La Era Hyboria y el relato En el cubil de los malditos marcan el tono de Biblioteca conan. Conan el barbaro 24.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Seis números, Conan the Barbarian 139-144, forman la materia de este tomo de la Era Hyboria. Continúa la etapa acreditada a Bruce Jones, Val Mayerik y John Buscema, con En el cubil de los malditos entre los relatos citados. La lectura es, por tanto, de episodios reunidos y no de una novela gráfica única.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "160 páginas en tapa blanda (Bunko) recogen Conan the Barbarian 139-144 en la edición de Panini Marvel fechada el 2026-11-26. No constan Kindle ni audiolibro para Biblioteca conan. Conan el barbaro 24.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Biblioteca conan el bárbaro 23 1982: Conan the barbarian 133-138 usa precede en numeración a este tomo. Biblioteca conan. Conan el barbaro 24 avanza a Conan the Barbarian 139-144, con Val Mayerik junto a Bruce Jones y John Buscema.",
+      "texto": "Biblioteca conan. Conan el barbaro 24 reúne seis entregas consecutivas de las aventuras de Conan ambientadas en la Era Hyboria. El volumen prosigue el trabajo de Bruce Jones, Val Mayerik y John Buscema e incorpora relatos como En el cubil de los malditos, dentro de una colección que recupera historietas del personaje.",
       "evidencias": [
         "titulo",
         "autores",
         "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La Era Hyboria sirve de escenario a los relatos de Conan incluidos en este volumen. La recopilación abarca Conan the Barbarian 139-144 y contiene, entre otras historias, En el cubil de los malditos, dentro de la etapa desarrollada por Bruce Jones, Val Mayerik y John Buscema.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblioteca conan el bárbaro 23 1982: Conan the barbarian 133-138 usa reúne las entregas inmediatamente anteriores de la misma serie. Biblioteca conan. Conan el barbaro 24 continúa con los números 139-144, mientras que Biblioteca conan. Conan el barbaro 25 recoge los números 145-147, Annual 7 y Conan of the Isles.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370139995"
+        "isbn-9791370139995",
+        "isbn-9791370584115"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f73275548d6a9c6d",
-  "origen": "meta-web"
+  "fuente_hash": "987eddbd3cd4daa9",
+  "origen": "copilot-web"
 }

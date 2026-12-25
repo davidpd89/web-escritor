@@ -3,33 +3,28 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El recorrido parte de la trayectoria pictórica iniciada en 1999 con spray para leer las paredes como archivo de luchas colectivas. Combina testimonio en primera persona y comunicación política sobre el espacio público.",
+      "modulo": "para_quien",
+      "texto": "Roc Blackblock recorre murales de Barcelona desde su primer spray en 1999 hasta convertirlos en profesión. Vecinos, colectivos y movimientos sociales forman la memoria compartida que recoge el libro.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pol·len Edicions publica Las calles son nuestras: Una crónica gráfrica de la Barcelona rebelde: 19 (De l'ull al dit) en tapa blanda, con 224 páginas en español y fecha prevista para el 20 de enero de 2027. La ficha recoge únicamente este formato impreso dentro de la serie De l'ull al dit, sin variantes en cartoné ni lectura digital. El ISBN 9788410255661 identifica esta tirada de extensión media para reunir murales y contribuciones.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Barcelona se lee desde sus paredes pintadas y desde quienes defienden el espacio público. Roc Blackblock suma voces como las de José Mansilla y Dolors Marín a su propio recorrido desde 1999.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Metrópolis Barcelona, de Rosina Vinyes i Ballbé, comparte el anclaje urbano en la ciudad condal, aunque prioriza la lectura histórica frente al muralismo reivindicativo de Las calles son nuestras: Una crónica gráfrica de la Barcelona rebelde: 19 (De l'ull al dit). Respecto a Utopías artísticas de revuelta: Claremont road, Reclaim the streets, La ciudad de Sol: 2 (Ensayo), de Julia Ramírez-Blanco, el cruce está en la protesta en la calle, pero aquí pesa más el archivo de un autor.",
+      "texto": "Metrópolis Barcelona comparte Barcelona como territorio, pero Roc Blackblock lo cuenta desde murales y luchas vecinales. Utopías artísticas de revuelta: Claremont road, Reclaim the streets, La ciudad de Sol: 2 (Ensayo) reúne otros escenarios de revuelta artística, no una crónica personal barcelonesa.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788487881602",
@@ -37,11 +32,8 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "274037f729c930eb",
-  "origen": "gemini-web"
+  "fuente_hash": "ec6afa55d443fc1f",
+  "origen": "meta-web"
 }

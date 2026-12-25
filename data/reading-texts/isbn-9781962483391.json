@@ -1,0 +1,48 @@
+{
+  "id": "isbn-9781962483391",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Oliver Elliott firma Regreso a Shambhala: Lo que un neurocientífico escéptico descubrió sobre la mente en un monasterio tibetano, con 264 páginas. Shuo Luo lo incluye en religión y espiritualidad.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Monasterio tibetano, mente y neurocientífico escéptico son los tres términos que el título completo de Oliver Elliott pone en relación. Shuo Luo publica Regreso a Shambhala: Lo que un neurocientífico escéptico descubrió sobre la mente en un monasterio tibetano en castellano y tapa blanda, con 264 páginas. La editorial lo incluye en religión y espiritualidad y fecha su publicación el 7 de diciembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La respuesta Zen: La Mente Manifiesta La Realidad, de Miao Tsan, también pone la mente en el centro. Oliver Elliott la aborda desde un monasterio tibetano y desde su posición de neurocientífico escéptico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781735458502"
+      ]
+    }
+  ],
+  "descartados": [
+    "lecturas_afines: repite otro bloque",
+    "faltan módulos: lecturas_afines"
+  ],
+  "version": 3,
+  "fuente_hash": "50c5e9a0c1cd1a69",
+  "origen": "meta-web"
+}

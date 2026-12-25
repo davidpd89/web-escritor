@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los niños que siguen historias breves con arcoíris mágicos y valores encuentran aquí la propuesta de María José Seguí. Pablo y Valentina: la aventura del arcoíris reúne 32 páginas centradas en lo que cada color representa dentro de un recorrido compartido.",
+      "texto": "Pablo y Valentina protagonizan un cuento infantil para niños que empiezan a explorar valores personales mediante historias fantásticas. Su aventura consiste en seguir un arcoíris cuyos colores representan distintas cualidades humanas. El relato ocupa 32 páginas y utiliza ese recorrido mágico para explicar que el valor de cada persona reside en sus propias cualidades.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura de Npq Editores es la única edición recogida para Pablo y Valentina: la aventura del arcoíris. Cuenta con 32 páginas en castellano y fecha de publicación del 30 de noviembre de 2026.",
+      "modulo": "lecturas_afines",
+      "texto": "Azuri (Meves) y Pablo y Valentina: la aventura del arcoíris comparten una mirada infantil sobre la identidad y las cualidades personales. En Azuri (Meves), un cuervo se siente diferente de su familia y de los demás, lo que le provoca tristeza. Pablo y Valentina, en cambio, aprenden mediante los colores de un arcoíris mágico que las cualidades de cada persona constituyen su verdadero tesoro.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ],
+      "enlaces": [
+        "isbn-9791388310287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d800d3bf4f2632c",
-  "origen": "gemini-web"
+  "fuente_hash": "690dbae5efdffe42",
+  "origen": "copilot-web"
 }

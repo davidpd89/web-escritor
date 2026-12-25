@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oxford y un sótano con una mujer y un niño sin identificar sitúan la lectura en la investigación policial adulta. El inspector Adam Fawley conecta ese hallazgo con una desaparición anterior sin resolver.",
+      "texto": "Adam Fawley investiga a una mujer y un niño hallados encerrados en un sótano de Oxford, sin identidad ni denuncias que encajen. Quien busque novela policíaca británica con un caso antiguo sin resolver encontrará ambas líneas unidas.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cara Hunter plantea un caso de encierro en un barrio adinerado donde el propietario anciano niega haber visto a las víctimas. La tensión procede de los secretos del vecindario y de la ausencia de registros de desapariciones similares.",
+      "texto": "Un barrio adinerado y un propietario anciano que niega conocer a las víctimas sostienen el enigma inicial. Cara Hunter hace que una desaparición pasada de Fawley aporte la pista decisiva para mirar el vecindario.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Duomo Ediciones publica El sótano de Oxford en tapa blanda con 416 páginas. También consta en Kindle, sin audiolibro entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "La verdad sobre el caso Harry Quebert (edición limitada cantos tintados) (Campaña | Edición con cantos tintados) comparte el peso de un caso que remueve el pasado, aunque su presentación es la de un fenómeno editorial. El sótano de Oxford se diferencia por el encierro en una casa habitada y por la mujer que no habla.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466353991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b4a0d5f45583de7",
+  "fuente_hash": "e7ebbe87a63cec3f",
   "origen": "meta-web"
 }

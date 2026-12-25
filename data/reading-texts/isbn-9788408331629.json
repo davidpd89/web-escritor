@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El humor absurdo y la sátira institucional son los principales intereses de lectura de El cocodrilo. La historia de Iván Matvéich, un funcionario que acaba dentro de un reptil, convierte una situación imposible en una crítica del funcionamiento de la burocracia.",
+      "texto": "Un paseo con su esposa termina con Iván Matvéich dentro de un cocodrilo exhibido como atracción en una galería petersburguesa. Fiódor Dostoievski usa esa encerrona para criticar la burocracia en 112 páginas.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Dentro de la narrativa breve satírica, El cocodrilo contrapone una situación extraordinaria con las reacciones cotidianas de quienes la presencian. La negativa del propietario a abrir el vientre del animal, pese a las peticiones de la esposa del funcionario, sostiene el conflicto de una ficción publicada en un volumen de 112 páginas.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "genero_amazon",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Memorias del subsuelo (edición de lujo ilustrada) (Pensamiento) comparte con El cocodrilo el uso de la ficción para plantear cuestiones que trascienden el argumento. La primera desarrolla una reflexión filosófica, mientras El cocodrilo recurre a una situación disparatada para cuestionar la burocracia mediante el humor.",
+      "modulo": "encaje_documentado",
+      "texto": "Clásicos y Relatos y antologías son las rutas de Amazon para esta pieza breve. El propietario se niega a abrir el vientre del animal mientras Iván Matvéich permanece instalado dentro.",
       "evidencias": [
-        "titulo",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jugador (El libro de bolsillo - Bibliotecas de autor - Biblioteca Dostoyevski) trata la adicción al juego y la ruleta. El cocodrilo, en cambio, usa al funcionario Iván Matvéich dentro de la bestia para criticar la burocracia.",
+      "evidencias": [
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788430628742"
+        "isbn-9791370093723"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a8b89ec5ae0c8af",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d9dc2c377788226e",
+  "origen": "meta-web"
 }

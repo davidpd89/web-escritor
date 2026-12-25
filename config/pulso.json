@@ -40,6 +40,11 @@
    "max_horas": 26
   },
   {
+   "nombre": "tarea WEB_Libros_Telegram_Kindle",
+   "tarea": "WEB_Libros_Telegram_Kindle",
+   "max_horas": 26
+  },
+  {
    "nombre": "tarea RRSS Vigilante novedad del dia",
    "tarea": "RRSS Vigilante novedad del dia",
    "max_horas": 26
@@ -164,6 +169,11 @@
   {
    "nombre": "autores pendientes",
    "workflow": "reading-authors-sync.yml",
+   "max_horas": 30
+  },
+  {
+   "nombre": "sinopsis pendientes",
+   "workflow": "reading-sinopsis.yml",
    "max_horas": 30
   },
   {

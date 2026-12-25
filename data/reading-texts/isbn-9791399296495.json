@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Reyes Collado firma Telenovela: Historias para el corazón dentro del ámbito de arte y diseño. Resulta adecuado para quien busca lecturas vinculadas a la creación visual y cultural con un enfoque narrativo.",
+      "texto": "Pasión de Gavilanes, Rubí, Carita de ángel y La señora sirven a Reyes Collado para recorrer el melodrama televisivo. Quien recuerda historias oídas por radio o vistas por televisión encuentra origen, evolución y entrevistas en 208 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "categorias"
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle conviven en este título de 100 Acres, con 208 páginas en la edición impresa en castellano. El formato físico fija el volumen en 208 páginas; el digital ofrece la lectura en lector electrónico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Pasión de Gavilanes, Rubí, Carita de ángel, El cuerpo del deseo y La señora reaparecen en el recorrido de Reyes Collado por el melodrama. Sus 208 páginas tratan origen, evolución, escritores influyentes y tendencias industriales, con entrevistas a actores y guionistas sobre cómo se hace cada telenovela.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dojo. Las artes marciales en el cine volumen 1: De Tokio a hollywood (1945-1988), de David Da Silva, estudia cine entre 1945 y 1988. Telenovela: Historias para el corazón se queda en el melodrama televisivo y en títulos como Rubí o Pasión de Gavilanes.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399256857"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c117602fb416e1ba",
-  "origen": "gemini-web"
+  "fuente_hash": "eb9021edf844cd6a",
+  "origen": "meta-web"
 }

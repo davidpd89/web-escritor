@@ -26,6 +26,7 @@ import reading_quarantine
 import biseccion_carga
 import catalogo_estado as estado
 import presupuesto_sitio as presupuesto
+import sinopsis_almacen
 import materializar_generados as materializar
 from reading_intake_pipeline import ingest, sinopsis_de_respaldo, tidy_prose
 from reading_intake_fetch import read_json, write_if_changed
@@ -188,6 +189,97 @@ def bot_identity(root=ROOT):
     git('config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com', root=root)
 
 
+def arbol_de_fuentes(root=ROOT):
+    """Árbol git de HEAD con los datos fuente que hay ahora en disco. Usa un índice temporal: ni HEAD ni el índice
+    real cambian."""
+    # Todas las fuentes, también las que ya no están en disco: `preparar` omite las que nunca existieron y
+    # registra el borrado de las versionadas (GPT r25-08: filtrar por `exists()` dejaba viva la versión borrada).
+    index = root / git('rev-parse', '--git-path', 'checkpoint-index', root=root).decode().strip()
+    env = {**os.environ, 'GIT_INDEX_FILE': str(index)}
+    try:
+        subprocess.run(['git', 'read-tree', 'HEAD'], cwd=root, check=True, capture_output=True, env=env)
+        git_estado.preparar(root, list(SOURCE_PATHS), env=env)
+        return subprocess.run(['git', 'write-tree'], cwd=root, check=True, capture_output=True, text=True, env=env).stdout.strip()
+    finally:
+        index.unlink(missing_ok=True)
+
+
+def sumar(branch, root=ROOT, skipped=None):
+    """Añade otro punto de guardado a los datos que ya hay en el árbol, sin perder ninguno.
+
+    Lo acumulado hace el papel de main: si los dos traen el mismo libro, gana el que ya estaba. Devuelve las altas que
+    aporta, o None si no aporta nada (todo está ya en main o en lo acumulado)."""
+    from reading_source_recovery import recover
+    git('fetch', '--quiet', 'origin', f'+refs/heads/{branch}:refs/remotes/origin/{branch}', root=root)
+    head = git('rev-parse', 'origin/' + branch, root=root).decode().strip()
+    base = git('merge-base', 'HEAD', head, root=root).decode().strip()
+    bot_identity(root)
+    acumulado = git('commit-tree', arbol_de_fuentes(root), '-p', 'HEAD', '-m', 'Datos acumulados', root=root).decode().strip()
+    return recover(root, head, base, acumulado, skipped)
+
+
+class SinTiempo(Exception):
+    """No cabe trasladar ningún punto de guardado en lo que queda de job."""
+
+
+def reunir_guardados(day, root=ROOT):
+    """Todos los puntos de guardado en una sola carga: (altas, rama que los contiene) o None si no queda ninguno.
+
+    Hasta el 25/12 cada carga recogía uno y las comprobaciones de todo el catálogo (más de una hora) cuestan lo mismo
+    con 60 libros que con 700: ese día había 735 libros preparados esperando en diez ramas. Del más nuevo al más
+    antiguo, para que de un libro repetido quede el dato más reciente. Un punto que no se puede trasladar se aparta con
+    su issue y no se lleva lo de los demás; las ramas solo se borran cuando su contenido está a salvo en otra."""
+    altas, usados = [], []
+    for saved in reversed(checkpoints(root=root)):
+        if sin_tiempo_para_trasladar(saved):
+            if not usados:
+                raise SinTiempo(saved)
+            break  # lo reunido sigue adelante; el resto conserva su rama para la siguiente carga
+        antes = git_estado.foto(root, *SOURCE_PATHS) if usados else None
+        skipped = []
+        try:
+            nuevas = (sumar if usados else carry)(saved, root=root, skipped=skipped)
+        except Exception as exc:  # noqa: BLE001
+            report_stuck(saved, exc, root=root)  # deja el árbol en HEAD
+            if usados:
+                git_estado.restaurar(root, antes, *SOURCE_PATHS)
+            continue
+        if skipped and report_skipped(saved, skipped, root=root) is None:
+            # Sin copia de las apartadas no se publica (eso borraría el punto de guardado): se reintenta mañana.
+            if usados:
+                git_estado.restaurar(root, antes, *SOURCE_PATHS)
+            else:
+                git('reset', '--quiet', '--hard', root=root)
+                git('clean', '--quiet', '-fd', root=root)
+            continue
+        if nuevas is None:
+            print(f'{saved}: ya está en main o en un punto más reciente; se descarta', flush=True)
+            if usados:
+                usados.append(saved)  # puede estar solo en lo reunido: se borra cuando eso esté guardado
+            else:
+                drop_checkpoint(saved, root=root)
+            continue
+        print(f'Datos de {saved} recuperados sin nueva consulta: {len(nuevas)} libros nuevos', flush=True)
+        altas += [b for b in nuevas if b not in altas]
+        usados.append(saved)
+    if not usados:
+        return None
+    destino = usados[0]
+    if len(usados) == 1:
+        return altas, destino
+    # Se reescribe el más nuevo con todo: si la carga se corta después, la siguiente parte de una sola rama.
+    try:
+        cover_store.reconcile_local(root)
+        save_checkpoint(day, root=root, branch=destino)
+    except (Exception, SystemExit) as exc:  # noqa: BLE001
+        print(f'::warning::Los {len(usados)} puntos de guardado siguen en sus ramas ({type(exc).__name__}: {exc})', flush=True)
+        return altas, destino
+    for saved in usados[1:]:
+        drop_checkpoint(saved, root=root)
+    print(f'{len(usados)} puntos de guardado reunidos en {destino}: {len(altas)} libros nuevos', flush=True)
+    return altas, destino
+
+
 def save_checkpoint(day, root=ROOT, branch=None):
     """Sube a una rama propia los datos fuente recién consultados, antes de construir páginas y de las pruebas.
 
@@ -199,17 +291,7 @@ def save_checkpoint(day, root=ROOT, branch=None):
     # El punto de guardado registra portadas del almacén externo: sus bytes se suben antes, o una ejecución
     # posterior podría publicar el catálogo con portadas que no existen (Codex #1495). Sin almacén: no-op.
     cover_store.flush('Portadas de la carga ' + day, root)
-    # Todas las fuentes, también las que ya no están en disco: `preparar` omite las que nunca existieron y
-    # registra el borrado de las versionadas (GPT r25-08: filtrar por `exists()` dejaba viva la versión borrada).
-    paths = list(SOURCE_PATHS)
-    index = root / git('rev-parse', '--git-path', 'checkpoint-index', root=root).decode().strip()
-    env = {**os.environ, 'GIT_INDEX_FILE': str(index)}
-    try:
-        subprocess.run(['git', 'read-tree', 'HEAD'], cwd=root, check=True, capture_output=True, env=env)
-        git_estado.preparar(root, paths, env=env)
-        tree = subprocess.run(['git', 'write-tree'], cwd=root, check=True, capture_output=True, text=True, env=env).stdout.strip()
-    finally:
-        index.unlink(missing_ok=True)
+    tree = arbol_de_fuentes(root)
     if tree == git('rev-parse', 'HEAD^{tree}', root=root).decode().strip():
         return None
     bot_identity(root)
@@ -598,33 +680,19 @@ def refresh(*, publish=False):
                                          'esta propuesta y su rama como referencia; el escritor vuelve a consultar las fuentes.')
     if publish and not heredado:
         # Una ejecución anterior consultó y no llegó a abrir PR: se publica eso, sin consultar de nuevo.
-        for saved in checkpoints():
-            if sin_tiempo_para_trasladar(saved):
-                return
-            skipped = []
-            try:
-                carried = carry(saved, skipped=skipped)
-            except Exception as exc:  # noqa: BLE001
-                report_stuck(saved, exc)
-                continue
-            if skipped and report_skipped(saved, skipped) is None:
-                # Sin copia de las apartadas no se publica (eso borraría el punto de guardado): se reintenta mañana.
-                git('reset', '--quiet', '--hard')
-                git('clean', '--quiet', '-fd')
-                continue
-            if carried is None:
-                print(f'{saved}: ya está en main; se descarta', flush=True)
-                drop_checkpoint(saved)
-                continue
-            print(f'Datos de {saved} recuperados sin nueva consulta: {len(carried)} libros nuevos', flush=True)
+        try:
+            reunido = reunir_guardados(datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat())
+        except SinTiempo:
+            return  # sin_tiempo_para_trasladar ya dejó la cadena encargada
+        if reunido:
+            carried, saved = reunido
             motivo = motivo_para_consultar(saved, carried, ahora_utc())
-            if motivo:
-                heredado = {'new_books': carried, 'consumed': saved}
-                anunciar_consulta(saved, motivo)
-                break
-            # La cadena nocturna lee el informe: un lote recuperado también encadena el siguiente.
-            chain_report(len(carried), consumed=saved, recuperado_de=saved, new_books=carried)
-            return publicar_recuperado({'new_books': carried, 'updated_books': [], 'stats': {}}, checkpoint=saved)
+            if not motivo:
+                # La cadena nocturna lee el informe: un lote recuperado también encadena el siguiente.
+                chain_report(len(carried), consumed=saved, recuperado_de=saved, new_books=carried)
+                return publicar_recuperado({'new_books': carried, 'updated_books': [], 'stats': {}}, checkpoint=saved)
+            heredado = {'new_books': carried, 'consumed': saved}
+            anunciar_consulta(saved, motivo)
     # Con datos recuperados de otra carga, sinopsis, autores y sellos reservan una vuelta de montaje más: con la reserva
     # de una sola, la segunda vuelta no cabía y la carga se aplazaba noche tras noche (21→23/12, 7 ramas sin montar).
     RESERVA['extra'] = CICLO_CI_PR if heredado else 0
@@ -674,6 +742,8 @@ def refresh(*, publish=False):
         if amazon:
             sinopsis_refresh(config, publish=False)
         return
+    if amazon and urgente:
+        sinopsis_guardadas()
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     # Las altas, a salvo antes de precios y sinopsis (r29): esas fases tardan y, si el runner muere o el job agota su
     # tiempo en medio, antes se perdía la noche entera. Mejor esfuerzo: el guardado final, tras ellas, es el que cuenta.
@@ -762,7 +832,7 @@ def refresh(*, publish=False):
         estado.guardar(f'Estado de la ingesta {day}: {len(report["new_books"])} altas')
     aplazada = None
     try:
-        result = assemble(report, changed=changed, checkpoint=saved, **{k: v for k, v in (heredado or {}).items()
+        result = assemble(report, changed=changed, checkpoint=saved, amplia=bool(heredado), **{k: v for k, v in (heredado or {}).items()
                                                                          if k in ('replaced', 'source')})
         drop_checkpoint((heredado or {}).get('consumed'))  # sus datos ya viajan en este lote
     except publisher.publication.PrAbierta as exc:
@@ -853,8 +923,12 @@ def publicar_recuperado(report, **kwargs):
     """`assemble` de un lote recuperado, con sus fases de autor y sello antes y su aviso de fase caída después.
 
     Con libros esperando, ningún repaso va por delante de publicarlos (24/12): autores y sellos quedan para su job."""
-    caidas = [] if report.get('new_books') else fichas_de_autor_y_sello()
-    result = assemble(report, changed=True, **kwargs)
+    if report.get('new_books'):
+        sinopsis_guardadas()
+        caidas = []
+    else:
+        caidas = fichas_de_autor_y_sello()
+    result = assemble(report, changed=True, amplia=True, **kwargs)
     for fase, exc in caidas:
         degrade(fase, exc, 'el resto de la carga siguió')
     return result
@@ -1024,6 +1098,39 @@ def sellos_refresh():
     return changed
 
 
+def sinopsis_guardadas():
+    """Coloca las sinopsis ya recogidas por «Sinopsis pendientes» en los libros que no la tienen: sin red, en segundos.
+
+    25/12: con libros esperando la carga no busca sinopsis, y las recogidas (5.058 ese día) quedaban para otro job con su
+    propia ronda de comprobaciones de más de una hora. Las que traen los libros nuevos también sirven ya a los textos.
+    Si falla, se deshace solo lo suyo y la carga sigue. Devuelve cuántas puso."""
+    path = ROOT / 'data/reading-catalogue.json'
+    antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+    try:
+        if catalogue_store.largest_file_bytes(path) >= CATALOGO_MAXIMO:
+            return 0
+        books = catalogue_store.load(path)
+        sin = [b for b in books['libros'] if not b.get('sinopsis_breve')]
+        puestas = sinopsis_almacen.aplicar(books, sinopsis_almacen.abrir())
+        if puestas:
+            ordenar_prosa(sin)
+            catalogue_store.save(path, books)
+        print(f'Sinopsis ya recogidas colocadas en la carga: {puestas}', flush=True)
+        return puestas
+    except (Exception, SystemExit) as exc:  # noqa: BLE001
+        print(f'::warning::Sinopsis recogidas sin colocar ({type(exc).__name__}: {exc}); la carga sigue', flush=True)
+        git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
+        return 0
+
+
+def ordenar_prosa(sin):
+    """Solo las recién puestas: no se toca el texto ya publicado de ningún otro libro."""
+    for book in sin:
+        for field in ('sinopsis_breve', 'sinopsis_completa'):
+            if book.get(field):
+                book[field] = tidy_prose(book[field])
+
+
 def sinopsis_refresh(config, *, publish):
     """Sinopsis de las fichas que no la tienen (todostuslibros y Google Books). Devuelve si cambió algún libro o el
     registro de intentos. En prueba consulta unas pocas y no escribe: el ensayo comprueba la fase de verdad."""
@@ -1035,6 +1142,10 @@ def sinopsis_refresh(config, *, publish):
     books = catalogue_store.load(path)
     state = read_json(state_path, {'schema_version': 1, 'items': {}})
     sin = [b for b in books['libros'] if not b.get('sinopsis_breve')]
+    try:  # las ya recogidas por «Sinopsis pendientes», de golpe y sin red (scripts/sinopsis_almacen.py)
+        stats['synopses_almacen'] = sinopsis_almacen.aplicar(books, sinopsis_almacen.abrir()) if publish else 0
+    except Exception as exc:  # noqa: BLE001 - estado ilegible: siguen las fuentes de siempre
+        print(f'::warning::Sinopsis recogidas sin leer: {type(exc).__name__}: {exc}', flush=True)
     limite = publisher.publication.limite_del_job()
     inicio = time.monotonic()
     if not publish:
@@ -1044,11 +1155,7 @@ def sinopsis_refresh(config, *, publish):
                              limite - time.monotonic() < MIN_TRASLADO
                              or (time.monotonic() - inicio >= SINOPSIS_MINIMO
                                  and limite - time.monotonic() < RESERVA_PUBLICAR + RESERVA['extra'])))
-    # Solo las recién puestas: no se toca el texto ya publicado de ningún otro libro.
-    for book in sin:
-        for field in ('sinopsis_breve', 'sinopsis_completa'):
-            if book.get(field):
-                book[field] = tidy_prose(book[field])
+    ordenar_prosa(sin)
     print('Sinopsis: ' + json.dumps(stats, ensure_ascii=True), flush=True)
     write_if_changed(ROOT / '.ci/reading-intake/sinopsis-report.json', stats)
     if not publish:
@@ -1060,7 +1167,7 @@ def sinopsis_refresh(config, *, publish):
 # Los jobs de precios y de autores comparten turno con la carga (un solo escritor) y pueden durar 5 h; el 25/12 la carga
 # de la noche esperó más de 3 h detrás de los precios. Con una carga esperando y este rato ya trabajado, dejan de
 # consultar y publican lo hecho: lo que falta vuelve en su próxima pasada, que empieza por lo más antiguo.
-CESION_MINIMO = 45 * 60
+CESION_MINIMO = 15 * 60
 CESION_CADA = 5 * 60
 CARGA_FLUJO = 'reading-catalogue-sync.yml'
 
@@ -1090,7 +1197,7 @@ class Cesion:
             self.mirado = ahora
             self.cedido = self.esperando()
             if self.cedido:
-                print('::notice title=Turno cedido::Hay una carga de libros esperando: se deja de consultar y se publica lo hecho.', flush=True)
+                print('::notice title=Turno cedido::Hay una carga de libros esperando: se deja de consultar y se guarda lo hecho.', flush=True)
         return self.cedido
 
 
@@ -1557,7 +1664,7 @@ def drop_orphan_pages(quarantined):
     # Las páginas derivadas (continuaciones del catálogo, autores, sellos) que el intento fallido generó y nunca se
     # publicaron también sobran: el builder las rechaza como huérfanas y un solo libro apartado pararía el lote.
     for folder in ('recomendaciones/pagina', 'recomendaciones/autores', 'recomendaciones/autores/pagina', 'recomendaciones/editoriales',
-                   'recomendaciones/editoriales/*/pagina', 'recomendaciones/autores/*/pagina'):
+                   'recomendaciones/editoriales/pagina', 'recomendaciones/editoriales/*/pagina', 'recomendaciones/autores/*/pagina'):
         for path in sorted(ROOT.glob(folder + '/*/index.html')):
             rel = path.relative_to(ROOT).as_posix()
             if subprocess.run(['git', 'cat-file', '-e', 'HEAD:' + rel], cwd=ROOT).returncode != 0:
@@ -1656,8 +1763,13 @@ def construir_paginas(quarantined):
                 os.environ.pop(reading_quarantine.build.FALLOS_ENV, None)
 
 
-def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
-    """Reconstruye todo lo derivado sobre el checkout actual, abre la PR y la publica por main protegido."""
+def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, amplia=False):
+    """Reconstruye todo lo derivado sobre el checkout actual, abre la PR y la publica por main protegido.
+
+    `amplia`: correr también los tests de código y los comprobadores del artefacto que leen el catálogo. Tardan 21 min por
+    lote (run 51650634121, 24/12: dos lotes, ningún fallo) y la puerta de la PR los repite enteros. Un lote recién
+    consultado no los corre: si su PR sale en rojo, los datos vuelven por `carry` o por el punto de guardado y ese segundo
+    montaje sí los corre, para apartar los libros culpables."""
     changed_ratings = changed
     guardado = checkpoint or source
     exigir_tiempo(guardado)
@@ -1707,7 +1819,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     def registrar(_root):
         git_estado.preparar(ROOT, [*staged, 'assets/pinterest/feeds'])
     flagged = {}
-    wide = None  # pasada amplia: None = entera; lista = repetir esos ids; [] = ya pasó
+    wide = None if amplia else []  # pasada amplia: None = entera; lista = repetir esos ids; [] = ya pasó o la hace la PR
     # Sin tope de rondas: cada vuelta o pasa, o para (no nombra libros nuevos ni la cuarentena hace nada con los ya
     # nombrados), o avanza; con 1000 altas por tanda caben más de 3 tandas de problemas encadenados, y el catálogo
     # es finito. Un libro repetido no es automáticamente «la regla rota»: 16/11, isbn-9791388205675 volvía a
@@ -1717,6 +1829,10 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     # la retira). Solo para si, además de repetirse, la cuarentena no mueve nada (como hacía antes de verificar).
     vuelta = 0.0
     repetir = []  # contratos de datos que fallaron en la vuelta anterior
+    ajenos = set()  # tests de código que siguen fallando igual tras apartar los libros que nombran: no son un dato
+
+    def de_codigo(ids):
+        return [f for f in code_contract_failures(ids) if f['test'] not in ajenos]
     while True:
         exigir_tiempo(guardado, vuelta)  # también en la primera: construir las páginas y los feeds ya gastó tiempo
         inicio = time.monotonic()
@@ -1727,22 +1843,25 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
         # Tras apartar libros, primero solo los contratos que fallaron (segundos): si siguen fallando, la vuelta se
         # resuelve sin pagar la pasada entera (12 a 22 min en el run 51485895680); si pasan, va la entera, porque
         # apartar libros cambia el catálogo. Ningún contrato se salta.
-        failures = data_contract_failures('--solo', ','.join(repetir)) if repetir else []
-        if not failures:
-            failures = data_contract_failures(*(['--con-paginas'] if previos and huella_catalogo() == previos else []))
-        previos = None
-        stage = 'datos'
-        repetir = [f['test'] for f in failures]
-        if not failures and wide != []:
-            # Con los datos en verde, una vez los tests de código que leen el catálogo real (28/11: usaban el primer
-            # libro como ejemplo y la PR salía roja sin nombrar ninguno). Luego solo lo que falló.
-            targeted = bool(wide)
-            failures, stage = code_contract_failures(wide), 'código'
+        # 25/12 (run 51782841457): una prueba de código rota en main citaba dos ISBN de ejemplo; por ella la carga apartó
+        # esos libros y repitió tres veces los 301 contratos de datos (19 min cada vez) antes de volver a mirarla, que son
+        # segundos. Lo de código que falló se mira lo primero.
+        failures, stage = (de_codigo(wide) if wide else []), 'código'
+        datos_en_verde = False  # en esta vuelta: sin eso no se da el lote por bueno
+        if failures:
             wide = biseccion_carga.ids_solo(failures)
-            if not failures and targeted:
-                # Lo que falló ya pasa, pero apartar libros cambia el catálogo (otro «primer libro»): la pasada amplia
-                # entera se repite antes de dar el lote por bueno (CodeRabbit en #1634).
-                failures = code_contract_failures(None)
+        else:
+            failures, stage = (data_contract_failures('--solo', ','.join(repetir)) if repetir else []), 'datos'
+            if not failures:
+                failures = data_contract_failures(*(['--con-paginas'] if previos and huella_catalogo() == previos else []))
+            previos = None
+            repetir = [f['test'] for f in failures]
+            datos_en_verde = not failures
+            if not failures and wide != []:
+                # Con los datos en verde, los tests de código que leen el catálogo real (28/11: usaban el primer libro como
+                # ejemplo y la PR salía roja sin nombrar ninguno). Entera también tras apartar libros: el catálogo cambia
+                # (otro «primer libro») y lo que falló ya pasa (CodeRabbit en #1634).
+                failures, stage = de_codigo(None), 'código'
                 wide = biseccion_carga.ids_solo(failures)
         vuelta = time.monotonic() - inicio
         if not failures:
@@ -1753,7 +1872,11 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
             print('::warning::Comprobaciones del artefacto que fallan sin nombrar libros (las decide la QA de la PR): '
                   + '; '.join(f['test'] for f in del_artefacto)[:600], flush=True)
             if not named and not unattributed:
-                break
+                if datos_en_verde:
+                    break
+                ajenos.update(f['test'] for f in del_artefacto)
+                wide = None
+                continue
         if not named:
             # Sin libro nombrado: se busca por bisección entre los libros de esta noche el que lo provoca.
             named = bisect_unattributed(unattributed)
@@ -1763,7 +1886,11 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
             # QA de la PR decide con la batería completa (antes de esta pasada era igual).
             print('::warning::Tests de código que fallan también sin los libros de la carga: '
                   + '; '.join(f['test'] for f in unattributed)[:600], flush=True)
-            break
+            if datos_en_verde:
+                break
+            ajenos.update(f['test'] for f in unattributed)
+            wide = None
+            continue
         if not named and not sin_ajenos(unattributed):
             continue  # la bisección ha probado que fallan sin los libros de la carga: otra vuelta sin contarlos
         if not named:
@@ -1782,6 +1909,13 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
         # igual en la vuelta anterior, nada cambió y la siguiente vuelta sería idéntica hasta el timeout del job
         # (R3-08 GPT, 25/11). Solo es avance que cambie la entrada de algún repetido (revertido → retirado, 16/11).
         if repeated and entradas(quarantined, named) == antes:
+            if stage == 'código':
+                # Apartar los libros que cita no lo arregla: el fallo está en el código de main. Lo decide la QA de la PR.
+                ajenos.update(f['test'] for f in failures)
+                wide = None
+                print('::warning::Tests de código que fallan igual sin los libros que nombran: '
+                      + '; '.join(sorted(ajenos))[:600], flush=True)
+                continue
             raise ReglaRota('regla: contratos sin resolver', 'check-reading-data falló en contratos que no se resuelven apartando libros: '
                                + '; '.join(f['test'] for f in failures)[:600])
         released = held_before - {h['libro']['id'] for h in quarantined}
@@ -1942,6 +2076,8 @@ def precios_job(*, publish=False):
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     # A salvo antes de construir: si el montaje o la CI fallan, la carga siguiente lo recupera con carry.
     saved = save_checkpoint(day)
+    if CEDER['si']():
+        return guardado_para_la_carga('Precios Amazon', saved)
     follow_main()
     return assemble({'new_books': [], 'updated_books': [], 'stats': {'accepted': 0, 'fuente': PRECIOS_FUENTE}},
                     changed=True, checkpoint=saved)
@@ -1960,6 +2096,14 @@ def sinopsis_del_job(config):
     return []
 
 
+def guardado_para_la_carga(job, saved):
+    """Con una carga de libros esperando el turno no se monta ni se publica aquí: montar, probar y abrir la PR ocupa
+    más de una hora (25/12/2026, run 51734572705: cedió a las 07:48 y soltó el turno a las 08:54). Los datos ya están
+    en su punto de guardado y la carga los traslada, como cualquier lote suyo."""
+    print(f'::notice title=Turno cedido::{job}: datos en {saved}, sin PR; los traslada la carga que espera.', flush=True)
+    return saved
+
+
 def autores_job(*, publish=False):
     """Job Autores pendientes (reading-authors-sync.yml): fichas de autor (Wikidata, fotos, webs) y de sello con
     presupuesto propio, de día. La carga solo les garantiza AUTORES_MINIMO y SELLOS_MINIMO por noche: con ~30 s por
@@ -1976,7 +2120,8 @@ def autores_job(*, publish=False):
         return None
     antes = git_estado.foto(ROOT, *SOURCE_PATHS)
     CEDER['si'] = Cesion()
-    caidas = fichas_de_autor_y_sello() + sinopsis_del_job(config)
+    # Las sinopsis, primero: iban las últimas y el 25/12 se quedaron en cero por falta de tiempo.
+    caidas = sinopsis_del_job(config) + fichas_de_autor_y_sello()
     for fase, exc in caidas:
         degrade(fase, exc, 'lo de la otra fase se publica')
     if git_estado.foto(ROOT, *SOURCE_PATHS) == antes:
@@ -1984,6 +2129,8 @@ def autores_job(*, publish=False):
         return None
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     saved = save_checkpoint(day)
+    if CEDER['si']():
+        return guardado_para_la_carga('Autores pendientes', saved)
     follow_main()
     return assemble({'new_books': [], 'updated_books': [], 'stats': {'accepted': 0, 'fuente': AUTORES_FUENTE}},
                     changed=True, checkpoint=saved)

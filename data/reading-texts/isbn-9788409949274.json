@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Superfluo, de Pedro Castillo, se presenta como ciencia ficción en castellano, sin subtítulo que concrete su argumento. Quien elige por género y extensión se encuentra con una novela de 262 páginas bajo ese título de una sola palabra.",
+      "texto": "El protagonista de Superfluo es un intelectual desencantado que debe enfrentarse a la posibilidad de la extinción humana. La novela de Pedro Castillo plantea un conflicto adulto sobre el consumismo, la desconexión social y el valor de preservar determinadas vidas cuando la Tierra amenaza con colapsar.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pedro Javier Castillo Saez edita Superfluo en tapa blanda, con 262 páginas. Consta además en Kindle, así que no hay tapa dura entre las opciones registradas para esta obra de Pedro Castillo.",
+      "modulo": "encaje_documentado",
+      "texto": "Superfluo combina ciencia ficción distópica y una situación cercana al fin del mundo con una crítica de los comportamientos humanos. El personaje principal pasa de considerar el aburrimiento su mayor problema a enfrentarse a una posible catástrofe global. Sus proyectos, sus dudas y sus vínculos afectivos adquieren importancia ante la amenaza de extinción.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De la Tierra a la Luna | Julio Verne | Colección Maestros del Fantástico y Superfluo comparten el marco de la ciencia ficción, pero desarrollan conflictos diferentes. La obra de Julio Verne imagina una expedición lunar; Pedro Castillo sitúa la amenaza en una Tierra próxima al colapso y utiliza esa situación para cuestionar el consumismo y la supervivencia humana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ],
+      "enlaces": [
+        "isbn-9788411490801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c176001385f45eda",
-  "origen": "meta-web"
+  "fuente_hash": "8843eefa2c09c161",
+  "origen": "copilot-web"
 }

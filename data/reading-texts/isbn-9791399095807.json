@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sabine Gruber construye en El fondo de las palabras una propuesta de Poesía centrada en el duelo, el desarraigo y la fricción entre idiomas. Agrupa tres poemarios y el diario Mejor vivir imaginada, con un tono sobrio que prescinde de trama lineal.",
+      "texto": "Sabine Gruber, de Merano y nacida en 1963, escribe entre dos lenguas y dos países, con un valle del Tirol del Sur en la memoria. La pérdida del compañero y lo que permanece en pie conviven en estos poemas.",
       "evidencias": [
         "autores",
-        "titulo",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Como lectura de poesía, El fondo de las palabras trabaja la lengua como espacio de tensión entre dos países y una escritura contenida. Sus 192 páginas en Eposteme articulan reflexión íntima y registro memorialístico sin recurrir a la trama narrativa convencional.",
+      "texto": "Una casa siempre por acabar y una frontera lingüística sirven como imágenes para pensar el peso de las palabras. Sabine Gruber une memoria del Tirol del Sur, duelo y celebración en una escritura precisa y sin adorno.",
       "evidencias": [
+        "sinopsis_editorial",
         "genero_amazon",
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Publicada por Eposteme en diciembre de 2026, esta edición de El fondo de las palabras ofrece formato bilingüe con traducción de Natalia Carbajosa. A diferencia de otras publicaciones de Sabine Gruber, agrupa tres poemarios y un diario poético en 192 páginas.",
+      "texto": "Eposteme reúne tres libros de Sabine Gruber en edición bilingüe de 192 páginas, con traducción de Natalia Carbajosa. Incluye un diario poético, Mejor vivir imaginada, junto a los otros dos conjuntos.",
       "evidencias": [
         "editorial",
-        "fecha_publicacion",
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Espectro del Mojave: Poema novelado: 252 (Poesía), de Forrest Gander, se mueve entre el desierto de Mojave y el norte de California como poema novelado. El fondo de las palabras, de Sabine Gruber, reúne tres libros en edición bilingüe y mira a un valle del Tirol del Sur.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387604844"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2247c4e8be8e50b9",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

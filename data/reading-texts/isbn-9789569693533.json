@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fantasmas del desierto, escrito por Diego Álamos Mekis, conecta con lectores de ficción actual que prefieren espacios áridos y atmósferas contenidas. Sus 190 páginas plantean una prosa recogida antes que un despliegue de acción.",
+      "texto": "Fantasmas con sábanas blanquecinas aman, trabajan y arrastran conflictos familiares en la inmensidad del desierto. Diego Álamos Mekis los acerca al hombre común que se esconde de lo que no quiere enfrentar.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones del Desierto distribuye Fantasmas del desierto en castellano, en tapa blanda y con 190 páginas registradas el 26 de noviembre de 2026. La ficha recoge únicamente este formato en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "Atravesar paredes temiendo quedar atrapados resume el tono de estos espectros de 190 páginas. Amores frustrantes, actividades inútiles y vueltas en círculo sostienen la narrativa contemporánea.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La (im)posibilidad sitúa personajes de nombres comunes en una ciudad cualquiera y tiempo sin calendario. Fantasmas del desierto fija en cambio un espacio inmenso y unos espectros con sábanas.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388206863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd2cddcf87eba41d",
-  "origen": "gemini-web"
+  "fuente_hash": "1b6e6c3bf90065e7",
+  "origen": "meta-web"
 }

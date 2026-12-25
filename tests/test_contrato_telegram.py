@@ -22,6 +22,7 @@ GRUPOS_EN_PRODUCCION = {
     'todos', 'novedades', 'proximos', 'thriller', 'romantica', 'fantasia', 'terror', 'ciencia-ficcion', 'historica',
     'infantil-juvenil', 'ensayo', 'cocina', 'comic', 'poesia', 'religion', 'narrativa', 'desarrollo-personal',
     'aventuras', 'biografias', 'humor', 'economia', 'arte-ocio',
+    'juvenil', 'ciencia', 'estudio', 'ocio', 'kindle', 'audiolibros',  # READING_TELEGRAM_CHANNELS_EXTRA_JSON
     'discord-avisos', 'discord-generos', 'discord-recomendaciones', 'discord-club', 'discord-que-lees',
 }
 
@@ -87,7 +88,9 @@ CONDUCTOR = textwrap.dedent('''
             libro['url_amazon_afiliada'] = ''
     w.atomic_json(raiz / 'completo.json', completo)
     catalogo = tg.from_reading_catalogue(raiz / 'completo.json', raiz / 'channels.json', grupos,
-                                         cover_root=raiz / 'covers')
+                                         cover_root=raiz / 'covers', rutas=w.main_json('reading-amazon-rutas.json'),
+                                         today=date.fromisoformat(lunes), tag='davidporto-21',
+                                         comunidades=w.main_json('communities.json'))
     catalogo['digests'] = tg.digest_candidate_keys(catalogo, date.fromisoformat(lunes))
     envios = tg.run(catalogo, date.fromisoformat(lunes), raiz / 'render.db', False, now=Reloj.now())
     # Libros de todo el catálogo que el reparto real lleva a cada canal temático (su canal «de casa»): un canal con
@@ -96,7 +99,8 @@ CONDUCTOR = textwrap.dedent('''
     vacios = sorted(c.get('group') for c in catalogo['channels']
                     if c.get('categories') and c.get('platform', 'telegram') == 'telegram'
                     and not por_canal.get(c['chat_id']))
-    print(json.dumps({'estado': informe['status'], 'elegibles': informe.get('eligible', 0),
+    sin_canal = sorted(b['title'] for b in catalogo['books'] if not tg.home_chat(b, catalogo['channels'], 'telegram'))
+    print(json.dumps({'sin_canal': len(sin_canal), 'ejemplos': sin_canal[:5], 'libros': len(catalogo['books']), 'estado': informe['status'], 'elegibles': informe.get('eligible', 0),
                       'envios': len(envios), 'grupos': sorted(grupos), 'canales_vacios': vacios,
                       'libros_por_canal': {c.get('group'): por_canal.get(c['chat_id'], 0)
                                            for c in catalogo['channels'] if c.get('categories')},
@@ -112,6 +116,7 @@ class ContratoTelegram(unittest.TestCase):
         cls.tmp = tempfile.TemporaryDirectory()
         tmp = Path(cls.tmp.name)
         shutil.copytree(ROOT / 'scripts', tmp / 'scripts', ignore=shutil.ignore_patterns('__pycache__'))
+        shutil.copytree(ROOT / 'config', tmp / 'config')  # el checkout del workflow trae scripts/ y config/
         canales = [{'chat_id': f'@prueba_{g}', 'token_env': 'READING_TELEGRAM_BOT_TOKEN', 'group': g}
                    for g in sorted(GRUPOS_EN_PRODUCCION) if not g.startswith('discord-')]
         canales.append({'chat_id': 'discord-prueba', 'platform': 'discord', 'group': 'discord-avisos',
@@ -153,6 +158,12 @@ class ContratoTelegram(unittest.TestCase):
         """Renombrar un género en el catálogo deja ese canal vacío sin ningún error en producción."""
         huerfanas = self.resultado()['sin_categoria']
         self.assertFalse(huerfanas, f'Categorías de data/communities.json que el catálogo no tiene: {huerfanas}')
+
+    def test_casi_todo_libro_tiene_canal_tematico(self):
+        """25/12/2026: el reparto por las categorías antiguas dejaba 411 de 7.640 libros sin canal y nadie lo veía. Se
+        admite un 0,5 % (libros sin ninguna categoría)."""
+        r = self.resultado()
+        self.assertLessEqual(r['sin_canal'], r['libros'] * 0.005, r['ejemplos'])
 
     def test_ningun_canal_tematico_se_queda_sin_libros(self):
         """Un cambio de clasificación (p. ej. géneros desde las categorías de Amazon) puede dejar un canal con sus

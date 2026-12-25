@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un ejercicio de escritura, de Paco Pujante, se clasifica como narrativa contemporánea y la editorial también lo vincula al ensayo. Con 86 páginas, su título anuncia un texto breve centrado en escribir, distinto de una novela larga con trama extensa o de un manual con ejercicios pautados.",
+      "texto": "Paco Pujante se dirige a quien escribe y quiere practicar reutilizando oraciones de ficciones ajenas. En 86 páginas condensa dramaturgia, guion y sonido con una propuesta práctica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Entre tapa blanda y Kindle se reparte Un ejercicio de escritura, de Paco Pujante, sin tapa dura ni audiolibro. La edición impresa en castellano tiene 86 páginas, fecha del 2 de diciembre de 2026 e ISBN 9788409938353, frente a la lectura digital en Kindle.",
+      "modulo": "encaje_documentado",
+      "texto": "Michael Haneke, Antón Chéjov, Sergi Pàmies y Lucía Berlin aparecen como referencias para pensar práctica y brevedad. La comparación con grupos que empiezan versionando canciones explica el método de versionar textos.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "idioma",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "isbn13"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Morir a solas (ejercicio de taller): 71 (Caldera del Dagda) también nace de un taller, pero es una narración de una adolescente sobre muertes cercanas. Capsicum, de Blanca Enfedaque, se presenta como ficción situada en el año 2000, no como ejercicio para crear otras ficciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388299407",
+        "isbn-9791388386077"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc0b80acec3cf9c7",
+  "fuente_hash": "7e1576c6fc05eea8",
   "origen": "meta-web"
 }

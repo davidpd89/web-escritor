@@ -4,46 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los aficionados al misterio detectivesco tradicional encontrarán una investigación protagonizada por Miss Marple, cuya capacidad de observación e intuición resulta decisiva. El entorno de Chipping Cleghorn sitúa el crimen dentro de una pequeña comunidad rural.",
+      "texto": "Letitia Blacklock ve su casa, Little Paddocks, señalada en un periódico de Chipping Cleghorn para una muerte el 29 de octubre. Cuando suena un disparo a la hora fijada, Miss Marple queda como investigadora del caso creado por Agatha Christie.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El misterio detectivesco gira alrededor de un crimen anunciado de antemano en el periódico de Chipping Cleghorn. La concentración de testigos en Little Paddocks y el disparo durante un apagón plantean una investigación en la que las circunstancias del asesinato adquieren especial importancia.",
+      "texto": "Un anuncio en el periódico local convierte una posible broma en una muerte anunciada con día, hora y casa concretos. La investigación recae en Miss Marple, dentro de detectives amateurs y tradicionales.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica una versión limitada a precio especial dentro de Colección Especial. El volumen contiene 288 páginas en castellano y se presenta en formato de bolsillo con cubierta flexible.",
+      "texto": "Booket reúne Se anuncia un asesinato: Edición limitada (Colección Especial) en libro de bolsillo de 288 páginas, fechado el 2027-01-08. Consta en tapa blanda.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
-        "formato_edicion",
+        "fecha_publicacion",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El misterio de las siete esferas (Biblioteca Agatha Christie) comparte con esta novela el planteamiento de una intriga alrededor de una reunión social. En Chimneys, el punto de partida es una broma entre amigos; en Chipping Cleghorn, la curiosidad de los vecinos ante el anuncio de un asesinato.",
+      "texto": "El asesinato de Roger Ackroyd (Edición especial con cantos tintados) se presenta con cantos tintados y resolución en sobre sellado. Asesinato en el campo de golf (Biblioteca Agatha Christie) pertenece a Biblioteca Agatha Christie; aquí manda el anuncio de Little Paddocks y Miss Marple.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467085082"
+        "isbn-9788467083934",
+        "isbn-9788467083507"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43cbe0dae488f387",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2cf6a72caec1bd3d",
+  "origen": "meta-web"
 }

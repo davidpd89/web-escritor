@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 10 años, esta aventura reúne elementos de mitología y misterio alrededor de un protagonista que ha perdido la memoria. Jason debe averiguar quién es y comprender qué relación mantiene con Piper y Leo.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "El peligro sobrenatural y la amenaza de venganza forman parte del conflicto que afrontan los protagonistas. La misión de rescatar a Hera introduce situaciones de cautiverio y enfrentamiento con un enemigo que lleva tiempo preparando su represalia.",
+      "texto": "Jason despierta en un autobús sin recordar quién es, junto a Piper y Leo. A partir de 10 años, la lectura sigue a tres hijos de dioses del Olimpo con cuatro días para cumplir una profecía.",
       "evidencias": [
         "sinopsis_editorial",
         "edad_recomendada"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "496 páginas desarrollan el rescate de Hera frente a un enemigo que prepara su venganza. La edad recomendada es A partir de 10 años y el conflicto incluye amnesia, profecía y dioses del Olimpo.",
+      "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Una profecía convierte a Jason, Piper y Leo en protagonistas de una misión fantástica vinculada a los dioses del Olimpo. El descubrimiento de su ascendencia divina transforma una situación aparentemente cotidiana en una aventura contrarreloj.",
+      "texto": "Un campamento para chicos problemáticos es el punto de partida de Jason, Piper y Leo. La fantasía se apoya en su filiación divina y en liberar a Hera, no en un mundo separado desde la primera escena.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hijo de Neptuno: 2 (Los héroes del Olimpo) continúa la numeración con otro trío protagonista. En El héroe perdido: 1 (Los héroes del Olimpo), Jason carece de memoria y Piper afirma ser su novia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073878401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f185e7d2503b99a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1a9688cdb49cc97c",
+  "origen": "meta-web"
 }

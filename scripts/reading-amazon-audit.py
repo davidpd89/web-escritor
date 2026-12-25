@@ -27,6 +27,7 @@ from ci import proceso  # noqa: E402  (git con plazo en red y árbol entero)
 import git_estado  # noqa: E402
 import gh_listas  # noqa: E402
 import push_rama  # noqa: E402
+import amazon_fichas_completas  # noqa: E402
 import amazon_fichas_planas  # noqa: E402
 import amazon_listados_aplicar  # noqa: E402
 from reading_amazon_market import PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, apply_format_covers, cover_kind, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
@@ -210,12 +211,29 @@ def impreso_turn(sueltos, today):
     return suelto_turn(sueltos, today)
 
 
-def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=None, planas=None):
+# Libros que faltan en la web por cada página de listado, autor o impreso. Con 1, el 25/12 abría unos 80 por hora y
+# quedaban 1.300: el presente y el futuro son lo primero (David). Sin libros pendientes el turno pasa al siguiente.
+NUEVOS_POR_TURNO = 3
+
+
+def nuevo_turn(nuevos, today):
+    """Un libro del documento maestro que aún no está en la web (scripts/amazon_fichas_completas.py): como `listing_turn`."""
+    if nuevos is None:
+        return None
+    try:
+        nuevos.publicar(today)
+    except (OSError, RuntimeError, subprocess.CalledProcessError) as exc:  # se reintenta en la próxima hora
+        print(f'Fichas listas sin subir: {exc}', flush=True)
+    return nuevos.turno(today) if nuevos.pendiente(today) else None
+
+
+def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=None, planas=None, nuevos=None):
     """Fichas por auditar, intercaladas con una página de listado, una de autor y la de un impreso sin ISBN que sale
     ahora o pronto, mientras quede trabajo de cada uno: listado, ficha, autor, ficha, impreso, ficha, listado... Lo que
     no tiene trabajo cede su turno al siguiente (o a la ficha).
     Sin fichas, listados ni autores por leer, la cola de ISBN sin ruta de Amazon (`sueltos`), sin tope: solo la
     frena un captcha o un 429.
+    `nuevos` (amazon_fichas_completas.Nuevos): los libros que faltan en la web van en NUEVOS_POR_TURNO de cada NUEVOS_POR_TURNO + 1 turnos.
     `planas` (amazon_fichas_planas.FichasPlanas): mientras lee las fichas sin navegador, aquí no se abre ninguna y el
     Edge queda para listados, autores e ISBN sueltos; si Amazon la frena, este bucle vuelve a leerlas."""
     records = read_json(RECORD, {})
@@ -237,6 +255,9 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
                 vistos = publicados_en_main()
                 if planas is not None:
                     planas.actualizar(data, amazon_fichas_planas.mas_reciente(vistos, records))
+                if nuevos is not None:
+                    quedan = nuevos.poner_cola({b.get('isbn13') for b in data.get('libros') or []}, now.date().isoformat())
+                    print(f'Libros del maestro que faltan en la web y toca leer: {quedan}', flush=True)
                 if barredor is not None:  # las filas del fondo de libros del catálogo se publican (precios, opiniones)
                     barredor.conocidos = {b.get('isbn13') for b in data.get('libros') or [] if b.get('isbn13')}
                 if autores is not None:  # autores con página de Amazon conocida
@@ -265,11 +286,13 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
         leyendo = planas is not None and planas.activa
         books = (due(data, amazon_fichas_planas.mas_reciente(vistos, planas.vistas() if planas else {}, records), now)
                  if getattr(args, 'fichas', True) and not leyendo else [])  # --sin-fichas: las lee otro Edge
-        listing = not listing or not books
+        listing = not listing or not books or (nuevos is not None and nuevos.pendiente())
         today = now.date().isoformat()
         result = None
         if listing:  # el hueco entre fichas se turna entre los tres; el que no tiene trabajo lo cede al siguiente
             turnos = [(listing_turn, barredor), (author_turn, autores), (impreso_turn, sueltos)]
+            if nuevos is not None:  # lo que falta en la web va delante; el resto no se para
+                turnos = [t for otro in turnos for t in (*[(nuevo_turn, nuevos)] * NUEVOS_POR_TURNO, otro)]
             for i in range(len(turnos)):
                 puesto = (turno_de + i) % len(turnos)
                 turno, lector = turnos[puesto]
@@ -344,8 +367,9 @@ def fichas_planas():
 
     def guardar(registro):
         write_json(RECORD_PLANO, registro)
+    almacen = amazon_fichas_completas.Almacen(LOCAL / 'completas')
     return amazon_fichas_planas.FichasPlanas(
-        lambda libro, dia: audit_book(libro, amazon_plano.fetch, dia), due, lambda: read_json(RECORD_PLANO, {}), guardar, MADRID)
+        lambda libro, dia: audit_book(libro, almacen.guardando(amazon_plano.fetch, lambda: dia), dia), due, lambda: read_json(RECORD_PLANO, {}), guardar, MADRID)
 
 
 def start_publish():
@@ -419,7 +443,7 @@ def apply_ratings(tree, published, tag):
     return len(found)
 
 
-FICHA_NO_PUBLICADA = ('tambien_compraron', 'tambien_vieron', 'relacionados', 'mas_vendidos_en')
+FICHA_NO_PUBLICADA = ('comprados_juntos', 'del_autor', 'tambien_compraron', 'tambien_vieron', 'relacionados', 'mas_vendidos_en')
 
 
 def public_record(book, record):
@@ -479,6 +503,23 @@ def apply_ficha(book, record, asins=None):
 def _asin_enlace(url):
     m = re.search(r'amazon[.]es/(?:[^?#]*/)?(?:dp|gp/product)/([A-Z0-9]{10})', url or '') if isinstance(url, str) else None
     return m[1] if m else None
+
+
+def marcar_suscripcion(book, vistos, dia):
+    """libro.formatos_en_suscripcion: {formato: día} de los que Amazon da a 0 € con Kindle Unlimited o Audible. `vistos` es
+    {formato: True | False} de esta lectura; lo que no vio se queda, y el builder lo deja caducar por su día."""
+    if not isinstance(vistos, dict) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', dia or ''):
+        return None
+    antes = book.get('formatos_en_suscripcion') or {}
+    ahora = {f: d for f, d in antes.items() if vistos.get(f) is not False or d > dia}
+    ahora.update({f: max(dia, antes.get(f, '')) for f, si in vistos.items() if si})
+    if ahora == antes:
+        return None
+    if ahora:
+        book['formatos_en_suscripcion'] = dict(sorted(ahora.items()))
+    else:
+        book.pop('formatos_en_suscripcion', None)
+    return 'suscripcion' if set(ahora) != set(antes) else None
 
 
 def marcar_solo_terceros(book, estados, record):
@@ -561,7 +602,13 @@ def apply_ficha_completa(book, record, ficha, asins):
         if not book.get('peso_g') and type(peso) is int and 10 <= peso <= 10000:
             book['peso_g'] = peso
             puestos.append('peso')
-    for campo, claves in (('tambien_compraron', ('tambien_compraron',)), ('tambien_vieron', ('tambien_vieron', 'relacionados'))):
+    idiomas = ficha.get('otros_idiomas')
+    if idiomas and idiomas != book.get('otros_idiomas'):  # una lectura sin el selector no borra lo que ya había
+        book['otros_idiomas'] = idiomas
+        puestos.append('otros_idiomas')
+    if (cambio := marcar_suscripcion(book, ficha.get('en_suscripcion'), str(ficha.get('en_suscripcion_fecha') or record.get('fecha') or '')[:10])):
+        puestos.append(cambio)
+    for campo, claves in (('tambien_compraron', ('comprados_juntos', 'tambien_compraron')), ('tambien_vieron', ('tambien_vieron', 'relacionados'))):
         if not any(k in ficha for k in claves):
             continue  # la ficha no trajo el carrusel (lectura parcial): se queda lo que había
         ids = []
@@ -873,6 +920,8 @@ def main(argv=None):
                          'solo leen novedades. 0 = sin barrido')
     ru.add_argument('--sin-planas', dest='planas', action='store_false',
                     help='todas las fichas con el Edge, sin la lectura sin navegador (scripts/amazon_fichas_planas.py)')
+    ru.add_argument('--sin-nuevos', dest='nuevos', action='store_false',
+                    help='sin leer la ficha de los libros que faltan en la web (scripts/amazon_fichas_completas.py)')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
     if args.cmd == 'run':
@@ -885,12 +934,16 @@ def main(argv=None):
         anotar_pid_lector()
         barrido = arrancar_barrido(args, amazon_edge) if args.barrido else None
         planas = fichas_planas() if args.fichas and args.planas else None
+        lector_autores = amazon_autores.Lector(amazon_edge.lector()) if args.autores else None
+        nuevos = (amazon_fichas_completas.Nuevos(amazon_edge.lector(), LOCAL, amazon_listados.leer_fondo, amazon_listados.arbol_completo,
+                                                 autores=lector_autores)
+                  if args.fichas and args.nuevos else None)
         try:
             loop(args, amazon_edge.fetch,
                  amazon_listados.Barredor(amazon_edge.lector(), fondo=args.fondo, rapido=barrido is not None)
                  if args.listados else None,
-                 amazon_autores.Lector(amazon_edge.lector()) if args.autores else None,
-                 amazon_isbn_sueltos.Sueltos(amazon_edge.lector()) if args.fichas and args.sueltos else None, planas)
+                 lector_autores,
+                 amazon_isbn_sueltos.Sueltos(amazon_edge.lector()) if args.fichas and args.sueltos else None, planas, nuevos)
         finally:
             if planas is not None:
                 planas.terminar()

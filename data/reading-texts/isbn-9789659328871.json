@@ -1,33 +1,40 @@
 {
   "id": "isbn-9789659328871",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La aventura de sofia en el spotify camp nou sitúa su propuesta en el ámbito infantil y juvenil, firmada por Fans Legacy B V. Su extensión breve de 48 páginas y publicación del 2026-11-25 apuntan a una lectura rápida centrada en el nombre del estadio del título.",
+      "texto": "Sofía entra por primera vez al Spotify Camp Nou un día de partido y lo recorre en 48 páginas en tapa dura. Los colores de los alrededores, los sonidos previos y el rugido de la grada marcan la experiencia de la pequeña aficionada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "fecha_publicacion"
+        "formato_edicion",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuarenta y ocho páginas encuadernadas en tapa dura definen la única edición registrada de La aventura de sofia en el spotify camp nou. Publicada por Fans Legacy B V el 2026-11-25 en castellano, no cuenta con alternativa en tapa blanda, Kindle ni audiolibro dentro del catálogo.",
+      "modulo": "como_se_utiliza",
+      "texto": "La lectura sigue el trayecto de Sofía desde fuera del Spotify Camp Nou hasta escuchar la grada ya dentro. Ese avance paso a paso permite anticipar con una niña o un niño cómo es llegar a un estadio en día de partido.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La aventura de gabi en el estadio metropolitano cambia de protagonista y de estadio. La aventura de sofia en el spotify camp nou sigue a Sofía en su primera entrada al Spotify Camp Nou.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789659328857"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e19cd59fef8ec6e",
-  "origen": "gemini-web"
+  "fuente_hash": "3cf8178eb0610b68",
+  "origen": "meta-web"
 }

@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Artes de naufragar: 13 (Narrativa), de César Rodríguez de Sepúlveda, pertenece al ámbito de los relatos. El título utiliza el naufragio como imagen central y sitúa la obra dentro de la colección Narrativa, identificada con el número 13.",
+      "texto": "César Rodríguez de Sepúlveda reúne textos híbridos nacidos de encuentros con mundos de la imaginación en 220 páginas. Adultos que leen literatura y arte sin prisa encontrarán itinerarios con héroes, visionarios, santos, impostores y criminales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Artes de naufragar: 13 (Narrativa) tiene 220 páginas en tapa blanda. Mahalta Ediciones publica esta edición de César Rodríguez de Sepúlveda en castellano, con fecha editorial del 2026-12-01 e ISBN 9791399164299.",
+      "modulo": "encaje_documentado",
+      "texto": "Entre ensayo y narración, cada texto propone un recorrido por literatura y arte dispuesto a cambiar de rumbo. Aparecen sirenas que cantan y un conejo blanco elegantemente vestido como señales de ese juego de referencias.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Afanes sin provecho (Relatos) reúne relatos de Lorenzo Silva y sus universos literarios en forma narrativa breve. Artes de naufragar: 13 (Narrativa) mezcla en cambio narración y ensayo en itinerarios por literatura y arte.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788423370863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ab955d0a6d0e1f8",
-  "origen": "copilot-web"
+  "fuente_hash": "99aa6157bba35664",
+  "origen": "meta-web"
 }

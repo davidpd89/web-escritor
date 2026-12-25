@@ -93,6 +93,28 @@ def script_contracts(root=ROOT):
                   and any(r in f.read_text(encoding='utf-8', errors='ignore') for r in SCRIPT_RASTROS))
 
 
+# 25/12: la pasada amplia de una carga tardó 27 min en 27 comprobaciones y el registro no decía cuáles.
+TIEMPOS = {}  # {comprobación: segundos} de esta ejecución
+
+
+def cronometrada(funcion):
+    """`funcion(nombre)` apuntando en TIEMPOS lo que tarda."""
+    def medida(nombre):
+        inicio = time.monotonic()
+        try:
+            return funcion(nombre)
+        finally:
+            TIEMPOS[nombre] = time.monotonic() - inicio
+    return medida
+
+
+def mas_lentas(n=8):
+    """Una línea con las n comprobaciones más lentas y borra lo apuntado; '' si no hay ninguna de 10 s o más."""
+    lentas = sorted(((t, k) for k, t in TIEMPOS.items() if t >= 10), reverse=True)[:n]
+    TIEMPOS.clear()
+    return '  más lentas: ' + ', '.join(f'{k} {t:.0f}s' for t, k in lentas) if lentas else ''
+
+
 def run_scripts(root=ROOT, names=None, workers=4):
     """Corre los contratos en script de 4 en 4; devuelve [{test, texto}] de los que fallan (vacío si pasan)."""
     def one(name):
@@ -109,7 +131,7 @@ def run_scripts(root=ROOT, names=None, workers=4):
             libros = json.loads(fichero.read_text(encoding='utf-8')) if fichero.is_file() else {}
             return {'test': 'tests/' + name, 'tipo': FALLO, 'texto': (done.stdout + done.stderr)[-1500:], **libros}
     with ThreadPoolExecutor(workers) as pool:
-        return [f for f in pool.map(one, script_contracts(root) if names is None else names) if f]
+        return [f for f in pool.map(cronometrada(one), script_contracts(root) if names is None else names) if f]
 
 
 # 28/11: seis tests de código de test_reading_texts tomaban el primer libro del catálogo real como ejemplo y dos
@@ -163,7 +185,7 @@ def run_artefacto(names, root=None, workers=4):
             return None
         return {'test': name, 'tipo': FALLO, 'texto': (done.stdout + done.stderr)[-ARTEFACTO_TEXTO:]}
     with ThreadPoolExecutor(workers) as pool:
-        return [f for f in pool.map(one, names) if f]
+        return [f for f in pool.map(cronometrada(one), names) if f]
 
 
 def contracts():
@@ -369,13 +391,13 @@ def main(argv=None):
         # Un script que no termina a tiempo no es un fallo determinista: sin «FALLA» la puerta sí lo reintenta.
         marca = 'TIEMPO' if f.get('tipo') == TIEMPO else 'FALLA'
         eco(f"{marca} {f['test']}:\n{f['texto']}")
-    print(f'datos del catálogo: {len(scripts_solo if scripts_solo is not None else script_contracts())} contratos en script en {time.monotonic() - start:.0f}s')
+    print(f'datos del catálogo: {len(scripts_solo if scripts_solo is not None else script_contracts())} contratos en script en {time.monotonic() - start:.0f}s' + mas_lentas())
     start = time.monotonic()
     comprobados = run_artefacto(artefacto) if artefacto else []
     for f in comprobados:
         eco(f"{'TIEMPO' if f.get('tipo') == TIEMPO else 'FALLA'} {f['test']}:\n{f['texto'][-3000:]}")
     if artefacto:
-        print(f'artefacto: {len(artefacto)} comprobaciones en {time.monotonic() - start:.0f}s')
+        print(f'artefacto: {len(artefacto)} comprobaciones en {time.monotonic() - start:.0f}s' + mas_lentas())
     todos = unit_fallos + scripts + comprobados
     if '--fallos' in argv:
         path = Path(argv[argv.index('--fallos') + 1])

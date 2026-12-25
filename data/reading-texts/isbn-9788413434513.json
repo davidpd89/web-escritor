@@ -4,41 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Álbum ilustrado de 32 páginas, Peligro, ¡hay un lobo en el bosque! (Libros interactivos) está pensado para lectura infantil compartida con juego de búsqueda. Anne Derenne construye el relato sobre el contraste entre la advertencia de un lobo y los personajes escondidos en el bosque.",
+      "texto": "Un lobo feroz anunciado en el bosque pone a prueba a lectoras y lectores pequeños en 32 páginas ilustradas. Anne Derenne usa humor e ironía y personajes escondidos tras arbustos, piedras o árboles.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el único soporte registrado para Peligro, ¡hay un lobo en el bosque! (Libros interactivos) en Kalandraka Editora. Sus 32 páginas en castellano mantienen la encuadernación rígida del álbum publicado el 2026-11-26.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Peligro, ¡hay un lobo en el bosque! (Libros interactivos) comparte la mecánica de observación visual con Arta Game - Busca y encuentra, de Arta Game. A diferencia de Teo se disfraza (Teo descubre el mundo), de Violeta Denou, articula la trama como un juego de suspense con el lobo.",
+      "texto": "Arta Game - Busca y encuentra también pide localizar elementos ocultos. Aquí la búsqueda ocurre dentro de una historia de Anne Derenne que interpela al lector y guarda un final inesperado.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387972165",
-        "isbn-9788408329657"
+        "isbn-9791387972165"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6551b88853729193",
-  "origen": "gemini-web"
+  "fuente_hash": "53c1f45ea523cb33",
+  "origen": "meta-web"
 }

@@ -4,31 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clarice y el espejo encantado, escrito por Josefa Igualada Sánchez, se sitúa en el cruce de fantasía y lectura infantil con 104 páginas. La obra reúne elementos mágicos sugeridos por el título sin detallar conflicto ni edades concretas más allá de su adscripción editorial.",
+      "texto": "Chicos de 6 a 12 años y familias afines a los cuentos de mascotas hallan en Clarice y el espejo encantado una aventura de 104 páginas. La gata Clarice parte de una chispa dorada en el espejo de su casa junto a Joséphine.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "edad_recomendada",
         "numero_paginas",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y 104 páginas definen la edición en castellano de Clarice y el espejo encantado, firmada por Josefa Igualada Sánchez el 25 de noviembre de 2026. No figuran ediciones alternativas en tapa dura, formato digital ni audiolibro dentro de las opciones recogidas.",
+      "modulo": "como_se_utiliza",
+      "texto": "Funciona como lectura compartida o de iniciación para conversar sobre la adopción y la confianza a partir de un caso real. Las escenas a todo color permiten detenerse en el paso de la calle al hogar.",
       "evidencias": [
-        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 104 páginas y el formato cuadrado de 20.96 × 0.61 × 20.96 cm con 254 g se adaptan a lectores de 6 a 12 años. Se presenta en tapa blanda desde el 25 de noviembre de 2026.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "medidas_y_peso",
+        "edad_recomendada",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El misterio del colgante, sustituye la búsqueda de piedras preciosas en una cueva por un secreto doméstico vinculado a un gato. Con La chispa de lex: El viaje de los sueños comparte el componente fantástico infantil, pero prescinde de la vertiente tecnológica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388016448",
+        "isbn-9791388540059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7a3deb6ab9399e9",
+  "fuente_hash": "e74e9391f3bddb93",
   "origen": "gemini-web"
 }

@@ -206,10 +206,10 @@ class Montaje(unittest.TestCase):
         bucle = self.cuerpo('assemble')
         bucle = bucle[bucle.index('    while True:'):]
         solo = bucle.index("data_contract_failures('--solo', ','.join(repetir)) if repetir else []")
-        entera = bucle.index('if not failures:\n            failures = data_contract_failures(*(')
+        entera = bucle.index('failures = data_contract_failures(*(')
         self.assertLess(solo, entera, 'si lo que falló ya pasa, corre la pasada entera: ningún contrato se salta')
         self.assertIn("repetir = [f['test'] for f in failures]", bucle)
-        self.assertLess(bucle.index("repetir = [f['test'] for f in failures]"), bucle.index('code_contract_failures(wide)'))
+        self.assertLess(bucle.index("repetir = [f['test'] for f in failures]"), bucle.index('de_codigo(None)'))
 
     def test_aparta_antes_de_construir_lo_que_nombran(self):
         refresh = self.refresh
@@ -248,13 +248,14 @@ class RepasosDespuesDePublicar(unittest.TestCase):
         refresh = self.refresh
         llamadas = []
         with patch.object(refresh, 'fichas_de_autor_y_sello', lambda: llamadas.append('fichas') or []), \
+                patch.object(refresh, 'sinopsis_guardadas', lambda: 0), \
                 patch.object(refresh, 'assemble', lambda report, **k: llamadas.append('assemble') or 'ok'):
             refresh.publicar_recuperado({'new_books': ['isbn-1'], 'updated_books': [], 'stats': {}})
             refresh.publicar_recuperado({'new_books': [], 'updated_books': [], 'stats': {}})
         self.assertEqual(llamadas, ['assemble', 'fichas', 'assemble'])
 
     def test_las_sinopsis_van_en_el_job_de_autores(self):
-        self.assertIn('fichas_de_autor_y_sello() + sinopsis_del_job(config)', self.fuente)
+        self.assertIn('sinopsis_del_job(config) + fichas_de_autor_y_sello()', self.fuente)
         refresh = self.refresh
         with patch.object(refresh.git_estado, 'foto', lambda *a: {}), \
                 patch.object(refresh.git_estado, 'restaurar', lambda *a: None), \
