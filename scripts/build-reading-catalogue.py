@@ -137,7 +137,13 @@ def resolve_invite(group, source):
     return specific if valid_telegram_invite(specific) else group.get("invite")
 
 
-def genre_channel(cats, config=None, rutas=()):
+@functools.lru_cache(maxsize=1)
+def _veredictos():
+    from reading_taxonomy import load_verdicts
+    return load_verdicts()
+
+
+def genre_channel(cats, config=None, rutas=(), libro=None):
     """Canal temático de Telegram que corresponde a un libro o a un género (GPT Telegram r1: uno por página,
     determinista). Recorre las categorías en su orden (género antes que temática), y para cada una el primer grupo
     «temas» activo, completo y con invitación válida que la incluya, en el orden de data/communities.json (el orden es
@@ -151,7 +157,8 @@ def genre_channel(cats, config=None, rutas=()):
     ordered = sorted(cats, key=lambda c: (0 if c.get("tipo") == "genero" else 1))
     if rutas:
         ids = sorted((c["id"] for c in ordered), key=lambda i: i != "infantil")
-        return canales_comunidad.canal_de({"rutas": rutas, "categories": ids}, groups)
+        return canales_comunidad.canal_de({"rutas": rutas, "categories": ids, "title": (libro or {}).get("titulo", ""),
+                                           "veredicto": _veredictos().get((libro or {}).get("id"))}, groups)
     for c in ordered:
         for g in groups:
             if c["id"] in g.get("categories", ()):
@@ -4508,7 +4515,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
-    channel=genre_channel(cats,rutas=canales_comunidad.claves_de(ordered_routes(b)) if amazon_routes() else ())
+    channel=genre_channel(cats,rutas=canales_comunidad.claves_de(ordered_routes(b)) if amazon_routes() else (),libro=b)
     compare,compare_faq,faq=edition_compare(b,anchor)
     main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+compare+start_reading(data,b)+author_carousel(data,b)+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq
     main+='<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a>'+'</div></main>'

@@ -25,14 +25,66 @@ def canales(plataforma='telegram'):
                               for i, g in GRUPOS.items() if g['platform'] == 'telegram'], GRUPOS)
 
 
-def canal(rutas=(), categorias=()):
-    return tg.home_chat({'rutas': list(rutas), 'categories': list(categorias)}, canales(), 'telegram').lstrip('@')
+def canal(rutas=(), categorias=(), titulo='', gen=None, pub='a'):
+    libro = {'rutas': list(rutas), 'categories': list(categorias), 'title': titulo, 'veredicto': gen and {'gen': gen, 'pub': pub}}
+    return tg.home_chat(libro, canales(), 'telegram').lstrip('@')
 
 
 class CanalPorCategoria(unittest.TestCase):
     def test_manda_la_categoria_principal_de_la_web(self):
-        self.assertEqual(canal([('novela', 'terror', ''), ('novela', 'fantasia', '')], ['fantasia']), 'terror')
-        self.assertEqual(canal([('cocina', 'bolleria', '')], ['tema-ocio-y-tiempo-libre']), 'cocina')
+        self.assertEqual(canal([('novela', 'terror', ''), ('novela', 'fantasia', '')], ['fantasia', 'terror']), 'terror')
+        self.assertEqual(canal([('cocina', 'bolleria', '')], ['cocina', 'tema-ocio-y-tiempo-libre']), 'cocina')
+
+    def test_el_veredicto_manda_sobre_la_ruta_de_amazon(self):
+        """Casos reales del catálogo del 25/12/2026, con la ruta que daba Amazon."""
+        casos = (
+            ('comic', ('historia-y-ensayo', 'arte-y-fotografia', 'diseno-y-moda'), ['comic-y-novela-grafica', 'romance'], 'a'),
+            ('thriller', ('novela', 'contemporanea-y-literaria', 'contemporanea'), ['misterio-y-thriller'], 'a'),
+            ('romantica', ('infantil-y-juvenil', 'juvenil', 'ficcion-literaria'), ['romance'], 'a'),
+            ('poesia', ('historia-y-ensayo', 'ensayo-y-critica-literaria', ''), ['poesia'], 'a'),
+            ('historica', ('historia-y-ensayo', 'biografias-y-memorias', ''), ['novela-historica', 'aventuras'], 'a'),
+            ('juvenil', ('infantil-y-juvenil', 'infantil', 'fantasia-y-ciencia-ficcion'), ['fantasia'], 'j'),
+            ('infantil-juvenil', ('novela', 'fantasia', ''), ['fantasia'], 'i'),
+            ('economia', ('estudio-y-trabajo', 'derecho', ''), ['manuales-y-formacion', 'derecho'], 'a'),
+            ('estudio', ('historia-y-ensayo', 'arte-y-fotografia', 'arquitectura'), ['manuales-y-formacion'], 'a'),
+            ('arte-ocio', ('historia-y-ensayo', 'arte-y-fotografia', 'musica'), ['guias-y-referencia'], 'a'),
+            ('aventuras', ('novela', 'accion-y-aventura', 'aventuras-nauticas'), ['novela-historica', 'aventuras'], 'a'),
+        )
+        for esperado, ruta, gen, pub in casos:
+            with self.subTest(esperado, gen=gen):
+                self.assertEqual(canal([ruta], gen=gen, pub=pub), esperado)
+
+    def test_sin_veredicto_la_ruta_necesita_el_respaldo_del_genero_propio(self):
+        casos = (
+            ('historica', ('estudio-y-trabajo', 'universitarios', 'humanidades'), ['historia'], 'Civilización maya'),
+            ('desarrollo-personal', ('estudio-y-trabajo', 'universitarios', 'ciencias-sociales'), ['psicologia'], 'Trauma'),
+            ('estudio', ('historia-y-ensayo', 'arte-y-fotografia', 'arquitectura'),
+             ['tema-arte-y-diseno', 'manuales-y-formacion'], 'Instalaciones de fontanería'),
+            ('historica', ('novela', 'contemporanea-y-literaria', ''), ['narrativa', 'novela-historica'], 'Pan y rosas'),
+            ('historica', ('novela', 'historica', 'belica'), ['narrativa'], 'La tierra en invierno'),
+            ('ocio', ('ocio-y-viajes', 'deportes', 'futbol'), ['tema-ocio-y-tiempo-libre', 'ensayo'], '222 golazos'),
+            ('comic', ('infantil-y-juvenil', 'juvenil', 'comic-y-novela-grafica'), ['juvenil'], 'Wind Breaker 17'),
+            ('economia', ('salud-y-crecimiento', 'desarrollo-personal-y-autoayuda', ''), ['desarrollo-personal'], 'Invertir en ETF y bolsa'),
+            ('ocio', ('historia-y-ensayo', 'sociedad', 'psicologia'), ['psicologia', 'ensayo'], 'Entrenamiento de fútbol para niños'),
+        )
+        for esperado, ruta, categorias, titulo in casos:
+            with self.subTest(titulo):
+                self.assertEqual(canal([ruta], categorias, titulo), esperado)
+
+    def test_los_cuadernos_escolares_no_son_ensayo(self):
+        """«Refuerzo 3.º de Primaria» salió en Ensayo, política y sociedad el 25/12/2026."""
+        ruta = [('historia-y-ensayo', 'sociedad', 'educacion')]
+        self.assertEqual(canal(ruta, ['ensayo'], 'Refuerzo 3.º de Primaria. Multiasignatura'), 'infantil-juvenil')
+        self.assertEqual(canal(ruta, ['ensayo'], 'Lengua 2.º ESO: cuaderno de repaso'), 'estudio')
+        self.assertEqual(canal([('novela', '', '')], ['humor'], 'Una de bachillerato'), 'humor')
+
+    def test_el_rotulo_del_mensaje_es_el_genero_del_canal(self):
+        datos = json.loads((ROOT / 'data/reading-amazon-rutas.json').read_text(encoding='utf-8'))
+        tematicos = [g for g in GRUPOS.values() if g.get('rutas') and g['platform'] == 'telegram']
+        manga = {'rutas': [('historia-y-ensayo', 'arte-y-fotografia', 'diseno-y-moda')], 'categories': [], 'title': 'Blue Period, vol. 19',
+                 'veredicto': {'gen': ['comic-y-novela-grafica'], 'pub': 'a'}}
+        self.assertEqual(cc.con_genero_web(manga, datos, tematicos, {'comic-y-novela-grafica': 'Cómic y novela gráfica'})['genres'],
+                         ['Cómic y novela gráfica'])
 
     def test_un_libro_infantil_sale_solo_en_infantil(self):
         self.assertEqual(canal([('comic-y-manga', '', '')], ['infantil', 'comic-y-novela-grafica']), 'infantil-juvenil')
@@ -43,7 +95,7 @@ class CanalPorCategoria(unittest.TestCase):
 
     def test_solo_novela_se_afina_con_las_categorias_antiguas_del_mismo_tipo(self):
         self.assertEqual(canal([('novela', '', '')], ['misterio-y-thriller']), 'thriller')
-        self.assertEqual(canal([('novela', '', '')], ['ensayo']), 'narrativa')  # ensayo es de otro tipo
+        self.assertEqual(canal([('novela', '', '')], ['ensayo']), 'ensayo')  # «Literatura y religión» no es una novela aunque Amazon lo ponga ahí
 
     def test_sin_categoria_de_la_web_deciden_las_antiguas(self):
         self.assertEqual(canal([], ['poesia']), 'poesia')

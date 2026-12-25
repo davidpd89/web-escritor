@@ -22,7 +22,7 @@ import requests
 from reading_amazon_market import asin_from_url, generated_cover
 
 import reading_cover_store as cover_store
-from reading_taxonomy import REVIEWED_CATEGORY_EXCLUSIONS
+from reading_taxonomy import REVIEWED_CATEGORY_EXCLUSIONS, load_verdicts
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from portada_provisional import en_la_web  # noqa: E402
@@ -127,10 +127,13 @@ def resolve_groups(channels: list[dict], groups: dict | None) -> list[dict]:
 def from_reading_catalogue(
     path: Path, channels_path: Path, groups: dict | None = None, cover_root: Path | None = None, links: dict | None = None,
     rutas: dict | None = None, today: date | None = None, tag: str = "", comunidades: dict | None = None,
+    veredictos: dict | None = None,
 ) -> dict:
     """Adapt the existing catalogue, preserving reviewed Amazon destinations. `links`: {book id: Amazon URL} for
     editions without one (only the labelled preview uses it). `rutas`: data/reading-amazon-rutas.json; con él, cada
-    libro lleva las categorías que enseña la web y su canal sale de ellas. `today` y `tag` activan los audiolibros."""
+    libro lleva las categorías que enseña la web y su canal sale de ellas. `today` y `tag` activan los audiolibros.
+    `veredictos`: data/reading-classification-verdicts.json (por defecto, el del propio árbol si está)."""
+    veredictos = load_verdicts() if veredictos is None else veredictos
     source = catalogue_store.load(path)
     config = json.loads(channels_path.read_text(encoding="utf-8"))
     if config.get("enabled") is not True:
@@ -161,6 +164,8 @@ def from_reading_catalogue(
     }
     for relation in source["libro_categorias"]:
         categories.setdefault(relation["libro_id"], []).append(relation["categoria_id"])
+    # El género escrito en cada mensaje es el de su canal: se decide con los grupos de la web, no con los destinos.
+    tematicos = [g for g in (groups or {}).values() if g.get("rutas") and g.get("platform", "telegram") == "telegram"]
     web = canales_comunidad.rutas_por_libro(rutas, source["libros"], source["libro_categorias"]) if rutas else {}
     books, pending, seen = [], [], set()
     for book in source["libros"]:
@@ -200,6 +205,7 @@ def from_reading_catalogue(
                 "isbn13": str(book.get("isbn13") or ""),
                 "categories": assigned,
                 "rutas": web.get(book["id"], []),
+                "veredicto": veredictos.get(book["id"]),
                 "genre_id": next((c for c in assigned if c in genre_names), ""),
                 "genres": list(
                     dict.fromkeys(
@@ -225,7 +231,7 @@ def from_reading_catalogue(
     return {
         "demo": config.get("demo", False),
         "channels": channels,
-        "books": [canales_comunidad.con_genero_web(b, rutas) for b in books] if rutas else books,
+        "books": [canales_comunidad.con_genero_web(b, rutas, tematicos, genre_names) for b in books] if rutas else books,
         "pending": pending,
         "audiolibros": canales_comunidad.audiolibros(
             [b for b in source["libros"] if en_la_web(b)], today, tag,
@@ -320,7 +326,7 @@ GENRE_EMOJI = {
     "divulgacion-cientifica": "🔬", "filosofia": "🤔", "narrativa-juvenil": "🎒", "relatos": "✒️",
     "psicologia": "🧩", "guias-y-referencia": "📘", "ocio-y-aficiones": "🎲", "economia-y-empresa": "💼",
     "politica-y-actualidad": "🗳️", "religion-y-espiritualidad": "🕊️", "viajes": "✈️", "arte-y-diseno": "🎨",
-    "derecho": "⚖️",
+    "derecho": "⚖️", "teatro": "🎭", "manuales-y-formacion": "📘", "clasicos": "📜",
 }
 
 
