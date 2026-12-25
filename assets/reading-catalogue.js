@@ -1340,6 +1340,8 @@ const readingOffers = (() => {
 
       if (v.orden === 'editorial' && v.estado === 'novedades') return freshDate(b).localeCompare(freshDate(a)) || nullable(dateOf(a), dateOf(b), true);
       if (v.orden === 'editorial' && v.valoracion) return nullable(rating(a), rating(b)) || nullable(dateOf(a), dateOf(b), true);
+      // «Sagas» marcada: cada saga junta y sus libros en orden de lectura.
+      if (v.orden === 'editorial' && v.saga?.length) { const s = c => c.dataset.saga || '\uffff'; return s(a).localeCompare(s(b), 'es') || nullable(dateOf(a), dateOf(b)); }
       if (v.orden === 'editorial' && v.estado === 'proximos') return nullable(dateOf(a), dateOf(b));
       switch (v.orden) {
         case 'editorial': case 'fecha_desc': case 'fecha_asc': return nullable(dateOf(a), dateOf(b), v.orden !== 'fecha_asc');
