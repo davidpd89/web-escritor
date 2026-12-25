@@ -96,6 +96,11 @@ class AutoresJob(unittest.TestCase):
         self.assertEqual(informe['stats']['fuente'], refresh.AUTORES_FUENTE)
         self.assertEqual(extra, {'changed': True, 'checkpoint': 'automation/reading-datos-x'})
 
+    def test_con_una_carga_esperando_guarda_y_suelta_el_turno(self):
+        # 25/12/2026, run 51734572705: publicar con la carga esperando le quitó el turno más de una hora.
+        with patch.object(refresh, 'Cesion', lambda: lambda: True):
+            self.assertEqual(self.correr(), ['fichas', 'sinopsis', 'guardado'])
+
     def test_no_abre_pr_encima_de_una_carga_en_vuelo(self):
         self.assertEqual(self.correr(abiertas=['automation/reading-catalogue-2026-12-18-1']), [])
 
