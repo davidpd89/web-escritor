@@ -2,7 +2,7 @@
 
 25/12/2026: el lector con Edge hacía unas 60 fichas por hora, repartiendo su pestaña con listados y páginas de autor, y
 tenía 27.700 libros en cola. Una petición normal trae la misma ficha (scripts/amazon_plano.py). Aquí se piden una cada
-~4 s, por el orden de `due`, y el Edge queda para lo que sí lo necesita. Si Amazon frena (captcha, 429 o 503), `activa`
+~20 s (unas 240 por hora, horas sin un freno), por el orden de `due`, y el Edge queda para lo que sí lo necesita. Si Amazon frena (captcha, 429 o 503), `activa`
 pasa a False, el bucle principal vuelve a leer fichas con el Edge y este hilo espera cada vez más y después pide más
 despacio (RITMO). La página «Seguir comprando» es un control antirrobots: se respeta, no se pulsa.
 
@@ -16,7 +16,9 @@ from queue import Empty, Queue
 
 GUARDAR_CADA = 90      # segundos
 ESPERA = (30 * 60, 4 * 3600)  # primera espera tras un freno de Amazon, y la mayor
-RITMO = (15, 240)  # segundos entre fichas tras el primer freno, y el máximo; cada freno lo dobla y no se vuelve atrás
+# Segundos de más entre fichas al arrancar, y el máximo; cada freno lo dobla y no se vuelve atrás. Antes se arrancaba a 0
+# y se aprendía con el primer freno, pero cada reinicio lo olvidaba: tres arranques el 25/12, tres frenos de 30 min.
+RITMO = (15, 240)
 SIN_COLA = 60
 FRENOS = ('http_429', 'http_503')
 RESUMEN = ('fecha', 'estado', 'asin', 'sinopsis_v', 'precios_v')
@@ -41,7 +43,7 @@ class FichasPlanas:
         """`leer_ficha(libro, dia)` -> registro o None si Amazon frena; `pendientes(data, registros, ahora)` -> cola."""
         self.leer_ficha, self.pendientes, self.guardar, self.zona = leer_ficha, pendientes, guardar, zona
         self.pausa, self.espera, self.ritmo = pausa, espera, ritmo
-        self.despacio = 0  # segundos de más entre fichas: 0 hasta que Amazon frena
+        self.despacio = ritmo[0]
         self.registro = cargar()
         self.nuevas = Queue()       # las recoge el bucle principal: el almacén de autores es suyo
         self.parar = threading.Event()
@@ -104,7 +106,7 @@ class FichasPlanas:
                 self.activa = False
                 espera = min(self.espera[0] * 2 ** frenos, self.espera[1])
                 frenos += 1
-                self.despacio = min(max(self.ritmo[0], self.despacio * 2), self.ritmo[1])
+                self.despacio = min(self.despacio * 2, self.ritmo[1])
                 print(f'Amazon frena las fichas sin navegador: espera {espera / 60:.0f} min y luego una cada '
                       f'{self.despacio:.0f} s; sigue el Edge', flush=True)
                 with self._turno:
