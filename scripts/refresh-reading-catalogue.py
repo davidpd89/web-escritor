@@ -985,6 +985,11 @@ def amazon_intake(config, publish):
     before = catalogue_store.ids(catalogue_store.load(catalogue_path))
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     altas = int(settings.get('altas', 1000))
+    if pausa := settings.get('altas_en_pausa'):
+        # Pausa pedida, no un fallo: sin issue ni noche degradada. Sinopsis, precios, portadas y autores de los libros
+        # publicados siguen, con el tiempo que gastaban las altas.
+        print(f'::notice::Altas en pausa ({pausa})', flush=True)
+        return {'new_books': [], 'updated_books': [], 'stats': {'accepted': 0, 'fuente': 'amazon_catalogo', 'altas_en_pausa': True}}
     if publish:
         # R5-1: Pages admite 1 GB. Sin sitio (o sin medida) no hay altas; precios y fechas siguen. No es un fallo:
         # la noche acaba degradada y no despierta al reparador. `--altas 0` no sirve: catalogo_amazon lo toma por 1000.

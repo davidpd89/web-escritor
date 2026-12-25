@@ -1395,6 +1395,9 @@ SINOPSIS_V=2
 # Versión de la lectura de precios: la v2 (#2653) toma la caja de compra cuando la opción del selector no trae precio.
 # Un libro publicado sin precio cuya ficha se leyó con otra versión vuelve el primero a la cola del lector.
 PRECIOS_V=2
+# Versión de la ficha entera (page_ficha). Al subirla, cada libro publicado se lee una vez más, tenga lo que tenga: es la
+# forma de llevar un dato nuevo de la ficha a todos los libros. v1 (25/12): idiomas, papeles, medidas y carruseles.
+FICHA_V=1
 DIV_TAG=re.compile(r'<(/?)div\b[^>]*?(/?)>',re.I)
 
 
@@ -1495,7 +1498,7 @@ def audit_book(book,fetch,day):
     covers=format_covers(book,record['amazon'],asin,document,fetch)
     return {**record,'estado':'ok','portada_amazon':page_cover_url(document),**({'valoracion':rating} if rating else {}),
             **({'portadas_formato':covers} if covers else {}),
-            'sinopsis_amazon':synopsis,'sinopsis_v':SINOPSIS_V,'precios_v':PRECIOS_V,**({'ficha':ficha} if ficha else {})}
+            'sinopsis_amazon':synopsis,'sinopsis_v':SINOPSIS_V,'precios_v':PRECIOS_V,'ficha_v':FICHA_V,**({'ficha':ficha} if ficha else {})}
 
 
 def page_is_captcha(document):
@@ -1840,7 +1843,8 @@ def ficha_personas(data):
         if not papel or PAPEL_AUTOR.match(papel):
             autores.append({'nombre':nombre,**({'id':c['id']} if isinstance(c.get('id'),str) and re.fullmatch(r'[A-Z0-9]{10}',c['id']) else {})})
         elif re.match(r'tradu',papel,re.I):
-            traductores.append(nombre)
+            if not re.search(r'editorial',nombre,re.I):  # «Editorial Planeta S. A.» firma a veces como traductor
+                traductores.append(nombre)
         else:
             otros.append({'nombre':nombre,'papel':papel})
             if re.match(r'ilustra',papel,re.I) and nombre not in ilustradores:
