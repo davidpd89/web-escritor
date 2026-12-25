@@ -39,8 +39,11 @@ class Cola(unittest.TestCase):
                  'e': {'fecha': '2026-12-10'}, 'f': {'fecha': '2027'}, 'g': {}, 'h': {'fecha': '2026-12-28'}}
         self.assertEqual([i for i, _ in fc.faltan(fondo, {'h'}, date(2026, 12, 25))], ['b', 'a', 'd', 'c'])
         fondo = {'9798150000000': {'fecha': HOY}, '9788400000000': {'fecha': '2027-03-01'}, '9791370000000': {'fecha': '2027-02-01'}}
-        self.assertEqual([i for i, _ in fc.faltan(fondo, set(), date(2026, 12, 25))], ['9791370000000', '9788400000000', '9798150000000'])
-        fondo['9798150000000']['imagen'] = '71abc'  # con cubierta va antes: ya se puede publicar
+        self.assertEqual([i for i, _ in fc.faltan(fondo, set(), date(2026, 12, 25))], ['9798150000000', '9791370000000', '9788400000000'])
+        # La semana manda; dentro de ella, con cubierta va antes.
+        fondo = {'9788400000000': {'fecha': '2027-01-05', 'imagen': '71abc'}, '9798150000000': {'fecha': '2026-12-30'}, '9798150000001': {'fecha': '2026-12-31', 'imagen': '71abc'}}
+        self.assertEqual([i for i, _ in fc.faltan(fondo, set(), date(2026, 12, 25))], ['9798150000001', '9798150000000', '9788400000000'])
+        fondo = {'9798150000000': {'fecha': HOY, 'imagen': '71abc'}, '9788400000000': {'fecha': HOY}}
         self.assertEqual(fc.faltan(fondo, set(), date(2026, 12, 25))[0][0], '9798150000000')
 
     def test_cuando_se_relee(self):
@@ -93,6 +96,21 @@ class Turno(unittest.TestCase):
                 n, _ = self.nuevos(tmp, doc)
                 self.assertEqual(n.turno(HOY), estado)
                 self.assertIn(motivo or '', n.registro['9788491296027'].get('motivo', ''))
+
+    def test_autores_del_libro_nuevo_y_datos_desconocidos(self):
+        autores = mock.Mock()
+        firma = [{'nombre': 'Ana Ruiz', 'rol': 'Autor', 'id': 'B001H6V7I0'}]
+        with tempfile.TemporaryDirectory() as tmp:
+            n, _ = self.nuevos(tmp, documento(firma=firma, carruseles=[{'titulo': 'Amazon estrena esto', 'asins': ['8491291733']}]))
+            n.autores = autores
+            self.assertEqual(n.turno(HOY), 'leido')
+            (fichas, _), _ = autores.primero_los_de.call_args
+            self.assertEqual([a['id'] for a in fichas[0]['ficha']['autores_amazon']], ['B001H6V7I0'])
+            campos = n.listos(HOY)['campos_nuevos']
+            self.assertEqual([(k, v['veces']) for k, v in campos.items()], [('carrusel:Amazon estrena esto', 1)])
+            autores.reset_mock()
+            fc.Nuevos(None, tmp, n.fondo, autores=autores)  # al arrancar, los de lo ya leído
+            autores.primero_los_de.assert_called_once()
 
     def test_lo_que_no_entra_no_se_abre(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -181,6 +199,21 @@ class Contrato(unittest.TestCase):
         audit.apply_ficha_completa(libro, {'asin': 'X', 'fecha': HOY}, {}, {})
         self.assertEqual((len(libro['otros_idiomas']), campos_invalidos(libro)), (2, []))
         self.assertTrue(campos_invalidos({'otros_idiomas': [{'idioma': 'es', 'asin': '8411076008'}]}))
+
+    def test_kindle_unlimited_y_audible(self):
+        formatos = [{'asin': 'B0DP5K257N', 'nombre': 'Versión Kindle', 'precio': '0,00€', 'texto': 'Versión Kindle 0,00€ 0,00€ o 4,99 € para comprar'},
+                    {'asin': 'B0H2ZDSNZ3', 'nombre': 'Audiolibro', 'precio': '0,99€', 'socio': True, 'texto': 'Audiolibro 0,99 € 0,99€ con la suscripción'}]
+        ficha = page_ficha(documento(formatos=formatos))
+        self.assertEqual((ficha['en_suscripcion'], ficha['precios']['ebook']), ({'ebook': True, 'audiolibro': False}, 499))
+        libro = {'id': 'yo'}
+        self.assertEqual(audit.marcar_suscripcion(libro, ficha['en_suscripcion'], HOY), 'suscripcion')
+        self.assertEqual((libro['formatos_en_suscripcion'], campos_invalidos(libro)), ({'ebook': HOY}, []))
+        self.assertIsNone(audit.marcar_suscripcion(libro, {'audiolibro': False}, HOY))  # no vio el Kindle: se queda
+        audit.marcar_suscripcion(libro, {'ebook': False}, '2026-12-24')  # una lectura más vieja no lo quita
+        self.assertIn('formatos_en_suscripcion', libro)
+        audit.marcar_suscripcion(libro, {'ebook': False}, '2026-12-26')
+        self.assertNotIn('formatos_en_suscripcion', libro)
+        self.assertTrue(campos_invalidos({'formatos_en_suscripcion': {'papel': HOY}}))
 
     def test_estrellas_en_la_forma_actual_de_amazon(self):
         filas = [f'{n} estrellas representan el {p}% de las valoraciones' for n, p in ((5, 70), (4, 21), (3, 5), (2, 3), (1, 1))]

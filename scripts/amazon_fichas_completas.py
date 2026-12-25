@@ -37,6 +37,7 @@ ATRAS = 7               # días hacia atrás que aún se dan de alta
 RELEER_ESPERA = 1       # días entre lecturas de una ficha incompleta o con error
 RELEER_SIN_EDITORIAL = 7  # una preventa la recibe más tarde; si nunca llega, suele ser autopublicado
 SIN_EDITORIAL = 'sin editorial'
+ENTRAN = ('leido', 'sin_portada')  # ya o en cuanto tengan cubierta
 REGLAS_V = 4            # subirla al cambiar `veredicto`: lo ya leído se vuelve a juzgar sin abrir la página
 # Lo que solo pinta el navegador: una lectura sin él no borra lo que ya se tenía.
 SOLO_NAVEGADOR = ('formatos', 'carruseles', 'videos')
@@ -117,15 +118,16 @@ class Almacen:
         return leer
 
 
-def orden(fecha, hoy):
-    """Hoy y lo próximo por cercanía; después lo recién salido, lo más reciente primero."""
-    dias = (date.fromisoformat(fecha) - hoy).days
-    return (0, dias) if dias >= 0 else (1, -dias)
+def orden(isbn, fila, hoy):
+    """Semana a semana desde hoy (David, 25/12: la semana que empieza hoy es la prioridad absoluta; después la siguiente…)
+    y al final lo ya salido, lo más reciente primero. Dentro de cada semana, antes lo que ya enseña cubierta."""
+    dias = (date.fromisoformat(fila['fecha']) - hoy).days
+    semana = (0, dias // 7) if dias >= 0 else (1, (-dias - 1) // 7)
+    return (*semana, not portada_real(fila.get('imagen')), not isbn.startswith(ISBN_ESPANOL), abs(dias), isbn)
 
 
 def faltan(fondo, en_web, hoy, atras=ATRAS):
-    """[(isbn, fila)] del maestro con fecha completa desde hace `atras` días y sin publicar, en su orden de lectura:
-    primero los que ya enseñan cubierta y, entre ellos, los de ISBN español. Entran todos; solo cambia quién va antes."""
+    """[(isbn, fila)] del maestro con fecha completa desde hace `atras` días y sin publicar, en su orden de lectura."""
     desde = (hoy - timedelta(days=atras)).isoformat()
     out = []
     for isbn in fondo:
@@ -135,7 +137,7 @@ def faltan(fondo, en_web, hoy, atras=ATRAS):
         fecha = str(fila.get('fecha') or '')
         if re.fullmatch(r'\d{4}-\d{2}-\d{2}', fecha) and fecha >= desde:
             out.append((isbn, fila))
-    return sorted(out, key=lambda x: (not portada_real(x[1].get('imagen')), not x[0].startswith(ISBN_ESPANOL), orden(x[1]['fecha'], hoy), x[0]))
+    return sorted(out, key=lambda x: orden(*x, hoy))
 
 
 def portada_real(imagen):
@@ -185,10 +187,11 @@ def veredicto(isbn, bloque):
 class Nuevos:
     """Los libros que faltan en la web, uno por turno del lector con navegador."""
 
-    def __init__(self, lector, carpeta, fondo, arbol=dict):
+    def __init__(self, lector, carpeta, fondo, arbol=dict, autores=None):
         """`lector.fetch(url, entera=True)`; `fondo()` -> {isbn: fila} del documento maestro;
-        `arbol()` -> departamentos de Amazon (nodo -> nombre y padre)."""
-        self.lector, self.fondo, self.arbol = lector, fondo, arbol
+        `arbol()` -> departamentos de Amazon (nodo -> nombre y padre); `autores`: amazon_autores.Lector, que lee la página
+        de los autores de estos libros (foto, biografía y todos sus libros) antes que las demás."""
+        self.lector, self.fondo, self.arbol, self.autores = lector, fondo, arbol, autores
         self.almacen = Almacen(Path(carpeta) / 'completas')
         self.registro_ruta = Path(carpeta) / 'nuevos.json'
         try:
@@ -196,7 +199,34 @@ class Nuevos:
         except (OSError, ValueError):
             self.registro = {}
         self.cola, self.en_web, self.subido = [], set(), 0
+        self.campos_ruta = Path(carpeta) / 'campos-nuevos.json'
+        try:
+            self.campos = json.loads(self.campos_ruta.read_text(encoding='utf-8'))
+        except (OSError, ValueError):
+            self.campos = {}
         self._reglas_nuevas()
+        self._sus_autores((isbn, r) for isbn, r in self.registro.items() if r['estado'] in ENTRAN)
+
+    def _sus_autores(self, libros):
+        """Los autores de los libros que entran, a la cola de páginas de autor, los primeros."""
+        if self.autores is None:
+            return
+        fichas = [{'asin': r['asin'], 'ficha': ficha_de(g['bloque'])} for _, r in libros if (g := self.almacen.leer(r['asin']))]
+        if fichas:
+            try:
+                self.autores.primero_los_de(fichas, date.today().isoformat())
+            except OSError as exc:
+                print(f'Autores de los libros nuevos sin guardar: {exc}', flush=True)
+
+    def _datos_desconocidos(self, asin, bloque, hoy):
+        """Lo que la ficha trae y nadie usa todavía: a una lista que se revisa a mano. No para nada (David, 25/12)."""
+        nuevos = ficha_de(bloque).get('campos_nuevos') or []
+        for campo in nuevos:
+            fila = self.campos.setdefault(str(campo)[:120], {'veces': 0, 'primera': hoy, 'ejemplo': f'https://www.amazon.es/dp/{asin}'})
+            fila.update(veces=fila['veces'] + 1, ultima=hoy)
+        if nuevos:
+            self.campos_ruta.parent.mkdir(parents=True, exist_ok=True)
+            self.campos_ruta.write_text(json.dumps(self.campos, ensure_ascii=False, indent=1, sort_keys=True), encoding='utf-8')
 
     def _reglas_nuevas(self):
         for isbn, r in self.registro.items():
@@ -232,7 +262,7 @@ class Nuevos:
                 libros[isbn] = {'leida': guardada['leida'], **listo(isbn, r['asin'], guardada['bloque'], fondo.get(isbn), arbol)}
             except (AttributeError, KeyError, TypeError, ValueError) as exc:  # una ficha rara no deja fuera a las demás
                 print(f'{isbn}: ficha sin preparar: {type(exc).__name__}: {exc}'[:200], flush=True)
-        return {'generado': hoy, 'libros': libros}
+        return {'generado': hoy, 'libros': libros, 'campos_nuevos': self.campos}
 
     def publicar(self, hoy, forzar=False):
         """Sube las fichas listas a la rama catalogo-estado, de donde las coge la carga. Una vez por hora."""
@@ -274,7 +304,10 @@ class Nuevos:
             return self._apuntar(isbn, fila, asin, 'error', 'página sin ficha', hoy)
         bloque = {**bloque, 'sinopsis': page_synopsis(documento)}  # con sus párrafos; `descripcion` va seguida
         self.almacen.guardar(asin, bloque, hoy, entera=True)
+        self._datos_desconocidos(asin, bloque, hoy)
         estado, motivo = veredicto(isbn, bloque)
+        if estado in ENTRAN:
+            self._sus_autores([(isbn, {'asin': asin})])
         return self._apuntar(isbn, fila, asin, estado, motivo, hoy)
 
     def _apuntar(self, isbn, fila, asin, estado, motivo, hoy):

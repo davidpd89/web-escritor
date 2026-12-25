@@ -212,15 +212,21 @@ class Lector:
     def __init__(self, lector, pausa=(1.5, 4.0)):
         self.lector = lector  # amazon_edge.Lector (o un doble en los tests): cargar(url), mirar() y evaluar(js)
         self.pausa = pausa
+        self.primero = []  # autores de los libros por publicar (amazon_fichas_completas): su ficha se hace con la página ya leída
         self.ids = []  # los pone el bucle desde data/reading-authors.json de origin/main
         self.almacen = _leer(SALIDA, {})
         self.publicado = time.time()
         self.cambios = 0
 
     def cola(self):
-        """Los ID de los autores del catálogo y, detrás, los que las fichas de libros descubrieron."""
-        vistos = set(self.ids)
-        return list(self.ids) + [i for i in self.almacen if i not in vistos]
+        """Los ID de los autores de los libros por publicar, los del catálogo y, detrás, los que las fichas descubrieron."""
+        return list(dict.fromkeys([*self.primero, *self.ids, *self.almacen]))
+
+    def primero_los_de(self, records, hoy):
+        """Autores de libros aún sin publicar: al almacén y al principio de la cola."""
+        self.de_fichas(records, hoy)
+        ids = [a.get('id') for r in records for a in r['ficha'].get('autores_amazon') or [] if a.get('id') in self.almacen]
+        self.primero = list(dict.fromkeys([*self.primero, *ids]))
 
     def pendiente(self, hoy):
         return bool(pendientes(self.cola(), self.almacen, hoy))

@@ -124,12 +124,14 @@ def registro(fila, arbol=None):
     formatos = fila.get('formatos') or [{'asin': asin, 'nombre': fila.get('formato'),
                                          'precio_centimos': fila.get('precio_centimos'),
                                          'pvp_centimos': fila.get('pvp_centimos')}]
-    amazon, precios, pvp = {}, {}, None
+    amazon, precios, pvp, incluidos = {}, {}, None, {}
     for f in formatos:
         fmt = formato(f.get('nombre'))
         if not fmt or not f.get('asin') or fmt in amazon:
             continue
         amazon[fmt] = f['asin']
+        if f.get('suscripcion') and fmt in ('ebook', 'audiolibro'):  # las filas anteriores al 25/12 no lo dicen: solo suma
+            incluidos[fmt] = True
         if isinstance(f.get('precio_centimos'), int):
             precios[fmt] = f['precio_centimos']
         if f['asin'] == asin and isinstance(f.get('pvp_centimos'), int):
@@ -147,6 +149,8 @@ def registro(fila, arbol=None):
         propias = {fmt: {'asin': asin, 'url': nuevo['portada_amazon']} for fmt in FORMAT_COVER_FORMATS if amazon.get(fmt) == asin}
         if propias:
             nuevo['portadas_formato'] = propias
+    if incluidos:
+        nuevo['ficha'].update(en_suscripcion=incluidos, en_suscripcion_fecha=visto)
     if (puesto := mas_vendido(fila)):
         nuevo['ficha']['mas_vendidos'] = [puesto]
         # El día en que se vio el distintivo (trozo de más vendidos), no el de la fila del orden por fecha.
@@ -174,6 +178,8 @@ def unir(ficha, listado):
                                                  or visto_insignia > str(ficha.get('fecha'))[:10]):
         datos['mas_vendidos'] = listado['ficha']['mas_vendidos']
         datos['mas_vendidos_fecha'] = visto_insignia
+    if (sus := listado['ficha'].get('en_suscripcion')) and (not datos.get('en_suscripcion') or listado['fecha'][:10] > str(ficha.get('fecha'))[:10]):
+        datos.update(en_suscripcion={**(datos.get('en_suscripcion') or {}), **sus}, en_suscripcion_fecha=listado['ficha']['en_suscripcion_fecha'])
     junto['ficha'] = datos
     if listado.get('categorias_amazon'):
         junto['categorias_amazon'] = listado['categorias_amazon']
