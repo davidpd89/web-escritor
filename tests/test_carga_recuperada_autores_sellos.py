@@ -39,7 +39,7 @@ class PublicarRecuperado(unittest.TestCase):
         self.assertEqual(resultado, 'ok')
         nombres = [c[0] for c in orden.mock_calls]
         self.assertEqual(nombres, ['autores', 'sellos', 'assemble'])
-        self.assertEqual(orden.assemble.call_args.kwargs, {'changed': True, 'amplia': True, 'checkpoint': 'x'})
+        self.assertEqual(orden.assemble.call_args.kwargs, {'changed': True, 'checkpoint': 'x'})
         restaurar.assert_not_called()
 
     def test_fase_caida_se_deshace_publica_y_avisa(self):
