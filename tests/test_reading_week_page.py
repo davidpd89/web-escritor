@@ -55,6 +55,13 @@ class WeekPageTest(unittest.TestCase):
             if total > builder.WEEK_DAY_LIMIT:
                 self.assertIn('#estado=todos&amp;desde=', section)
 
+    def test_una_serie_de_un_mismo_sello_no_llena_el_dia(self):
+        libro = lambda i, autor, sello: {'id': i, 'autores': [autor], 'editorial': sello}
+        serie = [libro(f's{n}', 'Metacurso', 'Metacurso Editorial') for n in range(6)]
+        otros = [libro('a', 'Ana', 'Uno'), libro('b', 'Luis', 'Dos')]
+        orden = [b['id'] for b in builder.con_variedad(serie + otros)]
+        self.assertEqual(orden, ['s0', 's1', 'a', 'b', 's2', 's3', 's4', 's5'])
+
     def test_range_label_crosses_month_and_year(self):
         self.assertEqual(builder.week_range_label(date(2026, 12, 7)), '7 al 13 de diciembre de 2026')
         self.assertEqual(builder.week_range_label(date(2026, 11, 30)), '30 de noviembre al 6 de diciembre de 2026')
