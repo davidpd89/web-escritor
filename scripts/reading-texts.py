@@ -1117,8 +1117,8 @@ def validate_block(p, x, legado=False):
     Con `legado` (lo ya guardado: valid_blocks, saved_summary) valen también los módulos retirados y las evidencias
     de antes del 23/12 («categorias» de IA): endurecer la entrada no retira de golpe lo publicado.
     25/12: los afines cambian con cada carga (se recalculan entre todo el catálogo) y no entran en la huella del libro.
-    Volver a exigir los de hoy a un texto escrito con los de ayer marcó ~12.000 fichas buenas para repetir, las cuatro
-    IA se reescribían unas a otras y la web perdía ese bloque: lo que depende de los afines se mira solo al entrar."""
+    Volver a exigir los de hoy a un texto escrito con los de ayer mandaba repetir fichas buenas y retiraba ese bloque
+    al publicar (~12.000 marcas acumuladas en los estados): lo que depende de los afines se mira solo al entrar."""
     allowed = {m['modulo'] for m in p['modulos_permitidos']}
     evidence = p['evidencias']
     if legado and p.get('legado'):
@@ -1330,7 +1330,8 @@ def answer_label(ids):
 
 def save_results(payloads, rows, state, out=OUT, origen='chatgpt-web'):
     by_id = {r.get('id'): r for r in rows if isinstance(r, dict)}
-    saved = rejected = repetidos = 0
+    saved = rejected = 0
+    motivos = {}
     for p in payloads:
         entry = state.setdefault(p['id'], {})
         h = source_hash(p)
@@ -1353,14 +1354,16 @@ def save_results(payloads, rows, state, out=OUT, origen='chatgpt-web'):
         blocks = merged if blocks and (len(merged) > len(kept) or repaired) else []
         if not blocks:  # se reintenta con los motivos hasta MAX_ATTEMPTS
             rejected += 1
-            repetidos += not errors
+            for e in motivos_utiles(errors) or ['válido, pero ya había uno igual de completo guardado']:
+                corto = re.sub(r'^\w+: ', '', e).split(':', 1)[0][:60]
+                motivos[corto] = motivos.get(corto, 0) + 1
             continue
         record = {'id': p['id'], 'familia': p['familia'], 'bloques': blocks,
                   'descartados': errors, 'version': VERSION, 'encargo': ENCARGO, 'fuente_hash': h, 'origen': origen}
         write_json(out / (p['id'] + '.json'), record)
         saved += 1
-    if repetidos:  # trabajo doble entre carriles, no mala calidad
-        print(f'  {repetidos} válidos, pero ya había uno igual de completo guardado', flush=True)
+    if motivos:  # sin esto un lote entero perdido no decía por qué (25/12)
+        print('  sin guardar: ' + ', '.join(f'{m}×{n}' for m, n in sorted(motivos.items(), key=lambda x: -x[1])), flush=True)
     return saved, rejected
 
 
