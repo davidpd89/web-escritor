@@ -28,7 +28,8 @@ FILES = ('semillas.json', 'pendientes.json', 'sellos.json', 'rendimiento-sellos.
          'pendientes-creacion.json', 'intentos-sellos.json', 'descartados.jsonl', 'salud.json',
          'altas-por-dia.json', 'mas-vendidos.json')
 # Escritos por otros procesos en la misma rama: guardar() los conserva tal como están en el remoto.
-AJENOS = ('noche.json', 'amazon-listados.json', 'amazon-categorias.json', 'amazon-autores.json', 'amazon-fichas.json')  # amazon-*: el Edge lector
+AJENOS = ('noche.json', 'amazon-listados.json', 'amazon-categorias.json', 'amazon-autores.json', 'amazon-fichas.json',
+          'sinopsis.json')  # amazon-*: el Edge lector
 # Commit de la rama del que sale el estado local (restaurar o el último guardar). No viaja a la rama.
 BASE = '.base-estado'
 FOTOS = 'revision/foto-*.json'

@@ -1,0 +1,44 @@
+name: Sinopsis pendientes
+# Pide a todostuslibros la sinopsis de los libros publicados que no la tienen (una petición por segundo) y la guarda en
+# sinopsis.json de la rama catalogo-estado. No toca el catálogo ni comparte turno con la carga: quien publica las coloca
+# (scripts/sinopsis_almacen.py).
+
+on:
+  schedule:
+    - cron: '7 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  GIT_TERMINAL_PROMPT: '0'
+
+concurrency:
+  group: reading-sinopsis
+  cancel-in-progress: false
+
+jobs:
+  sinopsis:
+    if: ${{ vars.READING_INTAKE_ENABLED == 'true' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # solo escribe en la rama catalogo-estado
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /data/
+            /scripts/
+            /config/
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Dependencias
+        run: |
+          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt
+      - name: Pedir las sinopsis que faltan
+        run: python scripts/sinopsis_almacen.py --minutos 330

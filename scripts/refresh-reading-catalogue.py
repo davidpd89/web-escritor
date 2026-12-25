@@ -26,6 +26,7 @@ import reading_quarantine
 import biseccion_carga
 import catalogo_estado as estado
 import presupuesto_sitio as presupuesto
+import sinopsis_almacen
 import materializar_generados as materializar
 from reading_intake_pipeline import ingest, sinopsis_de_respaldo, tidy_prose
 from reading_intake_fetch import read_json, write_if_changed
@@ -1035,6 +1036,10 @@ def sinopsis_refresh(config, *, publish):
     books = catalogue_store.load(path)
     state = read_json(state_path, {'schema_version': 1, 'items': {}})
     sin = [b for b in books['libros'] if not b.get('sinopsis_breve')]
+    try:  # las ya recogidas por «Sinopsis pendientes», de golpe y sin red (scripts/sinopsis_almacen.py)
+        stats['synopses_almacen'] = sinopsis_almacen.aplicar(books, sinopsis_almacen.abrir()) if publish else 0
+    except Exception as exc:  # noqa: BLE001 - estado ilegible: siguen las fuentes de siempre
+        print(f'::warning::Sinopsis recogidas sin leer: {type(exc).__name__}: {exc}', flush=True)
     limite = publisher.publication.limite_del_job()
     inicio = time.monotonic()
     if not publish:
@@ -1991,7 +1996,8 @@ def autores_job(*, publish=False):
         return None
     antes = git_estado.foto(ROOT, *SOURCE_PATHS)
     CEDER['si'] = Cesion()
-    caidas = fichas_de_autor_y_sello() + sinopsis_del_job(config)
+    # Las sinopsis, primero: iban las últimas y el 25/12 se quedaron en cero por falta de tiempo.
+    caidas = sinopsis_del_job(config) + fichas_de_autor_y_sello()
     for fase, exc in caidas:
         degrade(fase, exc, 'lo de la otra fase se publica')
     if git_estado.foto(ROOT, *SOURCE_PATHS) == antes:
