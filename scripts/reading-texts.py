@@ -2808,7 +2808,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     dueno = f"{getattr(args, 'origen_lote', origen)}:{getattr(args, 'worker_id', None) or os.getpid()}"
     lote = Lotes(args, out, state, state_path, origen, dueno, deadline)
     lote.data = data
-    lote.adelantar = WORN['en_fondo'] = provider in ('chatgpt', 'meta', 'gemini-web', 'copilot-web') and args.refresh_data
+    lote.adelantar = WORN['en_fondo'] = provider in ('chatgpt', 'meta', 'gemini-web', 'copilot-web') and getattr(args, 'refresh_data', False)
     args.siguiente = None if getattr(args, 'respaldo_proveedores', False) else lote.siguiente
     while time.time() < deadline and lote.done < args.max_books:
         now = datetime.now(ZoneInfo('Europe/Madrid'))

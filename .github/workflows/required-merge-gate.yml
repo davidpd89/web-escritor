@@ -636,6 +636,11 @@ jobs:
       - name: Verify performance budgets on every pull request
         run: python scripts/check-performance-budgets.py --check
 
+      # #3144 creó 1.300 páginas de editorial con enlaces a Amazon sin el tag de afiliado: solo lo vieron los contratos de
+      # main, horas después (25/12/2026). Los contratos no corren en las PR de datos, que son las que crean páginas.
+      - name: Every Amazon link carries the affiliate tag
+        run: python tests/test-amazon-affiliate-tag-everywhere.py
+
       - name: Run public-artifact boundary regression tests
         run: python tests/test-public-artifact-contract.py
 

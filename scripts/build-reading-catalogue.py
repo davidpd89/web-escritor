@@ -6024,8 +6024,8 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     heading = esc(p['nombre']) if first else esc(p['nombre']) + ': página ' + str(page_number)
     lead = (('<p>' + esc(own['intro']) + '</p>' if own else '') + '<p>' + esc(summary) + '</p>') if first else ('<p>' + esc(summary) + ' <a class="text-action" href="' + publisher_url(p) + '">Volver a la ficha del sello</a></p>')
     position = ('<p class="catalogue-count-line">Mostrando ' + miles(offset + 1) + '–' + miles(offset + len(selected)) + ' de ' + miles(count) + ' libros.</p>') if pages > 1 else ''
-    sources = ('<details class="catalogue-details"><summary>Fuentes</summary><ul>' + ''.join('<li><a href="' + esc(s['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(s['titulo']) + NEW_TAB + '</a></li>' for s in p['fuentes'])
-               + ''.join('<li>' + ('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(f['titulo']) + NEW_TAB + '</a>' if third_party_links.alive(f['url']) else esc(f['titulo'])) + '</li>' for f in own_sources)
+    sources = ('<details class="catalogue-details"><summary>Fuentes</summary><ul>' + ''.join('<li>' + fuente_enlazada(s['url'], s['titulo']) + '</li>' for s in p['fuentes'])
+               + ''.join('<li>' + (fuente_enlazada(f['url'], f['titulo']) if third_party_links.alive(f['url']) else esc(f['titulo'])) + '</li>' for f in own_sources)
                + '</ul>' + ('<p class="catalogue-source">Historia y preguntas revisadas ' + esc(_on_date(life_date_label(own['fecha_revision']))) + '.</p>' if own and own.get('fecha_revision') else '') + '</details>') if first and (p['fuentes'] or own_sources or (own and own.get('fecha_revision'))) else ''
     cuerpo = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
             '<header class="catalogue-author-hero"><p class="eyebrow">Editoriales · Libros recomendados</p><h1>' + heading + '</h1>' + lead + (release_milestones(every, data_anchor(books)) + publisher_amazon_cta(p) if first else '') + '</header>' + toc + releases + own_before + (saga_shelves(data, every, PUBLISHER_SAGAS) if first else '') + context
@@ -7591,11 +7591,9 @@ def load_texts(root, data=None):
     PUBLISHER_TEXTS.update(load_publisher_texts(root))
 
 
-def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
-    """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
-    fases = _Fases('render_outputs')
-    books = validate(data, root)  # fija OFFERS_SWEEP y ROUTE_AGES
-    fases.marca('validar')
+def preparar_estado(root, data, books):
+    """Textos, obras, categorías y sagas que usan las plantillas. Una sola función para el builder y sus pruebas: a mano,
+    la prueba del catálogo se quedó sin las sagas (#3141) y dejó en rojo los contratos de main."""
     load_texts(root, data)
     WORK_EDITIONS.clear()
     WORK_OF.clear()
@@ -7605,6 +7603,24 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     index_categories(data)
     EN_SAGA.clear()
     EN_SAGA.update({i: f'{nombre}|{puesto:04d}' for i, (nombre, _, puesto) in saga_index(data).items()})
+
+
+def fuente_enlazada(url_fuente, titulo):
+    """Enlace de una fuente; si es una ficha de Amazon, como todos los nuestros: con el tag de afiliado y rel=sponsored."""
+    rel = 'noopener noreferrer'
+    if re.match(r'https://(www\.)?amazon\.(es|com)/', url_fuente):
+        if 'tag=' not in url_fuente:
+            url_fuente += ('&' if '?' in url_fuente else '?') + 'tag=' + AUTHOR_TAG
+        url_fuente, rel = amazon_es(url_fuente), 'sponsored nofollow noopener noreferrer'
+    return f'<a href="{esc(url_fuente)}" target="_blank" rel="{rel}">{esc(titulo)}{NEW_TAB}</a>'
+
+
+def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
+    """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
+    fases = _Fases('render_outputs')
+    books = validate(data, root)  # fija OFFERS_SWEEP y ROUTE_AGES
+    fases.marca('validar')
+    preparar_estado(root, data, books)
     authors = author_records(root)
     fases.marca('cargar textos, obras y autores')
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
