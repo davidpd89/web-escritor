@@ -38,6 +38,11 @@ class Tareas(unittest.TestCase):
         self.assertTrue(self.tarea(estado='Running', resultado=267009, ultima=hace(1))[0])
         self.assertTrue(self.tarea(estado='Ready', resultado=267011, ultima='1999-11-30T00:00:00+00:00')[0])
 
+    def test_ya_en_marcha_solo_es_bien_si_sigue_corriendo(self):
+        # 25/12: web-escritor-textos (IgnoreNew) saltó un disparo porque la vuelta anterior seguía: 0x80070420 no es caída.
+        self.assertTrue(self.tarea(estado='Running', resultado=2147946720, ultima=hace(1))[0])
+        self.assertFalse(self.tarea(estado='Ready', resultado=2147946720, ultima=hace(1))[0])
+
     def test_sin_correr_en_plazo_es_fallo(self):
         bien, texto = self.tarea(estado='Ready', resultado=0, ultima=hace(40))
         self.assertFalse(bien)

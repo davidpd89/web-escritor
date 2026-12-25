@@ -86,6 +86,11 @@ def sin_sinopsis(book):
     return not book.get('sinopsis_breve') and not book.get('sinopsis_completa') and book.get('sinopsis_tipo') != 'resumen_propio'
 
 
+def sin_categoria(book):
+    """Sin el camino de categorías de Amazon el libro no sale al filtrar el catálogo por género; la ficha lo da en sus migas."""
+    return not book.get('categorias_amazon')
+
+
 def sin_precio(book):
     return not any(o.get('precio_centimos') for o in book.get('formatos_compra') or [])
 
@@ -110,7 +115,9 @@ def due(data, records, now):
     """Libros publicados por auditar, los que llevan más tiempo sin mirar primero.
     Lo primero, los de portada provisional cerca de su salida (portada_por_llegar), de la fecha más cercana a la más
     lejana, cada COVER_AFTER. Luego los que no tienen sinopsis o precio y cuya ficha aún no se leyó con el extractor que
-    los saca (los más cercanos a hoy primero): la API de Amazon no da la descripción y a menudo tampoco el precio; la ficha sí."""
+    los saca (los más cercanos a hoy primero): la API de Amazon no da la descripción y a menudo tampoco el precio; la ficha sí.
+    Entre los que nunca se leyeron, los que no tienen sinopsis o categoría de Amazon: solo por la sinopsis, 1.474 libros de
+    -30 a +60 días que ya la traían de la editorial quedaban sin categoría detrás de 22.000 del fondo (25/12/2026)."""
     today = now.date()
 
     def last(b, cubierta):
@@ -127,7 +134,7 @@ def due(data, records, now):
         when, cubierta, b = x
         if cubierta:
             return (0, cercania(b, today), when)
-        return (1, when, (not sin_sinopsis(b), cercania(b, today)) if when == '' else (0, (0, 0)))
+        return (1, when, (not (sin_sinopsis(b) or sin_categoria(b)), cercania(b, today)) if when == '' else (0, (0, 0)))
     books = [(last(b, c), c, b) for b in data['libros'] if b.get('estado') == 'publicado' for c in [portada_por_llegar(b, today)]]
     return [b for _, _, b in sorted((x for x in books if x[0] is not None), key=orden)]
 

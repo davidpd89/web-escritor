@@ -77,6 +77,8 @@ _JUNTO = Path(__file__).resolve().with_name('pulso.json')
 CONFIG = _JUNTO if _JUNTO.is_file() else ROOT / 'config/pulso.json'
 # Get-ScheduledTaskInfo: 0 bien, 267009 en marcha, 267011 aún no ha corrido, 267014 parada por el usuario.
 RESULTADOS_BIEN = {0, 267009, 267011}
+# 0x80070420: el disparo no arrancó porque la vuelta anterior sigue en marcha (IgnoreNew). Solo es bien si de verdad sigue.
+YA_EN_MARCHA = 2147946720
 # Patrones de los registros. La configuración solo los nombra (`patron`, `pausa`): un regex leído de un fichero es una
 # entrada de ReDoS para Sonar (S2631, 03/12) y aquí no hace falta que lo sea.
 PATRONES = {
@@ -137,7 +139,7 @@ def chequear_tarea(c, t, info=tarea_info):
     if i.get('estado') == 'Disabled':
         return True, 'desactivada'
     res, ultima = i.get('resultado'), _fecha(i.get('ultima'))
-    if res not in RESULTADOS_BIEN:
+    if res not in RESULTADOS_BIEN and not (res == YA_EN_MARCHA and i.get('estado') == 'Running'):
         return False, f'último resultado {res} (no es 0)'
     if ultima and ultima.year > 2000 and horas(ultima, t) > c.get('max_horas', 26):
         return False, f'sin correr desde hace {horas(ultima, t):.0f} h'

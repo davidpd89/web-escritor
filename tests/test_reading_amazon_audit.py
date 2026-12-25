@@ -278,9 +278,19 @@ class AmazonAuditTests(unittest.TestCase):
 
     def test_sin_registro_van_antes_los_libros_sin_sinopsis_aunque_sean_mas_lejanos(self):
         now = datetime(2026, 11, 16, 12, tzinfo=ZoneInfo('Europe/Madrid'))
-        books = [{'id': 'cerca-con', 'estado': 'publicado', 'sinopsis_breve': 'x', 'fecha_publicacion': '2026-11-16'},
+        books = [{'id': 'cerca-con', 'estado': 'publicado', 'sinopsis_breve': 'x', 'fecha_publicacion': '2026-11-16',
+                  'categorias_amazon': [['Libros', 'Historia']]},
                  {'id': 'lejos-sin', 'estado': 'publicado', 'fecha_publicacion': '2019-01-01'}]
         self.assertEqual([b['id'] for b in audit.due({'libros': books}, {}, now)], ['lejos-sin', 'cerca-con'])
+
+    def test_sin_registro_el_proximo_sin_categoria_no_espera_detras_del_fondo_sin_sinopsis(self):
+        now = datetime(2026, 12, 25, 12, tzinfo=ZoneInfo('Europe/Madrid'))
+        ruta = {'categorias_amazon': [['Libros', 'Historia']]}
+        books = [{'id': 'fondo-sin-sinopsis', 'estado': 'publicado', 'fecha_publicacion': '2019-01-01', **ruta},
+                 {'id': 'completo', 'estado': 'publicado', 'sinopsis_breve': 'x', 'fecha_publicacion': '2026-12-26', **ruta},
+                 {'id': 'proximo-sin-categoria', 'estado': 'publicado', 'sinopsis_breve': 'x', 'fecha_publicacion': '2027-02-04'}]
+        self.assertEqual([b['id'] for b in audit.due({'libros': books}, {}, now)],
+                         ['proximo-sin-categoria', 'fondo-sin-sinopsis', 'completo'])
 
     def test_records_reach_the_catalogue_and_the_public_register(self):
         with tempfile.TemporaryDirectory() as tmp:
