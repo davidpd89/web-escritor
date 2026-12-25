@@ -42,6 +42,9 @@ class DuracionTests(unittest.TestCase):
 
 
 class FichaAudiolibroTests(unittest.TestCase):
+    def test_ver_todo_no_es_un_narrador(self):
+        self.assertEqual(market.nombres_narradores('Esther Cordero, ver todo'), ['Esther Cordero'])
+
     def test_detalles_y_firma(self):
         datos = {'detalles': {'Narrado por': 'Ana Gómez', 'Duración de la escucha': '8 horas y 15 minutos'},
                  'firma': [{'nombre': 'Luis Pérez', 'rol': 'Narrador'}, {'nombre': 'Autora', 'rol': 'Autor'}]}

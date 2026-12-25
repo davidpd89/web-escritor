@@ -27,6 +27,7 @@ from ci import proceso  # noqa: E402  (git con plazo en red y árbol entero)
 import git_estado  # noqa: E402
 import gh_listas  # noqa: E402
 import push_rama  # noqa: E402
+import amazon_fichas_planas  # noqa: E402
 import amazon_listados_aplicar  # noqa: E402
 from reading_amazon_market import PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, apply_format_covers, cover_kind, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
@@ -36,6 +37,7 @@ import reading_catalogue_store as catalogue_store  # noqa: E402
 
 LOCAL = ROOT / '.local/reading-amazon-audit'
 RECORD = LOCAL / 'audit.json'
+RECORD_PLANO = LOCAL / 'audit-plano.json'  # fichas leídas sin navegador (scripts/amazon_fichas_planas.py)
 # El árbol limpio de origin/main para publicar NO va dentro de LOCAL: desde el 22/12 el lanzador de la tarea enlaza
 # LOCAL (junction) a %LOCALAPPDATA%/amazon-fichas-estado, su ruta real queda fuera del repo y reading_catalogue_store
 # rechaza el catálogo («Catálogo fuera del repo»). Así no se publicó ninguna auditoría del 22/12 al 24/12.
@@ -46,9 +48,6 @@ RETRY_AFTER = timedelta(days=1)  # sin ASIN todavía (la API lo busca cada noche
 # Segundos entre páginas, además de la navegación humana del lector Edge (carga, mirar, ratón). Eran 15 fijos: con unas
 # 800 páginas sin un solo captcha (21-22/12) la pausa era el 40 % del tiempo por ficha. Si Amazon pide captcha, la
 # espera creciente del bucle sigue frenando.
-# Sinopsis leídas sin navegador que lleva cada publicación (scripts/amazon_sinopsis_plana.py): el resto, en la siguiente.
-# Una PR con las 22.800 pendientes no se podría revisar ni aislar si un contrato la señala.
-SINOPSIS_POR_PUBLICACION = 6000
 # 23/12 (David): solo se abren enlaces y se copia, sin clics; Amazon no pone pegas. Pausa corta; el captcha sigue frenando.
 PAUSE = (1, 3)
 
@@ -180,12 +179,14 @@ def impreso_turn(sueltos, today):
     return suelto_turn(sueltos, today)
 
 
-def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=None):
+def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=None, planas=None):
     """Fichas por auditar, intercaladas con una página de listado, una de autor y la de un impreso sin ISBN que sale
     ahora o pronto, mientras quede trabajo de cada uno: listado, ficha, autor, ficha, impreso, ficha, listado... Lo que
     no tiene trabajo cede su turno al siguiente (o a la ficha).
     Sin fichas, listados ni autores por leer, la cola de ISBN sin ruta de Amazon (`sueltos`), sin tope: solo la
-    frena un captcha o un 429."""
+    frena un captcha o un 429.
+    `planas` (amazon_fichas_planas.FichasPlanas): mientras lee las fichas sin navegador, aquí no se abre ninguna y el
+    Edge queda para listados, autores e ISBN sueltos; si Amazon la frena, este bucle vuelve a leerlas."""
     records = read_json(RECORD, {})
     listing, turno_de = False, 0
     deadline = time.time() + args.hours * 3600
@@ -195,7 +196,7 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
         if publishing is not None and publishing.poll() is not None:
             print(f'Publicación terminada ({publishing.returncode})', flush=True)
             publishing = None
-        if publishing is None and now.hour in args.publish_at and now.strftime('%Y-%m-%d %H') != last and records:
+        if publishing is None and now.hour in args.publish_at and now.strftime('%Y-%m-%d %H') != last and (records or planas is not None):
             publishing, last = start_publish(), now.strftime('%Y-%m-%d %H')
             print('Publicación lanzada en segundo plano', flush=True)
         if data is None or time.time() - loaded > 1800:  # libros nuevos de la ingesta
@@ -203,6 +204,8 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
                 git('fetch', '-q', 'origin', 'main')
                 data, loaded = catalogue_store.from_git(ROOT, 'origin/main'), time.time()
                 vistos = publicados_en_main()
+                if planas is not None:
+                    planas.actualizar(data, amazon_fichas_planas.mas_reciente(vistos, records))
                 if barredor is not None:  # las filas del fondo de libros del catálogo se publican (precios, opiniones)
                     barredor.conocidos = {b.get('isbn13') for b in data.get('libros') or [] if b.get('isbn13')}
                 if autores is not None:  # autores con página de Amazon conocida
@@ -210,7 +213,8 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
                     autores.ids = amazon_autores.ids_de_autores(
                         git('show', f'origin/main:{amazon_autores.AUTORES}', capture=True))
                 if sueltos is not None:  # libros publicados sin ruta de Amazon
-                    sueltos.poner_cola(data.get('libros') or [], now.date().isoformat(), {**vistos, **records})
+                    sueltos.poner_cola(data.get('libros') or [], now.date().isoformat(),
+                                       amazon_fichas_planas.mas_reciente(vistos, planas.vistas() if planas else {}, records))
             except (subprocess.CalledProcessError, ValueError, OSError) as exc:
                 print(f'Catálogo sin refrescar: {exc}', flush=True)
                 if data is None:
@@ -218,7 +222,14 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
                     continue
         # Lo publicado en main cuenta como ya mirado: sin el registro local (worktree rehecho, limpieza del 22/12) el
         # lector volvía a abrir desde cero miles de fichas leídas esa misma semana. El local, más reciente, manda.
-        books = due(data, {**vistos, **records}, now) if getattr(args, 'fichas', True) else []  # --sin-fichas: las lee otro Edge
+        if planas is not None and autores is not None and (nuevas := planas.leidas_sin_recoger()):
+            try:
+                autores.de_fichas(nuevas, now.date().isoformat())
+            except OSError as exc:
+                print(f'Autores de las fichas sin guardar: {exc}', flush=True)
+        leyendo = planas is not None and planas.activa
+        books = (due(data, amazon_fichas_planas.mas_reciente(vistos, planas.vistas() if planas else {}, records), now)
+                 if getattr(args, 'fichas', True) and not leyendo else [])  # --sin-fichas: las lee otro Edge
         listing = not listing or not books
         today = now.date().isoformat()
         result = None
@@ -251,7 +262,7 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
             if not getattr(args, 'fichas', True) and not any(x is not None and x.pendiente(today) for x in (barredor, autores)):
                 print('Barrido completo: listados y autores al día, el motor se cierra', flush=True)
                 break
-            time.sleep(600)
+            time.sleep(60 if leyendo else 600)  # con fichas sin navegador, lo que lean trae autores nuevos
             continue
         book = books[0] if books else None
         record = None if result == 'captcha' or book is None else audit_book(book, fetch, now.date().isoformat())
@@ -290,6 +301,16 @@ def publicados_en_main():
         return json.loads(git('show', f'origin/main:{PUBLISHED}', capture=True)).get('libros') or {}
     except (subprocess.CalledProcessError, ValueError, AttributeError):
         return {}
+
+
+def fichas_planas():
+    """El lector sin navegador con el registro de este worktree."""
+    import amazon_plano
+
+    def guardar(registro):
+        write_json(RECORD_PLANO, registro)
+    return amazon_fichas_planas.FichasPlanas(
+        lambda libro, dia: audit_book(libro, amazon_plano.fetch, dia), due, lambda: read_json(RECORD_PLANO, {}), guardar, MADRID)
 
 
 def start_publish():
@@ -605,7 +626,7 @@ def ruta_migas(migas):
 
 
 def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=None, today=None, covers=COVERS_PER_PUBLISH,
-                  filas=None, arbol=None, sagas_autor=None, almacen_autores=None, sinopsis=None):
+                  filas=None, arbol=None, sagas_autor=None, almacen_autores=None):
     """Lleva el registro al catálogo del árbol: formatos que faltan y portada real donde la nuestra es generada.
     La portada se decide por el libro tal como está en main, no por lo que decía el registro al auditarlo: antes
     de reconocer las tipográficas de la ingesta de Amazon, 1449 quedaron registradas como «editorial».
@@ -614,9 +635,7 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     trae y cubre los libros que el lector aún no abrió; con `arbol` (departamentos del barredor) también sus
     `categorias_amazon`. `sagas_autor` ({ISBN-13: saga}, amazon_autores.sagas_por_isbn): serie y número que la página
     de autor da a los libros cuya ficha no trae saga. `almacen_autores` (`.local/amazon-autores/autores.json`): biografía,
-    libro más popular y libros de cada autor con `amazon_autor_id` (amazon_autores.datos_catalogo), solo datos.
-    `sinopsis` ({id: registro}, amazon_sinopsis_plana): las leídas sin navegador, para los libros que siguen sin ninguna;
-    no cuentan como ficha auditada."""
+    libro más popular y libros de cada autor con `amazon_autor_id` (amazon_autores.datos_catalogo), solo datos."""
     if convert is None:
         from reading_intake_pipeline import amazon_cover_bytes as convert
     today = today or datetime.now(MADRID).date()
@@ -644,18 +663,6 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         for campo in puestos:
             stats['ficha_fields'][campo] = stats['ficha_fields'].get(campo, 0) + 1
         stats['categories_added'] += 'categorias' in amazon_listados_aplicar.aplicar_categorias(book, record)
-    if sinopsis:
-        from sinopsis_google_books import cercania
-        faltan = [b for b in data['libros'] if b.get('estado') == 'publicado' and b['id'] in sinopsis and sin_sinopsis(b)]
-        planas = 0
-        for book in sorted(faltan, key=lambda b: cercania(b, today)):
-            if planas >= SINOPSIS_POR_PUBLICACION:
-                break
-            if apply_synopsis(book, sinopsis[book['id']]):
-                planas += 1
-                con_sinopsis.append(book)
-        stats['synopses_added'] += planas
-        stats['synopses_plain'] = planas
     if desde_autores := apply_author_sagas(data['libros'], sagas_autor):  # página de autor (ADR 0011, fase 4)
         stats['sagas_added'] += desde_autores
         stats['ficha_fields']['saga_autor'] = desde_autores
@@ -703,8 +710,7 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     import reparar_en_origen
     stats['repaired'] = reparar_en_origen.reparar_uno_a_uno(con_sinopsis)
     stats['repaired'] |= reparar_en_origen.reparar_de_lote(data['libros'])  # frente al catálogo entero
-    stats['accents_repaired'] = reading_quarantine.repair_title_accents(
-        list({b['id']: b for b in [*(book for book, _ in published), *con_sinopsis]}.values()), tree, today)
+    stats['accents_repaired'] = reading_quarantine.repair_title_accents([book for book, _ in published], tree, today)
     catalogue_store.save(tree / 'data/reading-catalogue.json', data)
     autores_path = tree / 'data/reading-authors.json'
     if autores_path.exists():
@@ -735,9 +741,9 @@ def load_module(name, rel):
 
 
 def publish():
-    import amazon_sinopsis_plana
-    records, filas, sinopsis = read_json(RECORD, {}), amazon_listados_aplicar.filas_locales(), amazon_sinopsis_plana.cargar()
-    if not records and not filas and not sinopsis:
+    records = amazon_fichas_planas.mas_reciente(amazon_fichas_planas.publicables(read_json(RECORD_PLANO, {})), read_json(RECORD, {}))
+    filas = amazon_listados_aplicar.filas_locales()
+    if not records and not filas:
         print('Sin registro que publicar')
         return False
     publisher = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
@@ -747,7 +753,7 @@ def publish():
     stats = apply_records(tree, records, config['amazon_partner_tag'], filas=filas,
                           arbol=amazon_listados_aplicar.arbol_local(),
                           sagas_autor=amazon_autores.sagas_por_isbn(almacen := amazon_autores._leer(amazon_autores.SALIDA, {})),
-                          almacen_autores=almacen, sinopsis=sinopsis)
+                          almacen_autores=almacen)
     print('Auditoría aplicada: ' + json.dumps(stats), flush=True)
     # Solo datos, como la publicación de textos: las páginas las regenera regenerar-pr.yml en Actions tras abrir la
     # PR. Aquí se construían y comprobaban las cuatro páginas en este PC: 21/12 la publicación de las 18:12 seguía
@@ -802,30 +808,13 @@ def arrancar_barrido(args, amazon_edge):
     return parar, hilo
 
 
-def arrancar_sinopsis(horas):
-    """Las sinopsis que faltan, sin navegador, en un hilo de este proceso (scripts/amazon_sinopsis_plana.py). Su propio
-    candado evita dos lecturas a la vez. Devuelve (parar, hilo)."""
-    import threading
-    import amazon_sinopsis_plana
-    parar = threading.Event()
-
-    def leer():
-        try:
-            amazon_sinopsis_plana.leer(amazon_sinopsis_plana.libros_del_catalogo(), horas, parar=parar)
-        except Exception as exc:  # noqa: BLE001 - un fallo aquí no puede parar el lector de fichas
-            print(f'Sinopsis sin navegador: {type(exc).__name__}: {exc}', flush=True)
-
-    hilo = threading.Thread(target=leer, name='sinopsis', daemon=True)
-    hilo.start()
-    return parar, hilo
-
-
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest='cmd', required=True)
     ru = sub.add_parser('run')
     ru.add_argument('--hours', type=float, default=23.5)
-    ru.add_argument('--publish-at', type=int, nargs='*', default=[18], help='horas de Madrid a las que publicar')
+    ru.add_argument('--publish-at', type=int, nargs='*', default=[8, 18],
+                    help='horas de Madrid a las que publicar (dos desde el 25/12: sin navegador se leen miles de fichas al día)')
     ru.add_argument('--sin-listados', dest='listados', action='store_false',
                     help='solo fichas, sin el barredor de listados (scripts/amazon_listados.py)')
     ru.add_argument('--sin-autores', dest='autores', action='store_false',
@@ -842,8 +831,8 @@ def main(argv=None):
                     help='barrido rápido de categorías (scripts/amazon_barrido.py) con estas pestañas en el MISMO Edge: '
                          'un solo Edge y un solo puerto para todo Amazon; el fondo lo lee el barrido y los listados '
                          'solo leen novedades. 0 = sin barrido')
-    ru.add_argument('--sin-sinopsis', dest='sinopsis', action='store_false',
-                    help='sin la lectura de sinopsis sin navegador (scripts/amazon_sinopsis_plana.py)')
+    ru.add_argument('--sin-planas', dest='planas', action='store_false',
+                    help='todas las fichas con el Edge, sin la lectura sin navegador (scripts/amazon_fichas_planas.py)')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
     if args.cmd == 'run':
@@ -855,17 +844,16 @@ def main(argv=None):
         import amazon_isbn_sueltos
         anotar_pid_lector()
         barrido = arrancar_barrido(args, amazon_edge) if args.barrido else None
-        sinopsis = arrancar_sinopsis(args.hours) if args.fichas and args.sinopsis else None
+        planas = fichas_planas() if args.fichas and args.planas else None
         try:
             loop(args, amazon_edge.fetch,
                  amazon_listados.Barredor(amazon_edge.lector(), fondo=args.fondo, rapido=barrido is not None)
                  if args.listados else None,
                  amazon_autores.Lector(amazon_edge.lector()) if args.autores else None,
-                 amazon_isbn_sueltos.Sueltos(amazon_edge.lector()) if args.fichas and args.sueltos else None)
+                 amazon_isbn_sueltos.Sueltos(amazon_edge.lector()) if args.fichas and args.sueltos else None, planas)
         finally:
-            if sinopsis is not None:
-                sinopsis[0].set()
-                sinopsis[1].join(60)
+            if planas is not None:
+                planas.terminar()
             if barrido is not None:
                 parar, hilo = barrido
                 parar.set()

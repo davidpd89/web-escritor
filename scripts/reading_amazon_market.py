@@ -1536,7 +1536,8 @@ def nombres_narradores(texto):
     out=[]
     for n in re.split(r'\s*[;,]\s*|\s+y\s+',re.sub(r'^\s*narrad[oa]s?\s+por\s*:?\s*','',texto if isinstance(texto,str) else '',flags=re.I)):
         n=' '.join(n.split())
-        if n and n not in out and len(n)<=80:
+        # «Esther Cordero, ver todo» (B0FPT6MW4G, 25/12): el enlace a la lista completa no es una persona.
+        if n and n not in out and len(n)<=80 and not re.fullmatch(r'ver (?:todos?|más)',n,re.I):
             out.append(n)
     return out
 
