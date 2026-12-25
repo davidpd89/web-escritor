@@ -167,6 +167,25 @@ class Repartir(unittest.TestCase):
             _, errores, _ = rw.repartir(dist, out, plan)
             self.assertTrue(any('_redirects' in e for e in errores), errores)
 
+    def test_las_reglas_con_comodin_van_al_final(self):
+        # 25/12: Cloudflare cuenta como dinámica toda regla tras la primera con `*`; 132 de autores tumbaron el despliegue.
+        fijas = [f'/recomendaciones/autores/a{i}/ /recomendaciones/autores/ 301' for i in range(150)]
+        comodin = '/recomendaciones/generos/* /recomendaciones/categorias/ 301'
+        mal = [comodin, *fijas]
+        self.assertTrue(any('dinámicas' in e for e in rw.errores_de_reglas('core', mal)))
+        bien = rw.ordenar_reglas(mal)
+        self.assertEqual(bien, [*fijas, comodin])
+        self.assertEqual(rw.errores_de_reglas('core', bien), [])
+
+    def test_las_reglas_reales_del_nucleo_caben(self):
+        retiradas = json.loads(rw.AUTORES_RETIRADOS.read_text(encoding='utf-8'))['retiradas']
+        vivas = {h.strip('/') + '/index.html' for r in retiradas for h in r.get('sustituidaPor', [])}
+        todos = vivas | {'recomendaciones/index.html', 'recomendaciones/autores/index.html',
+                         'recomendaciones/categorias/index.html', 'recomendaciones/novedades.xml'}
+        reglas = rw.ordenar_reglas(rw.reglas_generos(todos) + rw.reglas_autores(todos))
+        self.assertGreater(len(reglas), rw.MAX_REGLAS_DINAMICAS)
+        self.assertEqual(rw.errores_de_reglas('core', reglas), [])
+
     def test_fragment_without_files_still_gets_its_404(self):
         plan = dict(BASE, fragmentos=[{'worker': 'frag-01', 'prefijos': ['recomendaciones/libros/q']}])
         with tempfile.TemporaryDirectory() as tmp:
