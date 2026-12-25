@@ -41,8 +41,38 @@ def rutas(nodos, arbol):
             actual = dato['padre']
         if nombres and all(nombres):
             hechas.add(SEP.join(reversed(nombres)))
+    return unir_rutas(hechas)
+
+
+def unir_rutas(*fuentes):
+    """Rutas de varias fuentes (listado, ficha, API) en una lista: sin repetir, sin las que son el principio de otra y en
+    orden fijo. Todas las fuentes suman con esta regla: si cada una pusiera las suyas, el libro cambiaría cada noche."""
+    hechas = {r for fuente in fuentes for r in fuente or ()}
     finas = [r for r in hechas if not any(o != r and o.startswith(r + SEP) for o in hechas)]
     return sorted(finas, key=lambda r: (-r.count(SEP), r))[:MAX_RUTAS]
+
+
+def rutas_de_nodos(item):
+    """Rutas de un artículo de la API de Amazon (`browseNodeInfo.browseNodes` con sus antepasados), con los mismos nombres
+    que las migas de la ficha: lo que cuelga de Libros > Categorías. Las demás ramas (tiendas de sellos, «Libros
+    físicos») no son géneros. 25/12/2026: el barrido de precios ya pedía los nodos y los tiraba; 20.000 de 29.768 libros
+    esperaban a que un navegador leyera su ficha para tener categorías."""
+    hechas = set()
+    info = item.get('browseNodeInfo') if isinstance(item, dict) else None
+    nodos = info.get('browseNodes') if isinstance(info, dict) else None
+    for nodo in nodos if isinstance(nodos, list) else ():
+        nombres, actual = [], nodo
+        for _ in range(64):
+            if not isinstance(actual, dict):
+                break
+            nombre = ' '.join(str(actual.get('displayName') or '').split())
+            if normalize_text(nombre) == 'categorias':
+                if nombres and all(nombres):
+                    hechas.add(SEP.join(reversed(nombres)))
+                break
+            nombres.append(nombre)
+            actual = actual.get('ancestor')
+    return unir_rutas(hechas)
 
 
 def infantil(categorias):
@@ -192,9 +222,9 @@ def arbol_local():
 
 def aplicar_categorias(book, record):
     """Pone las rutas de Amazon en el libro y, si dominan las infantiles, `publico_amazon`; devuelve qué cambió."""
-    categorias = record.get('categorias_amazon')
-    if not categorias:
+    if not record.get('categorias_amazon'):
         return set()
+    categorias = unir_rutas(book.get('categorias_amazon'), record['categorias_amazon'])
     puestos = set()
     if book.get('categorias_amazon') != categorias:
         book['categorias_amazon'] = list(categorias)

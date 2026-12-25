@@ -1992,6 +1992,17 @@ def item_audience(book,payload):
     return 'infantil' if 'infantil' in seen else 'otro' if 'otro' in seen else None
 
 
+def item_routes(book,payload):
+    """Rutas de categorías de Amazon de la edición impresa de este libro (amazon_listados_aplicar.rutas_de_nodos)."""
+    from amazon_listados_aplicar import rutas_de_nodos, unir_rutas
+    printed={a for a,f in price_asins(book).items() if not f or f in PRINT_FORMATS}
+    payload=amazon_dict(payload)
+    container=next((value for field in ('searchResult','itemsResult','itemResults')
+                    if isinstance((value:=payload.get(field)),dict)),{})
+    return unir_rutas(*(rutas_de_nodos(item) for item in amazon_list(container.get('items'))
+                        if isinstance(item,dict) and item.get('asin') in printed))
+
+
 def item_sales_rank(book,payload):
     """Mejor puesto en Libros de Amazon.es de la edición impresa de este libro, o None. Kindle y Audible
     tienen su propia lista y su número no se compara con el de papel."""
@@ -2162,6 +2173,11 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
             kids.add(book['id'])
         elif audience=='otro' and book['id'] not in kids:
             book.pop('publico_amazon',None)
+        if rutas:=item_routes(book,payload):
+            from amazon_listados_aplicar import unir_rutas
+            if (juntas:=unir_rutas(book.get('categorias_amazon'),rutas))!=book.get('categorias_amazon'):
+                book['categorias_amazon']=juntas
+                stats['con_categorias_nuevas']=stats.get('con_categorias_nuevas',0)+1
         rank=item_sales_rank(book,payload)
         if rank and (book['id'] not in ranks or rank<ranks[book['id']]):
             ranks[book['id']]=rank
