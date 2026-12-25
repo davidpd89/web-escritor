@@ -159,6 +159,9 @@ AMAZON_FRESH_DAYS = 2
 # varias noches seguidas (19/11/2026: tres fallos y 105 libros del día descartados, el bot publicó 2), la
 # comprobación sigue valiendo unos días: cada noche se relee y una fecha movida se corrige en cuanto vuelve.
 AMAZON_SOURCE_FRESH_DAYS = 6
+# Con el barrido de precios parado más tiempo (19/11 y 21-25/12/2026: 13 libros sin anunciar y 35 del lunes en camino),
+# el libro sale igual, como en la web, pero sin precio: es lo que caduca. Pasado este plazo ya no se anuncia.
+AMAZON_SOURCE_MAX_DAYS = 21
 
 
 def catalogue_print_asin(book, today):
@@ -183,8 +186,10 @@ def amazon_product(book, url, today):
         str(book.get("precios_amazon_revision") or ""),
         str(book.get("fecha_verificacion") or ""),
     )
-    if checked < (today - timedelta(days=AMAZON_SOURCE_FRESH_DAYS)).isoformat():
+    if checked < (today - timedelta(days=AMAZON_SOURCE_MAX_DAYS)).isoformat():
         raise SourceError("Amazon product data not refreshed recently")
+    if checked < (today - timedelta(days=AMAZON_SOURCE_FRESH_DAYS)).isoformat():
+        book["precio_caducado"] = True
     published = book["fecha_publicacion"]
     date.fromisoformat(published)
     return asin, published

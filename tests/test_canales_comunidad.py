@@ -126,7 +126,7 @@ class Formatos(unittest.TestCase):
         gaps = tg.TELEGRAM_GAP, tg.GLOBAL_GAP
         tg.TELEGRAM_GAP = tg.GLOBAL_GAP = 0
         try:
-            tg.run(catalogo, HOY, base, True, sender=lambda _t, chat, texto, _f=None: (enviados.append((chat, texto)), ('sent', 1))[1])
+            tg.run(catalogo, HOY, base, True, sender=lambda _t, chat, texto, _f=None, **_x: (enviados.append((chat, texto)), ('sent', 1))[1])
         finally:
             tg.TELEGRAM_GAP, tg.GLOBAL_GAP = gaps
         return enviados

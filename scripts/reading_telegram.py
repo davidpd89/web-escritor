@@ -213,7 +213,7 @@ def from_reading_catalogue(
                 "cover_url": cover_url(book, cover_root),
                 "generated_cover": bool(generated_cover(book)),
                 "publisher": str(book.get("editorial") or ""),
-                "price_cents": price_cents(book),
+                "price_cents": 0 if book.get("precio_caducado") else price_cents(book),
                 "pages": int(book["numero_paginas"]) if str(book.get("numero_paginas") or "").isdigit() else 0,
                 "synopsis": str(book.get("sinopsis_breve") or "")
                 or edition_note(book),
@@ -743,12 +743,16 @@ def padded_cover(photo_url: str, get=requests.get) -> bytes | None:
 
 
 def send(
-    token: str, chat_id: str, text: str, photo_url: str | None = None
+    token: str, chat_id: str, text: str, photo_url: str | None = None, silent: bool = False
 ) -> tuple[str, int | None]:
-    """Never expose requests exceptions: they can contain the bot token in the URL."""
+    """Never expose requests exceptions: they can contain the bot token in the URL.
+
+    `silent`: llega al canal sin sonido ni vibración."""
     try:
         method = "sendPhoto" if photo_url else "sendMessage"
         payload = {"chat_id": chat_id, "parse_mode": "HTML"}
+        if silent:
+            payload["disable_notification"] = "true"
         files = None
         if photo_url:
             payload.update(caption=text)
@@ -779,7 +783,7 @@ def send(
                 return "sent", mid
         # A rejected photo has not been delivered; text fallback is safe.
         if photo_url and response.status_code == 400 and data.get("ok") is False:
-            return send(token, chat_id, text)
+            return send(token, chat_id, text, silent=silent)
         if response.status_code == 429 and data.get("ok") is False:
             try:
                 delay = max(1, int(data.get("parameters", {}).get("retry_after", 900)))
@@ -1134,8 +1138,10 @@ def run(
                         channel["webhook"], key[0], message(book, tag), photo
                     )
                 else:
+                    # Suena solo el primer mensaje del ciclo en cada canal: el 25/12/2026 «Novedades» sonó 99 veces.
+                    extra = {"silent": True} if key[0] in last_chat else {}
                     status, mid = sender(
-                        tokens[channel["token_env"]], key[0], message(book, tag), photo
+                        tokens[channel["token_env"]], key[0], message(book, tag), photo, **extra
                     )
                 last_chat[key[0]] = last_any = time.monotonic()
                 if status.startswith("retry:"):
@@ -1197,8 +1203,8 @@ def smoke(
             1,
         )
 
-    def test_sender(token, chat_id, text, photo_url=None):
-        return sender(token, chat_id, test_text(text), photo_url)
+    def test_sender(token, chat_id, text, photo_url=None, **extra):
+        return sender(token, chat_id, test_text(text), photo_url, **extra)
 
     def test_discord(webhook, chat_id, text, photo_url=None):
         return send_discord(webhook, chat_id, test_text(text), photo_url)
