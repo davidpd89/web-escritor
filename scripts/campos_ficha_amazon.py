@@ -24,7 +24,8 @@ CAMPOS_LIBRO_FICHA = (
 
 # Personas de la edición que pueden ir al JSON-LD (`translator`, `illustrator`) y el campo de su fuente.
 PERSONAS_CON_FUENTE = {'traductores': 'translator', 'ilustradores': 'illustrator'}
-ORIGENES_PERSONAS = ('amazon_ficha_firma',)  # firma de la ficha de Amazon (#bylineInfo) con su papel entre paréntesis
+# Firma de la ficha de Amazon (#bylineInfo) con su papel entre paréntesis, o los colaboradores que da su API (roleType).
+ORIGENES_PERSONAS = ('amazon_ficha_firma', 'amazon_api')
 
 
 def _texto(v):
