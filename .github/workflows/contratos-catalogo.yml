@@ -39,10 +39,8 @@ jobs:
     permissions:
       actions: read  # esperar la caché de «Generados en main»
       contents: read
-    # Carriles de QA de main (tests/test_esperar_cache_main.py): como mucho 4 a la vez, el resto espera sin runner.
-    concurrency:
-      group: ${{ github.event_name == 'push' && 'qa-main-carril-1' || format('qa-{0}-contratos', github.run_id) }}
-      queue: max
+    # Fuera de los carriles de QA de main: la carga mira este resultado antes de empezar. El 25/12 esperó más de una hora
+    # detrás de pruebas lentas y ninguna ejecución terminó en ese rato. El tope lo pone el grupo del workflow (una a la vez).
     timeout-minutes: 75
     steps:
       - uses: actions/checkout@v7
