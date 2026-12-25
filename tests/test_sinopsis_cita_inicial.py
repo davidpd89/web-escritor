@@ -35,6 +35,17 @@ class SinopsisConCitaInicial(unittest.TestCase):
     def test_extracto_entero_si_la_cita_es_el_titulo(self):
         self.assertTrue(editorial_excerpt(TITULO_ENTRE_COMILLAS).startswith('«Memorias de un somier» de Joaquín'))
 
+    def test_extracto_del_primer_parrafo_y_no_del_mas_largo(self):
+        primero = 'Las Parcas cohabitan entre las sombras del mundo terrenal con el único propósito de guiar a las almas.'
+        largo = 'Una de ellas, con una grieta en la costilla, ' + 'comienza a sentir emociones humanas y a dudar ' * 8
+        self.assertTrue(editorial_excerpt(f'<p>{primero}</p><p>{largo}</p>').startswith('Las Parcas'))
+
+    def test_extracto_salta_el_reclamo_comercial_y_la_pregunta(self):
+        trama = 'Clara regresa al faro donde desapareció su hermana y encuentra un cuaderno que nadie quiso leer antes.'
+        for reclamo in ('El fenómeno editorial del año, un bestseller que ha conquistado a millones de lectores en todo el mundo.',
+                        '¿Qué harías si un día despertaras en una casa que no es la tuya y todos te llamaran por tu nombre?'):
+            self.assertTrue(editorial_excerpt(f'<p>{reclamo}</p><p>{trama}</p>').startswith('Clara regresa'), reclamo)
+
     def test_cita_de_prensa_junto_a_la_sinopsis_sigue_fuera(self):
         texto = ('<p>«Una novela extraordinaria que no podrás soltar hasta la última página», dice la crítica.</p>'
                  '<p>Lucía vuelve al pueblo de su abuela para cerrar la casa familiar y descubre un secreto enterrado.</p>')
