@@ -1167,7 +1167,7 @@ def sinopsis_refresh(config, *, publish):
 # Los jobs de precios y de autores comparten turno con la carga (un solo escritor) y pueden durar 5 h; el 25/12 la carga
 # de la noche esperó más de 3 h detrás de los precios. Con una carga esperando y este rato ya trabajado, dejan de
 # consultar y publican lo hecho: lo que falta vuelve en su próxima pasada, que empieza por lo más antiguo.
-CESION_MINIMO = 45 * 60
+CESION_MINIMO = 15 * 60
 CESION_CADA = 5 * 60
 CARGA_FLUJO = 'reading-catalogue-sync.yml'
 

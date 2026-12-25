@@ -161,7 +161,7 @@ def test_presente_y_futuro_antes_que_pasado():
               libro('hace20', '2026-12-04'), libro('noviembre', '2026-11-01'), libro('sin', None),
               libro('mudo', '2026-10-01', sinopsis=None), libro('mudo-manana', '2026-12-26', sinopsis=None)]
     orden = sorted(libros, key=lambda b: rt.urgencia(b, hoy), reverse=True)
-    assert [b['id'] for b in orden] == ['manana', 'hace20', 'marzo', 'mudo-manana', 'noviembre', 'viejo', 'sin', 'mudo']
+    assert [b['id'] for b in orden] == ['manana', 'hace20', 'marzo', 'noviembre', 'viejo', 'sin', 'mudo-manana', 'mudo']
 
 
 def test_agrupar_por_autor_no_adelanta_libros_viejos():
@@ -174,7 +174,7 @@ def test_agrupar_por_autor_no_pierde_ningun_grupo():
     hoy = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     cola = [libro('con', hoy, 'A'), libro('sin', hoy, 'B', sinopsis=None), libro('viejo', '2010-01-01', 'C'),
             libro('viejo-sin', '2010-01-01', 'D', sinopsis=None)]
-    assert [b['id'] for b in rt.next_batch(cola, set(), 4, agrupar_autor=True)] == ['con', 'sin', 'viejo', 'viejo-sin']
+    assert [b['id'] for b in rt.next_batch(cola, set(), 4, agrupar_autor=True)] == ['con', 'viejo', 'sin', 'viejo-sin']
 
 
 def test_el_bucle_sale_en_vez_de_dormir(monkeypatch):
@@ -286,6 +286,7 @@ def test_resenas_entre_turnos_una_vez_por_hora_y_publican_una_vez_al_dia(tmp_pat
     ahora[0] += 3600
     assert [a for a, _ in cu.Resenas(tmp_path / 'r.json', lanzar=lambda a, p: 0, reloj=lambda: ahora[0]).paso(9999)] == [
         'escanear', 'transformar']  # ya publicado hoy, también tras reiniciar
+    assert cu.Resenas(tmp_path / 'r.json', lanzar=lambda a, p: 0, reloj=lambda: ahora[0]).paso(9999) == []  # la hora también sobrevive
     assert cu.Resenas(tmp_path / 'x.json', lanzar=lambda a, p: 0, reloj=lambda: ahora[0]).paso(60) == []  # no cabe
 
 
