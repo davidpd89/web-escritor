@@ -19,6 +19,7 @@ Desde el 25/12/2026 no entran libros nuevos (David). El lector y las cargas se d
 - **Pausa:** `amazon_catalogo.altas_en_pausa` en `data/reading-intake-config.json`. La respetan el lector y la carga. Para volver a las altas se borra esa línea, con el visto bueno de David.
 - **Pasada completa:** cada ficha leída guarda la versión del extractor (`FICHA_V`, en `scripts/reading_amazon_market.py`). Un libro publicado con otra versión se relee una vez. Cuando el extractor aprende un dato nuevo se sube `FICHA_V` y la pasada se repite sola.
 - **Cómo se lee:** en pausa el lector no abre listados, solo fichas de libros publicados, sin cargar imágenes (`LectorLigero`, en `scripts/amazon_edge.py`). Si Amazon pide un control antirrobots, espera y baja el ritmo.
+- **Precios y formatos primero:** ver la fase 4.
 - **Al terminar:** se mide cuántos libros tienen cada dato y se decide si se reanudan las altas.
 
 ## Qué libros entran
@@ -112,6 +113,10 @@ Si el PC lleva más de 3 días sin subir fichas, la carga avisa y busca como ant
 ## Fase 4. Actualizar
 
 El listado del día se compara con el anterior. Si en un libro publicado cambia el precio, la valoración, la fecha, la portada o un formato, se cambia ese dato. Los libros nuevos pasan a la fase 2.
+
+**Precios, formatos y valoración de lo publicado** (`scripts/amazon_lotes.py`): el lector pregunta a Amazon por los libros de la web de 16 en 16, en una sola búsqueda con sus ISBN. Cada libro, cada 2 días, porque la web deja de enseñar un precio a los 3 días de comprobarlo. Medido el 25/12: encuentra 233 de 240, unos 20.000 libros por hora.
+
+Manda el precio visto más tarde, siempre que sea del mismo formato y edición. El del audiolibro no se toma de ahí, porque puede ser el de socio de Audible.
 
 ## Fase 5. Textos
 
