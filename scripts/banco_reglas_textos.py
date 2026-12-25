@@ -25,11 +25,11 @@ def motivo_corto(error):
 
 
 def repasar(filas, payload_de, validar):
-    """(recuperados, siguen): listas de (fila, motivos). `payload_de(id)` -> payload o None si el libro ya no está."""
+    """(recuperados, siguen): listas de (fila, motivos). `payload_de(id, afines)` -> payload o None si el libro ya no está."""
     recuperados, siguen, vistos = [], [], set()
     for fila in filas:
         clave = (fila['id'], fila['bloque'].get('modulo'), fila['bloque'].get('texto'))
-        if clave in vistos or not (p := payload_de(fila['id'])):
+        if clave in vistos or not (p := payload_de(fila['id'], fila['bloque'].get('modulo') == 'lecturas_afines')):
             continue
         vistos.add(clave)
         errores = validar(p, fila['bloque'])
@@ -53,6 +53,7 @@ def main(argv=None):
     ap.add_argument('--carpeta', default=r'C:/GIT/wt-textos-bucle/.local/reading-texts/rechazos')
     ap.add_argument('--dias', type=int, default=1)
     ap.add_argument('--muestra', type=int, default=4)
+    ap.add_argument('--con-afines', action='store_true', help='también los bloques de lecturas afines: buscarlos cuesta cerca de un minuto por libro')
     args = ap.parse_args(argv)
     sys.stdout.reconfigure(encoding='utf-8')
     spec = importlib.util.spec_from_file_location('reading_texts', ROOT / 'scripts/reading-texts.py')
@@ -61,14 +62,14 @@ def main(argv=None):
     data = textos.catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     libros, guardados = {b['id']: b for b in data['libros']}, {}
 
-    def payload_de(ident):
-        if ident not in guardados:
-            guardados[ident] = textos.payload(data, libros[ident]) if ident in libros else None
-        return guardados[ident]
+    def payload_de(ident, afines):  # buscar los afines es el 97 % del coste y solo cuentan en su módulo
+        if (ident, afines) not in guardados:
+            guardados[ident, afines] = textos.payload(data, libros[ident], con_afines=afines) if ident in libros else None
+        return guardados[ident, afines]
 
     def validar(p, bloque):
-        return textos.errores_del_bloque(p, bloque)
-    filas = cargar(args.carpeta, args.dias)
+        return textos.errores_del_bloque(p, textos.cleaned(bloque))
+    filas = [f for f in cargar(args.carpeta, args.dias) if args.con_afines or f['bloque'].get('modulo') != 'lecturas_afines']
     recuperados, siguen = repasar(filas, payload_de, validar)
     print(f'{len(filas)} textos devueltos; con las reglas de este árbol pasarían {len(recuperados)} y {len(siguen)} siguen fuera')
     por_motivo = collections.defaultdict(list)

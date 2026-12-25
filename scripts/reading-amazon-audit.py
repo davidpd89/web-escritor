@@ -883,13 +883,13 @@ def esperar_a_la_carga(gh, tope=ESPERA_CARGA_S, cada=300, dormir=time.sleep):
 
 
 def publish():
+    publisher = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
+    esperar_a_la_carga(publisher.publication.gh)  # antes de leer: lo que el lector traiga en esas horas también sale
     records = amazon_fichas_planas.mas_reciente(amazon_fichas_planas.publicables(read_json(RECORD_PLANO, {})), read_json(RECORD, {}))
     filas = amazon_listados_aplicar.filas_locales()
     if not records and not filas:
         print('Sin registro que publicar')
         return False
-    publisher = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
-    esperar_a_la_carga(publisher.publication.gh)
     tree = publisher.clean_main_tree(ROOT, TREE)
     config = read_json(tree / 'data/reading-intake-config.json')
     import amazon_autores

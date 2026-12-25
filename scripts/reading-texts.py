@@ -55,7 +55,8 @@ VERSION = 3
 ENCARGO = 2
 MAX_ATTEMPTS = 4
 MIN_BLOCKS = 2
-COPY_WORDS = 8
+COPY_WORDS = 8  # lo que se le pide a la IA no repetir
+COPIA_SEGUIDA = 12  # lo que se devuelve: de 8 a 11 eran casi siempre datos o enumeraciones (41 de 183 rechazos, 25/12)
 # 25/12 (medido en 306 lotes de Meta): 5 mensajes por lote de media. Con la frase copiada señalada y sin las contradicciones del
 # prompt bastan dos correcciones; lo que quede vuelve a la cola con su motivo, y la mejora solo va si medio lote es escueto.
 REPAIR_TURNS = 2  # correcciones dentro del mismo chat tras la primera respuesta
@@ -68,14 +69,15 @@ AFFINES = 5
 AUDIENCES = (('infantil', {'infantil'}), ('juvenil', {'juvenil', 'fantasia-juvenil'}), ('adultos', {'adultos'}))
 MIN_AFFINITY = 2.5  # suma de log(N/df): dos etiquetas muy comunes no bastan
 # Siglas y nombres genéricos de formato o tienda: no son entidades que deban venir de las evidencias.
-GENERIC_NAMES = {'isbn', 'kindle', 'amazon', 'ebook', 'pdf', 'epub', 'audible'}
+GENERIC_NAMES = {'isbn', 'kindle', 'amazon', 'ebook', 'pdf', 'epub', 'audible', 'tierra'}
 # Afirmaciones que el modelo no puede sostener con los datos de entrada salvo que la sinopsis las traiga.
-CLAIMS = re.compile(r'premi|galard|best ?seller|superventas|millones de|ejemplares vendidos|adaptaci|netflix|película|serie de televisi|'
-                    r'la crítica|aclamad|traducid[oa] a|obra maestra|he leído|me encant|nuestra opinión|mi opinión|lo recomiendo', re.I)
+CLAIMS = re.compile(r'premi(?!sa)|galard|best ?seller|superventas|millones de|ejemplares vendidos|adaptaci|netflix|película|serie de televisi|'
+                    r'la crítica(?! (?:de|del|a|al|social)\b)|aclamad|traducid[oa] a|obra maestra|he leído|me encant|nuestra opinión|mi opinión|lo recomiendo', re.I)
 # Valoraciones: la ficha orienta con hechos, no opina.
 OPINION = re.compile(r'\britmo|trepidante|adictiv|apasionant|imprescindible|magistral|brillante|cautivador|emocionante|fascinante|inolvidable|'
                      r'absorbente|conmovedor|impresionante|maravillos|increíble|engancha|no te (puedes|puedas) perder|perfect[oa] para|'
                      r'ideal para|recomendamos|te encantar|una joya|bien escrit|prosa (cuidada|exquisita)', re.I)
+DEL_LIBRO = {'ritmo', 'magistral', 'brillante'}
 # El lector no tiene que ver el proceso: dudas sobre las fuentes o referencias a «la sinopsis» delatan una ficha hueca.
 META = re.compile(r'informaci[oó]n disponible|no se (detalla|especifica|indica|menciona|concreta|precisa|aclara|confirma)|'
                   r'no (existe|hay|consta) (una |ninguna )?(confirmaci|informaci|dato)|sin (una )?confirmaci|no (concreta|precisa|aclara|detalla|confirma)n?\b|'
@@ -83,8 +85,9 @@ META = re.compile(r'informaci[oó]n disponible|no se (detalla|especifica|indica|
 # Muletillas de texto generado en español: suenan a plantilla y no informan.
 # «Comparte las categorías Infancia e Infantil y juvenil» describe el menú de la web, no el libro.
 TAXONOMY = re.compile(r'\bcategor[ií]as?\b', re.I)
-AI_TELLS = re.compile(r'\ben definitiva\b|\bsin duda\b|sum[eé]rg|\bun viaje (a|por|hacia)\b|en un mundo (donde|en el que)|'
-                      r'\bno solo\b[^.]{0,80}\bsino (también|que)\b|\bse erige\b|\bpromete\b|\bdescubre\b|a medida que avanza|'
+# «restos sumergidos» y «Lucía descubre una carta» son hechos: la muletilla es «sumérgete» y el «Descubre…» que abre frase (25/12).
+AI_TELLS = re.compile(r'\ben definitiva\b|\bsin duda\b|sum[eé]rg(?!id)|\bun viaje (a|por|hacia)\b|en un mundo (donde|en el que)|'
+                      r'\bno solo\b[^.]{0,80}\bsino (también|que)\b|\bse erige\b|\bpromete\b|(?:^|[.!?¡¿:]\s*)descubre\b|a medida que avanza|'
                       r'\buna (lectura|obra|historia) que (nos )?invita|\bal fin y al cabo\b|\bcabe destacar\b|\bvale la pena\b', re.I)
 # Aperturas que valdrían para cualquier libro. El prompt las prohíbe desde el 02/11 (#1053), pero el 18/12 abrían el
 # 36 % de los 64.573 bloques guardados (38-44 % en lo escrito esa semana por Meta y ChatGPT): sin control, la regla no
@@ -134,8 +137,10 @@ NOMBRA_LECTOR = re.compile(r'lector|quien|niñ|famil|aficionad|seguidor|estudi|p
                            # La forma de recomendar vale para cualquier oficio: «Para abogados que…», «Dibujantes que… encontrarán
                            # aquí», «Conviene a…». La lista sola devolvía los textos más concretos (16 de 92 de Meta, 25/12).
                            # «Para salvar a su hermana» y «Para Laura» son trama.
-                           r'conviene|recom[ie]+nd|corresponde al?\b|(?:encontrar[áa]n?|encuentran?|tienen?) aqu[ií]|'
+                           r'conviene|recom[ie]+nd|orienta a|chaval|infantil(?:es)?\b|juvenil(?:es)?\b|corresponde al?\b|(?:encontrar[áa]n?|encuentran?|tienen?) aqu[ií]|'
                            r'(?:[uú]til|pensad[oa]s?|dirigid[oa]s?|orientad[oa]s?|indicad[oa]s?) (?:para|al?)\b|'
+                           # «Empresarios y autónomos que deciden…», «Mujeres que atraviesan…», «A partir de 8 años, este cómic…»
+                           r'^\W*\w+s(?: [yo] \w+s)? que\b|\ba[ñn]os, est[ea]\b|'
                            r'^\W*(?-i:Para (?!que\b|\w+[aei]r(?:se|l[aeo]s?|me|te|nos)?\b)[a-záéíóúñ])', re.I)
 NUMERAL = re.compile(r'^\d|cient|ient[oa]s$|veinti|dieci|enta$|inta$|einte|^(?:mil|un[oa]?|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)$')
 # 25/12: el tono y los temas que da la IA al leer la sinopsis. No se muestran: sirven para juntar libros parecidos.
@@ -1113,6 +1118,30 @@ def ngrams(text, n=COPY_WORDS, names=()):
     return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)}
 
 
+CORTAS = set('para como desde hasta entre sobre este esta estos estas cuando donde tras cada años pero porque según también'.split())
+PROSA_COPIADA = 3
+
+
+def es_copia(secuencia, propios):
+    """¿Hay prosa en las palabras repetidas? «Más de 17 autores de Francia, España, Alemania» o «en Río de Janeiro en el
+    año 1982» son datos que solo se dicen de una manera (25/12, rechazos reales): hacen falta tres palabras con contenido."""
+    return sum(len(w) > 3 and w not in CORTAS and w not in propios and not w.isdigit() for w in secuencia) >= PROSA_COPIADA
+
+
+UNIDADES = ('cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis diecisiete dieciocho '
+            'diecinueve veinte veintiuno veintidos veintitres veinticuatro veinticinco veintiseis veintisiete veintiocho veintinueve').split()
+DECENAS = 'treinta cuarenta cincuenta sesenta setenta ochenta noventa'.split()
+
+
+def en_letras(n):
+    """0-99 en letras y sin tildes: «34 ejercicios» tiene respaldo si la sinopsis dice «treinta y cuatro»."""
+    return UNIDADES[n] if n < 30 else DECENAS[n // 10 - 3] + (f' y {UNIDADES[n % 10]}' if n % 10 else '')
+
+
+def sin_tildes(text):
+    return ''.join(c for c in unicodedata.normalize('NFD', text) if unicodedata.category(c) != 'Mn')
+
+
 def as_text(value):
     return ' '.join(map(str, value)) if isinstance(value, list) else str(value)
 
@@ -1164,14 +1193,17 @@ def validate_block(p, x, legado=False):
     own = evidence.get('titulo', '') + ' ' + as_text(evidence.get('autores', ''))
     source = evidence['sinopsis_editorial']
     # Los títulos de los afines también son nombres: una saga cuya sinopsis cita el otro volumen no es copia.
-    names = [evidence.get('titulo', ''), *evidence.get('autores', []),
+    names = [*title_forms(evidence.get('titulo', '')), *evidence.get('autores', []),
              *(f for t in (p.get('afines_ids') or {}) for f in title_forms(t))]
-    if copiadas := ngrams(text, names=names) & ngrams(source, names=names):
+    propios = {m.lower() for m in re.findall(r'(?<=[\w,;] )[A-ZÁÉÍÓÚÑ][\wáéíóúñü]+', text)}
+    if copiadas := {g for g in ngrams(text, COPIA_SEGUIDA, names) & ngrams(source, COPIA_SEGUIDA, names) if es_copia(g, propios)}:
         # Con la frase: «copia de la sinopsis» a secas se corregía a ciegas (450 devoluciones en 150 correcciones, 25/12).
         w = words(text)
-        frase = next((' '.join(w[i:i + COPY_WORDS]) for i in range(len(w)) if tuple(w[i:i + COPY_WORDS]) in copiadas), '')
-        errors.append(f'copia {COPY_WORDS} palabras seguidas de la sinopsis' + (f' («{frase}»)' if frase else ''))
+        frase = next((' '.join(w[i:i + COPIA_SEGUIDA]) for i in range(len(w)) if tuple(w[i:i + COPIA_SEGUIDA]) in copiadas), '')
+        errors.append(f'copia {COPIA_SEGUIDA} palabras seguidas de la sinopsis' + (f' («{frase}»)' if frase else ''))
     numbers = set(re.findall(r'\d+', text)) - set(re.findall(r'\d+', cited + ' ' + own))
+    dichas = sin_tildes(cited.lower())
+    numbers = {n for n in numbers if not (n.isdigit() and int(n) < 100 and re.search(rf'\b{en_letras(int(n))}\b', dichas))}
     if numbers and not afines_de_entonces:
         errors.append('cifras sin respaldo: ' + ', '.join(sorted(numbers)))
     spans = title_spans(p, text)
@@ -1179,15 +1211,17 @@ def validate_block(p, x, legado=False):
     claims -= {m.group(0).lower() for m in CLAIMS.finditer(source)}
     if claims:
         errors.append('afirmaciones sin respaldo: ' + ', '.join(sorted(claims)))
-    if opinion := OPINION.search(plain):
+    # «conversación magistral», «protagonista brillante», «ritmo rápido»: si lo dice la sinopsis es un dato del libro.
+    if opinion := next((m for m in OPINION.finditer(plain)
+                        if m.group(0).lower() not in DEL_LIBRO or m.group(0).lower() not in source.lower()), None):
         errors.append('valoración: ' + opinion.group(0).lower())
-    known = set(words(cited + ' ' + own))
+    known = set(words(sin_tildes(cited + ' ' + own)))
     # Mayúscula a mitad de frase = nombre propio: tiene que venir de las evidencias citadas.
     names = {m.group(0) for m in re.finditer(r'[A-ZÁÉÍÓÚÑ][\wáéíóúñü]+', text)
              if (before := text[:m.start()].rstrip()) and before[-1] not in '.!?¿¡«"(:\n'}
     iniciales = ''.join(w[0] for w in re.findall(r'[A-ZÁÉÍÓÚÑ][\wáéíóúñü]+', cited))  # «FMI» por «Fondo Monetario Internacional»
-    unknown = sorted(n for n in names if n.lower() not in known | GENERIC_NAMES
-                     and not (n.isupper() and 3 <= len(n) <= 6 and n in iniciales))
+    unknown = sorted(n for n in names if sin_tildes(n.lower()) not in known | GENERIC_NAMES
+                     and not (n.isupper() and (3 <= len(n) <= 6 and n in iniciales or re.fullmatch('[IVX]+', n))))  # «siglo XX»
     if unknown and not afines_de_entonces:
         errors.append('nombres sin respaldo: ' + ', '.join(unknown[:5]))
     return errors

@@ -242,7 +242,7 @@ class ReadingTextsTest(unittest.TestCase):
         src = (ROOT / 'scripts/reading-texts.py').read_text(encoding='utf-8')
         valid = src[src.index('def valid_blocks'):src.index('def title_forms')]
         self.assertNotIn('INTERCAMBIABLE', valid)
-        self.assertIn('INTERCAMBIABLE.search', src[src.index('def validate_text'):src.index('def extract_json')])
+        self.assertIn('INTERCAMBIABLE.search', src[src.index('def errores_del_bloque'):src.index('def extract_json')])
 
     def test_t23_ficha_fecha_iso_y_movil_se_rechazan_en_lo_nuevo_y_la_concordancia_tambien_en_lo_guardado(self):
         """t23 (25/12): medido en los 28.256 libros, 4.927 hablan de la ficha o del catálogo, 7.184 vuelcan la fecha ISO y
@@ -268,7 +268,7 @@ class ReadingTextsTest(unittest.TestCase):
         valid = src[src.index('def valid_blocks'):src.index('def title_forms')]
         for nombre in ('FICHA_FUENTE', 'FECHA_ISO', 'MOVIL_PLANTILLA'):
             self.assertNotIn(nombre, valid)
-            self.assertIn(nombre + '.search', src[src.index('def validate_text'):src.index('def extract_json')])
+            self.assertIn(nombre + '.search', src[src.index('def errores_del_bloque'):src.index('def extract_json')])
         self.assertIn('PAGINAS_CONCORDANCIA.search', src[src.index('def validate_block'):src.index('def cleaned')])
 
     def test_frases_inferidas_del_informe_d4_se_rechazan_en_lo_nuevo(self):
@@ -303,7 +303,7 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual(texts.validate_block(self.payload, inferido), [])
         src = (ROOT / 'scripts/reading-texts.py').read_text(encoding='utf-8')
         self.assertNotIn('inferencia(', src[src.index('def validate_block'):src.index('def title_forms')])
-        self.assertIn('inferencia(', src[src.index('def validate_text'):src.index('def extract_json')])
+        self.assertIn('inferencia(', src[src.index('def errores_del_bloque'):src.index('def extract_json')])
 
     def test_auditoria_de_inferencias_cuenta_por_modulo_sin_tocar_textos(self):
         limpio = 'Sigue a una familia durante tres generaciones en un pueblo de la costa.'
