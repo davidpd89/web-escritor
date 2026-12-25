@@ -58,7 +58,9 @@ jobs:
       - name: Core
         run: node tests/test-assistant-core.mjs
       - name: G.1 recommendation routing unit tests
-        run: node tests/test-assistant-recommendation-routing.mjs
+        run: |
+          node tests/test-assistant-recommendation-routing.mjs
+          node tests/test-assistant-reader-queries.mjs
       - name: Worker
         run: node tests/test-assistant-worker.mjs
       - name: Hardening boundaries
