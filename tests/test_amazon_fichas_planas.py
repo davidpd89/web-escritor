@@ -111,10 +111,28 @@ class HiloTest(unittest.TestCase):
         self.assertEqual(vistas['a'], {'fecha': '2026-12-20', 'estado': 'ok', 'asin': 'X', 'sinopsis_v': 2, 'precios_v': 2, 'resumen': True})
         self.assertEqual(sorted(planas.publicables(vistas)), ['b'])
 
+    def test_releida_el_mismo_dia_con_extractor_nuevo_sigue_por_publicar(self):
+        f = self.crear(None, [], {'a': {'fecha': '2026-12-25', 'estado': 'ok', 'ficha_v': 1, 'ficha': {'paginas': 9}}})
+        f.actualizar({}, {'a': {'fecha': '2026-12-25'}})
+        self.assertEqual(sorted(planas.publicables(f.vistas())), ['a'])
+        f.actualizar({}, {'a': {'fecha': '2026-12-25', 'ficha_v': 1}})
+        self.assertEqual(planas.publicables(f.vistas()), {})
+
+    def test_el_edge_comparte_la_cola_sin_repetir(self):
+        f = self.crear(None, [])
+        f._cola = [{'id': 'a'}, {'id': 'b'}, {'id': 'c'}]
+        [libro] = f.siguiente()
+        f.quitar(libro)
+        self.assertEqual((libro['id'], [b['id'] for b in f._cola]), ('b', ['a', 'c']))
+        f._cola = [{'id': 'a'}]
+        self.assertEqual(f.siguiente(), [])
+
     def test_manda_la_ficha_mas_reciente_y_a_igual_fecha_la_del_edge(self):
         plano = {'a': {'fecha': '2026-12-25', 'de': 'plano'}, 'b': {'fecha': '2026-12-25', 'de': 'plano'}}
         edge = {'a': {'fecha': '2026-12-25', 'de': 'edge'}, 'b': {'fecha': '2026-12-20', 'de': 'edge'}}
         self.assertEqual({i: r['de'] for i, r in planas.mas_reciente(plano, edge).items()}, {'a': 'edge', 'b': 'plano'})
+        plano['a']['ficha_v'] = 1  # releída hoy con el extractor nuevo: la del Edge de esta mañana no la tapa
+        self.assertEqual(planas.mas_reciente(plano, edge)['a']['de'], 'plano')
 
 
 if __name__ == '__main__':

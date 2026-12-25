@@ -150,8 +150,8 @@ class MedidaYRegistro(unittest.TestCase):
 
 class CargaSinPresupuesto(unittest.TestCase):
     @staticmethod
-    def run_intake(cupo, nuevos=(), workers=False):
-        config = {'amazon_catalogo': {'enabled': True, 'altas': 1000, 'peticiones': 600}}
+    def run_intake(cupo, nuevos=(), workers=False, **ajustes):
+        config = {'amazon_catalogo': {'enabled': True, 'altas': 1000, 'peticiones': 600, **ajustes}}
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             work = root / 'w'
@@ -199,6 +199,14 @@ class CargaSinPresupuesto(unittest.TestCase):
             report, calls, _ = self.run_intake(0, workers=True)
         issue.assert_not_called()
         self.assertEqual((calls, report['stats']['degradada']), ([], 'tope'))
+
+    def test_altas_en_pausa_no_consulta_ni_avisa_y_sigue_la_carga(self):
+        """25/12, David: la carga trabaja para los libros publicados; pausar no es una noche degradada."""
+        with patch.object(refresh, 'open_issue') as issue:
+            report, calls, ledger = self.run_intake(1000, nuevos=['b'], altas_en_pausa='motivo')
+        issue.assert_not_called()
+        self.assertEqual((calls, report['new_books'], report['stats']['accepted'], ledger), ([], [], 0, {}))
+        self.assertNotIn('degradada', report['stats'])
 
     def test_budget_caps_the_altas_argument_and_records_the_night(self):
         report, calls, ledger = self.run_intake(30, nuevos=['b', 'c'])

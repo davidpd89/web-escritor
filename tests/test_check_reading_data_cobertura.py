@@ -57,6 +57,7 @@ CODIGO = {
     'test_reading_intake_pipeline.SourceTests.test_source_hosts_queries_and_isbn_checksums',
     'test_reading_intake_pipeline.ContractTests.test_bad_candidate_isolated_manual_book_pinned_and_repeated_run_noop',
     'test_reading_source_recovery.RecoveryTests.test_concurrent_book_additions_keep_main_and_pending_source_data',
+    'test_reading_source_recovery.RecoveryTests.test_un_libro_que_cambian_la_carga_y_main_se_une_por_campos',
     'test_reading_source_recovery.RecoveryTests.test_a_book_held_only_in_the_checkpoint_survives_a_conflicting_main',
     'test_reading_source_recovery.RecoveryTests.test_existing_book_updates_survive_a_conflicting_main',
     'test_reading_source_recovery.RecoveryTests.test_existing_book_dependencies_and_asset_only_changes_survive',

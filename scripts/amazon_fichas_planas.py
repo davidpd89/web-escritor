@@ -21,15 +21,19 @@ ESPERA = (30 * 60, 4 * 3600)  # primera espera tras un freno de Amazon, y la may
 RITMO = (15, 240)
 SIN_COLA = 60
 FRENOS = ('http_429', 'http_503')
-RESUMEN = ('fecha', 'estado', 'asin', 'sinopsis_v', 'precios_v')
+RESUMEN = ('fecha', 'estado', 'asin', 'sinopsis_v', 'precios_v', 'ficha_v')
+
+
+def _orden(r):
+    return str(r.get('fecha') or ''), r.get('ficha_v') or 0
 
 
 def mas_reciente(*registros):
-    """{id: registro} con el más nuevo de cada libro; a igual fecha, el último (el del Edge, que trae más precios)."""
+    """{id: registro} con el más nuevo de cada libro; a igual fecha, el del extractor más nuevo y, si empatan, el último (el del Edge, que trae más precios)."""
     junto = {}
     for registro in registros:
         for i, r in registro.items():
-            if i not in junto or str(r.get('fecha') or '') >= str(junto[i].get('fecha') or ''):
+            if i not in junto or _orden(r) >= _orden(junto[i]):
                 junto[i] = r
     return junto
 
@@ -57,7 +61,10 @@ class FichasPlanas:
         """Catálogo y registro publicado recién leídos de main: rehace la cola y resume lo que ya está publicado."""
         with self._turno:
             for i, r in self.registro.items():
-                if not r.get('resumen') and str((vistos.get(i) or {}).get('fecha') or '') >= r['fecha']:
+                en_main = vistos.get(i) or {}
+                # Releído el mismo día con un extractor más nuevo: lo de main es la lectura anterior y esta falta por publicar.
+                if (not r.get('resumen') and str(en_main.get('fecha') or '') >= r['fecha']
+                        and en_main.get('ficha_v', 0) >= r.get('ficha_v', 0)):
                     self.registro[i] = {**{k: r[k] for k in RESUMEN if k in r}, 'resumen': True}
             self._cola = self.pendientes(data, mas_reciente(vistos, self.registro), datetime.now(self.zona))
         if self._cola and not self._hilo:
@@ -72,6 +79,15 @@ class FichasPlanas:
                 out.append(self.nuevas.get_nowait())
             except Empty:
                 return out
+
+    def siguiente(self):
+        """[libro] para que lo lea el Edge mientras este hilo lee el primero; [] si no queda más que uno."""
+        with self._turno:
+            return self._cola[1:2]
+
+    def quitar(self, libro):
+        with self._turno:
+            self._cola = [x for x in self._cola if x['id'] != libro['id']]
 
     def vistas(self):
         with self._turno:

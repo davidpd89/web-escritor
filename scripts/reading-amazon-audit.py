@@ -30,7 +30,7 @@ import push_rama  # noqa: E402
 import amazon_fichas_completas  # noqa: E402
 import amazon_fichas_planas  # noqa: E402
 import amazon_listados_aplicar  # noqa: E402
-from reading_amazon_market import PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, apply_format_covers, cover_kind, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
+from reading_amazon_market import FICHA_V, PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, apply_format_covers, cover_kind, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua, idioma_de  # noqa: E402
 from campos_ficha_amazon import PERSONAS_CON_FUENTE  # noqa: E402
@@ -96,17 +96,15 @@ def sin_precio(book):
     return not any(o.get('precio_centimos') for o in book.get('formatos_compra') or [])
 
 
-# Desde ese día la lectura recoge las traducciones (`otros_idiomas`): banderas de la portada y filtro «Traducido a».
-IDIOMAS_DESDE = '2026-12-25'
 
 
 def releer(book, record):
-    """Ficha leída con un extractor viejo de algo que el libro sigue sin tener: sinopsis, precio o traducciones."""
+    """Ficha leída con un extractor viejo: la entera (FICHA_V, todos los libros una vez) o la sinopsis o el precio que falta."""
     if record.get('estado') != 'ok':
         return False
     return ((sin_sinopsis(book) and record.get('sinopsis_v') != SINOPSIS_V)
             or (sin_precio(book) and record.get('precios_v') != PRECIOS_V)
-            or (not book.get('otros_idiomas') and (record.get('fecha') or '') < IDIOMAS_DESDE))
+            or record.get('ficha_v') != FICHA_V)
 
 
 def portada_por_llegar(book, today):
@@ -289,7 +287,8 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
             except OSError as exc:
                 print(f'Autores de las fichas sin guardar: {exc}', flush=True)
         leyendo = planas is not None and planas.activa
-        books = (due(data, amazon_fichas_planas.mas_reciente(vistos, planas.vistas() if planas else {}, records), now)
+        # Con las altas en pausa el Edge no tiene libros nuevos que leer: comparte la cola de los publicados.
+        books = (planas.siguiente() if leyendo and nuevos is None and getattr(args, 'fichas', True) else due(data, amazon_fichas_planas.mas_reciente(vistos, planas.vistas() if planas else {}, records), now)
                  if getattr(args, 'fichas', True) and not leyendo else [])  # --sin-fichas: las lee otro Edge
         listing = not listing or not books or (nuevos is not None and nuevos.pendiente())
         today = now.date().isoformat()
@@ -328,6 +327,8 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
             time.sleep(60 if leyendo else 600)  # con fichas sin navegador, lo que lean trae autores nuevos
             continue
         book = books[0] if books else None
+        if leyendo and book is not None:
+            planas.quitar(book)
         record = None if result == 'captcha' or book is None else audit_book(book, fetch, now.date().isoformat())
         if record is None:
             backoff = min(max(backoff * 2, 300), 3600)
@@ -364,6 +365,11 @@ def publicados_en_main():
         return json.loads(git('show', f'origin/main:{PUBLISHED}', capture=True)).get('libros') or {}
     except (subprocess.CalledProcessError, ValueError, AttributeError):
         return {}
+
+
+def altas_en_pausa(root=ROOT):
+    """El mismo ajuste que para las altas de la carga: `amazon_catalogo.altas_en_pausa` (motivo) en la configuración."""
+    return (read_json(root / 'data/reading-intake-config.json', {}).get('amazon_catalogo') or {}).get('altas_en_pausa')
 
 
 def fichas_planas():
@@ -832,6 +838,30 @@ def load_module(name, rel):
     return module
 
 
+
+ESPERA_CARGA_S = 4 * 3600
+
+
+def esperar_a_la_carga(gh, tope=ESPERA_CARGA_S, cada=300, dormir=time.sleep):
+    """Espera a que no haya una carga del catálogo en marcha antes de preparar la PR; True si quedó libre.
+
+    25/12: la PR de Amazon (#3114) entró mientras la carga comprobaba los mismos libros; la PR de la carga nació en
+    conflicto y repitió la vuelta entera (más de una hora). Tras `tope` se publica igual: el traslado une por campos."""
+    for _ in range(int(tope // cada) + 1):
+        try:
+            activas = gh_listas.ultimas(gh, 'run', 'list', '--workflow', 'reading-catalogue-sync.yml', '--status', 'in_progress',
+                                        '--json', 'databaseId', n=5)
+        except (subprocess.SubprocessError, OSError, ValueError, RuntimeError) as exc:
+            print(f'Sin saber si hay carga en marcha ({type(exc).__name__}): se publica', flush=True)
+            return True
+        if not activas:
+            return True
+        print(f'Carga del catálogo en marcha ({activas[0]["databaseId"]}): la publicación espera', flush=True)
+        dormir(cada)
+    print('La carga sigue en marcha tras el tope de espera: se publica', flush=True)
+    return False
+
+
 def publish():
     records = amazon_fichas_planas.mas_reciente(amazon_fichas_planas.publicables(read_json(RECORD_PLANO, {})), read_json(RECORD, {}))
     filas = amazon_listados_aplicar.filas_locales()
@@ -839,6 +869,7 @@ def publish():
         print('Sin registro que publicar')
         return False
     publisher = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
+    esperar_a_la_carga(publisher.publication.gh)
     tree = publisher.clean_main_tree(ROOT, TREE)
     config = read_json(tree / 'data/reading-intake-config.json')
     import amazon_autores
@@ -905,8 +936,8 @@ def main(argv=None):
     sub = parser.add_subparsers(dest='cmd', required=True)
     ru = sub.add_parser('run')
     ru.add_argument('--hours', type=float, default=23.5)
-    ru.add_argument('--publish-at', type=int, nargs='*', default=[8, 18],
-                    help='horas de Madrid a las que publicar (dos desde el 25/12: sin navegador se leen miles de fichas al día)')
+    ru.add_argument('--publish-at', type=int, nargs='*', default=[7, 11, 16, 20],
+                    help='horas de Madrid a las que publicar (sin navegador se leen miles de fichas al día)')
     ru.add_argument('--sin-listados', dest='listados', action='store_false',
                     help='solo fichas, sin el barredor de listados (scripts/amazon_listados.py)')
     ru.add_argument('--sin-autores', dest='autores', action='store_false',
@@ -942,9 +973,10 @@ def main(argv=None):
         lector_autores = amazon_autores.Lector(amazon_edge.lector()) if args.autores else None
         nuevos = (amazon_fichas_completas.Nuevos(amazon_edge.lector(), LOCAL, amazon_listados.leer_fondo, amazon_listados.arbol_completo,
                                                  autores=lector_autores)
-                  if args.fichas and args.nuevos else None)
+                  if args.fichas and args.nuevos and not altas_en_pausa() else None)
+        almacen = amazon_fichas_completas.Almacen(LOCAL / 'completas')
         try:
-            loop(args, amazon_edge.fetch,
+            loop(args, almacen.guardando(amazon_edge.fetch, lambda: datetime.now(MADRID).date().isoformat()),
                  amazon_listados.Barredor(amazon_edge.lector(), fondo=args.fondo, rapido=barrido is not None)
                  if args.listados else None,
                  lector_autores,

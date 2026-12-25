@@ -41,10 +41,10 @@ DESCRIPTION = ('<div id="bookDescription_feature_div" class="celwidget" data-fea
 
 class AmazonAuditTests(unittest.TestCase):
     def setUp(self):
-        # Las fechas de estas pruebas son de antes de recoger traducciones: aquí no cuenta (test_libro_ya_leido_...).
-        antes = audit.IDIOMAS_DESDE
-        audit.IDIOMAS_DESDE = ''
-        self.addCleanup(setattr, audit, 'IDIOMAS_DESDE', antes)
+        # Los registros de estas pruebas no llevan versión de ficha: aquí no cuenta (test_libro_ya_leido_...).
+        antes = audit.FICHA_V
+        audit.FICHA_V = None
+        self.addCleanup(setattr, audit, 'FICHA_V', antes)
 
     def test_synopsis_is_read_from_the_book_description_block(self):
         text = page_synopsis(PAGE + DESCRIPTION)
@@ -176,16 +176,24 @@ class AmazonAuditTests(unittest.TestCase):
         self.assertEqual(stats['repaired'].get('sinopsis_cortada'), 1)
 
     def test_libro_ya_leido_vuelve_una_vez_por_sus_traducciones(self):
-        """25/12: las banderas solo salían en lo leído desde ese día; ~4.000 fichas de antes no iban a volver en meses."""
-        audit.IDIOMAS_DESDE = '2026-12-25'
+        """25/12: los datos nuevos de la ficha solo llegaban a lo leído desde ese día. Con FICHA_V, todos pasan una vez."""
+        audit.FICHA_V = 1
         now = datetime(2026, 12, 26, 12, tzinfo=ZoneInfo('Europe/Madrid'))
         base = {'estado': 'publicado', 'fecha_publicacion': '2026-12-27', 'sinopsis_breve': 'x', 'categorias_amazon': ['y'],
                 'formatos_compra': [{'precio_centimos': 1}]}
-        books = [{**base, 'id': 'antes'}, {**base, 'id': 'ya-las-tiene', 'otros_idiomas': [{'idioma': 'en', 'asin': 'B000000000'}]},
+        books = [{**base, 'id': 'antes'}, {**base, 'id': 'con-idiomas', 'otros_idiomas': [{'idioma': 'en', 'asin': 'B000000000'}]},
                  {**base, 'id': 'despues'}]
-        records = {'antes': {'fecha': '2026-12-24', 'estado': 'ok'}, 'ya-las-tiene': {'fecha': '2026-12-24', 'estado': 'ok'},
-                   'despues': {'fecha': '2026-12-25', 'estado': 'ok'}}
-        self.assertEqual([b['id'] for b in audit.due({'libros': books}, records, now)], ['antes'])
+        records = {i: {'fecha': '2026-12-25', 'estado': 'ok'} for i in ('antes', 'con-idiomas')}
+        records['despues'] = {'fecha': '2026-12-25', 'estado': 'ok', 'ficha_v': 1}
+        self.assertEqual({b['id'] for b in audit.due({'libros': books}, records, now)}, {'antes', 'con-idiomas'})
+
+    def test_altas_en_pausa_vale_para_el_lector_y_para_la_carga(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / 'data').mkdir()
+            ajuste = Path(tmp) / 'data/reading-intake-config.json'
+            self.assertFalse(audit.altas_en_pausa(Path(tmp)))
+            ajuste.write_text(json.dumps({'amazon_catalogo': {'altas_en_pausa': 'motivo'}}), encoding='utf-8')
+            self.assertEqual(audit.altas_en_pausa(Path(tmp)), 'motivo')
 
     def test_books_without_synopsis_not_yet_read_for_it_go_first_closest_first(self):
         now = datetime(2026, 11, 3, 12, tzinfo=ZoneInfo('Europe/Madrid'))
@@ -462,6 +470,17 @@ class PublishOnlyData(unittest.TestCase):
         self.assertEqual(calls, [])
         self.assertEqual(regenerated, [77])
         publisher.run.assert_called_once()
+
+
+    def test_la_publicacion_espera_a_la_carga_y_no_para_siempre(self):
+        respuestas, siestas = iter(['[{"databaseId": 1}]', '[{"databaseId": 1}]', '[]']), []
+        self.assertTrue(audit.esperar_a_la_carga(lambda *a: next(respuestas), dormir=siestas.append))
+        self.assertEqual(siestas, [300, 300])
+        self.assertFalse(audit.esperar_a_la_carga(lambda *a: '[{"databaseId": 1}]', tope=600, dormir=siestas.append))
+
+        def roto(*a):
+            raise RuntimeError('sin red')
+        self.assertTrue(audit.esperar_a_la_carga(roto, dormir=siestas.append))
 
 
 class UnSoloEdge(unittest.TestCase):

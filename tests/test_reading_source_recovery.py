@@ -285,6 +285,33 @@ class RecoveryTests(unittest.TestCase):
    self.assertEqual(result['b'],'B de main')
    self.assertIn('main-book',result)
    self.assertEqual((repo.work/'assets/reading-covers/a.webp').read_bytes(),b'portada nueva')
+ def test_un_libro_que_cambian_la_carga_y_main_se_une_por_campos(self):
+  """25/12: la carga traía la sinopsis y main el precio del mismo libro; al chocar se quedaba entero el de main."""
+  with tempfile.TemporaryDirectory() as tmp:
+   repo=Repo(tmp);branch='automation/reading-catalogue-2026-12-25-campos'
+   base=json.loads(books('a','b','c','d','e','f'))
+   base['libros'][0].update(sinopsis_breve='Corta',sinopsis_fuente_url='u0',formatos_compra=[],portada_local='/v.webp',portada_ancho=1)
+   repo.main_moves({CATALOGUE:json.dumps(base)});repo.git('fetch','-q','origin')
+   repo.git('switch','-q','-c',branch,'origin/main')
+   carga=json.loads(json.dumps(base))
+   carga['libros'][0].update(sinopsis_breve='Entera',sinopsis_completa='Entera y larga',sinopsis_fuente_url='u1',
+                             formatos_compra=['de la carga'],portada_local='/assets/reading-covers/a-n.webp',portada_ancho=2)
+   repo.write({CATALOGUE:json.dumps(carga),'assets/reading-covers/a-n.webp':b'nueva'})
+   repo.commit('source');repo.git('push','-q','origin',branch);repo.git('switch','-q','--detach','origin/main')
+   main=json.loads(json.dumps(base));main['libros'].append({'id':'main-book','titulo':'M'})
+   main['libros'][0].update(formatos_compra=['de main'],peso_g=300)
+   repo.main_moves({CATALOGUE:json.dumps(main)})
+   self.assertEqual(refresh.carry(branch,root=repo.work),[])
+   a=next(b for b in json.loads((repo.work/CATALOGUE).read_text(encoding='utf-8'))['libros'] if b['id']=='a')
+   self.assertEqual((a['sinopsis_breve'],a['sinopsis_completa'],a['sinopsis_fuente_url']),('Entera','Entera y larga','u1'))
+   self.assertEqual((a['formatos_compra'],a['peso_g']),(['de main'],300))
+   self.assertEqual((a['portada_local'],a['portada_ancho']),('/assets/reading-covers/a-n.webp',2))
+   self.assertEqual((repo.work/'assets/reading-covers/a-n.webp').read_bytes(),b'nueva')
+ def test_los_campos_que_van_juntos_no_se_mezclan(self):
+  """Si main cambió la fuente de la sinopsis, no se le pone el texto de la carga."""
+  from reading_source_recovery import merge_book
+  base={'id':'a','sinopsis_breve':'x','sinopsis_fuente_url':'u0'}
+  self.assertEqual(merge_book(base,{**base,'sinopsis_breve':'carga'},{**base,'sinopsis_fuente_url':'main'}),(None,[]))
  def test_a_malformed_source_book_is_set_aside_and_the_rest_is_recovered(self):
   """Codex #1969: un libro del origen con `autores: null` (alta) o con forma rota (existente) tumbaba la
   recuperación entera; ahora se aparta y el resto viaja."""
