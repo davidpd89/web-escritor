@@ -202,7 +202,8 @@ class Publicador:
             self.estado = json.loads(self.ruta.read_text(encoding='utf-8'))
         except (OSError, ValueError):
             self.estado = {}
-        self.proceso, self.reintento, self.lanzada = None, 0, 0
+        # 25/12: con la de las 21 h aplazada por la carga, un reinicio olvidaba el reintento y esperaba a las 8.
+        self.proceso, self.reintento, self.lanzada = None, reloj() if self.estado.get('sin_acabar') else 0, 0
 
     def paso(self):
         """Una vuelta: recoge la que acabó y lanza la que toca. Devuelve qué hizo, para el registro y las pruebas."""
@@ -214,6 +215,7 @@ class Publicador:
             self.proceso = None
             if codigo == 0:
                 self.estado['hasta'] = self.lanzada
+                self.estado.pop('sin_acabar', None)
                 atomic_json(self.ruta, self.estado)
                 return 'publicada'
             aplazada = codigo == self.rt.PUBLISH_DEFERRED
@@ -227,7 +229,7 @@ class Publicador:
         if not nuevos(self.carpetas, self.estado.get('hasta', 0)) and not self.rt.unpublished_verdicts():
             return ''
         self.reintento, self.lanzada = 0, ahora
-        self.estado['last'] = vigente
+        self.estado.update(last=vigente, sin_acabar=True)
         atomic_json(self.ruta, self.estado)
         self.proceso = self.rt.start_publish()
         return 'lanzada'
