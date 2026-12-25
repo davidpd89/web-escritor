@@ -170,7 +170,7 @@ def normalizar_titulo(book):
     titulo = book.get('titulo')
     if not isinstance(titulo, str) or not titulo.strip():
         return 0
-    limpio = nombres_propios(enlaces_en_minuscula(signos_sueltos(sin_su_isbn(texto_plano(titulo), book.get('isbn13')))))
+    limpio = enlaces_en_minuscula(nombres_propios(signos_sueltos(sin_su_isbn(texto_plano(titulo), book.get('isbn13')))))
     if len(limpio) > 200:  # el contrato admite hasta 200
         # Primero se quita el subtítulo; si aun así no cabe, corte por palabra.
         principal = re.split(r'\s[:\-–—]\s|:\s', limpio, maxsplit=1)[0].strip()
