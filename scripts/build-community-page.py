@@ -29,7 +29,7 @@ URL = "https://davidportodiaz.com/comunidad/"
 TITLE = "Comunidad lectora en Telegram y Discord | David Porto Díaz"
 META_DESCRIPTION = (
     "Únete gratis a Telegram o Discord: resumen diario de novedades editoriales a las 11:30, "
-    "próximos lanzamientos cada lunes y un canal por género."
+    "libros Kindle gratis, audiolibros y un canal por género."
 )
 INVITE_HOSTS = {
     "telegram": {"t.me", "telegram.me"},
@@ -37,6 +37,7 @@ INVITE_HOSTS = {
 }
 SECTIONS = {
     "al-dia": ("Para estar al día", "Avisos automáticos a partir del catálogo de libros recomendados."),
+    "formatos": ("Kindle y audiolibros", "Ebooks gratis y en oferta, y novedades para escuchar."),
     "temas": ("Por género y temática", "Solo los libros de los géneros que te interesan. Únete a todos los que quieras."),
 }
 STATUS_LABEL = {"active": "Activo", "planned": "Próximamente"}
@@ -50,7 +51,7 @@ FAQ = [
     ("¿Verán los demás mi número de teléfono?",
      "En los canales de Telegram, no: solo publica el canal y las personas suscritas no ven quién más está dentro."),
     ("¿Cuántos mensajes voy a recibir?",
-     "Depende del canal. Resumen del día envía un solo mensaje diario; Próximos lanzamientos, uno cada lunes; Novedades del día y los canales por género publican un mensaje por libro. Todo sale a las 11:30 (hora de Madrid) y, si un día no hay libros nuevos, no se publica nada. Puedes silenciar cualquier canal sin salir de él."),
+     "Depende del canal. Resumen del día envía un solo mensaje diario; Próximos lanzamientos, uno cada lunes; Novedades del día y los canales por género publican un mensaje por libro. Kindle publica unos pocos libros cada tarde y Audiolibros, hasta cinco al día. Las novedades salen a las 11:30 (hora de Madrid) y, si un día no hay libros nuevos, no se publica nada. Puedes silenciar cualquier canal sin salir de él."),
     ("¿Qué canal me conviene?",
      "Si quieres pocos avisos, únete a Resumen del día: un mensaje con todos los libros que salen hoy y un enlace para verlos juntos en Amazon. Si prefieres ver cada portada y su sinopsis, elige Novedades del día o solo los géneros que te gustan."),
     ("¿Los enlaces a libros son de afiliado?",
@@ -278,6 +279,7 @@ def render(config: dict) -> str:
       <ul class="community-rhythm">
         <li><strong>1 mensaje al día</strong> Resumen del día: todos los libros de hoy y un enlace para verlos juntos.</li>
         <li><strong>1 mensaje a la semana</strong> Próximos lanzamientos, los lunes: lo que sale en los próximos 7 días.</li>
+        <li><strong>Kindle y audiolibros</strong> Ebooks gratis y en oferta cada tarde, y novedades para escuchar.</li>
         <li><strong>Libro a libro</strong> Novedades del día y canales por género: portada, autor, editorial y sinopsis.</li>
       </ul>
       <p class="community-switch"><a href="#telegram">{ICONS["telegram"]}<span>Telegram</span></a><a href="#discord">{ICONS["discord"]}<span>Discord</span></a></p>

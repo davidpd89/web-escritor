@@ -47,6 +47,12 @@ AVATARS = {
     "fantasia": (["FANTASÍA"], 312),
     "poesia": (["POESÍA"], 332),
     "romantica": (["ROMÁNTICA"], 355),
+    "juvenil": (["JUVENIL"], 305),
+    "ciencia": (["CIENCIA"], 230),
+    "estudio": (["ESTUDIO"], 88),
+    "ocio": (["VIAJES", "Y OCIO"], 168),
+    "kindle": (["KINDLE", "GRATIS"], 48),
+    "audiolibros": (["AUDIO", "LIBROS"], 285),
 }
 # Terror y thriller más oscuros: se distinguen de sus vecinos y encajan con el género.
 LIGHTNESS = {"terror": 0.32, "thriller": 0.32, "historica": 0.42, "narrativa": 0.42}

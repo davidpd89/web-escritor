@@ -33,6 +33,7 @@ from reading_intake_core import isbn13, normalize_text
 from reading_planeta_source import planeta_edition
 from reading_ttl_source import HOST as TTL_HOST, ttl_edition
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import canales_comunidad  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from reading_telegram import (
     SEND_AT,
@@ -40,6 +41,7 @@ from reading_telegram import (
     amazon_url,
     digest_candidate_keys,
     from_reading_catalogue,
+    resolve_groups,
     run,
     smoke,
     weekly_key,
@@ -377,6 +379,39 @@ def seconds_until_send(now: datetime, max_wait: int = 3 * 3600) -> float:
     return delta if 0 < delta <= max_wait else 0
 
 
+def kindle_cycle(root: Path, seleccion: str, live=False, github_state=False):
+    """Publica la selección de Kindle de hoy (telegram_kindle.py) en los canales de Kindle. Va aparte del ciclo de
+    las 11:30: ni lo espera ni puede estropearlo, y comparte su historial para no repetir un libro."""
+    root = root.resolve()
+    today = datetime.now(ZoneInfo("Europe/Madrid")).date()
+    comunidades = main_json("communities.json")
+    groups = {g["id"]: g for g in comunidades.get("groups", []) if isinstance(g, dict) and g.get("id")}
+    config = json.loads((root / "channels.json").read_text(encoding="utf-8"))
+    channels = [c for c in resolve_groups(config["channels"], groups) if c.get("formato") == "kindle"]
+    if not channels:
+        raise ValueError("No Kindle channel configured")
+    tag = main_json("reading-intake-config.json")["amazon_partner_tag"]
+    catalog = {"demo": config.get("demo", False), "channels": channels, "books": [],
+               "kindle": canales_comunidad.leer_kindle(seleccion, today, tag)}
+    catalog["digests"] = digest_candidate_keys(catalog, today)
+    store = None
+    if live:
+        os.environ["READING_TELEGRAM_BOT_TOKEN"] = (root / "bot-token.txt").read_text(encoding="utf-8").strip()
+        if github_state:
+            from reading_telegram_state import remote_state
+
+            store = remote_state("daily")
+    db_path = root / "deliveries.db"
+    if store:
+        store.restore(db_path, catalog)
+    deliveries = run(catalog, today, db_path, live, tag, checkpoint=store.checkpoint if store else None)
+    attention = any(r["status"].split(":")[0] in {"uncertain", "rejected", "retry"} for r in deliveries)
+    report = {"at": datetime.now(ZoneInfo("Europe/Madrid")).isoformat(), "live": live, "kind": "kindle",
+              "status": "needs_attention" if attention else "ok", "deliveries": deliveries}
+    atomic_json(root / "last-run.json", report)
+    return report
+
+
 def cycle(root: Path, live=False, github_state=False, test_asin=None, wait=False, scheduled=False):
     root = root.resolve()
     now = datetime.now(ZoneInfo("Europe/Madrid"))
@@ -422,9 +457,10 @@ def cycle(root: Path, live=False, github_state=False, test_asin=None, wait=False
         root / "editorial-verification.json",
         {"date": today.isoformat(), **verification},
     )
+    comunidades = main_json("communities.json")
     groups = {
         g["id"]: g
-        for g in main_json("communities.json").get("groups", [])
+        for g in comunidades.get("groups", [])
         if isinstance(g, dict) and g.get("id")
     }
     # El manifiesto del almacén de portadas viaja con el catálogo de la misma versión de main: el publicador
@@ -432,7 +468,9 @@ def cycle(root: Path, live=False, github_state=False, test_asin=None, wait=False
     # sitio que dan 404 (Telegram y Discord sin portada, 27/11).
     atomic_json(root / "covers" / "data" / "reading-covers-store.json", main_json("reading-covers-store.json"))
     catalog = from_reading_catalogue(
-        root / "catalogue.json", root / "channels.json", groups, cover_root=root / "covers"
+        root / "catalogue.json", root / "channels.json", groups, cover_root=root / "covers",
+        rutas=main_json("reading-amazon-rutas.json"), today=today, tag=intake["amazon_partner_tag"],
+        comunidades=comunidades,
     )
     catalog["digests"] = digest_candidate_keys(catalog, today)
     cover_fixes = []
@@ -496,9 +534,10 @@ def main():
     parser.add_argument("--test-asin")
     parser.add_argument("--wait-until-send", action="store_true")
     parser.add_argument("--scheduled", action="store_true", help="Arranque de cron: no envía pasada SEND_UNTIL")
+    parser.add_argument("--kindle", help="Selección de Kindle de hoy (JSON de telegram_kindle.py): solo publica eso")
     args = parser.parse_args()
     try:
-        report = cycle(args.root, args.send, args.github_state, args.test_asin, args.wait_until_send, args.scheduled)
+        report = kindle_cycle(args.root, args.kindle, args.send, args.github_state) if args.kindle else cycle(args.root, args.send, args.github_state, args.test_asin, args.wait_until_send, args.scheduled)
         if report["status"] == "needs_attention":
             return 2
         return 0

@@ -1,0 +1,265 @@
+"""Qué libro va a qué canal de Telegram y Discord, y los canales de formato (Kindle y audiolibros).
+
+Los canales temáticos siguen la categoría que enseña la web (David, 25/12/2026): cada grupo de data/communities.json
+declara en `rutas` los tipos de libro y géneros de config/generos-jerarquia.json que acoge («novela/terror», «cocina») y
+el libro sale en el canal de su categoría principal, la misma de su ficha (`amazon_rutas_catalogo.ordenar`). Antes se
+usaban las categorías antiguas: en 60 días, 411 de 7.640 libros no salían en ningún canal temático y 24 de los 54 de
+cocina iban a «Arte, cine y ocio».
+
+Aquí no hay red ni secretos: solo reglas y textos. Lo usan `reading_telegram.py` (ciclo diario) y `telegram_kindle.py`
+(selección local de los Kindle gratuitos, que viaja como parámetro del workflow).
+"""
+from __future__ import annotations
+
+import json
+import re
+from datetime import date, timedelta
+from html import escape
+from urllib.parse import quote_plus, urlsplit
+
+import amazon_rutas_catalogo
+import generos_jerarquia
+from pruebas_amazon import KINDLE_UNLIMITED_TRIAL, audible_trial_url
+from reading_amazon_market import asin_from_url
+
+INFANTIL = 'infantil-y-juvenil'
+ASIN = re.compile(r'[A-Z0-9]{10}')
+FORMATOS = ('kindle', 'audiolibros')
+
+# Audiolibros: el de un libro reciente suele aparecer en Amazon días o semanas después del papel.
+AUDIO_DIAS = 45
+AUDIO_FRESCO = 6  # días desde la última comprobación del formato en Amazon
+# Los canales de ofertas con más público en español (159.000, 22.900 y 15.100 suscriptores el 25/12/2026) publican uno o
+# pocos libros al día: lo que no cabe hoy sale mañana, no se pierde.
+AUDIO_AL_DIA = 5
+KINDLE_MAXIMO = 6  # por envío; el selector local manda menos
+
+AVISO_PRUEBA = 'La prueba es gratuita y después se renueva de pago hasta que la canceles.'
+
+
+# Categoría de la web → canal ---------------------------------------------------------------------------------------
+def rutas_por_libro(datos, libros, libro_categorias):
+    """{id: [claves de su categoría principal a la menos]}; cada clave es (tipo, género, subgénero) con los slugs de la
+    web. Mismas reglas que build-reading-catalogue.amazon_routes; Infantil y juvenil se queda en dos: infantil y
+    juvenil, según el tramo de edad del libro."""
+    jer = generos_jerarquia.Jerarquia()
+    generos = {}
+    for r in libro_categorias:
+        generos.setdefault(r['libro_id'], set()).add(r['categoria_id'])
+    datos = amazon_rutas_catalogo.aplicar_migas(
+        datos, {b['id']: b['categorias_amazon'] for b in libros if b.get('categorias_amazon')})
+    datos = amazon_rutas_catalogo.aplicar_equivalencias(datos, generos)
+    nombres = datos['nombres']['tipo']
+    valores = []
+    for texto in datos['rutas']:
+        tipo, gen, _sub, grande = ([x for x in p.split(',') if x] for p in texto.split('|'))
+        valores.append({'grande': grande, 'tipo': tipo, 'gen': gen})
+    salida = {}
+    for b in libros:
+        propias = [valores[i] for i in datos['libros'].get(b['id'], ()) if valores[i]['grande']]
+        if any(v['grande'][0] == INFANTIL for v in propias):
+            # El tramo de edad va antes de ordenar, como en la web: «edad sin indicar» es un cajón y queda detrás.
+            edad = b.get('edad_recomendada') or jer.edad_de_texto(b) or jer.edad_de_coleccion(b)
+            propias = [{**v, 'tipo': [jer.banda_edad(edad, nombres.get((v['tipo'] or [''])[0], ''))]}
+                       if v['grande'][0] == INFANTIL else v for v in propias]
+        salida[b['id']] = claves_de(amazon_rutas_catalogo.ordenar(propias))
+    return salida
+
+
+def claves_de(ordenadas):
+    """Rutas ya ordenadas ({grande, tipo, gen}, también las del builder) → claves (tipo, género, subgénero)."""
+    claves = []
+    for v in ordenadas:
+        grande, tipo, gen = (v[k][0] if v[k] else '' for k in ('grande', 'tipo', 'gen'))
+        if grande == INFANTIL:
+            tipo = 'juvenil' if tipo == 'edad-juvenil' else 'infantil'
+        if (grande, tipo, gen) not in claves:
+            claves.append((grande, tipo, gen))
+    return claves
+
+
+TITULOS = json.loads((amazon_rutas_catalogo.ROOT / 'config' / 'categorias-amazon-seo.json').read_text(encoding='utf-8'))['titulos']
+SOLO_TIPO = ('comic-y-manga', 'infantil-y-juvenil', 'poesia', 'teatro', 'cocina')
+EMOJI = {
+    'novela/misterio-y-thriller': '🕵️', 'novela/romantica-y-erotica': '💘', 'novela/fantasia': '🐉', 'novela/ciencia-ficcion': '🚀',
+    'novela/historica': '🏰', 'novela/terror': '👻', 'novela/accion-y-aventura': '🧭', 'novela/humor': '😂', 'novela/lgbtq': '🏳️‍🌈',
+    'novela': '📖', 'poesia': '🪶', 'teatro': '🎭', 'comic-y-manga': '🦸', 'infantil-y-juvenil': '🧸', 'infantil-y-juvenil/juvenil': '🎒',
+    'historia-y-ensayo': '🧠', 'historia-y-ensayo/historia': '🏛️', 'historia-y-ensayo/arte-y-fotografia': '🎨',
+    'historia-y-ensayo/biografias-y-memorias': '🪪', 'historia-y-ensayo/ciencia-y-tecnologia': '🔬', 'historia-y-ensayo/politica': '🗳️',
+    'historia-y-ensayo/religion': '🕊️', 'salud-y-crecimiento': '🌱', 'salud-y-crecimiento/bienestar-y-vida-sana': '🥗',
+    'salud-y-crecimiento/familia-y-relaciones': '👨‍👩‍👧', 'cocina': '🍳', 'ocio-y-viajes': '🎲', 'ocio-y-viajes/deportes': '⚽',
+    'ocio-y-viajes/viajes': '✈️', 'estudio-y-trabajo': '📘', 'estudio-y-trabajo/economia-y-empresa': '💼',
+    'estudio-y-trabajo/derecho': '⚖️', 'estudio-y-trabajo/informatica': '💻',
+}
+
+
+def clave_genero(ruta):
+    """«novela/terror» o, en los tipos que ya son un género para quien lee, «cocina»."""
+    if not ruta:
+        return ''
+    if ruta[0] == INFANTIL and ruta[1] == 'juvenil':
+        return f'{INFANTIL}/juvenil'
+    return ruta[0] if ruta[0] in SOLO_TIPO or not ruta[1] else f'{ruta[0]}/{ruta[1]}'
+
+
+def nombre_genero(ruta, datos):
+    """Nombre de la categoría como lo escribe la web en sus páginas («Novela histórica», «Cocina»)."""
+    clave = clave_genero(ruta)
+    if not clave:
+        return ''
+    if clave == f'{INFANTIL}/juvenil':
+        return 'Juvenil'
+    if clave == INFANTIL:
+        return 'Infantil'
+    tipo, _, genero = clave.partition('/')
+    return TITULOS.get(clave) or (datos['nombres']['tipo'].get(genero) if genero else dict(map(tuple, datos['grandes'])).get(tipo)) or ''
+
+
+def con_genero_web(libro, datos):
+    """El libro del publicador con el género que enseña la web: encabezados del resumen, carteles y ficha."""
+    ruta = (libro.get('rutas') or [None])[0]
+    if nombre := nombre_genero(ruta, datos):
+        return {**libro, 'genre_id': clave_genero(ruta), 'genres': [nombre]}
+    return libro
+
+
+def emoji(clave):
+    return EMOJI.get(clave) or EMOJI.get(clave.partition('/')[0])
+
+
+def _claves(ruta):
+    """De la más concreta a la menos: tipo/género/subgénero, tipo/género, tipo."""
+    partes = [p for p in ruta if p] if ruta[1] else [ruta[0]]
+    return ['/'.join(partes[:n]) for n in range(len(partes), 0, -1)]
+
+
+def canal_de(libro, canales):
+    """El canal temático (dict) de un libro, o None. `canales`: los temáticos de una plataforma.
+
+    1. Un libro infantil sale en infantil aunque Amazon lo ponga antes en otra parte.
+    2. Si no, el de su primera categoría de la web que tenga canal. Cuando esa categoría es solo el tipo («Novela», sin
+       género), afinan las categorías antiguas del libro entre los canales de ese mismo tipo.
+    3. Sin categoría de la web, las antiguas.
+    """
+    por_ruta = {}
+    for c in canales:
+        for r in c.get('rutas') or ():
+            por_ruta.setdefault(r, c)
+    antiguas = libro.get('categories') or []
+    if 'infantil' in antiguas and (c := por_ruta.get(f'{INFANTIL}/infantil')):
+        return c
+
+    def por_antiguas(entre):
+        return next((c for cat in antiguas for c in entre if cat in (c.get('categories') or ())), None)
+
+    for ruta in libro.get('rutas') or ():
+        if not ruta[1]:
+            mismos = [c for c in canales if any(r.split('/')[0] == ruta[0] for r in c.get('rutas') or ())]
+            if c := por_antiguas(mismos):
+                return c
+        for clave in _claves(ruta):
+            if clave in por_ruta:
+                return por_ruta[clave]
+    return por_antiguas(canales)
+
+
+# Audiolibros -------------------------------------------------------------------------------------------------------
+def audiolibros(libros, hoy, tag, portada, genero):
+    """Libros en audio de los últimos AUDIO_DIAS días, del más reciente al más antiguo. `portada` y `genero` son
+    funciones del libro (el publicador ya sabe resolver las dos)."""
+    desde = (hoy - timedelta(days=AUDIO_DIAS)).isoformat()
+    fresco = (hoy - timedelta(days=AUDIO_FRESCO)).isoformat()
+    vistos, out = set(), []
+    for b in sorted(libros, key=lambda b: str(b.get('fecha_publicacion') or ''), reverse=True):
+        publicado = str(b.get('fecha_publicacion') or '')
+        if len(publicado) != 10 or not desde <= publicado <= hoy.isoformat() or not b.get('titulo') or not b.get('autores'):
+            continue
+        for o in b.get('formatos_compra') or []:
+            asin = asin_from_url(o.get('url') or '')
+            if (o.get('formato') != 'audiolibro' or not asin or asin in vistos
+                    or str(o.get('fecha_verificacion') or '') < fresco):
+                continue
+            vistos.add(asin)
+            out.append({
+                'asin': f'audio-{asin}', 'product': asin, 'title': b['titulo'], 'author': ', '.join(b['autores']),
+                'narrators': ', '.join(b.get('narradores') or []), 'price_cents': o.get('precio_centimos') or 0,
+                'genre': genero(b), 'synopsis': b.get('sinopsis_breve') or '', 'cover_url': portada(b),
+                'url': f'https://www.amazon.es/dp/{asin}?tag={quote_plus(tag)}',
+                'trial_url': audible_trial_url({'url': f'https://www.amazon.es/dp/{asin}'}, tag),
+                'release_date': publicado,
+            })
+            break
+    return out
+
+
+def texto_audiolibro(b, euros, acortar):
+    datos = [x for x in (escape(b['genre']) if b.get('genre') else '',
+                         f'🎙️ Narra {escape(acortar(b["narrators"], 100))}' if b.get('narrators') else '',
+                         f'💶 {euros(b["price_cents"])}' if b.get('price_cents') else '') if x]
+    return ('🎧 #Audiolibros #publicidad\n\n'
+            f'<b>{escape(acortar(b["title"], 200))}</b>\n✍️ {escape(acortar(b["author"], 150))}\n'
+            + (' · '.join(datos) + '\n' if datos else '')
+            + (f'\n{escape(acortar(b["synopsis"], 300))}\n' if b.get('synopsis') else '')
+            + f'\n👉 <a href="{escape(b["trial_url"], quote=True)}">Escúchalo con la prueba gratis de Audible</a>'
+            + f'\n🛒 <a href="{escape(b["url"], quote=True)}">Ver el audiolibro en Amazon</a>'
+            + f'\n\n<i>{AVISO_PRUEBA}</i>')
+
+
+# Kindle ------------------------------------------------------------------------------------------------------------
+def leer_kindle(texto, hoy, tag):
+    """Valida la selección que manda `telegram_kindle.py` como parámetro del workflow y la convierte en envíos.
+    Una selección mal formada o de otro día no se publica: un precio de ayer ya no vale."""
+    datos = json.loads(texto)
+    if datos.get('fecha') != hoy.isoformat():
+        raise ValueError('La selección de Kindle no es de hoy')
+    out = []
+    for b in datos['libros'][:KINDLE_MAXIMO]:
+        asin, portada = b['asin'], b.get('portada') or ''
+        if not ASIN.fullmatch(asin) or not str(b['titulo']).strip() or not isinstance(b['precio_centimos'], int):
+            raise ValueError('Libro de Kindle mal formado')
+        if portada and (urlsplit(portada).scheme, urlsplit(portada).hostname) != ('https', 'm.media-amazon.com'):
+            raise ValueError('Portada de Kindle fuera de Amazon')
+        out.append({
+            'asin': f'kindle-{asin}', 'product': asin, 'title': str(b['titulo']), 'author': str(b.get('autor') or ''),
+            'synopsis': str(b.get('sinopsis') or ''), 'price_cents': b['precio_centimos'],
+            'before_cents': int(b.get('antes_centimos') or 0), 'genre': str(b.get('genero') or ''),
+            'rating': str(b.get('nota') or ''), 'cover_url': portada or None, 'release_date': hoy.isoformat(),
+            'url': f'https://www.amazon.es/dp/{asin}?tag={quote_plus(tag)}',
+            'trial_url': f'{KINDLE_UNLIMITED_TRIAL}?tag={quote_plus(tag)}', 'hora': str(datos.get('hora') or ''),
+        })
+    return out
+
+
+def texto_kindle(b, euros, acortar):
+    gratis = b['price_cents'] == 0
+    precio = ('🎁 <b>GRATIS</b> en Kindle' if gratis else f'💶 <b>{euros(b["price_cents"])}</b> en Kindle')
+    if b['before_cents'] > b['price_cents']:
+        precio += f' (antes {euros(b["before_cents"])})'
+    datos = [x for x in (escape(b['genre']), f'⭐ {escape(b["rating"])}' if b['rating'] else '') if x]
+    comprobado = f'Precio comprobado hoy{" a las " + escape(b["hora"]) if b["hora"] else ""}; puede cambiar en cualquier momento.'
+    return (('📱 #KindleGratis' if gratis else '📱 #OfertasKindle') + ' #publicidad\n\n'
+            f'<b>{escape(acortar(b["title"], 200))}</b>\n✍️ {escape(acortar(b["author"], 150))}\n{precio}\n'
+            + (' · '.join(datos) + '\n' if datos else '')
+            + (f'\n{escape(acortar(b["synopsis"], 300))}\n' if b.get('synopsis') else '')
+            + f'\n👉 <a href="{escape(b["url"], quote=True)}">{"Descárgalo gratis" if gratis else "Verlo"} en Amazon</a>'
+            + f'\n📚 <a href="{escape(b["trial_url"], quote=True)}">Prueba Kindle+ gratis (antes Kindle Unlimited)</a>'
+            + f'\n\n<i>{comprobado}</i>')
+
+
+# Avisos de una sola vez --------------------------------------------------------------------------------------------
+def anuncios(comunidades, hoy):
+    """Avisos vigentes de data/communities.json (`anuncios`: id, desde, hasta, titulo, grupos). Cada canal lo publica una
+    vez, con los enlaces de los grupos que ya tienen invitación; sin ninguno, no hay aviso."""
+    grupos = {g['id']: g for g in comunidades.get('groups', []) if isinstance(g, dict)}
+    out = []
+    for a in comunidades.get('anuncios') or ():
+        if not date.fromisoformat(a['desde']) <= hoy <= date.fromisoformat(a['hasta']):
+            continue
+        con_enlace = [g for i in a['grupos'] if (g := grupos.get(i)) and g.get('invite')]
+        if not con_enlace:
+            continue
+        lineas = [f'{escape(g.get("emoji", "👉"))} <a href="{escape(g["invite"], quote=True)}">{escape(g["name"])}</a>: '
+                  f'{escape(g["description"])}' for g in con_enlace]
+        out.append({'asin': f'anuncio-{a["id"]}', 'digest': True, 'release_date': hoy.isoformat(), 'ids': set(a['grupos']),
+                    'text': f'🆕 <b>{escape(a["titulo"])}</b>\n\n' + '\n\n'.join(lineas)})
+    return out

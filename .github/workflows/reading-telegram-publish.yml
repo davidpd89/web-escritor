@@ -1,5 +1,5 @@
 name: Reading Telegram publish
-run-name: ${{ inputs.test_asin && 'Ensayo con ASIN de prueba' || 'Reading Telegram publish' }}
+run-name: ${{ inputs.test_asin && 'Ensayo con ASIN de prueba' || inputs.kindle && 'Kindle del día' || 'Reading Telegram publish' }}
 
 on:
   schedule:
@@ -24,6 +24,11 @@ on:
         type: string
         required: false
         default: ''
+      kindle:
+        description: 'Kindle selection of the day (JSON from scripts/telegram_kindle.py); publishes only that'
+        type: string
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -42,7 +47,9 @@ jobs:
         with:
           ref: main
           persist-credentials: false
-          sparse-checkout: scripts
+          sparse-checkout: |
+            scripts
+            config
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
@@ -58,6 +65,9 @@ jobs:
       - name: Configure private runtime
         env:
           CHANNELS_JSON: ${{ secrets.READING_TELEGRAM_CHANNELS_JSON }}
+          # Canales añadidos después (25/12/2026), con la misma forma: así dar de alta uno no obliga a reescribir el
+          # secreto grande, que solo existe aquí. Vacío o ausente = ninguno.
+          CHANNELS_EXTRA_JSON: ${{ secrets.READING_TELEGRAM_CHANNELS_EXTRA_JSON }}
           BOT_TOKEN: ${{ secrets.READING_TELEGRAM_BOT_TOKEN }}
         shell: python
         run: |
@@ -67,6 +77,7 @@ jobs:
           root.mkdir(parents=True, exist_ok=True)
           config = json.loads(os.environ['CHANNELS_JSON'])
           assert config.get('enabled') is True and config.get('demo') is False
+          config['channels'] += json.loads(os.environ.get('CHANNELS_EXTRA_JSON') or '{"channels": []}')['channels']
           (root / 'channels.json').write_text(json.dumps(config), encoding='utf-8')
           token = os.environ['BOT_TOKEN'].strip()
           assert token
@@ -76,6 +87,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           READING_TELEGRAM_STATE_KEY: ${{ secrets.READING_TELEGRAM_STATE_KEY }}
           TEST_ASIN: ${{ inputs.test_asin }}
+          KINDLE: ${{ inputs.kindle }}
           EVENT_NAME: ${{ github.event_name }}
         shell: python
         run: |
@@ -85,6 +97,8 @@ jobs:
                   str(Path(os.environ['RUNNER_TEMP']) / 'reading-telegram'), '--send', '--github-state']
           if os.environ.get('TEST_ASIN'):
               args += ['--test-asin', os.environ['TEST_ASIN']]
+          elif os.environ.get('KINDLE'):
+              args += ['--kindle', os.environ['KINDLE']]
           else:
               args += ['--wait-until-send']
               if os.environ.get('EVENT_NAME') == 'schedule':
@@ -147,5 +161,5 @@ jobs:
       # que enviar. Un cron tardío («closed») también acaba en verde, pero no pasa por aquí. No renombrar sin
       # cambiar `paso` en config/pulso.json (lo exige tests/test_pulso.py).
       - name: Ciclo diario completado
-        if: ${{ !inputs.test_asin && steps.result.outputs.status == 'ok' && steps.result.outputs.sin_envio != 'true' }}
+        if: ${{ !inputs.test_asin && !inputs.kindle && steps.result.outputs.status == 'ok' && steps.result.outputs.sin_envio != 'true' }}
         run: 'true'

@@ -41,7 +41,9 @@ import portada_provisional
 import reading_author_links as third_party_links
 import site_clock
 import amazon_rutas_catalogo
+import canales_comunidad
 import generos_jerarquia
+from pruebas_amazon import AUDIBLE_TITLE_TRIAL, AUDIBLE_TRIAL, KINDLE_UNLIMITED_TRIAL, audible_trial_url  # noqa: F401
 import orden_sagas  # clave de serie y número del título, compartidos con «Siguiente» de la ficha
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from editoriales_wikidata import wikidata_url  # noqa: E402
@@ -132,17 +134,21 @@ def resolve_invite(group, source):
     return specific if valid_telegram_invite(specific) else group.get("invite")
 
 
-def genre_channel(cats, config=None):
+def genre_channel(cats, config=None, rutas=()):
     """Canal temático de Telegram que corresponde a un libro o a un género (GPT Telegram r1: uno por página,
     determinista). Recorre las categorías en su orden (género antes que temática), y para cada una el primer grupo
     «temas» activo, completo y con invitación válida que la incluya, en el orden de data/communities.json (el orden es
-    intención editorial). Sin coincidencia, None."""
+    intención editorial). Sin coincidencia, None. Con `rutas` (las categorías de la web del libro) decide
+    canales_comunidad.canal_de, la regla del publicador: el botón lleva al canal donde sale de verdad ese libro."""
     if config is None:
         config = _community_config()
     groups = [g for g in config.get("groups", ())
               if g.get("section") == "temas" and g.get("status") == "active"
               and g.get("id") and g.get("name") and valid_telegram_invite(g.get("invite"))]
     ordered = sorted(cats, key=lambda c: (0 if c.get("tipo") == "genero" else 1))
+    if rutas:
+        ids = sorted((c["id"] for c in ordered), key=lambda i: i != "infantil")
+        return canales_comunidad.canal_de({"rutas": rutas, "categories": ids}, groups)
     for c in ordered:
         for g in groups:
             if c["id"] in g.get("categories", ()):
@@ -2680,28 +2686,7 @@ def amazon_es(link):
     return link + ('&' if '?' in link else '?') + 'language=es_ES'
 
 
-# Bonus fijo del plan de Afiliados (ratePlan y afiliados.amazon.es/promotion/audible, 20/12/2026): 10 € por alta en
-# la prueba gratis de Audible y 15 € por suscripción de quien ya la tuvo, una sola vez, si se registra en la sesión de
-# 24 h abierta por un enlace de estas páginas. General: mdp/discovery (Amazon la redirige a membership/plus y conserva
-# actionCode y tag, 15/12). Con un audiolibro concreto, la plantilla oficial mfpdp/<ASIN>: «si un usuario elegible se
-# registra a través del audiolibro conseguirás el bonus»; muestra ese libro con su muestra y el alta (10 ASIN del
-# catálogo probados en navegador el 20/12, ver .ci/sesion-2026-12-20.md).
-AUDIBLE_TRIAL = 'https://www.amazon.es/hz/audible/mlp/mdp/discovery?actionCode=AMSTM1450129210001'
-AUDIBLE_TITLE_TRIAL = 'https://www.amazon.es/hz/audible/mlp/mfpdp/{asin}?actionCode=AMSTM1450129210001'
-_ASIN_IN_URL = re.compile(r'^https://(?:www\.)?amazon\.es/(?:[^?#]*/)?dp/([A-Z0-9]{10})(?:[/?#]|$)')
-
-
-def audible_trial_url(o, tag):
-    """Alta en Audible desde el audiolibro de la oferta (mfpdp) si su enlace lleva ASIN; si no, la página general."""
-    m = _ASIN_IN_URL.match(o.get('url') or '')
-    base = AUDIBLE_TITLE_TRIAL.format(asin=m.group(1)) if m else AUDIBLE_TRIAL
-    return base + '&tag=' + quote_plus(tag)
-
-
-# Prueba gratis de Kindle Unlimited: 3 € por alta. La página de la promoción (afiliados.amazon.es/promotion/
-# kindleunlimited) da kindle-dbs/hz/signup y avisa de que el alta por otra página no cobra; /kindleunlimited (tabla de
-# ayuda) acaba en la misma suscripción pero sin el parámetro de portal de afiliados que añade signup (20/12).
-KINDLE_UNLIMITED_TRIAL = 'https://www.amazon.es/kindle-dbs/hz/signup'
+# Enlaces de alta en las pruebas de Audible y Kindle Unlimited: scripts/pruebas_amazon.py (también los usan los canales).
 TRIAL_NOTICE = ('Enlaces de afiliado: si te das de alta, Amazon nos paga una comisión sin coste extra para ti. '
                 'Son pruebas gratuitas que después se renuevan de pago hasta que las canceles.')
 
@@ -3281,24 +3266,15 @@ def book_routes(b):
 
 # Tipos de libro que ya son un género para quien lee («Poesía», «Cocina»): su etiqueta es el tipo, no lo que cuelga de él.
 GENRE_IS_TYPE = ('comic-y-manga', 'infantil-y-juvenil', 'poesia', 'teatro', 'cocina')
-# Cajones de Amazon que no dicen de qué trata el libro: van detrás de cualquier otra categoría suya.
-VAGUE_GENRES = ('universitarios', 'sociedad', 'edad-sin-indicar')
+VAGUE_GENRES = amazon_rutas_catalogo.VAGUE_GENRES
 CARD_TAG_CHARS = 34
-VAGUE_SUBGENRES = ('desarrollo-y-cuestiones-personales-y-sociales', 'actividades-manualidades-y-juegos')
 
 
 def ordered_routes(b):
     """Rutas del libro como {grande, tipo, gen, sub}, de la principal a la menos: el tipo y el género que más se repiten,
     con los cajones detrás. Una sola regla para la tarjeta, la ficha, la miga y los datos estructurados."""
     data = amazon_routes()
-    values = [v for i in book_routes(b) if (v := data['values'][i])['grande']]
-    count = {}
-    for v in values:
-        for key in ((v['grande'][0],), (v['grande'][0], *v['tipo'][:1])):
-            count[key] = count.get(key, 0) + 1
-    return sorted(values, key=lambda v: (v['tipo'][:1] in [[x] for x in VAGUE_GENRES], -count[(v['grande'][0],)],
-                                         -count[(v['grande'][0], *v['tipo'][:1])], not v['gen'],
-                                         v['gen'][:1] in [[x] for x in VAGUE_SUBGENRES]))
+    return amazon_rutas_catalogo.ordenar([v for i in book_routes(b) if (v := data['values'][i])['grande']])
 
 
 def _route_chip(level, slug, trail):
@@ -4476,7 +4452,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
-    channel=genre_channel(cats)
+    channel=genre_channel(cats,rutas=canales_comunidad.claves_de(ordered_routes(b)) if amazon_routes() else ())
     compare,compare_faq,faq=edition_compare(b,anchor)
     main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+compare+start_reading(data,b)+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq
     main+='<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a>'+'</div></main>'

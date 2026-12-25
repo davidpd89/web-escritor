@@ -26,6 +26,7 @@ from reading_taxonomy import REVIEWED_CATEGORY_EXCLUSIONS
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from portada_provisional import en_la_web  # noqa: E402
+import canales_comunidad  # noqa: E402
 
 
 def cover_url(book: dict, cover_root: Path | None = None) -> str | None:
@@ -106,7 +107,13 @@ def resolve_groups(channels: list[dict], groups: dict | None) -> list[dict]:
                 resolved.append(channel)
                 continue  # Discord entries on the web describe several destinations.
             channel["categories"] = list(group.get("categories", []))
-            if channel["categories"]:
+            channel["rutas"] = list(group.get("rutas", []))
+            if group.get("formato"):
+                if group["formato"] not in canales_comunidad.FORMATOS:
+                    raise ValueError("Unknown channel format")
+                channel["formato"] = group["formato"]
+                channel["mode"] = "books"
+            elif channel["categories"]:
                 channel.setdefault("label", group.get("name", ""))
             elif channel["group"] in {"todos", "novedades", "proximos"}:
                 channel["mode"] = "books" if channel["group"] == "novedades" else "digest"
@@ -118,10 +125,12 @@ def resolve_groups(channels: list[dict], groups: dict | None) -> list[dict]:
 
 
 def from_reading_catalogue(
-    path: Path, channels_path: Path, groups: dict | None = None, cover_root: Path | None = None, links: dict | None = None
+    path: Path, channels_path: Path, groups: dict | None = None, cover_root: Path | None = None, links: dict | None = None,
+    rutas: dict | None = None, today: date | None = None, tag: str = "", comunidades: dict | None = None,
 ) -> dict:
     """Adapt the existing catalogue, preserving reviewed Amazon destinations. `links`: {book id: Amazon URL} for
-    editions without one (only the labelled preview uses it)."""
+    editions without one (only the labelled preview uses it). `rutas`: data/reading-amazon-rutas.json; con él, cada
+    libro lleva las categorías que enseña la web y su canal sale de ellas. `today` y `tag` activan los audiolibros."""
     source = catalogue_store.load(path)
     config = json.loads(channels_path.read_text(encoding="utf-8"))
     if config.get("enabled") is not True:
@@ -152,6 +161,7 @@ def from_reading_catalogue(
     }
     for relation in source["libro_categorias"]:
         categories.setdefault(relation["libro_id"], []).append(relation["categoria_id"])
+    web = canales_comunidad.rutas_por_libro(rutas, source["libros"], source["libro_categorias"]) if rutas else {}
     books, pending, seen = [], [], set()
     for book in source["libros"]:
         published = book.get("fecha_publicacion", "")
@@ -189,6 +199,7 @@ def from_reading_catalogue(
                 "release_date": published,
                 "isbn13": str(book.get("isbn13") or ""),
                 "categories": assigned,
+                "rutas": web.get(book["id"], []),
                 "genre_id": next((c for c in assigned if c in genre_names), ""),
                 "genres": list(
                     dict.fromkeys(
@@ -214,8 +225,14 @@ def from_reading_catalogue(
     return {
         "demo": config.get("demo", False),
         "channels": channels,
-        "books": books,
+        "books": [canales_comunidad.con_genero_web(b, rutas) for b in books] if rutas else books,
         "pending": pending,
+        "audiolibros": canales_comunidad.audiolibros(
+            [b for b in source["libros"] if en_la_web(b)], today, tag,
+            lambda b: cover_url(b, cover_root),
+            lambda b: canales_comunidad.nombre_genero((web.get(b["id"]) or [None])[0], rutas),
+        ) if today and rutas else [],
+        "anuncios": canales_comunidad.anuncios(comunidades or {}, today) if today else [],
     }
 
 
@@ -313,7 +330,8 @@ def genre_name(book: dict) -> str:
 
 
 def genre_emoji(book: dict) -> str:
-    return GENRE_EMOJI.get(book.get("genre_id", ""), "📖")
+    genre = book.get("genre_id", "")
+    return GENRE_EMOJI.get(genre) or canales_comunidad.emoji(genre) or "📖"
 
 
 def _sort_text(text: str) -> str:
@@ -550,8 +568,8 @@ def shorten(text: str, limit: int) -> str:
 def message(book: dict, tag: str) -> str:
     """Ficha de un libro. Cabe en el pie de una foto de Telegram (1024 caracteres visibles):
     si no, la sinopsis se acorta."""
-    if book.get("digest") or book.get("separator"):
-        return book["text"]
+    if book.get("text"):
+        return book["text"]  # resúmenes, separadores, avisos, Kindle y audiolibros llegan escritos
     url = book.get("amazon_url") or amazon_url(book["asin"], tag)
     genres = genre_name(book) if book.get("genres") else ""
     title = shorten(book["title"], 360)
@@ -808,19 +826,47 @@ def excluded_here(channel: dict, book: dict) -> bool:
 def home_chat(book: dict, channels: list[dict], platform: str) -> str:
     """El único canal temático de una plataforma donde sale el libro: el de su primera etiqueta.
 
-    Se recorren las etiquetas del libro en orden (infantil va primero) y, para cada una, los canales
-    temáticos en el orden de la configuración; gana el primero que la acoge y no la veta. Así un libro
-    infantil con humor sale solo en infantil, y una novela solo en el grupo de su primera etiqueta.
+    Manda la categoría principal de la web (`canales_comunidad.canal_de`); un libro infantil sale solo en
+    infantil y, sin categoría de la web, decide su primera etiqueta antigua que tenga canal.
     """
     topical = [
         c for c in channels
         if c.get("categories") and c.get("platform", "telegram") == platform
     ]
-    for category in book.get("categories", []):
-        for channel in topical:
-            if category in channel["categories"] and not excluded_here(channel, book):
-                return channel["chat_id"]
-    return ""
+    # Un canal de libros y otro de resumen del mismo grupo comparten destino en Discord: decide el grupo.
+    home = canales_comunidad.canal_de(book, [c for c in topical if not excluded_here(c, book)])
+    return home["chat_id"] if home else ""
+
+
+def same_home(book: dict, channel: dict, channels: list[dict], platform: str) -> bool:
+    """¿Es este el canal del libro? En Discord cada grupo tiene dos canales (libro a libro y resumen)."""
+    home = home_chat(book, channels, platform)
+    if home == channel["chat_id"]:
+        return True
+    owner = next((c for c in channels if c["chat_id"] == home), None)
+    return bool(owner and channel.get("group") and owner.get("group") == channel["group"])
+
+
+def format_jobs(channel: dict, extras: dict, known: frozenset | set, done: frozenset | set) -> list[dict]:
+    """Canales de Kindle y audiolibros. `known`: lo ya enviado hoy (para no pasar del número de hoy si el ciclo se
+    repite); `done`: lo enviado cualquier día."""
+    if channel["formato"] == "kindle":
+        items, room = extras.get("kindle") or [], canales_comunidad.KINDLE_MAXIMO
+        text = canales_comunidad.texto_kindle
+    else:
+        items, room = extras.get("audiolibros") or [], canales_comunidad.AUDIO_AL_DIA
+        text = canales_comunidad.texto_audiolibro
+    fresh = [b for b in items if b["asin"] not in done][: max(0, room - len(known))]
+    return [{**b, "text": text(b, euros, shorten), "members": [b["asin"]]} for b in fresh]
+
+
+def notice_jobs(channel: dict, extras: dict) -> list[dict]:
+    """Avisos de una vez: en cada canal de Telegram que no sea uno de los anunciados y, en Discord, solo en el
+    resumen del día (allí todos los canales son del mismo servidor)."""
+    if channel.get("platform") == "discord" and (channel.get("group") != "todos" or channel.get("categories")):
+        return []
+    return [{k: v for k, v in a.items() if k != "ids"} for a in extras.get("anuncios") or []
+            if channel.get("group") and channel["group"] not in a["ids"]]
 
 
 def channel_jobs(
@@ -831,22 +877,49 @@ def channel_jobs(
     known: frozenset | set = frozenset(),
     done: frozenset | set = frozenset(),
     channels: list[dict] | None = None,
+    extras: dict | None = None,
 ) -> list[dict]:
-    """What a channel publishes today: one digest, or one message per book; weekly only on its day.
+    """What a channel publishes today, with the one-off notices (`extras["anuncios"]`) first."""
+    extras = extras or {}
+    if channel.get("formato"):
+        jobs = format_jobs(channel, extras, known, done)
+    else:
+        jobs = book_jobs(channel, books, today, tag, known, done, channels)
+    return notice_jobs(channel, extras) + jobs
+
+
+def book_jobs(
+    channel: dict,
+    books: list[dict],
+    today: date,
+    tag: str,
+    known: frozenset | set = frozenset(),
+    done: frozenset | set = frozenset(),
+    channels: list[dict] | None = None,
+) -> list[dict]:
+    """One digest, or one message per book; weekly only on its day.
 
     With ``channels`` (the whole configuration) a themed channel only takes the books whose first
     label is its own (``home_chat``): no book is repeated across two themed groups.
     """
     day = today.isoformat()
     platform = channel.get("platform", "telegram")
+    # Solo las fechas que hoy pueden salir: el reparto por canal de los 30.000 libros del catálogo tardaba minutos.
+    first_day = (today - timedelta(days=LATE_DAYS)).isoformat()
+    last_day = (today + timedelta(days=WEEK_DAYS)).isoformat()
     mine = [
         b
         for b in books
+        if first_day <= b["release_date"] <= last_day
+    ]
+    mine = [
+        b
+        for b in mine
         if not channel.get("categories")
         or (
-            set(b.get("categories", [])) & set(channel["categories"])
-            and not excluded_here(channel, b)
-            and (channels is None or home_chat(b, channels, platform) == channel["chat_id"])
+            set(b.get("categories", [])) & set(channel["categories"]) and not excluded_here(channel, b)
+            if channels is None
+            else same_home(b, channel, channels, platform)
         )
     ]
     label = channel.get("label", "")
@@ -882,6 +955,9 @@ def digest_candidate_keys(catalog: dict, today: date) -> list[str]:
             keys += [digest_key(day, book["asin"])] + [
                 f"{digest_key(day, book['asin'])}-{n}" for n in range(2, 16)
             ]
+    for extra in (catalog.get("audiolibros") or []) + (catalog.get("kindle") or []):
+        keys += [extra["asin"], member_key(day, extra["asin"])]
+    keys += [notice["asin"] for notice in catalog.get("anuncios") or []]
     for channel in catalog["channels"]:
         keys += [
             job["asin"]
@@ -924,7 +1000,7 @@ def run(
                 (c, channel_jobs(
                         c, catalog["books"], today, tag,
                         known_by_chat.get(c["chat_id"], set()), done_by_chat.get(c["chat_id"], set()),
-                        catalog["channels"],
+                        catalog["channels"], catalog,
                     ))
                 for c in catalog["channels"]
             ]
@@ -1068,7 +1144,7 @@ def run(
                     "UPDATE deliveries SET status=?, message_id=? WHERE chat=? AND asin=?",
                     (status, mid, *key),
                 )
-                if status == "sent" and book.get("digest"):
+                if status == "sent" and book.get("members"):
                     db.executemany(
                         "INSERT OR REPLACE INTO deliveries VALUES (?, ?, 'sent', NULL)",
                         [(key[0], member_key(day, asin)) for asin in book.get("members", [])],
