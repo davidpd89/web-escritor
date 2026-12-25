@@ -2718,10 +2718,19 @@ def _trial_tag(o):
     return (parse_qs(urlparse(o.get('url') or '').query).get('tag') or [''])[0]
 
 
+INCLUDED_DAYS = 45  # Kindle Unlimited cambia: sin volver a verlo en este plazo no se afirma
+
+
+def included(b, fmt):
+    """¿Amazon enseñó hace poco este formato a 0 € con su suscripción (Kindle Unlimited o Audible)?"""
+    seen = (b.get('formatos_en_suscripcion') or {}).get(fmt)
+    return bool(seen) and (date.fromisoformat(HOY or site_clock.site_today().isoformat()) - date.fromisoformat(seen)).days <= INCLUDED_DAYS
+
+
 def trial_links(b, by_format):
     """Líneas secundarias, discretas, bajo los formatos de la ficha (20/12, plan de máximo bonus):
     - «Prueba Kindle Unlimited gratis» si el libro tiene Kindle con precio (3 € por alta; la casilla Kindle sigue
-      siendo la compra, 5 %). Se nombra el servicio, no se afirma que este libro esté en Kindle Unlimited.
+      siendo la compra, 5 %). Solo se dice que el libro está en Kindle Unlimited si Amazon lo enseñó hace poco (included).
     - «Comprar el audiolibro por X €» si su audiolibro tiene precio: la casilla del audiolibro ya lleva a la prueba
       de Audible de ese título (10-15 €), y esta línea deja la compra directa a quien ya es socio.
     Llevan la etiqueta de afiliado de los enlaces del propio libro; sin etiqueta no se ofrece nada."""
@@ -2729,7 +2738,7 @@ def trial_links(b, by_format):
     ebook, audio = by_format.get('ebook'), by_format.get('audiolibro')
     if ebook and ebook.get('precio_centimos') and _trial_tag(ebook):
         links.append(('kindle-unlimited-prueba-ficha', KINDLE_UNLIMITED_TRIAL + '?tag=' + quote_plus(_trial_tag(ebook)),
-                      'Prueba Kindle Unlimited gratis'))
+                      'Léelo gratis con la prueba de Kindle Unlimited' if included(b, 'ebook') else 'Prueba Kindle Unlimited gratis'))
     if audio and audio.get('precio_centimos') and _trial_tag(audio):
         links.append(('audiolibro-compra-ficha', amazon_es(audio['url']), 'Comprar el audiolibro por ' + money(audio['precio_centimos'])))
     if not links:
@@ -4486,7 +4495,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     channel=genre_channel(cats)
     compare,compare_faq,faq=edition_compare(b,anchor)
-    main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+compare+start_reading(data,b)+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq
+    main+=details+editorial_signals(b)+extra+book_faq_html(b)+'</div></article>'+compare+start_reading(data,b)+author_carousel(data,b)+genre_channel_cta(channel,'book')+related_books(data,b)+compare_faq
     main+='<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a>'+'</div></main>'
     authors=author_records()
     work_props=work_schema(b,anchor)
@@ -4834,13 +4843,56 @@ def related_books(data, book):
     if amazon:
         taken={related_work(c) for _,_,c in amazon}  # por obra: el resto podía traer otra edición de la misma
         ranked=amazon+[r for r in ranked if related_work(r[2]) not in taken]
-    items =''.join('<li><a class="catalogue-related__cover" href="'+url(candidate)+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+url(candidate)+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'+(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+'</li>' for _,why,candidate in ranked[:6])
+    # Los del autor ya salen en su carrusel: aquí dejan sitio a otros, salvo que no quede casi nada que enseñar.
+    propios={x['id'] for x in author_carousel_books(data,book)}
+    otros=[r for r in ranked if r[2]['id'] not in propios]
+    ranked=otros if len(otros)>=3 else ranked
+    return carousel('related-books','También te puede interesar','Libros relacionados','relacionados',[(c,why) for _,why,c in ranked[:6]])
+
+
+def carousel(ident, heading, label, which, books, authors=True):
+    """Fila de portadas con flechas de la ficha; `books`: [(libro, motivo o None)]."""
+    items =''.join('<li><a class="catalogue-related__cover" href="'+url(candidate)+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+url(candidate)+'">'+esc(display_title(candidate['titulo']))+'</a>'+('<p>'+esc(', '.join(candidate['autores']))+'</p>' if authors else '')+(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+'</li>' for candidate,why in books)
     controls = ('<div class="catalogue-related__controls" data-related-controls hidden>'
-                '<button type="button" data-related-prev aria-controls="related-books-list" aria-label="Ver libros relacionados anteriores">←</button>'
-                '<button type="button" data-related-next aria-controls="related-books-list" aria-label="Ver libros relacionados siguientes">→</button></div>')
-    return ('<section class="catalogue-related" data-related-carousel aria-labelledby="related-books">'
-            '<div class="catalogue-related__head"><h2 id="related-books">También te puede interesar</h2>' + controls + '</div>'
-            '<ul id="related-books-list" tabindex="0" aria-label="Libros relacionados">' + items + '</ul></section>')
+                f'<button type="button" data-related-prev aria-controls="{ident}-list" aria-label="Ver libros {which} anteriores">←</button>'
+                f'<button type="button" data-related-next aria-controls="{ident}-list" aria-label="Ver libros {which} siguientes">→</button></div>')
+    return (f'<section class="catalogue-related" data-related-carousel aria-labelledby="{ident}">'
+            f'<div class="catalogue-related__head"><h2 id="{ident}">{esc(heading)}</h2>' + controls + '</div>'
+            f'<ul id="{ident}-list" tabindex="0" aria-label="{esc(label)}">' + items + '</ul></section>')
+
+
+AUTHOR_CAROUSEL = (3, 12)  # con menos de 3 obras más, el autor ya sale en «También te puede interesar»
+
+
+def author_carousel_books(data, book):
+    """Otras obras publicadas del primer autor, una por obra: las próximas y las más valoradas primero."""
+    def por_autor():
+        out = {}
+        for x in published_books(data):
+            for n in dict.fromkeys(x['autores']):
+                out.setdefault(n, []).append(x)
+        ratings, hoy = audit_ratings(), data_anchor(published_books(data))
+        for libros in out.values():
+            libros.sort(key=lambda x: (not (x.get("fecha_publicacion") or "") > hoy, -(ratings.get(x['id']) or (0, 0))[1], x['id']))
+        return out
+    if not book.get('autores'):
+        return []
+    own, out, works = related_work(book), [], set()
+    for x in cached(data, 'author_carousel', por_autor).get(book['autores'][0], []):
+        work = related_work(x)
+        if x['id'] == book['id'] or same_work_as(own, work) or work in works:
+            continue
+        works.add(work)
+        out.append(x)
+        if len(out) == AUTHOR_CAROUSEL[1]:
+            break
+    return out if len(out) >= AUTHOR_CAROUSEL[0] else []
+
+
+def author_carousel(data, book):
+    """«Otros libros de…» en la ficha (David, 25/12)."""
+    books = author_carousel_books(data, book)
+    return carousel('author-books', 'Otros libros de ' + book['autores'][0], 'Otros libros del autor', 'del autor', [(x, None) for x in books], authors=False) if books else ''
 
 
 # «Por dónde empezar» en la ficha (David, 23/12): qué leer primero de la saga o del autor de este libro. Solo con
