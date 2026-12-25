@@ -140,7 +140,10 @@ async function recorrido(browser, ancho) {
   const errores = [];
   page.on('console', m => { if (m.type() === 'error' && !/favicon|ERR_BLOCKED|googletag|analytics|adsbygoogle|Failed to load resource/i.test(m.text())) errores.push(m.text().slice(0, 200)); });
   page.on('pageerror', e => errores.push('pageerror: ' + String(e.message).slice(0, 200)));
-  const ir = async (url) => { await page.goto(ORIGEN + url, { waitUntil: 'domcontentloaded', timeout: 60000 }); await catalogoListo(page); };
+  // La web hidrata el catálogo al primer toque (sin hash en la URL, por diseño: rendimiento): hasta entonces
+  // `catalogueReady` no llega nunca. Un lector lo provoca al tocar el buscador; el recorrido hace lo mismo.
+  const hidratar = async (p) => { await p.locator('[data-filter="q"]').first().focus({ timeout: 10000 }).catch(() => {}); await catalogoListo(p, { timeout: 90000 }); };
+  const ir = async (url) => { await page.goto(ORIGEN + url, { waitUntil: 'domcontentloaded', timeout: 60000 }); await hidratar(page).catch(() => mal(`${url}: el catálogo no quedó listo tras tocar el buscador`)); };
 
   let base;
   await paso('carga inicial', async () => { await ir(RUTA); base = await coherente(page, 'inicio'); });
@@ -204,14 +207,14 @@ async function recorrido(browser, ancho) {
     await page.goForward(); const adelante = await coherente(page, 'adelante');
     if (adelante.marcadas.join() !== b.marcadas.join()) mal(`adelante: ${adelante.marcadas} ≠ ${b.marcadas}`);
     const otra = await context.newPage();
-    await otra.goto(page.url(), { waitUntil: 'domcontentloaded' }); await catalogoListo(otra);
+    await otra.goto(page.url(), { waitUntil: 'domcontentloaded' }); await hidratar(otra);
     const c = await coherente(otra, 'URL compartida');
     if (c.marcadas.join() !== b.marcadas.join() || num(c.cuenta) !== num(b.cuenta)) mal(`URL compartida da ${c.marcadas} / ${c.cuenta}, no ${b.marcadas} / ${b.cuenta}`);
     await otra.close();
     await page.bringToFront(); await pausa(page, 400);
     const d = await coherente(page, 'volver a la pestaña');
     if (d.cuenta !== b.cuenta) mal(`al volver de pestaña ${d.cuenta} ≠ ${b.cuenta}`);
-    await page.reload({ waitUntil: 'domcontentloaded' }); await catalogoListo(page);
+    await page.reload({ waitUntil: 'domcontentloaded' }); await hidratar(page);
     const e = await coherente(page, 'recargar');
     if (e.marcadas.join() !== b.marcadas.join() || e.cuenta !== b.cuenta) mal(`recargar da ${e.marcadas} / ${e.cuenta}, no ${b.marcadas} / ${b.cuenta}`);
     await borrarTodo(page); await coherente(page, 'limpio tras historial');
