@@ -1090,7 +1090,7 @@ class Cesion:
             self.mirado = ahora
             self.cedido = self.esperando()
             if self.cedido:
-                print('::notice title=Turno cedido::Hay una carga de libros esperando: se deja de consultar y se publica lo hecho.', flush=True)
+                print('::notice title=Turno cedido::Hay una carga de libros esperando: se deja de consultar y se guarda lo hecho.', flush=True)
         return self.cedido
 
 
@@ -1947,6 +1947,8 @@ def precios_job(*, publish=False):
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     # A salvo antes de construir: si el montaje o la CI fallan, la carga siguiente lo recupera con carry.
     saved = save_checkpoint(day)
+    if CEDER['si']():
+        return guardado_para_la_carga('Precios Amazon', saved)
     follow_main()
     return assemble({'new_books': [], 'updated_books': [], 'stats': {'accepted': 0, 'fuente': PRECIOS_FUENTE}},
                     changed=True, checkpoint=saved)
@@ -1963,6 +1965,14 @@ def sinopsis_del_job(config):
         git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
         return [('sinopsis', exc)]
     return []
+
+
+def guardado_para_la_carga(job, saved):
+    """Con una carga de libros esperando el turno no se monta ni se publica aquí: montar, probar y abrir la PR ocupa
+    más de una hora (25/12/2026, run 51734572705: cedió a las 07:48 y soltó el turno a las 08:54). Los datos ya están
+    en su punto de guardado y la carga los traslada, como cualquier lote suyo."""
+    print(f'::notice title=Turno cedido::{job}: datos en {saved}, sin PR; los traslada la carga que espera.', flush=True)
+    return saved
 
 
 def autores_job(*, publish=False):
@@ -1989,6 +1999,8 @@ def autores_job(*, publish=False):
         return None
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     saved = save_checkpoint(day)
+    if CEDER['si']():
+        return guardado_para_la_carga('Autores pendientes', saved)
     follow_main()
     return assemble({'new_books': [], 'updated_books': [], 'stats': {'accepted': 0, 'fuente': AUTORES_FUENTE}},
                     changed=True, checkpoint=saved)
