@@ -174,6 +174,10 @@ def _collective(name: str) -> str:
 # dos; quien entraba en una no veía los libros de la otra. Lista cerrada y comprobada libro a libro: quitar iniciales
 # por regla juntaría a James Robinson (cómic) con James A. Robinson (economía). Grafía que se muestra: variantes.
 AUTORES_UNIFICADOS = {
+    'Guy Winch': ('Guy Winch Ph.D.',),
+    'Josep Lluís Berdonces': ('Dr Josep Lluis Berdonces',),
+    'Gareth Moore': ('Dr. Gareth Moore',),
+    'Susana Ubierna': ('Dra. Susana Ubierna',),
     'Alana S. Portero': ('Alana Portero',),
     'Alba Quintas Garciandia': ('Alba Quintas',),
     'Alejandro Páez Varela': ('Alejandro Pez Varela',),
@@ -275,8 +279,13 @@ AUTORES_UNIFICADOS = {
 _AUTOR_UNIFICADO = {_fold(v): nombre for nombre, variantes in AUTORES_UNIFICADOS.items() for v in variantes}
 
 
+_TRATAMIENTO = re.compile(r"^sra?\.? (?=\S+ \S)", re.IGNORECASE)
+
+
 def _persona_unica(name: str) -> str:
-    """La grafía de `AUTORES_UNIFICADOS` si la firma es una de sus variantes; si no, la firma tal cual."""
+    """La grafía de `AUTORES_UNIFICADOS` si la firma es una de sus variantes; si no, la firma sin el «Sr»/«Sra» que pone
+    Amazon en la autoedición («Sr Edel Díaz Llerena»). «Dr.» no se quita: hay autores que firman así."""
+    name = _TRATAMIENTO.sub("", name)
     return _AUTOR_UNIFICADO.get(_fold(name), name)
 
 
