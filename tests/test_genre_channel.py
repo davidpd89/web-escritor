@@ -29,10 +29,11 @@ def test_genre_beats_theme():
     assert got["id"] == "fantasia"
 
 
-def test_web_category_beats_old_labels():
-    # La ficha enlaza el canal donde el bot publica el libro: el de su categoría principal de la web.
-    got = B.genre_channel([cat("fantasia")], CONFIG, rutas=[("novela", "terror", "")])
-    assert got["id"] == "terror"
+def test_web_category_needs_the_book_genre():
+    # La ficha enlaza el canal donde el bot publica el libro: el de su categoría de la web si su género la respalda.
+    rutas = [("novela", "terror", "")]
+    assert B.genre_channel([cat("fantasia"), cat("terror")], CONFIG, rutas=rutas)["id"] == "terror"
+    assert B.genre_channel([cat("fantasia")], CONFIG, rutas=rutas)["id"] == "fantasia"
 
 
 def test_order_of_genres_decides_and_is_stable():
