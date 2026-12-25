@@ -35,6 +35,8 @@ DAYTIME_OK = {"radar-clock-refresh.yml", "reading-catalogue-sync.yml", "reading-
              "reading-catalogue-reaper.yml",
              # deploy-pages: el despliegue diario cambia de fecha a medianoche de Madrid (22-23 UTC).
              "deploy-pages.yml",
+             # despliegue-pendiente: despacha Deploy Pages si main va por delante; cada 10 min como red (26/12).
+             "despliegue-pendiente.yml",
              # merge-controller (ADR 0008): la fusión en serie tiene que avanzar también de día; pasada de 5 min.
              "merge-controller.yml",
              # empleados-latido: el pulso de procesos (racha de rojos en main, PR atascadas) corre cada hora; es su función.

@@ -1,0 +1,51 @@
+name: Despliegue pendiente
+
+# 26/12: lo fusionado en main tardaba de mediana 50 min y hasta 5 h en publicarse (7 días, 527 commits): el cron 17,47
+# de Deploy Pages se perdía y el push no despliega (23/12, 58 pushes al día). Este workflow de segundos despacha Deploy
+# Pages cuando main va por delante de lo desplegado (scripts/despliegue_pendiente.py decide). Agrupa fusiones
+# seguidas: si ya hay un despliegue de la punta en vuelo no hace nada, y uno nuevo sustituye al pendiente en el grupo
+# `pages-build` (sin cancelar el que corre): nunca dos a la vez ni uno por fusión.
+# Disparos: cada push a main (las fusiones las hace la cuenta de David, así que el push sí dispara workflows) y cada
+# 10 min como red por si GitHub pierde un push o la decisión falló; minutos sin :00 ni :30 (23/12).
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '4,14,24,34,44,54 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Uno a la vez y sin cancelar: el que corre espera a ver en cola el run que despachó, así el siguiente lo ve en vuelo
+# y no despacha otro. De los que esperan solo queda el más nuevo.
+concurrency:
+  group: despliegue-pendiente
+  cancel-in-progress: false
+
+jobs:
+  despachar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: read
+      actions: write  # gh workflow run deploy-pages.yml
+    steps:
+      - name: Checkout (main, solo árboles)
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/despliegue_pendiente.py
+            /scripts/gh_listas.py
+            /scripts/git_estado.py
+
+      - name: Despachar Deploy Pages si main va por delante
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: python scripts/despliegue_pendiente.py despachar --repo "$GITHUB_REPOSITORY" | tee -a "$GITHUB_STEP_SUMMARY"
