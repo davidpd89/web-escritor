@@ -58,7 +58,7 @@ class HiloTest(unittest.TestCase):
     def crear(self, leer, cola, registro=None, espera=(0.01, 0.01)):
         self.guardado = {}
         f = planas.FichasPlanas(leer, lambda data, vistos, ahora: [b for b in cola if b['id'] not in vistos],
-                                lambda: dict(registro or {}), self.guardado.update, ZoneInfo('Europe/Madrid'), espera=espera)
+                                lambda: dict(registro or {}), self.guardado.update, ZoneInfo('Europe/Madrid'), espera=espera, ritmo=(0.01, 0.02))
         self.addCleanup(f.terminar)
         return f
 
@@ -86,6 +86,7 @@ class HiloTest(unittest.TestCase):
         f.actualizar({}, {})
         self.esperar(lambda: len(pedidos) == 1 and not f.activa)
         self.esperar(lambda: f.leidas == 2)
+        self.assertEqual(f.despacio, 0.02, 'dos frenos: la pausa se dobla y sigue pidiendo más despacio aunque Amazon ya responda')
         self.assertEqual(pedidos, ['a', 'a', 'a', 'b'])
         self.assertEqual({r['estado'] for r in f.vistas().values()}, {'ok'})
         seguir.set()
