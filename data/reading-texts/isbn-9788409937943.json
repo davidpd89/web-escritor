@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Daniel Cid firma Tres procesos de demolición como una obra breve de 151 páginas dentro de la narrativa contemporánea en castellano. Resulta adecuada para lectores adultos que prefieren piezas concisas y editadas por La Flauta del Artificiero.",
+      "texto": "Rafa al jubilarse, Helena convertida en protagonista de su novela y Lidia reaparecida desde el instituto forman el triángulo de Daniel Cid. Quien busca ficción literaria sobre amor tardío y soledad encuentra aquí tres trayectorias cruzadas en 151 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kindle y tapa blanda conviven en la oferta de Tres procesos de demolición, con 151 páginas registradas para la edición impresa de La Flauta del Artificiero. La edición física figura como Tapa blanda · La Flauta del Artificiero, publicada el 27 de noviembre de 2026. Quien busque lectura digital cuenta con Kindle, mientras que la versión en papel concentra el dato de paginación.",
+      "modulo": "encaje_documentado",
+      "texto": "Muerte, dolor y duelo sitúan esta novela contemporánea junto al trabajo rechazado por Rafa y un accidente que altera sus planes. Estuvo en el nº 75 de Ficción sobre muerte, dolor y duelo el 24 de diciembre de 2026.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Maldita Novela (El Día Siguiente) también gira en torno a un manuscrito, mientras aquí Helena pasa a protagonizar su propia novela. Esa metaficción se combina en Tres procesos de demolición con el reencuentro de Rafa y Lidia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786075842080"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71a7d412377a4b0b",
-  "origen": "gemini-web"
+  "fuente_hash": "2c674d2ed1c591b3",
+  "origen": "meta-web"
 }

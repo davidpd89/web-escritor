@@ -1,31 +1,38 @@
 {
   "id": "isbn-9791370205836",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Justa y Rufina o la reina poeta Itimad articulan una lectura de historia de Sevilla en primera persona pensada para quien busca testimonios de época. Ignacio Perez Cornejo enlaza la Híspalis romana con la ocupación napoleónica mediante voces que vivieron cada tramo.",
+      "texto": "Justa y Rufina, la reina poeta Itimad y la Sevilla del Siglo de Oro aparecen contados desde sus protagonistas. Ignacio Perez Cornejo recorre de la Híspalis romana a la Sevilla contemporánea en 240 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Reyes musulmanes, intrigas palaciegas, Edad Media y ocupación napoleónica se suceden en relatos con detalles históricos. Nombres y monumentos actuales sirven de puerta a episodios de poder, fe y conquistas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Almuzara publica Historia de Sevilla en primera persona en tapa blanda, con 240 páginas en castellano. La ficha de la edición fija su publicación el 19 de enero de 2027 sin otras variantes.",
+      "modulo": "lecturas_afines",
+      "texto": "Cesar La conquista de la eternidad, de Alberto Angela, se centra en la odisea de un general romano. Historia de Sevilla en primera persona reparte el foco entre muchas voces sevillanas de épocas distintas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410944329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0be99b3b80ff81c",
-  "origen": "gemini-web"
+  "fuente_hash": "4e45b16fb79cdb26",
+  "origen": "meta-web"
 }

@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando Cepeda Juárez publica La deuda de origen en 161 páginas, incluida por la editorial en misterio. Esa extensión breve dentro del misterio marca su encaje para una lectura concentrada de este autor.",
+      "texto": "Valeria Ortega hereda de su padre algo más que una historia familiar: silencios, documentos y una red de intereses. Con 161 páginas, Fernando Cepeda Juárez plantea un suspense de secretos generacionales junto a Adrián.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Suspense y thriller psicológico se apoyan en lealtades y revelaciones sobre decisiones del pasado. La deuda del título no se paga con dinero, sino con decisiones, y eso desplaza el conflicto hacia la familia de Valeria Ortega.",
+      "evidencias": [
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando cierro los ojos comparte autor, Fernando Cepeda Juárez, y también se incluye en misterio, aunque su extensión es mayor que las 161 páginas de La deuda de origen. El peso de la firma suma aventuras al misterio, una combinación distinta.",
+      "texto": "Cuando cierro los ojos, de Fernando Cepeda Juárez, se anuncia con una pregunta sobre lo hecho mientras se duerme y descubierto al despertar; La deuda de origen se centra en el legado paterno de Valeria Ortega. Antología del recuerdo: Rima y prosa cambia la novela de suspense por piezas en rima y prosa.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9786076806685",
-        "isbn-9786076805138"
+        "isbn-9786076805534",
+        "isbn-9786076803820"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f25470407a53a46a",
+  "fuente_hash": "ced366b8cd3cf3b4",
   "origen": "meta-web"
 }

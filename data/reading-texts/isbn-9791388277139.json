@@ -3,30 +3,39 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "encaje_documentado",
-      "texto": "Paedyn Gray vuelve para casarse con Kitt, hijo del rey que mató, y superar nuevas Pruebas que la colocarían en el trono de Ilya. Como reina podría unir el reino para que los vulgares vivan sin miedo, mientras Kai Azer la reclama desafiando a su rey en 656 páginas.",
+      "modulo": "para_quien",
+      "texto": "Paedyn Gray regresa a Ilya ante la posibilidad de convertirse en reina mediante su matrimonio con Kitt. Esta historia juvenil de fantasía romántica combina las consecuencias de una rebelión con el conflicto sentimental entre Paedyn y Kai Azer. Las nuevas Pruebas para acceder al trono y la posibilidad de una traición condicionan las decisiones de los protagonistas.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El posible matrimonio de Paedyn Gray con Kitt plantea un conflicto entre estabilidad política, sacrificio personal y sentimientos románticos. Convertirse en reina permitiría a Paedyn intentar cambiar la situación de quienes carecen de poderes en Ilya. Mientras ella afronta nuevas Pruebas, Kai Azer considera desafiar a su rey por la relación que mantiene con Paedyn.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Alfaguara publica esta versión Pae & Kai en tapa dura el 26 de noviembre de 2026, con 656 páginas, capítulo extra «Felices plagas» y entrevista a Lauren Roberts. Añade cubierta ilustrada nueva, interiores rediseñados, guardas a todo color, firmas de Paedyn y Kai, cinco ilustraciones y cantos tintados puzle.",
+      "texto": "El capítulo adicional Felices plagas y una entrevista a Lauren Roberts distinguen esta edición especial Pae & Kai de Alfaguara. Incluye además cinco ilustraciones, firmas de los protagonistas, guardas a color y una cubierta renovada. Los cantos tintados forman una composición conjunta con los de las otras dos entregas de la trilogía.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Reckless (edición especial Pae & Kai) (Saga Powerless 2) (Sin límites) deja a Kai persiguiendo a Paedyn para llevarla ante la justicia. Fearless la coloca ante el compromiso con Kitt y el trono.",
+      "texto": "Reckless (edición especial Pae & Kai) (Saga Powerless 2) (Sin límites) y Powerless (edición especial Pae & Kai) (Saga Powerless 1) (Sin límites) comparten con Fearless la colección dedicada a Paedyn y Kai. Los títulos identifican las entregas con los números 2, 1 y 3, respectivamente. Fearless se diferencia por añadir el capítulo Felices plagas y una entrevista a Lauren Roberts.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388277122",
@@ -34,11 +43,8 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: título: «El título lo identifica» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "1198ffd18b48ee5c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,28 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blake Logan y Wyatt Graham protagonizan una historia de segundas oportunidades sentimentales y convivencia forzosa en el lago Tahoe. Love Song (edición en tapa dura con cantos pintados): La siguiente generación de Kiss Me, de la serie Off Campus (WonderLove) pertenece al universo de Off Campus y se centra en personajes de su siguiente generación.",
+      "texto": "Blake Logan y Wyatt Graham comparten casa en el lago Tahoe durante el verano tras una infidelidad y un bloqueo creativo. Elle Kennedy retoma a la siguiente generación de Kiss Me, de la serie Off Campus, con un primer amor pendiente.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La ruptura de Blake Logan tras una infidelidad y el bloqueo musical de Wyatt Graham provocan su regreso a una casa familiar compartida. La historia utiliza la convivencia durante el verano para recuperar sentimientos de juventud, conflictos pendientes y una atracción que ambos habían intentado mantener a distancia.",
+      "texto": "Convivencia forzada en una casa familiar del lago Tahoe estructura el reencuentro de Blake Logan y Wyatt Graham. Él busca canciones nuevas y ella decide su futuro, mientras la atracción anterior vuelve a plantearse.",
       "evidencias": [
-        "genero_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Cantos pintados distinguen las 480 páginas en tapa dura de Wonderbooks para el reencuentro de Blake Logan y Wyatt Graham en el lago Tahoe. Love Song (edición en tapa dura con cantos pintados): La siguiente generación de Kiss Me, de la serie Off Campus (WonderLove) también consta en tapa blanda y Kindle.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Stay. Quieto: La nueva comedia romántica de las reinas del sports romance (WonderLove) lleva la firma conjunta de Elle Kennedy y Sarina Bowen. Love Song (edición en tapa dura con cantos pintados): La siguiente generación de Kiss Me, de la serie Off Campus (WonderLove) la firma solo Elle Kennedy y pone a un músico, Wyatt Graham, en el centro masculino.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410425729"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: título: «tal como indica su título» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "lecturas_afines: repite otro bloque",
-    "faltan módulos: esta_edicion, lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "c216f80227a588ea",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

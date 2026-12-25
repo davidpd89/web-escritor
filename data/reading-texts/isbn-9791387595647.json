@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La maldición de los Wieland (THRILLER Y MISTERIO) combina suspense familiar, ambición política y dudas sobre la autenticidad de unos vídeos íntimos. Sara Sligar sitúa el conflicto en una isla de Maine, donde Clara debe enfrentarse a la exposición pública de su vida mientras Teddy prepara su candidatura al Senado.",
+      "texto": "Clara y Teddy Wieland vuelven a una isla de Maine y a la mansión Vantage Point dieciséis años después de la muerte de sus padres. Sara Sligar mezcla maldición familiar, candidatura de Teddy al Senado y vídeos íntimos filtrados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La incertidumbre sobre si unos vídeos de Clara son auténticos o deepfakes sostiene el misterio de La maldición de los Wieland (THRILLER Y MISTERIO). La trama conecta esa amenaza digital con la muerte de los padres de Clara y Teddy, los secretos de los Wieland y las consecuencias de una candidatura política.",
+      "texto": "Deepfakes o grabaciones reales: Clara no recuerda haber grabado los vídeos que aparecen en Internet. El suspense se apoya en secretos familiares, ambición política y la idea de verdad en la era digital.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "categorias"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 448 páginas de La maldición de los Wieland (THRILLER Y MISTERIO) se publican en tapa blanda bajo el sello Stefano Books. Esta edición en castellano reúne en un único volumen la historia de Clara, Teddy y la mansión familiar Vantage Point, situada en una isla de Maine.",
+      "modulo": "lecturas_afines",
+      "texto": "Muerte bajo el muérdago: Un misterio para Jane Wunderly sitúa una mansión con secretos en la década de 1920 y en vacaciones navideñas. La maldición de los Wieland (THRILLER Y MISTERIO) traslada la mansión a Maine y suma paparazzi, Senado y deepfakes.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388136443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b82302fdc1a6c02c",
-  "origen": "copilot-web"
+  "fuente_hash": "25b64bff0490e72a",
+  "origen": "meta-web"
 }

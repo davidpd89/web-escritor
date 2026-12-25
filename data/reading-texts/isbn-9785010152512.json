@@ -1,0 +1,33 @@
+{
+  "id": "isbn-9785010152512",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "628 páginas de S. Shtemenko en Editorial Progreso lo sitúan en historia, con la indicación Libro primero. Quien busca un volumen histórico extenso en castellano encuentra esa extensión y esa división en libros.",
+      "evidencias": [
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Armada soviética en la guerra 1941-1945: Con una introducción crítica, de N. Kuznetsov, aparece entre sus afines. Ese título delimita 1941-1945, mientras El Estado Mayor General soviético durante la guerra: Libro primero. Con una introducción crítica se presenta como Libro primero y alcanza 628 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9785010152307"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "dd5d945a4562ffdc",
+  "origen": "meta-web"
+}

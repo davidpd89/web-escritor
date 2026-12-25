@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sheila Fitzpatrick firma El informante, un texto de historia de 104 páginas publicado por Siglo XXI de España Editores. Su brevedad lo diferencia de un tratado histórico extenso y lo deja como lectura adulta concentrada. El título pone el foco en la figura del informante.",
+      "texto": "La Rusia de Stalin se examina aquí desde el informante que reportaba a la policía secreta. Sheila Fitzpatrick interesa a quien pregunta cómo conocía el poder el ánimo de la gente común en tiendas, fábricas y universidades.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "104 páginas suma El informante en tapa blanda, con Kindle como alternativa digital. Siglo XXI de España Editores, S.a. firma la edición en castellano de Sheila Fitzpatrick. No consta audiolibro ni tapa dura entre los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Denuncias capaces de provocar interrogatorios o deportaciones conviven con dudas sobre si la vigilancia era infalible. El enfoque baja a colas, cafeterías y pasillos para ver qué riesgos asumían los ciudadanos en su vida diaria.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el punto de mira: La maquinaria de vigilancia del franquismo estudia el espionaje bajo Franco, mientras El informante se sitúa en la Rusia de Stalin. Ambos miran redes de control, pero cambian el régimen, el país y el papel del infiltrado entre vecinos.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "autores"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467085327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b9112079f25b0d4",
+  "fuente_hash": "cedde060f5989a2d",
   "origen": "meta-web"
 }

@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Andrew Harlan trabaja para Eternidad, organización fundada en el siglo XXVII para comerciar entre épocas y alterar la historia humana. Isaac Asimov lo pone ante NoYs Lambent en el siglo cuatrocientos ochenta y dos.",
+      "texto": "Andrew Harlan trabaja para Eternidad, organización fundada en el siglo XXVII para alterar la historia humana. Isaac Asimov lo cuenta en 288 páginas de Debolsillo, entre space opera y clásicos.",
       "evidencias": [
         "sinopsis_editorial",
         "autores",
+        "numero_paginas",
+        "editorial",
         "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Emisarios al pasado y al futuro integran Eternidad tras dejar de lado sus propias vidas. Harlan y NoYs Lambent huyen entre siglos de una burocracia todopoderosa, incluso si deben destruir Eternidad.",
+      "texto": "NoYs Lambent, una no-eterna del siglo cuatrocientos ochenta y dos, cambia la vida de Harlan. La huida entre siglos frente a una burocracia todopoderosa sostiene el conflicto temporal.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Propios Dioses, de Isaac Asimov, parte de un universo paralelo que intercambia materia. El Fin de la Eternidad se separa por sus viajes temporales y por la organización Eternidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786287897472",
+        "isbn-9788498891577"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b61410df660267d",
+  "fuente_hash": "dd42e0e535df18dd",
   "origen": "meta-web"
 }

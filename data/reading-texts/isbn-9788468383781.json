@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gato Mi acompaña a Mat en una colección infantil destinada a quienes empiezan a leer. MATNÍFICO: Un gato hechizado: 2 (PRIMEROS LECTORES. MATNÍFICO) utiliza letra ligada, rimas y juegos de palabras para apoyar la comprensión. El título lo identifica como el n.º 2 de MATNÍFICO.",
+      "texto": "Mat y su gato Mi protagonizan esta segunda entrega de PRIMEROS LECTORES. MATNÍFICO, pensada para quien empieza a leer historias seguidas. Sus 52 páginas y la letra ligada sitúan la lectura en una etapa inicial, con aventuras breves entre niño y gato.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La lectura de MATNÍFICO: Un gato hechizado: 2 (PRIMEROS LECTORES. MATNÍFICO) permite trabajar palabras escritas con letra ligada. Las rimas ayudan a reconocer semejanzas sonoras y los juegos de palabras introducen relaciones entre términos. Las aventuras de Mat y Mi proporcionan el contexto narrativo para practicar la comprensión.",
+      "texto": "Los juegos de palabras y las rimas forman parte del texto de M. Carme Roca y sirven para trabajar la comprensión mientras se sigue a Mat y Mi. La lectura avanza apoyándose en esos recursos sonoros, no en capítulos largos.",
       "evidencias": [
-        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 52 páginas de MATNÍFICO: Un gato hechizado: 2 (PRIMEROS LECTORES. MATNÍFICO) están encuadernadas en tapa blanda. Edebé publica esta edición de M. Carme Roca en castellano el 20 de enero de 2027. El volumen incorpora letra ligada y recursos de lectura basados en rimas.",
+      "modulo": "lecturas_afines",
+      "texto": "Murray el pirata: 3 (¡Murray y bun!) también es una entrega numerada de una serie infantil, como este volumen 2 de Mat. Aquí el centro es la relación de Mat con Mi y el uso de letra ligada con rimas, un apoyo lector que define la colección de Edebé.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788468377186"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: «mochila» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "8706e6693f30bcce",
-  "origen": "copilot-web"
+  "fuente_hash": "c34c6c7722a1d1d1",
+  "origen": "meta-web"
 }

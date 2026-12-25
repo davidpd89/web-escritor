@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El espacio quebrado del hogar, de Josep E Corbi, pertenece a la filosofía y al ensayo. El título sitúa el hogar en el centro de su planteamiento, mientras que su clasificación editorial lo vincula al pensamiento filosófico. Sus 448 páginas corresponden a una obra extensa dentro de este ámbito.",
+      "texto": "Josep E Corbi pregunta si cabe un hogar como espacio de confianza en un universo tecnológicamente desarrollado. Son 448 páginas de filosofía sobre habitar este mundo concreto, no otro posible.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El espacio quebrado del hogar reúne 448 páginas en un volumen de tapa blanda publicado por KRK Ediciones. La obra de Josep E Corbi está escrita en castellano y pertenece al ámbito de la filosofía y el ensayo. Su edición impresa concentra en esa extensión el contenido de la obra.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Josep E Corbi parte de una distinción sencilla: estar en el mundo no equivale a habitarlo, porque el mundo que toca vivir es concreto y no otro imaginado. En un entorno tecnológicamente desarrollado, la confianza necesaria para abrirse a él se quiebra a menudo, y el hogar queda reducido a castillo o trinchera. La pregunta que recorre las 448 páginas es si todavía cabe rescatar un espacio doméstico de confianza desde esa fractura.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los míos, lo primero: El arte de construir una vida en común (Claves) también pone el hogar en el centro, desde construir vida en común. El espacio quebrado del hogar lo piensa como confianza dañada por la tecnología.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "categorias"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788432176029"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3401a385ae502ca",
-  "origen": "copilot-web"
+  "fuente_hash": "e87b7374fbf31d3a",
+  "origen": "meta-web"
 }

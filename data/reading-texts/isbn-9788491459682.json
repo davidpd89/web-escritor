@@ -4,42 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuarenta y ocho páginas de retos directos convierten este título en una propuesta para infancia que disfruta con libros participativos y bromas físicas. El propio volumen interpela al lector como rival desde el inicio.",
+      "texto": "Howard Calvert convierte el álbum en contrincante que habla, provoca y reta página a página. Sus 48 páginas reúnen humor y desafíos para responder actuando, no solo leyendo una historia.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Howard Calvert articula la lectura como un pulso de pruebas de observación, voz, cuerpo e imaginación junto a trampas visuales. Cada página plantea un desafío concreto que exige reaccionar en lugar de limitarse a escuchar.",
+      "texto": "Cada página plantea una prueba distinta: mirar con atención, usar la voz, mover el cuerpo o imaginar una respuesta. Las trampas visuales hacen que convenga revisar la instrucción antes de actuar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Picarona publica Gana a este libro (ÁLBUMES ILUSTRADOS) —ISBN 9788491459682, fecha prevista 18 de enero de 2027— en tapa dura y 48 páginas en castellano, catalogado en Infantil y juvenil. Solo figura esta edición rígida, sin alternativa en tapa blanda, Kindle ni audiolibro. Como el juego depende de desafíos visuales, trampas en página y retos físicos encadenados, la lectura queda ligada a ese único soporte impreso.",
+      "modulo": "lecturas_afines",
+      "texto": "Mi primer Mortadelo y Filemón - ¡Detectives del montón! sigue casos de Mortadelo y Filemón en cómic. Gana a este libro (ÁLBUMES ILUSTRADOS) pone en cambio al lector contra el propio álbum mediante desafíos directos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "categorias",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788402432148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e9f589b27d95cfc",
-  "origen": "gemini-web"
+  "fuente_hash": "a5d8db56c598c1fe",
+  "origen": "meta-web"
 }

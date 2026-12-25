@@ -4,36 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marc spector: caballero luna 01 está pensado para lectores de cómic interesados en Marc Spector y Caballero Luna. La obra de Jed Mackay y Devmalya Pramanik lleva el número 01 en su título, lo que permite identificar esta entrega dentro de las publicaciones de Panini Marvel.",
+      "texto": "Marc Spector, antes Vengador, Puño de Khonshu y vaquero de Karnak, aparece secuestrado y herido como un animal en una trampa. Jed Mackay lo obliga a enfrentarse a sus peores temores sin aclarar al principio quién lo atrapó ni por qué.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El formato Bunko de Marc spector: caballero luna 01 corresponde a una edición de tapa blanda de 120 páginas. Panini Marvel publica este volumen de Jed Mackay y Devmalya Pramanik en castellano, con fecha del 21 de enero de 2027 e ISBN 9791370581398.",
+      "modulo": "encaje_documentado",
+      "texto": "Panini Marvel recoge Marc Spector: Moon Knight 1-5 en 120 páginas escritas por Jed Mackay y dibujadas por Devmalya Pramanik. Marc, que ha sido Vengador, Puño de Khonshu y vaquero de Karnak, aparece secuestrado y herido, y el tomo gira sobre quién lo atrapó, por qué y qué temores lo asaltan en la trampa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Marvel premiere. Los vengadores de jed mackay 03: caza sangrienta comparte con Marc spector: caballero luna 01 la autoría de Jed Mackay y su vinculación con los cómics de Marvel. La primera obra se identifica como una entrega de Los vengadores relacionada con Caza sangrienta, mientras la segunda se centra en Marc Spector y Caballero Luna y lleva el número 01.",
+      "texto": "Marvel premiere. Los vengadores de jed mackay 03: caza sangrienta reúne The Avengers 12-16 con Francesco Mortarino y C.f. Villa junto a Jed Mackay. Allí el protagonismo es del equipo; aquí Mackay deja a Marc Spector solo y secuestrado en 120 páginas, tras haber sido Vengador y Puño de Khonshu, enfrentado a sus peores temores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9791370584542"
@@ -42,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be5175c426147a93",
-  "origen": "copilot-web"
+  "fuente_hash": "58152339f478ea6e",
+  "origen": "meta-web"
 }

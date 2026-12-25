@@ -4,30 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio Wollstein mueve sus poemas entre palabra y silencio, del desvelo de «Tu voluntad» a la canción de cuna de «Esta noche». Deseo, fragilidad y esperanza aparecen junto a memoria social en 148 páginas.",
+      "texto": "Antonio Wollstein escribe sobre palabra y silencio entre lo íntimo y lo colectivo. Los poemas pasan del desvelo nocturno de «Tu voluntad» a la canción de cuna de «Esta noche», con deseo, fragilidad y esperanza.",
       "evidencias": [
         "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Palabra y silencio ordenan 148 páginas donde Antonio Wollstein cruza lo íntimo con lo colectivo, memoria social con reflejo del yo. El recorrido va del desvelo nocturno de «Tu voluntad» a la canción de cuna de «Esta noche», pasando por deseo, fragilidad, esperanza, belleza y desgarro. Luis Luna firma el prólogo de un poemario clasificado como Poesía, sin trama narrativa que seguir entre poema y poema.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Maluma publica Detrás del nombre en tapa blanda y castellano. Consta de 148 páginas, con prólogo de Luis Luna y poemas como «Tu voluntad» y «Esta noche».",
+      "evidencias": [
+        "editorial",
+        "titulo",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Luis Luna prologa los poemas de Antonio Wollstein publicados por Editorial Maluma el 30 de noviembre de 2026. Detrás del nombre reúne en castellano el arco de «Tu voluntad» a «Esta noche» en 148 páginas.",
+      "modulo": "lecturas_afines",
+      "texto": "La calma del volcán, de Viña Machado, se centra en deseo, ausencia y huella de lo que no pudo ser. Detrás del nombre amplía el foco hacia memoria social y silencio, además del deseo y la fragilidad.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "titulo",
-        "numero_paginas"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786287832510"
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: repite otro bloque",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "b6d3166285e29a2a",
   "origen": "meta-web"

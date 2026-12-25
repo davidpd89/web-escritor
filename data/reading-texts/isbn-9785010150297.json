@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El recorrido vital de Mijaíl Kalinin da forma a Mijaíl Kalinin: Relato biográfico, de V. Uspenski. Se ajusta a quienes buscan biografías y memorias vinculadas con la historia, en un volumen de 328 páginas.",
+      "texto": "Tver y San Petersburgo marcan el paso de Mijaíl Kalinin de campesino y obrero metalúrgico a revolucionario bolchevique. V. Uspenski escribe un relato biográfico novelado para adultos, en 328 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Progreso reúne 328 páginas en Tapa blanda para Mijaíl Kalinin: Relato biográfico y también distribuye el título en Kindle. La edición impresa ofrece el texto en castellano en encuadernación rústica, y la digital permite acceder al mismo relato sin papel.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Entre 1919 y 1946, Mijaíl Kalinin ocupó la jefatura nominal soviética tras presidir órganos centrales del Estado. El relato sigue antes su origen campesino en Tver y su etapa como metalúrgico en San Petersburgo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Stalin: Una biografía usa archivos desclasificados tras la disolución de la Unión Soviética y treinta años de investigación de Robert Service. Mijaíl Kalinin: Relato biográfico es en cambio un relato novelado para gran público sobre el jefe nominal entre 1919 y 1946.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788432322143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78406d7c18c3cf05",
-  "origen": "gemini-web"
+  "fuente_hash": "a8099cf0600b5809",
+  "origen": "meta-web"
 }

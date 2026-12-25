@@ -4,27 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quince piezas breves en 88 páginas llevan a Nelson Loranca del Ártico a Japón, entre dioses y guerreros. Cada relato gira en torno a algo perdido: un amor, una casa, una identidad o un recuerdo.",
+      "texto": "Quince relatos conectados por la memoria y la pérdida forman A la hora de la rata, de Nelson Loranca. La lectura combina dioses, guerreros y escenarios como el Ártico y Japón con una trama sobre un periodista que investiga la posibilidad de recuperar recuerdos de otras personas.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "titulo",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La fantasía épica se cruza aquí con un laboratorio costero donde un periodista prueba dosis capaces de hacerle vivir memorias ajenas. Esa convergencia plantea cuánto pasado merece recuperarse y qué parte de otros puede pasar a ser propia.",
+      "texto": "Un laboratorio situado junto al mar conecta las historias de A la hora de la rata mediante un procedimiento que permite experimentar memorias ajenas. Aunque Amazon lo sitúa en fantasía, su estructura de quince relatos utiliza distintas mitologías y épocas para explorar el destino, el deseo y la identidad.",
       "evidencias": [
+        "sinopsis_editorial",
         "genero_amazon",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El coleccionista de posibilidades: Relatos de memoria, azar y destino también trabaja con espacios que retienen vidas pasadas. A la hora de la rata reparte esa memoria entre quince relatos con dioses y escenarios como Japón, frente al azar y el destino anunciados en el otro título.",
+      "texto": "El coleccionista de posibilidades: Relatos de memoria, azar y destino comparte con A la hora de la rata el interés por las huellas que deja el pasado. En el primero, los espacios conservan rastros de quienes los habitaron; Nelson Loranca desarrolla, en cambio, una conexión entre quince historias mediante la recuperación de recuerdos ajenos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
+        "autores",
         "titulo"
       ],
       "enlaces": [
@@ -35,5 +38,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "153ddcb8566ec49a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

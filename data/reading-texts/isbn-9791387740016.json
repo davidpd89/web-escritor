@@ -4,35 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de Carlos Giménez interesados en recuerdos, humor y crítica social contados en viñetas. Quien busque una aventura con trama continua encontrará en cambio un recorrido imaginado por su barrio y su universo interior.",
+      "texto": "Carlos Giménez convierte las calles de su barrio en el punto de partida para examinar su manera de crear historietas. Paseo conmigo mismo se centra en la memoria personal, la imaginación y la transformación de experiencias cotidianas en viñetas. Su enfoque introspectivo, acompañado de humor y crítica social, sitúa la lectura en el terreno del cómic de autor para adultos.",
       "evidencias": [
         "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura conceptual construida desde calles conocidas, esquinas y puertas a la imaginación del autor. Las 128 páginas alternan memoria, intuiciones, sátira y reflexión sobre cómo la experiencia se transforma en viñetas.",
+      "texto": "El recorrido imaginario de Carlos Giménez por su barrio organiza un cómic centrado en su propio proceso creativo. Cada espacio urbano sirve para relacionar recuerdos, observaciones y reflexiones sobre el dibujo y la narración gráfica. La obra combina autobiografía conceptual, sátira y crítica social sin depender de una aventura protagonizada por personajes ficticios.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 128 páginas se prestan a hojear las viñetas con calma y a conservar el volumen en la estantería. En Kindle, el mismo cómic se lleva en un dispositivo ligero para leer fuera de casa.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con 36-39: Malos tiempos: Edición total, también de Carlos Giménez, aunque aquí el centro es su mirada actual sobre el barrio y su proceso creativo. España una, grande y libre (edición total) permite contrastarlo con otra obra suya de tono satírico y social.",
+      "texto": "España una, grande y libre (edición total) comparte con Paseo conmigo mismo la autoría de Carlos Giménez y su pertenencia al ámbito de la historieta española. La diferencia documentada está en el enfoque de Paseo conmigo mismo: utiliza un recorrido imaginario por su barrio para explorar recuerdos y mecanismos de creación gráfica. 36-39: Malos tiempos: Edición total es otra obra de Carlos Giménez con la que situar su producción.",
       "evidencias": [
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387740245",
@@ -42,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04a3d99c663226e0",
-  "origen": "meta-web"
+  "fuente_hash": "febe9898dae7510d",
+  "origen": "copilot-web"
 }

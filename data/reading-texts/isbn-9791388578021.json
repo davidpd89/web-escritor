@@ -4,31 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la literatura clásica y en la composición poética mediante endecasílabos. Encaja menos con quienes prefieren leer los clásicos en prosa o buscan una primera aproximación breve a estas obras.",
+      "texto": "Ángel Hernández Expósito acerca a Cervantes mediante cuartetos de versos de once sílabas, con asonancia en los pares. Don quijote en endecasílabos Tomo I suma 416 páginas para leerlo en verso y tono coloquial.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores",
         "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Don quijote en endecasílabos Tomo I se presenta en tapa blanda, con 416 páginas en castellano. Por su extensión y composición en verso, el ejemplar impreso permite repartir la lectura en varias sesiones, marcar pasajes y examinar la métrica sobre el papel. La encuadernación flexible resulta práctica para alternar la lectura en casa con los desplazamientos, aunque sus 416 páginas hacen que sea un volumen de cierta extensión.",
+      "modulo": "encaje_documentado",
+      "texto": "De principio a fin, el tono coloquial busca facilitar la lectura sin responder a una estrofa clásica. Es una aproximación en verso al texto de Cervantes, no su reescritura en prosa.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y planteamiento métrico con Don quijote en endecasílabo Tomo II. Ambos títulos identifican volúmenes distintos de una misma propuesta literaria basada en los endecasílabos.",
+      "texto": "Don quijote en endecasílabo Tomo II continúa con la segunda parte y los diálogos entre caballero y escudero. Este Tomo I se queda en la primera parte vertida a endecasílabos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388578038"
@@ -37,6 +33,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c5d0b2823ad80cd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7c3a2b8a3550fe5c",
+  "origen": "meta-web"
 }

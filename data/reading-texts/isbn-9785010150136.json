@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La conquista de la independencia técnico-económica de la URSS, de V. Kasianenko, se dirige a lectores interesados en el desarrollo industrial y económico soviético. Sus 248 páginas en castellano encajan con consultas de historia económica sin exigir ficción.",
+      "texto": "V. Kasianenko explica cómo la URSS pasó de país atrasado y bloqueado a fabricar sus propias máquinas. El relato sigue el plan leninista de independencia técnica en los años veinte y treinta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kindle y tapa blanda conviven en La conquista de la independencia técnico-económica de la URSS, con la edición impresa de Editorial Progreso de 248 páginas. La referencia física fija el volumen en 248 páginas, mientras que Kindle ofrece su variante digital.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Técnica extranjera, ayuda técnica, concesiones y contratos con firmas y especialistas extranjeros forman el camino hacia la industrialización. El resultado tratado es la conversión de la URSS en gran potencia industrial.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia economica de la Europa preindustrial, de Carlo M. Cipolla, se sitúa en la Europa anterior a la industria. La conquista de la independencia técnico-económica de la URSS estudia en cambio la industrialización soviética con ayuda y concesiones extranjeras.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387592745",
+        "isbn-9788420623023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "010c05c60b5ce5b2",
-  "origen": "gemini-web"
+  "fuente_hash": "8797c38a3bb6795c",
+  "origen": "meta-web"
 }

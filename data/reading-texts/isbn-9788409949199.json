@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Como vuela el cuervo, de Enrique Armenteros Caballero, está clasificado como ensayo. Ediciones Teoclímeno publica este título de 155 páginas dentro de su oferta de no ficción, con una extensión delimitada y una presentación editorial en castellano.",
+      "texto": "Entre novela, ensayo y análisis social se mueve Enrique Armenteros Caballero, autor de Jarra Almas y La piel del hipopótamo. Quien acepte esa mezcla encontrará una carta abierta a la educación en 155 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Como vuela el cuervo puede adquirirse en tapa blanda o Kindle. La edición impresa de Ediciones Teoclímeno contiene 155 páginas en castellano y se identifica mediante el ISBN 9788409949199. Su fecha de publicación es el 27 de noviembre de 2026.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Educación, vida y muerte de quienes deciden abandonarlo antes de tiempo son los ejes declarados. La reflexión se formula en primera persona sobre quienes se quedan, sin cerrarse como tratado académico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anorexia cultural interpreta un trastorno como fenómeno cultural construido históricamente, con un enfoque analítico distinto. Como vuela el cuervo combina ese análisis social con novela y carta a la educación.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370674335"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "789ad433be00ff16",
-  "origen": "copilot-web"
+  "fuente_hash": "cf98024155dd56fd",
+  "origen": "meta-web"
 }

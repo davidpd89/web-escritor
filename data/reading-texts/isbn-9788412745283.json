@@ -1,45 +1,33 @@
 {
   "id": "isbn-9788412745283",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Humor imbécil 6 se dirige a lectores interesados en el humor presentado dentro del ámbito del cómic y la novela gráfica. No responde a la búsqueda de una novela realista ni de un ensayo sobre el humor; su título lo identifica como el n.º 6.",
+      "texto": "Sexta entrega del cómic de Daniel Torrado Medina, Humor imbécil 6 reúne 80 páginas de chistes absurdos. Su planteamiento para toda la familia lo sitúa como humor gráfico breve, con autor, ilustrador y diseño gráfico en la misma persona.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Humor imbécil 6 está disponible en tapa blanda y reúne 80 páginas en castellano. La edición de Murciégalo Ediciones ofrece un volumen físico breve, que puede guardarse junto a otros títulos del mismo autor.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ImbécilArte es la comparación más directa con Humor imbécil 6 porque ambos títulos pertenecen a Daniel Torrado Medina y se relacionan con el humor. Frente a esa referencia, Humor imbécil 6 se identifica por su numeración y por una edición de 80 páginas en tapa blanda.",
+      "texto": "ImbécilArte, también de Daniel Torrado Medina, parodia a grandes pintores y sus obras más famosas. Croqueta y empanadilla - 20ª edición (NOVELA GRAFICA), de Ana Oncina, comparte el formato gráfico, frente a los chistes absurdos de esta sexta entrega.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788412745276"
+        "isbn-9788412745276",
+        "isbn-9788418809118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "944ff1525ee790e8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5b8a6a3ee7edb36f",
+  "origen": "meta-web"
 }

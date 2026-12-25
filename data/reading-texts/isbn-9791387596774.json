@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ardnakelty, pueblecito irlandés, y la muerte de Rachel Holohan atraen a quien sigue crímenes en comunidades cerradas. Cal Hooper, exdetective retirado de Chicago, investiga entre rencores de generaciones.",
+      "texto": "Ardnakelty, pueblo irlandés remoto, ve aparecer en el río el cuerpo de Rachel Holohan. Cal Hooper, exdetective retirado de Chicago, investiga entre rencores generacionales en una novela de 560 páginas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Tana French combina el cuerpo de Rachel Holohan en el río con luchas de poder locales. La relación de Cal Hooper con Lena se resquebraja cuando un plan secreto amenaza al pueblo.",
+      "texto": "Detectives amateurs e investigadores privados conviven con ficción literaria en su clasificación de Amazon. La muerte de Rachel Holohan divide a Ardnakelty y tensa la relación de Cal Hooper con Lena.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "560 páginas en tapa blanda edita Adn Editorial Grupo Anaya, también en Kindle. El guardián se ofrece en ese impreso extenso o en Kindle.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con El lugar de los secretos (Novela negra), de Tana French, comparte autora y secreto que sacude un grupo cerrado. Aquí ese grupo es Ardnakelty y quien indaga es Cal Hooper, exdetective de Chicago.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387739553"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12d747dfad41f00a",
+  "fuente_hash": "e4c3fe7d1a8d07eb",
   "origen": "meta-web"
 }

@@ -1,34 +1,40 @@
 {
   "id": "isbn-9789659328857",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gabi recorre el estadio metropolitano en una aventura futbolística de 48 páginas editada por Fans Legacy B V. Cada entrega de esta línea cambia de protagonista y de estadio, y aquí el ancla es gabi frente a aimar o hugo.",
+      "texto": "Gabi vive su primer partido en el Estadio Metropolitano en un relato infantil de 48 páginas sobre un pequeño aficionado. Quien quiere ese estadio y esa primera entrada, con alrededores y grada, encuentra aquí el escenario exacto.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial",
-        "afines_catalogo",
+        "numero_paginas",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "La lectura avanza con Gabi desde fuera del Estadio Metropolitano hasta el rugido de la grada en día de partido. Ese trayecto permite anticipar con un niño qué se ve y se oye al entrar por primera vez.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La aventura de aimar en mendizorrotza y La aventura de hugo en el camp de mestalla forman el trío inmediato con este título. Los tres comparten aventura y fútbol, y se diferencian por la pareja protagonista-estadio: gabi y el estadio metropolitano aquí, aimar y mendizorrotza o hugo y el camp de mestalla en los otros.",
+      "texto": "La aventura de aimar en mendizorrotza comparte primer partido y pequeño aficionado, pero traslada la escena a Aimar y Mendizorrotza. ¿Dónde está la caca? cambia el juego a buscar caquitas por el mundo, sin estadio ni partido.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9789493538290",
-        "isbn-9789493538191"
+        "isbn-9788408323006"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5625a2c6130978d6",
+  "fuente_hash": "135061c1101b19bf",
   "origen": "meta-web"
 }

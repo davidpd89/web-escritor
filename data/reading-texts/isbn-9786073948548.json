@@ -4,22 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Benito Taibo firma Sherlock En Busca de Moby Dick en 296 páginas, incluido por la editorial en biografías y memorias y ensayo. Quien sigue su obra y busca ese cruce entre Sherlock y Moby Dick tiene aquí el título que lo anuncia.",
+      "texto": "Benito Taibo firma Sherlock En Busca de Moby Dick, incluido por la editorial en biografías y memorias y ensayo. Sus 296 páginas se sitúan en novela según Amazon, con esa mezcla de memoria y ensayo como rasgo propio.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Corazonadas (Ficción), también de Benito Taibo, se presenta como ficción, frente al encuadre de biografías y memorias y ensayo de Sherlock En Busca de Moby Dick. Persona normal (Ficción) mantiene esa marca de ficción en el título y no el juego con Sherlock y Moby Dick.",
+      "texto": "Persona normal (Ficción), de Benito Taibo, se presenta como ficción; Sherlock En Busca de Moby Dick consta en biografías y memorias y ensayo. Corazonadas (Ficción) comparte autor, pero este título une a Sherlock con Moby Dick en 296 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788408185369",

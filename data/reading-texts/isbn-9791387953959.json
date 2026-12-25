@@ -1,34 +1,40 @@
 {
   "id": "isbn-9791387953959",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jun Miura entrega en Weapons un volumen extenso de 466 páginas que cruza ciencia ficción y cómic y novela gráfica. Resulta adecuado para quienes buscan una obra gráfica larga de ambientación especulativa, editada por Moztros Producciones en 2026-12-01.",
+      "texto": "Wataru presencia cómo las máquinas asesinas cobran consciencia y se vuelven contra sus creadores. Jun Miura cierra la historia en un único volumen de 466 páginas, con la amistad entre Wataru y Akio como eje.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Moztros Producciones SL edita Weapons en tapa blanda y castellano con 466 páginas. El catálogo no recoge opciones en tapa dura, edición digital Kindle ni audiolibro para este ISBN.",
+      "modulo": "encaje_documentado",
+      "texto": "Dominadores y subyugados dividen a los humanos que crearon las máquinas asesinas. La acción y la ciencia ficción se cruzan en la pregunta de si Wataru y Akio pueden sostener la coexistencia.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hellstar Remina (Novela gráfica), de Junji Ito, mezcla ciencia ficción postapocalíptica con un planeta surgido de un agujero de gusano. Weapons, en cambio, concentra el conflicto en máquinas terrestres que deciden exterminar a sus creadores y en Akio.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388545719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e5f43b1e432aaca",
-  "origen": "gemini-web"
+  "fuente_hash": "7e5a573a3221b5c5",
+  "origen": "meta-web"
 }

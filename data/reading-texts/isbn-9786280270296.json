@@ -1,0 +1,34 @@
+{
+  "id": "isbn-9786280270296",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Libro II y 258 páginas sitúan a Luis Alberto Sanchez Serrano en una segunda entrega sobre santidad bajo fuego. El crisol de la mente y la soberanía moral marcan a quién busca ese planteamiento espiritual continuado.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Libro II forma parte del título de Luis Alberto Sanchez Serrano, publicado por Curator. Biografías y memorias y religión y espiritualidad son las dos adscripciones editoriales de sus 258 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    }
+  ],
+  "descartados": [
+    "temas_y_enfoque: subtítulo: «subtítulo» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
+    "faltan módulos: temas_y_enfoque"
+  ],
+  "version": 3,
+  "fuente_hash": "6ac7150c45940652",
+  "origen": "meta-web"
+}

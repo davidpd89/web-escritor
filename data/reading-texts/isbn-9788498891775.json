@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En alas de la canción: 136, de Thomas M. Disch, pertenece a la ciencia ficción para adultos. El título incorpora una referencia musical y el número 136, que permite identificar esta entrega editorial de Alamut sin establecer una posición concreta dentro de una saga narrativa.",
+      "texto": "Daniel Weinreb quiere escapar de Amesville a Nueva York para aprender a volar mediante la música. Thomas M. Disch lo coloca en unos Estados Unidos balcanizados donde el Medio Oeste persigue el pensamiento libre.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alamut edita En alas de la canción: 136 en tapa dura, con 320 páginas en castellano. Esta edición de Thomas M. Disch lleva fecha del 21 de enero de 2027 y está identificada mediante el ISBN 9788498891775.",
+      "modulo": "encaje_documentado",
+      "texto": "Volar depende aquí de la música y solo unos pocos elegidos pueden hacerlo. El recorrido de Daniel pasa por campos de trabajos forzados, mansiones de nuevos señores feudales y la gran ciudad.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984 (Platino Clásicos Ilustrados) también se presenta como una gran distopía, publicada en 1949 por George Orwell. En alas de la canción: 136 traslada el control al cristianismo fundamentalista del Medio Oeste y al deseo de Daniel de volar.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387952860"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f6dfa8b826632d9",
-  "origen": "copilot-web"
+  "fuente_hash": "7b806afe64d78331",
+  "origen": "meta-web"
 }

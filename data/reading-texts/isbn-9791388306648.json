@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Victor Bâton, un hombre sin distinción que recorre París buscando compañía, encaja con lectores atraídos por retratos de soledad urbana y humor contenidamente trágico. La trama prescinde de aventuras o giros rápidos para observar su torpeza cotidiana.",
+      "texto": "Victor Bâton deambula por París buscando amor, amistad o un vínculo fugaz en el primer libro de Emmanuel Bove. Sus 160 páginas se concentran en un hombre consciente de su insignificancia.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Emmanuel Bove construye una novela breve centrada en la fragilidad social y en el desconcierto ante normas mínimas de convivencia. El interés reside en el contraste entre el orgullo del protagonista y su insignificancia.",
+      "texto": "Mansedumbre y orgullo conviven en Victor, desconcertado por aspectos elementales de la vida. La ficción literaria avanza por encuentros y deseo de ser amado, sin una intriga de grandes acontecimientos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nórdica Libros edita Mis amigos (Otras Latitudes) en tapa blanda con 160 páginas en castellano. La ficha reúne únicamente este formato impreso dentro de la colección Otras Latitudes.",
+      "modulo": "lecturas_afines",
+      "texto": "Mala baba sitúa una amistad en crisis durante un macrofestival. Mis amigos (Otras Latitudes) acompaña en cambio a Victor Bâton en París, donde desea compañía y afecto mientras se siente insignificante.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788417417963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2763c2eb09295b8e",
-  "origen": "gemini-web"
+  "fuente_hash": "2bf1fd4822ee954e",
+  "origen": "meta-web"
 }

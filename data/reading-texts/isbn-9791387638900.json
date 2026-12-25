@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las historias ambientadas en la Edad Media son el centro de ¡Ay, mi reina!: Historias medievales (Edición Rúbrica), de Alicia Lakatos Alonso. El título introduce una figura regia y delimita el marco temporal medieval, dentro de una publicación de narrativa.",
+      "texto": "Doña Beatriz de Sabinar y Barbaletta protagoniza una historia de humor cortesano ambientada en la Hispania de principios del siglo XV. La convivencia entre la reina consorte de Bellom y una criada que habla sin demasiados filtros sostiene una narración basada en las situaciones disparatadas del castillo real.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "¡Ay, mi reina!: Historias medievales (Edición Rúbrica) tiene 414 páginas en tapa blanda. Esstudio Ediciones publica esta edición de Alicia Lakatos Alonso en castellano, con fecha editorial del 2026-12-01 e ISBN 9791387638900.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación editorial comienza a partir de 7 años, aunque ¡Ay, mi reina!: Historias medievales (Edición Rúbrica) tiene 414 páginas. El contenido presentado gira alrededor de los enfrentamientos verbales entre una reina y su criada, con un tratamiento humorístico de las relaciones de autoridad en un reino imaginario.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Bellom es un reino imaginario situado en una recreación de la Hispania medieval de principios del siglo XV. Alicia Lakatos Alonso construye la historia alrededor de Doña Beatriz de Sabinar y Barbaletta y de los personajes de su castillo, con una voz narrativa que se dirige directamente al lector y anticipa situaciones rocambolescas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mariposas blancas (Edición Rúbrica), de Carmen Tarodo de Echenique, comparte con ¡Ay, mi reina!: Historias medievales (Edición Rúbrica) la pertenencia a Edición Rúbrica. La diferencia está en el asunto anunciado: Alicia Lakatos Alonso presenta historias medievales con una referencia regia, mientras que Carmen Tarodo de Echenique utiliza las mariposas blancas como motivo de su título.",
+      "texto": "Antíoco y Seleuco: 290 (Teatro) permite comparar dos obras centradas en personajes de épocas históricas anteriores a la actualidad. La de Agustín Moreto y Cabaña es un texto dramático del Siglo de Oro español; ¡Ay, mi reina!: Historias medievales (Edición Rúbrica) presenta, en cambio, una narración humorística sobre una reina y su criada en el Bellom imaginario.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387638481"
+        "isbn-9788498168365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "047919f563518916",
+  "fuente_hash": "903372fc4a7416e0",
   "origen": "copilot-web"
 }

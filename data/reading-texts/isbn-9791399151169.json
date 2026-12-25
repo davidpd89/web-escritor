@@ -1,34 +1,33 @@
 {
   "id": "isbn-9791399151169",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Presumida se dirige al público infantil y pertenece al ámbito de los libros para niños. Sus 28 páginas permiten una lectura de extensión reducida, frente a las obras juveniles de mayor longitud. No responde a la búsqueda de una novela extensa para adultos.",
+      "texto": "Desde los 3 años, el álbum presenta a una protagonista convencida de su belleza que consulta a su espejo. Demelsa Hernández tuerce ese motivo clásico con una respuesta distinta de la esperada.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Presumida se presenta en tapa dura, con 28 páginas en castellano. La encuadernación rígida facilita conservar el libro y manejarlo durante lecturas compartidas. Su extensión permite incorporarlo a una biblioteca infantil sin ocupar el espacio de un volumen largo.",
+      "modulo": "edad_y_formato",
+      "texto": "Para lectoras y lectores desde los 3 años, el álbum suma 28 páginas en un formato de 24.4 × 21 × 1.3 cm y 200 g. El elemento distintivo es un espejo real incorporado, que conecta la pregunta de Presumida sobre la más guapa con la imagen de quien sostiene el libro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "medidas_y_peso",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Presumida puede compararse con Me llaman Caperucita, también de Demelsa Hernández. La coincidencia principal es la autoría, mientras que los títulos anuncian referentes distintos: uno utiliza el calificativo Presumida y el otro menciona a Caperucita. La comparación permite localizar otra obra de la misma autora sin asumir que ambas desarrollan el mismo argumento.",
+      "texto": "Me llaman Caperucita, también de Demelsa Hernández, remite a otra protagonista de cuento clásico. Presumida se diferencia por el espejo real incorporado y la pregunta sobre la más guapa del bosque.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788412967449"
@@ -37,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84c70356aafeaedd",
-  "origen": "copilot-web"
+  "fuente_hash": "df6eaa149cfe3898",
+  "origen": "meta-web"
 }

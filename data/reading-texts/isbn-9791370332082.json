@@ -4,36 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectura de versos románticos de Ugo Foscolo, marcados por exilios sucesivos y lealtad a la conciencia individual. A la noche vincula esa búsqueda de arraigo con belleza, ideal e Ítaca.",
+      "texto": "Con 76 páginas, A la noche reúne versos de Ugo Foscolo para quien busque poesía romántica breve centrada en un yo sin arraigo. El exilio repetido y la fidelidad a la propia conciencia marcan al autor que presenta Editorial Comares.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Temperamento tumultuoso y conciencia individual definen al autor de estos versos según la presentación editorial. Ítaca aparece como reino de la más alta poesía y hogar simbólico de apátridas.",
+      "texto": "Ítaca aparece como destino imaginado de quien vive fuera de su tierra, y esa tensión da sentido nocturno al título. Temperamento tumultuoso, belleza e ideal se cruzan en unos versos donde el hogar es búsqueda, no lugar alcanzado.",
       "evidencias": [
+        "titulo",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "76 páginas en tapa blanda reúne A la noche, de Ugo Foscolo. Editorial Comares lo publica en castellano el 1 de diciembre de 2026.",
+      "modulo": "lecturas_afines",
+      "texto": "Lorca, puño y letra: Antología poética con dibujos y páginas manuscritas del autor reúne versos, dibujos y caligrafía de Federico García Lorca. A la noche se centra en Ugo Foscolo, su exilio y su ideal de belleza.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798147437902",
+        "isbn-9788477894421"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "202833384b5f6915",
+  "fuente_hash": "fee77650389ecf73",
   "origen": "meta-web"
 }

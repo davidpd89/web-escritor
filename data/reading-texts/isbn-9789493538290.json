@@ -1,26 +1,33 @@
 {
   "id": "isbn-9789493538290",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aimar protagoniza en mendizorrotza una aventura de fútbol de 48 páginas de Fans Legacy B V. El emparejamiento de un niño con un estadio concreto define la propuesta, igual que ocurre con hugo y con gabi en los títulos vecinos.",
+      "texto": "Aimar pisa por primera vez el Estadio de Mendizorrotza en un día de partido, en 48 páginas en tapa dura. Fans Legacy B V lo sitúa en Fútbol, con los colores, los sonidos de los alrededores y el rugido de la grada.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial",
-        "afines_catalogo",
+        "numero_paginas",
+        "editorial",
         "genero_amazon"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La aventura de gabi en el estadio metropolitano comparte fórmula y extensión dentro de Fans Legacy B V, pero traslada la acción al estadio metropolitano con gabi. La aventura de hugo en el camp de mestalla hace lo propio con hugo, mientras este volumen se queda con aimar en mendizorrotza.",
+      "modulo": "como_se_utiliza",
+      "texto": "Acompañar a Aimar desde los alrededores hasta la grada marca el recorrido de La aventura de aimar en mendizorrotza. Son 48 páginas para seguir esa primera entrada al Estadio de Mendizorrotza paso a paso.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "editorial",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La aventura de gabi en el estadio metropolitano y La aventura de hugo en el camp de mestalla repiten el primer partido de un pequeño aficionado. La aventura de aimar en mendizorrotza cambia protagonista y estadio: Aimar en Mendizorrotza frente a Gabi y Hugo en sus campos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9789659328857",
@@ -30,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4f5196e6e3a4129",
+  "fuente_hash": "bc9d45ccd997a18c",
   "origen": "meta-web"
 }

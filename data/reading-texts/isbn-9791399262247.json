@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arturo y Lester Lanatta, hermanos marcados por una experiencia de infancia no compartida en palabras, centran 528 páginas de Santiago Campodónico Baca. Pintura y escritura separan sus trayectorias.",
+      "texto": "Arturo y Lester Lanatta, hermanos separados por una experiencia de infancia no compartida en palabras, sostienen la novela de Santiago Campodónico Baca. Uno alcanza reconocimiento como pintor y el otro permanece al margen como escritor.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Lester envía un manuscrito a Arturo y dice lo callado durante años entre los hermanos Lanatta, en 528 páginas de Santiago Campodónico Baca. Arturo ha alcanzado reconocimiento como pintor y Lester permanece al margen como escritor, dos trayectorias nacidas de una misma experiencia infantil. Voces y momentos distintos muestran relaciones formativas sin subrayados ni explicaciones cerradas.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
         "autores",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 15 años marca la edad recomendada para 528 páginas sobre un pasado común evitado. El manuscrito que Lester envía a Arturo pone en riesgo un equilibrio sostenido por el silencio.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Distintos momentos y voces recorren las relaciones formativas de Arturo y Lester Lanatta, unidos por una experiencia de infancia nunca compartida en palabras. Arturo pinta y obtiene reconocimiento; Lester escribe al margen del éxito, y el manuscrito que envía a su hermano rompe un equilibrio sostenido por el silencio durante años.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Después de treinta inviernos (Novela), de Gabriel R. Cañizares, sigue a Fidel Herguido atrapado por una tragedia tras dejar su pueblo. Largo das Almas: Premio Jaén de Novela 2026, de Diego Doncel, se sitúa en Lisboa bajo dictadura, lejos de los hermanos Lanatta.",
+      "texto": "Después de treinta inviernos (Novela) sigue a Fidel Herguido atrapado por una tragedia tras abandonar su pueblo. Lo que el mundo me debe: 5 (Narrativa) concentra el peso del pasado en dos hermanos, un pintor y un escritor.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370205522",
         "isbn-9791388155512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8de424799d6a7f2",
+  "fuente_hash": "e619f5ec32d33597",
   "origen": "meta-web"
 }

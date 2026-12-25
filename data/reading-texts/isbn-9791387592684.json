@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Daniel Clement regresa al monasterio de Ravenspurn en un misterio cerrado donde la muerte del novicio Bede rompe la calma de cuarenta monjes. El caso encaja con quienes buscan enigmas de entorno eclesiástico y sospechas contenidas sin giros sanguinarios. Richard Coles combina el retiro del canónigo con los enredos de su madre en Champton.",
+      "texto": "Daniel Clement vuelve a Ravenspurn, donde hizo el noviciado, tras una humillación que mantiene en secreto. Allí encuentra tensiones entre cuarenta monjes y a Bede muerto en el edificio de las turbinas, mientras en Champton su madre mueve asuntos en la tienda de ropa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La investigación parte de un accidente dudoso en el edificio de las turbinas y se apoya en la convivencia forzada de la comunidad. Su estructura privilegia la observación de rutinas y rencillas internas frente a la persecución. El tono equilibra el enigma clásico con costumbrismo parroquial.",
+      "texto": "Accidente aparente o asesinato es la duda que activa el misterio en el monasterio de Ravenspurn. La investigación de Daniel se alterna con Champton, localidad donde ejerce de párroco, y con las maniobras de su madre en torno a la tienda del pueblo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Atico de los Libros edita Muerte en el monasterio: 125 en tapa blanda con 360 páginas en castellano. No constan alternativas digitales ni de audio en la ficha, prevista para el 18 de enero de 2027.",
+      "modulo": "lecturas_afines",
+      "texto": "Muerte en la parroquia: 124, de Richard Coles, también parte de un asesinato que rompe la paz. Muerte en el monasterio: 125 traslada a Daniel Clement a Ravenspurn y al novicio Bede muerto.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387592660"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36350d4687120ad9",
-  "origen": "gemini-web"
+  "fuente_hash": "ebf6c8ce580602b7",
+  "origen": "meta-web"
 }

@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Laura y Elena: La elección reúne narrativa contemporánea y romance en 588 páginas de Fernando Cepeda Juárez. Laura y Elena dan nombre a una historia extensa dentro de esa doble clasificación editorial.",
+      "texto": "Tercer libro de tres de Luara y Elena, pensado para seguir a Laura después de perder a Elena y aprender a vivir en singular. Ricardo reaparece en un lugar difícil de nombrar y Augusto se mantiene cerca sin dar respuestas sencillas. Fernando Cepeda Juárez desarrolla ese duelo en 588 páginas, entre recuerdos, actos cotidianos y la posibilidad de amar otra vez.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Duelo, memoria y actos cotidianos sostienen una novela de 588 páginas sobre habitar el mundo en singular. Fernando Cepeda Juárez plantea el conflicto dentro de Laura, no solo entre dos caminos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando cierro los ojos, del mismo Fernando Cepeda Juárez, se incluye en misterio y no en romance como Laura y Elena: La elección. Antología del recuerdo: Rima y prosa se aparta de la novela al reunir rima y prosa.",
+      "texto": "Cuando cierro los ojos pregunta qué hizo su protagonista mientras dormía, en clave de temor. Laura y Elena: La elección mantiene a Fernando Cepeda Juárez en el duelo de Laura y cierra una serie de tres.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9786076805534",
         "isbn-9786076806685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2a37beab433c665",
+  "fuente_hash": "b84e01440328d85c",
   "origen": "meta-web"
 }

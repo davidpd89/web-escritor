@@ -1,30 +1,37 @@
 {
   "id": "isbn-9788418455506",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 3 de Cajón de Sastre, así que llega después de dos entregas anteriores de la serie. Manuel Ruiz de Lara junta en el encabezado a un chef judicial y a una gata sibarita. Esa pareja de cocina, juzgado y gata marca el tono humorístico buscado.",
+      "texto": "104 restaurantes, de Madrid a tierras vascas, Galicia, Andalucía y Barcelona, estructuran el recorrido de Manuel Ruiz de Lara. Quien busque cocina española e internacional con vinos y maridajes tiene aquí ese mapa.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "434 páginas en tapa dura tiene Chef judicial y gata sibarita: 3 (Cajón de Sastre), de Cuniep Editorial. La edición en castellano está fechada el 21 de enero de 2027. Es un volumen extenso y se presenta únicamente con cubierta dura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cada capítulo entra en mesas, salones con historia y cocinas de vanguardia. Romanticismo, relaciones humanas, intrigas políticas y secretos se mezclan con chefs, producto y creatividad.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario de cocina, de Alexandre Dumas, se acerca por la gastronomía y el gourmet, sin el recorrido por 104 restaurantes actuales. Guía Proensa de los mejores vinos de España 2027 se concentra en vinos, mientras aquí los maridajes acompañan a cada comida.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399188585",
+        "isbn-9788412567786"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4037337d85b672ea",
+  "fuente_hash": "61163097a6030937",
   "origen": "meta-web"
 }

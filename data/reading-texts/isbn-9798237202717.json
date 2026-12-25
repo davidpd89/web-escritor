@@ -1,31 +1,39 @@
 {
   "id": "isbn-9798237202717",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De la palabra a la nada está compuesto por reflexiones poéticas breves que pueden leerse de forma independiente. Denis Acosta Méndez utiliza el adentrismo para explorar la identidad, las contradicciones personales y la relación entre el lenguaje y el silencio, mediante textos que admiten una lectura seguida o sin orden establecido.",
+      "texto": "Denis Acosta Méndez reúne pensamientos breves sobre palabra, azar, piel, identidad, dolor, tiempo y muerte en 98 páginas. Cada texto puede leerse en orden o al azar, según plantea el propio planteamiento del libro.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El adentrismo se define frente al aforismo: en vez de decir algo sobre la realidad, escarba en la raíz de quien escribe. Dudas, contradicciones, humor y lucidez sostienen ese giro hacia el silencio.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 98 páginas de De la palabra a la nada se publican en tapa blanda y castellano. Denis Acosta Méndez firma esta edición de textos poéticos breves, concebidos como piezas independientes que permiten recorrer el volumen de principio a fin o seleccionar reflexiones sin seguir una secuencia fija.",
+      "modulo": "lecturas_afines",
+      "texto": "Sentencias De P. Siro, D. Laberio, Seneca Y De Algunos Otros Antiguos: Comprehendidas Cada Una En Un Verso Yambico Por Orden Alfabetico reúne sentencias antiguas en verso. De la palabra a la nada trabaja textos breves actuales sobre identidad, piel y muerte.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781021175199"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e918f5477628c4f",
-  "origen": "copilot-web"
+  "fuente_hash": "1814a98aef7e7773",
+  "origen": "meta-web"
 }

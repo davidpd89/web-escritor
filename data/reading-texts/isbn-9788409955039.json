@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Treinta y una páginas breves estructuran Kira y la Princesa Audalta, de Daniela Ionescu Lupsa. Responde a quienes buscan una lectura infantil en castellano con enfoque de autoayuda.",
+      "texto": "De 5 a 10 años es la edad indicada para Kira, la más alta de su clase, que lleva audífonos y va con la princesa Audalta. Daniela Ionescu Lupsa trata amistad e hipoacusia infantil en un cuento ilustrado.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "31 páginas y medidas de 21.59 × 0.2 × 21.59 cm, 113 g, forman este cuento ilustrado para 5 a 10 años. Kira y la princesa Audalta conversan sobre escucharse, respetar diferencias y sentirse parte del grupo.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
+        "medidas_y_peso",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Daniela Florentina Ionescu Lupsa publica Kira y la Princesa Audalta únicamente en Tapa blanda, con 31 páginas en castellano. Al no contar con alternativa digital ni audiolibro en el catálogo, la edición en rústica es la única vía para leerlo.",
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos infantiles con Kosima y Kurt, el cactus: Dos aventuras sobre amistad y valentía para leer en voz alta a niños de 5 a 10 años comparte edad y amistad. Kira y la Princesa Audalta se diferencia por centrarse en audífonos e hipoacusia infantil.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9783697105432"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5354da2bf780456",
-  "origen": "gemini-web"
+  "fuente_hash": "0c114aabcc16c7e5",
+  "origen": "meta-web"
 }

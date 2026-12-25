@@ -4,32 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos de novela histórica y aventuras que buscan una narración extensa vinculada a una saga familiar. Chamán (Trilogía de la familia Cole 2) (Best Seller), de Noah Gordon, tiene 640 páginas y el título lo identifica como el n.º 2; no es una lectura independiente de la estructura de la trilogía.",
+      "texto": "Robert Judson Cole deja Escocia con su hijo Robert Jefferson Cole tras trabajar con Oliver Wendell Holmes y pone rumbo al Oeste americano. Noah Gordon lo coloca como segundo de tres, entre la frontera de Illinois, Gettysburg y la Guerra de Secesión.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "saga_amazon",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Debolsillo ofrece las 640 páginas en una edición física de bolsillo, adecuada para leer y conservar en papel. Kindle permite llevar esa misma obra en un lector electrónico o dispositivo compatible, sin transportar el volumen impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Illinois, Gettysburg y los indios sauk sitúan una saga médica atravesada por la Guerra de Secesión. Padre e hijo estudian remedios nativos americanos mientras intentan asentarse en la frontera.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El médico (Trilogía de la familia Cole 1) (Best Seller) y La doctora Cole (Trilogía de la familia Cole 3) (Best Seller) comparten autor y pertenencia a la misma trilogía. Los títulos los identifican como los números 1 y 3, respectivamente, mientras que Chamán (Trilogía de la familia Cole 2) (Best Seller) ocupa el n.º 2 y se presenta como novela histórica y de aventuras.",
+      "texto": "El médico (Trilogía de la familia Cole 1) (Best Seller) abre la saga con la vocación médica que da origen a la familia. La doctora Cole (Trilogía de la familia Cole 3) (Best Seller) la cierra con una protagonista posterior, mientras este volumen ocupa el lugar intermedio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788466394963",
@@ -39,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9c08bd264e3780f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ea1bd8fcbe5e5cd1",
+  "origen": "meta-web"
 }

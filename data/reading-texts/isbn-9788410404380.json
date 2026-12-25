@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diario de un esqueleto a la intemperie ofrece 176 páginas de Bashô Matsuo en el cruce entre poesía y relato de viaje. Conviene a quienes buscan textos breves de tradición clásica ligados al tránsito y la observación.",
+      "texto": "Otoño de 1684: Matsuo Bashô emprende el primero de sus peregrinajes literarios por Japón. Bashô Matsuo compone un diario de viaje siguiendo la estela de los antiguos poetas, en traducción de Danny Blackwell.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "traduccion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Satori Ediciones C.b. presenta este título de 176 páginas como Libro de tela en castellano, con fecha 2026-11-30. En los formatos disponibles figura Tapa dura.",
+      "modulo": "encaje_documentado",
+      "texto": "Templos abandonados, montañas azotadas por el viento y lugares marcados por la pobreza jalonan el Japón del siglo XVII. El diario mezcla lo efímero, reencontrarse con amigos y perder a seres queridos.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caminar sobre el hielo: Diario de un viaje, de Werner Herzog, parte de Múnich en noviembre de 1974, frente al Japón de 1684. En el Japón sagrado: Un año de viaje entre templos, santuarios, mitos, espíritus y otras criaturas mágicas (La muchacha de dos cabezas) comparte templos japoneses, pero con un año de viaje y mitos como eje.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388399206",
+        "isbn-9791387597122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "213ecca8d54be49e",
-  "origen": "gemini-web"
+  "fuente_hash": "c6f94aaa14fc19b0",
+  "origen": "meta-web"
 }

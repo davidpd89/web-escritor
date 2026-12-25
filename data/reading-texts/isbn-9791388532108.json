@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cris de la Hera firma Lo que calla el humo, una novela contemporánea de 448 páginas. Quien busca narrativa actual extensa en castellano tiene aquí la propuesta de Editorial Autografía.",
+      "texto": "Ava cuida a otros como enfermera de urgencias en Dermontel, 1930, mientras carga con sus propios recuerdos. Cuando la guerra deja de ser rumor, Cris de la Hera la envía al frente con su amiga Liberty y con Antuan, su comandante, a lo largo de 448 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cris de la Hera publica Lo que calla el humo con Editorial Autografía únicamente en tapa blanda. Son 448 páginas de narrativa contemporánea en castellano, fechadas el 27 de noviembre de 2026, sin Kindle ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "Ficción contemporánea con arranque en 1930: el hospital y las trincheras enfrentan a Ava con el caos bélico y con heridas anteriores. Amor y verdad aparecen como respuesta frente a esa memoria, sin que la ambientación sea actual pese a su clasificación contemporánea.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Furia, de Clyo Mendoza, sigue a dos desertores de bandos opuestos en un desierto de poblados arrasados que descubren una verdad familiar. Lo que calla el humo entra en la guerra con Ava, enfermera de urgencias llamada al frente junto a Liberty y Antuan desde Dermontel, 1930.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399183122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7aebd29f8d7afa6a",
+  "fuente_hash": "aab4fc80ba233113",
   "origen": "meta-web"
 }

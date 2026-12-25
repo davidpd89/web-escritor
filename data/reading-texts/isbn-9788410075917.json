@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 18 años, Luis Miguel Morales Peinado firma 170 páginas de ficción contemporánea sobre muerte, dolor y duelo. Quien busque narrativa breve adulta de Durii Editorial tiene esa extensión y ese tema como referencia.",
+      "texto": "Hisa llega a un bar de Vallecas y entra en la vida de Chavela, entre cartas de cada viernes y una madre perdida. Luis Miguel Morales Peinado construye una novela coral sobre memoria y miedo.",
       "evidencias": [
-        "edad_recomendada",
         "autores",
-        "numero_paginas",
-        "genero_amazon",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "18 años es la edad recomendada, y las rutas de muerte, dolor y duelo marcan el contenido sensible. Estuvo nº 116 en Libros sobre la muerte para jóvenes el 2026-12-23, pese a esa recomendación adulta.",
+      "texto": "Muerte, dolor y duelo aparecen en la clasificación de Los seres lentos (Contemporánea), con cuadernitos de espiral que nadie lee hasta que su dueño no puede escribir. La edad recomendada es a partir de 18 años.",
       "evidencias": [
-        "edad_recomendada",
         "genero_amazon",
-        "mas_vendidos_amazon"
+        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Contemporánea y literaria acoge en Vallecas el vínculo entre Hisa y Chavela, marcado por madres ausentes y cartas semanales. El relato coral gira sobre memoria, miedo y el motivo de la llegada de Hisa al barrio.",
+      "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Irma o esa persistente calle de París, de Luis Miguel Morales Peinado, comparte autoría con Los seres lentos (Contemporánea). Barrio de Maravillas (edición especial conmemorativa) (Best Seller | Ediciones Conmemorativas), de Rosa Chacel, se abre en cambio con una niña y una silla.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412569063",
+        "isbn-9788466397650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7813eb68008ec7f3",
+  "fuente_hash": "3026827cafa54279",
   "origen": "meta-web"
 }

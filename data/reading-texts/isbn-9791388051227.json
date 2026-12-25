@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre lobos, de John Wray, pertenece a la narrativa contemporánea y aparece también vinculado al ámbito del arte y el diseño. Es una obra de 440 páginas publicada por Sexto Piso, dirigida al público adulto interesado en la ficción contemporánea de este autor.",
+      "texto": "Kip, Leslie y Kira forman una familia elegida en la Florida conservadora de finales de los ochenta. Venice, Hollywood y Los Ángeles marcan su dispersión antes de la desaparición de Kira.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sexto Piso publica Entre lobos en una edición de tapa blanda de 440 páginas. El libro de John Wray está escrito en castellano y tiene como fecha de publicación el 18 de enero de 2027.",
+      "modulo": "encaje_documentado",
+      "texto": "Death metal de Florida y black metal noruego enmarcan una novela sobre amistad y libertad. Kira desaparece en un concierto durante un viaje al norte de Europa por su vigésimo segundo cumpleaños.",
       "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "BECK (edición kanzenban) 17 (Shônen) es el afín musical en formato shônen citado en el catálogo. Entre lobos es novela de John Wray sobre Kip, Leslie y Kira entre Florida y el black metal noruego.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410305922"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c56613886e68220a",
-  "origen": "copilot-web"
+  "fuente_hash": "f727791dd507061d",
+  "origen": "meta-web"
 }

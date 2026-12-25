@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 200 páginas de extensión media, El lugar donde todo encaja apunta a lectores juveniles que buscan narrativa contemporánea sin el volumen de una trilogía. Sr. Carlos Serra Monguió publica esta edición en castellano el 28 de noviembre de 2026. Encaja con quien prefiere una novela autoconclusiva frente a antologías corales.",
+      "texto": "Lucas avanza entre rutinas, trabajo y relaciones hasta que encuentros simples abren grietas en su manera de entenderse. Conversaciones, pérdidas y fábulas marcan su cambio lento en 200 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda · Carlos Serra Monguió figura como sello y edición única de El lugar donde todo encaja. Reúne 200 páginas en castellano bajo el ISBN 9788409930142, sin variantes digitales.",
+      "modulo": "encaje_documentado",
+      "texto": "Ficción literaria juvenil desde los 12 años, sin respuestas cerradas ni fórmulas para vivir mejor. Animales, símbolos y silencios de las historias que escucha Lucas reflejan su proceso interno.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando te atrevas a sentir (Novela romántica) parte de una protagonista que ha perdido la esperanza de dar sentido a su vida. El lugar donde todo encaja sigue a Lucas entre fábulas, pérdidas y decisiones difíciles.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387739614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6fd34a7c9cae43e",
-  "origen": "gemini-web"
+  "fuente_hash": "d6f937a2165c8518",
+  "origen": "meta-web"
 }

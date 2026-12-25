@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Raúl se adentra en el narcotráfico en las costas de Alicante buscando una vida mejor y acaba en una red de violencia. Quien busque novela basada en hechos reales sobre descarga de droga desde veleros tiene aquí ese caso mediterráneo.",
+      "texto": "Raúl, joven ambicioso en las costas de Alicante, entra en el narcotráfico buscando una vida mejor en El rey de la descarga (Narrativa), de Jonatan Carreres. Su ascenso y la red de violencia mientras escapa de la ley ocupan 370 páginas basadas en hechos reales.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Jonatan Carreres sigue a Raúl desde su entrada en el narcotráfico hasta su intento de sostener un imperio y eludir a la ley. La trama se apoya en hechos reales vinculados a droga descargada en la costa mediterránea desde veleros.",
+      "texto": "Veleros traen droga a la costa mediterránea para su descarga y distribución, tema central señalado. Alicante acoge ese submundo en una novela contemporánea y social, también clasificada como misterio y thriller violento.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El rey de la descarga (Narrativa), de Jonatan Carreres, tiene 370 páginas en tapa blanda de Editorial ECU y edición Kindle. Las dos opciones siguen el ascenso de Raúl en el narcotráfico de las costas de Alicante y su huida de la ley.",
+      "modulo": "lecturas_afines",
+      "texto": "Las cenizas del mal (Novela de intriga), de Daldo Bonet, parte de un secreto enterrado durante veinte años. 0047. Lo que el río se lleva, de Juan Carlos Martín, habla de ciudades que esconden secretos, frente al narcotráfico en Alicante de Raúl.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410909106",
+        "isbn-9788425377013"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "667284477c9497ad",
+  "fuente_hash": "443bacd64731f182",
   "origen": "meta-web"
 }

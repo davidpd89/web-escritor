@@ -4,33 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan fantasía infantil de lectura inmediata encontrarán en El Dordo-Dordo una pieza breve firmada por Anna Targarona y Ángel Saenz-Badillos. La edición en castellano de Tu Voz en Mi Pluma se sitúa en fantasía e infantil y se publicó el 30 de noviembre de 2026. Con 32 páginas, prioriza una trama concisa frente a desarrollos extensos.",
+      "texto": "Entre los 4 y los 10 años, el cuento sigue a los Borrás al mudarse cerca de un lago boscoso habitado por una criatura temida. Algodón, conejo pequeño, y un gigante apenado muestran otra manera de mirar al Dordo-Dordo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Grapado · Tu Voz en Mi Pluma define la encuadernación física de El Dordo-Dordo, catalogado como Tapa blanda. Suma 32 páginas en castellano con ISBN 9791388013461, sin alternativa digital ni audiolibro en el catálogo.",
+      "modulo": "edad_y_formato",
+      "texto": "Anna Targarona y Ángel Saenz-Badillos lo sitúan entre los 4 y los 10 años, aunque su clasificación infantil lo agrupa con lecturas de 3 a 5 años sobre fantasía y cuestiones personales y sociales. Son 32 páginas en grapado, cuadrado de 20.96 × 0.2 × 20.96 cm y 109 g, con ilustración de Gemma Cantador para acompañar a la familia Borrás y a Algodón junto al lago.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "formatos_disponibles",
+        "autores",
+        "edad_recomendada",
+        "genero_amazon",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "medidas_y_peso",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Secreto del Valle Dragón: Una amistad sin barreras sitúa dragones como leyenda en un pueblo entre montañas. Aquí la criatura temida vive junto a un lago y Algodón ayuda a mirarla de otro modo, distinto de El misterio del colgante y sus piedras en una cueva.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388016448",
+        "isbn-9788409923205"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f24febf43cd1543",
-  "origen": "gemini-web"
+  "fuente_hash": "58ef89bbf39e545a",
+  "origen": "meta-web"
 }

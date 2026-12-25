@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sara Andaluz firma una historia clasificada como romance, narrativa contemporánea y aventuras. Eres el brillo en una noche de estrellas apunta desde el título a un vínculo amoroso como centro de la lectura.",
+      "texto": "Briana deja una carrera y una casa en Chicago para cumplir una promesa a su padre en el Parque Nacional Kruger. Quien busque romance contemporáneo con cambio de vida encontrará allí a Marc, fuera de sus planes.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "358 páginas tiene el impreso en tapa blanda de Sara Andaluz Rodríguez para Eres el brillo en una noche de estrellas. Sara Andaluz también lo ofrece en Kindle, en castellano. No hay tapa dura ni audiolibro entre las dos vías de lectura.",
+      "modulo": "encaje_documentado",
+      "texto": "Sudáfrica, la sabana y las noches de estrellas desplazan la rutina de reuniones y horas extras de Briana. La lectura mezcla ficción femenina, aventura romántica y conexión con la naturaleza.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hilo secreto del amor trata sentimientos que esperan en un camino de desvíos y nuevos cruces. Eres el brillo en una noche de estrellas sitúa ese nuevo cruce con Marc en el Parque Nacional Kruger, tras salir de Chicago.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388337352"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55c0423ffbb18863",
+  "fuente_hash": "79d7d3971a09fcc4",
   "origen": "meta-web"
 }

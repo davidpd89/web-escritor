@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De Camarero a Hippie: Un salto al vacío en busca de la libertad, de Juan Diaz, cruza viajes, ensayo y arte y diseño en 206 páginas. Conecta con quienes leen relatos de ruptura vital y observación cultural en primera o tercera persona. Su publicación independiente en castellano prioriza el testimonio sobre la guía práctica.",
+      "texto": "Javier regentaba un restaurante y mantenía una pareja estable hasta que una discusión y una ruptura lo dejan sin rumbo. Juan Diaz narra, desde hechos reales, el viaje posterior y el cuestionamiento del éxito, la seguridad y las posesiones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle conviven como formatos de De Camarero a Hippie: Un salto al vacío en busca de la libertad. La edición impresa de Independently Published suma 206 páginas en castellano, mientras que Kindle traslada el contenido a lectura digital.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Éxito, seguridad, trabajo, posesiones y expectativas sociales se cuestionan tras la ruptura y la pérdida. El recorrido suma encuentros inesperados y experiencias que ponen a prueba los límites de Javier.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Siempre París: Guía ilustrada de una ciudad infinita funciona como guía ilustrada de París. De Camarero a Hippie: Un salto al vacío en busca de la libertad sigue en cambio a Javier después de perder restaurante y relación.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387761356"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a024828cee744975",
-  "origen": "gemini-web"
+  "fuente_hash": "13953ea25a7f58bc",
+  "origen": "meta-web"
 }

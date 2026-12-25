@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mary Sánchez plantea Las aventuras de la ratita Candelita: Navidades mágicas en Villaflor para lectores infantiles que prefieren la viñeta sobre el texto corrido. Su cruce de fantasía, aventuras y cómic se publicó el 29 de noviembre de 2026. Las 56 páginas dan margen a una ambientación navideña más sostenida que un cuento corto.",
+      "texto": "Entre los 3 y los 8 años, Candelita acepta la invitación de Lucas para pasar la Navidad en Villaflor con amigos del Gran Bosque. Conocerán a Papá Noel y a los Reyes Magos mientras buscan que la estrella guía vuelva a brillar; es el 9 de 9 de LAS AVENTURAS DE LA RATITA CANDELITA.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "fecha_publicacion",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda · SR Editorial sostiene la única edición registrada de Las aventuras de la ratita Candelita: Navidades mágicas en Villaflor. Cuenta con 56 páginas en castellano e ISBN 9791399282450.",
+      "modulo": "edad_y_formato",
+      "texto": "Mary Sánchez firma un cuento cuadrado de 56 páginas, 20.96 × 0.36 × 20.96 cm y 159 g, en tapa blanda. La edad recomendada va de 3 a 8 años y la aventura navideña en Villaflor se resuelve en esa extensión breve.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "medidas_y_peso",
+        "formato_edicion",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Caballero del Alba (Novela Gráfica) (Magic Tree House Novela Gráfica) también se presenta en novela gráfica, pero sin Papá Noel ni Reyes Magos en Villaflor. La voz de Simas 2 sigue a Lucas hasta la aldea Razón, un Lucas distinto al que invita a Candelita.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798890989659",
+        "isbn-9791399207538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5770ce5854518118",
-  "origen": "gemini-web"
+  "fuente_hash": "f891e9528b88eb8b",
+  "origen": "meta-web"
 }

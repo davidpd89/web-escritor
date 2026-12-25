@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jorge Franco reúne piezas breves en Maldito Amor / Damned Love que resultan adecuadas para lectores interesados en el relato contemporáneo con componente amoroso. Quienes prefieran una novela larga con trama sostenida verán una estructura fragmentada en 160 páginas.",
+      "texto": "Diecisiete cuentos publicados inicialmente en 2003 componen esta recuperación de Jorge Franco en Debolsillo. Amor y desamor se cruzan con personajes femeninos fuertes y decididos y con la violencia como trasfondo.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Debolsillo publica esta edición en castellano de 160 páginas en tapa blanda, el único formato registrado en la ficha. La encuadernación rústica define la lectura de un título fechado el 2027-03-16.",
+      "modulo": "encaje_documentado",
+      "texto": "160 páginas reparten historias breves en lugar de una sola trama continuada. Cada relato vuelve al amor o al desamor en distintos momentos de la historia de este país, según plantea la presentación de Alfaguara.",
       "evidencias": [
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Melodrama es una novela de Jorge Franco, mientras Maldito Amor / Damned Love reúne diecisiete cuentos suyos recuperados de 2003. Caperucita se come al lobo también opta por cuentos, los de Pilar Quintana, frente al amor y desamor con violencia de fondo en Franco.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786287897656",
+        "isbn-9786287880610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77b724ac2d6921fc",
-  "origen": "gemini-web"
+  "fuente_hash": "82b274123a1c1a5d",
+  "origen": "meta-web"
 }

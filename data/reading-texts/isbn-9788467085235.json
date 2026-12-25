@@ -4,49 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madrid, una noche de junio: diez huéspedes caen a la vez desde habitaciones de la séptima planta. Investigan Berta Gigliani, periodista reaparecida tras once años, y Santi Munárriz, forense, a partir de la pista dejada en la 716.",
+      "texto": "Madrid y un hotel emblemático acogen el suceso inicial de Delito: Edición limitada (Colección Especial): diez caídas simultáneas desde la séptima planta. La investigación reúne a Santi Munárriz, forense, y a Berta Gigliani, periodista reaparecida tras once años.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Forense y Violento clasifica Amazon este misterio de Carme Chaparro, sostenido por Santi Munárriz. Berta Gigliani reaparece once años después de desvanecerse, junto a diez víctimas que no se conocen.",
+      "texto": "Un huésped de la 716 deja la única pista tras las diez caídas simultáneas de una noche de junio. Carme Chaparro combina ese arranque con un forense y una periodista que había desaparecido sin dejar rastro.",
       "evidencias": [
-        "genero_amazon",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta edición limitada a precio especial en Colección Especial, fechada el 2027-01-08. Son 512 páginas en libro de bolsillo para el caso del hotel de Madrid y la habitación 716.",
+      "texto": "Booket fecha Delito: Edición limitada (Colección Especial) el 2027-01-08, en libro de bolsillo de 512 páginas. Además de tapa blanda, constan Kindle y Audiolibro.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "fecha_publicacion",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Serie Delito (Delito + Castigo + Venganza) (Crimen y misterio) reúne Delito con Castigo y Venganza, frente a este volumen suelto de Booket. No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) comparte autora, Carme Chaparro, pero pertenece a otra serie de la autora.",
+      "texto": "Estuche Serie Delito (Delito + Castigo + Venganza) (Crimen y misterio) reúne Delito con Castigo y Venganza. Venganza (Crimen y misterio) es otro título de la serie; este volumen presenta el caso del hotel madrileño y la habitación 716.",
       "evidencias": [
         "afines_catalogo",
-        "editorial",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467083545",
-        "isbn-9791388147593",
         "isbn-9788467083484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "766c5f607ce3bfc3",
+  "fuente_hash": "b42717914a0581c8",
   "origen": "meta-web"
 }

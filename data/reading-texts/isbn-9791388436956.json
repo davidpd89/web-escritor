@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Calma: 0 (La casita esdrújula), de Rousse Moreno, pertenece a la literatura infantil y combina fantasía y aventuras. El título toma la calma como referencia central, dentro de la colección La casita esdrújula, y la editorial también lo vincula con el terror infantil.",
+      "texto": "Entre 4 y 8 años, Calma actúa como guardián del equilibrio y la paz interior. Rousse Moreno trabaja respiración consciente, gratitud y enfoque en el presente ante la incertidumbre.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "36 páginas en tapa dura, de 24 × 1 × 17 cm y 309 g, forman Calma: 0 (La casita esdrújula), de Rousse Moreno con ilustraciones de Julia Mara. Babidi-bú lo recomienda de 4 a 8 años, una extensión breve para leerlo centrado en respiración consciente y emociones.",
+      "evidencias": [
+        "numero_paginas",
+        "medidas_y_peso",
+        "otros_papeles",
+        "edad_recomendada",
+        "editorial",
+        "formato_edicion",
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 36 páginas de Calma: 0 (La casita esdrújula) se presentan en tapa dura. Babidi-bú publica esta edición de Rousse Moreno en castellano, con fecha editorial del 2026-11-30 e ISBN 9791388436956.",
+      "modulo": "lecturas_afines",
+      "texto": "Capitán Cubo y la Torre Imperfecta: Un cuento para mentes perfeccionistas y grandes constructores: 2 (Los Guardianes de la Geometría) gira en torno a construir. Calma: 0 (La casita esdrújula) gira en torno a respirar y dominar emociones, sin torre ni construcción.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399333404"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c0b4df1f6e15947",
-  "origen": "copilot-web"
+  "fuente_hash": "e393923da836e901",
+  "origen": "meta-web"
 }
