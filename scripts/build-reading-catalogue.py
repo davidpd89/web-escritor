@@ -7165,13 +7165,6 @@ def authors_page_url(number):
     return catalogue_page_url(number, AUTHORS_BASE)
 
 
-def hub_page_size(spec):
-    """Fichas por página estática del índice. Autores: CATALOGUE_PAGE_SIZE. Editoriales: una sola página (`page_size` en su
-    spec): sus páginas 2..N serían una clase de URL nueva que los globs de los workflows (congelados hasta el 18/12) no
-    excluyen y que tests/test-ci-content-lane.py rechaza; con unos centenares de sellos cabe en una página."""
-    return spec.get('page_size') or CATALOGUE_PAGE_SIZE
-
-
 def hub_page_url(spec, number):
     return catalogue_page_url(number, spec['base'])
 
@@ -7200,7 +7193,7 @@ def render_hub_index(spec, rows, books, template, data, page_number=1):
     paginar de 24 en 24. Es el ÚNICO constructor: autores y editoriales solo aportan su `spec` (textos, tarjeta, orden),
     así que un arreglo aquí llega a los dos índices (tests/test_indices_componente_comun.py lo comprueba)."""
     base, noun1, nounn = spec['base'], spec['noun_one'], spec['noun_many']
-    size = hub_page_size(spec)
+    size = CATALOGUE_PAGE_SIZE  # 25/12: los 846 sellos iban en una sola página de 3 MB
     page_count = max(1, math.ceil(len(rows) / size))
     require(type(page_number) is int and 1 <= page_number <= page_count, 'Página de ' + nounn + ' fuera de rango')
     offset = (page_number - 1) * size
@@ -7309,7 +7302,7 @@ def publisher_card(r, lazy=True):
 
 
 def publisher_hub_spec():
-    return {'key': 'editoriales', 'hub_class': 'catalogue-publishers-hub', 'page_size': 100000, 'base': PUBLISHERS_BASE, 'noun_one': 'sello', 'noun_many': 'sellos', 'crumb': 'Editoriales del catálogo', 'h1': 'Editoriales del catálogo', 'h2': 'Los sellos', 'eyebrow': 'Catálogo · Editoriales',
+    return {'key': 'editoriales', 'hub_class': 'catalogue-publishers-hub', 'base': PUBLISHERS_BASE, 'noun_one': 'sello', 'noun_many': 'sellos', 'crumb': 'Editoriales del catálogo', 'h1': 'Editoriales del catálogo', 'h2': 'Los sellos', 'eyebrow': 'Catálogo · Editoriales',
             'lead': 'Editoriales de los libros recomendados: qué publican, sus últimos y próximos libros, y los autores con los que trabajan.',
             'quiz': '', 'min_owners': 2, 'search_label': 'Buscar por sello, título o ISBN', 'search_placeholder': 'Sello, libro o ISBN',
             'title': 'Editoriales de los libros recomendados | David Porto Díaz', 'description': '{n} editoriales de los libros recomendados: filtra por tipo de libro, género y grupo editorial, y descubre sus últimos y próximos lanzamientos.',
@@ -7476,7 +7469,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     fases.marca(f'fichas de autor ({len(active_authors)}, {sum(author_pages_of.values())} páginas)')
     catalogue_publishers = all_publisher_records(root)
     author_pages = max(1, math.ceil(len(una_vez('filas-autores', (active_authors, books, data, catalogue_publishers), lambda: author_rows(active_authors, books, data, catalogue_publishers, data_anchor(books)))) / CATALOGUE_PAGE_SIZE))
-    publisher_index_pages = max(1, math.ceil(len(publisher_rows(catalogue_publishers, books, data, data_anchor(books))) / hub_page_size(publisher_hub_spec())))
+    publisher_index_pages = max(1, math.ceil(len(publisher_rows(catalogue_publishers, books, data, data_anchor(books))) / CATALOGUE_PAGE_SIZE))
     for number in range(1, author_pages + 1):
         outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(active_authors, books, template, data, number, catalogue_publishers)
     fases.marca(f'índice de autores ({author_pages} páginas)')
@@ -7486,6 +7479,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
         outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, authors, catalogue_publishers, author_pages, publisher_index_pages, amazon_sagas(data), category_pages(data, books), [(a, author_pages_of[a['slug']]) for a in active_authors if author_pages_of[a['slug']] > 1])
     fases.marca('créditos y mapa')
     slugs_with_books = {book_publisher_slug(b) for b in books}
+    require('pagina' not in slugs_with_books, 'Un sello con slug «pagina» chocaría con /recomendaciones/editoriales/pagina/N/')
     active_publishers = [p for p in catalogue_publishers if p['slug'] in slugs_with_books]
     publisher_pages = {p['slug']: publisher_page_count(p, books) for p in active_publishers}
     for p in active_publishers:
@@ -7546,6 +7540,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     orphans += [p for p in (root / 'recomendaciones/autores/pagina').glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]
     orphans += [p for p in (root / 'recomendaciones/autores').glob('*/pagina/*/index.html') if p.relative_to(root).as_posix() not in outputs]
     orphans += [p for p in (root / 'recomendaciones/editoriales').glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]
+    orphans += [p for p in (root / 'recomendaciones/editoriales/pagina').glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]
     orphans += [p for p in (root / 'recomendaciones/editoriales').glob('*/pagina/*/index.html') if p.relative_to(root).as_posix() not in outputs]
     fases.marca('huérfanas')
     require(not orphans, 'Hay fichas existentes fuera de los datos: revisar retirada/URL antes de eliminarlas')

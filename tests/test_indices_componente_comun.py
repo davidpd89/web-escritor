@@ -59,7 +59,7 @@ class IndicesComponenteComunTests(unittest.TestCase):
             self.assertIn(key, spec)
             self.assertIn(key, BRC.author_hub_spec())
         self.assertIsNotNone(card)
-        self.assertEqual(set(spec) ^ set(BRC.author_hub_spec()), {'page_size'}, 'los dos spec describen lo mismo salvo el tamaño de página')
+        self.assertEqual(set(spec) ^ set(BRC.author_hub_spec()), set(), 'los dos spec describen lo mismo')
         self.assertEqual(rows[0]['name'], 'Sello')
 
     def test_los_dos_indices_comparten_filtro_y_recuentos(self):
@@ -116,11 +116,10 @@ class IndicesComponenteComunTests(unittest.TestCase):
         self.assertIn('hub_static_count(rows, noun1, nounn, first, offset, len(visible))', body('render_hub_index'))
         self.assertNotIn('Mostrando', body('render_hub_index'))
 
-    def test_el_indice_de_editoriales_no_crea_urls_de_paginacion_nuevas(self):
-        # Clase de fallo (CI de #2262): recomendaciones/editoriales/pagina/N/ no está en los globs de los workflows congelados
-        # y tests/test-ci-content-lane.py lo rechaza. Con la caja actual (y con 10 veces más sellos) cabe en una página.
-        self.assertGreaterEqual(BRC.hub_page_size(BRC.publisher_hub_spec()), 3000)
-        self.assertEqual(BRC.hub_page_size(BRC.author_hub_spec()), BRC.CATALOGUE_PAGE_SIZE)
+    def test_los_dos_indices_van_por_paginas(self):
+        # Clase de fallo (25/12/2026): el índice de sellos iba entero en una página y llegó a 3 MB con 846.
+        self.assertIn('size = CATALOGUE_PAGE_SIZE', body('render_hub_index'))
+        self.assertNotIn('page_size', {**BRC.publisher_hub_spec(), **BRC.author_hub_spec()})
         self.assertLessEqual(BRC.PUBLISHER_SEARCH_BOOKS, 50, 'el texto de búsqueda por sello debe seguir acotado (935 KB con todos los ISBN)')
 
 
