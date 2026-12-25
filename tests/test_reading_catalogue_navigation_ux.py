@@ -183,7 +183,8 @@ class CatalogueDealsAndFilters(unittest.TestCase):
         shown = {c for found in re.findall(r'data-categories="([^"]*)"', hub) for c in found.split()}
         self.assertTrue(shown)
         # «Ediciones especiales» (David, 22/12) sale de la misma regla que la cinta de la tarjeta, no de palabras clave.
-        propias = ('sin-edad', 'sin-genero', builder.SPECIAL_EDITION, builder.KINDLE_UNLIMITED, *(v for v, _n in builder.idiomas_libro.opciones_filtro(None)))
+        # «Sagas» (David, 25/12, #3133) es otra casilla propia del panel: sale de orden_sagas, no de palabras clave.
+        propias = ('sin-edad', 'sin-genero', builder.SPECIAL_EDITION, builder.KINDLE_UNLIMITED, builder.DE_SAGA, *(v for v, _n in builder.idiomas_libro.opciones_filtro(None)))
         self.assertEqual({kinds.get(c) for c in shown if c not in propias} - {'genero', 'edad'}, set(), 'data-categories solo con género y edad')
         script = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
         # Libros y autores comparten motor: las facetas conocidas son fijas y el resto sale del HTML de cada página.

@@ -194,15 +194,17 @@ def eligible(a, books):
 
 
 def pending(data, books, authors, state=None, out=OUT, today=None):
-    """Autores sin texto vigente, primero los que más libros tienen en la web (más búsquedas y más clics a Amazon)."""
+    """Autores sin texto vigente: primero los identificados (Wikidata o biografía de Amazon) y, entre ellos, los que más
+    libros tienen en la web (más búsquedas y más clics a Amazon)."""
     state = state or {}
     today = today or datetime.now(ZoneInfo('Europe/Madrid')).date()
     rows = []
     for a in authors:
         if not eligible(a, books):
             continue
-        p = payload(a, data, books, authors)
-        h = source_hash(p)
+        # La huella solo mira la identidad: montar aquí el payload entero (con sus autores parecidos) de cada uno costaba
+        # minutos con los 26.000 autores que ya tienen página (25/12).
+        h = source_hash({k: v for k, v in a.items() if v})
         saved = read_json(out / (a['slug'] + '.json'))
         if saved and saved.get('fuente_hash') == h:
             revised = saved.get('fecha_revision', '')[:10]
@@ -211,7 +213,7 @@ def pending(data, books, authors, state=None, out=OUT, today=None):
         entry = state.get(a['slug'], {})
         if entry.get('hash') == h and entry.get('intentos', 0) >= MAX_ATTEMPTS:
             continue
-        rows.append((len(author_books(a, books)), bool(a.get('wikidata')), a['slug'], a))
+        rows.append((len(author_books(a, books)), bool(a.get('wikidata') or a.get('biografia_amazon')), a['slug'], a))
     # Sin Wikidata suelen ser marcas o sellos (Disney, DK): van al final; si GPT no los identifica, no se publican.
     return [r[-1] for r in sorted(rows, key=lambda r: (not r[1], -r[0], r[2]))]
 

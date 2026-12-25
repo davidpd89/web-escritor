@@ -1858,24 +1858,18 @@ LATIDO_S = 10 * 60
 _AUTORES = {}
 
 
-def autor_si_vacio(args, out):
-    """Sin libros pendientes, el carril escribe una ficha de autor con su mismo chat (Copilot, Gemini, Meta) en vez de
-    esperar 10 min sin hacer nada: los libros se agotan y quedan miles de autores sin texto. Las fichas van a
-    .local/reading-author-texts/out junto a --out, donde las publica reading-texts.py publish. None = nada que hacer."""
+def autor_si_vacio(args, out, datos=None):
+    """Sin libros para este carril, escribe una ficha de autor o de editorial con su mismo chat en vez de esperar: los
+    libros se agotan y quedan miles de autores y sellos sin texto. Si no queda ninguna de una clase prueba la otra (25/12:
+    los cuatro carriles parados casi una hora sin mirar las editoriales). None = nada que hacer."""
     if not getattr(args, 'autores_si_vacio', False) or getattr(args, 'send', None) is None:
         return None
-    if 'mod' not in _AUTORES:
-        _AUTORES['mod'] = load_module('reading_author_texts_carril', 'scripts/reading-author-texts.py')
-    base = Path(out).resolve().parent.parent / 'reading-author-texts'
-    try:
-        done = _AUTORES['mod'].una_ficha(args.send, getattr(args, 'port', None), getattr(args, 'wait_min', 25),
-                                         base / 'out', base / 'state.json')
-    except Exception as exc:  # noqa: BLE001 - un fallo del chat con un autor no tumba el carril de libros
-        print(f'Autor sin hacer: {type(exc).__name__}: {exc}', flush=True)
-        return None
-    if done is not None:
-        args.ocioso = 0
-    return done
+    for _ in range(2):
+        done = ficha_intercalada(args, out, datos)
+        if done is not None:
+            args.ocioso = 0
+            return done
+    return None
 
 
 SALIDA_SIN_CUPO = 76   # sin sesión o sin cupo: el carril único pasa a la siguiente IA
@@ -2870,8 +2864,9 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
             if cada and lote.lotes - intercalado >= cada:
                 intercalado = lote.lotes
                 ficha_intercalada(args, out, lote.data)
-        elif lote.cola:  # todo lo pendiente lo tienen reservado otros bucles: se espera a que acaben o caduque la reserva
-            esperar(args, 60)
+        elif lote.cola:  # todo lo pendiente lo tienen reservado otros bucles: mientras acaban o caduca la reserva, autores
+            if autor_si_vacio(args, out, lote.data) is None:
+                esperar(args, 60)
         elif not args.refresh_data:
             # revisión de #1612: sigue vivo el reintento de una aplazada, o hay textos (de una fallida) para la próxima hora fija
             if publishing is not None or retry_at or (args.publish_at and since_publish):
@@ -2879,7 +2874,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
                 continue
             print('Sin pendientes', flush=True)
             break
-        elif autor_si_vacio(args, out) is None:  # sin pendientes se esperan los libros nuevos que traiga la ingesta
+        elif autor_si_vacio(args, out, lote.data) is None:  # sin pendientes se esperan los libros nuevos que traiga la ingesta
             esperar(args, 600)
         if not lote.adelantar:
             lote.refrescar()

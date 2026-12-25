@@ -120,7 +120,8 @@ def orden(ia, out, horas):
     cmd = [sys.executable.replace('pythonw.exe', 'python.exe'), '-u', str(ROOT / 'scripts/reading-texts.py'), 'run',
            f'--proveedor={ia.proveedor}', f'--port={ia.puerto}', f'--out={out}', f'--hours={horas:.2f}',
            f'--batch={ia.lote}', f'--worker-id={ia.puerto}', f'--estado={LOCAL / f"carril-{ia.nombre}.json"}',
-           '--agrupar-autor', '--refresh-data', '--salir-sin-cupo', f'--intercalar={INTERCALAR}']
+           '--agrupar-autor', '--refresh-data', '--salir-sin-cupo', '--autores-si-vacio',
+           f'--intercalar={INTERCALAR}']
     if ia.proveedor == 'meta':
         cmd.append(f'--meta-port={ia.puerto}')
     return cmd
