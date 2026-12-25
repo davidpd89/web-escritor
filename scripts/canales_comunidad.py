@@ -163,7 +163,7 @@ def canal_de(libro, canales):
 
 
 # Audiolibros -------------------------------------------------------------------------------------------------------
-def audiolibros(libros, hoy, tag, portada, genero, asin_de):
+def audiolibros(libros, hoy, tag, portada, genero, asin_de, rutas=None):
     """Libros en audio de los últimos AUDIO_DIAS días, del más reciente al más antiguo. `portada` y `genero` son
     funciones del libro y `asin_de`, de un enlace: las tiene el publicador, y así los builders, que también importan este
     módulo, no arrastran reading_amazon_market."""
@@ -174,6 +174,8 @@ def audiolibros(libros, hoy, tag, portada, genero, asin_de):
         publicado = str(b.get('fecha_publicacion') or '')
         if len(publicado) != 10 or not desde <= publicado <= hoy.isoformat() or not b.get('titulo') or not b.get('autores'):
             continue
+        if any('erotica' in r for r in (rutas or {}).get(b.get('id')) or ()):
+            continue  # canal público y sin filtro de edad
         for o in b.get('formatos_compra') or []:
             asin = asin_de(o.get('url') or '')
             if (o.get('formato') != 'audiolibro' or not asin or asin in vistos
@@ -192,16 +194,18 @@ def audiolibros(libros, hoy, tag, portada, genero, asin_de):
     return out
 
 
-def texto_audiolibro(b, euros, acortar):
+# En cada mensaje, primero el alta en la prueba y después el libro (David, 25/12): son dos enlaces de afiliado distintos
+# y pagan por separado, el alta de quien aún no tiene el servicio y la compra de quien ya lo tiene.
+def texto_audiolibro(b, _euros, acortar):
+    """Sin precio: el del catálogo puede tener días (25/12: 17,61 € nuestro, 13,32 € en Amazon) y aquí manda la prueba."""
     datos = [x for x in (escape(b['genre']) if b.get('genre') else '',
-                         f'🎙️ Narra {escape(acortar(b["narrators"], 100))}' if b.get('narrators') else '',
-                         f'💶 {euros(b["price_cents"])}' if b.get('price_cents') else '') if x]
+                         f'🎙️ Narra {escape(acortar(b["narrators"], 100))}' if b.get('narrators') else '') if x]
     return ('🎧 #Audiolibros #publicidad\n\n'
             f'<b>{escape(acortar(b["title"], 200))}</b>\n✍️ {escape(acortar(b["author"], 150))}\n'
             + (' · '.join(datos) + '\n' if datos else '')
             + (f'\n{escape(acortar(b["synopsis"], 300))}\n' if b.get('synopsis') else '')
-            + f'\n👉 <a href="{escape(b["trial_url"], quote=True)}">Escúchalo con la prueba gratis de Audible</a>'
-            + f'\n🛒 <a href="{escape(b["url"], quote=True)}">Ver el audiolibro en Amazon</a>'
+            + f'\n🎁 ¿Aún no tienes Audible? <a href="{escape(b["trial_url"], quote=True)}">Activa aquí la prueba gratis</a>'
+            + f'\n🎧 ¿Ya lo tienes? <a href="{escape(b["url"], quote=True)}">Escucha este audiolibro</a>'
             + f'\n\n<i>{AVISO_PRUEBA}</i>')
 
 
@@ -241,9 +245,9 @@ def texto_kindle(b, euros, acortar):
             f'<b>{escape(acortar(b["title"], 200))}</b>\n✍️ {escape(acortar(b["author"], 150))}\n{precio}\n'
             + (' · '.join(datos) + '\n' if datos else '')
             + (f'\n{escape(acortar(b["synopsis"], 300))}\n' if b.get('synopsis') else '')
-            + f'\n👉 <a href="{escape(b["url"], quote=True)}">{"Descárgalo gratis" if gratis else "Verlo"} en Amazon</a>'
-            + f'\n📚 <a href="{escape(b["trial_url"], quote=True)}">Prueba Kindle+ gratis (antes Kindle Unlimited)</a>'
-            + f'\n\n<i>{comprobado}</i>')
+            + f'\n🎁 ¿Aún no tienes Kindle+ (antes Kindle Unlimited)? <a href="{escape(b["trial_url"], quote=True)}">Activa aquí la prueba gratis</a>'
+            + f'\n👉 <a href="{escape(b["url"], quote=True)}">{"Descarga este libro gratis" if gratis else "Compra este libro rebajado"}</a> (no necesitas suscripción)'
+            + f'\n\n<i>{comprobado} {AVISO_PRUEBA}</i>')
 
 
 # Avisos de una sola vez --------------------------------------------------------------------------------------------

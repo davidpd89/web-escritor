@@ -29,11 +29,11 @@ Todo sale de los libros del día de la web (`/recomendaciones/`), a las 11:30 ho
 | --- | --- | --- | --- |
 | Resumen del día: un mensaje con la lista y un enlace de Amazon con todos los ISBN | `todos_libros_dp` | `#resumen-del-dia` | `digest`, diario |
 | Novedades libro a libro: portada, autor, editorial, género y descripción | `novedades_libros_dp` | `#novedades-del-dia` | `books`, diario |
-| Próximos lanzamientos: los 7 días siguientes, cada lunes, sin repetir | `proximos_libros_dp` | `#proximos-lanzamientos` | `digest`, semanal (lunes) |
+| Próximos lanzamientos: los 7 días siguientes, cada lunes, sin repetir | «Próximos lanzamientos» (por invitación) | `#proximos-lanzamientos` | `digest`, semanal (lunes) |
 | Un canal por género (23), libro a libro | un canal por grupo `temas` | categoría «POR GÉNERO» | `books`, diario |
 | Resumen por género (23), un mensaje | — | categoría «RESUMEN POR GÉNERO», `#<genero>-resumen` | `digest`, diario |
-| Libros Kindle: 3 gratis y 2 ofertas, por la tarde | «Libros Kindle gratis y ofertas» | `#kindle` | formato `kindle` |
-| Audiolibros nuevos en Audible, hasta 5 al día | «Audiolibros en español» | `#audiolibros` | formato `audiolibros`, diario |
+| Libros Kindle: 3 gratis y 2 ofertas, por la tarde | `libros_kindle_gratis` | `#kindle` | formato `kindle` |
+| Audiolibros nuevos en Audible, hasta 5 al día | `audiolibros_gratis_es` | `#audiolibros` | formato `audiolibros`, diario |
 
 - **Reparto por la categoría de la web.** `scripts/canales_comunidad.py` (`canal_de`) lleva cada libro al canal de su primera ruta de `data/reading-amazon-rutas.json` (subgénero, género o tipo), según `rutas` de cada grupo en `data/communities.json`. Las `categories` antiguas quedan de respaldo. El botón de la ficha usa la misma función, así que lleva al canal donde sale el libro.
 - **Kindle.** `scripts/telegram_kindle.py` corre en el PC (Amazon no responde a Actions), comprueba precio, idioma y nota de cada ficha y lanza el workflow con la entrada `kindle`. El worker solo publica una selección con fecha de hoy.
@@ -47,7 +47,8 @@ Todo sale de los libros del día de la web (`/recomendaciones/`), a las 11:30 ho
 - El secreto `READING_TELEGRAM_CHANNELS_JSON` guarda la lista de destinos: `group` (un `id` de `data/communities.json`, del que salen las categorías), `platform`, `mode`, `period`, y `chat_id` + `token_env` (Telegram) o `webhook` (Discord).
 - `READING_TELEGRAM_CHANNELS_EXTRA_JSON` (`{"channels": [...]}`, misma forma) guarda los canales añadidos desde el 25/12/2026: un alta no obliga a reescribir el secreto grande, que no tiene copia.
 - El ciclo escribe en el registro qué grupos de Telegram están guardados por `@nombre`: esos dejan de recibir si el canal pasa a privado o cambia de nombre.
-- Telegram admite 10 canales con nombre público por cuenta (20 con Premium). Están los 10 usados; el resto entra por enlace de invitación.
+- Telegram admite 10 canales con nombre público por cuenta (20 con Premium). Están los 10 usados; el resto entra por enlace de invitación. El 25/12/2026 «Próximos lanzamientos» y «Ensayo» cedieron el suyo a Kindle y Audiolibros, que son los que más se buscan.
+- **Dos enlaces por mensaje en Kindle y Audiolibros**, en este orden: el alta de la prueba gratis (`scripts/pruebas_amazon.py`) y el libro. Llevan el mismo `tag` y Amazon los paga por separado. Sin precio en los audiolibros: el del catálogo puede tener días.
 - El worker lee `data/communities.json` de `main`: **mergear antes de actualizar el secreto** si este nombra grupos nuevos, o el ciclo falla en `resolve_groups`.
 - Nunca guardar en el repositorio tokens de bot, `chat_id` privados ni URLs de webhook.
 

@@ -230,7 +230,7 @@ def from_reading_catalogue(
         "audiolibros": canales_comunidad.audiolibros(
             [b for b in source["libros"] if en_la_web(b)], today, tag,
             lambda b: cover_url(b, cover_root),
-            lambda b: canales_comunidad.nombre_genero((web.get(b["id"]) or [None])[0], rutas), asin_from_url,
+            lambda b: canales_comunidad.nombre_genero((web.get(b["id"]) or [None])[0], rutas), asin_from_url, web,
         ) if today and rutas else [],
         "anuncios": canales_comunidad.anuncios(comunidades or {}, today) if today else [],
     }

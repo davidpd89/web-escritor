@@ -99,6 +99,13 @@ class Formatos(unittest.TestCase):
         sin_comprobar['formatos_compra'][0]['fecha_verificacion'] = '2026-12-01'
         self.assertEqual([b['title'] for b in self.lista([self.audio(1), viejo, futuro, sin_comprobar])], ['Libro 1'])
 
+    def test_no_salen_audiolibros_eroticos(self):
+        libro = {**self.audio(1), 'id': 'x'}
+        rutas = {'x': [('novela-y-literatura', 'romantica-y-erotica', 'erotica')]}
+        self.assertEqual(cc.audiolibros([libro], HOY, 't', lambda b: None, lambda b: '', asin_from_url, rutas), [])
+        rutas['x'] = [('novela-y-literatura', 'romantica-y-erotica', '')]
+        self.assertEqual(len(cc.audiolibros([libro], HOY, 't', lambda b: None, lambda b: '', asin_from_url, rutas)), 1)
+
     def test_texto_del_audiolibro(self):
         texto = cc.texto_audiolibro(self.lista([self.audio(1)])[0], tg.euros, tg.shorten)
         self.assertIn('#publicidad', texto)
@@ -106,6 +113,8 @@ class Formatos(unittest.TestCase):
         self.assertIn('tag=davidporto-21', texto)
         self.assertIn('Algo &lt;pasa&gt;.', texto)
         self.assertIn('se renueva de pago', texto)
+        self.assertLess(texto.index('/hz/audible/mlp/'), texto.index('/dp/B0AUDIO001'), 'primero la prueba')
+        self.assertNotIn('9,99', texto)
         self.assertLessEqual(tg.visible_length(texto), tg.CAPTION_LIMIT)
 
     def enviar(self, catalogo, base):
@@ -156,6 +165,8 @@ class Kindle(unittest.TestCase):
         self.assertIn('GRATIS', gratis)
         self.assertIn('https://www.amazon.es/dp/B0KINDLE01?tag=davidporto-21', gratis)
         self.assertIn('comprobado hoy a las 17:30', gratis)
+        self.assertLess(gratis.index('/kindle-dbs/hz/signup'), gratis.index('/dp/B0KINDLE01'), 'primero la prueba')
+        self.assertIn('se renueva de pago', gratis)
         rebajado = cc.texto_kindle(self.leer(precio_centimos=299, antes_centimos=999)[0], tg.euros, tg.shorten)
         self.assertIn('antes 9,99', rebajado)
         self.assertNotIn('GRATIS', rebajado)
