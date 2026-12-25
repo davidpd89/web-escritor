@@ -107,13 +107,16 @@ def dead(url: str, root: Path = ROOT) -> bool:
 
 
 def urls(root: Path = ROOT) -> list[str]:
-    """Las URL de terceros que pinta una ficha de autor o de sello (web, nota biográfica y fuentes de sus textos)."""
+    """Las URL de terceros que pinta una ficha de autor o de sello (web, nota biográfica, web oficial del sello y fuentes de sus textos)."""
     found = []
     for author in json.loads((root / 'data/reading-authors.json').read_text(encoding='utf-8')).get('autores', []):
         if web := author.get('identificadores', {}).get('web'):
             found.append(web)
         if bio := author.get('biografia_fuente_url'):
             found.append(bio)
+    sellos = root / 'data/editoriales-wikidata.json'  # web oficial (P856) de las editoriales emparejadas
+    if sellos.is_file():
+        found += [e['web'] for e in json.loads(sellos.read_text(encoding='utf-8')).get('editoriales', {}).values() if e.get('web')]
     textos = glob.glob(str(root / 'data/reading-author-texts/*.json')) + glob.glob(str(root / 'data/reading-publisher-texts/*.json'))
     for path in sorted(textos):
         found += [s['url'] for s in json.loads(Path(path).read_text(encoding='utf-8')).get('fuentes', []) if s.get('url')]

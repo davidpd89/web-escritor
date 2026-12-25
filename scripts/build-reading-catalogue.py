@@ -43,7 +43,7 @@ import site_clock
 import amazon_rutas_catalogo
 import generos_jerarquia
 import reading_catalogue_store as catalogue_store  # noqa: E402
-from editoriales_wikidata import wikidata_url  # noqa: E402
+from editoriales_wikidata import web_oficial, wikidata_url  # noqa: E402
 
 _tildes_spec = importlib.util.spec_from_file_location('check_copy_tildes', Path(__file__).resolve().parent / 'check-copy-tildes.py')
 copy_tildes = importlib.util.module_from_spec(_tildes_spec)
@@ -5693,7 +5693,10 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     summary = p['nombre'] + (' (sello independiente)' if publisher_is_independent(p) else ' (' + p['grupo'] + ')') + ': ' + str(count) + (' libro' if count == 1 else ' libros') + ' en este catálogo, según las fichas oficiales de la editorial.'
     own = PUBLISHER_TEXTS.get(p['slug'])
     own_before, own_after = publisher_text_sections(p, own) if own else ('', '')
-    own_sources = [f for f in (own or {}).get('fuentes', []) if f['url'] not in {s['url'] for s in p['fuentes']}]
+    # La web oficial de Wikidata (P856, de un emparejado confirmado) solo si el control de enlaces la dio por viva.
+    web = web_oficial(p['slug'])
+    own_sources = [f for f in ([{'titulo': 'Web oficial de ' + p['nombre'], 'url': web}] if web and third_party_links.alive(web) else [])
+                   + (own or {}).get('fuentes', []) if f['url'] not in {s['url'] for s in p['fuentes']}]
     belongs = 'Es un sello independiente' if publisher_is_independent(p) else 'Pertenece a ' + esc(p['grupo'])
     context = '<section aria-labelledby="publisher-context"><h2 id="publisher-context">Este sello en el catálogo</h2><p>' + belongs + ' y reúne ' + str(count) + (' libro' if count == 1 else ' libros') + ' de este catálogo (no toda su producción).</p>'
     if topics:

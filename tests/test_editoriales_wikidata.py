@@ -33,6 +33,29 @@ class EmparejarDatos(unittest.TestCase):
         ok, _, _ = w.emparejar_datos(ENTIDADES[:1], [ficha], {})
         self.assertEqual(ok['ediciones-siruela']['confirmado_por'], 'web')
 
+    def test_la_web_oficial_viaja_con_el_emparejado_solo_si_es_https(self):
+        ok, _, _ = w.emparejar_datos(ENTIDADES[:1], [FICHA], {'ediciones-siruela': ['9788478440009']})
+        self.assertEqual(ok['ediciones-siruela']['web'], 'https://www.siruela.com/')
+        http = [dict(ENTIDADES[0], web='http://www.siruela.com/')]
+        ok, _, _ = w.emparejar_datos(http, [FICHA], {'ediciones-siruela': ['9788478440009']})
+        self.assertNotIn('web', ok['ediciones-siruela'])
+        # Sin confirmar no hay web: el nombre solo no basta tampoco para enlazar su página.
+        ok, sin, _ = w.emparejar_datos(ENTIDADES[:1], [FICHA], {'ediciones-siruela': ['9780000000002']})
+        self.assertEqual(ok, {})
+
+    def test_web_oficial_lee_solo_emparejadas(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / 'data').mkdir()
+            (Path(tmp) / 'data/editoriales-wikidata.json').write_text(json.dumps({'editoriales': {
+                'siruela': {'qid': 'Q1', 'url': 'https://www.wikidata.org/wiki/Q1', 'web': 'https://www.siruela.com/'},
+                'otra': {'qid': 'Q2', 'url': 'https://www.wikidata.org/wiki/Q2'}}}), encoding='utf-8')
+            self.assertEqual(w.web_oficial('siruela', tmp), 'https://www.siruela.com/')
+            self.assertEqual((w.web_oficial('otra', tmp), w.web_oficial('nada', tmp)), ('', ''))
+            import reading_author_links
+            (Path(tmp) / 'data/reading-authors.json').write_text('{"autores": []}', encoding='utf-8')
+            self.assertEqual(reading_author_links.urls(Path(tmp)), ['https://www.siruela.com/'])
+
     def test_dos_entidades_confirmadas_es_ambiguo(self):
         # «Siruela» es alias de Q1 y etiqueta de Q2: con libros de ambos prefijos no se elige ninguna.
         ficha = {'slug': 'siruela', 'name': 'Siruela', 'website_url': None}
