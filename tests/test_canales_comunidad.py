@@ -205,6 +205,16 @@ class Formatos(unittest.TestCase):
         self.assertEqual(cc.anuncios(comunidades, HOY), [], 'sin enlace no se anuncia un canal')
 
 
+class NombresSinMarcas(unittest.TestCase):
+    """Políticas de Amazon Afiliados, Requisitos de Participación 1(g): ninguna marca suya en el nombre de un canal."""
+
+    def test_ningun_canal_lleva_marca_de_amazon_en_nombre_o_enlace(self):
+        grupos = json.loads((ROOT / 'data' / 'communities.json').read_text(encoding='utf-8'))['groups']
+        for g in grupos:
+            for campo in ('name', 'invite', 'discord_invite'):
+                self.assertNotRegex(str(g.get(campo) or '').lower(), 'kindle|amazon|audible', (g['id'], campo))
+
+
 class Kindle(unittest.TestCase):
     def test_la_duracion_de_la_prueba_es_la_que_dice_amazon_hoy(self):
         self.assertEqual(tk.prueba_kindle(lambda _u: '<b>Kindle+</b> <span>2 meses</span> por 0,00&nbsp;€'), '2 meses')
