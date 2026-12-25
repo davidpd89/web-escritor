@@ -21,6 +21,7 @@ CAMPOS_LIBRO_FICHA = (
     'narradores',           # [nombre]: «Narrado por» de la ficha del audiolibro (no se pinta aún: diseño con David)
     'duracion_audiolibro_min',  # minutos de la ficha del audiolibro (idem)
     'otros_idiomas',        # [{idioma, asin}]: la misma obra traducida (selector «Idioma» de la ficha), sin el castellano
+    'formatos_en_suscripcion',  # {formato: día visto}: a 0 € con Kindle Unlimited (ebook) o Audible (audiolibro)
     'formatos_solo_terceros',  # {fecha, formatos: [formato]}: Amazon no los vende (solo otros vendedores): no se enlazan
 )
 
@@ -127,6 +128,10 @@ def campos_invalidos(libro):
                                and x['idioma'] in LENGUAS.values() and isinstance(x['asin'], str) and _ASIN.fullmatch(x['asin']) for x in oi)
                                and len({x['idioma'] for x in oi}) == len(oi)):
         out.append('otros_idiomas inválido')
+    su = libro.get('formatos_en_suscripcion')
+    if su is not None and not (isinstance(su, dict) and su and set(su) <= {'ebook', 'audiolibro'}
+                               and all(isinstance(d, str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}', d) for d in su.values())):
+        out.append('formatos_en_suscripcion inválido')
     st = libro.get('formatos_solo_terceros')
     if st is not None and not (isinstance(st, dict) and set(st) == {'fecha', 'formatos'} and _texto(st['fecha'])
                                and isinstance(st['formatos'], list) and st['formatos'] and all(_texto(x) for x in st['formatos'])

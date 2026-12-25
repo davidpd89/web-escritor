@@ -1638,11 +1638,18 @@ def page_ficha(document):
         ficha['migas']=crumbs
     if (pvp:=euros_cents(data.get('pvp') if isinstance(data.get('pvp'),str) else None)) and 100<=pvp<=20000:
         ficha['pvp_centimos']=pvp
+    # Kindle Unlimited y Audible: «0,00 € o 4,99 € para comprar», «0,00 € con la suscripción».
+    incluidos={}
+    for fmt,item in edge_formats(document):
+        if fmt in ('ebook','audiolibro') and '€' in (texto:=str(item.get('texto') or '')):
+            incluidos.setdefault(fmt,bool(re.search(r'\b0,00\s*€.*(?:para comprar|suscripci)',texto)))
+    if incluidos:
+        ficha['en_suscripcion']=incluidos
     prices={}
     estados=ficha_disponibilidad(edge_formats(document),data.get('disponibilidad'))
     terceros={e['asin'] for e in estados if e['estado']=='terceros'}
     for fmt,item in edge_formats(document):
-        cents=euros_cents(item.get('precio'))
+        cents=euros_cents(item.get('precio')) or euros_cents((re.search(r'o\s+([\d.]+,\d{2}\s*€)\s+para comprar',str(item.get('texto') or '')) or [None,None])[1])
         if not cents or item['asin'] in terceros:
             continue  # el precio de un formato que Amazon no vende es el de otro vendedor (o no hay): no se usa
         if fmt=='audiolibro' and item.get('socio'):
@@ -1711,6 +1718,7 @@ CAMPOS_FICHA={
     'preventa':'registro: la fecha de salida ya la trae fecha_publicacion; marca la ficha para volver a leerla al salir',
     'comprados_juntos':'libro.tambien_compraron, los primeros («Comprados juntos habitualmente»)',
     'otros_idiomas':'libro.otros_idiomas (apply_ficha_completa): la obra traducida → filtro y ficha',
+    'en_suscripcion':'libro.formatos_en_suscripcion (marcar_suscripcion): Kindle Unlimited y Audible → tarjeta, ficha y filtro',
     'del_autor':'registro: «Títulos populares de este autor»; los que no están en el catálogo son candidatos a alta',
     'tambien_compraron':'libro.tambien_compraron (ids del catálogo) → primeros de «También te puede interesar»',
     'tambien_vieron':'libro.tambien_vieron (ids del catálogo) → relleno de «También te puede interesar»',

@@ -29,7 +29,7 @@ Se decide en el PC, antes de la carga. A Actions solo llegan los libros en estad
 
 De todos los que se abren se conserva la ficha. Los que ya se ven autopublicados o agendas en el listado no se abren.
 
-Orden: primero los que tienen portada y, entre ellos, los de ISBN español; lo que sale hoy, lo próximo por cercanía y, al final, lo salido en los 7 últimos días.
+Orden (David, 25/12): primero lo que sale de hoy a 7 días; después, semana a semana; al final, lo salido en los 7 últimos días. Dentro de cada semana, antes los que ya tienen portada.
 
 ## Fase 1. Listado diario
 
@@ -44,8 +44,8 @@ El lector abre cada categoría de Libros de amazon.es, en español y por fecha.
 | «Más vendido» y su categoría | Distintivo de la tarjeta |
 | Categoría recorrida | Género y subgénero |
 | Edad | Infantil y juvenil |
-| Incluido en Kindle Unlimited o Audible | Guardado; no se ve |
-| Segunda mano desde | Guardado; no se ve |
+| Incluido en Kindle Unlimited o Audible | Va al libro (`formatos_en_suscripcion`). Falta pintarlo en tarjeta, ficha y filtro |
+| Segunda mano desde | No se enseña (David, 25/12) |
 
 No se guarda: entrega, Prime, cuotas, promociones y anuncios.
 
@@ -67,14 +67,17 @@ Entran los libros del listado que salen de hoy en adelante, o salieron en los 7 
 | Precio y disponibilidad de cada formato | Botones de compra. Lo que solo venden terceros no se enlaza |
 | Comprados juntos y «también compraron» | Los primeros de «También te puede interesar» |
 | «También vieron» y relacionados | Completan «También te puede interesar» |
+| Página del autor | Se abre a continuación: foto, biografía y todos sus libros, para su ficha de autor |
 | Biografía del autor | Material para que la IA escriba su texto; no se copia |
 | Reseñas y «Los clientes dicen» | Material para la IA; no se copian |
 | Reparto de estrellas (5 a 1) | No se enseña (David, 25/12): bastan la nota y el número de opiniones |
 | La misma obra en otros idiomas | Va al libro (`otros_idiomas`). Falta pintarlo: banderas, filtro y ediciones dentro de la ficha |
-| Imágenes interiores, láminas y vídeos | Guardado; no se ve |
-| Otros libros del autor | Guardado; no se ve |
+| Imágenes interiores, láminas de la editorial y vídeos | No se enseñan: pesan y no ayudan a posicionar. El texto de las láminas sirve a la IA |
+| Otros libros del autor | Falta pintarlo: carrusel en la ficha y lista en la página del autor |
 
 No se guarda: patrocinados, historial de navegación, entrega y garantías.
+
+Un dato que no conocemos no para nada: se apunta en `campos-nuevos.json` (y en `amazon-fichas.json`) con un ejemplo, para revisarlo a mano.
 
 De los libros relacionados solo se enlazan los que están en la web. Se añaden en la publicación siguiente a la del libro.
 
@@ -102,7 +105,7 @@ La IA recibe la ficha guardada y escribe «para quién es» y el resto del texto
 3. Otros idiomas de un libro en español (aprobado por David): filtro «Idioma», banderas pequeñas y las ediciones traducidas dentro de su ficha. Nunca una ficha aparte en el catálogo.
 4. Libros sin edición en español: recorrer también los listados de otros idiomas y guardarlos para un catálogo propio de cada idioma.
 5. Fase 4 dato a dato y fase 5 con la ficha guardada.
-6. Decidir con David si se enseñan las láminas, los vídeos y los otros libros del autor.
+6. Pintar Kindle Unlimited y Audible (tarjeta, ficha y filtro) y el carrusel «Otros libros de…» (aprobado por David, 25/12).
 
 ## Dónde está cada cosa
 

@@ -500,6 +500,23 @@ def _asin_enlace(url):
     return m[1] if m else None
 
 
+def marcar_suscripcion(book, vistos, dia):
+    """libro.formatos_en_suscripcion: {formato: día} de los que Amazon da a 0 € con Kindle Unlimited o Audible. `vistos` es
+    {formato: True | False} de esta lectura; lo que no vio se queda, y el builder lo deja caducar por su día."""
+    if not isinstance(vistos, dict) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', dia or ''):
+        return None
+    antes = book.get('formatos_en_suscripcion') or {}
+    ahora = {f: d for f, d in antes.items() if vistos.get(f) is not False or d > dia}
+    ahora.update({f: max(dia, antes.get(f, '')) for f, si in vistos.items() if si})
+    if ahora == antes:
+        return None
+    if ahora:
+        book['formatos_en_suscripcion'] = dict(sorted(ahora.items()))
+    else:
+        book.pop('formatos_en_suscripcion', None)
+    return 'suscripcion' if set(ahora) != set(antes) else None
+
+
 def marcar_solo_terceros(book, estados, record):
     """libro.formatos_solo_terceros: los formatos del libro cuyo ASIN la ficha dice que solo venden otros vendedores
     («1 opción a partir de…»); el builder no los enlaza (purchase_formats). Se casa por ASIN, no por nombre, para no
@@ -584,6 +601,8 @@ def apply_ficha_completa(book, record, ficha, asins):
     if idiomas and idiomas != book.get('otros_idiomas'):  # una lectura sin el selector no borra lo que ya había
         book['otros_idiomas'] = idiomas
         puestos.append('otros_idiomas')
+    if (cambio := marcar_suscripcion(book, ficha.get('en_suscripcion'), str(ficha.get('en_suscripcion_fecha') or record.get('fecha') or '')[:10])):
+        puestos.append(cambio)
     for campo, claves in (('tambien_compraron', ('comprados_juntos', 'tambien_compraron')), ('tambien_vieron', ('tambien_vieron', 'relacionados'))):
         if not any(k in ficha for k in claves):
             continue  # la ficha no trajo el carrusel (lectura parcial): se queda lo que había
@@ -910,13 +929,15 @@ def main(argv=None):
         anotar_pid_lector()
         barrido = arrancar_barrido(args, amazon_edge) if args.barrido else None
         planas = fichas_planas() if args.fichas and args.planas else None
-        nuevos = (amazon_fichas_completas.Nuevos(amazon_edge.lector(), LOCAL, amazon_listados.leer_fondo, amazon_listados.arbol_completo)
+        lector_autores = amazon_autores.Lector(amazon_edge.lector()) if args.autores else None
+        nuevos = (amazon_fichas_completas.Nuevos(amazon_edge.lector(), LOCAL, amazon_listados.leer_fondo, amazon_listados.arbol_completo,
+                                                 autores=lector_autores)
                   if args.fichas and args.nuevos else None)
         try:
             loop(args, amazon_edge.fetch,
                  amazon_listados.Barredor(amazon_edge.lector(), fondo=args.fondo, rapido=barrido is not None)
                  if args.listados else None,
-                 amazon_autores.Lector(amazon_edge.lector()) if args.autores else None,
+                 lector_autores,
                  amazon_isbn_sueltos.Sueltos(amazon_edge.lector()) if args.fichas and args.sueltos else None, planas, nuevos)
         finally:
             if planas is not None:
