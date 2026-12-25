@@ -86,7 +86,7 @@ class HiloTest(unittest.TestCase):
         f.actualizar({}, {})
         self.esperar(lambda: len(pedidos) == 1 and not f.activa)
         self.esperar(lambda: f.leidas == 2)
-        self.assertEqual(f.despacio, 0.01, 'tras un freno sigue pidiendo más despacio aunque Amazon ya responda')
+        self.assertEqual(f.despacio, 0.02, 'dos frenos: la pausa se dobla y sigue pidiendo más despacio aunque Amazon ya responda')
         self.assertEqual(pedidos, ['a', 'a', 'a', 'b'])
         self.assertEqual({r['estado'] for r in f.vistas().values()}, {'ok'})
         seguir.set()
