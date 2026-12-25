@@ -24,15 +24,15 @@ SOURCE_TITLES = {'www.todostuslibros.com': 'Ficha del libro en todostuslibros.co
 NOMBRE_MAX = 120
 SLUG_MAX = 60
 _VALID_NAME = re.compile(r"[^\W_](?:[^\W_]|[ &.,'’·/-]){1,%d}\Z" % (NOMBRE_MAX - 2))
-_GENERIC = {'editorial', 'varios', 'sin editorial', 'desconocida', 'n/a'}
+_GENERIC = {'editorial', 'varios', 'sin editorial', 'desconocida', 'desconocido', 'n/a'}
 # Marcas de autoedición que no nombran a ningún sello: «Autoedición» llegó a tener ficha con libros de ISBN 978-84-09
 # de autores distintos (auditoría como lector de editoriales, 25/12). Las empresas de autoedición (Letrame, Círculo
 # Rojo) sí son sellos con nombre y no entran aquí.
-_SIN_SELLO = {'autoedicion', 'autoeditado', 'autoeditada', 'autopublicado', 'autopublicacion', 'edicion de autor',
+SIN_SELLO = {'autoedicion', 'autoeditado', 'autoeditada', 'autopublicado', 'autopublicacion', 'edicion de autor',
               'edicion del autor', 'autor editor', 'el autor', 'independently published', 'self published',
               'self publishing', 'publicacion independiente', 'kdp', 'createspace', 'amazon kdp'}
 # Forma jurídica al final («, S.A.», «S.L.U.»). La clave de casado (catalogo_amazon.publisher_key) ya la ignora.
-LEGAL_FORM = re.compile(r'[\s,]+(?:(?i:s\.\s?[alc]\.?(?:\s?[asup]\.?)?|s\s?[alc]\.(?:\s?[asup]\.?)?|c\.\s?b\.?'
+LEGAL_FORM = re.compile(r'[\s,]+(?:(?i:s\.\s?[alc]\.?(?:\s?[asupbc]\.?)?(?:\s+de\s+c\.?\s?v\.?)?|s\s?[alc]\.(?:\s?[asup]\.?)?|c\.\s?[ab]\.?'
                         r'|ltd\.?|inc\.?|llc|gmbh)|S[ALC][ASUP]?|CB)\s*$')
 # Paréntesis final: año, país, sello matriz o razón social («BLUME (Naturart)», «Esdrújula Ediciones (2020)»).
 _TRAILING_PAREN = re.compile(r'\([^()]*\)\s*$')  # sin espacio delante: lineal (Sonar); bare_name hace el strip
@@ -82,12 +82,16 @@ _VALID_GROUP = re.compile(r"[^\W_][\w &.,'’·()/+-]{1,79}", re.UNICODE)
 _GROUP_LABEL = re.compile(r'(?:nombre(?: de la empresa)?|raz[oó]n social|empresa|fabricante|editorial)\s*:\s*', re.I)
 
 
+# Rótulos del bloque «Datos del fabricante» que el lector toma por la empresa (25/12: 5 de 1.195 sellos nuevos).
+_NO_ES_GRUPO = re.compile(r'(?:contacto|informaci[oó]n) de (?:contacto|seguridad)|aviso legal|atenci[oó]n al|datos de la editorial', re.I)
+
+
 def clean_group(text: str) -> str:
     """El grupo editorial limpio, o '' si no tiene pinta de nombre (letras, cifras y puntuación de razón social)."""
     # UTF-8 leído como Windows-1252 («KÃ³kinos», 24/12): así llegaba el grupo a la ficha y al listado de sellos.
     text = re.sub(r'[﻿​-‍⁠]', '', fix_mojibake(text or '')).strip()
     text = _GROUP_LABEL.sub('', text, count=1).strip().rstrip('.').strip() if _GROUP_LABEL.match(text) else text
-    return text if _VALID_GROUP.fullmatch(text) else ''
+    return text if _VALID_GROUP.fullmatch(text) and not _NO_ES_GRUPO.search(text) else ''
 
 
 def plausible_group(text: str) -> bool:
@@ -145,13 +149,15 @@ def catalogue_publisher(raw_name: str, store: dict, source_url: str, today: str,
     own_key = publisher_key(name)
     # Sin clave propia el nombre es solo oficio («Ediciones», «Editores», «Publishing»): no identifica a un sello y su
     # ficha juntaría libros de editoriales distintas (25/12).
-    if not key or key in _GENERIC or key in _SIN_SELLO or not own_key or own_key in {'libros', 'press'}             or not _VALID_NAME.fullmatch(name):
+    if not key or key in _GENERIC or key in SIN_SELLO or not own_key or own_key in {'libros', 'press'}             or not _VALID_NAME.fullmatch(name):
         raise PublisherError('Nombre de sello no válido para una ficha automática')
     if key in directory_names or (own_key and own_key in {publisher_key(n) for n in directory_names}):
         raise PublisherError('El sello ya existe en el directorio: añadir un alias en la configuración')
     host = urlsplit(source_url).hostname
     group = GROUPS.get(host) or (group if host in SOURCE_TITLES else '')
     group = clean_group(group)
+    if normalize_text(group) == normalize_text(bare_name(raw_name)):
+        group = name  # «ALTROCANTO» como grupo de «Altrocanto»: independiente, con una sola grafía
     if not group or not 2 <= len(group) <= 80:
         raise PublisherError('Fuente de sello no revisada')
     title = SOURCE_TITLES.get(host, 'Ficha oficial de un libro del sello')

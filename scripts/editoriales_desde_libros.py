@@ -11,6 +11,15 @@ La carga no crea fichas (decisión 06/11): un sello desconocido sale en texto y 
    de grupo que Amazon pone en lugar del sello («Penguin Random House Grupo Editorial») y la basura del campo.
 3. Enlaza todos los libros de esa clave. Una vez existe la ficha, la carga diaria enlaza sola los libros nuevos.
 
+25/12 (David: ninguna editorial sin su página). Medido: 8.550 de 30.137 publicados sin enlace en 3.117 nombres; el
+mínimo de 3 libros dejaba fuera 2.700 nombres para siempre. Ahora:
+- Mínimo 1. Una ficha pequeña y sin texto ya sale noindex (builder.publisher_is_thin) y se indexa sola al crecer.
+- Si todostuslibros da OTRO sello para el ISBN («Penguin Random House Grupo Editorial», «Editorial», «Narrativa», el
+  nombre del autor), manda el registro del ISBN: cada libro va a su sello real, y los que constan como autoedición
+  quedan como «Autoedición», que es lo que lee reading_autopublicado.
+- Sin ISBN español no hay registro que pedir: el sello entra con la ficha de Amazon como fuente si ha publicado aquí a
+  dos autores distintos y no es plataforma, reimpresor bajo demanda ni nombre de grupo (`sellos_extranjeros`).
+
 Lo que no se confirma se queda en texto, como hoy; el lote nunca cae por un sello.
 
 Cola automática (16/12): la cola de sellos por crear no la consumía nadie (este lote se lanzaba a mano) y 6.8 mil libros
@@ -36,7 +45,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
 from catalogo_amazon import publisher_key, publisher_key_index  # noqa: E402
-from reading_catalogue_publishers import PublisherError, catalogue_publisher, clean_group, display_name  # noqa: E402
+from reading_autopublicado import motivo as autopublicado  # noqa: E402
+from reading_catalogue_publishers import (GROUPS, SIN_SELLO, PublisherError, bare_name, catalogue_publisher, clean_group,  # noqa: E402
+                                          display_name)
 from reading_intake_core import normalize_text  # noqa: E402
 from reading_ttl_source import ttl_canonical, ttl_publisher  # noqa: E402
 
@@ -44,6 +55,17 @@ SPANISH_ISBN = ('97884', '97913')  # todostuslibros solo recoge el registro espa
 TRIES_PER_PUBLISHER = 3
 REINTENTO_DIAS = 30  # un sello que la fuente no confirmó no se vuelve a pedir antes (el ISBN o la fuente pueden cambiar)
 INTENTOS = '.local/catalogo/intentos-sellos.json'
+AUTOEDICION = 'Autoedición'
+# Reimpresores bajo demanda y distribuidores: escanean o reparten libros ajenos, no tienen catálogo propio que contar.
+REIMPRESORES = {publisher_key(n) for n in (
+    'Legare Street Press', 'Forgotten Books', 'Library of Alexandria', 'Culturea', 'Bibliomanager', 'PublishDrive',
+    'Ebookit.com', 'Wentworth Press', 'Kessinger Publishing', 'Nabu Press', 'Hansebooks', 'Outlook Verlag')}
+# Nombres de grupo o de colección que Amazon pone en el campo de la editorial.
+NO_SON_SELLO = {publisher_key(n) for n in (*GROUPS.values(), 'Penguin Random House', 'PRH Grupo Editorial', 'Narrativa',
+                                           'Novela Gráfica', 'Fuera de Colección', 'Editorial Independiente',
+                                           'Psicología', 'Cómic', 'Infantil', 'Juvenil', 'Poesía', 'Ensayo', 'Teatro',
+                                           'Historia', 'Arte', 'Cocina', 'Música', 'Filosofía', 'Clásicos', 'Trayectos')}
+TTL_CORTE = 39  # todostuslibros corta el nombre a 40 caracteres («Geoforenseek Editorial Cientifica y Acad»)
 
 
 def linked(book) -> bool:
@@ -83,17 +105,62 @@ def reparar_grupos(store):
     return changed
 
 
-def confirm(key, books, consulta):
-    """(sello, grupo, url) de la primera ficha de todostuslibros cuyo sello tiene la misma clave, o None."""
-    isbns = [b['isbn13'] for b in books if str(b.get('isbn13', '')).startswith(SPANISH_ISBN)]
-    for isbn in list(dict.fromkeys(isbns))[:TRIES_PER_PUBLISHER]:
-        document = consulta(isbn)
-        if not document:
-            continue
-        page = ttl_canonical(document)
-        publisher, maker = ttl_publisher(document)
-        if page and publisher and publisher_key(publisher) == key:
-            return publisher, group_for(publisher, maker), page
+def lector(consulta):
+    """isbn -> (sello, empresa, url) según todostuslibros, o None. Cada ISBN se pide una vez por pasada."""
+    leidos = {}
+
+    def leer(isbn):
+        if isbn not in leidos:
+            document = consulta(isbn)
+            page = ttl_canonical(document) if document else ''
+            publisher, maker = ttl_publisher(document) if document else ('', '')
+            # Edición bilingüe del mismo sello: «Vegueta Ediciones S. L. / Vegueta Edicions».
+            # Algunos traen un cero pegado al final («Salto al Vacío0»).
+            name = re.sub(r'(?<=[^\W\d_])0$', '', publisher.split(' / ')[0].strip())
+            leidos[isbn] = (name, maker, page) if page and name else None
+        return leidos[isbn]
+    return leer
+
+
+def mismo_sello(key, publisher):
+    """¿El registro nombra al mismo sello, quizá con su razón social? «Edebé»/«Grupo EDEBÉ», «LID Editorial»/«LID
+    Editorial Empresarial», «Editorial Sylone»/«Editorial Sylone 4 Iberia»."""
+    other = publisher_key(publisher)
+    other = other.removeprefix('grupo') or other
+    cut = len(publisher) >= TTL_CORTE and key.startswith(other)
+    return bool(key) and (other == key or len(key) >= 3 and other.startswith(key) or bool(other) and cut)
+
+
+def primeros_autores(books):
+    return {normalize_text(a) for b in books for a in b.get('autores', [])[:1]}
+
+
+def marca_de(key, books, leer):
+    """(sello, empresa, url) cuando el registro da la empresa titular de una marca que sí publica con su nombre: «Icaria»
+    de «Ediciones de Intervención Cultural», «Mascarón de Proa» de «Almuzara». Lo es si firman aquí al menos dos autores y
+    todos los ISBN probados coinciden en la misma empresa; si varían, el nombre es un grupo o un campo mal puesto."""
+    isbns = isbns_registrados(books)[:TRIES_PER_PUBLISHER]
+    if key in NO_SON_SELLO or len(isbns) < 2 or len(primeros_autores(books)) < 2:
+        return None
+    found = [leer(isbn) for isbn in isbns]
+    if not all(found) or len({publisher_key(f[0]) for f in found}) != 1 or normalize_text(found[0][0]) in SIN_SELLO:
+        return None
+    owner = found[0][0]
+    return books[0]['editorial'], display_name(owner) if owner.isupper() else owner, found[0][2]
+
+
+def isbns_registrados(books):
+    return list(dict.fromkeys(b['isbn13'] for b in books if str(b.get('isbn13', '')).startswith(SPANISH_ISBN)))
+
+
+def confirm(key, books, leer):
+    """(sello, grupo, url) de la primera ficha de todostuslibros cuyo sello tiene la misma clave, o None. Con la razón
+    social en el registro, el nombre es el de los libros."""
+    for isbn in isbns_registrados(books)[:TRIES_PER_PUBLISHER] if key not in NO_SON_SELLO else ():
+        found = leer(isbn)
+        if found and mismo_sello(key, found[0]):
+            name = found[0] if publisher_key(found[0]) == key else books[0]['editorial']
+            return name, group_for(name, found[1]), found[2]
     return None
 
 
@@ -145,12 +212,60 @@ def asignar(books, store, directory, directory_names, directory_slugs, consulta,
         stats['claves_ya_probadas'] = len(candidates) - len(waiting)
         candidates = waiting
     created = []
+    leer = lector(consulta)
+
+    def ficha(publisher, group, page):
+        """(slug, nombre, es del catálogo) del sello: el que ya existe con esa clave o uno nuevo."""
+        slug, kind = index.get(publisher_key(publisher), (None, None))
+        if kind == 'directorio':
+            return slug, names[slug], False
+        before = {p['slug'] for p in store['editoriales']}
+        item = catalogue_publisher(publisher, store, page, today, directory_names=directory_names,
+                                   directory_slugs=directory_slugs, group=group)
+        if item['slug'] not in before:
+            created.append(item['slug'])
+        return item['slug'], item['nombre'], True
+
+    def por_isbn(books):
+        """El nombre de Amazon no es el sello: cada libro va al que consta en el registro de su ISBN."""
+        done = 0
+        by_isbn = collections.defaultdict(list)
+        for book in books:
+            by_isbn[book.get('isbn13')].append(book)
+        for isbn in isbns_registrados(books):
+            if intentos is not None and not pendiente_de_probar(intentos, 'isbn:' + isbn, today):
+                continue
+            if stop and stop():
+                break
+            found = leer(isbn)
+            try:
+                if found and normalize_text(found[0]) in SIN_SELLO:
+                    for book in by_isbn[isbn]:
+                        book['editorial'] = AUTOEDICION
+                    stats['autoedicion'] += len(by_isbn[isbn])
+                    done += 1
+                    continue
+                target = ficha(found[0], group_for(found[0], found[1]), found[2]) if found else None
+            except PublisherError:
+                target = None
+            if target is None:
+                if intentos is not None:
+                    intentos['isbn:' + isbn] = {'fecha': today, 'resultado': 'sin_sello', 'libros': 1}
+                continue
+            for book in by_isbn[isbn]:
+                link(book, target[0], target[1], catalogue=target[2])
+            stats['enlazados_por_isbn'] += len(by_isbn[isbn])
+            done += 1
+        return done
+
     for key in candidates[:max_sellos]:
         if stop and stop():
             stats['cortado_por_plazo'] += 1
             break
         try:
-            found = confirm(key, pending[key], consulta)
+            found = confirm(key, pending[key], leer) or marca_de(key, pending[key], leer)
+            if not found and por_isbn(pending[key]):
+                continue
         except HTTPError as exc:  # 403/429: la cuota o el acceso son de la fuente entera; se guarda lo hecho
             stats[f'fuente_cortada_{exc.code}'] += 1
             break
@@ -159,23 +274,44 @@ def asignar(books, store, directory, directory_names, directory_slugs, consulta,
             if intentos is not None:
                 intentos[key] = {'fecha': today, 'resultado': 'sin_confirmar', 'libros': len(pending[key])}
             continue
-        publisher, group, page = found
-        before = {p['slug'] for p in store['editoriales']}
         try:
-            item = catalogue_publisher(publisher, store, page, today, directory_names=directory_names,
-                                       directory_slugs=directory_slugs, group=group)
+            slug, name, catalogue = ficha(*found)
         except PublisherError as exc:
             stats['rechazado: ' + str(exc)] += 1
             if intentos is not None:
                 intentos[key] = {'fecha': today, 'resultado': 'rechazado', 'libros': len(pending[key])}
             continue
-        if item['slug'] not in before:
-            created.append(item['slug'])
         for book in pending[key]:
-            link(book, item['slug'], item['nombre'], catalogue=True)
+            link(book, slug, name, catalogue=catalogue)
         stats['enlazados_ficha_nueva'] += len(pending[key])
+    stats['enlazados_extranjeros'] = sellos_extranjeros(pending, ficha)
     stats['sellos_creados'] = len(created)
     return stats
+
+
+def sellos_extranjeros(pending, ficha):
+    """Sellos sin ISBN español, con la ficha de Amazon de uno de sus libros como fuente. Dos autores distintos separan
+    un sello de un autor que firma como editor («Cepeda Juárez, Fernando», «Rubin Editorial»). Devuelve los enlazados."""
+    done = 0
+    for key, books in pending.items():
+        books = [b for b in books if not linked(b)]
+        if key in REIMPRESORES or key in NO_SON_SELLO or not books or isbns_registrados(books) \
+                or any(autopublicado(b) for b in books):
+            continue
+        source = next((u for b in books for u in (b.get('fuente_publicacion_url'), b.get('fuente_bibliografica_url'))
+                       if str(u or '').startswith('https://www.amazon.es/')), None)
+        # «Sánchez Molina, Yesmin Daniela»: apellidos y nombre, una persona que edita a otra.
+        persona = re.fullmatch(r'[^\W\d_]+(?: [^\W\d_]+)?, [^\W\d_]+(?: [^\W\d_]+)?', bare_name(books[0]['editorial']))
+        if not source or persona or len(primeros_autores(books)) < 2:
+            continue
+        try:
+            slug, name, catalogue = ficha(books[0]['editorial'], display_name(books[0]['editorial']), source)
+        except PublisherError:
+            continue
+        for book in books:
+            link(book, slug, name, catalogue=catalogue)
+        done += len(books)
+    return done
 
 
 def directory_entries(root):
@@ -192,7 +328,7 @@ def directory_entries(root):
     return entries, names, slugs
 
 
-def procesar(root, *, minimo=3, max_sellos=None, consulta=None, today=None, escribir=False, stop=None):
+def procesar(root, *, minimo=1, max_sellos=None, consulta=None, today=None, escribir=False, stop=None):
     """Una pasada completa sobre los datos de `root`: enlaza, crea los sellos confirmados y, si `escribir`, guarda
     catálogo, fichas de sello y memoria de intentos (validando antes; si el catálogo no valida, deshace las fichas).
     `consulta=None` solo enlaza con fichas existentes. Devuelve (stats, cambió_algo)."""
@@ -213,6 +349,7 @@ def procesar(root, *, minimo=3, max_sellos=None, consulta=None, today=None, escr
     stats['libros_sin_enlace_despues'] = sum(1 for b in catalogue['libros'] if not linked(b))
     stats['intentos_anotados'] = len(attempts)
     changed = bool(stats['enlazados_ficha_existente'] or stats['enlazados_ficha_nueva'] or stats['grupos_reparados']
+                   or stats['enlazados_por_isbn'] or stats['autoedicion'] or stats['enlazados_extranjeros']
                    or stats['reenlazados_al_directorio'])
     if escribir:
         new_store = json.dumps(store, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
@@ -234,7 +371,7 @@ def procesar(root, *, minimo=3, max_sellos=None, consulta=None, today=None, escr
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     parser.add_argument('--raiz', type=Path, default=ROOT)
-    parser.add_argument('--minimo', type=int, default=3, help='libros mínimos de un sello para crear su ficha')
+    parser.add_argument('--minimo', type=int, default=1, help='libros mínimos de un sello para crear su ficha')
     parser.add_argument('--max-sellos', type=int, default=None)
     parser.add_argument('--sin-red', action='store_true', help='solo enlaza con fichas existentes')
     parser.add_argument('--escribir', action='store_true')
