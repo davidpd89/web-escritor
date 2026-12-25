@@ -250,6 +250,21 @@ def materias_legibles(texto):
 UNA_PAGINAS = re.compile(r'(?<![\d.,])1 páginas')  # «Consta de 1 páginas»: el singular concuerda
 
 
+# Restos de la fuente dentro de la sinopsis (25/12/2026): frases pegadas al perder el salto («la cooperación.Por
+# suerte», ~200), negritas en asteriscos («***Primera edición…***», 19) y el «&» roto («rock‹(›&‹)›roll»).
+# Tras el punto se exige palabra de tres letras a cada lado; «OrcinyPress.com», «S.A.» y las direcciones no casan.
+FRASE_PEGADA = re.compile(r'(?<=[a-záéíóúüñ]{3})([.!?])(?=[¿¡]?[A-ZÁÉÍÓÚÑ][a-záéíóúüñ]{2})')
+ASTERISCOS = re.compile(r'\*{2,}')
+ET_ROTO = re.compile(r'‹\(›&‹\)›')
+
+
+def restos_de_la_fuente(texto):
+    texto = ASTERISCOS.sub('', ET_ROTO.sub('&', texto))
+    trozos = re.split(r'(\s+)', texto)
+    return ''.join(x if '@' in x or '/' in x or x.startswith('www.') else FRASE_PEGADA.sub(r'\1 ', x)
+                   for x in trozos).strip()
+
+
 def normalizar_sinopsis(book):
     cambios = 0
     for key, limite in (('descripcion_breve', DESCRIPCION_MAX), ('sinopsis_breve', 700), ('sinopsis_completa', 4500)):
@@ -259,6 +274,8 @@ def normalizar_sinopsis(book):
             letras = [c for c in limpio if c.isalpha()]
             if letras and sum(c.isupper() for c in letras) / len(letras) > 0.6:  # gritada entera: solo entonces
                 limpio = strip_shouting(limpio)
+            if key != 'descripcion_breve':  # la descripción repite el título tal cual
+                limpio = texto_plano(restos_de_la_fuente(limpio), parrafos=True)
             limpio = FRASE_VACIA.sub('', materias_legibles(limpio) if key == 'descripcion_breve' else limpio)
             if key == 'descripcion_breve':  # empieza por el título, con sus mismos signos sueltos
                 limpio = signos_sueltos(limpio)

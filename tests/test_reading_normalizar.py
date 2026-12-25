@@ -160,6 +160,22 @@ class NormalizarTest(unittest.TestCase):
             self.assertEqual(b['descripcion_breve'], f'Uno, de Ana Ruiz.{despues} Publicación editorial: 3 de mayo de 2026.')
             self.assertEqual(n.normalizar([b]), 0)
 
+    def test_restos_de_la_fuente_en_la_sinopsis(self):
+        for antes, despues in (('No es más frecuente que la cooperación.Por suerte, no solo hay armas.',
+                                'No es más frecuente que la cooperación. Por suerte, no solo hay armas.'),
+                               ('¿Quién mató a Clara?¿Quién la espera en el faro cada noche?',
+                                '¿Quién mató a Clara? ¿Quién la espera en el faro cada noche?'),
+                               ('***Primera edición limitada con cantos metalizados***',
+                                'Primera edición limitada con cantos metalizados'),
+                               ('El universo de Dungeons ‹(›&‹)› Dragons en pantalla.',
+                                'El universo de Dungeons & Dragons en pantalla.'),
+                               ('Más en OrcinyPress.com, en https://web.es/Una.Pagina y S.A. de papel...Sigue',
+                                'Más en OrcinyPress.com, en https://web.es/Una.Pagina y S.A. de papel...Sigue')):
+            book = {'sinopsis_completa': antes}
+            n.normalizar_sinopsis(book)
+            self.assertEqual(book['sinopsis_completa'], despues)
+            self.assertEqual(n.normalizar_sinopsis(book), 0)
+
     def test_nombres_propios_en_minuscula(self):
         for antes, despues in (('Los reyes de españa', 'Los reyes de España'),
                                ('Pack - flash gordon', 'Pack - Flash Gordon'),
