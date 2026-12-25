@@ -10,6 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
+import amazon_listados_aplicar as aplicar  # noqa: E402
+import campos_ficha_amazon  # noqa: E402
 import catalogo_amazon as ca  # noqa: E402
 import reading_amazon_market as market  # noqa: E402
 import reading_taxonomy as tax  # noqa: E402
@@ -68,6 +70,53 @@ class RecordSubjectsTests(unittest.TestCase):
         self.assertNotIn('Autoayuda', subjects)
         self.assertIn('Infantil', subjects)
         self.assertIn('Familia y crianza', ca.node_subjects(item(branch('Vida familiar', ADULT))))
+
+
+class RutasDeLaApiTests(unittest.TestCase):
+    """25/12/2026: el barrido de precios ya recibía los nodos de cada libro y no guardaba sus categorías."""
+
+    def test_mismas_rutas_que_las_migas_y_sin_tiendas(self):
+        # Respuesta real de «El Dordo-Dordo»: departamentos bajo «Categorías» y tiendas bajo «Self Service».
+        desarrollo = branch('Desarrollo y cuestiones personales y sociales', KIDS)
+        real = item(branch('Amistad', branch('Amistad, situaciones sociales y vida escolar', desarrollo)), desarrollo,
+                    branch('Animales y mascotas', KIDS), branch('Libros físicos', STORE))
+        self.assertEqual(aplicar.rutas_de_nodos(real), [
+            'Infantil > Desarrollo y cuestiones personales y sociales > Amistad, situaciones sociales y vida escolar > Amistad',
+            'Infantil > Animales y mascotas'])
+        for malo in (None, {}, {'browseNodeInfo': None}, {'browseNodeInfo': {'browseNodes': 'x'}}, item('x', None), item(TOP)):
+            self.assertEqual(aplicar.rutas_de_nodos(malo), [])
+
+    def test_solo_la_edicion_impresa_del_libro(self):
+        book = {'id': 'x', 'formatos_compra': [{'formato': 'tapa-blanda', 'url': 'https://www.amazon.es/dp/B000000001'}]}
+        payload = {'itemsResult': {'items': [item(branch('Poesía', ADULT)), item(branch('Terror', ADULT), asin='B000000009')]}}
+        self.assertEqual(market.item_routes(book, payload), ['Literatura y ficción > Poesía'])
+
+    def test_las_fuentes_suman_y_no_se_pisan(self):
+        api, listado = ['A > B > C', 'D'], ['A > B', 'E > F']
+        book = {'id': 'x', 'categorias_amazon': aplicar.unir_rutas(api)}
+        self.assertEqual(aplicar.aplicar_categorias(book, {'categorias_amazon': listado}), {'categorias'})
+        self.assertEqual(book['categorias_amazon'], ['A > B > C', 'E > F', 'D'])
+        self.assertEqual(aplicar.aplicar_categorias(book, {'categorias_amazon': listado}), set(), 'la segunda noche no cambia nada')
+        self.assertEqual(aplicar.unir_rutas(book['categorias_amazon'], api), book['categorias_amazon'])
+
+
+class PersonasDeLaApiTests(unittest.TestCase):
+    def test_traductor_e_ilustrador_con_forma_de_persona(self):
+        """Respuesta real (25/12/2026): ilustrador, autor repetido y la editorial puesta de traductora."""
+        book = {'id': 'x', 'autores': ['Rhiannon Fielding'],
+                'formatos_compra': [{'formato': 'tapa-dura', 'url': 'https://www.amazon.es/dp/B000000001'}]}
+        gente = [('Fielding, Rhiannon', 'author'), ('Chatterton, Chris', 'illustrator'), ('Fielding, Rhiannon', 'illustrator'),
+                 ('Penguin Random House Grupo Editorial, S.A.U.', 'translator'), ('Traducciones Imposibles, S.L.', 'translator'),
+                 ('Equipo', 'translator'), ('Sáenz de Heredia, Ana', 'translator'), ('Sáenz de Heredia, Ana', 'translator')]
+        uno = {'asin': 'B000000001', 'itemInfo': {'byLineInfo': {'contributors': [{'name': n, 'roleType': r} for n, r in gente]}}}
+        kindle = {'asin': 'B0KINDLE01', 'itemInfo': {'byLineInfo': {'contributors': [{'name': 'Otra, Persona', 'roleType': 'translator'}]}}}
+        salida = market.item_people(book, {'itemsResult': {'items': [uno, kindle]}}, '2026-12-25')
+        self.assertEqual({k: v[0] for k, v in salida.items()}, {'ilustradores': ['Chris Chatterton'], 'traductores': ['Ana Sáenz de Heredia']})
+        libro = {'autores': book['autores'], 'traductores': salida['traductores'][0], 'traductores_fuente': salida['traductores'][1]}
+        self.assertEqual(campos_ficha_amazon.campos_invalidos(libro), [])
+        self.assertEqual(campos_ficha_amazon.personas_con_fuente(libro, 'traductores'), ['Ana Sáenz de Heredia'])
+        for malo in (None, {}, {'itemsResult': {'items': [{'asin': 'B000000001', 'itemInfo': None}]}}):
+            self.assertEqual(market.item_people(book, malo, '2026-12-25'), {})
 
 
 class PublishedBooksTests(unittest.TestCase):
