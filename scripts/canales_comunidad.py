@@ -216,6 +216,9 @@ def leer_kindle(texto, hoy, tag):
     datos = json.loads(texto)
     if datos.get('fecha') != hoy.isoformat():
         raise ValueError('La selección de Kindle no es de hoy')
+    prueba = str(datos.get('prueba') or '')
+    if prueba and not re.fullmatch(r'[1-9]\d? (?:días|mes|meses)', prueba):
+        raise ValueError('Duración de la prueba mal formada')
     out = []
     for b in datos['libros'][:KINDLE_MAXIMO]:
         asin, portada = b['asin'], b.get('portada') or ''
@@ -230,6 +233,7 @@ def leer_kindle(texto, hoy, tag):
             'rating': str(b.get('nota') or ''), 'cover_url': portada or None, 'release_date': hoy.isoformat(),
             'url': f'https://www.amazon.es/dp/{asin}?tag={quote_plus(tag)}',
             'trial_url': f'{KINDLE_UNLIMITED_TRIAL}?tag={quote_plus(tag)}', 'hora': str(datos.get('hora') or ''),
+            'prueba': prueba,
         })
     return out
 
@@ -245,7 +249,7 @@ def texto_kindle(b, euros, acortar):
             f'<b>{escape(acortar(b["title"], 200))}</b>\n✍️ {escape(acortar(b["author"], 150))}\n{precio}\n'
             + (' · '.join(datos) + '\n' if datos else '')
             + (f'\n{escape(acortar(b["synopsis"], 300))}\n' if b.get('synopsis') else '')
-            + f'\n🎁 ¿Aún no tienes Kindle+ (antes Kindle Unlimited)? <a href="{escape(b["trial_url"], quote=True)}">Activa aquí la prueba gratis</a>'
+            + f'\n🎁 ¿Aún no tienes Kindle+ (antes Kindle Unlimited)? <a href="{escape(b["trial_url"], quote=True)}">Activa aquí la prueba gratis{" de " + b["prueba"] if b["prueba"] else ""}</a>'
             + f'\n👉 <a href="{escape(b["url"], quote=True)}">{"Descarga este libro gratis" if gratis else "Compra este libro rebajado"}</a> (no necesitas suscripción)'
             + f'\n\n<i>{comprobado} {AVISO_PRUEBA}</i>')
 

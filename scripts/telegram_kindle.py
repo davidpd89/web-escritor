@@ -28,6 +28,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import amazon_plano  # noqa: E402
 from miles_es import miles  # noqa: E402
+from pruebas_amazon import KINDLE_UNLIMITED_TRIAL  # noqa: E402
 from reading_amazon_market import asin_from_url, edge_extract, euros_cents, fetch_amazon_page  # noqa: E402
 
 REPO = 'davidpd89/web-escritor'
@@ -92,6 +93,16 @@ def pedir_json(url):
         return json.load(r)
 
 
+def prueba_kindle(leer=fetch_amazon_page):
+    """Duración de la prueba que ofrece hoy Amazon («2 meses»), o '' si no la dice: entonces el mensaje no la nombra."""
+    try:
+        texto = ' '.join(re.sub('<[^>]*>', ' ', html.unescape(leer(KINDLE_UNLIMITED_TRIAL))).split())
+    except OSError:
+        return ''
+    m = re.search(r'\b([1-9]\d? (?:días|mes|meses)) (?:por 0,00 ?€|gratis)', texto)
+    return m.group(1) if m else ''
+
+
 def seleccionar(enviados, leer_pagina=fetch_amazon_page, leer_ficha=ficha, leer_ofertas=lambda: pedir_json(OFERTAS)):
     """(libros, descartes). Primero los gratuitos en el orden de la lista; después, las rebajas de mayor descuento."""
     libros, descartes, abiertas = [], [], 0
@@ -142,12 +153,13 @@ def main(argv=None):
     for b in libros:
         print(f'  {b["asin"]} {b["precio_centimos"]} cts (antes {b["antes_centimos"]}) {b["titulo"][:70]} · {b["genero"]} · {b["nota"]}')
     if args.ver:
+        print('  prueba de Kindle+ hoy:', prueba_kindle() or 'sin duración')
         return 0
     if not libros:
         print('nada que publicar hoy')
         return 0
     seleccion = json.dumps({'fecha': ahora.date().isoformat(), 'hora': f'{datetime.now(ZoneInfo("Europe/Madrid")):%H:%M}',
-                            'libros': libros}, ensure_ascii=False)
+                            'prueba': prueba_kindle(), 'libros': libros}, ensure_ascii=False)
     # El JSON va por la entrada estándar: en la línea de órdenes de Windows, comillas y longitud lo rompían.
     subprocess.run(['gh', 'workflow', 'run', WORKFLOW, '-R', REPO, '--ref', 'main', '--json'], input=json.dumps({'kindle': seleccion}),
                    text=True, encoding='utf-8', check=True, timeout=120, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))

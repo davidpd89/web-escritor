@@ -4092,7 +4092,14 @@ def format_routes():
     return json.dumps(routes, ensure_ascii=False, separators=(',', ':'))
 
 
-def format_intro(f, current):
+def audiolibro_de_muestra(books):
+    """Oferta del audiolibro ya comprobado más reciente: su página de alta da siempre los 30 días gratis. La general cambia
+    con las campañas (25/12/2026: 0,99 € al mes durante 3 meses, sin prueba) y pierde el código de la promoción."""
+    return next((o for b in books for o in b.get('formatos_compra') or []
+                 if o.get('formato') == 'audiolibro' and o.get('precio_centimos') and '/mfpdp/' in audible_trial_url(o, AUTHOR_TAG)), {})
+
+
+def format_intro(f, current, audio=None):
     """Cabecera de la vista Kindle o Audiolibros: primero la prueba gratis (quien aún no tiene el servicio), luego la
     compra directa (quien ya lo tiene). Está en todas las páginas del catálogo y el JS la muestra al entrar en la vista."""
     attrs = ' target="_blank" rel="sponsored nofollow noopener noreferrer"'
@@ -4102,17 +4109,19 @@ def format_intro(f, current):
         new = '¿Aún no tienes Kindle Unlimited?'
         have = '¿Ya lo tienes o prefieres comprar?'
         buy = 'Pulsa el precio Kindle de cada libro y lo compras directamente en Amazon.'
+        dias = ''  # la duración la cambia Amazon: 30 días o, como el 25/12/2026, 2 meses
     else:
-        trial, gc, name = AUDIBLE_TRIAL + '&tag=' + quote_plus(AUTHOR_TAG), 'audible-prueba-vista', 'Audible'
+        trial, gc, name = audible_trial_url(audio or {}, AUTHOR_TAG), 'audible-prueba-vista', 'Audible'
         new = '¿Aún no tienes Audible?'
         have = '¿Ya eres socio o prefieres comprar?'
         buy = 'Pulsa el precio del audiolibro de cada libro y lo compras directamente en Amazon.'
+        dias = ' 30 días'
     return (f'<div class="catalogue-format-intro" data-format-intro="{f}"' + ('' if current == f else ' hidden') + '>'
             f'<p class="catalogue-format-intro__step"><strong>{new}</strong> <a class="catalogue-format-intro__trial" href="{esc(trial)}"{attrs} data-gc="{gc}">'
-            f'Pruébalo gratis 30 días <span aria-hidden="true">↗</span><span class="sr-only"> ({name}; otra pestaña)</span></a></p>'
+            f'Pruébalo gratis{dias} <span aria-hidden="true">↗</span><span class="sr-only"> ({name}; otra pestaña)</span></a></p>'
             f'<p class="catalogue-format-intro__step"><strong>{have}</strong> {buy}</p>'
             f'<p class="catalogue-format-intro__step"><strong>¿Los quieres cada día?</strong> <a href="{esc(canal["invite"])}" rel="noopener" data-gc="telegram-canal-{canal["id"]}">{esc(canal["name"])} en Telegram</a></p>'
-            '<p class="catalogue-format-intro__notice"><small>Publicidad · Enlace de afiliado. 30 días gratis para usuarios elegibles. '
+            f'<p class="catalogue-format-intro__notice"><small>Publicidad · Enlace de afiliado. Prueba gratis{dias and " de" + dias} para usuarios elegibles. '
             'Después, renovación automática de pago salvo cancelación.</small></p></div>')
 
 
@@ -4174,7 +4183,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
              '<a href="#estado=todos" role="switch" aria-checked="false" data-catalogue-view="todos" data-catalogue-toggle '
              'title="Añade los libros que todavía no han salido"><span class="catalogue-views__switch" aria-hidden="true"></span>Incluir próximamente</a>'
              + ''.join(f'<a class="catalogue-views__format" href="{"/recomendaciones/" if f == fmt else FORMAT_PAGES[f]["url"]}" role="button" aria-pressed="{"true" if f == fmt else "false"}" data-format-view="{f}" data-gc="vista-{FORMAT_PAGES[f]["slug"]}">{esc(FORMAT_PAGES[f]["name"])}</a>' for f in FORMAT_PAGES)
-             + '</nav>' + ''.join(format_intro(f, fmt) for f in FORMAT_PAGES))
+             + '</nav>' + ''.join(format_intro(f, fmt, audiolibro_de_muestra(books)) for f in FORMAT_PAGES))
     # Sin enlace «Ver los próximos»: la pestaña «Próximamente» ya lo cubre y, con el arranque diferido, el JS no llegaba a ocultarlo.
     # «Resumen de la semana» es otra página: va fuera de la barra oculta y funciona sin JS.
     upcoming = '<div class="catalogue-shortcuts">' + f'<a class="catalogue-views__week" href="{WEEK_URL}">Resumen de la semana</a>' + catalogue_channel_links(icons=True) + '</div>'

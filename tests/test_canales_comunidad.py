@@ -154,6 +154,16 @@ class Formatos(unittest.TestCase):
 
 
 class Kindle(unittest.TestCase):
+    def test_la_duracion_de_la_prueba_es_la_que_dice_amazon_hoy(self):
+        self.assertEqual(tk.prueba_kindle(lambda _u: '<b>Kindle+</b> <span>2 meses</span> por 0,00&nbsp;€'), '2 meses')
+        self.assertEqual(tk.prueba_kindle(lambda _u: '<p>Disfruta de 30 días gratis</p>'), '30 días')
+        self.assertEqual(tk.prueba_kindle(lambda _u: '<p>3 meses por 0,99 €</p>'), '')
+        datos = {'fecha': HOY.isoformat(), 'hora': '17:30', 'prueba': '2 meses', 'libros': [self.LIBRO]}
+        libro = cc.leer_kindle(json.dumps(datos), HOY, 'davidporto-21')[0]
+        self.assertIn('prueba gratis de 2 meses</a>', cc.texto_kindle(libro, tg.euros, tg.shorten))
+        with self.assertRaises(ValueError):
+            cc.leer_kindle(json.dumps({**datos, 'prueba': '<b>x</b>'}), HOY, 'davidporto-21')
+
     LIBRO = {'asin': 'B0KINDLE01', 'titulo': 'Uno', 'autor': 'Autora', 'precio_centimos': 0, 'antes_centimos': 0, 'sinopsis': 'S',
              'genero': 'Terror', 'nota': '4,2 (90 valoraciones)', 'portada': 'https://m.media-amazon.com/images/I/abc.jpg'}
 
@@ -165,6 +175,7 @@ class Kindle(unittest.TestCase):
         self.assertIn('GRATIS', gratis)
         self.assertIn('https://www.amazon.es/dp/B0KINDLE01?tag=davidporto-21', gratis)
         self.assertIn('comprobado hoy a las 17:30', gratis)
+        self.assertIn('prueba gratis</a>', gratis)
         self.assertLess(gratis.index('/kindle-dbs/hz/signup'), gratis.index('/dp/B0KINDLE01'), 'primero la prueba')
         self.assertIn('se renueva de pago', gratis)
         rebajado = cc.texto_kindle(self.leer(precio_centimos=299, antes_centimos=999)[0], tg.euros, tg.shorten)
