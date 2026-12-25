@@ -42,7 +42,9 @@ class ReadingTelegramTests(unittest.TestCase):
                     old = {**own, "asin": "1234567892", "release_date": "2026-11-05"}
                     future = {**own, "asin": "1234567893", "release_date": "2026-11-12"}
                     jobs = channel_jobs(channel, [own, other, old, future], today, "")
-                    if name == "proximos":
+                    if group.get("formato"):
+                        self.assertEqual(jobs, [])  # Kindle y audiolibros no publican novedades en papel
+                    elif name == "proximos":
                         self.assertEqual(jobs, [])
                         self.assertEqual(len(channel_jobs(channel, [own, future], date(2026, 11, 9), "")), 3)  # cabecera + días 11 y 12
                     elif name == "todos":

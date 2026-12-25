@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "_comment": "Grupos públicos de la página /comunidad/. Solo enlaces públicos de unión (t.me, t.me/addlist, discord.gg); nunca tokens, chat_id ni webhooks. status: active (con invite muestra botón; sin invite, 'Enlace muy pronto', salvo en Discord, donde se entra por la invitación del servidor) o planned ('Próximamente'). categories reutiliza los slugs de data/reading-catalogue.json, igual que la configuración del bot. Horario de publicación: todos los días a las 11:30 (Europe/Madrid); Próximos lanzamientos, los lunes a las 11:30. Si un día no hay libros nuevos, no se publica nada. discord_invite (opcional, solo grupos «temas»): invitación permanente de discord.gg al canal del mismo género del servidor; si falta, se usa la del servidor.",
+  "_comment": "Grupos públicos de la página /comunidad/. Solo enlaces públicos de unión (t.me, t.me/addlist, discord.gg); nunca tokens, chat_id ni webhooks. status: active (con invite muestra botón; sin invite, 'Enlace muy pronto', salvo en Discord, donde se entra por la invitación del servidor) o planned ('Próximamente'). categories reutiliza los slugs de data/reading-catalogue.json, igual que la configuración del bot. Horario de publicación: todos los días a las 11:30 (Europe/Madrid); Próximos lanzamientos, los lunes a las 11:30. Si un día no hay libros nuevos, no se publica nada. discord_invite (opcional, solo grupos «temas»): invitación permanente de discord.gg al canal del mismo género del servidor; si falta, se usa la del servidor. rutas: tipos y géneros de config/generos-jerarquia.json que acoge el canal («novela/terror»); mandan sobre categories, que solo decide cuando el libro no tiene categoría de la web o esta es solo el tipo. formato (kindle o audiolibros): canal por formato, no por género. anuncios: avisos que cada canal publica una sola vez entre desde y hasta.",
   "platforms": {
     "telegram": {
       "name": "Telegram",
@@ -12,7 +12,7 @@
     "discord": {
       "name": "Discord",
       "kind": "Servidor de conversación",
-      "summary": "Club de lectura · David Porto: los mismos avisos que en Telegram, separados en canales que puedes silenciar uno a uno, más foros para pedir recomendaciones, un club de lectura con votaciones y charla entre lectores.",
+      "summary": "Club de lectura · David Porto: los mismos avisos que en Telegram, separados en canales que puedes silenciar uno a uno, más un canal de charla, otro de reseñas y otro de colaboraciones.",
       "invite": "https://discord.gg/3DNkNcyQsX",
       "invite_label": "Entrar al servidor"
     }
@@ -55,10 +55,38 @@
       "categories": []
     },
     {
+      "id": "kindle",
+      "platform": "telegram",
+      "section": "formatos",
+      "name": "Libros Kindle gratis y ofertas",
+      "description": "Ebooks gratis en Kindle y ofertas del día, con el precio comprobado justo antes de publicar.",
+      "cadence": "Todos los días 17:30",
+      "status": "active",
+      "invite": "https://t.me/+kicTmQLBxzAyYjA8",
+      "avatar": "/assets/community-avatars/kindle.webp",
+      "formato": "kindle",
+      "emoji": "📱",
+      "categories": []
+    },
+    {
+      "id": "audiolibros",
+      "platform": "telegram",
+      "section": "formatos",
+      "name": "Audiolibros en español",
+      "description": "Novedades que ya puedes escuchar, con la prueba gratis de Audible.",
+      "cadence": "Todos los días 11:30",
+      "status": "active",
+      "invite": "https://t.me/+JvKMBdeZZrFhM2M0",
+      "avatar": "/assets/community-avatars/audiolibros.webp",
+      "formato": "audiolibros",
+      "emoji": "🎧",
+      "categories": []
+    },
+    {
       "id": "thriller",
       "platform": "telegram",
       "section": "temas",
-      "name": "Thriller y novela negra",
+      "name": "Thriller, misterio y novela negra",
       "description": "Misterio, intriga, policiaca y novela negra.",
       "cadence": "Todos los días 11:30",
       "status": "active",
@@ -67,16 +95,18 @@
       "categories": [
         "misterio-y-thriller",
         "misterio",
-        "tema-novela-negra",
-        "tema-thriller-juvenil"
+        "tema-novela-negra"
       ],
-      "discord_invite": "https://discord.gg/MRC9xdFAJb"
+      "discord_invite": "https://discord.gg/MRC9xdFAJb",
+      "rutas": [
+        "novela/misterio-y-thriller"
+      ]
     },
     {
       "id": "romantica",
       "platform": "telegram",
       "section": "temas",
-      "name": "Romántica",
+      "name": "Novela romántica",
       "description": "Novela romántica, romantasy e historias de amor.",
       "cadence": "Todos los días 11:30",
       "status": "active",
@@ -87,7 +117,10 @@
         "romantasy",
         "tema-amor-y-pareja"
       ],
-      "discord_invite": "https://discord.gg/KrENBABKRh"
+      "discord_invite": "https://discord.gg/KrENBABKRh",
+      "rutas": [
+        "novela/romantica-y-erotica"
+      ]
     },
     {
       "id": "fantasia",
@@ -101,12 +134,14 @@
       "avatar": "/assets/community-avatars/fantasia.webp",
       "categories": [
         "fantasia",
-        "fantasia-juvenil",
         "fantasia-oscura",
         "romantasy",
         "tema-novela-fantastica-juvenil"
       ],
-      "discord_invite": "https://discord.gg/TCfXwERean"
+      "discord_invite": "https://discord.gg/TCfXwERean",
+      "rutas": [
+        "novela/fantasia"
+      ]
     },
     {
       "id": "terror",
@@ -121,7 +156,10 @@
       "categories": [
         "terror"
       ],
-      "discord_invite": "https://discord.gg/mgtbNBV7kd"
+      "discord_invite": "https://discord.gg/mgtbNBV7kd",
+      "rutas": [
+        "novela/terror"
+      ]
     },
     {
       "id": "ciencia-ficcion",
@@ -136,7 +174,10 @@
       "categories": [
         "ciencia-ficcion"
       ],
-      "discord_invite": "https://discord.gg/kvB9GqZRtH"
+      "discord_invite": "https://discord.gg/kvB9GqZRtH",
+      "rutas": [
+        "novela/ciencia-ficcion"
+      ]
     },
     {
       "id": "historica",
@@ -152,33 +193,58 @@
         "novela-historica",
         "historia"
       ],
-      "discord_invite": "https://discord.gg/dWRZSC9y6E"
+      "discord_invite": "https://discord.gg/dWRZSC9y6E",
+      "rutas": [
+        "novela/historica",
+        "historia-y-ensayo/historia"
+      ]
     },
     {
       "id": "infantil-juvenil",
       "platform": "telegram",
       "section": "temas",
-      "name": "Infantil y juvenil",
-      "description": "Lecturas por edades, de primeros lectores a juvenil.",
+      "name": "Libros infantiles",
+      "description": "Cuentos y lecturas para niños, de 0 a 11 años. Los juveniles tienen su propio canal.",
       "cadence": "Todos los días 11:30",
       "status": "active",
       "invite": "https://t.me/infantil_libros_dp",
       "avatar": "/assets/community-avatars/infantil-juvenil.webp",
       "categories": [
-        "infantil",
-        "juvenil",
-        "fantasia-juvenil",
-        "narrativa-juvenil",
-        "tema-novelas-juveniles"
+        "infantil"
       ],
-      "discord_invite": "https://discord.gg/nHQHNgc9Ds"
+      "discord_invite": "https://discord.gg/nHQHNgc9Ds",
+      "rutas": [
+        "infantil-y-juvenil/infantil"
+      ]
+    },
+    {
+      "id": "juvenil",
+      "platform": "telegram",
+      "section": "temas",
+      "name": "Juvenil y young adult",
+      "description": "Novela juvenil y young adult, desde 12 años.",
+      "cadence": "Todos los días 11:30",
+      "status": "active",
+      "invite": "https://t.me/+q4pLK6g550BlYmFk",
+      "avatar": "/assets/community-avatars/juvenil.webp",
+      "rutas": [
+        "infantil-y-juvenil/juvenil"
+      ],
+      "categories": [
+        "juvenil",
+        "narrativa-juvenil",
+        "fantasia-juvenil",
+        "tema-novelas-juveniles",
+        "tema-thriller-juvenil"
+      ],
+      "discord_invite": "https://discord.gg/dcbfAAu3rp"
     },
     {
       "id": "ensayo",
       "platform": "telegram",
       "section": "temas",
-      "name": "Ensayo y no ficción",
-      "description": "Ensayo, filosofía, divulgación científica, política y actualidad.",
+      "name": "Ensayo, política y sociedad",
+      "description": "Ensayo, pensamiento, política, sociedad y actualidad.",
       "cadence": "Todos los días 11:30",
       "status": "active",
       "invite": "https://t.me/ensayo_libros_dp",
@@ -186,15 +252,40 @@
       "categories": [
         "ensayo",
         "filosofia",
-        "divulgacion-cientifica",
+        "politica-y-actualidad",
         "tema-poder-y-politica",
         "tema-actualidad",
         "tema-ciencias-humanas-y-sociales",
-        "tema-economia-politica-sociedad-y-actualidad",
-        "tema-naturaleza",
-        "tema-ciencia-y-tecnologia"
+        "tema-economia-politica-sociedad-y-actualidad"
       ],
-      "discord_invite": "https://discord.gg/vAM8xwJu6n"
+      "discord_invite": "https://discord.gg/vAM8xwJu6n",
+      "rutas": [
+        "historia-y-ensayo",
+        "historia-y-ensayo/ensayo-y-critica-literaria",
+        "historia-y-ensayo/politica",
+        "historia-y-ensayo/sociedad"
+      ]
+    },
+    {
+      "id": "ciencia",
+      "platform": "telegram",
+      "section": "temas",
+      "name": "Ciencia y tecnología",
+      "description": "Divulgación científica, naturaleza, tecnología e informática.",
+      "cadence": "Todos los días 11:30",
+      "status": "active",
+      "invite": "https://t.me/+OUZ3zwFnqBRiNDI8",
+      "avatar": "/assets/community-avatars/ciencia.webp",
+      "rutas": [
+        "historia-y-ensayo/ciencia-y-tecnologia",
+        "estudio-y-trabajo/informatica"
+      ],
+      "categories": [
+        "divulgacion-cientifica",
+        "tema-ciencia-y-tecnologia",
+        "tema-naturaleza"
+      ],
+      "discord_invite": "https://discord.gg/pxExzbAt4N"
     },
     {
       "id": "cocina",
@@ -211,14 +302,18 @@
         "nutricion-y-bienestar",
         "tema-cocina-vegetal"
       ],
-      "discord_invite": "https://discord.gg/3UcSGbs7wK"
+      "discord_invite": "https://discord.gg/3UcSGbs7wK",
+      "rutas": [
+        "cocina",
+        "salud-y-crecimiento/bienestar-y-vida-sana"
+      ]
     },
     {
       "id": "comic",
       "platform": "telegram",
       "section": "temas",
-      "name": "Cómic y novela gráfica",
-      "description": "Cómic, manga y novela gráfica.",
+      "name": "Cómic, manga y novela gráfica",
+      "description": "Cómic, manga, superhéroes y novela gráfica.",
       "cadence": "Todos los días 11:30",
       "status": "active",
       "invite": "https://t.me/+CBzgic-FjhM1NGI0",
@@ -226,22 +321,30 @@
       "categories": [
         "comic-y-novela-grafica"
       ],
-      "discord_invite": "https://discord.gg/Ft4fMwSYvW"
+      "discord_invite": "https://discord.gg/Ft4fMwSYvW",
+      "rutas": [
+        "comic-y-manga"
+      ]
     },
     {
       "id": "poesia",
       "platform": "telegram",
       "section": "temas",
-      "name": "Poesía",
-      "description": "Poemarios y antologías.",
+      "name": "Poesía y teatro",
+      "description": "Poemarios, antologías y obras de teatro.",
       "cadence": "Todos los días 11:30",
       "status": "active",
       "invite": "https://t.me/+_I4XCaiZB3VjNmVk",
       "avatar": "/assets/community-avatars/poesia.webp",
       "categories": [
-        "poesia"
+        "poesia",
+        "teatro"
       ],
-      "discord_invite": "https://discord.gg/2V5FpntskH"
+      "discord_invite": "https://discord.gg/2V5FpntskH",
+      "rutas": [
+        "poesia",
+        "teatro"
+      ]
     },
     {
       "id": "religion",
@@ -254,11 +357,16 @@
       "invite": "https://t.me/+gzb9SRE--281Yzhk",
       "avatar": "/assets/community-avatars/religion.webp",
       "categories": [
+        "religion-y-espiritualidad",
         "tema-religion-y-espiritualidad",
         "tema-religion",
         "tema-esoterismo"
       ],
-      "discord_invite": "https://discord.gg/mSbRbX3gFM"
+      "discord_invite": "https://discord.gg/mSbRbX3gFM",
+      "rutas": [
+        "historia-y-ensayo/religion",
+        "salud-y-crecimiento/mente-cuerpo-y-espiritualidad"
+      ]
     },
     {
       "id": "narrativa",
@@ -275,7 +383,13 @@
         "relatos",
         "clasicos"
       ],
-      "discord_invite": "https://discord.gg/MD9hcq54TP"
+      "discord_invite": "https://discord.gg/MD9hcq54TP",
+      "rutas": [
+        "novela",
+        "novela/contemporanea-y-literaria",
+        "novela/clasicos",
+        "novela/lgbtq"
+      ]
     },
     {
       "id": "desarrollo-personal",
@@ -293,14 +407,20 @@
         "familia-y-crianza",
         "tema-superacion-y-duelo"
       ],
-      "discord_invite": "https://discord.gg/UQn7KBPd9z"
+      "discord_invite": "https://discord.gg/UQn7KBPd9z",
+      "rutas": [
+        "salud-y-crecimiento",
+        "salud-y-crecimiento/desarrollo-personal-y-autoayuda",
+        "salud-y-crecimiento/familia-y-relaciones",
+        "historia-y-ensayo/sociedad/psicologia"
+      ]
     },
     {
       "id": "aventuras",
       "platform": "telegram",
       "section": "temas",
-      "name": "Aventuras",
-      "description": "Novelas de aventuras y viajes por lo desconocido.",
+      "name": "Acción y aventuras",
+      "description": "Novelas de acción, aventuras y viajes por lo desconocido.",
       "cadence": "Todos los días 11:30",
       "status": "active",
       "invite": "https://t.me/+8b_jp3X1RQk2NWJk",
@@ -308,7 +428,10 @@
       "categories": [
         "aventuras"
       ],
-      "discord_invite": "https://discord.gg/zBMZgetHEy"
+      "discord_invite": "https://discord.gg/zBMZgetHEy",
+      "rutas": [
+        "novela/accion-y-aventura"
+      ]
     },
     {
       "id": "biografias",
@@ -325,7 +448,11 @@
         "tema-memoria",
         "tema-cronica"
       ],
-      "discord_invite": "https://discord.gg/9xzctVbwsQ"
+      "discord_invite": "https://discord.gg/9xzctVbwsQ",
+      "rutas": [
+        "historia-y-ensayo/biografias-y-memorias",
+        "novela/biografica-y-autoficcion"
+      ]
     },
     {
       "id": "humor",
@@ -340,45 +467,104 @@
       "categories": [
         "humor"
       ],
-      "discord_invite": "https://discord.gg/4fapUpw7Z3"
+      "discord_invite": "https://discord.gg/4fapUpw7Z3",
+      "rutas": [
+        "novela/humor"
+      ]
     },
     {
       "id": "economia",
       "platform": "telegram",
       "section": "temas",
-      "name": "Economía y empresa",
-      "description": "Economía, empresa, finanzas y derecho.",
+      "name": "Economía, empresa y derecho",
+      "description": "Economía, empresa, finanzas, marketing y derecho.",
       "cadence": "Todos los días 11:30",
       "status": "active",
       "invite": "https://t.me/+zeEDsQyd3fxjZjE8",
       "avatar": "/assets/community-avatars/economia.webp",
       "categories": [
+        "economia-y-empresa",
+        "derecho",
         "tema-economia-y-empresa",
         "tema-derecho"
       ],
-      "discord_invite": "https://discord.gg/Zp7mR4qa8P"
+      "discord_invite": "https://discord.gg/Zp7mR4qa8P",
+      "rutas": [
+        "estudio-y-trabajo/economia-y-empresa",
+        "estudio-y-trabajo/derecho"
+      ]
+    },
+    {
+      "id": "estudio",
+      "platform": "telegram",
+      "section": "temas",
+      "name": "Estudio, idiomas y oposiciones",
+      "description": "Manuales universitarios, idiomas, libros de texto, oposiciones y consulta.",
+      "cadence": "Todos los días 11:30",
+      "status": "active",
+      "invite": "https://t.me/+ehnUDLn6ZoM4Mzc0",
+      "avatar": "/assets/community-avatars/estudio.webp",
+      "rutas": [
+        "estudio-y-trabajo",
+        "estudio-y-trabajo/universitarios",
+        "estudio-y-trabajo/idiomas-y-lengua",
+        "estudio-y-trabajo/libros-de-texto",
+        "estudio-y-trabajo/guias-de-estudio",
+        "estudio-y-trabajo/consulta"
+      ],
+      "categories": [
+        "manuales-y-formacion",
+        "guias-y-referencia",
+        "tema-diccionarios-y-referencia"
+      ],
+      "discord_invite": "https://discord.gg/vtGErGJnzH"
     },
     {
       "id": "arte-ocio",
       "platform": "telegram",
       "section": "temas",
-      "name": "Arte, cine y ocio",
-      "description": "Arte, diseño, música, cine, viajes, deporte y estilo de vida.",
+      "name": "Arte, cine y música",
+      "description": "Arte, fotografía, diseño, arquitectura, cine y música.",
       "cadence": "Todos los días 11:30",
       "status": "active",
       "invite": "https://t.me/+eh_10QVm3AA2Yzc0",
       "avatar": "/assets/community-avatars/arte-ocio.webp",
       "categories": [
+        "arte-y-diseno",
         "tema-arte-y-diseno",
         "tema-arte",
         "tema-arte-cine-y-musica",
-        "tema-ocio-y-tiempo-libre",
+        "tema-peliculas-y-series"
+      ],
+      "discord_invite": "https://discord.gg/NjrPzFgAWb",
+      "rutas": [
+        "historia-y-ensayo/arte-y-fotografia"
+      ]
+    },
+    {
+      "id": "ocio",
+      "platform": "telegram",
+      "section": "temas",
+      "name": "Viajes, deporte y ocio",
+      "description": "Guías de viaje, deporte, hogar, manualidades, juegos y aficiones.",
+      "cadence": "Todos los días 11:30",
+      "status": "active",
+      "invite": "https://t.me/+5ZJSmAUPg20wMDQ8",
+      "avatar": "/assets/community-avatars/ocio.webp",
+      "rutas": [
+        "ocio-y-viajes"
+      ],
+      "categories": [
+        "ocio-y-aficiones",
+        "viajes",
         "tema-viajes",
         "tema-deporte",
-        "tema-peliculas-y-series",
-        "tema-estilo-de-vida"
+        "tema-ocio-y-tiempo-libre",
+        "tema-estilo-de-vida",
+        "tema-calendarios",
+        "tema-agendas"
       ],
-      "discord_invite": "https://discord.gg/NjrPzFgAWb"
+      "discord_invite": "https://discord.gg/j96fMTs9wT"
     },
     {
       "id": "discord-avisos",
@@ -397,7 +583,7 @@
       "platform": "discord",
       "section": "discord",
       "name": "Dos canales por género",
-      "description": "Para cada género, un canal con el resumen diario en un solo mensaje y otro libro a libro con portada y ficha. 19 géneros y temáticas.",
+      "description": "Para cada género, un canal con el resumen diario en un solo mensaje y otro libro a libro con portada y ficha. 23 géneros y temáticas, además de Kindle y audiolibros.",
       "cadence": "Todos los días 11:30",
       "status": "active",
       "invite": "",
@@ -408,8 +594,8 @@
       "id": "discord-recomendaciones",
       "platform": "discord",
       "section": "discord",
-      "name": "Pide una recomendación",
-      "description": "Foro #pide-recomendacion: cuenta qué te gustó y la comunidad te sugiere tu próximo libro.",
+      "name": "Reseña por reseña",
+      "description": "Canal #reseña-por-reseña: comparte la tuya y lee las de otras personas.",
       "cadence": "Conversación",
       "status": "active",
       "invite": "",
@@ -420,8 +606,8 @@
       "id": "discord-club",
       "platform": "discord",
       "section": "discord",
-      "name": "Club de lectura",
-      "description": "Foro #club-de-lectura con un hilo por libro y #votaciones para elegir la próxima lectura.",
+      "name": "Colaboraciones",
+      "description": "Canal #colaboraciones para proponer lecturas conjuntas, sorteos y otros proyectos.",
       "cadence": "Conversación",
       "status": "active",
       "invite": "",
@@ -432,13 +618,25 @@
       "id": "discord-que-lees",
       "platform": "discord",
       "section": "discord",
-      "name": "¿Qué estás leyendo?",
-      "description": "Comparte tu lectura actual y descubre la de otras personas.",
+      "name": "Charla",
+      "description": "Canal #charla: cuenta qué estás leyendo y descubre la lectura de otras personas.",
       "cadence": "Conversación",
       "status": "active",
       "invite": "",
       "avatar": "/assets/community-avatars/discord.webp",
       "categories": []
+    }
+  ],
+  "anuncios": [
+    {
+      "id": "formatos-2026-12",
+      "desde": "2026-12-26",
+      "hasta": "2027-01-10",
+      "titulo": "Dos canales nuevos",
+      "grupos": [
+        "kindle",
+        "audiolibros"
+      ]
     }
   ]
 }

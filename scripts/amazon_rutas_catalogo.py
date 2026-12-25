@@ -303,6 +303,23 @@ def aplicar_infantil(datos, publico_por_libro):
                     infantiles=len(nuevos))
 
 
+# Cajones de Amazon que no dicen de qué trata el libro: van detrás de cualquier otra categoría suya.
+VAGUE_GENRES = ('universitarios', 'sociedad', 'edad-sin-indicar')
+VAGUE_SUBGENRES = ('desarrollo-y-cuestiones-personales-y-sociales', 'actividades-manualidades-y-juegos')
+
+
+def ordenar(valores):
+    """Rutas de un libro ({grande, tipo, gen…}: listas de slugs) de la principal a la menos: el tipo y el género que más
+    se repiten, con los cajones detrás. Una sola regla para la web y para los canales de Telegram y Discord."""
+    count = {}
+    for v in valores:
+        for key in ((v['grande'][0],), (v['grande'][0], *v['tipo'][:1])):
+            count[key] = count.get(key, 0) + 1
+    return sorted(valores, key=lambda v: (v['tipo'][:1] in [[x] for x in VAGUE_GENRES], -count[(v['grande'][0],)],
+                                          -count[(v['grande'][0], *v['tipo'][:1])], not v['gen'],
+                                          v['gen'][:1] in [[x] for x in VAGUE_SUBGENRES]))
+
+
 def libros_catalogo(root):
     libros = []
     for p in sorted(glob.glob(str(root / 'data' / 'reading-catalogue' / 'libros' / '*.json'))):

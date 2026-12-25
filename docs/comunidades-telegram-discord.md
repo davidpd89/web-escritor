@@ -21,7 +21,7 @@ Estado a 10 de noviembre de 2026. La página pública es `/comunidad/`. La gener
   - enlaces que no sean `https://t.me`, `telegram.me`, `discord.gg` o `discord.com`;
   - un grupo previsto que tenga enlace.
 
-## Canales y ritmo (10 de noviembre de 2026)
+## Canales y ritmo (25 de diciembre de 2026)
 
 Todo sale de los libros del día de la web (`/recomendaciones/`), a las 11:30 hora de Madrid. Si un día no hay libros nuevos, ese canal no publica nada.
 
@@ -30,16 +30,24 @@ Todo sale de los libros del día de la web (`/recomendaciones/`), a las 11:30 ho
 | Resumen del día: un mensaje con la lista y un enlace de Amazon con todos los ISBN | `todos_libros_dp` | `#resumen-del-dia` | `digest`, diario |
 | Novedades libro a libro: portada, autor, editorial, género y descripción | `novedades_libros_dp` | `#novedades-del-dia` | `books`, diario |
 | Próximos lanzamientos: los 7 días siguientes, cada lunes, sin repetir | `proximos_libros_dp` | `#proximos-lanzamientos` | `digest`, semanal (lunes) |
-| Un canal por género (19), libro a libro | un canal por grupo `temas` | categoría «POR GÉNERO» | `books`, diario |
-| Resumen por género (19), un mensaje | — | categoría «RESUMEN POR GÉNERO», `#<genero>-resumen` | `digest`, diario |
+| Un canal por género (23), libro a libro | un canal por grupo `temas` | categoría «POR GÉNERO» | `books`, diario |
+| Resumen por género (23), un mensaje | — | categoría «RESUMEN POR GÉNERO», `#<genero>-resumen` | `digest`, diario |
+| Libros Kindle: 3 gratis y 2 ofertas, por la tarde | «Libros Kindle gratis y ofertas» | `#kindle` | formato `kindle` |
+| Audiolibros nuevos en Audible, hasta 5 al día | «Audiolibros en español» | `#audiolibros` | formato `audiolibros`, diario |
 
+- **Reparto por la categoría de la web.** `scripts/canales_comunidad.py` (`canal_de`) lleva cada libro al canal de su primera ruta de `data/reading-amazon-rutas.json` (subgénero, género o tipo), según `rutas` de cada grupo en `data/communities.json`. Las `categories` antiguas quedan de respaldo. El botón de la ficha usa la misma función, así que lleva al canal donde sale el libro.
+- **Kindle.** `scripts/telegram_kindle.py` corre en el PC (Amazon no responde a Actions), comprueba precio, idioma y nota de cada ficha y lanza el workflow con la entrada `kindle`. El worker solo publica una selección con fecha de hoy.
+- **Avisos entre canales.** `anuncios` en `data/communities.json` publica un aviso una sola vez por canal entre dos fechas.
 - «Ofertas de hoy» y «Los más votados» se retiraron (canales borrados en Telegram y Discord).
 - Descripción del libro: la sinopsis si la hay; si no, la ficha de la edición (`edition_note`: formato, páginas y cómo la clasifica la editorial).
-- Discord: onboarding con dos preguntas de géneros (ficción y no ficción; Discord admite 12 opciones por pregunta). Cada género abre su canal libro a libro y su resumen, y cada canal se puede silenciar por separado.
+- Discord: onboarding con dos preguntas de géneros (ficción y no ficción; desde diciembre de 2026 admite 50 respuestas por pregunta). `#kindle` y `#audiolibros` son canales predeterminados. Ningún envío menciona a nadie: no prometer menciones en los textos. Cada género abre su canal libro a libro y su resumen, y cada canal se puede silenciar por separado.
 
 ### Configuración privada
 
 - El secreto `READING_TELEGRAM_CHANNELS_JSON` guarda la lista de destinos: `group` (un `id` de `data/communities.json`, del que salen las categorías), `platform`, `mode`, `period`, y `chat_id` + `token_env` (Telegram) o `webhook` (Discord).
+- `READING_TELEGRAM_CHANNELS_EXTRA_JSON` (`{"channels": [...]}`, misma forma) guarda los canales añadidos desde el 25/12/2026: un alta no obliga a reescribir el secreto grande, que no tiene copia.
+- El ciclo escribe en el registro qué grupos de Telegram están guardados por `@nombre`: esos dejan de recibir si el canal pasa a privado o cambia de nombre.
+- Telegram admite 10 canales con nombre público por cuenta (20 con Premium). Están los 10 usados; el resto entra por enlace de invitación.
 - El worker lee `data/communities.json` de `main`: **mergear antes de actualizar el secreto** si este nombra grupos nuevos, o el ciclo falla en `resolve_groups`.
 - Nunca guardar en el repositorio tokens de bot, `chat_id` privados ni URLs de webhook.
 
