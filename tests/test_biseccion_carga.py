@@ -315,7 +315,7 @@ class FixturesYCargaTest(unittest.TestCase):
 
 
 class AssembleTest(unittest.TestCase):
-    def run_assemble(self, datos, codigo, bisect, libros=()):
+    def run_assemble(self, datos, codigo, bisect, libros=(), amplia=True):
         """datos/codigo: listas de rondas de fallos de cada pasada; bisect: {id: motivo} o {}."""
         calls = {'codigo': [], 'flagged': [], 'published': []}
         datos, codigo = list(datos), list(codigo)
@@ -348,10 +348,16 @@ class AssembleTest(unittest.TestCase):
                     (refresh.publisher.publication, 'gh', lambda *a: None), (refresh, 'drop_checkpoint', lambda b: None),
                     (refresh.cover_store, 'flush', lambda *a, **k: 0)]:  # nunca el almacén real
                 s.enter_context(patch.object(owner, name, value))
-            refresh.assemble({'new_books': ['n'], 'updated_books': [], 'stats': {}}, changed=True, checkpoint='saved')
+            refresh.assemble({'new_books': ['n'], 'updated_books': [], 'stats': {}}, changed=True, checkpoint='saved', amplia=amplia)
         return calls
 
     SIN_LIBRO = [{'test': 'test_reading_texts.T.test_ejemplo', 'texto': 'Best Seller'}]
+
+    def test_un_lote_recien_consultado_deja_la_pasada_amplia_a_la_pr(self):
+        """25/12: 21 min por lote que la puerta de la PR repite; solo la corre el lote que vuelve tras un rojo."""
+        calls = self.run_assemble([], [self.SIN_LIBRO], {}, amplia=False)
+        self.assertEqual(calls['codigo'], [])
+        self.assertEqual(len(calls['published']), 1)
 
     def test_un_test_de_codigo_sin_libro_aparta_el_culpable_y_publica(self):
         calls = self.run_assemble([], [self.SIN_LIBRO], {'isbn-1': 'bisección'})

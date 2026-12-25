@@ -54,7 +54,7 @@ from reading_amazon_market import (AMAZON_COVER_BASIS, FORMAT_ORDER, AccessDenie
                                    select_offers, store_prices)
 from reading_amazon_radar import BOOKS_NODE, SPANISH  # noqa: E402
 from reading_ratings_refresh import isbn13, key  # noqa: E402
-from reading_taxonomy import node_audience, node_root, non_reading_reason  # noqa: E402
+from reading_taxonomy import department_genre, node_audience, node_root, non_reading_reason  # noqa: E402
 import reading_cover_store as cover_store  # noqa: E402
 from reading_titles import proper_words, tidy_title, titulo_legible  # noqa: E402,F401
 import reading_catalogue_store as catalogue_store  # noqa: E402
@@ -166,6 +166,15 @@ def broad_subjects(nodes):
     if any(STUDY_NODES.match(k) for k in keys):
         return []
     return list(dict.fromkeys(BROAD_SUBJECTS[k] for k in keys if k in BROAD_SUBJECTS))
+
+
+def materia_de_rutas(rutas):
+    """Materia por las categorías de Amazon, con el mismo traductor que da género a los libros ya publicados
+    (reading_taxonomy.department_genre). «Consulta» sola no dice de qué va el libro y el material de estudio va a revisión."""
+    from reading_intake_pipeline import GENRES
+    rutas = [r for r in rutas or () if key(r) != 'consulta' and not any(STUDY_NODES.match(key(p)) for p in r.split(' > '))]
+    genero = department_genre(rutas)
+    return [next(nombre for ident, nombre in GENRES.values() if ident == genero)] if genero in {i for i, _ in GENRES.values()} else []
 
 
 SUBJECT_OF_NODE = {key(node): subject for subject, nodes in AMAZON_SUBJECTS.items() for node in nodes}
@@ -569,6 +578,43 @@ def semillas_amazon_autores(day, known):
             added += 1
     write_json(seeds_path(), state)
     return {'vistos': len(vistos), 'en_catalogo': len(vistos & set(known)), 'nuevas': added, 'en_ingles': english}
+
+
+FICHAS_VIEJAS = 3  # días sin renovarse a partir de los que la carga vuelve a buscar por su cuenta
+
+
+def fichas_listas(day, known):
+    """[entrada del raw] de los libros cuya ficha de Amazon ya leyó el lector (fase 2 de docs/PROCESO-CARGA-LIBROS.md) y
+    no están en el catálogo; None si no hay fichero o lleva FICHAS_VIEJAS días parado (PC apagado): entonces la carga
+    busca como antes.
+
+    25/12/2026 (David): Amazon ya se recorre y se lee entero; la carga no vuelve a buscar libros, publica los leídos."""
+    datos = read_json(WORK / 'amazon-fichas.json', None)
+    if not isinstance(datos, dict) or not isinstance(datos.get('libros'), dict):
+        print('::warning::Sin fichas leídas (amazon-fichas.json): la carga busca por todas las vías', flush=True)
+        return None
+    generado = dia_valido(datos.get('generado')) or ''
+    if generado < (date.fromisoformat(day) - timedelta(days=FICHAS_VIEJAS)).isoformat():
+        print(f'::warning::Fichas leídas sin renovar desde {generado or "nunca"}: la carga busca por todas las vías', flush=True)
+        return None
+    return [{**ficha, 'ruta': []} for isbn, ficha in sorted(datos['libros'].items()) if isbn not in known and isinstance(ficha, dict)]
+
+
+def ficha_al_libro(book, record, day):
+    """Saga, medidas, edad, más vendidos… de la ficha leída, con la misma función que la auditoría de Amazon."""
+    global _AUDITORIA
+    if _AUDITORIA is None:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('reading_amazon_audit_carga', ROOT / 'scripts/reading-amazon-audit.py')
+        _AUDITORIA = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(_AUDITORIA)
+    leida = {'estado': 'ok', 'asin': record['asin'], 'fecha': record.get('leida') or day, 'ficha': record['ficha'],
+             'categorias_amazon': record.get('categorias') or []}
+    _AUDITORIA.apply_ficha(book, leida)
+    _AUDITORIA.amazon_listados_aplicar.aplicar_categorias(book, leida)
+
+
+_AUDITORIA = None
 
 
 def dia_valido(value):
@@ -1721,7 +1767,7 @@ def to_record(entry, day, proper=None):
     if why := non_reading_reason(title, nodes):
         raise Rejected('no es un libro de lectura: ' + why)
     materias = public_subjects(dict.fromkeys(node_subjects(item) + [SUBJECT_OF_NODE[key(n)] for n in nodes if key(n) in SUBJECT_OF_NODE]))
-    materias = materias or broad_subjects(nodes)
+    materias = materias or broad_subjects(nodes) or materia_de_rutas(entry.get('categorias'))
     record = {
         'isbn13': isbn, 'asin': asin, 'titulo': title, 'autores': authors, 'editorial': publisher,
         'encuadernacion': binding_text[:1].upper() + binding_text[1:], 'formato_edicion': fmt,
@@ -1778,6 +1824,10 @@ def transformar(day, catalogue, write_pending=True):
             continue
         try:
             record = to_record(entry, day, proper)
+            if entry.get('ficha') is not None:  # leída por el lector: trae sinopsis, saga, medidas y su Kindle
+                record.update(amazon_dict(entry.get('extra')), ficha=entry['ficha'], leida=entry.get('leida'),
+                              categorias=entry.get('categorias') or [])
+                record['otras'] = amazon_list(entry.get('otras'))
         except Rejected as exc:
             failures.append({'asin': asin, 'fase': 'transformar', 'motivo': str(exc)})
             continue
@@ -1820,7 +1870,7 @@ def transformar(day, catalogue, write_pending=True):
                              'motivo': 'mismo ISBN que otro candidato de la tanda'})
             continue
         chosen.add(main['isbn13'])
-        main['otras_ediciones'] = [o['item'] for o in others]
+        main['otras_ediciones'] = [i for r in records for i in r.pop('otras', [])] + [o['item'] for o in others]
         candidates.append(main)
     write_json(WORK / f'candidatos-{day}.json', candidates)
     write_json(enlaces_path(day), links)
@@ -2105,6 +2155,8 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
             for item in [record['item'], *record.get('otras_ediciones', [])]:
                 offers += select_offers(book, {'searchResult': {'items': [item]}}, tag, now)
             price_book(book, offers, day)
+            if record.get('ficha'):
+                ficha_al_libro(book, record, day)
             categories = classify(record, catalogue)
             catalogue['libros'].append(book)
             catalogue['libro_categorias'] += [{'libro_id': book['id'], 'categoria_id': c} for c in dict.fromkeys(categories)]
@@ -2387,7 +2439,19 @@ def main(argv=None):
     report = {'dia': args.dia, 'inicio': datetime.now().isoformat(timespec='seconds')}
     started = paso = time.monotonic()
     limit = args.altas or cfg.get('max_altas', 1000)
-    if args.fase in ('descargar', 'todo'):
+    leidas = None
+    if args.fase in ('descargar', 'todo') and cfg.get('altas_de_fichas'):
+        known = {b.get('isbn13') for b in catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']}
+        leidas = fichas_listas(args.dia, known)
+    if leidas is not None:
+        raw = WORK / 'raw' / f'{args.dia}.jsonl'
+        raw.parent.mkdir(parents=True, exist_ok=True)
+        with raw.open('a', encoding='utf-8') as out:
+            for entrada in leidas:
+                out.write(json.dumps(entrada, ensure_ascii=False) + '\n')
+        report['fichas'] = {'listas': len(leidas)}
+        paso = fase('fichas leídas por el lector (sin buscar)', paso, report['fichas'])
+    elif args.fase in ('descargar', 'todo'):
         budget = args.peticiones or cfg.get('max_requests', 1500)
         raw = WORK / 'raw' / f'{args.dia}.jsonl'
         raw.parent.mkdir(parents=True, exist_ok=True)

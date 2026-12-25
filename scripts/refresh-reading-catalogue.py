@@ -762,7 +762,7 @@ def refresh(*, publish=False):
         estado.guardar(f'Estado de la ingesta {day}: {len(report["new_books"])} altas')
     aplazada = None
     try:
-        result = assemble(report, changed=changed, checkpoint=saved, **{k: v for k, v in (heredado or {}).items()
+        result = assemble(report, changed=changed, checkpoint=saved, amplia=bool(heredado), **{k: v for k, v in (heredado or {}).items()
                                                                          if k in ('replaced', 'source')})
         drop_checkpoint((heredado or {}).get('consumed'))  # sus datos ya viajan en este lote
     except publisher.publication.PrAbierta as exc:
@@ -854,7 +854,7 @@ def publicar_recuperado(report, **kwargs):
 
     Con libros esperando, ningún repaso va por delante de publicarlos (24/12): autores y sellos quedan para su job."""
     caidas = [] if report.get('new_books') else fichas_de_autor_y_sello()
-    result = assemble(report, changed=True, **kwargs)
+    result = assemble(report, changed=True, amplia=True, **kwargs)
     for fase, exc in caidas:
         degrade(fase, exc, 'el resto de la carga siguió')
     return result
@@ -1656,8 +1656,13 @@ def construir_paginas(quarantined):
                 os.environ.pop(reading_quarantine.build.FALLOS_ENV, None)
 
 
-def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
-    """Reconstruye todo lo derivado sobre el checkout actual, abre la PR y la publica por main protegido."""
+def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, amplia=False):
+    """Reconstruye todo lo derivado sobre el checkout actual, abre la PR y la publica por main protegido.
+
+    `amplia`: correr también los tests de código y los comprobadores del artefacto que leen el catálogo. Tardan 21 min por
+    lote (run 51650634121, 24/12: dos lotes, ningún fallo) y la puerta de la PR los repite enteros. Un lote recién
+    consultado no los corre: si su PR sale en rojo, los datos vuelven por `carry` o por el punto de guardado y ese segundo
+    montaje sí los corre, para apartar los libros culpables."""
     changed_ratings = changed
     guardado = checkpoint or source
     exigir_tiempo(guardado)
@@ -1707,7 +1712,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     def registrar(_root):
         git_estado.preparar(ROOT, [*staged, 'assets/pinterest/feeds'])
     flagged = {}
-    wide = None  # pasada amplia: None = entera; lista = repetir esos ids; [] = ya pasó
+    wide = None if amplia else []  # pasada amplia: None = entera; lista = repetir esos ids; [] = ya pasó o la hace la PR
     # Sin tope de rondas: cada vuelta o pasa, o para (no nombra libros nuevos ni la cuarentena hace nada con los ya
     # nombrados), o avanza; con 1000 altas por tanda caben más de 3 tandas de problemas encadenados, y el catálogo
     # es finito. Un libro repetido no es automáticamente «la regla rota»: 16/11, isbn-9791388205675 volvía a
