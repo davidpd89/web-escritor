@@ -37,6 +37,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import reading_author_links as third_party_links  # noqa: E402
+from author_names import photo_credit_name  # noqa: E402
 import reading_cover_store as cover_store  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from reading_author_wikipedia import WikipediaSummaries, fill_bios_by_qid  # noqa: E402
@@ -508,7 +509,7 @@ def photo_file(title: str, slug: str, root: Path) -> dict | None:
         return None
     meta = info.get('extmetadata', {})
     licence = strip_html(meta.get('LicenseShortName', {}).get('value', ''))
-    artist = strip_html(meta.get('Artist', {}).get('value', '')) or 'Autor desconocido'
+    artist = photo_credit_name(strip_html(re.sub(r'<[^>]+>', ' ', meta.get('Artist', {}).get('value', '')))) or 'Autor desconocido'
     if not FREE.match(licence):
         return None
     result = {**store_photo(get_bytes(info['thumburl']), slug, root), 'autor': artist[:120], 'licencia': licence[:60],

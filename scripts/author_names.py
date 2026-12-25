@@ -158,3 +158,16 @@ def canonical_map(card_names, signature_counts) -> dict:
             target = preferred_name(sigs)
         out.update({s: target for s in sigs if s != target})
     return out
+
+
+def photo_credit_name(raw: str) -> str:
+    """Autoría de una foto de Commons lista para mostrar. El campo `Artist` de Commons trae a veces dos nodos con el mismo
+    texto («Unknown author» dentro de un <bdi> y otra vez dentro de un <span>) y quitar las etiquetas sin separar los
+    pegaba: «Unknown authorUnknown author», «AnonymousUnknown author» (40 fichas de autor, 25/12). Se colapsa lo repetido
+    y se traduce lo desconocido; el resto del texto («Restored by …») se conserva."""
+    text = ' '.join(str(raw).split())
+    text = re.sub(r'(?:Unknown author ?)+', 'Autor desconocido ', text, flags=re.I)
+    text = re.sub(r'\s+([;,)])', r'\1', re.sub(r'\s+', ' ', text)).strip()
+    text = re.sub(r'^(?:Anonymous|An[oó]nimo)\s*(?:Autor desconocido)?(?=$|[\s;(])', 'Anónimo', text, flags=re.I)
+    repeated = re.fullmatch(r'(.{3,}?)\s?\1', text)
+    return (repeated.group(1) if repeated else text).strip()
