@@ -12,6 +12,16 @@ Documento maestro, acordado con David el 25/12/2026. Si el código y este docume
 | 4. Actualizar | Cambia en la web solo el dato que ha cambiado | Funciona por lotes; falta que sea dato a dato |
 | 5. Textos | La IA escribe el texto propio con la ficha guardada | Funciona aparte; falta darle la ficha guardada |
 
+## Ahora mismo: altas en pausa
+
+Desde el 25/12/2026 no entran libros nuevos (David). El lector y las cargas se dedican a completar los publicados, unos 30.000.
+
+- **Pausa:** `amazon_catalogo.altas_en_pausa` en `data/reading-intake-config.json`. La respetan el lector y la carga. Para volver a las altas se borra esa línea, con el visto bueno de David.
+- **Pasada completa:** cada ficha leída guarda la versión del extractor (`FICHA_V`, en `scripts/reading_amazon_market.py`). Un libro publicado con otra versión se relee una vez. Cuando el extractor aprende un dato nuevo se sube `FICHA_V` y la pasada se repite sola.
+- **Cómo se lee:** en pausa el lector no abre listados, solo fichas de libros publicados, sin cargar imágenes (`LectorLigero`, en `scripts/amazon_edge.py`). Si Amazon pide un control antirrobots, espera y baja el ritmo.
+- **Precios y formatos primero:** ver la fase 4.
+- **Al terminar:** se mide cuántos libros tienen cada dato y se decide si se reanudan las altas.
+
 ## Qué libros entran
 
 Se decide en el PC, antes de la carga. A Actions solo llegan los libros en estado `leido`.
@@ -62,7 +72,7 @@ Entran los libros del listado que salen de hoy en adelante, o salieron en los 7 
 | Peso y medidas | «Más datos de la edición» |
 | Categorías | Género, subgénero y público |
 | Puestos en más vendidos | «Más datos de la edición» |
-| Saga y número | Orden de lectura y «Siguiente» |
+| Saga y número (también si Amazon la pone como «Parte de») | Orden de lectura y «Siguiente» |
 | Edad de lectura | Infantil y juvenil |
 | Precio y disponibilidad de cada formato | Botones de compra. Lo que solo venden terceros no se enlaza |
 | Comprados juntos y «también compraron» | Los primeros de «También te puede interesar» |
@@ -75,7 +85,7 @@ Entran los libros del listado que salen de hoy en adelante, o salieron en los 7 
 | Imágenes interiores, láminas de la editorial y vídeos | No se enseñan: pesan y no ayudan a posicionar. El texto de las láminas sirve a la IA |
 | Otros libros del autor | Carrusel en la ficha y lista en la página del autor |
 
-**Ritmo:** 3 de cada 4 turnos del lector son para los libros que faltan; el resto, para autores y actualizaciones. No se sube más porque Amazon lo frena.
+**Ritmo (con las altas abiertas):** 3 de cada 4 turnos del lector son para los libros que faltan; el resto, para autores y actualizaciones. No se sube más porque Amazon lo frena.
 
 **Sinopsis pendientes** (`reading-sinopsis.yml`, cada noche): pide a todostuslibros la de todos los libros que no la tienen, sin ocupar el turno de la carga, y las guarda en `sinopsis.json` (rama `catalogo-estado`). La carga siguiente las coloca todas de golpe, también en los libros nuevos.
 
@@ -96,11 +106,17 @@ Una carga que se corta deja sus libros guardados en una rama `automation/reading
 
 Si hay una carga esperando, los trabajos de autores y precios guardan lo suyo y le ceden el turno.
 
+La carga usa el código que había en main al empezar: un cambio posterior no la para.
+
 Si el PC lleva más de 3 días sin subir fichas, la carga avisa y busca como antes.
 
 ## Fase 4. Actualizar
 
 El listado del día se compara con el anterior. Si en un libro publicado cambia el precio, la valoración, la fecha, la portada o un formato, se cambia ese dato. Los libros nuevos pasan a la fase 2.
+
+**Precios, formatos y valoración de lo publicado** (`scripts/amazon_lotes.py`): el lector pregunta a Amazon por los libros de la web de 16 en 16, en una sola búsqueda con sus ISBN. Cada libro, cada 2 días, porque la web deja de enseñar un precio a los 3 días de comprobarlo. Medido el 25/12: encuentra 233 de 240, unos 20.000 libros por hora.
+
+Manda el precio visto más tarde, siempre que sea del mismo formato y edición. El del audiolibro no se toma de ahí, porque puede ser el de socio de Audible.
 
 ## Fase 5. Textos
 
@@ -116,6 +132,8 @@ En la misma respuesta la IA da también:
 La primera frase de «Para quién es» es la descripción que sale en Google. Solo en los textos escritos desde el 25/12/2026; el resto conserva la anterior hasta que se renueve.
 
 Escriben a la vez Meta, Gemini, ChatGPT y Copilot, cada una con lotes distintos y varios lotes por conversación. Primero los próximos lanzamientos, después lo ya publicado. Ritmo medido el 25/12: unos 800 libros por hora. Un Edge de la IA o del lector que pasa de 400 MB en su proceso gráfico se renueva solo (`scripts/edge_memoria.py`). Si el PC tiene menos de 1.300 MB libres, la IA espera. Los textos se publican a las 8, 14 y 21 h.
+
+Cada texto pasa un verificador. Los rechazos se guardan con su motivo, y antes de poner o endurecer una regla se mide con textos reales cuántos buenos rechazaría: `python scripts/banco_reglas_textos.py`.
 
 La sinopsis de la editorial no se reescribe: se deja entera y se añade texto propio. Medido con Search Console (24/11 a 21/12, libros comparables de la web): con texto propio, 950 clics por mil fichas frente a 711; con la sinopsis entera, 30 impresiones por ficha frente a 20 sin ella. Son comparaciones, no un experimento.
 

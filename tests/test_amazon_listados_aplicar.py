@@ -83,7 +83,8 @@ class RegistroTest(unittest.TestCase):
         r = aplicar.registro(FILA)
         self.assertEqual(r['estado'], 'ok')
         self.assertEqual(r['amazon'], {'tapa-blanda': ASIN, 'ebook': 'B0TESTKND1', 'audiolibro': 'B0TESTAUD1'})
-        self.assertEqual(r['ficha'], {'precios': {'tapa-blanda': 1757, 'ebook': 999, 'audiolibro': 0}, 'pvp_centimos': 1850})
+        precios = {'tapa-blanda': 1757, 'ebook': 999, 'audiolibro': 0}
+        self.assertEqual(r['ficha'], {'precios': precios, 'precios_fecha': dict.fromkeys(precios, FILA['visto']), 'pvp_centimos': 1850})
         self.assertEqual(r['valoracion'], {'puntuacion': 4.6, 'numero_valoraciones': 497})
         self.assertEqual(r['portada_amazon'], 'https://m.media-amazon.com/images/I/81abcDEF12L.jpg')
 
@@ -104,7 +105,8 @@ class RegistroTest(unittest.TestCase):
         ficha = {'estado': 'ok', 'asin': ASIN, 'fecha': '2026-12-01T10:00:00', 'amazon': {'tapa-blanda': ASIN},
                  'ficha': {'precios': {'tapa-blanda': 1800}}, 'valoracion': {'puntuacion': 4.4, 'numero_valoraciones': 300}}
         junto = aplicar.unir(ficha, aplicar.registro(FILA))
-        self.assertEqual(junto['ficha']['precios'], {'tapa-blanda': 1800, 'ebook': 999, 'audiolibro': 0})
+        # El precio del listado es posterior al de la ficha: gana (25/12); con la ficha más reciente, el suyo.
+        self.assertEqual(junto['ficha']['precios'], {'tapa-blanda': 1757, 'ebook': 999, 'audiolibro': 0})
         self.assertEqual(junto['ficha']['pvp_centimos'], 1850)
         self.assertEqual(set(junto['amazon']), {'tapa-blanda', 'ebook', 'audiolibro'})
         self.assertEqual(junto['valoracion']['numero_valoraciones'], 497)  # el listado la vio después
@@ -112,6 +114,7 @@ class RegistroTest(unittest.TestCase):
         self.assertEqual(junto['fecha'], ficha['fecha'])
         vieja = aplicar.unir({**ficha, 'fecha': '2026-12-22T10:00:00'}, aplicar.registro(FILA))
         self.assertEqual(vieja['valoracion']['numero_valoraciones'], 300)
+        self.assertEqual(vieja['ficha']['precios']['tapa-blanda'], 1800)
 
     def test_la_insignia_mas_vendido_es_el_numero_uno_de_su_departamento(self):
         fila = {**FILA, 'insignia': 'Más vendido', 'insignia_tipo': 'BEST_SELLER', 'insignia_en': 'Novela negra'}

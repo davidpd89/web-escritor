@@ -214,6 +214,17 @@ def impreso_turn(sueltos, today):
     return suelto_turn(sueltos, today)
 
 
+def lote_turn(lotes, today):
+    """Una búsqueda con 16 libros publicados (scripts/amazon_lotes.py): precio, formatos y valoración al día."""
+    if lotes is None or not lotes.pendiente():
+        return None
+    try:
+        return lotes.turno(today)
+    except OSError as exc:
+        print(f'Lote sin leer: {exc}', flush=True)
+        return 'error'
+
+
 # Libros que faltan en la web por cada página de listado, autor o impreso. Con 1, el 25/12 abría unos 80 por hora y
 # quedaban 1.300: el presente y el futuro son lo primero (David). Sin libros pendientes el turno pasa al siguiente.
 NUEVOS_POR_TURNO = 3
@@ -230,13 +241,14 @@ def nuevo_turn(nuevos, today):
     return nuevos.turno(today) if nuevos.pendiente(today) else None
 
 
-def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=None, planas=None, nuevos=None):
+def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=None, planas=None, nuevos=None, lotes=None):
     """Fichas por auditar, intercaladas con una página de listado, una de autor y la de un impreso sin ISBN que sale
     ahora o pronto, mientras quede trabajo de cada uno: listado, ficha, autor, ficha, impreso, ficha, listado... Lo que
     no tiene trabajo cede su turno al siguiente (o a la ficha).
     Sin fichas, listados ni autores por leer, la cola de ISBN sin ruta de Amazon (`sueltos`), sin tope: solo la
     frena un captcha o un 429.
     `nuevos` (amazon_fichas_completas.Nuevos): los libros que faltan en la web van en NUEVOS_POR_TURNO de cada NUEVOS_POR_TURNO + 1 turnos.
+    `lotes` (amazon_lotes.Lotes): los publicados con el precio por comprobar van delante de todo; son unas 1.900 páginas.
     `planas` (amazon_fichas_planas.FichasPlanas): mientras lee las fichas sin navegador, aquí no se abre ninguna y el
     Edge queda para listados, autores e ISBN sueltos; si Amazon la frena, este bucle vuelve a leerlas."""
     records = read_json(RECORD, {})
@@ -271,6 +283,8 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
                             por_autor[nombre] = por_autor.get(nombre, 0) + 1
                     autores.ids = amazon_autores.ids_de_autores(
                         git('show', f'origin/main:{amazon_autores.AUTORES}', capture=True), por_autor)
+                if lotes is not None:
+                    lotes.poner_cola(data.get('libros') or [], now.date().isoformat())
                 if sueltos is not None:  # libros publicados sin ruta de Amazon
                     sueltos.poner_cola(data.get('libros') or [], now.date().isoformat(),
                                        amazon_fichas_planas.mas_reciente(vistos, planas.vistas() if planas else {}, records))
@@ -286,14 +300,17 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
                 autores.de_fichas(nuevas, now.date().isoformat())
             except OSError as exc:
                 print(f'Autores de las fichas sin guardar: {exc}', flush=True)
+        today = now.date().isoformat()
+        result = lote_turn(lotes, today)
+        if result == 'lote':
+            backoff = 0
+            continue
         leyendo = planas is not None and planas.activa
         # Con las altas en pausa el Edge no tiene libros nuevos que leer: comparte la cola de los publicados.
         books = (planas.siguiente() if leyendo and nuevos is None and getattr(args, 'fichas', True) else due(data, amazon_fichas_planas.mas_reciente(vistos, planas.vistas() if planas else {}, records), now)
                  if getattr(args, 'fichas', True) and not leyendo else [])  # --sin-fichas: las lee otro Edge
         listing = not listing or not books or (nuevos is not None and nuevos.pendiente())
-        today = now.date().isoformat()
-        result = None
-        if listing:  # el hueco entre fichas se turna entre los tres; el que no tiene trabajo lo cede al siguiente
+        if listing and result != 'captcha':  # el hueco entre fichas se turna entre los tres; el que no tiene trabajo lo cede al siguiente
             turnos = [(listing_turn, barredor), (author_turn, autores), (impreso_turn, sueltos)]
             if nuevos is not None:  # lo que falta en la web va delante; el resto no se para
                 turnos = [t for otro in turnos for t in (*[(nuevo_turn, nuevos)] * NUEVOS_POR_TURNO, otro)]
@@ -457,7 +474,7 @@ def apply_ratings(tree, published, tag):
     return len(found)
 
 
-FICHA_NO_PUBLICADA = ('comprados_juntos', 'del_autor', 'tambien_compraron', 'tambien_vieron', 'relacionados', 'mas_vendidos_en')
+FICHA_NO_PUBLICADA = ('precios_fecha', 'comprados_juntos', 'del_autor', 'tambien_compraron', 'tambien_vieron', 'relacionados', 'mas_vendidos_en')
 
 
 def public_record(book, record):
@@ -970,6 +987,7 @@ def main(argv=None):
         import amazon_autores
         import amazon_listados
         import amazon_isbn_sueltos
+        import amazon_lotes
         anotar_pid_lector()
         # En pausa todo el Edge es para los publicados: ni categorías, ni novedades, ni ISBN sueltos: buscan libros que no van a entrar.
         pausa_altas = altas_en_pausa()
@@ -989,7 +1007,8 @@ def main(argv=None):
                  amazon_listados.Barredor(amazon_edge.lector(), fondo=args.fondo, rapido=barrido is not None)
                  if args.listados else None,
                  lector_autores,
-                 amazon_isbn_sueltos.Sueltos(amazon_edge.lector()) if args.fichas and args.sueltos else None, planas, nuevos)
+                 amazon_isbn_sueltos.Sueltos(amazon_edge.lector()) if args.fichas and args.sueltos else None, planas, nuevos,
+                 amazon_lotes.Lotes(amazon_edge.LectorLigero()) if args.fichas else None)
         finally:
             if planas is not None:
                 planas.terminar()

@@ -1,0 +1,135 @@
+"""Los publicados de 16 en 16 (scripts/amazon_lotes.py) y el precio más reciente en la web."""
+import copy
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+
+import amazon_listados  # noqa: E402
+import amazon_listados_aplicar as aplicar  # noqa: E402
+import amazon_lotes  # noqa: E402
+from reading_amazon_market import apply_audit  # noqa: E402
+
+A, B, C, D = '9788408000006', '9788408000013', '9791300000007', '9791300000014'
+
+
+def libro(isbn, titulo, asin=None, **mas):
+    return {'id': f'isbn-{isbn}', 'isbn13': isbn, 'titulo': titulo, 'estado': 'publicado', 'fecha_publicacion': '2026-12-20',
+            'formatos_compra': [{'formato': 'tapa-blanda', 'fuente_url': f'https://www.amazon.es/dp/{asin}'}] if asin else [], **mas}
+
+
+def tarjeta(asin, titulo, precio='10,00 €', **mas):
+    return {'asin': asin, 'titulo': titulo, 'formatos': [{'asin': asin, 'nombre': 'Tapa blanda', 'precio': precio}], **mas}
+
+
+class Lector:
+    ws = None
+
+    def __init__(self, paginas):
+        self.paginas, self.urls = paginas, []
+
+    def abrir(self):
+        self.ws = 1
+
+    def cerrar(self):
+        self.ws = None
+
+    def evaluar(self, js):
+        return json.dumps(self.paginas.pop(0))
+
+
+class Lotes(unittest.TestCase):
+    def setUp(self):
+        d = tempfile.TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        antes = amazon_listados.FONDO, amazon_lotes.HECHOS, amazon_lotes.amazon_barrido.cargar_rapido
+        amazon_listados.FONDO, amazon_lotes.HECHOS = Path(d.name) / 'fondo.jsonl', Path(d.name) / 'lotes.json'
+        amazon_lotes.amazon_barrido.cargar_rapido = lambda lector, u: lector.urls.append(u)
+
+        def volver():
+            amazon_listados.FONDO, amazon_lotes.HECHOS, amazon_lotes.amazon_barrido.cargar_rapido = antes
+        self.addCleanup(volver)
+
+    def test_un_lote_guarda_solo_los_pedidos(self):
+        libros = [libro(A, 'Uno'), libro(C, 'Dos', 'B0AAAAAAA1'), libro(D, 'Tres: subtítulo'), libro(B, 'Cuatro')]
+        pagina = {'tarjetas': [tarjeta('8408000004', 'Uno'), tarjeta('B0AAAAAAA1', 'Dos'), tarjeta('B0AAAAAAA2', 'Tres'),
+                               tarjeta('B0AAAAAAA3', 'Otro libro')]}
+        lotes = amazon_lotes.Lotes(Lector([pagina]), pausa=(0, 0))
+        self.assertEqual(lotes.poner_cola(libros, '2026-12-25'), 4)
+        self.assertEqual(lotes.turno('2026-12-25'), 'lote')
+        self.assertIn('%7C', lotes.lector.urls[0])
+        filas = amazon_listados.leer_fondo(amazon_listados.FONDO)
+        self.assertEqual({i: f['asin'] for i, f in filas.items()}, {A: '8408000004', C: 'B0AAAAAAA1', D: 'B0AAAAAAA2'})
+        self.assertNotIn('nodos', filas[A])
+        # Ni los vistos ni el que Amazon no enseñó se vuelven a pedir hasta que toque.
+        self.assertEqual(lotes.poner_cola(libros, '2026-12-26'), 0)
+        self.assertEqual(lotes.poner_cola(libros, '2026-12-27'), 4)
+
+    def test_lo_ya_visto_no_se_pide_y_una_fila_sin_tarjeta_si(self):
+        with open(amazon_listados.FONDO, 'w', encoding='utf-8') as f:
+            f.write(json.dumps([A, {'titulo': 'Uno', 'visto': '2026-12-25'}]) + '\n')
+            f.write(json.dumps([B, {'nodos': ['1'], 'visto': '2026-12-25'}]) + '\n')
+        lotes = amazon_lotes.Lotes(Lector([]), pausa=(0, 0))
+        self.assertEqual(lotes.poner_cola([libro(A, 'Uno'), libro(B, 'Dos')], '2026-12-25'), 1)
+        self.assertEqual(lotes.cola[0]['isbn13'], B)
+
+    def test_captcha_y_pagina_vacia_conservan_el_lote(self):
+        lotes = amazon_lotes.Lotes(Lector([{'captcha': True}, {'tarjetas': []}]), pausa=(0, 0))
+        lotes.poner_cola([libro(A, 'Uno')], '2026-12-25')
+        self.assertEqual(lotes.turno('2026-12-25'), 'captcha')
+        with self.assertRaises(OSError):
+            lotes.turno('2026-12-25')
+        self.assertTrue(lotes.pendiente())
+
+    def test_dos_libros_del_mismo_titulo_no_se_adivinan(self):
+        impresos = {'B0AAAAAAA1': {'asin': 'B0AAAAAAA1', 'titulo': 'Poemas'}}
+        self.assertEqual(amazon_lotes.repartir({}, impresos, {C: libro(C, 'Poemas'), D: libro(D, 'Poemas')}), {})
+
+    def test_el_pedido_es_otro_formato_de_la_tarjeta(self):
+        fila = {'asin': '8408000004', 'titulo': 'Uno', 'imagen': 'x', 'otras_ediciones': [B], 'visto': '2026-12-25', 'formatos': [
+            {'asin': '8408000004', 'nombre': 'Tapa blanda', 'precio_centimos': 1000},
+            {'asin': '8408000012', 'nombre': 'Tapa dura', 'precio_centimos': 2000}]}
+        propia = amazon_lotes.repartir({A: fila}, {}, {B: libro(B, 'Uno')})[B]
+        self.assertEqual(propia['asin'], '8408000012')
+        self.assertNotIn('imagen', propia)
+
+
+class PrecioReciente(unittest.TestCase):
+    def aplicar(self, formato, viejo, nuevo, asin='B0AAAAAAA1', visto='2026-12-25', **opcion):
+        book = {'id': 'x', 'titulo': 'Uno', 'precios_amazon_revision': '2026-12-13', 'formatos_compra': [
+            {'formato': formato, 'fuente_url': 'https://www.amazon.es/dp/B0AAAAAAA1', 'url': 'https://www.amazon.es/dp/B0AAAAAAA1',
+             'precio_centimos': viejo, 'fecha_verificacion': '2026-12-13', **opcion}]}
+        apply_audit(book, {'estado': 'ok', 'fecha': '2026-12-25', 'amazon': {formato: asin},
+                           'ficha': {'precios': {formato: nuevo}, 'precios_fecha': {formato: visto}}}, 't-21')
+        return book['formatos_compra'][0], book
+
+    def test_el_mas_reciente_sustituye_y_avanza_la_fecha(self):
+        opcion, book = self.aplicar('tapa-blanda', 2000, 1900, precio_referencia_centimos=2000)
+        self.assertEqual((opcion['precio_centimos'], opcion['fecha_verificacion'], opcion['precio_referencia_centimos']), (1900, '2026-12-25', 2000))
+        self.assertEqual(book['precios_amazon_revision'], '2026-12-25')
+        self.assertNotIn('precio_referencia_centimos', self.aplicar('tapa-blanda', 1900, 2000, precio_referencia_centimos=2000)[0])
+
+    def test_lo_que_no_se_toca(self):
+        for caso in (dict(formato='tapa-blanda', viejo=1000, nuevo=3000), dict(formato='audiolibro', viejo=1970, nuevo=1379),
+                     dict(formato='ebook', viejo=900, nuevo=500, asin='B0AAAAAAA9'), dict(formato='ebook', viejo=900, nuevo=500, visto='2026-12-12')):
+            with self.subTest(caso):
+                opcion, _ = self.aplicar(**caso)
+                self.assertEqual((opcion['precio_centimos'], opcion['fecha_verificacion']), (caso['viejo'], '2026-12-13'))
+
+    def test_unir_se_queda_con_el_precio_mas_nuevo(self):
+        fila = {'asin': '8408000004', 'visto': '2026-12-25', 'formatos': [
+            {'asin': '8408000004', 'nombre': 'Tapa blanda', 'precio_centimos': 1000},
+            {'asin': 'B0AAAAAAA1', 'nombre': 'Versión Kindle', 'precio_centimos': 500}]}
+        ficha = {'estado': 'ok', 'fecha': '2026-12-20', 'amazon': {'tapa-blanda': '8408000004'}, 'ficha': {'precios': {'tapa-blanda': 1200}}}
+        junto = aplicar.unir(copy.deepcopy(ficha), aplicar.registro(fila))['ficha']
+        self.assertEqual(junto['precios'], {'tapa-blanda': 1000, 'ebook': 500})
+        junto = aplicar.unir({**ficha, 'fecha': '2026-12-26'}, aplicar.registro(fila))['ficha']
+        self.assertEqual((junto['precios']['tapa-blanda'], junto['precios_fecha']), (1200, {'tapa-blanda': '2026-12-26', 'ebook': '2026-12-25'}))
+
+
+if __name__ == '__main__':
+    unittest.main()
