@@ -161,15 +161,20 @@ class EditorialTelegramTests(unittest.TestCase):
             "fuente_publicacion_url": "https://www.amazon.es/dp/8415955626",
             "precios_amazon_revision": "2026-10-27",
         }
-        for today, expected in [(date(2026, 11, 1), 1), (date(2026, 11, 3), 0)]:
+        # 25/12/2026: cuatro días sin barrido dejaron 13 libros sin anunciar. Con la revisión vieja sale sin precio.
+        for today, expected, sin_precio in [
+            (date(2026, 11, 1), 1, None), (date(2026, 11, 3), 1, True), (date(2026, 11, 18), 0, None),
+        ]:
             with self.subTest(today=today):
-                _, report = verified_snapshot({"libros": [book]}, self.intake, today, lambda *_: self.html)
+                fecha = {**book, "fecha_publicacion": today.isoformat()}
+                result, report = verified_snapshot({"libros": [fecha]}, self.intake, today, lambda *_: self.html)
                 self.assertEqual(report["resolved"], expected)
+                self.assertEqual(result["libros"][0].get("precio_caducado"), sin_precio)
 
     def test_stale_or_search_amazon_source_stays_pending(self):
         for extra in [
             {"fuente_publicacion_url": "https://www.amazon.es/dp/8415955626",
-             "precios_amazon_revision": "2026-10-20"},
+             "precios_amazon_revision": "2026-10-05"},
             {"fuente_publicacion_url": "https://www.amazon.es/s?k=9788415955627",
              "precios_amazon_revision": "2026-11-01"},
         ]:
