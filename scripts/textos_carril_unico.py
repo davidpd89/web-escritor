@@ -48,7 +48,7 @@ PAUSA_FALLO_S = 20 * 60
 PAUSA_MAX_S = 4 * 3600
 # 25/12: a las 14 h había 838 libros recientes escritos y sin publicar, esperando a las 21 h.
 HORAS_PUBLICAR = [8, 14, 21]
-MEMORIA_MIN_MB = 1300  # el proceso ocupa ~600 MB y su Edge otros ~500
+MEMORIA_MIN_MB = 900  # 25/12: con 1300 las cuatro IA pasaban ratos paradas teniendo sitio; un turno ocupa ~600 MB
 ESPERA_MEMORIA_S = 120
 ESCALON_S = 45       # entre arranques: cada carril lee el catálogo entero (~600 MB de pico)
 RELANZAR_S = 5 * 60  # un carril que acaba antes de tiempo se vuelve a lanzar

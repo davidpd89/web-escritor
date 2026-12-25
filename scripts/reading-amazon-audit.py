@@ -393,14 +393,19 @@ def fichas_planas(ligero=None):
     """El lector sin navegador con el registro de este worktree. `ligero` (amazon_edge.LectorLigero): las pide con una
     pestaña del Edge, tres veces más deprisa; se usa con las altas en pausa, en lugar del barrido de categorías."""
     import amazon_plano
-    pedir = ligero.fetch if ligero else amazon_plano.fetch
+    if ligero:
+        import amazon_edge
+        pedir = amazon_edge.LectorParalelo(ligero, amazon_fichas_planas.HILOS_LIGERO).fetch
+    else:
+        pedir = amazon_plano.fetch
 
     def guardar(registro):
         write_json(RECORD_PLANO, registro)
     almacen = amazon_fichas_completas.Almacen(LOCAL / 'completas')
     return amazon_fichas_planas.FichasPlanas(
         lambda libro, dia: audit_book(libro, almacen.guardando(pedir, lambda: dia), dia), due, lambda: read_json(RECORD_PLANO, {}), guardar, MADRID,
-        ritmo=amazon_fichas_planas.RITMO_LIGERO if ligero else amazon_fichas_planas.RITMO)
+        ritmo=amazon_fichas_planas.RITMO_LIGERO if ligero else amazon_fichas_planas.RITMO,
+        hilos=amazon_fichas_planas.HILOS_LIGERO if ligero else 1)
 
 
 def start_publish():
@@ -883,13 +888,13 @@ def esperar_a_la_carga(gh, tope=ESPERA_CARGA_S, cada=300, dormir=time.sleep):
 
 
 def publish():
+    publisher = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
+    esperar_a_la_carga(publisher.publication.gh)  # antes de leer: lo que el lector traiga en esas horas también sale
     records = amazon_fichas_planas.mas_reciente(amazon_fichas_planas.publicables(read_json(RECORD_PLANO, {})), read_json(RECORD, {}))
     filas = amazon_listados_aplicar.filas_locales()
     if not records and not filas:
         print('Sin registro que publicar')
         return False
-    publisher = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
-    esperar_a_la_carga(publisher.publication.gh)
     tree = publisher.clean_main_tree(ROOT, TREE)
     config = read_json(tree / 'data/reading-intake-config.json')
     import amazon_autores

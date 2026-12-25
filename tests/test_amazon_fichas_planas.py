@@ -5,6 +5,7 @@ import sys
 import threading
 import time
 import unittest
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
 from urllib.error import HTTPError
@@ -74,7 +75,75 @@ class LigeroTest(unittest.TestCase):
         self.assertEqual((len(abiertas), len(cerradas)), (1, 1))
 
 
+class ParaleloTest(unittest.TestCase):
+    URL = 'https://www.amazon.es/dp/%s'
+
+    def test_junta_las_peticiones_y_da_a_cada_hilo_la_suya(self):
+        import amazon_edge
+        tandas = []
+
+        class Ligero:
+            def varias(self, urls):
+                tandas.append(len(urls))
+                time.sleep(0.02)
+                return {u: HTTPError(u, 503, 'Amazon', None, None) if u.endswith('B') else u for u in urls}
+        lector = amazon_edge.LectorParalelo(Ligero(), tanda=4)
+        original, amazon_plano.con_bloque = amazon_plano.con_bloque, lambda html, url: html
+        self.addCleanup(setattr, amazon_plano, 'con_bloque', original)
+        urls = [self.URL % x for x in 'ABCDEFGHA']  # la última repite: dos hilos pueden pedir la misma
+
+        def pedir(u):
+            try:
+                return lector.fetch(u)
+            except HTTPError as exc:
+                return exc.code
+        with ThreadPoolExecutor(len(urls)) as hilos:
+            self.assertEqual(list(hilos.map(pedir, urls)), [503 if u.endswith('B') else u for u in urls])
+        self.assertLess(len(tandas), len(urls))
+        self.assertLessEqual(max(tandas), 4)
+
+    def test_si_se_pierde_la_pestana_nadie_se_queda_esperando(self):
+        import amazon_edge
+
+        class Caido:
+            def varias(self, urls):
+                raise OSError('websocket cerrado')
+        lector = amazon_edge.LectorParalelo(Caido())
+
+        def pedir(u):
+            with self.assertRaises(OSError):
+                lector.fetch(u)
+            return True
+        with ThreadPoolExecutor(5) as hilos:
+            self.assertEqual(list(hilos.map(pedir, 'abcde', timeout=5)), [True] * 5)
+
+    def test_la_pestana_devuelve_html_y_codigos(self):
+        import amazon_edge
+        ligero, cargadas = amazon_edge.LectorLigero(), []
+        ligero.abrir = lambda: setattr(ligero, 'ws', object())
+        ligero.cargar = cargadas.append
+        ligero.evaluar = lambda js: [['a', 200, '<html>'], ['b', 429, ''], ['c', 0, 'TimeoutError']]
+        llegadas = ligero.varias(['a', 'b', 'c'])
+        self.assertEqual((llegadas['a'], llegadas['b'].code, type(llegadas['c'])), ('<html>', 429, OSError))
+        ligero.varias(['a', 'b', 'c'])
+        self.assertEqual(cargadas, ['a'], 'la pestaña se lleva a Amazon una vez, no en cada tanda')
+
+
 class HiloTest(unittest.TestCase):
+    def test_con_varios_hilos_un_freno_devuelve_a_la_cola_solo_lo_frenado(self):
+        veces = {}
+
+        def leer(b, dia):
+            veces[b['id']] = veces.get(b['id'], 0) + 1
+            return None if b['id'] == '3' and veces['3'] == 1 else {'estado': 'ok', 'fecha': dia}
+        cola = [{'id': str(n)} for n in range(10)]
+        f = planas.FichasPlanas(leer, lambda data, vistos, ahora: list(cola), dict, lambda r: None, ZoneInfo('Europe/Madrid'),
+                                espera=(0.01, 0.01), ritmo=(0.01, 0.02), hilos=4)
+        self.addCleanup(f.terminar)
+        f.actualizar({}, {})
+        self.esperar(lambda: f.leidas == 10)
+        self.assertEqual((f.hilos, veces['3'], sum(veces.values())), (2, 2, 11))
+
     def crear(self, leer, cola, registro=None, espera=(0.01, 0.01)):
         self.guardado = {}
         f = planas.FichasPlanas(leer, lambda data, vistos, ahora: [b for b in cola if b['id'] not in vistos],

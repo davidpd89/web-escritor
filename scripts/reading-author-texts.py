@@ -538,10 +538,17 @@ _PENDING = {'at': 0.0, 'rows': []}
 PENDING_TTL_S = 1800
 
 
-def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time, datos=None):
+def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time, datos=None, solo_preparar=False,
+              preparada=None):
     """Una ficha de autor con el `send` de otro proveedor (Copilot, Gemini, Meta): la usan los carriles de libros cuando
     no les queda ningún libro. La lista de pendientes se recalcula cada PENDING_TTL_S; lo ya escrito por otro proceso
-    se salta por su fichero o su reserva. Devuelve None si no hay autor libre, o True/False según se guardó."""
+    se salta por su fichero o su reserva. Devuelve None si no hay autor libre, o True/False según se guardó.
+    `solo_preparar`: lo reserva y devuelve su payload sin consultar; `preparada`: escribe el que devolvió esa llamada."""
+    if preparada:
+        try:
+            return escribir_ficha(preparada, send, port, wait_min, out, state_path)
+        finally:
+            liberar(preparada['slug'], out)
     data, books, authors = context(data=datos) if datos is not None else context()
     with_amazon_bios(authors, amazon_bios())
     if now() - _PENDING['at'] > PENDING_TTL_S or not _PENDING['rows']:
@@ -551,17 +558,26 @@ def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time, da
         slug = _PENDING['rows'].pop(0)
         if slug not in by_slug or (out / (slug + '.json')).exists() or not reservar(slug, out):
             continue
+        entregada = False
         try:
             p = payload(by_slug[slug], data, books, authors)
-            origen = getattr(send, 'origen', None)
-            print(f'Autor {slug} ({len(p["libros_en_la_web"])} obras) con {origen}', flush=True)
-            text, errors = converse(p, port, wait_min, send)
-            ok = save_shared(p, text, errors, state_path, out, origen)
-            print('  autor guardado' if ok else '  autor rechazado: ' + '; '.join(errors), flush=True)
-            return ok
+            if solo_preparar:
+                entregada = True
+                return p
+            return escribir_ficha(p, send, port, wait_min, out, state_path)
         finally:
-            liberar(slug, out)
+            if not entregada:
+                liberar(slug, out)
     return None
+
+
+def escribir_ficha(p, send, port, wait_min, out, state_path):
+    origen = getattr(send, 'origen', None)
+    print(f'Autor {p["slug"]} ({len(p["libros_en_la_web"])} obras) con {origen}', flush=True)
+    text, errors = converse(p, port, wait_min, send)
+    ok = save_shared(p, text, errors, state_path, out, origen)
+    print('  autor guardado' if ok else '  autor rechazado: ' + '; '.join(errors), flush=True)
+    return ok
 
 
 def loop(args):

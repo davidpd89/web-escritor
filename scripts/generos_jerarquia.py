@@ -30,9 +30,14 @@ _EDAD_TEXTO = (re.compile(r'\ba partir de (\d{1,2}) anos\b'),
 _VACIAS = frozenset('y e de del la el los las a en por para'.split())
 
 
+_FUERA_DE_LATIN = re.compile('[^\x00-\u02ff]')  # las tildes sueltas (Mn) empiezan en U+0300
+
+
 def plano(texto):
+    # Solo se mira letra a letra lo que puede ser una tilde: pasar las 30.000 sinopsis enteras costaba medio minuto en
+    # cada construcción de la web y en cada turno de textos (25/12/2026).
     p = unicodedata.normalize('NFD', (texto or '').casefold())
-    return ''.join(c for c in p if unicodedata.category(c) != 'Mn')
+    return p if p.isascii() else _FUERA_DE_LATIN.sub(lambda m: '' if unicodedata.category(m.group()) == 'Mn' else m.group(), p)
 
 
 def clave(nombre):
@@ -157,8 +162,8 @@ class Jerarquia:
     def edad_de_texto(self, libro):
         """Edad que dicen el título o la sinopsis de un libro para niños (24/12: 163 libros «sin indicar» la llevaban en
         el título); '' si no la dicen o pasa de 16 años. La menor de las que aparezcan."""
-        edades = [n for campo in ('titulo', 'sinopsis_completa') for rx in _EDAD_TEXTO
-                  for m in rx.finditer(plano(libro.get(campo) or '')) if (n := int(m.group(1))) <= 16]
+        edades = [n for campo in ('titulo', 'sinopsis_completa') if ' anos' in (t := plano(libro.get(campo) or ''))
+                  for rx in _EDAD_TEXTO for m in rx.finditer(t) if (n := int(m.group(1))) <= 16]
         return f'A partir de {min(edades)} años' if edades else ''
 
     def banda_edad(self, texto, depto=''):
