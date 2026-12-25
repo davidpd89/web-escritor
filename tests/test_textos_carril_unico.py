@@ -100,7 +100,8 @@ def test_la_orden_la_entiende_reading_texts(monkeypatch):
 
 
 def libro(i, fecha, autor='A', sinopsis='Una historia.'):
-    return {'id': i, 'titulo': i, 'autores': [autor], 'fecha_publicacion': fecha, 'sinopsis_completa': sinopsis}
+    return {'id': i, 'titulo': i, 'autores': [autor], 'fecha_publicacion': fecha, 'sinopsis_completa': sinopsis,
+            'descripcion_breve': f'{i}, de {autor}. Edición de X en castellano.'}  # la plantilla la tienen todos
 
 
 def test_presente_y_futuro_antes_que_pasado():
@@ -109,13 +110,20 @@ def test_presente_y_futuro_antes_que_pasado():
               libro('hace20', '2026-12-04'), libro('noviembre', '2026-11-01'), libro('sin', None),
               libro('mudo', '2026-10-01', sinopsis=None), libro('mudo-manana', '2026-12-26', sinopsis=None)]
     orden = sorted(libros, key=lambda b: rt.urgencia(b, hoy), reverse=True)
-    assert [b['id'] for b in orden] == ['manana', 'mudo-manana', 'hace20', 'marzo', 'noviembre', 'viejo', 'sin', 'mudo']
+    assert [b['id'] for b in orden] == ['manana', 'hace20', 'marzo', 'mudo-manana', 'noviembre', 'viejo', 'sin', 'mudo']
 
 
 def test_agrupar_por_autor_no_adelanta_libros_viejos():
     hoy = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     cola = [libro('a-hoy', hoy, 'A'), libro('b-hoy', hoy, 'B'), libro('a-viejo', '2010-01-01', 'A')]
     assert [b['id'] for b in rt.next_batch(cola, set(), 2, agrupar_autor=True)] == ['a-hoy', 'b-hoy']
+
+
+def test_agrupar_por_autor_no_pierde_ningun_grupo():
+    hoy = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
+    cola = [libro('con', hoy, 'A'), libro('sin', hoy, 'B', sinopsis=None), libro('viejo', '2010-01-01', 'C'),
+            libro('viejo-sin', '2010-01-01', 'D', sinopsis=None)]
+    assert [b['id'] for b in rt.next_batch(cola, set(), 4, agrupar_autor=True)] == ['con', 'sin', 'viejo', 'viejo-sin']
 
 
 def test_el_bucle_sale_en_vez_de_dormir(monkeypatch):
