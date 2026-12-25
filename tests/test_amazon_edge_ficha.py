@@ -105,7 +105,7 @@ class EdgeFichaTests(unittest.TestCase):
                 barrido.return_value = (mock.Mock(), mock.Mock())
                 audit.main(['run', '--barrido', '1'])
             loop.assert_called_once()
-            args, fetch, barredor, _autores, sueltos, planas, nuevos = loop.call_args.args
+            args, fetch, barredor, _autores, sueltos, planas, nuevos, _lotes = loop.call_args.args
             fetch('https://www.amazon.es/dp/8498382378')
             fake.fetch.assert_called_once()
             fake.cerrar.assert_called_once()
