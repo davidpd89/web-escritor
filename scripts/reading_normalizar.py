@@ -155,11 +155,22 @@ def signos_sueltos(texto):
     return _sin_punto_suelto_final(texto).strip() or texto
 
 
+# «Los reyes de españa», «Una promesa a okinawa» (25/12/2026, unas 45 fichas). Solo nombres sin otro sentido en minúscula:
+# «china» (tinta china), «argentina», «cristo», «granada», «valencia» o «cuba» también son palabras corrientes.
+NOMBRES_PROPIOS = re.compile(r'\b(?:españa|europa|américa|áfrica|egipto|rusia|francia|alemania|inglaterra|italia|japón|'
+                             r'portugal|méxico|colombia|venezuela|madrid|barcelona|sevilla|londres|parís|okinawa|'
+                             r'gijón|jesús|hitler|[Ff]lash gordon)\b')
+
+
+def nombres_propios(texto):
+    return NOMBRES_PROPIOS.sub(lambda m: m[0].title(), texto)
+
+
 def normalizar_titulo(book):
     titulo = book.get('titulo')
     if not isinstance(titulo, str) or not titulo.strip():
         return 0
-    limpio = signos_sueltos(sin_su_isbn(texto_plano(titulo), book.get('isbn13')))
+    limpio = nombres_propios(signos_sueltos(sin_su_isbn(texto_plano(titulo), book.get('isbn13'))))
     if len(limpio) > 200:  # el contrato admite hasta 200
         # Primero se quita el subtítulo; si aun así no cabe, corte por palabra.
         principal = re.split(r'\s[:\-–—]\s|:\s', limpio, maxsplit=1)[0].strip()

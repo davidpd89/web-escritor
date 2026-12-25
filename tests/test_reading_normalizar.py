@@ -160,6 +160,17 @@ class NormalizarTest(unittest.TestCase):
             self.assertEqual(b['descripcion_breve'], f'Uno, de Ana Ruiz.{despues} Publicación editorial: 3 de mayo de 2026.')
             self.assertEqual(n.normalizar([b]), 0)
 
+    def test_nombres_propios_en_minuscula(self):
+        for antes, despues in (('Los reyes de españa', 'Los reyes de España'),
+                               ('Pack - flash gordon', 'Pack - Flash Gordon'),
+                               ('Flash gordon 1973-1974', 'Flash Gordon 1973-1974'),
+                               ('Trazos de magia en tinta china', 'Trazos de magia en tinta china'),
+                               ('Los españoles y la jesusita', 'Los españoles y la jesusita')):
+            book = {'titulo': antes}
+            n.normalizar_titulo(book)
+            self.assertEqual(book['titulo'], despues)
+            self.assertEqual(n.normalizar_titulo(book), 0)
+
     def test_el_catalogo_real_apenas_cambia(self):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         libros = copy.deepcopy(data['libros'][::10])
