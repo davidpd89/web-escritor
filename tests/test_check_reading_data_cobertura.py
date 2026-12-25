@@ -45,6 +45,7 @@ CODIGO = {
     'test_reading_amazon_audit.AmazonAuditTests.test_cover_follows_the_book_in_main_not_the_kind_stored_in_the_record',
     'test_reading_amazon_audit.AmazonAuditTests.test_cover_cap_goes_to_the_books_closest_to_today',
     'test_reading_amazon_audit.AmazonAuditTests.test_books_without_synopsis_not_yet_read_for_it_go_first_closest_first',
+    'test_reading_amazon_audit.AmazonAuditTests.test_libro_ya_leido_vuelve_una_vez_por_sus_traducciones',
     'test_reading_amazon_audit.AmazonAuditTests.test_sin_registro_van_antes_los_libros_sin_sinopsis_aunque_sean_mas_lejanos',
     'test_reading_amazon_audit.AmazonAuditTests.test_sin_registro_el_proximo_sin_categoria_no_espera_detras_del_fondo_sin_sinopsis',
     'test_reading_amazon_audit.AmazonAuditTests.test_portada_provisional_cerca_de_su_salida_va_primero_y_se_relee_cada_tres_dias',
