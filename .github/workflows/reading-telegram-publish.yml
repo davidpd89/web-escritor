@@ -78,6 +78,10 @@ jobs:
           config = json.loads(os.environ['CHANNELS_JSON'])
           assert config.get('enabled') is True and config.get('demo') is False
           config['channels'] += json.loads(os.environ.get('CHANNELS_EXTRA_JSON') or '{"channels": []}')['channels']
+          # Un canal guardado por @nombre deja de recibir si se hace privado o cambia de nombre; por número, no.
+          print('Canales por @nombre:', sorted(c['group'] for c in config['channels']
+                                               if c.get('platform') == 'telegram' and str(c['chat_id']).startswith('@')) or 'ninguno',
+                '| destinos:', len(config['channels']))
           (root / 'channels.json').write_text(json.dumps(config), encoding='utf-8')
           token = os.environ['BOT_TOKEN'].strip()
           assert token
