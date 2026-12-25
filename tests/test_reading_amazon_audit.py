@@ -464,6 +464,17 @@ class PublishOnlyData(unittest.TestCase):
         publisher.run.assert_called_once()
 
 
+    def test_la_publicacion_espera_a_la_carga_y_no_para_siempre(self):
+        respuestas, siestas = iter(['[{"databaseId": 1}]', '[{"databaseId": 1}]', '[]']), []
+        self.assertTrue(audit.esperar_a_la_carga(lambda *a: next(respuestas), dormir=siestas.append))
+        self.assertEqual(siestas, [300, 300])
+        self.assertFalse(audit.esperar_a_la_carga(lambda *a: '[{"databaseId": 1}]', tope=600, dormir=siestas.append))
+
+        def roto(*a):
+            raise RuntimeError('sin red')
+        self.assertTrue(audit.esperar_a_la_carga(roto, dormir=siestas.append))
+
+
 class UnSoloEdge(unittest.TestCase):
     """23/12 (David): un Edge y un puerto para todo Amazon; el barrido corre en un hilo con el perfil del lector."""
 

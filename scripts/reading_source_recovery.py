@@ -44,6 +44,40 @@ def merge3(base, ours, theirs):
     return merged if merged != theirs else None
 
 
+
+# Campos que solo tienen sentido juntos: la sinopsis con su fuente, la portada con sus medidas, el precio con su revisión.
+JUNTOS = (('sinopsis_', 'descripcion_breve'), ('portada_', 'portadas_'), ('formatos_', 'precios_', 'edicion'), ('editorial',),
+          ('traductores',), ('ilustradores',), ('autores', 'isbn', 'id', 'slug', 'titulo'))
+DE_MAIN = ('categorias_amazon', 'estado')  # van con las relaciones del libro o las decide main
+
+
+def merge_book(base, ours, theirs):
+    """Un libro que cambiaron el origen y main: cada grupo de campos que main dejó como en la base se toma del origen; si
+    los dos lo tocaron, gana main. Devuelve (libro, grupos tomados) o (None, []) si no aporta nada.
+
+    25/12, carga 51810439755: #3114 entró en main mientras la carga comprobaba; al chocar, de los 1.459 libros que tocaban
+    las dos se quedaba entero el de main y la carga perdía en silencio unas 760 sinopsis y 484 precios."""
+    def grupo(campo):
+        return next((i for i, prefijos in enumerate(JUNTOS) if campo.startswith(prefijos)), campo)
+    campos = {}
+    for campo in {*base, *ours, *theirs}:
+        if campo not in DE_MAIN:
+            campos.setdefault(grupo(campo), []).append(campo)
+    merged, tomados, nada = dict(theirs), [], object()
+    for g, nombres in campos.items():
+        def foto(libro, nombres=nombres):
+            return [libro.get(c, nada) for c in nombres]
+        if foto(ours) == foto(base) or foto(theirs) != foto(base):
+            continue
+        for c in nombres:
+            if c in ours:
+                merged[c] = ours[c]
+            else:
+                merged.pop(c, None)
+        tomados.append(JUNTOS[g][0] if isinstance(g, int) else g)
+    return (merged, tomados) if tomados else (None, [])
+
+
 def _texts(value):
     return isinstance(value, list) and all(isinstance(x, str) for x in value)
 
@@ -141,7 +175,7 @@ def recover(root, source, base, latest, skipped=None):
     # libros existentes devolvía None y se borraba sin publicarlos (#1312, CodeRabbit).
     base_books = {b['id']: b for b in original['libros']}
     position = {b['id']: i for i, b in enumerate(current['libros'])}
-    updated = []
+    updated, con_portada = [], set()
     # Libros que main no tocó (ni su ficha cambió desde la base): de ellos el origen manda en ficha, relaciones,
     # autores, editorial y recursos (CodeRabbit #1320: una portada nueva sin cambio de ficha se perdía).
     untouched = set(ids)
@@ -154,6 +188,13 @@ def recover(root, source, base, latest, skipped=None):
             if book != old:
                 current['libros'][i] = book
                 updated.append(book['id'])
+        elif old is not None and i is not None and book != old:
+            merged, tomados = merge_book(old, book, current['libros'][i])
+            if merged is not None:
+                current['libros'][i] = merged
+                updated.append(book['id'])
+                if 'portada_' in tomados:
+                    con_portada.add(book['id'])
     current['libros'].extend(additions)
     carried = additions + held_books + [b for b in previous['libros'] if b['id'] in set(updated)]
 
@@ -278,7 +319,7 @@ def recover(root, source, base, latest, skipped=None):
             store_now['almacenes'], store_now['almacen'] = extra_now, where_now
         changed[store_file] = store_now
     # Portadas/audio de las altas y de los libros que main no tocó, con una lectura conjunta de blobs.
-    moved = [b for b in previous['libros'] if b['id'] in untouched] + held_books
+    moved = [b for b in previous['libros'] if b['id'] in untouched | con_portada] + held_books
 
     def owned(books):
         prefixes = tuple('assets/reading-covers/' + b['id'] for b in books)

@@ -832,6 +832,30 @@ def load_module(name, rel):
     return module
 
 
+
+ESPERA_CARGA_S = 4 * 3600
+
+
+def esperar_a_la_carga(gh, tope=ESPERA_CARGA_S, cada=300, dormir=time.sleep):
+    """Espera a que no haya una carga del catálogo en marcha antes de preparar la PR; True si quedó libre.
+
+    25/12: la PR de Amazon (#3114) entró mientras la carga comprobaba los mismos libros; la PR de la carga nació en
+    conflicto y repitió la vuelta entera (más de una hora). Tras `tope` se publica igual: el traslado une por campos."""
+    for _ in range(int(tope // cada) + 1):
+        try:
+            activas = gh_listas.ultimas(gh, 'run', 'list', '--workflow', 'reading-catalogue-sync.yml', '--status', 'in_progress',
+                                        '--json', 'databaseId', n=5)
+        except (subprocess.SubprocessError, OSError, ValueError, RuntimeError) as exc:
+            print(f'Sin saber si hay carga en marcha ({type(exc).__name__}): se publica', flush=True)
+            return True
+        if not activas:
+            return True
+        print(f'Carga del catálogo en marcha ({activas[0]["databaseId"]}): la publicación espera', flush=True)
+        dormir(cada)
+    print('La carga sigue en marcha tras el tope de espera: se publica', flush=True)
+    return False
+
+
 def publish():
     records = amazon_fichas_planas.mas_reciente(amazon_fichas_planas.publicables(read_json(RECORD_PLANO, {})), read_json(RECORD, {}))
     filas = amazon_listados_aplicar.filas_locales()
@@ -839,6 +863,7 @@ def publish():
         print('Sin registro que publicar')
         return False
     publisher = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
+    esperar_a_la_carga(publisher.publication.gh)
     tree = publisher.clean_main_tree(ROOT, TREE)
     config = read_json(tree / 'data/reading-intake-config.json')
     import amazon_autores
