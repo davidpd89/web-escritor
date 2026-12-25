@@ -125,7 +125,10 @@ MOVIL_PLANTILLA = re.compile(r'\bse lleva (?:entero )?en el m[oó]vil\b', re.I)
 NOMBRA_LECTOR = re.compile(r'lector|quien|niñ|famil|aficionad|seguidor|estudi|profesional|adolescen|j[oó]ven|peques|pequeñ|p[uú]blic|'
                            r'personas|interesa|docent|profesor|padres|madres|amantes|fans|curios|principiant|opositor|creyent|adult|'
                            r'viajer|cociner|investigador', re.I)
-ABRE_PAGINAS = re.compile(r'^\W*(?:(?:los|las|sus|estas)\s+)?(?:\d[\d.]*|\w*(?:cient[oa]s?|enta|inta|einte)\w*(?:\s+(?:y\s+)?\w+){0,3}?)\s+páginas\b', re.I)
+NUMERAL = re.compile(r'^\d|cient|ient[oa]s$|veinti|dieci|enta$|inta$|einte|^(?:mil|un[oa]?|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)$')
+# 25/12: el tono y los temas que da la IA al leer la sinopsis. No se muestran: sirven para juntar libros parecidos.
+TONOS = ('divertido', 'inquietante', 'emotivo', 'reconfortante', 'oscuro', 'reflexivo', 'romántico', 'trepidante',
+         'inspirador', 'informativo', 'tierno', 'épico')
 # «los 422 páginas», «estos 272 páginas»: concordancia rota al pegar la cifra de la ficha (45 libros). Pocos casos y
 # error inequívoco: se aplica también a lo guardado (validate_block).
 PAGINAS_CONCORDANCIA = re.compile(r'\b(?:los|unos|estos|esos|aquellos) \d[\d.]* páginas\b', re.I)
@@ -618,6 +621,28 @@ def fold(text):
     return unicodedata.normalize('NFKD', str(text)).encode('ascii', 'ignore').decode().casefold().strip()
 
 
+def abre_con_paginas(texto):
+    """«Los 422 páginas…», «Ciento veinte páginas…»: delante de «páginas» solo hay un artículo y la cifra."""
+    primeras = re.findall(r'\w+', texto.casefold())[:7]
+    antes = primeras[:primeras.index('páginas')] if 'páginas' in primeras else []
+    return any(map(NUMERAL.search, antes)) and all(w in {'los', 'las', 'sus', 'estas', 'y'} or NUMERAL.search(w) for w in antes)
+
+
+def tono_y_temas(c):
+    """Lo que vale de «tono» (lista cerrada) y «temas» (de 1 a 4 palabras). Lo demás se ignora: no tumba la ficha."""
+    def lista(campo):
+        return [str(x) for x in c[campo]] if isinstance(c.get(campo), list) else []
+    por_clave = {fold(t): t for t in TONOS}
+    tonos = [por_clave[k] for k in dict.fromkeys(map(fold, lista('tono'))) if k in por_clave][:2]
+    vistos = {fold(g) for g in GENEROS}  # el género ya va en su campo
+    temas = []
+    for tema in (tildes.clean_generated(re.sub(r'\s+', ' ', x).strip(' .,;«»"')) for x in lista('temas')):
+        if tema and 3 <= len(tema) <= 40 and len(tema.split()) <= 4 and fold(tema) not in vistos:
+            vistos.add(fold(tema))
+            temas.append(tema)
+    return {**({'tono': tonos} if tonos else {}), **({'temas': temas[:4]} if temas else {})}
+
+
 def compare_classification(p, c):
     """Segunda opinión de ChatGPT frente a la clasificación propia: (registro, None) o (None, motivo de rechazo).
 
@@ -643,7 +668,7 @@ def compare_classification(p, c):
     seasons = reading_taxonomy.opinion_seasons(c.get('temporadas'))  # fuera de lista se ignora: no tumba la ficha
     if seasons is not None:
         record['temporadas_gpt'] = seasons
-    return record, None
+    return {**record, **tono_y_temas(c)}, None
 
 
 def source_hash(p):
@@ -1053,7 +1078,7 @@ def build_prompt(payloads, state=None):
     """Cada libro va con los motivos del rechazo anterior: se repara en vez de abstenerse."""
     books = filas_para_ia(payloads, state)
     return worn_section() + (solo_modulos(PROMPT.read_text(encoding='utf-8'), payloads).replace('{{GENEROS}}', ', '.join(f'«{g}»' for g in GENEROS))
-            .replace('{{TEMPORADAS}}', reading_taxonomy.season_prompt())
+            .replace('{{TEMPORADAS}}', reading_taxonomy.season_prompt()).replace('{{TONOS}}', ', '.join(f'«{t}»' for t in TONOS))
             .replace('{{APERTURAS_GASTADAS}}', ', '.join(f'«{a}»' for a in APERTURAS_GASTADAS))
             .replace('{{LIBROS}}', json.dumps(books, ensure_ascii=False))) + repaso_lote(payloads)
 
@@ -1211,7 +1236,7 @@ def validate_text(p, t):
             problems = [f'empieza con una fórmula gastada («{gastada.group(0)}»): abre con el dato propio de este libro']
         if not problems and x['modulo'] == 'para_quien' and not NOMBRA_LECTOR.search(x['texto']):
             problems = ['no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama']
-        if not problems and x['modulo'] != 'edad_y_formato' and ABRE_PAGINAS.match(x['texto'].strip()):
+        if not problems and x['modulo'] != 'edad_y_formato' and abre_con_paginas(x['texto']):
             problems = ['abre con el número de páginas: empieza por lo que cuenta o enseña el libro']
         # Un cuento sobre el transporte, o con una mochila en la trama, sí puede decirlo.
         if (not problems and (comodin := INTERCAMBIABLE.search(x['texto']))
@@ -2167,8 +2192,9 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     published_opinions = tree / 'data/reading-classification-gpt.json'
     # Los carriles (Copilot, Gemini, Meta) pasan --out como texto y guardan su opinión en out/clasificacion.opiniones,
     # no en CLASIFICACION: hasta el 22/12 nadie la publicaba (unas 10 000 opiniones en local). Se juntan las dos.
-    local = {**read_json(out / 'clasificacion.opiniones', {}), **read_json(CLASIFICACION, {})}
-    merged = {**read_json(published_opinions, {}), **{i: o for i, o in local.items() if i in books}}
+    merged = read_json(published_opinions, {})
+    for origen in (out / 'clasificacion.opiniones', CLASIFICACION):  # campo a campo: una opinión antigua no borra tono y temas
+        merged.update({i: {**merged.get(i, {}), **o} for i, o in read_json(origen, {}).items() if i in books})
     if merged != read_json(published_opinions, {}):
         write_json(published_opinions, dict(sorted(merged.items())))
     # Fichas de autor (scripts/reading-author-texts.py): se revalidan con los datos de main antes de copiarlas.

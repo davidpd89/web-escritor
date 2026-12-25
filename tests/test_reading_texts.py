@@ -650,9 +650,9 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual([t for t in bien if texts.NOMBRA_LECTOR.search(t)], list(bien))
         for t in ('Trescientas ochenta y cuatro páginas articulan un policíaco.', '140 páginas abren la serie.', 'Ciento veintiocho páginas de Mafalda.',
                   'Las 1.200 páginas recorren un siglo.', 'Setenta páginas de recetas.'):
-            self.assertTrue(texts.ABRE_PAGINAS.match(t), t)
+            self.assertTrue(texts.abre_con_paginas(t), t)
         for t in ('En 24 páginas, un oso aprende a dormir.', 'Dos hermanas llenan páginas de un diario.', 'La guerra ocupa sus páginas.'):
-            self.assertIsNone(texts.ABRE_PAGINAS.match(t), t)
+            self.assertFalse(texts.abre_con_paginas(t), t)
 
     def test_varios_lotes_en_la_misma_conversacion(self):
         ficha = {'id': self.book['id'], 'bloques': [self.block, *self.others]}
@@ -783,6 +783,7 @@ class ReadingTextsTest(unittest.TestCase):
         # Temporadas (21/12): opcionales; las de fuera de lista se ignoran sin tumbar la opinión; sin campo, sin clave.
         self.assertIn('"halloween":', prompt)
         self.assertNotIn('{{TEMPORADAS}}', prompt)
+        self.assertNotIn('{{TONOS}}', prompt)
         self.assertNotIn('temporadas_gpt', texts.compare_classification(self.payload, agree)[0])
         record, why = texts.compare_classification(self.payload, {**agree, 'temporadas': ['Navidad', 'Carnaval']})
         self.assertIsNone(why)
