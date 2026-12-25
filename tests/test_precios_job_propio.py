@@ -84,7 +84,7 @@ class ReservaUnica(unittest.TestCase):
 class PreciosJob(unittest.TestCase):
     CONFIG = {'autopublish': True, 'amazon_price_refresh': {'enabled': True}}
 
-    def correr(self, *, abiertas=(), puntos=(), cambia=True, ultimo='2026-12-24T00:00:00Z', ahora='2026-12-24T06:00:00Z'):
+    def correr(self, *, abiertas=(), puntos=(), cambia=True, portadas=True, ultimo='2026-12-24T00:00:00Z', ahora='2026-12-24T06:00:00Z'):
         llamadas = []
         parches = dict(
             ultimo_barrido=lambda root=refresh.ROOT: ultimo,
@@ -92,7 +92,8 @@ class PreciosJob(unittest.TestCase):
             degrade=lambda fase, exc, queda: llamadas.append(('aviso', fase)),
             read_json=lambda ruta, *a: dict(self.CONFIG),
             checkpoints=lambda root=refresh.ROOT: list(puntos),
-            barrido_amazon=lambda config, market=None, reserva=None: llamadas.append(('barrido', reserva)) or cambia,
+            barrido_amazon=lambda config, market=None, reserva=None, solo_portadas=False: llamadas.append(
+                ('portadas' if solo_portadas else 'barrido', reserva)) or (portadas if solo_portadas else cambia),
             save_checkpoint=lambda day, root=refresh.ROOT, branch=None: llamadas.append('guardado') or 'automation/reading-datos-x',
             follow_main=lambda root=refresh.ROOT: llamadas.append('follow_main'),
             assemble=lambda report, **k: llamadas.append(('assemble', report, k)) or 'publicado',
@@ -112,12 +113,20 @@ class PreciosJob(unittest.TestCase):
         self.assertEqual(informe['stats']['fuente'], refresh.PRECIOS_FUENTE)
         self.assertEqual(extra, {'changed': True, 'checkpoint': 'automation/reading-datos-x'})
 
-    def test_no_abre_pr_encima_de_una_carga_en_vuelo(self):
-        self.assertEqual(self.correr(abiertas=['automation/reading-catalogue-2026-12-18-1']), [])
+    def test_no_abre_pr_encima_de_una_carga_en_vuelo_pero_repasa_las_portadas(self):
+        """22-25/12/2026 (run 51586894993): con datos en vuelo se saltaba también el repaso de portadas. Ahora se
+        repasan y van a un punto de guardado propio: ni precios, ni follow_main, ni PR encima de la abierta."""
+        self.assertEqual(self.correr(abiertas=['automation/reading-catalogue-2026-12-18-1']),
+                         [('portadas', refresh.RESERVA_PUBLICAR), 'guardado'])
+
+    def test_repaso_aparte_sin_cambios_no_guarda(self):
+        self.assertEqual(self.correr(abiertas=['automation/reading-catalogue-2026-12-18-1'], portadas=False),
+                         [('portadas', refresh.RESERVA_PUBLICAR)])
 
     def test_aplazado_dos_dias_avisa(self):
-        self.assertEqual(self.correr(abiertas=['automation/reading-catalogue-2026-12-18-1'], ahora='2026-12-26T06:00:00Z'),
-                         [('aviso', 'precios y portadas')])
+        self.assertEqual(self.correr(abiertas=['automation/reading-catalogue-2026-12-18-1'], ahora='2026-12-26T06:00:00Z')[0],
+                         ('aviso', 'precios y portadas'))
+
 
     def test_un_punto_de_guardado_de_una_carga_caida_no_lo_frena(self):
         """20-24/12/2026: cinco noches sin precios ni portadas, en verde, porque cada carga caída dejaba uno."""
@@ -125,6 +134,16 @@ class PreciosJob(unittest.TestCase):
 
     def test_sin_cambios_no_hay_pr(self):
         self.assertEqual(self.correr(cambia=False), [('barrido', refresh.RESERVA_PUBLICAR)])
+
+
+class SoloPortadas(unittest.TestCase):
+    def test_repasa_portadas_sin_barrer_precios_ni_tocar_el_mercado(self):
+        import reading_amazon_market as ram
+        hechas = []
+        config = {'amazon_partner_tag': 't', 'amazon_price_refresh': {'enabled': True, 'cover_recheck_requests': 5}}
+        with patch.dict(refresh.os.environ, {'AMAZON_CREATORS_CLIENT_ID': 'i', 'AMAZON_CREATORS_CLIENT_SECRET': 's'}),              patch.object(ram, 'CreatorsPrices', lambda *a: object()),              patch.object(ram, 'recheck_generated_covers', lambda *a, **k: hechas.append('portadas') or {}),              patch.object(ram, 'refresh_offers', lambda *a, **k: hechas.append('precios') or ({}, {})),              patch.object(refresh.catalogue_store, 'load', return_value={'libros': []}),              patch.object(refresh.catalogue_store, 'save', return_value=True),              patch.object(refresh, 'read_json', return_value={}),              patch.object(refresh, 'write_changed', side_effect=AssertionError('no escribe el mercado')),              patch.object(refresh, 'plazo_de_precios', return_value=None):
+            self.assertTrue(refresh.barrido_amazon(config, solo_portadas=True))
+        self.assertEqual(hechas, ['portadas'])
 
 
 if __name__ == '__main__':

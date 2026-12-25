@@ -1179,10 +1179,13 @@ def market_refresh(config, barrido=True):
     return changed_ratings
 
 
-def barrido_amazon(config, market=None, reserva=None):
+def barrido_amazon(config, market=None, reserva=None, solo_portadas=False):
     """Repaso de portadas tipográficas y barrido de precios de Amazon (Creators API), con plazo desde PUBLICAR_HASTA
     menos `reserva` (por defecto RESERVA_TRAS_PRECIOS, la de la carga). Guarda lo hecho aunque se corte y devuelve si
-    cambió el catálogo o el mercado. El estado del barrido queda en MARKET_STATUS['precios']."""
+    cambió el catálogo o el mercado. El estado del barrido queda en MARKET_STATUS['precios'].
+
+    `solo_portadas`: solo el repaso de portadas (repaso_de_portadas_aparte); ni precios ni mercado, así que
+    ultimo_barrido no cambia y la carga sigue sabiendo que el barrido de precios está pendiente."""
     market_path=ROOT/'assets/reading-market.json'
     market=read_json(market_path) if market is None else market
     amazon_config=config.get('amazon_price_refresh',{})
@@ -1208,6 +1211,8 @@ def barrido_amazon(config, market=None, reserva=None):
                                                  max_requests=int(amazon_config.get('cover_recheck_requests',600)),
                                                  deadline=plazo,stop=CEDER['si'])
             print('Portadas (repaso): '+json.dumps(cover_stats,ensure_ascii=True),flush=True)
+        if solo_portadas:
+            return catalogue_store.save(ROOT/'data/reading-catalogue.json',books)
         # Nightly sweep: prices are written into formatos_compra and the pages are
         # rebuilt below; prices stay published until a newer one replaces them. The same answer
         # brings the edition's cover: a book still on its typographic cover gets the real one.
@@ -1882,6 +1887,23 @@ def puede_publicar_aparte(job, config, *, publish, vuelve):
     return True
 
 
+def repaso_de_portadas_aparte(config):
+    """Repaso de portadas con una PR de datos abierta: se busca igual y se guarda en un punto de guardado propio, sin PR.
+
+    Del 22 al 25/12/2026 el barrido de precios se saltó entero por «la carga tiene datos en vuelo» (run 51586894993) y
+    con él el repaso nocturno de portadas: ningún libro con portada provisional se repasó después del 23/12 y las
+    preventas seguían ocultas a la espera de su cubierta. La PR abierta no se toca: la carga traslada el punto de
+    guardado con `carry` sobre el main que haya cuando quede libre, como cualquier lote suyo. Devuelve la rama o None."""
+    CEDER['si'] = Cesion()
+    if not barrido_amazon(config, reserva=RESERVA_PUBLICAR, solo_portadas=True):
+        print('Portadas (repaso aparte): nada cambió; no hay punto de guardado', flush=True)
+        return None
+    saved = save_checkpoint(datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat())
+    print(f'::notice::Portadas (repaso aparte): guardadas en {saved}, sin PR encima de la carga en vuelo; '
+          'la carga siguiente las traslada.', flush=True)
+    return saved
+
+
 def precios_job(*, publish=False):
     """Job Precios Amazon (reading-prices-sync.yml): el barrido de precios y portadas de Amazon con su propio
     presupuesto de tiempo, fuera del camino crítico de la carga de datos (18/12, run 50182197198).
@@ -1901,6 +1923,8 @@ def precios_job(*, publish=False):
         if publish and (not ultimo or _instante(ahora_utc()) - _instante(ultimo) > timedelta(hours=BARRIDO_AVISO_HORAS)):
             degrade('precios y portadas', RuntimeError('barrido aplazado con una PR de datos abierta'),
                     f'el último barrido es de {ultimo or "ningún día"}; hay que fusionar o cerrar esa PR')
+        if publish:
+            repaso_de_portadas_aparte(config)
         return None
     if not publish:
         print(f'Precios Amazon (ensayo): se barrería con reserva de {RESERVA_PUBLICAR // 60} min para publicar; '
