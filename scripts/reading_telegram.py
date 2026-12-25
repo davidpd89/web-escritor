@@ -184,6 +184,7 @@ def from_reading_catalogue(
             or not asin
             or not book.get("fuente_publicacion_url")
             or not book.get("titulo")
+            or canales_comunidad.TITULO_PROVISIONAL.fullmatch(book["titulo"].strip())
             or not book.get("autores")
         ):
             pending.append(book.get("id"))
