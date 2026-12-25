@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import canales_comunidad as cc  # noqa: E402
 import reading_telegram as tg  # noqa: E402
 import telegram_kindle as tk  # noqa: E402
+from reading_amazon_market import asin_from_url  # noqa: E402
 
 HOY = date(2026, 12, 28)
 COMUNIDADES = json.loads((ROOT / 'data/communities.json').read_text(encoding='utf-8'))
@@ -89,7 +90,7 @@ class Formatos(unittest.TestCase):
                                      'precio_centimos': 999}], **mas}
 
     def lista(self, libros):
-        return cc.audiolibros(libros, HOY, 'davidporto-21', lambda b: None, lambda b: 'Terror')
+        return cc.audiolibros(libros, HOY, 'davidporto-21', lambda b: None, lambda b: 'Terror', asin_from_url)
 
     def test_audiolibros_recientes_y_comprobados(self):
         viejo = self.audio(2, fecha_publicacion='2026-01-10')

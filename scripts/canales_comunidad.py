@@ -20,7 +20,6 @@ from urllib.parse import quote_plus, urlsplit
 import amazon_rutas_catalogo
 import generos_jerarquia
 from pruebas_amazon import KINDLE_UNLIMITED_TRIAL, audible_trial_url
-from reading_amazon_market import asin_from_url
 
 INFANTIL = 'infantil-y-juvenil'
 ASIN = re.compile(r'[A-Z0-9]{10}')
@@ -164,9 +163,10 @@ def canal_de(libro, canales):
 
 
 # Audiolibros -------------------------------------------------------------------------------------------------------
-def audiolibros(libros, hoy, tag, portada, genero):
+def audiolibros(libros, hoy, tag, portada, genero, asin_de):
     """Libros en audio de los últimos AUDIO_DIAS días, del más reciente al más antiguo. `portada` y `genero` son
-    funciones del libro (el publicador ya sabe resolver las dos)."""
+    funciones del libro y `asin_de`, de un enlace: las tiene el publicador, y así los builders, que también importan este
+    módulo, no arrastran reading_amazon_market."""
     desde = (hoy - timedelta(days=AUDIO_DIAS)).isoformat()
     fresco = (hoy - timedelta(days=AUDIO_FRESCO)).isoformat()
     vistos, out = set(), []
@@ -175,7 +175,7 @@ def audiolibros(libros, hoy, tag, portada, genero):
         if len(publicado) != 10 or not desde <= publicado <= hoy.isoformat() or not b.get('titulo') or not b.get('autores'):
             continue
         for o in b.get('formatos_compra') or []:
-            asin = asin_from_url(o.get('url') or '')
+            asin = asin_de(o.get('url') or '')
             if (o.get('formato') != 'audiolibro' or not asin or asin in vistos
                     or str(o.get('fecha_verificacion') or '') < fresco):
                 continue
