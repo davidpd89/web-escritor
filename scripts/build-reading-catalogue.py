@@ -4980,6 +4980,7 @@ def author_carousel_books(data, book):
     return out if len(out) >= AUTHOR_CAROUSEL[0] else []
 
 
+PUBLISHER_SAGAS = 6  # filas de saga en la ficha de un sello: las de más libros
 SAGA_CAROUSEL = 16  # portadas de la saga en la ficha; el resto está en la ficha de cada una
 
 
@@ -5000,6 +5001,30 @@ def saga_of(data, b):
     return cached(data, 'saga_of', index).get(b['id'])
 
 
+def _entrega(entrega, hoy):
+    """La edición que representa a una entrega: la última que ha salido o, si ninguna, la primera en salir."""
+    salidas = [x for x in entrega[1] if is_released(x, hoy)]
+    return salidas[-1] if salidas else entrega[1][0]
+
+
+def saga_shelves(data, books, tope=None):
+    """Una fila de portadas por cada saga de `books` (ficha de autor o de sello), en orden de lectura; las de más libros
+    delante. En un sello solo entran los libros que publica él."""
+    hoy, mios, sagas = data_anchor(published_books(data)), {b['id'] for b in books}, {}
+    for b in books:
+        if saga := saga_of(data, b):
+            sagas[id(saga[1])] = saga
+    filas = []
+    for nombre, entregas, _ in sagas.values():
+        propias = [(n, [x for x in ediciones if x['id'] in mios]) for n, ediciones in entregas]
+        propias = [e for e in propias if e[1]]
+        if len(propias) >= 2:
+            filas.append((nombre, [(_entrega(e, hoy), f'Libro {e[0]}' if e[0] else None) for e in propias]))
+    filas.sort(key=lambda f: (-len(f[1]), f[0]))
+    return ''.join(carousel(f'saga-{i}', 'Saga ' + nombre, 'Libros de la saga ' + nombre, 'de la saga', libros, authors=False)
+                   for i, (nombre, libros) in enumerate(filas[:tope], 1))
+
+
 def saga_carousel(data, b):
     """«Saga …» en la ficha (David, 25/12): el anterior y el siguiente delante, y detrás las demás entregas en orden."""
     if not (saga := saga_of(data, b)):
@@ -5010,10 +5035,9 @@ def saga_carousel(data, b):
     orden += [i for i in range(len(entregas)) if i != mio and i not in orden]
     filas = []
     for i in orden[:SAGA_CAROUSEL]:
-        numero, ediciones = entregas[i]
-        salidas = [x for x in ediciones if is_released(x, hoy)]
+        numero = entregas[i][0]
         papel = {mio - 1: 'Anterior', mio + 1: 'Siguiente'}.get(i)
-        filas.append(((salidas or ediciones)[-1 if salidas else 0], ' · '.join(x for x in (papel, f'Libro {numero}' if numero else '') if x)))
+        filas.append((_entrega(entregas[i], hoy), ' · '.join(x for x in (papel, f'Libro {numero}' if numero else '') if x)))
     return carousel('saga-libros', 'Saga ' + nombre, 'Libros de la saga', 'de la saga', filas, authors=False)
 
 
@@ -5738,7 +5762,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
               '<p>'+esc(summary)+' <a class="text-action" href="'+author_url(a)+'">Volver a la ficha del autor</a></p></div></header>')
         extra=''
     main=('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>'+crumbs+'</ol></nav>'
-          +hero+toc+before+books_html
+          +hero+toc+before+(saga_shelves(data,selected) if first else '')+books_html
           +extra+faq_html+'<div class="catalogue-end"><a class="text-action" href="'+AUTHORS_BASE+'">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'
           +(('<p class="catalogue-source"><a href="'+PHOTO_CREDITS_URL+'#'+esc(a['slug'])+'">Créditos de la foto</a></p>') if photo and a.get('foto') else '')+'</main>')
     person={'@type':'Person' if person_like else 'Organization','@id':base+'#person','name':a['nombre'],'url':base,'description':bio}
@@ -5931,7 +5955,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
                + ''.join('<li>' + ('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(f['titulo']) + NEW_TAB + '</a>' if third_party_links.alive(f['url']) else esc(f['titulo'])) + '</li>' for f in own_sources)
                + '</ul>' + ('<p class="catalogue-source">Historia y preguntas revisadas ' + esc(_on_date(life_date_label(own['fecha_revision']))) + '.</p>' if own and own.get('fecha_revision') else '') + '</details>') if first and (p['fuentes'] or own_sources or (own and own.get('fecha_revision'))) else ''
     cuerpo = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
-            '<header class="catalogue-author-hero"><p class="eyebrow">Editoriales · Libros recomendados</p><h1>' + heading + '</h1>' + lead + (release_milestones(every, data_anchor(books)) + publisher_amazon_cta(p) if first else '') + '</header>' + toc + releases + own_before + context
+            '<header class="catalogue-author-hero"><p class="eyebrow">Editoriales · Libros recomendados</p><h1>' + heading + '</h1>' + lead + (release_milestones(every, data_anchor(books)) + publisher_amazon_cta(p) if first else '') + '</header>' + toc + releases + own_before + (saga_shelves(data, every, PUBLISHER_SAGAS) if first else '') + context
             + '<section aria-labelledby="publisher-books"><h2 id="publisher-books">Libros de ' + esc(p['nombre']) + ' en el catálogo</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p>' + position + (card_grid(listed, data, data_anchor(books)) if listed else '<p>Todos sus libros del catálogo están en las secciones de arriba.</p>')
             + catalogue_pager(page_number, pages, publisher_url(p)) + '</section>' + own_after + sources
             + '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
