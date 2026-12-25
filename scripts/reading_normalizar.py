@@ -15,6 +15,7 @@ from datetime import date
 
 from reading_intake_core import clean_author, clean_title, strip_shouting
 from reading_titles import enlaces_en_minuscula, fix_mojibake
+from vocabulario_titulos import titulo_con_vocabulario  # noqa: E402
 
 LIGADURAS = {0xFB00: 'ff', 0xFB01: 'fi', 0xFB02: 'fl', 0xFB03: 'ffi', 0xFB04: 'ffl', 0xFB05: 'st', 0xFB06: 'st'}
 SCRIPT = re.compile(r'<(script|style)\b.*?</\1>', re.I | re.S)
@@ -171,6 +172,8 @@ def normalizar_titulo(book):
     if not isinstance(titulo, str) or not titulo.strip():
         return 0
     limpio = enlaces_en_minuscula(nombres_propios(signos_sueltos(sin_su_isbn(texto_plano(titulo), book.get('isbn13')))))
+    if book.get('idioma') == 'es':
+        limpio = titulo_con_vocabulario(limpio)  # tildes y nombres propios que la fuente pierde
     if len(limpio) > 200:  # el contrato admite hasta 200
         # Primero se quita el subtítulo; si aun así no cabe, corte por palabra.
         principal = re.split(r'\s[:\-–—]\s|:\s', limpio, maxsplit=1)[0].strip()
