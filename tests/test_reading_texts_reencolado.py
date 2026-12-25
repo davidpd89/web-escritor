@@ -81,5 +81,19 @@ class ReencoladoTest(unittest.TestCase):
             self.assertNotEqual(rt.pending_key({'libros': []}), clave)
 
 
+    def test_para_quien_admite_cualquier_oficio_y_no_la_trama(self):
+        """25/12: la regla rechazaba «Para abogados que defienden patentes» y daba por malos los textos más concretos."""
+        for bien in ('Para abogados y asesores que defienden patentes en España, esta monografía ordena todas las vías.',
+                     'Dibujantes que trabajan la figura humana encontrarán aquí ese método con una sola modelo.',
+                     'Alumnado del CFGM de Peluquería tiene aquí el módulo de cosmética ordenado por usos.',
+                     'Conviene a juristas que litigan sobre patentes.', 'Se recomienda a abogados especializados en patentes.',
+                     'Reúne a holmesianos y especialistas en Conan Doyle.', 'Plantea otra pregunta a comités de dirección.'):
+            self.assertTrue(rt.NOMBRA_LECTOR.search(bien), bien)
+        for trama in ('De 9 a 12 años, Laura Moreno pasa de fan a protagonista.', 'Para salvar a su hermana, Marta cruza el bosque.',
+                      'Para Laura, volver al pueblo es una derrota.', 'Para vengarse de Drago, Ana entra en palacio.',
+                      'Una casa vacía guarda el secreto de tres generaciones.'):
+            self.assertIsNone(rt.NOMBRA_LECTOR.search(trama), trama)
+
+
 if __name__ == '__main__':
     unittest.main()
