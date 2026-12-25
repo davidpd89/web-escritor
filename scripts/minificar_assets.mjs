@@ -45,7 +45,9 @@ for (const rel of rutas) {
       minify: true,
       legalComments: "inline",
       target: TARGET,
-      charset: "utf8",
+      // ASCII: el código escribe algunas tildes escapadas (\u00f3) y con "utf8" esbuild las sacaba crudas, de modo que
+      // una página sin juego de caracteres declarado enseñaba «PrÃ³ximamente» (qa/reading-intake-browser, 25/12).
+      charset: "ascii",
       sourcefile: rel,
       logLevel: "silent",
     });

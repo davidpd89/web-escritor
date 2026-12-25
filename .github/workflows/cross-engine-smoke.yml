@@ -50,7 +50,9 @@ jobs:
 
       - name: Minificar el árbol servido como el dist publicado (t24; solo con la entrada minificar)
         if: ${{ inputs.minificar }}
-        run: python scripts/minificar_assets.py --en-sitio .
+        run: |
+          python scripts/minificar_assets.py --copia "$RUNNER_TEMP/minificado"
+          echo "QA_ENCIMA=$RUNNER_TEMP/minificado" >> "$GITHUB_ENV"
 
       - name: Navegadores (Chromium, Firefox, WebKit) con caché de apt
         uses: ./.github/actions/navegadores

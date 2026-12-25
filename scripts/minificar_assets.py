@@ -74,7 +74,9 @@ def aplicar(dist: Path, modo: str | None = None, script_js: Path = SCRIPT_JS) ->
 
 
 # Para la QA de navegador sobre el árbol del repo (entrada `minificar` de recommendations-browser-qa.yml y
-# cross-engine-smoke.yml): minifica en su sitio lo que se publicaría, nunca las pruebas ni las herramientas.
+# cross-engine-smoke.yml): deja en otra carpeta la copia minificada de lo que se publicaría y qa_static_server.py la
+# sirve por encima (QA_ENCIMA). El árbol no se toca: varias pruebas leen las reglas del código fuente, y minificado en
+# su sitio fallaban ocho que nada decían de la web (25/12).
 NO_PUBLICADO = ("tests/", "qa/", "scripts/", ".github/", "tools/", "research/", "lab/", "bots/", "workers/",
                 ".worktrees/", ".local/")
 
@@ -83,16 +85,20 @@ def main(argv: list[str] | None = None) -> int:
     import argparse
 
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--en-sitio", required=True, type=Path,
-                    help="árbol (checkout de CI) cuyos JS/CSS publicables se minifican en su sitio")
+    ap.add_argument("--arbol", default=".", type=Path, help="árbol (checkout de CI) con los JS/CSS publicables")
+    ap.add_argument("--copia", required=True, type=Path, help="carpeta donde dejar la copia minificada")
     args = ap.parse_args(argv)
-    raiz = args.en_sitio.resolve()
+    raiz, copia = args.arbol.resolve(), args.copia.resolve()
     rels = [r for r in candidatos(raiz) if not r.startswith(NO_PUBLICADO)]
     motivo = esbuild_disponible()
     if motivo:
         print(f"::error title=Minificar assets::{motivo}")
         return 1
-    proc = subprocess.run(["node", str(SCRIPT_JS), str(raiz)], input="\n".join(rels),
+    for rel in rels:
+        destino = copia / rel
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(raiz / rel, destino)
+    proc = subprocess.run(["node", str(SCRIPT_JS), str(copia)], input="\n".join(rels),
                           capture_output=True, text=True, encoding="utf-8")
     print((proc.stdout + proc.stderr).strip())
     return proc.returncode
