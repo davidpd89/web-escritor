@@ -53,6 +53,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import amazon_fichas_completas as fichas  # noqa: E402
+import gh_listas  # noqa: E402
 import resenas_piloto as piloto  # noqa: E402  (listas del contrato del piloto y carga del catálogo)
 import textos_casi_duplicados as tcd  # noqa: E402
 from reading_amazon_market import edge_extract, page_is_captcha  # noqa: E402
@@ -153,7 +154,7 @@ def demanda(base, bajar=None):
 
 
 def bajar_informe():
-    run = json.loads(gh('run', 'list', '--workflow', 'gsc-sitemaps.yml', '-s', 'success', '-L', '1', '--json', 'databaseId'))
+    run = gh_listas.ultimas(gh, 'run', 'list', '--workflow', 'gsc-sitemaps.yml', '-s', 'success', '--json', 'databaseId', n=1)
     with tempfile.TemporaryDirectory() as tmp:
         gh('run', 'download', str(run[0]['databaseId']), '-n', 'gsc-rendimiento', '-D', tmp)
         return json.loads(next(Path(tmp).rglob('gsc-rendimiento.json')).read_text(encoding='utf-8'))

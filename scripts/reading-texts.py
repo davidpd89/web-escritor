@@ -1222,8 +1222,26 @@ def sin_titulos(p, text):
 
 def linked(p, text):
     """Ids de los libros afines que el texto nombra por su título (completo o en su forma corta)."""
-    folded = text.casefold()
-    return [i for title, i in p.get('afines_ids', {}).items() if any(f.casefold() in folded for f in title_forms(title))]
+    folded, afines = text.casefold(), p.get('afines_ids', {})
+    exactos = [i for title, i in afines.items() if any(f.casefold() in folded for f in title_forms(title))]
+    if exactos:
+        return exactos
+    # 25/12: el encargo pide el título corto y la IA escribe «Redes» por «Redes (Invisible 2)» o «Diamante y perla» sin su
+    # «01»: 7 de 8 devoluciones por no nombrar afines eran esto, y cada una cuesta un turno.
+    propio = p['evidencias'].get('titulo', '')
+    return [i for title, i in afines.items() if any(
+        re.search(rf'(?<!\w){re.escape(f)}(?!\w)', text) and f not in propio for f in formas_naturales(title))]
+
+
+NUMERO_FINAL = re.compile(r'[\s.,;]*(?:n\.?[ºo°]\s*|vol(?:umen|\.)?\s*|tomo\s*|#)?\d{1,3}$', re.I)
+
+
+def formas_naturales(title):
+    """Cómo se nombra de viva voz: sin paréntesis, sin lo que sigue a «:», « - », « / » o un punto, y sin el número final."""
+    base = re.sub(r'\s*\([^)]*\)', '', title).strip()
+    formas = {base, re.split(r'\s+[-–—/]\s+|:\s', base)[0], re.split(r'\.\s', base)[0]}
+    formas |= {NUMERO_FINAL.sub('', f) for f in formas}
+    return {f for f in (f.strip(' .,;') for f in formas) if len(f) >= 4 and not f.isdigit()}
 
 
 def validate_text(p, t):
