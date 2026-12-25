@@ -102,6 +102,24 @@ class NormalizarTest(unittest.TestCase):
         self.assertEqual(n.normalizar([b]), 0)
         self.assertEqual(b['sinopsis_completa'], texto)
 
+    def test_sello_generico_de_los_memento(self):
+        b = libro(autores=['Lefebvre-El Derecho'], editorial='Editorial', edicion='Tapa blanda · Editorial',
+                  descripcion_breve='Memento Fiscal, de Lefebvre-El Derecho. Edición de Editorial en castellano.')
+        self.assertGreater(n.normalizar([b]), 0)
+        self.assertEqual((b['editorial'], b['edicion']), ('Lefebvre', 'Tapa blanda · Lefebvre'))
+        self.assertIn('Edición de Lefebvre en castellano', b['descripcion_breve'])
+        self.assertEqual(n.normalizar([b]), 0, 'idempotente')
+        otro = libro(editorial='Editorial')
+        n.normalizar([otro])
+        self.assertEqual(otro['editorial'], 'Editorial')  # sin saber de quién es, no se inventa el sello
+
+    def test_titulo_sin_ruta_de_menu_de_la_tienda(self):
+        from reading_titles import sin_etiqueta_de_tienda
+        self.assertEqual(sin_etiqueta_de_tienda('Sistemas de comunicación. SSC_B_0343. Venta Manuales › Grados C (Apoyo educativo)'),
+                         'Sistemas de comunicación. SSC_B_0343 (Apoyo educativo)')
+        for bien in ('Venta de unidades productivas: Claves Prácticas', 'Manuales de venta (Empresa)'):
+            self.assertEqual(sin_etiqueta_de_tienda(bien), bien)
+
     def test_sello_sin_razon_social_ni_espanol(self):
         # 25/12/2026, revisión lectora: «Editorial Planeta Mexicana S.a. de C.v.» en la ficha pública (~170 fichas).
         casos = {'Editorial Planeta Mexicana S.a. de C.v.': 'Editorial Planeta Mexicana',

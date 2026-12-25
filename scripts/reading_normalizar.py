@@ -330,6 +330,13 @@ def normalizar_editorial(book):
     editorial = book.get('editorial')
     if not isinstance(editorial, str) or not editorial.strip():
         return 0
+    if editorial == 'Editorial' and str((book.get('autores') or [''])[0]).startswith('Lefebvre'):
+        # Amazon da «Editorial» como sello de los Memento (68 fichas, 25/12/2026); la casa solo sale como autora.
+        for key, viejo, nuevo in (('edicion', '· Editorial', '· Lefebvre'),
+                                  ('descripcion_breve', 'Edición de Editorial ', 'Edición de Lefebvre ')):
+            if isinstance(book.get(key), str):
+                book[key] = book[key].replace(viejo, nuevo)
+        return _set(book, 'editorial', 'Lefebvre')
     limpio = sello_limpio(editorial)
     if limpio == editorial:
         return 0

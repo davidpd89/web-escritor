@@ -551,7 +551,7 @@ AUTOR_NULO_FINAL = re.compile(r'(?<=\S)\s+(?:null|NULL|undefined|NaN)\s*$')
 # «(Nuevo pvp)», 2 «(Nuevo isbn)» y 11 títulos acabados en « - 9788490660690»). «(Nueva edición)» sí es de la obra.
 # Solo la usa el reparador de entrada, NO el contrato de datos: con 72 fichas ya publicadas, un contrato nuevo pondría
 # main en rojo y pararía la carga, que es quien las repara.
-ETIQUETA_DE_TIENDA = re.compile(r'\s*\(\s*nuevo\s+(?:pvp|isbn)\s*\)|\s+[-–]\s*97[89]\d{10}\s*$', re.I)
+ETIQUETA_DE_TIENDA = re.compile(r'\s*\(\s*nuevo\s+(?:pvp|isbn)\s*\)|\s+[-–]\s*97[89]\d{10}\s*$|\.?\s+Venta\s+Manuales\s*›\s*[^(:]*(?=\s\(|:|$)', re.I)
 
 
 def basura_de_fuente(texto, autor=False):
