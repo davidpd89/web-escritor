@@ -55,6 +55,13 @@ class RenderBooksTest(unittest.TestCase):
         self.escribir([_libro('b', 's1'), _libro('nuevo', 's1')], 2000)
         self.assertIn('/libros/nuevo/', rpl.render_books('s1', self.root))
 
+    def test_titulo_sin_etiqueta_de_amazon(self):
+        libro = _libro('cartas', 's1') | {'titulo': 'Cartas de Sylvia Plath, Vol IV (1956-1959): 8 (Otros mares)'}
+        self.escribir([libro], 1000)
+        html = rpl.render_books('s1', self.root)
+        self.assertIn('>Cartas de Sylvia Plath, Vol IV (1956-1959)</a>', html)
+        self.assertNotIn('Otros mares', html)
+
     def test_sin_catalogo_no_hay_bloque(self):
         self.assertEqual(rpl.render_books('s1', self.root), '')
 

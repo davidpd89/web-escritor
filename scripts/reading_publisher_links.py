@@ -5,6 +5,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
 import portada_provisional  # noqa: E402
+from reading_titles import display_title  # noqa: E402
 
 # build-editoriales.py pide los libros de 150 sellos: releer y parsear el catálogo entero en cada uno costaba
 # ~0,8 s por ficha (2 min por build; 7 min de la CI de content-indexes, que construye cuatro veces). El índice por
@@ -42,5 +43,7 @@ def render_books(publisher_slug, root=None):
     if not books:
         return ''
     esc = html.escape
-    links = ''.join('<li><a href="/recomendaciones/libros/' + esc(b['slug'], quote=True) + '/">' + esc(b['titulo']) + '</a> — ' + esc(', '.join(b['autores'])) + '</li>' for b in books)
+    # El título como en la ficha y la tarjeta, sin la etiqueta de Amazon («Cartas de Sylvia Plath, Vol IV (1956-1959): 8
+    # (Otros mares)»). Repaso de lector 25/12/2026.
+    links = ''.join('<li><a href="/recomendaciones/libros/' + esc(b['slug'], quote=True) + '/">' + esc(display_title(b['titulo'])) + '</a> — ' + esc(', '.join(b['autores'])) + '</li>' for b in books)
     return '<div class="tool-findings-block"><h2>Libros de este sello en el catálogo de lectura</h2><ul class="tool-findings">' + links + '</ul><p><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></p></div>'
