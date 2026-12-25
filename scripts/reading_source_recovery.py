@@ -46,7 +46,7 @@ def merge3(base, ours, theirs):
 
 
 # Campos que solo tienen sentido juntos: la sinopsis con su fuente, la portada con sus medidas, el precio con su revisión.
-JUNTOS = (('sinopsis_', 'descripcion_breve'), ('portada_', 'portadas_'), ('formatos_', 'precios_', 'edicion'), ('editorial',),
+JUNTOS = (('sinopsis_', 'descripcion_breve'), ('portada_', 'portadas_', 'autorizacion_'), ('formatos_', 'precios_', 'edicion'), ('editorial',),
           ('traductores',), ('ilustradores',), ('autores', 'isbn', 'id', 'slug', 'titulo'))
 DE_MAIN = ('categorias_amazon', 'estado')  # van con las relaciones del libro o las decide main
 
