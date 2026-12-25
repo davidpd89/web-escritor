@@ -131,7 +131,9 @@ def run_scripts(root=ROOT, names=None, workers=4):
             libros = json.loads(fichero.read_text(encoding='utf-8')) if fichero.is_file() else {}
             return {'test': 'tests/' + name, 'tipo': FALLO, 'texto': (done.stdout + done.stderr)[-1500:], **libros}
     with ThreadPoolExecutor(workers) as pool:
-        return [f for f in pool.map(cronometrada(one), script_contracts(root) if names is None else names) if f]
+        puesto = orden_de_lentos(root)
+        names = sorted(script_contracts(root) if names is None else names, key=lambda n: puesto.get(Path(n).stem, len(puesto)))
+        return [f for f in pool.map(cronometrada(one), names) if f]
 
 
 # 28/11: seis tests de código de test_reading_texts tomaban el primer libro del catálogo real como ejemplo y dos
@@ -259,12 +261,23 @@ def fallos(result):
             for test, text in result.failures + result.errors]
 
 
+def orden_de_lentos(root=None):
+    """{módulo o script: puesto} de tests/contratos-lentos.txt, el orden que ya usa run-python-contracts.sh."""
+    try:
+        lineas = ((root or ROOT) / 'tests/contratos-lentos.txt').read_text(encoding='utf-8').splitlines()
+    except OSError:
+        return {}
+    return {Path(x.strip()).stem: i for i, x in enumerate(lineas) if x.strip() and not x.startswith('#')}
+
+
 def grupos(names):
-    """Un grupo por módulo, en el orden de la lista: el setUpClass y las cachés del módulo se pagan una vez."""
+    """Un grupo por módulo (el setUpClass y las cachés se pagan una vez), los lentos primero: uno de 5 min que empieza el
+    último deja tres procesos parados."""
     por_modulo = {}
     for name in names:
         por_modulo.setdefault(name.split('.')[0], []).append(name)
-    return list(por_modulo.values())
+    puesto = orden_de_lentos()
+    return [g for _, g in sorted(por_modulo.items(), key=lambda x: puesto.get(x[0], len(puesto)))]
 
 
 # Tipo de cada fallo, puesto por quien lo produce: la carga decide con él, nunca leyendo el texto (Codex #1634).
@@ -311,7 +324,9 @@ def run_units(names, workers=None, root=None):
     corridos, todos = 0, []
     workers = workers or int(os.environ.get('PUERTA_PROCESOS') or 0) or max(2, os.cpu_count() or 2)
     with ThreadPoolExecutor(workers) as pool:
-        for run, found, log in pool.map(one, grupos(names)):
+        def medido(group):
+            return cronometrada(lambda _: one(group))(group[0].split('.')[0])
+        for run, found, log in pool.map(medido, grupos(names)):
             corridos += run
             todos += found
             if log:
@@ -384,7 +399,7 @@ def main(argv=None):
     corridos, unit_fallos = run_units(units) if units else (0, [])
     for f in unit_fallos:
         eco(f"FALLA {f['test']}:\n{f['texto'][-1500:]}")
-    print(f'datos del catálogo: {corridos} contratos en {time.monotonic() - start:.0f}s')
+    print(f'datos del catálogo: {corridos} contratos en {time.monotonic() - start:.0f}s' + mas_lentas())
     start = time.monotonic()
     scripts = run_scripts(names=scripts_solo) if scripts_solo is None or scripts_solo else []
     for f in scripts:
