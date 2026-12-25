@@ -660,10 +660,11 @@ class ReadingTextsTest(unittest.TestCase):
         with mock.patch.object(texts, 'SHORT_BLOCK', 0):
             self.assertEqual(texts.converse([self.payload], {}, 0, 1, send=send, siguiente=siguiente), [])
         self.assertEqual((len(chats), guardadas), (1, [[self.book['id']]] * 3))
-        self.assertIn('Qué pide cada módulo', sent[0])
+        self.assertIn('Cómo se escribe:', sent[0])
         for otro in sent[1:]:  # las reglas van una vez
             self.assertTrue(otro.startswith('Siguiente lote'))
-            self.assertNotIn('Qué pide cada módulo', otro)
+            self.assertNotIn('Cómo se escribe:', otro)
+            self.assertIn('- para_quien: ', otro)  # qué responde cada bloque sí se recuerda
             self.assertIn(self.book['id'], otro)
 
     def test_el_encargo_no_repite_ni_manda_lo_que_no_se_usa(self):

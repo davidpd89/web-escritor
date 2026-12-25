@@ -59,7 +59,8 @@ REPAIR_TURNS = 2  # correcciones dentro del mismo chat tras la primera respuesta
 SHORT_BLOCK = 180  # un bloque válido más corto se pide más concreto en el turno de mejora
 IMPROVE_PASSES = 1  # turnos de mejora por lote
 MEJORA_DESDE = 0.5  # parte de los libros con algún bloque escueto a partir de la que compensa otro turno
-LOTES_POR_CHAT = 3  # lotes seguidos en la misma conversación (25/12, David): las reglas van una vez; más, y el chat las olvida
+LOTES_POR_CHAT = 5  # lotes seguidos en la misma conversación (25/12, David): las reglas van una vez y el repaso, en cada lote
+COLA_VALE_S = 15 * 60  # la cola se reutiliza entre lotes: recalcularla costaba 15-60 s con la IA parada, dos veces por lote
 AFFINES = 5
 AUDIENCES = (('infantil', {'infantil'}), ('juvenil', {'juvenil', 'fantasia-juvenil'}), ('adultos', {'adultos'}))
 MIN_AFFINITY = 2.5  # suma de log(N/df): dos etiquetas muy comunes no bastan
@@ -662,9 +663,14 @@ PENDING_CODE = ('scripts/reading-texts.py', 'scripts/build-reading-catalogue.py'
                 'scripts/reading_taxonomy.py')
 
 
+_HUELLA = {}
+
+
 def pending_key(data):
     """Huella del catálogo y del código que lo convierte en payloads: cambia con la carga o con un despliegue."""
-    digest = hashlib.sha256(json.dumps(data, ensure_ascii=False, sort_keys=True).encode())
+    if _HUELLA.get('data') is not data:  # un catálogo nuevo es otro objeto; recorrer sus 50 MB costaba 5 s por lote
+        _HUELLA.update(data=data, sha=hashlib.sha256(json.dumps(data, ensure_ascii=False, sort_keys=True).encode()))
+    digest = _HUELLA['sha'].copy()
     for rel in PENDING_CODE:
         path = ROOT / rel
         digest.update(path.read_bytes() if path.exists() else rel.encode())
@@ -799,7 +805,7 @@ RECIENTE_DIAS = 30
 
 def urgencia(b, hoy=None):
     """(grupo, cercanía) para ordenar de mayor a menor: 2 = por salir o salido en los últimos RECIENTE_DIAS (antes cuanto
-    más cerca de hoy), 1 = lo mismo pero aún sin sinopsis, 0 = anterior (antes lo más nuevo), -1 = anterior y aún sin
+    más cerca de hoy), 1 = anterior (antes lo más nuevo), 0 = próximo o reciente aún sin sinopsis, -1 = anterior y aún sin
     sinopsis: la carga trae miles por noche y escribir la ficha antes obligaba a rehacerla al llegar. Los próximos sin
     sinopsis van detrás desde el 25/12: sin nada propio que citar, el contrato de calidad devolvía lotes de 4 de 20. No vale
     source_text(): incluye `descripcion_breve`, la frase de plantilla que tienen todos los libros. 24/12 (David): «siempre presente y futuro lo más importante y
@@ -810,8 +816,8 @@ def urgencia(b, hoy=None):
     except ValueError:
         dias = -10 ** 6
     if dias >= -RECIENTE_DIAS:
-        return (2 if catalogue.has_real_synopsis(b) else 1), -abs(dias)
-    return (0 if catalogue.has_real_synopsis(b) else -1), dias
+        return (2 if catalogue.has_real_synopsis(b) else 0), -abs(dias)
+    return (1 if catalogue.has_real_synopsis(b) else -1), dias
 
 
 def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, complete):
@@ -834,6 +840,10 @@ def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, c
                 pass
             print(f'  calculando pendientes: {n} de {len(books)} libros', flush=True)
             beat = time.monotonic()
+        if not catalogue.has_real_synopsis(b):
+            # 25/12: 21.496 de 29.094 textos se escribieron con solo título, páginas y editorial: family() exigía 200
+            # caracteres, pero contaba la frase de plantilla de descripcion_breve. Entra en la cola cuando llega su sinopsis.
+            continue
         cached = books_cache.get(b['id'])
         if cached is None:
             p = payload(data, b, con_afines=False)
@@ -1002,11 +1012,21 @@ def motivos_utiles(errors):
     return out or list(errors)
 
 
+MODULO_LINEA = re.compile(r'^- (?:' + '|'.join(map(re.escape, MODULES)) + r'): .+$', re.M)
+
+
+def solo_modulos(texto, payloads):
+    """La plantilla sin los módulos que no pide ningún libro del lote."""
+    pedidos = {m['modulo'] for p in payloads for m in p['modulos_permitidos']}
+    return re.sub(MODULO_LINEA.pattern + r'\n', lambda m: m.group(0) if m.group(0)[2:].split(':', 1)[0] in pedidos else '', texto, flags=re.M)
+
+
 def prompt_siguiente(payloads, state=None):
     """Otro lote en la misma conversación: las reglas ya están arriba, solo van los libros y el repaso."""
     return ('Siguiente lote, con las mismas reglas y el mismo formato de respuesta (un único bloque ```json con una ficha por '
             'libro, clasificación incluida). Son libros nuevos: no reutilices frases ni comienzos de los anteriores, y en '
-            'lecturas_afines usa solo el afines_catalogo de cada libro.\n\nLibros:\n'
+            'lecturas_afines usa solo el afines_catalogo de cada libro.\n\nQué responde cada bloque de este lote:\n'
+            + '\n'.join(MODULO_LINEA.findall(solo_modulos(PROMPT.read_text(encoding='utf-8'), payloads))) + '\n\nLibros:\n'
             + json.dumps(filas_para_ia(payloads, state), ensure_ascii=False) + repaso_lote(payloads))
 
 
@@ -1017,20 +1037,15 @@ def repaso_lote(payloads):
             f'- ¿Repite {COPY_WORDS} o más palabras seguidas de su sinopsis_editorial? Cuéntalo con tus palabras, en otro orden.\n'
             '- ¿Sus evidencias son solo título, autoría, editorial, páginas, formato o clasificación? Cita también algo propio '
             'de la obra (sinopsis_editorial, edad, saga, traducción o afines_catalogo).\n'
+            '- ¿Usa solo sus modulos_permitidos y, en lecturas_afines, un título de su propio afines_catalogo (no del de otro libro)?\n'
             '- ¿Nombra a una persona, un lugar o una obra que no está en las evidencias que cita? Quítalo o cita la que lo trae.'
-            if len(payloads) > 5 else '')
+            if len(payloads) > 1 else '')
 
 
 def build_prompt(payloads, state=None):
     """Cada libro va con los motivos del rechazo anterior: se repara en vez de abstenerse."""
     books = filas_para_ia(payloads, state)
-    control_lote = (
-        'Control del lote grande, por cada id: usa exclusivamente sus modulos_permitidos '
-        '(como_se_utiliza solo si figura en esa lista); en lecturas_afines escribe literalmente '
-        'al menos un título de su propio afines_catalogo y cita la evidencia afines_catalogo. '
-        'No traslades módulos ni títulos afines entre libros del lote.\n\n'
-        if len(payloads) > 5 else '')
-    return control_lote + worn_section() + (PROMPT.read_text(encoding='utf-8').replace('{{GENEROS}}', ', '.join(f'«{g}»' for g in GENEROS))
+    return worn_section() + (solo_modulos(PROMPT.read_text(encoding='utf-8'), payloads).replace('{{GENEROS}}', ', '.join(f'«{g}»' for g in GENEROS))
             .replace('{{TEMPORADAS}}', reading_taxonomy.season_prompt())
             .replace('{{APERTURAS_GASTADAS}}', ', '.join(f'«{a}»' for a in APERTURAS_GASTADAS))
             .replace('{{LIBROS}}', json.dumps(books, ensure_ascii=False))) + repaso_lote(payloads)
@@ -2429,16 +2444,19 @@ class Lotes:
         self.origen, self.dueno, self.deadline = origen, dueno, deadline
         self.data = self.seen = self._renovar = None
         self.books, self.payloads, self.parked, self.cola = [], [], set(), []
+        self.cola_de, self.cola_hora = None, 0.0
         self.done = self.lotes = self.guardados = self.sin_publicar = self.en_chat = 0
 
     def abrir(self):
         """Payloads del siguiente lote, ya reservado, o None si no hay libros libres."""
         args = self.args
         for _ in range(3):  # otro bucle pudo guardar justo esos libros entre el cálculo de la cola y la reserva
-            cola = pending(self.data, out=self.out, state=self.state)
-            if getattr(args, 'desde_final', False):  # un segundo bucle (API) recorre la cola al revés sin pisar al primero
-                cola.reverse()
-            self.cola = cola = de_mi_parte(cola, getattr(args, 'parte', None))
+            if self.cola_de is not self.data or not self.cola or time.time() - self.cola_hora > COLA_VALE_S:
+                cola = pending(self.data, out=self.out, state=self.state)
+                if getattr(args, 'desde_final', False):  # un segundo bucle (API) recorre la cola al revés sin pisar al primero
+                    cola.reverse()
+                self.cola, self.cola_de, self.cola_hora = de_mi_parte(cola, getattr(args, 'parte', None)), self.data, time.time()
+            cola = self.cola
             books = next_batch(cola, self.parked, args.batch, out=self.out,
                                agrupar_autor=getattr(args, 'agrupar_autor', False), dueno=self.dueno)
             if not books:
@@ -2451,6 +2469,7 @@ class Lotes:
                 self.payloads = cabe_en_el_chat([payload(self.data, b) for b in quedan], self.state,
                                                 getattr(getattr(args, 'send', None), 'max_chars', None))
                 return self.payloads
+            self.cola = []  # los hizo otro carril desde que se calculó: se vuelve a mirar
             self.soltar()
         return None
 
@@ -2466,6 +2485,8 @@ class Lotes:
         saved, rejected = save_results(self.payloads, rows, self.state, out=self.out,
                                        origen=getattr(self.args, 'origen_lote', self.origen))
         n = len(self.payloads)
+        hechos = {p['id'] for p in self.payloads}  # guardado o devuelto, no se repite hasta la próxima cola
+        self.cola = [b for b in self.cola if b['id'] not in hechos]
         self.soltar()
         write_json(self.state_path, self.state)
         self.done += n
