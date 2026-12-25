@@ -1905,6 +1905,17 @@ def ficha_carruseles(raw,crumbs):
     return out,nuevos
 
 
+def precio_mas_reciente(option,asin,cents,visto):
+    """¿El precio que Amazon enseñó el día `visto` sustituye al de la web? 25/12/2026: solo se rellenaban huecos, el barrido
+    de la API no llegaba a todos y 21.613 formatos llevaban 12 días sin comprobar; pasados OFFER_MAX_DAYS la web los calla.
+    Mismo ASIN y fecha posterior. En papel, más del doble es de otro vendedor. En audiolibro puede ser el de socio."""
+    if option['formato']=='audiolibro' or not asin or asin!=asin_from_url(option.get('fuente_url') or option.get('url')):
+        return False
+    if visto<=str(option.get('fecha_verificacion') or ''):
+        return False
+    return option['formato']=='ebook' or cents<=2*option['precio_centimos']
+
+
 def apply_audit(book,record,tag):
     """Añade al libro los formatos que Amazon vende y no mostramos; el barrido de la API les pone precio."""
     if record.get('estado')!='ok':
@@ -1934,13 +1945,19 @@ def apply_audit(book,record,tag):
     # revisión de precios del libro avanza hasta la fecha del precio puesto. Sin eso, la PR de la auditoría del 22/12
     # (#2689) dejó 54 libros con «precio posterior a la última revisión» y uno «sospechoso», y el contrato la tumbó.
     from reparar_en_origen import precio_fuera_de_rango  # noqa: PLC0415 - reparar_en_origen importa este módulo
+    fechas=(record.get('ficha') or {}).get('precios_fecha') or {}
     for option in options:
         cents=prices.get(option['formato'])
-        if (isinstance(cents,int) and cents>0 and not option.get('precio_centimos')
-                and not precio_fuera_de_rango(cents,option['formato'])):
-            option.update(precio_centimos=cents,fecha_verificacion=record['fecha'])
-            if book.get('precios_amazon_revision') and book['precios_amazon_revision']<record['fecha']:
-                book['precios_amazon_revision']=record['fecha']
+        if not isinstance(cents,int) or cents<=0 or precio_fuera_de_rango(cents,option['formato']):
+            continue
+        visto=str(fechas.get(option['formato']) or record['fecha'])[:10]
+        if option.get('precio_centimos') and not precio_mas_reciente(option,found_formats.get(option['formato']),cents,visto):
+            continue
+        option.update(precio_centimos=cents,fecha_verificacion=visto)
+        if (option.get('precio_referencia_centimos') or cents+1)<=cents:
+            option.pop('precio_referencia_centimos')  # ya no hay rebaja que enseñar
+        if book.get('precios_amazon_revision') and book['precios_amazon_revision']<visto:
+            book['precios_amazon_revision']=visto
     options.sort(key=lambda o:FORMAT_ORDER.index(o['formato']))
     book['formatos_pagina_buscados']=record['fecha']
     return added

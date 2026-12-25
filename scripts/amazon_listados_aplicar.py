@@ -140,7 +140,8 @@ def registro(fila, arbol=None):
     if not amazon and not categorias:  # la fila de una ficha buscada por ISBN puede traer solo su ruta
         return None
     nuevo = {'estado': 'ok', 'asin': asin, 'fecha': visto + 'T00:00:00', 'fuente': 'listado', 'amazon': amazon,
-             'ficha': {'precios': precios, **({'pvp_centimos': pvp} if pvp else {})}}
+             'ficha': {'precios': precios, 'precios_fecha': {f: visto for f in precios},
+                       **({'pvp_centimos': pvp} if pvp else {})}}
     if (nota := puntuacion(fila.get('valoracion'))) is not None:
         nuevo['valoracion'] = {'puntuacion': nota, 'numero_valoraciones': int(fila.get('opiniones') or 0)}
     if fila.get('imagen'):
@@ -168,7 +169,16 @@ def unir(ficha, listado):
     junto = dict(ficha)
     junto['amazon'] = {**listado['amazon'], **(ficha.get('amazon') or {})}
     datos = dict(ficha.get('ficha') or {})
-    datos['precios'] = {**listado['ficha']['precios'], **(datos.get('precios') or {})}
+    # El precio más reciente de los dos, con su fecha y solo si es el mismo ASIN. El del audiolibro en la tarjeta suele ser
+    # el de socio de Audible (1.379 por 1.970): el de la ficha no se pisa.
+    dia = str(ficha.get('fecha') or '')[:10]
+    precios = dict(datos.get('precios') or {})
+    fechas = {f: dia for f in precios}
+    for fmt, centimos in listado['ficha']['precios'].items():
+        visto = listado['ficha']['precios_fecha'][fmt]
+        if fmt not in precios or (fmt != 'audiolibro' and visto > dia and listado['amazon'].get(fmt) == junto['amazon'].get(fmt)):
+            precios[fmt], fechas[fmt] = centimos, visto
+    datos.update(precios=precios, precios_fecha=fechas)
     if not datos.get('pvp_centimos') and listado['ficha'].get('pvp_centimos'):
         datos['pvp_centimos'] = listado['ficha']['pvp_centimos']
     # La insignia del listado entra si la ficha no trae puestos o si el listado la vio después, con su propia fecha
