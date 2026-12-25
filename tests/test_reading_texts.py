@@ -635,13 +635,74 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertIn('cifras sin respaldo: 1987', sent[1])
         self.assertIn('cada cifra', sent[1])
         self.assertIn('escuetos', sent[2])
-        # 11/12: queda un bloque escueto tras la primera mejora y se pide una segunda pasada; después, nada más (tope IMPROVE_PASSES).
-        self.assertIn('escuetos', sent[3])
-        self.assertEqual(len(sent), 4)
+        self.assertEqual(len(sent), 3)  # 25/12: una sola pasada de mejora (IMPROVE_PASSES)
         blocks, errors = texts.validate_text(self.payload, fichas[0])
         self.assertEqual(errors, [])
         self.assertEqual(next(x for x in blocks if x['modulo'] == self.third)['texto'], longer['texto'])
         self.assertNotIn('1987', ' '.join(x['texto'] for x in blocks))
+
+    def test_varios_lotes_en_la_misma_conversacion(self):
+        ficha = {'id': self.book['id'], 'bloques': [self.block, *self.others]}
+        sent, guardadas, chats = [], [], []
+
+        def send(question, port, wait_min, follow_up):
+            chats.append(1)
+            n, message = 0, question
+            while message:
+                sent.append(message)
+                n += 1
+                message = follow_up('```json\n' + json.dumps({'fichas': [ficha]}, ensure_ascii=False) + '\n```', n)
+
+        def siguiente(fichas):
+            guardadas.append([f['id'] for f in fichas])
+            return [self.payload] if len(guardadas) < 3 else None
+
+        with mock.patch.object(texts, 'SHORT_BLOCK', 0):
+            self.assertEqual(texts.converse([self.payload], {}, 0, 1, send=send, siguiente=siguiente), [])
+        self.assertEqual((len(chats), guardadas), (1, [[self.book['id']]] * 3))
+        self.assertIn('Qué pide cada módulo', sent[0])
+        for otro in sent[1:]:  # las reglas van una vez
+            self.assertTrue(otro.startswith('Siguiente lote'))
+            self.assertNotIn('Qué pide cada módulo', otro)
+            self.assertIn(self.book['id'], otro)
+
+    def test_el_encargo_no_repite_ni_manda_lo_que_no_se_usa(self):
+        completa = 'La capitana Inés cruza el estrecho para buscar a su hermano perdido en la guerra del norte y encuentra otra cosa.'
+        p = {**self.payload, 'evidencias': {**self.payload['evidencias'], 'isbn13': '9780000000002', 'sinopsis_editorial':
+             completa + '\n\nLa capitana Inés cruza el estrecho para buscar a su hermano perdido en la guerra…\n\n'
+             'X, de Y. Edición de Z en castellano, en tapa blanda. Consta de 112 páginas. Publicación editorial: 2 de enero de 2026.'}}
+        fila = texts.fila_para_ia(p)
+        self.assertEqual(fila['evidencias']['sinopsis_editorial'], completa)
+        self.assertNotIn('isbn13', fila['evidencias'])
+        self.assertTrue(all(isinstance(m, str) for m in fila['modulos_permitidos']))
+        self.assertLessEqual(len(fila['evidencias'].get('afines_catalogo', [])), texts.AFINES_PARA_IA)
+        self.assertEqual(texts.source_hash(p), texts.source_hash({**p}))
+
+    def test_la_plantilla_explica_cada_modulo_y_no_pide_lo_que_el_control_rechaza(self):
+        plantilla = texts.PROMPT.read_text(encoding='utf-8')
+        for modulo in set(texts.MODULES) - texts.RETIRED_MODULES:
+            self.assertIn(f'- {modulo}: ', plantilla)
+        # 25/12: pedía «el título lo identifica como el n.º X» y el control lo devolvía (140 veces en 150 correcciones).
+        for linea in plantilla.splitlines():
+            if linea.startswith('Frase permitida'):
+                self.assertIsNone(texts.inferencia(linea))
+        self.assertNotIn('escribe «el título', plantilla)
+        self.assertNotIn('con quién no encaja', ' '.join(n for _f, n, _c in texts.MODULES.values()))
+
+    def test_la_copia_dice_que_frase_y_las_consecuencias_no_hacen_ruido(self):
+        origen = 'uno dos tres cuatro cinco seis siete ocho nueve diez'
+        p = {**self.payload, 'evidencias': {**self.payload['evidencias'], 'sinopsis_editorial': origen + ' ' + CLAIM_FREE_SYNOPSIS}}
+        x = {'modulo': 'para_quien', 'evidencias': ['sinopsis_editorial'], 'texto': 'Aquí va ' + origen + ' y después otra cosa para que tenga la longitud que hace falta.'}
+        self.assertTrue(any('«uno dos tres' in e for e in texts.validate_block(p, x)), texts.validate_block(p, x))
+        self.assertEqual(texts.motivos_utiles(['para_quien: copia', 'faltan módulos: lecturas_afines, para_quien', 'menos de 2 bloques válidos']),
+                         ['para_quien: copia', 'faltan módulos: lecturas_afines'])
+        self.assertEqual(texts.motivos_utiles(['menos de 2 bloques válidos']), ['menos de 2 bloques válidos'])
+
+    def test_se_cita_solo_lo_que_se_uso_y_nada_inventado(self):
+        p = {'evidencias': {'titulo': 'T', 'sinopsis_editorial': 'Trata de barcos.', 'traduccion': 'Traducción de Marta Rebón', 'numero_paginas': 320}}
+        x = {'texto': 'La traducción es de Marta Rebón y son 320 páginas de Conrad.', 'evidencias': ['sinopsis_editorial']}
+        texts.citar_lo_usado(p, x)
+        self.assertEqual(x['evidencias'], ['sinopsis_editorial', 'traduccion', 'numero_paginas'])  # «Conrad» sigue sin respaldo
 
     def test_un_lote_grande_acaba_con_el_repaso_de_lo_que_mas_se_devuelve(self):
         lote = texts.build_prompt([self.payload] * 6)
