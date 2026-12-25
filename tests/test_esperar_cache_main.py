@@ -183,6 +183,8 @@ class EsperaSinRunner(unittest.TestCase):
 # Los que dan checks obligatorios (shards) o vigilan main siguen sin tope: esperan en el environment.
 CON_ESPERA = {'content-index-check.yml', 'lighthouse-ci.yml', 'main-contratos.yml', 'pa11y-baseline.yml',
               'sitewide-reflow-qa.yml'}
+# La carga espera su resultado: no puede hacer cola detrás de otras pruebas. Una a la vez por el grupo del workflow.
+SIN_CARRIL = {'contratos-catalogo.yml'}
 CARRILES = 4
 
 
@@ -197,6 +199,11 @@ class QaEnCarriles(unittest.TestCase):
         por_carril = {}
         for ruta in sorted((RAIZ / '.github/workflows').glob('*.yml')):
             texto = ruta.read_text(encoding='utf-8')
+            if ruta.name in SIN_CARRIL:
+                wf = yaml.safe_load(texto)
+                self.assertEqual(wf['concurrency'], {'group': 'contratos-catalogo', 'cancel-in-progress': False})
+                self.assertTrue(all('concurrency' not in job for job in wf['jobs'].values()))
+                continue
             if ruta.name in CON_ESPERA | EsperaSinRunner.FUERA or ('actions/materializar' not in texto
                                                                    and 'construir-como-despliegue' not in texto):
                 continue
