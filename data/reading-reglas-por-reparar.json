@@ -1,4 +1,11 @@
 {
   "schema_version": 1,
-  "reglas": []
+  "reglas": [
+    {
+      "regla": "portada-duplicada",
+      "ejemplo": "isbn-9788433974662: isbn-9788433974662: portada duplicada (igual que isbn-9791387600679)",
+      "veces": 1,
+      "desde": "2026-12-25"
+    }
+  ]
 }
