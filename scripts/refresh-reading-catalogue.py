@@ -1392,9 +1392,13 @@ def sin_libro_del_artefacto(unattributed):
 
 def paginas_nuevas():
     """Páginas generadas que HEAD no tiene (las de las altas de esta noche y sus derivadas: autores, sellos,
-    continuaciones), estén sin seguimiento o registradas con `git add -N`."""
+    continuaciones), estén sin seguimiento, ignoradas o registradas con `git add -N`.
+
+    Las ignoradas cuentan: desde que lo generado salió de git (07/12) son todas, y con `--exclude-standard` la lista
+    salía vacía. La sonda sin los libros de la carga no podía construir («fichas existentes fuera de los datos») y el
+    25/12 un contrato que ya estaba roto en main tumbó una carga de cuatro horas."""
     dirs = list(materializar.RUTAS_NUEVAS)
-    sueltas = subprocess.run(['git', 'ls-files', '-z', '--others', '--exclude-standard', '--', *dirs],  # argv-acotado
+    sueltas = subprocess.run(['git', 'ls-files', '-z', '--others', '--', *dirs],  # argv-acotado
                             cwd=ROOT, capture_output=True, text=True, check=True, encoding='utf-8').stdout.split('\0')
     altas = subprocess.run(['git', 'diff', '--no-renames', '--name-only', '-z', '--diff-filter=A', 'HEAD', '--', *dirs],  # argv-acotado
                            cwd=ROOT, capture_output=True, text=True, check=True, encoding='utf-8').stdout.split('\0')

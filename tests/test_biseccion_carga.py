@@ -215,6 +215,36 @@ class SondaConPaginasTest(unittest.TestCase):
             self.assertIn(' A recomendaciones/libros/n1/index.html', estado)  # sigue registrada con -N
             self.assertNotIn(' D ', estado)
 
+    def test_con_las_paginas_ignoradas_por_git_se_prueba_que_el_contrato_ya_fallaba_en_main(self):
+        # 25/12: lo generado está en .gitignore y el builder no admite páginas de libros que ya no están en los datos.
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cat = root / refresh.reading_quarantine.CATALOGUE
+            cat.parent.mkdir(parents=True)
+            fichas = root / 'recomendaciones' / 'libros'
+
+            def reconstruir():
+                ids = {b['id'] for b in json.loads(cat.read_text(encoding='utf-8'))['libros']}
+                if {p.parent.name for p in fichas.glob('*/index.html')} - ids:
+                    raise subprocess.CalledProcessError(1, 'build-reading-catalogue.py')
+                for i in ids:
+                    (fichas / i).mkdir(parents=True, exist_ok=True)
+                    (fichas / i / 'index.html').write_text('og ' + i, encoding='utf-8')
+            cat.write_text(json.dumps({'libros': [libro('a')], 'libro_categorias': []}), encoding='utf-8')
+            (root / '.gitignore').write_text('/recomendaciones/**/*.html\n', encoding='utf-8')
+            self.git(root, 'init', '-q')
+            self.git(root, 'add', '-A')
+            self.git(root, '-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-qm', 'base')
+            cat.write_text(json.dumps({'libros': [libro('a'), libro('n1')], 'libro_categorias': []}), encoding='utf-8')
+            reconstruir()
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh, 'AJENOS', set()) as ajenos, \
+                    patch.object(refresh, 'data_contract_failures', lambda *a: [{'test': 'm.Og.test_x', 'texto': 'x'}]), \
+                    patch.object(refresh.reading_quarantine, 'committed',
+                                 lambda r: {'libros': [libro('a')], 'libro_categorias': []}):
+                self.assertEqual(refresh.bisect_unattributed([{'test': 'm.Og.test_x', 'texto': 'x'}], reconstruir=reconstruir), {})
+                self.assertEqual(ajenos, {'m.Og.test_x'})
+            self.assertEqual(sorted(p.parent.name for p in fichas.glob('*/index.html')), ['a', 'n1'])  # todo vuelve
+
     def test_contrato_de_catalogo_no_reconstruye_paginas(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
