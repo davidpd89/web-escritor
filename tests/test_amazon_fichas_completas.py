@@ -39,18 +39,22 @@ class Cola(unittest.TestCase):
         self.assertEqual([i for i, _ in fc.faltan(fondo, {'h'}, date(2026, 12, 25))], ['b', 'a', 'd', 'c'])
         fondo = {'9798150000000': {'fecha': HOY}, '9788400000000': {'fecha': '2027-03-01'}, '9791370000000': {'fecha': '2027-02-01'}}
         self.assertEqual([i for i, _ in fc.faltan(fondo, set(), date(2026, 12, 25))], ['9791370000000', '9788400000000', '9798150000000'])
+        fondo['9798150000000']['imagen'] = '71abc'  # con cubierta va antes: ya se puede publicar
+        self.assertEqual(fc.faltan(fondo, set(), date(2026, 12, 25))[0][0], '9798150000000')
 
     def test_cuando_se_relee(self):
         with tempfile.TemporaryDirectory() as tmp:
             n = fc.Nuevos(None, tmp, dict)
             n.registro = {'ok': {'estado': 'leido', 'fecha': '2026-12-01'},
-                          'sin': {'estado': 'espera', 'motivo': 'sin portada', 'fecha': '2026-12-22'},
-                          'pronto': {'estado': 'espera', 'motivo': 'sin portada', 'fecha': '2026-12-24'},
+                          'sin': {'estado': 'sin_portada', 'fecha': '2026-12-22'},
+                          'pronto': {'estado': 'sin_portada', 'fecha': HOY},
                           'hoy': {'estado': 'espera', 'fecha': HOY}, 'ayer': {'estado': 'error', 'fecha': '2026-12-24'},
                           'no': {'estado': 'descartado', 'fecha': '2026-01-01'}}
             hoy = date(2026, 12, 25)
-            self.assertEqual({k: n.toca(k, hoy) for k in ('ok', 'sin', 'pronto', 'hoy', 'ayer', 'no', 'otro')},
+            self.assertEqual({k: n.toca(k, hoy, {'imagen': '71abc'}) for k in ('ok', 'sin', 'pronto', 'hoy', 'ayer', 'no', 'otro')},
                              {'ok': False, 'sin': True, 'pronto': False, 'hoy': False, 'ayer': True, 'no': False, 'otro': True})
+            # sin cubierta tampoco en el listado diario, no se vuelve a abrir
+            self.assertFalse(n.toca('sin', hoy, {'imagen': '01GmVhVRioL'}))
 
 
 class Turno(unittest.TestCase):
@@ -72,16 +76,19 @@ class Turno(unittest.TestCase):
 
     def test_veredictos(self):
         for doc, estado, motivo in ((documento('9788400000000'), 'descartado', 'ISBN'),
-                                    (documento(detalles={'Idioma': 'Inglés'}), 'descartado', 'idioma'),
+                                    (documento(detalles={'Idioma': 'Inglés'}), 'otro_idioma', 'Inglés'),
                                     (documento(firma=[]), 'espera', 'autor'),
-                                    (documento(portada=None), 'espera', 'portada'),
-                                    (documento(detalles={'Editorial': 'Independently published'}), 'descartado', 'autopublicado'),
+                                    (documento(portada=None), 'sin_portada', None),
+                                    (documento(portada='01GmVhVRioL'), 'sin_portada', None),
+                                    (documento(detalles={'Editorial': 'Independently published'}), 'autopublicado', 'plataforma'),
+                                    (documento(detalles={'Idioma': 'Español', 'ISBN-13': '978-8491296027', 'Fecha de publicación': '8 enero 2027'}), 'autopublicado', 'sin editorial'),
+                                    (documento(detalles={}), 'espera', 'fecha, ISBN'),
                                     (documento(titulo='Agenda 2027'), 'descartado', 'no es un libro de lectura'),
                                     (documento(titulo=''), 'error', 'sin ficha')):
             with self.subTest(motivo=motivo), tempfile.TemporaryDirectory() as tmp:
                 n, _ = self.nuevos(tmp, doc)
                 self.assertEqual(n.turno(HOY), estado)
-                self.assertIn(motivo, n.registro['9788491296027']['motivo'])
+                self.assertIn(motivo or '', n.registro['9788491296027'].get('motivo', ''))
 
     def test_lo_que_no_entra_no_se_abre(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -98,7 +105,7 @@ class Turno(unittest.TestCase):
                 r.update(estado='leido', v=0)
             n.registro_ruta.write_text(json.dumps(n.registro), encoding='utf-8')
             otra = fc.Nuevos(None, tmp, n.fondo).registro['9788491296027']
-            self.assertEqual((otra['estado'], otra['v']), ('descartado', fc.REGLAS_V))
+            self.assertEqual((otra['estado'], otra['v']), ('autopublicado', fc.REGLAS_V))
 
     def test_captcha_deja_el_libro_el_primero_y_un_fallo_no_para_la_cola(self):
         with tempfile.TemporaryDirectory() as tmp:
