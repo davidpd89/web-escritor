@@ -83,6 +83,7 @@ class HiloTest(unittest.TestCase):
             pedidos.append(b['id'])
             return None if len(pedidos) == 1 else {'estado': 'http_503', 'fecha': dia} if len(pedidos) == 2 else {'estado': 'ok', 'fecha': dia}
         f = self.crear(leer, [{'id': 'a'}, {'id': 'b'}], espera=(0.2, 0.2))
+        self.assertEqual(f.despacio, 0.01, 'arranca ya al ritmo que Amazon admite, sin esperar a un freno')
         f.actualizar({}, {})
         self.esperar(lambda: len(pedidos) == 1 and not f.activa)
         self.esperar(lambda: f.leidas == 2)
