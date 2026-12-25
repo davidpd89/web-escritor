@@ -54,5 +54,32 @@ class ReencoladoTest(unittest.TestCase):
             self.assertEqual(rt.save_results([self.payload], rows, {}, out=out), (0, 1))
 
 
+    def test_cambiar_de_afines_no_reencola_ni_retira_el_bloque(self):
+        """25/12: la lista de afines se recalcula con cada carga; el texto escrito con la anterior sigue siendo bueno."""
+        afin = {'modulo': 'lecturas_afines', 'evidencias': ['afines_catalogo'],
+                'texto': 'La isla de Marta, de Julia Ferrer, también parte de un viaje sin vuelta y suma 312 páginas. Aquí pesa más lo que se deja atrás.'}
+        def con(titulo, autor):
+            return {**self.payload, 'afines_ids': {titulo: 'x'}, 'modulos_permitidos': [{'modulo': 'para_quien'}, {'modulo': 'lecturas_afines'}],
+                    'evidencias': {**self.payload['evidencias'], 'afines_catalogo': [f'«{titulo}», de {autor}: 312 páginas']}}
+        antes, hoy = con('La isla de Marta', 'Julia Ferrer'), con('El puerto vacío', 'Andrés Solana')
+        self.assertEqual(rt.validate_block(antes, afin), [])
+        self.assertTrue(rt.validate_block(hoy, afin))  # al entrar se exige nombrar un afín de los que se le dieron
+        self.assertEqual(rt.valid_blocks(hoy, [afin]), [afin])
+        self.payload = hoy
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            rt.write_json(out / 'libro.json', {**self.record(self.block, []), 'bloques': [self.block, afin]})
+            self.assertEqual(self.pending(out), [])
+
+
+    def test_la_clave_de_la_cache_es_la_del_codigo_que_corre(self):
+        """25/12: cambiar los ficheros con un turno en marcha no puede darle la clave del código nuevo."""
+        clave = rt.pending_key({'libros': []})
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(rt, 'ROOT', Path(tmp)):
+            self.assertEqual(rt.pending_key({'libros': []}), clave)
+        with mock.patch.object(rt, 'CODIGO_AL_ARRANCAR', [b'otro']):
+            self.assertNotEqual(rt.pending_key({'libros': []}), clave)
+
+
 if __name__ == '__main__':
     unittest.main()
