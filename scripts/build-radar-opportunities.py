@@ -281,7 +281,7 @@ def render_page_body(items, today, watchlist=None):
     # disco. Mantenerlos vacios evita otra copia a mano de cabecera/Explorar
     # -- ver scripts/site_shell.py.
     return f'''<!DOCTYPE html>
-<html lang="es" class="v1">
+<html lang="es" class="v1" data-radar-page>
 <head>
   <meta charset="UTF-8" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">

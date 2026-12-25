@@ -67,6 +67,13 @@ async function loaded(page){
 async function catalogueState(page){
   return page.evaluate(()=>({q:document.querySelector('[data-filter="q"]')?.value,order:document.querySelector('[data-filter="orden"]')?.value,visible:[...document.querySelectorAll('[data-catalogue-book]')].filter(e=>!e.hidden).map(e=>e.dataset.bookId)}));
 }
+// La primera búsqueda se prepara a trozos para no bloquear el hilo: el resultado llega un instante después.
+// Se espera con límite; si no llega, se devuelve lo que haya y la comparación falla con el estado real.
+async function settledState(page,matches){
+  const limit=Date.now()+8000;let state=await catalogueState(page);
+  while(!matches(state)&&Date.now()<limit){await page.waitForTimeout(100);state=await catalogueState(page);}
+  return state;
+}
 async function openSubmenu(page){
   const button=page.locator(trigger).first();
   if(await button.getAttribute('aria-expanded')==='true'){await button.focus();await page.keyboard.press('Escape');}
@@ -95,7 +102,7 @@ async function journey(width,source,target){
       await page.waitForFunction(()=>{const root=document.querySelector('[data-reading-catalogue]');if(root?.dataset.catalogueReady)return true;window.dispatchEvent(new HashChangeEvent('hashchange'));return false;},null,{polling:250});
       await page.locator('[data-filter="q"]').fill(book.isbn13);
       await page.locator('[data-filter="orden"]').selectOption('fecha_asc');
-      selectedState=await catalogueState(page);
+      selectedState=await settledState(page,state=>state.visible.length===1&&state.visible[0]===book.id);
       assert.deepEqual(selectedState.visible,[book.id],'Initial search is exercised on a real book');
     }
     const before=page.url();
@@ -121,14 +128,14 @@ async function journey(width,source,target){
     phase='back';
     await page.goBack();await loaded(page);
     assert.equal(page.url(),before,'Back restores the original URL, including filters and source');
-    if(selectedState)assert.deepEqual(await catalogueState(page),selectedState,'Back restores catalogue controls and results');
+    if(selectedState)assert.deepEqual(await settledState(page,state=>JSON.stringify(state)===JSON.stringify(selectedState)),selectedState,'Back restores catalogue controls and results');
     phase='forward';
     await page.goForward();await loaded(page);
     assert.equal(new URL(page.url()).pathname,target.href,'Forward returns to the intended destination');
     phase='second back';
     await page.goBack();await loaded(page);
     assert.equal(page.url(),before,'Repeated Back still restores the source');
-    if(selectedState)assert.deepEqual(await catalogueState(page),selectedState,'Repeated Back keeps selected filters');
+    if(selectedState)assert.deepEqual(await settledState(page,state=>JSON.stringify(state)===JSON.stringify(selectedState)),selectedState,'Repeated Back keeps selected filters');
     phase='menu recovery after history';
     await page.evaluate(()=>scrollTo(0,0));
     if(surface==='masthead'){

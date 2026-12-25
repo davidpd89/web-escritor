@@ -253,6 +253,21 @@ class Transformar(unittest.TestCase):
                 record = ca.to_record({'item': item(nodes=[internal, {'displayName': node}])}, '2026-11-06')
                 self.assertEqual(record['materias'], subjects)
 
+    def test_a_department_is_the_last_resort_and_never_for_textbooks(self):
+        # 25/12: «Humor» o «Salud, familia y desarrollo personal» a secas dejaban el libro fuera de la web.
+        cases = ((['Humor'], ['Humor']), (['Salud, familia y desarrollo personal'], ['Autoayuda']),
+                 (['Mente, cuerpo y espiritualidad'], ['Religión y espiritualidad']),
+                 (['Economía y empresa', 'Derecho'], ['Derecho']),  # lo concreto manda
+                 (['Libros de texto sobre nutrición', 'Salud, familia y desarrollo personal'], []))
+        for nodes, subjects in cases:
+            with self.subTest(nodes):
+                record = ca.to_record({'item': item(nodes=[{'displayName': n} for n in nodes])}, '2026-12-25')
+                self.assertEqual(record['materias'], subjects)
+                if subjects:
+                    from reading_intake_pipeline import classify
+                    found = classify(dict(record), {'categorias': [], 'libros': [], 'libro_categorias': []})
+                    self.assertTrue(found, nodes)
+
     def test_stapled_and_cloth_books_are_print_editions(self):
         for binding, fmt in (('Grapado', 'tapa-blanda'), ('Libro de tela', 'tapa-dura')):
             with self.subTest(binding):

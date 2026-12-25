@@ -32,7 +32,7 @@ from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX, publi
 from reading_intake_core import strip_shouting, decode_text_entities, display_author_page, display_publisher
 from reading_titles import display_title, etiqueta_paginas
 from miles_es import miles
-from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, work_key
+from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, photo_credit_name, work_key
 import reading_cover_store as cover_store
 import reading_evidence
 import edicion_especial
@@ -6786,8 +6786,8 @@ PHOTO_CREDITS_URL = AUTHORS_BASE + 'creditos-fotos/'
 def photo_object(a):
     # La atribución que piden las licencias CC va en los datos de la imagen y en la página de créditos, no bajo la foto
     foto = a['foto']
-    image = {'@type': 'ImageObject', 'contentUrl': SITE + foto['url'], 'creditText': foto['autor'] + ' · ' + foto['licencia'],
-             'creator': {'@type': 'Person', 'name': foto['autor']}, 'acquireLicensePage': foto['fuente_url']}
+    image = {'@type': 'ImageObject', 'contentUrl': SITE + foto['url'], 'creditText': photo_credit_name(foto['autor']) + ' · ' + foto['licencia'],
+             'creator': {'@type': 'Person', 'name': photo_credit_name(foto['autor'])}, 'acquireLicensePage': foto['fuente_url']}
     if foto.get('licencia_url'):
         image['license'] = foto['licencia_url']
     return image
@@ -6801,7 +6801,7 @@ def photo_credit(a):
     if '//www.amazon.es/' in fuente:  # foto de su página de autor en Amazon: con la etiqueta, como todo enlace a Amazon
         fuente, rel = amazon_es(fuente + '?tag=' + AUTHOR_TAG), 'sponsored nofollow noopener noreferrer'
     return ('<li id="' + esc(a['slug']) + '"><a href="' + author_url(a) + '">' + esc(a['nombre']) + '</a>: foto de <a href="' + esc(fuente)
-            + '" target="_blank" rel="' + rel + '">' + esc(foto['autor']) + NEW_TAB + '</a> · ' + licence + '</li>')
+            + '" target="_blank" rel="' + rel + '">' + esc(photo_credit_name(foto['autor'])) + NEW_TAB + '</a> · ' + licence + '</li>')
 
 
 def render_photo_credits(authors, template):

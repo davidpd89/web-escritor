@@ -75,7 +75,9 @@ try {
       }
       await page.waitForFunction(() => !document.querySelector('[data-explore-dialog]').open);
       await page.waitForFunction(() => !document.documentElement.classList.contains('lrb-compact'), null, { timeout: 2000 });
-      assert(await page.locator('.masthead-sticky').isVisible(), `${width}/${closeWith}: masthead must recover`);
+      // `visibility` va con transición: en su primer instante la cabecera aún consta como oculta.
+      const recovered = await page.locator('.masthead-sticky').waitFor({ state: 'visible', timeout: 2000 }).then(() => true, () => false);
+      assert(recovered, `${width}/${closeWith}: masthead must recover`);
       assert(await page.locator('[data-explore-open]').isVisible(), `${width}/${closeWith}: opener must stay reachable`);
       // Continue scrolling while focus is still on the restored opener.
       await page.evaluate(() => window.scrollTo(0, 900));
