@@ -75,6 +75,24 @@ class AmazonAuditTests(unittest.TestCase):
             public = json.loads((tree / 'data/reading-amazon-audit.json').read_text(encoding='utf-8'))['libros']
             self.assertNotIn('sinopsis_amazon', public['lib-1'])
 
+    def test_a_book_amazon_files_under_children_leaves_with_its_children_label(self):
+        # 25/12: la auditoría escribía `publico_amazon` sin rehacer la clasificación y main quedó en rojo.
+        with tempfile.TemporaryDirectory() as tmp:
+            tree = Path(tmp)
+            (tree / 'data').mkdir()
+            cats = [{'id': i, 'slug': i, 'nombre': i, 'tipo': 'genero', 'orden': 1, 'activa': True} for i in ('infantil', 'comic')]
+            book = {**BOOK, 'id': 'isbn-9788498382372'}
+            (tree / 'data/reading-catalogue.json').write_text(json.dumps({
+                'categorias': cats, 'libros': [book],
+                'libro_categorias': [{'libro_id': book['id'], 'categoria_id': 'comic'}]}), encoding='utf-8')
+            record = {**audit_book({**book}, lambda url: PAGE, '2026-12-25'),
+                      'categorias_amazon': ['Infantil > Cómics y novelas gráficas > Ficción']}
+            stats = audit.apply_records(tree, {book['id']: record}, 'davidporto-21', covers=0)
+            saved = catalogue_store.load(tree / 'data/reading-catalogue.json')
+            self.assertEqual(saved['libros'][0]['publico_amazon'], 'infantil')
+            self.assertIn('infantil', {r['categoria_id'] for r in saved['libro_categorias']})
+            self.assertEqual(stats['reclassified'], 1)
+
     def test_publishing_adds_to_the_published_register_instead_of_replacing_it(self):
         # 22/12: el registro local solo tenía lo leído ese día y la PR dejaba 422 libros donde main tenía 4.945.
         with tempfile.TemporaryDirectory() as tmp:

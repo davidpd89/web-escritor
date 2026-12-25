@@ -715,6 +715,11 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     stats['repaired'] = reparar_en_origen.reparar_uno_a_uno(con_sinopsis)
     stats['repaired'] |= reparar_en_origen.reparar_de_lote(data['libros'])  # frente al catálogo entero
     stats['accents_repaired'] = reading_quarantine.repair_title_accents([book for book, _ in published], tree, today)
+    # Las categorías de Amazon deciden el público (`publico_amazon`): sin el repaso de la carga, el 25/12 tres libros
+    # infantiles quedaron sin su etiqueta y los contratos de main en rojo hasta la carga siguiente.
+    if data.get('libro_categorias') and data.get('categorias'):
+        from reading_taxonomy import repair_classification
+        stats['reclassified'] = len(repair_classification(data, today=today.isoformat()))
     catalogue_store.save(tree / 'data/reading-catalogue.json', data)
     autores_path = tree / 'data/reading-authors.json'
     if autores_path.exists():
