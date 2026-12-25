@@ -195,7 +195,7 @@ class StuckDataTests(unittest.TestCase):
 
         with patch.object(refresh.subprocess, 'check_output', return_value=''),                 patch.object(refresh, 'read_json', return_value={'autopublish': True}),                 patch.object(refresh, 'reconcile_deploy'),                 patch.object(refresh.publisher.publication, 'gh', return_value='[]'),                 patch.object(refresh, 'checkpoints', return_value=[SAVED]),                 patch.object(refresh, 'ultimo_barrido', return_value='2026-11-16T01:00:00Z'), patch.object(refresh, 'ahora_utc', return_value='2026-11-16T01:00:00Z'),                 patch.object(refresh, 'carry', side_effect=carry),                 patch.object(refresh, 'report_skipped', return_value='copia') as skipped,                 patch.object(refresh, 'chain_report'),                 patch.object(refresh, 'fichas_de_autor_y_sello', return_value=[]),                 patch.object(refresh, 'assemble', return_value='ok') as assemble:
             self.assertEqual(refresh.refresh(publish=True), 'ok')
-        skipped.assert_called_once_with(SAVED, ['isbn-huerfano'])
+        skipped.assert_called_once_with(SAVED, ['isbn-huerfano'], root=refresh.ROOT)
         self.assertEqual(assemble.call_args.kwargs['checkpoint'], SAVED)
 
     def test_a_pending_batch_that_cannot_be_carried_is_closed_kept_and_the_night_goes_on(self):
