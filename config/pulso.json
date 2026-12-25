@@ -212,6 +212,14 @@
    "ventana": 300
   },
   {
+   "nombre": "contratos amplios en main",
+   "_motivo": "25/12: cinco contratos de run-python-contracts.sh rojos horas en main sin aviso (#3009). Un rojo basta; corren 2-3 veces al día.",
+   "veredicto_main": [
+    "main-contratos.yml",
+    "required-merge-gate.yml"
+   ]
+  },
+  {
    "nombre": "PR en conflicto (DIRTY) parada",
    "pr_dirty": true
   },
