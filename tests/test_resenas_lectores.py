@@ -353,6 +353,36 @@ class ChatGPTCaido(unittest.TestCase):
 LARGA = 'Una lectura que se hace corta por su ritmo y por la voz de la protagonista. ' * 8
 
 
+class Demanda(unittest.TestCase):
+    """25/12: ninguna de las 100 fichas más buscadas con «opiniones» tenía reseña; 416 de 526 no podían ni entrar."""
+    BASE = 'https://davidportodiaz.com/recomendaciones/'
+
+    def test_solo_cuentan_las_busquedas_de_opiniones_sobre_fichas(self):
+        ficha = self.BASE + 'libros/el-faro-9780000000001/'
+        filas = [{'keys': ['el faro opiniones', ficha], 'impressions': 30}, {'keys': ['de que trata el faro', ficha], 'impressions': 5},
+                 {'keys': ['el faro', ficha], 'impressions': 900}, {'keys': ['ana opiniones', self.BASE + 'autores/ana/'], 'impressions': 70}]
+        self.assertEqual(rl.demanda_de({'consultas_paginas': filas}), {'isbn-9780000000001': 35})
+
+    def test_lo_buscado_va_primero_aunque_no_conste_su_numero_de_valoraciones(self):
+        def libro(i, fecha='2026-11-01', **extra):
+            return {'id': i, 'titulo': f'Libro {i}', 'autores': [f'Autora {i}'], 'estado': 'publicado', 'fecha_publicacion': fecha,
+                    'sinopsis_completa': 'Una historia.', **extra}
+        catalogo = {i: libro(i) for i in ('famoso', 'buscado')}
+        catalogo['futuro'] = libro('futuro', '2999-01-01')
+        catalogo['mudo'] = libro('mudo', sinopsis_completa='')
+        auditoria = {'famoso': {'asin': 'A', 'valoracion': {'numero_valoraciones': 5000}}, 'buscado': {'asin': 'B'}}
+        cola = rl.prioridad(catalogo, auditoria, {'futuro': 99, 'mudo': 80, 'buscado': 7})
+        self.assertEqual([(c['id'], c['asin'], c['valoraciones']) for c in cola], [('buscado', 'B', 0), ('famoso', 'A', 5000)])
+
+    def test_sin_red_se_sigue_con_lo_guardado(self):
+        def caida():
+            raise OSError('sin red')
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(rl.demanda(tmp, caida), {})
+            rl.escribir(Path(tmp) / 'demanda.json', {'fecha': '2000-01-01', 'libros': {'a': 1}})
+            self.assertEqual(rl.demanda(tmp, caida), {'a': 1})
+
+
 class SinNavegador(unittest.TestCase):
     """25/12 (David): las opiniones de Amazon ya están guardadas; una segunda fuente solo si traen poco texto."""
     ITEM = {'id': LIBRO['id'], 'libro': LIBRO, 'asin': 'B000000000'}
@@ -406,6 +436,13 @@ class SinNavegador(unittest.TestCase):
     def test_el_material_ayuda_y_tampoco_se_copia(self):
         self.assertIn('Gusta el ritmo', rl.prompt_de(LIBRO, [OPINION], CFG, ['Gusta el ritmo']))
         self.assertNotIn('MATERIAL DE APOYO', rl.prompt_de(LIBRO, [OPINION], CFG))
+
+
+class Titulo(unittest.TestCase):
+    def test_la_ficha_con_resena_lo_dice_en_el_titulo_de_google(self):
+        self.assertEqual(bc.book_title(LIBRO), 'El faro del norte · Ana Autora | Libros recomendados')
+        with mock.patch.dict(bc.READER_REVIEWS, {LIBRO['id']: parrafos()}):
+            self.assertEqual(bc.book_title(LIBRO), 'El faro del norte · Ana Autora | Opiniones y reseña')
 
 
 class Ficha(unittest.TestCase):

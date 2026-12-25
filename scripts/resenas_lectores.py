@@ -40,6 +40,7 @@ import re
 import socket
 import subprocess
 import sys
+import tempfile
 import time
 import unicodedata
 import urllib.error
@@ -120,11 +121,59 @@ def hoy():
 
 # --- cola --------------------------------------------------------------------------------------------------------
 
-def prioridad(catalogo, auditoria):
-    """Libros publicados con más valoraciones en Amazon, con sinopsis y uno por obra (el orden del piloto), con su ASIN."""
-    elegidos = piloto.seleccionar(catalogo, auditoria, n=10 ** 6)
-    return [{'id': e['libro']['id'], 'libro': e['libro'], 'asin': (auditoria.get(e['libro']['id']) or {}).get('asin'),
-             'valoraciones': e['valoracion']['numero_valoraciones']} for e in elegidos]
+BUSCA_OPINIONES = re.compile(r'opini[oó]n|rese[ñn]a|cr[ií]tica|resumen|sinopsis|de qu[eé] trata|merece la pena')
+DEMANDA_DIAS = 7                    # Search Console se descarga una vez por semana (gsc-sitemaps.yml, los lunes)
+
+
+def demanda_de(informe):
+    """{id: impresiones} de las fichas que Google enseña a quien busca opiniones, reseñas o de qué trata un libro."""
+    suma = {}
+    for fila in informe.get('consultas_paginas') or []:
+        url = next((k for k in fila['keys'] if k.startswith('http')), '')
+        isbn = re.search(r'/recomendaciones/libros/.*(97[89]\d{10})/?$', url)
+        if isbn and any(BUSCA_OPINIONES.search(k) for k in fila['keys'] if k != url):
+            clave = 'isbn-' + isbn.group(1)
+            suma[clave] = suma.get(clave, 0) + int(fila.get('impressions') or 0)
+    return suma
+
+
+def demanda(base, bajar=None):
+    """Lo guardado en `demanda.json`, renovado cada semana con el último informe de Search Console. Sin red, lo que haya."""
+    ruta = Path(base) / 'demanda.json'
+    guardado = leer(ruta, {}) or {}
+    if guardado.get('fecha', '') > (dt.date.today() - dt.timedelta(days=DEMANDA_DIAS)).isoformat():
+        return guardado.get('libros') or {}
+    try:
+        libros = demanda_de((bajar or bajar_informe)())
+    except (OSError, ValueError, KeyError, subprocess.SubprocessError) as exc:
+        print(f'  demanda de búsquedas sin renovar: {type(exc).__name__}', flush=True)
+        return guardado.get('libros') or {}
+    escribir(ruta, {'fecha': hoy(), 'libros': libros})
+    return libros
+
+
+def bajar_informe():
+    run = json.loads(gh('run', 'list', '--workflow', 'gsc-sitemaps.yml', '-s', 'success', '-L', '1', '--json', 'databaseId'))
+    with tempfile.TemporaryDirectory() as tmp:
+        gh('run', 'download', str(run[0]['databaseId']), '-n', 'gsc-rendimiento', '-D', tmp)
+        return json.loads(next(Path(tmp).rglob('gsc-rendimiento.json')).read_text(encoding='utf-8'))
+
+
+def prioridad(catalogo, auditoria, buscados=None):
+    """Primero los libros cuyas opiniones busca la gente en Google; después, los de más valoraciones en Amazon. Publicados,
+    con sinopsis y uno por obra. 25/12: a los buscados no se les pide el número de valoraciones: la auditoría no lo tiene
+    en las novedades y dejaba fuera a 416 de los 526 más buscados. Si no hay opiniones, el escaneo los aparta."""
+    cola, obras = [], set()
+    for clave in sorted(buscados or {}, key=lambda k: (-buscados[k], k)):
+        libro = catalogo.get(clave) or {}
+        if (libro.get('estado') == 'publicado' and (libro.get('sinopsis_completa') or '').strip()
+                and (libro.get('fecha_publicacion') or '9') <= hoy() and piloto.clave_obra(libro) not in obras):
+            obras.add(piloto.clave_obra(libro))
+            cola.append((libro, ((auditoria.get(clave) or {}).get('valoracion') or {}).get('numero_valoraciones') or 0))
+    cola += [(e['libro'], e['valoracion']['numero_valoraciones']) for e in piloto.seleccionar(catalogo, auditoria, n=10 ** 6)
+             if piloto.clave_obra(e['libro']) not in obras]
+    return [{'id': libro['id'], 'libro': libro, 'asin': (auditoria.get(libro['id']) or {}).get('asin'), 'valoraciones': n}
+            for libro, n in cola]
 
 
 def marcar(estado, libro_id, fase, valor, cuenta=True, **extra):
@@ -792,7 +841,7 @@ def main(argv=None):
     if args.orden == 'publicar':
         publicar(base, cfg, args.aqui)
         return 0
-    cola = prioridad(piloto.cargar_catalogo(), json.loads(AUDITORIA.read_text(encoding='utf-8'))['libros'])
+    cola = prioridad(piloto.cargar_catalogo(), json.loads(AUDITORIA.read_text(encoding='utf-8'))['libros'], demanda(base))
     if args.ids:
         cola = [c for c in cola if c['id'] in set(args.ids)]
         if args.rehacer:

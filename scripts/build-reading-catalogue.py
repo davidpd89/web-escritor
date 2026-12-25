@@ -1980,7 +1980,9 @@ def book_title(b, books=()):
         if i and name.casefold() in clash:
             break
         # El sufijo de marca solo si todo cabe en los ~60 caracteres que Google muestra sin cortar.
-        for title, limit in ((f'{name} · {authors} | Libros recomendados', 60), (f'{name} · {authors}', 75)):
+        # 25/12: «opiniones», «reseña» y «de qué trata» suman 10.000 impresiones al mes; quien ya tiene reseña lo dice.
+        cola = 'Opiniones y reseña' if b['id'] in READER_REVIEWS else 'Libros recomendados'
+        for title, limit in ((f'{name} · {authors} | {cola}', 60), (f'{name} · {authors}', 75)):
             if len(title) <= limit:
                 return title
     # Con muchas firmas (guías, obras colectivas) cabe «primer autor y otros»: el autor no se pierde nunca.
