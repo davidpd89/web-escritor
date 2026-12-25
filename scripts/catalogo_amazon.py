@@ -560,8 +560,9 @@ def semillas_amazon_autores(day, known):
     autores = read_json(WORK / 'amazon-autores.json', {})
     if not autores:
         return {'sin_autores': True}
-    vistos = {libro['isbn13'] for fila in autores.values() if isinstance(fila, dict)
-              for libro in fila.get('libros') or [] if isinstance(libro, dict) and libro.get('isbn13')}
+    vistos = {isbn for fila in autores.values() if isinstance(fila, dict)
+              for libro in fila.get('libros') or [] if isinstance(libro, dict)
+              for isbn in libro.get('isbns') or [libro.get('isbn13')] if isbn}
     state = read_json(seeds_path(), {})
     queue = state.setdefault('cola', {})
     discarded = discarded_isbns()

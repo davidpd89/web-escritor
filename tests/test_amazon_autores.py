@@ -7,6 +7,7 @@ import unittest
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
+from urllib.error import HTTPError
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -66,6 +67,25 @@ class Extraer(unittest.TestCase):
         self.assertEqual(aa.extraer('<form action="/errors/validateCaptcha">'), {'captcha': True})
         self.assertEqual(aa.extraer('<html>otra cosa</html>'), {})
 
+    def test_foto_fuera_de_author_media(self):
+        """25/12: Lisa Kleypas y otros muchos tienen la foto en images/I; se tiraba por la dirección."""
+        def con(imagen):
+            return aa.extraer(pagina().replace('https://m.media-amazon.com/images/S/amzn-author-media-prod/abc.jpg', imagen)).get('foto')
+        real = 'https://m.media-amazon.com/images/I/A1b-kwyndIL.jpg'
+        self.assertEqual(con(real), real)
+        self.assertIsNone(con('https://m.media-amazon.com/images/I/01Kv-W2ysOL.png'))  # silueta genérica
+        self.assertIsNone(con('https://m.media-amazon.com/images/I/8400000005._SY300_.jpg'))  # portada de su libro
+
+    def test_almacen_compacto_da_las_mismas_sagas_y_libros(self):
+        entero = {'B000000001': {'leido': '2026-12-25', **aa.extraer(pagina())}}
+        breve = {i: aa.compacto(r) for i, r in entero.items()}
+        self.assertEqual(breve['B000000001']['libros'], [{'isbns': ['9788400000004'], 'serie': {'titulo': 'Saga', 'numero': 1, 'total': 3}}])
+        self.assertEqual(aa.compacto(breve['B000000001']), breve['B000000001'])
+        self.assertEqual(aa.sagas_por_isbn(breve), aa.sagas_por_isbn(entero))
+        por_isbn = {'9788400000004': 'uno'}
+        self.assertEqual(aa.datos_catalogo(breve, por_isbn), aa.datos_catalogo(entero, por_isbn))
+        self.assertEqual(json.loads(aa.en_texto(breve)), breve)
+
     def test_sin_foto_de_autor_ni_bio(self):
         d = aa.extraer(pagina(bio=(), foto=False).replace('amzn-author-media', 'x'))
         self.assertNotIn('foto', d)
@@ -75,8 +95,10 @@ class Extraer(unittest.TestCase):
 
 class Cola(unittest.TestCase):
     def test_nuevos_primero_luego_vencidos_por_antiguedad(self):
-        almacen = {'B': {'leido': '2026-10-01'}, 'C': {'leido': '2026-12-20'}, 'D': {'leido': '2026-09-01'}}
-        self.assertEqual(aa.pendientes(['A', 'B', 'C', 'D', 'E'], almacen, '2026-12-21'), ['A', 'E', 'D', 'B'])
+        v = {'v': aa.AUTOR_V}
+        almacen = {'B': {'leido': '2026-10-01', **v}, 'C': {'leido': '2026-12-20', **v}, 'D': {'leido': '2026-09-01', **v},
+                   'F': {'leido': '2026-12-20'}}  # F, leído ayer con el extractor anterior: otra vez, detrás de los nuevos
+        self.assertEqual(aa.pendientes(['A', 'B', 'C', 'D', 'E', 'F'], almacen, '2026-12-21'), ['A', 'E', 'F', 'D', 'B'])
 
     def test_ids_validos_sin_repetir(self):
         texto = json.dumps({'autores': [{'amazon_autor_id': 'B001H6V7I0'}, {'amazon_autor_id': 'malo'}, {},
@@ -126,9 +148,37 @@ class Turno(unittest.TestCase):
             self.assertEqual(edge.urls, ['https://www.amazon.es/stores/author/B001H6V7I0'])
             guardado = json.loads((Path(tmp) / 'autores.json').read_text(encoding='utf-8'))
             self.assertEqual(guardado['B001H6V7I0']['leido'], '2026-12-21')
-            self.assertEqual(len(guardado['B001H6V7I0']['libros']), 2)
+            self.assertEqual([x['isbns'] for x in guardado['B001H6V7I0']['libros']], [['9788400000004']])
             self.assertFalse(lector.pendiente('2026-12-22'))
             self.assertTrue(lector.pendiente('2027-01-21'))
+
+    def tanda(self, paginas, turnos=1):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(aa, 'SALIDA', Path(tmp) / 'autores.json'):
+            pedidas = []
+
+            def varias(urls):
+                pedidas.append([u[-10:] for u in urls])
+                return {u: paginas[u[-10:]] for u in urls}
+            lector = aa.Lector(None, ligero=SimpleNamespace(varias=varias))
+            lector.ids = list(paginas)
+            for _ in range(turnos):
+                lector.turno('2026-12-25')
+            return lector, pedidas
+
+    def test_lee_en_tandas_y_lo_que_falla_vuelve_tres_veces(self):
+        lector, pedidas = self.tanda({'B000000001': pagina(), 'B000000002': OSError('red'),
+                                      'B000000003': HTTPError('u', 404, 'no', None, None)}, turnos=5)
+        self.assertEqual(pedidas, [['B000000001', 'B000000002', 'B000000003'], ['B000000002'], ['B000000002']])
+        self.assertEqual(sorted(i for i, r in lector.almacen.items() if r.get('leido')), ['B000000001', 'B000000003'])
+        self.assertFalse(lector.pendiente('2026-12-25'))
+
+    def test_un_freno_de_amazon_para_a_los_autores_media_hora(self):
+        for freno in ('<form action="/errors/validateCaptcha">', HTTPError('u', 503, 'no', None, None)):
+            lector, _ = self.tanda({'B000000001': freno, 'B000000002': pagina()})
+            self.assertEqual(lector.almacen, {})
+            self.assertFalse(lector.pendiente('2026-12-25'))
+            lector.frenado = 0
+            self.assertTrue(lector.pendiente('2026-12-25'))
 
     def test_captcha_no_marca_leido(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(aa, 'SALIDA', Path(tmp) / 'autores.json'):
@@ -136,6 +186,53 @@ class Turno(unittest.TestCase):
             lector.ids = ['B001H6V7I0']
             self.assertEqual(lector.turno('2026-12-21'), 'captcha')
             self.assertTrue(lector.pendiente('2026-12-21'))
+
+
+def tarjeta(asin, titulo, autor, ident):
+    return (f'<div role="listitem" data-asin="{asin}" data-index="1" class="sg-col s-result-item" data-component-type="s-search-result">'
+            f'<h2 aria-label="{titulo}" class="a-size-medium"><span>{titulo}</span></h2>'
+            f'<a class="a-link-normal" href="/X-Y/e/{ident}?ref=sr_1">{autor}</a></div>')
+
+
+class BuscarAutores(unittest.TestCase):
+    """25/12: la ficha del libro solo enlaza la página de uno de cada tres autores; el buscador da la de muchos más."""
+    LIBROS = [{'id': 'a', 'estado': 'publicado', 'isbn13': '9788400000004', 'titulo': 'El mundo sin nosotros', 'autores': ['Álan Weisman']},
+              {'id': 'b', 'estado': 'publicado', 'isbn13': '9788400000011', 'titulo': 'Otro', 'autores': ['Ana Sin Página']},
+              {'id': 'c', 'estado': 'publicado', 'isbn13': '9788400000028', 'titulo': 'Junto', 'autores': ['Varios autores']},
+              {'id': 'd', 'estado': 'retirado', 'isbn13': '9788400000035', 'titulo': 'Fuera', 'autores': ['Zoe Mar']}]
+
+    def lector(self, tmp, paginas):
+        lector = aa.Lector(None, ligero=SimpleNamespace(varias=lambda urls: {u: paginas(u) for u in urls}))
+        lector.poner_busquedas(self.LIBROS, set(), '2026-12-25')
+        return lector
+
+    def test_entra_quien_firma_un_libro_nuestro_y_el_homonimo_no(self):
+        busqueda = ('<div class="s-result-list">' + tarjeta('8499999990', 'El mundo sin nosotros (Sociedad)', 'Alan Weisman', 'B000000001')
+                    + tarjeta('8499999991', 'Contabilidad', 'Alan Weisman', 'B000000002')
+                    + tarjeta('8499999992', 'Otro', 'Norman Gobetti', 'B000000003') + '</div>')
+        with tempfile.TemporaryDirectory() as tmp, patch.object(aa, 'SALIDA', Path(tmp) / 'autores.json'), \
+                patch.object(aa, 'BUSCADOS', Path(tmp) / 'buscados.json'):
+            lector = self.lector(tmp, lambda u: busqueda if 'Weisman' in u else '<div class="s-result-list">nada</div>')
+            self.assertEqual(len(lector.busquedas), 2)  # ni colectivos ni libros retirados
+            self.assertEqual(lector.turno('2026-12-25'), 'leido')
+            self.assertEqual(sorted(lector.almacen), ['B000000001', 'B000000002'])
+            firmas = aa.libros_por_firma(self.LIBROS)
+            self.assertEqual(aa.confirmados(lector.almacen, firmas), {aa.author_key('Alan Weisman'): 'B000000001'})
+            self.assertEqual(lector.por_leer('2026-12-25'), ['B000000001', 'B000000002'])  # sus páginas, a la cola
+            # el homónimo se confirma solo si su página trae un libro nuestro
+            lector.almacen['B000000002'].update(leido='2026-12-25', biografia='b', libros=[{'isbns': ['9788400000004']}])
+            self.assertEqual(list(aa.confirmados(lector.almacen, firmas).values()), ['B000000002'])
+            otro = self.lector(tmp, lambda u: '')
+            self.assertEqual(otro.busquedas, [])  # ya buscados: hasta dentro de REBUSCAR_DIAS
+
+    def test_un_freno_devuelve_los_autores_a_la_cola(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(aa, 'SALIDA', Path(tmp) / 'autores.json'), \
+                patch.object(aa, 'BUSCADOS', Path(tmp) / 'buscados.json'):
+            lector = self.lector(tmp, lambda u: HTTPError(u, 503, 'no', None, None))
+            antes = sorted(lector.busquedas)
+            lector.turno('2026-12-25')
+            self.assertEqual(sorted(lector.busquedas), antes)
+            self.assertFalse(lector.pendiente('2026-12-25'))
 
 
 class Bucle(unittest.TestCase):

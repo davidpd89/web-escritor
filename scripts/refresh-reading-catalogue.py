@@ -1067,9 +1067,10 @@ def autores_refresh():
                                       and limite - time.monotonic() < RESERVA_PUBLICAR + RESERVA['extra'])
     # Primero las fotos de Amazon (las localizó el lector de páginas de autor): son unas decenas de descargas de
     # segundos. Al final llegaban con el plazo ya agotado por Wikidata y no entraba ninguna (22/12: 56 candidatos,
-    # 0 fotos, sin errores). Wikidata no pisa una foto puesta; con 1810 autores pendientes allí, esperar era no tenerla.
+    # 0 fotos, sin errores). 25/12: ahora son miles; van primero y con el mismo plazo, que les garantiza AUTORES_MINIMO.
+    # Wikidata no pisa una foto puesta; con 1810 autores pendientes allí, esperar era no tenerla.
     try:
-        fotos_amazon = author_photos.amazon_run(ROOT, stop=lambda: False, log=lambda m: print(m, flush=True))
+        fotos_amazon = author_photos.amazon_run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
     except Exception as exc:  # catalogo-estado ilegible no frena el resto de la pasada
         fotos_amazon = {'error': type(exc).__name__}
         print(f'::warning::Fotos de Amazon fallidas: {type(exc).__name__}: {exc}', flush=True)

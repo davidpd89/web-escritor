@@ -252,7 +252,7 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
     `planas` (amazon_fichas_planas.FichasPlanas): mientras lee las fichas sin navegador, aquí no se abre ninguna y el
     Edge queda para listados, autores e ISBN sueltos; si Amazon la frena, este bucle vuelve a leerlas."""
     records = read_json(RECORD, {})
-    listing, turno_de = False, 0
+    listing, turno_de, de_autores = False, 0, False
     deadline = time.time() + args.hours * 3600
     backoff, publishing, last, data, loaded, vistos = 0, None, '', None, 0, {}
     while time.time() < deadline:
@@ -281,8 +281,12 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
                     for libro in data.get('libros') or []:
                         for nombre in libro.get('autores') or []:
                             por_autor[nombre] = por_autor.get(nombre, 0) + 1
-                    autores.ids = amazon_autores.ids_de_autores(
-                        git('show', f'origin/main:{amazon_autores.AUTORES}', capture=True), por_autor)
+                    en_main = git('show', f'origin/main:{amazon_autores.AUTORES}', capture=True)
+                    autores.ids = amazon_autores.ids_de_autores(en_main, por_autor)
+                    if getattr(autores, 'ligero', None) is not None:
+                        from author_names import author_key
+                        con_id = {author_key(a['nombre']) for a in json.loads(en_main)['autores'] if a.get('amazon_autor_id')}
+                        autores.poner_busquedas(data.get('libros') or [], con_id, now.date().isoformat())
                 if lotes is not None:
                     lotes.poner_cola(data.get('libros') or [], now.date().isoformat())
                 if sueltos is not None:  # libros publicados sin ruta de Amazon
@@ -301,6 +305,10 @@ def loop(args, fetch=fetch_amazon_page, barredor=None, autores=None, sueltos=Non
             except OSError as exc:
                 print(f'Autores de las fichas sin guardar: {exc}', flush=True)
         today = now.date().isoformat()
+        # Las páginas de autor en tandas se turnan una a una con los lotes: 20.000 autores no esperan a que acaben.
+        de_autores = not de_autores and getattr(autores, 'ligero', None) is not None
+        if de_autores and author_turn(autores, today) is not None:
+            continue
         result = lote_turn(lotes, today)
         if result == 'lote':
             backoff = 0
@@ -710,6 +718,22 @@ def amazon_autor_ids(autores, published):
     return puestos
 
 
+def ids_por_firma(published):
+    '''{author_key: ID de Amazon} de cada firma de un libro publicado que su ficha de Amazon identifica con el mismo
+    nombre. Si dos fichas dan IDs distintos (homónimos), esa firma no entra.'''
+    from author_names import author_key
+    ids, dudosos = {}, set()
+    for book, record in published:
+        firmas = {author_key(n) for n in book.get('autores') or []}
+        for a in (record.get('ficha') or {}).get('autores_amazon') or []:
+            clave, ident = author_key(a.get('nombre') or ''), a.get('id')
+            if clave not in firmas or not isinstance(ident, str) or not re.fullmatch(r'[A-Z0-9]{10}', ident):
+                continue
+            if ids.setdefault(clave, ident) != ident:
+                dudosos.add(clave)
+    return {k: v for k, v in ids.items() if k not in dudosos}
+
+
 def saga_ficha(saga):
     '''Saga que la ficha de Amazon declara («Libro 1 de 7: Harry Potter»), limpia, o None.'''
     if not isinstance(saga, dict) or not isinstance(saga.get('nombre'), str) or not saga['nombre'].strip():
@@ -838,16 +862,28 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     autores_path = tree / 'data/reading-authors.json'
     if autores_path.exists():
         autores = read_json(autores_path, {})
+        antes_autores = json.dumps(autores, sort_keys=True)
+        # David, 25/12: todo autor de un libro publicado tiene su página, con lo que Amazon dé de él.
+        import amazon_autores
+        from author_names import author_key
+        from reading_intake_pipeline import alta_autores
+        con_amazon = {**ids_por_firma(published),
+                      **amazon_autores.confirmados(almacen_autores, amazon_autores.libros_por_firma(data['libros']))}
+        stats['authors_added'] = (alta_autores(autores, data, today.isoformat(), con_amazon=con_amazon)['altas']
+                                  if autores.get('autores') else 0)
+        for autor in autores.get('autores') or []:  # los que ya tenían ficha y se han encontrado ahora
+            if not autor.get('amazon_autor_id') and (ident := con_amazon.get(author_key(autor.get('nombre') or ''))):
+                autor['amazon_autor_id'] = ident
+                stats['author_ids_added'] += 1
         # Se suma al /e/ID de los listados (bloque de arriba): ese ya escribió el fichero que se relee aquí.
         desde_fichas = amazon_autor_ids(autores.get('autores') or [], published)
         stats['author_ids_added'] += desde_fichas
         stats['author_pages_applied'] = 0
         if almacen_autores:  # página de autor (ADR 0011, fase 4): después de los ID recién puestos
-            import amazon_autores
             por_isbn = {b['isbn13']: b['id'] for b in data['libros'] if b.get('estado') == 'publicado' and b.get('isbn13')}
             stats['author_pages_applied'] = amazon_autores.aplicar_a_autores(
                 autores.get('autores') or [], amazon_autores.datos_catalogo(almacen_autores, por_isbn))
-        if desde_fichas or stats['author_pages_applied']:  # mismo formato que la ingesta (reading_intake_fetch.write_if_changed)
+        if json.dumps(autores, sort_keys=True) != antes_autores:  # mismo formato que la ingesta (reading_intake_fetch.write_if_changed)
             autores_path.write_text(json.dumps(autores, ensure_ascii=False, indent=2, sort_keys=True) + '\n',
                                     encoding='utf-8', newline='\n')
     write_json(tree / PUBLISHED, {'nota': 'Registro por libro de la ficha de Amazon frente a lo que muestra la web; '
@@ -903,6 +939,9 @@ def publish():
                           sagas_autor=amazon_autores.sagas_por_isbn(almacen := amazon_autores._leer(amazon_autores.SALIDA, {})),
                           almacen_autores=almacen)
     print('Auditoría aplicada: ' + json.dumps(stats), flush=True)
+    # Una persona con una grafía, el mismo paso que da la carga (assemble): con una ficha por autor, un libro que lo escribe
+    # de otra forma no la enlazaba y tumbaba el contrato (25/12: «José María» y «José Maria Beneyto»).
+    subprocess.run([sys.executable, str(tree / 'scripts/normalize-reading-authors.py')], cwd=tree, check=True)
     # Solo datos, como la publicación de textos: las páginas las regenera regenerar-pr.yml en Actions tras abrir la
     # PR. Aquí se construían y comprobaban las cuatro páginas en este PC: 21/12 la publicación de las 18:12 seguía
     # sin PR a las 00:30. Los contratos de datos corren en la CI de la PR, tras regenerar.
@@ -1002,7 +1041,7 @@ def main(argv=None):
         barrido = arrancar_barrido(args, amazon_edge) if args.barrido else None
         ligero = amazon_edge.LectorLigero() if pausa_altas and args.fichas and args.planas else None
         planas = fichas_planas(ligero) if args.fichas and args.planas else None
-        lector_autores = amazon_autores.Lector(amazon_edge.lector()) if args.autores else None
+        lector_autores = amazon_autores.Lector(amazon_edge.lector(), ligero=amazon_edge.LectorLigero()) if args.autores else None
         nuevos = (amazon_fichas_completas.Nuevos(amazon_edge.lector(), LOCAL, amazon_listados.leer_fondo, amazon_listados.arbol_completo,
                                                  autores=lector_autores)
                   if args.fichas and args.nuevos and not pausa_altas else None)
@@ -1019,6 +1058,8 @@ def main(argv=None):
                 planas.terminar()
             if ligero is not None:
                 ligero.cerrar()
+            if lector_autores is not None:
+                lector_autores.ligero.cerrar()
             if barrido is not None:
                 parar, hilo = barrido
                 parar.set()

@@ -16,6 +16,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import reading_author_wikipedia as wiki  # noqa: E402
+from author_names import author_key  # noqa: E402
 from reading_intake_pipeline import alta_autores, update_authors  # noqa: E402
 
 spec = importlib.util.spec_from_file_location('enrich_autores_altas', ROOT / 'scripts/enrich-reading-authors.py')
@@ -47,15 +48,42 @@ class AltaAutores(unittest.TestCase):
                            libro(9, ['Federico Garcia Lorca']), libro(10, ['Federico Garcia Lorca']),
                            libro(11, ['Fantasma']), libro(12, ['Fantasma'], estado='retirado')]}
 
-    def test_alta_con_dos_libros_publicados_y_sin_firmas_que_no_son_personas(self):
+    def test_alta_de_todo_autor_publicado_y_sin_firmas_que_no_son_personas(self):
+        """David, 25/12: 21.700 autores de libros publicados no tenían página; antes hacían falta dos libros."""
         autores = {'autores': []}
-        stats = alta_autores(autores, self.catalogo(), HOY)
-        self.assertEqual([a['nombre'] for a in autores['autores']], ['Federico García Lorca', 'Quino'])
-        self.assertEqual(stats, {'altas': 2, 'actualizados': 0})
+        catalogo = self.catalogo()
+        catalogo['libros'] += [libro(20, ['Josep Panes (Compilador)']), libro(21, ['Lourdes Muñoz (@Lusatnam)']), libro(22, ['Autor 3000'])]
+        stats = alta_autores(autores, catalogo, HOY)
+        self.assertEqual([a['nombre'] for a in autores['autores']], ['Federico García Lorca', 'Quino', 'Autor de un libro', 'Fantasma'])
+        self.assertEqual(stats, {'altas': 4, 'actualizados': 0})
         lorca = autores['autores'][0]
         self.assertEqual(lorca['slug'], 'federico-garcia-lorca')
         # 14/12: «Federico Garcia Lorca» (sin tilde) es la misma persona: sus libros suman en la única ficha.
         self.assertEqual([f['url'] for f in lorca['fuentes']], [f'https://www.amazon.es/dp/84{n:08d}' for n in (1, 2, 9, 10)])
+
+    def test_nace_con_su_identificador_de_amazon(self):
+        autores = {'schema_version': 1, 'autores': []}
+        con_amazon = {author_key('Autor de un libro'): 'B000000009', author_key('Varios autores'): 'B000000008',
+                      author_key('Quino'): 'B000000007', author_key('Fantasma'): 'B000000006'}
+        catalogo = {'libros': [b for b in self.catalogo()['libros'] if b['id'] != 'b11']}  # Fantasma solo en uno retirado
+        self.assertEqual(alta_autores(autores, catalogo, HOY, con_amazon=con_amazon)['altas'], 3)
+        por_nombre = {a['nombre']: a for a in autores['autores']}
+        self.assertEqual(sorted(por_nombre), ['Autor de un libro', 'Federico García Lorca', 'Quino'])
+        self.assertEqual(por_nombre['Autor de un libro']['amazon_autor_id'], 'B000000009')
+        self.assertNotIn('amazon_autor_id', por_nombre['Federico García Lorca'])
+        self.assertEqual(alta_autores(autores, catalogo, '2026-12-26'), {'altas': 0, 'actualizados': 0})  # la carga no las quita
+        with tempfile.TemporaryDirectory() as tmp:
+            ruta = Path(tmp, 'a.json')
+            ruta.write_text(json.dumps(autores, ensure_ascii=False), encoding='utf-8')
+            self.assertEqual(len(builder.load_author_records(ruta)), 3)
+
+    def test_ficha_fina_fuera_del_indice_hasta_que_haya_algo_que_contar(self):
+        fina = {'slug': 'zz-un-libro', 'nombre': 'Zz Un Libro', 'tipo': 'bibliografico'}
+        self.assertTrue(builder.author_is_thin(fina, 1))
+        self.assertFalse(builder.author_is_thin(fina, 2))
+        self.assertFalse(builder.author_is_thin({**fina, 'biografia_breve': 'Vida.'}, 1))
+        with patch.dict(builder.AUTHOR_TEXTS, {'zz-un-libro': {'intro': 'x'}}):
+            self.assertFalse(builder.author_is_thin(fina, 1))
 
     def test_las_altas_pasan_el_contrato_del_builder(self):
         autores = {'schema_version': 1, 'autores': []}
@@ -63,7 +91,7 @@ class AltaAutores(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             ruta = Path(tmp, 'a.json')
             ruta.write_text(json.dumps(autores, ensure_ascii=False), encoding='utf-8')
-            self.assertEqual(len(builder.load_author_records(ruta)), 2)
+            self.assertEqual(len(builder.load_author_records(ruta)), 4)
 
     def test_iniciales_no_son_sufijo_de_sociedad(self):
         """Codex #1853: «James S.A. Corey» casaba con S.A. y se quedaba sin ficha."""
