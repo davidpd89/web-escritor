@@ -5,6 +5,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_normalizar as n  # noqa: E402
+from reading_titles import tidy_title  # noqa: E402
 
 
 class TituloLimpio(unittest.TestCase):
@@ -18,6 +19,16 @@ class TituloLimpio(unittest.TestCase):
                          'Gödel, Escher, Bach (Divulgación)')
         for titulo in ('9788490660690', 'Guía 9780000000000 de códigos'):
             self.assertEqual(n.sin_su_isbn(titulo, '9788490660690'), titulo)
+
+    def test_los_enlaces_ingleses_no_son_siglas(self):
+        for sucio, limpio in (('The legend OF zelda: Twilight princess 11', 'The legend of zelda: Twilight princess 11'),
+                              ('Make 07 the exorcist Fall IN love', 'Make 07 the exorcist Fall in love'),
+                              ('THE GOD OF TIME', 'The god of time'),
+                              ("The player who can't level UP 01: 1", "The player who can't level up 01: 1")):
+            self.assertEqual(tidy_title(sucio), limpio)
+            self.assertEqual(tidy_title(limpio), limpio)
+        for igual in ('Manual de la IA en la UE', 'Todo sobre IN SITU ediciones', 'Guía del TO'):
+            self.assertEqual(tidy_title(igual), igual)
 
     def test_signos(self):
         for sucio, limpio in (('Errancias:: Prácticas artísticas', 'Errancias: Prácticas artísticas'),

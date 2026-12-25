@@ -19,7 +19,11 @@ ARTICLE_AT_END = re.compile(r'^(.+?),\s*(el|la|los|las|lo|un|una|unos|unas)$', r
 # «Catilinarias, Las (Narrativa)». Con ARTICLE_AT_END solo se veía al final del título (24/12/2026, 50 fichas).
 ARTICULO_POSPUESTO = re.compile(r'^([^:(.,]+), (el|la|los|las|lo|un|una|unos|unas)(?=$|[:(.]| \()', re.I)
 ROMAN = re.compile(r'^(?=[ivxlc]+$)c{0,3}(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,3})$', re.I)
-SHORT_WORDS = set('de la el en un mi tu su se no lo le al es me te si ya yo ni os ha he oh ay ti da ve va'.split())
+ENLACES_INGLESES = frozenset('of in to up my by'.split())
+SHORT_WORDS = set('de la el en un mi tu su se no lo le al es me te si ya yo ni os ha he oh ay ti da ve va'.split()) | ENLACES_INGLESES
+# «The legend OF zelda», «Make 07 the exorcist Fall IN love»: se bajaron las demás palabras y estas quedaron como si
+# fueran siglas (25/12/2026, ~45 fichas). Solo entre palabras que no van gritadas.
+ENLACE_INGLES_GRITADO = re.compile(r'(?<=[a-z0-9’\'] )(OF|IN|TO|UP|MY|BY)(?= [A-Za-z0-9])(?! [A-Z]{2})')
 # «!» y «?» cierran frase solo con espacio detrás: pegados a letras son una «ñ» o una tilde perdida («Espa?a» no
 # es «Espa?A»; 15 fichas publicadas el 23/12/2026). reading_normalizar.reparar_sustitucion rehace la letra.
 SENTENCE_START = re.compile(r'(^|[.:¡¿«"(]\s*|[!?]\s+)(\w)')
@@ -214,6 +218,7 @@ def tidy_title(title, proper=None):
     names = getattr(proper, 'names', set())
     title = fix_mojibake(title).lstrip(' .,;:')  # un punto delante no es parte del título: la tarjeta lo recorta
     title = OPEN_TAIL.sub('', SELLER_NOTE.sub('', SELLER_MARKS.sub('', title)).rstrip()).rstrip() or title
+    title = ENLACE_INGLES_GRITADO.sub(lambda m: m.group(1).lower(), title)
     title = sin_campana_en_titulo(sin_traduccion_inglesa(sin_etiqueta_de_edicion(title)))
     entero = is_shouting(title)
     if entero or grita_al_inicio(title):
