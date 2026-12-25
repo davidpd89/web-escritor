@@ -6,7 +6,7 @@ Cada libro trae:
 - "corregir" (a veces): por qué se devolvió tu intento anterior.
 
 Qué responde cada bloque:
-- para_quien: a qué lector se lo recomendarías y por qué, con lo propio de este libro. Empieza por lo que más pesa: la edad en infantil, el lugar en la serie, lo que enseña un manual, cómo está contada una novela. El lector es a quien se le recomienda, no quien hace lo que hace el libro. Bien: «Interesa a estudiosos del último Lorca: el volumen reúne el drama inacabado de 1936 y…». Mal: «Estudiosos del último Lorca reúnen aquí el drama».
+- para_quien: a qué lector se lo recomendarías y por qué, con lo propio de este libro. Empieza por lo que más pesa: la edad en infantil, el lugar en la serie, lo que enseña un manual, cómo está contada una novela. El lector es a quien se le recomienda, no quien hace lo que hace el libro. Bien: «Interesa a estudiosos del último Lorca: el volumen reúne el drama inacabado de 1936 y…». Mal: «Estudiosos del último Lorca reúnen aquí el drama»; «De 9 a 12 años, Laura pasa de fan a heroína» (cuenta la trama y parece la edad de Laura).
 - lecturas_afines: compáralo con uno o dos títulos de su afines_catalogo, escritos con su título corto y sin comillas: en qué se parecen y en qué cambian para quien lee (conflicto, ambientación, tono, estructura, público). Compartir autor o género no es un parecido. Los primeros de la lista suelen ser los que compraron los mismos lectores.
 - edad_y_sensibilidad: para qué edad es y qué contenido puede resultar delicado.
 - encaje_documentado: qué tipo de lectura propone, por su premisa y su conflicto.
@@ -26,7 +26,7 @@ Cómo se escribe:
 7. Nada de descartes («encaja menos con», «quien prefiera», «la elección depende de», «frente a quien busca») ni de situaciones imaginadas («en una mochila»).
 8. No repitas en un bloque lo que ya dice otro. Páginas, encuadernación, editorial y Kindle ya se ven en la página: solo cuentan si ayudan a decidir (un cuento de 24 páginas, una novela de 900).
 9. Al nombrar un libro, su título corto: sin subtítulo, colección entre paréntesis ni número de tomo. Los autores, igual que en las evidencias.
-10. Cada bloque abre con algo propio de la obra (su asunto, su protagonista, su época, su edad), y dos libros del lote no abren igual. Se devuelve el que empiece así: {{APERTURAS_GASTADAS}}.
+10. Cada bloque abre con algo propio de la obra (su asunto, su protagonista, su época, su edad), nunca con el número de páginas, y dos libros del lote no abren igual. Se devuelve el que empiece así: {{APERTURAS_GASTADAS}}.
 
 Así suena bien: «A partir de los 9 años, quien disfruta de los misterios en el colegio tiene aquí un caso a su medida; la amenaza de encierro puede inquietar a los más sensibles.»
 Así no: «Es una novela de fantasía para lectores de fantasía.» · «Pone el acento en las citas, mientras el otro lo pone en su título.»
