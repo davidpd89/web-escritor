@@ -6,7 +6,7 @@ revisar el documento entero cada vez que cambia cualquier nodo: en
 en un móvil medio y la carga sumaba 505 ms de bloqueo (medido el 25/12/2026 con
 scripts/medir-movil.mjs). Se cambió por el atributo fijo <html data-radar-page>.
 
-- radar-convocatorias.css no puede volver a usarlos.
+- radar-convocatorias.css y v1-identity.css no pueden volver a usarlos.
 - El resto del CSS no puede tener más de los que había (trinquete: bájalo al
   quitar alguno, no lo subas).
 """
@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 # Cuántos quedaban tras quitar los del radar (25/12/2026). Solo puede bajar.
-TOPE_HAS_RAIZ = 542
+TOPE_HAS_RAIZ = 437  # 25/12: -105 de v1-identity.css (/autor)
 
 COMENTARIO = re.compile(r"/\*.*?\*/", re.S)
 SUJETO_RAIZ = re.compile(r"^\s*(?:html[^\s>+~]*\s+)?(?:html|body)[^\s>+~,]*:has\(")
@@ -59,6 +59,15 @@ def test_radar_marca_html_estatica():
     if pagina.exists():
         etiqueta = re.search(r"<html\b[^>]*>", pagina.read_text(encoding="utf-8")).group(0)
         assert "data-radar-page" in etiqueta
+
+
+def test_autor_sin_has_raiz():
+    """/autor: html:has(link[rel=canonical]) costaba 18-27 ms por escritura del DOM."""
+    css = (ASSETS / "v1-identity.css").read_text(encoding="utf-8")
+    assert has_raiz(css) == []
+    assert "[data-autor-page]:is(html[data-autor-page])" in css
+    etiqueta = re.search(r"<html\b[^>]*>", (ROOT / "autor.html").read_text(encoding="utf-8")).group(0)
+    assert "data-autor-page" in etiqueta
 
 
 def test_trinquete_has_raiz():
