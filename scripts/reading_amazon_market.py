@@ -1791,7 +1791,8 @@ def ficha_disponibilidad(formatos,buybox):
 
 def ficha_histograma(filas):
     """{'5': %, …, '1': %} de las filas del histograma («5 estrellas 72%», «El 72 por ciento de las reseñas tienen 5
-    estrellas»). Solo si salen las cinco y suman ~100: un histograma a medias no dice nada."""
+    estrellas»). Amazon no pinta las filas al 0 % (25/12: 13 de 20 fichas con histograma traían 4 filas o menos que
+    suman 100): la que falta es 0. Solo si lo leído suma ~100; si no, el histograma está a medias y no dice nada."""
     out={}
     for fila in filas or []:
         if not isinstance(fila,str):
@@ -1800,7 +1801,7 @@ def ficha_histograma(filas):
         pct=re.search(r'(?<!\d)(\d{1,3})\s*(?:%|por\s*ciento)',fila,re.I)
         if estrella and pct and int(pct.group(1))<=100:
             out.setdefault(estrella.group(1),int(pct.group(1)))
-    return {k:out[k] for k in '54321'} if len(out)==5 and 95<=sum(out.values())<=105 else {}
+    return {k:out.get(k,0) for k in '54321'} if out and 95<=sum(out.values())<=105 else {}
 
 
 def ficha_segunda_mano(texto):
