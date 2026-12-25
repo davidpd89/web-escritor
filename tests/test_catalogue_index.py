@@ -136,6 +136,8 @@ class CatalogueIndexTest(unittest.TestCase):
         rows[3][0] = 'propio-libro'
         rows[4][6] = ''
         rows[4][0] = 'isbn-'
+        # Una columna nueva del índice (la de sagas, #3141) no deja la muestra corta: el resto va vacío.
+        rows = [r + [''] * (len(builder.CATALOGUE_INDEX_COLS) - len(r)) for r in rows]
         packed = json.loads(json.dumps(builder.encode_catalogue_index(rows, 'abc')))
         self.assertEqual(builder.decode_catalogue_index(packed), rows)
         self.assertIn('group', packed['dict'])
