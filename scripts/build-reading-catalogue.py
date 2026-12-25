@@ -6123,11 +6123,11 @@ def render_saga(saga, data, template):
     first = saga['entregas'][0]
     facts += ('<p>Para empezar por el principio: «' + esc(display_title(first['libro']['titulo'])) + '» (libro 1).</p>' if first['numero'] == 1
               else '<p>La primera entrega de la saga que está en el catálogo es «' + esc(display_title(first['libro']['titulo'])) + '» (libro ' + str(first['numero']) + ').</p>')
-    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">' + esc(name) + '</li></ol></nav>'
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="' + SAGAS_BASE + '">Sagas</a></li><li aria-current="page">' + esc(name) + '</li></ol></nav>'
             '<header class="catalogue-author-hero"><p class="eyebrow">Sagas · Libros recomendados</p><h1>' + esc(heading) + '</h1><p>' + esc(summary) + '</p></header>'
             '<section aria-labelledby="saga-orden"><h2 id="saga-orden">Orden de lectura de ' + esc(name) + '</h2>' + facts
             + '<ol class="catalogue-author-books">' + _book_items(shown, notes, anchor) + '</ol></section>'
-            '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
+            '<div class="catalogue-end"><a class="text-action" href="' + SAGAS_BASE + '">Todas las sagas</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
     item_list = {'@type': 'ItemList', '@id': canonical + '#orden', 'name': 'Orden de lectura de ' + name, 'itemListOrder': 'https://schema.org/ItemListOrderAscending',
                  'numberOfItems': count,
                  'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(shown)]}
@@ -6137,8 +6137,34 @@ def render_saga(saga, data, template):
                    **({'author': [{'@type': 'Person', 'name': a, **({'url': SITE + author_url(profiles[a])} if a in profiles else {})} for a in authors]} if authors else {})},
          'dateModified': max(b['fecha_actualizacion'] for b in shown), 'mainEntity': {'@id': canonical + '#orden'}},
         item_list,
-        _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), (name, saga_url(saga))])]}
+        _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Sagas', SAGAS_BASE), (name, saga_url(saga))])]}
     return render_detail_page(template, main, canonical, title, meta_summary, schema, shown[0])
+
+
+def render_sagas_index(sagas, data, template):
+    """Índice /recomendaciones/sagas/, con el formato del de categorías: cada saga con página, sus autores y cuántos
+    libros tiene en el catálogo, por orden alfabético (sin el artículo inicial)."""
+    canonical = SITE + SAGAS_BASE
+    profiles = author_index(author_records())
+    shown = sorted(sagas, key=lambda s: (re.sub(r'^(?:el|la|los|las) ', '', _saga_name_key(s['nombre'])), s['slug']))
+
+    def item(s):
+        authors = [a for a in s['autores'] if a not in COLLECTIVE_AUTHORS][:3]
+        by = _spanish_list(['<a href="' + author_url(profiles[a]) + '">' + esc(a) + '</a>' if a in profiles else esc(a) for a in authors]) if authors else ''
+        return '<li><a href="' + saga_url(s) + '">' + esc(s['nombre']) + '</a>' + (', de ' + by if by else '') + ' (' + str(len(s['entregas'])) + ' libros)</li>'
+    summary = (miles(len(shown)) + ' sagas y series de libros en castellano con su orden de lectura: qué libro va primero, '
+               'los que siguen, y la edición, la fecha y el precio de cada uno.')
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Sagas</li></ol></nav>'
+            '<header class="catalogue-author-hero"><p class="eyebrow">Libros recomendados</p><h1>Sagas de libros en orden de lectura</h1><p>' + esc(summary) + '</p></header>'
+            '<section aria-labelledby="sagas-lista"><h2 id="sagas-lista">Todas las sagas</h2><ul class="directory-list">' + ''.join(map(item, shown)) + '</ul></section>'
+            '<div class="catalogue-end"><a class="text-action" href="' + WEEK_URL + '">Libros que salen esta semana</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
+    schema = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': 'Sagas de libros en orden de lectura', 'description': summary, 'inLanguage': 'es',
+         'dateModified': max(x['libro']['fecha_actualizacion'] for s in shown for x in s['entregas']), 'mainEntity': {'@id': canonical + '#sagas'}},
+        {'@type': 'ItemList', '@id': canonical + '#sagas', 'name': 'Sagas de libros', 'numberOfItems': len(shown),
+         'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + saga_url(s), 'name': s['nombre']} for i, s in enumerate(shown)]},
+        _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Sagas', SAGAS_BASE)])]}
+    return render_detail_page(template, main, canonical, 'Sagas de libros en orden de lectura | David Porto Díaz', summary, schema)
 
 
 def saga_registry_entries(sagas):
@@ -6147,7 +6173,10 @@ def saga_registry_entries(sagas):
     return [{'id': 'reading-saga-' + s['slug'], 'url': saga_url(s), 'label': 'Saga ' + s['nombre'] + ': orden de lectura', 'shortLabel': s['nombre'],
              'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub',
              'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': saga_url(s).lstrip('/') + 'index.html'}
-            for s in sagas if len(s['entregas']) >= SAGA_MIN_ENTRIES]
+            for s in sagas if len(s['entregas']) >= SAGA_MIN_ENTRIES] + ([
+            {'id': 'reading-index-sagas', 'url': SAGAS_BASE, 'label': 'Sagas de libros en orden de lectura', 'shortLabel': 'Sagas', 'type': 'article',
+             'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary',
+             'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': SAGAS_BASE.lstrip('/') + 'index.html'}] if sagas else [])
 
 
 def saga_redirect():
@@ -7377,7 +7406,7 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1, publi
     view_links = '<li><a href="' + WEEK_URL + '">Libros que salen esta semana</a></li>' + ''.join('<li><a href="' + FORMAT_PAGES[f]['url'] + '">' + esc(FORMAT_PAGES[f]['title']) + '</a></li>' for f in FORMAT_PAGES if format_page_books(books, f))
     block += '<details class="directory-reading-books"><summary>Ver novedades y formatos</summary><ul class="directory-list">' + view_links + '</ul></details>'
     if sagas:
-        block += '<details class="directory-reading-books"><summary>Ver sagas y su orden de lectura</summary><ul class="directory-list">' + ''.join(f'<li><a href="{saga_url(s)}">{esc(s["nombre"])}</a></li>' for s in sagas) + '</ul></details>'
+        block += '<details class="directory-reading-books"><summary>Ver sagas y su orden de lectura</summary><ul class="directory-list"><li><a href="' + SAGAS_BASE + '">Todas las sagas</a></li>' + ''.join(f'<li><a href="{saga_url(s)}">{esc(s["nombre"])}</a></li>' for s in sagas) + '</ul></details>'
     if categories:
         block += ('<details class="directory-reading-books"><summary>Ver categorías de libros</summary><ul class="directory-list"><li><a href="' + CATEGORIES_BASE + '">Libros por categoría</a></li>'
                   + ''.join(f'<li><a href="{c["link"]}">{esc(c["title"])}</a></li>' for c in categories) + '</ul></details>')
@@ -7495,6 +7524,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     sagas = amazon_sagas(data)
     for saga in sagas:
         outputs[saga_url(saga).lstrip('/') + 'index.html'] = render_saga(saga, data, template)
+    if sagas:
+        outputs[SAGAS_BASE.lstrip('/') + 'index.html'] = render_sagas_index(sagas, data, template)
     # Una saga que baja de SAGA_MIN_ENTRIES deja de tener página: noindex y vuelta al catálogo, como los géneros.
     for stale in (root / SAGAS_BASE.strip('/')).glob('*/index.html'):
         if stale.relative_to(root).as_posix() not in outputs:

@@ -117,6 +117,19 @@ class PaginasSagaTest(unittest.TestCase):
         self.assertIn('Saga de Mar M. G. La numeración', re.sub(r'<[^>]+>', '', html))
         self.assertNotIn('..', re.sub(r'<[^>]+>', '', html).replace('...', ''))
 
+    def test_el_indice_lista_todas_las_sagas_con_pagina(self):
+        """25/12: 75 páginas de saga y ninguna que las reuniera; /recomendaciones/sagas/ daba 404."""
+        books, data = self.catalogue()
+        sagas = builder.amazon_sagas(data)
+        html = builder.render_sagas_index(sagas, data, self.template)
+        urls = [i['url'].removeprefix(builder.SITE) for i in self.item_list(html)['itemListElement']]
+        self.assertEqual(sorted(urls), sorted(map(builder.saga_url, sagas)))
+        self.assertEqual(re.findall(r'<li><a href="(/recomendaciones/sagas/[^"]+/)">', html), urls)
+        self.assertIn('(3 libros)', html)
+        self.assertIn(builder.SAGAS_BASE, [e['url'] for e in builder.saga_registry_entries(sagas)])
+        self.assertEqual(builder.saga_registry_entries([]), [])
+        self.assertIn('href="' + builder.SAGAS_BASE + '">Sagas</a>', builder.render_saga(sagas[0], data, self.template))
+
     def item_list(self, html):
         graphs = [json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)]
         return next(n for g in graphs for n in g.get('@graph', [g]) if n.get('@type') == 'ItemList')
@@ -191,6 +204,7 @@ class PaginasSagaTest(unittest.TestCase):
         publisher = importlib.util.module_from_spec(refresh)
         refresh.loader.exec_module(publisher)
         self.assertTrue(publisher.allowed_path('recomendaciones/sagas/el-faro/index.html'))
+        self.assertTrue(publisher.allowed_path('recomendaciones/sagas/index.html'))
 
     def test_revision_25_12_hueco_por_titulo_subserie_pack_y_grafia(self):
         """Revisión de sagas (25/12/2026): un tomo del catálogo sin serie de Amazon cuyo título dice la serie y un

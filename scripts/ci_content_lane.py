@@ -90,6 +90,7 @@ CONTENT_GLOBS = (
     'recomendaciones/editoriales/*/index.html',
     'recomendaciones/editoriales/pagina/*/index.html',
     'recomendaciones/editoriales/*/pagina/*/index.html',
+    'recomendaciones/sagas/index.html',
     'recomendaciones/sagas/*/index.html',
     'recomendaciones/parecidos/*/index.html',
     'recomendaciones/categorias/index.html',
