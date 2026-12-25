@@ -938,8 +938,26 @@ def human_dates(text):
     return IDIOMA_EN_CODIGO.sub(lambda m: m.group(1) + ' castellano', ISO_DATE.sub(long, text))
 
 
+# Descripción base de la carga («X, de Y. Edición de Z en castellano, en tapa blanda…»). Repaso de lector 25/12/2026:
+# repetía el título crudo de Amazon que el h1 ya limpia («Nacemos para florecer…: 1 (En órbita)», 10.802 fichas) y el
+# sello con razón social o nombre largo que la ficha ya da limpio («Palmito Books, S.l.», «Editorial Kairós SA»,
+# 2.018). Y la materia con preposición se leía «la incluye en para padres» / «en de 0 a 3 años» (8).
+BASE_EDICION = re.compile(r'(?:^|(?<=\. ))Edición de (.+?)(?= en [a-záéíóúñ]+, en )')
+BASE_MATERIA_PREPOSICION = re.compile(r'\bLa editorial la incluye en ((?:para|de) [^.]+)\.')
+
+
+@functools.lru_cache(maxsize=1 << 16)
+def base_description(text, titulo, editorial):
+    if titulo:
+        text = cita_limpia(text, [titulo])
+    if editorial and (key := publisher_key(editorial)):
+        text = BASE_EDICION.sub(lambda m: 'Edición de ' + (editorial if publisher_key(m[1]) == key else m[1]), text, count=1)
+    return BASE_MATERIA_PREPOSICION.sub(lambda m: f'La editorial la incluye en su sección «{m[1]}».', text)
+
+
 def synopsis(b):
-    return human_dates(strip_shouting(' '.join(decode_text_entities(b.get('sinopsis_breve') or b['descripcion_breve']).split())))
+    text = b.get('sinopsis_breve') or base_description(b['descripcion_breve'], b.get('titulo') or '', b.get('editorial') or '')
+    return human_dates(strip_shouting(' '.join(decode_text_entities(text).split())))
 
 
 def clip(text, limit):
