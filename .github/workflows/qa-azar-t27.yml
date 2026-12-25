@@ -1,0 +1,41 @@
+name: QA azar t27 (temporal)
+
+on:
+  push:
+    branches: ['qa/azar-t27']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  recorrido:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        navegador: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps ${{ matrix.navegador }}
+      - name: Recorrido de lector (320, 390, 768, 1024, 1366)
+        shell: bash
+        run: node qa/recorrido-lector-t27.mjs ${{ matrix.navegador }} https://davidportodiaz.com 320,390,768,1024,1366 qa-artifacts/t27-${{ matrix.navegador }}.json 2>&1 | tee t27-${{ matrix.navegador }}.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: t27-${{ matrix.navegador }}
+          path: |
+            t27-*.log
+            qa-artifacts/t27-*.json
