@@ -264,7 +264,9 @@ with tempfile.TemporaryDirectory() as tmp:
     # Señales editoriales (SEO P1, 12/12): fecha real del precio, método y afiliación; sin fecha no se afirma ninguna.
     assert m.fecha_es('2026-12-12') == '12 de diciembre de 2026' and m.fecha_es('basura') == ''
     con_fecha = m.editorial_signals({'id': 'x', 'pvp_fecha_verificacion': '2026-10-21'})
-    assert '21 de octubre de 2026' in con_fecha and 'rel="sponsored"' in con_fecha and '#afiliacion' in con_fecha
+    # 25/12 (#2996): el aviso visible ya no muestra «rel="sponsored"» (jerga); basta «de afiliado» y el enlace a la política.
+    assert '21 de octubre de 2026' in con_fecha and 'de afiliado' in con_fecha and '#afiliacion' in con_fecha
+    assert 'rel="sponsored"' not in con_fecha, con_fecha
     sin_fecha = m.editorial_signals({'id': 'y'})
     assert 'comprobado por última vez' not in sin_fecha and 'No mostramos precio actualizado' in sin_fecha
 print('PASS catálogo: validación, estados, duplicados, metadatos, afiliación y HTML estático.')
