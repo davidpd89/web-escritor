@@ -26,6 +26,25 @@ class AllowedPath(unittest.TestCase):
                 self.assertFalse(mod.allowed_path(path))
 
 
+class PublicaSinEsperar(unittest.TestCase):
+    def test_abre_la_pr_con_auto_merge_y_no_espera_a_su_ci(self):
+        """Del 08/12 al 25/12 todas las sincronizaciones acabaron en rojo esperando a la CI de su propia PR."""
+        import subprocess
+        from unittest import mock
+        with (mock.patch.object(mod.git_estado, 'rutas', side_effect=[[], ['data/atlas/directory.json']]),
+              mock.patch.object(mod.git_estado, 'preparar'), mock.patch.object(mod, 'command'),
+              mock.patch.object(mod.gh_listas, 'lista', return_value=[]),
+              mock.patch.object(mod.publication, 'fresh_branch', side_effect=lambda prefijo, cwd: prefijo + '1'),
+              mock.patch.object(mod.publication, 'publish_generated') as espera,
+              mock.patch.object(mod.radar_abrir_pr, 'abrir_y_terminar') as abre,
+              mock.patch.object(subprocess, 'check_output', return_value=' M data/atlas/directory.json')):
+            mod.refresh(publish=True)
+        espera.assert_not_called()
+        self.assertRegex(abre.call_args[0][0], mod.BRANCH_RE)
+        flujo = (ROOT / '.github/workflows/atlas-directory-sync.yml').read_text(encoding='utf-8')
+        self.assertIn('REPARADOR_APP_PRIVATE_KEY', flujo)  # sin la App la PR no lanza CI y no se fusionaría nunca
+
+
 class ArbolYaTocado(unittest.TestCase):
     def test_lo_que_dejo_la_materializacion_no_impide_publicar_ni_se_publica(self):
         """24/12 (run 51679110718): el job deja generados tocados y «exige un checkout limpio» impedía publicar siempre."""

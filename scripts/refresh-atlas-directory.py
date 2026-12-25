@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos ta
 import git_estado
 import ci_checks
 import gh_listas
-import push_rama
+import radar_abrir_pr
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('publication', ROOT / 'scripts/publish-radar-refresh.py')
@@ -54,7 +54,7 @@ def refresh(*, publish=False):
         failed = bool(ci_checks.rojos(info.get('statusCheckRollup'), publication.required_contexts(),
                                       rojo={'FAILURE', 'TIMED_OUT', 'ERROR'}))
         stale = info.get('mergeStateStatus') in {'DIRTY', 'BEHIND'} or failed
-        by_bot = info['author'].get('is_bot') and info['author'].get('login') == 'app/github-actions'
+        by_bot = bool(info['author'].get('is_bot'))  # la App, o github-actions en las de antes
         if not (stale and by_bot):
             print('Carga pendiente conservada: ' + branch)
             return
@@ -95,25 +95,17 @@ def refresh(*, publish=False):
     command('git', 'config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com')
     command('git', 'switch', '-c', branch)
     command('git', 'commit', '-m', 'Actualizar el directorio del Atlas ' + day)
-    push_rama.empujar(branch, cwd=ROOT)  # aguanta que main cambie un workflow tras el checkout
-    body = ROOT / '.ci/atlas-directory-pr-body.md'
-    body.parent.mkdir(parents=True, exist_ok=True)
-    body.write_text('Actualiza el directorio del Atlas literario con lugares de Wikidata (datos CC0): librerías, bibliotecas, '
-                    'museos y casas de escritores con web oficial HTTPS, coordenadas y notoriedad mínima.\n\n'
-                    'No crea relaciones obra-lugar ni fichas editoriales. Se ejecutan las pruebas reales del commit y las reglas '
-                    'de main antes de fusionar; después se despliega y se comprueba producción.\n', encoding='utf-8')
-    publication.gh('pr', 'create', '--base', 'main', '--head', branch, '--title', 'Actualizar el directorio del Atlas ' + day,
-                   '--body-file', str(body))
-    publication.publish_generated(branch, allowed_path, publication.WORKFLOWS, deploy_before=True,
-                                  ceder_a=publication.CARGA)
+    # 25/12: aquí se esperaba a toda la CI de la PR; agotaba el plazo y el flujo acababa en rojo cada semana desde el 08/12.
+    radar_abrir_pr.abrir_y_terminar(
+        branch, 'Actualizar el directorio del Atlas ' + day,
+        'Actualiza el directorio del Atlas literario con lugares de Wikidata (datos CC0): librerías, bibliotecas, museos y '
+        'casas de escritores con web oficial HTTPS, coordenadas y notoriedad mínima.\n\n'
+        'No crea relaciones obra-lugar ni fichas editoriales. El auto-merge la fusiona cuando pasen las comprobaciones '
+        'obligatorias; si no llega a entrar, la siguiente sincronización la cierra y la regenera.\n', publicador=publication)
 
 
 def main(publish):
-    try:
-        refresh(publish=publish)
-    except publication.StaleMerge as exc:
-        print(exc, flush=True)
-        sys.exit(publication.STALE_EXIT_CODE)
+    refresh(publish=publish)
 
 
 if __name__ == '__main__':

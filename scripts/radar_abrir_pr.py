@@ -34,6 +34,15 @@ def cargar(nombre, fichero):
 def abrir(branch, today, *, publicador=None, run=subprocess.run, dormir=time.sleep):
     if not RAMA.fullmatch(branch):
         raise ValueError('Solo se aceptan ramas automation/radar-clock-*')
+    titulo = f'chore(resources): refresh radar clock {today}'
+    cuerpo = (f'Actualización automática del radar al día civil de Madrid `{today}`. Solo artefactos deterministas permitidos. '
+              'La abre la App para que lance su CI; el auto-merge la fusiona cuando pasen las comprobaciones obligatorias. '
+              'Si main avanza, la actualiza el controlador de fusión; si otra regeneración la sustituye, se cierra sola.')
+    return abrir_y_terminar(branch, titulo, cuerpo, publicador=publicador, run=run, dormir=dormir)
+
+
+def abrir_y_terminar(branch, titulo, cuerpo, *, publicador=None, run=subprocess.run, dormir=time.sleep):
+    """Empuja la rama, abre la PR con la App, deja el auto-merge y vuelve. La comparten el radar y el Atlas."""
     pub = publicador or cargar('publish_radar_refresh', 'publish-radar-refresh.py')
     env = pub.app_env()
     if env is None:
@@ -41,10 +50,6 @@ def abrir(branch, today, *, publicador=None, run=subprocess.run, dormir=time.sle
                            'no se empuja nada')
     # Mismo orden que antes: rama, PR; solo cambia que aquí se acaba.
     subprocess.run([sys.executable, str(HERE / 'push_rama.py'), branch], check=True)
-    titulo = f'chore(resources): refresh radar clock {today}'
-    cuerpo = (f'Actualización automática del radar al día civil de Madrid `{today}`. Solo artefactos deterministas permitidos. '
-              'La abre la App para que lance su CI; el auto-merge la fusiona cuando pasen las comprobaciones obligatorias. '
-              'Si main avanza, la actualiza el controlador de fusión; si otra regeneración la sustituye, se cierra sola.')
     url = pub.gh('pr', 'create', '--base', 'main', '--head', branch, '--title', titulo, '--body', cuerpo)
     print(f'PR abierta: {url}', flush=True)
     ultimo = ''

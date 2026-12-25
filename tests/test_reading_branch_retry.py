@@ -211,7 +211,7 @@ class TextsYieldTests(unittest.TestCase):
 
 class WorkflowRetryContractTests(unittest.TestCase):
     def test_retry_resets_to_latest_main_and_is_bounded(self):
-        for rel in ('.github/workflows/reading-catalogue-sync.yml', '.github/workflows/atlas-directory-sync.yml'):
+        for rel in ('.github/workflows/reading-catalogue-sync.yml',):  # el Atlas ya no espera a su CI (25/12)
             source = (ROOT / rel).read_text(encoding='utf-8')
             self.assertRegex(source, r'for attempt in 1 2\b', rel)
             self.assertIn('-ne 75', source, rel)
