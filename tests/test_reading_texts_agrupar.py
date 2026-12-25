@@ -148,13 +148,13 @@ class AgruparTest(unittest.TestCase):
             rt.main(['prompt', '--agrupar-autor', '--batch', '2'])
             self.assertEqual([b['id'] for b in build.call_args.args[0]], ['1', '3'])
 
-    def test_control_extra_solo_en_lotes_grandes_sin_cambiar_el_contrato(self):
-        payloads = [{'id': str(i), 'afines_ids': []} for i in range(20)]
-        small = rt.build_prompt(payloads[:5])
+    def test_el_repaso_va_detras_de_los_libros_sin_cambiar_el_contrato(self):
+        payloads = [{'id': str(i), 'afines_ids': [], 'modulos_permitidos': [{'modulo': 'para_quien'}]} for i in range(20)]
+        repaso = 'Antes de responder, repasa cada bloque de cada libro'
+        self.assertNotIn(repaso, rt.build_prompt(payloads[:1]))
         large = rt.build_prompt(payloads)
-        self.assertFalse(small.startswith('Control del lote grande'))
-        self.assertTrue(large.startswith('Control del lote grande'))
-        self.assertIn('como_se_utiliza solo si figura en esa lista', large)
+        self.assertGreater(large.index(repaso), large.index('"id": "19"'))
+        self.assertIn('¿Usa solo sus modulos_permitidos', large)
         self.assertIn('su propio afines_catalogo', large)
         self.assertEqual(rt.VERSION, 3)  # ninguna ficha vigente queda invalidada
 
