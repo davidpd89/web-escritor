@@ -44,6 +44,9 @@ for book in catalogue['libros']:
         # Igual que purchase_formats: un formato hermano sin precio de la API se busca en Amazon, no se enlaza.
         if not option.get('precio_centimos') and option.get('formato') != book.get('formato_edicion'):
             continue
+        # El bolsillo solo se enseña con precio (format_box): sin él no hay fila, aunque sea la propia edición.
+        if option.get('formato') == 'bolsillo' and not option.get('precio_centimos'):
+            continue
         checked += 1
         expected = option['url']
         parsed = urlsplit(expected)
