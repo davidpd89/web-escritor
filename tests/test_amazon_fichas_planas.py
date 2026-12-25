@@ -1,0 +1,119 @@
+"""Fichas de Amazon sin navegador: el extractor da lo mismo sobre el HTML plano (amazon_plano) y el hilo que las lee
+(amazon_fichas_planas) cede al Edge cuando Amazon frena, sin perder ni repetir libros."""
+import shutil
+import sys
+import threading
+import time
+import unittest
+from datetime import datetime
+from pathlib import Path
+from urllib.error import HTTPError
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import amazon_fichas_planas as planas  # noqa: E402
+import amazon_plano  # noqa: E402
+from reading_amazon_market import audit_book, edge_extract, page_cover_url  # noqa: E402
+
+FICHA = '''<html><head><title>Libro de prueba : Gómez, Ana: Amazon.es: Libros</title></head><body>
+<span id="productTitle"> Libro de prueba </span>
+<img alt="x" src="https://m.media-amazon.com/images/I/31peque._SY445_.jpg" data-old-hires="https://m.media-amazon.com/images/I/71grande._SL1500_.jpg" id="landingImage" data-a-dynamic-image="{&quot;https://m.media-amazon.com/images/I/71grande._SY342_.jpg&quot;:[342,225]}">
+<div id="tmmSwatches"><ul>
+  <li class="swatchElement"><a href="/dp/B0KINDLE01"><span class="slot-title">Versión Kindle</span></a></li>
+  <li class="swatchElement selected"><a href="/dp/8412818067"><span class="slot-title">Tapa blanda</span></a></li></ul></div>
+<div id="detailBullets_feature_div"><ul>
+  <li><span>Idioma &rlm; : &lrm;</span> <span>Español</span></li>
+  <li><span>Longitud de impresión &rlm; : &lrm;</span> <span>176 páginas</span></li>
+  <li><span>Opiniones de los clientes &rlm; : &lrm;</span> <span>5,0 de 5</span><script>P.when('A').execute(1)</script></li></ul></div>
+</body></html>'''
+
+
+@unittest.skipUnless(shutil.which('node') and amazon_plano.carpeta_modulos(), 'sin node o cheerio')
+class PlanoTest(unittest.TestCase):
+    def test_da_el_mismo_bloque_que_el_navegador(self):
+        documento = amazon_plano.fetch('https://www.amazon.es/dp/8412818067', pedir=lambda url: FICHA)
+        datos = edge_extract(documento)
+        self.assertEqual([f['asin'] for f in datos['formatos']], ['B0KINDLE01', '8412818067'])
+        self.assertEqual((datos['detalles']['Idioma'], datos['detalles']['Longitud de impresión']), ('Español', '176 páginas'))
+        self.assertEqual(datos['detalles']['Opiniones de los clientes'], '5,0 de 5')  # sin el código de al lado
+        self.assertEqual((datos['titulo'], datos['portada']), ('Libro de prueba', '71grande'))
+
+    def test_la_portada_es_la_grande(self):
+        self.assertEqual(page_cover_url(amazon_plano.portada_grande(FICHA)), 'https://m.media-amazon.com/images/I/71grande.jpg')
+        self.assertEqual(amazon_plano.portada_grande('<img id="landingImage" src="x.jpg">'), '<img id="landingImage" src="x.jpg">')
+
+    def test_audit_book_no_nota_la_diferencia(self):
+        libro = {'id': 'isbn-9788412818062', 'isbn13': '9788412818062', 'titulo': 'Libro de prueba', 'formatos_compra': []}
+        registro = audit_book(libro, lambda url: amazon_plano.fetch(url, pedir=lambda _u: FICHA), '2026-12-25')
+        self.assertEqual((registro['estado'], registro['amazon']), ('ok', {'tapa-blanda': '8412818067', 'ebook': 'B0KINDLE01'}))
+        self.assertEqual(registro['ficha']['paginas'], 176)
+
+    def test_una_pagina_que_no_existe_es_404(self):
+        with self.assertRaises(HTTPError):
+            amazon_plano.con_bloque('<title>Página no encontrada</title>', 'https://www.amazon.es/dp/X')
+
+
+class HiloTest(unittest.TestCase):
+    def crear(self, leer, cola, registro=None, espera=(0.01, 0.01)):
+        self.guardado = {}
+        f = planas.FichasPlanas(leer, lambda data, vistos, ahora: [b for b in cola if b['id'] not in vistos],
+                                lambda: dict(registro or {}), self.guardado.update, ZoneInfo('Europe/Madrid'), espera=espera)
+        self.addCleanup(f.terminar)
+        return f
+
+    def esperar(self, condicion):
+        limite = time.monotonic() + 5
+        while not condicion() and time.monotonic() < limite:
+            time.sleep(0.01)
+        self.assertTrue(condicion())
+
+    def test_lee_la_cola_entera_y_entrega_las_fichas(self):
+        f = self.crear(lambda b, dia: {'estado': 'ok', 'fecha': dia, 'asin': b['id']}, [{'id': 'a'}, {'id': 'b'}])
+        f.actualizar({}, {})
+        self.esperar(lambda: f.leidas == 2)
+        f.terminar()
+        self.assertEqual([r['asin'] for r in f.leidas_sin_recoger()], ['a', 'b'])
+        self.assertEqual(sorted(self.guardado), ['a', 'b'])
+
+    def test_si_amazon_frena_cede_al_edge_y_reintenta_el_mismo_libro(self):
+        pedidos, seguir = [], threading.Event()
+
+        def leer(b, dia):
+            pedidos.append(b['id'])
+            return None if len(pedidos) == 1 else {'estado': 'http_503', 'fecha': dia} if len(pedidos) == 2 else {'estado': 'ok', 'fecha': dia}
+        f = self.crear(leer, [{'id': 'a'}, {'id': 'b'}], espera=(0.2, 0.2))
+        f.actualizar({}, {})
+        self.esperar(lambda: len(pedidos) == 1 and not f.activa)
+        self.esperar(lambda: f.leidas == 2)
+        self.assertEqual(pedidos, ['a', 'a', 'a', 'b'])
+        self.assertEqual({r['estado'] for r in f.vistas().values()}, {'ok'})
+        seguir.set()
+
+    def test_un_fallo_raro_no_para_la_cola(self):
+        def leer(b, dia):
+            if b['id'] == 'a':
+                raise ValueError('ficha rara')
+            return {'estado': 'ok', 'fecha': dia}
+        f = self.crear(leer, [{'id': 'a'}, {'id': 'b'}])
+        f.actualizar({}, {})
+        self.esperar(lambda: f.leidas == 1)
+        self.assertEqual(sorted(f.vistas()), ['b'])
+
+    def test_lo_ya_publicado_queda_en_resumen_y_no_se_vuelve_a_publicar(self):
+        registro = {'a': {'fecha': '2026-12-20', 'estado': 'ok', 'asin': 'X', 'sinopsis_v': 2, 'precios_v': 2, 'ficha': {'paginas': 9}},
+                    'b': {'fecha': '2026-12-21', 'estado': 'ok', 'asin': 'Y'}}
+        f = self.crear(None, [], registro)
+        f.actualizar({}, {'a': {'fecha': '2026-12-20'}, 'b': {'fecha': '2026-12-01'}})
+        vistas = f.vistas()
+        self.assertEqual(vistas['a'], {'fecha': '2026-12-20', 'estado': 'ok', 'asin': 'X', 'sinopsis_v': 2, 'precios_v': 2, 'resumen': True})
+        self.assertEqual(sorted(planas.publicables(vistas)), ['b'])
+
+    def test_manda_la_ficha_mas_reciente_y_a_igual_fecha_la_del_edge(self):
+        plano = {'a': {'fecha': '2026-12-25', 'de': 'plano'}, 'b': {'fecha': '2026-12-25', 'de': 'plano'}}
+        edge = {'a': {'fecha': '2026-12-25', 'de': 'edge'}, 'b': {'fecha': '2026-12-20', 'de': 'edge'}}
+        self.assertEqual({i: r['de'] for i, r in planas.mas_reciente(plano, edge).items()}, {'a': 'edge', 'b': 'plano'})
+
+
+if __name__ == '__main__':
+    unittest.main()

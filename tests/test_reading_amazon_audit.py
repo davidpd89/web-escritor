@@ -374,7 +374,7 @@ class PublishOnlyData(unittest.TestCase):
         stats = dict.fromkeys(['formats_added', 'covers_replaced', 'synopses_added', 'ages_added', 'pvps_added'], 1)
         with tempfile.TemporaryDirectory() as tmp, \
                 mock.patch.object(audit, 'LOCAL', Path(tmp)), \
-                mock.patch.object(audit, 'read_json', side_effect=lambda p, d=None: {'x': {}} if p == audit.RECORD else {'amazon_partner_tag': 't'}), \
+                mock.patch.object(audit, 'read_json', side_effect=lambda p, d=None: {'x': {}} if p == audit.RECORD else {} if p == audit.RECORD_PLANO else {'amazon_partner_tag': 't'}), \
                 mock.patch.object(audit.amazon_listados_aplicar, 'filas_locales', return_value={}), \
                 mock.patch.object(audit.amazon_listados_aplicar, 'arbol_local', return_value={}), \
                 mock.patch.object(audit, 'load_module', side_effect=lambda name, rel: modules[name]), \

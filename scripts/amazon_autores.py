@@ -231,6 +231,16 @@ class Lector:
         _escribir(SALIDA, self.almacen)
         return nuevos
 
+    def de_fichas(self, records, hoy):
+        """Como `de_ficha` con varias a la vez: el almacén (15 MB) se escribe una sola vez."""
+        con_autor = [r for r in records if r.get('asin') and (r.get('ficha') or {}).get('autores_amazon')]
+        nuevos = [n for r in con_autor for n in
+                  de_ficha(self.almacen, r['ficha']['autores_amazon'], f"https://www.amazon.es/dp/{r['asin']}", hoy)]
+        if con_autor:
+            self.cambios += len(con_autor)
+            _escribir(SALIDA, self.almacen)
+        return nuevos
+
     def leer(self, url):
         if getattr(self.lector, 'ws', True) is None:
             self.lector.abrir()

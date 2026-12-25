@@ -19,10 +19,6 @@ spec.loader.exec_module(puerta)
 
 # Recorren libros de fixtures o de un repo temporal, no el catálogo publicado: un fallo es de código, no de un libro.
 CODIGO = {
-    # Libros sintéticos en un árbol temporal: cómo llegan al catálogo las sinopsis leídas sin navegador.
-    'test_amazon_sinopsis_plana.LecturaTest.test_pendientes_solo_sin_sinopsis_y_no_leidos_hace_poco',
-    'test_amazon_sinopsis_plana.PublicacionTest.test_llega_al_libro_que_no_tiene_y_no_cuenta_como_ficha_auditada',
-    'test_amazon_sinopsis_plana.PublicacionTest.test_cada_publicacion_tiene_tope_y_van_primero_las_fechas_cercanas',
     # Libros sintéticos con la forma de una ficha real (solo copian su estructura): contrato de las páginas de saga.
     'test_paginas_saga.PaginasSagaTest.test_fewer_than_three_entries_has_no_page_link_or_sitemap',
     'test_paginas_saga.PaginasSagaTest.test_every_edition_links_to_its_saga',
