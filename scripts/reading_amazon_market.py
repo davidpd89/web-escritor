@@ -1435,9 +1435,13 @@ def cover_kind(book):
 
 
 def audit_asin(book):
-    """Ficha que se audita: un ASIN ya verificado del libro (mejor el impreso) o, sin ninguno, el ISBN-10 de su ISBN."""
+    """Ficha que se audita: un ASIN ya verificado del libro (mejor el impreso); sin ninguno, el ISBN-10 de su ISBN y,
+    si tampoco (los 979-… no tienen ISBN-10), la ficha de Amazon de la que salió el libro (`fuente_publicacion_url`).
+    25/12: 193 libros con portada provisional, 979 y sin formatos, quedaban «sin_asin» y nadie miraba si Amazon ya
+    tenía su cubierta. La ficha de origen pasa igual el control de título de audit_book («otra_obra»)."""
     formats=verified_formats(book)
-    return next((a for a,f in formats.items() if f!='ebook'),None) or next(iter(formats),None) or isbn10(book.get('isbn13'))
+    return (next((a for a,f in formats.items() if f!='ebook'),None) or next(iter(formats),None)
+            or isbn10(book.get('isbn13')) or asin_from_url(book.get('fuente_publicacion_url')))
 
 
 def audit_book(book,fetch,day):
