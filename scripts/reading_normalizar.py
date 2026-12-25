@@ -223,8 +223,72 @@ def normalizar_paginas(book):
     return 1
 
 
+# Revisión lectora 15/01-28/02/2027 (25/12/2026): clases vistas en la ficha pública, contadas en el catálogo entero.
+# Razón social al final del sello: «Editorial Planeta Mexicana S.a. de C.v.» (57), «Ediciones Universidad de Navarra,
+# S.a.» (56), «Mirach, S.l.», «Rapitbook SL» (~128 fichas). El lector ve el sello, no la sociedad. Solo al final:
+# «Ra-ma S.a. Editorial…» o «…, S.a. Sello: Iki» no se tocan.
+RAZON_SOCIAL = re.compile(r'(?:,\s*|\s+)(?:(?i:S\.\s?[AL]\.(?:\s?[ULC]\.|L\.)?(?:\s*de\s+C\.\s?V\.)?)|SLU?|SAU?)\s*,?$')
+# «Vintage Espanol», «Harpercollins Espanol» (45): la eñe perdida en el sello.
+ESPANOL_SIN_ENYE = re.compile(r'\bEspanol\b')
+# Jerga de distribuidor en la edición: «Tapa dura sin s/cub. (cartoné)» (98), y en la ficha «con s/cub.. Consta».
+SOBRECUBIERTA = re.compile(r'\bs/cub\.', re.I)
+# Plantilla «…, de Ana María Hoyos V.. Edición de…»: el punto del nombre más el de la frase (~150 fichas).
+PUNTO_DOBLE_PLANTILLA = re.compile(r'(?<!\.)\.\.(?= (?:Edición|Consta|La editorial|Publicación) )')
+# Sinopsis breve que acaba la frase y luego añade «…»: «Cinco facciones. Cinco futuros.…» (~280 fichas).
+ELIPSIS_TRAS_FRASE = re.compile(r'(?<=[.!?])…$')
+# Conjunción en mayúscula dentro de un nombre: «Cayetano Vidal Y Valenciano», «Mikecrack El Trollino Y Timba Vk» (56).
+Y_EN_NOMBRE = re.compile(r'(?<=[^\W\d_]) Y (?=[A-ZÁÉÍÓÚÑ])')
+
+
+def sello_limpio(editorial):
+    """Sello sin razón social final ni «Espanol». Idempotente."""
+    limpio = ESPANOL_SIN_ENYE.sub('Español', editorial.strip())
+    sin_razon = RAZON_SOCIAL.sub('', limpio).rstrip(' ,')
+    return sin_razon if sum(c.isalpha() for c in sin_razon) >= 2 else limpio
+
+
+def normalizar_editorial(book):
+    """El sello limpio también donde la ficha lo repite («Tapa blanda · Sello», «Edición de Sello en…»)."""
+    editorial = book.get('editorial')
+    if not isinstance(editorial, str) or not editorial.strip():
+        return 0
+    limpio = sello_limpio(editorial)
+    if limpio == editorial:
+        return 0
+    for key in ('edicion', 'descripcion_breve'):
+        if isinstance(book.get(key), str):
+            book[key] = book[key].replace(editorial, limpio)
+    return _set(book, 'editorial', limpio)
+
+
+def normalizar_textos_de_ficha(book):
+    """«s/cub.» → «sobrecubierta», «V.. Edición» → «V. Edición», «futuros.…» → «futuros.», «Vidal Y Valenciano» →
+    «Vidal y Valenciano» (también en la ficha, que repite el nombre). Idempotente."""
+    cambios = 0
+    for key in ('edicion', 'descripcion_breve'):
+        valor = book.get(key)
+        if isinstance(valor, str):
+            limpio = SOBRECUBIERTA.sub('sobrecubierta', valor)
+            if key == 'descripcion_breve':
+                limpio = PUNTO_DOBLE_PLANTILLA.sub('.', limpio)
+            cambios += _set(book, key, limpio)
+    if isinstance(book.get('sinopsis_breve'), str):
+        cambios += _set(book, 'sinopsis_breve', ELIPSIS_TRAS_FRASE.sub('', book['sinopsis_breve']))
+    autores = book.get('autores')
+    if isinstance(autores, list) and all(isinstance(a, str) for a in autores):
+        nuevos = [Y_EN_NOMBRE.sub(' y ', a) for a in autores]
+        if nuevos != autores:
+            if isinstance(book.get('descripcion_breve'), str):
+                texto = book['descripcion_breve']
+                for viejo, nuevo in zip(autores, nuevos):
+                    texto = texto.replace(viejo, nuevo)
+                book['descripcion_breve'] = texto
+            cambios += _set(book, 'autores', nuevos)
+    return cambios
+
+
 FUNCIONES = (normalizar_autores, normalizar_titulo, normalizar_isbn, normalizar_fechas, normalizar_urls,
-             normalizar_sinopsis, normalizar_paginas)
+             normalizar_sinopsis, normalizar_paginas, normalizar_editorial, normalizar_textos_de_ficha)
 
 
 SUSTITUCION = '�'

@@ -88,6 +88,11 @@ ISBN_FINAL = re.compile(r'\s*[-–:]?\s*97[89]\d{10}\s*$')
 NUMERO_FINAL = re.compile(r'\s*:\s*\d{1,4}$')
 # Número de tomo repetido por la fuente: «Forgotten temple 05: 5», «Alfa nº 01: 1».
 NUMERO_REPETIDO = re.compile(r'(\d{1,4})\s*:\s*(\d{1,4})$')
+# Número de colección que queda suelto cuando la fuente ya quitó la colección (25/12/2026, revisión lectora: 268
+# títulos, H1 «En alas de la canción: 136», «Cimbra: 1318», «Los espacios perdidos: 538»). De 3-4 cifras tras una
+# palabra («Madrid, línea 6: 549»): un tomo de saga no llega a 100 y un año (1900-2099) se queda: «Berlín. La caída:
+# 1945». «ISO 9001:2015» tampoco, porque tras «:» no hay espacio.
+NUMERO_DE_COLECCION_SUELTO = re.compile(r'(?<=\w)\s*:\s+(?!(?:19|20)\d\d$)\d{3,4}$')
 
 
 def _nombra(grupo, titulo):
@@ -121,6 +126,8 @@ def display_title(title):
         out = rest
     if (rep := NUMERO_REPETIDO.search(out)) and int(rep.group(1)) == int(rep.group(2)):
         out = out[:rep.end(1)]
+    if (suelto := NUMERO_DE_COLECCION_SUELTO.search(out)) and sum(c.isalpha() for c in out[:suelto.start()]) >= 2:
+        out = out[:suelto.start()]
     return out
 
 class ProperWords(dict):
